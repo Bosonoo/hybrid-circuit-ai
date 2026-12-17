@@ -8,6 +8,45 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SAMPLER • Estimate the chance of a surprising last view
+
+[Comparison](results/R3SAMPLER/per_panel.csv) · [Registered decisions](results/R3SAMPLER/decisions.csv) · [Practice overlap](results/R3SAMPLER/practice_overlap.csv) · [Stricter subset](results/R3SAMPLER/clean_cards.csv) · [Replay of the disagreement](results/R3SAMPLER/order.csv)
+
+**Both C and G completed 2,878/2,880 primary histories. Neither established an advantage for the forecast over confidence.** All 60 panels passed the behavioural gates. Including the inspection budget and exact replay, 25/30 C and 30/30 G passed. Four C alias panels needed 3.507 to 3.715 looks, slightly over 3.50. One C3 replay failed the exact two-position check. All three G fits and C1 passed the adaptive comparison. Both the unassisted confidence and the mean-forecast controls are informative.
+
+The new four outputs estimate the probability that each of the two signed margins and two similarities will change by more than .30 by the sixth look. The circuit waits until the largest estimated probability is at most .05 and a choice scores at least .90, or six looks have been taken. The binary targets derive from the circuit's own later measurements. A large change is defined by the designer. The practice simulator still teaches the success or failure of individual actions. No extra observations are given at test time. Same parent, 1,880 decision parameters, 124,208 live bytes and identical practice as the earlier test. The no-forecast control reproduced its original parameter hashes.
+
+Complete histories out of 192 in seed order 1 / 2 / 3. Future means the new event prediction. Mean is the old forecast rerun on the same data. Now is trained without forecasts. Confidence ignores the new prediction at decision time. Six is forced to the end using the same weights. Soft and crowd are diagnostic.
+
+| Views | future | mean | now | confidence | six | First method, mean looks |
+|---|---|---|---|---|---|---|
+| C plain | 192 / 190 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 190 / 192 | 2.08 / 2.09 / 2.09 |
+| C mixed | 192 / 192 / 192 | 192 / 192 / 192 | 190 / 192 / 192 | 190 / 192 / 192 | 192 / 192 / 192 | 2.11 / 2.11 / 2.14 |
+| C nearest | 192 / 192 / 192 | 192 / 192 / 192 | 188 / 190 / 190 | 192 / 190 / 190 | 192 / 192 / 192 | 2.16 / 2.19 / 2.2 |
+| C extra | 192 / 192 / 192 | 192 / 192 / 192 | 188 / 188 / 190 | 190 / 188 / 190 | 192 / 192 / 192 | 2.15 / 2.16 / 2.16 |
+| C alias | 192 / 192 / 192 | 186 / 192 / 192 | 188 / 192 / 192 | 190 / 192 / 192 | 192 / 192 / 192 | 3.4 / 3.51 / 3.66 |
+| C soft | 186 / 190 / 190 | 190 / 188 / 188 | 184 / 184 / 186 | 186 / 188 / 188 | 186 / 190 / 190 | 2.26 / 2.22 / 2.28 |
+| C crowd | 190 / 190 / 190 | 184 / 190 / 190 | 170 / 186 / 190 | 164 / 190 / 190 | 190 / 190 / 190 | 4.82 / 4.89 / 4.9 |
+| G plain | 192 / 192 / 192 | 192 / 190 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 2.12 / 2.13 / 2.09 |
+| G mixed | 192 / 192 / 190 | 192 / 192 / 190 | 190 / 192 / 192 | 190 / 192 / 192 | 192 / 192 / 190 | 2.13 / 2.14 / 2.12 |
+| G nearest | 192 / 192 / 192 | 192 / 190 / 192 | 188 / 190 / 188 | 188 / 190 / 190 | 192 / 192 / 192 | 2.18 / 2.19 / 2.19 |
+| G extra | 192 / 192 / 192 | 192 / 192 / 192 | 188 / 188 / 190 | 188 / 188 / 190 | 192 / 192 / 192 | 2.19 / 2.19 / 2.15 |
+| G alias | 192 / 192 / 192 | 192 / 192 / 162 | 192 / 192 / 188 | 192 / 192 / 180 | 192 / 192 / 192 | 3.24 / 3.45 / 3.27 |
+| G soft | 190 / 186 / 190 | 190 / 190 / 190 | 186 / 190 / 188 | 190 / 184 / 188 | 180 / 180 / 190 | 2.19 / 2.32 / 2.17 |
+| G crowd | 190 / 190 / 190 | 190 / 190 / 140 | 190 / 190 / 188 | 190 / 190 / 98 | 190 / 190 / 190 | 4.77 / 4.85 / 4.78 |
+
+- On alias all six readers completed all 192 cases. The earlier mean forecast missed six on C1 and 30 on G3, stopping at two. No reader improved by the required three points over *both* simpler controls. The primary mean squared errors for events were .0205 in C and .0202 in G versus .0735 and .0746 with shuffled supervision. The auxiliary target was learnable.
+- C averaged 2.414 sharp samples, G 2.384. I predicted above 2.4 overall. The joint average was just below. Always three got 2,878 in each family. With the peripheral remainder zeroed at the decision, both fell to zero complete on every primary panel. With risk present C made no early or unwanted offers. C2 asked twice on an absent request. G3 offered two wrong movements. The full six-look fit also made the same number of errors. A sharp crop contains 529 spatial samples. This excludes peripheral sampling and projection work.
+- The decision, time and ordered position check agreed on 755/756 single-user exits. In the single failed check C3 asked the same question at the same time. The order of the two locations swapped. The batch scores tied at .99490410. In isolation they were .99490422 and .99490416. Replaying the logged case on all six readers confirmed the swap only for C3. Both continuations of C3 still landed .424 and .405 pixels from their intended centres. The original failure stands.
+
+### Audit of what was new
+
+I checked the generated practice designs after the first result. None of the test requests matched a practice goal in either study. Changing one height of a practice picture can nevertheless generate a member of the held group as a decoy. Per 192 requests there were 10 / 2 / 6 possible overlaps in R3SAMPLE and 8 / 8 / 4 here. The decision contact receives similarities, location differences, peripheral signals and reply inputs. This audit conservatively counts even a distractor outside the selected crop.
+
+Post hoc, remove **the whole quartet** whenever any one of the three introduced pictures appeared in any role in the decision practice of any seed. Include every primary style on the remainder, preserving the same visits for the two families. In R3SAMPLE this left 37 worlds and C 738/740/740 of 740, G 740/740/706. In R3SAMPLER this left 35 worlds and C 700/700/700 of 700, G 700/700/698. Always taking three views gave exactly the same aggregate scores on that last subset. These are related histories and five views of the same 35 worlds. This sensitivity analysis leaves the registered outcomes unchanged. A world excluded by the audit may also have been more difficult.
+
+Run `risk_unit.py`, `risk_fit.py`, `risk_exam.py`, then `risk_report.py` and `risk_metrics.py`. The latter two work from archived data. The additional checks are `risk_overlap.py`, `risk_clean.py` and `risk_order.py`. Only the last audit needs the private weights to revisit the failed position comparison. Weights are under `~/Documents/data/chatgpt-v1/round3/R3SAMPLER`. No further revision.
+
 ## R3SAMPLE • Predict the internal evidence after six looks and try to finish sooner
 
 [All nine methods](results/R3SAMPLE/per_panel.csv) · [Decisions against the plan](results/R3SAMPLE/decisions.csv) · [When another look changed the choice](results/R3SAMPLE/disagreements.csv) · [Stopping rule](sample_cell.py) · [Same wide view with three answers](sample_world.py)

@@ -115,5 +115,5 @@ topic,code,files
 "Active vision and spatial memory",R3FIND,"find_world.py|find_cell.py|find_fit.py|find_exam.py|find_report.py|find_unit.py"
 "Active vision and spatial memory",R3FINDR,"nearby_world.py|nearby_cell.py|nearby_exam.py|nearby_report.py|nearby_unit.py"
 "Active vision and spatial memory",R3SAMPLE,"sample_world.py|sample_cell.py|sample_fit.py|sample_exam.py|sample_report.py|sample_unit.py|sample_metrics.py"
-"Active vision and spatial memory",R3SAMPLER*,"risk_cell.py|risk_fit.py|risk_exam.py|risk_report.py|risk_unit.py|risk_metrics.py"
+"Active vision and spatial memory",R3SAMPLER,"risk_cell.py|risk_fit.py|risk_exam.py|risk_report.py|risk_unit.py|risk_metrics.py|risk_order.py|risk_overlap.py|risk_clean.py"
 "Active vision and spatial memory",R3GALLERY,"gallery_core.py|gallery_lab.py|gallery_exam.py|gallery_report.py|Gallery Lab.cmd|GALLERY.md"

@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 04:44:33 UTC • R3SAMPLER finished • C 960/958/960 and G 960/960/958 complete of 960. Cleared the two-look loss. C missed four view budgets and one position-order check. No forecast advantage. A post hoc audit found some test designs among practice decoys. [Exclude entire overlapping worlds](round3/results/R3SAMPLER/clean_cards.csv) and C got 700/700/700, G 700/700/698 of 700. [Detailed replay](round3/results/R3SAMPLER/order.csv).
+
 ## 2026-12-17 04:37:52 UTC • R3SAMPLER register the one revision to early visual stopping
 
 When C1 or G3 stopped too soon on alias, another reading would have changed a dark match to a bright one. Averaging a large change and a small one can yield an apparently safe mean. Predict four Bernoulli events instead. For each of the same four internal signals, will the absolute difference between now and the end exceed .30? A prediction is a sigmoid, optimized with binary cross entropy. This gets no answer labels beyond the original motor outcomes and uses a hand-supplied difference criterion on the frozen signal. Stop at confidence ≥.90 and each estimated probability ≤.05, or at six. The maximum of the four predictions is a heuristic. There is no calibrated bound on error.

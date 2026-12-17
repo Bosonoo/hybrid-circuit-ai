@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3SAMPLER](round3/results/R3SAMPLER/decisions.csv) Predict the chance of a large change in the visual signal. C 960/958/960 and G 960/960/958 of 960. C 25/30, G 30/30 panels including budgets. New audit discards any practice overlap across all three introductions. C 700/700/700, G 700/700/698 of 700. Three fixed looks tied on the subset.
+
 - [R3SAMPLE](round3/results/R3SAMPLE/decisions.csv) Predict the last internal view and stop early. C 956/960/960, G 960/960/912 of 960. C 2.48/2.31/2.41 looks on average out of six. Removing remaining candidate evidence gave C 0/0/352. No reliable forecast advantage.
 
 - [R3GALLERY](round3/GALLERY.md) A single-visitor demonstration. Restored all 536 two-way questions exactly. Mixed C 24/24/24, G 24/23/24, bicubic C and G 24/23/24 of 24. C2 mistook one missing picture. All 12 primary panels passed.

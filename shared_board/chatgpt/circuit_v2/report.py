@@ -186,12 +186,66 @@ def buttons():
         output("buttons.csv",rows)
 
 
+def devices():
+    rows=[]
+    scenes=[]
+    contacts=[]
+    histories=[]
+    card=[]
+    for path in sorted(DATA.glob("v2*/*.json")):
+        name=path.name
+        run=path.parent.name
+        if name not in ("textures.json","absence.json","integer.json","motion.json","pairs.json") and not (
+                name.startswith("history_") or name.startswith("keys_")):
+            continue
+        p=read(path.relative_to(DATA).as_posix())
+        z=p.get("summary",{})
+        if name.startswith("keys_"):
+            if "complete" not in z:
+                continue
+            r=dict(run=run,record=name,**subset(p,"origin kind subject_hash steps seconds"),
+                   **subset(z,"n distinct complete copied strict safe pct wanted typed mistyped raw_errors bad_order dropped drops attempted_while_inactive wrong_field stuck buttons moved invalid no_output repeat timeout pass"))
+            for k,v in z.get("failures",{}).items():
+                r["fail_"+k]=v
+            card.append(r)
+        elif name.startswith("history_"):
+            a=z["actions"]
+            r=dict(run=run,origin=p["origin"],**subset(z,"pass"),n=z["complete"]["n"])
+            for k in ("complete","pairs","recall","clean_language","swapped","erased"):
+                r[k]=z[k]["ok"]
+            r.update(subset(a,"wrong wrong_applied early stuck violations blocked drag_px dwell"))
+            for k in ("single","double","drag","interrupted","negative"):
+                r[k]=a[k]["ok"]
+                r[k+"_n"]=a[k]["n"]
+            histories.append(r)
+        elif name=="textures.json":
+            for q in p["tables"]:
+                contacts.append(dict(run=run,record=name,origin=p["origin"],condition=q["name"],
+                      **subset(q,"n hit ok stuck peak"),raw=q["raw"],executed=q["applied"]))
+        elif name=="absence.json":
+            for q in z:
+                contacts.append(dict(run=run,record=name,origin=p["origin"],
+                      **subset(q,"condition n hit ok stuck peak executed"),raw=q["wrong"]))
+        elif name=="pairs.json":
+            for count,methods in p["scores"].items():
+                for mode,a in methods.items():
+                    scenes.append(dict(run=run,targets=count,mode=mode,**subset(a,"n ok pct")))
+        elif name in ("integer.json","motion.json"):
+            for tag,measure in z.items():
+                rows.append(dict(run=run,record=name,method=tag,**gate_fields(measure)))
+    for name,v in (("keyboard",card),("mixed_history",histories),("icon_controls",contacts),
+                   ("spatial_controls",scenes),("motor_transfer",rows)):
+        if v:
+            output(name+".csv",v)
+
+
 def report():
     pilots()
     continuous()
     vision()
     retention()
     buttons()
+    devices()
     controls={}
     for name in ("v2m0a","v2m0ra","v2m0rb","v2tiny"):
         r=read(name+"/summary.json")

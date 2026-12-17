@@ -94,6 +94,18 @@ def one(base,verify):
         print("  ",r["condition"],"wrong",r["wrong"],"of",r["n"])
     for r in load(base/"textures.json").get("tables",[]):
         print("  ",r["name"],"wrong",r["raw"],"of",r["n"])
+    for f in sorted(base.glob("history_*.json")):
+        d=load(f).get("summary",{})
+        if "complete" in d:
+            a=d["actions"]
+            print("  ",f.name,"complete",d["complete"]["ok"],"of",d["complete"]["n"],
+                  "recalled",d["recall"]["ok"],"early",a["early"],"stuck",a["stuck"],"pass",d["pass"])
+    for f in sorted(base.glob("keys_*.json")):
+        z=load(f).get("summary",{})
+        if "complete" in z:
+            print("  ",f.name,"complete",z["complete"],"of",z["n"],
+                  "text exact",z["copied"],"inactive",z["attempted_while_inactive"],
+                  "executed",z["wrong_field"],"stuck",z["stuck"],"pass",z["pass"])
     t=tail(base/"progress.jsonl")
     if t and "i" in t:
         print("   simulated",t["i"]+1,"intervals of 125 ticks")

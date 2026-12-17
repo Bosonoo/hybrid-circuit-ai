@@ -20,6 +20,15 @@ def architecture(stage):
     if stage=="rehearse_wide_aperture":
         from aperture import WideAperture
         return WideAperture
+    if stage=="rehearse_typing":
+        from keystroke import Writer
+        return Writer
+    if stage=="rehearse_focus":
+        from focus import Focus
+        return Focus
+    if stage=="rehearse_bipolar":
+        from focus import Bipolar
+        return Bipolar
     if stage=="tap":
         return terminal.Terminal
     if stage.startswith("rehearse_") and stage[9:] in ARMS:

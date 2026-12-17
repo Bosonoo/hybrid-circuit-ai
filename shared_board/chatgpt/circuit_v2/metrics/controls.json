@@ -260,6 +260,35 @@
   "last": 100.0,
   "quiet": 23
  },
+ "v2lbk": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 28.592844600003446,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 8.456849987851456,
+   "missed": 3,
+   "n": 3000,
+   "over40": 0,
+   "p95": 11.601150005299132,
+   "p99": 13.58669999084668,
+   "worst": 26.13399998517707
+  },
+  "including_render": {
+   "median": 9.062450015335344,
+   "missed": 3,
+   "n": 3000,
+   "over40": 0,
+   "p95": 12.349304991948879,
+   "p99": 14.357939001929442,
+   "worst": 28.846300003351644
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
  "v2m0a": {
   "checkpoint": "v2m0a/u000110.pt",
   "first": {

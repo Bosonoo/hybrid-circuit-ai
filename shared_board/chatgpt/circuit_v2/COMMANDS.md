@@ -113,3 +113,85 @@ Use `$n20` from above. The teacher control gives correct button levels only to t
 ```
 
 Run `& $py -I -B -u report.py` in the original private environment to regenerate the compact tables. The script requires the source measurement files. A clean checkout can inspect the tables without those files.
+
+## Pressure and retained gestures
+
+The following are independent commands at their indicated stages. Use each only once. Earlier fitted models and every score remain in the private root. See the ledger before reading a single successful panel as a gate.
+
+```powershell
+$n20 = 'v2n20/u001000.pt'
+& $py -I -B -u test_contact.py -v
+& $py -I -B -u readiness.py train --warm $n20 --arm signed --name v2bw0
+& $py -I -B -u readiness.py train --warm $n20 --arm rectified --name v2bw1
+& $py -I -B -u advance.py --checkpoint v2bw0/u001000.pt --name v2bw2 --until 2000 --loss balanced
+& $py -I -B -u presence.py train --warm $n20 --name v2ba0 --arm signed
+& $py -I -B -u presence.py train --warm $n20 --name v2ba1 --arm rectified
+& $py -I -B -u texture_fit.py train --warm $n20 --name v2bt --arm rectified
+& $py -I -B -u proximity.py --name v2bv --checkpoint v2bw0/u001000.pt
+& $py -I -B -u joint.py --name v2jbw0 --checkpoint v2bw0/u001000.pt --tests all_buttons visits short --fresh
+& $py -I -B -u joint.py --name v2jbw1 --checkpoint v2bw1/u001000.pt --tests all_buttons visits short --fresh
+& $py -I -B -u sense_case.py --name v2be --checkpoint v2bw1/u001000.pt --arm energy --tests short visits hand actions extra absence texture old
+& $py -I -B -u sense_case.py --name v2jbt --checkpoint v2bt/u001000.pt --arm base --tests texture
+& $py -I -B -u aperture.py calibrate --name v2bk --checkpoint v2bw1/u001000.pt
+$bk='v2bk/u001000.pt'
+& $py -I -B -u aperture.py --name v2jbk --checkpoint $bk --arm base --tests short visits hand actions extra absence texture old
+& $py -I -B -u aperture.py --name v2kb2 --checkpoint $bk --arm base --tests extra texture --epoch 2100021 --texture-seed 3300021
+& $py -I -B -u aperture.py --name v2bkcut --checkpoint $bk --arm permuted --tests short
+& $py -I -B -u joint.py --name v2jbkdelay --checkpoint $bk --tests delay
+& $py -I -B -u joint.py --name v2jbks --checkpoint $bk --tests streams --fresh --modes learned
+& $py -I -B -u histories.py --name v2hist --checkpoint $bk
+& $py -I -B -u timing.py --name v2lbk --checkpoint $bk --device cpu --ticks 3000
+& $py -I -B -u timing.py --name v2four1 --checkpoint $bk --device cpu --ticks 720000 --pace
+```
+
+### Independent seeds after each 2,000-step motion checkpoint
+
+```powershell
+foreach ($s in 2,3) {
+  $pilot="v2m1s${s}r4/u002000.pt"
+  $a="v2bks$s/u001000.pt"
+  & $py -I -B -u streams.py --name "v2s$s" --checkpoint $pilot --modes learned
+  & $py -I -B -u move_fit.py --warm $pilot --name "v2ns$s" --until 1000
+  & $py -I -B -u readiness.py train --warm "v2ns$s/u001000.pt" --arm rectified --name "v2bws$s"
+  & $py -I -B -u aperture.py calibrate --name "v2bks$s" --checkpoint "v2bws$s/u001000.pt"
+  & $py -I -B -u aperture.py --name "v2js$s" --checkpoint $a --arm base --tests short visits hand actions texture old
+  & $py -I -B -u histories.py --name "v2hs$s" --checkpoint $a
+  & $py -I -B -u joint.py --name "v2ss$s" --checkpoint $a --tests streams --fresh --modes learned
+  & $py -I -B -u aperture.py --name "v2bvs$s" --checkpoint $a --arm wide --tests short actions extra visits
+}
+& $py -I -B -u aperture.py --name v2bvs1 --checkpoint v2bk/u001000.pt --arm wide --tests short actions extra visits
+& $py -I -B -u event_replay.py --name v2evs2 --checkpoint v2bks2/u001000.pt --panel-run v2js2 --indices 734 845 --device cuda
+```
+
+## Initial keyboard
+
+The atlas is a private simulator fixture. On a new machine only, run `& $py2 -I -B -u letterpress.py` with a separate local Python containing Pillow and NumPy, after setting the private directory. For the original run `$py2 = Join-Path $HOME '.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe'`. All other steps use the original training environment. The fit receives simulated images and device state, never the atlas or typed prefix. Its rendered practice display advances on every printable physical key, even an incorrect one.
+
+```powershell
+& $py -I -B -u test_keys.py -v
+& $py -I -B -u keys.py train --name v2k0 --checkpoint v2bk/u001000.pt
+& $py -I -B -u keys.py evaluate --name v2k0a --checkpoint v2k0/u001000.pt --origin 5510019 --tests standard wrong absent stale shuffle courier faint
+& $py -I -B -u key_trace.py --name v2kd --checkpoint v2k0/u001000.pt
+& $py -I -B -u joint.py --name v2jk0 --checkpoint v2k0/u001000.pt --tests buttons visits short --fresh
+& $py -I -B -u focus.py --name v2k1d --checkpoint v2k0/u000750.pt
+& $py -I -B -u focus.py --name v2k1 --checkpoint v2k0/u001000.pt
+& $py -I -B -u joint.py --name v2jk1 --checkpoint v2k1/u001000.pt --tests buttons visits short --fresh
+& $py -I -B -u keys.py evaluate --name v2k1b --checkpoint v2k1/u001000.pt --origin 5510019 --tests standard wrong absent stale shuffle courier faint
+& $py -I -B -u keys.py evaluate --name v2k1c --checkpoint v2k1/u001000.pt --origin 5620019 --tests standard
+```
+
+The first invocation `v2k1a` failed before fitting because its calibration harness passed the desktop container instead of its numerical state. `v2k1d` is the corrected execution. Use `status.py --latest 20 --verify` to inspect progress. Each calibration has zero optimizer updates and a stored parent step. Restore the Adam continuation from the unfactored K0 file, not its optical calibration.
+
+### Signed focus revision and restart
+
+```powershell
+& $py -I -B -u focus.py --bipolar --name v2k1re --checkpoint v2k0/u000750.pt
+& $py -I -B -u focus.py --bipolar --name v2k1r --checkpoint v2k0/u001000.pt
+$k1r='v2k1r/u001000.pt'
+& $py -I -B -u joint.py --name v2k1rj --checkpoint $k1r --tests buttons visits short --fresh
+& $py -I -B -u keys.py evaluate --name v2k1rb --checkpoint $k1r --origin 5510019 --tests standard wrong absent stale shuffle courier faint
+& $py -I -B -u keys.py evaluate --name v2k1rc --checkpoint $k1r --origin 5620019 --tests standard
+& $py -I -B -u joint.py --name v2k1rg --checkpoint $k1r --tests all_buttons --fresh
+& $py -I -B -u histories.py --name v2k1rh --checkpoint $k1r
+& $py -I -B -u keys.py resume --name v2k0r --checkpoint v2k0/u000750.pt --until 1000
+```

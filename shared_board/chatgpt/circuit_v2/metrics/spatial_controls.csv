@@ -1,0 +1,9 @@
+run,targets,mode,n,ok,pct
+v2d1,two,relative,1024,971,94.82421875
+v2d1,two,absolute,1024,1024,100.0
+v2d1,two,motion_relative,128,125,97.65625
+v2d1,two,motion_absolute,128,128,100.0
+v2d1,one,relative,1024,1024,100.0
+v2d1,one,absolute,1024,1024,100.0
+v2d1,one,motion_relative,128,128,100.0
+v2d1,one,motion_absolute,128,128,100.0

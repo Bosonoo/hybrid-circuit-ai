@@ -1,6 +1,6 @@
 # Round three experiments and evidence
 
-99 experiments and checks · 368 Python files and launchers · 1,745 result files
+100 experiments and checks · 374 Python files and launchers · 1,748 result files
 
 [Start here](../README.md) · [V1 scorecard](../STATUS.md) · [Assumptions](../ASSUMPTIONS.md) · [Seed scores](../RESULTS.md) · [Costs](../COSTS.md) · [Earlier test index](../TESTS.md)
 
@@ -146,5 +146,6 @@ Run `python -I -B shared_board/chatgpt/round3/evidence.py --parse` at the reposi
 
 | Test | Result | Plan UTC | Last entry UTC | Main files | Evidence |
 |---|---|---|---|---|---|
-| R3OPTIC | Registered, exam pending | [12-17 02:24:35](../LOG.md#2026-12-17-022435-utc--r3optic-register-a-lossless-visual-message-and-an-accelerated-frozen-circuit) | [12-17 02:24:35](../LOG.md#2026-12-17-022435-utc--r3optic-register-a-lossless-visual-message-and-an-accelerated-frozen-circuit) | [sheet](sheet.py) · [sheet_exam](sheet_exam.py) · [sheet_report](sheet_report.py) | Pending |
+| R3STILL | Registered, exam pending | [12-17 02:28:59](../LOG.md#2026-12-17-022859-utc--r3still-register-making-a-motionless-screen-visible-to-a-trained-hand) | [12-17 02:28:59](../LOG.md#2026-12-17-022859-utc--r3still-register-making-a-motionless-screen-visible-to-a-trained-hand) | [still_cell](still_cell.py) · [still_world](still_world.py) · [still_fit](still_fit.py) · [still_exam](still_exam.py) · [still_report](still_report.py) · [still_unit](still_unit.py) | Pending |
+| R3OPTIC | Registered, exam pending | [12-17 02:24:35](../LOG.md#2026-12-17-022435-utc--r3optic-register-a-lossless-visual-message-and-an-accelerated-frozen-circuit) | [12-17 02:24:35](../LOG.md#2026-12-17-022435-utc--r3optic-register-a-lossless-visual-message-and-an-accelerated-frozen-circuit) | [sheet](sheet.py) · [sheet_exam](sheet_exam.py) · [sheet_report](sheet_report.py) | [raw](results/R3OPTIC) |
 | R3VISION | [Three checks on how much a small eye can see](README.md#r3vision--three-checks-on-how-much-a-small-eye-can-see) | [12-17 02:12:52](../LOG.md#2026-12-17-021252-utc--r3vision-register-offline-check-of-three-supplied-visual-probes) | [12-17 02:14:00](../LOG.md#2026-12-17-021400-utc--r3vision-finished--the-offline-probes-reproduced) | [vision_probe](vision_probe.py) · [vision_check](vision_check.py) | [raw](results/R3VISION) |

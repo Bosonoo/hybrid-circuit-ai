@@ -98,3 +98,4 @@ topic,code,files
 "Words, pictures and design",R3DESIGN,"design_lab.py|design_test.py|design_position.py|DESIGN.md|Design Lab.cmd"
 "Active vision and spatial memory",R3VISION,"vision_probe.py|vision_check.py"
 "Active vision and spatial memory",R3OPTIC*,"sheet.py|sheet_exam.py|sheet_report.py"
+"Active vision and spatial memory",R3STILL*,"still_cell.py|still_world.py|still_fit.py|still_exam.py|still_report.py|still_unit.py"

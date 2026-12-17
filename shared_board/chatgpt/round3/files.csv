@@ -179,7 +179,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,9788,f9fd150a2763d81d2a6edb3a25b9799f
+index,methods.csv,9920,42cda84f7b82f26fc357029b0640b0f3
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3X,overlap.py,6694,3177271b84e1ef49aa0dc2c898295817
 R3XR,overlap_challenge.py,5365,4fc1a029b84c906f832e127af7ae4a61
@@ -1332,6 +1332,9 @@ R3O,results/R3OF/GPE3_fit.json,4888,e13e9b24d3618b2e3c9b919cd3b9f989
 R3O,results/R3OF/GPE3_test.json,325208,937f567f78cc1e400144978bd1aaad9e
 R3O,results/R3OF/intervals.csv,65528,37a1200d1b87bcf99a46f36416846a9a
 R3O,results/R3OF/per_panel.csv,13868,9555d47f8fbf8f9284ede9a7629ea33e
+R3OPTIC,results/R3OPTIC/CPE1_test.json,1532118,8e75a36f44a99daf60badfea9caab204
+R3OPTIC,results/R3OPTIC/CPE2_test.json,1532151,144dada69d726a72867a2358fbaff786
+R3OPTIC,results/R3OPTIC/GPE1_test.json,1532629,baace1710fa0a4efaf04cceae8a9dcb8
 R3OR,results/R3OR/CPE1_fit.json,4914,97c2ac37227ec72cfa9c88c797ed7a30
 R3OR,results/R3OR/CPE1_test.json,325208,3c3e6bb5910959eaf89034ecf023f605
 R3OR,results/R3OR/CPE2_fit.json,4925,83460f91a6a9276c72abef2610208715
@@ -2061,6 +2064,12 @@ R3DC,steady_fit.py,2775,ee08ece40e3ce7b03cfb8ad2ce8aaf38
 R3DC,steady_range.py,1493,97618d051bd1db8d4e179f8f31f215e3
 R3DC,steady_report.py,5233,3ffc401d59b09703b88a3912944dad75
 R3DC,steady_world.py,3275,67be58bf73d6680dbec637e5c2b44b9b
+R3STILL,still_cell.py,7146,7717d18b2809ebe1f94a9cb52701443c
+R3STILL,still_exam.py,6582,7e8395fc1dc81f0a8bea539dc39761e2
+R3STILL,still_fit.py,2990,e137ebe8b6a5fe5e6ca2d053d158abb0
+R3STILL,still_report.py,4345,0b8752de34578a93871d2c8533245e9c
+R3STILL,still_unit.py,2115,d9806b055bf77ef8c19529693639b7c2
+R3STILL,still_world.py,2441,71090b370fdd7cac23f214c8f8aa1a00
 R3D,stream_cfb.py,7376,7a20d1a366f2facf4b06a70cb944e277
 R3STUDIO,studio_app.py,21848,4304b3855e3a6c56f6ae76290478d4d6
 R3STUDIO,studio_scene.py,4744,435137e0050f55ffb5cd2feb053dd8d2

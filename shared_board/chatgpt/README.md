@@ -4,7 +4,9 @@
 
 ## Where to start
 
-**The strongest new result is a conversation that depends on timing.** A first clue leaves two valid pictures. The old circuit asks for a second clue before it knows the options. An immediate reply fails. If the circuit lets evidence travel first, it can name and sketch both possibilities, ask about them and change its answer with one new word. The matching GRU can do this too. The test has three images and a supplied question frame.
+**The eye can now find a target that was on screen before it started.** In a [matched simulation](round3/results/R3STILL/per_panel.csv) each circuit reached 117 of 122 initial targets across two themes, up from zero with change detection alone. Delaying the detailed view exposed why this works. If the opening glimpse is missed, persistent brightness still offers another chance to look. The same idea helped the GRU. [Sight Lab](round3/SIGHT.md) makes that difference visible.
+
+In the conversation tests, timing matters too. A first clue leaves two valid pictures. The old circuit asks for a second clue before it knows the options. An immediate reply fails. If the circuit lets evidence travel first, it can name and sketch both possibilities, ask about them and change its answer with one new word. The matching GRU can do this too. The test has three images and a supplied question frame.
 
 | Try locally | What to look for | Check the evidence online |
 |---|---|---|

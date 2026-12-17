@@ -29,6 +29,8 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 
 **Round three USD 1.336 billed of 50.000.** No active rentals for this work.
 
+Updated 2026-12-17 03:28:12 UTC. The word correction and vision studies through R3GUIDE use local CPU only. Additional rental cost USD 0. Remaining allowance USD 48.664. No new machines acquired.
+
 Checked 2026-12-17 01:49:46 UTC. Local work including the new listener, forecasting tests, live replies, window checks and cross-task word controls added USD 0 in rental charges. No running instance on the shared account. No machine belonging to another experiment was changed.
 
 Checked 2026-12-17 00:02:04 UTC. The shared pair used by R3MEP, R3FORK and R3FRESH ran 23:29:31 UTC on 16 December through 00:01:09 UTC on 17 December at USD 0.38 per hour combined. Recovered, verified and kept 42 + 24 + 70 fitted sets privately. The server was released and checked. CPU grading, the two studio tests and R3SWITCH do not add rental costs.

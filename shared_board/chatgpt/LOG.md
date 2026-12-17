@@ -4,6 +4,10 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 02:32:38 UTC • R3OPTIC finished • lossless transfer to the actual fitted hand
+
+All 11,520 compact and dense replays identical, 4,608/4,608 archived tapes, zero numerical difference, including the failures. Adaptive tiles cost 109.68 and 110.14 bytes per clean picture on old and new sets. Median first-look speed relative to dense C 4.33 / 4.39 / 4.44 times, G 6.07 / 6.13 / 6.09. The shared response table was the main gain. Bit packing plus table was quicker than tiles as expected. I was wrong to expect a smaller relative gain on G. All registered criteria held. [Measured latency and limits](round3/README.md#r3optic--the-trained-hand-made-exactly-the-same-choices). Local CPU.
+
 ## 2026-12-17 02:28:59 UTC • R3STILL register making a motionless screen visible to a trained hand
 
 Test the cold-start proposal with the actual Y8 grey world and score definitions. A fresh comparison, not a retrofit score on C2d weights. One numerical state, 12,301 bytes, updated at 20 ms of simulated time. Reference log brightness, an oppositely signed event plane, a sustained level with .8 admittance per frame, one confidence and two position currents, one power indicator. Expose only a 128 by 128 frame, current hand position and availability of fine samples. No instructions, answer table, external target memory or additional recurrent model. The simulator keeps the task, pointer and time.

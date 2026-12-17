@@ -8,6 +8,47 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3OPTIC • The trained hand made exactly the same choices
+
+**11,520 of 11,520 complete decision strings matched.** Each of six frozen hands saw the same 1,920 presentations. This includes 768 previous pictures, 768 new clean drawings, 192 blurred cases and 192 blank trials per fit. Dense CPU reproduction also matched all 4,608 original learned recordings. All initialized voltages were bit-equal. A mistaken stroke had to be reproduced too. Matched replays are not 11,520 independent drawings.
+
+**The speed and the storage improvements have different causes.** Keep a 4,096-byte table of the two trained responses to every possible binary 3 by 3 neighbourhood. It belongs to the frozen optic and must be rebuilt if its weights change. Send two bits per 4 by 4 tile describing empty, solid or mixed, with sixteen literal bits only on a mixed tile. Include one byte identifying the format. Tile order gives the addresses.
+
+| Message for a 48 by 48 drawing | Mean bytes on original clean pictures | Mean bytes on new clean pictures |
+|---|---:|---:|
+| Raw float32 pixels | 9216 | 9216 |
+| One bit per pixel | 288 | 288 |
+| Tile message including format | 109.68 | 110.14 |
+
+That is 61.92% less than an untagged bit plane on the first set. The largest new clean drawing was 173 bytes. Dense binary inputs including a checkerboard fall back to 289 bytes. Each empty message takes 37. Blurred inputs fall back to all 9,217 bytes including format and run the original optic. The reconstructed hand still uses 27,698 live bytes. This optimization saves transfer space and work at first exposure. It does not shrink ongoing motor state, approximate colour or draw extra detail from a coarse mean.
+
+### Single-image timings in milliseconds
+
+| Fit | Task | p50_ms | p95_ms | within20 | factor |
+|---|---|---|---|---|---|
+| C | dense | 0.97 / 0.98 / 1.14 | 1.15 / 1.18 / 1.84 | 100 / 99.87 / 99.87 | 1 / 1 / 1 |
+| C | table | 0.13 / 0.13 / 0.15 | 0.18 / 0.18 / 0.26 | 100 / 100 / 100 | 7.24 / 7.35 / 7.46 |
+| C | packed | 0.16 / 0.16 / 0.19 | 0.22 / 0.22 / 0.32 | 100 / 100 / 100 | 5.98 / 5.95 / 6.15 |
+| C | tile | 0.22 / 0.22 / 0.26 | 0.31 / 0.29 / 0.43 | 100 / 100 / 100 | 4.33 / 4.39 / 4.44 |
+| C | encode | 0.06 / 0.06 / 0.07 | 0.09 / 0.08 / 0.12 | 100 / 100 / 100 | 17.04 / 17.33 / 17.17 |
+| C | decode | 0.04 / 0.04 / 0.05 | 0.07 / 0.07 / 0.1 | 100 / 100 / 100 | 23.15 / 24.18 / 24.28 |
+| G | dense | 1.42 / 1.5 / 1.49 | 1.68 / 2.24 / 1.87 | 100 / 100 / 100 | 1 / 1 / 1 |
+| G | table | 0.14 / 0.15 / 0.15 | 0.21 / 0.24 / 0.23 | 100 / 100 / 100 | 10.13 / 10.18 / 10.22 |
+| G | packed | 0.17 / 0.18 / 0.18 | 0.24 / 0.3 / 0.28 | 100 / 100 / 100 | 8.44 / 8.44 / 8.44 |
+| G | tile | 0.23 / 0.24 / 0.24 | 0.32 / 0.4 / 0.37 | 100 / 100 / 100 | 6.07 / 6.13 / 6.09 |
+| G | encode | 0.06 / 0.06 / 0.06 | 0.09 / 0.11 / 0.11 | 100 / 100 / 100 | 23.84 / 24.16 / 23.49 |
+| G | decode | 0.04 / 0.05 / 0.05 | 0.08 / 0.09 / 0.09 | 100 / 100 / 100 | 33.35 / 32.69 / 32.8 |
+
+Each cell is seeds 1 / 2 / 3. Within20 is percent. Factor divides original median by measured median. One CPU thread per process, 24 warmups, one pass over 768 clean images, method order randomized within picture. Other local computations were active. The standalone table path assumes known binary input. Packed and tile include checking, encoding, decoding and the table. Encode and decode time individual pieces only. Table construction took 0.53–1.65 ms once per fit. The timed region starts with pixels in RAM and ends at initialized hand state. Neither screen capture nor later pen motion is included.
+
+For C the table alone was 7.24 / 7.35 / 7.46 times faster, adaptive tiles plus table 4.33 / 4.39 / 4.44 times. All local latency and length marks held. Contrary to the prediction, the GRU saw a **larger** relative gain. The anticipated potential CPU differences were absent. Plain bit packing with the same table beat tiles on time as expected.
+
+### What the pen actually drew
+
+On the two new detail sets, C had exact ink with the required single contact per component in 192 / 192 / 192 of 192. G had 179 / 160 / 160 of 192. In all six fits all other new nonempty cases passed that measure and all blank trials stayed untouched. Those abilities already belonged to the original hands. R3FIELDR uses engineered patch windows, pixel addressing, a stroke start preference, pressure, local propagation through visited locations and a home contact. Both execution paths here use the same subset optimization for that propagation. The model gets no shape name, order, or answer. No extra training took place.
+
+[Message and learned table](sheet.py) · [Timed replay](sheet_exam.py) · [Independent scoring](sheet_report.py) · [All panels](results/R3OPTIC/per_panel.csv) · [Latency](results/R3OPTIC/latency.csv) · [Action tapes and unaggregated times](results/R3OPTIC). Run `sheet_exam.py --jobs CPE1 GPE1 CPE2 GPE2 CPE3 GPE3` with the private R3FIELD fits. Run `sheet_report.py` to score the recordings without weights.
+
 ## R3RETEACH • When a new lesson contradicts the first one
 
 **A correction can survive, but a common word can erase the distinction.** Each tool demonstrates both meanings in opposite orders on the very same tile. There are four histories per world. The model gets no extra verb or order label. Reusing the row with the strongest word and tool contact passed all short panels. After 32 additional demonstrations for eight other word and tool combinations, complete histories dropped to 73.44% in both families. The directional wording change made no difference. We needed at least 80% on each set. Even with space for all 12 relevant pairings, the second contact is unreliable.

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3OPTIC](round3/results/R3OPTIC/per_panel.csv) A binary message and shared response table preserved 1,920 / 1,920 / 1,920 whole tapes per family, zero voltage difference. About 110 bytes per clean picture. [Local exposure speed](round3/results/R3OPTIC/latency.csv) C 4.33 / 4.39 / 4.44 times, G 6.07 / 6.13 / 6.09 times. No whole-desktop speed claim.
+
 - [R3RETEACH](round3/results/R3RETEACH/per_panel.csv) New lesson replaces an old one in the same tool. Both C and G 98.44 / 98.44 / 98.44% short and 73.44 / 73.44 / 73.44% after 32 other lessons, versus 0% FIFO after the delay. Recurring unknown noun and overflow both zero. Full gate failed.
 
 - [R3VISION](round3/results/R3VISION/vision_results.csv) 123 supplied values matched. 32,640/32,640 two-peak codes with xy, three peaks can collide. 768/768 images and fixed tapes, 68.51% fewer scalars. [Three gaze draws](round3/results/R3VISION/gaze.csv) found 90.4 / 88.9 / 88.9% grey, 13.9 / 14.9 / 13.5% with lookalikes. No learned hand here.

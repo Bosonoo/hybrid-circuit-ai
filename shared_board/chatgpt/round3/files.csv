@@ -141,6 +141,12 @@ R3H,hand_release.py,6054,c0b132bee4f4464a45b1af48ff3dadd6
 R3HR,hand_release_report.py,2870,6d6916a719b570d44f62eb44d934b75b
 R3HEAR,hearing_probe.py,4596,cc65441da2382c0e7dc286bfcf994675
 R3HEAR,hearing_recount.py,6270,14b92181ec60a0be37d748e7a94de17f
+R3ZOOMR,image_cell.py,3883,8ad89d180f0861605d221fc6400785a8
+R3ZOOMR,image_exam.py,3962,fd96d22b244b582bb5cdbd6fd2d25ac1
+R3ZOOMR,image_fit.py,1791,947b6641e72802316cd9aa185776b2a5
+R3ZOOMR,image_report.py,6302,86e0072d4bb660bef7b126fdd4e0c81c
+R3ZOOMR,image_unit.py,2639,3f89f44b6382c1f8665df576d5c5ccf6
+R3ZOOMR,image_world.py,2295,beaded2fe4235fef208f211f436424fd
 R3OD,ink_cause.py,5244,9ba3a3ccdeb400f7750c87e66cae6d34
 R3O,ink_fit.py,6557,4e9cca9456bdca25ab24b0c93246b838
 R3O,ink_hand.py,3070,a83bbe0ea43004c5827b42e87f202ac4
@@ -202,7 +208,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,11251,2f05bb800f99b6646ea8b19ac1e84934
+index,methods.csv,11383,e8bdeb2aec0f5aae8c4eb7f90b2ec16b
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3DRIFTR,near_cell.py,3472,9d4fd18cfe76f6a17dbc0e88dfba9196
 R3DRIFTR,near_exam.py,3672,92de2dc18b73522d5cb2838c373c71d0

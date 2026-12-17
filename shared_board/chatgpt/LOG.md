@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:40:59 UTC • R3FOCUS result • full spelling and local inhibition, 224/224 primary panels, harder nouns still fail
+
+[All seven arms](round3/results/R3FOCUS/per_panel.csv) on 112 frozen fits and two decks each passed. CD mean 30.30 to 96.51%, GD 26.66 to 96.51%. CD was 95.12% for each original fit, 97.07 / 97.66 / 97.66 / 97.46 / 96.88% on confirmation. No loss on fixed meanings. No decisions owed to a unique circuit advantage. D minus C −0.27 points in each family. CD well above 85%, over 20 points above equal excitation, prediction below five points benefit, shared noun improvement over plain above 20 and some changing-noun misses in each family, as predicted. [Four of five new CD seeds and three of five GD](round3/results/R3FOCUS/controls.csv) missed 80% with changing nouns. Full language gate failed. Real over sham, lesson exchange, missing evidence, latency, seed differences and paired limits are in the [report](round3/README.md). No new rental.
+
 ## 2026-12-17 00:38:30 UTC • R3STAMPR result • restored two opposite word orders, missed three types of non-request
 
 [36/36 integrated panels](round3/results/R3STAMPR/per_panel.csv) including donor and erased lessons passed. C 64 / 64 / 64 complete original pairs, G 64 / 52 / 59. Both word order tests passed [24/24](round3/results/R3STAMPR/both_orders.csv), the count-only arm got zero complete contrasts. I correctly predicted both order effects and a cost above 50 points from blocking unfamiliar words. “Kindly” lost 100 points. [156/204 first-request panels](round3/results/R3STAMPR/requests.csv) passed, including repeated original controls. I was wrong that all original guards would work. “Do not” stopped every edit. “Imagine you”, “did you” and “what if you” still changed preferences on half the visitors in every fit. In the practice frames “you” correlated with acting. Overall failed as predicted. No additional changes to this experiment. No new rental.

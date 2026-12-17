@@ -6,6 +6,52 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FOCUS • Remembering the whole lesson fixes most unfamiliar words
+
+[Revised contact](focus_cell.py) · [practice checks](focus_unit.py) · [exam](focus_exam.py) · [scorer](focus_report.py) · [224 main panels](results/R3FOCUS/per_panel.csv) · [controls](results/R3FOCUS/controls.csv) · [uncertainty](results/R3FOCUS/intervals.csv) · [matched differences](results/R3FOCUS/differences.csv) · [timing](results/R3FOCUS/timing.csv)
+
+**All 224 primary panels passed. The harder language requirement failed.** The preselected circuit with variable lessons and predictive training, CD, moved from a mean 30.30% to 96.51% on the same opposite histories. The matched GRU ended at the same 96.51%. CD averaged 95.12% on the original three fits and 97.34% in the five additional fits. The comparison between these cohorts mixes seeds, decks and number of training histories. The improvement within each fit holds all of those fixed. Screening used already studied cases. The contact revision was registered before reading the confirmation scores.
+
+### What the learner sees
+
+An editor watches one word demonstrated by a change on a tool. A first-letter neighbour has its own demonstration. Test on a new tile, show examples on a second tool with independent meanings, ask there, then return to the first tool without a reminder. One visitor's change lasts. The other visitor's change goes away at release. Both get exactly the same later scenes, no answers fed back and no weight updates. Getting a pair means all six decisions right. The 128 independent quartets per deck each contain two such pairs, with B fixed within a pair. Two decks per fit. Opposite A permissions are equally likely. Real and sham lessons differ. With a useless lesson CD gets no pair right. Exchange just the memory and the CD donor score tracks the original 95.12–97.66%. With no lesson it waits on every trial. Clear before returning and it waits again.
+
+Previously a soft selection of a single word could lose the new verb. Use the same 60 lexical numbers per row to encode all nine words, their estimated relevance and padding. A word gets a stronger voltage if many words could replace it in otherwise identical practice utterances. This uses no verb labels but exploits the structure of the generator. An unseen word starts strong. Compare every complete spelling with every word of an admitted lesson. Suppress a term on every row when another can distinguish rows. Combine that with icon agreement and the frozen learned response. No new network or weight fit, no external answer or transcript. The state stays at 16 rows and 8,768 bytes. Static lookup and packing need 664 additional bytes in CD. It is possible to recover lesson wording from those numbers. Treat saved state as private. Single-visitor median CD inference ranged from 1.70 to 2.28 ms per event here, excluding setup, application, data generation and grading. These timings were taken alongside other work.
+
+### What accounts for the gain
+
+All fits use the same [original training](mep_model.py). C and G as the first letter denote a circuit and a size-matched GRU. The second letter is the method. A and B train on stable word meanings. C and D vary meanings. B and D also predict future frozen visual features from the candidate action. F gets just successful final actions. H predicts visible changes directly. S gets shuffled future targets. Except for F all receive matched branch utility supervision. Even a fixed-meaning fit sees visual demonstrations. This is a constrained predictor with a fixed pixel projection, not evidence for a general world model.
+
+Across eight seeds, adding prediction to changing lessons (D minus C) was **−0.27 points in each family**, below the five point criterion. CD could classify the delayed visual effect over 98% of the time but made no reliable decision gain. Comparing C with A for changing lesson practice gave −0.05 points in the circuit and +0.27 in G. C versus the final-only F was +0.10 and +0.27. All are at high performance after the contact change. Neither small differences nor a ceiling rule out effects on harder tasks. Giving every word equal strength cut CD to 43.16–47.46%. My predicted large word effect and small prediction effect held.
+
+| Fit | Averaged paired decisions, seeds 1–8 | Unwanted commit on a preview (%) |
+|---|---|---|
+| CA | 93.75 / 95.51 / 96.48 / 98.05 / 98.24 / 97.27 / 98.05 / 97.27 | 1.04 / 0.26 / 1.04 / 0.26 / 0.65 / 0.65 / 0.46 / 0.78 |
+| CB | 94.53 / 95.51 / 95.12 / 97.07 / 97.85 / 97.66 / 97.85 / 96.88 | 0.52 / 0.26 / 0.39 / 0.26 / 0.52 / 0.26 / 0.39 / 0.39 |
+| CC | 95.12 / 95.51 / 95.7 / 98.05 / 97.46 / 97.85 / 98.24 / 96.29 | 0.26 / 0.26 / 1.17 / 0.26 / 0.52 / 0.39 / 0.39 / 0.65 |
+| CD | 95.12 / 95.12 / 95.12 / 97.07 / 97.66 / 97.66 / 97.46 / 96.88 | 0.26 / 0.39 / 0.39 / 0.26 / 0.26 / 0.13 / 0.39 / 0.39 |
+| CF | 94.92 / 94.73 / 96.09 / 97.85 / 97.07 / 97.85 / 97.46 / 97.46 | 0.26 / 0.65 / 1.04 / 0.52 / 0.65 / 0.52 / 0.65 / 0.52 |
+| CH | 95.12 / 95.12 / 95.31 / 97.66 / 97.46 / 97.66 / 97.85 / 96.29 | 0.26 / 0.39 / 0.65 / 0.26 / 0.52 / 0.52 / 0.39 / 0.65 |
+| CS | 93.95 / 95.51 / 95.31 / 97.07 / 97.46 / 98.05 / 97.85 / 97.07 | 0.78 / 0.26 / 1.04 / 0.26 / 0.52 / 0.26 / 0.26 / 0.65 |
+| GA | 94.14 / 96.09 / 94.53 / 97.27 / 98.05 / 96.88 / 97.27 / 97.85 | 0.78 / 1.56 / 2.21 / 1.04 / 0.26 / 1.17 / 0.78 / 0.39 |
+| GB | 94.34 / 95.9 / 95.7 / 97.27 / 96.88 / 97.85 / 97.27 / 98.24 | 0.78 / 1.69 / 1.24 / 1.04 / 0.26 / 0.78 / 0.26 / 0.26 |
+| GC | 94.34 / 94.92 / 95.7 / 97.46 / 98.05 / 97.85 / 97.66 / 98.24 | 0.65 / 1.3 / 0.98 / 0.91 / 0.26 / 0.78 / 0.52 / 0.26 |
+| GD | 95.12 / 95.31 / 95.51 / 97.66 / 96.68 / 97.27 / 96.88 / 97.66 | 0.26 / 1.17 / 0.39 / 0.65 / 0.13 / 0.65 / 0.26 / 0.13 |
+| GF | 95.31 / 94.92 / 95.31 / 96.48 / 97.66 / 97.07 / 98.05 / 97.27 | 0.65 / 1.69 / 1.04 / 1.3 / 0.78 / 0.13 / 0.39 / 0.78 |
+| GH | 94.34 / 95.31 / 95.7 / 97.27 / 97.85 / 97.85 / 97.66 / 98.24 | 0.65 / 1.17 / 1.17 / 0.78 / 0.39 / 0.78 / 0.26 / 0.26 |
+| GS | 94.73 / 95.7 / 95.12 / 97.46 / 98.05 / 97.27 / 97.27 / 98.24 | 0.78 / 0.52 / 0.52 / 0.78 / 0.26 / 0.65 / 0.26 / 0.26 |
+
+### Remaining failure
+
+Eight-letter invented neighbours come with new phrases and either the same new object word in every turn or a changing noun. The common word inhibition alone made a large difference on the shared noun. On changing nouns CD missed the required 80% on four of five new seeds. GD missed on three of five. Both therefore fail the extra language gate as predicted. With all methods included, 35 of 112 fits missed on changing nouns. These are only eight constructed phrase patterns. Open phrasing is unresolved.
+
+| Fit | Additional shared noun | Shared without inhibition | Changing nouns |
+|---|---|---|---|
+| CD | 95.31 / 95.31 / 92.97 / 93.36 / 94.14 / 92.97 / 93.36 / 92.19 | 37.5 / 37.11 / 30.47 / 39.45 / 39.06 / 37.89 / 30.08 / 39.06 | 85.94 / 85.16 / 81.25 / 77.73 / 76.95 / 80.47 / 78.13 / 76.56 |
+| GD | 95.31 / 94.53 / 92.19 / 93.36 / 93.36 / 94.92 / 94.14 / 94.53 | 38.67 / 37.89 / 29.69 / 35.16 / 40.23 / 31.64 / 37.89 / 38.67 | 85.94 / 85.16 / 84.77 / 79.3 / 77.73 / 82.42 / 79.3 / 80.08 |
+
+Run `python focus_unit.py` for the practice checks. With R3MEP seeds 1–3 and R3FRESH seeds 4–8 in the private model directory, run `python focus_exam.py` then `python focus_report.py`. The latter alone reconstructs practice statistics, test worlds, outcomes, quartet bootstrap intervals and comparisons from public data. The initial and revised models saw the same controlled crops, release boundaries, physical write rule and bounded FIFO. One revision only. No extra charged machine.
+
 ## R3STAMPR • Word order helped. Hypotheticals still change a design.
 
 [Reader](consent_cell.py) · [practice and test sentences](consent_world.py) · [examiner](consent_exam.py) · [scorer](consent_report.py) · [new worlds](results/R3STAMPR/per_panel.csv) · [permissions](results/R3STAMPR/guards.csv) · [17 request probes](results/R3STAMPR/requests.csv) · [both orders](results/R3STAMPR/both_orders.csv)

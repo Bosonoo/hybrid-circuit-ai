@@ -8,6 +8,28 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FINDR • Thirty nearby sketches let the circuit recognize both copies, with a cost
+
+[Registered comparisons](results/R3FINDR/differences.csv) · [All panels](results/R3FINDR/per_panel.csv) · [Projection and margin](nearby_cell.py)
+
+**35/48 primary panels passed. The three-point preservation test failed.** For every single- and double-target primary case all six readers now landed on the unique picture or asked and followed both possible replies. Every earlier structured report and graph check was correct. No early movement on a duplicate even under the soft diagnostic. But the relative contact sometimes saw a match on an empty request. Do not use this as authorization to act on the desktop.
+
+Complete histories out of 192 in fit order 1 / 2 / 3 on the same fresh screens, with weights and six-look traces held fixed. The extra row uses the previously troublesome bicubic change. Soft is a new whole-screen blur.
+
+| Condition | C prior | C relative | G prior | G relative |
+|---|---|---|---|---|
+| plain | 192 / 192 / 192 | 186 / 184 / 184 | 192 / 192 / 192 | 186 / 184 / 184 |
+| mixed | 192 / 192 / 192 | 190 / 190 / 190 | 192 / 192 / 192 | 190 / 188 / 190 |
+| nearest | 192 / 192 / 192 | 184 / 184 / 184 | 192 / 192 / 192 | 184 / 184 / 184 |
+| extra | 92 / 116 / 120 | 188 / 188 / 190 | 134 / 112 / 126 | 188 / 186 / 190 |
+| soft | 2 / 18 / 10 | 184 / 142 / 172 | 10 / 16 / 16 | 172 / 164 / 174 |
+
+Change one pen height at a time. Use the same projection and optics as before, then check whether the original sketch or a neighbour better predicts the observed crop. For normalized predictions p, h and measured z the signed evidence is 2(p−h)·z / ‖p−h‖². Use the least favourable of 30 comparisons and retain a loose raw similarity limit. Very distant hypotheses and simply loosening the check performed poorly. On bicubic the local alternatives beat both controls by at least 89.58 complete points and the prior by 25 to 50. All runs achieved at least 96.88% correct withholding there on average, but one GRU panel fell short.
+
+The previous conditions lost up to 8.33 complete points on a panel. Each circuit offered unwanted motion on 8/192 absent nearest requests versus zero before. On the new softened images C2 gave the required still response on only 73.96% of absent requests. It offered motion on 3.13% and sometimes asked an unnecessary question. I had expected fewer errors. On the softer images the explicit comparator achieved 184/192 complete in all six fits. The learned policies did worse in five of six.
+
+No new fitting. Each fit still has one 124,208-byte state, the same clipped score inputs to a previously learned decision, four reply contacts, and the earlier assumptions, labels and hand controls. Additional computation for 30 local contrasts at each gaze. Temporary perturbations to pen heights have supplied structure, use no further samples and never change the stored image or live history. Gains shared by circuit and GRU. At most two valid copies on the same static screen.
+
 ## R3FIND • When two pictures match, wait for the answer
 
 [Full histories and controls](results/R3FIND/per_panel.csv) · [Differences](results/R3FIND/differences.csv) · [Visual decisions](find_cell.py) · [Reward calculation](find_fit.py) · [Test screens](find_world.py)

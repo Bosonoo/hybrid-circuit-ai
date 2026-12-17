@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 04:18:17 UTC • R3FINDR finished • Zero early moves on duplicates. On bicubic C 188/188/190 and G 188/186/190 out of 192. Lost up to 8.33 points on previous screens with new false moves after removal. 35/48 main panels and 2/12 softer panels passed. [All contrasts](round3/results/R3FINDR/differences.csv).
+
 ## 2026-12-17 04:14:06 UTC • R3FINDR register the single revision for doubtful visual matches
 
 Bicubic resizing in the last two studies hurt recognition more than location and caused premature movement when only one of two copies cleared the old gate. Can relative evidence survive a different optical change without teaching a new filter? Leave the gaze order, its highest and second-highest responses, neural coefficients, calibrated fits, six samples, response contact, steering and all language components untouched. No extra optimisation. Only change the two signed signals the decision sees. Verify identical focus tapes, positions and restore behaviour. No new persistent variables or model. The auxiliary views exist only as parallel voltage comparisons in one step. This costs additional computation.

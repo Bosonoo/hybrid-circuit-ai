@@ -44,6 +44,15 @@ def architecture(stage):
     if stage in ("rehearse_detail","rehearse_still"):
         from combine import Detail,Still
         return Detail if stage=="rehearse_detail" else Still
+    if stage=="rehearse_barrier":
+        from barrier import Barrier
+        return Barrier
+    if stage=="rehearse_bearing":
+        from bearing import Bearing
+        return Bearing
+    if stage=="rehearse_pen":
+        from pen import Pen
+        return Pen
     if stage=="rehearse_turn":
         from turn import Turn
         return Turn

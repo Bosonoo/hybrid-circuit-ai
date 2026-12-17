@@ -138,6 +138,15 @@ def one(base,verify):
     m=load(base/"influence.json")
     if m:
         print("   practice replay",m["passed"],"gap",max(m["gap"].values()),"eight largest",m["summary"]["top8"])
+    latest=tail(base/"observations.jsonl")
+    if latest and "targets" in latest:
+        print("   ink practice through group",latest["group"]+1,"latest held samples",latest["targets"])
+    for f in sorted(base.glob("veil_*.json")):
+        data=load(f)
+        if "paired" in data:
+            z=data["paired"]
+            print("  ",f.stem,"hidden",data["covered"],"whole twins/denied presses",
+                  z["clean"],z["neg"],"of",z["n"],"any device on all four",z["any_input"])
     for f in sorted(base.glob("ink_*.json")):
         data=load(f)
         if "board" in data:

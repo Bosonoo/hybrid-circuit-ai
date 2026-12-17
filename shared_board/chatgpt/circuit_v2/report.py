@@ -348,13 +348,37 @@ def live_lessons():
 
 
 def instructions():
+    paths=[]
+    for path in sorted(DATA.glob("v2*/observations.jsonl")):
+        if not path.parent.name.startswith(("v2pen","v2bearing","v2glide")):
+            continue
+        summary=path.parent/"summary.json"
+        if not summary.exists():
+            continue
+        d=read(summary.relative_to(DATA).as_posix())
+        obs=read(path.relative_to(DATA).as_posix(),True)
+        if "exposure" not in d or not obs or "targets" not in obs[0]:
+            continue
+        paths.append(dict(run=path.parent.name,**subset(d,"seed stage verified checkpoint fitted step n episodes layouts per_stream exposure elapsed seconds reused usd"),
+             **{"total_"+k:sum(r[k] for r in obs) for k in ("exact","targets","watch","held","proposed","blocked","other","ink")},
+             **{phase+"_"+k:d[phase][k] for phase in ("first","last") for k in ("loss","mean_angle","over10")}))
+    if paths:
+        output("pen.csv",paths)
+    apertures=[]
+    for path in sorted(DATA.glob("v2*/veil_*.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        if "paired" in d:
+            apertures.append(dict(run=path.parent.name,**subset(d,"seed origin layouts covered at"),**d["paired"],
+                    **subset(d["summary"],"read complete effects wrong wrong_applied held_after")))
+    if apertures:
+        output("veil.csv",apertures)
     lines=[]
     for path in sorted(DATA.glob("v2*/ink_*.json")):
         d=read(path.relative_to(DATA).as_posix())
         if "board" not in d or not isinstance(d.get("summary"),dict):
             continue
         for key,row in d["summary"].items():
-            aux=dict(run=path.parent.name,kind=key,**subset(d,"origin seed layouts ticks board"))
+            aux=dict(run=path.parent.name,kind=key,**subset(d,"origin seed layouts ticks board fixed"))
             aux.update({k:x for k,x in row.items() if not isinstance(x,dict)})
             aux.update({"mean_"+k:x for k,x in row["mean"].items()})
             aux.update({"first_"+k:x for k,x in row["first"].items()})

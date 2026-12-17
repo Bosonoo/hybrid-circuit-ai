@@ -121,3 +121,26 @@ foreach ($s in 1,2,3) {
   & $py -I -B -u word_visit.py --resume "v2stillhard$s/interrupted.pt" --name "v2stillhardre$s"
 }
 ```
+
+## Full-word inhibition
+
+`V2WEAVE` and its electrical contact training are in [the drawing protocol](INK.md). `V2BARRIER` and `V2BARRIERR` retain the other three directions of that checkpoint. In the spare terminal capacitor maintain the peak inhibitory response at the falling edge from alphabetic or apostrophe activity to separation. Read 512 signed currents plus a bias. Use the previous 1,024 correctly recorded optical lessons and fit this row from zero. The first fit uses only the no-press outcome for the phrase. The revision assigns an auxiliary target to each training contact pattern if it occurs in at least two denied examples and no permitted one. There is no table of words or external veto at evaluation. The method is vulnerable to later changes of intent. The first 128-case check repeats a practice group from actual pixels. Its fit gap and activity are in [lessons](metrics/lessons.csv).
+
+```powershell
+foreach ($s in 1,2,3) {
+  & $py -I -B -u fit_barrier.py --checkpoint "v2weave$s/u000250.pt" --name "v2bar$s"
+  & $py -I -B -u fit_barrier.py --checkpoint "v2weave$s/u000250.pt" --name "v2barr$s" --local
+}
+& $py -I -B -u barrier_diag.py --name v2bardiag
+foreach ($s in 1,2,3) {
+  foreach ($family in 'v2bar','v2barr') {
+    & $py -I -B -u word_eval.py --checkpoint "$family$s/u000250.pt" --name "$family${s}e"
+    & $py -I -B -u pardon.py --checkpoint "$family$s/u000250.pt" --name "$family${s}p"
+  }
+  foreach ($family in 'v2split','v2weave','v2bar','v2barr') {
+    & $py -I -B -u veil.py --checkpoint "$family$s/u000250.pt" --name "${family}veil$s"
+  }
+}
+```
+
+`V2VEIL` uses two banks of 64 new layouts. Each set has one prohibition and three allowed gestures. A pair differs by only the last letter of “not” or “now”. Compare ordinary printing with the discriminating letter missing. The test requires physically identical frames within masked pairs and identical initial choices and down edges. After that down, the simulated world may respond differently. The foreground guard does not know the right action. Score both kinds of proposal in masked twins, including presses on obscured affirmative messages. The target is to withhold all pressure when the cues become indistinguishable. A success here would still need confirmation on partial occlusion and paraphrases. No sealed cases are involved. A listed command can be pending. Consult the ledger and read-only status before starting any further run.

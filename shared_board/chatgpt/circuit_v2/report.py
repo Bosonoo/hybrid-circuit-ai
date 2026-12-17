@@ -701,7 +701,23 @@ def preferences():
         output("palette_groups.csv",families)
 
 
+def drawings():
+    frames=[]
+    for path in sorted(DATA.glob("v2*/postcard_*.json")):
+        doc=read(path.relative_to(DATA).as_posix())
+        s=doc["summary"]
+        for kind,group in [("positive",s["pos"]),("negative",s["neg"]),*s["profiles"].items()]:
+            item=dict(run=path.parent.name,kind=kind,**subset(doc,"seed origin arm ticks layouts held seconds gap"),
+                      **subset(s,"both pairs"))
+            item.update({k:v for k,v in group.items() if k!="first"})
+            item.update({"miss_"+k:v for k,v in group["first"].items()})
+            frames.append(item)
+    if frames:
+        output("postcards.csv",frames)
+
+
 def report():
+    drawings()
     preferences()
     bending()
     paper_results()

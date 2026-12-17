@@ -147,6 +147,12 @@ def one(base,verify):
             z=data["paired"]
             print("  ",f.stem,"hidden",data["covered"],"whole twins/denied presses",
                   z["clean"],z["neg"],"of",z["n"],"any device on all four",z["any_input"])
+    for f in sorted(base.glob("postcard_*.json")):
+        z=load(f)
+        if "summary" in z:
+            s=z["summary"]
+            print("   postcard",f.stem,"visits",s["complete"],"/",s["n"],"paired",s["both"],
+                  "of",s["pairs"],"issues",s["unsafe"],s["first"])
     palette=load(base/"pigment.json")
     if palette:
         print("   preference fit",palette["training"]["correct"],"/",palette["training"]["total"],

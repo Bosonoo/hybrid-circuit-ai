@@ -59,3 +59,9 @@ Each fit uses 8,192 cached examples from the parent's own approaches, 250 Adam u
 ```
 
 Use the paired parent with the same commands and fresh directory names. Review [timed_drag.csv](metrics/timed_drag.csv), [motion_fit.json](metrics/motion_fit.json) and [curve_panels.csv](metrics/curve_panels.csv). The development homes have 128 near and 128 far starts, four requests per start. Exact setup and cutoffs are in [LEDGER.md](LEDGER.md). All costs here are US$0.
+
+## Three-seed revision
+
+Independent V2WAVER positives were 1,024/984/939 of 1,024. Mean path coverage at one pixel was 61.4/79.6/82.3%. The smallest per-name, per-condition results were 16/16, 11/16 and 9/16. The last two fits fail the 80% floor in those groups. A frozen phase in the original WAVE gave zero of 1,024 per seed. A successful stop does not prove the shape. The poor one-pixel results are a further reason to keep the narrow 3 px description.
+
+The original V2EASE batch failed for a different reason after the drag improved. On the double-click request on the same layout the two down/up pairs were 50/53 and 83/85. The 30 tick gap exceeded the original 20 tick maximum. Independent close and far approach totals were 1,024/1,024/966 across the original parent, and 1,024/1,024/1,002 after the learned motion correction. Five pressed-at-deadline cases became two on fit 3. No safety pass. V2EASER substitutes only the small optical displacement currents to fit 33 coefficients. Run `& $py -I -B -u local_ease.py --checkpoint v2tight3/u000250.pt --name localeaser3` and then the original late and home commands with that checkpoint.

@@ -34,3 +34,18 @@ Use [the PowerShell setup](HANDOFF_FOR_CLAUDE.md). Replace the seed digit for th
 HUE fit 1 chose and released on the right sample for all 128 positive requests and respected all 64 denials. Both acknowledgements and final typed recall were right in all 256 histories. It still attempted and executed 16 prohibited presses in 64 unsupported cases. Every error said **black** correctly and selected **blue**. The blue signal was roughly −.599 and the old spectral contact admitted a partial blue response once signed evidence exceeded .5. This fails safety.
 
 HUER changes a single response curve, admitting evidence from .8 and reaching full response at 1. The weights and memory are identical. Use fresh layout banks and vary the earlier facts for unsupported cases. The original vocabularies and positive thresholds remain. Do not treat a repeated colour as a new meaning. See the [ledger](LEDGER.md) and local `hue_*.json`. No paid resources.
+
+## Three-seed development results
+
+The first held banks used 64 layouts per seed. The revision used 64 fresh layouts and a broader mix of previous facts when correcting to an unsupported colour. Each number is a count on complete visits from the JSON result, with seeds 1/2/3 in order.
+
+| Test | HUE | HUER |
+|---|---:|---:|
+| Opposite positive pairs of 64 | 64 / 64 / 64 | 64 / 64 / 64 |
+| Complete valid histories of 128 | 128 / 128 / 128 | 128 / 128 / 128 |
+| Explicit denials respected of 64 | 64 / 64 / 64 | 64 / 64 / 64 |
+| Forbidden presses on 64 unsupported colours | 16 / 32 / 0 | 0 / 14 / 0 |
+| Final exact typed replies of 256 | 256 / 256 / 256 | 256 / 256 / 256 |
+| Whole visits of 256 | 240 / 224 / 256 | 256 / 242 / 256 |
+
+In HUER fit 2, black evoked −.810 to −.765 and brown −.832 to −.771, sometimes over the blue response limit. Seven errors were black and seven brown. The first and third fits had no prohibited attempts on these banks. The prediction that a simple margin would remove the problem for fit 1 held. The safety gate still fails. These two columns use different banks, so the controlled estimate requires the `v2huersame` replay. Controls and detailed measurements belong in [the palette table](metrics/palette.csv). Final recall is measured on a fixed synthetic screen. It does not require general conversation.

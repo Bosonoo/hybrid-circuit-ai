@@ -51,6 +51,14 @@ def visits(m,i,level="integration"):
 
 
 def plan():
+    for arm in ("base","resume","grey","swapped"):
+        for i in (1,2,3):
+            label="v2card"+arm+str(i)
+            if arm=="resume":
+                yield Check("postcard",label,"postcard",f"v2cardbase{i}/interrupted.pt","","replay.json",1)
+            else:
+                args="--arm "+arm+(" --save" if arm=="base" else "")
+                yield Check("postcard",label,"postcard",fitted("v2huer",i),args,"postcard_*.json",2)
     for i in (1,2,3):
         yield Check("palette","v2huer"+str(i),"hue_margin",fitted("v2hue",i),"","margin.json",1)
         yield Check("safety","v2easer"+str(i),"local_ease",fitted("v2tight",i),"","motion_fit.json",1)

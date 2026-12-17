@@ -141,6 +141,41 @@
  },
  {
   "after": {
+   "correct": 7048,
+   "gate_mean": 0.03253385052084923,
+   "on": 52,
+   "pointing": 169,
+   "ready": 169,
+   "rmse": 0.05808297544717789
+  },
+  "before": {
+   "correct": 6736,
+   "gate_mean": 0.03253385052084923,
+   "on": 0,
+   "pointing": 0,
+   "ready": 169,
+   "rmse": 0.15407539904117584
+  },
+  "checkpoint": "v2easer2/u000250.pt",
+  "coefficients": 33,
+  "digest": "649ad6a43f6ab68ffa6302a981972b33a837b2b3fa2d7d724baa3f1ea1aa3400",
+  "elapsed": 26.149060700001428,
+  "layouts": 512,
+  "observations_reused": true,
+  "parent": "v2tight2/u000250.pt",
+  "patterns": 8192,
+  "per_stream": 128,
+  "raw": 0,
+  "run": "v2easer2",
+  "samples": 8192,
+  "seed": 2,
+  "sha256": "b56ddf2aa85e3287c3e204d539112f8b0aabfabc9d609ec18cdb9b4ad29c1f20",
+  "updates": 250,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "after": {
    "correct": 6931,
    "gate_mean": 0.03139380365610123,
    "on": 44,

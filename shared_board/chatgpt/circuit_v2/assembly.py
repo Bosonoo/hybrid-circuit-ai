@@ -29,6 +29,9 @@ def architecture(stage):
     if stage=="rehearse_bipolar":
         from focus import Bipolar
         return Bipolar
+    if stage=="rehearse_page":
+        from page import Page
+        return Page
     if stage=="tap":
         return terminal.Terminal
     if stage.startswith("rehearse_") and stage[9:] in ARMS:

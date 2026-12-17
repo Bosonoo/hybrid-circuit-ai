@@ -62,7 +62,7 @@ def transitions(base,verify):
 
 def one(base,verify):
     current=tail(base/"steps.jsonl")
-    info=load(base/"settings.json") or load(base/"setup.json")
+    info=load(base/"settings.json") or load(base/"setup.json") or load(base/"calibration.json")
     cfg=info.get("config",{})
     finished=load(base/"summary.json")
     latest=transitions(base,verify)
@@ -106,6 +106,21 @@ def one(base,verify):
             print("  ",f.name,"complete",z["complete"],"of",z["n"],
                   "text exact",z["copied"],"inactive",z["attempted_while_inactive"],
                   "executed",z["wrong_field"],"stuck",z["stuck"],"pass",z["pass"])
+    for f in sorted(base.glob("page_*.json")):
+        z=load(f).get("summary",{})
+        if "turns" in z:
+            u=z["turns"][-1]
+            print("  ",f.name,"complete",z["complete"],"of",z["n"],"last read/intended/typed",
+                   u["seen"],u["internal"],u["typed"],"wrong",u["wrong"],"pass",z["passed"])
+    for f in sorted(base.glob("visit_*.json")):
+        z=load(f).get("summary",{})
+        if "language" in z:
+            u=z["language"]["turns"][-1]
+            print("  ",f.name,"complete",z["complete"],"of",z["n"],"hand misses",z["failed_hand"],
+                  "final read/typed",u["seen"],u["typed"],"pass",z["passed"])
+    r=load(base/"replay.json")
+    if r:
+        print("   replay passed",r.get("passed",r.get("exact")),"events",r.get("events_exact","see fields"))
     t=tail(base/"progress.jsonl")
     if t and "i" in t:
         print("   simulated",t["i"]+1,"intervals of 125 ticks")

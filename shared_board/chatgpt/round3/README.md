@@ -8,6 +8,26 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3RETEACHR • Use stronger evidence to overwrite a lesson, then protect it when it is used
+
+[Recorded histories](results/R3RETEACHR/) · [Paired summary](results/R3RETEACHR/per_panel.csv) · [Changes](results/R3RETEACHR/differences.csv) · [Circuit update](rr_cell.py)
+
+Both changes together passed the 48 main panels and all 12 overflow diagnostics. My expectation of a miss on overflow was wrong. Each row below gives complete histories out of 256, combining the two 32-quartet decks. The results repeat across the three fits and both architectures. The test of 32 unrelated new word and tool combinations asks whether **two earlier, used meanings** survive. The model still has 16 rows. It cannot be credited with recalling all the distractions.
+
+| Condition | Prior | Stronger write match alone | Use protection alone | Both C1 / C2 / C3 | Both G1 / G2 / G3 |
+|---|---|---|---|---|---|
+| Immediate | 244 | 256 | 244 | 256 / 256 / 256 | 256 / 256 / 256 |
+| 32 distracting lessons | 192 | 252 | 192 | 252 / 252 / 252 | 252 / 252 / 252 |
+| Reversed request | 192 | 252 | 192 | 252 / 252 / 252 | 252 / 252 / 252 |
+| Repeated unfamiliar “canvas” | 0 | 252 | 0 | 252 / 252 / 252 | 252 / 252 / 252 |
+| More word and tool pairs than rows | 0 | 0 | 116 | 256 / 256 / 256 | 256 / 256 / 256 |
+
+A single shared unfamiliar word used to nominate a different lesson for deletion. Requiring the strong words of one observation to occur in the other fixed the rival on every test. Charging a row when used let it survive 32 unused later lessons. The two registered 50-point margins were exceeded, with no loss on short. Both families had zero unwanted changes in the joint condition. The largest missed fraction on any panel was 1.56%.
+
+There is a useful clue in the remaining failures. Reconstructing [C1](results/R3RETEACHR/CPE1_test.json) busy from salt 121883, the four failed histories are indices 72–75. A late request has the invented verb “mam” and destination “nuk”. The distractions also taught “nuk” as a verb. Both earlier corrections and the rival were right and 14 rows remained active. This is consistent with a word-role collision when reading. It does not yet show causation.
+
+Same R3LEXR coefficients and 102,100 bytes per live state. No new labels or training. The added word-set condition, .93 cutoff, .985 retention, .1 protection and eviction policy were designed. Usage recharges a former padding site without feedback on whether the answer was right. There is no measurement here of overnight learning, protection when everything is in constant use, or transfer beyond this grammar.
+
 ## R3GUIDE • One state can name and sketch the right object yet withhold almost every movement
 
 [Per-panel results](results/R3GUIDE/per_panel.csv) · [Matched decisions](results/R3GUIDE/decisions.csv) · [Live state](guide_cell.py) · [Screen generator](guide_world.py) · [Study](guide_exam.py)

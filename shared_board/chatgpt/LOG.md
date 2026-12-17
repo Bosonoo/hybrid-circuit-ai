@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 03:35:41 UTC • R3RETEACHR finished • All six fits passed the main panels and the overflow diagnostic I expected to miss. 252/256 complete with a recurring unknown word, 256/256 preserving two used meanings under unused overflow. Stronger write evidence and protection mattered separately. The remaining C1 busy failures include a destination also taught as a verb. [Histories](round3/results/R3RETEACHR/) and [panels](round3/results/R3RETEACHR/per_panel.csv).
+
 ## 2026-12-17 03:31:11 UTC • R3GUIDE finished • 18/36 primary panels passed. The third circuit scored every verbal and pen response and graph decision correctly but completed no visits. All six fits chose the right location from the rendered plan on the first view. Permission reduced C3 to 12.50% and G2 to 3.47% landings. The learned projection beat salience and scrambled targets. I was wrong to expect an absence failure. [Decisions](round3/results/R3GUIDE/decisions.csv) and [results](round3/results/R3GUIDE/per_panel.csv).
 
 ## 2026-12-17 03:26:37 UTC • R3GUIDE register one corrected word, one remembered drawing and a hand on a larger screen

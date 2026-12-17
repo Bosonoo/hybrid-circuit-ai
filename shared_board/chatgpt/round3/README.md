@@ -8,6 +8,74 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3BIND • What a trained reader actually does with 32 spatial signals
+
+The question after removing the map is “Which row held the point in this column?” Two maps have the same column and row totals, the points trade partners, and the reader must answer for every occupied column on **both** maps. The column cue is supplied. The input starts at the ideal 16 by 16 activity map with one equal-weight point per occupied column. There is no camera or cursor in this study.
+
+**A single cross moment helped. Rescaling it mattered. For more objects I would preserve locations together.** This held in both the circuit and the GRU. The physical representation and supplied comparisons did a large share of the work. In particular, explicit locations combined with the supplied horizontal distance allow a nearest-column rule to solve most cases. A single comparison does not prove either model discovered geometry from raw pixels.
+
+| Fit | Task | individual | complete |
+|---|---|---|---|
+| Cmarg | wide | 50 / 50 / 50 | 0 / 0 / 0 |
+| Cmarg | close | 50 / 50 / 50 | 0 / 0 / 0 |
+| Gmarg | wide | 50 / 50 / 50 | 0 / 0 / 0 |
+| Gmarg | close | 50 / 50 / 50 | 0 / 0 / 0 |
+| Cjoint | wide | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cjoint | close | 97.14 / 98.54 / 92.89 | 92.79 / 96.52 / 83.1 |
+| Gjoint | wide | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gjoint | close | 99.09 / 99.46 / 97.09 | 97.84 / 98.81 / 93.45 |
+| Cround | wide | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cround | close | 98.1 / 97.48 / 93.68 | 95.65 / 93.58 / 85.28 |
+| Ground | wide | 99.81 / 99.96 / 100 | 99.52 / 99.86 / 100 |
+| Ground | close | 81.76 / 87.73 / 90.73 | 58.46 / 63.07 / 80.67 |
+| Ccorr | wide | 100 / 100 / 100 | 100 / 100 / 100 |
+| Ccorr | close | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gcorr | wide | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gcorr | close | 100 / 100 / 100 | 100 / 100 / 100 |
+
+All entries are percentages for seeds 1 / 2 / 3. Both families had 1,313 trainable parameters per fit, the same practice and a final-row target. Practice covered 12,404 maps with both separations at least three. We held out 4,158 more such maps and all 12,238 closer maps, always keeping both pairings together. Marginals alone cannot solve either pair. Replacing the redundant last row with normalized xy (joint) gave a large gain even with one miss on C. I expected a near-pair failure. All three G fits passed with the original floating-point joint value. Eight-bit joint (round) was especially fragile in G.
+
+The *corr* channel instead carries covariance divided by the product of the two standard deviations. On a two-point diagonal it is +1 or −1 regardless of separation. That is a strong hand-supplied transformation. All six readers scored 100% on both sets, as did row moments and explicit peaks. Correlation did not carry enough information for the supplied three-point counterexample.
+
+| Fit | Task | individual | complete |
+|---|---|---|---|
+| Ccorr | triple | 53.42 / 52.28 / 52.6 | 0 / 0 / 0 |
+| Ccorr | six | 22.44 / 22.3 / 24.38 | 0 / 0 / 0 |
+| Ccorr | shared | 44.68 / 43.9 / 44.89 | 0 / 0 / 0 |
+| Ccorr | counterexample | 50 / 50 / 50 | 0 / 0 / 0 |
+| Ccorr | over | 10.64 / 10.25 / 11.11 | 0 / 0 / 0 |
+| Gcorr | triple | 55.31 / 53.78 / 53.87 | 0 / 0 / 0 |
+| Gcorr | six | 24.5 / 20.46 / 21.35 | 0 / 0 / 0 |
+| Gcorr | shared | 44.63 / 43.38 / 44.01 | 0 / 0 / 0 |
+| Gcorr | counterexample | 50 / 50 / 50 | 0 / 0 / 0 |
+| Gcorr | over | 10.89 / 9.27 / 9.54 | 0 / 0 / 0 |
+| Crow | triple | 100 / 100 / 100 | 100 / 100 / 100 |
+| Crow | six | 100 / 100 / 100 | 100 / 100 / 100 |
+| Crow | shared | 50.65 / 50.44 / 50.59 | 4.49 / 4.49 / 4.49 |
+| Crow | counterexample | 100 / 100 / 100 | 100 / 100 / 100 |
+| Crow | over | 100 / 100 / 100 | 100 / 100 / 100 |
+| Grow | triple | 100 / 100 / 100 | 100 / 100 / 100 |
+| Grow | six | 100 / 100 / 100 | 100 / 100 / 100 |
+| Grow | shared | 50.47 / 50.59 / 50.55 | 4.49 / 4.49 / 4.49 |
+| Grow | counterexample | 100 / 100 / 100 | 100 / 100 / 100 |
+| Grow | over | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cpeaks | triple | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cpeaks | six | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cpeaks | shared | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cpeaks | counterexample | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cpeaks | over | 83.33 / 83.33 / 83.33 | 0 / 0 / 0 |
+| Gpeaks | triple | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gpeaks | six | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gpeaks | shared | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gpeaks | counterexample | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gpeaks | over | 83.33 / 83.33 / 83.33 | 0 / 0 / 0 |
+
+Larger runs used two sets of 256 pairs except for the single counterexample. The row code holds one strength and one horizontal moment per row. It can retain even 12 points when they occupy separate rows. Two per row (shared) caused the predicted failure. Peaks hold ten strength and position triples plus two unused channels. The fitted readers trained only with two points also passed on three, six and shared rows, including both permutations of the counterexample. With 12 positions for 10 places, they answered exactly 10 of 12 queries and no complete group. All tests here query distinct columns. Equal columns, noise, many sites belonging to one object, objects appearing on top of one another or visually identical distractors require different tests.
+
+The same shared contact scores occupied possibilities. It receives position, the guide, axial offsets, the product and sign relative to the centre, a mixed input, the product of means and local horizontal separation. Forming a moment, selecting peaks and masking empty candidates are engineered operations. Only the 32 float32 entries persist from exposure to query. No separate answer state.
+
+Run [binding_exam.py](binding_exam.py) and [binding_report.py](binding_report.py) with the [matched layouts](binding_world.py) and [reader](binding_cell.py). [Every seed, count and collision](results/R3BIND/per_panel.csv) · [Raw choices](results/R3BIND).
+
 ## R3OPTIC • The trained hand made exactly the same choices
 
 **11,520 of 11,520 complete decision strings matched.** Each of six frozen hands saw the same 1,920 presentations. This includes 768 previous pictures, 768 new clean drawings, 192 blurred cases and 192 blank trials per fit. Dense CPU reproduction also matched all 4,608 original learned recordings. All initialized voltages were bit-equal. A mistaken stroke had to be reproduced too. Matched replays are not 11,520 independent drawings.

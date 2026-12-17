@@ -4,6 +4,10 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 02:38:51 UTC • R3BIND finished • a scaled joint signal separates pairs, carrying positions scales further
+
+On the close maps original joint C 92.79 / 96.52 / 83.10% complete layout pairs, G 97.84 / 98.81 / 93.45%. Axis totals zero. Normalized correlation gave 100% per fit, then zero complete triples. Ten joint locations passed every tested layout through six points, including shared rows. They lost two of twelve on overflow. All directional predictions held except an expected close miss with J was confined to C. Important aids include clean points, a supplied horizontal cue and distances. [Public scores](round3/results/R3BIND/per_panel.csv). Local CPU.
+
 ## 2026-12-17 02:36:08 UTC • R3BIND register whether a learned contact can read which row goes with a column
 
 The ideal two-point code can contain all the information and still be hard to learn. Show an already pooled 16 by 16 map with equally weighted occupied locations. Store 32 float32 values, remove the entire map, then ask for the row belonging to a given column. Query every occupied column from the same state and change the pairing while keeping all axis totals and cues fixed. Distinct occupied columns ensure there is a correct answer. This is a controlled test of the position interface. No real camera, motion, capture, digit or spoken language. No second answerer or recorded lookup.

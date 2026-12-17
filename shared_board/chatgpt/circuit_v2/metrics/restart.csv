@@ -1,4 +1,5 @@
 run,ticks,histories,first_ten,events_exact,state_gap,tape_gap,passed,rng,exact,maximum,updates
+v2balancefullre1,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2decre1,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2decre2,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2decre3,142,128,0.0,True,0.0,0.0,True,0.0,,,
@@ -18,6 +19,7 @@ v2marginre3,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2phasere1,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2phasere2,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2phasere3,142,128,0.0,True,0.0,0.0,True,0.0,,,
+v2powerfullre1,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2shadere1,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2shadere2,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2shadere3,142,128,0.0,True,0.0,0.0,True,0.0,,,

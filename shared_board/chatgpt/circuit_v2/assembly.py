@@ -41,6 +41,15 @@ def architecture(stage):
     if stage=="rehearse_echo":
         from optical_links import Echo
         return Echo
+    if stage=="rehearse_rise":
+        from rise import Rise
+        return Rise
+    if stage=="rehearse_split":
+        from inhibit import Separate
+        return Separate
+    if stage=="rehearse_local":
+        from inhibit import Local
+        return Local
     if stage=="rehearse_power":
         from word_power import Evidence
         return Evidence

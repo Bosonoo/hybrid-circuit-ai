@@ -76,3 +76,35 @@ foreach ($s in 1,2,3) {
 ```
 
 The strength of the two most responsive optical contacts determines the contribution of temporary links. When those strengths are equal the already learned visual reader gets the remaining light. There is no rule about specific characters.
+
+## Pressure at an unsafe speed
+
+The original GPU failures in Fresh were absent in CPU replay. Border repeated both. These differences reinforce the requirement to use the saved device and exact checkpoint for reproducing an incident. The complete time series of diagnostic values are in [the incident table](metrics/incidents.csv). No diagnostic field is sent to the controller.
+
+```powershell
+foreach ($device in 'cpu','cuda') {
+  $tag=if ($device -eq 'cpu') {'v2boundary'} else {'v2boundaryg'}
+  & $py -I -B -u scope_pressure.py --name "${tag}f2" --device $device --checkpoint v2fresh2/u000032.pt --cases 'full,7240033,190' 'full,7240033,776' 'full,7120033,1960'
+  & $py -I -B -u scope_pressure.py --name "${tag}b2" --device $device --checkpoint v2border2/u000032.pt --cases 'full,7240033,349' 'full,7360033,268'
+}
+```
+
+V2RISE uses V2COINCIDENCE as its parent. The old hand acts in a new practice block. A two-parameter logistic contact is fitted from the existing four-frame stability target. It attenuates left-button acquisition while the hand is unsettled. It cannot increase pressure, maintain a drag by itself or steer the pointer. It is part of the circuit output and stays active on every tick. The host has no access to it. Count every unsafe attempted action separately from any action the host blocked.
+
+```powershell
+& $py -I -B -u test_rise.py -v
+foreach ($s in 2,1,3) {
+  & $py -I -B -u rise.py --name "v2rise$s" --checkpoint "v2coin$s/u000032.pt"
+  $q="v2rise$s/u000250.pt"
+  & $py -I -B -u shared_peak.py check --name "v2rise${s}a" --checkpoint $q --tests short
+  foreach ($p in 'v2coin','v2rise') {
+    $check=if ($p -eq 'v2coin') {"v2coin$s/u000032.pt"} else {$q}
+    & $py -I -B -u edge_starts.py --name "${p}edge$s" --checkpoint $check
+    & $py -I -B -u coincidence.py check --name "${p}p$s" --checkpoint $check
+    & $py -I -B -u joint_visit.py --name "${p}vis$s" --checkpoint $check --save
+    & $py -I -B -u joint_visit.py --name "${p}re$s" --resume "${p}vis$s/interrupted.pt"
+  }
+}
+```
+
+All commands are recipes. Check run IDs with `status.py` before a repeat. A registered command does not certify a completed run.

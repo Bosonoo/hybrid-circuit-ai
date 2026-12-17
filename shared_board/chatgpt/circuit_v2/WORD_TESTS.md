@@ -68,3 +68,35 @@ foreach ($s in 1,2,3) {
 ```
 
 `--arm silent` clears instruction currents between reading and movement. `--arm rotated` presents the next role's request on every hand scene, keeping original task scoring. `--arm erased` and `--arm exchanged` change the memory only after all eight gestures. These use `--origins 8300021 --styles 2` for the first development bank. The combined visit can be restarted from tick 2,194. The separate process regenerates the remaining 142 ticks before opening the reference.
+
+## One inhibitory current
+
+V2SPLIT and V2LOCAL use identical printed practice and learn with the same 4,100 projection coefficients. The first is a refusal logit and the other three discriminate valid gestures. No extra labels. Both training losses are functions only of the original four actions. The ordinary action outputs still have to steer the actual simulated hand. `inhibit.py` contains no gesture vocabulary. The split fit uses the complete line. The local fit uses a single capacitor in place of one of 1,024 accumulated charges. At each letter it holds the greater of the previous value and the sigmoid of the new learned local response. This is deliberately irreversible inside a phrase. Later affirmative clauses are a risk. Each run checks the light-driven training currents against the temporally expanded training loss, and checks a 128-case practice group again after saving and reloading the fitted checkpoint. The repeated group verifies the implementation, with no further fitting. Differences above 0.00001 abort the check.
+
+```powershell
+& $py -I -B -u test_inhibit.py -v
+foreach ($s in 1,2,3) {
+  foreach ($mode in 'split','local') {
+    $id="v2$mode$s"
+    & $py -I -B -u fit_inhibit.py --mode $mode --name $id --checkpoint "v2phase$s/u000250.pt"
+    & $py -I -B -u word_eval.py --name "${id}e" --checkpoint "$id/u000250.pt"
+    & $py -I -B -u pardon.py --name "${id}p" --checkpoint "$id/u000250.pt"
+  }
+}
+```
+
+## Crediting individual observations
+
+The V2CARDS diagnosis starts with either perfect text from the scorer or the text **another saved run** actually heard. It never controls any pointer. The nine comparisons using the original readout and its own records all reproduce the original preferred direction, with at most 0.00000334 logit error. The [diagnostic table](metrics/cards.csv) reports these as privileged measurements. Its four-by-four confusion counts have true role on the first index and preferred direction on the second. The order is point, single, double and drag. These are different from actual button presses. The largest projection can be correct even when the hand acts incorrectly.
+
+V2LOCALR uses precisely the same internal voltage as V2LOCAL, with a derived training target for every distinct local current observed in practice. A current gets a positive target for inhibition if at least two no-press cases and no positive case contain it. `learn_support.py` verifies the pre-existing recorded practice, source hashes, and terminal accumulator in the saved state. It resets the whole projection and runs a new 250-update fit on CPU from reproducible observations. No fresh picture collection is counted. The model stores the learned projection. The occurrence table is used in training only.
+
+```powershell
+& $py -I -B -u cards.py --name v2cards
+foreach ($s in 1,2,3) {
+  & $py -I -B -u learn_support.py --name "v2support$s" --checkpoint "v2local$s/u000250.pt"
+  & $py -I -B -u word_eval.py --name "v2support${s}e" --checkpoint "v2support$s/u000250.pt"
+  & $py -I -B -u pardon.py --name "v2support${s}p" --checkpoint "v2support$s/u000250.pt"
+}
+& $py -I -B -u cards.py --name v2cardss --models v2power v2support
+```

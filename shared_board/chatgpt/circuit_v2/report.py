@@ -378,12 +378,38 @@ def instructions():
         m=read(q.relative_to(DATA).as_posix())
         if "distinct" in m and "per_stream" in m:
             z=read(f.relative_to(DATA).as_posix())
-            fitted.append(dict(run=f.parent.name,**subset(m,"seed through checkpoint verified per_stream seconds elapsed n distinct exact initial final keys buttons motion usd")))
+            fitted.append(dict(run=f.parent.name,**subset(m,"seed through checkpoint verified per_stream seconds elapsed n distinct exact initial final keys buttons motion usd practice_gap local_patterns reused"),
+                        **{"label_"+k:v for k,v in subset(m.get("support",{}),"denied_seen positive_seen inhibitory patterns").items()},
+                        **{"verify_"+k:v for k,v in subset(m.get("after",{}),"tested gap exact").items()}))
     if fitted:
         output("lessons.csv",fitted)
+    archive=[]
+    for path in sorted(DATA.glob("v2*/cards.json")):
+        obj=read(path.relative_to(DATA).as_posix())
+        if "rows" not in obj or "verified" not in obj:
+            continue
+        for case in obj["rows"]:
+            for kind in ("actual","ideal"):
+                item=case[kind]
+                matrix=item["confusion"]
+                archive.append(dict(run=path.parent.name,verified=obj["verified"],input_kind=kind,
+                    **subset(case,"source model seed split archive_gap archive_flips disagreements"),
+                    **subset(item,"n right unauth"),
+                    **{f"c{i}{j}":x for i,row in enumerate(matrix) for j,x in enumerate(row)}))
+    if archive:
+        output("cards.csv",archive)
 
 
 def incidents():
+    thresholds=[]
+    for path in sorted(DATA.glob("v2rise*/summary.json")):
+        obj=read(path.relative_to(DATA).as_posix())
+        if obj.get("rise"):
+            thresholds.append(dict(run=path.parent.name,**subset(obj,"seed through verified seconds_recording elapsed"),
+                        **{name+"_"+k:v for name in ("before","after") for k,v in
+                           subset(obj[name],"n stable missed false slope bias threshold").items()}))
+    if thresholds:
+        output("rise.csv",thresholds)
     phases=[]
     for path in sorted(DATA.glob("v2phase[0-9]/summary.json")):
         obj=read(path.relative_to(DATA).as_posix())

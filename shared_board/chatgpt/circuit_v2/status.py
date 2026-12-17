@@ -118,6 +118,10 @@ def one(base,verify):
             u=z["language"]["turns"][-1]
             print("  ",f.name,"complete",z["complete"],"of",z["n"],"hand misses",z["failed_hand"],
                   "final read/typed",u["seen"],u["typed"],"pass",z["passed"])
+            if "requests" in z:
+                r=z["requests"]
+                print("     printed requests",r["n"],"read",r["read"],"action choice",r["selected"],
+                        "device during reading",r["read_violation"],"memory changes",r["touched"])
     for k,b in load(base/"readout.json").items():
         if "complete" in b:
             print("  ",k,"complete",b["complete"]["ok"],"of",b["complete"]["n"],

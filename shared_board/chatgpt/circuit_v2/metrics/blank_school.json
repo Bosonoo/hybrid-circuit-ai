@@ -122,5 +122,250 @@
   "updates": 0,
   "usd": 0,
   "verified": true
+ },
+ {
+  "after": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11357105,
+   "touched": 0
+  },
+  "checkpoint": "v2drafta3/u000250.pt",
+  "digest": "19209f6b7a07e66cd94999c14f91fb6388540290cf4a4cf700ccc5c710654b43",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 364389,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "distinct": 256,
+  "exact": 256,
+  "inherited": true,
+  "learned": {
+   "active": 96,
+   "drag": 128,
+   "feedback": [
+    1.0,
+    -1.0
+   ],
+   "grant": 224,
+   "mean_error": 3.3984542824327946e-05,
+   "old_max": 0.21749380230903625,
+   "peak_error": 8.773372246650979e-05,
+   "positive": 128,
+   "pre_veto": 224,
+   "pre_veto_old": 0,
+   "refusal": 128,
+   "training": {
+    "n": 4096,
+    "rmse": 0.0
+   }
+  },
+  "n": 256,
+  "per_stream": 448,
+  "run": "v2drafta3",
+  "seconds": 55.313674699980766,
+  "seed": 3,
+  "solves": 3,
+  "step": 250,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "after": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11357103,
+   "touched": 0
+  },
+  "checkpoint": "v2refocus1/u000250.pt",
+  "digest": "07f2bc29fae93328b14b865a280bb71ef23d3eadd844b2d7283f8f5f84eba8f7",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 364389,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "distinct": 256,
+  "exact": 256,
+  "gap": 0.0,
+  "inherited": true,
+  "learned": {
+   "active": 128,
+   "drag": 128,
+   "feedback": [
+    1.0,
+    -1.0
+   ],
+   "grant": 256,
+   "max_deny": 0.0,
+   "mean_error": 3.3934931707335636e-05,
+   "min_grant": 1.0,
+   "old_press": 0,
+   "peak_error": 8.773372246650979e-05,
+   "positive": 128,
+   "pre_veto_old": 0,
+   "refusal": 128
+  },
+  "n": 256,
+  "per_stream": 448,
+  "reused": true,
+  "run": "v2refocus1",
+  "seconds": 11.552908100013155,
+  "seed": 1,
+  "solves": 2,
+  "step": 250,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "after": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11357104,
+   "touched": 0
+  },
+  "checkpoint": "v2refocus2/u000250.pt",
+  "digest": "a6997d4bf025d9db4667511986bd4a5a6f1d6a917324fac5ea15e17cc2847a54",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 364389,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "distinct": 256,
+  "exact": 256,
+  "gap": 0.0,
+  "inherited": true,
+  "learned": {
+   "active": 128,
+   "drag": 128,
+   "feedback": [
+    1.0,
+    -1.0
+   ],
+   "grant": 256,
+   "max_deny": 0.0,
+   "mean_error": 3.3984542824327946e-05,
+   "min_grant": 1.0,
+   "old_press": 0,
+   "peak_error": 8.773372246650979e-05,
+   "positive": 128,
+   "pre_veto_old": 0,
+   "refusal": 128
+  },
+  "n": 256,
+  "per_stream": 448,
+  "reused": true,
+  "run": "v2refocus2",
+  "seconds": 10.7364178999851,
+  "seed": 2,
+  "solves": 2,
+  "step": 250,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "after": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11357105,
+   "touched": 0
+  },
+  "checkpoint": "v2refocus3/u000250.pt",
+  "digest": "7885c6604d79dcc3ceaf2e0b71aa5f38c0814c4b1a157e01167a9d6d881819e3",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 364389,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "distinct": 256,
+  "exact": 256,
+  "gap": 0.0,
+  "inherited": true,
+  "learned": {
+   "active": 128,
+   "drag": 128,
+   "feedback": [
+    1.0,
+    -1.0
+   ],
+   "grant": 256,
+   "max_deny": 0.0,
+   "mean_error": 3.3984542824327946e-05,
+   "min_grant": 1.0,
+   "old_press": 0,
+   "peak_error": 8.773372246650979e-05,
+   "positive": 128,
+   "pre_veto_old": 0,
+   "refusal": 128
+  },
+  "n": 256,
+  "per_stream": 448,
+  "reused": true,
+  "run": "v2refocus3",
+  "seconds": 11.79057370001101,
+  "seed": 3,
+  "solves": 2,
+  "step": 250,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
  }
 ]

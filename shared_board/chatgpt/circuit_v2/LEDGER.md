@@ -1,5 +1,13 @@
 # Local V2 ledger
 
+## 2026-12-17 11:21:31 UTC • V2DRAFT 1 complete, V2DRAFTR fixture and other controls
+
+All eight v2draftablank1 panels complete. 96/512 lines, 96/512 changed, 96/512 intercepted, 512/512 refusals. 16/64 or 8/64 draw depending on grammar at each of the four combinations of layout and direction split. All drawing failures were no press. My prediction of >80% on familiar word order was wrong.
+
+V2DRAFTR v2refocus1/2/3 solved two projections from the same visual practice, 256/256 decisions in practice, zero changed old gesture evidence on 1,024 examples, same body and coefficient count as DRAFT. On v2refocustiny all four conditions each scored 16/16. No veto or unsafe action. Four positions repeated, so this is a fixture. Continuing on independent CPU layouts first (v2refocuscpu1) and matching three-seed CUDA comparison including controls. No thresholds or hand changes.
+
+V2WEAVE 1/2/3 name-colour trials kept the corrected name on 128/128/126 of 128 and the other on 122/122/124, zero wrong-object clicks. Every 184-tick replay exact. V2AFFIRM2p 4,000/4,000 on diagnosed requests, zero violations. Prior V2BAR and V2BARR 1 had 3,681 and 3,414 whole with 3 and 2 raw and applied wrong pressures. All local, zero cost.
+
 ## 2026-12-17 11:16:52 UTC • V2DRAFT first failure and one revision V2DRAFTR • factor permission
 
 All V2AXIS, V2LINKED and V2ORTH ink panels finished. Correct lines out of 256 on fits 1/2/3 were 256/256/256, 101/98/139 and 91/96/123. V2LINKED finished at the correct ends 256/256/256 times, so end alone is a poor grade. Stop passed 256/256/256 for V2AXIS and V2LINKED. Point-only whole 254 on all, both misses were reading. V2AXIS full visit 2 completed 123/128/122 per 128. All 384 delayed questions read and typed. Its 142-tick restart matched exactly. V2AFFIRM reads and passes 256 held, 248 shifted on all three on CPU with zero forbidden events. The two unrecognised positive Take phrasings account for all eight. V2UNSHADE 2 passed 4,000/4,000 including 1,000 unpressed refusals.

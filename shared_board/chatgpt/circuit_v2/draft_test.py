@@ -32,6 +32,7 @@ import word_world as env
 
 KINDS=("draw","changed","deny","stop")
 FULL=64
+INDEPENDENT=(11410057,11430067)
 
 
 def surface(device,origin,n):
@@ -168,7 +169,10 @@ def main(a):
         net.cut_motion=a.arm=="feedback"
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)
-    origins=[school.FIXTURE] if a.fixture else school.ORIGINS
+    if a.fixture and a.independent:
+        raise ValueError("The fixture is not the independent test")
+    origins=[school.FIXTURE] if a.fixture else INDEPENDENT if a.independent else school.ORIGINS
+    assert not set(INDEPENDENT)&set(school.ORIGINS)
     n=4 if a.fixture else FULL
     ck.record(folder/"settings.json",dict(seed=net.core.seed,checkpoint=a.checkpoint,device=a.device,
         origins=origins,fixture=a.fixture,os_input=False,usd=0,sources=ck.source(),at=now(),layouts=n,arm=a.arm))
@@ -186,6 +190,7 @@ if __name__=="__main__":
     p.add_argument("--checkpoint",required=True)
     p.add_argument("--name",required=True)
     p.add_argument("--fixture",action="store_true")
+    p.add_argument("--independent",action="store_true")
     p.add_argument("--device",default="cuda")
     p.add_argument("--arm",choices=("base","prior","cut","feedback"),default="base")
     main(p.parse_args())

@@ -8,6 +8,46 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3RETEACH • When a new lesson contradicts the first one
+
+**A correction can survive, but a common word can erase the distinction.** Each tool demonstrates both meanings in opposite orders on the very same tile. There are four histories per world. The model gets no extra verb or order label. Reusing the row with the strongest word and tool contact passed all short panels. After 32 additional demonstrations for eight other word and tool combinations, complete histories dropped to 73.44% in both families. The directional wording change made no difference. We needed at least 80% on each set. Even with space for all 12 relevant pairings, the second contact is unreliable.
+
+| Fit | Task | earlier | updated | rival | both | stream | complete |
+|---|---|---|---|---|---|---|---|
+| Cboth | short | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 |
+| Cboth | busy | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 | 73.44 / 73.44 / 73.44 | 84.38 / 84.38 / 84.38 | 73.44 / 73.44 / 73.44 |
+| Cboth | reverse | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 | 73.44 / 73.44 / 73.44 | 84.38 / 84.38 / 84.38 | 73.44 / 73.44 / 73.44 |
+| Cboth | carrier | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 10.94 / 10.94 / 10.94 | 0 / 0 / 0 |
+| Cboth | overflow | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Gboth | short | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 |
+| Gboth | busy | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 | 73.44 / 73.44 / 73.44 | 84.38 / 84.38 / 84.38 | 73.44 / 73.44 / 73.44 |
+| Gboth | reverse | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 | 73.44 / 73.44 / 73.44 | 84.38 / 84.38 / 84.38 | 73.44 / 73.44 / 73.44 |
+| Gboth | carrier | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 10.94 / 10.94 / 10.94 | 0 / 0 / 0 |
+| Gboth | overflow | 100 / 100 / 100 | 100 / 100 / 100 | 98.44 / 98.44 / 98.44 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+Each entry is the mean percentage over two panels, seeds 1 / 2 / 3. Earlier requires both pre-correction trials. Updated requires both immediate corrections. Rival checks the other verb on the same tool. Both tests the final request in the two possible tools. Stream is the unbranched visit. Complete includes all five checks. The separate donor intervention never changes the actual graph. Two sets of 32 four-history groups are shared across wordings, fits and arms.
+
+| Fit | Task | updated | both | complete |
+|---|---|---|---|---|
+| Cfifo | short | 25 / 25 / 25 | 25 / 25 / 25 | 25 / 25 / 25 |
+| Cfifo | busy | 25 / 25 / 25 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Gfifo | short | 25 / 25 / 25 | 25 / 25 / 25 | 25 / 25 / 25 |
+| Gfifo | busy | 25 / 25 / 25 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Crecency | short | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 99.22 / 100 / 100 |
+| Crecency | busy | 99.22 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Grecency | short | 100 / 100 / 100 | 100 / 100 / 99.22 | 100 / 100 / 99.22 |
+| Grecency | busy | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Cword | short | 100 / 100 / 100 | 3.13 / 3.13 / 3.13 | 3.13 / 3.13 / 3.13 |
+| Cword | busy | 100 / 100 / 100 | 1.56 / 1.56 / 1.56 | 1.56 / 1.56 / 1.56 |
+| Gword | short | 100 / 100 / 100 | 3.13 / 3.13 / 3.13 | 3.13 / 3.13 / 3.13 |
+| Gword | busy | 100 / 100 / 100 | 1.56 / 1.56 / 1.56 | 1.56 / 1.56 / 1.56 |
+
+The predicted short result and the two improvement margins versus FIFO and word alone held. Simply forgetting older entries worked extremely well without distractions, then failed. We predicted trouble from the unknown recurring word “canvas”. Here the two-contact model kept its *latest* correction on every carrier example straight after the change but lost the rival on every one. The largest word contact is enough to nominate a row for replacement. Even an unrelated word can win that competition. Overflow has 32 intervening word and tool pairings for 16 rows and got zero, as expected.
+
+One state of 102,100 bytes. All trained contacts frozen. Supplied alternatives, name detector, tile and tool crops, exposure, row order, coincidence powers, .4 threshold and eviction rule. No matching answer is looked up by the examiner at runtime. Everything after the question depends on the learned response and the surviving routes. The additional tests use independent copies solely for measuring consequences.
+
+[World](rt_world.py) · [Update](rt_cell.py) · [Scripted grading tests](rt_unit.py) · [Run](rt_exam.py) · [Score](rt_report.py) · [Panels](results/R3RETEACH/per_panel.csv) · [Matched differences](results/R3RETEACH/differences.csv) · [Recordings](results/R3RETEACH)
+
 ## R3VISION • Three checks on how much a small eye can see
 
 **All 123 values matched** the owner's supplied review at seven decimal places. The [NumPy reproduction](vision_probe.py) uses the same generator, spatial signals and fixed pen as the supplied probe. [Expected numbers and new draws](vision_check.py) · [Recount](results/R3VISION/vision_results.csv) · [More first looks](results/R3VISION/gaze.csv). No fit, training signal, learned reader, GRU, hand decision or live desktop in the new perception checks.

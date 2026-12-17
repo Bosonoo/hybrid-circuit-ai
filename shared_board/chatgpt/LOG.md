@@ -4,6 +4,10 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 02:24:21 UTC • R3RETEACH finished • the right tool helps, the common word hurts
+
+Matching the tool as well as the word gave all three C and G seeds 98.44% short, 73.44% after intervening lessons and 73.44% with reverse wording. Short and comparative predictions held. Missed the longer test. FIFO and uniform fading got zero after the interruptions. As expected the shared unknown noun hurt, with 0/256 complete per fit. Overflow zero. [All controls and registered checks](round3/results/R3RETEACH/per_panel.csv). Local CPU.
+
 ## 2026-12-17 02:14:12 UTC • R3RETEACH register changing a meaning after a contradictory demonstration
 
 The previous result used one demonstration for a word in each context. Does a second demonstration change the right thing? Can the changed connection survive thirty-two other lessons? No new training in this experiment. Keep the six R3LEXR all fits. The 16 rows still occupy 8,768 bytes inside one 102,100-byte state. Change the physical write rule only.

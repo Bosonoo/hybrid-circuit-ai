@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3RETEACH](round3/results/R3RETEACH/per_panel.csv) New lesson replaces an old one in the same tool. Both C and G 98.44 / 98.44 / 98.44% short and 73.44 / 73.44 / 73.44% after 32 other lessons, versus 0% FIFO after the delay. Recurring unknown noun and overflow both zero. Full gate failed.
+
 - [R3VISION](round3/results/R3VISION/vision_results.csv) 123 supplied values matched. 32,640/32,640 two-peak codes with xy, three peaks can collide. 768/768 images and fixed tapes, 68.51% fewer scalars. [Three gaze draws](round3/results/R3VISION/gaze.csv) found 90.4 / 88.9 / 88.9% grey, 13.9 / 14.9 / 13.5% with lookalikes. No learned hand here.
 
 - [R3LEXR](round3/results/R3LEXR/per_panel.csv) Replacing discharge by charge on a lightly coupled terminal lifted missing-lesson histories from zero to 100 / 100 / 100% C and G. Taught C 99.61 / 99.61 / 100%, G 99.61 / 100 / 100%. All six passed. Cut the wire and missing cases fell to zero.

@@ -1,0 +1,126 @@
+[
+ {
+  "after": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11357103,
+   "touched": 0
+  },
+  "checkpoint": "v2drafta1/u000250.pt",
+  "digest": "d25b0f7e7ab910b0646a81ea943905c3b6293c8a3c976d1f2a9e1fc820846764",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 364389,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "distinct": 256,
+  "exact": 256,
+  "inherited": true,
+  "learned": {
+   "active": 96,
+   "drag": 128,
+   "feedback": [
+    1.0,
+    -1.0
+   ],
+   "grant": 224,
+   "mean_error": 3.3934931707335636e-05,
+   "old_max": 0.15728333592414856,
+   "peak_error": 8.773372246650979e-05,
+   "positive": 128,
+   "pre_veto": 224,
+   "pre_veto_old": 0,
+   "refusal": 128,
+   "training": {
+    "n": 4096,
+    "rmse": 0.0
+   }
+  },
+  "n": 256,
+  "per_stream": 448,
+  "run": "v2drafta1",
+  "seconds": 54.655466199998045,
+  "seed": 1,
+  "solves": 3,
+  "step": 250,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "after": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11357104,
+   "touched": 0
+  },
+  "checkpoint": "v2drafta2/u000250.pt",
+  "digest": "b86cbf86a56b2a9166a58e3bf6a7df7bdfadfa8eec548b778196cee93f47e24b",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 364389,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "distinct": 256,
+  "exact": 256,
+  "inherited": true,
+  "learned": {
+   "active": 96,
+   "drag": 128,
+   "feedback": [
+    1.0,
+    -1.0
+   ],
+   "grant": 224,
+   "mean_error": 3.3984542824327946e-05,
+   "old_max": 0.16698364913463593,
+   "peak_error": 8.773372246650979e-05,
+   "positive": 128,
+   "pre_veto": 224,
+   "pre_veto_old": 0,
+   "refusal": 128,
+   "training": {
+    "n": 4096,
+    "rmse": 0.0
+   }
+  },
+  "n": 256,
+  "per_stream": 448,
+  "run": "v2drafta2",
+  "seconds": 52.768608000013046,
+  "seed": 2,
+  "solves": 3,
+  "step": 250,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

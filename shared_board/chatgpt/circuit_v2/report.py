@@ -578,7 +578,31 @@ def reading_checks():
         output("repeat_light.csv",selected)
 
 
+def paper_results():
+    rows=[]
+    for path in sorted(DATA.glob("v2*/blank_*.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        if not d.get("summary") or "paired_direction" not in d:
+            continue
+        for kind,z in d["summary"].items():
+            r=dict(run=path.parent.name,kind=kind,**subset(d,"seed origin held fresh layouts ticks board paired_direction"))
+            r.update({k:x for k,x in z.items() if not isinstance(x,dict)})
+            r.update({"first_"+k:x for k,x in z["first"].items()})
+            r.update({"mean_"+k:x for k,x in z["mean"].items()})
+            rows.append(r)
+    if rows:
+        output("blank.csv",rows)
+    lessons=[]
+    for path in sorted(DATA.glob("v2*/school.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        if "learned" in d:
+            lessons.append(dict(run=path.parent.name,**d))
+    if lessons:
+        output("blank_school.json",lessons)
+
+
 def report():
+    paper_results()
     reading_checks()
     pilots()
     continuous()

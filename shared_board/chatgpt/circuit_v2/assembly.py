@@ -44,6 +44,9 @@ def architecture(stage):
     if stage in ("rehearse_detail","rehearse_still"):
         from combine import Detail,Still
         return Detail if stage=="rehearse_detail" else Still
+    if stage=="rehearse_draft":
+        from draft import Draft
+        return Draft
     if stage=="rehearse_affirm":
         from affirm import Affirm
         return Affirm

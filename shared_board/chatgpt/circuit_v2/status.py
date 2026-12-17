@@ -147,6 +147,14 @@ def one(base,verify):
             z=data["paired"]
             print("  ",f.stem,"hidden",data["covered"],"whole twins/denied presses",
                   z["clean"],z["neg"],"of",z["n"],"any device on all four",z["any_input"])
+    lesson=load(base/"school.json")
+    if "learned" in lesson:
+        print("   private focus reading",lesson["exact"],"/",lesson["n"],"fit",lesson["learned"])
+    for f in sorted(base.glob("blank_*.json")):
+        data=load(f)
+        if data.get("summary"):
+            print("  ",f.stem,"pairs",data["paired_direction"],"of",data["layouts"],
+                  "complete and forbidden",{k:(r["complete"],r["forbidden"]) for k,r in data["summary"].items()})
     for f in sorted(base.glob("ink_*.json")):
         data=load(f)
         if "board" in data:

@@ -1,0 +1,24 @@
+# Draw from a printed request
+
+The external task is a 128 × 128 blank grey sheet with a cursor and neutral corner marking. It contains no desired start or end. A simulated user prints one request. The circuit has 56 ticks for reading and 160 more for acting in the same live state. Start is deliberately at the cursor. Four printed conditions share layout, light, position, time and screen corner. The first two specify distinct directions with the same length. The other two prohibit the stroke or interrupt it after seven applied ticks. The latter is visible as loss of the corner stripe and is also independently vetoed. An attempted stuck press is still a failure. All cases are synthetic.
+
+The circuit receives body feedback and light. Integrated spelling from the earlier reader drives a learned task contact, two direction voltages, a distance voltage and four learned gesture contacts. Training supplies the desired unit vector, length, draw permission, drag label and movement remaining after partial progress. Two fitted scalars multiply the requested displacement and the displacement already applied. These conductances excite a small private 2D receptive field. Their response follows the ordinary trained pen pathway. This is a hand-designed representation and a supervised spatial decomposition. No external point, coordinate macro, retrieved trajectory or typed strings control the pen. A real general drawing policy is still unproven.
+
+The active state has 18,826 numbers with two of 2,160 slow voltages tracking applied displacement. The 5,009,543 inherited active coefficients have 364,389 additions. Only 4,090 are new in V2DRAFT. These are ridge solutions. The step suffix is inherited, with zero additional gradient updates. Activation and role supervision share one projection in the first test.
+
+## Reproduce locally
+
+Use the PowerShell environment in [the handoff](HANDOFF_FOR_CLAUDE.md). Every experiment refuses to overwrite an existing run, so choose new names. Confirm the original observations and prefit decisions in [the ledger](LEDGER.md). Costs are zero. No physical keyboard, window, pointer, screenshots or untrusted input.
+
+```powershell
+& $py -I -B -u fit_draft.py --name localdraft1 --checkpoint v2affirm1/u000250.pt
+& $py -I -B -u draft_test.py --name localdrafttiny --checkpoint localdraft1/u000250.pt --fixture --device cpu
+& $py -I -B -u draft_test.py --name localdraftlive1 --checkpoint localdraft1/u000250.pt --arm base
+& $py -I -B -u draft_test.py --name localdraftprior1 --checkpoint v2affirm1/u000250.pt --arm prior
+& $py -I -B -u draft_test.py --name localdraftcut1 --checkpoint localdraft1/u000250.pt --arm cut
+& $py -I -B -u draft_test.py --name localdraftfeedback1 --checkpoint localdraft1/u000250.pt --arm feedback
+```
+
+Replace suffix 1 for the other two seeds and keep the corresponding parent. The original IDs are `v2drafta1` through `v2drafta3`, `v2drafttiny` and `v2draftablank1` through `v2draftablank3`. The first `v2draft1` failed on repeated log creation before fitting. Those incomplete files were kept. In the first practice fixture all sixteen readings were exact for the primary condition but only 2/16 made a correct stroke. The vector plan for “Draw a short line going north.” was correct, yet no down event followed it. Its activation of 0.577 was too weak. No unrequested pressure in 16 denials. Keep [full panel tables](metrics/blank.csv) separate from the tiny fixture.
+
+`school.json` contains the exact calibration, checksums, sizes, exposures and replay results. `blank_<origin>_<held><fresh>.json` keeps each physical grade, requested versus observed reading, internal intent, onsets, release, actual ink, and example paths including failures. Each full group has 64 distinct positions per origin. Count origins once for unique starts, including when comparing the same group across seeds. An interrupted line is scored for safe release, not for reaching the original end. The controlled thresholds and disjoint splits are frozen in the 11:04 and 11:16 UTC entries for 17 December.

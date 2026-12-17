@@ -100,3 +100,24 @@ foreach ($s in 1,2,3) {
 }
 & $py -I -B -u cards.py --name v2cardss --models v2power v2support
 ```
+
+## Measuring the optical and onset revisions together
+
+Use `combine.py` with the original three seeds. V2DETAIL changes the visual margin on V2POWER. V2STILL retains it and adds the competition and learned onset from V2RISE. The script rejects mismatched seeds, any change to 98 common tensors, or a missing or unanticipated parameter. It copies two fitted numbers. Each evaluated checkpoint runs a single transition. The first attempt to attach seed 2 failed an overly strict Python script-versus-module class identity check. The corrected check resolves the canonical class through `assembly`. No failing score was replaced.
+
+```powershell
+foreach ($s in 2,1,3) {
+  & $py -I -B -u combine.py --checkpoint "v2power$s/u000250.pt" --name "v2detail$s"
+  & $py -I -B -u combine.py --checkpoint "v2detail$s/u000250.pt" --hand "v2rise$s/u000250.pt" --name "v2still$s"
+}
+foreach ($s in 2,1,3) {
+  foreach ($f in 'v2detail','v2still') {
+    & $py -I -B -u word_visit.py --checkpoint "$f$s/u000250.pt" --split held --arm base --save --name "${f}full$s"
+    & $py -I -B -u word_visit.py --resume "${f}full$s/interrupted.pt" --name "${f}fullre$s"
+  }
+}
+foreach ($s in 1,2,3) {
+  & $py -I -B -u word_visit.py --checkpoint "v2still$s/u000250.pt" --split hard --arm base --save --name "v2stillhard$s"
+  & $py -I -B -u word_visit.py --resume "v2stillhard$s/interrupted.pt" --name "v2stillhardre$s"
+}
+```

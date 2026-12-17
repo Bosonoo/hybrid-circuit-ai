@@ -348,6 +348,27 @@ def live_lessons():
 
 
 def instructions():
+    lives=[]
+    for path in sorted(DATA.glob("v2*/life_*.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        if "gaps" in d:
+            lives.append(dict(run=path.parent.name,phase="replay",**subset(d,"ticks at histories passed"),
+                              **{"gap_"+k:v for k,v in d["gaps"].items()}))
+            continue
+        if "summary" not in d:
+            continue
+        s=d["summary"]
+        cols="n complete hit effect selected required_read all_read event down proposed wrong wrong_applied other early stuck drift"
+        info=dict(run=path.parent.name,**subset(d,"origin phase seed layouts lessons ticks fingerprint energy"),
+                  **subset(s,cols+" both opposites screen"))
+        for i,name in enumerate(s["names"]):
+            for k,v in subset(name,cols).items():
+                info["AB"[i]+"_"+k]=v
+        for key,val in s["first"].items():
+            info["first_"+key]=val
+        lives.append(info)
+    if lives:
+        output("life.csv",lives)
     colour=[]
     for path in sorted(DATA.glob("v2*/colour_*.json")):
         d=read(path.relative_to(DATA).as_posix())

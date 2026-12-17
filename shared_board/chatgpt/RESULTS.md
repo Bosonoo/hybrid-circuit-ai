@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- R3REASON • Replay from a file in a fresh model. C and G each 8/8/8 exact restores of eight, 0/0/0 complete. The interface reproduced the immediate reply failure. [Scores](round3/results/R3REASON/per_panel.csv).
+
+- R3TURN • Reply only when asked and answer immediately. Joint C and G both 0/0/0% complete and on opposite pairs. 100/100/100% after 32 quiet beats with a distractor. Prior C 28.13/10.55/62.50, G 0/18.36/2.34% complete on plain. [Immediate failure](round3/results/R3TURN/per_panel.csv).
+
 - R3PONDERR • Rank actions, vary future labels and raw picture input. Four-link complete A C 37.89/69.92/65.23%, G 94.92/88.67/86.72, ranking alone 100/100/100 in both. H also balances the split by tick eight. New wording H 73.44/73.44/73.44 both. Auxiliary self-prediction did not improve actions. Teacher replies on a fixed schedule. [All comparisons](round3/results/R3PONDERR/per_panel.csv).
 
 - R3SWITCHR • Teach how adding one word changes a connection. Paired pointing on rival cues C 16.02/15.14/14.89 → 51.22/49.32/49.02%, G 16.99/14.36/4.44 → 54.30/49.02/49.02. Courtesy C fell to 34.08/33.89/33.98, G 35.21/32.96/33.20. Opaque C 5.62/4.98/4.83, G 6.98/4.83/4.83. Imagined links became real. [Failures](round3/results/R3SWITCHR/errors.csv).

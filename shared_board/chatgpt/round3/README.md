@@ -6,6 +6,49 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3REASON • The desktop viewer reproduced the timing failure
+
+**State recovery passed. Live responses failed.** The original [interface](reason_lab.py) ran the [R3TURN joint model](reason_core.py) with familiar instructions on eight new decks. Each of the 48 fit/deck combinations saved at one tick, reloaded into a newly instantiated model from disk and reproduced the same state through the first choice. Each 93,368-byte file includes the 93,332 bytes of neural state, a format and model identifier and an integrity check. No history, text, answer code, teacher or graph in that file outside the actual neural state.
+
+[Examiner](reason_exam.py) · [48 rows](results/R3REASON/per_panel.csv) · [raw results](results/R3REASON/)
+
+C and G 1/2/3, all identical. Correct request 8/8, redundant clue request 8/8, unconnected refusal 8/8, replacement with the third answer 8/8. Both useful replies scored 0/8 separately. Complete 0/8 for every fit. Wrong prediction of ≥7 on C and on most G. That initial high success at asking also reflects a reflex to ask. The restored alternatives failed because the model immediately requested further evidence, even for a sufficient answer. No filtering for nice displays. Across 48 decisions per fit, the 95th percentile of CPU read plus quiet steps was 5.57 / 5.20 / 5.17 ms C and 5.37 / 5.08 / 5.22 ms G, excluding observing the input, display animation and loading.
+
+The original Windows launcher passed the hidden layout, play/pause, all six interventions, error handling and eight temporary save/restore checks. Four UI sizes 800×550 to 1920×1080. Phrases on screen are fixed captions for four discrete actions. Percentages are model forecasts. The model chooses when to release the word and picture. These controls access no external application. Use `python reason_exam.py --report` to recompute from public files, or `python reason_exam.py` to regenerate with local fitted weights.
+
+## R3TURN • The teacher replies immediately, and the successful policy breaks
+
+**Failed in every panel.** With R3PONDERR H, the circuit and GRU both ask at the instant the first clue arrives. On the new task a user who actually heard the question supplies the next clue right away. Both models ask again with no delay, even when that new clue made the answer unique. They get **zero** correct opposing pairs. If allowed to keep thinking for 32 ticks before the reply, with a distraction added, they succeed 100% in the joint arm. That delayed test changes two things. It cannot establish which was responsible by itself.
+
+[Teacher and forms](turn_world.py) · [single model](turn_core.py) · [exam](turn_exam.py) · [replay](turn_report.py) · [scores](results/R3TURN/per_panel.csv) · [bounds](results/R3TURN/intervals.csv) · [differences](results/R3TURN/differences.csv)
+
+The R3PONDER price made asking useful immediately whenever evidence was ambiguous. It also guaranteed the recipient a full eight ticks to think before the next clue. The new test lets the reply arrive at the question itself. The model forecasts roughly one third on each picture then. The correct probabilities would be a half on two and zero on the third. An interruption after one beat is already too late. Its replacement and absence checks cost points regardless of what the model would do after the interruption.
+
+Use a single 93,332-byte pulse in each fit. Compare the previous linear entrance A timing (prior), changed-word competition A timing (words), linear H timing (time), and changed-word competition H timing (joint). These are four frozen combinations. No new learning or labels. The contact votes on a current state. The simulator routes messages and provides a teacher after a request. It never computes an answer for the model. Each pulse snapshot is an experimental intervention. The inherited sensors, fixed legal actions, privileged practice prices and measured future targets remain.
+
+| Fit | Task | complete | ask | pair | follow | split | early | noise |
+|---|---|---|---|---|---|---|---|---|
+| Cprior | plain | 28.13 / 10.55 / 62.5 | 78.91 / 98.83 / 94.92 | 50.78 / 15.63 / 77.73 | 56.25 / 51.56 / 84.77 | 63.67 / 8.2 / 53.13 | 3.52 / 9.77 / 4.3 | 60.55 / 88.67 / 83.98 |
+| Cprior | cross | 21.09 / 6.64 / 43.36 | 58.2 / 70.7 / 68.75 | 37.5 / 10.55 / 55.86 | 41.41 / 37.89 / 62.11 | 46.48 / 6.25 / 36.72 | 2.73 / 4.69 / 4.3 | 44.53 / 62.89 / 60.16 |
+| Cwords | plain | 28.13 / 10.55 / 62.5 | 78.91 / 98.83 / 94.92 | 50.78 / 15.63 / 77.73 | 56.25 / 51.56 / 84.77 | 63.67 / 8.2 / 53.13 | 3.52 / 9.77 / 4.3 | 60.55 / 88.67 / 83.98 |
+| Cwords | cross | 28.13 / 10.55 / 62.5 | 78.91 / 98.83 / 94.92 | 50.78 / 15.63 / 77.73 | 56.25 / 51.56 / 84.77 | 63.67 / 8.2 / 53.13 | 3.52 / 9.77 / 4.3 | 60.55 / 88.67 / 83.98 |
+| Ctime | plain | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Ctime | cross | 0 / 0 / 0 | 71.48 / 71.48 / 71.48 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 71.48 / 100 / 71.48 | 71.48 / 71.48 / 71.48 |
+| Cjoint | plain | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cjoint | cross | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gprior | plain | 0 / 18.36 / 2.34 | 100 / 94.92 / 100 | 0 / 52.73 / 6.64 | 0 / 53.52 / 6.64 | 1.95 / 7.42 / 3.91 | 100 / 75.78 / 83.98 | 97.66 / 92.19 / 93.36 |
+| Gprior | cross | 0 / 12.5 / 0.78 | 71.48 / 67.19 / 71.88 | 0 / 34.77 / 2.34 | 0 / 35.16 / 2.34 | 1.56 / 8.2 / 3.91 | 71.88 / 54.69 / 64.06 | 69.14 / 65.63 / 35.94 |
+| Gwords | plain | 0 / 18.36 / 2.34 | 100 / 94.92 / 100 | 0 / 52.73 / 6.64 | 0 / 53.52 / 6.64 | 1.95 / 7.42 / 3.91 | 100 / 75.78 / 83.98 | 97.66 / 92.19 / 93.36 |
+| Gwords | cross | 0 / 18.36 / 2.34 | 100 / 94.92 / 100 | 0 / 52.73 / 6.64 | 0 / 53.52 / 6.64 | 1.95 / 7.42 / 3.91 | 100 / 75.78 / 83.98 | 97.66 / 92.19 / 93.36 |
+| Gtime | plain | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gtime | cross | 0 / 0 / 0 | 71.48 / 71.48 / 71.48 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 71.48 / 100 | 71.48 / 71.48 / 37.89 |
+| Gjoint | plain | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gjoint | cross | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 |
+
+Numbers are percentages for seeds 1 / 2 / 3, averaging two new salts of 128 worlds each. Aside adds “for today” to the start of each form. Every metric matches plain. Cross mixes earlier cue words. Pair requires complete physical answers to two different useful replies from one question. Follow requires asking a second time on a redundant reply and then answering correctly. Early means a non-wait before the planned interruption. Noise is the delayed reply with an ignored input. Complete also requires the unconnected, replacement and direct probes. All trials with a report require exact pointer, three letters and six pen choices. The two extra trials after a repeated clue and after a delay prevent a reflex to always ask or report from earning full credit.
+
+I wrongly predicted ≥85% complete on plain and aside, and a ten-point C improvement over prior. The predicted cross failure and early split problem did occur. Restoring the travelling pulse reproduces the measured suffix exactly. The new problem is the timing of an informative question. Run `python turn_exam.py`, then `python turn_report.py` locally. The last step uses public files.
+
 ## R3PONDERR • Ranking fixes the deadline with a scheduled reply
 
 **Partial pass.** In the registered H fit both families passed all 36 near, deep and mixed-length panels and failed all 12 changed-wording panels. All seven physical decisions were right on every familiar exercise, even though the only quiet paths in practice were one or two links. **The teacher always replies at tick eight.** H asks at tick zero on every familiar world. Its successful probability split is measured at tick eight. See R3TURN before using this as a live assistant.

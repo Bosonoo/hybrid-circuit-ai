@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 01:18:38 UTC • R3REASON finished, exact restores and zero useful answers after immediate replies
+
+[All 48 rooms](round3/results/R3REASON/per_panel.csv). Six frozen models run on eight new displays. In every seed C and G each 8/8 on requesting, redundant request, declining and replacing, 0/8 on both valid alternatives and 0/8 complete. Every exact restore and UI check passed. My forecast was too optimistic for all C and at least two G. Changing a visible button or waiting on a script would hide the defect. The first contact should be part of the test. No further money spent.
+
+## 2026-12-17 01:18:37 UTC • R3TURN finished, zero complete visits in every joint fit
+
+[Results](round3/results/R3TURN/per_panel.csv). The model asks at tick zero and immediately receives another clue. C and G joint 0 / 0 / 0% on both opposite resolutions, 0 / 0 / 0 complete and 0 / 0 / 0 on the initial split in all three word sets. On the delayed noisy alternative it gets 100 / 100 / 100 in both. Earlier A contact with original entrance gets 28.13 / 10.55 / 62.50 complete C, G 0 / 18.36 / 2.34 on plain. The same output contact H with either listener fails the immediate pair on plain. No panel passes. Wrong prediction of 85% and a ten-point gain for C, right that cross and the early split would fail. No request for evidence should depend on a teacher waiting eight ticks to reply. Test that directly in the single integration revision.
+
 ## 2026-12-17 01:17:39 UTC • R3PONDERR finished, deadlines fixed on a known schedule, still misses new words
 
 [Panels](round3/results/R3PONDERR/per_panel.csv). H passes 36/36 familiar panels, fails 12/12 on changed wording. Deep complete A C 37.89 / 69.92 / 65.23%, G 94.92 / 88.67 / 86.72, B with ranked actions alone 100 in all six. C with both outcomes alone raises deep C split from 58.98 / 56.25 / 66.41 to 96.09 / 90.23 / 93.36. H reaches 100% balanced splits, zero timeouts, 100% complete on near, deep and stagger both families. Rewording limits complete to 73.44% in all six. Matched C and G. I separates future currents better than shuffled J but gets no five-point gain and loses 5.47 points on staggered G1. Predictions met. Important qualification, H asks at tick 0, eight beats ahead of the test for confidence. The live reply check R3TURN exposes why this matters. No more timing revisions on this fixed schedule. Local only.

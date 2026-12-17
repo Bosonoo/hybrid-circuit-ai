@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- R3ASK • Ask using two named and drawn alternatives from a shared pulse. Complete C 100/100/100%, G 99.22/100/100. Original 0/0/0 both, each impaired question 0/0/0. Names and sketches are model outputs inside a fixed phrase. [Scores](round3/results/R3ASK/per_panel.csv).
+
+- R3TURNR • Let the same circuit wait while evidence moves. Immediate response complete 0/0/0 → 100/100/100% C and 0/0/0 → 99.61/100/99.61 G. Fixed wire, linear forecast and learnt hidden forecast tie. Original C only recovered with 4+ quiet ticks, with 3 untested. [Delay comparison](round3/results/R3TURNR/per_panel.csv).
+
 - R3REASON • Replay from a file in a fresh model. C and G each 8/8/8 exact restores of eight, 0/0/0 complete. The interface reproduced the immediate reply failure. [Scores](round3/results/R3REASON/per_panel.csv).
 
 - R3TURN • Reply only when asked and answer immediately. Joint C and G both 0/0/0% complete and on opposite pairs. 100/100/100% after 32 quiet beats with a distractor. Prior C 28.13/10.55/62.50, G 0/18.36/2.34% complete on plain. [Immediate failure](round3/results/R3TURN/per_panel.csv).

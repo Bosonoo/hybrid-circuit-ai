@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 01:33:34 UTC • R3ASK finished, a question with two correct names and sketches
+
+[Outcomes](round3/results/R3ASK/per_panel.csv). Original 0/0/0% complete for both families. Motion and future each 100/100/100% proposals and both alternatives, even after rotating the pictures. Complete C 100/100/100, G 99.22/100/100. G1 missed two changes per wording. 256 worlds measured under three grammars, three seeds. No credit for sentence composition. A fixed phrase surrounds the model outputs, the conditional read and order are supplied. Eliminating the visual conditioning or current, or using rank three, gave zero proposals. Timing and controls as expected. Wrong prediction about a wording miss. No gains warranting more prediction machinery. No rental.
+
+## 2026-12-17 01:33:00 UTC • R3TURNR finished, immediate replies recovered, no advantage from the extra predictor
+
+[Scores](round3/results/R3TURNR/per_panel.csv). All wording sets matched exactly. Original C and G score zero on the right reply at delays 0/1/2. Delays 4/8/32 all give 100/100/100% C and 99.61/100/100% G. Inhibit the choice while charge is travelling, and the original problem with immediate answers disappears. Complete visits motion, future and linear each C 100/100/100, G 99.61/100/99.61%. Each clears 48/48 panels. One-step 40/48, shuffled or absent 0/48. Future is better than shuffled as predicted, no advantage over the wire or linear. Wrong about blind failing. These are four measurements of each world, no independent replication across those word sets. Identical graded outcomes on these acyclic paths do not support a general rule for loops. Original recording error logged above the registration. CPU only.
+
 ## 2026-12-17 01:31:54 UTC • R3REASONR register the only viewer update on a separate set of decks
 
 R3REASON had exact state restore in a new model instance but never answered either useful reply in its eight rooms. Run Reply Lab.cmd --test on the R3ASK display with motion, and reply_exam.py on all three matched C and G seeds. The original viewer is kept for comparison. Use the simple .04 physical inhibitory contact on moving charge. No timing, grammar or weight changes to any parent. A common question phrase surrounds two selected card names in screen order. Show both conditional sketches and demand their exact agreement with the original teaching images. The UI teacher is the user with buttons or text. It controls when to run or pause. No additional model state. The visible fixed wording, number of choices, indicator for when to wait and optical reader are engineered. The circuit supplies the electrical signal, choice, letter and pen outputs.

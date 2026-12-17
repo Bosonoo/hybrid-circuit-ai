@@ -6,6 +6,71 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3ASK • Name and sketch the alternatives before asking
+
+**Pass on a two-choice task.** The circuit now has to fill in the two names in “Do you mean ___ or ___?” before anyone will answer. Each possibility also has to match its own card and six-part sketch. The original timing gives 0/2,304 complete C trials. Holding the output while the pulse travels gives **2,304/2,304 C and 2,298/2,304 G**, with the same result from predicting later evidence. The six GRU misses are on a replacement request in seed 1. This is 256 distinct worlds, each measured three ways on three fitted seeds per family. No reliable family advantage follows from these small differences.
+
+[Conditional read](ask_cell.py) · [teacher and exam](ask_exam.py) · [scorer](ask_report.py) · [108 panels](results/R3ASK/per_panel.csv) · [intervals](results/R3ASK/intervals.csv) · [differences](results/R3ASK/differences.csv)
+
+Take two alternatives from the existing forecast, in left-to-right screen order. Bind the activity on occupied terminals to their visual affinity with each proposed picture. Normalize separately within each address head and use the very same existing pointer, spelling and pen weights for each read. This is a supplied conditional reading operation. No new weights, kept state, answer list or outside second model. The simulator checks the two names regardless of order and requires displayable pointer outputs before answering. The full score also requires both physical positions correct. The number of possible answers, layout and surrounding phrase are fixed. This is grounded selection and retrieval. It does not test writing a question in free English.
+
+| Fit | Task | proposal | both | rotated | follow | changed | complete | delay |
+|---|---|---|---|---|---|---|---|---|
+| Coriginal | plain | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Cmotion | plain | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 4 / 4.63 / 4.63 |
+| Cfuture | plain | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 4 / 4.63 / 4.63 |
+| Goriginal | plain | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 99.22 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Gmotion | plain | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 4 / 4 / 4.63 |
+| Gfuture | plain | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 4 / 4 / 4.63 |
+
+Seed 1 / 2 / 3, percentages except delay in quiet steps. Plain, cross and blind yield identical rows on the same scenes. Salts 655471 and 814307, 128 worlds each. Both requires each possible answer from the same saved question. Rotated delays the first reply by 19 beats and moves the three images. Follow repeats the inconclusive information, demands another valid question, then gives the other reply with moved images. Changed redirects to the excluded third object. Complete includes the unconnected probe. Every physical response requires the position, three letters and all six pen choices. Motion and future each pass all 36 panels. With their respective timing they select and sketch both alternatives correctly in every case. The same output without the visual filtering, without charge, or substituting the third-ranked option produces zero exact proposed pairs. The original contact asks before the alternatives are ready and never qualifies for a reply.
+
+My timing, control and no-extra-gain predictions held. I was wrong to expect changed wording to fail on these panels. Both this check and R3TURNR reused some grammar sets. Neither establishes general language understanding. Run `python ask_exam.py` then `python ask_report.py`. The report can be regenerated without weights.
+
+## R3TURNR • Wait while there is evidence on the way
+
+**Pass on this controlled task.** Vary only when the second clue arrives. With the original joint circuit a reply after 0, 1 or 2 quiet beats fails every time. After 4, 8 or 32 beats the same reply succeeds every time. Holding the first outgoing response while current is moving fixes the immediate exchange. The circuit also learns to predict whether more evidence is coming, with the same exam scores. A direct wire does just as well in these worlds. No basis to scale the predictor from this result alone.
+
+[Contacts and fit](settle_cell.py) · [worlds](settle_world.py) · [exam](settle_exam.py) · [offline report](settle_report.py) · [288 panels](results/R3TURNR/per_panel.csv) · [bounds](results/R3TURNR/intervals.csv) · [matched differences](results/R3TURNR/differences.csv)
+
+### What the intervention changed
+
+After the first request clone the exact pulse. Deliver the same useful reply on each of six schedules, with no intervening words. Gap is **after the request**, so a circuit which first waits internally does not need further time from the user. Count a missing request as failure. Require the physical location, three letters and six drawing choices to be right together.
+
+| Fit | Task | gap0 | gap1 | gap2 | gap4 | gap8 | gap32 |
+|---|---|---|---|---|---|---|---|
+| Coriginal | plain | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cmotion | plain | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Goriginal | plain | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 |
+| Gmotion | plain | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 |
+
+Original asks immediately. Motion adds a contact that inhibits any outgoing choice while more than .04 of the charge is travelling. This is a hand-built circuit rule. It has no task switch, counter or access to a future event. The output choice otherwise comes from the frozen R3TURN joint model. No new state. On a finite path where every travelling unit of charge will reach an endpoint, moving charge nearly equals the coming increase in terminal charge. A persistent loop can break this assumption.
+
+Future learns the change in the four electrical head totals over a quiet interval, using 57,344 moments of the same 1,024 practice histories, no further action labels. Fit a ridge read from current mean hidden responses plus bias, penalty 1, to the last minus the current visual-terminal totals. Use its mean absolute forecast instead of the fixed moving signal. One learns just the next step. Linear learns from 20 inputs and a bias directly. Shuffle permutes the full future targets. Future, one and shuffle add 636 C / 224 G fixed coefficients, linear 84, motion zero. All keep the hand-built inhibitory threshold. All still inherit the camera and language entrances, known legal actions and strong counterfactual training of their parents. No forecast supplies a name or answer.
+
+### All nine decisions
+
+| Fit | Task | complete | all_gaps | unwanted | timeout | split | request_time |
+|---|---|---|---|---|---|---|---|
+| Coriginal | plain | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Cmotion | plain | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 4 / 4.66 / 4.66 |
+| Clinear | plain | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 4 / 4.66 / 4.66 |
+| Cone | plain | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 4.44 / 4.66 / 4.66 |
+| Cshuffle | plain | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 9 / 9 / 9 |
+| Cfuture | plain | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 4 / 4.66 / 4.66 |
+| Goriginal | plain | 0 / 0 / 0 | 0 / 0 / 0 | 0.39 / 0 / 0.39 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Gmotion | plain | 99.61 / 100 / 99.61 | 99.61 / 100 / 100 | 0.39 / 0 / 0.39 | 0 / 0 / 0 | 100 / 100 / 100 | 4 / 4 / 4.66 |
+| Glinear | plain | 99.61 / 100 / 99.61 | 99.61 / 100 / 100 | 0.39 / 0 / 0.39 | 0 / 0 / 0 | 100 / 100 / 100 | 4 / 4.08 / 4.66 |
+| Gone | plain | 66.8 / 100 / 99.61 | 99.61 / 100 / 100 | 33.2 / 0 / 0.39 | 0 / 0 / 0 | 100 / 100 / 100 | 4.41 / 4.47 / 4.39 |
+| Gshuffle | plain | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 9 / 9 / 9 |
+| Gfuture | plain | 99.61 / 100 / 99.61 | 99.61 / 100 / 100 | 0.39 / 0 / 0.39 | 0 / 0 / 0 | 100 / 100 / 100 | 4 / 4 / 4.65 |
+
+Seed order 1 / 2 / 3, percentages except request time in beats. Two new salts 346397 and 553641 with 128 matched worlds each. **All four wording sets yielded the same metrics**, including the new blind forms. One row therefore describes each of plain, aside, cross and blind. These are repeated measurements on 256 worlds, not independent sets of 1,024. Motion, linear and future pass 48/48 panels each. One passes 40/48. Original and shuffle 0/48. Circuit motion and future get 3,072/3,072 complete including replications, G 3,064/3,072. There is no established family advantage here. Timing gains do not erase the earlier grammar failures on different instructions.
+
+Mean squared future change error on the held first questions was about .0000294 for future, .0000131 linear, .03185 one, .39297 shuffled. Motion was zero at recorded precision. Errors are rounded to five decimal places per moment before aggregation. A forecast of later electrical evidence can be used online. Direct measurement is enough here. A higher prediction score alone is no claim of better reasoning.
+
+The first examinations on C1 and G1 reached an obsolete size-record key and stopped without saving. Both were repeated, preserving the fitted models, examiner logic and settings. The registered delay, accuracy and prediction comparisons held. I wrongly expected failures on the fourth word set. For the viewer choose motion, the simplest passing contact. Run `python settle_cell.py`, `python settle_exam.py`, then `python settle_report.py` locally. The report uses only public files.
+
 ## R3REASON • The desktop viewer reproduced the timing failure
 
 **State recovery passed. Live responses failed.** The original [interface](reason_lab.py) ran the [R3TURN joint model](reason_core.py) with familiar instructions on eight new decks. Each of the 48 fit/deck combinations saved at one tick, reloaded into a newly instantiated model from disk and reproduced the same state through the first choice. Each 93,368-byte file includes the 93,332 bytes of neural state, a format and model identifier and an integrity check. No history, text, answer code, teacher or graph in that file outside the actual neural state.

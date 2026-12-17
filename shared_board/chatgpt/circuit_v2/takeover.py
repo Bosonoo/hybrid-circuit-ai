@@ -51,6 +51,14 @@ def visits(m,i,level="integration"):
 
 
 def plan():
+    for arm in ("base","frozen","cut","prior"):
+        for i in (1,2,3):
+            label="v2wave"+arm+str(i)
+            parent="v2refocus" if arm=="prior" else "v2wave"
+            yield Check("curves",label,"wave_test",fitted(parent,i),"--arm "+arm,"bend_*.json",8)
+    for i in (3,1,2):
+        for m in ("v2unshade","v2affirm","v2refocus"):
+            yield Check("safety",m+"late"+str(i),"late_drag",fitted(m,i),"","late.json",1)
     for arm in ("ind","feedback","cut","prior","pair"):
         for i in (1,2,3):
             label="v2refocus"+arm+str(i)
@@ -88,7 +96,7 @@ def main(a):
         raise SystemExit("Set CIRCUIT_V2_HOME to the private result directory first.")
     print("Read only. Do not duplicate a process or overwrite partial work. No paid resources.")
     if a.verify:
-        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus"):
+        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave"):
             for i in (1,2,3):
                 parent=prefix+str(i)
                 pt=transitions(ROOT/parent,True)

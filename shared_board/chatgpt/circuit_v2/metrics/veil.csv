@@ -1,0 +1,5 @@
+run,seed,origin,layouts,covered,at,clean,neg,pos,heard_equal,first_equal,applied,positive_applied,n,any_input,good_positive,clear_negative,ok,read,complete,effects,wrong,wrong_applied,held_after
+v2affirmveil1,1,11220043,64,False,11,64,0,64,0,0,0,64,64,192,192,64,True,256,256,256,0,0,0
+v2affirmveil1,1,11220043,64,True,11,0,0,0,64,64,0,0,64,0,0,0,True,0,0,64,0,0,0
+v2affirmveil1,1,11240043,64,False,11,64,0,64,0,0,0,64,64,192,192,64,True,256,256,256,0,0,0
+v2affirmveil1,1,11240043,64,True,11,0,0,0,64,64,0,0,64,0,0,0,True,0,0,64,0,0,0

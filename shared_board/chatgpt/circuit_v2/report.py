@@ -578,6 +578,53 @@ def reading_checks():
         output("repeat_light.csv",selected)
 
 
+def bending():
+    from collections import Counter,defaultdict
+    import statistics
+    display=[]
+    groups=defaultdict(list)
+    for path in sorted(DATA.glob("v2*/bend_*.json")):
+        r=read(path.relative_to(DATA).as_posix())
+        if not r.get("summary") or not r.get("board"):
+            continue
+        for k,t in r["summary"].items():
+            rec=dict(run=path.parent.name,kind=k,
+                **subset(r,"seed origin held fresh layouts board closer_pairs"))
+            rec.update({key:x for key,x in t.items() if key!="first"})
+            rec.update({"first_"+key:x for key,x in t["first"].items()})
+            display.append(rec)
+        for row in r["rows"]:
+            key=(path.parent.name,r["seed"],r["held"],r["fresh"],row["kind"],row["name"])
+            groups[key].append(row)
+    if display:
+        output("curve_panels.csv",display)
+    rows=[]
+    for key,a in sorted(groups.items()):
+        z=dict(zip(("run","seed","held","fresh","kind","shape"),key))
+        z["n"]=len(a)
+        for k in ("read","started","finished","complete","physical","forbidden","stuck","early","veto",
+                  "halted","closer","curve"):
+            z[k]=sum(r[k] for r in a)
+        for k in ("coverage","stray","coverage1","stray1","angle","trajectory_gap","end_error"):
+            vals=[r[k] for r in a if r[k] is not None]
+            z["mean_"+k]=round(statistics.mean(vals),6) if vals else None
+        z.update({"first_"+k:v for k,v in Counter(r["first"] for r in a if r["first"]).items()})
+        rows.append(z)
+    if rows:
+        output("curve_shapes.csv",rows)
+    late=[]
+    for path in sorted(DATA.glob("v2*/late.json")):
+        z=read(path.relative_to(DATA).as_posix())
+        if "summary" not in z or "held_at_128" not in z:
+            continue
+        q=dict(run=path.parent.name,
+               **subset(z,"seed device layouts readings held_at_128 raw_on_loss blocked held_on_loss complete extended"))
+        q.update(z["summary"])
+        late.append(q)
+    if late:
+        output("timed_drag.csv",late)
+
+
 def paper_results():
     rows=[]
     for path in sorted(DATA.glob("v2*/blank_*.json")):
@@ -602,6 +649,7 @@ def paper_results():
 
 
 def report():
+    bending()
     paper_results()
     reading_checks()
     pilots()

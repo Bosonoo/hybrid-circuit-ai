@@ -42,3 +42,17 @@ All three fits matched 256/256 permissions and had zero new activation on the ea
 ```
 
 Only `--independent` uses the new layouts. `--arm cut` removes the internal excitation. `--arm feedback` removes compensation for the motion so far. `--arm prior` uses the parent without the new projection. None of these switches provide additional information to the learner.
+
+## Independent blank sheets
+
+On `v2refocusind1`, `v2refocusind2` and `v2refocusind3`, every one of the eight banks per fit gave 64/64 correct for each request. The rows below reuse the same 128 starting positions. Each seed saw 1,024 positive strokes overall, 512 refusals and 512 interruptions. Mean endpoint error covers original and changed strokes.
+
+| Fit | Initial DRAFT primary on original layouts | DRAFTR on new layouts | Direction changed | Refused | Released on loss | Mean release error |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 96/512 | 512/512 | 512/512 | 512/512 | 512/512 | 0.299 px |
+| 2 | 96/512 | 512/512 | 512/512 | 512/512 | 512/512 | 0.304 px |
+| 3 | 157/512 | 512/512 | 512/512 | 512/512 | 512/512 | 0.258 px |
+
+All 1,024 revised marks per fit covered every sampled point within 3 px and left no pixels beyond that allowance. The earlier third fit had 277 stuck trials and seven other release errors across the set. The pre-revision failures on 1 and 2 were all no-press. Only the comparison with a common layout is paired. The first new comparison without motion compensation had 0/1,024 whole, even though it travelled in the requested direction in each matched pair. There were 1,019 stuck trials on this control. All visible marks and attempts are simulated.
+
+See [the next experiment](CURVES.md) and [the original and independent panel measurements](metrics/blank.csv).

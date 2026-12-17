@@ -150,6 +150,14 @@ def one(base,verify):
     lesson=load(base/"school.json")
     if "learned" in lesson:
         print("   private focus reading",lesson["exact"],"/",lesson["n"],"fit",lesson["learned"])
+    miss=load(base/"late.json")
+    if "held_at_128" in miss:
+        print("   drag timeout",miss["summary"],"pressure on loss",miss["raw_on_loss"])
+    for f in sorted(base.glob("bend_*.json")):
+        item=load(f)
+        if item.get("summary"):
+            print("  ",f.stem,"matches",item["closer_pairs"],"of",item["layouts"],
+                  "complete and forbidden",{k:(v["complete"],v["forbidden"]) for k,v in item["summary"].items()})
     for f in sorted(base.glob("blank_*.json")):
         data=load(f)
         if data.get("summary"):

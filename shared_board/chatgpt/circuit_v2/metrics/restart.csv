@@ -13,6 +13,9 @@ v2kr,,,,,,,,,True,0.0,
 v2m0b,,,,False,,,False,,,0.0002593994140625,10
 v2m0rb,,,,True,,,True,,,0.0,10
 v2marginre1,142,128,0.0,True,0.0,0.0,True,0.0,,,
+v2marginre2,142,128,0.0,True,0.0,0.0,True,0.0,,,
+v2marginre3,142,128,0.0,True,0.0,0.0,True,0.0,,,
+v2phasere1,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2phasere2,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2phasere3,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2shadere1,142,128,0.0,True,0.0,0.0,True,0.0,,,

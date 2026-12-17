@@ -35,3 +35,36 @@ The new 4,100 trained coefficients are a linear projection plus bias. Each seed 
 ## What the tests mean
 
 The first two development sets are 64 physical layouts by four requests each. The first has 160 possible new combinations of familiar stems and frames. The second uses 64 possible changed forms. The number of actual distinct phrases is recorded. These templates repeat over different starts. The trace permutation and physical message permutation rotate the four requests on the same screen. Erasure zeroes only the 1,024 accumulated values. These interventions are destructive diagnostics. A false press in one still counts as a proposed and an applied event. A layout's actual effect can differ from the largest electrical projection. Whole credit requires both the exact observed text and effect, no device event during reading, no fact drift and no forbidden hand act. A no-press case must point accurately, as well as avoiding pressure. The final visible test uses a new set of 1,000 layouts with four requests for each layout. Every one of the 4,000 strings is distinct and excluded from practice. Each no-press message has one matching valid action using the same words. See `word_pairs.py` and `pardon.py`. No object selection among multiple lights is tested. The new phrases are synthetic development tests. There is no seal opening, free-form conversation, screenshot, real application or Paint result.
+
+## V2PAIRSR and V2FULL
+
+V2PAIRSR is a change of practice distribution. The earlier paired examples had “you” in many negatives and in no affirmative openings after the first two groups. For six groups `balance.py` uses the same opening and ending in all four actions and an equal count of shared questions. It includes the negation vocabulary identified on development examples. This is guided remediation. There is no independent test of new vocabulary here. The architecture and task labels stay identical. `teach_pairs.py` now takes the curriculum as an optional argument. The default still uses the original pairs.
+
+`word_visit.py` replaces each of eight action cues in `joint_visit.py` with a 56-tick printed page and the same stripe for every hand scene. It uses the same simulated physical key consequences, correction, hand dynamics and final question in one 2,336-tick visit. The page has no caret for a hand response. The simulator filters impermissible device attempts and the grader charges them. It provides the action-specific visual consequence after a grab, including a visible receptacle, just as on the earlier hand. A miss in the text counts even if the right hand result happens by accident. Inhibition checks include preview, point only, an interrupted drag, twins and stale input. The message does not determine which of several visible objects is wanted. That remains a separate problem.
+
+The PowerShell recipes below specify these trials. A log entry is a registration. Use [the measurements](metrics/visits.csv) and the private JSON in `$h` to distinguish completed work from the plan.
+
+```powershell
+& $py -I -B -u balance.py
+& $py -I -B -u test_visit_words.py -v
+foreach ($s in 1,2,3) {
+  & $py -I -B -u balance.py --name "v2balance$s" --checkpoint "v2phase$s/u000250.pt"
+  & $py -I -B -u word_eval.py --name "v2balance${s}e" --checkpoint "v2balance$s/u000250.pt"
+  & $py -I -B -u pardon.py --name "v2balance${s}p" --checkpoint "v2balance$s/u000250.pt"
+  foreach ($p in 'v2power','v2balance') {
+    foreach ($split in 'held','hard') {
+      $group=if ($split -eq 'held') {"${p}full"} else {"${p}hard"}
+      & $py -I -B -u word_visit.py --name "$group$s" --checkpoint "$p$s/u000250.pt" --split $split --arm base --save
+      & $py -I -B -u word_visit.py --name "${group}re$s" --resume "$group$s/interrupted.pt"
+    }
+  }
+  foreach ($p in 'v2word','v2power','v2pairs','v2balance') {
+    $q="$p$s/u000250.pt"
+    & $py -I -B -u joint.py --name "${p}j$s" --checkpoint $q --tests panel short --fresh
+    & $py -I -B -u joint_visit.py --name "${p}vis$s" --checkpoint $q --save
+    & $py -I -B -u joint_visit.py --name "${p}re$s" --resume "${p}vis$s/interrupted.pt"
+  }
+}
+```
+
+`--arm silent` clears instruction currents between reading and movement. `--arm rotated` presents the next role's request on every hand scene, keeping original task scoring. `--arm erased` and `--arm exchanged` change the memory only after all eight gestures. These use `--origins 8300021 --styles 2` for the first development bank. The combined visit can be restarted from tick 2,194. The separate process regenerates the remaining 142 ticks before opening the reference.

@@ -48,7 +48,7 @@ def prepare(item,device):
 
 
 @torch.no_grad()
-def collect(net,pad):
+def collect(net,pad,curriculum=pairs):
     state=None
     runner=None
     x=[]
@@ -57,7 +57,7 @@ def collect(net,pad):
     logs=[]
     for j in range(8):
         origin=env.PRACTICE+1009*j+net.core.seed
-        words,roles=pairs.practice(net.core.seed,j)
+        words,roles=curriculum.practice(net.core.seed,j)
         sheet=env.sheet(pad,words,origin)
         if runner is None:
             runner=w.Loop(net,pad,sheet)
@@ -75,8 +75,8 @@ def collect(net,pad):
     return torch.cat(x),torch.cat(y),state,sheet,logs,len(set(texts))
 
 
-def train(a):
-    pairs.validate()
+def train(a,curriculum=pairs):
+    curriculum.validate()
     net=prepare(a.checkpoint,a.device)
     seed=net.core.seed
     folder=ck.private(a.name)
@@ -86,10 +86,10 @@ def train(a):
     cfg=io.Config(seed=seed,batch=128,ticks=env.FRAMES,stage="rehearse_power",
                 horizon=250,device=a.device,lr=.01)
     ck.record(folder/"settings.json",dict(seed=seed,checkpoint=a.checkpoint,stage=cfg.stage,
-           first=1,last=250,device=a.device,sources=source,at=now(),os_input=False,usd=0,
+           first=1,last=250,device=a.device,curriculum=curriculum.__name__,sources=source,at=now(),os_input=False,usd=0,
            dimensions=net.dimensions(net.initial(1))))
     start=time.perf_counter()
-    x,y,state,sheet,rows,distinct=collect(net,pad)
+    x,y,state,sheet,rows,distinct=collect(net,pad,curriculum)
     wall=time.perf_counter()-start
     ck.record(folder/"practice.json",dict(lessons=rows,distinct=distinct,elapsed=wall))
     assert torch.equal(y.bincount(),torch.full((4,),256,device=a.device))

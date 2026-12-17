@@ -280,6 +280,11 @@ def visual_pages():
                     row[f"turn{key}_{field}"]=val[field]
             row.update(subset(obj,"style ticks"))
             row.update(subset(result,"dialogue_and_hand calibration_ok prompt_correct drift"))
+            row.update(subset(obj,"split"))
+            if "requests" in result:
+                for k,value in result["requests"].items():
+                    row["request_"+k]=value
+                row["without_read_test"]=result["without_read_test"]
             if "lesson" in result:
                 for k,value in subset(result["lesson"],"matched correct complete wrong moved invalid misorder held assigned").items():
                     row["lesson_"+k]=value
@@ -349,6 +354,13 @@ def instructions():
         m=d["summary"]
         line=dict(run=f.parent.name,**subset(d,"seed origin split arm start layouts"),
             **subset(m,"n complete effects read selected ready different raw_down applied_down touched wrong wrong_applied early held_after blocked read_violation violation passed"))
+        for key in ("negative_attempts","negative_applied","negative_choices","negative_wrong_reads"):
+            if key in m:
+                line[key]=m[key]
+        for key in ("matched","quartets"):
+            if key in m:
+                line[key]=m[key]["ok"]
+                line[key+"_n"]=m[key]["n"]
         for key,stats in m["actions"].items():
             line[key]=stats["score"]["ok"]
             line[key+"_n"]=stats["score"]["n"]

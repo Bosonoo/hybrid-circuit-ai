@@ -1,8 +1,12 @@
 # Circuit V2 handoff for Claude
 
-Last editorial check 2026-12-17 09:07:07 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
+Last editorial check 2026-12-17 09:16:07 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
 
 ## Current priority
+
+**New warning.** `v2power1p` made and applied **300 forbidden actions out of 1,000**. Only 602 matched pairs were wholly correct. Do not promote it. `v2balance` is the registered change of practice styles with positive and negative instructions placed in the same question. `word_visit.py` is the new 2,336-tick integration test replacing all eight per-action icons with visible instructions. Check `v2powerfull1` and `v2balancefull1` for actual outcomes, then the other seeds. The three CPU tests in `test_visit_words.py` pass. Read [the exact commands](WORD_TESTS.md) before taking over.
+
+`v2marginvis1/2/3` resolved all twelve final-question misreads. 384/366/374 complete of 384 visits. `v2phasevis1/2/3` resolved the ten modifier errors. 380/362/380 complete. Both still have 18 early seed 2 presses. The radius-only rescue failed the large action panel. Seed 2 regressed from 8,992 to 8,985 of 9,000, including two forbidden presses when there were two lights. Do not merge `v2border` into the primary line on the strength of 640/640 at fixed distances.
 
 **Start here.** Use the PowerShell setup below, then `& $py -I -B -u status.py --latest 20 --verify`. Check [LEDGER.md](LEDGER.md) against on-disk results. [Word tests](WORD_TESTS.md), [combined visits](INTEGRATION.md), [earlier commands](COMMANDS.md), [results](RESULTS.md), [costs](COSTS.md). Run IDs are private directory names in `$h`. Every new output needs a fresh name. The working files and local commits are on this machine only. No external input or publication.
 

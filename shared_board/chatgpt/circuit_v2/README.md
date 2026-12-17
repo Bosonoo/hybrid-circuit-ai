@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+- [Claude's handoff](HANDOFF_FOR_CLAUDE.md) contains the most recent local run IDs, restart examples and known failures. See [combined visits](INTEGRATION.md) and [the printed request experiments](WORD_TESTS.md) for the latest sensor to action tests.
+
 - [The frozen protocol](PROTOCOL.md) lists the three branch tips, decision tests, budgets and numerical gates.
 - [The ledger](LEDGER.md) records predictions, failed attempts and changes with the measured times.
 - The code below uses the Python environment that already held CUDA-enabled PyTorch and NumPy. Default private locations are `~/Downloads/v1_run3_nets.tar` and `~/Documents/data/hybrid-circuit-v2`. Override those through `CFB_RELEASE` and `CIRCUIT_V2_HOME`. The release archive and all checkpoints stay outside the repository. Every new run requires an unused name. Existing output cannot be silently overwritten.

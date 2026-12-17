@@ -139,6 +139,9 @@ def one(base,verify):
         if m:
             print("  ",f.stem,"exact read/choice/effect/whole",m["read"],m["selected"],m["effects"],
                   m["complete"],"of",m["n"],"raw/forbidden/early",m["raw_down"],m["wrong"],m["early"])
+            if "matched" in m:
+                print("     negatives raw/applied",m["negative_attempts"],m["negative_applied"],
+                      "matched",m["matched"]["ok"],"all four",m["quartets"]["ok"],"of",m["matched"]["n"])
     cases=load(base/"near.json")
     if cases:
         print("   initial radius/complete/early/stuck",[(x["summary"]["radius"],

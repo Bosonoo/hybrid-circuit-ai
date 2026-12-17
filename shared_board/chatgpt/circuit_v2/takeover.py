@@ -51,6 +51,18 @@ def visits(m,i,level="integration"):
 
 
 def plan():
+    for i in (3,1,2):
+        for m in ("v2tight","v2easea"):
+            yield Check("safety",m+"late"+str(i),"late_drag",fitted(m,i),"","late.json",1)
+            yield Check("safety",m+"home"+str(i),"ease_test",fitted(m,i),"","approach_*.json",2)
+            yield from visits(m,i)
+            yield Check("safety",m+str(i)+"p","pardon",fitted(m,i),"","words_pardon_real.json",1)
+    for arm in ("base","paired","frozen","cut","prior"):
+        for i in (1,2,3):
+            label="v2tight"+arm+str(i)
+            parent="v2refocus" if arm=="prior" else "v2tight"
+            args="--arm base" if arm=="paired" else "--arm "+arm+" --independent"
+            yield Check("curves",label,"wave_test",fitted(parent,i),args,"bend_*.json",8)
     for arm in ("base","frozen","cut","prior"):
         for i in (1,2,3):
             label="v2wave"+arm+str(i)
@@ -96,7 +108,7 @@ def main(a):
         raise SystemExit("Set CIRCUIT_V2_HOME to the private result directory first.")
     print("Read only. Do not duplicate a process or overwrite partial work. No paid resources.")
     if a.verify:
-        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave"):
+        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave","v2tight","v2easea"):
             for i in (1,2,3):
                 parent=prefix+str(i)
                 pt=transitions(ROOT/parent,True)

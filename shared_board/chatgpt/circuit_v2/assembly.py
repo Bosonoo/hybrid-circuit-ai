@@ -44,6 +44,12 @@ def architecture(stage):
     if stage in ("rehearse_detail","rehearse_still"):
         from combine import Detail,Still
         return Detail if stage=="rehearse_detail" else Still
+    if stage=="rehearse_ease":
+        from ease import Ease
+        return Ease
+    if stage=="rehearse_wave_tight":
+        from tight_wave import Tight
+        return Tight
     if stage=="rehearse_wave":
         from wave_field import Wave
         return Wave

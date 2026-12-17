@@ -1,0 +1,107 @@
+[
+ {
+  "after": {
+   "correct": 7979,
+   "gate_mean": 0.03356058895587921,
+   "on": 175,
+   "pointing": 175,
+   "ready": 175,
+   "rmse": 0.056496575474739075
+  },
+  "before": {
+   "correct": 6694,
+   "gate_mean": 0.03356058895587921,
+   "on": 0,
+   "pointing": 0,
+   "ready": 175,
+   "rmse": 0.15048404037952423
+  },
+  "checkpoint": "v2easea1/u000250.pt",
+  "coefficients": 1215,
+  "digest": "ccf9dac80d4c4ca3d2135f4033dbf55cc3f45fca65bdad813dc3aad596e21f4f",
+  "elapsed": 25.490568499983056,
+  "layouts": 512,
+  "observations_reused": true,
+  "parent": "v2tight1/u000250.pt",
+  "patterns": 8192,
+  "per_stream": 128,
+  "raw": 0,
+  "run": "v2easea1",
+  "samples": 8192,
+  "seed": 1,
+  "sha256": "67f5ab08bca15bc45f6995d88443eb9c8bcad85432fb9e526dd5351ddf8f4673",
+  "updates": 250,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "after": {
+   "correct": 7998,
+   "gate_mean": 0.03253385052084923,
+   "on": 168,
+   "pointing": 169,
+   "ready": 169,
+   "rmse": 0.061603281646966934
+  },
+  "before": {
+   "correct": 6736,
+   "gate_mean": 0.03253385052084923,
+   "on": 0,
+   "pointing": 0,
+   "ready": 169,
+   "rmse": 0.15407539904117584
+  },
+  "checkpoint": "v2easea2/u000250.pt",
+  "coefficients": 1215,
+  "digest": "649ad6a43f6ab68ffa6302a981972b33a837b2b3fa2d7d724baa3f1ea1aa3400",
+  "elapsed": 28.070052099996246,
+  "layouts": 512,
+  "observations_reused": true,
+  "parent": "v2tight2/u000250.pt",
+  "patterns": 8192,
+  "per_stream": 128,
+  "raw": 0,
+  "run": "v2easea2",
+  "samples": 8192,
+  "seed": 2,
+  "sha256": "6db1040309fe709fb527f1519db6cf214573084386f9e0e831d137c35b29d2e5",
+  "updates": 250,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "after": {
+   "correct": 7882,
+   "gate_mean": 0.03139380365610123,
+   "on": 175,
+   "pointing": 177,
+   "ready": 177,
+   "rmse": 0.05192643404006958
+  },
+  "before": {
+   "correct": 6660,
+   "gate_mean": 0.03139380365610123,
+   "on": 0,
+   "pointing": 0,
+   "ready": 177,
+   "rmse": 0.14847713708877563
+  },
+  "checkpoint": "v2easea3/u000250.pt",
+  "coefficients": 1215,
+  "digest": "e0d1bf21ad001e6a60e18118e322db7ad99bd78dc620a7836b0c5ae1da7def13",
+  "elapsed": 26.35932909999974,
+  "layouts": 512,
+  "observations_reused": true,
+  "parent": "v2tight3/u000250.pt",
+  "patterns": 8192,
+  "per_stream": 128,
+  "raw": 0,
+  "run": "v2easea3",
+  "samples": 8192,
+  "seed": 3,
+  "sha256": "54ef8b69acceb28acd30d7278d87b66c0b267bf44897eb5f6c4644dd327a27ec",
+  "updates": 250,
+  "usd": 0,
+  "verified": true
+ }
+]

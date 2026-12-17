@@ -1,0 +1,98 @@
+[
+ {
+  "checkpoint": "v2tight1/u000250.pt",
+  "device": "cpu",
+  "digest": "e0304aa301cfb18cd0c837d0eb61e9ad36546b3700dcb54b19d4fbe61a73c390",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 389428,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "old": 6.0,
+  "os_input": false,
+  "parent": "v2wave1/u000250.pt",
+  "run": "v2tight1",
+  "scale": 3.0,
+  "seed": 1,
+  "sha256": "ccf9dac80d4c4ca3d2135f4033dbf55cc3f45fca65bdad813dc3aad596e21f4f",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2tight2/u000250.pt",
+  "device": "cpu",
+  "digest": "b6cd3bea618c07d96ece3f02ee9b15a2d6a5755c29178e1ab605b92373c8cf4a",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 389428,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "old": 6.0,
+  "os_input": false,
+  "parent": "v2wave2/u000250.pt",
+  "run": "v2tight2",
+  "scale": 3.0,
+  "seed": 2,
+  "sha256": "649ad6a43f6ab68ffa6302a981972b33a837b2b3fa2d7d724baa3f1ea1aa3400",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2tight3/u000250.pt",
+  "device": "cpu",
+  "digest": "78a1ffda13c45239a66c6723dcb6b4049c7d3954cd49a1f89098082ecbdd74f8",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 389428,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "old": 6.0,
+  "os_input": false,
+  "parent": "v2wave3/u000250.pt",
+  "run": "v2tight3",
+  "scale": 3.0,
+  "seed": 3,
+  "sha256": "e0d1bf21ad001e6a60e18118e322db7ad99bd78dc620a7836b0c5ae1da7def13",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

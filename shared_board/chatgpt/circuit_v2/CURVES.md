@@ -32,3 +32,30 @@ Use the setup in [the handoff](HANDOFF_FOR_CLAUDE.md). Three independent startin
 ```
 
 The eight full `bend_*.json` panels contain the scores and sampled traces. The two synthetic layout banks share the 128 cursor positions across the paired conditions and seeds. The first bit of each suffix indicates held name and size combination, the second different wording. A restart, safety check or retention result on another candidate cannot qualify this one. [Ledger](LEDGER.md) has the preregistration dated 17 December at 11:26 UTC.
+
+## Results and the one change to tracking
+
+Each seed had 128 cursor starts, each repeated for four combinations of size familiarity and wording and two positive requests. A separate refusal and interruption accompanied each pair. In order by seed the first policy made 835, 969, 955 of 1,024 correct. It obeyed all 512 refusals and 512 interruptions per seed. Zero of 128 waves worked in the first fit, despite making all 128 arches and circles. The second missed 25 paths and 30 releases. All 69 third-fit misses were at release. WAVE missed the joint target. The actual mean coverage at 1 px was only 54.7%, 53.5%, 62.5%.
+
+V2WAVER halves the permitted lag in the phase equation. It reuses the fitted currents and changes zero weights. Retest on independent layouts, then cross-check on the previous ones. A curved stroke begins wherever the pointer already is. No blank page test here asks for a multi-object drawing or an unseen shape category.
+
+```powershell
+& $py -I -B -u tight_wave.py --name localtight1 --checkpoint v2wave1/u000250.pt
+& $py -I -B -u wave_test.py --name localtightbase1 --checkpoint localtight1/u000250.pt --arm base --independent
+& $py -I -B -u wave_test.py --name localtightpaired1 --checkpoint localtight1/u000250.pt --arm base
+```
+
+## V2EASE near contact
+
+In a previously registered 128-tick motor panel, one drag reached the correct target and hesitated before pressure. At 1.427 px from the centre it was inside the score radius yet beyond the onset contact. V2EASE leaves both radii and the timing alone. Fit three more readouts on the 404 final-layer voltages. The 1,215 coefficients estimate a small displacement and whether to move. The teacher supplies a velocity proportional to centre error with a 0.55 px cap. The coupling is strongest within 2.5 px when slow, free, seeing a single mark and outside the steep 1.35 px readiness contact. See [ease.py](ease.py). This coupling and the existing optical location estimate are supplied machinery. A learner still chooses movement and pressure.
+
+Each fit uses 8,192 cached examples from the parent's own approaches, 250 Adam updates, clip 1 and 1,024 sampled examples per update. It changes only the correction. The first run `v2ease3` accessed a substituted telemetry channel and aborted before optimisation. `v2easea1/2/3` use the retinal centre and strength. The three training RMSEs fell from .150/.154/.148 to .056/.062/.052. Every new checkpoint reloaded with numerical identity for the model, simulation, training state and optimiser. A correction to the selected GPU drag on seed 3 brought release from tick 131 to 78. However, the sum in the original batch stayed 199/200 on that seed. Preserve the failure.
+
+```powershell
+& $py -I -B -u fit_ease.py --name localease3 --checkpoint v2tight3/u000250.pt
+& $py -I -B -u late_drag.py --name localdelay3 --checkpoint localease3/u000250.pt
+& $py -I -B -u trace_late.py --name localtrace3 --checkpoint localease3/u000250.pt
+& $py -I -B -u ease_test.py --name localhome3 --checkpoint localease3/u000250.pt
+```
+
+Use the paired parent with the same commands and fresh directory names. Review [timed_drag.csv](metrics/timed_drag.csv), [motion_fit.json](metrics/motion_fit.json) and [curve_panels.csv](metrics/curve_panels.csv). The development homes have 128 near and 128 far starts, four requests per start. Exact setup and cutoffs are in [LEDGER.md](LEDGER.md). All costs here are US$0.

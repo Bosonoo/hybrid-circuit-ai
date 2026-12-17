@@ -147,6 +147,17 @@ def one(base,verify):
             z=data["paired"]
             print("  ",f.stem,"hidden",data["covered"],"whole twins/denied presses",
                   z["clean"],z["neg"],"of",z["n"],"any device on all four",z["any_input"])
+    scale=load(base/"scale.json")
+    if "scale" in scale:
+        print("   phase lag",scale["scale"],"reload",scale["verified"])
+    motion=load(base/"motion_fit.json")
+    if "updates" in motion:
+        print("   correction",motion["updates"],"updates, reload",motion["verified"],
+              "practice error",motion["before"]["rmse"],motion["after"]["rmse"])
+    for f in sorted(base.glob("approach_*.json")):
+        group=load(f).get("summary",{})
+        if group:
+            print("   approach",f.stem,group["complete"],"/",group["n"],group["first"],"local gate",group["gate"])
     lesson=load(base/"school.json")
     if "learned" in lesson:
         print("   private focus reading",lesson["exact"],"/",lesson["n"],"fit",lesson["learned"])

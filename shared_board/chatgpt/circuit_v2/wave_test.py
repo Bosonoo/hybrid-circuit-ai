@@ -193,7 +193,11 @@ def main(a):
         net.cut_field=a.arm=="cut"
         net.cut_lag=a.arm=="lag"
         net.cut_motion=a.arm=="feedback"
-    origins=[school.FIXTURE] if a.fixture else school.ORIGINS
+    if a.fixture and a.independent:
+        raise ValueError("Fixture and independent are exclusive")
+    additional=(11610079,11630077)
+    assert not set(additional)&set(school.ORIGINS)
+    origins=[school.FIXTURE] if a.fixture else additional if a.independent else school.ORIGINS
     n=8 if a.fixture else FULL
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)
@@ -213,6 +217,7 @@ if __name__=="__main__":
     p.add_argument("--checkpoint",required=True)
     p.add_argument("--name",required=True)
     p.add_argument("--fixture",action="store_true")
+    p.add_argument("--independent",action="store_true")
     p.add_argument("--device",default="cuda")
     p.add_argument("--arm",choices=("base","prior","cut","feedback","frozen","lag"),default="base")
     main(p.parse_args())

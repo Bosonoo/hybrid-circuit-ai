@@ -1,5 +1,7 @@
 run,ticks,histories,first_ten,events_exact,state_gap,tape_gap,passed,rng,exact,maximum,updates
 v2affirmfullre1,142,128,0.0,True,0.0,0.0,True,0.0,,,
+v2affirmfullre2,142,128,0.0,True,0.0,0.0,True,0.0,,,
+v2affirmfullre3,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2axisfullre1,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2axisfullre2,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2axisfullre3,142,128,0.0,True,0.0,0.0,True,0.0,,,

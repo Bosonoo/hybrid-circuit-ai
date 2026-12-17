@@ -625,6 +625,35 @@ def bending():
         output("timed_drag.csv",late)
 
 
+    for name in ("motion_fit","scale"):
+        data=[]
+        for path in sorted(DATA.glob(f"v2*/{name}.json")):
+            z=read(path.relative_to(DATA).as_posix())
+            if "verified" in z and "checkpoint" in z:
+                data.append(dict(run=path.parent.name,**z))
+        if data:
+            output(name+".json",data)
+    arrivals=[]
+    for path in sorted(DATA.glob("v2*/approach_*.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        s=d["summary"]
+        for k in ("near","far"):
+            group=s[k]
+            line=dict(run=path.parent.name,origin=d["origin"],seed=d["seed"],distance=k,
+                      bank_gate=s["gate"],**subset(group,"n complete read wrong early violation held_after touched"))
+            for j,v in group["actions"].items():
+                line[j]=v["score"]["ok"]
+                line[j+"_n"]=v["score"]["n"]
+            for j,v in group["first"].items():
+                line["first_"+j]=v
+            for j in ("arrive","brake","first_down","first_motion","switches","release","last_error"):
+                vals=group[j] or (None,)*3
+                line.update({j+"_"+s:v for s,v in zip(("median","p95","max"),vals)})
+            arrivals.append(line)
+    if arrivals:
+        output("approach.csv",arrivals)
+
+
 def paper_results():
     rows=[]
     for path in sorted(DATA.glob("v2*/blank_*.json")):

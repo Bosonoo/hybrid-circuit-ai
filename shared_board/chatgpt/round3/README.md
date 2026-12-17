@@ -8,6 +8,14 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SIGHT • A live view can recover from a late sample and a changed destination
+
+[Open Sight Lab](SIGHT.md) · [Scored visits](results/R3SIGHT/per_panel.csv) · [All continuations](results/R3SIGHT/)
+
+In each of the three circuit and three GRU fits the same pattern holds. On 12 day and separately 12 inverted layouts, changes alone settled on zero initial targets. A one-off glance and the persistent surface alone each settled on 11. With an eight-tick delay the single glance fell to zero. With that delay the combined eye settled on 11 originals and 12 redirected targets, with both continuations correct on **11 of 12**. All 12 scored panels passed the 10-pair floor. The predicted missed pair occurred. All modes missed all 12 faint targets in every fit. Replay from tick 11 reproduced every checked continuation and end fingerprint, including the failures.
+
+Same six frozen eyes, crop and candidate labels, geometry, velocity and brake as R3STILL. Success here means under one pixel on the final tick and no movement on the last five, after 40 ticks per continuation. It does not require maintaining a one-pixel error throughout. The restores are examiner copies, outside model control. Same layout deck across fits. This is a small sandbox with single targets and no clicks. The tests exercise the same stepping code as the window. A separate hidden-window smoke test exercised controls and replay.
+
 ## R3BIND • What a trained reader actually does with 32 spatial signals
 
 The question after removing the map is “Which row held the point in this column?” Two maps have the same column and row totals, the points trade partners, and the reader must answer for every occupied column on **both** maps. The column cue is supplied. The input starts at the ideal 16 by 16 activity map with one equal-weight point per occupied column. There is no camera or cursor in this study.

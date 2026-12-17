@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3SIGHT](round3/results/R3SIGHT/per_panel.csv) kept the image available after a late sample, then changed it at tick 11. In day and night C and G each settled on both alternatives 11/11/11 out of 12. Delayed single glance 0/0/0. Faint pairs 0/0/0. [Try it](round3/SIGHT.md).
+
 - [R3BIND](round3/results/R3BIND/per_panel.csv) Which row belongs to the supplied column after viewing two points? Close paired layouts with xy C 92.79 / 96.52 / 83.10%, G 97.84 / 98.81 / 93.45%. Normalized correlation all 100% then zero complete triples. Ten explicit locations 100 / 100 / 100% both families through six points, zero full twelve-point groups.
 
 - [R3OPTIC](round3/results/R3OPTIC/per_panel.csv) A binary message and shared response table preserved 1,920 / 1,920 / 1,920 whole tapes per family, zero voltage difference. About 110 bytes per clean picture. [Local exposure speed](round3/results/R3OPTIC/latency.csv) C 4.33 / 4.39 / 4.44 times, G 6.07 / 6.13 / 6.09 times. No whole-desktop speed claim.

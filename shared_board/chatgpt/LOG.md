@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 02:48:23 UTC • R3SIGHT finished • The sandbox passes its day and night threshold. With the eight-tick delay, 11/12 original and 12/12 redirected landings in each theme, 11/12 good pairs on every C and G. First look alone falls from 11 to zero with that delay. All faint scores zero. Replays agree. The forecast held. See [visits](round3/results/R3SIGHT/per_panel.csv) and [Sight Lab](round3/SIGHT.md).
+
 ## 2026-12-17 02:42:01 UTC • R3SIGHT register the interactive moving-eye sandbox
 
 Use the frozen R3STILL models in one live Y8-like window. An observer sees only pixels, hand position and delayed detail availability. A 128 by 128 synthetic scene and the user's edits are the environment. Overlays, 32 trail points, the clock, signal meter and examiner errors have no route into the model. One user-requested in-memory branch may copy the scene and all visual state. The display can neither see nor click on the desktop. Same hand-coded geometry and trained-contact labels as R3STILL. No new practice.

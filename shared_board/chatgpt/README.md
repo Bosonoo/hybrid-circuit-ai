@@ -8,6 +8,7 @@
 
 | Try locally | What to look for | Check the evidence online |
 |---|---|---|
+| [Sight Lab](round3/SIGHT.md) | Delay the sharp view, compare Changes, First look and Both and interrupt a movement. | [Window trials](round3/results/R3SIGHT/per_panel.csv) |
 | [Reply Lab](round3/REPLY.md) | Save a question in progress. Give two different replies starting from that identical state. | [Timing failure](round3/results/R3TURN/per_panel.csv) · [isolated delay](round3/results/R3TURNR/per_panel.csv) · [two answers](round3/results/R3ASK/per_panel.csv) |
 | [Verb Lab](round3/VERBS.md) | Demonstrate an unfamiliar word by releasing a tile. Then use it to preview or keep a design. | [New word comparison](round3/results/R3FOCUS/per_panel.csv) · [permission errors](round3/results/R3STAMPR/request_intervals.csv) |
 | [Design Lab](round3/DESIGN.md) | Correct a preference, rename the picture and watch the model change course while moving. | [Joint visits](round3/results/R3PORTR/per_panel.csv) · [language limits](round3/results/R3PORTB/per_panel.csv) |

@@ -179,7 +179,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,9703,9251dcab8da9ce6b18dece7a62434ef1
+index,methods.csv,9788,f9fd150a2763d81d2a6edb3a25b9799f
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3X,overlap.py,6694,3177271b84e1ef49aa0dc2c898295817
 R3XR,overlap_challenge.py,5365,4fc1a029b84c906f832e127af7ae4a61
@@ -2018,6 +2018,9 @@ R3TURNR,settle_cell.py,4823,949fd0b3afaca4e93ec66954610be908
 R3TURNR,settle_exam.py,5541,efb26062679fe561b8aeef41b710dd0f
 R3TURNR,settle_report.py,4791,3b636dc5e988ac8fc3392a92f69f5cdc
 R3TURNR,settle_world.py,4159,931c2aeef4b6dcc577c5f23f83cb63b1
+R3OPTIC,sheet.py,6250,57374fd5e550d542acc80eae42fff5a5
+R3OPTIC,sheet_exam.py,5097,959bda3deedeebb3f6c3cc26c2f79557
+R3OPTIC,sheet_report.py,3227,a73bde90ba66b2a3c2c4b98d5ff56c51
 R3SHIFT,shift_cell.py,2833,b51952a3253053c0f5f68e409e7dfa18
 R3SHIFT,shift_exam.py,3221,016645ba887efbb736578df1d908214c
 R3SHIFT,shift_report.py,7095,4f757a8c766750139ca56284bf60c517

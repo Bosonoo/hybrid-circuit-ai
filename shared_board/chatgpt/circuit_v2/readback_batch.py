@@ -67,9 +67,12 @@ def run(a):
     net,d=assembly.load(a.checkpoint,a.device)
     stage=d["config"]["stage"]
     kind=stage.removeprefix("rehearse_")
-    assert kind in ("contacttime","reflect","backoff")
+    assert kind in ("contacttime","reflect","backoff","width","distinguish")
     source=parent_check(a.checkpoint,kind+".json")
     assert source["verified"]
+    if kind in ("width","distinguish"):
+        from lineage import ancestor
+        assert ancestor(source,"scriber")["scores"]["passed"]
     n,origins=rb.PANEL["check"]
     origin,=origins
     folder=ck.private(a.name)

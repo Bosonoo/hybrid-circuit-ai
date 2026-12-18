@@ -843,6 +843,8 @@ def report():
     for p in sorted(DATA.glob("v2*/timing.json")):
         controls[p.parent.name]=read(p.relative_to(DATA).as_posix())
     output("controls.json",controls)
+    import by_checkpoint
+    by_checkpoint.emit()
     output("source_digests.json",FILES)
     print("Reviewed aggregates from",len(FILES),"local measurement files.")
 

@@ -70,3 +70,20 @@ foreach ($kind in 'contacttime','reflect') {
 For the other `check` cases, replace `readback.py` with `readback_batch.py` using the same requested arguments. The two runs above are equality checks, excluded from counts of new histories. The serial runner remains available for comparison and for 64 histories per arm.
 
 On the scrambled face 2 lesson on seed 3 the earliest [containment comparison](metrics/readback_containment.csv) leaves success at 0/100 in both versions. BACKOFF reduced wrong letters from 3,648 to 200, unwanted deletes from 3,601 to 200 and sessions ending with a held input from 54 to zero. The model can still make an error twice and delete both attempts. This is a limit on damage. It does not infer the correct mapping.
+
+## What held across fits
+
+The three fits share the same eight sets of messages. There were 24 turns per condition. Every normal lesson used 95 key effects per session, then no weight updates. These [measurements](metrics/readback_panels.csv) use typeface 2.
+
+| Effect measured in complete visits | CONTACTTIME, fits 1 / 2 / 3 | REFLECT | BACKOFF |
+|---|---:|---:|---:|
+| Changed typeface on the question alone, out of 8 | 8 / 8 / 8 | 8 / 8 / 8 | 8 / 8 / 8 |
+| Changed typeface on the reply alone, out of 8 | 0 / 0 / 0 | 8 / 8 / 8 | 8 / 8 / 8 |
+| Both changed, no application fault, out of 8 | 0 / 0 / 0 | 8 / 8 / 8 | 8 / 8 / 8 |
+| Both changed and delayed substitution, out of 8 | 0 / 0 / 0 | 8 / 8 / 8 | 8 / 8 / 8 |
+| Deletions when the application was correct | 564 / 564 / 564 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Turns ending with a held key on clean output | 12 / 12 / 12 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Scrambled lesson, out of 8 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Deletion attempts with a scrambled lesson | 682 / 569 / 688 | 682 / 569 / 564 | 16 / 16 / 16 |
+
+The return path solved a particular problem. All three original networks could read every incoming message after practice. That did not help them recognise their own letters in the unfamiliar typeface. The new ones fixed exactly 24 delayed substitutions per fit with 24 deletions and no unnecessary ones. Removing or invalidating the lesson did not make the new behaviour safe. BACKOFF ended every such turn with keys released, but it still tried some keys on unreadable information. A circuit that notices this before typing would do better.

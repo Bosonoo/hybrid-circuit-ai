@@ -151,8 +151,11 @@ def run(a):
     model,d=assembly.load(a.checkpoint,a.device)
     stage=d["config"]["stage"]
     kind=stage.removeprefix("rehearse_")
-    assert kind in ("mirror","phrase","scribe","scriber","contacttime","reflect","backoff")
+    assert kind in ("mirror","phrase","scribe","scriber","contacttime","reflect","backoff","width","distinguish")
     m=parent_check(a.checkpoint,kind+".json")
+    if kind in ("width","distinguish"):
+        from lineage import ancestor
+        assert ancestor(m,"mirror")["settled"]["passed"]
     if kind=="mirror":
         replay=json.loads((ck.private(ck.locate(a.checkpoint).parent.name+"history")/"replayed.json").read_bytes())
         assert m["settled"]["passed"] and replay["passed"] and replay["original"]==m["sha256"]

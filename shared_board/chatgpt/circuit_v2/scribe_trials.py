@@ -165,23 +165,19 @@ def tally(rows):
 def run(a):
     model,d=assembly.load(a.checkpoint,a.device)
     kind=d["config"]["stage"].removeprefix("rehearse_")
-    assert kind in ("scribe","mirror","scriber","contacttime","reflect","backoff")
+    assert kind in ("scribe","mirror","scriber","contacttime","reflect","backoff","width","distinguish")
     m=parent_check(a.checkpoint,kind+".json")
-    if kind in ("scribe","scriber","contacttime","reflect","backoff"):
+    if kind in ("scribe","scriber","contacttime","reflect","backoff","width","distinguish"):
+        from lineage import ancestor
         assert m["verified"]
-        source=m
-        for stage,parent in (("backoff","reflect"),("reflect","contacttime"),("contacttime","scriber")):
-            if source["stage"]=="rehearse_"+stage:
-                m0=parent_check(source["checkpoint_parent"],parent+".json")
-                assert m0["sha256"]==source["source"]
-                source=m0
+        source=m if kind=="scribe" else ancestor(m,"scriber")
         assert source["scores"]["passed"]
         model.unverified=a.control=="down"
         model.rotate=a.control=="shuffle"
     else:
         assert a.control=="normal" and m["settled"]["passed"]
     import type_study
-    assert a.lesson=="none" or (a.face>=2 and kind in ("scriber","contacttime","reflect","backoff"))
+    assert a.lesson=="none" or (a.face>=2 and kind in ("scriber","contacttime","reflect","backoff","width","distinguish"))
     origins=ORIGINS[a.split]
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)

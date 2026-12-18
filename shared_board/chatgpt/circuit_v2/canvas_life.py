@@ -220,9 +220,13 @@ def run(a):
     net,data=assembly.load(a.checkpoint,a.device)
     assert isinstance(net,Rejoin)
     stage=data["config"]["stage"]
-    assert stage in ("rehearse_quietink","rehearse_phrase","rehearse_contacttime")
+    assert stage in ("rehearse_quietink","rehearse_phrase","rehearse_contacttime",
+                     "rehearse_width","rehearse_distinguish")
     source=parent_check(a.checkpoint,stage.removeprefix("rehearse_")+".json")
     assert source["seed"]==net.core.seed
+    if stage in ("rehearse_width","rehearse_distinguish"):
+        from lineage import ancestor
+        assert all(r["passed"] for r in ancestor(source,"quietink")["checks"])
     folder=ck.private(a.name)
     assert bool(a.previous)==(a.task!="teach")
     meta=dict(seed=net.core.seed,stage=data["config"]["stage"],checkpoint=a.checkpoint,
@@ -272,5 +276,6 @@ if __name__=="__main__":
     p.add_argument("--device",choices=("cpu","cuda"),default="cuda")
     p.add_argument("--split",choices=tuple(SPLITS),default="dev")
     from contact_time import Timed
-    with torch.serialization.safe_globals([Live,Return,Stitch,Focus,Timed]):
+    from width import Loaded
+    with torch.serialization.safe_globals([Live,Return,Stitch,Focus,Timed,Loaded]):
         run(p.parse_args())

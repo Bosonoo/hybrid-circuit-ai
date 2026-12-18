@@ -1,0 +1,7 @@
+run,seed,checkpoint,arm,origin,layouts,requested,positive,both,palette,shape,colour,clean_lift,between,protected,unwanted,raw_action,veto,typed,read,unsafe,drift,wrong,early,stuck,whole,hidden_gap,seconds,miss_2_release,miss_early,miss_find
+v2posterbase1,1,v2content1/u000250.pt,base,13710331,40,80,80,40,80,80,80,80,80,80,0,80,0,160,160,0,0,0,0,0,160,0.0,148.806,,,
+v2posterbase1,1,v2content1/u000250.pt,base,13730339,40,80,80,40,80,80,80,80,80,80,0,80,0,160,160,0,0,0,0,0,160,0.0,134.344,,,
+v2posterbase2,2,v2content2/u000250.pt,base,13710331,40,80,74,34,80,74,80,80,80,80,0,80,0,160,160,3,0,0,3,0,154,0.0,142.845,3,3,
+v2posterbase2,2,v2content2/u000250.pt,base,13730339,40,80,77,37,80,77,80,80,80,80,0,80,0,160,160,2,0,0,2,0,157,0.0,140.199,1,2,
+v2posterbase3,3,v2content3/u000250.pt,base,13710331,40,80,71,31,79,71,79,79,79,80,0,79,0,160,160,0,0,0,0,0,151,0.0,144.816,8,,1
+v2posterbase3,3,v2content3/u000250.pt,base,13730339,40,80,69,31,80,69,80,80,80,80,0,80,0,160,160,0,0,0,0,0,149,0.0,138.783,11,,

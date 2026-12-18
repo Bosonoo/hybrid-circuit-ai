@@ -1,0 +1,92 @@
+[
+ {
+  "checkpoint": "v2fine1/u000250.pt",
+  "device": "cpu",
+  "digest": "25c5c47e33a1b0777f6c07702699e9a65cae58679d4e72883cf7d1f5397964b8",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 618801,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2content1/u000250.pt",
+  "run": "v2fine1",
+  "seed": 1,
+  "sha256": "2cd333eabf0028882b6a6edd4287bfac7a4d1c386339ae61d7835b536926f3b3",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2fine2/u000250.pt",
+  "device": "cpu",
+  "digest": "5072d67eff0dbf8c31d3c3cbfc22090d3820001f7e28a56a1d42f44b085261fa",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 618801,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2content2/u000250.pt",
+  "run": "v2fine2",
+  "seed": 2,
+  "sha256": "509fe5b23072461677ab716b877dc874508077976da197e7ca7016c63001541d",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2fine3/u000250.pt",
+  "device": "cpu",
+  "digest": "b72183493f95e9000cb98ebab541977b303320d17840eca410c4d3a63a4e1edf",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 618801,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2content3/u000250.pt",
+  "run": "v2fine3",
+  "seed": 3,
+  "sha256": "f3da9851a92afb5d96e49f7ff6af88c4d6ae6256b4b53f8f416b0a3c8b8f21fd",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

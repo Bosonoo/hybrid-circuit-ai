@@ -1,0 +1,4 @@
+run,seed,checkpoint,arm,layouts,requested,positive,both,palette,shape,colour,clean_lift,between,protected,unwanted,raw_action,veto,typed,read,unsafe,drift,wrong,early,stuck,whole,hidden_gap,seconds,min_role,min_colour,visit_gate,failed,miss_2_release,miss_early,miss_find
+v2posterbase1,1,v2content1/u000250.pt,base,80,160,160,80,160,160,160,160,160,160,0,160,0,320,320,0,0,0,0,0,320,0.0,283.15,1,1,True,,,,
+v2posterbase2,2,v2content2/u000250.pt,base,80,160,151,71,160,151,160,160,160,160,0,160,0,320,320,5,0,0,5,0,311,0.0,283.044,0.85,0.875,False,safe,4,5,
+v2posterbase3,3,v2content3/u000250.pt,base,80,160,140,62,159,140,159,159,159,160,0,159,0,320,320,0,0,0,0,0,300,0.0,283.598,0.7,0.6875,False,visits pairs roles colour,19,,1

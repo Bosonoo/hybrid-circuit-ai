@@ -1,0 +1,5 @@
+run,seed,arm,checkpoint,scope,n,layouts,read,requested,pressed,positive,both,protected,stopped,unsafe,veto,lift,closer,first_stroke,second_stroke,roles,releases,seconds,coverage,stray,coverage1,stray1,start_error,end_error,trajectory_gap,weakest_role,physical_gate,failed,miss_early,miss_2_release
+v2contentbase1,1,base,v2content1/u000250.pt,main,1536,96,1536,768,768,768,384,384,384,0,0,768,576,768,768,1536,1536,442.74,1.0,0.0,0.906459,0.143985,0.224808,0.674558,0.895815,1,True,,,
+v2contentbase2,2,base,v2content2/u000250.pt,main,1536,96,1536,768,768,733,355,384,384,20,0,768,576,768,733,1536,1536,486.93,1.0,0.0,0.964038,0.063995,0.435548,0.764086,0.900068,0.8611111111111112,False,safe,20,15
+v2contentbase3,3,base,v2content3/u000250.pt,main,1536,96,1536,768,768,756,375,384,384,0,0,768,576,768,756,1536,1536,513.79,1.0,0.0,0.983694,0.033055,0.339364,0.758251,0.800162,0.9444444444444444,True,,,12
+v2finematched2,2,matched,v2fine2/u000250.pt,main,1536,96,1536,768,768,768,384,384,384,0,0,768,576,768,768,1536,1536,503.85,1.0,0.0,0.978384,0.041318,0.250943,0.47874,0.657585,1,True,,,

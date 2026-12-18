@@ -6,6 +6,8 @@ For takeover, use [the handoff](HANDOFF_FOR_CLAUDE.md) and [the command list](CO
 
 ## Latest drawing experiments
 
+- [Meaningful word order](CONTENT.md) preserved the last relevant shape even when a filler word followed. [The combined colour visits](POSTER.md) tested two ordered strokes, a physical palette choice and recall on the same checkpoint. Fits finished 160, 151 and 140 of 160 requests, failing the joint gate.
+
 - The [ten-colour drawing study](TINT.md) improved from 51 / 45 / 38 drawn correctly out of 160 to 160 / 160 / 160 on fresh scenes with the two changes together. The same model selected paint with actual clicks and answered by key events. It still needs an independently verified colour receipt. The old two-swatch renderer also exposed a [critical regression](GAMUT.md).
 - The [ordered pair experiment](ORDERED.md) asks the same hand to lift and travel to a second stroke in one uninterrupted run. The delivered physical scores, including failures, are separate from the supervised waveform and word-contact diagnostics. Their exact overlap and pass lines are in the [ledger](LEDGER.md).
 - New experiments use only the local machine. All are development checks. No application was operated or owner screen captured. The 20 ms runtime line remains open.

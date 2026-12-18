@@ -10,6 +10,12 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage=="rehearse_fine":
+        from fine import Fine
+        return Fine
+    if stage in ("rehearse_content","rehearse_open_input"):
+        from content import Content,Open
+        return Content if stage=="rehearse_content" else Open
     if stage=="rehearse_agreement":
         from agreement import Agreement
         return Agreement

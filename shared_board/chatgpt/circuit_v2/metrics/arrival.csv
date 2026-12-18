@@ -1,0 +1,5 @@
+run,seed,previous,checkpoint,origin,arm,steps,device,valid,traces,gap,levels,matches,tests,readings,stable,alarm,false_alarm,missed
+v2arrival1gpu,1,v2widthtrial1check,v2width1/u001000.pt,18131071,reverse,850,cuda,True,3,7.552715396741405e-05,3,18,18,75,75,0,0,0
+v2arrival2gpu,2,v2widthtrial2check,v2width2/u001000.pt,18131071,reverse,850,cuda,True,4,7.033954170765355e-05,4,18,18,70,70,9,9,0
+v2arrival3,3,v2widthtrial3check,v2width3/u001000.pt,18131071,reverse,850,cpu,False,3,4.612294673919678,1,1,19,80,,,,
+v2arrival3gpu,3,v2widthtrial3check,v2width3/u001000.pt,18131071,reverse,850,cuda,True,3,7.28796876501292e-05,3,19,19,80,79,19,18,0

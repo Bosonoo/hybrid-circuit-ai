@@ -39,3 +39,9 @@ foreach ($i in 1,2,3) {
 & $py -I -B decision_scores.py
 & $py -I -B width_scores.py
 ```
+
+## Realised action on the same rendered request
+
+In the [measured hand comparison](metrics/tool_transfer.csv) DISTINGUISH read 16/16 positive requests per fit and granted 0/16. RELATED read and completed 16/16 on each of 1, 2 and 3. That includes eight pencil and eight brush drawings with the demonstrated symbols and both pigments. Each produced 80 stable stroke starts. Both models declined the other 16 requests per fit. No guard supplied a positive event. My predicted residual movement error did not appear on this assignment. The failure on the reversed lesson remains separately recorded in [ARRIVE](ARRIVE.md).
+
+Each pair shares all screen pixels, background, teaching chart, physical symbols, earlier questions and task roles. The [matched differences](metrics/tool_effects.csv) therefore isolate the added opening directions on these eight layouts. All three fits used the same cases. The result concerns a familiar word used in a different request. It says nothing about an arbitrary new verb or a new application. The next [longer instruction](OPEN.md) is assessed separately.

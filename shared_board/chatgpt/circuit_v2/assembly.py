@@ -19,6 +19,15 @@ def architecture(stage):
     if stage=="rehearse_credible":
         from credible import Credible
         return Credible
+    if stage=="rehearse_compare":
+        from compare_hand import Compare
+        return Compare
+    if stage=="rehearse_open":
+        from fourth_line import Open
+        return Open
+    if stage=="rehearse_arrive":
+        from arrive import Arrive
+        return Arrive
     if stage=="rehearse_related":
         from related import Related
         return Related

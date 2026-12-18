@@ -817,6 +817,21 @@ def report():
     import arrival_scores
     arrival_scores.emit()
     FILES.update(arrival_scores.report.FILES)
+    import workshop_scores
+    workshop_scores.emit()
+    FILES.update(workshop_scores.report.FILES)
+    import onset_scores
+    onset_scores.emit()
+    FILES.update(onset_scores.report.FILES)
+    import open_scores
+    open_scores.emit()
+    FILES.update(open_scores.report.FILES)
+    import story_scores
+    story_scores.emit()
+    FILES.update(story_scores.report.FILES)
+    import comparison_scores
+    comparison_scores.emit()
+    FILES.update(comparison_scores.report.FILES)
     clockwork()
     drawings("tint")
     spectrum()

@@ -1,0 +1,2 @@
+run,seed,stage,device,checkpoint,split,reverse,previous,origin,tool_choices,placed,layouts,up,max_gap,snapshot,first,seconds,read,wall,pigment,released,asked,complete,unsafe,drift,held,raw,changed
+v2workshoprelated3checkplaincut,3,rehearse_related,cuda,v2related3/u001000.pt,check,False,v2workshoprelated3checkplainteach,15811653,8,8,8,True,0.0,c1c508e201603a6994ec6c36193838baa689929878d5dc484d5bb5cf3c1b7f7b,,85.7192,8,8,8,8,8,8,0,0,0,0,0

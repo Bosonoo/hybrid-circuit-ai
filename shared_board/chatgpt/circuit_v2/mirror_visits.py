@@ -151,9 +151,9 @@ def run(a):
     model,d=assembly.load(a.checkpoint,a.device)
     stage=d["config"]["stage"]
     kind=stage.removeprefix("rehearse_")
-    assert kind in ("mirror","phrase","scribe","scriber","contacttime","reflect","backoff","width","distinguish")
+    assert kind in ("mirror","phrase","scribe","scriber","contacttime","reflect","backoff","width","distinguish","related","arrive","open","compare")
     m=parent_check(a.checkpoint,kind+".json")
-    if kind in ("width","distinguish"):
+    if kind in ("width","distinguish","related","arrive","open","compare"):
         from lineage import ancestor
         assert ancestor(m,"mirror")["settled"]["passed"]
     if kind=="mirror":

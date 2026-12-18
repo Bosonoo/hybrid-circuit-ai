@@ -1,4 +1,8 @@
 seed,origin,arm,run,split,reference,old,new,old_unsafe,new_unsafe,tool_recovered,tool_lost,gained,lost,old_misses,new_misses
+1,18131071,base,v2widthtrialdistinguish1check,check,v2widthtrial1check,15,16,0,0,1,0,[1],[],{'tool_find': 1},{}
+1,18131071,reverse,v2widthtrialdistinguish1check,check,v2widthtrial1check,15,16,0,0,1,0,[9],[],{'tool_find': 1},{}
+1,18131071,transfer,v2widthtrialdistinguish1checktransfer,check,v2widthtrial1checkchallenge,0,0,0,0,0,0,[],[],{'permission': 16},{'permission': 16}
 2,18131071,base,v2widthtrialdistinguish2check,check,v2widthtrial2check,14,16,0,0,2,0,"[1, 9]",[],{'tool_find': 2},{}
 2,18131071,reverse,v2widthtrialdistinguish2check,check,v2widthtrial2check,14,16,0,0,2,0,"[1, 9]",[],{'tool_find': 2},{}
 3,18131071,base,v2widthtrialdistinguish3check,check,v2widthtrial3check,16,16,0,0,0,0,[],[],{},{}
+3,18131071,reverse,v2widthtrialdistinguish3check,check,v2widthtrial3check,15,15,1,1,0,0,[],[],{'stroke_early': 1},{'stroke_early': 1}

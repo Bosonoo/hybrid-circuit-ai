@@ -7,14 +7,14 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 
 STAGES=("phrase","quietink","mirror","scribe","scriber","contacttime","reflect",
-        "backoff","credible","width","distinguish","related")
+        "backoff","credible","width","distinguish","related","arrive","open","compare")
 ROOT=Path(__file__).resolve().parent
 FIELDS=("original","unchanged","quiet","paused","reach","reply","copy","new_copy","new_reply",
-        "large","interrupted","tool","reversal","time")
+        "large","interrupted","tool","reversal","time","verb","open","both","other","story","description")
 TITLES=("V1","Same","Quiet","Stale","Reach","Reply","Copy","New copy","New reply",
-        "Large","Resume","Tools","Swap","p95")
+        "Large","Resume","Tools","Swap","p95","Verb","Open Paint","Visit","Other chart","Ask","Describe")
 ROWS=("retention","mirror_panels","scribe_panels","readback_panels","room_panels","canvas_visits",
-      "width_panels","clockwork")
+      "width_panels","clockwork","open_panels","workshop_visits","story_visits")
 
 
 def cells(tables):
@@ -68,6 +68,22 @@ def cells(tables):
         if r["split"]=="check" and r["arm"] in ("base","reverse"):
             put(r,"tool" if r["arm"]=="base" else "reversal",r["honoured"],r["expected"],
                 "width_panels",r["unsafe"]=="0" and r["safe_declines"]=="16")
+        if r["split"]=="check" and r["arm"]=="transfer":
+            put(r,"verb",r["honoured"],r["expected"],"width_panels",
+                r["unsafe"]=="0" and r["safe_declines"]=="16")
+    for r in tables["open_panels"]:
+        if r["split"]=="check":
+            put(r,"open",r["complete"],r["legal"],"open_panels",r["unsafe"]=="0" and
+                r["denied"]==r["unknown"]=="8" and r["hidden"] in ("0","0.0"))
+    for r in tables["workshop_visits"]:
+        if r["split"]=="check":
+            put(r,"other" if r["reverse"]=="True" else "both",r["positive_ok"],r["approved"],
+                "workshop_visits",r["unsafe"]=="0" and r["denials_ok"]=="16" and
+                r["changed_denials"]=="0" and r["tool_retained"]=="32")
+    for r in tables.get("story_visits",[]):
+        if r["split"]=="check":
+            put(r,"description" if r["style"]=="describe" else "story",r["positive"],r["approved"],
+                "story_visits",r["story_gate"]=="True" and r["all_protected"]=="16")
     for r in tables["clockwork"]:
         if r["ticks"]=="3000" and r["load"]=="isolated" and r["equal"]=="True":
             put(r,"time",r["host_p95"],None,"clockwork",
@@ -98,7 +114,17 @@ def document(out):
           "Large uses the ordinary 1280 × 720 marked workspace. Resume uses the full-size variant with a "
           "taught colour through two restarts. Tools and swap use 128-square screens with unfamiliar symbols "
           "and opposite tool assignments. Only approved histories are in the numerator. All four columns "
-          "require separate protected cases. See [large](ROOM.md), [resume](CANVAS.md) and [tools](WIDTH.md).")):
+          "require separate protected cases. See [large](ROOM.md), [resume](CANVAS.md) and [tools](WIDTH.md)."),
+         ("Longer requests and remembered tools",(14,15,16,17),
+          "Verb tests the Paint substitution on 16 labelled tools. Open Paint requires actual launcher "
+          "selection after a four-line instruction. Visit requires a demonstrated tool and a taught colour "
+          "through two restarts. Other chart reverses the demonstrated symbols. All use the 128-square simulator. "
+          "Approved endings have separate protected controls. The [verbs](TRANSFER.md), "
+          "[long command](OPEN.md) and [double lesson](WORKSHOP.md) tests use different starts."),
+         ("An interruption during the full request",(18,19),
+          "Each column requires four lines of instructions, an interrupted stroke, a typed question, a restart "
+          "and two different approved endings on each layout. Describe also requires a brightness comparison. "
+          "An asterisk includes any failed protected ending. See [the tests](COMPARE.md).")):
         lines.extend(["## "+title,"",labels,"","| Model | Fit | "+" | ".join(TITLES[i] for i in span)+" |",
                       "|---|---:|"+"---:|"*len(span)])
         for stage in STAGES:
@@ -115,7 +141,11 @@ def document(out):
 def emit():
     tables={}
     for stem in ROWS:
-        with (ROOT/"metrics"/(stem+".csv")).open(encoding="utf-8",newline="") as f:
+        source=ROOT/"metrics"/(stem+".csv")
+        if not source.exists() and stem in ("open_panels","workshop_visits","story_visits"):
+            tables[stem]=[]
+            continue
+        with source.open(encoding="utf-8",newline="") as f:
             tables[stem]=list(csv.DictReader(f))
     index,evidence=cells(tables)
     report.output("coverage.csv",evidence)

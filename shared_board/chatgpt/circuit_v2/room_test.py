@@ -236,21 +236,26 @@ def run(a):
     from contact_time import ContactTime
     from width import Width
     from distinguish import Distinguish
-    stage=next(k for k in ("distinguish","width","contacttime","phrase","quietink","room")
+    from related import Related
+    from arrive import Arrive
+    from fourth_line import Open
+    from compare_hand import Compare
+    stage=next(k for k in ("compare","open","arrive","related","distinguish","width","contacttime","phrase","quietink","room")
                if (parent/(k+".json")).is_file())
     verified=parent_check(a.checkpoint,stage+".json")
     source=verified
-    if stage in ("contacttime","width","distinguish"):
+    if stage in ("contacttime","width","distinguish","related","arrive","open","compare"):
         from lineage import ancestor
         source=ancestor(source,"phrase")
-    if stage in ("phrase","contacttime","width","distinguish"):
+    if stage in ("phrase","contacttime","width","distinguish","related","arrive","open","compare"):
         before=parent_check(source["checkpoint_parent"],"quietink.json")
         assert source["source"]==before["sha256"] and source["changed"]==["joined.directions"]
         source=before
     assert all(group["passed"] for group in source["checks"])
     net,d=assembly.load(a.checkpoint,a.device)
     assert type(net) is {"contacttime":ContactTime,"room":Room,"width":Width,
-                         "distinguish":Distinguish}.get(stage,QuietInk)
+                         "distinguish":Distinguish,"related":Related,"arrive":Arrive,
+                         "open":Open,"compare":Compare}.get(stage,QuietInk)
     assert d["config"]["stage"]=="rehearse_"+stage
     if a.mode=="offset_off":
         net.tint.zero_()

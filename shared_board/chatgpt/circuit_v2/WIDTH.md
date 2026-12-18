@@ -56,3 +56,7 @@ foreach ($i in 2,3,1) {
 }
 & $py -I -B -u -m unittest discover -s . -p "test_width*.py" -v
 ```
+
+### Retest
+
+The [same eight layouts](metrics/tool_transfer.csv) gave 16 / 16 / 16 positives with the original chart and 16 / 16 / 15 in reverse on DISTINGUISH. Every protected case stayed quiet. The first two fits no longer stalled. The third's early pressure remained at 1.510632 px and this candidate still fails the safety gate. The [displacement experiment](ARRIVE.md) checks that failure. The [long visit](WORKSHOP.md) asks whether a tool lesson survives unrelated learning and two restarts.

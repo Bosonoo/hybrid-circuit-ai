@@ -51,7 +51,7 @@ def window(stage,idx):
                   physical=lambda body:body._replace(cursor=body.cursor+hand.place))
 
 
-def converse(net,v,end,events,origin,layouts):
+def converse(net,v,end,events,origin,layouts,follow=None):
     # The examiner may choose the text on a new page. It cannot switch
     # to the new page. Only the physical Enter event does that.
     n=len(layouts)
@@ -68,7 +68,7 @@ def converse(net,v,end,events,origin,layouts):
     # Only expose the requested new window on worlds that successfully
     # selected it, retaining that world's layout and previous body position.
     pad=desktop.Pad(window(v.pad.stage,idx))
-    def send(state,inputs,stream,reader,rows):
+    def send(state,inputs,stream,reader,rows,observe=None):
         text,expected=inputs
         batch=combine([v.pad.image(text[j:j+n],stream) for j in range(0,m,n)])
         screen=select(batch)
@@ -78,6 +78,8 @@ def converse(net,v,end,events,origin,layouts):
         assert start.live is state.live and start.body is state.body
         if bool(start.body.keys.any() or start.body.buttons.any()):
             raise RuntimeError("Cannot begin new window with held devices")
+        if observe is not None:
+            observe(pad,screen,start)
         result,tape=reader.run(screen,start,TOTAL)
         replies=reply.analyse(v.pad,tape,[text[i] for i in take],[expected[i] for i in take])
         for j,target in enumerate(take):
@@ -88,13 +90,17 @@ def converse(net,v,end,events,origin,layouts):
     initial=select(end)
     report,reader=send(initial,(queries,wanted),origin+14209,None,answers)
     names=[r["favourite"] for r in layouts]*4
-    final,_=send(report,hue_world.recall(names),origin+18233,reader,recall)
+    final,reader=send(report,hue_world.recall(names),origin+18233,reader,recall)
+    if follow is not None:
+        follow.observe("report",report,take)
+        follow.observe("recall",final,take)
+        follow(final,reader,send,take,pad)
     shift=anychange(archive(initial.live),archive(report.live))|anychange(archive(final.live),archive(initial.live))
     changed.index_copy_(0,idx,shift)
     return answers,recall,changed
 
 
-def resolve(net,device,layouts,origin,previous,meta,arm):
+def resolve(net,device,layouts,origin,previous,meta,arm,follow=None):
     saved,item,comparison=load_live(previous,origin,meta,device)
     n=len(layouts)
     stage=desktop.Desktop(origin,n,device)
@@ -128,7 +134,10 @@ def resolve(net,device,layouts,origin,previous,meta,arm):
     gap=max(gap,hidden)
     print(origin,arm,"switch",sum(k["opened"] for k in transfers),"wrong",
           sum(k["wrong"] for k in transfers),"late signal",sum(k["reported"]>0 for k in transfers),flush=True)
-    answers,recall,drift=converse(net,v,end,transfers,origin,layouts)
+    if follow is not None:
+        for key,s in (("resumed",item["sim"]),("next10",at10),("response",state),("finish",end)):
+            follow.observe(key,s)
+    answers,recall,drift=converse(net,v,end,transfers,origin,layouts,follow)
     personal=world.quadruple(item["slow"])
     links=world.quadruple(item["links"])
     drift|=altered(state,links,personal)|altered(end,links,personal)

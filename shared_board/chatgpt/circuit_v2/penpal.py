@@ -106,7 +106,7 @@ def aggregate(rows,turns,mode,hidden):
 
 
 def storage(prior):
-    return t.partition(prior.live.charges.lkey)[1] if prior.live.charges.lkey.shape[1]>t.PREVIOUS else None
+    return t.partition(prior.live.charges.lkey[:,:t.PREVIOUS+t.EXTRA])[1] if prior.live.charges.lkey.shape[1]>t.PREVIOUS else None
 
 
 def run_mode(net,pad,profile,mode,folder,loop):
@@ -175,18 +175,21 @@ def run(a):
     parent=parent_check(a.checkpoint,kind+".json")
     seed=net.core.seed
     assert seed==parent["seed"] and parent["stage"]==d["config"]["stage"]
-    assert type(net) is {"thread":t.Thread,"dock":Dock}[kind]
-    if kind=="thread":
+    from trail_memory import Trail,LineTrail
+    assert type(net) is {"thread":t.Thread,"dock":Dock,"trail":Trail,"trailline":LineTrail}[kind]
+    if kind in ("thread","trail","trailline"):
         dock=parent_check(parent["checkpoint_parent"],"dock.json")
         fit=data(ck.locate(a.checkpoint).parent,"practice")
         assert fit["sha256"]==parent["teacher"] and parent["source"]==dock["sha256"]
         assert dock["seed"]==seed
         method="mean" if parent.get("normalise") else "original"
+        if kind in ("trail","trailline"):
+            method=kind
     else:
         dock=parent
         method="dock"
     profile=subjects()
-    if kind=="thread":
+    if kind in ("thread","trail","trailline"):
         assert not set(fit["practice"])&{p["name"] for p in profile}
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)

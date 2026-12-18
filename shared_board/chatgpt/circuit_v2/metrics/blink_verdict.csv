@@ -1,0 +1,4 @@
+run,seed,arm,sha256,no_stale,fresh_first,nominal,ordinary,recovery,passed
+v2blink3,3,roundtrip,6be5882d17bf509dfd8ca79f1f6928b276fea6b8ba2e3803155c6f78db98d061,False,True,False,True,True,False
+v2blink3,3,coast,92c2d2ec92bc4121cdfd53010923e0c0c2a1fd5299968d08c172a503f970248e,False,True,True,True,True,False
+v2blink3,3,blink,71b9333f562c4b5e302a2ca0ac490346806e6c5a111f1a95f12f867204fbadc2,True,True,True,True,True,True

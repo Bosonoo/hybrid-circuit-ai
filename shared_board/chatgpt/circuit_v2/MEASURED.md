@@ -42,6 +42,7 @@ The short fixture uses 12 prompts. Each delay scores agreement after 10,000 tick
 | DOCK 2 | 16/16 | — | — | — | — | — |
 | DOCK 3 | 15/16 | — | — | — | — | — |
 | ROUNDTRIP 1 | — | 16/16 | 16/16 | — | — | — |
+| ROUNDTRIP 2 | — | 16/16 | 16/16 | — | — | — |
 | ROUNDTRIP 3 | — | 16/16 | 16/16 | — | — | — |
 
 Automatic means the simulator opens the message field. Key return requires the policy to operate the tray after drawing. The first set contains eight layouts. The larger development set has 64 layouts when complete. Each forks into two approvals and two protected responses.

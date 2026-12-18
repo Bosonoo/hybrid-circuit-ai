@@ -45,7 +45,10 @@ def emit():
         assert d["dimensions"]["state"]["witness"]==1520 and d["n"]==4
         parent=report.read(Path(d["checkpoint_parent"]).parent/"checkedcard.json")
         assert parent["sha256"]==d["source"] and parent["seed"]==d["seed"]
-        prefix=dict(seed=d["seed"],run=str(root))
+        assert d["stage"] in ("rehearse_quorum","rehearse_pedestal")
+        revised=d["stage"]=="rehearse_pedestal"
+        prefix=dict(seed=d["seed"],run=str(root),revised=revised,
+                    floor=.04 if revised else .5,blank_measure="zero" if revised else "energy_below_half")
         prior={}
         results={}
         decks={}

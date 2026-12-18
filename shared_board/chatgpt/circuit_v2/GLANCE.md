@@ -36,3 +36,7 @@ foreach ($split in "check","dev") {
 }
 & $py -I -B glance_visit_scores.py
 ```
+
+## Optical panel results
+
+The [tape audit](metrics/glance_optics.csv) counted 1,024/1,024 successful choices for the search method at each of the four positive layout distributions per seed. Losing the first key still gave all 1,024. The old observer completed 1,024 at the original centres and zero when the marks were scattered, dim or grey. There were zero wrong choices with search and zero presses on all 2,048 damaged outlines per fit. Removing the rim eliminated the positives. Deliberately mismatching focus and identity at the original positions produced 1,024 wrong choices per fit. These are the same 10,240 layouts used with each fit, including negatives, replays and ablations. The known search band, stored icon filter, hand-set optical normalisation, marker shape and synthetic keyboard are substantial support. A selected application on this isolated display is only one step of the integrated task.

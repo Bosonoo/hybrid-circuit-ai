@@ -1,6 +1,6 @@
 # Can a corrected name reach the screen?
 
-A name may be stored correctly and then lost while reading a question, deciding what to say, or pressing a key. This test keeps those three measurements separate. The owner asks and the model types in one simulated editor with a visible focus mark. It tests the same newly taught names as [THREAD](THREAD.md).
+A name may be stored correctly and then lost while reading a question, deciding what to say, or pressing a key. This test keeps those three measurements separate. The owner asks and the model types in one simulated editor with a visible focus mark. It tests the same newly taught names as [THREAD](THREAD.md) and [TRAIL](TRAIL.md).
 
 ## Histories
 
@@ -16,16 +16,18 @@ The [reader](penpal_scores.py) reconstructs the final screen from applied physic
 
 ## Reproduction
 
-Use the [local setup](COMMANDS.md) and the checkpoints in [THREAD](THREAD.md). Run from an unused output directory in the private data area. No tuning on these examples. No OS driver.
+Use the [local setup](COMMANDS.md) and the checkpoints in [THREAD](THREAD.md) and [TRAIL](TRAIL.md). Run from an unused output directory in the private data area. No tuning on these examples. No OS driver.
 
 ```powershell
 & $py -I -B test_penpal.py
 foreach ($s in 1,2,3) {
-    foreach ($arm in "dock","original","mean") {
+    foreach ($arm in "dock","original","mean","trail","trailline") {
         $source=switch ($arm) {
             "dock" { "v2dock$s" }
             "original" { "v2thread$s" }
             "mean" { "v2thread${s}mean" }
+            "trail" { "v2trail$s" }
+            "trailline" { "v2trailline$s" }
         }
         & $py -I -B -u penpal.py --checkpoint "$source/u001000.pt" --device cuda --name "v2penpal$s$arm"
     }

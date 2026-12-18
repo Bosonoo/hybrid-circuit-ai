@@ -20,11 +20,11 @@ V1 is the number of correct short answers in the live circuit. Same counts agree
 | CONTACTTIME | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | CONTACTTIME | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | CONTACTTIME | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
-| DISTINGUISH | 1 | 12/12 | 12/12 | — | — | — | — |
+| DISTINGUISH | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | DISTINGUISH | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | DISTINGUISH | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | RELATED | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
-| RELATED | 2 | 11/12 | 12/12 | — | — | — | — |
+| RELATED | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | RELATED | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | COMPARE | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | COMPARE | 2 | 11/12 | 12/12 | — | — | — | — |
@@ -127,6 +127,7 @@ Each column requires four lines of instructions, an interrupted stroke, a typed 
 | DOCK | 3 | — | 16/16 | 15/16\* |
 | LAND | 3 | — | — | 15/16\* |
 | SCALEBACK | 1 | — | — | 16/16 |
+| SCALEBACK | 2 | — | — | 16/16 |
 | SCALEBACK | 3 | — | — | 16/16 |
 
 ## Choosing the foreground
@@ -145,6 +146,7 @@ The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first c
 | VISOR | 2 | — | — | 16/16 | 16/16 |
 | VISOR | 3 | — | — | 16/16 | 16/16 |
 | ROUNDTRIP | 1 | — | — | 16/16 | 16/16 |
+| ROUNDTRIP | 2 | — | — | 16/16 | 16/16 |
 | ROUNDTRIP | 3 | — | — | 16/16 | 16/16 |
 
 ## Names across a picture and a cup

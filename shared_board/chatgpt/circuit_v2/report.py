@@ -861,6 +861,12 @@ def report():
     import subset_scores
     subset_scores.emit()
 
+    import crosstalk_scores
+    crosstalk_scores.emit()
+    import chime_scores
+    chime_scores.emit()
+    import offgrid_scores
+    offgrid_scores.emit()
     import beat_scores
     beat_scores.emit()
     import pulse_scores
@@ -881,6 +887,18 @@ def report():
     voice_scores.emit()
     import thread_scores
     thread_scores.emit()
+    thread_scores.emit("trail")
+    thread_scores.emit("trailline")
+    import defer_conversation
+    defer_conversation.emit()
+    import defer_scores
+    defer_scores.emit()
+    import six_scores
+    six_scores.emit()
+    import trail_scores
+    trail_scores.emit()
+    import postmark_scores
+    postmark_scores.emit()
     import penpal_scores
     penpal_scores.emit()
     import glance_scores

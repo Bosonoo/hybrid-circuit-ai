@@ -6,7 +6,7 @@ import unittest
 import torch
 from torch.nn import functional as F
 import contract as io
-from quorum import update
+from quorum import update,Pedestal,Quorum
 import quorum_world as w
 import quorum_test as q
 from paper_window import Pad
@@ -39,6 +39,23 @@ class Agreement(unittest.TestCase):
         for change,ok in ((1.e-6,True),(.01,False)):
             live,_=update(one*0,h,one+change,event)
             self.assertEqual(bool(live.any()),ok)
+
+    def test_actual_optics_occupancy(self):
+        # Use the same compression method as real lesson effects, including space.
+        from tile_eye import TileContacts
+        mock=type("Mock",(),{"tile_basis":torch.full((1,8,16),1./16)})()
+        self.assertIs(Pedestal.compress,TileContacts.compress)
+        self.assertIs(Quorum.compress,TileContacts.compress)
+        x=TileContacts.compress(mock,torch.zeros(95,128))[None]
+        self.assertTrue((x==.1).all())
+        curr=torch.zeros_like(x)
+        old=torch.zeros(1,2,95,8)
+        on=torch.ones(1,95,dtype=torch.bool)
+        for floor,correct in ((Quorum.floor,False),(Pedestal.floor,True)):
+            a,b=update(curr,old,x,on,floor)
+            self.assertFalse(a.any())
+            c,_=update(a,b,x,on,floor)
+            self.assertEqual(torch.equal(c,x),correct)
 
     def test_decks(self):
         pad=Pad("cpu")

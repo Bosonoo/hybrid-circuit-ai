@@ -25,3 +25,7 @@ foreach ($s in 3,1,2) {
 }
 & $py -I -B blink_scores.py
 ```
+
+## First measured age sweep
+
+On 200 matched fit-3 cards at each of 0, 10, 20, 40, 60, 80, 100 and 180 ms of stale age, the original and COAST each proposed keys in 200, 200, 200, 174, 40, 0, 0 and 0 cards. The original also tried to move on 88/200 at 80 ms. BLINK had no such attempts in the 1,600 matched cases. These are 200 repeated cards. It also remained quiet on all 1,000 separately generated age challenges and all 1,000 of the earlier fixed-age card challenges. On a further delayed copy, all 1,000 completed including recovery of the 250 dropped taps, and 1,000 ordinary copies succeeded. See the [exposure](metrics/blink_exposure.csv), [physical copy](metrics/blink_typing.csv) and [decision](metrics/blink_verdict.csv) records. Distinguish raw pre-veto attempts from applied events. The previous checkpoint still failed the raw test despite the guard preventing the old keystrokes.

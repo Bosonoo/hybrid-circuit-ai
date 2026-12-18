@@ -111,15 +111,16 @@ def tests(root,d):
                    failures=" ".join(sorted(k for k,x in marks.items() if not x)),screen=d["screen"])
 
 
-def emit():
+def emit(kind="thread"):
+    assert kind in ("thread","trail","trailline")
     fit=[]
     summary=[]
     panels=[]
     segments=[]
     replay=[]
-    for path in sorted(report.DATA.glob("v2thread*/thread.json")):
+    for path in sorted(report.DATA.glob(f"v2{kind}*/{kind}.json")):
         run=path.parent.name
-        data=report.read(Path(run)/"thread.json")
+        data=report.read(Path(run)/(kind+".json"))
         sample=report.read(Path(run)/"practice.json")
         assert data["verified"] and not (data["steps"] or data["os_input"] or data["usd"] or data["gap"])
         assert sample["sha256"]==data["teacher"] and len(set(sample["practice"]))==384
@@ -128,11 +129,11 @@ def emit():
                     teacher=data["teacher"],events=sample["events"],negative=sample["background"],
                     divisor=data.get("divisor",1),penalty=sample["penalty"],
                     added=data["added"],seconds=data["elapsed"],**s))
-    for path in sorted(report.DATA.glob("v2threadexam*/score.json")):
+    for path in sorted(report.DATA.glob(f"v2{kind}exam*/score.json")):
         tag=Path(path.parent.name)
         d=report.read(tag/"score.json")
         root=Path(d["checkpoint"]).parent
-        digest=report.read(root/"thread.json")
+        digest=report.read(root/(kind+".json"))
         assert d["sha256"]==digest["sha256"] and d["seed"]==digest["seed"]
         assert not (d["updates"] or d["os_input"] or d["usd"])
         rows,prior,stats=tests(tag,d)
@@ -150,16 +151,16 @@ def emit():
             segments.append(dict(run=tag.name,seed=d["seed"],**{k:r for k,r in u.items()
                         if k not in ("hello","picture","cup","redraw","recup")},
                         **{"parent_"+k:v[k] for k in COLUMNS}))
-    for p in sorted(report.DATA.glob("v2threadagain*/replay.json")):
+    for p in sorted(report.DATA.glob(f"v2{kind}again*/replay.json")):
         d=report.read(p.relative_to(report.DATA))
         assert d["sha256"]==report.read(Path(d["previous"])/"score.json")["sha256"]
         assert d["passed"]==(d["steps"]==10 and d["same"] and d["delta"]<=1.e-6 and d["discrete"])
         replay.append(dict(run=p.parent.name,**d))
     for k,series in (("fits",fit),("summary",summary),("panels",panels),("replay",replay)):
         if series:
-            report.output("thread_"+k+".csv",series)
+            report.output(kind+"_"+k+".csv",series)
     for seed in sorted({r["seed"] for r in segments}):
-        report.output("thread_examples_"+str(seed)+".csv",[r for r in segments if r["seed"]==seed])
+        report.output(kind+"_examples_"+str(seed)+".csv",[r for r in segments if r["seed"]==seed])
 
 
 if __name__=="__main__":

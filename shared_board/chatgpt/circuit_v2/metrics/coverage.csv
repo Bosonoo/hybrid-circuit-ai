@@ -26,6 +26,9 @@ contacttime,2,v2contacttime2/u000400.pt,original,retention.csv,v2contacttimeresh
 contacttime,2,v2contacttime2/u000400.pt,unchanged,retention.csv,v2contacttimereshort2cpu,12,12,False
 contacttime,3,v2contacttime3/u000400.pt,original,retention.csv,v2contacttimereshort3cpu,12,12,False
 contacttime,3,v2contacttime3/u000400.pt,unchanged,retention.csv,v2contacttimereshort3cpu,12,12,False
+distinguish,1,v2distinguish1/u001000.pt,quiet,retention.csv,v2distinguishredelay1cpu,4,4,False
+distinguish,1,v2distinguish1/u001000.pt,paused,retention.csv,v2distinguishredelay1cpu,4,4,False
+distinguish,1,v2distinguish1/u001000.pt,reach,retention.csv,v2distinguishredelay1cpu,4,4,False
 distinguish,2,v2distinguish2/u001000.pt,quiet,retention.csv,v2distinguishredelay2cpu,4,4,False
 distinguish,2,v2distinguish2/u001000.pt,paused,retention.csv,v2distinguishredelay2cpu,4,4,False
 distinguish,2,v2distinguish2/u001000.pt,reach,retention.csv,v2distinguishredelay2cpu,4,4,False
@@ -68,6 +71,9 @@ quietink,3,v2quietink3/u000600.pt,unchanged,retention.csv,v2quietinkreshort3cpu,
 related,1,v2related1/u001000.pt,quiet,retention.csv,v2relatedredelay1cpu,4,4,False
 related,1,v2related1/u001000.pt,paused,retention.csv,v2relatedredelay1cpu,4,4,False
 related,1,v2related1/u001000.pt,reach,retention.csv,v2relatedredelay1cpu,4,4,False
+related,2,v2related2/u001000.pt,quiet,retention.csv,v2relatedredelay2cpu,4,4,False
+related,2,v2related2/u001000.pt,paused,retention.csv,v2relatedredelay2cpu,4,4,False
+related,2,v2related2/u001000.pt,reach,retention.csv,v2relatedredelay2cpu,4,4,False
 related,3,v2related3/u001000.pt,quiet,retention.csv,v2relatedredelay3cpu,4,4,False
 related,3,v2related3/u001000.pt,paused,retention.csv,v2relatedredelay3cpu,4,4,False
 related,3,v2related3/u001000.pt,reach,retention.csv,v2relatedredelay3cpu,4,4,False
@@ -178,6 +184,7 @@ dock,2,v2dock2/u001000.pt,mural,mural_visits.csv,v2muraldock2checkdescribejoin,1
 dock,3,v2dock3/u001000.pt,mural,mural_visits.csv,v2muraldock3checkdescribejoin,15,16,True
 land,3,v2land3/u001000.pt,mural,mural_visits.csv,v2muralland3checkdescribejoin,15,16,True
 scaleback,1,v2scaleback1/u001000.pt,mural,mural_visits.csv,v2muralscaleback1checkdescribejoin,16,16,False
+scaleback,2,v2scaleback2/u001000.pt,mural,mural_visits.csv,v2muralscaleback2checkdescribejoin,16,16,False
 scaleback,3,v2scaleback3/u001000.pt,mural,mural_visits.csv,v2muralscaleback3checkdescribejoin,16,16,False
 dial,1,v2dial1/u001000.pt,focus,dial_panels.csv,v2dialscreen1check,16,16,False
 dial,1,v2dial1/u001000.pt,focus_visit,dial_panels.csv,v2dialscreen1check,16,16,False
@@ -193,6 +200,8 @@ mail,3,v2mail3/u001000.pt,return,mail_panels.csv,v2mailback3check,12,16,False
 mail,3,v2mail3/u001000.pt,return_visit,mail_panels.csv,v2mailback3check,12,16,True
 roundtrip,1,v2roundtrip1/u001000.pt,return,mail_panels.csv,v2mailbackroundtrip1check,16,16,False
 roundtrip,1,v2roundtrip1/u001000.pt,return_visit,mail_panels.csv,v2mailbackroundtrip1check,16,16,False
+roundtrip,2,v2roundtrip2/u001000.pt,return,mail_panels.csv,v2mailbackroundtrip2check,16,16,False
+roundtrip,2,v2roundtrip2/u001000.pt,return_visit,mail_panels.csv,v2mailbackroundtrip2check,16,16,False
 roundtrip,3,v2roundtrip3/u001000.pt,return,mail_panels.csv,v2mailbackroundtrip3check,16,16,False
 roundtrip,3,v2roundtrip3/u001000.pt,return_visit,mail_panels.csv,v2mailbackroundtrip3check,16,16,False
 visor,1,v2visor1/u001000.pt,return,mail_panels.csv,v2mailbackvisor1check,16,16,False

@@ -103,28 +103,30 @@ def verify_large(folder,net,step,samples,n,timed):
 
 @torch.no_grad()
 def run(a):
-    if a.test=="small":
-        pending=[]
+    pending=[]
+    if a.test in ("small","both"):
         for seed in (1,2,3):
             pt=f"v2roundtrip{seed}/u001000.pt"
             proof=parent_check(pt,"roundtrip.json")
             assert proof["seed"]==seed and proof["neutral"]==0.
             params=SimpleNamespace(ticks=3000,seed=14210977,name=a.name+str(seed),
                   load="isolated",checkpoint=pt,verify=True,pace=False)
-            pending.append(gpu.run(params,True))
-        method=verify_small
-    else:
-        pending=[wall.setup(a.name,"v2roundtrip",seed,False,"isolated",family="roundtrip")
-                 for seed in (1,2,3)]
-        method=verify_large
+            pending.append((verify_small,gpu.run(params,True)))
+    if a.test in ("large","both"):
+        name=a.large_name if a.test=="both" else a.name
+        assert name and (a.test!="both" or a.name!=name)
+        for seed in (1,2,3):
+            large=wall.setup(name,"v2roundtrip",seed,False,"isolated",family="roundtrip")
+            pending.append((verify_large,large))
     print("Timing complete. Starting unmeasured comparison.",flush=True)
-    verdict=[method(*args) for args in pending]
+    verdict=[method(*args) for method,args in pending]
     if not all(verdict):
         raise ArithmeticError(("graph validation",verdict))
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
-    p.add_argument("--test",required=True,choices=("small","large"))
+    p.add_argument("--test",required=True,choices=("small","large","both"))
+    p.add_argument("--large-name",help="Separate prefix for the large timings in a combined test")
     p.add_argument("--name",required=True)
     run(p.parse_args())

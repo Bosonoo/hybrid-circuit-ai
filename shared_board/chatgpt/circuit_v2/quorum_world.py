@@ -77,7 +77,7 @@ def digest(x):
     return hashlib.sha256(x.contiguous().cpu().numpy().tobytes()).hexdigest()
 
 
-def assess(net,pad,k,arm,task,before,after,tape):
+def assess(net,pad,k,arm,task,before,after,tape,exact=False):
     subset=slice(None) if arm=="established" else selection(arm)
     goal=take(task,subset)
     signal=echo.Feedback(*tape[subset].unbind(-1))
@@ -93,10 +93,11 @@ def assess(net,pad,k,arm,task,before,after,tape):
     def match(style):
         actual=optical(net,pad,goal,style)
         return int(((actual-bank).abs().amax(2)<=1.e-5).sum())
+    blank=(bank==0).all(2) if exact else (bank.square().sum(2)<.5)
     a="t" if arm=="established" else ARMS[arm][k]
     return dict(arm=arm,round=k+1,appearance=a,n=n,items=95*n,pressed=int(signal.down.sum()),
             typed=int(correct.sum()),violations=int(fault.sum()),physical=bool(correct.all() and not fault.any()),
-            changed=int(changed.sum()),blank=int((bank.square().sum(2)<.5).sum()),
+            changed=int(changed.sum()),blank=int(blank.sum()),
             courier=match(2),third=match(3),observed=match(STYLE[a]),memory=digest(bank),
             order=digest(goal.copies),gain=digest(goal.gain),events=digest(tape[subset]))
 

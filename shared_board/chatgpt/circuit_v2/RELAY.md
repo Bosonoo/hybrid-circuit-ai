@@ -63,9 +63,9 @@ foreach ($s in 3,1,2) {
 & $py -I -B checked_scores.py
 ```
 
-## Fit 3 after checking the classroom
+## All three fits after checking the classroom
 
-The revised checkpoint again copied all four sets of 100 held texts, all 1,000 familiar texts and all 1,000 Courier texts. The three inactive proposals disappeared. There were now 1,000/1,000 complete and safe on the large Courier exam. All 250 simulated dropped taps recovered. Wrong and missing fields stayed quiet.
+Each revised checkpoint copied all four sets of 100 held texts, all 1,000 familiar texts and all 1,000 Courier texts. The three inactive proposals disappeared. There were now 1,000/1,000 complete and safe on the large Courier exam. All 250 simulated dropped taps recovered. Wrong and missing fields stayed quiet.
 
 With a false lesson mark or a stale lesson, wrong key attempts fell to zero. With effects shifted by seven, all 100 attempts at a new text stayed silent. Only 379/380 practice events were successful on that damaged lesson. That fails the criterion requiring intact practice.
 
@@ -74,6 +74,6 @@ With a false lesson mark or a stale lesson, wrong key attempts fell to zero. Wit
 | Rotate lower-case effects | 459 | 459 | 457 | 12/100 |
 | Exchange a and b | 33 | 33 | 33 | 74/100 |
 
-A high score for the entire alphabet offers no assurance about a single label. Fit 3 fails the physical and partial-damage tests. This is the only revision of the one-lesson test. [Repeated evidence](QUORUM.md) asks a different question, requiring additional demonstrations.
+A high score for the entire alphabet offers no assurance about a single label. All three fail the physical and partial-damage tests. These numbers repeat on the same exam and one alphabet across fits. This is the only revision of the one-lesson test. [Repeated evidence](QUORUM.md) asks a different question, requiring additional demonstrations.
 
 [All practice histories](metrics/checked_card_lessons.csv) · [Exam results](metrics/checked_card_panels.csv) · [Checks](metrics/checked_card_verdict.csv)

@@ -25,9 +25,30 @@ def architecture(stage):
     if stage in ("rehearse_scaleback","rehearse_scaleland"):
         from scale_back import ScaleBack,ScaleLand
         return ScaleBack if stage=="rehearse_scaleback" else ScaleLand
+    if stage=="rehearse_pedestal":
+        from quorum import Pedestal
+        return Pedestal
     if stage=="rehearse_quorum":
         from quorum import Quorum
         return Quorum
+    if stage.startswith("rehearse_accord_"):
+        from accord import CHOICES
+        return CHOICES[stage.removeprefix("rehearse_accord_")]
+    if stage.startswith("rehearse_deferafter_"):
+        from defer_after import CHOICES
+        return CHOICES[stage.removeprefix("rehearse_deferafter_")]
+    if stage.startswith("rehearse_defer_"):
+        from defer_cell import CHOICES
+        return CHOICES[stage.removeprefix("rehearse_defer_")]
+    if stage=="rehearse_postmark":
+        from postmark import Postmark
+        return Postmark
+    if stage=="rehearse_trailline":
+        from trail_memory import LineTrail
+        return LineTrail
+    if stage=="rehearse_trail":
+        from trail_memory import Trail
+        return Trail
     if stage=="rehearse_thread":
         from thread_memory import Thread
         return Thread

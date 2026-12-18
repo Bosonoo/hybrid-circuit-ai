@@ -60,17 +60,19 @@ def stories(origin,style):
     return layouts
 
 
-def prefix(net,device,layouts,origin,folder,meta,display=None):
+def prefix(net,device,layouts,origin,folder,meta,display=None,preamble=None,observe=None):
     from mid_grade import before
     n=len(layouts)
     v=Visit(net,device,n) if display is None else desktop.Visit(net,display,n)
     old=[r["before"] for r in layouts]
     favourite=[r["favourite"] for r in layouts]
-    state=None
+    state=preamble
     dialogue=[]
     for j,msg in enumerate(hue_world.lesson(old,favourite)):
         state,answers=v.talk(msg,origin+2003+1009*j,state)
         dialogue.append(answers)
+        if observe is not None:
+            observe("colour"+str(j),state)
     links=state.live.charges.links.clone()
     personal=archive(state.live).clone()
     requests=[r["request"] for r in layouts]
@@ -105,6 +107,9 @@ def prefix(net,device,layouts,origin,folder,meta,display=None):
     idle=app.Loop(net,board,app_start) if display is None else desktop.Painting(net,display)
     paused,quiet=idle.run(board,app_start,world.WAIT)
     drift=(altered(read_state,links,personal)|altered(end,links,personal)|altered(asked,links,personal)|altered(paused,links,personal))
+    if observe is not None:
+        for key,s in (("choice",read_state),("cut",end),("ask",asked),("pause",paused)):
+            observe(key,s)
     labels,examples=before(board,entry,end,raw,ended,quiet,paused,layouts,dialogue,scans,roles,answers,drift,contact)
     if display is not None:
         for j,r in enumerate(labels):

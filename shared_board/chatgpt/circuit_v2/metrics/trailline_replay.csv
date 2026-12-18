@@ -1,0 +1,2 @@
+run,checkpoint,sha256,seed,device,os_input,updates,usd,privileged,held,previous,n,steps,delta,same,discrete,visual,passed,state,proof,seconds
+v2traillineagain1,v2trailline1/u001000.pt,7b2017d371e1cd2e3528d5b6219452477956164a4a8bfd6b036b72ccf0a28087,1,cpu,False,0,0.0,direct characters,20450719,v2traillineexam1,25,10,0.0,True,True,0.0,True,479498cf418150722c4e7db0e26108cdf416b62c6a080e5def8ef766f5eb9361,09c158598c0dccfcfb2c79636141a03e744eb8c1a9999f3a4727193c86fc069e,4.261365899990778

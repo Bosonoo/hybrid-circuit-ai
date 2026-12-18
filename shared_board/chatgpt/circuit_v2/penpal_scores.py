@@ -131,7 +131,8 @@ def emit():
             assert d["sha256"]==d["dock"]
         else:
             assert d["dock"]==model["source"]
-            assert kind==("mean" if model.get("normalise") else "original")
+            assert kind==(d["stage"] if d["stage"] in ("trail","trailline") else
+                          "mean" if model.get("normalise") else "original")
             course=report.read(fit/"practice.json")
             assert model["teacher"]==course["sha256"]
             assert not {x["name"] for x in people}&set(course["practice"])

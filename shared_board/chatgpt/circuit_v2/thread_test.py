@@ -26,10 +26,11 @@ KEYS=tuple(TARGET)
 
 def identify(checkpoint):
     net,d=assembly.load(checkpoint,"cpu")
-    assert type(net) is t.Thread
-    source=parent_check(checkpoint,"thread.json")
+    from trail_memory import Trail,LineTrail
+    kind={t.Thread:"thread",Trail:"trail",LineTrail:"trailline"}[type(net)]
+    source=parent_check(checkpoint,kind+".json")
     seed=net.core.seed
-    assert d["config"]["stage"]==source["stage"]=="rehearse_thread"
+    assert d["config"]["stage"]==source["stage"]=="rehearse_"+kind
     assert source["seed"]==seed and source["sampler"]==w.TRAIN
     assert source["roles"]==list(w.ROLES) and source["sites"]==t.SITES
     prior=parent_check(source["checkpoint_parent"],"dock.json")
@@ -42,12 +43,13 @@ def identify(checkpoint):
 
 def exchange(state):
     """Only the new associative contacts, no other capacitors or old bank."""
-    left,bank,opening=t.partition(state.lkey)
-    return state._replace(lkey=torch.cat((left,bank.roll(-1,0).flatten(1),opening.flatten(1)),1))
+    cut=t.PREVIOUS+t.EXTRA
+    left,bank,opening=t.partition(state.lkey[:,:cut])
+    return state._replace(lkey=torch.cat((left,bank.roll(-1,0).flatten(1),opening.flatten(1),state.lkey[:,cut:]),1))
 
 
 def remembered(state):
-    return t.partition(state.lkey)[1]
+    return t.partition(state.lkey[:,:t.PREVIOUS+t.EXTRA])[1]
 
 
 def decoded(state,role):

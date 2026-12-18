@@ -29,3 +29,19 @@ foreach ($s in 3,1,2) {
 }
 & $py -I -B quorum_scores.py
 ```
+
+## An incorrect assumption about unused contacts
+
+The original fit 3 typed all 380 keys in every teaching panel. Even two correct rounds together gave only **56/380** correct committed associations. The subsequent 100 tests all failed. The saved state repeated ten ticks, a lesson and all 100 test responses exactly. [Results and both controls](metrics/quorum_practice.csv) are kept.
+
+I copied the .5 occupancy threshold from the earlier unit-normalised optics. [The actual projection](tile_eye.py) returns a minimum of .1 on each of eight currents. That means .08 minimum squared energy for a real observation, even the space character. The original occupancy test wrongly counted 324/380 valid Courier samples as absent. The original blank column uses this flawed convention. The exact ink comparison does not depend on it. The first unit tests used unit impulses and missed the error.
+
+**QUORUM R** uses .04, halfway from an unused row to the minimum. For this revision only, the blank column counts exact zeros, on both model and comparator. The old 380/380 blanks requirement remains. One glyph in the two typefaces is optically identical. Repeating its observation could legitimately leave four committed associations. That would still fail the registered requirement. The extra test in [test_quorum.py](test_quorum.py) exercises the inherited projection itself.
+
+```powershell
+foreach ($s in 3,1,2) {
+    & $py -I -B -u quorum_test.py --checkpoint "v2checkedcard$s/u001000.pt" --device cuda --pedestal --name "v2quorumr$s"
+    & $py -I -B -u quorum_test.py --checkpoint "v2quorumr$s/u001000.pt" --previous "v2quorumr$s" --device cuda --pedestal --name "v2quorumagainr$s"
+}
+& $py -I -B quorum_scores.py
+```

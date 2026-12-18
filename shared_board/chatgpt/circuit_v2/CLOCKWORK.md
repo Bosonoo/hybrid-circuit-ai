@@ -91,3 +91,7 @@ To reduce the cost of comparison only, [the unmeasured reference](round_clock.py
 ```
 
 Only start each timing command with the GPU clear of the other research runs. Screen capture, OS communication and live input are absent. The four-hour test remains independent.
+
+## Large simulated display
+
+The three QUIETINK fits each ran two 1,886-tick timing stories at 1280 × 720. [Wall times](metrics/wall_latency.csv) from pixels ready through the proposed command have p95 17.422, 17.781 and 17.392 ms, and p99 18.53, 18.88 and 18.27 ms. Including generation of the next scene and simulator work raised p95 to 29.881, 28.911 and 29.202 ms. [Replay](metrics/wall_replay.csv) against the eager path had zero maximum difference on all six stories. This measures the simulated display on the local GPU. It does not establish capture latency or the four-hour behaviour of ROUNDTRIP.

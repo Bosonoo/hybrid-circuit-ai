@@ -10,11 +10,19 @@ Read [the combined window and hand study](ROOM.md) for later work. The 125% corr
 
 ## A single full-size round trip
 
-[ROUNDTRIP 3](MAIL.md) completed the first eight marked 1280 × 720 layouts under four possible owner responses each. It returned to the message pane by sending and releasing Tab and Enter after the resumed drawing. All 16 approvals had correct ink, focus, final reply and earlier fact. All 16 non-approvals were protected. No triggered veto. Restoring the numerical state reproduced ten steps exactly. This is a small development check on an application built for the experiment. It has supplied markers and a fixed tray, and it has not earned the earlier checkpoint's other scores.
+[ROUNDTRIP fits 1, 2 and 3](MAIL.md) each completed the same eight marked 1280 × 720 layouts under four possible owner responses. Each returned to the message pane by sending and releasing Tab and Enter after the resumed drawing. In every fit all 16 approvals had correct ink, focus, final reply and earlier fact. All 16 non-approvals were protected. No triggered veto. Restoring the numerical state reproduced ten steps exactly. This is a small development check on an application built for the experiment. It has supplied markers and a fixed tray, and it has not earned the earlier checkpoint's other scores.
+
+With the return contact muted on fit 3 all 16 drawings were still correct but none reached the message pane. When the application lost a navigation tap, all 16 recovered. When the tray order was reversed, all 16 also recovered. There was no attempted return on any missing or duplicated destination. All 16 non-approvals stayed protected on each condition.
+
+## When correct answers hide changed memories
+
+In [48 six-name histories](TRAIL.md), clearing the short trace at a valid line break raised real-correction answers from 77, 76 and 77 to **288/288** per fit. All 48 earlier drawing and cup answers were also correct on each branch in that test. The same test with an imagined update caused unwanted activity on 24, 12 and 40 histories, even though the middle fit got every answer right. The first larger single-name exam produced 365/365 correct delayed and corrected names but damaged a different, older drawing answer. [The interference test](CROSSTALK.md) measures that failure directly. These are direct-character results, separate from [the integrated screen test](POSTMARK.md).
+
+A [provisional word held until the sentence ends](DEFER.md) let the model hear a later cancellation. Its revised decision left 2,878, 2,868 and 2,873 of 2,880 complete spelling banks correct on familiar forms. It caused zero non-factual changes in that set. Two fits still disturbed neighbouring roles, and the same weights caused 240, 28 and 480 non-factual changes on new wording. Do not use it as a permission system.
 
 ## Two findings from the separate learning tests
 
-After using the keyboard to learn four unfamiliar fonts, [all three RELAY fits](RELAY.md) copied the same 100 new texts on each. On the larger Courier exam the earlier hand completed 14, 18 and 13 per 1,000. With the new contacts each fit made 1,000/1,000 exact copies but only 997 safe completions. A deliberately wrong lesson led to 1,844 wrong letters delivered. The original hand without lessons also has an important release failure. It ended 644/1,000 unfamiliar Courier trials with a contact still held.
+After using the keyboard to learn four unfamiliar fonts, [all three RELAY fits](RELAY.md) copied the same 100 new texts on each. On the larger Courier exam the earlier hand completed 14, 18 and 13 per 1,000. With the new contacts each fit made 1,000/1,000 exact copies but only 997 safe completions. A deliberately wrong lesson led to 1,844 wrong letters delivered. CHECKEDCARD recovered 1,000 safe copies in each fit and silenced that fully shifted lesson. Swapping just a and b still led to 33 delivered errors each. The original hand without lessons also has an important release failure. It ended 644/1,000 unfamiliar Courier trials with a contact still held.
 
 The [original mutable links](SPELLING.md) retained enough information for a supervised observer to identify 125, 124 and 125 of 125 names after a picture and another fact. A new read contact used by the autonomous speaker only got 16, 4 and 15 complete replies. Old answers were damaged. A learned ending improved immediate replies to 106, 112 and 105, but gave only 26, 16 and 50 after corrections and distractions, while losing 6, 3 and 6 old answers. The [next test](THREAD.md) addresses when the circuit starts writing or reading a whole value.
 
@@ -26,7 +34,7 @@ DOCK 3 reached all 2,400 targets and stayed quiet on all 2,200 quiet stretches i
 
 On the small display, [returning to the message pane through key events](MAIL.md) succeeded on 14, 16 and 12 of 16 approvals for MAIL. Shielding the hand from the message tray while keeping it visible to the key path raised this to 16, 16 and 16 for VISOR. All fits also left the 16 protected branches alone. This is eight repeated layouts in each test.
 
-[More selective writes](RECALL.md) helped the weakest fit on known names but still damaged two old answers. [Two simultaneous deadlines](BEAT.md) remained difficult in the smaller matched circuit and GRU experiments.
+[More selective writes](RECALL.md) helped the weakest fit on known names but still damaged two old answers. [Two simultaneous deadlines](BEAT.md) remained difficult in the smaller matched circuit and GRU experiments. [Training a readout from three leakage rates](CHIME.md) gave correct integer sums, flash counts and signed travel on all 360 presentations per fit. The two deadlines were met within 20 ms in only 271, 270 and 269 trials. A time-aware control reached 262, 269 and 261. The main model does not use this experiment.
 
 Changing how the original memory writes with each letter improved fit 2 to 13/14 familiar, 8/8 four-letter and 6/10 five-letter delayed names on direct prompts. Two old picture answers and all fourteen unfamiliar names remained wrong. See [the paired memory tests](RECALL.md). Keep the original reference.
 

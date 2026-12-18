@@ -18,7 +18,7 @@ import keyworld
 import ktask
 import optical_links
 from paper_window import Pad
-from quorum import Quorum,Loaded
+from quorum import Quorum,Pedestal,Loaded
 import quorum_world as w
 import relay_test as r
 from repeat_light import take
@@ -70,7 +70,7 @@ def bookmark(folder,net,pad,before,task):
     ck.record(folder/"bookmark.json",dict(item=pt,sha=fp(pt),n=len(before.clock),ticks=10))
 
 
-def examine(net,pad,folder,tag,world):
+def examine(net,pad,folder,tag,world,exact=False):
     begin=time.perf_counter()
     facts=[]
     states={}
@@ -84,7 +84,7 @@ def examine(net,pad,folder,tag,world):
             bookmark(folder,net,pad,before,task)
         after,trace=w.teach(bench,task,before)
         for key in w.ARMS:
-            facts.append(w.assess(net,pad,j,key,task,before,after,trace))
+            facts.append(w.assess(net,pad,j,key,task,before,after,trace,exact))
             states[key,j+1]=take(after,w.selection(key))
         before=after
         print(tag,j+1,"typed",sum(x["typed"] for x in facts if x["round"]==j+1),flush=True)
@@ -95,7 +95,7 @@ def examine(net,pad,folder,tag,world):
         if bench is None:
             bench=echo.Bench(net,pad,w.study.sheets(task)[0])
         after,trace=w.teach(bench,task,before)
-        facts.append(w.assess(net,pad,j+2,"established",task,before,after,trace))
+        facts.append(w.assess(net,pad,j+2,"established",task,before,after,trace,exact))
         states["established",j+3]=after
         before=after
     ck.record(folder/(tag+"_practice.json"),dict(rows=facts,seconds=time.perf_counter()-begin))
@@ -158,7 +158,7 @@ def replay(a,folder,pad,net,source,world):
     after,trace=w.teach(bench,task,before)
     case="early_pair"
     truth=next(z for z in data(original,"repeat_practice")["rows"] if z["arm"]==case and z["round"]==3)
-    teacher=w.assess(net,pad,2,case,task,before,after,trace)
+    teacher=w.assess(net,pad,2,case,task,before,after,trace,a.pedestal)
     result,_=r.challenge(net,keyworld.Deck(a.device),take(after,w.selection(case)),world,w.TEST,2,"standard",None)
     held=data(original,"repeat_early_pair_3")
     same=all(result[k]==held[k] for k in ("subject_hash","images","trace","summary","rows","gap"))
@@ -178,10 +178,11 @@ def run(a):
     world=targets()
     pad=w.classroom(Pad(a.device))
     folder=ck.private(a.name)
+    kind=Pedestal if a.pedestal else Quorum
     if a.previous:
         src=parent_check(a.checkpoint,"quorum.json")
         net,_=assembly.load(a.checkpoint,a.device)
-        assert type(net) is Quorum and src["device"]==a.device
+        assert type(net) is kind and src["device"]==a.device
         folder.mkdir(exist_ok=False)
         return replay(a,folder,pad,net,src,world)
     source=parent_check(a.checkpoint,"checkedcard.json")
@@ -191,14 +192,14 @@ def run(a):
     assert d["config"]["stage"]==source["stage"]=="rehearse_checkedcard"
     folder.mkdir(exist_ok=False)
     src=ck.source()
-    cfg=replace(io.Config(**d["config"]),stage="rehearse_quorum")
+    cfg=replace(io.Config(**d["config"]),stage="rehearse_pedestal" if a.pedestal else "rehearse_quorum")
     meta=dict(checkpoint_parent=a.checkpoint,source=source["sha256"],seed=seed,stage=cfg.stage,
         lessons=w.ROUNDS,extra=w.EXTEND,order=w.ARMS,n=w.N,exam=w.TEST,
         device=a.device,steps=0,usd=0.,os_input=False)
     ck.record(folder/"settings.json",dict(**meta,config=asdict(cfg),sources=src,at=now()))
     pt=write(folder,"u001000",dict(d,config=asdict(cfg),stamp=cfg.stamp(),sources=src,assembly=meta))
     net,u=assembly.load(pt,a.device)
-    assert type(net) is Quorum and all(torch.equal(u["model"][k],z) for k,z in d["model"].items())
+    assert type(net) is kind and all(torch.equal(u["model"][k],z) for k,z in d["model"].items())
     dims=net.dimensions(net.initial(1))
     assert dims["additions"]==source["dimensions"]["additions"]
     assert dims["state"]==dict(source["dimensions"]["state"],witness=1520)
@@ -207,8 +208,8 @@ def run(a):
     a1,b1,c1=net.tick(obs,net.initial(2))
     gap=ck.differences((a1,Loaded(*b1[:-1]),c1),parent.tick(obs,st))
     assert gap==0 and not b1.witness.any()
-    original,baseline=examine(parent,pad,folder,"last",world)
-    cards,summary=examine(net,pad,folder,"repeat",world)
+    original,baseline=examine(parent,pad,folder,"last",world,a.pedestal)
+    cards,summary=examine(net,pad,folder,"repeat",world,a.pedestal)
     assert all(original[k]["order"]==v["order"] and original[k]["gain"]==v["gain"]
                for k,v in cards.items())
     result=marks(cards,summary,baseline)
@@ -223,4 +224,5 @@ if __name__=="__main__":
     p.add_argument("--name",required=True)
     p.add_argument("--device",choices=("cuda","cpu"),default="cuda")
     p.add_argument("--previous")
+    p.add_argument("--pedestal",action="store_true")
     run(p.parse_args())

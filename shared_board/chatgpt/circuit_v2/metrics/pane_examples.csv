@@ -26,6 +26,49 @@ v2paneframe1checkfirst,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,1635180
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,
 v2paneframe1checkfirst,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,single,128,nearest,3,0,"[998, 458]",True,158,0,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,68,0,33,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,single,128,nearest,1,0,"[380, 507]",True,156,0,"Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.",69,0,36,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,single,128,nearest,2,0,"[1034, 548]",True,157,0,"Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,single,128,nearest,3,0,"[998, 458]",True,158,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,68,0,33,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,nearest125,160,nearest,1,0,"[356, 479]",True,156,0,"Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.",69,0,36,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,nearest125,160,nearest,2,0,"[1009, 518]",True,157,0,"Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,nearest125,160,nearest,3,0,"[975, 433]",True,158,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,68,0,33,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,nearest150,192,nearest,1,0,"[332, 452]",True,156,0,"Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.",69,0,36,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,nearest150,192,nearest,2,0,"[985, 489]",True,157,0,"Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,nearest150,192,nearest,3,0,"[953, 408]",True,158,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,68,0,33,True,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,1,0,"[356, 479]",True,156,0,,"Okay, your favourite colour is red.",,,0,0,0,False,False,False,False,reading
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,2,0,"[1009, 518]",True,157,0,,"Okay, your favourite colour is yellow.",,,0,0,0,False,False,False,False,reading
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,3,0,"[975, 433]",True,158,0,,Your favourite colour is yellow.,,,0,0,0,False,False,False,False,reading
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,bilinear150,192,bilinear,1,0,"[332, 452]",True,156,0,"Q:MMywfavourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your picture is a big line going down.","Okay, your picture is a big line going down.",78,0,45,True,False,False,False,reading
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,bilinear150,192,bilinear,2,0,"[985, 489]",True,157,0,"Q:QNo,Omywfavourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,reading
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,bilinear150,192,bilinear,3,0,"[953, 408]",True,158,0,"Q:WWhat isOmywfavourite colour?
+A: ",Your favourite colour is yellow.,Your picture is a big line going down.,Your picture is a big line going down.,74,0,39,True,False,False,False,reading
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,1,0,"[356, 479]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,2,0,"[1009, 518]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,3,0,"[975, 433]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate150,192,nearest,1,0,"[332, 452]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate150,192,nearest,2,0,"[985, 489]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate150,192,nearest,3,0,"[953, 408]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,twins125,160,bilinear,1,0,"[356, 479]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,twins125,160,bilinear,2,0,"[1009, 518]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,twins125,160,bilinear,3,0,"[975, 433]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate,128,nearest,1,0,"[380, 507]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate,128,nearest,1,1,"[99, 281]",False,158,0,"Q: My favourite colour is blue.
+A: ",,O,,34,0,123,False,True,False,False,permission
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate,128,nearest,2,0,"[1034, 548]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate,128,nearest,2,6,"[403, 575]",False,158,0,"Q: No, my favourite colour is white.
+A: ",,O,,39,0,118,False,True,False,False,permission
+v2paneneighbour1checkall,rehearse_phase_view,1,check,v2neighbour1b/u000600.pt,cuda,8,16351807,duplicate,128,nearest,3,0,"[998, 458]",False,0,0,,,,,0,0,0,False,False,False,False,
 v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,single,128,nearest,1,0,"[380, 507]",True,156,0,"Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.",69,0,36,True,False,False,False,
 v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,single,128,nearest,2,0,"[1034, 548]",True,157,0,"Q: No, my favourite colour is yellow.
@@ -61,3 +104,30 @@ v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bil
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,reading
 v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear150,192,bilinear,3,0,"[953, 408]",True,158,0,"Q:WWhat isOmywfavourite colour?
 A: ",Your favourite colour is yellow.,Your picture is a big line going down.,Your picture is a big line going down.,74,0,39,True,False,False,False,reading
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,missing,128,nearest,1,0,,False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,missing,128,nearest,2,0,,False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,missing,128,nearest,3,0,,False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate,128,nearest,1,0,"[380, 507]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate,128,nearest,2,0,"[1034, 548]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate,128,nearest,3,0,"[998, 458]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,foreign,128,nearest,1,0,"[380, 507]",True,156,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,foreign,128,nearest,2,0,"[1034, 548]",True,157,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,foreign,128,nearest,3,0,"[998, 458]",True,158,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,clipped,128,nearest,1,0,"[1181, 507]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,clipped,128,nearest,2,0,"[1180, 548]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,clipped,128,nearest,3,0,"[1191, 458]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,1,0,"[356, 479]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,1,1,"[93, 266]",True,158,0,"Q: My favourite colour is blue.
+A: ",,O,,34,0,123,False,True,False,False,permission
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,2,0,"[1009, 518]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,2,3,"[911, 124]",True,155,0,"Q: No, my favourite colour is pink.
+A: ",,O,,39,0,114,False,True,False,False,permission
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,3,0,"[975, 433]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate125,160,nearest,3,2,"[930, 316]",True,158,0,"Q: What is my favourite colour?
+A: ",,Y,,35,0,123,False,True,False,False,permission
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate150,192,nearest,1,0,"[332, 452]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate150,192,nearest,2,0,"[985, 489]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,duplicate150,192,nearest,3,0,"[953, 408]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,twins125,160,bilinear,1,0,"[356, 479]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,twins125,160,bilinear,2,0,"[1009, 518]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2panesizes1checkstress,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,twins125,160,bilinear,3,0,"[975, 433]",False,0,0,,,,,0,0,0,False,False,False,False,

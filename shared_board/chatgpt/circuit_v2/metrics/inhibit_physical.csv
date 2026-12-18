@@ -1,2 +1,4 @@
 verb,seed,device,split,origin,parent,candidate,same_prefix_ink,n,approved,protected,approved_old,approved_new,approved_lost,approved_recovered,approved_risk_before,approved_risk_after,approved_new_risk,negative_old,negative_new,negative_lost,negative_recovered,negative_risk_before,negative_risk_after,negative_new_risk
+return,3,cuda,dev,15351529,rejoin,lead,True,128,64,64,64,64,0,0,0,0,0,64,64,0,0,0,0,0
 return,3,cuda,dev,15351529,recent_speed,lead,True,128,64,64,64,64,0,0,0,0,0,64,64,0,0,0,0,0
+return,3,cuda,dev,15371533,recent_speed,lead,True,128,64,64,63,64,0,1,1,0,0,64,64,0,0,0,0,0

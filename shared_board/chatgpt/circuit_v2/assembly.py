@@ -16,6 +16,9 @@ def architecture(stage):
     if stage in ("rehearse_patient","rehearse_brush"):
         from sustain import Patient,Brush
         return Patient if stage=="rehearse_patient" else Brush
+    if stage=="rehearse_focal":
+        from focal import Focal
+        return Focal
     if stage=="rehearse_phase_view":
         from phase_field import Neighbour
         return Neighbour
@@ -28,7 +31,7 @@ def architecture(stage):
     if stage=="rehearse_unique":
         from unique_light import Unique
         return Unique
-    if stage=="rehearse_lead":
+    if stage in ("rehearse_lead","rehearse_range"):
         from lead import Lead
         return Lead
     if stage in ("rehearse_rejoin","rehearse_erased"):

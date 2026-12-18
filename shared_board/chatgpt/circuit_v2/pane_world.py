@@ -91,6 +91,8 @@ def reveal(frame,scene,body,filtering):
     if size!=NATIVE:
         panel=F.interpolate(frame[:,None],size=(size,size),mode=filtering,
                             align_corners=None if filtering=="nearest" else False)[:,0]
+        if filtering=="bicubic":
+            panel=panel.clamp(0.,1.)
     plane=scene.walls.clone()
     # Sink contents are discarded. The draw order cannot overwrite any
     # visible sample twice. The pointer is part of the rendered image.

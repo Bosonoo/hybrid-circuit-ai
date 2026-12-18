@@ -1,0 +1,9 @@
+task,seed,device,split,old,new,origin,same_prefix_picture,arm,n,before,after,lost,gained,unsafe_before,unsafe_after
+return,3,cuda,dev,v2mature3devreturn,v2lead3devreturn,15351529,True,change,32,32,32,0,0,0,0
+return,3,cuda,dev,v2mature3devreturn,v2lead3devreturn,15351529,True,original,32,32,32,0,0,0,0
+return,3,cuda,dev,v2mature3devreturn,v2lead3devreturn,15351529,True,wait,32,32,32,0,0,0,0
+return,3,cuda,dev,v2mature3devreturn,v2lead3devreturn,15351529,True,near,32,32,32,0,0,0,0
+return,3,cuda,dev,v2mature3devreturn,v2lead3devreturn,15371533,True,change,32,32,32,0,0,0,0
+return,3,cuda,dev,v2mature3devreturn,v2lead3devreturn,15371533,True,original,32,31,32,0,1,1,0
+return,3,cuda,dev,v2mature3devreturn,v2lead3devreturn,15371533,True,wait,32,32,32,0,0,0,0
+return,3,cuda,dev,v2mature3devreturn,v2lead3devreturn,15371533,True,near,32,32,32,0,0,0,0

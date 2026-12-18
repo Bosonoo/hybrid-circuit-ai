@@ -8,15 +8,16 @@ from ordered_scores import read
 import report
 
 
-NEG=("missing","duplicate","foreign","clipped","duplicate125","duplicate150","twins125")
+NEG=("missing","duplicate","foreign","clipped","duplicate125","duplicate150","twins125",
+     "twins150","duplicate_cubic125","duplicate_cubic150","foreign125","foreign150")
 
 
 def states():
     fits=[]
-    for tag in ("lens_fit","sizes","neighbour"):
+    for tag in ("lens_fit","sizes","neighbour","focal"):
         for p in sorted(report.DATA.glob(f"v2*/{tag}.json")):
             r=read(p)
-            if r.get("stage") not in ("rehearse_frame","rehearse_sizes","rehearse_phase_view"):
+            if r.get("stage") not in ("rehearse_frame","rehearse_sizes","rehearse_phase_view","rehearse_focal"):
                 continue
             assert r["verified"] and r["neutral"]==0 and not r["usd"] and not r["os_input"]
             d=r["dimensions"]

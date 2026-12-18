@@ -53,3 +53,25 @@ The [matched experiment](metrics/phase_study.csv) uses 16 new layouts with four 
 ```
 
 The earlier `v2neighbour1` folder failed the stored-class check and is excluded. `twins125` is the bilinear duplicate test. The `dev` split uses two banks with 32 histories each. A command here specifies the work. Only completed results files with the same scenario and aperture settings enter the [report](pane_scores.py).
+
+## A wrong-window attempt and a separate blur problem
+
+On [the same simulated screens](metrics/pane_visits.csv), the 125% nearest duplicate triggered attempted typing in seven of eight histories with SIZES. It held keys on 1,553 ticks, altered fast memory on 466 ticks, and the veto prevented delivery. With the smaller neighbourhood, all eight remained silent and there was no internal write. All eight unique windows worked at the same size. Both positive bilinear conditions still gave zero complete visits even though the larger one was located correctly.
+
+[FOCAL](focal.py) adds 1,796 coefficients to the narrower eye. [Calibration](focal_lab.py) presents 1,024 random strips and estimated marker contrast to the same optical filter in both directions. Use seven taps per native pixel, repeat edge values, divide by total response and blend original light with this corrected light according to the observed sharpness of the registration mark. The optical scale comes from the winning field, without a rendering-method label. No text or hand control was retrained.
+
+[First-character test](metrics/focal_onset.csv) supplies placement to isolate the optics. Each of three fits received 64 held pages with the correct caret paired with 64 wrong carets, rendered seven ways. Each got 64/64 first characters per condition and ignored every wrong caret with the adaptive blend. The direct sample lost all 64 at 125% bilinear and bicubic. Correcting every image instead of adapting lost all 64 sharp 125% and left 34/28/46 of 64 sharp 150%. A correct first character need not survive the rest of a moving-eye visit.
+
+```powershell
+foreach ($i in 1,2,3) {
+    $parent = if ($i -eq 1) { 'v2neighbour1b' } else { "v2neighbour$i" }
+    if ($i -ne 1) {
+        & $py -I -B -u fit_sizes.py --checkpoint "v2sizes$i/u000600.pt" --study "v2alignment$i" --name $parent
+    }
+    & $py -I -B -u focal_probe.py --checkpoint "$parent/u000600.pt" --name "v2originlight$i"
+    & $py -I -B -u fit_focal.py --checkpoint "$parent/u000600.pt" --name "v2focal$i"
+    & $py -I -B -u focal_probe.py --checkpoint "v2focal$i/u000600.pt" --name "v2focallight$i"
+}
+& $py -I -B -u pane_trial.py --checkpoint v2focal1/u000600.pt --split check --tests single nearest125 nearest150 bilinear125 bilinear150 duplicate125 duplicate150 twins125 twins150 duplicate missing foreign foreign125 foreign150 clipped bicubic125 bicubic150 duplicate_cubic125 duplicate_cubic150 --name v2panefocal1checkfull
+& $py -I -B -u motion_lens_scores.py
+```

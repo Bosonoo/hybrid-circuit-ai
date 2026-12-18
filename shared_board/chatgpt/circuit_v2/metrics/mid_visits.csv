@@ -3,3 +3,4 @@ v2lessonrejoin1checkcpujoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cpu,v2l
 v2miderased1checkjoin,1,v2erased1/u000600.pt,rehearse_erased,check,cuda,v2miderased1checkcut,32,8,16,0,0,8,8,0,0,0,0,8,0,8,32,8,8,16,16,8,16,0,0,16,0,8,0,0,ink_reentry=8 swatch_extra=8,0.0,True,128.08,False,False,False
 v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,32,8,16,0,0,8,8,0,0,0,0,8,0,8,32,8,8,16,16,8,16,0,0,16,0,8,0,0,ink_reentry=8 swatch_extra=8,0.0,True,152.15,False,False,False
 v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,32,8,16,8,8,8,8,8,8,0,0,8,16,16,32,8,8,16,16,0,0,0,0,0,0,8,16,8,,0.0,True,133.65,True,False,False
+v2midrejoin2devjoin,2,v2rejoin2/u000600.pt,rehearse_rejoin,dev,cuda,v2midrejoin2devcut,256,64,128,62,64,64,64,62,62,0,0,64,126,128,256,64,64,128,128,0,2,0,0,2,0,64,126,62,ink_reentry=2,0.0,True,540.4,False,True,False

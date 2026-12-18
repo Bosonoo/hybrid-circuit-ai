@@ -1,4 +1,5 @@
 seed,split,device,origin,block,old,run,n,approved,protected,approved_old,approved_new,approved_lost,approved_recovered,approved_risk_before,approved_risk_after,approved_new_risk,negative_old,negative_new,negative_lost,negative_recovered,negative_risk_before,negative_risk_after,negative_new_risk
+1,dev,cuda,15351529,0,v2replymature1dev01,v2replyunique1dev01,128,64,64,62,62,0,0,0,0,0,63,64,0,1,1,0,0
 2,dev,cuda,15351529,0,v2replymature2dev01,v2replyunique2dev01,128,64,64,62,62,0,0,0,0,0,57,64,0,7,7,0,0
 2,dev,cuda,15351529,1,v2replymature2dev01,v2replyunique2dev01,128,64,64,62,62,0,0,0,0,0,64,64,0,0,0,0,0
 2,dev,cuda,15371533,0,v2replymature2dev01,v2replyunique2dev01,128,64,64,63,63,0,0,0,0,0,58,64,0,6,6,0,0

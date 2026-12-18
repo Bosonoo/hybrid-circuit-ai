@@ -40,3 +40,26 @@ The same [mid-stroke](MID.md) invocations accept a LEAD checkpoint as well. The 
 ## What a matched comparison measures
 
 The [preservation table](metrics/inhibit_preserved.csv) joins the exact same output conditions, questions, entry display, layout and virtual timing on the MATURE and UNIQUE arms. A block contains 32 planned corrections and 32 keeps, each with its own negative challenge. Two origins and the first two blocks give 256 approvals and 256 controls per fit. On fits 2 and 3, MATURE completed 250/256 on each and disturbed 13 and 3 protected cases respectively. Each made three protected button attempts. UNIQUE preserved each of those 250 approvals and made zero protected button, key, movement or edit attempts on these banks. All six missed approvals per fit used the same previously withheld sentence. See the [listener diagnosis](SAY.md). These partial panels are ineligible for the sixteen-bank gate.
+
+## Calibrating the gap in practice
+
+On the first two larger mid-stroke panels of REJOIN fit 2, two contacts exceeded the .30 px/tick settling limit by less than .007. A case with a .1402 px return error had previous speed .30379. Even zero intended and current speed at that instant cannot undo the prior reading. The original training speeds jumped from .24 to .36.
+
+[RANGE](fit_range.py) keeps the exact LEAD architecture. Refit only the two existing coefficients, sampling the larger speed evenly across [0,.60] and labelling the permitted side in practice. Use the same 24 regularised Newton solves. On the [held pairs](metrics/range_gains.csv), approvals above .30 fell from 239/260/168 to zero of 4,096 per fit. A cost remains. At maximum incoming pressure the model withheld 56/52/54 valid contacts out of 4,096. On the [saved onset](metrics/range_onset.csv), changing just the gain predicts .194 left voltage instead of .716. Judge actual consequences by the [paired trajectories](metrics/range_pairs.csv) and [individual changes](metrics/range_changes.csv).
+
+```powershell
+foreach ($i in 1,2,3) {
+    & $py -I -B -u fit_range.py --checkpoint "v2lead$i/u000600.pt" --name "v2range$i"
+    foreach ($v in 'lead','range') {
+        $c = "v2$v$i/u000600.pt"
+        $r = "v2$v${i}dev"
+        $m = "v2mid$v${i}dev"
+        & $py -I -B -u rejoin_test.py --checkpoint $c --task pause --split dev --name "${r}pause"
+        & $py -I -B -u rejoin_test.py --checkpoint $c --task return --split dev --previous "${r}pause" --name "${r}return"
+        & $py -I -B -u rejoin_test.py --checkpoint $c --task cut --split dev --name "${m}cut"
+        & $py -I -B -u rejoin_test.py --checkpoint $c --task join --split dev --previous "${m}cut" --name "${m}join"
+        & $py -I -B -u two_test.py --checkpoint $c --arm base --name "v2${v}base$i"
+    }
+}
+& $py -I -B -u motion_lens_scores.py
+```

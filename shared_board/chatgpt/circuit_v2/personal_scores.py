@@ -47,6 +47,8 @@ def emit():
     origin_scores.emit()
     import phase_scores
     phase_scores.emit()
+    import motion_lens_scores
+    motion_lens_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

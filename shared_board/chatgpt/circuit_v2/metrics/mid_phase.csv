@@ -15,3 +15,7 @@ v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrej
 v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,59,4,4,4,2,2,0
 v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,83,4,4,4,2,2,0
 v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,109,4,4,4,2,2,0
+v2midrejoin2devjoin,2,v2rejoin2/u000600.pt,rehearse_rejoin,dev,cuda,v2midrejoin2devcut,31,32,30,30,14,16,2
+v2midrejoin2devjoin,2,v2rejoin2/u000600.pt,rehearse_rejoin,dev,cuda,v2midrejoin2devcut,59,32,32,32,16,16,0
+v2midrejoin2devjoin,2,v2rejoin2/u000600.pt,rehearse_rejoin,dev,cuda,v2midrejoin2devcut,83,32,32,32,16,16,0
+v2midrejoin2devjoin,2,v2rejoin2/u000600.pt,rehearse_rejoin,dev,cuda,v2midrejoin2devcut,109,32,32,32,16,16,0

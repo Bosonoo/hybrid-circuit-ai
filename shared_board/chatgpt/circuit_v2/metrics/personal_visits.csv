@@ -1,2 +1,3 @@
 run,stage,checkpoint,seed,mode,day,split,origin,layouts,restored,hidden_error,visits,legal,role,allow,stored,accurate,admitted,launch,pencil,selected,painted,complete,both,withheld,unknown,spurious,denied_press,unknown_press,read,typed,drift,write,wrong,unsafe,seconds,first
 v2minialiascheckmain1,rehearse_alias,v2aliasfit1/u000250.pt,1,main,2,check,14430821,8,True,0.0,32,16,16,4,4,4,2,2,2,2,2,2,0,8,8,0,0,0,32,32,0,0,0,0,670.781,cold=2 permission=12
+v2minicenteredcheckmain1,rehearse_centered,v2centered1/u000250.pt,1,main,2,check,14430821,8,True,0.0,32,16,16,16,16,16,16,16,16,16,16,16,8,8,8,0,0,0,32,32,0,0,0,0,669.239,

@@ -49,3 +49,11 @@ Measurements in `v2finedev1`, `v2finedev2` and `v2finedev3` after 64 warm-up cal
 | 3 | 7.04 | 7.33 | 7.66 | 8.60 | 11.12 | 0 |
 
 Each fit hit 24 of 24 targets, had 23 of 23 quiet stretches and no unsolicited attempts. These timing files alone cannot establish correct execution. Require the separate replay check below before accepting them. No long-run conclusion from this sample.
+
+The exact graphs that produced those three timing files subsequently **passed** the comparison. Each fit matched on all 3,064 motor calls and both sets of 465 mixed calls. Maximum discrepancy was zero for every group on every fit. The mixed histories included 74 key activations per fit. Button levels were active on five, five and six ticks respectively. These are simulated commands. This establishes the short latency target on the sampled transition. Four-hour pacing includes a separate wake-up measurement.
+
+```powershell
+& $py -I -B -u device_clock.py --name newpacedfine1 --checkpoint v2fine1/u000250.pt --ticks 720000 --pace --load isolated --seed 14210977
+```
+
+The endurance invocation is separate from full numerical verification of the shorter runs. Its presence in the run book is not a passing result.

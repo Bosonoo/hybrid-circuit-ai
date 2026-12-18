@@ -1,0 +1,5 @@
+run,seed,checkpoint,arm,pages,n,early,moves,opponent,any_pair,peak_voltage,first_x,first_y,ties,max_centre,rival_difference,first_peak_difference,move_difference,cuda_capture_difference,captured_motion
+v2widechip1,1,v2prism1/u000250.pt,cpu,32,21,0,0,21,21,0.0003313623310532421,[105.5],[9.5],[10],7.62939453125e-06,184,384,170,0,21
+v2widechip1,1,v2prism1/u000250.pt,cpu_gray,32,0,0,0,0,0,0.03344156593084335,[],[],[],7.62939453125e-06,184,384,170,0,21
+v2widechip1,1,v2prism1/u000250.pt,gpu,32,21,21,170,0,21,0.9984506368637085,[113.5],[9.5],[10],7.62939453125e-06,184,384,170,0,21
+v2widechip1,1,v2prism1/u000250.pt,gpu_gray,32,0,0,0,0,0,0.033441897481679916,[],[],[],7.62939453125e-06,184,384,170,0,21

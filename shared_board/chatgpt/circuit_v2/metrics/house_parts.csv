@@ -1,0 +1,16 @@
+run,seed,stage,arm,checkpoint,device,ticks,part,feature,n,made,stable,completed,closer,coverage,coverage1,stray,stray1,chamfer,start_error,end_error
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,walls,-1,16,16,16,16,0,1.0,0.845088,0.0,0.151743,0.565747,0.0,0.306649
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,roof,0,4,4,4,4,4,1.0,1.0,0.0,0.085414,0.457775,0.447182,0.319835
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,roof,1,2,2,2,2,2,1.0,0.889105,0.0,0.149351,0.440076,0.423898,0.426332
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,roof,2,8,8,8,8,8,1.0,0.967899,0.0,0.1099,0.504069,0.412078,0.329325
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,roof,3,2,2,2,2,2,1.0,0.961089,0.0,0.130435,0.528041,0.280884,0.18445
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,door,0,8,8,8,8,8,1.0,0.995136,0.0,0.022979,0.365643,0.2636,0.462405
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,door,1,2,2,2,2,2,1.0,1.0,0.0,0.0,0.230786,0.180183,0.644925
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,door,2,4,4,4,4,4,1.0,0.991245,0.0,0.026786,0.323847,0.375799,0.504727
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,door,3,2,2,2,2,2,1.0,0.996109,0.0,0.009804,0.379837,0.392714,0.499148
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,left,1,6,6,6,6,6,1.0,0.983787,0.0,0.096612,0.463802,0.52466,0.521147
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,left,2,4,4,4,4,4,1.0,0.973735,0.0,0.015877,0.447905,0.39401,0.390658
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,left,3,6,6,6,6,6,1.0,0.93061,0.0,0.086435,0.400483,0.452687,0.359388
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,right,1,6,6,6,6,6,1.0,0.964332,0.0,0.106083,0.476846,0.346067,0.582045
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,right,2,4,4,4,4,4,1.0,0.974708,0.0,0.024479,0.455389,0.284928,0.562769
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,right,3,6,6,6,6,6,1.0,0.917639,0.0,0.206893,0.463903,0.421729,0.295928

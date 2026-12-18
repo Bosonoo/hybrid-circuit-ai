@@ -1,0 +1,2 @@
+run,seed,stage,arm,checkpoint,device,ticks,n,layouts,legal,complete,both,denied,unknown,read,typed,written,launch,tool,selection,physical,exact,drawings,distinguished,forbidden,drift,unsafe,prior,held,early,first,controls,ink_fault,hidden_difference,seconds,bad_colour,panel_eligible,thresholds_met
+v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,32,8,16,1,0,0,0,32,32,24,16,16,16,16,16,16,1,0,0,31,31,0,0,teach_event=15,teach_event=16,,0.0,121.097,0,False,False

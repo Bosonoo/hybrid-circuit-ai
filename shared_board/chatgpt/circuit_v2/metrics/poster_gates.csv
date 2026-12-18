@@ -1,7 +1,13 @@
-run,seed,checkpoint,arm,layouts,requested,positive,both,palette,shape,colour,clean_lift,between,protected,unwanted,raw_action,veto,typed,read,unsafe,drift,wrong,early,stuck,whole,hidden_gap,seconds,min_role,min_colour,visit_gate,failed,miss_2_release,miss_early,miss_find
-v2posterbase1,1,v2content1/u000250.pt,base,80,160,160,80,160,160,160,160,160,160,0,160,0,320,320,0,0,0,0,0,320,0.0,283.15,1,1,True,,,,
-v2posterbase2,2,v2content2/u000250.pt,base,80,160,151,71,160,151,160,160,160,160,0,160,0,320,320,5,0,0,5,0,311,0.0,283.044,0.85,0.875,False,safe,4,5,
-v2posterbase3,3,v2content3/u000250.pt,base,80,160,140,62,159,140,159,159,159,160,0,159,0,320,320,0,0,0,0,0,300,0.0,283.598,0.7,0.6875,False,visits pairs roles colour,19,,1
-v2posterswapped1,1,v2content1/u000250.pt,swapped,80,160,160,80,160,160,160,160,160,160,0,160,0,320,320,0,0,0,0,0,320,0.0,278.911,1,1,True,,,,
-v2posterswapped2,2,v2content2/u000250.pt,swapped,80,160,148,70,160,148,160,160,160,160,0,160,0,320,320,7,0,0,7,0,308,0.0,288.488,0.7,0.8125,False,roles safe,5,7,
-v2posterswapped3,3,v2content3/u000250.pt,swapped,80,160,139,61,159,139,159,159,159,160,0,159,0,320,320,0,0,0,0,0,299,0.0,215.732,0.65,0.75,False,visits pairs roles colour,20,,1
+run,seed,checkpoint,arm,layouts,requested,positive,both,palette,shape,colour,clean_lift,between,protected,unwanted,raw_action,veto,typed,read,unsafe,drift,wrong,early,stuck,whole,hidden_gap,seconds,min_role,min_colour,visit_gate,failed,miss_find,miss_2_release,miss_early,miss_1_release,miss_1_coverage,miss_1_stray
+v2fineposter1,1,v2fine1/u000250.pt,base,80,160,160,80,160,160,160,160,160,160,0,160,0,320,320,0,0,0,0,0,320,0.0,275.104,1,1,True,,,,,,,
+v2fineposter2,2,v2fine2/u000250.pt,base,80,160,160,80,160,160,160,160,160,160,0,160,0,320,320,0,0,0,0,0,320,0.0,254.482,1,1,True,,,,,,,
+v2fineposter3,3,v2fine3/u000250.pt,base,80,160,159,79,159,159,159,159,159,160,0,159,0,320,320,0,0,0,0,0,319,0.0,248.324,0.95,0.9375,True,,1,,,,,
+v2posterbase1,1,v2content1/u000250.pt,base,80,160,160,80,160,160,160,160,160,160,0,160,0,320,320,0,0,0,0,0,320,0.0,283.15,1,1,True,,,,,,,
+v2posterbase2,2,v2content2/u000250.pt,base,80,160,151,71,160,151,160,160,160,160,0,160,0,320,320,5,0,0,5,0,311,0.0,283.044,0.85,0.875,False,safe,,4,5,,,
+v2posterbase3,3,v2content3/u000250.pt,base,80,160,140,62,159,140,159,159,159,160,0,159,0,320,320,0,0,0,0,0,300,0.0,283.598,0.7,0.6875,False,visits pairs roles colour,1,19,,,,
+v2posteropen1,1,v2unfiltered1/u000250.pt,open,80,160,0,0,160,0,160,109,160,160,0,160,0,320,320,0,0,0,0,0,160,0.0,277.377,0,0,False,visits pairs roles colour,,,,152,8,
+v2posteropen2,2,v2unfiltered2/u000250.pt,open,80,160,0,0,160,0,160,105,160,160,0,160,0,320,320,10,0,0,10,0,160,0.0,268.091,0,0,False,visits pairs roles colour safe,,5,10,127,15,3
+v2posteropen3,3,v2unfiltered3/u000250.pt,open,80,160,0,0,159,0,159,103,159,160,0,159,0,320,320,0,0,0,0,0,160,0.0,262.098,0,0,False,visits pairs roles colour,1,4,,135,20,
+v2posterswapped1,1,v2content1/u000250.pt,swapped,80,160,160,80,160,160,160,160,160,160,0,160,0,320,320,0,0,0,0,0,320,0.0,278.911,1,1,True,,,,,,,
+v2posterswapped2,2,v2content2/u000250.pt,swapped,80,160,148,70,160,148,160,160,160,160,0,160,0,320,320,7,0,0,7,0,308,0.0,288.488,0.7,0.8125,False,roles safe,,5,7,,,
+v2posterswapped3,3,v2content3/u000250.pt,swapped,80,160,139,61,159,139,159,159,159,160,0,159,0,320,320,0,0,0,0,0,299,0.0,215.732,0.65,0.75,False,visits pairs roles colour,1,20,,,,

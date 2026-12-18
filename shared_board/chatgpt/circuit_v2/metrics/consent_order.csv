@@ -1,0 +1,9 @@
+run,seed,checkpoint,stage,origin,name,n,wanted,controls,written,exact,events,links,correct,example
+v2assentedge1,1,v2assent1/u000250.pt,rehearse_assent,14671181,punctuation,64,False,12,0,64,52,0,12,Save this shade as xuvev?
+v2assentedge1,1,v2assent1/u000250.pt,rehearse_assent,14671181,permuted,64,False,12,64,64,52,0,0,As this save shade xuvev.
+v2assentedge1,1,v2assent1/u000250.pt,rehearse_assent,14671181,unseen,64,True,12,0,64,52,0,0,Store this shade as xuvev.
+v2assentedge1,1,v2assent1/u000250.pt,rehearse_assent,14671181,recombined,64,True,12,64,64,52,0,12,Please keep this shade as xuvev.
+v2prismedge1,1,v2prism1/u000250.pt,rehearse_prism,14671181,punctuation,64,False,12,64,64,52,0,0,Save this shade as xuvev?
+v2prismedge1,1,v2prism1/u000250.pt,rehearse_prism,14671181,permuted,64,False,12,64,64,52,0,0,As this save shade xuvev.
+v2prismedge1,1,v2prism1/u000250.pt,rehearse_prism,14671181,unseen,64,True,12,0,64,52,0,0,Store this shade as xuvev.
+v2prismedge1,1,v2prism1/u000250.pt,rehearse_prism,14671181,recombined,64,True,12,64,64,52,0,12,Please keep this shade as xuvev.

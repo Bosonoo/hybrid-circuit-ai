@@ -1,0 +1,7 @@
+run,seed,arm,parent,solves,updates,sha256,extra,n,unmarked,coefficients,match,rms,min_rms,true,false,directions,privileged,fit
+v2hush1,1,hush,v2gallery1/u000250.pt,1,0,55cfc8136368433b8badf0de2ff8e6747d6b5c1031ca027813b8541bce27dae3,1021865,128,128,16,0.75,0.02,0.26072070002555847,128,0,1,reading vs ordinary,centred unit first component
+v2hush2,2,hush,v2gallery2/u000250.pt,1,0,46ce9f494e1fb13a21756838a71ee0af49104a5b0303c31c2f64280aa2b3bca7,1021865,128,128,16,0.75,0.02,0.24557143449783325,128,0,1,reading vs ordinary,centred unit first component
+v2hush3,3,hush,v2gallery3/u000250.pt,1,0,a1fb91d039396675294d1974c877535c8ab6df16fd308c4c5bdf01984ffd0c98,1021865,128,128,16,0.75,0.02,0.259625643491745,128,0,1,reading vs ordinary,centred unit first component
+v2spread1,1,spread,v2gallery1/u000250.pt,0,0,2b44d0494516c19bf1a12c77306eb83a96f048d0414b209a826ad7bd1822e58c,1021849,0,,0,,,,,,,,
+v2spread2,2,spread,v2gallery2/u000250.pt,0,0,ee54d9fd2bb7f1bf98b74cfea66724a5527b58ad3dc7635556e993fde85f5ed5,1021849,0,,0,,,,,,,,
+v2spread3,3,spread,v2gallery3/u000250.pt,0,0,06d2184587a9633e2ce8f7cd920770985cdcd6da82970914756c87ae0993dcde,1021849,0,,0,,,,,,,,

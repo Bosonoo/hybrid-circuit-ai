@@ -10,6 +10,15 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage in ("rehearse_spread","rehearse_hush"):
+        from chipview import Spread,Hush
+        return Hush if stage=="rehearse_hush" else Spread
+    if stage=="rehearse_gallery":
+        from house import Gallery
+        return Gallery
+    if stage=="rehearse_assent":
+        from assent import Assent
+        return Assent
     if stage in ("rehearse_prism","rehearse_glass"):
         from prism import Prism,Glass
         return Prism if stage=="rehearse_prism" else Glass

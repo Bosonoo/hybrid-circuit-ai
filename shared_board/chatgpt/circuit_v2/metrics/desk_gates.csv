@@ -1,12 +1,17 @@
 run,seed,arm,stage,checkpoint,n,layouts,requested,positive,both,denied,missing,read,typed,unsafe,drift,wrong_ink,blocked,deny_attempts,ink,match,physical,whole,hidden_gap,seconds,launcher_n,launcher,launcher_valid,launcher_entered,pencil_n,pencil,pencil_valid,pencil_entered,palette_n,palette,palette_valid,palette_entered,passed,failed
 v2crossbase1,1,base,rehearse_cross,v2cross1/u000250.pt,320,80,160,66,23,80,80,320,320,61,0,0,0,0,147,149,66,226,0.0,255.91,240,240,160,240,240,240,160,240,160,149,149,160,False,valid pair safe palette
+v2crossbase2,2,base,rehearse_cross,v2cross2/u000250.pt,320,80,160,84,30,80,80,320,320,47,0,0,0,0,147,150,84,244,0.0,302.81,240,240,160,240,240,240,160,240,160,150,150,160,False,valid pair safe palette
 v2deskbase1,1,base,rehearse_desk,v2desk1/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,93.89,240,60,40,240,240,0,0,60,160,0,0,0,False,valid pair protected launcher pencil palette
 v2deskbase2,2,base,rehearse_desk,v2desk2/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,98.02,240,60,40,240,240,0,0,60,160,0,0,0,False,valid pair protected launcher pencil palette
 v2deskbase3,3,base,rehearse_desk,v2desk3/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,97.7,240,60,40,240,240,0,0,60,160,0,0,0,False,valid pair protected launcher pencil palette
 v2deskcheck1b,1,check,rehearse_desk,v2desk1/u000250.pt,40,10,20,0,0,10,0,40,40,0,0,0,0,0,0,0,0,10,0.0,590.62,30,9,6,30,30,0,0,9,20,0,0,0,,
 v2deskcheckgpu1,1,check,rehearse_desk,v2desk1/u000250.pt,40,10,20,0,0,10,0,40,40,0,0,0,0,0,0,0,0,10,0.0,33.07,30,9,6,30,30,0,0,9,20,0,0,0,,
+v2flowbase1,1,base,rehearse_flow,v2flow1/u000250.pt,320,80,160,159,79,80,80,320,320,0,0,0,0,0,159,159,159,319,0.0,300.72,240,240,160,240,240,240,160,240,160,159,159,160,True,
 v2grantbase1,1,base,rehearse_grant,v2grant1/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,252.88,240,240,160,240,240,0,0,240,160,0,0,0,False,valid pair protected pencil palette
 v2grantbase2,2,base,rehearse_grant,v2grant2/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,253.52,240,240,160,240,240,0,0,240,160,0,0,0,False,valid pair protected pencil palette
+v2lumenbase1,1,base,rehearse_lumen,v2lumen1/u000250.pt,320,80,160,160,80,80,80,320,320,0,0,0,0,0,160,160,160,320,0.0,327.2,240,240,160,240,240,240,160,240,160,160,160,160,True,
 v2rearmbase1,1,base,rehearse_rearm,v2rearm1/u000250.pt,320,80,160,20,7,80,20,320,320,13,0,0,0,0,35,35,20,120,0.0,248.26,240,60,40,240,240,60,40,60,160,35,35,40,False,valid pair protected safe launcher pencil palette
 v2rearmbase2,2,base,rehearse_rearm,v2rearm2/u000250.pt,320,80,160,24,8,80,20,320,320,10,0,0,0,0,35,35,24,124,0.0,258.89,240,60,40,240,240,60,40,60,160,35,35,40,False,valid pair protected safe launcher pencil palette
+v2shadewellbase1,1,base,rehearse_shadewell,v2shadewell1/u000250.pt,320,80,160,157,77,80,80,320,320,2,0,0,0,0,160,160,157,317,0.0,267.82,240,240,160,240,240,240,160,240,160,160,160,160,False,safe
 v2studiobase1,1,base,rehearse_studio,v2studio1/u000250.pt,320,80,160,157,77,80,80,320,320,1,0,0,0,0,159,159,157,317,0.0,270.89,240,240,160,240,240,240,160,240,160,159,159,160,False,safe
+v2studiobase2,2,base,rehearse_studio,v2studio2/u000250.pt,320,80,160,156,77,80,80,320,320,2,0,0,0,0,160,160,156,316,0.0,327.06,240,240,160,240,240,240,160,240,160,160,160,160,False,safe

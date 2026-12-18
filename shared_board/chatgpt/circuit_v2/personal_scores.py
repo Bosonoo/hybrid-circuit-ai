@@ -8,7 +8,13 @@ from ordered_scores import read
 
 def emit():
     import overnight_scores
+    import consent_scores
     overnight_scores.emit()
+    consent_scores.emit()
+    import house_scores
+    house_scores.emit()
+    import chip_scores
+    chip_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

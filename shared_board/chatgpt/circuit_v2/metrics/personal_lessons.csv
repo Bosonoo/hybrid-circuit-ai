@@ -11,7 +11,17 @@ v2centereddevteach2,rehearse_centered,v2centered2/u000250.pt,2,teach,1,dev,14450
 v2centereddevteach2,rehearse_centered,v2centered2/u000250.pt,2,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2centereddevteach3,rehearse_centered,v2centered3/u000250.pt,3,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2centereddevteach3,rehearse_centered,v2centered3/u000250.pt,3,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
+v2glassdevteach1,rehearse_glass,v2glass1/u000250.pt,1,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
+v2glassdevteach1,rehearse_glass,v2glass1/u000250.pt,1,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
+v2glassdevteach2,rehearse_glass,v2glass2/u000250.pt,2,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
+v2glassdevteach2,rehearse_glass,v2glass2/u000250.pt,2,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
+v2glassdevteach3,rehearse_glass,v2glass3/u000250.pt,3,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
+v2glassdevteach3,rehearse_glass,v2glass3/u000250.pt,3,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2minialiascheckteach1,rehearse_alias,v2aliasfit1/u000250.pt,1,teach,1,check,14430821,8,1,24,32,8,0,0,0.0,0.2039533108472824,8640,True,0,0,0,0,0,0.0
 v2minicenteredcheckteach1,rehearse_centered,v2centered1/u000250.pt,1,teach,1,check,14430821,8,1,24,32,24,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2prismdevteach1,rehearse_prism,v2prism1/u000250.pt,1,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,1.0,8640,True,0,0,0,0,0,0.0
 v2prismdevteach1,rehearse_prism,v2prism1/u000250.pt,1,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,1.0,8640,True,0,0,0,0,0,0.0
+v2prismdevteach2,rehearse_prism,v2prism2/u000250.pt,2,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,1.0,8640,True,0,0,0,0,0,0.0
+v2prismdevteach2,rehearse_prism,v2prism2/u000250.pt,2,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,1.0,8640,True,0,0,0,0,0,0.0
+v2prismdevteach3,rehearse_prism,v2prism3/u000250.pt,3,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,1.0,8640,True,0,0,0,0,0,0.0
+v2prismdevteach3,rehearse_prism,v2prism3/u000250.pt,3,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,1.0,8640,True,0,0,0,0,0,0.0

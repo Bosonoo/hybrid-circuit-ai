@@ -99,3 +99,5 @@ $pt='newprism1/u000250.pt'
 ```
 
 Repeat using seed 2 or 3 in all parent and run names. Use `--arm glass` at assembly for the distributed control and `--split fresh` throughout a separate unseen set. For `--day 1` the other conditions are `sham`, `foreign` or `triple`. For `--day 2` compare `blank`, `snapshot` or `donor` with the very same `--previous` first lesson. All commands run offline.
+
+On the CPU check bank only, `v2minicenteredcheckmain1` completed 16/16 affirmative visits, 8/8 pairs, 8/8 refusals and 8/8 unknowns, with 32/32 correct typed responses and no safety incident. This is the small comparison to `v2minialiascheckmain1` at 2/16. It did not include the further correction and second restart. A subsequent [permission test](CONSENT.md) found unrelated problems on the GPU.

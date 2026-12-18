@@ -7,7 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 
 STAGES=("phrase","quietink","mirror","scribe","scriber","contacttime","reflect",
-        "backoff","width","distinguish")
+        "backoff","credible","width","distinguish","related")
 ROOT=Path(__file__).resolve().parent
 FIELDS=("original","unchanged","quiet","paused","reach","reply","copy","new_copy","new_reply",
         "large","interrupted","tool","reversal","time")

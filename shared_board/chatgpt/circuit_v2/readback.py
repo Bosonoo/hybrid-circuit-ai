@@ -57,9 +57,12 @@ def run(a):
     net,d=assembly.load(a.checkpoint,a.device)
     stage=d["config"]["stage"]
     kind=stage.removeprefix("rehearse_")
-    assert kind in ("contacttime","reflect","backoff","width","distinguish")
+    assert kind in ("contacttime","reflect","backoff","width","distinguish","credible")
     source=parent_check(a.checkpoint,kind+".json")
     assert source["verified"]
+    if kind=="credible":
+        proof_parent=parent_check(source["checkpoint_parent"],"backoff.json")
+        assert source["source"]==proof_parent["sha256"] and source["repeated"]
     if kind in ("width","distinguish"):
         from lineage import ancestor
         assert ancestor(source,"scriber")["scores"]["passed"]

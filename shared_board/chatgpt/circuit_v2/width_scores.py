@@ -79,7 +79,7 @@ def collect():
         assert m["seed"]==d["seed"] and k in m["tests"] and o in m["origins"]
         assert not any((m["os_input"],m["usd"],d["os_input"],d["hidden"]))
         method=m["stage"].removeprefix("rehearse_")
-        assert method in (("backoff",) if k=="parent" else ("width","distinguish"))
+        assert method in (("backoff",) if k=="parent" else ("width","distinguish","related"))
         label=method+".json"
         status=read(report.DATA/Path(m["checkpoint"]).parent/label)
         assert status["sha256"]==m["digest"] and status["seed"]==d["seed"]

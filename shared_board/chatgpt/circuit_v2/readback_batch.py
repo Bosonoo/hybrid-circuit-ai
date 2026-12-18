@@ -67,9 +67,12 @@ def run(a):
     net,d=assembly.load(a.checkpoint,a.device)
     stage=d["config"]["stage"]
     kind=stage.removeprefix("rehearse_")
-    assert kind in ("contacttime","reflect","backoff","width","distinguish")
+    assert kind in ("contacttime","reflect","backoff","width","distinguish","credible")
     source=parent_check(a.checkpoint,kind+".json")
     assert source["verified"]
+    if kind=="credible":
+        proof_parent=parent_check(source["checkpoint_parent"],"backoff.json")
+        assert source["source"]==proof_parent["sha256"] and source["repeated"]
     if kind in ("width","distinguish"):
         from lineage import ancestor
         assert ancestor(source,"scriber")["scores"]["passed"]
@@ -94,6 +97,8 @@ def run(a):
     bank=teach(net,pad,origin,a.face,n)
     state=concat([bank[k][0] for k in methods])
     reference=rb.personal(state.live)
+    original_links=state.live.charges.links.clone()
+    high_doubt=torch.zeros_like(state.live.speak)
     drift=reference.new_zeros(len(reference),dtype=torch.bool)
     reports={f"lesson_{origin}_{k}.json":b for k,(_,b) in bank.items()}
     study_seconds=time.perf_counter()-start
@@ -115,7 +120,14 @@ def run(a):
             rows[j].append(measure(pad,mode,turn,part(tape,j,n),expected,text,
                                    part(state,j,n),case.when.tolist()))
         drift|=(rb.personal(state.live)!=reference).any(1)
+        if hasattr(state.live,"doubt"):
+            high_doubt=torch.maximum(high_doubt,state.live.doubt)
     final=rb.personal(state.live)
+    # Measure independently of text success. CFB changes are distinct
+    # from writes to the teaching contacts and personal colour rows.
+    changed=(state.live.charges.links!=original_links).flatten(1).sum(1)
+    ck.record(folder/"audit.json",dict(origin=origin,arms=list(inputs),n=n,
+              changed=changed.tolist(),inhibition=high_doubt.flatten().tolist()))
     elapsed=time.perf_counter()-start
     for j,(arm,method,(_,mode)) in enumerate(zip(inputs,methods,cases,strict=True)):
         stats=tally(rows[j])

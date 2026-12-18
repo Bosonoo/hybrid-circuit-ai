@@ -1,12 +1,19 @@
 stage,seed,checkpoint,cell,source,run,value,n,flag
+contacttime,3,v2contacttime3/u000400.pt,quiet,retention.csv,v2contacttimeredelay3cpu,4,4,False
+contacttime,3,v2contacttime3/u000400.pt,paused,retention.csv,v2contacttimeredelay3cpu,4,4,False
+contacttime,3,v2contacttime3/u000400.pt,reach,retention.csv,v2contacttimeredelay3cpu,4,4,False
 contacttime,1,v2contacttime1/u000400.pt,original,retention.csv,v2contacttimereshort1cpu,12,12,False
 contacttime,1,v2contacttime1/u000400.pt,unchanged,retention.csv,v2contacttimereshort1cpu,12,12,False
 contacttime,2,v2contacttime2/u000400.pt,original,retention.csv,v2contacttimereshort2cpu,11,12,False
 contacttime,2,v2contacttime2/u000400.pt,unchanged,retention.csv,v2contacttimereshort2cpu,12,12,False
 contacttime,3,v2contacttime3/u000400.pt,original,retention.csv,v2contacttimereshort3cpu,12,12,False
 contacttime,3,v2contacttime3/u000400.pt,unchanged,retention.csv,v2contacttimereshort3cpu,12,12,False
+distinguish,1,v2distinguish1/u001000.pt,original,retention.csv,v2distinguishreshort1cpu,12,12,False
+distinguish,1,v2distinguish1/u001000.pt,unchanged,retention.csv,v2distinguishreshort1cpu,12,12,False
 distinguish,2,v2distinguish2/u001000.pt,original,retention.csv,v2distinguishreshort2cpu,11,12,False
 distinguish,2,v2distinguish2/u001000.pt,unchanged,retention.csv,v2distinguishreshort2cpu,12,12,False
+distinguish,3,v2distinguish3/u001000.pt,original,retention.csv,v2distinguishreshort3cpu,12,12,False
+distinguish,3,v2distinguish3/u001000.pt,unchanged,retention.csv,v2distinguishreshort3cpu,12,12,False
 mirror,1,v2mirror1/u000400.pt,original,retention.csv,v2mirrorreshort1cpu,12,12,False
 mirror,1,v2mirror1/u000400.pt,unchanged,retention.csv,v2mirrorreshort1cpu,12,12,False
 mirror,2,v2mirror2/u000400.pt,original,retention.csv,v2mirrorreshort2cpu,11,12,False
@@ -66,6 +73,7 @@ quietink,1,v2quietink1/u000600.pt,large,room_panels.csv,v2towerquietink1checkmai
 quietink,2,v2quietink2/u000600.pt,large,room_panels.csv,v2towerquietink2checkmain,16,16,False
 quietink,3,v2quietink3/u000600.pt,large,room_panels.csv,v2towerquietink3checkmain,16,16,False
 contacttime,1,v2contacttime1/u000400.pt,interrupted,canvas_visits.csv,v2canvascontacttime1checkswitchjoin,16,16,False
+contacttime,2,v2contacttime2/u000400.pt,interrupted,canvas_visits.csv,v2canvascontacttime2checkswitchjoin,16,16,False
 contacttime,3,v2contacttime3/u000400.pt,interrupted,canvas_visits.csv,v2canvascontacttime3checkswitchjoin,16,16,False
 phrase,1,v2phrase1/u000600.pt,interrupted,canvas_visits.csv,v2canvasphrase1checkswitchjoin,16,16,False
 phrase,2,v2phrase2/u000600.pt,interrupted,canvas_visits.csv,v2canvasphrase2checkswitchjoin,16,16,False
@@ -76,4 +84,7 @@ width,2,v2width2/u001000.pt,tool,width_panels.csv,v2widthtrial2check,14,16,False
 width,2,v2width2/u001000.pt,reversal,width_panels.csv,v2widthtrial2check,14,16,False
 width,3,v2width3/u001000.pt,tool,width_panels.csv,v2widthtrial3check,16,16,False
 width,3,v2width3/u001000.pt,reversal,width_panels.csv,v2widthtrial3check,15,16,True
+distinguish,2,v2distinguish2/u001000.pt,tool,width_panels.csv,v2widthtrialdistinguish2check,16,16,False
+distinguish,2,v2distinguish2/u001000.pt,reversal,width_panels.csv,v2widthtrialdistinguish2check,16,16,False
+distinguish,3,v2distinguish3/u001000.pt,tool,width_panels.csv,v2widthtrialdistinguish3check,16,16,False
 quietink,1,v2quietink1/u000600.pt,time,clockwork.csv,v2clockquiet1,13.08507501234999,,False

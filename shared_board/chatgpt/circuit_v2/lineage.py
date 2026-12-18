@@ -2,7 +2,7 @@
 from fit_mature import parent_check
 
 
-ORDER=("distinguish","width","backoff","reflect","contacttime","scriber","scribe","mirror",
+ORDER=("related","distinguish","width","backoff","reflect","contacttime","scriber","scribe","mirror",
        "phrase","quietink")
 
 

@@ -16,6 +16,12 @@ def architecture(stage):
     if stage in ("rehearse_patient","rehearse_brush"):
         from sustain import Patient,Brush
         return Patient if stage=="rehearse_patient" else Brush
+    if stage=="rehearse_credible":
+        from credible import Credible
+        return Credible
+    if stage=="rehearse_related":
+        from related import Related
+        return Related
     if stage=="rehearse_distinguish":
         from distinguish import Distinguish
         return Distinguish

@@ -53,3 +53,9 @@ foreach ($x in '3','3modifier') {
 }
 & $py -I -B contact_scores.py
 ```
+
+## Four layouts on the 1280 × 720 simulated display
+
+[Stored visits](metrics/canvas_visits.csv) have all the inputs needed to distinguish the interventions. Each CONTACTTIME fit produced 16/16 complete approvals, held still on 16/16 protected returns and recovered both approved endings on all eight histories. There were two different colour histories per layout. All ten compared steps after the second restore agreed exactly. The hand rejoined its interrupted stroke, preserved all 34 lessons and reported the actual resulting colour. The earlier [PHRASE](PHRASE.md) fit 3 missed at an early window onset. Removing the pressure memory from CONTACTTIME fit 3 reproduced precisely that failure. The small trial is evidence for a change on that layout. It cannot guarantee the timing of all later presses.
+
+See [the process boundaries](CANVAS.md) for the teaching, cut and return commands. Substitute `$stage='contacttime'`, `$split='check'` and the parent leaf `u000400.pt`. The larger development comparison uses `$split='dev'` on a separate group of 32 layouts and the same leaf. This directory records the results only after the relevant processes have finished.

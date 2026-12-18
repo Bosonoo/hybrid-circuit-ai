@@ -123,7 +123,7 @@ def collect():
                 panels.append(dict(**base,origin=origin,arm=arm,lesson=lesson,mode=mode,
                    distinct_answer_sets=len(observations),**s,seconds=z["seconds"],hidden=z["hidden"],light=z["light"],initial=z["before"],final=z["after"]))
     for (seed,origin,face,arm),bank in sorted(matches.items()):
-        for left,right in (("contacttime","reflect"),("reflect","backoff")):
+        for left,right in (("contacttime","reflect"),("reflect","backoff"),("backoff","credible")):
             if left not in bank or right not in bank:
                 continue
             l,b,u,pre=bank[left]

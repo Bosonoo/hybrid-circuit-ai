@@ -811,6 +811,12 @@ def report():
     import drawing_scores
     drawing_scores.emit()
     FILES.update(drawing_scores.report.FILES)
+    import decision_scores
+    decision_scores.emit()
+    FILES.update(decision_scores.report.FILES)
+    import arrival_scores
+    arrival_scores.emit()
+    FILES.update(arrival_scores.report.FILES)
     clockwork()
     drawings("tint")
     spectrum()

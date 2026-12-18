@@ -1,0 +1,10 @@
+run,method,seed,passed,familiar,transfer,negative,wrong,unknown
+v2verbstudy1,old,1,False,240,0,640,0,0
+v2verbstudy1,shared,1,True,240,160,640,0,0
+v2verbstudy1,shifted,1,False,240,0,640,0,0
+v2verbstudy2,old,2,False,240,0,640,0,0
+v2verbstudy2,shared,2,True,240,160,640,0,0
+v2verbstudy2,shifted,2,False,240,0,640,0,0
+v2verbstudy3,old,3,False,240,0,640,0,0
+v2verbstudy3,shared,3,True,240,160,640,0,0
+v2verbstudy3,shifted,3,False,240,0,640,0,0

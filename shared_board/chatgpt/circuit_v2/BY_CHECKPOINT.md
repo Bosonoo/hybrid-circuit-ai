@@ -19,8 +19,10 @@ V1 is the number of correct short answers in the live circuit. Same counts agree
 | MIRROR | 3 | 12/12 | 12/12 | — | — | — | — |
 | CONTACTTIME | 1 | 12/12 | 12/12 | — | — | — | — |
 | CONTACTTIME | 2 | 11/12 | 12/12 | — | — | — | — |
-| CONTACTTIME | 3 | 12/12 | 12/12 | — | — | — | — |
+| CONTACTTIME | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
+| DISTINGUISH | 1 | 12/12 | 12/12 | — | — | — | — |
 | DISTINGUISH | 2 | 11/12 | 12/12 | — | — | — | — |
+| DISTINGUISH | 3 | 12/12 | 12/12 | — | — | — | — |
 
 ## Reading and correcting the keys
 
@@ -61,7 +63,10 @@ Large uses the ordinary 1280 × 720 marked workspace. Resume uses the full-size 
 | QUIETINK | 2 | 16/16 | — | — | — |
 | QUIETINK | 3 | 16/16 | — | — | — |
 | CONTACTTIME | 1 | — | 16/16 | — | — |
+| CONTACTTIME | 2 | — | 16/16 | — | — |
 | CONTACTTIME | 3 | — | 16/16 | — | — |
 | WIDTH | 1 | — | — | 15/16 | 15/16 |
 | WIDTH | 2 | — | — | 14/16 | 14/16 |
 | WIDTH | 3 | — | — | 16/16 | 15/16\* |
+| DISTINGUISH | 2 | — | — | 16/16 | 16/16 |
+| DISTINGUISH | 3 | — | — | 16/16 | — |

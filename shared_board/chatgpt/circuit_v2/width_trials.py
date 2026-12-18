@@ -156,9 +156,9 @@ def run(a):
     candidate="backoff" if parent else a.candidate
     assert not parent or a.candidate=="width"
     manifest=parent_check(a.checkpoint,candidate+".json")
-    if candidate=="distinguish":
-        original=parent_check(manifest["checkpoint_parent"],"width.json")
-        assert original["sha256"]==manifest["source"] and original["scores"]["passed"]
+    if candidate in ("distinguish","related"):
+        from lineage import ancestor
+        assert ancestor(manifest,"width")["scores"]["passed"]
         assert not manifest["neutral"] and manifest["same"]>0
     else:
         assert manifest["replay" if parent else "scores"]["passed"]
@@ -192,6 +192,6 @@ if __name__=="__main__":
     cli.add_argument("--device",default="cuda")
     cli.add_argument("--tests",nargs="+",choices=lab.ARMS,default=list(lab.ARMS[:-1]))
     cli.add_argument("--checkpoint",required=True)
-    cli.add_argument("--candidate",choices=("width","distinguish"),default="width")
+    cli.add_argument("--candidate",choices=("width","distinguish","related"),default="width")
     cli.add_argument("--split",choices=("check","dev"),default="check")
     run(cli.parse_args())

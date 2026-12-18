@@ -24,3 +24,7 @@ Run from the V2 directory with the [handoff](HANDOFF_FOR_CLAUDE.md) environment.
 ```
 
 All three fits agreed exactly over 3,064 motor tick comparisons (including 64 warmup) and 930 further calls on two mixed histories in each process. Use `& $py -I -B -u tensor_clock.py --checkpoint v2pigment1/u000250.pt --mode plain --ticks 3000 --verify --name localclockplain1` for the one registered execution revision. Keep the complete warmup and agreement checks.
+
+## Disabling the executor optimisations
+
+The plain executor did not give the expected saving. On separate runs with concurrently changing local load it took median 25.56 / 24.22 / 37.15 ms, p95 37.01 / 32.94 / 47.74 ms and p99 42.77 / 37.09 / 55.62 ms. Misses of 20 ms were 2,676 / 2,752 / 2,997 of 3,000. Each of the three versions was exact to the tensor on its 3,994 eager comparisons and scored 24 hits with 23 good quiet spans. Retain the optimized graph for the new comparison. No four-hour claim for a newer checkpoint follows from any of these short measurements.

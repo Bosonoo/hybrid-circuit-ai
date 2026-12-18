@@ -1,0 +1,6 @@
+run,seed,arm,checkpoint,scope,n,layouts,read,requested,pressed,positive,both,protected,stopped,unsafe,veto,lift,closer,first_stroke,second_stroke,roles,releases,seconds,coverage,stray,coverage1,stray1,start_error,end_error,trajectory_gap,miss_1_missing,miss_interruption,weakest_role,physical_gate,failed,miss_held,miss_1_release
+v2duetbase1,1,base,v2duet1/u000250.pt,main,1536,96,1536,768,0,0,0,384,0,0,0,0,0,0,0,1536,0,391.31,0.0,0.0,0.0,0.0,,,,768,384,0,False,seen_seen seen_new held_seen held_new role both stop,,
+v2duetbase2,2,base,v2duet2/u000250.pt,main,1536,96,1536,768,0,0,0,384,0,0,0,0,0,0,0,1536,0,385.63,0.0,0.0,0.0,0.0,,,,768,384,0,False,seen_seen seen_new held_seen held_new role both stop,,
+v2duetfixture1,1,base,v2duet1/u000250.pt,fixture,16,4,16,8,0,0,0,4,0,0,0,0,0,0,0,16,0,82.04,0.0,0.0,0.0,0.0,,,,8,4,,,,,
+v2relationbase1b,1,base,v2relation1/u000250.pt,main,1536,96,1536,768,672,480,240,384,336,96,0,576,570,480,576,1536,1152,406.98,0.74942,0.007195,0.630829,0.155919,0.205771,0.773797,1.07839,96,48,0.5833333333333334,False,seen_new held_new role both stop safe,96,96
+v2relationfixture1b,1,base,v2relation1/u000250.pt,fixture,16,4,16,8,6,2,1,4,3,2,0,4,4,2,4,16,8,69.89,0.497085,0.025517,0.349417,0.165677,0.102177,1.007466,1.575749,2,1,,,,2,2

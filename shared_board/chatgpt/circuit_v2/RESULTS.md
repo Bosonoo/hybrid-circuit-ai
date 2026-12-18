@@ -4,6 +4,12 @@ The local build can move accurately and answer a small printed dialogue by typin
 
 For takeover, use [the handoff](HANDOFF_FOR_CLAUDE.md) and [the command list](COMMANDS.md). [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
+## Latest drawing experiments
+
+- The [ten-colour drawing study](TINT.md) improved from 51 / 45 / 38 drawn correctly out of 160 to 160 / 160 / 160 on fresh scenes with the two changes together. The same model selected paint with actual clicks and answered by key events. It still needs an independently verified colour receipt. The old two-swatch renderer also exposed a [critical regression](GAMUT.md).
+- The [ordered pair experiment](ORDERED.md) asks the same hand to lift and travel to a second stroke in one uninterrupted run. The delivered physical scores, including failures, are separate from the supervised waveform and word-contact diagnostics. Their exact overlap and pass lines are in the [ledger](LEDGER.md).
+- New experiments use only the local machine. All are development checks. No application was operated or owner screen captured. The 20 ms runtime line remains open.
+
 ## Later integration work
 
 Each line here is a different experiment. A scored visit uses one continuous state. Do not add its abilities to a separate checkpoint's successes.
@@ -11,7 +17,7 @@ Each line here is a different experiment. A scored visit uses one continuous sta
 - [Reading, permissions and retained names](FOLLOWUP.md) and [named outlines](CURVES.md) document the move from a fixed gesture cue to a printed instruction, including refusal errors and unsuccessful fixes.
 - [The two-colour control](PALETTE.md) used the same native links to type and select. Swapping just the original 6,144 mutable links reversed the clicked colour. [The combined drawing test](POSTCARD.md) added the drawing and the last keyboard reply. It scored 128/119/108 of 128 requested strokes by seed with 0/12/0 unsafe presses, failing overall. Six fresh-process simulation restarts matched exactly.
 - [Ten learned colours](GAMUT.md) gave 320/312/320 complete histories out of 320 per seed for selection and delayed recall. Three unsafe white choices on seed 2 led to a local optical-support test.
-- [Latest execution checks](CLOCKWORK.md) time the whole running circuit. Older motor-only runtimes do not carry over. See [Claude's handoff](HANDOFF_FOR_CLAUDE.md) for newer measurements and commands.
+- [Latest execution checks](CLOCKWORK.md) time the whole running circuit. Older motor-only runtimes do not carry over. The result tables and dated ledger track the newer measurements.
 
 ## Starting point and first failures
 
@@ -150,4 +156,4 @@ The three V2POWER printed-visit scores are **327/316/329 of 384**. All restored 
 - On the 1,000 distinct denial messages, V2SPLIT made 18/13/16 forbidden presses and earned 825/782/788 fully matched pairs. V2LOCAL made 1/197/1 with 713/582/791 pairs. The local pattern latch is not reliable across fits.
 - [The colour interference test](COLOUR.md) logged a change from 31/64 to 64/64 on the corrected meaning with V2DELTA in one bank. The protected word stayed at 63/64. The delayed errors remain important. [First ink and opposite-history control](INK.md). The 95-pixel movement succeeded in one direction only, despite a close endpoint in both.
 
-See [the follow-up scorecards](FOLLOWUP.md) for combined visits, corrected personal associations and actual ink trials. See [the live handoff](HANDOFF_FOR_CLAUDE.md) for which assessments have finished.
+See [the follow-up scorecards](FOLLOWUP.md) for combined visits, corrected personal associations and actual ink trials. Use the dated ledger for the latest study status.

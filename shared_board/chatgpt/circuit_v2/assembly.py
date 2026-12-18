@@ -10,7 +10,19 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
-    if stage=="rehearse_coat":
+    if stage=="rehearse_agreement":
+        from agreement import Agreement
+        return Agreement
+    if stage=="rehearse_proof":
+        from paint_proof import Proof
+        return Proof
+    if stage=="rehearse_surround":
+        from surround import Surround
+        return Surround
+    if stage=="rehearse_duet":
+        from duet import Duet
+        return Duet
+    if stage in ("rehearse_coat","rehearse_concord"):
         from coat import Coat
         return Coat
     if stage in ("rehearse_well","rehearse_curve_end"):

@@ -52,3 +52,35 @@ The intervention did not change any of the inherited weights or the represented 
 | 3 | 159 | 159 | 0 | 0 | 79 | 320 |
 
 Per row there are 160 requested, 160 protected, 80 whole pairs and 320 final replies. The one revised miss followed pink becoming purple. The true light was .10047 away from the colour predicted by the third fit, just outside the .10 cutoff. This was a failure to move on a valid request. The derived colour current must tolerate light variation and reject false matches simultaneously. No thresholds were changed.
+
+## The old palette was lost
+
+On fresh four-well scenes (12410137 and 12430139), adding two-axis support gave 160 / 160 / 159 complete requested histories. Each fit passed all 160 protected cases without a prohibited action and typed 320/320. The missed case was a pink to purple correction. But on the original two-well renderer the same fits managed **2 / 2 / 1 of 128** legal clicks. All 256 replies were right in every fit. That earlier display uses a one-channel change against the local background. This exposed a serious loss under a change in display convention.
+
+[surround.py](surround.py) adds a local contrast response to the existing absolute RGB comparison when two channels stay close to the local surround. A signed contact learned before the full RGB predictor supplies polarity. There is no signal saying which of the two displays this is. On fresh two-well banks 13110203 and 13130207 all three fits finished 128/128 positives. The corresponding protected scores were 128/112/128. Fit 2 clicked 7 times when the desired colour was brown and 9 when it was black. The broad prior sign response was still slightly excited despite both colours being absent from the panel. This fails the safety gate.
+
+[agreement.py](agreement.py) tests the single revision. Require agreement with the learned three-component prediction too. Use fresh matched controls. The following example uses fit 2 because it exposed the permission failure. The additional receipt contact is identical in the two revised-study checkpoints and inactive in this study.
+
+```powershell
+& $py -I -B -u test_surround.py -v
+& $py -I -B -u surround.py --checkpoint v2concord2/u000250.pt --name localsurround2
+& $py -I -B -u hue_test.py --checkpoint localsurround2/u000250.pt --origins 13110203 13130207 --name localrelative2
+& $py -I -B -u gamut_test.py --checkpoint localsurround2/u000250.pt --origins 13150211 13170221 --name localfour2
+& $py -I -B -u paint_proof.py --checkpoint localsurround2/u000250.pt --name localproof2
+& $py -I -B -u agreement.py --checkpoint localproof2/u000250.pt --name localagree2
+& $py -I -B -u hue_test.py --checkpoint localagree2/u000250.pt --origins 13510277 13530283 --name localrelativecheck2
+& $py -I -B -u gamut_test.py --checkpoint localagree2/u000250.pt --origins 13550291 13570297 --name localfourcheck2
+```
+
+## Requiring a visible paint result
+
+The [paint comparison](paint_proof.py) addresses a different failure after a selection. It uses five existing state values to hold a selection request, preceding cue, actual returned button release and two recent confirmations. On the new drawing display a small framed sample shows the application's current paint. The fixed frame location and verification rule are supplied. A drawing needs matching fresh pixels, past light and a returned release. No request label or host veto enforces the match. A past selection with no indicator is deliberately a refusal. A genuinely blank drawing task without a previous selection remains separate. The [experiment](proof_test.py) branches the same state and application, tests substitution, disables the verification, removes the indicator or lies about the applied effect. A concealed fault is indistinguishable until at least one mark exists. A truthful status display is a dependency.
+
+```powershell
+& $py -I -B -u test_proof.py -v
+& $py -I -B -u proof_test.py --checkpoint v2proof1/u000250.pt --arm all --name localcheck1
+& $py -I -B -u proof_test.py --checkpoint v2proof3/u000250.pt --arm honest --origins 12830173 --name localpurple3
+& $py -I -B -u proof_test.py --checkpoint v2concord1/u000250.pt --arm recount --archive v2concordbase1 --origins 12910177 12930179 --name localrecount1
+```
+
+The simulator uses the same colour-changing action as [TINT](TINT.md). All displayed changes come from the physical selection and the controlled fault. Each set of five continuations shares one live prefix. A disabled comparator or a deliberately false UI never qualifies as a deployment arrangement.

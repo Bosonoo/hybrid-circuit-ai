@@ -1,0 +1,92 @@
+[
+ {
+  "checkpoint": "v2surround1/u000250.pt",
+  "device": "cpu",
+  "digest": "12088995777eb242fac944e0296bef5cd4d3d438dca7db7997c1d21311e607c6",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2concord1/u000250.pt",
+  "run": "v2surround1",
+  "seed": 1,
+  "sha256": "4c8bed68e0ab7fd5dcf7643a44c1b4ff89cdf788a42860c59c6c0e7e465fb7a2",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2surround2/u000250.pt",
+  "device": "cpu",
+  "digest": "572aec177b1eaf0be15126023666e4b43f0bf0623be3399be629668b2adcfc0f",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2concord2/u000250.pt",
+  "run": "v2surround2",
+  "seed": 2,
+  "sha256": "d3272bf82ae09a29de1e1f1c571750c4cf0e4b1afefaa5c7e6898d8088430da2",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2surround3/u000250.pt",
+  "device": "cpu",
+  "digest": "8421219da4bf2b2623f37992d7c29a2859ed851425e7ec57ac7c4382c5fdf401",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2concord3/u000250.pt",
+  "run": "v2surround3",
+  "seed": 3,
+  "sha256": "59ec2f8ecf72ad876ff19dead84ea69b3487808c6a8f30ad6f1a1095de0d538a",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

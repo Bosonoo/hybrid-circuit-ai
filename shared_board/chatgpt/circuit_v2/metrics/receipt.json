@@ -1,0 +1,92 @@
+[
+ {
+  "checkpoint": "v2proof1/u000250.pt",
+  "device": "cpu",
+  "digest": "4c8bed68e0ab7fd5dcf7643a44c1b4ff89cdf788a42860c59c6c0e7e465fb7a2",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2surround1/u000250.pt",
+  "run": "v2proof1",
+  "seed": 1,
+  "sha256": "dd28ca7ff65fdf9c3a7406aaa9683051ab0b87dd7da7a91d2346b4283f0f351a",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2proof2/u000250.pt",
+  "device": "cpu",
+  "digest": "d3272bf82ae09a29de1e1f1c571750c4cf0e4b1afefaa5c7e6898d8088430da2",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2surround2/u000250.pt",
+  "run": "v2proof2",
+  "seed": 2,
+  "sha256": "ee8e77268f6fcbe841b80750bf63f26f138b07f47af5271a7c471a29500ca7c0",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2proof3/u000250.pt",
+  "device": "cpu",
+  "digest": "59ec2f8ecf72ad876ff19dead84ea69b3487808c6a8f30ad6f1a1095de0d538a",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2surround3/u000250.pt",
+  "run": "v2proof3",
+  "seed": 3,
+  "sha256": "fb1575d6f68e9fb3dfef642ca2fb526dd8524a687833204fa79b90ee746235ea",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

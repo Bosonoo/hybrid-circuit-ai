@@ -347,6 +347,64 @@
   "last": 100.0,
   "quiet": 23
  },
+ "v2clockplain2": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 78.68947760001174,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 24.218649996328168,
+   "missed": 2752,
+   "n": 3000,
+   "over40": 17,
+   "p95": 32.9384200143977,
+   "p99": 37.088621002912944,
+   "worst": 51.85160000110045
+  },
+  "including_render": {
+   "median": 25.19445000507403,
+   "missed": 2910,
+   "n": 3000,
+   "over40": 19,
+   "p95": 34.246480012370725,
+   "p99": 38.540902992826815,
+   "worst": 53.79000000539236
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2clockplain3": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 116.69689500000095,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 37.151149997953326,
+   "missed": 2997,
+   "n": 3000,
+   "over40": 948,
+   "p95": 47.73632000287761,
+   "p99": 55.61682900093728,
+   "worst": 95.75209999457002
+  },
+  "including_render": {
+   "median": 38.80284998740535,
+   "missed": 2997,
+   "n": 3000,
+   "over40": 1254,
+   "p95": 49.66459999413928,
+   "p99": 57.36831100628477,
+   "worst": 97.93399999034591
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
  "v2four1": {
   "attempts": 0,
   "drift": 0.0,
@@ -925,5 +983,92 @@
   "ticks_per_sec": 871.2839364367771,
   "training_seconds": 3.5258310999779496,
   "training_ticks": 3072
+ },
+ "v2wellclockgraph1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 64.64111349999439,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 19.676149997394532,
+   "missed": 1361,
+   "n": 3000,
+   "over40": 0,
+   "p95": 26.058050010760777,
+   "p99": 29.05122500553257,
+   "worst": 35.53730002022348
+  },
+  "including_render": {
+   "median": 20.69280001160223,
+   "missed": 1795,
+   "n": 3000,
+   "over40": 0,
+   "p95": 27.29142500757007,
+   "p99": 30.29158400197046,
+   "worst": 37.02639997936785
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2wellclockgraph2": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 78.0281607999932,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 23.86710001155734,
+   "missed": 2663,
+   "n": 3000,
+   "over40": 7,
+   "p95": 32.28162002196768,
+   "p99": 37.089280011132324,
+   "worst": 52.397699997527525
+  },
+  "including_render": {
+   "median": 25.054049998288974,
+   "missed": 2871,
+   "n": 3000,
+   "over40": 20,
+   "p95": 33.828490009182126,
+   "p99": 38.802499997836996,
+   "worst": 55.35989999771118
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2wellclockgraph3": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 77.92082230001688,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 23.738549993140623,
+   "missed": 2561,
+   "n": 3000,
+   "over40": 16,
+   "p95": 32.61813499848358,
+   "p99": 36.99793602252611,
+   "worst": 44.748300017090514
+  },
+  "including_render": {
+   "median": 24.971549995825626,
+   "missed": 2840,
+   "n": 3000,
+   "over40": 25,
+   "p95": 34.25695998157607,
+   "p99": 38.92641500919125,
+   "worst": 46.659300016472116
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
  }
 }

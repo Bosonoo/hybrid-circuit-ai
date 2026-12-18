@@ -233,15 +233,22 @@ class Programme:
 @torch.no_grad()
 def run(a):
     parent=ck.locate(a.checkpoint).parent
-    stage=next(k for k in ("phrase","quietink","room") if (parent/(k+".json")).is_file())
+    from contact_time import ContactTime
+    stage=next(k for k in ("contacttime","phrase","quietink","room") if (parent/(k+".json")).is_file())
     verified=parent_check(a.checkpoint,stage+".json")
     source=verified
-    if stage=="phrase":
-        source=parent_check(verified["checkpoint_parent"],"quietink.json")
-        assert verified["source"]==source["sha256"] and verified["changed"]==["joined.directions"]
+    if stage=="contacttime":
+        for link in ("scriber","scribe","mirror","phrase"):
+            before=parent_check(source["checkpoint_parent"],link+".json")
+            assert before["sha256"]==source["source"]
+            source=before
+    if stage in ("phrase","contacttime"):
+        before=parent_check(source["checkpoint_parent"],"quietink.json")
+        assert source["source"]==before["sha256"] and source["changed"]==["joined.directions"]
+        source=before
     assert all(group["passed"] for group in source["checks"])
     net,d=assembly.load(a.checkpoint,a.device)
-    assert type(net) is (Room if stage=="room" else QuietInk)
+    assert type(net) is {"contacttime":ContactTime,"room":Room}.get(stage,QuietInk)
     assert d["config"]["stage"]=="rehearse_"+stage
     if a.mode=="offset_off":
         net.tint.zero_()

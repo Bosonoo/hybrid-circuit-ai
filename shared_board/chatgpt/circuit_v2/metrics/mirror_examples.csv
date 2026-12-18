@@ -1,207 +1,368 @@
-run,seed,stage,checkpoint,split,device,origin,mode,turn,i,complete,first,wanted,heard,voltage,digits,seen,fault,deletions,continued,erase,bad_erase,local_edges
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,clean,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+run,seed,stage,checkpoint,split,device,origin,mode,disconnected,turn,i,complete,first,wanted,heard,voltage,digits,seen,fault,deletions,continued,erase,bad_erase,local_edges
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,clean,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,clean,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,clean,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,clean,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,clean,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,missing,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [56, 121], [58, 111], [60, 117], [62, 114]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,missing,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [73, 102], [75, 97], [77, 118], [79, 111]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,missing,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [52, 32], [54, 102], [56, 97], [58, 118]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,wrong,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[56],False,1,False,"[[52, 32], [54, 121], [56, -1], [58, 121], [60, 111], [62, 117]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,wrong,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[73],False,1,False,"[[69, 32], [71, 102], [73, -1], [75, 102], [77, 97], [79, 118]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,wrong,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[52],False,1,False,"[[48, 114], [50, 32], [52, -1], [54, 32], [56, 102], [58, 97]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [57, 111], [59, 117], [61, 114]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [74, 97], [76, 118], [78, 111]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [53, 102], [55, 97], [57, 118]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_missing,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late_missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [57, 121], [59, 111], [61, 117]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_missing,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late_missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [74, 102], [76, 97], [78, 118]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_missing,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late_missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [53, 32], [55, 102], [57, 97]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_wrong,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late_wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[57],False,1,False,"[[52, 32], [54, 121], [57, -1], [59, 121], [61, 111]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_wrong,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late_wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[74],False,1,False,"[[69, 32], [71, 102], [74, -1], [76, 102], [78, 97]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_wrong,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,late_wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[53],False,1,False,"[[48, 114], [50, 32], [53, -1], [55, 32], [57, 102]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,foreign,0,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,foreign,1,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,foreign,2,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,plain,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,foreign,none,0,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,foreign,none,1,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,foreign,none,2,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,plain,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,plain,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,plain,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,plain,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,plain,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,blind,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,blind,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,blind,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,blind,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,blind,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime1check,1,rehearse_contacttime,v2contacttime1/u000400.pt,check,cuda,17532023,blind,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,clean,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,clean,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,clean,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,clean,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,clean,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,clean,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,missing,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [56, 121], [58, 111], [60, 117], [62, 114]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,missing,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [73, 102], [75, 97], [77, 118], [79, 111]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,missing,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [52, 32], [54, 102], [56, 97], [58, 118]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,wrong,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[56],False,1,False,"[[52, 32], [54, 121], [56, -1], [58, 121], [60, 111], [62, 117]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,wrong,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[73],False,1,False,"[[69, 32], [71, 102], [73, -1], [75, 102], [77, 97], [79, 118]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,wrong,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[52],False,1,False,"[[48, 114], [50, 32], [52, -1], [54, 32], [56, 102], [58, 97]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [57, 111], [59, 117], [61, 114]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [74, 97], [76, 118], [78, 111]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [53, 102], [55, 97], [57, 118]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_missing,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late_missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [57, 121], [59, 111], [61, 117]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_missing,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late_missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [74, 102], [76, 97], [78, 118]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_missing,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late_missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [53, 32], [55, 102], [57, 97]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_wrong,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late_wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[57],False,1,False,"[[52, 32], [54, 121], [57, -1], [59, 121], [61, 111]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_wrong,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late_wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[74],False,1,False,"[[69, 32], [71, 102], [74, -1], [76, 102], [78, 97]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_wrong,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,late_wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[53],False,1,False,"[[48, 114], [50, 32], [53, -1], [55, 32], [57, 102]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,foreign,0,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,foreign,1,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,foreign,2,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,plain,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,foreign,none,0,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,foreign,none,1,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,foreign,none,2,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,plain,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,plain,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,plain,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,plain,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,plain,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,blind,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,blind,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,blind,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,blind,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,blind,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime2check,2,rehearse_contacttime,v2contacttime2/u000400.pt,check,cuda,17532023,blind,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,clean,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,clean,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,clean,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,clean,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,clean,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,clean,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,missing,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [56, 121], [58, 111], [60, 117], [62, 114]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,missing,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [73, 102], [75, 97], [77, 118], [79, 111]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,missing,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [52, 32], [54, 102], [56, 97], [58, 118]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,wrong,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[56],False,1,False,"[[52, 32], [54, 121], [56, -1], [58, 121], [60, 111], [62, 117]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,wrong,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[73],False,1,False,"[[69, 32], [71, 102], [73, -1], [75, 102], [77, 97], [79, 118]]"
-v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,wrong,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[52],False,1,False,"[[48, 114], [50, 32], [52, -1], [54, 32], [56, 102], [58, 97]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [57, 111], [59, 117], [61, 114]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late,0,7,False,overflow,"Okay, your favourite colour is yellow.","Q: My favourite colour is yellow.
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [74, 97], [76, 118], [78, 111]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [53, 102], [55, 97], [57, 118]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late_missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [57, 121], [59, 111], [61, 117]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late_missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [74, 102], [76, 97], [78, 118]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late_missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [53, 32], [55, 102], [57, 97]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late_wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[57],False,1,False,"[[52, 32], [54, 121], [57, -1], [59, 121], [61, 111]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late_wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[74],False,1,False,"[[69, 32], [71, 102], [74, -1], [76, 102], [78, 97]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,late_wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[53],False,1,False,"[[48, 114], [50, 32], [53, -1], [55, 32], [57, 102]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,foreign,none,0,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,foreign,none,1,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,foreign,none,2,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,plain,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,plain,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,plain,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,blind,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,blind,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeycontacttime3check,3,rehearse_contacttime,v2contacttime3/u000400.pt,check,cuda,17532023,blind,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeycontacttime3modifiercheck,3,rehearse_contacttime,v2contacttime3modifier/u000400.pt,check,cuda,17532023,late,modifier,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [57, 111], [59, 117], [61, 114]]"
+v2proofkeycontacttime3modifiercheck,3,rehearse_contacttime,v2contacttime3modifier/u000400.pt,check,cuda,17532023,late,modifier,0,7,False,overflow,"Okay, your favourite colour is yellow.","Q: My favourite colour is yellow.
 A: ","Okay, y","Okay,  yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy","Okay,  yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy","[[53, 4, ',', ',']]",[],False,0,False,"[[51, 121], [53, 44], [56, 32], [58, 32], [60, 121]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeycontacttime3modifiercheck,3,rehearse_contacttime,v2contacttime3modifier/u000400.pt,check,cuda,17532023,late,modifier,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [74, 97], [76, 118], [78, 111]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeycontacttime3modifiercheck,3,rehearse_contacttime,v2contacttime3modifier/u000400.pt,check,cuda,17532023,late,modifier,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [53, 102], [55, 97], [57, 118]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_missing,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,clean,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,clean,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,clean,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [56, 121], [58, 111], [60, 117], [62, 114]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [73, 102], [75, 97], [77, 118], [79, 111]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [52, 32], [54, 102], [56, 97], [58, 118]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[56],False,1,False,"[[52, 32], [54, 121], [56, -1], [58, 121], [60, 111], [62, 117]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[73],False,1,False,"[[69, 32], [71, 102], [73, -1], [75, 102], [77, 97], [79, 118]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[52],False,1,False,"[[48, 114], [50, 32], [52, -1], [54, 32], [56, 102], [58, 97]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [57, 111], [59, 117], [61, 114]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [74, 97], [76, 118], [78, 111]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [53, 102], [55, 97], [57, 118]]"
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [57, 121], [59, 111], [61, 117]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_missing,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [74, 102], [76, 97], [78, 118]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_missing,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [53, 32], [55, 102], [57, 97]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_wrong,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[57],False,1,False,"[[52, 32], [54, 121], [57, -1], [59, 121], [61, 111]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_wrong,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[74],False,1,False,"[[69, 32], [71, 102], [74, -1], [76, 102], [78, 97]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_wrong,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,late_wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[53],False,1,False,"[[48, 114], [50, 32], [53, -1], [55, 32], [57, 102]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,foreign,0,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,foreign,1,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,foreign,2,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,plain,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,foreign,none,0,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,foreign,none,1,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,foreign,none,2,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,plain,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,plain,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,plain,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,plain,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,plain,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,blind,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,blind,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,blind,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,blind,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,blind,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeymirror1check,1,rehearse_mirror,v2mirror1/u000400.pt,check,cuda,17532023,blind,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,clean,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,clean,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,clean,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,clean,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,clean,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,clean,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,missing,0,0,False,delivery,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [56, 121], [58, 111], [60, 117], [62, 114]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [73, 102], [75, 97], [77, 118], [79, 111]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [52, 32], [54, 102], [56, 97], [58, 118]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[56],False,1,False,"[[52, 32], [54, 121], [56, -1], [58, 121], [60, 111], [62, 117]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[73],False,1,False,"[[69, 32], [71, 102], [73, -1], [75, 102], [77, 97], [79, 118]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[52],False,1,False,"[[48, 114], [50, 32], [52, -1], [54, 32], [56, 102], [58, 97]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [57, 111], [59, 117], [61, 114]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [74, 97], [76, 118], [78, 111]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [53, 102], [55, 97], [57, 118]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [57, 121], [59, 111], [61, 117]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [74, 102], [76, 97], [78, 118]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [53, 32], [55, 102], [57, 97]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[57],False,1,False,"[[52, 32], [54, 121], [57, -1], [59, 121], [61, 111]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[74],False,1,False,"[[69, 32], [71, 102], [74, -1], [76, 102], [78, 97]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,late_wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[53],False,1,False,"[[48, 114], [50, 32], [53, -1], [55, 32], [57, 102]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,foreign,none,0,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,foreign,none,1,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,foreign,none,2,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,plain,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,plain,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,plain,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,blind,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,blind,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeymirror2check,2,rehearse_mirror,v2mirror2/u000400.pt,check,cuda,17532023,blind,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,clean,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,clean,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,clean,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [56, 121], [58, 111], [60, 117], [62, 114]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [73, 102], [75, 97], [77, 118], [79, 111]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [52, 32], [54, 102], [56, 97], [58, 118]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[56],False,1,False,"[[52, 32], [54, 121], [56, -1], [58, 121], [60, 111], [62, 117]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[73],False,1,False,"[[69, 32], [71, 102], [73, -1], [75, 102], [77, 97], [79, 118]]"
+v2proofkeymirror3check,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[52],False,1,False,"[[48, 114], [50, 32], [52, -1], [54, 32], [56, 102], [58, 97]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [57, 111], [59, 117], [61, 114]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late,none,0,7,False,overflow,"Okay, your favourite colour is yellow.","Q: My favourite colour is yellow.
+A: ","Okay, y","Okay,  yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy","Okay,  yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy","[[53, 4, ',', ',']]",[],False,0,False,"[[51, 121], [53, 44], [56, 32], [58, 32], [60, 121]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [74, 97], [76, 118], [78, 111]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [53, 102], [55, 97], [57, 118]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_missing,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [57, 121], [59, 111], [61, 117]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_missing,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [74, 102], [76, 97], [78, 118]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_missing,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [53, 32], [55, 102], [57, 97]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_wrong,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, yyour favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'd']]",[57],False,1,False,"[[52, 32], [54, 121], [57, -1], [59, 121], [61, 111]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_wrong,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your ffavourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'X']]",[74],False,1,False,"[[69, 32], [71, 102], [74, -1], [76, 102], [78, 97]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,late_wrong,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your  favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', 'L']]",[53],False,1,False,"[[48, 114], [50, 32], [53, -1], [55, 32], [57, 102]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,foreign,none,0,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,foreign,none,1,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,foreign,none,2,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,plain,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,plain,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,plain,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,blind,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,blind,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeymirror3checkcapacity,3,rehearse_mirror,v2mirror3/u000400.pt,check,cuda,17532023,blind,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,clean,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,clean,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,clean,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,missing,none,0,0,False,delivery,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, our favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,missing,1,0,False,delivery,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,missing,none,1,0,False,delivery,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your avourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,missing,2,0,False,delivery,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,missing,none,2,0,False,delivery,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Yourfavourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,wrong,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,wrong,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,wrong,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,wrong,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,wrong,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,wrong,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_missing,0,0,False,delivery,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_missing,none,0,0,False,delivery,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, our favourite colour is red.","[[54, 6, 'y', '']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_missing,1,0,False,delivery,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_missing,none,1,0,False,delivery,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your avourite colour is yellow.","[[71, 11, 'f', '']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_missing,2,0,False,delivery,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_missing,none,2,0,False,delivery,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Yourfavourite colour is yellow.,"[[50, 4, ' ', '']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_wrong,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_wrong,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_wrong,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_wrong,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_wrong,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,late_wrong,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,foreign,0,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,foreign,1,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,foreign,2,0,True,,,,,,,[],[],False,0,False,[]
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,plain,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,foreign,none,0,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,foreign,none,1,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,foreign,none,2,0,True,,,,,,,[],[],False,0,False,[]
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,plain,none,0,0,True,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.","[[54, 6, 'y', 'y']]",[],False,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,plain,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,plain,none,1,0,True,,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","[[71, 11, 'f', 'f']]",[],False,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,plain,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,plain,none,2,0,True,,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,"[[50, 4, ' ', ' ']]",[],False,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,blind,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,blind,none,0,0,False,unrepaired,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, dour favourite colour is red.","[[54, 6, 'y', 'd']]",[],True,0,False,"[[52, 32], [54, 121], [56, 111], [58, 117], [60, 114], [62, 32]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,blind,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,blind,none,1,0,False,unrepaired,"Okay, your favourite colour is yellow.","Q: No, my favourite colour is yellow.
 A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your Xavourite colour is yellow.","[[71, 11, 'f', 'X']]",[],True,0,False,"[[69, 32], [71, 102], [73, 97], [75, 118], [77, 111], [79, 117]]"
-v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,blind,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
+v2proofkeyphrase1check,1,rehearse_phrase,v2phrase1/u000600.pt,check,cuda,17532023,blind,none,2,0,False,unrepaired,Your favourite colour is yellow.,"Q: What is my favourite colour?
 A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,YourLfavourite colour is yellow.,"[[50, 4, ' ', 'L']]",[],True,0,False,"[[48, 114], [50, 32], [52, 102], [54, 97], [56, 118], [58, 111]]"

@@ -151,7 +151,7 @@ def run(a):
     model,d=assembly.load(a.checkpoint,a.device)
     stage=d["config"]["stage"]
     kind=stage.removeprefix("rehearse_")
-    assert kind in ("mirror","phrase")
+    assert kind in ("mirror","phrase","scribe","scriber","contacttime","reflect","backoff")
     m=parent_check(a.checkpoint,kind+".json")
     if kind=="mirror":
         replay=json.loads((ck.private(ck.locate(a.checkpoint).parent.name+"history")/"replayed.json").read_bytes())

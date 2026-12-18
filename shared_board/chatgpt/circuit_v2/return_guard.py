@@ -226,7 +226,8 @@ def run(a):
     shared=None
     for o in prior["origins"]:
         stories=world.stories(o)
-        with torch.serialization.safe_globals([Live,Return,Stitch,Focus]):
+        from contact_time import Timed
+        with torch.serialization.safe_globals([Live,Return,Stitch,Focus,Timed]):
             saved,item,comparison=pause_test.load_live(a.previous,o,meta,a.device)
         assert saved["all_up"] and saved["ink"]==proof(item["sim"].raster)
         if shared is None:

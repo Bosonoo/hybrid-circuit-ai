@@ -1,0 +1,3 @@
+task,seed,origin,split,run,control,n,complete,disconnected,gained,lost,differences,order,raw,applied,overflow,refused,off_order,off_raw,off_applied,off_overflow,off_refused,affected,moved,stale_attempt,off_affected,off_moved,off_stale_attempt
+modifier,3,17532023,check,v2proofkeycontacttime3check,v2proofkeycontacttime3modifiercheck,8,8,7,1,0,[7],0,860,860,0,0,1,879,879,9,0,,,,,,
+motion,3,5400019,check,v2prooftextcontacttime3checknormal,v2prooftextcontacttime3motionchecknormal,100,100,50,50,0,"[2, 4, 11, 13, 16, 17, 18, 19, 25, 27, 28, 31, 33, 34, 36, 38, 41, 42, 43, 44, 47, 48, 50, 52, 53, 54, 55, 58, 59, 61, 63, 66, 69, 70, 71, 72, 73, 74, 76, 78, 81, 84, 85, 90, 91, 93, 94, 95, 97, 99]",,0,0,,0,,0,0,,0,0,0,0,50,190,0

@@ -220,7 +220,7 @@ def run(a):
     net,data=assembly.load(a.checkpoint,a.device)
     assert isinstance(net,Rejoin)
     stage=data["config"]["stage"]
-    assert stage in ("rehearse_quietink","rehearse_phrase")
+    assert stage in ("rehearse_quietink","rehearse_phrase","rehearse_contacttime")
     source=parent_check(a.checkpoint,stage.removeprefix("rehearse_")+".json")
     assert source["seed"]==net.core.seed
     folder=ck.private(a.name)
@@ -271,5 +271,6 @@ if __name__=="__main__":
     p.add_argument("--variant",choices=("check","switch"),default="switch")
     p.add_argument("--device",choices=("cpu","cuda"),default="cuda")
     p.add_argument("--split",choices=tuple(SPLITS),default="dev")
-    with torch.serialization.safe_globals([Live,Return,Stitch,Focus]):
+    from contact_time import Timed
+    with torch.serialization.safe_globals([Live,Return,Stitch,Focus,Timed]):
         run(p.parse_args())

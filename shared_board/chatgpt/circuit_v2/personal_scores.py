@@ -65,6 +65,10 @@ def emit():
     import mirror_scores,scribe_scores
     mirror_scores.emit()
     scribe_scores.emit()
+    import contact_scores
+    contact_scores.emit()
+    import readback_scores
+    readback_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

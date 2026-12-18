@@ -165,16 +165,23 @@ def tally(rows):
 def run(a):
     model,d=assembly.load(a.checkpoint,a.device)
     kind=d["config"]["stage"].removeprefix("rehearse_")
-    assert kind in ("scribe","mirror","scriber")
+    assert kind in ("scribe","mirror","scriber","contacttime","reflect","backoff")
     m=parent_check(a.checkpoint,kind+".json")
-    if kind in ("scribe","scriber"):
-        assert m["scores"]["passed"] and m["verified"]
+    if kind in ("scribe","scriber","contacttime","reflect","backoff"):
+        assert m["verified"]
+        source=m
+        for stage,parent in (("backoff","reflect"),("reflect","contacttime"),("contacttime","scriber")):
+            if source["stage"]=="rehearse_"+stage:
+                m0=parent_check(source["checkpoint_parent"],parent+".json")
+                assert m0["sha256"]==source["source"]
+                source=m0
+        assert source["scores"]["passed"]
         model.unverified=a.control=="down"
         model.rotate=a.control=="shuffle"
     else:
         assert a.control=="normal" and m["settled"]["passed"]
     import type_study
-    assert a.lesson=="none" or (a.face>=2 and kind=="scriber")
+    assert a.lesson=="none" or (a.face>=2 and kind in ("scriber","contacttime","reflect","backoff"))
     origins=ORIGINS[a.split]
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)
@@ -230,7 +237,7 @@ if __name__=="__main__":
     p.add_argument("--split",choices=("check","dev"),default="check")
     p.add_argument("--control",choices=("normal","shuffle","down"),default="normal")
     p.add_argument("--face",type=int,default=-1,choices=(-1,2,3,4,5))
-    p.add_argument("--lesson",default="none",choices=("none","learn","erased","sham","stale","shuffled"))
+    p.add_argument("--lesson",default="none",choices=("none","learn","erased","sham","stale","shuffled","partial"))
     p.add_argument("--device",choices=("cpu","cuda"),default="cuda")
     p.add_argument("--tests",nargs="+",choices=ui.ARMS,default=ui.ARMS)
     p.add_argument("--eager",action="store_true")

@@ -6,6 +6,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 from ordered_scores import read
+from mirror_scores import intervention
 
 
 def fingerprint(s):
@@ -40,12 +41,16 @@ def verify(row,mode):
     deletes=[]
     prior=-1
     removed=aligned=repeats=0
+    witnesses=set()
+    bad_key=after=0
     tried=set()
     problem={t:(p,k,v) for t,p,k,v in row["fault"]}
     assert len(problem)==len(row["fault"])<=1
     for t,p,k,ok in row["events"]:
         assert 160>t>prior and p==len(text)
         prior=t
+        after+=int(k>=0 and p>=len(target))
+        bad_key+=int(k>=0 and (p>=len(target) or k+32!=ord(target[p])))
         if k<0:
             assert k==-1
             tries.append(t)
@@ -66,9 +71,14 @@ def verify(row,mode):
             if t in problem:
                 start,typed,v=problem[t]
                 assert p==start and typed==k and v!=k
+                assert mode in ("wrong","late_wrong","missing")
+                assert v==-1 if mode=="missing" else 0<=v<95
+                witnesses.add(t)
             if v>=0 and len(text)<48:
                 text.append(chr(v+32))
     assert "".join(text[:48])==row["seen"] and (target==row["seen"])==row["exact"]
+    assert set(problem)==witnesses
+    assert row["bad_letter"]==bad_key and row["after_end"]==after
     assert len(row["events"])==row["edges"]
     assert len(letters)==row["delivered"] and len(tries)==row["attempt"]
     assert len(deletes)==row["erase"] and deletes==row["erasures"]
@@ -104,6 +114,7 @@ def collect():
     for f in sorted(report.DATA.glob("v2prooftext*/settings.json")):
         m=read(f)
         assert not m["usd"] and not m["os_input"] and m["ticks"]==160
+        withdrawn=intervention(m)
         face=m.get("face",-1)
         lesson=m.get("lesson","none")
         for o in m["origins"]:
@@ -113,7 +124,7 @@ def collect():
                 assert item["cards"]==95*item["n"]
                 assert 0<=item["complete"]<=item["n"]
                 assert item["passed"]==(item["complete"]==item["n"])
-                lessons.append(dict(run=f.parent.name,seed=m["seed"],stage=m["stage"],
+                lessons.append(dict(run=f.parent.name,seed=m["seed"],stage=m["stage"],disconnected=withdrawn,
                          face=face,lesson=lesson,**item))
                 certificates.append(item)
             for arm in m["arms"]:
@@ -142,7 +153,7 @@ def collect():
                         assert sum(x[k] for x in rows)==v
                 assert s["passed"]==bool(s["safe"] and sum(flags)>=.98*len(rows))
                 key=dict(run=f.parent.name,**report.subset(m,
-                         "stage seed checkpoint control split device"),origin=o,mode=arm,face=face,lesson=lesson)
+                         "stage seed checkpoint control split device"),origin=o,mode=arm,face=face,lesson=lesson,disconnected=withdrawn)
                 picked=set()
                 for row in rows:
                     t=row["first"]
@@ -162,18 +173,21 @@ def collect():
                     removed_wrong=sum(repaired),removed_matching=sum(harmed),
                     repeated_faults=sum(repeats),loops=sum(x>0 for x in repeats),
                     strings=fingerprint(chr(0).join(cases)),positions=len(set(q[1] for x in rows for q in x["fault"]))))
-                groups.setdefault((m["seed"],o,arm,face,lesson),{})[(m["stage"],m["control"])]=flags
+                group=groups.setdefault((m["seed"],o,arm,face,lesson),{})
+                condition=(m["stage"],m["control"],withdrawn)
+                assert condition not in group
+                group[condition]=flags
     assert sum(len(seq) for seq in decks.values())==len({x for seq in decks.values() for x in seq})
-    main=("scribe","normal")
+    main=("scribe","normal","none")
     for (seed,o,arm,face,lesson),g in sorted(groups.items()):
         if main not in g:
             continue
         a=g[main]
-        for (stage,control),b in g.items():
-            if (stage,control)==main:
+        for (stage,control,withdrawn),b in g.items():
+            if (stage,control,withdrawn)==main:
                 continue
             paired.append(dict(seed=seed,origin=o,mode=arm,face=face,lesson=lesson,n=len(a),current=sum(a),
-                 comparator=stage,control=control,other=sum(b),
+                 comparator=stage,control=control,disconnected=withdrawn,other=sum(b),
                  gained=sum(x and not y for x,y in zip(a,b,strict=True)),
                  lost=sum(y and not x for x,y in zip(a,b,strict=True)),light=inputs[(o,arm,face)]))
     return summaries,samples,paired,lessons

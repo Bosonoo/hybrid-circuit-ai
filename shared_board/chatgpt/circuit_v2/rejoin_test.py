@@ -21,7 +21,8 @@ if __name__=="__main__":
     p.add_argument("--previous")
     p.add_argument("--device",default="cuda")
     p.add_argument("--split",choices=tuple(pause_test.world.SPLITS),default="dev")
-    with torch.serialization.safe_globals([Live,Return,Stitch,Focus]):
+    from contact_time import Timed
+    with torch.serialization.safe_globals([Live,Return,Stitch,Focus,Timed]):
         args=p.parse_args()
         examiner=mid_test if args.task in ("cut","join") else pause_test
         examiner.run(args)

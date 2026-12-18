@@ -7,7 +7,7 @@ from fit_scriber import indices
 from scriber import brightness
 
 
-LESSONS=("none","learn","erased","sham","stale","shuffled")
+LESSONS=("none","learn","erased","sham","stale","shuffled","partial")
 
 
 def content(pad,origin,style,arm,n):
@@ -61,10 +61,23 @@ def examine(net,pad,task,after,tape):
     return data
 
 
+def altered_pad(pad,face):
+    """Exchange only lowercase effects in the classroom. Preserve the practice keyboard."""
+    from copy import copy
+    visible=copy(pad)
+    visible.atlas=pad.atlas.clone()
+    start=ord("a")-32
+    stop=start+26
+    visible.atlas[face,start:stop]=pad.atlas[face,start:stop].roll(-9,0)
+    return visible
+
+
 def study(net,pad,origin,face,lesson,n,bench):
     if lesson=="none":
         return None,None,bench
     assert face in (2,3,4,5)
+    if lesson=="partial":
+        pad=altered_pad(pad,face) if bench is None else bench.pad
     task=content(pad,17732027+origin,face,lesson,n)
     if bench is None:
         bench=echo.Bench(net,pad,sheets(task)[0])

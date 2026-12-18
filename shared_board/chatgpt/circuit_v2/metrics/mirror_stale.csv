@@ -1,3 +1,4 @@
 run,seed,checkpoint,ticks,n,origin,histories,motion,on_mark,attempted_buttons,when
 v2staletrace1,1,v2scribe1/u000400.pt,160,100,5400019,0,0,0,0,[]
+v2staletrace2,2,v2scribe2/u000400.pt,160,100,5400019,0,0,0,0,[]
 v2staletrace3,3,v2scribe3/u000400.pt,160,100,5400019,50,190,190,0,"[(6, 11), (7, 44), (8, 50), (9, 46), (10, 33), (11, 6)]"

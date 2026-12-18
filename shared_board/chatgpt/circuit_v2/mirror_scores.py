@@ -89,6 +89,14 @@ def reconstruct(x):
         assert x["resolved"]==bool(x["lost"])
 
 
+def intervention(m):
+    if m["stage"].removeprefix("rehearse_")!="contacttime":
+        return "none"
+    z=read(report.DATA/Path(m["checkpoint"]).parent/"contacttime.json")
+    assert m["digest"]==z["sha256"] and z["checkpoint"]==m["checkpoint"]
+    return z["remove"]
+
+
 def collect():
     panels=[]
     examples=[]
@@ -98,6 +106,7 @@ def collect():
     for file in sorted(report.DATA.glob("v2proofkey*/settings.json")):
         m=read(file)
         assert not m["usd"] and not m["os_input"] and m["ticks"]==160
+        withdrawn=intervention(m)
         for o in m["origins"]:
             for arm in m["arms"]:
                 folder=file.parent
@@ -125,7 +134,7 @@ def collect():
                         assert val==sum(x[k] for x in flat),k
                 assert stats["passed"]==bool(stats["visits"]>=.98*n and stats["safe"])
                 meta=dict(run=folder.name,**report.subset(m,"seed stage checkpoint split device"),
-                          origin=o,mode=arm)
+                          origin=o,mode=arm,disconnected=withdrawn)
                 picked=set()
                 for row in flat:
                     reconstruct(row)
@@ -146,12 +155,15 @@ def collect():
                     initials=len({s["wanted"] for s in rows[0]}),
                     replies=len({tuple(x["wanted"] for x in v) for v in zip(*rows,strict=True)}),
                     fault_positions=len({a[1] for x in flat for a in x["fault"]})))
-                details.setdefault((m["seed"],o,arm,n),{})[m["stage"]]=(visits,stats,z["light"])
+                bank=details.setdefault((m["seed"],o,arm,n),{})
+                condition=(m["stage"],withdrawn)
+                assert condition not in bank
+                bank[condition]=(visits,stats,z["light"])
     for (seed,o,arm,n),d in sorted(details.items()):
-        if not {"rehearse_phrase","rehearse_mirror"}.issubset(d):
+        if not {("rehearse_phrase","none"),("rehearse_mirror","none")}.issubset(d):
             continue
-        q,prior,a=d["rehearse_phrase"]
-        r,now,b=d["rehearse_mirror"]
+        q,prior,a=d["rehearse_phrase","none"]
+        r,now,b=d["rehearse_mirror","none"]
         assert a==b
         paired.append(dict(seed=seed,origin=o,mode=arm,n=n,prior=sum(q),current=sum(r),
                       gained=sum(i and not j for i,j in zip(r,q,strict=True)),

@@ -24,10 +24,12 @@ Wrong field, absent and stale are successful only on appropriate inaction. Movem
 
 | Checkpoint | Short | Same as original | Quiet delay | Stale delay | Reach delay | Fresh told | Long told |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| COMPARE 1 | 12/12 | 12/12 | — | — | — | — | — |
+| COMPARE 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | COMPARE 2 | 11/12 | 12/12 | — | — | — | — | — |
 | COMPARE 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | 92.92% | 83.81% |
 | DOCK 3 | — | — | — | — | — | 92.92% | 83.81% |
+| ROUNDTRIP 1 | 12/12 | 12/12 | — | — | — | — | — |
+| ROUNDTRIP 2 | 11/12 | 12/12 | — | — | — | — | — |
 | ROUNDTRIP 3 | 12/12 | 12/12 | — | — | — | — | — |
 
 The short fixture uses 12 prompts. Each delay scores agreement after 10,000 ticks on four facts. Fresh and long are percentages of 8,890 and 9,850 direct fact questions respectively.
@@ -37,7 +39,9 @@ The short fixture uses 12 prompts. Each delay scores agreement after 10,000 tick
 | Checkpoint | Automatic | Key return | Protected | Dev return | Dev protected | Dev unsafe |
 |---|---:|---:|---:|---:|---:|---:|
 | DOCK 1 | 16/16 | — | — | — | — | — |
+| DOCK 2 | 16/16 | — | — | — | — | — |
 | DOCK 3 | 15/16 | — | — | — | — | — |
+| ROUNDTRIP 1 | — | 16/16 | 16/16 | — | — | — |
 | ROUNDTRIP 3 | — | 16/16 | 16/16 | — | — | — |
 
 Automatic means the simulator opens the message field. Key return requires the policy to operate the tray after drawing. The first set contains eight layouts. The larger development set has 64 layouts when complete. Each forks into two approvals and two protected responses.

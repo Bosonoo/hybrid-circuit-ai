@@ -47,7 +47,10 @@ def emit():
                 for age in sorted({x["age"] for x in d["rows"]}):
                     group=[q for q in d["rows"] if q["age"]==age]
                     ages.append(dict(**base,test=k,ms=age,n=len(group),moved=sum(x["travel"] for x in group),
-                                  raw=sum(x["proposed"]>0 for x in group),distance=sum(x["distance"] for x in group)))
+                                  raw=sum(x["proposed"]>0 for x in group),distance=sum(x["distance"] for x in group),
+                                  raw_key_trials=sum(x["keys"]>0 for x in group),key_ticks=sum(x["keys"] for x in group),
+                                  applied_key_ticks=sum(x["applied_keys"] for x in group),
+                                  button_or_wheel_ticks=sum(x["buttons"] for x in group)))
             for origin in setup["scenes"]:
                 p=root/f"{model}_{origin}.json"
                 if not (r.DATA/p).exists():

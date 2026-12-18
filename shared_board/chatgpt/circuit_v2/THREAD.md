@@ -51,3 +51,9 @@ foreach ($s in 1,2,3) {
 }
 & $py -I -B thread_scores.py
 ```
+
+## The first tests
+
+Fit 3 gave 65/768 write and 1,477/1,536 read events on the same practice checks. Under the one revised penalty, all three recovered all 768 write and 1,536 read events on the teacher histories. Incorrect activations on the 14,192 sampled background positions rose from 2 / 8 / 39 to 259 / 477 / 395. In the direct tests it matters what the model does after its first mistake.
+
+Fit 1, original, kept all 12 fixture answers, yet returned no correct immediate or delayed name across the 365 test histories. It got 11 correct after correction. The unmodified model had also answered all 365 delayed questions incorrectly. It did, however, start all 365 with the expected words up to the name. That is a specific reason to test how one extra memory contact is activated. The revised fit 1 gave only 2/125 immediate answers on the older spelling set. For one of the additional values, Sua, the contact first contained the right name and later contained “picture ”. This is a single failure trace. See [the independent counts](metrics/thread_summary.csv) for completed examinations.

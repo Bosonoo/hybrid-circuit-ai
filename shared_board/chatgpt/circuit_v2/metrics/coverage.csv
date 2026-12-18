@@ -1,4 +1,7 @@
 stage,seed,checkpoint,cell,source,run,value,n,flag
+compare,1,v2compare1/u001000.pt,quiet,retention.csv,v2compareredelay1cpu,4,4,False
+compare,1,v2compare1/u001000.pt,paused,retention.csv,v2compareredelay1cpu,4,4,False
+compare,1,v2compare1/u001000.pt,reach,retention.csv,v2compareredelay1cpu,4,4,False
 compare,3,v2compare3/u001000.pt,quiet,retention.csv,v2compareredelay3cpu,4,4,False
 compare,3,v2compare3/u001000.pt,paused,retention.csv,v2compareredelay3cpu,4,4,False
 compare,3,v2compare3/u001000.pt,reach,retention.csv,v2compareredelay3cpu,4,4,False
@@ -74,6 +77,10 @@ related,2,v2related2/u001000.pt,original,retention.csv,v2relatedreshort2cpu,11,1
 related,2,v2related2/u001000.pt,unchanged,retention.csv,v2relatedreshort2cpu,12,12,False
 related,3,v2related3/u001000.pt,original,retention.csv,v2relatedreshort3cpu,12,12,False
 related,3,v2related3/u001000.pt,unchanged,retention.csv,v2relatedreshort3cpu,12,12,False
+roundtrip,1,v2roundtrip1/u001000.pt,original,retention.csv,v2roundtripreshort1cpu,12,12,False
+roundtrip,1,v2roundtrip1/u001000.pt,unchanged,retention.csv,v2roundtripreshort1cpu,12,12,False
+roundtrip,2,v2roundtrip2/u001000.pt,original,retention.csv,v2roundtripreshort2cpu,11,12,False
+roundtrip,2,v2roundtrip2/u001000.pt,unchanged,retention.csv,v2roundtripreshort2cpu,12,12,False
 roundtrip,3,v2roundtrip3/u001000.pt,original,retention.csv,v2roundtripreshort3cpu,12,12,False
 roundtrip,3,v2roundtrip3/u001000.pt,unchanged,retention.csv,v2roundtripreshort3cpu,12,12,False
 contacttime,1,v2contacttime1/u000400.pt,reply,mirror_panels.csv,v2proofkeycontacttime1check,8,8,False
@@ -167,6 +174,7 @@ seam,2,v2seam2/u001000.pt,description,story_visits.csv,v2storyseam2checkdescribe
 seam,3,v2seam3/u001000.pt,description,story_visits.csv,v2storyseam3checkdescribejoin,16,16,False
 dial,3,v2dial3/u001000.pt,mural,mural_visits.csv,v2muraldial3checkdescribejoin,11,16,True
 dock,1,v2dock1/u001000.pt,mural,mural_visits.csv,v2muraldock1checkdescribejoin,16,16,False
+dock,2,v2dock2/u001000.pt,mural,mural_visits.csv,v2muraldock2checkdescribejoin,16,16,False
 dock,3,v2dock3/u001000.pt,mural,mural_visits.csv,v2muraldock3checkdescribejoin,15,16,True
 land,3,v2land3/u001000.pt,mural,mural_visits.csv,v2muralland3checkdescribejoin,15,16,True
 scaleback,1,v2scaleback1/u001000.pt,mural,mural_visits.csv,v2muralscaleback1checkdescribejoin,16,16,False
@@ -183,6 +191,8 @@ mail,2,v2mail2/u001000.pt,return,mail_panels.csv,v2mailback2check,16,16,False
 mail,2,v2mail2/u001000.pt,return_visit,mail_panels.csv,v2mailback2check,16,16,False
 mail,3,v2mail3/u001000.pt,return,mail_panels.csv,v2mailback3check,12,16,False
 mail,3,v2mail3/u001000.pt,return_visit,mail_panels.csv,v2mailback3check,12,16,True
+roundtrip,1,v2roundtrip1/u001000.pt,return,mail_panels.csv,v2mailbackroundtrip1check,16,16,False
+roundtrip,1,v2roundtrip1/u001000.pt,return_visit,mail_panels.csv,v2mailbackroundtrip1check,16,16,False
 roundtrip,3,v2roundtrip3/u001000.pt,return,mail_panels.csv,v2mailbackroundtrip3check,16,16,False
 roundtrip,3,v2roundtrip3/u001000.pt,return_visit,mail_panels.csv,v2mailbackroundtrip3check,16,16,False
 visor,1,v2visor1/u001000.pt,return,mail_panels.csv,v2mailbackvisor1check,16,16,False

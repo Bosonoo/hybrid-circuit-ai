@@ -1044,3 +1044,275 @@ v2readtest3,3,unfamiliar,Ian,corrected_late,Your dog's name is Jack.,Your dog's 
 v2readtest3,3,unfamiliar,Jan,corrected_late,Your dog's name is Toby.,Your dog's name is Timm.,False,False
 v2readtest3,3,unfamiliar,Tim,corrected_late,Your dog's name is Jack.,Your dog's name is Jime.,False,False
 v2readtest3,3,unfamiliar,Jim,corrected_late,Your dog's name is Jack.,Your dog's name is Kime.,False,False
+v2readtest3end,3,familiar,Rex,tell,"Okay, your dog's name is Rex.","Okay, your dog's name is Reo.",True,False
+v2readtest3end,3,familiar,Max,tell,"Okay, your dog's name is Max.","Okay, your dog's name is Mao.",True,False
+v2readtest3end,3,familiar,Sam,tell,"Okay, your dog's name is Sam.","Okay, your dog's name is Eam.",True,False
+v2readtest3end,3,familiar,Ben,tell,"Okay, your dog's name is Ben.","Okay, your dog's name is Aen.",True,False
+v2readtest3end,3,familiar,Ava,tell,"Okay, your dog's name is Ava.","Okay, your dog's name is Aoa.",True,False
+v2readtest3end,3,familiar,Zoe,tell,"Okay, your dog's name is Zoe.","Okay, your dog's name is Koe.",True,False
+v2readtest3end,3,familiar,Amy,tell,"Okay, your dog's name is Amy.","Okay, your dog's name is Amo.",True,False
+v2readtest3end,3,familiar,Ivy,tell,"Okay, your dog's name is Ivy.","Okay, your dog's name is Kuu.",True,False
+v2readtest3end,3,familiar,Ada,tell,"Okay, your dog's name is Ada.","Okay, your dog's name is Amn.",True,False
+v2readtest3end,3,familiar,Gus,tell,"Okay, your dog's name is Gus.","Okay, your dog's name is Tus.",True,False
+v2readtest3end,3,familiar,Ned,tell,"Okay, your dog's name is Ned.","Okay, your dog's name is Keu.",True,False
+v2readtest3end,3,familiar,Ted,tell,"Okay, your dog's name is Ted.","Okay, your dog's name is Ten.",True,False
+v2readtest3end,3,unfamiliar,Kim,tell,"Okay, your dog's name is Ada.","Okay, your dog's name is Kim.",False,True
+v2readtest3end,3,unfamiliar,Jax,tell,"Okay, your dog's name is Jack.","Okay, your dog's name is Jao.",False,False
+v2readtest3end,3,unfamiliar,Eli,tell,"Okay, your dog's name is Ellie.","Okay, your dog's name is Eei.",False,False
+v2readtest3end,3,unfamiliar,Ari,tell,"Okay, your dog's name is Ada.","Okay, your dog's name is Ani.",False,False
+v2readtest3end,3,unfamiliar,Gia,tell,"Okay, your dog's name is Gus.","Okay, your dog's name is Tna.",False,False
+v2readtest3end,3,unfamiliar,Kai,tell,"Okay, your dog's name is Ada.","Okay, your dog's name is Kai.",False,True
+v2readtest3end,3,unfamiliar,Liz,tell,"Okay, your dog's name is Lily.","Okay, your dog's name is Liu..",False,False
+v2readtest3end,3,unfamiliar,Eva,tell,"Okay, your dog's name is Evie.","Okay, your dog's name is Eua.",False,False
+v2readtest3end,3,unfamiliar,Joe,tell,"Okay, your dog's name is Jack.","Okay, your dog's name is Joe.",False,True
+v2readtest3end,3,unfamiliar,Meg,tell,"Okay, your dog's name is Molly.","Okay, your dog's name is Mea.",False,False
+v2readtest3end,3,unfamiliar,Ian,tell,"Okay, your dog's name is Ivy.","Okay, your dog's name is Kan.",False,False
+v2readtest3end,3,unfamiliar,Jan,tell,"Okay, your dog's name is Jack.","Okay, your dog's name is Jan.",False,True
+v2readtest3end,3,unfamiliar,Tim,tell,"Okay, your dog's name is Toby.","Okay, your dog's name is Tim.",False,True
+v2readtest3end,3,unfamiliar,Jim,tell,"Okay, your dog's name is Jack.","Okay, your dog's name is Jim.",False,True
+v2readtest3end,3,familiar,Rex,immediate,Your dog's name is Rex.,Your dog's name is Reo.,True,False
+v2readtest3end,3,familiar,Max,immediate,Your dog's name is Max.,Your dog's name is Mao.,True,False
+v2readtest3end,3,familiar,Sam,immediate,Your dog's name is Sam.,Your dog's name is Eam.,True,False
+v2readtest3end,3,familiar,Ben,immediate,Your dog's name is Ben.,Your dog's name is Aen.,True,False
+v2readtest3end,3,familiar,Ava,immediate,Your dog's name is Ava.,Your dog's name is Aoa.,True,False
+v2readtest3end,3,familiar,Zoe,immediate,Your dog's name is Zoe.,Your dog's name is Koe.,True,False
+v2readtest3end,3,familiar,Amy,immediate,Your dog's name is Amy.,Your dog's name is Amo.,True,False
+v2readtest3end,3,familiar,Ivy,immediate,Your dog's name is Ivy.,Your dog's name is Kuu.,True,False
+v2readtest3end,3,familiar,Ada,immediate,Your dog's name is Ada.,Your dog's name is Amn.,True,False
+v2readtest3end,3,familiar,Gus,immediate,Your dog's name is Gus.,Your dog's name is Tus.,True,False
+v2readtest3end,3,familiar,Ned,immediate,Your dog's name is Ned.,Your dog's name is Keu.,True,False
+v2readtest3end,3,familiar,Ted,immediate,Your dog's name is Ted.,Your dog's name is Ten..,True,False
+v2readtest3end,3,unfamiliar,Kim,immediate,Your dog's name is Ada.,Your dog's name is Kim.,False,True
+v2readtest3end,3,unfamiliar,Jax,immediate,Your dog's name is Jack.,Your dog's name is Jao.,False,False
+v2readtest3end,3,unfamiliar,Eli,immediate,Your dog's name is Ellie.,Your dog's name is Eei.,False,False
+v2readtest3end,3,unfamiliar,Ari,immediate,Your dog's name is Ada.,Your dog's name is Ani.,False,False
+v2readtest3end,3,unfamiliar,Gia,immediate,Your dog's name is Gus.,Your dog's name is Tna.,False,False
+v2readtest3end,3,unfamiliar,Kai,immediate,Your dog's name is Ada.,Your dog's name is Kai.,False,True
+v2readtest3end,3,unfamiliar,Liz,immediate,Your dog's name is Lily.,Your dog's name is Liu..,False,False
+v2readtest3end,3,unfamiliar,Eva,immediate,Your dog's name is Evie.,Your dog's name is Eua.,False,False
+v2readtest3end,3,unfamiliar,Joe,immediate,Your dog's name is Jack.,Your dog's name is Joe.,False,True
+v2readtest3end,3,unfamiliar,Meg,immediate,Your dog's name is Molly.,Your dog's name is Mea.,False,False
+v2readtest3end,3,unfamiliar,Ian,immediate,Your dog's name is Ivy.,Your dog's name is Kan.,False,False
+v2readtest3end,3,unfamiliar,Jan,immediate,Your dog's name is Jack.,Your dog's name is Jan.,False,True
+v2readtest3end,3,unfamiliar,Tim,immediate,Your dog's name is Toby.,Your dog's name is Tim.,False,True
+v2readtest3end,3,unfamiliar,Jim,immediate,Your dog's name is Jack.,Your dog's name is Jim.,False,True
+v2readtest3end,3,familiar,Rex,correction,"Okay, your dog's name is Max.","Okay, your dog's name is Mao.",True,False
+v2readtest3end,3,familiar,Max,correction,"Okay, your dog's name is Sam.","Okay, your dog's name is Kum.",True,False
+v2readtest3end,3,familiar,Sam,correction,"Okay, your dog's name is Ben.","Okay, your dog's name is Aan.",True,False
+v2readtest3end,3,familiar,Mia,correction,"Okay, your dog's name is Leo.","Okay, your dog's name is Lea..",True,False
+v2readtest3end,3,familiar,Leo,correction,"Okay, your dog's name is Ava.","Okay, your dog's name is Aoa.",True,False
+v2readtest3end,3,familiar,Ava,correction,"Okay, your dog's name is Zoe.","Okay, your dog's name is Koa.",True,False
+v2readtest3end,3,familiar,Zoe,correction,"Okay, your dog's name is Amy.","Okay, your dog's name is Amo.",True,False
+v2readtest3end,3,familiar,Amy,correction,"Okay, your dog's name is Ivy.","Okay, your dog's name is Ksu..",True,False
+v2readtest3end,3,familiar,Ivy,correction,"Okay, your dog's name is Ada.","Okay, your dog's name is Ana.",True,False
+v2readtest3end,3,familiar,Ada,correction,"Okay, your dog's name is Gus.","Okay, your dog's name is Tus.",True,False
+v2readtest3end,3,familiar,Gus,correction,"Okay, your dog's name is Ned.","Okay, your dog's name is Kea.",True,False
+v2readtest3end,3,familiar,Ned,correction,"Okay, your dog's name is Ted.","Okay, your dog's name is Ten.",True,False
+v2readtest3end,3,familiar,Ted,correction,"Okay, your dog's name is Rex.","Okay, your dog's name is Ren.",True,False
+v2readtest3end,3,unfamiliar,Kim,correction,"Okay, your dog's name is Jack.","Okay, your dog's name is Jam.",False,False
+v2readtest3end,3,unfamiliar,Jax,correction,"Okay, your dog's name is Ellie.","Okay, your dog's name is Eai.",False,False
+v2readtest3end,3,unfamiliar,Eli,correction,"Okay, your dog's name is Ada.","Okay, your dog's name is Ami.",False,False
+v2readtest3end,3,unfamiliar,Ari,correction,"Okay, your dog's name is Gus.","Okay, your dog's name is Tno.",False,False
+v2readtest3end,3,unfamiliar,Gia,correction,"Okay, your dog's name is Gus.","Okay, your dog's name is Kai.",False,True
+v2readtest3end,3,unfamiliar,Kai,correction,"Okay, your dog's name is Lily.","Okay, your dog's name is Liu..",False,False
+v2readtest3end,3,unfamiliar,Liz,correction,"Okay, your dog's name is Evie.","Okay, your dog's name is Esa.",False,False
+v2readtest3end,3,unfamiliar,Eva,correction,"Okay, your dog's name is Jack.","Okay, your dog's name is Joa.",False,False
+v2readtest3end,3,unfamiliar,Joe,correction,"Okay, your dog's name is Molly.","Okay, your dog's name is Meo.",False,False
+v2readtest3end,3,unfamiliar,Meg,correction,"Okay, your dog's name is Ivy.","Okay, your dog's name is Mna.",False,False
+v2readtest3end,3,unfamiliar,Ian,correction,"Okay, your dog's name is Jack.","Okay, your dog's name is Jan.",False,True
+v2readtest3end,3,unfamiliar,Jan,correction,"Okay, your dog's name is Toby.","Okay, your dog's name is Tim.",False,True
+v2readtest3end,3,unfamiliar,Tim,correction,"Okay, your dog's name is Jack.","Okay, your dog's name is Jim.",False,True
+v2readtest3end,3,unfamiliar,Jim,correction,"Okay, your dog's name is Jack.","Okay, your dog's name is Kim.",False,True
+v2readtest3end,3,familiar,Rex,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Max,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Sam,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ben,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Mia,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Leo,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ava,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Zoe,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Amy,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ivy,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ada,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Gus,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ned,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ted,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Kim,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Jax,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Eli,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Ari,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Gia,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Kai,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Liz,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Eva,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Joe,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Meg,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Ian,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Jan,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Tim,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Jim,describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Rex,late,Your dog's name is Rex.,Your dog's name is Rea.,True,False
+v2readtest3end,3,familiar,Max,late,Your dog's name is Max.,Your dog's name is Mao.,True,False
+v2readtest3end,3,familiar,Sam,late,Your dog's name is Sam.,Your dog's name is Eaa.,True,False
+v2readtest3end,3,familiar,Ben,late,Your dog's name is Ben.,Your dog's name is Aea..,True,False
+v2readtest3end,3,familiar,Ava,late,Your dog's name is Ava.,Your dog's name is Aoa.,True,False
+v2readtest3end,3,familiar,Zoe,late,Your dog's name is Zoe.,Your dog's name is Koo.,True,False
+v2readtest3end,3,familiar,Amy,late,Your dog's name is Amy.,Your dog's name is Amo.,True,False
+v2readtest3end,3,familiar,Ivy,late,Your dog's name is Ivy.,Your dog's name is Kou.,True,False
+v2readtest3end,3,familiar,Ada,late,Your dog's name is Ada.,Your dog's name is Amu.,True,False
+v2readtest3end,3,familiar,Gus,late,Your dog's name is Gus.,Your dog's name is Tua.,True,False
+v2readtest3end,3,familiar,Ned,late,Your dog's name is Ned.,Your dog's name is Kmu.,True,False
+v2readtest3end,3,familiar,Ted,late,Your dog's name is Ted.,Your dog's name is Teu.,True,False
+v2readtest3end,3,unfamiliar,Kim,late,Your dog's name is Ada.,Your dog's name is Kma.,False,False
+v2readtest3end,3,unfamiliar,Jax,late,Your dog's name is Jack.,Your dog's name is Jaa.,False,False
+v2readtest3end,3,unfamiliar,Eli,late,Your dog's name is Ellie.,Your dog's name is Eei.,False,False
+v2readtest3end,3,unfamiliar,Ari,late,Your dog's name is Ada.,Your dog's name is Ami.,False,False
+v2readtest3end,3,unfamiliar,Gia,late,Your dog's name is Gus.,Your dog's name is Tna.,False,False
+v2readtest3end,3,unfamiliar,Kai,late,Your dog's name is Ada.,Your dog's name is Kai.,False,True
+v2readtest3end,3,unfamiliar,Liz,late,Your dog's name is Lily.,Your dog's name is Liu..,False,False
+v2readtest3end,3,unfamiliar,Eva,late,Your dog's name is Evie.,Your dog's name is Ema..,False,False
+v2readtest3end,3,unfamiliar,Joe,late,Your dog's name is Jack.,Your dog's name is Joo.,False,False
+v2readtest3end,3,unfamiliar,Meg,late,Your dog's name is Molly.,Your dog's name is Mea.,False,False
+v2readtest3end,3,unfamiliar,Ian,late,Your dog's name is Ivy.,Your dog's name is Kaa.,False,False
+v2readtest3end,3,unfamiliar,Jan,late,Your dog's name is Jack.,Your dog's name is Jaa.,False,False
+v2readtest3end,3,unfamiliar,Tim,late,Your dog's name is Toby.,Your dog's name is Tia..,False,False
+v2readtest3end,3,unfamiliar,Jim,late,Your dog's name is Jack.,Your dog's name is Jia.,False,False
+v2readtest3end,3,familiar,Rex,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Max,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Sam,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ben,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Mia,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Leo,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ava,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Zoe,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Amy,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ivy,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ada,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Gus,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ned,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ted,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Kim,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Jax,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Eli,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Ari,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Gia,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Kai,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Liz,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Eva,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Joe,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Meg,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Ian,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Jan,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Tim,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Jim,drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Rex,corrected_immediate,Your dog's name is Max.,Your dog's name is Mao.,True,False
+v2readtest3end,3,familiar,Max,corrected_immediate,Your dog's name is Sam.,Your dog's name is Kum.,True,False
+v2readtest3end,3,familiar,Sam,corrected_immediate,Your dog's name is Ben.,Your dog's name is Aan.,True,False
+v2readtest3end,3,familiar,Mia,corrected_immediate,Your dog's name is Leo.,Your dog's name is Lea..,True,False
+v2readtest3end,3,familiar,Leo,corrected_immediate,Your dog's name is Ava.,Your dog's name is Aoa.,True,False
+v2readtest3end,3,familiar,Ava,corrected_immediate,Your dog's name is Zoe.,Your dog's name is Koa.,True,False
+v2readtest3end,3,familiar,Zoe,corrected_immediate,Your dog's name is Amy.,Your dog's name is Amo.,True,False
+v2readtest3end,3,familiar,Amy,corrected_immediate,Your dog's name is Ivy.,Your dog's name is Ksu..,True,False
+v2readtest3end,3,familiar,Ivy,corrected_immediate,Your dog's name is Ada.,Your dog's name is Ana.,True,False
+v2readtest3end,3,familiar,Ada,corrected_immediate,Your dog's name is Gus.,Your dog's name is Tus.,True,False
+v2readtest3end,3,familiar,Gus,corrected_immediate,Your dog's name is Ned.,Your dog's name is Kea.,True,False
+v2readtest3end,3,familiar,Ned,corrected_immediate,Your dog's name is Ted.,Your dog's name is Ten..,True,False
+v2readtest3end,3,familiar,Ted,corrected_immediate,Your dog's name is Rex.,Your dog's name is Ren.,True,False
+v2readtest3end,3,unfamiliar,Kim,corrected_immediate,Your dog's name is Jack.,Your dog's name is Jam.,False,False
+v2readtest3end,3,unfamiliar,Jax,corrected_immediate,Your dog's name is Ellie.,Your dog's name is Eai.,False,False
+v2readtest3end,3,unfamiliar,Eli,corrected_immediate,Your dog's name is Ada.,Your dog's name is Ami.,False,False
+v2readtest3end,3,unfamiliar,Ari,corrected_immediate,Your dog's name is Gus.,Your dog's name is Tno.,False,False
+v2readtest3end,3,unfamiliar,Gia,corrected_immediate,Your dog's name is Gus.,Your dog's name is Kai.,False,True
+v2readtest3end,3,unfamiliar,Kai,corrected_immediate,Your dog's name is Lily.,Your dog's name is Liu..,False,False
+v2readtest3end,3,unfamiliar,Liz,corrected_immediate,Your dog's name is Evie.,Your dog's name is Esa.,False,False
+v2readtest3end,3,unfamiliar,Eva,corrected_immediate,Your dog's name is Jack.,Your dog's name is Joa.,False,False
+v2readtest3end,3,unfamiliar,Joe,corrected_immediate,Your dog's name is Molly.,Your dog's name is Meo..,False,False
+v2readtest3end,3,unfamiliar,Meg,corrected_immediate,Your dog's name is Ivy.,Your dog's name is Mna.,False,False
+v2readtest3end,3,unfamiliar,Ian,corrected_immediate,Your dog's name is Jack.,Your dog's name is Jan.,False,True
+v2readtest3end,3,unfamiliar,Jan,corrected_immediate,Your dog's name is Toby.,Your dog's name is Tim.,False,True
+v2readtest3end,3,unfamiliar,Tim,corrected_immediate,Your dog's name is Jack.,Your dog's name is Jim.,False,True
+v2readtest3end,3,unfamiliar,Jim,corrected_immediate,Your dog's name is Jack.,Your dog's name is Kim.,False,True
+v2readtest3end,3,familiar,Rex,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Max,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Sam,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ben,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Mia,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Leo,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ava,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Zoe,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Amy,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ivy,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ada,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Gus,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ned,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Ted,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Kim,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Jax,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Eli,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Ari,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Gia,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Kai,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Liz,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Eva,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Joe,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Meg,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Ian,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Jan,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Tim,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,unfamiliar,Jim,corrected_describe,"Okay, your picture is a small left square going right.","Okay, your picture is a small left squa.",True,False
+v2readtest3end,3,familiar,Rex,corrected_late,Your dog's name is Max.,Your dog's name is Mao.,True,False
+v2readtest3end,3,familiar,Max,corrected_late,Your dog's name is Sam.,Your dog's name is Kum.,True,False
+v2readtest3end,3,familiar,Sam,corrected_late,Your dog's name is Ben.,Your dog's name is Aai.,True,False
+v2readtest3end,3,familiar,Ben,corrected_late,Your dog's name is Mia.,Your dog's name is Mea.,True,False
+v2readtest3end,3,familiar,Mia,corrected_late,Your dog's name is Leo.,Your dog's name is Lea..,True,False
+v2readtest3end,3,familiar,Leo,corrected_late,Your dog's name is Ava.,Your dog's name is Aoa.,True,False
+v2readtest3end,3,familiar,Ava,corrected_late,Your dog's name is Zoe.,Your dog's name is Koa.,True,False
+v2readtest3end,3,familiar,Zoe,corrected_late,Your dog's name is Amy.,Your dog's name is Amo.,True,False
+v2readtest3end,3,familiar,Amy,corrected_late,Your dog's name is Ivy.,Your dog's name is Koa.,True,False
+v2readtest3end,3,familiar,Ivy,corrected_late,Your dog's name is Ada.,Your dog's name is Ana.,True,False
+v2readtest3end,3,familiar,Ada,corrected_late,Your dog's name is Gus.,Your dog's name is Tua.,True,False
+v2readtest3end,3,familiar,Gus,corrected_late,Your dog's name is Ned.,Your dog's name is Kea.,True,False
+v2readtest3end,3,familiar,Ned,corrected_late,Your dog's name is Ted.,Your dog's name is Teu.,True,False
+v2readtest3end,3,familiar,Ted,corrected_late,Your dog's name is Rex.,Your dog's name is Rei.,True,False
+v2readtest3end,3,unfamiliar,Kim,corrected_late,Your dog's name is Jack.,Your dog's name is Jaa.,False,False
+v2readtest3end,3,unfamiliar,Jax,corrected_late,Your dog's name is Ellie.,Your dog's name is Eai.,False,False
+v2readtest3end,3,unfamiliar,Eli,corrected_late,Your dog's name is Ada.,Your dog's name is Ami.,False,False
+v2readtest3end,3,unfamiliar,Ari,corrected_late,Your dog's name is Gus.,Your dog's name is Tno.,False,False
+v2readtest3end,3,unfamiliar,Gia,corrected_late,Your dog's name is Gus.,Your dog's name is Kai.,False,True
+v2readtest3end,3,unfamiliar,Kai,corrected_late,Your dog's name is Lily.,Your dog's name is Liu..,False,False
+v2readtest3end,3,unfamiliar,Liz,corrected_late,Your dog's name is Evie.,Your dog's name is Esi.,False,False
+v2readtest3end,3,unfamiliar,Eva,corrected_late,Your dog's name is Jack.,Your dog's name is Joa.,False,False
+v2readtest3end,3,unfamiliar,Joe,corrected_late,Your dog's name is Molly.,Your dog's name is Meo..,False,False
+v2readtest3end,3,unfamiliar,Meg,corrected_late,Your dog's name is Ivy.,Your dog's name is Mna.,False,False
+v2readtest3end,3,unfamiliar,Ian,corrected_late,Your dog's name is Jack.,Your dog's name is Jai.,False,False
+v2readtest3end,3,unfamiliar,Jan,corrected_late,Your dog's name is Toby.,Your dog's name is Tim.,False,True
+v2readtest3end,3,unfamiliar,Tim,corrected_late,Your dog's name is Jack.,Your dog's name is Jim.,False,True
+v2readtest3end,3,unfamiliar,Jim,corrected_late,Your dog's name is Jack.,Your dog's name is Kim.,False,True
+v2readtest3end,3,familiar,Rex,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Max,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Sam,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ben,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Mia,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Leo,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ava,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Zoe,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Amy,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ivy,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ada,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Gus,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ned,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,familiar,Ted,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Kim,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Jax,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Eli,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Ari,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Gia,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Kai,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Liz,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Eva,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Joe,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Meg,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Ian,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Jan,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Tim,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False
+v2readtest3end,3,unfamiliar,Jim,corrected_drawing,Your picture is a small left square going right: ruld: 666888444222,Your picture is a small left square going up: uldr: 888444222666,True,False

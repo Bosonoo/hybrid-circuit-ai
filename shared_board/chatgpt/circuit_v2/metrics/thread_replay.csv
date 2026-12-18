@@ -1,0 +1,2 @@
+run,checkpoint,sha256,seed,device,os_input,updates,usd,privileged,held,previous,n,steps,delta,same,discrete,visual,passed,state,proof,seconds
+v2threadagain1,v2thread1/u001000.pt,cc93ea8c229ffdeb8c8490b6b67c1670a659765c51c801383a645d6f6d7c1f37,1,cpu,False,0,0.0,direct characters,20450719,v2threadexam1,25,10,0.0,True,True,0.0,True,f7a4c660a76e038ec44107667c9a239d4f706f15c8c1949a69e7356a69f80e21,d2970f7ea3b056a3446427d7ec3443f9a0b589080d25f8d4ed6094b4276fde68,3.455546499986667

@@ -779,9 +779,19 @@ def clockwork():
         line["compared"]=sum(d["ticks"] for d in valid.values())
         line["max_gap"]=max(d["max_error"] for d in valid.values())
         line["equal"]=all(d["events_exact"] for d in valid.values())
+        if info["checkpoint"].startswith("v2roundtrip"):
+            line["transfer"]=clock_transfer(folder.name,128,128)
+            assert line["compared"]==3994
         checks.append(line)
     if checks:
         output("clockwork.csv",checks)
+
+
+def clock_transfer(name,h,w):
+    c=read(name+"/transfer_check.json")
+    assert c["shape"]==[1,3,h,w] and c["ticks"]==10
+    assert c["byte_equal"] and c["reference"] and c["accelerated"]
+    return c["ticks"]
 
 
 def report():
@@ -857,6 +867,8 @@ def report():
     pulse_scores.emit()
     import rest_scores
     rest_scores.emit()
+    import blink_scores
+    blink_scores.emit()
     import relay_scores
     relay_scores.emit()
     import checked_scores
@@ -869,6 +881,12 @@ def report():
     voice_scores.emit()
     import thread_scores
     thread_scores.emit()
+    import penpal_scores
+    penpal_scores.emit()
+    import glance_scores
+    glance_scores.emit()
+    import glance_visit_scores
+    glance_visit_scores.emit()
     import letter_scores
     letter_scores.emit()
     import touch_scores

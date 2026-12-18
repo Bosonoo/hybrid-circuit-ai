@@ -78,3 +78,16 @@ Check the short graph comparisons before running the endurance command. An invoc
 The first 1280 × 720 QUIETINK run on fit 1 contains two 1,886-tick visits from the same earlier build. The [ordinary calculation](metrics/wall_replay.csv) and the accelerated one agreed at every step, zero maximum numerical error. The proposal used 15.301 ms at median, 17.422 at p95 and 18.528 at p99, with 6 over 20 ms and none over 40. The input starts when the simulated CPU raster is ready. The [wider interval](metrics/wall_latency.csv) from beginning to draw the scene to the end of application took 23.877 / 29.881 / 32.640 ms respectively, with 2,948 over 20 ms and one over 40. Rendering itself had p95 10.355 ms. These are batch-one timings on the local GPU. The simulator can miss a deadline despite the operation from raster to command meeting its p95 and p99 goals. Neither measurement includes Windows screen capture.
 
 The long paced command uses 128 × 128 simulated reaches, 125 frames per episode, warm-up excluded. It retains the complete circuit state throughout. The first scene has a target at power-on. Each later one has a quiet stretch. The low-contrast condition falls on one theme in this fixed test. Accuracy by theme comes from the independent pointer suite. The [reader](endurance_scores.py) checks every episode against the total and compares the first and last 120 episodes. The four-hour measurement has its own verdict.
+
+## Same workload with the drawing candidate
+
+The ROUNDTRIP comparisons time the exact [same transition](round_trip.py) used to return through the tray. The large benchmark remains the earlier ROOM trial with a different screen sequence. The smaller benchmark remains the reach test. They do not grade a return, launch or dialogue. The source checkpoint, eligible flag, load and step count must match a row before drawing a conclusion. Verify all 3,994 smaller comparisons and 3,772 larger ones per fit.
+
+To reduce the cost of comparison only, [the unmeasured reference](round_clock.py) groups return transfers and then synchronises. It still evolves its own state. Ten separate eager and graph steps must agree byte for byte with the old serial transfers before using it for any full comparison. The timed paths, images, host start and end conditions and hardware readback remain identical to [the earlier test](wall_clock.py).
+
+```powershell
+& $py -I -B -u round_clock.py --test small --name v2clockround
+& $py -I -B -u round_clock.py --test large --name v2wallround
+```
+
+Only start each timing command with the GPU clear of the other research runs. Screen capture, OS communication and live input are absent. The four-hour test remains independent.

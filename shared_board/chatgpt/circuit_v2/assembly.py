@@ -31,6 +31,12 @@ def architecture(stage):
     if stage=="rehearse_thread":
         from thread_memory import Thread
         return Thread
+    if stage in ("rehearse_coast","rehearse_blink"):
+        from blink import Coast,Blink
+        return Coast if stage=="rehearse_coast" else Blink
+    if stage=="rehearse_glance":
+        from glance import Glance
+        return Glance
     if stage=="rehearse_roundtrip":
         from round_trip import RoundTrip
         return RoundTrip

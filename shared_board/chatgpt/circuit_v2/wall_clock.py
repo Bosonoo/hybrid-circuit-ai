@@ -193,11 +193,17 @@ def execute(source,run,limit=LENGTH):
     return info,markers
 
 
-def setup(name,stem,i,fixture,load):
-    checkpoint=f"{stem}{i}/u000600.pt"
-    proof=parent_check(checkpoint,"quietink.json")
+def setup(name,stem,i,fixture,load,family="quietink"):
+    assert family in ("quietink","roundtrip")
+    leaf="u000600.pt" if family=="quietink" else "u001000.pt"
+    checkpoint=f"{stem}{i}/{leaf}"
+    proof=parent_check(checkpoint,family+".json")
     net,d=assembly.load(checkpoint,"cuda")
-    assert net.core.seed==i and all(x["passed"] for x in proof["checks"])
+    assert net.core.seed==i
+    if family=="quietink":
+        assert all(x["passed"] for x in proof["checks"])
+    else:
+        assert d["config"]["stage"]=="rehearse_roundtrip" and proof["neutral"]==0.
     net.requires_grad_(False).eval()
     net.core.refresh()
     folder=ck.private(name+str(i))
@@ -231,10 +237,13 @@ def setup(name,stem,i,fixture,load):
     return folder,net,replay,samples,n,timed
 
 
-def validate(folder,net,replay,samples,n,timed):
+def validate(folder,net,replay,samples,n,timed,reference=None):
     records=[]
     for sample,stored in zip(samples,timed,strict=True):
         other=Trace(replay,net,True)
+        if reference is not None:
+            other.reference,inspect=reference(net,replay)
+            other.exam=Check(other.reference,inspect)
         again,_=execute(sample,other,n)
         test=again.pop("equivalence")
         equal=again==stored

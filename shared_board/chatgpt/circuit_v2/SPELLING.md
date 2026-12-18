@@ -86,3 +86,17 @@ foreach ($s in 1,2,3) {
 }
 & $py -I -B voice_scores.py
 ```
+
+## Result across all three fits
+
+All figures below count *complete* replies on 125 held-out three-letter names. Each cell shows VOICE followed by the one allowed revision. The cue was direct text. No glyph reading, typing or desktop operation was necessary.
+
+| Fit | Acknowledged | Immediate | After the picture and cup | Acknowledged change | After correction and further interruptions | Lost original fixture answers | Earlier drawing answers lost |
+|---|---|---|---|---|---|---|---|
+| 1 | 39 → 100 | 39 → 106 | 16 → 33 | 28 → 80 | 7 → 26 | 2 → 6 | 0 → 112 |
+| 2 | 25 → 111 | 23 → 112 | 4 → 23 | 17 → 104 | 1 → 16 | 3 → 3 | 56 → 56 |
+| 3 | 33 → 112 | 27 → 105 | 15 → 60 | 25 → 95 | 11 → 50 | 2 → 6 | 0 → 112 |
+
+The extra ending signal stopped many unwanted letters straight away. It did not protect older answers from the same signal. Neither version qualifies. Across both versions and all three seeds, restarting from saved activity reproduced the next ten steps with identical decisions and zero measured difference for 25 examples per fit. That shows the same mistakes can be resumed exactly.
+
+Read the [panels](metrics/linkread_panels.csv), [old answers](metrics/linkread_legacy.csv), [changes](metrics/linkread_changes.csv) and [restart comparison](metrics/linkread_replay.csv). The [next test](THREAD.md) restricts when the new connections can affect a response and retests the old examples.

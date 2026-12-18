@@ -26,9 +26,11 @@ V1 is the number of correct short answers in the live circuit. Same counts agree
 | RELATED | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | RELATED | 2 | 11/12 | 12/12 | — | — | — | — |
 | RELATED | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
-| COMPARE | 1 | 12/12 | 12/12 | — | — | — | — |
+| COMPARE | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | COMPARE | 2 | 11/12 | 12/12 | — | — | — | — |
 | COMPARE | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
+| ROUNDTRIP | 1 | 12/12 | 12/12 | — | — | — | — |
+| ROUNDTRIP | 2 | 11/12 | 12/12 | — | — | — | — |
 | ROUNDTRIP | 3 | 12/12 | 12/12 | — | — | — | — |
 
 ## Reading and correcting the keys
@@ -121,7 +123,7 @@ Each column requires four lines of instructions, an interrupted stroke, a typed 
 | SEAM | 3 | — | 16/16 | — |
 | DIAL | 3 | — | 12/16\* | 11/16\* |
 | DOCK | 1 | — | 16/16 | 16/16 |
-| DOCK | 2 | — | 16/16 | — |
+| DOCK | 2 | — | 16/16 | 16/16 |
 | DOCK | 3 | — | 16/16 | 15/16\* |
 | LAND | 3 | — | — | 15/16\* |
 | SCALEBACK | 1 | — | — | 16/16 |
@@ -142,6 +144,7 @@ The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first c
 | VISOR | 1 | — | — | 16/16 | 16/16 |
 | VISOR | 2 | — | — | 16/16 | 16/16 |
 | VISOR | 3 | — | — | 16/16 | 16/16 |
+| ROUNDTRIP | 1 | — | — | 16/16 | 16/16 |
 | ROUNDTRIP | 3 | — | — | 16/16 | 16/16 |
 
 ## Names across a picture and a cup

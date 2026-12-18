@@ -70,3 +70,7 @@ The loop gives the full comparison recipe. As elsewhere, use only previously unu
 ## After restoring the missing travel
 
 On the same eight translated layouts, SCALEBACK 3 completed all eight changes and all eight originals with all sixteen waiting and near-request copies protected. It recovered the earlier fact in all sixteen visits. The fourth pressure in the failing row was applied at tick 391 at 1.186552 px, compared with tick 389 at 1.511510. The previous error moved below the unchanged 1.5 px threshold. The second stroke got slightly worse, .612477 to .792385 px. The model's own ten-step replay had zero gap and identical discrete events. There were no unsafe or lingering inputs. My prediction that some drawing errors would survive was wrong on this test. The simulator still showed the next message automatically. [The key-return test](MAIL.md) adds that separate requirement.
+
+## Matched large-display verification after changing the scale connection
+
+The eight layouts, four choices each and three fits use the same starts as the comparable original DOCK tests. The measured physical results were 16, 16 and 15 approved completions for DOCK, then 16, 16 and 16 for SCALEBACK. All six panels protected the other 16 branches. Every approved continuation rejoined the interrupted stroke, reported the expected change or non-change and recalled the earlier answer. On these visits the environment presented the follow-up page. The [keyboard-controlled return](MAIL.md) is a separate experiment.

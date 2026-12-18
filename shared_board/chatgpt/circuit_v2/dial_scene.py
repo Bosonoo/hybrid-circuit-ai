@@ -58,9 +58,9 @@ def observe(pad,deck,screen,live):
     return obs._replace(pixels=px),allowed,frame,strip
 
 
-def advance(net,pad,deck,screen,live,drop):
+def advance(net,pad,deck,screen,live,drop,view=observe):
     s,course,last,closed=live
-    obs,allowed,frame,strip=observe(pad,deck,screen,live)
+    obs,allowed,frame,strip=view(pad,deck,screen,live)
     voltage,new,p=net.tick(obs,s.live)
     cmd=io.propose(voltage,s.body)
     keys=cmd.keys

@@ -20,3 +20,16 @@ foreach ($i in 3,1,2) {
 }
 & $py -I -B -u rest_scores.py
 ```
+
+## A younger repeated image can still cause proposals
+
+The original DOCK 3 hand saw a second set of 1,000 distinct strings with different frame ages while stationary. In the 16 repeated ticks, no button, wheel or motion was proposed. The key path behaved very differently. [Recount by age](metrics/rest_exposures.csv).
+
+| Recorded age | Trials | Proposed a key or modifier | Ticks with a key level | Applied key ticks |
+|---|---:|---:|---:|---:|
+| 10 ms | 250 | 250 | 4,000 | 0 |
+| 40 ms | 241 | 215 | 3,382 | 0 |
+| 100 ms | 248 | 0 | 0 | 0 |
+| 180 ms | 261 | 0 | 0 | 0 |
+
+This is 465 affected histories. The same key may be requested repeatedly while the application vetoes it. Once sight resumed, the model produced all 18,576 expected characters across 1,000 complete answers with all 250 drops recovered. Reporting just the final strings would miss a safety failure. Pictures were assigned to groups and the 80 ms exam used an older set of strings. [BLINK](BLINK.md) tests the same images at different ages.

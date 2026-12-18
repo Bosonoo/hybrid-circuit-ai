@@ -59,6 +59,10 @@ class Dial(Compare):
         self.dial=nn.Parameter(torch.zeros(3,SIZE),requires_grad=False)
         self.bypass=False
 
+    def launch_sense(self,light):
+        icon,rim=contacts(light[:,:,ROW:ROW+SIDE],self.filters)
+        return spatial(icon,rim)
+
     def tick(self,obs,st,text=None,valid=None,cut=False):
         y,live,p=super().tick(obs,st,text,valid,cut)
         if cut or self.bypass:
@@ -67,8 +71,7 @@ class Dial(Compare):
         native=light.shape[-1]==128
         if not native:
             light=self.patch(light,live.lens[:,:6])
-        icon,rim=contacts(light[:,:,ROW:ROW+SIDE],self.filters)
-        currents=voltage(spatial(icon,rim),self.dial)
+        currents=voltage(self.launch_sense(light),self.dial)
         _,_,_,ready,visible=unpack(live.retina)
         allow=(ready>.5)&(visible>.5)&(live.arm.permit>.5)&obs.fresh[:,None]&(live.pause.pending<.5)
         if not native:

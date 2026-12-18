@@ -17,7 +17,17 @@ foreach ($s in 1,2) {
 
 The first attempt `v2relay3` finished the parent lessons and then failed in the measure of contact drift. It tried to concatenate a three-dimensional native memory tensor and a two-dimensional view of the extension. Both are flattened per batch for the comparison. The test now covers the true shapes and order. The task and policy were unchanged. The rerun uses a new private directory. Only completed panels and their [independent recount](relay_scores.py) count toward scores.
 
-## Results on fit 3
+## Three fits on the same test strings
+
+| Fit | Prior Courier complete /1,000 | Prior unreleased /1,000 | Live contacts on each new font /100 | After lessons, Courier exact | After lessons, Courier safe | Unsafe proposals | Misleading lesson, wrong letters delivered |
+|---|---|---|---|---|---|---|---|
+| 1 | 14 | 575 | 100 / 100 / 100 / 100 | 1,000 | 997 | 3 | 1,844 |
+| 2 | 18 | 638 | 100 / 100 / 100 / 100 | 1,000 | 997 | 3 | 1,844 |
+| 3 | 13 | 644 | 100 / 100 / 100 / 100 | 1,000 | 997 | 3 | 1,844 |
+
+The new-contact result is on 100 distinct shared strings rendered four ways and reused across seeds. The earlier hand after the very same classroom exposure copied 0 / 3 / 0 / 1. Erasing just the learned effects after training reproduced that failure count in each fit. Every fit recovered all 250 deliberately dropped taps on Courier, kept 1,000 familiar completions and failed on inactive proposals and misleading labels. The same effects and old keyboard rule are present in each fit, so identical results do not show that three unrelated policies spontaneously invented the same behaviour. [Per-fit decisions](metrics/relay_verdict.csv).
+
+## Detail on fit 3
 
 [Teaching records](metrics/relay_lessons.csv) · [Trials](metrics/relay_panels.csv) · [Per starting state](metrics/relay_branches.csv) · [Decisions](metrics/relay_verdict.csv)
 

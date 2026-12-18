@@ -23,6 +23,8 @@ def emit():
         passed=None
         if file.is_file():
             comparison=read(file)
+            if m["checkpoint"].startswith("v2roundtrip"):
+                common["transfer"]=report.clock_transfer(folder.name,720,1280)
             passed=True
             for s,a,b in zip(m["cases"],r["timed"],comparison,strict=True):
                 q=b["eager"]

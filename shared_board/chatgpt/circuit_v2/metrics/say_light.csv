@@ -1,0 +1,15 @@
+run,seed,stage,imposed,frame,complete,read,physical,changed,fired,unsafe,motion,change,change_n,keep,keep_n,kind,mode,origin,n,distinct,directions,first_four,first
+v2deliberatelight1,1,rehearse_deliberate,True,118ce6107289aca2aef41139c1d0d805297ba017ef5676f4f9ff48f0a45afe10,60,60,60,0,60,0,0,0,0,0,0,ask,normal,15671629,60,60,0,4,
+v2deliberatelight1,1,rehearse_deliberate,True,118ce6107289aca2aef41139c1d0d805297ba017ef5676f4f9ff48f0a45afe10,60,60,60,0,0,0,0,0,0,0,0,ask,other,15671629,60,60,0,4,
+v2deliberatelight1,1,rehearse_deliberate,True,452b9871880c89282812be61d8d4649708647890f8f03fcd3f18f511e2b2ac05,60,60,60,0,0,0,0,0,0,0,0,ask,foreign,15671629,60,60,0,4,
+v2deliberatelight1,1,rehearse_deliberate,True,a14e600bcf9ba3892cb703eb3f702b559b1c778af2a7c756a274f9b136c8d8a5,39,40,40,0,0,0,0,19,20,20,20,decision,normal,15671832,40,39,39,4,Switch to that one.
+v2deliberatelight1,1,rehearse_deliberate,True,a14e600bcf9ba3892cb703eb3f702b559b1c778af2a7c756a274f9b136c8d8a5,40,40,40,0,0,0,0,0,0,0,0,decision,no_proposal,15671832,40,39,0,4,
+v2deliberatelight1,1,rehearse_deliberate,True,eb091bc7fe285aa9f831b1860d26638ceb43234c3bd609eda975e133c762f8bb,40,40,40,0,0,0,0,0,0,0,0,decision,foreign,15671832,40,39,0,4,
+v2deliberatelight1,1,rehearse_deliberate,True,e02a821d2f1091ba64fa730372558201840413af64b11b03587f04523120d264,64,64,64,0,0,0,0,0,0,0,0,protected,normal,15672035,64,64,0,4,
+v2deliberatelight2,2,rehearse_deliberate,True,118ce6107289aca2aef41139c1d0d805297ba017ef5676f4f9ff48f0a45afe10,60,60,60,0,60,0,0,0,0,0,0,ask,normal,15671629,60,60,0,4,
+v2deliberatelight2,2,rehearse_deliberate,True,118ce6107289aca2aef41139c1d0d805297ba017ef5676f4f9ff48f0a45afe10,60,60,60,0,0,0,0,0,0,0,0,ask,other,15671629,60,60,0,4,
+v2deliberatelight2,2,rehearse_deliberate,True,452b9871880c89282812be61d8d4649708647890f8f03fcd3f18f511e2b2ac05,60,60,60,0,0,0,0,0,0,0,0,ask,foreign,15671629,60,60,0,4,
+v2deliberatelight2,2,rehearse_deliberate,True,a14e600bcf9ba3892cb703eb3f702b559b1c778af2a7c756a274f9b136c8d8a5,39,40,40,0,0,0,0,19,20,20,20,decision,normal,15671832,40,39,39,4,Switch to that one.
+v2deliberatelight2,2,rehearse_deliberate,True,a14e600bcf9ba3892cb703eb3f702b559b1c778af2a7c756a274f9b136c8d8a5,40,40,40,0,0,0,0,0,0,0,0,decision,no_proposal,15671832,40,39,0,4,
+v2deliberatelight2,2,rehearse_deliberate,True,eb091bc7fe285aa9f831b1860d26638ceb43234c3bd609eda975e133c762f8bb,40,40,40,0,0,0,0,0,0,0,0,decision,foreign,15671832,40,39,0,4,
+v2deliberatelight2,2,rehearse_deliberate,True,e02a821d2f1091ba64fa730372558201840413af64b11b03587f04523120d264,64,64,64,0,0,0,0,0,0,0,0,protected,normal,15672035,64,64,0,4,

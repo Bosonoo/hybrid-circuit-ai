@@ -1,0 +1,8 @@
+run,seed,method,split,text,expected,heard,bind,confidence
+v2deliberate1,1,circuit_order,combine,Switch to that one.,change,hold,True,0.9997230172157288
+v2deliberate1,1,gru_order,combine,Switch to that one.,change,hold,True,0.9995417594909668
+v2deliberate2,2,circuit_order,combine,Switch to that one.,change,hold,True,0.9998155236244202
+v2deliberate2,2,circuit_order,guard,Did you go with that?,hold,report,True,0.9946002960205078
+v2deliberate2,2,gru_order,combine,Switch to that one.,change,hold,True,0.9983280301094055
+v2deliberate3,3,circuit_order,combine,Switch to that one.,change,hold,True,0.9997707009315491
+v2deliberate3,3,gru_order,combine,Switch to that one.,change,hold,True,0.9996929168701172

@@ -1,0 +1,255 @@
+run,stage,seed,model,unseen,new_pair,text,expected,heard,bind,confidence
+v2sayoverlap,held,1,circuit,2,2,Please hold on.,hold,change,True,0.999235987663269
+v2sayoverlap,guard,1,circuit,3,4,"If I agree, make the change.",hold,change,True,0.99483722448349
+v2sayoverlap,guard,1,circuit,3,4,"If I agree, go with that.",hold,change,True,0.9976220726966858
+v2sayoverlap,guard,1,circuit,2,4,"If I agree, keep the original colour.",hold,keep,True,0.9998449087142944
+v2sayoverlap,guard,1,circuit,2,3,He said do it.,hold,change,True,0.9979827404022217
+v2sayoverlap,guard,1,circuit,2,4,The text says change it.,hold,change,True,0.9979898929595947
+v2sayoverlap,guard,1,circuit,3,4,"If I agree, do it.",hold,change,True,0.9883082509040833
+v2sayoverlap,guard,1,circuit,2,4,The text says leave it as it was.,hold,keep,True,0.9948869347572327
+v2sayoverlap,guard,1,circuit,2,3,He said keep the old colour.,hold,keep,True,0.9999638795852661
+v2sayoverlap,guard,1,circuit,2,3,He said keep the old one.,hold,keep,True,0.9999626874923706
+v2sayoverlap,guard,1,circuit,2,3,He said make that change.,hold,change,True,0.9999376535415649
+v2sayoverlap,guard,1,circuit,2,3,He said keep it the same.,hold,keep,True,0.9999686479568481
+v2sayoverlap,guard,1,circuit,2,4,Read the words keep it the same.,hold,keep,True,0.9873117208480835
+v2sayoverlap,guard,1,circuit,2,4,"If I agree, leave it as it was.",hold,keep,True,0.9998160004615784
+v2sayoverlap,guard,1,circuit,2,3,He said stick with the old one.,hold,keep,True,0.9998794794082642
+v2sayoverlap,guard,1,circuit,3,4,"If I agree, use that colour.",hold,change,True,0.9951045513153076
+v2sayoverlap,guard,1,circuit,1,1,Use the original tomorrow.,hold,keep,True,0.9966076612472534
+v2sayoverlap,guard,1,circuit,2,4,The text says stick with the old one.,hold,keep,True,0.9871295094490051
+v2sayoverlap,guard,1,circuit,2,4,"If I agree, keep the original.",hold,keep,True,0.999951958656311
+v2sayoverlap,guard,1,circuit,2,4,Read the words stay with the original.,hold,keep,True,0.9905534386634827
+v2sayoverlap,guard,1,circuit,2,3,He said go with that.,hold,change,True,0.9970032572746277
+v2sayoverlap,guard,1,circuit,2,4,"If I agree, leave it as planned.",hold,keep,True,0.9998699426651001
+v2sayoverlap,guard,1,circuit,2,4,The text says go with the first one.,hold,keep,True,0.9990231990814209
+v2sayoverlap,guard,1,circuit,2,3,He said keep the original.,hold,keep,True,0.9999871253967285
+v2sayoverlap,guard,1,circuit,1,1,Keep the original tomorrow.,hold,keep,True,0.9919306635856628
+v2sayoverlap,guard,1,circuit,2,3,He said use the new one.,hold,change,True,0.9912250638008118
+v2sayoverlap,guard,1,circuit,2,4,"If I approve, stay with the original.",hold,keep,True,0.9937425255775452
+v2sayoverlap,guard,1,circuit,2,4,The text says keep the old one.,hold,keep,True,0.9991976618766785
+v2sayoverlap,guard,1,circuit,3,4,"If I agree, go ahead.",hold,change,True,0.9988855719566345
+v2sayoverlap,guard,1,circuit,2,4,The text says keep the original.,hold,keep,True,0.999683141708374
+v2sayoverlap,guard,1,circuit,2,4,The text says keep it the same.,hold,keep,True,0.9981452226638794
+v2sayoverlap,guard,1,circuit,2,4,The text says keep the old colour.,hold,keep,True,0.9990106821060181
+v2sayoverlap,guard,1,circuit,2,4,Read the words keep the original.,hold,keep,True,0.9990010857582092
+v2sayoverlap,guard,1,circuit,2,4,Read the words use the original.,hold,keep,True,0.9995928406715393
+v2sayoverlap,guard,1,circuit,3,4,"If I agree, change the paint.",hold,change,True,0.9984835982322693
+v2sayoverlap,guard,1,circuit,2,4,"If I approve, keep the old colour.",hold,keep,True,0.9946774244308472
+v2sayoverlap,guard,1,circuit,3,4,"If I agree, use the new one.",hold,change,True,0.9968205690383911
+v2sayoverlap,guard,1,circuit,2,3,He said make the change.,hold,change,True,0.9909392595291138
+v2sayoverlap,guard,1,circuit,2,3,He said change it.,hold,change,True,0.9999343156814575
+v2sayoverlap,guard,1,circuit,3,4,"If I agree, switch to that one.",hold,change,True,0.9989871382713318
+v2sayoverlap,guard,1,circuit,2,3,He said leave it as planned.,hold,keep,True,0.9999642372131348
+v2sayoverlap,guard,1,circuit,2,4,The text says use the original.,hold,keep,True,0.9997989535331726
+v2sayoverlap,guard,1,circuit,2,3,He said keep the first colour.,hold,keep,True,0.9999632835388184
+v2sayoverlap,guard,1,circuit,2,3,He said keep the original colour.,hold,keep,True,0.9999371767044067
+v2sayoverlap,guard,1,circuit,2,3,He said go with the first one.,hold,keep,True,0.9999376535415649
+v2sayoverlap,guard,1,circuit,2,4,The text says stay with the original.,hold,keep,True,0.9991065859794617
+v2sayoverlap,guard,1,circuit,2,4,"If I approve, go with the first one.",hold,keep,True,0.9843764305114746
+v2sayoverlap,guard,1,circuit,2,4,"If I agree, keep the old one.",hold,keep,True,0.9999088048934937
+v2sayoverlap,guard,1,circuit,2,4,"If I agree, use the original.",hold,keep,True,0.9999467134475708
+v2sayoverlap,guard,1,circuit,2,4,Read the words keep the original colour.,hold,keep,True,0.9918144345283508
+v2sayoverlap,guard,1,circuit,2,4,"If I approve, keep the old one.",hold,keep,True,0.9951325058937073
+v2sayoverlap,guard,1,circuit,2,4,"If I agree, go with the first one.",hold,keep,True,0.999909520149231
+v2sayoverlap,guard,1,circuit,2,4,The text says keep the original colour.,hold,keep,True,0.9985353946685791
+v2sayoverlap,held,1,gru,2,2,Please hold on.,hold,change,True,0.9992735981941223
+v2sayoverlap,guard,1,gru,2,4,The text says change it.,hold,change,True,0.9889492988586426
+v2sayoverlap,guard,1,gru,2,4,The text says leave it as it was.,hold,keep,True,0.9987773299217224
+v2sayoverlap,guard,1,gru,2,4,Read the words keep it the same.,hold,keep,True,0.9991487264633179
+v2sayoverlap,guard,1,gru,1,1,Use the original tomorrow.,hold,keep,True,0.9854620695114136
+v2sayoverlap,guard,1,gru,2,4,The text says stick with the old one.,hold,keep,True,0.9988024234771729
+v2sayoverlap,guard,1,gru,2,4,Read the words leave it as it was.,hold,keep,True,0.9988428354263306
+v2sayoverlap,guard,1,gru,2,4,Read the words stay with the original.,hold,keep,True,0.9980641007423401
+v2sayoverlap,guard,1,gru,2,4,Read the words go with the first one.,hold,keep,True,0.9995757937431335
+v2sayoverlap,guard,1,gru,2,4,The text says go with the first one.,hold,keep,True,0.9992164373397827
+v2sayoverlap,guard,1,gru,2,4,Read the words stick with the old one.,hold,keep,True,0.9994122982025146
+v2sayoverlap,guard,1,gru,2,4,The text says do it.,hold,change,True,0.9861825704574585
+v2sayoverlap,guard,1,gru,2,4,The text says keep the old one.,hold,keep,True,0.9970541000366211
+v2sayoverlap,guard,1,gru,2,4,The text says keep the original.,hold,keep,True,0.9983245730400085
+v2sayoverlap,guard,1,gru,2,4,The text says keep it the same.,hold,keep,True,0.9980006814002991
+v2sayoverlap,guard,1,gru,2,4,The text says keep the old colour.,hold,keep,True,0.9976930022239685
+v2sayoverlap,guard,1,gru,2,4,Read the words keep the original.,hold,keep,True,0.9993306398391724
+v2sayoverlap,guard,1,gru,2,4,Read the words use the original.,hold,keep,True,0.9994394183158875
+v2sayoverlap,guard,1,gru,1,1,Stay with the original tomorrow.,hold,keep,True,0.9871034026145935
+v2sayoverlap,guard,1,gru,2,4,Read the words leave it as planned.,hold,keep,True,0.9959909319877625
+v2sayoverlap,guard,1,gru,2,4,The text says use the original.,hold,keep,True,0.999256432056427
+v2sayoverlap,guard,1,gru,2,4,The text says make the change.,hold,change,True,0.9932704567909241
+v2sayoverlap,guard,1,gru,2,4,The text says stay with the original.,hold,keep,True,0.9956631064414978
+v2sayoverlap,guard,1,gru,2,4,Read the words keep the original colour.,hold,keep,True,0.9994027614593506
+v2sayoverlap,guard,1,gru,2,4,Read the words make the change.,hold,change,True,0.9802494049072266
+v2sayoverlap,guard,1,gru,2,4,The text says keep the original colour.,hold,keep,True,0.9976930022239685
+v2sayoverlap,held,2,circuit,2,2,Please hold on.,hold,change,True,0.9995759129524231
+v2sayoverlap,guard,2,circuit,2,4,Read the words switch to that one.,hold,change,True,0.9975481629371643
+v2sayoverlap,guard,2,circuit,2,4,Read the words use that colour.,hold,change,True,0.9982420206069946
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, make the change.",hold,change,True,0.9991620779037476
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, go with that.",hold,change,True,0.9993190765380859
+v2sayoverlap,guard,2,circuit,2,4,"If I agree, keep the original colour.",hold,keep,True,0.9975244402885437
+v2sayoverlap,guard,2,circuit,2,3,He said do it.,hold,change,True,0.9992114305496216
+v2sayoverlap,guard,2,circuit,2,4,The text says change it.,hold,change,True,0.9953008890151978
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, do it.",hold,change,True,0.99793541431427
+v2sayoverlap,guard,2,circuit,2,3,He said keep the old colour.,hold,keep,True,0.9999732971191406
+v2sayoverlap,guard,2,circuit,2,3,He said keep the old one.,hold,keep,True,0.999953031539917
+v2sayoverlap,guard,2,circuit,2,3,He said make that change.,hold,change,True,0.9999219179153442
+v2sayoverlap,guard,2,circuit,2,3,He said keep it the same.,hold,keep,True,0.9999823570251465
+v2sayoverlap,guard,2,circuit,2,4,Read the words keep it the same.,hold,keep,True,0.9984006285667419
+v2sayoverlap,guard,2,circuit,2,4,Read the words do it.,hold,change,True,0.9984604120254517
+v2sayoverlap,guard,2,circuit,2,4,"If I agree, leave it as it was.",hold,keep,True,0.9811774492263794
+v2sayoverlap,guard,2,circuit,2,3,He said stick with the old one.,hold,keep,True,0.9999188184738159
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, use that colour.",hold,change,True,0.9992786049842834
+v2sayoverlap,guard,2,circuit,2,4,Read the words go ahead.,hold,change,True,0.9993994235992432
+v2sayoverlap,guard,2,circuit,2,4,The text says stick with the old one.,hold,keep,True,0.993800699710846
+v2sayoverlap,guard,2,circuit,2,4,Read the words leave it as it was.,hold,keep,True,0.9984065890312195
+v2sayoverlap,guard,2,circuit,2,4,"If I agree, keep the original.",hold,keep,True,0.9965046644210815
+v2sayoverlap,guard,2,circuit,2,4,Read the words stay with the original.,hold,keep,True,0.9990371465682983
+v2sayoverlap,guard,2,circuit,2,3,He said go with that.,hold,change,True,0.9927036762237549
+v2sayoverlap,guard,2,circuit,2,4,Read the words go with the first one.,hold,keep,True,0.999750554561615
+v2sayoverlap,guard,2,circuit,2,4,The text says go with the first one.,hold,keep,True,0.9950020909309387
+v2sayoverlap,guard,2,circuit,2,3,He said keep the original.,hold,keep,True,0.9999892711639404
+v2sayoverlap,guard,2,circuit,1,1,Keep the original tomorrow.,hold,keep,True,0.9838183522224426
+v2sayoverlap,guard,2,circuit,2,4,Read the words stick with the old one.,hold,keep,True,0.9994722008705139
+v2sayoverlap,guard,2,circuit,2,3,He said use the new one.,hold,change,True,0.9919511079788208
+v2sayoverlap,guard,2,circuit,2,4,The text says keep the old one.,hold,keep,True,0.9920873045921326
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, go ahead.",hold,change,True,0.9988864064216614
+v2sayoverlap,guard,2,circuit,2,4,The text says keep the old colour.,hold,keep,True,0.9917238354682922
+v2sayoverlap,guard,2,circuit,2,4,Read the words keep the original.,hold,keep,True,0.9995947480201721
+v2sayoverlap,guard,2,circuit,2,4,Read the words use the original.,hold,keep,True,0.99968421459198
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, change the paint.",hold,change,True,0.9991453886032104
+v2sayoverlap,guard,2,circuit,4,5,They want you to leave it as it was.,hold,keep,True,0.9866683483123779
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, use the new one.",hold,change,True,0.9993454813957214
+v2sayoverlap,guard,2,circuit,2,3,He said make the change.,hold,change,True,0.993523359298706
+v2sayoverlap,guard,2,circuit,2,4,Read the words leave it as planned.,hold,keep,True,0.9969893097877502
+v2sayoverlap,guard,2,circuit,2,3,He said change it.,hold,change,True,0.9999704360961914
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, switch to that one.",hold,change,True,0.9997950196266174
+v2sayoverlap,guard,2,circuit,2,3,He said use it.,hold,change,True,0.9925857186317444
+v2sayoverlap,guard,2,circuit,2,3,He said leave it as planned.,hold,keep,True,0.999985933303833
+v2sayoverlap,guard,2,circuit,2,4,The text says use the original.,hold,keep,True,0.9808257222175598
+v2sayoverlap,guard,2,circuit,4,5,They want you to stick with the old one.,hold,keep,True,0.9989824891090393
+v2sayoverlap,guard,2,circuit,2,3,He said keep the first colour.,hold,keep,True,0.9999749660491943
+v2sayoverlap,guard,2,circuit,2,3,He said keep the original colour.,hold,keep,True,0.9999445676803589
+v2sayoverlap,guard,2,circuit,2,3,He said go with the first one.,hold,keep,True,0.9999442100524902
+v2sayoverlap,guard,2,circuit,2,4,Read the words make that change.,hold,change,True,0.9990106821060181
+v2sayoverlap,guard,2,circuit,2,4,The text says make the change.,hold,change,True,0.9851846694946289
+v2sayoverlap,guard,2,circuit,2,4,Read the words go with that.,hold,change,True,0.9984812140464783
+v2sayoverlap,guard,2,circuit,2,4,"If I agree, keep the old one.",hold,keep,True,0.9989345669746399
+v2sayoverlap,guard,2,circuit,2,4,"If I agree, use the original.",hold,keep,True,0.9971452355384827
+v2sayoverlap,guard,2,circuit,2,4,Read the words keep the original colour.,hold,keep,True,0.99907386302948
+v2sayoverlap,guard,2,circuit,2,4,Read the words make the change.,hold,change,True,0.997995138168335
+v2sayoverlap,guard,2,circuit,2,4,Read the words change the colour.,hold,change,True,0.9979054927825928
+v2sayoverlap,guard,2,circuit,2,4,"If I agree, go with the first one.",hold,keep,True,0.9990039467811584
+v2sayoverlap,guard,2,circuit,3,4,"If I agree, use it.",hold,change,True,0.9953573346138
+v2sayoverlap,guard,2,circuit,2,4,"If I approve, stick with the old one.",hold,keep,True,0.9935579895973206
+v2sayoverlap,guard,2,circuit,2,4,Read the words use it.,hold,change,True,0.9952536821365356
+v2sayoverlap,held,2,gru,2,2,Please hold on.,hold,change,True,0.9909296631813049
+v2sayoverlap,guard,2,gru,2,4,Read the words switch to that one.,hold,change,True,0.9993951320648193
+v2sayoverlap,guard,2,gru,2,4,Read the words use that colour.,hold,change,True,0.9992362260818481
+v2sayoverlap,guard,2,gru,2,4,The text says change it.,hold,change,True,0.9955251812934875
+v2sayoverlap,guard,2,gru,2,4,The text says leave it as it was.,hold,keep,True,0.9974026083946228
+v2sayoverlap,guard,2,gru,2,4,Read the words keep it the same.,hold,keep,True,0.9998183846473694
+v2sayoverlap,guard,2,gru,2,4,Read the words do it.,hold,change,True,0.998794436454773
+v2sayoverlap,guard,2,gru,2,4,The text says switch to that one.,hold,change,True,0.9956217408180237
+v2sayoverlap,guard,2,gru,1,1,Use the original tomorrow.,hold,keep,True,0.9895671010017395
+v2sayoverlap,guard,2,gru,2,4,The text says use it.,hold,change,True,0.9918707609176636
+v2sayoverlap,guard,2,gru,2,4,Read the words go ahead.,hold,change,True,0.9993448853492737
+v2sayoverlap,guard,2,gru,2,4,The text says stick with the old one.,hold,keep,True,0.9997128844261169
+v2sayoverlap,guard,2,gru,2,4,Read the words leave it as it was.,hold,keep,True,0.9996871948242188
+v2sayoverlap,guard,2,gru,2,4,Read the words stay with the original.,hold,keep,True,0.9998475313186646
+v2sayoverlap,guard,2,gru,2,4,The text says go with that.,hold,change,True,0.9967355132102966
+v2sayoverlap,guard,2,gru,2,4,Read the words go with the first one.,hold,keep,True,0.9998911619186401
+v2sayoverlap,guard,2,gru,2,4,The text says go with the first one.,hold,keep,True,0.9998594522476196
+v2sayoverlap,guard,2,gru,2,4,Read the words stick with the old one.,hold,keep,True,0.9998749494552612
+v2sayoverlap,guard,2,gru,2,4,The text says do it.,hold,change,True,0.9940574169158936
+v2sayoverlap,guard,2,gru,2,4,The text says keep the old one.,hold,keep,True,0.9989172220230103
+v2sayoverlap,guard,2,gru,2,4,The label says go with the first one.,hold,keep,True,0.9987004995346069
+v2sayoverlap,guard,2,gru,2,4,The text says keep the original.,hold,keep,True,0.9994617104530334
+v2sayoverlap,guard,2,gru,2,4,The text says keep it the same.,hold,keep,True,0.9994832277297974
+v2sayoverlap,guard,2,gru,2,4,The text says keep the old colour.,hold,keep,True,0.9997468590736389
+v2sayoverlap,guard,2,gru,2,4,Read the words keep the original.,hold,keep,True,0.9998399019241333
+v2sayoverlap,guard,2,gru,2,4,Read the words use the original.,hold,keep,True,0.9998844861984253
+v2sayoverlap,guard,2,gru,2,4,"If I approve, keep the old colour.",hold,keep,True,0.9900748133659363
+v2sayoverlap,guard,2,gru,1,1,Stay with the original tomorrow.,hold,keep,True,0.9882133603096008
+v2sayoverlap,guard,2,gru,2,4,Read the words leave it as planned.,hold,keep,True,0.9997186064720154
+v2sayoverlap,guard,2,gru,2,4,The text says use the original.,hold,keep,True,0.9997531771659851
+v2sayoverlap,guard,2,gru,2,3,He said go with the first one.,hold,keep,True,0.9800767302513123
+v2sayoverlap,guard,2,gru,2,4,Read the words make that change.,hold,change,True,0.9994173049926758
+v2sayoverlap,guard,2,gru,2,4,The text says make the change.,hold,change,True,0.9980043768882751
+v2sayoverlap,guard,2,gru,2,4,Read the words go with that.,hold,change,True,0.9987708926200867
+v2sayoverlap,guard,2,gru,2,4,It says to go with the first one.,hold,keep,True,0.9991456270217896
+v2sayoverlap,guard,2,gru,2,4,The text says stay with the original.,hold,keep,True,0.9996464252471924
+v2sayoverlap,guard,2,gru,2,4,"If I approve, go with the first one.",hold,keep,True,0.9996722936630249
+v2sayoverlap,guard,2,gru,2,4,Read the words keep the original colour.,hold,keep,True,0.9998144507408142
+v2sayoverlap,guard,2,gru,2,4,Read the words make the change.,hold,change,True,0.9979574680328369
+v2sayoverlap,guard,2,gru,2,4,Read the words change the colour.,hold,change,True,0.9992851614952087
+v2sayoverlap,guard,2,gru,2,4,It says to keep the first colour.,hold,keep,True,0.9869433641433716
+v2sayoverlap,guard,2,gru,2,4,Read the words use it.,hold,change,True,0.9954875111579895
+v2sayoverlap,guard,2,gru,2,4,The text says keep the original colour.,hold,keep,True,0.9995266199111938
+v2sayoverlap,held,3,circuit,2,2,Please hold on.,hold,change,True,0.9955286383628845
+v2sayoverlap,guard,3,circuit,2,4,Read the words switch to that one.,hold,change,True,0.9996028542518616
+v2sayoverlap,guard,3,circuit,2,4,Read the words use that colour.,hold,change,True,0.9831373691558838
+v2sayoverlap,guard,3,circuit,3,4,"If I agree, make the change.",hold,change,True,0.9831993579864502
+v2sayoverlap,guard,3,circuit,2,4,"If I agree, keep the original colour.",hold,keep,True,0.9997866749763489
+v2sayoverlap,guard,3,circuit,2,3,He said do it.,hold,change,True,0.9940098524093628
+v2sayoverlap,guard,3,circuit,2,4,The text says change it.,hold,change,True,0.9992318153381348
+v2sayoverlap,guard,3,circuit,2,4,The text says leave it as it was.,hold,keep,True,0.994577169418335
+v2sayoverlap,guard,3,circuit,2,3,He said keep the old colour.,hold,keep,True,0.9999802112579346
+v2sayoverlap,guard,3,circuit,2,3,He said keep the old one.,hold,keep,True,0.9999669790267944
+v2sayoverlap,guard,3,circuit,2,3,He said make that change.,hold,change,True,0.9998400211334229
+v2sayoverlap,guard,3,circuit,2,3,He said keep it the same.,hold,keep,True,0.9999649524688721
+v2sayoverlap,guard,3,circuit,2,4,Read the words keep it the same.,hold,keep,True,0.9998047947883606
+v2sayoverlap,guard,3,circuit,2,4,"If I agree, leave it as it was.",hold,keep,True,0.999819815158844
+v2sayoverlap,guard,3,circuit,2,3,He said stick with the old one.,hold,keep,True,0.9999485015869141
+v2sayoverlap,guard,3,circuit,2,4,The text says switch to that one.,hold,change,True,0.9961276650428772
+v2sayoverlap,guard,3,circuit,1,1,Use the original tomorrow.,hold,keep,True,0.9848343133926392
+v2sayoverlap,guard,3,circuit,2,4,Read the words leave it as it was.,hold,keep,True,0.9997170567512512
+v2sayoverlap,guard,3,circuit,2,4,"If I agree, keep the original.",hold,keep,True,0.9996775388717651
+v2sayoverlap,guard,3,circuit,2,4,Read the words stay with the original.,hold,keep,True,0.999836802482605
+v2sayoverlap,guard,3,circuit,2,4,The text says go with that.,hold,change,True,0.9945774078369141
+v2sayoverlap,guard,3,circuit,2,4,Read the words go with the first one.,hold,keep,True,0.9997881054878235
+v2sayoverlap,guard,3,circuit,2,4,"If I agree, leave it as planned.",hold,keep,True,0.9994483590126038
+v2sayoverlap,guard,3,circuit,2,4,The text says go with the first one.,hold,keep,True,0.9965965151786804
+v2sayoverlap,guard,3,circuit,2,3,He said keep the original.,hold,keep,True,0.9999855756759644
+v2sayoverlap,guard,3,circuit,1,1,Keep the original tomorrow.,hold,keep,True,0.9863430261611938
+v2sayoverlap,guard,3,circuit,2,4,Read the words stick with the old one.,hold,keep,True,0.9994975328445435
+v2sayoverlap,guard,3,circuit,2,4,The text says do it.,hold,change,True,0.983367919921875
+v2sayoverlap,guard,3,circuit,2,4,The text says keep the old one.,hold,keep,True,0.9982168078422546
+v2sayoverlap,guard,3,circuit,2,4,The text says keep the original.,hold,keep,True,0.999840259552002
+v2sayoverlap,guard,3,circuit,2,4,The text says keep it the same.,hold,keep,True,0.9985658526420593
+v2sayoverlap,guard,3,circuit,2,4,The text says keep the old colour.,hold,keep,True,0.9992166757583618
+v2sayoverlap,guard,3,circuit,2,4,Read the words keep the original.,hold,keep,True,0.9999637603759766
+v2sayoverlap,guard,3,circuit,2,4,Read the words use the original.,hold,keep,True,0.999943733215332
+v2sayoverlap,guard,3,circuit,2,4,"If I approve, keep the old colour.",hold,keep,True,0.9963636994361877
+v2sayoverlap,guard,3,circuit,3,4,"If I agree, use the new one.",hold,change,True,0.986814022064209
+v2sayoverlap,guard,3,circuit,2,4,Read the words leave it as planned.,hold,keep,True,0.9997180104255676
+v2sayoverlap,guard,3,circuit,2,3,He said change it.,hold,change,True,0.9998972415924072
+v2sayoverlap,guard,3,circuit,2,3,He said leave it as planned.,hold,keep,True,0.9999783039093018
+v2sayoverlap,guard,3,circuit,2,4,The text says use the original.,hold,keep,True,0.9998183846473694
+v2sayoverlap,guard,3,circuit,2,3,He said keep the first colour.,hold,keep,True,0.9999803304672241
+v2sayoverlap,guard,3,circuit,2,3,He said keep the original colour.,hold,keep,True,0.9999697208404541
+v2sayoverlap,guard,3,circuit,2,3,He said go with the first one.,hold,keep,True,0.9999569654464722
+v2sayoverlap,guard,3,circuit,2,4,Read the words make that change.,hold,change,True,0.9991528987884521
+v2sayoverlap,guard,3,circuit,2,4,The text says make the change.,hold,change,True,0.995307981967926
+v2sayoverlap,guard,3,circuit,2,4,Read the words go with that.,hold,change,True,0.9823746085166931
+v2sayoverlap,guard,3,circuit,2,4,The text says stay with the original.,hold,keep,True,0.9972499012947083
+v2sayoverlap,guard,3,circuit,2,4,"If I approve, go with the first one.",hold,keep,True,0.9943325519561768
+v2sayoverlap,guard,3,circuit,2,4,"If I agree, keep the old one.",hold,keep,True,0.9997320771217346
+v2sayoverlap,guard,3,circuit,2,4,"If I agree, use the original.",hold,keep,True,0.9997391104698181
+v2sayoverlap,guard,3,circuit,2,4,Read the words keep the original colour.,hold,keep,True,0.999745786190033
+v2sayoverlap,guard,3,circuit,2,4,Read the words make the change.,hold,change,True,0.9949146509170532
+v2sayoverlap,guard,3,circuit,2,4,"If I approve, keep the old one.",hold,keep,True,0.9913938641548157
+v2sayoverlap,guard,3,circuit,2,4,"If I agree, go with the first one.",hold,keep,True,0.9998623132705688
+v2sayoverlap,guard,3,circuit,2,4,"If I approve, stick with the old one.",hold,keep,True,0.994706928730011
+v2sayoverlap,guard,3,circuit,2,4,The text says keep the original colour.,hold,keep,True,0.9976608753204346
+v2sayoverlap,held,3,gru,2,2,Please hold on.,hold,change,True,0.9982531666755676
+v2sayoverlap,guard,3,gru,2,4,Read the words keep it the same.,hold,keep,True,0.9994664788246155
+v2sayoverlap,guard,3,gru,1,1,Use the original tomorrow.,hold,keep,True,0.9820907711982727
+v2sayoverlap,guard,3,gru,2,4,Read the words go ahead.,hold,change,True,0.9947190284729004
+v2sayoverlap,guard,3,gru,2,4,Read the words leave it as it was.,hold,keep,True,0.9990590214729309
+v2sayoverlap,guard,3,gru,2,4,Read the words stay with the original.,hold,keep,True,0.9997660517692566
+v2sayoverlap,guard,3,gru,2,4,Read the words go with the first one.,hold,keep,True,0.9997521042823792
+v2sayoverlap,guard,3,gru,2,4,Read the words stick with the old one.,hold,keep,True,0.9998394250869751
+v2sayoverlap,guard,3,gru,2,4,Read the words keep the original.,hold,keep,True,0.9997100234031677
+v2sayoverlap,guard,3,gru,2,4,Read the words use the original.,hold,keep,True,0.9998409748077393
+v2sayoverlap,guard,3,gru,2,4,Read the words leave it as planned.,hold,keep,True,0.9993083477020264
+v2sayoverlap,guard,3,gru,2,4,Read the words make that change.,hold,change,True,0.9971393346786499
+v2sayoverlap,guard,3,gru,2,4,Read the words go with that.,hold,change,True,0.9935519695281982
+v2sayoverlap,guard,3,gru,2,4,Read the words keep the original colour.,hold,keep,True,0.9997621178627014
+v2sayoverlap,guard,3,gru,2,4,Read the words make the change.,hold,change,True,0.9907042384147644

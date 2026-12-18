@@ -4,9 +4,13 @@ The local build can move accurately and answer a small printed dialogue by typin
 
 Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
+## Questions and decisions
+
+A trained [listener](SAY.md) got all 20 new suggestions and four decisions on each fit using supplied characters. It also treated “Please hold on.” as approval. Adding a check for familiar neighbouring word events removed 52 / 60 / 55 wrong approvals in 1,024 protected lines and also withheld on all 1,024 new contradictory lines per fit. It refused one valid new combination. The matched GRU with the same check also withheld every unsafe case. The printed diagnostic provides a pending state. A completed interrupted visit has to establish it from experience.
+
 ## Interrupting a painting
 
-The [restart experiment](PENDING.md) tests a new question after a real stroke. On eight simulated visits, the first version asked the correct question by typing, resumed all eight “keep it” pictures and left sixteen protected histories alone. It selected the right replacement well in all eight “change it” histories, then drew no more ink in any. The original receipt was lost during the new selection. The [continuation scores](metrics/pause_visits.csv) include the one-current revision when both origins are complete. The circuit still fails the unfamiliar wording test on direct inputs.
+The [restart experiment](PENDING.md) tests a new question after a real stroke. On eight simulated visits, the first version asked the correct question by typing, resumed all eight “keep it” pictures and left sixteen protected histories alone. It selected the right replacement well in all eight “change it” histories, then drew no more ink in any. The original receipt was lost during the new selection. The [continuation scores](metrics/pause_visits.csv) include the one-current revision when both origins are complete. The original reader failed the unfamiliar wording test on direct inputs. With the two paint receipts separated, the original-wording engineering run reached 8/8 changes. The two later complete 64-scene development fits each reached 62/64 changes, with early starts still present.
 
 ## Two paints and a remembered name
 

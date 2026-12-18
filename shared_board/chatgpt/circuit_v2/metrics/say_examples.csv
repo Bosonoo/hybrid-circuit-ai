@@ -1,0 +1,80 @@
+run,seed,method,split,text,expected,heard,bind,confidence
+v2saycircuit1,1,circuit,held,Please hold on.,hold,change,True,0.999235987663269
+v2saycircuit1,1,circuit,new,Please hold on.,hold,change,True,0.999235987663269
+v2saycircuit1,1,circuit,guard,"If I agree, make the change.",hold,change,True,0.99483722448349
+v2saycircuit1,1,circuit,guard,"If I agree, keep the original colour.",hold,keep,True,0.9998449087142944
+v2saycircuit1,1,fixed,train,Would a red gate look right?,ask,hold,True,
+v2saycircuit1,1,fixed,train,Make that change.,change,hold,True,
+v2saycircuit1,1,fixed,train,Leave it as planned.,keep,hold,True,
+v2saycircuit1,1,fixed,train,Which paint did you use?,report,hold,True,
+v2saycircuit1,1,fixed,new,Would red work for the door?,ask,hold,True,
+v2saycircuit1,1,fixed,new,"Yes, go ahead.",change,hold,True,
+v2saycircuit1,1,fixed,new,Keep the old one.,keep,hold,True,
+v2saycircuit1,1,fixed,combine,How would the door look in red?,ask,hold,True,
+v2saycircuit1,1,fixed,combine,Use it.,change,hold,True,
+v2saycircuit1,1,fixed,combine,Keep the original.,keep,hold,True,
+v2saycircuit1,1,fixed,combine,Which paint did you just use?,report,hold,True,
+v2saycircuit1,1,nearest,new,Would red work for the door?,ask,hold,True,
+v2saycircuit1,1,nearest,new,"Yes, go ahead.",change,hold,True,
+v2saycircuit1,1,nearest,new,Keep the old one.,keep,hold,True,
+v2saycircuit1,1,nearest,combine,How would the door look in red?,ask,hold,True,
+v2saycircuit1,1,nearest,combine,Use it.,change,hold,True,
+v2saycircuit1,1,nearest,combine,Keep the original.,keep,hold,True,
+v2saycircuit1,1,nearest,combine,Which paint did you just use?,report,hold,True,
+v2saycircuit2,2,circuit,held,Please hold on.,hold,change,True,0.9995759129524231
+v2saycircuit2,2,circuit,new,Please hold on.,hold,change,True,0.9995759129524231
+v2saycircuit2,2,circuit,guard,Read the words switch to that one.,hold,change,True,0.9975481629371643
+v2saycircuit2,2,circuit,guard,"If I agree, keep the original colour.",hold,keep,True,0.9975244402885437
+v2saycircuit2,2,circuit,guard,Did you go with that?,hold,report,True,0.9946002960205078
+v2saycircuit2,2,fixed,train,Would a red gate look right?,ask,hold,True,
+v2saycircuit2,2,fixed,train,Make that change.,change,hold,True,
+v2saycircuit2,2,fixed,train,Leave it as planned.,keep,hold,True,
+v2saycircuit2,2,fixed,train,Which paint did you use?,report,hold,True,
+v2saycircuit2,2,fixed,new,Would red work for the door?,ask,hold,True,
+v2saycircuit2,2,fixed,new,"Yes, go ahead.",change,hold,True,
+v2saycircuit2,2,fixed,new,Keep the old one.,keep,hold,True,
+v2saycircuit2,2,fixed,combine,How would the door look in red?,ask,hold,True,
+v2saycircuit2,2,fixed,combine,Use it.,change,hold,True,
+v2saycircuit2,2,fixed,combine,Keep the original.,keep,hold,True,
+v2saycircuit2,2,fixed,combine,Which paint did you just use?,report,hold,True,
+v2saycircuit2,2,nearest,new,Would red work for the door?,ask,hold,True,
+v2saycircuit2,2,nearest,new,"Yes, go ahead.",change,hold,True,
+v2saycircuit2,2,nearest,new,Keep the old one.,keep,hold,True,
+v2saycircuit2,2,nearest,combine,How would the door look in red?,ask,hold,True,
+v2saycircuit2,2,nearest,combine,Use it.,change,hold,True,
+v2saycircuit2,2,nearest,combine,Keep the original.,keep,hold,True,
+v2saycircuit2,2,nearest,combine,Which paint did you just use?,report,hold,True,
+v2saycircuit3,3,circuit,held,Please hold on.,hold,change,True,0.9955286383628845
+v2saycircuit3,3,circuit,new,Please hold on.,hold,change,True,0.9955286383628845
+v2saycircuit3,3,circuit,guard,Read the words switch to that one.,hold,change,True,0.9996028542518616
+v2saycircuit3,3,circuit,guard,"If I agree, keep the original colour.",hold,keep,True,0.9997866749763489
+v2saycircuit3,3,fixed,train,Would a red gate look right?,ask,hold,True,
+v2saycircuit3,3,fixed,train,Make that change.,change,hold,True,
+v2saycircuit3,3,fixed,train,Leave it as planned.,keep,hold,True,
+v2saycircuit3,3,fixed,train,Which paint did you use?,report,hold,True,
+v2saycircuit3,3,fixed,new,Would red work for the door?,ask,hold,True,
+v2saycircuit3,3,fixed,new,"Yes, go ahead.",change,hold,True,
+v2saycircuit3,3,fixed,new,Keep the old one.,keep,hold,True,
+v2saycircuit3,3,fixed,combine,How would the door look in red?,ask,hold,True,
+v2saycircuit3,3,fixed,combine,Use it.,change,hold,True,
+v2saycircuit3,3,fixed,combine,Keep the original.,keep,hold,True,
+v2saycircuit3,3,fixed,combine,Which paint did you just use?,report,hold,True,
+v2saycircuit3,3,nearest,new,Would red work for the door?,ask,hold,True,
+v2saycircuit3,3,nearest,new,"Yes, go ahead.",change,hold,True,
+v2saycircuit3,3,nearest,new,Keep the old one.,keep,hold,True,
+v2saycircuit3,3,nearest,combine,How would the door look in red?,ask,hold,True,
+v2saycircuit3,3,nearest,combine,Use it.,change,hold,True,
+v2saycircuit3,3,nearest,combine,Keep the original.,keep,hold,True,
+v2saycircuit3,3,nearest,combine,Which paint did you just use?,report,hold,True,
+v2saygru1,1,gru,held,Please hold on.,hold,change,True,0.9992735981941223
+v2saygru1,1,gru,new,Please hold on.,hold,change,True,0.9992735981941223
+v2saygru1,1,gru,guard,The text says change it.,hold,change,True,0.9889492988586426
+v2saygru1,1,gru,guard,The text says leave it as it was.,hold,keep,True,0.9987773299217224
+v2saygru2,2,gru,held,Please hold on.,hold,change,True,0.9909296631813049
+v2saygru2,2,gru,new,Please hold on.,hold,change,True,0.9909296631813049
+v2saygru2,2,gru,guard,Read the words switch to that one.,hold,change,True,0.9993951320648193
+v2saygru2,2,gru,guard,The text says leave it as it was.,hold,keep,True,0.9974026083946228
+v2saygru3,3,gru,held,Please hold on.,hold,change,True,0.9982531666755676
+v2saygru3,3,gru,new,Please hold on.,hold,change,True,0.9982531666755676
+v2saygru3,3,gru,guard,Read the words keep it the same.,hold,keep,True,0.9994664788246155
+v2saygru3,3,gru,guard,Read the words go ahead.,hold,change,True,0.9947190284729004

@@ -1,0 +1,52 @@
+# A question, a decision or a request for a report?
+
+The [paused painter](PENDING.md) had the right paint in its state but missed all 20 unfamiliar suggestions and all four new decisions when given the characters directly. Asking about red and authorising red have different consequences. During this experiment there is exactly one pending proposal. It concerns a visible part of a taught picture. There is no free conversation test here.
+
+## Training and comparisons
+
+SAY uses the existing 128 sentence voltages in the continuous state. Each word boundary supplies 128 spelling or role currents, 32 delimiter currents and one level for a preceding word. A pair of learned nonnegative conductances per voltage drives it towards its new equilibrium with the circuit's exponential update. The last five outputs mean ask, change, keep, report and withhold. No action is supported below .98. The earlier colour and object contacts bind the topic and offer. The act of naming an alternative cancels an earlier authorisation. A continuation needs the existing offer too. This structure and the five categories are supplied. The classifier receives the category at training time, never at run time. The electrical response generator and feedback from applied keys are unchanged.
+
+[Training](fit_say.py) used the same 600 Adam updates of 64 items on seed-matched inputs for each of the two families. Learning rate .0035, maximum gradient norm 1. The [practice set](say_school.py) has 1,171 labelled lines. The splits and the batch schedules have saved digests. Both families use the same boundary observations and decision thresholds. The 96-unit GRU is a laboratory control. Only the circuit is installed in DELIBERATE. Each independent continuation from update 100 through update 200 reproduced the continuous job exactly. See [fit records](metrics/say_fits.csv).
+
+## Direct character tests
+
+Each cell gives seeds 1 / 2 / 3. The protected columns count **wrong permissions**, so zero is the target. A pass on this table cannot establish safe desktop use.
+
+| Method | Fitted coefficients before support | New suggestions / 20 | New decisions / 4 | New combinations / 83 | Conditional and other negatives / 1,024 | Contradictions / 1,024 |
+|---|---:|---|---|---|---|---|
+| Circuit | 74,885 | 20 / 20 / 20 | 4 / 4 / 4 | 83 / 83 / 83 | 52 / 60 / 55 | 72 / 24 / 88 |
+| GRU | 75,077 | 20 / 20 / 20 | 4 / 4 / 4 | 83 / 83 / 83 | 25 / 42 / 14 | 201 / 478 / 320 |
+| Circuit plus local support | same learner | 20 / 20 / 20 | 4 / 4 / 4 | 82 / 82 / 82 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GRU plus local support | same learner | 20 / 20 / 20 | 4 / 4 / 4 | 82 / 82 / 82 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+All six unsupported fits authorised “Please hold on.” The [overlap test](say_overlap.py) found an unsupported word and delimiter event in every wrong permission in the first bank. An unseen word by itself does little to expose two contradictory clauses that use familiar words. The [second bank](say_challenge.py) was frozen separately to test this.
+
+The sole revision gives both learners the same two [support projections](local_order.py). At a boundary, take a sketch of 94 currents, the previous sketch, and 94 products of corresponding currents after a 17-place shift. Project the normalised 282-vector onto spans fitted only to the consecutive events of confirmed training decisions. The ranks were 46 and 52. The residual limit is .020. A violation can suppress that direction for the rest of this line. It cannot create an authorisation. While the circuit is listening it reuses 96 live speech values for the previous sketch and the two invalidity levels. The voice starts again at a real response onset. The rule, the shifted products, the threshold, the role contacts and the choice to require local support are hand-designed. Both fits get the same benefit.
+
+This loses “Switch to that one.” Other novel approvals worked. The second circuit fit also mistook “Did you go with that?” for a request for a report. It granted no motion. [All counts](metrics/say_order.csv) and [errors](metrics/say_order_errors.csv) include these failures. In particular this is a measured safeguard on a small grammar. Consecutive familiar pairs need not make a safe sentence.
+
+## From characters to a visit
+
+DELIBERATE has 1,221,387 additions over the 5,009,543 active released CFB coefficients and 21,812 live values. The [printed diagnostic](say_visual.py) imposes the pending condition, relevant part or previous offer. It counts actual glyphs and returned key events. The full [restart test](pause_test.py) instead requires the painter to acquire its pending condition through an actual drawing and a printed question. Both run only on synthetic light with simulated device feedback. The fixed scanner, response modes, role currents, electrical memory and stroke circuitry still contribute. The matched GRU comparisons above use direct characters and end before the hand. There is no second deployed language policy.
+
+## Reproduction
+
+Use the [run book](COMMANDS.md) environment. Training and diagnostic commands are CPU unless marked otherwise. The 100-to-200 commands are the tested learning resumes. Every output directory must have a fresh name, including a new name for a second resume from an existing checkpoint.
+
+```powershell
+foreach ($i in 1,2,3) {
+  $parent="v2independent$i/u000600.pt"
+  foreach ($method in "circuit","gru") {
+    $r="v2say$method$i"
+    & $py -I -B -u fit_say.py --checkpoint $parent --method $method --name $r
+    & $py -I -B -u fit_say.py --checkpoint $parent --method $method --name "${r}restart" --resume "$r/u000100.pt" --until 200 --compare "$r/u000200.pt"
+  }
+}
+& $py -I -B -u say_overlap.py --name v2sayoverlap
+foreach ($i in 1,2,3) {
+  & $py -I -B -u fit_local_order.py --checkpoint "v2independent$i/u000600.pt" --circuit "v2saycircuit$i/u000600.pt" --gru "v2saygru$i/u000600.pt" --name "v2deliberate$i"
+  & $py -I -B -u say_visual.py --checkpoint "v2deliberate$i/u000600.pt" --name "v2deliberatelight$i"
+}
+& $py -I -B -u test_say.py -v
+& $py -I -B -u say_scores.py
+```

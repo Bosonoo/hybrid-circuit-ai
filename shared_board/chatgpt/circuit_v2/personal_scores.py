@@ -27,6 +27,10 @@ def emit():
     pause_scores.emit()
     import steady_scores
     steady_scores.emit()
+    import say_scores
+    say_scores.emit()
+    import return_scores
+    return_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

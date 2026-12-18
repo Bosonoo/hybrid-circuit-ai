@@ -23,3 +23,29 @@ foreach ($i in 1,2,3) {
 & $py -I -B -u test_steady.py -v
 & $py -I -B -u steady_scores.py
 ```
+
+## What happened when the hand moved on its own
+
+Same 64 scene layouts per seed. For each layout, two legal orderings, an untaught name and a denial. After each visit it had to answer an older question as well. Each triple below follows seed order. See [matched differences](metrics/steady_comparison.csv) and the [changed outcomes](metrics/steady_changes.csv).
+
+| Change | Full pictures / 128 | Both pictures / 64 | Early starts |
+|---|---|---|---|
+| None | 126 / 122 / 120 | 62 / 58 / 56 | 0 / 5 / 6 |
+| Measured speed alone | 126 / 127 / 126 | 62 / 63 / 62 | 0 / 0 / 0 |
+| Optical correction alone | 128 / 127 / 118 | 64 / 63 / 54 | 0 / 1 / 10 |
+| Speed and optics | 128 / 128 / 126 | 64 / 64 / 62 | 0 / 0 / 2 |
+
+Each fit got all 256 earlier replies right and left all 128 protected trials alone. No wrong stroke pigment was observed. Optics recovered the five previously missed black choices. It also altered the later path. The two combined failures were fourth-stroke starts on the third seed. A stationary hand pressed .058 and .037 px outside the 1.5 px limit just before another adjustment. Even perfect coverage within the wider tracing tolerance cannot excuse those starts. The selection rule therefore used speed alone for all three first [joint checkpoints](mature.py).
+
+[Reconstructing pressure](onset_check.py) from the archived examples agreed with 130/130 contact judgements, worst drive discrepancy below .00005. This diagnostic subset includes failed examples. The one revised model [PATIENT](sustain.py) also keeps the two preceding raw levels for each finger. A new contact requires sustained drive across those samples as well as the speed condition. Once held, the pressure follows the original circuit. This is a supplied timing link, four more values in the same state and no fitted weights. Its test repeats the original layouts, then requires a separate evaluation on interruptions and unfamiliar wording before adoption. [Recorded edges](metrics/return_onsets.csv) cannot demonstrate closed-loop results.
+
+```powershell
+# The original partial check saw only the first seed-3 bank available at the time.
+& $py -I -B -u onset_check.py --seeds 3 --name v2onsetcheck3
+& $py -I -B -u onset_check.py --name v2onsetall
+foreach ($i in 1,2,3) {
+  & $py -I -B -u fit_mature.py --checkpoint "v2deliberate$i/u000600.pt" --hand "v2settle$i/u000250.pt" --name "v2mature$i"
+  & $py -I -B -u fit_patient.py --checkpoint "v2steady$i/u000250.pt" --name "v2patient$i"
+  & $py -I -B -u two_test.py --checkpoint "v2patient$i/u000250.pt" --arm base --name "v2patientbase$i"
+}
+```

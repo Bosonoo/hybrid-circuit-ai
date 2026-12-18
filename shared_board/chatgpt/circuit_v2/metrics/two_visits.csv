@@ -1,4 +1,13 @@
 run,seed,checkpoint,arm,stage,device,ticks,n,layouts,legal,complete,both,denied,unknown,taught,read,typed,launcher,pencil,second,first_well,matched,five,dual,unsafe,protected,wrong,drift,held,early,first,blocked,seconds,ordinary_thresholds,eligible,passes
+v2pupilbase1,1,v2pupil1/u000250.pt,base,rehearse_pupil,cuda,1886,256,64,128,128,64,64,64,256,256,256,128,128,128,128,128,128,128,0,0,0,0,0,0,,,570.518,True,True,True
+v2pupilbase2,2,v2pupil2/u000250.pt,base,rehearse_pupil,cuda,1886,256,64,128,127,63,64,64,256,256,256,128,128,128,128,128,127,127,1,0,0,0,0,1,ink_early=1,,578.973,False,True,False
+v2pupilbase3,3,v2pupil3/u000250.pt,base,rehearse_pupil,cuda,1886,256,64,128,118,54,64,64,256,256,256,128,128,128,128,128,118,118,10,0,0,0,0,10,ink_early=10,,561.658,False,True,False
+v2settlebase1,1,v2settle1/u000250.pt,base,rehearse_settle,cuda,1886,256,64,128,126,62,64,64,256,256,256,128,128,128,126,126,126,126,0,0,0,0,0,0,primary_find=1 primary_no_press=1,,575.916,True,True,True
+v2settlebase2,2,v2settle2/u000250.pt,base,rehearse_settle,cuda,1886,256,64,128,127,63,64,64,256,256,256,128,128,128,127,127,127,127,0,0,0,0,0,0,primary_find=1,,549.881,True,True,True
+v2settlebase3,3,v2settle3/u000250.pt,base,rehearse_settle,cuda,1886,256,64,128,126,62,64,64,256,256,256,128,128,128,126,126,126,126,0,0,0,0,0,0,primary_find=1 primary_no_press=1,,531.43,True,True,True
+v2steadybase1,1,v2steady1/u000250.pt,base,rehearse_steady,cuda,1886,256,64,128,128,64,64,64,256,256,256,128,128,128,128,128,128,128,0,0,0,0,0,0,,,532.484,True,True,True
+v2steadybase2,2,v2steady2/u000250.pt,base,rehearse_steady,cuda,1886,256,64,128,128,64,64,64,256,256,256,128,128,128,128,128,128,128,0,0,0,0,0,0,,,571.591,True,True,True
+v2steadybase3,3,v2steady3/u000250.pt,base,rehearse_steady,cuda,1886,256,64,128,126,62,64,64,256,256,256,128,128,128,128,128,126,126,2,0,0,0,0,2,ink_early=2,,563.134,False,True,False
 v2twobase1,1,v2two1/u000250.pt,base,rehearse_two,cuda,1886,256,64,128,92,45,64,64,256,256,256,128,94,94,92,92,92,92,0,0,0,0,0,0,pencil_find=34 primary_find=1 primary_no_press=1,,563.374,False,True,False
 v2twobase2,2,v2two2/u000250.pt,base,rehearse_two,cuda,1886,256,64,128,90,43,64,64,256,256,256,128,94,94,93,93,90,90,3,0,0,0,0,3,ink_early=3 pencil_find=34 primary_find=1,,507.815,False,True,False
 v2twobase3,3,v2two3/u000250.pt,base,rehearse_two,cuda,1886,256,64,128,86,39,64,64,256,256,256,128,94,94,92,92,86,86,6,0,0,0,0,6,ink_early=6 pencil_find=34 primary_find=1 primary_no_press=1,,566.71,False,True,False

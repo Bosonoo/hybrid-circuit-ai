@@ -1,0 +1,7 @@
+run,stage,kind,n,unseen,new_pair,misses
+v2sayoverlap,held,change,3,0,0,[]
+v2sayoverlap,held,keep,3,0,0,[]
+v2sayoverlap,new,change,2,0,0,[]
+v2sayoverlap,new,keep,2,0,0,[]
+v2sayoverlap,combine,change,17,0,1,['Switch to that one.']
+v2sayoverlap,combine,keep,18,0,0,[]

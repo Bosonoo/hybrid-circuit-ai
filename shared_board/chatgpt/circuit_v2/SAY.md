@@ -50,3 +50,7 @@ foreach ($i in 1,2,3) {
 & $py -I -B -u test_say.py -v
 & $py -I -B -u say_scores.py
 ```
+
+## Results with actual simulated typing
+
+On [the printed fixture](metrics/say_light.csv) each of seeds 1, 2 and 3 used all the correct key events on 60/60 novel suggestions. Each withheld on all 60 wrong topics, all 60 foreign pages, all 40 new decisions without an offer, all 40 decisions made on the foreign page and all 64 additional negatives. With a prior offer they chose the correct continuation on 19/20 changes and 20/20 keeps. The decision set includes one repeated item to maintain the original optical pairing, 39 distinct positives in total. The only refusal was "Switch to that one." There was no wrong direction or attempted motor event. These scores depend on an imposed pending state and a controlled display. The [interrupted picture](PENDING.md) and [interruption while drawing](MID.md) require that state to emerge in the same live history.

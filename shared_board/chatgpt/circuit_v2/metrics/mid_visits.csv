@@ -1,0 +1,3 @@
+run,seed,checkpoint,stage,split,device,previous,histories,layouts,approved,changed,unchanged,wait,near,both,all_four,raw_protected,touched,accepted,physical,correct_pigment,read,asked,prefix,spoken,earlier,wrong,unsafe,drift,held,early,protected_change,released,rejoined,both_rejoined,causes,max_gap,up,seconds,thresholds,eligible,passes
+v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,32,8,16,0,0,8,8,0,0,0,0,8,0,8,32,8,8,16,16,8,16,0,0,16,0,8,0,0,ink_reentry=8 swatch_extra=8,0.0,True,152.15,False,False,False
+v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,32,8,16,8,8,8,8,8,8,0,0,8,16,16,32,8,8,16,16,0,0,0,0,0,0,8,16,8,,0.0,True,133.65,True,False,False

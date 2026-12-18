@@ -1,0 +1,5 @@
+task,split,seed,device,parent,trial,eligible,thresholds,arm,n,before,after,gained,lost,unsafe_before,unsafe_after,new_unsafe
+join,check,1,cuda,v2midmature1checkjoin,v2midrejoin1checkjoin,False,True,change,8,0,8,8,0,8,0,0
+join,check,1,cuda,v2midmature1checkjoin,v2midrejoin1checkjoin,False,True,original,8,0,8,8,0,8,0,0
+join,check,1,cuda,v2midmature1checkjoin,v2midrejoin1checkjoin,False,True,wait,8,8,8,0,0,0,0,0
+join,check,1,cuda,v2midmature1checkjoin,v2midrejoin1checkjoin,False,True,near,8,8,8,0,0,0,0,0

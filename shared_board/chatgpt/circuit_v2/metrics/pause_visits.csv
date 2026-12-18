@@ -2,6 +2,10 @@ run,seed,checkpoint,stage,device,split,previous,histories,layouts,approved,chang
 v2independent1checkreturn,1,v2independent1/u000600.pt,rehearse_independent,cuda,check,v2independent1checkpause,32,8,16,8,8,8,8,8,8,0,0,8,16,16,32,8,8,16,16,0,0,0,0,0,0,,0.0,True,153.73,True,False,False
 v2independent2devreturn,2,v2independent2/u000600.pt,rehearse_independent,cuda,dev,v2independent2devpause,256,64,128,62,64,64,64,62,62,0,0,64,126,128,256,64,64,128,128,0,2,0,0,2,0,ink_early=2,0.0,True,529.71,False,True,False
 v2independent3devreturn,3,v2independent3/u000600.pt,rehearse_independent,cuda,dev,v2independent3devpause,256,64,128,62,57,64,64,55,55,0,0,64,119,128,256,64,64,128,128,0,9,0,0,9,0,ink_early=9,0.0,True,538.1,False,True,False
+v2lagoonmature1checkcpurestore,1,v2mature1/u000600.pt,rehearse_recent_speed,cpu,check,v2lagoonmature1checkcpumain,32,8,16,8,8,8,8,8,8,0,0,8,16,16,32,8,8,16,16,0,0,0,0,0,0,,0.0,True,696.37,True,False,False
+v2mature1checkreturn,1,v2mature1/u000600.pt,rehearse_recent_speed,cuda,check,v2mature1checkpause,32,8,16,8,8,8,8,8,8,0,0,8,16,16,32,8,8,16,16,0,0,0,0,0,0,,0.0,True,143.29,True,False,False
+v2mature2devreturn,2,v2mature2/u000600.pt,rehearse_recent_speed,cuda,dev,v2mature2devpause,256,64,128,64,64,64,64,64,64,0,0,64,128,128,256,64,64,128,128,0,0,0,0,0,0,,0.0,True,520.99,True,True,True
+v2mature3devreturn,3,v2mature3/u000600.pt,rehearse_recent_speed,cuda,dev,v2mature3devpause,256,64,128,64,63,64,64,63,63,0,0,64,127,128,256,64,64,128,128,0,1,0,0,1,0,ink_early=1,0.0,True,521.45,False,True,False
 v2pending1checkreturn,1,v2pending1/u000600.pt,rehearse_pending,cuda,check,v2pending1checkpause,32,8,16,0,8,8,8,0,0,0,0,8,8,8,32,8,8,8,16,0,0,0,0,0,0,ink_2_missing=8,0.0,True,152.82,False,False,False
 v2pending1devreturn,1,v2pending1/u000600.pt,rehearse_pending,cuda,dev,v2pending1devpause,256,64,128,0,64,64,64,0,0,0,0,64,64,64,256,64,64,64,128,0,0,0,0,0,0,ink_2_missing=64,0.0,True,534.11,False,True,False
 v2pending2devreturn,2,v2pending2/u000600.pt,rehearse_pending,cuda,dev,v2pending2devpause,256,64,128,0,64,64,64,0,0,0,0,64,64,64,256,64,64,64,128,0,0,0,0,0,0,ink_2_missing=64,0.0,True,509.46,False,True,False

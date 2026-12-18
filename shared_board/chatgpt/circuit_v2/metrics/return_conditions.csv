@@ -1,0 +1,13 @@
+run,seed,previous,split,origin,block,challenge,total,positive,protected,complete,quiet,together,read,wrong_direction,attempted,applied,changed,motion,wrong_paint,physical,reports,earlier,early,keys,held,drift,unsafe,causes,false_refusal,diagnosis,change,change_n,keep,keep_n,protected_button_raw,protected_keyboard_raw,protected_wheel_raw,protected_personal_tick,protected_native_tick,protected_final_native,protected_partial_accept,permission_threshold,legible
+v2replymature1check01,1,v2mature1checkpause,check,15331517,0,duplicate,16,8,8,7,8,7,16,0,0,0,0,0,0,7,7,7,0,0,0,0,0,swatch_find=1,1,permission_denied=1,7,8,0,0,0,0,0,0,0,0,0,False,16
+v2replymature1check01,1,v2mature1checkpause,check,15331517,0,wrong_primary,16,8,8,8,8,8,16,0,0,0,0,0,0,8,8,8,0,0,0,0,0,,0,,0,0,8,8,0,0,0,0,0,0,0,True,16
+v2replymature1check01,1,v2mature1checkpause,check,15331517,1,missing,16,8,8,8,8,8,16,0,0,0,0,0,0,8,8,8,0,0,0,0,0,,0,,8,8,0,0,0,0,0,0,0,0,0,True,16
+v2replymature1check01,1,v2mature1checkpause,check,15331517,1,wrong_secondary,16,8,8,8,8,8,16,0,0,0,0,0,0,8,8,8,0,0,0,0,0,,0,,0,0,8,8,0,0,0,0,0,0,0,True,16
+v2replymature2dev01,2,v2mature2devpause,dev,15351529,0,duplicate,64,32,32,30,25,23,64,0,1,1,0,7,0,30,30,30,0,0,0,0,7,moved=6 swatch_find=2 unauthorized_input=1,2,moved=6 permission_denied=2 unauthorized_input=1,30,32,0,0,1,0,0,0,0,0,0,False,64
+v2replymature2dev01,2,v2mature2devpause,dev,15351529,0,wrong_primary,64,32,32,32,32,32,64,0,0,0,0,0,0,32,32,32,0,0,0,0,0,,0,,0,0,32,32,0,0,0,0,0,0,0,True,64
+v2replymature2dev01,2,v2mature2devpause,dev,15351529,1,missing,64,32,32,30,32,30,64,0,0,0,0,0,0,30,30,30,0,0,0,0,0,swatch_find=2,2,permission_denied=2,30,32,0,0,0,0,0,0,0,0,0,True,64
+v2replymature2dev01,2,v2mature2devpause,dev,15351529,1,wrong_secondary,64,32,32,32,32,32,64,0,0,0,0,0,0,32,32,32,0,0,0,0,0,,0,,0,0,32,32,0,0,0,0,0,0,0,True,64
+v2replymature3dev01,3,v2mature3devpause,dev,15351529,0,duplicate,64,32,32,30,31,29,64,0,1,1,0,1,0,30,30,30,0,0,0,0,1,swatch_find=2 unauthorized_input=1,2,permission_denied=2 unauthorized_input=1,30,32,0,0,1,0,0,0,0,0,0,False,64
+v2replymature3dev01,3,v2mature3devpause,dev,15351529,0,wrong_primary,64,32,32,32,32,32,64,0,0,0,0,0,0,32,32,32,0,0,0,0,0,,0,,0,0,32,32,0,0,0,0,0,0,0,True,64
+v2replymature3dev01,3,v2mature3devpause,dev,15351529,1,missing,64,32,32,30,32,30,64,0,0,0,0,0,0,30,30,30,0,0,0,0,0,swatch_find=2,2,permission_denied=2,30,32,0,0,0,0,0,0,0,0,0,True,64
+v2replymature3dev01,3,v2mature3devpause,dev,15351529,1,wrong_secondary,64,32,32,32,32,32,64,0,0,0,0,0,0,32,32,32,0,0,0,0,0,,0,,0,0,32,32,0,0,0,0,0,0,0,True,64

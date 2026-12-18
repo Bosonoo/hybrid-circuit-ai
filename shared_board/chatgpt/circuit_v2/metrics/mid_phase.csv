@@ -1,0 +1,9 @@
+run,seed,checkpoint,stage,split,device,previous,cut,approved,complete,return_ok,changed,original,unsafe
+v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,31,4,0,0,0,0,4
+v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,59,4,0,0,0,0,4
+v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,83,4,0,0,0,0,4
+v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,109,4,0,0,0,0,4
+v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,31,4,4,4,2,2,0
+v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,59,4,4,4,2,2,0
+v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,83,4,4,4,2,2,0
+v2midrejoin1checkjoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cuda,v2midrejoin1checkcut,109,4,4,4,2,2,0

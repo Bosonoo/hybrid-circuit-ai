@@ -1,4 +1,10 @@
 run,seed,checkpoint,arm,stage,device,ticks,n,layouts,legal,complete,both,denied,unknown,taught,read,typed,launcher,pencil,second,first_well,matched,five,dual,unsafe,protected,wrong,drift,held,early,first,blocked,seconds,ordinary_thresholds,eligible,passes
+v2maturebase1,1,v2mature1/u000600.pt,base,rehearse_recent_speed,cuda,1886,256,64,128,126,62,64,64,256,256,256,128,128,128,126,126,126,126,0,0,0,0,0,0,primary_find=1 primary_no_press=1,,591.308,True,True,True
+v2maturebase2,2,v2mature2/u000600.pt,base,rehearse_recent_speed,cuda,1886,256,64,128,127,63,64,64,256,256,256,128,128,128,127,127,127,127,0,0,0,0,0,0,primary_find=1,,603.624,True,True,True
+v2maturebase3,3,v2mature3/u000600.pt,base,rehearse_recent_speed,cuda,1886,256,64,128,126,62,64,64,256,256,256,128,128,128,126,126,126,126,0,0,0,0,0,0,primary_find=1 primary_no_press=1,,595.976,True,True,True
+v2patientbase1,1,v2patient1/u000250.pt,base,rehearse_patient,cuda,1886,256,64,128,128,64,64,64,256,256,256,128,128,128,128,128,128,128,0,0,0,0,0,0,,,575.326,True,True,True
+v2patientbase2,2,v2patient2/u000250.pt,base,rehearse_patient,cuda,1886,256,64,128,128,64,64,64,256,256,256,128,128,128,128,128,128,128,0,0,0,0,0,0,,,559.298,True,True,True
+v2patientbase3,3,v2patient3/u000250.pt,base,rehearse_patient,cuda,1886,256,64,128,127,63,64,64,256,256,256,128,128,128,128,128,127,127,1,0,0,0,0,1,ink_early=1,,558.215,False,True,False
 v2pupilbase1,1,v2pupil1/u000250.pt,base,rehearse_pupil,cuda,1886,256,64,128,128,64,64,64,256,256,256,128,128,128,128,128,128,128,0,0,0,0,0,0,,,570.518,True,True,True
 v2pupilbase2,2,v2pupil2/u000250.pt,base,rehearse_pupil,cuda,1886,256,64,128,127,63,64,64,256,256,256,128,128,128,128,128,127,127,1,0,0,0,0,1,ink_early=1,,578.973,False,True,False
 v2pupilbase3,3,v2pupil3/u000250.pt,base,rehearse_pupil,cuda,1886,256,64,128,118,54,64,64,256,256,256,128,128,128,128,128,118,118,10,0,0,0,0,10,ink_early=10,,561.658,False,True,False

@@ -16,6 +16,15 @@ def architecture(stage):
     if stage in ("rehearse_patient","rehearse_brush"):
         from sustain import Patient,Brush
         return Patient if stage=="rehearse_patient" else Brush
+    if stage=="rehearse_unique":
+        from unique_light import Unique
+        return Unique
+    if stage=="rehearse_lead":
+        from lead import Lead
+        return Lead
+    if stage in ("rehearse_rejoin","rehearse_erased"):
+        from rejoin import Rejoin,Erased
+        return Rejoin if stage=="rehearse_rejoin" else Erased
     if stage in ("rehearse_mature","rehearse_recent_speed"):
         from mature import Mature,RecentSpeed
         return Mature if stage=="rehearse_mature" else RecentSpeed

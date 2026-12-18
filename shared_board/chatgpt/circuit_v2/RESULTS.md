@@ -1,8 +1,15 @@
 # Circuit V2 development results
 
-The local build can move accurately and answer a small printed dialogue by typing. **Keep it off a real desktop.** When a control stays visible after the requested action, the first combined policy often keeps clicking. Other failures include dragging too long, moving after text and reading unfamiliar type. Development panels are reused for diagnosis. No sealed scores or human comparisons.
+The local build can draw a two-colour house, ask a printed question by typing, keep a new association through a restart and resume a stroke on controlled screens. **Keep it off a real desktop.** A duplicate paint option elicited an unsafe press, and visually correct pictures can hide early pressure. These are simulator development results. There are no sealed scores or human comparisons.
 
 Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
+
+## Which results go together
+
+MATURE is the reference for integrated visits. It finished 126 / 127 / 126 out of 128 ordinary two-paint requests, with both orders correct on 62 / 63 / 62 of 64 layouts and every protected case quiet. It missed a primary paint in five cases. On the harder [permission and timing tests](INHIBITION.md), two fits pressed between duplicate colours in the first bank. Both failed the safety requirement even though neither changed the canvas. The proposed safety checks are separately measured.
+
+- [Two restarts](LAGOON.md) on MATURE, first fit only. It stored a new colour after a correction and 32 further lessons. The same visible command applied either a teal or a green wall according to that history. All 16 approved continuations finished and all 16 protected continuations left the picture alone. The circuit typed the earlier favourite and reported the actual door colour in every approved case. Four distinct layouts. Larger banks and exchange controls are separate.
+- [Interrupting the pencil](MID.md) failed completely on that same model when interrupted **during** the first stroke. For eight initial layouts, MATURE finished 0/16 approvals. REJOIN, with four extra state values, got 16/16 and both left all 16 protected continuations alone. See the [matched rows](metrics/rejoin_pairs.csv). One engineering check does not qualify a checkpoint.
 
 ## Questions and decisions
 

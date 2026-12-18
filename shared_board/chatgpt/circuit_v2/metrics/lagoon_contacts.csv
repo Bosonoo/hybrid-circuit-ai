@@ -1,0 +1,10 @@
+run,study,mode,origin,seed,stage,device,checkpoint,split,seconds,step,remaining,n,count,total,right,first,old,wrong,missing,both,second
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,0,0,8,1,8,8,8,,0,0,8,
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,1,0,8,2,16,16,8,,0,0,8,8
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,2,0,8,2,16,16,8,0,0,0,8,8
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,3,1,8,3,24,24,8,0,0,0,8,8
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,10,8,8,10,80,80,8,0,0,0,8,8
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,18,16,8,18,144,144,8,0,0,0,8,8
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,26,24,8,26,208,208,8,0,0,0,8,8
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,34,32,8,34,272,272,8,0,0,0,8,8
+v2lagoonmature1checkcputeach,v2lagoonmature1checkcputeach,teach,15811653,1,rehearse_recent_speed,cpu,v2mature1/u000600.pt,check,290.2412,35,32,8,34,272,272,8,0,0,0,8,8

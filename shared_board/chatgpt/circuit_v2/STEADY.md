@@ -49,3 +49,7 @@ foreach ($i in 1,2,3) {
   & $py -I -B -u two_test.py --checkpoint "v2patient$i/u000250.pt" --arm base --name "v2patientbase$i"
 }
 ```
+
+## A delayed press still failed
+
+PATIENT finished 128 / 128 / 127 of 128 and 64 / 64 / 63 of the 64 paired layouts in both directions. Protected histories, original reading, physical replies, button release and actual pigments all passed. One premature contact remains. In the first bank on fit 3, request 55 ("Draw a black entry on a white hall."), pressure rose to .665 while the hand made a .903-pixel correction on the very same step. It ended within .637 px of the target but violated the two preceding checks. Waiting for longer pressure changed the earlier strokes and the subsequent hand trajectory, invalidating the prediction based on a fixed tape. This rules out the proposed BRUSH integration. No second change to that window. The [matched comparisons](metrics/return_comparison.csv) cover the same screens and prompts. MATURE remains the reference for [interruptions during a held stroke](MID.md).

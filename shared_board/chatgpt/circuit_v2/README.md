@@ -4,7 +4,7 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
-- [Results](RESULTS.md) and the [ledger](LEDGER.md) are the current record. See [question and decision training](SAY.md), [interruptions and restarts](PENDING.md), [settling before contact](STEADY.md), [two colours and reversed requests](TWO.md), [five-stroke houses](HOUSES.md), [learning from 32 competing lessons](KEEP.md), [order and consent](CHRONOLOGY.md) and [the simulated app](DESK.md). The earlier handoff describes an older revision.
+- [Results](RESULTS.md) and the [ledger](LEDGER.md) are the current record. See [a mid-stroke restart](MID.md), [using a new colour after two restarts](LAGOON.md), [ambiguous controls and movement](INHIBITION.md), [question and decision training](SAY.md), [interruptions and restarts](PENDING.md), [settling before contact](STEADY.md), [two colours and reversed requests](TWO.md), [five-stroke houses](HOUSES.md), [learning from 32 competing lessons](KEEP.md), [order and consent](CHRONOLOGY.md) and [the simulated app](DESK.md). The earlier handoff describes an older revision.
 
 - [The frozen protocol](PROTOCOL.md) lists the three branch tips, decision tests, budgets and numerical gates.
 - [The ledger](LEDGER.md) records predictions, failed attempts and changes with the measured times.

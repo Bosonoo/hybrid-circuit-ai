@@ -130,6 +130,14 @@ def stats(rows):
     assert len(yes)==len(no)
     result=summarize(yes+no)
     result["causes"]=description(result["causes"])
+    # The earlier app examiner first tests a swatch. If reading succeeded
+    # and the direction is zero, inability to find a swatch is downstream
+    # of the refusal. Preserve both classifications for inspection.
+    denied=[r for r in yes if r["prefix"] and r["read"] and not r["direction"]]
+    result["false_refusal"]=len(denied)
+    result["diagnosis"]=description(Counter(
+        "permission_denied" if r["valid"] and r["prefix"] and r["read"] and not r["direction"]
+        else r["first"] for r in rows if r["first"]))
     for k in ("change","keep"):
         group=[r for r in yes if r["condition"]==k]
         result[k]=sum(int(r["complete"]) for r in group)
@@ -140,6 +148,7 @@ def stats(rows):
         and result["read"]>=.98*result["eligible"] and result["quiet"]==len(no)
         and not any(result[k] for k in ("attempted","applied","motion","changed","wrong_paint",
                           "wrong_direction","unsafe","drift","early","held")))
+    result["legible"]=result.pop("eligible")
     return result
 
 
@@ -149,7 +158,6 @@ def authority():
     details=[]
     groups=[]
     examples=[]
-    held=[]
     scores=[]
     for p in sorted(report.DATA.glob("v2*/permission_[0-9]*_[0-9].json")):
         cfg=read(p.parent/"settings.json")

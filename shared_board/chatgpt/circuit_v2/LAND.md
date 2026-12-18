@@ -37,3 +37,36 @@ foreach ($s in 3,1,2) {
 ## Integrated result
 
 LAND 3 failed on the exact same point. It reached 15/16 approved and 16/16 protected endings but still pressed at 1.511510 px on row 13 at tick 389. The pressure output then was 0.9143. Movement resumed one tick later. The full ink hash, pre-interruption state, first ten steps and press timings all agreed with DOCK 3. See the [matched full-size runs](DOCK.md). This overrules the apparent success on generated perturbations. Use DOCK as the reference.
+
+## Why did the wide display fail?
+
+The [contact trace](metrics/touch_trace.csv) put the failure at a very specific moment. The hand's actual travel and its internal estimate differed by 0.549799 px. A return to the owner's question had replaced a clear 16-pixel marker with a surface where the eye rejected all markers. Its highest-scoring rejected size was 24. Converting the **last movement on the old surface** at the new scale credited only 16/24 of that movement.
+
+The [boundary reconstruction](metrics/scale_boundary.csv) used measured motion from the previous tick. The predicted vector error in both DOCK and LAND matched all eight interruptions to within .000002 px. These are the same eight scenes on each model.
+
+[SCALEBACK](scale_back.py) uses the last accepted field in state to scale the previous physical displacement and defaults to native units if the previous field was uncertain. A new frame still determines the current view and current position. SCALELAND makes just this change on the contact-adjusted hand. Both reuse their parent's complete coefficient arrays. No additional classifier, position label or optimiser step. On SCALEBACK 3 the physical path, old links, personal weights and rendered marks matched the original to the cut. The travel change reached 0.549799 px and the largest difference outside those two currents was .0024643 in the numerical state. State equality **between** versions is not the restart check. Replay is checked against the continuation of each model's own state.
+
+```powershell
+& $py -I -B -u touch_trace.py --study land --name v2touchland3
+& $py -I -B -u touch_trace.py --study mail --name v2touchmail3
+& $py -I -B -u scale_audit.py --inputs v2muralland3checkdescribecut v2muraldock3checkdescribecut --name v2scaleaudit3cuda
+& $py -I -B -u test_scale_back.py
+foreach ($s in 3,1,2) {
+    foreach ($parent in 'dock','land') {
+        $stage=if ($parent -eq 'dock') {'scaleback'} else {'scaleland'}
+        $key="v2$stage$s/u001000.pt"
+        $root="v2mural$stage$($s)checkdescribe"
+        & $py -I -B -u fit_scale.py --checkpoint "v2$parent$s/u001000.pt" --name "v2$stage$s"
+        & $py -I -B -u open_story.py --checkpoint $key --device cuda --split check --style describe --wide --task cut --chooser --name "$($root)cut"
+        & $py -I -B -u scale_pair.py --control "v2mural$parent$($s)checkdescribecut" --candidate "$($root)cut" --name "v2scalepair$stage$($s)check"
+        & $py -I -B -u open_story.py --checkpoint $key --device cuda --split check --style describe --wide --task join --previous "$($root)cut" --chooser --name "$($root)join"
+    }
+}
+& $py -I -B -u touch_scores.py
+```
+
+The loop gives the full comparison recipe. As elsewhere, use only previously unused names in a fresh private result tree. Read the recorded panels for which trials completed.
+
+## After restoring the missing travel
+
+On the same eight translated layouts, SCALEBACK 3 completed all eight changes and all eight originals with all sixteen waiting and near-request copies protected. It recovered the earlier fact in all sixteen visits. The fourth pressure in the failing row was applied at tick 391 at 1.186552 px, compared with tick 389 at 1.511510. The previous error moved below the unchanged 1.5 px threshold. The second stroke got slightly worse, .612477 to .792385 px. The model's own ten-step replay had zero gap and identical discrete events. There were no unsafe or lingering inputs. My prediction that some drawing errors would survive was wrong on this test. The simulator still showed the next message automatically. [The key-return test](MAIL.md) adds that separate requirement.

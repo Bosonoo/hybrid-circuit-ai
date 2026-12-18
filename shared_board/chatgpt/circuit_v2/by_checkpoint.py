@@ -8,7 +8,7 @@ import report
 
 STAGES=("phrase","quietink","mirror","scribe","scriber","contacttime","reflect",
         "backoff","credible","width","distinguish","related","arrive","open","compare","hinge","seam","dial","dock",
-        "mail","land","quill","nib","visor")
+        "mail","land","quill","nib","visor","scaleback","scaleland","roundtrip","rest","relay")
 ROOT=Path(__file__).resolve().parent
 FIELDS=("original","unchanged","quiet","paused","reach","reply","copy","new_copy","new_reply",
         "large","interrupted","tool","reversal","time","verb","open","both","other","story","description","mural","focus","focus_visit",
@@ -100,7 +100,7 @@ def cells(tables):
         if r["split"]=="check" and r["arm"]=="standard":
             put(r,"return",r["selected"],int(r["n"])*2,"mail_panels",
                 r["unsafe"]=="0" and r["stuck"]=="0")
-            put(r,"return_visit",r["complete"],int(r["n"])*2,"mail_panels",r["passed"]=="True")
+            put(r,"return_visit",r["complete"],int(r["n"])*2,"mail_panels",r.get("full")=="True" if r.get("full") else r["passed"]=="True")
     for stage in ("quill","nib"):
         table=stage+"_panels"
         for r in tables.get(table,[]):
@@ -167,6 +167,7 @@ def document(out):
           "The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first column ends "
           "after Enter and release. The second also requires a completed painting and typed recall. "
           "Return requires a physical switch after the last mark. Round trip also requires two typed answers. "
+          "ROUNDTRIP uses a 1280 × 720 field. MAIL and VISOR here use the 128 × 128 field. "
           "The controls and protected cases are counted separately. An asterisk marks a failed gate."),
          ("Names across a picture and a cup",(25,26,27,28,29,30),
           "These are direct character questions, without keyboard or vision. Old is the twelve-answer "

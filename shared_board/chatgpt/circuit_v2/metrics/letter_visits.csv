@@ -1,0 +1,4 @@
+run,seed,checkpoint,sha256,n,train,held,ridge,upper,lower,seconds,own,own_immediate,own_late,forced_immediate,forced_late,wrong_identity
+v2letter1,1,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,504,379,125,0.001,AJKMERTL,aeioumns,621.8984708000207,0,0,0,0,0,125
+v2letter2,2,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,504,379,125,0.001,AJKMERTL,aeioumns,643.295385800011,0,0,0,0,0,125
+v2letter3,3,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,504,379,125,0.001,AJKMERTL,aeioumns,680.9466025999864,0,0,0,0,0,125

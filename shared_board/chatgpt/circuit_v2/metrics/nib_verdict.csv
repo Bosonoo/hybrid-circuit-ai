@@ -1,3 +1,4 @@
 run,seed,gain,passed,failed,lost
 v2nibtest1,1,0,True,[],[]
 v2nibtest2,2,7,False,[],"[6, 8]"
+v2nibtest3,3,0,True,[],[]

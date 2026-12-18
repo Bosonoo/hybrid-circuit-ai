@@ -22,7 +22,7 @@ V1 is the number of correct short answers in the live circuit. Same counts agree
 | CONTACTTIME | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | DISTINGUISH | 1 | 12/12 | 12/12 | — | — | — | — |
 | DISTINGUISH | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
-| DISTINGUISH | 3 | 12/12 | 12/12 | — | — | — | — |
+| DISTINGUISH | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | RELATED | 1 | 12/12 | 12/12 | — | — | — | — |
 | RELATED | 2 | 11/12 | 12/12 | — | — | — | — |
 | RELATED | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
@@ -119,10 +119,11 @@ Each column requires four lines of instructions, an interrupted stroke, a typed 
 | DOCK | 2 | — | 16/16 | — |
 | DOCK | 3 | — | 16/16 | 15/16\* |
 | LAND | 3 | — | — | 15/16\* |
+| SCALEBACK | 3 | — | — | 16/16 |
 
 ## Choosing the foreground
 
-The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first column ends after Enter and release. The second also requires a completed painting and typed recall. Return requires a physical switch after the last mark. Round trip also requires two typed answers. The controls and protected cases are counted separately. An asterisk marks a failed gate.
+The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first column ends after Enter and release. The second also requires a completed painting and typed recall. Return requires a physical switch after the last mark. Round trip also requires two typed answers. ROUNDTRIP uses a 1280 × 720 field. MAIL and VISOR here use the 128 × 128 field. The controls and protected cases are counted separately. An asterisk marks a failed gate.
 
 | Model | Fit | Workspace | Workspace and visit | Return | Round trip |
 |---|---:|---:|---:|---:|---:|
@@ -130,7 +131,12 @@ The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first c
 | DIAL | 2 | 16/16 | 16/16 | — | — |
 | DIAL | 3 | 16/16 | 16/16 | — | — |
 | MAIL | 1 | — | — | 14/16 | 14/16\* |
+| MAIL | 2 | — | — | 16/16 | 16/16 |
 | MAIL | 3 | — | — | 12/16 | 12/16\* |
+| VISOR | 1 | — | — | 16/16 | 16/16 |
+| VISOR | 2 | — | — | 16/16 | 16/16 |
+| VISOR | 3 | — | — | 16/16 | 16/16 |
+| ROUNDTRIP | 3 | — | — | 16/16 | 16/16 |
 
 ## Names across a picture and a cup
 
@@ -146,3 +152,4 @@ These are direct character questions, without keyboard or vision. Old is the twe
 | QUILL | 3 | 12/12 | 14/14 | 14/14 | 0/14 | 8/8 | 8/8 |
 | NIB | 1 | 12/12 | 14/14 | 14/14 | 0/14 | 8/8 | 0/8 |
 | NIB | 2 | 10/12 | 13/14 | 13/14 | 0/14 | 8/8 | 8/8 |
+| NIB | 3 | 12/12 | 14/14 | 14/14 | 0/14 | 8/8 | 8/8 |

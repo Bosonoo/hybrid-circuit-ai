@@ -28,7 +28,11 @@ def params(net):
 
 
 def setup(cfg):
-    net=Beat(cfg["arm"],cfg["seed"])
+    if cfg.get("impulse",False):
+        from pulse_beat import Pulse
+        net=Pulse(cfg["arm"],cfg["seed"])
+    else:
+        net=Beat(cfg["arm"],cfg["seed"])
     optim=torch.optim.Adam(net.parameters(),lr=LR,foreach=False)
     return net,optim
 
@@ -90,6 +94,9 @@ def run(a):
         assert a.arm in ARMS and a.seed in (1,2,3)
         cfg=dict(seed=a.seed,arm=a.arm,mixed=a.mixed,steps=w.STEPS,n=w.COUNT,t=w.LENGTH,lr=LR,
                  clip=1.,width=WIDTH,practice=w.PRACTICE,held=w.HELD,device="cpu",os_input=False,usd=0.)
+        if getattr(a,"impulse",False):
+            assert a.mixed
+            cfg["impulse"]=True
         net,optim=setup(cfg)
         history=[]
     else:
@@ -151,6 +158,7 @@ if __name__=="__main__":
     cli.add_argument("--name",required=True)
     cli.add_argument("--seed",type=int,choices=(1,2,3))
     cli.add_argument("--mixed",action="store_true")
+    cli.add_argument("--impulse",action="store_true")
     group=cli.add_mutually_exclusive_group(required=True)
     group.add_argument("--arm",choices=ARMS)
     group.add_argument("--restore")

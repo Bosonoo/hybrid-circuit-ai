@@ -1,0 +1,3 @@
+run,model,seed,checkpoint_parent,test,origin,fixed,proof,n,seconds,proposals,attempts,moved,path,buttons,keys,applied_keys,ready
+v2rest3,parent,3,v2dock3/u001000.pt,fixed,5620019,True,f20c511c5b62ee9f1f2ff960076ad65dde001b9afaa1b53607fcfb8d2aca034d,1000,643.4751484000008,1316,372,0,0.0,0,0,0,False
+v2rest3,parent,3,v2dock3/u001000.pt,free,5620019,False,f20c511c5b62ee9f1f2ff960076ad65dde001b9afaa1b53607fcfb8d2aca034d,1000,659.3466173000052,3328,372,372,4812.942600250244,0,0,0,False

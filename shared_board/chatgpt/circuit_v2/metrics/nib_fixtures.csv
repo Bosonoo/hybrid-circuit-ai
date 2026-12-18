@@ -47,3 +47,27 @@ v2nibtest2,2,fit,v2nib2/u000060.pt,7617e08e09f40a642b5cea16531f74b6d8b67220ffb90
 v2nibtest2,2,fit,v2nib2/u000060.pt,7617e08e09f40a642b5cea16531f74b6d8b67220ffb902f14912d9d64caac313,9,The ball is under the right cup.,True
 v2nibtest2,2,fit,v2nib2/u000060.pt,7617e08e09f40a642b5cea16531f74b6d8b67220ffb902f14912d9d64caac313,10,urul: 888666888444,True
 v2nibtest2,2,fit,v2nib2/u000060.pt,7617e08e09f40a642b5cea16531f74b6d8b67220ffb902f14912d9d64caac313,11,I don't know.,True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,0,Hello!,True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,1,"Okay, your dog's name is Rex.",True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,2,"Okay, your picture is a small left square going right.",True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,3,"Okay, the ball is under the left cup.",True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,4,Your dog's name is Rex.,True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,5,Your picture is a small left square going right: ruld: 666888444222,True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,6,"Okay, your picture is a big left square going right.",True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,7,Okay.,True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,8,Your picture is a big left square going right: ruld: 666666888888444444222222,True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,9,The ball is under the right cup.,True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,10,urul: 888666888444,True
+v2nibtest3,3,parent,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,11,I don't know.,True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,0,Hello!,True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,1,"Okay, your dog's name is Rex.",True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,2,"Okay, your picture is a small left square going right.",True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,3,"Okay, the ball is under the left cup.",True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,4,Your dog's name is Rex.,True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,5,Your picture is a small left square going right: ruld: 666888444222,True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,6,"Okay, your picture is a big left square going right.",True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,7,Okay.,True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,8,Your picture is a big left square going right: ruld: 666666888888444444222222,True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,9,The ball is under the right cup.,True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,10,urul: 888666888444,True
+v2nibtest3,3,fit,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,11,I don't know.,True

@@ -72,3 +72,9 @@ Use a quiet device for recorded scores and keep the 64-tick shared engineering c
 ```
 
 Check the short graph comparisons before running the endurance command. An invocation here does not indicate completion.
+
+## A wider field, measured separately
+
+The first 1280 × 720 QUIETINK run on fit 1 contains two 1,886-tick visits from the same earlier build. The [ordinary calculation](metrics/wall_replay.csv) and the accelerated one agreed at every step, zero maximum numerical error. The proposal used 15.301 ms at median, 17.422 at p95 and 18.528 at p99, with 6 over 20 ms and none over 40. The input starts when the simulated CPU raster is ready. The [wider interval](metrics/wall_latency.csv) from beginning to draw the scene to the end of application took 23.877 / 29.881 / 32.640 ms respectively, with 2,948 over 20 ms and one over 40. Rendering itself had p95 10.355 ms. These are batch-one timings on the local GPU. The simulator can miss a deadline despite the operation from raster to command meeting its p95 and p99 goals. Neither measurement includes Windows screen capture.
+
+The long paced command uses 128 × 128 simulated reaches, 125 frames per episode, warm-up excluded. It retains the complete circuit state throughout. The first scene has a target at power-on. Each later one has a quiet stretch. The low-contrast condition falls on one theme in this fixed test. Accuracy by theme comes from the independent pointer suite. The [reader](endurance_scores.py) checks every episode against the total and compares the first and last 120 episodes. The four-hour measurement has its own verdict.

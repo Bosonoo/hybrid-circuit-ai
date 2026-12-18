@@ -1,0 +1,17 @@
+run,stage,seed,controls,candidate,origin,n,same,actions,passed,other,peak,index,dx,dy,distance,remaining
+v2scalepairroundtrip3check,roundtrip,3,v2muralscaleback3checkdescribecut,v2muralroundtrip3checkdescribecut,15331517,8,True,True,True,0.0,0.0,0,0.0,0.0,0.0,0.0
+v2scalepairroundtrip3check,roundtrip,3,v2muralscaleback3checkdescribecut,v2muralroundtrip3checkdescribecut,15331517,8,True,True,True,0.0,0.0,1,0.0,0.0,0.0,0.0
+v2scalepairroundtrip3check,roundtrip,3,v2muralscaleback3checkdescribecut,v2muralroundtrip3checkdescribecut,15331517,8,True,True,True,0.0,0.0,2,0.0,0.0,0.0,0.0
+v2scalepairroundtrip3check,roundtrip,3,v2muralscaleback3checkdescribecut,v2muralroundtrip3checkdescribecut,15331517,8,True,True,True,0.0,0.0,3,0.0,0.0,0.0,0.0
+v2scalepairroundtrip3check,roundtrip,3,v2muralscaleback3checkdescribecut,v2muralroundtrip3checkdescribecut,15331517,8,True,True,True,0.0,0.0,4,0.0,0.0,0.0,0.0
+v2scalepairroundtrip3check,roundtrip,3,v2muralscaleback3checkdescribecut,v2muralroundtrip3checkdescribecut,15331517,8,True,True,True,0.0,0.0,5,0.0,0.0,0.0,0.0
+v2scalepairroundtrip3check,roundtrip,3,v2muralscaleback3checkdescribecut,v2muralroundtrip3checkdescribecut,15331517,8,True,True,True,0.0,0.0,6,0.0,0.0,0.0,0.0
+v2scalepairroundtrip3check,roundtrip,3,v2muralscaleback3checkdescribecut,v2muralroundtrip3checkdescribecut,15331517,8,True,True,True,0.0,0.0,7,0.0,0.0,0.0,0.0
+v2scalepairscaleback3check,scaleback,3,v2muraldock3checkdescribecut,v2muralscaleback3checkdescribecut,15331517,8,True,True,True,0.00246429443359375,0.0,0,0.35076904296875,0.009664535522460938,0.35090214014053345,0.0
+v2scalepairscaleback3check,scaleback,3,v2muraldock3checkdescribecut,v2muralscaleback3checkdescribecut,15331517,8,True,True,True,0.00246429443359375,0.0,1,0.46044921875,0.01409912109375,0.4606650173664093,0.0
+v2scalepairscaleback3check,scaleback,3,v2muraldock3checkdescribecut,v2muralscaleback3checkdescribecut,15331517,8,True,True,True,0.00246429443359375,0.0,2,-0.004840850830078125,0.35724925994873047,0.3572820723056793,0.0
+v2scalepairscaleback3check,scaleback,3,v2muraldock3checkdescribecut,v2muralscaleback3checkdescribecut,15331517,8,True,True,True,0.00246429443359375,0.0,3,-0.442779541015625,0.008209228515625,0.4428556561470032,0.0
+v2scalepairscaleback3check,scaleback,3,v2muraldock3checkdescribecut,v2muralscaleback3checkdescribecut,15331517,8,True,True,True,0.00246429443359375,0.0,4,0.0,0.0,0.0,0.0
+v2scalepairscaleback3check,scaleback,3,v2muraldock3checkdescribecut,v2muralscaleback3checkdescribecut,15331517,8,True,True,True,0.00246429443359375,0.0,5,0.5486259460449219,0.03589820861816406,0.5497991442680359,0.0
+v2scalepairscaleback3check,scaleback,3,v2muraldock3checkdescribecut,v2muralscaleback3checkdescribecut,15331517,8,True,True,True,0.00246429443359375,0.0,6,0.014446258544921875,0.37213134765625,0.3724116384983063,0.0
+v2scalepairscaleback3check,scaleback,3,v2muraldock3checkdescribecut,v2muralscaleback3checkdescribecut,15331517,8,True,True,True,0.00246429443359375,0.0,7,-0.44258689880371094,0.011454261839389801,0.44273510575294495,0.0

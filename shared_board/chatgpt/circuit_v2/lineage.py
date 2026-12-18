@@ -7,7 +7,7 @@ ORDER=("compare","open","arrive","related","distinguish","width","backoff","refl
 
 
 PARENT=dict(zip(ORDER,ORDER[1:]))
-PARENT.update(hinge="open",seam="compare",dial="compare",dock="dial",quill="dock",mail="dock",nib="dock",land="dock",visor="mail")
+PARENT.update(hinge="open",seam="compare",dial="compare",dock="dial",quill="dock",mail="dock",nib="dock",land="dock",visor="mail",rest="dock",relay="dock",voice="dock",scaleback="dock",scaleland="land",roundtrip="visor")
 
 
 def ancestor(record,last):

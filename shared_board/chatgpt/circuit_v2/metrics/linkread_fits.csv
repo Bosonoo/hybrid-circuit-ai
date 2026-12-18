@@ -1,0 +1,2 @@
+run,seed,checkpoint,sha256,source,solves,ridge,batch,sampler,added,columns,teacher,gap,elapsed,unique,ticks,penalty,positive,negative
+v2linkread1,1,v2linkread1/u001000.pt,0d7bed9a01b1eda88d895bcf46da60b8d70a0296cf92cc79731cb54b01031515,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,4,0.001,16,20400043,150102,24,eca9091c748565b1fa0704bad7c2dba4cc1b191756d5708a71c9b0cc907e870f,0.0,424.0372406206443,379,205684,0.011697102862428158,3972,201712

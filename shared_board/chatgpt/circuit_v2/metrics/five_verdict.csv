@@ -5,3 +5,6 @@ v2five1,1,nib,v2nib1/u000060.pt,95cd6e70bc6a860f2adccc370dbf04368b91bd6e704d8032
 v2five2,2,dock,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,[],[],2,2,False,25.89234350004699
 v2five2,2,quill,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,"[['corrected_describe', 'Oscar'], ['corrected_drawing', 'Oscar'], ['corrected_drawing', 'Rosie'], ['describe', 'Oscar'], ['drawing', 'Oscar']]","[['corrected_drawing', 'Oscar'], ['corrected_drawing', 'Rosie'], ['drawing', 'Oscar']]",5,7,False,20.942708600021433
 v2five2,2,nib,v2nib2/u000060.pt,7617e08e09f40a642b5cea16531f74b6d8b67220ffb902f14912d9d64caac313,[],[],6,7,False,19.68902910000179
+v2five3,3,dock,v2dock3/u001000.pt,95022b2bf359f3aa3892b16587a4343bfc06920d35565ef819df4abba058c2f9,[],[],10,10,True,28.42310119996546
+v2five3,3,quill,v2quill3/u000060.pt,819bd3e025a84efb9c59ae4d494b8c850a0c5dd4397884c79145cdf54e72f9b0,[],[],10,10,True,21.584946500021033
+v2five3,3,nib,v2nib3/u000060.pt,bb264755bf28bb89b42f0b4c4cb88dfdaad9ed8f5b1c62539bf83fbad30f0831,[],[],10,10,True,22.504101799975615

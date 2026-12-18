@@ -52,6 +52,7 @@ def emit():
             continue
         s=result["seed"]
         m=result["mixed"]
+        revision=bool(result.get("impulse",False))
         assert init.setdefault(s,result["start"])==result["start"]
         assert practice.setdefault((s,m),result["practice_proof"])==result["practice_proof"]
         replay=report.read(Path(f.name)/"replay.json")
@@ -60,7 +61,7 @@ def emit():
         assert [t["step"] for t in trajectory]==list(range(1,601))
         digest=hashlib.sha256(json.dumps([r["stimulus"] for r in trajectory],sort_keys=True).encode()).hexdigest()
         assert result["practice_proof"]==digest
-        meta=dict(run=f.name,**report.subset(result,"seed arm mixed checkpoint sha256"))
+        meta=dict(run=f.name,impulse=revision,**report.subset(result,"seed arm mixed checkpoint sha256"))
         fits.append(dict(**meta,**report.subset(result,
                 "parameters n t steps lr clip width start digest practice_proof first last elapsed seconds passed"),
                 replay=replay["gap"]))
@@ -76,7 +77,7 @@ def emit():
                 if label=="after" and not p0["clamp"] and not p0["reverse"]:
                     main.append(x)
         assert len(main)==5 and result["passed"]==all(t["passed"] for t in main)
-        key=(m,s,result["arm"])
+        key=(m,s,result["arm"],revision)
         assert key not in primary
         primary[key]=dict(**meta,**{k:sum(r[k] for r in main)
                       for k in ("n","a_within","b_within","both","a_exact","b_exact","familiar","short",

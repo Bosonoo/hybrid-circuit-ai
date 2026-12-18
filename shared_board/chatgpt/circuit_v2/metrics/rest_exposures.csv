@@ -1,0 +1,3 @@
+run,model,seed,checkpoint_parent,test,ms,n,moved,raw,distance
+v2rest3,parent,3,v2dock3/u001000.pt,fixed,80,1000,0,372,0.0
+v2rest3,parent,3,v2dock3/u001000.pt,free,80,1000,372,372,4812.942600250244

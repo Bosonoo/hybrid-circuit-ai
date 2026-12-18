@@ -105,3 +105,7 @@ foreach ($s in 2,1,3) {
 & $py -I -B quill_scores.py
 & $py -I -B five_scores.py
 ```
+
+## Did the revised writes preserve all earlier skills?
+
+No. On fits 1, 2 and 3 the familiar delayed scores went from 14, 6, 14 to 14, 13, 14 of 14. On the 12 original questions NIB retained 12, 10, 12 compared with 12, 11, 12. Fit 2 lost two previously correct answers even though the net change was only one. Fit 1 lost one of eight four-letter delayed answers. The transfer drawing failed on all eight histories for fit 1 on the parent and both changes. The corresponding other fits kept the eight drawings. On ten five-letter names NIB gave 10, 6, 10 before correction and 10, 7, 10 after. Both other fits were already at ceiling on those five-letter questions. All three fits still failed all 14 unfamiliar three-letter recalls. The narrower write adjustment changed interference in a way that depends on the base fit. Neither revision solves spelling a name the model has never practised.

@@ -853,6 +853,20 @@ def report():
 
     import beat_scores
     beat_scores.emit()
+    import pulse_scores
+    pulse_scores.emit()
+    import rest_scores
+    rest_scores.emit()
+    import relay_scores
+    relay_scores.emit()
+    import endurance_scores
+    endurance_scores.emit()
+    import voice_scores
+    voice_scores.emit()
+    import letter_scores
+    letter_scores.emit()
+    import touch_scores
+    touch_scores.emit()
     import five_scores
     five_scores.emit()
     import interval_scores

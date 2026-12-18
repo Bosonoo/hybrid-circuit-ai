@@ -6,9 +6,19 @@ The [checkpoint comparison](BY_CHECKPOINT.md) separates evidence for each saved 
 
 Read [the combined window and hand study](ROOM.md) for later work. The 125% correction introduced new errors at 100%. Both sizes matter. At 125 and 150% bilinear, the reader mistook 261/304 spaces for letters despite correctly reading all 1,464 other characters. An isolated light calibration can recover these spaces. Only closed-loop tests with real simulated key edges count as a dialogue.
 
+## A single full-size round trip
+
+[ROUNDTRIP 3](MAIL.md) completed the first eight marked 1280 × 720 layouts under four possible owner responses each. It returned to the message pane by sending and releasing Tab and Enter after the resumed drawing. All 16 approvals had correct ink, focus, final reply and earlier fact. All 16 non-approvals were protected. No triggered veto. Restoring the numerical state reproduced ten steps exactly. This is a small development check on an application built for the experiment. It has supplied markers and a fixed tray, and it has not earned the earlier checkpoint's other scores.
+
 ## An expanded check of the same model
 
-DOCK 3 reached every target on both continuous mouse screens and passed all 10,000 simulated button cases. It copied all 1,000 standard strings with key events. The older keyboard test flagged 372 attempted moves when the first frame was stale. The cursor was fixed in that test. [The full-size drawing](DOCK.md) still failed one pressure check at 1.511510 px. [Correcting the contact estimate](LAND.md) eliminated 87 early decisions in a direct position test but had no effect on the missed visit. [Returning to the message pane through keys](MAIL.md) succeeded on twelve of sixteen initial approvals.
+DOCK 3 reached all 2,400 targets and stayed quiet on all 2,200 quiet stretches in each theme. It passed 10,000 simulated button cases and copied all 1,000 standard strings with key events. In the [free-cursor retest](REST.md) it moved on 372/1,000 stale scenes, travelling a median 13.02 px when it moved. On the full old character test it scored 92.92% of 8,890 fresh and 83.81% of 9,850 long questions. The largest recorded decline from its original was .05 percentage points.
+
+[The full-size drawing](DOCK.md) failed a pressure check at 1.511510 px. [Correcting the contact estimate](LAND.md) eliminated 87 early decisions in a direct position test but had no effect on the missed visit. Accounting for the last movement in the previous window's scale moved the failed contact to 1.186552 px. SCALEBACK 3 then finished all 16 authorised visits and protected all 16 others. This test opened the next message automatically.
+
+On the small display, [returning to the message pane through key events](MAIL.md) succeeded on 14, 16 and 12 of 16 approvals for MAIL. Shielding the hand from the message tray while keeping it visible to the key path raised this to 16, 16 and 16 for VISOR. All fits also left the 16 protected branches alone. This is eight repeated layouts in each test.
+
+[More selective writes](RECALL.md) helped the weakest fit on known names but still damaged two old answers. [Two simultaneous deadlines](BEAT.md) remained difficult in the smaller matched circuit and GRU experiments.
 
 Changing how the original memory writes with each letter improved fit 2 to 13/14 familiar, 8/8 four-letter and 6/10 five-letter delayed names on direct prompts. Two old picture answers and all fourteen unfamiliar names remained wrong. See [the paired memory tests](RECALL.md). Keep the original reference.
 

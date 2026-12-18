@@ -22,6 +22,21 @@ def architecture(stage):
     if stage=="rehearse_land":
         from land import Land
         return Land
+    if stage in ("rehearse_scaleback","rehearse_scaleland"):
+        from scale_back import ScaleBack,ScaleLand
+        return ScaleBack if stage=="rehearse_scaleback" else ScaleLand
+    if stage=="rehearse_roundtrip":
+        from round_trip import RoundTrip
+        return RoundTrip
+    if stage=="rehearse_voice":
+        from voice import Voice
+        return Voice
+    if stage=="rehearse_relay":
+        from relay import Relay
+        return Relay
+    if stage=="rehearse_rest":
+        from rest_hand import Rest
+        return Rest
     if stage=="rehearse_visor":
         from visor import Visor
         return Visor

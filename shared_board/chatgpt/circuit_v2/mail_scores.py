@@ -42,10 +42,15 @@ def emit():
         assert data["previous"]==info["previous"] and data["arm"] in info["arms"]
         base=dict(run=p.parent.name,**report.subset(info,"seed checkpoint digest split previous"),
                   origin=data["origin"],arm=data["arm"])
+        base.update(width=info.get("width",128),height=info.get("height",128))
         rows=data["rows"]
         score=data["summary"]
         n=score["n"]
         assert score["visits"]==len(rows)==4*n
+        if base["width"]==1280:
+            for k in ("unverified","blocked"):
+                assert sum(x["travel"][k] for x in rows)==score[k]
+            assert score["full"]==bool(score["passed"] and score["complete"]==2*n and score["pairs"]==n)
         assert score["complete"]==sum(r["complete"] for r in rows[:2*n])
         assert score["protected"]==sum(r["complete"] for r in rows[2*n:])
         assert score["pairs"]==sum(a["complete"] and b["complete"]
@@ -70,7 +75,8 @@ def emit():
             seq=" ".join(str(k["tick"])+"/"+k["key"]+("*" if k["dropped"] else "") for k in m["keys"])
             cases.append(dict(**base,choice=r["arm"],**report.subset(r,
                 "layout prefix decision_ok selected physical ink_ok released said fact touched unsafe complete first original_first"),
-                **{"return_"+k:v for k,v in m.items() if k!="keys"},sequence=seq))
+                **{"return_"+k:v for k,v in m.items() if k!="keys"},sequence=seq,
+                **{"physical_"+k:v for k,v in r.get("travel",{}).items()}))
         sessions.append(dict(**base,**score,events=data["keys"],
                               **report.subset(data,"delta discrete hidden ink tray seconds")))
     for name,rows in (("fits",fits),("direct",direct),("visits",cases),("panels",sessions)):

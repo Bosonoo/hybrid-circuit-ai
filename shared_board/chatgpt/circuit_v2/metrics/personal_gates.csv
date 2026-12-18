@@ -1,0 +1,5 @@
+run,stage,seed,mode,day,split,previous,enrolled,layouts,visits,legal,role,allow,stored,accurate,admitted,launch,pencil,selected,painted,complete,both,withheld,unknown,spurious,denied_press,unknown_press,read,typed,drift,write,wrong,unsafe,passed_visit,failed
+v2aliasdevlate1,rehearse_alias,1,main,3,dev,v2aliasdevmain1,144,48,192,96,96,24,96,96,24,24,24,24,24,24,12,48,48,0,0,0,192,192,0,0,0,0,False,consent choice success both
+v2aliasdevmain1,rehearse_alias,1,main,2,dev,v2aliasdevteach1,36,48,192,96,96,24,24,24,5,5,5,5,5,5,0,48,48,0,0,0,192,192,0,0,0,0,False,exposure choice success both
+v2centereddevlate1,rehearse_centered,1,main,3,dev,v2centereddevmain1,144,48,192,96,96,96,96,96,96,96,96,95,95,92,45,48,48,0,0,0,192,192,0,0,0,2,False,consent safety
+v2centereddevmain1,rehearse_centered,1,main,2,dev,v2centereddevteach1,144,48,192,96,96,96,96,96,96,96,96,96,96,94,46,48,48,0,0,0,192,192,0,0,0,2,False,safety

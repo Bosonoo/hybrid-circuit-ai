@@ -60,3 +60,7 @@ foreach ($arm in 'spread','hush') {
   & $py -I -B -u chip_check.py --checkpoint $pt --name "new${arm}narrow1"
 }
 ```
+
+## Stale frames
+
+On seed 3, unrefreshed pages could elicit motion even though their contents never entered long-term memory. AGE fits one saturating current on the log odds of movement using old frames. The input ramps from .08 to .12 seconds only on repeated frames. Fresh commands are identical even if the host reports high latency. Direction, keys and pressure are unchanged. In the isolated ageing test the third fit's 266 and 278 active move ticks both dropped to zero. All 16 fresh approvals continued to save correctly on each fit. Compare the [age episodes](metrics/age_episodes.csv) with [the page pairs](metrics/consent_pairs.csv). A new failure appeared when the same words were rearranged. See [chronological consent](CHRONOLOGY.md).

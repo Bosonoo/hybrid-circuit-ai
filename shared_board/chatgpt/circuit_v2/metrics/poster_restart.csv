@@ -1,4 +1,7 @@
 run,seed,at,held,between,ticks,histories,events_exact,passed,max_gap
+v2fineresume1,1,680,0,80,488,160,True,True,0.0
+v2fineresume2,2,680,0,80,488,160,True,True,0.0
+v2fineresume3,3,680,0,79,488,160,True,True,0.0
 v2posterresume1,1,680,0,80,488,160,True,True,0.0
 v2posterresume2,2,680,0,80,488,160,True,True,0.0
 v2posterresume3,3,680,0,79,488,160,True,True,0.0

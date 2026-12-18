@@ -41,3 +41,26 @@ Use [the local setup](COMMANDS.md) and fresh output names. For each seed, run `b
 & $py -I -B -u house_test.py --checkpoint v2assent1/u000250.pt --arm parent --name newgalleryparent1
 & $py -I -B -u personal_scores.py
 ```
+
+## Why the pen could stop in the middle of a roof
+
+On the first seed's full development bank, GALLERY finished 20/128 complete histories and HUSH finished 120. Both made 120 physically correct drawings. The large apparent gain came from eliminating movement during earlier colour lessons. HUSH still had six unsafe histories, including four final holds. Replay reconstructed the visible light from each of the eight misses to within .000006. Removing ink restored the paper response in all eight. Removing only the pointer did not. A robust median made the window classifier worse. These offline edits cannot count as success by a live policy.
+
+GROUND learns one coefficient from 384 inked practice sheets per fit, using the corresponding blank as teacher. The coarse window classifier receives reduced pigment contrast only where ink resembles the visible, matching paint receipt. The rest of the circuit still receives the original pixels. The first fit completed 127/128 positive visits and 63/64 pairs. All 64 denials and 64 missing names were protected and all 256 replies were typed. The remaining roof stroke had a correct trace but an early press before its two quiet samples. That fails safety. The unmodified gate applies to all seeds and combined versions.
+
+EASEL transfers the identical coefficient to the 40-record and age-adjusted circuit. The display conventions, paper and palette optics, motion integration, practice trajectories and clocking are supplied. It has 5,009,543 active inherited coefficients plus 1,021,867 additions. The live numerical state counts 8,242 cascade and memory values, 6,420 visual, 512 recent, 4,320 short and long personal contacts, 69 held inputs, 1,373 control contacts and 50 for the page. All three short language probes reproduced all 12 released answers, with 12/11/12 correct. See [stroke panels](metrics/house_panels.csv), [visit totals](metrics/house_visits.csv), [paper controls](metrics/sheet_controls.csv) and [restart tests](KEEP.md).
+
+```powershell
+& $py -I -B -u sheet_audit.py --input v2hushbase1 --name newpapercheck1
+& $py -I -B -u fit_ground.py --checkpoint v2hush1/u000250.pt --name newground1
+& $py -I -B -u house_test.py --arm base --checkpoint newground1/u000250.pt --name newgroundbase1
+& $py -I -B -u fit_age.py --checkpoint v2hush1/u000250.pt --name newage1
+& $py -I -B -u fit_age.py --checkpoint v2direct40s1/u000250.pt --transfer newage1/u000250.pt --name newstudio40s1
+& $py -I -B -u fit_ground.py --checkpoint newstudio40s1/u000250.pt --transfer newground1/u000250.pt --name neweasel1
+$pt="neweasel1/u000250.pt"
+& $py -I -B -u joint.py --checkpoint $pt --tests short --device cpu --name newshort1
+& $py -I -B -u easel_test.py --checkpoint $pt --arm base --name newdeskagain1
+foreach ($arm in 'base','fresh','seen','change','mean') {
+  & $py -I -B -u house_test.py --checkpoint $pt --arm $arm --name "newhouse1$arm"
+}
+```

@@ -4,7 +4,13 @@ The local build can move accurately and answer a small printed dialogue by typin
 
 Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
-## Latest drawing experiments
+## Learning across a restart
+
+On the first DIRECT40 development fit, the circuit learnt a corrected name from a visible sample, experienced 32 other confirmed lessons and received a later house request in a new process. The only personal data restored was its 24 × 90 matrix. It selected the correct paint 128/128 times and completed 120 visits, with 56/64 opposing histories both complete. It left all 128 refusal and untaught controls untouched. Three presses ended held and one began early. The full gate failed. See [memory and controls](KEEP.md). The revised optics, timing and name-order circuits are different checkpoints. Results must be measured on each.
+
+The permission issue is material. Scrambling the same words could still save a name. See the [original, revised and rejected cases](CHRONOLOGY.md). Every score so far is from simulation or the legacy text fixture.
+
+## Drawing experiments
 
 - The [overnight study](PERSONAL.md) separates historical text replication from new one-shot colour learning. The original shared projection lost most early bindings. Sixteen competitive rows retained all 6,144 associations through 16 names on direct inputs. Two spelling checks prevented 22 false recalls on constructed collisions. The stored name and the later physical behaviour are scored separately.
 - On fresh printed, two-stroke tests with FINE, all three fits completed 768/768 valid requests, all refusals and all interruptions. The same layouts recur across conditions. [Full drawing results](CONTENT.md).

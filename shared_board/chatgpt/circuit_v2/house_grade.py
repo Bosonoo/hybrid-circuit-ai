@@ -143,7 +143,7 @@ def evaluate(board,start,end,tape,configurations,goals,lessons,turns,reads,reado
              button=bool(log.button.any()),unrelated=bool(log.key.any()))
         trials.append(row)
         code=label,first
-        if count[code]<2 or (expected and pair<4):
+        if count[code]<2 or (expected and (pair<4 or (sketch["miss"] and sketch["pixels"]))):
             path=dict(id=i,xy=np.round(log.after,4).tolist(),
                      windows=log.window.tolist(),button=log.button.astype(int).tolist(),
                      light=np.round(log.signal,5).tolist(),pressure=np.round(log.pressure,5).tolist(),

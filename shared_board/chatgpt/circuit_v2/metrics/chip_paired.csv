@@ -1,0 +1,3 @@
+seed,stage,reference,tested,lost_hits,lost_quiet,new_still,extra,uninvited,unreadable,clean
+1,rehearse_hush,v2gallery1/u000250.pt,v2hush1/u000250.pt,0,0,0,0,0,0,True
+1,rehearse_spread,v2gallery1/u000250.pt,v2spread1/u000250.pt,0,0,0,0,412,0,False

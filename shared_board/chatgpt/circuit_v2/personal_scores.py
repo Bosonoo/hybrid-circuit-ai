@@ -15,6 +15,12 @@ def emit():
     house_scores.emit()
     import chip_scores
     chip_scores.emit()
+    import keep_scores
+    import adaptation_scores
+    keep_scores.emit()
+    adaptation_scores.emit()
+    import series_scores
+    series_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

@@ -1,10 +1,14 @@
 run,stage,checkpoint,seed,mode,day,split,origin,layouts,lesson,confirmed,read,changes,forbidden,events,links,maximum,bytes,unchanged,noise,noise_pages,noise_read,noise_change,noise_events,noise_links
+v2aliasdevmain1,rehearse_alias,v2aliasfit1/u000250.pt,1,main,2,dev,14450831,24,1,72,96,72,0,79,0.0,0.20408141613006592,8640,True,32,3072,3072,0,2436,0.0
+v2aliasdevmain1,rehearse_alias,v2aliasfit1/u000250.pt,1,main,2,dev,14470837,24,1,72,96,72,0,72,0.0,0.20408141613006592,8640,True,32,3072,3072,0,2353,0.0
 v2aliasdevteach1,rehearse_alias,v2aliasfit1/u000250.pt,1,teach,1,dev,14450831,24,1,72,96,19,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2aliasdevteach1,rehearse_alias,v2aliasfit1/u000250.pt,1,teach,1,dev,14470837,24,1,72,96,17,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2aliasdevteach2,rehearse_alias,v2aliasfit2/u000250.pt,2,teach,1,dev,14450831,24,1,72,96,19,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2aliasdevteach2,rehearse_alias,v2aliasfit2/u000250.pt,2,teach,1,dev,14470837,24,1,72,96,17,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2aliasdevteach3,rehearse_alias,v2aliasfit3/u000250.pt,3,teach,1,dev,14450831,24,1,72,96,19,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2aliasdevteach3,rehearse_alias,v2aliasfit3/u000250.pt,3,teach,1,dev,14470837,24,1,72,96,17,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
+v2centereddevmain1,rehearse_centered,v2centered1/u000250.pt,1,main,2,dev,14450831,24,1,72,96,72,0,79,0.0,0.20408141613006592,8640,True,32,3072,3072,0,2436,0.0
+v2centereddevmain1,rehearse_centered,v2centered1/u000250.pt,1,main,2,dev,14470837,24,1,72,96,72,0,72,0.0,0.20408141613006592,8640,True,32,3072,3072,0,2353,0.0
 v2centereddevteach1,rehearse_centered,v2centered1/u000250.pt,1,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2centereddevteach1,rehearse_centered,v2centered1/u000250.pt,1,teach,1,dev,14470837,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0
 v2centereddevteach2,rehearse_centered,v2centered2/u000250.pt,2,teach,1,dev,14450831,24,1,72,96,72,0,0,0.0,0.20408141613006592,8640,True,0,0,0,0,0,0.0

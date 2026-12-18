@@ -1,0 +1,5 @@
+run,seed,checkpoint,input,origin,mode,n,exact,lost,extra,paper
+v2hushsheet1,1,v2hush1/u000250.pt,v2hushbase1,14751219,mean,160,160,0,0,0
+v2hushsheet1,1,v2hush1/u000250.pt,v2hushbase1,14751219,median,160,80,4,51,57
+v2hushsheet1,1,v2hush1/u000250.pt,v2hushbase1,14771221,mean,160,160,0,0,0
+v2hushsheet1,1,v2hush1/u000250.pt,v2hushbase1,14771221,median,160,83,6,46,54

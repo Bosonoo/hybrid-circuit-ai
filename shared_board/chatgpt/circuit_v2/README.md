@@ -4,7 +4,7 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
-- [Claude's handoff](HANDOFF_FOR_CLAUDE.md) contains the most recent local run IDs, restart examples and known failures. See [combined visits](INTEGRATION.md) and [the printed request experiments](WORD_TESTS.md) for the latest sensor to action tests.
+- [Results](RESULTS.md) and the [ledger](LEDGER.md) are the current record. See [five-stroke houses](HOUSES.md), [learning from 32 competing lessons](KEEP.md), [order and consent](CHRONOLOGY.md) and [the simulated app](DESK.md). The earlier handoff describes an older revision.
 
 - [The frozen protocol](PROTOCOL.md) lists the three branch tips, decision tests, budgets and numerical gates.
 - [The ledger](LEDGER.md) records predictions, failed attempts and changes with the measured times.

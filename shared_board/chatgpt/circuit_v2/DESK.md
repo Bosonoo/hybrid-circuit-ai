@@ -88,3 +88,7 @@ foreach ($variant in 'lumen','shadewell') {
 }
 ```
 Use `fresh` for 14130767 and 14150773. Use `transfer` for 14310799 and 14330803.
+
+## Comparison on the first two fits
+
+In the original matched desktop set, CROSS had 66 and 84 complete requests of 160 with 61 and 47 unsafe events. The revised window evidence in STUDIO brought this to 157 and 156 complete with one and two unsafe histories. FLOW completed 159 in fit 1 with zero unsafe. LUMEN completed 160 in fit 1. Do not pool the variants or treat first-seed results as transfer. The source of truth is [the measured gates](metrics/desk_gates.csv). A harder task involves [one message specifying five strokes](HOUSES.md).

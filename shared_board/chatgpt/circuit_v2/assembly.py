@@ -10,6 +10,21 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage=="rehearse_cadence":
+        from word_clock import Cadence
+        return Cadence
+    if stage=="rehearse_series_order":
+        from series_order import Ordered
+        return Ordered
+    if stage in ("rehearse_ground","rehearse_easel"):
+        from ground import Ground,Easel
+        return Easel if stage=="rehearse_easel" else Ground
+    if stage in ("rehearse_afterimage","rehearse_studio40"):
+        from afterimage import Afterimage,Studio40
+        return Afterimage if stage=="rehearse_afterimage" else Studio40
+    if stage in ("rehearse_direct16","rehearse_direct40"):
+        from analog import Direct16,Direct40
+        return Direct16 if stage=="rehearse_direct16" else Direct40
     if stage in ("rehearse_spread","rehearse_hush"):
         from chipview import Spread,Hush
         return Hush if stage=="rehearse_hush" else Spread

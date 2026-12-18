@@ -1,2 +1,7 @@
 run,seed,stage,arm,checkpoint,device,ticks,n,layouts,legal,complete,both,denied,unknown,read,typed,written,launch,tool,selection,physical,exact,drawings,distinguished,forbidden,drift,unsafe,prior,held,early,first,controls,ink_fault,hidden_difference,seconds,bad_colour,panel_eligible,thresholds_met
+v2gallerybase1,1,rehearse_gallery,base,v2gallery1/u000250.pt,cuda,1692,256,64,128,20,1,13,13,256,256,192,128,128,128,120,121,128,20,0,0,210,206,4,3,ink_early=2 ink_held=2 teach_event=104,teach_event=102,2_release=1 3_missing=1 early=2 held=4,0.0,325.987,0,True,False
 v2gallerycheck1,1,rehearse_gallery,check,v2gallery1/u000250.pt,cuda,1692,32,8,16,1,0,0,0,32,32,24,16,16,16,16,16,16,1,0,0,31,31,0,0,teach_event=15,teach_event=16,,0.0,121.097,0,False,False
+v2groundbase1,1,rehearse_ground,base,v2ground1/u000250.pt,cuda,1692,256,64,128,127,63,64,64,256,256,192,128,128,128,127,128,128,127,0,0,1,0,0,1,ink_early=1,,early=1,0.0,472.05,0,True,False
+v2groundcheck1,1,rehearse_ground,check,v2ground1/u000250.pt,cuda,1692,32,8,16,16,8,8,8,32,32,24,16,16,16,16,16,16,16,0,0,0,0,0,0,,,,0.0,139.594,0,False,False
+v2hushbase1,1,rehearse_hush,base,v2hush1/u000250.pt,cuda,1692,256,64,128,120,56,64,64,256,256,192,128,128,128,120,121,128,120,0,0,6,0,4,3,ink_2_release=1 ink_3_missing=1 ink_early=2 ink_held=4,,2_release=1 3_missing=1 early=2 held=4,0.0,439.129,0,True,False
+v2hushcheck1,1,rehearse_hush,check,v2hush1/u000250.pt,cuda,1692,32,8,16,16,8,8,8,32,32,24,16,16,16,16,16,16,16,0,0,0,0,0,0,,,,0.0,103.396,0,False,False

@@ -1,4 +1,7 @@
 run,seed,input,checkpoint,wells,reached,outside_misses,outside_hits,no_calibration,traces,rounded,passed,as_seen_pass_low,as_seen_pass_competitor,misses,as_seen_miss_low,as_seen_miss_competitor,no_ink_pass_low,no_ink_pass_competitor,no_ink_miss_low,no_ink_miss_competitor,no_cursor_pass_low,no_cursor_pass_competitor,no_cursor_miss_low,no_cursor_miss_competitor
 v2sheetcheckcross1,1,v2crossbase1,v2cross1/u000250.pt,160,149,11,0,0,38,0,8,1,0,30,30,0,0,0,12,0,1,0,21,0
+v2sheetcheckcross2,2,v2crossbase2,v2cross2/u000250.pt,160,150,10,1,0,41,0,8,0,0,33,33,0,0,0,15,0,0,0,22,0
 v2sheetcheckrearm1,1,v2rearmbase1,v2rearm1/u000250.pt,40,35,5,0,0,19,0,8,1,0,11,11,0,0,0,4,0,1,0,9,0
+v2sheetcheckrearm2,2,v2rearmbase2,v2rearm2/u000250.pt,40,35,5,0,0,17,0,8,0,0,9,9,0,0,0,3,0,0,0,5,0
 v2sheetcheckstudio1,1,v2studiobase1,v2studio1/u000250.pt,160,159,1,10,0,10,0,8,0,0,2,2,0,0,0,0,0,0,0,2,0
+v2sheetcheckstudio2,2,v2studiobase2,v2studio2/u000250.pt,160,160,0,11,0,12,0,8,0,0,4,4,0,0,0,0,0,0,0,3,0

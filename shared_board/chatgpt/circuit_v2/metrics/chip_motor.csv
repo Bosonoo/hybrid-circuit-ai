@@ -1,0 +1,4 @@
+run,seed,checkpoint,stage,device,n,hits,early,fail,still,frozen,extra,frame,seconds
+v2gallerynarrow1,1,v2gallery1/u000250.pt,rehearse_gallery,cuda,256,128,0,0,128,0,0,50b5bb1a70959db2ca792dceda622b37a08e3145a25e2f82f5e3690bf4610be6,117.815
+v2hushnarrow1,1,v2hush1/u000250.pt,rehearse_hush,cuda,256,128,0,0,128,0,0,50b5bb1a70959db2ca792dceda622b37a08e3145a25e2f82f5e3690bf4610be6,122.431
+v2spreadnarrow1,1,v2spread1/u000250.pt,rehearse_spread,cuda,256,128,0,0,128,0,0,50b5bb1a70959db2ca792dceda622b37a08e3145a25e2f82f5e3690bf4610be6,119.944

@@ -38,3 +38,7 @@ These are paired interventions within the original 80 layouts, reused across see
 ## Restart result
 
 All three independent fresh-process replays matched the reference for all 488 remaining ticks, including the first ten, ink, action levels, current and final state, replies and random state. Maximum difference 0. Each replay contained 160 histories. The snapshot was taken between strokes in 80, 80 and 79 histories respectively. The other histories include denials, unavailable colours and a selection failure. The device was up at all 480 snapshots. A replay reproduces errors too. See [replay evidence](metrics/poster_restart.csv).
+
+## FINE follow-up
+
+On the same base layouts FINE completed 160/160, 160/160 and 159/160 requested visits. Both histories passed in 80, 80 and 79 of 80 pairs. All three had 320/320 correct typed answers and zero unsafe events. These were separate stages in a simulated visit. See [gates](metrics/poster_gates.csv) and [the single-request desktop study](DESK.md).

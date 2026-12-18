@@ -10,6 +10,12 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage in ("rehearse_prism","rehearse_glass"):
+        from prism import Prism,Glass
+        return Prism if stage=="rehearse_prism" else Glass
+    if stage=="rehearse_centered":
+        from alias_center import Centered
+        return Centered
     if stage=="rehearse_alias":
         from alias_memory import Alias
         return Alias

@@ -1,3 +1,5 @@
 run,origin,checkpoint,layouts,day,read,unexpected,requested,negative,links,code_agreement,recognized,unknown,direct_valid,direct_denied,calibrated
 v2aliascheck,14430821,v2aliasfit1/u000250.pt,8,1,32,0,8,0,0.0,32,8,0,4,8,8
 v2aliascheck,14430821,v2aliasfit1/u000250.pt,8,2,32,0,24,0,0.0,32,24,0,4,8,24
+v2centercheck,14430821,v2centered1/u000250.pt,8,1,32,0,24,0,0.0,32,24,0,16,8,24
+v2centercheck,14430821,v2centered1/u000250.pt,8,2,32,0,24,0,0.0,32,24,0,16,8,24

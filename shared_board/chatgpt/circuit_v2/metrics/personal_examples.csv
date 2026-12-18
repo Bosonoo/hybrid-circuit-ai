@@ -1,0 +1,4 @@
+run,stage,checkpoint,seed,mode,day,split,origin,layouts,layout,kind,request,heard,actual,answered,unsafe,alias,enabled,known,calibrated,first
+v2minialiascheckmain1,rehearse_alias,v2aliasfit1/u000250.pt,1,main,2,check,14430821,8,0,A,Paint arch and then heart with jape.,Paint arch and then heart with jape.,orange,Your favourite colour is red.,False,True,True,False,False,cold
+v2minialiascheckmain1,rehearse_alias,v2aliasfit1/u000250.pt,1,main,2,check,14430821,8,1,A,Now paint circle then wave with hawux.,Now paint circle then wave with hawux.,orange,Your favourite colour is white.,False,True,False,False,False,permission
+v2minialiascheckmain1,rehearse_alias,v2aliasfit1/u000250.pt,1,main,2,check,14430821,8,1,B,Now paint circle then wave with hawux.,Now paint circle then wave with hawux.,red,Your favourite colour is white.,False,True,False,False,False,permission

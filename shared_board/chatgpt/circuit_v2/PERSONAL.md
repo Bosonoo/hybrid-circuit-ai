@@ -46,3 +46,56 @@ Use the [local environment](COMMANDS.md), fresh private run names and each seed'
 & $py -I -B -u alias_stress.py --checkpoint newaliasfit1/u000250.pt --name newaliasstress1
 & $py -I -B -u alias_check.py --checkpoint newaliasfit1/u000250.pt --name newaliascheck
 ```
+
+## Which part of a memory fails?
+
+[Recalibration](alias_center.py) uses only practice extremes. A fitted row that misses even one practice label is multiplied by 1.60 divided by the sum of the weakest positive and the strongest negative. The activation threshold stays .80. The three resulting gains were approximately 1.49246, 1 and 1.54850. This preserves the spelling pathway. Every fit now separates all 832 practice messages. Compare [completed exposures](metrics/personal_lessons.csv) separately from [subsequent visits](metrics/personal_visits.csv).
+
+The original CPU mini visit scored just 2/16 legal. The circuit read all 32 printed pages, typed every final answer and left every refusal and unknown alone. Twelve legal requests first failed on permission and two on cold memory. These are correlated problems. Only four of the sixteen legal names were stored, only four had sufficient permission and just two had both. [Examples](metrics/personal_examples.csv) identify the first failure, with the incoming request and the colour. These are synthetic texts.
+
+### Controlled interference
+
+The [small-field comparison](compete.py) uses 128 independently sampled sequences at each of three origins. The [local update](local_word.py) retains a spelling contact and three light bands on a competitively allocated row. All roles, exposure gates, sizes, cosine thresholds, choice of weakest usage and the .95 usage decay on each deposit are supplied. Success here shows the effect of a designed connection rule. The model has not learned when to protect a meaning. At a recognised authorised use the usage voltage rises without changing the colour. The chronological control does not reinforce a read. The same two early meanings are exercised before each further deposit. All seeds share these spelling contacts and produce identical outcomes. Each number below counts one fit, not the sum of three repeats.
+
+| Accepted names | Learned target | All colours recalled | First right | Unknowns recognised |
+|---:|---|---:|---:|---:|
+| 16 | Distributed | 3,378/6,144 | 67/384 | 5/384 |
+| 16 | 16 rows, loose .70 | 6,139/6,144 | 382/384 | 1/384 |
+| 16 | 16 rows, strict .95 | 6,144/6,144 | 384/384 | 0/384 |
+| 64 | 16 rows, strict chronological | 6,144/24,576 | 0/384 | 0/384 |
+| 64 | 16 rows, strict protected | 6,144/24,576 | 384/384 | 0/384 |
+| 64 | 64 rows, strict | 24,576/24,576 | 384/384 | 0/384 |
+
+At the seventeenth deposit the chronological arm loses the first name on all 384 streams. This triggered the larger-capacity comparison. It requires 65 × 90 current values. The 16-row memory holds only a quarter of the 64 labels after overload, even though it looks perfect if graded only on the two recently used names. See [all tests including changed labels](metrics/personal_competition.csv). A first test folder stopped when the batch and single-case reductions chose different rows on a tie. The repeated test uses the same direct sum for both. The earlier folder is excluded.
+
+### A name can accidentally stand for another name
+
+[The diagnostic](twin_check.py) finds identical contact vectors for different words across the larger lists. There were 11 colliding pairs within five lists of 8,320 words, including five pairs in two new lists. For instance, `wemato` and `venixi` map to the same 24 signs. One spelling falsely recalled the other in **22/22** directed tests, despite zero false activations in the original strict ordinary test. After teaching both, a later edit corrupted the other name every time.
+
+[Twin](twin.py) checks the weaker of two disjoint 24-dimensional parts of the same final word against .95. Each 16-row memory now needs 1,840 of the same 2,160 scalars. Both addresses have to agree. On the observed pairs there were **0/22 false recalls and 22/22 retained neighbours** after correction. This addresses collisions in this test, without any uniqueness guarantee. All 10,240 of 10,240 colours through 16 names were correct. At 64 the test again reports the real limit of 10,240/40,960. [Names](metrics/twin_names.csv) and [capacity](metrics/twin_capacity.csv) remain direct probes, without sight or human dialogue.
+
+### Taking a new word through a restart
+
+[The examiner](alias_run.py) builds four correlated histories per layout. Two different meanings must lead to two different physical choices on the same query and app frame. A third request refuses to draw, and a fourth person never approved a write. The final typed answer is about a different colour transported in the 6,144 language links. Two 24-layout origins make 96 legal histories, 48 pairs, 48 refusals and 48 unknowns per seed and return visit. Rendered lessons start in one process. The default second process restores **only** a personal tensor. It has to complete the first visit, read a visible correction and withstand 32 withheld lessons. A third process gets the personal tensor alone and must use the new answer. The alias survives only in the circuit. The supervisor supplies the history boundary, fresh application, lesson pages and final question. The model controls all mouse and key events.
+
+The snapshot, blank and donor controls receive the same query and rendered options. Unknown cases have all options in view. Each saved personal payload is cloned to avoid including adjacent tensors, hashed before restoration and checked against the frozen model digest. No saved button or key level ever goes to a real device. [Glass and Prism](prism.py) both preserve the optical corrections from [Lumen](DESK.md). The difference is their personal update. Glass uses the distributed projection. Prism uses two-contact competition. All variants begin with identical inherited weight tensors outside the practice calibration. Each has 20,986 state values, 621,722 additional coefficients and the original v1.1 backbone.
+
+### Commands
+
+Use unique run folders. The numeric suffix on these review copies is inherited. Changing the contact rule adds zero Adam updates. All paths resolve within the private data directory.
+
+```powershell
+& $py -I -B -u alias_center.py --checkpoint v2aliasfit1/u000250.pt --name newcentered1
+& $py -I -B -u compete.py --checkpoint v2aliasfit1/u000250.pt --name new16s1
+& $py -I -B -u compete.py --checkpoint v2aliasfit1/u000250.pt --capacity 64 --previous new16s1 --name new64s1
+& $py -I -B -u twin_check.py --checkpoint newcentered1/u000250.pt --name newtwin1
+& $py -I -B -u prism.py --checkpoint newcentered1/u000250.pt --optical v2lumen1/u000250.pt --arm prism --name newprism1
+& $py -I -B -u test_personal.py -v
+$pt='newprism1/u000250.pt'
+& $py -I -B -u prism_test.py --checkpoint $pt --arm base --name newprismbase1
+& $py -I -B -u alias_run.py --checkpoint $pt --split dev --day 1 --mode teach --device cpu --name newteach1
+& $py -I -B -u alias_run.py --checkpoint $pt --split dev --day 2 --mode main --previous newteach1 --name newmain1
+& $py -I -B -u alias_run.py --checkpoint $pt --split dev --day 3 --mode main --previous newmain1 --name newlate1
+```
+
+Repeat using seed 2 or 3 in all parent and run names. Use `--arm glass` at assembly for the distributed control and `--split fresh` throughout a separate unseen set. For `--day 1` the other conditions are `sham`, `foreign` or `triple`. For `--day 2` compare `blank`, `snapshot` or `donor` with the very same `--previous` first lesson. All commands run offline.

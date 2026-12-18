@@ -1,0 +1,19 @@
+run,seed,capacity,origin,matches,example
+v2wordcheck16s1,1,16,14530871,1,wemato / venixi
+v2wordcheck16s1,1,16,14530889,3,xune / wabohe
+v2wordcheck16s1,1,16,14550907,2,xigoqiw / zegu
+v2wordcheck16s2,2,16,14530871,1,wemato / venixi
+v2wordcheck16s2,2,16,14530889,3,xune / wabohe
+v2wordcheck16s2,2,16,14550907,2,xigoqiw / zegu
+v2wordcheck16s3,3,16,14530871,1,wemato / venixi
+v2wordcheck16s3,3,16,14530889,3,xune / wabohe
+v2wordcheck16s3,3,16,14550907,2,xigoqiw / zegu
+v2wordcheck64s1,1,64,14530871,1,wemato / venixi
+v2wordcheck64s1,1,64,14530889,3,xune / wabohe
+v2wordcheck64s1,1,64,14550907,2,xigoqiw / zegu
+v2wordcheck64s2,2,64,14530871,1,wemato / venixi
+v2wordcheck64s2,2,64,14530889,3,xune / wabohe
+v2wordcheck64s2,2,64,14550907,2,xigoqiw / zegu
+v2wordcheck64s3,3,64,14530871,1,wemato / venixi
+v2wordcheck64s3,3,64,14530889,3,xune / wabohe
+v2wordcheck64s3,3,64,14550907,2,xigoqiw / zegu

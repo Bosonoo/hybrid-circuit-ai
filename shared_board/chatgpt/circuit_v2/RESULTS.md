@@ -2,11 +2,11 @@
 
 The local build can move accurately and answer a small printed dialogue by typing. **Keep it off a real desktop.** When a control stays visible after the requested action, the first combined policy often keeps clicking. Other failures include dragging too long, moving after text and reading unfamiliar type. Development panels are reused for diagnosis. No sealed scores or human comparisons.
 
-For takeover, use [the handoff](HANDOFF_FOR_CLAUDE.md) and [the command list](COMMANDS.md). [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
+Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
 ## Latest drawing experiments
 
-- The [overnight study](PERSONAL.md) separates historical text replication from new one-shot colour learning. The new personal projection retains the latest binding well on direct inputs but loses most early associations under overload.
+- The [overnight study](PERSONAL.md) separates historical text replication from new one-shot colour learning. The original shared projection lost most early bindings. Sixteen competitive rows retained all 6,144 associations through 16 names on direct inputs. Two spelling checks prevented 22 false recalls on constructed collisions. The stored name and the later physical behaviour are scored separately.
 - On fresh printed, two-stroke tests with FINE, all three fits completed 768/768 valid requests, all refusals and all interruptions. The same layouts recur across conditions. [Full drawing results](CONTENT.md).
 
 - [One request through a simulated shortcut and toolbox](DESK.md) exposed an important failure. All three original fits opened 40 of 160 legal app requests and none clicked the next tool. The measured permission and repeated-click controls use the same printed requests, settings and scoring.

@@ -20,6 +20,7 @@ import contract as io
 from hue_test import Visit
 import hue_world
 from mature import Live
+from rejoin import Stitch
 from sustain import Return
 import paper_window as paper
 import pause_grade
@@ -224,7 +225,7 @@ def run(a):
     shared=None
     for o in prior["origins"]:
         stories=world.stories(o)
-        with torch.serialization.safe_globals([Live,Return]):
+        with torch.serialization.safe_globals([Live,Return,Stitch]):
             saved,item,comparison=pause_test.load_live(a.previous,o,meta,a.device)
         assert saved["all_up"] and saved["ink"]==proof(item["sim"].raster)
         if shared is None:

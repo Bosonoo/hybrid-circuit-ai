@@ -16,6 +16,15 @@ def architecture(stage):
     if stage in ("rehearse_patient","rehearse_brush"):
         from sustain import Patient,Brush
         return Patient if stage=="rehearse_patient" else Brush
+    if stage=="rehearse_quietink":
+        from quiet_ink import QuietInk
+        return QuietInk
+    if stage in ("rehearse_vista","rehearse_room"):
+        from vista import Vista,Room
+        return Vista if stage=="rehearse_vista" else Room
+    if stage=="rehearse_union":
+        from union_model import Union
+        return Union
     if stage=="rehearse_focal":
         from focal import Focal
         return Focal

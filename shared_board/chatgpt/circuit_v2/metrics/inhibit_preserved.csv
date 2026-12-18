@@ -1,4 +1,4 @@
 seed,split,device,stage,banks,eligible,preserves,n,approved,protected,approved_old,approved_new,approved_lost,approved_recovered,approved_risk_before,approved_risk_after,approved_new_risk,negative_old,negative_new,negative_lost,negative_recovered,negative_risk_before,negative_risk_after,negative_new_risk
-1,dev,cuda,unique,1,False,False,128,64,64,62,62,0,0,0,0,0,63,64,0,1,1,0,0
+1,dev,cuda,unique,4,False,False,512,256,256,250,250,0,0,0,0,0,253,256,0,3,3,0,0
 2,dev,cuda,unique,4,False,False,512,256,256,250,250,0,0,0,0,0,243,256,0,13,13,0,0
 3,dev,cuda,unique,4,False,False,512,256,256,250,250,0,0,0,0,0,253,256,0,3,3,0,0

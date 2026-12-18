@@ -49,6 +49,12 @@ def emit():
     phase_scores.emit()
     import motion_lens_scores
     motion_lens_scores.emit()
+    import site_scores
+    site_scores.emit()
+    import room_scores
+    room_scores.emit()
+    import proofread_scores
+    proofread_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

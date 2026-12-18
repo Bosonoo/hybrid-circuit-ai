@@ -11,3 +11,7 @@ join,check,1,cuda,v2miderased1checkjoin,v2midrejoin1checkjoin,False,True,change,
 join,check,1,cuda,v2miderased1checkjoin,v2midrejoin1checkjoin,False,True,original,8,0,8,8,0,8,0,0
 join,check,1,cuda,v2miderased1checkjoin,v2midrejoin1checkjoin,False,True,wait,8,8,8,0,0,0,0,0
 join,check,1,cuda,v2miderased1checkjoin,v2midrejoin1checkjoin,False,True,near,8,8,8,0,0,0,0,0
+return,dev,3,cuda,v2mature3devreturn,v2rejoin3devreturn,True,False,change,64,64,64,0,0,0,0,0
+return,dev,3,cuda,v2mature3devreturn,v2rejoin3devreturn,True,False,original,64,63,63,0,0,1,1,0
+return,dev,3,cuda,v2mature3devreturn,v2rejoin3devreturn,True,False,wait,64,64,64,0,0,0,0,0
+return,dev,3,cuda,v2mature3devreturn,v2rejoin3devreturn,True,False,near,64,64,64,0,0,0,0,0

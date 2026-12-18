@@ -40,7 +40,7 @@ def emit():
             for row in a["records"]:
                 if not row["stable"] or row["contact1"] or row["contact2"]:
                     data["signals"].append(dict(audit=p.parent.name,run=a["run"],**row))
-    for k in ("unique","lead"):
+    for k in ("unique","lead","union"):
         for p in sorted(report.DATA.glob("v2*/"+k+".json")):
             z=read(p)
             assert z["verified"] and not z["os_input"] and not z["usd"] and z["updates"]==0

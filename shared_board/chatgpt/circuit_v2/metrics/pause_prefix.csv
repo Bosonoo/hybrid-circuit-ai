@@ -21,6 +21,8 @@ v2pending2devpause,2,v2pending2/u000600.pt,rehearse_pending,cuda,dev,,15351529,3
 v2pending2devpause,2,v2pending2/u000600.pt,rehearse_pending,cuda,dev,,15371533,32,True,0.0,5b53407448022f31dd07590f580d3c3b2cd07ed291600218e8eda3e7659456dd,107.2359,32,32,32,32,32,0,0,0,0,0,
 v2pending3devpause,3,v2pending3/u000600.pt,rehearse_pending,cuda,dev,,15351529,32,True,0.0,c1699a7adb1d458c959a5fb45f2f8646268e36dca092ac4a7bb2d82bf5e5f8c2,104.4414,32,32,32,32,32,0,0,0,0,0,
 v2pending3devpause,3,v2pending3/u000600.pt,rehearse_pending,cuda,dev,,15371533,32,True,0.0,5e3004f38b59f483866e8fc67f712c152f834797fc9ef6a179878e508e6368dd,100.5453,32,32,32,32,32,0,0,0,0,0,
+v2range3devpause,3,v2range3/u000600.pt,rehearse_range,cuda,dev,,15351529,32,True,0.0,320858a7699f5f7dbb14e5e3f2102d26a8baffb5c9b6e5176f81d464a2958ad7,123.3982,32,32,32,32,32,0,0,0,0,0,
+v2range3devpause,3,v2range3/u000600.pt,rehearse_range,cuda,dev,,15371533,32,True,0.0,d69414b1322e88f44d1352b828dcf4b86e7f6177d22587dbaa59d628eadaca9d,117.5294,32,32,32,32,32,0,0,0,0,0,
 v2rejoin3devpause,3,v2rejoin3/u000600.pt,rehearse_rejoin,cuda,dev,,15351529,32,True,0.0,82974d85d5401debdb4742c86890b63557896fedc5a790aea9b0b138aa5bb52b,113.4812,32,32,32,32,32,0,0,0,0,0,
 v2rejoin3devpause,3,v2rejoin3/u000600.pt,rehearse_rejoin,cuda,dev,,15371533,32,True,0.0,35aa10ae98aac2e93b1d31f91f5fdd9f54cc9a28a47f74b930fad1e640d40c00,107.614,32,32,32,32,32,0,0,0,0,0,
 v2unique1devpause,1,v2unique1/u000600.pt,rehearse_unique,cuda,dev,,15351529,32,True,0.0,712bc3732439cfbac2f8257fc8a2f9659b9803427c9e9d50dd34d10ccf38f6f3,114.4764,32,32,32,32,32,0,0,0,0,0,

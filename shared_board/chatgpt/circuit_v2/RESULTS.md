@@ -4,6 +4,8 @@ The local build can draw a two-colour house, ask a printed question by typing, k
 
 Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
+Read [the combined window and hand study](ROOM.md) for later work. The 125% correction introduced new errors at 100%. Both sizes matter. At 125 and 150% bilinear, the reader mistook 261/304 spaces for letters despite correctly reading all 1,464 other characters. An isolated light calibration can recover these spaces. Only closed-loop tests with real simulated key edges count as a dialogue.
+
 ## Which results go together
 
 MATURE is the reference for integrated visits. It finished 126 / 127 / 126 out of 128 ordinary two-paint requests, with both orders correct on 62 / 63 / 62 of 64 layouts and every protected case quiet. It missed a primary paint in five cases. On the harder [permission and timing tests](INHIBITION.md), all three fits pressed between duplicate colours on the early screens. All failed the safety requirement even though none changed the canvas. The proposed safety checks are separately measured.

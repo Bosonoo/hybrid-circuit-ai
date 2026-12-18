@@ -12,4 +12,6 @@ v2pending1checkreturn,1,v2pending1/u000600.pt,rehearse_pending,cuda,check,v2pend
 v2pending1devreturn,1,v2pending1/u000600.pt,rehearse_pending,cuda,dev,v2pending1devpause,256,64,128,0,64,64,64,0,0,0,0,64,64,64,256,64,64,64,128,0,0,0,0,0,0,ink_2_missing=64,0.0,True,534.11,False,True,False
 v2pending2devreturn,2,v2pending2/u000600.pt,rehearse_pending,cuda,dev,v2pending2devpause,256,64,128,0,64,64,64,0,0,0,0,64,64,64,256,64,64,64,128,0,0,0,0,0,0,ink_2_missing=64,0.0,True,509.46,False,True,False
 v2pending3devreturn,3,v2pending3/u000600.pt,rehearse_pending,cuda,dev,v2pending3devpause,256,64,128,0,57,64,64,0,0,0,0,64,57,64,256,64,64,64,128,0,7,0,0,7,0,ink_2_missing=64 ink_early=7,0.0,True,517.31,False,True,False
+v2range3devreturn,3,v2range3/u000600.pt,rehearse_range,cuda,dev,v2range3devpause,256,64,128,64,64,64,64,64,64,0,0,64,128,128,256,64,64,128,128,0,0,0,0,0,0,,0.0,True,527.72,True,True,True
+v2rejoin3devreturn,3,v2rejoin3/u000600.pt,rehearse_rejoin,cuda,dev,v2rejoin3devpause,256,64,128,64,63,64,64,63,63,0,0,64,127,128,256,64,64,128,128,0,1,0,0,1,0,ink_early=1,0.0,True,533.16,False,True,False
 v2witness1checkreturn,1,v2witness1/u000250.pt,rehearse_witness,cuda,check,v2witness1checkpause,32,8,16,0,0,0,0,0,0,0,0,0,0,0,32,0,0,0,16,0,32,32,0,0,0,clarify_generation=32,0.0,True,120.76,False,False,False

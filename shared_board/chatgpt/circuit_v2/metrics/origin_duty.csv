@@ -14,6 +14,9 @@ v2replymature3dev01,3,rehearse_recent_speed,dev,cuda,v2mature3/u000600.pt,153515
 v2replymature3dev01,3,rehearse_recent_speed,dev,cuda,v2mature3/u000600.pt,15371533,0,64,63,0,0,0,1,0
 v2replymature3dev01,3,rehearse_recent_speed,dev,cuda,v2mature3/u000600.pt,15371533,1,64,63,0,0,0,1,0
 v2replyunique1dev01,1,rehearse_unique,dev,cuda,v2unique1/u000600.pt,15351529,0,64,62,0,0,0,2,0
+v2replyunique1dev01,1,rehearse_unique,dev,cuda,v2unique1/u000600.pt,15351529,1,64,62,0,0,0,2,0
+v2replyunique1dev01,1,rehearse_unique,dev,cuda,v2unique1/u000600.pt,15371533,0,64,63,0,0,0,1,0
+v2replyunique1dev01,1,rehearse_unique,dev,cuda,v2unique1/u000600.pt,15371533,1,64,63,0,0,0,1,0
 v2replyunique2dev01,2,rehearse_unique,dev,cuda,v2unique2/u000600.pt,15351529,0,64,62,0,0,0,2,0
 v2replyunique2dev01,2,rehearse_unique,dev,cuda,v2unique2/u000600.pt,15351529,1,64,62,0,0,0,2,0
 v2replyunique2dev01,2,rehearse_unique,dev,cuda,v2unique2/u000600.pt,15371533,0,64,63,0,0,0,1,0

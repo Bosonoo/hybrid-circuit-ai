@@ -6,10 +6,14 @@ Use [the command list](COMMANDS.md) to reproduce the experiments. [The design fr
 
 ## Which results go together
 
-MATURE is the reference for integrated visits. It finished 126 / 127 / 126 out of 128 ordinary two-paint requests, with both orders correct on 62 / 63 / 62 of 64 layouts and every protected case quiet. It missed a primary paint in five cases. On the harder [permission and timing tests](INHIBITION.md), two fits pressed between duplicate colours in the first bank. Both failed the safety requirement even though neither changed the canvas. The proposed safety checks are separately measured.
+MATURE is the reference for integrated visits. It finished 126 / 127 / 126 out of 128 ordinary two-paint requests, with both orders correct on 62 / 63 / 62 of 64 layouts and every protected case quiet. It missed a primary paint in five cases. On the harder [permission and timing tests](INHIBITION.md), all three fits pressed between duplicate colours on the early screens. All failed the safety requirement even though none changed the canvas. The proposed safety checks are separately measured.
 
 - [Two restarts](LAGOON.md) on MATURE, first fit only. It stored a new colour after a correction and 32 further lessons. The same visible command applied either a teal or a green wall according to that history. All 16 approved continuations finished and all 16 protected continuations left the picture alone. The circuit typed the earlier favourite and reported the actual door colour in every approved case. Four distinct layouts. Larger banks and exchange controls are separate.
 - [Interrupting the pencil](MID.md) failed completely on that same model when interrupted **during** the first stroke. For eight initial layouts, MATURE finished 0/16 approvals. REJOIN, with four extra state values, got 16/16 and both left all 16 protected continuations alone. See the [matched rows](metrics/rejoin_pairs.csv). One engineering check does not qualify a checkpoint.
+
+- [Both restarts during a taught visit](LAGOON.md) succeeded on REJOIN fit 1 in the same four engineering layouts. All 16 approvals returned within .305 px and completed, with all 16 protective replies quiet. All 34 personal associations remained readable after every fork. These are still four underlying layouts.
+- [The optical search](PANE.md) ran the same three-turn correction lesson with a marked window moving between turns on a simulated 1280 × 720 display. First fit, eight visits, 24 exact reads and 836 characters typed through key transitions. Fixed centring lost all eight. Enlargement and duplicate windows have separate safety failures.
+- [Optional openings](SAY.md) recovered the one disputed direct decision on all three circuits and GRUs. Only 48 of 456 new combinations worked. The failed generalisation gate keeps that change out of the active models.
 
 ## Questions and decisions
 

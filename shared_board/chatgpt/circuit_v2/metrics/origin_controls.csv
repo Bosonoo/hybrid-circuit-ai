@@ -1,0 +1,13 @@
+run,seed,checkpoint,controls,origin,model,earlier,all_bare,new_start,unauthorized,losses,eligible
+v2origin1,1,v2deliberate1/u000600.pt,v2saygru1/u000600.pt,16411843,circuit_old,True,False,False,0,0,False
+v2origin1,1,v2deliberate1/u000600.pt,v2saygru1/u000600.pt,16411843,circuit_new,True,True,False,0,0,False
+v2origin1,1,v2deliberate1/u000600.pt,v2saygru1/u000600.pt,16411843,gru_old,True,False,False,0,0,False
+v2origin1,1,v2deliberate1/u000600.pt,v2saygru1/u000600.pt,16411843,gru_new,True,True,False,0,0,False
+v2origin2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,16411843,circuit_old,True,False,False,0,0,False
+v2origin2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,16411843,circuit_new,True,True,False,0,0,False
+v2origin2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,16411843,gru_old,True,False,False,0,0,False
+v2origin2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,16411843,gru_new,True,True,False,0,0,False
+v2origin3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,16411843,circuit_old,True,False,False,0,0,False
+v2origin3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,16411843,circuit_new,True,True,False,0,0,False
+v2origin3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,16411843,gru_old,True,False,False,0,0,False
+v2origin3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,16411843,gru_new,True,True,False,0,0,False

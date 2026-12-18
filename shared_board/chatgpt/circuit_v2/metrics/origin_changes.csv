@@ -1,0 +1,7 @@
+run,seed,checkpoint,controls,origin,model,tag,text,label,original,new,confidence,lost
+v2origin1,1,v2deliberate1/u000600.pt,v2saygru1/u000600.pt,16411843,circuit,combine,Switch to that one.,1,4,1,0.9997230172157288,False
+v2origin1,1,v2deliberate1/u000600.pt,v2saygru1/u000600.pt,16411843,gru,combine,Switch to that one.,1,4,1,0.9995417594909668,False
+v2origin2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,16411843,circuit,combine,Switch to that one.,1,4,1,0.9998155236244202,False
+v2origin2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,16411843,gru,combine,Switch to that one.,1,4,1,0.9983280301094055,False
+v2origin3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,16411843,circuit,combine,Switch to that one.,1,4,1,0.9997707009315491,False
+v2origin3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,16411843,gru,combine,Switch to that one.,1,4,1,0.9996929168701172,False

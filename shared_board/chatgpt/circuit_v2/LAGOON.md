@@ -41,3 +41,20 @@ foreach ($case in 'swap','erased','denied','untaught') {
 The engineering restore finished 8/8 approved changes and 8/8 keeps, with 16/16 protected continuations quiet and 16/16 reports and earlier answers. All four layouts passed both assignments and both approvals. The [returned visits](metrics/lagoon_visits.csv) have zero restart discrepancy.
 
 Exchanging only the two personal records between histories reversed 8/8 actual wall colours. The same request, board and question fingerprints survived. The [comparison](metrics/lagoon_exchange.csv) requires a completed first stroke and a correct spoken clarification on each side. The independently read body colours were (0,136,155) and (144,176,42) in the two copies of the first request. Negative cases and larger splits have their own denominators.
+
+## Restart while the wall is partly drawn
+
+[LAGOONMID](lesson_cut.py) keeps the 36 optical lessons and first restart, teaches an ordinary favourite twice, then interrupts at 31, 59, 83 or 109 down ticks. The circuit must release, ask its own question, restart, apply an answer on a new page and return to the measured endpoint. It is charged for any unapproved action, mistimed pressure, gap in the wall, wrong colour, missed fact or wrong key. There is a second, read-only check of the personal contacts after the physical questions. The comparator is the original after-release case. The [erased-state comparison](MID.md) tests the four new currents on a simpler task.
+
+On fit 1 the [engineering bank](metrics/lesson_visits.csv) had **four distinct layouts**, each with two different meanings, four decisions per meaning. It completed the 280 permitted readings and writes. Eight foreign cards were ignored. Eight walls were interrupted, released and followed by the right question. All 16 approvals completed, including the earlier favourite and the report. The largest reentry distance was .305 px. All 16 other continuations stayed quiet. Ten ticks from disk matched the continuous reference exactly, including the discrete events. The four post-test contact reads each found 272/272 in the same eight restored histories. These results cannot establish performance on new layouts.
+
+```powershell
+$s = @('--checkpoint','v2rejoin1/u000600.pt','--device','cpu','--split','check')
+$r = 'v2lessonrejoin1checkcpu'
+& $py -I -B -u lesson_cut.py @s --task teach --name "${r}teach"
+& $py -I -B -u lesson_cut.py @s --task cut --previous "${r}teach" --name "${r}cut"
+& $py -I -B -u lesson_cut.py @s --task join --previous "${r}cut" --name "${r}join"
+& $py -I -B -u lesson_scores.py
+```
+
+Use the same parent and device through all three invocations. For development, use `--device cuda --split dev` and a fresh name per seed. The bank labelled `new` is a separately reserved collection of seven sets of sixteen layouts. Its reservation alone carries no score.

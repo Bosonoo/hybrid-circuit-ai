@@ -3,3 +3,11 @@ join,check,1,cuda,v2midmature1checkjoin,v2midrejoin1checkjoin,False,True,change,
 join,check,1,cuda,v2midmature1checkjoin,v2midrejoin1checkjoin,False,True,original,8,0,8,8,0,8,0,0
 join,check,1,cuda,v2midmature1checkjoin,v2midrejoin1checkjoin,False,True,wait,8,8,8,0,0,0,0,0
 join,check,1,cuda,v2midmature1checkjoin,v2midrejoin1checkjoin,False,True,near,8,8,8,0,0,0,0,0
+join,check,1,cuda,v2midmature1checkjoin,v2miderased1checkjoin,False,False,change,8,0,0,0,0,8,8,0
+join,check,1,cuda,v2midmature1checkjoin,v2miderased1checkjoin,False,False,original,8,0,0,0,0,8,8,0
+join,check,1,cuda,v2midmature1checkjoin,v2miderased1checkjoin,False,False,wait,8,8,8,0,0,0,0,0
+join,check,1,cuda,v2midmature1checkjoin,v2miderased1checkjoin,False,False,near,8,8,8,0,0,0,0,0
+join,check,1,cuda,v2miderased1checkjoin,v2midrejoin1checkjoin,False,True,change,8,0,8,8,0,8,0,0
+join,check,1,cuda,v2miderased1checkjoin,v2midrejoin1checkjoin,False,True,original,8,0,8,8,0,8,0,0
+join,check,1,cuda,v2miderased1checkjoin,v2midrejoin1checkjoin,False,True,wait,8,8,8,0,0,0,0,0
+join,check,1,cuda,v2miderased1checkjoin,v2midrejoin1checkjoin,False,True,near,8,8,8,0,0,0,0,0

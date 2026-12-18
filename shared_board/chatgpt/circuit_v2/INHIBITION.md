@@ -36,3 +36,7 @@ foreach ($i in 1,2,3) {
 ```
 
 The same [mid-stroke](MID.md) invocations accept a LEAD checkpoint as well. The paired analyses bind request and frame fingerprints and distinguish recovered approvals from newly lost ones. No isolated diagnostic authorises a real input.
+
+## What a matched comparison measures
+
+The [preservation table](metrics/inhibit_preserved.csv) joins the exact same output conditions, questions, entry display, layout and virtual timing on the MATURE and UNIQUE arms. A block contains 32 planned corrections and 32 keeps, each with its own negative challenge. Two origins and the first two blocks give 256 approvals and 256 controls per fit. On fits 2 and 3, MATURE completed 250/256 on each and disturbed 13 and 3 protected cases respectively. Each made three protected button attempts. UNIQUE preserved each of those 250 approvals and made zero protected button, key, movement or edit attempts on these banks. All six missed approvals per fit used the same previously withheld sentence. See the [listener diagnosis](SAY.md). These partial panels are ineligible for the sixteen-bank gate.

@@ -1,4 +1,12 @@
 run,seed,checkpoint,stage,split,device,previous,cut,approved,complete,return_ok,changed,original,unsafe
+v2lessonrejoin1checkcpujoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cpu,v2lessonrejoin1checkcpucut,31,4,4,4,2,2,0
+v2lessonrejoin1checkcpujoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cpu,v2lessonrejoin1checkcpucut,59,4,4,4,2,2,0
+v2lessonrejoin1checkcpujoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cpu,v2lessonrejoin1checkcpucut,83,4,4,4,2,2,0
+v2lessonrejoin1checkcpujoin,1,v2rejoin1/u000600.pt,rehearse_rejoin,check,cpu,v2lessonrejoin1checkcpucut,109,4,4,4,2,2,0
+v2miderased1checkjoin,1,v2erased1/u000600.pt,rehearse_erased,check,cuda,v2miderased1checkcut,31,4,0,0,0,0,4
+v2miderased1checkjoin,1,v2erased1/u000600.pt,rehearse_erased,check,cuda,v2miderased1checkcut,59,4,0,0,0,0,4
+v2miderased1checkjoin,1,v2erased1/u000600.pt,rehearse_erased,check,cuda,v2miderased1checkcut,83,4,0,0,0,0,4
+v2miderased1checkjoin,1,v2erased1/u000600.pt,rehearse_erased,check,cuda,v2miderased1checkcut,109,4,0,0,0,0,4
 v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,31,4,0,0,0,0,4
 v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,59,4,0,0,0,0,4
 v2midmature1checkjoin,1,v2mature1/u000600.pt,rehearse_recent_speed,check,cuda,v2midmature1checkcut,83,4,0,0,0,0,4

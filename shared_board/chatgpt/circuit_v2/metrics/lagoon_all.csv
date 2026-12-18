@@ -1,0 +1,2 @@
+study,seed,checkpoint,split,device,unique_layouts,paired_layouts,lesson_histories,all_safe,lesson_safe,quiet,quiet_required,reversed_both,eligible,passes,histories,layouts,approved,changed,unchanged,wait,near,both,all_four,raw_protected,touched,accepted,physical,correct_pigment,read,asked,prefix,spoken,earlier,wrong,unsafe,drift,held,early,protected_change,causes,max_gap,up,seconds,thresholds
+v2lagoonmature1checkcputeach,1,v2mature1/u000600.pt,check,cpu,4,4,8,True,8,24,24,8,False,False,32,8,16,8,8,8,8,8,8,0,0,8,16,16,32,8,8,16,16,0,0,0,0,0,0,,0.0,True,696.37,True

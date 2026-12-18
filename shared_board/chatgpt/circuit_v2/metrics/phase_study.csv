@@ -1,0 +1,9 @@
+run,index,origin,seed,k,method,duplicate,fingerprint,n,matched,old,old_even,old_odd,old_quartets,near,near_even,near_odd,near_quartets,lost,gained,before_gap,after_gap,phase_cost,native_ok,recovered,qualified
+v2alignment1,0,16431852,1,16,nearest,False,ef784d9eec22c5019bd5d9362650b7117fff5c53f15410420787d4809dceca9a,64,64,64,32,32,16,64,32,32,16,0,0,0.0,0.0,,True,,True
+v2alignment1,1,16432861,1,20,nearest,False,bf261633a1ae5dc831f334cb34e05cf46cbee9ee1b222e59100bac4607b728fc,64,64,46,32,14,6,64,32,32,16,0,18,0.5625,0.0,True,True,True,True
+v2alignment1,2,16433870,1,24,nearest,False,6e96a257ccc63c5f9274c164c9f40b048e57dd34ed03c694cdf060c3496c702f,64,64,64,32,32,16,64,32,32,16,0,0,0.0,0.0,,True,,True
+v2alignment1,3,16434879,1,20,bilinear,False,5a9762b9d2a124fb4a3b843ca31ec522bd8be889ca36321e079753dbcdf3f6da,64,64,48,32,16,7,64,32,32,16,0,16,0.5,0.0,True,True,True,True
+v2alignment1,4,16435888,1,24,bilinear,False,203ecef31827c384632b7cd9ff933943bb72768ab2d0fc1b68b84b990f8ddc67,64,64,64,32,32,16,64,32,32,16,0,0,0.0,0.0,,True,,True
+v2alignment1,5,16436897,1,20,nearest,True,a5f15cbd4ba8f30e08ab5599cc997cad00adb416b6bc79e60f2acc04224f7a64,64,64,34,20,14,2,64,32,32,16,0,30,0.1875,0.0,,True,,True
+v2alignment1,6,16437906,1,20,bicubic,False,2ec94feaa15726b2397590413fb61c1c42c8e0f9e50ca3438d214bfede85ee3f,64,64,36,32,4,2,64,32,32,16,0,28,0.875,0.0,,True,,True
+v2alignment1,7,16438915,1,24,bicubic,False,08a190eedf80a1752891b77ebf9adbc85a041038d5631c7b84ede2c210fd4f77,64,64,64,32,32,16,64,32,32,16,0,0,0.0,0.0,,True,,True

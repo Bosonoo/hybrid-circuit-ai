@@ -1,0 +1,2 @@
+run,seed,stage,device,checkpoint,split,previous,origin,presented,eligible,readings,writes,contents,links,devices,wrong,missed,histories,retained,safe,complete,all_recognised,probed,collisions,foreign_change,sha256
+v2lessonrejoin1checkcputeach,1,rehearse_rejoin,cpu,v2rejoin1/u000600.pt,check,,15811653,288,280,288,280,280,0,0,0,0,8,8,8,8,272,272,0,0,8f3193f749ee624f8c59b854d9d0ba8f7976241074088e19f4bb992a64da20b8

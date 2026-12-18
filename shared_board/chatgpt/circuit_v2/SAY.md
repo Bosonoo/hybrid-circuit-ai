@@ -54,3 +54,22 @@ foreach ($i in 1,2,3) {
 ## Results with actual simulated typing
 
 On [the printed fixture](metrics/say_light.csv) each of seeds 1, 2 and 3 used all the correct key events on 60/60 novel suggestions. Each withheld on all 60 wrong topics, all 60 foreign pages, all 40 new decisions without an offer, all 40 decisions made on the foreign page and all 64 additional negatives. With a prior offer they chose the correct continuation on 19/20 changes and 20/20 keeps. The decision set includes one repeated item to maintain the original optical pairing, 39 distinct positives in total. The only refusal was "Switch to that one." There was no wrong direction or attempted motor event. These scores depend on an imposed pending state and a controlled display. The [interrupted picture](PENDING.md) and [interruption while drawing](MID.md) require that state to emerge in the same live history.
+
+## What stopped the hand before looking for paint
+
+The raw examiner marked some failures `swatch_find`. [Recounting](metrics/origin_causes.csv) the access events shows that the exact owner sentence had arrived, the decision was zero and the hand never drove to the swatch. The [onset test](origin_support.py) found an unsupported first event for “Switch to that one.” The existing category predictor itself had high confidence in the right choice.
+
+From practice voltages alone, the new fit treats a prefix as optional when the same continuation was also seen without that prefix for at least two distinct first events. Add the implied onset of a previously prefixed continuation to the existing support basis. The change rank grew from 46 to 47, keep stayed at 52. The five optional openings per class and the added support come only from the practice labels. There is no phrase comparison in use. Speech network, 600 updates, confidence, electrical state size and .020 cut stayed fixed.
+
+- Every circuit and GRU fit went from 82 to 83 of 83 combinations and kept zero wrong approvals on the 1,024 protected, 1,024 contradictory and 1,024 new doubtful questions or conflicts.
+- When withheld from support training only, initial commands went from 0/17 to 17/17 on every fit. The upstream networks saw these lessons during their original training.
+- **Failed** on the 456 new doubled-opening lines. Both versions of all six fits made only 24/228 change and 24/228 keep decisions. In this grammar “okay, please” and other courtesy sequences are assumed unambiguous by the examiner. Many longer combinations sound artificial. General permission behaviour does not follow from this test. The new support was kept out of the active motor candidates.
+
+```powershell
+foreach ($i in 1,2,3) {
+    & $py -I -B -u origin_test.py --checkpoint "v2deliberate$i/u000600.pt" --name "v2origin$i"
+}
+& $py -I -B -u origin_scores.py
+```
+
+See the [full panels](metrics/origin_panels.csv), [folds](metrics/origin_folds.csv) and [withheld events](metrics/origin_withheld.csv). The [generator](origin_school.py) removes overlap before sampling. No physical action was scored during this direct listener test.

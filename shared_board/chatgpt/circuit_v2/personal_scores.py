@@ -39,6 +39,14 @@ def emit():
     rejoin_scores.emit()
     import inhibit_scores
     inhibit_scores.emit()
+    import lesson_scores
+    lesson_scores.emit()
+    import pane_scores
+    pane_scores.emit()
+    import origin_scores
+    origin_scores.emit()
+    import phase_scores
+    phase_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

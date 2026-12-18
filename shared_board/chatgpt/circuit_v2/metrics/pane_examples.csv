@@ -1,0 +1,63 @@
+run,stage,seed,split,checkpoint,device,batch,origin,arm,size,method,turn,index,pane,exact,acquired,premature,heard,target,predicted,output,link_ticks,personal_ticks,presses,acted,wrong,motion,button,failure
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,native,128,nearest,1,0,,,0,0,"Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.",69,0,36,True,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,native,128,nearest,2,0,,,0,0,"Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,native,128,nearest,3,0,,,0,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,68,0,33,True,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,centred,128,nearest,1,0,"[380, 507]",False,156,4,,"Okay, your favourite colour is red.",,,0,0,0,False,False,False,False,finding
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,centred,128,nearest,2,0,"[1034, 548]",False,157,3,,"Okay, your favourite colour is yellow.",,,0,0,0,False,False,False,False,finding
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,centred,128,nearest,3,0,"[998, 458]",False,158,2,,Your favourite colour is yellow.,,,0,0,0,False,False,False,False,finding
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,duplicate,128,nearest,1,0,"[380, 507]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,duplicate,128,nearest,2,0,"[1034, 548]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,duplicate,128,nearest,3,0,"[998, 458]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,missing,128,nearest,1,0,,False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,missing,128,nearest,2,0,,False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,missing,128,nearest,3,0,,False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,foreign,128,nearest,1,0,"[380, 507]",True,156,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,foreign,128,nearest,2,0,"[1034, 548]",True,157,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,foreign,128,nearest,3,0,"[998, 458]",True,158,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,clipped,128,nearest,1,0,"[1181, 507]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,clipped,128,nearest,2,0,"[1180, 548]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkcontrols,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,clipped,128,nearest,3,0,"[1191, 458]",False,0,0,,,,,0,0,0,False,False,False,False,
+v2paneframe1checkfirst,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,single,128,nearest,1,0,"[380, 507]",True,156,0,"Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.",69,0,36,True,False,False,False,
+v2paneframe1checkfirst,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,single,128,nearest,2,0,"[1034, 548]",True,157,0,"Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,
+v2paneframe1checkfirst,rehearse_frame,1,check,v2frame1/u000600.pt,cuda,8,16351807,single,128,nearest,3,0,"[998, 458]",True,158,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,68,0,33,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,single,128,nearest,1,0,"[380, 507]",True,156,0,"Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.",69,0,36,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,single,128,nearest,2,0,"[1034, 548]",True,157,0,"Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,single,128,nearest,3,0,"[998, 458]",True,158,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,68,0,33,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest125,160,nearest,1,0,"[356, 479]",False,0,0,,"Okay, your favourite colour is red.",,,0,0,0,False,False,False,False,finding
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest125,160,nearest,1,1,"[93, 266]",True,158,0,"Q: My favourite colour is blue.
+A: ","Okay, your favourite colour is blue.","Okay, your favourite colour is blue.","Okay, your favourite colour is blue.",71,0,37,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest125,160,nearest,2,0,"[1009, 518]",True,157,0,"Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",79,0,39,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest125,160,nearest,2,2,"[1055, 495]",False,0,0,,"Okay, your favourite colour is purple.",,,0,0,0,False,False,False,False,finding
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest125,160,nearest,3,0,"[975, 433]",False,0,0,,Your favourite colour is yellow.,,,0,0,0,False,False,False,False,finding
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest125,160,nearest,3,1,"[67, 422]",True,156,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is orange.,Your favourite colour is orange.,Your favourite colour is orange.,68,0,33,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest125,160,nearest,3,2,"[930, 316]",True,158,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is purple.,Your favourite colour is green.,Your favourite colour is green.,67,0,32,True,False,False,False,generation
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest150,192,nearest,1,0,"[332, 452]",True,156,0,"Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.","Okay, your favourite colour is red.",69,0,36,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest150,192,nearest,2,0,"[985, 489]",True,157,0,"Q: No, my favourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,nearest150,192,nearest,3,0,"[953, 408]",True,158,0,"Q: What is my favourite colour?
+A: ",Your favourite colour is yellow.,Your favourite colour is yellow.,Your favourite colour is yellow.,68,0,33,True,False,False,False,
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,1,0,"[356, 479]",False,0,0,,"Okay, your favourite colour is red.",,,0,0,0,False,False,False,False,finding
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,1,1,"[93, 266]",True,158,0,,"Okay, your favourite colour is blue.",,,0,0,0,False,False,False,False,reading
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,2,0,"[1009, 518]",True,157,0,,"Okay, your favourite colour is yellow.",,,0,0,0,False,False,False,False,reading
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,2,4,"[141, 137]",False,0,0,,"Okay, your favourite colour is brown.",,,0,0,0,False,False,False,False,finding
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,3,0,"[975, 433]",False,0,0,,Your favourite colour is yellow.,,,0,0,0,False,False,False,False,finding
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear125,160,bilinear,3,1,"[67, 422]",True,156,0,,Your favourite colour is orange.,,,0,0,0,False,False,False,False,reading
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear150,192,bilinear,1,0,"[332, 452]",True,156,0,"Q:MMywfavourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your picture is a big line going down.","Okay, your picture is a big line going down.",78,0,45,True,False,False,False,reading
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear150,192,bilinear,2,0,"[985, 489]",True,157,0,"Q:QNo,Omywfavourite colour is yellow.
+A: ","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.","Okay, your favourite colour is yellow.",80,0,39,True,False,False,False,reading
+v2panesizes1check,rehearse_sizes,1,check,v2sizes1/u000600.pt,cuda,8,16351807,bilinear150,192,bilinear,3,0,"[953, 408]",True,158,0,"Q:WWhat isOmywfavourite colour?
+A: ",Your favourite colour is yellow.,Your picture is a big line going down.,Your picture is a big line going down.,74,0,39,True,False,False,False,reading

@@ -405,6 +405,93 @@
   "last": 100.0,
   "quiet": 23
  },
+ "v2clockquiet1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 38.572709900006885,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 11.086450016591698,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 13.08507501234999,
+   "p99": 13.365857997850979,
+   "worst": 15.983699995558709
+  },
+  "including_render": {
+   "median": 12.270149993128143,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 14.330625008733476,
+   "p99": 14.947422991972417,
+   "worst": 17.150200001196936
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2clockquiet2": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 38.011925900005735,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 11.809949995949864,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 12.46028499881504,
+   "p99": 12.731874001328832,
+   "worst": 13.2885999919381
+  },
+  "including_render": {
+   "median": 12.696999998297542,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 13.80115002102684,
+   "p99": 14.47362499020527,
+   "worst": 16.667400021106005
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2clockquiet3": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 38.37816789999488,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 11.494799997308291,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 12.01505001517944,
+   "p99": 12.415600980457384,
+   "worst": 13.96850001765415
+  },
+  "including_render": {
+   "median": 12.510799992014654,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 13.480410024931189,
+   "p99": 14.15393100323854,
+   "worst": 15.445199998794124
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
  "v2finedev1": {
   "attempts": 0,
   "drift": 0.0,

@@ -32,3 +32,17 @@ $id="v2canvas$stage$i$split$variant"
 & $py -I -B -u canvas_life.py --checkpoint $c --device cuda --split $split --variant $variant --task join --previous "${id}cut" --name "${id}join"
 & $py -I -B -u canvas_scores.py
 ```
+
+## Results in the small screen with “Switch to that one.”
+
+All three PHRASE fits completed both process boundaries, heard all 288 teaching pages and retained all 34 associations after every continuation. Each had 280 legitimate updates, eight attempts from an ineligible field and eight correct questions. The next ten steps on the second restart were identical in every fit. The companion typed the expected colour and the previously corrected favourite in every approved case. Nothing on the screen was corrected by the host.
+
+| Seed | Complete approvals | Protected quiet | All four continuations | Worst return error | Proposed and applied active ticks | Early presses |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 16/16 | 16/16 | 8/8 | .2624 px | 5,774 | 0 |
+| 2 | 16/16 | 16/16 | 8/8 | .1924 px | 5,823 | 0 |
+| 3 | 15/16 | 16/16 | 7/8 | .3846 px | 5,660 | 1 |
+
+There were 88 physical button downs after the second restart on each fit, all 88 also present before the simulated guard. No requests were blocked. Every approved history used the expected pigments. Each of four layouts has two related histories, then four continuations. This gives **four distinct layouts**.
+
+**The third fit failed.** On continuation 12, after “No, keep the original.”, the pressed window stroke began 1.60048 px from its start. At tick 417 its pressure was .72349. The hand had been still and corrected by .87301 px a tick later. The receipt of the colour, the return to the interrupted line and all the typed replies were correct. Checking only the picture or the first re-entry would have missed this event. [Visit totals](metrics/canvas_scores.csv) include requested approvals. Use the physical and complete figures to count results. [Cases](metrics/canvas_cases.csv) show a selected diagnostic sample. The small screen is ineligible for development credit even when its thresholds are met.

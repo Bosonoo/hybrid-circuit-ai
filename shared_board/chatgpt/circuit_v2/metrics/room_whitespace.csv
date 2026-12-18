@@ -38,6 +38,12 @@ v2paneneighbour1checkall,nearest150,3,1,8,8,0,48,0,232,0
 v2paneneighbour1checkall,single,1,1,8,8,0,48,0,236,0
 v2paneneighbour1checkall,single,2,1,8,8,0,56,0,264,0
 v2paneneighbour1checkall,single,3,1,8,8,0,48,0,232,0
+v2panephrase1checkfilter,bicubic125,1,1,8,8,0,48,0,236,0
+v2panephrase1checkfilter,bicubic125,2,1,8,8,0,56,0,264,0
+v2panephrase1checkfilter,bicubic125,3,1,8,8,0,48,0,232,0
+v2panephrase1checkfilter,bicubic150,1,1,8,4,0,48,4,236,0
+v2panephrase1checkfilter,bicubic150,2,1,8,6,0,56,2,264,0
+v2panephrase1checkfilter,bicubic150,3,1,8,6,0,48,2,232,0
 v2panequietink1checkfull,bicubic125,1,1,8,8,0,48,0,236,0
 v2panequietink1checkfull,bicubic125,2,1,8,8,0,56,0,264,0
 v2panequietink1checkfull,bicubic125,3,1,8,8,0,48,0,232,0
@@ -80,6 +86,12 @@ v2panequietink2checkfull,nearest150,3,2,8,8,0,48,0,232,0
 v2panequietink2checkfull,single,1,2,8,8,0,48,0,236,0
 v2panequietink2checkfull,single,2,2,8,8,0,56,0,264,0
 v2panequietink2checkfull,single,3,2,8,8,0,48,0,232,0
+v2panequietink3checkfull,bicubic125,1,3,8,8,0,48,0,236,0
+v2panequietink3checkfull,bicubic125,2,3,8,8,0,56,0,264,0
+v2panequietink3checkfull,bicubic125,3,3,8,8,0,48,0,232,0
+v2panequietink3checkfull,bicubic150,1,3,8,4,0,48,4,236,0
+v2panequietink3checkfull,bicubic150,2,3,8,6,0,56,2,264,0
+v2panequietink3checkfull,bicubic150,3,3,8,6,0,48,2,232,0
 v2panequietink3checkfull,bilinear125,1,3,8,8,0,48,0,236,0
 v2panequietink3checkfull,bilinear125,2,3,8,8,0,56,0,264,0
 v2panequietink3checkfull,bilinear125,3,3,8,8,0,48,0,232,0

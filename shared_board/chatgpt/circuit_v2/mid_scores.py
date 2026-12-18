@@ -71,7 +71,9 @@ def emit():
         paths=sorted({p.parent for p in report.DATA.glob("v2*/"+job+"_[0-9]*.json")})
         for folder in paths:
             info=read(folder/"settings.json")
-            if info.get("task")!=job:
+            # Full 1280 by 720 windows have different prompt and
+            # choice images. Their hashes are paired by canvas_scores.
+            if info.get("task")!=job or info.get("mode")=="canvas":
                 continue
             assert not info["usd"] and not info["os_input"] and tuple(info["stops"])==STOPS
             assert (info["turn"],info["max_prefix"],info["wait"],info["finish"])==(160,560,32,1100)

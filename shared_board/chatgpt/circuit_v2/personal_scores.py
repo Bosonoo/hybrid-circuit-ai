@@ -62,6 +62,9 @@ def emit():
     wall_scores.emit()
     tile_scores.emit()
     canvas_scores.emit()
+    import mirror_scores,scribe_scores
+    mirror_scores.emit()
+    scribe_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

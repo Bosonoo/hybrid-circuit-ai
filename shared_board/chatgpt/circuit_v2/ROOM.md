@@ -103,3 +103,7 @@ foreach ($i in 1,2,3) {
 }
 & $py -I -B -u tile_audit.py --previous v2proofread2check --tests learn --name v2tileproof2first
 ```
+
+## Retest with the calibrated space contact
+
+The same held layouts at native resolution on the larger screen now have [complete measurements](metrics/room_panels.csv) for all three QUIETINK fits. All saw the intended panel on all 43,200 graphical ticks. Each typed 3,348 characters, completed 16/16 approvals and abstained on all eight refusals and eight uncertain requests. The raw and applied active button counts matched at 6,801, 7,057 and 6,638 respectively. There was no early press, veto, focus error or held button after the visit. The eight layouts recur across conditions and seeds. The title pattern and simulated foreground switches remain supplied conventions.

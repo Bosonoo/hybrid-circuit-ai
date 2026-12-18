@@ -16,6 +16,15 @@ def architecture(stage):
     if stage in ("rehearse_patient","rehearse_brush"):
         from sustain import Patient,Brush
         return Patient if stage=="rehearse_patient" else Brush
+    if stage=="rehearse_scriber":
+        from scriber import Scriber
+        return Scriber
+    if stage=="rehearse_scribe":
+        from scribe import Scribe
+        return Scribe
+    if stage=="rehearse_mirror":
+        from mirror import Mirror
+        return Mirror
     if stage=="rehearse_kernel":
         from kernel_view import Kernel
         return Kernel

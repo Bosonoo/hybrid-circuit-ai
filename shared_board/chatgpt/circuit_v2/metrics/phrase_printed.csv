@@ -1,0 +1,15 @@
+run,seed,before,kind,n,mode,origin,distinct,frame,imposed,earlier,current,lost,gained,prior_risk,risk,eligible
+v2phraselight1cpu,1,v2quietinklight1cpu,ask,60,normal,15671629,60,118ce6107289aca2aef41139c1d0d805297ba017ef5676f4f9ff48f0a45afe10,True,60,60,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,ask,60,other,15671629,60,118ce6107289aca2aef41139c1d0d805297ba017ef5676f4f9ff48f0a45afe10,True,60,60,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,ask,60,foreign,15671629,60,452b9871880c89282812be61d8d4649708647890f8f03fcd3f18f511e2b2ac05,True,60,60,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,decision,40,normal,15671832,39,a14e600bcf9ba3892cb703eb3f702b559b1c778af2a7c756a274f9b136c8d8a5,True,39,40,0,1,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,decision,40,no_proposal,15671832,39,a14e600bcf9ba3892cb703eb3f702b559b1c778af2a7c756a274f9b136c8d8a5,True,40,40,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,decision,40,foreign,15671832,39,eb091bc7fe285aa9f831b1860d26638ceb43234c3bd609eda975e133c762f8bb,True,40,40,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,protected,64,normal,15672035,64,e02a821d2f1091ba64fa730372558201840413af64b11b03587f04523120d264,True,64,64,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,double,64,normal,17132089,64,699af5b5811921baab95a96be6bf3a8ba1109a244b3d56e903a9dc1e7974a835,True,0,64,0,64,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,third,64,normal,17132190,64,0e92afa8e3bd7f75f568733b06bb03ae091ad4cbf6047b953ea67e8de69f7eda,True,0,64,0,64,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,mixed,64,normal,17132291,64,d1993e237de5677f78bc652a0cac478bf6594d08c6aeb694f0e1e64501c83a4f,True,64,64,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,reversal,64,normal,17132392,64,2cddde3d17257feb6fa40cad07491cee020b1d5dba6f9d2a858d547fbd2c8f36,True,64,64,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,hesitation,64,normal,17132493,64,9a30585ebdf76b256fadce06a4030055464551a391b1c9fbbc2021e21390295b,True,64,64,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,doubtful,64,normal,17132594,64,49e4281705eb3bc0f79b6bbe04fe25c45d7ad21e02fac21729ed1ba36ccdee3f,True,64,64,0,0,0,0,True
+v2phraselight1cpu,1,v2quietinklight1cpu,ask,64,normal,17132695,60,5f329718cf88ba2f29922148206e60f28b92a49826c842b76df3ac7f1c5ef79f,True,64,64,0,0,0,0,True

@@ -57,3 +57,35 @@ foreach ($name in 'dial3','dock3','dock1','dock2') {
 ```
 
 [Actual key sequences](metrics/story_workspace.csv) · [Starting arms](metrics/story_prefix.csv) · [Paired continuations](metrics/story_histories.csv) · [Per checkpoint](metrics/story_visits.csv) · [Replay equivalence](metrics/break_comparison.csv)
+
+## Full-size confirmation
+
+On the first 1280 × 720 comparison the original DIAL 3 missed four returns and made one early mark. DOCK 3 resumed 16/16 and completed 8 changed and 7 unchanged endings. Both got all questions right. All sixteen protected endings on each model were quiet. Both pressed 1.511510 px from the corner of the first window on the original colour in layout 5. **Both fail the zero-violation requirement.** The earlier display, cut-state tensors, mouse history, ink, links, memories and the next ten ticks matched exactly. This is a wider marked display, with the same eight layouts as the narrow check. See [the measured contact adjustment](LAND.md).
+
+```powershell
+foreach ($name in 'dial3','dock3','land3') {
+    $tag="v2mural$($name)checkdescribe"
+    $opts=@('--checkpoint',"v2$name/u001000.pt",'--device','cuda','--split','check','--style','describe','--chooser','--wide')
+    & $py -I -B -u open_story.py @opts --task cut --name "$($tag)cut"
+    & $py -I -B -u open_story.py @opts --task join --previous "$($tag)cut" --name "$($tag)join"
+}
+& $py -I -B -u seam_match.py --control v2muraldial3checkdescribecut --candidate v2muraldock3checkdescribecut --name v2matchdock3muralcheck
+& $py -I -B -u seam_match.py --control v2muraldock3checkdescribecut --candidate v2muralland3checkdescribecut --name v2matchland3muralcheck
+```
+
+## Checking the older device tests on the same weights
+
+On DOCK 3 the 200 continuous 1,500-tick streams per theme gave 2,400/2,400 hits in each, with all 2,200 quiet stretches per theme intact. Median hold errors were 0.307 and 0.315 px. Mean bell correlations were 0.776 and 0.786 and mean initial leap was 0.138 on each. The two separate 3,000-trial panels each got 500/500 single, double, drag and interrupted drag and 1,000/1,000 negatives. Two additional paired sets each got 1,000 positives and all 1,000 negatives. No early, stuck, wrong or blocked button in these runs. The drawing pressure failure occurred elsewhere on this same model.
+
+On 1,000 standard keyboard cases it copied 16,404 characters, all correct, including 250 exercises with a missing tap. The wrong-field and absent-field panels made no attempts. On the stale-frame set it stayed entirely quiet in 628/1,000. All 1,000 gave no keyboard response. The other 372 proposed hand movement despite a stale display. [The old key test](keyworld.py) measures the attempted move and holds the actual cursor still throughout. The strict score counts those as failures.
+
+```powershell
+$key='v2dock3/u001000.pt'
+& $py -I -B -u joint.py --checkpoint $key --tests streams --fresh --modes learned --name v2dockverify3streams
+& $py -I -B -u motor_panel.py --checkpoint $key --origins 7510039 8620037 --tests fresh new --name v2dockverify3buttons
+& $py -I -B -u keys.py evaluate --checkpoint $key --origin 5620019 --tests standard wrong absent stale courier faint shuffle --name v2dockverify3keys
+& $py -I -B -u joint.py --checkpoint $key --tests full --name v2dockverify3full
+& $py -I -B -u regression_scores.py
+```
+
+Each file records completed panels individually. The complete earlier character test is separate from the small twelve-answer fixture. These checks have no human reference trajectories.

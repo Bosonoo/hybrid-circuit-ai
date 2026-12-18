@@ -40,7 +40,7 @@ def emit():
     for f in sorted(report.DATA.glob("v2match*/settings.json")):
         root=f.parent.relative_to(report.DATA)
         m=report.read(root/f.name)
-        if m.get("stage") not in ("seam","hinge","dock"):
+        if m.get("stage") not in ("seam","hinge","dock","land","mail","visor"):
             continue
         base=dict(run=root.name,**report.subset(m,"seed stage control candidate mode split"))
         for origin in m["origins"]:

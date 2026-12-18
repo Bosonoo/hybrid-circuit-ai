@@ -1,0 +1,7 @@
+run,seed,arm,checkpoint,subject,drawing_code,greeting,tell,immediate,correction,describe,cup,late,drawing,ball,corrected_immediate,corrected_describe,corrected_cup,corrected_late,corrected_drawing,corrected_ball,passed,lost,critical
+v2five1,1,dock,v2dock1/u001000.pt,teacher,"[3, 7, 1]",10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,True,[],[]
+v2five1,1,quill,v2quill1/u000060.pt,teacher,"[3, 7, 1]",10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,True,[],[]
+v2five1,1,nib,v2nib1/u000060.pt,teacher,"[3, 7, 1]",10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,True,[],[]
+v2five2,2,dock,v2dock2/u001000.pt,teacher,"[3, 7, 1]",10,10,10,10,10,10,2,10,10,10,10,10,2,10,10,False,[],[]
+v2five2,2,quill,v2quill2/u000060.pt,teacher,"[3, 7, 1]",10,10,10,10,9,10,5,9,10,10,9,10,7,8,10,False,"[['corrected_describe', 'Oscar'], ['corrected_drawing', 'Oscar'], ['corrected_drawing', 'Rosie'], ['describe', 'Oscar'], ['drawing', 'Oscar']]","[['corrected_drawing', 'Oscar'], ['corrected_drawing', 'Rosie'], ['drawing', 'Oscar']]"
+v2five2,2,nib,v2nib2/u000060.pt,teacher,"[3, 7, 1]",10,10,10,10,10,10,6,10,10,10,10,10,7,10,10,False,[],[]

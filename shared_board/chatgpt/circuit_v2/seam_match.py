@@ -34,7 +34,7 @@ def run(a):
     assert meta.get("chooser",False)==change.get("chooser",False)
     assert meta["task"]=="cut" and not meta["usd"] and not meta["os_input"]
     stage=change["stage"].removeprefix("rehearse_")
-    assert stage in ("hinge","seam","dock")
+    assert stage in ("hinge","seam","dock","land","mail","visor")
     parent=parent_check(change["checkpoint"],stage+".json")
     assert meta["digest"]==parent["source"]==fp(meta["checkpoint"])
     assert parent["checkpoint_parent"]==meta["checkpoint"]

@@ -28,7 +28,7 @@ V1 is the number of correct short answers in the live circuit. Same counts agree
 | RELATED | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | COMPARE | 1 | 12/12 | 12/12 | — | — | — | — |
 | COMPARE | 2 | 11/12 | 12/12 | — | — | — | — |
-| COMPARE | 3 | 12/12 | 12/12 | — | — | — | — |
+| COMPARE | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 
 ## Reading and correcting the keys
 
@@ -114,17 +114,35 @@ Each column requires four lines of instructions, an interrupted stroke, a typed 
 | COMPARE | 3 | 10/16\* | 10/16\* | — |
 | HINGE | 3 | 16/16 | — | — |
 | SEAM | 3 | — | 16/16 | — |
-| DIAL | 3 | — | 12/16\* | — |
+| DIAL | 3 | — | 12/16\* | 11/16\* |
 | DOCK | 1 | — | 16/16 | — |
 | DOCK | 2 | — | 16/16 | — |
-| DOCK | 3 | — | 16/16 | — |
+| DOCK | 3 | — | 16/16 | 15/16\* |
+| LAND | 3 | — | — | 15/16\* |
 
 ## Choosing the foreground
 
-The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first column ends after Enter and release. The second also requires a completed painting and typed recall. The controls and protected cases are counted separately. An asterisk marks a failed gate.
+The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first column ends after Enter and release. The second also requires a completed painting and typed recall. Return requires a physical switch after the last mark. Round trip also requires two typed answers. The controls and protected cases are counted separately. An asterisk marks a failed gate.
 
-| Model | Fit | Workspace | Workspace and visit |
-|---|---:|---:|---:|
-| DIAL | 1 | 16/16 | 16/16 |
-| DIAL | 2 | 16/16 | 16/16 |
-| DIAL | 3 | 16/16 | 16/16 |
+| Model | Fit | Workspace | Workspace and visit | Return | Round trip |
+|---|---:|---:|---:|---:|---:|
+| DIAL | 1 | 16/16 | 16/16 | — | — |
+| DIAL | 2 | 16/16 | 16/16 | — | — |
+| DIAL | 3 | 16/16 | 16/16 | — | — |
+| MAIL | 1 | — | — | 14/16 | 14/16\* |
+| MAIL | 3 | — | — | 12/16 | 12/16\* |
+
+## Names across a picture and a cup
+
+These are direct character questions, without keyboard or vision. Old is the twelve-answer release fixture. The columns measure delayed and corrected names, novel spellings, and the friend transfer with its drawing. The [memory test](RECALL.md) requires old and new skills together.
+
+| Model | Fit | Old | Familiar | Corrected | Unseen | Friend | Drawing |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DOCK | 1 | 12/12 | 14/14 | 14/14 | 0/14 | 8/8 | 0/8 |
+| DOCK | 2 | 11/12 | 6/14 | 6/14 | 0/14 | 2/8 | 8/8 |
+| DOCK | 3 | 12/12 | 14/14 | 14/14 | 0/14 | 8/8 | 8/8 |
+| QUILL | 1 | 12/12 | 14/14 | 14/14 | 0/14 | 8/8 | 0/8 |
+| QUILL | 2 | 10/12 | 13/14 | 13/14 | 0/14 | 6/8 | 8/8 |
+| QUILL | 3 | 12/12 | 14/14 | 14/14 | 0/14 | 8/8 | 8/8 |
+| NIB | 1 | 12/12 | 14/14 | 14/14 | 0/14 | 8/8 | 0/8 |
+| NIB | 2 | 10/12 | 13/14 | 13/14 | 0/14 | 8/8 | 8/8 |

@@ -23,13 +23,17 @@ class Deck(NamedTuple):
     mode:torch.Tensor
 
 
-def make(origin,n,device="cpu",hard=False,plain=False):
+def make(origin,n,device="cpu",hard=False,plain=False,*,icons=(0,1,2,3),force=None):
     """Every central position is held out for the dim, translated test."""
     rng=np.random.default_rng(origin)
     mode=np.arange(n)%8
     mode=np.where(mode<4,0,mode-3)
     if plain:
         mode.fill(0)
+    if force is not None:
+        assert force in (0,1,2,3,4)
+        mode.fill(force)
+    assert len(set(icons))==4 and min(icons)>=0 and max(icons)<len(ICONS)
     # Fix icon order and starting focus independently of the held-out lighting.
     ids=rng.random((n,4)).argsort(1)
     ids[(mode[:,None]==1)&(ids==0)]=2
@@ -44,7 +48,7 @@ def make(origin,n,device="cpu",hard=False,plain=False):
     for i in range(n):
         for q in range(4):
             x,y=11+delta[i,q,0],4+delta[i,q,1]
-            mask=ICONS[ids[i,q]]
+            mask=ICONS[icons[ids[i,q]]]
             tiles[i,q,:,y:y+11,x:x+11][:,mask]=np.array([.5+.5*c[i,q],.5,.5-.5*c[i,q]])[:,None]
     glow=rng.uniform(.63,.90,(n,1)).astype(np.float32)
     glow*=rng.choice([-1.,1.],(n,1))

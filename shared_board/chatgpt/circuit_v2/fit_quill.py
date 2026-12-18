@@ -1,4 +1,4 @@
-"""Fit four native write offsets with no new cell, learned readout or observer.
+"""Fit native write offsets with no new cell, learned readout or observer.
 
 A step is four independent conversations. Answers in practice are loss targets.
 At the boundary no conversation is live. The next four derive from the index.
@@ -25,6 +25,7 @@ from visit_full import fp,write
 
 PARAM="core.cfb.links.w_b"
 STAGE="rehearse_quill"
+PARAMETERS={STAGE:PARAM,"rehearse_nib":"core.cfb.links.w_x"}
 STEPS=60
 HALF=30
 REPLAY=10
@@ -33,10 +34,12 @@ BOUND=1.5
 COST=.001
 
 
-def select(net):
+def select(net,stage=STAGE):
     net.requires_grad_(False)
-    bias=net.core.cfb.links.w_b.requires_grad_(True)
-    assert bias.numel()==4 and list(k for k,p in net.named_parameters() if p.requires_grad)==[PARAM]
+    key=PARAMETERS[stage]
+    bias=net.get_parameter(key).requires_grad_(True)
+    expected=(4,) if stage==STAGE else (65,4)
+    assert tuple(bias.shape)==expected and list(k for k,p in net.named_parameters() if p.requires_grad)==[key]
     return bias
 
 
@@ -54,8 +57,8 @@ def lesson(model,packet):
     return loss,chosen[active],int(((chosen!=y)&active).sum())
 
 
-def setup(net):
-    bias=select(net)
+def setup(net,stage=STAGE):
+    bias=select(net,stage)
     adam=torch.optim.Adam([bias],lr=LR,foreach=False)
     scheduler=torch.optim.lr_scheduler.LambdaLR(adam,lambda _:1.)
     return bias,adam,scheduler
@@ -77,7 +80,7 @@ def learn(model,plan,pool,original,i):
         assert torch.isfinite(bias).all()
     return dict(step=i,ticks=data[0].numel(),answers=len(decisions),errors=wrong,
                 objective=float(loss.detach()),cross_entropy=float(err.detach()),grad=float(norm),
-                delta=(bias.detach()-original).tolist(),
+                delta=(bias.detach()-original).flatten().tolist(),
                 choices=release.digest(decisions.contiguous().numpy().tobytes()))
 
 
@@ -91,8 +94,8 @@ def snapshot(net,cfg,plan,original,i,hist,meta,src):
 
 def restore(path):
     net,d=assembly.load(path,"cpu")
-    assert d["config"]["stage"]==STAGE and d["step"]+1==d["stream"]["next_batch"]
-    plan=setup(net)
+    assert d["config"]["stage"] in PARAMETERS and d["step"]+1==d["stream"]["next_batch"]
+    plan=setup(net,d["config"]["stage"])
     plan[1].load_state_dict(d["adam"])
     plan[2].load_state_dict(d["scheduler"])
     ck.restore(d["rng"],"cpu")
@@ -121,19 +124,21 @@ def fit(a):
     assert parent["config"]["stage"]=="rehearse_dock"
     info=parent_check(a.checkpoint,"dock.json")
     assert info["verified"] and seed==info["seed"]
-    cfg=replace(Config(**parent["config"]),stage=STAGE,batch=q.BATCH,horizon=STEPS,
+    stage="rehearse_"+a.target
+    key=PARAMETERS[stage]
+    cfg=replace(Config(**parent["config"]),stage=stage,batch=q.BATCH,horizon=STEPS,
                 device="cpu",lr=LR,ticks=0)
     src=ck.source()
     release.legacy().cl.FAST["on"]=False
     pool,held=q.catalog()
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)
-    meta=dict(seed=seed,stage=STAGE,checkpoint_parent=a.checkpoint,source=info["sha256"],
-        steps=STEPS,device="cpu",parameter=PARAM,trainable=4,lr=LR,clip=1.,max_delta=BOUND,
+    meta=dict(seed=seed,stage=cfg.stage,checkpoint_parent=a.checkpoint,source=info["sha256"],
+        steps=STEPS,device="cpu",parameter=key,trainable=net.get_parameter(key).numel(),lr=LR,clip=1.,max_delta=BOUND,
         cost=COST,batch=q.BATCH,origin=q.SEED,privileged="direct teacher-forced characters",
         os_input=False,usd=0.,pool=len(pool),held=len(held))
     ck.record(folder/"settings.json",dict(**meta,at=now(),sources=src,config=asdict(cfg)))
-    plan=setup(net)
+    plan=setup(net,cfg.stage)
     original=plan[0].detach().clone()
     hist=[]
     start=time.perf_counter()
@@ -143,7 +148,8 @@ def fit(a):
         with (folder/"progress.jsonl").open("a",encoding="utf-8") as f:
             f.write(json.dumps(row,allow_nan=False)+"\n")
         if i==1 or i%10==0:
-            print(i,round(row["cross_entropy"],6),row["errors"],row["answers"],row["delta"],flush=True)
+            print(i,round(row["cross_entropy"],6),row["errors"],row["answers"],
+                  row["delta"] if len(row["delta"])==4 else (min(row["delta"]),max(row["delta"])),flush=True)
         if i in (HALF,HALF+REPLAY,STEPS):
             obj=snapshot(net,cfg,plan,original,i,hist,meta,src)
             if i==HALF:
@@ -158,10 +164,10 @@ def fit(a):
     after,stored=assembly.load(final,"cpu")
     assert ck.differences(after.state_dict(),net.state_dict())==0.
     altered=[k for k,v in stored["model"].items() if not torch.equal(v,parent["model"][k])]
-    assert altered==[PARAM],altered
+    assert altered==[key],altered
     dims=after.dimensions(after.initial(1))
     assert all(dims[key]==info["dimensions"][key] for key in ("active_legacy","additions","state"))
-    ck.record(folder/"quill.json",dict(**meta,verified=True,checkpoint=final,sha256=fp(final),
+    ck.record(folder/(a.target+".json"),dict(**meta,verified=True,checkpoint=final,sha256=fp(final),
              elapsed=time.perf_counter()-t,seconds=seconds,replay=proof,dimensions=dims,
              delta=hist[-1]["delta"],ticks=sum(r["ticks"] for r in hist),
              first=hist[0]["objective"],last=hist[-1]["objective"]))
@@ -195,6 +201,7 @@ def resume(a):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--name",required=True)
+    p.add_argument("--target",choices=("quill","nib"),default="quill")
     group=p.add_mutually_exclusive_group(required=True)
     group.add_argument("--checkpoint")
     group.add_argument("--resume")

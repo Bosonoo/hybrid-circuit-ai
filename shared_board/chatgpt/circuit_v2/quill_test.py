@@ -25,6 +25,8 @@ from visit_full import fp
 def tasks(family):
     dw=release.legacy().dw
     held=q.catalog()[1]
+    if family=="five":
+        return "teacher",1,held[-1],"middle"
     if family=="transfer":
         return "friend",1,held[0],"right"
     original=next(x for x in dw.PICTURES if q.picture(x)[0][0]==r.PICTURE)
@@ -38,7 +40,7 @@ def examine(model,family):
         other=[names[k] for k in r.OTHER]
         slices=[("familiar",slice(0,r.N)),("unfamiliar",slice(r.N,2*r.N))]
     else:
-        names=q.LONG
+        names=q.FIVE if family=="five" else q.LONG
         other=names[1:]+names[:1]
         slices=[(family,slice(None))]
     n=len(names)
@@ -113,7 +115,7 @@ def run(a):
     torch.set_num_threads(1)
     label=a.checkpoint.split("/")[0]
     stage=json.loads((ck.private(label)/"settings.json").read_bytes())["stage"].removeprefix("rehearse_")
-    assert stage=="quill"
+    assert stage in ("quill","nib")
     source=parent_check(a.checkpoint,stage+".json")
     seed=source["seed"]
     wanted=json.loads((release.HOME/"release.json").read_bytes())["fixtures"][seed-1]["wanted"]

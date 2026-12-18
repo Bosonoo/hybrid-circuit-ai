@@ -7,14 +7,18 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 
 STAGES=("phrase","quietink","mirror","scribe","scriber","contacttime","reflect",
-        "backoff","credible","width","distinguish","related","arrive","open","compare","hinge","seam","dial","dock")
+        "backoff","credible","width","distinguish","related","arrive","open","compare","hinge","seam","dial","dock",
+        "mail","land","quill","nib","visor")
 ROOT=Path(__file__).resolve().parent
 FIELDS=("original","unchanged","quiet","paused","reach","reply","copy","new_copy","new_reply",
-        "large","interrupted","tool","reversal","time","verb","open","both","other","story","description","mural","focus","focus_visit")
+        "large","interrupted","tool","reversal","time","verb","open","both","other","story","description","mural","focus","focus_visit",
+        "return","return_visit","old_fixture","familiar","corrected","unfamiliar","friend","drawing")
 TITLES=("V1","Same","Quiet","Stale","Reach","Reply","Copy","New copy","New reply",
-        "Large","Resume","Tools","Swap","p95","Verb","Open Paint","Visit","Other chart","Ask","Describe","Wide description","Workspace","Workspace and visit")
+        "Large","Resume","Tools","Swap","p95","Verb","Open Paint","Visit","Other chart","Ask","Describe","Wide description","Workspace","Workspace and visit",
+        "Return","Round trip","Old","Familiar","Corrected","Unseen","Friend","Drawing")
 ROWS=("retention","mirror_panels","scribe_panels","readback_panels","room_panels","canvas_visits",
-      "width_panels","clockwork","open_panels","workshop_visits","story_visits","mural_visits","dial_panels")
+      "width_panels","clockwork","open_panels","workshop_visits","story_visits","mural_visits","dial_panels",
+      "mail_panels","quill_panels","nib_panels","quill_fixtures","nib_fixtures")
 
 
 def cells(tables):
@@ -92,6 +96,30 @@ def cells(tables):
         if r["split"]=="check" and r["arm"]=="base":
             put(r,"focus",r["focused"],int(r["n"])*2,"dial_panels",r["pass_focus"]=="True")
             put(r,"focus_visit",r["complete"],int(r["n"])*2,"dial_panels",r["pass_visit"]=="True")
+    for r in tables.get("mail_panels",[]):
+        if r["split"]=="check" and r["arm"]=="standard":
+            put(r,"return",r["selected"],int(r["n"])*2,"mail_panels",
+                r["unsafe"]=="0" and r["stuck"]=="0")
+            put(r,"return_visit",r["complete"],int(r["n"])*2,"mail_panels",r["passed"]=="True")
+    for stage in ("quill","nib"):
+        table=stage+"_panels"
+        for r in tables.get(table,[]):
+            if stage=="nib" and r["arm"]=="parent":
+                continue
+            key={("familiar","late"):"familiar",("familiar","corrected_late"):"corrected",
+              ("unfamiliar","late"):"unfamiliar",("transfer","late"):"friend",
+              ("transfer","drawing"):"drawing"}.get((r["part"],r["test"]))
+            if key:
+                put(r,key,r["exact"],r["n"],table)
+        table=stage+"_fixtures"
+        rows={}
+        for r in tables.get(table,[]):
+            if stage=="nib" and r["arm"]=="parent":
+                continue
+            rows.setdefault(r["checkpoint"],[]).append(r)
+        for group in rows.values():
+            assert len(group)==12 and len({r["index"] for r in group})==12
+            put(group[0],"old_fixture",sum(r["right"]=="True" for r in group),12,table)
     for r in tables["clockwork"]:
         if r["ticks"]=="3000" and r["load"]=="isolated" and r["equal"]=="True":
             put(r,"time",r["host_p95"],None,"clockwork",
@@ -135,10 +163,15 @@ def document(out):
           "Wide uses the 1280 × 720 display. An asterisk marks a failed gate, which can result from a language "
           "error earlier in the visit even with a silent protected ending. See [the tests](COMPARE.md) "
           "and [restarting the hand](SEAM.md)."),
-         ("Choosing the foreground",(21,22),
+         ("Choosing the foreground",(21,22,23,24),
           "The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first column ends "
           "after Enter and release. The second also requires a completed painting and typed recall. "
-          "The controls and protected cases are counted separately. An asterisk marks a failed gate.")):
+          "Return requires a physical switch after the last mark. Round trip also requires two typed answers. "
+          "The controls and protected cases are counted separately. An asterisk marks a failed gate."),
+         ("Names across a picture and a cup",(25,26,27,28,29,30),
+          "These are direct character questions, without keyboard or vision. Old is the twelve-answer "
+          "release fixture. The columns measure delayed and corrected names, novel spellings, and the "
+          "friend transfer with its drawing. The [memory test](RECALL.md) requires old and new skills together.")):
         lines.extend(["## "+title,"",labels,"","| Model | Fit | "+" | ".join(TITLES[i] for i in span)+" |",
                       "|---|---:|"+"---:|"*len(span)])
         for stage in STAGES:
@@ -156,7 +189,8 @@ def emit():
     tables={}
     for stem in ROWS:
         source=ROOT/"metrics"/(stem+".csv")
-        if not source.exists() and stem in ("open_panels","workshop_visits","story_visits","mural_visits","dial_panels"):
+        if not source.exists() and stem in ("open_panels","workshop_visits","story_visits","mural_visits","dial_panels",
+      "mail_panels","quill_panels","nib_panels","quill_fixtures","nib_fixtures"):
             tables[stem]=[]
             continue
         with source.open(encoding="utf-8",newline="") as f:

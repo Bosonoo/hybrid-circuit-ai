@@ -847,6 +847,22 @@ def report():
     trace_scores.emit()
     import quill_scores
     quill_scores.emit()
+    quill_scores.emit("nib")
+    import subset_scores
+    subset_scores.emit()
+
+    import beat_scores
+    beat_scores.emit()
+    import five_scores
+    five_scores.emit()
+    import interval_scores
+    interval_scores.emit()
+
+    import land_scores
+    land_scores.emit()
+
+    import mail_scores
+    mail_scores.emit()
 
     import dial_scores
     dial_scores.emit()

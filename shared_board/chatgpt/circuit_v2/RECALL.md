@@ -70,3 +70,38 @@ A diagnostic [subset replay](write_subset.py) freezes each of the 16 combination
 & $py -I -B -u write_subset.py --checkpoint v2quill2/u000060.pt --prior v2quilltest2 --name v2subset2
 & $py -I -B quill_scores.py
 ```
+
+### All three fits
+
+The [direct scorecard](BY_CHECKPOINT.md) separates the old responses from each delayed answer. Fit 1 and fit 3 kept all twelve release replies, all 14 delayed familiar and corrected names, and eight of eight four-letter values on the friend test. As before, fit 1 missed all eight pen answers in that last condition. All six parent and fitted models missed all 14 novel spellings. In a new process restarted at update 30, fit 2 reproduced the remaining 30 updates through 60 exactly. This verifies a training restart, which differs from remembering a personal lesson through an application restart.
+
+In fit 2 every one of the eight variants with the first bank changed lost the size and path responses. All eight with its old value kept them, but none exceeded 6/14 delayed familiar names. The first bank alone gives 11/14, with 12/14 corrected. The other three alone give 6 and 7. No subset solves the tradeoff. This supports a more selective write test.
+
+```powershell
+& $py -I -B -u fit_quill.py --resume v2quill2/u000030.pt --name v2quillreplay2
+foreach ($s in 2,1,3) {
+  & $py -I -B -u write_subset.py --checkpoint "v2quill$s/u000060.pt" --prior "v2quilltest$s" --name "v2subset$s"
+}
+& $py -I -B -u subset_scores.py
+```
+
+## Changing the existing character-sensitive write currents
+
+The NIB comparison changes 260 entries of the existing 65 by 4 matrix instead of four bias values. Everything else in practice stays paired with QUILL. The native write signal has a chance to respond differently to different letters. Seeing the same letter in more than one role remains a problem.
+
+On fit 2 the delayed familiar and corrected prompts improved from 6 to 13 of 14, again missing Ivy. Four-letter delayed answers went from 2 to 8 out of 8 after the picture and cup, both on dog and friend. QUILL gave 6 in each condition. The new five-letter test gave 2, 5 and 6 out of 10 for DOCK, QUILL and NIB and 2, 7 and 7 after correction. NIB retained the longer-name picture and cup replies, while QUILL damaged three previously correct drawing replies. None passed the 9/10 threshold. New three-letter names still scored zero out of 14.
+
+The old fixture was still 10/12, below DOCK's 11. NIB solved the last pen answer but now also answered the resize command incorrectly. It drew a small square instead of the changed one. I expected less name recovery and more preservation. Improving the answer for one class and moving the damage to a different command is a failure. An independent loading of NIB 2 at 30 reproduced all 30 subsequent updates exactly.
+
+[All character-conditioned write fits](metrics/nib_fits.csv) · [Direct answers](metrics/nib_panels.csv) · [Original replies](metrics/nib_fixtures.csv) · [Longer names](metrics/five_verdict.csv) · [Subset records](metrics/subset_choices.csv)
+
+```powershell
+foreach ($s in 2,1,3) {
+    & $py -I -B -u fit_quill.py --target nib --checkpoint "v2dock$s/u001000.pt" --name "v2nib$s"
+    & $py -I -B -u quill_test.py --checkpoint "v2nib$s/u000060.pt" --name "v2nibtest$s"
+    & $py -I -B -u five_test.py --dock "v2dock$s/u001000.pt" --quill "v2quill$s/u000060.pt" --nib "v2nib$s/u000060.pt" --name "v2five$s"
+}
+& $py -I -B -u fit_quill.py --resume v2nib2/u000030.pt --name v2nibreplay2
+& $py -I -B quill_scores.py
+& $py -I -B five_scores.py
+```

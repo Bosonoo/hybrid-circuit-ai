@@ -1,0 +1,2 @@
+run,source,reference,saved,steps,model,history,scheduler,adam,stream,rng,original,config
+v2nibreplay2,v2nib2/u000030.pt,v2nib2/u000060.pt,v2nibreplay2/u000060.pt,30,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

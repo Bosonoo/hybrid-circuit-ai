@@ -1,0 +1,49 @@
+run,seed,parent,fit,mask,fixture,missed,short_late,short_drawing,short_ball,short_corrected_late,short_corrected_drawing,short_corrected_ball,long_late,long_drawing,long_ball,long_corrected_late,long_corrected_drawing,long_corrected_ball
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,0,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,15,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,1,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,14,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,2,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,3,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,4,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,5,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,6,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,7,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,8,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,9,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,10,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,11,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,12,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset1,1,v2dock1/u001000.pt,v2quill1/u000060.pt,13,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,0,11,5,6,14,14,6,14,14,2,8,8,2,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,15,10,9 11,13,14,14,13,14,14,6,8,8,6,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,1,9,5 9 11,11,14,14,12,14,14,6,8,8,6,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,14,11,5,6,14,14,7,14,14,2,8,8,2,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,2,11,5,6,14,14,6,14,14,3,8,8,4,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,3,9,5 9 11,12,14,14,13,14,14,6,8,8,6,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,4,11,5,6,14,14,6,14,14,2,8,8,2,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,5,8,5 7 9 11,10,14,14,12,14,14,6,8,8,6,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,6,11,5,6,14,14,7,14,14,2,8,8,2,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,7,9,7 9 11,13,14,14,13,14,14,6,8,8,6,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,8,11,5,6,14,14,6,14,14,2,8,8,2,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,9,10,9 11,13,14,14,13,14,14,6,8,8,6,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,10,11,5,6,14,14,6,14,14,2,8,8,4,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,11,10,9 11,13,14,14,13,14,14,6,8,8,6,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,12,11,5,6,14,14,6,14,14,2,8,8,2,8,8
+v2subset2,2,v2dock2/u001000.pt,v2quill2/u000060.pt,13,10,9 11,12,14,14,13,14,14,6,8,8,6,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,0,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,15,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,1,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,14,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,2,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,3,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,4,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,5,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,6,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,7,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,8,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,9,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,10,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,11,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,12,12,,14,14,14,14,14,14,8,8,8,8,8,8
+v2subset3,3,v2dock3/u001000.pt,v2quill3/u000060.pt,13,12,,14,14,14,14,14,14,8,8,8,8,8,8

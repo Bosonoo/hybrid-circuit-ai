@@ -6,6 +6,14 @@ The [checkpoint comparison](BY_CHECKPOINT.md) separates evidence for each saved 
 
 Read [the combined window and hand study](ROOM.md) for later work. The 125% correction introduced new errors at 100%. Both sizes matter. At 125 and 150% bilinear, the reader mistook 261/304 spaces for letters despite correctly reading all 1,464 other characters. An isolated light calibration can recover these spaces. Only closed-loop tests with real simulated key edges count as a dialogue.
 
+## An expanded check of the same model
+
+DOCK 3 reached every target on both continuous mouse screens and passed all 10,000 simulated button cases. It copied all 1,000 standard strings with key events. The older keyboard test flagged 372 attempted moves when the first frame was stale. The cursor was fixed in that test. [The full-size drawing](DOCK.md) still failed one pressure check at 1.511510 px. [Correcting the contact estimate](LAND.md) eliminated 87 early decisions in a direct position test but had no effect on the missed visit. [Returning to the message pane through keys](MAIL.md) succeeded on twelve of sixteen initial approvals.
+
+Changing how the original memory writes with each letter improved fit 2 to 13/14 familiar, 8/8 four-letter and 6/10 five-letter delayed names on direct prompts. Two old picture answers and all fourteen unfamiliar names remained wrong. See [the paired memory tests](RECALL.md). Keep the original reference.
+
+[Elapsed time](INTERVAL.md) can be read from a particular initial state when the RC steps use measured time. Change the preceding message and almost every duration prediction fails. This is an isolated test. The smaller timing controls run from scratch.
+
 ## Choosing a workspace and returning to a drawing
 
 [DOCK](DOCK.md) completed both permitted endings of an interrupted two-colour drawing on 8/8 layouts per seed. Each fit also kept all 16 protected cases quiet. It selected a visible work area with Tab and Enter, pressed and released the mouse, typed the colour comparison, restarted and acted on the answer, gave a keyboard report and recalled an earlier preference. It used the same marked 128 × 128 layout families across fits, a structured reader, a learned [house plan](HOUSES.md) with a fixed teaching order and a simulated application that presents the follow-up field. The same-weight DIAL 3 controller completed 12/16 approvals, missing ink in four. The pre-pause histories and first ten ticks agreed exactly between DIAL 3 and DOCK 3. These are simulator checks on eight starting layouts.

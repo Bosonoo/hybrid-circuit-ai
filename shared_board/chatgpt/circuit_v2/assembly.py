@@ -19,7 +19,16 @@ def architecture(stage):
     if stage=="rehearse_credible":
         from credible import Credible
         return Credible
-    if stage in ("rehearse_dock","rehearse_quill"):
+    if stage=="rehearse_land":
+        from land import Land
+        return Land
+    if stage=="rehearse_visor":
+        from visor import Visor
+        return Visor
+    if stage=="rehearse_mail":
+        from mail_hand import Mail
+        return Mail
+    if stage in ("rehearse_dock","rehearse_quill","rehearse_nib"):
         from seam import Dock
         return Dock
     if stage in ("rehearse_seam","rehearse_hinge"):

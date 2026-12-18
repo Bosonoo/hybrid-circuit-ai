@@ -9,6 +9,7 @@ import recall_test as r
 
 PRACTICE="Lucy Milo Ruby Coco Jack Lily Toby Emma".split()
 LONG="Noah Anna Hugo Evie Nora Lola Fred Dora".split()
+FIVE="Bella Daisy Rosie Oscar Teddy Molly Alice Ellie Penny Pearl".split()
 SUBJECT=("cat","sister","brother")
 SEED=19610879
 BATCH=4
@@ -43,6 +44,8 @@ def catalog():
     import talk_world
     assert set(PRACTICE+LONG+r.FAMILIAR)<=set(talk_world.NAMES)
     assert not set(r.UNFAMILIAR)&set(talk_world.NAMES)
+    assert len(set(FIVE))==10 and set(FIVE)<=set(talk_world.NAMES)
+    assert all(len(s)==5 for s in FIVE) and not set(FIVE)&set(PRACTICE+LONG+r.NAMES)
     assert len(set(PRACTICE+LONG+r.NAMES))==16+len(r.NAMES)
     practice=[p for p in dw.PRACTISED if picture(p)[0][0]!=r.PICTURE]
     held=[p for p in sorted(dw.HELD) if picture(p)[0][0]!=r.PICTURE and len(picture(p)[1][1])<r.CAP]

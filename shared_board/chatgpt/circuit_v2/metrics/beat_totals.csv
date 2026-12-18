@@ -1,0 +1,10 @@
+run,seed,arm,mixed,checkpoint,sha256,n,a_within,b_within,both,a_exact,b_exact,familiar,short,long,beyond,ordered,distinct,add,count,distance,passed
+v2beatbasegru1,1,gru,False,v2beatbasegru1/u000600.pt,b0b716ecbdfdd4d96cd1ad9f852ad4caf2edaf41945068cef3dcb1aec34dea4a,360,74,39,15,30,14,1819,7200,463,3600,326,340,9,105,70,False
+v2beatbasegru2,2,gru,False,v2beatbasegru2/u000600.pt,f70bbf1f47b7ec13eadfcac49ba77ddc95fea3decbebc39d726dc694683a85f1,360,115,29,14,58,6,2193,7200,598,3600,304,340,79,84,82,False
+v2beatbasegru3,3,gru,False,v2beatbasegru3/u000600.pt,018def15c909ec26d61e7de33251d2759c5a7292a8e1be8c594e87c2c6e53b80,360,76,29,11,34,13,2666,7200,762,3600,326,340,177,21,36,False
+v2beatbaserc1,1,rc,False,v2beatbaserc1/u000600.pt,7a7aab8ca8d54f81f5c1e330e38f95af680e1faf651d9eb176f6f7e26fd11331,360,11,10,1,5,5,2966,7200,854,3600,175,340,17,75,91,False
+v2beatbaserc2,2,rc,False,v2beatbaserc2/u000600.pt,322fb83ea411d26bc17e3b96073f9965501ff398b0e2a4e41344f02ba85295e4,360,21,15,2,4,6,3009,7200,896,3600,213,340,53,58,58,False
+v2beatbaserc3,3,rc,False,v2beatbaserc3/u000600.pt,9ad3db78fb8b3894f04d16341bb984495432a31c6fb9fe5fd19b9f6aee8ba939,360,19,16,1,9,6,2227,7200,657,3600,217,340,70,73,120,False
+v2beatbasescaled1,1,scaled,False,v2beatbasescaled1/u000600.pt,187da1c9395b111153ceb2cffdd56ae882e19d316f2b6849f46802a72bc16c85,360,63,27,9,29,9,2929,7200,373,3600,320,340,27,81,64,False
+v2beatbasescaled2,2,scaled,False,v2beatbasescaled2/u000600.pt,95cebeed36fb380c7a204ae4a4584d58bac77eeaefda527834918576cdb441e6,360,61,35,11,28,12,3155,7200,586,3600,296,340,67,62,91,False
+v2beatbasescaled3,3,scaled,False,v2beatbasescaled3/u000600.pt,b1078feb8851242f007d55ae2b64f1ed8b23d059111382a3c6eb4e65ac999650,360,103,36,16,62,18,3128,7200,1050,3600,317,340,161,51,73,False

@@ -31,6 +31,7 @@ from two_test import STEPS
 import two_ui as app
 from visit_full import TOTAL
 from vista import Room
+from quiet_ink import QuietInk
 import word_world
 
 
@@ -231,10 +232,17 @@ class Programme:
 
 @torch.no_grad()
 def run(a):
-    verified=parent_check(a.checkpoint,"room.json")
-    assert all(group["passed"] for group in verified["checks"])
+    parent=ck.locate(a.checkpoint).parent
+    stage=next(k for k in ("phrase","quietink","room") if (parent/(k+".json")).is_file())
+    verified=parent_check(a.checkpoint,stage+".json")
+    source=verified
+    if stage=="phrase":
+        source=parent_check(verified["checkpoint_parent"],"quietink.json")
+        assert verified["source"]==source["sha256"] and verified["changed"]==["joined.directions"]
+    assert all(group["passed"] for group in source["checks"])
     net,d=assembly.load(a.checkpoint,a.device)
-    assert type(net) is Room
+    assert type(net) is (Room if stage=="room" else QuietInk)
+    assert d["config"]["stage"]=="rehearse_"+stage
     if a.mode=="offset_off":
         net.tint.zero_()
     cases=(lab.CHECK,) if a.split=="check" else lab.DEV

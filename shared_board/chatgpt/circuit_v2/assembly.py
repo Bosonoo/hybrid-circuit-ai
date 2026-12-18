@@ -16,7 +16,10 @@ def architecture(stage):
     if stage in ("rehearse_patient","rehearse_brush"):
         from sustain import Patient,Brush
         return Patient if stage=="rehearse_patient" else Brush
-    if stage=="rehearse_quietink":
+    if stage=="rehearse_kernel":
+        from kernel_view import Kernel
+        return Kernel
+    if stage in ("rehearse_quietink","rehearse_phrase"):
         from quiet_ink import QuietInk
         return QuietInk
     if stage in ("rehearse_vista","rehearse_room"):

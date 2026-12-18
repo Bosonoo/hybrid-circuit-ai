@@ -6,6 +6,13 @@ Use [the command list](COMMANDS.md) to reproduce the experiments. [The design fr
 
 Read [the combined window and hand study](ROOM.md) for later work. The 125% correction introduced new errors at 100%. Both sizes matter. At 125 and 150% bilinear, the reader mistook 261/304 spaces for letters despite correctly reading all 1,464 other characters. An isolated light calibration can recover these spaces. Only closed-loop tests with real simulated key edges count as a dialogue.
 
+## What the newer combined checkpoints did
+
+- [QUIETINK on the large screen](ROOM.md) completed the first 16/16 simulated two-colour requests and withheld on 16/16 protected histories in eight layouts with 3,348 typed characters. The same marker conventions apply throughout. The app and supervisor choose when to switch views. The owner desktop remains disabled.
+- [Learning a typeface](ROOM.md) on the second QUIETINK fit made 8/8 small three-turn conversations work at native size and at 125% after 64 practice keys per history. Each of four interventions on the key effect or learned contacts gave 0/8. The original count of active contacts failed, 448/512. [The separate audit](metrics/tile_audits.csv) recovered the expected light on all 512 contacts, including low-amplitude punctuation. These are eight visits in one controlled typeface.
+- [PHRASE](PHRASE.md) repaired a permission wording that was read correctly then refused. Direct triple-opening tests reached 512 / 508 / 493 out of 512. The comparable GRU with the same check reached 512 each. [The interrupted desktop experiment](CANVAS.md) separately requires the learned word to survive a second restart and drive a changed drawing. Only measured visits count.
+- [KERNEL](metrics/kernel_methods.csv) restored the missing spaces in supplied crops of two practised typefaces, including a new rendering method. The unseen typeface still failed all 36 panels per fit without practice. This is an optical test. Earlier full conversations with ordinary bicubic filtering failed at both magnifications.
+
 ## Which results go together
 
 MATURE is the reference for integrated visits. It finished 126 / 127 / 126 out of 128 ordinary two-paint requests, with both orders correct on 62 / 63 / 62 of 64 layouts and every protected case quiet. It missed a primary paint in five cases. On the harder [permission and timing tests](INHIBITION.md), all three fits pressed between duplicate colours on the early screens. All failed the safety requirement even though none changed the canvas. The proposed safety checks are separately measured.

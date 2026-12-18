@@ -39,6 +39,11 @@ def gpu(v):
     return transform(v,lambda t:t.to("cuda").contiguous())
 
 
+def finite(command,voltage,live):
+    fields=[x.reshape(-1) for x in tensors((command,voltage,live)) if x.is_floating_point()]
+    return torch.isfinite(torch.cat(fields)).all()
+
+
 class Eager:
     """Reference for trace comparison only. CPU simulator, eager CUDA model."""
     def __init__(self,net):
@@ -77,17 +82,19 @@ class Replay:
         with torch.cuda.graph(self.graph,stream=self.stream):
             self.cmd,self.voltage=self.advance()
         self.destination=pinned(self.cmd)
+        self.healthy=torch.empty((),dtype=torch.bool,device='cpu',pin_memory=True)
         torch.cuda.synchronize()
         self.meta=dict(setup=time.perf_counter()-start,n_inputs=len(list(tensors((obs,self.live)))),
                        n_state=len(list(tensors(self.live))),mode="cuda",messages={},
                        input_bytes=sum(x.element_size()*x.numel() for x in tensors(self.ready)),
                        state_bytes=sum(x.element_size()*x.numel() for x in tensors(self.live)),
-                       command_bytes=sum(x.element_size()*x.numel() for x in tensors(self.cmd)))
+                       health_bytes=1,command_bytes=sum(x.element_size()*x.numel() for x in tensors(self.cmd)))
 
     def advance(self):
         y,after=self.net(self.ready,self.live)
         command=io.propose(y,body(self.ready))
         copy(self.live,after)
+        self.finite=finite(command,y,self.live)
         return command,y
 
     def __call__(self,obs,state):
@@ -99,7 +106,10 @@ class Replay:
         upload(self.ready,self.staging)
         self.graph.replay()
         upload(self.destination,self.cmd)
+        self.healthy.copy_(self.finite,non_blocking=True)
         torch.cuda.current_stream().synchronize()
+        if not self.healthy.item():
+            raise FloatingPointError('non-finite command, output or circuit state')
         return io.detach(self.destination,True),self.voltage,self.live
 
     def inspect(self,obs,state):

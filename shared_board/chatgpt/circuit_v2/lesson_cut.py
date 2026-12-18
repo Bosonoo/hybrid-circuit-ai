@@ -24,6 +24,7 @@ import hue_world
 from lagoon_lessons import Inspector,annotated,recover
 import lagoon_world as lab
 from mature import Live
+from pane_field import Focus
 from mid_grade import summary
 from mid_test import load_live
 import mid_ui
@@ -243,5 +244,5 @@ if __name__=="__main__":
     p.add_argument("--previous")
     p.add_argument("--device",choices=("cpu","cuda"),default="cuda")
     p.add_argument("--split",choices=tuple(SPLITS),default="dev")
-    with torch.serialization.safe_globals([Live,Return,Stitch]):
+    with torch.serialization.safe_globals([Live,Return,Stitch,Focus]):
         run(p.parse_args())

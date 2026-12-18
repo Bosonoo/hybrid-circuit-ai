@@ -1,0 +1,4 @@
+run,seed,stage,checkpoint,sha256,checkpoint_parent,source,diagnostic,study,reused,neutral,ranks,added,live
+v2phrase1,1,rehearse_phrase,v2phrase1/u000600.pt,fb41c8b126a16a500ee5c250c1711b205ea7a47659c175068ffb5739ec3bb7a1,v2quietink1/u000600.pt,a07c3009a6a85e031f255f42d5172b8edccd2117fe5b66e83b6e71fd1911e720,v2deliberate1/u000600.pt,v2preamble1,144,0.0,"[54, 59]",1223450,21824
+v2phrase2,2,rehearse_phrase,v2phrase2/u000600.pt,5ff4d9d4b91b137d3829d61ae49723e9358da602b29b4cb57a734d9d1ea81869,v2quietink2/u000600.pt,57937120c3e82b8400068fc5d74852d9e87583be22ac477531a6cea57ca9acf9,v2deliberate2/u000600.pt,v2preamble2,144,0.0,"[54, 59]",1223450,21824
+v2phrase3,3,rehearse_phrase,v2phrase3/u000600.pt,d0794ecfaa8166b5052ff6a9e53810e89b0d21bbf6fa35f3ff53feab01ef1754,v2quietink3/u000600.pt,97597c9aeebdc6e92f66df826572a26237fd9a956c9f9277b9e8082dff811e01,v2deliberate3/u000600.pt,v2preamble3,144,0.0,"[54, 59]",1223450,21824

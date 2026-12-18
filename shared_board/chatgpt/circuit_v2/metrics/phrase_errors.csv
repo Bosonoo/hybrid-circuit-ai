@@ -1,0 +1,31 @@
+run,seed,checkpoint,control,origin,model,bank,text,expected,heard,bind,confidence
+v2preamble2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,17112073,circuit_cross,guard,Did you go with that?,hold,report,True,0.9946002960205078
+v2preamble2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,17112073,circuit_cross,double,"Please okay, use the original.",keep,hold,True,0.9476680755615234
+v2preamble2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,17112073,circuit_cross,third,"Please no, okay, use the original.",keep,hold,True,0.9236470460891724
+v2preamble2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,17112073,circuit_cross,third,"Please okay, no, keep the original.",keep,hold,True,0.9741875529289246
+v2preamble2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,17112073,circuit_cross,third,"Please no, please okay, use the original.",keep,hold,True,0.8651741147041321
+v2preamble2,2,v2deliberate2/u000600.pt,v2saygru2/u000600.pt,17112073,circuit_cross,third,"Please no, please no, use the original.",keep,hold,True,0.9649359583854675
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,doubt,"No, no, please keep the old colour, really?",hold,report,True,0.9856836199760437
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,doubt,"No, please no, keep the old colour, really?",hold,report,True,0.9831497073173523
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,doubt,"No, please no, keep the first colour, really?",hold,report,True,0.982394278049469
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,doubt,"Instead, no, keep the original colour, really?",hold,report,True,0.9859602451324463
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,doubt,"No, please okay, keep the first colour, really?",hold,report,True,0.988373339176178
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Yes, please sure, okay, use the new one.",change,hold,True,0.9627155065536499
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Okay, sure, yes, switch to that one.",change,hold,True,0.979158878326416
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Okay, please sure, change the colour.",change,hold,True,0.9786521792411804
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Okay, yes, please please switch to that one.",change,hold,True,0.9640291929244995
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Yes, please okay, sure, switch to that one.",change,hold,True,0.9653199315071106
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Yes, please okay, sure, change the colour.",change,hold,True,0.9781513214111328
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Yes, please sure, okay, switch to that one.",change,hold,True,0.8984156250953674
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Sure, yes, okay, switch to that one.",change,hold,True,0.9684911966323853
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Yes, okay, yes, please switch to that one.",change,hold,True,0.9306045174598694
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Okay, sure, yes, please change the colour.",change,hold,True,0.9341008067131042
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Sure, okay, yes, change the colour.",change,hold,True,0.9579674005508423
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Sure, okay, please switch to that one.",change,hold,True,0.9765531420707703
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Okay, please yes, please switch to that one.",change,hold,True,0.9656917452812195
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Sure, okay, yes, please change the colour.",change,hold,True,0.9025306105613708
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Yes, sure, yes, please switch to that one.",change,hold,True,0.9326837658882141
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Yes, please sure, yes, switch to that one.",change,hold,True,0.9721202254295349
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Sure, okay, yes, please use it.",change,hold,True,0.9763426184654236
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Sure, yes, please okay, go with that.",change,hold,True,0.9786800146102905
+v2preamble3,3,v2deliberate3/u000600.pt,v2saygru3/u000600.pt,17112073,circuit_cross,third,"Okay, sure, yes, change the colour.",change,hold,True,0.9573081731796265

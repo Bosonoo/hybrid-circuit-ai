@@ -169,6 +169,13 @@ def vary(net,step,origin):
     return check.score()
 
 
+def paced_guard(cmd):
+    if cmd.buttons.any() or cmd.keys.any() or cmd.wheel.any():
+        raise RuntimeError("unexpected button, key or wheel in paced reach")
+    if not torch.isfinite(cmd.velocity).all():
+        raise FloatingPointError("non-finite paced reach")
+
+
 def motion(net,step,seed,ticks,dest,pace=False,compare=False):
     compare=Check(net,step) if compare else None
     start=world.make(761111,[world.EMPTY],"cpu","dev")
@@ -180,7 +187,9 @@ def motion(net,step,seed,ticks,dest,pace=False,compare=False):
         if compare:
             st,alt,_=compare.compare(frame,st,alt)
         else:
-            _,_,st=step(frame,st)
+            cmd,_,st=step(frame,st)
+            if pace:
+                paced_guard(cmd)
     wall=time.perf_counter()
     values=[]
     costs=[]
@@ -207,6 +216,8 @@ def motion(net,step,seed,ticks,dest,pace=False,compare=False):
                 st,alt,cmd=compare.compare(obs,st,alt)
             else:
                 cmd,_,st=step(obs,st)
+            if pace:
+                paced_guard(cmd)
             done=time.perf_counter()
             b=io.apply(b,cmd)
             finished=time.perf_counter()

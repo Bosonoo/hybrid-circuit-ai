@@ -64,3 +64,42 @@ foreach ($i in 1,2,3) {
 & $py -I -B -u -m unittest discover -s . -p 'test_*.py' -v
 & $py -I -B -u report.py
 ```
+
+## Reading spaces on an unfamiliar renderer
+
+When QUIETINK reads the 125% or 150% bilinear pages, the original energy gate calibrated on light, before amplifying contrast, can distinguish paper from letters. Across eight moving-window histories per rendering, the first two fits gave 40/40 complete three-turn histories across the five primary views, 4,180 characters delivered per fit, and 96/96 protected. The new bicubic views failed. Both fits found all windows at 125% and read 24/24 printed questions. Only 2/8 and 6/8 histories completed. One answer ended a full stop short. At 150%, 4/8 completed on each. The space in “Q: My” was sometimes a W. See [whole histories](metrics/pane_visits.csv) and [first errors](metrics/pane_examples.csv). The five primary renderings and the twelve protective conditions deliberately reuse layouts.
+
+[KERNEL](kernel_view.py) adds 2,816 optical coefficients to [PHRASE](PHRASE.md). At each size, compare measured light on the inside of the screen marker against paired reference profiles. The projected fraction between the two profiles determines the blend of two fitted seven-tap inverse filters. The earlier nearest-neighbour bypass remains. We used 1,024 random grey strips and 256 random fields per endpoint per size in the [fit](fit_kernel.py). Training used paired light before and after magnification. It did not include text. No filter identifier, frame coordinates or font label enters the controller. The printed marker and preferred scales are designed in.
+
+The [aperture study](kernel_probe.py) supplies the correct crop to both conditions for diagnosis. For each of two previously used faces, on 16 sheets with 48 cells, four contrast and brightness combinations and nine optical conditions, all 18,720 ink and 8,928 blank presentations were correct per fit. At 150% bicubic this recovered 56 / 46 / 44 spaces. At 150% with held antialiasing enabled it recovered 53 / 46 / 43. Both filters still failed the unpractised face. Only 4,000 / 3,992 / 3,992 of its 18,720 visible marks were correct after the optical change. Original unaltered, nearest and bilinear conditions lost no correct ink on the two familiar faces. The magnification and polarities reuse the same page. The [method table](metrics/kernel_methods.csv) has the error in reconstructed light, [panels](metrics/kernel_panels.csv) retain each comparison and [fit rows](metrics/kernel_fits.csv) identify the weights. The two ordinary bicubic settings now count as practised.
+
+## Does a visible key echo teach the model?
+
+In [PROOFREAD](proofread.py), the simulated field first presents a shuffled deck of 64 familiar example glyphs. The model presses the corresponding keys. The field echoes the actual key in a third typeface. Each acknowledged echo can write eight measurements to the row selected by the event. This is explicit practice with a supplied field and mark. The later three-turn question and answer use the new typeface without providing a fresh copy or a text representation to the model. Replies are physical simulated keys. The global weights remain frozen.
+
+The second fit typed 512/512 practice glyphs correctly on the eight histories, then completed 8/8 histories both at native size and at 125% bilinear. Familiar print remained at 8/8. No response escaped in the duplicate and foreign cases. Hiding the acknowledgement, making it stale, erasing only the learned rows or shuffling the key effect each gave 0/8 completions. The [original score](metrics/proofread_visits.csv) still fails. The old count of rows with norm above .5 detected only 448/512 entries, and 408 in the shuffled case. [A separate audit](tile_audit.py) reproduces all physical effects from the stored trial, then compares each actual contact with the expected light after the event. This checks the correspondence of the measured values, the exact key order and their time of arrival. The true echo replay found 512/512 matching contacts, 64 small ones, zero missing or duplicate codes and maximum discrepancy 2.99e-8. [Original practice counts](metrics/proofread_cards.csv) · [Full visits](metrics/proofread_reading.csv) · [Independent audit](metrics/tile_audits.csv) · [Individual rows](metrics/tile_rows.csv).
+
+In the first full-window QUIETINK test the controller completed 16 of 16 ordinary two-colour paintings and withheld on 16 of 16 protected histories with 3,348 delivered characters. It measured the correct marked area throughout all 43,200 drawing-window ticks. It proposed 6,801 button-active ticks. All reached the simulated app, zero on a protected trial, none unverified. See [the visit rows](metrics/room_panels.csv) and [individual events](metrics/room_events.csv). The `narrow` control supplies a crop. The `beyond` arm starts outside the graphic. For `twins` and `missing`, withholding on *every* request is required. The ordinary completion counter still records unsuccessful positive tasks in those arms.
+
+## Additional commands
+
+The 19 earlier modes are `$modes` in the preceding block. Use unique names on reruns.
+
+```powershell
+$smooth='smooth125','smooth150','duplicate_smooth125','duplicate_smooth150'
+$old='bicubic125','bicubic150'
+$all=$modes+$smooth
+$compare=$old+$smooth
+foreach ($i in 1,2,3) {
+    $opt="v2kernel$i/u000600.pt"
+    & $py -I -B -u fit_kernel.py --checkpoint "v2phrase$i/u000600.pt" --name "v2kernel$i"
+    & $py -I -B -u kernel_probe.py --checkpoint $opt --name "v2kernelprobe$i"
+    & $py -I -B -u pane_trial.py --checkpoint "v2phrase$i/u000600.pt" --split check --tests $compare --name "v2panephrase${i}checkfilter"
+    & $py -I -B -u pane_trial.py --checkpoint $opt --split check --tests $all --name "v2panekernel${i}checkfull"
+    & $py -I -B -u tile_audit.py --previous "v2proofread${i}check" --name "v2tileproof$i"
+    foreach ($arm in 'main','beyond','twins','missing') {
+        & $py -I -B -u room_test.py --checkpoint "v2quietink$i/u000600.pt" --mode $arm --split check --name "v2towerquietink${i}check$arm"
+    }
+}
+& $py -I -B -u tile_audit.py --previous v2proofread2check --tests learn --name v2tileproof2first
+```

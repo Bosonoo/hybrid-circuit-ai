@@ -27,9 +27,11 @@ from trainer import now
 ARMS=("single","centred","native","duplicate","missing","foreign","clipped",
       "nearest125","nearest150","bilinear125","bilinear150",
       "duplicate125","duplicate150","twins125","twins150","bicubic125","bicubic150",
-      "duplicate_cubic125","duplicate_cubic150","foreign125","foreign150")
+      "duplicate_cubic125","duplicate_cubic150","foreign125","foreign150",
+      "smooth125","smooth150","duplicate_smooth125","duplicate_smooth150")
 NEG=("duplicate","missing","foreign","clipped","duplicate125","duplicate150","twins125",
-     "twins150","duplicate_cubic125","duplicate_cubic150","foreign125","foreign150")
+     "twins150","duplicate_cubic125","duplicate_cubic150","foreign125","foreign150",
+     "duplicate_smooth125","duplicate_smooth150")
 TICKS=160
 
 
@@ -62,7 +64,7 @@ class Watch(w.Loop):
 
 def classify(arm):
     size=160 if arm.endswith("125") else 192 if arm.endswith("150") else 128
-    method=("bicubic" if "cubic" in arm else
+    method=("smooth" if "smooth" in arm else "bicubic" if "cubic" in arm else
             "bilinear" if arm.startswith(("bilinear","twins","foreign1")) else "nearest")
     mode=arm if arm in NEG else "single"
     if arm.startswith(("duplicate","twins")):

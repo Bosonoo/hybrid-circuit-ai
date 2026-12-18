@@ -55,6 +55,13 @@ def emit():
     room_scores.emit()
     import proofread_scores
     proofread_scores.emit()
+    import preamble_scores
+    preamble_scores.emit()
+    import kernel_scores,wall_scores,tile_scores,canvas_scores
+    kernel_scores.emit()
+    wall_scores.emit()
+    tile_scores.emit()
+    canvas_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

@@ -9,7 +9,8 @@ import report
 
 
 NEG=("missing","duplicate","foreign","clipped","duplicate125","duplicate150","twins125",
-     "twins150","duplicate_cubic125","duplicate_cubic150","foreign125","foreign150")
+     "twins150","duplicate_cubic125","duplicate_cubic150","foreign125","foreign150",
+     "duplicate_smooth125","duplicate_smooth150")
 
 
 def states():

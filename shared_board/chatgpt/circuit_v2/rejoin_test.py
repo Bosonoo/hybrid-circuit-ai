@@ -6,6 +6,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 
 import torch
 from mature import Live
+from pane_field import Focus
 from rejoin import Stitch
 import mid_test
 from sustain import Return
@@ -20,7 +21,7 @@ if __name__=="__main__":
     p.add_argument("--previous")
     p.add_argument("--device",default="cuda")
     p.add_argument("--split",choices=tuple(pause_test.world.SPLITS),default="dev")
-    with torch.serialization.safe_globals([Live,Return,Stitch]):
+    with torch.serialization.safe_globals([Live,Return,Stitch,Focus]):
         args=p.parse_args()
         examiner=mid_test if args.task in ("cut","join") else pause_test
         examiner.run(args)

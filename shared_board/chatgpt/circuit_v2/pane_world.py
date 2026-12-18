@@ -88,7 +88,10 @@ def board(screen,seed,mode,side=128):
 def reveal(frame,scene,body,filtering):
     size=scene.coat.shape[1]
     panel=frame
-    if size!=NATIVE:
+    if size!=NATIVE and filtering=="smooth":
+        panel=F.interpolate(frame[:,None],size=(size,size),mode="bicubic",align_corners=False,
+                            antialias=True)[:,0].clamp(0.,1.)
+    elif size!=NATIVE:
         panel=F.interpolate(frame[:,None],size=(size,size),mode=filtering,
                             align_corners=None if filtering=="nearest" else False)[:,0]
         if filtering=="bicubic":

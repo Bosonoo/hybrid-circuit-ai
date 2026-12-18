@@ -57,3 +57,18 @@ The exact graphs that produced those three timing files subsequently **passed** 
 ```
 
 The endurance invocation is separate from full numerical verification of the shorter runs. Its presence in the run book is not a passing result.
+
+## Timing the combined reader
+
+The new tests retain a live tensor state across every tick. Both graph sizes check all floating outputs and all floating state for non-finite values and copy one extra status byte before returning the proposal. In the paced reach test a wheel, key or button stops the test before application. A render-ready interval starts once light is available on the CPU and ends once the actual command returns to CPU. Both transfer directions count. A separate interval includes rendering, decision and application, and paced measurements include another interval for wake-up. The three timing quantiles are in milliseconds.
+
+Use a quiet device for recorded scores and keep the 64-tick shared engineering checks separate. [Whole-screen time](metrics/wall_latency.csv) and [graph checks](metrics/wall_replay.csv) include the initial shared fixture, which missed the 20 ms goal on every frame. It establishes a measurement path only. The full check repeats the actual 3,772-frame actions and verifies all outputs and recurrent state against independent eager execution. The paced 720,000 frames are the narrow motion simulator. Repeating a silent button state from a physical device is not supported.
+
+```powershell
+& $py -I -B -u wall_clock.py --name v2wallquickb --fixture --seeds 1 --load shared
+& $py -I -B -u clock_study.py --stem v2quietink --leaf u000600.pt --name v2clockquiet --seed 14210977
+& $py -I -B -u wall_clock.py --name v2wallquiet --load isolated
+& $py -I -B -u device_clock.py --checkpoint v2quietink1/u000600.pt --ticks 720000 --seed 14210977 --load isolated --pace --name v2pacedquiet1
+```
+
+Check the short graph comparisons before running the endurance command. An invocation here does not indicate completion.

@@ -14,6 +14,10 @@ Removing position entirely admitted all 640 wrong permutations in each bank. A f
 
 The first unchanged EASEL fit read all 2,048 rendered messages in the original order bank and wrote 768 incorrect personal facts. The old signal favoured writing in 959 negatives. This failure would have been missed by checking only ordinary denial phrases. Check [the full pixel results](metrics/order_panels.csv) and [example pairs](metrics/order_pairs.csv) before attributing transfer to a model. The CPU 16-pair checks are diagnostics. An unseen synonym and a second question on the same page remain separate challenges.
 
+## The printed comparison
+
+On seed 1, EASEL completed 256 of 1,024 pairs on each bank. It saved 768 unauthorised facts on each. ORDER completed 1,024 and 507. It missed 517 valid approvals on the second bank. CADENCE completed 1,024 on each. Both later versions admitted zero incorrect deposits. Every version still had 959 and 960 internal false write tendencies before the final inhibition. The improvement is in the last permission check. The raw drive remains a hazard to any future path that writes without that check.
+
 ## Run
 
 ```powershell

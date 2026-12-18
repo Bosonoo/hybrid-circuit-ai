@@ -10,6 +10,12 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage=="rehearse_witness":
+        from witness import Witness
+        return Witness
+    if stage=="rehearse_two":
+        from two_paint import Two
+        return Two
     if stage=="rehearse_cadence":
         from word_clock import Cadence
         return Cadence

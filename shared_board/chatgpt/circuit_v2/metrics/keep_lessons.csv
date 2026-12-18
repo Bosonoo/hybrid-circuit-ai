@@ -1,3 +1,5 @@
 run,checkpoint,stage,seed,mode,split,ticks,previous,layouts,n,read,expected,updates,wrong,missed,links,devices,memory_asked,memory_pairs,memory_total,memory_right,memory_first,memory_second,memory_missing,memory_wrong,memory_stale,memory_unknown,memory_remaining,seconds
 v2keepdirect40s1checkteach,v2direct40s1/u000250.pt,rehearse_direct40,1,teach,check,1960,,8,1120,1120,1104,1104,0,0,0,0,24,24,1080,1080,24,32,0,0,0,0,1024,142.322
 v2keepdirect40s1devteach,v2direct40s1/u000250.pt,rehearse_direct40,1,teach,dev,1960,,64,8960,8960,8832,8832,0,0,0,0,192,192,8640,8640,192,256,0,0,0,0,8192,449.484
+v2keepeasel1devteach,v2easel1/u000250.pt,rehearse_easel,1,teach,dev,1960,,64,8960,8960,8832,8832,0,0,0,0,192,192,8640,8640,192,256,0,0,0,0,8192,516.934
+v2keephush1devteach,v2hush1/u000250.pt,rehearse_hush,1,teach,dev,1960,,64,8960,8960,8832,8832,0,0,0,0,192,0,8640,4096,0,0,4544,0,0,0,4096,468.536

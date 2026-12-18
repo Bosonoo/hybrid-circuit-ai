@@ -21,6 +21,8 @@ def emit():
     adaptation_scores.emit()
     import series_scores
     series_scores.emit()
+    import two_scores
+    two_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

@@ -4,6 +4,12 @@ The local build can move accurately and answer a small printed dialogue by typin
 
 Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
+## Two paints and a remembered name
+
+The [two-colour visit](TWO.md) uses actual simulated left and right button voltages. For the requested blue house with a yellow door and the reverse, the revised hand used the correct colour on each of five strokes. An earlier version confused a toolbox band with a paint sample. Its first larger seed completed only 92/128. See [per-seed counts](metrics/two_visits.csv) for the larger tests and controls. All these drawings have taught parts. The reply tests an earlier favourite, separate from the drawing request.
+
+The EASEL seed 1 restart test followed 32 other lessons and restored only the slow personal matrix. It completed 128/128 approved drawings with 64/64 opposite histories both correct, 256/256 replies and 128/128 protected cases. HUSH lost both early associations in that comparison. EASEL failed a separate order test, committing 768 wrong facts per 1,024 negative messages. On those two message banks the revised CADENCE completed all 2,048 pairs without a wrong deposit. No claim about arbitrary conversation or reading unfamiliar fonts.
+
 ## Learning across a restart
 
 On the first DIRECT40 development fit, the circuit learnt a corrected name from a visible sample, experienced 32 other confirmed lessons and received a later house request in a new process. The only personal data restored was its 24 × 90 matrix. It selected the correct paint 128/128 times and completed 120 visits, with 56/64 opposing histories both complete. It left all 128 refusal and untaught controls untouched. Three presses ended held and one began early. The full gate failed. See [memory and controls](KEEP.md). The revised optics, timing and name-order circuits are different checkpoints. Results must be measured on each.

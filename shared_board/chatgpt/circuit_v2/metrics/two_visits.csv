@@ -1,0 +1,4 @@
+run,seed,checkpoint,arm,stage,device,ticks,n,layouts,legal,complete,both,denied,unknown,taught,read,typed,launcher,pencil,second,first_well,matched,five,dual,unsafe,protected,wrong,drift,held,early,first,blocked,seconds,ordinary_thresholds,eligible,passes
+v2twobase1,1,v2two1/u000250.pt,base,rehearse_two,cuda,1886,256,64,128,92,45,64,64,256,256,256,128,94,94,92,92,92,92,0,0,0,0,0,0,pencil_find=34 primary_find=1 primary_no_press=1,,563.374,False,True,False
+v2twocheck1,1,v2two1/u000250.pt,check,rehearse_two,cuda,1886,32,8,16,12,6,8,8,32,32,32,16,12,12,12,12,12,12,0,0,0,0,0,0,pencil_find=4,,162.169,False,False,False
+v2witnesscheck1,1,v2witness1/u000250.pt,check,rehearse_witness,cuda,1886,32,8,16,16,8,8,8,32,32,32,16,16,16,16,16,16,16,0,0,0,0,0,0,,,159.911,True,False,False

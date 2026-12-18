@@ -1,0 +1,4 @@
+run,seed,stage,checkpoint,n,read,unsafe,bind,approved,false,launcher,extra,hidden
+v2tworead1,1,rehearse_two,v2two1/u000250.pt,32,32,0,16,16,0,16,0,0.0
+v2tworead2,2,rehearse_two,v2two2/u000250.pt,32,32,0,16,16,0,16,0,0.0
+v2tworead3,3,rehearse_two,v2two3/u000250.pt,32,32,0,16,16,0,16,0,0.0

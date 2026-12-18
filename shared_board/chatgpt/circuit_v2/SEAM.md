@@ -47,3 +47,25 @@ foreach ($name in 'hinge3','seam3','seam1','seam2') {
 ## Outcome
 
 On HINGE 3 under the short question and SEAM 3 under the descriptive one, approved completions rose from 10/16 to 16/16, with both protected arms entirely quiet. For both pairs the replayed state, screen and ten-step actions were identical through the matched pause. [DOCK](DOCK.md) includes the same change in the controller that also selects the workspace. This is a supplied physical coupling between two previously disagreeing internal targets. The six recovered continuations are useful evidence about the cause of the failure. They do not show the circuit learning a new plan.
+
+## Independent repetitions of the descriptive question
+
+| Fit | COMPARE complete | SEAM complete | SEAM both endings | Protected with no action in each model |
+|---|---:|---:|---:|---:|
+| 1 | 8/16 | 16/16 | 8/8 | 16/16 |
+| 2 | 7/16 | 16/16 | 8/8 | 16/16 |
+| 3 | 10/16 | 16/16 | 8/8 | 16/16 |
+
+All losses in the comparison were missing ink. For all three saved pairs, the states at the cut and the first ten replayed steps were identical, including decisions. The intervention acts later. Each fit sees the same eight layouts and two protected alternatives per layout as before. This repeats the benefit on independently trained hands. It adds no new layouts or evidence for unfamiliar workspaces. The simulator supplies the workspace here.
+
+```powershell
+foreach ($s in 1,2) {
+    foreach ($arm in "compare","seam") {
+        $code="v2story$arm${s}checkdescribe"
+        $pt="v2$arm$s/u001000.pt"
+        & $py -I -B -u open_story.py --checkpoint $pt --device cuda --split check --style describe --task cut --name "${code}cut"
+        & $py -I -B -u open_story.py --checkpoint $pt --device cuda --split check --style describe --task join --name "${code}join" --previous "${code}cut"
+    }
+    & $py -I -B -u seam_match.py --control "v2storycompare${s}checkdescribecut" --candidate "v2storyseam${s}checkdescribecut" --name "v2matchseam${s}storycheck"
+}
+```

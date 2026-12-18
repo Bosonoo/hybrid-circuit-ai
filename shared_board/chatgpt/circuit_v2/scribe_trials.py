@@ -165,9 +165,10 @@ def tally(rows):
 def run(a):
     model,d=assembly.load(a.checkpoint,a.device)
     kind=d["config"]["stage"].removeprefix("rehearse_")
-    assert kind in ("scribe","mirror","scriber","contacttime","reflect","backoff","width","distinguish","related","arrive","open","compare")
+    assert kind in ("scribe","mirror","scriber","contacttime","reflect","backoff","width","distinguish","related","arrive","open","compare","dock","roundtrip")
     m=parent_check(a.checkpoint,kind+".json")
-    if kind in ("scribe","scriber","contacttime","reflect","backoff","width","distinguish","related","arrive","open","compare"):
+    assert m["stage"]==d["config"]["stage"] and m["seed"]==model.core.seed
+    if kind in ("scribe","scriber","contacttime","reflect","backoff","width","distinguish","related","arrive","open","compare","dock","roundtrip"):
         from lineage import ancestor
         assert m["verified"]
         source=m if kind=="scribe" else ancestor(m,"scriber")
@@ -177,7 +178,7 @@ def run(a):
     else:
         assert a.control=="normal" and m["settled"]["passed"]
     import type_study
-    assert a.lesson=="none" or (a.face>=2 and kind in ("scriber","contacttime","reflect","backoff","width","distinguish","related","arrive","open","compare"))
+    assert a.lesson=="none" or (a.face>=2 and kind in ("scriber","contacttime","reflect","backoff","width","distinguish","related","arrive","open","compare","dock","roundtrip"))
     origins=ORIGINS[a.split]
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)

@@ -29,12 +29,19 @@ def data(folder,name):
 
 
 def load(checkpoint):
-    meta=parent_check(checkpoint,"voice.json")
+    from follow import Follow
     net,d=assembly.load(checkpoint,"cpu")
-    assert type(net) is Voice and meta["seed"]==net.core.seed
-    assert d["config"]["stage"]=="rehearse_voice" and meta["stage"]=="rehearse_voice"
+    stage={Voice:"voice",Follow:"follow"}[type(net)]
+    meta=parent_check(checkpoint,stage+".json")
+    assert meta["seed"]==net.core.seed and d["config"]["stage"]==meta["stage"]=="rehearse_"+stage
     assert meta["source"]==fp(meta["checkpoint_parent"])
-    training=data(ck.locate(checkpoint).parent,"practice")
+    course=checkpoint
+    if stage=="follow":
+        course=meta["checkpoint_parent"]
+        original=parent_check(course,"voice.json")
+        assert original["seed"]==net.core.seed and meta["dock_sha"]==original["source"]
+        assert meta["dock"]==original["checkpoint_parent"]
+    training=data(ck.locate(course).parent,"practice")
     train=set(training["practice"])
     assert train=={n for n,_,held in alphabet() if not held}
     assert training["teacher_digest"]==meta["teacher"]
@@ -44,15 +51,17 @@ def load(checkpoint):
 @contextmanager
 def silence(net):
     # Disable just the new coupling, maintaining the full CFB transition.
-    a=net.eligible.weight.detach().clone()
-    b=net.eligible.bias.detach().clone()
-    net.eligible.weight.zero_()
-    net.eligible.bias.zero_()
+    contacts=[net.eligible]
+    if hasattr(net,"follow"):
+        contacts.append(net.follow)
+    previous=[(p,p.detach().clone()) for module in contacts for p in module.parameters()]
+    for p,_ in previous:
+        p.zero_()
     try:
         yield
     finally:
-        net.eligible.weight.copy_(a)
-        net.eligible.bias.copy_(b)
+        for p,value in previous:
+            p.copy_(value)
 
 
 def continuation(model,start,visual):
@@ -145,7 +154,7 @@ def assess(model,source,folder,tag):
 def original_test(net,folder,source):
     seed=source["seed"]
     previous=ck.private("v2nibtest"+str(seed))
-    assert data(previous,"settings")["digest"]["parent"]==source["source"]
+    assert data(previous,"settings")["digest"]["parent"]==source.get("dock_sha",source["source"])
     old_short=data(previous,"parent_short")
     base=data(previous,"parent_fixture")
     expected=json.loads((release.HOME/"release.json").read_bytes())["fixtures"][seed-1]["wanted"]
@@ -194,7 +203,7 @@ def run(a):
         other=assess(net.core,source,folder,"cutoff")
     assert all(torch.equal(net.state_dict()[k],v) for k,v in d["model"].items())
     original=original_test(net,folder,source)
-    assert data(parent,"letter")["sha256"]==source["source"]
+    assert data(parent,"letter")["sha256"]==source.get("dock_sha",source["source"])
     earlier={t["name"]:t for t in data(parent,"replies") if t["held"]}
     bypass=sum(all(x[k]==earlier[x["name"]][e] for k,e in
                    (("ack","own"),("immediate","own_immediate"),("delayed","own_late")))

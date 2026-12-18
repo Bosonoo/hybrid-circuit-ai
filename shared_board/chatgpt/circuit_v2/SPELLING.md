@@ -39,3 +39,50 @@ foreach ($s in 1,2,3) {
 ```
 
 For fit 1 only, strict readback failed on the constructor before any autonomous measurement. The original mixer and the muted rail were restored in code. The exact saved weights were verified with `& $py -I -B -u fit_voice.py --checkpoint v2dock1/u001000.pt --name v2linkread1 --verify-saved`, with no refit. Recovered time uses file timestamps plus readback. Every inherited coefficient matched. The original silent tick had zero numerical difference. The loop above includes the tests to run on each fit. Results below or in generated tables identify which have finished.
+
+## Measured information after two distractions
+
+| Exact among 125 held spellings | Fit 1 | Fit 2 | Fit 3 |
+|---|---:|---:|---:|
+| Native spoken acknowledgement | 0 | 0 | 0 |
+| Native immediate reply | 0 | 0 | 0 |
+| Native delayed reply | 0 | 0 | 0 |
+| Native delayed reply after supplied correct acknowledgement | 0 | 0 | 0 |
+| Privileged full-link probe before acknowledgement | 125 | 125 | 125 |
+| Same kind of probe after own acknowledgement | 125 | 124 | 125 |
+| Full links after distractions | 125 | 124 | 125 |
+| First quarter bank after distractions | 124 | 121 | 121 |
+| Layer voltages after distractions | 122 | 121 | 120 |
+| Full links after the wrong reply | 125 | 123 | 125 |
+| Layer voltages after the wrong reply | 32 | 26 | 6 |
+
+Permuting the states gave zero exact spellings in every panel. No two test states were identical in any representation. In all three fits the circuit acknowledged the wrong name on every one of these histories. Given a matching teacher acknowledgement the full-link probe recovered 125 names after distractions in all fits, but the ordinary speaker still got none. The circuit retains useful information through this particular delay. Storing a precise trace, selecting it and producing an exact answer are separate tests. In particular, these are the **same** 125 spellings across three fits, with fixed grammar, a limited alphabet and no evidence for general reading or visitor separation.
+
+## What happened when the model spoke freely
+
+Each cell counts complete sentences on the same 125 held names. All three fits had 0/125 on these direct prompts before the change. The third column shows why a spelling probe overstates success.
+
+| Fit | Exact acknowledgement | Immediate answer begins correctly through letter three | Exact immediate | Exact after picture and cup | Exact after correction, picture and cup | Old fixture answers lost |
+|---|---:|---:|---:|---:|---:|---:|
+| VOICE 1 | 39 | 123 | 39 | 16 | 7 | 2 |
+| VOICE 2 | 25 | 122 | 23 | 4 | 1 | 3 |
+| VOICE 3 | 33 | 122 | 27 | 15 | 11 | 2 |
+
+The added read path spoiled 80, 96 and 81 previously correct answers in familiar histories. In fit 2 that included picture damage. The original circuit again gave the original answers when the added eligibility projection was cut. After exchanging the native links at a delay, exact donor answers numbered 16, 4 and 15. All three restarted with zero measured difference across ten steps and gave the same 25 whole replies again. A repeatable incorrect reply still fails.
+
+[Panel counts](metrics/linkread_panels.csv) · [Predictions](metrics/linkread_answers.csv) · [Changes in old responses](metrics/linkread_changes.csv) · [Replay](metrics/linkread_replay.csv)
+
+### One revision
+
+[VOICE R](follow.py) follows the same teacher sequence and adds 874 trainable coefficients to identify the contact immediately after the three letters. A learned response competes with the other three. The [fit](fit_follow.py) checks the earlier course digest. One goal was to reduce surplus characters without learning a manual stopping rule. In fit 1 this did improve immediate recall, but ended an old picture description at “a sma.” and a drawing at “a small left squa.”. The pressure to end was not restricted to names.
+
+```powershell
+& $py -I -B test_follow.py
+foreach ($s in 1,2,3) {
+    $ck="v2readend$s"
+    & $py -I -B -u fit_follow.py --checkpoint "v2linkread$s/u001000.pt" --name $ck
+    & $py -I -B -u voice_test.py --checkpoint "$ck/u001000.pt" --name "v2readtest${s}end"
+    & $py -I -B -u voice_test.py --checkpoint "$ck/u001000.pt" --name "v2readrestart${s}end" --previous "v2readtest${s}end"
+}
+& $py -I -B voice_scores.py
+```

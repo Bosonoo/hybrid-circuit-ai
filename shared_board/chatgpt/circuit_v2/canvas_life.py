@@ -248,11 +248,11 @@ def run(a):
     stage=data["config"]["stage"]
     assert stage in ("rehearse_quietink","rehearse_phrase","rehearse_contacttime",
                      "rehearse_width","rehearse_distinguish","rehearse_related","rehearse_arrive",
-                     "rehearse_open","rehearse_compare","rehearse_seam","rehearse_dial","rehearse_dock")
+                     "rehearse_open","rehearse_compare","rehearse_seam","rehearse_dial","rehearse_dock","rehearse_roundtrip")
     source=parent_check(a.checkpoint,stage.removeprefix("rehearse_")+".json")
-    assert source["seed"]==net.core.seed
+    assert source["seed"]==net.core.seed and source["stage"]==stage
     if stage in ("rehearse_width","rehearse_distinguish","rehearse_related","rehearse_arrive",
-                     "rehearse_open","rehearse_compare","rehearse_seam","rehearse_dial","rehearse_dock"):
+                     "rehearse_open","rehearse_compare","rehearse_seam","rehearse_dial","rehearse_dock","rehearse_roundtrip"):
         from lineage import ancestor
         assert all(r["passed"] for r in ancestor(source,"quietink")["checks"])
     contact_control(net,stage,a.disable_arrival)

@@ -62,6 +62,9 @@ quietink,2,v2quietink2/u000600.pt,original,retention.csv,v2quietinkreshort2cpu,1
 quietink,2,v2quietink2/u000600.pt,unchanged,retention.csv,v2quietinkreshort2cpu,12,12,False
 quietink,3,v2quietink3/u000600.pt,original,retention.csv,v2quietinkreshort3cpu,12,12,False
 quietink,3,v2quietink3/u000600.pt,unchanged,retention.csv,v2quietinkreshort3cpu,12,12,False
+related,1,v2related1/u001000.pt,quiet,retention.csv,v2relatedredelay1cpu,4,4,False
+related,1,v2related1/u001000.pt,paused,retention.csv,v2relatedredelay1cpu,4,4,False
+related,1,v2related1/u001000.pt,reach,retention.csv,v2relatedredelay1cpu,4,4,False
 related,3,v2related3/u001000.pt,quiet,retention.csv,v2relatedredelay3cpu,4,4,False
 related,3,v2related3/u001000.pt,paused,retention.csv,v2relatedredelay3cpu,4,4,False
 related,3,v2related3/u001000.pt,reach,retention.csv,v2relatedredelay3cpu,4,4,False
@@ -71,6 +74,8 @@ related,2,v2related2/u001000.pt,original,retention.csv,v2relatedreshort2cpu,11,1
 related,2,v2related2/u001000.pt,unchanged,retention.csv,v2relatedreshort2cpu,12,12,False
 related,3,v2related3/u001000.pt,original,retention.csv,v2relatedreshort3cpu,12,12,False
 related,3,v2related3/u001000.pt,unchanged,retention.csv,v2relatedreshort3cpu,12,12,False
+roundtrip,3,v2roundtrip3/u001000.pt,original,retention.csv,v2roundtripreshort3cpu,12,12,False
+roundtrip,3,v2roundtrip3/u001000.pt,unchanged,retention.csv,v2roundtripreshort3cpu,12,12,False
 contacttime,1,v2contacttime1/u000400.pt,reply,mirror_panels.csv,v2proofkeycontacttime1check,8,8,False
 contacttime,2,v2contacttime2/u000400.pt,reply,mirror_panels.csv,v2proofkeycontacttime2check,8,8,False
 contacttime,3,v2contacttime3/u000400.pt,reply,mirror_panels.csv,v2proofkeycontacttime3check,8,8,False
@@ -146,6 +151,8 @@ open,1,v2open1/u001000.pt,open,open_panels.csv,v2openvisit1checkcuda,16,16,False
 open,2,v2open2/u001000.pt,open,open_panels.csv,v2openvisit2checkcuda,16,16,False
 open,3,v2open3/u001000.pt,open,open_panels.csv,v2openvisit3checkcuda,16,16,False
 related,3,v2related3/u001000.pt,both,workshop_visits.csv,v2workshoprelated3checkplainjoin,16,16,False
+compare,1,v2compare1/u001000.pt,description,story_visits.csv,v2storycompare1checkdescribejoin,8,16,True
+compare,2,v2compare2/u001000.pt,description,story_visits.csv,v2storycompare2checkdescribejoin,7,16,True
 compare,3,v2compare3/u001000.pt,description,story_visits.csv,v2storycompare3checkdescribejoin,10,16,True
 compare,3,v2compare3/u001000.pt,story,story_visits.csv,v2storycompare3checklegacyjoin,10,16,True
 dial,3,v2dial3/u001000.pt,description,story_visits.csv,v2storydial3checkdescribejoin,12,16,True
@@ -155,10 +162,14 @@ dock,3,v2dock3/u001000.pt,description,story_visits.csv,v2storydock3checkdescribe
 hinge,3,v2hinge3/u001000.pt,story,story_visits.csv,v2storyhinge3checklegacyjoin,16,16,False
 open,3,v2open3/u001000.pt,description,story_visits.csv,v2storyopen3checkdescribejoin,0,16,True
 open,3,v2open3/u001000.pt,story,story_visits.csv,v2storyopen3checklegacyjoin,10,16,True
+seam,1,v2seam1/u001000.pt,description,story_visits.csv,v2storyseam1checkdescribejoin,16,16,False
+seam,2,v2seam2/u001000.pt,description,story_visits.csv,v2storyseam2checkdescribejoin,16,16,False
 seam,3,v2seam3/u001000.pt,description,story_visits.csv,v2storyseam3checkdescribejoin,16,16,False
 dial,3,v2dial3/u001000.pt,mural,mural_visits.csv,v2muraldial3checkdescribejoin,11,16,True
+dock,1,v2dock1/u001000.pt,mural,mural_visits.csv,v2muraldock1checkdescribejoin,16,16,False
 dock,3,v2dock3/u001000.pt,mural,mural_visits.csv,v2muraldock3checkdescribejoin,15,16,True
 land,3,v2land3/u001000.pt,mural,mural_visits.csv,v2muralland3checkdescribejoin,15,16,True
+scaleback,1,v2scaleback1/u001000.pt,mural,mural_visits.csv,v2muralscaleback1checkdescribejoin,16,16,False
 scaleback,3,v2scaleback3/u001000.pt,mural,mural_visits.csv,v2muralscaleback3checkdescribejoin,16,16,False
 dial,1,v2dial1/u001000.pt,focus,dial_panels.csv,v2dialscreen1check,16,16,False
 dial,1,v2dial1/u001000.pt,focus_visit,dial_panels.csv,v2dialscreen1check,16,16,False

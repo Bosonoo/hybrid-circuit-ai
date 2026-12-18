@@ -6,6 +6,8 @@ v2matchland3muralcheck,3,land,v2muraldock3checkdescribecut,v2muralland3checkdesc
 v2matchmail1storycheck,1,mail,v2storydock1checkdescribecut,v2storymail1checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 v2matchmail2storycheck,2,mail,v2storydock2checkdescribecut,v2storymail2checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 v2matchmail3storycheck,3,mail,v2storydock3checkdescribecut,v2storymail3checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+v2matchseam1storycheck,1,seam,v2storycompare1checkdescribecut,v2storyseam1checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+v2matchseam2storycheck,2,seam,v2storycompare2checkdescribecut,v2storyseam2checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 v2matchseam3storycheck,3,seam,v2storycompare3checkdescribecut,v2storyseam3checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 v2matchvisor1storycheck,1,visor,v2storymail1checkdescribecut,v2storyvisor1checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 v2matchvisor2storycheck,2,visor,v2storymail2checkdescribecut,v2storyvisor2checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

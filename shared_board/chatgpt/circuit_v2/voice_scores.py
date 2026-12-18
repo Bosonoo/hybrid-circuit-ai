@@ -22,7 +22,10 @@ def scrutinise(record,reference):
         assert z["donor"]==reference[j]["wanted"]
     for key,field in PAIRS.items():
         out[key]=sum(r[key]==r[field] for r in cases)
-    assert out==record["totals"]
+        right=sum(r[key].startswith(r[field][:-1]) for r in cases)
+        out[key+"_letters"]=right
+        out[key+"_suffix"]=right-out[key]
+    assert {k:out[k] for k in PAIRS}==record["totals"]
     out["old_after_change"]=sum(r["corrected"]==r["wanted"] for r in cases)
     out["old_after_swap"]=sum(r["exchanged"]==r["wanted"] for r in cases)
     out["picture"]=sum(r["picture"]==ref["own_picture"] for r,ref in zip(cases,reference,strict=True))
@@ -32,6 +35,7 @@ def scrutinise(record,reference):
 
 def emit():
     fitted=[]
+    endfits=[]
     solved=[]
     answers=[]
     panels=[]
@@ -55,12 +59,22 @@ def emit():
         for j,p in enumerate(practice["letters"]):
             assert len(set(p["symbols"]))==8
             solved.append(dict(**prefix,position=j+1,**p))
+    for path in sorted(report.DATA.glob("v2readend*/follow.json")):
+        d=report.read(path.relative_to(report.DATA))
+        prior=next(t for t in fitted if t["sha256"]==d["source"] and t["seed"]==d["seed"])
+        assert prior["teacher"]==d["teacher"] and d["positive"]*3==prior["positive"]
+        assert d["ticks"]==prior["ticks"]==d["negative"]+d["positive"]
+        assert d["solves"]==len(d["column"])==1 and not any((d["gap"],d["usd"],d["os_input"],d["steps"]))
+        assert d["verified"] and d["dock_sha"]==prior["source"] and d["added"]==874
+        endfits.append(dict(run=path.parent.name,parent=prior["run"],**report.subset(d,
+            "seed checkpoint sha256 source solves ridge added teacher gap elapsed ticks penalty positive negative column")))
     for path in sorted(report.DATA.glob("v2readtest*/score.json")):
         root=Path(path.parent.name)
         meta=report.read(path.relative_to(report.DATA))
         assert not meta["usd"] and not meta["os_input"] and meta["updates"]==0
         seed=meta["seed"]
-        fitted_record=next(x for x in fitted if x["sha256"]==meta["sha256"] and x["seed"]==seed)
+        match=next(x for x in fitted+endfits if x["sha256"]==meta["sha256"] and x["seed"]==seed)
+        fitted_record=next(z for z in fitted if z["run"]==match.get("parent",match["run"]))
         reference=Path("v2letter"+str(seed))
         assert report.read(reference/"letter.json")["sha256"]==fitted_record["source"]
         novel=[q for q in report.read(reference/"replies.json") if q["held"]]
@@ -99,7 +113,7 @@ def emit():
         assert pre["ticks"]==m["steps"]==10 and not m["usd"] and not m["os_input"]
         assert m["passed"]==(m["delta"]<=1.e-6 and m["discrete"] and m["same"])
         replays.append(dict(run=path.parent.name,**m))
-    for label,items in (("fits",fitted),("practice",solved),("answers",answers),("panels",panels),
+    for label,items in (("fits",fitted),("continuation",endfits),("practice",solved),("answers",answers),("panels",panels),
                         ("legacy",old),("changes",changes),("replay",replays)):
         if items:
             report.output("linkread_"+label+".csv",items)

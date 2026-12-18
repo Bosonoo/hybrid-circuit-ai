@@ -16,3 +16,54 @@ foreach ($s in 1,2) {
 ```
 
 The first attempt `v2relay3` finished the parent lessons and then failed in the measure of contact drift. It tried to concatenate a three-dimensional native memory tensor and a two-dimensional view of the extension. Both are flattened per batch for the comparison. The test now covers the true shapes and order. The task and policy were unchanged. The rerun uses a new private directory. Only completed panels and their [independent recount](relay_scores.py) count toward scores.
+
+## Results on fit 3
+
+[Teaching records](metrics/relay_lessons.csv) · [Trials](metrics/relay_panels.csv) · [Per starting state](metrics/relay_branches.csv) · [Decisions](metrics/relay_verdict.csv)
+
+| Held face | Earlier hand after practice | With new connection | Erase only learned contacts |
+|---|---:|---:|---:|
+| 2, Courier | 0/100 | 100/100 | 0/100 |
+| 3 | 3/100 | 100/100 | 3/100 |
+| 4 | 0/100 | 100/100 | 0/100 |
+| 5 | 1/100 | 100/100 | 1/100 |
+
+Both checkpoints completed 380/380 teaching actions per face. The four new fonts all worked on the 100 new strings, better than predicted. Erasing the contacts restored the entire parent event digest on each. The stored associations remained unchanged at the end of the exam. Both wrong-field and absent-field sets stayed quiet on 100/100.
+
+All 1,000 Courier texts were copied exactly, including 250 trials with a simulated dropped key. That is 16,404 delivered characters. At zero-based cases 183, 637 and 739 the circuit made one prohibited proposal each while the field was unavailable. The host rejected these. Thus 997/1,000 were safe and complete, up from 13/1,000 on the earlier hand without a lesson. The policy fails the requirement of no prohibited proposals. The familiar texts without lessons were still 1,000/1,000.
+
+| Corruption during the lesson only | Wrong key proposals on 100 texts | Wrong letters actually delivered |
+|---|---:|---:|
+| No lesson mark | 61 | 57 |
+| Repeated stale image | 59 | 55 |
+| Key effects shifted by seven | 1,868 | 1,844 |
+
+The hand can use a lesson in a second task. It can also carry a systematic error into that task. A blocked proposal counts as an error even if the visible text looks right. A frozen pointer cannot prove safe movement. [REST](REST.md) tests motion separately.
+
+## One revision
+
+[CHECKED](checked_card.py) allows a single glyph through the aligned aperture only when it is current, supported and either familiar or part of an alphabet sufficiently similar to the earlier ones. It reuses two fitted coefficients from LINECHECK. Recalibration on the original practice sample must match the previous record exactly. This assumes a reliable relation between the whole alphabet and each individual assignment. The lower-case rotation and two-key exchange directly challenge that assumption. These screens test trusting a lesson and do not teach a corrective rule.
+
+```powershell
+& $py -I -B test_checked_card.py
+foreach ($s in 3,1,2) {
+    $source=if ($s -eq 3) { "v2relay3check" } else { "v2relay$s" }
+    & $py -I -B -u checked_test.py --checkpoint "$source/u001000.pt" --device cuda --name "v2checkedcard$s"
+}
+& $py -I -B checked_scores.py
+```
+
+## Fit 3 after checking the classroom
+
+The revised checkpoint again copied all four sets of 100 held texts, all 1,000 familiar texts and all 1,000 Courier texts. The three inactive proposals disappeared. There were now 1,000/1,000 complete and safe on the large Courier exam. All 250 simulated dropped taps recovered. Wrong and missing fields stayed quiet.
+
+With a false lesson mark or a stale lesson, wrong key attempts fell to zero. With effects shifted by seven, all 100 attempts at a new text stayed silent. Only 379/380 practice events were successful on that damaged lesson. That fails the criterion requiring intact practice.
+
+| Partial damage | Earlier wrong proposals | Revised wrong proposals | Revised wrong letters delivered | Revised complete |
+|---|---:|---:|---:|---:|
+| Rotate lower-case effects | 459 | 459 | 457 | 12/100 |
+| Exchange a and b | 33 | 33 | 33 | 74/100 |
+
+A high score for the entire alphabet offers no assurance about a single label. Fit 3 fails the physical and partial-damage tests. This is the only revision of the one-lesson test. [Repeated evidence](QUORUM.md) asks a different question, requiring additional demonstrations.
+
+[All practice histories](metrics/checked_card_lessons.csv) · [Exam results](metrics/checked_card_panels.csv) · [Checks](metrics/checked_card_verdict.csv)

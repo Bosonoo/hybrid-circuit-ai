@@ -240,14 +240,16 @@ def run(a):
     from arrive import Arrive
     from fourth_line import Open
     from compare_hand import Compare
-    stage=next(k for k in ("compare","open","arrive","related","distinguish","width","contacttime","phrase","quietink","room")
+    from seam import Dock
+    from round_trip import RoundTrip
+    stage=next(k for k in ("roundtrip","dock","compare","open","arrive","related","distinguish","width","contacttime","phrase","quietink","room")
                if (parent/(k+".json")).is_file())
     verified=parent_check(a.checkpoint,stage+".json")
     source=verified
-    if stage in ("contacttime","width","distinguish","related","arrive","open","compare"):
+    if stage in ("contacttime","width","distinguish","related","arrive","open","compare","dock","roundtrip"):
         from lineage import ancestor
         source=ancestor(source,"phrase")
-    if stage in ("phrase","contacttime","width","distinguish","related","arrive","open","compare"):
+    if stage in ("phrase","contacttime","width","distinguish","related","arrive","open","compare","dock","roundtrip"):
         before=parent_check(source["checkpoint_parent"],"quietink.json")
         assert source["source"]==before["sha256"] and source["changed"]==["joined.directions"]
         source=before
@@ -255,8 +257,8 @@ def run(a):
     net,d=assembly.load(a.checkpoint,a.device)
     assert type(net) is {"contacttime":ContactTime,"room":Room,"width":Width,
                          "distinguish":Distinguish,"related":Related,"arrive":Arrive,
-                         "open":Open,"compare":Compare}.get(stage,QuietInk)
-    assert d["config"]["stage"]=="rehearse_"+stage
+                         "open":Open,"compare":Compare,"dock":Dock,"roundtrip":RoundTrip}.get(stage,QuietInk)
+    assert d["config"]["stage"]==verified["stage"]=="rehearse_"+stage and net.core.seed==verified["seed"]
     if a.mode=="offset_off":
         net.tint.zero_()
     cases=(lab.CHECK,) if a.split=="check" else lab.DEV

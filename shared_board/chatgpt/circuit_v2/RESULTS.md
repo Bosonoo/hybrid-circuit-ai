@@ -2,7 +2,7 @@
 
 The local build can draw a two-colour house, ask a printed question by typing, keep a new association through a restart and resume a stroke on controlled screens. **Keep it off a real desktop.** A duplicate paint option elicited an unsafe press, and visually correct pictures can hide early pressure. These are simulator development results. There are no sealed scores or human comparisons.
 
-The [checkpoint comparison](BY_CHECKPOINT.md) separates evidence for each saved model. Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
+The [same-checkpoint measurements](MEASURED.md) show tested motor, button, keyboard, language and return results together. The [broader comparison](BY_CHECKPOINT.md) separates evidence for each saved model. Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
 Read [the combined window and hand study](ROOM.md) for later work. The 125% correction introduced new errors at 100%. Both sizes matter. At 125 and 150% bilinear, the reader mistook 261/304 spaces for letters despite correctly reading all 1,464 other characters. An isolated light calibration can recover these spaces. Only closed-loop tests with real simulated key edges count as a dialogue.
 
@@ -10,9 +10,15 @@ Read [the combined window and hand study](ROOM.md) for later work. The 125% corr
 
 [ROUNDTRIP 3](MAIL.md) completed the first eight marked 1280 × 720 layouts under four possible owner responses each. It returned to the message pane by sending and releasing Tab and Enter after the resumed drawing. All 16 approvals had correct ink, focus, final reply and earlier fact. All 16 non-approvals were protected. No triggered veto. Restoring the numerical state reproduced ten steps exactly. This is a small development check on an application built for the experiment. It has supplied markers and a fixed tray, and it has not earned the earlier checkpoint's other scores.
 
-## An expanded check of the same model
+## Two findings from the separate learning tests
 
-DOCK 3 reached all 2,400 targets and stayed quiet on all 2,200 quiet stretches in each theme. It passed 10,000 simulated button cases and copied all 1,000 standard strings with key events. In the [free-cursor retest](REST.md) it moved on 372/1,000 stale scenes, travelling a median 13.02 px when it moved. On the full old character test it scored 92.92% of 8,890 fresh and 83.81% of 9,850 long questions. The largest recorded decline from its original was .05 percentage points.
+After using the keyboard to learn four unfamiliar fonts, [RELAY 3](RELAY.md) copied the same 100 new texts on each. The larger Courier exam gave 1,000/1,000 exact copies but only 997 safe completions. A deliberately wrong lesson led to 1,844 wrong letters delivered. The original hand without lessons also has an important release failure. It ended 644/1,000 unfamiliar Courier trials with a contact still held.
+
+The [original mutable links](SPELLING.md) retained enough information for a supervised observer to identify 125, 124 and 125 of 125 names after a picture and another fact. A new read contact used by the autonomous speaker only got 16, 4 and 15 complete replies. Old answers were damaged. The [next test](THREAD.md) addresses when the circuit starts writing or reading a whole value.
+
+## An expanded check of DOCK 3
+
+DOCK 3 reached all 2,400 targets and stayed quiet on all 2,200 quiet stretches in each theme. It passed both 3,000-case action panels, plus 4,000 matched positive and rival controls. Only the first two panels include interrupted drags. It copied all 1,000 standard strings with key events. In the [free-cursor retest](REST.md) it moved on 372/1,000 stale scenes, travelling a median 13.02 px when it moved. On the full old character test it scored 92.92% of 8,890 fresh and 83.81% of 9,850 long questions. The largest recorded decline from its original was .05 percentage points.
 
 [The full-size drawing](DOCK.md) failed a pressure check at 1.511510 px. [Correcting the contact estimate](LAND.md) eliminated 87 early decisions in a direct position test but had no effect on the missed visit. Accounting for the last movement in the previous window's scale moved the failed contact to 1.186552 px. SCALEBACK 3 then finished all 16 authorised visits and protected all 16 others. This test opened the next message automatically.
 

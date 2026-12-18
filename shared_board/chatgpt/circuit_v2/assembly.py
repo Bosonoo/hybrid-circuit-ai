@@ -25,12 +25,24 @@ def architecture(stage):
     if stage in ("rehearse_scaleback","rehearse_scaleland"):
         from scale_back import ScaleBack,ScaleLand
         return ScaleBack if stage=="rehearse_scaleback" else ScaleLand
+    if stage=="rehearse_quorum":
+        from quorum import Quorum
+        return Quorum
+    if stage=="rehearse_thread":
+        from thread_memory import Thread
+        return Thread
     if stage=="rehearse_roundtrip":
         from round_trip import RoundTrip
         return RoundTrip
+    if stage=="rehearse_follow":
+        from follow import Follow
+        return Follow
     if stage=="rehearse_voice":
         from voice import Voice
         return Voice
+    if stage=="rehearse_checkedcard":
+        from checked_card import CheckedCard
+        return CheckedCard
     if stage=="rehearse_relay":
         from relay import Relay
         return Relay

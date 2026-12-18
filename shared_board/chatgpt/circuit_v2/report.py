@@ -859,10 +859,16 @@ def report():
     rest_scores.emit()
     import relay_scores
     relay_scores.emit()
+    import checked_scores
+    checked_scores.emit()
+    import quorum_scores
+    quorum_scores.emit()
     import endurance_scores
     endurance_scores.emit()
     import voice_scores
     voice_scores.emit()
+    import thread_scores
+    thread_scores.emit()
     import letter_scores
     letter_scores.emit()
     import touch_scores
@@ -918,6 +924,8 @@ def report():
     output("controls.json",controls)
     import by_checkpoint
     by_checkpoint.emit()
+    import candidate_table
+    candidate_table.emit()
     output("source_digests.json",FILES)
     print("Reviewed aggregates from",len(FILES),"local measurement files.")
 

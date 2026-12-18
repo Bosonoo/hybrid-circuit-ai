@@ -227,6 +227,11 @@ def devices():
                 contacts.append(dict(run=run,record=name,origin=p["origin"],
                       **subset(q,"condition n hit ok stuck peak executed"),raw=q["wrong"]))
         elif name=="pairs.json":
+            if "scores" not in p:
+                # Contact diagnostics use the same basename. pause_scores
+                # owns this schema. An unrecognized record remains an error.
+                assert {"choices","samples","taps","origins"}<=p.keys()
+                continue
             for count,methods in p["scores"].items():
                 for mode,a in methods.items():
                     scenes.append(dict(run=run,targets=count,mode=mode,**subset(a,"n ok pct")))

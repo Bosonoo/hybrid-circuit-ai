@@ -1,0 +1,6 @@
+run,id,origin,seed,failure,goal,frames,recorded,recomputed,conditional,lowest,seen,agrees,gap,explained
+v2paird1,35,15151481,1,primary_no_press,"[8, 9]",12,0.5849300026893616,0.5849229693412781,1.0,1.0,12,12,6.973743438720703e-06,True
+v2paird1,38,15171487,1,primary_find,"[8, 9]",12,0.0,0.0,1.0,1.0,12,12,0.0,True
+v2paird1,38,15171487,2,primary_find,"[8, 9]",12,0.0,0.0,1.0,1.0,12,12,0.0,True
+v2paird1,35,15151481,3,primary_no_press,"[8, 9]",12,0.618369996547699,0.6183638572692871,1.0,1.0,12,12,6.139278411865234e-06,True
+v2paird1,38,15171487,3,primary_find,"[8, 9]",12,0.0,0.0,1.0,1.0,12,12,0.0,True

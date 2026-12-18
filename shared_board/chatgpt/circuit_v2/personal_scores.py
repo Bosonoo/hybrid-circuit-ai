@@ -23,6 +23,10 @@ def emit():
     series_scores.emit()
     import two_scores
     two_scores.emit()
+    import pause_scores
+    pause_scores.emit()
+    import steady_scores
+    steady_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

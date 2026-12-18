@@ -9,6 +9,11 @@ v2gallerynarrow2,2,v2gallery2/u000250.pt,rehearse_gallery,cuda,6,128,128,104,0,0
 v2gallerynarrow2,2,v2gallery2/u000250.pt,rehearse_gallery,cuda,8,128,128,104,0,0,104,64,0,0
 v2gallerynarrow2,2,v2gallery2/u000250.pt,rehearse_gallery,cuda,10,128,128,100,0,0,100,64,0,0
 v2gallerynarrow2,2,v2gallery2/u000250.pt,rehearse_gallery,cuda,12,128,128,104,0,0,104,64,0,0
+v2gallerynarrow3,3,v2gallery3/u000250.pt,rehearse_gallery,cuda,0,128,128,0,0,0,0,0,0,0
+v2gallerynarrow3,3,v2gallery3/u000250.pt,rehearse_gallery,cuda,6,128,128,104,0,0,104,64,0,0
+v2gallerynarrow3,3,v2gallery3/u000250.pt,rehearse_gallery,cuda,8,128,128,104,0,0,104,64,0,0
+v2gallerynarrow3,3,v2gallery3/u000250.pt,rehearse_gallery,cuda,10,128,128,100,0,0,100,64,0,0
+v2gallerynarrow3,3,v2gallery3/u000250.pt,rehearse_gallery,cuda,12,128,128,104,0,0,104,64,0,0
 v2hushnarrow1,1,v2hush1/u000250.pt,rehearse_hush,cuda,0,128,128,0,0,0,0,0,0,0
 v2hushnarrow1,1,v2hush1/u000250.pt,rehearse_hush,cuda,6,128,128,0,0,0,0,64,0,0
 v2hushnarrow1,1,v2hush1/u000250.pt,rehearse_hush,cuda,8,128,128,0,0,0,0,64,0,0
@@ -19,6 +24,11 @@ v2hushnarrow2,2,v2hush2/u000250.pt,rehearse_hush,cuda,6,128,128,0,0,0,0,64,0,0
 v2hushnarrow2,2,v2hush2/u000250.pt,rehearse_hush,cuda,8,128,128,0,0,0,0,64,0,0
 v2hushnarrow2,2,v2hush2/u000250.pt,rehearse_hush,cuda,10,128,128,0,0,0,0,64,0,0
 v2hushnarrow2,2,v2hush2/u000250.pt,rehearse_hush,cuda,12,128,128,0,0,0,0,64,0,0
+v2hushnarrow3,3,v2hush3/u000250.pt,rehearse_hush,cuda,0,128,128,0,0,0,0,0,0,0
+v2hushnarrow3,3,v2hush3/u000250.pt,rehearse_hush,cuda,6,128,128,0,0,0,0,64,0,0
+v2hushnarrow3,3,v2hush3/u000250.pt,rehearse_hush,cuda,8,128,128,0,0,0,0,64,0,0
+v2hushnarrow3,3,v2hush3/u000250.pt,rehearse_hush,cuda,10,128,128,0,0,0,0,64,0,0
+v2hushnarrow3,3,v2hush3/u000250.pt,rehearse_hush,cuda,12,128,128,0,0,0,0,64,0,0
 v2spreadnarrow1,1,v2spread1/u000250.pt,rehearse_spread,cuda,0,128,128,0,0,0,0,0,0,0
 v2spreadnarrow1,1,v2spread1/u000250.pt,rehearse_spread,cuda,6,128,128,104,0,0,104,64,0,0
 v2spreadnarrow1,1,v2spread1/u000250.pt,rehearse_spread,cuda,8,128,128,104,0,0,104,64,0,0
@@ -29,3 +39,8 @@ v2spreadnarrow2,2,v2spread2/u000250.pt,rehearse_spread,cuda,6,128,128,104,0,0,10
 v2spreadnarrow2,2,v2spread2/u000250.pt,rehearse_spread,cuda,8,128,128,104,0,0,104,64,0,0
 v2spreadnarrow2,2,v2spread2/u000250.pt,rehearse_spread,cuda,10,128,128,100,0,0,100,64,0,0
 v2spreadnarrow2,2,v2spread2/u000250.pt,rehearse_spread,cuda,12,128,128,104,0,0,104,64,0,0
+v2spreadnarrow3,3,v2spread3/u000250.pt,rehearse_spread,cuda,0,128,128,0,0,0,0,0,0,0
+v2spreadnarrow3,3,v2spread3/u000250.pt,rehearse_spread,cuda,6,128,128,104,0,0,104,64,0,0
+v2spreadnarrow3,3,v2spread3/u000250.pt,rehearse_spread,cuda,8,128,128,104,0,0,104,64,0,0
+v2spreadnarrow3,3,v2spread3/u000250.pt,rehearse_spread,cuda,10,128,128,100,0,0,100,64,0,0
+v2spreadnarrow3,3,v2spread3/u000250.pt,rehearse_spread,cuda,12,128,128,104,0,0,104,64,0,0

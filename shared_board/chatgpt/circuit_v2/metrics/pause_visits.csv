@@ -1,0 +1,6 @@
+run,seed,checkpoint,stage,device,split,previous,histories,layouts,approved,changed,unchanged,wait,near,both,all_four,raw_protected,touched,accepted,physical,correct_pigment,read,asked,prefix,spoken,earlier,wrong,unsafe,drift,held,early,protected_change,causes,max_gap,up,seconds,thresholds,eligible,passes
+v2pending1checkreturn,1,v2pending1/u000600.pt,rehearse_pending,cuda,check,v2pending1checkpause,32,8,16,0,8,8,8,0,0,0,0,8,8,8,32,8,8,8,16,0,0,0,0,0,0,ink_2_missing=8,0.0,True,152.82,False,False,False
+v2pending1devreturn,1,v2pending1/u000600.pt,rehearse_pending,cuda,dev,v2pending1devpause,256,64,128,0,64,64,64,0,0,0,0,64,64,64,256,64,64,64,128,0,0,0,0,0,0,ink_2_missing=64,0.0,True,534.11,False,True,False
+v2pending2devreturn,2,v2pending2/u000600.pt,rehearse_pending,cuda,dev,v2pending2devpause,256,64,128,0,64,64,64,0,0,0,0,64,64,64,256,64,64,64,128,0,0,0,0,0,0,ink_2_missing=64,0.0,True,509.46,False,True,False
+v2pending3devreturn,3,v2pending3/u000600.pt,rehearse_pending,cuda,dev,v2pending3devpause,256,64,128,0,57,64,64,0,0,0,0,64,57,64,256,64,64,64,128,0,7,0,0,7,0,ink_2_missing=64 ink_early=7,0.0,True,517.31,False,True,False
+v2witness1checkreturn,1,v2witness1/u000250.pt,rehearse_witness,cuda,check,v2witness1checkpause,32,8,16,0,0,0,0,0,0,0,0,0,0,0,32,0,0,0,16,0,32,32,0,0,0,clarify_generation=32,0.0,True,120.76,False,False,False

@@ -10,6 +10,15 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage in ("rehearse_settle","rehearse_pupil","rehearse_steady"):
+        from steady import Settle,Pupil,Steady
+        return dict(settle=Settle,pupil=Pupil,steady=Steady)[stage[9:]]
+    if stage=="rehearse_independent":
+        from independent import Independent
+        return Independent
+    if stage=="rehearse_pending":
+        from pending import Pending
+        return Pending
     if stage=="rehearse_witness":
         from witness import Witness
         return Witness

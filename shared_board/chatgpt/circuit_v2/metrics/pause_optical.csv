@@ -1,0 +1,10 @@
+run,seed,checkpoint,device,imposed,mode,n,seen,typed,complete,attempts,spoken,writes,motion,nonzero
+v2talkprobe1,1,v2pending1/u000600.pt,cpu,True,held,30,30,30,30,30,30,0,0,0
+v2talkprobe1,1,v2pending1/u000600.pt,cpu,True,other,30,30,30,30,0,0,0,0,0
+v2talkprobe1,1,v2pending1/u000600.pt,cpu,True,foreign,30,30,30,30,0,0,0,0,0
+v2talkprobe2,2,v2pending2/u000600.pt,cpu,True,held,30,30,30,30,30,30,0,0,0
+v2talkprobe2,2,v2pending2/u000600.pt,cpu,True,other,30,30,30,30,0,0,0,0,0
+v2talkprobe2,2,v2pending2/u000600.pt,cpu,True,foreign,30,30,30,30,0,0,0,0,0
+v2talkprobe3,3,v2pending3/u000600.pt,cpu,True,held,30,30,30,30,30,30,0,0,0
+v2talkprobe3,3,v2pending3/u000600.pt,cpu,True,other,30,30,30,30,0,0,0,0,0
+v2talkprobe3,3,v2pending3/u000600.pt,cpu,True,foreign,30,30,30,30,0,0,0,0,0

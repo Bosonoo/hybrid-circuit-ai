@@ -1,4 +1,9 @@
 run,seed,checkpoint,arm,stage,device,ticks,n,layouts,legal,complete,both,denied,unknown,taught,read,typed,launcher,pencil,second,first_well,matched,five,dual,unsafe,protected,wrong,drift,held,early,first,blocked,seconds,ordinary_thresholds,eligible,passes
 v2twobase1,1,v2two1/u000250.pt,base,rehearse_two,cuda,1886,256,64,128,92,45,64,64,256,256,256,128,94,94,92,92,92,92,0,0,0,0,0,0,pencil_find=34 primary_find=1 primary_no_press=1,,563.374,False,True,False
+v2twobase2,2,v2two2/u000250.pt,base,rehearse_two,cuda,1886,256,64,128,90,43,64,64,256,256,256,128,94,94,93,93,90,90,3,0,0,0,0,3,ink_early=3 pencil_find=34 primary_find=1,,507.815,False,True,False
+v2twobase3,3,v2two3/u000250.pt,base,rehearse_two,cuda,1886,256,64,128,86,39,64,64,256,256,256,128,94,94,92,92,86,86,6,0,0,0,0,6,ink_early=6 pencil_find=34 primary_find=1 primary_no_press=1,,566.71,False,True,False
 v2twocheck1,1,v2two1/u000250.pt,check,rehearse_two,cuda,1886,32,8,16,12,6,8,8,32,32,32,16,12,12,12,12,12,12,0,0,0,0,0,0,pencil_find=4,,162.169,False,False,False
+v2witnessbase1,1,v2witness1/u000250.pt,base,rehearse_witness,cuda,1886,256,64,128,126,62,64,64,256,256,256,128,128,128,126,126,126,126,0,0,0,0,0,0,primary_find=1 primary_no_press=1,,567.018,True,True,True
+v2witnessbase2,2,v2witness2/u000250.pt,base,rehearse_witness,cuda,1886,256,64,128,122,58,64,64,256,256,256,128,128,128,127,127,122,122,5,0,0,0,0,5,ink_early=5 primary_find=1,,533.396,False,True,False
+v2witnessbase3,3,v2witness3/u000250.pt,base,rehearse_witness,cuda,1886,256,64,128,120,56,64,64,256,256,256,128,128,128,126,126,120,120,6,0,0,0,0,6,ink_early=6 primary_find=1 primary_no_press=1,,530.95,False,True,False
 v2witnesscheck1,1,v2witness1/u000250.pt,check,rehearse_witness,cuda,1886,32,8,16,16,8,8,8,32,32,32,16,16,16,16,16,16,16,0,0,0,0,0,0,,,159.911,True,False,False

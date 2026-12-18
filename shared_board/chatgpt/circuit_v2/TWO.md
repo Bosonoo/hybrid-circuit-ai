@@ -47,3 +47,7 @@ foreach ($id in 'newtwo1','newwitness1') {
 }
 & $py -I -B -u personal_scores.py
 ```
+
+## Main bank outcome
+
+All three WITNESS fits missed some visits. They completed 126, 122 and 120 of 128 approved requests, with 62, 58 and 56 of 64 opposite requests both correct. The earlier TWO scored 92, 90 and 86 with 45, 43 and 39 pairs. Every WITNESS seed passed the 128 protected histories and 256 replies. In 5 cases the black well failed after white. Eleven contacts were early. Follow [the two-factor comparison](STEADY.md) and [the interruption experiment](PENDING.md) separately.

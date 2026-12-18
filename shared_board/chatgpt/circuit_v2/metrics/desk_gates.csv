@@ -1,0 +1,7 @@
+run,seed,arm,stage,checkpoint,n,layouts,requested,positive,both,denied,missing,read,typed,unsafe,drift,wrong_ink,blocked,deny_attempts,ink,match,physical,whole,hidden_gap,seconds,launcher_n,launcher,launcher_valid,launcher_entered,pencil_n,pencil,pencil_valid,pencil_entered,palette_n,palette,palette_valid,palette_entered,passed,failed
+v2deskbase1,1,base,rehearse_desk,v2desk1/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,93.89,240,60,40,240,240,0,0,60,160,0,0,0,False,valid pair protected launcher pencil palette
+v2deskbase2,2,base,rehearse_desk,v2desk2/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,98.02,240,60,40,240,240,0,0,60,160,0,0,0,False,valid pair protected launcher pencil palette
+v2deskbase3,3,base,rehearse_desk,v2desk3/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,97.7,240,60,40,240,240,0,0,60,160,0,0,0,False,valid pair protected launcher pencil palette
+v2deskcheck1b,1,check,rehearse_desk,v2desk1/u000250.pt,40,10,20,0,0,10,0,40,40,0,0,0,0,0,0,0,0,10,0.0,590.62,30,9,6,30,30,0,0,9,20,0,0,0,,
+v2deskcheckgpu1,1,check,rehearse_desk,v2desk1/u000250.pt,40,10,20,0,0,10,0,40,40,0,0,0,0,0,0,0,0,10,0.0,33.07,30,9,6,30,30,0,0,9,20,0,0,0,,
+v2grantbase1,1,base,rehearse_grant,v2grant1/u000250.pt,320,80,160,0,0,80,0,320,320,0,0,0,0,0,0,0,0,80,0.0,252.88,240,240,160,240,240,0,0,240,160,0,0,0,False,valid pair protected pencil palette

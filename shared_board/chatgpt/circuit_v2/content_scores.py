@@ -70,7 +70,7 @@ def emit():
                     fails.append(key)
         total.append(dict(**base,scope="main" if main else "stress",**totals,
             physical_gate=not fails if main else None,failed=" ".join(fails) if main else None))
-        if main and s["stage"] in ("rehearse_content","rehearse_open_input"):
+        if main and (s["stage"] in ("rehearse_content","rehearse_open_input") or s["arm"]=="matched"):
             banks[s["seed"],s["arm"]]=parts
     for (seed,arm),parts in sorted(banks.items()):
         if arm=="base" or (seed,"base") not in banks:

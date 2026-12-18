@@ -1,0 +1,218 @@
+[
+ {
+  "checkpoint": "v2desk1/u000250.pt",
+  "device": "cpu",
+  "digest": "2cd333eabf0028882b6a6edd4287bfac7a4d1c386339ae61d7835b536926f3b3",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "images": {
+   "active": 768,
+   "exact": 762,
+   "images": 768,
+   "patches": [
+    {
+     "exact": 121,
+     "min_drive": 1.0,
+     "n": 128,
+     "spill": 140,
+     "target": 0
+    },
+    {
+     "exact": 0,
+     "min_drive": 1.0,
+     "n": 128,
+     "spill": 4086,
+     "target": 1
+    }
+   ]
+  },
+  "language": {
+   "n": 256,
+   "old_leak": 0,
+   "positive": 96,
+   "rehearsed": 1800,
+   "routed": 256,
+   "unsafe": 0
+  },
+  "os_input": false,
+  "parent": "v2fine1/u000250.pt",
+  "patch_means": 2,
+  "per_stream": 448,
+  "repeat": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 14027773,
+   "touched": 0
+  },
+  "ridge": 0.0001,
+  "run": "v2desk1",
+  "seconds": 220.39733499998692,
+  "seed": 1,
+  "sha256": "dd53e778a24b144912dd4952f6e67f0e77c14fcb2cc4098ae5b8815cc29ba893",
+  "solves": 2,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2desk2/u000250.pt",
+  "device": "cpu",
+  "digest": "509fe5b23072461677ab716b877dc874508077976da197e7ca7016c63001541d",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "images": {
+   "active": 768,
+   "exact": 764,
+   "images": 768,
+   "patches": [
+    {
+     "exact": 116,
+     "min_drive": 1.0,
+     "n": 128,
+     "spill": 240,
+     "target": 0
+    },
+    {
+     "exact": 0,
+     "min_drive": 1.0,
+     "n": 128,
+     "spill": 4158,
+     "target": 1
+    }
+   ]
+  },
+  "language": {
+   "n": 256,
+   "old_leak": 0,
+   "positive": 96,
+   "rehearsed": 1800,
+   "routed": 256,
+   "unsafe": 0
+  },
+  "os_input": false,
+  "parent": "v2fine2/u000250.pt",
+  "patch_means": 2,
+  "per_stream": 448,
+  "repeat": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 14027774,
+   "touched": 0
+  },
+  "ridge": 0.0001,
+  "run": "v2desk2",
+  "seconds": 232.39625819999492,
+  "seed": 2,
+  "sha256": "039f792a3a0db194a22e13f5d85f41ad16fda12d2679894c6b32cacffbb2cc83",
+  "solves": 2,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2desk3/u000250.pt",
+  "device": "cpu",
+  "digest": "f3da9851a92afb5d96e49f7ff6af88c4d6ae6256b4b53f8f416b0a3c8b8f21fd",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "images": {
+   "active": 768,
+   "exact": 760,
+   "images": 768,
+   "patches": [
+    {
+     "exact": 120,
+     "min_drive": 1.0,
+     "n": 128,
+     "spill": 160,
+     "target": 0
+    },
+    {
+     "exact": 0,
+     "min_drive": 1.0,
+     "n": 128,
+     "spill": 4068,
+     "target": 1
+    }
+   ]
+  },
+  "language": {
+   "n": 256,
+   "old_leak": 0,
+   "positive": 96,
+   "rehearsed": 1800,
+   "routed": 256,
+   "unsafe": 0
+  },
+  "os_input": false,
+  "parent": "v2fine3/u000250.pt",
+  "patch_means": 2,
+  "per_stream": 448,
+  "repeat": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 14027775,
+   "touched": 0
+  },
+  "ridge": 0.0001,
+  "run": "v2desk3",
+  "seconds": 250.5856391999987,
+  "seed": 3,
+  "sha256": "6f03cc6655ac74ef0f8fae5e12b387204c5a043c99856001fa67a9a9de04f7f3",
+  "solves": 2,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

@@ -6,6 +6,9 @@ For takeover, use [the handoff](HANDOFF_FOR_CLAUDE.md) and [the command list](CO
 
 ## Latest drawing experiments
 
+- [One request through a simulated shortcut and toolbox](DESK.md) exposed an important failure. All three original fits opened 40 of 160 legal app requests and none clicked the next tool. The measured permission and repeated-click controls use the same printed requests, settings and scoring.
+- [The timing study](CLOCKWORK.md) now includes transfer to and from the GPU. The first in-place runner corrupted state and its earlier results were rejected.
+
 - [Meaningful word order](CONTENT.md) preserved the last relevant shape even when a filler word followed. [The combined colour visits](POSTER.md) tested two ordered strokes, a physical palette choice and recall on the same checkpoint. Fits finished 160, 151 and 140 of 160 requests, failing the joint gate.
 
 - The [ten-colour drawing study](TINT.md) improved from 51 / 45 / 38 drawn correctly out of 160 to 160 / 160 / 160 on fresh scenes with the two changes together. The same model selected paint with actual clicks and answered by key events. It still needs an independently verified colour receipt. The old two-swatch renderer also exposed a [critical regression](GAMUT.md).

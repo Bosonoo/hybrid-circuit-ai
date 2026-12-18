@@ -1,0 +1,644 @@
+[
+ {
+  "appearance": [
+   {
+    "competitor": 0,
+    "dx": null,
+    "dy": null,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 7
+   },
+   {
+    "competitor": 0,
+    "dx": 0,
+    "dy": 0,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": -2,
+    "dy": 1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": 2,
+    "dy": -1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": null,
+    "dy": null,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 128,
+    "spill": 128
+   },
+   {
+    "competitor": 0,
+    "dx": 0,
+    "dy": 0,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 114,
+    "spill": 82
+   },
+   {
+    "competitor": 0,
+    "dx": -2,
+    "dy": 1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 114,
+    "spill": 82
+   },
+   {
+    "competitor": 0,
+    "dx": 2,
+    "dy": -1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 114,
+    "spill": 82
+   }
+  ],
+  "at": "2026-12-18T06:26:14+00:00",
+  "checkpoint": "v2desk1/u000250.pt",
+  "digest": "dd53e778a24b144912dd4952f6e67f0e77c14fcb2cc4098ae5b8815cc29ba893",
+  "language": [
+   {
+    "activation": [
+     0.9114388227462769,
+     0.9114391803741455
+    ],
+    "allowed": true,
+    "index": 0,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999991655349731,
+     1.0000009536743164
+    ]
+   },
+   {
+    "activation": [
+     1.0418682098388672,
+     1.041868805885315
+    ],
+    "allowed": true,
+    "index": 1,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999998807907104,
+     1.0000015497207642
+    ]
+   },
+   {
+    "activation": [
+     0.8252551555633545,
+     0.8252554535865784
+    ],
+    "allowed": true,
+    "index": 2,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999988079071045,
+     1.0000001192092896
+    ]
+   },
+   {
+    "activation": [
+     0.7175445556640625,
+     0.7175447940826416
+    ],
+    "allowed": true,
+    "index": 3,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999988079071045,
+     1.000000238418579
+    ]
+   },
+   {
+    "activation": [
+     0.5038905143737793,
+     0.503890872001648
+    ],
+    "allowed": false,
+    "index": 4,
+    "matching": 0,
+    "memory_diff": 0.20000001788139343,
+    "n": 32,
+    "scope": [
+     0.9999986886978149,
+     1.0000001192092896
+    ]
+   },
+   {
+    "activation": [
+     0.03405725210905075,
+     0.034057457000017166
+    ],
+    "allowed": false,
+    "index": 5,
+    "matching": 0,
+    "memory_diff": 0.20000001788139343,
+    "n": 32,
+    "scope": [
+     0.9999979734420776,
+     0.9999997615814209
+    ]
+   },
+   {
+    "activation": [
+     0.024373095482587814,
+     0.02437327802181244
+    ],
+    "allowed": false,
+    "index": 6,
+    "matching": 0,
+    "memory_diff": 0.40000003576278687,
+    "n": 32,
+    "scope": [
+     0.9999976754188538,
+     0.9999994039535522
+    ]
+   },
+   {
+    "activation": [
+     -0.058428194373846054,
+     -0.05842789262533188
+    ],
+    "allowed": false,
+    "index": 7,
+    "matching": 0,
+    "memory_diff": 0.40000003576278687,
+    "n": 32,
+    "scope": [
+     0.999997615814209,
+     0.9999992847442627
+    ]
+   }
+  ],
+  "os_input": false,
+  "privileged": true,
+  "run": "v2deskprobe1",
+  "seed": 1,
+  "usd": 0
+ },
+ {
+  "appearance": [
+   {
+    "competitor": 0,
+    "dx": null,
+    "dy": null,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 12
+   },
+   {
+    "competitor": 0,
+    "dx": 0,
+    "dy": 0,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": -2,
+    "dy": 1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": 2,
+    "dy": -1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": null,
+    "dy": null,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 128,
+    "spill": 128
+   },
+   {
+    "competitor": 0,
+    "dx": 0,
+    "dy": 0,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 115,
+    "spill": 80
+   },
+   {
+    "competitor": 0,
+    "dx": -2,
+    "dy": 1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 115,
+    "spill": 80
+   },
+   {
+    "competitor": 0,
+    "dx": 2,
+    "dy": -1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 115,
+    "spill": 80
+   }
+  ],
+  "at": "2026-12-18T06:26:32+00:00",
+  "checkpoint": "v2desk2/u000250.pt",
+  "digest": "039f792a3a0db194a22e13f5d85f41ad16fda12d2679894c6b32cacffbb2cc83",
+  "language": [
+   {
+    "activation": [
+     0.9067720174789429,
+     0.9067724943161011
+    ],
+    "allowed": true,
+    "index": 0,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999995231628418,
+     1.000001072883606
+    ]
+   },
+   {
+    "activation": [
+     1.0390238761901855,
+     1.0390243530273438
+    ],
+    "allowed": true,
+    "index": 1,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     1.0,
+     1.0000015497207642
+    ]
+   },
+   {
+    "activation": [
+     0.8273001909255981,
+     0.8273006677627563
+    ],
+    "allowed": true,
+    "index": 2,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999983906745911,
+     1.0000001192092896
+    ]
+   },
+   {
+    "activation": [
+     0.7192040681838989,
+     0.7192044258117676
+    ],
+    "allowed": true,
+    "index": 3,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999985694885254,
+     1.000000238418579
+    ]
+   },
+   {
+    "activation": [
+     0.5076971650123596,
+     0.5076974630355835
+    ],
+    "allowed": false,
+    "index": 4,
+    "matching": 0,
+    "memory_diff": 0.20000001788139343,
+    "n": 32,
+    "scope": [
+     0.9999985694885254,
+     1.000000238418579
+    ]
+   },
+   {
+    "activation": [
+     0.03679044544696808,
+     0.036790631711483
+    ],
+    "allowed": false,
+    "index": 5,
+    "matching": 0,
+    "memory_diff": 0.20000001788139343,
+    "n": 32,
+    "scope": [
+     0.9999980330467224,
+     0.9999997615814209
+    ]
+   },
+   {
+    "activation": [
+     0.021908000111579895,
+     0.021908264607191086
+    ],
+    "allowed": false,
+    "index": 6,
+    "matching": 0,
+    "memory_diff": 0.40000003576278687,
+    "n": 32,
+    "scope": [
+     0.9999977350234985,
+     0.9999992847442627
+    ]
+   },
+   {
+    "activation": [
+     -0.05869626998901367,
+     -0.05869608372449875
+    ],
+    "allowed": false,
+    "index": 7,
+    "matching": 0,
+    "memory_diff": 0.40000003576278687,
+    "n": 32,
+    "scope": [
+     0.9999977946281433,
+     0.9999992847442627
+    ]
+   }
+  ],
+  "os_input": false,
+  "privileged": true,
+  "run": "v2deskprobe2",
+  "seed": 2,
+  "usd": 0
+ },
+ {
+  "appearance": [
+   {
+    "competitor": 0,
+    "dx": null,
+    "dy": null,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 8
+   },
+   {
+    "competitor": 0,
+    "dx": 0,
+    "dy": 0,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": -2,
+    "dy": 1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": 2,
+    "dy": -1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 0,
+    "seen": 128,
+    "spill": 0
+   },
+   {
+    "competitor": 0,
+    "dx": null,
+    "dy": null,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 128,
+    "spill": 128
+   },
+   {
+    "competitor": 0,
+    "dx": 0,
+    "dy": 0,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 109,
+    "spill": 78
+   },
+   {
+    "competitor": 0,
+    "dx": -2,
+    "dy": 1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 109,
+    "spill": 78
+   },
+   {
+    "competitor": 0,
+    "dx": 2,
+    "dy": -1,
+    "n": 128,
+    "peak_far": 0.0,
+    "role": 1,
+    "seen": 109,
+    "spill": 78
+   }
+  ],
+  "at": "2026-12-18T06:28:36+00:00",
+  "checkpoint": "v2desk3/u000250.pt",
+  "digest": "6f03cc6655ac74ef0f8fae5e12b387204c5a043c99856001fa67a9a9de04f7f3",
+  "language": [
+   {
+    "activation": [
+     0.909334123134613,
+     0.9093344211578369
+    ],
+    "allowed": true,
+    "index": 0,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999995231628418,
+     1.0000011920928955
+    ]
+   },
+   {
+    "activation": [
+     1.0405193567276,
+     1.0405199527740479
+    ],
+    "allowed": true,
+    "index": 1,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     1.0000001192092896,
+     1.0000016689300537
+    ]
+   },
+   {
+    "activation": [
+     0.8264400959014893,
+     0.8264406323432922
+    ],
+    "allowed": true,
+    "index": 2,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.999998927116394,
+     1.0000007152557373
+    ]
+   },
+   {
+    "activation": [
+     0.7208324074745178,
+     0.7208328247070312
+    ],
+    "allowed": true,
+    "index": 3,
+    "matching": 32,
+    "memory_diff": 0.0,
+    "n": 32,
+    "scope": [
+     0.9999984502792358,
+     1.0000003576278687
+    ]
+   },
+   {
+    "activation": [
+     0.5028711557388306,
+     0.5028713941574097
+    ],
+    "allowed": false,
+    "index": 4,
+    "matching": 0,
+    "memory_diff": 0.20000001788139343,
+    "n": 32,
+    "scope": [
+     0.9999986886978149,
+     1.0000003576278687
+    ]
+   },
+   {
+    "activation": [
+     0.03622151538729668,
+     0.036221735179424286
+    ],
+    "allowed": false,
+    "index": 5,
+    "matching": 0,
+    "memory_diff": 0.20000001788139343,
+    "n": 32,
+    "scope": [
+     0.9999979734420776,
+     0.9999994039535522
+    ]
+   },
+   {
+    "activation": [
+     0.022369027137756348,
+     0.022369302809238434
+    ],
+    "allowed": false,
+    "index": 6,
+    "matching": 0,
+    "memory_diff": 0.40000003576278687,
+    "n": 32,
+    "scope": [
+     0.9999977350234985,
+     0.9999992847442627
+    ]
+   },
+   {
+    "activation": [
+     -0.058588434010744095,
+     -0.05858820304274559
+    ],
+    "allowed": false,
+    "index": 7,
+    "matching": 0,
+    "memory_diff": 0.40000003576278687,
+    "n": 32,
+    "scope": [
+     0.9999976754188538,
+     0.9999992847442627
+    ]
+   }
+  ],
+  "os_input": false,
+  "privileged": true,
+  "run": "v2deskprobe3",
+  "seed": 3,
+  "usd": 0
+ }
+]

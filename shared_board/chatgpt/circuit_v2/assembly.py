@@ -10,6 +10,12 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage in ("rehearse_rearm","rehearse_grant","rehearse_cross"):
+        from rearm import Rearm,Grant,Cross
+        return {"rehearse_rearm":Rearm,"rehearse_grant":Grant,"rehearse_cross":Cross}[stage]
+    if stage=="rehearse_desk":
+        from desk import Desk
+        return Desk
     if stage=="rehearse_fine":
         from fine import Fine
         return Fine

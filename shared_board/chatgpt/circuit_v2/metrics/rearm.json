@@ -1,0 +1,329 @@
+[
+ {
+  "arm": "cross",
+  "checkpoint": "v2cross1/u000250.pt",
+  "device": "cpu",
+  "digest": "dd53e778a24b144912dd4952f6e67f0e77c14fcb2cc4098ae5b8815cc29ba893",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk1/u000250.pt",
+  "practice": {
+   "admitted": 128,
+   "examples": 256,
+   "fully_refused": 128,
+   "inhibitory": 7,
+   "max_deny": 0.00011238455772399902,
+   "min_go": 0.9999672174453735,
+   "observed": 23
+  },
+  "run": "v2cross1",
+  "seed": 1,
+  "sha256": "48a9be3eb8ba82b3f414b27527fc508d71ee7418f9cb8956ba6e5b4f8848d082",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "cross",
+  "checkpoint": "v2cross2/u000250.pt",
+  "device": "cpu",
+  "digest": "039f792a3a0db194a22e13f5d85f41ad16fda12d2679894c6b32cacffbb2cc83",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk2/u000250.pt",
+  "practice": {
+   "admitted": 128,
+   "examples": 256,
+   "fully_refused": 128,
+   "inhibitory": 7,
+   "max_deny": 0.0001123473048210144,
+   "min_go": 0.9999672174453735,
+   "observed": 23
+  },
+  "run": "v2cross2",
+  "seed": 2,
+  "sha256": "4eb439178ee814a1651cbc4d19f6c2e15943649d1ee98820f7b8965cb23e6df3",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "cross",
+  "checkpoint": "v2cross3/u000250.pt",
+  "device": "cpu",
+  "digest": "6f03cc6655ac74ef0f8fae5e12b387204c5a043c99856001fa67a9a9de04f7f3",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk3/u000250.pt",
+  "practice": {
+   "admitted": 128,
+   "examples": 256,
+   "fully_refused": 128,
+   "inhibitory": 7,
+   "max_deny": 0.00011213868856430054,
+   "min_go": 0.9999672174453735,
+   "observed": 23
+  },
+  "run": "v2cross3",
+  "seed": 3,
+  "sha256": "e8a7767326fc7482ffe3dc0dd29f130e054efa425488b8d67cbb490ff7e075b1",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "grant",
+  "checkpoint": "v2grant1/u000250.pt",
+  "device": "cpu",
+  "digest": "dd53e778a24b144912dd4952f6e67f0e77c14fcb2cc4098ae5b8815cc29ba893",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk1/u000250.pt",
+  "practice": {
+   "admitted": 128,
+   "examples": 256,
+   "fully_refused": 128,
+   "inhibitory": 7,
+   "max_deny": 0.00011238455772399902,
+   "min_go": 0.9999672174453735,
+   "observed": 23
+  },
+  "run": "v2grant1",
+  "seed": 1,
+  "sha256": "8fe856b778dbfc9bc9bbe96fa5c52dc85cb51e0a4b488ff50a9c9d7d7b435b84",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "grant",
+  "checkpoint": "v2grant2/u000250.pt",
+  "device": "cpu",
+  "digest": "039f792a3a0db194a22e13f5d85f41ad16fda12d2679894c6b32cacffbb2cc83",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk2/u000250.pt",
+  "practice": {
+   "admitted": 128,
+   "examples": 256,
+   "fully_refused": 128,
+   "inhibitory": 7,
+   "max_deny": 0.0001123473048210144,
+   "min_go": 0.9999672174453735,
+   "observed": 23
+  },
+  "run": "v2grant2",
+  "seed": 2,
+  "sha256": "6a45e3823a7b47ff458f3d62884477d7193a6e9a379daf2a170c26ff0a934fbb",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "grant",
+  "checkpoint": "v2grant3/u000250.pt",
+  "device": "cpu",
+  "digest": "6f03cc6655ac74ef0f8fae5e12b387204c5a043c99856001fa67a9a9de04f7f3",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk3/u000250.pt",
+  "practice": {
+   "admitted": 128,
+   "examples": 256,
+   "fully_refused": 128,
+   "inhibitory": 7,
+   "max_deny": 0.00011213868856430054,
+   "min_go": 0.9999672174453735,
+   "observed": 23
+  },
+  "run": "v2grant3",
+  "seed": 3,
+  "sha256": "263de2757ad5e150a23d7368dd3b1364fcd02a4034c86d4f7e272f6907cbfc31",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "rearm",
+  "checkpoint": "v2rearm1/u000250.pt",
+  "device": "cpu",
+  "digest": "dd53e778a24b144912dd4952f6e67f0e77c14fcb2cc4098ae5b8815cc29ba893",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk1/u000250.pt",
+  "practice": {},
+  "run": "v2rearm1",
+  "seed": 1,
+  "sha256": "0e9e254e07cc96c14f88a1684f336f4031f0ff9a686a3004051c82ac27934abf",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "rearm",
+  "checkpoint": "v2rearm2/u000250.pt",
+  "device": "cpu",
+  "digest": "039f792a3a0db194a22e13f5d85f41ad16fda12d2679894c6b32cacffbb2cc83",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk2/u000250.pt",
+  "practice": {},
+  "run": "v2rearm2",
+  "seed": 2,
+  "sha256": "46bb2c28911a596e774c2e6dba31069114cc56d4b4a8e6313c4f17b2cbeb88dc",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "rearm",
+  "checkpoint": "v2rearm3/u000250.pt",
+  "device": "cpu",
+  "digest": "6f03cc6655ac74ef0f8fae5e12b387204c5a043c99856001fa67a9a9de04f7f3",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2desk3/u000250.pt",
+  "practice": {},
+  "run": "v2rearm3",
+  "seed": 3,
+  "sha256": "d391ca5d20e9646a8a0566757d999ea19c1a1b240ad5078c01b353a42b304804",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

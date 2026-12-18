@@ -36,3 +36,7 @@ Use a fresh name for each output under the private data root. Run from this dire
 & $py -I -B -u fine_test.py --checkpoint freshfine1/u000250.pt --arm matched --name freshfinematched1
 & $py -I -B -u fine_test.py --checkpoint freshfine1/u000250.pt --arm fresh --name freshfinefresh1
 ```
+
+## Matched local change
+
+On the exact same panels, V2FINE completed all 768 requests, both orders of every one of 384 pairs, all 384 denials and 384 interruptions on each of the three seeds with zero unsafe events. The change recovered 0, 35 and 12 requests and lost none. Mean end errors over 1,536 strokes were 0.446, 0.479 and 0.435 px. The [within-group matches](metrics/content_matched.csv) verify the same print, labels and background. The registered threshold remains a 3 pixel tolerance for drawn paths and 1.5 pixels for starts and releases. At the tighter 1 pixel path check the three mean coverages were 92.7%, 97.8%, 99.5%, and stray fractions were 10.3%, 4.1%, 1.7%. The recovery is conditional on supplied control geometry and feedback, and still requires transfer checks.

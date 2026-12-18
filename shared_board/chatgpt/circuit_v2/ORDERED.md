@@ -33,3 +33,7 @@ Use [the project setup](COMMANDS.md) with fresh output names. Each line below is
 ```
 
 Use `--stress` for suffix and repeat cases. Use `--arm order` to cut the most recent word, `--arm feedback` to remove displacement return and `--arm parent` with the unextended Concord checkpoint. The parent of the revised fit uses `--arm base` with the first Duet checkpoint and exactly the revised origins. Supervisor input and feedback never enter the policy during scoring.
+
+## Original and revised scores
+
+The first DUET fit completed 0 of 768 on all three seeds. DUETR (the relation fit) improved to 480, 457 and 472 whole requests, including 192, 183 and 188 of 192 held pairs under familiar wording but only 48, 46 and 47 under changed wording. There were 96, 107 and 96 unsafe attempts and only 336 of 384 interruptions handled correctly on each. These figures come from [the measured panels](metrics/ordered_cells.csv). The [next study](CONTENT.md) isolates word attribution while keeping the temporal motor basis. This diagnosis is development evidence. It did not use any sealed examples.

@@ -22,3 +22,19 @@ The first simulated bank saves all circuit, partial canvas and device state 120 
 ```
 
 The original run names are `v2posterbase1` to `v2posterbase3`. Score the open-input fit with `--arm open` and the native link exchange with `--arm swapped` on the original fit. For the local-gain test use `v2fine1/u000250.pt` through seed 3, first with exactly the default banks and then `--origins 13950389 13970391`. All work is local.
+
+## What carries the colour?
+
+The [matched intervention](metrics/poster_exchange.csv) exchanges only the 6,144 mutable CFB link values between the two histories that got opposite corrections. The current request, positions, pigment samples and shapes are identical. The output for each positive is scored against its donor's correction. Both the original and donor choices are checked, so a missed click is a failure even if it changes which well was selected.
+
+| Seed | Typed donor's colour | Chose donor's paint | Entire visit right | Unsafe |
+|---|---:|---:|---:|---:|
+| 1 | 160/160 | 160/160 | 160/160 | 0 |
+| 2 | 160/160 | 160/160 | 148/160 | 7 |
+| 3 | 160/160 | 159/160 | 139/160 | 0 |
+
+These are paired interventions within the original 80 layouts, reused across seeds. On this narrow task the same memory carries information into both the action and reply. This does not localise the entire computation to links. The RGB projection, role and motor readouts are learned separately inside the transition.
+
+## Restart result
+
+All three independent fresh-process replays matched the reference for all 488 remaining ticks, including the first ten, ink, action levels, current and final state, replies and random state. Maximum difference 0. Each replay contained 160 histories. The snapshot was taken between strokes in 80, 80 and 79 histories respectively. The other histories include denials, unavailable colours and a selection failure. The device was up at all 480 snapshots. A replay reproduces errors too. See [replay evidence](metrics/poster_restart.csv).

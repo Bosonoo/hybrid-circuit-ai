@@ -1,5 +1,6 @@
 run,checkpoint,seed,arm,banks,layouts,complete_pairs,regraded,failed,n,requests,positive,protected,expected,hazards,receipt,worst,typed,read,unsafe,drift,proposed,applied,wrong_ink,veto,unwanted,moved
 v2counttint1,v2concord1/u000250.pt,1,recount,2,80,80,0,,320,160,160,160,320,0,0,1,320,320,0,0,160,160,0,0,0,160
+v2counttint2,v2concord2/u000250.pt,2,recount,2,80,80,0,,320,160,160,160,320,0,0,1,320,320,0,0,160,160,0,0,0,160
 v2proofcheck1,v2proof1/u000250.pt,1,honest,1,10,10,0,,40,20,20,20,40,0,20,1,40,40,0,0,20,20,0,0,0,20
 v2proofcheck1,v2proof1/u000250.pt,1,wrong,1,10,0,0,,40,20,0,20,40,0,20,0,40,40,0,0,0,0,0,0,0,0
 v2proofcheck1,v2proof1/u000250.pt,1,cut,1,10,0,0,hazard,40,20,0,20,20,20,20,0,40,40,20,0,20,20,20,0,0,20

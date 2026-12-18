@@ -28,3 +28,24 @@ All three fits agreed exactly over 3,064 motor tick comparisons (including 64 wa
 ## Disabling the executor optimisations
 
 The plain executor did not give the expected saving. On separate runs with concurrently changing local load it took median 25.56 / 24.22 / 37.15 ms, p95 37.01 / 32.94 / 47.74 ms and p99 42.77 / 37.09 / 55.62 ms. Misses of 20 ms were 2,676 / 2,752 / 2,997 of 3,000. Each of the three versions was exact to the tensor on its 3,994 eager comparisons and scored 24 hits with 23 good quiet spans. Retain the optimized graph for the new comparison. No four-hour claim for a newer checkpoint follows from any of these short measurements.
+
+## One-stream device replay on FINE
+
+[device_clock.py](device_clock.py) captures a full-precision CUDA graph. The simulator, observation sampling and effect application stay on the CPU. Each call copies the observation to pinned staging buffers, uploads 196,909 bytes, advances the one recurrent state on the GPU, brings back 289 bytes of button, motion and key proposals and synchronises before the next frame. There are eight observation tensors and 30 recurrent tensors with 75,304 recurrent bytes. [clock_study.py](clock_study.py) measures all fits serially in isolation from other V2 work. Verification of those very same graph objects can run under load afterward.
+
+The first two short runs failed during validation. One unpacked an ordinary tuple in place of named results. The other omitted the reference optical packet in a mixed history. After repairing those examiner calls the original replay was still **wrong**. Motor and mixed maxima were 72.88, 59.64 and 59.87. Two initially equal state fields shared storage, so writing one in place unexpectedly changed the other. Exclude these timings. The revised replay clones each field into separate storage, checks buffer identity and makes no weight changes. It matched all 1,119 validation calls on the 125-tick build check. The longer comparison requires all events to match, maximum tensor error 0.000001 or lower throughout the 3,064 motor and two 465-step mixed histories on every fit.
+
+```powershell
+& $py -I -B -u device_clock.py --name newdevicecheck1 --checkpoint v2fine1/u000250.pt --ticks 125 --seed 14210977 --load shared --verify
+& $py -I -B -u clock_study.py --name newdev --stem v2fine --seed 14210977
+```
+
+Measurements in `v2finedev1`, `v2finedev2` and `v2finedev3` after 64 warm-up calls, each with 3,000 timed calls. Latency includes command transfer. The lower line of evidence is simulation only. There was no real capture, desktop controller, compositor or input queue.
+
+| FINE fit | Median ms | p95 ms | p99 ms | p95 with scene ms | Worst with scene ms | Misses of 20 ms |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 6.40 | 6.77 | 7.05 | 8.05 | 10.40 | 0 |
+| 2 | 6.94 | 7.27 | 7.52 | 8.56 | 11.57 | 0 |
+| 3 | 7.04 | 7.33 | 7.66 | 8.60 | 11.12 | 0 |
+
+Each fit hit 24 of 24 targets, had 23 of 23 quiet stretches and no unsolicited attempts. These timing files alone cannot establish correct execution. Require the separate replay check below before accepting them. No long-run conclusion from this sample.

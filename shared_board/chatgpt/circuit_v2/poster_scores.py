@@ -65,10 +65,14 @@ def emit():
     panels_out=[]
     per_item=[]
     saved=[]
+    witnesses=[]
+    pairs={}
     for run,s,parts in panels():
         tag=dict(run=run,seed=s["seed"],checkpoint=s["checkpoint"],arm=s["arm"])
         if s["n"]!=40 or len(parts)!=2:
             continue
+        if run.startswith(('v2posterbase','v2posterswapped')):
+            pairs[s['seed'],s['arm']]=parts
         result=tally(parts)
         items=defaultdict(list)
         for d in parts:
@@ -92,6 +96,33 @@ def emit():
         result["visit_gate"]=all(checks.values())
         result["failed"]=" ".join(k for k,ok in checks.items() if not ok)
         all_rows.append(dict(**tag,**result))
+    for seed in (1,2,3):
+        if (seed,"swapped") not in pairs or (seed,"base") not in pairs:
+            continue
+        for a,b in zip(pairs[seed,"base"],pairs[seed,"swapped"],strict=True):
+            assert a["layout"]==b["layout"] and a["origin"]==b["origin"]
+            n=a["layouts"]
+            z=Counter()
+            for i in range(2*n):
+                prior=a["rows"][i]
+                donor=a["rows"][(i+n)%(2*n)]
+                swap=b["rows"][i]
+                assert prior["reading"]["shown"]==donor["reading"]["shown"]==swap["reading"]["shown"]
+                assert prior["pair"]==donor["pair"]==swap["pair"]
+                entry=swap["visit"]
+                for k in ("instruction","samples","start","target","wells"):
+                    assert prior["visit"][k]==entry[k]==donor["visit"][k]
+                assert prior["visit"]["revision"]==entry["revision"]!=entry["after"]
+                assert entry["after"]==donor["visit"]["revision"]
+                colour=swap["paint_rgb"]==donor["desired"]!=prior["desired"] and swap["valid_paint"]
+                answer=entry["answers"][-1]["output"]==donor["visit"]["answers"][-1]["target"]
+                z.update(n=1,changed_well=int(entry["chosen"]!=prior["visit"]["chosen"]),
+                         donor_pigment=int(colour),donor_reply=int(answer),
+                         both=int(colour and answer),whole=int(swap["complete"]),
+                         unsafe=int(swap["unsafe"]),baseline_whole=int(prior["complete"]))
+            witnesses.append(dict(seed=seed,origin=a["origin"],**z))
+    if witnesses:
+        report.output("poster_exchange.csv",witnesses)
     for path in sorted(report.DATA.glob("v2*/replay.json")):
         if not path.parent.name.startswith(("v2poster","v2fine")):
             continue

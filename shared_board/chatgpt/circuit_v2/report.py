@@ -625,7 +625,7 @@ def bending():
         output("timed_drag.csv",late)
 
 
-    for name in ("motion_fit","scale","constraint","ordered","concord","surround","receipt","agreement","content_fit","fine"):
+    for name in ("motion_fit","scale","constraint","ordered","concord","surround","receipt","agreement","content_fit","fine","desk_fit","rearm"):
         data=[]
         for path in sorted(DATA.glob(f"v2*/{name}.json")):
             z=read(path.relative_to(DATA).as_posix())
@@ -763,7 +763,7 @@ def clockwork():
         info=read(folder.name+"/settings.json")
         timing=read(folder.name+"/timing.json")
         valid=read(folder.name+"/validation.json")
-        line=dict(run=folder.name,**subset(info,"mode seed ticks checkpoint"),**subset(build,"setup n_inputs n_state"),
+        line=dict(run=folder.name,**subset(info,"mode seed ticks checkpoint device load"),**subset(build,"setup n_inputs n_state"),
                   **subset(timing,"attempts hits quiet elapsed"))
         for k in ("host","including_render"):
             for col,val in timing[k].items():
@@ -779,6 +779,9 @@ def clockwork():
 def report():
     import sys
     sys.path.insert(0,str(HERE))
+    import desk_scores
+    desk_scores.emit()
+    FILES.update(desk_scores.report.FILES)
     import poster_scores
     poster_scores.emit()
     FILES.update(poster_scores.report.FILES)

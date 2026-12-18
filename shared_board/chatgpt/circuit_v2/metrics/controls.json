@@ -405,6 +405,209 @@
   "last": 100.0,
   "quiet": 23
  },
+ "v2finedev1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 22.852616399992257,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 6.402250000974163,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 6.770505011081696,
+   "p99": 7.052780005906241,
+   "worst": 9.078500006580725
+  },
+  "including_render": {
+   "median": 7.3693999875104055,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 8.052290019986685,
+   "p99": 8.396821996429935,
+   "worst": 10.403199994470924
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2finedev2": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 24.416434600017965,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 6.9411000004038215,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 7.26871999213472,
+   "p99": 7.520019984804093,
+   "worst": 10.204299993347377
+  },
+  "including_render": {
+   "median": 7.8869499993743375,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 8.555029978742823,
+   "p99": 8.957751989073584,
+   "worst": 11.571100010769442
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2finedev3": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 24.64148109999951,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 7.037899995339103,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 7.333929993910715,
+   "p99": 7.657003009226173,
+   "worst": 9.686800010968
+  },
+  "including_render": {
+   "median": 7.956799992825836,
+   "missed": 0,
+   "n": 3000,
+   "over40": 0,
+   "p95": 8.60365999978967,
+   "p99": 9.044432007067366,
+   "worst": 11.115699977381155
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2finedevcheck1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 1.8193966999824625,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 1,
+  "host": {
+   "median": 11.820899992017075,
+   "missed": 0,
+   "n": 125,
+   "over40": 0,
+   "p95": 12.900799995986745,
+   "p99": 13.65006398991682,
+   "worst": 13.964299985673279
+  },
+  "including_render": {
+   "median": 13.434799999231473,
+   "missed": 0,
+   "n": 125,
+   "over40": 0,
+   "p95": 15.13090001535602,
+   "p99": 17.398991988739002,
+   "worst": 18.867899983888492
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 0
+ },
+ "v2finedevcheckb1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 1.1414226999913808,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 1,
+  "host": {
+   "median": 6.881600013002753,
+   "missed": 0,
+   "n": 125,
+   "over40": 0,
+   "p95": 8.395999995991588,
+   "p99": 9.631720000179484,
+   "worst": 9.72680002450943
+  },
+  "including_render": {
+   "median": 8.389599999645725,
+   "missed": 0,
+   "n": 125,
+   "over40": 0,
+   "p95": 10.894700005883351,
+   "p99": 11.37385599897243,
+   "worst": 13.250999996671453
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 0
+ },
+ "v2finedevcheckc1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 1.0546915000013541,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 1,
+  "host": {
+   "median": 6.7088000068906695,
+   "missed": 0,
+   "n": 125,
+   "over40": 0,
+   "p95": 7.363239995902404,
+   "p99": 8.201043987646699,
+   "worst": 8.368600014364347
+  },
+  "including_render": {
+   "median": 7.962700008647516,
+   "missed": 0,
+   "n": 125,
+   "over40": 0,
+   "p95": 9.226040012435988,
+   "p99": 10.099636008962989,
+   "worst": 12.419100006809458
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 0
+ },
+ "v2finedevcheckd1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 1.161102399986703,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 1,
+  "host": {
+   "median": 7.770299998810515,
+   "missed": 0,
+   "n": 125,
+   "over40": 0,
+   "p95": 8.395260013639927,
+   "p99": 12.683127998607233,
+   "worst": 13.218000007327646
+  },
+  "including_render": {
+   "median": 8.867600001394749,
+   "missed": 0,
+   "n": 125,
+   "over40": 0,
+   "p95": 10.17945999628864,
+   "p99": 13.53143599932082,
+   "worst": 14.831900014542043
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 0
+ },
  "v2four1": {
   "attempts": 0,
   "drift": 0.0,

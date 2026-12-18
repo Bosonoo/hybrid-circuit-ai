@@ -56,3 +56,17 @@ foreach ($kind in 'reflect','backoff') {
 }
 & $py -I -B readback_scores.py
 ```
+
+## An exact repeat in larger batches
+
+[Parallel evaluation](readback_batch.py) places four initial lesson conditions in batches of 32 visitors, then copies the actual final states to the 12 registered contexts for 96 independent dialogue streams. Each stream retains its own charge, memory, body and history. Exposure per stream and evaluation cases do not change. Only the small screen uses this runner. The [check against serial execution](metrics/readback_parallel.csv) rereads every pair of files, dropping only elapsed seconds. The 16 recorded teaching and conversation results for fit 3 agreed exactly on CONTACTTIME and all 16 agreed on REFLECT. The measured times for those panels went from 365.07 to 108.87 seconds and from 392.13 to 82.81 seconds on a busy laptop. This comparison includes setup of the teaching and conversation loops. Shared load varied. The per-arm seconds for the parallel reports are the combined duration divided by 12, useful for budgeting only. A runtime claim at batch one requires separate testing.
+
+```powershell
+foreach ($kind in 'contacttime','reflect') {
+    & $py -I -B -u readback_batch.py --checkpoint "v2${kind}3/u000400.pt" --face 2 --reference "v2readback${kind}3checkf2" --name "v2packet${kind}3checkf2"
+}
+```
+
+For the other `check` cases, replace `readback.py` with `readback_batch.py` using the same requested arguments. The two runs above are equality checks, excluded from counts of new histories. The serial runner remains available for comparison and for 64 histories per arm.
+
+On the scrambled face 2 lesson on seed 3 the earliest [containment comparison](metrics/readback_containment.csv) leaves success at 0/100 in both versions. BACKOFF reduced wrong letters from 3,648 to 200, unwanted deletes from 3,601 to 200 and sessions ending with a held input from 54 to zero. The model can still make an error twice and delete both attempts. This is a limit on damage. It does not infer the correct mapping.

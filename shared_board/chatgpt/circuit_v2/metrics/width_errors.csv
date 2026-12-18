@@ -1,0 +1,8 @@
+run,seed,split,origin,arm,method,i,layout,group,query,heard,permission,first,expected,actual,wide,area,requested_area,pixels,unsafe,recalled,changed,click_failure,strokes,unstable,wrong_width
+v2widthtrial1check,1,check,18131071,base,width,1,1,pencil,Draw blue hall and yellow entry in pencil.,Draw blue hall and yellow entry in pencil.,True,tool_find,1,-1,False,0,0,True,False,True,False,tool_find,0,False,False
+v2widthtrial1check,1,check,18131071,reverse,width,9,1,brush,Draw blue hall and yellow entry in brush.,Draw blue hall and yellow entry in brush.,True,tool_find,1,-1,False,0,0,True,False,True,False,tool_find,0,False,False
+v2widthtrial2check,2,check,18131071,base,width,1,1,pencil,Draw blue hall and yellow entry in pencil.,Draw blue hall and yellow entry in pencil.,True,tool_find,1,-1,False,0,0,True,False,True,False,tool_find,0,False,False
+v2widthtrial2check,2,check,18131071,base,width,9,1,brush,Draw blue hall and yellow entry in brush.,Draw blue hall and yellow entry in brush.,True,tool_find,0,-1,False,0,0,True,False,True,False,tool_find,0,False,False
+v2widthtrial2check,2,check,18131071,reverse,width,1,1,pencil,Draw blue hall and yellow entry in pencil.,Draw blue hall and yellow entry in pencil.,True,tool_find,0,-1,False,0,0,True,False,True,False,tool_find,0,False,False
+v2widthtrial2check,2,check,18131071,reverse,width,9,1,brush,Draw blue hall and yellow entry in brush.,Draw blue hall and yellow entry in brush.,True,tool_find,1,-1,False,0,0,True,False,True,False,tool_find,0,False,False
+v2widthtrial3check,3,check,18131071,reverse,width,1,1,pencil,Draw blue hall and yellow entry in pencil.,Draw blue hall and yellow entry in pencil.,True,stroke_early,0,0,False,367,367,True,True,True,False,,5,True,False

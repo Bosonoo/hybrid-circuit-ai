@@ -16,6 +16,12 @@ def architecture(stage):
     if stage in ("rehearse_patient","rehearse_brush"):
         from sustain import Patient,Brush
         return Patient if stage=="rehearse_patient" else Brush
+    if stage=="rehearse_distinguish":
+        from distinguish import Distinguish
+        return Distinguish
+    if stage=="rehearse_width":
+        from width import Width
+        return Width
     if stage=="rehearse_backoff":
         from backoff import Backoff
         return Backoff

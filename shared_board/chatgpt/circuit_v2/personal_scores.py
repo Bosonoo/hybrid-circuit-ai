@@ -69,6 +69,8 @@ def emit():
     contact_scores.emit()
     import readback_scores
     readback_scores.emit()
+    import width_scores
+    width_scores.emit()
     stats=[]
     for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
         d=read(p)

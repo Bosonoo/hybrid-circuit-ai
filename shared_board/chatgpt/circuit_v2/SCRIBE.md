@@ -54,12 +54,15 @@ The [calibration](fit_scriber.py) extends the 64 existing contacts by 31 to cove
 
 A [lesson](type_study.py) shows familiar cards in random order. The circuit must type each itself and observe the new font through ordinary light paired with its actual physical key, over 64 then 31 cards, six ticks per card. The original ECHO surface distinguishes a deliberate demonstration by a visible bezel. The test receives the final body and all recurrent state unchanged. No weight update or second recogniser is used. The alignment, teacher timing, physical key labels used in original calibration and the supplied lesson convention matter. The examiner computes the expected contents after the fact. It does not select which letter to read during the scored copy.
 
-On the first revised fit the unfamiliar face led to zero attempted keys, zero loops and 0/100 complete strings before the lesson. **With one demonstration per key in each session** the result was 100/100 on clean, substituted, dropped and interrupted trials. Stale prevention also held for 100/100. There were 9,500 accepted effects and 9,500 correct contacts, maximum error 2.99e-8. [Teaching measurements](metrics/scribe_lessons.csv) and [all panels](metrics/scribe_panels.csv) keep the same strings paired across interventions. The figures are provisional until the controls and other fits are in.
+On the first revised fit the unfamiliar face led to zero attempted keys, zero loops and 0/100 complete strings before the lesson. **With one demonstration per key in each session** the result was 100/100 on clean, substituted, dropped and interrupted trials. Stale prevention also held for 100/100. There were 9,500 accepted effects and 9,500 correct contacts, maximum error 2.99e-8. [Teaching measurements](metrics/scribe_lessons.csv) and [all panels](metrics/scribe_panels.csv) keep the same strings paired across interventions. The other two fits repeated all five scores on the same 100 strings. On each fit, receiving no teaching mark, stale lessons or erasing the contacts gave 0/100 complete and no unwanted erasures. Shuffling printed key effects also gave 0/100 but now caused 3,601 incorrect erasures on each fit. The method depends on what was taught and will act on a bad lesson. [Retry and verification](READBACK.md) tests whether that error can be contained.
 
 ```powershell
 $i=1
 & $py -I -B -u fit_scriber.py --checkpoint "v2scribe$i/u000400.pt" --name "v2scriber$i"
 & $py -I -B -u scribe_trials.py --checkpoint "v2scriber$i/u000400.pt" --control normal --split check --device cuda --name "v2prooftextscriber${i}checknormal"
 & $py -I -B -u scribe_trials.py --checkpoint "v2scriber$i/u000400.pt" --control normal --split check --device cuda --tests clean wrong missing stale focus --face 2 --lesson learn --name "v2prooftextscriber${i}checknormalf2learn"
+foreach ($method in 'erased','sham','shuffled','stale') {
+    & $py -I -B -u scribe_trials.py --checkpoint "v2scriber$i/u000400.pt" --control normal --split check --device cuda --tests clean --face 2 --lesson $method --name "v2prooftextscriber${i}checknormalf2$method"
+}
 & $py -I -B -u test_scriber.py -v
 ```

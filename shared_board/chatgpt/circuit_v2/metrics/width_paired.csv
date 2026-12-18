@@ -1,0 +1,4 @@
+seed,split,origin,method,requests,pressed_both,switched,right_both,complete_both,pass_both
+1,check,18131071,width,16,14,14,14,14,True
+2,check,18131071,width,16,14,14,14,14,False
+3,check,18131071,width,16,16,16,16,15,False

@@ -29,7 +29,7 @@ No keys, buttons or motion were needed in the direct v1.1 text comparison. Fit 2
 
 On the affected third fit, withdrawing only the change to the modifier brought back the single delayed failure at tick 56, including nine attempts beyond the 48-character field. Active ticks rose from 860 to 879, all applied. The connected case finished 8/8 and the control 7/8. Withdrawing only the movement connection restored all 190 unwanted movements in 50/100 stale trials. The intact hand made zero, and all 100 passed. See [same-case comparisons](metrics/contacttime_paired.csv), [letter timing](metrics/mirror_trace.csv), [dialogue](metrics/mirror_panels.csv) and [copy results](metrics/scribe_panels.csv).
 
-The separate drawing test uses [the two-restart simulator](CANVAS.md). It cannot earn credit from these keyboard results. The learned-appearance checks are in [READBACK](READBACK.md).
+The separate [two-restart simulator](CANVAS.md) used 32 endings on the third fit. With pressure memory, 16/16 approved and 16/16 protected histories succeeded. Without that connection, the fourth stroke started too early in layout 4 of the kept-colour continuations, the same row as before. The other 31 outcomes were unchanged. The small [tool lesson](WIDTH.md) uses this connection too. A different early pressure failure there means this change does not suffice on every task. The learned-appearance checks are in [READBACK](READBACK.md).
 
 ## Local commands
 

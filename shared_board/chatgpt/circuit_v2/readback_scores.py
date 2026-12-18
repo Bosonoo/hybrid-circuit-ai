@@ -65,7 +65,8 @@ def collect():
         k=m["stage"].removeprefix("rehearse_")
         net=read(report.DATA/Path(m["checkpoint"]).parent/(k+".json"))
         assert net["sha256"]==m["digest"] and net["seed"]==m["seed"]
-        base=dict(run=f.parent.name,**report.subset(m,"seed stage checkpoint device face split"))
+        base=dict(run=f.parent.name,**report.subset(m,"seed stage checkpoint device face split"),
+                  simultaneous=m.get("parallel",m["n"]),amortised="parallel" in m)
         for origin in m["origins"]:
             evidence={}
             for p in sorted(f.parent.glob(f"lesson_{origin}_*.json")):
@@ -166,8 +167,38 @@ def containment():
     return data
 
 
+def packet():
+    data=[]
+    for f in sorted(report.DATA.glob("v2packet*/parallel.json")):
+        m=read(f.parent/"settings.json")
+        z=read(f)
+        src=report.DATA/m["reference"]
+        old=read(src/"settings.json")
+        assert not m["os_input"] and not m["usd"] and m["n"]==8
+        assert all(m[k]==old[k] for k in ("checkpoint","digest","arms","n","seed","origins","face"))
+        files=[x for x in src.glob("*.json") if x.stem.startswith(("lesson_","turns_"))]
+        assert len(files)==16 and z["compared"]==16
+        seconds=0.
+        count=0
+        for path in files:
+            a=read(path)
+            b=read(f.parent/path.name)
+            seconds+=a.pop("seconds",0.)
+            b.pop("seconds",None)
+            count+=int(a==b)
+        assert z["matched"]==(count==16) and abs(z["previous_seconds"]-seconds)<.001
+        data.append(dict(run=f.parent.name,reference=src.name,seed=m["seed"],face=m["face"],
+             parallel=m["parallel"],teaching=m["teaching"],compared=len(files),identical=count,
+             serial=round(seconds,4),batched=round(z["seconds"],4),
+             reduction=round(1.-z["seconds"]/seconds,4),matched=z["matched"]))
+    return data
+
+
 def emit():
     stats,calibration,curve=sources()
+    comparisons=packet()
+    if comparisons:
+        report.output("readback_parallel.csv",comparisons)
     lessons,panels,examples,paired=collect()
     for name,rows in (("sources",stats),("likelihood",calibration),("training",curve),("lessons",lessons),
                       ("panels",panels),("cases",examples),("paired",paired),("containment",containment())):

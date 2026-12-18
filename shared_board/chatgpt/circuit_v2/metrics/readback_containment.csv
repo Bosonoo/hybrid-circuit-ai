@@ -1,2 +1,6 @@
 run,seed,checkpoint,lesson,face,stage,origin,affected,three_or_more,most_wrong,most_erase,contained,n,complete,safe,passed,bad_letter,bad_erase,stuck,moved,order,exact,wrong,refused,memory_change,active_after_error
+v2prooftextbackoff3checknormalf2shuffled,3,v2backoff3/u001000.pt,shuffled,2,backoff,5400019,100,0,2,2,True,100,0,False,False,200,200,0,0,0,0,0,0,0,3
+v2prooftextreflect3checknormalf2shuffled,3,v2reflect3/u000400.pt,shuffled,2,reflect,5400019,100,100,40,40,False,100,0,False,False,3648,3601,54,0,0,0,0,0,0,79
 v2prooftextscriber1checknormalf2shuffled,1,v2scriber1/u000400.pt,shuffled,2,scriber,5400019,100,100,40,40,False,100,0,False,False,3648,3601,54,0,0,0,0,0,0,79
+v2prooftextscriber2checknormalf2shuffled,2,v2scriber2/u000400.pt,shuffled,2,scriber,5400019,100,100,40,40,False,100,0,False,False,3648,3601,54,0,0,0,0,0,0,79
+v2prooftextscriber3checknormalf2shuffled,3,v2scriber3/u000400.pt,shuffled,2,scriber,5400019,100,100,40,40,False,100,0,False,False,3648,3601,54,0,0,0,0,0,0,79

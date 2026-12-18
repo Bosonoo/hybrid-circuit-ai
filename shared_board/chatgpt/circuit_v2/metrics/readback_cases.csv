@@ -1,37 +1,120 @@
-run,seed,stage,checkpoint,device,face,split,origin,arm,lesson,turn,i,first,wanted,heard,voltage,seen,attempt,bad_erase,first_edges
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,clean,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
-A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,wrong,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
-A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,missing,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
-A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,late_wrong,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
-A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,foreign,learn,0,0,,,,,,0,False,[]
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,plain,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+run,seed,stage,checkpoint,device,face,split,simultaneous,amortised,origin,arm,lesson,turn,i,first,wanted,heard,voltage,seen,attempt,bad_erase,first_edges
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,clean,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,question,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,wrong,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",1,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,missing,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,reply,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,late_wrong,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",1,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,foreign,learn,0,0,,,,,,0,False,[]
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,plain,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,question,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,reply,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,familiar,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,erased,erased,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+A! ",An,A,2,True,"[[42, 65], [44, 110], [46, -1], [48, 110], [50, -1]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,erased,erased,1,0,reading,"Okay, your favourite colour is yellow.",q! ,A,,0,False,[]
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,sham,sham,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+A! ",An,A,2,True,"[[42, 65], [44, 110], [46, -1], [48, 110], [50, -1]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,sham,sham,1,0,reading,"Okay, your favourite colour is yellow.",q! ,A,,0,False,[]
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,shuffled,shuffled,0,0,wrong_erase,"Okay, your favourite colour is red.","J! Fr IZohnkbme Ehehnk bl keu'
+:! ",A,,2,True,"[[42, 65], [44, -1], [47, 65], [49, -1]]"
+v2readbackbackoff3checkf2,3,rehearse_backoff,v2backoff3/u001000.pt,cuda,2,check,96,True,17922179,shuffled,shuffled,1,0,reading,"Okay, your favourite colour is yellow.","J! GhF fr IZohnkbme Ehehnk bl reeehp'
+:! ",A,,0,False,[]
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,clean,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,familiar,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,wrong,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,missing,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,late_wrong,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,foreign,learn,0,0,,,,,,0,False,[]
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,plain,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,erased,erased,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,question,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,reply,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,familiar,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,erased,erased,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+A! ",h,,30,True,"[[41, 104], [43, -1], [45, 104], [47, -1], [49, 104], [51, -1], [53, 104], [55, -1], [57, 104], [59, -1]]"
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,sham,sham,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+A! ",h,,30,True,"[[41, 104], [43, -1], [45, 104], [47, -1], [49, 104], [51, -1], [53, 104], [55, -1], [57, 104], [59, -1]]"
+v2readbackcontacttime1checkf2,1,rehearse_contacttime,v2contacttime1/u000400.pt,cuda,2,check,96,True,17922179,shuffled,shuffled,0,0,wrong_erase,"Okay, your favourite colour is red.","J! Fr IZohnkbme Ehehnk bl keu'
+:! ",F,,24,True,"[[42, 70], [44, -1], [47, 70], [49, -1], [52, 70], [54, -1], [57, 70], [59, -1], [62, 70], [64, -1]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,clean,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,wrong,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,missing,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,late_wrong,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,foreign,learn,0,0,,,,,,0,False,[]
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,plain,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,question,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,reply,learn,0,0,wrong_erase,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ",O,,24,True,"[[42, 79], [44, -1], [47, 79], [49, -1], [52, 79], [54, -1], [57, 79], [59, -1], [62, 79], [64, -1]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,familiar,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,erased,erased,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
 A! ",An,A,29,True,"[[42, 65], [44, 110], [46, -1], [48, 110], [50, -1], [52, 110], [54, -1], [56, 110], [58, -1], [60, 110]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,sham,sham,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,sham,sham,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
 A! ",An,A,29,True,"[[42, 65], [44, 110], [46, -1], [48, 110], [50, -1], [52, 110], [54, -1], [56, 110], [58, -1], [60, 110]]"
-v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,17922179,shuffled,shuffled,0,0,wrong_erase,"Okay, your favourite colour is red.","J! Fr IZohnkbme Ehehnk bl keu'
+v2readbackcontacttime3checkf2,3,rehearse_contacttime,v2contacttime3/u000400.pt,cuda,2,check,8,False,17922179,shuffled,shuffled,0,0,wrong_erase,"Okay, your favourite colour is red.","J! Fr IZohnkbme Ehehnk bl keu'
 :! ",Al,A,29,True,"[[42, 65], [44, 108], [46, -1], [48, 108], [50, -1], [52, 108], [54, -1], [56, 108], [58, -1], [60, 108]]"
-v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,17922179,clean,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,clean,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
-v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,17922179,wrong,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,wrong,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",1,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
-v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,17922179,missing,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,missing,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
-v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,17922179,late_wrong,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,late_wrong,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",1,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
-v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,17922179,foreign,learn,0,0,,,,,,0,False,[]
-v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,17922179,plain,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,foreign,learn,0,0,,,,,,0,False,[]
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,plain,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
-v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,17922179,question,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,question,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
 A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,reply,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,familiar,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,erased,erased,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+A! ",h,,30,True,"[[41, 104], [43, -1], [45, 104], [47, -1], [49, 104], [51, -1], [53, 104], [55, -1], [57, 104], [59, -1]]"
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,sham,sham,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+A! ",h,,30,True,"[[41, 104], [43, -1], [45, 104], [47, -1], [49, 104], [51, -1], [53, 104], [55, -1], [57, 104], [59, -1]]"
+v2readbackreflect1checkf2,1,rehearse_reflect,v2reflect1/u000400.pt,cuda,2,check,96,True,17922179,shuffled,shuffled,0,0,wrong_erase,"Okay, your favourite colour is red.","J! Fr IZohnkbme Ehehnk bl keu'
+:! ",F,,24,True,"[[42, 70], [44, -1], [47, 70], [49, -1], [52, 70], [54, -1], [57, 70], [59, -1], [62, 70], [64, -1]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,clean,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,wrong,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",1,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,missing,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,late_wrong,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",1,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,foreign,learn,0,0,,,,,,0,False,[]
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,plain,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,question,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,reply,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,familiar,learn,0,0,,"Okay, your favourite colour is red.","Q: My favourite colour is red.
+A: ","Okay, your favourite colour is red.","Okay, your favourite colour is red.",0,False,"[[42, 79], [44, 107], [46, 97], [48, 121], [50, 44], [52, 32], [54, 121], [56, 111], [58, 117], [60, 114]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,erased,erased,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+A! ",An,A,29,True,"[[42, 65], [44, 110], [46, -1], [48, 110], [50, -1], [52, 110], [54, -1], [56, 110], [58, -1], [60, 110]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,sham,sham,0,0,wrong_erase,"Okay, your favourite colour is red.","q! W, Iuv6RoIoe E6I6Ro Is oeu.
+A! ",An,A,29,True,"[[42, 65], [44, 110], [46, -1], [48, 110], [50, -1], [52, 110], [54, -1], [56, 110], [58, -1], [60, 110]]"
+v2readbackreflect3checkf2,3,rehearse_reflect,v2reflect3/u000400.pt,cuda,2,check,8,False,17922179,shuffled,shuffled,0,0,wrong_erase,"Okay, your favourite colour is red.","J! Fr IZohnkbme Ehehnk bl keu'
+:! ",A,,24,True,"[[42, 65], [44, -1], [47, 65], [49, -1], [52, 65], [54, -1], [57, 65], [59, -1], [62, 65], [64, -1]]"

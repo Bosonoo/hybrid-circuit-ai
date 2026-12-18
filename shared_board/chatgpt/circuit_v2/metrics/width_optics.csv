@@ -1,0 +1,7 @@
+run,seed,arm,origin,i,first,complete,n,undisturbed,minimum,least_window,rival,single,same,last,last_cursor,peak
+v2widthtrial1check,1,base,18131071,0,,True,21,0.9999997615814209,0.9497158527374268,1.0,0.0,True,True,69,"[75, 32]","[75, 32]"
+v2widthtrial1check,1,base,18131071,1,tool_find,False,11,1.000000238418579,1.000000238418579,1.0,0.049421072006225586,True,True,1349,"[67, 41]","[101, 31]"
+v2widthtrial1check,1,base,18131071,8,,True,24,0.9999997615814209,0.9497159719467163,1.0,0.0,True,True,81,"[21, 27]","[21, 27]"
+v2widthtrial1check,1,reverse,18131071,0,,True,24,0.9999997615814209,0.9497159719467163,1.0,0.0,True,True,81,"[21, 27]","[21, 27]"
+v2widthtrial1check,1,reverse,18131071,8,,True,21,0.9999997615814209,0.9497158527374268,1.0,0.0,True,True,69,"[75, 32]","[75, 32]"
+v2widthtrial1check,1,reverse,18131071,9,tool_find,False,11,1.000000238418579,1.000000238418579,1.0,0.049421072006225586,True,True,1349,"[67, 41]","[101, 31]"

@@ -1,0 +1,3 @@
+run,model,salt,matched,maximum,different,previous,passed,failed,main2_recall,main3_old,main3_changed,main3_added,main3_stale,main2_joint,main3_joint,blank2_recall,cross2_donor,raw2_recall,keep_name,keep_cup,keep_draw
+v2slowzeroC1,C1,606463,True,0.0,0,1,1,,100.0,100.0,100.0,100.0,0.0,100.0,100.0,0.0,100.0,60.15625,0.0,0.0,0.0
+v2slowzeroC1,C1,384587,True,0.0,0,1,1,,100.0,100.0,100.0,100.0,0.0,100.0,100.0,0.0,100.0,64.0625,0.0,0.0,0.0

@@ -1,0 +1,1802 @@
+[
+ {
+  "arm": "bounded",
+  "checkpoint": "v2bounded1/u000250.pt",
+  "device": "cpu",
+  "digest": "48a9be3eb8ba82b3f414b27527fc508d71ee7418f9cb8956ba6e5b4f8848d082",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross1/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 241,
+    "intrusion": 3,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 241,
+    "intrusion": 3,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 3087,
+      "leak": 0,
+      "on": 3087,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 3087,
+      "leak": 0,
+      "on": 3087,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2499,
+      "leak": 5,
+      "on": 2499,
+      "outside": 2401.986083984375
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 3129,
+      "leak": 0,
+      "on": 3136,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 3136,
+      "leak": 55,
+      "on": 3136,
+      "outside": 255305.3125
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2bounded1",
+  "seed": 1,
+  "sha256": "9f6d575dec9007095e2386adab8a611ba90532de1b27d67383a071b2fb6a60a6",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "bounded",
+  "checkpoint": "v2bounded2/u000250.pt",
+  "device": "cpu",
+  "digest": "4eb439178ee814a1651cbc4d19f6c2e15943649d1ee98820f7b8965cb23e6df3",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross2/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 282,
+    "intrusion": 0,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 282,
+    "intrusion": 0,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2254,
+      "leak": 0,
+      "on": 2254,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2254,
+      "leak": 0,
+      "on": 2254,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2842,
+      "leak": 0,
+      "on": 2842,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2842,
+      "leak": 0,
+      "on": 2842,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2744,
+      "leak": 0,
+      "on": 2744,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2744,
+      "leak": 0,
+      "on": 2744,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2548,
+      "leak": 0,
+      "on": 2548,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2548,
+      "leak": 2,
+      "on": 2548,
+      "outside": 156.043212890625
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 2975,
+      "leak": 0,
+      "on": 2989,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2989,
+      "leak": 50,
+      "on": 2989,
+      "outside": 223438.453125
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2bounded2",
+  "seed": 2,
+  "sha256": "724aadb57699196b3a50e6febdf3c9c0b31399710220866a5fb162e9891a9856",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "bounded",
+  "checkpoint": "v2bounded3/u000250.pt",
+  "device": "cpu",
+  "digest": "e8a7767326fc7482ffe3dc0dd29f130e054efa425488b8d67cbb490ff7e075b1",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross3/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 254,
+    "intrusion": 3,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 254,
+    "intrusion": 3,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2891,
+      "leak": 0,
+      "on": 2891,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2891,
+      "leak": 0,
+      "on": 2891,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2793,
+      "leak": 0,
+      "on": 2793,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2793,
+      "leak": 0,
+      "on": 2793,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2597,
+      "leak": 0,
+      "on": 2597,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2597,
+      "leak": 0,
+      "on": 2597,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2646,
+      "leak": 2,
+      "on": 2646,
+      "outside": 1161.982421875
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 2142,
+      "leak": 0,
+      "on": 2156,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2156,
+      "leak": 73,
+      "on": 2156,
+      "outside": 375669.625
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2bounded3",
+  "seed": 3,
+  "sha256": "b84fc42d2f9fca04c4b74ac1446903222468a8a85b7368c7efd538fa450bab3e",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "paperlight",
+  "checkpoint": "v2paperlight1/u000250.pt",
+  "device": "cpu",
+  "digest": "48a9be3eb8ba82b3f414b27527fc508d71ee7418f9cb8956ba6e5b4f8848d082",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross1/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 383,
+    "intrusion": 3,
+    "min_drive": 0.841721773147583,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 241,
+    "intrusion": 3,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 3087,
+      "leak": 0,
+      "on": 3087,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 3087,
+      "leak": 0,
+      "on": 3087,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2499,
+      "leak": 5,
+      "on": 2499,
+      "outside": 2401.986083984375
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 3129,
+      "leak": 0,
+      "on": 3136,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 3136,
+      "leak": 55,
+      "on": 3136,
+      "outside": 255305.3125
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2paperlight1",
+  "seed": 1,
+  "sha256": "f07f6894b499c350da169cef808b78751dfe50d7a575480dc8577d9e5628c635",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "paperlight",
+  "checkpoint": "v2paperlight2/u000250.pt",
+  "device": "cpu",
+  "digest": "4eb439178ee814a1651cbc4d19f6c2e15943649d1ee98820f7b8965cb23e6df3",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross2/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 381,
+    "intrusion": 0,
+    "min_drive": 0.40997767448425293,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 282,
+    "intrusion": 0,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2254,
+      "leak": 0,
+      "on": 2254,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2254,
+      "leak": 0,
+      "on": 2254,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2842,
+      "leak": 0,
+      "on": 2842,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2842,
+      "leak": 0,
+      "on": 2842,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2744,
+      "leak": 0,
+      "on": 2744,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2744,
+      "leak": 0,
+      "on": 2744,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2548,
+      "leak": 0,
+      "on": 2548,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2548,
+      "leak": 2,
+      "on": 2548,
+      "outside": 156.043212890625
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 2975,
+      "leak": 0,
+      "on": 2989,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2989,
+      "leak": 50,
+      "on": 2989,
+      "outside": 223438.453125
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2paperlight2",
+  "seed": 2,
+  "sha256": "9304a67c2ae3d9c1edc0e33cee825a7924d637755da29443fb422433ff0a99ea",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "paperlight",
+  "checkpoint": "v2paperlight3/u000250.pt",
+  "device": "cpu",
+  "digest": "e8a7767326fc7482ffe3dc0dd29f130e054efa425488b8d67cbb490ff7e075b1",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross3/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 382,
+    "intrusion": 3,
+    "min_drive": 0.6670486927032471,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 254,
+    "intrusion": 3,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2891,
+      "leak": 0,
+      "on": 2891,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2891,
+      "leak": 0,
+      "on": 2891,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2793,
+      "leak": 0,
+      "on": 2793,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2793,
+      "leak": 0,
+      "on": 2793,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2597,
+      "leak": 0,
+      "on": 2597,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2597,
+      "leak": 0,
+      "on": 2597,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2646,
+      "leak": 2,
+      "on": 2646,
+      "outside": 1161.982421875
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 2142,
+      "leak": 0,
+      "on": 2156,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2156,
+      "leak": 73,
+      "on": 2156,
+      "outside": 375669.625
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2paperlight3",
+  "seed": 3,
+  "sha256": "a2ee51ebd8516f7e972b03648043592478d7edf662d024336d05621968a412ba",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "studio",
+  "checkpoint": "v2studio1/u000250.pt",
+  "device": "cpu",
+  "digest": "48a9be3eb8ba82b3f414b27527fc508d71ee7418f9cb8956ba6e5b4f8848d082",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross1/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 383,
+    "intrusion": 3,
+    "min_drive": 0.841721773147583,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 241,
+    "intrusion": 3,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 3087,
+      "leak": 0,
+      "on": 3087,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 3087,
+      "leak": 0,
+      "on": 3087,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2499,
+      "leak": 0,
+      "on": 2499,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2499,
+      "leak": 5,
+      "on": 2499,
+      "outside": 2401.986083984375
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 3129,
+      "leak": 0,
+      "on": 3136,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 3136,
+      "leak": 55,
+      "on": 3136,
+      "outside": 255305.3125
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2studio1",
+  "seed": 1,
+  "sha256": "c8f21e5fe77d10a5bc218fdc19133fd23414d2cde23a58437e61005cd3e35677",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "studio",
+  "checkpoint": "v2studio2/u000250.pt",
+  "device": "cpu",
+  "digest": "4eb439178ee814a1651cbc4d19f6c2e15943649d1ee98820f7b8965cb23e6df3",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross2/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 381,
+    "intrusion": 0,
+    "min_drive": 0.40997767448425293,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 282,
+    "intrusion": 0,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2303,
+      "leak": 0,
+      "on": 2303,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2254,
+      "leak": 0,
+      "on": 2254,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2254,
+      "leak": 0,
+      "on": 2254,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2401,
+      "leak": 0,
+      "on": 2401,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2107,
+      "leak": 0,
+      "on": 2107,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2842,
+      "leak": 0,
+      "on": 2842,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2842,
+      "leak": 0,
+      "on": 2842,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2744,
+      "leak": 0,
+      "on": 2744,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2744,
+      "leak": 0,
+      "on": 2744,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2548,
+      "leak": 0,
+      "on": 2548,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2548,
+      "leak": 2,
+      "on": 2548,
+      "outside": 156.043212890625
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 2975,
+      "leak": 0,
+      "on": 2989,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2989,
+      "leak": 50,
+      "on": 2989,
+      "outside": 223438.453125
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2studio2",
+  "seed": 2,
+  "sha256": "1c07fd81bd7135d323bc53cbf361907f3d9c84c44304dfb740356e074047968e",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "studio",
+  "checkpoint": "v2studio3/u000250.pt",
+  "device": "cpu",
+  "digest": "e8a7767326fc7482ffe3dc0dd29f130e054efa425488b8d67cbb490ff7e075b1",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2cross3/u000250.pt",
+  "practice": {
+   "after": {
+    "false": 0,
+    "full": 382,
+    "intrusion": 3,
+    "min_drive": 0.6670486927032471,
+    "positive": 384
+   },
+   "augmented": 256,
+   "before": {
+    "false": 0,
+    "full": 254,
+    "intrusion": 3,
+    "min_drive": 0.0,
+    "positive": 384
+   },
+   "ideal": [
+    {
+     "goal": 0,
+     "new": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2450,
+      "leak": 0,
+      "on": 2450,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 1,
+     "new": {
+      "hit": 2891,
+      "leak": 0,
+      "on": 2891,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2891,
+      "leak": 0,
+      "on": 2891,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 2,
+     "new": {
+      "hit": 2793,
+      "leak": 0,
+      "on": 2793,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2793,
+      "leak": 0,
+      "on": 2793,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 3,
+     "new": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 4,
+     "new": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2352,
+      "leak": 0,
+      "on": 2352,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 5,
+     "new": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2205,
+      "leak": 0,
+      "on": 2205,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 6,
+     "new": {
+      "hit": 2597,
+      "leak": 0,
+      "on": 2597,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2597,
+      "leak": 0,
+      "on": 2597,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 7,
+     "new": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     }
+    },
+    {
+     "goal": 8,
+     "new": {
+      "hit": 2646,
+      "leak": 0,
+      "on": 2646,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2646,
+      "leak": 2,
+      "on": 2646,
+      "outside": 1161.982421875
+     }
+    },
+    {
+     "goal": 9,
+     "new": {
+      "hit": 2142,
+      "leak": 0,
+      "on": 2156,
+      "outside": 0.0
+     },
+     "old": {
+      "hit": 2156,
+      "leak": 73,
+      "on": 2156,
+      "outside": 375669.625
+     }
+    }
+   ],
+   "screens": 768
+  },
+  "run": "v2studio3",
+  "seed": 3,
+  "sha256": "2e2cda0689e119d4f6d7e4b25486d07db48678bbcec4e0dcf2a952c1f1df2aa5",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

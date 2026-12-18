@@ -1,0 +1,143 @@
+[
+ {
+  "arm": "alias",
+  "checkpoint": "v2aliasfit1/u000250.pt",
+  "device": "cpu",
+  "digest": "c8f21e5fe77d10a5bc218fdc19133fd23414d2cde23a58437e61005cd3e35677",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 621722,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 4320
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio1/u000250.pt",
+  "practice": {
+   "concordance": [
+    736,
+    832,
+    768
+   ],
+   "direct_spelling": true,
+   "exact": 672,
+   "minimum_positive": 0.6563185453414917,
+   "n": 832,
+   "peak_negative": 0.37694114446640015,
+   "positive": [
+    128.0,
+    256.0,
+    128.0
+   ]
+  },
+  "run": "v2aliasfit1",
+  "seed": 1,
+  "sha256": "1ffa8b1ae99c0f4800532c5aaffdd3f918a06df862a1d2a58d1a8ba06db42be6",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "alias",
+  "checkpoint": "v2aliasfit2/u000250.pt",
+  "device": "cpu",
+  "digest": "1c07fd81bd7135d323bc53cbf361907f3d9c84c44304dfb740356e074047968e",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 621722,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 4320
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio2/u000250.pt",
+  "practice": {
+   "concordance": [
+    736,
+    832,
+    768
+   ],
+   "direct_spelling": true,
+   "exact": 672,
+   "minimum_positive": 0.6563184857368469,
+   "n": 832,
+   "peak_negative": 0.37694111466407776,
+   "positive": [
+    128.0,
+    256.0,
+    128.0
+   ]
+  },
+  "run": "v2aliasfit2",
+  "seed": 2,
+  "sha256": "b50129f71bf5c8a94d96f9cffddb1468c345be70487cd3bd3b407b0a602257e0",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "alias",
+  "checkpoint": "v2aliasfit3/u000250.pt",
+  "device": "cpu",
+  "digest": "2e2cda0689e119d4f6d7e4b25486d07db48678bbcec4e0dcf2a952c1f1df2aa5",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 621722,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 4320
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio3/u000250.pt",
+  "practice": {
+   "concordance": [
+    736,
+    832,
+    768
+   ],
+   "direct_spelling": true,
+   "exact": 672,
+   "minimum_positive": 0.6563185453414917,
+   "n": 832,
+   "peak_negative": 0.37694114446640015,
+   "positive": [
+    128.0,
+    256.0,
+    128.0
+   ]
+  },
+  "run": "v2aliasfit3",
+  "seed": 3,
+  "sha256": "b1fd582b87760d390f5a3530fa712e50e2d43e8fa24ac50e8f45d4e009a697f4",
+  "solves": 1,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

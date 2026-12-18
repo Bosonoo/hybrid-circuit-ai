@@ -1,0 +1,182 @@
+[
+ {
+  "arm": "lumen",
+  "checkpoint": "v2lumen1/u000250.pt",
+  "device": "cpu",
+  "digest": "c8f21e5fe77d10a5bc218fdc19133fd23414d2cde23a58437e61005cd3e35677",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio1/u000250.pt",
+  "run": "v2lumen1",
+  "seed": 1,
+  "sha256": "de6c0b8221a763225a228b02402b3af3e98cc0326e23788461a076ca937b91b6",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "lumen",
+  "checkpoint": "v2lumen2/u000250.pt",
+  "device": "cpu",
+  "digest": "1c07fd81bd7135d323bc53cbf361907f3d9c84c44304dfb740356e074047968e",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio2/u000250.pt",
+  "run": "v2lumen2",
+  "seed": 2,
+  "sha256": "d093281e71d2e037a7d3c1a7563242f3b7f3a0e27c6e10199bbcde84ca8f4bc4",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "lumen",
+  "checkpoint": "v2lumen3/u000250.pt",
+  "device": "cpu",
+  "digest": "2e2cda0689e119d4f6d7e4b25486d07db48678bbcec4e0dcf2a952c1f1df2aa5",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio3/u000250.pt",
+  "run": "v2lumen3",
+  "seed": 3,
+  "sha256": "12450356799634a8f037b682677d537e9f8f9604e9dde70ee9299694a570c2b8",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "shadewell",
+  "checkpoint": "v2shadewell1/u000250.pt",
+  "device": "cpu",
+  "digest": "c8f21e5fe77d10a5bc218fdc19133fd23414d2cde23a58437e61005cd3e35677",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio1/u000250.pt",
+  "run": "v2shadewell1",
+  "seed": 1,
+  "sha256": "b626b7a8d9303d21e560ce6a3325d2c954db5d39f31ead2a3d948e37b555b394",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "shadewell",
+  "checkpoint": "v2shadewell2/u000250.pt",
+  "device": "cpu",
+  "digest": "1c07fd81bd7135d323bc53cbf361907f3d9c84c44304dfb740356e074047968e",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio2/u000250.pt",
+  "run": "v2shadewell2",
+  "seed": 2,
+  "sha256": "0ef957f69fbaf5d988a157d80cf23fce29408e8ffaf8c527ee1ed701a52c913e",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "arm": "shadewell",
+  "checkpoint": "v2shadewell3/u000250.pt",
+  "device": "cpu",
+  "digest": "2e2cda0689e119d4f6d7e4b25486d07db48678bbcec4e0dcf2a952c1f1df2aa5",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 620189,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "os_input": false,
+  "parent": "v2studio3/u000250.pt",
+  "run": "v2shadewell3",
+  "seed": 3,
+  "sha256": "ca674acd65446343699a402fc7f7524dc47d6a7b39060c17b79fa6abf5d2b273",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

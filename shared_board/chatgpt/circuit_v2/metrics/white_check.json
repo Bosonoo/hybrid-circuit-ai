@@ -1,0 +1,121 @@
+[
+ {
+  "at": "2026-12-18T07:09:51+00:00",
+  "cursor": [
+   65.23930358886719,
+   48.612998962402344
+  ],
+  "index": 62,
+  "origin": 14050719,
+  "os_input": false,
+  "privileged": true,
+  "rows": [
+   {
+    "goal": [
+     34,
+     69
+    ],
+    "off": 0.0,
+    "outside_count": 0,
+    "peak": 0.0,
+    "placement": "observed",
+    "positions": [],
+    "target": 49.0,
+    "visible": false
+   },
+   {
+    "goal": [
+     34,
+     69
+    ],
+    "off": 4.566115856170654,
+    "outside_count": 6,
+    "peak": 0.7610192894935608,
+    "placement": "observed",
+    "positions": [
+     [
+      48,
+      72
+     ],
+     [
+      48,
+      73
+     ],
+     [
+      49,
+      72
+     ],
+     [
+      49,
+      73
+     ],
+     [
+      50,
+      72
+     ],
+     [
+      50,
+      73
+     ]
+    ],
+    "target": 49.0,
+    "visible": true
+   },
+   {
+    "goal": [
+     93,
+     69
+    ],
+    "off": 0.0,
+    "outside_count": 0,
+    "peak": 0.0,
+    "placement": "reversed",
+    "positions": [],
+    "target": 49.0,
+    "visible": false
+   },
+   {
+    "goal": [
+     93,
+     69
+    ],
+    "off": 0.0,
+    "outside_count": 0,
+    "peak": 0.0,
+    "placement": "reversed",
+    "positions": [],
+    "target": 49.0,
+    "visible": true
+   },
+   {
+    "goal": [
+     34,
+     85
+    ],
+    "off": 0.0,
+    "outside_count": 0,
+    "peak": 0.0,
+    "placement": "shifted",
+    "positions": [],
+    "target": 49.0,
+    "visible": false
+   },
+   {
+    "goal": [
+     34,
+     85
+    ],
+    "off": 0.0,
+    "outside_count": 0,
+    "peak": 0.0,
+    "placement": "shifted",
+    "positions": [],
+    "target": 49.0,
+    "visible": true
+   }
+  ],
+  "run": "v2whitecheck",
+  "source": "v2studiobase1",
+  "usd": 0
+ }
+]

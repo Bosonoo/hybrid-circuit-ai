@@ -6,6 +6,9 @@ For takeover, use [the handoff](HANDOFF_FOR_CLAUDE.md) and [the command list](CO
 
 ## Latest drawing experiments
 
+- The [overnight study](PERSONAL.md) separates historical text replication from new one-shot colour learning. The new personal projection retains the latest binding well on direct inputs but loses most early associations under overload.
+- On fresh printed, two-stroke tests with FINE, all three fits completed 768/768 valid requests, all refusals and all interruptions. The same layouts recur across conditions. [Full drawing results](CONTENT.md).
+
 - [One request through a simulated shortcut and toolbox](DESK.md) exposed an important failure. All three original fits opened 40 of 160 legal app requests and none clicked the next tool. The measured permission and repeated-click controls use the same printed requests, settings and scoring.
 - [The timing study](CLOCKWORK.md) now includes transfer to and from the GPU. The first in-place runner corrupted state and its earlier results were rejected.
 

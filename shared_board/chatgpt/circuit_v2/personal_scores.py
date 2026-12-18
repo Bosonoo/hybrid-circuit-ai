@@ -1,0 +1,45 @@
+"""Summarise completed personal memory checks. Never open a model or trajectory."""
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import report
+from ordered_scores import read
+
+
+def emit():
+    stats=[]
+    for p in sorted(report.DATA.glob("v2*/slow_zero.json")):
+        d=read(p)
+        assert not d["os_input"] and d["usd"]==0.
+        for s,c in zip(d["stats"],d["comparison"],strict=True):
+            assert s["salt"]==c["salt"]
+            stats.append(dict(run=p.parent.name,model=d["tag"],salt=c["salt"],matched=c["matched"],
+                  maximum=c["maximum"],different=len(c["discrepancies"]),previous=c["previous"],
+                  **report.subset(s,"passed failed main2_recall main3_old main3_changed main3_added "
+                      "main3_stale main2_joint main3_joint blank2_recall cross2_donor raw2_recall "
+                      "keep_name keep_cup keep_draw")))
+    if stats:
+        report.output("personal_reference.csv",stats)
+    direct=[]
+    for p in sorted(report.DATA.glob("v2*/alias_stress.json")):
+        d=read(p)
+        assert d["privileged"] and d["direct"]
+        for panel in d["panels"]:
+            for arm,x in panel["trials"].items():
+                direct.append(dict(run=p.parent.name,seed=d["seed"],origin=d["origin"],checkpoint=d["checkpoint"],
+                               count=panel["count"],n=panel["n"],arm=arm,**x))
+    if direct:
+        report.output("alias_capacity.csv",direct)
+    scan=[]
+    for p in sorted(report.DATA.glob("v2*/alias_check.json")):
+        d=read(p)
+        for q in d["rows"]:
+            z={k:v for k,v in q.items() if k not in ("write","query")}
+            scan.append(dict(run=p.parent.name,origin=d["origin"],checkpoint=d["checkpoint"],
+                      layouts=d["n"],**z))
+    if scan:
+        report.output("alias_checks.csv",scan)
+
+
+if __name__=="__main__":
+    emit()

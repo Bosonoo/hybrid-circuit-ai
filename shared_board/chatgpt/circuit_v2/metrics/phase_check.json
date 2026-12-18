@@ -1,0 +1,95 @@
+[
+ {
+  "algebra": true,
+  "at": "2026-12-18T07:05:58+00:00",
+  "duration": 4.4,
+  "examples": [
+   {
+    "drive": 0.8,
+    "first_half": null,
+    "physical_units": 220,
+    "prior": 0.01818181818181817,
+    "retained_units": 3.9999999999999987,
+    "scaled_time": 0.8000000000000034,
+    "ticks": 220
+   },
+   {
+    "drive": 0.9,
+    "first_half": null,
+    "physical_units": 220,
+    "prior": 0.04090909090558202,
+    "retained_units": 8.999999999228042,
+    "scaled_time": 0.9000000000000051,
+    "ticks": 220
+   },
+   {
+    "drive": 0.98,
+    "first_half": null,
+    "physical_units": 220,
+    "prior": 0.2201120417514619,
+    "retained_units": 48.42464918532161,
+    "scaled_time": 0.9800000000000028,
+    "ticks": 220
+   },
+   {
+    "drive": 0.995,
+    "first_half": 161,
+    "physical_units": 220,
+    "prior": 0.6042780710041107,
+    "retained_units": 132.94117562090508,
+    "scaled_time": 0.9950000000000024,
+    "ticks": 220
+   },
+   {
+    "drive": 1.0,
+    "first_half": 111,
+    "physical_units": 220,
+    "prior": 0.9999999999999958,
+    "retained_units": 220.0,
+    "scaled_time": 0.9999999999999958,
+    "ticks": 220
+   }
+  ],
+  "inputs": [
+   {
+    "checkpoint": "v2cross1/u000250.pt",
+    "maximum": 20.003381729125977,
+    "other_norm": 28.89035415649414,
+    "receipt": 0.2851386070251465
+   },
+   {
+    "checkpoint": "v2studio1/u000250.pt",
+    "maximum": 15.964841842651367,
+    "other_norm": 22.424379348754883,
+    "receipt": 0.4393097758293152
+   },
+   {
+    "checkpoint": "v2cross2/u000250.pt",
+    "maximum": 20.846220016479492,
+    "other_norm": 31.124805450439453,
+    "receipt": 0.27906501293182373
+   },
+   {
+    "checkpoint": "v2studio2/u000250.pt",
+    "maximum": 18.320289611816406,
+    "other_norm": 24.737957000732422,
+    "receipt": 0.41197067499160767
+   },
+   {
+    "checkpoint": "v2cross3/u000250.pt",
+    "maximum": 20.096683502197266,
+    "other_norm": 31.362701416015625,
+    "receipt": 0.26369142532348633
+   },
+   {
+    "checkpoint": "v2studio3/u000250.pt",
+    "maximum": 17.375356674194336,
+    "other_norm": 24.174222946166992,
+    "receipt": 0.3874453604221344
+   }
+  ],
+  "os_input": false,
+  "run": "v2phasecheck",
+  "usd": 0
+ }
+]

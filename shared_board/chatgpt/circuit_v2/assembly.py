@@ -10,6 +10,18 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage=="rehearse_alias":
+        from alias_memory import Alias
+        return Alias
+    if stage in ("rehearse_shadewell","rehearse_lumen"):
+        from rimlight import Lumen,ShadeWell
+        return Lumen if stage=="rehearse_lumen" else ShadeWell
+    if stage=="rehearse_flow":
+        from flow import Flow
+        return Flow
+    if stage in ("rehearse_paperlight","rehearse_bounded","rehearse_studio"):
+        from paperlight import PaperLight,Bounded,Studio
+        return {"rehearse_paperlight":PaperLight,"rehearse_bounded":Bounded,"rehearse_studio":Studio}[stage]
     if stage in ("rehearse_rearm","rehearse_grant","rehearse_cross"):
         from rearm import Rearm,Grant,Cross
         return {"rehearse_rearm":Rearm,"rehearse_grant":Grant,"rehearse_cross":Cross}[stage]

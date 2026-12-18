@@ -1,5 +1,8 @@
 """Summarise actual simulator visits without generating or rerunning trials."""
 from collections import Counter
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 from ordered_scores import read
 
@@ -73,7 +76,7 @@ def emit():
             diagnostic[s["device"]]=docs[0]
         if s["arm"]=="base":
             contrasts[s["stage"],s["seed"]]=docs
-        main=s["n"]==40 and len(docs)==2 and s["arm"] in ("base","fresh")
+        main=s["n"]==40 and len(docs)==2 and s["arm"] in ("base","fresh","transfer")
         if main:
             assert z["layouts"]==80 and z["requested"]==160
         gates=dict(valid=z["positive"]>=.90*z["requested"],pair=z["both"]>=.80*z["layouts"],
@@ -112,7 +115,10 @@ def emit():
         report.output("desk_device.csv",[dict(seed=a["seed"],origin=a["origin"],**compare)])
     factors=[]
     for seed in (1,2,3):
-        for a,b in (("desk","grant"),("desk","rearm"),("grant","cross"),("rearm","cross")):
+        for a,b in (("desk","grant"),("desk","rearm"),("grant","cross"),("rearm","cross"),
+                    ("cross","paperlight"),("cross","bounded"),("bounded","studio"),
+                    ("paperlight","studio"),("cross","studio"),("studio","flow"),("studio","shadewell"),
+                    ("shadewell","lumen"),("flow","lumen"),("studio","lumen")):
             p=contrasts.get(("rehearse_"+a,seed))
             q=contrasts.get(("rehearse_"+b,seed))
             if not p or not q:
@@ -135,6 +141,28 @@ def emit():
                 factors.append(dict(seed=seed,origin=d["origin"],before=a,after=b,**diff))
     if factors:
         report.output("desk_matched.csv",factors)
+    optical=[]
+    audit=[]
+    for path in sorted(report.DATA.glob("v2sheetcheck*/audit.json")):
+        q=read(path)
+        assert q["privileged"] and not q["os_input"] and len(q["sheets"])==q["summary"]["traces"]
+        audit.append(dict(run=path.parent.name,seed=q["seed"],input=q["input"],
+                      checkpoint=q["checkpoint"],**q["summary"]))
+    for path in sorted(report.DATA.glob("v2*/illumination.json")):
+        q=read(path)
+        assert q["verified"] and not q["os_input"]
+        p=q["practice"]
+        line=dict(run=path.parent.name,seed=q["seed"],arm=q["arm"],solves=q["solves"])
+        for a in ("before","after"):
+            line.update({a+"_"+k:v for k,v in p[a].items()})
+        for role in ("old","new"):
+            for key in ("hit","on","leak"):
+                line[role+"_"+key]=sum(v[role][key] for v in p["ideal"])
+        optical.append(line)
+    if audit:
+        report.output("desk_audit.csv",audit)
+    if optical:
+        report.output("desk_optical.csv",optical)
     for path in sorted(report.DATA.glob("v2*/window_probe.json")):
         q=read(path)
         assert q["privileged"] and not q["os_input"]

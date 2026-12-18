@@ -40,3 +40,9 @@ Use a fresh name for each output under the private data root. Run from this dire
 ## Matched local change
 
 On the exact same panels, V2FINE completed all 768 requests, both orders of every one of 384 pairs, all 384 denials and 384 interruptions on each of the three seeds with zero unsafe events. The change recovered 0, 35 and 12 requests and lost none. Mean end errors over 1,536 strokes were 0.446, 0.479 and 0.435 px. The [within-group matches](metrics/content_matched.csv) verify the same print, labels and background. The registered threshold remains a 3 pixel tolerance for drawn paths and 1.5 pixels for starts and releases. At the tighter 1 pixel path check the three mean coverages were 92.7%, 97.8%, 99.5%, and stray fractions were 10.3%, 4.1%, 1.7%. The recovery is conditional on supplied control geometry and feedback, and still requires transfer checks.
+
+## Fresh test and unfiltered baseline
+
+The fresh V2FINE test on 13910367 and 13930373 completed 768/768 positive requests, 384/384 paired orders, 384/384 refusals and 384/384 interruptions on each seed. No unsafe contacts. There are 96 layouts reused across conditions in this test, not 1,536 independent layouts. Both the original and the new tests use familiar individual shapes.
+
+The equal-size open-input fit on the original banks scored 96/88/95 out of 96 pairs on familiar forms, 24/21/22 on reworded held pairs and 0/0/0 on forms with common endings after the two shape names. Every one of the 96 pairs sharing an ending had the same two final contacts in the open fit. All 96 pairs differed in the selective fit. The phase gain was unchanged for this comparison. The result supports selectively retaining information about a movement while later words arrive in this grammar. See [unfiltered and selective panels](metrics/content_cells.csv) and [the full gates](metrics/content_gates.csv).

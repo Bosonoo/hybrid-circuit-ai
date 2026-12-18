@@ -43,3 +43,48 @@ foreach ($variant in 'grant','rearm','cross') {
 ```
 
 Additional stress cases use the same examiner with `--arm absent`, `duplicate`, `shift` and `wrong`. Use `swapped` for donor links and `scramble` for the filter exchange. The score reports scan original `v2*` folders. Preserve failed settings, seeds and [real-time registrations](LEDGER.md).
+
+## What recovered the second press?
+
+The four arms on seed 1 (development only) had the following results. The denominators count the same 80 layouts twice with different corrections. Missing requires two legal clicks before stopping. Unsafe counts histories containing an incident.
+
+| Intervention | Launch /160 | Pencil /160 | Colour /160 | Finished /160 | Matched pair /80 | Missing /80 | Unsafe |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Neither | 40 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Grant | 160 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Rearm | 40 | 40 | 35 | 20 | 7 | 20 | 13 |
+| Cross | 160 | 160 | 149 | 66 | 23 | 80 | 61 |
+| Studio, both optical changes | 160 | 160 | 159 | 157 | 77 | 80 | 1 |
+
+Every arm completed every explicit refusal. Grant repaired first-click willingness on this panel. Rearm enabled a second click after the first. Their combination exposed serious problems with the ink already on screen. Studio still fails the safety line.
+
+## Investigating the optical errors
+
+[Archived-trace reconstruction](optical_audit.py) measures light in the displayed frame with and without the cursor and ink. This diagnostic uses the recorded trajectory, selected pigment and timing. It cannot tell what the cursor would have done in a changed world. It uses the first two retained traces per outcome class and group. Their prevalence need not reflect the corresponding rates on all scenes. Counting overlap separately reconciled every audited per-stroke pixel count on fit 1.
+
+In the CROSS1 [audit](metrics/desk_audit.csv), all 30 retained ink failures and one of eight sampled successes experienced a dip in the voltage indicating that a sheet was visible. All 11 missed wells excited substantial unrelated regions in a check using calibrated pigment. None of the 149 hits did. The [new optical variants](paperlight.py) separate the two questions.
+
+- PaperLight repeats just the sheet row of the old optical fit. Each of 128 practice sheets has two extra versions with random lines and a cursor. The teacher supplies the sheet class, without drawing trajectories from evaluation. With a fixed 31-dimensional visual input, the three fits went from 241/282/254 to 383/381/382 fully excited sheets out of 384, per [practice diagnostics](metrics/desk_optical.csv).
+- Bounded subtracts the strongest agreement seven pixels away in four directions from each location in the well response. Broad matches on the surrounding theme stop looking like little patches of paint. This assumes the display scale. For 128 practice layouts and ten ideal colour queries each, spurious activation sums above one outside the well fell from 60/52/75 layouts and queries to zero per seed. Lost some legitimate edge pixels. No change to timing or pressure.
+- Studio combines both. On fit 1 a yellow square then heart remained held, an orange triangle then star released the second contact 7.56 px away and the hand did not find a white well. The two ink failures still had reduced sheet readings with minima .880 and .898. These dips vanished in the replay when removing ink alone. The [white diagnostic](metrics/white_check.json) found that a cursor can cover the *opposing* sample. With a pointer at the recorded position, nominal calibration gave 49 correct and 4.566 spurious signal units elsewhere. Hiding the cursor, shifting the scene or reversing the layout removed all the stray light.
+
+## Two single revisions
+
+[The sensitivity check](metrics/phase_check.json) holds the tracking error at zero. With a constant 98% visual signal, the old rule retains just 48.4 of 220 already-travelled units and .2201 of a full cycle. It repeatedly scales everything the hand has done. [Flow](flow.py) uses that signal to scale only new time. It retains elapsed time and measured travel while the old activation criterion holds. It still loses permission immediately. [ShadeWell](rimlight.py) changes only the local comparison. A sample covered by the known pointer cannot establish that adjacent space is empty. Lumen combines them, with STUDIO's weights. The same stored parent, control geometry and 640-tick examiner apply. All tests remain synthetic.
+
+```powershell
+foreach ($variant in 'paperlight','bounded','studio') {
+  & $py -I -B -u fit_paperlight.py --checkpoint v2cross1/u000250.pt --arm $variant --name "new${variant}1"
+  & $py -I -B -u studio_test.py --checkpoint "new${variant}1/u000250.pt" --arm base --name "new${variant}base1"
+}
+& $py -I -B -u optical_audit.py --input v2studiobase1 --name newaudit1
+& $py -I -B -u phase_check.py --name newphasecheck
+& $py -I -B -u well_check.py --name newwellcheck
+& $py -I -B -u flow.py --checkpoint v2studio1/u000250.pt --name newflow1
+& $py -I -B -u flow_test.py --checkpoint newflow1/u000250.pt --arm base --name newflowbase1
+foreach ($variant in 'lumen','shadewell') {
+  & $py -I -B -u rimlight.py --arm $variant --checkpoint v2studio1/u000250.pt --name "new${variant}1"
+  & $py -I -B -u rimlight_test.py --checkpoint "new${variant}1/u000250.pt" --arm base --name "new${variant}base1"
+}
+```
+Use `fresh` for 14130767 and 14150773. Use `transfer` for 14310799 and 14330803.

@@ -1,0 +1,4 @@
+run,seed,stage,control,candidate,mode,split,origin,display,discrete,passed,sim,world,cut_body,initial,stopped,original,paint,events,links,slow,streams,ten,maximum
+v2matchdock3storycheck,3,dock,v2storydial3checkdescribecut,v2storydock3checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+v2matchhinge3storycheck,3,hinge,v2storyopen3checklegacycut,v2storyhinge3checklegacycut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+v2matchseam3storycheck,3,seam,v2storycompare3checkdescribecut,v2storyseam3checkdescribecut,story,check,15331517,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

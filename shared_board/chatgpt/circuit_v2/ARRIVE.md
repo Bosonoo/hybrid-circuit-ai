@@ -42,3 +42,7 @@ foreach ($i in 3,1,2) {
 ## Matched restart of the failed case
 
 On the third fit with the toolbar reversed, the parent reproduced one early contact in 16 approvals. With the new pressure connection the same hand reached 16/16 with zero early contacts and no unsafe event. In [the affected onset](metrics/tool_starts.csv) the fourth stroke started at tick 620, five ticks later than the earlier pressure at 615. The distance was 0.600166 px, down from 1.510632 px. The previous fit had been still for eight ticks. Mere elapsed stillness could not distinguish the two situations. This is a replay on a known failure, so independent layouts and other fits matter.
+
+## All three matched fits
+
+Every fit completed 16/16 approvals and protected the other 16 on the ordinary tool lesson, the reversed lesson and transfer. The preceding RELATED fit got 16 / 16 / 16 ordinarily and 16 / 16 / 15 in reverse. Only the third original reversed hand was unsafe. The same eight layouts recur in the three settings. No transfer run on the immediate parent is included here. The new timing signal recovered the known miss without changing the original gate. See [all tool lessons](metrics/tool_transfer.csv) and [the longer test](CANVAS.md) for a different instance of pressure timing.

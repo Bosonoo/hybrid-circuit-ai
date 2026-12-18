@@ -1,8 +1,12 @@
 seed,split,origin,method,requests,pressed_both,switched,right_both,complete_both,pass_both
+1,check,18131071,arrive,16,16,16,16,16,True
+2,check,18131071,arrive,16,16,16,16,16,True
 3,check,18131071,arrive,16,16,16,16,16,True
 1,check,18131071,distinguish,16,16,16,16,16,True
 2,check,18131071,distinguish,16,16,16,16,16,True
 3,check,18131071,distinguish,16,16,16,16,15,False
+1,check,18131071,related,16,16,16,16,16,True
+2,check,18131071,related,16,16,16,16,16,True
 3,check,18131071,related,16,16,16,16,15,False
 1,check,18131071,width,16,14,14,14,14,True
 2,check,18131071,width,16,14,14,14,14,False

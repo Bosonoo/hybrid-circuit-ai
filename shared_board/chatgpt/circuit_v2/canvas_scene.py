@@ -41,7 +41,7 @@ def select(rows,index,device):
 class Desktop:
     """Decor and relative placement, identical for every fork of a layout."""
     def __init__(self,origin,n,device):
-        assert n in (4,16)
+        assert n in (4,8,16,32)
         self.n=n
         self.device=device
         self.art=room.texture(n,origin+DRAW,"cpu")[0]

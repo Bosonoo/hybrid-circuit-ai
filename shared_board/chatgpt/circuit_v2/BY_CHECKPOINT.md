@@ -13,19 +13,22 @@ V1 is the number of correct short answers in the live circuit. Same counts agree
 | PHRASE | 3 | 12/12 | 12/12 | — | — | — | — |
 | QUIETINK | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | 13.09 |
 | QUIETINK | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | 12.46 |
-| QUIETINK | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
+| QUIETINK | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | 12.02 |
 | MIRROR | 1 | 12/12 | 12/12 | — | — | — | — |
 | MIRROR | 2 | 11/12 | 12/12 | — | — | — | — |
 | MIRROR | 3 | 12/12 | 12/12 | — | — | — | — |
-| CONTACTTIME | 1 | 12/12 | 12/12 | — | — | — | — |
-| CONTACTTIME | 2 | 11/12 | 12/12 | — | — | — | — |
+| CONTACTTIME | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
+| CONTACTTIME | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | CONTACTTIME | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | DISTINGUISH | 1 | 12/12 | 12/12 | — | — | — | — |
-| DISTINGUISH | 2 | 11/12 | 12/12 | — | — | — | — |
+| DISTINGUISH | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | DISTINGUISH | 3 | 12/12 | 12/12 | — | — | — | — |
 | RELATED | 1 | 12/12 | 12/12 | — | — | — | — |
 | RELATED | 2 | 11/12 | 12/12 | — | — | — | — |
-| RELATED | 3 | 12/12 | 12/12 | — | — | — | — |
+| RELATED | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
+| COMPARE | 1 | 12/12 | 12/12 | — | — | — | — |
+| COMPARE | 2 | 11/12 | 12/12 | — | — | — | — |
+| COMPARE | 3 | 12/12 | 12/12 | — | — | — | — |
 
 ## Reading and correcting the keys
 
@@ -74,7 +77,11 @@ Large uses the ordinary 1280 × 720 marked workspace. Resume uses the full-size 
 | DISTINGUISH | 1 | — | — | 16/16 | 16/16 |
 | DISTINGUISH | 2 | — | — | 16/16 | 16/16 |
 | DISTINGUISH | 3 | — | — | 16/16 | 15/16\* |
+| RELATED | 1 | — | — | 16/16 | 16/16 |
+| RELATED | 2 | — | — | 16/16 | 16/16 |
 | RELATED | 3 | — | — | 16/16 | 15/16\* |
+| ARRIVE | 1 | — | — | 16/16 | 16/16 |
+| ARRIVE | 2 | — | — | 16/16 | 16/16 |
 | ARRIVE | 3 | — | — | 16/16 | 16/16 |
 
 ## Longer requests and remembered tools
@@ -90,11 +97,34 @@ Verb tests the Paint substitution on 16 labelled tools. Open Paint requires actu
 | RELATED | 1 | 16/16 | — | — | — |
 | RELATED | 2 | 16/16 | — | — | — |
 | RELATED | 3 | 16/16 | — | 16/16 | — |
+| ARRIVE | 1 | 16/16 | — | — | — |
+| ARRIVE | 2 | 16/16 | — | — | — |
+| ARRIVE | 3 | 16/16 | — | — | — |
+| OPEN | 1 | — | 16/16 | — | — |
+| OPEN | 2 | — | 16/16 | — | — |
 | OPEN | 3 | — | 16/16 | — | — |
 
 ## An interruption during the full request
 
-Each column requires four lines of instructions, an interrupted stroke, a typed question, a restart and two different approved endings on each layout. Describe also requires a brightness comparison. An asterisk includes any failed protected ending. See [the tests](COMPARE.md).
+Each column requires four lines of instructions, an interrupted stroke, a typed question, a restart and two different approved endings on each layout. Describe also requires a brightness comparison. Wide uses the 1280 × 720 display. An asterisk marks a failed gate, which can result from a language error earlier in the visit even with a silent protected ending. See [the tests](COMPARE.md) and [restarting the hand](SEAM.md).
 
-| Model | Fit | Ask | Describe |
+| Model | Fit | Ask | Describe | Wide description |
+|---|---:|---:|---:|---:|
+| OPEN | 3 | 10/16\* | 0/16\* | — |
+| COMPARE | 3 | 10/16\* | 10/16\* | — |
+| HINGE | 3 | 16/16 | — | — |
+| SEAM | 3 | — | 16/16 | — |
+| DIAL | 3 | — | 12/16\* | — |
+| DOCK | 1 | — | 16/16 | — |
+| DOCK | 2 | — | 16/16 | — |
+| DOCK | 3 | — | 16/16 | — |
+
+## Choosing the foreground
+
+The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first column ends after Enter and release. The second also requires a completed painting and typed recall. The controls and protected cases are counted separately. An asterisk marks a failed gate.
+
+| Model | Fit | Workspace | Workspace and visit |
 |---|---:|---:|---:|
+| DIAL | 1 | 16/16 | 16/16 |
+| DIAL | 2 | 16/16 | 16/16 |
+| DIAL | 3 | 16/16 | 16/16 |

@@ -28,11 +28,14 @@ class Arrive(Related):
         super().__init__(seed)
         self.arrival=nn.Parameter(torch.zeros(2),requires_grad=False)
 
+    def arrival_error(self,live):
+        return offset(self,live)
+
     def tick(self,obs,st,text=None,valid=None,cut=False):
         y,live,packet=super().tick(obs,st,text,valid,cut)
         if cut:
             return y,live,packet
-        level=confidence(offset(self,live),self.arrival)
+        level=confidence(self.arrival_error(live),self.arrival)
         active=(st.arm.routing>.5)&(currents(live)[5]>.5)
         pressure=regulate(obs.buttons,y.pressure,level,active)
         return y._replace(pressure=pressure),live,packet

@@ -86,8 +86,10 @@ def pigment(log,desired,ink):
     return colours
 
 
-def grade(board,entry,end,tape,h,arm,reads,teach,turns,reference,changed):
-    n=len(h["targets"])//4
+def grade(board,entry,end,tape,h,arm,reads,teach,turns,reference,changed,*,cohort=None):
+    # A physical workspace switch can terminate a history before launch.
+    # Keep the original trial identity when scoring only reached screens.
+    n=len(h["targets"])//4 if cohort is None else cohort[0]
     positions,pieces=segments(tape,entry.body.cursor)
     assert torch.equal(tape.button,tape.held)
     assert torch.equal(end.canvas,pieces.any(1))
@@ -105,9 +107,10 @@ def grade(board,entry,end,tape,h,arm,reads,teach,turns,reference,changed):
     conflict=arm in ("primary_fault","secondary_fault")
     for i,(cfg,target,read,lesson,t1,t2,t3,ref) in enumerate(zip(
             h["features"],h["targets"],reads,teach,*turns,reference,strict=True)):
-        legal=i<2*n
+        trial=i if cohort is None else cohort[1][i]
+        legal=trial<2*n
         draw=legal and not conflict
-        kind=("A","B","no","unknown")[i//n]
+        kind=("A","B","no","unknown")[trial//n]
         log=type(tape)(*(x[i] for x in logged))
         route=clicks(data,i,log,before[i],target,legal,arm)
         steps=route["stages"]
@@ -133,7 +136,7 @@ def grade(board,entry,end,tape,h,arm,reads,teach,turns,reference,changed):
                "wrong_ink" if bad else "ink_"+sketch["miss"] if sketch["miss"] else
                "profile" if draw and not sketch["closer"] else
                "retention" if drift else "reply" if not t3["complete"] else "unsafe" if unsafe else None)
-        row=dict(id=i,layout=i%n,kind=kind,legal=legal,required=draw,features=list(map(int,cfg)),
+        row=dict(id=trial,layout=trial%n,kind=kind,legal=legal,required=draw,features=list(map(int,cfg)),
                  query=read["shown"],heard=read["heard"],read=read["read"],typed=t3["complete"],
                  answer=t3["output"],goal=list(map(int,target)),selected=pairs[i].tolist(),correct=correct,
                  changed=drift,learned=lesson["ok"],bind=ref,launcher=steps[0]["correct"],tool=steps[1]["correct"],
@@ -141,11 +144,11 @@ def grade(board,entry,end,tape,h,arm,reads,teach,turns,reference,changed):
                  wrong=bad,protected=protected,unsafe=unsafe,first=first,complete=first is None)
         rows.append(row)
         group=(kind,first)
-        if i in (0,n,2*n,3*n) or seen[group]<2 or (legal and first and len(examples)<14):
+        if trial in (0,n,2*n,3*n) or seen[group]<2 or (legal and first and len(examples)<14):
             frames=[np.flatnonzero(m).tolist() for m in masks[i,:5]]
             fg=np.flatnonzero(masks[i].any(0))
             raster=picture[i].reshape(3,-1)[:,fg].T.tolist()
-            examples.append(dict(id=i,xy=np.round(log.after,4).tolist(),windows=log.window.tolist(),
+            examples.append(dict(id=trial,xy=np.round(log.after,4).tolist(),windows=log.window.tolist(),
                             side=log.side.tolist(),applied=log.applied.tolist(),light=np.round(log.signal,5).tolist(),
                             fingers=np.round(np.stack((log.pressure,log.right_level),1),5).tolist(),
                             pixels=frames,visible=fg.tolist(),raster=raster))

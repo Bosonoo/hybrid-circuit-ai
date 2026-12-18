@@ -85,7 +85,7 @@ class Core(nn.Module):
             log_a = log_a * strobe
         return scan(log_a.exp(), (-torch.expm1(log_a)) * up / tot, last)
 
-    def memory(self, v1, v2, st, text=None, valid=None):
+    def memory(self, v1, v2, st, text=None, valid=None, *, observe=None):
         bank = self.cfb.links
         f = (torch.cat((v1[:, :-1:S], v2[:, :-1:S]), -1) - .5) @ bank.feat
         n, t = f.shape[:2]
@@ -119,6 +119,10 @@ class Core(nn.Module):
                 G = G + (alpha[..., None] * kp).unsqueeze(-1) * (val.unsqueeze(2) - G)
                 rho = (8. * (rd[:, j] + loop[:, 352:])).sigmoid() * (on & text[:, j, None].eq(0))
                 G = G + rho[:, :, None, None] * (.5 - G)
+                if observe is not None:
+                    # Offline measurement only. Never expose writable state,
+                    # and do not consume any signal from the examiner.
+                    observe((alpha[..., None] * kp).detach().clone(), rho.detach().clone())
                 kp = torch.where(on[:, :, None], k, kp)
             read.append(prev)
         return torch.stack(read, 1), G.flatten(1), kp.flatten(1), prev

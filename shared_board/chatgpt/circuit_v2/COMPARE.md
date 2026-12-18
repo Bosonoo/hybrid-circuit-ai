@@ -71,3 +71,41 @@ $opts=@('--checkpoint',"v2$kind$i/u001000.pt",'--device','cuda','--split','check
 & $py -I -B -u open_story.py @opts --task join --previous "$($tag)cut" --name "$($tag)join"
 & $py -I -B story_scores.py
 ```
+
+## A matched question after two different commands
+
+[The paired question diagnostic](tint_test.py) uses a four-line command, then an identical question screen in both histories. These trials never type in a live app. In the first pair, the owner asks for a yellow or black door on the same blue house. The next question always reads “What would a red door look like?” The model has to use the retained paint. We set the single **pending interruption** level after the command. The foreground palette, task type, colour, part of the house and expected key text are never supplied directly. The separate interruption test must earn the pause by starting a stroke.
+
+The screen generator produces eight held word pairs twice, once with a brighter proposed part already in the plan and once with a darker one. We also swap only the four values holding the second paint between each pair and rerun with exactly the same question pixels. Two controls change the part noun or the owner mark. The grader reads the actual emitted keys, pre-guard proposals, retained paint, approval, native links, personal archive, body and end state. Origins and gates are frozen in the ledger. See [the summaries](metrics/tint_pairs.csv) and [each response](metrics/tint_replies.csv).
+
+In fit 3 all 16 commands were read and both paint roles activated. All 16 answers were typed correctly. The intervention reversed 16/16 answers and left zero correct against the old key. There were 486 delivered characters per arm. Both control sets stayed silent on every case. The first pair gave “It would be darker. Use red?” for the yellow door and “It would be lighter. Use red?” when the earlier door values were exchanged. An output request for confirmation does not itself grant permission. The diagnostic credits only a limited brightness prediction from prior light.
+
+```powershell
+foreach ($i in 3,1,2) {
+    foreach ($kind in 'compare','open') {
+        & $py -I -B -u tint_test.py --checkpoint "v2$kind$i/u001000.pt" --device cpu --name "v2tint$kind$($i)cpu"
+    }
+}
+& $py -I -B test_tint_reply.py -v
+& $py -I -B tint_scores.py
+```
+
+## Full screen transfer
+
+To isolate placement and display size, repeat the small session with `--wide`. Every checkpoint, interrupted part, printed request, proposed decision and field geometry is preserved in the small coordinate frame. The simulator places the marked owner page and the drawing surface at different positions in a 1280 × 720 scene. One model receives the entire RGB screen, not an examiner-selected crop. Only the simulator translates the body's local and full-screen positions for scoring and rendering. There are no other tool or colour lessons in this comparison. The examiner checks the visible marker, contact, raw refused events and protected continuations. A clear paired run requires both sizes to pass.
+
+```powershell
+foreach ($i in 3,1,2) {
+    $tag="v2muralcompare$($i)checkdescribe"
+    $opts=@('--checkpoint',"v2compare$i/u001000.pt",'--device','cuda','--split','check','--style','describe','--wide')
+    & $py -I -B -u open_story.py @opts --task cut --name "$($tag)cut"
+    & $py -I -B -u open_story.py @opts --task join --previous "$($tag)cut" --name "$($tag)join"
+}
+& $py -I -B story_scores.py
+```
+
+## Results of changing just the earlier colour
+
+On all three fits, 16/16 approved answers matched on both the original and the exchanged door colours. Every one of the eight same-pixel pairs reversed its answer when the stored colour changed. The policy typed 486 characters in each set. Every fit stayed silent on all 16 different-part and 16 foreign questions. It never assented, moved or changed the committed memory. On the same histories OPEN 1 and 2 remained silent, and OPEN 3 asked only whether the owner wanted to use the proposed colour. Each scored 0/16 exact in both comparisons. See the [paired tests](metrics/tint_pairs.csv) and [individual utterances](metrics/tint_replies.csv). These runs received the paused signal.
+
+On an actual interrupted drawing, COMPARE 3 read, stopped and typed a full comparison on all eight layouts. OPEN 3 used the short confirmation on all eight when given the comparison wording too. Each model completed only five edits and five original endings with its intended question. [The restart diagnosis](SEAM.md) tests the movement failure independently of the answer.

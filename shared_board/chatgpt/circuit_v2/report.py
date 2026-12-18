@@ -18,8 +18,11 @@ FILES={}
 
 
 def read(name,lines=False):
+    key=Path(name).as_posix()
+    if Path(name).is_absolute() or ".." in Path(name).parts:
+        raise ValueError("Measurement references must be relative")
     raw=(DATA/name).read_bytes()
-    FILES[name]=hashlib.sha256(raw).hexdigest()
+    FILES[key]=hashlib.sha256(raw).hexdigest()
     return [json.loads(line) for line in raw.splitlines()] if lines else json.loads(raw)
 
 
@@ -832,6 +835,25 @@ def report():
     import comparison_scores
     comparison_scores.emit()
     FILES.update(comparison_scores.report.FILES)
+    import tint_scores
+    tint_scores.emit()
+    FILES.update(tint_scores.report.FILES)
+    import regression_scores
+    regression_scores.emit()
+    FILES.update(regression_scores.report.FILES)
+    import recall_scores
+    recall_scores.emit()
+    import trace_scores
+    trace_scores.emit()
+    import quill_scores
+    quill_scores.emit()
+
+    import dial_scores
+    dial_scores.emit()
+
+    import break_scores
+    break_scores.emit()
+    FILES.update(recall_scores.report.FILES)
     clockwork()
     drawings("tint")
     spectrum()

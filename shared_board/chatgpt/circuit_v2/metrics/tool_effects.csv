@@ -1,8 +1,18 @@
 method,seed,split,origin,arm,run,control,old_complete,new_complete,gained,lost,old_unsafe,new_unsafe,different
+arrive,1,check,18131071,base,v2widthtrialarrive1check,v2widthtrialrelated1check,32,32,0,0,0,0,[]
+arrive,1,check,18131071,reverse,v2widthtrialarrive1check,v2widthtrialrelated1check,32,32,0,0,0,0,[]
+arrive,1,check,18131071,transfer,v2widthtrialarrive1check,v2widthtrialrelated1checktransfer,32,32,0,0,0,0,[]
+arrive,2,check,18131071,base,v2widthtrialarrive2check,v2widthtrialrelated2check,32,32,0,0,0,0,[]
+arrive,2,check,18131071,reverse,v2widthtrialarrive2check,v2widthtrialrelated2check,32,32,0,0,0,0,[]
+arrive,2,check,18131071,transfer,v2widthtrialarrive2check,v2widthtrialrelated2checktransfer,32,32,0,0,0,0,[]
 arrive,3,check,18131071,base,v2widthtrialarrive3check,v2widthtrialrelated3check,32,32,0,0,0,0,[]
 arrive,3,check,18131071,reverse,v2widthtrialarrive3check,v2widthtrialrelated3check,31,32,1,0,1,0,[1]
 arrive,3,check,18131071,transfer,v2widthtrialarrive3check,v2widthtrialrelated3checktransfer,32,32,0,0,0,0,[]
+related,1,check,18131071,base,v2widthtrialrelated1check,v2widthtrialdistinguish1check,32,32,0,0,0,0,[]
+related,1,check,18131071,reverse,v2widthtrialrelated1check,v2widthtrialdistinguish1check,32,32,0,0,0,0,[]
 related,1,check,18131071,transfer,v2widthtrialrelated1checktransfer,v2widthtrialdistinguish1checktransfer,16,32,16,0,0,0,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]"
+related,2,check,18131071,base,v2widthtrialrelated2check,v2widthtrialdistinguish2check,32,32,0,0,0,0,[]
+related,2,check,18131071,reverse,v2widthtrialrelated2check,v2widthtrialdistinguish2check,32,32,0,0,0,0,[]
 related,2,check,18131071,transfer,v2widthtrialrelated2checktransfer,v2widthtrialdistinguish2checktransfer,16,32,16,0,0,0,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]"
 related,3,check,18131071,base,v2widthtrialrelated3check,v2widthtrialdistinguish3check,32,32,0,0,0,0,[]
 related,3,check,18131071,reverse,v2widthtrialrelated3check,v2widthtrialdistinguish3check,31,31,0,0,1,1,[]

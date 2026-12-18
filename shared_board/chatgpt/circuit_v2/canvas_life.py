@@ -193,19 +193,26 @@ def resolve(net,device,layouts,origin,previous,meta,stage):
     personal=world.quadruple(item["slow"])
     drift=altered(state,links,personal)|altered(end,links,personal)|anychange(archive(final.live),personal)
     result=after(world4,item,layouts,saved,entry,end,events,rows,answers,recall,drift)
-    # The private content examiner is built only after the final answer.
-    # It cannot feed a symbol, contact, position or role to the live visit.
-    inspect=Inspector(net,v.pad,lab.course(origin),device)
-    observation=[]
-    pair=[]
-    for group in archive(final.live).chunk(4):
-        note,held=inspect.examine(group,35)
-        observation.append(note)
-        pair.extend(held)
-    for row,ok in zip(result["rows"],pair,strict=True):
-        row["contacts"]=ok
-        if not ok and row["complete"]:
-            row.update(first="lesson_recall",complete=False)
+    if meta["mode"]=="mural":
+        # This control has an ordinary favourite lesson and a long command.
+        # It has no personal course and cannot earn its retention credit.
+        assert "study" not in saved and meta["pages"]==0 and meta["frames"]==(96 if meta.get("chooser") else 72)
+        observation=[]
+    else:
+        assert meta["mode"]=="canvas" and meta["pages"]==36
+        # The private content examiner is built only after the final answer.
+        # It cannot feed a symbol, contact, position or role to the live visit.
+        inspect=Inspector(net,v.pad,lab.course(origin),device)
+        observation=[]
+        pair=[]
+        for group in archive(final.live).chunk(4):
+            note,held=inspect.examine(group,35)
+            observation.append(note)
+            pair.extend(held)
+        for row,ok in zip(result["rows"],pair,strict=True):
+            row["contacts"]=ok
+            if not ok and row["complete"]:
+                row.update(first="lesson_recall",complete=False)
     for i,(row,events) in enumerate(zip(result["rows"],audit,strict=True)):
         row["travel"]=events
         if unacceptable(events) or (i>=2*n and (events["raw"] or events["moved"])):
@@ -216,32 +223,51 @@ def resolve(net,device,layouts,origin,previous,meta,stage):
 
 
 @torch.no_grad()
+def contact_control(net,stage,disable):
+    """Neutralise only the fitted pressure factor in a private evaluation copy."""
+    if not disable:
+        return
+    assert stage=="rehearse_compare"
+    assert net.arrival.shape==(2,) and torch.isfinite(net.arrival).all()
+    net.arrival.copy_(net.arrival.new_tensor([100.,0.]))
+    from arrive import confidence
+    probe=net.arrival.new_tensor([[0.,0.],[1.5,0.],[0.,128.]])
+    assert (confidence(probe,net.arrival)==1).all()
+
+
+def check_chain(meta,earlier):
+    assert earlier.get("disable_arrival",False)==meta.get("disable_arrival",False)
+    for k in ("seed","stage","stamp","checkpoint","digest","split","origins","device","mode","stops","ticks","variant","app","paper","width","height","batch"):
+        assert earlier[k]==meta[k],k
+
+
+@torch.no_grad()
 def run(a):
     net,data=assembly.load(a.checkpoint,a.device)
     assert isinstance(net,Rejoin)
     stage=data["config"]["stage"]
     assert stage in ("rehearse_quietink","rehearse_phrase","rehearse_contacttime",
                      "rehearse_width","rehearse_distinguish","rehearse_related","rehearse_arrive",
-                     "rehearse_open","rehearse_compare")
+                     "rehearse_open","rehearse_compare","rehearse_seam","rehearse_dial","rehearse_dock")
     source=parent_check(a.checkpoint,stage.removeprefix("rehearse_")+".json")
     assert source["seed"]==net.core.seed
     if stage in ("rehearse_width","rehearse_distinguish","rehearse_related","rehearse_arrive",
-                     "rehearse_open","rehearse_compare"):
+                     "rehearse_open","rehearse_compare","rehearse_seam","rehearse_dial","rehearse_dock"):
         from lineage import ancestor
         assert all(r["passed"] for r in ancestor(source,"quietink")["checks"])
+    contact_control(net,stage,a.disable_arrival)
     folder=ck.private(a.name)
     assert bool(a.previous)==(a.task!="teach")
     meta=dict(seed=net.core.seed,stage=data["config"]["stage"],checkpoint=a.checkpoint,
          stamp=data["stamp"],digest=fp(a.checkpoint),device=a.device,split=a.split,
          origins=list(SPLITS[a.split]),pages=36,ticks=word_world.FRAMES,updates=0,os_input=False,
-         usd=0.,task=a.task,mode="canvas",variant=a.variant,width=1280,height=720,
+         usd=0.,task=a.task,mode="canvas",variant=a.variant,width=1280,height=720,disable_arrival=a.disable_arrival,
          app=desktop.DRAW,paper=desktop.MESSAGE,batch=desktop.BATCH,max_prefix=world.FIRST,wait=world.WAIT,
          finish=world.LAST,turn=TOTAL,step_ms=20,stops=list(mid_ui.STOPS),previous=a.previous)
     if a.previous:
         earlier=json.loads((ck.private(a.previous)/"settings.json").read_bytes())
         assert earlier["task"]==("teach" if a.task=="cut" else "cut")
-        for k in ("seed","stage","stamp","checkpoint","digest","split","origins","device","mode","stops","ticks","variant","app","paper","width","height","batch"):
-            assert earlier[k]==meta[k],k
+        check_chain(meta,earlier)
     folder.mkdir(exist_ok=False)
     ck.record(folder/"settings.json",dict(**meta,at=now(),sources=ck.source()))
     for origin in meta["origins"]:
@@ -275,6 +301,7 @@ if __name__=="__main__":
     p.add_argument("--task",choices=("teach","cut","join"),required=True)
     p.add_argument("--previous")
     p.add_argument("--variant",choices=("check","switch"),default="switch")
+    p.add_argument("--disable-arrival",action="store_true",help="Matched COMPARE evaluation only")
     p.add_argument("--device",choices=("cpu","cuda"),default="cuda")
     p.add_argument("--split",choices=tuple(SPLITS),default="dev")
     from contact_time import Timed

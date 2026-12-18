@@ -19,6 +19,15 @@ def architecture(stage):
     if stage=="rehearse_credible":
         from credible import Credible
         return Credible
+    if stage in ("rehearse_dock","rehearse_quill"):
+        from seam import Dock
+        return Dock
+    if stage in ("rehearse_seam","rehearse_hinge"):
+        from seam import Seam,Hinge
+        return Seam if stage=="rehearse_seam" else Hinge
+    if stage=="rehearse_dial":
+        from dial import Dial
+        return Dial
     if stage=="rehearse_compare":
         from compare_hand import Compare
         return Compare

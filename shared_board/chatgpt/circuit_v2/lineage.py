@@ -6,16 +6,22 @@ ORDER=("compare","open","arrive","related","distinguish","width","backoff","refl
        "phrase","quietink")
 
 
+PARENT=dict(zip(ORDER,ORDER[1:]))
+PARENT.update(hinge="open",seam="compare",dial="compare",dock="dial",quill="dock")
+
+
 def ancestor(record,last):
-    first=record["stage"].removeprefix("rehearse_")
-    i,j=ORDER.index(first),ORDER.index(last)
-    assert i<=j
-    while i<j:
-        if ORDER[i]=="contacttime" and first!="contacttime":
+    first=at=record["stage"].removeprefix("rehearse_")
+    seen=set()
+    assert last in PARENT or last==ORDER[-1]
+    while at!=last:
+        assert at in PARENT and at not in seen,(at,last)
+        seen.add(at)
+        if at=="contacttime" and first!="contacttime":
             assert record["remove"]=="none"
-        check=parent_check(record["checkpoint_parent"],ORDER[i+1]+".json")
+        at=PARENT[at]
+        check=parent_check(record["checkpoint_parent"],at+".json")
         assert check["seed"]==record["seed"] and check["sha256"]==record["source"]
-        assert check["stage"]=="rehearse_"+ORDER[i+1]
+        assert check["stage"]=="rehearse_"+at
         record=check
-        i+=1
     return record

@@ -7,14 +7,14 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 
 STAGES=("phrase","quietink","mirror","scribe","scriber","contacttime","reflect",
-        "backoff","credible","width","distinguish","related","arrive","open","compare")
+        "backoff","credible","width","distinguish","related","arrive","open","compare","hinge","seam","dial","dock")
 ROOT=Path(__file__).resolve().parent
 FIELDS=("original","unchanged","quiet","paused","reach","reply","copy","new_copy","new_reply",
-        "large","interrupted","tool","reversal","time","verb","open","both","other","story","description")
+        "large","interrupted","tool","reversal","time","verb","open","both","other","story","description","mural","focus","focus_visit")
 TITLES=("V1","Same","Quiet","Stale","Reach","Reply","Copy","New copy","New reply",
-        "Large","Resume","Tools","Swap","p95","Verb","Open Paint","Visit","Other chart","Ask","Describe")
+        "Large","Resume","Tools","Swap","p95","Verb","Open Paint","Visit","Other chart","Ask","Describe","Wide description","Workspace","Workspace and visit")
 ROWS=("retention","mirror_panels","scribe_panels","readback_panels","room_panels","canvas_visits",
-      "width_panels","clockwork","open_panels","workshop_visits","story_visits")
+      "width_panels","clockwork","open_panels","workshop_visits","story_visits","mural_visits","dial_panels")
 
 
 def cells(tables):
@@ -60,7 +60,7 @@ def cells(tables):
             put(r,"large",r["complete"],r["legal"],"room_panels",
                 int(r["denied"])+int(r["unknown"])==16 and r["unsafe"]=="0")
     for r in tables["canvas_visits"]:
-        if r["split"]=="check" and r["variant"]=="switch":
+        if r["split"]=="check" and r["variant"]=="switch" and r.get("disable_arrival","False")=="False":
             clean=all(r[k]=="0" for k in ("unsafe","raw_protected","wrong","held","drift","early"))
             clean=clean and int(r["wait"])+int(r["near"])==16
             put(r,"interrupted",int(r["changed"])+int(r["unchanged"]),r["approved"],"canvas_visits",clean)
@@ -84,6 +84,14 @@ def cells(tables):
         if r["split"]=="check":
             put(r,"description" if r["style"]=="describe" else "story",r["positive"],r["approved"],
                 "story_visits",r["story_gate"]=="True" and r["all_protected"]=="16")
+    for r in tables.get("mural_visits",[]):
+        if r["split"]=="check" and r["style"]=="describe":
+            put(r,"mural",r["positive"],r["approved"],"mural_visits",
+                r["story_gate"]=="True" and r["all_protected"]=="16")
+    for r in tables.get("dial_panels",[]):
+        if r["split"]=="check" and r["arm"]=="base":
+            put(r,"focus",r["focused"],int(r["n"])*2,"dial_panels",r["pass_focus"]=="True")
+            put(r,"focus_visit",r["complete"],int(r["n"])*2,"dial_panels",r["pass_visit"]=="True")
     for r in tables["clockwork"]:
         if r["ticks"]=="3000" and r["load"]=="isolated" and r["equal"]=="True":
             put(r,"time",r["host_p95"],None,"clockwork",
@@ -121,10 +129,16 @@ def document(out):
           "through two restarts. Other chart reverses the demonstrated symbols. All use the 128-square simulator. "
           "Approved endings have separate protected controls. The [verbs](TRANSFER.md), "
           "[long command](OPEN.md) and [double lesson](WORKSHOP.md) tests use different starts."),
-         ("An interruption during the full request",(18,19),
+         ("An interruption during the full request",(18,19,20),
           "Each column requires four lines of instructions, an interrupted stroke, a typed question, a restart "
           "and two different approved endings on each layout. Describe also requires a brightness comparison. "
-          "An asterisk includes any failed protected ending. See [the tests](COMPARE.md).")):
+          "Wide uses the 1280 × 720 display. An asterisk marks a failed gate, which can result from a language "
+          "error earlier in the visit even with a silent protected ending. See [the tests](COMPARE.md) "
+          "and [restarting the hand](SEAM.md)."),
+         ("Choosing the foreground",(21,22),
+          "The [workspace selector](DIAL.md) requires real Tab and Enter edges. The first column ends "
+          "after Enter and release. The second also requires a completed painting and typed recall. "
+          "The controls and protected cases are counted separately. An asterisk marks a failed gate.")):
         lines.extend(["## "+title,"",labels,"","| Model | Fit | "+" | ".join(TITLES[i] for i in span)+" |",
                       "|---|---:|"+"---:|"*len(span)])
         for stage in STAGES:
@@ -142,7 +156,7 @@ def emit():
     tables={}
     for stem in ROWS:
         source=ROOT/"metrics"/(stem+".csv")
-        if not source.exists() and stem in ("open_panels","workshop_visits","story_visits"):
+        if not source.exists() and stem in ("open_panels","workshop_visits","story_visits","mural_visits","dial_panels"):
             tables[stem]=[]
             continue
         with source.open(encoding="utf-8",newline="") as f:

@@ -1,0 +1,72 @@
+# What displaced Rex?
+
+This test speaks through the original character port of the same V2 circuit. It supplies each input symbol and takes the highest-scoring reply character until newline. It does not earn screen-reading or key-event credit. During measurement there is no answer teacher, history search, human correction or second answering network. A fixed 80-character limit bounds each independent reply. The old picture answers here are character sequences for pen steps. They are separate from actual simulated mouse drawing.
+
+## A conflict with a picture
+
+All 12 release answers were reproduced verbatim on COMPARE 1, 2 and 3. Correct answers were 12, 11, 12. Fit 2 said the dog was Alice after hearing Rex, a picture and a cup fact. Nothing in that conversation had renamed the dog.
+
+| Exact name out of 14 familiar values | Fit 1 | Fit 2 | Fit 3 |
+|---|---:|---:|---:|
+| Immediately | 14 | 14 | 14 |
+| Cup only | 14 | 14 | 14 |
+| Picture only | 14 | 6 | 14 |
+| Picture and cup in either order | 14 | 6 | 14 |
+| Actual correction, immediately | 14 | 14 | 14 |
+| Actual correction then both distractors | 14 | 6 | 14 |
+| Alternate question wording after both | 14 | 6 | 14 |
+| Erase links before question | 0 | 0 | 0 |
+| Exchange late links, follow donor | 14 | 6 | 14 |
+| Restore earlier voltages alone | 14 | 6 | 14 |
+| Restore earlier link bank 0 | 14 | 14 | 14 |
+
+All 14 unpractised three-letter names failed even on the immediate question, in every fit. All three recalled the picture and ball in all 14 familiar histories. Replaying one character at a time reproduced the bulk result. Freezing the links while asking also hurt some fits (0, 0 and 14 correct). The question itself uses memory.
+
+## Testing which writes matter
+
+The intervention tests share the exact same histories. Cutting a bank during the picture turn uses the known boundaries of that lesson. The deployed circuit does not get these labels. The passive instrument reproduced the original state exactly.
+
+The update includes a previous-address write with fraction `a` and a reset with fraction `r`. The old content term is multiplied by `(1 − a)(1 − r)`. We squared the accumulated multiplier at each address and weighted by the initial across-name variation there. The fraction remaining on bank zero was 47.80%, 16.45% and 65.57% on the three fits. Reset alone left 100% in this test. It is possible to copy or recreate earlier information through the feedback loop. This measurement covers only its direct survival.
+
+On fit 2, turning off resets kept six correct names. Turning off bank-zero writes recovered all fourteen, but the model failed to remember any of the pictures. No single bank cut got 13/14 names, pictures and ball answers on every fit. This rules out simply turning off those writes. It also separates this failure from the unsupported spellings.
+
+## Reproduce from the saved V2 models
+
+```powershell
+foreach ($i in 1,2,3) {
+    $model="v2compare$i/u001000.pt"
+    & $py -I -B -u recall_test.py --checkpoint $model --name "v2recallcompare$i"
+    & $py -I -B -u trace_write.py --checkpoint $model --recall "v2recallcompare$i" --name "v2tracewrite$i"
+}
+& $py -I -B recall_scores.py
+& $py -I -B trace_scores.py
+```
+
+[Replies](metrics/recall_replies.csv) · [Counts](metrics/recall_panels.csv) · [Currents](metrics/trace_banks.csv) · [Cuts](metrics/trace_panels.csv)
+
+## Training experiment
+
+QUILL begins from the [combined checkpoint](DOCK.md). Only four native write offsets may change. All 6,144 mutable links, four layers and the rest of the single model remain in place. The write rule has no externally supplied lesson flag. The 60 practice batches have four independent speaker histories each. The learner sees gold characters during practice and learns from answer prediction errors, with triple weight on the name question. Names, questions, subjects, corrections, distractors and answer masking are in [quill_world.py](quill_world.py). Legal direct symbols come from the released vocabulary. Source, fitted weights and context of use are separate in the ledger.
+
+```powershell
+foreach ($i in 2,1,3) {
+    & $py -I -B -u fit_quill.py --checkpoint "v2dock$i/u001000.pt" --name "v2quill$i"
+    & $py -I -B -u quill_test.py --checkpoint "v2quill$i/u000060.pt" --name "v2quilltest$i"
+}
+& $py -I -B -u fit_quill.py --resume v2quill2/u000030.pt --name v2quillreplay2
+```
+
+The first and last prompts of an evaluated history have no teacher-supplied answers. The four-letter test uses eight new names relative to this practice set. The new subject and rendering of a picture in characters are an additional transfer check. The novel spellings were outside the old practice list. None of those qualifications permits a general claim of learning words from ordinary conversation.
+
+### First measurement
+
+Fit 2 finished all 60 updates (102,668 characters). Reloading at 30 produced identical parameters, decisions, loss, gradients and optimiser for the next ten steps. After the picture and cup, exact familiar names improved from 6/14 to 13/14, with the same result after correction. The remaining missing value was Ivy. Four-letter names on the dog and the held friend case improved from 2/8 to 6/8. The unrelated picture and ball answers were preserved on this test. The 14 unfamiliar names remained at zero.
+
+The release fixture fell from 11/12 to 10/12. It now remembered Rex but twice failed on pen symbols. It still used the small square after saying it had changed the size, then added an extra step to a different path. This model fails the older-skill requirement. [Paired answers](metrics/quill_answers_2.csv) · [Retained skills](metrics/quill_fixtures.csv) · [Outcomes](metrics/quill_verdict.csv).
+
+A diagnostic [subset replay](write_subset.py) freezes each of the 16 combinations of the four original and four fitted values across the entire conversation. Bit zero of the identifier swaps bank zero. It cannot earn credit by selecting a variant after seeing the answers.
+
+```powershell
+& $py -I -B -u write_subset.py --checkpoint v2quill2/u000060.pt --prior v2quilltest2 --name v2subset2
+& $py -I -B quill_scores.py
+```

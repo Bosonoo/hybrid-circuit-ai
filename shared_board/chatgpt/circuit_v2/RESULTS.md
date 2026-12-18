@@ -6,6 +6,18 @@ The [checkpoint comparison](BY_CHECKPOINT.md) separates evidence for each saved 
 
 Read [the combined window and hand study](ROOM.md) for later work. The 125% correction introduced new errors at 100%. Both sizes matter. At 125 and 150% bilinear, the reader mistook 261/304 spaces for letters despite correctly reading all 1,464 other characters. An isolated light calibration can recover these spaces. Only closed-loop tests with real simulated key edges count as a dialogue.
 
+## Choosing a workspace and returning to a drawing
+
+[DOCK](DOCK.md) completed both permitted endings of an interrupted two-colour drawing on 8/8 layouts per seed. Each fit also kept all 16 protected cases quiet. It selected a visible work area with Tab and Enter, pressed and released the mouse, typed the colour comparison, restarted and acted on the answer, gave a keyboard report and recalled an earlier preference. It used the same marked 128 × 128 layout families across fits, a structured reader, a learned [house plan](HOUSES.md) with a fixed teaching order and a simulated application that presents the follow-up field. The same-weight DIAL 3 controller completed 12/16 approvals, missing ink in four. The pre-pause histories and first ten ticks agreed exactly between DIAL 3 and DOCK 3. These are simulator checks on eight starting layouts.
+
+The [native link experiment](RECALL.md) explains a different failure. A picture lesson reduced fit 2 from 14/14 to 6/14 familiar names. Blocking writes to a single bank during the lesson restored 14 names while losing every picture. That supplied intervention is an unsuccessful control. All three fits failed every unfamiliar three-letter name on the native direct port.
+
+## A visit after a restart
+
+The [full request with an interruption](SEAM.md) worked for the literal blue house on OPEN 3 and COMPARE 3. On COMPARE 3, after pausing the wall, the model typed “It would be darker. Use red?” It could pick a new red or keep the original yellow, report the chosen door and recall an earlier corrected favourite. Only **10/16** approvals across eight layouts finished on each model in its intended wording. All 16 protected continuations remained untouched. The hand got back to the last mark and stayed there when the original plan was too far ahead. The [side-by-side measurements](metrics/story_visits.csv) include the failures when asking the old model to explain the colour.
+
+[Selecting the workspace](DIAL.md) adds a separate requirement. The circuit must bring the correct area forward with visible key events. A short test using a supplied permission achieved 2,048/2,048 choices on the third fit in each of two banks. Changing the badge signals took the correct count to zero. The full request still needs independent testing on this checkpoint. All of this is simulated.
+
 ## What the newer combined checkpoints did
 
 - [Reading the whole request](OPEN.md) moved all three fits from 0/32 to 32/32 four-line readings. Extending sight alone still granted 0/16 intended actions. With the learned opening each allowed 16/16 and declined 16/16. Physical checks and interruption trials are scored separately.

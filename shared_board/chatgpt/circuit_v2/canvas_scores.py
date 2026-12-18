@@ -74,7 +74,7 @@ def emit():
         group=records(folder,task)
         if not group:
             continue
-        base=dict(run=folder.name,**report.subset(m,"checkpoint seed stage digest device split variant previous"))
+        base=dict(run=folder.name,disable_arrival=m.get("disable_arrival",False),**report.subset(m,"checkpoint seed stage digest device split variant previous"))
         for r in group:
             address=r["placement"]
             assert locations.setdefault(r["origin"],address)==address
@@ -94,6 +94,7 @@ def emit():
         before=read(prev/"settings.json")
         first=report.DATA/before["previous"]
         oldest=read(first/"settings.json")
+        assert base["disable_arrival"]==before.get("disable_arrival",False)==oldest.get("disable_arrival",False)
         for k in ("checkpoint","stamp","digest","device","origins","stops","variant","split","width","height","seed"):
             assert m[k]==before[k]==oldest[k]
         stops=records(prev,"cut")
@@ -118,7 +119,7 @@ def emit():
                            **report.subset(x["ink"] or {},"arrival return_error reentry"),
                            **x["travel"],said=x["report"]["output"],favourite=x["previous"]["output"]))
         result=aggregate(lessons,stops,group)
-        eligible=m["split"]=="dev"
+        eligible=m["split"]=="dev" and not base["disable_arrival"]
         scores.append(dict(**base,eligible=eligible,development=eligible and result["visit_gate"],**result))
     for name,rows in (("course",courses),("prefix",starts),("visits",visits),("scores",scores),("cases",examples)):
         if rows:

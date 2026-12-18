@@ -32,6 +32,32 @@ class Scene(unittest.TestCase):
         cls.pad=scene.Pad(cls.stage)
         cls.rows=life.visits(cls.origin,"switch")
 
+    def test_contact_counterfactual(self):
+        from types import SimpleNamespace
+        from arrive import confidence
+        level=torch.tensor([8.,-7.])
+        marker=torch.tensor([1.,-2.])
+        net=SimpleNamespace(arrival=torch.nn.Parameter(level.clone()),settle=marker.clone())
+        life.contact_control(net,"rehearse_compare",False)
+        self.assertTrue(torch.equal(net.arrival,level))
+        with self.assertRaises(AssertionError):
+            life.contact_control(net,"rehearse_contacttime",True)
+        life.contact_control(net,"rehearse_compare",True)
+        error=torch.tensor([[0.,0.],[1.5324,0.],[2.,12.]])
+        self.assertTrue((confidence(error,net.arrival)==1).all())
+        self.assertTrue(torch.equal(marker,net.settle))
+        self.assertLess(confidence(error,level)[1].item(),.1)
+
+    def test_no_mixed_restart(self):
+        meta={k:0 for k in "seed stage stamp checkpoint digest split origins device mode stops ticks variant app paper width height batch".split()}
+        life.check_chain(meta,dict(**meta,disable_arrival=False))
+        altered=dict(**meta,disable_arrival=True)
+        life.check_chain(altered,altered)
+        with self.assertRaises(AssertionError):
+            life.check_chain(meta,altered)
+        with self.assertRaises(AssertionError):
+            life.check_chain(altered,meta)
+
     def test_labels_never_set_positions(self):
         loc=self.stage
         page=self.pad.image([x["ask"] for x in self.rows],39127)

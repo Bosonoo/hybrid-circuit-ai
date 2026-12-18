@@ -1,0 +1,37 @@
+run,seed,arm,checkpoint,digest,index,answer,right
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,0,Hello!,True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,1,"Okay, your dog's name is Rex.",True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,2,"Okay, your picture is a small left square going right.",True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,3,"Okay, the ball is under the left cup.",True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,4,Your dog's name is Rex.,True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,5,Your picture is a small left square going right: ruld: 666888444222,True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,6,"Okay, your picture is a big left square going right.",True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,7,Okay.,True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,8,Your picture is a big left square going right: ruld: 666666888888444444222222,True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,9,The ball is under the right cup.,True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,10,urul: 888666888444,True
+v2quilltest1,1,parent,v2dock1/u001000.pt,a4194bbcba253801aa1d52a4ccf0c921ae11a71dd9aee8d098eec8a8958def39,11,I don't know.,True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,0,Hello!,True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,1,"Okay, your dog's name is Rex.",True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,2,"Okay, your picture is a small left square going right.",True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,3,"Okay, the ball is under the left cup.",True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,4,Your dog's name is Alice.,False
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,5,Your picture is a small left square going right: ruld: 666888444222,True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,6,"Okay, your picture is a big left square going right.",True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,7,Okay.,True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,8,Your picture is a big left square going right: ruld: 666666888888444444222222,True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,9,The ball is under the right cup.,True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,10,urul: 888666888444,True
+v2quilltest2,2,parent,v2dock2/u001000.pt,0428e620976db138f516918f39fc5011daa041d87f3c50398e94db5d7e1976c1,11,I don't know.,True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,0,Hello!,True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,1,"Okay, your dog's name is Rex.",True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,2,"Okay, your picture is a small left square going right.",True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,3,"Okay, the ball is under the left cup.",True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,4,Your dog's name is Rex.,True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,5,Your picture is a small left square going right: ruld: 666888444222,True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,6,"Okay, your picture is a big left square going right.",True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,7,Okay.,True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,8,Your picture is a small left square going right: ruld: 666888444222,False
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,9,The ball is under the right cup.,True
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,10,urul: 8888666888444,False
+v2quilltest2,2,fit,v2quill2/u000060.pt,47c823037b9afccf0d44dc0a93ee4075cc5f8ff5dbfc2516a9b68314ed134b55,11,I don't know.,True

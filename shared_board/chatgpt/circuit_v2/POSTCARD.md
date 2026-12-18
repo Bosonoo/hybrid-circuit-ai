@@ -55,3 +55,9 @@ Every revised fit selected 128/128 valid colours, read all 256 messages scored b
 A fresh GPU process recovered the first bank per seed, for both versions. Each restart compared the 462 remaining ticks on 128 histories. All six comparisons were exact including keys, ink and final state. Initially 52, 39 and 19 pens were still down. After the revision 64 per seed were down. This is an in-simulator restart. Never send a saved held level to a physical device.
 
 The seed 1 matched comparison completed 0/128 without attenuation versus 128/128 with it on the same unseen layouts. The three-seed gate fails on protected cases and drawing. The eight shape families were trained or specified in advance. A withheld size and wording do not make a new picture family.
+
+## Matched controls
+
+Disabling the learned-colour attenuation returned all three fits to 0/128 completed strokes in the same new layouts. Swapping just the 6,144 language links after the correction, then grading against the donor colour, produced 128/118/109 positives and 128/116/128 protected. Jointly correct pairs were 64/57/47 of 64. Every fit selected the donor's colour in all 128 positive visits and typed every final answer. Seed 2 kept the unsupported-colour failures.
+
+For a read-only audit use `& $py -I -B pen_examples.py` and repeat with `--origin 12130109`. These checks replay the first stored example for each of eight shapes and two colours for revised fits 1/2/3 and matched parent 1. The 128 reconstructed ink rasters agree pixel for pixel. Recomputed release error, coverage and stray at 1 and 3 pixels agree too. They are a subset of existing tests.

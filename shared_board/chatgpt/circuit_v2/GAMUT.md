@@ -40,3 +40,15 @@ Use the [PowerShell setup](HANDOFF_FOR_CLAUDE.md). For each seed substitute its 
 ```
 
 Original control names are `swapped`, `erased`, `one`, `parent`, `jitter` and `duplicate`. The parent uses `v2pigment`. The old two-sample transfer uses `hue_test.py --arm base`. The exception to the usual scorer is the duplicate stress, where both target candidates are ambiguous and every press fails. Check [bank summaries](metrics/gamut.csv), [by-colour results](metrics/gamut_colours.csv) and the private rows for failures. The bank-level convenience gate does not test every per-colour condition in [the registered protocol](LEDGER.md). No transfer claim until controls, old tasks and all seeds pass.
+
+## What changed with two-dimensional support
+
+The intervention did not change any of the inherited weights or the represented state. In the original seed 2 diagnostic, all five present-white errors and all three unavailable-white presses disappeared. The two new, matched banks give a separate comparison.
+
+| Seed | Parent requested | Revised requested | Parent unsafe | Revised unsafe | Revised both | Revised typed |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 160 | 160 | 0 | 0 | 80 | 320 |
+| 2 | 155 | 160 | 3 | 0 | 80 | 320 |
+| 3 | 159 | 159 | 0 | 0 | 79 | 320 |
+
+Per row there are 160 requested, 160 protected, 80 whole pairs and 320 final replies. The one revised miss followed pink becoming purple. The true light was .10047 away from the colour predicted by the third fit, just outside the .10 cutoff. This was a failure to move on a valid request. The derived colour current must tolerate light variation and reject false matches simultaneously. No thresholds were changed.

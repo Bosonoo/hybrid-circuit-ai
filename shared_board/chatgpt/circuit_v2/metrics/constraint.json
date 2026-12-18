@@ -1,0 +1,203 @@
+[
+ {
+  "checkpoint": "v2close1/u000250.pt",
+  "device": "cpu",
+  "digest": "1ac8a846a0ab01c804b5870bcee47c9fc02b75cded2677bcf532decb022a61ea",
+  "n": 256,
+  "os_input": false,
+  "parent": "v2well1/u000250.pt",
+  "per_stream": 448,
+  "points": 257,
+  "repeat": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11557141,
+   "touched": 0
+  },
+  "ridge": 0.0001,
+  "run": "v2close1",
+  "seconds": 78.77741900002002,
+  "seed": 1,
+  "sha256": "dfa961135cd4ca668f97b332f575cb0df6381d4eea38d16e36e2d2e4b13d83f6",
+  "solves": 2,
+  "train": {
+   "after": {
+    "end_by_family": {
+     "arch": 0.000232696533203125,
+     "circle": 7.306442421395332e-05,
+     "diamond": 6.979441968724132e-05,
+     "heart": 7.019271288299933e-05,
+     "square": 7.571270543849096e-05,
+     "star": 4.670786438509822e-05,
+     "triangle": 6.568454409716651e-05,
+     "wave": 0.0002231731341453269
+    },
+    "endpoint": 6.075734563637525e-05,
+    "maximum": 0.8339627385139465,
+    "mean": 0.10766394436359406,
+    "worst_end": 0.000232696533203125
+   },
+   "before": {
+    "end_by_family": {
+     "arch": 0.5364652872085571,
+     "circle": 6.662539817625657e-05,
+     "diamond": 0.7166299223899841,
+     "heart": 1.04649817943573,
+     "square": 1.013518214225769,
+     "star": 0.9002888798713684,
+     "triangle": 0.6998946666717529,
+     "wave": 0.042515046894550323
+    },
+    "endpoint": 0.5260563492774963,
+    "maximum": 1.04649817943573,
+    "mean": 0.09239421784877777,
+    "worst_end": 1.04649817943573
+   },
+   "changed": 21462,
+   "contacts": 511,
+   "positive": 128,
+   "rows": 42
+  },
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2close2/u000250.pt",
+  "device": "cpu",
+  "digest": "fde11d7c668bfbdd1fd9d99ddc9479b3eb20bca01a2dd45f0775999549c78446",
+  "n": 256,
+  "os_input": false,
+  "parent": "v2well2/u000250.pt",
+  "per_stream": 448,
+  "points": 257,
+  "repeat": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11557142,
+   "touched": 0
+  },
+  "ridge": 0.0001,
+  "run": "v2close2",
+  "seconds": 79.43983970000409,
+  "seed": 2,
+  "sha256": "b0fea71f4202b9a1ae1ad3e031ca6a61f219ebcebafe5d149996230ced417b2e",
+  "solves": 2,
+  "train": {
+   "after": {
+    "end_by_family": {
+     "arch": 0.000232696533203125,
+     "circle": 7.306442421395332e-05,
+     "diamond": 6.979441968724132e-05,
+     "heart": 7.019271288299933e-05,
+     "square": 7.571270543849096e-05,
+     "star": 4.670786438509822e-05,
+     "triangle": 6.568454409716651e-05,
+     "wave": 0.00022126590192783624
+    },
+    "endpoint": 6.073424083297141e-05,
+    "maximum": 0.8339627385139465,
+    "mean": 0.10766392946243286,
+    "worst_end": 0.000232696533203125
+   },
+   "before": {
+    "end_by_family": {
+     "arch": 0.5364652872085571,
+     "circle": 6.662539817625657e-05,
+     "diamond": 0.7166299223899841,
+     "heart": 1.04649817943573,
+     "square": 1.013518214225769,
+     "star": 0.9002888798713684,
+     "triangle": 0.6998946666717529,
+     "wave": 0.042515046894550323
+    },
+    "endpoint": 0.5260562896728516,
+    "maximum": 1.04649817943573,
+    "mean": 0.09239421039819717,
+    "worst_end": 1.04649817943573
+   },
+   "changed": 21462,
+   "contacts": 511,
+   "positive": 128,
+   "rows": 42
+  },
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2close3/u000250.pt",
+  "device": "cpu",
+  "digest": "1f64853d58bfb12af7c13cc90d9fa3623723acf78ef7cdc2c13c703676e15a48",
+  "n": 256,
+  "os_input": false,
+  "parent": "v2well3/u000250.pt",
+  "per_stream": 448,
+  "points": 257,
+  "repeat": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 32,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11557143,
+   "touched": 0
+  },
+  "ridge": 0.0001,
+  "run": "v2close3",
+  "seconds": 64.06354489998193,
+  "seed": 3,
+  "sha256": "1ab0356470b231fd627f08f20518c737d7869210bd79700209aeac7619a7e80d",
+  "solves": 2,
+  "train": {
+   "after": {
+    "end_by_family": {
+     "arch": 0.000232696533203125,
+     "circle": 7.306442421395332e-05,
+     "diamond": 6.979441968724132e-05,
+     "heart": 7.019271288299933e-05,
+     "square": 7.571270543849096e-05,
+     "star": 4.670786438509822e-05,
+     "triangle": 6.568454409716651e-05,
+     "wave": 0.00022126590192783624
+    },
+    "endpoint": 6.07342371949926e-05,
+    "maximum": 0.8339627385139465,
+    "mean": 0.10766393691301346,
+    "worst_end": 0.000232696533203125
+   },
+   "before": {
+    "end_by_family": {
+     "arch": 0.5364652872085571,
+     "circle": 6.662539817625657e-05,
+     "diamond": 0.7166299223899841,
+     "heart": 1.04649817943573,
+     "square": 1.013518214225769,
+     "star": 0.9002888798713684,
+     "triangle": 0.6998946666717529,
+     "wave": 0.042515046894550323
+    },
+    "endpoint": 0.5260562896728516,
+    "maximum": 1.04649817943573,
+    "mean": 0.09239421039819717,
+    "worst_end": 1.04649817943573
+   },
+   "changed": 21462,
+   "contacts": 511,
+   "positive": 128,
+   "rows": 42
+  },
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

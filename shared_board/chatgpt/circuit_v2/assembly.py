@@ -10,7 +10,10 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
-    if stage=="rehearse_well":
+    if stage=="rehearse_coat":
+        from coat import Coat
+        return Coat
+    if stage in ("rehearse_well","rehearse_curve_end"):
         from well import Well
         return Well
     if stage=="rehearse_gamut":

@@ -51,6 +51,18 @@ def visits(m,i,level="integration"):
 
 
 def plan():
+    for i in (1,2,3):
+        yield Check("timing","v2clockplain"+str(i),"tensor_clock",fitted("v2pigment",i),
+                    "--mode plain --ticks 3000 --verify","validation.json",1)
+    for i in (1,2,3):
+        label="v2tintbase"+str(i)
+        for arm in ("base","resume","grey","swapped"):
+            name="v2tint"+arm+str(i)
+            if arm=="resume":
+                yield Check("tint",name,"tint",label+"/interrupted.pt","","replay.json",1)
+            else:
+                args="--arm "+arm+(" --save" if arm=="base" else "")
+                yield Check("tint",name,"tint",fitted("v2well",i),args,"tint_*.json",2)
     for arm in ("make","same","base","parent","swapped","jitter","duplicate","old"):
         for i in (2,1,3):
             if arm=="make":

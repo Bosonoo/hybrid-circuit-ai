@@ -4,6 +4,15 @@ The local build can move accurately and answer a small printed dialogue by typin
 
 For takeover, use [the handoff](HANDOFF_FOR_CLAUDE.md) and [the command list](COMMANDS.md). [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
+## Later integration work
+
+Each line here is a different experiment. A scored visit uses one continuous state. Do not add its abilities to a separate checkpoint's successes.
+
+- [Reading, permissions and retained names](FOLLOWUP.md) and [named outlines](CURVES.md) document the move from a fixed gesture cue to a printed instruction, including refusal errors and unsuccessful fixes.
+- [The two-colour control](PALETTE.md) used the same native links to type and select. Swapping just the original 6,144 mutable links reversed the clicked colour. [The combined drawing test](POSTCARD.md) added the drawing and the last keyboard reply. It scored 128/119/108 of 128 requested strokes by seed with 0/12/0 unsafe presses, failing overall. Six fresh-process simulation restarts matched exactly.
+- [Ten learned colours](GAMUT.md) gave 320/312/320 complete histories out of 320 per seed for selection and delayed recall. Three unsafe white choices on seed 2 led to a local optical-support test.
+- [Latest execution checks](CLOCKWORK.md) time the whole running circuit. Older motor-only runtimes do not carry over. See [Claude's handoff](HANDOFF_FOR_CLAUDE.md) for newer measurements and commands.
+
 ## Starting point and first failures
 
 - Used the hash-verified 5,009,543-active-coefficient v1.1 CFB on seeds 1, 2 and 3. Its released short fixtures score 12, 11, 12 of 12. Four native 5 ms integration steps per tick, four cascade layers, 6,144 mutable contacts and 48 loop cells. One transition, one state. No LLM, host OCR, answer retrieval or live devices.

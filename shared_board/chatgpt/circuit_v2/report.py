@@ -625,7 +625,7 @@ def bending():
         output("timed_drag.csv",late)
 
 
-    for name in ("motion_fit","scale"):
+    for name in ("motion_fit","scale","constraint"):
         data=[]
         for path in sorted(DATA.glob(f"v2*/{name}.json")):
             z=read(path.relative_to(DATA).as_posix())
@@ -701,11 +701,14 @@ def preferences():
         output("palette_groups.csv",families)
 
 
-def drawings():
+def drawings(kind_name="postcard"):
     frames=[]
-    for path in sorted(DATA.glob("v2*/postcard_*.json")):
+    colours=[]
+    for path in sorted(DATA.glob(f"v2*/{kind_name}_*.json")):
         doc=read(path.relative_to(DATA).as_posix())
         s=doc["summary"]
+        for name,g in s.get("colours",{}).items():
+            colours.append(dict(run=path.parent.name,**subset(doc,"seed origin arm"),colour=name,**g))
         for kind,group in [("positive",s["pos"]),("negative",s["neg"]),*s["profiles"].items()]:
             item=dict(run=path.parent.name,kind=kind,**subset(doc,"seed origin arm ticks layouts held seconds gap"),
                       **subset(s,"both pairs"))
@@ -713,11 +716,13 @@ def drawings():
             item.update({"miss_"+k:v for k,v in group["first"].items()})
             frames.append(item)
     if frames:
-        output("postcards.csv",frames)
+        output(kind_name+"s.csv",frames)
+    if colours:
+        output(kind_name+"_colours.csv",colours)
 
 
 def spectrum():
-    for name in ("reflectance","subtraction","margin"):
+    for name in ("reflectance","subtraction","margin","neighbours","chromatic"):
         fits=[]
         for path in sorted(DATA.glob(f"v2*/{name}.json")):
             z=read(path.relative_to(DATA).as_posix())
@@ -744,7 +749,41 @@ def spectrum():
         output("gamut_colours.csv",outcomes)
 
 
+def clockwork():
+    checks=[]
+    for folder in sorted(DATA.glob("v2*")):
+        if not (folder/"build.json").is_file():
+            continue
+        path=folder/"validation.json"
+        if not path.is_file():
+            continue
+        build=read(folder.name+"/build.json")
+        if "mode" not in build:
+            continue
+        info=read(folder.name+"/settings.json")
+        timing=read(folder.name+"/timing.json")
+        valid=read(folder.name+"/validation.json")
+        line=dict(run=folder.name,**subset(info,"mode seed ticks checkpoint"),**subset(build,"setup n_inputs n_state"),
+                  **subset(timing,"attempts hits quiet elapsed"))
+        for k in ("host","including_render"):
+            for col,val in timing[k].items():
+                line[k+"_"+col]=val
+        line["compared"]=sum(d["ticks"] for d in valid.values())
+        line["max_gap"]=max(d["max_error"] for d in valid.values())
+        line["equal"]=all(d["events_exact"] for d in valid.values())
+        checks.append(line)
+    if checks:
+        output("clockwork.csv",checks)
+
+
 def report():
+    import sys
+    sys.path.insert(0,str(HERE))
+    import drawing_scores
+    drawing_scores.emit()
+    FILES.update(drawing_scores.report.FILES)
+    clockwork()
+    drawings("tint")
     spectrum()
     drawings()
     preferences()

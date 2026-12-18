@@ -289,6 +289,64 @@
   "last": 100.0,
   "quiet": 23
  },
+ "v2clockgraph3": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 47.018714000005275,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 14.336349995573983,
+   "missed": 86,
+   "n": 3000,
+   "over40": 0,
+   "p95": 18.710259986983132,
+   "p99": 22.110525989846778,
+   "worst": 29.847600002540275
+  },
+  "including_render": {
+   "median": 15.07524999033194,
+   "missed": 131,
+   "n": 3000,
+   "over40": 0,
+   "p95": 19.667905014648564,
+   "p99": 23.266471006791107,
+   "worst": 31.114000012166798
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
+ "v2clockplain1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 83.16193199998816,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 24,
+  "host": {
+   "median": 25.55854999809526,
+   "missed": 2676,
+   "n": 3000,
+   "over40": 60,
+   "p95": 37.00575500406556,
+   "p99": 42.774280000012354,
+   "worst": 70.17799999448471
+  },
+  "including_render": {
+   "median": 26.657750000595115,
+   "missed": 2806,
+   "n": 3000,
+   "over40": 99,
+   "p95": 38.44564498140243,
+   "p99": 44.18774400779506,
+   "worst": 71.59489998593926
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 23
+ },
  "v2four1": {
   "attempts": 0,
   "drift": 0.0,

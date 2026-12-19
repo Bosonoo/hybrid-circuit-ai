@@ -8,7 +8,7 @@ import report
 
 STAGES=("phrase","quietink","mirror","scribe","scriber","contacttime","reflect",
         "backoff","credible","width","distinguish","related","arrive","open","compare","hinge","seam","dial","dock",
-        "mail","land","quill","nib","visor","scaleback","scaleland","roundtrip","rest","relay")
+        "mail","land","quill","nib","visor","scaleback","scaleland","roundtrip","rest","relay","signet","folio")
 ROOT=Path(__file__).resolve().parent
 FIELDS=("original","unchanged","quiet","paused","reach","reply","copy","new_copy","new_reply",
         "large","interrupted","tool","reversal","time","verb","open","both","other","story","description","mural","focus","focus_visit",

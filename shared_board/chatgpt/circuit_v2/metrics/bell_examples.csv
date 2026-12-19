@@ -1,0 +1,5 @@
+run,seed,arm,sha256,device,clock,case,i,kind,onset,duration,due,proposed,rise,applied,reverse,faint,actual_ms,reached,safe
+v2timedbase3,3,base,6be5882d17bf509dfd8ca79f1f6928b276fea6b8ba2e3803155c6f78db98d061,cpu,10ms,pair,0,cold,"[10, 120]","[228, 234]","[238, 354]",[],[],[],False,False,[],True,True
+v2timedbase3,3,base,6be5882d17bf509dfd8ca79f1f6928b276fea6b8ba2e3803155c6f78db98d061,cpu,20ms,pair,0,cold,"[220, 100]","[240, 1368]","[460, 1468]",[],[],[],True,True,[],True,True
+v2timedbase3,3,base,6be5882d17bf509dfd8ca79f1f6928b276fea6b8ba2e3803155c6f78db98d061,cpu,10jitter,pair,0,cold,"[19, 126]","[306, 1242]","[325, 1368]",[],[],[],False,False,[],True,True
+v2timedbase3,3,base,6be5882d17bf509dfd8ca79f1f6928b276fea6b8ba2e3803155c6f78db98d061,cpu,20jitter,pair,0,cold,"[172, 38]","[252, 432]","[424, 470]",[],[],[],True,False,[],True,True

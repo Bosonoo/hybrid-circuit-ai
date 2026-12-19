@@ -1,0 +1,14 @@
+{
+ "source_digests.json": {
+  "count": 8136,
+  "first": "quiet_probe.json",
+  "last": "v2tempo1/tempo.json",
+  "sha256": "73d06bb2b85bc985cc14c4cc90cfc775f9ed4c7753719730c30a712beeb87385"
+ },
+ "source_digests_2.json": {
+  "count": 1447,
+  "first": "v2tempo2/chime_extended_10ms.json",
+  "last": "v2ysm/day.json",
+  "sha256": "c8f0727d5f2ee0f58d8ffe0f70aeafb8973acde9387fe539ae0d78176d83fbae"
+ }
+}

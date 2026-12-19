@@ -2,11 +2,23 @@
 
 The local build can draw a two-colour house, ask a printed question by typing, keep a new association through a restart and resume a stroke on controlled screens. **Keep it off a real desktop.** A duplicate paint option elicited an unsafe press, and visually correct pictures can hide early pressure. These are simulator development results. There are no sealed scores or human comparisons.
 
+The revised [virtual guard](VIRTUAL.md) rejected both a non-Boolean movement command and a change of surface with a button still held. Each adapter passed 3,072 short histories. The policy itself receives no credit for a veto. This wrapper only controls a synthetic surface.
+
+The [current combined build](FOLIO.md) uses the full-size hand and keyboard with [the name contacts](SIGNET.md) and two sensory changes. All three passed the 12-response compatibility test. Equal inherited weights do not establish equal sensor, safety or motor results. [The combined table](MEASURED.md) leaves a blank where the actual checkpoint has no measurement. [The 104-visit protocol](ATLAS.md) separates independent situations from alternate replies to one situation.
+
+In a [direct memory experiment](CROSSTALK.md), remembering a cat name could disrupt an old drawing reply. The first [supported read](accord.py) recovered that drawing and all 96 unfamiliar names while still making 240 forbidden changes on the untrained “Only in a story” examples. This is not a desktop version. Separate [timing work](CHIME.md) distinguishes a sampled deadline from time estimation. Moving the stimulus [between frames](OFFGRID.md) exposed why some counts were lost. The compensated GRU is competitive.
+
 Tests of [moving icons](GLANCE.md), [physical answers to name corrections](PENPAL.md) and [three repeated keyboard lessons](QUORUM.md) have their own protocols and separate results.
 
 The [same-checkpoint measurements](MEASURED.md) show tested motor, button, keyboard, language and return results together. The [broader comparison](BY_CHECKPOINT.md) separates evidence for each saved model. Use [the command list](COMMANDS.md) to reproduce the experiments. [The design freeze](PROTOCOL.md) and [timestamped ledger](LEDGER.md) give the tests, decisions and failed predictions. Each table in [metrics](metrics/) is regenerated from saved measurements by `report.py`. The tables exclude private weights and raw images. All activity so far costs [USD 0](COSTS.md).
 
 Read [the combined window and hand study](ROOM.md) for later work. The 125% correction introduced new errors at 100%. Both sizes matter. At 125 and 150% bilinear, the reader mistook 261/304 spaces for letters despite correctly reading all 1,464 other characters. An isolated light calibration can recover these spaces. Only closed-loop tests with real simulated key edges count as a dialogue.
+
+## The model can remember a name and still answer about the wrong thing
+
+On direct letters, [the revised write decision](SIFT.md) preserved all 288 desired words through distractions in each fit. The delayed reply was correct 288, 288 and 286 times. But the immediate acknowledgement was correct only 235, 230 and 113 times. There were no prohibited changes on that panel. [Letting the first layer retain the subject](SHUNT.md) improved acknowledgements on the third fit from 113 to 270. On the harder decision test every fit declined all 240 requests ending in “Go ahead.”. This is one failed wording repeated across histories.
+
+[The earlier drawing interference](ACCORD.md) was recoverable with a narrower set of name-read contacts. [Holding a question until the first answer letter](PREFACE.md) recovered the remaining five missing names on the older set without losing a drawing. It still allowed fit 1 to produce a picture description for every teacher question in the first [combined speech test](SIGNET.md). [The next speaker test](TETHER.md) measures whether the subject should stay active for longer. These are direct character studies. Only visible questions and keyboard events count on the desktop tasks.
 
 ## A single full-size round trip
 

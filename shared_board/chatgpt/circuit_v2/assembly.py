@@ -31,6 +31,39 @@ def architecture(stage):
     if stage=="rehearse_quorum":
         from quorum import Quorum
         return Quorum
+    if stage.startswith("rehearse_bellr_"):
+        from bell_retry import CHOICES
+        return CHOICES[stage.removeprefix("rehearse_bellr_")]
+    if stage.startswith("rehearse_bell_"):
+        from bell import CHOICES
+        return CHOICES[stage.removeprefix("rehearse_bell_")]
+    if stage in ("rehearse_reopen","rehearse_clause"):
+        from clause import CANDIDATES
+        return CANDIDATES[stage.removeprefix("rehearse_")]
+    if stage in ("rehearse_shunt","rehearse_pauseall"):
+        from shunt import Shunt,PauseAll
+        return Shunt if stage=="rehearse_shunt" else PauseAll
+    if stage=="rehearse_tether":
+        from tether import Tether
+        return Tether
+    if stage=="rehearse_folio":
+        from folio import Folio
+        return Folio
+    if stage=="rehearse_signet":
+        from signet import Signet
+        return Signet
+    if stage=="rehearse_prefacer":
+        from preface import Once
+        return Once
+    if stage=="rehearse_preface":
+        from preface import Preface
+        return Preface
+    if stage=="rehearse_recent":
+        from sift_recent import Recent
+        return Recent
+    if stage=="rehearse_sift":
+        from sift import Sift
+        return Sift
     if stage.startswith("rehearse_accord_"):
         from accord import CHOICES
         return CHOICES[stage.removeprefix("rehearse_accord_")]

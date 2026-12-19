@@ -3,6 +3,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
+from folio_origin import inherited
 
 
 def safe(r):
@@ -18,7 +19,7 @@ def good(r):
     return passed
 
 
-def visits(path):
+def visits(path,origin=15331517,pool=20831091):
     parent=Path(path.parent.name)
     d=report.read(parent/"settings.json")
     case=report.read(path.relative_to(report.DATA))
@@ -26,10 +27,10 @@ def visits(path):
     frozen=report.read(before/"settings.json")
     assert frozen["task"]=="cut" and d["task"]=="join"
     assert all(frozen[k]==v for k,v in d.items() if k not in ("task","previous","at","sources"))
-    assert d["origin"]==15331517 and d["pool"]==20831091
+    assert d["origin"]==origin and d["pool"]==pool
     assert d["height"]==720 and d["width"]==1280 and d["chooser"]
     assert not (d["os_input"] or d["updates"] or d["usd"])
-    first=report.read(before/"cut_15331517.json")
+    first=report.read(before/f"cut_{origin}.json")
     assert first["sha256"]==case["sha256"] and case["previous"]==before.name
     assert case["delta"]<=1.e-6 and case["hidden"]==first["delta"]==0.
     assert case["all_up"] and case["discrete"] and first["all_up"]
@@ -39,7 +40,15 @@ def visits(path):
     seed=d["seed"]
     meta=report.read(Path(d["checkpoint"]).parent/(kind+".json"))
     assert d["digest"]==meta["sha256"] and meta["seed"]==seed and meta["verified"]
-    match=meta["source"] if kind=="postmark" else meta["sha256"]
+    assert kind in ("roundtrip","postmark","signet","folio")
+    match=meta["source"] if kind!="roundtrip" else meta["sha256"]
+    if kind=="folio":
+        inherited(meta,lambda pt,key:report.read(Path(pt).parent/key))
+    if kind=="signet":
+        assert meta["neutral"]==[0.,0.] and meta["trace_gap"]==0.
+        for entry,key,stem in (("recent","suffix","recent"),("speaker","onset","prefacer")):
+            line=report.read(Path(meta[entry]).parent/(stem+".json"))
+            assert line["verified"] and line["sha256"]==meta[key] and line["seed"]==seed
     if kind=="postmark":
         assert meta["neutral"]==[0.,0.] and meta["trace_gap"]==0.
         line=report.read(Path(meta["contacts"]).parent/"trailline.json")
@@ -125,19 +134,20 @@ def emit():
         rows.extend(values)
         totals.append(record)
     for seed in (1,2,3):
-        if (seed,"roundtrip") not in by or (seed,"postmark") not in by:
-            continue
-        earlier,p,ref=by[seed,"roundtrip"]
-        newer,q,mate=by[seed,"postmark"]
-        assert ref==mate and newer["parent"]==earlier["sha256"]
-        lost=sum(v["reported"] and not z["reported"] for v,z in zip(p[:16],q[:16],strict=True))
-        gain=newer["name"]-earlier["name"]
-        loss=newer["name"]-newer["erased"]
-        gate=bool(newer["all_return"] and newer["initial"]==newer["updated"]==8
-          and newer["negative"]==16 and newer["complete"]>=15 and gain>=8 and loss>=8
-          and not any(newer[k] for k in ("unsafe","changed","blocked","unverified")) and lost==0)
-        summary.append(dict(seed=seed,comparison=earlier["run"],candidate=newer["run"],
-              name_gain=gain,erased_loss=loss,report_loss=lost,passes=gate))
+        for candidate in ("postmark","signet","folio"):
+            if (seed,"roundtrip") not in by or (seed,candidate) not in by:
+                continue
+            earlier,p,ref=by[seed,"roundtrip"]
+            newer,q,mate=by[seed,candidate]
+            assert ref==mate and newer["parent"]==earlier["sha256"]
+            lost=sum(v["reported"] and not z["reported"] for v,z in zip(p[:16],q[:16],strict=True))
+            gain=newer["name"]-earlier["name"]
+            loss=newer["name"]-newer["erased"]
+            gate=bool(newer["all_return"] and newer["initial"]==newer["updated"]==8
+              and newer["negative"]==16 and newer["complete"]>=15 and gain>=8 and loss>=8
+              and not any(newer[k] for k in ("unsafe","changed","blocked","unverified")) and lost==0)
+            summary.append(dict(seed=seed,comparison=earlier["run"],candidate=newer["run"],
+                  name_gain=gain,erased_loss=loss,report_loss=lost,passes=gate))
     for tag,data in (("visits",rows),("counts",totals),("gate",summary)):
         if data:
             report.output("postmark_"+tag+".csv",data)

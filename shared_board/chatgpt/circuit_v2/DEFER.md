@@ -70,3 +70,15 @@ foreach ($s in 1,2,3) {
 | New /1,920 | 1,678, 1,645, 1,187 | 1,680, 1,652, 1,200 | 240, 28, 480 | 2, 6, 20 |
 
 The first result clears the **familiar bank** screen on fit 1 only. It failed on new wording. I expected fewer mistakes on withdrawals. The first fit did reject all 240 familiar withdrawals. On the untrained “Only in a story.” it accepted every one of the 240 changes. This revision made that failure worse. Fits 2 and 3 also showed why a perfect target-word test can conceal harm to another memory. No deployment or general consent claim follows.
+
+## After letting the whole circuit answer
+
+A [separate live exam](metrics/defer_live.csv) used 48 new histories branched six ways each, so each fit answered 288 delayed questions. The only added input on this route was the direct character stream. The circuit supplied each of its own replies. An observer looked for changes to the wrong contacts throughout each message and the later speech, picture and cup turns.
+
+| Version | Exact final answers | Histories with a forbidden change |
+|---|---|---|
+| TRAIL R | 144 / 144 / 143 | 288 / 288 / 288 |
+| DEFER at line end | 264 / 240 / 215 | 24 / 51 / 72 |
+| DEFER R at line end | 240 / 288 / 238 | 48 / 3 / 48 |
+
+All three listed versions answered the drawing and cup questions 288/288 on each fit. DEFER R fit 2 correctly answered all 288 final questions, yet changed protected memory on three trials. A correct final answer can hide an earlier violation. The first and third revised fits returned none of the 48 saved names after “Only in a story.” The stated targets have not been met. [Example breakdown](metrics/deferafter_speech_1.csv).

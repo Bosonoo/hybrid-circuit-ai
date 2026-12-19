@@ -61,3 +61,7 @@ Fit 1, original, kept all 12 fixture answers, yet returned no correct immediate 
 ## Immediate activation over all six roles
 
 On 365 held name histories in fits 1, 2 and 3, original THREAD returned 0, 0 and 2 exact immediate answers, 0, 0 and 1 delayed, and 11, 6 and 1 corrected following the distraction. It preserved the earlier short fixtures. The detector often failed to retain the word at all. [A matched change to the evidence on the onset](TRAIL.md) keeps the same teacher and compares these instantaneous inputs with a short charge trace.
+
+## Results after averaging the two training groups
+
+The balanced teacher produced 4 / 0 / 29 immediate, 1 / 1 / 6 delayed and 2 / 0 / 3 corrected answers of 365 per fit. It lost 3 / 4 / 4 previously correct legacy replies in the old comparison and the extra drawing checks reported 1 / 10 / 0 losses. [Recount](metrics/thread_summary.csv). Reweighting the rare correct events did not establish a usable start signal. The short causal trace in [TRAIL](TRAIL.md) made the larger difference.

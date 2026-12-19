@@ -17,3 +17,7 @@ foreach ($s in 1,2,3) {
 }
 & $py -I -B crosstalk_scores.py
 ```
+
+## Fit 1
+
+The ninth old reply in both TRAIL R and DEFER R should have ended with six 2s. The first false activation while emitting the pen directions was the cat read at position 94 with voltage 0.505806. A single copied-history intervention removed that read path, bringing back the original correct digits. That path is needed for unfamiliar names. The 96 held answers and 96 picture outputs in the DEFER R reference gave 96/96 each with normal reads. The [supported opening test](accord.py) attempts to keep both kinds of answer without a task-specific mute.

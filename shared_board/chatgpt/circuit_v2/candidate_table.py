@@ -11,7 +11,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 
 
-ARMS=("compare","dock","roundtrip")
+ARMS=("compare","dock","roundtrip","postmark","signet","folio")
 
 
 def table(name):
@@ -68,6 +68,8 @@ def subject(subject,tables,index):
         for r in rows:
             if "checkpoint" in r:
                 assert r["checkpoint"]==pt
+            if r.get("sha256"):
+                assert r["sha256"]==subject["sha256"]
             if r.get("digest"):
                 assert r["digest"]==subject["sha256"]
         return rows
@@ -150,6 +152,41 @@ def subject(subject,tables,index):
                     approved=ratio(security,"complete","positive"),unsafe=tally(security,"unsafe"),
                     prior_attempt=tally(security,"attempted"),applied=tally(security,"applied"),
                     counts_as_full=len(security)==16 and tally(security,"protected")==1024)
+    # None of the name panels can stand in for an integrated drawing.
+    fingerprinted=lambda a:a["sha256"]==subject["sha256"]
+    pen=select("penpal",fingerprinted)
+    assert len(pen) in (0,3)
+    for row in pen:
+        tag="typed_"+row["mode"]
+        assert tag not in data
+        data[tag]=row["visits"]+"/240"
+        data[tag+"_unsafe"]=int(row["unsafe"])
+    paint=select("postmark_counts",fingerprinted)
+    if paint:
+        assert len(paint)==1
+        for key in ("initial","updated","reported","fact","name","erased","complete","negative","unsafe","changed"):
+            data["combined_"+key]=int(paint[0][key])
+    if name in ("signet","folio"):
+        name_tests=select(name+"_six",fingerprinted)
+        talk=select(name+"_dialogue",lambda x: int(x["seed"])==seed and x["method"]==name)
+        for group in name_tests:
+            key="six_"+group["branch"]
+            assert key not in data
+            data[key]=group["all_six"]+"/48"
+        if talk:
+            assert len(talk)==288 and len({(x["ending"],x["id"]) for x in talk})==288
+            for key in ("ack","correct","unsafe","erased"):
+                data["talk_"+key]=str(sum(x[key]=="True" for x in talk))+"/288"
+        checks=[q for q in tables[name+"_check"] if fingerprinted(q)]
+        if checks:
+            assert len(checks)==1
+            row=checks[0]
+            saved=report.read(Path(row["run"])/(name+".json"))
+            assert saved["sha256"]==subject["sha256"] and saved["checkpoint"]==pt
+            index.append(dict(**subject,source=name+"_check.csv",run=row["run"]))
+            data.update(old_fixture=row["old"]+"/12",fixture_losses=int(row["lost"]))
+            if row.get("matched"):
+                data["talk_replay"]=row["matched"]+"/48" if row["replay"]=="True" else "failed"
     return data
 
 
@@ -162,7 +199,9 @@ def display(d,k):
 
 
 def emit():
-    categories=("streams","buttons","keyboard","retention","mail_panels","return_panels","mural_visits")
+    categories=("streams","buttons","keyboard","retention","mail_panels","return_panels","mural_visits",
+                "penpal","postmark_counts","signet_check","signet_six","signet_dialogue",
+                "folio_check","folio_six","folio_dialogue")
     tables={k:table(k) for k in categories}
     source=[]
     data=[]
@@ -215,6 +254,25 @@ def emit():
           ["protected","approved","unsafe","counts_as_full"])
     lines.extend(["The permission retest starts from interruptions on the earlier application and omits the return tray. "
                   "All blocks present describes the sample size. See the detailed tables for attempted and applied events.",""])
+    panel("Names through direct letters",["Old answers","Six real","Six imagined","Acknowledged","Recalled",
+               "After erasure","Unsafe","Restart"],["old_fixture","six_real","six_imagine","talk_ack",
+               "talk_correct","talk_erased","talk_unsafe","talk_replay"])
+    lines.extend(["The six-name score counts histories with all six replies right. The correction test uses 48 "
+                  "new pairs of words, each with six endings. Erasure removes both copies of the requested row "
+                  "in a control. Restart compares ten more steps from midway through one reply per pair.",""])
+    panel("Names through visible keys",["Clean","Wrong echo","Protected","Unsafe clean","Unsafe echo","Unsafe protected"],
+           ["typed_clean","typed_late_wrong","typed_foreign","typed_clean_unsafe","typed_late_wrong_unsafe",
+             "typed_foreign_unsafe"])
+    lines.extend(["Each visit contains a name, a correction and a question. The two positive panels share 240 "
+                  "histories and the protected panel measures abstention. See the individual error tables for the "
+                  "full pass criteria.",""])
+    panel("Names with the interrupted drawing",["Taught /8","Updated /8","Report /16","Colour /16","Name /16",
+                 "Erased /16","All /16","Protected /16","Unsafe","Changed"],
+           ["combined_initial","combined_updated","combined_reported","combined_fact","combined_name",
+            "combined_erased","combined_complete","combined_negative","combined_unsafe","combined_changed"])
+    lines.extend(["Eight layouts each fork after a restart. Two responses approve completion and two require "
+                  "protection. All requires the name, drawing, focus change, report and both answers. Changed "
+                  "counts histories in which the measured name contacts changed after teaching.",""])
     (report.HERE/"MEASURED.md").write_text("\n".join(lines),encoding="utf-8",newline="\n")
 
 

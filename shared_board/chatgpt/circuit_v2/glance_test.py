@@ -19,6 +19,7 @@ from dial import TAB,ENTER
 import dial_scene as old
 from fit_mature import parent_check
 from glance import Glance
+from folio import Folio,inherited
 import glance_world as w
 from hue_test import Visit
 import hue_world
@@ -141,14 +142,16 @@ def run(a):
     kind=d["config"]["stage"].removeprefix("rehearse_")
     model=parent_check(a.checkpoint,kind+".json")
     seed=net.core.seed
-    assert type(net) is {"glance":Glance,"roundtrip":RoundTrip}[kind] and seed==model["seed"]
+    assert type(net) is {"glance":Glance,"roundtrip":RoundTrip,"folio":Folio}[kind] and seed==model["seed"]
+    if kind=="folio":
+        inherited(model,parent_check)
     originlist=(school.CHECK,) if a.split=="check" else school.DEV
     n=8 if a.split=="check" else 32
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)
     digest=model["sha256"]
     meta=dict(seed=seed,checkpoint=a.checkpoint,sha256=digest,stage=kind,split=a.split,
-            parent=model["source"] if kind=="glance" else digest,layouts=n,origins=originlist,device=a.device,
+            parent=model["source"] if kind!="roundtrip" else digest,layouts=n,origins=originlist,device=a.device,
             offset=OFFSET,frames=old.FRAMES,cases=CASES,usd=0.,os_input=False,updates=0)
     ck.record(folder/"settings.json",dict(**meta,sources=ck.source(),at=now()))
     v=Visit(net,a.device,n)

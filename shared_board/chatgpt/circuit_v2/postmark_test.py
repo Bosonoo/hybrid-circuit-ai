@@ -18,6 +18,8 @@ from fit_mature import parent_check
 from mail_test import absent
 from open_story import stories,prefix,Live,Return,Stitch,Focus,Timed,Loaded
 from postmark import Postmark,forget,symbols
+from signet import Signet,ablate
+from folio import Folio,inherited
 import quill_world as q
 from round_test import resolve
 from round_trip import RoundTrip
@@ -87,8 +89,10 @@ class Record:
 
 
 class ReturnTrial(Record):
-    def __init__(self,cases):
+    def __init__(self,cases,erase=forget,origin=ORIGIN):
         super().__init__()
+        self.origin=origin
+        self.erase=erase
         self.questions=prompt(cases*4,2)
         self.intact=[absent(i) for i in range(4*N)]
         self.erased=[absent(i) for i in range(4*N)]
@@ -103,19 +107,20 @@ class ReturnTrial(Record):
     def __call__(self,final,reader,send,take,pad):
         # The app reached this state through a key press. The two continuations
         # receive identical light and use their own actions after their first tick.
-        control=forget(final)
+        control=self.erase(final)
         start=memory_hashes(final)
-        intact,reader=send(final,self.questions,ORIGIN+28013,reader,self.intact,self.pixels)
+        intact,reader=send(final,self.questions,self.origin+28013,reader,self.intact,self.pixels)
         self.observe("last",intact,take)
         assert start==memory_hashes(final)
-        _,_=send(control,self.questions,ORIGIN+28013,reader,self.erased,self.pixels)
+        _,_=send(control,self.questions,self.origin+28013,reader,self.erased,self.pixels)
         assert self.shown[0]==self.shown[1]
         assert start==memory_hashes(final)
 
 
 def start(net,meta,cases,layouts,folder):
     device=meta["device"]
-    display=desktop.Desktop(ORIGIN,N,device)
+    origin=meta["origin"]
+    display=desktop.Desktop(origin,N,device)
     tracker=Record()
     v=desktop.Visit(net,display,N)
     state=None
@@ -123,13 +128,13 @@ def start(net,meta,cases,layouts,folder):
     early=[]
     for j in range(2):
         messages=prompt(cases,j)
-        salt=NAMES+1009*j
+        salt=meta["pool"]+1009*j
         screens.append(digest(v.pad.image(messages[0],salt).frame))
         state,outputs=v.talk(messages,salt,state)
         early.append(outputs)
         tracker.observe("intro"+str(j),state)
     del v
-    result=prefix(net,device,layouts,ORIGIN,folder,meta,display,preamble=state,observe=tracker.observe)
+    result=prefix(net,device,layouts,origin,folder,meta,display,preamble=state,observe=tracker.observe)
     assert result["all_up"] and result["delta"]==0.
     result.update(placement=display.address,early=early,marks=tracker.sites,letters=screens)
     return result
@@ -152,9 +157,10 @@ def changed(early,late):
 
 def finish(net,meta,cases,layouts):
     use=meta["previous"]
-    saved=json.loads((ck.private(use)/f"cut_{ORIGIN}.json").read_bytes())
-    tracker=ReturnTrial(cases)
-    result=resolve(net,meta["device"],layouts,ORIGIN,use,meta,"standard",tracker)
+    origin=meta["origin"]
+    saved=json.loads((ck.private(use)/f"cut_{origin}.json").read_bytes())
+    tracker=ReturnTrial(cases,ablate if isinstance(net,Signet) else forget,origin)
+    result=resolve(net,meta["device"],layouts,origin,use,meta,"standard",tracker)
     drift=changed(saved["marks"],tracker.sites)
     detail=[]
     for i,row in enumerate(result["rows"]):
@@ -179,21 +185,29 @@ def finish(net,meta,cases,layouts):
 
 
 @torch.no_grad()
-def run(a):
+def run(a,study=None):
     torch.set_num_threads(1)
     model,d=assembly.load(a.checkpoint,a.device)
-    family={Postmark:"postmark",RoundTrip:"roundtrip"}[type(model)]
+    family={Postmark:"postmark",RoundTrip:"roundtrip",Signet:"signet",Folio:"folio"}[type(model)]
     source=parent_check(a.checkpoint,family+".json")
+    if family=="folio":
+        inherited(source,parent_check)
     seed=model.core.seed
     assert seed==source["seed"] and not model.mute_mail
     task="join" if a.previous else "cut"
-    cases=subjects()
-    layouts=stories(ORIGIN,"describe")
+    if study is None:
+        origin,pool=ORIGIN,NAMES
+        cases=subjects()
+        layouts=stories(ORIGIN,"describe")
+    else:
+        origin,pool,cases,layouts=study
     assert len(layouts)==len(cases)==N
     meta=dict(checkpoint=a.checkpoint,digest=source["sha256"],seed=seed,stamp=d["stamp"],
              stage=d["config"]["stage"],device=a.device,task=task,previous=a.previous,
-             turn=TOTAL,origin=ORIGIN,pool=NAMES,width=1280,height=720,chooser=True,
+             turn=TOTAL,origin=origin,pool=pool,width=1280,height=720,chooser=True,
              mode="mural",style="describe",updates=0,usd=0.,os_input=False)
+    if study is not None:
+        meta.update(study="atlas",panel=a.panel,layouts=layouts)
     if a.previous:
         cfg=json.loads((ck.private(a.previous)/"settings.json").read_bytes())
         assert cfg["task"]=="cut" and cfg["cases"]==json.loads(json.dumps(cases))
@@ -207,7 +221,7 @@ def run(a):
     else:
         record=finish(model,meta,cases,layouts)
     record["seconds"]=time.perf_counter()-before
-    ck.record(folder/f"{task}_{ORIGIN}.json",record)
+    ck.record(folder/f"{task}_{origin}.json",record)
     if task=="cut":
         print(seed,family,[sum(r["complete"] for r in batch) for batch in record["early"]],
             sum(r["complete"] for r in record["replies"]),flush=True)

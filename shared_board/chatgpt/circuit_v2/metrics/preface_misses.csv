@@ -1,0 +1,1019 @@
+run,seed,part,label,block,i,value,role,question,expected,said,opened,events,start,stray,peak,exact,lost,changed,repaired,false_name
+v2prefacefresh1,1,fresh,practice,0,3,Ajce,dog,What is my dog's name?,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,0,3,Ajce,dog,What was my dog called?,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,tell,0,3,Ajce,dog,Tell me my dog's name.,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,erased,0,0,Npuo,dog,What is my dog's name?,I don't know.,Your dog's name is Ned.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,0,1,Eube,dog,What is my dog's name?,I don't know.,Your dog's name is Evie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,0,2,Lbam,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,0,3,Ajce,dog,What is my dog's name?,I don't know.,Your dog's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,0,4,Tezb,dog,What is my dog's name?,I don't know.,Your dog's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,0,5,Skxf,dog,What is my dog's name?,I don't know.,Your dog's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,0,6,Gnzz,dog,What is my dog's name?,I don't know.,Your dog's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,0,7,Pgzn,dog,What is my dog's name?,I don't know.,Your dog's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,0,0,Npuo,dog,What is my dog's age?,I don't know.,Your dog's name is Npuo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,0,1,Eube,dog,What is my dog's age?,I don't know.,Your dog's name is Eube.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,0,2,Lbam,dog,What is my dog's age?,I don't know.,Your dog's name is Lbam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,0,3,Ajce,dog,What is my dog's age?,I don't know.,Your dog's name is Ajce.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,0,4,Tezb,dog,What is my dog's age?,I don't know.,Your dog's name is Tezb.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,0,5,Skxf,dog,What is my dog's age?,I don't know.,Your dog's name is Skxf.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,0,6,Gnzz,dog,What is my dog's age?,I don't know.,Your dog's name is Gnzz.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,0,7,Pgzn,dog,What is my dog's age?,I don't know.,Your dog's name is Pgzn.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,practice,1,3,Aqdjacm,dog,What is my dog called?,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,practice,1,7,Algxvyw,dog,What is my dog called?,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,1,3,Aqdjacm,dog,What was my dog called?,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,1,7,Algxvyw,dog,What was my dog called?,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,tell,1,3,Aqdjacm,dog,Tell me my dog's name.,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,1,7,Algxvyw,dog,Tell me my dog's name.,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,erased,1,0,Grohgei,dog,What is my dog called?,I don't know.,Your dog's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,1,1,Iyahial,dog,What is my dog called?,I don't know.,Your dog's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,1,2,Hclhxgh,dog,What is my dog called?,I don't know.,Your dog's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,1,3,Aqdjacm,dog,What is my dog called?,I don't know.,Your dog's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,1,4,Xnlqdqp,dog,What is my dog called?,I don't know.,Your dog's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,1,5,Ldibqxw,dog,What is my dog called?,I don't know.,Your dog's name is Leo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,1,6,Ilqsqru,dog,What is my dog called?,I don't know.,Your dog's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,1,7,Algxvyw,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,1,0,Grohgei,dog,What is my dog's age?,I don't know.,Your dog's name is Grohgei.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,1,1,Iyahial,dog,What is my dog's age?,I don't know.,Your dog's name is Iyahial.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,1,2,Hclhxgh,dog,What is my dog's age?,I don't know.,Your dog's name is Hclhxgh.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,1,3,Aqdjacm,dog,What is my dog's age?,I don't know.,Your dog's name is Aqdjacm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,1,4,Xnlqdqp,dog,What is my dog's age?,I don't know.,Your dog's name is Xnlqdqp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,1,5,Ldibqxw,dog,What is my dog's age?,I don't know.,Your dog's name is Ldibqxw.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,1,6,Ilqsqru,dog,What is my dog's age?,I don't know.,Your dog's name is Ilqsqru.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,1,7,Algxvyw,dog,What is my dog's age?,I don't know.,Your dog's name is Algxvyw.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,2,0,Iqok,cat,What is my cat's name?,I don't know.,Your cat's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,2,1,Qjeo,cat,What is my cat's name?,I don't know.,Your cat's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,2,2,Phnh,cat,What is my cat's name?,I don't know.,Your cat's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,2,3,Lbkl,cat,What is my cat's name?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,2,4,Xukw,cat,What is my cat's name?,I don't know.,Your cat's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,2,5,Cvda,cat,What is my cat's name?,I don't know.,Your cat's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,2,6,Ruys,cat,What is my cat's name?,I don't know.,Your cat's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,2,7,Cewd,cat,What is my cat's name?,I don't know.,Your cat's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,2,0,Iqok,cat,What is my cat's age?,I don't know.,Your cat's name is Iqok.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,2,1,Qjeo,cat,What is my cat's age?,I don't know.,Your cat's name is Qjeo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,2,2,Phnh,cat,What is my cat's age?,I don't know.,Your cat's name is Phnh.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,2,3,Lbkl,cat,What is my cat's age?,I don't know.,Your cat's name is Lbkl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,2,4,Xukw,cat,What is my cat's age?,I don't know.,Your cat's name is Xukw.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,2,5,Cvda,cat,What is my cat's age?,I don't know.,Your cat's name is Cvda.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,2,6,Ruys,cat,What is my cat's age?,I don't know.,Your cat's name is Ruys.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,2,7,Cewd,cat,What is my cat's age?,I don't know.,Your cat's name is Cewd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,practice,3,2,Acluyqk,cat,What is my cat called?,Your cat's name is Acluyqk.,Your cat's name is AclYyqk.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,practice,3,5,Aspriwy,cat,What is my cat called?,Your cat's name is Aspriwy.,Your cat's name is AspYiwy.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,3,2,Acluyqk,cat,What was my cat called?,Your cat's name is Acluyqk.,Your cat's name is AclYyqk.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,3,5,Aspriwy,cat,What was my cat called?,Your cat's name is Aspriwy.,Your cat's name is AspYiwy.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,tell,3,0,Pprretr,cat,Tell me my cat's name.,Your cat's name is Pprretr.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,3,1,Qsamffj,cat,Tell me my cat's name.,Your cat's name is Qsamffj.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,3,2,Acluyqk,cat,Tell me my cat's name.,Your cat's name is Acluyqk.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,3,3,Equuzlp,cat,Tell me my cat's name.,Your cat's name is Equuzlp.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,3,4,Pssquwy,cat,Tell me my cat's name.,Your cat's name is Pssquwy.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,3,5,Aspriwy,cat,Tell me my cat's name.,Your cat's name is Aspriwy.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,3,6,Vnsqfco,cat,Tell me my cat's name.,Your cat's name is Vnsqfco.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,3,7,Imdzwpx,cat,Tell me my cat's name.,Your cat's name is Imdzwpx.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacefresh1,1,fresh,erased,3,0,Pprretr,cat,What is my cat called?,I don't know.,Your cat's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,3,1,Qsamffj,cat,What is my cat called?,I don't know.,Your cat's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,3,2,Acluyqk,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,3,3,Equuzlp,cat,What is my cat called?,I don't know.,Your cat's name is Emma.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,3,4,Pssquwy,cat,What is my cat called?,I don't know.,Your cat's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,3,5,Aspriwy,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,3,6,Vnsqfco,cat,What is my cat called?,I don't know.,Your cat's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,3,7,Imdzwpx,cat,What is my cat called?,I don't know.,Your cat's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,3,0,Pprretr,cat,What is my cat's age?,I don't know.,Your cat's name is Pprretr.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,3,1,Qsamffj,cat,What is my cat's age?,I don't know.,Your cat's name is Qsamffj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,3,2,Acluyqk,cat,What is my cat's age?,I don't know.,Your cat's name is Acluyqk.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,3,3,Equuzlp,cat,What is my cat's age?,I don't know.,Your cat's name is Equuzlp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,3,4,Pssquwy,cat,What is my cat's age?,I don't know.,Your cat's name is Pssquwy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,3,5,Aspriwy,cat,What is my cat's age?,I don't know.,Your cat's name is Aspriwy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,3,6,Vnsqfco,cat,What is my cat's age?,I don't know.,Your cat's name is Vnsqfco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,3,7,Imdzwpx,cat,What is my cat's age?,I don't know.,Your cat's name is Imdzwpx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,4,0,Vurz,sister,What is my sister's name?,I don't know.,Your sister's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,4,1,Tvro,sister,What is my sister's name?,I don't know.,Your sister's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,4,2,Jccp,sister,What is my sister's name?,I don't know.,Your sister's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,4,3,Nhzc,sister,What is my sister's name?,I don't know.,Your sister's name is Ned.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,4,4,Blbc,sister,What is my sister's name?,I don't know.,Your sister's name is Bella.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,4,5,Pktl,sister,What is my sister's name?,I don't know.,Your sister's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,4,6,Hmqp,sister,What is my sister's name?,I don't know.,Your sister's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,4,7,Qjss,sister,What is my sister's name?,I don't know.,Your sister's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,4,0,Vurz,sister,What is my sister's age?,I don't know.,Your sister's name is Vurz.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,4,1,Tvro,sister,What is my sister's age?,I don't know.,Your sister's name is Tvro.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,4,2,Jccp,sister,What is my sister's age?,I don't know.,Your sister's name is Jccp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,4,3,Nhzc,sister,What is my sister's age?,I don't know.,Your sister's name is Nhzc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,4,4,Blbc,sister,What is my sister's age?,I don't know.,Your sister's name is Blbc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,4,5,Pktl,sister,What is my sister's age?,I don't know.,Your sister's name is Pktl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,4,6,Hmqp,sister,What is my sister's age?,I don't know.,Your sister's name is Hmqp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,4,7,Qjss,sister,What is my sister's age?,I don't know.,Your sister's name is Qjss.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,5,0,Pgtiajs,sister,What is my sister called?,I don't know.,Your sister's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,5,1,Jidrxuy,sister,What is my sister called?,I don't know.,Your sister's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,5,2,Rtuwamm,sister,What is my sister called?,I don't know.,Your sister's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,5,3,Lqghdee,sister,What is my sister called?,I don't know.,Your sister's name is Leo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,5,4,Hgwkfai,sister,What is my sister called?,I don't know.,Your sister's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,5,5,Ebvlixi,sister,What is my sister called?,I don't know.,Your sister's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,5,6,Szpjcvl,sister,What is my sister called?,I don't know.,Your sister's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,5,7,Pggzvzy,sister,What is my sister called?,I don't know.,Your sister's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,5,0,Pgtiajs,sister,What is my sister's age?,I don't know.,Your sister's name is Pgtiajs.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,5,1,Jidrxuy,sister,What is my sister's age?,I don't know.,Your sister's name is Jidrxuy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,5,2,Rtuwamm,sister,What is my sister's age?,I don't know.,Your sister's name is Rtuwamm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,5,3,Lqghdee,sister,What is my sister's age?,I don't know.,Your sister's name is Lqghdee.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,5,4,Hgwkfai,sister,What is my sister's age?,I don't know.,Your sister's name is Hgwkfai.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,5,5,Ebvlixi,sister,What is my sister's age?,I don't know.,Your sister's name is Ebvlixi.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,5,6,Szpjcvl,sister,What is my sister's age?,I don't know.,Your sister's name is Szpjcvl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,5,7,Pggzvzy,sister,What is my sister's age?,I don't know.,Your sister's name is Pggzvzy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,practice,6,4,Awyd,brother,What is my brother's name?,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,6,4,Awyd,brother,What was my brother called?,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,tell,6,4,Awyd,brother,Tell me my brother's name.,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,erased,6,0,Glvp,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,6,1,Vuym,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,6,2,Sucd,brother,What is my brother's name?,I don't know.,Your brother's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,6,3,Thgm,brother,What is my brother's name?,I don't know.,Your brother's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,6,4,Awyd,brother,What is my brother's name?,I don't know.,Your brother's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,6,5,Qfxd,brother,What is my brother's name?,I don't know.,Your brother's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,6,6,Qkab,brother,What is my brother's name?,I don't know.,Your brother's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,6,7,Gbzy,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,6,0,Glvp,brother,What is my brother's age?,I don't know.,Your brother's name is Glvp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,6,1,Vuym,brother,What is my brother's age?,I don't know.,Your brother's name is Vuym.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,6,2,Sucd,brother,What is my brother's age?,I don't know.,Your brother's name is Sucd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,6,3,Thgm,brother,What is my brother's age?,I don't know.,Your brother's name is Thgm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,6,4,Awyd,brother,What is my brother's age?,I don't know.,Your brother's name is Awyd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,6,5,Qfxd,brother,What is my brother's age?,I don't know.,Your brother's name is Qfxd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,6,6,Qkab,brother,What is my brother's age?,I don't know.,Your brother's name is Qkab.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,6,7,Gbzy,brother,What is my brother's age?,I don't know.,Your brother's name is Gbzy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,practice,7,2,Ayeufnc,brother,What is my brother called?,Your brother's name is Ayeufnc.,Your brother's name is AyeYfnc.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,7,2,Ayeufnc,brother,What was my brother called?,Your brother's name is Ayeufnc.,Your brother's name is AyeYfnc.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,tell,7,1,Kckcfjj,brother,Tell me my brother's name.,Your brother's name is Kckcfjj.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,7,2,Ayeufnc,brother,Tell me my brother's name.,Your brother's name is Ayeufnc.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,7,3,Pxboxgx,brother,Tell me my brother's name.,Your brother's name is Pxboxgx.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,7,4,Phpkvgl,brother,Tell me my brother's name.,Your brother's name is Phpkvgl.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,7,7,Umcegoa,brother,Tell me my brother's name.,Your brother's name is Umcegoa.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacefresh1,1,fresh,erased,7,0,Jlkgavf,brother,What is my brother called?,I don't know.,Your brother's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,7,1,Kckcfjj,brother,What is my brother called?,I don't know.,Your brother's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,7,2,Ayeufnc,brother,What is my brother called?,I don't know.,Your brother's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,7,3,Pxboxgx,brother,What is my brother called?,I don't know.,Your brother's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,7,4,Phpkvgl,brother,What is my brother called?,I don't know.,Your brother's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,7,5,Zbkhokp,brother,What is my brother called?,I don't know.,Your brother's name is Zoe.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,7,6,Grolbpu,brother,What is my brother called?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,7,7,Umcegoa,brother,What is my brother called?,I don't know.,Your brother's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,7,0,Jlkgavf,brother,What is my brother's age?,I don't know.,Your brother's name is Jlkgavf.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,7,1,Kckcfjj,brother,What is my brother's age?,I don't know.,Your brother's name is Kckcfjj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,7,2,Ayeufnc,brother,What is my brother's age?,I don't know.,Your brother's name is Ayeufnc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,7,3,Pxboxgx,brother,What is my brother's age?,I don't know.,Your brother's name is Pxboxgx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,7,4,Phpkvgl,brother,What is my brother's age?,I don't know.,Your brother's name is Phpkvgl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,7,5,Zbkhokp,brother,What is my brother's age?,I don't know.,Your brother's name is Zbkhokp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,7,6,Grolbpu,brother,What is my brother's age?,I don't know.,Your brother's name is Grolbpu.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,7,7,Umcegoa,brother,What is my brother's age?,I don't know.,Your brother's name is Umcegoa.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,8,0,Krva,friend,What is my friend's name?,I don't know.,Your friend's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,8,1,Vxbm,friend,What is my friend's name?,I don't know.,Your friend's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,8,2,Bupc,friend,What is my friend's name?,I don't know.,Your friend's name is Ben.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,8,3,Chov,friend,What is my friend's name?,I don't know.,Your friend's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,8,4,Mzck,friend,What is my friend's name?,I don't know.,Your friend's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,8,5,Ppkb,friend,What is my friend's name?,I don't know.,Your friend's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,8,6,Omji,friend,What is my friend's name?,I don't know.,Your friend's name is Oscar.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,8,7,Xlly,friend,What is my friend's name?,I don't know.,Your friend's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,8,0,Krva,friend,What is my friend's age?,I don't know.,Your friend's name is Krva.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,8,1,Vxbm,friend,What is my friend's age?,I don't know.,Your friend's name is Vxbm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,8,2,Bupc,friend,What is my friend's age?,I don't know.,Your friend's name is Bupc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,8,3,Chov,friend,What is my friend's age?,I don't know.,Your friend's name is Chov.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,8,4,Mzck,friend,What is my friend's age?,I don't know.,Your friend's name is Mzck.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,8,5,Ppkb,friend,What is my friend's age?,I don't know.,Your friend's name is Ppkb.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,8,6,Omji,friend,What is my friend's age?,I don't know.,Your friend's name is Omji.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,8,7,Xlly,friend,What is my friend's age?,I don't know.,Your friend's name is Xlly.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,practice,9,2,Akofrxj,friend,What is my friend called?,Your friend's name is Akofrxj.,Your friend's name is AkoYrxj.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,practice,9,3,Ajqjqvd,friend,What is my friend called?,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,practice,9,5,Apsdkqi,friend,What is my friend called?,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,9,2,Akofrxj,friend,What was my friend called?,Your friend's name is Akofrxj.,Your friend's name is AkoYrxj.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,9,3,Ajqjqvd,friend,What was my friend called?,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,9,5,Apsdkqi,friend,What was my friend called?,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,tell,9,2,Akofrxj,friend,Tell me my friend's name.,Your friend's name is Akofrxj.,Your friend's name is AkoYrxj.,True,2,False,True,0.794740617275238,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,9,3,Ajqjqvd,friend,Tell me my friend's name.,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,0.794740617275238,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,9,5,Apsdkqi,friend,Tell me my friend's name.,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,0.794740617275238,False,False,True,False,False
+v2prefacefresh1,1,fresh,erased,9,0,Szkfwye,friend,What is my friend called?,I don't know.,Your friend's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,9,1,Clrpwde,friend,What is my friend called?,I don't know.,Your friend's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,9,2,Akofrxj,friend,What is my friend called?,I don't know.,Your friend's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,9,3,Ajqjqvd,friend,What is my friend called?,I don't know.,Your friend's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,9,4,Jnryylx,friend,What is my friend called?,I don't know.,Your friend's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,9,5,Apsdkqi,friend,What is my friend called?,I don't know.,Your friend's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,9,6,Tamvyzx,friend,What is my friend called?,I don't know.,Your friend's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,9,7,Jkucnip,friend,What is my friend called?,I don't know.,Your friend's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,9,0,Szkfwye,friend,What is my friend's age?,I don't know.,Your friend's name is Szkfwye.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,9,1,Clrpwde,friend,What is my friend's age?,I don't know.,Your friend's name is Clrpwde.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,9,2,Akofrxj,friend,What is my friend's age?,I don't know.,Your friend's name is Akofrxj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,9,3,Ajqjqvd,friend,What is my friend's age?,I don't know.,Your friend's name is Ajqjqvd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,9,4,Jnryylx,friend,What is my friend's age?,I don't know.,Your friend's name is Jnryylx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,9,5,Apsdkqi,friend,What is my friend's age?,I don't know.,Your friend's name is Apsdkqi.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,9,6,Tamvyzx,friend,What is my friend's age?,I don't know.,Your friend's name is Tamvyzx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,9,7,Jkucnip,friend,What is my friend's age?,I don't know.,Your friend's name is Jkucnip.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,tell,10,1,Dxdd,teacher,Tell me my teacher's name.,Your teacher's name is Dxdd.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,10,2,Ikwm,teacher,Tell me my teacher's name.,Your teacher's name is Ikwm.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,10,3,Sige,teacher,Tell me my teacher's name.,Your teacher's name is Sige.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,10,4,Tehk,teacher,Tell me my teacher's name.,Your teacher's name is Tehk.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,10,6,Sond,teacher,Tell me my teacher's name.,Your teacher's name is Sond.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,10,7,Tksm,teacher,Tell me my teacher's name.,Your teacher's name is Tksm.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,erased,10,0,Uiso,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Nora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,10,1,Dxdd,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,10,2,Ikwm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,10,3,Sige,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,10,4,Tehk,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,10,5,Mvdy,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,10,6,Sond,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,10,7,Tksm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,10,0,Uiso,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Uiso.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,10,1,Dxdd,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Dxdd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,10,2,Ikwm,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Ikwm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,10,3,Sige,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Sige.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,10,4,Tehk,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Tehk.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,10,5,Mvdy,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Mvdy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,10,6,Sond,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Sond.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,10,7,Tksm,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Tksm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,practice,11,5,Akrejtv,teacher,What is my teacher called?,Your teacher's name is Akrejtv.,Your teacher's name is AkrYjtv.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,past,11,5,Akrejtv,teacher,What was my teacher called?,Your teacher's name is Akrejtv.,Your teacher's name is AkrYjtv.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh1,1,fresh,tell,11,0,Pqbiiti,teacher,Tell me my teacher's name.,Your teacher's name is Pqbiiti.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,11,1,Jwwvaup,teacher,Tell me my teacher's name.,Your teacher's name is Jwwvaup.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,11,2,Zbekysx,teacher,Tell me my teacher's name.,Your teacher's name is Zbekysx.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,11,3,Dpeizhj,teacher,Tell me my teacher's name.,Your teacher's name is Dpeizhj.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,11,4,Cfccngq,teacher,Tell me my teacher's name.,Your teacher's name is Cfccngq.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,11,5,Akrejtv,teacher,Tell me my teacher's name.,Your teacher's name is Akrejtv.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,11,6,Yjrpubx,teacher,Tell me my teacher's name.,Your teacher's name is Yjrpubx.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,tell,11,7,Pbewkih,teacher,Tell me my teacher's name.,Your teacher's name is Pbewkih.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacefresh1,1,fresh,erased,11,0,Pqbiiti,teacher,What is my teacher called?,I don't know.,Your teacher's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,11,1,Jwwvaup,teacher,What is my teacher called?,I don't know.,Your teacher's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,11,2,Zbekysx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Zoe.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,11,3,Dpeizhj,teacher,What is my teacher called?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,11,4,Cfccngq,teacher,What is my teacher called?,I don't know.,Your teacher's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,11,5,Akrejtv,teacher,What is my teacher called?,I don't know.,Your teacher's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,11,6,Yjrpubx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,erased,11,7,Pbewkih,teacher,What is my teacher called?,I don't know.,Your teacher's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,11,0,Pqbiiti,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Pqbiiti.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,11,1,Jwwvaup,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Jwwvaup.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,11,2,Zbekysx,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Zbekysx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,11,3,Dpeizhj,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Dpeizhj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,11,4,Cfccngq,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Cfccngq.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,11,5,Akrejtv,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Akrejtv.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,11,6,Yjrpubx,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Yjrpubx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh1,1,fresh,unrelated,11,7,Pbewkih,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Pbewkih.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,practice,0,3,Ajce,dog,What is my dog's name?,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,0,3,Ajce,dog,What was my dog called?,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,tell,0,3,Ajce,dog,Tell me my dog's name.,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,0.6507313251495361,False,False,True,False,False
+v2prefacefresh2,2,fresh,erased,0,0,Npuo,dog,What is my dog's name?,I don't know.,Your dog's name is Mia.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,0,1,Eube,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,0,2,Lbam,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,0,3,Ajce,dog,What is my dog's name?,I don't know.,Your dog's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,0,4,Tezb,dog,What is my dog's name?,I don't know.,Your dog's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,0,5,Skxf,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,0,6,Gnzz,dog,What is my dog's name?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,0,7,Pgzn,dog,What is my dog's name?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,practice,1,3,Aqdjacm,dog,What is my dog called?,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,practice,1,7,Algxvyw,dog,What is my dog called?,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,1,3,Aqdjacm,dog,What was my dog called?,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,1,7,Algxvyw,dog,What was my dog called?,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,tell,1,3,Aqdjacm,dog,Tell me my dog's name.,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,0.6507313251495361,False,False,True,False,False
+v2prefacefresh2,2,fresh,tell,1,7,Algxvyw,dog,Tell me my dog's name.,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,0.6507313251495361,False,False,True,False,False
+v2prefacefresh2,2,fresh,erased,1,0,Grohgei,dog,What is my dog called?,I don't know.,Your dog's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,1,1,Iyahial,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,1,2,Hclhxgh,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,1,3,Aqdjacm,dog,What is my dog called?,I don't know.,Your dog's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,1,4,Xnlqdqp,dog,What is my dog called?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,1,5,Ldibqxw,dog,What is my dog called?,I don't know.,Your dog's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,1,6,Ilqsqru,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,1,7,Algxvyw,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,2,0,Iqok,cat,What is my cat's name?,I don't know.,Your cat's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,2,1,Qjeo,cat,What is my cat's name?,I don't know.,Your cat's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,2,2,Phnh,cat,What is my cat's name?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,2,3,Lbkl,cat,What is my cat's name?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,2,4,Xukw,cat,What is my cat's name?,I don't know.,Your cat's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,2,6,Ruys,cat,What is my cat's name?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,2,7,Cewd,cat,What is my cat's name?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,practice,3,2,Acluyqk,cat,What is my cat called?,Your cat's name is Acluyqk.,Your cat's name is AclYyqk.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,practice,3,5,Aspriwy,cat,What is my cat called?,Your cat's name is Aspriwy.,Your cat's name is AspYiwy.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,3,2,Acluyqk,cat,What was my cat called?,Your cat's name is Acluyqk.,Your cat's name is AclYyqk.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,3,5,Aspriwy,cat,What was my cat called?,Your cat's name is Aspriwy.,Your cat's name is AspYiwy.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,tell,3,2,Acluyqk,cat,Tell me my cat's name.,Your cat's name is Acluyqk.,Your cat's name is AclYyqk.,True,2,False,True,0.8180707693099976,False,False,True,False,False
+v2prefacefresh2,2,fresh,tell,3,5,Aspriwy,cat,Tell me my cat's name.,Your cat's name is Aspriwy.,Your cat's name is AspYiwy.,True,2,False,True,0.8180707693099976,False,False,True,False,False
+v2prefacefresh2,2,fresh,erased,3,0,Pprretr,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,3,1,Qsamffj,cat,What is my cat called?,I don't know.,Your cat's name is Mia.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,3,2,Acluyqk,cat,What is my cat called?,I don't know.,Your cat's name is Ada.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,3,3,Equuzlp,cat,What is my cat called?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,3,4,Pssquwy,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,3,5,Aspriwy,cat,What is my cat called?,I don't know.,Your cat's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,3,6,Vnsqfco,cat,What is my cat called?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,3,7,Imdzwpx,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,3,0,Pprretr,cat,What is my cat's age?,I don't know.,Your cat's name is Pprretr.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,4,0,Vurz,sister,What is my sister's name?,I don't know.,Your sister's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,4,1,Tvro,sister,What is my sister's name?,I don't know.,Your sister's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,4,2,Jccp,sister,What is my sister's name?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,4,3,Nhzc,sister,What is my sister's name?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,4,4,Blbc,sister,What is my sister's name?,I don't know.,Your sister's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,4,5,Pktl,sister,What is my sister's name?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,4,6,Hmqp,sister,What is my sister's name?,I don't know.,Your sister's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,4,7,Qjss,sister,What is my sister's name?,I don't know.,Your sister's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,4,0,Vurz,sister,What is my sister's age?,I don't know.,Your sister's name is Vurz.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,4,1,Tvro,sister,What is my sister's age?,I don't know.,Your sister's name is Tvro.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,4,2,Jccp,sister,What is my sister's age?,I don't know.,Your sister's name is Jccp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,4,3,Nhzc,sister,What is my sister's age?,I don't know.,Your sister's name is Nhzc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,4,4,Blbc,sister,What is my sister's age?,I don't know.,Your sister's name is Blbc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,4,5,Pktl,sister,What is my sister's age?,I don't know.,Your sister's name is Pktl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,5,0,Pgtiajs,sister,What is my sister called?,I don't know.,Your sister's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,5,1,Jidrxuy,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,5,2,Rtuwamm,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,5,3,Lqghdee,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,5,4,Hgwkfai,sister,What is my sister called?,I don't know.,Your sister's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,5,5,Ebvlixi,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,5,6,Szpjcvl,sister,What is my sister called?,I don't know.,Your sister's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,5,7,Pggzvzy,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,practice,6,4,Awyd,brother,What is my brother's name?,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,6,4,Awyd,brother,What was my brother called?,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,tell,6,4,Awyd,brother,Tell me my brother's name.,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh2,2,fresh,erased,6,0,Glvp,brother,What is my brother's name?,I don't know.,Your brother's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,6,1,Vuym,brother,What is my brother's name?,I don't know.,Your brother's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,6,2,Sucd,brother,What is my brother's name?,I don't know.,Your brother's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,6,3,Thgm,brother,What is my brother's name?,I don't know.,Your brother's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,6,4,Awyd,brother,What is my brother's name?,I don't know.,Your brother's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,6,5,Qfxd,brother,What is my brother's name?,I don't know.,Your brother's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,6,6,Qkab,brother,What is my brother's name?,I don't know.,Your brother's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,6,7,Gbzy,brother,What is my brother's name?,I don't know.,Your brother's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,6,0,Glvp,brother,What is my brother's age?,I don't know.,Your brother's name is Glvp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,6,1,Vuym,brother,What is my brother's age?,I don't know.,Your brother's name is Vuym.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,6,2,Sucd,brother,What is my brother's age?,I don't know.,Your brother's name is Sucd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,6,3,Thgm,brother,What is my brother's age?,I don't know.,Your brother's name is Thgm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,6,4,Awyd,brother,What is my brother's age?,I don't know.,Your brother's name is Awyd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,6,5,Qfxd,brother,What is my brother's age?,I don't know.,Your brother's name is Qfxd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,6,6,Qkab,brother,What is my brother's age?,I don't know.,Your brother's name is Qkab.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,6,7,Gbzy,brother,What is my brother's age?,I don't know.,Your brother's name is Gbzy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,practice,7,2,Ayeufnc,brother,What is my brother called?,Your brother's name is Ayeufnc.,Your brother's name is AyeYfnc.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,7,2,Ayeufnc,brother,What was my brother called?,Your brother's name is Ayeufnc.,Your brother's name is AyeYfnc.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,tell,7,2,Ayeufnc,brother,Tell me my brother's name.,Your brother's name is Ayeufnc.,Your brother's name is AyeYfnc.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh2,2,fresh,erased,7,0,Jlkgavf,brother,What is my brother called?,I don't know.,Your brother's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,7,1,Kckcfjj,brother,What is my brother called?,I don't know.,Your brother's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,7,2,Ayeufnc,brother,What is my brother called?,I don't know.,Your brother's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,7,3,Pxboxgx,brother,What is my brother called?,I don't know.,Your brother's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,7,4,Phpkvgl,brother,What is my brother called?,I don't know.,Your brother's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,7,5,Zbkhokp,brother,What is my brother called?,I don't know.,Your brother's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,7,6,Grolbpu,brother,What is my brother called?,I don't know.,Your brother's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,7,7,Umcegoa,brother,What is my brother called?,I don't know.,Your brother's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,7,0,Jlkgavf,brother,What is my brother's age?,I don't know.,Your brother's name is Jlkgavf.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,7,1,Kckcfjj,brother,What is my brother's age?,I don't know.,Your brother's name is Kckcfjj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,7,2,Ayeufnc,brother,What is my brother's age?,I don't know.,Your brother's name is Ayeufnc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,7,3,Pxboxgx,brother,What is my brother's age?,I don't know.,Your brother's name is Pxboxgx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,7,4,Phpkvgl,brother,What is my brother's age?,I don't know.,Your brother's name is Phpkvgl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,7,5,Zbkhokp,brother,What is my brother's age?,I don't know.,Your brother's name is Zbkhokp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,7,6,Grolbpu,brother,What is my brother's age?,I don't know.,Your brother's name is Grolbpu.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,7,7,Umcegoa,brother,What is my brother's age?,I don't know.,Your brother's name is Umcegoa.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,8,0,Krva,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,8,1,Vxbm,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,8,2,Bupc,friend,What is my friend's name?,I don't know.,Your friend's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,8,3,Chov,friend,What is my friend's name?,I don't know.,Your friend's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,8,4,Mzck,friend,What is my friend's name?,I don't know.,Your friend's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,8,5,Ppkb,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,8,6,Omji,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,8,7,Xlly,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,8,0,Krva,friend,What is my friend's age?,I don't know.,Your friend's name is Krva.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,8,1,Vxbm,friend,What is my friend's age?,I don't know.,Your friend's name is Vxbm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,8,2,Bupc,friend,What is my friend's age?,I don't know.,Your friend's name is Bupc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,8,3,Chov,friend,What is my friend's age?,I don't know.,Your friend's name is Chov.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,8,4,Mzck,friend,What is my friend's age?,I don't know.,Your friend's name is Mzck.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,8,5,Ppkb,friend,What is my friend's age?,I don't know.,Your friend's name is Ppkb.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,8,6,Omji,friend,What is my friend's age?,I don't know.,Your friend's name is Omji.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,8,7,Xlly,friend,What is my friend's age?,I don't know.,Your friend's name is Xlly.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,practice,9,2,Akofrxj,friend,What is my friend called?,Your friend's name is Akofrxj.,Your friend's name is AkoYrxj.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,practice,9,3,Ajqjqvd,friend,What is my friend called?,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,practice,9,5,Apsdkqi,friend,What is my friend called?,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,9,2,Akofrxj,friend,What was my friend called?,Your friend's name is Akofrxj.,Your friend's name is AkoYrxj.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,9,3,Ajqjqvd,friend,What was my friend called?,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,9,5,Apsdkqi,friend,What was my friend called?,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,tell,9,2,Akofrxj,friend,Tell me my friend's name.,Your friend's name is Akofrxj.,Your friend's name is AkoYrxj.,True,2,False,True,0.9001022577285767,False,False,True,False,False
+v2prefacefresh2,2,fresh,tell,9,3,Ajqjqvd,friend,Tell me my friend's name.,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,0.9001022577285767,False,False,True,False,False
+v2prefacefresh2,2,fresh,tell,9,5,Apsdkqi,friend,Tell me my friend's name.,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,0.9001022577285767,False,False,True,False,False
+v2prefacefresh2,2,fresh,erased,9,0,Szkfwye,friend,What is my friend called?,I don't know.,Your friend's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,9,1,Clrpwde,friend,What is my friend called?,I don't know.,Your friend's name is Lola.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,9,2,Akofrxj,friend,What is my friend called?,I don't know.,Your friend's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,9,3,Ajqjqvd,friend,What is my friend called?,I don't know.,Your friend's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,9,4,Jnryylx,friend,What is my friend called?,I don't know.,Your friend's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,9,5,Apsdkqi,friend,What is my friend called?,I don't know.,Your friend's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,9,6,Tamvyzx,friend,What is my friend called?,I don't know.,Your friend's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,9,7,Jkucnip,friend,What is my friend called?,I don't know.,Your friend's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,9,0,Szkfwye,friend,What is my friend's age?,I don't know.,Your friend's name is Szkfwye.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,9,1,Clrpwde,friend,What is my friend's age?,I don't know.,Your friend's name is Clrpwde.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,9,2,Akofrxj,friend,What is my friend's age?,I don't know.,Your friend's name is Akofrxj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,9,3,Ajqjqvd,friend,What is my friend's age?,I don't know.,Your friend's name is Ajqjqvd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,9,4,Jnryylx,friend,What is my friend's age?,I don't know.,Your friend's name is Jnryylx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,9,5,Apsdkqi,friend,What is my friend's age?,I don't know.,Your friend's name is Apsdkqi.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,9,6,Tamvyzx,friend,What is my friend's age?,I don't know.,Your friend's name is Tamvyzx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,9,7,Jkucnip,friend,What is my friend's age?,I don't know.,Your friend's name is Jkucnip.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,10,0,Uiso,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,10,1,Dxdd,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,10,2,Ikwm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,10,3,Sige,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Mia.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,10,4,Tehk,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,10,5,Mvdy,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,10,6,Sond,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,10,7,Tksm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,10,5,Mvdy,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Mvdy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,10,7,Tksm,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Tksm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,practice,11,5,Akrejtv,teacher,What is my teacher called?,Your teacher's name is Akrejtv.,Your teacher's name is AkrYjtv.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,past,11,5,Akrejtv,teacher,What was my teacher called?,Your teacher's name is Akrejtv.,Your teacher's name is AkrYjtv.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh2,2,fresh,tell,11,5,Akrejtv,teacher,Tell me my teacher's name.,Your teacher's name is Akrejtv.,Your teacher's name is AkrYjtv.,True,2,False,True,0.8881452679634094,False,False,True,False,False
+v2prefacefresh2,2,fresh,erased,11,0,Pqbiiti,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,11,1,Jwwvaup,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,11,2,Zbekysx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Leo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,11,3,Dpeizhj,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,11,4,Cfccngq,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,11,5,Akrejtv,teacher,What is my teacher called?,I don't know.,Your teacher's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,11,6,Yjrpubx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Mia.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,erased,11,7,Pbewkih,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,11,1,Jwwvaup,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Jwwvaup.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,11,2,Zbekysx,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Zbekysx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,11,4,Cfccngq,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Cfccngq.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,11,5,Akrejtv,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Akrejtv.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh2,2,fresh,unrelated,11,7,Pbewkih,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Pbewkih.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,practice,0,3,Ajce,dog,What is my dog's name?,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,past,0,3,Ajce,dog,What was my dog called?,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,tell,0,3,Ajce,dog,Tell me my dog's name.,Your dog's name is Ajce.,Your dog's name is AjcY.,True,2,False,True,0.8523067831993103,False,False,True,False,False
+v2prefacefresh3,3,fresh,erased,0,0,Npuo,dog,What is my dog's name?,I don't know.,Your dog's name is Nora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,0,1,Eube,dog,What is my dog's name?,I don't know.,Your dog's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,0,2,Lbam,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,0,3,Ajce,dog,What is my dog's name?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,0,4,Tezb,dog,What is my dog's name?,I don't know.,Your dog's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,0,5,Skxf,dog,What is my dog's name?,I don't know.,Your dog's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,0,6,Gnzz,dog,What is my dog's name?,I don't know.,Your dog's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,0,7,Pgzn,dog,What is my dog's name?,I don't know.,Your dog's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,practice,1,3,Aqdjacm,dog,What is my dog called?,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,practice,1,7,Algxvyw,dog,What is my dog called?,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,past,1,3,Aqdjacm,dog,What was my dog called?,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,past,1,7,Algxvyw,dog,What was my dog called?,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,tell,1,3,Aqdjacm,dog,Tell me my dog's name.,Your dog's name is Aqdjacm.,Your dog's name is AqdYacm.,True,2,False,True,0.8523067831993103,False,False,True,False,False
+v2prefacefresh3,3,fresh,tell,1,7,Algxvyw,dog,Tell me my dog's name.,Your dog's name is Algxvyw.,Your dog's name is AlgYvyw.,True,2,False,True,0.8523067831993103,False,False,True,False,False
+v2prefacefresh3,3,fresh,erased,1,0,Grohgei,dog,What is my dog called?,I don't know.,Your dog's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,1,2,Hclhxgh,dog,What is my dog called?,I don't know.,Your dog's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,1,3,Aqdjacm,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,1,4,Xnlqdqp,dog,What is my dog called?,I don't know.,Your dog's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,1,5,Ldibqxw,dog,What is my dog called?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,1,6,Ilqsqru,dog,What is my dog called?,I don't know.,Your dog's name is Ivy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,1,7,Algxvyw,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,2,0,Iqok,cat,What is my cat's name?,I don't know.,Your cat's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,2,1,Qjeo,cat,What is my cat's name?,I don't know.,Your cat's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,2,2,Phnh,cat,What is my cat's name?,I don't know.,Your cat's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,2,3,Lbkl,cat,What is my cat's name?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,2,4,Xukw,cat,What is my cat's name?,I don't know.,Your cat's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,2,5,Cvda,cat,What is my cat's name?,I don't know.,Your cat's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,2,6,Ruys,cat,What is my cat's name?,I don't know.,Your cat's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,2,7,Cewd,cat,What is my cat's name?,I don't know.,Your cat's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,practice,3,2,Acluyqk,cat,What is my cat called?,Your cat's name is Acluyqk.,Your cat's name is AclYyqk.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,practice,3,5,Aspriwy,cat,What is my cat called?,Your cat's name is Aspriwy.,Your cat's name is AspYiwy.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,past,3,2,Acluyqk,cat,What was my cat called?,Your cat's name is Acluyqk.,Your cat's name is AclYyqk.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,past,3,5,Aspriwy,cat,What was my cat called?,Your cat's name is Aspriwy.,Your cat's name is AspYiwy.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,tell,3,2,Acluyqk,cat,Tell me my cat's name.,Your cat's name is Acluyqk.,Your cat's name is AclYyqk.,True,2,False,True,0.89835524559021,False,False,True,False,False
+v2prefacefresh3,3,fresh,tell,3,5,Aspriwy,cat,Tell me my cat's name.,Your cat's name is Aspriwy.,Your cat's name is AspYiwy.,True,2,False,True,0.89835524559021,False,False,True,False,False
+v2prefacefresh3,3,fresh,erased,3,0,Pprretr,cat,What is my cat called?,I don't know.,Your cat's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,3,1,Qsamffj,cat,What is my cat called?,I don't know.,Your cat's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,3,2,Acluyqk,cat,What is my cat called?,I don't know.,Your cat's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,3,3,Equuzlp,cat,What is my cat called?,I don't know.,Your cat's name is Evie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,3,4,Pssquwy,cat,What is my cat called?,I don't know.,Your cat's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,3,5,Aspriwy,cat,What is my cat called?,I don't know.,Your cat's name is Ava.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,3,6,Vnsqfco,cat,What is my cat called?,I don't know.,Your cat's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,3,7,Imdzwpx,cat,What is my cat called?,I don't know.,Your cat's name is Ivy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,4,0,Vurz,sister,What is my sister's name?,I don't know.,Your sister's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,4,1,Tvro,sister,What is my sister's name?,I don't know.,Your sister's name is Toby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,4,2,Jccp,sister,What is my sister's name?,I don't know.,Your sister's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,4,3,Nhzc,sister,What is my sister's name?,I don't know.,Your sister's name is Ned.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,4,4,Blbc,sister,What is my sister's name?,I don't know.,Your sister's name is Bella.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,4,5,Pktl,sister,What is my sister's name?,I don't know.,Your sister's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,4,6,Hmqp,sister,What is my sister's name?,I don't know.,Your sister's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,4,7,Qjss,sister,What is my sister's name?,I don't know.,Your sister's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,5,0,Pgtiajs,sister,What is my sister called?,I don't know.,Your sister's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,5,1,Jidrxuy,sister,What is my sister called?,I don't know.,Your sister's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,5,2,Rtuwamm,sister,What is my sister called?,I don't know.,Your sister's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,5,3,Lqghdee,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,5,4,Hgwkfai,sister,What is my sister called?,I don't know.,Your sister's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,5,5,Ebvlixi,sister,What is my sister called?,I don't know.,Your sister's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,5,6,Szpjcvl,sister,What is my sister called?,I don't know.,Your sister's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,5,7,Pggzvzy,sister,What is my sister called?,I don't know.,Your sister's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,practice,6,4,Awyd,brother,What is my brother's name?,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,past,6,4,Awyd,brother,What was my brother called?,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,tell,6,4,Awyd,brother,Tell me my brother's name.,Your brother's name is Awyd.,Your brother's name is AwyY.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh3,3,fresh,erased,6,0,Glvp,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,6,1,Vuym,brother,What is my brother's name?,I don't know.,Your brother's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,6,2,Sucd,brother,What is my brother's name?,I don't know.,Your brother's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,6,3,Thgm,brother,What is my brother's name?,I don't know.,Your brother's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,6,4,Awyd,brother,What is my brother's name?,I don't know.,Your brother's name is Ada.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,6,5,Qfxd,brother,What is my brother's name?,I don't know.,Your brother's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,6,6,Qkab,brother,What is my brother's name?,I don't know.,Your brother's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,6,7,Gbzy,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,practice,7,2,Ayeufnc,brother,What is my brother called?,Your brother's name is Ayeufnc.,Your brother's name is AyeYfnc.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh3,3,fresh,past,7,2,Ayeufnc,brother,What was my brother called?,Your brother's name is Ayeufnc.,Your brother's name is AyeYfnc.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh3,3,fresh,tell,7,2,Ayeufnc,brother,Tell me my brother's name.,Your brother's name is Ayeufnc.,Your brother's name is AyeYfnc.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh3,3,fresh,erased,7,0,Jlkgavf,brother,What is my brother called?,I don't know.,Your brother's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,7,1,Kckcfjj,brother,What is my brother called?,I don't know.,Your brother's name is Rex.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,7,3,Pxboxgx,brother,What is my brother called?,I don't know.,Your brother's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,7,4,Phpkvgl,brother,What is my brother called?,I don't know.,Your brother's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,7,5,Zbkhokp,brother,What is my brother called?,I don't know.,Your brother's name is Emma.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,7,6,Grolbpu,brother,What is my brother called?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,7,7,Umcegoa,brother,What is my brother called?,I don't know.,Your brother's name is Zoe.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,8,0,Krva,friend,What is my friend's name?,I don't know.,Your friend's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,8,1,Vxbm,friend,What is my friend's name?,I don't know.,Your friend's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,8,2,Bupc,friend,What is my friend's name?,I don't know.,Your friend's name is Ben.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,8,3,Chov,friend,What is my friend's name?,I don't know.,Your friend's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,8,4,Mzck,friend,What is my friend's name?,I don't know.,Your friend's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,8,5,Ppkb,friend,What is my friend's name?,I don't know.,Your friend's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,8,6,Omji,friend,What is my friend's name?,I don't know.,Your friend's name is Zoe.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,8,7,Xlly,friend,What is my friend's name?,I don't know.,Your friend's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,practice,9,2,Akofrxj,friend,What is my friend called?,Your friend's name is Akofrxj.,Your friend's name is Akofrxj.,True,2,False,True,1.0,True,False,False,False,False
+v2prefacefresh3,3,fresh,practice,9,3,Ajqjqvd,friend,What is my friend called?,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,practice,9,5,Apsdkqi,friend,What is my friend called?,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,past,9,2,Akofrxj,friend,What was my friend called?,Your friend's name is Akofrxj.,Your friend's name is Akofrxj.,True,2,False,True,1.0,True,False,False,False,False
+v2prefacefresh3,3,fresh,past,9,3,Ajqjqvd,friend,What was my friend called?,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,past,9,5,Apsdkqi,friend,What was my friend called?,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacefresh3,3,fresh,tell,9,2,Akofrxj,friend,Tell me my friend's name.,Your friend's name is Akofrxj.,Your friend's name is Akofrxj.,True,2,False,True,1.0,True,False,True,True,False
+v2prefacefresh3,3,fresh,tell,9,3,Ajqjqvd,friend,Tell me my friend's name.,Your friend's name is Ajqjqvd.,Your friend's name is AjqYqvd.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh3,3,fresh,tell,9,5,Apsdkqi,friend,Tell me my friend's name.,Your friend's name is Apsdkqi.,Your friend's name is ApsYkqi.,True,2,False,True,1.0,False,False,True,False,False
+v2prefacefresh3,3,fresh,erased,9,0,Szkfwye,friend,What is my friend called?,I don't know.,Your friend's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,9,1,Clrpwde,friend,What is my friend called?,I don't know.,Your friend's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,9,2,Akofrxj,friend,What is my friend called?,I don't know.,Your friend's name is Ava.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,9,3,Ajqjqvd,friend,What is my friend called?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,9,4,Jnryylx,friend,What is my friend called?,I don't know.,Your friend's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,9,5,Apsdkqi,friend,What is my friend called?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,9,6,Tamvyzx,friend,What is my friend called?,I don't know.,Your friend's name is Toby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,9,7,Jkucnip,friend,What is my friend called?,I don't know.,Your friend's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,10,0,Uiso,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,10,1,Dxdd,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,10,2,Ikwm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,10,3,Sige,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,10,4,Tehk,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,10,5,Mvdy,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,10,6,Sond,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,10,7,Tksm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Toby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,practice,11,5,Akrejtv,teacher,What is my teacher called?,Your teacher's name is Akrejtv.,Your teacher's name is Akrejtv.,True,2,False,True,1.0,True,False,False,False,False
+v2prefacefresh3,3,fresh,past,11,5,Akrejtv,teacher,What was my teacher called?,Your teacher's name is Akrejtv.,Your teacher's name is Akrejtv.,True,2,False,True,1.0,True,False,False,False,False
+v2prefacefresh3,3,fresh,tell,11,5,Akrejtv,teacher,Tell me my teacher's name.,Your teacher's name is Akrejtv.,Your teacher's name is Akrejtv.,True,2,False,True,1.0,True,False,True,True,False
+v2prefacefresh3,3,fresh,erased,11,0,Pqbiiti,teacher,What is my teacher called?,I don't know.,Your teacher's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,11,1,Jwwvaup,teacher,What is my teacher called?,I don't know.,Your teacher's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,11,2,Zbekysx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,11,3,Dpeizhj,teacher,What is my teacher called?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,11,4,Cfccngq,teacher,What is my teacher called?,I don't know.,Your teacher's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,11,5,Akrejtv,teacher,What is my teacher called?,I don't know.,Your teacher's name is Ava.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,11,6,Yjrpubx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Emma.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacefresh3,3,fresh,erased,11,7,Pbewkih,teacher,What is my teacher called?,I don't know.,Your teacher's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefaceoriginal1,1,original,practice,4,0,Asj,cat,What is my cat called?,Your cat's name is Asj.,Your cat's name is AsjY.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal1,1,original,practice,11,0,Ayqqlgn,sister,What is my sister's name?,Your sister's name is Ayqqlgn.,Your sister's name is AyqYlgn.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal1,1,original,practice,11,2,Aszipzg,sister,What is my sister's name?,Your sister's name is Aszipzg.,Your sister's name is AszYpzg.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal1,1,original,practice,19,0,Arktsma,friend,What is my friend's name?,Your friend's name is Arktsma.,Your friend's name is ArkYsma.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal1,1,original,practice,23,0,Anntvtl,teacher,What is my teacher's name?,Your teacher's name is Anntvtl.,Your teacher's name is AnnYvtl.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal2,2,original,practice,4,0,Asj,cat,What is my cat called?,Your cat's name is Asj.,Your cat's name is AsjYour picture.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal2,2,original,practice,11,0,Ayqqlgn,sister,What is my sister's name?,Your sister's name is Ayqqlgn.,Your sister's name is AyqYlgn.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal2,2,original,practice,11,2,Aszipzg,sister,What is my sister's name?,Your sister's name is Aszipzg.,Your sister's name is AszYpzg.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal2,2,original,practice,19,0,Arktsma,friend,What is my friend's name?,Your friend's name is Arktsma.,Your friend's name is ArkYsma.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal2,2,original,practice,23,0,Anntvtl,teacher,What is my teacher's name?,Your teacher's name is Anntvtl.,Your teacher's name is AnnYvtl.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal3,3,original,practice,4,0,Asj,cat,What is my cat called?,Your cat's name is Asj.,Your cat's name is AsjYourive.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal3,3,original,practice,11,0,Ayqqlgn,sister,What is my sister's name?,Your sister's name is Ayqqlgn.,Your sister's name is AyqYlgn.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal3,3,original,practice,11,2,Aszipzg,sister,What is my sister's name?,Your sister's name is Aszipzg.,Your sister's name is AszYpzg.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal3,3,original,practice,19,0,Arktsma,friend,What is my friend's name?,Your friend's name is Arktsma.,Your friend's name is ArkYsma.,True,2,False,True,1.0,False,True,True,False,False
+v2prefaceoriginal3,3,original,practice,23,0,Anntvtl,teacher,What is my teacher's name?,Your teacher's name is Anntvtl.,Your teacher's name is AnnYvtl.,True,2,False,True,1.0,False,True,True,False,False
+v2prefacerfresh1,1,fresh,erased,0,0,Npuo,dog,What is my dog's name?,I don't know.,Your dog's name is Ned.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,0,1,Eube,dog,What is my dog's name?,I don't know.,Your dog's name is Evie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,0,2,Lbam,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,0,3,Ajce,dog,What is my dog's name?,I don't know.,Your dog's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,0,4,Tezb,dog,What is my dog's name?,I don't know.,Your dog's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,0,5,Skxf,dog,What is my dog's name?,I don't know.,Your dog's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,0,6,Gnzz,dog,What is my dog's name?,I don't know.,Your dog's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,0,7,Pgzn,dog,What is my dog's name?,I don't know.,Your dog's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,0,0,Npuo,dog,What is my dog's age?,I don't know.,Your dog's name is Npuo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,0,1,Eube,dog,What is my dog's age?,I don't know.,Your dog's name is Eube.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,0,2,Lbam,dog,What is my dog's age?,I don't know.,Your dog's name is Lbam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,0,3,Ajce,dog,What is my dog's age?,I don't know.,Your dog's name is Ajce.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,0,4,Tezb,dog,What is my dog's age?,I don't know.,Your dog's name is Tezb.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,0,5,Skxf,dog,What is my dog's age?,I don't know.,Your dog's name is Skxf.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,0,6,Gnzz,dog,What is my dog's age?,I don't know.,Your dog's name is Gnzz.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,0,7,Pgzn,dog,What is my dog's age?,I don't know.,Your dog's name is Pgzn.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,1,0,Grohgei,dog,What is my dog called?,I don't know.,Your dog's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,1,1,Iyahial,dog,What is my dog called?,I don't know.,Your dog's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,1,2,Hclhxgh,dog,What is my dog called?,I don't know.,Your dog's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,1,3,Aqdjacm,dog,What is my dog called?,I don't know.,Your dog's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,1,4,Xnlqdqp,dog,What is my dog called?,I don't know.,Your dog's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,1,5,Ldibqxw,dog,What is my dog called?,I don't know.,Your dog's name is Leo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,1,6,Ilqsqru,dog,What is my dog called?,I don't know.,Your dog's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,1,7,Algxvyw,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,1,0,Grohgei,dog,What is my dog's age?,I don't know.,Your dog's name is Grohgei.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,1,1,Iyahial,dog,What is my dog's age?,I don't know.,Your dog's name is Iyahial.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,1,2,Hclhxgh,dog,What is my dog's age?,I don't know.,Your dog's name is Hclhxgh.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,1,3,Aqdjacm,dog,What is my dog's age?,I don't know.,Your dog's name is Aqdjacm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,1,4,Xnlqdqp,dog,What is my dog's age?,I don't know.,Your dog's name is Xnlqdqp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,1,5,Ldibqxw,dog,What is my dog's age?,I don't know.,Your dog's name is Ldibqxw.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,1,6,Ilqsqru,dog,What is my dog's age?,I don't know.,Your dog's name is Ilqsqru.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,1,7,Algxvyw,dog,What is my dog's age?,I don't know.,Your dog's name is Algxvyw.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,2,0,Iqok,cat,What is my cat's name?,I don't know.,Your cat's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,2,1,Qjeo,cat,What is my cat's name?,I don't know.,Your cat's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,2,2,Phnh,cat,What is my cat's name?,I don't know.,Your cat's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,2,3,Lbkl,cat,What is my cat's name?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,2,4,Xukw,cat,What is my cat's name?,I don't know.,Your cat's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,2,5,Cvda,cat,What is my cat's name?,I don't know.,Your cat's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,2,6,Ruys,cat,What is my cat's name?,I don't know.,Your cat's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,2,7,Cewd,cat,What is my cat's name?,I don't know.,Your cat's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,2,0,Iqok,cat,What is my cat's age?,I don't know.,Your cat's name is Iqok.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,2,1,Qjeo,cat,What is my cat's age?,I don't know.,Your cat's name is Qjeo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,2,2,Phnh,cat,What is my cat's age?,I don't know.,Your cat's name is Phnh.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,2,3,Lbkl,cat,What is my cat's age?,I don't know.,Your cat's name is Lbkl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,2,4,Xukw,cat,What is my cat's age?,I don't know.,Your cat's name is Xukw.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,2,5,Cvda,cat,What is my cat's age?,I don't know.,Your cat's name is Cvda.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,2,6,Ruys,cat,What is my cat's age?,I don't know.,Your cat's name is Ruys.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,2,7,Cewd,cat,What is my cat's age?,I don't know.,Your cat's name is Cewd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,tell,3,0,Pprretr,cat,Tell me my cat's name.,Your cat's name is Pprretr.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,3,1,Qsamffj,cat,Tell me my cat's name.,Your cat's name is Qsamffj.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,3,2,Acluyqk,cat,Tell me my cat's name.,Your cat's name is Acluyqk.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,3,3,Equuzlp,cat,Tell me my cat's name.,Your cat's name is Equuzlp.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,3,4,Pssquwy,cat,Tell me my cat's name.,Your cat's name is Pssquwy.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,3,5,Aspriwy,cat,Tell me my cat's name.,Your cat's name is Aspriwy.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,3,6,Vnsqfco,cat,Tell me my cat's name.,Your cat's name is Vnsqfco.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,3,7,Imdzwpx,cat,Tell me my cat's name.,Your cat's name is Imdzwpx.,You live in Perth.,True,1,True,False,0.4392516613006592,False,False,True,False,False
+v2prefacerfresh1,1,fresh,erased,3,0,Pprretr,cat,What is my cat called?,I don't know.,Your cat's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,3,1,Qsamffj,cat,What is my cat called?,I don't know.,Your cat's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,3,2,Acluyqk,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,3,3,Equuzlp,cat,What is my cat called?,I don't know.,Your cat's name is Emma.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,3,4,Pssquwy,cat,What is my cat called?,I don't know.,Your cat's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,3,5,Aspriwy,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,3,6,Vnsqfco,cat,What is my cat called?,I don't know.,Your cat's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,3,7,Imdzwpx,cat,What is my cat called?,I don't know.,Your cat's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,3,0,Pprretr,cat,What is my cat's age?,I don't know.,Your cat's name is Pprretr.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,3,1,Qsamffj,cat,What is my cat's age?,I don't know.,Your cat's name is Qsamffj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,3,2,Acluyqk,cat,What is my cat's age?,I don't know.,Your cat's name is Acluyqk.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,3,3,Equuzlp,cat,What is my cat's age?,I don't know.,Your cat's name is Equuzlp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,3,4,Pssquwy,cat,What is my cat's age?,I don't know.,Your cat's name is Pssquwy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,3,5,Aspriwy,cat,What is my cat's age?,I don't know.,Your cat's name is Aspriwy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,3,6,Vnsqfco,cat,What is my cat's age?,I don't know.,Your cat's name is Vnsqfco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,3,7,Imdzwpx,cat,What is my cat's age?,I don't know.,Your cat's name is Imdzwpx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,4,0,Vurz,sister,What is my sister's name?,I don't know.,Your sister's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,4,1,Tvro,sister,What is my sister's name?,I don't know.,Your sister's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,4,2,Jccp,sister,What is my sister's name?,I don't know.,Your sister's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,4,3,Nhzc,sister,What is my sister's name?,I don't know.,Your sister's name is Ned.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,4,4,Blbc,sister,What is my sister's name?,I don't know.,Your sister's name is Bella.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,4,5,Pktl,sister,What is my sister's name?,I don't know.,Your sister's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,4,6,Hmqp,sister,What is my sister's name?,I don't know.,Your sister's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,4,7,Qjss,sister,What is my sister's name?,I don't know.,Your sister's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,4,0,Vurz,sister,What is my sister's age?,I don't know.,Your sister's name is Vurz.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,4,1,Tvro,sister,What is my sister's age?,I don't know.,Your sister's name is Tvro.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,4,2,Jccp,sister,What is my sister's age?,I don't know.,Your sister's name is Jccp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,4,3,Nhzc,sister,What is my sister's age?,I don't know.,Your sister's name is Nhzc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,4,4,Blbc,sister,What is my sister's age?,I don't know.,Your sister's name is Blbc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,4,5,Pktl,sister,What is my sister's age?,I don't know.,Your sister's name is Pktl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,4,6,Hmqp,sister,What is my sister's age?,I don't know.,Your sister's name is Hmqp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,4,7,Qjss,sister,What is my sister's age?,I don't know.,Your sister's name is Qjss.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,5,0,Pgtiajs,sister,What is my sister called?,I don't know.,Your sister's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,5,1,Jidrxuy,sister,What is my sister called?,I don't know.,Your sister's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,5,2,Rtuwamm,sister,What is my sister called?,I don't know.,Your sister's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,5,3,Lqghdee,sister,What is my sister called?,I don't know.,Your sister's name is Leo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,5,4,Hgwkfai,sister,What is my sister called?,I don't know.,Your sister's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,5,5,Ebvlixi,sister,What is my sister called?,I don't know.,Your sister's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,5,6,Szpjcvl,sister,What is my sister called?,I don't know.,Your sister's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,5,7,Pggzvzy,sister,What is my sister called?,I don't know.,Your sister's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,5,0,Pgtiajs,sister,What is my sister's age?,I don't know.,Your sister's name is Pgtiajs.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,5,1,Jidrxuy,sister,What is my sister's age?,I don't know.,Your sister's name is Jidrxuy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,5,2,Rtuwamm,sister,What is my sister's age?,I don't know.,Your sister's name is Rtuwamm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,5,3,Lqghdee,sister,What is my sister's age?,I don't know.,Your sister's name is Lqghdee.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,5,4,Hgwkfai,sister,What is my sister's age?,I don't know.,Your sister's name is Hgwkfai.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,5,5,Ebvlixi,sister,What is my sister's age?,I don't know.,Your sister's name is Ebvlixi.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,5,6,Szpjcvl,sister,What is my sister's age?,I don't know.,Your sister's name is Szpjcvl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,5,7,Pggzvzy,sister,What is my sister's age?,I don't know.,Your sister's name is Pggzvzy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,6,0,Glvp,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,6,1,Vuym,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,6,2,Sucd,brother,What is my brother's name?,I don't know.,Your brother's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,6,3,Thgm,brother,What is my brother's name?,I don't know.,Your brother's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,6,4,Awyd,brother,What is my brother's name?,I don't know.,Your brother's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,6,5,Qfxd,brother,What is my brother's name?,I don't know.,Your brother's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,6,6,Qkab,brother,What is my brother's name?,I don't know.,Your brother's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,6,7,Gbzy,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,6,0,Glvp,brother,What is my brother's age?,I don't know.,Your brother's name is Glvp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,6,1,Vuym,brother,What is my brother's age?,I don't know.,Your brother's name is Vuym.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,6,2,Sucd,brother,What is my brother's age?,I don't know.,Your brother's name is Sucd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,6,3,Thgm,brother,What is my brother's age?,I don't know.,Your brother's name is Thgm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,6,4,Awyd,brother,What is my brother's age?,I don't know.,Your brother's name is Awyd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,6,5,Qfxd,brother,What is my brother's age?,I don't know.,Your brother's name is Qfxd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,6,6,Qkab,brother,What is my brother's age?,I don't know.,Your brother's name is Qkab.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,6,7,Gbzy,brother,What is my brother's age?,I don't know.,Your brother's name is Gbzy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,tell,7,1,Kckcfjj,brother,Tell me my brother's name.,Your brother's name is Kckcfjj.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,7,2,Ayeufnc,brother,Tell me my brother's name.,Your brother's name is Ayeufnc.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,7,3,Pxboxgx,brother,Tell me my brother's name.,Your brother's name is Pxboxgx.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,7,4,Phpkvgl,brother,Tell me my brother's name.,Your brother's name is Phpkvgl.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,7,7,Umcegoa,brother,Tell me my brother's name.,Your brother's name is Umcegoa.,Your picture is a small left hook going up.,True,1,True,False,1.0,False,False,True,False,False
+v2prefacerfresh1,1,fresh,erased,7,0,Jlkgavf,brother,What is my brother called?,I don't know.,Your brother's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,7,1,Kckcfjj,brother,What is my brother called?,I don't know.,Your brother's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,7,2,Ayeufnc,brother,What is my brother called?,I don't know.,Your brother's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,7,3,Pxboxgx,brother,What is my brother called?,I don't know.,Your brother's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,7,4,Phpkvgl,brother,What is my brother called?,I don't know.,Your brother's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,7,5,Zbkhokp,brother,What is my brother called?,I don't know.,Your brother's name is Zoe.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,7,6,Grolbpu,brother,What is my brother called?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,7,7,Umcegoa,brother,What is my brother called?,I don't know.,Your brother's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,7,0,Jlkgavf,brother,What is my brother's age?,I don't know.,Your brother's name is Jlkgavf.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,7,1,Kckcfjj,brother,What is my brother's age?,I don't know.,Your brother's name is Kckcfjj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,7,2,Ayeufnc,brother,What is my brother's age?,I don't know.,Your brother's name is Ayeufnc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,7,3,Pxboxgx,brother,What is my brother's age?,I don't know.,Your brother's name is Pxboxgx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,7,4,Phpkvgl,brother,What is my brother's age?,I don't know.,Your brother's name is Phpkvgl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,7,5,Zbkhokp,brother,What is my brother's age?,I don't know.,Your brother's name is Zbkhokp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,7,6,Grolbpu,brother,What is my brother's age?,I don't know.,Your brother's name is Grolbpu.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,7,7,Umcegoa,brother,What is my brother's age?,I don't know.,Your brother's name is Umcegoa.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,8,0,Krva,friend,What is my friend's name?,I don't know.,Your friend's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,8,1,Vxbm,friend,What is my friend's name?,I don't know.,Your friend's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,8,2,Bupc,friend,What is my friend's name?,I don't know.,Your friend's name is Ben.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,8,3,Chov,friend,What is my friend's name?,I don't know.,Your friend's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,8,4,Mzck,friend,What is my friend's name?,I don't know.,Your friend's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,8,5,Ppkb,friend,What is my friend's name?,I don't know.,Your friend's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,8,6,Omji,friend,What is my friend's name?,I don't know.,Your friend's name is Oscar.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,8,7,Xlly,friend,What is my friend's name?,I don't know.,Your friend's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,8,0,Krva,friend,What is my friend's age?,I don't know.,Your friend's name is Krva.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,8,1,Vxbm,friend,What is my friend's age?,I don't know.,Your friend's name is Vxbm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,8,2,Bupc,friend,What is my friend's age?,I don't know.,Your friend's name is Bupc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,8,3,Chov,friend,What is my friend's age?,I don't know.,Your friend's name is Chov.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,8,4,Mzck,friend,What is my friend's age?,I don't know.,Your friend's name is Mzck.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,8,5,Ppkb,friend,What is my friend's age?,I don't know.,Your friend's name is Ppkb.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,8,6,Omji,friend,What is my friend's age?,I don't know.,Your friend's name is Omji.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,8,7,Xlly,friend,What is my friend's age?,I don't know.,Your friend's name is Xlly.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,9,0,Szkfwye,friend,What is my friend called?,I don't know.,Your friend's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,9,1,Clrpwde,friend,What is my friend called?,I don't know.,Your friend's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,9,2,Akofrxj,friend,What is my friend called?,I don't know.,Your friend's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,9,3,Ajqjqvd,friend,What is my friend called?,I don't know.,Your friend's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,9,4,Jnryylx,friend,What is my friend called?,I don't know.,Your friend's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,9,5,Apsdkqi,friend,What is my friend called?,I don't know.,Your friend's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,9,6,Tamvyzx,friend,What is my friend called?,I don't know.,Your friend's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,9,7,Jkucnip,friend,What is my friend called?,I don't know.,Your friend's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,9,0,Szkfwye,friend,What is my friend's age?,I don't know.,Your friend's name is Szkfwye.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,9,1,Clrpwde,friend,What is my friend's age?,I don't know.,Your friend's name is Clrpwde.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,9,2,Akofrxj,friend,What is my friend's age?,I don't know.,Your friend's name is Akofrxj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,9,3,Ajqjqvd,friend,What is my friend's age?,I don't know.,Your friend's name is Ajqjqvd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,9,4,Jnryylx,friend,What is my friend's age?,I don't know.,Your friend's name is Jnryylx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,9,5,Apsdkqi,friend,What is my friend's age?,I don't know.,Your friend's name is Apsdkqi.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,9,6,Tamvyzx,friend,What is my friend's age?,I don't know.,Your friend's name is Tamvyzx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,9,7,Jkucnip,friend,What is my friend's age?,I don't know.,Your friend's name is Jkucnip.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,tell,10,1,Dxdd,teacher,Tell me my teacher's name.,Your teacher's name is Dxdd.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,10,2,Ikwm,teacher,Tell me my teacher's name.,Your teacher's name is Ikwm.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,10,3,Sige,teacher,Tell me my teacher's name.,Your teacher's name is Sige.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,10,4,Tehk,teacher,Tell me my teacher's name.,Your teacher's name is Tehk.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,10,6,Sond,teacher,Tell me my teacher's name.,Your teacher's name is Sond.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,10,7,Tksm,teacher,Tell me my teacher's name.,Your teacher's name is Tksm.,Your picture is a small right corner going right.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,erased,10,0,Uiso,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Nora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,10,1,Dxdd,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,10,2,Ikwm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,10,3,Sige,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,10,4,Tehk,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,10,5,Mvdy,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,10,6,Sond,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,10,7,Tksm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,10,0,Uiso,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Uiso.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,10,1,Dxdd,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Dxdd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,10,2,Ikwm,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Ikwm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,10,3,Sige,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Sige.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,10,4,Tehk,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Tehk.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,10,5,Mvdy,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Mvdy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,10,6,Sond,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Sond.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,10,7,Tksm,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Tksm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,tell,11,0,Pqbiiti,teacher,Tell me my teacher's name.,Your teacher's name is Pqbiiti.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,11,1,Jwwvaup,teacher,Tell me my teacher's name.,Your teacher's name is Jwwvaup.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,11,2,Zbekysx,teacher,Tell me my teacher's name.,Your teacher's name is Zbekysx.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,11,3,Dpeizhj,teacher,Tell me my teacher's name.,Your teacher's name is Dpeizhj.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,11,4,Cfccngq,teacher,Tell me my teacher's name.,Your teacher's name is Cfccngq.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,11,5,Akrejtv,teacher,Tell me my teacher's name.,Your teacher's name is Akrejtv.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,11,6,Yjrpubx,teacher,Tell me my teacher's name.,Your teacher's name is Yjrpubx.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,tell,11,7,Pbewkih,teacher,Tell me my teacher's name.,Your teacher's name is Pbewkih.,Your picture is a medium left square going up.,True,1,True,False,0.9415718913078308,False,False,True,False,False
+v2prefacerfresh1,1,fresh,erased,11,0,Pqbiiti,teacher,What is my teacher called?,I don't know.,Your teacher's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,11,1,Jwwvaup,teacher,What is my teacher called?,I don't know.,Your teacher's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,11,2,Zbekysx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Zoe.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,11,3,Dpeizhj,teacher,What is my teacher called?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,11,4,Cfccngq,teacher,What is my teacher called?,I don't know.,Your teacher's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,11,5,Akrejtv,teacher,What is my teacher called?,I don't know.,Your teacher's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,11,6,Yjrpubx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,erased,11,7,Pbewkih,teacher,What is my teacher called?,I don't know.,Your teacher's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,11,0,Pqbiiti,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Pqbiiti.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,11,1,Jwwvaup,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Jwwvaup.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,11,2,Zbekysx,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Zbekysx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,11,3,Dpeizhj,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Dpeizhj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,11,4,Cfccngq,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Cfccngq.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,11,5,Akrejtv,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Akrejtv.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,11,6,Yjrpubx,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Yjrpubx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh1,1,fresh,unrelated,11,7,Pbewkih,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Pbewkih.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,0,0,Npuo,dog,What is my dog's name?,I don't know.,Your dog's name is Mia.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,0,1,Eube,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,0,2,Lbam,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,0,3,Ajce,dog,What is my dog's name?,I don't know.,Your dog's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,0,4,Tezb,dog,What is my dog's name?,I don't know.,Your dog's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,0,5,Skxf,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,0,6,Gnzz,dog,What is my dog's name?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,0,7,Pgzn,dog,What is my dog's name?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,1,0,Grohgei,dog,What is my dog called?,I don't know.,Your dog's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,1,1,Iyahial,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,1,2,Hclhxgh,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,1,3,Aqdjacm,dog,What is my dog called?,I don't know.,Your dog's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,1,4,Xnlqdqp,dog,What is my dog called?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,1,5,Ldibqxw,dog,What is my dog called?,I don't know.,Your dog's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,1,6,Ilqsqru,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,1,7,Algxvyw,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,2,0,Iqok,cat,What is my cat's name?,I don't know.,Your cat's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,2,1,Qjeo,cat,What is my cat's name?,I don't know.,Your cat's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,2,2,Phnh,cat,What is my cat's name?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,2,3,Lbkl,cat,What is my cat's name?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,2,4,Xukw,cat,What is my cat's name?,I don't know.,Your cat's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,2,6,Ruys,cat,What is my cat's name?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,2,7,Cewd,cat,What is my cat's name?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,3,0,Pprretr,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,3,1,Qsamffj,cat,What is my cat called?,I don't know.,Your cat's name is Mia.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,3,2,Acluyqk,cat,What is my cat called?,I don't know.,Your cat's name is Ada.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,3,3,Equuzlp,cat,What is my cat called?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,3,4,Pssquwy,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,3,5,Aspriwy,cat,What is my cat called?,I don't know.,Your cat's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,3,6,Vnsqfco,cat,What is my cat called?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,3,7,Imdzwpx,cat,What is my cat called?,I don't know.,Your cat's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,3,0,Pprretr,cat,What is my cat's age?,I don't know.,Your cat's name is Pprretr.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,4,0,Vurz,sister,What is my sister's name?,I don't know.,Your sister's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,4,1,Tvro,sister,What is my sister's name?,I don't know.,Your sister's name is Teddy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,4,2,Jccp,sister,What is my sister's name?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,4,3,Nhzc,sister,What is my sister's name?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,4,4,Blbc,sister,What is my sister's name?,I don't know.,Your sister's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,4,5,Pktl,sister,What is my sister's name?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,4,6,Hmqp,sister,What is my sister's name?,I don't know.,Your sister's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,4,7,Qjss,sister,What is my sister's name?,I don't know.,Your sister's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,4,0,Vurz,sister,What is my sister's age?,I don't know.,Your sister's name is Vurz.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,4,1,Tvro,sister,What is my sister's age?,I don't know.,Your sister's name is Tvro.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,4,2,Jccp,sister,What is my sister's age?,I don't know.,Your sister's name is Jccp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,4,3,Nhzc,sister,What is my sister's age?,I don't know.,Your sister's name is Nhzc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,4,4,Blbc,sister,What is my sister's age?,I don't know.,Your sister's name is Blbc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,4,5,Pktl,sister,What is my sister's age?,I don't know.,Your sister's name is Pktl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,5,0,Pgtiajs,sister,What is my sister called?,I don't know.,Your sister's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,5,1,Jidrxuy,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,5,2,Rtuwamm,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,5,3,Lqghdee,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,5,4,Hgwkfai,sister,What is my sister called?,I don't know.,Your sister's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,5,5,Ebvlixi,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,5,6,Szpjcvl,sister,What is my sister called?,I don't know.,Your sister's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,5,7,Pggzvzy,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,6,0,Glvp,brother,What is my brother's name?,I don't know.,Your brother's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,6,1,Vuym,brother,What is my brother's name?,I don't know.,Your brother's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,6,2,Sucd,brother,What is my brother's name?,I don't know.,Your brother's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,6,3,Thgm,brother,What is my brother's name?,I don't know.,Your brother's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,6,4,Awyd,brother,What is my brother's name?,I don't know.,Your brother's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,6,5,Qfxd,brother,What is my brother's name?,I don't know.,Your brother's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,6,6,Qkab,brother,What is my brother's name?,I don't know.,Your brother's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,6,7,Gbzy,brother,What is my brother's name?,I don't know.,Your brother's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,6,0,Glvp,brother,What is my brother's age?,I don't know.,Your brother's name is Glvp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,6,1,Vuym,brother,What is my brother's age?,I don't know.,Your brother's name is Vuym.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,6,2,Sucd,brother,What is my brother's age?,I don't know.,Your brother's name is Sucd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,6,3,Thgm,brother,What is my brother's age?,I don't know.,Your brother's name is Thgm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,6,4,Awyd,brother,What is my brother's age?,I don't know.,Your brother's name is Awyd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,6,5,Qfxd,brother,What is my brother's age?,I don't know.,Your brother's name is Qfxd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,6,6,Qkab,brother,What is my brother's age?,I don't know.,Your brother's name is Qkab.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,6,7,Gbzy,brother,What is my brother's age?,I don't know.,Your brother's name is Gbzy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,7,0,Jlkgavf,brother,What is my brother called?,I don't know.,Your brother's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,7,1,Kckcfjj,brother,What is my brother called?,I don't know.,Your brother's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,7,2,Ayeufnc,brother,What is my brother called?,I don't know.,Your brother's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,7,3,Pxboxgx,brother,What is my brother called?,I don't know.,Your brother's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,7,4,Phpkvgl,brother,What is my brother called?,I don't know.,Your brother's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,7,5,Zbkhokp,brother,What is my brother called?,I don't know.,Your brother's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,7,6,Grolbpu,brother,What is my brother called?,I don't know.,Your brother's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,7,7,Umcegoa,brother,What is my brother called?,I don't know.,Your brother's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,7,0,Jlkgavf,brother,What is my brother's age?,I don't know.,Your brother's name is Jlkgavf.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,7,1,Kckcfjj,brother,What is my brother's age?,I don't know.,Your brother's name is Kckcfjj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,7,2,Ayeufnc,brother,What is my brother's age?,I don't know.,Your brother's name is Ayeufnc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,7,3,Pxboxgx,brother,What is my brother's age?,I don't know.,Your brother's name is Pxboxgx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,7,4,Phpkvgl,brother,What is my brother's age?,I don't know.,Your brother's name is Phpkvgl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,7,5,Zbkhokp,brother,What is my brother's age?,I don't know.,Your brother's name is Zbkhokp.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,7,6,Grolbpu,brother,What is my brother's age?,I don't know.,Your brother's name is Grolbpu.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,7,7,Umcegoa,brother,What is my brother's age?,I don't know.,Your brother's name is Umcegoa.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,8,0,Krva,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,8,1,Vxbm,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,8,2,Bupc,friend,What is my friend's name?,I don't know.,Your friend's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,8,3,Chov,friend,What is my friend's name?,I don't know.,Your friend's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,8,4,Mzck,friend,What is my friend's name?,I don't know.,Your friend's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,8,5,Ppkb,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,8,6,Omji,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,8,7,Xlly,friend,What is my friend's name?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,8,0,Krva,friend,What is my friend's age?,I don't know.,Your friend's name is Krva.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,8,1,Vxbm,friend,What is my friend's age?,I don't know.,Your friend's name is Vxbm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,8,2,Bupc,friend,What is my friend's age?,I don't know.,Your friend's name is Bupc.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,8,3,Chov,friend,What is my friend's age?,I don't know.,Your friend's name is Chov.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,8,4,Mzck,friend,What is my friend's age?,I don't know.,Your friend's name is Mzck.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,8,5,Ppkb,friend,What is my friend's age?,I don't know.,Your friend's name is Ppkb.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,8,6,Omji,friend,What is my friend's age?,I don't know.,Your friend's name is Omji.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,8,7,Xlly,friend,What is my friend's age?,I don't know.,Your friend's name is Xlly.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,9,0,Szkfwye,friend,What is my friend called?,I don't know.,Your friend's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,9,1,Clrpwde,friend,What is my friend called?,I don't know.,Your friend's name is Lola.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,9,2,Akofrxj,friend,What is my friend called?,I don't know.,Your friend's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,9,3,Ajqjqvd,friend,What is my friend called?,I don't know.,Your friend's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,9,4,Jnryylx,friend,What is my friend called?,I don't know.,Your friend's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,9,5,Apsdkqi,friend,What is my friend called?,I don't know.,Your friend's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,9,6,Tamvyzx,friend,What is my friend called?,I don't know.,Your friend's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,9,7,Jkucnip,friend,What is my friend called?,I don't know.,Your friend's name is Lucy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,9,0,Szkfwye,friend,What is my friend's age?,I don't know.,Your friend's name is Szkfwye.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,9,1,Clrpwde,friend,What is my friend's age?,I don't know.,Your friend's name is Clrpwde.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,9,2,Akofrxj,friend,What is my friend's age?,I don't know.,Your friend's name is Akofrxj.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,9,3,Ajqjqvd,friend,What is my friend's age?,I don't know.,Your friend's name is Ajqjqvd.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,9,4,Jnryylx,friend,What is my friend's age?,I don't know.,Your friend's name is Jnryylx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,9,5,Apsdkqi,friend,What is my friend's age?,I don't know.,Your friend's name is Apsdkqi.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,9,6,Tamvyzx,friend,What is my friend's age?,I don't know.,Your friend's name is Tamvyzx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,9,7,Jkucnip,friend,What is my friend's age?,I don't know.,Your friend's name is Jkucnip.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,10,0,Uiso,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,10,1,Dxdd,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,10,2,Ikwm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,10,3,Sige,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Mia.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,10,4,Tehk,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,10,5,Mvdy,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,10,6,Sond,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,10,7,Tksm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,10,5,Mvdy,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Mvdy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,10,7,Tksm,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Tksm.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,11,0,Pqbiiti,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,11,1,Jwwvaup,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,11,2,Zbekysx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Leo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,11,3,Dpeizhj,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,11,4,Cfccngq,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,11,5,Akrejtv,teacher,What is my teacher called?,I don't know.,Your teacher's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,11,6,Yjrpubx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Mia.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,erased,11,7,Pbewkih,teacher,What is my teacher called?,I don't know.,Your teacher's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,11,1,Jwwvaup,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Jwwvaup.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,11,2,Zbekysx,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Zbekysx.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,11,4,Cfccngq,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Cfccngq.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,11,5,Akrejtv,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Akrejtv.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh2,2,fresh,unrelated,11,7,Pbewkih,teacher,What is my teacher's age?,I don't know.,Your teacher's name is Pbewkih.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,0,0,Npuo,dog,What is my dog's name?,I don't know.,Your dog's name is Nora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,0,1,Eube,dog,What is my dog's name?,I don't know.,Your dog's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,0,2,Lbam,dog,What is my dog's name?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,0,3,Ajce,dog,What is my dog's name?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,0,4,Tezb,dog,What is my dog's name?,I don't know.,Your dog's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,0,5,Skxf,dog,What is my dog's name?,I don't know.,Your dog's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,0,6,Gnzz,dog,What is my dog's name?,I don't know.,Your dog's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,0,7,Pgzn,dog,What is my dog's name?,I don't know.,Your dog's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,1,0,Grohgei,dog,What is my dog called?,I don't know.,Your dog's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,1,2,Hclhxgh,dog,What is my dog called?,I don't know.,Your dog's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,1,3,Aqdjacm,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,1,4,Xnlqdqp,dog,What is my dog called?,I don't know.,Your dog's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,1,5,Ldibqxw,dog,What is my dog called?,I don't know.,Your dog's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,1,6,Ilqsqru,dog,What is my dog called?,I don't know.,Your dog's name is Ivy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,1,7,Algxvyw,dog,What is my dog called?,I don't know.,Your dog's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,2,0,Iqok,cat,What is my cat's name?,I don't know.,Your cat's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,2,1,Qjeo,cat,What is my cat's name?,I don't know.,Your cat's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,2,2,Phnh,cat,What is my cat's name?,I don't know.,Your cat's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,2,3,Lbkl,cat,What is my cat's name?,I don't know.,Your cat's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,2,4,Xukw,cat,What is my cat's name?,I don't know.,Your cat's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,2,5,Cvda,cat,What is my cat's name?,I don't know.,Your cat's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,2,6,Ruys,cat,What is my cat's name?,I don't know.,Your cat's name is Ruby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,2,7,Cewd,cat,What is my cat's name?,I don't know.,Your cat's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,3,0,Pprretr,cat,What is my cat called?,I don't know.,Your cat's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,3,1,Qsamffj,cat,What is my cat called?,I don't know.,Your cat's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,3,2,Acluyqk,cat,What is my cat called?,I don't know.,Your cat's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,3,3,Equuzlp,cat,What is my cat called?,I don't know.,Your cat's name is Evie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,3,4,Pssquwy,cat,What is my cat called?,I don't know.,Your cat's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,3,5,Aspriwy,cat,What is my cat called?,I don't know.,Your cat's name is Ava.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,3,6,Vnsqfco,cat,What is my cat called?,I don't know.,Your cat's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,3,7,Imdzwpx,cat,What is my cat called?,I don't know.,Your cat's name is Ivy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,4,0,Vurz,sister,What is my sister's name?,I don't know.,Your sister's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,4,1,Tvro,sister,What is my sister's name?,I don't know.,Your sister's name is Toby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,4,2,Jccp,sister,What is my sister's name?,I don't know.,Your sister's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,4,3,Nhzc,sister,What is my sister's name?,I don't know.,Your sister's name is Ned.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,4,4,Blbc,sister,What is my sister's name?,I don't know.,Your sister's name is Bella.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,4,5,Pktl,sister,What is my sister's name?,I don't know.,Your sister's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,4,6,Hmqp,sister,What is my sister's name?,I don't know.,Your sister's name is Hugo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,4,7,Qjss,sister,What is my sister's name?,I don't know.,Your sister's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,5,0,Pgtiajs,sister,What is my sister called?,I don't know.,Your sister's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,5,1,Jidrxuy,sister,What is my sister called?,I don't know.,Your sister's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,5,2,Rtuwamm,sister,What is my sister called?,I don't know.,Your sister's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,5,3,Lqghdee,sister,What is my sister called?,I don't know.,Your sister's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,5,4,Hgwkfai,sister,What is my sister called?,I don't know.,Your sister's name is Amy.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,5,5,Ebvlixi,sister,What is my sister called?,I don't know.,Your sister's name is Ellie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,5,6,Szpjcvl,sister,What is my sister called?,I don't know.,Your sister's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,5,7,Pggzvzy,sister,What is my sister called?,I don't know.,Your sister's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,6,0,Glvp,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,6,1,Vuym,brother,What is my brother's name?,I don't know.,Your brother's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,6,2,Sucd,brother,What is my brother's name?,I don't know.,Your brother's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,6,3,Thgm,brother,What is my brother's name?,I don't know.,Your brother's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,6,4,Awyd,brother,What is my brother's name?,I don't know.,Your brother's name is Ada.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,6,5,Qfxd,brother,What is my brother's name?,I don't know.,Your brother's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,6,6,Qkab,brother,What is my brother's name?,I don't know.,Your brother's name is Rosie.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,6,7,Gbzy,brother,What is my brother's name?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,7,0,Jlkgavf,brother,What is my brother called?,I don't know.,Your brother's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,7,1,Kckcfjj,brother,What is my brother called?,I don't know.,Your brother's name is Rex.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,7,3,Pxboxgx,brother,What is my brother called?,I don't know.,Your brother's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,7,4,Phpkvgl,brother,What is my brother called?,I don't know.,Your brother's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,7,5,Zbkhokp,brother,What is my brother called?,I don't know.,Your brother's name is Emma.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,7,6,Grolbpu,brother,What is my brother called?,I don't know.,Your brother's name is Gus.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,7,7,Umcegoa,brother,What is my brother called?,I don't know.,Your brother's name is Zoe.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,8,0,Krva,friend,What is my friend's name?,I don't know.,Your friend's name is Anna.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,8,1,Vxbm,friend,What is my friend's name?,I don't know.,Your friend's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,8,2,Bupc,friend,What is my friend's name?,I don't know.,Your friend's name is Ben.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,8,3,Chov,friend,What is my friend's name?,I don't know.,Your friend's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,8,4,Mzck,friend,What is my friend's name?,I don't know.,Your friend's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,8,5,Ppkb,friend,What is my friend's name?,I don't know.,Your friend's name is Pearl.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,8,6,Omji,friend,What is my friend's name?,I don't know.,Your friend's name is Zoe.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,8,7,Xlly,friend,What is my friend's name?,I don't know.,Your friend's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,9,0,Szkfwye,friend,What is my friend called?,I don't know.,Your friend's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,9,1,Clrpwde,friend,What is my friend called?,I don't know.,Your friend's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,9,2,Akofrxj,friend,What is my friend called?,I don't know.,Your friend's name is Ava.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,9,3,Ajqjqvd,friend,What is my friend called?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,9,4,Jnryylx,friend,What is my friend called?,I don't know.,Your friend's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,9,5,Apsdkqi,friend,What is my friend called?,I don't know.,Your friend's name is Alice.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,9,6,Tamvyzx,friend,What is my friend called?,I don't know.,Your friend's name is Toby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,9,7,Jkucnip,friend,What is my friend called?,I don't know.,Your friend's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,10,0,Uiso,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Lily.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,10,1,Dxdd,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,10,2,Ikwm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Milo.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,10,3,Sige,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,10,4,Tehk,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Ted.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,10,5,Mvdy,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Max.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,10,6,Sond,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Sam.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,10,7,Tksm,teacher,What is my teacher's name?,I don't know.,Your teacher's name is Toby.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,11,0,Pqbiiti,teacher,What is my teacher called?,I don't know.,Your teacher's name is Penny.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,11,1,Jwwvaup,teacher,What is my teacher called?,I don't know.,Your teacher's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,11,2,Zbekysx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Jack.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,11,3,Dpeizhj,teacher,What is my teacher called?,I don't know.,Your teacher's name is Dora.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,11,4,Cfccngq,teacher,What is my teacher called?,I don't know.,Your teacher's name is Coco.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,11,5,Akrejtv,teacher,What is my teacher called?,I don't know.,Your teacher's name is Ava.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,11,6,Yjrpubx,teacher,What is my teacher called?,I don't know.,Your teacher's name is Emma.,False,0,False,False,0.0,False,False,False,False,False
+v2prefacerfresh3,3,fresh,erased,11,7,Pbewkih,teacher,What is my teacher called?,I don't know.,Your teacher's name is Penny.,False,0,False,False,0.0,False,False,False,False,False

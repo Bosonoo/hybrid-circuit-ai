@@ -24,6 +24,7 @@ from hue_test import combine
 import hue_world
 from mail_test import absent,grade
 from round_trip import RoundTrip
+from folio import Folio,inherited
 import round_ui
 import canvas_life as wide
 import canvas_scene as desktop
@@ -160,11 +161,13 @@ def resolve(net,device,layouts,origin,previous,meta,arm,follow=None):
 @torch.no_grad()
 def run(a):
     net,d=assembly.load(a.checkpoint,a.device)
-    assert type(net) is RoundTrip and not net.mute_mail
+    assert not net.mute_mail
     stage=d["config"]["stage"].removeprefix("rehearse_")
-    assert stage=="roundtrip"
+    assert type(net) is {"roundtrip":RoundTrip,"folio":Folio}[stage]
     info=parent_check(a.checkpoint,stage+".json")
     assert info["verified"] and info["thresholds"]
+    if stage=="folio":
+        inherited(info,parent_check)
     source=json.loads((ck.private(a.previous)/"settings.json").read_bytes())
     assert source["chooser"] and source["mode"]=="mural" and source["style"]=="describe"
     assert source["checkpoint"]==a.checkpoint and source["stamp"]==d["stamp"]

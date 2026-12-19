@@ -82,3 +82,15 @@ In TRAIL R each fit gave 48/48 correct picture answers and 48/48 correct cup ans
 ## Wider direct speech check
 
 The first TRAIL R fit gave 365/365 exact immediate names, 365/365 after a picture and a ball location and 365/365 after correction plus distraction. Immediate acknowledgements were 361/365 and correction acknowledgements 363/365. That still failed the old fixture. The response to the second request to draw from memory ended in repeated R characters. The [causal check](CROSSTALK.md) tests whether the new contacts are responsible. These 365 histories combine 125 previously tested three-letter values with another 240 across six roles. They do not establish how a camera or keyboard would perform.
+
+## All wider tests
+
+[Wider TRAIL R results](metrics/trailline_summary.csv). All denominators are per fit. A new name may be recognised despite a poor acknowledgement. “Contact changes” counts imagined updates on 48 separate histories.
+
+| Fit | First acknowledgement /365 | Immediate /365 | Delayed /365 | Changed acknowledgement /365 | Corrected /365 | Unwanted contact changes /48 | Earlier correct answers lost |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 361 | 365 | 365 | 363 | 365 | 24 | 1 |
+| 2 | 363 | 365 | 365 | 364 | 365 | 8 | 0 |
+| 3 | 354 | 354 | 354 | 356 | 363 | 40 | 0 |
+
+[Before resetting on line boundaries](metrics/trail_summary.csv), the immediate answers numbered 346, 355 and 336, delayed 365, 365 and 354, corrected 348, 360 and 363. The original fits failed the old and hypothetical tests. Fit 3 of the revision still missed seven-letter values. All three revised restarts passed the [replay check](metrics/trailline_replay.csv). The table is a character-level test with spelling marks in practice. It gives no mouse or physical typing credit.

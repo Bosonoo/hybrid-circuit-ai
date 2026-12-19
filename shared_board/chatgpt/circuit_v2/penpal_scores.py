@@ -129,6 +129,14 @@ def emit():
             assert a["turns"][2][0]==b["turns"][2][0] and a["turns"][2][1]!=b["turns"][2][1]
         if kind=="dock":
             assert d["sha256"]==d["dock"]
+        elif kind in ("signet","folio"):
+            from folio_origin import practice
+            assert kind==d["stage"]
+            dock,line=practice(model,lambda pt,key:report.read(Path(pt).parent/key))
+            assert d["dock"]==dock["sha256"]
+            course=report.read(Path(line["checkpoint"]).parent/"practice.json")
+            assert course["sha256"]==line["teacher"]
+            assert not {x[k] for x in people for k in ("name","corrected")}&set(course["practice"])
         else:
             assert d["dock"]==model["source"]
             assert kind==(d["stage"] if d["stage"] in ("trail","trailline") else

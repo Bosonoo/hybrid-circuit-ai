@@ -97,6 +97,9 @@ class DeferredCore(z.TrailCore):
         level=now[:,0:1].clamp(0.,1.)
         return resolve(key,valid,level,values,voltage,self.mode)
 
+    def physical(self,sense,old,text,valid,key,now):
+        return MutedRail.forward(self,sense,old,text,valid)
+
     def forward(self,sense,st,text=None,valid=None):
         if text is None:
             return super().forward(sense,st,text,valid)
@@ -107,7 +110,7 @@ class DeferredCore(z.TrailCore):
             raw=text[:,k]
             now=F.one_hot(raw,VOCAB).float() if raw.ndim==1 else raw
             old=st._replace(lkey=st.lkey[:,:t.PREVIOUS])
-            q,_,last=MutedRail.forward(self,sense[:,k:k+1],old,text[:,k:k+1],valid[:,k:k+1])
+            q,_,last=self.physical(sense[:,k:k+1],old,text[:,k:k+1],valid[:,k:k+1],st.lkey,now)
             extra_key,current,voltage=self.contact(st.lkey,now,valid[:,k])
             vo=torch.lerp(q.vo,current,voltage)
             st=q._replace(lkey=torch.cat((q.lkey,extra_key),1),vo=vo)

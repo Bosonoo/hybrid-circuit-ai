@@ -50,8 +50,11 @@ def emit():
         tag=Path(p.parent.name)
         d=report.read(tag/p.name)
         source=report.read(Path(d["checkpoint"]).parent/(d["stage"]+".json"))
+        if d["stage"]=="folio":
+            from folio_origin import inherited
+            inherited(source,lambda pt,key:report.read(Path(pt).parent/key))
         assert source["sha256"]==d["sha256"] and source["seed"]==d["seed"]
-        assert d["parent"]==source["source" if d["stage"]=="glance" else "sha256"]
+        assert d["parent"]==source["source" if d["stage"] in ("glance","folio") else "sha256"]
         assert not (d["os_input"] or d["updates"] or d["usd"])
         assert d["frames"]==96
         n=d["layouts"]

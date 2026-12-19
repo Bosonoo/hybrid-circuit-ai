@@ -794,6 +794,35 @@ def clock_transfer(name,h,w):
     return c["ticks"]
 
 
+def digest_parts(entries,limit=850000):
+    """Retain individual measurement hashes even after the manifest grows."""
+    part={}
+    size=4
+    for key,value in sorted(entries.items()):
+        cost=len(json.dumps(key))+len(json.dumps(value))+5
+        if part and size+cost>limit:
+            yield part
+            part={}
+            size=4
+        part[key]=value
+        size+=cost
+    if part:
+        yield part
+
+
+def manifest():
+    index={}
+    for number,block in enumerate(digest_parts(FILES),1):
+        name="source_digests"+(f"_{number}" if number>1 else "")+".json"
+        output(name,block)
+        actual=(HERE/"metrics"/name).read_bytes()
+        assert len(actual)<1000000 and json.loads(actual)==block
+        index[name]=dict(count=len(block),first=min(block),last=max(block),
+                         sha256=hashlib.sha256(actual.replace(b"\\r\\n",b"\\n")).hexdigest())
+    assert sum(row["count"] for row in index.values())==len(FILES)
+    output("measurement_index.json",index)
+
+
 def report():
     import sys
     sys.path.insert(0,str(HERE))
@@ -863,10 +892,30 @@ def report():
 
     import crosstalk_scores
     crosstalk_scores.emit()
+    import accord_scores
+    accord_scores.emit()
+    import initiate_scores
+    initiate_scores.emit()
+    import preface_scores
+    preface_scores.emit()
+    import sift_scores
+    sift_scores.emit()
     import chime_scores
     chime_scores.emit()
     import offgrid_scores
     offgrid_scores.emit()
+    import headroom_scores
+    headroom_scores.emit()
+    import tempo_scores
+    tempo_scores.emit()
+    import staging_scores
+    staging_scores.emit()
+    import bell_scores
+    bell_scores.emit()
+    import bell_session_scores
+    bell_session_scores.emit()
+    import ready_scores
+    ready_scores.emit()
     import beat_scores
     beat_scores.emit()
     import pulse_scores
@@ -899,6 +948,20 @@ def report():
     trail_scores.emit()
     import postmark_scores
     postmark_scores.emit()
+    import clause_scores
+    clause_scores.emit()
+    import virtual_scores
+    virtual_scores.emit()
+    import atlas_scores
+    atlas_scores.emit()
+    import signet_scores
+    signet_scores.emit()
+    import folio_scores
+    folio_scores.emit()
+    import tether_scores
+    tether_scores.emit()
+    import shunt_scores
+    shunt_scores.emit()
     import penpal_scores
     penpal_scores.emit()
     import glance_scores
@@ -962,7 +1025,7 @@ def report():
     by_checkpoint.emit()
     import candidate_table
     candidate_table.emit()
-    output("source_digests.json",FILES)
+    manifest()
     print("Reviewed aggregates from",len(FILES),"local measurement files.")
 
 

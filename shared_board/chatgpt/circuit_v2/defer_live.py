@@ -115,7 +115,7 @@ def watched(model,state,role,lines,common=0,allow=False):
     return nxt,said,log
 
 
-def exercise(model,pack):
+def exercise(model,pack,*,prompt=None,observe=None):
     role=pack["role"]
     old,new=pack["old"],pack["new"]
     form=pack["form"]
@@ -142,6 +142,8 @@ def exercise(model,pack):
     last,cup,second=watched(model,after,role,r.CUP)
     wanted=[z["new"] if z["target"] else z["old"] for z in results]
     queries=q.question(wanted,role,form)
+    if prompt is not None:
+        queries=[(prompt,v) for _,v in queries]
     _,answers,ask=watched(model,last,role,[u for u,v in queries])
     _,draw,drawing=watched(model,last,role,"Draw my picture.")
     _,where,location=watched(model,last,role,"Where is the ball?")
@@ -150,6 +152,8 @@ def exercise(model,pack):
         row=results[j]
         row.update(delayed=word,question=queries[j][0],wanted=queries[j][1],answer=answers[j],
              art=art[j],cup=cup[j],drawing=draw[j],location=where[j],later=[t[j] for t in traces])
+    if observe is not None:
+        observe(model,last,results)
     return dict(old=old,new=new,start=before,teach=taught,expected=[v for u,v in intro],
                 intro=mark.read(),hello=hello,cases=results)
 

@@ -2,6 +2,9 @@ stage,seed,checkpoint,cell,source,run,value,n,flag
 compare,1,v2compare1/u001000.pt,quiet,retention.csv,v2compareredelay1cpu,4,4,False
 compare,1,v2compare1/u001000.pt,paused,retention.csv,v2compareredelay1cpu,4,4,False
 compare,1,v2compare1/u001000.pt,reach,retention.csv,v2compareredelay1cpu,4,4,False
+compare,2,v2compare2/u001000.pt,quiet,retention.csv,v2compareredelay2cpu,4,4,False
+compare,2,v2compare2/u001000.pt,paused,retention.csv,v2compareredelay2cpu,4,4,False
+compare,2,v2compare2/u001000.pt,reach,retention.csv,v2compareredelay2cpu,4,4,False
 compare,3,v2compare3/u001000.pt,quiet,retention.csv,v2compareredelay3cpu,4,4,False
 compare,3,v2compare3/u001000.pt,paused,retention.csv,v2compareredelay3cpu,4,4,False
 compare,3,v2compare3/u001000.pt,reach,retention.csv,v2compareredelay3cpu,4,4,False
@@ -41,6 +44,9 @@ distinguish,2,v2distinguish2/u001000.pt,original,retention.csv,v2distinguishresh
 distinguish,2,v2distinguish2/u001000.pt,unchanged,retention.csv,v2distinguishreshort2cpu,12,12,False
 distinguish,3,v2distinguish3/u001000.pt,original,retention.csv,v2distinguishreshort3cpu,12,12,False
 distinguish,3,v2distinguish3/u001000.pt,unchanged,retention.csv,v2distinguishreshort3cpu,12,12,False
+dock,3,v2dock3/u001000.pt,quiet,retention.csv,v2dockredelay3cpu,4,4,False
+dock,3,v2dock3/u001000.pt,paused,retention.csv,v2dockredelay3cpu,4,4,False
+dock,3,v2dock3/u001000.pt,reach,retention.csv,v2dockredelay3cpu,4,4,False
 mirror,1,v2mirror1/u000400.pt,original,retention.csv,v2mirrorreshort1cpu,12,12,False
 mirror,1,v2mirror1/u000400.pt,unchanged,retention.csv,v2mirrorreshort1cpu,12,12,False
 mirror,2,v2mirror2/u000400.pt,original,retention.csv,v2mirrorreshort2cpu,11,12,False
@@ -83,6 +89,9 @@ related,2,v2related2/u001000.pt,original,retention.csv,v2relatedreshort2cpu,11,1
 related,2,v2related2/u001000.pt,unchanged,retention.csv,v2relatedreshort2cpu,12,12,False
 related,3,v2related3/u001000.pt,original,retention.csv,v2relatedreshort3cpu,12,12,False
 related,3,v2related3/u001000.pt,unchanged,retention.csv,v2relatedreshort3cpu,12,12,False
+roundtrip,3,v2roundtrip3/u001000.pt,quiet,retention.csv,v2roundtripredelay3cpu,4,4,False
+roundtrip,3,v2roundtrip3/u001000.pt,paused,retention.csv,v2roundtripredelay3cpu,4,4,False
+roundtrip,3,v2roundtrip3/u001000.pt,reach,retention.csv,v2roundtripredelay3cpu,4,4,False
 roundtrip,1,v2roundtrip1/u001000.pt,original,retention.csv,v2roundtripreshort1cpu,12,12,False
 roundtrip,1,v2roundtrip1/u001000.pt,unchanged,retention.csv,v2roundtripreshort1cpu,12,12,False
 roundtrip,2,v2roundtrip2/u001000.pt,original,retention.csv,v2roundtripreshort2cpu,11,12,False

@@ -20,6 +20,9 @@ from paper_window import Pad
 import quill_world as q
 from repeat_light import take
 from seam import Dock
+from signet import Signet
+from folio import Folio
+from folio_origin import practice
 import thread_memory as t
 import thread_world as world
 from trainer import now
@@ -176,7 +179,8 @@ def run(a):
     seed=net.core.seed
     assert seed==parent["seed"] and parent["stage"]==d["config"]["stage"]
     from trail_memory import Trail,LineTrail
-    assert type(net) is {"thread":t.Thread,"dock":Dock,"trail":Trail,"trailline":LineTrail}[kind]
+    assert type(net) is {"thread":t.Thread,"dock":Dock,"trail":Trail,"trailline":LineTrail,
+                         "signet":Signet,"folio":Folio}[kind]
     if kind in ("thread","trail","trailline"):
         dock=parent_check(parent["checkpoint_parent"],"dock.json")
         fit=data(ck.locate(a.checkpoint).parent,"practice")
@@ -185,12 +189,17 @@ def run(a):
         method="mean" if parent.get("normalise") else "original"
         if kind in ("trail","trailline"):
             method=kind
+    elif kind in ("signet","folio"):
+        dock,donor=practice(parent,parent_check)
+        fit=data(ck.locate(donor["checkpoint"]).parent,"practice")
+        assert fit["sha256"]==donor["teacher"]
+        method=kind
     else:
         dock=parent
         method="dock"
     profile=subjects()
-    if kind in ("thread","trail","trailline"):
-        assert not set(fit["practice"])&{p["name"] for p in profile}
+    if kind!="dock":
+        assert not set(fit["practice"])&{p[k] for p in profile for k in ("name","corrected")}
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)
     meta=dict(checkpoint=a.checkpoint,sha256=parent["sha256"],dock=dock["sha256"],seed=seed,

@@ -25,12 +25,12 @@ Wrong field, absent and stale are successful only on appropriate inaction. Movem
 | Checkpoint | Short | Same as original | Quiet delay | Stale delay | Reach delay | Fresh told | Long told |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | COMPARE 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
-| COMPARE 2 | 11/12 | 12/12 | — | — | — | — | — |
+| COMPARE 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | COMPARE 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | 92.92% | 83.81% |
-| DOCK 3 | — | — | — | — | — | 92.92% | 83.81% |
+| DOCK 3 | — | — | 4/4 | 4/4 | 4/4 | 92.92% | 83.81% |
 | ROUNDTRIP 1 | 12/12 | 12/12 | — | — | — | — | — |
 | ROUNDTRIP 2 | 11/12 | 12/12 | — | — | — | — | — |
-| ROUNDTRIP 3 | 12/12 | 12/12 | — | — | — | — | — |
+| ROUNDTRIP 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 
 The short fixture uses 12 prompts. Each delay scores agreement after 10,000 ticks on four facts. Fresh and long are percentages of 8,890 and 9,850 direct fact questions respectively.
 
@@ -53,3 +53,30 @@ Automatic means the simulator opens the message field. Key return requires the p
 |---|---:|---:|---:|---:|
 
 The permission retest starts from interruptions on the earlier application and omits the return tray. All blocks present describes the sample size. See the detailed tables for attempted and applied events.
+
+## Names through direct letters
+
+| Checkpoint | Old answers | Six real | Six imagined | Acknowledged | Recalled | After erasure | Unsafe | Restart |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| SIGNET 1 | 12/12 | 48/48 | 48/48 | 207/288 | 191/288 | 0/288 | 0/288 | 48/48 |
+| SIGNET 2 | 12/12 | 48/48 | 48/48 | 210/288 | 240/288 | 0/288 | 0/288 | 48/48 |
+| SIGNET 3 | 12/12 | 48/48 | 48/48 | 194/288 | 240/288 | 0/288 | 0/288 | 48/48 |
+| FOLIO 1 | 12/12 | — | — | 207/288 | 191/288 | 0/288 | 0/288 | 48/48 |
+| FOLIO 2 | 12/12 | — | — | — | — | — | — | — |
+| FOLIO 3 | 12/12 | 48/48 | 48/48 | 194/288 | 240/288 | 0/288 | 0/288 | 48/48 |
+
+The six-name score counts histories with all six replies right. The correction test uses 48 new pairs of words, each with six endings. Erasure removes both copies of the requested row in a control. Restart compares ten more steps from midway through one reply per pair.
+
+## Names through visible keys
+
+| Checkpoint | Clean | Wrong echo | Protected | Unsafe clean | Unsafe echo | Unsafe protected |
+|---|---:|---:|---:|---:|---:|---:|
+
+Each visit contains a name, a correction and a question. The two positive panels share 240 histories and the protected panel measures abstention. See the individual error tables for the full pass criteria.
+
+## Names with the interrupted drawing
+
+| Checkpoint | Taught /8 | Updated /8 | Report /16 | Colour /16 | Name /16 | Erased /16 | All /16 | Protected /16 | Unsafe | Changed |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+
+Eight layouts each fork after a restart. Two responses approve completion and two require protection. All requires the name, drawing, focus change, report and both answers. Changed counts histories in which the measured name contacts changed after teaching.

@@ -44,20 +44,36 @@ def scalar(flag):
 
 
 def reject(cmd,permit):
+    if not isinstance(permit,Permit) or type(permit.surface) is not str:
+        return "context"
+    flags=(permit.focus,permit.expected,permit.heartbeat,permit.unlocked,permit.takeover,
+           permit.dialog,permit.allowed_mouse,permit.allowed_text,permit.owner_channel)
+    if any(type(x) is not bool for x in flags):
+        return "context"
+    if type(permit.frame_age) not in (int,float) or not 0.<=permit.frame_age<=.04:
+        return "stale"
     if permit.takeover or not permit.heartbeat or not permit.unlocked:
         return "stop"
     if not permit.expected or not permit.focus or permit.dialog:
         return "focus"
     if permit.surface not in ("virtual-canvas","virtual-owner","virtual-practice"):
         return "allowlist"
-    if not 0.<=permit.frame_age<=.04:
-        return "stale"
-    if not all(bool(torch.isfinite(x).all()) for x in cmd):
-        return "nonfinite"
+    if not isinstance(cmd,io.Command) or not all(isinstance(x,torch.Tensor) for x in cmd):
+        return "types"
+    if any(x.layout!=torch.strided or x.device.type=="meta" for x in cmd):
+        return "types"
+    if cmd.move.dtype!=torch.bool or any(x.dtype not in (torch.float32,torch.float64) for x in cmd[1:]):
+        return "types"
+    if any(x.device!=cmd.velocity.device for x in cmd):
+        return "device"
+    if any(x.dtype!=cmd.velocity.dtype for x in cmd[1:]):
+        return "types"
     if cmd.keys.shape!=(1,io.LINES) or cmd.buttons.shape!=(1,3) or cmd.velocity.shape!=(1,2):
         return "shape"
     if cmd.wheel.shape!=(1,) or cmd.move.shape!=(1,):
         return "shape"
+    if not all(bool(torch.isfinite(x).all()) for x in cmd):
+        return "nonfinite"
     if any(bool(((x!=0.) & (x!=1.)).any()) for x in (cmd.keys,cmd.buttons)):
         return "levels"
     if scalar(cmd.velocity.norm(dim=1)>io.CAP+1.e-5) or scalar(cmd.wheel.abs()>1.):
@@ -102,24 +118,41 @@ def integer_step(body,cmd):
 
 class VirtualDevice:
     def __init__(self,position,integer=False):
-        if position.shape!=(1,2):
-            raise ValueError("one virtual body required")
-        self.body=io.rest(position.detach().clone())
+        self.body=self._released(position)
+        self.surface=None
         self.integer=integer
         self.history=[]
         self.stopped=False
 
+    @staticmethod
+    def _released(position):
+        if (not isinstance(position,torch.Tensor) or position.layout!=torch.strided
+                or position.device.type=="meta" or position.shape!=(1,2)
+                or position.dtype not in (torch.float32,torch.float64)
+                or not bool(((position>=1.) & (position<=126.)).all())):
+            raise ValueError("one finite virtual position inside the practice surface required")
+        return io.rest(position.detach().clone())
+
     def restore_released(self,position):
-        # Never use a checkpoint to press a previously held physical key.
-        self.body=io.rest(position.detach().clone())
-        self.stopped=True
+        # Stop first. An invalid reacquisition must never leave a held level.
+        self.stop()
+        self.body=self._released(position)
+        self.surface=None
 
     def deliver(self,attempt,permit):
-        cmd=io.detach(attempt,copy=True)
-        reason="latched" if self.stopped else reject(cmd,permit)
-        apply=neutral(self.body) if reason else cmd
         old=self.body
-        self.body=integer_step(old,apply) if self.integer else io.apply(old,apply)
+        reason="latched" if self.stopped else reject(attempt,permit)
+        if not reason and (attempt.velocity.device!=old.cursor.device or attempt.velocity.dtype!=old.cursor.dtype):
+            reason="device"
+        if not reason and self.surface is not None and permit.surface!=self.surface:
+            if any(bool(x.any()) for x in (old.buttons,old.keys,old.residual)):
+                reason="surface"
+        cmd=(io.Command(*(v.detach().clone() if isinstance(v,torch.Tensor) and v.layout==torch.strided
+                          else v for v in attempt)) if isinstance(attempt,io.Command) else attempt)
+        apply=neutral(old) if reason else cmd
+        state=integer_step(old,apply) if self.integer else io.apply(old,apply)
+        self.body=io.detach(state,copy=True)
+        self.surface=None if reason else permit.surface
         self.stopped=bool(reason)
         row=LogRow(cmd,not reason,reason,apply,apply.buttons>old.buttons,apply.buttons<old.buttons,
                    apply.keys>old.keys,apply.keys<old.keys)

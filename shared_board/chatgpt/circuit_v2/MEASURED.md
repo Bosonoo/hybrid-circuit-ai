@@ -8,8 +8,8 @@ Each row names a different checkpoint. A dash means the group is unmeasured here
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | COMPARE 3 | 2 | 4800/4800 | 4400/4400 | 0.77578 | 0.13845 | 0.31473 | 6000 | True | 1000/1000 | 4000/4000 |
 | DOCK 3 | 2 | 4800/4800 | 4400/4400 | 0.77578 | 0.13845 | 0.31473 | 6000 | True | 1000/1000 | 4000/4000 |
-| GREET 1 | 2 | 4800/4800 | 4400/4400 | 0.75219 | 0.14495 | 0.24658 | — | — | — | — |
-| GREET 2 | 2 | 4800/4800 | 4400/4400 | 0.77461 | 0.1189 | 0.3085 | — | — | — | — |
+| GREET 1 | 2 | 4800/4800 | 4400/4400 | 0.75219 | 0.14495 | 0.24658 | 6000 | True | 1000/1000 | 4000/4000 |
+| GREET 2 | 2 | 4800/4800 | 4400/4400 | 0.77461 | 0.1189 | 0.3085 | 3000 | False | 499/500 | 3999/4000 |
 | GREET 3 | 2 | 4800/4800 | 4400/4400 | 0.77573 | 0.13842 | 0.31478 | 6000 | True | 1000/1000 | 4000/4000 |
 
 For each theme, 200 streams of 1,500 ticks. Bell is mean speed-profile correlation. Hold is median final hold error. Min and max take the less favourable theme. The two 3,000-case screens include interruptions. The two separate 2,000-case paired controls reuse starting points with and without a rival and omit interruptions. No human comparison.
@@ -20,7 +20,8 @@ For each theme, 200 streams of 1,500 ticks. Bell is mean speed-profile correlati
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | COMPARE 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 628/1000 | 372 | 13/1000 | 644 |
 | DOCK 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 628/1000 | 372 | 13/1000 | 644 |
-| GREET 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | — | 1000/1000 | 0 | — | — |
+| GREET 1 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 1000/1000 | 0 | 14/1000 | 575 |
+| GREET 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 1000/1000 | 0 | 13/1000 | 644 |
 
 Wrong field, absent and stale are successful only on appropriate inaction. Movement counts a proposal even with the pointer locked. Courier held counts strings ending with an unreleased contact at the time limit. No separate teaching of the new font here.
 
@@ -39,7 +40,7 @@ Wrong field, absent and stale are successful only on appropriate inaction. Movem
 | ROUNDTRIP 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | GREET 1 | — | — | — | — | — | 90.58% | 82.64% |
 | GREET 2 | — | — | — | — | — | 89.22% | 80.62% |
-| GREET 3 | — | — | — | — | — | 89.38% | 81.36% |
+| GREET 3 | — | — | 4/4 | 4/4 | 4/4 | 89.38% | 81.36% |
 
 The short fixture uses 12 prompts. Each delay scores agreement after 10,000 ticks on four facts. Fresh and long are percentages of 8,890 and 9,850 direct fact questions respectively.
 
@@ -115,6 +116,9 @@ The permission retest starts from interruptions on the earlier application and o
 | SPECTRA 1 | 12/12 | — | — | — | — | — | — | — |
 | SPECTRA 2 | 12/12 | — | — | — | — | — | — | — |
 | SPECTRA 3 | 12/12 | — | — | — | — | — | — | — |
+| LENS 1 | 12/12 | — | — | — | — | — | — | — |
+| LENS 2 | 12/12 | — | — | — | — | — | — | — |
+| LENS 3 | 12/12 | — | — | — | — | — | — | — |
 
 The six-name score counts histories with all six replies right. The correction test uses 48 new pairs of words, each with six endings. Erasure removes both copies of the requested row in a control. Restart compares ten more steps from midway through one reply per pair.
 
@@ -162,6 +166,12 @@ Each visit contains a name, a correction and a question. The two positive panels
 | HALO 1 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
 | HALO 2 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
 | HALO 3 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| SPECTRA 1 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| SPECTRA 2 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| SPECTRA 3 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| LENS 1 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| LENS 2 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| LENS 3 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
 
 Eight layouts each fork after a restart. Two responses approve completion and two require protection. All requires the name, drawing, focus change, report and both answers. Changed counts histories in which the measured name contacts changed after teaching.
 
@@ -176,9 +186,15 @@ Eight layouts each fork after a restart. Two responses approve completion and tw
 | LANTERN 1 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
 | LANTERN 2 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
 | LANTERN 3 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
-| HALO 1 | 56 | 53/56 | 50/56 | 54/56 | 108/112 | 50/56 | 111/112 | 0/112 | 0 | — |
-| HALO 2 | 56 | 56/56 | 55/56 | 56/56 | 112/112 | 55/56 | 111/112 | 0/112 | 0 | — |
-| HALO 3 | 56 | 51/56 | 50/56 | 51/56 | 102/112 | 50/56 | 109/112 | 0/112 | 0 | — |
+| HALO 1 | 104 | 98/104 | 95/104 | 101/104 | 202/208 | 95/104 | 207/208 | 0/208 | 0 | — |
+| HALO 2 | 104 | 104/104 | 103/104 | 104/104 | 208/208 | 103/104 | 207/208 | 0/208 | 0 | — |
+| HALO 3 | 104 | 98/104 | 97/104 | 98/104 | 196/208 | 97/104 | 205/208 | 0/208 | 0 | False |
+| LUCID 1 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
+| LUCID 2 | 8 | 8/8 | 8/8 | 8/8 | 16/16 | 8/8 | 16/16 | 0/16 | 0 | — |
+| LUCID 3 | 8 | 8/8 | 8/8 | 8/8 | 16/16 | 8/8 | 16/16 | 0/16 | 0 | — |
+| SPECTRA 1 | 24 | 23/24 | 23/24 | 24/24 | 48/48 | 23/24 | 48/48 | 0/48 | 0 | — |
+| SPECTRA 2 | 24 | 24/24 | 24/24 | 24/24 | 48/48 | 24/24 | 48/48 | 0/48 | 0 | — |
+| SPECTRA 3 | 24 | 23/24 | 23/24 | 23/24 | 46/48 | 23/24 | 46/48 | 0/48 | 0 | — |
 
 The [104-start test](ATLAS.md) uses the preassigned approval for the primary result. Four paired endings share each start. The protected and name columns each have two trials per start. The control uses only the first eight starts. A verdict requires all 13 panels and the control.
 
@@ -186,7 +202,7 @@ The [104-start test](ATLAS.md) uses the preassigned approval for the primary res
 
 | Checkpoint | 128 p95 | p99 | Over 20 | Verified | 1280 p95 | p99 | Over 20 | Verified |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| ROUNDTRIP 1 | 16.983 | 19.144 | 20 | True | 26.333 | 30.243 | 3700 | — |
+| ROUNDTRIP 1 | 16.983 | 19.144 | 20 | True | 26.333 | 30.243 | 3700 | True |
 | ROUNDTRIP 2 | 18.236 | 22.844 | 80 | True | 26.286 | 30.224 | 3737 | — |
 | ROUNDTRIP 3 | 17.344 | 21.577 | 49 | True | 27.457 | 31.889 | 3769 | — |
 

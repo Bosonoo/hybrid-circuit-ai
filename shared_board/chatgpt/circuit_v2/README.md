@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Conversation, reasoning and longer writing](BOOKS.md) records the separate direct language development port, private local demo, learning curves and reproducible tests. These runs do not control the desktop.
+
 [The keyboard lesson](CASE.md) compares ordinary classification with the actual held key levels. [The subject of the acknowledgement](SALUTE.md) tests a current coming from a change to the memory itself. Both experiments keep the earlier assembly available for comparison.
 
 [Where a typed answer breaks](WIRE.md) records a dropped input switch in the name assemblies, the control with the switch restored and how to tell the two apart. See [the complete typing counts](metrics/penpal.csv) before relying on a direct name score.

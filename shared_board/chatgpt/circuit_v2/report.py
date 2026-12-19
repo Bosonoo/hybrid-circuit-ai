@@ -998,6 +998,19 @@ def report():
     lucid_scores.emit()
     import beacon_scores
     beacon_scores.emit()
+    import beaconr_scores
+    beaconr_scores.emit()
+
+    if (DATA/"v2books/release_floor.json").exists():
+        import book_scores
+        book_scores.emit()
+        if (DATA/"v2books/duty.json").exists():
+            import duty_scores
+            duty_scores.emit()
+        import request_scores
+        request_scores.emit()
+    import spectra_scores
+    spectra_scores.emit()
     import band_scores
     band_scores.emit()
     import signet_scores

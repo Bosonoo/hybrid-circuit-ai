@@ -1,14 +1,14 @@
 {
  "source_digests.json": {
-  "count": 8111,
+  "count": 8089,
   "first": "quiet_probe.json",
-  "last": "v2relay3check/relay_2_learn_standard.json",
-  "sha256": "02dde532dde7804eaedd0958d4434a3c024f839f5bed155b9c6e2091f1b7c22d"
+  "last": "v2recent2/novel_17.json",
+  "sha256": "a2fa35f0aa4c67dfe19f22bccd2cdb98b6bb7b1ceebc229afaa7d4615f0a36e8"
  },
  "source_digests_2.json": {
-  "count": 3204,
-  "first": "v2relay3check/relay_2_learn_wrong.json",
+  "count": 3786,
+  "first": "v2recent2/novel_18.json",
   "last": "v2ysm/day.json",
-  "sha256": "3748b54cc3f7cfa1e9413c7758b13822652e7dbac9d208a5c333c199b9c6cc0a"
+  "sha256": "437b2a3b749ca0791d46333650538db4afca9358ffd5149cea196895dac2e0c0"
  }
 }

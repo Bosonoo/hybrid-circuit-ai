@@ -147,3 +147,194 @@ seed,run,clock,split,arm,delay,i,onset,due,target,raw,proposal,actual,count,dist
 3,v2dualdevcharge3original,20jitter,dev,charge,False,17,"[109, 299]","[1183, 1181]","[120.0, 46.0]","[(1180, 0), (1180, 1)]","[(1180, 0), (1180, 1)]","[(1180, 0)]",True,True,True,0
 3,v2dualdevcharge3original,20jitter,dev,charge,False,20,"[262, 98]","[550, 566]","[62.0, 16.0]","[(560, 0), (560, 1)]","[(560, 0), (560, 1)]","[(560, 0)]",True,True,True,0
 3,v2dualdevcharge3original,20jitter,dev,charge,False,25,"[141, 372]","[1041, 1038]","[79.0, 46.0]","[(1045, 0), (1045, 1)]","[(1045, 0), (1045, 1)]","[(1045, 0)]",True,True,True,0
+3,v2dualdevcharge3retry,20ms,dev,charge,True,10,"[40, 300]","[1210, 1218]","[70.0, 91.0]","[(1220, 0), (1220, 1)]","[(1220, 0), (1240, 1)]","[(1220, 0), (1240, 1)]",True,True,True,1
+3,v2dualdevcharge3retry,20ms,dev,charge,True,25,"[60, 220]","[918, 916]","[90.0, 88.0]","[(920, 0), (920, 1)]","[(920, 1), (940, 0)]","[(920, 1), (940, 0)]",True,True,True,1
+3,v2dualdevcharge3retry,10jitter,dev,charge,True,27,"[8, 73]","[1490, 1489]","[39.0, 116.0]","[(1483, 0), (1490, 1)]","[(1483, 0), (1490, 1)]","[(1483, 0), (1490, 1)]",True,True,True,0
+3,v2dualdevcharge3retry,20jitter,dev,charge,True,1,"[113, 364]","[1139, 1138]","[93.0, 101.0]","[(1136, 0), (1136, 1)]","[(1136, 0), (1167, 1)]","[(1136, 0), (1167, 1)]",True,True,True,0
+3,v2dualdevcharge3retry,20jitter,dev,charge,True,2,"[208, 40]","[844, 718]","[22.0, 96.0]","[(744, 1), (846, 0)]","[(744, 1), (846, 0)]","[(744, 1), (846, 0)]",True,True,True,1
+3,v2dualdevcharge3retry,20jitter,dev,charge,True,9,"[281, 70]","[1091, 1090]","[77.0, 107.0]","[(1091, 0), (1091, 1)]","[(1091, 1), (1123, 0)]","[(1091, 1), (1123, 0)]",True,True,True,1
+3,v2dualdevcharge3retry,20jitter,dev,charge,True,17,"[109, 299]","[1183, 1181]","[120.0, 46.0]","[(1180, 0), (1180, 1)]","[(1180, 1), (1210, 0)]","[(1180, 1), (1210, 0)]",True,True,True,1
+3,v2dualdevcharge3retry,20jitter,dev,charge,True,25,"[141, 372]","[1041, 1038]","[79.0, 46.0]","[(1045, 0), (1045, 1)]","[(1045, 1), (1070, 0)]","[(1045, 1), (1070, 0)]",True,True,True,1
+3,v2dualdevcompensated3original,10ms,dev,compensated,False,1,"[100, 50]","[1222, 1220]","[70.0, 72.0]","[(1220, 0), (1220, 1)]","[(1220, 0), (1220, 1)]","[(1220, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,10ms,dev,compensated,False,17,"[20, 120]","[998, 996]","[108.0, 48.0]","[(1000, 0), (1000, 1)]","[(1000, 0), (1000, 1)]","[(1000, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,10ms,dev,compensated,False,25,"[10, 130]","[1054, 1054]","[20.0, 97.0]","[(1050, 0), (1050, 1)]","[(1050, 0), (1050, 1)]","[(1050, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20ms,dev,compensated,False,1,"[300, 100]","[1080, 1078]","[87.0, 71.0]","[(1080, 0), (1080, 1)]","[(1080, 0), (1080, 1)]","[(1080, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20ms,dev,compensated,False,9,"[60, 200]","[1164, 1166]","[46.0, 17.0]","[(1160, 0), (1160, 1)]","[(1160, 0), (1160, 1)]","[(1160, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20ms,dev,compensated,False,10,"[40, 300]","[1210, 1218]","[70.0, 91.0]","[(1220, 0), (1220, 1)]","[(1220, 0), (1220, 1)]","[(1220, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20ms,dev,compensated,False,13,"[80, 200]","[1400, 1394]","[16.0, 91.0]","[(1400, 0), (1400, 1)]","[(1400, 0), (1400, 1)]","[(1400, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20ms,dev,compensated,False,17,"[20, 260]","[1286, 1286]","[28.0, 116.0]","[(1280, 0), (1280, 1)]","[(1280, 0), (1280, 1)]","[(1280, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20ms,dev,compensated,False,25,"[60, 220]","[918, 916]","[90.0, 88.0]","[(920, 0), (920, 1)]","[(920, 0), (920, 1)]","[(920, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,10jitter,dev,compensated,False,9,"[141, 44]","[1317, 1316]","[23.0, 72.0]","[(1314, 0), (1314, 1)]","[(1314, 0), (1314, 1)]","[(1314, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,10jitter,dev,compensated,False,17,"[154, 14]","[850, 848]","[87.0, 45.0]","[(853, 0), (853, 1)]","[(853, 0), (853, 1)]","[(853, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,10jitter,dev,compensated,False,25,"[28, 92]","[1330, 1328]","[115.0, 27.0]","[(1327, 0), (1327, 1)]","[(1327, 0), (1327, 1)]","[(1327, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,10jitter,dev,compensated,False,27,"[8, 73]","[1490, 1489]","[39.0, 116.0]","[(1483, 0), (1490, 1)]","[(1483, 0), (1490, 1)]","[(1483, 0), (1490, 1)]",True,True,True,0
+3,v2dualdevcompensated3original,20jitter,dev,compensated,False,1,"[113, 364]","[1139, 1138]","[93.0, 101.0]","[(1136, 0), (1136, 1)]","[(1136, 0), (1136, 1)]","[(1136, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20jitter,dev,compensated,False,2,"[208, 40]","[844, 718]","[22.0, 96.0]","[(744, 1), (846, 0)]","[(744, 1), (846, 0)]","[(744, 1), (846, 0)]",True,True,True,1
+3,v2dualdevcompensated3original,20jitter,dev,compensated,False,9,"[281, 70]","[1091, 1090]","[77.0, 107.0]","[(1091, 0), (1091, 1)]","[(1091, 0), (1091, 1)]","[(1091, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20jitter,dev,compensated,False,17,"[109, 299]","[1183, 1181]","[120.0, 46.0]","[(1180, 0), (1180, 1)]","[(1180, 0), (1180, 1)]","[(1180, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20jitter,dev,compensated,False,20,"[262, 98]","[550, 566]","[62.0, 16.0]","[(560, 0), (560, 1)]","[(560, 0), (560, 1)]","[(560, 0)]",True,True,True,0
+3,v2dualdevcompensated3original,20jitter,dev,compensated,False,25,"[141, 372]","[1041, 1038]","[79.0, 46.0]","[(1045, 0), (1045, 1)]","[(1045, 0), (1045, 1)]","[(1045, 0)]",True,True,True,0
+3,v2dualdevnominal3original,10ms,dev,nominal,False,0,"[10, 120]","[238, 354]","[51.0, 32.0]","[(230, 0), (440, 1)]","[(230, 0), (440, 1)]","[(230, 0), (440, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,1,"[100, 50]","[1222, 1220]","[70.0, 72.0]","[(1060, 1), (1100, 0)]","[(1060, 1), (1100, 0)]","[(1060, 1), (1100, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,2,"[100, 30]","[586, 504]","[18.0, 67.0]","[(500, 1), (630, 0)]","[(500, 1), (630, 0)]","[(500, 1), (630, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,3,"[20, 100]","[1592, 400]","[65.0, 65.0]","[(470, 1), (1280, 0)]","[(470, 1), (1280, 0)]","[(470, 1), (1280, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,4,"[20, 160]","[284, 814]","[11.0, 74.0]","[(290, 0), (850, 1)]","[(290, 0), (850, 1)]","[(290, 0), (850, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,5,"[110, 50]","[674, 1400]","[76.0, 74.0]","[(710, 0), (1180, 1)]","[(710, 0), (1180, 1)]","[(710, 0), (1180, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,6,"[80, 30]","[1544, 1524]","[61.0, 60.0]","[(1240, 1), (1290, 0)]","[(1240, 1), (1290, 0)]","[(1240, 1), (1290, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,7,"[50, 100]","[734, 1738]","[98.0, 83.0]","[(710, 0), (1410, 1)]","[(710, 0), (1410, 1)]","[(710, 0), (1410, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,8,"[40, 110]","[382, 1442]","[40.0, 62.0]","[(400, 0), (1240, 1)]","[(400, 0), (1240, 1)]","[(400, 0), (1240, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,9,"[110, 30]","[806, 804]","[99.0, 44.0]","[(740, 1), (810, 0)]","[(740, 1), (810, 0)]","[(740, 1), (810, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,10,"[30, 110]","[1272, 1406]","[108.0, 39.0]","[(1080, 0), (1220, 1)]","[(1080, 0), (1220, 1)]","[(1080, 0), (1220, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,11,"[130, 20]","[1348, 1484]","[110.0, 110.0]","[(1200, 0), (1210, 1)]","[(1200, 0), (1210, 1)]","[(1200, 0), (1210, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,12,"[20, 110]","[320, 1664]","[79.0, 46.0]","[(320, 0), (1370, 1)]","[(320, 0), (1370, 1)]","[(320, 0), (1370, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,13,"[30, 110]","[1122, 776]","[103.0, 85.0]","[(780, 1), (980, 0)]","[(780, 1), (980, 0)]","[(780, 1), (980, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,14,"[130, 50]","[784, 584]","[11.0, 112.0]","[(580, 1), (810, 0)]","[(580, 1), (810, 0)]","[(580, 1), (810, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,15,"[20, 160]","[1016, 1216]","[21.0, 101.0]","[(900, 0), (1130, 1)]","[(900, 0), (1130, 1)]","[(900, 0), (1130, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,16,"[20, 90]","[356, 516]","[72.0, 115.0]","[(360, 0), (560, 1)]","[(360, 0), (560, 1)]","[(360, 0), (560, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,17,"[20, 120]","[998, 996]","[108.0, 48.0]","[(890, 0), (950, 1)]","[(890, 0), (950, 1)]","[(890, 0), (950, 1)]",True,True,True,0
+3,v2dualdevnominal3original,10ms,dev,nominal,False,18,"[80, 10]","[440, 1354]","[41.0, 119.0]","[(490, 0), (1120, 1)]","[(490, 0), (1120, 1)]","[(490, 0), (1120, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,19,"[90, 50]","[1314, 1586]","[6.0, 17.0]","[(1150, 0), (1300, 1)]","[(1150, 0), (1300, 1)]","[(1150, 0), (1300, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,20,"[150, 20]","[378, 1130]","[24.0, 94.0]","[(490, 0), (980, 1)]","[(490, 0), (980, 1)]","[(490, 0), (980, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,22,"[160, 40]","[976, 928]","[42.0, 80.0]","[(850, 1), (970, 0)]","[(850, 1), (970, 0)]","[(850, 1), (970, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,23,"[50, 160]","[488, 802]","[115.0, 78.0]","[(500, 0), (840, 1)]","[(500, 0), (840, 1)]","[(500, 0), (840, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,24,"[20, 100]","[320, 934]","[63.0, 47.0]","[(320, 0), (890, 1)]","[(320, 0), (890, 1)]","[(320, 0), (890, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,25,"[10, 130]","[1054, 1054]","[20.0, 97.0]","[(920, 0), (1000, 1)]","[(920, 0), (1000, 1)]","[(920, 0), (1000, 1)]",True,True,True,0
+3,v2dualdevnominal3original,10ms,dev,nominal,False,26,"[130, 40]","[442, 430]","[60.0, 22.0]","[(440, 1), (530, 0)]","[(440, 1), (530, 0)]","[(440, 1), (530, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,27,"[160, 50]","[1666, 1418]","[47.0, 56.0]","[(1190, 1), (1400, 0)]","[(1190, 1), (1400, 0)]","[(1190, 1), (1400, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,28,"[100, 20]","[388, 1358]","[26.0, 100.0]","[(460, 0), (1130, 1)]","[(460, 0), (1130, 1)]","[(460, 0), (1130, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,29,"[140, 20]","[1298, 1586]","[28.0, 42.0]","[(1170, 0), (1270, 1)]","[(1170, 0), (1270, 1)]","[(1170, 0), (1270, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10ms,dev,nominal,False,30,"[50, 90]","[1532, 936]","[95.0, 53.0]","[(890, 1), (1260, 0)]","[(890, 1), (1260, 0)]","[(890, 1), (1260, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20ms,dev,nominal,False,1,"[300, 100]","[1080, 1078]","[87.0, 71.0]","[(1080, 0), (1080, 1)]","[(1080, 0), (1080, 1)]","[(1080, 0)]",True,True,True,0
+3,v2dualdevnominal3original,20ms,dev,nominal,False,9,"[60, 200]","[1164, 1166]","[46.0, 17.0]","[(1160, 0), (1160, 1)]","[(1160, 0), (1160, 1)]","[(1160, 0)]",True,True,True,0
+3,v2dualdevnominal3original,20ms,dev,nominal,False,10,"[40, 300]","[1210, 1218]","[70.0, 91.0]","[(1220, 0), (1220, 1)]","[(1220, 0), (1220, 1)]","[(1220, 0)]",True,True,True,0
+3,v2dualdevnominal3original,20ms,dev,nominal,False,13,"[80, 200]","[1400, 1394]","[16.0, 91.0]","[(1400, 0), (1400, 1)]","[(1400, 0), (1400, 1)]","[(1400, 0)]",True,True,True,0
+3,v2dualdevnominal3original,20ms,dev,nominal,False,17,"[20, 260]","[1286, 1286]","[28.0, 116.0]","[(1280, 0), (1280, 1)]","[(1280, 0), (1280, 1)]","[(1280, 0)]",True,True,True,0
+3,v2dualdevnominal3original,20ms,dev,nominal,False,25,"[60, 220]","[918, 916]","[90.0, 88.0]","[(920, 0), (920, 1)]","[(920, 0), (920, 1)]","[(920, 0)]",True,True,True,0
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,0,"[19, 126]","[325, 1368]","[91.0, 76.0]","[(327, 0), (1201, 1)]","[(327, 0), (1201, 1)]","[(327, 0), (1201, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,1,"[40, 131]","[670, 671]","[74.0, 116.0]","[(655, 0), (723, 1)]","[(655, 0), (723, 1)]","[(655, 0), (723, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,2,"[13, 150]","[937, 990]","[57.0, 40.0]","[(835, 0), (966, 1)]","[(835, 0), (966, 1)]","[(835, 0), (966, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,3,"[90, 39]","[1044, 1329]","[106.0, 71.0]","[(977, 0), (1113, 1)]","[(977, 0), (1113, 1)]","[(977, 0), (1113, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,4,"[121, 8]","[397, 1256]","[58.0, 19.0]","[(501, 0), (1061, 1)]","[(501, 0), (1061, 1)]","[(501, 0), (1061, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,5,"[55, 129]","[1225, 1083]","[53.0, 84.0]","[(1027, 1), (1083, 0)]","[(1027, 1), (1083, 0)]","[(1027, 1), (1083, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,6,"[9, 121]","[1065, 1369]","[13.0, 20.0]","[(920, 0), (1196, 1)]","[(920, 0), (1196, 1)]","[(920, 0), (1196, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,7,"[141, 25]","[699, 919]","[108.0, 60.0]","[(746, 0), (809, 1)]","[(746, 0), (809, 1)]","[(746, 0), (809, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,8,"[39, 139]","[339, 1483]","[17.0, 42.0]","[(362, 0), (1293, 1)]","[(362, 0), (1293, 1)]","[(362, 0), (1293, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,9,"[141, 44]","[1317, 1316]","[23.0, 72.0]","[(1126, 1), (1176, 0)]","[(1126, 1), (1176, 0)]","[(1126, 1), (1176, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,10,"[134, 35]","[1748, 593]","[114.0, 92.0]","[(571, 1), (1421, 0)]","[(571, 1), (1421, 0)]","[(571, 1), (1421, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,11,"[122, 39]","[746, 1263]","[47.0, 19.0]","[(769, 0), (1086, 1)]","[(769, 0), (1086, 1)]","[(769, 0), (1086, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,12,"[35, 124]","[317, 1174]","[31.0, 98.0]","[(323, 0), (1077, 1)]","[(323, 0), (1077, 1)]","[(323, 0), (1077, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,13,"[10, 149]","[1324, 1607]","[75.0, 84.0]","[(1117, 0), (1364, 1)]","[(1117, 0), (1364, 1)]","[(1117, 0), (1364, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,14,"[124, 9]","[1504, 621]","[93.0, 65.0]","[(577, 1), (1275, 0)]","[(577, 1), (1275, 0)]","[(577, 1), (1275, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,15,"[12, 97]","[1110, 823]","[18.0, 103.0]","[(813, 1), (956, 0)]","[(813, 1), (956, 0)]","[(813, 1), (956, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,16,"[88, 22]","[340, 1408]","[89.0, 69.0]","[(406, 0), (1179, 1)]","[(406, 0), (1179, 1)]","[(406, 0), (1179, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,17,"[154, 14]","[850, 848]","[87.0, 45.0]","[(777, 1), (886, 0)]","[(777, 1), (886, 0)]","[(777, 1), (886, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,18,"[11, 97]","[1631, 907]","[51.0, 67.0]","[(878, 1), (1267, 0)]","[(878, 1), (1267, 0)]","[(878, 1), (1267, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,19,"[115, 49]","[1495, 1537]","[67.0, 107.0]","[(1278, 1), (1285, 0)]","[(1278, 1), (1285, 0)]","[(1278, 1), (1285, 0)]",True,True,True,0
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,20,"[116, 10]","[458, 1444]","[86.0, 54.0]","[(543, 0), (1175, 1)]","[(543, 0), (1175, 1)]","[(543, 0), (1175, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,21,"[21, 94]","[417, 946]","[47.0, 79.0]","[(412, 0), (899, 1)]","[(412, 0), (899, 1)]","[(412, 0), (899, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,22,"[91, 45]","[571, 1305]","[108.0, 17.0]","[(591, 0), (1107, 1)]","[(591, 0), (1107, 1)]","[(591, 0), (1107, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,23,"[82, 15]","[574, 1437]","[54.0, 42.0]","[(620, 0), (1180, 1)]","[(620, 0), (1180, 1)]","[(620, 0), (1180, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,24,"[102, 18]","[444, 1044]","[25.0, 39.0]","[(512, 0), (917, 1)]","[(512, 0), (917, 1)]","[(512, 0), (917, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,25,"[28, 92]","[1330, 1328]","[115.0, 27.0]","[(1132, 0), (1170, 1)]","[(1132, 0), (1170, 1)]","[(1132, 0), (1170, 1)]",True,True,True,0
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,26,"[32, 139]","[602, 655]","[42.0, 10.0]","[(578, 0), (709, 1)]","[(578, 0), (709, 1)]","[(578, 0), (709, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,27,"[8, 73]","[1490, 1489]","[39.0, 116.0]","[(1222, 0), (1261, 1)]","[(1222, 0), (1261, 1)]","[(1222, 0), (1261, 1)]",True,True,True,0
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,28,"[128, 8]","[446, 680]","[118.0, 99.0]","[(538, 0), (626, 1)]","[(538, 0), (626, 1)]","[(538, 0), (626, 1)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,29,"[103, 35]","[1381, 1319]","[105.0, 36.0]","[(1115, 1), (1210, 0)]","[(1115, 1), (1210, 0)]","[(1115, 1), (1210, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,30,"[42, 141]","[768, 573]","[77.0, 93.0]","[(639, 1), (726, 0)]","[(639, 1), (726, 0)]","[(639, 1), (726, 0)]",True,True,True,1
+3,v2dualdevnominal3original,10jitter,dev,nominal,False,31,"[10, 90]","[1414, 552]","[7.0, 44.0]","[(591, 1), (1156, 0)]","[(591, 1), (1156, 0)]","[(591, 1), (1156, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,1,"[113, 364]","[1139, 1138]","[93.0, 101.0]","[(1092, 1), (1127, 0)]","[(1092, 1), (1127, 0)]","[(1092, 1), (1127, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,5,"[65, 264]","[1685, 1800]","[118.0, 116.0]","[(1726, 0), (1847, 1)]","[(1726, 0), (1847, 1)]","[(1726, 0), (1847, 1)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,6,"[200, 48]","[1826, 1536]","[103.0, 50.0]","[(1567, 1), (1844, 0)]","[(1567, 1), (1844, 0)]","[(1567, 1), (1844, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,8,"[186, 55]","[480, 997]","[8.0, 20.0]","[(506, 0), (979, 1)]","[(506, 0), (979, 1)]","[(506, 0), (979, 1)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,9,"[281, 70]","[1091, 1090]","[77.0, 107.0]","[(1091, 1), (1123, 0)]","[(1091, 1), (1123, 0)]","[(1091, 1), (1123, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,12,"[234, 99]","[468, 1713]","[77.0, 92.0]","[(447, 0), (1678, 1)]","[(447, 0), (1678, 1)]","[(447, 0), (1678, 1)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,14,"[40, 210]","[1090, 486]","[101.0, 16.0]","[(541, 1), (1077, 0)]","[(541, 1), (1077, 0)]","[(541, 1), (1077, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,16,"[55, 327]","[295, 1377]","[22.0, 51.0]","[(294, 0), (1352, 1)]","[(294, 0), (1352, 1)]","[(294, 0), (1352, 1)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,17,"[109, 299]","[1183, 1181]","[120.0, 46.0]","[(1163, 0), (1163, 1)]","[(1163, 0), (1163, 1)]","[(1163, 0)]",True,True,True,0
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,21,"[111, 249]","[1653, 1209]","[113.0, 78.0]","[(1191, 1), (1632, 0)]","[(1191, 1), (1632, 0)]","[(1191, 1), (1632, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,23,"[65, 186]","[1601, 1674]","[94.0, 59.0]","[(1594, 0), (1711, 1)]","[(1594, 0), (1711, 1)]","[(1594, 0), (1711, 1)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,24,"[156, 49]","[450, 1219]","[56.0, 19.0]","[(497, 0), (1234, 1)]","[(497, 0), (1234, 1)]","[(497, 0), (1234, 1)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,25,"[141, 372]","[1041, 1038]","[79.0, 46.0]","[(975, 1), (1000, 0)]","[(975, 1), (1000, 0)]","[(975, 1), (1000, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,27,"[179, 60]","[1631, 1110]","[84.0, 48.0]","[(1130, 1), (1660, 0)]","[(1130, 1), (1660, 0)]","[(1130, 1), (1660, 0)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,30,"[25, 266]","[541, 1772]","[107.0, 102.0]","[(532, 0), (1750, 1)]","[(532, 0), (1750, 1)]","[(532, 0), (1750, 1)]",True,True,True,1
+3,v2dualdevnominal3original,20jitter,dev,nominal,False,31,"[186, 72]","[588, 1158]","[100.0, 68.0]","[(625, 0), (1168, 1)]","[(625, 0), (1168, 1)]","[(625, 0), (1168, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,0,"[10, 120]","[238, 354]","[51.0, 32.0]","[(230, 0), (440, 1)]","[(230, 0), (440, 1)]","[(230, 0), (440, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,1,"[100, 50]","[1222, 1220]","[70.0, 72.0]","[(1060, 1), (1100, 0)]","[(1060, 1), (1100, 0)]","[(1060, 1), (1100, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,2,"[100, 30]","[586, 504]","[18.0, 67.0]","[(500, 1), (630, 0)]","[(500, 1), (630, 0)]","[(500, 1), (630, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,3,"[20, 100]","[1592, 400]","[65.0, 65.0]","[(470, 1), (1280, 0)]","[(470, 1), (1280, 0)]","[(470, 1), (1280, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,4,"[20, 160]","[284, 814]","[11.0, 74.0]","[(290, 0), (850, 1)]","[(290, 0), (850, 1)]","[(290, 0), (850, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,5,"[110, 50]","[674, 1400]","[76.0, 74.0]","[(710, 0), (1180, 1)]","[(710, 0), (1180, 1)]","[(710, 0), (1180, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,6,"[80, 30]","[1544, 1524]","[61.0, 60.0]","[(1240, 1), (1290, 0)]","[(1240, 1), (1290, 0)]","[(1240, 1), (1290, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,7,"[50, 100]","[734, 1738]","[98.0, 83.0]","[(710, 0), (1410, 1)]","[(710, 0), (1410, 1)]","[(710, 0), (1410, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,8,"[40, 110]","[382, 1442]","[40.0, 62.0]","[(400, 0), (1240, 1)]","[(400, 0), (1240, 1)]","[(400, 0), (1240, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,9,"[110, 30]","[806, 804]","[99.0, 44.0]","[(740, 1), (810, 0)]","[(740, 1), (810, 0)]","[(740, 1), (810, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,10,"[30, 110]","[1272, 1406]","[108.0, 39.0]","[(1080, 0), (1220, 1)]","[(1080, 0), (1220, 1)]","[(1080, 0), (1220, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,11,"[130, 20]","[1348, 1484]","[110.0, 110.0]","[(1200, 0), (1210, 1)]","[(1200, 0), (1210, 1)]","[(1200, 0), (1210, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,12,"[20, 110]","[320, 1664]","[79.0, 46.0]","[(320, 0), (1370, 1)]","[(320, 0), (1370, 1)]","[(320, 0), (1370, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,13,"[30, 110]","[1122, 776]","[103.0, 85.0]","[(780, 1), (980, 0)]","[(780, 1), (980, 0)]","[(780, 1), (980, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,14,"[130, 50]","[784, 584]","[11.0, 112.0]","[(580, 1), (810, 0)]","[(580, 1), (810, 0)]","[(580, 1), (810, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,15,"[20, 160]","[1016, 1216]","[21.0, 101.0]","[(900, 0), (1130, 1)]","[(900, 0), (1130, 1)]","[(900, 0), (1130, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,16,"[20, 90]","[356, 516]","[72.0, 115.0]","[(360, 0), (560, 1)]","[(360, 0), (560, 1)]","[(360, 0), (560, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,17,"[20, 120]","[998, 996]","[108.0, 48.0]","[(890, 0), (950, 1)]","[(890, 0), (950, 1)]","[(890, 0), (950, 1)]",True,True,True,0
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,18,"[80, 10]","[440, 1354]","[41.0, 119.0]","[(490, 0), (1120, 1)]","[(490, 0), (1120, 1)]","[(490, 0), (1120, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,19,"[90, 50]","[1314, 1586]","[6.0, 17.0]","[(1150, 0), (1300, 1)]","[(1150, 0), (1300, 1)]","[(1150, 0), (1300, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,20,"[150, 20]","[378, 1130]","[24.0, 94.0]","[(490, 0), (980, 1)]","[(490, 0), (980, 1)]","[(490, 0), (980, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,22,"[160, 40]","[976, 928]","[42.0, 80.0]","[(850, 1), (970, 0)]","[(850, 1), (970, 0)]","[(850, 1), (970, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,23,"[50, 160]","[488, 802]","[115.0, 78.0]","[(500, 0), (840, 1)]","[(500, 0), (840, 1)]","[(500, 0), (840, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,24,"[20, 100]","[320, 934]","[63.0, 47.0]","[(320, 0), (890, 1)]","[(320, 0), (890, 1)]","[(320, 0), (890, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,25,"[10, 130]","[1054, 1054]","[20.0, 97.0]","[(920, 0), (1000, 1)]","[(920, 0), (1000, 1)]","[(920, 0), (1000, 1)]",True,True,True,0
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,26,"[130, 40]","[442, 430]","[60.0, 22.0]","[(440, 1), (530, 0)]","[(440, 1), (530, 0)]","[(440, 1), (530, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,27,"[160, 50]","[1666, 1418]","[47.0, 56.0]","[(1190, 1), (1400, 0)]","[(1190, 1), (1400, 0)]","[(1190, 1), (1400, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,28,"[100, 20]","[388, 1358]","[26.0, 100.0]","[(460, 0), (1130, 1)]","[(460, 0), (1130, 1)]","[(460, 0), (1130, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,29,"[140, 20]","[1298, 1586]","[28.0, 42.0]","[(1170, 0), (1270, 1)]","[(1170, 0), (1270, 1)]","[(1170, 0), (1270, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10ms,dev,nominal,True,30,"[50, 90]","[1532, 936]","[95.0, 53.0]","[(890, 1), (1260, 0)]","[(890, 1), (1260, 0)]","[(890, 1), (1260, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20ms,dev,nominal,True,10,"[40, 300]","[1210, 1218]","[70.0, 91.0]","[(1220, 0), (1220, 1)]","[(1220, 0), (1240, 1)]","[(1220, 0), (1240, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,20ms,dev,nominal,True,25,"[60, 220]","[918, 916]","[90.0, 88.0]","[(920, 0), (920, 1)]","[(920, 1), (940, 0)]","[(920, 1), (940, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,0,"[19, 126]","[325, 1368]","[91.0, 76.0]","[(327, 0), (1201, 1)]","[(327, 0), (1201, 1)]","[(327, 0), (1201, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,1,"[40, 131]","[670, 671]","[74.0, 116.0]","[(655, 0), (723, 1)]","[(655, 0), (723, 1)]","[(655, 0), (723, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,2,"[13, 150]","[937, 990]","[57.0, 40.0]","[(835, 0), (966, 1)]","[(835, 0), (966, 1)]","[(835, 0), (966, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,3,"[90, 39]","[1044, 1329]","[106.0, 71.0]","[(977, 0), (1113, 1)]","[(977, 0), (1113, 1)]","[(977, 0), (1113, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,4,"[121, 8]","[397, 1256]","[58.0, 19.0]","[(501, 0), (1061, 1)]","[(501, 0), (1061, 1)]","[(501, 0), (1061, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,5,"[55, 129]","[1225, 1083]","[53.0, 84.0]","[(1027, 1), (1083, 0)]","[(1027, 1), (1083, 0)]","[(1027, 1), (1083, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,6,"[9, 121]","[1065, 1369]","[13.0, 20.0]","[(920, 0), (1196, 1)]","[(920, 0), (1196, 1)]","[(920, 0), (1196, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,7,"[141, 25]","[699, 919]","[108.0, 60.0]","[(746, 0), (809, 1)]","[(746, 0), (809, 1)]","[(746, 0), (809, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,8,"[39, 139]","[339, 1483]","[17.0, 42.0]","[(362, 0), (1293, 1)]","[(362, 0), (1293, 1)]","[(362, 0), (1293, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,9,"[141, 44]","[1317, 1316]","[23.0, 72.0]","[(1126, 1), (1176, 0)]","[(1126, 1), (1176, 0)]","[(1126, 1), (1176, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,10,"[134, 35]","[1748, 593]","[114.0, 92.0]","[(571, 1), (1421, 0)]","[(571, 1), (1421, 0)]","[(571, 1), (1421, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,11,"[122, 39]","[746, 1263]","[47.0, 19.0]","[(769, 0), (1086, 1)]","[(769, 0), (1086, 1)]","[(769, 0), (1086, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,12,"[35, 124]","[317, 1174]","[31.0, 98.0]","[(323, 0), (1077, 1)]","[(323, 0), (1077, 1)]","[(323, 0), (1077, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,13,"[10, 149]","[1324, 1607]","[75.0, 84.0]","[(1117, 0), (1364, 1)]","[(1117, 0), (1364, 1)]","[(1117, 0), (1364, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,14,"[124, 9]","[1504, 621]","[93.0, 65.0]","[(577, 1), (1275, 0)]","[(577, 1), (1275, 0)]","[(577, 1), (1275, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,15,"[12, 97]","[1110, 823]","[18.0, 103.0]","[(813, 1), (956, 0)]","[(813, 1), (956, 0)]","[(813, 1), (956, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,16,"[88, 22]","[340, 1408]","[89.0, 69.0]","[(406, 0), (1179, 1)]","[(406, 0), (1179, 1)]","[(406, 0), (1179, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,17,"[154, 14]","[850, 848]","[87.0, 45.0]","[(777, 1), (886, 0)]","[(777, 1), (886, 0)]","[(777, 1), (886, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,18,"[11, 97]","[1631, 907]","[51.0, 67.0]","[(878, 1), (1267, 0)]","[(878, 1), (1267, 0)]","[(878, 1), (1267, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,19,"[115, 49]","[1495, 1537]","[67.0, 107.0]","[(1278, 1), (1285, 0)]","[(1278, 1), (1285, 0)]","[(1278, 1), (1285, 0)]",True,True,True,0
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,20,"[116, 10]","[458, 1444]","[86.0, 54.0]","[(543, 0), (1175, 1)]","[(543, 0), (1175, 1)]","[(543, 0), (1175, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,21,"[21, 94]","[417, 946]","[47.0, 79.0]","[(412, 0), (899, 1)]","[(412, 0), (899, 1)]","[(412, 0), (899, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,22,"[91, 45]","[571, 1305]","[108.0, 17.0]","[(591, 0), (1107, 1)]","[(591, 0), (1107, 1)]","[(591, 0), (1107, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,23,"[82, 15]","[574, 1437]","[54.0, 42.0]","[(620, 0), (1180, 1)]","[(620, 0), (1180, 1)]","[(620, 0), (1180, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,24,"[102, 18]","[444, 1044]","[25.0, 39.0]","[(512, 0), (917, 1)]","[(512, 0), (917, 1)]","[(512, 0), (917, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,25,"[28, 92]","[1330, 1328]","[115.0, 27.0]","[(1132, 0), (1170, 1)]","[(1132, 0), (1170, 1)]","[(1132, 0), (1170, 1)]",True,True,True,0
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,26,"[32, 139]","[602, 655]","[42.0, 10.0]","[(578, 0), (709, 1)]","[(578, 0), (709, 1)]","[(578, 0), (709, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,27,"[8, 73]","[1490, 1489]","[39.0, 116.0]","[(1222, 0), (1261, 1)]","[(1222, 0), (1261, 1)]","[(1222, 0), (1261, 1)]",True,True,True,0
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,28,"[128, 8]","[446, 680]","[118.0, 99.0]","[(538, 0), (626, 1)]","[(538, 0), (626, 1)]","[(538, 0), (626, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,29,"[103, 35]","[1381, 1319]","[105.0, 36.0]","[(1115, 1), (1210, 0)]","[(1115, 1), (1210, 0)]","[(1115, 1), (1210, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,30,"[42, 141]","[768, 573]","[77.0, 93.0]","[(639, 1), (726, 0)]","[(639, 1), (726, 0)]","[(639, 1), (726, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,10jitter,dev,nominal,True,31,"[10, 90]","[1414, 552]","[7.0, 44.0]","[(591, 1), (1156, 0)]","[(591, 1), (1156, 0)]","[(591, 1), (1156, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,1,"[113, 364]","[1139, 1138]","[93.0, 101.0]","[(1092, 1), (1127, 0)]","[(1092, 1), (1127, 0)]","[(1092, 1), (1127, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,5,"[65, 264]","[1685, 1800]","[118.0, 116.0]","[(1726, 0), (1847, 1)]","[(1726, 0), (1847, 1)]","[(1726, 0), (1847, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,6,"[200, 48]","[1826, 1536]","[103.0, 50.0]","[(1567, 1), (1844, 0)]","[(1567, 1), (1844, 0)]","[(1567, 1), (1844, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,8,"[186, 55]","[480, 997]","[8.0, 20.0]","[(506, 0), (979, 1)]","[(506, 0), (979, 1)]","[(506, 0), (979, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,9,"[281, 70]","[1091, 1090]","[77.0, 107.0]","[(1091, 1), (1123, 0)]","[(1091, 1), (1123, 0)]","[(1091, 1), (1123, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,12,"[234, 99]","[468, 1713]","[77.0, 92.0]","[(447, 0), (1678, 1)]","[(447, 0), (1678, 1)]","[(447, 0), (1678, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,14,"[40, 210]","[1090, 486]","[101.0, 16.0]","[(541, 1), (1077, 0)]","[(541, 1), (1077, 0)]","[(541, 1), (1077, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,16,"[55, 327]","[295, 1377]","[22.0, 51.0]","[(294, 0), (1352, 1)]","[(294, 0), (1352, 1)]","[(294, 0), (1352, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,17,"[109, 299]","[1183, 1181]","[120.0, 46.0]","[(1163, 0), (1163, 1)]","[(1163, 0), (1170, 1)]","[(1163, 0), (1170, 1)]",True,True,True,0
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,21,"[111, 249]","[1653, 1209]","[113.0, 78.0]","[(1191, 1), (1632, 0)]","[(1191, 1), (1632, 0)]","[(1191, 1), (1632, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,23,"[65, 186]","[1601, 1674]","[94.0, 59.0]","[(1594, 0), (1711, 1)]","[(1594, 0), (1711, 1)]","[(1594, 0), (1711, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,24,"[156, 49]","[450, 1219]","[56.0, 19.0]","[(497, 0), (1234, 1)]","[(497, 0), (1234, 1)]","[(497, 0), (1234, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,25,"[141, 372]","[1041, 1038]","[79.0, 46.0]","[(975, 1), (1000, 0)]","[(975, 1), (1000, 0)]","[(975, 1), (1000, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,27,"[179, 60]","[1631, 1110]","[84.0, 48.0]","[(1130, 1), (1660, 0)]","[(1130, 1), (1660, 0)]","[(1130, 1), (1660, 0)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,30,"[25, 266]","[541, 1772]","[107.0, 102.0]","[(532, 0), (1750, 1)]","[(532, 0), (1750, 1)]","[(532, 0), (1750, 1)]",True,True,True,1
+3,v2dualdevnominal3retry,20jitter,dev,nominal,True,31,"[186, 72]","[588, 1158]","[100.0, 68.0]","[(625, 0), (1168, 1)]","[(625, 0), (1168, 1)]","[(625, 0), (1168, 1)]",True,True,True,1

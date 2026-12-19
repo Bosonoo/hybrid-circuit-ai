@@ -1,5 +1,7 @@
 # Circuit V2 development results
 
+**New language experiments.** The first six size-matched practice comparisons on the two electrical sizes gave 246/163/104 and 270/168/197 correct out of 640 mixed requests. With a stronger loss on answer openings and ends, 330/204/230 and 391/219/247. The early readers miss the requested long story, reworded corrections and safe handling of changed requests. [Study, data and tests](BOOKS.md). These are separate from the simulator.
+
 The local build can draw a two-colour house, ask a printed question by typing, keep a new association through a restart and resume a stroke on controlled screens. **Keep it off a real desktop.** A duplicate paint option elicited an unsafe press, and visually correct pictures can hide early pressure. These are simulator development results. There are no sealed scores or human comparisons.
 
 On the same small marked window, the [revised keyboard](CASE.md) alone delivered the circuit's own words exactly on all 720 clean replies for seed 3. It still addressed the wrong subject 26 times. Adding [a record of the last subject changed](SALUTE.md) raised complete three-turn visits on that fit from 215 to 240 of 240. It also recovered all 720 deliberately corrupted letters with delayed feedback. The two conditions reuse the same visits. They do not establish language transfer, permission or survival through a drawing and restart.

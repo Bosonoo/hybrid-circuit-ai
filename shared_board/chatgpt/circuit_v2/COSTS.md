@@ -25,3 +25,20 @@ The 05:06 UTC order used a verified RTX 5080 at USD 0.256/h plus 32 GB of disk a
 The local eight-layout reference took 517.13 seconds, giving 5.60 hours for 39 equivalent panels, before additional checks. Maximum scheduled rental time 9.75 hours. With up to 8 GB of chargeable data and the 25% buffer this quote projects USD 3.294 even if used to the time limit. Automatic time cutoff 14:51 UTC or earlier for lost supervision, failed start, failed replay, spending or completion. These are bounds, not an invoice. No resizing, deposits or use of unrelated resources.
 
 At 07:14 UTC the provider statement contained three rows attributable to this worker totalling USD 0.562. The order was still running under the original deadline and cutoff. This interim reading includes the first set of optical comparisons. Subsequent totals replace this reading, with no double counting.
+
+## Language and reasoning orders, 19 December
+
+After the owner extended access for language, the hard combined USD 200 cap and the lower available shared credit still apply. No deposit. Two RTX 4090 rentals each have independent supervision, an earlier stop for failed work or lack of activity, a 17.5-hour maximum and an individual USD 10 ceiling. The original optical order and its timer are unchanged. Only screened public numerical training and synthetic test material may go to these two workers. No existing private checkpoint is sent.
+
+| Study | GPU plus disk USD/h | Traffic USD/GB in either direction | Scheduled end on 20 December UTC | Upper estimate USD |
+|---|---:|---:|---:|---:|
+| First language series | 0.400000 + 0.017778 | 0.032553 | 01:16 | 9.872 |
+| Second language series | 0.426667 + 0.008889 | 0.013021 | 01:39 | 9.821 |
+
+The two estimates allow up to 18 GB of traffic each and a further 25% for contingency. Across all three orders USD 22.987 is the combined forecast through the scheduled ends. Each order includes setup, evaluation, idle time and checks. The first and second language series can overlap validation, numerical transfers and training on the same GPU, so reported throughput is a run observation, unsuitable for isolated speed comparisons.
+
+At 08:20:22 UTC the statement showed USD 0.849 for the optical work, 0.225 for the first language series and 0.052 for the second. Cumulative attributable posted charges were **USD 1.126**. Accrued time and disk at quoted rates were about USD 1.174 before network charges. The two measures overlap. All three orders were still active.
+
+## Interim statement at 08:48:37 UTC on 19 December
+
+Optical USD 0.976, first language 0.444, second language 0.274. Total **USD 1.694 posted** from twelve rows attributed to the three V2 orders, replacing the earlier subtotal. At the same check, elapsed GPU plus disk at the quoted maxima came to about USD 1.700 exclusive of traffic. These overlap. All three orders remained supervised. No extrapolation from a shared account balance to V2 charges.

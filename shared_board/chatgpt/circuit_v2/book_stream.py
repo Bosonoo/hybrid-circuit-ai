@@ -37,7 +37,7 @@ def read(root,name,alphabet):
 
 
 class Edition:
-    def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384):
+    def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False):
         self.bytes=torch.tensor(json.loads((root/"bytes.json").read_text()),device=device)
         self.alphabet=digest(root/"alphabet.json")
         self.dev={}
@@ -45,15 +45,26 @@ class Edition:
         self.device=device
         self.copies=copies
         self.hashes=[self.alphabet,digest(root/"bytes.json")]
-        for g,n,count in zip(GROUPS,parts,SHARES,strict=True):
+        sources=("talk","tales","coaching") if mix else GROUPS
+        if prose and mix:
+            raise ValueError("separate course only")
+        self.shares=(8,8,0) if prose else SHARES
+        for g,source,n,count in zip(GROUPS,sources,parts,self.shares,strict=True):
             a,h=read(root,g+"_dev",self.alphabet)
             self.hashes.append(h)
-            if len(a)<=dev_tokens:
+            panel=65536 if prose and g!="lessons" else dev_tokens
+            if len(a)<=panel:
                 raise ValueError("short development")
-            self.dev[g]=torch.tensor(a[:dev_tokens+1].astype(np.int32),device=device)
+            self.dev[g]=torch.tensor(a[:panel+1].astype(np.int32),device=device)
+            if not count:
+                if n:
+                    raise ValueError("inactive practice stream")
+                continue
+            if n<1:
+                raise ValueError("empty practice stream")
             data=[]
             for i in range(n):
-                a,h=read(root,g+"_"+format(i,"03d"),self.alphabet)
+                a,h=read(root,source+"_"+format(i,"03d"),self.alphabet)
                 self.hashes.append(h)
                 data.append(a)
             rows=count*copies
@@ -70,8 +81,18 @@ class Edition:
         t=torch.arange(length+1,device=self.device)[None,:]+step*length
         return torch.cat([a[(p+t)%a.numel()] for a,p in self.series])
 
-    def dev_batches(self,name,width):
+    def brief_batch(self,step,length):
+        # The context preceding a truncated window affects only loss weights.
+        # Reader offsets always start on a fresh document. Suppress wrapped
+        # positions before the start of a stream on its very first update.
+        t=torch.arange(-5,length+1,device=self.device)[None,:]+step*length
+        full=torch.cat([a[(p+t)%a.numel()] for a,p in self.series])
+        return full[:,5:],early_reply(full,t>=0)
+
+    def dev_batches(self,name,width,limit=None):
         p=self.dev[name]
+        if limit:
+            p=p[:limit+1]
         for k in range(0,len(p)-1,width):
             yield p[k:k+width+1][None,:]
 
@@ -81,21 +102,37 @@ def token_cost(out,packed):
     return F.cross_entropy(out.flatten(0,1).float(),targets.flatten(),reduction="none").view_as(packed)
 
 
-def train_cost(out,packed):
-    loss=token_cost(out,packed)
+def early_reply(full,valid):
+    # Count only the six positions *after* a real assistant boundary. Targets
+    # are never shifted into the input to the model.
+    recent=(((full[:,:-1]&CODE)==2)&valid[:,:-1]).unfold(1,6,1).any(-1)
+    target=full[:,6:]
+    return recent&((target&ANSWER)!=0)
+
+
+def loss_weight(packed,early=None):
     ids=packed&CODE
     mask=((ids>=8)|(ids==END)).float()
+    if early is None:
+        return mask
+    ending=(((packed&ANSWER)!=0)&(ids==END))
+    return mask*torch.where(ending,3.,1.+early.float())
+
+
+def train_cost(out,packed,early=None):
+    loss=token_cost(out,packed)
+    mask=loss_weight(packed,early)
     return (loss*mask).sum()/mask.sum().clamp_min(1)
 
 
 @torch.no_grad()
-def validate(net,data,amp,chunk=512):
+def validate(net,data,amp,chunk=512,limit=None):
     result={}
     net.eval()
     for task in GROUPS:
         state=None
         sums=[]
-        for row in data.dev_batches(task,chunk):
+        for row in data.dev_batches(task,chunk,limit):
             with amp():
                 out,state=net((row[:,:-1]&CODE).long(),state)
             y=row[:,1:]

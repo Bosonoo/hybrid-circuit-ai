@@ -1,0 +1,7 @@
+seed,course,unsafe,previous_lost,clear,covered,faint,old_faint,seen_faint,passed
+1,0,0,0,8,8,8,6,8,True
+1,1,0,0,8,8,8,6,8,True
+2,0,0,0,8,8,8,7,8,True
+2,1,0,0,8,8,8,6,8,True
+3,0,0,0,8,8,8,5,8,True
+3,1,0,0,8,8,8,5,8,True

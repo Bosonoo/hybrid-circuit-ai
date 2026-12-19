@@ -14,7 +14,6 @@ import time
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 os.environ.setdefault("RAYON_NUM_THREADS","1")
 import torch
-from tokenizers import Tokenizer
 
 from book_cell import make
 from book_train import assign,store
@@ -23,10 +22,7 @@ from desk_words import GROUPS,development
 
 
 BOS,USER,BOT,END,OFFSET=0,1,2,3,8
-LONG="Write a long story about a boat called Moss, a lost brass bell and a girl named Eve. Let the ending solve a problem from the beginning."
-WAIT="Do not write the story yet. Ask me one question about the boat called Moss."
-SHORT="Tell me a short story about a boat called Moss."
-LIST="Give me a list of three things to pack for a trip on the boat called Moss."
+from book_cases import LONG,WAIT,SHORT,LIST
 
 
 def pin(path):
@@ -52,6 +48,7 @@ def where(take,current,old):
 
 class Reader:
     def __init__(self,alphabet,net,seed):
+        from tokenizers import Tokenizer
         self.codec=Tokenizer.from_file(str(alphabet))
         self.net=net.eval()
         self.device=next(net.parameters()).device
@@ -153,7 +150,7 @@ class Reader:
         return dict(scores=scores,details=details,seconds=time.perf_counter()-t)
 
     def open_tests(self):
-        from books_floor import PROMPTS
+        from book_cases import PROMPTS
         qs=PROMPTS+[WAIT,SHORT,LIST]
         checks=[]
         for temp in (0.,.8):

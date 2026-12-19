@@ -87,6 +87,69 @@ class Rail(nn.Module):
         return F.linear(y,self.embedding.weight),states
 
 
+class LinkField(nn.Module):
+    """Locally programmable conductances. No history of keys or saved words.
+
+    The signed difference of two complementary link conductances is in
+    [-1,1]. A read mixes rows in parallel. In the matched control only
+    the previous link value is suppressed. The learned path is identical.
+    """
+    def __init__(self,d,rows,fast,carry):
+        super().__init__()
+        self.rows=rows
+        self.fast=fast
+        self.carry=carry
+        self.contacts=nn.Linear(d,2*rows+32+1,bias=False)
+        self.pins=nn.Linear(32,d,bias=False)
+        nn.init.normal_(self.contacts.weight,std=.8/math.sqrt(d))
+        nn.init.zeros_(self.pins.weight)
+        # Vary the relaxation rate by row without forcing any address.
+        self.register_buffer("bias",torch.linspace(-3.,.75,rows))
+
+    def forward(self,x,previous,boundary):
+        n,t=x.shape[:2]
+        k,q,value,g=self.contacts(norm(x)).float().split([self.rows,self.rows,32,1],-1)
+        # Row-selective rate, 0 < eta < 1, learned from the same drive.
+        eta=torch.sigmoid(k*2.-1.)*torch.sigmoid(g+self.bias)
+        keep=(1.-eta).unsqueeze(-1).expand(-1,-1,-1,32).flatten(2)
+        keep=keep.masked_fill(boundary,0.)*float(self.carry)
+        equilibrium=torch.tanh(value)
+        amount=(eta.unsqueeze(-1)*equilibrium.unsqueeze(-2)).flatten(2)
+        links=scan(keep,amount,previous,self.fast)
+        # Weighted conductance readout over local rows, independent of T.
+        strength=F.softplus(q*2.).square()
+        read=strength/(strength.sum(-1,keepdim=True)+.25)
+        z=(links.view(n,t,self.rows,32)*read.unsqueeze(-1)).sum(-2)
+        return self.pins(norm(z)).float(),links[:,-1].contiguous()
+
+
+class LinkedRail(Rail):
+    def __init__(self,size="small",fast=True,carry=True):
+        super().__init__(size,fast)
+        assert 6144%(self.depth*32)==0
+        self.rows=6144//(self.depth*32)
+        self.fields=nn.ModuleList(LinkField(self.d,self.rows,fast,carry) for _ in self.layers)
+
+    def initial(self,n):
+        return tuple((*p,self.embedding.weight.new_zeros(n,self.rows*32)) for p in super().initial(n))
+
+    def sense(self,tokens,previous=None,current=None):
+        if previous is None:
+            previous=self.initial(len(tokens))
+        active=tokens.eq(0).unsqueeze(-1)
+        x=self.embedding(tokens)*math.sqrt(self.d)
+        if current is not None:
+            x=x+current
+        states=[]
+        for layer,field,pair in zip(self.layers,self.fields,previous,strict=True):
+            # Each field and RC bank have the same source voltage.
+            return_current,m=field(x,pair[2],active)
+            x,(v,lag)=layer(x,pair[:2],active)
+            x=x+return_current
+            states.append((v,lag,m))
+        return norm(x),tuple(states)
+
+
 def detached(states):
     return tuple(tuple(s.detach() for s in layer) for layer in states)
 
@@ -98,4 +161,12 @@ def count(net):
 def make(kind="rail",size="small",fast=True):
     if kind=="rail":
         return Rail(size,fast)
+    if kind in ("live","trace"):
+        return LinkedRail(size,fast,carry=kind=="live")
+    if kind=="gru":
+        from book_control import Matched
+        return Matched(size)
+    if kind=="resgru":
+        from book_residual import Residual
+        return Residual(size)
     raise ValueError(kind)

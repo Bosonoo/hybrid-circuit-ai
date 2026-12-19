@@ -1,0 +1,3 @@
+seed,split,arm,device,run,control,recovered,lost,changed_motion,event_differences,ordered_gain,safety_gain,gain,passes
+3,dev,charge,cuda,v2dualdevcharge3retry,v2dualdevcharge3original,12,0,1,18,15,0,12,True
+3,dev,nominal,cuda,v2dualdevnominal3retry,v2dualdevnominal3original,5,0,0,7,5,0,5,False

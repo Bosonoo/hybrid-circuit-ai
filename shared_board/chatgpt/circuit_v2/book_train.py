@@ -57,8 +57,10 @@ def assign(path,net):
             p.copy_(torch.from_numpy(a).reshape_as(p))
 
 
-def arc(step,total,peak):
-    return peak*min(1.,step/100)*(.1+.9*.5*(1+math.cos(math.pi*max(0.,(step-100)/(total-100)))))
+def arc(step,total,peak,warm=100):
+    if total<=warm:
+        raise ValueError("warmup requires a longer horizon")
+    return peak*min(1.,step/warm)*(.1+.9*.5*(1+math.cos(math.pi*max(0.,(step-warm)/(total-warm)))))
 
 
 def trace_tensor(h,x):
@@ -104,7 +106,7 @@ def fit(args):
     device=args.device
     cuda=device=="cuda"
     setup(device,args.seed)
-    data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies)
+    data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -112,8 +114,16 @@ def fit(args):
                 precision="bf16" if cuda else "fp32",data=data.mark,parts=args.parts,
                 alphabet=data.alphabet,batch=16*args.copies,length=args.length,
                 peak=args.peak,target=args.target,optimizer="AdamW(.9,.95,.08)",clip=1.,
-                origin=args.origin,code={v:digest(Path(__file__).with_name(v)) for v in
-                ("book_cell.py","book_scan.py","book_train.py","book_stream.py")})
+                origin=args.origin,stop=args.stop,interval=args.interval,code={v:digest(Path(__file__).with_name(v)) for v in
+                ("book_cell.py","book_scan.py","book_train.py","book_stream.py","book_control.py","book_residual.py")})
+    if args.brief:
+        config["brief"]=True
+    if args.mix:
+        config["mix"]=True
+    warm=250 if args.prose else 100
+    observed=GROUPS[:2] if args.prose else GROUPS
+    if args.prose:
+        config.update(prose=True,warm=warm,shares=data.shares,monitored=observed)
     mark=signature(config)
     store(out/"plan.json",dict(config=config,hash=mark,through=args.through))
     if args.resume:
@@ -126,6 +136,8 @@ def fit(args):
         opt.load_state_dict(state["opt"])
         prev=tuple(tuple(s.to(device) for s in pair) for pair in state["live"])
         processed=int(state["step"])
+        best=state["best"]
+        unimproved=state["unimproved"]
         torch.set_rng_state(state["cpu_rng"])
         if cuda:
             torch.cuda.set_rng_state(state["gpu_rng"])
@@ -139,6 +151,8 @@ def fit(args):
             raise ValueError("missing predecessor digest")
         prev=net.initial(config["batch"])
         processed=0
+        best=1.e8
+        unimproved=0
     first=processed
     if first>=args.through or args.proof and first!=100:
         raise ValueError("bad continuation")
@@ -150,14 +164,23 @@ def fit(args):
     def save():
         dest=out/f"u{processed:06d}.pt"
         item=dict(model=net.state_dict(),opt=opt.state_dict(),hash=mark,step=processed,
+                  best=best,unimproved=unimproved,
                   live=prev,cpu_rng=torch.get_rng_state(),gpu_rng=torch.cuda.get_rng_state() if cuda else None)
         atomic(dest,lambda p:torch.save(item,p))
         emit("checkpoint",sha256=digest(dest))
     def amp():
         return torch.autocast("cuda",dtype=torch.bfloat16) if cuda else nullcontext()
     def score():
+        nonlocal best,unimproved
         dev=validate(net,data,amp)
-        emit("held",dev=dev)
+        primary=math.exp(sum(math.log(dev[k]["answer"]["bpb"]) for k in observed)/len(observed))
+        if processed%args.interval==0:
+            if primary<.999*best:
+                best=primary
+                unimproved=0
+            else:
+                unimproved+=1
+        emit("held",dev=dev,primary=primary,best=best,unimproved=unimproved)
     def sync():
         if cuda:
             torch.cuda.synchronize()
@@ -173,13 +196,16 @@ def fit(args):
     measured=0
     then=sync()
     for step in range(first+1,args.through+1):
-        lr=arc(step,args.target,args.peak)
+        lr=arc(step,args.target,args.peak,warm)
         opt.param_groups[0]["lr"]=lr
-        pair=data.batch(step-1,args.length)
+        if args.brief:
+            pair,early=data.brief_batch(step-1,args.length)
+        else:
+            pair,early=data.batch(step-1,args.length),None
         opt.zero_grad(set_to_none=True)
         with amp():
             output,next_state=net((pair[:,:-1]&CODE).long(),prev)
-        loss=train_cost(output,pair[:,1:])
+        loss=train_cost(output,pair[:,1:],early)
         loss.backward()
         grad=torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
         opt.step()
@@ -210,14 +236,21 @@ def fit(args):
                 emit("restart",exact=bool(args.proof),decisions=p["n"])
             if held:
                 score()
-            if writing:
+            halted=(args.stop>0 and unimproved>=args.stop)
+            if writing or halted:
                 save()
+            if halted:
+                emit("plateau",unimproved=unimproved)
+                break
             then=sync()
-    assert measured==args.through-first
+    assert measured==processed-first
+    comparison={}
+    if args.prose:
+        comparison["common"]=validate(net,data,amp,limit=16384)
     sha=weights(out/"parameters.f32",net)
     emit("finished",first=first,through=processed,charged_tokens=tokens*measured,
          rate=tokens*measured/spent,sha256=sha,
-         peak_memory=torch.cuda.max_memory_allocated() if cuda else 0)
+         peak_memory=torch.cuda.max_memory_allocated() if cuda else 0,**comparison)
 
 
 def parser():
@@ -236,8 +269,12 @@ def parser():
     p.add_argument("--target",type=int,default=2000)
     p.add_argument("--save",type=int,default=1000)
     p.add_argument("--interval",type=int,default=250)
+    p.add_argument("--stop",type=int,default=0)
     p.add_argument("--resume",type=Path)
     p.add_argument("--proof",type=Path)
+    p.add_argument("--brief",action="store_true")
+    p.add_argument("--mix",action="store_true")
+    p.add_argument("--prose",action="store_true")
     p.add_argument("--origin",default="")
     p.add_argument("--initial",type=Path)
     return p

@@ -32,7 +32,7 @@ def validate_scan(device):
             return [y,*torch.autograd.grad(y,inputs,w)]
         ref=test(False)
         new=test(True)
-        delta=[float((x-y).abs().max()) for x,y in zip(new,ref)]
+        delta=[float((x-y).abs().max().detach()) for x,y in zip(new,ref)]
         assert max(delta)<1.e-4,delta
         records.append(delta)
     return records
@@ -50,8 +50,8 @@ def integrity(net,device):
     blank,st_blank=net(alt)
     assert torch.equal(blank[:,32:],full[:,32:])
     alt=seq.clone()
-    alt[:,31:]=69
-    assert torch.equal(net(alt)[0][:,:31],full[:,:31])
+    alt[:,33:]=69
+    assert torch.equal(net(alt)[0][:,:33],full[:,:33])
     chunk=None
     parts=[]
     for v in seq.split([7,9,17,31],1):
@@ -100,6 +100,55 @@ def trial(root,device,kind,steps):
                 rate=4096*(len(times)-1)/sum(times[1:]))
 
 
+def links(device):
+    """A neutral expansion must not change any established voltage or choice."""
+    from book_train import setup
+    setup(device,1)
+    origin=make().to(device)
+    torch.manual_seed(1)
+    expanded=make("live").to(device)
+    torch.manual_seed(1)
+    cut=make("trace").to(device)
+    assert count(expanded)==count(cut) and count(expanded)<1.05*count(origin)
+    seq=torch.randint(8,4096,(2,65),device=device)
+    seq[:,0]=seq[:,32]=0
+    source=seq[:,:-1]
+    with torch.no_grad():
+        y0,p0=origin(source)
+        y,p=expanded(source)
+        assert torch.equal(y0,y) and torch.equal(y,cut(source)[0])
+        assert all(torch.equal(u,w) for t,q in zip(p,p0) for u,w in zip(t[:2],q))
+        units=sum(t[-1].size(-1) for t in p)
+        assert units==6144
+        assert all(torch.equal(v,w) for v,w in zip(expanded.parameters(),cut.parameters(),strict=True))
+    opt=torch.optim.AdamW(expanded.parameters(),lr=.001)
+    gradients=[]
+    for step in range(2):
+        opt.zero_grad(set_to_none=True)
+        out,state=expanded(source)
+        train_cost(out,seq[:,1:]).backward()
+        grad=[sum(float(getattr(m,k).weight.grad.norm()) for m in expanded.fields)
+              for k in ("contacts","pins")]
+        assert all(math.isfinite(g) for g in grad) and grad[1]>0 and (grad[0]>0)==(step==1)
+        gradients.append(grad)
+        opt.step()
+    drift=integrity(expanded,device)
+    cut.load_state_dict(expanded.state_dict())
+    with torch.no_grad():
+        new,live=expanded(source)
+        magnitudes=[float(t[-1].abs().max()) for t in live]
+        assert max(magnitudes)<=1.000001
+        perturb=tuple((v,l,-m) for v,l,m in live)
+        altered=expanded(source[:,1:2],perturb)[0]
+        preserved=expanded(source[:,1:2],live)[0]
+        diff=float((altered-preserved).abs().max())
+        assert diff>0
+        assert torch.equal(cut(source[:,1:2],live)[0],cut(source[:,1:2],perturb)[0])
+        assert torch.equal(new[:,0],cut(source)[0][:,0])
+    return dict(parameters=count(expanded),original=count(origin),neutral=0.,same_predictions=y.numel()//4096,
+                units=units,drift=drift,maximum=max(magnitudes),gradients=gradients,effect=diff)
+
+
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--device",choices=("cuda","cpu"),required=True)
@@ -108,7 +157,7 @@ if __name__=="__main__":
     p.add_argument("--data",type=Path,required=True)
     p.add_argument("--out",type=Path)
     opts=p.parse_args()
-    record=trial(opts.data,opts.device,opts.kind,opts.steps)
+    record=links(opts.device) if opts.kind=="links" else trial(opts.data,opts.device,opts.kind,opts.steps)
     if opts.out:
         with opts.out.open("x") as f:
             json.dump(record,f,allow_nan=False)

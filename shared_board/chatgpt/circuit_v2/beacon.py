@@ -14,4 +14,14 @@ class Beacon(Halo):
     def observed_patch(self,obs,view,mark):
         crop=self.patch(obs.pixels,view)
         candidate=fibre.repair(crop,view,mark,obs.cursor)
+        if getattr(self,"consistent",False):
+            # A duplicated frame must look the same while covered. Reusing
+            # the observed light must not add a vote for focus or a press.
+            old=(view[:,:3]==mark[:,:3]).all(1)
+            keep=obs.fresh|old
+            return torch.where(keep[:,None,None,None],candidate,crop)
         return torch.where(obs.fresh[:,None,None,None],candidate,crop)
+
+
+class Lens(Beacon):
+    consistent=True

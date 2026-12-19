@@ -33,7 +33,7 @@ def verify(raw,digest):
 def manifest(raw,digest):
     table=json.loads(verify(raw,digest))
     require(table["seeds"]==[1,2,3])
-    require(table["model"] in ("greet","lantern","halo","beacon","lucid","spectra"))
+    require(table["model"] in ("greet","lantern","halo","beacon","lucid","spectra","lens"))
     for k,v in table["files"].items():
         require(re.fullmatch(r"[a-zA-Z0-9_./-]+",k) and not k.startswith("/") and ".." not in k)
         require(k.startswith(("src/","data/")) or k=="public.tar")

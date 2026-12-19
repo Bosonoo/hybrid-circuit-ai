@@ -27,8 +27,8 @@ N=8
 TICKS=160
 
 
-def course(seed):
-    origin=24210037+5003*seed
+def course(seed,offset=0):
+    origin=24210037+5003*seed+offset
     skip=atlas.reserved()|{c[key] for c in atlas.names() for key in ("before","after")}
     skip.update(c["name"] for c in lessons())
     rng=random.Random(origin)

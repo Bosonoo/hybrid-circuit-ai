@@ -1022,6 +1022,20 @@ def report():
         pad_scores.emit()
         import bookmark_scores
         bookmark_scores.emit()
+        import roomlight_scores
+        roomlight_scores.emit()
+        import scope_scores
+        scope_scores.emit()
+        import quarto_scores
+        quarto_scores.emit()
+        import north_scores
+        north_scores.emit()
+        import north_prob_scores
+        north_prob_scores.emit()
+        import bind_scores
+        bind_scores.emit()
+        import overlap_scores
+        overlap_scores.emit()
     import spectra_scores
     spectra_scores.emit()
     import bifocal_scores
@@ -1032,6 +1046,8 @@ def report():
     signet_scores.emit()
     import folio_scores
     folio_scores.emit()
+    import folio_boundary_scores
+    folio_boundary_scores.emit()
     import shadow_scores
     shadow_scores.emit()
     import one_view_scores

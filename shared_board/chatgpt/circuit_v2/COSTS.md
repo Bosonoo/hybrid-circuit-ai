@@ -64,3 +64,23 @@ Posted V2 total **USD 3.918**. Optical 1.488, first language 1.280, second langu
 ## Interim statement at 11:13:17 UTC on 19 December
 
 V2 charges **USD 4.457**. Optical 1.610, first language 1.484, second language 1.363. Cumulative rent and disk estimate USD 4.396 before transfer. Shared balance 122.868. Third audited sweep freed 6,333,523,606 bytes of intermediate checkpoints across 38 completed entries on the second language worker. Step 100 on secondary seeds only or nonfinal later saves with matching hashes and verified local numerical finals. Preserved every seed-one reproducibility test. No new resource. BOOKMARK will use these same orders if timing and volume allow.
+
+## Interim statement at 11:28:03 UTC on 19 December
+
+V2 charges **USD 4.760**. Optical 1.677, first language 1.594, second language 1.489. Elapsed rent and disk estimate USD 4.672 before transfer. Shared credit 122.563. Verified the full portable training arrays for PRACTISE, PAD and PIN wide seed 1. Released another 2,372,243,405 bytes in 11 eligible nonfinal entries on that worker, using the prior dry survey and matching hashes. Limits unchanged.
+
+## Interim statement at 11:48:06 UTC on 19 December
+
+V2 charges **USD 5.141**. Optical 1.765, first language 1.737 and second language 1.639. Elapsed rent and disk estimate USD 5.045 before transfer. Shared balance 122.178. The 217,123,025-byte ECHOCHARGE seed 1 training state passed private archive checks. The conditional QUARTO comparison uses the existing orders only. Under the more expensive rate bound for both workers, 7,900 seconds times USD 0.44 per hour plus 2.9 GB times USD 0.033 per GB gives USD 1.327 per seed with the 25% reserve. All existing per-order and per-phase ceilings still apply.
+
+## Intermediate storage verification at 12:01 UTC
+
+The fifth and third storage checks on the second and first language rentals verified and freed 866,859,650 and 3,392,369,018 bytes respectively (4 and 46 nonfinal snapshots). Same rules as before. Only completed work with verified local numerical finals. Every seed 1 step-100 restart retained. Storage after these removals was about 8 and 18 GiB free. No new order. The interrupted 250-step partial run is preserved separately.
+
+## Interim statement at 12:18:12 UTC on 19 December
+
+V2 charges **USD 5.711**. Optical 1.899, first language 1.949, second language 1.863. Elapsed rent and disk estimate USD 5.606 before transfer. Shared credit 121.603. Freed 2,532,570,496 bytes of duplicate floating-point parameters from 49 earlier completed experiments on the second language worker, matching both a retained local copy and the hash of the associated final training file. Final training files and ongoing parents untouched. No new orders. Public training inputs fetched locally were excluded from rental spend.
+
+## At 12:34:39 UTC on 19 December
+
+Measured cumulative V2 account entries USD 6.023. Optical 1.971, first language 2.067, second language 1.985. Shared balance 121.287. Same three supervised workers, no new orders. Billed figures can lag elapsed estimates as usage is posted. Uploaded a further 96,296,960 byte numerical training archive to the second language worker, already within its traffic allowance.

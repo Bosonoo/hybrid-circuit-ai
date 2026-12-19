@@ -141,11 +141,14 @@ def physical(net,device,qs,views,mode,restart):
 
 
 @torch.inference_mode()
-def handle(seed,width,pairs,methods):
+def handle(seed,width,pairs,methods,model='pad'):
+    from bookmark_sheet import Bookmark
+    if model not in ('pad','bookmark'):
+        raise ValueError('wrong test')
     where="v2workspace"+("paper" if width=="wide" else "verse")
-    src=release.HOME/where/f"pad{width}{seed}"
-    net=PadSheet(seed,src).requires_grad_(False)
-    output=dict(seed=seed,width=width,pairs=pairs,salt=SALT,os_input=False,updates=0,
+    src=release.HOME/where/f"{model}{width}{seed}"
+    net=(PadSheet if model=='pad' else Bookmark)(seed,src).requires_grad_(False)
+    output=dict(model=model,seed=seed,width=width,pairs=pairs,salt=SALT,os_input=False,updates=0,
                 body=digest(release.HOME/f"v2halo{seed}"/"deploy.pt"),language=digest(src.with_suffix(".f32")),
                 code=checkpoint.source(),blocks=[])
     for block in range(pairs//4):
@@ -169,12 +172,13 @@ if __name__=="__main__":
     cli.add_argument("--modes",choices=["clean","erased","exchange","miss"],nargs="+",
                      default=["clean","erased","exchange","miss"])
     cli.add_argument("--name",required=True)
+    cli.add_argument("--model",choices=("pad","bookmark"),default="pad")
     args=cli.parse_args()
     torch.set_num_threads(1)
     target=checkpoint.private(args.name)
     if target.exists():
         raise FileExistsError("trial exists")
-    result=handle(args.seed,args.width,args.pairs,args.modes)
+    result=handle(args.seed,args.width,args.pairs,args.modes,args.model)
     target.mkdir(exist_ok=False)
     with (target/"result.json").open("x",encoding="utf8") as f:
         json.dump(result,f,allow_nan=False)

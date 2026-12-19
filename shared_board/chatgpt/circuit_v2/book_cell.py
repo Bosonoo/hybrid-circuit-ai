@@ -172,6 +172,12 @@ def make(kind="rail",size="small",fast=True):
     if kind in ("pledge","echocharge"):
         from book_pledge import Pledge
         return Pledge(size,fast,locked=kind=="pledge")
+    if kind in ("bind","pool"):
+        from book_bind import Bind
+        return Bind(size,fast,selective=kind=="bind")
+    if kind in ("rivet","drain"):
+        from book_rivet import Rivet
+        return Rivet(size,fast,retain=kind=="rivet")
     if kind=="pad":
         from book_pad import Pad
         return Pad(size,fast)

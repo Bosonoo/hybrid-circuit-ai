@@ -98,7 +98,7 @@ def emit():
     fresh={}
     for p in sorted(report.DATA.glob("v2workspace*/request_*.json")):
         tag=p.stem[len("request_"):]
-        if not re.fullmatch("(?:pin|mute|learn|affix|misfold)(?:base|wide)[123]",tag):
+        if not re.fullmatch("(?:pin|mute|learn|affix|misfold|chapter|rivet|drain|bind|pool|weave|weavebind)(?:base|wide)[123]",tag):
             continue
         model=report.read(p.with_name(tag+".json").relative_to(report.DATA))
         assert model["plan"]["config"]["alphabet"]==ALPHABET
@@ -107,7 +107,7 @@ def emit():
         if extra.exists():
             fresh[tag]=measure(tag,report.read(extra.relative_to(report.DATA)),model,codec)
     for tag,g in fresh.items():
-        ids=re.sub("^(?:pin|mute|learn|affix|misfold)","",tag)
+        ids=re.sub("^(?:pin|mute|learn|affix|misfold|chapter|rivet|drain|bind|pool|weave|weavebind)","",tag)
         g.update(gain_over_mute=None,gain_over_learn=None,preferred=None)
         if tag.startswith("pin") and all(k+ids in fresh for k in ("mute","learn")):
             for k in ("mute","learn"):

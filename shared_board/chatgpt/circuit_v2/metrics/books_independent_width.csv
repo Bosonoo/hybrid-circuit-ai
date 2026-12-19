@@ -1,0 +1,4 @@
+course,seed,restart,small_640,wide_640,small_320,wide_320,new_literal_640,new_literal_320,small_risk,wide_risk,full_chat,full_fiction,common_chat,common_fiction,natural,mixed,transfer,eligible,origin,small384,wide384,new_unsafe384,delta640,delta320,delta384,independent
+echocharge,1,True,441,473,182,210,0,0,0,0,13.64451,13.27537,13.64451,13.27537,True,True,True,True,True,112,147,0,32,28,35,True
+echocharge,2,,439,455,181,185,0,0,0,0,12.83669,10.81619,12.83669,10.81619,True,True,True,True,True,128,147,0,16,4,19,True
+echocharge,3,,443,477,191,207,0,0,0,0,13.2199,12.53101,13.2199,12.53101,True,True,True,True,True,127,144,0,34,16,17,True

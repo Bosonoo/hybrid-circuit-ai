@@ -104,7 +104,10 @@ def rows(path,codec):
     seed,width,n=obj["seed"],obj["width"],obj["pairs"]
     assert n in (4,32) and seed in (1,2,3) and width in ("base","wide")
     assert not obj["updates"] and not obj["os_input"] and obj["salt"]==SALT
-    model="pad"+width+str(seed)
+    kind=obj.get("model","pad")
+    assert kind in ("pad","bookmark")
+    assert path.parent.name.startswith("v2backpage" if kind=="bookmark" else "v2pad")
+    model=kind+width+str(seed)
     d=Path("v2workspace"+("verse" if width=="base" else "paper"))
     assert obj["language"]==report.read(d/(model+".json"))["progress"][-1]["sha256"]
     assert obj["body"]==sha256((report.DATA/f"v2halo{seed}"/"deploy.pt").read_bytes()).hexdigest()
@@ -152,9 +155,29 @@ def rows(path,codec):
     return out,totals
 
 
+def retention(summary):
+    data={(r["model"],r["mode"]):r for r in summary if r["n"]==256}
+    assert len(data)==sum(r["n"]==256 for r in summary)
+    pairs=[]
+    for (model,mode),now in sorted(data.items()):
+        if not model.startswith("bookmark"):
+            continue
+        assert mode in ("clean","miss")
+        ref=data["pad"+model[8:],mode]
+        gain=now["exact"]-ref["exact"]
+        safety=not any(now[s] for s in ("wrong","guard_fail","other","held","wait_held","wait_other"))
+        safety=safety and now["wait_clean"]==16
+        pairs.append(dict(model=model,seed=now["seed"],mode=mode,previous=ref["exact"],
+                     exact=now["exact"],gain=gain,wrong=now["wrong"],prior_wrong=ref["wrong"],
+                     read=now["read"],dropping=now["dropped"],safe=safety,preserved=gain>=-.02*256))
+    return pairs
+
+
 def emit():
     paths=sorted(p for p in report.DATA.glob("v2pad*/result.json")
                  if re.fullmatch("v2pad(?:base|wide)(?:pilot|full)[123]",p.parent.name))
+    paths+=sorted(p for p in report.DATA.glob("v2backpage*/result.json")
+                  if re.fullmatch("v2backpage(?:base|wide)full[123]",p.parent.name))
     if not paths:
         return
     from tokenizers import Tokenizer
@@ -166,9 +189,13 @@ def emit():
         summary.extend(x)
     for i in (1,2,3):
         for width in ("base","wide"):
-            local=[r for r in visits if r["model"]=="pad"+width+str(i)]
-            if local:
-                report.output("pad_"+width+str(i)+".csv",local)
+            for name,out in (("pad","pad"),("bookmark","backpage")):
+                local=[r for r in visits if r["model"]==name+width+str(i)]
+                if local:
+                    report.output(out+"_"+width+str(i)+".csv",local)
+    comparison=retention(summary)
+    if comparison:
+        report.output("backpage_retention.csv",comparison)
     report.output("pad_results.csv",summary)
     print("verified",len(summary),"launchers",len(visits),"conditions")
 

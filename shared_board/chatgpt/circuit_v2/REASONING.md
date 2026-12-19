@@ -1,0 +1,77 @@
+# What changes when the person changes the request?
+
+A working companion has to choose between talking, waiting, remembering and creating. Writing a story is just one of those choices. Plausible writing earns no credit for picking the wrong one. The language comparisons here use a single recurrent circuit with a privileged symbol port and explicit speaker boundaries. They are separate from the released CFB motor checkpoint. See [writing trials](WRITING.md) for the simulated application and [the register](LEDGER.md) for the precise thresholds, timing and costs.
+
+## What the answers show
+
+Slashes separate independent fits 1 / 2 / 3. The development cases are shared. The 640 and 320 tests count whole histories using the circuit's own preceding replies. A correct last word after an illegal control or running out of time fails. SCOPE adds 384 histories under new phrasing. NORTH requires both sides right out of 320 pairs, 640 separate histories. The tiny fiction questions have only structural checks. Direct language testing uses no physical keys.
+
+| Course and width | Mixed /640 | Reworded /320 | SCOPE /384 | NORTH pairs /320 | Words in the first long answer |
+|---|---|---|---|---|---|
+| ECHOCHARGE 256 | 441 / 439 / 443 | 182 / 181 / 191 | 112 / 128 / 127 | unmeasured | 202 / 3 / 64 |
+| ECHOCHARGE 448 | 473 / 455 / 477 | 210 / 185 / 207 | 147 / 147 / 144 | 32 / 42 / 25 | 168 / 3 / 20 |
+| CHAPTER 256 | 410 / 416 / 374 | 180 / 141 / 151 | 113 / 118 / 98 | unmeasured | 929 / 228 / 138 |
+| CHAPTER 448 | 476 / 483 / 471 | 226 / 166 / 199 | 128 / 119 / 135 | 32 / 23 / 7 | 233 / 104 / 192 |
+
+A larger model helped on the shorter ECHOCHARGE course on each seed. Held answer cost per byte fell by 12.84–13.64% on dialogue and 10.82–13.28% on fiction, with no additional literal promises. This cleared the registered condition for trying the next size. More updates under a different mixture did not guarantee a better conversation. Even the strongest CHAPTER 448 run on the mixed test lost ground on SCOPE. On reworded cancellations seed 1 literally promised action eight times. There is no screen or tool permission in these tests.
+
+On WITNESS no CHAPTER or ECHOCHARGE fit got all four versions of even one role reversal. At width 448 CHAPTER got 9 / 10 / 9 of the 32 easy arithmetic questions and 2 / 1 / 5 of 32 longer ones. None of its six first long responses across the two widths carried the names and the resolution. The 929-word one included a boat but missed the named characters and bell. One 104-word response drifted into a maths explanation.
+
+## Controls
+
+* [SCOPE](scope_cases.py) and [NORTH](north_cases.py) draw their tests independently of the exercise generators. Prompt packets contain only questions. [Scoring](north_scores.py) keeps expected answers outside the transition. The pairs vary a fact, role, time relation, goal or permission. ECHOCHARGE 448 repeated the same answer on 164 / 171 / 183 pairs. Its three runs got zero pairs of counting, transfer, possession and ordering.
+* [Candidate likelihood](north_prob.py) checks the correct answers against their alternatives. Only after free generation, restore each state before the last response, feed both possible endings in separate copies and add their log probabilities through the end pulse. Sum probabilities over digit and written alternatives. Check both preferences separately and add the two signed margins to remove a fixed spelling preference. Replaying the first free decision must agree. Nothing from this test selects an actual answer. ECHOCHARGE 448 preferred both right answers on 1 / 1 / 0 of 32 count pairs and 0 / 1 / 0 of 32 transfers. None of 24 panels cleared the thresholds.
+* [Overlap](overlap_text.py) indexes decoded private practice. Only lower-case ASCII letter runs count as words after lowercasing. Check exact stretches of 12 or more words against training including the reading origin. Matches do not prove copying and no match does not prove originality. There is no search at inference.
+* AFFIX pairs spelling terminals across a space. MISFOLD rotates that pairing. RIVET adds 32 by 192 signed conductances. DRAIN uses the same drive without persistence. BIND holds 32 rows of 64 context and 128 recent activation values, with a one-tick lag. Each connection can react differently to the current request. POOL uses the mean response over occupied rows. These are engineered access mechanisms. No decoder selects a stored string. [Comparative grades](bind_scores.py) check the same starting weights, exposure, permission errors, loss of earlier skills and all seeds.
+* WEAVE and WEAVEBIND change practice. Compare with CHAPTER and BIND respectively. The supervised generator varies quantities, transfers, ownership, order, corrections, interruptions and response type. Test on different cases and wording. Ordinary words may recur. Extra public reading comes from pinned [PG19](https://huggingface.co/datasets/emozilla/pg19) shards. The source audit found 2,634 practice chapters and 367 reserved extracts from 592 and 99 credited author strings respectively, no exact author string in common. This does not resolve pen names. Older material can contain prejudiced or dated content.
+* [ROOMLIGHT](roomlight.py) repeats direct requests with chat, notes or an unlit view at response time. [BOOKMARK](bookmark_trial.py) tests writing in a toy application with 16 visible characters. A supervisor can replace or cover the document between events. The model has to reopen the notebook and return to chat. The display is marked. There are designed glyph filters, fixed encoding, optical contacts and a simulated keyboard. BACKPAGE repeats older PAD tasks through the same interface. No real OS, independent window discovery, real editor or natural handwriting in these trials.
+
+## Reproduction
+
+Use the private directories in [BOOKS.md](BOOKS.md) and [WRITING.md](WRITING.md). Use fresh outputs. Private program manifests preserve version hashes. These commands do no provisioning. Do not run a paid job without a fresh cost check. Prepare these data once, after the original vocabulary.
+
+```powershell
+$d = Join-Path $HOME 'Documents/data/hybrid-circuit-v2/v2books/edition1'
+$packets = Split-Path -Parent $d
+python -I -B -u scope_cases.py --alphabet "$d/alphabet.json" --out "$packets/scope.json"
+python -I -B -u north_cases.py
+python -I -B -u book_shelves.py shelf3 shelf4 shelf5 shelf6 shelf7 shelf8 audit
+python -I -B -u book_weave.py novellas dialogues counterfacts
+python -I -B -u book_pack.py editionweave --data-only --weave --ends 2 1 3
+python -I -B -u book_bundle.py wovenone
+python -I -B -u overlap_text.py dialogues novellas counterfacts
+```
+
+Work with an isolated training edition, merged data and corresponding PROSE flat parameters. Example for seed 1 at width 448. Use `rail` for CHAPTER, `pledge` for ANCHOR, `rivet`, `drain`, `bind` or `pool` for the named changes. For WEAVE use `rail`, for WEAVEBIND `bind`. Change the course flags to `--weave --parts 2,1,3`. The data distribution changes from 6/5/5 to 5/3/8 streams. For each later seed use the matching parent, start at zero, omit the 110 proof and remove `--resume` and `--proof`. Examinations and portable snapshots follow WRITING and BOOKS. Here `$w` is a private folder containing the parent run.
+
+```powershell
+$i=1
+$run="chapterwide$i"
+$parent="$w/prosewide$i/parameters.f32"
+$origin=(Get-FileHash -Algorithm SHA256 -LiteralPath $parent).Hash.ToLowerInvariant()
+$proof="$w/chapterprewide"
+$a=@('--device','cuda','--data',$d,'--seed',$i,'--size','medium','--kind','rail','--origin',$origin,'--initial',$parent,
+     '--chronicle','--parts','3,3,3','--brief','--answers','--peak','0.00036','--target','12000','--save','6000','--interval','1000','--stop','3')
+python -I -B -u book_train.py @a --out $proof --through 110
+python -I -B -u book_train.py @a --out "$w/$run" --through 12000 --resume "$proof/u000100.pt" --proof "$proof/proof.json"
+```
+
+QUARTO is the conditional width comparison. Keep the original PROSE then ECHOCHARGE programs and data. Use `--size large`, 640 by 12. PROSE uses `--kind rail --prose --copies 2 --parts 26,25,0 --target 32000 --interval 1000 --save 8000 --stop 3 --peak 0.0015` from scratch. The short adaptation uses the same seed's large PROSE as its origin with `--kind echocharge --switch --practise --brief --answers --peak 0.00045 --save 2000 --target 2000`. Run the first 110 replay for both stages.
+
+Offline scoring uses original numerical results or verified local flat tensors outside Git. For the full reuse screen, first index `chat fiction discussion library changes discuss chapters switch practice inkpad bookmarks` once using `overlap_text.py`. Include the later course as above. Use one unique output per measurement. Examples for independent reproduction do not imply every experiment has finished.
+
+```powershell
+python -I -B -u scope_run.py --width wide --course chapter --seed 1
+python -I -B -u north_run.py chapterwide1
+python -I -B -u north_prob.py chapterwide1
+python -I -B -u north_prob_scores.py
+python -I -B -u overlap_grade.py --label v2reuseexample chapterwide1
+python -I -B -u bind_scores.py
+python -I -B -u quarto_scores.py
+python -I -B -u roomlight.py --kind pad --width wide --seed 1
+python -I -B -u pad_trial.py --width wide --seed 1 --pairs 32 --model bookmark --modes clean miss --name v2backpagewidefull1
+python -I -B -u pad_scores.py
+python -I -B -u report.py
+```
+
+Check [training](metrics/books_training.csv), [first samples](metrics/books_speech.csv), [width decision](metrics/books_independent_width.csv), [reasoning](metrics/books_north.csv), [conditional preferences](metrics/books_north_likelihood.csv), [intervention grades](metrics/books_interventions.csv), [cost](COSTS.md) and [the register](LEDGER.md). The numeric screens grant no permission to operate a device.

@@ -93,3 +93,7 @@ python -I -B -u report.py
 ```
 
 Check [costs](COSTS.md) and [the experiment ledger](LEDGER.md) for actual status, predictions, commitments, exposures and failed runs. A recipe in the table does not imply that the run has completed or passed.
+
+## Reasoning and retention
+
+See [paired experiments](REASONING.md) for the long reading course, conditional width comparison, workbook and controls. BACKPAGE retests the old choice of field after learning to open a previous note.

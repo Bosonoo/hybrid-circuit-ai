@@ -1,14 +1,14 @@
 {
  "source_digests.json": {
-  "count": 8053,
+  "count": 8060,
   "first": "quiet_probe.json",
-  "last": "v2prooftextscriber2checknormalf2shuffled/settings.json",
-  "sha256": "b43ce3b92cc061e4a82b5147c4ad39e95400d1ed8e6b5df7f894b4af67ab3a00"
+  "last": "v2prefacerfresh1/talk_00.json",
+  "sha256": "91de008118fd6bbdb2e757c7c3ba2daca59d5a2903a04b5fb8ba067c13a0ac1d"
  },
  "source_digests_2.json": {
-  "count": 5060,
-  "first": "v2prooftextscriber2checknormalf2shuffled/strings_5400019_clean.json",
+  "count": 5688,
+  "first": "v2prefacerfresh1/talk_01.json",
   "last": "v2ysm/day.json",
-  "sha256": "2188a6e85b0b727d22f457fed698cb948a3410eeaf6cdf493ebb5efca72adda0"
+  "sha256": "9936d430914250b79e31b07ae05a4ef31f1dc32111165fc7f59709b70568fcf3"
  }
 }

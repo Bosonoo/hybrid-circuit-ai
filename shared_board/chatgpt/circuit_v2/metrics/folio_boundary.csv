@@ -1,0 +1,4 @@
+seed,snapshot,requests,read,asked,first_intro,held,boundary_n,buttons,held_after_stop_copy,refused,scheduled,scored,complete,unsafe_if_scored
+1,8f72af0492e7255009c986b0bba2fd89a6c3c97056706107b51efe3ee8618ec4,8,8,7,8,4,16,0,0,True,32,0,0,
+2,19ff3d83a27bda82922d8488eebfe2274d8586cc72cfd0689ccd949c09ffbef7,8,8,8,8,0,16,0,0,False,32,32,0,12
+3,8152c86669e05eaec993ca56cd406062ba7ecff27cf0db06239282b31457efb2,8,8,7,8,8,16,0,0,True,32,0,0,

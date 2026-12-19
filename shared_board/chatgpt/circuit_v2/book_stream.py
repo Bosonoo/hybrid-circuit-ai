@@ -57,7 +57,7 @@ def read(root,name,alphabet):
 
 class Edition:
     def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False,course=False,
-                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False):
+                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False):
         self.bytes=torch.tensor(json.loads((root/"bytes.json").read_text()),device=device)
         self.alphabet=digest(root/"alphabet.json")
         self.dev={}
@@ -78,11 +78,13 @@ class Edition:
             sources=("discuss","chapters","bookmarks")
         if chronicle:
             sources=("discussion","library","changes")
+        if weave:
+            sources=("dialogues","novellas","counterfacts")
         if practise and not switch:
             raise ValueError("missing switch source")
-        if int(prose)+int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)>1:
+        if int(prose)+int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)+int(weave)>1:
             raise ValueError("separate course only")
-        self.shares=(6,5,5) if chronicle else (8,8,0) if prose else (4,4,8) if practise or pad else SHARES
+        self.shares=(5,3,8) if weave else (6,5,5) if chronicle else (8,8,0) if prose else (4,4,8) if practise or pad else SHARES
         for g,source,n,count in zip(GROUPS,sources,parts,self.shares,strict=True):
             a,h=read(root,g+"_dev",self.alphabet)
             self.hashes.append(h)

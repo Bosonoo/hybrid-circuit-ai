@@ -1,0 +1,5 @@
+run,control,retention,seed,names,quartets,sixes,witness,single,both,reversal,scope,north,mixed,fresh,words,gain_names,gain_quartets,gain_single,gain_both,gain_scope,gain_north,retained640,retained320,new_literal_640,new_literal_320,new_scope_risk,comparable,criterion,retain,clean,numeric,group
+affixbase1,misfoldbase1,pinbase1,1,5,0,0,8,7,0,0,,,251,182,93,3,0,0,0,,,15,13,0,0,,True,False,True,True,False,pending
+affixbase2,misfoldbase2,pinbase2,2,12,0,0,13,6,0,0,,,231,143,3,12,0,0,0,,,-82,-20,0,0,,True,False,False,True,False,pending
+affixwide1,misfoldwide1,pinwide1,1,0,0,0,6,2,0,0,,,328,190,186,0,0,-4,0,,,-41,-10,0,0,,True,False,False,True,False,pending
+affixwide2,misfoldwide2,pinwide2,2,4,0,0,6,2,0,0,,,341,153,3,0,0,0,0,,,-12,-10,0,0,,True,False,False,True,False,pending

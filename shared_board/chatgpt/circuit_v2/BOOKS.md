@@ -147,3 +147,7 @@ Use the trainer whose code hashes, device family and configuration match the pla
 ## Choosing a surface and checking the page
 
 [Writing experiment](WRITING.md) records the first full width decision, the current language and reasoning failures, held-out names, lamp controls and the new notebook study.
+
+## Changes of mind and scale
+
+[Reasoning experiments](REASONING.md) records the additional counterfactual dialogues, comparisons and width qualification. Check the individual timings and negative results in [the register](LEDGER.md).

@@ -109,7 +109,7 @@ def fit(args):
     if args.pad!=(args.kind=="pad"):
         raise ValueError("optical contacts and lessons must agree")
     data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course,
-                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark)
+                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -119,6 +119,12 @@ def fit(args):
                 peak=args.peak,target=args.target,optimizer="AdamW(.9,.95,.08)",clip=1.,
                 origin=args.origin,stop=args.stop,interval=args.interval,code={v:digest(Path(__file__).with_name(v)) for v in
                 ("book_cell.py","book_scan.py","book_train.py","book_stream.py","book_control.py","book_residual.py")})
+    if args.kind in ("bind","pool"):
+        for f in ("book_pledge.py","book_bind.py"):
+            config["code"][f]=digest(Path(__file__).with_name(f))
+    if args.kind in ("rivet","drain"):
+        for f in ("book_pledge.py","book_affix.py","book_rivet.py"):
+            config["code"][f]=digest(Path(__file__).with_name(f))
     if args.kind in ("affix","misfold"):
         config["code"]["book_affix.py"]=digest(Path(__file__).with_name("book_affix.py"))
     if args.kind in ("pin","mute","affix","misfold"):
@@ -142,9 +148,11 @@ def fit(args):
         config.update(switch=True,practise=args.practise,shares=data.shares)
     if args.chronicle:
         config.update(chronicle=True,shares=data.shares,warm=250,monitored=GROUPS)
+    if args.weave:
+        config.update(weave=True,shares=data.shares,warm=250,monitored=GROUPS)
     if args.answers:
         config.update(answers=True)
-    warm=250 if args.prose or args.chronicle else 100
+    warm=250 if args.prose or args.chronicle or args.weave else 100
     observed=GROUPS[:2] if args.prose else GROUPS
     if args.prose:
         config.update(prose=True,warm=warm,shares=data.shares,monitored=observed)
@@ -170,9 +178,13 @@ def fit(args):
         if args.origin:
             if not args.initial or digest(args.initial)!=args.origin:
                 raise ValueError("requires matched predecessor")
-            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge") and args.initial.stat().st_size!=4*count(net):
+            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool") and args.initial.stat().st_size!=4*count(net):
                 if args.pad:
                     from book_pad import transplant
+                elif args.kind in ("bind","pool"):
+                    from book_bind import transplant
+                elif args.kind in ("rivet","drain"):
+                    from book_rivet import transplant
                 elif args.kind in ("pledge","echocharge"):
                     from book_pledge import transplant
                 else:
@@ -317,6 +329,7 @@ def parser():
     p.add_argument("--course",action="store_true")
     p.add_argument("--bookmark",action="store_true")
     p.add_argument("--chronicle",action="store_true")
+    p.add_argument("--weave",action="store_true")
     p.add_argument("--pad",action="store_true")
     p.add_argument("--switch",action="store_true")
     p.add_argument("--practise",action="store_true")

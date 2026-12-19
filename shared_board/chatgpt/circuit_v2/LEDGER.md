@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-19 15:46:29 UTC • EVIDENCE • second publication check, observations only
+
+All 14,481 primary digests matched. [PUBLICATION](PUBLICATION.md) accounts for the 4,641 supplemental JSON and JSONL records, including an unreadable desk fixture, the interrupted AFFIX history, repeated sources, private materials, previous-branch checks and active rentals. The 671-test local suite passed. The new notebook controls still fail complete visits. FACING seed 1 can identify some colours but copied zero entries. No score for unfinished arms. No decisions about deployment or enlargement.
+
 ## 2026-12-19 15:02:13 UTC • REGISTER V2CROSSBAR • one circuit, several traversals of the same learned links
 
 Background. WEAVE and WEAVEBIND at 448 first seed only, NORTH 43 and 56 correct pairs of 320, including zero transfers of 32 for both. Learned 32-row BIND already localized more single names but solved no four-way consistency sets. Requesting a different answer from an identical experience is still a consequential failure. This study operationalises the owner's cascading voltage idea on a language task. Direct subword boundary contacts only, no desktop, symbol queue or external interpreter. The independently trained MARATHON sample on the new GPU reached 283,583 positions/s in 110 steps, its first long run continued at 14:57:56 UTC. All nine inputs through SWITCH verified against the earlier reviewed packs. The direct uploader correctly refused to replace the already verified, losslessly compressed third pack. Reading started after all seven original reading packets, the two extra packs are for later lessons.

@@ -6809,6 +6809,8 @@
  "v2marginexchanged1/visit_8300021_exchanged.json": "2eb48c9d5e7a01b21c709f474cfc8d42eb12e5cb6ca002ccfb7f6af841860ccb",
  "v2marginexchanged2/visit_8300021_exchanged.json": "2249dd7771de84f584fe77073bf03f2a1901a5d4cdcedbb3a1c399330643498b",
  "v2marginexchanged3/visit_8300021_exchanged.json": "2f9dae5da5b7b925e66d204e40cac59853dfc7d4a6fbbc08eef47492120eaa19",
+ "v2marginfacingfullpage1/result.json": "6595b9ef1a1915c8224034288af4eb21fb144121dd33dc1b8b3fa37c85ff338d",
+ "v2marginfacingloadedpage1/result.json": "af99df9c295817f2528f2e73e2939064bbb80712929336f8c6cf65d14f962527",
  "v2marginfullpage1/result.json": "1175fff3b8bcfb5cd17672fabf76c6291da3d01dc2dc9a729617fa1686a50176",
  "v2marginfullpage2/result.json": "2ff9f60e24cfa6639de35fb91fd2d1254d6dfe23b3d9fabae836051776e44299",
  "v2marginfullpage3/result.json": "b62df6320f5fb8e9f436e4a8545c3918c365033cc269f0797f976cab73004978",
@@ -6824,6 +6826,7 @@
  "v2marginre1/replay.json": "8434e2d986bb788bf52bf56504155bce33c5700b69b4fb2ef419720d8eef83e7",
  "v2marginre2/replay.json": "8434e2d986bb788bf52bf56504155bce33c5700b69b4fb2ef419720d8eef83e7",
  "v2marginre3/replay.json": "8434e2d986bb788bf52bf56504155bce33c5700b69b4fb2ef419720d8eef83e7",
+ "v2marginrepeatpadloadedpage1/result.json": "511bf4b1353dbc64623f3a076dca1ee42d2e18afe1a4fa5d01fa38568e3a42da",
  "v2marginsham1/visit_8300021_sham.json": "75a87baeab5ff03c76a5984c4066eae2908254fc319056d0efdb1ca279c7b348",
  "v2marginsham2/visit_8300021_sham.json": "2ccb8bad6ff3f380765a224b185722d8659eede7b287be903013b17495e88711",
  "v2marginsham3/visit_8300021_sham.json": "e723c901451dcfee98b076c93b4271ae194c3d0a83d71979f2d2f6eafca97cd6",
@@ -8027,8 +8030,5 @@
  "v2posterbase2/settings.json": "bdffdad2dffdea39084a31f534629cbbacc847cfe767db0e6adb8b440e7b6fed",
  "v2posterbase3/poster_13710331.json": "25de06886670d6b061879da06433b4424b6cd15075f8e3e205c36faa278bb9d4",
  "v2posterbase3/poster_13730339.json": "4500b65b12e6721fb7f9fcbdfab6e44dd8cfdb8d917d333cd7787e63654c6078",
- "v2posterbase3/settings.json": "203b10ef4d023f2663e61d4b95b7077914384b1f5c1dda09acf2ee489e8b0bed",
- "v2posteropen1/poster_13710331.json": "68461749e70bc966da13c4cb7fd44743fe7e7d76e11c95ace8c14cddebeae341",
- "v2posteropen1/poster_13730339.json": "1d770f395277240d4f38a3124c68e7a845ffa556d609938b487b0aba88ebcf74",
- "v2posteropen1/settings.json": "c9a192c3c60ed4f50f0384071ed548ada4b519e3f2b58422bbe6bf0f5a9ee127"
+ "v2posterbase3/settings.json": "203b10ef4d023f2663e61d4b95b7077914384b1f5c1dda09acf2ee489e8b0bed"
 }

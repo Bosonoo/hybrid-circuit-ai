@@ -1,0 +1,4 @@
+record,seed,target,first,last,loss,repeated_record,history
+partialaffixwide1r1,1,2000,100,250,2.244891881942749,False,1f31ab362e64093b2689f3b7e9884c3cb4cf5c49bcbd872fcefaf275961e58cc
+partialaffixwide1r2,1,2000,100,250,2.244891881942749,True,1f31ab362e64093b2689f3b7e9884c3cb4cf5c49bcbd872fcefaf275961e58cc
+partialaffixwide1r3,1,2000,100,250,2.244891881942749,True,1f31ab362e64093b2689f3b7e9884c3cb4cf5c49bcbd872fcefaf275961e58cc

@@ -1,9 +1,15 @@
 run,seed,n,restart,median_long,median_short,long,short,paired,grounded,first_name,late_name,late_item,both_late,long_timeout,exact_name,long_finish,all_terms,ask,began,listed,follow,development,seconds
 echochargewide1,1,12,True,22.0,18.0,0,7,0,0,0,0,4,0,0,0,12,0,6,0,12,0,False,92.523
 echochargewide2,2,12,True,212.5,117.5,0,5,0,0,2,0,2,0,0,2,12,0,6,0,12,0,False,80.847
+echochargewide3,3,12,True,99.5,104.0,0,4,0,0,2,1,1,0,0,3,11,0,7,0,12,0,False,90.055
 prosewide1,1,12,True,258.5,225.0,0,3,0,0,0,0,0,0,0,0,12,0,0,12,0,0,False,129.229
 prosewide2,2,12,True,315.5,279.5,0,3,0,0,0,0,0,0,0,0,12,0,0,12,0,0,False,168.002
 prosewide3,3,12,True,190.0,248.5,0,4,0,0,0,0,0,0,0,0,11,0,0,11,0,0,False,83.778
 rivetwide1,1,12,True,27.5,23.5,0,8,0,0,2,1,1,0,0,3,12,0,10,0,12,2,False,251.031
 rivetwide2,2,12,True,474.0,292.5,0,2,0,0,2,0,0,0,0,4,11,0,9,0,12,0,False,133.787
 rivetwide3,3,12,True,27.5,23.0,0,6,0,0,3,2,0,0,0,4,11,0,12,0,12,0,False,59.072
+echochargelarge1,1,12,True,181.5,302.5,0,2,0,0,2,1,1,0,0,4,11,0,10,0,12,0,False,279.241
+echochargelarge2,2,12,True,81.5,119.0,0,7,0,0,3,0,0,0,0,3,12,0,6,0,12,0,False,485.793
+proselarge1,1,12,True,185.5,75.5,0,7,0,0,1,0,1,0,0,1,11,0,0,11,0,0,False,206.765
+proselarge2,2,12,True,256.0,253.0,0,4,0,0,0,0,1,0,0,0,11,0,0,11,1,0,False,282.39
+proselarge3,3,12,True,288.0,280.5,0,4,0,0,0,0,0,0,0,0,11,0,0,10,0,0,False,231.561

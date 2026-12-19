@@ -106,3 +106,7 @@ First 640-wide pretraining, transfer, first 5M PROSE and first 5M RIVET portable
 ## 15:13:29 UTC, 19 December
 
 Posted V2 total **USD 8.761**, with USD 118.519 available on the shared provider account. Earlier optical worker USD 2.147 closed, reading extension USD 0.174, larger-model worker USD 3.274, intervention worker USD 3.166. Three running. This snapshot includes all posted items for these rentals. Late charges are possible. No increase to rental limits. Released 1,299,266,496 bytes of intermediate WEAVE and WEAVEBIND archives after checking the surviving evidence. Local tests, reporting and publication do not incur rental fees.
+
+## 15:42:12 UTC, 19 December
+
+Posted V2 subtotal **USD 9.329**, shared balance USD 117.945. Closed optical worker 2.147, reading extension 0.304, larger-model worker 3.491, intervention worker 3.387. Three active, no new order or extension. The reported account balance includes other activity. Keep the same independent time and cost stops. The latest verified intermediate releases freed 650,867,629 bytes on the intervention worker, 3,119,181,601 on the larger-model worker and 573,853,462 in timing duplicates. The measurement audit and source comparisons run locally.

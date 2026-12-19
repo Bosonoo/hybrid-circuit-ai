@@ -1058,6 +1058,8 @@ def report():
         scrap_scores.emit()
         import crossbar_scores
         crossbar_scores.emit()
+        import marathon_scores
+        marathon_scores.emit()
         import cast_scores
         cast_scores.emit()
         import overlap_scores

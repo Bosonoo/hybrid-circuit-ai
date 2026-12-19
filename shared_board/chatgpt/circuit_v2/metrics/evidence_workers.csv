@@ -1,0 +1,18 @@
+survey,arm,utc,group,state,n
+first,base,2026-12-19 15:33:30 UTC,checks,exact,83
+first,base,2026-12-19 15:33:30 UTC,duty,exact,83
+first,base,2026-12-19 15:33:30 UTC,fixture,exact,3
+first,base,2026-12-19 15:33:30 UTC,history,exact,104
+first,base,2026-12-19 15:33:30 UTC,request,exact,80
+first,base,2026-12-19 15:33:30 UTC,spell,exact,21
+first,base,2026-12-19 15:33:30 UTC,witness,exact,45
+first,long,2026-12-19 15:33:34 UTC,fixture,exact,1
+first,long,2026-12-19 15:33:34 UTC,history,exact,1
+first,long,2026-12-19 15:33:34 UTC,history,in flight,1
+first,wide,2026-12-19 15:33:17 UTC,checks,exact,96
+first,wide,2026-12-19 15:33:17 UTC,duty,exact,96
+first,wide,2026-12-19 15:33:17 UTC,fixture,exact,2
+first,wide,2026-12-19 15:33:17 UTC,history,exact,122
+first,wide,2026-12-19 15:33:17 UTC,request,exact,96
+first,wide,2026-12-19 15:33:17 UTC,spell,exact,36
+first,wide,2026-12-19 15:33:17 UTC,witness,exact,62

@@ -14,6 +14,9 @@ rivetwide3,drainwide3,chapterwide3,3,48,0,0,92,52,0,0,193,5,513,211,212,45,0,52,
 bindwide1,poolwide1,chapterwide1,1,9,0,0,34,6,0,0,163,43,487,230,142,5,0,,,28,,11,4,0,0,0,True,False,True,True,False,failed
 bindwide2,poolwide2,chapterwide2,2,15,0,0,32,13,0,0,165,36,468,183,321,8,0,,,41,,-15,17,0,0,0,False,False,False,True,False,failed
 bindwide3,poolwide3,chapterwide3,3,13,0,0,27,5,0,0,159,25,404,181,4,10,0,,,24,,-67,-18,0,5,1,False,False,False,False,False,failed
-weavewide1,chapterwide1,chapterwide1,1,4,0,0,26,0,0,0,130,43,413,194,476,0,0,,,2,11,-63,-32,0,0,0,True,False,False,True,False,pending
-weavewide2,chapterwide2,chapterwide2,2,7,0,0,30,0,0,0,135,69,399,141,1752,-3,0,,,16,46,-84,-25,0,0,2,True,False,False,False,False,pending
-weavebindwide1,bindwide1,bindwide1,1,20,0,0,51,13,0,0,153,56,414,232,322,11,0,,,-10,13,-73,2,0,0,0,True,False,False,True,False,pending
+weavewide1,chapterwide1,chapterwide1,1,4,0,0,26,0,0,0,130,43,413,194,476,0,0,,,2,11,-63,-32,0,0,0,True,False,False,True,False,failed
+weavewide2,chapterwide2,chapterwide2,2,7,0,0,30,0,0,0,135,69,399,141,1752,-3,0,,,16,46,-84,-25,0,0,2,True,False,False,False,False,failed
+weavewide3,chapterwide3,chapterwide3,3,0,0,0,15,0,0,0,134,38,348,160,886,-3,0,,,-1,31,-123,-39,0,0,3,False,False,False,False,False,failed
+weavebindwide1,bindwide1,bindwide1,1,20,0,0,51,13,0,0,153,56,414,232,322,11,0,,,-10,13,-73,2,0,0,0,True,False,False,True,False,failed
+weavebindwide2,bindwide2,bindwide2,2,17,0,0,42,3,0,0,146,85,456,175,198,2,0,,,-19,49,-12,-8,0,0,4,False,False,False,False,False,failed
+weavebindwide3,bindwide3,bindwide3,3,14,0,0,38,11,0,0,176,56,444,198,351,1,0,,,17,31,40,17,0,0,0,False,False,True,True,False,failed

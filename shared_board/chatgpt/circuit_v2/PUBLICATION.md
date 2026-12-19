@@ -28,3 +28,30 @@ python -I -B -m unittest discover -s . -p 'test_*.py'
 ```
 
 Verification of the file list needs only Git and Python. Experiments and the complete suite require the documented runtime, source branch and local fixtures. Rebuilding measurement reports with `python -I -B report.py` additionally needs the private run records. Keep that command in a separate working copy. The weights, optimiser states, unredacted records, private text, raw prompts and generations from the training corpora, datasets, secrets, cloud access information, machine details, screenshots and owner's notes stay outside this publication. Numerical examples and invented questions written as part of the tests are public. No file here grants permission for desktop input, new purchases, uploads or messages.
+
+## Earlier archives and live jobs
+
+The first V2 publication was `3fc25b46b2a20ea25df95b692f850acd9d3223a4`. A read-only audit also checked [the previous ChatGPT branch](https://github.com/Bosonoo/hybrid-circuit-ai/tree/3b00e633232ba84256217456da3c3c8320e5a10b/shared_board/chatgpt). Use [prior_research.py](prior_research.py) with the previous clean checkout and the local V1 records. With `--round2` the older archive check verified all 5,614 original JSON entries including 2,946 results (126 in the repeat folder and 12 restarts), 1,734 samples, seven stopped records and 216 overnight entries. It checked all example fields, 3,072 long histories, 720 visits including 7,200 replies and 691,200 action ticks, 48 two-night histories and 129 restart sequences across 36 morning files. These are overlapping categories.
+
+For round three [the comparison](metrics/earlier_sequence_audit.csv) reports all 42 R3HR, R3I and R3IR individual results against the corresponding public aggregate, plus fingerprints and summary counts for each two-example sample. All shared fields agree. The separate probe export has the same 80 rows as the R3K fresh probe. These 85 additional records have no new independent fit. Keep the private examples out of Git.
+
+At 15:33 UTC the first [worker comparison](metrics/evidence_workers.csv) checked 932 extant history, fixture and measurement entries across three active workers. [Individual receipts](metrics/evidence_runs_first.csv) use canonical numerical records. At collection, 931 matched and one MARATHON history was still being written. Rebuilding [the comparison](training_receipts.py) against later results can confirm an earlier prefix. [Three partial records](metrics/evidence_stopped.csv) have one identical AFFIX seed-1 history through update 250 of 2,000, loss 2.244892. Treat those as one interruption. These checks cannot recover files that had already disappeared before collection. Closed earlier workers are represented by the locally preserved records and contemporaneous reports.
+
+```powershell
+python -I -B prior_research.py --old $oldCheckout --data $oldPrivateRoot --round2
+python -I -B training_receipts.py
+```
+
+The previous branch, the other agent's branch and main have no publication changes from this work. The second local test pass completed 671 tests in 194.681 seconds. Software tests do not qualify a checkpoint for deployment.
+
+## Full local reconciliation at 15:44:34 UTC, 19 December
+
+The private V2 root had **19,122** JSON and JSONL files. The 14,481 primary hashes all matched on disk. [The supplemental inventory](metrics/evidence_inventory.csv) accounts for the other 4,641 by opaque identity and [public disposition](metrics/evidence_categories.csv). The groups are 1,021 pack files, 583 worker files, 306 book files, 1,680 settings and 1,051 other files. Of these, 949 repeat primary records and 300 repeat another supplemental record, 3,073 have safe numeric fields, 162 have digest evidence only and 156 are private operational or source material. One CPU desktop check stopped during JSON serialization of a numerical integer. It earns no result. The later separate check recorded 40/40 agreement.
+
+[Settings](metrics/evidence_settings.csv) and [supplementary results](metrics/evidence_summaries.csv) report whitelisted fields. Configuration and numeric rows can refer to the same file. A hash documents the source available at collection. A hash alone cannot reconstruct withheld text or prove an outcome. Settings, package copies, current work, repeated logs and scores are different things. Use the [time-stamped totals](metrics/evidence_manifest.json) for the latest rebuild. The first publication and subsequent inventories have different cutoffs as the studies continue.
+
+```powershell
+python -I -B evidence_audit.py
+```
+
+This offline check verifies the two primary shards, inventory checksums and membership counts. Only with the private records can `python -I -B evidence_audit.py --build --deep` also verify the individual raw hashes and rebuild all tables. Local runs use the numerical sources present at their own cutoffs.

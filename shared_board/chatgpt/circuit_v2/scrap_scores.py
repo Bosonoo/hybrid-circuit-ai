@@ -175,7 +175,15 @@ def emit():
         t=totals[0]
         if t["study"]!="control":
             pooled.append(together(t["run"],t["study"],items))
-    for label,rows in (("scrap",allrows),("scrap_trials",metadata),("scrap_joint",pooled)):
+    # A row for every attempt, including the failed-prefix branches.
+    # Keep the original reference in its own file as these trials grow.
+    import document_scores
+    document_scores.emit(allrows,pooled)
+    reference=[d for d in metadata if d["run"].startswith("bookmark")]
+    for name in sorted({d["run"] for d in metadata if not d["run"].startswith("bookmark")}):
+        assert re.fullmatch("(pagebase|scrapbook|mingle)(wide|base)[123]",name)
+        report.output("books_scrap_trials_"+name+".csv",[x for x in metadata if x["run"]==name])
+    for label,rows in (("scrap",allrows),("scrap_trials",reference),("scrap_joint",pooled)):
         if rows:
             report.output("books_"+label+".csv",rows)
     print(len(allrows),"tasks",len(pooled),"joint",sum(d["joint"] for d in pooled),"structural screens")

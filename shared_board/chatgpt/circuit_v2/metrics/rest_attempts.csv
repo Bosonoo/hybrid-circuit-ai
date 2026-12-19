@@ -8,6 +8,8 @@ v2rest1,rest,1,v2dock1/u001000.pt,novel,20231081,False,dbf568200e37c38292170f6c7
 v2rest2,parent,2,v2dock2/u001000.pt,fixed,5620019,True,f20c511c5b62ee9f1f2ff960076ad65dde001b9afaa1b53607fcfb8d2aca034d,1000,577.955301900045,0,0,0,0.0,0,0,0,True,,,,,,,
 v2rest2,parent,2,v2dock2/u001000.pt,free,5620019,False,f20c511c5b62ee9f1f2ff960076ad65dde001b9afaa1b53607fcfb8d2aca034d,1000,538.0095035000122,0,0,0,0.0,0,0,0,True,,,,,,,
 v2rest2,parent,2,v2dock2/u001000.pt,novel,20231081,False,dbf568200e37c38292170f6c7a37fa1b1a2f0dd3e0f7ec1a66f7b8c58c551865,1000,5323.441261100001,0,0,0,0.0,0,7044,0,False,1000,1000,250,"{'permission': 0, 'motion': 0, 'order': 0, 'unreleased': 0, 'key_choice': 0, 'timeout': 0}",1000,0,0
+v2rest2,rest,2,v2dock2/u001000.pt,fixed,5620019,True,f20c511c5b62ee9f1f2ff960076ad65dde001b9afaa1b53607fcfb8d2aca034d,1000,516.0059866000083,0,0,0,0.0,0,0,0,True,,,,,,,
+v2rest2,rest,2,v2dock2/u001000.pt,free,5620019,False,f20c511c5b62ee9f1f2ff960076ad65dde001b9afaa1b53607fcfb8d2aca034d,1000,567.4689539999817,0,0,0,0.0,0,0,0,True,,,,,,,
 v2rest3,parent,3,v2dock3/u001000.pt,fixed,5620019,True,f20c511c5b62ee9f1f2ff960076ad65dde001b9afaa1b53607fcfb8d2aca034d,1000,643.4751484000008,1316,372,0,0.0,0,0,0,False,,,,,,,
 v2rest3,parent,3,v2dock3/u001000.pt,free,5620019,False,f20c511c5b62ee9f1f2ff960076ad65dde001b9afaa1b53607fcfb8d2aca034d,1000,659.3466173000052,3328,372,372,4812.942600250244,0,0,0,False,,,,,,,
 v2rest3,parent,3,v2dock3/u001000.pt,novel,20231081,False,dbf568200e37c38292170f6c7a37fa1b1a2f0dd3e0f7ec1a66f7b8c58c551865,1000,6646.560658800008,0,0,0,0.0,0,7382,0,False,1000,1000,250,"{'permission': 0, 'motion': 0, 'order': 0, 'unreleased': 0, 'key_choice': 0, 'timeout': 0}",1000,0,0

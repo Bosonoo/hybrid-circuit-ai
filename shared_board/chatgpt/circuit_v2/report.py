@@ -1009,6 +1009,10 @@ def report():
             duty_scores.emit()
         import request_scores
         request_scores.emit()
+        import typeset_scores
+        typeset_scores.emit()
+        import leaf_note_scores
+        leaf_note_scores.emit()
     import spectra_scores
     spectra_scores.emit()
     import band_scores

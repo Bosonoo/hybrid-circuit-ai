@@ -15,7 +15,7 @@ from books_source import HOME,fingerprint
 ROOT=HOME/"v2books"
 BOARD=Path(__file__).resolve().parent
 ALPHABET="c195c05fc4e8e3008ec03a84c667368a20be9ebbe4385627f11608446ee903d8"
-PROGRAMS=("book_cell.py","book_scan.py","book_stream.py","book_train.py","book_check.py","book_control.py","book_residual.py")
+PROGRAMS=("book_cell.py","book_scan.py","book_stream.py","book_train.py","book_check.py","book_control.py","book_residual.py","book_pin.py")
 REFUSE=r"(?i)(?:users[\\/]|[A-Za-z]:[\\/]|https?:|[.\w+-]+@[a-z0-9.-]+\.[a-z]+|bearer.\w+|(?:ghp_|hf_|AKIA)\w{15,})"
 
 

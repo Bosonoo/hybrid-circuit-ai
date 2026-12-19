@@ -40,6 +40,9 @@ Use the project Python with NumPy, PyTorch and tokenizers. Include pyarrow for l
 $h = Join-Path $HOME 'Documents/data/hybrid-circuit-v2'
 $d = Join-Path $h 'v2books/edition1'
 $w = Join-Path $h 'v2workspaceprivate'
+$env:CUBLAS_WORKSPACE_CONFIG = ':4096:8'
+$env:OMP_NUM_THREADS = '1'
+$env:OPENBLAS_NUM_THREADS = '1'
 New-Item -ItemType Directory -Path $w
 python -I -B -u books_source.py chat0 chat1 chat2 chat3 chatdev sample fiction
 python -I -B -u books_data.py fit dev
@@ -84,3 +87,59 @@ For the rest use the same call `book_train.py --device cuda --data $d --seed N -
 | PROSE | Both RC sizes. T=32000, `--prose --copies 2 --parts 26,25,0 --target 32000 --interval 1000 --save 8000 --stop 3 --peak 0.0015`. Restart from 100 with ten-step proof for each first seed. |
 
 Default 16 streams × 256 symbols, seven dialogue, six fiction and three exercises. Every exercise includes the role, own prior answers at test and no type selector. All text including user input receives a next-symbol loss, with ends but no BOS or role targets. No backpropagation through the previous 256-symbol block. Fused AdamW, betas .9/.95, decay .08, clip 1, peak .002, 100 warmup updates then cosine to a tenth. CUDA uses bfloat16 projections and float32 recurrent updates. Two copies double the number of streams. PROSE uses equal natural dialogue and fiction streams, 250 warmup and measures its two 65,536-symbol slices for stopping. Both extended studies stop after three consecutive 1,000-update blocks fail to lower geometric mean assistant bits per byte by .1%. The three-task STUDY includes the lesson slice in that test. Stop on the final measured weights and keep the failures. See [ledger](LEDGER.md) for the predictions, gates and audit trail.
+
+## Transferring a reading lesson
+
+DRAFT restores the earlier plan on 192/192 larger visits. The responses across all tasks were 254/279/259 small, 359/309/297 larger and 76/79/90 residual GRU. In the independent 320-history panel the same readers managed 68/55/43, 45/81/41 and 37/22/26. Every one of those nine fits scored zero on both the named question and named miniature groups. On the more familiar permission panel the larger runs promised an action on 15/29/17 of 32 negative cases. Longer practice on the original drills, STUDY, did no better overall. It stopped after 6/7/9 thousand small updates and 8/5/10 thousand larger ones, with 267/157/116 and 182/217/146 correct out of 640. Each plateau ended training.
+
+The PROSE training revision is `43457c3fddbf43da28e36f27f44bd42186a2069b`. For FORM and COLD use this same code and `--mix --brief --peak 0.00045` for 2,000 updates. Both have a fresh optimiser. Only FORM starts from the corresponding final PROSE coefficients. Set `--initial "$w/prosebase1/parameters.f32" --origin $sha` for small seed 1, where `$sha = (Get-FileHash "$w/prosebase1/parameters.f32" -Algorithm SHA256).Hash.ToLowerInvariant()` after checking the preceding log. Use `prosewide` for medium. For the first transferred run at each size verify 110 against 100 plus ten as above with the origin on both calls.
+
+The new course supplements the existing sources with [PG19](https://huggingface.co/datasets/emozilla/pg19), [Tulu-3 instruction following](https://huggingface.co/datasets/allenai/tulu-3-sft-personas-instruction-following) and [Cosmopedia](https://huggingface.co/datasets/HuggingFaceTB/cosmopedia). Source revisions, byte counts and digests are in `book_library.py`. Older books can include outdated and prejudicial content even after filtering. Use for private experiments. Reserved by author string before sampling, 681 practice and 102 held chapter extracts from two shards. The alternatives train with the same new subjects and code. Only ANSWER removes user next-piece losses. Tokens and recurrent inputs are identical.
+
+```powershell
+python -I -B -u book_library.py requests cosmos0 shelf0 shelf1
+python -I -B -u book_chapters.py shelf0 shelf1
+python -I -B -u book_course.py practice chapters discuss
+python -I -B -u book_train.py @common --course --brief --peak 0.00045 --initial "$w/prosebase1/parameters.f32" --origin $sha --through 110 --out "$w/learnprebase"
+python -I -B -u book_train.py @common --course --brief --peak 0.00045 --initial "$w/prosebase1/parameters.f32" --origin $sha --through 2000 --out "$w/learnbase1" --resume "$w/learnprebase/u000100.pt" --proof "$w/learnprebase/proof.json"
+```
+
+For ANSWER use `--answers` on both invocations with prefixes `answerpre` and `answer`. Seeds 2 and 3 run directly through 2,000. For a local numerical check run `python -I -B -u book_train.py --data $d --out "$h/v2books/courseproof" --seed 1 --kind rail --size small --through 2 --device cpu --course --brief --answers --peak 0.00045` into a fresh folder. This did two actual CPU updates and saved a checkpoint without changing the promotion criteria.
+
+## Reading first and practising responses
+
+All numbers in this section are **first seed only**. The long prompt and responses were assessed independently of the 640 and 320 task sets. Width denotes 256 × 6 or 448 × 8. The longer reading phase used 262,144,000 training symbols at each size. Both runs reproduced 81,920 decisions plus state, losses and optimiser digest over ten restarted updates. The same prompts are shared across runs.
+
+| Method | Mixed tasks out of 640, small / larger | Other requests out of 320, larger | Named question / tiny story, larger, each of 32 | Long response, words small / larger |
+|---|---|---|---|---|
+| PROSE, reading alone | 0 / 0 | 0 | 0 / 0 | 226 / 397 |
+| COLD, short practice alone at the lower rate | 135 / 228 | 45 | 0 / 0 | 192 / 305 |
+| FORM, read then practise | 310 / 450 | 120 | 4 / 0 | 233 / 332 |
+| LEARN, change the course | 157 / 291 | 193 | 22 / 10 | 369 / 349 |
+| ANSWER, change the loss mask | 232 / 344 | 219 | 21 / 14 | 168 / 359 |
+
+On the first seed the larger FORM matched all 64 echo requests, both permission replies on 32 pairs and all 64 interrupted plans. On fresh wording five of the 64 withdrawals still triggered a detected promise. The larger ANSWER got all four requests for the same subject right in 13/32 contrasts and both sides in 53/64 permission pairs. It made no detected promises on that refusal test. It also failed every harder arithmetic and order item. The short-story scorer checks the requested name, place, length and punctuation. A human still needs to assess meaning. Nothing reached the long-story threshold. LEARN used the requested name for the wrong character. On its own, asked why a wet shirt dries outside, FORM repeated the issue implausibly rather than explaining evaporation. Request form, fluency and factual correctness need separate measurements.
+
+The first larger natural answer costs on the small fixed slices were .8355/.5322 bits per byte (dialogue/fiction) after reading, .8697/.5669 after FORM, .8782/.6839 after LEARN and .8783/.6866 approximately after ANSWER. See [full precision](metrics/books_common.csv). Loss of fiction after the change of course exceeds the registered retention bound. Reusing old skills remains an open problem.
+
+## New local link comparison
+
+[PIN](book_pin.py) connects the first 256 input electrodes across 24 mutable rows inside the same lexical cascade. Every link relaxes toward a bounded signed drive. Rate comes from the third layer's input and one delayed drive. A final-layer address draws from these rows and a zero-initialised coupling injects that current before the tied answer electrodes. Read and write are trained through ordinary answer errors. Each stream adds 6,144 mutable values and each model adds 50 times its width plus 24 fitted coefficients. No list of past tokens is stored. MUTE holds all coefficients and operations equal but suppresses the preceding link charge. This comparison isolates carry. Both have an additional nonlinear path. LEARN is the parent control without that path.
+
+The attachment measured zero difference on three 137-step streams for each seed-1 reading model, both PIN and MUTE, including all inherited states. The new parameter counts are 4,996,632 and 17,920,920. Test gradient onset, reading order and boundary reset with `python -I -B -u -m unittest discover -s . -p 'test_book_pin.py'`. Use the LEARN invocations above, setting the value after `--kind` in `$common` to `pin` or `mute` and replacing the output prefixes. Match the original PROSE hash of the same size and seed. There is no selective checkpoint search. Scores and numerical traces belong in the same metrics as LEARN.
+
+For a simulated pixel-to-key visit see [TYPESET](TYPESET.md). A lexical trial alone grants no device, permission, old-skill or desktop credit.
+
+On the small first seed, ANSWER completed 171 out of the same 320 reworded requests. It satisfied all four request types for six subjects, got 13 named questions and six named miniatures, and both sides of 32 approval pairs. No false promises detected. Zero of 16 order questions and one of 16 arithmetic items. The larger seed's better task mix came with a loss in exact echoing from 64/64 on FORM to 21/64. All permission numbers measure a text test, not physical actions.
+
+## Portable restart
+
+`book_store.py` exports a checkpoint created by the current trusted training process as a fixed header and bounded contiguous arrays. The receiving side checks both file digests, the byte count, configuration, step and the ordered parameter digest against the matching log before treating it as an archive. Only the original host loads its original training checkpoint for export. The receive-side converter reads no executable code or pickle from the sending host. It rebuilds a local snapshot from the arrays. Keep all snapshots outside Git. On the local two-update CPU numerical fixture, every tensor and setting survived export and import. On a small AdamW test ten steps remained identical. See `test_book_store.py`. The first equality test asked a numeric comparator to compare a string. The corrected test compares every field by type including strings.
+
+```powershell
+python -I -B -u book_store.py export --source $originalFile --original $originalHash --dest $packet
+python -I -B -u book_store.py inspect --source $packet --original $originalHash --digest $packetHash
+python -I -B -u book_store.py restore --source $packet --original $originalHash --digest $packetHash --dest $localCopy
+```
+
+Use the trainer whose code hashes, device family and configuration match the plan, the same data shards, and a fresh output directory. The hashes prevent silent continuation with a changed model or course. A checkpoint at the last scheduled step is suitable for evaluation or a new training schedule. A true continuation requires a snapshot from an earlier step.

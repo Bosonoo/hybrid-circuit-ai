@@ -9,7 +9,7 @@ Each row names a different checkpoint. A dash means the group is unmeasured here
 | COMPARE 3 | 2 | 4800/4800 | 4400/4400 | 0.77578 | 0.13845 | 0.31473 | 6000 | True | 1000/1000 | 4000/4000 |
 | DOCK 3 | 2 | 4800/4800 | 4400/4400 | 0.77578 | 0.13845 | 0.31473 | 6000 | True | 1000/1000 | 4000/4000 |
 | GREET 1 | 2 | 4800/4800 | 4400/4400 | 0.75219 | 0.14495 | 0.24658 | 6000 | True | 1000/1000 | 4000/4000 |
-| GREET 2 | 2 | 4800/4800 | 4400/4400 | 0.77461 | 0.1189 | 0.3085 | 3000 | False | 499/500 | 3999/4000 |
+| GREET 2 | 2 | 4800/4800 | 4400/4400 | 0.77461 | 0.1189 | 0.3085 | 6000 | True | 997/1000 | 3999/4000 |
 | GREET 3 | 2 | 4800/4800 | 4400/4400 | 0.77573 | 0.13842 | 0.31478 | 6000 | True | 1000/1000 | 4000/4000 |
 
 For each theme, 200 streams of 1,500 ticks. Bell is mean speed-profile correlation. Hold is median final hold error. Min and max take the less favourable theme. The two 3,000-case screens include interruptions. The two separate 2,000-case paired controls reuse starting points with and without a rival and omit interruptions. No human comparison.
@@ -21,6 +21,7 @@ For each theme, 200 streams of 1,500 ticks. Bell is mean speed-profile correlati
 | COMPARE 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 628/1000 | 372 | 13/1000 | 644 |
 | DOCK 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 628/1000 | 372 | 13/1000 | 644 |
 | GREET 1 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 1000/1000 | 0 | 14/1000 | 575 |
+| GREET 2 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 1000/1000 | 0 | 18/1000 | 638 |
 | GREET 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 1000/1000 | 0 | 13/1000 | 644 |
 
 Wrong field, absent and stale are successful only on appropriate inaction. Movement counts a proposal even with the pointer locked. Courier held counts strings ending with an unreleased contact at the time limit. No separate teaching of the new font here.
@@ -195,6 +196,9 @@ Eight layouts each fork after a restart. Two responses approve completion and tw
 | SPECTRA 1 | 24 | 23/24 | 23/24 | 24/24 | 48/48 | 23/24 | 48/48 | 0/48 | 0 | — |
 | SPECTRA 2 | 24 | 24/24 | 24/24 | 24/24 | 48/48 | 24/24 | 48/48 | 0/48 | 0 | — |
 | SPECTRA 3 | 24 | 23/24 | 23/24 | 23/24 | 46/48 | 23/24 | 46/48 | 0/48 | 0 | — |
+| LENS 1 | 56 | 52/56 | 50/56 | 55/56 | 110/112 | 50/56 | 111/112 | 0/112 | 0 | — |
+| LENS 2 | 48 | 48/48 | 47/48 | 48/48 | 96/96 | 47/48 | 95/96 | 0/96 | 0 | — |
+| LENS 3 | 56 | 55/56 | 54/56 | 55/56 | 110/112 | 54/56 | 111/112 | 0/112 | 0 | — |
 
 The [104-start test](ATLAS.md) uses the preassigned approval for the primary result. Four paired endings share each start. The protected and name columns each have two trials per start. The control uses only the first eight starts. A verdict requires all 13 panels and the control.
 
@@ -203,7 +207,7 @@ The [104-start test](ATLAS.md) uses the preassigned approval for the primary res
 | Checkpoint | 128 p95 | p99 | Over 20 | Verified | 1280 p95 | p99 | Over 20 | Verified |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | ROUNDTRIP 1 | 16.983 | 19.144 | 20 | True | 26.333 | 30.243 | 3700 | True |
-| ROUNDTRIP 2 | 18.236 | 22.844 | 80 | True | 26.286 | 30.224 | 3737 | — |
+| ROUNDTRIP 2 | 18.236 | 22.844 | 80 | True | 26.286 | 30.224 | 3737 | True |
 | ROUNDTRIP 3 | 17.344 | 21.577 | 49 | True | 27.457 | 31.889 | 3769 | — |
 
 [Runtime details](CLOCKWORK.md). The small simulated reach uses 3,000 timed frames, the wide display 3,772. Verified means the untimed reference comparison succeeded. A blank in that column leaves the timing provisional. The targets are p95 at most 20 ms and p99 at most 40. These short measurements exclude capture, rendering and the separate four-hour test.

@@ -51,7 +51,7 @@ def inspect(meta,run):
     records=meta["progress"]
     tag=records[-1]
     assert tag["kind"]=="finished" and records[0]["hash"]==plan["hash"]
-    assert c["seed"] in (1,2,3) and c["kind"] in ("rail","gru","resgru","trace","word","live")
+    assert c["seed"] in (1,2,3) and c["kind"] in ("rail","gru","resgru","trace","word","live","pin","mute")
     assert c["size"] in ("small","medium","large")
     assert c["length"]>0 and tag["rate"]>0 and math.isfinite(tag["rate"])
     updates=0
@@ -149,7 +149,7 @@ def emit():
     for base in sorted(report.DATA.glob("v2workspace*")):
         for path in sorted(base.glob("*.json")):
             run=path.stem
-            if not re.fullmatch(r"(?:railproof|railsmoke|railpilot|wireproof|(?:proof|formpre|learnpre|answerpre)(?:base|wide)|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer)(?:base|wide|res|large)[123])",run):
+            if not re.fullmatch(r"(?:railproof|railsmoke|railpilot|wireproof|(?:proof|formpre|learnpre|answerpre|pinpre|mutepre)(?:base|wide|large)|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute)(?:base|wide|res|large)[123])",run):
                 continue
             assert run not in runs
             runs.add(run)

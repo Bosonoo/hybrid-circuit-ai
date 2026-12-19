@@ -42,3 +42,11 @@ At 08:20:22 UTC the statement showed USD 0.849 for the optical work, 0.225 for t
 ## Interim statement at 08:48:37 UTC on 19 December
 
 Optical USD 0.976, first language 0.444, second language 0.274. Total **USD 1.694 posted** from twelve rows attributed to the three V2 orders, replacing the earlier subtotal. At the same check, elapsed GPU plus disk at the quoted maxima came to about USD 1.700 exclusive of traffic. These overlap. All three orders remained supervised. No extrapolation from a shared account balance to V2 charges.
+
+## Interim statement at 09:15:43 UTC on 19 December
+
+Posted total USD **2.210**. Optical USD 1.095, first language USD .640 and second USD .475. Elapsed GPU and disk estimate USD 2.2055 before network charges. Both measures are cumulative and overlap. Includes the first nine short DRAFT fits and all six STUDY fits and overlaps the two in-progress PROSE runs. No further orders.
+
+## Interim statement at 09:41:49 UTC on 19 December
+
+Posted **USD 2.703** across the three existing V2 workers. Optical USD 1.210, first language USD .825, second language USD .668. Elapsed rent and disk estimate USD 2.692 before traffic. The statement includes the earlier work. One common interruption lost the local wait on two completed remote steps and stopped the next half of a simulator visit. Recovered the existing outputs, resumed the missing half, and obtained a complete digest-verified replacement for a partial numerical file. No new chargeable order. The same independent worker stops and the original project cap apply. Keep the unspent balance available.

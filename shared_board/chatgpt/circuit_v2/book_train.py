@@ -106,7 +106,7 @@ def fit(args):
     device=args.device
     cuda=device=="cuda"
     setup(device,args.seed)
-    data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose)
+    data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -116,10 +116,16 @@ def fit(args):
                 peak=args.peak,target=args.target,optimizer="AdamW(.9,.95,.08)",clip=1.,
                 origin=args.origin,stop=args.stop,interval=args.interval,code={v:digest(Path(__file__).with_name(v)) for v in
                 ("book_cell.py","book_scan.py","book_train.py","book_stream.py","book_control.py","book_residual.py")})
+    if args.kind in ("pin","mute"):
+        config["code"]["book_pin.py"]=digest(Path(__file__).with_name("book_pin.py"))
     if args.brief:
         config["brief"]=True
     if args.mix:
         config["mix"]=True
+    if args.course:
+        config.update(course=True,shares=data.shares)
+    if args.answers:
+        config.update(answers=True)
     warm=250 if args.prose else 100
     observed=GROUPS[:2] if args.prose else GROUPS
     if args.prose:
@@ -146,7 +152,14 @@ def fit(args):
         if args.origin:
             if not args.initial or digest(args.initial)!=args.origin:
                 raise ValueError("requires matched predecessor")
-            assign(args.initial,net)
+            if args.kind in ("pin","mute") and args.initial.stat().st_size!=4*count(net):
+                from book_pin import transplant
+                prior=make("rail",args.size,fast=cuda)
+                assign(args.initial,prior)
+                transplant(net,prior)
+                del prior
+            else:
+                assign(args.initial,net)
         elif args.initial:
             raise ValueError("missing predecessor digest")
         prev=net.initial(config["batch"])
@@ -205,7 +218,7 @@ def fit(args):
         opt.zero_grad(set_to_none=True)
         with amp():
             output,next_state=net((pair[:,:-1]&CODE).long(),prev)
-        loss=train_cost(output,pair[:,1:],early)
+        loss=train_cost(output,pair[:,1:],early,args.answers)
         loss.backward()
         grad=torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
         opt.step()
@@ -275,6 +288,8 @@ def parser():
     p.add_argument("--brief",action="store_true")
     p.add_argument("--mix",action="store_true")
     p.add_argument("--prose",action="store_true")
+    p.add_argument("--course",action="store_true")
+    p.add_argument("--answers",action="store_true")
     p.add_argument("--origin",default="")
     p.add_argument("--initial",type=Path)
     return p

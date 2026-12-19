@@ -37,7 +37,7 @@ def read(root,name,alphabet):
 
 
 class Edition:
-    def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False):
+    def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False,course=False):
         self.bytes=torch.tensor(json.loads((root/"bytes.json").read_text()),device=device)
         self.alphabet=digest(root/"alphabet.json")
         self.dev={}
@@ -46,7 +46,9 @@ class Edition:
         self.copies=copies
         self.hashes=[self.alphabet,digest(root/"bytes.json")]
         sources=("talk","tales","coaching") if mix else GROUPS
-        if prose and mix:
+        if course:
+            sources=("discuss","chapters","practice")
+        if int(prose)+int(mix)+int(course)>1:
             raise ValueError("separate course only")
         self.shares=(8,8,0) if prose else SHARES
         for g,source,n,count in zip(GROUPS,sources,parts,self.shares,strict=True):
@@ -119,9 +121,11 @@ def loss_weight(packed,early=None):
     return mask*torch.where(ending,3.,1.+early.float())
 
 
-def train_cost(out,packed,early=None):
+def train_cost(out,packed,early=None,answers=False):
     loss=token_cost(out,packed)
     mask=loss_weight(packed,early)
+    if answers:
+        mask=mask*((packed&ANSWER)!=0)
     return (loss*mask).sum()/mask.sum().clamp_min(1)
 
 

@@ -163,6 +163,9 @@ def make(kind="rail",size="small",fast=True):
         return Rail(size,fast)
     if kind in ("live","trace"):
         return LinkedRail(size,fast,carry=kind=="live")
+    if kind in ("pin","mute"):
+        from book_pin import Pin
+        return Pin(size,fast,retain=kind=="pin")
     if kind=="gru":
         from book_control import Matched
         return Matched(size)

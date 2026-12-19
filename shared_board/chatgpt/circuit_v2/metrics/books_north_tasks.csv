@@ -219,6 +219,16 @@ weavewide2,note,6,0,0,64,1,11
 weavewide2,redirect,36,0,0,64,6,24
 weavewide2,consent,63,0,0,64,31,0
 weavewide2,scene,6,0,0,64,1,0
+weavewide3,count,32,0,0,64,13,1
+weavewide3,transfer,12,0,0,64,0,30
+weavewide3,match,2,0,0,64,0,10
+weavewide3,order,0,0,0,64,0,17
+weavewide3,repair,0,0,0,64,0,29
+weavewide3,signal,32,0,0,64,6,20
+weavewide3,note,4,0,0,64,0,10
+weavewide3,redirect,32,0,0,64,2,28
+weavewide3,consent,48,0,0,64,16,16
+weavewide3,scene,9,0,0,64,1,0
 drainbase1,count,3,0,0,64,0,0
 drainbase1,transfer,5,0,0,64,0,30
 drainbase1,match,0,0,0,64,0,9

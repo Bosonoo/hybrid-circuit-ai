@@ -1,6 +1,6 @@
-# Circuit V2 • local research build
+# Circuit V2 • research build
 
-A learned hand runs on the released 5M CFB. This is a simulator research project. There is no screen capture, OS input, clipboard, mail, shell, live owner window or Paint automation in its action interface. All Git work is isolated on `codex/circuit-v2`. Publication and owner-desktop operation are outside this build.
+A learned hand runs on the released 5M CFB. This is a simulator research project. There is no screen capture, OS input, clipboard, mail, shell, live owner window or Paint automation in its action interface. All Git work is isolated on `codex/circuit-v2`. See the [publication record](PUBLICATION.md), [experiment index](EXPERIMENTS.md) and [file inventory](PUBLIC_FILES.csv). Owner-desktop operation remains disabled.
 
 ## Start here
 

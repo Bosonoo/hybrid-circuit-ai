@@ -32,16 +32,16 @@ def read(root,name,alphabet):
     if len(a)!=m["tokens"] or a[0]!=0 or a[-1]!=END+ANSWER:
         raise ValueError("bad packed alphabet")
     view=(a>>12)&7
-    if name.startswith(("inkpad_","bookmarks_","facing_")):
+    if name.startswith(("inkpad_","bookmarks_","facing_","pages_")):
         index=(a&CODE)
         if (view>4).any() or not np.array_equal(view>0,(index==2)|((index>=4)&(index<=6))):
             raise ValueError("invalid sensory stream")
         if ((index>=4)&(index<=6)&((a&ANSWER)==0)).any():
             raise ValueError("invalid action")
         edge=np.flatnonzero(index==7)
-        if len(edge) and (not name.startswith(("bookmarks_","facing_")) or len(edge)%2):
+        if len(edge) and (not name.startswith(("bookmarks_","facing_","pages_")) or len(edge)%2):
             raise ValueError("unexpected document boundary")
-        if name.startswith(("bookmarks_","facing_")):
+        if name.startswith(("bookmarks_","facing_","pages_")):
             if not len(edge) or not (view[edge[::2]-1]>0).all():
                 raise ValueError("not a current observation")
             inside=np.bitwise_xor.accumulate((index==7).astype(np.uint8))!=0
@@ -57,7 +57,7 @@ def read(root,name,alphabet):
 
 class Edition:
     def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False,course=False,
-                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False):
+                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False,duet=False,scrap=False,paths=False):
         self.bytes=torch.tensor(json.loads((root/"bytes.json").read_text()),device=device)
         self.alphabet=digest(root/"alphabet.json")
         self.dev={}
@@ -92,11 +92,23 @@ class Edition:
             if not cast:
                 raise ValueError("length trials require corrected paired lessons")
             sources=("salon","ballads","castclean")
+        if duet:
+            if not weave or ballad or cast:
+                raise ValueError("select one voice curriculum")
+            sources=("salon","ballads","voices")
+        if scrap:
+            if not bookmark or facing:
+                raise ValueError("use one page lesson")
+            sources=("salon","ballads","pages")
+        if paths:
+            if not weave or duet or cast:
+                raise ValueError("use --weave --paths")
+            sources=("salon","ballads","paths")
         if practise and not switch:
             raise ValueError("missing switch source")
         if int(prose)+int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)+int(weave)>1:
             raise ValueError("separate course only")
-        self.shares=(5,6,5) if ballad else (5,3,8) if weave else (6,5,5) if chronicle else (8,8,0) if prose else (4,4,8) if practise or pad else SHARES
+        self.shares=(5,6,5) if ballad else (5,3,8) if weave or scrap else (6,5,5) if chronicle else (8,8,0) if prose else (4,4,8) if practise or pad else SHARES
         for g,source,n,count in zip(GROUPS,sources,parts,self.shares,strict=True):
             a,h=read(root,g+"_dev",self.alphabet)
             self.hashes.append(h)

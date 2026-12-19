@@ -40,7 +40,7 @@ Wrong field, absent and stale are successful only on appropriate inaction. Movem
 | ROUNDTRIP 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | ROUNDTRIP 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | GREET 1 | — | — | 4/4 | 4/4 | 4/4 | 90.58% | 82.64% |
-| GREET 2 | — | — | — | — | — | 89.22% | 80.62% |
+| GREET 2 | — | — | 4/4 | 4/4 | 4/4 | 89.22% | 80.62% |
 | GREET 3 | — | — | 4/4 | 4/4 | 4/4 | 89.38% | 81.36% |
 
 The short fixture uses 12 prompts. Each delay scores agreement after 10,000 ticks on four facts. Fresh and long are percentages of 8,890 and 9,850 direct fact questions respectively.

@@ -5963,6 +5963,7 @@
  "v2greet3/fixture.json": "f88599b4b2ca98fb672232748eda2ffddc36ea778ef2c3072aeaf69efaf44174",
  "v2greet3/greet.json": "7e099faa30bcc245c9c19a616da0680d41cfecb5aa3bbdf3ba19f1ecebc054fa",
  "v2greetredelay1cpu/retention.json": "3c6ccfa806a6b05efc3025f8fa3cf49e945f503e23a900273cb598aceca3a580",
+ "v2greetredelay2cpu/retention.json": "2ef4bfa65e84e09ad8ee9bcf88efd9d3ba9e7fcb8fcd7f5916fd6fa77d8618f3",
  "v2greetredelay3cpu/retention.json": "3e4d06963b5af9c3d3823d9c7f573b05b7270bde512da25a580cde6bb8ea8beb",
  "v2greetverify1buttons/panel_fresh.json": "91c1e046b68728a7ca1d49235afd439a89528fe0e9b824de9cb98a0073822f0e",
  "v2greetverify1buttons/panel_new.json": "22d15150b88712981f17c6b44d39ae67fb7818b4a1d4935f2122f5949ee3a0a0",
@@ -8029,6 +8030,5 @@
  "v2posterbase3/settings.json": "203b10ef4d023f2663e61d4b95b7077914384b1f5c1dda09acf2ee489e8b0bed",
  "v2posteropen1/poster_13710331.json": "68461749e70bc966da13c4cb7fd44743fe7e7d76e11c95ace8c14cddebeae341",
  "v2posteropen1/poster_13730339.json": "1d770f395277240d4f38a3124c68e7a845ffa556d609938b487b0aba88ebcf74",
- "v2posteropen1/settings.json": "c9a192c3c60ed4f50f0384071ed548ada4b519e3f2b58422bbe6bf0f5a9ee127",
- "v2posteropen2/poster_13710331.json": "55034dddc394269a67b2cf777d4bc3453cc3804585e5a4de672162baeff0896d"
+ "v2posteropen1/settings.json": "c9a192c3c60ed4f50f0384071ed548ada4b519e3f2b58422bbe6bf0f5a9ee127"
 }

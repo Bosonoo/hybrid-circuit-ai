@@ -63,6 +63,7 @@ def key_lines(v,mod,piece,power,allowed,held):
 
 class PadSheet(Typeset):
     contact_kind="pad"
+    unit_limit=48
     reads_field=False
 
     def start_sheet(self,n):
@@ -160,7 +161,7 @@ class PadSheet(Typeset):
         done=busy&~fail&(piece==3)
         state,_,_=self.consume(state,piece,power,done,lights)
         ctl=special(piece)
-        fail=fail|(busy&~done&(((self.lengths[piece]==0)&~ctl)|(units>=48)))
+        fail=fail|(busy&~done&(((self.lengths[piece]==0)&~ctl)|(units>=self.unit_limit)))
         busy=busy&~fail&~done
         target=self.byte_contacts[piece,offset].clamp_min(0)
         voltage=self.type_glyph[target]

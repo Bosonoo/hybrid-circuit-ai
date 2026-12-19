@@ -90,6 +90,8 @@ def turn(net,device,qs,state,mode="clean",restart=False,limit=160):
                counts=[state.counts[i].tolist(),s.counts[i].tolist()],ticks=t+1,read=0,begin=0,end=0,
                fault=False,forbidden=0,invalid=0,other=0,confirmed=0,held=bool(held[i]),
                levels=sha256(all_keys[i].contiguous().numpy().tobytes()).hexdigest(),
+               raw_ticks=int(all_keys[i,:,:w.body.keys.size(1)].bool().any(-1).sum()),
+               applied_ticks=int(all_keys[i,:,w.body.keys.size(1):].bool().any(-1).sum()),
                attempts=attempts,events=events,choices=choices)
         for tick,v in enumerate(history):
             start,ok,done,fault,key,act,z,new,c,write,banned,bad,other,echo,ctl,k,p,ack=v

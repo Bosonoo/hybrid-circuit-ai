@@ -1052,10 +1052,16 @@ def report():
         ballad_scores.emit()
         import afterword_scores
         afterword_scores.emit()
+        import voicework_scores
+        voicework_scores.emit()
+        import scrap_scores
+        scrap_scores.emit()
         import cast_scores
         cast_scores.emit()
         import overlap_scores
         overlap_scores.emit()
+        import vellum_overlap
+        vellum_overlap.emit()
     import spectra_scores
     spectra_scores.emit()
     import bifocal_scores

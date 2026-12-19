@@ -15,7 +15,13 @@ import release
 
 
 def lineage(config):
-    if config.get("ballad"):
+    if config.get("paths"):
+        methods=("salon","ballads","paths")
+    elif config.get("scrap"):
+        methods=("salon","ballads","pages")
+    elif config.get("duet"):
+        methods=("salon","ballads","voices")
+    elif config.get("ballad"):
         methods=("salon","ballads","castclean")
     elif config.get("cast"):
         methods=("dialogues","novellas","castclean")
@@ -66,7 +72,7 @@ def setup(run):
         if cfg.get("prose"):
             assert not cfg["origin"]
             break
-        parent=("bookmark" if p.stem.startswith(("facing","repeatpad")) else "pad" if cfg.get("bookmark") else "prose")+re.search("(?:base|wide|large)[123]$",run)[0]
+        parent=("marathon" if p.stem.startswith(("speech","consort","stock","crossbar","parallel")) else "bookmark" if p.stem.startswith(("facing","repeatpad")) else "pad" if cfg.get("bookmark") and not cfg.get("scrap") else "prose")+re.search("(?:base|wide|large)[123]$",run)[0]
         p=files(parent)
         obj=json.loads(p.read_bytes())
         assert obj["progress"][-1]["sha256"]==cfg["origin"]

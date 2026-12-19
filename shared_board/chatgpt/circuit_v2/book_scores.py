@@ -51,7 +51,7 @@ def inspect(meta,run):
     records=meta["progress"]
     tag=records[-1]
     assert tag["kind"]=="finished" and records[0]["hash"]==plan["hash"]
-    assert c["seed"] in (1,2,3) and c["kind"] in ("rail","gru","resgru","trace","word","live","pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza")
+    assert c["seed"] in (1,2,3) and c["kind"] in ("rail","gru","resgru","trace","word","live","pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza","duet","chorus","scrapbook","mingle","crossbar","parallel")
     assert c["size"] in ("small","medium","large")
     assert c["length"]>0 and tag["rate"]>0 and math.isfinite(tag["rate"])
     updates=0
@@ -149,7 +149,7 @@ def emit():
     for base in sorted(report.DATA.glob("v2workspace*")):
         for path in sorted(base.glob("*.json")):
             run=path.stem
-            if not re.fullmatch(r"(?:railproof|railsmoke|railpilot|wireproof|(?:proof|formpre|learnpre|answerpre|pinpre|mutepre|switchpre|practisepre|padpre|pledgepre|echochargepre|chapterpre|anchorpre|affixpre|misfoldpre|bookmarkpre|rivetpre|drainpre|bindpre|poolpre|weavepre|weavebindpre|facingpre|repeatpadpre|weaverivetpre|weavedrainpre|castpre|castoffpre|balladpre|stanzapre|cadenzapre)(?:base|wide|large)|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute|switch|practise|pad|pledge|echocharge|chapter|anchor|affix|misfold|bookmark|rivet|drain|bind|pool|weave|weavebind|facing|repeatpad|weaverivet|weavedrain|cast|castoff|ballad|stanza|cadenza)(?:base|wide|res|large)[123])",run):
+            if not re.fullmatch(r"(?:railproof|railsmoke|railpilot|wireproof|(?:proof|formpre|learnpre|answerpre|pinpre|mutepre|switchpre|practisepre|padpre|pledgepre|echochargepre|chapterpre|anchorpre|affixpre|misfoldpre|bookmarkpre|rivetpre|drainpre|bindpre|poolpre|weavepre|weavebindpre|facingpre|repeatpadpre|weaverivetpre|weavedrainpre|castpre|castoffpre|balladpre|stanzapre|cadenzapre|solopre|duetpre|choruspre|marathonpre|speechpre|consortpre|pagebasepre|scrapbookpre|minglepre|stockpre|crossbarpre|parallelpre)(?:base|wide|large)|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute|switch|practise|pad|pledge|echocharge|chapter|anchor|affix|misfold|bookmark|rivet|drain|bind|pool|weave|weavebind|facing|repeatpad|weaverivet|weavedrain|cast|castoff|ballad|stanza|cadenza|solo|duet|chorus|marathon|speech|consort|pagebase|scrapbook|mingle|stock|crossbar|parallel)(?:base|wide|res|large)[123])",run):
                 continue
             assert run not in runs
             runs.add(run)

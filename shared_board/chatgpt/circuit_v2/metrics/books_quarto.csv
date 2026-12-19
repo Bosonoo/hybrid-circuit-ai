@@ -1,0 +1,5 @@
+course,seed,restart,at18_640,at52_640,at18_320,at52_320,new_literal_640,new_literal_320,at18_risk,at52_risk,full_chat,full_fiction,common_chat,common_fiction,natural,mixed,transfer,eligible
+prose,1,True,0,0,0,0,0,0,3,2,10.73129,7.83505,9.86015,7.65365,True,True,True,True
+echocharge,1,True,473,483,210,212,0,0,0,0,8.78303,6.14281,8.78303,6.14281,True,True,True,True
+prose,2,,0,0,0,0,0,0,0,3,10.58871,8.81462,10.20064,8.82724,True,True,True,True
+echocharge,2,,455,491,185,231,0,0,0,0,9.20911,10.99648,9.20911,10.99648,True,True,True,True

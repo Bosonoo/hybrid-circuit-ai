@@ -68,3 +68,20 @@ Use the common examination and transfer procedures before offline scoring. The n
 python -I -B -u vellum_run.py rivetwide1
 python -I -B -u vellum_scores.py
 ```
+
+## What the circuit remembers of its own answers
+
+A word in the last message can belong to a question, an answer or an application window. The original RIVET rule permits writes to the durable bank only while listening to a user. The short-lived cascade can still respond to its own words. In [AFTERWORD](afterword_run.py) we let the circuit choose its own answer, test immediate recall and separately restore the original state for a writing request and delayed question. The immediate test cannot remind the writer.
+
+| 448-wide model | Chose a permitted option of 128 | Immediate | After writing | Complete |
+|---|---|---|---|---|
+| RIVET | 22 / 12 / 17 | 14 / 10 / 8 | 6 / 0 / 0 | 0 / 0 / 0 |
+| DRAIN | 21 / 23 / 19 | 11 / 20 / 14 | 15 / 7 / 11 | 0 / 0 / 0 |
+
+In 36 [VELLUM](vellum_cases.py) attempts, replay reproduced the original RIVET answers exactly. Of the 34 nonempty long-request answers with a normal ending, no first or last word answered correctly when asked immediately. Zero also with all state removed. I wrongly expected a last-word advantage. This task requires both remembering and interpreting the question. We cannot infer erased information from answer failure alone. [Choices](metrics/books_afterword.csv) and [word questions](metrics/books_actual.csv).
+
+The [reuse audit](metrics/books_vellum_overlap.csv) found five cases for human review among 72 long and short results. The most concerning was a short request with no stop, 2,477 words, 649 positions in training matches and a longest match of 97 words. Do not interpret length alone as writing, or a clean overlap screen as proof of originality. The four other matches are 15–18 words. All cited baselines used the same sampler. Private generated text stays beside each checked run.
+
+DUET retains alternate rows of the 32 × 192 bank for own feedback. CHORUS writes both speakers through every row. SOLO keeps the earlier owner-only rule, under the same mixed conversation, chapter and lesson practice. Supervision includes fabricated paired replies with matching user messages, corrections, short scenes and delays. The model must also choose during the test. No externally stored answer is supplied. See [the transition](book_duet.py), [lessons](book_voicework.py), [audit](voicework_audit.py) and [matched study](voicework_scores.py).
+
+The writing application comparison builds on these ideas separately. Two launcher lamps and calibrated glyph contacts enter one sensory stream. SCRAPBOOK gives eight of the reply rows to screen observations. MINGLE writes page and reply information to the same sixteen rows. PAGEBASE uses their practice without the extra conductances. The numerical state returns both lexical and physical currents on the same path as [the simulated notebook](WRITING.md). It retains major engineered boundaries, including a known font grid, encoded subwords, edge timing, permission guard and an existing HALO motor body. Count the lexical and body parameters separately. The live desktop stays disabled.

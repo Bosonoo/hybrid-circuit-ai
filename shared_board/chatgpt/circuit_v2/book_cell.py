@@ -178,9 +178,18 @@ def make(kind="rail",size="small",fast=True):
     if kind in ("rivet","drain"):
         from book_rivet import Rivet
         return Rivet(size,fast,retain=kind=="rivet")
+    if kind in ("duet","chorus"):
+        from book_duet import Duet
+        return Duet(size,fast,separate=kind=="duet")
     if kind in ("cadenza","stanza"):
         from book_cadenza import Cadenza
         return Cadenza(size,fast,timed=kind=="cadenza")
+    if kind in ("crossbar","parallel"):
+        from book_crossbar import Crossbar
+        return Crossbar(size,fast,feedback=kind=="crossbar")
+    if kind in ("scrapbook","mingle"):
+        from book_scrap import Scrap
+        return Scrap(size,fast,divide=kind=="scrapbook")
     if kind=="pad":
         from book_pad import Pad
         return Pad(size,fast)

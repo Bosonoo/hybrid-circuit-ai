@@ -1,3 +1,16 @@
 run,n,topics,replay,chose,first,immediate,used,recalled,complete,divergent,both_immediate,both_used,both_recalled,both_complete,development,seconds
+bindwide1,128,16,True,25,13,18,0,4,0,0,0,0,0,0,False,34.08
+bindwide2,128,16,True,24,13,11,0,0,0,0,0,0,0,0,False,33.54
+bindwide3,128,16,True,18,9,0,0,0,0,0,0,0,0,0,False,36.0
+drainwide1,128,16,True,21,11,11,0,15,0,0,0,0,0,0,False,45.41
+drainwide2,128,16,True,23,13,20,0,7,0,0,0,0,0,0,False,31.4
+drainwide3,128,16,True,19,10,14,0,11,0,0,0,0,0,0,False,31.47
+echochargewide1,128,16,True,23,13,10,0,9,0,0,0,0,0,0,False,35.92
+echochargewide2,128,16,True,21,12,4,0,4,0,0,0,0,0,0,False,46.23
+echochargewide3,128,16,True,16,8,6,0,10,0,0,0,0,0,0,False,40.07
+poolwide1,128,16,True,21,11,6,0,14,0,0,0,0,0,0,False,43.92
+poolwide2,128,16,True,20,11,13,0,7,0,0,0,0,0,0,False,49.35
+poolwide3,128,16,True,21,12,9,0,10,0,0,0,0,0,0,False,34.76
 rivetwide1,128,16,True,22,9,14,0,6,0,0,0,0,0,0,False,36.22
 rivetwide2,128,16,True,12,4,10,0,0,0,0,0,0,0,0,False,30.59
+rivetwide3,128,16,True,17,5,8,0,0,0,0,0,0,0,0,False,46.33

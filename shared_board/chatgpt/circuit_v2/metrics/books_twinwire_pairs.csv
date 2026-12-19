@@ -8,8 +8,12 @@ base,role,rivet,drain,3,38,-11,0,0,True,False,failed
 wide,repeat,rivet,drain,1,57,58,0,0,True,True,screen met
 wide,repeat,rivet,drain,2,61,56,0,0,True,True,screen met
 wide,repeat,rivet,drain,3,65,64,0,0,True,True,screen met
-wide,repeat,bind,pool,1,30,8,1,0,True,False,pending
+wide,repeat,bind,pool,1,30,8,1,0,True,False,failed
+wide,repeat,bind,pool,2,58,25,-1,0,True,False,failed
+wide,repeat,bind,pool,3,26,8,5,1,True,False,failed
 wide,role,rivet,drain,1,39,6,0,0,True,False,failed
 wide,role,rivet,drain,2,26,-6,0,0,True,False,failed
 wide,role,rivet,drain,3,48,-11,0,0,True,False,failed
-wide,role,bind,pool,1,8,-1,1,0,True,False,pending
+wide,role,bind,pool,1,8,-1,1,0,True,False,failed
+wide,role,bind,pool,2,13,8,-1,0,True,False,failed
+wide,role,bind,pool,3,13,10,2,-2,True,False,failed

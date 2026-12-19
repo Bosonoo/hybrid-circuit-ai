@@ -15,11 +15,11 @@ from books_source import HOME,fingerprint
 ROOT=HOME/"v2books"
 BOARD=Path(__file__).resolve().parent
 ALPHABET="c195c05fc4e8e3008ec03a84c667368a20be9ebbe4385627f11608446ee903d8"
-PROGRAMS=("book_cell.py","book_scan.py","book_stream.py","book_train.py","book_check.py","book_control.py","book_residual.py","book_pin.py","book_affix.py","book_pad.py","book_pledge.py","book_rivet.py","book_bind.py","book_cadenza.py")
+PROGRAMS=("book_cell.py","book_scan.py","book_stream.py","book_train.py","book_check.py","book_control.py","book_residual.py","book_pin.py","book_affix.py","book_pad.py","book_pledge.py","book_rivet.py","book_bind.py","book_cadenza.py","book_duet.py","book_scrap.py","book_crossbar.py")
 REFUSE=r"(?i)(?:users[\\/]|[A-Za-z]:[\\/]|https?:|[.\w+-]+@[a-z0-9.-]+\.[a-z]+|bearer.\w+|(?:ghp_|hf_|AKIA)\w{15,})"
 
 
-def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False):
+def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False,duet=False,scrap=False,paths=False):
     if code and (mix or course or switch or pad or chronicle or weave) or int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)+int(weave)>1:
         raise ValueError("alternate mix requires existing held data")
     if not re.fullmatch("edition[a-z0-9]+",label):
@@ -68,6 +68,18 @@ def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=F
         if not cast:
             raise ValueError("use --weave --cast --ballad")
         types=("salon","ballads","castclean")
+    if duet:
+        if not weave or cast or ballad:
+            raise ValueError("use --weave --duet alone")
+        types=("salon","ballads","voices")
+    if scrap:
+        if not bookmark or facing:
+            raise ValueError("use --pad --bookmark --scrap")
+        types=("salon","ballads","pages")
+    if paths:
+        if not weave or duet or cast:
+            raise ValueError("use --weave --paths")
+        types=("salon","ballads","paths")
     for tag,first,stop in zip(types,starts,ends,strict=True):
         if not (0<=first<=stop<=48):
             raise ValueError("unexpected bounds")
@@ -114,5 +126,8 @@ if __name__=="__main__":
     cli.add_argument("--pad",action="store_true")
     cli.add_argument("--switch",action="store_true")
     cli.add_argument("--ballad",action="store_true")
+    cli.add_argument("--duet",action="store_true")
+    cli.add_argument("--scrap",action="store_true")
+    cli.add_argument("--paths",action="store_true")
     a=cli.parse_args()
-    bundle(a.name,a.starts,a.ends,not a.data_only,a.mix,a.course,a.switch,a.pad,a.chronicle,a.bookmark,a.weave,a.facing,a.cast,a.ballad)
+    bundle(a.name,a.starts,a.ends,not a.data_only,a.mix,a.course,a.switch,a.pad,a.chronicle,a.bookmark,a.weave,a.facing,a.cast,a.ballad,a.duet,a.scrap,a.paths)

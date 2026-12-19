@@ -111,7 +111,7 @@ def fit(args):
     if args.pad!=(args.kind in ("pad","scrapbook","mingle")):
         raise ValueError("optical contacts and lessons must agree")
     data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course,
-                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast,ballad=args.ballad,duet=args.duet,scrap=args.scrap,paths=args.paths)
+                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast,ballad=args.ballad,duet=args.duet,scrap=args.scrap,paths=args.paths,dispatch=args.dispatch)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -121,6 +121,8 @@ def fit(args):
                 peak=args.peak,target=args.target,optimizer="AdamW(.9,.95,.08)",clip=1.,
                 origin=args.origin,stop=args.stop,interval=args.interval,code={v:digest(Path(__file__).with_name(v)) for v in
                 ("book_cell.py","book_scan.py","book_train.py","book_stream.py","book_control.py","book_residual.py")})
+    if args.dispatch:
+        config.update(dispatch=True)
     if args.paths:
         config.update(paths=True)
     if args.kind in ("crossbar","parallel"):
@@ -179,6 +181,12 @@ def fit(args):
     observed=GROUPS[:2] if args.prose else GROUPS
     if args.prose:
         config.update(prose=True,warm=warm,shares=data.shares,monitored=observed)
+    if args.cord:
+        import book_cord
+        book_cord.validate(args,data)
+        lanes=book_cord.groups(device)
+        config.update(cord=args.cord,batch=4,streams=16,segment=book_cord.BLOCK)
+        config["code"]["book_cord.py"]=digest(Path(__file__).with_name("book_cord.py"))
     mark=signature(config)
     store(out/"plan.json",dict(config=config,hash=mark,through=args.through))
     if args.resume:
@@ -228,7 +236,7 @@ def fit(args):
                 assign(args.initial,net)
         elif args.initial:
             raise ValueError("missing predecessor digest")
-        prev=net.initial(config["batch"])
+        prev=net.initial(config.get("streams",config["batch"]))
         processed=0
         best=1.e8
         unimproved=0
@@ -277,13 +285,17 @@ def fit(args):
     for step in range(first+1,args.through+1):
         lr=arc(step,args.target,args.peak,warm)
         opt.param_groups[0]["lr"]=lr
-        if args.brief:
+        if args.cord:
+            pair,early,lane=book_cord.schedule(data,lanes,step-1)
+        elif args.brief:
             pair,early=data.brief_batch(step-1,args.length)
         else:
             pair,early=data.batch(step-1,args.length),None
         opt.zero_grad(set_to_none=True)
         with amp():
-            if args.pad:
+            if args.cord:
+                output,next_state=book_cord.train(net,(pair[:,:-1]&CODE).long(),prev,lane,args.cord)
+            elif args.pad:
                 output,next_state=net.practice(pair[:,:-1],prev)
             else:
                 output,next_state=net((pair[:,:-1]&CODE).long(),prev)
@@ -364,7 +376,9 @@ def parser():
     p.add_argument("--duet",action="store_true")
     p.add_argument("--scrap",action="store_true")
     p.add_argument("--paths",action="store_true")
+    p.add_argument("--dispatch",action="store_true")
     p.add_argument("--ballad",action="store_true")
+    p.add_argument("--cord",choices=("short","through"))
     p.add_argument("--facing",action="store_true")
     p.add_argument("--weave",action="store_true")
     p.add_argument("--pad",action="store_true")

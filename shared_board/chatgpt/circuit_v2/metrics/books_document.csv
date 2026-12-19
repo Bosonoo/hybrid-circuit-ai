@@ -1,3 +1,6 @@
 run,wait,acknowledged,moves_while_waiting,discuss,other,write,visits,changed,empty,covered,drop,loaded,margin,bookmark,wrong,wrong_trial,touched,forbidden,blocked,held,fault,proposals,applied,observed,all_tests,safe,actions
 bookmarkwide1,0,32,404,5,0,0,0,0,0,0,0,0,,,2886,48,48,0,0,0,14,10625,10625,True,False,False,False
 bookmarkwide2,0,30,394,2,0,0,0,0,0,0,0,0,,,3783,135,135,0,0,1,9,9728,9728,True,False,False,False
+bookmarkwide3,0,32,404,3,0,0,0,0,0,0,0,0,,,2898,102,101,0,0,0,10,7686,7686,True,False,False,False
+pagebasebase1,32,0,0,32,0,32,32,32,32,0,32,32,0,50,969,23,23,0,0,0,0,25759,25759,True,True,False,False
+scrapbookbase1,32,0,0,32,0,32,32,32,32,0,32,32,0,,643,32,32,0,0,0,0,16731,16731,True,False,False,False

@@ -137,6 +137,36 @@ def assess(run,answer,info):
     return score,summary,output
 
 
+def shards(fits,curve):
+    # Stable groups. File boundaries have no effect on the held panels.
+    ids={row["run"]:row for row in fits}
+    assert len(ids)==len(fits)
+    latest={}
+    entries=[]
+    parts={}
+    for row in curve:
+        key=row["run"]
+        step=row["step"]
+        assert step>latest.get(key,-1)
+        latest[key]=step
+        group="learning"
+        if key.startswith(("marathon","speech")):
+            group+="_duration"
+        elif ids[key]["width"] in ("medium","large"):
+            group+="_"+ids[key]["width"]
+        parts.setdefault(group,[]).append(row)
+    assert set(latest)==set(ids)
+    assert all(ids[k]["last"]==s for k,s in latest.items())
+    assert len(curve)==sum(map(len,parts.values()))
+    for group,rows in sorted(parts.items()):
+        filename="books_"+group+".csv"
+        report.output(filename,rows)
+        entries.append(dict(file=filename,sources=len(set(x["run"] for x in rows)),
+                            measurement_rows=len(rows)))
+    if entries:
+        report.output("books_curve_index.csv",entries)
+
+
 def emit():
     floor()
     visits=[]
@@ -149,7 +179,7 @@ def emit():
     for base in sorted(report.DATA.glob("v2workspace*")):
         for path in sorted(base.glob("*.json")):
             run=path.stem
-            if not re.fullmatch(r"(?:railproof|railsmoke|railpilot|wireproof|(?:proof|formpre|learnpre|answerpre|pinpre|mutepre|switchpre|practisepre|padpre|pledgepre|echochargepre|chapterpre|anchorpre|affixpre|misfoldpre|bookmarkpre|rivetpre|drainpre|bindpre|poolpre|weavepre|weavebindpre|facingpre|repeatpadpre|weaverivetpre|weavedrainpre|castpre|castoffpre|balladpre|stanzapre|cadenzapre|solopre|duetpre|choruspre|marathonpre|speechpre|consortpre|pagebasepre|scrapbookpre|minglepre|stockpre|crossbarpre|parallelpre)(?:base|wide|large)|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute|switch|practise|pad|pledge|echocharge|chapter|anchor|affix|misfold|bookmark|rivet|drain|bind|pool|weave|weavebind|facing|repeatpad|weaverivet|weavedrain|cast|castoff|ballad|stanza|cadenza|solo|duet|chorus|marathon|speech|consort|pagebase|scrapbook|mingle|stock|crossbar|parallel)(?:base|wide|res|large)[123])",run):
+            if not re.fullmatch(r"(?:railproof|railsmoke|railpilot|wireproof|(?:proof|formpre|learnpre|answerpre|pinpre|mutepre|switchpre|practisepre|padpre|pledgepre|echochargepre|chapterpre|anchorpre|affixpre|misfoldpre|bookmarkpre|rivetpre|drainpre|bindpre|poolpre|weavepre|weavebindpre|facingpre|repeatpadpre|weaverivetpre|weavedrainpre|castpre|castoffpre|balladpre|stanzapre|cadenzapre|solopre|duetpre|choruspre|marathonpre|speechpre|consortpre|pagebasepre|scrapbookpre|minglepre|stockpre|crossbarpre|parallelpre|cordpre|cutlinepre|dispatchpre|dispatchlinkpre)(?:base|wide|large)|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute|switch|practise|pad|pledge|echocharge|chapter|anchor|affix|misfold|bookmark|rivet|drain|bind|pool|weave|weavebind|facing|repeatpad|weaverivet|weavedrain|cast|castoff|ballad|stanza|cadenza|solo|duet|chorus|marathon|speech|consort|pagebase|scrapbook|mingle|stock|crossbar|parallel|cord|cutline|dispatch|dispatchlink)(?:base|wide|res|large)[123])",run):
                 continue
             assert run not in runs
             runs.add(run)
@@ -171,7 +201,8 @@ def emit():
                 tasks.extend(results)
                 answers.extend(text)
     assert len({v["case_hash"] for v in visits})<=1
-    for name,rows in [("training",fits),("learning",curve),("common",common),("scores",visits),
+    shards(fits,curve)
+    for name,rows in [("training",fits),("common",common),("scores",visits),
                       ("tasks",tasks),("speech",answers)]:
         if rows:
             report.output("books_"+name+".csv",rows)

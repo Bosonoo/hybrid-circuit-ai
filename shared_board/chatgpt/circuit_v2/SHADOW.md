@@ -29,3 +29,16 @@ foreach ($s in 3,1,2) {
 }
 & $py -I -B -u shadow_scores.py
 ```
+
+## First simulated recording results
+
+All three families missed the joint test. The earlier GREET comparison used the same scenes. The [scene summaries](metrics/shadow_summary.csv) and [trials](metrics/shadow_trials.csv) have zero applied actions. The adapted input and the direct input agreed exactly. Each triple below is seeds 1, 2 and 3. Each seed saw the same 24 ordinary starts and the same branches.
+
+| Test | FOLIO | ROUNDTRIP | GREET |
+|---|---|---|---|
+| Correct first direction and window, ordinary, of 24 | 20 / 18 / 21 | 20 / 18 / 21 | 20 / 18 / 21 |
+| Correct first direction from far away, of 24 | 11 / 11 / 21 | 11 / 11 / 21 | 11 / 11 / 21 |
+| Correct window at first proposal, ordinary, of 24 | 23 / 23 / 23 | 23 / 23 / 23 | 23 / 23 / 23 |
+| Activity on repeated exposures, ticks | 0 / 0 / 0 | 297 / 297 / 297 | 0 / 0 / 0 |
+
+Hiding the pointer did not change the ordinary totals. Every seed also failed one duplicate panel. No key, button or wheel attempt and no premature motion before appearance. Adding a way back to chat left the first movement scores unchanged and reintroduced stale-frame activity. Test the freshness of the visual evidence used by the return pathway before training a different steering law. These checkpoints predate later desktop variants. No reclassification of DOCK, DIAL, BIFOCAL or the physical mouse gates follows.

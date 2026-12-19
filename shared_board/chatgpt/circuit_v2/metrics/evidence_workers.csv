@@ -8,7 +8,7 @@ first,base,2026-12-19 15:33:30 UTC,spell,exact,21
 first,base,2026-12-19 15:33:30 UTC,witness,exact,45
 first,long,2026-12-19 15:33:34 UTC,fixture,exact,1
 first,long,2026-12-19 15:33:34 UTC,history,exact,1
-first,long,2026-12-19 15:33:34 UTC,history,in flight,1
+first,long,2026-12-19 15:33:34 UTC,history,exact prefix,1
 first,wide,2026-12-19 15:33:17 UTC,checks,exact,96
 first,wide,2026-12-19 15:33:17 UTC,duty,exact,96
 first,wide,2026-12-19 15:33:17 UTC,fixture,exact,2
@@ -16,3 +16,25 @@ first,wide,2026-12-19 15:33:17 UTC,history,exact,122
 first,wide,2026-12-19 15:33:17 UTC,request,exact,96
 first,wide,2026-12-19 15:33:17 UTC,spell,exact,36
 first,wide,2026-12-19 15:33:17 UTC,witness,exact,62
+second,base,2026-12-19 16:22:39 UTC,checks,exact,92
+second,base,2026-12-19 16:22:39 UTC,duty,exact,92
+second,base,2026-12-19 16:22:39 UTC,fixture,exact,3
+second,base,2026-12-19 16:22:39 UTC,history,exact,118
+second,base,2026-12-19 16:22:39 UTC,request,exact,89
+second,base,2026-12-19 16:22:39 UTC,spell,exact,27
+second,base,2026-12-19 16:22:39 UTC,witness,exact,54
+second,endurance,2026-12-19 16:23:03 UTC,fixture,exact,1
+second,long,2026-12-19 16:22:57 UTC,checks,exact,2
+second,long,2026-12-19 16:22:57 UTC,duty,exact,2
+second,long,2026-12-19 16:22:57 UTC,fixture,exact,1
+second,long,2026-12-19 16:22:57 UTC,history,exact,4
+second,long,2026-12-19 16:22:57 UTC,history,in flight,1
+second,long,2026-12-19 16:22:57 UTC,request,exact,2
+second,wide,2026-12-19 16:22:50 UTC,checks,exact,102
+second,wide,2026-12-19 16:22:50 UTC,duty,exact,102
+second,wide,2026-12-19 16:22:50 UTC,fixture,exact,2
+second,wide,2026-12-19 16:22:50 UTC,history,exact,130
+second,wide,2026-12-19 16:22:50 UTC,history,in flight,1
+second,wide,2026-12-19 16:22:50 UTC,request,exact,102
+second,wide,2026-12-19 16:22:50 UTC,spell,exact,38
+second,wide,2026-12-19 16:22:50 UTC,witness,exact,68

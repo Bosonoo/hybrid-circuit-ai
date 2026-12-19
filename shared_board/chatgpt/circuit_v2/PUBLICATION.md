@@ -55,3 +55,9 @@ python -I -B evidence_audit.py
 ```
 
 This offline check verifies the two primary shards, inventory checksums and membership counts. Only with the private records can `python -I -B evidence_audit.py --build --deep` also verify the individual raw hashes and rebuild all tables. Local runs use the numerical sources present at their own cutoffs.
+
+## Third snapshot, 19 December
+
+At 16:40:19 UTC, all **14,688** primary measurement hashes verified locally. The [reconciliation](metrics/evidence_manifest.json) covers **19,417** files at this cutoff including **4,729** supplemental inputs. Those comprise 1,021 packs, 660 worker records, 312 book records, 1,680 settings and 1,056 other inputs. Of the supplemental set, 949 repeat primary content, 301 repeat another supplemental, 3,108 have numerical evidence, 170 have only digests, 200 are private and one earlier failure remains unscored. The inventory counts inputs, including duplicates, rather than independent runs.
+
+The second [worker survey](metrics/evidence_workers.csv) adds 1,033 observations across four workers. Over the first two surveys 1,962 entries matched in full, one matched a prefix of a longer history and two histories were still running. The two cutoffs overlap. No additional finished result was missing. The three preserved partial records remain separately listed. No inference should be drawn from the existence of a timing run or from a training registration. [Further language work and tests](REQUESTS.md) include source code for studies still in progress. Per-test tables may also include results captured between full reconciliations.

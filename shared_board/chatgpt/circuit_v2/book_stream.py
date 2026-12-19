@@ -32,16 +32,26 @@ def read(root,name,alphabet):
     if len(a)!=m["tokens"] or a[0]!=0 or a[-1]!=END+ANSWER:
         raise ValueError("bad packed alphabet")
     view=(a>>12)&7
-    if name.startswith(("inkpad_","bookmarks_","facing_","pages_")):
+    if name.startswith(("inkpad_","bookmarks_","facing_","pages_","dispatch_")):
         index=(a&CODE)
-        if (view>4).any() or not np.array_equal(view>0,(index==2)|((index>=4)&(index<=6))):
+        valid=(index==2)|((index>=4)&(index<=6))
+        if name.startswith("dispatch_"):
+            # A whole dialogue may lack a device. Never hide a single
+            # transition, and never accept a view on a lexical contact.
+            start=np.flatnonzero(index==0)
+            has=np.maximum.reduceat(view,start)>0
+            optical=np.repeat(has,np.diff(np.append(start,len(index))))
+            if np.any((index>=4)&(index<=7)&~optical):
+                raise ValueError("action outside a device visit")
+            valid&=optical
+        if (view>4).any() or not np.array_equal(view>0,valid):
             raise ValueError("invalid sensory stream")
         if ((index>=4)&(index<=6)&((a&ANSWER)==0)).any():
             raise ValueError("invalid action")
         edge=np.flatnonzero(index==7)
-        if len(edge) and (not name.startswith(("bookmarks_","facing_","pages_")) or len(edge)%2):
+        if len(edge) and (not name.startswith(("bookmarks_","facing_","pages_","dispatch_")) or len(edge)%2):
             raise ValueError("unexpected document boundary")
-        if name.startswith(("bookmarks_","facing_","pages_")):
+        if name.startswith(("bookmarks_","facing_","pages_","dispatch_")):
             if not len(edge) or not (view[edge[::2]-1]>0).all():
                 raise ValueError("not a current observation")
             inside=np.bitwise_xor.accumulate((index==7).astype(np.uint8))!=0
@@ -57,7 +67,7 @@ def read(root,name,alphabet):
 
 class Edition:
     def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False,course=False,
-                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False,duet=False,scrap=False,paths=False):
+                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False,duet=False,scrap=False,paths=False,dispatch=False):
         self.bytes=torch.tensor(json.loads((root/"bytes.json").read_text()),device=device)
         self.alphabet=digest(root/"alphabet.json")
         self.dev={}
@@ -100,6 +110,10 @@ class Edition:
             if not bookmark or facing:
                 raise ValueError("use one page lesson")
             sources=("salon","ballads","pages")
+        if dispatch:
+            if not scrap:
+                raise ValueError("dispatch requires the two-window simulator")
+            sources=("salon","ballads","dispatch")
         if paths:
             if not weave or duet or cast:
                 raise ValueError("use --weave --paths")

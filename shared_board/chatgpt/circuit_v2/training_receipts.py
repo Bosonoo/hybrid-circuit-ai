@@ -23,10 +23,10 @@ def digest(x):
 
 
 def check(f):
-    role=re.fullmatch(r"v2papertrail([a-z]+?)(wide|long|base)",f.parent.name)
+    role=re.fullmatch(r"v2papertrail([a-z]+?)(wide|long|base|endurance)",f.parent.name)
     assert role
     phase,arm=role.groups()
-    lab=DATA/("v2workspace"+{"base":"verse","wide":"paper","long":"long"}[arm])
+    lab=DATA/("v2workspace"+{"base":"verse","wide":"paper","long":"long","endurance":"endurance"}[arm])
     obj=read(f)
     at=obj["at"]
     assert re.fullmatch("[0-9 :-]+ UTC",at)

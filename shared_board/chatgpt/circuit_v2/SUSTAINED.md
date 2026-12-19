@@ -91,3 +91,7 @@ The writing application comparison builds on these ideas separately. Two launche
 The 18M conversational ECHOCHARGE fits answered the 12 long requests with 22, 212.5 and 99.5 median words by seed. Their paired short requests got 18, 117.5 and 104. None of the 36 long answers qualified. The [writing screen](metrics/vellum.csv) reports length control and late constraints separately. Learning to end a reply is insufficient to learn what to write.
 
 The first wider-practice FACING model in the [page comparison](metrics/margin_results.csv) recovered 28/32 specified colours on a loaded page and 28/32 on a changed page. It copied zero whole entries. Its own complete visits also failed. The first two BOOKMARK 18M fits had no [joint document passes](metrics/books_document.csv). Both typed into incorrect fields during the tests. These are simulation results using a calibrated font, control surface, known input timing and a retained pointing subsystem. They do not authorize live actions. Do not pool preloaded page, self-written page and unobstructed visual control results.
+
+## First length, reading-time and mixed instruction checks
+
+See [Following the request through to the end](REQUESTS.md) for the 52M results, the 1,463-word failure, the first duration comparison, within-response controls and the self-written notebook. Fourteen structurally acceptable stories on the first set of 16 COURIER prompts coexisted with zero complete five-way cases. Keep reading, composing and following the requested action as separate questions.

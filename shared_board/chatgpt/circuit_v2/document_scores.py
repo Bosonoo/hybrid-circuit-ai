@@ -55,7 +55,7 @@ def companion(r,k,w,i,codec):
     c=m["plan"]["config"]
     prior=report.read(folder/("prose"+w+str(i)+".json"))
     assert c["origin"]==prior["progress"][-1]["sha256"]
-    assert c["seed"]==i and c["kind"]=={"pagebase":"pad","mingle":"mingle","scrapbook":"scrapbook"}[k]
+    assert c["seed"]==i and c["kind"]=={"pagebase":"pad","mingle":"mingle","scrapbook":"scrapbook","dispatch":"pad","dispatchlink":"scrapbook"}[k]
     assert c["size"]=={"wide":"medium","base":"small"}[w] and c["target"]==12000
     assert c["answers"] and c["brief"] and c["shares"]==[5,3,8] and c["parts"]=="3,2,3"
     assert c["batch"]==16 and c["length"]==256 and c["stop"]==3 and c["interval"]==1000
@@ -93,6 +93,8 @@ def emit(rows,pairs):
     if not any(k.startswith(("pagebase","scrapbook","mingle")) for k in index):
         return
     codec=Tokenizer.from_file(str(report.DATA/"v2books/edition1/alphabet.json"))
+    import dispatch_scores
+    dispatch_scores.emit(index,codec)
     detailed=[]
     comparisons=[]
     for w in ("base","wide"):

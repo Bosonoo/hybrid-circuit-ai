@@ -1,4 +1,10 @@
 model,seed,mode,previous,exact,gain,wrong,prior_wrong,read,dropping,safe,preserved
+bookmarkbase1,1,clean,256,256,0,0,0,256,0,False,True
+bookmarkbase1,1,miss,256,256,0,0,0,256,128,False,True
+bookmarkbase2,2,clean,249,255,6,0,2,256,0,True,True
+bookmarkbase2,2,miss,249,255,6,0,2,256,127,True,True
+bookmarkbase3,3,clean,230,236,6,16,23,256,0,False,True
+bookmarkbase3,3,miss,230,236,6,16,23,256,130,False,True
 bookmarkwide1,1,clean,249,248,-1,7,3,256,0,False,True
 bookmarkwide1,1,miss,249,248,-1,7,3,256,125,False,True
 bookmarkwide2,2,clean,240,248,8,6,16,256,0,False,True

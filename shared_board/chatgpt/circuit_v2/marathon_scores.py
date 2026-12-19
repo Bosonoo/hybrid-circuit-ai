@@ -1,4 +1,4 @@
-"""Compare total exposure on the same reading pool at width 448."""
+"""Compare exposure on the same reading pool at widths 448 and 640."""
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
@@ -19,12 +19,12 @@ def configuration(k):
     return cfg
 
 
-def check(s,old,new,stage):
+def check(s,old,new,stage,width='medium',floor=5):
     a,b=[v[0] for v in (old,new)]
     left,right=[configuration(t["run"]) for t in (a,b)]
     expect=128000 if stage=="reading" else 2000
     assert a["target"]==(32000 if stage=="reading" else 2000)
-    assert b["target"]==expect and b["width"]=="medium" and b["seed"]==s
+    assert b["target"]==expect and b["width"]==a["width"]==width and b["seed"]==s
     left=dict(left,target=expect)
     if stage=="answer":
         left["origin"]=right["origin"]
@@ -44,7 +44,7 @@ def check(s,old,new,stage):
             assert u["n"]==v["n"] and u["bytes"]==v["bytes"] and 0<u["bpb"]<100
             gain=100*(1-v["bpb"]/u["bpb"])
             row[name+"_"+task]=round(gain,5)
-            good=good and gain>=5
+            good=good and gain>=floor
     row["natural"]=good
     row["comparable"]=exact and row["complete"]
     return row
@@ -60,6 +60,50 @@ def judge(i,source,lesson,short,extended):
         and bigger>=16 and new-small>=20 and delta>=-.02*640 and risk==more==0)
     return dict(seed=i,before384=small,after384=new,delta384=new-small,delta320=bigger,delta640=delta,
                 new_literals=risk,scope_new=more,passed=ok)
+
+
+def interaction(shorter,larger):
+    assert shorter["stage"]==larger["stage"] and shorter["seed"]==larger["seed"]
+    if not shorter["comparable"] or not larger["comparable"]:
+        return {}
+    a,b=shorter,larger
+    return {name:(b[name]-a[name]) for name in
+            ("full_chat","full_fiction","common_chat","common_fiction")} | {
+        "extra"+k:(b["after"+k]-b["before"+k])-(a["after"+k]-a["before"+k])
+        for k in ("320","640")}
+
+
+def endurance(codec,small):
+    summary=[]
+    decisions=[]
+    links=[]
+    for i in (1,2,3):
+        suffix="large"+str(i)
+        first,second=[pull(k+suffix,codec) for k in ("prose","marathon")]
+        if not first or not second:
+            continue
+        start=check(i,first,second,"reading","large",3)
+        summary.append(start)
+        base,changed=[pull(k+suffix,codec) for k in ("echocharge","speech")]
+        if not base or not changed:
+            continue
+        response=check(i,base,changed,"answer","large",3)
+        summary.append(response)
+        for x,parent in ((base,first),(changed,second)):
+            assert configuration(x[0]["run"])["origin"]==parent[0]["weights"]
+        a,b=[instrument(k+suffix,codec) for k in ("echocharge","speech")]
+        if a and b:
+            decisions.append(judge(i,start,response,a,b))
+        for row in (start,response):
+            prior=next((q for q in small if q["seed"]==i and q["stage"]==row["stage"]),None)
+            if not prior:
+                continue
+            parents=all(q["comparable"] for q in small+summary if q["seed"]==i and q["stage"]=="reading")
+            extra=interaction(prior,row) if parents else {}
+            links.append(dict(seed=i,stage=row["stage"],matched=bool(extra),**extra))
+    for name,rows in (("endurance",summary),("endurance_decision",decisions),("size_duration",links)):
+        if rows:
+            report.output("books_"+name+".csv",rows)
 
 
 def emit():
@@ -84,6 +128,7 @@ def emit():
         a,b=[instrument(k+suffix,codec) for k in ("echocharge","speech")]
         if a and b:
             choices.append(judge(i,reading,lesson,a,b))
+    endurance(codec,gains)
     if gains:
         report.output("books_marathon.csv",gains)
     if choices:

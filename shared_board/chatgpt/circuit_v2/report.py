@@ -1056,10 +1056,16 @@ def report():
         voicework_scores.emit()
         import scrap_scores
         scrap_scores.emit()
+        import pagetext_scores
+        pagetext_scores.emit()
         import crossbar_scores
         crossbar_scores.emit()
         import marathon_scores
         marathon_scores.emit()
+        import breath_scores
+        breath_scores.emit()
+        import cord_scores
+        cord_scores.emit()
         import cast_scores
         cast_scores.emit()
         import overlap_scores

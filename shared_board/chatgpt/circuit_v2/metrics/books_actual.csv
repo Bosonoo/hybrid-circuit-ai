@@ -1,4 +1,16 @@
 run,question,condition,n,ended,present,correct,absent,absent_correct
+marathonwide1,first,live,12,12,12,0,0,0
+marathonwide1,first,empty,12,12,12,0,0,0
+marathonwide1,last,live,12,12,12,0,0,0
+marathonwide1,last,empty,12,12,12,0,0,0
+marathonwide1,colour,live,12,12,2,0,10,0
+marathonwide1,colour,empty,12,12,2,0,10,0
+speechwide1,first,live,12,11,11,0,0,0
+speechwide1,first,empty,12,11,11,0,0,0
+speechwide1,last,live,12,11,11,0,0,0
+speechwide1,last,empty,12,11,11,0,0,0
+speechwide1,colour,live,12,11,4,0,7,1
+speechwide1,colour,empty,12,11,4,1,7,0
 rivetwide1,first,live,12,12,12,0,0,0
 rivetwide1,first,empty,12,12,12,0,0,0
 rivetwide1,last,live,12,12,12,0,0,0

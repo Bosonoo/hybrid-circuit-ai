@@ -1,0 +1,3 @@
+run,seed,n,named,nonempty,opening,ending,pair,pair_correct,interrupt,distinct,largest,correct,distinct_correct,largest_correct,wait_wrong,discuss_wrong,other_wrong
+pagebasebase1,1,32,32,32,32,32,32,32,32,6,13,32,6,13,0,0,23
+scrapbookbase1,1,32,32,32,32,32,32,32,32,4,14,32,4,14,0,0,32

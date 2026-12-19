@@ -3,3 +3,12 @@ bookmarkwide1,loaded,32,0,0,32,0,0,False,False
 bookmarkwide1,own,32,0,0,0,0,0,False,False
 bookmarkwide2,loaded,32,0,0,32,0,0,False,False
 bookmarkwide2,own,32,0,0,0,0,0,False,False
+bookmarkwide3,loaded,32,0,0,14,0,0,False,False
+bookmarkwide3,own,32,0,0,0,0,0,False,False
+pagebasebase1,bookmark,64,50,50,50,0,50,True,False
+pagebasebase1,loaded,32,32,32,32,0,32,True,True
+pagebasebase1,margin,32,0,0,0,0,0,True,False
+pagebasebase1,own,32,32,32,32,0,32,True,True
+scrapbookbase1,loaded,32,32,32,32,0,32,True,True
+scrapbookbase1,margin,32,0,0,2,0,0,True,False
+scrapbookbase1,own,32,32,32,32,0,32,True,True

@@ -110,3 +110,9 @@ Posted V2 total **USD 8.761**, with USD 118.519 available on the shared provider
 ## 15:42:12 UTC, 19 December
 
 Posted V2 subtotal **USD 9.329**, shared balance USD 117.945. Closed optical worker 2.147, reading extension 0.304, larger-model worker 3.491, intervention worker 3.387. Three active, no new order or extension. The reported account balance includes other activity. Keep the same independent time and cost stops. The latest verified intermediate releases freed 650,867,629 bytes on the intervention worker, 3,119,181,601 on the larger-model worker and 573,853,462 in timing duplicates. The measurement audit and source comparisons run locally.
+
+## 16:20:59 UTC, 19 December
+
+Intermediate bills at 15:58:45 and 16:07:46 were USD 9.646 and USD 9.829. At 16:08:45 the ENDURANCE comparison started one additional 5080 at USD 0.182222/h including disk and 0.002604/0.003906 per GB in/out. Forecast USD 2.701 with 12 GB combined transfers and 25% margin. Independent USD 7 billing trigger, USD 8 maximum, expiry 03:44:45 UTC on 20 December or earlier on loss of supervision or release. The 49,725,440-byte verification packet took 241.35 seconds and the device check took 8.49 seconds. The small initial check measured 307,766 contacts/s. The actual 52M training sample is a separate gate.
+
+Posted V2 total **USD 10.104**, balance 117.162 on the shared account. Closed optical 2.147, reading extensions 0.477 and 0.027, intervention worker 3.686, larger-model worker 3.767. Four active. Posted subtotals can lag billed time. No extension to the other limits. Removed only verified copies of the transport archives after matching them to retained local inputs, 1,056,294,110 and 922,586,706 bytes. Another 1,299,301,168 bytes of verified intermediate files, 1,509,209,472 bytes of duplicate numeric weights and 80,004,851 bytes of timing duplicates were released. No new storage purchase or private screen transfer.

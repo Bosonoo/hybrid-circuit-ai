@@ -181,7 +181,7 @@ def emit():
     document_scores.emit(allrows,pooled)
     reference=[d for d in metadata if d["run"].startswith("bookmark")]
     for name in sorted({d["run"] for d in metadata if not d["run"].startswith("bookmark")}):
-        assert re.fullmatch("(pagebase|scrapbook|mingle)(wide|base)[123]",name)
+        assert re.fullmatch("(pagebase|scrapbook|mingle|dispatch|dispatchlink)(wide|base)[123]",name)
         report.output("books_scrap_trials_"+name+".csv",[x for x in metadata if x["run"]==name])
     for label,rows in (("scrap",allrows),("scrap_trials",reference),("scrap_joint",pooled)):
         if rows:

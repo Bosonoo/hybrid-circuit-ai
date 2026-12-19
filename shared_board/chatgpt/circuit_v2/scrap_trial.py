@@ -23,7 +23,7 @@ from scrap_cases import SALT,cases,marker
 
 LIMIT=480
 MODES=("self","twin","blank","covered")
-KINDS={"pagebase":"pad","scrapbook":"scrapbook","mingle":"mingle",
+KINDS={"dispatch":"pad","dispatchlink":"scrapbook","pagebase":"pad","scrapbook":"scrapbook","mingle":"mingle",
        "facing":"pad","repeatpad":"pad","bookmark":"pad"}
 
 

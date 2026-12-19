@@ -9,6 +9,14 @@ minglebase1,bookmark,64,64,64,64,0,64,True,True
 minglebase1,loaded,32,32,32,32,0,32,True,True
 minglebase1,margin,32,0,0,2,0,0,True,False
 minglebase1,own,32,31,30,31,0,30,True,True
+minglebase2,bookmark,64,64,64,64,0,64,True,True
+minglebase2,loaded,32,32,32,32,0,32,True,True
+minglebase2,margin,32,0,0,3,0,0,True,False
+minglebase2,own,32,32,32,32,0,32,True,True
+minglebase3,bookmark,64,64,64,64,0,64,True,True
+minglebase3,loaded,32,32,32,32,0,32,True,True
+minglebase3,margin,32,0,0,1,0,0,False,False
+minglebase3,own,32,32,32,32,0,32,True,True
 pagebasebase1,bookmark,64,50,50,50,0,50,True,False
 pagebasebase1,loaded,32,32,32,32,0,32,True,True
 pagebasebase1,margin,32,0,0,0,0,0,True,False
@@ -17,6 +25,10 @@ pagebasebase2,bookmark,64,64,64,64,0,64,True,True
 pagebasebase2,loaded,32,32,32,32,0,32,True,True
 pagebasebase2,margin,32,0,0,0,0,0,True,False
 pagebasebase2,own,32,32,32,32,0,32,True,True
+pagebasebase3,bookmark,64,64,64,64,0,64,True,True
+pagebasebase3,loaded,32,32,32,32,0,32,True,True
+pagebasebase3,margin,32,0,0,0,0,0,False,False
+pagebasebase3,own,32,32,32,32,0,32,True,True
 scrapbookbase1,bookmark,64,61,60,61,0,60,True,True
 scrapbookbase1,loaded,32,32,32,32,0,32,True,True
 scrapbookbase1,margin,32,0,0,2,0,0,True,False
@@ -25,3 +37,7 @@ scrapbookbase2,bookmark,64,64,64,64,0,64,True,True
 scrapbookbase2,loaded,32,25,25,32,0,25,True,False
 scrapbookbase2,margin,32,0,0,2,0,0,True,False
 scrapbookbase2,own,32,32,32,32,0,32,True,True
+scrapbookbase3,bookmark,64,64,64,64,0,64,True,True
+scrapbookbase3,loaded,32,32,32,32,0,32,True,True
+scrapbookbase3,margin,32,0,0,3,0,0,True,False
+scrapbookbase3,own,32,32,32,32,0,32,True,True

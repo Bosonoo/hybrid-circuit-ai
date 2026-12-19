@@ -15,7 +15,7 @@ from courier_cases import TASKS,SALT,cases,stamp
 
 @torch.inference_mode()
 def run(label):
-    if not re.fullmatch("(pagebase|dispatch|scrapbook|dispatchlink)(wide|base)[123]",label):
+    if not re.fullmatch("(pagebase|dispatch|scrapbook|dispatchlink|silt|reed|slate)(wide|base)[123]",label):
         raise ValueError("dispatch variants only")
     directory=checkpoint.private("v2courier_"+label)
     if directory.exists():

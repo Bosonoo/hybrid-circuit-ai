@@ -1,2 +1,4 @@
 width,seed,matched,retain,actions,delta640,delta320,delta_complete,delta_blocked,intermediate,benefit
 base,1,False,True,False,-3,14,1,0,False,False
+base,2,False,False,False,-21,20,0,0,False,False
+base,3,False,False,False,-27,7,0,0,False,False

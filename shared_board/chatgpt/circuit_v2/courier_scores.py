@@ -59,7 +59,7 @@ def emit():
     for path in sorted(report.DATA.glob("v2courier_*/result.json")):
         doc=report.read(path.relative_to(report.DATA))
         name,seed=doc["run"],doc["seed"]
-        assert re.fullmatch("(pagebase|dispatch|scrapbook|dispatchlink)(wide|base)[123]",name)
+        assert re.fullmatch("(pagebase|dispatch|scrapbook|dispatchlink|silt|reed|slate)(wide|base)[123]",name)
         assert seed in (1,2,3) and name.endswith(str(seed)) and path.parent.name=="v2courier_"+name
         assert not doc["actuated"] and doc["updates"]==0 and doc["salt"]==SALT and doc["deck"]==stamp()
         assert doc["limit"]==480 and doc["units"]==96 and set(doc["turns"])==set(TASKS)

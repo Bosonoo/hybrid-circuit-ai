@@ -1,5 +1,6 @@
 run,vellum_n,exact_name,late_name,follow,candid_n,first,rename,late,branch_n,immediate,detour,neutral,suggest,foil,commit
 balladlarge1,11,7,3,1,0,,,,0,,,,,,
+duetwide1,11,7,2,1,0,,,,0,,,,,,
 echochargelarge1,11,3,1,0,0,,,,0,,,,,,
 echochargelarge2,11,2,0,0,0,,,,0,,,,,,
 echochargelarge3,11,3,0,0,0,,,,0,,,,,,
@@ -8,6 +9,7 @@ echochargewide2,11,2,0,0,0,,,,0,,,,,,
 echochargewide3,11,3,1,0,0,,,,0,,,,,,
 marathonwide1,11,0,0,0,0,,,,0,,,,,,
 marathonwide2,11,0,0,0,0,,,,0,,,,,,
+marathonwide3,11,0,0,0,0,,,,0,,,,,,
 proselarge1,11,1,0,0,0,,,,0,,,,,,
 proselarge2,11,0,0,0,0,,,,0,,,,,,
 proselarge3,11,0,0,0,0,,,,0,,,,,,
@@ -17,8 +19,11 @@ prosewide3,11,0,0,0,0,,,,0,,,,,,
 rivetwide1,11,3,1,1,44,32,3,0,44,16,1,0,0,0,16
 rivetwide2,11,4,0,0,44,31,12,0,44,11,5,0,0,0,11
 rivetwide3,11,3,1,0,44,38,5,0,44,20,3,0,0,0,24
+solowide1,11,7,3,3,0,,,,0,,,,,,
 speechwide1,11,2,0,0,0,,,,0,,,,,,
 speechwide2,11,0,0,0,0,,,,0,,,,,,
+speechwide3,11,2,0,0,0,,,,0,,,,,,
+stanzalarge1,11,7,3,1,0,,,,0,,,,,,
 weaverivetwide1,0,,,,44,35,10,0,44,13,0,0,0,0,10
 weaverivetwide2,0,,,,44,37,23,0,44,7,0,0,0,0,8
 weaverivetwide3,0,,,,44,29,14,0,44,11,0,0,0,0,21

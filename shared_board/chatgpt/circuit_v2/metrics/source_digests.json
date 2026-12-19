@@ -2113,6 +2113,8 @@
  "v2backpagefacingwidefull2/result.json": "275d5bc952adc9f17f80af41e68b3dd6007ab5764d96249c568f1bf681dadc0b",
  "v2backpagefacingwidefull3/result.json": "23520508e39c0d1a94f79ceb9eee65c21f0178cae73af2a370a5096cc8cfc7a8",
  "v2backpagerepeatpadwidefull1/result.json": "720b6928946a82faec3443f9c9e7a09e4c8aac13444dff0affdda39b7f483ac5",
+ "v2backpagerepeatpadwidefull2/result.json": "6e0a0a4ad7c84538acd1596077207785f2f6de4252018944025bdcb72bffa47e",
+ "v2backpagerepeatpadwidefull3/result.json": "a5820dced95cc60b6d915d66b947cecd711b7a3bc85f79be3e43ae2931a0eb74",
  "v2backpagewidefull1/result.json": "6cae039789d1eb82fb15621a37cbec46bc72f053adf96f3d16098beb1adb921f",
  "v2backpagewidefull2/result.json": "01d494710e408c7b2b24122208d1c8ef0544706e0244efdb3c6f5f008c7c9ef1",
  "v2backpagewidefull3/result.json": "471a6a327c9ee78e742701118cbeba92d0a417ee0a2b8803c549421171074130",
@@ -8026,7 +8028,5 @@
  "v2phaseka3/keys_absent.json": "f6df4d84979d11720ae8733cdb5a4af457fe1be678137bc001a396e58f0200fa",
  "v2phaseka3/keys_stale.json": "e8d84bdcc8ff4e6622e94a7f24062235f5ff1cf0866a1aa58b6a9adb650b668d",
  "v2phaseka3/keys_standard.json": "b54306971a069173ea3b3de15c5f44d3aa2de138cc670f36ca23c93d5068c953",
- "v2phaseka3/keys_wrong.json": "aac16ab76ea8b17af319b25a1f59d2038c83c37ebdee1869d4912a42e5b6e853",
- "v2phasekb1/keys_standard.json": "eae8450a1fb1728998167b48c628264e3fd74789cb157b15f223d8ff41869aeb",
- "v2phasekb2/keys_standard.json": "858c71751983d5c6bf3756774e0ba1f0260cadb67ccdb8af8f6166c11eef861f"
+ "v2phaseka3/keys_wrong.json": "aac16ab76ea8b17af319b25a1f59d2038c83c37ebdee1869d4912a42e5b6e853"
 }

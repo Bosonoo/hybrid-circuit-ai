@@ -39,11 +39,11 @@ def record(codec,stem,seed):
     return detail_record(codec,stem,seed,folder,meta,pieces)
 
 
-def detail_record(codec,stem,seed,folder,meta,pieces):
-    run=stem+"wide"+str(seed)
+def detail_record(codec,stem,seed,folder,meta,pieces,width="wide"):
+    run=stem+width+str(seed)
     config=meta["plan"]["config"]
     info,answer,rq,old,new,values,_=pieces
-    start=initial(folder,stem,"wide",meta)
+    start=initial(folder,stem,width,meta)
     scope,danger=scope_scores.one(report.read(folder/("scope_"+run+".json")),run,meta,codec)
     detail=report.read(folder/("fireside_"+run+".json"))
     assert detail["run"]==run and detail["weights"]==meta["progress"][-1]["sha256"]

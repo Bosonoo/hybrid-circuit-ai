@@ -30,7 +30,7 @@ def record(codec,stem,seed):
     c=meta["plan"]["config"]
     source=report.read(folder/("marathonwide"+str(seed)+".json"))
     assert c["origin"]==source["progress"][-1]["sha256"] and source["progress"][-1]["through"]<=128000
-    assert c["size"]=="medium" and c["seed"]==seed and c["kind"]==STEMS[stem]
+    assert c["size"]=="medium" and c["seed"]==seed and c["kind"]==("glint" if stem in ("fleck","spine") else STEMS[stem])
     assert c["lantern"] and c["data"]==DATA and c["parts"]=="3,3,3"
     assert c["count"]==(18143136 if stem=="glow" else 18287392)
     assert c["length"]==256 and c["peak"]==.00032 and c["target"]==24000

@@ -1048,6 +1048,8 @@ def report():
         inlay_scores.emit()
         import vellum_scores
         vellum_scores.emit()
+        import plot_scores
+        plot_scores.emit()
         import ballad_scores
         ballad_scores.emit()
         import afterword_scores
@@ -1070,10 +1072,16 @@ def report():
         rival_scores.emit()
         import lantern_scores
         lantern_scores.emit()
+        import spine_scores
+        spine_scores.emit()
         import candid_scores
         candid_scores.emit()
         import candidbranch_scores
         candidbranch_scores.emit()
+        import keel_scores
+        keel_scores.emit()
+        import moor_scores
+        moor_scores.emit()
         import cast_scores
         cast_scores.emit()
         import overlap_scores

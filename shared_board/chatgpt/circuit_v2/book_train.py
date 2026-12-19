@@ -108,7 +108,8 @@ def fit(args):
     setup(device,args.seed)
     if args.kind in ("scrapbook","mingle") and not args.scrap:
         raise ValueError("page training required")
-    if args.pad!=(args.kind in ("pad","scrapbook","mingle")):
+    paper=args.kind in ("silt","reed","slate")
+    if args.pad!=(args.kind in ("pad","scrapbook","mingle") or paper):
         raise ValueError("optical contacts and lessons must agree")
     data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course,
                  switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast,ballad=args.ballad,duet=args.duet,scrap=args.scrap,paths=args.paths,dispatch=args.dispatch,rival=bool(args.rival),lantern=args.lantern,moor=args.moor)
@@ -134,6 +135,13 @@ def fit(args):
         config["code"]["book_moor.py"]=digest(Path(__file__).with_name("book_moor.py"))
     if args.kind in ("glint","haze","skiff","hull","moor"):
         for f in ("book_glint.py","book_pledge.py","book_affix.py","book_rivet.py","book_cadenza.py"):
+            config["code"][f]=digest(Path(__file__).with_name(f))
+    if paper:
+        if not (args.dispatch and args.pad and args.bookmark and args.scrap and args.answers and args.brief):
+            raise ValueError("SLATE comparison requires optical contact training")
+        config.update(slate=True)
+        for f in ("book_slate.py","book_glint.py","book_pledge.py","book_affix.py","book_duet.py",
+                  "book_rivet.py","book_cadenza.py"):
             config["code"][f]=digest(Path(__file__).with_name(f))
     if args.rival:
         if not args.answers or not args.brief or args.cord or args.kind!="rivet" or args.length!=256 or args.copies!=1:
@@ -205,6 +213,11 @@ def fit(args):
         lanes=book_cord.groups(device)
         config.update(cord=args.cord,batch=4,streams=16,segment=book_cord.BLOCK)
         config["code"]["book_cord.py"]=digest(Path(__file__).with_name("book_cord.py"))
+    if args.spine:
+        import book_spine
+        labels=book_spine.Labels(args,data)
+        config.update(spine=args.spine,marks=book_spine.MARK)
+        config["code"]["book_spine.py"]=digest(Path(__file__).with_name("book_spine.py"))
     mark=signature(config)
     store(out/"plan.json",dict(config=config,hash=mark,through=args.through))
     if args.resume:
@@ -227,8 +240,10 @@ def fit(args):
         if args.origin:
             if not args.initial or digest(args.initial)!=args.origin:
                 raise ValueError("requires matched predecessor")
-            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza","duet","chorus","scrapbook","mingle","crossbar","parallel","glint","haze","skiff","hull","moor") and args.initial.stat().st_size!=4*count(net):
-                if args.moor:
+            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza","duet","chorus","scrapbook","mingle","crossbar","parallel","glint","haze","skiff","hull","moor","silt","reed","slate") and args.initial.stat().st_size!=4*count(net):
+                if paper:
+                    from book_slate import transplant
+                elif args.moor:
                     from book_moor import transplant
                 elif args.kind in ("glint","haze"):
                     from book_glint import transplant
@@ -317,12 +332,17 @@ def fit(args):
         with amp():
             if args.cord:
                 output,next_state=book_cord.train(net,(pair[:,:-1]&CODE).long(),prev,lane,args.cord)
+            elif args.spine:
+                output,next_state,light=net.observe((pair[:,:-1]&CODE).long(),prev)
             elif args.pad:
                 output,next_state=net.practice(pair[:,:-1],prev)
             else:
                 output,next_state=net((pair[:,:-1]&CODE).long(),prev)
         tags=data.competitors(step-1,args.length) if args.rival else None
         loss=train_cost(output,pair[:,1:],early,args.answers,args.pad,tags,args.rival)
+        if args.spine:
+            ann=labels.batch(step-1,args.length)
+            loss=loss+book_spine.extra(args.spine,net,output,light,pair[:,1:],ann)
         loss.backward()
         grad=torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
         opt.step()
@@ -401,6 +421,7 @@ def parser():
     p.add_argument("--paths",action="store_true")
     p.add_argument("--lantern",action="store_true")
     p.add_argument("--moor",action="store_true")
+    p.add_argument("--spine",choices=("fleck","spine"))
     p.add_argument("--rival",choices=("anvil","wick","rival"))
     p.add_argument("--dispatch",action="store_true")
     p.add_argument("--ballad",action="store_true")

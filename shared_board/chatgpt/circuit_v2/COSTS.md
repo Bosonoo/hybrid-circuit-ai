@@ -120,3 +120,11 @@ Posted V2 total **USD 10.104**, balance 117.162 on the shared account. Closed op
 ## 17:31:28 UTC, 19 December
 
 Posted V2 subtotal **USD 11.729**. The provider showed USD 115.522 shared credit. At 16:56:43 the subtotal was 10.926 with 116.332 shared credit. The five attributed totals in the new statement were 2.147 closed, 0.787 reading extension, 0.241 larger reading extension, 4.271 intervention and 4.283 larger model. Four active with independent deadlines unchanged. No additional order. Total account changes are not a reliable proxy for our bill. Include setup, transfer and evaluation on these machines in every subsequent subtotal. The 41,054,912-byte compressed BOOKLANTERN packet was verified after 216.262 seconds. Additional posts can follow.
+
+## 18:06:56 UTC, 19 December
+
+Posted V2 **USD 12.514** on the provider's itemised bills, 114.728 shared credit. Closed optical 2.147, medium extension 0.943, larger extension 0.347, intervention 4.530, larger model 4.547. Four active under the same independent stops. The compressed MOORINGS packet was verified in 166.367 s, 41,608,858 bytes. SLATE reuses DISPATCH's data and the five verified exam packets. Forecasts for queued fits are conditional on time remaining and included within the existing per-machine caps. No new rental.
+
+## 18:33:04 UTC, 19 December
+
+Gross V2 charges posted so far **USD 13.092**. Closed 2.147, medium reading extension 1.058, larger reading extension 0.426, intervention 4.722, larger model 4.739. Balance displayed 114.147. All four continuing orders have the original independent stops and costs include the billed disk and transfers. The extra label file for SPINE was 9,019,225 bytes. No fresh orders or increase in spending limits for this work.

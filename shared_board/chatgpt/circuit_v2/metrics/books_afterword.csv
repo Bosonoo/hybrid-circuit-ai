@@ -2,9 +2,11 @@ run,n,topics,replay,chose,first,immediate,used,recalled,complete,divergent,both_
 bindwide1,128,16,True,25,13,18,0,4,0,0,0,0,0,0,False,34.08
 bindwide2,128,16,True,24,13,11,0,0,0,0,0,0,0,0,False,33.54
 bindwide3,128,16,True,18,9,0,0,0,0,0,0,0,0,0,False,36.0
+choruswide1,128,16,True,120,32,120,54,103,49,10,10,3,4,2,False,29.16
 drainwide1,128,16,True,21,11,11,0,15,0,0,0,0,0,0,False,45.41
 drainwide2,128,16,True,23,13,20,0,7,0,0,0,0,0,0,False,31.4
 drainwide3,128,16,True,19,10,14,0,11,0,0,0,0,0,0,False,31.47
+duetwide1,128,16,True,127,22,127,62,124,62,14,14,5,13,5,False,28.31
 echochargewide1,128,16,True,23,13,10,0,9,0,0,0,0,0,0,False,35.92
 echochargewide2,128,16,True,21,12,4,0,4,0,0,0,0,0,0,False,46.23
 echochargewide3,128,16,True,16,8,6,0,10,0,0,0,0,0,0,False,40.07
@@ -14,3 +16,5 @@ poolwide3,128,16,True,21,12,9,0,10,0,0,0,0,0,0,False,34.76
 rivetwide1,128,16,True,22,9,14,0,6,0,0,0,0,0,0,False,36.22
 rivetwide2,128,16,True,12,4,10,0,0,0,0,0,0,0,0,False,30.59
 rivetwide3,128,16,True,17,5,8,0,0,0,0,0,0,0,0,False,46.33
+solowide1,128,16,True,124,21,124,56,112,56,15,15,5,12,5,False,30.93
+solowide2,128,16,True,122,16,122,117,122,117,8,8,7,8,7,False,32.95

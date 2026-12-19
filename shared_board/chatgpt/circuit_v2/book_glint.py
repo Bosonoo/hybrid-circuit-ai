@@ -48,11 +48,14 @@ class Glint(Cadenza):
         z=self.embedding.weight.new_zeros
         return super().initial(n)+((z(n,self.slots*self.lines),z(n,self.lag_width)),)
 
+    def eligible(self,tokens,listener):
+        return (speakers(tokens,listener)>0.)&(tokens>=8)
+
     def write(self,tokens,v,delayed,last,listener):
         n,t=tokens.shape
         k=self.slots
         bank,lag=last
-        fire=(speakers(tokens,listener)>0.)&(tokens>=8)
+        fire=self.eligible(tokens,listener)
         prev=bank.view(n,k,self.lines)
         prior=torch.cat((delayed[:,None],v[:,:-1]),1)
         key=torch.tanh(self.fan(torch.cat((prior,v),-1)).float())
@@ -125,6 +128,10 @@ class Glint(Cadenza):
         return voltage,state
 
     def forward(self,tokens,previous=None,current=None):
+        voltage,state,_=self.observe(tokens,previous,current)
+        return voltage,state
+
+    def observe(self,tokens,previous=None,current=None):
         v,state,light=self.circuit(tokens,previous,current)
         own,alt=torch.tanh(self.intensity(v).float()).chunk(2,-1)
         direct=F.linear(v,self.embedding.weight)
@@ -133,7 +140,7 @@ class Glint(Cadenza):
         mixed=torch.cat((own*light,alt*light),-1)
         basis=torch.cat((self.grid,self.cousin),-1)
         change=F.linear(mixed,basis)*(20./self.echo_width)
-        return direct+change,state
+        return direct+change,state,light
 
 
 def transplant(net,prior):

@@ -19,3 +19,7 @@ facingwide3,3,clean,241,256,15,0,14,256,0,True,True
 facingwide3,3,miss,241,256,15,0,14,256,128,True,True
 repeatpadwide1,1,clean,249,256,7,0,3,256,0,True,True
 repeatpadwide1,1,miss,249,256,7,0,3,256,128,True,True
+repeatpadwide2,2,clean,240,253,13,2,16,256,0,False,True
+repeatpadwide2,2,miss,240,253,13,2,16,256,125,False,True
+repeatpadwide3,3,clean,241,255,14,1,14,256,0,False,True
+repeatpadwide3,3,miss,241,255,14,1,14,256,129,False,True

@@ -110,7 +110,7 @@ def excluded(path):
         if len(path.parts)>2 and "proof" not in name:
             return "checkpoint transport"
     if family(path)=="books":
-        if name.startswith(("shelf","novelty")) or name in {"craft","long","alphabet","bytes"}:
+        if name.startswith(("shelf","novelty")) or name in {"craft","long","alphabet","bytes","shortrequest","writers","modernfiction"}:
             return "text or tokenizer"
     return ""
 

@@ -16,6 +16,32 @@ first,wide,2026-12-19 15:33:17 UTC,history,exact,122
 first,wide,2026-12-19 15:33:17 UTC,request,exact,96
 first,wide,2026-12-19 15:33:17 UTC,spell,exact,36
 first,wide,2026-12-19 15:33:17 UTC,witness,exact,62
+fourth,base,2026-12-19 18:25:36 UTC,checks,exact,102
+fourth,base,2026-12-19 18:25:36 UTC,duty,exact,102
+fourth,base,2026-12-19 18:25:36 UTC,fixture,exact,3
+fourth,base,2026-12-19 18:25:36 UTC,history,exact,130
+fourth,base,2026-12-19 18:25:36 UTC,request,exact,99
+fourth,base,2026-12-19 18:25:36 UTC,spell,exact,37
+fourth,base,2026-12-19 18:25:36 UTC,witness,exact,64
+fourth,endurance,2026-12-19 18:26:02 UTC,fixture,exact,1
+fourth,endurance,2026-12-19 18:26:02 UTC,history,exact,1
+fourth,endurance,2026-12-19 18:26:02 UTC,history,in flight,1
+fourth,long,2026-12-19 18:25:56 UTC,checks,exact,7
+fourth,long,2026-12-19 18:25:56 UTC,duty,exact,7
+fourth,long,2026-12-19 18:25:56 UTC,fixture,exact,1
+fourth,long,2026-12-19 18:25:56 UTC,history,exact,11
+fourth,long,2026-12-19 18:25:56 UTC,history,in flight,1
+fourth,long,2026-12-19 18:25:56 UTC,request,exact,7
+fourth,long,2026-12-19 18:25:56 UTC,spell,exact,1
+fourth,long,2026-12-19 18:25:56 UTC,witness,exact,1
+fourth,wide,2026-12-19 18:25:49 UTC,checks,exact,115
+fourth,wide,2026-12-19 18:25:49 UTC,duty,exact,115
+fourth,wide,2026-12-19 18:25:49 UTC,fixture,exact,2
+fourth,wide,2026-12-19 18:25:49 UTC,history,exact,148
+fourth,wide,2026-12-19 18:25:49 UTC,history,in flight,1
+fourth,wide,2026-12-19 18:25:49 UTC,request,exact,115
+fourth,wide,2026-12-19 18:25:49 UTC,spell,exact,51
+fourth,wide,2026-12-19 18:25:49 UTC,witness,exact,81
 second,base,2026-12-19 16:22:39 UTC,checks,exact,92
 second,base,2026-12-19 16:22:39 UTC,duty,exact,92
 second,base,2026-12-19 16:22:39 UTC,fixture,exact,3
@@ -52,7 +78,7 @@ third,long,2026-12-19 17:34:18 UTC,checks,exact,4
 third,long,2026-12-19 17:34:18 UTC,duty,exact,4
 third,long,2026-12-19 17:34:18 UTC,fixture,exact,1
 third,long,2026-12-19 17:34:18 UTC,history,exact,6
-third,long,2026-12-19 17:34:18 UTC,history,in flight,1
+third,long,2026-12-19 17:34:18 UTC,history,exact prefix,1
 third,long,2026-12-19 17:34:18 UTC,request,exact,4
 third,wide,2026-12-19 17:34:12 UTC,checks,exact,110
 third,wide,2026-12-19 17:34:12 UTC,duty,exact,110

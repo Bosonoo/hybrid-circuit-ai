@@ -1,0 +1,13 @@
+run,mode,eligible,own,donor,flipped,changed,effect
+solowide1,same,15,15,0,0,0,False
+solowide1,erase,15,15,0,0,128,False
+solowide1,even,15,15,0,0,0,False
+solowide1,donor,15,15,0,0,0,False
+duetwide1,same,14,14,0,0,0,False
+duetwide1,erase,14,7,0,0,128,False
+duetwide1,even,14,14,0,0,0,False
+duetwide1,donor,14,0,14,14,54,False
+choruswide1,same,10,10,0,0,0,False
+choruswide1,erase,10,10,0,0,128,False
+choruswide1,even,10,1,4,4,58,False
+choruswide1,donor,10,9,0,0,58,False

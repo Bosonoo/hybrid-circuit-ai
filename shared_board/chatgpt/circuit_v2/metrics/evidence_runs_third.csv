@@ -521,7 +521,7 @@ third,endurance,2026-12-19 17:34:23 UTC,fixture,control,,,,exact,c6e9e2a9deb3746
 third,long,2026-12-19 17:34:18 UTC,history,marathonprewide,finished,110,12,exact,17d8c4ed2445b4abd272b936ca99938585ece0d3596b39d156ab62f3597e54fb
 third,long,2026-12-19 17:34:18 UTC,history,marathonwide1,finished,124000,2612,exact,1e1cdec29764a9891b06fb45344d630351fdcf9bcb151dc88df814bba6f06b15
 third,long,2026-12-19 17:34:18 UTC,history,marathonwide2,finished,128000,2702,exact,0b2e00bbea3bb864950029290d6eec276236cba81fddccedf261797f2abbe012
-third,long,2026-12-19 17:34:18 UTC,history,marathonwide3,train,53000,1121,in flight,caa6cbee7837680cd98aa8a50f89b0fcc9b534fb27a270b5de82fad79f8c50e9
+third,long,2026-12-19 17:34:18 UTC,history,marathonwide3,train,53000,1121,exact prefix,caa6cbee7837680cd98aa8a50f89b0fcc9b534fb27a270b5de82fad79f8c50e9
 third,long,2026-12-19 17:34:18 UTC,history,speechprewide,finished,110,12,exact,53f75f5f7c979c0428301960376753e27a360afbf2c91a25a2dba7bc750b5e0b
 third,long,2026-12-19 17:34:18 UTC,history,speechwide1,finished,2000,52,exact,44bd1a5f2aa47c543d5ee5b41af6db51603eedf1f91a4dca73fdc03cc0d77687
 third,long,2026-12-19 17:34:18 UTC,history,speechwide2,finished,2000,58,exact,f81db219b2e96faf09c22a4f23d0bdbe4d40e075c3a1a4742802bdb42214c9e6

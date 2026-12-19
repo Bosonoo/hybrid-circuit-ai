@@ -50,7 +50,8 @@ def panel(doc,codec):
         visits=list(samples(level))
         decoded={k:[[category(a[i],codec,c,j) for j,a in enumerate(v)] for i,c in enumerate(visits)]
                  for k,v in rows.items()}
-        for k,labels in decoded.items():
+        for k in ("live","swap","dry"):
+            labels=decoded[k]
             correct=[]
             counts=dict(own=0,opposite=0,stale=0,foil=0,limit=0,control=0,other=0)
             changed=unmoved=shift=0

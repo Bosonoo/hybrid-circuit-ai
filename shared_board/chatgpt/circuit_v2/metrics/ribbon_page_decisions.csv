@@ -1,2 +1,6 @@
 model,seed,arm,attempted,missing,clean,joint,transfer,both_stories,passed
+balladlarge1,1,balladlarge,5,1,4,1,2,False,False
 rivetbase1,1,rivetbase,6,0,5,0,0,True,False
+rivetwide1,1,rivetwide,6,0,6,0,1,True,False
+briefbase1,1,briefbase,6,0,5,0,0,True,False
+equalres1,1,equalres,6,0,5,0,0,True,False

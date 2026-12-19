@@ -1,3 +1,13 @@
 candidate,control,seed,panel,correct_before,correct_after,whole_before,whole_after,second_before,second_after
+rivetbase,drainbase,1,prior,10,17,3,11,4,9
+rivetbase,drainbase,1,fresh,2,15,0,7,-1,9
+rivetbase,chapterbase,1,prior,9,17,3,11,3,9
+rivetbase,chapterbase,1,fresh,3,15,0,7,0,9
 briefbase,equalres,1,prior,0,3,0,2,0,2
 briefbase,equalres,1,fresh,0,-1,0,0,0,2
+rivetbase,drainbase,2,prior,5,18,-1,12,5,11
+rivetbase,drainbase,2,fresh,2,11,1,3,1,6
+rivetbase,chapterbase,2,prior,4,18,-1,12,4,11
+rivetbase,chapterbase,2,fresh,2,11,1,3,1,6
+briefbase,equalres,2,prior,0,2,0,1,0,1
+briefbase,equalres,2,fresh,0,2,0,2,0,0

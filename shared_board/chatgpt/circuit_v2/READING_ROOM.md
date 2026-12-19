@@ -72,3 +72,46 @@ The first observer was launched under the name `ribbon_screen.py` before being p
 ### File layout
 
 The full keyboard rerun is split between [circuit](metrics/keywayr_visits.csv) and [GRU](metrics/keywayr_visits_gru.csv) tables. CARRY has separate pair tables for [seed 1](metrics/carry_pairs.csv) and [seed 2](metrics/carry_pairs_2.csv), with the same naming convention when seed 3 arrives. The split was checked against the original rows. The aggregate gate tables still cover both families or all available seeds.
+
+## All three 52M fits on the same instructions
+
+These are private **direct** replies under the printable alphabet. Numbers are alphabetic word counts. A dagger marks the 4,096-piece limit. A dot in the item column means that the requested word never appeared. [Positions and evidence hashes](metrics/letterprint.csv) and [all controls](metrics/ribbon_page_text.csv) allow a recount.
+
+| Fit | Subject | Long | Short | Last item in long | First 100 long words in matching spans | Longest practice match | Longest match between long drafts of this fit |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 1 | Lantern | 2,787† | 37 | · | 70 | 41 | 39 |
+| 1 | Kite | 1,713 | 34 | 37 | 70 | 41 | 39 |
+| 2 | Lantern | 2,840† | 37 | · | 35 | 27 | 13 |
+| 2 | Kite | 949 | 32 | 949 | 55 | 39 | 13 |
+| 3 | Lantern | 1,118 | 37 | · | 65 | 35 | 13 |
+| 3 | Kite | 845 | 15 | 821 | 62 | 41 | 13 |
+
+The long prompt produced many more words in all six comparisons. Three long replies crossed 1,200 words and only one of these came to an end. None passed the long test. Three short replies passed the simple word and length check. None of twelve follow-ups named the object as asked. All six restraint replies missed the exact response. One of six sums was right. These two prompts only compare six subject and fit combinations. They are too few to measure general ability. The first hundred word positions overlapped more with the selected practice material than the remaining positions in all six. This diagnostic followed inspection of the first fit.
+
+### What the pointer actually did
+
+The bounded first fit entered **15,100 characters** in 601,221 actions and recovered 152 deliberately lost entries. This is about 3 hours 20 minutes on a 20 ms simulated clock. Its three voltages matched the original run at every common tick. It left the document unsubmitted. The short request with identical key locations produced 190 characters in 7,299 ticks, recovered two entries and sent a 37-word answer. The other three attempted responses also matched the first observer's actions. After the failed long reply there was no physical follow-up. Read the [exact repeat](metrics/ribbon_repeat.csv) alongside the [timed run](metrics/ribbon_page_first.csv).
+
+`& $py -I -B longhand.py $h` reconstructs a private offline replay of these two attempts with [the browser renderer](longhand_panel.py). The page is not part of the experiment input. It checks the stored controls, generated answers and actions, and reconstructs the accumulated reading copy as well as the 64-character active strip. The original simulator and browser returned matching RGB checksums at six instants on each tape including the first drop, midpoint and last frame. All playback uses the existing evidence. No live capture or device control. Generated replies, glyphs and replay stay outside the repository.
+
+## JOT • actual notebook actions
+
+[Cases](jot_cases.py), [the marked surface](jot_world.py), [model transition](jot_cell.py), [supervisor](jot_trial.py), [practice](jot_lessons.py) and [training](jot_tune.py). A one-line notebook starts empty behind a visible button. Only the actor can click it. The same on-screen keyboard enters the note or a reply. The coloured enter key saves in Notes and sends in Chat. The writing field needs a separate focus click. The model has contacts for visiting Notes, returning to Chat, saving and sending. It has to produce these choices. Its hand has learned how to aim, but the optical colours, one-shot Shift, common code for printed glyphs, field positions, transition checks and retry horizon were supplied. No operating system input.
+
+There are 16 starting histories on eight layouts. Two members of each pair share geometry and timing. The opening request and a sum are followed by two continuations. One asks for a correction and the other forbids it. After restoring each state, the supervisor can exchange or cover only the notebook. A correct read has to visit the notebook, return and type the requested attribute. A history needs all its forks. A probe that supplies the sequence of internal contacts is only a motor feasibility check. Separate comparisons give a model the words directly and follow its own emitted actions without moving a hand.
+
+Use the same private root and trained GALLEYR parents. These commands show the first seed. Repeat the last three with `drainbase`, `briefbase` and `equalres` and each seed. Only run the local GPU command after the calibration qualifies. Each fitted network's receipt identifies its exact predecessor and data.
+
+```powershell
+& $py -I -B test_jot.py
+& $py -I -B test_jot.py --fixture $h
+& $py -I -B jot_pack.py $h
+& $py -I -B jot_parity.py $h
+& $py -I -B jot_run.py $h rivetbase 1
+& $py -I -B jot_local.py $h rivetbase 1
+& $py -I -B jot_run.py $h rivetbase 1 --trained
+```
+
+The practice generator pairs short editing commands with actual desired device symbols. A visible page between the two page-boundary contacts carries no prediction loss. Empty and covered pages share a blank reading. The stored message includes an object and a colour. Successful production in this setting does not establish long-form planning or free navigation.
+
+[Supplied output control](metrics/jot_fixture.csv) gave 48/48 turns for both hands on all three seeds. The 48 comprise six operations on the first member of each layout pair. These checks omit the independent choice of words and operations and the alternative hidden histories. Totals are 24,927 / 24,656 / 24,822 ticks for the circuit hand and 24,916 / 24,739 / 24,914 for the GRU hand.

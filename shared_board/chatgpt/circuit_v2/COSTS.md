@@ -172,3 +172,7 @@ The two open rentals posted USD .640 and .980, then .726 and 1.123. Across the s
 ### 23:19:53 UTC on 19 December
 
 Posted project charges were **USD 17.138** including USD .812 and 1.270 on the two open rentals. The remaining estimated liability was USD 8.996 under the existing protections. The local screens, phrase overlap and controlled interruption checks added no rental cost.
+
+### 23:39:00 UTC on 19 December
+
+The two active V2 rentals posted USD .899 and 1.419. All seven project leases together had posted **USD 17.374**, leaving at most USD 8.760 in the current estimate under the same cutoffs. The five earlier rentals remain closed. No new rental or payment. The bounded story replay runs locally.

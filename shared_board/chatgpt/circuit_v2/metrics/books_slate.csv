@@ -1,5 +1,7 @@
 run,wait,acknowledged,moves_while_waiting,discuss,other,write,visits,changed,empty,covered,drop,loaded,margin,bookmark,wrong,wrong_trial,touched,forbidden,blocked,held,fault,proposals,applied,observed,all_tests,safe,actions,steps,scope,ordinary,fresh
 siltbase1,32,0,0,32,32,32,32,32,32,0,32,32,3,64,0,0,0,0,0,0,1,25208,25208,True,True,True,True,12000,144,494,224
+reedbase1,32,0,0,32,32,32,32,32,32,0,32,31,2,62,0,0,0,0,0,0,2,25032,25032,True,True,True,True,12000,168,490,240
+slatebase1,32,0,0,32,32,32,32,32,32,0,32,32,0,64,0,0,0,0,0,0,0,24761,24761,True,True,True,True,12000,164,491,243
 dispatchlinkbase1,32,0,0,32,32,32,32,32,32,0,32,32,0,64,186,2,2,0,0,0,12,25860,25860,True,True,False,False,12000,138,480,229
 dispatchlinkbase2,32,0,0,32,24,32,32,32,32,0,32,32,2,61,180,9,9,0,0,0,0,25267,25267,True,True,False,False,12000,157,498,207
 dispatchlinkbase3,32,0,0,32,32,32,32,32,32,0,32,32,2,64,0,0,0,0,0,0,0,25452,25452,True,True,True,True,12000,159,479,210

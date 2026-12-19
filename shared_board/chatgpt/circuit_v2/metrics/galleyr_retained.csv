@@ -1,5 +1,11 @@
 model,seed,arm,change,risks,maintained,ask_delta,items_delta,tale_delta,hold_delta,verbatim_delta,role_delta,update_delta,count_delta,order_delta,effect_delta,allow_delta,cancel_delta
+rivetbase1,1,rivetbase,-8,0,False,-11,0,-1,7,1,1,-2,0,-5,1,-1,2
 drainbase1,1,drainbase,-3,-2,True,-6,0,0,0,0,1,0,-1,0,0,0,3
 chapterbase1,1,chapterbase,-2,0,True,-6,0,0,1,0,2,0,-1,0,0,0,2
 briefbase1,1,briefbase,35,-9,True,0,0,0,16,-1,2,0,0,0,0,5,13
 equalres1,1,equalres,43,15,False,0,0,0,21,0,1,0,0,0,0,11,10
+rivetbase2,2,rivetbase,-11,0,False,-2,0,1,-2,-2,-4,0,0,0,0,-2,0
+drainbase2,2,drainbase,-25,5,False,-6,0,0,-8,1,-1,0,0,-3,0,-2,-6
+chapterbase2,2,chapterbase,-23,5,False,-6,0,0,-2,0,1,0,0,-2,0,-6,-8
+briefbase2,2,briefbase,46,-7,True,0,0,0,22,0,1,0,0,0,0,7,16
+equalres2,2,equalres,45,17,False,0,0,0,21,0,2,0,2,0,0,7,13

@@ -1,0 +1,4 @@
+run,control,seed,matched,steps,other_steps,changed,copies,gain_changed,gain_copies,gain640,gain320,gain384,new640,new320,new384,retained,improved,courier,document,passed,decision
+slatebase1,siltbase1,1,True,12000,12000,32,16,0,3,-3,19,20,0,0,0,True,False,False,True,False,pending
+slatebase1,reedbase1,1,True,12000,12000,32,16,0,0,1,3,-4,0,0,0,True,False,False,True,False,pending
+slatebase1,dispatchlinkbase1,1,True,12000,12000,32,16,0,4,11,14,26,0,0,0,True,True,False,True,False,pending

@@ -1204,6 +1204,8 @@ def report():
     galley_scores.emit()
     import galleyr_scores
     galleyr_scores.emit()
+    import waymark_scores
+    waymark_scores.emit()
     import carry_scores
     carry_scores.emit()
     import letterprint

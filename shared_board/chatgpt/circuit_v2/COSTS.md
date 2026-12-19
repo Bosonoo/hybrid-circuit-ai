@@ -156,3 +156,11 @@ Both measured 12 actual compatibility updates. The 5080 gave 678,808 tokens/s, m
 ### 21:05:23 UTC on 19 December
 
 The five closed leases account for USD 15.056. The two supervised replacements add .215 and .253 posted, bringing the measured project total to **USD 15.524**. Estimated remaining liability 10.610, including the previous allowance for later settlement. The transfer of compressed lesson blocks resumed from verified offsets after timeouts. The local picture, role and visual desk studies added zero rental cost.
+
+### 21:24:50 and 21:44:04 UTC on 19 December
+
+The replacements reached .301 and .400, then .388 and .549. With the closed leases these are posted project totals of USD 15.757 and **USD 15.993**. Remaining estimated liability 10.377 then 10.141, including the margin for earlier bills. Two active. Both are under independent time cutoffs. Rebuilding the small parents took 423.49 and 406.66 seconds for seeds 3 and 1. Both reproduced the original final parameter digest. Include that work and interrupted transfers in posted totals. The new local tests of preserved facts and changed answers used no paid resources.
+
+### 22:00:10 and 22:20:07 UTC on 19 December
+
+The two active rentals had posted USD .459 and .668 at the first check and .548 and .820 at the second. Across all seven project leases the posted totals rose from USD 16.183 to **USD 16.424**. Remaining estimated liability decreased from 9.951 to 9.710 under the existing cutoffs. These figures include remote language reconstruction, comparison fits and evaluation. The new visual typing and conversational tests run locally and add no rental cost.

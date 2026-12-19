@@ -1,0 +1,5 @@
+form,threshold,all_answer,all_exact,gain_1,gain_2,gain_3,total,points,useful
+PD4,0,False,False,0,0,0,1152,0.0,False
+PD4,1,False,False,121,163,139,1152,36.71875,False
+GP4,0,False,False,0,0,0,1152,0.0,False
+GP4,1,False,False,0,73,239,1152,27.083333333333332,False

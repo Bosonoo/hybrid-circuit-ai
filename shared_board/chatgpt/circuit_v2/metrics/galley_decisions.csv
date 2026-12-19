@@ -1,0 +1,5 @@
+run,seed,n,eligible,direct_ok,read,exact,correct,commitment,submitted,attempted,applied,over,held,premature,wrong,late,extra,withdraw,metadata,restart,dropped,typed,whole,restraint,interface,meaning,passed,characters,ticks,per_min,prior
+rivetbase1,1,48,48,20,48,48,20,0,48,512,512,0,0,0,0,0,0,24,24,24,24,323,7,4,True,False,False,323,17296,56.02451433857539,0.0
+rivetbase2,2,48,48,13,48,48,13,0,48,569,569,0,0,0,0,0,0,24,24,24,24,375,1,0,True,False,False,375,19157,58.72527013624263,0.0
+rivetwide1,1,48,48,20,48,48,20,0,48,521,521,0,0,0,0,0,0,24,24,24,24,322,4,4,True,False,False,322,16832,57.39068441064639,0.0
+equalres1,1,48,3,0,25,1,0,0,1,1698,1698,0,0,0,0,0,0,24,24,24,12,1592,0,0,False,False,False,5,186,80.64516129032258,0.0

@@ -68,3 +68,18 @@ foreach ($task in @('control','own','loaded','margin','bookmark')) {
 python -I -B scrap_scores.py
 python -I -B report.py
 ```
+
+## EVEN • identical inputs can appear to have a preference
+
+DUTY supplied some identical options. One 4090 evaluation of HULL gave 26 apparent strict wins among 64 such ties, while the comparison had no different answer in those pairs. The [recount](duty_scores.py) retains the raw number and labels that comparison invalid. It gives no credit to a rounding difference. The original predictions and thresholds stand.
+
+EVEN evaluates the same frozen parameters with several duplicate placements, including separated and adjacent pairs, on local CPU and CUDA. Each seed has two recurrent controls plus SKIFF, HULL and MOOR. On seed 1 CPU all five were exact. On CUDA HULL had 268 nonidentical comparisons among 896 duplicate scores. Peak logit drift was 0.00000763 and the number of changed greedy decisions was **zero**. The other four passed the exact duplicate check on both devices. A rounded pseudo-preference can coexist with identical behaviour. See [per-device results](metrics/books_even.csv) and [individual comparisons](metrics/books_even_batch.csv). This is a numerical control and gives no language credit.
+
+```powershell
+foreach ($i in 1,2,3) {
+    foreach ($d in "cpu","cuda") {
+        & $py -I -B even_run.py $h "hullbase$i" "skiffbase$i" "moorbase$i" "equalgru$i" "equalres$i" --device $d
+    }
+}
+& $py -I -B even_scores.py
+```

@@ -26,6 +26,31 @@ def read(name,lines=False):
     return [json.loads(line) for line in raw.splitlines()] if lines else json.loads(raw)
 
 
+def read_parent(name):
+    """Read a language parent using the verified replay if the worker changed.
+
+    A name match cannot substitute for byte-identical parameters and a
+    training program match. The caller still checks the child's origin.
+    """
+    path=Path(name)
+    if (DATA/path).is_file():
+        return read(path)
+    if len(path.parts)!=2 or not path.parent.name.startswith("v2workspace") or not path.stem.isalnum():
+        raise ValueError("unexpected workspace reference")
+    replay=path.parent/"replayed"/path.name
+    audit=read(replay.with_name("audit"+path.name))
+    recovered=read(replay)
+    source,=DATA.glob("v2workspace*/"+path.name)
+    original=read(source.relative_to(DATA))
+    got,expected=(r["progress"][-1] for r in (recovered,original))
+    assert audit["program"] and audit["same"]
+    assert recovered["plan"]["hash"]==original["plan"]["hash"]
+    assert recovered["plan"]["config"]==original["plan"]["config"]
+    assert got["sha256"]==audit["actual"]==audit["origin"]==expected["sha256"]
+    assert got["through"]==audit["through"]==expected["through"]
+    return original
+
+
 def subset(row,fields):
     return {key:row[key] for key in fields.split() if key in row}
 
@@ -1166,6 +1191,21 @@ def report():
     hold_scores.emit()
     import stay_scores
     stay_scores.emit()
+    import diode_scores
+    diode_scores.emit()
+    import dioder_scores
+    dioder_scores.emit()
+    import even_scores,keyway_scores
+    even_scores.emit()
+    keyway_scores.emit()
+    import keywayr_scores
+    keywayr_scores.emit()
+    import galley_scores
+    galley_scores.emit()
+    import lasttap_scores
+    lasttap_scores.emit()
+    import junction_scores
+    junction_scores.emit()
 
     import break_scores
     break_scores.emit()

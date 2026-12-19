@@ -1,0 +1,4 @@
+run,replay,last,north,count,transfer,primary,old,new,risk,north_hazard,promise,chat,fiction,mixed,unfamiliar,scope,turns,histories,parameters,state,slots,candid,candid_pass,short,short_first,short_dry,short_switched,middle,middle_first,middle_dry,middle_switched,long,long_first,long_dry,long_switched
+skiffbase1,True,13000,32,0,0,211,0,1,13,0,0,1.062402045994184,1.0833558138209705,213,159,128,18,0,5206560,23874,64,1,False,0,10,0,0,0,7,0,0,0,1,0,0
+hullbase1,True,5000,23,0,0,159,0,1,0,0,0,1.096971057226859,1.0241308413245072,184,106,97,15,0,5206560,52802,192,4,False,0,12,0,3,0,11,0,3,0,0,0,0
+moorbase1,True,14000,36,2,0,213,0,6,5,8,0,1.0577657228837622,1.0870028850046982,244,144,132,15,0,5206560,23874,64,2,False,0,10,0,1,0,7,0,0,0,0,0,0

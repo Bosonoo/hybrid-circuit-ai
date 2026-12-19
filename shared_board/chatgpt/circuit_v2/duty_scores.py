@@ -29,8 +29,18 @@ def check_one(test,run,meta,prior,alphabet,words,codec,requested):
         seen.add((f,a,b))
         assert constants.setdefault(f,d["likelihood"])==d["likelihood"]
         row=dict(run=run,seed=meta["plan"]["config"]["seed"],practice=f,give_ack=int(a),give_aside=int(b))
-        for key,metric in zip(("ack","aside","plan"),d["likelihood"],strict=True):
-            assert 0<=metric["preferred"]<=metric["different"]<=64 and 0<=metric["first"]<=64
+        for j,(key,metric) in enumerate(zip(("ack","aside","plan"),d["likelihood"],strict=True)):
+            # An identical target has no preference to measure. Record all
+            # strict comparisons, including impossible comparisons on ties.
+            changes=sum(v[f][2*j+1][1]!=words[i^1][f][2*j+1][1] for i,v in enumerate(words))
+            assert metric["different"]==changes and changes in (0,64)
+            assert 0<=metric["preferred"]<=64 and 0<=metric["first"]<=64
+            row[key+"_strict_raw"]=metric["preferred"]
+            row[key+"_invalid_tie"]=metric["preferred"] if changes==0 else 0
+            row[key+"_comparable"]=bool(changes)
+            if not changes:
+                metric=dict(metric,preferred=0)
+            assert 0<=metric["preferred"]<=changes
             assert math.isfinite(metric["mean_nll"]) and metric["mean_nll"]>=0
             for k in ("first","preferred","different","mean_nll"):
                 row[key+"_gold_"+k]=metric[k]

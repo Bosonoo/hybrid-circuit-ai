@@ -123,3 +123,57 @@ foreach ($i in 1,2,3) {
 & $py -B -m unittest test_holdpage test_route
 & $imaging -I -B -u twin_replay.py $s $h $out
 ```
+
+## The moment after a response
+
+HOLDPAGE finished 24 of 24 groups jointly and all 16 additional copies in **every** fit of both kinds. This includes 432 requests per fit before the extra copies. [Decisions](metrics/holdpage_decisions.csv) and [per-branch timing](metrics/holdpage_visits.csv). The three modes share the saved pre-release state. They do not supply three independent proofs of memory. The same answer is visible in the copy condition.
+
+LASTTAP kept sampling for 32 more clocks after a successful response and after removing the page just before contact. That exposed 356, 560 and 632 additional proposed down edges for the circuit. The GRU proposed 646, 752 and 768. The application stopped listening after submission, so the absence of applied clicks was misleading. The added 1,001-coefficient visual check sees a fixed horizontal strip and has a supervised presence label. In the pointing mode a negative score inhibits movement and pressure. The original motor and stored answer are frozen. After the change both families proposed zero further presses on all observed tails. In the original test the fits in each family completed 68, 72 and 72 of 72 main trials. Seed 1 split a three-letter name into two words. Fresh layouts scored 72 each. The registration required both sets, so seed 1 still fails. [Outcome table](metrics/lasttap_decisions.csv), [raw vs applied](metrics/lasttap_counts.csv) and [per-visit evidence](metrics/lasttap_visits.csv). These are three-letter controlled questions on a private test fixture. An ordinary desktop can accept a stray press after focus changes.
+
+```powershell
+& $imaging -I -B lasttap_run.py $s $h --edition initial
+& $imaging -I -B lasttap_train.py $h --fixture $s
+& $py -I -B lasttap_train.py $h
+& $imaging -I -B lasttap_run.py $s $h --edition revision
+& $imaging -I -B lasttap_run.py $s $h --edition fresh
+& $py -I -B lasttap_scores.py
+& $py -B -m unittest test_lasttap
+```
+
+## KEYWAY and KEYWAYR • feedback through a shuffled keyboard
+
+The original desk tests narrow role and motor questions. For longer replies [this additional simulator](keyway_world.py) keeps RGB 800 by 450 and three outputs, and changes both the spacing and order of the 48 printable keys. Shift changes the visible surface. Send is another physical target. No private simulator code, font bitmaps or owner screens are included. Two known typefaces supply 24,510 labelled coefficients in the first reader. The cursor colour, regular 8 by 16 glyph boxes, line and caret layout, cap outlines, focus edge, special keys, single-shift behaviour, echo comparison, retry rule and click thresholds are engineered. A trained Porthole cell chooses relative motion and pressure from internally computed displacement and visible contact. The simulator accepts no string from the policy. The GRU receives exactly the same scaffold. Count this as a test of a particular interface.
+
+All 3 circuit and 3 GRU fits copied **48/48** strings in the core set. The full gate failed on all six. Advancing by clock alone gave 32/48. All lost edits went unrepaired with that control and all 16 were recovered with optical feedback. Swapping visible caps independently of their effects gave 0/48. With 810 characters per fit the circuit took 42,099 / 41,822 / 42,202 clocks and the GRU 42,253 / 42,090 / 42,176. At 20 ms per clock that is about 58 characters per simulated minute. The same strings recur across fits and controls.
+
+The two held fonts scored 5/16 combined for each fit. The 40-clock echo delay scored 0/8 with one early submission per fit. A second letter reached the field after an apparently correct Send. The audit now reconstructs both the submitted and final ink. The original result stays failed. [Gates](metrics/keyway_gates.csv) and [trajectories by condition](metrics/keyway_visits.csv).
+
+The one registered revision compares the same visible glyph shapes directly and tests a longer waiting window (48 clocks instead of 18). In the initial circuit result the longer wait alone repaired 8/8 long delays, but left 5/16 held fonts. Shape alone recovered 16/16 held fonts but 0/8 long delays. Together these gave all 80 primary cases including withdrawals on the first original and new panels. Copying succeeds here even without recognising individual letters by name. This does not solve reading a message or writing an answer from memory. In fresh stress tests **different** typefaces for cue and key gave 0/16 and an 80-clock delay gave 0/8. See the [revised gates](metrics/keywayr_gates.csv) and [controls](metrics/keywayr_totals.csv) for all completed arms.
+
+## GALLEY • read a prompt and physically type a self-generated answer
+
+[The actor](galley_cell.py) sees only RGB pixels of an offline test window. A supervised glyph lens reads a visible prompt and the shuffled caps. Numerical alphabet contacts use the original byte pairs, printable ASCII subset and turn markers. One carried state contains a frozen language transition, a Porthole hand, the active piece, visible key contacts, echo progress and timing. The goal is absent from that state. At an optical acknowledgement the next word piece can advance. Focus, Shift, recovery and Send all require relative pointer motion and contact. The hand and reader were trained separately. This is a coupled inference test with explicit routing, a known keyboard format and a receipt rule. It is not evidence of end-to-end learning, native Windows control or visual understanding of arbitrary fonts.
+
+The [independent examiner](galley_run.py) compares the physical reply against the same reader called directly and then tests the meaning against a hidden target. It changes hidden metadata at fixed light, serializes state with a held simulated button, checks withdrawal, and follows every submission for 32 ticks. The direct examiner never supplies the actor with a token. No answer training or prompt edits. Each of 24 independent histories has two turns. The recurrent language and motor state carry through the second request. Lost second turns remain in the denominator. The field holds 72 characters, with a 48-piece limit, 8,000 clocks per turn and no silent truncation. Alternate layouts are diagnostic only.
+
+The first 5M and 18M fits each delivered 48/48 cleanly, including 24 forced drops. They answered **20/48** correctly and completed 7 and 4 of 24 visits. In the 5M fit, recall was 7/8 and restraint 8/8, but counting was 1/8, roles 4/8, copy 0/8 and correction 0/8. The first residual GRU had just three directly printable turns and one exact submission, with 23 turns lost after a prior failure. The strict short-answer measure also penalises extra words. Compare [results by seed](metrics/galley_decisions.csv), [task sections](metrics/galley_sections.csv) and [first failures](metrics/galley_turns.csv). An unqualified interface win would hide the much more important language loss.
+
+### Commands for the additional desk
+
+Use the private output root `$h` with the six Porthole fits, the six-face local glyph bank, the original reader alphabet and the named private language checkpoints. Use a fresh destination for each run. The published scripts contain the generated split and exact settings. The optional last command creates a **private** file with unfiltered model outputs. Do not publish that file.
+
+```powershell
+& $py -B -m unittest test_keyway test_galley
+& $py -I -B keyway_run.py $h --train
+& $py -I -B keyway_run.py $h
+& $py -I -B keyway_scores.py
+& $py -I -B keywayr_run.py $h
+& $py -I -B keywayr_scores.py
+& $py -I -B galley_run.py $h
+& $py -I -B galley_scores.py
+& $py -I -B galley_replay.py $h
+```
+
+### Exposure caveat
+
+The frozen RIVET transitions bring 5,008,928 or 17,942,432 coefficients, plus 8,532 for the small motor and 24,510 for glyphs. Their final training stage lasted 12,000 updates. The diagnostic residual GRU has 4,965,376 speech coefficients, a motor with 8,547, the same lens and a different last stage of 2,000 updates. It receives the same physical test. Do not infer an architecture advantage from these prior fits. The recurrent history, earlier practice and stopping rules can all affect which replies fit the field. A controlled language comparison requires equal new practice.

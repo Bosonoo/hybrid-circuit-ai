@@ -28,7 +28,7 @@ def record(codec,stem,seed):
         return
     meta=report.read(file.relative_to(report.DATA))
     config=meta["plan"]["config"]
-    source=report.read(folder/("prosewide"+str(seed)+".json"))
+    source=report.read_parent(folder/("prosewide"+str(seed)+".json"))
     assert config["origin"]==source["progress"][-1]["sha256"] and source["progress"][-1]["through"]==32000
     assert config["size"]=="medium" and config["seed"]==seed and config["kind"]=="rivet"
     assert config["rival"]==stem and config["data"]==DATA and config["parts"]=="3,2,3"

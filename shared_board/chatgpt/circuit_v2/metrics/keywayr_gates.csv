@@ -1,0 +1,4 @@
+kind,seed,edition,horizon_type,shape_type,joint_type,prior_type,horizon_delay,shape_delay,joint_delay,prior_delay,horizon_miss,shape_miss,joint_miss,prior_miss,core,withdraw,violations,refused,font_gain,late_gain,qualification,benefit,passed,long80,mismatch
+rc,1,old,5,16,16,5,8,0,8,0,16,16,16,16,48,8,0,0,68.75,100.0,True,True,True,,
+rc,1,new,2,16,16,2,8,0,8,0,16,16,16,16,48,8,0,0,87.5,100.0,True,True,True,0,0
+gru,1,old,5,16,16,5,8,0,8,0,16,16,16,16,48,8,0,0,68.75,100.0,True,True,True,,

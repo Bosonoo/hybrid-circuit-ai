@@ -29,7 +29,7 @@ def one(name,width,seed,codec):
     meta=report.read(folder/path.name)
     cfg=meta["plan"]["config"]
     c=cfg
-    assert c["origin"]==report.read(folder/f"prose{width}{seed}.json")["progress"][-1]["sha256"]
+    assert c["origin"]==report.read_parent(folder/f"prose{width}{seed}.json")["progress"][-1]["sha256"]
     assert c["kind"]=="cadenza" and c["cord"]=={"cutline":"short","cord":"through"}[name]
     assert c["size"]=={"large":"large","wide":"medium"}[width] and c["seed"]==seed
     assert c["data"]==DATA and c["shares"]==[5,6,5] and c["parts"]=="3,2,3"

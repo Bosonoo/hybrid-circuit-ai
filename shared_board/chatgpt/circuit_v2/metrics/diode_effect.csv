@@ -1,0 +1,9 @@
+form,mode,success,tested,all_six,accepted,no_change,n,gain1,gain2,gain3,points,outcome_advantage
+PD4,raw,0,6,0,0,0,768,,,,,
+PD4,label,0,6,768,443,764,768,,,,,
+PD4,future,0,6,759,442,623,768,247,256,256,98.828125,True
+PD4,shuffled,0,6,0,0,0,768,,,,,
+GP4,raw,0,6,0,0,0,768,,,,,
+GP4,label,0,6,768,376,768,768,,,,,
+GP4,future,0,6,680,361,286,768,256,185,239,88.54166666666666,True
+GP4,shuffled,0,6,0,0,0,768,,,,,

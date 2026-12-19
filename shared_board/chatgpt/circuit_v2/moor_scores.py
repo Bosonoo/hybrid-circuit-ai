@@ -29,7 +29,7 @@ def record(codec,kind,seed):
     if not pieces:
         return
     meta=report.read(file.relative_to(report.DATA))
-    parent=report.read(folder/("prosebase"+str(seed)+".json"))
+    parent=report.read_parent(folder/("prosebase"+str(seed)+".json"))
     cfg=meta["plan"]["config"]
     assert cfg["origin"]==parent["progress"][-1]["sha256"] and parent["progress"][-1]["through"]==32000
     assert cfg["size"]=="small" and cfg["seed"]==seed and cfg["kind"]==kind

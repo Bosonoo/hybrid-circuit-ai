@@ -63,3 +63,34 @@ DIODE trains a separate scalar *within the transition* using existing word curre
 & $py -I -B -u diode_eval.py $h --forms GP4 --wait 3600
 & $py -B -m unittest test_stay
 ```
+
+## When the facts survive but a correction fails
+
+[All four DIODE arms](metrics/diode_gates.csv) were tested with the same 128 held histories in each wording condition and identical scored checkpoints. In the table, a pair gives the number with six correct answers **before and after** a genuine correction at the end of 1,024 interruptions. It is two counts on the same test. A row covers three separately fitted models. Six questions are alternate readings of one state, each measured in isolation.
+
+| Future-trained permission | Seed 1 | Seed 2 | Seed 3 |
+|---|---|---|---|
+| Circuit, familiar wording | 126 → 67 | 128 → 88 | 128 → 102 |
+| Circuit, rearranged wording | 121 → 21 | 128 → 44 | 128 → 120 |
+| GRU with the same memory, familiar | 128 → 66 | 127 → 106 | 128 → 85 |
+| GRU with the same memory, rearranged | 128 → 2 | 58 → 49 | 111 → 53 |
+
+Each architecture lost the complete set on every unprotected and shuffled history. The future test offered a large benefit. It sometimes let the wrong messages change the matrix anyway. In the six circuit panels the future permission kept the matrix unchanged through every interruption in 623/768 tests, compared with 764 with direct labels. Correct answers after the requested change were 442 and 443, respectively. The corresponding GRU numbers were 286 vs 768 and 361 vs 376. The 768 observations repeat the same 128 underlying histories. [All lengths and controls](metrics/diode_lengths.csv). None of the 48 panels met the combined requirement. The extra signal sees individual letters in word groups. It trains on held and opened contacts by simulation in practice. It sees no future question or teacher decision when tested.
+
+[JUNCTION](junction_run.py) reused each of six parents and applied the same change under ten different beginnings. With the three original forms the circuits got all 384 tests per seed. With the three rearranged ones this dropped to 64, 101 and 362. Replacing only the internal context with its counterpart from the unadorned statement added 26.82 percentage points. Replacing just the object added 0.17. For the GRU replacing context gained 34.46. This is a diagnostic requiring privileged knowledge of which words to omit. [Individual cases by condition](metrics/junction_rows.csv) and [effects](metrics/junction_effect.csv). The unadorned sentence itself sometimes failed.
+
+[DIODER](dioder_train.py) asks what the previous state would have answered without seeing the message. If any letter of the three subsequent answers must change, an extra training loss teaches permission. The model also adjusts 6,464 existing word projection and selection parameters through the actual proposed write to make its later replies right. The signal uses the desired answers in training only. No explicit role or event labels enter either loss. If an earlier answer is already wrong, this rule can teach a mistaken update. [Practice decisions](metrics/dioder_evidence.csv), [changed and protected answers](metrics/dioder_gates.csv), [old skills](metrics/dioder_old.csv). Early example, circuit seed 1. Familiar and rearranged corrections rose to 125 and 100 of 128, the matrix stayed identical in all 128 before each correction, and ordinary old histories fell to 120 of 128. It misses the retention requirement.
+
+Run from a clean private data directory with the earlier fits and controls. The second evaluation checks the exact branch output against the original, then changes the draw of histories. Each run rejects overwrites.
+
+```powershell
+& $py -I -B diode_scores.py
+& $py -I -B junction_run.py $h
+& $py -I -B junction_scores.py
+& $py -I -B dioder_train.py $h --device cpu
+foreach ($f in 'PD4','GP4') {
+    & $py -I -B dioder_eval.py $h --forms $f --modes prior both newgate listener
+}
+& $py -I -B dioder_scores.py
+& $py -B -m unittest test_diode test_dioder test_junction
+```

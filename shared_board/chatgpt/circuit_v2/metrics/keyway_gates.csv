@@ -1,0 +1,7 @@
+kind,seed,correct,clock,changed,within,timer,gain_drop,gain_look,fonts,beyond,withdraw,core,stable,passed,post,early,wrong_field,held,characters,ticks,chars_min
+rc,1,48,32,0,16,0,100.0,100.0,5,0,8,True,False,False,0,1,0,0,810,42099,57.721086011544216
+rc,2,48,32,0,16,0,100.0,100.0,5,0,8,True,False,False,0,1,0,0,810,41822,58.10339055999235
+rc,3,48,32,0,16,0,100.0,100.0,5,0,8,True,False,False,0,1,0,0,810,42202,57.58020946874556
+gru,1,48,32,0,16,0,100.0,100.0,5,0,8,True,False,False,0,1,0,0,810,42253,57.51070929874802
+gru,2,48,32,0,16,0,100.0,100.0,5,0,8,True,False,False,0,1,0,0,810,42090,57.73342836778332
+gru,3,48,32,0,16,0,100.0,100.0,5,0,8,True,False,False,0,1,0,0,810,42176,57.615705614567524

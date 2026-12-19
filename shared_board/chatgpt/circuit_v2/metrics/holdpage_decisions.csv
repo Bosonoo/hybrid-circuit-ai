@@ -1,3 +1,7 @@
 kind,seed,point,copy,type,joint,control,held_or_early,missing_prefix,passed
 rc,1,24,24,24,24,16,0,0,1
 gru,1,24,24,24,24,16,0,0,1
+rc,2,24,24,24,24,16,0,0,1
+gru,2,24,24,24,24,16,0,0,1
+rc,3,24,24,24,24,16,0,0,1
+gru,3,24,24,24,24,16,0,0,1

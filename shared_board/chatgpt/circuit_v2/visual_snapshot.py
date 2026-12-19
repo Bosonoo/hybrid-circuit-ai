@@ -13,6 +13,14 @@ import report
 import envelope_scores
 import hold_scores
 import stay_scores
+import diode_scores
+import dioder_scores
+import even_scores
+import keyway_scores
+import keywayr_scores
+import galley_scores
+import lasttap_scores
+import junction_scores
 
 
 def refresh():
@@ -26,7 +34,7 @@ def refresh():
         assert len(data)==row["count"] and prior.keys().isdisjoint(data)
         prior.update(data)
     report.FILES.clear()
-    for module in (envelope_scores,hold_scores,stay_scores):
+    for module in (envelope_scores,hold_scores,stay_scores,diode_scores,dioder_scores,even_scores,keyway_scores,keywayr_scores,galley_scores,lasttap_scores,junction_scores):
         module.emit()
     assert all(prior.get(k,v)==v for k,v in report.FILES.items())
     report.FILES.update(prior)

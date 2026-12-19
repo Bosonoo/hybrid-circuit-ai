@@ -55,7 +55,7 @@ def companion(r,k,w,i,codec):
     c=m["plan"]["config"]
     extra=k in ("rebind","bindery")
     parent="quartz" if extra else "prose"
-    prior=report.read(folder/(parent+w+str(i)+".json"))
+    prior=report.read_parent(folder/(parent+w+str(i)+".json"))
     assert bool(c.get("bindery"))==(k=="bindery")
     assert c["origin"]==prior["progress"][-1]["sha256"]
     assert c["seed"]==i and c["kind"]=={"pagebase":"pad","mingle":"mingle","scrapbook":"scrapbook","dispatch":"pad","dispatchlink":"scrapbook",

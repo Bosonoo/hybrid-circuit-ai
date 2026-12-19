@@ -44,7 +44,7 @@ def record(codec,stem,width,seed):
     info,score,req,old,new,_,_=row
     m=report.read(folder/(run+".json"))
     c=m["plan"]["config"]
-    prior=report.read(folder/("prose"+width+str(seed)+".json"))
+    prior=report.read_parent(folder/("prose"+width+str(seed)+".json"))
     assert c["origin"]==prior["progress"][-1]["sha256"] and prior["progress"][-1]["through"]==32000
     assert c["kind"]==KINDS[stem] and c["seed"]==seed
     assert c["size"]=={"large":"large","wide":"medium"}[width]

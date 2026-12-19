@@ -28,7 +28,7 @@ def record(codec,stem,seed):
         return
     meta=report.read(file.relative_to(report.DATA))
     c=meta["plan"]["config"]
-    source=report.read(folder/("marathonwide"+str(seed)+".json"))
+    source=report.read_parent(folder/("marathonwide"+str(seed)+".json"))
     assert c["origin"]==source["progress"][-1]["sha256"] and source["progress"][-1]["through"]<=128000
     assert c["size"]=="medium" and c["seed"]==seed and c["kind"]==("glint" if stem in ("fleck","spine") else STEMS[stem])
     assert c["lantern"] and c["data"]==DATA and c["parts"]=="3,3,3"

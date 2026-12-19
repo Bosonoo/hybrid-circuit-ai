@@ -25,6 +25,10 @@ dispatchlinkbase2,bookmark,64,61,60,61,0,60,False,False
 dispatchlinkbase2,loaded,32,32,32,32,0,32,True,True
 dispatchlinkbase2,margin,32,2,2,2,0,2,True,False
 dispatchlinkbase2,own,32,32,32,32,0,32,True,True
+dispatchlinkbase3,bookmark,64,64,64,64,0,64,True,True
+dispatchlinkbase3,loaded,32,32,32,32,0,32,True,True
+dispatchlinkbase3,margin,32,2,2,5,0,2,True,False
+dispatchlinkbase3,own,32,32,32,32,0,32,True,True
 minglebase1,bookmark,64,64,64,64,0,64,True,True
 minglebase1,loaded,32,32,32,32,0,32,True,True
 minglebase1,margin,32,0,0,2,0,0,True,False

@@ -1,14 +1,20 @@
 {
  "source_digests.json": {
-  "count": 8022,
+  "count": 8038,
   "first": "quiet_probe.json",
-  "last": "v2peak3u32/calibration.json",
-  "sha256": "0c0e5b478b7e9900c8cd2c926ed46112a43b6ea7272d71be74a4a77b81fe9562"
+  "last": "v2pairs3e/words_hard_rotate.json",
+  "sha256": "87c21b96d17c2e9e75841e9c2797a4d0490edfcedcac6ad91be0d081aabb8cd0"
  },
  "source_digests_2.json": {
-  "count": 7737,
-  "first": "v2peak3u32/panel_extra.json",
+  "count": 7988,
+  "first": "v2pairs3e/words_hard_scramble.json",
+  "last": "v2workspaceverse/vocalbase3.json",
+  "sha256": "d2f8551912ba69f2de03f6b187a52c3e60df355b8a2970e61a2781803e9c94c2"
+ },
+ "source_digests_3.json": {
+  "count": 87,
+  "first": "v2workspaceverse/vocalbase3_exam.json",
   "last": "v2ysm/day.json",
-  "sha256": "f9371d0db7c41378cdf7364705aa2e306001e6de2da58db9dec36ad7b340ad18"
+  "sha256": "c02123d3361764caabe3aa6687bcceb14857e7d468bd5ade334d35a6aa4edc07"
  }
 }

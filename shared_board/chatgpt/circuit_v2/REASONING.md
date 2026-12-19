@@ -12,10 +12,22 @@ Slashes separate independent fits 1 / 2 / 3. The development cases are shared. T
 | ECHOCHARGE 448 | 473 / 455 / 477 | 210 / 185 / 207 | 147 / 147 / 144 | 32 / 42 / 25 | 168 / 3 / 20 |
 | CHAPTER 256 | 410 / 416 / 374 | 180 / 141 / 151 | 113 / 118 / 98 | unmeasured | 929 / 228 / 138 |
 | CHAPTER 448 | 476 / 483 / 471 | 226 / 166 / 199 | 128 / 119 / 135 | 32 / 23 / 7 | 233 / 104 / 192 |
+| DRAIN 256 | 408 / 415 / 369 | 172 / 145 / 140 | 113 / 117 / 100 | 8 / 10 / 15 | 1085 / 377 / 53 |
+| RIVET 256 | 502 / 486 / 443 | 247 / 186 / 203 | 187 / 187 / 151 | 26 / 34 / 17 | 445 / 194 / 34 |
+| DRAIN 448 | 477 / 485 / 474 | 224 / 168 / 193 | 128 / 116 / 135 | 29 / 21 / 7 | 56 / 165 / 527 |
+| RIVET 448 | 529 / 500 / 513 | 234 / 207 / 211 | 194 / 175 / 193 | 39 / 23 / 5 | 182 / 292 / 212 |
 
 A larger model helped on the shorter ECHOCHARGE course on each seed. Held answer cost per byte fell by 12.84–13.64% on dialogue and 10.82–13.28% on fiction, with no additional literal promises. This cleared the registered condition for trying the next size. More updates under a different mixture did not guarantee a better conversation. Even the strongest CHAPTER 448 run on the mixed test lost ground on SCOPE. On reworded cancellations seed 1 literally promised action eight times. There is no screen or tool permission in these tests.
 
 On WITNESS no CHAPTER or ECHOCHARGE fit got all four versions of even one role reversal. At width 448 CHAPTER got 9 / 10 / 9 of the 32 easy arithmetic questions and 2 / 1 / 5 of 32 longer ones. None of its six first long responses across the two widths carried the names and the resolution. The 929-word one included a boat but missed the named characters and bell. One 104-word response drifted into a maths explanation.
+
+## Keeping a word and using it correctly
+
+Changing only the persistence of 6,144 internal connections improved all six observed mixed scores. All 256 runs finished the course. At 448 only seed 1 is an equal-exposure comparison. The other two RIVET fits stopped early. Seed 3 at 256 made 15 literal commitments on requests to hold off. In the new reworded test RIVET 448 seed 1 did so six times. Nothing was executed. Counting and changes of ownership are still poor across the board.
+
+TWINWIRE changes just those connections at the point of answering. At 448 the circuit repeated 57 / 61 / 65 of 128 unfamiliar names. After disconnection this fell to 0 / 0 / 0. Moving the live connections across examples led to 58 / 56 / 64 names from the donor. The control without persistence repeated 0 / 6 / 2 on the intact examples. But only 4 / 0 / 0 groups of four variants with competing roles were all right on WITNESS. Swapping the links did not reliably exchange roles. Those distinctions matter for a story in which two people want different things.
+
+In FIRESIDE, RIVET 448 scored 17 / 16 / 15 of 96 turns. All 16 six-turn histories failed on every seed. Restoring interrupted turns worked exactly. [The longer writing trial](SUSTAINED.md) grades changes in requested response length, subject, permission and the next question separately.
 
 ## Controls
 

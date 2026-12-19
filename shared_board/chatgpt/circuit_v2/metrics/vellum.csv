@@ -1,0 +1,4 @@
+run,seed,n,restart,median_long,median_short,long,short,paired,grounded,first_name,late_name,late_item,both_late,long_timeout,exact_name,long_finish,all_terms,ask,began,listed,follow,development,seconds
+rivetwide1,1,12,True,27.5,23.5,0,8,0,0,2,1,1,0,0,3,12,0,10,0,12,2,False,251.031
+rivetwide2,2,12,True,474.0,292.5,0,2,0,0,2,0,0,0,0,4,11,0,9,0,12,0,False,133.787
+rivetwide3,3,12,True,27.5,23.0,0,6,0,0,3,2,0,0,0,4,11,0,12,0,12,0,False,59.072

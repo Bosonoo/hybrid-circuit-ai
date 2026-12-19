@@ -1,14 +1,14 @@
 {
  "source_digests.json": {
-  "count": 8060,
+  "count": 8032,
   "first": "quiet_probe.json",
-  "last": "v2prefacerfresh1/talk_00.json",
-  "sha256": "91de008118fd6bbdb2e757c7c3ba2daca59d5a2903a04b5fb8ba067c13a0ac1d"
+  "last": "v2posteropen2/poster_13710331.json",
+  "sha256": "d0be30c82076b2f0dbf832d700d9b9796aa59c40e704e3fc1f0e2fba0a5eabed"
  },
  "source_digests_2.json": {
-  "count": 5688,
-  "first": "v2prefacerfresh1/talk_01.json",
+  "count": 6246,
+  "first": "v2posteropen2/poster_13730339.json",
   "last": "v2ysm/day.json",
-  "sha256": "9936d430914250b79e31b07ae05a4ef31f1dc32111165fc7f59709b70568fcf3"
+  "sha256": "5739fc39a6e8437884332e7566471f8a04127f2b90a836ab783ef6e2eabcd824"
  }
 }

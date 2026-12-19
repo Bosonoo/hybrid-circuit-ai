@@ -1042,8 +1042,16 @@ def report():
         fireside_scores.emit()
         import margin_scores
         margin_scores.emit()
+        import facing_scores
+        facing_scores.emit()
         import inlay_scores
         inlay_scores.emit()
+        import vellum_scores
+        vellum_scores.emit()
+        import ballad_scores
+        ballad_scores.emit()
+        import afterword_scores
+        afterword_scores.emit()
         import cast_scores
         cast_scores.emit()
         import overlap_scores

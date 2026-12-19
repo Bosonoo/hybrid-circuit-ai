@@ -126,10 +126,14 @@ v2dualtransfercharge3originalagain,10,,,,,,,,3,0,,,21700711,charge
 v2dualtransfercharge3retryagain,10,,,,,,,,3,0,,,21700711,charge
 v2dualtransfercompensated1originalagain,10,,,,,,,,1,0,,,21700711,compensated
 v2dualtransfercompensated1retryagain,10,,,,,,,,1,0,,,21700711,compensated
+v2dualtransfercompensated2originalagain,10,,,,,,,,2,0,,,21700711,compensated
+v2dualtransfercompensated2retryagain,10,,,,,,,,2,0,,,21700711,compensated
 v2dualtransfercompensated3originalagain,10,,,,,,,,3,0,,,21700711,compensated
 v2dualtransfercompensated3retryagain,10,,,,,,,,3,0,,,21700711,compensated
 v2dualtransfernominal1originalagain,10,,,,,,,,1,0,,,21700711,nominal
 v2dualtransfernominal1retryagain,10,,,,,,,,1,0,,,21700711,nominal
+v2dualtransfernominal2originalagain,10,,,,,,,,2,0,,,21700711,nominal
+v2dualtransfernominal2retryagain,10,,,,,,,,2,0,,,21700711,nominal
 v2dualtransfernominal3originalagain,10,,,,,,,,3,0,,,21700711,nominal
 v2dualtransfernominal3retryagain,10,,,,,,,,3,0,,,21700711,nominal
 v2echomain1r,480,128,,True,0.0,0.0,True,0.0,,,,,,

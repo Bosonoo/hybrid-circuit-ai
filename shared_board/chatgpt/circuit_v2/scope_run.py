@@ -42,7 +42,7 @@ def measure(folder,run,packet,expected=PACKET,panel="scope",count=384):
 if __name__=="__main__":
     cli=argparse.ArgumentParser()
     cli.add_argument("--width",choices=("base","wide","large"),required=True)
-    cli.add_argument("--course",choices=("echocharge","chapter","anchor","rivet","drain","bind","pool","weave","weavebind","weaverivet","weavedrain","cast","castoff","bookmark","practise","pad"),required=True)
+    cli.add_argument("--course",choices=("echocharge","chapter","anchor","rivet","drain","bind","pool","weave","weavebind","weaverivet","weavedrain","cast","castoff","ballad","stanza","cadenza","bookmark","practise","pad"),required=True)
     cli.add_argument("--seed",type=int,choices=(1,2,3),required=True)
     args=cli.parse_args()
     run=args.course+args.width+str(args.seed)

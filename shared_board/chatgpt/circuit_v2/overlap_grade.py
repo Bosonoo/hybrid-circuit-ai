@@ -15,7 +15,9 @@ import release
 
 
 def lineage(config):
-    if config.get("cast"):
+    if config.get("ballad"):
+        methods=("salon","ballads","castclean")
+    elif config.get("cast"):
         methods=("dialogues","novellas","castclean")
     elif config.get("weave"):
         methods=("dialogues","novellas","counterfacts")

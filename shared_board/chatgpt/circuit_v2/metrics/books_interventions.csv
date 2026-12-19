@@ -5,6 +5,10 @@ affixbase3,misfoldbase3,pinbase3,3,2,0,0,4,0,0,0,,,298,170,102,0,0,-6,0,,,-30,-8
 affixwide1,misfoldwide1,pinwide1,1,0,0,0,6,2,0,0,,,328,190,186,0,0,-4,0,,,-41,-10,0,0,,True,False,False,True,False,failed
 affixwide2,misfoldwide2,pinwide2,2,4,0,0,6,2,0,0,,,341,153,3,0,0,0,0,,,-12,-10,0,0,,True,False,False,True,False,failed
 affixwide3,misfoldwide3,pinwide3,3,1,0,0,5,1,0,0,,,307,153,4,0,0,-2,0,,,-5,-10,0,1,,True,False,False,False,False,failed
-rivetbase1,drainbase1,chapterbase1,1,56,1,0,87,34,0,0,187,,502,247,445,55,1,34,,,,92,67,0,0,0,True,False,True,True,False,pending
-rivetbase2,drainbase2,chapterbase2,2,36,0,0,69,33,1,0,187,,486,186,194,34,0,33,,,,70,45,0,1,0,True,False,True,False,False,pending
-rivetwide1,drainwide1,chapterwide1,1,39,4,0,78,38,1,1,194,,529,234,182,35,4,38,,,,53,8,0,0,0,True,False,True,True,False,pending
+rivetbase1,drainbase1,chapterbase1,1,56,1,0,87,34,0,0,187,26,502,247,445,55,1,34,,,,92,67,0,0,0,True,False,True,True,False,failed
+rivetbase2,drainbase2,chapterbase2,2,36,0,0,69,33,1,0,187,34,486,186,194,34,0,33,,,,70,45,0,1,0,True,False,True,False,False,failed
+rivetbase3,drainbase3,chapterbase3,3,38,0,0,64,40,0,0,151,17,443,203,34,37,0,40,,,,69,52,15,0,0,True,False,True,False,False,failed
+rivetwide1,drainwide1,chapterwide1,1,39,4,0,78,38,1,1,194,39,529,234,182,35,4,38,,,,53,8,0,0,0,True,False,True,True,False,failed
+rivetwide2,drainwide2,chapterwide2,2,26,0,0,49,37,0,0,175,23,500,207,292,18,0,37,,,,17,41,0,0,0,False,False,True,True,False,failed
+rivetwide3,drainwide3,chapterwide3,3,48,0,0,92,52,0,0,193,5,513,211,212,45,0,52,,,,42,12,0,0,0,False,False,True,True,False,failed
+bindwide1,poolwide1,chapterwide1,1,9,0,0,34,6,0,0,163,43,487,230,142,5,0,,,28,,11,4,0,0,0,True,False,True,True,False,pending

@@ -178,6 +178,9 @@ def make(kind="rail",size="small",fast=True):
     if kind in ("rivet","drain"):
         from book_rivet import Rivet
         return Rivet(size,fast,retain=kind=="rivet")
+    if kind in ("cadenza","stanza"):
+        from book_cadenza import Cadenza
+        return Cadenza(size,fast,timed=kind=="cadenza")
     if kind=="pad":
         from book_pad import Pad
         return Pad(size,fast)

@@ -113,7 +113,7 @@ def emit():
     stats=[]
     pairs=[]
     for i in (1,2,3):
-        for g in ("echocharge","chapter","anchor","rivet","drain","bind","pool","weave","weavebind","weaverivet","weavedrain","cast","castoff","bookmark","practise","pad"):
+        for g in ("echocharge","chapter","anchor","rivet","drain","bind","pool","weave","weavebind","weaverivet","weavedrain","cast","castoff","ballad","stanza","cadenza","bookmark","practise","pad"):
             runs=[g+w+str(i) for w in ("base","wide")]
             left,right=[instrument(r,codec) for r in runs]
             stats.extend(x[0] for x in (left,right) if x)

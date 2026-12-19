@@ -109,7 +109,7 @@ def fit(args):
     if args.pad!=(args.kind=="pad"):
         raise ValueError("optical contacts and lessons must agree")
     data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course,
-                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast)
+                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast,ballad=args.ballad)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -122,7 +122,9 @@ def fit(args):
     if args.kind in ("bind","pool"):
         for f in ("book_pledge.py","book_bind.py"):
             config["code"][f]=digest(Path(__file__).with_name(f))
-    if args.kind in ("rivet","drain"):
+    if args.kind in ("stanza","cadenza"):
+        config["code"]["book_cadenza.py"]=digest(Path(__file__).with_name("book_cadenza.py"))
+    if args.kind in ("rivet","drain","stanza","cadenza"):
         for f in ("book_pledge.py","book_affix.py","book_rivet.py"):
             config["code"][f]=digest(Path(__file__).with_name(f))
     if args.kind in ("affix","misfold"):
@@ -154,6 +156,8 @@ def fit(args):
         config.update(cast=True)
     if args.weave:
         config.update(weave=True,shares=data.shares,warm=250,monitored=GROUPS)
+    if args.ballad:
+        config.update(ballad=True)
     if args.answers:
         config.update(answers=True)
     warm=250 if args.prose or args.chronicle or args.weave else 100
@@ -182,9 +186,11 @@ def fit(args):
         if args.origin:
             if not args.initial or digest(args.initial)!=args.origin:
                 raise ValueError("requires matched predecessor")
-            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool") and args.initial.stat().st_size!=4*count(net):
+            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza") and args.initial.stat().st_size!=4*count(net):
                 if args.pad:
                     from book_pad import transplant
+                elif args.kind in ("stanza","cadenza"):
+                    from book_cadenza import transplant
                 elif args.kind in ("bind","pool"):
                     from book_bind import transplant
                 elif args.kind in ("rivet","drain"):
@@ -334,6 +340,7 @@ def parser():
     p.add_argument("--bookmark",action="store_true")
     p.add_argument("--chronicle",action="store_true")
     p.add_argument("--cast",action="store_true")
+    p.add_argument("--ballad",action="store_true")
     p.add_argument("--facing",action="store_true")
     p.add_argument("--weave",action="store_true")
     p.add_argument("--pad",action="store_true")

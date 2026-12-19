@@ -4,7 +4,7 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
-[Conversation, reasoning and longer writing](BOOKS.md) records the separate direct language development port, private local demo, learning curves and reproducible tests. These runs do not control the desktop.
+[Conversation, reasoning and longer writing](BOOKS.md) records the separate direct language development port, private local demo, learning curves and reproducible tests. These runs do not control the desktop. [Reasoning and conversational tests](REASONING.md) include interventions on the live links. [Longer answers](SUSTAINED.md) compares different requests about the same subject.
 
 [The keyboard lesson](CASE.md) compares ordinary classification with the actual held key levels. [The subject of the acknowledgement](SALUTE.md) tests a current coming from a change to the memory itself. Both experiments keep the earlier assembly available for comparison.
 

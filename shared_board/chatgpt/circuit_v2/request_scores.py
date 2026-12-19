@@ -116,7 +116,7 @@ def emit():
     details=[]
     for p in sorted(report.DATA.glob("v2workspace*/request_*.json")):
         tag=p.stem[8:]
-        if not re.fullmatch(r"(?:railpilot|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute|switch|practise|pad|pledge|echocharge|chapter|anchor|affix|misfold|bookmark|rivet|drain|bind|pool|weave|weavebind|facing|repeatpad|weaverivet|weavedrain|cast|castoff)(?:base|wide|res|large)[123])",tag):
+        if not re.fullmatch(r"(?:railpilot|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute|switch|practise|pad|pledge|echocharge|chapter|anchor|affix|misfold|bookmark|rivet|drain|bind|pool|weave|weavebind|facing|repeatpad|weaverivet|weavedrain|cast|castoff|ballad|stanza|cadenza)(?:base|wide|res|large)[123])",tag):
             continue
         sample=report.read(p.relative_to(report.DATA))
         model=report.read(p.with_name(tag+".json").relative_to(report.DATA))

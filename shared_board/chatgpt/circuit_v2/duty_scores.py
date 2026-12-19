@@ -81,7 +81,7 @@ def emit():
     rows=[]
     for p in sorted(report.DATA.glob("v2workspace*/duty_*.json")):
         run=p.stem[5:]
-        if not re.fullmatch(r"(?:railpilot|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute)(?:base|wide|res|large)[123])",run):
+        if not re.fullmatch(r"(?:railpilot|equal(?:rail|wide|gru|res)[123]|(?:study|brief|vocal|wire|zero|draft|prose|form|cold|learn|answer|pin|mute|switch|practise|pad|pledge|echocharge|chapter|anchor|affix|misfold|bookmark)(?:base|wide|res|large)[123])",run):
             continue
         src=p.parent.relative_to(report.DATA)
         if not (p.parent/(run+"_exam.json")).exists():

@@ -106,7 +106,10 @@ def fit(args):
     device=args.device
     cuda=device=="cuda"
     setup(device,args.seed)
-    data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course)
+    if args.pad!=(args.kind=="pad"):
+        raise ValueError("optical contacts and lessons must agree")
+    data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course,
+                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -116,17 +119,32 @@ def fit(args):
                 peak=args.peak,target=args.target,optimizer="AdamW(.9,.95,.08)",clip=1.,
                 origin=args.origin,stop=args.stop,interval=args.interval,code={v:digest(Path(__file__).with_name(v)) for v in
                 ("book_cell.py","book_scan.py","book_train.py","book_stream.py","book_control.py","book_residual.py")})
-    if args.kind in ("pin","mute"):
+    if args.kind in ("affix","misfold"):
+        config["code"]["book_affix.py"]=digest(Path(__file__).with_name("book_affix.py"))
+    if args.kind in ("pin","mute","affix","misfold"):
         config["code"]["book_pin.py"]=digest(Path(__file__).with_name("book_pin.py"))
+    if args.kind in ("pledge","echocharge"):
+        config["code"]["book_pledge.py"]=digest(Path(__file__).with_name("book_pledge.py"))
+    if args.pad:
+        config.update(pad=True,shares=data.shares)
+        config["code"]["book_pad.py"]=digest(Path(__file__).with_name("book_pad.py"))
+    if args.bookmark:
+        if not args.pad or not args.answers:
+            raise ValueError("read-only observed letters require masked practice")
+        config.update(bookmark=True)
     if args.brief:
         config["brief"]=True
     if args.mix:
         config["mix"]=True
     if args.course:
         config.update(course=True,shares=data.shares)
+    if args.switch:
+        config.update(switch=True,practise=args.practise,shares=data.shares)
+    if args.chronicle:
+        config.update(chronicle=True,shares=data.shares,warm=250,monitored=GROUPS)
     if args.answers:
         config.update(answers=True)
-    warm=250 if args.prose else 100
+    warm=250 if args.prose or args.chronicle else 100
     observed=GROUPS[:2] if args.prose else GROUPS
     if args.prose:
         config.update(prose=True,warm=warm,shares=data.shares,monitored=observed)
@@ -152,8 +170,13 @@ def fit(args):
         if args.origin:
             if not args.initial or digest(args.initial)!=args.origin:
                 raise ValueError("requires matched predecessor")
-            if args.kind in ("pin","mute") and args.initial.stat().st_size!=4*count(net):
-                from book_pin import transplant
+            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge") and args.initial.stat().st_size!=4*count(net):
+                if args.pad:
+                    from book_pad import transplant
+                elif args.kind in ("pledge","echocharge"):
+                    from book_pledge import transplant
+                else:
+                    from book_pin import transplant
                 prior=make("rail",args.size,fast=cuda)
                 assign(args.initial,prior)
                 transplant(net,prior)
@@ -217,8 +240,11 @@ def fit(args):
             pair,early=data.batch(step-1,args.length),None
         opt.zero_grad(set_to_none=True)
         with amp():
-            output,next_state=net((pair[:,:-1]&CODE).long(),prev)
-        loss=train_cost(output,pair[:,1:],early,args.answers)
+            if args.pad:
+                output,next_state=net.practice(pair[:,:-1],prev)
+            else:
+                output,next_state=net((pair[:,:-1]&CODE).long(),prev)
+        loss=train_cost(output,pair[:,1:],early,args.answers,args.pad)
         loss.backward()
         grad=torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
         opt.step()
@@ -289,6 +315,11 @@ def parser():
     p.add_argument("--mix",action="store_true")
     p.add_argument("--prose",action="store_true")
     p.add_argument("--course",action="store_true")
+    p.add_argument("--bookmark",action="store_true")
+    p.add_argument("--chronicle",action="store_true")
+    p.add_argument("--pad",action="store_true")
+    p.add_argument("--switch",action="store_true")
+    p.add_argument("--practise",action="store_true")
     p.add_argument("--answers",action="store_true")
     p.add_argument("--origin",default="")
     p.add_argument("--initial",type=Path)

@@ -149,7 +149,7 @@ def samples(group,stats):
         yield v
 
 
-def make(group,parts,codec,part=8000000,sampler=samples):
+def make(group,parts,codec,part=8000000,sampler=samples,encoder=encode_batch):
     stats=Counter()
     stream=sampler(group,stats)
     for i in range(parts):
@@ -168,7 +168,7 @@ def make(group,parts,codec,part=8000000,sampler=samples):
                 batch=list(islice(stream,128))
                 if not batch:
                     raise RuntimeError("out of samples")
-                flat=np.asarray(list(chain.from_iterable(encode_batch(codec,batch))),dtype="<u2")
+                flat=np.asarray(list(chain.from_iterable(encoder(codec,batch))),dtype="<u2")
                 flat.tofile(f)
                 n+=len(flat)
                 docs+=len(batch)

@@ -102,7 +102,7 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed",type=int,choices=(1,2,3),required=True)
     parser.add_argument("--name",required=True)
-    parser.add_argument("--lex",choices=("draft","form"),required=True)
+    parser.add_argument("--lex",choices=("draft","form","answer","switch","practise"),required=True)
     parser.add_argument("--n",type=int,choices=(8,64),default=8)
     args=parser.parse_args()
     torch.set_num_threads(1)

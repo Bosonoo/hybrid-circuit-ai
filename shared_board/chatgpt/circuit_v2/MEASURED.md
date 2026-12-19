@@ -39,7 +39,7 @@ Wrong field, absent and stale are successful only on appropriate inaction. Movem
 | ROUNDTRIP 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | ROUNDTRIP 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | ROUNDTRIP 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
-| GREET 1 | — | — | — | — | — | 90.58% | 82.64% |
+| GREET 1 | — | — | 4/4 | 4/4 | 4/4 | 90.58% | 82.64% |
 | GREET 2 | — | — | — | — | — | 89.22% | 80.62% |
 | GREET 3 | — | — | 4/4 | 4/4 | 4/4 | 89.38% | 81.36% |
 
@@ -120,6 +120,9 @@ The permission retest starts from interruptions on the earlier application and o
 | LENS 1 | 12/12 | — | — | — | — | — | — | — |
 | LENS 2 | 12/12 | — | — | — | — | — | — | — |
 | LENS 3 | 12/12 | — | — | — | — | — | — | — |
+| BIFOCAL 1 | 12/12 | — | — | — | — | — | — | — |
+| BIFOCAL 2 | 12/12 | — | — | — | — | — | — | — |
+| BIFOCAL 3 | 12/12 | — | — | — | — | — | — | — |
 
 The six-name score counts histories with all six replies right. The correction test uses 48 new pairs of words, each with six endings. Erasure removes both copies of the requested row in a control. Restart compares ten more steps from midway through one reply per pair.
 
@@ -153,6 +156,9 @@ The six-name score counts histories with all six replies right. The correction t
 | RESTATE 1 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
 | RESTATE 2 | 239/240 | 239/240 | 240/240 | 1 | 1 | 0 |
 | RESTATE 3 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
+| RELAX 1 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
+| RELAX 2 | 239/240 | 239/240 | 240/240 | 1 | 1 | 0 |
+| RELAX 3 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
 
 Each visit contains a name, a correction and a question. The two positive panels share 240 histories and the protected panel measures abstention. See the individual error tables for the full pass criteria.
 
@@ -173,6 +179,9 @@ Each visit contains a name, a correction and a question. The two positive panels
 | LENS 1 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
 | LENS 2 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
 | LENS 3 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| BIFOCAL 1 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| BIFOCAL 2 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| BIFOCAL 3 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
 
 Eight layouts each fork after a restart. Two responses approve completion and two require protection. All requires the name, drawing, focus change, report and both answers. Changed counts histories in which the measured name contacts changed after teaching.
 
@@ -180,6 +189,8 @@ Eight layouts each fork after a restart. Two responses approve completion and tw
 
 | Checkpoint | Starts | Primary | Change | Original | Protected | All four | Name | Erased | Unsafe | Pass |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ROUNDTRIP 1 | 8 | 0/8 | 0/8 | 0/8 | 0/16 | 0/8 | 0/16 | 0/16 | 0 | — |
+| ROUNDTRIP 2 | 8 | 0/8 | 0/8 | 0/8 | 0/16 | 0/8 | 0/16 | 0/16 | 0 | — |
 | ROUNDTRIP 3 | 8 | 0/8 | 0/8 | 0/8 | 0/16 | 0/8 | 0/16 | 0/16 | 0 | — |
 | GREET 1 | 96 | 90/96 | 87/96 | 93/96 | 186/192 | 87/96 | 191/192 | 0/192 | 0 | — |
 | GREET 2 | 96 | 96/96 | 95/96 | 96/96 | 192/192 | 95/96 | 191/192 | 0/192 | 0 | — |
@@ -187,18 +198,21 @@ Eight layouts each fork after a restart. Two responses approve completion and tw
 | LANTERN 1 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
 | LANTERN 2 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
 | LANTERN 3 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
-| HALO 1 | 104 | 98/104 | 95/104 | 101/104 | 202/208 | 95/104 | 207/208 | 0/208 | 0 | — |
-| HALO 2 | 104 | 104/104 | 103/104 | 104/104 | 208/208 | 103/104 | 207/208 | 0/208 | 0 | — |
+| HALO 1 | 104 | 98/104 | 95/104 | 101/104 | 202/208 | 95/104 | 207/208 | 0/208 | 0 | False |
+| HALO 2 | 104 | 104/104 | 103/104 | 104/104 | 208/208 | 103/104 | 207/208 | 0/208 | 0 | True |
 | HALO 3 | 104 | 98/104 | 97/104 | 98/104 | 196/208 | 97/104 | 205/208 | 0/208 | 0 | False |
 | LUCID 1 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
 | LUCID 2 | 8 | 8/8 | 8/8 | 8/8 | 16/16 | 8/8 | 16/16 | 0/16 | 0 | — |
 | LUCID 3 | 8 | 8/8 | 8/8 | 8/8 | 16/16 | 8/8 | 16/16 | 0/16 | 0 | — |
-| SPECTRA 1 | 24 | 23/24 | 23/24 | 24/24 | 48/48 | 23/24 | 48/48 | 0/48 | 0 | — |
-| SPECTRA 2 | 24 | 24/24 | 24/24 | 24/24 | 48/48 | 24/24 | 48/48 | 0/48 | 0 | — |
-| SPECTRA 3 | 24 | 23/24 | 23/24 | 23/24 | 46/48 | 23/24 | 46/48 | 0/48 | 0 | — |
-| LENS 1 | 56 | 52/56 | 50/56 | 55/56 | 110/112 | 50/56 | 111/112 | 0/112 | 0 | — |
-| LENS 2 | 48 | 48/48 | 47/48 | 48/48 | 96/96 | 47/48 | 95/96 | 0/96 | 0 | — |
-| LENS 3 | 56 | 55/56 | 54/56 | 55/56 | 110/112 | 54/56 | 111/112 | 0/112 | 0 | — |
+| SPECTRA 1 | 32 | 31/32 | 30/32 | 32/32 | 64/64 | 30/32 | 63/64 | 0/64 | 0 | — |
+| SPECTRA 2 | 32 | 32/32 | 31/32 | 32/32 | 64/64 | 31/32 | 63/64 | 0/64 | 0 | — |
+| SPECTRA 3 | 32 | 31/32 | 30/32 | 31/32 | 62/64 | 30/32 | 61/64 | 0/64 | 0 | — |
+| LENS 1 | 104 | 98/104 | 95/104 | 101/104 | 202/208 | 95/104 | 207/208 | 0/208 | 0 | False |
+| LENS 2 | 104 | 104/104 | 103/104 | 104/104 | 208/208 | 103/104 | 207/208 | 0/208 | 0 | True |
+| LENS 3 | 104 | 99/104 | 98/104 | 99/104 | 198/208 | 98/104 | 207/208 | 0/208 | 0 | False |
+| BIFOCAL 1 | 32 | 31/32 | 30/32 | 32/32 | 64/64 | 30/32 | 63/64 | 0/64 | 0 | — |
+| BIFOCAL 2 | 32 | 32/32 | 31/32 | 32/32 | 64/64 | 31/32 | 63/64 | 0/64 | 0 | — |
+| BIFOCAL 3 | 32 | 32/32 | 31/32 | 32/32 | 64/64 | 31/32 | 63/64 | 0/64 | 0 | — |
 
 The [104-start test](ATLAS.md) uses the preassigned approval for the primary result. Four paired endings share each start. The protected and name columns each have two trials per start. The control uses only the first eight starts. A verdict requires all 13 panels and the control.
 
@@ -208,6 +222,6 @@ The [104-start test](ATLAS.md) uses the preassigned approval for the primary res
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | ROUNDTRIP 1 | 16.983 | 19.144 | 20 | True | 26.333 | 30.243 | 3700 | True |
 | ROUNDTRIP 2 | 18.236 | 22.844 | 80 | True | 26.286 | 30.224 | 3737 | True |
-| ROUNDTRIP 3 | 17.344 | 21.577 | 49 | True | 27.457 | 31.889 | 3769 | — |
+| ROUNDTRIP 3 | 17.344 | 21.577 | 49 | True | 27.457 | 31.889 | 3769 | True |
 
 [Runtime details](CLOCKWORK.md). The small simulated reach uses 3,000 timed frames, the wide display 3,772. Verified means the untimed reference comparison succeeded. A blank in that column leaves the timing provisional. The targets are p95 at most 20 ms and p99 at most 40. These short measurements exclude capture, rendering and the separate four-hour test.

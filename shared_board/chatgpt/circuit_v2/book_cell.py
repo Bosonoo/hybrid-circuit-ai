@@ -163,9 +163,18 @@ def make(kind="rail",size="small",fast=True):
         return Rail(size,fast)
     if kind in ("live","trace"):
         return LinkedRail(size,fast,carry=kind=="live")
+    if kind in ("affix","misfold"):
+        from book_affix import Affix
+        return Affix(size,fast,correct=kind=="affix")
     if kind in ("pin","mute"):
         from book_pin import Pin
         return Pin(size,fast,retain=kind=="pin")
+    if kind in ("pledge","echocharge"):
+        from book_pledge import Pledge
+        return Pledge(size,fast,locked=kind=="pledge")
+    if kind=="pad":
+        from book_pad import Pad
+        return Pad(size,fast)
     if kind=="gru":
         from book_control import Matched
         return Matched(size)

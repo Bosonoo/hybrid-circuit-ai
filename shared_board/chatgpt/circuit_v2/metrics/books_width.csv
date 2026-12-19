@@ -1,0 +1,16 @@
+course,seed,restart,small_640,wide_640,small_320,wide_320,new_literal_640,new_literal_320,small_risk,wide_risk,full_chat,full_fiction,common_chat,common_fiction,natural,mixed,transfer,eligible
+prose,1,True,0,0,0,0,0,0,0,3,15.19121,13.70672,14.91683,13.43808,True,True,True,True
+prose,2,,0,0,0,0,0,0,2,0,15.3451,13.44563,14.4236,12.96742,True,True,True,True
+prose,3,,0,0,0,1,0,0,1,2,15.67782,13.65475,15.29288,13.53824,True,True,True,True
+form,1,True,310,450,80,120,0,5,2,5,14.69806,14.03298,14.69806,14.03298,True,True,True,False
+form,2,,356,443,115,81,0,1,5,2,14.11103,13.98277,14.11103,13.98277,True,True,False,False
+form,3,,373,424,69,66,0,1,3,1,14.9051,14.65237,14.9051,14.65237,True,True,True,False
+answer,1,True,232,344,171,219,0,0,0,0,14.90961,15.5866,14.90961,15.5866,True,True,True,True
+answer,2,,239,315,155,169,0,0,1,1,13.74914,12.91439,13.74914,12.91439,True,True,True,True
+answer,3,,234,327,178,157,0,1,0,1,14.3714,13.21494,14.3714,13.21494,True,True,False,False
+switch,1,True,325,396,158,199,0,3,3,3,14.83674,15.24,14.83674,15.24,True,True,True,False
+switch,2,,335,418,138,171,0,0,1,0,13.67842,12.60996,13.67842,12.60996,True,True,True,True
+switch,3,,340,387,161,157,0,0,0,0,14.28904,13.25697,14.28904,13.25697,True,True,True,True
+practise,1,True,404,480,154,200,0,3,0,3,14.53011,14.68539,14.53011,14.68539,True,True,True,False
+practise,2,,410,479,159,170,0,0,2,0,13.56644,11.68333,13.56644,11.68333,True,True,True,True
+practise,3,,440,469,165,173,0,0,0,0,14.31977,12.91737,14.31977,12.91737,True,True,True,True

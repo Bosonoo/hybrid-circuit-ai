@@ -1013,8 +1013,19 @@ def report():
         typeset_scores.emit()
         import leaf_note_scores
         leaf_note_scores.emit()
+        import expiry_scores,fold_scores,pad_scores,witness_scores
+        witness_scores.emit()
+        import spell_scores
+        spell_scores.emit()
+        expiry_scores.emit()
+        fold_scores.emit()
+        pad_scores.emit()
+        import bookmark_scores
+        bookmark_scores.emit()
     import spectra_scores
     spectra_scores.emit()
+    import bifocal_scores
+    bifocal_scores.emit()
     import band_scores
     band_scores.emit()
     import signet_scores

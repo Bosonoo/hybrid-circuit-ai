@@ -50,3 +50,17 @@ Posted total USD **2.210**. Optical USD 1.095, first language USD .640 and secon
 ## Interim statement at 09:41:49 UTC on 19 December
 
 Posted **USD 2.703** across the three existing V2 workers. Optical USD 1.210, first language USD .825, second language USD .668. Elapsed rent and disk estimate USD 2.692 before traffic. The statement includes the earlier work. One common interruption lost the local wait on two completed remote steps and stopped the next half of a simulator visit. Recovered the existing outputs, resumed the missing half, and obtained a complete digest-verified replacement for a partial numerical file. No new chargeable order. The same independent worker stops and the original project cap apply. Keep the unspent balance available.
+
+## Interim statement at 10:06:27 UTC on 19 December
+
+Posted **USD 3.168** across the same three orders. Optical USD 1.316, first language USD 1.002, second language USD .850. Cumulative elapsed rent including disk estimated at USD 3.151 before network. First attempt to refresh failed during a connection interruption. The next independent inspection found the larger second ANSWER complete and the smaller third PROSE still advancing. Read back the completed run and followed the active one, with no duplicate training. Optical seed 2 panel 9 had only its first file, so continued from that cut. Two physical tests started reading before the new numeric transfers were complete and failed a digest check. Their output directories were empty. Now require both exact byte count and digest before trial startup, and still recheck inside the reader.
+
+On the second language worker released 5,464,486,493 bytes of intermediate scratch space in 39 completed fits. Every file was between update 100 and the end, checked against its logged digest, and its corresponding final numerical weights had already been received and verified. Preserved proofs, final snapshots, measurements and all active runs. No paid volume expansion. Retrieved full array-only archives for the first wide reading, FORM and ANSWER finals.
+
+## Interim statement at 10:45:13 UTC on 19 December
+
+Posted V2 total **USD 3.918**. Optical 1.488, first language 1.280, second language 1.150. Cumulative rent and disk estimate 3.8734 before network, overlapping the billed total. Shared remaining credit 123.415. No new instance, VM, change to the independent cutoffs or larger lease. A second verified scratch sweep released 2,372,460,393 bytes on the second language worker and 3,157,486,693 on the first. Only the exact earlier survey entries, steps strictly between 100 and final in completed jobs with locally verified final weights. No verification, provenance or final checkpoints removed. The incoming CHRONICLE comparison will reuse the two active language workers if the time, remaining space and forecast fit.
+
+## Interim statement at 11:13:17 UTC on 19 December
+
+V2 charges **USD 4.457**. Optical 1.610, first language 1.484, second language 1.363. Cumulative rent and disk estimate USD 4.396 before transfer. Shared balance 122.868. Third audited sweep freed 6,333,523,606 bytes of intermediate checkpoints across 38 completed entries on the second language worker. Step 100 on secondary seeds only or nonfinal later saves with matching hashes and verified local numerical finals. Preserved every seed-one reproducibility test. No new resource. BOOKMARK will use these same orders if timing and volume allow.

@@ -1,6 +1,7 @@
 """Use a local cursor field on a full display. No cleaner light is supplied."""
 import torch
 from lantern import Halo
+from spectra import Spectra
 import mark_field
 import mark_near
 import fibre
@@ -25,3 +26,6 @@ class Beacon(Halo):
 
 class Lens(Beacon):
     consistent=True
+
+class Bifocal(Lens,Spectra):
+    """Same single AXIS contact and same LENS sample, one HALO base."""

@@ -37,6 +37,9 @@ class Pin(Rail):
         tail=(self.embedding.weight.new_zeros(n,self.width*self.rows),)
         return super().initial(n)+(tail,)
 
+    def source(self,stim,tokens):
+        return stim[...,:self.width]
+
     def sense(self,tokens,previous=None,current=None):
         if previous is None:
             previous=self.initial(len(tokens))
@@ -59,7 +62,7 @@ class Pin(Rail):
         x=norm(x)
         # The paired conductances g+ = (1+w)/2 and g- = (1-w)/2
         # sum to one. A row relaxes independently toward the new drive.
-        voltage=torch.tanh(.62*norm(stim[...,:self.width]))
+        voltage=torch.tanh(.62*norm(self.source(stim,tokens)))
         keep=(1.-eta).masked_fill(boundary,0.)*float(self.retain)
         keep=keep.unsqueeze(-1).expand(-1,-1,-1,self.width).flatten(2)
         delta=(eta.unsqueeze(-1)*voltage.unsqueeze(-2)).flatten(2)

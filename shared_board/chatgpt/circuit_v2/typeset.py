@@ -86,6 +86,8 @@ def replace(before,after,ix):
 
 
 class Typeset(Halo):
+    contact_kind="rail"
+
     def __init__(self,seed,path):
         from tokenizers import Tokenizer
         import assembly
@@ -100,10 +102,11 @@ class Typeset(Halo):
         c=meta["plan"]["config"]
         alphabet=release.HOME/"v2books/edition1/alphabet.json"
         weight=path.with_suffix(".f32")
-        if (c["kind"]!="rail" or c["seed"]!=seed or digest(alphabet)!=c["alphabet"] or
+        if (c["kind"]!=self.contact_kind or c["seed"]!=seed or digest(alphabet)!=c["alphabet"] or
                 digest(weight)!=meta["progress"][-1]["sha256"]):
             raise ValueError("lexical contacts")
-        self.lex=Rail(c["size"],fast=False)
+        from book_cell import make
+        self.lex=make(self.contact_kind,c["size"],fast=False)
         assign(weight,self.lex)
         self.codec=Tokenizer.from_file(str(alphabet))
         self.register_buffer("byte_contacts",piece_table(self.codec))

@@ -15,7 +15,7 @@ def collect(folder):
     m=report.read(folder/"result.json")
     n,seed,lex=m["count"],m["seed"],m["lex"]
     tiny="tiny" if n==8 else "full"
-    assert folder.name==f"v2leaf{lex}{tiny}{seed}" and seed in (1,2,3) and lex in ("draft","form")
+    assert folder.name==f"v2leaf{lex}{tiny}{seed}" and seed in (1,2,3) and lex in ("draft","form","answer","switch","practise")
     assert not m["os_input"] and not m["updates"] and m["salt"]==SALT
     assert report.read(Path(f"v2halo{seed}")/"halo.json")["sha256"]==m["body"]
     ex=report.read(Path("v2workspacepaper")/f"{lex}wide{seed}_exam.json")
@@ -89,7 +89,7 @@ def emit():
     summaries=[]
     items=[]
     for f in sorted(report.DATA.glob("v2leaf*/result.json")):
-        if not re.fullmatch(r"v2leaf(?:form|draft)(?:tiny|full)[123]",f.parent.name):
+        if not re.fullmatch(r"v2leaf(?:form|draft|answer|switch|practise)(?:tiny|full)[123]",f.parent.name):
             continue
         r,z=collect(Path(f.parent.name))
         summaries.append(r)

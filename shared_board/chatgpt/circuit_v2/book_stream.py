@@ -29,15 +29,35 @@ def read(root,name,alphabet):
     if m["name"]!=name or m["alphabet"]!=alphabet or digest(path)!=m["sha256"]:
         raise ValueError("corrupt part")
     a=np.fromfile(path,dtype="<u2")
-    if len(a)!=m["tokens"] or a[0]!=0 or a[-1]!=END+ANSWER or (a&28672).any():
+    if len(a)!=m["tokens"] or a[0]!=0 or a[-1]!=END+ANSWER:
         raise ValueError("bad packed alphabet")
+    view=(a>>12)&7
+    if name.startswith(("inkpad_","bookmarks_")):
+        index=(a&CODE)
+        if (view>4).any() or not np.array_equal(view>0,(index==2)|((index>=4)&(index<=6))):
+            raise ValueError("invalid sensory stream")
+        if ((index>=4)&(index<=6)&((a&ANSWER)==0)).any():
+            raise ValueError("invalid action")
+        edge=np.flatnonzero(index==7)
+        if len(edge) and (not name.startswith("bookmarks_") or len(edge)%2):
+            raise ValueError("unexpected document boundary")
+        if name.startswith("bookmarks_"):
+            if not len(edge) or not (view[edge[::2]-1]>0).all():
+                raise ValueError("not a current observation")
+            inside=np.bitwise_xor.accumulate((index==7).astype(np.uint8))!=0
+            inside[edge]=True
+            if np.any(inside&((index<7)|((a&ANSWER)!=0))) or (edge[1::2]-edge[::2]<2).any():
+                raise ValueError("an observation cannot give an action label")
+    elif view.any():
+        raise ValueError("unexpected optical contacts")
     if np.count_nonzero(a==0)!=m["documents"]:
         raise ValueError("missing visits")
     return a,m["sha256"]
 
 
 class Edition:
-    def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False,course=False):
+    def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False,course=False,
+                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False):
         self.bytes=torch.tensor(json.loads((root/"bytes.json").read_text()),device=device)
         self.alphabet=digest(root/"alphabet.json")
         self.dev={}
@@ -48,9 +68,21 @@ class Edition:
         sources=("talk","tales","coaching") if mix else GROUPS
         if course:
             sources=("discuss","chapters","practice")
-        if int(prose)+int(mix)+int(course)>1:
+        if switch:
+            sources=("discuss","chapters","switch")
+        if pad:
+            sources=("discuss","chapters","inkpad")
+        if bookmark:
+            if not pad:
+                raise ValueError("document input requires Pad")
+            sources=("discuss","chapters","bookmarks")
+        if chronicle:
+            sources=("discussion","library","changes")
+        if practise and not switch:
+            raise ValueError("missing switch source")
+        if int(prose)+int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)>1:
             raise ValueError("separate course only")
-        self.shares=(8,8,0) if prose else SHARES
+        self.shares=(6,5,5) if chronicle else (8,8,0) if prose else (4,4,8) if practise or pad else SHARES
         for g,source,n,count in zip(GROUPS,sources,parts,self.shares,strict=True):
             a,h=read(root,g+"_dev",self.alphabet)
             self.hashes.append(h)
@@ -112,18 +144,20 @@ def early_reply(full,valid):
     return recent&((target&ANSWER)!=0)
 
 
-def loss_weight(packed,early=None):
+def loss_weight(packed,early=None,devices=False):
     ids=packed&CODE
     mask=((ids>=8)|(ids==END)).float()
+    if devices:
+        mask=mask+((ids>=4)&(ids<=6)&((packed&ANSWER)!=0)).float()
     if early is None:
         return mask
     ending=(((packed&ANSWER)!=0)&(ids==END))
     return mask*torch.where(ending,3.,1.+early.float())
 
 
-def train_cost(out,packed,early=None,answers=False):
+def train_cost(out,packed,early=None,answers=False,devices=False):
     loss=token_cost(out,packed)
-    mask=loss_weight(packed,early)
+    mask=loss_weight(packed,early,devices)
     if answers:
         mask=mask*((packed&ANSWER)!=0)
     return (loss*mask).sum()/mask.sum().clamp_min(1)

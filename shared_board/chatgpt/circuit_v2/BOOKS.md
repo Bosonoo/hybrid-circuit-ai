@@ -143,3 +143,7 @@ python -I -B -u book_store.py restore --source $packet --original $originalHash 
 ```
 
 Use the trainer whose code hashes, device family and configuration match the plan, the same data shards, and a fresh output directory. The hashes prevent silent continuation with a changed model or course. A checkpoint at the last scheduled step is suitable for evaluation or a new training schedule. A true continuation requires a snapshot from an earlier step.
+
+## Choosing a surface and checking the page
+
+[Writing experiment](WRITING.md) records the first full width decision, the current language and reasoning failures, held-out names, lamp controls and the new notebook study.

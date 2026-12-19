@@ -113,7 +113,7 @@ class Out:
         elif kind=="release":
             assert rel.as_posix()=="public.tar"
         elif kind=="weights":
-            assert re.fullmatch(r"data/v2(?:case|salute|caser|greet|lantern|halo|beacon|lucid|spectra|lens)[123]/deploy[.]pt",rel.as_posix())
+            assert re.fullmatch(r"data/v2(?:case|salute|caser|greet|lantern|halo|beacon|lucid|spectra|lens|bifocal)[123]/deploy[.]pt",rel.as_posix())
         else:
             raise ValueError("Missing export type")
         p=self.base/rel

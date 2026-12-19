@@ -76,6 +76,10 @@ def emit():
     optics=[]
     synthetic=[]
     for path in sorted(report.DATA.glob("v2*/witness.json")):
+        # The independent question packet is validated by witness_scores.
+        # Never treat questions as deployed model receipts.
+        if path==report.DATA/"v2books"/"witness.json":
+            continue
         d=read(path)
         assert d["verified"] and not d["os_input"] and not d["usd"]
         assert d["updates"]==d["solves"]==0

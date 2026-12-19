@@ -188,10 +188,25 @@ def finish(net,meta,cases,layouts):
 def run(a,study=None):
     torch.set_num_threads(1)
     model,d=assembly.load(a.checkpoint,a.device)
-    family={Postmark:"postmark",RoundTrip:"roundtrip",Signet:"signet",Folio:"folio"}[type(model)]
+    from reconnect import Relink
+    from folio_origin import restored
+    from folio_origin import calibrated
+    from salute import Salute
+    from folio_origin import lesson
+    family={Salute:"salute",Postmark:"postmark",RoundTrip:"roundtrip",Signet:"signet",
+            Folio:"folio",Relink:"relink"}[type(model)]
+    variant=d["config"]["stage"].removeprefix("rehearse_")
+    if variant in ("case","salute","caser","greet"):
+        assert family==("salute" if variant in ("salute","greet") else "relink")
+        family=variant
     source=parent_check(a.checkpoint,family+".json")
     if family=="folio":
         inherited(source,parent_check)
+    elif family=="relink":
+        inherited(restored(source,parent_check),parent_check)
+    elif family in ("case","salute","caser","greet"):
+        donor=lesson(source,parent_check)
+        inherited(restored(calibrated(donor,parent_check),parent_check),parent_check)
     seed=model.core.seed
     assert seed==source["seed"] and not model.mute_mail
     task="join" if a.previous else "cut"

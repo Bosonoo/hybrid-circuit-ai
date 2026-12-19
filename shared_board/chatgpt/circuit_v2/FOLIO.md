@@ -50,3 +50,7 @@ foreach ($s in 3,1,2) {
 }
 & $py -I -B -u report.py
 ```
+
+## Direct checks
+
+The [three builds](metrics/folio_check.csv) matched the corresponding SIGNET comparisons. Each restored all 48 interrupted replies with exactly the same next ten steps. Each answered 288/288 familiar six-name questions in the real-change condition and 288/288 after a hypothetical change, with no measured cross-role interference. On the new endings test each kept 240 of 288 desired names and made no premature or prohibited change. Actual later answers were 191, 240 and 240. Erasure left zero. Immediate acknowledgements of the desired end result were less reliable at 207, 210 and 194. These are character-input results. [LEAF](LEAF.md) separately tests longer messages presented visually.

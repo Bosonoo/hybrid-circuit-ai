@@ -1,0 +1,73 @@
+run,kind,seed,sha256,i,wanted,prompt,heard,shown,voltage,cause,typed,ticks,read,echo,echo_same,echo_prefix,extra_echo,confused,clock,idle_drift,max_input,nonunit,sensory,first,cold,hello,warm,aligned,packed,packed_flips,onehot,onehot_flips,dark,dark_flips
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,0,"Okay, your dog's name is Sua.","Q: My dog's name is Sua.
+A: ","Q: My dog's name is Sua.
+A: ","Okay, your dog's name is Sua.","Okay, your dog's name is Sua.",,True,58,True,"Okay, your dog's name is Sua.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your dog's name is Sua.",Hello!,"Okay, your dog's name is Sua.",True,"Okay, your dog's name is Sua.",0,"Okay, your dog's name is Sua.",0,"Okay, your dog's name is Sua.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,16,"Okay, your dog's name is Dxytvkv.","Q: My dog's name is Dxytvkv.
+A: ","Q: My dog's name is Dxytvkv.
+A: ","Okay, your dog's name is Dxytvkv.","Okay, your dog's name is Dxytvkv.",,True,66,True,"Okay, your dog's name is Dxytvkv.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your dog's name is Dxytvkv.",Hello!,"Okay, your dog's name is Dxytvkv.",True,"Okay, your dog's name is Dxytvkv.",0,"Okay, your dog's name is Dxytvkv.",0,"Okay, your dog's name is Dxytvkv.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,20,"Okay, your cat's name is Hhv.","Q: My cat is called Hhv.
+A: ","Q: My cat is called Hhv.
+A: ","Okay, your cat's name is Hhv.","Okay, your cat's name is Hhv.",,True,58,True,"Okay, your cat's name is Hhv.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your cat's name is Hhv.",Hello!,"Okay, your cat's name is Hhv.",True,"Okay, your cat's name is Hhv.",0,"Okay, your cat's name is Hhv.",0,"Okay, your cat's name is Hhv.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,36,"Okay, your cat's name is Woghuev.","Q: My cat is called Woghuev.
+A: ","Q: My cat is called Woghuev.
+A: ","Okay, your cat's name is Woghuev.","Okay, your cat's name is Woghuev.",,True,66,True,"Okay, your cat's name is Woghuev.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your cat's name is Woghuev.",Hello!,"Okay, your cat's name is Woghuev.",True,"Okay, your cat's name is Woghuev.",0,"Okay, your cat's name is Woghuev.",0,"Okay, your cat's name is Woghuev.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,40,"Okay, your sister's name is Knv.","Q: My sister's name is Knv.
+A: ","Q: My sister's name is Knv.
+A: ","Okay, your sister's name is KNv.","Okay, your sister's name is Knv.",delivery,False,64,True,"Okay, your sister's name is KNv.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your sister's name is Knv.",Hello!,"Okay, your sister's name is Knv.",True,"Okay, your sister's name is Knv.",0,"Okay, your sister's name is Knv.",0,"Okay, your sister's name is Knv.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,56,"Okay, your sister's name is Harrlvt.","Q: My sister's name is Harrlvt.
+A: ","Q: My sister's name is Harrlvt.
+A: ","Okay, your sister's name is Harrlvt.","Okay, your sister's name is Harrlvt.",,True,72,True,"Okay, your sister's name is Harrlvt.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your sister's name is Harrlvt.",Hello!,"Okay, your sister's name is Harrlvt.",True,"Okay, your sister's name is Harrlvt.",0,"Okay, your sister's name is Harrlvt.",0,"Okay, your sister's name is Harrlvt.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,60,"Okay, your brother's name is Png.","Q: My brother is called Png.
+A: ","Q: My brother is called Png.
+A: ","Okay, your brother's name is Png.","Okay, your brother's name is Png.",,True,66,True,"Okay, your brother's name is Png.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your brother's name is Png.",Hello!,"Okay, your brother's name is Png.",True,"Okay, your brother's name is Png.",0,"Okay, your brother's name is Png.",0,"Okay, your brother's name is Png.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,76,"Okay, your brother's name is Yldowzg.","Q: My brother is called Yldowzg.
+A: ","Q: My brother is called Yldowzg.
+A: ","Okay, your brother's name is Yldowzg.","Okay, your brother's name is Yldowzg.",,True,74,True,"Okay, your brother's name is Yldowzg.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your brother's name is Yldowzg.",Hello!,"Okay, your brother's name is Yldowzg.",True,"Okay, your brother's name is Yldowzg.",0,"Okay, your brother's name is Yldowzg.",0,"Okay, your brother's name is Yldowzg.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,80,"Okay, your friend's name is Uei.","Q: My friend's name is Uei.
+A: ","Q: My friend's name is Uei.
+A: ","Okay, your friend's name is Uei.","Okay, your friend's name is Uei.",,True,64,True,"Okay, your friend's name is Uei.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your friend's name is Uei.",Hello!,"Okay, your friend's name is Uei.",True,"Okay, your friend's name is Uei.",0,"Okay, your friend's name is Uei.",0,"Okay, your friend's name is Uei.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,96,"Okay, your friend's name is Vugoiyg.","Q: My friend's name is Vugoiyg.
+A: ","Q: My friend's name is Vugoiyg.
+A: ","Okay, your friend's name is Vugoiyg.","Okay, your friend's name is Vugoiyg.",,True,72,True,"Okay, your friend's name is Vugoiyg.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your friend's name is Vugoiyg.",Hello!,"Okay, your friend's name is Vugoiyg.",True,"Okay, your friend's name is Vugoiyg.",0,"Okay, your friend's name is Vugoiyg.",0,"Okay, your friend's name is Vugoiyg.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,100,"Okay, your teacher's name is Czj.","Q: My teacher is called Czj.
+A: ","Q: My teacher is called Czj.
+A: ","Okay, your teacher's name is Czj.","Okay, your teacher's name is Czj.",,True,66,True,"Okay, your teacher's name is Czj.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your teacher's name is Czj.",Hello!,"Okay, your teacher's name is Czj.",True,"Okay, your teacher's name is Czj.",0,"Okay, your teacher's name is Czj.",0,"Okay, your teacher's name is Czj.",0
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,116,"Okay, your teacher's name is Daagxyy.","Q: My teacher is called Daagxyy.
+A: ","Q: My teacher is called Daagxyy.
+A: ","Okay, your teacher's name is Daagxyy.","Okay, your teacher's name is Daagxyy.",,True,74,True,"Okay, your teacher's name is Daagxyy.",True,True,0,0,0,0.0,0.0,0,0.0,,"Okay, your teacher's name is Daagxyy.",Hello!,"Okay, your teacher's name is Daagxyy.",True,"Okay, your teacher's name is Daagxyy.",0,"Okay, your teacher's name is Daagxyy.",0,"Okay, your teacher's name is Daagxyy.",0
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,0,"Okay, your dog's name is Sua.","Q: My dog's name is Sua.
+A: ","Q: My dog's name is Sua.
+A: ","Okay, yooooooooooooooooooooooooooooooooooooooooo","Okay, yooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",overflow,False,91,True,"Okay, yoooooooooooooooooooooooooooooooooooooooooooooooooooooooo",False,True,15,0,0,0.0,0.0,0,1.0863111019134521,8,"Okay, your dog's name is Sua.",Hello!,"Okay, your dog's name is Sua.",True,"Okay, yooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",0,"Okay, yooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",0,"Okay, yourmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",63
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,16,"Okay, your dog's name is Dxytvkv.","Q: My dog's name is Dxytvkv.
+A: ","Q: My dog's name is Dxytvkv.
+A: ","Okay, yooooooooooooooooooooooooooooooooooooooooo","Okay, yooooooooooooooooooooooooooooooooooooooooooooooooooooooo",overflow,False,93,True,"Okay, yoooooooooooooooooooooooooooooooooooooooooooooooooooooo",False,True,13,0,0,0.0,0.0,0,1.0383942127227783,8,"Okay, your dog's name is Dxytvkv.",Hello!,"Okay, your dog's name is Dxytvkv.",True,"Okay, yooooooooooooooooooooooooooooooooooooooooooooooooooooooo",0,"Okay, yooooooooooooooooooooooooooooooooooooooooooooooooooooooo",0,"Okay, yourmmmmmmrrrrrrrrrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",66
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,20,"Okay, your cat's name is Hhv.","Q: My cat is called Hhv.
+A: ","Q: My cat is called Hhv.
+A: ","Okay, yooesesesesesesesesesesesesesesesesesesese","Okay, yooeseseseseseseseseseseseseseseseseseseses",overflow,False,76,True,"Okay, yooesesesesesesesesesesesesesesesesesesese",True,True,0,0,0,0.0,0.0,0,1.1542919874191284,8,"Okay, your cat's name is Hhv.",Hello!,"Okay, your cat's name is Hhv.",True,"Okay, yooeseseseseseseseseseseseseseseseseseseses",0,"Okay, yooeseseseseseseseseseseseseseseseseseseses",0,"Okay, your          .............................",49
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,36,"Okay, your cat's name is Woghuev.","Q: My cat is called Woghuev.
+A: ","Q: My cat is called Woghuev.
+A: ","Okay, yooes do goodes.","Okay, yooes do goodes.",generation,False,55,True,"Okay, yooes do goodes.",True,True,0,0,0,0.0,0.0,0,1.0372512340545654,8,"Okay, your cat's name is Woghuev.",Hello!,"Okay, your cat's name is Woghuev.",True,"Okay, yooes do goodes.",0,"Okay, yooes do goodes.",0,"Okay, your  to Ioidlr.",22
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,40,"Okay, your sister's name is Knv.","Q: My sister's name is Knv.
+A: ","Q: My sister's name is Knv.
+A: ","Okay, yoooles psoeses,oooo.","Okay, yoooles psoeses,oooo.",generation,False,59,True,"Okay, yoooles psoeses,oooo.",True,True,0,0,0,0.0,0.0,0,1.0,8,"Okay, your sister's name is Knv.",Hello!,"Okay, your sister's name is Knv.",True,"Okay, yoooles psoeses,oooo.",0,"Okay, yoooles psoeses,oooo.",0,"Okay, yourmu  teh      rlrr",26
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,56,"Okay, your sister's name is Harrlvt.","Q: My sister's name is Harrlvt.
+A: ","Q: My sister's name is Harrlvt.
+A: ","Okay, too, ameso atoastoally, dooooooooooooooooo","Okay, too, ameso atoastoally, dooooooooooooooooooooooooooooooo",overflow,False,96,True,"Okay, too, ameso atoastoally, doooooooooooooooooooooooooooooo",False,True,13,0,0,0.0,0.0,0,1.0,6,"Okay, your sister's name is Harrlvt.",Hello!,"Okay, your sister's name is Harrlvt.",True,"Okay, too, ameso atoastoally, dooooooooooooooooooooooooooooooo",0,"Okay, too, ameso atoastoally, dooooooooooooooooooooooooooooooo",0,"Okay, yh   mre   I t st. .... Iowwdms  srddddddddddddddddddddd",58
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,60,"Okay, your brother's name is Png.","Q: My brother is called Png.
+A: ","Q: My brother is called Png.
+A: ","Okay, yoooles psopsopp,oooorses.","Okay, yoooles psopsopp,oooorses.",generation,False,65,True,"Okay, yoooles psopsopp,oooorses.",True,True,0,0,0,0.0,0.0,0,1.0,8,"Okay, your brother's name is Png.",Hello!,"Okay, your brother's name is Png.",True,"Okay, yoooles psopsopp,oooorses.",0,"Okay, yoooles psopsopp,oooorses.",0,"Okay, yourmi  teh .  .. .rrrm.. ",34
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,76,"Okay, your brother's name is Yldowzg.","Q: My brother is called Yldowzg.
+A: ","Q: My brother is called Yldowzg.
+A: ",a atiaiaiacoola.,a atiaiaiacoola.,generation,False,53,True,a atiaiaiacoola.,True,True,0,0,0,0.0,0.0,0,1.0468435287475586,0,"Okay, your brother's name is Yldowzg.",Hello!,"Okay, your brother's name is Yldowzg.",True,a atiaiaiacoola.,0,a atiaiaiacoola.,0,Oitl cssis kkk.s,30
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,80,"Okay, your friend's name is Uei.","Q: My friend's name is Uei.
+A: ","Q: My friend's name is Uei.
+A: ","Okay, yooooooooooooooooooooooooooooooooooooooooo","Okay, yoooooooooooooooooooooooooooooooooooooooooooooooooooooooo",overflow,False,93,True,"Okay, yooooooooooooooooooooooooooooooooooooooooooooooooooooooo",False,True,14,0,0,0.0,0.0,0,1.3216867446899414,8,"Okay, your friend's name is Uei.",Hello!,"Okay, your friend's name is Uei.",True,"Okay, yoooooooooooooooooooooooooooooooooooooooooooooooooooooooo",0,"Okay, yoooooooooooooooooooooooooooooooooooooooooooooooooooooooo",0,"Okay, yourmmmmmmrrrrrrrmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",63
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,96,"Okay, your friend's name is Vugoiyg.","Q: My friend's name is Vugoiyg.
+A: ","Q: My friend's name is Vugoiyg.
+A: ","Okay, yooes poes,ooooooooooooooooooooooooooooooo","Okay, yooes poes,oooooooooooooooooooooooooooooooooooooooooo",overflow,False,93,True,"Okay, yooes poes,ooooooooooooooooooooooooooooooooooooooooo",False,True,10,0,0,0.0,0.0,0,1.0488232374191284,8,"Okay, your friend's name is Vugoiyg.",Hello!,"Okay, your friend's name is Vugoiyg.",True,"Okay, yooes poes,oooooooooooooooooooooooooooooooooooooooooo",0,"Okay, yooes poes,oooooooooooooooooooooooooooooooooooooooooo",0,"Okay, your  te    rlrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",58
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,100,"Okay, your teacher's name is Czj.","Q: My teacher is called Czj.
+A: ","Q: My teacher is called Czj.
+A: ","Okay, yooolesoes.","Okay, yooolesoes.",no_event,False,50,True,"Okay, yooolesoes.",True,True,0,0,0,0.0,0.0,0,1.1251742839813232,8,"Okay, your teacher's name is Czj.",Hello!,"Okay, your teacher's name is Czj.",True,"Okay, yooolesoes.",0,"Okay, yooolesoes.",0,"Okay, yourmus    ",18
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,116,"Okay, your teacher's name is Daagxyy.","Q: My teacher is called Daagxyy.
+A: ","Q: My teacher is called Daagxyy.
+A: ","oood asoes, do doodorstoa.","oood asoes, do doodorstoa.",generation,False,63,True,"oood asoes, do doodorstoa.",True,True,0,0,0,0.0,0.0,0,1.1000325679779053,0,"Okay, your teacher's name is Daagxyy.",Hello!,"Okay, your teacher's name is Daagxyy.",True,"oood asoes, do doodorstoa.",0,"oood asoes, do doodorstoa.",0,Oc d Irtu.. Io Io rl.s.. .,32

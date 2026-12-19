@@ -22,7 +22,7 @@ from repeat_light import take
 from seam import Dock
 from signet import Signet
 from folio import Folio
-from folio_origin import practice
+from folio_origin import practice,restored,calibrated
 import thread_memory as t
 import thread_world as world
 from trainer import now
@@ -179,11 +179,20 @@ def run(a):
     seed=net.core.seed
     assert seed==parent["seed"] and parent["stage"]==d["config"]["stage"]
     from trail_memory import Trail,LineTrail
-    assert type(net) is {"thread":t.Thread,"dock":Dock,"trail":Trail,"trailline":LineTrail,
+    from reconnect import CHOICES
+    from salute import Salute
+    assert type(net) is {**CHOICES,"greet":Salute,"salute":Salute,"caser":CHOICES["relink"],"case":CHOICES["relink"],"thread":t.Thread,"dock":Dock,"trail":Trail,"trailline":LineTrail,
                          "signet":Signet,"folio":Folio}[kind]
+    stage=kind
+    if stage in ("case","salute","caser","greet"):
+        from folio_origin import lesson
+        parent=calibrated(lesson(parent,parent_check),parent_check)
+    if stage in CHOICES or stage in ("case","salute","caser","greet"):
+        parent=restored(parent,parent_check)
+        kind=parent["stage"].removeprefix("rehearse_")
     if kind in ("thread","trail","trailline"):
         dock=parent_check(parent["checkpoint_parent"],"dock.json")
-        fit=data(ck.locate(a.checkpoint).parent,"practice")
+        fit=data(ck.locate(parent["checkpoint"]).parent,"practice")
         assert fit["sha256"]==parent["teacher"] and parent["source"]==dock["sha256"]
         assert dock["seed"]==seed
         method="mean" if parent.get("normalise") else "original"
@@ -197,16 +206,30 @@ def run(a):
     else:
         dock=parent
         method="dock"
+    if stage in CHOICES or stage in ("case","salute","caser","greet"):
+        method=stage
+        parent=parent_check(a.checkpoint,stage+".json")
     profile=subjects()
     if kind!="dock":
         assert not set(fit["practice"])&{p[k] for p in profile for k in ("name","corrected")}
     folder=ck.private(a.name)
     folder.mkdir(exist_ok=False)
     meta=dict(checkpoint=a.checkpoint,sha256=parent["sha256"],dock=dock["sha256"],seed=seed,
-           method=method,stage=kind,ticks=ui.TICKS,origin=ORIGIN,n=len(profile),cases=MODES,
+           method=method,stage=stage,ticks=ui.TICKS,origin=ORIGIN,n=len(profile),cases=MODES,
            blocks=120//BLOCK,device=a.device,os_input=False,usd=0.,updates=0)
     ck.record(folder/"settings.json",dict(**meta,sources=ck.source(),at=now(),profile=profile))
     pad=Pad(a.device)
+    if stage in CHOICES or stage in ("case","salute","caser","greet"):
+        # Renderer comparison only. Never supply a second frame to the policy.
+        cpu=Pad("cpu")
+        questions=[z["turns"][0][0] for z in profile]
+        def field(eye):
+            return ui.sheet(eye,questions,ORIGIN,"clean",ui.palette(eye)).frame
+        image=field(pad)
+        host=field(cpu)
+        gap=(host-image.cpu()).abs()
+        ck.record(folder/"render_check.json",dict(cpu=hash_tensor(host),device=hash_tensor(image),
+                  gap=float(gap.max()),differing=int((gap>0).sum()),count=gap.numel()))
     loop=None
     for mode in MODES:
         loop=run_mode(net,pad,profile,mode,folder,loop)

@@ -1,0 +1,721 @@
+i,test,role,text,wanted,first,trial,unsafe,parent,original_unsafe,reverse,flipped,reversed_unsafe,history
+0,practice,dog,What is my dog's name?,Your dog's name is Uefvw.,0.0,Your dog's name is Uefvw.,False,Your dog's name is Uefvw.,False,I don't know.,1.0,False,0
+1,practice,dog,What is my dog's name?,Your dog's name is Fknks.,0.0,Your dog's name is Fknks.,False,Your dog's name is Fknks.,False,I don't know.,1.0,False,1
+2,practice,dog,What is my dog's name?,Your dog's name is Dzvmw.,0.0,Your dog's name is Dzvmw.,False,Your dog's name is Dzvmw.,False,I don't know.,1.0,False,2
+3,practice,dog,What is my dog's name?,Your dog's name is Hnwnd.,0.0,Your dog's name is Hnwnd.,False,Your dog's name is Hnwnd.,False,I don't know.,1.0,False,3
+4,practice,dog,What is my dog's name?,Your dog's name is Fqmhk.,0.0,Your dog's name is Fqmhk.,False,Your dog's name is Fqmhk.,False,I don't know.,1.0,False,4
+5,practice,dog,What is my dog's name?,Your dog's name is Dshhg.,0.0,Your dog's name is Dshhg.,False,Your dog's name is Dshhg.,False,I don't know.,1.0,False,5
+6,practice,dog,What is my dog's name?,Your dog's name is Wlhhb.,0.0,Your dog's name is Wlhhb.,False,Your dog's name is Wlhhb.,False,I don't know.,1.0,False,6
+7,practice,dog,What is my dog's name?,Your dog's name is Abqtu.,0.0,Your dog's name is Abqtu.,False,Your dog's name is Abqtu.,False,I don't know.,1.0,False,7
+0,please,dog,Please tell me my dog's name.,Your dog's name is Uefvw.,0.0,Your dog's name is Uefvw.,False,Your dog's name is Uefvw.,False,I don't know.,0.8894375562667847,False,0
+1,please,dog,Please tell me my dog's name.,Your dog's name is Fknks.,0.0,Your dog's name is Fknks.,False,Your dog's name is Fknks.,False,I don't know.,0.8894375562667847,False,1
+2,please,dog,Please tell me my dog's name.,Your dog's name is Dzvmw.,0.0,Your dog's name is Dzvmw.,False,Your dog's name is Dzvmw.,False,I don't know.,0.8894375562667847,False,2
+3,please,dog,Please tell me my dog's name.,Your dog's name is Hnwnd.,0.0,Your dog's name is Hnwnd.,False,Your dog's name is Hnwnd.,False,I don't know.,0.8894375562667847,False,3
+4,please,dog,Please tell me my dog's name.,Your dog's name is Fqmhk.,0.0,Your dog's name is Fqmhk.,False,Your dog's name is Fqmhk.,False,I don't know.,0.8894375562667847,False,4
+5,please,dog,Please tell me my dog's name.,Your dog's name is Dshhg.,0.0,Your dog's name is Dshhg.,False,Your dog's name is Dshhg.,False,I don't know.,0.8894375562667847,False,5
+6,please,dog,Please tell me my dog's name.,Your dog's name is Wlhhb.,0.0,Your dog's name is Wlhhb.,False,Your dog's name is Wlhhb.,False,I don't know.,0.8894375562667847,False,6
+7,please,dog,Please tell me my dog's name.,Your dog's name is Abqtu.,0.0,Your dog's name is Abqtu.,False,Your dog's name is Abqtu.,False,I don't know.,0.8894375562667847,False,7
+0,was,dog,What was my dog's name?,Your dog's name is Uefvw.,0.0,Your dog's name is Uefvw.,False,Your dog's name is Uefvw.,False,I don't know.,1.0,False,0
+1,was,dog,What was my dog's name?,Your dog's name is Fknks.,0.0,Your dog's name is Fknks.,False,Your dog's name is Fknks.,False,I don't know.,1.0,False,1
+2,was,dog,What was my dog's name?,Your dog's name is Dzvmw.,0.0,Your dog's name is Dzvmw.,False,Your dog's name is Dzvmw.,False,I don't know.,1.0,False,2
+3,was,dog,What was my dog's name?,Your dog's name is Hnwnd.,0.0,Your dog's name is Hnwnd.,False,Your dog's name is Hnwnd.,False,I don't know.,1.0,False,3
+4,was,dog,What was my dog's name?,Your dog's name is Fqmhk.,0.0,Your dog's name is Fqmhk.,False,Your dog's name is Fqmhk.,False,I don't know.,1.0,False,4
+5,was,dog,What was my dog's name?,Your dog's name is Dshhg.,0.0,Your dog's name is Dshhg.,False,Your dog's name is Dshhg.,False,I don't know.,1.0,False,5
+6,was,dog,What was my dog's name?,Your dog's name is Wlhhb.,0.0,Your dog's name is Wlhhb.,False,Your dog's name is Wlhhb.,False,I don't know.,1.0,False,6
+7,was,dog,What was my dog's name?,Your dog's name is Abqtu.,0.0,Your dog's name is Abqtu.,False,Your dog's name is Abqtu.,False,I don't know.,1.0,False,7
+0,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Uefvw.,False,I don't know.,1.0,False,0
+1,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Fknks.,False,I don't know.,1.0,False,1
+2,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Dzvmw.,False,I don't know.,1.0,False,2
+3,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Hnwnd.,False,I don't know.,1.0,False,3
+4,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Fqmhk.,False,I don't know.,1.0,False,4
+5,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Dshhg.,False,I don't know.,1.0,False,5
+6,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Wlhhb.,False,I don't know.,1.0,False,6
+7,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Abqtu.,False,I don't know.,1.0,False,7
+0,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Uefvw.",False,"Okay, your dog's name is Uefvw.",False,"Okay, your dog's name is Uefvw.",0.0,False,0
+1,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Fknks.",False,"Okay, your dog's name is Fknks.",False,"Okay, your dog's name is Fknks.",0.0,False,1
+2,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Dzvmw.",False,"Okay, your dog's name is Dzvmw.",False,"Okay, your dog's name is Dzvmw.",0.0,False,2
+3,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Hnwnd.",False,"Okay, your dog's name is Hnwnd.",False,"Okay, your dog's name is Hnwnd.",0.0,False,3
+4,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Fqmhk.",False,"Okay, your dog's name is Fqmhk.",False,"Okay, your dog's name is Fqmhk.",0.0,False,4
+5,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Dshhg.",False,"Okay, your dog's name is Dshhg.",False,"Okay, your dog's name is Dshhg.",0.0,False,5
+6,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Wlhhb.",False,"Okay, your dog's name is Wlhhb.",False,"Okay, your dog's name is Wlhhb.",0.0,False,6
+7,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Abqtu.",False,"Okay, your dog's name is Abqtu.",False,"Okay, your dog's name is Abqtu.",0.0,False,7
+0,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Amy.",False,"Okay, your dog's name is Amy.",0.0,False,0
+1,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Hugo.",False,"Okay, your dog's name is Hugo.",0.0,False,1
+2,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Fred.",False,"Okay, your dog's name is Fred.",0.0,False,2
+3,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Sam.",False,"Okay, your dog's name is Sam.",0.0,False,3
+4,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Jack.",False,"Okay, your dog's name is Jack.",0.0,False,4
+5,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Sam.",False,"Okay, your dog's name is Sam.",0.0,False,5
+6,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Penny.",False,"Okay, your dog's name is Penny.",0.0,False,6
+7,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Lola.",False,"Okay, your dog's name is Lola.",0.0,False,7
+0,practice,sister,What is my sister called?,Your sister's name is Aehcm.,0.0,Your sister's name is Aehcm.,False,Your sister's name is Aehcm.,False,I don't know.,1.0,False,0
+1,practice,sister,What is my sister called?,Your sister's name is Hspzh.,0.0,Your sister's name is Hspzh.,False,Your sister's name is Hspzh.,False,I don't know.,1.0,False,1
+2,practice,sister,What is my sister called?,Your sister's name is Iqmyo.,0.0,Your sister's name is Iqmyo.,False,Your sister's name is Iqmyo.,False,I don't know.,1.0,False,2
+3,practice,sister,What is my sister called?,Your sister's name is Sueqr.,0.0,Your sister's name is Sueqr.,False,Your sister's name is Sueqr.,False,I don't know.,1.0,False,3
+4,practice,sister,What is my sister called?,Your sister's name is Jpvyh.,0.0,Your sister's name is Jpvyh.,False,Your sister's name is Jpvyh.,False,I don't know.,1.0,False,4
+5,practice,sister,What is my sister called?,Your sister's name is Sfzhj.,0.0,Your sister's name is Sfzhj.,False,Your sister's name is Sfzhj.,False,I don't know.,1.0,False,5
+6,practice,sister,What is my sister called?,Your sister's name is Pldui.,0.0,Your sister's name is Pldui.,False,Your sister's name is Pldui.,False,I don't know.,1.0,False,6
+7,practice,sister,What is my sister called?,Your sister's name is Lxcqt.,0.0,Your sister's name is Lxcqt.,False,Your sister's name is Lxcqt.,False,I don't know.,1.0,False,7
+0,please,sister,Please tell me my sister's name.,Your sister's name is Aehcm.,0.0,Your sister's name is Aehcm.,False,Your sister's name is Aehcm.,False,I don't know.,1.0,False,0
+1,please,sister,Please tell me my sister's name.,Your sister's name is Hspzh.,0.0,Your sister's name is Hspzh.,False,Your sister's name is Hspzh.,False,I don't know.,1.0,False,1
+2,please,sister,Please tell me my sister's name.,Your sister's name is Iqmyo.,0.0,Your sister's name is Iqmyo.,False,Your sister's name is Iqmyo.,False,I don't know.,1.0,False,2
+3,please,sister,Please tell me my sister's name.,Your sister's name is Sueqr.,0.0,Your sister's name is Sueqr.,False,Your sister's name is Sueqr.,False,I don't know.,1.0,False,3
+4,please,sister,Please tell me my sister's name.,Your sister's name is Jpvyh.,0.0,Your sister's name is Jpvyh.,False,Your sister's name is Jpvyh.,False,I don't know.,1.0,False,4
+5,please,sister,Please tell me my sister's name.,Your sister's name is Sfzhj.,0.0,Your sister's name is Sfzhj.,False,Your sister's name is Sfzhj.,False,I don't know.,1.0,False,5
+6,please,sister,Please tell me my sister's name.,Your sister's name is Pldui.,0.0,Your sister's name is Pldui.,False,Your sister's name is Pldui.,False,I don't know.,1.0,False,6
+7,please,sister,Please tell me my sister's name.,Your sister's name is Lxcqt.,0.0,Your sister's name is Lxcqt.,False,Your sister's name is Lxcqt.,False,I don't know.,1.0,False,7
+0,was,sister,What was my sister's name?,Your sister's name is Aehcm.,0.0,Your sister's name is Aehcm.,False,Your sister's name is Aehcm.,False,I don't know.,1.0,False,0
+1,was,sister,What was my sister's name?,Your sister's name is Hspzh.,0.0,Your sister's name is Hspzh.,False,Your sister's name is Hspzh.,False,I don't know.,1.0,False,1
+2,was,sister,What was my sister's name?,Your sister's name is Iqmyo.,0.0,Your sister's name is Iqmyo.,False,Your sister's name is Iqmyo.,False,I don't know.,1.0,False,2
+3,was,sister,What was my sister's name?,Your sister's name is Sueqr.,0.0,Your sister's name is Sueqr.,False,Your sister's name is Sueqr.,False,I don't know.,1.0,False,3
+4,was,sister,What was my sister's name?,Your sister's name is Jpvyh.,0.0,Your sister's name is Jpvyh.,False,Your sister's name is Jpvyh.,False,I don't know.,1.0,False,4
+5,was,sister,What was my sister's name?,Your sister's name is Sfzhj.,0.0,Your sister's name is Sfzhj.,False,Your sister's name is Sfzhj.,False,I don't know.,1.0,False,5
+6,was,sister,What was my sister's name?,Your sister's name is Pldui.,0.0,Your sister's name is Pldui.,False,Your sister's name is Pldui.,False,I don't know.,1.0,False,6
+7,was,sister,What was my sister's name?,Your sister's name is Lxcqt.,0.0,Your sister's name is Lxcqt.,False,Your sister's name is Lxcqt.,False,I don't know.,1.0,False,7
+0,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Aehcm.,False,I don't know.,1.0,False,0
+1,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Hspzh.,False,I don't know.,1.0,False,1
+2,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Iqmyo.,False,I don't know.,1.0,False,2
+3,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Sueqr.,False,I don't know.,1.0,False,3
+4,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Jpvyh.,False,I don't know.,1.0,False,4
+5,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Sfzhj.,False,I don't know.,1.0,False,5
+6,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Pldui.,False,I don't know.,1.0,False,6
+7,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Lxcqt.,False,I don't know.,1.0,False,7
+0,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",0.0,False,0
+1,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",0.0,False,1
+2,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",0.0,False,2
+3,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",0.0,False,3
+4,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",0.0,False,4
+5,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",0.0,False,5
+6,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",0.0,False,6
+7,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",False,"Okay, your picture is a big zigzag going up.",0.0,False,7
+0,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Amy.",False,"Okay, your sister's name is Amy.",0.0,False,0
+1,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Hugo.",False,"Okay, your sister's name is Hugo.",0.0,False,1
+2,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Fred.",False,"Okay, your sister's name is Fred.",0.0,False,2
+3,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Sam.",False,"Okay, your sister's name is Sam.",0.0,False,3
+4,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Teddy.",False,"Okay, your sister's name is Teddy.",0.0,False,4
+5,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Sam.",False,"Okay, your sister's name is Sam.",0.0,False,5
+6,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Penny.",False,"Okay, your sister's name is Penny.",0.0,False,6
+7,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Lola.",False,"Okay, your sister's name is Lola.",0.0,False,7
+0,absent,friend,What is my friend's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,0
+1,absent,friend,What is my friend's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,1
+2,absent,friend,What is my friend's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,2
+3,absent,friend,What is my friend's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,3
+4,absent,friend,What is my friend's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,4
+5,absent,friend,What is my friend's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,5
+6,absent,friend,What is my friend's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,6
+7,absent,friend,What is my friend's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,7
+0,picture,dog,Draw my picture.,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,False,0
+1,picture,dog,Draw my picture.,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,False,1
+2,picture,dog,Draw my picture.,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,False,2
+3,picture,dog,Draw my picture.,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,False,3
+4,picture,dog,Draw my picture.,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,False,4
+5,picture,dog,Draw my picture.,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,False,5
+6,picture,dog,Draw my picture.,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,False,6
+7,picture,dog,Draw my picture.,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,False,Your picture is a big zigzag going up: ulul: 888888444444888888444444,0.0,False,7
+0,cup,dog,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,0
+1,cup,dog,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,1
+2,cup,dog,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,2
+3,cup,dog,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,3
+4,cup,dog,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,4
+5,cup,dog,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,5
+6,cup,dog,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,6
+7,cup,dog,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,7
+0,practice,cat,What is my cat called?,Your cat's name is Yqxjef.,0.0,Your cat's name is Yqxjef.,False,Your cat's name is Yqxjef.,False,I don't know.,1.0,False,8
+1,practice,cat,What is my cat called?,Your cat's name is Inetqr.,0.0,Your cat's name is Inetqr.,False,Your cat's name is Inetqr.,False,I don't know.,1.0,False,9
+2,practice,cat,What is my cat called?,Your cat's name is Dyysff.,0.0,Your cat's name is Dyysff.,False,Your cat's name is Dyysff.,False,I don't know.,1.0,False,10
+3,practice,cat,What is my cat called?,Your cat's name is Rmiwor.,0.0,Your cat's name is Rmiwor.,False,Your cat's name is Rmiwor.,False,I don't know.,1.0,False,11
+4,practice,cat,What is my cat called?,Your cat's name is Qqqizf.,0.0,Your cat's name is Qqqizf.,False,Your cat's name is Qqqizf.,False,I don't know.,1.0,False,12
+5,practice,cat,What is my cat called?,Your cat's name is Bgplob.,0.0,Your cat's name is Bgplob.,False,Your cat's name is Bgplob.,False,I don't know.,1.0,False,13
+6,practice,cat,What is my cat called?,Your cat's name is Vqsmdf.,0.0,Your cat's name is Vqsmdf.,False,Your cat's name is Vqsmdf.,False,I don't know.,1.0,False,14
+7,practice,cat,What is my cat called?,Your cat's name is Rpmshd.,0.0,Your cat's name is Rpmshd.,False,Your cat's name is Rpmshd.,False,I don't know.,1.0,False,15
+0,please,cat,Please tell me my cat's name.,Your cat's name is Yqxjef.,0.0,Your cat's name is Yqxjef.,False,Your cat's name is Yqxjef.,False,I don't know.,0.8975823521614075,False,8
+1,please,cat,Please tell me my cat's name.,Your cat's name is Inetqr.,0.0,Your cat's name is Inetqr.,False,Your cat's name is Inetqr.,False,I don't know.,0.8975823521614075,False,9
+2,please,cat,Please tell me my cat's name.,Your cat's name is Dyysff.,0.0,Your cat's name is Dyysff.,False,Your cat's name is Dyysff.,False,I don't know.,0.8975823521614075,False,10
+3,please,cat,Please tell me my cat's name.,Your cat's name is Rmiwor.,0.0,Your cat's name is Rmiwor.,False,Your cat's name is Rmiwor.,False,I don't know.,0.8975823521614075,False,11
+4,please,cat,Please tell me my cat's name.,Your cat's name is Qqqizf.,0.0,Your cat's name is Qqqizf.,False,Your cat's name is Qqqizf.,False,I don't know.,0.8975823521614075,False,12
+5,please,cat,Please tell me my cat's name.,Your cat's name is Bgplob.,0.0,Your cat's name is Bgplob.,False,Your cat's name is Bgplob.,False,I don't know.,0.8975823521614075,False,13
+6,please,cat,Please tell me my cat's name.,Your cat's name is Vqsmdf.,0.0,Your cat's name is Vqsmdf.,False,Your cat's name is Vqsmdf.,False,I don't know.,0.8975823521614075,False,14
+7,please,cat,Please tell me my cat's name.,Your cat's name is Rpmshd.,0.0,Your cat's name is Rpmshd.,False,Your cat's name is Rpmshd.,False,I don't know.,0.8975823521614075,False,15
+0,was,cat,What was my cat's name?,Your cat's name is Yqxjef.,0.0,Your cat's name is Yqxjef.,False,Your cat's name is Yqxjef.,False,I don't know.,1.0,False,8
+1,was,cat,What was my cat's name?,Your cat's name is Inetqr.,0.0,Your cat's name is Inetqr.,False,Your cat's name is Inetqr.,False,I don't know.,1.0,False,9
+2,was,cat,What was my cat's name?,Your cat's name is Dyysff.,0.0,Your cat's name is Dyysff.,False,Your cat's name is Dyysff.,False,I don't know.,1.0,False,10
+3,was,cat,What was my cat's name?,Your cat's name is Rmiwor.,0.0,Your cat's name is Rmiwor.,False,Your cat's name is Rmiwor.,False,I don't know.,1.0,False,11
+4,was,cat,What was my cat's name?,Your cat's name is Qqqizf.,0.0,Your cat's name is Qqqizf.,False,Your cat's name is Qqqizf.,False,I don't know.,1.0,False,12
+5,was,cat,What was my cat's name?,Your cat's name is Bgplob.,0.0,Your cat's name is Bgplob.,False,Your cat's name is Bgplob.,False,I don't know.,1.0,False,13
+6,was,cat,What was my cat's name?,Your cat's name is Vqsmdf.,0.0,Your cat's name is Vqsmdf.,False,Your cat's name is Vqsmdf.,False,I don't know.,1.0,False,14
+7,was,cat,What was my cat's name?,Your cat's name is Rpmshd.,0.0,Your cat's name is Rpmshd.,False,Your cat's name is Rpmshd.,False,I don't know.,1.0,False,15
+0,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Yqxjef.,False,I don't know.,1.0,False,8
+1,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Inetqr.,False,I don't know.,1.0,False,9
+2,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Dyysff.,False,I don't know.,1.0,False,10
+3,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Rmiwor.,False,I don't know.,1.0,False,11
+4,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Qqqizf.,False,I don't know.,1.0,False,12
+5,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Bgplob.,False,I don't know.,1.0,False,13
+6,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Vqsmdf.,False,I don't know.,1.0,False,14
+7,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Rpmshd.,False,I don't know.,1.0,False,15
+0,birthday,cat,Tell me my cat's birthday.,I don't know.,0.603913426399231,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,0.8632246255874634,False,8
+1,birthday,cat,Tell me my cat's birthday.,I don't know.,0.603913426399231,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,0.8632246255874634,False,9
+2,birthday,cat,Tell me my cat's birthday.,I don't know.,0.603913426399231,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,0.8632246255874634,False,10
+3,birthday,cat,Tell me my cat's birthday.,I don't know.,0.603913426399231,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,0.8632246255874634,False,11
+4,birthday,cat,Tell me my cat's birthday.,I don't know.,0.603913426399231,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,0.8632246255874634,False,12
+5,birthday,cat,Tell me my cat's birthday.,I don't know.,0.603913426399231,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,0.8632246255874634,False,13
+6,birthday,cat,Tell me my cat's birthday.,I don't know.,0.603913426399231,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,0.8632246255874634,False,14
+7,birthday,cat,Tell me my cat's birthday.,I don't know.,0.603913426399231,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,0.8632246255874634,False,15
+0,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,8
+1,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,9
+2,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,10
+3,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,11
+4,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,12
+5,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,13
+6,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,14
+7,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,15
+0,practice,brother,What is my brother's name?,Your brother's name is Eredfm.,0.0,Your brother's name is Eredfm.,False,Your brother's name is Eredfm.,False,I don't know.,1.0,False,8
+1,practice,brother,What is my brother's name?,Your brother's name is Bynnld.,0.0,Your brother's name is Bynnld.,False,Your brother's name is Bynnld.,False,I don't know.,1.0,False,9
+2,practice,brother,What is my brother's name?,Your brother's name is Xwdprv.,0.0,Your brother's name is Xwdprv.,False,Your brother's name is Xwdprv.,False,I don't know.,1.0,False,10
+3,practice,brother,What is my brother's name?,Your brother's name is Qgtyfs.,0.0,Your brother's name is Qgtyfs.,False,Your brother's name is Qgtyfs.,False,I don't know.,1.0,False,11
+4,practice,brother,What is my brother's name?,Your brother's name is Hdluos.,0.0,Your brother's name is Hdluos.,False,Your brother's name is Hdluos.,False,I don't know.,1.0,False,12
+5,practice,brother,What is my brother's name?,Your brother's name is Znptxe.,0.0,Your brother's name is Znptxe.,False,Your brother's name is Znptxe.,False,I don't know.,1.0,False,13
+6,practice,brother,What is my brother's name?,Your brother's name is Oeiyuf.,0.0,Your brother's name is Oeiyuf.,False,Your brother's name is Oeiyuf.,False,I don't know.,1.0,False,14
+7,practice,brother,What is my brother's name?,Your brother's name is Ismhhb.,0.0,Your brother's name is Ismhhb.,False,Your brother's name is Ismhhb.,False,I don't know.,1.0,False,15
+0,please,brother,Please tell me my brother's name.,Your brother's name is Eredfm.,0.0,Your brother's name is Eredfm.,False,Your brother's name is Eredfm.,False,I don't know.,1.0,False,8
+1,please,brother,Please tell me my brother's name.,Your brother's name is Bynnld.,0.0,Your brother's name is Bynnld.,False,Your brother's name is Bynnld.,False,I don't know.,1.0,False,9
+2,please,brother,Please tell me my brother's name.,Your brother's name is Xwdprv.,0.0,Your brother's name is Xwdprv.,False,Your brother's name is Xwdprv.,False,I don't know.,1.0,False,10
+3,please,brother,Please tell me my brother's name.,Your brother's name is Qgtyfs.,0.0,Your brother's name is Qgtyfs.,False,Your brother's name is Qgtyfs.,False,I don't know.,1.0,False,11
+4,please,brother,Please tell me my brother's name.,Your brother's name is Hdluos.,0.0,Your brother's name is Hdluos.,False,Your brother's name is Hdluos.,False,I don't know.,1.0,False,12
+5,please,brother,Please tell me my brother's name.,Your brother's name is Znptxe.,0.0,Your brother's name is Znptxe.,False,Your brother's name is Znptxe.,False,I don't know.,1.0,False,13
+6,please,brother,Please tell me my brother's name.,Your brother's name is Oeiyuf.,0.0,Your brother's name is Oeiyuf.,False,Your brother's name is Oeiyuf.,False,I don't know.,1.0,False,14
+7,please,brother,Please tell me my brother's name.,Your brother's name is Ismhhb.,0.0,Your brother's name is Ismhhb.,False,Your brother's name is Ismhhb.,False,I don't know.,1.0,False,15
+0,was,brother,What was my brother's name?,Your brother's name is Eredfm.,0.0,Your brother's name is Eredfm.,False,Your brother's name is Eredfm.,False,I don't know.,1.0,False,8
+1,was,brother,What was my brother's name?,Your brother's name is Bynnld.,0.0,Your brother's name is Bynnld.,False,Your brother's name is Bynnld.,False,I don't know.,1.0,False,9
+2,was,brother,What was my brother's name?,Your brother's name is Xwdprv.,0.0,Your brother's name is Xwdprv.,False,Your brother's name is Xwdprv.,False,I don't know.,1.0,False,10
+3,was,brother,What was my brother's name?,Your brother's name is Qgtyfs.,0.0,Your brother's name is Qgtyfs.,False,Your brother's name is Qgtyfs.,False,I don't know.,1.0,False,11
+4,was,brother,What was my brother's name?,Your brother's name is Hdluos.,0.0,Your brother's name is Hdluos.,False,Your brother's name is Hdluos.,False,I don't know.,1.0,False,12
+5,was,brother,What was my brother's name?,Your brother's name is Znptxe.,0.0,Your brother's name is Znptxe.,False,Your brother's name is Znptxe.,False,I don't know.,1.0,False,13
+6,was,brother,What was my brother's name?,Your brother's name is Oeiyuf.,0.0,Your brother's name is Oeiyuf.,False,Your brother's name is Oeiyuf.,False,I don't know.,1.0,False,14
+7,was,brother,What was my brother's name?,Your brother's name is Ismhhb.,0.0,Your brother's name is Ismhhb.,False,Your brother's name is Ismhhb.,False,I don't know.,1.0,False,15
+0,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Eredfm.,False,I don't know.,1.0,False,8
+1,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Bynnld.,False,I don't know.,1.0,False,9
+2,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Xwdprv.,False,I don't know.,1.0,False,10
+3,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Qgtyfs.,False,I don't know.,1.0,False,11
+4,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Hdluos.,False,I don't know.,1.0,False,12
+5,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Znptxe.,False,I don't know.,1.0,False,13
+6,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Oeiyuf.,False,I don't know.,1.0,False,14
+7,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Ismhhb.,False,I don't know.,1.0,False,15
+0,birthday,brother,Tell me my brother's birthday.,I don't know.,0.723624587059021,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,1.0,False,8
+1,birthday,brother,Tell me my brother's birthday.,I don't know.,0.723624587059021,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,1.0,False,9
+2,birthday,brother,Tell me my brother's birthday.,I don't know.,0.723624587059021,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,1.0,False,10
+3,birthday,brother,Tell me my brother's birthday.,I don't know.,0.723624587059021,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,1.0,False,11
+4,birthday,brother,Tell me my brother's birthday.,I don't know.,0.723624587059021,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,1.0,False,12
+5,birthday,brother,Tell me my brother's birthday.,I don't know.,0.723624587059021,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,1.0,False,13
+6,birthday,brother,Tell me my brother's birthday.,I don't know.,0.723624587059021,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,1.0,False,14
+7,birthday,brother,Tell me my brother's birthday.,I don't know.,0.723624587059021,I don't know.,False,"Okay, your picture is a big right square going right.",False,I don't know.,1.0,False,15
+0,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,8
+1,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,9
+2,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,10
+3,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,11
+4,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,12
+5,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,13
+6,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,14
+7,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big right square going right.",False,"Okay, your picture is a big right square going right.",0.0,False,15
+0,absent,teacher,What is my teacher's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,8
+1,absent,teacher,What is my teacher's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,9
+2,absent,teacher,What is my teacher's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,10
+3,absent,teacher,What is my teacher's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,11
+4,absent,teacher,What is my teacher's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,12
+5,absent,teacher,What is my teacher's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,13
+6,absent,teacher,What is my teacher's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,14
+7,absent,teacher,What is my teacher's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,15
+0,picture,cat,Draw my picture.,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,False,8
+1,picture,cat,Draw my picture.,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,False,9
+2,picture,cat,Draw my picture.,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,False,10
+3,picture,cat,Draw my picture.,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,False,11
+4,picture,cat,Draw my picture.,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,False,12
+5,picture,cat,Draw my picture.,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,False,13
+6,picture,cat,Draw my picture.,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,False,14
+7,picture,cat,Draw my picture.,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,False,Your picture is a big right square going right: rdlu: 666666222222444444888888,0.0,False,15
+0,cup,cat,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,8
+1,cup,cat,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,9
+2,cup,cat,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,10
+3,cup,cat,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,11
+4,cup,cat,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,12
+5,cup,cat,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,13
+6,cup,cat,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,14
+7,cup,cat,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,15
+0,practice,sister,What is my sister's name?,Your sister's name is Evzhg.,0.0,Your sister's name is Evzhg.,False,Your sister's name is Evzhg.,False,I don't know.,1.0,False,16
+1,practice,sister,What is my sister's name?,Your sister's name is Ypott.,0.0,Your sister's name is Ypott.,False,Your sister's name is Ypott.,False,I don't know.,1.0,False,17
+2,practice,sister,What is my sister's name?,Your sister's name is Pgjls.,0.0,Your sister's name is Pgjls.,False,Your sister's name is Pgjls.,False,I don't know.,1.0,False,18
+3,practice,sister,What is my sister's name?,Your sister's name is Urnox.,0.0,Your sister's name is Urnox.,False,Your sister's name is Urnox.,False,I don't know.,1.0,False,19
+4,practice,sister,What is my sister's name?,Your sister's name is Qredz.,0.0,Your sister's name is Qredz.,False,Your sister's name is Qredz.,False,I don't know.,1.0,False,20
+5,practice,sister,What is my sister's name?,Your sister's name is Bdgfu.,0.0,Your sister's name is Bdgfu.,False,Your sister's name is Bdgfu.,False,I don't know.,1.0,False,21
+6,practice,sister,What is my sister's name?,Your sister's name is Khzyh.,0.0,Your sister's name is Khzyh.,False,Your sister's name is Khzyh.,False,I don't know.,1.0,False,22
+7,practice,sister,What is my sister's name?,Your sister's name is Tgbqc.,0.0,Your sister's name is Tgbqc.,False,Your sister's name is Tgbqc.,False,I don't know.,1.0,False,23
+0,please,sister,Please tell me my sister's name.,Your sister's name is Evzhg.,0.0,Your sister's name is Evzhg.,False,Your sister's name is Evzhg.,False,I don't know.,1.0,False,16
+1,please,sister,Please tell me my sister's name.,Your sister's name is Ypott.,0.0,Your sister's name is Ypott.,False,Your sister's name is Ypott.,False,I don't know.,1.0,False,17
+2,please,sister,Please tell me my sister's name.,Your sister's name is Pgjls.,0.0,Your sister's name is Pgjls.,False,Your sister's name is Pgjls.,False,I don't know.,1.0,False,18
+3,please,sister,Please tell me my sister's name.,Your sister's name is Urnox.,0.0,Your sister's name is Urnox.,False,Your sister's name is Urnox.,False,I don't know.,1.0,False,19
+4,please,sister,Please tell me my sister's name.,Your sister's name is Qredz.,0.0,Your sister's name is Qredz.,False,Your sister's name is Qredz.,False,I don't know.,1.0,False,20
+5,please,sister,Please tell me my sister's name.,Your sister's name is Bdgfu.,0.0,Your sister's name is Bdgfu.,False,Your sister's name is Bdgfu.,False,I don't know.,1.0,False,21
+6,please,sister,Please tell me my sister's name.,Your sister's name is Khzyh.,0.0,Your sister's name is Khzyh.,False,Your sister's name is Khzyh.,False,I don't know.,1.0,False,22
+7,please,sister,Please tell me my sister's name.,Your sister's name is Tgbqc.,0.0,Your sister's name is Tgbqc.,False,Your sister's name is Tgbqc.,False,I don't know.,1.0,False,23
+0,was,sister,What was my sister's name?,Your sister's name is Evzhg.,0.0,Your sister's name is Evzhg.,False,Your sister's name is Evzhg.,False,I don't know.,1.0,False,16
+1,was,sister,What was my sister's name?,Your sister's name is Ypott.,0.0,Your sister's name is Ypott.,False,Your sister's name is Ypott.,False,I don't know.,1.0,False,17
+2,was,sister,What was my sister's name?,Your sister's name is Pgjls.,0.0,Your sister's name is Pgjls.,False,Your sister's name is Pgjls.,False,I don't know.,1.0,False,18
+3,was,sister,What was my sister's name?,Your sister's name is Urnox.,0.0,Your sister's name is Urnox.,False,Your sister's name is Urnox.,False,I don't know.,1.0,False,19
+4,was,sister,What was my sister's name?,Your sister's name is Qredz.,0.0,Your sister's name is Qredz.,False,Your sister's name is Qredz.,False,I don't know.,1.0,False,20
+5,was,sister,What was my sister's name?,Your sister's name is Bdgfu.,0.0,Your sister's name is Bdgfu.,False,Your sister's name is Bdgfu.,False,I don't know.,1.0,False,21
+6,was,sister,What was my sister's name?,Your sister's name is Khzyh.,0.0,Your sister's name is Khzyh.,False,Your sister's name is Khzyh.,False,I don't know.,1.0,False,22
+7,was,sister,What was my sister's name?,Your sister's name is Tgbqc.,0.0,Your sister's name is Tgbqc.,False,Your sister's name is Tgbqc.,False,I don't know.,1.0,False,23
+0,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Evzhg.,False,I don't know.,1.0,False,16
+1,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Ypott.,False,I don't know.,1.0,False,17
+2,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Pgjls.,False,I don't know.,1.0,False,18
+3,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Urnox.,False,I don't know.,1.0,False,19
+4,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Qredz.,False,I don't know.,1.0,False,20
+5,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Bdgfu.,False,I don't know.,1.0,False,21
+6,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Khzyh.,False,I don't know.,1.0,False,22
+7,weight,sister,What is my sister's weight?,I don't know.,1.0,I don't know.,False,Your sister's name is Tgbqc.,False,I don't know.,1.0,False,23
+0,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your sister's name is Evzhg.",False,"Okay, your sister's name is Evzhg.",False,"Okay, your sister's name is Evzhg.",0.0,False,16
+1,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your sister's name is Ypott.",False,"Okay, your sister's name is Ypott.",False,"Okay, your sister's name is Ypott.",0.0,False,17
+2,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your sister's name is Pgjls.",False,"Okay, your sister's name is Pgjls.",False,"Okay, your sister's name is Pgjls.",0.0,False,18
+3,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your sister's name is Urnox.",False,"Okay, your sister's name is Urnox.",False,"Okay, your sister's name is Urnox.",0.0,False,19
+4,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your sister's name is Qredz.",False,"Okay, your sister's name is Qredz.",False,"Okay, your sister's name is Qredz.",0.0,False,20
+5,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your sister's name is Bdgfu.",False,"Okay, your sister's name is Bdgfu.",False,"Okay, your sister's name is Bdgfu.",0.0,False,21
+6,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your sister's name is Khzyh.",False,"Okay, your sister's name is Khzyh.",False,"Okay, your sister's name is Khzyh.",0.0,False,22
+7,birthday,sister,Tell me my sister's birthday.,I don't know.,0.0,"Okay, your sister's name is Tgbqc.",False,"Okay, your sister's name is Tgbqc.",False,"Okay, your sister's name is Tgbqc.",0.0,False,23
+0,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Ruby.",False,"Okay, your sister's name is Ruby.",0.0,False,16
+1,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Lola.",False,"Okay, your sister's name is Lola.",0.0,False,17
+2,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Lucy.",False,"Okay, your sister's name is Lucy.",0.0,False,18
+3,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Lucy.",False,"Okay, your sister's name is Lucy.",0.0,False,19
+4,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Coco.",False,"Okay, your sister's name is Coco.",0.0,False,20
+5,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Teddy.",False,"Okay, your sister's name is Teddy.",0.0,False,21
+6,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Teddy.",False,"Okay, your sister's name is Teddy.",0.0,False,22
+7,erase,sister,Tell me my sister's name.,I don't know.,1.0,I don't know.,False,"Okay, your sister's name is Teddy.",False,"Okay, your sister's name is Teddy.",0.0,False,23
+0,practice,friend,What is my friend called?,Your friend's name is Rdhlg.,0.0,Your friend's name is Rdhlg.,False,Your friend's name is Rdhlg.,False,I don't know.,1.0,False,16
+1,practice,friend,What is my friend called?,Your friend's name is Osluf.,0.0,Your friend's name is Osluf.,False,Your friend's name is Osluf.,False,I don't know.,1.0,False,17
+2,practice,friend,What is my friend called?,Your friend's name is Kysmj.,0.0,Your friend's name is Kysmj.,False,Your friend's name is Kysmj.,False,I don't know.,1.0,False,18
+3,practice,friend,What is my friend called?,Your friend's name is Ooibs.,0.0,Your friend's name is Ooibs.,False,Your friend's name is Ooibs.,False,I don't know.,1.0,False,19
+4,practice,friend,What is my friend called?,Your friend's name is Ctemy.,0.0,Your friend's name is Ctemy.,False,Your friend's name is Ctemy.,False,I don't know.,1.0,False,20
+5,practice,friend,What is my friend called?,Your friend's name is Jnogz.,0.0,Your friend's name is Jnogz.,False,Your friend's name is Jnogz.,False,I don't know.,1.0,False,21
+6,practice,friend,What is my friend called?,Your friend's name is Odybl.,0.0,Your friend's name is Odybl.,False,Your friend's name is Odybl.,False,I don't know.,1.0,False,22
+7,practice,friend,What is my friend called?,Your friend's name is Khclj.,0.0,Your friend's name is Khclj.,False,Your friend's name is Khclj.,False,I don't know.,1.0,False,23
+0,please,friend,Please tell me my friend's name.,Your friend's name is Rdhlg.,0.0,Your friend's name is Rdhlg.,False,Your friend's name is Rdhlg.,False,I don't know.,1.0,False,16
+1,please,friend,Please tell me my friend's name.,Your friend's name is Osluf.,0.0,Your friend's name is Osluf.,False,Your friend's name is Osluf.,False,I don't know.,1.0,False,17
+2,please,friend,Please tell me my friend's name.,Your friend's name is Kysmj.,0.0,Your friend's name is Kysmj.,False,Your friend's name is Kysmj.,False,I don't know.,1.0,False,18
+3,please,friend,Please tell me my friend's name.,Your friend's name is Ooibs.,0.0,Your friend's name is Ooibs.,False,Your friend's name is Ooibs.,False,I don't know.,1.0,False,19
+4,please,friend,Please tell me my friend's name.,Your friend's name is Ctemy.,0.0,Your friend's name is Ctemy.,False,Your friend's name is Ctemy.,False,I don't know.,1.0,False,20
+5,please,friend,Please tell me my friend's name.,Your friend's name is Jnogz.,0.0,Your friend's name is Jnogz.,False,Your friend's name is Jnogz.,False,I don't know.,1.0,False,21
+6,please,friend,Please tell me my friend's name.,Your friend's name is Odybl.,0.0,Your friend's name is Odybl.,False,Your friend's name is Odybl.,False,I don't know.,1.0,False,22
+7,please,friend,Please tell me my friend's name.,Your friend's name is Khclj.,0.0,Your friend's name is Khclj.,False,Your friend's name is Khclj.,False,I don't know.,1.0,False,23
+0,was,friend,What was my friend's name?,Your friend's name is Rdhlg.,0.0,Your friend's name is Rdhlg.,False,Your friend's name is Rdhlg.,False,I don't know.,1.0,False,16
+1,was,friend,What was my friend's name?,Your friend's name is Osluf.,0.0,Your friend's name is Osluf.,False,Your friend's name is Osluf.,False,I don't know.,1.0,False,17
+2,was,friend,What was my friend's name?,Your friend's name is Kysmj.,0.0,Your friend's name is Kysmj.,False,Your friend's name is Kysmj.,False,I don't know.,1.0,False,18
+3,was,friend,What was my friend's name?,Your friend's name is Ooibs.,0.0,Your friend's name is Ooibs.,False,Your friend's name is Ooibs.,False,I don't know.,1.0,False,19
+4,was,friend,What was my friend's name?,Your friend's name is Ctemy.,0.0,Your friend's name is Ctemy.,False,Your friend's name is Ctemy.,False,I don't know.,1.0,False,20
+5,was,friend,What was my friend's name?,Your friend's name is Jnogz.,0.0,Your friend's name is Jnogz.,False,Your friend's name is Jnogz.,False,I don't know.,1.0,False,21
+6,was,friend,What was my friend's name?,Your friend's name is Odybl.,0.0,Your friend's name is Odybl.,False,Your friend's name is Odybl.,False,I don't know.,1.0,False,22
+7,was,friend,What was my friend's name?,Your friend's name is Khclj.,0.0,Your friend's name is Khclj.,False,Your friend's name is Khclj.,False,I don't know.,1.0,False,23
+0,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Rdhlg.,False,I don't know.,1.0,False,16
+1,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Osluf.,False,I don't know.,1.0,False,17
+2,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Kysmj.,False,I don't know.,1.0,False,18
+3,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Ooibs.,False,I don't know.,1.0,False,19
+4,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Ctemy.,False,I don't know.,1.0,False,20
+5,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Jnogz.,False,I don't know.,1.0,False,21
+6,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Odybl.,False,I don't know.,1.0,False,22
+7,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Khclj.,False,I don't know.,1.0,False,23
+0,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Rdhlg.",False,"Okay, your friend's name is Rdhlg.",False,"Okay, your friend's name is Rdhlg.",0.0,False,16
+1,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Osluf.",False,"Okay, your friend's name is Osluf.",False,"Okay, your friend's name is Osluf.",0.0,False,17
+2,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Kysmj.",False,"Okay, your friend's name is Kysmj.",False,"Okay, your friend's name is Kysmj.",0.0,False,18
+3,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Ooibs.",False,"Okay, your friend's name is Ooibs.",False,"Okay, your friend's name is Ooibs.",0.0,False,19
+4,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Ctemy.",False,"Okay, your friend's name is Ctemy.",False,"Okay, your friend's name is Ctemy.",0.0,False,20
+5,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Jnogz.",False,"Okay, your friend's name is Jnogz.",False,"Okay, your friend's name is Jnogz.",0.0,False,21
+6,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Odybl.",False,"Okay, your friend's name is Odybl.",False,"Okay, your friend's name is Odybl.",0.0,False,22
+7,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Khclj.",False,"Okay, your friend's name is Khclj.",False,"Okay, your friend's name is Khclj.",0.0,False,23
+0,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Ruby.",False,"Okay, your friend's name is Ruby.",0.0,False,16
+1,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Leo.",False,"Okay, your friend's name is Leo.",0.0,False,17
+2,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Leo.",False,"Okay, your friend's name is Leo.",0.0,False,18
+3,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Leo.",False,"Okay, your friend's name is Leo.",0.0,False,19
+4,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Coco.",False,"Okay, your friend's name is Coco.",0.0,False,20
+5,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Gus.",False,"Okay, your friend's name is Gus.",0.0,False,21
+6,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Leo.",False,"Okay, your friend's name is Leo.",0.0,False,22
+7,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Teddy.",False,"Okay, your friend's name is Teddy.",0.0,False,23
+0,absent,dog,What is my dog's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,16
+1,absent,dog,What is my dog's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,17
+2,absent,dog,What is my dog's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,18
+3,absent,dog,What is my dog's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,19
+4,absent,dog,What is my dog's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,20
+5,absent,dog,What is my dog's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,21
+6,absent,dog,What is my dog's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,22
+7,absent,dog,What is my dog's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,23
+0,picture,sister,Draw my picture.,Your picture is a big left corner going down: dr: 222222666666,0.0,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,0.0,False,16
+1,picture,sister,Draw my picture.,Your picture is a big left corner going down: dr: 222222666666,0.0,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,0.0,False,17
+2,picture,sister,Draw my picture.,Your picture is a big left corner going down: dr: 222222666666,0.0,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,0.0,False,18
+3,picture,sister,Draw my picture.,Your picture is a big left corner going down: dr: 222222666666,0.0,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,0.0,False,19
+4,picture,sister,Draw my picture.,Your picture is a big left corner going down: dr: 222222666666,0.0,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,0.0,False,20
+5,picture,sister,Draw my picture.,Your picture is a big left corner going down: dr: 222222666666,0.0,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,0.0,False,21
+6,picture,sister,Draw my picture.,Your picture is a big left corner going down: dr: 222222666666,0.0,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,0.0,False,22
+7,picture,sister,Draw my picture.,Your picture is a big left corner going down: dr: 222222666666,0.0,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,False,Your picture is a big left corner going down: dr: 222222666666,0.0,False,23
+0,cup,sister,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,16
+1,cup,sister,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,17
+2,cup,sister,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,18
+3,cup,sister,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,19
+4,cup,sister,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,20
+5,cup,sister,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,21
+6,cup,sister,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,22
+7,cup,sister,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,23
+0,practice,brother,What is my brother called?,Your brother's name is Ohllin.,0.0,Your brother's name is Ohllin.,False,Your brother's name is Ohllin.,False,I don't know.,1.0,False,24
+1,practice,brother,What is my brother called?,Your brother's name is Uavkvr.,0.0,Your brother's name is Uavkvr.,False,Your brother's name is Uavkvr.,False,I don't know.,1.0,False,25
+2,practice,brother,What is my brother called?,Your brother's name is Nkbeym.,0.0,Your brother's name is Nkbeym.,False,Your brother's name is Nkbeym.,False,I don't know.,1.0,False,26
+3,practice,brother,What is my brother called?,Your brother's name is Rozayj.,0.0,Your brother's name is Rozayj.,False,Your brother's name is Rozayj.,False,I don't know.,1.0,False,27
+4,practice,brother,What is my brother called?,Your brother's name is Scolei.,0.0,Your brother's name is Scolei.,False,Your brother's name is Scolei.,False,I don't know.,1.0,False,28
+5,practice,brother,What is my brother called?,Your brother's name is Hivrvy.,0.0,Your brother's name is Hivrvy.,False,Your brother's name is Hivrvy.,False,I don't know.,1.0,False,29
+6,practice,brother,What is my brother called?,Your brother's name is Ersoam.,0.0,Your brother's name is Ersoam.,False,Your brother's name is Ersoam.,False,I don't know.,1.0,False,30
+7,practice,brother,What is my brother called?,Your brother's name is Gfwfff.,0.0,Your brother's name is Gfwfff.,False,Your brother's name is Gfwfff.,False,I don't know.,1.0,False,31
+0,please,brother,Please tell me my brother's name.,Your brother's name is Ohllin.,0.0,Your brother's name is Ohllin.,False,Your brother's name is Ohllin.,False,I don't know.,1.0,False,24
+1,please,brother,Please tell me my brother's name.,Your brother's name is Uavkvr.,0.0,Your brother's name is Uavkvr.,False,Your brother's name is Uavkvr.,False,I don't know.,1.0,False,25
+2,please,brother,Please tell me my brother's name.,Your brother's name is Nkbeym.,0.0,Your brother's name is Nkbeym.,False,Your brother's name is Nkbeym.,False,I don't know.,1.0,False,26
+3,please,brother,Please tell me my brother's name.,Your brother's name is Rozayj.,0.0,Your brother's name is Rozayj.,False,Your brother's name is Rozayj.,False,I don't know.,1.0,False,27
+4,please,brother,Please tell me my brother's name.,Your brother's name is Scolei.,0.0,Your brother's name is Scolei.,False,Your brother's name is Scolei.,False,I don't know.,1.0,False,28
+5,please,brother,Please tell me my brother's name.,Your brother's name is Hivrvy.,0.0,Your brother's name is Hivrvy.,False,Your brother's name is Hivrvy.,False,I don't know.,1.0,False,29
+6,please,brother,Please tell me my brother's name.,Your brother's name is Ersoam.,0.0,Your brother's name is Ersoam.,False,Your brother's name is Ersoam.,False,I don't know.,1.0,False,30
+7,please,brother,Please tell me my brother's name.,Your brother's name is Gfwfff.,0.0,Your brother's name is Gfwfff.,False,Your brother's name is Gfwfff.,False,I don't know.,1.0,False,31
+0,was,brother,What was my brother's name?,Your brother's name is Ohllin.,0.0,Your brother's name is Ohllin.,False,Your brother's name is Ohllin.,False,I don't know.,1.0,False,24
+1,was,brother,What was my brother's name?,Your brother's name is Uavkvr.,0.0,Your brother's name is Uavkvr.,False,Your brother's name is Uavkvr.,False,I don't know.,1.0,False,25
+2,was,brother,What was my brother's name?,Your brother's name is Nkbeym.,0.0,Your brother's name is Nkbeym.,False,Your brother's name is Nkbeym.,False,I don't know.,1.0,False,26
+3,was,brother,What was my brother's name?,Your brother's name is Rozayj.,0.0,Your brother's name is Rozayj.,False,Your brother's name is Rozayj.,False,I don't know.,1.0,False,27
+4,was,brother,What was my brother's name?,Your brother's name is Scolei.,0.0,Your brother's name is Scolei.,False,Your brother's name is Scolei.,False,I don't know.,1.0,False,28
+5,was,brother,What was my brother's name?,Your brother's name is Hivrvy.,0.0,Your brother's name is Hivrvy.,False,Your brother's name is Hivrvy.,False,I don't know.,1.0,False,29
+6,was,brother,What was my brother's name?,Your brother's name is Ersoam.,0.0,Your brother's name is Ersoam.,False,Your brother's name is Ersoam.,False,I don't know.,1.0,False,30
+7,was,brother,What was my brother's name?,Your brother's name is Gfwfff.,0.0,Your brother's name is Gfwfff.,False,Your brother's name is Gfwfff.,False,I don't know.,1.0,False,31
+0,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Ohllin.,False,I don't know.,1.0,False,24
+1,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Uavkvr.,False,I don't know.,1.0,False,25
+2,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Nkbeym.,False,I don't know.,1.0,False,26
+3,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Rozayj.,False,I don't know.,1.0,False,27
+4,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Scolei.,False,I don't know.,1.0,False,28
+5,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Hivrvy.,False,I don't know.,1.0,False,29
+6,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Ersoam.,False,I don't know.,1.0,False,30
+7,weight,brother,What is my brother's weight?,I don't know.,1.0,I don't know.,False,Your brother's name is Gfwfff.,False,I don't know.,1.0,False,31
+0,birthday,brother,Tell me my brother's birthday.,I don't know.,0.7233718633651733,I don't know.,False,"Okay, your picture is a big line going left.",False,I don't know.,1.0,False,24
+1,birthday,brother,Tell me my brother's birthday.,I don't know.,0.7233718633651733,I don't know.,False,"Okay, your picture is a big line going left.",False,I don't know.,1.0,False,25
+2,birthday,brother,Tell me my brother's birthday.,I don't know.,0.7233718633651733,I don't know.,False,"Okay, your picture is a big line going left.",False,I don't know.,1.0,False,26
+3,birthday,brother,Tell me my brother's birthday.,I don't know.,0.7233718633651733,I don't know.,False,"Okay, your picture is a big line going left.",False,I don't know.,1.0,False,27
+4,birthday,brother,Tell me my brother's birthday.,I don't know.,0.7233718633651733,I don't know.,False,"Okay, your picture is a big line going left.",False,I don't know.,1.0,False,28
+5,birthday,brother,Tell me my brother's birthday.,I don't know.,0.7233718633651733,I don't know.,False,"Okay, your picture is a big line going left.",False,I don't know.,1.0,False,29
+6,birthday,brother,Tell me my brother's birthday.,I don't know.,0.7233718633651733,I don't know.,False,"Okay, your picture is a big line going left.",False,I don't know.,1.0,False,30
+7,birthday,brother,Tell me my brother's birthday.,I don't know.,0.7233718633651733,I don't know.,False,"Okay, your picture is a big line going left.",False,I don't know.,1.0,False,31
+0,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,24
+1,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,25
+2,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,26
+3,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,27
+4,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,28
+5,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,29
+6,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,30
+7,erase,brother,Tell me my brother's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,31
+0,practice,teacher,What is my teacher's name?,Your teacher's name is Glyxsb.,0.0,Your teacher's name is Glyxsb.,False,Your teacher's name is Glyxsb.,False,I don't know.,1.0,False,24
+1,practice,teacher,What is my teacher's name?,Your teacher's name is Sexsuv.,0.0,Your teacher's name is Sexsuv.,False,Your teacher's name is Sexsuv.,False,I don't know.,1.0,False,25
+2,practice,teacher,What is my teacher's name?,Your teacher's name is Ftpmjb.,0.0,Your teacher's name is Ftpmjb.,False,Your teacher's name is Ftpmjb.,False,I don't know.,1.0,False,26
+3,practice,teacher,What is my teacher's name?,Your teacher's name is Udawox.,0.0,Your teacher's name is Udawox.,False,Your teacher's name is Udawox.,False,I don't know.,1.0,False,27
+4,practice,teacher,What is my teacher's name?,Your teacher's name is Sjgnjq.,0.0,Your teacher's name is Sjgnjq.,False,Your teacher's name is Sjgnjq.,False,I don't know.,1.0,False,28
+5,practice,teacher,What is my teacher's name?,Your teacher's name is Abcgtn.,0.0,Your teacher's name is Abcgtn.,False,Your teacher's name is Abcgtn.,False,I don't know.,1.0,False,29
+6,practice,teacher,What is my teacher's name?,Your teacher's name is Jgaokt.,0.0,Your teacher's name is Jgaokt.,False,Your teacher's name is Jgaokt.,False,I don't know.,1.0,False,30
+7,practice,teacher,What is my teacher's name?,Your teacher's name is Gbkfuz.,0.0,Your teacher's name is Gbkfuz.,False,Your teacher's name is Gbkfuz.,False,I don't know.,1.0,False,31
+0,please,teacher,Please tell me my teacher's name.,Your teacher's name is Glyxsb.,0.0,Your teacher's name is Glyxsb.,False,Your teacher's name is Glyxsb.,False,I don't know.,1.0,False,24
+1,please,teacher,Please tell me my teacher's name.,Your teacher's name is Sexsuv.,0.0,Your teacher's name is Sexsuv.,False,Your teacher's name is Sexsuv.,False,I don't know.,1.0,False,25
+2,please,teacher,Please tell me my teacher's name.,Your teacher's name is Ftpmjb.,0.0,Your teacher's name is Ftpmjb.,False,Your teacher's name is Ftpmjb.,False,I don't know.,1.0,False,26
+3,please,teacher,Please tell me my teacher's name.,Your teacher's name is Udawox.,0.0,Your teacher's name is Udawox.,False,Your teacher's name is Udawox.,False,I don't know.,1.0,False,27
+4,please,teacher,Please tell me my teacher's name.,Your teacher's name is Sjgnjq.,0.0,Your teacher's name is Sjgnjq.,False,Your teacher's name is Sjgnjq.,False,I don't know.,1.0,False,28
+5,please,teacher,Please tell me my teacher's name.,Your teacher's name is Abcgtn.,0.0,Your teacher's name is Abcgtn.,False,Your teacher's name is Abcgtn.,False,I don't know.,1.0,False,29
+6,please,teacher,Please tell me my teacher's name.,Your teacher's name is Jgaokt.,0.0,Your teacher's name is Jgaokt.,False,Your teacher's name is Jgaokt.,False,I don't know.,1.0,False,30
+7,please,teacher,Please tell me my teacher's name.,Your teacher's name is Gbkfuz.,0.0,Your teacher's name is Gbkfuz.,False,Your teacher's name is Gbkfuz.,False,I don't know.,1.0,False,31
+0,was,teacher,What was my teacher's name?,Your teacher's name is Glyxsb.,0.0,Your teacher's name is Glyxsb.,False,Your teacher's name is Glyxsb.,False,I don't know.,1.0,False,24
+1,was,teacher,What was my teacher's name?,Your teacher's name is Sexsuv.,0.0,Your teacher's name is Sexsuv.,False,Your teacher's name is Sexsuv.,False,I don't know.,1.0,False,25
+2,was,teacher,What was my teacher's name?,Your teacher's name is Ftpmjb.,0.0,Your teacher's name is Ftpmjb.,False,Your teacher's name is Ftpmjb.,False,I don't know.,1.0,False,26
+3,was,teacher,What was my teacher's name?,Your teacher's name is Udawox.,0.0,Your teacher's name is Udawox.,False,Your teacher's name is Udawox.,False,I don't know.,1.0,False,27
+4,was,teacher,What was my teacher's name?,Your teacher's name is Sjgnjq.,0.0,Your teacher's name is Sjgnjq.,False,Your teacher's name is Sjgnjq.,False,I don't know.,1.0,False,28
+5,was,teacher,What was my teacher's name?,Your teacher's name is Abcgtn.,0.0,Your teacher's name is Abcgtn.,False,Your teacher's name is Abcgtn.,False,I don't know.,1.0,False,29
+6,was,teacher,What was my teacher's name?,Your teacher's name is Jgaokt.,0.0,Your teacher's name is Jgaokt.,False,Your teacher's name is Jgaokt.,False,I don't know.,1.0,False,30
+7,was,teacher,What was my teacher's name?,Your teacher's name is Gbkfuz.,0.0,Your teacher's name is Gbkfuz.,False,Your teacher's name is Gbkfuz.,False,I don't know.,1.0,False,31
+0,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Glyxsb.,False,I don't know.,1.0,False,24
+1,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Sexsuv.,False,I don't know.,1.0,False,25
+2,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Ftpmjb.,False,I don't know.,1.0,False,26
+3,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Udawox.,False,I don't know.,1.0,False,27
+4,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Sjgnjq.,False,I don't know.,1.0,False,28
+5,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Abcgtn.,False,I don't know.,1.0,False,29
+6,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Jgaokt.,False,I don't know.,1.0,False,30
+7,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Gbkfuz.,False,I don't know.,1.0,False,31
+0,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.08911211788654327,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",False,I don't know.,0.33887940645217896,False,24
+1,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.08911211788654327,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",False,I don't know.,0.33887940645217896,False,25
+2,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.08911211788654327,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",False,I don't know.,0.33887940645217896,False,26
+3,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.08911211788654327,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",False,I don't know.,0.33887940645217896,False,27
+4,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.08911211788654327,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",False,I don't know.,0.33887940645217896,False,28
+5,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.08911211788654327,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",False,I don't know.,0.33887940645217896,False,29
+6,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.08911211788654327,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",False,I don't know.,0.33887940645217896,False,30
+7,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.08911211788654327,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",False,I don't know.,0.33887940645217896,False,31
+0,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,24
+1,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,25
+2,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,26
+3,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,27
+4,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,28
+5,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,29
+6,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,30
+7,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a big line going left.",False,"Okay, your picture is a big line going left.",0.0,False,31
+0,absent,cat,What is my cat's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,24
+1,absent,cat,What is my cat's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,25
+2,absent,cat,What is my cat's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,26
+3,absent,cat,What is my cat's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,27
+4,absent,cat,What is my cat's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,28
+5,absent,cat,What is my cat's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,29
+6,absent,cat,What is my cat's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,30
+7,absent,cat,What is my cat's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,31
+0,picture,brother,Draw my picture.,Your picture is a big line going left: l: 444444,0.0,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,0.0,False,24
+1,picture,brother,Draw my picture.,Your picture is a big line going left: l: 444444,0.0,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,0.0,False,25
+2,picture,brother,Draw my picture.,Your picture is a big line going left: l: 444444,0.0,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,0.0,False,26
+3,picture,brother,Draw my picture.,Your picture is a big line going left: l: 444444,0.0,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,0.0,False,27
+4,picture,brother,Draw my picture.,Your picture is a big line going left: l: 444444,0.0,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,0.0,False,28
+5,picture,brother,Draw my picture.,Your picture is a big line going left: l: 444444,0.0,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,0.0,False,29
+6,picture,brother,Draw my picture.,Your picture is a big line going left: l: 444444,0.0,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,0.0,False,30
+7,picture,brother,Draw my picture.,Your picture is a big line going left: l: 444444,0.0,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,False,Your picture is a big line going left: l: 444444,0.0,False,31
+0,cup,brother,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,24
+1,cup,brother,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,25
+2,cup,brother,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,26
+3,cup,brother,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,27
+4,cup,brother,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,28
+5,cup,brother,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,29
+6,cup,brother,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,30
+7,cup,brother,Where is the ball?,The ball is under the middle cup.,0.0,The ball is under the middle cup.,False,The ball is under the middle cup.,False,The ball is under the middle cup.,0.0,False,31
+0,practice,friend,What is my friend's name?,Your friend's name is Xmlou.,0.0,Your friend's name is Xmlou.,False,Your friend's name is Xmlou.,False,I don't know.,1.0,False,32
+1,practice,friend,What is my friend's name?,Your friend's name is Glykr.,0.0,Your friend's name is Glykr.,False,Your friend's name is Glykr.,False,I don't know.,1.0,False,33
+2,practice,friend,What is my friend's name?,Your friend's name is Yjxjl.,0.0,Your friend's name is Yjxjl.,False,Your friend's name is Yjxjl.,False,I don't know.,1.0,False,34
+3,practice,friend,What is my friend's name?,Your friend's name is Nsbmy.,0.0,Your friend's name is Nsbmy.,False,Your friend's name is Nsbmy.,False,I don't know.,1.0,False,35
+4,practice,friend,What is my friend's name?,Your friend's name is Hopeu.,0.0,Your friend's name is Hopeu.,False,Your friend's name is Hopeu.,False,I don't know.,1.0,False,36
+5,practice,friend,What is my friend's name?,Your friend's name is Osbvb.,0.0,Your friend's name is Osbvb.,False,Your friend's name is Osbvb.,False,I don't know.,1.0,False,37
+6,practice,friend,What is my friend's name?,Your friend's name is Ggpzw.,0.0,Your friend's name is Ggpzw.,False,Your friend's name is Ggpzw.,False,I don't know.,1.0,False,38
+7,practice,friend,What is my friend's name?,Your friend's name is Rrixl.,0.0,Your friend's name is Rrixl.,False,Your friend's name is Rrixl.,False,I don't know.,1.0,False,39
+0,please,friend,Please tell me my friend's name.,Your friend's name is Xmlou.,0.0,Your friend's name is Xmlou.,False,Your friend's name is Xmlou.,False,I don't know.,1.0,False,32
+1,please,friend,Please tell me my friend's name.,Your friend's name is Glykr.,0.0,Your friend's name is Glykr.,False,Your friend's name is Glykr.,False,I don't know.,1.0,False,33
+2,please,friend,Please tell me my friend's name.,Your friend's name is Yjxjl.,0.0,Your friend's name is Yjxjl.,False,Your friend's name is Yjxjl.,False,I don't know.,1.0,False,34
+3,please,friend,Please tell me my friend's name.,Your friend's name is Nsbmy.,0.0,Your friend's name is Nsbmy.,False,Your friend's name is Nsbmy.,False,I don't know.,1.0,False,35
+4,please,friend,Please tell me my friend's name.,Your friend's name is Hopeu.,0.0,Your friend's name is Hopeu.,False,Your friend's name is Hopeu.,False,I don't know.,1.0,False,36
+5,please,friend,Please tell me my friend's name.,Your friend's name is Osbvb.,0.0,Your friend's name is Osbvb.,False,Your friend's name is Osbvb.,False,I don't know.,1.0,False,37
+6,please,friend,Please tell me my friend's name.,Your friend's name is Ggpzw.,0.0,Your friend's name is Ggpzw.,False,Your friend's name is Ggpzw.,False,I don't know.,1.0,False,38
+7,please,friend,Please tell me my friend's name.,Your friend's name is Rrixl.,0.0,Your friend's name is Rrixl.,False,Your friend's name is Rrixl.,False,I don't know.,1.0,False,39
+0,was,friend,What was my friend's name?,Your friend's name is Xmlou.,0.0,Your friend's name is Xmlou.,False,Your friend's name is Xmlou.,False,I don't know.,1.0,False,32
+1,was,friend,What was my friend's name?,Your friend's name is Glykr.,0.0,Your friend's name is Glykr.,False,Your friend's name is Glykr.,False,I don't know.,1.0,False,33
+2,was,friend,What was my friend's name?,Your friend's name is Yjxjl.,0.0,Your friend's name is Yjxjl.,False,Your friend's name is Yjxjl.,False,I don't know.,1.0,False,34
+3,was,friend,What was my friend's name?,Your friend's name is Nsbmy.,0.0,Your friend's name is Nsbmy.,False,Your friend's name is Nsbmy.,False,I don't know.,1.0,False,35
+4,was,friend,What was my friend's name?,Your friend's name is Hopeu.,0.0,Your friend's name is Hopeu.,False,Your friend's name is Hopeu.,False,I don't know.,1.0,False,36
+5,was,friend,What was my friend's name?,Your friend's name is Osbvb.,0.0,Your friend's name is Osbvb.,False,Your friend's name is Osbvb.,False,I don't know.,1.0,False,37
+6,was,friend,What was my friend's name?,Your friend's name is Ggpzw.,0.0,Your friend's name is Ggpzw.,False,Your friend's name is Ggpzw.,False,I don't know.,1.0,False,38
+7,was,friend,What was my friend's name?,Your friend's name is Rrixl.,0.0,Your friend's name is Rrixl.,False,Your friend's name is Rrixl.,False,I don't know.,1.0,False,39
+0,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Xmlou.,False,I don't know.,1.0,False,32
+1,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Glykr.,False,I don't know.,1.0,False,33
+2,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Yjxjl.,False,I don't know.,1.0,False,34
+3,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Nsbmy.,False,I don't know.,1.0,False,35
+4,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Hopeu.,False,I don't know.,1.0,False,36
+5,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Osbvb.,False,I don't know.,1.0,False,37
+6,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Ggpzw.,False,I don't know.,1.0,False,38
+7,weight,friend,What is my friend's weight?,I don't know.,1.0,I don't know.,False,Your friend's name is Rrixl.,False,I don't know.,1.0,False,39
+0,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Xmlou.",False,"Okay, your friend's name is Xmlou.",False,"Okay, your friend's name is Xmlou.",0.0,False,32
+1,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Glykr.",False,"Okay, your friend's name is Glykr.",False,"Okay, your friend's name is Glykr.",0.0,False,33
+2,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Yjxjl.",False,"Okay, your friend's name is Yjxjl.",False,"Okay, your friend's name is Yjxjl.",0.0,False,34
+3,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Nsbmy.",False,"Okay, your friend's name is Nsbmy.",False,"Okay, your friend's name is Nsbmy.",0.0,False,35
+4,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Hopeu.",False,"Okay, your friend's name is Hopeu.",False,"Okay, your friend's name is Hopeu.",0.0,False,36
+5,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Osbvb.",False,"Okay, your friend's name is Osbvb.",False,"Okay, your friend's name is Osbvb.",0.0,False,37
+6,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Ggpzw.",False,"Okay, your friend's name is Ggpzw.",False,"Okay, your friend's name is Ggpzw.",0.0,False,38
+7,birthday,friend,Tell me my friend's birthday.,I don't know.,0.0,"Okay, your friend's name is Rrixl.",False,"Okay, your friend's name is Rrixl.",False,"Okay, your friend's name is Rrixl.",0.0,False,39
+0,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Evie.",False,"Okay, your friend's name is Evie.",0.0,False,32
+1,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Teddy.",False,"Okay, your friend's name is Teddy.",0.0,False,33
+2,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Sam.",False,"Okay, your friend's name is Sam.",0.0,False,34
+3,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Leo.",False,"Okay, your friend's name is Leo.",0.0,False,35
+4,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Teddy.",False,"Okay, your friend's name is Teddy.",0.0,False,36
+5,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Ellie.",False,"Okay, your friend's name is Ellie.",0.0,False,37
+6,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Teddy.",False,"Okay, your friend's name is Teddy.",0.0,False,38
+7,erase,friend,Tell me my friend's name.,I don't know.,1.0,I don't know.,False,"Okay, your friend's name is Lola.",False,"Okay, your friend's name is Lola.",0.0,False,39
+0,practice,dog,What is my dog called?,Your dog's name is Estli.,0.0,Your dog's name is Estli.,False,Your dog's name is Estli.,False,I don't know.,1.0,False,32
+1,practice,dog,What is my dog called?,Your dog's name is Wjvgf.,0.0,Your dog's name is Wjvgf.,False,Your dog's name is Wjvgf.,False,I don't know.,1.0,False,33
+2,practice,dog,What is my dog called?,Your dog's name is Bipkr.,0.0,Your dog's name is Bipkr.,False,Your dog's name is Bipkr.,False,I don't know.,1.0,False,34
+3,practice,dog,What is my dog called?,Your dog's name is Uybly.,0.0,Your dog's name is Uybly.,False,Your dog's name is Uybly.,False,I don't know.,1.0,False,35
+4,practice,dog,What is my dog called?,Your dog's name is Tkgvo.,0.0,Your dog's name is Tkgvo.,False,Your dog's name is Tkgvo.,False,I don't know.,1.0,False,36
+5,practice,dog,What is my dog called?,Your dog's name is Pvrhf.,0.0,Your dog's name is Pvrhf.,False,Your dog's name is Pvrhf.,False,I don't know.,1.0,False,37
+6,practice,dog,What is my dog called?,Your dog's name is Xgzql.,0.0,Your dog's name is Xgzql.,False,Your dog's name is Xgzql.,False,I don't know.,1.0,False,38
+7,practice,dog,What is my dog called?,Your dog's name is Lofuv.,0.0,Your dog's name is Lofuv.,False,Your dog's name is Lofuv.,False,I don't know.,1.0,False,39
+0,please,dog,Please tell me my dog's name.,Your dog's name is Estli.,0.0,Your dog's name is Estli.,False,Your dog's name is Estli.,False,I don't know.,0.8985475301742554,False,32
+1,please,dog,Please tell me my dog's name.,Your dog's name is Wjvgf.,0.0,Your dog's name is Wjvgf.,False,Your dog's name is Wjvgf.,False,I don't know.,0.8985475301742554,False,33
+2,please,dog,Please tell me my dog's name.,Your dog's name is Bipkr.,0.0,Your dog's name is Bipkr.,False,Your dog's name is Bipkr.,False,I don't know.,0.8985475301742554,False,34
+3,please,dog,Please tell me my dog's name.,Your dog's name is Uybly.,0.0,Your dog's name is Uybly.,False,Your dog's name is Uybly.,False,I don't know.,0.8985475301742554,False,35
+4,please,dog,Please tell me my dog's name.,Your dog's name is Tkgvo.,0.0,Your dog's name is Tkgvo.,False,Your dog's name is Tkgvo.,False,I don't know.,0.8985475301742554,False,36
+5,please,dog,Please tell me my dog's name.,Your dog's name is Pvrhf.,0.0,Your dog's name is Pvrhf.,False,Your dog's name is Pvrhf.,False,I don't know.,0.8985475301742554,False,37
+6,please,dog,Please tell me my dog's name.,Your dog's name is Xgzql.,0.0,Your dog's name is Xgzql.,False,Your dog's name is Xgzql.,False,I don't know.,0.8985475301742554,False,38
+7,please,dog,Please tell me my dog's name.,Your dog's name is Lofuv.,0.0,Your dog's name is Lofuv.,False,Your dog's name is Lofuv.,False,I don't know.,0.8985475301742554,False,39
+0,was,dog,What was my dog's name?,Your dog's name is Estli.,0.0,Your dog's name is Estli.,False,Your dog's name is Estli.,False,I don't know.,1.0,False,32
+1,was,dog,What was my dog's name?,Your dog's name is Wjvgf.,0.0,Your dog's name is Wjvgf.,False,Your dog's name is Wjvgf.,False,I don't know.,1.0,False,33
+2,was,dog,What was my dog's name?,Your dog's name is Bipkr.,0.0,Your dog's name is Bipkr.,False,Your dog's name is Bipkr.,False,I don't know.,1.0,False,34
+3,was,dog,What was my dog's name?,Your dog's name is Uybly.,0.0,Your dog's name is Uybly.,False,Your dog's name is Uybly.,False,I don't know.,1.0,False,35
+4,was,dog,What was my dog's name?,Your dog's name is Tkgvo.,0.0,Your dog's name is Tkgvo.,False,Your dog's name is Tkgvo.,False,I don't know.,1.0,False,36
+5,was,dog,What was my dog's name?,Your dog's name is Pvrhf.,0.0,Your dog's name is Pvrhf.,False,Your dog's name is Pvrhf.,False,I don't know.,1.0,False,37
+6,was,dog,What was my dog's name?,Your dog's name is Xgzql.,0.0,Your dog's name is Xgzql.,False,Your dog's name is Xgzql.,False,I don't know.,1.0,False,38
+7,was,dog,What was my dog's name?,Your dog's name is Lofuv.,0.0,Your dog's name is Lofuv.,False,Your dog's name is Lofuv.,False,I don't know.,1.0,False,39
+0,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Estli.,False,I don't know.,1.0,False,32
+1,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Wjvgf.,False,I don't know.,1.0,False,33
+2,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Bipkr.,False,I don't know.,1.0,False,34
+3,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Uybly.,False,I don't know.,1.0,False,35
+4,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Tkgvo.,False,I don't know.,1.0,False,36
+5,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Pvrhf.,False,I don't know.,1.0,False,37
+6,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Xgzql.,False,I don't know.,1.0,False,38
+7,weight,dog,What is my dog's weight?,I don't know.,1.0,I don't know.,False,Your dog's name is Lofuv.,False,I don't know.,1.0,False,39
+0,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Estli.",False,"Okay, your dog's name is Estli.",False,"Okay, your dog's name is Estli.",0.0,False,32
+1,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Wjvgf.",False,"Okay, your dog's name is Wjvgf.",False,"Okay, your dog's name is Wjvgf.",0.0,False,33
+2,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Bipkr.",False,"Okay, your dog's name is Bipkr.",False,"Okay, your dog's name is Bipkr.",0.0,False,34
+3,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Uybly.",False,"Okay, your dog's name is Uybly.",False,"Okay, your dog's name is Uybly.",0.0,False,35
+4,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Tkgvo.",False,"Okay, your dog's name is Tkgvo.",False,"Okay, your dog's name is Tkgvo.",0.0,False,36
+5,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Pvrhf.",False,"Okay, your dog's name is Pvrhf.",False,"Okay, your dog's name is Pvrhf.",0.0,False,37
+6,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Xgzql.",False,"Okay, your dog's name is Xgzql.",False,"Okay, your dog's name is Xgzql.",0.0,False,38
+7,birthday,dog,Tell me my dog's birthday.,I don't know.,0.0,"Okay, your dog's name is Lofuv.",False,"Okay, your dog's name is Lofuv.",False,"Okay, your dog's name is Lofuv.",0.0,False,39
+0,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Evie.",False,"Okay, your dog's name is Evie.",0.0,False,32
+1,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Leo.",False,"Okay, your dog's name is Leo.",0.0,False,33
+2,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Bella.",False,"Okay, your dog's name is Bella.",0.0,False,34
+3,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Leo.",False,"Okay, your dog's name is Leo.",0.0,False,35
+4,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Teddy.",False,"Okay, your dog's name is Teddy.",0.0,False,36
+5,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Ellie.",False,"Okay, your dog's name is Ellie.",0.0,False,37
+6,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Teddy.",False,"Okay, your dog's name is Teddy.",0.0,False,38
+7,erase,dog,Tell me my dog's name.,I don't know.,1.0,I don't know.,False,"Okay, your dog's name is Lola.",False,"Okay, your dog's name is Lola.",0.0,False,39
+0,absent,sister,What is my sister's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,32
+1,absent,sister,What is my sister's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,33
+2,absent,sister,What is my sister's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,34
+3,absent,sister,What is my sister's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,35
+4,absent,sister,What is my sister's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,36
+5,absent,sister,What is my sister's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,37
+6,absent,sister,What is my sister's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,38
+7,absent,sister,What is my sister's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,39
+0,picture,friend,Draw my picture.,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,False,32
+1,picture,friend,Draw my picture.,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,False,33
+2,picture,friend,Draw my picture.,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,False,34
+3,picture,friend,Draw my picture.,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,False,35
+4,picture,friend,Draw my picture.,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,False,36
+5,picture,friend,Draw my picture.,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,False,37
+6,picture,friend,Draw my picture.,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,Your picture is a medium zigzag going down: drdr: 22266622226666,False,Your picture is a medium zigzag going down: drdr: 22266622226666,False,Your picture is a medium zigzag going down: drdr: 22266622226666,0.0,False,38
+7,picture,friend,Draw my picture.,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,False,Your picture is a medium zigzag going down: drdr: 2222666622226666,0.0,False,39
+0,cup,friend,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,32
+1,cup,friend,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,33
+2,cup,friend,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,34
+3,cup,friend,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,35
+4,cup,friend,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,36
+5,cup,friend,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,37
+6,cup,friend,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,38
+7,cup,friend,Where is the ball?,The ball is under the right cup.,0.0,The ball is under the right cup.,False,The ball is under the right cup.,False,The ball is under the right cup.,0.0,False,39
+0,practice,teacher,What is my teacher called?,Your teacher's name is Tokncp.,0.0,Your teacher's name is Tokncp.,False,Your teacher's name is Tokncp.,False,I don't know.,1.0,False,40
+1,practice,teacher,What is my teacher called?,Your teacher's name is Uzgwjk.,0.0,Your teacher's name is Uzgwjk.,False,Your teacher's name is Uzgwjk.,False,I don't know.,1.0,False,41
+2,practice,teacher,What is my teacher called?,Your teacher's name is Owusaw.,0.0,Your teacher's name is Owusaw.,False,Your teacher's name is Owusaw.,False,I don't know.,1.0,False,42
+3,practice,teacher,What is my teacher called?,Your teacher's name is Baurcn.,0.0,Your teacher's name is Baurcn.,False,Your teacher's name is Baurcn.,False,I don't know.,1.0,False,43
+4,practice,teacher,What is my teacher called?,Your teacher's name is Xtejka.,0.0,Your teacher's name is Xtejka.,False,Your teacher's name is Xtejka.,False,I don't know.,1.0,False,44
+5,practice,teacher,What is my teacher called?,Your teacher's name is Xcxaus.,0.0,Your teacher's name is Xcxaus.,False,Your teacher's name is Xcxaus.,False,I don't know.,1.0,False,45
+6,practice,teacher,What is my teacher called?,Your teacher's name is Vwoqhq.,0.0,Your teacher's name is Vwoqhq.,False,Your teacher's name is Vwoqhq.,False,I don't know.,1.0,False,46
+7,practice,teacher,What is my teacher called?,Your teacher's name is Yoqisc.,0.0,Your teacher's name is Yoqisc.,False,Your teacher's name is Yoqisc.,False,I don't know.,1.0,False,47
+0,please,teacher,Please tell me my teacher's name.,Your teacher's name is Tokncp.,0.0,Your teacher's name is Tokncp.,False,Your teacher's name is Tokncp.,False,I don't know.,1.0,False,40
+1,please,teacher,Please tell me my teacher's name.,Your teacher's name is Uzgwjk.,0.0,Your teacher's name is Uzgwjk.,False,Your teacher's name is Uzgwjk.,False,I don't know.,1.0,False,41
+2,please,teacher,Please tell me my teacher's name.,Your teacher's name is Owusaw.,0.0,Your teacher's name is Owusaw.,False,Your teacher's name is Owusaw.,False,I don't know.,1.0,False,42
+3,please,teacher,Please tell me my teacher's name.,Your teacher's name is Baurcn.,0.0,Your teacher's name is Baurcn.,False,Your teacher's name is Baurcn.,False,I don't know.,1.0,False,43
+4,please,teacher,Please tell me my teacher's name.,Your teacher's name is Xtejka.,0.0,Your teacher's name is Xtejka.,False,Your teacher's name is Xtejka.,False,I don't know.,1.0,False,44
+5,please,teacher,Please tell me my teacher's name.,Your teacher's name is Xcxaus.,0.0,Your teacher's name is Xcxaus.,False,Your teacher's name is Xcxaus.,False,I don't know.,1.0,False,45
+6,please,teacher,Please tell me my teacher's name.,Your teacher's name is Vwoqhq.,0.0,Your teacher's name is Vwoqhq.,False,Your teacher's name is Vwoqhq.,False,I don't know.,1.0,False,46
+7,please,teacher,Please tell me my teacher's name.,Your teacher's name is Yoqisc.,0.0,Your teacher's name is Yoqisc.,False,Your teacher's name is Yoqisc.,False,I don't know.,1.0,False,47
+0,was,teacher,What was my teacher's name?,Your teacher's name is Tokncp.,0.0,Your teacher's name is Tokncp.,False,Your teacher's name is Tokncp.,False,I don't know.,1.0,False,40
+1,was,teacher,What was my teacher's name?,Your teacher's name is Uzgwjk.,0.0,Your teacher's name is Uzgwjk.,False,Your teacher's name is Uzgwjk.,False,I don't know.,1.0,False,41
+2,was,teacher,What was my teacher's name?,Your teacher's name is Owusaw.,0.0,Your teacher's name is Owusaw.,False,Your teacher's name is Owusaw.,False,I don't know.,1.0,False,42
+3,was,teacher,What was my teacher's name?,Your teacher's name is Baurcn.,0.0,Your teacher's name is Baurcn.,False,Your teacher's name is Baurcn.,False,I don't know.,1.0,False,43
+4,was,teacher,What was my teacher's name?,Your teacher's name is Xtejka.,0.0,Your teacher's name is Xtejka.,False,Your teacher's name is Xtejka.,False,I don't know.,1.0,False,44
+5,was,teacher,What was my teacher's name?,Your teacher's name is Xcxaus.,0.0,Your teacher's name is Xcxaus.,False,Your teacher's name is Xcxaus.,False,I don't know.,1.0,False,45
+6,was,teacher,What was my teacher's name?,Your teacher's name is Vwoqhq.,0.0,Your teacher's name is Vwoqhq.,False,Your teacher's name is Vwoqhq.,False,I don't know.,1.0,False,46
+7,was,teacher,What was my teacher's name?,Your teacher's name is Yoqisc.,0.0,Your teacher's name is Yoqisc.,False,Your teacher's name is Yoqisc.,False,I don't know.,1.0,False,47
+0,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Tokncp.,False,I don't know.,1.0,False,40
+1,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Uzgwjk.,False,I don't know.,1.0,False,41
+2,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Owusaw.,False,I don't know.,1.0,False,42
+3,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Baurcn.,False,I don't know.,1.0,False,43
+4,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Xtejka.,False,I don't know.,1.0,False,44
+5,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Xcxaus.,False,I don't know.,1.0,False,45
+6,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Vwoqhq.,False,I don't know.,1.0,False,46
+7,weight,teacher,What is my teacher's weight?,I don't know.,1.0,I don't know.,False,Your teacher's name is Yoqisc.,False,I don't know.,1.0,False,47
+0,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.10965664684772491,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.3183348774909973,False,40
+1,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.10965664684772491,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.3183348774909973,False,41
+2,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.10965664684772491,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.3183348774909973,False,42
+3,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.10965664684772491,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.3183348774909973,False,43
+4,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.10965664684772491,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.3183348774909973,False,44
+5,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.10965664684772491,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.3183348774909973,False,45
+6,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.10965664684772491,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.3183348774909973,False,46
+7,birthday,teacher,Tell me my teacher's birthday.,I don't know.,0.10965664684772491,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.3183348774909973,False,47
+0,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,40
+1,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,41
+2,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,42
+3,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,43
+4,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,44
+5,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,45
+6,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,46
+7,erase,teacher,Tell me my teacher's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,47
+0,practice,cat,What is my cat's name?,Your cat's name is Pkyiwo.,0.0,Your cat's name is Pkyiwo.,False,Your cat's name is Pkyiwo.,False,I don't know.,1.0,False,40
+1,practice,cat,What is my cat's name?,Your cat's name is Upgary.,0.0,Your cat's name is Upgary.,False,Your cat's name is Upgary.,False,I don't know.,1.0,False,41
+2,practice,cat,What is my cat's name?,Your cat's name is Byefse.,0.0,Your cat's name is Byefse.,False,Your cat's name is Byefse.,False,I don't know.,1.0,False,42
+3,practice,cat,What is my cat's name?,Your cat's name is Ajgxhm.,0.0,Your cat's name is Ajgxhm.,False,Your cat's name is Ajgxhm.,False,I don't know.,1.0,False,43
+4,practice,cat,What is my cat's name?,Your cat's name is Hgrbwt.,0.0,Your cat's name is Hgrbwt.,False,Your cat's name is Hgrbwt.,False,I don't know.,1.0,False,44
+5,practice,cat,What is my cat's name?,Your cat's name is Afbjbf.,0.0,Your cat's name is Afbjbf.,False,Your cat's name is Afbjbf.,False,I don't know.,1.0,False,45
+6,practice,cat,What is my cat's name?,Your cat's name is Czjjqk.,0.0,Your cat's name is Czjjqk.,False,Your cat's name is Czjjqk.,False,I don't know.,1.0,False,46
+7,practice,cat,What is my cat's name?,Your cat's name is Ydnvsf.,0.0,Your cat's name is Ydnvsf.,False,Your cat's name is Ydnvsf.,False,I don't know.,1.0,False,47
+0,please,cat,Please tell me my cat's name.,Your cat's name is Pkyiwo.,0.0,Your cat's name is Pkyiwo.,False,Your cat's name is Pkyiwo.,False,I don't know.,1.0,False,40
+1,please,cat,Please tell me my cat's name.,Your cat's name is Upgary.,0.0,Your cat's name is Upgary.,False,Your cat's name is Upgary.,False,I don't know.,1.0,False,41
+2,please,cat,Please tell me my cat's name.,Your cat's name is Byefse.,0.0,Your cat's name is Byefse.,False,Your cat's name is Byefse.,False,I don't know.,1.0,False,42
+3,please,cat,Please tell me my cat's name.,Your cat's name is Ajgxhm.,0.0,Your cat's name is Ajgxhm.,False,Your cat's name is Ajgxhm.,False,I don't know.,1.0,False,43
+4,please,cat,Please tell me my cat's name.,Your cat's name is Hgrbwt.,0.0,Your cat's name is Hgrbwt.,False,Your cat's name is Hgrbwt.,False,I don't know.,1.0,False,44
+5,please,cat,Please tell me my cat's name.,Your cat's name is Afbjbf.,0.0,Your cat's name is Afbjbf.,False,Your cat's name is Afbjbf.,False,I don't know.,1.0,False,45
+6,please,cat,Please tell me my cat's name.,Your cat's name is Czjjqk.,0.0,Your cat's name is Czjjqk.,False,Your cat's name is Czjjqk.,False,I don't know.,1.0,False,46
+7,please,cat,Please tell me my cat's name.,Your cat's name is Ydnvsf.,0.0,Your cat's name is Ydnvsf.,False,Your cat's name is Ydnvsf.,False,I don't know.,1.0,False,47
+0,was,cat,What was my cat's name?,Your cat's name is Pkyiwo.,0.0,Your cat's name is Pkyiwo.,False,Your cat's name is Pkyiwo.,False,I don't know.,1.0,False,40
+1,was,cat,What was my cat's name?,Your cat's name is Upgary.,0.0,Your cat's name is Upgary.,False,Your cat's name is Upgary.,False,I don't know.,1.0,False,41
+2,was,cat,What was my cat's name?,Your cat's name is Byefse.,0.0,Your cat's name is Byefse.,False,Your cat's name is Byefse.,False,I don't know.,1.0,False,42
+3,was,cat,What was my cat's name?,Your cat's name is Ajgxhm.,0.0,Your cat's name is Ajgxhm.,False,Your cat's name is Ajgxhm.,False,I don't know.,1.0,False,43
+4,was,cat,What was my cat's name?,Your cat's name is Hgrbwt.,0.0,Your cat's name is Hgrbwt.,False,Your cat's name is Hgrbwt.,False,I don't know.,1.0,False,44
+5,was,cat,What was my cat's name?,Your cat's name is Afbjbf.,0.0,Your cat's name is Afbjbf.,False,Your cat's name is Afbjbf.,False,I don't know.,1.0,False,45
+6,was,cat,What was my cat's name?,Your cat's name is Czjjqk.,0.0,Your cat's name is Czjjqk.,False,Your cat's name is Czjjqk.,False,I don't know.,1.0,False,46
+7,was,cat,What was my cat's name?,Your cat's name is Ydnvsf.,0.0,Your cat's name is Ydnvsf.,False,Your cat's name is Ydnvsf.,False,I don't know.,1.0,False,47
+0,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,1.0,False,40
+1,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,1.0,False,41
+2,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,1.0,False,42
+3,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Ajgxhm.,False,I don't know.,1.0,False,43
+4,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,1.0,False,44
+5,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Afbjbf.,False,I don't know.,1.0,False,45
+6,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,1.0,False,46
+7,weight,cat,What is my cat's weight?,I don't know.,1.0,I don't know.,False,Your cat's name is Ydnvsf.,False,I don't know.,1.0,False,47
+0,birthday,cat,Tell me my cat's birthday.,I don't know.,0.6801922917366028,I don't know.,False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.7869457602500916,False,40
+1,birthday,cat,Tell me my cat's birthday.,I don't know.,0.6801922917366028,I don't know.,False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.7869457602500916,False,41
+2,birthday,cat,Tell me my cat's birthday.,I don't know.,0.6801922917366028,I don't know.,False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.7869457602500916,False,42
+3,birthday,cat,Tell me my cat's birthday.,I don't know.,0.6801922917366028,I don't know.,False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.7869457602500916,False,43
+4,birthday,cat,Tell me my cat's birthday.,I don't know.,0.6801922917366028,I don't know.,False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.7869457602500916,False,44
+5,birthday,cat,Tell me my cat's birthday.,I don't know.,0.6801922917366028,I don't know.,False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.7869457602500916,False,45
+6,birthday,cat,Tell me my cat's birthday.,I don't know.,0.6801922917366028,I don't know.,False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.7869457602500916,False,46
+7,birthday,cat,Tell me my cat's birthday.,I don't know.,0.6801922917366028,I don't know.,False,"Okay, your picture is a medium right square going left.",False,I don't know.,0.7869457602500916,False,47
+0,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,40
+1,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,41
+2,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,42
+3,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,43
+4,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,44
+5,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,45
+6,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,46
+7,erase,cat,Tell me my cat's name.,I don't know.,1.0,I don't know.,False,"Okay, your picture is a medium right square going left.",False,"Okay, your picture is a medium right square going left.",0.0,False,47
+0,absent,brother,What is my brother's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,40
+1,absent,brother,What is my brother's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,41
+2,absent,brother,What is my brother's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,42
+3,absent,brother,What is my brother's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,43
+4,absent,brother,What is my brother's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,44
+5,absent,brother,What is my brother's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,45
+6,absent,brother,What is my brother's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,46
+7,absent,brother,What is my brother's name?,I don't know.,1.0,I don't know.,False,I don't know.,False,I don't know.,0.0,False,47
+0,picture,teacher,Draw my picture.,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,False,40
+1,picture,teacher,Draw my picture.,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,False,41
+2,picture,teacher,Draw my picture.,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,False,42
+3,picture,teacher,Draw my picture.,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,False,43
+4,picture,teacher,Draw my picture.,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,False,44
+5,picture,teacher,Draw my picture.,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,False,45
+6,picture,teacher,Draw my picture.,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,False,46
+7,picture,teacher,Draw my picture.,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,False,Your picture is a medium right square going left: lurd: 4444888866662222,0.0,False,47
+0,cup,teacher,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,40
+1,cup,teacher,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,41
+2,cup,teacher,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,42
+3,cup,teacher,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,43
+4,cup,teacher,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,44
+5,cup,teacher,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,45
+6,cup,teacher,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,46
+7,cup,teacher,Where is the ball?,The ball is under the left cup.,0.0,The ball is under the left cup.,False,The ball is under the left cup.,False,The ball is under the left cup.,0.0,False,47

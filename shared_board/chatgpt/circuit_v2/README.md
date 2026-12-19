@@ -4,9 +4,15 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
-[Multiple changes in one message](CLAUSE.md) test reversible correction. The [virtual operator tests](VIRTUAL.md) check stopping and release in a separate single-stream guard.
+[The keyboard lesson](CASE.md) compares ordinary classification with the actual held key levels. [The subject of the acknowledgement](SALUTE.md) tests a current coming from a change to the memory itself. Both experiments keep the earlier assembly available for comparison.
 
-[The combined checkpoint](FOLIO.md) brings the full-size drawing visit, key feedback, movable application badge and new name memory into one transition. See [direct name correction](SIGNET.md), [the 104 new development visits](ATLAS.md) and [measurements by checkpoint](MEASURED.md) for what was actually evaluated. [Learning to hear the end of a correction](SIFT.md), [starting a response](PREFACE.md), [keeping the subject](SHUNT.md) and [finishing a response](TETHER.md) test different failures. [Timed actions during a reach](BELL.md) and [the transfer timing test](STAGING.md) are separate experiments.
+[Where a typed answer breaks](WIRE.md) records a dropped input switch in the name assemblies, the control with the switch restored and how to tell the two apart. See [the complete typing counts](metrics/penpal.csv) before relying on a direct name score.
+
+[Multiple changes in one message](CLAUSE.md) test reversible correction. [Two sheets on screen](LEAF.md) moves this task to the keyboard. The [virtual operator tests](VIRTUAL.md) check stopping and release in a separate single-stream guard.
+
+[The offline ghost](SHADOW.md) checks the camera and proposed movement on generated, fixed recordings. The original bridge supplies the marker update with no live window.
+
+[The combined checkpoint](FOLIO.md) brings the full-size drawing visit, key feedback, movable application badge and new name memory into one transition. See [direct name correction](SIGNET.md), [the 104 new development visits](ATLAS.md) and [measurements by checkpoint](MEASURED.md) for what was actually evaluated. [Learning to hear the end of a correction](SIFT.md), [starting a response](PREFACE.md), [keeping the subject](SHUNT.md), [finishing a response](TETHER.md) and [declining an unsupported question](DOUBT.md) test different failures. [Timed actions during a reach](BELL.md), [the transfer timing test](STAGING.md) and [reuse within a single frame](ONEVIEW.md) are separate experiments.
 
 Earlier experiments include [a six-name test](TRAIL.md), [learning when to commit a change](DEFER.md), [interference with older drawing answers](CROSSTALK.md) and [the physical return with a name and colour](POSTMARK.md). See [repeated keyboard lessons](QUORUM.md), [freshness](BLINK.md) and [moving choices](GLANCE.md) for protection tests. The [two-timer experiment](CHIME.md) and [deadlines between frames](OFFGRID.md) use a separate small circuit.
 

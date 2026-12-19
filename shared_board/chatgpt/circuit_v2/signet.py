@@ -26,7 +26,9 @@ def ablate(state):
     """Exam only. Remove the committed and tentative words in a separate copy."""
     before=state.live.charges
     key=before.lkey.clone()
-    assert key.shape[1]==WIDTH+t.ROWS
+    # SALUTE holds only the index of a changed row in its six extra
+    # currents. Preserve these in a words-only ablation.
+    assert key.shape[1] in (WIDTH+t.ROWS,WIDTH+2*t.ROWS)
     for start in (t.PREVIOUS,d.BASE):
         key[:,start:start+t.CONTACTS]=0.
     return state._replace(live=state.live._replace(charges=before._replace(lkey=key)))

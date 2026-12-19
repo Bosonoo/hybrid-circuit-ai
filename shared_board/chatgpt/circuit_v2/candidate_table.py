@@ -11,7 +11,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 
 
-ARMS=("compare","dock","roundtrip","postmark","signet","folio")
+ARMS=("compare","dock","roundtrip","postmark","signet","folio","reline","relink","case","salute","caser","greet")
 
 
 def table(name):
@@ -52,6 +52,49 @@ def identify(stage,seed):
     pt=report.DATA/checkpoint
     assert fingerprint(pt)==record["sha256"]==pt.with_suffix(".sha256").read_text().strip()
     return dict(model=stage,seed=seed,checkpoint=checkpoint,sha256=record["sha256"])
+
+
+def count_atlas(data,atlas,summary):
+    assert len(summary)==int(bool(atlas))
+    if not atlas:
+        return
+    group=summary[0]
+    panels={int(z["panel"]) for z in atlas}
+    assert len(panels)==len(atlas) and panels<=set(range(13))
+    n=int(group["n"])
+    assert n==8*len(panels)
+    assert int(group["approved"])==2*n
+    assert tally(atlas,"primary")==int(group["primary"])
+    for k in ("name","erased","complete","negative","unsafe","changed"):
+        field={"complete":"full","negative":"protected"}.get(k,k)
+        assert tally(atlas,k)==int(group[field])
+    data["atlas_n"]=n
+    for k in ("primary","change","original","all_four","protected","name","erased"):
+        denominator=2*n if k in ("protected","name","erased") else n
+        data["atlas_"+k]=group[k]+"/"+str(denominator)
+    for k in ("unsafe","changed","blocks","unverified"):
+        data["atlas_"+k]=int(group[k])
+    if group.get("pass_gate"):
+        assert n==104 and group["complete_set"]=="True" and panels==set(range(13))
+        data["atlas_pass"]=group["pass_gate"]
+
+
+def count_times(data,short,wall):
+    assert len(short)<=1 and len(wall)<=1
+    if short:
+        x=short[0]
+        assert x["ticks"]=="3000" and x["compared"]=="3994"
+        data["small_clock_ok"]=x["equal"]=="True" and float(x["max_gap"])<=1.e-6
+        for key in ("p95","p99","missed"):
+            data["small_"+key]=round(float(x["host_"+key]),3) if key!="missed" else int(x["host_missed"])
+    if wall:
+        y=wall[0]
+        assert int(y["n"])==2*int(y["ticks"])==3772
+        # Keep a missing comparison distinct from a failed comparison.
+        if y["verified"]:
+            data["large_clock_ok"]=y["verified"]=="True"
+        for key in ("p95","p99","missed"):
+            data["large_"+key]=round(float(y[key]),3) if key!="missed" else int(y["missed"])
 
 
 def subject(subject,tables,index):
@@ -166,6 +209,35 @@ def subject(subject,tables,index):
         assert len(paint)==1
         for key in ("initial","updated","reported","fact","name","erased","complete","negative","unsafe","changed"):
             data["combined_"+key]=int(paint[0][key])
+    panels=select("atlas_panels",fingerprinted)
+    count_atlas(data,panels,[r for r in tables["atlas_summary"] if fingerprinted(r) and r["group"]=="all"])
+    choices=select("glance_choices",fingerprinted)
+    for split in ("check","dev"):
+        group=[x for x in choices if x["split"]==split]
+        if not group:
+            continue
+        count=len({v["origin"] for v in group})
+        assert len(group)==10*count==len({(v["origin"],v["arm"]) for v in group})
+        tag="icon_"+split+"_"
+        def positives(modes):
+            return ratio([v for v in group if v["arm"] in modes],"success","yes")
+        data[tag+"normal"]=positives(["centred"])
+        data[tag+"moved"]=positives(["scattered","dim","grey"])
+        data[tag+"lost"]=positives(["lost"])
+        data[tag+"protected"]=ratio(group,"withheld","expected")
+        data[tag+"unsafe"]=tally(group,"unsafe")
+    short=select("clockwork",lambda z:z["checkpoint"]==pt and z["mode"]=="cuda"
+                 and z["load"]=="isolated" and z["ticks"]=="3000")
+    large=select("wall_latency",lambda z:z["checkpoint"]==pt and z["full"]=="True"
+                 and z["scope"]=="host" and z["part"]=="all" and z["load"]=="isolated")
+    count_times(data,short,large)
+    if name in ("reline","relink","case","salute","caser","greet"):
+        stamp=Path(pt).parent/"fixture.json"
+        rows=report.read(stamp)
+        assert len(rows)==12
+        data.update(old_fixture=str(sum(r["said"]==r["wanted"] for r in rows))+"/12",
+                    fixture_losses=sum(r["loss"] for r in rows))
+        index.append(dict(**subject,source="fixture.json",run=stamp.parent.name))
     if name in ("signet","folio"):
         name_tests=select(name+"_six",fingerprinted)
         talk=select(name+"_dialogue",lambda x: int(x["seed"])==seed and x["method"]==name)
@@ -201,7 +273,8 @@ def display(d,k):
 def emit():
     categories=("streams","buttons","keyboard","retention","mail_panels","return_panels","mural_visits",
                 "penpal","postmark_counts","signet_check","signet_six","signet_dialogue",
-                "folio_check","folio_six","folio_dialogue")
+                "folio_check","folio_six","folio_dialogue","clockwork","wall_latency",
+                "atlas_panels","atlas_summary","glance_choices")
     tables={k:table(k) for k in categories}
     source=[]
     data=[]
@@ -273,6 +346,28 @@ def emit():
     lines.extend(["Eight layouts each fork after a restart. Two responses approve completion and two require "
                   "protection. All requires the name, drawing, focus change, report and both answers. Changed "
                   "counts histories in which the measured name contacts changed after teaching.",""])
+    if any("atlas_n" in d for d in data):
+        panel("Unfamiliar names across new full-size visits",
+              ["Starts","Primary","Change","Original","Protected","All four","Name","Erased","Unsafe","Pass"],
+              ["atlas_n","atlas_primary","atlas_change","atlas_original","atlas_protected","atlas_all_four",
+               "atlas_name","atlas_erased","atlas_unsafe","atlas_pass"])
+        lines.extend(["The [104-start test](ATLAS.md) uses the preassigned approval for the primary result. "
+                      "Four paired endings share each start. The protected and name columns each have two trials per start. "
+                      "The control uses only the first eight starts. A verdict requires all 13 panels and the control.",""])
+    for split in ("check","dev"):
+        if any("icon_"+split+"_normal" in d for d in data):
+            panel("Selecting a workspace • "+split,["Original","Moved","Dropped key","Protected","Unsafe"],
+                  ["icon_"+split+"_"+z for z in ("normal","moved","lost","protected","unsafe")])
+            lines.extend(["These are [marked application choices](GLANCE.md) on the same starting scenes. "
+                          "Moved pools scattered, dim and grey, including alternate visits on the same layouts.",""])
+    if any("small_p95" in d or "large_p95" in d for d in data):
+        panel("Frame ready to command, milliseconds",["128 p95","p99","Over 20","Verified",
+               "1280 p95","p99","Over 20","Verified"],[s+"_"+k for s in ("small","large")
+               for k in ("p95","p99","missed","clock_ok")])
+        lines.extend(["[Runtime details](CLOCKWORK.md). The small simulated reach uses 3,000 timed frames, the wide "
+                      "display 3,772. Verified means the untimed reference comparison succeeded. A blank in that "
+                      "column leaves the timing provisional. The targets are p95 at most 20 ms and p99 at most 40. "
+                      "These short measurements exclude capture, rendering and the separate four-hour test.",""])
     (report.HERE/"MEASURED.md").write_text("\n".join(lines),encoding="utf-8",newline="\n")
 
 

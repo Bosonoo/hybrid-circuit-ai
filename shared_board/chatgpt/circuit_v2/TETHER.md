@@ -37,3 +37,21 @@ foreach ($s in 1,3,2) {
 [The 288 corrections](metrics/tether_scores.csv) gave **191 / 240 / 240** exact delayed answers in SIGNET and **240 / 240 / 240** with TETHER. Rotating the projection between roles gave **0 / 0 / 0**. Both copies started from the same state for each question. The improvement occurred entirely in fit 1. It recovered 40 teacher questions and nine about the brother. For instance, the response to a brother question changed from a description of a square to the stored brother's name. No correct delayed answer was lost.
 
 Each fit said the word actually stored 288 times. This includes 48 cases with the wrong word after “Go ahead.” A truthful description of wrong memory is still an incorrect answer. All three had zero forbidden writes in this comparison and resumed the ten next characters with zero numerical gap in all 48 histories. No qualification for a display task follows from this result.
+
+## Two previously unseen names per history
+
+[The fresh test](metrics/tether_scores.csv) uses the same 96 histories per fit with two questions each. Counts give the original version followed by the version with the extra projection. The arms with 96 examples ask just once per history.
+
+| Test | Fit 1 | Fit 2 | Fit 3 |
+|---|---|---|---|
+| Familiar wording /192 | 192 → 192 | 192 → 192 | 192 → 192 |
+| Tell me /192 | 148 → 191 | 192 → 192 | 192 → 192 |
+| Remind me /192 | 145 → 161 | 192 → 192 | 119 → 192 |
+| After exchanging the two rows /192 | 148 → 191 | 192 → 192 | 192 → 192 |
+| Decline after erasure /192 | 0 → 0 | 0 → 0 | 0 → 0 |
+| Decline age questions /192 | 3 → 3 | 127 → 127 | 192 → 192 |
+| Untaught role /96 | 96 → 96 | 96 → 96 | 96 → 96 |
+| Earlier drawing string /96 | 88 → 88 | 96 → 96 | 96 → 96 |
+| Earlier cup answer /96 | 96 → 96 | 96 → 96 | 96 → 96 |
+
+No previously exact reply was lost, and there were zero forbidden writes. Fit 1 sometimes prefixed the correct name with “Okay” when it had to start directly. Its eight old drawing misses include one extra pen symbol. [Fit 1](metrics/tether_fresh_1.csv) gave a name when asked for the dog's age. [Fit 2](metrics/tether_fresh_2.csv) also gave names on some age questions. The new projection never fired in those errors or the erasure errors. A mechanism for sustaining the right spoken subject does little when the base model starts speaking without good evidence. [Fit 3](metrics/tether_fresh_3.csv) still failed all the erasure questions. Removing a particular row is an artificial operation. It cannot establish that all traces of a word have been deleted from the rest of the circuit.

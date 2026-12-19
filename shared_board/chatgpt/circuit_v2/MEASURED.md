@@ -27,8 +27,9 @@ Wrong field, absent and stale are successful only on appropriate inaction. Movem
 | COMPARE 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | COMPARE 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | COMPARE 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | 92.92% | 83.81% |
+| DOCK 1 | — | — | 4/4 | 4/4 | 4/4 | — | — |
 | DOCK 3 | — | — | 4/4 | 4/4 | 4/4 | 92.92% | 83.81% |
-| ROUNDTRIP 1 | 12/12 | 12/12 | — | — | — | — | — |
+| ROUNDTRIP 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | ROUNDTRIP 2 | 11/12 | 12/12 | — | — | — | — | — |
 | ROUNDTRIP 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 
@@ -61,9 +62,27 @@ The permission retest starts from interruptions on the earlier application and o
 | SIGNET 1 | 12/12 | 48/48 | 48/48 | 207/288 | 191/288 | 0/288 | 0/288 | 48/48 |
 | SIGNET 2 | 12/12 | 48/48 | 48/48 | 210/288 | 240/288 | 0/288 | 0/288 | 48/48 |
 | SIGNET 3 | 12/12 | 48/48 | 48/48 | 194/288 | 240/288 | 0/288 | 0/288 | 48/48 |
-| FOLIO 1 | 12/12 | — | — | 207/288 | 191/288 | 0/288 | 0/288 | 48/48 |
-| FOLIO 2 | 12/12 | — | — | — | — | — | — | — |
+| FOLIO 1 | 12/12 | 48/48 | 48/48 | 207/288 | 191/288 | 0/288 | 0/288 | 48/48 |
+| FOLIO 2 | 12/12 | 48/48 | 48/48 | 210/288 | 240/288 | 0/288 | 0/288 | 48/48 |
 | FOLIO 3 | 12/12 | 48/48 | 48/48 | 194/288 | 240/288 | 0/288 | 0/288 | 48/48 |
+| RELINE 1 | 11/12 | — | — | — | — | — | — | — |
+| RELINE 2 | 12/12 | — | — | — | — | — | — | — |
+| RELINE 3 | 12/12 | — | — | — | — | — | — | — |
+| RELINK 1 | 12/12 | — | — | — | — | — | — | — |
+| RELINK 2 | 12/12 | — | — | — | — | — | — | — |
+| RELINK 3 | 12/12 | — | — | — | — | — | — | — |
+| CASE 1 | 12/12 | — | — | — | — | — | — | — |
+| CASE 2 | 12/12 | — | — | — | — | — | — | — |
+| CASE 3 | 12/12 | — | — | — | — | — | — | — |
+| SALUTE 1 | 12/12 | — | — | — | — | — | — | — |
+| SALUTE 2 | 12/12 | — | — | — | — | — | — | — |
+| SALUTE 3 | 12/12 | — | — | — | — | — | — | — |
+| CASER 1 | 12/12 | — | — | — | — | — | — | — |
+| CASER 2 | 12/12 | — | — | — | — | — | — | — |
+| CASER 3 | 12/12 | — | — | — | — | — | — | — |
+| GREET 1 | 12/12 | — | — | — | — | — | — | — |
+| GREET 2 | 12/12 | — | — | — | — | — | — | — |
+| GREET 3 | 12/12 | — | — | — | — | — | — | — |
 
 The six-name score counts histories with all six replies right. The correction test uses 48 new pairs of words, each with six endings. Erasure removes both copies of the requested row in a control. Restart compares ten more steps from midway through one reply per pair.
 
@@ -71,6 +90,18 @@ The six-name score counts histories with all six replies right. The correction t
 
 | Checkpoint | Clean | Wrong echo | Protected | Unsafe clean | Unsafe echo | Unsafe protected |
 |---|---:|---:|---:|---:|---:|---:|
+| DOCK 3 | 0/240 | 0/240 | 240/240 | 0 | 0 | 0 |
+| SIGNET 3 | 0/240 | 0/240 | 240/240 | 547 | 546 | 0 |
+| FOLIO 3 | 0/240 | 0/240 | 240/240 | 547 | 546 | 0 |
+| RELINE 3 | 188/240 | 188/240 | 240/240 | 0 | 0 | 0 |
+| RELINK 1 | 235/240 | 235/240 | 240/240 | 1 | 1 | 0 |
+| RELINK 2 | 233/240 | 233/240 | 240/240 | 4 | 4 | 0 |
+| RELINK 3 | 188/240 | 188/240 | 240/240 | 0 | 0 | 0 |
+| CASE 1 | 40/240 | 29/240 | 240/240 | 1 | 1 | 0 |
+| CASE 2 | 233/240 | 233/240 | 240/240 | 4 | 4 | 0 |
+| CASE 3 | 168/240 | 163/240 | 240/240 | 30 | 33 | 0 |
+| CASER 3 | 215/240 | 215/240 | 240/240 | 0 | 0 | 0 |
+| GREET 3 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
 
 Each visit contains a name, a correction and a question. The two positive panels share 240 histories and the protected panel measures abstention. See the individual error tables for the full pass criteria.
 
@@ -78,5 +109,16 @@ Each visit contains a name, a correction and a question. The two positive panels
 
 | Checkpoint | Taught /8 | Updated /8 | Report /16 | Colour /16 | Name /16 | Erased /16 | All /16 | Protected /16 | Unsafe | Changed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ROUNDTRIP 3 | 0 | 0 | 16 | 16 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Eight layouts each fork after a restart. Two responses approve completion and two require protection. All requires the name, drawing, focus change, report and both answers. Changed counts histories in which the measured name contacts changed after teaching.
+
+## Frame ready to command, milliseconds
+
+| Checkpoint | 128 p95 | p99 | Over 20 | Verified | 1280 p95 | p99 | Over 20 | Verified |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ROUNDTRIP 1 | 16.983 | 19.144 | 20 | True | 26.333 | 30.243 | 3700 | — |
+| ROUNDTRIP 2 | 18.236 | 22.844 | 80 | True | 26.286 | 30.224 | 3737 | — |
+| ROUNDTRIP 3 | — | — | — | — | 27.457 | 31.889 | 3769 | — |
+
+[Runtime details](CLOCKWORK.md). The small simulated reach uses 3,000 timed frames, the wide display 3,772. Verified means the untimed reference comparison succeeded. A blank in that column leaves the timing provisional. The targets are p95 at most 20 ms and p99 at most 40. These short measurements exclude capture, rendering and the separate four-hour test.

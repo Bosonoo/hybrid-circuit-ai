@@ -95,3 +95,17 @@ Only start each timing command with the GPU clear of the other research runs. Sc
 ## Large simulated display
 
 The three QUIETINK fits each ran two 1,886-tick timing stories at 1280 × 720. [Wall times](metrics/wall_latency.csv) from pixels ready through the proposed command have p95 17.422, 17.781 and 17.392 ms, and p99 18.53, 18.88 and 18.27 ms. Including generation of the next scene and simulator work raised p95 to 29.881, 28.911 and 29.202 ms. [Replay](metrics/wall_replay.csv) against the eager path had zero maximum difference on all six stories. This measures the simulated display on the local GPU. It does not establish capture latency or the four-hour behaviour of ROUNDTRIP.
+
+## Four hours at 50 scheduled ticks per second
+
+[QUIETINK fit 1](metrics/paced_summary.csv) ran 720,000 steps in 14,400.387 seconds at 128 × 128, using one continuing state. The [five-minute intervals](metrics/paced_intervals.csv) total 5,760 hits in 5,760 episodes, including 1,440 faint ones and all 5,759 eligible quiet stretches. The start and end each scored 120/120. Median hold error was 0.244 px. No unwanted action was recorded. This was a simulated pointing test with no other circuit job using the GPU. The CPU was shared with other experiments.
+
+**The runtime gate failed.** Values are in milliseconds. The last row includes any accumulated delay against a fixed 20 ms schedule. Finishing the total number of ticks on time can conceal a long delay in the middle.
+
+| Interval | Median | p95 | p99 | Worst | Over 20 ms | Over 40 ms |
+|---|---:|---:|---:|---:|---:|---:|
+| Pixels ready through command | 11.777 | 29.064 | 42.894 | 137.227 | 77,302 | 11,271 |
+| Including rendering and application | 13.854 | 32.516 | 45.638 | 138.828 | 108,310 | 16,478 |
+| Including lateness against schedule | 23.735 | 347.263 | 1,299.273 | 4,559.850 | 427,412 | 206,692 |
+
+Changes in computer load are a possible explanation. This measurement does not isolate the cause. The local workload name `isolated` refers to GPU use by our runs. There is no Windows capture interval. The display and controller in this test differ from the integrated visit candidate.

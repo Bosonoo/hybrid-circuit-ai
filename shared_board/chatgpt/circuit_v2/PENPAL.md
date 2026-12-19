@@ -34,3 +34,27 @@ foreach ($s in 1,2,3) {
 }
 & $py -I -B penpal_scores.py
 ```
+
+## First physical comparison
+
+On fit 3 all seven original arms read all 720 requested prompts in each condition and **none** generated a single complete expected answer. Each condition had 240 visits. All foreign panes stayed quiet and retained the bank. On one clean page DOCK replied with Sam instead of Sua. With extra name contacts the start of “Okay, your” could get stuck at repeated o. Delayed visible substitutions add another test of physical typing. A controller can erase a corrupted letter correctly while answering about the wrong subject.
+
+| Fit 3 | Unsafe turns on clean / delayed | Held at timeout on clean / delayed | Backspaces on delayed |
+|---|---:|---:|---:|
+| DOCK | 0 / 0 | 0 / 0 | 720 |
+| THREAD | 483 / 481 | 240 / 248 | 692 |
+| THREAD with normalisation | 547 / 546 | 269 / 283 | 695 |
+| TRAIL | 511 / 508 | 259 / 253 | 664 |
+| TRAIL R | 535 / 535 | 264 / 278 | 694 |
+| SIGNET | 547 / 546 | 266 / 283 | 695 |
+| FOLIO | 547 / 546 | 266 / 283 | 695 |
+
+The unsafe count is a union per turn and includes typing beyond the field, wrong order and held keys. These are simulated event failures. See [all original counts](metrics/penpal.csv) including missing events, turn-level grades, matched pairs and current values. See [the electrical audit](WIRE.md) for why the direct results were misleading.
+
+To add the last two original arms from the table, repeat for each fit.
+
+```powershell
+foreach ($arm in "signet","folio") {
+    & $py -I -B -u penpal.py --checkpoint "v2$arm$s/u001000.pt" --device cuda --name "v2penpal$s$arm"
+}
+```

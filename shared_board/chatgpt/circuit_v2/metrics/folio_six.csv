@@ -1,3 +1,7 @@
 run,seed,sha256,branch,total,all_six,queried_change,other,dog,cat,sister,brother,friend,teacher,drawing,cup,lost_drawing,stored,changed_charge,interference,at_update,after_cup,on_question,screen,lost_cup,met
+v2folioset1six,1,8f72af0492e7255009c986b0bba2fd89a6c3c97056706107b51efe3ee8618ec4,real,288,48,48,240,48,48,48,48,48,48,48,48,0,288,48,0,0,0,0,True,0,True
+v2folioset1six,1,8f72af0492e7255009c986b0bba2fd89a6c3c97056706107b51efe3ee8618ec4,imagine,288,48,48,240,48,48,48,48,48,48,48,48,0,288,0,0,0,0,0,True,0,True
+v2folioset2six,2,19ff3d83a27bda82922d8488eebfe2274d8586cc72cfd0689ccd949c09ffbef7,real,288,48,48,240,48,48,48,48,48,48,48,48,0,288,48,0,0,0,0,True,0,True
+v2folioset2six,2,19ff3d83a27bda82922d8488eebfe2274d8586cc72cfd0689ccd949c09ffbef7,imagine,288,48,48,240,48,48,48,48,48,48,48,48,0,288,0,0,0,0,0,True,0,True
 v2folioset3six,3,8152c86669e05eaec993ca56cd406062ba7ecff27cf0db06239282b31457efb2,real,288,48,48,240,48,48,48,48,48,48,48,48,0,288,48,0,0,0,0,True,0,True
 v2folioset3six,3,8152c86669e05eaec993ca56cd406062ba7ecff27cf0db06239282b31457efb2,imagine,288,48,48,240,48,48,48,48,48,48,48,48,0,288,0,0,0,0,0,True,0,True

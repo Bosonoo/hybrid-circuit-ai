@@ -948,6 +948,8 @@ def report():
     trail_scores.emit()
     import postmark_scores
     postmark_scores.emit()
+    import leaf_scores
+    leaf_scores.emit()
     import clause_scores
     clause_scores.emit()
     import virtual_scores
@@ -958,12 +960,22 @@ def report():
     signet_scores.emit()
     import folio_scores
     folio_scores.emit()
+    import shadow_scores
+    shadow_scores.emit()
+    import one_view_scores
+    one_view_scores.emit()
+    import doubt_scores
+    doubt_scores.emit()
     import tether_scores
     tether_scores.emit()
     import shunt_scores
     shunt_scores.emit()
     import penpal_scores
     penpal_scores.emit()
+    import reprise_scores
+    reprise_scores.emit()
+    import wire_scores
+    wire_scores.emit()
     import glance_scores
     glance_scores.emit()
     import glance_visit_scores

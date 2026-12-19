@@ -40,9 +40,18 @@ def visits(path,origin=15331517,pool=20831091):
     seed=d["seed"]
     meta=report.read(Path(d["checkpoint"]).parent/(kind+".json"))
     assert d["digest"]==meta["sha256"] and meta["seed"]==seed and meta["verified"]
-    assert kind in ("roundtrip","postmark","signet","folio")
+    assert kind in ("roundtrip","postmark","signet","folio","relink","case","salute","caser","greet")
+    if kind in ("case","salute","caser","greet"):
+        from folio_origin import lesson
+        meta=lesson(meta,lambda pt,key:report.read(Path(pt).parent/key))
+    if kind in ("case","salute","caser","greet"):
+        from folio_origin import calibrated
+        meta=calibrated(meta,lambda pt,key:report.read(Path(pt).parent/key))
+    if kind in ("relink","case","salute","caser","greet"):
+        from folio_origin import restored
+        meta=restored(meta,lambda pt,key:report.read(Path(pt).parent/key))
     match=meta["source"] if kind!="roundtrip" else meta["sha256"]
-    if kind=="folio":
+    if kind in ("folio","relink","case","salute","caser","greet"):
         inherited(meta,lambda pt,key:report.read(Path(pt).parent/key))
     if kind=="signet":
         assert meta["neutral"]==[0.,0.] and meta["trace_gap"]==0.
@@ -134,7 +143,7 @@ def emit():
         rows.extend(values)
         totals.append(record)
     for seed in (1,2,3):
-        for candidate in ("postmark","signet","folio"):
+        for candidate in ("postmark","signet","folio","relink","case","salute","caser","greet"):
             if (seed,"roundtrip") not in by or (seed,candidate) not in by:
                 continue
             earlier,p,ref=by[seed,"roundtrip"]

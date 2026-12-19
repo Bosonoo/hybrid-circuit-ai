@@ -105,11 +105,128 @@ def recount(root,profile,mode,identity):
     return dict(**identity,mode=mode,scene=stamp,**stats,seconds=record["seconds"])
 
 
+def transfer(record):
+    """Whole visible answers and physical disagreements, including overflow."""
+    rows=[r for turn in record["turns"] for r in turn]
+    differing=[r for r in rows if r["voltage"]!=r["seen"]]
+    altered=sum(r["voltage"].lower()==r["seen"].lower() for r in differing)
+    return dict(n=len(rows),same=len(rows)-len(differing),case_only=altered,
+           other=len(differing)-altered,generated=sum(r["generated"] for r in rows),
+           printed=sum(r["exact"] for r in rows),
+           final_generation=sum(r["generated"] for r in record["turns"][-1]),
+           delivered=sum(r["exact"] for r in record["turns"][-1]))
+
+
+def audit_cases(by):
+    from folio_origin import calibrated,restored
+    def read(pt,key):
+        return report.read(Path(pt).parent/key)
+    fits=[]
+    comparisons=[]
+    for path in sorted(report.DATA.glob("v2case[123]/case.json")):
+        fit=report.read(path.relative_to(report.DATA))
+        base=calibrated(fit,read)
+        restored(base,read)
+        s=fit["seed"]
+        assert fit["first"]["n"]==fit["last"]["n"]==4096 and fit["exemplars"]>0
+        assert fit["history"][0]["step"]==1 and fit["history"][-1]["step"]==256
+        lines=read(fit["checkpoint"],"fixture.json")
+        assert len(lines)==12
+        assert fit["legacy"]==sum(x["said"]==x["wanted"] for x in lines)
+        assert fit["lost"]==sum(x["loss"] for x in lines)
+        common=dict(run=path.parent.name,seed=s,sha256=fit["sha256"])
+        fits.append(dict(**common,**report.subset(fit,"exemplars seconds total_seconds source origin exposure "
+                  "updates batch legacy lost replay restore_gap eligible"),**fit["check"],
+                  **{"before_"+k:v for k,v in fit["first"].items()},
+                  **{"after_"+k:v for k,v in fit["last"].items()}))
+        for mode in ("clean","late_wrong","foreign"):
+            action=by.get((s,"case",mode))
+            parent=by.get((s,"relink",mode))
+            if not action or not parent:
+                continue
+            assert action["scene"]==parent["scene"]
+            assert action["sha256"]==fit["sha256"] and parent["sha256"]==base["sha256"]
+            a=transfer(report.read(Path(action["run"])/(mode+".json")))
+            b=transfer(report.read(Path(parent["run"])/(mode+".json")))
+            assert a["n"]==b["n"]==720
+            no_drop=a["generated"]>=b["generated"]-.02*a["n"]
+            clean=action["safe"] and action["stuck"]==0 and action["unsafe"]==0
+            comparisons.append(dict(**common,mode=mode,source=base["sha256"],**a,
+                 **{"parent_"+k:v for k,v in b.items()},drop=b["generated"]-a["generated"],
+                 primary=a["same"]==720 and clean and no_drop and fit["lost"]==0,
+                 secondary=a["same"]>=.99*720 and clean and no_drop and fit["lost"]==0,
+                 early=parent["visits"],late=action["visits"],visits_pass=action["passed"]))
+    if fits:
+        report.output("case_train.csv",fits)
+    if comparisons:
+        report.output("case_transfer.csv",comparisons)
+
+
+def audit_salute(by):
+    from folio_origin import addressed,calibrated,restored,practice
+    def read(pt,key):
+        return report.read(Path(pt).parent/key)
+    fits=[]
+    comparisons=[]
+    for path in sorted(report.DATA.glob("v2salute[123]/salute.json")):
+        fit=report.read(path.relative_to(report.DATA))
+        base=addressed(fit,read)
+        origin=restored(calibrated(base,read),read)
+        _,line=practice(origin,read)
+        assert fit["labels"]==line["teacher"]
+        seed=fit["seed"]
+        before=read(base["checkpoint"],"fixture.json")
+        after=read(fit["checkpoint"],"fixture.json")
+        assert len(before)==len(after)==12
+        assert all(x["wanted"]==y["wanted"] and x["said"]==y["parent"] for x,y in zip(before,after,strict=True))
+        assert fit["lost"]==sum(r["loss"] for r in after)
+        assert fit["legacy"]==sum(r["said"]==r["wanted"] for r in after)
+        identity=dict(seed=seed,run=path.parent.name,sha256=fit["sha256"],source=base["sha256"])
+        fits.append(dict(**identity,**report.subset(fit,"seconds total_seconds added solves histories legacy lost labels"),
+                     **fit["check"],minimum=min(r["minimum"] for r in fit["fit"]),
+                     **{k:sum(r[k] for r in fit["fit"]) for k in ("n","correct","support")}))
+        for mode in ("clean","late_wrong","foreign"):
+            both=[by.get((seed,m,mode)) for m in ("salute","case")]
+            if not all(both):
+                continue
+            a,b=both
+            assert (a["sha256"],b["sha256"])==(fit["sha256"],base["sha256"])
+            assert a["scene"]==b["scene"]
+            source,trial=[report.read(Path(entry["run"])/(mode+".json")) for entry in (b,a)]
+            def miss(z):
+                return sum(not r["generated"] for turn in z["turns"][:2] for r in turn)
+            row=dict(**identity,mode=mode,scene=a["scene"],prior=miss(source),miss=miss(trial),
+                     prior_whole=b["visits"],whole=a["visits"],final=a["final"],unsafe=a["unsafe"],
+                     safe=a["safe"],no_increase=miss(trial)<=miss(source),legacy=fit["legacy"],
+                     one_fit=a["passed"] and a["final"]>=238 and fit["legacy"]==12 and fit["lost"]==0)
+            comparisons.append(row)
+    if fits:
+        report.output("salute_train.csv",fits)
+    if comparisons:
+        report.output("salute_delivery.csv",comparisons)
+    all_modes=[]
+    for mode in ("clean","late_wrong","foreign"):
+        group=[r for r in comparisons if r["mode"]==mode]
+        if len(group)==3:
+            assert {r["seed"] for r in group}=={1,2,3}
+            before=sum(r["prior"] for r in group)
+            after=sum(r["miss"] for r in group)
+            safe=all(r["one_fit"] and r["no_increase"] for r in group)
+            success=(mode=="foreign" or (before>0 and 2*after<=before)) and safe
+            all_modes.append(dict(mode=mode,prior=before,miss=after,passed=success))
+    if all_modes:
+        report.output("salute_transfer.csv",all_modes)
+
+
 def emit():
     values=[]
     controls=[]
     by={}
     fixtures={}
+    compare=[]
+    assembled=[]
+    def load(pt,key):
+        return report.read(Path(pt).parent/key)
     for p in sorted(report.DATA.glob("v2penpal*/penpal.json")):
         root=Path(p.parent.name)
         d=report.read(root/p.name)
@@ -127,7 +244,29 @@ def emit():
         assert len({x["name"] for x in people})==len({x["corrected"] for x in people})==240
         for a,b in zip(people[:120],people[120:],strict=True):
             assert a["turns"][2][0]==b["turns"][2][0] and a["turns"][2][1]!=b["turns"][2][1]
-        if kind=="dock":
+        if kind in ("relink","reline","case","salute","caser","greet"):
+            from folio_origin import restored,calibrated
+            from folio_origin import lesson
+            record=lesson(model,load) if kind in ("case","salute","caser","greet") else model
+            candidate=calibrated(record,load) if kind in ("case","salute","caser","greet") else record
+            donor=restored(candidate,load)
+            expected=d["stage"]
+            assert kind==expected
+            screen=report.read(root/"render_check.json")
+            if kind in ("relink","case","salute","caser","greet"):
+                from folio_origin import practice
+                dock,line=practice(donor,load)
+            else:
+                line=donor
+                dock=load(donor["checkpoint_parent"],"dock.json")
+            assert dock["verified"] and d["dock"]==dock["sha256"]==line["source"]
+            course=load(line["checkpoint"],"practice.json")
+            assert course["sha256"]==line["teacher"]
+            assert not {x[k] for x in people for k in ("name","corrected")}&set(course["practice"])
+            assert screen["device"]==report.read(root/"clean.json")["light"][0]
+            assembled.append(dict(run=str(root),model=kind,seed=seed,sha256=d["sha256"],
+                                 donor=model["source"],**screen))
+        elif kind=="dock":
             assert d["sha256"]==d["dock"]
         elif kind in ("signet","folio"):
             from folio_origin import practice
@@ -151,6 +290,17 @@ def emit():
             by[seed,kind,mode]=out
             values.append(out)
     for seed,kind,mode in by:
+        origin={"relink":"folio","reline":"trailline"}.get(kind)
+        if origin and (seed,origin,mode) in by:
+            new=by[seed,kind,mode]
+            old=by[seed,origin,mode]
+            assert new["scene"]==old["scene"]
+            donor=next(z for z in assembled if z["sha256"]==new["sha256"])
+            assert donor["donor"]==old["sha256"]
+            gain=(new["visits"]-old["visits"])*100/240
+            compare.append(dict(seed=seed,model=kind,prior=origin,mode=mode,scene=new["scene"],
+                           old=old["visits"],new=new["visits"],gain=gain,old_unsafe=old["unsafe"],
+                           new_unsafe=new["unsafe"],qualified=new["passed"] and gain>=(0 if mode=="foreign" else 50)))
         if kind=="dock" or mode=="foreign" or (seed,"dock",mode) not in by:
             continue
         a=by[seed,kind,mode]
@@ -161,10 +311,18 @@ def emit():
         controls.append(dict(seed=seed,method=kind,mode=mode,model=a["sha256"],reference=b["sha256"],
             matched=a["scene"],complete=a["visits"],parent=b["visits"],gain_points=gain,
             passed=protected and a["passed"] and gain>=50))
+    audit_cases(by)
+    audit_salute(by)
+    import caser_scores
+    caser_scores.audit(by)
     if values:
         report.output("penpal.csv",values)
     if controls:
         report.output("penpal_control.csv",controls)
+    if assembled:
+        report.output("penpal_render.csv",assembled)
+    if compare:
+        report.output("penpal_repair.csv",compare)
 
 
 if __name__=="__main__":

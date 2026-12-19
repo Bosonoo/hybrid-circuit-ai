@@ -98,8 +98,18 @@ def main():
     torch.set_num_threads(1)
     study=setup(args.panel)
     path=test.ck.locate(args.checkpoint)
-    if (path.parent/"folio.json").is_file():
-        proof=parent_check(args.checkpoint,"folio.json")
+    trials=("case","caser","salute","greet")
+    if any((path.parent/(key+".json")).is_file() for key in ("folio","relink")+trials):
+        kind=next((k for k in trials if (path.parent/(k+".json")).is_file()),None)
+        if kind:
+            from folio_origin import lesson,restored,calibrated
+            donor=lesson(parent_check(args.checkpoint,kind+".json"),parent_check)
+            proof=restored(calibrated(donor,parent_check),parent_check)
+        elif (path.parent/"relink.json").is_file():
+            from folio_origin import restored
+            proof=restored(parent_check(args.checkpoint,"relink.json"),parent_check)
+        else:
+            proof=parent_check(args.checkpoint,"folio.json")
         _,line=practice(proof,parent_check)
         course=json.loads((test.ck.locate(line["checkpoint"]).parent/"practice.json").read_bytes())
         assert course["sha256"]==line["teacher"]

@@ -37,12 +37,27 @@ def architecture(stage):
     if stage.startswith("rehearse_bell_"):
         from bell import CHOICES
         return CHOICES[stage.removeprefix("rehearse_bell_")]
+    if stage in ("rehearse_leaf","rehearse_rollback","rehearse_pagestop"):
+        from leaf import TESTS
+        return TESTS[stage.removeprefix("rehearse_")]
     if stage in ("rehearse_reopen","rehearse_clause"):
         from clause import CANDIDATES
         return CANDIDATES[stage.removeprefix("rehearse_")]
     if stage in ("rehearse_shunt","rehearse_pauseall"):
         from shunt import Shunt,PauseAll
         return Shunt if stage=="rehearse_shunt" else PauseAll
+    if stage in ("rehearse_salute","rehearse_greet"):
+        from salute import Salute
+        return Salute
+    if stage in ("rehearse_case","rehearse_caser"):
+        from reconnect import Relink
+        return Relink
+    if stage in ("rehearse_reline","rehearse_relink"):
+        from reconnect import CHOICES
+        return CHOICES[stage.removeprefix("rehearse_")]
+    if stage=="rehearse_doubt":
+        from doubt import Doubt
+        return Doubt
     if stage=="rehearse_tether":
         from tether import Tether
         return Tether

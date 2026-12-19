@@ -53,3 +53,9 @@ foreach ($s in 3,1,2) {
 & $py -I -B -u bell_scores.py
 & $py -I -B -u bell_session_scores.py
 ```
+
+## First complete comparison on fit 3
+
+On the [128 paired histories](metrics/bell_results.csv), the discharge model proposed both taps within tolerance in 127 cases and actually applied both within tolerance in 110. The time-compensated diagonal GRU as a replacement for the small timing bank obtained exactly the same two counts. Both proposed simultaneous taps 17 times. With a fixed nominal interval the scores fell to 51 and 44 respectively. The unchanged hand without timer contacts scored zero pairs. Every version reached all 112 targets and passed all 48 quiet checks. These are shared cases across the four versions.
+
+One of four timing panels passed for the discharge model and zero passed for the two other timing mechanisms. The complete timing requirement failed. Equal performance on this aggregate makes a claim of a unique electrical advantage unjustified. Only the bank was replaced. The main 5M circuit remained intact.

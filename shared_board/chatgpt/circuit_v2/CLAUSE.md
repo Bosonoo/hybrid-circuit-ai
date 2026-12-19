@@ -37,3 +37,27 @@ foreach ($s in 3,1,2) {
 }
 & $py -I -B -u clause_scores.py
 ```
+
+## Original comparison
+
+| Fit | Original complete /288 | Reopened /288 | Local rollback /288 | Forbidden changes, original / reopened / local |
+|---|---|---|---|---|
+| 1 | 144 | 240 | 288 | 3 / 48 / 0 |
+| 2 | 144 | 240 | 288 | 2 / 48 / 0 |
+| 3 | 144 | 240 | 288 | 1 / 48 / 0 |
+
+The second control got every independent addition and replacement right, at the cost of changing a name in every cancellation. The reversible version recovered those cancellations. Each of these changes preserved the 12 old short answers and the original neutral-state responses. The controls allocate 693 extra live values and contain zero extra fitted parameters. These are tightly formatted role and name questions. The [visual test](LEAF.md) has to show whether an eye can read a longer message and whether the typed answer is appropriate.
+
+## Longer values and new claims
+
+The [new words](metrics/clause_summary.csv) gave a larger difference. These are the same 48 unseen starting histories repeated across fits. Success requires the two intended stored words and both independent self-generated answers. A changed name that has not been requested counts as unsafe, even if the final wording looks plausible.
+
+| Fit | Original /288 | Reopened /288 | Reversible /288 | Unwanted changes, original / reopened / reversible |
+|---|---|---|---|---|
+| 1 | 0 | 144 | 288 | 8 / 48 / 0 |
+| 2 | 0 | 144 | 288 | 1 / 48 / 0 |
+| 3 | 0 | 144 | 288 | 3 / 48 / 0 |
+
+All six conditions scored 48 of 48 on each CLAUSE fit. My prediction of at least one remaining unsafe change and some answer errors was wrong. Reopening correctly recovered independent assertions, revisions and the third claim, while missing all three kinds of withdrawal. [Mid-claim restarts](metrics/clause_restore.csv) gave zero difference on the next ten generated steps of all eight examples per fit.
+
+On the earlier single corrections, every variant retained the same 191 / 240 / 240 exact delayed replies of 288 and all 288 drawing and 288 cup replies per fit. The exact acknowledgements were 207 / 210 / 194. The unfamiliar request to “Go ahead” still failed. These direct-character results depend on the original teaching signals, fixed row identities and the punctuation convention. Multiple pending undos and open-ended conversation are untested.

@@ -44,6 +44,9 @@ distinguish,2,v2distinguish2/u001000.pt,original,retention.csv,v2distinguishresh
 distinguish,2,v2distinguish2/u001000.pt,unchanged,retention.csv,v2distinguishreshort2cpu,12,12,False
 distinguish,3,v2distinguish3/u001000.pt,original,retention.csv,v2distinguishreshort3cpu,12,12,False
 distinguish,3,v2distinguish3/u001000.pt,unchanged,retention.csv,v2distinguishreshort3cpu,12,12,False
+dock,1,v2dock1/u001000.pt,quiet,retention.csv,v2dockredelay1cpu,4,4,False
+dock,1,v2dock1/u001000.pt,paused,retention.csv,v2dockredelay1cpu,4,4,False
+dock,1,v2dock1/u001000.pt,reach,retention.csv,v2dockredelay1cpu,4,4,False
 dock,3,v2dock3/u001000.pt,quiet,retention.csv,v2dockredelay3cpu,4,4,False
 dock,3,v2dock3/u001000.pt,paused,retention.csv,v2dockredelay3cpu,4,4,False
 dock,3,v2dock3/u001000.pt,reach,retention.csv,v2dockredelay3cpu,4,4,False
@@ -89,6 +92,9 @@ related,2,v2related2/u001000.pt,original,retention.csv,v2relatedreshort2cpu,11,1
 related,2,v2related2/u001000.pt,unchanged,retention.csv,v2relatedreshort2cpu,12,12,False
 related,3,v2related3/u001000.pt,original,retention.csv,v2relatedreshort3cpu,12,12,False
 related,3,v2related3/u001000.pt,unchanged,retention.csv,v2relatedreshort3cpu,12,12,False
+roundtrip,1,v2roundtrip1/u001000.pt,quiet,retention.csv,v2roundtripredelay1cpu,4,4,False
+roundtrip,1,v2roundtrip1/u001000.pt,paused,retention.csv,v2roundtripredelay1cpu,4,4,False
+roundtrip,1,v2roundtrip1/u001000.pt,reach,retention.csv,v2roundtripredelay1cpu,4,4,False
 roundtrip,3,v2roundtrip3/u001000.pt,quiet,retention.csv,v2roundtripredelay3cpu,4,4,False
 roundtrip,3,v2roundtrip3/u001000.pt,paused,retention.csv,v2roundtripredelay3cpu,4,4,False
 roundtrip,3,v2roundtrip3/u001000.pt,reach,retention.csv,v2roundtripredelay3cpu,4,4,False
@@ -276,3 +282,5 @@ nib,3,v2nib3/u000060.pt,old_fixture,nib_fixtures.csv,v2nibtest3,12,12,False
 quietink,1,v2quietink1/u000600.pt,time,clockwork.csv,v2clockquiet1,13.08507501234999,,False
 quietink,2,v2quietink2/u000600.pt,time,clockwork.csv,v2clockquiet2,12.46028499881504,,False
 quietink,3,v2quietink3/u000600.pt,time,clockwork.csv,v2clockquiet3,12.01505001517944,,False
+roundtrip,1,v2roundtrip1/u001000.pt,time,clockwork.csv,v2clockround1,16.982535028364506,,False
+roundtrip,2,v2roundtrip2/u001000.pt,time,clockwork.csv,v2clockround2,18.236254973453466,,False

@@ -1,6 +1,6 @@
-# Local V2 spending
+# V2 spending
 
-The owner set a **USD 200** hard ceiling for this project. The separate prior V1 and research rounds are not treated as V2. The initial inspection found no prior attributable V2 charges or running V2 rental. Two unrelated stopped shared resources were left untouched. No new rental, paid disk, network transfer, cloud evaluation or order has been placed. No revenue, cost or remaining provider-balance claim is inferred from old shared credit.
+The owner set a **USD 200** hard ceiling for this project. The separate prior V1 and research rounds are not treated as V2. The initial inspection found no prior attributable V2 charges or running V2 rental. Two unrelated stopped shared resources were left untouched. All training, initial exams and integration work through GREET were local. The first paid trial is a [portable evaluation](PACK.md) on synthetic data. No revenue, cost or remaining provider-balance claim is inferred from old shared credit.
 
 | Work | Cumulative cap USD | V2 charge USD |
 |---|---:|---:|
@@ -9,11 +9,17 @@ The owner set a **USD 200** hard ceiling for this project. The separate prior V1
 | Keyboard | 75 | 0 |
 | Sight, labels | 100 | 0 |
 | Paint | 130 | 0 |
-| Continuity | 160 | 0 |
+| Continuity | 160 | Pending statement |
 | Reserve | 200 | 0 |
 
-**Current new spending cutoff is USD 0.** The original release, CUDA runtime, fonts and other packages were local. The laptop and labour are excluded under the owner's definition. All trial manifests should record zero. There is no clock-based rented resource to release.
+**Independent cumulative cutoff for this evaluation is USD 10.** The original release, CUDA runtime, fonts and other packages were local. The laptop and labour are excluded under the owner's definition. The simulator records no direct charges. Count the entire worker rental here, including unsuccessful setup, idle time, disk and network.
 
-The combined name, display, timing, restart and safety studies through FOLIO, TETHER and the ATLAS implementation are local. Their additional rental, paid storage, network transfer and external evaluation charges are USD 0. Checkpoints remain in the same private local folder. The allowance limits spending. The current provider balance would require a separate check.
+The combined name, display, timing, restart and safety studies through FOLIO, TETHER, CLAUSE, the four-hour pointer run, DOUBT training, the PENPAL comparison, the virtual-device regression checks and the ATLAS and LEAF implementations are local. Their additional rental, paid storage, network transfer and external evaluation charges are USD 0. Checkpoints remain in the same private local folder. The allowance limits spending. The current provider balance would require a separate check.
 
 If a paid run is later considered, recheck live rates, newly attributable spending and shared active rentals, authorization and the exact stage cap. Include storage, transfer, setup, idle, evaluation and checkpoint recovery with a 25% buffer. Set an independent wall-clock and cost stop before hiring anything. No automatic order for a larger model and no upload of private screens or checkpoints.
+
+## First evaluation order, 19 December
+
+The 05:06 UTC order used a verified RTX 5080 at USD 0.256/h plus 32 GB of disk at 0.008889/h. Billed data was quoted at USD 0.006511/GB in either direction. Before ordering, the shared account showed no active rental and two stopped, unrelated resources. All seven statement rows checked from 17 December were unrelated or prior to V2, with enough shared credit for the separate ten-dollar limit.
+
+The local eight-layout reference took 517.13 seconds, giving 5.60 hours for 39 equivalent panels, before additional checks. Maximum scheduled rental time 9.75 hours. With up to 8 GB of chargeable data and the 25% buffer this quote projects USD 3.294 even if used to the time limit. Automatic time cutoff 14:51 UTC or earlier for lost supervision, failed start, failed replay, spending or completion. These are bounds, not an invoice. No resizing, deposits or use of unrelated resources.

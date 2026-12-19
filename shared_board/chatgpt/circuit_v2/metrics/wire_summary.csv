@@ -1,0 +1,3 @@
+run,kind,seed,sha256,seconds,typed,aligned,read,echo_same,echo_prefix,clock,confused,ticks,nonunit,idle_drift,largest,voltage,shown,packed,packed_flips,onehot,onehot_flips,dark,dark_flips,cold,warm,partner,same_screen,same_heard,same_voltage,same_seen,same_first
+v2wirerelink3,relink,3,965430dcbf790947cbd2278ad6f6b5e8b7f6600d49a8e27863ac609e909f1291,167.99941149994265,11,12,12,12,12,0,0,800,0,0.0,0.0,12,11,12,0,12,0,12,0,12,12,v2penpal3relink,False,12,12,12,12
+v2wiretrailline3,trailline,3,d724e90dc2b49c4707cc77cbcaf3000876ef88e432bab99c897ec4aac33e7908,134.84539199998835,0,12,12,7,12,0,0,887,0,0.0,0.0,0,0,0,0,0,0,0,519,12,12,v2penpal3trailline,False,12,12,12,12

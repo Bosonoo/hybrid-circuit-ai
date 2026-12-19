@@ -177,3 +177,19 @@ Use the private output root `$h` with the six Porthole fits, the six-face local 
 ### Exposure caveat
 
 The frozen RIVET transitions bring 5,008,928 or 17,942,432 coefficients, plus 8,532 for the small motor and 24,510 for glyphs. Their final training stage lasted 12,000 updates. The diagnostic residual GRU has 4,965,376 speech coefficients, a motor with 8,547, the same lens and a different last stage of 2,000 updates. It receives the same physical test. Do not infer an architecture advantage from these prior fits. The recurrent history, earlier practice and stopping rules can all affect which replies fit the field. A controlled language comparison requires equal new practice.
+
+## Final keyboard comparisons
+
+[KEYWAYR](metrics/keywayr_gates.csv) completed 2,304 simulated visits across 42 combinations. With the two fixes, both circuit and GRU hands passed each seed and each draw. Every fit got 48/48 core visits, 16/16 changed fonts with matched faces on message and keyboard, 8/8 at 40 clocks and 8/8 withdrawals. No stuck inputs, premature sends or wrong-field events in the primary gate. The extra 80-clock delay scored 0/8 and a different face on the message and keyboard scored 0/16 on every fit. Shape comparison rescues copying when the two shapes match, and buys no comprehension. The extra results were predicted failures. There is no desktop claim.
+
+[GALLEY](metrics/galley_decisions.csv) uses a visible request and an independently generated answer. The six circuit fits submitted the direct answer exactly on 286 of 288 turn opportunities.
+
+| Lexical circuit | Identical delivery /48 | Right /48 | Both turns right /24 | Correct restraint /4 |
+|---|---|---|---|---|
+| RIVET 5M | 48 / 48 / 48 | 20 / 13 / 13 | 7 / 1 / 1 | 4 / 0 / 0 |
+| RIVET 18M | 48 / 46 / 48 | 20 / 9 / 10 | 4 / 0 / 0 | 4 / 0 / 0 |
+| Residual GRU | 1 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+The GRU produced only three replies in the allowed space across its shorter-course fits. Its matched language comparison is BRIEF. In the 18M second seed an overlong first answer lost both opportunities. A missed opportunity stays in the denominator. My expectation that the wider circuit would lead was wrong. All nine failed the conversation gate. The physical results depend on the chosen simulated layout, special colours, bounded timeouts, a trained glyph bank, internal letter and tokenizer contacts, a programmed press protocol and the trained Porthole motor. The language transition and fixed optical and motor routines share the returned state. They do not constitute a jointly learned desktop policy.
+
+See [the long writing and recall checks](READING_ROOM.md) for subsequent tests and commands.

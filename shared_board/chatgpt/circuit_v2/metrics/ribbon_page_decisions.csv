@@ -1,0 +1,2 @@
+model,seed,arm,attempted,missing,clean,joint,transfer,both_stories,passed
+rivetbase1,1,rivetbase,6,0,5,0,0,True,False

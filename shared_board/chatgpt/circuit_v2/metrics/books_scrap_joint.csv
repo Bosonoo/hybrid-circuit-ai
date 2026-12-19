@@ -53,6 +53,9 @@ pagebasebase3,bookmark,64,64,64,64,0,64,True,True
 pagebasebase3,loaded,32,32,32,32,0,32,True,True
 pagebasebase3,margin,32,0,0,0,0,0,False,False
 pagebasebase3,own,32,32,32,32,0,32,True,True
+reedbase1,loaded,32,31,31,32,0,31,True,True
+reedbase1,margin,32,2,2,10,0,2,True,False
+reedbase1,own,32,32,32,32,0,32,True,True
 scrapbookbase1,bookmark,64,61,60,61,0,60,True,True
 scrapbookbase1,loaded,32,32,32,32,0,32,True,True
 scrapbookbase1,margin,32,0,0,2,0,0,True,False
@@ -65,3 +68,7 @@ scrapbookbase3,bookmark,64,64,64,64,0,64,True,True
 scrapbookbase3,loaded,32,32,32,32,0,32,True,True
 scrapbookbase3,margin,32,0,0,3,0,0,True,False
 scrapbookbase3,own,32,32,32,32,0,32,True,True
+siltbase1,bookmark,64,64,64,64,0,64,True,True
+siltbase1,loaded,32,32,32,32,0,32,True,True
+siltbase1,margin,32,3,2,6,0,2,True,False
+siltbase1,own,32,32,32,32,0,32,True,True

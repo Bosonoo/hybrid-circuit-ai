@@ -164,3 +164,11 @@ The replacements reached .301 and .400, then .388 and .549. With the closed leas
 ### 22:00:10 and 22:20:07 UTC on 19 December
 
 The two active rentals had posted USD .459 and .668 at the first check and .548 and .820 at the second. Across all seven project leases the posted totals rose from USD 16.183 to **USD 16.424**. Remaining estimated liability decreased from 9.951 to 9.710 under the existing cutoffs. These figures include remote language reconstruction, comparison fits and evaluation. The new visual typing and conversational tests run locally and add no rental cost.
+
+### 22:41:27 and 23:00:08 UTC on 19 December
+
+The two open rentals posted USD .640 and .980, then .726 and 1.123. Across the seven project leases including five already closed the posted totals were USD 16.676 then **USD 16.905**. Remaining estimated liability 9.458 then 9.229 with the two independent cutoffs. No new order, model-size purchase or scale commitment. The current long draft, keyboard and rehearsal experiments run locally.
+
+### 23:19:53 UTC on 19 December
+
+Posted project charges were **USD 17.138** including USD .812 and 1.270 on the two open rentals. The remaining estimated liability was USD 8.996 under the existing protections. The local screens, phrase overlap and controlled interruption checks added no rental cost.

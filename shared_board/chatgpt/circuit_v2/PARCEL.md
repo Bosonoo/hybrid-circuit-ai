@@ -94,3 +94,14 @@ foreach ($f in 'PD4','GP4') {
 & $py -I -B dioder_scores.py
 & $py -B -m unittest test_diode test_dioder test_junction
 ```
+
+### All six DIODER fits
+
+The independent draw tested 128 histories per seed and condition. The table counts correct acceptance of a correction. The other requirements cover unchanged facts, earlier tasks and unauthorized writes.
+
+| New wording | Original | Gate only | Listener only | Both |
+|---|---|---|---|---|
+| Circuit PD4 | 18 / 30 / 112 | 18 / 30 / 112 | 82 / 85 / 128 | 91 / 85 / 128 |
+| GRU GP4 | 4 / 48 / 45 | 4 / 47 / 54 | 109 / 128 / 116 | 112 / 128 / 112 |
+
+Adapting the listener helped most. Together the changes gave 304/384 for the circuit and 352/384 for the GRU, up from 160 and 97. On familiar corrections the corresponding scores were 378 and 384. The circuit's first seed lost eight old successes. In the new histories its three fits made 0, 1 and 5 unauthorized writes. The GRU proposed none on this check. Only GP4 seed 2 passed the entire new panel. This supports the predicted improvement and the expectation of a retention problem. It does not qualify any model family. The two separate exposure draws, other gate failures and the exact matrix comparisons are in [all 96 rows](metrics/dioder_gates.csv), [old skills](metrics/dioder_old.csv) and [controlled changes](metrics/dioder_effects.csv).

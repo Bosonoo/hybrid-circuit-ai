@@ -173,3 +173,9 @@ stanzalarge2,last,live,12,10,10,0,0,0
 stanzalarge2,last,empty,12,10,10,0,0,0
 stanzalarge2,colour,live,12,10,6,1,4,0
 stanzalarge2,colour,empty,12,10,6,3,4,0
+stanzalarge3,first,live,12,9,9,0,0,0
+stanzalarge3,first,empty,12,9,9,0,0,0
+stanzalarge3,last,live,12,9,9,0,0,0
+stanzalarge3,last,empty,12,9,9,0,0,0
+stanzalarge3,colour,live,12,9,4,0,5,0
+stanzalarge3,colour,empty,12,9,4,0,5,0

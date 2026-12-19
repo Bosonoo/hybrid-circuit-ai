@@ -1202,6 +1202,18 @@ def report():
     keywayr_scores.emit()
     import galley_scores
     galley_scores.emit()
+    import galleyr_scores
+    galleyr_scores.emit()
+    import carry_scores
+    carry_scores.emit()
+    import letterprint
+    letterprint.emit()
+    import ribbon_history
+    ribbon_history.emit()
+    import ribbon_repeat
+    ribbon_repeat.emit()
+    import ribbon_page_scores
+    ribbon_page_scores.emit()
     import lasttap_scores
     lasttap_scores.emit()
     import junction_scores

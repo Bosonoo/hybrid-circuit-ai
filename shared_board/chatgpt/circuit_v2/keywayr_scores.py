@@ -83,7 +83,13 @@ def emit():
                 if len(by)==4:
                     out["gates"].append(dict(**tags,**compare(by,edition)))
     for key,rows in out.items():
-        if rows:
+        if key=="visits" and rows:
+            assert all(r["kind"] in ("rc","gru") for r in rows)
+            for kind,suffix in (("rc",""),("gru","_gru")):
+                subset=[r for r in rows if r["kind"]==kind]
+                if subset:
+                    report.output("keywayr_visits"+suffix+".csv",subset)
+        elif rows:
             report.output("keywayr_"+key+".csv",rows)
     print("KEYWAYR",len(out["jobs"]),"experiments",len(out["visits"]),"tests",len(out["gates"]),"comparisons")
 

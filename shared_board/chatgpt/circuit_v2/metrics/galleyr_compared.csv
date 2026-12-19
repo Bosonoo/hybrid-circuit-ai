@@ -1,0 +1,3 @@
+candidate,control,seed,panel,correct_before,correct_after,whole_before,whole_after,second_before,second_after
+briefbase,equalres,1,prior,0,3,0,2,0,2
+briefbase,equalres,1,fresh,0,-1,0,0,0,2

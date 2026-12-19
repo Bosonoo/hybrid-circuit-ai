@@ -83,3 +83,9 @@ foreach ($i in 1,2,3) {
 }
 & $py -I -B even_scores.py
 ```
+
+## Competition and arithmetic repeatability
+
+[MOOR](metrics/books_moor.csv) was compared with a short recent-history bank (SKIFF) and a larger one (HULL). Every fit of all three methods got zero complete pairs at short, middle and long distances. They also completed no six-turn FIRESIDE visit. The [six comparisons](metrics/books_moor_pairs.csv) all failed. Some fits reached the plateau criterion sooner than others. The table explicitly identifies matched stopping points.
+
+[EVEN](metrics/books_even.csv) repeated identical evidence to check whether tiny numerical differences could be mistaken for context use. All CPU checks and all 896 greedy decisions per fit on both devices agreed. On the local GPU, HULL gave 268 / 284 / 294 strict differences despite identical inputs. Largest deviation in a logit was 0.00000954. The numerical tolerance passed and exact repetition on those GPU scores failed. Do not count a preference based on those near ties as a new reasoning result.

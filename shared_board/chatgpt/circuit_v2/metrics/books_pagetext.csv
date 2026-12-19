@@ -1,3 +1,6 @@
 run,seed,n,named,nonempty,opening,ending,pair,pair_correct,interrupt,distinct,largest,correct,distinct_correct,largest_correct,wait_wrong,discuss_wrong,other_wrong
+minglebase1,1,32,31,31,31,31,31,31,31,5,14,31,5,14,0,0,30
 pagebasebase1,1,32,32,32,32,32,32,32,32,6,13,32,6,13,0,0,23
+pagebasebase2,2,32,32,32,32,32,32,32,32,11,13,32,11,13,0,0,0
 scrapbookbase1,1,32,32,32,32,32,32,32,32,4,14,32,4,14,0,0,32
+scrapbookbase2,2,32,32,32,32,32,32,32,32,11,9,32,11,9,0,0,7

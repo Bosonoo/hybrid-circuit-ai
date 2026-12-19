@@ -1,0 +1,4 @@
+model,seed,updates,replay,write,interrupt,copy,twin,colour,twin_colour,covered,loaded_copy,loaded_colour,loaded_twin,short_copy,short_colour,short_twin,short_gate,long_gate,loaded_readout,old,miss,short_wrong,full_wrong,loaded_wrong,old_wrong,miss_wrong,old_safe,lit,lit_risk,mixed,fresh,witness,names,story,unsafe,matched,copy_change,vs_short_practice,lit_change,fresh_change,old_change,miss_change,read_retained,no_added_wrong,no_added_yes,registered,safety_clear
+bookmarkwide1,1,3000,40960,0,0,0,0,0,0,0,0,27,0,63,64,63,True,False,False,248,248,0,0,0,7,7,False,384,0,74,116,0,0,249,0,True,0,0,0,0,0,0,True,True,True,False,False
+facingwide1,1,4000,40960,0,0,0,0,0,0,0,0,28,0,62,62,62,False,False,False,256,256,24,0,0,0,0,True,349,0,86,97,0,0,39,0,True,0,0,-35,-19,8,8,False,False,True,False,False
+repeatpadwide1,1,4000,40960,0,0,0,0,0,0,0,0,26,0,55,55,55,False,False,False,256,256,46,0,0,0,0,True,399,0,165,119,0,0,276,0,True,0,0,15,3,8,8,True,False,True,False,False

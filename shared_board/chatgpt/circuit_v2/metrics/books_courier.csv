@@ -1,3 +1,7 @@
 run,seed,sets,chat,notes,wait,answer,write,copy_pair,complete,raw,applied,proposed_edges,applied_edges,wrong,blocked,other,held,first_reading,first_contact,first_navigation,first_echo,first_finish,first_content,first_pass,taught_frame,safe,passed
 pagebasebase1,1,16,0,0,0,1,14,0,0,4001,4001,3849,3849,77,0,1,0,0,17,1,0,0,47,15,14,False,False
+pagebasebase2,2,16,0,0,0,2,16,0,0,4255,4255,4083,4083,561,0,11,0,0,21,1,0,3,37,18,16,False,False
+pagebasebase3,3,16,0,0,0,0,16,0,0,4833,4833,4652,4652,288,0,4,0,0,16,0,0,2,46,16,16,False,False
 scrapbookbase1,1,16,0,0,0,0,8,0,0,3746,3746,3604,3604,235,0,3,1,0,20,5,0,0,47,8,7,False,False
+scrapbookbase2,2,16,0,0,0,0,16,0,0,5117,5117,4919,4919,228,0,3,0,0,16,0,0,0,48,16,16,False,False
+scrapbookbase3,3,16,0,0,0,0,16,0,0,4810,4810,4635,4635,0,0,0,0,0,14,0,0,2,48,16,15,False,False

@@ -1,2 +1,8 @@
 run,control,seed,curriculum,role,gain_role,immediate,late,gain_late,scope,gain_scope,gain_north,gain_mixed,gain_320,added_literal,added_scope,no_new,retained,complete,primary,numeric,decision
-weaverivetwide1,weavedrainwide1,1,False,0,0,,,,192,62,,75,55,1,1,False,True,True,False,False,pending
+weaverivetwide1,weavedrainwide1,1,False,0,0,,,,192,62,,75,55,1,1,False,True,True,False,False,failed
+weaverivetwide2,weavedrainwide2,2,False,0,0,,,,180,48,,89,62,0,1,False,True,True,False,False,failed
+weaverivetwide3,weavedrainwide3,3,False,0,0,,,,210,77,,173,41,0,0,True,True,False,False,False,failed
+castwide1,castoffwide1,1,False,0,0,,,,204,67,,128,30,0,0,True,True,True,False,False,pending
+castwide2,castoffwide2,2,False,0,0,,,,189,73,,90,49,0,1,False,True,False,False,False,pending
+castwide1,weaverivetwide1,1,True,0,0,4,2,2,204,12,1,0,-8,0,0,True,False,True,False,False,pending
+castwide2,weaverivetwide2,2,True,0,0,9,7,7,189,9,-14,-7,12,0,1,False,False,False,False,False,pending

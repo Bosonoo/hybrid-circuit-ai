@@ -159,6 +159,12 @@ def count(net):
 
 
 def make(kind="rail",size="small",fast=True):
+    if kind in ("skiff","hull","moor"):
+        from book_moor import Moor
+        return Moor(size,fast,kind=kind)
+    if kind in ("glint","haze"):
+        from book_glint import Glint
+        return Glint(size,fast,selective=kind=="glint")
     if kind=="rail":
         return Rail(size,fast)
     if kind in ("live","trace"):

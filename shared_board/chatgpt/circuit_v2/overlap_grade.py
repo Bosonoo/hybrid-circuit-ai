@@ -15,7 +15,15 @@ import release
 
 
 def lineage(config):
-    if config.get("paths"):
+    if config.get("moor"):
+        methods=("salon","fables","moorings")
+    elif config.get("lantern"):
+        methods=("salon","fables","situations")
+    elif config.get("rival"):
+        methods=("salon","ballads","rivals")
+    elif config.get("dispatch"):
+        methods=("salon","ballads","dispatch")
+    elif config.get("paths"):
         methods=("salon","ballads","paths")
     elif config.get("scrap"):
         methods=("salon","ballads","pages")
@@ -72,7 +80,7 @@ def setup(run):
         if cfg.get("prose"):
             assert not cfg["origin"]
             break
-        parent=("marathon" if p.stem.startswith(("speech","consort","stock","crossbar","parallel")) else "bookmark" if p.stem.startswith(("facing","repeatpad")) else "pad" if cfg.get("bookmark") and not cfg.get("scrap") else "prose")+re.search("(?:base|wide|large)[123]$",run)[0]
+        parent=("marathon" if p.stem.startswith(("speech","consort","stock","crossbar","parallel","glow","haze","glint")) else "bookmark" if p.stem.startswith(("facing","repeatpad")) else "pad" if cfg.get("bookmark") and not cfg.get("scrap") else "prose")+re.search("(?:base|wide|large)[123]$",run)[0]
         p=files(parent)
         obj=json.loads(p.read_bytes())
         assert obj["progress"][-1]["sha256"]==cfg["origin"]

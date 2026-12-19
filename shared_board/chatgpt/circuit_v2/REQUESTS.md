@@ -87,3 +87,7 @@ python -I -B -u afterword_scores.py
 python -I -B -u marathon_scores.py
 python -I -B -u cord_scores.py
 ```
+
+## Changes of subject and the next writing trial
+
+At the second 18M extended reading seed the full 128,000 updates completed. After the same 2,000 answer updates it rose from 455 to 492/640 and from 185 to 238/320. That within-seed change and the first seed's early stop leave the across-seed test open. For the first long BALLAD draft, the new CANDID contrasts, code archive and subsequent practice see [the writing and recall notes](AUTHOR.md). On the simulator, all three seeds each of PAGEBASE and SCRAPBOOK scored zero complete sets out of sixteen in [COURIER](metrics/books_courier.csv). Writing when asked was 14/16/16 and 8/16/16, respectively. Nobody passed both copy directions. The learned actions include wrong-field events. No real device was involved.

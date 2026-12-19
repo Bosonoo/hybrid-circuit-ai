@@ -65,9 +65,38 @@ def read(root,name,alphabet):
     return a,m["sha256"]
 
 
+def read_rivals(root,number,alphabet,paired):
+    """Loss-only foil. A nonzero tag can replace one real reply target per visit."""
+    name=f"rivals_{number+3:03d}"
+    m=json.loads((root/(name+".json")).read_text())
+    path=root/(name+".u16")
+    if m["name"]!=name or m["alphabet"]!=alphabet or digest(path)!=m["sha256"]:
+        raise ValueError("corrupt annotation")
+    a=np.fromfile(path,dtype="<u2")
+    if m["tokens"]!=len(a) or len(a)!=len(paired) or m["stats"]["labels"]!=1:
+        raise ValueError("unaligned training labels")
+    sites=np.flatnonzero(a)
+    other=a[sites]
+    own=paired[sites]&CODE
+    if ((other==own)|(other>CODE)|((other<8)&(other!=END))|
+        ((own<8)&(own!=END))|((paired[sites]&ANSWER)==0)).any():
+        raise ValueError("wrong target")
+    boundaries=np.flatnonzero(paired==0)
+    owner=np.searchsorted(boundaries,sites,"right")
+    if (len(boundaries)!=m["documents"] or len(sites)!=m["stats"]["marked"] or
+            10*len(sites)!=7*len(boundaries) or not (np.diff(owner)>0).all()):
+        raise ValueError("annotation count or location")
+    # Check every contrast is in the last response of its document.
+    turns=np.flatnonzero(paired==2)
+    if not np.array_equal(np.searchsorted(turns,sites),
+                          np.searchsorted(turns,np.append(boundaries,len(a))[owner])):
+        raise ValueError("earlier assistant turn")
+    return a,m["sha256"]
+
+
 class Edition:
     def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False,course=False,
-                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False,duet=False,scrap=False,paths=False,dispatch=False):
+                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False,duet=False,scrap=False,paths=False,dispatch=False,rival=False,lantern=False,moor=False):
         self.bytes=torch.tensor(json.loads((root/"bytes.json").read_text()),device=device)
         self.alphabet=digest(root/"alphabet.json")
         self.dev={}
@@ -118,11 +147,23 @@ class Edition:
             if not weave or duet or cast:
                 raise ValueError("use --weave --paths")
             sources=("salon","ballads","paths")
+        if rival:
+            if not weave or cast or paths or duet or ballad or dispatch:
+                raise ValueError("RIVAL requires the weave split alone")
+            sources=("salon","ballads","rivals")
+        if lantern:
+            if not weave or cast or paths or duet or ballad or dispatch or rival:
+                raise ValueError("LANTERN requires the weave split alone")
+            sources=("salon","fables","situations")
+        if moor:
+            if not weave or cast or paths or duet or ballad or dispatch or rival or lantern:
+                raise ValueError("MOOR requires only weave")
+            sources=("salon","fables","moorings")
         if practise and not switch:
             raise ValueError("missing switch source")
         if int(prose)+int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)+int(weave)>1:
             raise ValueError("separate course only")
-        self.shares=(5,6,5) if ballad else (5,3,8) if weave or scrap else (6,5,5) if chronicle else (8,8,0) if prose else (4,4,8) if practise or pad else SHARES
+        self.shares=(5,6,5) if ballad or lantern else (5,3,8) if weave or scrap else (6,5,5) if chronicle else (8,8,0) if prose else (4,4,8) if practise or pad else SHARES
         for g,source,n,count in zip(GROUPS,sources,parts,self.shares,strict=True):
             a,h=read(root,g+"_dev",self.alphabet)
             self.hashes.append(h)
@@ -141,6 +182,15 @@ class Edition:
                 a,h=read(root,source+"_"+format(i,"03d"),self.alphabet)
                 self.hashes.append(h)
                 data.append(a)
+            if source=="rivals":
+                if n!=3:
+                    raise ValueError("exactly three lesson parts")
+                tags=[]
+                for i,a in enumerate(data):
+                    b,h=read_rivals(root,i,self.alphabet,a)
+                    self.hashes.append(h)
+                    tags.append(b)
+                self.rivals=torch.tensor(np.concatenate(tags).astype(np.int32),device=device)
             rows=count*copies
             blob=np.concatenate(data)
             starts=np.flatnonzero(blob==0)
@@ -154,6 +204,11 @@ class Edition:
     def batch(self,step,length):
         t=torch.arange(length+1,device=self.device)[None,:]+step*length
         return torch.cat([a[(p+t)%a.numel()] for a,p in self.series])
+
+    def competitors(self,step,length):
+        _,starts=self.series[-1]
+        t=torch.arange(1,length+1,device=self.device)[None,:]+step*length
+        return self.rivals[(starts+t)%self.rivals.numel()]
 
     def brief_batch(self,step,length):
         # The context preceding a truncated window affects only loss weights.
@@ -195,12 +250,31 @@ def loss_weight(packed,early=None,devices=False):
     return mask*torch.where(ending,3.,1.+early.float())
 
 
-def train_cost(out,packed,early=None,answers=False,devices=False):
+def rival_cost(out,packed,cost,competing,mode):
+    """Auxiliary loss on alternate futures. No CPU dynamic shapes or policy inputs."""
+    if mode not in ("anvil","wick","rival"):
+        raise ValueError("unknown comparison")
+    n=competing.shape[0]
+    vals=out[-n:]
+    valid=(competing!=0).float()
+    denom=valid.sum().clamp_min(1)
+    wick=(valid*cost[-n:]).sum()/denom
+    def at(index):
+        return vals.gather(-1,index.long().unsqueeze(-1)).squeeze(-1).float()
+    difference=at(packed[-n:]&CODE)-at(competing)
+    rival=(valid*F.softplus(2.-difference)).sum()/denom
+    return .15*(float(mode=="wick")*wick+float(mode=="rival")*rival)
+
+
+def train_cost(out,packed,early=None,answers=False,devices=False,competing=None,mode=None):
     loss=token_cost(out,packed)
     mask=loss_weight(packed,early,devices)
     if answers:
         mask=mask*((packed&ANSWER)!=0)
-    return (loss*mask).sum()/mask.sum().clamp_min(1)
+    primary=(loss*mask).sum()/mask.sum().clamp_min(1)
+    if not mode:
+        return primary
+    return primary+rival_cost(out,packed,loss,competing,mode)
 
 
 @torch.no_grad()

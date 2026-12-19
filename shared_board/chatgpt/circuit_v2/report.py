@@ -1066,6 +1066,14 @@ def report():
         breath_scores.emit()
         import cord_scores
         cord_scores.emit()
+        import rival_scores
+        rival_scores.emit()
+        import lantern_scores
+        lantern_scores.emit()
+        import candid_scores
+        candid_scores.emit()
+        import candidbranch_scores
+        candidbranch_scores.emit()
         import cast_scores
         cast_scores.emit()
         import overlap_scores

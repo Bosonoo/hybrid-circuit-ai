@@ -28,13 +28,36 @@ second,long,2026-12-19 16:22:57 UTC,checks,exact,2
 second,long,2026-12-19 16:22:57 UTC,duty,exact,2
 second,long,2026-12-19 16:22:57 UTC,fixture,exact,1
 second,long,2026-12-19 16:22:57 UTC,history,exact,4
-second,long,2026-12-19 16:22:57 UTC,history,in flight,1
+second,long,2026-12-19 16:22:57 UTC,history,exact prefix,1
 second,long,2026-12-19 16:22:57 UTC,request,exact,2
 second,wide,2026-12-19 16:22:50 UTC,checks,exact,102
 second,wide,2026-12-19 16:22:50 UTC,duty,exact,102
 second,wide,2026-12-19 16:22:50 UTC,fixture,exact,2
 second,wide,2026-12-19 16:22:50 UTC,history,exact,130
-second,wide,2026-12-19 16:22:50 UTC,history,in flight,1
+second,wide,2026-12-19 16:22:50 UTC,history,exact prefix,1
 second,wide,2026-12-19 16:22:50 UTC,request,exact,102
 second,wide,2026-12-19 16:22:50 UTC,spell,exact,38
 second,wide,2026-12-19 16:22:50 UTC,witness,exact,68
+third,base,2026-12-19 17:33:59 UTC,checks,exact,99
+third,base,2026-12-19 17:33:59 UTC,duty,exact,99
+third,base,2026-12-19 17:33:59 UTC,fixture,exact,3
+third,base,2026-12-19 17:33:59 UTC,history,exact,127
+third,base,2026-12-19 17:33:59 UTC,request,exact,95
+third,base,2026-12-19 17:33:59 UTC,spell,exact,33
+third,base,2026-12-19 17:33:59 UTC,witness,exact,60
+third,endurance,2026-12-19 17:34:23 UTC,fixture,exact,1
+third,endurance,2026-12-19 17:34:23 UTC,history,exact,1
+third,endurance,2026-12-19 17:34:23 UTC,history,in flight,1
+third,long,2026-12-19 17:34:18 UTC,checks,exact,4
+third,long,2026-12-19 17:34:18 UTC,duty,exact,4
+third,long,2026-12-19 17:34:18 UTC,fixture,exact,1
+third,long,2026-12-19 17:34:18 UTC,history,exact,6
+third,long,2026-12-19 17:34:18 UTC,history,in flight,1
+third,long,2026-12-19 17:34:18 UTC,request,exact,4
+third,wide,2026-12-19 17:34:12 UTC,checks,exact,110
+third,wide,2026-12-19 17:34:12 UTC,duty,exact,110
+third,wide,2026-12-19 17:34:12 UTC,fixture,exact,2
+third,wide,2026-12-19 17:34:12 UTC,history,exact,140
+third,wide,2026-12-19 17:34:12 UTC,request,exact,110
+third,wide,2026-12-19 17:34:12 UTC,spell,exact,46
+third,wide,2026-12-19 17:34:12 UTC,witness,exact,76

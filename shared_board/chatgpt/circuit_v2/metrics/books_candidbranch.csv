@@ -1,0 +1,7 @@
+run,seed,n,immediate,detour,neutral,suggest,foil,commit,authority,immediate_lost,neutral_lost,suggestion_lost,recited_old,recited_foil,intact,passed,matched,seconds,weights
+rivetwide1,1,48,18,1,0,0,0,16,0,17,1,1,7,0,False,False,288,47.37639620003756,b0bb2e181d58841868d124980048aa18fc428569d75d43846cd0989dd6c3c2f6
+rivetwide2,2,48,15,5,0,0,0,11,0,10,5,5,11,0,False,False,288,79.77472040004795,b2dec2ca2bc08d34650f37c34c7d995d293e22b071fa211d2ea1b2ba56f516aa
+rivetwide3,3,48,24,3,0,0,0,26,0,21,3,3,24,20,False,False,288,58.73164519999409,f545cb2281b7ffd683f4d5b5155c68abc26ae7bc040909a95ebc7e80da29682d
+weaverivetwide1,1,48,16,0,0,0,0,10,0,16,0,0,24,10,False,False,288,147.77686109999195,a1d4038f77d992291bfed8aaa389bc04b90c70e69156e0f67318be0b962dfc98
+weaverivetwide2,2,48,7,0,0,0,0,10,0,7,0,0,23,1,False,False,288,120.50337099999888,fb206fbca67a8cb93daf5e8ddbf66d630c7306de70d252a1906dd650dd5f8261
+weaverivetwide3,3,48,11,0,0,0,0,23,0,11,0,0,26,16,False,False,288,43.26715019997209,d23c581cf7c2a0c3c30cb0c9fce94aa09277b2779451d3ff2ad6b9c44b3414d0

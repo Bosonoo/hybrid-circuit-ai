@@ -1,11 +1,12 @@
 group,role,state,n
+books,auxiliary record,digest only,1
 books,auxiliary record,numbers,3
 books,fit and progress,numbers,2
-books,input fingerprint,digest only,117
-books,input fingerprint,numbers,24
+books,input fingerprint,digest only,135
+books,input fingerprint,numbers,26
 books,input fingerprint,same as supplemental,21
 books,lesson or test material,numbers,3
-books,practice counts,numbers,122
+books,practice counts,numbers,136
 books,question or response panel,digest only,3
 books,text or tokenizer,private,14
 books,training trace,numbers,3
@@ -32,15 +33,15 @@ pack,reproduction package,same as supplemental,80
 settings,configuration,digest only,5
 settings,configuration,numbers,1674
 settings,configuration,same as supplemental,1
-worker,auxiliary record,digest only,11
+worker,auxiliary record,digest only,16
 worker,auxiliary record,numbers,241
 worker,auxiliary record,same as supplemental,1
-worker,checkpoint transport,private,26
-worker,diagnostic response,numbers,201
+worker,checkpoint transport,private,44
+worker,diagnostic response,numbers,215
 worker,fit and progress,numbers,1
 worker,hardware fixture,numbers,7
 worker,incomplete fit,numbers,3
-worker,question or response panel,numbers,9
+worker,question or response panel,numbers,6
 worker,rental access or account,private,22
-worker,storage audit,private,76
-worker,transfer receipt,private,62
+worker,storage audit,private,106
+worker,transfer receipt,private,70

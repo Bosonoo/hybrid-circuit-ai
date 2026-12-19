@@ -1,6 +1,8 @@
 run,seed,n,restart,median_long,median_short,long,short,paired,grounded,first_name,late_name,late_item,both_late,long_timeout,exact_name,long_finish,all_terms,ask,began,listed,follow,development,seconds
 marathonwide1,1,12,True,186.5,227.5,0,4,0,0,0,0,4,0,0,0,12,0,0,12,2,0,False,109.619
+marathonwide2,2,12,True,222.5,168.0,0,7,0,0,0,0,0,0,0,0,12,0,0,12,2,0,False,146.283
 speechwide1,1,12,True,46.5,19.0,0,10,0,0,0,0,1,0,0,2,11,0,9,0,12,0,False,127.454
+speechwide2,2,12,True,64.0,22.5,0,6,0,0,0,0,2,0,0,0,12,0,7,0,12,0,False,160.082
 echochargewide1,1,12,True,22.0,18.0,0,7,0,0,0,0,4,0,0,0,12,0,6,0,12,0,False,92.523
 echochargewide2,2,12,True,212.5,117.5,0,5,0,0,2,0,2,0,0,2,12,0,6,0,12,0,False,80.847
 echochargewide3,3,12,True,99.5,104.0,0,4,0,0,2,1,1,0,0,3,11,0,7,0,12,0,False,90.055
@@ -10,6 +12,7 @@ prosewide3,3,12,True,190.0,248.5,0,4,0,0,0,0,0,0,0,0,11,0,0,11,0,0,False,83.778
 rivetwide1,1,12,True,27.5,23.5,0,8,0,0,2,1,1,0,0,3,12,0,10,0,12,2,False,251.031
 rivetwide2,2,12,True,474.0,292.5,0,2,0,0,2,0,0,0,0,4,11,0,9,0,12,0,False,133.787
 rivetwide3,3,12,True,27.5,23.0,0,6,0,0,3,2,0,0,0,4,11,0,12,0,12,0,False,59.072
+balladlarge1,1,12,True,879.5,229.5,4,4,1,0,5,3,1,0,0,7,12,1,12,0,12,1,False,984.33
 echochargelarge1,1,12,True,181.5,302.5,0,2,0,0,2,1,1,0,0,4,11,0,10,0,12,0,False,279.241
 echochargelarge2,2,12,True,81.5,119.0,0,7,0,0,3,0,0,0,0,3,12,0,6,0,12,0,False,485.793
 echochargelarge3,3,12,True,173.5,127.5,1,6,0,0,2,0,3,0,0,3,12,0,8,0,12,0,False,436.571

@@ -477,7 +477,7 @@ second,base,2026-12-19 16:22:39 UTC,witness,wroles_switchbase3,,,,exact,55b17ef2
 second,endurance,2026-12-19 16:23:03 UTC,fixture,control,,,,exact,c6e9e2a9deb374627d3223830d82eaadd2c5e40a17d3bee9a28e7b431556eee1
 second,long,2026-12-19 16:22:57 UTC,history,marathonprewide,finished,110,12,exact,17d8c4ed2445b4abd272b936ca99938585ece0d3596b39d156ab62f3597e54fb
 second,long,2026-12-19 16:22:57 UTC,history,marathonwide1,finished,124000,2612,exact,1e1cdec29764a9891b06fb45344d630351fdcf9bcb151dc88df814bba6f06b15
-second,long,2026-12-19 16:22:57 UTC,history,marathonwide2,train,39050,829,in flight,e2496ddc716cb18f8d30db2fc525b2bdafeae5cd46e3231420e33140c10e0726
+second,long,2026-12-19 16:22:57 UTC,history,marathonwide2,train,39050,829,exact prefix,e2496ddc716cb18f8d30db2fc525b2bdafeae5cd46e3231420e33140c10e0726
 second,long,2026-12-19 16:22:57 UTC,history,speechprewide,finished,110,12,exact,53f75f5f7c979c0428301960376753e27a360afbf2c91a25a2dba7bc750b5e0b
 second,long,2026-12-19 16:22:57 UTC,history,speechwide1,finished,2000,52,exact,44bd1a5f2aa47c543d5ee5b41af6db51603eedf1f91a4dca73fdc03cc0d77687
 second,long,2026-12-19 16:22:57 UTC,fixture,control,,,,exact,d50b1aaa9933180035903de1bab9aff8299f227ddda5028d416ecc2e07f37c53
@@ -607,7 +607,7 @@ second,wide,2026-12-19 16:22:50 UTC,history,weavedrainwide1,finished,12000,257,e
 second,wide,2026-12-19 16:22:50 UTC,history,weaveprewide,finished,110,12,exact,c820c964752d6186b4eb649d4d829d4ce61baf3c2a8519f56ef492f863e8ea93
 second,wide,2026-12-19 16:22:50 UTC,history,weaverivetprewide,finished,110,12,exact,efd97f2eb367a8ff7198ff95dcedd01ec5d8a5fafaab3f43ee44ff339b15c6f2
 second,wide,2026-12-19 16:22:50 UTC,history,weaverivetwide1,finished,12000,257,exact,1d9866c96f5c9d802fddbf7e8d2c1ab0296c8562dca0765633407c1ccc36822b
-second,wide,2026-12-19 16:22:50 UTC,history,weaverivetwide2,train,1800,45,in flight,9fe3fb919290c01504f159082c299c90b2bc165c39a3238ae1e23fdb608683fb
+second,wide,2026-12-19 16:22:50 UTC,history,weaverivetwide2,train,1800,45,exact prefix,9fe3fb919290c01504f159082c299c90b2bc165c39a3238ae1e23fdb608683fb
 second,wide,2026-12-19 16:22:50 UTC,history,weavewide1,finished,12000,257,exact,9bf7c6cafac7b97677ec8396decd8789eb263850a4fd1f815cb12c08b16c6b14
 second,wide,2026-12-19 16:22:50 UTC,history,weavewide2,finished,12000,263,exact,17a6add1a402b67e1f5bc1b8e290972b705414095bb48c1709b4bbec603dd3cf
 second,wide,2026-12-19 16:22:50 UTC,history,weavewide3,finished,6000,137,exact,2d72060c4bd0e4d08df1bdc5ababbcd28e8e48e786b38aeb41eecf8e23fb7e96

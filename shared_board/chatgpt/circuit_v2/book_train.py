@@ -111,7 +111,7 @@ def fit(args):
     if args.pad!=(args.kind in ("pad","scrapbook","mingle")):
         raise ValueError("optical contacts and lessons must agree")
     data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course,
-                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast,ballad=args.ballad,duet=args.duet,scrap=args.scrap,paths=args.paths,dispatch=args.dispatch)
+                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast,ballad=args.ballad,duet=args.duet,scrap=args.scrap,paths=args.paths,dispatch=args.dispatch,rival=bool(args.rival),lantern=args.lantern,moor=args.moor)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -121,6 +121,24 @@ def fit(args):
                 peak=args.peak,target=args.target,optimizer="AdamW(.9,.95,.08)",clip=1.,
                 origin=args.origin,stop=args.stop,interval=args.interval,code={v:digest(Path(__file__).with_name(v)) for v in
                 ("book_cell.py","book_scan.py","book_train.py","book_stream.py","book_control.py","book_residual.py")})
+    if args.lantern:
+        if not args.brief or not args.answers or args.kind not in ("glint","haze","cadenza") or args.cord:
+            raise ValueError("LANTERN comparison")
+        config.update(lantern=True)
+    if args.moor!=(args.kind in ("skiff","hull","moor")):
+        raise ValueError("use one prospective memory condition")
+    if args.moor:
+        if not args.brief or not args.answers or args.cord or args.length!=256 or args.copies!=1:
+            raise ValueError("MOOR comparison")
+        config.update(moor=True)
+        config["code"]["book_moor.py"]=digest(Path(__file__).with_name("book_moor.py"))
+    if args.kind in ("glint","haze","skiff","hull","moor"):
+        for f in ("book_glint.py","book_pledge.py","book_affix.py","book_rivet.py","book_cadenza.py"):
+            config["code"][f]=digest(Path(__file__).with_name(f))
+    if args.rival:
+        if not args.answers or not args.brief or args.cord or args.kind!="rivet" or args.length!=256 or args.copies!=1:
+            raise ValueError("RIVAL compares identical fixed RIVET streams")
+        config.update(rival=args.rival)
     if args.dispatch:
         config.update(dispatch=True)
     if args.paths:
@@ -209,8 +227,12 @@ def fit(args):
         if args.origin:
             if not args.initial or digest(args.initial)!=args.origin:
                 raise ValueError("requires matched predecessor")
-            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza","duet","chorus","scrapbook","mingle","crossbar","parallel") and args.initial.stat().st_size!=4*count(net):
-                if args.kind in ("crossbar","parallel"):
+            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza","duet","chorus","scrapbook","mingle","crossbar","parallel","glint","haze","skiff","hull","moor") and args.initial.stat().st_size!=4*count(net):
+                if args.moor:
+                    from book_moor import transplant
+                elif args.kind in ("glint","haze"):
+                    from book_glint import transplant
+                elif args.kind in ("crossbar","parallel"):
                     from book_crossbar import transplant
                 elif args.kind in ("scrapbook","mingle"):
                     from book_scrap import transplant
@@ -299,7 +321,8 @@ def fit(args):
                 output,next_state=net.practice(pair[:,:-1],prev)
             else:
                 output,next_state=net((pair[:,:-1]&CODE).long(),prev)
-        loss=train_cost(output,pair[:,1:],early,args.answers,args.pad)
+        tags=data.competitors(step-1,args.length) if args.rival else None
+        loss=train_cost(output,pair[:,1:],early,args.answers,args.pad,tags,args.rival)
         loss.backward()
         grad=torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
         opt.step()
@@ -376,6 +399,9 @@ def parser():
     p.add_argument("--duet",action="store_true")
     p.add_argument("--scrap",action="store_true")
     p.add_argument("--paths",action="store_true")
+    p.add_argument("--lantern",action="store_true")
+    p.add_argument("--moor",action="store_true")
+    p.add_argument("--rival",choices=("anvil","wick","rival"))
     p.add_argument("--dispatch",action="store_true")
     p.add_argument("--ballad",action="store_true")
     p.add_argument("--cord",choices=("short","through"))

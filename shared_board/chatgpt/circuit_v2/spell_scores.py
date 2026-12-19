@@ -98,7 +98,7 @@ def emit():
     fresh={}
     for p in sorted(report.DATA.glob("v2workspace*/request_*.json")):
         tag=p.stem[len("request_"):]
-        if not re.fullmatch("(?:pin|mute|learn|affix|misfold|chapter|rivet|drain|bind|pool|weave|weavebind|weaverivet|weavedrain|cast|castoff|ballad|stanza|cadenza|solo|duet|chorus|marathon|speech|consort|pagebase|scrapbook|mingle|stock|crossbar|parallel)(?:base|wide|large)[123]",tag):
+        if not re.fullmatch("(?:pin|mute|learn|affix|misfold|chapter|rivet|drain|bind|pool|weave|weavebind|weaverivet|weavedrain|cast|castoff|ballad|stanza|cadenza|solo|duet|chorus|marathon|speech|consort|pagebase|scrapbook|mingle|stock|crossbar|parallel|cord|cutline|dispatch|dispatchlink|anvil|wick|rival|glow|haze|glint|skiff|hull|moor|silt|reed|slate|quartz|rebind|bindery|fleck|spine)(?:base|wide|large)[123]",tag):
             continue
         model=report.read(p.with_name(tag+".json").relative_to(report.DATA))
         assert model["plan"]["config"]["alphabet"]==ALPHABET

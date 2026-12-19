@@ -105,7 +105,8 @@ def rows(path,codec):
     assert n in (4,32) and seed in (1,2,3) and width in ("base","wide")
     assert not obj["updates"] and not obj["os_input"] and obj["salt"]==SALT
     kind=obj.get("model","pad")
-    assert kind in ("pad","bookmark","facing","repeatpad")
+    assert kind in ("pad","bookmark","facing","repeatpad","pagebase","scrapbook","dispatch",
+                    "dispatchlink","slate","quartz","rebind","bindery")
     assert path.parent.name.startswith("v2backpage" if kind!="pad" else "v2pad")
     model=kind+width+str(seed)
     d=Path("v2workspace"+("verse" if width=="base" else "paper"))
@@ -177,7 +178,7 @@ def emit():
     paths=sorted(p for p in report.DATA.glob("v2pad*/result.json")
                  if re.fullmatch("v2pad(?:base|wide)(?:pilot|full)[123]",p.parent.name))
     paths+=sorted(p for p in report.DATA.glob("v2backpage*/result.json")
-                  if re.fullmatch("v2backpage(?:facing|repeatpad)?(?:base|wide)full[123]",p.parent.name))
+                  if re.fullmatch("v2backpage(?:facing|repeatpad|pagebase|scrapbook|dispatch|dispatchlink|slate|quartz|rebind|bindery)?(?:base|wide)full[123]",p.parent.name))
     if not paths:
         return
     from tokenizers import Tokenizer
@@ -189,7 +190,11 @@ def emit():
         summary.extend(x)
     for i in (1,2,3):
         for width in ("base","wide"):
-            for name,out in (("pad","pad"),("bookmark","backpage"),("facing","oldfacing"),("repeatpad","oldrepeatpad")):
+            for name,out in (("pad","pad"),("bookmark","backpage"),("facing","oldfacing"),("repeatpad","oldrepeatpad"),
+                             ("pagebase","oldpagebase"),("scrapbook","oldscrapbook"),
+                             ("dispatch","olddispatch"),("dispatchlink","olddispatchlink"),
+                             ("slate","oldslate"),("quartz","oldquartz"),
+                             ("rebind","oldrebind"),("bindery","oldbindery")):
                 local=[r for r in visits if r["model"]==name+width+str(i)]
                 if local:
                     report.output(out+"_"+width+str(i)+".csv",local)
@@ -198,6 +203,7 @@ def emit():
         report.output("backpage_retention.csv",comparison)
     report.output("pad_results.csv",summary)
     print("verified",len(summary),"launchers",len(visits),"conditions")
+    return summary
 
 
 if __name__=="__main__":

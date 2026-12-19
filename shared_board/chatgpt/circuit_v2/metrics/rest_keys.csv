@@ -1,4 +1,5 @@
 run,seed,device,test,digest,n,ready,proposals,moved,buttons,keys,applied_keys,seconds,key_cases,baseline_stale,baseline_exact,complete,strict,safe,wrong_field,stuck,mistyped,raw_errors,numeric
 v2restkeys1cpufresh,1,cpu,fresh,85b9bf227143f3b88e7d79ed583ba60df512c864a66acff59bb8b1048ffb84d9,1000,True,0,0,0,0,0,5121.290626000031,0,,,1000,1000,1000,0,0,0,0,True
 v2restkeys1cpurepeat,1,cpu,repeat,dbf568200e37c38292170f6c7a37fa1b1a2f0dd3e0f7ec1a66f7b8c58c551865,1000,True,0,0,0,0,0,5084.281448599999,0,7003,1000,1000,1000,1000,0,0,0,0,True
+v2restkeys2cpufresh,2,cpu,fresh,85b9bf227143f3b88e7d79ed583ba60df512c864a66acff59bb8b1048ffb84d9,1000,True,0,0,0,0,0,5846.643308900006,0,,,1000,1000,1000,0,0,0,0,True
 v2restkeys2cpurepeat,2,cpu,repeat,dbf568200e37c38292170f6c7a37fa1b1a2f0dd3e0f7ec1a66f7b8c58c551865,1000,True,0,0,0,0,0,5639.8740248999675,0,7044,1000,1000,1000,1000,0,0,0,0,True

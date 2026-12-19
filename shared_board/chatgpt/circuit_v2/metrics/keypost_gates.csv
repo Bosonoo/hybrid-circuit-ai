@@ -1,0 +1,3 @@
+edition,kind,seed,optical,positive,quiet,negatives,confirmed,fresh_pairs
+keypost,rc,1,False,False,True,True,False,
+keypostr,rc,1,True,True,True,True,True,True

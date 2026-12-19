@@ -128,3 +128,21 @@ Posted V2 **USD 12.514** on the provider's itemised bills, 114.728 shared credit
 ## 18:33:04 UTC, 19 December
 
 Gross V2 charges posted so far **USD 13.092**. Closed 2.147, medium reading extension 1.058, larger reading extension 0.426, intervention 4.722, larger model 4.739. Balance displayed 114.147. All four continuing orders have the original independent stops and costs include the billed disk and transfers. The extra label file for SPINE was 9,019,225 bytes. No fresh orders or increase in spending limits for this work.
+
+### 19 December, 19:05:35 UTC
+
+Posted USD 13.811 cumulative. The closed 5080 was 2.147. The two active 4090s were 4.973 and 4.960. The two active 5080s were 1.205 and .526. Includes the interrupted SOLO attempt and retry insofar as posted. All figures are provisional until settlement. No new order.
+
+### 19 December, 19:53:02 UTC
+
+Posted total **USD 14.826**. Closed optical 2.147. The medium and large extensions were 1.411 and .666, the two original language workers 5.298 and 5.304, all four still active under timed cutoffs. Shared balance displayed 112.382. The first read timed out. A slower read retrieved the itemised statement. Local POSTMARK and TURNABOUT have no additional rental. HAZE proof retrieval was delayed by a stale local model-name list. The verified original 110-step run was used, without refitting.
+
+### 20:04:34 UTC on 19 December
+
+Posted **USD 15.030** after three confirmed early closures, with one remaining order. Closed 2.147, 5.355, 5.359 and 1.465. Continuing .704. Balance 112.191. Allow an estimated additional 2.299 for previous commitments and billing lag. Provider status checks showed two unrelated inactive items. They remain untouched.
+
+Conditional recovery under the same USD 50 internal ceiling and USD 200 project ceiling. At the checked 5080 quote .264889 per hour including disk, 11.6 hours and 12 GB at up to .006511 per GB would cost at most 3.94 including a 25% margin. The .450370 quoted 4090, with .012 per GB and the same assumptions, would be 6.71. Three such bounded recovery orders fit even with the previous commitments. Each needs fresh billing, rate, availability and independent timers. Require less than 7.35 forecast per replacement and terminate on idle, verification failure or completion. Count the failed starts and any replay time too.
+
+### 20:13:25 UTC on 19 December
+
+All five initial orders confirmed closed. Provider statement total **USD 15.056** including .724 on the final 5080. The public balance figure is provisional, as are all totals before settlement. Remaining shared credit displayed 112.162. The 52M direct reading checkpoint was verified locally. Its later answer fit completed its primary tests and lost transport after 150,994,944 of 207,856,672 bytes. No credit for a usable answer model until restored. The first recovery quote was aborted before purchase because the active resource set changed during verification. Another search had no fitting 4090 quote. Recheck status and price before any further order.

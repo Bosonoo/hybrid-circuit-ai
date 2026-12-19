@@ -515,7 +515,7 @@ third,base,2026-12-19 17:33:59 UTC,witness,wroles_stanzalarge1,,,,exact,d854a28f
 third,base,2026-12-19 17:33:59 UTC,witness,wroles_switchbase1,,,,exact,79947d12a9a015ec6a0c4078ff01e0cd3db478bf80e92e81c0c5cc84abad5e8d
 third,base,2026-12-19 17:33:59 UTC,witness,wroles_switchbase2,,,,exact,816b92a9f9fe168b43f90db7210227f065a3577096172c6c813dddec6a97529d
 third,base,2026-12-19 17:33:59 UTC,witness,wroles_switchbase3,,,,exact,55b17ef2da7ce12e2027fe82f13ae6a303995c01cb12171b59750adb914d1846
-third,endurance,2026-12-19 17:34:23 UTC,history,marathonlarge1,train,20500,432,in flight,75e9fee6d0de4eed257501bea87c36b2b7c7b19e8fb9a3e5c91b314a698bd4d9
+third,endurance,2026-12-19 17:34:23 UTC,history,marathonlarge1,train,20500,432,exact prefix,75e9fee6d0de4eed257501bea87c36b2b7c7b19e8fb9a3e5c91b314a698bd4d9
 third,endurance,2026-12-19 17:34:23 UTC,history,marathonprelarge,finished,110,12,exact,b5d0ce7f7e433fa0f713eeb30542d9cd277e96a780e3e66f4908de15cb7610d1
 third,endurance,2026-12-19 17:34:23 UTC,fixture,control,,,,exact,c6e9e2a9deb374627d3223830d82eaadd2c5e40a17d3bee9a28e7b431556eee1
 third,long,2026-12-19 17:34:18 UTC,history,marathonprewide,finished,110,12,exact,17d8c4ed2445b4abd272b936ca99938585ece0d3596b39d156ab62f3597e54fb

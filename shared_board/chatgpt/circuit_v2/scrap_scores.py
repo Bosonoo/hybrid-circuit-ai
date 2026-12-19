@@ -181,12 +181,14 @@ def emit():
     document_scores.emit(allrows,pooled)
     reference=[d for d in metadata if d["run"].startswith("bookmark")]
     for name in sorted({d["run"] for d in metadata if not d["run"].startswith("bookmark")}):
-        assert re.fullmatch("(pagebase|scrapbook|mingle|dispatch|dispatchlink|silt|reed|slate)(wide|base)[123]",name)
+        assert re.fullmatch("(pagebase|scrapbook|mingle|dispatch|dispatchlink|silt|reed|slate|quartz|rebind|bindery)(wide|base)[123]",name)
         report.output("books_scrap_trials_"+name+".csv",[x for x in metadata if x["run"]==name])
     for label,rows in (("scrap",allrows),("scrap_trials",reference),("scrap_joint",pooled)):
         if rows:
             report.output("books_"+label+".csv",rows)
     print(len(allrows),"tasks",len(pooled),"joint",sum(d["joint"] for d in pooled),"structural screens")
+    return {r["run"]:document_scores.signal(r["run"],allrows,pooled) for r in allrows
+            if r["study"]=="own" and r["key"]=="write"}
 
 
 if __name__=="__main__":

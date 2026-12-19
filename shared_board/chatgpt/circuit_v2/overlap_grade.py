@@ -21,6 +21,8 @@ def lineage(config):
         methods=("salon","fables","situations")
     elif config.get("rival"):
         methods=("salon","ballads","rivals")
+    elif config.get("bindery"):
+        methods=("salon","volumes","errands")
     elif config.get("dispatch"):
         methods=("salon","ballads","dispatch")
     elif config.get("paths"):

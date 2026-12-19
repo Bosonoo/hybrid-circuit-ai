@@ -1,17 +1,17 @@
 group,role,state,n
-books,auxiliary record,digest only,1
+books,auxiliary record,digest only,2
 books,auxiliary record,numbers,3
 books,fit and progress,numbers,2
-books,input fingerprint,digest only,140
-books,input fingerprint,numbers,27
+books,input fingerprint,digest only,147
+books,input fingerprint,numbers,28
 books,input fingerprint,same as supplemental,21
 books,lesson or test material,numbers,3
-books,practice counts,numbers,137
+books,practice counts,numbers,142
 books,question or response panel,digest only,3
 books,text or tokenizer,private,17
 books,training trace,numbers,3
-local,auxiliary record,digest only,6
-local,auxiliary record,numbers,535
+local,auxiliary record,digest only,7
+local,auxiliary record,numbers,561
 local,auxiliary record,same as primary,4
 local,auxiliary record,same as supplemental,79
 local,diagnostic response,numbers,5
@@ -25,7 +25,7 @@ local,question or response panel,same as supplemental,3
 local,simulator trace,digest only,8
 local,simulator trace,numbers,23
 local,simulator trace,same as supplemental,80
-local,training trace,numbers,191
+local,training trace,numbers,213
 pack,reproduction package,digest only,9
 pack,reproduction package,numbers,17
 pack,reproduction package,same as primary,915
@@ -33,15 +33,15 @@ pack,reproduction package,same as supplemental,80
 settings,configuration,digest only,5
 settings,configuration,numbers,1674
 settings,configuration,same as supplemental,1
-worker,auxiliary record,digest only,20
-worker,auxiliary record,numbers,243
+worker,auxiliary record,digest only,24
+worker,auxiliary record,numbers,245
 worker,auxiliary record,same as supplemental,1
-worker,checkpoint transport,private,45
-worker,diagnostic response,numbers,228
-worker,fit and progress,numbers,2
+worker,checkpoint transport,private,44
+worker,diagnostic response,numbers,251
+worker,fit and progress,numbers,5
 worker,hardware fixture,numbers,7
-worker,incomplete fit,numbers,3
-worker,question or response panel,numbers,14
-worker,rental access or account,private,22
-worker,storage audit,private,120
-worker,transfer receipt,private,71
+worker,incomplete fit,numbers,4
+worker,question or response panel,numbers,20
+worker,rental access or account,private,30
+worker,storage audit,private,134
+worker,transfer receipt,private,72

@@ -1003,6 +1003,7 @@ def report():
     import beaconr_scores
     beaconr_scores.emit()
 
+    pages=pad_evidence=None
     if (DATA/"v2books/release_floor.json").exists():
         import book_scores
         book_scores.emit()
@@ -1021,7 +1022,7 @@ def report():
         spell_scores.emit()
         expiry_scores.emit()
         fold_scores.emit()
-        pad_scores.emit()
+        pad_evidence=pad_scores.emit()
         import bookmark_scores
         bookmark_scores.emit()
         import roomlight_scores
@@ -1057,7 +1058,7 @@ def report():
         import voicework_scores
         voicework_scores.emit()
         import scrap_scores
-        scrap_scores.emit()
+        pages=scrap_scores.emit()
         import pagetext_scores
         pagetext_scores.emit()
         import crossbar_scores
@@ -1141,6 +1142,18 @@ def report():
 
     import dial_scores
     dial_scores.emit()
+    import manuscript_scores
+    writing=manuscript_scores.emit()
+    import pageclock_scores
+    pageclock_scores.emit(pad_evidence,pages,writing)
+    import turnabout_scores
+    turnabout_scores.emit()
+    import porthole_scores
+    porthole_scores.emit()
+    import keypost_scores
+    keypost_scores.emit()
+    import waitkey_scores
+    waitkey_scores.emit()
 
     import break_scores
     break_scores.emit()

@@ -25,7 +25,7 @@ HOME=ROOT.parent/"reuse12"
 GROUPS={"chat":26,"fiction":25,"discussion":3,"library":3,"changes":3,
         "discuss":1,"chapters":1,"switch":1,"practice":1,"inkpad":1,"bookmarks":1,"facing":1,
         "dialogues":2,"novellas":1,"counterfacts":3,"castclean":3,"salon":3,"ballads":2,"voices":3,"pages":3,"paths":3,
-        "rivals":3,"fables":3,"situations":3,"dispatch":3,"moorings":3}
+        "rivals":3,"fables":3,"situations":3,"dispatch":3,"moorings":3,"volumes":2,"errands":3}
 
 
 @lru_cache(100000)

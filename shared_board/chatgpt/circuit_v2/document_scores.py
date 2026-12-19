@@ -53,16 +53,19 @@ def companion(r,k,w,i,codec):
     folder=ref.parent.relative_to(report.DATA)
     m=report.read(ref.relative_to(report.DATA))
     c=m["plan"]["config"]
-    prior=report.read(folder/("prose"+w+str(i)+".json"))
+    extra=k in ("rebind","bindery")
+    parent="quartz" if extra else "prose"
+    prior=report.read(folder/(parent+w+str(i)+".json"))
+    assert bool(c.get("bindery"))==(k=="bindery")
     assert c["origin"]==prior["progress"][-1]["sha256"]
     assert c["seed"]==i and c["kind"]=={"pagebase":"pad","mingle":"mingle","scrapbook":"scrapbook","dispatch":"pad","dispatchlink":"scrapbook",
-                 "silt":"silt","reed":"reed","slate":"slate"}[k]
-    assert c["size"]=={"wide":"medium","base":"small"}[w] and c["target"]==12000
+                 "silt":"silt","reed":"reed","slate":"slate","quartz":"quartz","rebind":"quartz","bindery":"quartz"}[k]
+    assert c["size"]=={"wide":"medium","base":"small"}[w] and c["target"]==(16000 if extra else 12000)
     assert c["answers"] and c["brief"] and c["shares"]==[5,3,8] and c["parts"]=="3,2,3"
     assert c["batch"]==16 and c["length"]==256 and c["stop"]==3 and c["interval"]==1000
-    assert c["peak"]==.00036 and c["warm"]==250 and c["clip"]==1 and c["scrap"] and c["bookmark"]
+    assert c["peak"]==(.0002 if extra else .00036) and c["warm"]==250 and c["clip"]==1 and c["scrap"] and c["bookmark"]
     e=ready[0]
-    return dict(cfg=c,initial=initial(folder,k,w,m),all_steps=e["last"]==12000 and
+    return dict(cfg=c,initial=initial(folder,k,w,m),all_steps=e["last"]==c["target"] and
                 (e["replay"]==40960 if i==1 else e["first"]==0),fields=dict(r,steps=e["last"],
                 scope=fixed[0]["correct"],ordinary=ready[1]["own"],fresh=ready[2]["complete"]))
 

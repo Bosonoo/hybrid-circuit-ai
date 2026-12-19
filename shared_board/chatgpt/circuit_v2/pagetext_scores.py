@@ -60,7 +60,7 @@ def count(file):
 def emit():
     rows=[]
     for p in sorted(report.DATA.glob("v2scrap_*_own/result.json")):
-        if re.fullmatch(r"v2scrap_(?:pagebase|mingle|scrapbook|dispatch|dispatchlink|silt|reed|slate)(?:base|wide)[1-3]_own",p.parent.name):
+        if re.fullmatch(r"v2scrap_(?:pagebase|mingle|scrapbook|dispatch|dispatchlink|silt|reed|slate|quartz|rebind|bindery)(?:base|wide)[1-3]_own",p.parent.name):
             rows.append(count(p.relative_to(report.DATA)))
     if rows:
         report.output("books_pagetext.csv",rows)

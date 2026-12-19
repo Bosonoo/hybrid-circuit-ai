@@ -536,7 +536,7 @@ fourth,base,2026-12-19 18:25:36 UTC,witness,wroles_stanzalarge2,,,,exact,cef168a
 fourth,base,2026-12-19 18:25:36 UTC,witness,wroles_switchbase1,,,,exact,79947d12a9a015ec6a0c4078ff01e0cd3db478bf80e92e81c0c5cc84abad5e8d
 fourth,base,2026-12-19 18:25:36 UTC,witness,wroles_switchbase2,,,,exact,816b92a9f9fe168b43f90db7210227f065a3577096172c6c813dddec6a97529d
 fourth,base,2026-12-19 18:25:36 UTC,witness,wroles_switchbase3,,,,exact,55b17ef2da7ce12e2027fe82f13ae6a303995c01cb12171b59750adb914d1846
-fourth,endurance,2026-12-19 18:26:02 UTC,history,marathonlarge1,train,61800,1300,in flight,71d963dd466140d7b15495d33ede1bd99a26cc113e0aa74eaf7ee031bb930bc7
+fourth,endurance,2026-12-19 18:26:02 UTC,history,marathonlarge1,train,61800,1300,exact prefix,71d963dd466140d7b15495d33ede1bd99a26cc113e0aa74eaf7ee031bb930bc7
 fourth,endurance,2026-12-19 18:26:02 UTC,history,marathonprelarge,finished,110,12,exact,b5d0ce7f7e433fa0f713eeb30542d9cd277e96a780e3e66f4908de15cb7610d1
 fourth,endurance,2026-12-19 18:26:02 UTC,fixture,control,,,,exact,c6e9e2a9deb374627d3223830d82eaadd2c5e40a17d3bee9a28e7b431556eee1
 fourth,long,2026-12-19 18:25:56 UTC,history,marathonprewide,finished,110,12,exact,17d8c4ed2445b4abd272b936ca99938585ece0d3596b39d156ab62f3597e54fb
@@ -544,7 +544,7 @@ fourth,long,2026-12-19 18:25:56 UTC,history,marathonwide1,finished,124000,2612,e
 fourth,long,2026-12-19 18:25:56 UTC,history,marathonwide2,finished,128000,2702,exact,0b2e00bbea3bb864950029290d6eec276236cba81fddccedf261797f2abbe012
 fourth,long,2026-12-19 18:25:56 UTC,history,marathonwide3,finished,125000,2639,exact,2fab19e877a9cf478e8c4564820935f0894f61c42912d2626297fb74e818b0b2
 fourth,long,2026-12-19 18:25:56 UTC,history,parallelprewide,finished,110,12,exact,4427b6d4426aa8980c96362983dc3861bd78b693eb0fc0585feaa20614e5a5ef
-fourth,long,2026-12-19 18:25:56 UTC,history,parallelwide1,train,7300,155,in flight,33e31053937936d5b4826397d8b39170c85bed104bc89d0d939e30232967ee7e
+fourth,long,2026-12-19 18:25:56 UTC,history,parallelwide1,train,7300,155,exact prefix,33e31053937936d5b4826397d8b39170c85bed104bc89d0d939e30232967ee7e
 fourth,long,2026-12-19 18:25:56 UTC,history,speechprewide,finished,110,12,exact,53f75f5f7c979c0428301960376753e27a360afbf2c91a25a2dba7bc750b5e0b
 fourth,long,2026-12-19 18:25:56 UTC,history,speechwide1,finished,2000,52,exact,44bd1a5f2aa47c543d5ee5b41af6db51603eedf1f91a4dca73fdc03cc0d77687
 fourth,long,2026-12-19 18:25:56 UTC,history,speechwide2,finished,2000,58,exact,f81db219b2e96faf09c22a4f23d0bdbe4d40e075c3a1a4742802bdb42214c9e6
@@ -695,7 +695,7 @@ fourth,wide,2026-12-19 18:25:49 UTC,history,rivetwide2,finished,6000,137,exact,a
 fourth,wide,2026-12-19 18:25:49 UTC,history,rivetwide3,finished,10000,222,exact,acc4fa40e12091513d76e4c74f510b3c0b6fd190e4cee6f7597db99b6e6e8f85
 fourth,wide,2026-12-19 18:25:49 UTC,history,soloprewide,finished,110,12,exact,e7b5159438c3d119bd2a6efee94bc1be9e9377f6117161ab7116689ec5e933ba
 fourth,wide,2026-12-19 18:25:49 UTC,history,solowide1,finished,12000,257,exact,29e36eae399f6edab77b2461459fe58d13839c7376990505bfc1881aa05dd941
-fourth,wide,2026-12-19 18:25:49 UTC,history,solowide2,train,7100,158,in flight,a5209b408d3749d0bc3fce81f97e37ee7910c974ba9739931f5391f7b5903198
+fourth,wide,2026-12-19 18:25:49 UTC,history,solowide2,train,7100,158,exact prefix,a5209b408d3749d0bc3fce81f97e37ee7910c974ba9739931f5391f7b5903198
 fourth,wide,2026-12-19 18:25:49 UTC,history,switchprewide,finished,110,12,exact,0b358ae38a9c43ca965bdf2f99b6c58f073e92704e69fa8f883020c61df3f688
 fourth,wide,2026-12-19 18:25:49 UTC,history,switchwide1,finished,2000,53,exact,cdd326b5ee6142af84473ef66ec14b4987cb4cfa5d99587d6206051729e60d1c
 fourth,wide,2026-12-19 18:25:49 UTC,history,switchwide2,finished,2000,59,exact,7eba47488d7ff80f2e23c43615eb0e04f45d8701e26124215e641f7805eee173

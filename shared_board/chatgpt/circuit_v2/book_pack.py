@@ -19,7 +19,7 @@ PROGRAMS=("book_cell.py","book_scan.py","book_stream.py","book_train.py","book_c
 REFUSE=r"(?i)(?:users[\\/]|[A-Za-z]:[\\/]|https?:|[.\w+-]+@[a-z0-9.-]+\.[a-z]+|bearer.\w+|(?:ghp_|hf_|AKIA)\w{15,})"
 
 
-def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False,duet=False,scrap=False,paths=False,dispatch=False,rival=False,lantern=False,moor=False):
+def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False,ballad=False,duet=False,scrap=False,paths=False,dispatch=False,rival=False,lantern=False,moor=False,bindery=False):
     if code and (mix or course or switch or pad or chronicle or weave) or int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)+int(weave)>1:
         raise ValueError("alternate mix requires existing held data")
     if not re.fullmatch("edition[a-z0-9]+",label):
@@ -80,6 +80,10 @@ def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=F
         if not scrap:
             raise ValueError("dispatch requires the two-window simulator")
         types=("salon","ballads","dispatch")
+    if bindery:
+        if not dispatch or code or tuple(starts)!=(0,0,0) or tuple(ends)!=(0,2,3):
+            raise ValueError("use only new volumes and errands data for BINDERY")
+        types=("salon","volumes","errands")
     if paths:
         if not weave or duet or cast:
             raise ValueError("use --weave --paths")
@@ -149,5 +153,6 @@ if __name__=="__main__":
     cli.add_argument("--moor",action="store_true")
     cli.add_argument("--rival",action="store_true")
     cli.add_argument("--dispatch",action="store_true")
+    cli.add_argument("--bindery",action="store_true")
     a=cli.parse_args()
-    bundle(a.name,a.starts,a.ends,not a.data_only,a.mix,a.course,a.switch,a.pad,a.chronicle,a.bookmark,a.weave,a.facing,a.cast,a.ballad,a.duet,a.scrap,a.paths,a.dispatch,a.rival,a.lantern,a.moor)
+    bundle(a.name,a.starts,a.ends,not a.data_only,a.mix,a.course,a.switch,a.pad,a.chronicle,a.bookmark,a.weave,a.facing,a.cast,a.ballad,a.duet,a.scrap,a.paths,a.dispatch,a.rival,a.lantern,a.moor,a.bindery)

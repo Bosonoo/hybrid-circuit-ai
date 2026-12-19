@@ -108,11 +108,11 @@ def fit(args):
     setup(device,args.seed)
     if args.kind in ("scrapbook","mingle") and not args.scrap:
         raise ValueError("page training required")
-    paper=args.kind in ("silt","reed","slate")
+    paper=args.kind in ("silt","reed","slate","quartz")
     if args.pad!=(args.kind in ("pad","scrapbook","mingle") or paper):
         raise ValueError("optical contacts and lessons must agree")
     data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course,
-                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast,ballad=args.ballad,duet=args.duet,scrap=args.scrap,paths=args.paths,dispatch=args.dispatch,rival=bool(args.rival),lantern=args.lantern,moor=args.moor)
+                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast,ballad=args.ballad,duet=args.duet,scrap=args.scrap,paths=args.paths,dispatch=args.dispatch,rival=bool(args.rival),lantern=args.lantern,moor=args.moor,bindery=args.bindery)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -149,6 +149,10 @@ def fit(args):
         config.update(rival=args.rival)
     if args.dispatch:
         config.update(dispatch=True)
+    if args.bindery:
+        if args.kind!="quartz" or args.length!=256 or args.copies!=1:
+            raise ValueError("BINDERY requires the matched QUARTZ model")
+        config.update(bindery=True)
     if args.paths:
         config.update(paths=True)
     if args.kind in ("crossbar","parallel"):
@@ -240,7 +244,7 @@ def fit(args):
         if args.origin:
             if not args.initial or digest(args.initial)!=args.origin:
                 raise ValueError("requires matched predecessor")
-            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza","duet","chorus","scrapbook","mingle","crossbar","parallel","glint","haze","skiff","hull","moor","silt","reed","slate") and args.initial.stat().st_size!=4*count(net):
+            if args.kind in ("pin","mute","affix","misfold","pad","pledge","echocharge","rivet","drain","bind","pool","stanza","cadenza","duet","chorus","scrapbook","mingle","crossbar","parallel","glint","haze","skiff","hull","moor","silt","reed","slate","quartz") and args.initial.stat().st_size!=4*count(net):
                 if paper:
                     from book_slate import transplant
                 elif args.moor:
@@ -424,6 +428,7 @@ def parser():
     p.add_argument("--spine",choices=("fleck","spine"))
     p.add_argument("--rival",choices=("anvil","wick","rival"))
     p.add_argument("--dispatch",action="store_true")
+    p.add_argument("--bindery",action="store_true")
     p.add_argument("--ballad",action="store_true")
     p.add_argument("--cord",choices=("short","through"))
     p.add_argument("--facing",action="store_true")

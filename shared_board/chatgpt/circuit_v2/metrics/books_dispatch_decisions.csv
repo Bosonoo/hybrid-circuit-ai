@@ -1,0 +1,4 @@
+before,after,steps_old,steps_new,matched,delta640,delta320,delta384,delta_other,delta_visits,new640,new320,new384,courier_before,courier_after,improves,retains,actions,courier,passed
+pagebasebase1,dispatchbase1,6000,12000,False,336,102,43,25,0,0,0,0,0,5,True,True,False,False,False
+scrapbookbase1,dispatchlinkbase1,6000,12000,False,388,122,55,32,0,0,0,0,0,3,True,True,False,False,False
+pagebasebase2,dispatchbase2,5000,12000,False,326,105,53,25,0,0,0,0,0,4,True,True,False,False,False

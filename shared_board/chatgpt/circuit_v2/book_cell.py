@@ -159,7 +159,7 @@ def count(net):
 
 
 def make(kind="rail",size="small",fast=True):
-    if kind in ("silt","reed","slate"):
+    if kind in ("silt","reed","slate","quartz"):
         from book_slate import Slate
         return Slate(size,fast,kind=kind)
     if kind in ("skiff","hull","moor"):

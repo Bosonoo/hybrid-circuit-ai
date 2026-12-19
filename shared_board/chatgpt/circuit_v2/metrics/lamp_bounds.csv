@@ -1,0 +1,7 @@
+seed,stage,sha256,graded,stopped,failed_at_gate,skipped_siblings,pending,all_panels,all_visits,primary,primary_ceiling,complete,complete_ceiling,negative,negative_ceiling,excluded_by_count,ink,name,erased,unsafe,held,unverified,blocks,changed,initial,update,released,change,original,near,wait,both,all_four,halt_presses,halt_lifts,halt_unsafe,halt_held,halt_raw,halt_applied,halt_blocked
+1,lantern,5766f054f35be0368cc79591e900040c0f36be1ae4cad4bbf7120353b58302d8,8,0,0,0,96,False,False,8,104,15,207,16,208,False,15,15,0,0,0,0,0,0,8,8,8,7,8,8,8,7,7,0,0,0,0,0,0,0
+2,lantern,856b078c022f330aa284b36211c03fc50da2a7e22dcf1eed8d8d230d8a7fab4e,8,0,0,0,96,False,False,8,104,15,207,16,208,False,15,15,0,0,0,0,0,0,8,8,8,7,8,8,8,7,7,0,0,0,0,0,0,0
+3,lantern,2957f69ac78890cdc7abc07f9f5335d6218ae3dfa96dd675fb99404a8e04ef84,8,0,0,0,96,False,False,8,104,15,207,16,208,False,15,15,0,0,0,0,0,0,8,8,8,7,8,8,8,7,7,0,0,0,0,0,0,0
+1,halo,c6fb8da3102d9f929574b12ad457a23af27ca92dbb68693c2e234356082e039a,56,0,0,0,48,False,False,53,101,104,200,108,204,True,108,111,0,0,0,0,0,0,56,56,56,50,54,54,54,50,50,0,0,0,0,0,0,0
+2,halo,9dfa3b389402006342fc86046fffd7b3d2afb15fd4debcc630496454b178a611,56,0,0,0,48,False,False,56,104,111,207,112,208,False,111,111,0,0,0,0,0,0,56,56,56,55,56,56,56,55,55,0,0,0,0,0,0,0
+3,halo,c5093068690ca6caad1e76d64c425d0600304339822c56640aee55bb88226503,56,0,0,0,48,False,False,51,99,101,197,102,198,True,109,109,0,0,0,0,0,0,55,55,56,50,51,51,51,50,50,0,0,0,0,0,0,0

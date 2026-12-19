@@ -63,6 +63,9 @@ class Dial(Compare):
         icon,rim=contacts(light[:,:,ROW:ROW+SIDE],self.filters)
         return spatial(icon,rim)
 
+    def launch_view(self,light,obs,live):
+        return self.launch_sense(light)
+
     def tick(self,obs,st,text=None,valid=None,cut=False):
         y,live,p=super().tick(obs,st,text,valid,cut)
         if cut or self.bypass:
@@ -71,7 +74,7 @@ class Dial(Compare):
         native=light.shape[-1]==128
         if not native:
             light=self.patch(light,live.lens[:,:6])
-        currents=voltage(self.launch_sense(light),self.dial)
+        currents=voltage(self.launch_view(light,obs,live),self.dial)
         _,_,_,ready,visible=unpack(live.retina)
         allow=(ready>.5)&(visible>.5)&(live.arm.permit>.5)&obs.fresh[:,None]&(live.pause.pending<.5)
         if not native:

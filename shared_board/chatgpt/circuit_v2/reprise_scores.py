@@ -31,7 +31,7 @@ def emit():
         assert not (s["updates"] or s["usd"] or s["os_input"])
         seed=s["seed"]
         mode=s["method"]
-        assert mode in ("greet","caser")
+        assert mode in ("greet","caser","restate")
         meta=read(s["checkpoint"],mode+".json")
         lesson(meta,read)
         source=Path(f"v2penpal{seed}{mode}")

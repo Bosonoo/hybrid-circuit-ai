@@ -59,3 +59,16 @@ foreach ($s in 3,1,2) {
 On the [128 paired histories](metrics/bell_results.csv), the discharge model proposed both taps within tolerance in 127 cases and actually applied both within tolerance in 110. The time-compensated diagonal GRU as a replacement for the small timing bank obtained exactly the same two counts. Both proposed simultaneous taps 17 times. With a fixed nominal interval the scores fell to 51 and 44 respectively. The unchanged hand without timer contacts scored zero pairs. Every version reached all 112 targets and passed all 48 quiet checks. These are shared cases across the four versions.
 
 One of four timing panels passed for the discharge model and zero passed for the two other timing mechanisms. The complete timing requirement failed. Equal performance on this aggregate makes a claim of a unique electrical advantage unjustified. Only the bank was replaced. The main 5M circuit remained intact.
+
+## All three fits with the original two timers
+
+The [recount](metrics/bell_results.csv) separates proposed and delivered pairs. In each row the same 128 histories contain 112 reaches, including 25 faint targets, and 48 quiet stretches. Every fit passed all 112 reaches and all 48 quiet stretches in every condition. The hand controls use the existing 5M circuit. Only the timing mechanism changes.
+
+| Timing mechanism | Proposed in time, fits 1 / 2 / 3 | Actually applied in time, fits 1 / 2 / 3 | Simultaneous proposals |
+|---|---|---|---|
+| No timer | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Electrical discharge | 127 / 128 / 127 | 110 / 110 / 110 | 17 / 18 / 17 |
+| Nominal clock GRU | 51 / 50 / 51 | 45 / 44 / 44 | 6 / 6 / 7 |
+| Time-adjusted GRU | 127 / 128 / 127 | 109 / 110 / 110 | 18 / 18 / 17 |
+
+Every complete timing gate failed. The physical keyboard permits one new ordinary key at a time. When both timer events came due together the controller lost a delivery. The timer scores alone would hide that fact. The old short answers remained 12, 11 and 12 with the three ROUNDTRIP bases, respectively. All nine [restart checks](metrics/bell_checks.csv) on the three active timers and three seeds were exact for the measured ten steps. The time-adjusted GRU result rules out a general timing advantage from this experiment. It shows why both versions need the elapsed time.

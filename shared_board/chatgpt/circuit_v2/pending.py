@@ -105,11 +105,14 @@ class Pending(Witness,Recital):
         levels=torch.where(select,torch.cat((z,one,z,z),1),light.energy)
         return light._replace(energy=levels),live._replace(slow=updated.reshape_as(live.slow))
 
+    def ribbon_field(self,expected,light):
+        return self.compare(expected,light)
+
     def spectral(self,obs,st):
         usual=super().spectral(obs,st)
         light=obs.pixels
         expected=st.pause.talk.offer[:,1:]
-        field=self.compare(expected,light)
+        field=self.ribbon_field(expected,light)
         area=F.pad(field[:,:16,10:74],(10,54,0,112))
         match=neighbours(area,obs.cursor)
         x=self.strip-obs.cursor[:,0,None].round()

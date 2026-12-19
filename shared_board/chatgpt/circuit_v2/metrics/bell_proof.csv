@@ -1,0 +1,9 @@
+seed,arm,clock,case,before,after,elapsed,packed,ticks,different,compared,mismatch,replayed,verified
+3,base,10ms,pair,v2dualdevbase3original,v2proofblocks3,334.534538900014,89.1615116999601,241,,10,,241,True
+3,base,10ms,plain,v2dualdevbase3original,v2proofblocks3,342.1396097000106,59.446014300046954,241,,10,,241,True
+3,base,20ms,pair,v2dualdevbase3original,v2proofblocks3,155.30820020003011,26.237025400041603,121,,10,,121,True
+3,base,20ms,plain,v2dualdevbase3original,v2proofblocks3,245.11839180003153,23.248513200029265,121,,10,,121,True
+3,base,10jitter,pair,v2dualdevbase3original,v2proofblocks3,409.77303119999124,32.940473399998154,241,,10,,241,True
+3,base,10jitter,plain,v2dualdevbase3original,v2proofblocks3,503.6124405999435,34.74918980000075,241,,10,,241,True
+3,base,20jitter,pair,v2dualdevbase3original,v2proofblocks3,238.1495044999756,43.41884320002282,121,,10,,121,True
+3,base,20jitter,plain,v2dualdevbase3original,v2proofblocks3,191.96180779999122,45.194457400008105,121,,10,,121,True

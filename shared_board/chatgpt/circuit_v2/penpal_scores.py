@@ -5,6 +5,7 @@ import json
 import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import successors
 import report
 
 
@@ -244,16 +245,16 @@ def emit():
         assert len({x["name"] for x in people})==len({x["corrected"] for x in people})==240
         for a,b in zip(people[:120],people[120:],strict=True):
             assert a["turns"][2][0]==b["turns"][2][0] and a["turns"][2][1]!=b["turns"][2][1]
-        if kind in ("relink","reline","case","salute","caser","greet"):
+        if kind in ("relink","reline","case","salute","caser","greet","restate","relax","inflect","lantern","halo")+successors.LATER:
             from folio_origin import restored,calibrated
             from folio_origin import lesson
-            record=lesson(model,load) if kind in ("case","salute","caser","greet") else model
-            candidate=calibrated(record,load) if kind in ("case","salute","caser","greet") else record
+            record=lesson(model,load) if kind in successors.SPEAKER else model
+            candidate=calibrated(record,load) if kind in successors.SPEAKER else record
             donor=restored(candidate,load)
             expected=d["stage"]
             assert kind==expected
             screen=report.read(root/"render_check.json")
-            if kind in ("relink","case","salute","caser","greet"):
+            if kind in ("relink","case","salute","caser","greet","restate","relax","inflect","lantern","halo")+successors.LATER:
                 from folio_origin import practice
                 dock,line=practice(donor,load)
             else:

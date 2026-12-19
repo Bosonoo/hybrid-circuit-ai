@@ -36,3 +36,16 @@ In an isolated copy, set the two paths to the same relative files and use `--nam
 ## Local numerical check
 
 On the first complete GREET package, fit 3 produced 12/12 expected messages in the CPU process. The digest of all selected messages, readback, proposed strings, typed strings, first failures, decisions and individual key events matched the 12 corresponding rows from the original 240-start GPU exam. The two paths use different batch sizes. The frame digest was `64ab6a0f3af7fc9ec3edfea54022c2157d421fe630734e4aa6cdb8e74a53fa63` and the decision digest `20c37d89777b0126a3517fb987defad6b7818723cad3c53b48da3010926cc5a3`. The loaded machine took 9.809 s to prepare, 0.015 s to construct the loop and 160.949 s to execute these 160 batched ticks on CPU. This timing includes contention with other work. It is no substitute for an isolated batch-one latency test.
+
+## Cross-device result and optical controls
+
+The first synthetic GREET trial on a second GPU reproduced all 12/12 messages and the same action digest on 19 December. The 160-tick part took 1.388 s, with 1.412 s for loading and 0.507 s to build the graph. The end-to-end process took about 11.44 s. CPU and GPU speeds were measured under different loads. The first upload exceeded its transfer timeout. A second attempt stopped for a malformed transfer command. The final compressed payload was assembled in 68 pieces and verified against the original 424 digests before any evaluation.
+
+For [LANTERN and HALO](OPTICS.md), I rebuilt the complete local synthetic package from the original and a small [difference file](pack_difference.py) before transferring just the change. Its validator permits only the union of the two verified manifests, requires resolved file paths to stay inside the designated directories, checks both headers and input digests and writes to a new destination. Recheck the full manifest after transfer. The package includes no private or previously live state. The separate weight snapshots contain the same numerical parameters as the GREET controls. The checks under the reproduction heading above work with `lantern` or `halo` in place of `greet`.
+
+| Candidate | Entries | Changed entries | Compressed change in bytes | CPU replay seconds | GPU replay seconds | Same message and event digest |
+|---|---:|---:|---:|---:|---:|---:|
+| LANTERN | 433 | 21 | 99,099 | 143.373 | 2.898 | 12/12 |
+| HALO | 439 | 27 | 101,675 | 145.741 | 2.970 | 12/12 |
+
+In both comparisons the GPU was also doing the larger GREET test. A pass here means the isolated copy could repeat the first twelve messages including its actual key events. Drawing and safety have independent results. The prefix and restored visit used exclusive output folders and separate processes. [Early workspace failures](atlas_failure.py) have their own receipt and skip scoring continuation after a failed opening. [Full regression and continuous pointer checks](control_import.py) also have their own local JSON validation. Data from the second device never alter the locally retained model.

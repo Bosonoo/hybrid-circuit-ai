@@ -15,6 +15,7 @@ import tarfile
 import time
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import successors
 
 import torch
 import numpy as np
@@ -29,6 +30,9 @@ import dock_choice  # dynamically reached at the chooser in open_story.prefix
 import penpal as pp
 import wire_probe as wire
 import salute
+import lantern
+import beacon
+import lucid
 from visit_full import fp
 
 
@@ -109,7 +113,7 @@ class Out:
         elif kind=="release":
             assert rel.as_posix()=="public.tar"
         elif kind=="weights":
-            assert re.fullmatch(r"data/v2(?:case|salute|caser|greet)[123]/deploy[.]pt",rel.as_posix())
+            assert re.fullmatch(r"data/v2(?:case|salute|caser|greet|lantern|halo|beacon|lucid|spectra)[123]/deploy[.]pt",rel.as_posix())
         else:
             raise ValueError("Missing export type")
         p=self.base/rel
@@ -267,7 +271,7 @@ if __name__=="__main__":
     cli.add_argument("--name",required=True)
     sub=cli.add_subparsers(dest="action",required=True)
     offer=sub.add_parser("build")
-    offer.add_argument("--model",choices=("case","salute","caser","greet"),default="case")
+    offer.add_argument("--model",choices=successors.TRIALS,default="case")
     offer.add_argument("--seeds",nargs="+",type=int,required=True)
     trial=sub.add_parser("verify")
     trial.add_argument("--seed",type=int,required=True)

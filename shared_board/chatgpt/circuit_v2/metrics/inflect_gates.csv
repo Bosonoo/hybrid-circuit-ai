@@ -1,0 +1,4 @@
+seed,familiar,novel,visitor_decks,direct_entry,extended_entry
+1,False,False,0,False,False
+2,True,False,0,False,False
+3,True,False,1,False,False

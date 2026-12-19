@@ -7,6 +7,7 @@ import torch
 import penpal as p
 from folio_origin import lesson,calibrated,restored,practice
 from salute import Salute
+from restate import Restate
 from reconnect import Relink
 
 
@@ -30,7 +31,7 @@ def run(a):
     torch.set_num_threads(1)
     net,d=p.assembly.load(a.checkpoint,a.device)
     kind=d["config"]["stage"].removeprefix("rehearse_")
-    assert type(net) is {"greet":Salute,"caser":Relink}[kind]
+    assert type(net) is {"restate":Restate,"greet":Salute,"caser":Relink}[kind]
     meta=p.parent_check(a.checkpoint,kind+".json")
     assert net.core.seed==meta["seed"]
     case=lesson(meta,p.parent_check)

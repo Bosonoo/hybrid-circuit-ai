@@ -47,6 +47,9 @@ distinguish,3,v2distinguish3/u001000.pt,unchanged,retention.csv,v2distinguishres
 dock,1,v2dock1/u001000.pt,quiet,retention.csv,v2dockredelay1cpu,4,4,False
 dock,1,v2dock1/u001000.pt,paused,retention.csv,v2dockredelay1cpu,4,4,False
 dock,1,v2dock1/u001000.pt,reach,retention.csv,v2dockredelay1cpu,4,4,False
+dock,2,v2dock2/u001000.pt,quiet,retention.csv,v2dockredelay2cpu,4,4,False
+dock,2,v2dock2/u001000.pt,paused,retention.csv,v2dockredelay2cpu,4,4,False
+dock,2,v2dock2/u001000.pt,reach,retention.csv,v2dockredelay2cpu,4,4,False
 dock,3,v2dock3/u001000.pt,quiet,retention.csv,v2dockredelay3cpu,4,4,False
 dock,3,v2dock3/u001000.pt,paused,retention.csv,v2dockredelay3cpu,4,4,False
 dock,3,v2dock3/u001000.pt,reach,retention.csv,v2dockredelay3cpu,4,4,False
@@ -95,6 +98,9 @@ related,3,v2related3/u001000.pt,unchanged,retention.csv,v2relatedreshort3cpu,12,
 roundtrip,1,v2roundtrip1/u001000.pt,quiet,retention.csv,v2roundtripredelay1cpu,4,4,False
 roundtrip,1,v2roundtrip1/u001000.pt,paused,retention.csv,v2roundtripredelay1cpu,4,4,False
 roundtrip,1,v2roundtrip1/u001000.pt,reach,retention.csv,v2roundtripredelay1cpu,4,4,False
+roundtrip,2,v2roundtrip2/u001000.pt,quiet,retention.csv,v2roundtripredelay2cpu,4,4,False
+roundtrip,2,v2roundtrip2/u001000.pt,paused,retention.csv,v2roundtripredelay2cpu,4,4,False
+roundtrip,2,v2roundtrip2/u001000.pt,reach,retention.csv,v2roundtripredelay2cpu,4,4,False
 roundtrip,3,v2roundtrip3/u001000.pt,quiet,retention.csv,v2roundtripredelay3cpu,4,4,False
 roundtrip,3,v2roundtrip3/u001000.pt,paused,retention.csv,v2roundtripredelay3cpu,4,4,False
 roundtrip,3,v2roundtrip3/u001000.pt,reach,retention.csv,v2roundtripredelay3cpu,4,4,False
@@ -284,3 +290,4 @@ quietink,2,v2quietink2/u000600.pt,time,clockwork.csv,v2clockquiet2,12.4602849988
 quietink,3,v2quietink3/u000600.pt,time,clockwork.csv,v2clockquiet3,12.01505001517944,,False
 roundtrip,1,v2roundtrip1/u001000.pt,time,clockwork.csv,v2clockround1,16.982535028364506,,False
 roundtrip,2,v2roundtrip2/u001000.pt,time,clockwork.csv,v2clockround2,18.236254973453466,,False
+roundtrip,3,v2roundtrip3/u001000.pt,time,clockwork.csv,v2clockround3,17.34406004543416,,False

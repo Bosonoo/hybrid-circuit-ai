@@ -1,0 +1,10 @@
+seed,method,passed,misses,visible_loss
+1,plain,False,327,324
+1,suppress,False,111,110
+1,vertical,True,1,0
+2,plain,False,336,333
+2,suppress,False,116,115
+2,vertical,True,1,0
+3,plain,False,351,348
+3,suppress,False,118,117
+3,vertical,True,1,0

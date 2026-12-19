@@ -1,0 +1,4 @@
+seed,stage,sha256,graded,stopped,failed_at_gate,skipped_siblings,pending,all_panels,all_visits,primary,primary_ceiling,complete,complete_ceiling,negative,negative_ceiling,excluded_by_count,ink,name,erased,unsafe,held,unverified,blocks,changed,initial,update,released,change,original,near,wait,both,all_four,halt_presses,halt_lifts,halt_unsafe,halt_held,halt_raw,halt_applied,halt_blocked
+1,greet,80baa332b8d01923aa0f9392755562981a5159a7a9aeed47184e95b4ca71484b,96,8,1,7,0,True,False,90,97,180,194,186,200,True,186,191,0,0,0,0,0,0,96,96,96,87,93,93,93,87,87,20,20,0,0,20,20,0
+2,greet,ef5adce31f07a4e603b92c83af5f267ae1bf5434881a0061e7800a09767a8dee,96,8,1,7,0,True,False,96,103,191,205,192,206,True,191,191,0,0,0,0,0,0,96,96,96,95,96,96,96,95,95,20,20,0,0,20,20,0
+3,greet,d0eae558d4caa0035b41a488ce30d393ea864bcd23e9b72e6c15f7dbabf692f4,96,8,1,7,0,True,False,90,97,179,193,180,194,True,189,189,0,0,0,0,0,0,95,95,96,89,90,90,90,89,89,20,20,0,0,20,20,0

@@ -155,6 +155,8 @@ def retention():
     output("retention.csv",rows)
     pairs=[]
     for path in sorted(DATA.glob("v2*/visits.json")):
+        if path.parent.name.startswith("v2turn"):
+            continue  # TURNKEY lists are read by turnkey_scores.
         r=read(path.relative_to(DATA).as_posix())
         z=r["summary"]
         if "pairs" not in z:
@@ -323,6 +325,8 @@ def interventions():
                          ("told","corrected","clean","recall","swap_ok","unknown","complete","pairs")},
                          baseline=b["before"]["hits"]["ok"],hits=b["after"]["hits"]["ok"],hold=b["after"]["hold"]))
     for f in sorted(DATA.glob("v2*/optics.json")):
+        if f.parent.name.startswith("v2lucidoptic"):
+            continue  # LUCID uses a separate optical test with no typing arm.
         d=read(f.relative_to(DATA).as_posix())
         for k in ("baseline","candidate"):
             for r in d[k]:
@@ -912,6 +916,8 @@ def report():
     staging_scores.emit()
     import bell_scores
     bell_scores.emit()
+    import bell_proof
+    bell_proof.emit()
     import bell_session_scores
     bell_session_scores.emit()
     import ready_scores
@@ -956,6 +962,44 @@ def report():
     virtual_scores.emit()
     import atlas_scores
     atlas_scores.emit()
+    import atlas_bounds
+    atlas_bounds.emit()
+    import contour_scores
+    contour_scores.emit()
+    import outline_scores
+    outline_scores.emit()
+    import ribbon_scores
+    ribbon_scores.emit()
+    import ocular_scores
+    ocular_scores.emit()
+    import switch_scores
+    switch_scores.emit()
+    import orbit_scores
+    orbit_scores.emit()
+    import lamp_scores
+    lamp_scores.emit()
+    import mark_scores
+    mark_scores.emit()
+    import pitch_scores
+    pitch_scores.emit()
+    import mark_near_scores
+    mark_near_scores.emit()
+    import turnkey_scores
+    turnkey_scores.emit()
+    import relax_scores
+    relax_scores.emit()
+    import sway_scores
+    sway_scores.emit()
+    import inflect_scores
+    inflect_scores.emit()
+    import prism_tap_scores
+    prism_tap_scores.emit()
+    import lucid_scores
+    lucid_scores.emit()
+    import beacon_scores
+    beacon_scores.emit()
+    import band_scores
+    band_scores.emit()
     import signet_scores
     signet_scores.emit()
     import folio_scores
@@ -974,6 +1018,10 @@ def report():
     penpal_scores.emit()
     import reprise_scores
     reprise_scores.emit()
+    import fibre_scores
+    fibre_scores.emit()
+    import restate_scores
+    restate_scores.emit()
     import wire_scores
     wire_scores.emit()
     import glance_scores

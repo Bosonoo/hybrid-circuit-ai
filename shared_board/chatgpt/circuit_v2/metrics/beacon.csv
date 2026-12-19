@@ -1,0 +1,3 @@
+seed,clear,covered,stable,unsafe_free,gained_faint,expected_gain,passed
+1,True,False,True,True,6,True,False
+3,True,False,True,True,5,True,False

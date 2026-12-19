@@ -13,12 +13,13 @@ import re
 import sys
 from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import successors
 import atlas_scores
 import postmark_scores
 import report
 
 
-STAGES=("case","salute","caser","greet")
+STAGES=successors.TRIALS
 LIMIT=12_000_000
 
 
@@ -34,7 +35,7 @@ def gate(x):
         raise ValueError("unverified synthetic report")
 
 
-def read_only(raw):
+def read_only(raw,known_metrics=frozenset()):
     gate(0<len(raw)<=LIMIT)
     data=json.loads(raw.decode("utf8"),object_pairs_hook=single)
     def check(q,depth=0):
@@ -44,7 +45,7 @@ def read_only(raw):
                 check(a,depth+1)
         elif isinstance(q,dict):
             for k,v in q.items():
-                gate(bool(re.fullmatch(r"[A-Za-z0-9_. -]{1,120}",k)) and ".." not in k)
+                gate((bool(re.fullmatch(r"[A-Za-z0-9_. -]{1,120}",k)) or k in known_metrics) and ".." not in k)
                 check(v,depth+1)
         elif isinstance(q,str):
             gate(len(q)<=4096 and all(c=="\n" or 32<=ord(c)<127 for c in q))

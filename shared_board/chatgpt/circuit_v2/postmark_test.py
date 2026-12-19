@@ -10,6 +10,7 @@ from pathlib import Path
 import sys
 import time
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import successors
 import torch
 import assembly
 import checkpoint as ck
@@ -192,8 +193,9 @@ def run(a,study=None):
     from folio_origin import restored
     from folio_origin import calibrated
     from salute import Salute
+    from lantern import Lantern,Halo
     from folio_origin import lesson
-    family={Salute:"salute",Postmark:"postmark",RoundTrip:"roundtrip",Signet:"signet",
+    family={**{v:k for k,v in successors.implementations().items()},Lantern:"lantern",Halo:"halo",Salute:"salute",Postmark:"postmark",RoundTrip:"roundtrip",Signet:"signet",
             Folio:"folio",Relink:"relink"}[type(model)]
     variant=d["config"]["stage"].removeprefix("rehearse_")
     if variant in ("case","salute","caser","greet"):
@@ -204,7 +206,7 @@ def run(a,study=None):
         inherited(source,parent_check)
     elif family=="relink":
         inherited(restored(source,parent_check),parent_check)
-    elif family in ("case","salute","caser","greet"):
+    elif family in successors.TRIALS:
         donor=lesson(source,parent_check)
         inherited(restored(calibrated(donor,parent_check),parent_check),parent_check)
     seed=model.core.seed

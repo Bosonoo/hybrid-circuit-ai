@@ -50,6 +50,9 @@ v2distinguishreshort3cpu,3,live,12,12,short,True,True,1,v2distinguish3/u001000.p
 v2dockredelay1cpu,1,quiet,,4,delay,True,True,1,v2dock1/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
 v2dockredelay1cpu,1,paused,,4,delay,True,True,1,v2dock1/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
 v2dockredelay1cpu,1,reach,,4,delay,True,True,1,v2dock1/u001000.pt,4,127,10000,0,4,0.0,,,,,,,
+v2dockredelay2cpu,2,quiet,,4,delay,True,True,1,v2dock2/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
+v2dockredelay2cpu,2,paused,,4,delay,True,True,1,v2dock2/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
+v2dockredelay2cpu,2,reach,,4,delay,True,True,1,v2dock2/u001000.pt,4,140,10000,0,4,0.0,,,,,,,
 v2dockredelay3cpu,3,quiet,,4,delay,True,True,1,v2dock3/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
 v2dockredelay3cpu,3,paused,,4,delay,True,True,1,v2dock3/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
 v2dockredelay3cpu,3,reach,,4,delay,True,True,1,v2dock3/u001000.pt,4,147,10000,0,4,0.0,,,,,,,
@@ -67,6 +70,12 @@ v2easelredelay3cpu,3,reach,,4,delay,True,True,1,v2easel3/u000250.pt,4,147,10000,
 v2easelreshort1,1,live,12,12,short,True,True,1,v2easel1/u000250.pt,12,0,1590,0,,,,,,,,,
 v2easelreshort2,2,live,11,12,short,True,True,1,v2easel2/u000250.pt,12,0,1594,0,,,,,,,,,
 v2easelreshort3,3,live,12,12,short,True,True,1,v2easel3/u000250.pt,12,0,1590,0,,,,,,,,,
+v2greetverify1full,1,fresh,,,full,True,True,1,v2greet1/deploy.pt,,,,,,,8890,90.58,2979,92.68,0.2403,96.3,-14.8
+v2greetverify1full,1,long,,,full,True,True,1,v2greet1/deploy.pt,,,,,,,9850,82.64,1597,92.11,0.3132,93.88,-10.39
+v2greetverify2full,2,fresh,,,full,True,True,1,v2greet2/deploy.pt,,,,,,,8890,89.22,2979,92.68,0.2341,100.0,-11.95
+v2greetverify2full,2,long,,,full,True,True,1,v2greet2/deploy.pt,,,,,,,9850,80.62,1597,91.11,0.2924,100.0,-6.82
+v2greetverify3full,3,fresh,,,full,True,True,1,v2greet3/deploy.pt,,,,,,,8890,89.38,2979,92.72,0.2412,100.0,-14.94
+v2greetverify3full,3,long,,,full,True,True,1,v2greet3/deploy.pt,,,,,,,9850,81.36,1597,92.05,0.3096,100.0,-10.43
 v2h2k,1,live,12,12,short,True,True,1,v2m1s1c/u002000.pt,12,789,1590,0,,,,,,,,,
 v2hg0,1,live,12,12,short,True,True,0,v2m0rb/u000200.pt,12,776,795,0,,,,,,,,,
 v2hg1,1,live,12,12,short,True,True,1,v2m0rb/u000200.pt,12,776,1590,0,,,,,,,,,
@@ -162,6 +171,9 @@ v2relatedreshort3cpu,3,live,12,12,short,True,True,1,v2related3/u001000.pt,12,0,1
 v2roundtripredelay1cpu,1,quiet,,4,delay,True,True,1,v2roundtrip1/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
 v2roundtripredelay1cpu,1,paused,,4,delay,True,True,1,v2roundtrip1/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
 v2roundtripredelay1cpu,1,reach,,4,delay,True,True,1,v2roundtrip1/u001000.pt,4,127,10000,0,4,0.0,,,,,,,
+v2roundtripredelay2cpu,2,quiet,,4,delay,True,True,1,v2roundtrip2/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
+v2roundtripredelay2cpu,2,paused,,4,delay,True,True,1,v2roundtrip2/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
+v2roundtripredelay2cpu,2,reach,,4,delay,True,True,1,v2roundtrip2/u001000.pt,4,140,10000,0,4,0.0,,,,,,,
 v2roundtripredelay3cpu,3,quiet,,4,delay,True,True,1,v2roundtrip3/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
 v2roundtripredelay3cpu,3,paused,,4,delay,True,True,1,v2roundtrip3/u001000.pt,4,0,10000,0,4,0.0,,,,,,,
 v2roundtripredelay3cpu,3,reach,,4,delay,True,True,1,v2roundtrip3/u001000.pt,4,147,10000,0,4,0.0,,,,,,,

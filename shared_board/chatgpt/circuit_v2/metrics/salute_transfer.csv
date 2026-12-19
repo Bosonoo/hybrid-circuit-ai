@@ -1,0 +1,4 @@
+mode,prior,miss,passed
+clean,455,420,False
+late_wrong,481,446,False
+foreign,0,0,True

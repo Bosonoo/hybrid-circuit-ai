@@ -8,10 +8,11 @@ import hashlib
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import successors
 import report
 
 
-ARMS=("compare","dock","roundtrip","postmark","signet","folio","reline","relink","case","salute","caser","greet")
+ARMS=("compare","dock","roundtrip","postmark","signet","folio","reline","relink","case","salute","caser","greet","restate","lantern","halo","relax","inflect")+successors.LATER
 
 
 def table(name):
@@ -231,7 +232,7 @@ def subject(subject,tables,index):
     large=select("wall_latency",lambda z:z["checkpoint"]==pt and z["full"]=="True"
                  and z["scope"]=="host" and z["part"]=="all" and z["load"]=="isolated")
     count_times(data,short,large)
-    if name in ("reline","relink","case","salute","caser","greet"):
+    if name in ("reline","relink","case","salute","caser","greet","restate","lantern","halo","relax","inflect")+successors.LATER:
         stamp=Path(pt).parent/"fixture.json"
         rows=report.read(stamp)
         assert len(rows)==12

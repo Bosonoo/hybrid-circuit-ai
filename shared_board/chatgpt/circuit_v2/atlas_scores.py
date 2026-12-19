@@ -3,6 +3,7 @@ from collections import Counter
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import successors
 import postmark_scores as ps
 import report
 
@@ -18,8 +19,8 @@ def collect(path):
     case=report.read(path.relative_to(report.DATA))
     prefix=report.read(Path(d["previous"])/f"cut_{origin}.json")
     assert len(d["layouts"])==len(d["cases"])==8
-    assert stats["stage"] in ("folio","relink","case","salute","caser","greet","roundtrip")
-    assert stats["stage"] in ("folio","relink","case","salute","caser","greet") or panel==0
+    assert stats["stage"] in ("folio","relink","case","salute","caser","greet","lantern","halo","roundtrip")+successors.LATER
+    assert stats["stage"] in ("folio","relink","case","salute","caser","greet","lantern","halo")+successors.LATER or panel==0
     assert len(rows)==32 and all(i==r["id"] for i,r in enumerate(rows))
     group=d["layouts"]
     assert Counter((p["crossed"],p["primary"]) for p in group)=={
@@ -98,7 +99,7 @@ def totals(header,rows,ref=None):
         for name in ("reported","ink","released","task"):
             losses.append(sum(r[name] and not lookup[r["history"],r["arm"]][name] for r in ref))
             result[name+"_loss"]=losses[-1]
-    finished=n==104 and header["group"]=="all" and header["stage"] in ("folio","relink","case","salute","caser","greet")
+    finished=n==104 and header["group"]=="all" and header["stage"] in ("folio","relink","case","salute","caser","greet","lantern","halo")+successors.LATER
     result["complete_set"]=finished
     if finished and ref is not None:
         result["pass_gate"]=(min(primary_ok,result["change"],result["original"])>=84
@@ -122,7 +123,7 @@ def emit():
     for (seed,kind),rows in sorted(by.items()):
         shared={r["sha256"] for r in rows}
         assert len(shared)==1
-        ref=by.get((seed,"roundtrip")) if kind in ("folio","relink","case","salute","caser","greet") and any(r["panel"]==0 for r in rows) else None
+        ref=by.get((seed,"roundtrip")) if kind in ("folio","relink","case","salute","caser","greet","lantern","halo")+successors.LATER and any(r["panel"]==0 for r in rows) else None
         base=dict(seed=seed,stage=kind,sha256=shared.pop())
         for tag,val in (("all",None),("coupled",False),("crossed",True)):
             section=lambda data:[r for r in data if val is None or r["crossed"]==val]

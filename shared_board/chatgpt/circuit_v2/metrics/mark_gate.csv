@@ -1,0 +1,10 @@
+seed,readout,n,present,located,marked,unwanted,new_wrong,corrected,regression,diagnosed,passes
+1,original,1536,1024,428,428,203,0,0,0,True,False
+1,body,1536,1024,781,761,79,0,353,0,True,False
+1,offset,1536,1024,424,424,205,2,0,4,True,False
+2,original,1536,1024,434,434,199,0,0,0,True,False
+2,body,1536,1024,783,761,80,0,349,0,True,False
+2,offset,1536,1024,433,433,199,0,0,1,True,False
+3,original,1536,1024,419,419,204,0,0,0,False,False
+3,body,1536,1024,756,745,90,0,337,0,True,False
+3,offset,1536,1024,417,417,205,1,0,2,False,False

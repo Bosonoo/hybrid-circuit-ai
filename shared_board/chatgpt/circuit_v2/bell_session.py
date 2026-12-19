@@ -76,6 +76,14 @@ def run(o):
         if ref["cut_pending"]:
             b.restore(net,root,o.previous,meta,o.device,"pending_")
         return
+    runner=None
+    if o.device=="cuda" and not getattr(o,"eager",False):
+        from bell_graph import Runner
+        if getattr(o,"blocks",False):
+            from bell_blocks import Blocks
+            runner=Blocks(b.step,b.stamp)
+        else:
+            runner=Runner(b.step,b.stamp)
     observer=Pending(root,proof["sha256"]) if retry else None
     readings=[]
     started=time.perf_counter()
@@ -83,7 +91,12 @@ def run(o):
         panel=w.deck(j,o.device,meta["origin"])
         for case in (("pair","plain") if parent else w.CASES):
             readings.append(b.evaluate(net,panel,j,case,root,meta,j==0 and case=="pair" and not parent,
-                                         observer if case=="pair" else None))
+                                         observer if case=="pair" else None,runner))
+    if runner:
+        ck.record(root/"graph.json",dict(blocked=runner.blocked,audit=runner.audit,layout=type(runner).__name__))
+        if not runner.blocked:
+            assert all(z["compared"]==10 and z["replayed"]==r["ticks"]
+                       for z,r in zip(runner.audit,readings,strict=True))
     ck.record(root/"bell_session.json",dict(**meta,readings=readings,seconds=time.perf_counter()-started,
               cut_pending=bool(observer and observer.active and len(observer.marks)==10)))
 
@@ -95,4 +108,7 @@ if __name__=="__main__":
     parser.add_argument("--split",choices=tuple(ORIGIN),required=True)
     parser.add_argument("--device",choices=("cpu","cuda"),default="cpu")
     parser.add_argument("--previous")
+    execution=parser.add_mutually_exclusive_group()
+    execution.add_argument("--eager",action="store_true")
+    execution.add_argument("--blocks",action="store_true")
     run(parser.parse_args())

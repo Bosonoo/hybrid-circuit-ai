@@ -4,6 +4,7 @@ from pathlib import Path
 import json
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import successors
 import numpy as np
 import torch
 import defer_live as dl
@@ -98,7 +99,7 @@ def main():
     torch.set_num_threads(1)
     study=setup(args.panel)
     path=test.ck.locate(args.checkpoint)
-    trials=("case","caser","salute","greet")
+    trials=successors.TRIALS
     if any((path.parent/(key+".json")).is_file() for key in ("folio","relink")+trials):
         kind=next((k for k in trials if (path.parent/(k+".json")).is_file()),None)
         if kind:

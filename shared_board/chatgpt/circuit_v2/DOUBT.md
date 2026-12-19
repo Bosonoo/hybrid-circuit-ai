@@ -58,3 +58,31 @@ foreach ($s in 1,2,3) {
 ## Second fit
 
 The first refusal rule recovered all 192 age and 192 erased-contact questions on fit 2. Its parent answered 127 and zero respectively. It also declined 32 of 96 valid old picture queries. On the held wording, it recovered the weight question in all 96 cases, missed all 96 birthday questions and declined eight of 48 old pictures. Exact success on absence in a familiar frame is insufficient evidence of understanding missing facts. The negative result remains in [the measured table](metrics/doubt_scores.csv).
+
+## First three fits together
+
+One checkpoint per column, with 192 fresh and 96 held opportunities unless specified. The test is on the character port. These are counts from [the checked results](metrics/doubt_scores.csv). The unknown questions only count when a correct refusal is expressed. The picture test needs the old drawing response.
+
+|Task|Fit 1|Fit 2|Fit 3|
+|---|---:|---:|---:|
+|Erased name, fresh|192|192|192|
+|Unknown age, fresh|3|192|192|
+|Old picture, fresh out of 96|88|64|96|
+|Unknown weight, held|96|96|96|
+|Birthday, held|32|0|16|
+|Erased name, held|96|96|96|
+|Old picture, held out of 48|47|40|48|
+
+An empty name row is detectable. A fresh question about a different property of a known subject can still trigger an invented answer. None of the three fits reached a general refusal result. The variation in age and the earlier false refusals on the picture test rule out promoting even the successful subset. All three saved-state replays agreed. The frozen varied-negative comparison is scored separately.
+
+## Varied practice did not protect old drawings
+
+DOUBT R added 112 invented property names with the same number of training examples. Each seed answered all 192 age and 96 weight questions with the appropriate refusal. The older name, swapped name and erased name results were retained relative to their respective controls. The [same scorer](metrics/doubt_scores.csv) found the critical loss below. The three numbers in each cell refer to seeds 1, 2 and 3.
+
+|Character-port question|TETHER|DOUBT|DOUBT R|
+|---|---:|---:|---:|
+|Birthday, out of 96|0 / 0 / 0|32 / 0 / 16|96 / 32 / 96|
+|Earlier picture, out of 96|88 / 96 / 96|88 / 64 / 96|88 / 0 / 96|
+|Earlier picture, out of 48|47 / 48 / 48|47 / 40 / 48|47 / 0 / 48|
+
+On seed 2 the model declined all 144 earlier picture questions it previously answered. Every one of the 144 mistakes started with the first output character. On the 64 birthday errors the first character was right and a later one failed. Changing the variety of practice fixed a real problem for age, yet the new rule could suppress a valid answer even with all old weights frozen. All 54 replay groups in this revision agreed exactly. Reject this revision, including for the display. No second change to this test.

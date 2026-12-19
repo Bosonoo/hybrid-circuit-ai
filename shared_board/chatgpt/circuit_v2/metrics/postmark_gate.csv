@@ -1,0 +1,3 @@
+seed,comparison,candidate,name_gain,erased_loss,report_loss,passes
+3,v2postsroundtrip3join,v2postsgreet3join,16,16,0,True
+3,v2postsroundtrip3join,v2postshalo3join,16,16,0,True

@@ -30,10 +30,11 @@ V1 is the number of correct short answers in the live circuit. Same counts agree
 | COMPARE | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | COMPARE | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
 | DOCK | 1 | — | — | 4/4 | 4/4 | 4/4 | — |
+| DOCK | 2 | — | — | 4/4 | 4/4 | 4/4 | — |
 | DOCK | 3 | — | — | 4/4 | 4/4 | 4/4 | — |
 | ROUNDTRIP | 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | 16.98 |
-| ROUNDTRIP | 2 | 11/12 | 12/12 | — | — | — | 18.24 |
-| ROUNDTRIP | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — |
+| ROUNDTRIP | 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | 18.24 |
+| ROUNDTRIP | 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | 17.34 |
 
 ## Reading and correcting the keys
 

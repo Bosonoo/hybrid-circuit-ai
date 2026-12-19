@@ -46,9 +46,15 @@ class Room(Vista):
         super().__init__(seed)
         self.tint=nn.Parameter(torch.zeros(2),requires_grad=False)
 
+    def observed_mark(self,obs,light):
+        return self.locate(light)
+
+    def observed_patch(self,obs,view,mark):
+        return self.patch(obs.pixels,view)
+
     def observe_field(self,obs,st):
         light=obs.pixels.mean(1,keepdim=True)
-        mark=self.locate(light)
+        mark=self.observed_mark(obs,light)
         signal=tint(sample_mark(obs.pixels,mark),self.tint)
         aligned=landing(mark,signal)
         valid=obs.fresh[:,None]
@@ -56,7 +62,7 @@ class Room(Vista):
         age=torch.where(valid,obs.age[:,None],st.lens[:,6:]+obs.elapsed[:,None])
         lens=torch.cat((view,age),1)
         neutral=light.mean((-2,-1),keepdim=True).expand(-1,3,NATIVE,NATIVE)
-        crop=self.patch(obs.pixels,view)
+        crop=self.observed_patch(obs,view,mark)
         pixels=torch.where((view[:,5:6]>.5)[:,:,None,None],crop,neutral)
         scale=(view[:,2:3]/16.).clamp_min(1.)
         # Coordinates describe the sensor. No projection alters the body's

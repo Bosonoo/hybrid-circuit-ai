@@ -65,7 +65,7 @@ def events(values):
     return values.nonzero().tolist()
 
 
-def evaluate(net,panel,j,case,root,meta,save,observer=None):
+def evaluate(net,panel,j,case,root,meta,save,observer=None,runner=None):
     clock=w.CLOCKS[j]
     state=net.initial(w.BATCH)
     body=io.rest(panel.scene.start)
@@ -85,7 +85,7 @@ def evaluate(net,panel,j,case,root,meta,save,observer=None):
                        values=tuple(tensors(state)),body=tuple(body))
             cut=write(root,"clock",saved)
         obs=w.frame(panel,k,body,case)
-        record=step(net,obs,state,body)
+        record=step(net,obs,state,body) if runner is None else runner(net,obs,state,body,k)
         if observer is not None:
             observer(panel,j,k,state,body,obs,record)
         state,body,cmd,y,trace=record

@@ -1,0 +1,79 @@
+"""Create a reviewed numerical language training pack. Never include user data."""
+import argparse
+import ast
+from hashlib import sha256
+import io
+import json
+from pathlib import Path
+import re
+import sys
+import tarfile
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+
+from books_source import HOME,fingerprint
+
+ROOT=HOME/"v2books"
+BOARD=Path(__file__).resolve().parent
+ALPHABET="c195c05fc4e8e3008ec03a84c667368a20be9ebbe4385627f11608446ee903d8"
+PROGRAMS=("book_cell.py","book_scan.py","book_stream.py","book_train.py","book_check.py")
+REFUSE=r"(?i)(?:users[\\/]|[A-Za-z]:[\\/]|https?:|[.\w+-]+@[a-z0-9.-]+\.[a-z]+|bearer.\w+|(?:ghp_|hf_|AKIA)\w{15,})"
+
+
+def bundle(label,starts,ends,code=True):
+    if not re.fullmatch("edition[a-z0-9]+",label):
+        raise ValueError("unknown pack")
+    edition=ROOT/"edition1"
+    root=ROOT/label
+    if root==edition or edition.is_symlink() or fingerprint(edition/"alphabet.json")!=ALPHABET:
+        raise ValueError("unexpected data")
+    root.mkdir(exist_ok=False)
+    files={}
+    if code:
+        for name in PROGRAMS:
+            body=(BOARD/name).read_text(encoding="utf8")
+            if re.search(REFUSE,body):
+                raise ValueError("unexpected string in program")
+            tree=ast.parse(body)
+            assert not any(isinstance(node,ast.Import) and any(m.name in ("subprocess","socket","requests")
+                           for m in node.names) for node in ast.walk(tree))
+            files[name]=BOARD/name
+        for name in ("alphabet.json","bytes.json"):
+            files["data/"+name]=edition/name
+    for tag,first,stop in zip(("chat","fiction","lessons"),starts,ends,strict=True):
+        if not (0<=first<=stop<=48):
+            raise ValueError("unexpected bounds")
+        for suffix in (["dev"] if code else [])+[format(i,"03d") for i in range(first,stop)]:
+            stem=tag+"_"+suffix
+            meta=json.loads((edition/(stem+".json")).read_text())
+            path=edition/(stem+".u16")
+            assert meta["name"]==stem and meta["sha256"]==fingerprint(path)
+            assert meta["alphabet"]==ALPHABET and meta["tokens"]*2==path.stat().st_size
+            assert set(meta)==set("name tokens bytes answer_bytes documents alphabet sha256 stats".split())
+            for end in (".json",".u16"):
+                files["data/"+stem+end]=edition/(stem+end)
+    records={}
+    dest=root/"inputs.tar"
+    with tarfile.open(dest,"x",format=tarfile.USTAR_FORMAT) as tar:
+        for name,path in sorted(files.items()):
+            if path.is_symlink() or path.resolve().parent not in (BOARD,edition):
+                raise ValueError("input scope")
+            raw=path.read_bytes()
+            info=tarfile.TarInfo(name)
+            info.mode=0o600
+            info.size=len(raw)
+            records[name]=sha256(raw).hexdigest()
+            tar.addfile(info,io.BytesIO(raw))
+    result=dict(files=records,size=dest.stat().st_size,header=fingerprint(dest))
+    with (root/"manifest.json").open("x") as out:
+        json.dump(result,out,indent=2,sort_keys=True)
+    print(len(files),result["size"],result["header"])
+
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser()
+    cli.add_argument("name")
+    cli.add_argument("--starts",type=int,nargs=3,default=(0,0,0))
+    cli.add_argument("--ends",type=int,nargs=3,default=(1,1,1))
+    cli.add_argument("--data-only",action="store_true")
+    a=cli.parse_args()
+    bundle(a.name,a.starts,a.ends,not a.data_only)

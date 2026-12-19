@@ -46,6 +46,21 @@ def architecture(stage):
     if stage in ("rehearse_shunt","rehearse_pauseall"):
         from shunt import Shunt,PauseAll
         return Shunt if stage=="rehearse_shunt" else PauseAll
+    import successors
+    if stage in ("rehearse_"+k for k in successors.LATER):
+        return successors.implementations()[stage.removeprefix("rehearse_")]
+    if stage in ("rehearse_lantern","rehearse_halo"):
+        from lantern import Lantern,Halo
+        return Lantern if stage=="rehearse_lantern" else Halo
+    if stage=="rehearse_inflect":
+        from inflect import Inflect
+        return Inflect
+    if stage=="rehearse_relax":
+        from relax import Relax
+        return Relax
+    if stage=="rehearse_restate":
+        from restate import Restate
+        return Restate
     if stage in ("rehearse_salute","rehearse_greet"):
         from salute import Salute
         return Salute

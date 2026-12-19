@@ -10,6 +10,7 @@ from pathlib import Path
 import sys
 import time
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import successors
 import torch
 import assembly
 import checkpoint as ck
@@ -181,13 +182,17 @@ def run(a):
     from trail_memory import Trail,LineTrail
     from reconnect import CHOICES
     from salute import Salute
-    assert type(net) is {**CHOICES,"greet":Salute,"salute":Salute,"caser":CHOICES["relink"],"case":CHOICES["relink"],"thread":t.Thread,"dock":Dock,"trail":Trail,"trailline":LineTrail,
+    from restate import Restate
+    from relax import Relax
+    from inflect import Inflect
+    from lantern import Lantern,Halo
+    assert type(net) is {**CHOICES,**successors.implementations(),"inflect":Inflect,"relax":Relax,"lantern":Lantern,"halo":Halo,"restate":Restate,"greet":Salute,"salute":Salute,"caser":CHOICES["relink"],"case":CHOICES["relink"],"thread":t.Thread,"dock":Dock,"trail":Trail,"trailline":LineTrail,
                          "signet":Signet,"folio":Folio}[kind]
     stage=kind
-    if stage in ("case","salute","caser","greet"):
+    if stage in successors.SPEAKER:
         from folio_origin import lesson
         parent=calibrated(lesson(parent,parent_check),parent_check)
-    if stage in CHOICES or stage in ("case","salute","caser","greet"):
+    if stage in CHOICES or stage in successors.SPEAKER:
         parent=restored(parent,parent_check)
         kind=parent["stage"].removeprefix("rehearse_")
     if kind in ("thread","trail","trailline"):
@@ -206,7 +211,7 @@ def run(a):
     else:
         dock=parent
         method="dock"
-    if stage in CHOICES or stage in ("case","salute","caser","greet"):
+    if stage in CHOICES or stage in successors.SPEAKER:
         method=stage
         parent=parent_check(a.checkpoint,stage+".json")
     profile=subjects()
@@ -219,7 +224,7 @@ def run(a):
            blocks=120//BLOCK,device=a.device,os_input=False,usd=0.,updates=0)
     ck.record(folder/"settings.json",dict(**meta,sources=ck.source(),at=now(),profile=profile))
     pad=Pad(a.device)
-    if stage in CHOICES or stage in ("case","salute","caser","greet"):
+    if stage in CHOICES or stage in successors.SPEAKER:
         # Renderer comparison only. Never supply a second frame to the policy.
         cpu=Pad("cpu")
         questions=[z["turns"][0][0] for z in profile]

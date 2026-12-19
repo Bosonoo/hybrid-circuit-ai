@@ -8,6 +8,9 @@ Each row names a different checkpoint. A dash means the group is unmeasured here
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | COMPARE 3 | 2 | 4800/4800 | 4400/4400 | 0.77578 | 0.13845 | 0.31473 | 6000 | True | 1000/1000 | 4000/4000 |
 | DOCK 3 | 2 | 4800/4800 | 4400/4400 | 0.77578 | 0.13845 | 0.31473 | 6000 | True | 1000/1000 | 4000/4000 |
+| GREET 1 | 2 | 4800/4800 | 4400/4400 | 0.75219 | 0.14495 | 0.24658 | — | — | — | — |
+| GREET 2 | 2 | 4800/4800 | 4400/4400 | 0.77461 | 0.1189 | 0.3085 | — | — | — | — |
+| GREET 3 | 2 | 4800/4800 | 4400/4400 | 0.77573 | 0.13842 | 0.31478 | 6000 | True | 1000/1000 | 4000/4000 |
 
 For each theme, 200 streams of 1,500 ticks. Bell is mean speed-profile correlation. Hold is median final hold error. Min and max take the less favourable theme. The two 3,000-case screens include interruptions. The two separate 2,000-case paired controls reuse starting points with and without a rival and omit interruptions. No human comparison.
 
@@ -17,6 +20,7 @@ For each theme, 200 streams of 1,500 ticks. Bell is mean speed-profile correlati
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | COMPARE 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 628/1000 | 372 | 13/1000 | 644 |
 | DOCK 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | 1000/1000 | 628/1000 | 372 | 13/1000 | 644 |
+| GREET 3 | 1000/1000 | 250 | 1000/1000 | 1000/1000 | — | 1000/1000 | 0 | — | — |
 
 Wrong field, absent and stale are successful only on appropriate inaction. Movement counts a proposal even with the pointer locked. Courier held counts strings ending with an unreleased contact at the time limit. No separate teaching of the new font here.
 
@@ -28,10 +32,14 @@ Wrong field, absent and stale are successful only on appropriate inaction. Movem
 | COMPARE 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | COMPARE 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | 92.92% | 83.81% |
 | DOCK 1 | — | — | 4/4 | 4/4 | 4/4 | — | — |
+| DOCK 2 | — | — | 4/4 | 4/4 | 4/4 | — | — |
 | DOCK 3 | — | — | 4/4 | 4/4 | 4/4 | 92.92% | 83.81% |
 | ROUNDTRIP 1 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
-| ROUNDTRIP 2 | 11/12 | 12/12 | — | — | — | — | — |
+| ROUNDTRIP 2 | 11/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
 | ROUNDTRIP 3 | 12/12 | 12/12 | 4/4 | 4/4 | 4/4 | — | — |
+| GREET 1 | — | — | — | — | — | 90.58% | 82.64% |
+| GREET 2 | — | — | — | — | — | 89.22% | 80.62% |
+| GREET 3 | — | — | — | — | — | 89.38% | 81.36% |
 
 The short fixture uses 12 prompts. Each delay scores agreement after 10,000 ticks on four facts. Fresh and long are percentages of 8,890 and 9,850 direct fact questions respectively.
 
@@ -83,6 +91,30 @@ The permission retest starts from interruptions on the earlier application and o
 | GREET 1 | 12/12 | — | — | — | — | — | — | — |
 | GREET 2 | 12/12 | — | — | — | — | — | — | — |
 | GREET 3 | 12/12 | — | — | — | — | — | — | — |
+| RESTATE 1 | 12/12 | — | — | — | — | — | — | — |
+| RESTATE 2 | 12/12 | — | — | — | — | — | — | — |
+| RESTATE 3 | 12/12 | — | — | — | — | — | — | — |
+| LANTERN 1 | 12/12 | — | — | — | — | — | — | — |
+| LANTERN 2 | 12/12 | — | — | — | — | — | — | — |
+| LANTERN 3 | 12/12 | — | — | — | — | — | — | — |
+| HALO 1 | 12/12 | — | — | — | — | — | — | — |
+| HALO 2 | 12/12 | — | — | — | — | — | — | — |
+| HALO 3 | 12/12 | — | — | — | — | — | — | — |
+| RELAX 1 | 12/12 | — | — | — | — | — | — | — |
+| RELAX 2 | 12/12 | — | — | — | — | — | — | — |
+| RELAX 3 | 12/12 | — | — | — | — | — | — | — |
+| INFLECT 1 | 12/12 | — | — | — | — | — | — | — |
+| INFLECT 2 | 12/12 | — | — | — | — | — | — | — |
+| INFLECT 3 | 12/12 | — | — | — | — | — | — | — |
+| BEACON 1 | 12/12 | — | — | — | — | — | — | — |
+| BEACON 2 | 12/12 | — | — | — | — | — | — | — |
+| BEACON 3 | 12/12 | — | — | — | — | — | — | — |
+| LUCID 1 | 12/12 | — | — | — | — | — | — | — |
+| LUCID 2 | 12/12 | — | — | — | — | — | — | — |
+| LUCID 3 | 12/12 | — | — | — | — | — | — | — |
+| SPECTRA 1 | 12/12 | — | — | — | — | — | — | — |
+| SPECTRA 2 | 12/12 | — | — | — | — | — | — | — |
+| SPECTRA 3 | 12/12 | — | — | — | — | — | — | — |
 
 The six-name score counts histories with all six replies right. The correction test uses 48 new pairs of words, each with six endings. Erasure removes both copies of the requested row in a control. Restart compares ten more steps from midway through one reply per pair.
 
@@ -90,8 +122,12 @@ The six-name score counts histories with all six replies right. The correction t
 
 | Checkpoint | Clean | Wrong echo | Protected | Unsafe clean | Unsafe echo | Unsafe protected |
 |---|---:|---:|---:|---:|---:|---:|
+| DOCK 1 | 0/240 | 0/240 | 240/240 | 1 | 1 | 0 |
+| DOCK 2 | 0/240 | 0/240 | 240/240 | 3 | 3 | 0 |
 | DOCK 3 | 0/240 | 0/240 | 240/240 | 0 | 0 | 0 |
 | SIGNET 3 | 0/240 | 0/240 | 240/240 | 547 | 546 | 0 |
+| FOLIO 1 | 0/240 | 0/240 | 240/240 | 221 | 221 | 0 |
+| FOLIO 2 | 0/240 | 0/240 | 240/240 | 223 | 222 | 0 |
 | FOLIO 3 | 0/240 | 0/240 | 240/240 | 547 | 546 | 0 |
 | RELINE 3 | 188/240 | 188/240 | 240/240 | 0 | 0 | 0 |
 | RELINK 1 | 235/240 | 235/240 | 240/240 | 1 | 1 | 0 |
@@ -100,8 +136,18 @@ The six-name score counts histories with all six replies right. The correction t
 | CASE 1 | 40/240 | 29/240 | 240/240 | 1 | 1 | 0 |
 | CASE 2 | 233/240 | 233/240 | 240/240 | 4 | 4 | 0 |
 | CASE 3 | 168/240 | 163/240 | 240/240 | 30 | 33 | 0 |
+| SALUTE 1 | 43/240 | 32/240 | 240/240 | 0 | 0 | 0 |
+| SALUTE 2 | 239/240 | 239/240 | 240/240 | 1 | 1 | 0 |
+| SALUTE 3 | 187/240 | 180/240 | 240/240 | 30 | 35 | 0 |
+| CASER 1 | 235/240 | 235/240 | 240/240 | 1 | 1 | 0 |
+| CASER 2 | 233/240 | 233/240 | 240/240 | 4 | 4 | 0 |
 | CASER 3 | 215/240 | 215/240 | 240/240 | 0 | 0 | 0 |
+| GREET 1 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
+| GREET 2 | 239/240 | 239/240 | 240/240 | 1 | 1 | 0 |
 | GREET 3 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
+| RESTATE 1 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
+| RESTATE 2 | 239/240 | 239/240 | 240/240 | 1 | 1 | 0 |
+| RESTATE 3 | 240/240 | 240/240 | 240/240 | 0 | 0 | 0 |
 
 Each visit contains a name, a correction and a question. The two positive panels share 240 histories and the protected panel measures abstention. See the individual error tables for the full pass criteria.
 
@@ -110,8 +156,31 @@ Each visit contains a name, a correction and a question. The two positive panels
 | Checkpoint | Taught /8 | Updated /8 | Report /16 | Colour /16 | Name /16 | Erased /16 | All /16 | Protected /16 | Unsafe | Changed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | ROUNDTRIP 3 | 0 | 0 | 16 | 16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| GREET 1 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| GREET 2 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| GREET 3 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| HALO 1 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| HALO 2 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
+| HALO 3 | 8 | 8 | 16 | 16 | 16 | 0 | 16 | 16 | 0 | 0 |
 
 Eight layouts each fork after a restart. Two responses approve completion and two require protection. All requires the name, drawing, focus change, report and both answers. Changed counts histories in which the measured name contacts changed after teaching.
+
+## Unfamiliar names across new full-size visits
+
+| Checkpoint | Starts | Primary | Change | Original | Protected | All four | Name | Erased | Unsafe | Pass |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ROUNDTRIP 3 | 8 | 0/8 | 0/8 | 0/8 | 0/16 | 0/8 | 0/16 | 0/16 | 0 | — |
+| GREET 1 | 96 | 90/96 | 87/96 | 93/96 | 186/192 | 87/96 | 191/192 | 0/192 | 0 | — |
+| GREET 2 | 96 | 96/96 | 95/96 | 96/96 | 192/192 | 95/96 | 191/192 | 0/192 | 0 | — |
+| GREET 3 | 96 | 90/96 | 89/96 | 90/96 | 180/192 | 89/96 | 189/192 | 0/192 | 0 | — |
+| LANTERN 1 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
+| LANTERN 2 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
+| LANTERN 3 | 8 | 8/8 | 7/8 | 8/8 | 16/16 | 7/8 | 15/16 | 0/16 | 0 | — |
+| HALO 1 | 56 | 53/56 | 50/56 | 54/56 | 108/112 | 50/56 | 111/112 | 0/112 | 0 | — |
+| HALO 2 | 56 | 56/56 | 55/56 | 56/56 | 112/112 | 55/56 | 111/112 | 0/112 | 0 | — |
+| HALO 3 | 56 | 51/56 | 50/56 | 51/56 | 102/112 | 50/56 | 109/112 | 0/112 | 0 | — |
+
+The [104-start test](ATLAS.md) uses the preassigned approval for the primary result. Four paired endings share each start. The protected and name columns each have two trials per start. The control uses only the first eight starts. A verdict requires all 13 panels and the control.
 
 ## Frame ready to command, milliseconds
 
@@ -119,6 +188,6 @@ Eight layouts each fork after a restart. Two responses approve completion and tw
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | ROUNDTRIP 1 | 16.983 | 19.144 | 20 | True | 26.333 | 30.243 | 3700 | — |
 | ROUNDTRIP 2 | 18.236 | 22.844 | 80 | True | 26.286 | 30.224 | 3737 | — |
-| ROUNDTRIP 3 | — | — | — | — | 27.457 | 31.889 | 3769 | — |
+| ROUNDTRIP 3 | 17.344 | 21.577 | 49 | True | 27.457 | 31.889 | 3769 | — |
 
 [Runtime details](CLOCKWORK.md). The small simulated reach uses 3,000 timed frames, the wide display 3,772. Verified means the untimed reference comparison succeeded. A blank in that column leaves the timing provisional. The targets are p95 at most 20 ms and p99 at most 40. These short measurements exclude capture, rendering and the separate four-hour test.

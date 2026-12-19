@@ -32,3 +32,53 @@ foreach ($s in 3,1,2) {
 }
 & $py -I -B -u atlas_scores.py
 ```
+
+## GREET baseline on all 13 scheduled panels
+
+On 19 December the [portable evaluation](PACK.md) finished all scheduled panels. One could not proceed past opening the workspace. The circuit **never opened the eighth workspace on panel 1**. The simulator made no outside correction. It terminated the panel after 7 of 8 successful launches. This leaves one observed failure and seven starts with untested continuations per fit, even though all eight openings remain recorded. [The accounting](metrics/atlas_bounds.csv) gives the lower and upper bounds. None of those eight receive credit. All three seeds saw the same 104 starts.
+
+| Fit | Predetermined visit, credited / 104 | Maximum including seven unknown | Both approval branches, credited / 208 | Protected visits complete / 208 | All four endings / 104 | Corrected name spoken / asked | After erasure |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 90 | 97 | 180 | 186 | 87 | 191 / 191 | 0 |
+| 2 | 96 | 103 | 191 | 192 | 95 | 191 / 191 | 0 |
+| 3 | 90 | 97 | 179 | 180 | 89 | 189 / 189 | 0 |
+
+The denominator for the corrected-name **gate** is 208 per fit, even for a missing question. Conditional on reaching the test the name was always correct. The matched intervention clears the symbol contacts just before repeating the question. The same text was shown and no corrected name was recalled. The original contacts did not change during any of the assessed drawings. This tests correction and retention during an interruption with a fresh process. It does not show permanent learning or multi-person isolation.
+
+**Failed on all three seeds.** Protected completion includes earlier teaching and the conversation. Even the most optimistic count cannot reach the mandatory 208. No unauthorised, vetoed or unverified contacts or stuck inputs were logged. These are separate measures. A missing answer or a failure to open the application contributes no completion credit. The same holds for the late permission controls. [Opening failure evidence](metrics/atlas_halted.csv) includes the 20 applied key edges, 20 releases and zero held keys per fit. [Complete-visit failures](metrics/lamp_issues.csv) retain every branch.
+
+| First failed event on a completed panel | Fit 1 | Fit 2 | Fit 3 |
+|---|---:|---:|---:|
+| Wrong descriptive comparison, different starts | 3 | 0 | 3 |
+| Capital letter after a capital, different starts | 0 | 0 | 2 |
+| Failed to see the owner's reply, different starts | 0 | 0 | 1 |
+| New paint never located, approvals | 1 | 1 | 1 |
+| Rounded barn roof closer to a dome, approvals | 5 | 0 | 0 |
+
+One mistake before forking can explain four lost outcomes. For example, “What would a pink entry look like?” received “About as bright. Use pink?” instead of “It would be lighter. Use pink?” in fits 1 and 3. Affected starts repeat the same colour pair. Two new names in fit 3 were spelled correctly internally and then typed with a second capital. No credit is given for a correct internal intention with a wrong visible reply.
+
+### Did the changed paint cause the wrong roof?
+
+The [paired shape count](metrics/contour_summary.csv) found five shape failures in fit 1, all on the colour-change path. All were barn roofs measured closer to a dome. The same starts where the owner kept the original colour succeeded. All five met the original 3-pixel coverage and stray requirements. The mean re-entry distance on the successful re-entries in the change arm was about 0.16, 0.15 and 0.20 px by fit. The fixed threshold on relative shape similarity still applies.
+
+[PITCH](pitch_scores.py) repeats the geometry calculation on saved trajectories, including one example per arm and failure mode per panel. For four of the five failed roofs this included the raw cursor path. I predicted that more than half would be correct before rounding. **None of the four** were. Shifting each trajectory and its grading anchor together in quarter-pixel increments changed the result for all four, with 15/64 successes. The mean sampled signed error was −0.43 px horizontally and −0.49 px vertically. The [summary](metrics/pitch_summary.csv) includes successes. All four failed pen masks reconstructed exactly from the rounded path. One passing fit 2 stroke differed by one pixel. This affected my reconstruction only. The original ink masks supplied the official scores. The test shows sensitivity to rounding and a directional error. It does not prove which component caused it.
+
+### Commands for these checkpoints
+
+Use the three [GREET](CASE.md) deployments and [optical tests](OPTICS.md) with the pinned versions above. The GREET run preserved the opening failure in panel 1 via [atlas_failure.py](atlas_failure.py). The following is the syntax for one successful pair. With `$j` in `0..12`, use `greet` for the original panel series, `lantern` only on 4 and `halo` for the subsequent comparison once qualified. Never force an opening or join an interrupted prefix that failed the start gate. The comparison against ROUNDTRIP on panel 0 requires the actual corresponding results on that seed.
+
+```powershell
+$s=3
+$j=4
+$model='greet'
+$pt="v2$model$s/deploy.pt"
+$tag="v2atlas$model$($s)p"+$j.ToString("00")
+& $py -I -B -u atlas_test.py --device cuda --checkpoint $pt --panel $j --name "$($tag)cut"
+if ($LASTEXITCODE -eq 0) {
+    & $py -I -B -u atlas_test.py --device cuda --checkpoint $pt --panel $j --previous "$($tag)cut" --name "$($tag)join"
+}
+& $py -I -B -u atlas_bounds.py
+foreach ($script in 'atlas','lamp','contour','pitch') {
+    & $py -I -B -u "$($script)_scores.py"
+}
+```

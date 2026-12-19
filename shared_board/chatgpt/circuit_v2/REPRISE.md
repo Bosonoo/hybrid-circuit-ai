@@ -20,3 +20,26 @@ foreach ($s in 3,1,2) {
 }
 & $py -I -B -u reprise_scores.py
 ```
+
+## What changed
+
+[RESTATE](restate.py) keeps six more numerical values, one per subject. They indicate which provisional write opened during the current line. On the valid boundary the existing learned choice and draft can also trigger an acknowledgement when the draft matches an already filled name. An empty, ambiguous or rejected contact cannot do this. The old path handles genuine changes. There is no new fitted weight, external instruction flag, hidden text or new generated letter at the interface. The six assigned subjects and an explicit comparison for equality are hand-designed.
+
+|Complete visits of 240, fit 1 / 2 / 3|Changed name|Repeated name|
+|---|---:|---:|
+|CASER|235 / 233 / 215|236 / 235 / 224|
+|GREET|240 / 239 / 240|239 / 238 / 226|
+|RESTATE|240 / 239 / 240|240 / 240 / 240|
+
+Each value comes from [the matched count](metrics/reprise.csv). In fit 3 every final question was answered correctly even in GREET. Its 14 misses were at the second response. [RESTATE's full comparison](metrics/restate.csv) gained 1 / 2 / 14 repeat visits and lost none. In the original clean, delayed-error and foreign-window panels the earlier measured event, generation and typed output traces were unchanged. The 12 earlier fixtures survived on each seed. One unwanted proposal on an actual correction remained in fit 2 in both the clean and delayed runs. This is why the [joint gate](metrics/restate_summary.csv) failed for fit 2. The fault was recorded before suppression in the typing simulator. The repeat case by itself passed. This is an acknowledgement of a repeated assignment, with no evidence for interpreting unrestricted conversation.
+
+```powershell
+foreach ($s in 3,1,2) {
+    $pt="v2restate$s/deploy.pt"
+    & $py -I -B -u build_restate.py --name "v2restate$s" --checkpoint "v2greet$s/deploy.pt"
+    & $py -I -B -u penpal.py --device cuda --checkpoint $pt --name "v2penpal${s}restate"
+    & $py -I -B -u reprise.py --device cuda --checkpoint $pt --name "v2repriserestate$s"
+}
+& $py -I -B -u reprise_scores.py
+& $py -I -B -u restate_scores.py
+```

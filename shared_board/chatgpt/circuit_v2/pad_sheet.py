@@ -99,7 +99,11 @@ class PadSheet(Typeset):
         next_piece,strength=votes(out[:,0])
         return replace(state,new,ix),piece.index_copy(0,ix,next_piece),power.index_copy(0,ix,strength)
 
+    def panes(self,obs):
+        return obs,obs.pixels[:,0]
+
     def tick_sheet(self,obs,st,disconnect=False):
+        obs,field_grey=self.panes(obs)
         grey=obs.pixels[:,0]
         n=len(grey)
         rows=torch.arange(n,device=grey.device)
@@ -150,7 +154,7 @@ class PadSheet(Typeset):
             parity=torch.where(sample,changed,parity)
             if sample.any():
                 ix=sample.nonzero().flatten()
-                state,piece,power=self.read_field(grey,state,piece,power,ix)
+                state,piece,power=self.read_field(field_grey,state,piece,power,ix)
         offset=torch.where(through,0,offset)
         units=units+through.long()
         done=busy&~fail&(piece==3)

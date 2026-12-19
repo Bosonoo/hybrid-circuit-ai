@@ -84,7 +84,7 @@ def emit():
     rows=[]
     for p in sorted(report.DATA.glob("v2workspace*/witness_*.json")):
         tag=p.stem[8:]
-        assert re.fullmatch(r"(?:chapter|anchor|learn|answer|form|switch|practise|pledge|echocharge|prose|pin|mute|affix|misfold|bookmark|rivet|drain|bind|pool|weave|weavebind)(?:base|wide|large)[123]",tag)
+        assert re.fullmatch(r"(?:chapter|anchor|learn|answer|form|switch|practise|pledge|echocharge|prose|pin|mute|affix|misfold|bookmark|rivet|drain|bind|pool|weave|weavebind|facing|repeatpad|weaverivet|weavedrain|cast|castoff)(?:base|wide|large)[123]",tag)
         sample=report.read(p.relative_to(report.DATA))
         model=report.read(p.with_name(tag+".json").relative_to(report.DATA))
         rows.append(one(sample,model,tag,vocab.decode))

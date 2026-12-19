@@ -14,9 +14,10 @@ def strip(grey,prototypes_by_font):
 
 class Bookmark(PadSheet):
     reads_field=True
+    field_shapes=staticmethod(strip)
 
     def read_field(self,grey,state,piece,power,ix):
-        letters,visible=strip(grey[ix],self.type_shapes)
+        letters,visible=self.field_shapes(grey[ix],self.type_shapes)
         rows={}
         for j in visible.nonzero().flatten().tolist():
             # The same internal conversion as for owner glyphs. Contact 7

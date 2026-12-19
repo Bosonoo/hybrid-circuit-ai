@@ -928,6 +928,8 @@ def report():
     pulse_scores.emit()
     import rest_scores
     rest_scores.emit()
+    import rest_keys_scores
+    rest_keys_scores.emit()
     import blink_scores
     blink_scores.emit()
     import relay_scores
@@ -1034,6 +1036,16 @@ def report():
         north_prob_scores.emit()
         import bind_scores
         bind_scores.emit()
+        import twinwire_scores
+        twinwire_scores.emit()
+        import fireside_scores
+        fireside_scores.emit()
+        import margin_scores
+        margin_scores.emit()
+        import inlay_scores
+        inlay_scores.emit()
+        import cast_scores
+        cast_scores.emit()
         import overlap_scores
         overlap_scores.emit()
     import spectra_scores

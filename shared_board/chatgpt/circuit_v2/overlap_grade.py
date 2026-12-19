@@ -15,7 +15,9 @@ import release
 
 
 def lineage(config):
-    if config.get("weave"):
+    if config.get("cast"):
+        methods=("dialogues","novellas","castclean")
+    elif config.get("weave"):
         methods=("dialogues","novellas","counterfacts")
     elif config.get("chronicle"):
         methods=("discussion","library","changes")
@@ -23,6 +25,8 @@ def lineage(config):
         methods=("discuss","chapters","switch")
     elif config.get("course"):
         methods=("discuss","chapters","practice")
+    elif config.get("facing"):
+        methods=("discuss","chapters","facing")
     elif config.get("pad"):
         methods=("discuss","chapters","bookmarks" if config.get("bookmark") else "inkpad")
     elif config.get("prose"):
@@ -60,11 +64,11 @@ def setup(run):
         if cfg.get("prose"):
             assert not cfg["origin"]
             break
-        parent=("pad" if cfg.get("bookmark") else "prose")+re.search("(?:base|wide|large)[123]$",run)[0]
+        parent=("bookmark" if p.stem.startswith(("facing","repeatpad")) else "pad" if cfg.get("bookmark") else "prose")+re.search("(?:base|wide|large)[123]$",run)[0]
         p=files(parent)
         obj=json.loads(p.read_bytes())
         assert obj["progress"][-1]["sha256"]==cfg["origin"]
-        assert len(parents)<=2
+        assert len(parents)<=3
     all_shards=[f"{k}_{i:03d}" for k in sorted(included) for i in range(GROUPS[k])]
     terms=TOKEN.findall(answer["text"].encode().lower())
     info=dict(run=run,parents=parents,shards=all_shards,words=len(terms),size=SIZE,exam=digest(q),

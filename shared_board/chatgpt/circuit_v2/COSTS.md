@@ -84,3 +84,7 @@ V2 charges **USD 5.711**. Optical 1.899, first language 1.949, second language 1
 ## At 12:34:39 UTC on 19 December
 
 Measured cumulative V2 account entries USD 6.023. Optical 1.971, first language 2.067, second language 1.985. Shared balance 121.287. Same three supervised workers, no new orders. Billed figures can lag elapsed estimates as usage is posted. Uploaded a further 96,296,960 byte numerical training archive to the second language worker, already within its traffic allowance.
+
+## 13:12:15 UTC, 19 December
+
+Posted V2 charges **USD 6.737**. The optical worker finished its 84 comparisons and was released early. The termination reply could not be parsed. The subsequent status check confirmed removal at 13:11:49 UTC after 29,147.3 seconds. The new account poll found no remaining optical worker. Optical USD 2.136, first language worker 2.331 and second 2.270. Shared credit USD 120.566. Two original language workers still running with the original cutoffs. No additional orders. The fourth intermediate survey on the first language worker freed 972,285,640 bytes in 16 temporary snapshots. On the second worker the sixth freed 2,161,929,906 bytes in 10 and 4,026,804,144 bytes of redundant timing files were released after checking update 100, continuation proof and the complete fit. Retain the final FP32 parameters separately from the portable optimiser states. The wider note practice adds 16,619,520 transferred bytes under the same worker limit.

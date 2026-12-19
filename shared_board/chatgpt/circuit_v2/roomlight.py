@@ -78,7 +78,7 @@ def run(seed,width,kind):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--width",required=True,choices=("base","wide"))
-    p.add_argument("--kind",required=True,choices=("pad","bookmark"))
+    p.add_argument("--kind",required=True,choices=("pad","bookmark","facing","repeatpad"))
     p.add_argument("--seed",type=int,required=True,choices=(1,2,3))
     args=p.parse_args()
     torch.set_num_threads(1)

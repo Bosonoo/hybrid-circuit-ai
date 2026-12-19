@@ -72,3 +72,15 @@ The [recount](metrics/bell_results.csv) separates proposed and delivered pairs. 
 | Time-adjusted GRU | 127 / 128 / 127 | 109 / 110 / 110 | 18 / 18 / 17 |
 
 Every complete timing gate failed. The physical keyboard permits one new ordinary key at a time. When both timer events came due together the controller lost a delivery. The timer scores alone would hide that fact. The old short answers remained 12, 11 and 12 with the three ROUNDTRIP bases, respectively. All nine [restart checks](metrics/bell_checks.csv) on the three active timers and three seeds were exact for the measured ten steps. The time-adjusted GRU result rules out a general timing advantage from this experiment. It shows why both versions need the elapsed time.
+
+## Retrying a pending second tap
+
+Full results are in the [matched pairs](metrics/bellr_paired.csv) and [clock panels](metrics/bellr_panels.csv). Each fraction below counts two physical taps within tolerance in the same history. The retry has two designed pending levels. A tap can wait an extra observation if the other key won.
+
+| Mechanism | Earlier cases with retry, per 128 | New cases with retry, per 128 | New cases passing all clock, motion and replay checks by fit |
+|---|---|---|---|
+| Electrical discharge | 121 / 122 / 121 | 122 / 122 / 122 | No / No / Yes |
+| Time-adjusted GRU | 121 / 122 / 121 | 122 / 122 / 122 | No / Yes / Yes |
+| Nominal clock GRU | 49 / 48 / 49 | 51 / 50 / 51 | No / No / No |
+
+Each discharge fit gained 12 deliveries on development and 12 / 13 / 11 on transfer on the matched decks. In the failed transfer panels, both taps were in time for all 32 cases with jitter at nominal 10 ms, but only 30 pairs were in the right order. The required fraction was 95%. Checking only the total applied pairs hides this. Both real-time mechanisms retained all 112 reaches and 48 quiet stretches on each deck and they both improved. The test does not establish a unique circuit advantage.

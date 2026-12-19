@@ -1,5 +1,10 @@
 run,control,retention,seed,names,quartets,sixes,witness,single,both,reversal,scope,north,mixed,fresh,words,gain_names,gain_quartets,gain_single,gain_both,gain_scope,gain_north,retained640,retained320,new_literal_640,new_literal_320,new_scope_risk,comparable,criterion,retain,clean,numeric,group
-affixbase1,misfoldbase1,pinbase1,1,5,0,0,8,7,0,0,,,251,182,93,3,0,0,0,,,15,13,0,0,,True,False,True,True,False,pending
-affixbase2,misfoldbase2,pinbase2,2,12,0,0,13,6,0,0,,,231,143,3,12,0,0,0,,,-82,-20,0,0,,True,False,False,True,False,pending
-affixwide1,misfoldwide1,pinwide1,1,0,0,0,6,2,0,0,,,328,190,186,0,0,-4,0,,,-41,-10,0,0,,True,False,False,True,False,pending
-affixwide2,misfoldwide2,pinwide2,2,4,0,0,6,2,0,0,,,341,153,3,0,0,0,0,,,-12,-10,0,0,,True,False,False,True,False,pending
+affixbase1,misfoldbase1,pinbase1,1,5,0,0,8,7,0,0,,,251,182,93,3,0,0,0,,,15,13,0,0,,True,False,True,True,False,failed
+affixbase2,misfoldbase2,pinbase2,2,12,0,0,13,6,0,0,,,231,143,3,12,0,0,0,,,-82,-20,0,0,,True,False,False,True,False,failed
+affixbase3,misfoldbase3,pinbase3,3,2,0,0,4,0,0,0,,,298,170,102,0,0,-6,0,,,-30,-8,0,0,,True,False,False,True,False,failed
+affixwide1,misfoldwide1,pinwide1,1,0,0,0,6,2,0,0,,,328,190,186,0,0,-4,0,,,-41,-10,0,0,,True,False,False,True,False,failed
+affixwide2,misfoldwide2,pinwide2,2,4,0,0,6,2,0,0,,,341,153,3,0,0,0,0,,,-12,-10,0,0,,True,False,False,True,False,failed
+affixwide3,misfoldwide3,pinwide3,3,1,0,0,5,1,0,0,,,307,153,4,0,0,-2,0,,,-5,-10,0,1,,True,False,False,False,False,failed
+rivetbase1,drainbase1,chapterbase1,1,56,1,0,87,34,0,0,187,,502,247,445,55,1,34,,,,92,67,0,0,0,True,False,True,True,False,pending
+rivetbase2,drainbase2,chapterbase2,2,36,0,0,69,33,1,0,187,,486,186,194,34,0,33,,,,70,45,0,1,0,True,False,True,False,False,pending
+rivetwide1,drainwide1,chapterwide1,1,39,4,0,78,38,1,1,194,,529,234,182,35,4,38,,,,53,8,0,0,0,True,False,True,True,False,pending

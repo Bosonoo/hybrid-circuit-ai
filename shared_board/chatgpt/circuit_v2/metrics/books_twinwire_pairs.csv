@@ -1,0 +1,11 @@
+width,task,on,off,seed,lost,gain,off_lost,off_gain,controls,numeric,decision
+base,repeat,rivet,drain,1,46,46,0,0,True,True,screen met
+base,repeat,rivet,drain,2,63,63,0,0,True,True,screen met
+base,repeat,rivet,drain,3,71,67,0,0,True,True,screen met
+base,role,rivet,drain,1,56,16,0,0,True,False,failed
+base,role,rivet,drain,2,36,-2,0,0,True,False,failed
+base,role,rivet,drain,3,38,-11,0,0,True,False,failed
+wide,repeat,rivet,drain,1,57,58,0,0,True,True,pending
+wide,repeat,rivet,drain,2,61,56,0,0,True,True,pending
+wide,role,rivet,drain,1,39,6,0,0,True,False,pending
+wide,role,rivet,drain,2,26,-6,0,0,True,False,pending

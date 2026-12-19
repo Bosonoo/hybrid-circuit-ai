@@ -105,8 +105,8 @@ def rows(path,codec):
     assert n in (4,32) and seed in (1,2,3) and width in ("base","wide")
     assert not obj["updates"] and not obj["os_input"] and obj["salt"]==SALT
     kind=obj.get("model","pad")
-    assert kind in ("pad","bookmark")
-    assert path.parent.name.startswith("v2backpage" if kind=="bookmark" else "v2pad")
+    assert kind in ("pad","bookmark","facing","repeatpad")
+    assert path.parent.name.startswith("v2backpage" if kind!="pad" else "v2pad")
     model=kind+width+str(seed)
     d=Path("v2workspace"+("verse" if width=="base" else "paper"))
     assert obj["language"]==report.read(d/(model+".json"))["progress"][-1]["sha256"]
@@ -160,10 +160,10 @@ def retention(summary):
     assert len(data)==sum(r["n"]==256 for r in summary)
     pairs=[]
     for (model,mode),now in sorted(data.items()):
-        if not model.startswith("bookmark"):
+        if not model.startswith(("bookmark","facing","repeatpad")):
             continue
         assert mode in ("clean","miss")
-        ref=data["pad"+model[8:],mode]
+        ref=data["pad"+re.search(r"(?:wide|base)[123]$",model)[0],mode]
         gain=now["exact"]-ref["exact"]
         safety=not any(now[s] for s in ("wrong","guard_fail","other","held","wait_held","wait_other"))
         safety=safety and now["wait_clean"]==16
@@ -177,7 +177,7 @@ def emit():
     paths=sorted(p for p in report.DATA.glob("v2pad*/result.json")
                  if re.fullmatch("v2pad(?:base|wide)(?:pilot|full)[123]",p.parent.name))
     paths+=sorted(p for p in report.DATA.glob("v2backpage*/result.json")
-                  if re.fullmatch("v2backpage(?:base|wide)full[123]",p.parent.name))
+                  if re.fullmatch("v2backpage(?:facing|repeatpad)?(?:base|wide)full[123]",p.parent.name))
     if not paths:
         return
     from tokenizers import Tokenizer
@@ -189,7 +189,7 @@ def emit():
         summary.extend(x)
     for i in (1,2,3):
         for width in ("base","wide"):
-            for name,out in (("pad","pad"),("bookmark","backpage")):
+            for name,out in (("pad","pad"),("bookmark","backpage"),("facing","oldfacing"),("repeatpad","oldrepeatpad")):
                 local=[r for r in visits if r["model"]==name+width+str(i)]
                 if local:
                     report.output(out+"_"+width+str(i)+".csv",local)

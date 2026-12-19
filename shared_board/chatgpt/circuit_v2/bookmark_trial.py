@@ -53,7 +53,7 @@ def page_text(s):
     return [["".join(chr(x+32) for x in z).lstrip() for z in row] for row in s.lines.tolist()]
 
 
-def turn(net,device,qs,state,mode="clean",restart=False):
+def turn(net,device,qs,state,mode="clean",restart=False,limit=160):
     # Replace only the owner's pane. Two ticks without a new message.
     base,cells=device.render(qs,"clean")
     s=state._replace(world=state.world._replace(step=state.world.step*0))
@@ -67,7 +67,7 @@ def turn(net,device,qs,state,mode="clean",restart=False):
         s=copy
     stacks=[]
     keys=[]
-    for t in range(160):
+    for t in range(limit):
         s,d=device.tick(net,base,s,mode)
         w=s.world
         stacks.append(torch.stack((d["begin"],(d["cells"]==cells).all(1),d["done"],d["fault"],
@@ -115,7 +115,7 @@ def turn(net,device,qs,state,mode="clean",restart=False):
 @torch.inference_mode()
 def play(seed,width,pairs,variant):
     folder=release.HOME/("v2workspacepaper" if width=="wide" else "v2workspaceverse")
-    source=("bookmark" if variant=="trained" else "pad")+width+str(seed)
+    source=("bookmark" if variant=="trained" else variant if variant in ("facing","repeatpad") else "pad")+width+str(seed)
     path=folder/source
     net=(PadSheet if variant=="old" else Bookmark)(seed,path).requires_grad_(False)
     records=dict(salt=SALT,source=source,width=width,seed=seed,pairs=pairs,variant=variant,updates=0,
@@ -148,7 +148,7 @@ if __name__=="__main__":
     p.add_argument("--width",choices=("base","wide"),required=True)
     p.add_argument("--seed",type=int,choices=(1,2,3),required=True)
     p.add_argument("--pairs",type=int,choices=(4,32),required=True)
-    p.add_argument("--variant",choices=("old","attached","trained"),required=True)
+    p.add_argument("--variant",choices=("old","attached","trained","facing","repeatpad"),required=True)
     p.add_argument("--name",required=True)
     a=p.parse_args()
     torch.set_num_threads(1)

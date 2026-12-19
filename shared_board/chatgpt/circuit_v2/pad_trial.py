@@ -143,7 +143,7 @@ def physical(net,device,qs,views,mode,restart):
 @torch.inference_mode()
 def handle(seed,width,pairs,methods,model='pad'):
     from bookmark_sheet import Bookmark
-    if model not in ('pad','bookmark'):
+    if model not in ("pad","bookmark","facing","repeatpad"):
         raise ValueError('wrong test')
     where="v2workspace"+("paper" if width=="wide" else "verse")
     src=release.HOME/where/f"{model}{width}{seed}"
@@ -172,7 +172,7 @@ if __name__=="__main__":
     cli.add_argument("--modes",choices=["clean","erased","exchange","miss"],nargs="+",
                      default=["clean","erased","exchange","miss"])
     cli.add_argument("--name",required=True)
-    cli.add_argument("--model",choices=("pad","bookmark"),default="pad")
+    cli.add_argument("--model",choices=("pad","bookmark","facing","repeatpad"),default="pad")
     args=cli.parse_args()
     torch.set_num_threads(1)
     target=checkpoint.private(args.name)

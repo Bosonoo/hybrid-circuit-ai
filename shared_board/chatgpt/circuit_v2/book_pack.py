@@ -19,7 +19,7 @@ PROGRAMS=("book_cell.py","book_scan.py","book_stream.py","book_train.py","book_c
 REFUSE=r"(?i)(?:users[\\/]|[A-Za-z]:[\\/]|https?:|[.\w+-]+@[a-z0-9.-]+\.[a-z]+|bearer.\w+|(?:ghp_|hf_|AKIA)\w{15,})"
 
 
-def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=False,chronicle=False,bookmark=False,weave=False):
+def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False):
     if code and (mix or course or switch or pad or chronicle or weave) or int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)+int(weave)>1:
         raise ValueError("alternate mix requires existing held data")
     if not re.fullmatch("edition[a-z0-9]+",label):
@@ -52,10 +52,18 @@ def bundle(label,starts,ends,code=True,mix=False,course=False,switch=False,pad=F
         if not pad:
             raise ValueError("use --pad --bookmark")
         types=("discuss","chapters","bookmarks")
+    if facing:
+        if not bookmark:
+            raise ValueError("use --pad --bookmark --facing")
+        types=("discuss","chapters","facing")
     if chronicle:
         types=("discussion","library","changes")
     if weave:
         types=("dialogues","novellas","counterfacts")
+    if cast:
+        if not weave:
+            raise ValueError("use --weave --cast")
+        types=("dialogues","novellas","castclean")
     for tag,first,stop in zip(types,starts,ends,strict=True):
         if not (0<=first<=stop<=48):
             raise ValueError("unexpected bounds")
@@ -96,8 +104,10 @@ if __name__=="__main__":
     cli.add_argument("--course",action="store_true")
     cli.add_argument("--bookmark",action="store_true")
     cli.add_argument("--chronicle",action="store_true")
+    cli.add_argument("--cast",action="store_true")
+    cli.add_argument("--facing",action="store_true")
     cli.add_argument("--weave",action="store_true")
     cli.add_argument("--pad",action="store_true")
     cli.add_argument("--switch",action="store_true")
     a=cli.parse_args()
-    bundle(a.name,a.starts,a.ends,not a.data_only,a.mix,a.course,a.switch,a.pad,a.chronicle,a.bookmark,a.weave)
+    bundle(a.name,a.starts,a.ends,not a.data_only,a.mix,a.course,a.switch,a.pad,a.chronicle,a.bookmark,a.weave,a.facing,a.cast)

@@ -73,7 +73,7 @@ def emit():
     samples=[]
     groups=[]
     for f in sorted(report.DATA.glob("v2roomlight*/result.json")):
-        if not re.fullmatch("v2roomlight(?:pad|bookmark)(?:wide|base)[123]",f.parent.name):
+        if not re.fullmatch("v2roomlight(?:pad|bookmark|facing|repeatpad)(?:wide|base)[123]",f.parent.name):
             continue
         score,task=gather(f.relative_to(report.DATA))
         samples.extend(score)

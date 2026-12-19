@@ -32,16 +32,16 @@ def read(root,name,alphabet):
     if len(a)!=m["tokens"] or a[0]!=0 or a[-1]!=END+ANSWER:
         raise ValueError("bad packed alphabet")
     view=(a>>12)&7
-    if name.startswith(("inkpad_","bookmarks_")):
+    if name.startswith(("inkpad_","bookmarks_","facing_")):
         index=(a&CODE)
         if (view>4).any() or not np.array_equal(view>0,(index==2)|((index>=4)&(index<=6))):
             raise ValueError("invalid sensory stream")
         if ((index>=4)&(index<=6)&((a&ANSWER)==0)).any():
             raise ValueError("invalid action")
         edge=np.flatnonzero(index==7)
-        if len(edge) and (not name.startswith("bookmarks_") or len(edge)%2):
+        if len(edge) and (not name.startswith(("bookmarks_","facing_")) or len(edge)%2):
             raise ValueError("unexpected document boundary")
-        if name.startswith("bookmarks_"):
+        if name.startswith(("bookmarks_","facing_")):
             if not len(edge) or not (view[edge[::2]-1]>0).all():
                 raise ValueError("not a current observation")
             inside=np.bitwise_xor.accumulate((index==7).astype(np.uint8))!=0
@@ -57,7 +57,7 @@ def read(root,name,alphabet):
 
 class Edition:
     def __init__(self,root,device,seed,parts=(1,1,1),copies=1,dev_tokens=16384,mix=False,prose=False,course=False,
-                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False):
+                 switch=False,practise=False,pad=False,chronicle=False,bookmark=False,weave=False,facing=False,cast=False):
         self.bytes=torch.tensor(json.loads((root/"bytes.json").read_text()),device=device)
         self.alphabet=digest(root/"alphabet.json")
         self.dev={}
@@ -76,10 +76,18 @@ class Edition:
             if not pad:
                 raise ValueError("document input requires Pad")
             sources=("discuss","chapters","bookmarks")
+        if facing:
+            if not bookmark:
+                raise ValueError("wider pages require the document port")
+            sources=("discuss","chapters","facing")
         if chronicle:
             sources=("discussion","library","changes")
         if weave:
             sources=("dialogues","novellas","counterfacts")
+        if cast:
+            if not weave:
+                raise ValueError("paired practice requires the weave split")
+            sources=("dialogues","novellas","castclean")
         if practise and not switch:
             raise ValueError("missing switch source")
         if int(prose)+int(mix)+int(course)+int(switch)+int(pad)+int(chronicle)+int(weave)>1:

@@ -109,7 +109,7 @@ def fit(args):
     if args.pad!=(args.kind=="pad"):
         raise ValueError("optical contacts and lessons must agree")
     data=Edition(args.data,device,args.seed,tuple(int(n) for n in args.parts.split(",")),args.copies,mix=args.mix,prose=args.prose,course=args.course,
-                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave)
+                 switch=args.switch,practise=args.practise,pad=args.pad,chronicle=args.chronicle,bookmark=args.bookmark,weave=args.weave,facing=args.facing,cast=args.cast)
     net=make(args.kind,args.size,fast=cuda).to(device)
     opt=torch.optim.AdamW(net.parameters(),lr=args.peak,betas=(.9,.95),weight_decay=.08,
                           fused=cuda)
@@ -138,6 +138,8 @@ def fit(args):
         if not args.pad or not args.answers:
             raise ValueError("read-only observed letters require masked practice")
         config.update(bookmark=True)
+    if args.facing:
+        config.update(facing=True)
     if args.brief:
         config["brief"]=True
     if args.mix:
@@ -148,6 +150,8 @@ def fit(args):
         config.update(switch=True,practise=args.practise,shares=data.shares)
     if args.chronicle:
         config.update(chronicle=True,shares=data.shares,warm=250,monitored=GROUPS)
+    if args.cast:
+        config.update(cast=True)
     if args.weave:
         config.update(weave=True,shares=data.shares,warm=250,monitored=GROUPS)
     if args.answers:
@@ -329,6 +333,8 @@ def parser():
     p.add_argument("--course",action="store_true")
     p.add_argument("--bookmark",action="store_true")
     p.add_argument("--chronicle",action="store_true")
+    p.add_argument("--cast",action="store_true")
+    p.add_argument("--facing",action="store_true")
     p.add_argument("--weave",action="store_true")
     p.add_argument("--pad",action="store_true")
     p.add_argument("--switch",action="store_true")

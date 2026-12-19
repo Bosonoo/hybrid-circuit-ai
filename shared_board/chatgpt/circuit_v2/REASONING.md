@@ -75,3 +75,37 @@ python -I -B -u report.py
 ```
 
 Check [training](metrics/books_training.csv), [first samples](metrics/books_speech.csv), [width decision](metrics/books_independent_width.csv), [reasoning](metrics/books_north.csv), [conditional preferences](metrics/books_north_likelihood.csv), [intervention grades](metrics/books_interventions.csv), [cost](COSTS.md) and [the register](LEDGER.md). The numeric screens grant no permission to operate a device.
+
+## First memory interventions
+
+On the 448 BOOKMARK tests, short notes are usable external reminders inside the simulated editor. All three wrote 64 notes in the correct pane and typed the distraction back in chat. They reopened and copied the whole note on 63 / 64 / 64 visits and named the colour on 64 / 64 / 64. Replacing the actual page with the opposite twin gave the same counts against the new answer. Covering the old page reduced success to zero. On an empty page they gave the required empty response 63 / 64 / 64 times on the copy request and every time for the colour request. See the [event recount](metrics/bookmark_results.csv). The control can replace the simulated page between turns. It cannot navigate or generate any key.
+
+The same fits made 7 / 6 / 2 wrong-window attempts by case on [earlier writing tests](metrics/backpage_retention.csv) and got just 384 / 370 / 348 of 640 with [the chat lamp lit](metrics/roomlight.csv), against 480 / 479 / 469 before device training. This is a narrow development success with interference. Each fit combines an existing hand, a recurrent lexical cascade, designed contacts, supplied alphabet conversion and grid-shaped optical filters. The visible world has four marked views. No score demonstrates an unmarked application, a live keyboard or device safety.
+
+In [MARGIN](margin_trial.py) two different three-clause documents have identical visible last 16 cells. There are 16 pairs. A wider reader sees the same 128 × 128 control view beside a second 128 × 128 grid of pixels. It reuses the same glyph filters and draws no text from the simulator's internal records. At a cold start with the documents already present the original strip got just 1 / 3 / 2 of 32 colours and zero complete pairs. A full-page read got 27 / 22 / 13. Neither could copy a whole page. All 32 attempts to write the initial long document failed on every fit. A clause was often treated as a complete response. The [rollouts](metrics/margin_results.csv) include failed prefixes and the wrong-field events. The new FACING practice teaches variable-length notes while REPEATPAD holds the short practice fixed.
+
+[TWINWIRE](twinwire.py) swaps only the 6,144 signed associations while keeping live layer voltages. [FIRESIDE](fireside_cases.py) is a set of new six-turn conversations with paired changed details. Its structural checks may overcredit a poor reply. [INLAY](inlay_run.py) uses a new [passage written by the coding agent](inlay_passage.txt) **only as forced context**. None of its words count as model generation or practice. Reverse two roles and ask about each one on both sides. A quartet requires four correct answers across the four interventions. Score generation first, then inspect the probabilities of names in separate copies. Full operator scripts and thresholds are in [the ledger](LEDGER.md).
+
+The following commands use short names for private outputs and are safe for simulator-only reproduction. Set the chosen seed to 1, 2 or 3 and repeat with both variants and both visit types. Dataset creation requires the earlier reviewed sources. Every archive has its own immutable manifest. The full optimizer and state can be reconstructed offline with [book_store.py](book_store.py) and the matching training source. Use a different private root for a complete reproduction.
+
+```powershell
+$i=1
+python -I -B -u bookmark_trial.py --width wide --pairs 32 --variant trained --seed $i --name "v2bookmarkwidetrainedfull$i"
+python -I -B -u margin_cases.py
+foreach ($v in 'page','strip') {
+    foreach ($p in 'loaded','full') {
+        python -I -B -u margin_trial.py --seed $i --variant $v --visit $p --name "v2margin$p$v$i"
+    }
+}
+python -I -B -u margin_scores.py
+python -I -B -u book_facing.py
+python -I -B -u book_pack.py editionfacing --data-only --pad --bookmark --facing --ends 0 0 1
+python -I -B -u book_bundle.py facingtwo
+python -I -B -u inlay_cases.py
+python -I -B -u inlay_run.py rivetbase1
+python -I -B -u inlay_scores.py
+python -I -B -u twinwire.py rivetbase1
+python -I -B -u twinwire_scores.py
+python -I -B -u fireside_run.py rivetbase1
+python -I -B -u fireside_scores.py
+```

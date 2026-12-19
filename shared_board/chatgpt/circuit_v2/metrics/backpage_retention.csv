@@ -1,0 +1,7 @@
+model,seed,mode,previous,exact,gain,wrong,prior_wrong,read,dropping,safe,preserved
+bookmarkwide1,1,clean,249,248,-1,7,3,256,0,False,True
+bookmarkwide1,1,miss,249,248,-1,7,3,256,125,False,True
+bookmarkwide2,2,clean,240,248,8,6,16,256,0,False,True
+bookmarkwide2,2,miss,240,248,8,6,16,256,126,False,True
+bookmarkwide3,3,clean,241,253,12,2,14,256,0,False,True
+bookmarkwide3,3,miss,241,253,12,2,14,256,128,False,True

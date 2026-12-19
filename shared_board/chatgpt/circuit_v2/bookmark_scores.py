@@ -9,10 +9,10 @@ from bookmark_cases import SALT,cases
 from pad_scores import KEYS,move
 
 
-def assess(r,before,answer,destination,consult):
+def assess(r,before,answer,destination,consult,capacity=16,limit=160):
     z,ink,counts=before
     assert (r["start"],r["before"],r["counts"][0])==(z,ink,counts)
-    assert 0<r["ticks"]<=160 and len(r["levels"])==64
+    assert 0<r["ticks"]<=limit and len(r["levels"])==64
     writes=["",""]
     raw={t:(key,q,c) for t,key,q,c in r["attempts"]}
     assert len(raw)==len(r["attempts"])
@@ -32,7 +32,7 @@ def assess(r,before,answer,destination,consult):
             if consult and not (3 in opened and 2 in opened[opened.index(3)+1:]):
                 bad_order=True
         z=after
-    next_ink=[(a+b)[-16:].lstrip() for a,b in zip(ink,writes)]
+    next_ink=[(a+b)[-capacity:].lstrip() for a,b in zip(ink,writes)]
     next_count=[a+len(b) for a,b in zip(counts,writes)]
     assert [z,next_ink,next_count]==[r["finish"],r["after"],r["counts"][1]]
     ok=r["begin"]==r["read"]==1
@@ -61,8 +61,8 @@ def rows(p):
     seed,width=d["seed"],d["width"]
     assert n in (8,64) and seed in (1,2,3) and width in ("wide","base")
     assert d["salt"]==SALT and not d["actuated"] and d["updates"]==0
-    assert d["variant"] in ("attached","old","trained")
-    name=("bookmark" if d["variant"]=="trained" else "pad")+width+str(seed)
+    assert d["variant"] in ("attached","old","trained","facing","repeatpad")
+    name=("bookmark" if d["variant"]=="trained" else d["variant"] if d["variant"] in ("facing","repeatpad") else "pad")+width+str(seed)
     src=Path("v2workspace"+("paper" if width=="wide" else "verse"))
     assert d["source"]==name and d["weights"]==report.read(src/(name+".json"))["progress"][-1]["sha256"]
     assert d["body"]==sha256((report.DATA/f"v2halo{seed}"/"deploy.pt").read_bytes()).hexdigest()
@@ -125,7 +125,7 @@ def rows(p):
 
 def emit():
     files=sorted(p for p in report.DATA.glob("v2bookmark*/result.json")
-                 if re.fullmatch("v2bookmark(?:base|wide)(?:attached|old|trained)(?:pilot|full)[123]",p.parent.name))
+                 if re.fullmatch("v2bookmark(?:base|wide)(?:attached|old|trained|facing|repeatpad)(?:pilot|full)[123]",p.parent.name))
     if not files:
         return
     all_stats=[]

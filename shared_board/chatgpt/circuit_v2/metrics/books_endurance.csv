@@ -1,2 +1,3 @@
 stage,seed,short,long,parameters,before,after,complete,restart,before640,after640,before320,after320,new640,new320,before_broad,after_broad,full_chat,full_fiction,common_chat,common_fiction,natural,comparable
 reading,1,proselarge1,marathonlarge1,51788800,32000,128000,True,True,0,0,0,3,0,0,2,1,11.12576,8.31275,10.33417,8.58538,True,True
+answer,1,echochargelarge1,speechlarge1,51964168,2000,2000,True,True,483,529,212,252,0,0,0,0,7.55124,3.29059,7.55124,3.29059,True,True

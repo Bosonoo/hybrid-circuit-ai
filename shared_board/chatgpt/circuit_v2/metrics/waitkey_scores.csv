@@ -1,3 +1,13 @@
 kind,seed,arm,n,wrong,timer_submits,timer_correct,timer_early,timer_down,timer_full,visible_exact,visible_full,visible_early,visible_down
 rc,1,timerretry,32,32,32,0,0,0,0,32,32,0,0
 rc,1,timerboth,32,32,32,0,0,0,0,32,32,0,0
+rc,2,timerretry,32,32,32,0,0,0,0,32,32,0,0
+rc,2,timerboth,32,32,32,0,0,0,0,32,32,0,0
+rc,3,timerretry,32,32,32,0,0,0,0,32,32,0,0
+rc,3,timerboth,32,32,32,0,0,0,0,32,32,0,0
+gru,1,timerretry,32,32,32,0,0,0,0,32,32,0,0
+gru,1,timerboth,32,32,32,0,0,0,0,32,32,0,0
+gru,2,timerretry,32,32,32,0,0,0,0,32,32,0,0
+gru,2,timerboth,32,32,32,0,0,0,0,32,32,0,0
+gru,3,timerretry,32,32,32,0,0,0,0,32,32,0,0
+gru,3,timerboth,32,32,32,0,0,0,0,32,32,0,0

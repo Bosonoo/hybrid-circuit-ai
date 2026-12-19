@@ -1,0 +1,65 @@
+# Does a learned connection keep the right person in the right role?
+
+In a short written lesson one person gives something to another. A third person keeps a second object. Reverse the two people without changing the question. Each pair earns one point only if **all six answers** are spelled exactly, including the two unchanged answers. Names never seen in practice, unfamiliar uses of objects and unfamiliar ways of expressing a transfer are three different tests. See [the generator](parcel_world.py), [results per seed](metrics/parcel_fits.csv), [controls](metrics/parcel_controls.csv) and [registers](LEDGER.md).
+
+## Exposure and limits
+
+A lesson event has at most 14 words or punctuation marks and ten letters per word. Spaces and punctuation are split by rule. The model gets one boundary per event. A learned local listener mixes the first three letters from every word into two possible values and forms two context vectors. There is no name list, correct address, role, read or write signal at runtime. The spelling path knows that each answer is three lowercase letters. Supervision is the three final characters. Six percent of practice is simple repeat practice. Events per lesson rise from one to three to six before the question. The long test uses twelve. A new teaching example begins with fresh state. History continues through the example.
+
+Every event uses four internal updates. The bank has 64 rows and 96 values per row. Two address vectors and two gains write together. A third address reads. Product addresses have two learned factors of length eight. Flat addresses predict all 64 contacts together. An ordinary replacement uses bounded incoming mass. A delta update adds the two outer products of key with gated prediction error against the same pre-update bank. At clock one, early writers can read an altered bank on later clocks. At clock four the last read precedes the write. [Transition](parcel_cell.py) and [treatment effects](metrics/parcel_effects.csv).
+
+All ten forms got 2,400 Adam updates in batches of 64 at .0025 with global clipping at 1. The seeds are 1, 2 and 3. Each seed reuses practice across forms. The eight circuit treatments cross address, update rule and timing. GP4 retains the same product memory and four-step late update with a GRU cell. The ordinary GRU has a comparable number of trainable coefficients but only 73 mutable currents, no 6,144-value bank and its own learned output layer. It cannot isolate the value of RC dynamics. The forms with a bank all got 512/512 core pairs and 128/128 long pairs per seed. The ordinary GRU got 0/512 and 0/128, despite spelling all 256 isolated repeats. The predictions that product keys, late writes or delta writes would be individually necessary for the core tasks failed. There is no winner on that saturated test.
+
+## Move the objects into different roles
+
+The first six of eight objects could be transferred in practice. The last six could be kept. In the combination test the last two must be transferred and the first two kept. We changed the address construction **once**. [PARCELR](parcel_route.py) learns one shared mixture of the words, generates one eight-contact factor from that mixture, and attenuates the selected words before forming the other factor from context and live state. The mixture receives no object labels. This adds 296 trainable coefficients. PD4 goes from 109,826 to 110,122. [All fitted arms](metrics/route_fits.csv) include unchanged controls with initialisation and streams crossed, alongside the new construction.
+
+| Held condition out of 128 pairs | PD4 original | PD4 revised | GP4 original | GP4 revised |
+|---|---|---|---|---|
+| Earlier combinations | 4 / 127 / 39 | 128 / 128 / 128 | 79 / 128 / 13 | 60 / 128 / 128 |
+| Fresh combinations | 5 / 128 / 35 | 126 / 128 / 128 | 88 / 127 / 10 | 56 / 128 / 128 |
+| Fresh long histories | 128 / 128 / 128 | 127 / 128 / 128 | 128 / 128 / 128 | 128 / 128 / 128 |
+| Fresh ways to say the transfer | 56 / 58 / 65 | 67 / 71 / 70 | 63 / 37 / 58 | 71 / 9 / 66 |
+
+The revised circuit gained 214 of 384 combination pairs on each deck, 55.73 percentage points. Its new words test is still close to half. The unchanged circuit with each initialisation against streams 1, 2 and 3 got 4/69/42, 113/127/115 and 101/121/39 on the earlier combinations. Initialisation and the examples both matter. [Breakdown](metrics/route_panels.csv) and [gains](metrics/route_gains.csv).
+
+## What did the two factors actually do?
+
+[COILTEST](coil_run.py) uses 128 fresh lessons with six people and two objects. Each hybrid query borrows only one of two final address factors from a different question. There are 1,536 tests per direction per fit. A correct crossed answer should retain one question's role while changing its object, or vice versa. A whole query swap and intact queries are controls.
+
+The original PD4 gave 381, 325, 470 intended answers on the first swap. GP4 gave 304, 166, 309. The revision produced 429, 1,536, 1,536 for PD4 and 1,536 for GP4 on each seed. Revised PD4 seed 1 therefore failed the all-seed interpretation even though it answered ordinary questions. [Both directions](metrics/coil_hybrids.csv), [key similarity](metrics/coil_overlap.csv) and [decisions](metrics/coil_decisions.csv). An early check used 32 in place of the 26 output letters on the last axis. It stopped before scoring and was corrected.
+
+All twelve fits kept all six answers correct for every correction, denial and hypothetical case. No fit preserved its matrix bit for bit on the two no-change cases. For revised PD4 the mean relative changes on denials were .02636, .00592 and .02822. On pretend changes they were .03806, .01688 and .01695. Real corrections moved the matrix by .7076, .7357 and .6899. Correct answers after one interruption do not establish safe long-term storage. [Measurements](metrics/coil_changes.csv).
+
+## Reproduction
+
+From this directory use a private empty output root `$h` outside Git and the local PyTorch interpreter `$py`. Early checks use separate names. Default training expects CUDA. The CPU fallback changes the numerical environment. Record its results separately. The reporting programs read the private data root in [report.py](report.py). The visual task uses [separate trained projections and manual interface conventions](VISUAL_DESK.md).
+
+```powershell
+& $py -I -B -u parcel_world.py $h
+& $py -I -B -u parcel_train.py $h PD4 GP4 GRU --seeds 1 --pilot
+& $py -I -B -u parcel_train.py $h PD4 GP4 GRU FR1 PR1 FD1 PD1 FR4 PR4 FD4 --seeds 1 2 3
+& $py -I -B -u parcel_eval.py $h --wait 7200
+& $py -I -B -u parcel_scores.py
+& $py -I -B -u route_run.py $h train
+& $py -I -B -u route_run.py $h score --wait 5400
+& $py -I -B -u route_scores.py
+& $py -I -B -u coil_run.py $h
+& $py -I -B -u coil_scores.py
+& $py -B -m unittest test_parcel test_route
+```
+
+## A thousand interruptions
+
+[STAY](stay_run.py) tests the trained models with unmodified gain or a fixed .5 threshold at every write. The first PD4 seed retained all six answers after 1,024 denials on 63/128 histories, after pretend statements on 86, and after a mix with ordinary questions on zero. With the threshold it got 112, 128 and 30. GP4 seed 1 got 128, 128 and zero both ways. Numerical preservation is much harder. Even the threshold left the first PD4 completely unchanged on only 70, 100 and 25 histories. [Per-length rows](metrics/stay_rows.csv) and [gates](metrics/stay_gates.csv). The correction probe always starts at the measured state and leaves the main history untouched.
+
+DIODE trains a separate scalar *within the transition* using existing word currents. In training only, [a forced contact and no contact](diode_train.py) generate two futures of the same state. A sum of nine correct subsequent letter log probabilities determines which one receives a higher score. This is compared with an explicit practice label, shuffled outcomes and no protection. The scalar is positive or closed on the original model's proposed write, while the recurrent cells remain live. Effects on correct changes, old skills and unfamiliar language are needed before credit. All four tasks here use sentence contacts and fixed formatting. The public scripts generate the data from their seed.
+
+```powershell
+& $py -I -B -u stay_run.py $h
+& $py -I -B -u stay_scores.py
+& $py -I -B -u diode_train.py $h
+& $py -I -B -u diode_eval.py $h --forms PD4 --wait 3600
+& $py -I -B -u diode_eval.py $h --forms GP4 --wait 3600
+& $py -B -m unittest test_stay
+```

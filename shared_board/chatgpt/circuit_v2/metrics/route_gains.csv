@@ -1,0 +1,5 @@
+form,new,pairs_gain,total,points,min_before,min_after,primary_loss,keeper_loss,combo_keeper_loss,improved,all_pass
+PD4,0,214,384,55.729166666666664,4,128,0.0,0.0,0.0,True,True
+PD4,1,214,384,55.729166666666664,5,126,0.0,0.0,0.0,True,True
+GP4,0,96,384,25.0,13,60,0.0,0.0,0.0,True,False
+GP4,1,87,384,22.65625,10,56,0.0,0.0,0.0,True,False

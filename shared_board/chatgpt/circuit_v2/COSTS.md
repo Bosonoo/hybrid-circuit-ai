@@ -146,3 +146,13 @@ Conditional recovery under the same USD 50 internal ceiling and USD 200 project 
 ### 20:13:25 UTC on 19 December
 
 All five initial orders confirmed closed. Provider statement total **USD 15.056** including .724 on the final 5080. The public balance figure is provisional, as are all totals before settlement. Remaining shared credit displayed 112.162. The 52M direct reading checkpoint was verified locally. Its later answer fit completed its primary tests and lost transport after 150,994,944 of 207,856,672 bytes. No credit for a usable answer model until restored. The first recovery quote was aborted before purchase because the active resource set changed during verification. Another search had no fitting 4090 quote. Recheck status and price before any further order.
+
+### 20:35:10 UTC on 19 December
+
+Two independently supervised replacements. A 5080 at .264889 per hour including disk, transfers .006511 per GB at most, forecast 3.939. A 4090 at .450370 including disk, transfers .012 per GB, forecast 6.711. Each forecast includes 11.6 hours, 12 GB total transfer and 25% buffer. No third active order. The posted project total was **USD 15.161** including .082 and .023. Remaining estimated liability 10.973 including earlier settlement margin. Shared balance 112.054. Previous five closed. No increase to the project limit.
+
+Both measured 12 actual compatibility updates. The 5080 gave 678,808 tokens/s, maximum numerical and gradient differences 3.815e-6 and 3.338e-6, first and last loss 8.38675 and 3.60124. The 4090 gave 391,262, 3.338e-6, 3.815e-6, 8.38674 and 3.60137. These are short test rates. Data re-transfer, action tests, parent recomputation and evaluation are additional. The first 49.7 MB packet took 427.48 s uncompressed, 90.43 s on the other link compressed. The lesson packets are checked against their original digest after decompression.
+
+### 21:05:23 UTC on 19 December
+
+The five closed leases account for USD 15.056. The two supervised replacements add .215 and .253 posted, bringing the measured project total to **USD 15.524**. Estimated remaining liability 10.610, including the previous allowance for later settlement. The transfer of compressed lesson blocks resumed from verified offsets after timeouts. The local picture, role and visual desk studies added zero rental cost.

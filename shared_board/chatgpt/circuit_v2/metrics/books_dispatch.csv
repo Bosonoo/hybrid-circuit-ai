@@ -2,3 +2,5 @@ run,wait,acknowledged,moves_while_waiting,discuss,other,write,visits,changed,emp
 dispatchbase1,32,0,0,32,25,32,32,32,32,0,32,31,0,64,0,0,0,0,0,0,0,25283,25283,True,True,True,False,12000,119,431,195
 dispatchlinkbase1,32,0,0,32,32,32,32,32,32,0,32,32,0,64,186,2,2,0,0,0,12,25860,25860,True,True,False,False,12000,138,480,229
 dispatchbase2,32,0,0,32,25,32,32,32,32,0,32,31,0,64,0,0,0,0,0,0,0,25341,25341,True,True,True,False,12000,117,422,180
+dispatchlinkbase2,32,0,0,32,24,32,32,32,32,0,32,32,2,61,180,9,9,0,0,0,0,25267,25267,True,True,False,False,12000,157,498,207
+dispatchbase3,32,0,0,32,32,32,32,32,32,0,32,32,0,64,0,0,0,0,0,0,0,25567,25567,True,True,True,True,12000,101,436,190

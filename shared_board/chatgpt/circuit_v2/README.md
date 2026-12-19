@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[The visual keyboard](VISUAL_DESK.md) tests reading, pointing and spelling from the same saved state. [Learning who did what](PARCEL.md) separates changes in a numerical memory from changes in the answers. These are small simulator studies with fixed-format names and learned projections. Follow the [dated registers](LEDGER.md) for coverage by seed and unfinished controls.
+
 [Stories and the rest of the conversation](STORY_REPLY.md) covers longer reading, checking details far into a reply and returning to a visible page. [Conversation through an interruption](AUTHOR.md) follows changes of subject, revisions, long replies, causal tests and the new bounded link comparisons. [The source archive](metrics/program_fits.csv) indexes the training modules used in each available fit. Running code is not a readiness result.
 
 [Conversation, reasoning and longer writing](BOOKS.md) records the separate direct language development port, private local demo, learning curves and reproducible tests. These runs do not control the desktop. [Reasoning and conversational tests](REASONING.md) include interventions on the live links. [Longer answers](SUSTAINED.md) compares different requests about the same subject.

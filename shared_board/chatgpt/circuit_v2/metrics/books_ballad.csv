@@ -2,3 +2,4 @@ run,control,seed,through,control_through,equal,replay,development,mixed,reworded
 stanzalarge1,balladlarge1,1,15000,15000,False,True,False,-2,-11,-2,2,-1,0,-3,-2,-2,0,0,0,0,1,0,0,0,False,False,
 cadenzalarge1,stanzalarge1,1,7000,15000,False,True,False,-7,-16,0,-5,2,0,2,4,0,0,1,1,0,0,0,0,1,False,False,False
 stanzalarge2,balladlarge2,2,9000,9000,False,True,False,8,-2,-7,0,1,1,4,0,0,3,0,1,0,0,0,0,0,True,True,
+cadenzalarge2,stanzalarge2,2,9000,9000,False,True,False,-1,4,6,0,2,-1,0,-1,-1,-1,1,-1,0,0,0,0,0,True,True,False

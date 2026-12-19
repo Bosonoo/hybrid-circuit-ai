@@ -1154,6 +1154,18 @@ def report():
     keypost_scores.emit()
     import waitkey_scores
     waitkey_scores.emit()
+    import parcel_scores
+    parcel_scores.emit()
+    import route_scores
+    route_scores.emit()
+    import coil_scores
+    coil_scores.emit()
+    import envelope_scores
+    envelope_scores.emit()
+    import hold_scores
+    hold_scores.emit()
+    import stay_scores
+    stay_scores.emit()
 
     import break_scores
     break_scores.emit()

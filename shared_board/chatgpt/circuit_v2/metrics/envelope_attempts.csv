@@ -1,0 +1,2 @@
+seed,n,rate,batch,device,updates,issue,source
+1,1600,0.002,48,cuda,0,spatial_loss_nondeterministic,f9577cc85fed14fb5d008bf23e407b64c5bb6e1c574babe3b92742dd6019b2e2

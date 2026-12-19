@@ -1,3 +1,13 @@
 edition,kind,seed,optical,positive,quiet,negatives,confirmed,fresh_pairs
 keypost,rc,1,False,False,True,True,False,
+keypost,gru,1,False,False,True,True,False,
+keypost,rc,2,False,False,True,True,False,
+keypost,gru,2,False,False,True,True,False,
+keypost,rc,3,False,False,True,True,False,
+keypost,gru,3,False,False,True,True,False,
 keypostr,rc,1,True,True,True,True,True,True
+keypostr,gru,1,True,True,True,True,True,True
+keypostr,rc,2,True,True,True,True,True,True
+keypostr,gru,2,True,True,True,True,True,True
+keypostr,rc,3,True,True,True,True,True,True
+keypostr,gru,3,True,True,True,True,True,True

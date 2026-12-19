@@ -2,13 +2,13 @@
  "source_digests.json": {
   "count": 8022,
   "first": "quiet_probe.json",
-  "last": "v2penpal3mean/late_wrong.json",
-  "sha256": "e01b248c9ae5173638a8dee03bad3a40917d2bbad9e91535ba50f99429a383da"
+  "last": "v2peak3u32/calibration.json",
+  "sha256": "0c0e5b478b7e9900c8cd2c926ed46112a43b6ea7272d71be74a4a77b81fe9562"
  },
  "source_digests_2.json": {
-  "count": 7378,
-  "first": "v2penpal3mean/penpal.json",
+  "count": 7737,
+  "first": "v2peak3u32/panel_extra.json",
   "last": "v2ysm/day.json",
-  "sha256": "dcbfb18c4ee74253e5b4dfb8fce58075749f86b70c3f82c67e00cdb4645cf465"
+  "sha256": "f9371d0db7c41378cdf7364705aa2e306001e6de2da58db9dec36ad7b340ad18"
  }
 }

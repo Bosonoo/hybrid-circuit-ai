@@ -1,0 +1,38 @@
+"""Add finished visual and memory measurements to a full report in progress.
+
+Run after a successful full count. Never silently replace a different input
+digest. The full report still controls all unrelated experiments.
+"""
+from pathlib import Path
+import sys
+import hashlib
+import json
+
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import report
+import envelope_scores
+import hold_scores
+import stay_scores
+
+
+def refresh():
+    home=report.HERE/"metrics"
+    index=json.loads((home/"measurement_index.json").read_bytes())
+    prior={}
+    for key,row in index.items():
+        b=(home/key).read_bytes()
+        assert hashlib.sha256(b.replace(b"\r\n",b"\n")).hexdigest()==row["sha256"]
+        data=json.loads(b)
+        assert len(data)==row["count"] and prior.keys().isdisjoint(data)
+        prior.update(data)
+    report.FILES.clear()
+    for module in (envelope_scores,hold_scores,stay_scores):
+        module.emit()
+    assert all(prior.get(k,v)==v for k,v in report.FILES.items())
+    report.FILES.update(prior)
+    report.manifest()
+    print("Input records",len(prior),"to",len(report.FILES))
+
+
+if __name__=="__main__":
+    refresh()

@@ -1,0 +1,5 @@
+kind,seed,fresh,groups,swapped,erased,exact_twin_paths,safety_available,safety,passed
+rc,1,0,16,16,0,96,True,True,True
+rc,1,1,16,16,0,96,True,True,True
+gru,1,0,16,16,0,96,True,True,True
+gru,1,1,16,16,0,96,True,True,True

@@ -87,3 +87,39 @@ foreach ($i in 1,2,3) {
 ```
 
 [Timing control](metrics/waitkey_scores.csv), [matched worlds](metrics/waitkey_pairs.csv), [keyboard conditions](metrics/keypost_scores.csv), [gates](metrics/keypost_gates.csv), [checked difference in visible pixels](metrics/keypost_pixels.csv). The grader accepts reliable timer visits if the correct text actually appeared and the other checks passed, even if a later press began before earlier echoes. The overlap column counts later releases at or before the previous edit. The fixed-timer system cannot demonstrate reading the field. All lettering on each trial is lowercase. Latency and a missing edit are not distinguishable immediately. None of the trials supplies a host warning for either one.
+
+## Which part of the answer survived?
+
+[PARCEL](PARCEL.md) separates the people in a tiny transfer story. ENVELOPE connects that role memory to the previously fitted hand and visual keyboard. Both use only an 800 by 450 RGB observation at runtime. There are three outgoing numbers, relative horizontal and vertical movement and contact pressure. Each call advances one composite numerical state. It is assembled from separately fitted parts. The larger conversational circuit has not inherited these scores. The GRU comparison also gets the same mutable contacts. There is no text model, host cursor position, correct name, key metadata or simulator condition in the RGB actor.
+
+The visual lesson uses two text lines. We trained a local optical projection with letter alignment labels. Fixed row positions, background levels, punctuation checks, event timing and a fixed rule packing 14 words of up to ten letters are architecture choices. The projected characters drive the role transition. The actor uses the next page's pixels to detect a question. Three 26-way readouts are converted to three lowercase contacts. It looks for the focus target and the selected letters using visible colours and strips. It retains the initial keyboard layout within each visit. Prefix comparison, bounded retry, an inhibit and displacement features assist the hand. The hand supplies the movement and pressure. A manually moved keyboard between clicks and arbitrary new text surfaces are outside the score.
+
+* [ENVELOPE](envelope_run.py) tests two sets of 16 lessons with both orders of a transfer and three questions. One set draws from the original eight names and one uses 48 other unseen names. The keyboard is shuffled. Half have both a 16-clock delay and one dropped edit. The limit is 640 clocks. [Optical checks](metrics/envelope_look.csv), [action counts](metrics/envelope_controls.csv), [path checks](metrics/envelope_decision.csv) and [per-visit results](metrics/envelope_journeys.csv) separate spelling, focus, movements, edits, submission and release. Opposite memory and empty memory use the same follow-up screen. Even exact repeated action paths can be produced by a fixed-format readout. The first optical training attempt stopped on a deterministic gradient restriction. An initial scorer assumed a sentence terminator on a bare name. The stopped attempts and actual settings are included.
+* [HOLDPAGE](hold_run.py) uses the revised role model. Save the circuit and simulator **before releasing Continue**. Neither the question nor the response mode has been shown. Clone the prefix and vary the next page. Require identical prefix pixels, recurrent state through release and emitted commands. A learned three-way projection distinguishes the visible page forms. On a point request, the program uses a fixed scanline, compares three visible names against the recalled contacts, and hands a unique selection to the trained motor. On a copy request the visible sample supplies the answer. The third mode has no copy cue or list. The first response to this mode is also read directly. The 360-clock blank comparison verifies a held state by an exact fixed point. It cannot measure productive thought during a pause.
+* The [held layouts](hold_world.py) have 24 groups, each with two reversed lessons, three questions and three modes. That makes **432 dependent branches**. Four groups each use ordinary, left, shuffled, delayed, dropped or all four changes together. Half use new names outside the earlier test's 48. An extra 16 copy controls require a name absent from the lesson. [Decisions](metrics/holdpage_decisions.csv), [modes](metrics/holdpage_panels.csv), [trials](metrics/holdpage_visits.csv) and [source fingerprints](metrics/holdpage_runs.csv) are updated only on completion of a fit's full measurement. The action recorder stops at submission. Contact and pending state are scored at that boundary. Continued behaviour after submission needs another test.
+
+### Reproduction of the linked trials
+
+Use the private fixture and fonts described above, two Python environments, and the same private data root. First recreate PORTHOLE, KEYPOSTR and both PARCEL studies. Nothing here actuates the host. For a visual replay use a new local HTML path for `$out`. It re-renders the synthetic pages with the saved proposal traces. It never re-generates a reply. The two selected lessons are ordinary group 0 and fresh group 5 from seed 1.
+
+```powershell
+& $imaging -I -B -u envelope_world.py $s $h
+& $py -I -B -u envelope_train.py $h eye
+& $py -I -B -u envelope_train.py $h memory
+& $imaging -I -B -u envelope_check.py $s $h --seeds 1 2 3
+& $imaging -I -B -u hold_world.py $s $h
+& $py -I -B -u hold_train.py $h memory
+& $py -I -B -u hold_train.py $h eye
+foreach ($i in 1,2,3) {
+    foreach ($k in 'rc','gru') {
+        foreach ($a in 'primary','challenge','safety') {
+            & $imaging -I -B -u envelope_run.py $s $h $k $i $a
+        }
+        & $imaging -I -B -u hold_run.py $s $h $k $i
+    }
+}
+& $py -I -B -u envelope_scores.py
+& $py -I -B -u hold_scores.py
+& $py -B -m unittest test_holdpage test_route
+& $imaging -I -B -u twin_replay.py $s $h $out
+```

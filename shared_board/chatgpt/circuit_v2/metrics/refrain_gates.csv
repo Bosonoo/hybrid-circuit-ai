@@ -9,6 +9,7 @@ balladlarge2,2,four,0,5,12,11,False,False,False,False
 balladlarge2,2,once,0,3,12,12,False,False,False,False
 balladlarge3,3,bare,0,3,12,12,False,False,False,False
 balladlarge3,3,before,0,0,0,2,False,,False,
+balladlarge3,3,four,0,4,12,12,False,False,False,False
 balladlarge3,3,once,0,3,12,12,False,False,False,False
 briefbase1,1,bare,0,1,12,9,False,True,False,False
 briefbase1,1,before,0,0,0,0,False,,False,

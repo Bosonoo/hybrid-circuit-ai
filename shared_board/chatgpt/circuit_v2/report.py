@@ -1236,6 +1236,16 @@ def report():
     satchel_scores.emit()
     import keeper_scores
     keeper_scores.emit()
+    import secondask_scores
+    secondask_scores.emit()
+    import daybook_scores
+    daybook_scores.emit()
+    import loft_scores
+    loft_scores.emit()
+    import typecase_scores
+    typecase_scores.emit()
+    import district_scores
+    district_scores.emit()
     import spacebar_scores
     spacebar_scores.emit()
     import carry_scores

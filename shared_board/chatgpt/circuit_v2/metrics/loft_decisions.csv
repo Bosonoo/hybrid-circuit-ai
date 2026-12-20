@@ -1,0 +1,5 @@
+seed,panel,same,different,names,visits,rescued,lost,draft,item,job,switch,wait,clarify,topic,retained,passed
+1,familiar,1,0,5,3,5,0,0,0,0,0,0,0,0,1,1
+1,transfer,1,0,1,0,1,1,0,0,0,-1,0,0,0,1,0
+2,familiar,1,0,5,2,5,0,0,0,0,0,0,0,0,1,1
+2,transfer,1,0,4,3,4,0,0,0,0,0,0,0,0,1,1

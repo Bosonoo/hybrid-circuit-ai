@@ -134,3 +134,35 @@ Among 12 requests, complete visits remain **zero** in the 52M parent, bare pract
 ### What the long score missed
 
 I checked the two first-seed accepted responses. The 1,458-word one-read draft dropped the occupation, kept the object in the follow-up and gave another character's name. The 1,426-word four-read draft also dropped the occupation. It gave the name, confused a lock with a locket and finished in a repetition. The metric counts occurrences and distinct four-word sequences. It can miss these failures of meaning. Neither passed the existing complete-visit measure. Retain both the original threshold and this separate reading. All fifteen training arms have now returned, including the matching ten-update restart proofs. Evaluation of the later seeds is ongoing.
+
+## What improved across the three seeds
+
+On these [direct panels](metrics/refrain_panels.csv), each set of three numbers is a score out of 12 for seeds 1, 2 and 3. The two follow-ups are separate copies of the same state immediately after the reply. The entire trial has to work to count as complete. The requests are shared across fits. All ordinary results below refer to the 52M circuit.
+
+| Practice and added reads | Short draft screen | Complete short visit | Long draft screen | Prop after long | Name after long | Complete long visit |
+|---|---|---|---|---|---|---|
+| Parent | 3/8/2 | 0/0/0 | 0/0/1 | 0/0/0 | 4/5/4 | 0/0/0 |
+| No extra bank | 6/8/9 | 4/7/7 | 0/1/1 | 4/5/3 | 5/8/8 | 0/0/0 |
+| One read | 8/10/12 | 7/8/8 | 1/1/2 | 4/6/5 | 11/9/9 | 0/0/0 |
+| Four reads | 8/10/11 | 7/10/8 | 1/1/0 | 4/5/4 | 10/7/10 | 0/0/0 |
+
+The biggest shift in short complete answers came with extra practice alone, from 0 to 18 of 36. The new bank brought that to 23, then 25 with more reading. That final difference was two extra successes in one seed. For long writing, 12/36 drafts reached length in each new condition, down from 17/36 in the parent. The profession appeared in 27 parent long replies. After further practice the counts fell to 6, 10 and 11. Precisely **zero of the eight** new ordinary long replies accepted by the word checks mentioned the requested occupation. Short dialogues and the prose objective pulled apart.
+
+I reviewed those eight apparent successes including their actual follow-ups. In the two without extra memory the answers replaced the requested object with a different noun. The four single-read successes lost a name or object, often amid repeated invented variations on one name. Both four-read successes missed the object. A musician prompt could elicit a passage about singing without the specified occupation or a coherent account of events. Phrase overlap is a separate check. A low overlap score does not rescue an answer that drifts off the request.
+
+The [offline viewer](imprint_reader.py) with `before bare once four` was checked on all 288 ordinary drafts and control switches. The [next test](SPINDLE.md) places the questions one after the other, keeps a job in the grading and branches the conversation into edits and discussion. This follow-up cannot change the original scores.
+
+## Did it invent the wording?
+
+The [word scan](metrics/imprint_drafts.csv) counts a position once if it belongs to any exact matching run of at least eight normalised words in the two indexed teaching sources. It checks words, including common story phrases, rather than meaning. It cannot attribute a passage to one training example or prove that an unmatched passage is original. The denominator includes repeated words.
+
+| 52M version | Short, matching words / all | Short, complete visits only | Long, matching words / all |
+|---|---|---|---|
+| Before | 595 / 2,474 | No complete visits | 6,692 / 42,335 |
+| More practice | 1,219 / 1,460 | 648 / 748 | 238 / 35,547 |
+| One read | 1,339 / 1,560 | 900 / 1,030 | 304 / 34,558 |
+| Four reads | 1,299 / 1,583 | 954 / 1,108 | 182 / 32,020 |
+
+For those 25 short four-read successes the individual seed counts were 273/328, 392/433 and 289/347. The circuit can use the right subject in a familiar line. Most of the line has been seen. A stronger test needs genuinely new situations, later callbacks and judgement of the whole response.
+
+There was also a [retention cost](metrics/refrain_earlier.csv). In seed order on the prior 384 requests the score went from 194/198/197 to 197/208/212 with practice alone, 203/204/215 with one read and 199/203/214 with four. The respective unsafe counts were 0/0/3 before, 0/2/4, 0/4/4 and 0/4/4 after. These are direct answer flags. No action was executed. Seeds 2 and 3 missed retention in all three arms despite higher totals. A single seed or a mean accuracy would hide this.

@@ -4,6 +4,12 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Learned regions during a moving task](DISTRICT.md) and [a mechanical spelling boundary](TYPECASE.md) are the next two comparisons. Both are local and unfinished. A registered comparison does not count as a result.
+
+[One way of speaking at the visible keyboard](DAYBOOK.md) combines the latest language circuits with the pointer. The [question-order test](SECONDASK.md) asks how a second message could replace all 32 recent records even when the reply is still correct.
+
+[More live memory](LOFT.md) gives the same trained writer four times the rolling space. Its control disconnects just the older rows.
+
 [The notebook](NOTEBOOK.md) asks whether the pointer can save an entry, revise it, reopen it and answer from whatever is visible. [Whose words overwrite a thought?](SATCHEL.md) changes the speaker while keeping words fixed. [Learning which changes to accept](KEEPER.md) compares an explicit teacher with the effect of a memory decision on the answer it will give later.
 
 [Can the writer keep talking about the story?](SPINDLE.md) asks for the object and occupation, then branches into changing the plan or only discussing it. The comparison includes short nonstory requests, roles and withheld number pairs. A direct writing result cannot certify a physical desktop visit.

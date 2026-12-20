@@ -1,0 +1,12 @@
+arm,seed,gain,wait,clarify,topic,learned
+barebriefbase,1,0,-5,12,10,0
+bareequalres,1,0,2,12,3,0
+bareballadlarge,1,2,1,12,8,0
+onceballadlarge,1,4,0,12,9,1
+barebriefbase,2,0,10,12,11,0
+bareequalres,2,0,0,12,4,0
+bareballadlarge,2,7,0,12,10,1
+onceballadlarge,2,5,0,12,10,1
+barebriefbase,3,0,1,12,10,0
+bareballadlarge,3,5,0,12,6,1
+onceballadlarge,3,6,0,12,6,1

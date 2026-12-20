@@ -106,3 +106,17 @@ python -I -B rival_scores.py
 ```
 
 The audit also needs practice indices for all included parents and training sources. Build them using `overlap_text.py` with the relevant source groups. This comparison uses an exact text scan after evaluation. The circuit cannot inspect these files.
+
+## Recovered comparison of different answers to the same question
+
+On the [320 NORTH pairs](metrics/books_rival.csv), changing the first word with a different target gave these results. Each cell is in seed order. [All three decisions](metrics/books_rival_pairs.csv) failed.
+
+| 18M condition | Updates, thousands | Both histories right | Count pairs / 32 | Transfer pairs / 32 | Complete six-turn histories |
+|---|---|---|---|---|---|
+| ANVIL | 16/15/8 | 80/66/52 | 17/22/9 | 0/0/0 | 0/0/0 |
+| WICK | 14/11/16 | 92/59/77 | 12/27/18 | 0/0/0 | 0/0/0 |
+| RIVAL | 15/10/16 | 91/58/86 | 10/13/12 | 0/0/1 | 0/0/0 |
+
+My prediction of better counting was wrong. Even the better of the last two figures on transfer is one pair. The effect depends on the seed. Early stops prevent an equal-exposure conclusion. The first RIVAL fit introduced four additional problem cases on new requests and two additional risk cases on SCOPE relative to ANVIL. No model earns promotion.
+
+In the [three 18M memory comparisons](metrics/books_lantern.csv), GLOW, HAZE and GLINT got respectively 56/45/22, 56/64/30 and 51/24/66 of the same 320 pairs. All nine got zero complete FIRESIDE histories. Only the first seed stopped all three at the same update, 5,000. Seed 2 of HAZE reached 19,000, while GLINT stopped at 5,000. [Moving the training signal earlier](STORY_REPLY.md) did not solve this.

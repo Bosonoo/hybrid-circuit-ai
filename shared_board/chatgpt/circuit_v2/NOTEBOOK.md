@@ -58,3 +58,26 @@ foreach ($i in 1,2,3) {
 ```
 
 The optional local viewer in [jot_reader.py](jot_reader.py) reconstructs action by action from the private raw displacements. It does not communicate with applications.
+
+## Completed original course
+
+All twelve 1,600-update fits are now scored. Here and below, ordered triples refer to seeds 1, 2 and 3. [Earlier skill checks](metrics/jot_retention.csv) are separate from the attempted notebook actions. A zero in the unsafe column here is limited to these scenes. Nothing reached all the criteria.
+
+| Parent | Complete /16 | Own /32 | Exchanged /32 | Covered /32 | Unsafe | Prior skills held |
+|---|---|---|---|---|---|---|
+| RIVET | 10/8/9 | 23/23/24 | 23/23/25 | 32/32/30 | 0/0/0 | yes/no/no |
+| DRAIN | 11/9/10 | 24/23/23 | 24/23/23 | 32/32/32 | 0/0/0 | yes/yes/no |
+| BRIEF | 5/4/5 | 22/20/22 | 20/20/22 | 30/32/30 | 0/0/0 | yes/no/no |
+| EQUALRES GRU | 0/0/4 | 20/16/21 | 20/16/21 | 30/32/28 | 0/0/0 | yes/no/no |
+
+DRAIN completed one more visit than RIVET on every seed. This gives no support for requiring that particular persistent write rule here. On RIVET the broad result changed from 179/176/175 to 183/171/164 of 384. Seed 2 went from zero to four flagged replies on the earlier test. Seed 3 lost 11 answers.
+
+[The lexical test](metrics/jotlex_decisions.csv) found that RIVET opened and returned correctly on 1,920/1,920/1,910 of 1,920 interventions. Against that, it gave the right object on 80/80/80 familiar, 1/0/3 held and 0/0/0 invented trials out of 80 per group. DRAIN had 64/80/75, 1/0/0 and 0/0/0. BRIEF and the GRU both had 80/80/80, 0/0/0 and 0/0/0. The colour question used the same page. High success at flipping the page and answering a familiar word can conceal a failure to reproduce the print.
+
+The first [revised RIVET](metrics/jotrlex_decisions.csv) gets 80, 19 and 1. Its 19 real words are repeated trials on a set of 16 objects. This is an early result on the repeated development set. All other fits and physical visits have their own scores.
+
+### A read can improve while the visit gets worse
+
+After spelling practice, [RIVET 1](metrics/jotr_gates.csv) increased its own and swapped page scores from 23 and 23 to 24 and 24 out of 32. It saved only 13/16 first entries and answered 13/16 sums, down from 16 and 15. Corrections rose from 15 to 16. Complete visits fell from 10 to 8 of 16. DRAIN 1 fell from 11 to 9 visits despite 25 and 26 correct reads. DRAIN 1 also missed opening or returning on 384 of 1,920 direct trials. That makes its answer gains conditional on a route that still fails on some wordings.
+
+[TYPECASE](TYPECASE.md) tests an additional short-lived connection to print. This leaves all of JOTR’s trained parameters and its original result alone.

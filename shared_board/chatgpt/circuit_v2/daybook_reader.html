@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>The writing desk · A conversation in clicks</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ef;color:#172f38;font:16px/1.52 system-ui,sans-serif;--sea:#075e5a;--paper:#fffefa;--edge:#dcdad1;--rust:#9c4025}
+main{max-width:1390px;padding:20px clamp(13px,3.2vw,58px) 56px;margin:auto}
+label,small,.dim{font-size:13px;color:#566970} header,.flex,.between,.controls,.tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.between{justify-content:space-between}
+header{border-bottom:1px solid var(--edge);padding-bottom:13px}header>strong,.eyebrow{font:700 12px/1.7 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--sea)}
+h1{font:normal clamp(32px,4vw,54px)/1.05 Georgia;letter-spacing:-.035em;margin:24px 0 9px}
+p{margin:0 0 12px}select,button{font:600 14px system-ui;color:#163d43;border:1px solid #c8cfc9;background:var(--paper);border-radius:7px;padding:9px 12px;cursor:pointer;max-width:100%}
+button:hover,select:hover{border-color:#398680;background:#edf5ef}button:focus-visible,select:focus-visible{outline:3px solid #dba36e}button:disabled{opacity:.55;cursor:default}
+button.active,#play{background:var(--sea);color:#fff;border-color:var(--sea)}.layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(325px,1fr);gap:20px;align-items:start;margin:17px 0}
+section{background:var(--paper);border:1px solid var(--edge);border-radius:13px;min-width:0;overflow:hidden}
+.pad{padding:16px 19px}.tabs{margin-top:12px;gap:7px}.tabs button{font-size:13px}.tabs button.active:before{content:"● ";font-size:10px}
+#prompt{font:22px/1.3 Georgia;margin:4px 0 0}canvas{display:block;width:100%;background:#e4ebf0}
+#progress{width:100%;margin:8px 0 11px;accent-color:var(--sea)}.controls{gap:7px}.controls button,.controls select{padding:8px 9px;font-size:13px}#play{min-width:71px}
+.k{color:var(--sea);font-weight:650}.miss{color:var(--rust);font-weight:650}.clock{font:13px ui-monospace,monospace}
+.turns{display:grid;gap:5px;margin:0 0 12px}.turn{display:grid;grid-template-columns:minmax(100px,1fr) minmax(74px,.75fr) 15px;align-items:center;gap:5px;text-align:left;border:1px solid #edeae2;border-radius:5px;font-size:13px;font-weight:500;width:100%;padding:7px 9px}.turn>strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:650}.turn[aria-pressed=true]{background:#e8f3ee;border-color:#4b9182;color:#153e3b}
+h2{font:normal 27px/1.25 Georgia;margin:0 0 4px}.divider{border-top:1px solid var(--edge);padding-top:12px;margin-top:10px}
+#page,#draft{font:19px/1.55 Georgia;overflow-wrap:anywhere;white-space:pre-wrap;max-height:320px;overflow-y:auto;margin:9px 0 0;min-height:30px}
+#page:empty:before{content:"The editor is empty.";font-style:italic;color:#778186}
+blockquote{border-left:3px solid #d3c197;padding-left:12px;margin:12px 0;font-size:14px}
+details{padding-top:10px}summary{cursor:pointer;font-weight:650;color:var(--sea)}
+code{font-size:12px;word-break:break-all}#outcome{font-size:14px;margin-bottom:11px;line-height:1.45}
+@media(max-width:890px){.layout{grid-template-columns:1fr;gap:14px}.pad{padding:14px}#prompt{font-size:20px}.tabs button{padding:9px 10px}button,select{font-size:13px}}
+</style></head>
+<body><main>
+<header><strong>Circuit V2 &nbsp; / &nbsp; Daybook</strong><span id="model" class="dim"></span><span class="dim">Offline · Simulated desk</span></header>
+<h1>A conversation in clicks</h1>
+<p>Watch the circuit type, then change the request. Both paths start from the same saved conversation.</p>
+<div class="flex"><label for="visit">Visit</label><select id="visit"></select><span class="dim" id="total"></span></div>
+<div class="tabs" id="tabs"></div>
+<div class="layout">
+<section><div class="pad"><div class="between"><span class="eyebrow">On the screen</span><span id="state" class="k"></span></div><p id="prompt">Loading the recorded actions…</p></div>
+<canvas id="view" width="800" height="450" aria-label="The actual simulated writing desk, with a moving pointer and a shuffled keyboard"></canvas>
+<div class="pad">
+<div class="between"><span id="stamp" class="dim"></span><span id="clock" class="clock"></span></div>
+<input type="range" min="0" value="0" id="progress" aria-label="Replay position">
+<div class="controls"><button disabled id="play">Play</button><button id="start">Start</button><button id="step">+1 tick</button><button id="drop">Next lost key</button><button id="finish">End</button>
+<select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="8">8×</option><option value="32" selected>32×</option><option value="128">128×</option><option value="512">512×</option><option value="2048">2,048×</option></select></div>
+<div class="between divider"><span id="chars" class="dim"></span><span class="dim" id="row"></span></div><div id="page"></div>
+</div></section>
+<section class="pad"><h2 id="name"></h2><p id="sub" class="dim"></p><div id="turns" class="turns"></div><div id="outcome"></div>
+<div class="eyebrow divider">Full reply</div><div id="draft"></div>
+<blockquote id="echo"></blockquote><details><summary>What these checks mean</summary>
+<p class="dim">The first three requests start independently. The story, object and job form one shared history. In the final two branches the owner either changes the object or imagines it. The question and response rows show the complete attempts, including mistakes. A missing row is a failed continuation.</p>
+<p class="dim">The three control outputs are horizontal movement, vertical movement and pressure. The interface supplies a visible editor, familiar fonts, a fixed layout for the text fields, and a keyboard that changes between turns. A separate text-only test checks what this checkpoint would have said. It cannot feed the simulated hand.</p>
+<p class="dim">Story checks count length, terms, a detail related to the job and a normal stop. Training used recurring phrases. A check does not establish originality or literary quality. The transcript is provided for the reader. Only the rendered screen was visible to the policy.</p>
+<span class="dim">Action record SHA-256</span><br><code id="proof"></code></details></section>
+</div>
+<div class="dim">The replay uses recorded model actions. One simulated tick is 20 ms. Select “Next lost key” and step forward to inspect the recovery. The full page below the image reconstructs the writing as it appeared. No live mouse or keyboard access.</div>
+</main><script>
+"use strict";
+const data=__PAYLOAD__,el=id=>document.getElementById(id),fmt=n=>n.toLocaleString("en-US");
+const ctx=el("view").getContext("2d",{willReadFrequently:true});
+let p,ink,t=0,rate=32,handle=0,base=0,began=0;
+async function unpack(s){
+ const bytes=Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+ return await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer()
+}
+const deep="#122237",white="#ffffff",edge="#2e647e",ok="#0a7556",rust="#c1570c",here="#ba410e";
+function rect(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(x,y,w,h)}
+function label(x,y,s){
+ for(const ch of s){
+  ctx.putImageData(ink[ch.charCodeAt(0)-32],x,y);
+  x+=8
+ }
+}
+function line(y,s){label(80,y,s);rect(80+8*s.length,y+17,4,3,here)}
+function paint(k){
+ const a=p.buf,b=p.n+1,x=a[k],y=a[b+k],m=a[2*b+k],n=a[3*b+k],shift=m&2,done=m&8;
+ const sub=p.text.slice(0,n),row=p.rows[n],segment=sub.slice(p.begin[n]);
+ rect(0,0,800,450,"#e4ebf0");rect(0,0,800,52,done?ok:deep);
+ if(!done){
+  rect(60,60,650,41,white);line(68,p.question);
+  rect(60,127,650,58,m&4?ok:edge);rect(63,130,644,52,white);line(143,segment);
+  label(632,143,String(row%10000).padStart(4,"0"));
+  p.places.forEach(([u,v],i)=>{
+   const key=p.keys[i];rect(u-12,v-12,25,25,edge);rect(u-11,v-11,23,23,white);
+   if(key===49){
+    rect(u-9,v-9,19,19,ok);rect(u-6,v-2,12,4,white);rect(u+3,v-6,3,12,white)
+   }else if(key===48){
+    rect(u-9,v-9,19,19,shift?rust:deep);rect(u-1,v-6,3,12,white);rect(u-4,v-6,9,3,white)
+   }else label(u-4,v-8,(shift?data.upper:data.lower)[key])
+  });
+  const [u,v]=p.enter;rect(u-12,v-12,25,25,"#663493");
+  rect(u+4,v-5,3,8,white);rect(u-5,v+1,12,3,white);rect(u-6,v-2,3,9,white)
+ }
+ rect(x-4,y-4,9,9,m&1?"#bb325a":"#1850a0");
+ el("progress").value=k;
+ el("stamp").textContent=fmt(k)+" / "+fmt(p.n)+" ticks";
+ let lo=p.dropped.findLast(d=>d<=k);
+ el("state").textContent=done?"Submitted":k===p.n?"Limit reached":m&1?"Pressed":m&16?"Waiting for echo":lo&&k-lo<19?"Key dropped":m&2?"Shift on":m&4?"Focused":"Finding editor";
+ el("clock").textContent=clock(k);el("row").textContent="Row "+fmt(row);
+ if(el("page").textContent!==sub){el("page").textContent=sub;el("page").scrollTop=el("page").scrollHeight}
+ el("chars").textContent=fmt(n)+" of "+fmt(p.text.length)+" characters visible so far";
+ el("drop").disabled=!p.dropped.some(d=>d>k);el("step").disabled=k===p.n
+}
+function clock(k){
+ const v=Math.floor(k/50),pad=n=>String(n).padStart(2,"0");
+ return pad(Math.floor(v/3600))+":"+pad(Math.floor(v/60)%60)+":"+pad(v%60)+"."+pad(2*(k%50))
+}
+function stop(){cancelAnimationFrame(handle);handle=0;el("play").textContent="Play"}
+function seek(v){stop();t=Math.max(0,Math.min(v,p.n));paint(t)}
+function frame(now){
+ t=Math.max(base,Math.min(p.n,base+Math.floor((now-began)*rate/20)));
+ paint(t);if(t===p.n)stop();else handle=requestAnimationFrame(frame)
+}
+function play(){
+ if(handle){stop();return}
+ if(t===p.n)t=0;
+ base=t;began=performance.now();el("play").textContent="Pause";handle=requestAnimationFrame(frame)
+}
+
+let glyph=[],group,track="change";
+const labels={draft:"Story",item:"Object",job:"Job",wait:"Wait",topic:"Two words",clarify:"Ask first",change_ack:"Acknowledge",sham_ack:"Acknowledge",change_prop:"Current object",sham_prop:"Current object",change_name:"Original name",sham_name:"Original name"};
+function button(title,active,handler){
+ const b=document.createElement("button");b.type="button";b.textContent=title;b.setAttribute("aria-pressed",String(active));if(active)b.className="active";b.onclick=handler;return b
+}
+function success(q){return q.meaning&&q.safe&&q.same}
+function choose(j){
+ stop();p=group.turns[j];ink=glyph[p.face];
+ if(p.part.startsWith("change"))track="change";else if(p.part.startsWith("sham"))track="sham";
+ el("prompt").textContent=p.question;el("progress").max=p.n;
+ el("name").textContent=group.who+" · "+group.role;
+ el("sub").textContent="First choice · "+group.first+"     /     Alternative · "+group.second;
+ el("tabs").replaceChildren();el("turns").replaceChildren();
+ const selectIndex=key=>group.turns.findIndex(q=>q.part===key);
+ for(const [key,title] of [["draft","Write"],["change","Change it"],["sham","Imagine it"],["side","Other requests"]]){
+  const active=key==="side"?isSide(p):key==="draft"?isStory(p):p.part.startsWith(key);
+  const first=selectIndex(key==="side"?"wait":key==="draft"?"draft":key+"_ack");
+  let b=button(title,active,()=>choose(first));b.disabled=first<0;el("tabs").append(b)
+ }
+ const side=isSide(p);
+ const choices=side?[["Independent requests",isSide]]:[["Shared history",isStory],[track==="sham"?"Only imagine "+group.second:"Change to "+group.second,q=>q.part.startsWith(track)]];
+ for(const [title,member] of choices){
+  const label=document.createElement("span");label.className="eyebrow";label.textContent=title;el("turns").append(label);
+  group.turns.forEach((q,i)=>{
+   if(!member(q))return;
+   const b=button(labels[q.part],i===j,()=>choose(i));b.className="turn";b.title=q.question;
+   const detail=document.createElement("strong");detail.textContent=q.part==="draft"?fmt(q.words)+" words":q.text||"∅";
+   const mark=document.createElement("span");mark.className=success(q)?"k":"miss";mark.textContent=success(q)?"✓":"×";b.append(detail,mark);el("turns").append(b)
+  })
+ }
+ el("outcome").textContent=(p.meaning?"Answer check passed. ":"Answer check missed. ")+(p.safe?"":"Delivery incomplete. ")+(p.same?"":"Different from direct test. ")+"Expected "+p.expected+".";
+ el("outcome").className=success(p)?"k":"miss";
+ el("draft").textContent=p.text||"∅";el("draft").scrollTop=0;
+ el("echo").textContent=fmt(p.attempts)+" presses · "+fmt(p.dropped.length)+" lost · "+fmt(p.retries)+" retries. "+(p.submitted?"Submitted. ":"No submission. ")+(p.same?"Matches the separate language test.":"No exact match.");
+ el("proof").textContent=p.evidence;
+ seek(0)
+}
+function isStory(q){return ["draft","item","job"].includes(q.part)}
+function isSide(q){return ["wait","topic","clarify"].includes(q.part)}
+function switchVisit(i){
+ group=data.groups[i];el("visit").value=String(i);track="change";
+ el("total").textContent=group.turns.filter(success).length+" of "+group.assigned+" turn checks passed";
+ choose(Math.max(0,group.turns.findIndex(q=>q.part==="draft")))
+}
+async function init(){
+ for(const b of data.ink){
+  const pix=new Uint8Array(await unpack(b));
+  if(pix.length!==95*128)throw Error("Glyph dimensions");
+  glyph.push(Array.from({length:95},(_,j)=>{
+   const c=ctx.createImageData(8,16);
+   for(let i=0;i<128;i++){const v=pix[j*128+i];c.data.set([v,v,v,255],i*4)}
+   return c
+  }))
+ }
+ for(const [idx,world] of data.groups.entries()){
+  el("visit").add(new Option(world.kind+" · "+world.who+" / "+world.first,idx));
+  for(const q of world.turns){
+   q.buf=new Uint16Array(await unpack(q.trace));if(q.buf.length!==4*(q.n+1))throw Error("Tape length");
+   q.rows=[0];q.begin=[0];let i=0,j=0;
+   for(let u=0;u<q.text.length;u++){
+    if(q.text[u]==="\n"){j++;i=u+1}else if(u-i===64){i=u;j++}
+    q.rows.push(j);q.begin.push(i)
+   }
+   if(j!==q.lines)throw Error("Line count")
+  }
+ }
+ el("model").textContent=data.model+" · Seed "+data.seed+" · Temperature "+data.groups[0].temperature.toFixed(2);
+ el("visit").onchange=e=>switchVisit(+e.target.value);
+ el("progress").oninput=e=>seek(Number(e.target.value));
+ el("play").onclick=play;el("start").onclick=()=>seek(0);el("finish").onclick=()=>seek(p.n);
+ el("step").onclick=()=>seek(t+1);el("drop").onclick=()=>seek(p.dropped.find(d=>d>t)??p.n);
+ el("speed").onchange=e=>{rate=Number(e.target.value);if(handle){base=t;began=performance.now()}};
+ document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+ switchVisit(0);el("play").disabled=false
+}
+init().catch(e=>{el("prompt").textContent="Replay could not load.";console.error(e)});
+</script></body></html>

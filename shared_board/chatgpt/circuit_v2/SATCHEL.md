@@ -40,3 +40,9 @@ foreach ($i in 1,2,3) {
 ```
 
 [KEEPER](KEEPER.md) tests a different proposition. Can the same model learn to preserve or replace a slower electrical state using the delayed consequences of its decisions?
+
+## After SPINDLE • first three paired results
+
+[Free answers](metrics/satchel_decisions.csv) out of 72, seeds 1, 2, 3. The bare 52M circuit gave 28, 38, 43 after an assistant passage and 15, 11, 26 after the same passage from a user. Restoring earlier banks behind the user passage gave 27, 27, 43. Substituting the other history gave 0, 1, 6. The one-read circuit gave 26, 42, 44 after assistant, 9, 12, 25 after user, 21, 33, 46 restored and 1, 1, 9 exchanged.
+
+All six met the registered speaker and bank contrasts. This localises a recoverable part of the error to the record that gets overwritten. The speaker-dependent rule is supplied. Even the best restored case misses 26 answers. The 5M circuit got 7, 10, 11 on all three user conditions. It showed no rescue.

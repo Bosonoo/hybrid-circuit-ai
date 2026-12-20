@@ -224,3 +224,29 @@ The six released workers remained at USD 15.685 combined. The two running worker
 ### 20 December at 03:48:32 UTC
 
 V2 total posted USD 21.006. The continuing 5080 was at 2.005 and the 4090 at 3.316. The combined reserve for lag and remaining ceilings was 5.851. The six released workers were unchanged. No new order. KEEPER is local.
+
+### 20 December at 04:05:42 UTC
+
+USD 21.216 posted, USD 5.641 additional maximum including unposted items and the two existing guards. The two open totals were 2.080 and 3.451 respectively. No new rental. The first SPINDLE fit used the existing 4090. Its timing sample projected 492 seconds before extra margin and 795 seconds with the buffer and setup allowance. The separate USD 4.50 study allowance includes transfer and idle time within the existing ceilings. SECONDASK runs locally.
+
+### 20 December at 04:24:43 UTC
+
+USD 21.449 posted including 2.164 and 3.600 on the two active workers. Additional guarded liability USD 5.408. The SPINDLE upload verified all 32 files at 04:13:53 UTC. One cleanup failed at the shell quoting stage after the first verified 52M retrieval. The fixed quoting let the cleanup run on the same verified digests. No fit was repeated for this. DAYBOOK uses local compute only.
+
+### 20 December at 04:43:10 and 04:50:22 UTC
+
+USD 21.674 then USD 21.762 posted, with at most USD 5.095 more for the two supervised rentals already running. No recurring storage allocation. ENDURANCE's original order ended at USD .724. The 52M first-seed recovery on the current 5080 was limited to USD 1.50 plus USD .21 for the reply. The original 128,000 updates reproduced exactly in 9,096.61 seconds. A 25% time reserve plus setup and exams for seeds two and three does not fit the remaining rental term. The independent guard stays in place.
+
+First live continuation quote including 32 GB disk was USD .275556/hour, transfer .006055/GB in either direction. At 5.35 hours with a 12 GB allowance that is USD 1.934 with 25% reserve. Recheck at order time and require the full contract amount below USD 2.80. The old order and first-seed recovery plus two 2.40 allocations total at most USD 7.234 within the USD 8 study ceiling. The first local program preflight looked up one of the evaluation packets in the wrong evidence directory. The corrected 46-file set is 542,720 bytes with SHA-256 `02eb6f82408aefceb3a6501454721267b990bc06279ac27bf8be3b8a811579a5`. Only numerical language lessons, software and public task definitions go to a worker. No models or datasets are published.
+
+### 20 December at 04:55:11 UTC
+
+The recovery worker was released at 04:54:10 UTC after the reply checkpoint arrived and both hashes passed. The immediate charge was USD 2.296, then 2.299 on the statement. The 4090 was at 3.835. The new 5080 priced at .275556 per hour with disk, transfer .006055/GB, was at .013 and capped at 1.934 including the reserve. V2 total posted 21.832 with 5.470 additional bounded liability across all orders. No second continuation order at this check. Its first 12 local compatibility comparisons on the rented GPU had maximum drift 0.00000382 and gradient difference 0.00000334. The training loss fell from 8.387 to 3.601. This is a compatibility check.
+
+### 20 December at 05:12:45 UTC
+
+USD 22.057 posted. The seven closed amounts now total USD 17.995. The active 4090 showed USD 3.967 and the new 5080 USD .095. The combined unposted allowance against existing orders was at most USD 5.245, including the cost reserve. No second eligible continuation offer at this check. TYPECASE is a local CPU comparison.
+
+### 20 December at 05:45:28 UTC
+
+The SPINDLE worker was released after checking all twelve fits at 05:35 UTC. Its reported total is USD 4.149. The eight closed workers total USD 22.144. The one active 5080 showed .249 for a posted V2 total of USD 22.393. Maximum further liability on that order including the reserve is USD 2.504. The transfer needed a restart on a partial file, with the existing prefix checked before reuse. No additional eligible 5080 at this check.

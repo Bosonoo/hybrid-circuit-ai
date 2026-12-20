@@ -1,0 +1,9 @@
+arm,seed,mode,deck,eligible,before,after,gain,net,other,gap,pair_change,bad,raw_bad,stuck,early
+both,1,direct,further,149,112,139,27,63,8,-75,14,0,0,-3,0
+both,1,direct,inverse,153,112,141,29,63,9,-74,16,0,0,2,0
+both,1,held,further,149,112,148,36,63,17,-78,16,0,0,-4,0
+both,1,held,inverse,153,115,150,35,59,10,-68,17,0,0,0,0
+gru,1,direct,further,152,107,133,26,72,18,-91,24,0,0,0,0
+gru,1,direct,inverse,149,102,128,26,72,17,-89,21,0,0,-1,0
+gru,1,held,further,152,115,148,33,71,9,-81,24,0,0,0,0
+gru,1,held,inverse,149,111,145,34,68,10,-78,24,0,0,0,0

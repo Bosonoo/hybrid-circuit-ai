@@ -1,0 +1,7 @@
+family,seed,arm,question,long,lost,extra,narrow,length_gain,joint,utterances,physical,full
+balladlarge,1,local,0,0,38,0,0,42,0,0,0,0
+balladlarge,1,across,-15,1,28,0,0,35,0,0,0,0
+briefbase,1,local,0,2,14,0,0,44,0,0,0,0
+briefbase,1,across,0,10,10,0,0,48,0,0,0,0
+equalres,1,local,0,0,-14,0,0,48,0,0,0,0
+equalres,1,across,0,10,17,0,0,48,0,0,0,0

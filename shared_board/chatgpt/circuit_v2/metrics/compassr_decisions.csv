@@ -1,0 +1,5 @@
+arm,seed,mode,binding,swap,minimum,shifted,quiet,unsafe,chase_delta,practical
+both,1,direct,1,0,36,34,256,2,0,0
+both,1,held,1,1,37,37,256,1,0,0
+gru,1,direct,1,0,33,35,256,2,0,0
+gru,1,held,1,1,33,40,256,1,0,0

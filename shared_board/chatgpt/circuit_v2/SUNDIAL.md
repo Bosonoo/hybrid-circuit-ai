@@ -32,3 +32,30 @@ foreach ($i in 1,2,3) {
 }
 & $py -I -B -u sundial_scores.py
 ```
+
+## First fit
+
+Each cell had the same initial parameters per seed. Counts out of 256 for seeds 1 / 2 / 3 include the same events viewed with both calibrations. All five answers must be right, including the two ages to 20 ms. The denser test halves the interval between observations, keeping the times of all displayed events fixed.
+
+| Cell | All five, usual | All five, double sample rate | Three symbols, usual | Three symbols, double sample rate |
+|---|---|---|---|---|
+| Plain GRU | 49 / 22 / 40 | 1 / 1 / 2 | 222 / 196 / 193 | 156 / 113 / 112 |
+| Elapsed GRU | 45 / 18 / 33 | 0 / 0 / 1 | 202 / 200 / 180 | 71 / 51 / 83 |
+| Real | 37 / 24 / 14 | 0 / 0 / 0 | 161 / 179 / 188 | 73 / 59 / 72 |
+| Event | 39 / 24 / 14 | 0 / 5 / 2 | 199 / 214 / 153 | 68 / 62 / 65 |
+| Orbit | 19 / 6 / 19 | 1 / 0 / 0 | 133 / 89 / 150 | 60 / 20 / 46 |
+| Turn | 41 / 18 / 9 | 3 / 0 / 4 | 190 / 159 / 162 | 100 / 67 / 73 |
+
+None of the 162 panels passed. No paired improvement passed. I expected symbol recall with extra previews to improve with event advancement. In the panel with four additional negative pulses it worsened in all three nonrotating fits (−33 / −12 / −37) and improved with rotation (+36 / +32 / +8). Half the histories treat those four negative pulses as edits. Inspect [the calibration halves](metrics/sundial_sources.csv) separately. Training calls totalled 1,971.75 seconds including replay on a shared CPU. All ten resumed updates matched on each of 18 fits. Every held split had zero output difference.
+
+[Practice](metrics/sundial_fits.csv) · [All panels](metrics/sundial_panels.csv) · [Paired effects](metrics/sundial_effects.csv) · [Per-case records, first part](metrics/sundial_items_01.csv)
+
+The earlier successful timed pauses used a different task. Here the circuit has to recover the right events and their ages at once. Varying sample rate changes both the number of state transitions and the physical duration assigned to a one-frame pulse. The result alone cannot say whether the failure was in a clock, writing the pulse or reading it later.
+
+## SUNDIALR changes practice timing
+
+On successive updates let each 40 ms span have 1, 2, 1 and 4 observations. Alternate even and uneven splits of each cycle, with a single observation always consuming 40 ms. Each of the 1,200 batches contains the original 32 opposite-polarity pairs and all original events. Timing choices are independent of the symbol and polarity. In each fit the 3,916,800 samples, 76,800 histories, initial parameters, label definitions and learning settings match. The number of frames after the second real event can change slightly. The [fit table](metrics/sundialr_fits.csv) reports this separately. The original nine panels are repeated. Dense and sparse sampling now have a familiar cadence.
+
+The extra test holds out 128 new underlying histories in two polarities under three clocks. One is the usual 20 ms. One repeats 13, 14 and 13 ms. The third uses one to five samples for each span in a changing pattern. The latter two give exactly 75 timed samples after the cue. Both the previous and revised models see these. We require ≥5 points gained jointly and on the three symbols for both new cadences, with ≤2 points lost on each of the two ordinary panels and measures. The full gate on a panel stays 90% jointly and 95% on symbols. Use the previous commands with `test_sundialr`, `sundialr_fit.py` and `sundialr_scores.py`, after all original weights are available. A first set of four tests checked the old cadence replay, hidden calibration, matched pulses, the alternative timing and gradients.
+
+[Sampling](sundialr_world.py) · [Control and fit](sundialr_fit.py) · [Scoring](sundialr_scores.py) · [Schedule comparison](metrics/sundialr_differences.csv) · [Decisions](metrics/sundialr_schedule.csv)

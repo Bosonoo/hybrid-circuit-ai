@@ -346,3 +346,7 @@ Confirmed all 11 paid V2 workers closed. The charges, including recorded storage
 ### 20 December, 17:42:13 UTC • continued local trials
 
 Rechecked the full V2 statement. Eleven closed V2 rentals, USD 26.033 posted and USD 1.077 held in reserve against delayed charges. No active rental. The two prior stopped resources remain excluded and untouched. FORUM, TRUEPOINT, DRAFTMARK and all LONGVIEW work at this cutoff add zero billed rental, disk and transfer charges. The laptop's electricity and labour remain outside the ledger.
+
+### 20 December, 18:17:34 UTC • delivery tests
+
+All eleven V2 rental receipts rechecked. USD 26.033 posted, USD 1.077 reserved for possible delayed charges. Zero active rentals, two unrelated stopped resources untouched. The local COMPASSR, SUNDIALR, LIGHTBOXR, viewer checks and continuing language fits add zero provider charges at this time.

@@ -98,3 +98,30 @@ In the second regional fit, of 81 correct first answers the retained hand chose 
 For this same retained circuit, on 139 / 81 / 150 correct identities the learned eye yielded 138 / 39 / 149 proper contacts. Substituting exact glyph templates gave 138 / 67 / 149. Also choosing a decisive side gave 139 / 81 / 150. On the added glyphs those counts were 117 / 93 / 122, then 142 / 106 / 146, then 144 / 118 / 148. **The templates are supplied.** Only the retained regional hand with the templates alone passed the limited intervention criterion, including the two new layouts and error limits. No trained optical path or GRU substitution did. None passed the complete screen. Fixing the glyph reader, making cautious spatial commitments and improving initial recall are separate needs.
 
 [Individual conditions](metrics/truepoint_conditional.csv) · [Full tests](metrics/truepoint_panels.csv) · [Decision](metrics/truepoint_decisions.csv)
+
+## Interleaving the last two letters
+
+The first learned hand saw T and L only during its last 400 practice batches. None of the six Held readers ranked either letter first on its own unaltered 3 × 5 image. Regional seed 2 also chose K for H. In COMPASSR each fourth batch comes from that last block and the preceding three are in the existing order from the first 1,200 batches. The 1,600 scene hashes, hand parameter count, teacher and learning-rate schedule are unchanged. Both hands are learned again with the same random starting points. The visited states may diverge as the parameters change.
+
+For each of the earlier layouts repeat the original cases, including the state swaps and hidden-label checks. Require identical base tapes. Also try two new sets of 128 pairs kept out of both training schedules. They share the same assignments in opposite button orders. The two buttons shift independently by ±7 and ±5. Every image still shows the blue 3 × 5 patterns in a known part of each side of the screen. The earlier hands also take this exam unchanged. The [revised trainer](compassr_train.py), [exam](compassr_run.py) and [grader](compassr_scores.py) use the same teacher labels and state interpretation. The extra tests still require 116 complete pairs per layout.
+
+A limited benefit requires all six labels correct in isolation, minimum .4 probability on T and L, ten additional correct presses and releases among initially correct answers on **each** new layout and no more than two lost ordinary or reversed pairs. Allow no more than two additional wrong-button visits per layout, no additional early, prohibited or stuck inputs. Count any visit with an edge on the other key even when the initial answer was wrong. The first-answer split in [error attribution](metrics/compassr_attribution.csv) is retrospective. It does not enter the policy.
+
+```powershell
+& $py -B -m unittest test_compassr
+foreach ($i in 1..3) {
+    foreach ($a in 'both','gru') {
+        & $py -I -B -u compassr_train.py $h $a $i
+        & $py -I -B -u compassr_run.py $h $a $i
+    }
+}
+& $py -I -B -u compassr_scores.py
+```
+
+### First regional fit
+
+In seed 1, Held read all six calibration glyphs with T at .667 and L at .641. Of the 149 correct first answers on the shifted layout the previous hand got 112 proper contacts and the new one got 148. On the reversed layout the figures were 115 and 150 out of 153. **Wrong contacts rose by 17 and 10 across all trials.** The benefit criterion failed.
+
+On the first layout, among 149 correct answers the revised hand selected the correct side all 149 times, with zero wrong-key visits. Of the remaining 107, it initially predicted the visible decoy on 54 and an unshown letter on 53. Those groups had 52 and 8 wrong-key visits. Previously they had 37 and 4, plus 2 from the correct group. Moving more decisively amplifies incorrect answers even as it reduces errors on correct ones. Those are counts on paired artificial scenes with provided geometry assumptions.
+
+[Glyphs](metrics/compassr_glyphs.csv) · [Before and after](metrics/compassr_gains.csv) · [All panels](metrics/compassr_panels.csv) · [Transfer checks](metrics/compassr_transfer.csv)

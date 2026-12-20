@@ -67,3 +67,18 @@ Ten local checks cover the original scores, the two return laws, the time split,
 ```
 
 The first evaluation command asks the unmodified parent the new name questions and HINGE panels. The existing ORCHARD exam supplies its other reference results. The second command requires the corresponding verified fit. Optional `--portion names`, `talk`, `stories` and `other` select the four parts. The complete command runs all applicable portions. Raw drafts, intervened and unintervened answers and deployment weights stay in the private data root.
+
+## First parent and evidence
+
+Before the new training, the first 52M parent used the requested whole name in the first 100 words of 8 of 12 drafts. Only one kept it after word 900. That draft ended after 1,316 words with 69 mentions, over the 5% limit. No draft passed the name test. Both smaller parents got zero early names. The smaller GRU also produced one draft of at least 1,200 words. None of these three fits completed a new visit. On the first large parent the subsequent single questions about the requested object and occupation were right 9 and 11 times, respectively. Those individual answers alone say little about the rest of a visit.
+
+Retain both initial short and long ORCHARD panels and their corresponding transfer panels. All four new name interventions on each new model and the single unchanged case on its parent are scanned along with them. This gives 3 bodies × (5 + 8 + 8) panels × 12 drafts, **756 drafts per seed**, including exact sham repeats. For each draft scan the complete HINGE, REFRAIN and ORCHARD courses. HINGE and ORCHARD overlap and include more than the selected practice used for this follow-up. Report each separately and use their union with REFRAIN for the strict screen. Require no matching run of 32 words and at most 15% of words in matching spans of eight or more. This test cannot establish that a draft is original. It does not cover every earlier source. Prior responses and scans are distinct.
+
+[Parent and continuation receipts](longview_receipts.py) · [Spans](longview_match.py) · [Grader](longview_scores.py) · [Name counts](metrics/longview_names.csv) · [Edits and discussions](metrics/longview_intents.csv) · [Data checks](metrics/longview_holdout.csv)
+
+```powershell
+# Match a seed once all three bodies and both continuations have finished their drafts.
+& $py -I -B -u longview_match.py $h $i
+# The scorer can also recount pending fit and evaluation stages.
+& $py -I -B -u longview_scores.py
+```

@@ -65,3 +65,14 @@ Use the regional fit with Local feedback. In the three opposite-layout tests com
 This comparison selects for initially correct memory on **both** layouts. On all changed histories, still counting these three layouts together, the corresponding contact figures for the six voltages were 419/576, 350/576 and 412/576. Requiring the exchanged decision and that physical contact reduces them to 405/576, 235/576 and 397/576. The screens repeat questions under altered layouts and interruption. The first set is conditional evidence for the motor connection. The second better reflects existing memory errors. The same transfer under Shared was unqualified on seed 2 because one panel had zero eligible pairs. No GRU variant cleared the full transfer rule on all seeds.
 
 [Fit receipts](metrics/forum_fits.csv) · [Responses](metrics/forum_panels.csv) · [All altered pairs](metrics/forum_opposite.csv) · [Eligible transfers](metrics/forum_swap.csv) · [Transfer tests](metrics/forum_transfer.csv) · [Matched contrast](metrics/forum_advantage.csv) · [Final screens](metrics/forum_decision.csv)
+
+## Replay the exchange privately
+
+After the evaluations, produce a local, offline HTML comparison using [the exporter](forum_view.py) and [template](forum_view.html). The four views show the recipient, donor and two possible interventions. Equal signs stand for a change, tildes for a hypothetical. All choices, shifts and physical motions are recorded model outputs or simulator observations. The larger glyphs, annotations, cursor trail and playback speed are for viewing. No operating-system input. The data are excluded from Git.
+
+```powershell
+& $py -I -B -u forum_view.py $h which_moves_the_hand
+& $py -I -B -u forum_view_check.py $h which_moves_the_hand
+```
+
+The [independent verifier](forum_view_check.py) infers press edges, release and distances from the displayed paths. It checks the 36 panel combinations against 144 published summaries, including eligibility. A full run with the private receipts gave 6,912 opposite responses and 27,648 trajectories, with page SHA-256 `bf16e080625a2aefb2b938d0d50ac0ac76e78f6d07d902625ff402ee0d7f2ede`. It is a visualisation of a subset of the original study. Cases and fits recur. On the opening selection 98 of 100 transferred decisions landed and had the intended identity. The corresponding slow exchange scored zero. Use the selector to inspect the unfiltered counts for the same layout.

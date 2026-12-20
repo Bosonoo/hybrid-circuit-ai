@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which decision moves the hand? · Circuit V2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#172e31;font:15px/1.45 system-ui,"Segoe UI",sans-serif}main{width:min(1480px,95%);margin:22px auto 32px}h1,h2,p{margin:0}header{display:flex;justify-content:space-between;align-items:end;gap:22px;flex-wrap:wrap}h1{font:normal clamp(34px,4vw,52px)/1.13 Georgia,serif;letter-spacing:-.035em;margin:4px 0 6px}.tag{font-size:11px;font-weight:700;color:#146158;letter-spacing:.18em;text-transform:uppercase}p{max-width:80ch}small,footer,.sub{color:#496464;font-size:13px}#aggregate{max-width:445px;padding-left:18px;border-left:3px solid #ba8253;line-height:1.65}#aggregate strong{color:#0f5249;font-size:18px;font-variant-numeric:tabular-nums}.filters,.tools,.flow{display:flex;align-items:end;gap:9px;flex-wrap:wrap}label{display:grid;gap:4px;font-size:12px;font-weight:600}.filters{padding:14px 0;margin:18px 0 13px;border-block:1px solid #cdcec5}.filters label{flex:1}.filters label:nth-child(5){flex:1.25}select,button{border:1px solid #a8bdb5;border-radius:5px;background:#fff;color:#173535;padding:8px 10px;font:500 14px system-ui;cursor:pointer;min-height:38px}button{background:#fffcf6}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d18b53}button:hover{background:#e1f3ed}button:disabled{opacity:.55;cursor:default}#play{background:#105c55;color:white;min-width:88px}#play:hover{background:#184742}.flow{align-items:center;justify-content:space-between;margin:12px 0}.flow b{font-family:ui-monospace,Consolas,monospace;font-size:16px;letter-spacing:.04em}#story{font-size:15px;max-width:100%}#case{font-variant-numeric:tabular-nums}.tools{align-items:center}.tools label{display:flex;flex:1 1 135px;gap:10px;align-items:center}.tools input{width:100%;min-width:90px;accent-color:#08655b}#time{min-width:126px;text-align:right;font:600 13px ui-monospace,Consolas,monospace}#where{min-width:111px}.grid{margin:14px 0 12px;display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}article{background:#fff;border:1px solid #d3d9d4;border-radius:10px;overflow:hidden;min-width:0}h2{font-weight:620;font-size:16px;letter-spacing:-.02em}article>div{padding:12px 13px}article p{font-size:13px;line-height:1.45}article>.top{min-height:88px}article>.top p{color:#5b7274;margin-top:3px}svg{display:block;width:100%;background:#112d33}article h2 span{color:#a96935;font:normal 14px Georgia,serif;padding-right:6px}.line,.stat{display:flex;justify-content:space-between;align-items:center;gap:4px}article .report{font-size:13px;line-height:1.7}.stat{color:#314e4c}.stat strong{font-size:16px}.result{padding-top:7px;border-top:1px solid #d6e1dd;margin-top:7px;font-weight:600;min-height:32px}.good{color:#007366}.bad{color:#ad3828}.bar{height:3px;background:#e2e6e0;margin:3px 0 8px}.bar i{background:#1f766a;display:block;height:100%}#caption{font-size:16px;max-width:106ch;margin:12px 0 8px}details{margin-top:17px;padding-top:11px;border-top:1px solid #cfdbd5;color:#355252;font-size:14px}details p{margin-top:9px;max-width:107ch}summary{cursor:pointer;font-weight:600}footer{margin-top:16px;font-variant-numeric:tabular-nums}#empty{padding:20px 0}#scope{font-size:13px;color:#355252}#aggTitle{font-weight:600;font-size:13px}.legend{font-size:13px}.key{display:inline-block;border-radius:3px;padding:0 5px;background:#ecf0e9;color:#164b41;font:600 16px ui-monospace,Consolas,monospace}code{word-break:break-all}#badge{font-size:12px;color:#87511d;background:#faebd3;margin-left:8px;padding:2px 6px;border-radius:4px}
+@media(max-width:1040px){.grid{grid-template-columns:repeat(2,1fr)}article>.top{min-height:80px}}@media(max-width:540px){main{width:92%}.grid{grid-template-columns:1fr}.tools label{flex-basis:80%}article>.top{min-height:0}.flow{align-items:start}#case{order:-1}select{max-width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="tag">Circuit V2 &nbsp; / &nbsp; FORUM &nbsp; / &nbsp; Simulator replay</div>
+<h1>Which decision moves the hand?</h1>
+<p>Two histories lead to opposite answers. Can an unfinished decision travel to a screen with the buttons reversed?</p></div>
+<div id="aggregate"></div></header>
+<section class="filters" aria-label="Choose the trial">
+<label>Parent<select id="parent"><option value="both">Regional circuit</option><option value="gru">GRU control</option></select></label>
+<label>Slow feedback<select id="mode"><option value="local">Within regions</option><option value="shared">Between regions</option></select></label>
+<label>Fit<select id="seed"><option value="1">Seed 1</option><option value="2">Seed 2</option><option value="3">Seed 3</option></select></label>
+<label>Buttons<select id="deck"><option value="swapped">Reversed</option><option value="reverse">Also shifted</option><option value="aside_reverse">After an aside</option></select></label>
+<label>Selection<select id="subset"><option value="paired">Both knew the answers</option><option value="all">All opposite cases</option><option value="slow">Slow transfer worked</option><option value="miss">Decision transfer failed</option><option value="ordinary">Ordinary hand missed</option></select></label>
+<label>Visit<select id="which"></select></label>
+<button id="previous" title="Previous visit" aria-label="Previous visit">←</button><button id="next" title="Next visit" aria-label="Next visit">→</button>
+</section>
+<p id="empty" hidden>There are no visits matching this selection. Choose “All opposite cases” to see every attempt for this layout.</p>
+<section id="trial">
+<div class="flow"><p id="story"></p><div id="case"></div></div>
+<div class="tools">
+<button id="play">Replay</button><button id="ask">Jump to question</button>
+<button id="back" aria-label="One step earlier">−1</button><button id="advance" aria-label="One step later">+1</button>
+<label><input type="range" step="1" value="0" min="0" max="50" id="progress" aria-label="Replay step"></label>
+<span id="time"></span><span id="where"></span>
+</div>
+<div id="cards" class="grid"></div>
+<p id="caption" aria-live="polite"></p>
+<div class="legend">Teal shows the hand’s path. Orange is the moving dot. A ring marks a press. Dashed circles show the scoring distance. Letters stay visible here as replay annotations.</div>
+</section>
+<details><summary>How to read this test</summary>
+<p>The model sees a moving point and briefly displayed assignments. The equals sign commits a change. The tilde asks the model to consider one without changing the assignment. At the question two buttons appear. The simulated hand acts for 14 more ticks. Each panel replays an actual saved sequence, with symbols enlarged for readability. Playback speed is slowed and does not measure physical latency.</p>
+<p>Panels 1 and 2 show the unaltered responses. The two panels on the right start from the same history as panel 1. Panel 3 replaces just the 32 slow values from the other history before the first answer tick. Panel 4 instead gives the hand the six decision currents that the other run produced on its first answer tick. These two swaps are experimental interventions. No cursor position or future movement is imported.</p>
+<p>We check for one press within four pixels of the relevant button, then release. The two intervention panels also have to carry the donor’s decision. A confident prediction can be wrong. The score in the header is for individual responses passing both checks in the visible selection. “Both knew the answers” requires both directions of a pair to have correct original decisions on both screens. The other filters include failures and do not make that restriction.</p>
+<p>Each of the same cases reappears in different fits, views and responses. They are dependent trials. Blue markers and fixed sampling regions simplify vision. The simulated controls cannot send events to your computer.</p>
+</details>
+<footer id="proof"></footer>
+</main>
+<script type="application/json" id="records">__FORUM_DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),data=JSON.parse($("records").textContent),L=data.letters;
+const names=["Recipient","Other history","Slow state","Decision currents"];
+const notes=["Its original request on this layout.","Opposite request, reversed layout.","Replace 32 earlier charges. Keep the recipient’s screen.","Replace six answer levels. Keep the recipient’s screen."];
+let group,items,row,at=0,timer=null;
+function target(p){return p===0?row.target:row.donor}
+function success(r,p){const q=r.panes[p];return q.q===(p?r.donor:r.target)&&q.hit}
+function stop(){if(timer!==null){clearInterval(timer);timer=null}$("play").textContent=row&&at===row.track.length+14?"Replay":"Play"}
+function ix(v){return v%64}
+function iy(v){return Math.floor(v/64)%64}
+function pos(v){return ix(v)+","+iy(v)}
+function first(q){return q.x.findIndex((v,i)=>i>row.track.length&&v>=4096&&q.x[i-1]<4096)}
+function glyph(x){return '<b class="key">'+x+'</b>'}
+function statement(s){return s[0]+(s[1]==="="?" becomes ":" considers ")+glyph(s[2])}
+function view(p){
+ const q=row.panes[p],h=row.track.length,point=q.x[at],active=at>=h,hit=first(q),down=point>=4096;
+ const face=p===1?row.labels.slice().reverse():row.labels,marker=row.history.slice();
+ if(p===1)marker[2]=marker[2][0]+(marker[2][1]==="="?"~":"=")+marker[2][2];
+ let top=active?row.ask+" ?":at<15&&at%4!==3?marker[Math.floor(at/4)]:"";
+ let svg='<svg role="img" aria-label="'+names[p]+' simulated pointer" viewBox="-1 -1 66 38" xmlns="http://www.w3.org/2000/svg">';
+ for(let i=0;i<5;i++)svg+='<line x1="0" x2="64" y1="'+(6+i*7)+'" y2="'+(6+i*7)+'" stroke="#234047" stroke-width=".14"/>';
+ svg+='<text fill="#ffe0a9" text-anchor="middle" font-family="monospace" font-size="4.3" x="31.5" y="5">'+top+'</text>';
+ if(!active){let v=row.track[at];svg+='<circle fill="#ffa460" r="1" cx="'+ix(v)+'" cy="'+iy(v)+'"/>'}
+ if(active)row.point.forEach((v,j)=>{
+  let x=ix(v),y=iy(v);
+  svg+='<circle fill="#234d65" stroke="#86aeca" stroke-dasharray=".8,.45" stroke-width=".26" r="4" cx="'+x+'" cy="'+y+'"/>';
+  svg+='<text fill="#fff9e8" text-anchor="middle" font-family="monospace" font-size="4.2" x="'+x+'" y="'+(y+1.45)+'">'+L[face[j]]+'</text>';
+ });
+ let path=(a,b,c,w)=>'<polyline fill="none" stroke="'+c+'" stroke-width="'+w+'" stroke-linejoin="round" points="'+q.x.slice(a,b+1).map(pos).join(" ")+'"/>';
+ if(at>0)svg+=path(0,Math.min(h,at),"#61818a",.3);
+ if(at>h)svg+=path(h,at,"#64e4bd",.49);
+ if(hit>0&&hit<=at){let v=q.x[hit];svg+='<circle fill="none" stroke="#ffcc80" stroke-width=".5" r="1.9" cx="'+ix(v)+'" cy="'+iy(v)+'"/>'}
+ svg+='<circle fill="'+(down?'#ffd991':'#71f2cc')+'" stroke="#0d3334" stroke-width=".24" r=".95" cx="'+ix(point)+'" cy="'+iy(point)+'"/></svg>';
+ let done=at===h+14,signal=q.q===target(p),edge=hit>0&&hit<=at;
+ let status=at<h?"Tracking the dot":done?(q.stuck?"Button stuck":q.hit?(signal?"Correct press and release":"Correct contact, wrong decision"):edge?"Incorrect contact":"No press"):down?"Button held":edge?"Released":"Approaching";
+ let verdict=done?(success(row,p)?"good":"bad"):"";
+ return '<article><div class="top"><h2><span>0'+(p+1)+'</span>'+names[p]+'</h2><p>'+notes[p]+'</p></div>'+svg+
+ '<div class="report"><div class="stat"><span>Requested <strong>'+L[target(p)]+'</strong></span><span>Decision <strong>'+(active?L[q.q]:"·")+'</strong></span></div>'+
+ '<div class="bar"><i style="width:'+(active?q.c/10:0)+'%"></i></div><div class="line"><span>Strongest current</span><b>'+(active?(q.c/10).toFixed(1)+"%":"Pending")+'</b></div>'+
+ '<div class="line"><span>First side</span><b>'+(active?(q.side<0?"Tie":q.side===0?"Left":"Right"):"Pending")+'</b></div>'+
+ '<div class="line"><span>Cursor</span><b>'+ix(point)+' × '+iy(point)+'</b></div>'+
+ '<div class="result '+verdict+'">'+status+'</div></div></article>'
+}
+function draw(){
+ if(!row)return;
+ const h=row.track.length,end=h+14;
+ at=Math.max(0,Math.min(at,end));$("progress").max=end;$("progress").value=at;
+ $("time").textContent="Step "+at+" of "+end;
+ $("where").textContent=at<h?"Tracking":at===h?"Question":at===end?"Complete":"Response "+(at-h);
+ $("advance").disabled=at===end;$("back").disabled=!at;
+ $("cards").innerHTML=names.map((z,p)=>view(p)).join("");
+ $("caption").textContent=at===end?
+   (success(row,2)?"The slow state transferred the decision and the press. ":"The slow state alone missed at least one check. ")+
+   (success(row,3)?"The six answer levels sent the hand to "+L[row.donor]+" on this screen.":"The decision exchange did not produce both the intended decision and correct contact."):
+   at<h?"The moving dot is independent of the assignment. Watch the third symbol instruction.":"The buttons have changed sides. A transferred letter must be located again.";
+ if(at===end||!timer)stop()
+}
+function jump(){
+ stop();row=items[Number($("which").value)];
+ if(!row){$("proof").textContent="";return}
+ const h=row.history;
+ $("story").innerHTML=statement(h[0])+", "+statement(h[1])+". Then "+statement(h[2])+
+   (h[3].trim()?". Aside, "+statement(h[3]):"")+". Which letter belongs to "+glyph(row.ask)+"?";
+ $("case").innerHTML="Trial "+(row.idx+1)+" of 256"+(row.ok?'<span id="badge">Both knew</span>':"");
+ $("proof").textContent="Recorded simulation · 64 × 36 pixels · "+data.panels.length+" panels · "+data.panels.reduce((n,p)=>n+p.rows.length,0).toLocaleString()+" responses with opposite assignments · Source "+group.sha.slice(0,16);
+ at=row.track.length+14;draw()
+}
+function panel(){
+ stop();
+ const keep=row?row.idx:-1,key=$("subset").value;
+ group=data.panels.find(g=>g.arm===$("parent").value&&g.mode===$("mode").value&&g.seed===Number($("seed").value)&&g.deck===$("deck").value);
+ items=group.rows.filter(r=>key==="all"||key==="paired"&&r.ok||key==="slow"&&success(r,2)||key==="miss"&&!success(r,3)||key==="ordinary"&&!success(r,0));
+ $("which").replaceChildren(...items.map((r,j)=>new Option(String(r.idx+1)+" · "+L[r.target]+" → "+L[r.donor],String(j))));
+ const count=items.length;
+ $("trial").hidden=!count;$("empty").hidden=!!count;
+ $("which").disabled=!count;$("next").disabled=$("previous").disabled=count<2;
+ const ok=p=>items.filter(r=>success(r,p)).length;
+ $("aggregate").innerHTML='<div id="aggTitle">Decision and press together · selected visits</div>Slow state <strong>'+ok(2)+' / '+count+'</strong> &nbsp; Six currents <strong>'+ok(3)+' / '+count+'</strong>';
+ $("which").selectedIndex=Math.max(0,items.findIndex(r=>r.idx===keep));jump()
+}
+for(const key of ["mode","parent","seed","deck","subset"])$(key).onchange=panel;
+$("which").onchange=jump;
+function go(step){if(items.length){$("which").selectedIndex=($("which").selectedIndex+items.length+step)%items.length;jump()}}
+$("previous").onclick=()=>go(-1);$("next").onclick=()=>go(1);
+$("play").onclick=()=>{if(timer)return stop();if(at===row.track.length+14)at=0;$("play").textContent="Pause";timer=setInterval(()=>{at++;draw()},155);draw()};
+$("progress").oninput=()=>{stop();at=Number($("progress").value);draw()};
+$("ask").onclick=()=>{stop();at=row.track.length;draw()};
+$("back").onclick=()=>{stop();at--;draw()};
+$("advance").onclick=()=>{stop();at++;draw()};
+panel();
+</script>
+</body>
+</html>

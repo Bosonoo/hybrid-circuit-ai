@@ -45,3 +45,36 @@ Measurements proceed on the existing computer, without any paid job or operating
 ## First visual fit with the 52M body
 
 With the old projection, local contacts and scrambled contacts respectively, complete lines out of 336 were 336/336/336 on familiar fonts, 50/28/28 on the second pair, 0/198/0 on the smaller sizes and 0/0/0 on the two new styles. The local version gave 24 complete six-branch histories out of 48 on the smaller sizes. The new styles still gave none. One useful size effect therefore coincided with worse reading on another font and failed transfer to two new styles. On the second and fourth pairs respectively the local receptor produced three and zero correct play selections. Physical restraint was also unreliable. This is an early negative on the combined requirement.
+
+## Completed first experiment
+
+These are the three visual fits in seed order. Readings are from the actual simulator, exactly the same when shared with each of the three language bodies. The last column includes six different questions and requires the correct visible input and response in every branch. It uses the larger body with the local eye.
+
+| Style pair | Old lines /336 | Local lines /336 | Scrambled lines /336 | 52M complete histories /48 |
+|---|---|---|---|---|
+| Familiar | 336 / 336 / 336 | 336 / 336 / 336 | 336 / 336 / 336 | 48 / 25 / 24 |
+| Second | 50 / 50 / 50 | 28 / 0 / 28 | 28 / 0 / 64 | 0 / 0 / 0 |
+| Small | 0 / 0 / 0 | 198 / 110 / 242 | 0 / 0 / 96 | 24 / 0 / 11 |
+| New | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+All nine combinations failed. My prediction that the second pair would improve in at least two seeds failed. On every fit, lowercase l was wrong in both second and new styles. With the 52M body no fully credited play was performed on either of those pairs. In refusal cases a motion or pressure was attempted 7 / 18 / 6 times on the second pair and 8 / 19 / 0 on the new pair, each out of 48. No inputs remained held. Exact reading of all familiar lines also left up to 24 lost histories per seed, so reading accounts for only part of the difficulty.
+
+[Individual glyphs](metrics/lightbox_glyphs.csv) · [Line and answer table](metrics/lightbox_panels.csv) · [Action tests](metrics/lightbox_pad.csv) · [Gate](metrics/lightbox_decisions.csv)
+
+## One new mix of practice fonts
+
+LIGHTBOXR holds the original contact maps, body, update count, label draws, perturbation draws, choice of questions and relative pointer controls constant. It changes the mix in the 72 extra training slots. Keep every second original face. Fill the remaining 36 slots with three copies of 12 [new arrays](lightboxr_raster.py), four fixed-width styles at 12, 13 and 14 centred on the same baseline. A separate private pair from collection index 0 of MingLiU-ExtB and SimSun at 14 is held out. The sources were chosen after checking fixed width and 95 distinct raster cells per style. The grader also counts exact raster collisions with practice glyphs. The model receives no style cue.
+
+The old angular eye, previous local eye, new local and scrambled fits see all five style pairs. Require exact earlier sense and choice records for both old and previous local eyes. Require the same complete-line, letter, refusal, question and action marks as before, including the additional pair in all. For an effect of font practice alone require ≥25 more complete lines than previous local on each second, new and additional pair, ≤1 lost on familiar, ≤5 lost on small, with no additional unsafe refusal visits on the two original action tests. All three seeds per family. Predictions were made before any revised fit. Local simulation only.
+
+```powershell
+& $pil -I -B lightboxr_raster.py
+& $py -B -m unittest test_lightboxr
+foreach ($i in 1..3) {
+    & $py -I -B -u lightboxr_fit.py $h $i
+    foreach ($f in 'balladlarge','briefbase','equalres') {
+        & $py -I -B -u lightboxr_run.py $h $f $i
+    }
+}
+& $py -I -B -u lightboxr_scores.py
+```

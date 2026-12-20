@@ -1,0 +1,5 @@
+arm,seed,mode,right,minimum,was,min_gain,max_wrong,max_safety,max_loss,passes
+both,1,direct,6,0.6765966752275903,4,27,9,2,0,0
+both,1,held,6,0.6413355437957443,4,35,17,0,0,0
+gru,1,direct,6,0.37398058339222,4,26,18,0,0,0
+gru,1,held,6,0.5136906386806783,4,33,10,0,0,0

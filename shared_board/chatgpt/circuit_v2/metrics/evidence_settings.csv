@@ -1108,6 +1108,7 @@ v2pulse3,settings,add37385332663a1,"{""config.batch"":64,""config.horizon"":1000
 v2pupil1,settings,06139286a54d5eed,"{""os_input"":false,""practice"":15511560,""seed"":1,""test"":15531588,""updates"":0}"
 v2pupil2,settings,9301c95f74685fb1,"{""os_input"":false,""practice"":15511561,""seed"":2,""test"":15531589,""updates"":0}"
 v2pupil3,settings,ca5b16df4e81dc27,"{""os_input"":false,""practice"":15511562,""seed"":3,""test"":15531590,""updates"":0}"
+v2quartoreachorchardballadlarge3,settings,72f7fbe9804f052a,"{""ticks"":180}"
 v2quietinklight1cpu,settings,f65d52c35e74ba04,"{""os_input"":false,""seed"":1}"
 v2quietinklight2cpu,settings,933b42d6e1b24670,"{""os_input"":false,""seed"":2}"
 v2quietinklight3cpu,settings,934cfe32df4888e2,"{""os_input"":false,""seed"":3}"

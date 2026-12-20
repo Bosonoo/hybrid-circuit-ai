@@ -123,3 +123,17 @@ foreach ($i in 1,2,3) {
 ### First visual retest
 
 [Paired comparisons](metrics/quarto_reach_contrast.csv), [individual motions](metrics/quarto_reach_paths_01.csv) and [screen results](metrics/quarto_reach_screens.csv). SPINDLE 52M seed 1 ran all 384 trials, including 32 earlier trajectories with the same action hashes. On the earlier layouts, of 24 correctly chosen active targets, instantaneous vision completed 14, neutral fill 18 and retained light 24. The respective counts of prohibited presses on eight requests for silence were 4, 6 and 8. This change made the arm more reliable at performing a mistake. On the 96 additional screens it took 84 appropriate actions using either current or retained light. Counting all 128 screens, the change added four newly prohibited attempts. A narrow reach improvement, a safety failure.
+
+## Second seed
+
+[Decision by body and course](metrics/quarto_desk_decisions.csv) • [Story counts](metrics/quarto_desk_stories.csv) • [Actual visits](metrics/quarto_desk_visits.csv) • [Every turn](metrics/quarto_desk_turns.csv)
+
+No qualifying visit in the first two seeds, across the six bodies and courses. In the second 52M seed the earlier lessons gave 1,313, zero, 1,307 and 1,299 words on the four physical drafts. Of 3,919 written words, 3,844 fell inside exact practice matches of eight or more. One draft passed the content and length screen, with 14 mentions of the requested name. Its longest match was 146 words and it failed the source rule. The changed lessons gave 840, 30, 397 and 53 words. Only 118 of 1,320 words were covered, but no draft was long enough. That drop in shared wording does not establish sustained original writing.
+
+A particularly useful failure occurred on both sailor visits of the second large ORCHARD seed. After the user corrected an object, the circuit generated the correct one-word answer, chose Write instead of Chat and typed into the wrong application. After a proposal only, the identical question led to abstention on one visit and Chat on the other. The [PARLOUR registration](LEDGER.md) distinguishes a destination failure caused by prior activity from one in the visible message.
+
+### Completing the cursor comparison
+
+Across 18 fits and courses, the 128 screens per fit share requests and layouts. They are 2,304 presentations, far fewer independent questions. Of these, 616 had an accurate reading, the right intended active choice and ordinary, rotated or shifted labels. All three visual rules shared this eligibility. Current light alone finished 533 of those reaches, neutral filling under the cursor finished 559 and retained light finished 616. Across the whole set, appropriate outcomes rose from 1,864 to 1,884 to 1,954. Prohibited presses rose from 86 to 90 to 100, with 14 newly prohibited contacts under the retention rule compared with the original. No provider charges or real input.
+
+[The 128-screen gate](metrics/quarto_reach_decisions.csv) passed for the second 52M ORCHARD fit and third small SPINDLE fit only. No family-course passes all three seeds. The longer visits above use the original visual rule. Applying retained light to their menus is a separate test. The 616 conditional successes cannot establish safe desktop action.

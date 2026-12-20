@@ -81,3 +81,17 @@ foreach ($i in 1,2,3) {
 }
 & $py -I -B -u ligaturer_scores.py
 ```
+
+## What reducing word-end writes changed
+
+[First revision panels](metrics/ligaturer_panels.csv) • [Counts of writes](metrics/ligaturer_writes.csv) • [Individual decisions](metrics/ligaturer_details_01.csv)
+
+First 52M bare seed, after an interruption from the user. Counts include two questions on each example. “Earlier” writes every end. “Selective” keeps ends after words requiring multiple contacts. The lag comparison applies that decision to the following word. The final control writes only interior connections.
+
+| Name set | Earlier | Selective | Lag | No end writes |
+|---|---:|---:|---:|---:|
+| Original, out of 24 | 6 | 18 | 19 | 21 |
+| Fresh, out of 24 | 2 | 11 | 9 | 13 |
+| Paired new endings, out of 48 | 0 | 7 | 7 | 9 |
+
+The initial contact stayed correct on exactly 21, 17 and 36 questions respectively. The change helped finish names. It supplied no extra evidence for starting a different answer. The selective rule missed the eight-answer prediction and tied lag on the hard pairs. It finished both members of two pairs, against four for no end writes. On the original immediate test it lost one answer, 24 to 23. This is evidence of interference from terminal writes but does not establish that deleting every end is safe. A distinct shorter name may need exactly the end that was omitted. These cases motivated the revision and do not constitute a blind confirmation. Ordinary controls and remaining seeds were still in progress at this panel cutoff.

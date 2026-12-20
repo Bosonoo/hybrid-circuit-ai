@@ -44,3 +44,27 @@ The raw prompts and generated answers stay private. Only the scores, definitions
 ## Initial one-read 52M results
 
 The original name check counts twelve names under two wordings. Seed 1 moved from 4/24 to 9/24 after distraction, seed 2 from 3/24 to 18/24. With new names those scores moved from 2 to 11 and 0 to 8. On seed 2, replacing the learned decision with the correct label moved the latter from 8 to 9. New names after a delayed change were harder. On seed 2 the model had to honour the change in one future and keep the original in another. It got both in one of twelve pairs. Even the supplied gate only got two. In the late decision, which makes two alternatives available before saying which is binding, neither the learned nor the supplied gate got a single fresh pair right in this fit. Do not generalise the original name gain to arbitrary corrections.
+
+## All three primary fits
+
+The same twelve name pairs, phrased two ways, recur between fits. These counts are repeated measurements. Jobs and objects are distinct banks of test items in the evaluation, though the speaker's electrical memory is shared. The result requires complete free generation and stop.
+
+| Task | Seed 1, native → learned | Seed 2 | Seed 3 |
+|---|---|---|---|
+| Original names /24 | 4 → 9 | 3 → 18 | 5 → 24 |
+| Fresh names /24 | 2 → 11 | 0 → 8 | 3 → 14 |
+| Original jobs /24 | 1 → 7 | 9 → 8 | 13 → 13 |
+| Fresh jobs /24 | 0 → 0 | 0 → 1 | 0 → 0 |
+| Original objects /24 | 4 → 5 | 0 → 7 | 7 → 10 |
+| Fresh objects /24 | 0 → 0 | 0 → 0 | 0 → 1 |
+| Original delayed name edits, both futures /12 | 0 → 2 | 0 → 6 | 3 → 9 |
+| Fresh delayed name edits, both /12 | 0 → 2 | 0 → 1 | 3 → 3 |
+| Original late name edits, both /12 | 0 → 1 | 0 → 0 | 0 → 0 |
+| Fresh late name edits, both /12 | 0 → 1 | 0 → 0 | 1 → 2 |
+| Natural conversations, four follow-up answers /48 | 2 → 4 | 1 → 2 | 5 → 7 |
+
+The original delayed proposal was incorrectly adopted 12 / 10 / 0 times, then 0 / 0 / 0. The circuit still applied 11 / 10 / 12 genuine edits, unchanged. The predicted cost in that matched group was wrong. On fresh names there was a cost, going from 8 / 4 / 11 genuine edits to 7 / 4 / 8. One old occupation panel dropped three previously correct answers while gaining two others. Counting only the net score would hide this regression.
+
+For fresh late edits, supplying a perfect commit decision got both future answers right only 1 / 0 / 2 times out of 12, identical totals to the learned switch. The learned decisions themselves were right on both alternatives only 8 / 4 / 5 times. The switch is fallible and a single decision over the whole message is insufficient even with supervision at test. None of the three fits met the narrow rule or the broader test. No job or object claim, and no benefit demonstrated for speaking through a keyboard.
+
+[Recall](metrics/escrow_recall.csv) · [Changes and proposals](metrics/escrow_edits.csv) · [Conversations](metrics/escrow_natural.csv) · [Predeclared decisions](metrics/escrow_decisions.csv)

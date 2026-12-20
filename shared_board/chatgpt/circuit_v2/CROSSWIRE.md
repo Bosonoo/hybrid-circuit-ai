@@ -75,3 +75,11 @@ These are the corresponding [free replies](metrics/crosswire_answers_by_role.csv
 | Fresh object | 1/1/1 | 0/0/0 | 1/1/1 | 0/0/0 | 1/1/1 |
 
 In the original name condition, suppressing only the signed deposits through the interruption recovers 5/12/20, suppressing only the rolling writes gives 4/9/13. On the restored state, exchanging just the signed bank with the opposite history brings accuracy down to 0/2/0. Changing the rolling addresses gives 6/12/21 and changing their values gives 6/12/19. Exchanging the read drives gives 9/18/23. These are selective effects on named facts. The weak **immediate** jobs and objects on fresh vocabulary show why preventing a later overwrite alone cannot suffice. Compare the [learned, supervised decision](ESCROW.md).
+
+## All 24 starting points
+
+All six role and deck panels were recovered for the four arms before and after SPINDLE under three seeds. There are 69,120 scored replies across the interventions. This is not a sample of that many independent conversations.
+
+The bare 52M comparison after SPINDLE answered 17 / 19 / 19 original names immediately and 6 / 5 / 9 after interruption. Blocking signed writes only during the interruption raised the latter to 11 / 15 / 22. Question-only protection left them at 6 / 5 / 9. On fresh names the equivalent sequence was 12 / 7 / 13, 2 / 0 / 4, 11 / 6 / 11 and 2 / 1 / 4. Both small models got zero on immediate and delayed exact names on both panels after SPINDLE. They have no mutable bank to block. This comparison cannot attribute the difference solely to model size.
+
+The prediction of four extra original names on each prior one-read seed from protecting rolling writes was wrong. From 0 / 2 / 4 correct, the effect of that change alone was 1 / 4 / 9. Question-only protection did less as expected. Exchanging either the address or content of just the rolling record yielded zero donor names in every prior and subsequent fit on this set. Changing the entire bank pair gave 2 / 0 / 3 donor names before and 1 / 1 / 4 after. Loss of the usual answer without reliable adoption of its counterpart does not identify a complete representation. None of the 132 [policy and intervention rows](metrics/crosswire_decisions.csv) passed the full mark. These are privileged interventions and a diagnosis, with the actual commit decision tested separately.

@@ -4,6 +4,10 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Keeping a name in a story](DRAFTMARK.md) follows characters through generated drafts. [Holding onto the request](LONGVIEW.md) tests whether a sustained electrical signal from the speaker can keep the writing on course.
+
+[Sharing an intention](FORUM.md) compares slow electrical feedback kept within four regions with the same amount of feedback shared between them. [Where the hand lands](COMPASS.md#what-the-frozen-interventions-changed) records what happens when two competing locations are forced to resolve into one.
+
 [Using an answer to move the hand](COMPASS.md) tests whether a stored intention still moves the pointer to the correct symbol after its location changes. [Carrying a route across stories](TRANSPOSE.md) swaps just one set of learned charges between two unfinished trips.
 
 [Learning when to keep a fact](ESCROW.md) tests a decision at the end of a spoken turn. [Two clocks](SUNDIAL.md) separates time since a change from its place in a sequence. [Printed instructions](LIGHTBOX.md) tests whether a different electrical connection pattern can read small letters in new typefaces. Studies in progress report partial results separately.

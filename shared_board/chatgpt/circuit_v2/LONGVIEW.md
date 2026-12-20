@@ -1,0 +1,69 @@
+# Can a request stay active while the circuit is writing?
+
+[Registration](LEDGER.md) · [Spelling and recall probe](DRAFTMARK.md) · [Previous practice](ORCHARD.md) · [New questions](longview_cases.py) · [One-tick change](longview_cell.py) · [Training](longview_train.py)
+
+The comparison has two versions of the same model. Both store a small distributed summary of what a user says. In one the return signal stays strong during an answer. In the other the return signal fades as the answer grows. Neither can reread a stored request outside the circuit. The old memory, including a rolling record in the largest version, remains available. This experiment uses a direct text port and role markers. It cannot establish a result on screen reading or typing.
+
+## What changed
+
+The starting checkpoints are the ordinary loss endpoints of ORCHARD. Use a matched extra electrical path on each of three bodies with seeds 1, 2 and 3. The two 5M parents are the size comparison. There is no matched 52M GRU.
+
+| Parent | Extra coefficients | New total | Live scalars per session |
+|---|---|---|---|
+| 52M with one additional read | 213,504 | 52,250,656 | 27,939 |
+| Small electrical circuit | 115,200 | 5,099,008 | 3,330 |
+| Small residual GRU | 115,200 | 5,080,576 | 1,794 |
+
+* On the current contact, project the normalized input into 128 currents. Keep a single delay of that projection and a learned elementwise mixing fraction. A learned map from the mixed currents gives a candidate value `c` through tanh and rate `a` through sigmoid.
+* On user text only, the 128 stored values evolve by `z' = (1 − a) z + a c`. On answer text they hold. Both delay and summary are internal numerical state. The history boundary drops the old state. One flag carries speaker identity. The final scalar is the return level. These 258 new values are the same size in both models.
+* At the user marker, charge the return level to one. At each generated text piece multiply by 1 for Steady or by `exp(−1/32)` for Fade. A contact-dependent gate in [0,2] modulates each summary component. Scale by that level and send it through a learned linear projection back into the first layer. The return is silenced on the user side and starts again at the end marker. Only the outgoing projection is zero at initialisation. This structural switch is supplied. There is no label inside the network for protagonist, object or requested length.
+* Changing the constant can change learned weights and later answers. A within-checkpoint intervention additionally tests whether these particular values steer generation. The delay and every other part of the parent keep evolving. No reranking, prompt retry, name substitution, response rewriting or judgement model.
+
+## Data and training
+
+The [source check](longview_audit.py) decodes all nonempty stretches between reserved symbols in the three private courses, including fragments at a file edge. No occurrence of the twelve new **whole names** or 28 full normalised requests was found among 8,409,514 segments across the three seeds. Many examples repeat. This test does not cover every earlier pretraining book or fragments of a name. The case hash is `63f5e2c08376ea80676b8e43fc23b88e9e8b40187d3c35f8c011c419edb83403`.
+
+| Seed | Active lesson array, SHA-256 |
+|---|---|
+| 1 | `461553a97860c256f0a60ece3457e0853287d71f0cac2380013fbbf08b15d11d` |
+| 2 | `337b75ac8ef6c23133a267bb689b5807027cdf879c3c503630360bee4d529985` |
+| 3 | `f5b2d2e1c31f340e98b56ddaabe5e09f07ece6a244aee4e39aa2a14f8ec158b3` |
+
+Use the first 4,096 × 256 positions per stream of the ORCHARD practice with its next-position target. Replace zero-based streams 6 and 7 with the opposed [HINGE](HINGE.md) conversations. This repeats old material. Classes and loss bits are removed before the actor's input. The HINGE supervision weights for answers, important words, short answers, boundaries and stop are retained. Use no competing-token penalty in either arm. Every stream contributes equally after weight normalisation. AdamW with moments .9 and .95, decay .08, warmup 160, 10% terminal rate and global norm clip 1. The inherited peak is .00006 on the large or .00015 on the small, with .0003 on the new path. Stream state survives truncation every 256 pieces. Earlier update, loss and checkpoint settings are in the [trainer](longview_train.py).
+
+## What will count
+
+The new panel contains six pairs. The only difference within each pair is the invented name. Keep sampling noise fixed in the pair and across variants. Use the previously restricted alphabet, temperature .8 and a 4,096-piece limit. For late identity require ≥1,200 words with a real end, the name in the first 100 words and after 900, no twin name, ≤5% this name and ≥90% distinct adjacent four-word spans. Compare case-insensitively and allow a possessive. Only this new measure normalises possessives in the spans. Original story rules remain unchanged. Retain the original controls alongside the new panel. The length criterion alone earns no practical result.
+
+* Benefit requires two more individually successful drafts and one more completed pair than Fade in each seed, no increase in the number of overused names and at most one fewer complete long visit on each existing set. Practical mark on the new set is at least nine of twelve and four of six pairs.
+* Exchange just the 128 stored charges with the opposite name after choosing the 96th piece, before applying its feedback. Compare with erasure and a sham copy. Replies already stopped stay stopped and count in the denominator. Require exact sham replay, four more late donor-only names and at least three fewer intended late names under erasure, in each seed. This is a diagnostic intervention, unavailable to the unaided model.
+* Score the earlier lengths, subject changes, questions, withholding, clarification, reasoning, conversational changes and retention as before. Count the original and extra long tests with the source limits too. A numerical screen cannot judge a story's coherence, personality or literary merit.
+
+## Local startup
+
+The [environment](COMMANDS.md), private alphabet, three original lesson sets and verified ORCHARD parents are prerequisites. Do not use a root containing the outputs of another attempt for the training commands. The [Windows entry point](longview_home.py) uses the earlier cooling and mains checks. It preserves a full, hash-checked checkpoint at 100 then restarts and requires identical updates 101 through 110. At 4,096 the checkpoint also holds the final optimizer and recurrent state. Keep the flat parameter fingerprint without a duplicate model file. The [loader](longview_load.py) checks the parent, lesson, restart and weights. No payment, cloud upload or device control is required.
+
+```powershell
+& $py -B -m unittest test_longview
+& $py -I -B longview_audit.py $h 1 2 3
+foreach ($i in 1,2,3) { & $py -I -B longview_fixture.py $h $i }
+$arm='onceballadlarge'
+$i=1
+$view='fade'
+& $py -I -B -u longview_home.py $h $arm $i $view pre
+& $py -I -B -u longview_home.py $h $arm $i $view fit
+```
+
+Substitute `barebriefbase` and `bareequalres` for the controls. Use `fade` then `steady` in seeds 1 and 3. Reverse their order for seed 2. The preflight is preparatory evidence only.
+
+## Before evaluation
+
+Ten local checks cover the original scores, the two return laws, the time split, causal inputs, gradient flow, masking, name scores, end markers and state replacements. On the first 64 contacts in two of the paired streams, all nine real CPU parents reproduced their original outputs and hidden tensors in both alternatives. At the split after contact 32, the maximum absolute difference over logits was 0.000003815 / 0.000005723 / 0.000003815 on the large variants, zero on both small controls. This is numerical compatibility, with no inference about the subsequent use of those values.
+
+```powershell
+& $py -B -m unittest test_longview_run
+& $py -I -B -u longview_run.py $h $arm $i original
+& $py -I -B -u longview_run.py $h $arm $i $view
+```
+
+The first evaluation command asks the unmodified parent the new name questions and HINGE panels. The existing ORCHARD exam supplies its other reference results. The second command requires the corresponding verified fit. Optional `--portion names`, `talk`, `stories` and `other` select the four parts. The complete command runs all applicable portions. Raw drafts, intervened and unintervened answers and deployment weights stay in the private data root.

@@ -305,6 +305,7 @@
  "v2almanacfitequalres3/across.json": "f7fbdd1358330fe09a715c5b04be28042dc406065a93a08049055510a052c5df",
  "v2almanacfitequalres3/local.json": "64518bc259663ce5c32e60f4c0a1e4168fedbcb546c4164da6d687fb34e08614",
  "v2almanacfitequalres3/settings.json": "b69078a49559213d0aa30e01f1c8cba2a69337c4784087f4c195e3b585eb629d",
+ "v2almanacrfitballadlarge1/settings.json": "d6c68b1f1e89a6fdf38288ab36679ac870b0a5526e0e2134449d1a7b7c67e6a1",
  "v2ar0/probe.json": "b3bb055f665013e713d1d38262abc481482c298386256c23c07df82b4d5bab8e",
  "v2ar97000/probe.json": "324fabf07ab2ed743fbbc3b25ac4b1ea339952e453d210eb07dc68fe40cf9f21",
  "v2arrival1gpu/arrival.json": "ecd2b0072397673382d580af5413bb91ebe5652284addb3e2c7fea65b17e5b9e",
@@ -7988,6 +7989,5 @@
  "v2bookplatebookinputbriefbase1/exam10_0hidden.json": "b5ed3e214e1c79cd51e764a5450e6641d1a86700c40d9eacf6b6e42819eb3d99",
  "v2bookplatebookinputbriefbase1/exam10_0other.json": "4f01052fe51cdff4eb519b1c9fc615c1328c6c1dbd8a80fe7f08cbd54024c939",
  "v2bookplatebookinputbriefbase1/exam10_0own.json": "e1e760548df525b5212f7e3dc65d5e51d64191beabcfd5fcded3e716d7b104d8",
- "v2bookplatebookinputbriefbase1/exam10_1hidden.json": "0405edd315f9d0305e1c78a7a379eee8d4e72ddb509bac1cd4c23d44ad50c9d0",
- "v2bookplatebookinputbriefbase1/exam10_1other.json": "7b8187d5c1f688656d7ba6471fc1d701d1e99f26fad61d92ffbde345aa8afaf8"
+ "v2bookplatebookinputbriefbase1/exam10_1hidden.json": "0405edd315f9d0305e1c78a7a379eee8d4e72ddb509bac1cd4c23d44ad50c9d0"
 }

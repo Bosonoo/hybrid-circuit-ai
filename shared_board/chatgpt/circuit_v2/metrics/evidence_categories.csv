@@ -10,8 +10,8 @@ books,practice counts,numbers,142
 books,question or response panel,digest only,3
 books,text or tokenizer,private,17
 books,training trace,numbers,3
-local,auxiliary record,digest only,80
-local,auxiliary record,numbers,824
+local,auxiliary record,digest only,81
+local,auxiliary record,numbers,838
 local,auxiliary record,same as primary,5
 local,auxiliary record,same as supplemental,81
 local,diagnostic response,numbers,5
@@ -25,7 +25,7 @@ local,question or response panel,same as supplemental,3
 local,simulator trace,digest only,8
 local,simulator trace,numbers,47
 local,simulator trace,same as supplemental,80
-local,training trace,numbers,216
+local,training trace,numbers,217
 pack,reproduction package,digest only,9
 pack,reproduction package,numbers,17
 pack,reproduction package,same as primary,915

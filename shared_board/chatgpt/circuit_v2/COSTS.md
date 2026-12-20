@@ -342,3 +342,7 @@ A new check found the same USD 26.033 posted for the eleven closed V2 rentals. Z
 ### 20 December, 16:52:18 UTC • checked the provider statement
 
 Confirmed all 11 paid V2 workers closed. The charges, including recorded storage and transfers, still sum to USD 26.033. Keep USD 1.077 reserved against billing delays. No paid worker active. The owner’s two older stopped resources were left alone and are excluded. Additional HINGE, SWITCHYARD, ALMANAC, LIGHTBOX, COMPASS, SUNDIAL, CROSSWIRE and ESCROW work on the existing machine adds zero provider cost. Comparisons here do not claim a runtime benefit from less training material.
+
+### 20 December, 17:42:13 UTC • continued local trials
+
+Rechecked the full V2 statement. Eleven closed V2 rentals, USD 26.033 posted and USD 1.077 held in reserve against delayed charges. No active rental. The two prior stopped resources remain excluded and untouched. FORUM, TRUEPOINT, DRAFTMARK and all LONGVIEW work at this cutoff add zero billed rental, disk and transfer charges. The laptop's electricity and labour remain outside the ledger.

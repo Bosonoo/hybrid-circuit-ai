@@ -698,7 +698,7 @@ v2headroom1,settings,4e53844daba91add,"{""n"":128,""origin"":21241107,""os_input
 v2headroom2,settings,3ee70eff97cec3a0,"{""n"":128,""origin"":21241107,""os_input"":false,""seed"":2,""updates"":0}"
 v2headroom3,settings,a65c19d691273f1f,"{""n"":128,""origin"":21241107,""os_input"":false,""seed"":3,""updates"":0}"
 v2hinge3,settings,61c1ddd8839b9487,"{""config.batch"":256,""config.horizon"":400,""config.lr"":0.03,""config.seed"":3,""config.ticks"":1,""os_input"":false,""seed"":3,""steps"":0}"
-v2hingehomerivalbareballadlarge1,settings,b8ab9c31278cc774,"{""attempt"":1,""seed"":1}"
+v2hingehomeplainbarebriefbase1,settings,33b36e487ed2e4bc,"{""attempt"":1,""seed"":1}"
 v2hist,settings,fdf9dbb86c86dc53,"{""os_input"":false,""seed"":1}"
 v2hs2,settings,bee6a4c77700eab0,"{""os_input"":false,""seed"":2}"
 v2hs3,settings,2086e7a837394680,"{""os_input"":false,""seed"":3}"

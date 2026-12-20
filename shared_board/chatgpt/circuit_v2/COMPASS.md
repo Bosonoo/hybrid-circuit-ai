@@ -75,3 +75,26 @@ foreach ($i in 1,2,3) {
 }
 & $py -I -B -u truepoint_scores.py
 ```
+
+## Completed three-seed comparison
+
+Each ordinary panel has 128 pairs on the same layouts across fits. Chase, identity, contact and release all have to succeed in one visit. Rows give scores in seed order. Earlier and trained hand variants share the parent. The training signal for the new pathways is richer than for the old hands.
+
+| Parent and hand | Correct first answer /256 | Complete visits /256 | Complete pairs /128 | Complete visits with question removed after one tick | Worst positive pairs /128 |
+|---|---|---|---|---|---|
+| Regional, unchanged | 139 / 81 / 150 | 0 / 0 / 1 | 0 / 0 / 0 | 0 / 0 / 0 | — |
+| Regional, direct | same | 134 / 18 / 144 | 45 / 1 / 55 | 136 / 26 / 116 | 20 / 0 / 19 |
+| Regional, held | same | 138 / 39 / 149 | 47 / 3 / 57 | 138 / 39 / 149 | 21 / 3 / 20 |
+| GRU, unchanged | 118 / 113 / 73 | 34 / 0 / 0 | 6 / 0 / 0 | 21 / 0 / 0 | — |
+| GRU, direct | same | 107 / 85 / 51 | 36 / 11 / 7 | 112 / 77 / 25 | 16 / 3 / 4 |
+| GRU, held | same | 109 / 109 / 46 | 37 / 21 / 8 | 109 / 109 / 46 | 18 / 7 / 6 |
+
+The predicted binding gain held for the GRU with direct readout. Neither parent with a retained intention passed the combined binding and exchange rule across seeds. Seed 2 of the regional circuit had just 2 eligible pairs for cross-layout transfer on reversed buttons and 5 on the displaced screen. It completed neither member pair as a pair in those two tests. Keeping the initial decision improved aggregate performance when the role glyph disappeared, with a counterexample on the first GRU fit. All new hands stayed still on 256 of 256 quiet scenes. The retained circuit had no flagged pressure or stuck-input failure on the registered safety checks. The retained GRU had two / zero / four. No integrated pass. See [decision rows](metrics/compass_decisions.csv) and [interventions](metrics/compass_swaps.csv).
+
+## What the frozen interventions changed
+
+In the second regional fit, of 81 correct first answers the retained hand chose the correct side 57 times. It made 39 proper contacts, pressed the other button 3 times and pressed in the gap 39 times. Passing the winning side alone gave 57 proper, 24 opposite and zero gap. The predicted improvement and the danger both occurred. Making the identity decisive first gave 61 proper, zero opposite and 20 gap. Using both competitions gave 61 proper, 20 opposite and zero gap. Resolving ambiguity by force can turn a visible miss into an unintended action.
+
+For this same retained circuit, on 139 / 81 / 150 correct identities the learned eye yielded 138 / 39 / 149 proper contacts. Substituting exact glyph templates gave 138 / 67 / 149. Also choosing a decisive side gave 139 / 81 / 150. On the added glyphs those counts were 117 / 93 / 122, then 142 / 106 / 146, then 144 / 118 / 148. **The templates are supplied.** Only the retained regional hand with the templates alone passed the limited intervention criterion, including the two new layouts and error limits. No trained optical path or GRU substitution did. None passed the complete screen. Fixing the glyph reader, making cautious spatial commitments and improving initial recall are separate needs.
+
+[Individual conditions](metrics/truepoint_conditional.csv) · [Full tests](metrics/truepoint_panels.csv) · [Decision](metrics/truepoint_decisions.csv)

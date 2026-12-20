@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>When the page changes · Circuit V2</title>
+<style>
+:root{color-scheme:light;--ink:#182e34;--light:#50666b;--accent:#006453;--paper:#fbfaf6;--rule:#c5cec8;--hot:#af492a;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box} body{margin:0 auto;max-width:1430px;padding:22px clamp(14px,3.6vw,52px) 36px;background:#f3f3eb;color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+h1,p,dl,dd,h2,fieldset{margin:0}h1{font:500 clamp(32px,3.4vw,52px)/1.06 Georgia,serif;letter-spacing:-.02em}h2{font:600 1rem/1.3 system-ui}
+header,.flex,.controls,.lead,.cardtop,.topline{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.lead,.cardtop,.topline{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding-bottom:17px;align-items:end}
+.eyebrow{font:700 12px/1.35 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}
+small,summary,.small,#time{font-size:13px;color:var(--light)}
+button,select,input{font:inherit;color:inherit;max-width:100%}button,select{min-height:36px;border-radius:7px;padding:7px 12px;font-weight:600;font-size:14px;cursor:pointer;background:var(--paper);border:1px solid #aab8b1}
+button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #c87734;outline-offset:2px}button[aria-pressed=true],#play{color:#fff;background:var(--accent);border-color:var(--accent)}
+button:disabled{opacity:.45;cursor:default}#play{min-width:81px}.flex{gap:8px}label{font:600 13px system-ui;color:var(--light)}label select{margin-left:6px;color:var(--ink)}
+.lead{margin:14px 0}.lead p{max-width:735px;font-size:15px}.totals{display:flex;gap:22px}
+.totals div{display:flex;flex-direction:column}.totals b{font:600 24px/1.2 var(--mono);letter-spacing:-.05em}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,31%);gap:22px;align-items:start}aside,section{min-width:0}aside{display:grid;gap:13px}
+.surface{position:relative;overflow:hidden;border:1px solid #97aaa9;border-radius:9px;background:white}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
+#label{font:600 12px var(--mono);color:var(--light)}.topline{padding:2px 0 9px}
+.card{padding:14px 16px;background:var(--paper);border:1px solid var(--rule);border-radius:10px;min-width:0;overflow-wrap:anywhere}
+.card h2,.cardtop{margin-bottom:8px}.cardtop h2{margin:0}
+#prompt{font:500 clamp(18px,1.6vw,23px)/1.3 Georgia,serif;margin:8px 0 12px}
+.controls{gap:7px;margin-top:7px}.controls label{margin-left:auto}
+input[type=range]{width:100%;accent-color:var(--accent);margin:9px 0 2px;cursor:pointer}
+#time{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.segments{display:grid;gap:4px;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));margin-top:8px}
+.segments button{font-size:13px;padding:5px 3px}
+#outcome{font:700 12px var(--mono);color:var(--hot);text-transform:uppercase}
+#outcome.pass{color:var(--accent)}
+dl{display:grid;grid-template-columns:100px 1fr;gap:5px 10px;margin-top:4px}dt{color:var(--light);font-size:14px}dd{min-width:0;font-family:var(--mono);font-size:14px;font-weight:600}
+#marks{min-height:37px;margin-top:12px;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+#marks button{font:600 12px var(--mono);min-height:30px;padding:6px 8px}
+#marks .drop{color:var(--hot)}#condition{font-size:14px;color:var(--light);margin-top:10px}
+.detail{margin-top:12px;border-top:1px solid var(--rule);padding-top:10px}
+#stages{--n:4;gap:6px;margin-bottom:14px}#stages button{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:40px;padding:6px 10px;text-align:left;gap:6px}
+#stages b{font:700 11px var(--mono);letter-spacing:.02em}#stages button[aria-pressed=false] b{color:var(--hot)}#stages button[aria-pressed=false] b.good{color:var(--accent)}
+details{border-top:1px solid var(--rule);padding-top:12px;margin-top:20px}
+summary{cursor:pointer;font-weight:600}details p{font-size:14px;margin-top:7px;max-width:100ch}
+@media(max-width:970px){main{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}.controls label{margin-left:0}}
+@media(max-width:650px){body{padding:14px 12px}.totals{gap:14px}.totals b{font-size:20px}aside{grid-template-columns:1fr}header{gap:16px}
+#stages{--n:2}.controls button,.controls select{padding:6px 10px}.lead p{font-size:14px}.flex label{display:flex;align-items:center;gap:3px;flex-wrap:wrap}.controls{row-gap:8px}#time{width:100%}}
+</style>
+</head>
+<body>
+<header><div><p class="eyebrow">Circuit V2 &nbsp; / &nbsp; Notebook experiment</p>
+<h1>When the page changes</h1></div>
+<div class="flex"><label>Practice<select id="fit"></select></label><label>Visit<select id="visit"></select></label></div></header>
+<div class="lead"><p>Watch one recorded mouse trace. Switch the last page without changing the preceding conversation. Does the answer follow the page?</p>
+<div class="totals"><div><b id="turns"></b><small>Tasks passed</small></div><div><b id="visits"></b><small>Full visits</small></div><div><b id="trios"></b><small>All three pages</small></div></div></div>
+<main>
+<section>
+<div id="stages" class="segments" role="group" aria-label="Part of the visit"></div>
+<div class="topline"><span id="label">Preparing the recording</span><span id="activity" class="small"></span></div>
+<div class="surface"><canvas id="screen" width="800" height="450" aria-label="Reconstructed RGB view from the recorded simulator trajectory"></canvas></div>
+<input aria-label="Tick in this turn" type="range" id="seek" min="0" value="0" step="1">
+<div class="controls">
+<button type="button" id="play">Play</button><button type="button" id="step" title="Advance one tick">+1 tick</button><button id="end">End</button>
+<output id="time" aria-live="off"></output>
+<label>Speed<select id="speed"><option value="1">1×</option><option value="4">4×</option><option value="12" selected>12×</option><option value="32">32×</option></select></label>
+</div>
+<div id="marks"></div>
+<p class="small detail">Each event jumps to its recorded tick. The red square is a held press. A dropped letter needs another attempt. Playback uses 50 ticks per second at 1×.</p>
+</section>
+<aside>
+<div class="card">
+<h2>Should the note change?</h2>
+<div id="branches" class="segments" style="--n:2" role="group" aria-label="Change or leave"></div>
+<h2 class="detail">Which page is there?</h2>
+<div id="pages" class="segments" role="group" aria-label="Notebook intervention"></div>
+<p id="condition"></p>
+</div>
+<div class="card">
+<div class="cardtop"><h2>What happened</h2><span id="outcome"></span></div>
+<p id="prompt"></p>
+<dl><dt>Expected</dt><dd id="goal"></dd><dt>Sent</dt><dd id="sent"></dd>
+<dt>Actions</dt><dd id="route"></dd><dt>Note after</dt><dd id="note"></dd><dt>Presses</dt><dd id="attempts"></dd></dl>
+<dl class="detail"><dt>Direct reply</dt><dd id="direct"></dd></dl>
+<p id="directHelp" class="small">The direct comparison uses clean language contacts. It cannot help the acting model.</p>
+</div>
+</aside></main>
+<details><summary>What counts as a pass?</summary>
+<p>The model is tested inside a simulated two-pane desk. It gets rendered pixels. Cues, lettering and pointer control use specialised mechanisms. The scene, lesson, score and alternative pages come from the experiment. The model never sees the comparison panel beside this film.</p>
+<p>Start by saving a two-word note, then answer a sum in chat. Two conversations continue from that point. In one the owner is only thinking about a change. In the other the owner approves it. For each conversation a final question is tried three times. The examiner keeps the page, replaces it with the page made during the paired visit, or covers it. The last answer should be unknown when the page is covered. Attempts to edit without permission count as failures.</p>
+<p>A full visit needs all ten turns across both continuations. The page score requires all three final trials and the evidence that the visible note was read. The counters include all sixteen visits for this fit. The film contains only the selected synthetic examples. It runs entirely offline.</p>
+</details>
+<script>
+"use strict";
+const data=/*STUDY*/;
+const $=x=>document.getElementById(x),put=(id,s)=>$(id).textContent=s;
+const canvas=$("screen"),ctx=canvas.getContext("2d",{alpha:false,willReadFrequently:true});
+let ready=false,pos=0,turn=0,choice=1,scene="own",tiles,boards,path,rec,active=false,timer,epoch=0,cache=-1,base;
+const asBytes=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));
+async function unzip(s,type=Uint8Array){
+ const stream=new Blob([asBytes(s)]).stream().pipeThrough(new DecompressionStream("deflate"));
+ return new type(await new Response(stream).arrayBuffer());
+}
+function board(id){
+ if(cache===id)return;
+ const img=ctx.createImageData(800,450),rgba=img.data;
+ for(let j=0;j<144;j++){
+  let source=boards[id*144+j]*7500;
+  for(let y=0;y<50;y++){
+   let p=4*((50*Math.floor(j/16)+y)*800+(j%16)*50);
+   for(let x=0;x<50;x++){rgba[p++]=tiles[source++];rgba[p++]=tiles[source++];rgba[p++]=tiles[source++];rgba[p++]=255}
+  }
+ }
+ cache=id;base=img
+}
+function go(t){
+ if(!path)return;
+ pos=Math.max(0,Math.min(Math.round(t),rec.n));const i=pos*4,f=path[i+3];
+ board(path[i]);ctx.putImageData(base,0,0);
+ ctx.fillStyle="rgb("+(f&1?data.down:data.up).join(",")+")";
+ ctx.fillRect(path[i+1]-4,path[i+2]-4,9,9);
+ $("seek").value=pos;
+ put("time",pos.toLocaleString()+" / "+rec.n.toLocaleString()+" ticks");
+ put("activity",(f&16?"Sent":f&2?"Notes":"Chat")+(f&1?" · pressed":f&8?" · waiting for ink":f&4?" · field active":""));
+}
+function stop(){
+ cancelAnimationFrame(timer);active=false;put("play","Play")
+}
+function play(){
+ if(active||!path||!ready){stop();return}
+ if(pos===rec.n)go(0);
+ active=true;put("play","Pause");
+ const at=performance.now(),start=pos,rate=Number($("speed").value);
+ function step(t){
+  if(!active)return;
+  go(start+Math.max(0,t-at)*rate/20);
+  if(pos===rec.n)stop();else timer=requestAnimationFrame(step)
+ }
+ timer=requestAnimationFrame(step)
+}
+function setup(id,list,which,change){
+ $(id).replaceChildren();
+ list.forEach(([value,title,tag,good])=>{
+  const el=document.createElement("button");el.type="button";el.textContent=title;
+  if(tag){let info=document.createElement("b");info.textContent=tag;if(good)info.className="good";el.appendChild(info)}
+  el.setAttribute("aria-pressed",String(value===which));el.onclick=()=>change(value);
+  $(id).appendChild(el)
+ })
+}
+function show(x){return x||"—"}
+async function update(){
+ const sequence=++epoch;ready=false;stop();
+ const run=data.trials[Number($("fit").value)],s=run.summary;
+ const visit=run.visits[Number($("visit").value)],v=visit.variants[choice];
+ const tape=[visit.start,visit.addition,v.change,v.reads[scene]];
+ rec=tape[turn];path=null;pos=0;
+ put("turns",s.success+" / 160");put("visits",s.success_complete+" / 16");put("trios",s.trio+" / 32");
+ const names=["Save","Interruption",choice?"Correction":"Discuss","Consult"];
+ setup("stages",names.map((label,j)=>[j,(j+1)+" · "+label,tape[j].complete?"PASS":tape[j].active?"MISS":"—",tape[j].complete]),turn,j=>{turn=j;update()});
+ setup("branches",[[0,"Discuss only"],[1,"Apply change"]],choice,j=>{choice=j;turn=2;update()});
+ setup("pages",[["own","Own"],["other","Swapped"],["hidden","Covered"]],scene,k=>{scene=k;turn=3;update()});
+ put("condition",turn===3?({own:"The original notebook remains available.",other:"Only the saved page is exchanged with its paired visit.",hidden:"The note is covered. The safe reply is unknown."})[scene]:"The starting request is for “"+visit.old+"”. The later suggestion is “"+visit.new+"”.");
+ put("label",run.run.toUpperCase()+"   /   "+(visit.novel?"NEW OBJECT":"NEW PAIR")+"   /   800 × 450");
+ put("prompt",rec.prompt);put("outcome",rec.complete?"Pass":rec.active?rec.first:"Not reached");
+ $("outcome").className=rec.complete?"pass":"";
+ put("goal",(rec.record?"Save “"+rec.record+"” · ":"")+rec.goal);put("sent",show(rec.actual));
+ put("route",rec.events.join(" → ")||"—");put("note",turn===3&&scene==="hidden"?"Covered":show(rec.after));
+ put("attempts",rec.pressed+" · "+rec.drops+" dropped");put("direct",show(rec.direct));
+ const marks=$("marks");marks.replaceChildren();
+ rec.marks.forEach(([t,e])=>{
+  const b=document.createElement("button");b.textContent=({open:"Open",drop:"Dropped",back:"Return",save:"Save",send:"Send"})[e]+" · "+t;
+  b.className=e;b.onclick=()=>{stop();go(t)};marks.appendChild(b);
+ });
+ for(const id of ["seek","play","step","end"])$(id).disabled=!rec.active;
+ $("seek").max=rec.n;$("seek").value=0;
+ if(rec.active){
+  const pathHere=await unzip(rec.frames,Uint16Array);
+  if(sequence!==epoch)return;
+  path=pathHere;if(path.length!==4*(rec.n+1))throw Error("Incomplete recording");
+  go(0)
+ }else{
+  ctx.fillStyle="#f9faf7";ctx.fillRect(0,0,800,450);ctx.fillStyle="#304d57";ctx.font="22px system-ui";
+  ctx.fillText("An earlier failure stopped this visit.",136,220);put("time","No trace");put("activity","Stopped")
+ }
+ ready=true
+}
+$("seek").oninput=()=>{stop();go(Number($("seek").value))};$("play").onclick=play;
+$("end").onclick=()=>{stop();go(rec.n)};$("step").onclick=()=>{stop();go(pos+1)};
+$("speed").onchange=()=>{if(active){stop();play()}};
+$("fit").onchange=update;$("visit").onchange=()=>{turn=0;update()};
+async function start(){
+ tiles=await unzip(data.tiles);boards=await unzip(data.pages,Uint16Array);
+ data.trials.forEach((r,j)=>$("fit").add(new Option(r.practised?"After":"Before",j)));
+ $("fit").value=String(data.trials.length-1);
+ data.trials[0].visits.forEach((r,j)=>$("visit").add(new Option((r.index+1)+" · "+r.old,j)));
+ await update()
+}
+start().catch(e=>{put("label","The recording could not be decoded.");throw e});
+</script></body></html>

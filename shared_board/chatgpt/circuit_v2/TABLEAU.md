@@ -75,3 +75,26 @@ foreach ($i in 1..3) {
 ```
 
 [Panels](metrics/tableaur_panels.csv) and [groups](metrics/tableaur_groups.csv) distinguish old from new. A partial group does not qualify. The optional [offline viewer](tableau_reader.py) reconstructs selected original-deck observations and actions in a fresh private file. [NICKNAME](NICKNAME.md) studies a separate explicit correction mechanism on the paired fits. It does not repair this score.
+
+## Final controlled readout results
+
+All 18 [revision fits](metrics/tableaur_fits.csv) and the 36 old and new [evaluations](metrics/tableaur_decisions.csv) finished. Each cell reports correct answers out of 180 on reversed visual roles in seed order. A group needs all 15 trials. The [group summaries](metrics/tableaur_groups.csv) aggregate 864 groups across both decks and both conditions.
+
+| Treatment | Original roles reversed | Fresh roles reversed | Perfect fresh groups out of 12 |
+|---|---|---|---|
+| PD4, answers alone | 74, 88, 94 | 69, 72, 79 | 0, 0, 0 |
+| PD4, correct pairs | 131, 180, 180 | 136, 180, 180 | 0, 12, 12 |
+| PD4, rotated pairs | 89, 51, 67 | 92, 42, 58 | 0, 0, 0 |
+| GP4, answers alone | 91, 47, 89 | 84, 36, 74 | 1, 0, 0 |
+| GP4, correct pairs | 147, 136, 180 | 153, 123, 180 | 2, 0, 12 |
+| GP4, rotated pairs | 84, 0, 48 | 80, 0, 44 | 0, 0, 0 |
+
+Teaching which printed name went with which image improved perfect fresh groups by 8 per fit over either control for the circuit and 4.33 over answers alone and 4.67 over rotated for the GRU. Both beat the two-group prediction. The teaching signal supplies correct associations during training. Circuit seed 1 and GRU seeds 1 and 2 still missed promotion. Neither family qualifies. The predictions of at least one miss and no consistent circuit advantage were right.
+
+All 12,960 simulated physical proposals were delivered faithfully across the two conditions, decks, model families and variants. Each of 6,480 deliberately dropped presses had a retry. There were zero wrong writes on these trials. The same motions and glyphs recur across models, so these are scored opportunities, with far fewer independent new scenes. The first failure on the fresh reversal task was choosing the person. [Panel breakdown](metrics/tableaur_panels.csv) and [teaching effect](metrics/tableaur_effects.csv).
+
+A second [private replay builder](tableaur_reader.py) takes the independent deck and checks each action against the saved execution. Select the seed explicitly. It also shows wrong answers, displaced name lessons and the two GRU comparisons. The original viewer remains available.
+
+```powershell
+& $py -I -B tableaur_reader.py $h moon_new2 free rotated grufree grupair paired --seed 2
+```

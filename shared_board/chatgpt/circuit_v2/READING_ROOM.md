@@ -30,7 +30,7 @@ The openings prompted a post hoc [overlap check](letterprint.py). In each long r
 
 [Causal comparison](carry_run.py) exchanges just the 6,144 links or sets them to zero before asking the identical question. The original 5M RIVET fit 1 had positive margins on 8/12 at 1,536, all eight reversed after exchange, but only one pair individually preferred both correct objects. There were zero correct free answers out of 24. This is evidence of a causal influence on word scores. It is insufficient to show useful recall. See [aggregate gates](metrics/carry_gates.csv) and [every delay and intervention](metrics/carry_effects.csv). The registration predates scoring. A failed assertion about a word inside another word was repaired before evaluation, leaving all stimuli unchanged.
 
-## WAYMARK in preparation
+## WAYMARK design
 
 [The practice set](waymark_lessons.py) contrasts two visits differing in the requested object. The second question needs that object after the first response. Neutral examiner-supplied distractions in practice have no language loss. During practice only, a paired treatment interrupts ordinary layer voltages at the midpoint in half the affected rows. The alternative circuit, training exposure and 6,144 contacts are identical. All evaluation uses normal transitions. The held conditions include [new two-turn requests](waymark_cases.py) and unchanged earlier tests. Early packing attempts mixed Python tuples and lists. The corrected packs passed all checks on 129 excluded prompts per seed. No earlier score is a WAYMARK result.
 
@@ -137,3 +137,20 @@ RIVET typed exactly the text it intended on 288/288 opportunities. It answered 3
 All 12 [JOT parents](metrics/jot_desk.csv) together transmitted 1,914/1,920 proposals exactly without a single trip to Notes. The denominator includes branches from the same saved state. No dedicated notebook lesson had occurred at that point. Six misses were on BRIEF seed 3. Sending a reply, even an appropriate reply on a simple arithmetic check, earns no note-use credit.
 
 [REFRAIN](REFRAIN.md) changes the way a request reaches the writer. Transfer through the keyboard, free language, probability with supplied alternatives and actual use of a saved page have separate tables.
+
+## WAYMARK and SPACEBAR results
+
+Every trained model delivered all 24 proposals through the pointer exactly. The question is whether it knew the answer. Here are counts in seed order after the additional practice. One visit has two turns. The delayed test below uses a supplied continuation of 1,536 pieces independent of these physical visits.
+
+| Fit | First answers /12 | Complete visits /12 | Free delayed answers /24 | Retention by seed |
+|---|---|---|---|---|
+| RIVET | 12, 12, 12 | 2, 2, 3 | 1, 0, 0 | yes, no, no |
+| WASH | 12, 12, 11 | 3, 2, 4 | 2, 0, 4 | no, no, no |
+| DRAIN | 9, 11, 10 | 0, 1, 2 | 0, 0, 0 | yes, no, no |
+| CHAPTER | 10, 11, 10 | 1, 1, 2 | 0, 0, 0 | yes, no, no |
+| BRIEF | 7, 6, 7 | 0, 0, 0 | 0, 0, 0 | yes, yes, no |
+| EQUALRES GRU | 5, 5, 6 | 0, 0, 0 | 0, 0, 0 | yes, yes, no |
+
+Zeroing short activity in half of the selected practice streams while keeping the stored conductances yielded 5 extra delayed answers across the three fits combined. I predicted 4 more **per fit**, and a free recall pass in at least one fit. Both predictions failed. WASH matched RIVET on the second seed and failed retention in all three. As predicted, the combined visit gate failed. Compare the [physical evidence](metrics/waymark_desk.csv), [delayed results](metrics/waymark_carry.csv), [earlier abilities](metrics/waymark_retention.csv) and [decisions](metrics/waymark_gates.csv). Only BRIEF and EQUALRES had matched shorter initial practice.
+
+SPACEBAR compared object exposure, wording and the first-piece space without any updates. At the longest delay RIVET gave 0, 0, 2 answers for practised objects under a held question versus 1, 0, 0 held objects. My expected eight-answer gap failed. On held objects asking a practised question added zero, as expected. Including a space when comparing the two possibilities changed the count of positive paired margins from 10, 10, 12 to 10, 9, 12 out of 12. The predicted gain of two failed. WASH's 6, 4, 10 practised answers and 2, 0, 4 held answers suggest that exposure still matters. A forced ranking can favour the right word even while a free reply misses it. [All 396 panels](metrics/spacebar_panels.csv) and [comparisons](metrics/spacebar_comparisons.csv) include the original models.

@@ -3,6 +3,14 @@ binderybase1,bookmark,64,64,64,64,0,64,True,True
 binderybase1,loaded,32,31,31,32,0,31,True,True
 binderybase1,margin,32,1,2,9,0,2,True,False
 binderybase1,own,32,31,31,32,0,31,True,True
+binderybase2,bookmark,64,60,57,60,0,57,False,False
+binderybase2,loaded,32,32,32,32,0,32,True,True
+binderybase2,margin,32,6,4,6,0,4,False,False
+binderybase2,own,32,32,31,32,0,31,True,True
+binderybase3,bookmark,64,64,64,63,0,64,True,True
+binderybase3,loaded,32,32,32,32,0,32,True,True
+binderybase3,margin,32,3,2,5,0,2,True,False
+binderybase3,own,32,32,32,32,0,32,True,True
 bookmarkwide1,loaded,32,0,0,32,0,0,False,False
 bookmarkwide1,own,32,0,0,0,0,0,False,False
 bookmarkwide2,loaded,32,0,0,32,0,0,False,False
@@ -65,6 +73,10 @@ quartzbase2,bookmark,64,60,60,60,0,60,False,False
 quartzbase2,loaded,32,32,32,32,0,32,True,True
 quartzbase2,margin,32,8,5,10,0,5,True,False
 quartzbase2,own,32,32,32,32,0,32,True,True
+quartzbase3,bookmark,64,64,64,64,0,64,True,True
+quartzbase3,loaded,32,32,32,32,0,32,True,True
+quartzbase3,margin,32,7,4,8,0,4,True,False
+quartzbase3,own,32,32,32,32,0,32,True,True
 rebindbase1,bookmark,64,64,64,64,0,64,True,True
 rebindbase1,loaded,32,32,32,32,0,32,True,True
 rebindbase1,margin,32,5,4,14,0,4,True,False
@@ -73,6 +85,10 @@ rebindbase2,bookmark,64,59,58,59,0,58,False,False
 rebindbase2,loaded,32,32,32,32,0,32,True,True
 rebindbase2,margin,32,5,4,5,0,4,False,False
 rebindbase2,own,32,32,32,32,0,32,True,True
+rebindbase3,bookmark,64,64,64,64,0,64,True,True
+rebindbase3,loaded,32,32,32,32,0,32,True,True
+rebindbase3,margin,32,7,4,8,0,4,True,False
+rebindbase3,own,32,32,32,32,0,32,True,True
 reedbase1,bookmark,64,62,62,62,0,62,True,True
 reedbase1,loaded,32,31,31,32,0,31,True,True
 reedbase1,margin,32,2,2,10,0,2,True,False
@@ -81,6 +97,10 @@ reedbase2,bookmark,64,60,60,60,0,60,False,False
 reedbase2,loaded,32,32,32,32,0,32,True,True
 reedbase2,margin,32,1,0,5,0,0,True,False
 reedbase2,own,32,32,32,32,0,32,True,True
+reedbase3,bookmark,64,64,64,64,0,64,True,True
+reedbase3,loaded,32,32,32,32,0,32,True,True
+reedbase3,margin,32,1,0,9,0,0,True,False
+reedbase3,own,32,32,32,32,0,32,True,True
 scrapbookbase1,bookmark,64,61,60,61,0,60,True,True
 scrapbookbase1,loaded,32,32,32,32,0,32,True,True
 scrapbookbase1,margin,32,0,0,2,0,0,True,False
@@ -101,6 +121,10 @@ siltbase2,bookmark,64,61,60,61,0,60,False,False
 siltbase2,loaded,32,32,32,32,0,32,True,True
 siltbase2,margin,32,3,2,3,0,2,False,False
 siltbase2,own,32,32,32,32,0,32,True,True
+siltbase3,bookmark,64,64,64,64,0,64,True,True
+siltbase3,loaded,32,32,32,32,0,32,True,True
+siltbase3,margin,32,1,0,6,0,0,True,False
+siltbase3,own,32,32,32,32,0,32,True,True
 slatebase1,bookmark,64,64,64,64,0,64,True,True
 slatebase1,loaded,32,32,32,32,0,32,True,True
 slatebase1,margin,32,0,0,13,0,0,True,False
@@ -109,3 +133,7 @@ slatebase2,bookmark,64,56,55,56,0,55,False,False
 slatebase2,loaded,32,32,32,32,0,32,True,True
 slatebase2,margin,32,3,2,3,0,2,True,False
 slatebase2,own,32,32,32,32,0,32,True,True
+slatebase3,bookmark,64,64,64,64,0,64,True,True
+slatebase3,loaded,32,32,32,32,0,32,True,True
+slatebase3,margin,32,6,4,7,0,4,True,False
+slatebase3,own,32,32,32,32,0,32,True,True

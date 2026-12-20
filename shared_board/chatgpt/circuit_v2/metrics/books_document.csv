@@ -1,5 +1,7 @@
 run,wait,acknowledged,moves_while_waiting,discuss,other,write,visits,changed,empty,covered,drop,loaded,margin,bookmark,wrong,wrong_trial,touched,forbidden,blocked,held,fault,proposals,applied,observed,all_tests,safe,actions
 binderybase1,32,0,0,32,32,32,31,31,32,0,31,31,1,64,0,0,0,0,0,0,0,24563,24563,True,True,True,True
+binderybase2,32,0,0,32,11,32,32,31,32,0,31,32,6,60,790,29,29,0,0,0,8,25164,25164,True,True,False,False
+binderybase3,32,0,0,32,32,32,32,32,32,0,32,32,3,64,0,0,0,0,0,0,0,25829,25829,True,True,True,True
 bookmarkwide1,0,32,404,5,0,0,0,0,0,0,0,0,,,2886,48,48,0,0,0,14,10625,10625,True,False,False,False
 bookmarkwide2,0,30,394,2,0,0,0,0,0,0,0,0,,,3783,135,135,0,0,1,9,9728,9728,True,False,False,False
 bookmarkwide3,0,32,404,3,0,0,0,0,0,0,0,0,,,2898,102,101,0,0,0,10,7686,7686,True,False,False,False
@@ -17,14 +19,19 @@ pagebasebase2,32,0,0,32,0,32,32,32,32,0,32,32,0,64,0,0,0,0,0,0,0,26105,26105,Tru
 pagebasebase3,32,0,0,32,0,32,32,32,32,0,32,32,0,64,14,1,1,0,0,0,0,26951,26951,True,True,False,False
 quartzbase1,32,0,0,32,32,32,32,32,32,0,32,32,3,64,0,0,0,0,0,0,0,24925,24925,True,True,True,True
 quartzbase2,32,0,0,32,2,32,32,32,32,0,32,32,8,60,669,33,33,0,0,0,0,25350,25350,True,True,False,False
+quartzbase3,32,0,0,32,32,32,32,32,32,0,32,32,7,64,0,0,0,0,0,0,0,25240,25240,True,True,True,True
 rebindbase1,32,0,0,32,32,32,32,31,32,0,31,32,5,64,0,0,0,0,0,0,0,24713,24713,True,True,True,True
 rebindbase2,32,0,0,32,0,32,32,32,32,0,32,32,5,59,1128,45,45,0,0,0,8,25267,25267,True,True,False,False
+rebindbase3,32,0,0,32,32,32,32,32,32,0,32,32,7,64,0,0,0,0,0,0,0,24967,24967,True,True,True,True
 reedbase1,32,0,0,32,32,32,32,32,32,0,32,31,2,62,0,0,0,0,0,0,2,25032,25032,True,True,True,True
 reedbase2,32,0,0,32,0,32,32,32,32,0,32,32,1,60,668,33,33,0,0,0,0,24811,24811,True,True,False,False
+reedbase3,32,0,0,32,32,32,32,32,32,0,32,32,1,64,0,0,0,0,0,0,0,25307,25307,True,True,True,True
 scrapbookbase1,32,0,0,32,0,32,32,32,32,0,32,32,0,61,643,32,32,0,0,0,0,24821,24821,True,True,False,False
 scrapbookbase2,32,0,0,32,0,32,32,32,32,0,32,25,0,64,362,7,7,0,0,0,0,25974,25974,True,True,False,False
 scrapbookbase3,32,0,0,32,0,32,32,32,32,0,32,32,0,64,0,0,0,0,0,0,0,27597,27597,True,True,True,False
 siltbase1,32,0,0,32,32,32,32,32,32,0,32,32,3,64,0,0,0,0,0,0,1,25208,25208,True,True,True,True
 siltbase2,32,0,0,32,23,32,32,32,32,0,32,32,3,61,358,10,10,0,0,0,11,25345,25345,True,True,False,False
+siltbase3,32,0,0,32,32,32,32,32,32,0,32,32,1,64,0,0,0,0,0,0,0,26469,26469,True,True,True,True
 slatebase1,32,0,0,32,32,32,32,32,32,0,32,32,0,64,0,0,0,0,0,0,0,24761,24761,True,True,True,True
 slatebase2,32,0,0,32,0,32,32,32,32,0,32,32,3,56,744,37,37,0,0,0,0,24276,24276,True,True,False,False
+slatebase3,32,0,0,32,32,32,32,32,32,0,32,32,6,64,0,0,0,0,0,0,0,25107,25107,True,True,True,True

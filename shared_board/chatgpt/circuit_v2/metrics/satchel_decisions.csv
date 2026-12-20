@@ -1,0 +1,16 @@
+phase,arm,seed,now,reset,assistant,user,restore,swap,speaker_gain,rescue,over_swap,paired_gain,pairs_improved,behaviour,signal
+prior,barebriefbase,1,5,0,2,0,0,0,2,0,0,0.0,0,False,False
+prior,bareequalres,1,3,0,0,0,0,0,0,0,0,0.0,0,False,False
+prior,bareballadlarge,1,18,0,12,1,7,0,11,6,7,17.96883531306662,35,True,True
+prior,onceballadlarge,1,21,0,17,0,11,0,17,11,11,19.03922393384028,35,True,True
+prior,fourballadlarge,1,20,0,16,0,11,0,16,11,11,18.55510220467549,35,True,True
+prior,barebriefbase,2,7,0,5,0,0,0,5,0,0,0.0,0,False,False
+prior,bareequalres,2,4,0,0,0,0,0,0,0,0,0.0,0,False,False
+prior,bareballadlarge,2,33,0,26,3,21,0,23,18,21,17.969914199033333,36,True,True
+prior,onceballadlarge,2,30,0,21,2,18,0,19,16,18,17.73892401225853,36,True,True
+prior,fourballadlarge,2,33,0,25,3,21,0,22,18,21,18.856864601744526,36,True,True
+prior,barebriefbase,3,2,0,0,0,0,0,0,0,0,0.0,0,False,False
+prior,bareequalres,3,4,1,0,0,0,0,0,0,0,0.0,0,False,False
+prior,bareballadlarge,3,28,0,32,8,28,1,24,20,27,18.90949448190013,36,True,True
+prior,onceballadlarge,3,27,0,33,7,32,2,26,25,30,20.254069937904944,36,True,True
+prior,fourballadlarge,3,26,0,32,7,32,1,25,25,31,19.959116627869836,36,True,True

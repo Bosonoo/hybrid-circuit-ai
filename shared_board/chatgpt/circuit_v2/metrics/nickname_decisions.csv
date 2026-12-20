@@ -6,3 +6,14 @@ gp41r1,1,GP4,1,12,False
 pd41r16,1,PD4,16,24,True
 gp41r16,1,GP4,16,24,True
 pd42r4,2,PD4,4,22,True
+gp42r4,2,GP4,4,20,False
+pd42r1,2,PD4,1,12,False
+gp42r1,2,GP4,1,12,False
+pd42r16,2,PD4,16,24,True
+gp42r16,2,GP4,16,23,True
+pd43r4,3,PD4,4,22,True
+gp43r4,3,GP4,4,21,False
+pd43r1,3,PD4,1,12,False
+gp43r1,3,GP4,1,12,False
+pd43r16,3,PD4,16,24,True
+gp43r16,3,GP4,16,24,True

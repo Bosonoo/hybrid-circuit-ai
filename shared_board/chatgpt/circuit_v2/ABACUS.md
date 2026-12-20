@@ -31,3 +31,20 @@ foreach ($i in 1..3) {
 & $py -I -B abacus_scores.py
 & $py -B -m unittest test_abacus
 ```
+
+### All 24 conditions completed
+
+Each cell gives correct out of 120 in seed order. A number repeated in multiple rows or seeds is the same block. The per-task and paired tables retain all twelve questions per block, including subtraction, reversed operands, the second person and the return to a wait.
+
+| Family | Familiar | Reworded | First number 13–24 | Both 31–99 | Choose first person | Copy second number |
+|---|---|---|---|---|---|---|
+| 5M parent | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 |
+| 5M after | 115/119/96 | 23/17/38 | 0/0/0 | 0/0/0 | 3/14/9 | 0/4/0 |
+| GRU parent | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 |
+| GRU after | 93/91/82 | 7/22/6 | 1/0/1 | 0/0/0 | 3/9/3 | 0/0/0 |
+| 52M parent | 22/12/20 | 29/16/36 | 11/11/18 | 0/0/0 | 5/1/3 | 0/0/0 |
+| 52M bare | 120/117/120 | 60/74/89 | 2/5/7 | 0/0/0 | 16/16/14 | 1/0/1 |
+| 52M one read | 120/117/120 | 65/75/90 | 3/6/7 | 0/0/0 | 15/14/15 | 0/0/0 |
+| 52M four reads | 120/117/120 | 62/73/90 | 3/6/5 | 0/0/0 | 16/14/15 | 1/0/0 |
+
+No fit passed even the narrow rule. The bare 52M series moved from 54 to 357 across the 360 familiar trials and from 81 to 223 on rewordings. Its first-number 13–24 score fell from 40 to 14. All 120 ordered familiar pairs were detected in every added practice set, even though none of the exact regular or rephrased prompts appeared in the exposure scan. For the 13–24 group the audit found 50/56/53 pairs in seed order. For both numbers 31–99 it found none. All 24 conditions failed on every far addition. This supports a learned narrow skill. It gives no evidence of an addition method that works on larger operands. [SPINDLE](SPINDLE.md) changes the course and holds out specific operand pairs in its new user turns.

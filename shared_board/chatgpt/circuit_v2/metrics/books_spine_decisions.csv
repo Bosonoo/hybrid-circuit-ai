@@ -1,2 +1,7 @@
 run,control,seed,mixed,unfamiliar,scope,subject_pairs,long_both,paired,full_pairs,old_added,new_added,risk_added,north_hazard_added,promise_added,premature_added,same,retain,improved,passed,decision
-spinewide1,glintwide1,1,80,7,20,1,0,0,0,0,0,0,0,0,0,False,True,False,False,pending
+spinewide1,fleckwide1,1,-25,-47,-25,-3,0,0,0,0,0,0,0,0,0,False,False,False,False,failed
+spinewide1,glintwide1,1,80,7,20,1,0,0,0,0,0,0,0,0,0,False,True,False,False,failed
+spinewide2,fleckwide2,2,-64,-7,-13,-1,0,1,0,0,0,0,0,0,0,False,False,False,False,failed
+spinewide2,glintwide2,2,68,30,12,0,1,2,0,0,0,0,0,0,0,False,True,False,False,failed
+spinewide3,fleckwide3,3,-21,-34,-23,-1,2,4,0,0,4,0,0,0,0,False,False,False,False,failed
+spinewide3,glintwide3,3,-7,-10,-27,2,-1,2,0,0,4,0,0,0,0,False,False,False,False,failed

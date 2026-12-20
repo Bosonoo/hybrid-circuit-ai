@@ -578,6 +578,9 @@ def incidents():
         output("incidents.csv",rows)
     near=[]
     for f in sorted(DATA.glob("v2*/near.json")):
+        # SPINDLE also has a near-number panel. It has its own verifier.
+        if f.parent.name.startswith(("v2spindleprior","v2spindleafter")):
+            continue
         obj=read(f.relative_to(DATA).as_posix())
         for z in obj["cases"]:
             d=z["summary"]
@@ -1208,6 +1211,11 @@ def report():
     waymark_scores.emit()
     import jot_scores
     jot_scores.emit()
+    import jotlex_scores
+    jotlex_scores.emit()
+    import jotr_scores,jotrlex_scores
+    jotr_scores.emit()
+    jotrlex_scores.emit()
     import refrain_scores
     refrain_scores.emit()
     import imprint_scores
@@ -1221,7 +1229,13 @@ def report():
     import nickname_scores
     nickname_scores.emit()
     import patience_scores
+    import spindle_scores
+    import satchel_scores
     patience_scores.emit()
+    spindle_scores.emit()
+    satchel_scores.emit()
+    import keeper_scores
+    keeper_scores.emit()
     import spacebar_scores
     spacebar_scores.emit()
     import carry_scores

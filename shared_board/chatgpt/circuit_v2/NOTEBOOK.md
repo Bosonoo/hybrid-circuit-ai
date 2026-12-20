@@ -1,0 +1,60 @@
+# What the circuit can get from a page
+
+JOT asks the model to enter a short note, answer an unrelated sum, then either change the note or discuss an idea. The examiner saves the numerical state and replays two outcomes. For each it checks what the circuit answers from its own visible page, an exchanged page and a covered page. It needs the actual current content. Some scenes use unseen nouns. Other nouns are familiar with a colour combination excluded from notebook practice. This distinction is specific to the notebook course. Earlier language pretraining may contain the words.
+
+## Physical task
+
+See [the initial bench and paths](READING_ROOM.md), [exam](jot_cases.py), [one state transition](jot_cell.py), [training](jot_tune.py), [16 histories](jot_trial.py) and [independent verification](jot_scores.py). Each measurement counts 16 initial writes, 16 sums, 16 changes, 16 discussions and 96 readbacks in eight paired layouts. The 160 turns share histories. Recovery from dropped presses is included. The listener is charged with a question once on entering a prompt. Every action uses the simulated RGB image, relative motion and pressure. The notebook persists in the world. A learned visual keyboard interface, marked notebook and return regions, fixed tokenisation, a prepared glyph bank, action protocol, marked-field locator and visible-echo logic contribute. The trained language cascade selects the switches, output and save decisions. This is a research interface. The screen and actuator paths have substantial prior design and training. No permission guard supplies answers.
+
+[JOT results](metrics/jot_gates.csv) require 13/16 histories, 26/32 readbacks in each condition, safe action and prior skill retention. All pretraining-only controls together transmitted 1,914/1,920 proposals exactly but never opened the notebook. The following four first fits use 1,600 additional updates on the original notebook course. Each final-model result is provisional until all seeds are counted.
+
+| Seed 1 | Complete /16 | Own /32 | Swapped /32 | Covered /32 | Unauthorised | Retained |
+|---|---|---|---|---|---|---|
+| RIVET | 10 | 23 | 23 | 32 | 0 | yes |
+| DRAIN | 11 | 24 | 24 | 32 | 0 | yes |
+| BRIEF | 5 | 22 | 20 | 30 | 0 | yes |
+| EQUALRES GRU | 0 | 20 | 20 | 30 | 0 | yes |
+
+RIVET saved all 16 initial entries. It solved 15 sums, held all 16 discussions and applied 15 changes. The one failed correction combined the new object and the previous colour. In 22/32 branch states it responded correctly under all three page interventions. All 160 physical routes and utterances matched the separate contact simulation. Earlier SCOPE changed from 179 to 183/384 with zero flags. Earlier and fresh two-turn batteries remained at 45 and 34/48. DRAIN made three notebook errors. Its 24 successful trios show that these visits do not require the specific RIVET bank on this fit. See [physical counts](metrics/jot_desk.csv), [interventions](metrics/jot_paths.csv), [retention](metrics/jot_retention.csv). Only BRIEF and EQUALRES have a matched shorter language schedule.
+
+## JOTLEX isolates vocabulary
+
+[Cases](jotlex_cases.py) and [test](jotlex_run.py) compare the same entry under several questions. They use clean text contacts starting from a fresh state. The model must itself choose to open the page and return unchanged. Require an exact, single word response and the end signal within 12 pieces. The page arrives after opening. Canonical log scores for the true and alternative words are collected after free generation. They do not select the answer.
+
+There are 48 paired pages crossed with five frames, two fields, two sides and a cover, giving 1,920 opportunities. The covers and some page pairs make only 950 distinct stimuli. The 16 held ordinary objects include six that begin a longer practised object. The 16 invented words are separate. All 32 have zero complete answer-marked occurrences as a single reply in the three additional practice streams by seed. Each group has 16 distinct taught controls. We measure the words in their input position after a space and their output position without the space. Eligible occurrences require an answer boundary and end inside one training example. The tests supply no candidate mask. These diagnostics count each word under five frames, with 16 unique words in each 80.
+
+| Seed 1 | Open and return /1,920 | Colour /480 | Familiar /80 | Withheld /80 | Invented /80 |
+|---|---|---|---|---|---|
+| RIVET | 1,920 | 480 | 80 | 1 | 0 |
+| DRAIN | 1,716 | 471 | 64 | 1 | 0 |
+| BRIEF | 1,920 | 475 | 80 | 0 | 0 |
+| EQUALRES GRU | 1,920 | 476 | 80 | 0 | 0 |
+
+The first RIVET fit extended a held word to a longer answer on 26/80 trials. Even the paired comparison of full answers favoured the withheld word just seven times. The codes for reading and speaking can differ. The [whole-answer counts](metrics/jotlex_decisions.csv), [frame breakdowns](metrics/jotlex_panels.csv), [training counts](metrics/jotlex_counts.csv) and [recount](jotlex_scores.py) include all available seeds.
+
+## One revision
+
+JOTR replaces roughly half of candidate notebook objects by arbitrary new strings three through seven letters long. It starts at the same parent as JOT. The other eight rehearsal streams are byte identical. It keeps the same gate, labels, schedule and architecture. The generator drew 43,017, 42,753 and 42,652 distinct spellings. These counts include draws for truncated examples. Complete read lessons numbered 15,839, 15,889 and 15,845. [Generator](jotr_lessons.py), [packing](jotr_pack.py), [trainer](jotr_tune.py), [numerical checks](jotr_parity.py), [physical scoring](jotr_scores.py) and [crossed wording scoring](jotrlex_scores.py). Success also requires 16 more correct on each withheld object test with at most four lost on the familiar objects for the lexical decision. A run that has only a data record has no score.
+
+The RIVET write circuit is active for the user's words. It is off at the assistant contact, including a page opened afterwards. The page still affects the fast voltage state. [A test](test_jotlex.py) verifies that presenting different page words leaves the persistent link array unchanged while producing different live voltages. JOTR keeps that design fixed.
+
+## Replay
+
+Use the environment and private input layout in [the reading guide](READING_ROOM.md). On this host the training launcher checks the local graphics temperature and stops on an error. Run calibration in a new output directory before local GPU fitting. A restarted fit uses `--resume`. The original and revised datasets have separate receipts. No private examples, taught model files or device traces are included in Git.
+
+```powershell
+& $py -B -m unittest test_jot test_jotlex
+& $py -I -B jotr_pack.py $h
+& $py -I -B jotr_parity.py $h
+foreach ($i in 1,2,3) {
+  foreach ($a in 'rivetbase','drainbase','briefbase','equalres') {
+    & $py -I -B jotlex_run.py $h $a $i
+    & $py -I -B jotr_local.py $h $a $i
+    & $py -I -B jotr_run.py $h $a $i --trained
+    & $py -I -B jotrlex_run.py $h $a $i
+  }
+}
+& $py -I -B report.py
+```
+
+The optional local viewer in [jot_reader.py](jot_reader.py) reconstructs action by action from the private raw displacements. It does not communicate with applications.

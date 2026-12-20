@@ -212,3 +212,15 @@ Posted V2 total **USD 19.590**, with USD 1.518, 2.474 and 0.542 on the three act
 ### 02:08:49 UTC on 20 December
 
 **USD 19.794** posted for V2. The REFRAIN worker finished. Its verified return includes all 15 paired starts and all 15 trained files. Its release was confirmed at 02:08:07 UTC and the statement shows USD 0.624 closed. The two continuing workers have USD 1.563 and 2.551 posted and USD 7.063 additional exposure combined by the same conservative cutoffs. No new order.
+
+### 20 December at 02:25:22 and 02:45:14 UTC
+
+The eight V2 orders reconcile with six confirmed closures. Their combined posted cost is USD 15.685. The two still working are the 5080 for the long replay (1.637 then 1.726) and the 4090 for the width study (2.674 then 2.826). Total posted moved from USD 19.996 to 20.237. At the second check the reserve for billing lag and unused ceilings was 6.620, giving USD 26.857 of bounded exposure. No new order for the SPINDLE preparation. Direct language, correction and motor evaluations are local.
+
+### 20 December at 03:08:11 and 03:28:24 UTC
+
+The six released workers remained at USD 15.685 combined. The two running workers showed USD 1.827 and 2.999 at the first check, 1.916 and 3.156 at the second. Total posted rose from USD 20.511 to 20.757. Additional bounded exposure fell from USD 6.346 to 6.100. The width worker is also receiving the 32-file SPINDLE package in a separate directory while finishing the original queue. The hourly upper bound including disk is USD 0.45037, transfer at most USD 0.012 per GB on this worker. Its existing independent stop and total guard stay in effect. No extra orders. The package is 1,617,868,800 bytes. Its digest is `78c36aca3e5d4837f78140a9ca48096f6354ae143c3f615458d5aafd50796ab0`. Only training material and numerics go to that worker. SATCHEL, JOT, JOTLEX and JOTR are local.
+
+### 20 December at 03:48:32 UTC
+
+V2 total posted USD 21.006. The continuing 5080 was at 2.005 and the 4090 at 3.316. The combined reserve for lag and remaining ceilings was 5.851. The six released workers were unchanged. No new order. KEEPER is local.

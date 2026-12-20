@@ -42,3 +42,16 @@ The optional [viewer](nickname_reader.py) rebuilds both histories from the actua
 ### Once, four or sixteen cycles
 
 On the first fit in each family, changing the names with shared beginnings gives PD4 0/40/48 and GP4 0/42/48 correct of the 48 changed replies. Each has 60/60 after a rearrangement with the original meanings at all three counts. Both have twelve perfect histories on each spelling set at sixteen. No advantage for PD4 over GP4. The [follow-up](PATIENCE.md) asks whether one fitted voltage can allocate these cycles. The three-budget replay was tested offline against 180 recorded responses, 37,714 simulated steps and 18 exact RGB frame checks.
+
+### All three seeds
+
+| Reader | Internal cycles | Changed out of 48 on shared beginnings | Unchanged replay out of 60 | Complete out of 24 across both sets |
+|---|---:|---|---|---|
+| PD4 | 1 | 0/0/0 | 60/60/60 | 12/12/12 |
+| PD4 | 4 | 40/43/43 | 60/60/60 | 20/22/22 |
+| PD4 | 16 | 48/48/48 | 60/60/60 | 24/24/24 |
+| GP4 | 1 | 0/0/0 | 60/59/60 | 12/12/12 |
+| GP4 | 4 | 42/40/42 | 60/60/60 | 21/20/21 |
+| GP4 | 16 | 48/48/48 | 60/60/60 | 24/23/24 |
+
+In the sixteen-cycle condition the circuit typed every answer correctly. The GRU missed two original replies in one seed-two film, before the change. The history threshold allowed two failed histories per set. Repeated correction met the improvement rule in both families. I wrongly anticipated that the longer update would still lose the whole-history threshold somewhere. One and four cycles did lose it. The comparison makes the most sense as evidence about the shared update, with the fixed visual segmentation, motor protocol and programmed write timing still in place.

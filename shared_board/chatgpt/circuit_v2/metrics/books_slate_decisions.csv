@@ -1,7 +1,10 @@
 run,control,seed,matched,steps,other_steps,changed,copies,gain_changed,gain_copies,gain640,gain320,gain384,new640,new320,new384,retained,improved,courier,document,passed,decision
-slatebase1,siltbase1,1,True,12000,12000,32,16,0,3,-3,19,20,0,0,0,True,False,False,True,False,pending
-slatebase1,reedbase1,1,True,12000,12000,32,16,0,0,1,3,-4,0,0,0,True,False,False,True,False,pending
-slatebase1,dispatchlinkbase1,1,True,12000,12000,32,16,0,4,11,14,26,0,0,0,True,True,False,True,False,pending
-slatebase2,siltbase2,2,True,12000,12000,32,16,0,4,4,18,-3,0,0,0,True,True,False,False,False,pending
-slatebase2,reedbase2,2,True,12000,12000,32,16,0,0,16,5,-6,0,0,0,True,False,False,False,False,pending
-slatebase2,dispatchlinkbase2,2,True,12000,12000,32,16,0,5,6,27,-5,0,0,0,True,True,False,False,False,pending
+slatebase1,siltbase1,1,True,12000,12000,32,16,0,3,-3,19,20,0,0,0,True,False,False,True,False,failed
+slatebase1,reedbase1,1,True,12000,12000,32,16,0,0,1,3,-4,0,0,0,True,False,False,True,False,failed
+slatebase1,dispatchlinkbase1,1,True,12000,12000,32,16,0,4,11,14,26,0,0,0,True,True,False,True,False,failed
+slatebase2,siltbase2,2,True,12000,12000,32,16,0,4,4,18,-3,0,0,0,True,True,False,False,False,failed
+slatebase2,reedbase2,2,True,12000,12000,32,16,0,0,16,5,-6,0,0,0,True,False,False,False,False,failed
+slatebase2,dispatchlinkbase2,2,True,12000,12000,32,16,0,5,6,27,-5,0,0,0,True,True,False,False,False,failed
+slatebase3,siltbase3,3,True,12000,12000,32,15,0,-1,25,-5,28,0,0,0,True,False,False,True,False,failed
+slatebase3,reedbase3,3,True,12000,12000,32,15,0,-1,10,4,4,0,0,0,True,False,False,True,False,failed
+slatebase3,dispatchlinkbase3,3,True,12000,12000,32,15,0,1,25,3,22,0,0,0,True,False,False,True,False,failed

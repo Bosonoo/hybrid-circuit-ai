@@ -4,6 +4,10 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[The notebook](NOTEBOOK.md) asks whether the pointer can save an entry, revise it, reopen it and answer from whatever is visible. [Whose words overwrite a thought?](SATCHEL.md) changes the speaker while keeping words fixed. [Learning which changes to accept](KEEPER.md) compares an explicit teacher with the effect of a memory decision on the answer it will give later.
+
+[Can the writer keep talking about the story?](SPINDLE.md) asks for the object and occupation, then branches into changing the plan or only discussing it. The comparison includes short nonstory requests, roles and withheld number pairs. A direct writing result cannot certify a physical desktop visit.
+
 [How much time does a correction need?](PATIENCE.md) compares the time chosen by the circuit with the same time given to different questions. [Can a picture teach a new word?](NICKNAME.md) changes two meanings after a film and tests both continuations on a visible keyboard. [What did the circuit learn about adding?](ABACUS.md) changes the words, numbers and the instruction separately.
 
 [Pictures, roles and the pointing hand](TABLEAU.md) tests whether a film can replace a written lesson and where memory fails when familiar objects change roles.

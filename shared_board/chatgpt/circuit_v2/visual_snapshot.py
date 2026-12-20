@@ -21,11 +21,11 @@ import keywayr_scores
 import galley_scores
 import galleyr_scores
 import waymark_scores
-import jot_scores
+import jot_scores,jotlex_scores,jotr_scores,jotrlex_scores
 import refrain_scores
 import imprint_scores
 import tableau_scores
-import tableau_scope,tableaur_scores,abacus_scores,nickname_scores,patience_scores
+import tableau_scope,tableaur_scores,abacus_scores,nickname_scores,patience_scores,spindle_scores,satchel_scores,keeper_scores
 import spacebar_scores
 import carry_scores
 import letterprint
@@ -47,7 +47,7 @@ def refresh(only=None):
         assert len(data)==row["count"] and prior.keys().isdisjoint(data)
         prior.update(data)
     report.FILES.clear()
-    for module in (envelope_scores,hold_scores,stay_scores,diode_scores,dioder_scores,even_scores,keyway_scores,keywayr_scores,galley_scores,galleyr_scores,waymark_scores,jot_scores,refrain_scores,imprint_scores,tableau_scores,tableau_scope,tableaur_scores,abacus_scores,nickname_scores,patience_scores,spacebar_scores,carry_scores,letterprint,ribbon_history,ribbon_repeat,ribbon_page_scores,lasttap_scores,junction_scores):
+    for module in (envelope_scores,hold_scores,stay_scores,diode_scores,dioder_scores,even_scores,keyway_scores,keywayr_scores,galley_scores,galleyr_scores,waymark_scores,jot_scores,jotlex_scores,jotr_scores,jotrlex_scores,refrain_scores,imprint_scores,tableau_scores,tableau_scope,tableaur_scores,abacus_scores,nickname_scores,patience_scores,spindle_scores,satchel_scores,keeper_scores,spacebar_scores,carry_scores,letterprint,ribbon_history,ribbon_repeat,ribbon_page_scores,lasttap_scores,junction_scores):
         if only is None or module.__name__ in only:
             module.emit()
     assert all(prior.get(k,v)==v for k,v in report.FILES.items())

@@ -38,3 +38,18 @@ foreach ($i in 1..3) {
 ```
 
 These are synthetic visual exercises. The page marker, crop arrangement, fixed three-letter answers, verification, retry and acknowledgement rules all matter. No full desktop or open-ended language score follows from this result.
+
+### All six fits
+
+The circuit and GRU each typed **540/540** answers on **36/36** histories per fit. The same 36 films are viewed by each fit. Each film contributes one prefix and two continuations. Six runs do not make six independent test sets. Only the calibrated condition performs physical typing in this study. The columns below score proposed answers on the second cards, out of 360.
+
+| Reader and seed | Threshold | Cycles for 72 cards | Chosen | One step | Fixed four | Fixed sixteen | Shuffled mean |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| PD4 1 | .33 | 225 | 360 | 264 | 357 | 360 | 302.62 |
+| PD4 2 | .33 | 230 | 360 | 264 | 359 | 360 | 302.04 |
+| PD4 3 | .33 | 231 | 360 | 264 | 360 | 360 | 295.10 |
+| GP4 1 | .33 | 225 | 360 | 264 | 358 | 360 | 302.42 |
+| GP4 2 | .27 | 279 | 360 | 264 | 359 | 360 | 312.49 |
+| GP4 3 | .33 | 231 | 360 | 264 | 360 | 360 | 295.10 |
+
+All six passed the physical task and failed the joint timing decision. The training sweep makes a useful distinction between cards, as shown by transferring its allocation to the wrong cards. The stronger fixed comparator already scored 99.17–100%. None gained the required four answers. No retuning. The number of cycles is a count of updates, with neither the residual test nor the eye and hand charged. The experiment does not identify whether a learned mechanism could discover the rule for when or where to write.

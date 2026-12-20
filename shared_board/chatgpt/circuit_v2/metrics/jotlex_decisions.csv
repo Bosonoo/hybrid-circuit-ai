@@ -1,0 +1,7 @@
+run,seed,n,route,withheld_colour,withheld_colour_practice,withheld_colour_min_gap,withheld_colour_range,withheld_object,withheld_object_practice,withheld_object_min_gap,withheld_object_range,familiar_colour,familiar_colour_practice,familiar_colour_min_gap,familiar_colour_range,familiar_object,familiar_object_practice,familiar_object_min_gap,familiar_object_range,invented_colour,invented_colour_practice,invented_colour_min_gap,invented_colour_range,invented_object,invented_object_practice,invented_object_min_gap,invented_object_range,shown_colour,shown_object,blank_colour,blank_object,access,colour,within_gap,name_gap
+rivetbase1,1,1920,1920,80,80,0,0,1,80,15,1,80,80,0,0,80,80,0,0,80,80,0,0,0,80,16,0,480,321,480,480,True,True,True,True
+drainbase1,1,1920,1716,80,80,0,0,1,64,0,1,80,80,0,0,64,64,0,16,71,80,1,1,0,64,0,0,471,257,480,384,False,True,False,False
+briefbase1,1,1920,1920,80,80,0,0,0,80,16,0,80,80,0,0,80,80,0,0,75,80,0,2,0,80,16,0,475,320,480,480,True,True,True,True
+equalres1,1,1920,1920,80,80,0,0,0,80,16,0,80,80,0,0,80,80,0,0,76,80,0,3,0,80,16,0,476,320,480,480,True,True,True,True
+rivetbase2,2,1920,1920,80,80,0,0,0,80,16,0,79,80,0,1,80,80,0,0,80,80,0,0,0,80,16,0,479,320,480,480,True,True,True,True
+drainbase2,2,1920,1920,80,80,0,0,0,80,16,0,80,80,0,0,80,80,0,0,78,80,0,1,0,80,16,0,478,320,480,480,True,True,True,True

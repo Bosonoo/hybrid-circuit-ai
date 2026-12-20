@@ -122,9 +122,20 @@ def build():
     print(len(variants),"source versions",sum(map(len,variants.values())),"bytes")
 
 
+def local_history():
+    # The local trainer had no remote packet. Pin it independently so it
+    # can be reproduced without weakening the full directory comparison.
+    version="e7e3eb4b7088e290d6ae9c914bb1fa3a0fc940aebb7e2ae4892dd81b731fb655"
+    dest=FILES/("tableaur_train_"+version[:16]+".txt")
+    if dest.is_symlink() or not dest.is_file():
+        raise ValueError("missing historical trainer")
+    validate(dest.read_bytes().replace(b"\r\n",b"\n"),"tableaur_train.py",version)
+    return {dest}
+
+
 def verified():
     packets={}
-    inventory=set()
+    inventory=local_history()
     for item in rows("program_packets.csv"):
         label=item["packet"]
         assert NAME.fullmatch(label)

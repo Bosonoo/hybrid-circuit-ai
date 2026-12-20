@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[How much time does a correction need?](PATIENCE.md) compares the time chosen by the circuit with the same time given to different questions. [Can a picture teach a new word?](NICKNAME.md) changes two meanings after a film and tests both continuations on a visible keyboard. [What did the circuit learn about adding?](ABACUS.md) changes the words, numbers and the instruction separately.
+
 [Pictures, roles and the pointing hand](TABLEAU.md) tests whether a film can replace a written lesson and where memory fails when familiar objects change roles.
 
 [The visual keyboard](VISUAL_DESK.md) tests reading, pointing and spelling from the same saved state. [Learning who did what](PARCEL.md) separates changes in a numerical memory from changes in the answers. These are small simulator studies with fixed-format names and learned projections. Follow the [dated registers](LEDGER.md) for coverage by seed and unfinished controls.

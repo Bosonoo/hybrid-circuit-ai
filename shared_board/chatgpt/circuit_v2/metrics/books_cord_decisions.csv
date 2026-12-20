@@ -1,0 +1,2 @@
+seed,test,control,matched,restart,delta_mixed,delta_broad,delta_fresh,delta_sessions,delta_grounded,delta_paired,retain,natural,extra_old,extra_new,extra_risk,extra_promises,extra_starts,safe,relative,absolute,gain_plain,signal_plain,gain_reversal,signal_reversal,gain_mismatch,signal_mismatch
+1,cordwide1,cutlinewide1,True,True,30,1,-8,-2,1,0,False,True,0,0,0,0,0,True,False,False,1.4571905413215775,True,0.36068635410067884,True,-0.011603870611672562,False

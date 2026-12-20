@@ -1,4 +1,5 @@
 run,replay,last,north,count,transfer,primary,old,new,risk,north_hazard,promise,chat,fiction,mixed,unfamiliar,scope,turns,histories,exact_name,late_name,median_long,median_short,long,short,paired,grounded,ask,listed,follow,development,premature,short_person,subject_pairs,full_pairs,long_both,late_both
 glintwide1,True,5000,51,0,0,210,0,7,3,0,0,0.9229436337428214,0.8531942507110536,327,171,166,13,0,6,3,169.5,28.5,0,11,0,0,10,0,8,False,0,8,0,0,0,0
+spinewide1,True,11000,42,3,0,217,0,0,0,0,0,0.9236200173110231,0.9155149907007798,407,178,186,13,0,8,6,523.0,39.0,0,12,0,0,10,0,7,False,0,11,1,0,0,0
 glintwide2,True,5000,24,0,0,191,0,0,0,0,0,0.9175494395037721,0.8603250082829024,245,180,162,12,0,2,1,76.5,25.0,0,10,0,0,10,0,7,False,0,8,2,0,0,0
 glintwide3,True,6000,66,1,0,222,0,0,3,0,0,0.9093821524045451,0.8477041567947403,281,153,170,16,0,7,1,1057.5,23.5,3,8,2,0,12,4,5,False,0,8,0,0,3,0

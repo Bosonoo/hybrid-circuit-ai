@@ -42,3 +42,36 @@ foreach ($i in 1,2,3) {
 ## First reading at the twelfth snapshot
 
 PD4 clock 1 delivered all 360 proposals cleanly. On familiar roles it got 147/180 answers and 7/12 whole groups. With the charge held at zero at readout replay the answer count fell to 92. Reversing familiar roles reduced the normal score to **0/180**, despite 180 correct deliveries. The prediction of at least eight familiar groups on every seed is already wrong. GP4 clock 1 got 180/180 and all 12 familiar groups. Its reversal table at this cutoff covers 11 groups and 77/165 correct answers. A [separate diagnosis](tableau_scope.py) and the registered revision are under way. Counts here are fixed at the first report. Further rows will be reported by seed.
+
+## All first fits and the readout change
+
+Per seed, columns separated by slashes. 180 answers and 12 groups per condition. A group requires all 15 answers.
+
+| Reader | Familiar | Familiar groups | Reversed roles | Reversed groups |
+|---|---|---|---|---|
+| Circuit with exposure current |147/180/174|7/12/11|0/89/157|0/1/6|
+| Circuit with tied exposures |87/108/105|0/0/0|0/65/80|0/0/0|
+| GRU with exposure current |180/180/180|12/12/12|83/77/172|0/0/9|
+| GRU with tied exposures |108/108/108|0/0/0|50/33/106|0/0/0|
+
+Distinguishing the moments helps, especially with familiar assignments. Neither reader transfers reliably. Even the best clock GP4 seed misses one of the required ten reversed groups. Low seed variation was an unsafe assumption. [TABLEAUSCOPE](metrics/tableau_scope_panels.csv) tests one original film per question. The circuit gets 35/36/58 of 60 with a written version, 0/29/51 with the film and 31/47/50 supplying the correct object direction. GP4 gets 30/36/60, 27/25/57 and 36/31/53. Correcting just this part of the address leaves errors. This intervention uses privileged information and the same held panel for diagnosis.
+
+**TABLEAUR** fits a new contact layer including a context correction and keeps the old reader for the earlier skill check. See [cell](tableaur_cell.py), [training](tableaur_train.py) and [scoring](tableaur_scores.py). Each fit uses 1,500 updates of 64. Free uses the task loss. Paired gives extra supervision matching the appearance and the written object name. Rotated supplies the same amount of supervision with the associations cycled. The three-letter response is composed freely within that fixed length. Roles are never reversed in practice. The marked question protects committed links. All variants share this help.
+
+The first PD4 paired fit scores 131/180 on the original reversed roles, versus 74 for the new free reader and 0 originally. The fresh deck gives 136 versus 69 and zero perfect groups for either. The GP4 figures are 147 versus 91 on the original, 153 versus 84 on the fresh deck, with two versus one perfect fresh groups. **Both paired seed-one fits fail the new transfer gate.** The first save verification used mismatched gradient modes. [Repeating the comparison](tableaur_roundtrip.py) confirmed identical parameters and predictions in matching modes. The diagnostic across modes differed by at most 0.00000477 in logits with no changed answers. The first fit and [original training program](recipes/tableaur_train_e7e3eb4b7088e290.txt) remain recorded.
+
+```powershell
+foreach ($i in 1..3) {
+  foreach ($a in 'PD4','GP4') {
+    foreach ($k in 'free','paired','rotated') {
+      & $py -I -B tableaur_train.py $h $a $i $k
+      & $py -I -B tableaur_run.py $h $a $i $k
+    }
+  }
+}
+& $py -I -B tableaur_scores.py
+& $py -B -m unittest test_tableaur
+& $py -I -B tableau_reader.py $h moon clock free paired grupair
+```
+
+[Panels](metrics/tableaur_panels.csv) and [groups](metrics/tableaur_groups.csv) distinguish old from new. A partial group does not qualify. The optional [offline viewer](tableau_reader.py) reconstructs selected original-deck observations and actions in a fresh private file. [NICKNAME](NICKNAME.md) studies a separate explicit correction mechanism on the paired fits. It does not repair this score.

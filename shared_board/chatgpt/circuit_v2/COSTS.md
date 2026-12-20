@@ -200,3 +200,15 @@ Posted V2 total **USD 18.439**. Of that, USD 1.264, 2.039 and .080 were open. Th
 ### 01:20:40 UTC on 20 December
 
 Posted V2 total **USD 18.821**, of which USD 1.347, 2.183 and 0.235 were on the three active reservations. Conservative additional exposure USD 10.880 under the same independent cutoffs. Parent transfers finished for all three large writing fits. TABLEAU and the readout diagnostic run locally.
+
+### 01:39:57 UTC on 20 December
+
+Statement total **USD 19.207**. Open charges USD 1.433, 2.329 and 0.389. Additional estimated exposure USD 10.494 under the original supervisor limits. All three active. No new order. ABACUS, the TABLEAU revision and viewer generation are local.
+
+### 01:58:46 UTC on 20 December
+
+Posted V2 total **USD 19.590**, with USD 1.518, 2.474 and 0.542 on the three active reservations. Conservative additional exposure USD 10.111 under the internal limits. NICKNAME, TABLEAUR, coverage checks and all interactive replays are local. No new order.
+
+### 02:08:49 UTC on 20 December
+
+**USD 19.794** posted for V2. The REFRAIN worker finished. Its verified return includes all 15 paired starts and all 15 trained files. Its release was confirmed at 02:08:07 UTC and the statement shows USD 0.624 closed. The two continuing workers have USD 1.563 and 2.551 posted and USD 7.063 additional exposure combined by the same conservative cutoffs. No new order.

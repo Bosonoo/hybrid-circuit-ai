@@ -1,0 +1,9 @@
+seed,form,cycles,letters,change,sham,close_pass
+1,PD4,4,different,0,0,False
+1,PD4,4,close,40,0,True
+1,GP4,4,different,0,0,False
+1,GP4,4,close,42,0,True
+1,PD4,16,different,0,0,False
+1,PD4,16,close,48,0,True
+1,GP4,16,different,0,0,False
+1,GP4,16,close,48,0,True

@@ -6,4 +6,9 @@ briefbase1,1,0,0,0,6,0,,False,,False,False,True,0,False
 equalres1,1,0,0,0,8,0,,False,,False,False,True,0,False
 washbase1,1,2,0,0,10,3,10,False,True,False,False,False,2,False
 rivetbase2,2,0,0,0,10,3,9,False,True,False,False,False,0,False
+drainbase2,2,0,0,0,10,0,0,False,False,False,False,False,0,False
+chapterbase2,2,0,0,0,10,0,,False,,False,False,False,0,False
+briefbase2,2,0,0,0,5,0,,False,,False,False,True,0,False
+equalres2,2,0,0,0,6,0,,False,,False,False,True,0,False
 washbase2,2,0,0,0,11,8,11,False,True,False,False,False,0,False
+rivetbase3,3,0,0,0,12,3,11,False,True,False,False,False,0,False

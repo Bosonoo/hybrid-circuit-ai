@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Who moved the moon? • Circuit study</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122739;--paper:#faf9f5;--line:#d5dcd8;--teal:#086b65;--rust:#983e22}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui, sans-serif}
+main{width:min(1720px,94%);margin:0 auto 3.5rem}
+header,nav,.row,.side,.results,.slide{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header{padding:20px 0 13px;border-bottom:1px solid var(--ink);flex-wrap:wrap}
+b.kicker,label,footer,.flag,.number{font:600 11px/1.3 ui-monospace,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase}
+b.kicker{color:var(--teal);font-size:12px}
+h1{font:normal clamp(33px,3.2vw,59px)/1.14 Georgia,serif;letter-spacing:-.025em;margin:5px 0 0}
+header p{max-width:36em;margin:0;font-size:14px}
+nav{margin:15px 0;align-items:end;flex-wrap:wrap;gap:12px}
+nav>div{flex:1 1 235px}
+nav>div:nth-child(2){flex:2 1 310px}
+label{display:block;margin-bottom:4px;color:#445960}
+button,select{font:inherit;background:white;color:var(--ink);border:1px solid #bac6c6;min-height:39px;max-width:100%;padding:8px 13px;border-radius:7px;cursor:pointer}
+button:hover,select:hover{border-color:var(--teal);background:#e7f2ef}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #edb061}
+button:disabled{opacity:.45;cursor:wait}
+select{width:100%;font-size:14px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{min-width:0;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.side{padding:12px 14px;gap:10px}
+.side>span{font:normal 24px Georgia,serif;color:var(--teal)}
+.side>div{min-width:0;flex:1}
+.side select{min-height:32px;padding:5px 7px}
+canvas{width:100%;height:auto;display:block;background:#e2e9ef}
+.screen{width:100%;position:relative}
+.frame{position:absolute;top:0;height:11.55%;right:14px;display:flex;align-items:center;color:white;font:600 11px/1 ui-monospace,Consolas,monospace;letter-spacing:.06em}
+.frame.blank{color:var(--teal)}
+.results{padding:10px 14px;min-height:69px;gap:10px;background:white;flex-wrap:wrap}
+.name{font:600 22px/1.2 ui-monospace,Consolas,monospace;letter-spacing:.08em}
+.stats{font-size:13px;text-align:right;color:#405158}
+.flag{padding:6px 9px;border-radius:5px;letter-spacing:.035em;background:#e9edee}
+.flag.ok{background:#ddf2e8;color:#0f5748}
+.flag.error{background:#ffebe4;color:var(--rust)}
+.control{border:1px solid var(--line);border-radius:12px;margin-top:14px;padding:12px 14px;background:#f1f3ef}
+.slide{gap:12px}
+.slide input{accent-color:var(--teal);flex:1;min-width:4em}
+.slide span{font:14px/1 ui-monospace,Consolas,monospace;white-space:nowrap}
+#play{background:var(--teal);color:white;border-color:var(--teal);min-width:90px}
+.row{flex-wrap:wrap;gap:8px;margin-top:10px}
+.row button,.row select{width:auto;font-size:13px;min-height:34px;padding:6px 11px}
+#phase{flex:1 1 230px;font-weight:500;color:var(--teal);margin-left:6px}
+#note{font-size:14px;color:#425662;margin-top:12px}
+footer{margin-top:20px;padding-top:10px;border-top:1px solid var(--line);color:#48616a}
+@media(max-width:910px){
+ .cards{grid-template-columns:1fr}.side{padding:8px 11px}.results{min-height:55px}.number{font-size:10px}
+ header{padding:13px 0}nav{margin:11px 0}.slide{gap:6px}.control{padding:10px}
+ .row{margin-top:7px} .slide span{font-size:12px} #play{min-width:61px;padding:6px}
+ .frame{font-size:10px}.side select{font-size:12px}.stats{font-size:12px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div><b class="kicker" id="label">Circuit • visual memory</b>
+ <h1>Who moved the moon?</h1></div>
+ <p>Watch two objects trade hands while a third stays still. After a blank screen, the model reads a question and taps its answer. Change the film on just one side to test what it remembers.</p>
+</header>
+<nav aria-label="Choose the trial">
+ <div><label for="scene">Scene</label><select id="scene"></select></div>
+ <div><label for="query">Question after the film</label><select id="query"></select></div>
+ <button id="twin">Swap givers on B</button><button id="compare">Same film, two models</button>
+</nav>
+<div class="cards" id="cards"></div>
+<section class="control">
+ <div class="slide"><button id="play" disabled>Play</button><input id="seek" type="range" min="0" max="100" value="0" step="1" aria-label="Frame"><span id="clock">0.00 s</span></div>
+ <div class="row">
+ <button id="home">Start</button><button id="last">Last picture</button>
+ <button id="type">Question</button><button id="drop">Missed echo</button>
+ <button id="step">+1 tick</button><button id="end">Results</button>
+ <select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1">1×</option><option value="2" selected>2×</option><option value="5">5×</option></select>
+ <div id="phase" aria-live="polite"></div>
+ </div>
+</section>
+<p id="note"></p>
+<footer>Local replay · sampled simulator frames · 20 ms per tick · no operating system input</footer>
+</main>
+<script>
+"use strict";
+const study=/*PAYLOAD*/{};
+const el=id=>document.getElementById(id);
+const cache=new Map(), opts=(menu,items)=>{
+ for(let [a,b] of items)menu.add(new Option(b,a));
+};
+for(let k of ["A","B"]){
+ let div=document.createElement("section");div.className="card";
+ div.innerHTML='<div class="side"><span>'+k+'</span><div><label for="m'+k+'">Fit</label><select id="m'+k+'"></select></div><div><label for="v'+k+'">Film</label><select id="v'+k+'"></select></div></div><div class="screen"><canvas id="c'+k+'" width="800" height="450" aria-label="Recorded display '+k+'"></canvas><div class="frame" id="h'+k+'"></div></div><div class="results"><div><div class="number">Typed</div><div class="name" id="a'+k+'"></div></div><div id="f'+k+'" class="flag"></div><div class="stats" id="s'+k+'"></div></div>';
+ el("cards").appendChild(div);
+ opts(el("m"+k),Object.entries(study.versions));
+ opts(el("v"+k),[["original","Original"],["source","Swap givers"],["destination","Swap receivers"]]);
+}
+el("label").textContent="CIRCUIT  /  VISUAL MEMORY  /  SEED "+study.seed;
+const tasks=study.pages.map((q,i)=>[String(i),(q.condition==="transfer"?"Reversed":"Familiar")+" roles · "+q.scene+" · "+q.objects.join(", ")]);
+opts(el("scene"),tasks);
+el("scene").value=String(Math.max(0,study.pages.findIndex(q=>q.condition==="transfer"&&q.scene===4)));
+let page,trial,first,t=0,limit=1,running=false,stamp=0,at=0,epoch=0,ready=false;
+const version=k=>el("m"+k).value, choice=k=>el("v"+k).value;
+function paint(k){
+ let {movie,run}=trial[k],c=el("c"+k),g=c.getContext("2d");
+ let i=Math.max(0,Math.min(t-first,run.steps.length-1));
+ let [id,x,y,down,word]=run.steps[i];
+ let note="",head="",b=t<first&&t>=movie.film.length;
+ if(t<movie.film.length){id=movie.film[t];head="WATCH"}
+ else if(b){g.fillStyle="white";g.fillRect(0,0,800,450);head="BLANK"}
+ if(!b)g.drawImage(cache.get(id),0,0);
+ if(t>=first){
+  g.fillStyle=down?"rgb(187,50,90)":"rgb(24,80,160)";
+  g.fillRect(x-4,y-4,9,9);
+  let recent=run.events.filter(z=>z[0]<=i).at(-1);
+  if(recent&&i-recent[0]<20)note=recent[1];
+  head=i>=run.time?"SENT":down?"PRESS":"REPLY";
+ }
+ el("h"+k).textContent=head;el("h"+k).className="frame"+(b?" blank":"");
+ el("a"+k).textContent=word.padEnd(3,"·");
+ let done=t>=first+run.time,target=movie.people[Number(el("query").value)];
+ el("s"+k).textContent=done?"Expected "+target+" · "+run.attempts+" presses":t<first?"No motion":(note||"Following cursor");
+ let flag=el("f"+k);flag.className="flag"+(done?(run.passed?" ok":" error"):"");
+ flag.textContent=done?(run.passed?"Correct":!run.clean||!run.delivered?"Typing fault":"Wrong name"):t<first?(b?"Holding":"Watching"):"Typing";
+}
+function seek(z){
+ if(!ready)return;
+ t=Math.min(limit,Math.max(0,Math.round(z)));
+ el("seek").value=t; el("clock").textContent=(t*.02).toFixed(2)+" / "+(limit*.02).toFixed(2)+" s";
+ for(let k of ["A","B"])paint(k);
+ let label=t<trial.A.movie.film.length?"Film":t<first?"Blank interval":t>=limit?"Finished":"Question and reply";
+ el("phase").textContent=label+" · tick "+t;
+}
+function pause(){running=false;el("play").textContent="Play"}
+function play(){
+ if(!ready)return;
+ if(running)return pause();
+ if(t===limit)seek(0);
+ stamp=performance.now();at=t;running=true;el("play").textContent="Pause";
+ requestAnimationFrame(frame);
+}
+function frame(now){
+ if(!running)return;
+ let next=at+Math.floor((now-stamp)/20*Number(el("speed").value));
+ if(next>t)seek(next);
+ if(t>=limit)pause();else requestAnimationFrame(frame);
+}
+function go(z){pause();seek(z)}
+async function selectScene(reset=false){
+ pause();const my=++epoch;
+ ready=false;el("play").disabled=true;
+ page=study.pages[Number(el("scene").value)];
+ if(reset){
+  el("query").replaceChildren();
+  opts(el("query"),page.asks.map((s,i)=>[String(i),s]));
+  if(page.condition==="transfer")el("query").value=String(page.objects.indexOf("moon")*2);
+ }
+ let need=new Set(),len=0;
+ trial={};
+ for(let k of ["A","B"]){
+  const movie=page.movie[choice(k)],run=movie.trials[version(k)][Number(el("query").value)];
+  first=movie.film.length+study.blank;
+  len=Math.max(len,first+run.steps.length-1);
+  trial[k]={movie,run};movie.film.forEach(j=>need.add(j));run.steps.forEach(r=>need.add(r[0]));
+ }
+ for(let a of cache.keys())if(!need.has(a))cache.delete(a);
+ await Promise.all([...need].map(async j=>{
+  if(cache.has(j))return;
+  const pic=new Image();
+  pic.src="data:image/png;base64,"+study.sprites[j];
+  await pic.decode();
+  if(my===epoch)cache.set(j,pic);
+ }));
+ if(my!==epoch)return;
+ limit=len;el("seek").max=len;
+ el("drop").disabled=!trial.A.run.drop&&!trial.B.run.drop;
+ el("note").textContent=(page.condition==="transfer"?
+  "In the first lessons the moon and boat only stayed put. Here they move. ":
+  "These objects have played these roles before. The cast and handovers are new. ")+
+  (page.drop?"One tap is silently dropped per reply. ":"No taps are dropped. ")+
+  (page.delay?"Letters appear after 16 ticks. ":"Letters appear on release. ")+
+  "The names and shapes vanish for 36 ticks. Both sides get the same printed question and keyboard. Results are graded after Send.";
+ ready=true;el("play").disabled=false;seek(0);
+}
+function compare(reset=false){
+ const models=Object.keys(study.versions);
+ el("mA").value=models[0];el("mB").value=models.at(-1);
+ el("vA").value=el("vB").value="original";
+ return selectScene(reset);
+}
+for(let k of ["A","B"]){
+ el("v"+k).onchange=el("m"+k).onchange=()=>selectScene();
+}
+el("scene").onchange=()=>selectScene(true);
+el("query").onchange=()=>selectScene();
+el("twin").onclick=()=>{
+ el("mA").value=el("mB").value;el("vA").value="original";el("vB").value="source";
+ el("query").value=String(Number(el("query").value)>=2&&Number(el("query").value)<4?2:0);
+ selectScene();
+};
+el("compare").onclick=()=>compare();
+el("play").onclick=play;
+el("home").onclick=()=>go(0);el("last").onclick=()=>go(first-study.blank-1);
+el("type").onclick=()=>go(first);el("end").onclick=()=>go(limit);el("step").onclick=()=>go(t+1);
+el("drop").onclick=()=>go(first+(trial.A.run.drop||trial.B.run.drop));
+el("seek").oninput=e=>go(Number(e.target.value));
+el("speed").onchange=()=>{stamp=performance.now();at=t};
+compare(true);
+</script>
+</body>
+</html>

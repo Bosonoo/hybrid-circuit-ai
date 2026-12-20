@@ -1,0 +1,2 @@
+seed,form,arm,proposals,mean,cycles,max16,fixed4,match,equal,shifted,best,worst,useful,gate,passed
+1,PD4,pd41,360,3.125,225,360,357,4,357,302.61971830985914,324,288,False,True,False

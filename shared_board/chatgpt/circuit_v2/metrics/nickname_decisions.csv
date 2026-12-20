@@ -1,0 +1,8 @@
+arm,seed,form,cycles,complete,passed
+pd41r4,1,PD4,4,20,False
+gp41r4,1,GP4,4,21,False
+pd41r1,1,PD4,1,12,False
+gp41r1,1,GP4,1,12,False
+pd41r16,1,PD4,16,24,True
+gp41r16,1,GP4,16,24,True
+pd42r4,2,PD4,4,22,True

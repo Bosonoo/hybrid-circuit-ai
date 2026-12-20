@@ -1214,6 +1214,14 @@ def report():
     imprint_scores.emit()
     import tableau_scores
     tableau_scores.emit()
+    import tableau_scope,tableaur_scores,abacus_scores
+    tableau_scope.emit()
+    tableaur_scores.emit()
+    abacus_scores.emit()
+    import nickname_scores
+    nickname_scores.emit()
+    import patience_scores
+    patience_scores.emit()
     import spacebar_scores
     spacebar_scores.emit()
     import carry_scores

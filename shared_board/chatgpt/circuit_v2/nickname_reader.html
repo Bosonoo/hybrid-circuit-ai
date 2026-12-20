@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>When the names change</title>
+<style>/*STYLES*/
+.side strong{font:normal 21px Georgia,serif}
+.side span:last-child{font:500 12px ui-monospace,Consolas,monospace}
+#frames{font-size:12px}.side{height:52px}
+aside{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:15px}
+#jump{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px}
+#jump button{font:500 13px system-ui,sans-serif;padding:4px 10px;min-height:32px}
+#jump button.selected{color:white;background:#123753;border-color:#123753}
+#jump button.split{margin-left:6px;border-left:4px solid #a35626}
+#jump button.fork{background:#fdf6e5;color:#873b20}
+#jump button.fork.selected{background:#85411b;color:white}
+#extra{font-size:13px;color:#455564;margin-top:10px}#extra b{color:#122739}
+#phase{font-size:16px;color:#223950;}
+#cue{font:normal 21px Georgia,serif}
+#counter{font-family:ui-monospace,Consolas,monospace;color:#1b6e68}
+#view{font-size:14px;color:#124948;flex:2 1 310px}
+</style></head>
+<body><main>
+<header><div><b class="kicker" id="kind"></b><h1>When the names change</h1></div>
+<p>One film, three invented words and five questions. Then the same memory faces two futures. On the left the words keep their meanings. On the right two meanings switch. Can the model update only what changed?</p></header>
+<nav>
+ <div><label for="episode">Film and invented words</label><select id="episode"></select></div>
+ <div><label for="rounds">Updates on second legend</label><select id="rounds"></select></div>
+ <div id="view"></div>
+</nav>
+<div class="cards" id="cards"></div>
+<section class="control">
+<div class="slide"><button id="play" disabled>Play</button><input id="seek" type="range" min="0" max="100" value="0" step="1" aria-label="Time"><span id="clock">0.00 s</span></div>
+<div class="row"><strong id="phase"></strong><button id="step">+1 tick</button><button id="last">End of turn</button><select id="speed" aria-label="Playback speed"><option value=".5">½×</option><option value="1">1×</option><option value="2">2×</option><option value="4" selected>4×</option><option value="8">8×</option></select></div>
+<div id="jump"></div></section>
+<aside><span id="counter"></span><span id="cue"></span></aside>
+<p id="extra"><b>How to read the replay.</b> The picture and word labels are gone when a question arrives. A red square is a press. A blue square is the released pointer. Each key must be reached and tapped, including the green submit key. Frames are reconstructed from the simulator and the actual three output currents. After the fork, turns are shown side by side. The faster side pauses at each boundary for the other to catch up. No changes are made to either side’s saved actions.</p>
+<footer id="foot"></footer></main>
+<script>
+"use strict";
+const data=/*PRIVATE*/{};
+const el=k=>document.getElementById(k),keys=["sham","change"];
+for(const [i,k] of keys.entries()){
+ let card=document.createElement("section");card.className="card";
+ card.innerHTML='<div class="side"><strong>'+(i?"B · Two labels swap":"A · Labels stay put")+'</strong><span id="p'+i+'"></span></div><div class="screen"><canvas width="800" height="450" id="c'+i+'" aria-label="Simulated display '+(i+1)+'"></canvas></div><div class="results"><div><div class="number">Typed</div><div class="name" id="typed'+i+'"></div></div><div class="flag" id="result'+i+'"></div><div class="stats" id="check'+i+'"></div></div>';
+ el("cards").appendChild(card);
+}
+el("kind").textContent="CIRCUIT  /  INVENTED WORDS  /  "+data.family+"  /  SEED "+data.seed;
+data.cases.forEach((q,i)=>el("episode").add(new Option(q.names.join(" · ")+"   /   "+(q.kind==="transfer"?"new roles":"familiar roles"),i)));
+el("episode").value=String(data.cases.length-1);
+data.cycles.forEach(v=>el("rounds").add(new Option(v+(v===1?" update":" updates"),v)));
+if(data.cycles.includes(4))el("rounds").value="4";
+let ready=false,active=false,pos=0,tiles=[],ep,v,span=0,scale=0,epoch=0,stamp=0,chosen=0,cache=new Map(),current=0;
+function build(){
+ tiles=[];span=0;
+ const add=(desc,a,n,b=a)=>{tiles.push({desc,a,b,start:span,len:n});span+=n};
+ add("Film",v.film.concat(Array(data.blank).fill(-1)),v.film.length+data.blank);
+ for(let c=0;c<=1;c++){
+  const l=c?v.sham:v.first,r=c?v.change:v.first;
+  const board=p=>Array(data.shine).fill(p.plate).concat(Array(data.blank).fill(-1));
+  add(c?"New legend":"First legend",board(l),data.shine+data.blank,board(r));
+  for(let i=0;i<5;i++){
+   let a=l.replies[i],b=r.replies[i];
+   add((c?"Again ":"Q ")+(i+1),a,Math.max(a.track.length,b.track.length),b);
+  }
+ }
+ el("jump").replaceChildren();
+ tiles.forEach((q,j)=>{
+  const b=document.createElement("button");
+  b.textContent=q.desc;b.onclick=()=>go(q.start);
+  if(j>=7)b.className=j===7?"split fork":"fork";
+  el("jump").appendChild(b);
+ });
+ el("seek").max=span-1;
+}
+function show(i,q,index){
+ const g=el("c"+i).getContext("2d"),p=i?q.b:q.a;
+ const badge=el("result"+i),typed=el("typed"+i),check=el("check"+i);
+ badge.className="flag";
+ if(Array.isArray(p)){
+   const id=p[index];
+   if(id===-1){g.fillStyle="white";g.fillRect(0,0,800,450)}
+   else g.drawImage(cache.get(id),0,0);
+   badge.textContent=id===-1?"Memory only":"Observing";typed.textContent="···";
+   check.textContent="No action";el("p"+i).textContent=id===-1?"Blank":q.desc;
+   return;
+ }
+ const j=Math.min(p.track.length-1,index),final=p.release!==null&&j>=p.release;
+ const [id,x,y,down,txt,dropped]=p.track[j];
+ g.drawImage(cache.get(id),0,0);g.fillStyle=down?"rgb(187,50,90)":"rgb(24,80,160)";g.fillRect(x-4,y-4,9,9);
+ typed.textContent=txt.padEnd(3,"·");
+ el("p"+i).textContent=(index>=p.track.length?"Paused · ":"")+(j*.02).toFixed(2)+" s"+(dropped?" · 1 lost tap":"");
+ badge.textContent=final?(p.ok?"Correct":p.delivered?"Wrong name":"Typing fault"):(down?"Pressed":"Typing");
+ if(final)badge.className+=p.ok?" ok":" error";
+ check.textContent=final?"Expected "+p.expected:(p.untouched?"Same person":"Moving object");
+}
+function seek(t){
+ if(!ready)return;
+ pos=Math.round(Math.max(0,Math.min(span-1,t)));
+ current=tiles.findIndex(q=>q.start+q.len>pos);
+ const q=tiles[current],index=pos-q.start;
+ el("seek").value=pos;el("clock").textContent=(pos*.02).toFixed(2)+" / "+((span-1)*.02).toFixed(2)+" s";
+ for(let i=0;i<=1;i++)show(i,q,index);
+ el("phase").textContent=q.a.question||q.desc;
+ for(const [i,b] of Array.from(el("jump").children).entries())b.classList.toggle("selected",i===current);
+ el("counter").textContent=current<7?"One shared history":"Two different histories";
+ el("cue").textContent=current<7?"Both sides have exactly the same experience.":current===7?"Only the two labels change between A and B.":q.a.untouched?"This answer should remain the same.":"The same question now needs different answers.";
+}
+function pause(){active=false;el("play").textContent="Play"}
+function go(t){pause();seek(t)}
+function play(){
+ if(!ready)return;
+ if(active)return pause();
+ if(pos===span-1)seek(0);
+ stamp=performance.now();chosen=pos;active=true;el("play").textContent="Pause";requestAnimationFrame(frame);
+}
+function frame(now){if(!active)return;let t=chosen+Math.floor(Math.max(0,now-stamp)/20*Number(el("speed").value));
+ if(t>pos)seek(t);if(pos===span-1)pause();else requestAnimationFrame(frame)}
+async function setup(){
+ const id=++epoch;
+ pause();ready=false;el("play").disabled=true;
+ ep=data.cases[Number(el("episode").value)];v=ep.branch[el("rounds").value];build();
+ let needed=new Set();
+ for(let tile of tiles)for(let p of [tile.a,tile.b]){
+   if(Array.isArray(p))p.filter(r=>r>=0).forEach(j=>needed.add(j));
+   else p.track.forEach(row=>needed.add(row[0]));
+ }
+ for(let j of cache.keys())if(!needed.has(j))cache.delete(j);
+ await Promise.all([...needed].map(async j=>{
+  if(cache.has(j))return;
+  let img=new Image();img.src="data:image/png;base64,"+data.frames[j];await img.decode();
+  if(id===epoch)cache.set(j,img);
+ }));
+ if(id!==epoch)return;
+ let hit=[...v.first.replies,...v.sham.replies,...v.change.replies].filter(x=>x.ok).length;
+ el("view").textContent=(ep.label==="close"?"Shared first two letters. ":"Distinct spellings. ")+hit+" of 15 answers correct across the two continuations.";
+ el("foot").textContent="Saved state "+v.sham.source.slice(0,13)+" · Frozen fit · 20 ms per simulated tick · Offline";
+ el("play").disabled=false;ready=true;seek(0);
+}
+el("play").onclick=play;el("step").onclick=()=>go(pos+1);
+el("last").onclick=()=>go(tiles[current].start+tiles[current].len-1);
+el("seek").oninput=ev=>go(Number(ev.target.value));
+el("speed").onchange=()=>{chosen=pos;stamp=performance.now()};
+el("episode").onchange=el("rounds").onchange=setup;
+setup();
+</script></body></html>

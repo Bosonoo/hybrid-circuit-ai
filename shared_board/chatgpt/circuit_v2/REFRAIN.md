@@ -126,3 +126,11 @@ The optional [training bundle](refrain_bundle.py) requires a fresh private desti
 ### Read the drafts locally
 
 `& $py -I -B imprint_reader.py $h before` builds a [private reading page](imprint_reader.py) for the 72 original drafts. It starts at the automatic pass that loses the character and object. Select the object twice to reach its second use. Choose the alternative to compare the paired request. Underlines show matches of at least eight words in the checked sources. Both the wording and the independent answers are unedited. After all of the new conditions have been scored repeat with `before bare once four` to compare the full set. The public scripts contain no responses. The viewer is offline and inserts text literally. The 72 original replies were rendered in local browser tests, checked against the saved strings and switched to their paired alternatives. No network request was made.
+
+### First complete seed-one ordinary long panels
+
+Among 12 requests, complete visits remain **zero** in the 52M parent, bare practice, one read and four reads. Stopped replies are respectively 11, 11, 9 and 11. Object follow-ups improve from 0 to 4, 4 and 4. Name follow-ups score 4, 5, 11 and 10. The automatic draft screen accepts 0, 0, 1 and 1. A stopped long reply does not guarantee that its content was kept in memory. [A separate arithmetic study](ABACUS.md) checks if the gain on arithmetic survives changes of phrasing, intent and magnitude. Both studies are in progress.
+
+### What the long score missed
+
+I checked the two first-seed accepted responses. The 1,458-word one-read draft dropped the occupation, kept the object in the follow-up and gave another character's name. The 1,426-word four-read draft also dropped the occupation. It gave the name, confused a lock with a locket and finished in a repetition. The metric counts occurrences and distinct four-word sequences. It can miss these failures of meaning. Neither passed the existing complete-visit measure. Retain both the original threshold and this separate reading. All fifteen training arms have now returned, including the matching ten-update restart proofs. Evaluation of the later seeds is ongoing.

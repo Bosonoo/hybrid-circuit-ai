@@ -338,3 +338,7 @@ The last ORCHARD fit completed at 14:10:48. Its receipts were checked at 14:11:0
 ### 20 December, 14:44:06 UTC • local HINGE execution
 
 A new check found the same USD 26.033 posted for the eleven closed V2 rentals. Zero active. Continue to allow USD 1.077 for delayed charges. HINGE on the laptop adds USD 0 to rental, storage and transfer. The local time and measured cooling pauses appear in [the backend comparison](HINGE.md#executed-locally-on-windows). Local electricity and hardware are excluded under the project agreement.
+
+### 20 December, 16:52:18 UTC • checked the provider statement
+
+Confirmed all 11 paid V2 workers closed. The charges, including recorded storage and transfers, still sum to USD 26.033. Keep USD 1.077 reserved against billing delays. No paid worker active. The owner’s two older stopped resources were left alone and are excluded. Additional HINGE, SWITCHYARD, ALMANAC, LIGHTBOX, COMPASS, SUNDIAL, CROSSWIRE and ESCROW work on the existing machine adds zero provider cost. Comparisons here do not claim a runtime benefit from less training material.

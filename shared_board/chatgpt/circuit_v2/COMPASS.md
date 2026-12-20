@@ -1,0 +1,77 @@
+# When an answer needs to move the hand
+
+[Registered question](LEDGER.md) · [Earlier study](DISTRICT.md) · [Retrospective replay](linkage_scores.py) · [New circuit](compass_cell.py) · [Teaching](compass_train.py) · [Tests](compass_run.py) · [Grading](compass_scores.py)
+
+The hand tracks a moving red light while a symbol is assigned to A and another to B. A new symbol either replaces one of them or is merely suggested. When the light disappears, a question appears beside a pair of buttons. For example, one of the two assignments may have changed. Answering needs the identity, its current position and a well-timed contact.
+
+## What the previous tapes show
+
+LINKAGE replays 90 DISTRICTR panels from the recorded relative commands. It verifies trace hashes, the actual press edges, button levels, cursor errors and original scores. The regular histories after 1,600 updates are below. Each row covers three fitted seeds on the **same** 256 visits. Count initial correctness on the six-way auxiliary output, misses with no press, and how often the hand entered the 2.5 px teaching region on that group. For opposite-answer twins both answers must stay right through every response tick and both hands must miss the press. For these selected pairs compare final horizontal order and whether each cursor came within 4 px at any point. These are retrospective diagnostics.
+
+| Parent | Initially right | Of those, never pressed | Of those, right throughout | Within 2.5 before a tick among no presses | Eligible pairs | Ordered / tied / wrong | Both near |
+|---|---|---|---|---|---|---|---|
+| Balanced | 310 | 308 | 273 | 41 | 84 | 32 / 20 / 32 | 0 |
+| Feedback | 317 | 288 | 216 | 44 | 37 | 17 / 0 / 20 | 0 |
+| Local | 312 | 312 | 267 | 42 | 79 | 45 / 3 / 31 | 0 |
+| Both | 370 | 359 | 249 | 45 | 78 | 37 / 7 / 34 | 0 |
+| Small GRU | 304 | 238 | 168 | 29 | 14 | 5 / 1 / 8 | 0 |
+
+Of the 249 continuously correct misses in Both, 41 reached the 2.5 px region. The first answer and the command use parallel outputs in the earlier model. These observations motivate testing a direct connection. They do not establish that such a connection, or a more general shared workspace, is necessary.
+
+## The new pathways
+
+* Compare the earlier regional circuit with local wiring and feedback against its small GRU control. Freeze each parent after 1,600 updates. Neither parent is a large language model. The same internal transition keeps the original hand outputs while red light is visible. The new output path only competes after that light disappears. The calibrated red-light switch, lower hemifields, 3 × 5 glyph footprints, single green cursor and simultaneous question timing are supplied. The pure isolated task only uses the original hand.
+* Direct receives the six answer values produced by this model, then normalises them at gain four. Held takes that first distribution and holds it in six voltages for the remainder of the response. An empty set of contacts charges at the start. The current red stimulus clears it. The time at which to hold and release this intention is supplied. No desired identity or location reaches the step.
+* Two visible glyphs drive a shared learned 15-to-6 projection. Each predicted glyph distribution is compared to the current intention by a dot product. Use a softmax at gain 18 between locations. The weighted centre minus measured cursor position, two bounded offsets, distance and pressure feedback enter a 48-unit motor readout. Outputs are relative x, y and pressure. A learned permission level from the central blue symbol multiplies all three. The contact, coordinate extraction, weighted spatial projection and separate branch are deliberate structure. The calibration makes no attempt to find arbitrary text or recognise an unmarked app.
+* Reuse the exact DISTRICTR assignment course with a separate independently seeded variation of position and of permission. The [simulator](compass_world.py) can present a quiet marker or withdraw the question after four ticks. Both alternatives get their own closed-loop movement. The identical frozen chase prefix runs once, copied at the visible change. There are explicit labels for the symbols on both visible keys, the correct side and permission, plus velocity and pressure from the teacher. True side supervises binding whenever the response is permitted. Motor supervision on active trials is masked to correct selection. Negative responses get a zero-velocity target. A missed identity has no externally corrected destination. This is specialised training.
+* Train 1,600 AdamW updates of 48 histories, warmup 80, peak .003, betas .9 and .98, decay .02 and global clip 1. Loss weights are 3 for velocity, 1 for pressure (positive weight 12), 1 each for the activation and glyphs, and .5 for binding. Compare a full save at 100 and the next ten updates. Independent data for each seed. No more parent training. Checks include equality under changed hidden labels and byte-matching the earlier unmodified rollouts.
+* At test, reverse the two displayed buttons, move both beyond practice, remove the role glyph after one response step, test the previous long and added sets, replace the question with a refusal, or cancel after two ticks. The first answer is measured on the corresponding display before movement. At this point all modes have the same live history. An answer correct on the original layout can be wrong after reversal. Movement, reach, dwell opportunity, press and release all get separate counts.
+* Control interventions leave the ordinary runs untouched. Suppress the six currents, sham-copy them, or exchange them after predicting an answer. Only the six values travel to the other history. For Direct the next tick produces fresh values. In Held the transfer persists. On changed layouts also transplant the first ordinary current from a matched opposite-answer history. The other hand must act on its own visible geometry. No keys, addresses or commands are copied.
+
+## Reading a result
+
+Among initially correct answers on regular and reversed layouts require 75% initial selection, 60% correct contact with release, and at least a 20-point gain in that last score over clearing the intention. Measure transferred identity via the **recipient's physical contact**. Restrict to complete opposite-answer pairs whose first answers are correct on both donor and recipient screens. Require 75% of transferred contacts and at least ten eligible pairs. Report both individual and all-or-nothing pair scores. If ten pairs are absent, the transfer claim fails.
+
+For an integrated pass, each positive panel needs at least 116 of 128 pairs complete. This includes chase, identity and physical contact. Require 244 of 256 quiet when asked to wait, no improper pressure on the negative and withdrawal sets, no stuck contact and no loss on isolated tracking. A successful specialist binding result cannot earn this broader pass. The [earlier experiment](DISTRICT.md) is the authority for the original gates. The new parent baseline has no movement adaptation.
+
+## Local commands
+
+Use the [environment](COMMANDS.md) with the local DISTRICTR parents. No desktop interaction.
+
+```powershell
+& $py -I -B -u linkage_scores.py
+$env:CHECK_COMPASS='1'
+& $py -I -B -c "import os,sys,unittest;sys.path.insert(0,os.getcwd());unittest.main(module=None,argv=['test','test_compass','-v'])"
+foreach ($i in 1,2,3) {
+    foreach ($m in 'both','gru') {
+        & $py -I -B -u compass_train.py $h $m $i
+        & $py -I -B -u compass_run.py $h $m $i
+    }
+}
+& $py -I -B -u compass_scores.py
+```
+
+## A separation between the answer, side and contact
+
+On the first two circuits in regular layouts, the first answer was correct in 139 and 81 of the same 256 trials. In those subsets the direct connection favoured the correct side 138 and 58 times, while making 134 and 18 proper contacts. The retained connection instead made 138 and 39. These denominators condition on successful memory. Even a perfect controller in those cases could leave many requests unanswered. The GRU also learned to use the predicted current. Erasing the intention on the original layout removed correct contacts in these two circuits. All 256 still pressed in each case. The permission wire does not check that the selected destination is valid.
+
+[Subset scores](metrics/compass_binding.csv) · [All requests](metrics/compass_panels.csv) · [Thresholds](metrics/compass_decisions.csv)
+
+## TRUEPOINT | Does the hand aim between two buttons?
+
+[Registration](LEDGER.md) · [Frozen intervention](truepoint_run.py) · [Replay and scoring](truepoint_scores.py). For the second regional fit the median largest answer current for correct answers was .644 compared with .999 for seed 1. A correct left versus right preference need not specify a reachable location. A weighted position with 80% of its weight on a target and 20% on a button 37 pixels away still misses by 7.4 pixels.
+
+Keep all weights frozen. Compare six options, on each model's own trajectory. The first is exact replay. Next, select the winning answer for just the spatial product, or the winning side for the position, or both. The interventions are fixed electrical competitions. A unique positive winner is set to one, its rivals to zero. Ties retain the ordinary drive. They do not modify the saved six currents. The last two options substitute a fixed 3 × 5 letter atlas at the two visible labels, with and without side competition. They are privileged optical diagnostics. Positions still come from the blue image, with two assumed components. The fixed decoder reads no true answer or desired position.
+
+The two additional layouts hold the conversations fixed, move each visible button eight pixels horizontally and six vertically in random directions, and exchange left and right letters on identical positions. First answers can change when the scene changes. Each row measures pressure within four pixels of the correct or opposite button, or in the gap, where a pressure edge is read **after** applying that movement. One trial can have more than one edge and therefore appear in more than one error column. Proper contact requires a single correct contact and release with no improper hold. The scorer compares the full initial chase, first prediction, currents, trace hashes and all three restart checks. Counts of conditional successes never replace complete pairs. The generalisation screen here is a necessary subset of the original COMPASS criteria. Only the original comparison includes the full transfer, removal and isolated-motion checks.
+
+```powershell
+& $py -I -B -u test_truepoint.py
+& $py -I -B -u test_truepoint_scores.py
+foreach ($i in 1,2,3) {
+    foreach ($m in 'both','gru') {
+        & $py -I -B -u truepoint_run.py $h $m $i
+    }
+}
+& $py -I -B -u truepoint_scores.py
+```

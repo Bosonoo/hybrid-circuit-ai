@@ -1,0 +1,47 @@
+# Reading the same request in a different font
+
+[Registration](LEDGER.md) · [Earlier event test](ALMANAC.md) · [Practice data](training_fonts.py) · [New styles](lightbox_raster.py) · [Visual contacts](lightbox_cell.py) · [Fit](lightbox_fit.py) · [Desk trial](lightbox_run.py) · [Scoring](lightbox_scores.py)
+
+ALMANAC could lose the sequence when only the print changed. An unfamiliar letter can distort both the instruction and the target under the hand. Test whether a local wiring pattern is better than the same number of connections spread over the glyph. No target-style calibration step is available during the interaction.
+
+## Signals, practice and controls
+
+Each appearance of a letter receives the old normalized 16 by 8 ink samples from a real simulator frame. The RGB sensor still assumes a marked owner line, a caret, fixed 8-pixel spacing, an isolated 16-pixel-high cell and coloured pad outlines. Even a perfect result here would leave line finding, unfamiliar layouts, proportional type, natural documents and reading a live screen unproved. No external OCR, hidden string, font ID or teacher is available to the actor. The original optical matrix uses both familiar fonts as templates. It receives the same normalized ink.
+
+Replace that projection with two successive arrays of local 3 by 3 couplings, 12 and 24 channels, bounded tanh drive and 2 by 2 pooling. A spatial 4 by 2 grid feeds 96 contacts, then the 95 printed character currents. Integration is inside the same step as the previous sensor and uses no separate recurrent state. The scrambled version permanently permutes all 128 sites before the first local operation. No samples are lost. It has exactly the same parameters, initial values, inputs and operations after that permutation. Compare the numbers on the original and scrambled controls separately. The local receptor has 30,479 coefficients, replacing 24,510 in the original projection. There are 5,969 extra coefficients. The ordinary alphabet conversion and every subsequent electrical operation stay fixed.
+
+* Practice only the first two original faces and the 72 PRINTR arrays. Each glyph has a supplied character label. Draw 20% of presentations from the first two faces. On 55% apply a uniform shift up to 0.8 pixels horizontally and 1.1 vertically, a mixture of 0 to .4 of a blurred image, and gain from .7 to 1.4. Normalize input energy again.
+* Train on 1,600 batches of 128, AdamW, warmup 100, peak .003, cosine to 5% of peak, decay .01 and global clip 1. Use seeds 1, 2 and 3. Restart the training state including the input generator at 100 and require the next ten losses, update records and weights to match. Require the same digest of all 204,800 training presentations and labels per wiring pair.
+* Test every printed ASCII symbol on eight styles. The original pair are Consolas regular and bold at 14. The next two are Courier New and Lucida Console at 13. The third pair is Consolas at 12 and 13. Together those six have been seen in previous experiments. Two fresh arrays are Courier New bold and Lucida Console at 14. The two new renders each contain 95 distinct glyphs. Only font identifiers, settings and hashes are public.
+
+## Frozen integration
+
+Each visual fit is used by three independently trained ALMANAC bodies with the same seed. This repeats the same optical test, not three more vision fits. Use the across wiring throughout regardless of the within-row scores. Its inter-event routing and verbal answers are frozen. There are 48 story visits per style pair, 24 descriptions under two temporal directions, with six questions each from the saved state. Across all four panels the text and scene assignments stay matched. Recheck every original answer, read, state fingerprint and routing result on the two earlier panels with the original projection.
+
+An answer needs the full text of the relevant input and the right output with permission. An integrated story needs all six. Compare the number losing this score despite correct visual input. Test the local eye with actual relative motion and button levels on the second and fourth pairs. Include a play request and a request to explain without movement. Recheck event order, cancellation, restored ticks and any stuck input in the [recorded replay](lightbox_scores.py).
+
+Narrow result requires 25 more exact lines than both controls on each unfamiliar pair with no more than one lost familiar line. Print target is 95/95 per style plus 336/336 lines for each pair. Integration needs at least 40 of 48 six-answer histories per pair and at least 40 precise completed play sequences per tested pair, no attempted press or movement on refusal, no stuck input and at most two lost familiar histories. A ceiling in an easy control can prevent the narrow pass. Keep the measures separate.
+
+## Local commands
+
+See [environment](COMMANDS.md). The local font builder uses an interpreter with Pillow 13 and the installed fonts. Original font arrays and the parents are private. Use a clean data root for initial generation of the earlier style arrays.
+
+```powershell
+& $pil -I -B letterpress.py
+& $pil -I -B training_fonts.py
+& $pil -I -B lightbox_raster.py
+& $py -B -m unittest test_lightbox test_lightbox_scores
+foreach ($i in 1..3) {
+    & $py -I -B -u lightbox_fit.py $h $i
+    foreach ($f in 'balladlarge','briefbase','equalres') {
+        & $py -I -B -u lightbox_run.py $h $f $i
+    }
+}
+& $py -I -B -u lightbox_scores.py
+```
+
+Measurements proceed on the existing computer, without any paid job or operating-system input. No additional font files are distributed.
+
+## First visual fit with the 52M body
+
+With the old projection, local contacts and scrambled contacts respectively, complete lines out of 336 were 336/336/336 on familiar fonts, 50/28/28 on the second pair, 0/198/0 on the smaller sizes and 0/0/0 on the two new styles. The local version gave 24 complete six-branch histories out of 48 on the smaller sizes. The new styles still gave none. One useful size effect therefore coincided with worse reading on another font and failed transfer to two new styles. On the second and fourth pairs respectively the local receptor produced three and zero correct play selections. Physical restraint was also unreliable. This is an early negative on the combined requirement.

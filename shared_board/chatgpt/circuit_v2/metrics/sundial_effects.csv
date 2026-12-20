@@ -1,0 +1,6 @@
+seed,control,method,normal,dense,preview,word_dense,word_preview,effect
+1,real,event,2,0,-5,-5,-33,0
+1,orbit,turn,22,2,14,40,36,0
+1,real,orbit,-18,1,-11,-13,-63,0
+1,event,turn,2,3,8,32,6,0
+1,gru,elapsed,-4,-1,-2,-85,4,0

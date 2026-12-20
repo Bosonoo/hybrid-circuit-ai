@@ -4,6 +4,12 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Using an answer to move the hand](COMPASS.md) tests whether a stored intention still moves the pointer to the correct symbol after its location changes. [Carrying a route across stories](TRANSPOSE.md) swaps just one set of learned charges between two unfinished trips.
+
+[Learning when to keep a fact](ESCROW.md) tests a decision at the end of a spoken turn. [Two clocks](SUNDIAL.md) separates time since a change from its place in a sequence. [Printed instructions](LIGHTBOX.md) tests whether a different electrical connection pattern can read small letters in new typefaces. Studies in progress report partial results separately.
+
+[Event order](ALMANAC.md) asks six different questions after a single account, including whether the hand should actually perform the sequence. [Interruption tests](CROSSWIRE.md) isolate what a memory loses during a distraction and while hearing a question.
+
 [When the ending comes first](SWITCHYARD.md) tests learned connections between three memories. One pair of screens lists the same landmarks but asks for the opposite trip. Compare selecting a plan, drawing it and leaving the page blank.
 
 [Drawing a three-panel trip](FRIEZE.md) separates a calibrated pen with supplied choices from the harder task of choosing the right illustrations from a visible message. The latter test also asks the model to leave the paper untouched.

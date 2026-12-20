@@ -93,3 +93,34 @@ The [runner](hinge_home.py) enables the local implementation for this training p
 | Highest sampled temperature in C | 77 | 78 |
 
 [Four local proofs](metrics/hinge_local_comparison.csv) match through step 110, including the independent restart, 40,960 decisions, carried state, optimiser, weights and loss trace. [Milestones](metrics/hinge_local_training.csv) · [Verified full-course stages](metrics/hinge_home.csv). Waiting for cooling is included in the full-course time. It can reduce sustained throughput considerably. The 4.03-fold calibration ratio is specific to the two implementations on this device. It is not a comparison with the rented hardware or a measure of language quality.
+
+## First Windows comparison
+
+The first full runs in [the time ledger](metrics/hinge_home.csv) reached 4,096 in both arms. Each has 52,037,152 parameters, 16 streams and 256 contacts per stream. Excluding the separately charged restart check, the fitted intervals from 100 took 2,236 and 2,512 seconds of wall time with 1,312 and 1,573 seconds spent cooling. Peak measured temperature 79°C. Training receipts give 7,377 and 6,576 positions per second. Neither result benefits from an extra rented device.
+
+| One-read 52M, first seed | Direct complete | Natural complete | Order complete | Direct false adoption | Natural false adoption |
+|---|---|---|---|---|---|
+| Original | 1 | 2 | 3 | 10 | 3 |
+| Paired exposure | 4 | 10 | 8 | 22 | 9 |
+| Same exposure plus additional loss | 5 | 13 | 11 | 21 | 9 |
+
+Every column is out of 48. In the direct condition real corrections went from 13 to 32 to 30. Better acceptance also meant accepting ideas that were only being discussed. On the original long screen in the third arm, one of twelve [drafts](metrics/hinge_drafts_1.csv) reached 1,499 words, stopped and passed the question and revision checks. A read of that private text found multiple changes in the spelling of the central character's name. No draft in that arm completed the newer long screen. The automatic length, mention and repetition checks miss inconsistencies, and those successful tests do not establish originality. Await the other fits, including source-span analysis, before judging the change.
+
+## Read both branches locally
+
+The first complete direct comparison on the one-read 52M model covers 168 starting histories across the five tasks. Count each once per arm. No clean statistical comparison follows from pooling them. They vary in length and reuse case material.
+
+| First seed | Correct real change | Correct discussion | Adopted discussed idea | All four later answers | Whole exchange |
+|---|---|---|---|---|---|
+| Previous | 37 | 111 | 18 | 8 | 8 |
+| Paired lessons | 90 | 78 | 45 | 25 | 24 |
+| Additional term | 99 | 81 | 43 | 32 | 28 |
+
+[Private replay builder](hinge_turns.py) verifies the recorded questions, answer files, settings and scores before writing a local page. It displays the actual reply with its expected value underneath. Nothing is resampled. The earlier and competing courses are both present. [Replay check](hinge_turns_check.py) exercised all 504 histories and 3,528 utterances without any live window. A later volume can cover more seeds once completed. The separate [long-draft viewer](hinge_reader.py) needs all eight training arms and all three source scans for each selected seed. A HINGE-only match on a parent draft is a comparison to a later course the model had not seen. Do not attribute that overlap to past exposure.
+
+```powershell
+& $py -I -B -u hinge_turns.py $h change_or_idea --arms onceballadlarge --seeds 1
+& $py -I -B -u hinge_turns_check.py $h change_or_idea
+# After all first-seed drafts and source comparisons exist
+& $py -I -B -u hinge_reader.py $h hinge_stories_1 --seeds 1
+```

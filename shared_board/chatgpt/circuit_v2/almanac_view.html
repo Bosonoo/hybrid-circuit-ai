@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which came first? • Circuit V2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f2e9;color:#153b37;font:16px/1.46 system-ui,sans-serif}
+main{max-width:1190px;margin:auto;padding:30px 4vw 48px}
+header,.flow,.switch{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between}
+h1,h2,p{margin:0}
+h1{font:500 clamp(36px,6vw,62px)/1.09 Georgia,serif;letter-spacing:-.04em;margin-bottom:10px}
+p{color:#445e5a;max-width:78ch}
+b,small,label{font:600 12px/1.3 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+small{color:#316863}
+h2{font:500 clamp(20px,2.1vw,26px)/1.28 Georgia,serif;min-height:2.6em;margin:7px 0 16px}
+button,select{font:600 14px/1.3 system-ui;border:1px solid #b4c5bc;color:inherit;padding:10px 12px;background:#fffefa;border-radius:8px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #cd773d}
+button:hover{background:#e0eee0}
+button.go{background:#145047;color:white;min-width:100px;border:1px solid #145047}
+label{display:grid;gap:6px}
+nav{border-block:1px solid #b5c3bb;padding-block:19px;margin:24px 0}
+.switch{justify-content:space-between;margin-bottom:14px}
+#which{font-size:14px}
+#sample{min-width:75px;text-align:center}
+#stat{font:500 21px/1.3 Georgia,serif}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{background:#fffefa;border:1px solid #d9dbce;border-radius:14px;padding:20px;min-width:0}
+article:nth-child(2){border-top:4px solid #cc7c42;padding-top:17px}
+article:first-child{border-top:4px solid #327e72;padding-top:17px}
+#playbox{margin:18px 0 12px}
+input{flex:1;min-width:120px;accent-color:#126455}
+canvas{width:100%;height:auto;display:block;border-radius:10px}
+.par{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:9px 0;border-top:1px solid #e2e6db;font-size:14px}
+.par strong{display:block;font-size:14px;color:#177366}
+.par.bad strong{color:#9e3727}
+.par em{display:block;font-size:12px;font-style:normal;color:#7c4c36;padding-top:2px}
+small.fail{color:#9e3727}
+.tag{display:flex;justify-content:space-between}
+.notes{font-size:13px;margin-top:22px}
+[hidden]{display:none!important}
+#where{font-variant-numeric:tabular-nums;min-width:104px}
+@media(max-width:760px){.cards{grid-template-columns:1fr}article{padding-inline:12px}main{padding:18px 12px}nav{margin-top:15px}h2{min-height:0}.par{font-size:13px}}
+</style><main>
+<header><small>Circuit V2 &nbsp; / &nbsp; ALMANAC</small><span id="which"></span></header>
+<h1>Which came first?</h1>
+<p>One word changes the order of events. Each question starts from the circuit’s saved reading of the same message. Compare the two accounts and the six replies.</p>
+<nav class="flow">
+<label>Test<select id="panel"><option value="familiar">New combinations</option><option value="wording">New story phrasing</option><option value="question">New questions</option><option value="repeat">Repeated events</option><option value="later">Later swap</option><option value="long">Four events</option><option value="font">Unseen fonts</option></select></label>
+<label>Connections<select id="arm"><option value="across">Across memories</option><option value="local">Within each memory</option></select></label>
+<div><label>Story pair</label><div class="flow"><button id="prev" aria-label="Previous pair">←</button><span id="sample"></span><button id="next" aria-label="Next pair">→</button></div></div>
+</nav>
+<div class="switch"><div id="stat" aria-live="polite"></div><button id="miss">Jump to a miss</button></div>
+<div id="playbox" class="flow"><button class="go" id="play">Replay</button>
+<select id="kind" aria-label="Action request"><option value="0">Play in order</option><option value="1">Explain only</option></select>
+<input id="seek" type="range" aria-label="Position in recording" min="0" value="0" step="1"><span id="where"></span></div>
+<div class="cards">
+<article><div class="tag"><small>Before</small><small id="score0"></small></div><h2 id="sentence0"></h2><canvas width="800" height="340" id="view0" aria-label="Before pad replay"></canvas><div id="list0"></div></article>
+<article><div class="tag"><small>After</small><small id="score1"></small></div><h2 id="sentence1"></h2><canvas width="800" height="340" id="view1" aria-label="After pad replay"></canvas><div id="list1"></div></article>
+</div>
+<p class="notes" id="foot"></p>
+<p class="notes">All six responses must match the requested words, stopping point and permission. A reading error also costs the answer. The word order and permission are short specialised outputs. The motor sees marked buttons on a simulated desk. No connection to the operating system.</p>
+</main>
+<script type="application/json" id="records">__PAYLOAD__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("records").textContent),el=id=>document.getElementById(id);
+const family={balladlarge:"52M circuit",briefbase:"5M circuit",equalres:"5M GRU"};
+el("which").textContent=family[data.family]+"   /   Seed "+data.seed;
+const pairCount=24;
+let j=0,frame=0,clips=[],last=0,clock,playing=false;
+function words(v){return v[1]+(v[2]?" (no stop)":"")+(v[0]?" · play":"");}
+function item(tag,txt){const n=document.createElement(tag);n.textContent=txt;return n;}
+function pair(k){
+ const r=data.panels[el("panel").value][2*j+k],s=r[el("arm").value];
+ el("sentence"+k).textContent=r.text;
+ const right=s.correct.reduce((a,b)=>a+b,0);
+ const mark=el("score"+k);
+ mark.textContent=r.read[0]?right+" / 6 exact":"Reading error";mark.className=right===6?"":"fail";
+ const list=el("list"+k);list.replaceChildren();
+ r.questions.forEach((q,i)=>{
+  const row=item("div","");row.className=s.correct[i]?"par":"par bad";
+  row.append(item("span",q));const out=item("div","");out.append(item("strong",words(s.spoken[i])));
+  if(!s.correct[i])out.append(item("em","Needed "+words(r.expected[i])+(r.read[i+1]?"":" · missed question pixels")));
+  row.append(out);list.append(row);
+ });
+}
+function draw(k){
+ const clip=clips[k],p=Math.min(frame,clip.trace.length-1),[x,y,down,n]=clip.trace[p];
+ const c=el("view"+k).getContext("2d");
+ c.fillStyle="#e7eee8";c.fillRect(0,0,800,340);
+ c.font="600 23px system-ui";c.fillStyle="#1c4a46";
+ c.fillText(n?clip.events.slice(0,n).join("   /   "):"No buttons released",20,35);
+ for(const [a,b,word] of clip.keys){
+  c.fillStyle=down&&Math.abs(x-a)<=36&&Math.abs(y-b)<=17?"#de9564":"#ffffff";c.fillRect(a-36,b-107,73,35);
+  c.strokeStyle="#457269";c.lineWidth=1.5;c.strokeRect(a-36,b-107,73,35);c.fillStyle="#163e39";
+  c.textAlign="center";c.font="600 20px system-ui";c.fillText(word,a,b-83);c.textAlign="start";
+ }
+ c.beginPath();c.strokeStyle="#58918393";c.lineWidth=3;
+ for(let t=Math.max(0,p-46);t<=p;t++){const v=clip.trace[t];if(t===Math.max(0,p-46))c.moveTo(v[0],v[1]-90);else c.lineTo(v[0],v[1]-90);}
+ c.stroke();c.beginPath();c.arc(x,Math.max(8,y-90),down?10:7,0,2*Math.PI);c.fillStyle=down?"#b93726":"#085385";c.fill();
+}
+function paint(){el("seek").value=frame;el("where").textContent=frame+" / "+last+" ticks";draw(0);draw(1);}
+function stop(){playing=false;clearInterval(clock);el("play").textContent="Replay";}
+function toggle(){
+ if(playing){stop();return;}
+ if(frame===last)frame=0;
+ playing=true;el("play").textContent="Pause";paint();
+ clock=setInterval(()=>{if(frame<last)frame+=1;paint();if(frame===last)stop();},24);
+}
+function load(){
+ stop();
+ const arm=el("arm").value,v=el("panel").value,rows=data.panels[v],show=v==="familiar";
+ const count=rows.filter(a=>a[arm].correct.every(Boolean)).length;
+ el("stat").textContent=count+" of 48 histories complete";
+ el("miss").disabled=count===48;el("sample").textContent=(j+1)+" of 24";
+ el("playbox").hidden=!show;
+ for(let k=0;k<2;k++){pair(k);el("view"+k).hidden=!show;}
+ el("foot").textContent=show?"These are recorded hand movements, shown together at replay speed. Blue indicates travel and red indicates contact. A shorter trial holds its last recorded pose. The drawing of the pad is simplified.":"The hand was tested on new combinations in familiar wording. For this condition only its proposed action is scored.";
+ if(show){clips=[0,1].map(k=>data.tapes[arm][(2*j+k)*2+Number(el("kind").value)]);last=Math.max(...clips.map(v=>v.trace.length-1));el("seek").max=last;frame=last;paint();}
+}
+el("arm").onchange=el("kind").onchange=el("panel").onchange=load;
+el("prev").onclick=()=>{j=(j+pairCount-1)%pairCount;load();};
+el("next").onclick=()=>{j=(j+1)%pairCount;load();};
+el("miss").onclick=()=>{
+ const rows=data.panels[el("panel").value],a=el("arm").value;
+ for(let k=1;k<=24;k++){
+  const i=(j+k)%24;if([0,1].some(b=>rows[2*i+b][a].correct.includes(0))){j=i;load();break;}
+ }
+};
+el("play").onclick=toggle;
+el("seek").oninput=()=>{stop();frame=Number(el("seek").value);paint();};
+load();
+</script></html>

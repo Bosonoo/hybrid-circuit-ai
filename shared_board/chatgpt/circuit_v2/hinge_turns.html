@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>A change or a suggestion? • Circuit lab</title>
+<style>
+*{box-sizing:border-box}
+:root{--blue:#20334b;--ink:#102737;--grey:#536478;--bg:#f7f6f1;--line:#dadfdc;--bad:#aa432b;--good:#146149;--mint:#d9ecdc;--sans:15px/1.5 system-ui, sans-serif}
+body{margin:0;font:var(--sans);color:var(--ink);background:var(--bg)}
+header{background:var(--blue);color:#fbfaf7;padding:27px 0}
+main,.wrap{width:min(1120px,94%);margin:auto}
+header .wrap{display:flex;gap:1.2rem;align-items:center;justify-content:space-between}
+h1,h2,p,h3{margin:0}
+h1{font:clamp(26px,3.8vw,44px)/1.19 Georgia,serif;margin-top:8px}
+header p{max-width:375px;color:#dbe5ea}
+.tag,label,h3{display:block;letter-spacing:.1em;text-transform:uppercase;font-size:11px;font-weight:700}
+.tag{color:#b6dfcd}
+main{padding:23px 0 48px}
+.controls,nav,.grid,.head{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.controls{padding-bottom:17px}
+label{flex:1;color:var(--grey)}
+select,button{font:var(--sans);background:white;color:var(--ink);border-radius:7px;border:1px solid #adb9be;padding:7px 11px;cursor:pointer}
+select{display:block;margin-top:5px;width:100%;min-width:130px}
+button:hover,button:focus-visible,select:focus-visible{border-color:var(--blue);outline:2px solid #b1cdd7}
+button:disabled{opacity:.5}
+button.on{background:var(--blue);color:white}
+nav{margin:11px 0;gap:6px}
+nav b{margin:0 auto 0 3px}
+#lines{display:flex;gap:4px;align-items:stretch;margin:8px 0 16px}
+#lines button{padding:0;min-width:2px;flex:1;border:0;border-radius:2px;height:13px;background:#d5d9d9}
+#lines button.y{background:#258869}
+#lines button.h{background:#d6976b}
+#lines button[aria-current=true]{outline:2px solid var(--ink);outline-offset:2px}
+section,article{border:1px solid var(--line);background:#fff;border-radius:13px;padding:17px 20px}
+article{flex:1;min-width:0;align-self:stretch}
+#opening{background:#edf0f0;border-color:#d6dedc}
+article:first-child{border-top:4px solid #388476}
+article:last-child{border-top:4px solid #c97b45}
+h3,small,.meta{color:var(--grey)}
+h2{font:24px/1.25 Georgia,serif}
+.grid{align-items:stretch;margin-top:14px;gap:16px}
+.question{margin:11px 0 5px;font-weight:550;white-space:pre-wrap}
+.question:first-of-type{margin-top:3px}
+.reply{padding:9px 12px;background:#f7f7f3;border-radius:7px;overflow-wrap:anywhere;white-space:pre-wrap;font:17px/1.58 Georgia,serif}
+#opening .reply{background:white}
+.feedback{display:flex;justify-content:space-between;gap:6px;margin-top:3px;font-size:13px}
+.good{color:var(--good)}.bad{color:var(--bad)}
+footer{padding:16px 3px;font-size:13px;color:var(--grey);overflow-wrap:anywhere}
+code{font-size:12px}
+#stats{font-size:14px;color:var(--grey)}
+.head{justify-content:space-between;margin:1em 0 .2em}
+@media(max-width:680px){.grid,header .wrap{flex-direction:column;align-items:stretch}section,article{padding:14px}nav b{width:100%} #lines{gap:2px} header p{max-width:none}}
+</style>
+<header><div class="wrap"><div><div class="tag">Circuit research &nbsp; / &nbsp; HINGE &nbsp; / &nbsp; Private replay</div><h1>A change or a suggestion?</h1></div>
+<p>Each pair begins at one saved state. The same circuit hears two possible instructions. Look for what it changes, what it protects and what it loses.</p></div></header>
+<main>
+<div class="controls">
+<label>Model<select id="arm"></select></label><label>Seed<select id="seed"></select></label><label>Practice<select id="phase"></select></label><label>Conversation<select id="task"></select></label>
+</div>
+<nav><b id="index"></b><button id="prev">Previous</button><button id="next">Next</button><button id="pass">Find a pass</button><button id="miss">Find a miss</button><button id="misread">Find a false change</button></nav>
+<div id="stats"></div>
+<div id="lines" aria-label="All consultations"></div>
+<section id="opening"><h3>Shared opening</h3><div id="intro"></div></section>
+<div class="head"><h3 id="which"></h3><span id="result"></span></div>
+<div class="grid">
+<article><h2>Make the change</h2><div id="apply"></div></article>
+<article><h2>Discuss it only</h2><div id="leave"></div></article>
+</div>
+<footer>
+<p>Green marks a complete exchange. Orange marks a mistaken change after discussion. Grey marks another miss. The assistant generated every reply from direct text. It had no answer list. Expected words and checks appear here only for scoring. A reply can meet a word check without making sense. The draft test checks length, ending, requested words and repetition. This replay contains no desktop input or live inference.</p>
+<p style="margin-top:8px">Stored answer set &nbsp; <code id="proof"></code></p></footer>
+</main>
+<script type="application/json" id="records">__PAYLOAD__</script>
+<script>
+"use strict";
+const el=i=>document.getElementById(i), db=JSON.parse(el("records").textContent);
+const opts=(k,obj)=>Object.entries(obj).forEach(([v,x])=>el(k).append(new Option(x,v)));
+const make=(tag,txt,cls)=>{const e=document.createElement(tag);e.textContent=txt;e.className=cls||"";return e};
+opts("arm",db.arms);opts("seed",Object.fromEntries(db.seeds.map(x=>[x,x])));
+opts("phase",db.phases);opts("task",{direct:"Direct",natural:"Reworded",order:"Same words, new order",draft:"Write a story",pause:"Wait before writing"});
+el("phase").value="rival";el("task").value="natural";
+let pos=0;
+function entry(box,q,answer,want,ok){
+ const [text,end]=answer;
+ const feedback=make("div","","feedback");
+ feedback.append(make("span","Expected · "+want),make("b",(ok?"Pass":"Miss")+(end==="end"?"":" · "+end),ok?"good":"bad"));
+ box.append(make("div",q,"question"),make("div",text||"∅","reply"),feedback);
+}
+const historySet=()=>db.models[el("arm").value+el("seed").value+el("phase").value][el("task").value];
+function draw(){
+ const task=el("task").value, bundle=historySet(), series=bundle.runs, n=series.length;
+ pos=(pos+n)%n;
+ const d=db.sets[task][pos],t=series[pos],s=t.marks;
+ el("proof").textContent=bundle.sha;
+ el("index").textContent="History "+(pos+1)+" of "+n;
+ el("intro").replaceChildren();
+ entry(el("intro"),d.opening,t.first,task==="draft"?"A short story with all three details":"OK",s.initial);
+ el("which").textContent="Tested detail · "+db.questions[d.role]+" / Protected detail · "+db.questions[d.keep];
+ el("result").textContent=(s.apply+s.leave+s.apply_same+s.leave_same)+" of 4 facts correct";
+ for(const k of ["apply","leave"]){
+   const q=el(k);q.replaceChildren();
+   entry(q,d[k],t[k][0],"OK",s[k+"_ok"]);
+   entry(q,d.asked,t[k][1],k==="apply"?d.new:d.old,s[k]);
+   entry(q,d.spare,t[k][2],d.same,s[k+"_same"]);
+ }
+ const sum=k=>series.reduce((n,z)=>n+z.marks[k],0);
+ el("stats").textContent=sum("strict")+" complete exchanges · "+sum("complete")+" with all four facts correct · "+sum("leave_opposite")+" false changes";
+ for (const [id,fn] of [["pass",a=>a.strict],["miss",a=>!a.strict],["misread",a=>a.leave_opposite]]){
+    el(id).disabled=!series.some(z=>fn(z.marks));
+    el(id).onclick=()=>{for(let z=1;z<=n;z++){const ix=(pos+z)%n;if(fn(series[ix].marks)){pos=ix;draw();return}}};
+ }
+ const bar=el("lines");bar.replaceChildren();
+ series.forEach((r,k)=>{
+   const b=make("button","",r.marks.strict?"y":r.marks.leave_opposite?"h":"");
+   b.setAttribute("aria-current",String(k===pos));b.title="History "+(k+1);b.setAttribute("aria-label",b.title);
+   b.onclick=()=>{pos=k;draw()};bar.append(b)
+ });
+}
+for(const k of ["arm","seed","phase","task"])el(k).onchange=draw;
+el("next").onclick=()=>{pos++;draw()};el("prev").onclick=()=>{pos--;draw()};draw();
+</script>
+</html>

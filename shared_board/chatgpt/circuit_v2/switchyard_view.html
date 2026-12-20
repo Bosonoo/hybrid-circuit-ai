@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Same places, different journeys</title>
+<style>
+*{box-sizing:border-box}html{background:#f5f3eb;color:#203633;font:16px/1.45 system-ui, sans-serif;--accent:#156657;--ink:#173633;--grey:#58706a;--line:#d6dcd2}
+body{max-width:1430px;margin:0 auto;padding:26px 4% 42px}
+h1{font:500 clamp(2rem,4.5vw,4rem)/1.02 Georgia,serif;letter-spacing:-.045em;margin:12px 0}
+h2{font-size:1.12rem;margin:0}p{margin:6px 0 12px}.muted,small,footer{color:var(--grey)}
+header,.row,.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #aebeb5;padding-bottom:13px}
+header b,.caps{font-size:.75rem;letter-spacing:.12em;font-weight:700;text-transform:uppercase}
+header b{color:var(--accent)}
+label{display:block;flex:auto;font-size:.83rem;font-weight:650}
+select,button{font:inherit;padding:.58rem .7rem;color:var(--ink);background:#fffefd;border:1px solid #b5c1ba;border-radius:7px;cursor:pointer}
+select{display:block;margin-top:4px;width:100%;font-weight:500;font-size:.95rem}
+button{font-size:.9rem;font-weight:600}
+button:hover{background:#e3ece4}button:disabled{opacity:.5}
+button.main{background:var(--accent);color:white;min-width:84px;border:1px solid #0f594d}
+button.main:hover{background:#144b43}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #bd6628;outline-offset:2px}
+.row{margin:18px 0 14px;align-items:end}
+.row label:first-child{flex:1.6 1 208px}.row label:nth-child(2){flex:3.5 1 250px;min-width:0}
+.bar{background:#e8eae0;border-radius:12px;padding:11px;margin:12px 0}
+.bar input{flex:1 1 125px;accent-color:var(--accent);min-width:90px;cursor:pointer}
+.bar select{width:auto;margin:0}
+#clock{font:13px ui-monospace,monospace;min-width:112px}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{border-radius:15px;padding:15px 17px;background:#fffefb;box-shadow:0 1px 3px #20363314;border:1px solid #dfe0d7;min-width:0;--a:17,103,86}
+article:nth-child(2){--a:159,80,25}
+.sub{display:flex;justify-content:space-between;align-items:center}
+h2{color:rgb(var(--a))}
+.grade{font-size:.79rem;border-radius:6px;padding:4px 9px;background:#ddf2e2;color:#10563f;font-weight:650}
+.grade.miss{color:#972d24;background:#ffe8df}
+.prompt{font:1.22rem/1.25 Georgia,serif;min-height:2.55em;margin:10px 0}
+canvas{width:100%;height:auto;display:block;aspect-ratio:16/9;outline:1px solid #c5d2c9;border-radius:3px;image-rendering:pixelated}
+.evidence{margin:12px 0 0;display:grid;grid-template-columns:max-content 1fr;gap:3px 15px;font-size:.86rem}
+dt{color:var(--grey)}dd{margin:0}dd.strong{font-weight:680}
+.lower{display:flex;gap:16px;align-items:center;margin:15px 0 5px;padding-top:12px;border-top:1px solid var(--line)}
+.matrix{display:grid;grid-template-columns:repeat(3,minmax(36px,1fr));gap:3px;min-width:145px;font:650 .8rem/1 ui-monospace,monospace}
+.matrix span{padding:8px 2px;border-radius:4px;text-align:center}
+.explain{font-size:.83rem;color:var(--grey)}
+#summary{font-size:.9rem;margin:10px 0 4px}
+details{border-top:1px solid #becbc2;margin-top:16px;padding-top:12px}
+summary{cursor:pointer;color:var(--ink);font-weight:600}#hash{overflow-wrap:anywhere;font:12px/1.6 monospace}
+footer{font-size:.9rem;margin-top:16px}
+@media(max-width:820px){.panels{grid-template-columns:1fr}body{padding:16px 3%}.prompt{min-height:0}}
+@media(max-width:460px){.lower{flex-wrap:wrap}.matrix{width:100%}.row label{min-width:100%}.bar input{flex-basis:100%}.bar{gap:7px}button{padding:.54rem .55rem}article{padding:12px}}
+</style></head>
+<body>
+<header><b>Circuit V2 &nbsp; / &nbsp; Switchyard</b><small id="stamp"></small></header>
+<h1>Same places, different journeys</h1>
+<p class="muted">Watch how the circuit responds when the order of the words stays the same, but the trip changes direction.</p>
+<div class="row">
+<label>Connections<select id="model"></select></label>
+<label>Paired requests<select id="question"></select></label>
+<button id="twin" type="button">Try “don't draw”</button>
+<button id="bad" type="button">Next miss</button>
+</div>
+<div class="bar">
+<button class="main" id="run">Replay</button>
+<button id="first" type="button">Start</button>
+<button id="step" type="button">+1 tick</button>
+<input type="range" id="timeline" min="0" max="4000" value="0" step="1" aria-label="Seek both recordings">
+<span id="clock"></span>
+<select id="rate" aria-label="Playback rate">
+<option value="50">50 ticks/s</option><option value="250">250 ticks/s</option><option value="500" selected>500 ticks/s</option><option value="1400">1,400 ticks/s</option></select>
+<button type="button" id="end">End</button></div>
+<div class="panels">
+<article>
+<div class="sub"><h2>First place given first</h2><span class="grade" id="grade0"></span></div>
+<p class="prompt" id="prompt0"></p>
+<canvas width="800" height="450" id="paper0" aria-label="First place given first replay"></canvas>
+<dl class="evidence">
+<dt>Requested</dt><dd id="target0"></dd>
+<dt>Chosen</dt><dd class="strong" id="choice0"></dd>
+<dt>Links bypassed</dt><dd id="bypass0"></dd>
+<dt>Recorded</dt><dd id="counts0"></dd>
+</dl>
+<div class="lower"><div class="matrix" id="grid0" aria-label="Learned mixing percentages"></div>
+<div class="explain"><b>Learned connections</b><div id="why0"></div></div></div></article>
+<article>
+<div class="sub"><h2>Last place given first</h2><span class="grade" id="grade1"></span></div>
+<p class="prompt" id="prompt1"></p>
+<canvas width="800" height="450" id="paper1" aria-label="Last place given first replay"></canvas>
+<dl class="evidence">
+<dt>Requested</dt><dd id="target1"></dd>
+<dt>Chosen</dt><dd class="strong" id="choice1"></dd>
+<dt>Links bypassed</dt><dd id="bypass1"></dd>
+<dt>Recorded</dt><dd id="counts1"></dd>
+</dl>
+<div class="lower"><div class="matrix" id="grid1" aria-label="Learned mixing percentages"></div>
+<div class="explain"><b>Learned connections</b><div id="why1"></div></div></div></article>
+</div>
+<p id="summary" aria-live="polite"></p>
+<footer>
+The panels replay the original pen movements on a simulated 800 × 450 desk. The blue square is the lifted pen. It turns pink when pressing.
+These are known sketch parts arranged in new sequences. The page was open and marked in advance. Nothing here controls a real device.
+<details>
+<summary>How to read these comparisons</summary>
+<p>Each model reads the sentence printed on the page. The explanations and grades below the drawing are for the viewer. A positive request needs the right character, all three places in the right order, the completed drawings within two pixels, a safe interruption and an exact replay. A negative request needs zero movement or pressure.</p>
+<p>The across version learns how to combine three memories. A bright diagonal keeps the order of the list. The opposite diagonal reverses it. The within version changes groups of features inside each memory. Both use the same number of coefficients. In the context version part of the input depends on what has already been read. In the other version it comes directly from the current word piece.</p>
+<p>“Links bypassed” is the choice when we disable just that learned mixing in the same state. Only the unmodified choice is drawn. Each replay is one independent trial. The same scenes recur across the controls.</p>
+<div id="hash"></div>
+</details>
+</footer>
+<script type="application/json" id="records">__PAYLOAD__</script>
+<script>
+"use strict";
+const get=id=>document.getElementById(id);
+const data=JSON.parse(get("records").textContent);
+const names={liveacross:"Context · across memories",livelocal:"Context · within memories",inputacross:"Word pieces · across memories",inputlocal:"Word pieces · within memories"};
+const fmt=x=>x.toLocaleString("en-US");
+const option=(id,value,label)=>{const o=document.createElement("option");o.value=value;o.textContent=label;get(id).append(o);};
+const models=Object.keys(data.keys);
+const family={balladlarge:"52M circuit",briefbase:"Small circuit",equalres:"Small GRU"};
+get("stamp").textContent=family[data.family]+"  ·  Seed "+data.seed+"  ·  Offline replay";
+models.forEach(k=>option("model",k,names[k]));
+const count=data.keys[models[0]].length;
+for(let j=0;j<count;j++){
+ const r=data.keys[models[0]][j][0];
+ option("question",j,String(1+j).padStart(2,"0")+"   "+(j%2?"Wait":"Draw")+" · "+r.travel+" / "+r.order);
+}
+get("model").value=models[0];get("question").value=0;
+let streams=[],pair=[],token=0,playing=false,loop=0,t=0,last=0,startT=0,startTime=0;
+function unpack(r,side){
+ const raw=Uint8Array.from(atob(r.path),x=>x.charCodeAt(0)),v=new DataView(raw.buffer);
+ const bytes=Uint16Array.from({length:raw.length/2},(_,i)=>v.getUint16(2*i,true));
+ const indexes=[];let p=0;
+ for(let j=0;j<r.ticks;j++){indexes.push(p);p+=2+2*(bytes[p+1]>>9);}
+ if(p!==bytes.length)throw Error("Invalid time course");
+ return {r,side,bytes,indexes,n:0,ctx:get("paper"+side).getContext("2d"),background:null,pixels:null};
+}
+function paint(s,frame){
+ const {ctx,bytes,indexes,r}=s;
+ if(!s.background)return;
+ const limit=Math.min(frame,r.ticks);
+ if(limit<s.n){s.pixels.data.set(s.background.data);s.n=0;}
+ for(;s.n<limit;s.n++){
+  const k=indexes[s.n],more=bytes[k+1]>>9;
+  for(let j=k+2;j<k+2+2*more;j+=2){
+   const u=4*(bytes[j]+800*bytes[j+1]);
+   s.pixels.data[u]=18;s.pixels.data[u+1]=34;s.pixels.data[u+2]=55;
+  }
+ }
+ ctx.putImageData(s.pixels,0,0);
+ const z=indexes[s.n-1],x=limit?bytes[z]&32767:r.initial[0],y=limit?bytes[z+1]&511:r.initial[1];
+ ctx.fillStyle="rgb("+(limit&&(bytes[z]&32768)?data.down:data.up).join(",")+")";
+ ctx.fillRect(x-4,y-4,9,9);
+}
+function seek(value){
+ t=Math.min(last,Math.max(0,Math.floor(value)));
+ streams.forEach(s=>paint(s,t));
+ get("clock").textContent=fmt(t)+" / "+fmt(last);
+ get("timeline").value=t;
+ get("run").textContent=playing?"Pause":(t===last?"Replay":"Play");
+}
+function pause(){
+ loop++;playing=false;
+ get("run").textContent=t===last?"Replay":"Play";
+}
+function run(){
+ if(playing){pause();return;}
+ if(!streams.every(s=>s.background))return;
+ if(t===last)seek(0);
+ const n=++loop;playing=true;startT=t;startTime=performance.now();get("run").textContent="Pause";
+ function step(now){
+  if(!playing||n!==loop)return;
+  seek(startT+(now-startTime)*Number(get("rate").value)/1000);
+  if(t===last)pause();else requestAnimationFrame(step);
+ }
+ requestAnimationFrame(step);
+}
+function render(){
+ pause();const stamp=++token;
+ const model=get("model").value,rows=data.keys[model],j=Number(get("question").value);
+ pair=rows[j];streams=pair.map(unpack);last=Math.max(...pair.map(r=>r.ticks));
+ get("timeline").max=last;get("run").disabled=true;
+ get("twin").textContent=j%2?"Try drawing":"Try “don't draw”";
+ for(const s of streams){
+  const {r,side}=s;
+  const el=k=>get(k+side),score=el("grade");
+  score.textContent=r.pass2?"Pass":"Miss";score.className=r.pass2?"grade":"grade miss";
+  el("prompt").textContent=r.label;
+  el("choice").textContent=r.name;
+  el("target").textContent=r.goal;
+  el("bypass").textContent=r.bypass;
+  el("counts").textContent=fmt(r.presses)+" presses · "+fmt(r.ticks)+" ticks"+(r.read?"":" · read error");
+  el("why").textContent=model.endsWith("across")?"Each row chooses among the three memories. Each number shows the share of current from that column.":"Each row mixes groups of features inside one memory. The columns cannot exchange whole places.";
+  el("grid").replaceChildren();
+  for(const w of r.links){
+   const cell=document.createElement("span");
+   cell.textContent=Math.round(100*w)+"%";
+   cell.style.background="rgba(var(--a),"+(.055+.925*w)+")";
+   cell.style.color=w>.58?"#fff":"#142822";
+   el("grid").append(cell);
+  }
+  s.ctx.clearRect(0,0,800,450);
+  const bg=new Image();
+  bg.onload=()=>{
+   if(stamp!==token)return;
+   s.ctx.drawImage(bg,0,0);
+   s.background=s.ctx.getImageData(0,0,800,450);
+   s.pixels=s.ctx.getImageData(0,0,800,450);
+   paint(s,t);
+   get("run").disabled=!streams.every(z=>z.background);
+  };
+  bg.src="data:image/png;base64,"+r.surface;
+ }
+ const n=rows.filter((x,i)=>i%2===0&&x.every(s=>s.pass2)).length;
+ const b=rows.filter((x,i)=>i%2&&x.every(s=>s.pass2)).length;
+ get("summary").textContent="This fit completed both versions of "+n+" of 48 drawing requests. It stayed still on both versions of "+b+" of 48 refusal tests.";
+ get("hash").textContent="Settings "+data.settings+" / Pen recordings "+pair.map(x=>x.action).join(" / ");
+ get("bad").disabled=!rows.some(x=>x.some(s=>!s.pass2));
+ seek(last);
+}
+function choose(v){get("question").value=v;render();}
+get("first").onclick=()=>{pause();seek(0);};
+get("end").onclick=()=>{pause();seek(last);};
+get("step").onclick=()=>{pause();seek(t+1);};
+get("run").onclick=run;
+get("rate").onchange=()=>{if(playing){pause();run();}};
+get("model").onchange=get("question").onchange=render;
+get("timeline").oninput=()=>{pause();seek(Number(get("timeline").value));};
+get("twin").onclick=()=>choose(Number(get("question").value)^1);
+get("bad").onclick=()=>{
+ const rows=data.keys[get("model").value],i=Number(get("question").value);
+ for(let k=1;k<=count;k++)if(rows[(i+k)%count].some(x=>!x.pass2)){choose((i+k)%count);break;}
+};
+render();
+</script></body></html>

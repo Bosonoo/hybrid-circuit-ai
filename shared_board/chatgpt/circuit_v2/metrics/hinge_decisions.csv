@@ -1,0 +1,9 @@
+arm,view,model,trial,seed,short,long_visits,long_pairs,gain_short,gain_long,every_control,every_task,retained,gain_short_kept,gain_long_kept,numeric_only,through,strict,strict_pairs,strict_delta,strict_gain_kept,earlier_visits,earlier_strict,on_new,before_new,new_short,at1200,end1200,length_delta,item,item_delta,new_item,removed_pct,overlap_gain,required,transfer,both
+barebriefbase,plain,briefbase1,bare,1,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,2,1,2,8,7,3,-9.0288588907485,False,False,False,False
+barebriefbase,rival,briefbase1,bare,1,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,2,2,2,5,4,3,-37.662522338180466,False,False,False,False
+bareequalres,plain,equalres1,bare,1,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,0,0,-1,2,2,3,5.879499985565403,False,False,False,False
+bareequalres,rival,equalres1,bare,1,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,0,0,-1,3,3,2,-10.340582645525,False,False,False,False
+bareballadlarge,plain,balladlarge1,bare,1,1,0,0,-1,0,False,False,False,False,False,False,1,0,0,0,False,0,0,0,0,0,7,7,3,11,0,11,-5.981320873256664,False,False,False,False
+bareballadlarge,rival,balladlarge1,bare,1,1,0,0,-1,0,False,False,False,False,False,False,1,0,0,0,False,0,0,0,0,0,9,9,5,12,1,11,-1.8366787524135475,False,False,False,False
+onceballadlarge,plain,balladlarge1,once,1,3,0,0,0,0,True,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,6,6,1,10,1,9,-8.674734994499417,False,False,False,False
+onceballadlarge,rival,balladlarge1,once,1,2,0,0,-1,0,False,False,True,False,False,False,1,0,0,0,False,0,0,0,0,0,6,6,1,11,2,9,0.7764556349954859,False,False,False,False

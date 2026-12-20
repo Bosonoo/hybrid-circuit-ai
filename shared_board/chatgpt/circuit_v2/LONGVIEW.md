@@ -82,3 +82,9 @@ Retain both initial short and long ORCHARD panels and their corresponding transf
 # The scorer can also recount pending fit and evaluation stages.
 & $py -I -B -u longview_scores.py
 ```
+
+## All nine frozen baselines
+
+[Name and timing probes](metrics/longview_names.csv). On twelve new prompts per seed the existing 52M one-read model mentioned the intended name in the first 100 words in 8 / 6 / 7 drafts. After word 900 the counts were 1 / 0 / 2. Only 1 / 0 / 1 reached 1,200 words and 0 / 0 / 1 passed the combined name, variation, ending and length check. Neither 5M control used the requested name in the first 100 words or after word 900 on any seed. The small circuit reached 1,200 words 0 / 0 / 1 times. The residual GRU did so 1 / 0 / 1 times.
+
+Length is itself a bottleneck. A draft that stops at 70 words cannot provide a late reference, even if it could still answer a question about the lead. These results do not isolate forgetting. They predate the sustained and fading comparisons. Keep the ordinary study questions and source checks alongside this new set.

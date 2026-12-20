@@ -125,3 +125,22 @@ In seed 1, Held read all six calibration glyphs with T at .667 and L at .641. Of
 On the first layout, among 149 correct answers the revised hand selected the correct side all 149 times, with zero wrong-key visits. Of the remaining 107, it initially predicted the visible decoy on 54 and an unshown letter on 53. Those groups had 52 and 8 wrong-key visits. Previously they had 37 and 4, plus 2 from the correct group. Moving more decisively amplifies incorrect answers even as it reduces errors on correct ones. Those are counts on paired artificial scenes with provided geometry assumptions.
 
 [Glyphs](metrics/compassr_glyphs.csv) · [Before and after](metrics/compassr_gains.csv) · [All panels](metrics/compassr_panels.csv) · [Transfer checks](metrics/compassr_transfer.csv)
+
+## Interleaving practice did not solve the problem
+
+[All 366 test panels](metrics/compassr_panels.csv) • [Matched gains](metrics/compassr_gains.csv) • [Letter test and conditions](metrics/compassr_transfer.csv) • [Decisions](metrics/compassr_decisions.csv)
+
+These are the held-answer trials. The two shifted layouts use the same pairs with destinations reversed. A correct start means the frozen six-way answer was already right. A correct release still requires moving to the right key. The wrong-key change covers **all** starts, including incorrect and tied answers. The last column uses complete opposing pairs, the worse of the two fresh layouts. The bar was 116 of 128.
+
+| Model and seed | Correctly started, first layout | Reversed layout | Extra wrong-key contacts across all starts on the two layouts | Worse complete pair count |
+|---|---|---|---|---|
+| Regional 1 | 112 → 148 /149 | 115 → 150 /153 | +17, +10 | 37 |
+| Regional 2 | 98 → 95 /116 | 94 → 90 /116 | +8, +3 | 10 |
+| Regional 3 | 114 → 144 /150 | 117 → 144 /151 | +2, +10 | 37 |
+| GRU 1 | 115 → 148 /152 | 111 → 145 /149 | +9, +10 | 40 |
+| GRU 2 | 109 → 115 /128 | 105 → 114 /125 | +8, +2 | 18 |
+| GRU 3 | 77 → 2 /111 | 79 → 0 /108 | −79, −77 | 0 |
+
+On the six calibrated symbols the regional fits went from 4, 3, 4 to 6, 4, 6 correct. GRUs went from 4, 4, 4 to 6, 5, 2. My prediction that all would improve was wrong. The third GRU with a held answer collapsed and produced two additional stuck trials on the reversed layout. A decrease in wrong contacts does not count as a benefit when the intended contacts also disappear. The direct path in the same fit rose 66 to 74 and 75 to 81. No direct or held condition passed the registered transfer or full rule. Keep the original reference.
+
+The first and third regional fits have a much better way to execute some correct intentions. An earlier mistake can now produce an actual contact where it previously missed. The intervention leaves first decisions unchanged. There is little reason to expect retraining movement alone to repair the large remaining fraction of wrong decisions.

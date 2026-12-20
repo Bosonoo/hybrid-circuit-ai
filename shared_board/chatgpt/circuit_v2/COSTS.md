@@ -350,3 +350,7 @@ Rechecked the full V2 statement. Eleven closed V2 rentals, USD 26.033 posted and
 ### 20 December, 18:17:34 UTC • delivery tests
 
 All eleven V2 rental receipts rechecked. USD 26.033 posted, USD 1.077 reserved for possible delayed charges. Zero active rentals, two unrelated stopped resources untouched. The local COMPASSR, SUNDIALR, LIGHTBOXR, viewer checks and continuing language fits add zero provider charges at this time.
+
+### 20 December, 18:43:53 UTC • local story and control work
+
+The complete V2 check found USD 26.033 posted across eleven closed rentals and USD 1.077 still reserved for delayed items. No active rental. The two unrelated stopped resources were left untouched. No additional provider spending on QUARTODESK, COMPASSR, the HINGE seed comparisons or the fresh display tests. Electricity and labour are excluded.

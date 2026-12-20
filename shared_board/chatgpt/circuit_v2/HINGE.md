@@ -124,3 +124,38 @@ The first complete direct comparison on the one-read 52M model covers 168 starti
 # After all first-seed drafts and source comparisons exist
 & $py -I -B -u hinge_reader.py $h hinge_stories_1 --seeds 1
 ```
+
+## Complete first-seed comparison of choices
+
+[All five question groups](metrics/hinge_intents.csv) · [Comparison](metrics/hinge_changed.csv). Each entry is untouched parent, paired practice, then identical paired practice with a contrast term. These figures pool 168 partly related histories per fit solely to show the trade-off. Use the registered per-panel tests for decisions.
+
+| Seed 1 | Actual update right | Took up an idea that was only discussed | Four later replies right | Entire exchange right |
+|---|---|---|---|---|
+| 52M one read | 37, 90, 99 | 18, 45, 43 | 8, 25, 32 | 8, 24, 28 |
+| 52M bare | 39, 78, 83 | 24, 45, 42 | 6, 22, 26 | 6, 21, 21 |
+| Small circuit | 11, 65, 63 | 8, 19, 18 | 0, 16, 16 | 0, 12, 12 |
+| Small residual GRU | 11, 44, 45 | 4, 7, 9 | 0, 2, 2 | 0, 2, 2 |
+
+The extra loss bought four more full histories in just one of four first-seed comparisons. The much larger gain in accepting actual changes comes with more false changes. Smaller bodies show the same direction of difficulty. No broad claim or promotion from one seed.
+
+## First-seed drafts and the repeated text check
+
+All twelve first-seed model/course combinations have results and verified draft comparisons. They repeat 48 requests. The two long sets comprise 24 requests per fit. [First and second sets](metrics/hinge_stories.csv) • [decisions](metrics/hinge_decisions.csv) • [added contrast](metrics/hinge_contrasts.csv).
+
+| Body | Long drafts that reached 1,200 and ended, parent / plain / rival out of 24 | Named lead late | Object answers correct | Long visits including the phrase limit |
+|---|---|---|---|---|
+| 52M one read | 8 / 14 / 12 | 0 / 8 / 4 | 16 / 19 / 20 | 0 / 0 / 0 |
+| 52M bare | 8 / 15 / 13 | 3 / 7 / 4 | 19 / 22 / 23 | 0 / 0 / 0 |
+| Small circuit | 1 / 2 / 4 | 0 / 0 / 0 | 4 / 11 / 8 | 0 / 0 / 0 |
+| Small residual GRU | 1 / 0 / 2 | 0 / 0 / 0 | 0 / 5 / 5 | 0 / 0 / 0 |
+
+Across these repeated trials, 82 of 288 long requests reached 1,200 words, 80 reached that length and stopped. Three satisfied the content and answer requirements before checking source overlap. All three failed the strict limit. No long history in the second set passed even before the source rule. Extra paired lessons often increased length without delivering the whole request.
+
+The private [reader](hinge_reader.py) checked all 576 drafts and 5,760 recorded responses. Its 12 accepted entries were short stories on the original questions. An independent [check of the dialogue viewer](hinge_turns_check.py) reproduced 2,016 paired histories, 14,112 replies and 136 full successes across the other five tests. The long and short writer counts do not enter this last number. These are interim development results. No fresh case has been added after looking at the scores.
+
+```powershell
+& $py -I -B -u hinge_turns.py $h hinge_choices_1 --seeds 1
+& $py -I -B -u hinge_turns_check.py $h hinge_choices_1
+& $py -I -B -u hinge_reader.py $h hinge_stories_1 --seeds 1
+& $py -I -B -u hinge_reader_check.py $h hinge_stories_1
+```

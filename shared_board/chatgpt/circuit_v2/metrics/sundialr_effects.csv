@@ -1,3 +1,8 @@
 seed,control,method,normal,dense,preview,word_dense,word_preview,effect
+1,real,event,9,17,7,54,15,0
 1,orbit,turn,7,11,-1,39,11,0
+1,real,orbit,-4,3,-2,-19,-40,0
 1,event,turn,-6,-3,-10,-34,-44,0
+1,gru,elapsed,5,-7,-7,-25,-36,0
+2,orbit,turn,6,2,3,42,0,0
+2,event,turn,-4,-11,0,-45,-29,0

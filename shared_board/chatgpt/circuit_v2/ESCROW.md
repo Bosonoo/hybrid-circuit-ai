@@ -68,3 +68,16 @@ The original delayed proposal was incorrectly adopted 12 / 10 / 0 times, then 0 
 For fresh late edits, supplying a perfect commit decision got both future answers right only 1 / 0 / 2 times out of 12, identical totals to the learned switch. The learned decisions themselves were right on both alternatives only 8 / 4 / 5 times. The switch is fallible and a single decision over the whole message is insufficient even with supervision at test. None of the three fits met the narrow rule or the broader test. No job or object claim, and no benefit demonstrated for speaking through a keyboard.
 
 [Recall](metrics/escrow_recall.csv) · [Changes and proposals](metrics/escrow_edits.csv) · [Conversations](metrics/escrow_natural.csv) · [Predeclared decisions](metrics/escrow_decisions.csv)
+
+## All twelve comparisons
+
+[Decision file](metrics/escrow_decisions.csv) now has twelve rows. No fit passed. Each cell lists seeds 1 / 2 / 3. The two drafts from opposite histories share a start. Counts concern actual replies, never an examiner's choice among candidates.
+
+| Frozen speech model | Fresh names before → after, out of 24 | Fresh jobs and objects after, out of 24 each | Strict natural conversations before → after, out of 48 |
+|---|---|---|---|
+| 52M one read | 2 / 0 / 3 → 11 / 8 / 14 | 0 / 1 / 0 and 0 / 0 / 1 | 2 / 1 / 5 → 4 / 2 / 7 |
+| 52M bare | 2 / 0 / 4 → 2 / 6 / 11 | 0 / 0 / 1 and 0 / 0 / 1 | 3 / 0 / 4 → 2 / 2 / 6 |
+| Small circuit | 0 / 0 / 0 → 0 / 0 / 0 | 0 / 0 / 0 and 0 / 0 / 0 | 0 / 0 / 0 → 0 / 0 / 0 |
+| Small residual GRU | 0 / 0 / 0 → 0 / 0 / 0 | 0 / 0 / 0 and 0 / 0 / 0 | 0 / 0 / 0 → 0 / 0 / 0 |
+
+The two small models have no equivalent writable banks. Running the same gate on those bodies is a negative control. It checks for an unintended way to change speech. It is weak evidence about the relative merits of similarly equipped large models. Both large models also fail badly on two classes of fresh facts. One speech switch can prevent one form of loss while leaving the question of how to express a stored fact open.

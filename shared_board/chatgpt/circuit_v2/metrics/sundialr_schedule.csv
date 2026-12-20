@@ -1,4 +1,10 @@
 arm,seed,minimum_gain,minimum_hold,effect
+gru,1,-33,-46,0
+elapsed,1,-6,-42,0
+real,1,-24,-40,0
 event,1,-9,-39,0
 orbit,1,-14,-53,0
 turn,1,-50,-74,0
+event,2,-10,-62,0
+orbit,2,-10,-40,0
+turn,2,-24,-49,0

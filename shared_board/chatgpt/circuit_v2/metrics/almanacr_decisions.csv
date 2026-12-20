@@ -5,3 +5,11 @@ briefbase,1,local,0,2,14,0,0,44,0,0,0,0
 briefbase,1,across,0,10,10,0,0,48,0,0,0,0
 equalres,1,local,0,0,-14,0,0,48,0,0,0,0
 equalres,1,across,0,10,17,0,0,48,0,0,0,0
+balladlarge,2,local,0,0,36,22,0,2,0,0,0,0
+balladlarge,2,across,0,0,10,9,0,37,0,0,0,0
+briefbase,2,local,4,0,22,0,0,20,0,0,0,0
+briefbase,2,across,1,13,7,0,0,34,0,0,0,0
+equalres,2,local,1,0,26,0,0,48,0,0,0,0
+equalres,2,across,8,16,17,0,0,48,0,0,0,0
+balladlarge,3,local,0,0,30,2,0,44,0,0,0,0
+balladlarge,3,across,0,12,2,1,0,44,0,0,0,0

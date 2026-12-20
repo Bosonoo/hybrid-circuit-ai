@@ -1,0 +1,9 @@
+seed,family,course,kind,view,requested,seen,right,success,entered,raw,presses,bad_press,ticks,checked,draft,wait,quiet,gave
+1,balladlarge,spindle,live,natural,16,16,12,4,4,4,4,0,800,1,4,0,0,0
+1,balladlarge,spindle,live,mirror,16,16,12,10,14,14,14,4,566,1,2,4,0,4
+1,balladlarge,spindle,input,natural,16,16,8,8,11,11,11,7,450,1,4,0,4,0
+1,balladlarge,spindle,input,mirror,16,16,8,6,5,5,5,3,381,1,2,0,4,0
+1,balladlarge,orchard,live,natural,16,16,13,5,4,4,4,0,736,0,4,0,1,0
+1,balladlarge,orchard,live,mirror,16,16,13,11,13,13,13,3,520,0,2,4,1,4
+1,balladlarge,orchard,input,natural,16,16,9,8,7,7,7,3,354,0,4,0,4,0
+1,balladlarge,orchard,input,mirror,16,16,9,7,4,4,4,1,297,0,2,0,4,1

@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Writing as one possible request](QUARTO_DESK.md) takes a visible menu through typing and questions about the draft. [Corrections and suggestions](HINGE.md#first-seed-drafts-and-the-repeated-text-check) compares free responses and reuse of training passages.
+
 [Replay a decision moving between screens](FORUM.md#replay-the-exchange-privately) compares four actual simulated hands. [Changing the order of practice](COMPASS.md#interleaving-the-last-two-letters) improved execution but made wrong answers more dangerous. [Changing the frame rate](SUNDIAL.md#first-fit) exposed errors in remembering both identities and elapsed time.
 
 [Keeping a name in a story](DRAFTMARK.md) follows characters through generated drafts. [Holding onto the request](LONGVIEW.md) tests whether a sustained electrical signal from the speaker can keep the writing on course.

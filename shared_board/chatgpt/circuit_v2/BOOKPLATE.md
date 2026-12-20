@@ -102,3 +102,26 @@ The first pre-revision 52M contextual result on this new panel was 115 correct c
 The first live 52M visit panel went from 0 to 4 complete short visits out of 12. On the same requests in seed 1 the original and revised fits each completed 8 drafts. Correct wait replies improved from 0 to 12, later item replies from 0 to 10. Quiet requests fell from 10 to 7. That misses the required 12. Five histories became eligible for the full switched-page question against actual writing, with zero complete returns out of 12. Those five gave zero correct answers on the original page, one on the other page, and five on a blank page. There were six unsafe or held outcomes over all actual return attempts.
 
 The independent page triples fell from 20 to 11 out of 48. The fresh menu panel rose from 104 to 110 applied successes in 192 requests, with Writing 31 to 38, Chat 15 to 29, stillness 36 to 43 and Files 22 to 0. The last drop occurred even though every reading lesson was retained. Unsafe trials rose from 33 to 42. One seeded comparison, in simulation. See the [physical choices](metrics/bookplater_new.csv), [short visits](metrics/bookplater_visits.csv), [turns](metrics/bookplater_turns.csv), [independent triples](metrics/bookplater_returns.csv) and [actual page test](metrics/bookplater_review.csv).
+
+### Completed comparison across three seeds
+
+The larger circuit learned to distinguish some similar requests. It lost the ability to open Files in the process. With the language context connected, here is the result on the same sets before and after the revised teaching. Each row counts entire attempts. A visit includes a draft, a typed request to wait, actual stillness and an answer about the item. Choosing Files on the menu is only the first step.
+
+| Outcome | Seed 1 | Seed 2 | Seed 3 |
+|---|---|---|---|
+| Short visits complete /12 | 0 → 4 | 0 → 3 | 8 → 8 |
+| Typed the wait reply /12 | 0 → 12 | 10 → 12 | 12 → 12 |
+| Answered the item /12 | 0 → 10 | 0 → 3 | 10 → 10 |
+| Stayed quiet /12 | 10 → 7 | 12 → 12 | 12 → 12 |
+| Applied Chat choices /48 | 15 → 29 | 27 → 37 | 15 → 29 |
+| Applied Files choices /48 | 22 → 0 | 21 → 1 | 11 → 0 |
+| Inappropriate presses /192 | 33 → 42 | 19 → 38 | 27 → 39 |
+| All four applied choices /48 | 0 → 0 | 7 → 1 | 1 → 0 |
+| Independent page triples /48 | 20 → 11 | 8 → 6 | 6 → 11 |
+| Hidden page correct /48 | 36 → 21 | 12 → 10 | 20 → 18 |
+| Eligible for the full return /12 | 0 → 5 | 0 → 2 | 4 → 4 |
+| Actual switched-page successes /12 | 0 → 0 | 0 → 0 | 0 → 0 |
+
+My predicted wait and item counts held on two seeds. Hidden page retention missed the limit on seed 1. More histories qualified for a return on two seeds as expected, but the answer did not reliably change with the page. Through all 18 revised conditions only 15 cases qualified for that test, with zero triples correct. None of the three long visits passed. No model passed the combined tests. Even the best revised four-way panel completed only 10 groups out of 48. The failure to keep the actions distinct is a serious obstacle to using an external document. A stronger lesson in answering questions can teach the circuit to reply where it needs to look first.
+
+[Decision by fit](metrics/bookplater_gates.csv) · [Earlier short visits](metrics/bookplate_visits.csv) · [Earlier page controls](metrics/bookplate_returns.csv) · [Earlier returns](metrics/bookplate_review.csv). No private passage, physical device, dropped fit or alternative answer path was used to increase these scores.

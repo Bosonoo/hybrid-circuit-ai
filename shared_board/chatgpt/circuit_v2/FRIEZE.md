@@ -77,7 +77,7 @@ Open `private_readings/caravan_first.html` under the private root. It contains 3
 
 ## CARAVANR • change the practice descriptions
 
-A single revision of the lesson generator. [CARAVANR cases](caravanr_cases.py) retain all requested end states and vary how a request is put. One fourth of the lessons describe the trip backwards. The 480 evaluation messages cover three prior sets and two additional sets. The original and revised fits both face them. Preserve the architecture and teaching budget, including the same supervised fields on refusals. Reading lengths can change. See the [training code](caravanr_train.py), [test](caravanr_run.py) and [scoring](caravanr_scores.py). Results pending at this snapshot.
+A single revision of the lesson generator. [CARAVANR cases](caravanr_cases.py) retain all requested end states and vary how a request is put. One fourth of the lessons describe the trip backwards. The 480 evaluation messages cover three prior sets and two additional sets. The original and revised fits both face them. Preserve the architecture and teaching budget, including the same supervised fields on refusals. Reading lengths can change. See the [training code](caravanr_train.py), [test](caravanr_run.py) and [scoring](caravanr_scores.py). All 18 revised fits and their controls are now complete.
 
 ```powershell
 foreach ($f in 'balladlarge','briefbase','equalres') {
@@ -91,3 +91,17 @@ foreach ($f in 'balladlarge','briefbase','equalres') {
 }
 & $py -I -B caravanr_scores.py
 ```
+
+### The changed lessons did not solve reverse order
+
+The stronger serial method often drew a good panel when asked for the next place in order. The same circuit failed to draw the story in the right order when a person described the ending first. The revised course retained the original trip labels and replaced the text of the lessons. Contact counts rose from 28,536 / 28,635 / 28,707 to 31,982 / 32,056 / 32,242 per epoch. Stated counts for each panel are out of 48, in seed order 1, 2, 3. The unfamiliar chronological columns measure the actual hand. The earlier familiar and two backwards columns measure choosing the full plan. The prior weights completed 48 familiar and zero on the two backward panels for every serial fit.
+
+| Serial body | Earlier unfamiliar, before → after | Additional unfamiliar, before → after | Familiar now | Backwards now | Second backwards now |
+|---|---|---|---|---|---|
+| Large circuit | 33/31/47 → 35/41/42 | 36/24/30 → 29/25/28 | 43/48/47 | 0/0/0 | 0/0/0 |
+| Small circuit | 40/36/42 → 41/41/32 | 34/26/26 → 26/29/21 | 45/42/37 | 0/0/1 | 0/0/0 |
+| Small residual GRU | 41/31/37 → 34/36/31 | 30/28/22 → 14/33/34 | 39/38/38 | 0/0/0 | 0/0/0 |
+
+The large serial circuit moved during 6/10/0 of the 48 waits on the first unfamiliar set and 3/9/0 on the second. The matched GRU moved on 8/26/0 and 7/29/0. On the two backwards sets the parallel larger circuit could sometimes choose a different order, scoring 0/3/25 and 3/1/13. Its chronological deliveries suffered, falling to 7/17/28 on the first panel and 8/8/7 on the other. A whole claim needs all the tests for one fit.
+
+There are [144 panels](metrics/caravanr_panels.csv) including the old fits on the additional wordings and the control disconnecting contextual inputs. All 54 physical panels had identical counts for correct choice and delivered picture. These 5,184 executions include waits and repeated variants. The already calibrated hand was adequate on this paper. I predicted an improvement of at least four on two larger serial fits, seen on only one. As expected, there were inappropriate marks and large serial reversal scores below half. The small GRU gained on one of three original unfamiliar sets. [Per-seed decisions](metrics/caravanr_decisions.csv) and [course exposure](metrics/caravanr_exposure.csv) give the gains and regressions. No fit met the joint threshold. A separate [wiring test](SWITCHYARD.md) asks whether the order itself can become changeable.

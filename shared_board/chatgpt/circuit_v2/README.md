@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[When the ending comes first](SWITCHYARD.md) tests learned connections between three memories. One pair of screens lists the same landmarks but asks for the opposite trip. Compare selecting a plan, drawing it and leaving the page blank.
+
 [Drawing a three-panel trip](FRIEZE.md) separates a calibrated pen with supplied choices from the harder task of choosing the right illustrations from a visible message. The latter test also asks the model to leave the paper untouched.
 
 [Try the writing desk](STATIONERY.md#try-a-page) with the private local installation. Ask about a page, then tell the model to write, type or wait. Compare requests from the same unfinished state. Run [the local launcher](try_letter.ps1) to try the example and current limitations.

@@ -6,57 +6,69 @@
   "sha256": "7ed31a3c926aaa4c9e78049cc80c1c683f2354b11c628a91cf44c18822ef691e"
  },
  "source_digests_10.json": {
-  "count": 1672,
-  "first": "v2workspacepaper/north_duetwide3.json",
+  "count": 7773,
+  "first": "v2penpal3salute/clean.json",
+  "last": "v2stationerybeforeballadlarge3/r46_withdraw.json",
+  "sha256": "9939b2ca4ee38a88b82283a5b6ed8abd5c7c26d29245573ec39d272e136f29c2"
+ },
+ "source_digests_11.json": {
+  "count": 7680,
+  "first": "v2stationerybeforeballadlarge3/r47.json",
+  "last": "v2word3e/words_hard_rotate.json",
+  "sha256": "6115cdc804d00087d18810efa9635eb53ae1f80748f656716c62ba980f9d2604"
+ },
+ "source_digests_12.json": {
+  "count": 2513,
+  "first": "v2word3e/words_hard_scramble.json",
   "last": "v2ysm/day.json",
-  "sha256": "eb159c810247ef8ef4528b0f2020b8813a27f4e58c2b211bf4f6ea2ac5cc5305"
+  "sha256": "3db9cc2ce6aa17a15cb61a9eeaee0661c8c9eba96fa0bf368b6922ef1065ab05"
  },
  "source_digests_2.json": {
-  "count": 7064,
+  "count": 7063,
   "first": "v2bookplatebookinputbriefbase1/exam6.json",
-  "last": "v2bookplatereraseinputballadlarge1/exam14_0own.json",
-  "sha256": "e438d3350df4ae94dc9b87789a30f3b58c303095cda6292572d81a6f39e9bb2a"
+  "last": "v2bookplaterbookliveequalres1/exam13_2hidden.json",
+  "sha256": "3b72cf55956f4e3b61d371b62e58ea7356698885c68b256f7153593c86f65403"
  },
  "source_digests_3.json": {
-  "count": 7130,
-  "first": "v2bookplatereraseinputballadlarge1/exam14_1other.json",
-  "last": "v2caravanparallelbriefbase2/cut/trial76.json",
-  "sha256": "ed09a11a08031b40f2c827efdef24ef08ac03d9185bdd920042538dd2ac36eb6"
+  "count": 7088,
+  "first": "v2bookplaterbookliveequalres1/exam13_2other.json",
+  "last": "v2caravancontrolparallelbriefbase2/blind/complete.json",
+  "sha256": "0d915c4bb3452a62a71960858085c3ec90ab67c8061eb47edfdd80b3a9f22ad3"
  },
  "source_digests_4.json": {
-  "count": 7289,
-  "first": "v2caravanparallelbriefbase2/cut/trial77.json",
-  "last": "v2daybookafterbarebriefbase3/short03_wait.json",
-  "sha256": "8d6a13af3c59dbd6aa0995bc675b45a7e9e059a9d634caea3fc59c476bbf07ee"
+  "count": 7006,
+  "first": "v2caravancontrolparallelbriefbase2/blind/trial0.json",
+  "last": "v2caravanrparallelballadlarge2/cut/trial45.json",
+  "sha256": "852dbfd49af6b0467fa1a4f97bdc079d5aee1d3f9fef58f6591703706f9e2854"
  },
  "source_digests_5.json": {
-  "count": 7224,
-  "first": "v2daybookafterbarebriefbase3/short04.json",
-  "last": "v2doorwayrvisitballadlarge3/part6_0.json",
-  "sha256": "e7894135def3c3de2f763989bc822dbc61760a1bfbe242e4591fe64a76c74366"
+  "count": 7111,
+  "first": "v2caravanrparallelballadlarge2/cut/trial46.json",
+  "last": "v2caravanrserialbriefbase2/fresh/trial61.json",
+  "sha256": "54ba4336eb29fd18301b4982a52f5c7f830c8e8c758d29d43ecd5d224c6f39dc"
  },
  "source_digests_6.json": {
-  "count": 7637,
-  "first": "v2doorwayrvisitballadlarge3/part6_0_0.json",
-  "last": "v2motivebookbalancedselectequalres2/exam14_0hidden.json",
-  "sha256": "9bdb9eb9b0426f35f658f13a9ff3d949723f2461b2bff6b0a8fb302131afb9fd"
+  "count": 7342,
+  "first": "v2caravanrserialbriefbase2/fresh/trial62.json",
+  "last": "v2daybookafterbareballadlarge1/short11_clarify.json",
+  "sha256": "e62be932256e0d4592ebd4d7abf5a4f2708d9e5e910da99a426f2ceba14cc267"
  },
  "source_digests_7.json": {
-  "count": 7424,
-  "first": "v2motivebookbalancedselectequalres2/exam14_0other.json",
-  "last": "v2proofread2check/feedback_17032013_stale.json",
-  "sha256": "97251b0ed073cac46bb264b68ec19b5ddd77e201d551b97160ef224c5eb6972a"
+  "count": 7154,
+  "first": "v2daybookafterbareballadlarge1/short11_draft.json",
+  "last": "v2districtrboth3/1200_regular_off3.json",
+  "sha256": "9c6642f303b2872554294c613b70fc5361b7aa12faa880b3d720623ebafe5856"
  },
  "source_digests_8.json": {
-  "count": 7708,
-  "first": "v2proofread2check/proofread_17032013_duplicate.json",
-  "last": "v2stationerybeforeequalres1/r43_wait.json",
-  "sha256": "9c0d33b3e9571e10d7c4058850e4b8a9777dd96a600271196555e416ac3bf05b"
+  "count": 7731,
+  "first": "v2districtrboth3/1200_regular_standard.json",
+  "last": "v2motivebookbalancedselectballadlarge3/exam6_0own.json",
+  "sha256": "3257b539555f2eb184c9aa7f723e4e3db5349e912e2c46b49a102b2d4bb55521"
  },
  "source_digests_9.json": {
-  "count": 7702,
-  "first": "v2stationerybeforeequalres1/r43_withdraw.json",
-  "last": "v2workspacepaper/north_duetwide2.json",
-  "sha256": "9f71a26bd3083661ff8f7863ad54caa6f146deb0f3eb1a3fca3b6704abc244cb"
+  "count": 7282,
+  "first": "v2motivebookbalancedselectballadlarge3/exam6_1hidden.json",
+  "last": "v2penpal3restate/settings.json",
+  "sha256": "2316cb4c5987cba1f82260390df615ae0024aec935586c64dfa2fdb93ed415dd"
  }
 }

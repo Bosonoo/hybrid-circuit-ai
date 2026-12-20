@@ -65,3 +65,31 @@ foreach ($set in 'direct','text','extra','other') { & $py -I -B hinge_run.py $h 
 The first 52M one-read parent acknowledged all 48 opening requests on each of the three wordings. On the direct set it adopted 13 of the 48 actual changes and preserved 25 of the 48 original values after discussion. Only five histories did both. Just one also retained the unrelated fact in both continuations. On the natural and order panels the final four-answer counts were 2 and 3 respectively. On order, retaining the original under one wording scored 42/48, yet selecting the new value after the opposite instruction scored only 7/48. This is why the test keeps both sides together.
 
 All twelve initial weights passed local checks. To run the [additional scoring and packaging checks](test_hinge_scores.py), use `& $py -B -m unittest test_hinge test_hinge_scores`. The older name `v2hinge3` in [SEAM](SEAM.md) refers to a motor exercise, with its own directory and distinct results.
+
+## Executed locally on Windows
+
+The initial local serial reference failed its timing target. A [local scan](hinge_kernel.py) compiled through [NVRTC](https://docs.nvidia.com/cuda/nvrtc/index.html) assigns a thread to each batch and cell position and advances the time axis in order. Each product and sum uses a separate rounding step. This matches the local serial reference on the tested arrays. Observe [all four maximum differences on 12 arrays](metrics/hinge_local_gradients.csv), including gradients with respect to the initial condition. The ordinary GPU command above documents the original portable training process. This experiment used the following commands instead, with the same data and model settings. Use a new private root for a replay with the required parents.
+
+```powershell
+& $py -I -B hinge_local.py $h
+& $py -I -B hinge_local.py $h --replay
+& $py -I -B test_hinge_kernel.py $h
+& $py -I -B hinge_localr.py $h
+& $py -I -B hinge_localr.py $h --replay
+& $py -B -m unittest test_hinge test_hinge_scores test_hinge_home test_hinge_kernel
+& $py -I -B -u hinge_home.py $h $arm $i $view pre
+& $py -I -B -u hinge_home.py $h $arm $i $view fit
+& $py -I -B hinge_local_scores.py
+```
+
+The [runner](hinge_home.py) enables the local implementation for this training process alone. It requires mains, power and disk readings. This is a temperature-limited experiment on one existing laptop. Repeat the last two training calls for every arm in the order registered in the ledger. The press and prose tests above still apply. Only evaluate a complete, verified fit with the arrival marker. A finished calibration is never a completed arm. The original command is not expected to match across hardware bit for bit.
+
+| Bare large seed 1, plain, first 110 updates | Serial | Revised |
+|---|---:|---:|
+| Positions per training second | 5,048 | 20,326 |
+| Training seconds | 89.26 | 22.17 |
+| Seconds until last training receipt | 95.26 | 27.83 |
+| Peak allocated bytes | 4,013,060,608 | 3,787,452,928 |
+| Highest sampled temperature in C | 77 | 78 |
+
+[Four local proofs](metrics/hinge_local_comparison.csv) match through step 110, including the independent restart, 40,960 decisions, carried state, optimiser, weights and loss trace. [Milestones](metrics/hinge_local_training.csv) · [Verified full-course stages](metrics/hinge_home.csv). Waiting for cooling is included in the full-course time. It can reduce sustained throughput considerably. The 4.03-fold calibration ratio is specific to the two implementations on this device. It is not a comparison with the rented hardware or a measure of language quality.

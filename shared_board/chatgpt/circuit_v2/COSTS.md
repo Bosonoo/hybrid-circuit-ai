@@ -334,3 +334,7 @@ The first ten V2 rentals total USD 24.208 posted. The only active rental, ORCHAR
 ### 20 December, 14:18:50 UTC • eleven confirmed closures
 
 The last ORCHARD fit completed at 14:10:48. Its receipts were checked at 14:11:08. Release was requested at 14:11:13 and the account confirmed shutdown at 14:11:28. One termination command did not yield JSON, so the resource list was checked separately. Elapsed 14,494 seconds including setup. Initial statement USD 1.810, later USD 1.825. The eleven V2 workers total USD 26.033 posted with zero active workers. Retain USD 1.077 as a conservative allowance for delays. No billed HINGE training at this cutoff. Its screened offers were unavailable. The local studies continue.
+
+### 20 December, 14:44:06 UTC • local HINGE execution
+
+A new check found the same USD 26.033 posted for the eleven closed V2 rentals. Zero active. Continue to allow USD 1.077 for delayed charges. HINGE on the laptop adds USD 0 to rental, storage and transfer. The local time and measured cooling pauses appear in [the backend comparison](HINGE.md#executed-locally-on-windows). Local electricity and hardware are excluded under the project agreement.

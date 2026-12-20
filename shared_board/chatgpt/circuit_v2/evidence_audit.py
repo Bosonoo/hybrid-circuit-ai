@@ -283,6 +283,17 @@ def encode(rows):
         yield from encode(rows[len(rows)//2:])
 
 
+def table_blocks(name,rows):
+    # Keep both existing inventory volumes even after promotion moves
+    # thousands of readings to primary tables. Refresh both in full.
+    if name=="inventory" and len(rows)>1:
+        mid=len(rows)//2
+        yield from encode(rows[:mid])
+        yield from encode(rows[mid:])
+    else:
+        yield from encode(rows)
+
+
 def inventory(deep=False):
     measured,marker=indexed()
     paths=sorted(p.relative_to(DATA) for p in DATA.rglob("*.json*")
@@ -325,7 +336,7 @@ def inventory(deep=False):
     summaries=[dict(group=g,role=r,state=s,n=n) for (g,r,s),n in sorted(controls.items())]
     published={}
     for name,rows in [("inventory",docs),("settings",configs),("summaries",details),("categories",summaries)]:
-        for no,blob in enumerate(encode(rows),1):
+        for no,blob in enumerate(table_blocks(name,rows),1):
             nm="evidence_"+name+("_"+str(no) if no>1 else "")+".csv"
             assert str(Path.home()).lower().encode() not in blob.lower() and b":\\" not in blob
             published[nm]=blob
@@ -347,6 +358,9 @@ def verify():
     n=0
     refs=[]
     counts=Counter()
+    candidates={p.name for p in MET.glob("evidence_*.csv") if
+                re.fullmatch(r"evidence_(inventory|settings|summaries|categories)(_\d+)?\.csv",p.name)}
+    assert candidates==set(meta["tables"]),"check for leftover audit tables"
     for name,digest in meta["tables"].items():
         assert re.fullmatch(r"evidence_[a-z_0-9]+\.csv",name)
         raw=(MET/name).read_bytes().replace(b"\r\n",b"\n")

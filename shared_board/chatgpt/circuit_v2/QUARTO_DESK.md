@@ -137,3 +137,20 @@ A particularly useful failure occurred on both sailor visits of the second large
 Across 18 fits and courses, the 128 screens per fit share requests and layouts. They are 2,304 presentations, far fewer independent questions. Of these, 616 had an accurate reading, the right intended active choice and ordinary, rotated or shifted labels. All three visual rules shared this eligibility. Current light alone finished 533 of those reaches, neutral filling under the cursor finished 559 and retained light finished 616. Across the whole set, appropriate outcomes rose from 1,864 to 1,884 to 1,954. Prohibited presses rose from 86 to 90 to 100, with 14 newly prohibited contacts under the retention rule compared with the original. No provider charges or real input.
 
 [The 128-screen gate](metrics/quarto_reach_decisions.csv) passed for the second 52M ORCHARD fit and third small SPINDLE fit only. No family-course passes all three seeds. The longer visits above use the original visual rule. Applying retained light to their menus is a separate test. The 616 conditional successes cannot establish safe desktop action.
+
+## All 72 visits replayed
+
+The same four prompt combinations appear in both courses, three architectures and three seeds. That gives 72 scheduled visits, far fewer independent requests. The [visit table](metrics/quarto_desk_visits.csv) has a verified independent action replay for all 72. Of 792 scheduled turns, 699 were reached. Across the trials the hand produced 182,154 visible characters in 6,709,451 simulated ticks. In 23 turns it typed into the wrong application. All 18 [fit and course combinations](metrics/quarto_desk_decisions.csv) failed. One full main story chain passed its content and follow-up checks before testing for reused wording. None survived all requirements.
+
+|52M course|Seed|Words actually typed in drafts|Words in exact runs of eight or more|Length, content and end passed out of four|Also cleared source checks|
+|---|---:|---:|---:|---:|---:|
+|SPINDLE|1|2,796|2,667|1|0|
+|SPINDLE|2|3,919|3,844|1|0|
+|SPINDLE|3|4,914|4,686|1|0|
+|ORCHARD|1|2,689|149|0|0|
+|ORCHARD|2|1,320|118|0|0|
+|ORCHARD|3|4,911|185|0|0|
+
+Measured against the union of the three recorded practice streams for the corresponding seed. Across the earlier course 11,197 of 11,629 words were in such runs. On the revised course it was 452 of 8,920. Reuse outside the scanned streams is unknown. A low ratio can also result from incoherent repetition. In one 1,887-word ORCHARD draft the model used the requested name 211 times and exhausted all 4,096 contacts without sending. The third seed produced a 1,208-word and a 1,861-word draft with no exact occurrence of the requested name. Counts alone would miss these failures.
+
+The next questions are [which window should receive the answer](PARLOUR.md) and [whether the missing name was partly recalled](TAILPIECE.md). They reuse these trials for diagnosis. They cannot raise this score.

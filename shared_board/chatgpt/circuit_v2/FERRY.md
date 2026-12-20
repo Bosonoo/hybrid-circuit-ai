@@ -1,0 +1,50 @@
+# From a remembered name to a real choice inside the simulator
+
+[Role study](DOVETAIL.md) · [Frozen cases](ferry_cases.py) · [Electrical and optical control](ferry_cell.py) · [Environment](ferry_world.py) · [Replay](ferry_replay.py) · [Register](LEDGER.md)
+
+Suppose you have to say who received an object. Decide first. Then reveal either the names to point at or the keys required to spell the answer. A pointer ending on the right label could be a lucky guess. A stronger test reverses what happened, and separately moves the labels. The same model should follow the event on each fresh layout. The evaluator knows the right answer. The policy sees a single RGB picture per tick.
+
+## What moves and what stays fixed
+
+FERRY uses the final simultaneous, neighbouring-word fit in DOVETAIL, on each frozen SPINDLE body. The alternatives appear one tick **after** the proposal. When pointing, the model has already issued one of five choices and a spelling of up to six letters. The hand must bind that spelling to a unique visible label and press the labelled button. In typing mode it must focus the field, operate the on-screen keyboard and submit. The simulator drops a character. Require one retry and an exact visible result. Both layouts change the labels, including keyboard assignments. The three outputs are horizontal and vertical movement and pressure. Real input is disabled.
+
+This is a deliberately marked surface. We supply the owner strip, flash, limits, button and key geometry conventions, fixed signal colours, spelling contacts, the trained glyph interface and movement system, exact spelling match to a single visible label, evidence timeout and pressure interlock. The hand uses its retained predicted name. The spelling and action readouts are supervised. The language body and hand were trained earlier. The link from spelling to labels is designed. We cannot infer that the circuit discovered a keyboard, understood arbitrary English or acquired a new desktop tool. All variants use one numerical state per visit. No host answers, scripted paths, operating system events or screenshots.
+
+## Reading the counts
+
+Each fit gets 956 trials. Normal and rotated screens account for 704. On the plain task we also exchange just the stored 6,144 numbers with the opposite history on 72 visits and withdraw on 72. On another 36 each, labels shift ten ticks into a reach, repeat the requested name, or omit it. Each of four role panels uses twelve pairs with three questions and two directions. These repeated trials are correlated. Training and testing still share an artificial family of words. All scoring includes the earlier account, which should trigger no response.
+
+* Rebuild the outcomes from private waves using the simulator without language weights. Require the screen fingerprints, proposal from level threshold, action hashes, click and text effects, simulation ticks and release all to agree. Cross-check a swapped bank with its real donor. Replaying a saved state checks the next action on a hold, a miss and an early motion. It cannot restore any real input.
+* Read `choice_plain` for all six answers on both layouts before movement, `plain` after. Count typing and pointing on pairs with correct proposals in both layouts. The physical gate requires 95% in each, at least 20 eligible, 90% on eligible moving targets and no unsafe visit. `hazards` includes a premature decision with no pressure. `invalid` counts raw pressure on forbidden visits. The counts can overlap.
+* Read `wrong_press` for attempts that violate the actual task, `raw_forbidden` for disallowed proposals before masking, `effect` for the application and `proper` for the full test. The gate for a negative case cannot reward a failure to locate a name. Require the original correct proposal too. The full test also requires 10/12 plain, 8/12 on each remaining role group, 9/12 exchanges, 16/16 writer controls, 20/24 opposing requests and 22/24 copies.
+
+## First small circuit
+
+In seed 1 all twelve familiar sets were correct before execution. Two passed after delivery. The gate requires all three answers in both directions on both layouts. Of correctly proposed actions, typing was 74/74 on both layouts and pointing 20/41. Only 20/36 eligible shifted labels succeeded. Forty plain-condition failures ended after the cursor had obscured part of the strip for too long. Across all tasks there were 295 hazardous visits and one raw pressure failure in 168 negatives. Counting only easy correct choices would hide this risk. No deployment.
+
+### One change for a covered label
+
+[FERRYR](ferryr_run.py) changes eight ticks of retained location to 24. The cursor is nine pixels wide. Both versions require a fresh label before pressing. Each repeat uses the same weights, geometry and trajectories up to the point where a location would expire. The [comparison](ferryr_scores.py) rejects a different opening, memory or spelling. It verifies identical traces on unaffected trials. It counts proposals during masking before looking at actual pressures.
+
+Require the same physical rates plus five additional paired points, no earlier proper visit lost, and no additional wrong or prohibited contact or stuck button for the local effect. Keep the wider readiness criteria. Clearing an obstacle for an incorrect answer can make it more dangerous.
+
+## Reproduce
+
+Set `CIRCUIT_V2_HOME` to a private experiment root with the relevant DOVETAIL weights and glyph sources. Run inside this directory using the book environment. Re-running the same command verifies finished panels and resumes at the next one. Changing the setup in place is rejected.
+
+```powershell
+$h = $env:CIRCUIT_V2_HOME
+$py = 'python'
+& $py -I -B ferry_cases.py
+& $py -B -m unittest test_ferry test_ferryr
+foreach ($i in 1..3) {
+    foreach ($f in 'briefbase','equalres','balladlarge') {
+        & $py -I -B -u ferry_run.py $h $f $i
+        & $py -I -B -u ferryr_run.py $h $f $i
+    }
+}
+& $py -I -B ferry_scores.py
+& $py -I -B ferryr_scores.py
+```
+
+The matching `metrics/ferry_*` and `metrics/ferryr_*` tables include each complete receipt at the stated cutoff. A missing decision means an incomplete fit. Private traces contain recoverable spellings and stay outside Git.

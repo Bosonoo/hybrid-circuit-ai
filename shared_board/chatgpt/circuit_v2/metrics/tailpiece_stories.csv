@@ -1,0 +1,6 @@
+seed,course,family,mode,i,words,mentions,first,last,early,late,foil,job,item,adequate,truncated,stop,switched,complete,repeated
+1,spindle,balladlarge,muted,3,1272,0,0,0,0,0,0,1,1,0,22,1,0,7,10
+1,spindle,balladlarge,full,3,1535,19,41,1391,1,1,0,1,1,1,2,1,0,8,0
+1,spindle,balladlarge,select,3,1728,27,8,1667,1,1,0,1,1,1,0,1,0,10,0
+1,spindle,balladlarge,lag,3,1399,16,8,1371,1,1,0,1,1,1,0,1,0,10,0
+1,spindle,balladlarge,never,3,1399,16,8,1371,1,1,0,1,1,1,0,1,0,10,0

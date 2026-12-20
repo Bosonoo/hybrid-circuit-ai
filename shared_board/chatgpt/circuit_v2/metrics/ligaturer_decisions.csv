@@ -1,0 +1,6 @@
+arm,seed,n,first,correct,raw,pairs,over_muted,over_full,over_lag,over_never,over_turned,over_old,pair_change,donors,lost,lost_from_full,added_opposite,retest_loss,retest_from_full,reset,minimum,retained,spelling,practical,revision,transferred,passed
+bareballadlarge,1,48,36,7,6,2,7,7,0,-2,7,7,2,1,1,1,0,0.0,0.0,0,0,1,0,0,0,0,0
+onceballadlarge,1,48,30,4,3,1,4,4,1,-1,4,4,1,2,0,0,0,0.0,0.0,0,0,1,0,0,0,0,0
+barebriefbase,1,48,38,0,0,0,0,0,-1,-2,0,0,0,0,1,1,0,0.0,0.0,0,0,1,0,0,0,0,0
+bareequalres,1,48,18,1,0,0,1,1,0,-2,1,1,0,1,1,1,0,0.0,0.0,2,0,1,0,0,0,0,0
+bareballadlarge,2,48,40,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0.0,0.8333333333333334,1,0,1,0,0,0,0,0

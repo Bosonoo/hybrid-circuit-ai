@@ -44,3 +44,38 @@ foreach ($i in 1,2,3) {
 ```
 
 The private root keeps settings, two optimiser checkpoints per variant, all step records, sensor digests and the numeric trial arrays. Those arrays contain spelling and are excluded. Public pair masks use bits 0–2 in first-direction question order then 3–5 in the reverse direction. A value of 63 means all six. The word-contribution report is an after-the-fact diagnostic. Each contribution is its actual write fraction multiplied by subsequent retention and the final query weight. The sum must reproduce the pre-choice letter voltages.
+
+## First comparison on fresh scenes
+
+[Per-fit outcomes](metrics/dovetail_decisions.csv) • [Memory checks](metrics/dovetail_memory.csv) • [Moving and typing](FERRY.md)
+
+The first small circuit with both neighbouring currents and simultaneous competition completed 48/48 ordinary groups, 44/48 after changing descriptions, 14/48 in passive voice, 2/48 on new questions, 0/48 with both changes, 0/48 after an extra message and 0/64 on earlier questions. The bank alone transferred all 48 familiar sets across opposites. Clearing the bank left 0/48. The local-only comparison also reached 48/48 ordinary groups and 4/48 with both changes. No evidence for a joint benefit on this seed.
+
+This is a meaningful distinction for the companion. In the simplest setting the stored answer determines which person it selects. A different question or an extra message can defeat that skill. 177 earlier lesson responses in the primary condition included an unsolicited choice. Across all panels the unwanted count was 213. Only eight of the sixteen earlier writing menu choices and 78 of 96 copy requests qualified. No readiness claim. A separate intervention must preserve the hard-to-earn spelling skill while testing intent.
+
+## Holding the answer through an interruption
+
+[DOVETAILR practice](dovetailr_cases.py) • [Fit and replay](dovetailr_fit.py) • [Comparison](dovetailr_scores.py)
+
+The first small fit correctly selected the action class on all 288 delayed questions. It got just 26 names right. There were 174 histories with an unsolicited action on an earlier line. New question forms alone led to 251/288 correct actions and 82/288 names. This makes a mechanical failure of the final button an insufficient explanation.
+
+Teach the same primary architecture in four new courses. In every course the first task is still to wait during the account. Add a single irrelevant line to half of the event lessons. The comparison group sees it just before the account. The intervention sees exactly the same line between the account and request. Independently, replace half the requests with more varied paraphrases. No additional labels. All arms keep the original menu, opposition and copy requests. Same frozen body, teaching targets, initial coefficients, steps, batch order and checks after a restart. Wording changes the number of subwords. Course sizes are 3,072 histories, 4,800 visible messages each. The four arms are `before`, `between`, `broad` and `joint`. Both of the latter use the varied questions. Both `between` and `joint` include practice retaining an account over a subsequent interruption.
+
+Repeat all old development panels. Also check the previously held combined questions after two completely new silent intervening sentences, using the delay screen geometry. All new practice lines are checked against all evaluation panels before fitting. Repeated questions are correlated across these conditions. The prior familiarity checks continue to apply. This tests a new course, with the earlier disappointing results in view. It is a study of model proposals without button movement.
+
+For a new timing effect require `joint` to beat `broad` by 8/48 delayed groups and reach 30. For a wording effect require `joint` to beat `between` by 4/48 both on changed questions alone and the combined change, with at least 30 combined. Neither comparison may cost more than two familiar groups or increase unsolicited action. Keep old task, memory exchange, prior skill and safety gates and require 24/48 complete groups on the two-interruption test without early action. The original four architectural comparisons are unchanged. No fresh GRU at 52M. All arms use existing equipment.
+
+```powershell
+$h = $env:CIRCUIT_V2_HOME
+$py = 'python'
+& $py -I -B dovetailr_cases.py
+& $py -B -m unittest test_dovetailr
+foreach ($i in 1..3) {
+    foreach ($f in 'briefbase','equalres','balladlarge') {
+        & $py -I -B -u dovetailr_fit.py $h $f $i
+    }
+}
+& $py -I -B dovetailr_scores.py
+```
+
+Each command needs the original DOVETAIL fit for that body and seed. A repeat validates earlier results and resumes from any complete control and its protected hundredth update. The private weights, labelled lesson arrays and letter predictions stay out of this repository. Completed receipts are listed separately from planned trials.

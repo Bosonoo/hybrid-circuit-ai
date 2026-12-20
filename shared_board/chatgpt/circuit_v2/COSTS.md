@@ -362,3 +362,9 @@ Rechecked 89 billing lines in the shared account against eleven V2 rental record
 ### 20 December, 19:48:16 UTC • contact, spelling and destination checks
 
 Rechecked the eleven V2 reservations against 89 billing lines. USD 26.033 posted, USD 1.077 provision for delayed items, no active rentals. The two unrelated stopped resources were left alone. All work on the second-seed visit tests, the covered-letter comparison, selective endings and DOVETAIL has been on existing equipment. Local power and labour are outside the provider total.
+
+### 20 December, 20:32:36 UTC • word endings and execution
+
+A fresh check against 89 billing lines found all eleven V2 rentals closed. USD 26.033 posted, USD 1.077 provision for delayed charges, total protected USD 27.110. Zero active rentals. No changes to two unrelated stopped resources. The reaching and spelling trials, the longer-script transport run and continued HINGE training use existing hardware.
+
+Storage housekeeping applied transparent lossless compression to 519 private, reproducible book cache and input mirror files. Byte lengths and SHA-256 matched before and after for each file. Recovered 8,400,116,791 bytes of disk allocation to preserve the training reserve. No source, checkpoint or cached data was deleted. The packing receipts stayed local.

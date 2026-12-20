@@ -1,0 +1,13 @@
+seed,course,family,mode,pairs,strict,all_cases,short,long,renames,rename_line,name,other,object,line,blanks
+1,spindle,balladlarge,muted,0,0,72,11,5,16,12,26,24,6,15,0
+1,spindle,balladlarge,full,0,0,72,11,9,19,23,24,21,6,17,0
+1,spindle,balladlarge,select,0,0,72,11,10,25,26,33,25,6,26,0
+1,spindle,balladlarge,lag,0,0,72,6,10,22,17,33,28,6,23,0
+1,spindle,balladlarge,never,0,0,72,4,10,19,15,36,26,6,21,0
+1,spindle,balladlarge,turned,0,0,72,11,5,16,12,26,24,6,15,0
+1,orchard,balladlarge,muted,0,0,72,11,5,16,12,25,24,5,14,0
+1,orchard,balladlarge,full,0,0,72,11,8,19,22,22,22,5,16,0
+1,orchard,balladlarge,select,0,0,72,11,10,24,25,33,24,5,26,0
+1,orchard,balladlarge,lag,0,0,72,6,10,22,15,33,28,5,21,0
+1,orchard,balladlarge,never,0,0,72,4,10,18,13,37,25,5,20,0
+1,orchard,balladlarge,turned,0,0,72,11,5,16,12,25,24,5,14,0

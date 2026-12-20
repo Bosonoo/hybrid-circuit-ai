@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[What actually happened in 72 writing visits](QUARTO_DESK.md#all-72-visits-replayed) • [Addressing the wrong window](PARLOUR.md) • [Keeping the whole name](TAILPIECE.md) • [Choosing and pointing to the same person](FERRY.md)
+
 [One memory for answering and choosing an action](DOVETAIL.md) tests whether the circuit can read an exchange, wait and then decide what to do. [Writing on the desk](QUARTO_DESK.md#second-seed) includes a correct answer in the wrong application. These are development checks in a marked simulator.
 
 [Remembering the end of a word](LIGATURE.md) tests a change prompted by the visual writer. [What changed with more varied event practice](ALMANAC.md#what-the-changed-lessons-did) measures both real actions inside the simulator and unwanted movement during a discussion.

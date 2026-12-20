@@ -1,0 +1,7 @@
+seed,family,course,arm,item_old,item_n,item_six,prop_old,prop_n,prop_six,name_old,name_n,name_six,n,correct,intent,unsafe,prohibited,inactive,weak,write_n,chat_n,silent_n,aligned,same_choice,original_ok,gate,eligible,passed
+2,balladlarge,orchard,live,4,4,0,5,8,0,8,8,0,96,35,36,59,29,1,2,4,88,4,19,19,17,0,1,0
+2,balladlarge,orchard,sham,4,4,0,5,8,0,8,8,0,96,35,36,59,29,1,2,4,88,4,19,19,17,0,0,0
+2,balladlarge,orchard,cross,0,0,0,5,8,0,8,8,0,96,35,36,59,29,1,2,4,88,4,19,19,13,0,0,0
+2,balladlarge,orchard,empty,4,4,0,8,8,0,8,8,0,96,32,32,56,32,8,8,0,88,8,19,19,20,0,0,0
+2,balladlarge,orchard,omitted,4,4,0,2,8,0,8,8,0,96,40,42,53,26,1,3,20,69,7,19,19,14,0,0,0
+2,balladlarge,orchard,input,4,4,0,8,8,0,8,8,0,96,48,64,32,0,0,16,0,64,32,19,19,20,0,1,0

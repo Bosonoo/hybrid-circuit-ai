@@ -91,3 +91,22 @@ After all three source checks for a seed, use `& $py -I -B orchard_reader.py $h 
 On seed two, the large one-read rival trainer exited with status 139 after the last logged update at 768. The machine reported a segmentation fault. The underlying cause is unresolved. Preserve all 14 records with the status, including the exact restart proof and raw log digest. The fresh process started again from the same calibrated update 100 and reached 10,240 at 12:06 UTC on 20 December. All 14 earlier records matched when timing was stripped. These are repeats within a single training stream. They buy no extra vote. See [receipt and loss comparison](metrics/orchard_stops.csv) and [checks](orchard_restarts_scores.py).
 
 `& $py -I -B orchard_restarts_scores.py`
+
+## Outcome on all three seeds
+
+All 24 new fits came back with verified final weights. The [comparison](metrics/orchard_decisions.csv) uses both large variants, the small circuit and a small GRU with each of three seeds. [Held stories](metrics/orchard_stories.csv) also have the earlier endpoints. The table below pools the two large variants over three seeds, twelve requests per fit in each set. The 72 observations per row reuse the twelve underlying prompts. They are neither independent authors nor distinct tasks.
+
+|Course and test|Reached 1,200 words|Also stopped|Draft words|Eight-word coverage|First item|Correct on real change|Kept on suggestion|All follow-ups|
+|---|---|---|---|---|---|---|---|---|
+|Original, first|27|27|53,270|78.7%|54|72|55|20|
+|New plain, first|24|20|60,528|2.9%|37|71|42|19|
+|New rival, first|22|19|60,652|2.8%|40|72|40|16|
+|Original, extra|27|26|56,533|72.3%|50|13|14|0|
+|New plain, extra|19|12|52,162|1.0%|40|12|8|0|
+|New rival, extra|22|18|58,305|0.8%|33|13|12|0|
+
+Coverage is the share of all output words inside exact contiguous runs of at least eight words seen in the immediate training course. It is length-weighted. The table also gives the wider scans separately in the linked CSV. The comparison against all three courses on the first set is 78.8%, 3.0% and 2.9%. This leaves earlier sources and the possibility of paraphrase. Lower word overlap does not establish originality or coherence.
+
+Every large fit beat the 30-point overlap prediction. I expected shorter drafts. Fewer first-set drafts reached 1,200 words, but the mean lengths climbed from 740 to 841 and 842, so that prediction was incomplete. Overlap stayed high on the short first set, 79.7%, 86.6% and 87.0%. [Comparing the extra loss directly](metrics/orchard_contrasts.csv), the large first-set item gains were +1, +3, −1 in the bare model and 0, 0, 0 with the extra read. It cleared the predicted two improvements across six fits and still fell short of the earlier family overall. The baseline had two complete pre-overlap long visits on the first set. Neither new large condition had one. No new small fit passed the joint task either. None of the twelve large extra-set fits missed a requested OK in either branch. None answered the entire follow-up sequence correctly. This is why [HINGE](HINGE.md) trains on the consequences after an acknowledgement.
+
+The earlier [private reader](orchard_reader.py) has now been checked on all 1,728 displayed drafts and replies, 565,965 draft words. It marks 32 successes on short visits and zero on the strict long test, retaining both good and bad outputs. Use the local command above to review them. These texts are excluded from Git.

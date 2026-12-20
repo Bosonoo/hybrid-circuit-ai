@@ -1,4 +1,12 @@
 arm,condition,net_min,lure_drop_min,reliable,specific
+barebriefbase,plan_choice,0,0,0,0
+barebriefbase,swap_choice,0,0,0,0
+barebriefbase,choice_plan,0,0,0,0
+barebriefbase,choice_label,0,0,0,0
+bareequalres,plan_choice,0,0,0,0
+bareequalres,swap_choice,0,0,0,0
+bareequalres,choice_plan,0,0,0,0
+bareequalres,choice_label,0,0,0,0
 onceballadlarge,plan_choice,6,0,1,0
 onceballadlarge,swap_choice,0,0,0,0
 onceballadlarge,choice_plan,0,0,0,0

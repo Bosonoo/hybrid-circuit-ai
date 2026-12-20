@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline';">
+<title>Sketchbook • Circuit V2</title>
+<style>
+:root{font:16px/1.45 system-ui,sans-serif;color:#192f31;background:#f3f1e8}
+*{box-sizing:border-box}
+body{width:min(100%,980px);margin:0 auto;padding:26px clamp(10px,3vw,34px)}
+header,nav,.row{display:flex;flex-wrap:wrap;gap:9px;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid #c4ccc3;padding-bottom:13px}
+h1{margin:0;font:clamp(30px,5vw,46px)/1.1 Georgia,serif;letter-spacing:-.045em}
+.kicker{font-weight:650;letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:#296b5c;margin:0 0 5px}
+#grade{border:1px solid currentColor;border-radius:5px;font-size:13px;padding:5px 12px;font-weight:700;color:#087356}
+#grade.bad{color:#a03c27;background:#ffefdf}
+nav{margin:16px 0}
+button,select{padding:9px 11px;border:1px solid #a2ada2;border-radius:6px;background:#fffef8;color:inherit;font:inherit;font-size:14px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:#014d46;background:#fffffb}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c37346;outline-offset:2px}
+#run{width:104px;color:white;background:#145846;border-color:#145846;font-weight:650}
+#question{flex:1;min-width:200px}
+article{background:#fffef8;box-shadow:0 3px 14px #36452d0e;padding:clamp(9px,2vw,19px);border:1px solid #cbd0c4;border-radius:11px}
+canvas{background:#fffcf1;display:block;width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated}
+#timeline{accent-color:#146452;display:block;width:100%;padding:8px 0;margin:7px auto}
+#clock,small,footer{font-size:13px;font-variant-numeric:tabular-nums;color:#486062}
+#clock{min-width:110px;text-align:right}
+#details{margin:17px 0 0;font-size:15px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:19px}
+.info p{margin:4px 0}
+footer{border-top:1px solid #c4ccc3;padding-top:12px;margin-top:20px}
+details{overflow-wrap:anywhere;padding:8px 0}
+@media(max-width:590px){.info{grid-template-columns:1fr;gap:10px}#question,#model{width:100%;flex-basis:100%}#run{width:auto}#clock{text-align:left}}
+</style>
+<header><div><div class="kicker">Circuit V2 / offline experiment</div><h1>Three stops on paper</h1></div><span id="grade"></span></header>
+<nav aria-label="Select a trial">
+<select id="model" aria-label="Which study and fit"></select>
+<select id="question" aria-label="Select a request"></select>
+<button id="bad">Next error</button></nav>
+<article>
+<canvas width="800" height="450" id="paper" aria-label="Replay of actual simulated pen movements"></canvas>
+<input type="range" min="0" step="1" value="0" id="timeline" aria-label="Simulation tick">
+<div class="row"><button id="run">Replay</button>
+<button id="first">Start</button><button id="step">+1 tick</button><button id="end">End</button>
+<select id="rate" aria-label="Playback ticks per second"><option value="50">50 ticks/s</option><option value="250" selected>250 ticks/s</option><option value="750">750 ticks/s</option><option value="1500">1,500 ticks/s</option></select>
+<span id="clock"></span></div>
+<div id="details"></div>
+</article>
+<div class="info">
+<section><div class="kicker">From the request</div><p id="wanted"></p><small id="heard"></small></section>
+<section><div class="kicker">From the circuit</div><p id="response"></p><small id="counts"></small></section>
+</div>
+<footer>Recorded movements in an 800 × 450 simulator with a marked page and familiar sketches. Blue means pen up. Pink means pen down. The labels below the canvas are for you. Only the request printed inside the simulated page was visible to the reading trial. No device receives input.
+<details><summary>Evidence for this trial</summary><p id="evidence"></p></details></footer>
+<script type="application/json" id="records">__PAYLOAD__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("records").textContent),ctx=el("paper").getContext("2d");
+const fits={motor:"Supplied motifs",balladlarge:"52M",briefbase:"Small circuit",equalres:"GRU"};
+const title=r=>[r.split,fits[r.fit],r.mode,"seed "+r.seed].join(" · ");
+const groups=[...new Set(data.items.map(title))];
+const opt=(e,v,s)=>{const o=document.createElement("option");o.value=v;o.textContent=s;e.append(o);};
+for(const g of groups)opt(el("model"),g,g);
+let rows=[],current,background,pixels,stream,indices,n=0,playing=false,then=0,tStart=0,gen=0;
+const size=800*450;
+function decode(r){
+ const raw=atob(r.path);
+ const u=Uint8Array.from(raw,c=>c.charCodeAt(0)),v=new DataView(u.buffer);
+ stream=Uint16Array.from({length:u.length/2},(_,j)=>v.getUint16(j*2,true));
+ indices=[];let p=0;
+ for(let j=0;j<r.ticks;j++){indices.push(p);p+=2+2*(stream[p+1]>>9);}
+ if(p!==stream.length)throw Error("bad frame count");
+}
+function draw(t){
+ if(!background)return;
+ t=Math.max(0,Math.min(current.ticks,Math.floor(t)));
+ if(t<n){pixels.data.set(background.data);n=0;}
+ for(;n<t;n++){
+  const k=indices[n],count=stream[k+1]>>9;
+  for(let z=k+2;z<k+2+2*count;z+=2){
+   const i=(stream[z+1]*800+stream[z])*4;
+   pixels.data[i]=18;pixels.data[i+1]=34;pixels.data[i+2]=55;
+  }
+ }
+ ctx.putImageData(pixels,0,0);
+ const i=indices[t-1],x=t?stream[i]&32767:current.initial[0],y=t?stream[i+1]&511:current.initial[1];
+ const down=t&&(stream[i]&32768);
+ ctx.fillStyle="rgb("+(down?data.down:data.up).join(",")+")";ctx.fillRect(x-4,y-4,9,9);
+ el("timeline").value=t;
+ el("clock").textContent=t.toLocaleString()+" / "+current.ticks.toLocaleString()+" · "+(down?"Down":"Up");
+}
+function pause(){
+ playing=false;el("run").textContent=n===current?.ticks?"Replay":"Play";
+}
+function play(){
+ if(!background)return;
+ if(playing){pause();return;}
+ if(n===current.ticks)draw(0);
+ tStart=n;then=performance.now();playing=true;
+ el("run").textContent="Pause";
+ const id=++gen;
+ function next(now){
+  if(!playing||id!==gen)return;
+  draw(tStart+(now-then)*Number(el("rate").value)/1000);
+  if(n>=current.ticks)pause();else requestAnimationFrame(next);
+ }
+ requestAnimationFrame(next);
+}
+function load(){
+ pause();const id=++gen;
+ background=null;ctx.clearRect(0,0,800,450);n=0;
+ current=rows[Number(el("question").value)];
+ const a=current;
+ el("timeline").max=a.ticks;
+ el("grade").textContent=a.pass2?"Pass":"Miss";
+ el("grade").className=a.pass2?"":"bad";
+ el("wanted").textContent=a.label;
+ el("response").textContent=a.name;
+ el("heard").textContent=a.read===null?"No message in this check":(a.read?"All characters read correctly":"Reading error");
+ el("counts").textContent=a.presses+" strokes · "+a.pixels.toLocaleString()+" ink pixels · "+a.ticks.toLocaleString()+" ticks";
+ el("details").textContent=a.requested+"  /  "+rows.filter(x=>x.requested===a.requested&&x.pass2).length+" of "+rows.filter(x=>x.requested===a.requested).length+" passed in this condition";
+ el("evidence").textContent="Trial "+(a.number+1)+" · "+title(a)+" · Command SHA-256 "+a.action+" · Final paper SHA-256 "+a.sha;
+ decode(a);const img=new Image();
+ img.onload=()=>{if(id!==gen)return;ctx.drawImage(img,0,0);background=ctx.getImageData(0,0,800,450);pixels=ctx.getImageData(0,0,800,450);draw(a.ticks);pause();};
+ img.src="data:image/png;base64,"+a.surface;
+}
+function select(){
+ const prior=current,idx=prior?.trip||0;
+ rows=data.items.filter(r=>title(r)===el("model").value);
+ el("question").replaceChildren();
+ rows.forEach((r,k)=>opt(el("question"),k,(k+1)+" · "+(r.pass2?"✓":"×")+" "+r.label));
+ const exact=rows.findIndex(r=>r.trip===idx&&r.requested===prior?.requested);
+ el("question").value=exact>=0?exact:Math.max(0,rows.findIndex(r=>r.trip===idx));
+ el("bad").disabled=rows.every(r=>r.pass2);
+ load();
+}
+el("model").onchange=select;el("question").onchange=load;
+el("bad").onclick=()=>{for(let j=1;j<=rows.length;j++){const k=(Number(el("question").value)+j)%rows.length;if(!rows[k].pass2){el("question").value=k;load();break;}}};
+el("run").onclick=play;
+el("rate").onchange=()=>{if(playing){pause();play();}};
+el("timeline").oninput=()=>{pause();draw(Number(el("timeline").value));pause();};
+for(const [key,pos] of [["first",()=>0],["step",()=>n+1],["end",()=>current.ticks]])el(key).onclick=()=>{draw(pos());pause();};
+select();
+</script></html>

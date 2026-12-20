@@ -1,0 +1,4 @@
+seed,previous,actual,wrong,gap,drop,traveler,exact,protected,close,expected_gain,passed
+1,48,48,0,0,48,48,0,1,0,0,1
+2,48,48,0,0,48,48,0,1,0,0,1
+3,48,48,0,0,48,48,0,1,0,0,1

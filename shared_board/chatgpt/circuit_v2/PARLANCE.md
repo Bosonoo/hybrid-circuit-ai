@@ -27,3 +27,7 @@ foreach ($model in "onceballadlarge","bareballadlarge","barebriefbase","bareequa
 & $py -I -B parlance_scores.py
 & $py -B -m unittest test_parlance
 ```
+
+## What the added one-read cases isolate
+
+The same object question produced different answers when the preceding instruction changed. On the extra 12 longer histories, replacing the new proposal with the earlier plan wording recovered 6, 8 and 6 paired choices in seeds 1, 2 and 3. The corresponding shorter gains were 12, 11 and 11. Keeping the original extra proposal and changing just the subsequent question gave zero net recoveries on each seed. Simply replacing "name" with "label" gave zero too. That reverses my prediction about the dominant source of errors. There was no matching drop in the exact protagonist's name intruding, so no specific evidence for that explanation. See [changes](metrics/parlance_changes.csv) and [diagnoses](metrics/parlance_diagnosis.csv). These are examiner changes of wording. No program rewrites a user's message for the circuit.

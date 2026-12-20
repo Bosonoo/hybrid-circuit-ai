@@ -15,3 +15,11 @@ bareballadlarge,plain,balladlarge2,bare,2,2,0,0,1,0,False,False,False,False,Fals
 bareballadlarge,rival,balladlarge2,bare,2,3,0,0,2,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,3,3,-2,12,2,7,77.61568086553136,True,False,False,False
 onceballadlarge,plain,balladlarge2,once,2,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,3,2,0,6,-1,11,82.99244225223946,True,False,False,False
 onceballadlarge,rival,balladlarge2,once,2,1,0,0,1,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,4,4,1,6,-1,8,80.95975244772326,True,False,False,False
+barebriefbase,plain,briefbase3,bare,3,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,1,1,0,2,-3,2,30.18573652611492,True,False,False,False
+barebriefbase,rival,briefbase3,bare,3,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,1,1,0,4,-1,1,30.44096865746976,True,False,False,False
+bareequalres,plain,equalres3,bare,3,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,3,3,2,0,0,1,5.387703915616777,False,False,False,False
+bareequalres,rival,equalres3,bare,3,0,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,1,1,0,0,0,1,5.757079335361572,False,False,False,False
+bareballadlarge,plain,balladlarge3,bare,3,2,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,7,5,2,5,-3,5,58.44963417069506,True,False,False,False
+bareballadlarge,rival,balladlarge3,bare,3,2,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,5,4,0,4,-4,3,58.632640198777935,True,False,False,False
+onceballadlarge,plain,balladlarge3,once,3,2,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,4,3,-1,7,-2,6,75.8219239410173,True,False,False,False
+onceballadlarge,rival,balladlarge3,once,3,2,0,0,0,0,False,False,False,False,False,False,0,0,0,0,False,0,0,0,0,0,1,0,-4,7,-2,6,75.49719046070618,True,False,False,False

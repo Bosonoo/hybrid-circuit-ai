@@ -330,3 +330,7 @@ Posted V2 charges were USD 25.622 including USD 1.414 for ORCHARD. The conservat
 ### 20 December, 13:54:35 UTC • original and paired chapter courses
 
 The first ten V2 rentals total USD 24.208 posted. The only active rental, ORCHARD, shows USD 1.686, giving USD 25.894 posted. Allow another USD 3.593 for delayed billing and remaining exposure under the existing stop. This allowance is an upper estimate. The study of illustration contacts and training to interpret travel requests are local. No HINGE worker at this cutoff.
+
+### 20 December, 14:18:50 UTC • eleven confirmed closures
+
+The last ORCHARD fit completed at 14:10:48. Its receipts were checked at 14:11:08. Release was requested at 14:11:13 and the account confirmed shutdown at 14:11:28. One termination command did not yield JSON, so the resource list was checked separately. Elapsed 14,494 seconds including setup. Initial statement USD 1.810, later USD 1.825. The eleven V2 workers total USD 26.033 posted with zero active workers. Retain USD 1.077 as a conservative allowance for delays. No billed HINGE training at this cutoff. Its screened offers were unavailable. The local studies continue.

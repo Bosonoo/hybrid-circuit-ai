@@ -49,3 +49,45 @@ foreach ($f in 'balladlarge','briefbase','equalres') {
 ```
 
 Private fit files and raw trajectories stay outside the repository. The public code regenerates and checks the tapes. The metrics scripts use `CIRCUIT_V2_HOME` for the private root.
+
+## How far did it get on its own?
+
+[All 18 fits](metrics/caravan_fits.csv) restored update 100 and repeated the next ten with matching parameters and optimiser state. The [test results](metrics/caravan_panels.csv) include all four sets of 96 messages for each fit. Actual drawing is scored on the new chronological instructions. Each seed sees the same 48 requests and 48 waits. The refusals carry the same words as the requests apart from the negative instruction. One direction and its opposite share a character, location, wording and layout. The [checks](metrics/caravan_decisions.csv) compare complete visits rather than selecting the best fit.
+
+|Body|Completed with parallel storage|Completed with serial storage|Both orders, serial, out of 24|Unrequested drawings, serial, out of 48|
+|---|---|---|---|---|
+|52M circuit|11 / 20 / 26|33 / 31 / 47|15 / 13 / 23|8 / 5 / 6|
+|Small circuit|28 / 24 / 20|40 / 36 / 42|19 / 18 / 21|9 / 0 / 8|
+|Matched small GRU|25 / 23 / 26|41 / 31 / 37|20 / 14 / 18|2 / 22 / 0|
+
+- Positive deliveries improved on every paired fit. I expected at least 12 more on all three larger fits. The second gained 11. Only the third reached 40. The smaller circuit did better on two seeds, and the GRU also gained. The comparison supports a serial route for these ordered drawings. It gives no general circuit or scaling advantage.
+- The hand read 1,728 of 1,728 physical trial messages exactly. Of 864 drawing requests across arms, 541 passed, identical at either tolerance. Of 864 requests to wait, 92 produced marks. The pen began 924 drawings, with all 924 mid-stroke copies and immediate cancellation checks passing. No final hold or travel mark. These totals mix repeated inputs and controls. Many answers were well-drawn mistakes.
+- Every serial fit got 48/48 positive orders on the earlier templates. Some still missed refusals. On the explicit reverse messages **all 18 fits got 0/48**. The circuit often keeps the places in the order they arrive. It has yet to show that it can reliably put them in story order.
+- Cutting the language context on fresh orders gave 37, 0, 45 correct on the large serial fits, with 48, 0, 48 incorrect attempts on requests to wait. The uniform draw or wait choice makes raw success on positive cases misleading. These are decision probes without a pen rollout.
+
+### Inspect a real trace
+
+```powershell
+& $py -I -B caravan_scores.py
+& $py -I -B frieze_view.py $h caravan_first --arms full drift rotate
+& $py -I -B frieze_view_check.py $h caravan_first
+```
+
+Open `private_readings/caravan_first.html` under the private root. It contains 336 replays across 1,074,844 simulated ticks, including 116 misses. Start with any request or jump to errors. [Creation](frieze_view.py) verifies the movement file, plays every actual command in the simulator and checks the resulting page. [Optional Node check](frieze_view_check.py) steps through the local [player](frieze_view.html), compares the final paper with the expected hash in every trial and checks seek and playback using an in-memory display. Timing in this player is for review. It does not measure real-time inference.
+
+## CARAVANR • change the practice descriptions
+
+A single revision of the lesson generator. [CARAVANR cases](caravanr_cases.py) retain all requested end states and vary how a request is put. One fourth of the lessons describe the trip backwards. The 480 evaluation messages cover three prior sets and two additional sets. The original and revised fits both face them. Preserve the architecture and teaching budget, including the same supervised fields on refusals. Reading lengths can change. See the [training code](caravanr_train.py), [test](caravanr_run.py) and [scoring](caravanr_scores.py). Results pending at this snapshot.
+
+```powershell
+foreach ($f in 'balladlarge','briefbase','equalres') {
+  foreach ($i in 1..3) {
+    & $py -I -B caravanr_train.py $h $f $i
+    foreach ($rule in 'parallel','serial') {
+      & $py -I -B caravanr_run.py $h $f $i $rule --prior
+      & $py -I -B caravanr_run.py $h $f $i $rule
+    }
+  }
+}
+& $py -I -B caravanr_scores.py
+```

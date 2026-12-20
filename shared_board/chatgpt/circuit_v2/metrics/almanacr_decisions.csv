@@ -13,3 +13,7 @@ equalres,2,local,1,0,26,0,0,48,0,0,0,0
 equalres,2,across,8,16,17,0,0,48,0,0,0,0
 balladlarge,3,local,0,0,30,2,0,44,0,0,0,0
 balladlarge,3,across,0,12,2,1,0,44,0,0,0,0
+briefbase,3,local,0,0,25,0,0,32,0,0,0,0
+briefbase,3,across,0,20,18,0,0,40,0,0,0,0
+equalres,3,local,0,0,9,0,0,48,0,0,0,0
+equalres,3,across,13,14,-2,3,0,48,0,0,0,0

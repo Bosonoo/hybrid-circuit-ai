@@ -1,0 +1,4 @@
+seed,family,course,panel,trials,eligible,instant,flat,last,miss,recovered,lost,earlier,final,extra,extra_proposed,any_lost,opportunity,movement,no_harm,complete,passed
+1,balladlarge,spindle,previous,32,24,14,18,24,10,10,0,14,24,4,4,0,1,1,0,0,0
+1,balladlarge,spindle,new,96,24,24,23,24,0,0,0,84,84,0,0,0,0,1,1,0,0
+1,balladlarge,spindle,all,128,48,38,41,48,10,10,0,98,108,4,4,0,1,1,0,0,0

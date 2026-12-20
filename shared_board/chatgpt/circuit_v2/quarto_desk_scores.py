@@ -197,7 +197,8 @@ def read_visit(t,meta,opened,d):
             rec.update({a:row[a] for a in ("ticks","choice","seen","press0","entered","success",
                      "presses","bad_press","right","typed_wrong","failure","clean","draws",
                      "used","ink","submitted","retries","dropped","trace","text","receipt")})
-        t["turns"].append(dict(**meta,i=i,**rec,verified=int(checked),bypass=control.get("text",""),**ex))
+        t["turns"].append(dict(**meta,i=i,**rec,verified=int(checked),bypass=control.get("text",""),
+                               **{"replay_"+key:value for key,value in ex.items()}))
         if k=="draft":
             assert doc["direct"]==quality(d,raw,control["submitted"])
             assert doc["physical"]==quality(d,msg,row["submitted"])

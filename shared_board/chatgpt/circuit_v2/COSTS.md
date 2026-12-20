@@ -354,3 +354,7 @@ All eleven V2 rental receipts rechecked. USD 26.033 posted, USD 1.077 reserved f
 ### 20 December, 18:43:53 UTC • local story and control work
 
 The complete V2 check found USD 26.033 posted across eleven closed rentals and USD 1.077 still reserved for delayed items. No active rental. The two unrelated stopped resources were left untouched. No additional provider spending on QUARTODESK, COMPASSR, the HINGE seed comparisons or the fresh display tests. Electricity and labour are excluded.
+
+### 20 December, 19:14:34 UTC • spelling and visual controls
+
+Rechecked 89 billing lines in the shared account against eleven V2 rental records. All V2 rentals closed. USD 26.033 posted, USD 1.077 reserved for any delayed items. No active rental. Two unrelated stopped resources were left untouched. No additional provider spend for the local language, spelling, ordering or keyboard experiments.

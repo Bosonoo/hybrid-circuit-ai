@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Remembering the end of a word](LIGATURE.md) tests a change prompted by the visual writer. [What changed with more varied event practice](ALMANAC.md#what-the-changed-lessons-did) measures both real actions inside the simulator and unwanted movement during a discussion.
+
 [Writing as one possible request](QUARTO_DESK.md) takes a visible menu through typing and questions about the draft. [Corrections and suggestions](HINGE.md#first-seed-drafts-and-the-repeated-text-check) compares free responses and reuse of training passages.
 
 [Replay a decision moving between screens](FORUM.md#replay-the-exchange-privately) compares four actual simulated hands. [Changing the order of practice](COMPASS.md#interleaving-the-last-two-letters) improved execution but made wrong answers more dangerous. [Changing the frame rate](SUNDIAL.md#first-fit) exposed errors in remembering both identities and elapsed time.

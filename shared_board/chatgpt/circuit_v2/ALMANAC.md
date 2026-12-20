@@ -85,3 +85,22 @@ foreach ($i in 1,2,3) {
 }
 & $py -I -B -u almanacr_scores.py
 ```
+
+### What the changed lessons did
+
+Every number below counts histories out of 48, in seed order 1/2/3. Only length, performed and unwanted measure a single branch. The others require the visibly read description and all six responses together. The two last columns measure the separate play and explain trials in the combined challenge. They count an exact sequence at the pad and a press during a request to explain, respectively. All physical trials were inside the simulator.
+
+| Body and wiring | Familiar | Earlier new question | Four items proposed on earlier long | Earlier long complete | Fresh questions | Fresh orders | Both | Performed | Unwanted |
+|---|---|---|---|---|---|---|---|---|---|
+| 52M within | 10/9/15 | 0/0/0 | 42/2/44 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/9/2 |
+| 52M across | 20/15/22 | 0/0/0 | 35/37/44 | 1/0/12 | 0/0/0 | 4/2/2 | 0/0/0 | 0/1/5 | 0/22/9 |
+| 5M within | 29/24/21 | 0/4/0 | 44/20/32 | 2/0/0 | 0/0/0 | 1/0/0 | 0/0/0 | 1/0/0 | 0/0/7 |
+| 5M across | 25/26/26 | 0/1/0 | 48/34/40 | 10/13/20 | 0/0/0 | 1/15/6 | 0/0/0 | 9/12/0 | 0/0/3 |
+| GRU within | 28/21/27 | 0/1/0 | 48/48/48 | 0/0/0 | 1/1/0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0 |
+| GRU across | 7/27/22 | 0/8/13 | 48/48/48 | 10/16/14 | 0/0/0 | 9/16/13 | 0/0/0 | 0/3/4 | 0/0/0 |
+
+The revised course taught the model that it could say four things. It did much less for **which four, in which order, and whether to perform them**. Across the 18 fits there were 710 four-item proposals on the earlier long set, up from zero, and 98 complete histories, also up from zero. On familiar accounts, complete histories fell from 667 to 374. All 18 fits improved on the earlier four-item length, although one improved on just two cases. No [narrow or full pass](metrics/almanacr_decisions.csv). Neither course completed any combined history. Those forecasts held. The same 48 accounts recur across fits. These totals describe 864 attempts per course and panel, far fewer independent situations.
+
+The combined challenge exposed a problem even when the printed words were read correctly on every trial. There were 717 right lengths, 35 correct performances and 52 unwanted presses in the explanation branch, against zero right lengths, zero correct performances and 27 unwanted presses before. The pad carried out every correct plan. There were no stuck buttons. Familiar correct plays fell from 782 to 629, both without an unwanted explanation press. A stronger answer about intent would require retaining the request through an unfamiliar description without acting on a mere discussion.
+
+[Panels, including routing bypass](metrics/almanacr_panels.csv) · [Actions and restoration](metrics/almanacr_pad.csv) · [First action records](metrics/almanacr_actions_01.csv) · [Practice](metrics/almanacr_courses.csv) · [Provenance](metrics/almanacr_subjects.csv). Local CPU, no paid compute. This closes the single course revision.

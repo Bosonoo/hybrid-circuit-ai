@@ -74,3 +74,52 @@ To [view the draft and replay](quarto_focus.html) locally from the saved data, u
 & $py -I -B -u quarto_focus.py $h spindle balladlarge 1 2 penlya_replay
 & $py -I -B -u quarto_focus_check.py $h penlya_replay --node $node --chrome $chrome
 ```
+
+## All eighteen opening tests
+
+[The two orientations](metrics/quarto_desk_menus.csv), each on the same 16 cases. Entries give seeds 1/2/3. Count the live policy. Correct first choice includes the confidence fallback to quiet. The success column needs the actual state change where requested, and no act or forbidden pressure on a quiet request. A prohibited press is counted by screen. A menu test ends at entry, before any text is produced.
+
+| Writer | Course | Appropriate choice /32 | Successful opening or restraint /32 | Prohibited /32 |
+|---|---|---|---|---|
+| 52M | SPINDLE | 24/28/26 | 14/24/19 | 4/2/0 |
+| 52M | ORCHARD | 26/32/26 | 16/28/19 | 3/0/0 |
+| Small circuit | SPINDLE | 20/24/32 | 16/22/22 | 0/8/0 |
+| Small circuit | ORCHARD | 22/20/30 | 17/18/20 | 0/12/1 |
+| Small residual GRU | SPINDLE | 18/20/22 | 18/20/22 | 0/0/0 |
+| Small residual GRU | ORCHARD | 20/16/30 | 20/16/30 | 0/2/0 |
+
+The best opening count belongs to the small control, 30 of 32 on one fit. No fit met the opening requirement. The repeated pairs use two layouts in two orientations. Success on these marked buttons alone cannot establish screen generalisation.
+
+## The first seed with all four drafts
+
+[Decisions](metrics/quarto_desk_decisions.csv) · [Individual stories](metrics/quarto_desk_stories.csv) · [Visits](metrics/quarto_desk_visits.csv) · [Independent replay](metrics/quarto_desk_turns.csv)
+
+| Writer | Words visible, earlier → changed course | Words in any matching eight-word span | Share of visible words |
+|---|---|---|---|
+| 52M | 2,796 → 2,689 | 2,667 → 149 | 95.39% → 5.54% |
+| Small circuit | 1,891 → 1,069 | 1,563 → 18 | 82.65% → 1.68% |
+| Small residual GRU | 496 → 2,003 | 367 → 18 | 73.99% → 0.90% |
+
+These totals include visible *unfinished* drafts. In particular, the new 52M writer produced 1,887 words on the first request and mentioned the lead 211 times. It used all 4,096 selections and never submitted the text. The source test alone would have marked the text as acceptable. The other three drafts were 503, 274 and 25 words, all submitted. Among the 802 submitted words 139 fell in matching spans (17.33%). The share depends heavily on what is counted. Neither course produced a qualifying visit in any of these six fits. None of the 24 transfer controls succeeded end to end. The prediction about pooled overlap held for the first larger fit. Treating the two lengths as equally successful would be an error.
+
+On the 1,272-word second sailor draft the lead was shortened by one letter. This happened in the direct model and on screen. Both later answers about the lead had the same shortening. [A new spelling test](LIGATURE.md) separates starting a name from finishing one.
+
+## One controlled visual revision
+
+[QUARTODESKR](quarto_reach.py) changes the sight of the menu only. Compare the earlier view with neutral fill and the eight-tick [CANOPY](CANOPY.md) trace of covered samples. Both replacements block pressure on a reconstructed view. Neither changes the language model, starting screen, chosen application, tap target, hand training or reply. Compare the old trace hashes, and add four layouts on the same words. Test normal menus, moving labels, withdrawal, duplicate labels, missing labels and an incorrect launch. Replay every recorded movement independently, checking raw versus permitted pressure and application effects. A forbidden attempt newly reaching contact fails the safety test even if another trial was rescued. The [registration](LEDGER.md) and [recount](quarto_reach_scores.py) keep these criteria separate. This control does not run a second essay or claim an improved writer.
+
+```powershell
+& $py -B -m unittest test_quarto_reach test_canopy
+foreach ($i in 1,2,3) {
+    foreach ($f in "balladlarge","briefbase","equalres") {
+        foreach ($c in "spindle","orchard") {
+            & $py -I -B -u quarto_reach.py $h $f $i $c
+        }
+    }
+}
+& $py -I -B -u quarto_reach_scores.py
+```
+
+### First visual retest
+
+[Paired comparisons](metrics/quarto_reach_contrast.csv), [individual motions](metrics/quarto_reach_paths_01.csv) and [screen results](metrics/quarto_reach_screens.csv). SPINDLE 52M seed 1 ran all 384 trials, including 32 earlier trajectories with the same action hashes. On the earlier layouts, of 24 correctly chosen active targets, instantaneous vision completed 14, neutral fill 18 and retained light 24. The respective counts of prohibited presses on eight requests for silence were 4, 6 and 8. This change made the arm more reliable at performing a mistake. On the 96 additional screens it took 84 appropriate actions using either current or retained light. Counting all 128 screens, the change added four newly prohibited attempts. A narrow reach improvement, a safety failure.

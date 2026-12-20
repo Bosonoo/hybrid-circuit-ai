@@ -1206,6 +1206,12 @@ def report():
     galleyr_scores.emit()
     import waymark_scores
     waymark_scores.emit()
+    import jot_scores
+    jot_scores.emit()
+    import refrain_scores
+    refrain_scores.emit()
+    import spacebar_scores
+    spacebar_scores.emit()
     import carry_scores
     carry_scores.emit()
     import letterprint

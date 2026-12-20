@@ -1,7 +1,9 @@
 run,seed,n,restart,median_long,median_short,long,short,paired,grounded,first_name,late_name,late_item,both_late,long_timeout,exact_name,long_finish,all_terms,ask,began,listed,follow,development,seconds
 glintwide2,2,12,True,76.5,25.0,0,10,0,0,1,1,1,0,0,2,10,1,10,0,0,7,False,195.178
 glowwide2,2,12,True,39.5,6.0,0,5,0,0,4,2,2,0,0,6,12,0,11,0,0,7,False,143.335
+glowwide3,3,12,True,737.5,24.5,2,10,1,0,0,3,0,0,0,5,11,0,12,0,3,4,False,167.562
 hazewide2,2,12,True,85.0,30.0,0,11,0,0,6,5,2,1,0,8,11,2,10,0,1,6,False,85.637
+hazewide3,3,12,True,421.0,16.5,1,7,0,0,4,0,0,0,0,6,11,0,11,0,2,3,False,208.953
 marathonlarge1,1,12,True,164.5,140.5,0,6,0,0,0,0,0,0,0,0,12,0,0,12,0,0,False,677.718
 crossbarwide1,1,12,True,1185.0,32.5,5,9,5,1,7,6,0,0,1,8,10,0,10,0,9,1,False,412.015
 crossbarwide2,2,12,True,497.5,38.0,4,11,3,1,8,0,0,0,0,8,11,0,11,0,11,0,False,475.334

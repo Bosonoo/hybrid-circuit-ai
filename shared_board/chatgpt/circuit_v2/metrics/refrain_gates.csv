@@ -1,0 +1,11 @@
+model,seed,trial,long,short,wait,arithmetic,content,retained,partial,passed
+balladlarge1,1,before,0,0,0,1,False,,False,
+balladlarge2,2,before,0,0,0,2,False,,False,
+briefbase1,1,before,0,0,0,0,False,,False,
+briefbase2,2,before,0,0,0,0,False,,False,
+equalres1,1,before,0,0,0,0,False,,False,
+equalres2,2,before,0,0,0,0,False,,False,
+rivetbase1,1,before,0,0,0,0,False,,False,
+rivetbase2,2,before,0,0,0,0,False,,False,
+rivetwide1,1,before,0,0,0,1,False,,False,
+rivetwide2,2,before,0,0,0,1,False,,False,

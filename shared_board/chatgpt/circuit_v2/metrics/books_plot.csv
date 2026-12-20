@@ -1,7 +1,9 @@
 run,seed,n,longer,same32,median_prefix,maximum_prefix,eligible,named,item,both,later_name,later_item,later_both,follow,combined
 glintwide2,2,12,7,0,1.0,9,0,0,0,0,0,0,0,0,0
 glowwide2,2,12,11,0,0.0,5,0,0,0,0,0,0,0,0,0
+glowwide3,3,12,11,0,0.0,3,2,0,0,0,0,0,0,0,0
 hazewide2,2,12,9,0,2.0,14,0,0,0,0,0,0,0,0,0
+hazewide3,3,12,11,0,0.5,6,1,1,1,1,0,0,0,0,0
 marathonlarge1,1,12,4,0,5.0,23,0,0,0,0,0,0,0,0,0
 crossbarwide1,1,12,10,1,0.0,35,5,5,2,2,3,1,1,0,0
 crossbarwide2,2,12,12,1,0.0,105,4,3,1,1,1,0,0,0,0

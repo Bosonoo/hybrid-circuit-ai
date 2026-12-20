@@ -176,3 +176,15 @@ Posted project charges were **USD 17.138** including USD .812 and 1.270 on the t
 ### 23:39:00 UTC on 19 December
 
 The two active V2 rentals posted USD .899 and 1.419. All seven project leases together had posted **USD 17.374**, leaving at most USD 8.760 in the current estimate under the same cutoffs. The five earlier rentals remain closed. No new rental or payment. The bounded story replay runs locally.
+
+### 23:58:16 UTC on 19 December
+
+Across all seven V2 rentals **USD 17.606** posted, including USD .985 and 1.565 open. Estimated remaining liability USD 8.528 on the current orders under the existing cutoffs. No change to reservations. Notebook feasibility checks ran on local hardware.
+
+### 00:17:37 UTC on 20 December
+
+USD 17.834 posted across the seven V2 rentals, including USD 1.069 and 1.709 on the two active leases. At most USD 8.300 estimated remaining on the same reservations. The first local REFRAIN checks and WAYMARK practice incur no rental expense.
+
+### 00:35:52 UTC on 20 December
+
+The two leases remain busy with previously registered restorations and language comparisons. USD 1.150 and 1.845 posted on those two. All V2 rentals together posted **USD 18.051** and have an estimated maximum outstanding USD 8.083 under the same cutoffs. All private local replay, scoring and preparation costs zero rental dollars.

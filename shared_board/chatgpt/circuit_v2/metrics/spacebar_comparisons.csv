@@ -1,0 +1,9 @@
+name,seed,after,held,word_gap,query_gain,spacing_gain,seconds,repeated
+rivetbase1,1,False,0,0,0,3,33.701117100019474,72
+drainbase1,1,False,0,0,0,-1,31.191543599998113,72
+chapterbase1,1,False,0,0,0,1,23.238818300014827,72
+briefbase1,1,False,0,0,0,1,25.549853100033943,72
+equalres1,1,False,0,0,0,-1,24.35931759997038,72
+rivetbase1,1,True,1,-1,0,0,33.83284370001638,72
+rivetbase2,2,False,0,0,0,-4,30.988234799995553,72
+drainbase2,2,False,0,0,0,1,33.88878709997516,72

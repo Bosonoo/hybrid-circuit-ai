@@ -4,3 +4,13 @@ rivetbase1,1,rivetbase,6,0,5,0,0,True,False
 rivetwide1,1,rivetwide,6,0,6,0,1,True,False
 briefbase1,1,briefbase,6,0,5,0,0,True,False
 equalres1,1,equalres,6,0,5,0,0,True,False
+balladlarge2,2,balladlarge,5,1,4,0,1,False,False
+rivetbase2,2,rivetbase,6,0,4,0,0,True,False
+rivetwide2,2,rivetwide,6,0,6,0,0,True,False
+briefbase2,2,briefbase,6,0,4,0,0,True,False
+equalres2,2,equalres,6,0,4,0,0,True,False
+balladlarge3,3,balladlarge,6,0,6,0,0,True,False
+rivetbase3,3,rivetbase,6,0,5,0,1,True,False
+rivetwide3,3,rivetwide,6,0,6,0,1,True,False
+briefbase3,3,briefbase,6,0,4,0,0,True,False
+equalres3,3,equalres,6,0,5,0,0,True,False

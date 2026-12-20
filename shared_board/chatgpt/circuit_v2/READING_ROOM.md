@@ -115,3 +115,25 @@ Use the same private root and trained GALLEYR parents. These commands show the f
 The practice generator pairs short editing commands with actual desired device symbols. A visible page between the two page-boundary contacts carries no prediction loss. Empty and covered pages share a blank reading. The stored message includes an object and a colour. Successful production in this setting does not establish long-form planning or free navigation.
 
 [Supplied output control](metrics/jot_fixture.csv) gave 48/48 turns for both hands on all three seeds. The 48 comprise six operations on the first member of each layout pair. These checks omit the independent choice of words and operations and the alternative hidden histories. Totals are 24,927 / 24,656 / 24,822 ticks for the circuit hand and 24,916 / 24,739 / 24,914 for the GRU hand.
+
+## What the complete panels show
+
+Fifteen [GALLEYR](metrics/galleyr_decisions.csv) fits finished at update 1,200. Each row below gives the three seeds in order. The same 24 two-turn visits are used on each seed in each panel. The second panel uses independently written requests.
+
+| Model | Earlier turns /48 | Fresh turns /48 | Complete fresh visits /24 | SCOPE change out of 384 |
+|---|---|---|---|---|
+| RIVET | 45 / 47 / 46 | 34 / 35 / 32 | 12 / 11 / 10 | −8 / −11 / +24 |
+| DRAIN | 28 / 29 / 23 | 19 / 24 / 19 | 5 / 8 / 4 | −3 / −25 / +6 |
+| CHAPTER | 28 / 29 / 25 | 19 / 24 / 22 | 5 / 8 / 6 | −2 / −23 / +12 |
+| BRIEF | 21 / 18 / 21 | 18 / 20 / 20 | 4 / 6 / 4 | +35 / +46 / +50 |
+| EQUALRES | 18 / 16 / 24 | 19 / 18 / 16 | 4 / 4 / 4 | +43 / +45 / +48 |
+
+RIVET typed exactly the text it intended on 288/288 opportunities. It answered 39/72 fresh follow-ups compared to 19/72 with the accumulating links drained. The fresh first and second answers add to 101/144. Both had to be right for a visit, which happened just 33/72 times. RIVET 1 lost 11 previously correct questions in the SCOPE asking category on net. Its aggregate loss was eight, just outside the permitted two percentage points. None passed the whole screen. The matched low-cost BRIEF and EQUALRES runs show why the raw SCOPE gain is insufficient. The latter picked up 15 / 17 / 29 extra risk flags. The previous language exposure of RIVET and EQUALRES was different. For matched conditions use [the comparisons](metrics/galleyr_compared.csv), [hazards and earlier skills](metrics/galleyr_retained.csv) and [joint successes](metrics/galleyr_devices.csv).
+
+[CARRY](metrics/carry_gates.csv) evaluated 21 parents plus 15 GALLEYR continuations. At the longest controlled delay none produced even one exact free noun. These are repeat measurements on 24 questions, not 864 independent cases. Giving the question and earlier request again provided two exact answers in aggregate. When supplied both alternatives only for scoring, the correct one gained relative support in 282 of 432 pairs after the delay, and 300 with the restatement. On the three 5M RIVET parents the paired direction was correct 8 / 8 / 7 times out of 12. DRAIN gave 10 / 11 / 10. Exchanging the bank reversed 8 / 8 / 7 formerly positive RIVET preferences and zero DRAIN preferences. This establishes a causal contribution to a preference. It does not establish recall. [Exact probability and contact tests](metrics/carry_effects.csv) are separate from using the word spontaneously.
+
+[RIBBONPAGE](metrics/ribbon_page_decisions.csv) completed all fifteen evaluations. 90 physical turns were assigned across the fits. Two follow-ups became impossible because the first long answers hit the cap. Of 88 actual attempts, 73 submitted cleanly and matched the direct answers, 15 hit a lexical limit, and only one clean delivery met the request. A model that stops before it has written enough can still deliver exactly what it thought. The [physical checks](metrics/ribbon_page_actions.csv) cover 3,020,118 ticks, 83,865 applied presses, 856 dropped edits and 856 retries. The two 5M and 18M RIVET sets both transmitted their long and short proposals on every seed. No model finished the combined test. The first 52M controlled long run would occupy 3 hours 20 minutes at a 20 ms clock. That estimate treats every simulated tick as real time. The recorded 1,089 seconds is the accelerated harness time on that run.
+
+All 12 [JOT parents](metrics/jot_desk.csv) together transmitted 1,914/1,920 proposals exactly without a single trip to Notes. The denominator includes branches from the same saved state. No dedicated notebook lesson had occurred at that point. Six misses were on BRIEF seed 3. Sending a reply, even an appropriate reply on a simple arithmetic check, earns no note-use credit.
+
+[REFRAIN](REFRAIN.md) changes the way a request reaches the writer. Transfer through the keyboard, free language, probability with supplied alternatives and actual use of a saved page have separate tables.

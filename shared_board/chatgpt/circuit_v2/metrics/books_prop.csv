@@ -1,0 +1,3 @@
+run,seed,sets,replay,identical,length_pairs,name_pairs,item_pairs,subject_pairs,late_pairs,follow_pairs,full_pairs,seconds,weights,packet
+glintwide2,2,8,True,0,0,3,2,2,0,0,0,36.39710770000238,1f184f9efc4056b94f71b465907e2b9a90634d7a6341b3607c328aa8879b090f,6f7b67cde9973a207061886aa4af6430cc2fd346b39d5b7b41d78e8fc655dd5d
+glintwide1,1,8,True,2,0,5,1,0,0,0,0,46.58160489995498,76ff6cc30cb4bf6723c90a58f824e60c51bbc37fc081b2a1fdd52fdc251169e6,6f7b67cde9973a207061886aa4af6430cc2fd346b39d5b7b41d78e8fc655dd5d

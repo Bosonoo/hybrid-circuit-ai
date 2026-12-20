@@ -1,0 +1,5 @@
+arm,selective,memory,motor
+balanced,False,,0 1 2
+feedback,False,,0 1 2
+local,False,,0
+both,False,,0 1 2

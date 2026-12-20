@@ -8,3 +8,6 @@ rivetbase2,2,aligned,8,27,27,32,0,False,False
 equalres2,2,raw,0,17,16,31,0,False,False
 equalres2,2,aligned,0,16,16,31,0,False,False
 rivetbase3,3,raw,10,28,28,32,0,True,False
+rivetbase3,3,aligned,10,29,29,32,0,True,False
+equalres3,3,raw,4,20,20,30,0,False,False
+equalres3,3,aligned,4,20,20,30,0,False,False

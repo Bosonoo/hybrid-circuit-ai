@@ -4,7 +4,9 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
-[Learned regions during a moving task](DISTRICT.md) and [a mechanical spelling boundary](TYPECASE.md) are the next two comparisons. Both are local and unfinished. A registered comparison does not count as a result.
+Every variant [kept up with the moving target](DISTRICT.md), but none passed the concurrent memory task. A second course changes what the model gets to explore. [Changing a spelling boundary](TYPECASE.md) improved readout with only two additional successful circuit visits.
+
+[Recognising names and saying them](RECALL_TESTS.md) compares an unaided reply with selecting a likely spelling. [Protecting groups of rows](QUARTERS.md) and [time to decide](TIDEMARK.md) test what can be recovered from one live state. [Choosing what to store before speaking](WEFT.md) tests a learned way of writing words to four anonymous rows, with and without feedback. [Training for less repetition](FRESHINK.md) tests whether a long story can be told without recycling long passages of the training material. A registration or an unfinished arm earns no pass.
 
 [One way of speaking at the visible keyboard](DAYBOOK.md) combines the latest language circuits with the pointer. The [question-order test](SECONDASK.md) asks how a second message could replace all 32 recent records even when the reply is still correct.
 

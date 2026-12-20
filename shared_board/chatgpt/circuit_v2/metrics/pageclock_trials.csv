@@ -1,2 +1,5 @@
 run,seed,steps,ordinary,fresh,scope,pad,courier,visits,changed,loaded,ask,sum,wait,long,short,short_read,short_visit,long_visit,complete,weights,courier_wrong,courier_held,courier_blocked,document_wrong,document_held,document_blocked,manuscript_wrong,manuscript_held,manuscript_blocked,pad_wrong,pad_held,pad_blocked
 slatebase1,1,12000,491,243,164,256,4,32,32,32,5,0,2,0,2,0,0,0,0,c8c97424928f722c6329363e4ac59f2afe28989983b07b9ffb43a0ecb7ba2d2f,0,0,0,0,0,0,1303,0,0,0,0,0
+quartzbase1,1,12000,489,234,165,256,4,32,32,32,6,0,2,0,2,0,0,0,0,de33a94fefca386f3ff4aea239a185b0b74fc31c81c56bf4a1ee9d14d7e656ca,0,0,0,0,0,0,816,0,0,0,0,0
+rebindbase1,1,3000,481,228,161,253,6,32,31,32,6,0,2,0,3,0,0,0,0,4904f05858dc568e9ca52b14593d8f0b50d60e4967b82405557af1d80e261a87,75,0,0,0,0,0,928,0,0,16,0,0
+binderybase1,1,3000,476,232,166,256,4,31,31,31,7,3,5,0,7,8,3,0,0,a08f932deaeccbb2cc45fce847c7804cb10842d1f247f5d42930a6d122b87a52,83,0,0,0,0,0,137,0,0,0,0,0

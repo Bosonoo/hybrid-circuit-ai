@@ -1,0 +1,4 @@
+seed,fresh,original,gain,old_delta,fresh_fixed,correction_delta,story_delta,stories,risk_fresh,risk,ratio,same,shuffled,active,active_shuffled,better,general
+1,1,5,-1,-10,0,0,0,0,-1,-1,0.5319733796296297,11031,11031,3545,3565,0,0
+2,0,9,0,-2,0,0,0,0,-2,-6,0.5476466049382716,11356,11356,3534,3587,0,0
+3,0,21,-4,-5,0,0,0,0,-1,1,0.5675154320987654,11768,11768,3748,3780,0,0

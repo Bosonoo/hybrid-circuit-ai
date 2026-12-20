@@ -57,3 +57,16 @@ After the user interruption, the original name beat its paired opponent 24/24 ti
 | After 3 | 5 | 24 | 6 | 3 | 1 | 10 |
 
 Cleared and exchanged columns also count first-place finishes in the 32-way test. The two error columns describe the original interrupted reply and can overlap. Each seed cleared the narrow 18 and +8 diagnostic. I was wrong about first-contact errors explaining a majority consistently. On the fresh panel, the after-course fits immediately answered 12/10/15 names, 0/2/0 occupations and 1/1/1 objects of 24. After the interfering passage the counts were 2/0/3 for names and all zero on occupations and objects. No free-generation pass. [QUARTERS](QUARTERS.md) tests a possible response to interference. The added architecture receives no score from these diagnostic choices.
+
+## Completed comparison across scales
+
+All 24 model and course replays finished. For the same earlier names after an intervening owner passage, each entry below is the count out of 24 per seed in order. The cases include two forms of each question. A rank means scoring the answer against 31 other candidates, with the prefix supplied for likelihood evaluation. Only the two free columns measure the model's own output.
+
+| Model | Rank before | Rank after | Free before | Free after | Free, unfamiliar after |
+|---|---|---|---|---|---|
+| 52M RIVET | 19 / 22 / 24 | 18 / 24 / 24 | 0 / 3 / 5 | 6 / 5 / 9 | 2 / 0 / 4 |
+| 52M with additional read | 18 / 19 / 24 | 18 / 24 / 24 | 0 / 2 / 4 | 4 / 3 / 5 | 2 / 0 / 3 |
+| 5M BRIEF | 4 / 0 / 4 | 5 / 4 / 6 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| 5M residual GRU | 0 / 0 / 0 | 0 / 3 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+The 52M fits tied on restricted recognition after training. The simpler one produced eight more exact names in free speech and led in each seed. Neither recovered an unfamiliar occupation or object in this interrupted condition in any seed. The smaller language models differ from the larger ones in the way they store facts. This comparison cannot identify how much of the gap is caused by size. Premature stopping explains 6 / 7 / 10 failures of the simpler 52M fit after the course. The first contact was wrong only 3 / 1 / 1 times. See [per-condition measurements](metrics/rollcall_panels.csv) and [decisions](metrics/rollcall_decisions.csv).

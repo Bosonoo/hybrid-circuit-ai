@@ -252,7 +252,7 @@ def emit():
             if (report.DATA/sub/"earlier.json").is_file():
                 assert report.read(sub/"earlier.json")["proof"]==expected
                 hist=older(sub,"balladlarge"+str(seed),"once",expected["sha256"],codec)
-                tables["previous"].append(dict(**meta,**hist))
+                tables["previous"].append(dict(**meta,**hist,learned_bank=expected["bank"]))
                 retention[route]=hist["retained"]
         assert len(trace)<=1
         for key in ("four","near"):

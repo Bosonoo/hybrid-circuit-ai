@@ -1,0 +1,5 @@
+family,seed,kind,score,plain,gain,passed
+balladlarge,1,shown,0,0,0,0
+balladlarge,1,paired,0,1,-1,0
+balladlarge,2,shown,0,0,0,0
+balladlarge,2,paired,0,5,-5,0

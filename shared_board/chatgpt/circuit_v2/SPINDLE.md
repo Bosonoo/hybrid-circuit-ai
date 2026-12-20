@@ -92,3 +92,7 @@ The occupation answer failed **288 times out of 288**. Even where the job appear
 ## First eight complete decisions
 
 The [joint score](metrics/spindle_decisions.csv) is strict. In seed order 1 and 2, the 5M circuit and residual GRU each got 0, 0 complete short visits. Bare 52M got 2, 1 and one read 3, 0 out of 12. Across all eight results there were zero complete long visits. No candidate passed retention. These are the original SPINDLE decisions. Keep the alternate sampling settings in [DAYBOOK](DAYBOOK.md) separate. All twelve fits were retrieved by the end of the rental, with the final fit and remaining independent evaluations queued for the next report.
+
+## Final check across all twelve fits
+
+The last seed is now in the [decision file](metrics/spindle_decisions.csv). Each number counts complete short visits among twelve. Both 5M models had 0 / 0 / 0. The 52M bare circuit had 2 / 1 / 2, the 52M one-read circuit 3 / 0 / 2. Each larger model therefore finished five of 36 short visits across seeds. None of the 144 post-course long visits passed. No fit cleared all adjacent controls, all eight other tasks or retention. A draft that reached the requested length and included the right topic could still fail a later question. [DAYBOOK](DAYBOOK.md) changes the sampling setting and adds an on-screen hand. [PRESSRUN and FRESHINK](FRESHINK.md) examine source matches and the training explanation separately.

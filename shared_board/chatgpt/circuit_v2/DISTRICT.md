@@ -51,3 +51,21 @@ foreach ($i in 1,2,3) {
 ```
 
 The [tests](test_district.py) include hiding altered ground truth behind the same pixels, topology, held combination checks, response scoring, gradient flow and restart. A successful software test does not qualify a trained policy.
+
+## First comparison
+
+Each [gate](metrics/district_gates.csv) has 128 pairs. The first three columns are before the second course. The last two columns are after it. Each cell follows seed order.
+
+| Circuit | Regular | Long | Alone | Regular later | Isolated later |
+|---|---|---|---|---|---|
+| Balanced | 0 / 0 / 0 | 0 / 0 / 0 | 128 / 128 / 128 | 0 / 0 / 0 | 128 / 128 / 128 |
+| Feedback | 2 / 0 / 0 | 3 / 0 / 0 | 119 / 128 / 122 | 0 / 0 / 0 | 128 / 128 / 123 |
+| Regional | 0 / 0 / 0 | 0 / 0 / 0 | 128 / 128 / 128 | 0 / 0 / 0 | 128 / 128 / 128 |
+| Regional with feedback | 0 / 5 / 0 | 1 / 4 / 0 | 126 / 126 / 121 | 0 / 0 / 0 | 102 / 128 / 124 |
+| GRU | 0 / 0 / 0 | 0 / 0 / 0 | 128 / 128 / 128 | 0 / 0 / 0 | 128 / 128 / 128 |
+
+Every model kept up in every regular-length chase before the new lessons. The first failure on 3,716 of the 3,840 individual attempts was to never press. Only 50 attempts met all behavioural criteria and only seven pairs met both conditions. Those seven are summed over the same cases in multiple models. There was no consistent regional advantage or meaningful gain from extra passes. Some disconnections primarily hurt the hand. No two regions met the opposing specificity requirement. The delayed choice and the physical response remain distinct failures. This is weak evidence about the best way to divide a much larger model.
+
+## The one revision
+
+[DISTRICTR](districtr_run.py) changes exploration during the training response. On half the pairs move to a randomly chosen button, balanced across the two positions, identical within each pair. This choice is independent of the answer. No pressure is supplied. The normal drive loss continues to see both correct and incorrect positions. The guided fraction falls to zero over updates 601–1000, then again over 1401–1520 after a fresh half-guided phase. The last 200 and 80 updates are entirely learner-controlled. This is a development retest on the same exams. The [evaluation](districtr_eval.py) imports the original autonomous rollout. The [measurement reader](districtr_scores.py) checks initial weights, every scene identifier against the first course, actual position exposure, and contact outcomes. Same local commands with `districtr_run.py`, `districtr_eval.py` and `districtr_scores.py`. First run `python -B -m unittest test_district test_districtr`.

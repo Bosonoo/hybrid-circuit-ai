@@ -1,0 +1,7 @@
+seed,baseline,group,regular,long,isolated,passed
+1,balanced,local,0,0,0,False
+1,feedback,both,0,0,11,False
+2,balanced,local,0,0,0,False
+2,feedback,both,5,4,-11,False
+3,balanced,local,1,2,-1,False
+3,feedback,both,0,0,-20,False

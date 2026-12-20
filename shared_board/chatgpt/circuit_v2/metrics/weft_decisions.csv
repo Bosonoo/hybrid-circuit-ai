@@ -1,0 +1,6 @@
+family,seed,kind,correct,complete,parent,erasure,old,original,fresh,unfinished,passed
+balladlarge,1,single,56,0,0,0,True,0,0,0,0
+balladlarge,1,settle,86,1,0,1,False,0,0,0,0
+balladlarge,1,shown,32,0,0,0,True,0,0,0,0
+balladlarge,1,paired,52,0,0,0,False,0,0,0,0
+balladlarge,2,paired,54,0,0,0,True,0,0,0,0

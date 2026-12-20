@@ -89,3 +89,19 @@ The six long physical tests use just the first prompt. Bare drafts contained 1,3
 |---|---|---|---|
 | Bare | 1,278 of 1,309 / 1,202 of 1,304 / 754 of 2,409 | 136 / 181 / 158 | 75 / 75 / 131 |
 | One extra read | 1,267 of 1,292 / 1,261 of 1,292 / 607 of 1,262 | 176 / 162 / 105 | 74 / 75 / 71 |
+
+## Replaying the six larger writers locally
+
+The [comparison](writing_trials.py) checks the measurements and hashes the six private replays before filling [the offline index](writing_trials.html). Run after the action and overlap checks, on a private copy with the required trained models and visit logs.
+
+```powershell
+foreach ($i in 1,2,3) {
+    & $py -I -B daybook_reader.py $h "daybook_$i" bareballadlarge $i --long
+    & $py -I -B daybook_reader.py $h "daybook_memory_$i" onceballadlarge $i --long
+}
+& $py -I -B writing_trials.py $h
+```
+
+Use an empty destination or a byte-identical replay. Keep the generated files together in `private_readings`. The six buttons link to local files only. The index was checked offline at 370, 680, 950 and 1,250 pixels wide with all six targets present. An early index caption called this a fixed keyboard layout. The key grid is fixed, the labels are shuffled. The editor starts open. No desktop launch, unrestricted print reading or creative-writing pass follows from this exercise.
+
+Across 918 delivered turns, 2,654,924 simulator ticks and 1,539 recovered dropped contacts, 29 of 72 short visits passed the story and follow-ups. Only 21 passed all turns. The six long drafts share 6,369 of 8,868 words with indexed training sequences under the overlap rule. Each long visit asks the same opening request, so these are six runs on one prompt. Three first failed on the draft and three on the corrected name. No long visit met the full requirements.

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>The writing trials · Circuit V2</title>
+<style>
+:root{color-scheme:light;--ink:#192b2e;--mute:#485d5e;--line:#c9d3ca;--paper:#fbfaf6;--teal:#09675f;--rust:#974826}
+*{box-sizing:border-box}
+body{margin:0;background:#eeefe9;color:var(--ink);font:16px/1.55 'Segoe UI',system-ui,sans-serif}
+main{max-width:1170px;margin:auto;padding:36px 40px}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;gap:15px;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+header b{display:flex;gap:10px;align-items:center}
+svg{width:40px;height:30px;fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round}
+header span{color:var(--mute);font-size:12px}
+h1,h2{font-family:Cambria,Georgia,serif;font-weight:500;letter-spacing:-.025em;line-height:1.07}
+h1{margin:32px 0 14px;font-size:clamp(36px,5vw,62px)}
+h2{font-size:28px;margin:0 0 12px}
+p{margin:8px 0}
+.lead{max-width:810px;font-size:18px;line-height:1.52;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:26px 0}
+article{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:19px;position:relative;display:flex;flex-direction:column}
+article small{color:var(--teal);font-size:12px;line-height:1.4;text-transform:uppercase;letter-spacing:.1em;font-weight:700;display:block;margin-bottom:15px}
+.entry{padding:14px 0;border-top:1px solid var(--line)}
+.entry+.entry{padding-bottom:0}
+.head,.action{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.head{font-size:16px}
+.head strong{font-variant-numeric:tabular-nums}
+aside,footer,.facts{font-size:14px;color:var(--mute)}
+.measure{margin:11px 0 6px;height:8px;background:#d7e3dc;border-radius:2px;overflow:hidden}
+.hit{height:100%;background:#af5937;border-radius:2px 0 0 2px}
+.facts b{color:var(--rust)}
+.action{margin-top:12px;font-size:14px}
+a{color:var(--teal);font-weight:650;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}a:hover{color:#963b1f}
+.note{display:grid;grid-template-columns:1fr 1fr;gap:40px;border-top:1px solid var(--line);padding:23px 0}
+.note p{font-size:15px}
+.note h2{font-size:24px}
+footer{padding:17px 0;border-top:1px solid var(--line)}
+@media(max-width:930px){.grid{grid-template-columns:1fr}article{display:grid;grid-template-columns:1fr 1fr;column-gap:25px}article small{grid-column:1/-1}.entry{padding-bottom:0}}
+@media(max-width:660px){main{padding:18px}.note,article{display:block}.note section+section,.entry+.entry{margin-top:20px}header{font-size:11px}header span{display:none}.lead{font-size:16px}h2{font-size:25px}}
+</style>
+</head><body><main>
+<header><b><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M3 8h7l6 7h9l5 7h7M3 22h7l6-7M25 15l5-7h7"/><circle cx="4" cy="8" r="2"/><circle cx="4" cy="22" r="2"/><circle cx="36" cy="8" r="2"/><circle cx="36" cy="22" r="2"/></svg>Hybrid Circuit AI &nbsp; / &nbsp; V2</b><span>Private replay library &nbsp; · &nbsp; Offline</span></header>
+<h1>The writing trials</h1>
+<p class="lead">Six 52M circuits typed into a simulated editor. Each faced the same 12 short visits and one long request. Open any replay to see how it responded, including what happened when the user corrected a detail or only imagined a change.</p>
+<div id="cases" class="grid"></div>
+<div class="note"><section><h2>What the rust bars measure</h2>
+<p>They show the share of draft words inside a matching run of eight or more words from the two most recent courses. Common phrases can match. Unmatched material may have come from elsewhere. All six long drafts exceeded the reuse limit.</p></section>
+<section><h2>What the circuit did</h2>
+<p>All 918 turns were delivered. Across 72 short visits, 29 passed the story and follow-ups, and 21 passed every turn. No long visit passed. The editor was already open. The key labels were shuffled on a regular grid. The model had a practised hand, a fixed print interface and timing cues.</p></section></div>
+<footer id="audit"></footer></main>
+<script>
+const runs=__DATA__
+const number=n=>n.toLocaleString("en-US")
+const sum=k=>runs.reduce((s,r)=>s+r[k],0)
+const variant=k=>k==="bare"?"Base memory":"Extra read"
+const panel=r=>{
+ const ratio=100*r.overlap/r.words
+ const first=r.first.startsWith('draft')?'Draft content':'Name after correction'
+ return '<div class="entry"><div class="head"><span>'+variant(r.name)+'</span><strong>'+number(r.words)+' words</strong></div><div class="measure"><div class="hit" style="width:'+ratio+'%"></div></div><div class="facts"><b>'+ratio.toFixed(1)+'% matched</b> · Longest run '+r.run+' words<br>First miss &nbsp; '+first+'</div><div class="action"><span>'+r.all+'/12 full short visits</span><a aria-label="Watch seed '+r.seed+' '+variant(r.name)+'" href="'+r.link+'">Watch replay &nbsp;↗</a></div></div>'
+}
+document.getElementById('cases').innerHTML=[1,2,3].map(i=>'<article><small>Training seed 0'+i+'</small>'+runs.filter(r=>r.seed===i).map(panel).join('')+'</article>').join('')
+document.getElementById('audit').textContent=number(sum('ticks'))+' simulator ticks · '+number(sum('drops'))+' dropped presses retried · Each reader contains 153 turns. Use the browser’s Back button to return.'
+</script></body></html>

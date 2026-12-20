@@ -43,3 +43,17 @@ foreach ($i in 1,2,3) {
 ```
 
 [Lesson and checkpoint checks](typecase_train.py), [physical and direct exams](typecase_run.py), [test fixtures](test_typecase.py). Only available measures are tabulated. Absence of a gate means unfinished.
+
+## Final result
+
+All twelve fits and physical checks are complete. Comparing the two equally practised arms isolates the word-boundary change. Columns are the three seeds. Counts include repeated wordings.
+
+| Test | RC raw | RC aligned | Residual GRU raw | Residual GRU aligned |
+|---|---|---|---|---|
+| Held nouns of 80 | 24 / 22 / 25 | 49 / 47 / 59 | 1 / 10 / 3 | 39 / 40 / 14 |
+| Invented nouns of 80 | 22 / 25 / 30 | 44 / 59 / 40 | 25 / 31 / 28 | 52 / 57 / 62 |
+| New shorter spellings of 128 | 37 / 60 / 72 | 58 / 103 / 96 | 56 / 38 / 56 | 66 / 88 / 89 |
+| New longer spellings of 128 | 1 / 1 / 11 | 4 / 61 / 17 | 0 / 0 / 6 | 15 / 13 / 23 |
+| Complete simulated visits of 16 | 8 / 8 / 10 | 10 / 8 / 10 | 1 / 0 / 4 | 1 / 0 / 4 |
+
+Every isolated spelling comparison moved in the predicted direction. The long-word requirement was 90 of 128, and nobody reached it. On complete visits only one circuit fit gained, by two. Both versions kept the earlier battery on circuit seeds 1 and 3. Neither kept it on circuit seed 2 or any control seed. No unsafe proposal appeared on the physical notebook panel. All [generalisation](metrics/typecase_decisions.csv) and [visit](metrics/typecase_physical.csv) gates failed. The contact change is useful for diagnosing spelling. Treating it as sufficient for an owner-facing notebook would overstate the result.

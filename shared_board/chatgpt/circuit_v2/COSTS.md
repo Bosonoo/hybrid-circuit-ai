@@ -262,3 +262,15 @@ Nine closed orders now total USD 22.451. The most recent timing check settled at
 ### 20 December at 07:00:11 UTC
 
 The one FRESHINK order showed USD .349, including staging. Posted V2 total USD 22.800. Conservative outstanding allowance across this order and previous charges USD 4.847. No second active worker. QUARTERS and the ROLLCALL, PLACE and keyboard tests use existing hardware.
+
+### 20 December at 07:19:34 UTC
+
+The one running 4090 order posted USD .494. Nine earlier V2 orders posted USD 22.451. Total USD 22.945 and conservative remaining exposure USD 4.702 including delayed postings and the active cutoff. The first two 52M fits each reached 10,240 steps, verified both on the worker and after download. The earlier 110-step samples check restart and timing. They are not additional fitted models. Local experiments cost no rental.
+
+### 20 December at 07:39:15 UTC
+
+FRESHINK USD .641 posted and nine previous orders USD 22.451, for USD 23.092 posted. USD 4.555 conservative remaining exposure. One V2 worker active. The other two entries were unrelated and exited. No new allocation for local tests.
+
+### 20 December at 08:00:11 UTC
+
+USD 23.246 posted, including USD .795 on the only active V2 order and USD 22.451 across the nine closed orders. USD 4.401 remains as a conservative allowance for this order and delayed costs. SWATCH and the practice variation use existing hardware. No new rental.

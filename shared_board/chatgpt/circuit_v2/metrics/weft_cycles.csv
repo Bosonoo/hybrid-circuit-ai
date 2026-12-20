@@ -1,0 +1,5 @@
+family,seed,kind,score,cut,matched,gain,passed
+balladlarge,1,settle,1,1,0,0,0
+balladlarge,1,paired,0,0,0,0,0
+balladlarge,2,settle,5,5,0,0,0
+balladlarge,2,paired,0,0,0,0,0

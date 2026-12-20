@@ -11,7 +11,7 @@ books,question or response panel,digest only,3
 books,text or tokenizer,private,17
 books,training trace,numbers,3
 local,auxiliary record,digest only,8
-local,auxiliary record,numbers,643
+local,auxiliary record,numbers,644
 local,auxiliary record,same as primary,6
 local,auxiliary record,same as supplemental,81
 local,diagnostic response,numbers,5
@@ -34,7 +34,7 @@ settings,configuration,digest only,5
 settings,configuration,numbers,1675
 settings,configuration,same as supplemental,1
 worker,auxiliary record,digest only,39
-worker,auxiliary record,numbers,294
+worker,auxiliary record,numbers,296
 worker,auxiliary record,same as supplemental,18
 worker,checkpoint transport,private,60
 worker,diagnostic response,numbers,305

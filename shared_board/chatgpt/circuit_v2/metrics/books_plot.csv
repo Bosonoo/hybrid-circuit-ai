@@ -1,5 +1,6 @@
 run,seed,n,longer,same32,median_prefix,maximum_prefix,eligible,named,item,both,later_name,later_item,later_both,follow,combined
 glintwide2,2,12,7,0,1.0,9,0,0,0,0,0,0,0,0,0
+glintwide3,3,12,10,0,0.0,6,3,3,3,3,0,0,0,1,0
 glowwide2,2,12,11,0,0.0,5,0,0,0,0,0,0,0,0,0
 glowwide3,3,12,11,0,0.0,3,2,0,0,0,0,0,0,0,0
 hazewide2,2,12,9,0,2.0,14,0,0,0,0,0,0,0,0,0
@@ -26,6 +27,7 @@ stockwide3,3,12,5,1,0.0,42,3,3,2,2,1,1,1,0,0
 choruswide1,1,12,6,3,3.0,69,2,2,2,2,0,1,0,0,0
 choruswide2,2,12,7,1,1.0,82,1,1,0,0,1,0,0,0,0
 choruswide3,3,12,7,0,1.0,31,0,0,0,0,0,0,0,0,0
+cutlinewide1,1,12,8,0,0.0,28,4,3,2,1,1,0,0,1,0
 duetwide1,1,12,6,0,0.0,8,1,1,0,0,0,0,0,0,0
 duetwide2,2,12,10,1,5.0,150,2,0,0,0,0,0,0,0,0
 duetwide3,3,12,9,1,2.0,35,3,2,0,0,2,0,0,0,0

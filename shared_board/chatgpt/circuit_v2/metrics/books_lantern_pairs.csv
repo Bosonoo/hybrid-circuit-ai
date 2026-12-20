@@ -3,3 +3,5 @@ glintwide1,glowwide1,1,0,1,-1,0,16,4,14,-1,0,1,0,0,0,0,-0.33763276863972846,0.00
 glintwide1,hazewide1,1,-2,3,-1,-1,-11,-19,8,0,0,2,0,0,0,0,-0.1212196791433584,-0.10124943238273287,True,False,False,False,False
 glintwide2,glowwide2,2,-4,0,4,-1,-108,18,24,-3,0,0,0,0,0,0,0.023425109550201384,-0.6445715066179858,False,False,False,False,False
 glintwide2,hazewide2,2,-6,1,-2,-4,-163,-66,-37,-7,0,0,0,0,0,0,7.398349774254265,-5.697951497670461,False,False,False,False,False
+glintwide3,glowwide3,3,2,1,-1,-2,3,-5,18,0,0,0,1,0,0,0,-0.051025996146680797,-5.028632380368958,False,False,False,False,False
+glintwide3,hazewide3,3,1,2,-1,1,-8,-9,14,-1,0,0,1,0,0,0,0.2715216110052321,-4.319897665477434,False,False,False,False,False

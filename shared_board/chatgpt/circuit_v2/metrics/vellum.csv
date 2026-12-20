@@ -1,5 +1,6 @@
 run,seed,n,restart,median_long,median_short,long,short,paired,grounded,first_name,late_name,late_item,both_late,long_timeout,exact_name,long_finish,all_terms,ask,began,listed,follow,development,seconds
 glintwide2,2,12,True,76.5,25.0,0,10,0,0,1,1,1,0,0,2,10,1,10,0,0,7,False,195.178
+glintwide3,3,12,True,1057.5,23.5,3,8,2,0,5,1,0,0,0,7,10,0,12,0,4,5,False,241.73
 glowwide2,2,12,True,39.5,6.0,0,5,0,0,4,2,2,0,0,6,12,0,11,0,0,7,False,143.335
 glowwide3,3,12,True,737.5,24.5,2,10,1,0,0,3,0,0,0,5,11,0,12,0,3,4,False,167.562
 hazewide2,2,12,True,85.0,30.0,0,11,0,0,6,5,2,1,0,8,11,2,10,0,1,6,False,85.637
@@ -26,6 +27,7 @@ stockwide3,3,12,True,669.0,1024.5,3,2,0,0,9,4,3,3,0,10,10,3,12,0,12,3,False,521.
 choruswide1,1,12,True,251.0,21.0,2,7,1,1,6,2,2,0,1,8,11,2,9,0,12,1,False,509.258
 choruswide2,2,12,True,333.0,123.0,1,5,1,0,8,4,1,0,2,8,9,1,11,0,12,2,False,541.673
 choruswide3,3,12,True,194.0,34.5,0,7,0,0,5,3,0,0,0,6,11,0,11,1,11,4,False,380.786
+cutlinewide1,1,12,True,1130.5,46.0,4,5,1,0,7,1,2,0,1,8,10,1,10,0,12,1,False,335.145
 duetwide1,1,12,True,472.0,292.0,1,4,0,0,7,3,0,0,1,8,11,0,10,1,11,2,False,484.221
 duetwide2,2,12,True,888.5,42.5,2,6,1,0,5,3,1,0,2,5,9,0,11,0,12,0,False,378.676
 duetwide3,3,12,True,419.5,25.5,3,5,2,0,6,3,1,0,0,6,11,0,11,0,11,2,False,543.573

@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Pictures, roles and the pointing hand](TABLEAU.md) tests whether a film can replace a written lesson and where memory fails when familiar objects change roles.
+
 [The visual keyboard](VISUAL_DESK.md) tests reading, pointing and spelling from the same saved state. [Learning who did what](PARCEL.md) separates changes in a numerical memory from changes in the answers. These are small simulator studies with fixed-format names and learned projections. Follow the [dated registers](LEDGER.md) for coverage by seed and unfinished controls.
 
 [Keeping the request through a long reply](REFRAIN.md) compares a change of practice with a bounded new connection bank and one or four readings. No desktop credit on the direct tests.

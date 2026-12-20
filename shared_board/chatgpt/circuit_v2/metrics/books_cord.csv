@@ -1,0 +1,2 @@
+run,seed,count,steps,repeat,mixed,broad,fresh,sessions,paired,grounded,development,replay,chat,fiction,plain,plain_500,reversal,reversal_500,mismatch,mismatch_500
+cutlinewide1,1,18143136,9000,True,421,257,213,16,1,0,False,True,0.857561095585251,0.7953605448671953,True,1.3642794801996274,False,0.6772597953260249,False,0.13899224602993598

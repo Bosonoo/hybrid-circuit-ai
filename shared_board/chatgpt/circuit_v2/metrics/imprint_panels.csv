@@ -1,0 +1,7 @@
+model,seed,trial,task,n,ok,complete,last_both,near_late,occupation,object_caps,match8,match12,opening,later,twin8,answers,ok_last,twin_equal,hit12,longest
+balladlarge1,1,before,long,13115,0,0,1,0,10,0,2293,682,520,1773,168,12,0,0,8,41
+balladlarge1,1,before,short,413,3,0,3,0,7,0,94,40,94,0,26,12,3,2,3,14
+balladlarge2,2,before,long,11310,0,0,4,2,7,0,1789,448,352,1437,190,12,0,0,5,32
+balladlarge2,2,before,short,852,8,0,8,0,7,0,109,67,100,9,28,12,8,0,5,14
+balladlarge3,3,before,long,17910,1,0,3,2,10,1,2610,775,487,2123,474,12,0,0,10,41
+balladlarge3,3,before,short,1209,2,0,4,0,8,0,392,204,267,125,40,12,2,0,6,29

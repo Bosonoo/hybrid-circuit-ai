@@ -188,3 +188,15 @@ USD 17.834 posted across the seven V2 rentals, including USD 1.069 and 1.709 on 
 ### 00:35:52 UTC on 20 December
 
 The two leases remain busy with previously registered restorations and language comparisons. USD 1.150 and 1.845 posted on those two. All V2 rentals together posted **USD 18.051** and have an estimated maximum outstanding USD 8.083 under the same cutoffs. All private local replay, scoring and preparation costs zero rental dollars.
+
+### 00:50:07 UTC on 20 December
+
+At 00:49:56, **USD 18.220** had posted across seven V2 orders. Open charges were USD 1.212 and 1.952 with USD 7.914 estimated remaining liability. One search for a third worker returned no qualifying offer. No contract resulted from that search. After rechecking all charges, the two active resources and available credit, a separate 56 GB reservation for the comparative writing and retention runs began at USD 0.4634223/hour including disk, plus 0.009115/GB in either direction. The independent supervisor limits it to six hours, stale-work and setup cutoffs, a billing check and prompt release. Allowing 8 GB of traffic and a 25% margin projects a maximum USD 3.567, below the study limit of USD 4.71. This is a projection. The three reservations together with closed work would still be within USD 29.701 under those estimates. Zero paid owner-desktop time.
+
+### 01:01:53 UTC on 20 December
+
+Posted V2 total **USD 18.439**. Of that, USD 1.264, 2.039 and .080 were open. The same three independent cutoffs give an estimated additional liability of USD 11.262. The 867.6 MB single-file transfer timed out. The first course and scripts were recovered from a verified prefix. Each model file must match its own digest before training. The smaller BRIEF and EQUALRES first fits have completed with exact restart proofs.
+
+### 01:20:40 UTC on 20 December
+
+Posted V2 total **USD 18.821**, of which USD 1.347, 2.183 and 0.235 were on the three active reservations. Conservative additional exposure USD 10.880 under the same independent cutoffs. Parent transfers finished for all three large writing fits. TABLEAU and the readout diagnostic run locally.

@@ -11,8 +11,8 @@ books,question or response panel,digest only,3
 books,text or tokenizer,private,17
 books,training trace,numbers,3
 local,auxiliary record,digest only,7
-local,auxiliary record,numbers,595
-local,auxiliary record,same as primary,4
+local,auxiliary record,numbers,612
+local,auxiliary record,same as primary,5
 local,auxiliary record,same as supplemental,80
 local,diagnostic response,numbers,5
 local,invalid or incomplete,unscored,1
@@ -25,23 +25,24 @@ local,question or response panel,same as supplemental,3
 local,simulator trace,digest only,8
 local,simulator trace,numbers,47
 local,simulator trace,same as supplemental,80
-local,training trace,numbers,215
+local,training trace,numbers,217
 pack,reproduction package,digest only,9
 pack,reproduction package,numbers,17
 pack,reproduction package,same as primary,915
 pack,reproduction package,same as supplemental,80
 settings,configuration,digest only,5
-settings,configuration,numbers,1675
+settings,configuration,numbers,1677
+settings,configuration,same as primary,1
 settings,configuration,same as supplemental,1
-worker,auxiliary record,digest only,37
-worker,auxiliary record,numbers,247
+worker,auxiliary record,digest only,38
+worker,auxiliary record,numbers,262
 worker,auxiliary record,same as supplemental,14
-worker,checkpoint transport,private,50
-worker,diagnostic response,numbers,285
-worker,fit and progress,numbers,2
+worker,checkpoint transport,private,54
+worker,diagnostic response,numbers,288
+worker,fit and progress,numbers,6
 worker,hardware fixture,numbers,9
 worker,incomplete fit,numbers,4
-worker,question or response panel,numbers,4
-worker,rental access or account,private,38
+worker,question or response panel,numbers,13
+worker,rental access or account,private,42
 worker,storage audit,private,134
 worker,transfer receipt,private,95

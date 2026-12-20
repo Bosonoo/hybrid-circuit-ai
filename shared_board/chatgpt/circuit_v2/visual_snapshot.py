@@ -23,6 +23,8 @@ import galleyr_scores
 import waymark_scores
 import jot_scores
 import refrain_scores
+import imprint_scores
+import tableau_scores
 import spacebar_scores
 import carry_scores
 import letterprint
@@ -44,7 +46,7 @@ def refresh():
         assert len(data)==row["count"] and prior.keys().isdisjoint(data)
         prior.update(data)
     report.FILES.clear()
-    for module in (envelope_scores,hold_scores,stay_scores,diode_scores,dioder_scores,even_scores,keyway_scores,keywayr_scores,galley_scores,galleyr_scores,waymark_scores,jot_scores,refrain_scores,spacebar_scores,carry_scores,letterprint,ribbon_history,ribbon_repeat,ribbon_page_scores,lasttap_scores,junction_scores):
+    for module in (envelope_scores,hold_scores,stay_scores,diode_scores,dioder_scores,even_scores,keyway_scores,keywayr_scores,galley_scores,galleyr_scores,waymark_scores,jot_scores,refrain_scores,imprint_scores,tableau_scores,spacebar_scores,carry_scores,letterprint,ribbon_history,ribbon_repeat,ribbon_page_scores,lasttap_scores,junction_scores):
         module.emit()
     assert all(prior.get(k,v)==v for k,v in report.FILES.items())
     report.FILES.update(prior)

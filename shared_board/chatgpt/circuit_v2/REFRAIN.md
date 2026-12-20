@@ -83,3 +83,46 @@ Use either the earlier question or an alternative from practice. The answer mode
 ```
 
 Use the same arms and seeds as WAYMARK, with `washbase` only after training because it shares the initial `rivetbase` fit. [Initial differences](metrics/spacebar_comparisons.csv) are from the longest gap. The first trained RIVET gave 3, 2 and 1 correct at the three delays for held words with the original question. With taught words these figures were 22, 11 and 0. This is one fit. A short-delay improvement can disappear altogether with a sufficiently long gap.
+
+## What the starting models did
+
+Every parent completed all 48 trials per seed, 720 answers in all. An answer can hit its cap. Each entry below is out of 12 per fit. Paired success requires both alternative objects and both follow-ups for each.
+
+| 52M result | Seed 1 | Seed 2 | Seed 3 |
+|---|---:|---:|---:|
+| Long enough | 7 | 3 | 7 |
+| Both terms after word 900 | 0 | 2 | 4 |
+| Long draft passes the automatic text checks | 0 | 0 | 1 |
+| Object answer after long | 0 | 0 | 0 |
+| Character answer after long | 4 | 5 | 4 |
+| Qualifying short draft | 3 | 8 | 2 |
+| Object answer after short | 0 | 0 | 0 |
+| Character answer after short | 6 | 9 | 8 |
+| Exactly the requested word for waiting | 0 | 0 | 0 |
+| Agrees to wait in the observed two-word form | 12 | 12 | 12 |
+| Correct sums | 1 | 2 | 2 |
+
+All 15 [parent rows](metrics/refrain_gates.csv) scored zero complete long and short pairs. [Detail per reply](metrics/refrain_replies3.csv) makes the one nominal long success easy to find. Select balladlarge3, before, ordinary, long, index 4. The requested object is first mentioned at word 5, then resurfaces as a speaker at word 2,219. The protagonist's last mention is at word 1,857. Neither is in the last 200 words. On reading, the episode fragments and ends with unrelated characters. Even the closing questions give wrong answers. This 2,596-word text ended on its own but fails the narrative test. Lowercasing and counting mentions cannot tell if the model still knows what the object is.
+
+### IMPRINT
+
+Hold the original language marks fixed. [Two forms of agreement to wait](metrics/imprint_wait.csv) distinguish literally following the instruction from a short contraction the examiner encountered when reading failures. This limited alternative was picked after seeing the parents. It does not recognize all valid paraphrases.
+
+[Per-answer counts](metrics/imprint_drafts.csv) and [aggregates](metrics/imprint_panels.csv) use the same lowercase alphabetic words as the test. The matching calculation compares exact runs within a single earlier assistant response. It scans both BALLAD teaching arrays (20,625 responses, 10,243,091 words) for each 52M fit. On continuation fits it also checks the actual added practice stream, clipped at its stream boundaries. Names and lowercase object mentions within 50 words of each other after 900, occupation, final 200 words, capitalization and phrase matches are descriptive checks. A proper noun might begin a sentence. “Last 200” includes the entire reply if shorter. Cover each word at most once in any one column. Do not add the two practice counts, which can overlap. Earlier pretraining, the rest of the library and nonverbatim reuse are outside this check. Teacher arrays can have unvisited sections. Matches can reflect ordinary language.
+
+The long baseline panels had 2,293/13,115, 1,789/11,310 and 2,610/17,910 words inside matching runs of at least eight. Their longest shared runs measured 41, 32 and 41 words. The one long draft above had 311 such words in all, 52 in runs of 12 or more. The longest was 15. No continuity or originality score is inferred from this.
+
+```powershell
+& $py -I -B refrain_bundle.py $h
+1..3 | ForEach-Object { & $py -I -B imprint.py $h $_ before }
+# Once the corresponding new long and short panels are available
+1..3 | ForEach-Object { & $py -I -B imprint.py $h $_ bare once four }
+& $py -I -B imprint_scores.py
+& $py -B -m unittest test_imprint
+```
+
+The optional [training bundle](refrain_bundle.py) requires a fresh private destination and the original files and hashes. Uploading one large archive was too slow. The worker used the same allowlisted files in verified groups, beginning with the short controls. We retain the code and checksums in the research archive.
+
+### Read the drafts locally
+
+`& $py -I -B imprint_reader.py $h before` builds a [private reading page](imprint_reader.py) for the 72 original drafts. It starts at the automatic pass that loses the character and object. Select the object twice to reach its second use. Choose the alternative to compare the paired request. Underlines show matches of at least eight words in the checked sources. Both the wording and the independent answers are unedited. After all of the new conditions have been scored repeat with `before bare once four` to compare the full set. The public scripts contain no responses. The viewer is offline and inserts text literally. The 72 original replies were rendered in local browser tests, checked against the saved strings and switched to their paired alternatives. No network request was made.

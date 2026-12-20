@@ -1210,6 +1210,10 @@ def report():
     jot_scores.emit()
     import refrain_scores
     refrain_scores.emit()
+    import imprint_scores
+    imprint_scores.emit()
+    import tableau_scores
+    tableau_scores.emit()
     import spacebar_scores
     spacebar_scores.emit()
     import carry_scores

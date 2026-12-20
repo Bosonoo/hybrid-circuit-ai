@@ -79,3 +79,7 @@ foreach ($i in 1..3) {
 ```
 
 Each command needs the original DOVETAIL fit for that body and seed. A repeat validates earlier results and resumes from any complete control and its protected hundredth update. The private weights, labelled lesson arrays and letter predictions stay out of this repository. Completed receipts are listed separately from planned trials.
+
+## First seed at all three sizes and controls
+
+The joint neighbouring-word and competing-write version (`both`) scored 48/48 original groups on each circuit size and 47/48 on the residual GRU. Reversing just the stored matrix transferred the appropriate answers in 48 / 48 / 47 groups respectively. Erasing it gave 0 / 0 / 0. On changed questions the figures were 0 / 2 / 3 for the large circuit, small circuit and GRU. With interruption they were **0 / 0 / 0**. None of the twelve seed-1 settings passed all requirements. [Decisions](metrics/dovetail_decisions.csv) report all four versions for all bodies. The independent motor trials are separate. Lending a correct spelling to the hand is not sufficient to show that the whole task survived.

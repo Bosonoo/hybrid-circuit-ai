@@ -368,3 +368,7 @@ Rechecked the eleven V2 reservations against 89 billing lines. USD 26.033 posted
 A fresh check against 89 billing lines found all eleven V2 rentals closed. USD 26.033 posted, USD 1.077 provision for delayed charges, total protected USD 27.110. Zero active rentals. No changes to two unrelated stopped resources. The reaching and spelling trials, the longer-script transport run and continued HINGE training use existing hardware.
 
 Storage housekeeping applied transparent lossless compression to 519 private, reproducible book cache and input mirror files. Byte lengths and SHA-256 matched before and after for each file. Recovered 8,400,116,791 bytes of disk allocation to preserve the training reserve. No source, checkpoint or cached data was deleted. The packing receipts stayed local.
+
+### 20 December, 21:07:29 UTC
+
+Provider recount across all eleven V2 rentals still shows USD 26.033 posted, no active instance and USD 1.077 additional provision pending final charge reconciliation. Confirmed terminations and prior rental-specific records retained. Two unrelated inactive resources were not changed. No charge for the local electrical trace, user-feedback or visual feedback studies. Local electricity, hardware and labour are outside the project compute cap.

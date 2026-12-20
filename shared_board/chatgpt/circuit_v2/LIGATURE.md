@@ -95,3 +95,7 @@ First 52M bare seed, after an interruption from the user. Counts include two que
 | Paired new endings, out of 48 | 0 | 7 | 7 | 9 |
 
 The initial contact stayed correct on exactly 21, 17 and 36 questions respectively. The change helped finish names. It supplied no extra evidence for starting a different answer. The selective rule missed the eight-answer prediction and tied lag on the hard pairs. It finished both members of two pairs, against four for no end writes. On the original immediate test it lost one answer, 24 to 23. This is evidence of interference from terminal writes but does not establish that deleting every end is safe. A distinct shorter name may need exactly the end that was omitted. These cases motivated the revision and do not constitute a blind confirmation. Ordinary controls and remaining seeds were still in progress at this panel cutoff.
+
+## All original tests
+
+The original whole-prefix rule failed on all twelve frozen bodies, including the large bare and one-read circuits, the small circuit and its residual GRU. On the difficult paired endings after interruption, both the muted and active paths scored **0/48 in every fit**. The gains in easier spellings did not carry over. See [all originals](metrics/ligature_decisions.csv). At the next public cutoff [nine selective-write comparisons](metrics/ligaturer_decisions.csv) were complete with zero overall passes. The larger bare circuit got 7, 0 and 10 of 48. The seed spread is substantial despite the same method and cases.

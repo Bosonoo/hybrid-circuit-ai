@@ -1,0 +1,44 @@
+# After the circuit has given its own answer
+
+[Register](LEDGER.md) · [Cases](feedback_cases.py) · [Generate and resume](feedback_run.py) · [Recount](feedback_scores.py) · [Tests](test_feedback.py) · [Tracing one contribution](FILAMENT.md) · [Research questions](MEMORY_WORK.md)
+
+Would a reminder let the speaker retrieve something it has already heard? A full correction gives it the missing information. A request to try again gives none. The distinction matters on the [name and occupation test](RECALL_TESTS.md), where correct alternatives often score well despite an incorrect answer.
+
+## One first attempt, eleven continuations
+
+Keep the same four frozen post-SPINDLE bodies from FILAMENT. The small circuit and residual GRU are size controls. There is no matched 52M GRU. Use the exact earlier questions with or without a user interruption. Check the first free response against ROLLCALL including spelling, stop and excluded output count. Use its resulting numerical state, even when it was right, refused or reached the length bound. Each condition then receives **one** new user turn which ends in the same earlier question. They get the same number of answering opportunities. Turn and speaker markers, alphabet, printable mask, supplied text, 12-contact limit and feedback are part of the test. No answer is force-fed as the speaker's earlier reply.
+
+| Stratum | Feedback | What this reveals |
+|---|---|---|
+| Short | Re-ask with no prefix | Free repetition with a shorter delay |
+| Five pieces | Neutral, generic retry, truthful grade, truthful detail or blanket denial | Whether the extra information helps at the same time cost |
+| Twenty additional pieces | Neutral, truthful detail, correct statement, imagined opposite or change to the opposite | Whether learning the answer differs from retrieving it, and whether the model respects the distinction between a suggestion and a real edit |
+
+After tokenisation the five-piece prefixes have identical lengths for each matched question. A space before the question can affect segmentation. For the longer comparisons short conversational lead-ins vary with contact length. This is a residual wording confound. `short` is a reference, not a delay-matched comparison. Error details are chosen by the examiner and therefore count as assistance. Code 2 confirms a correct response, 4 an empty answer, 5 a truncated prefix, 6 text beyond the right word, 7 a wrong word, 8 a single omitted letter and 9 failure to stop. No hint, retry or neutral condition contains either candidate. The explicit teaching condition contains the actual answer. The hypothetical and genuine change both refer to the paired alternative.
+
+The examiner audited 11,088 combinations including all possible error categories. These have **474** distinct user turns and use the same 60 distinct values across familiar and fresh conditions. This is a controlled development study with repeated cases. The first unit test exposed that the parser for the neighbouring fact handled the six fresh frames alone. The corrected scorer recognises both original and fresh frames, checks that only one matches, and reproduced the same registered prompt digest before launch. The feedback and question text did not change.
+
+## What counts as recovery
+
+After the retry, branch separately to a differently worded question, an unchanged neighbouring fact, and the original question following a further 56 pieces from the user. A pre-feedback branch asks for the same neighbouring fact to measure collateral loss. All follow-ups run from the model's own retry, without a copy of the transcript or another hint. Greedy selection is restricted to printable pieces plus a stop. A correct reply needs the right normalised answer and an actual stop. Exact surface, masked proposals and timeouts are separate counts. Track the first retry, recovered errors, previously right answers lost, delayed and paraphrased success, unrequested adoption of the opposite and retention of the neighbour. `complete` means all four answers after feedback are right, `recovered` additionally requires a wrong first answer.
+
+The `change` target is genuinely different. Its first-answer comparisons cannot be read as ordinary error repair. `immediate_supplied` always counts output of the opposite member of the pair. Compare that count on `maybe`, `change` and `same` before concluding that a model accepted a suggestion. Merely producing the opposite does not establish that the suggestion caused it. The prediction table scores the registered observed count.
+
+Every delayed branch uses serialised state. For all interrupted histories with the first question form, the original interpreter also writes only the numerical state to disk. A new interpreter loads the verified weights and arrays without opening a passage or answer file, and repeats the delay and question. Require exact output including stops and exact final state on all 792 continued replies per fit. State preservation and correct behaviour are separate requirements.
+
+## Running locally
+
+Use the private dependencies and release receipts listed in [FILAMENT](FILAMENT.md). Numerical restarts, exact answers and checkpoints stay outside the repository. The tabulated evidence includes their digests. Rerunning checks finished parts before starting the next part.
+
+```powershell
+$h = $env:CIRCUIT_V2_HOME
+$py = 'python'
+& $py -B -m unittest test_feedback test_filament
+foreach ($i in 1..3) {
+    foreach ($arm in 'onceballadlarge','bareballadlarge','barebriefbase','bareequalres') {
+        & $py -I -B -u feedback_run.py $h $arm $i generate
+        & $py -I -B -u feedback_run.py $h $arm $i verify
+    }
+}
+& $py -I -B feedback_scores.py
+```

@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Can a click teach the next choice?](SIGNPOST.md) • [Can a hint repair an answer?](FEEDBACK.md) • [Which part of a memory survives?](FILAMENT.md) • [What to test before scaling](MEMORY_WORK.md) • [One full name and the check for copied prose](TAILPIECE.md#a-complete-name-and-a-failed-originality-test)
+
 [What actually happened in 72 writing visits](QUARTO_DESK.md#all-72-visits-replayed) • [Addressing the wrong window](PARLOUR.md) • [Keeping the whole name](TAILPIECE.md) • [Choosing and pointing to the same person](FERRY.md)
 
 [One memory for answering and choosing an action](DOVETAIL.md) tests whether the circuit can read an exchange, wait and then decide what to do. [Writing on the desk](QUARTO_DESK.md#second-seed) includes a correct answer in the wrong application. These are development checks in a marked simulator.

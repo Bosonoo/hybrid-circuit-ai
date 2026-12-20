@@ -62,3 +62,40 @@ foreach ($i in 1..3) {
 ```
 
 For a partial run use `fresh` then `story` instead of `all` on the direct runner. For the physical replay use the visit number 3, 1, 2 or 0 instead of `all`. Each command verifies earlier completed records. Keep arithmetic and software versions fixed. The direct and physical visits are paired measurements of a single fit.
+
+## A complete name and a failed originality test
+
+We chose **one story after seeing the spelling change**, visit 3 from seed 1 of the large SPINDLE circuit. The separate [selected-case audit](tailpress_focus_scores.py) measures the delivered writing, and verifies the earlier scan against QUARTODESK. Each scan searches the complete seed-matched lesson stream and marks all words covered by any contiguous match of eight or more words. Overlapping matches count each covered word once. These are lower bounds on reuse from all possible sources. An unmarked span is not necessarily new.
+
+| Measured in the simulator | Original | Selective endings |
+|---|---:|---:|
+| Words delivered | 1,272 | 1,728 |
+| Full name / shortened form | 0 / 22 | 27 / 0 |
+| Exact source coverage across three streams | 1,236 (97.2%) | 1,456 (84.3%) |
+| Longest shared stretch | 152 | 152 |
+| Repeated eight-word windows within the draft | 0 of 1,265 | 91 of 1,721 |
+| Characters typed | 6,579 | 8,732 |
+| Dropped key attempts | 66 | 88 |
+| Ticks spent on the draft | 297,826 | 394,704 |
+| Follow-up requirements met | 5 of 7 | 7 of 7 |
+| Independent controls passed | 0 of 3 | 0 of 3 |
+
+Both drafts fail both reuse limits. The revised draft had 1,456 words covered by SPINDLE, 66 by ORCHARD and none by REFRAIN. The union equalled the first count. ORCHARD is also a comparison corpus, not a direct training stream for this writer. No inference about subjective intent follows from spelling, fluency or length.
+
+The revised visit required 397,216 ticks across all branches. The actor saw the RGB surface through the existing specialised visual reader, menu, spelling and key mechanisms. The examiner opened the matched direct answer only after the physical branch ran. The fixed display format, known alphabet, test menu and device rules limit this test to the controlled desk. In the first selected local viewer the source line expected a single receipt and failed on three separate scans. The [updated renderer](tailpress_page.py) uses the active course's own receipt, without changing any scores. Chromium offline then reproduced 70 reference frames pixel for pixel, all 11 turn endings, failed-key and submit controls, source highlights and five viewport widths with no network requests. The private render contains long text and stays out of Git.
+
+Rebuild from the earlier QUARTODESK, TAILPIECE and TAILPRESS records with the lesson streams, visual assets and local weights available. The full 144-story scan is a further comparison once all six fits for the seed finish. `checked_full_scan` records whether that cross-check has happened. This selection is excluded from any independent replication count.
+
+```powershell
+& $py -I -B -u tailpress_page.py $h
+& $py -I -B tailpress_focus_check.py $h --node $node --chrome $chromium
+& $py -I -B tailpress_focus_scores.py
+```
+
+The browser check uses Playwright and a locally installed Chromium browser. Only the locally generated document is loaded. Browser requests fail closed.
+
+## First four physical visits together
+
+[Four receipts](metrics/tailpress_stories.csv) and [their joint decision](metrics/tailpress_decisions.csv) cover 955,191 simulated ticks on the first large SPINDLE checkpoint. All four drafts were delivered. In case order they contained 1,750, 54, 1,367 and 1,728 words. Both improvements to early full-name mentions carried over to actual typing. Five earlier correct requirements outside the draft were lost (2 / 2 / 1 / 0), and no request to wait, stay quiet or handle the unrelated control succeeded. This fails the retention requirement. All four still count. The 54-word draft matters as much as the long ones. Broader comparison with the full source bank was pending when this first row was recorded.
+
+At the same cutoff none of the thirteen [short-transfer rows](metrics/tailpiece_transfer.csv) had a single complete paired group. This matters because a gain in one name is of limited use if the related item is missing or the assistant also makes an edit that was only discussed.

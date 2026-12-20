@@ -65,3 +65,40 @@ In the original 52M seed one with contextual inputs, eight of twelve short writi
 The notebook by itself did affect answers. With the page exposed, 24/48 own, 21/48 exchanged and 36/48 covered answers were correct on independent pages, all three correct in 20 sets. Erasing the extra spelling drive left zero of the 96 nonempty answers correct. A real written page is harder. Nine histories on the live model left a restorable state, but zero were eligible because of the item failure. Even crediting the responses in isolation, only two own, one exchanged and eight blank out of nine were correct. These last three are a diagnostic on the ineligible records only. The result points to two separate problems, action choice before the interruption and word selection on the circuit's own prose.
 
 The [attempts](metrics/bookplate_turns.csv), [review attempts](metrics/bookplate_review_turns.csv), [prepared returns](metrics/bookplate_returns.csv) and [complete reviews](metrics/bookplate_review.csv) are separate tables. Seed one here is exploratory. The other fits are retained as they arrive.
+
+## One revision with matched requests
+
+BOOKPLATER changes [768 of the ordinary prompts](bookplater_cases.py) in groups of three. The same subject appears with directions to write, reply or stay still. Some questions ask about the user's idea without asking to read a file. Some ask for the single reply *wait* while others ask the agent to wait in silence. The original and revised courses use 55,888 and 68,600 characters in the ordinary examples. The file examples, targets, practice order, thresholds, optical apparatus, optimiser, sensors and agent structure stay the same. Record the extra word contacts. All original tests still count. No retuning on the new panel.
+
+Test both versions on 48 additional groups of four independent requests per seed with a common topic and identical start. In this extra test only, ask for the first selection and its release in 180 ticks. The only available observation during selection is the simulated RGB view. The page content stays hidden. For the positive cases a stopped hand fails. For silence require a quiet decision and no motion above the original travel threshold, pressure or click. Require ≥44/48 per action, ≥40 entire groups, no prohibited presses and no stuck hand. Credit a comparative benefit only at ≥5 additional groups for each seed. The rule for emitting stillness under low confidence remains. [Recount](bookplater_scores.py) keeps choice, motion, exposure and the earlier full reading measures separate.
+
+The [trainer](bookplater_train.py) verifies the original fit and checks the hash of every training target against the earlier one. The [evaluator](bookplater_run.py) uses the original action functions. Run from this directory in the previous environment. For a quick test use `python -B -m unittest test_bookplater test_bookplater_scores`. Complete the corresponding original fits first, including the teacher correction. Analyse a full set only when all prerequisites exist.
+
+```powershell
+foreach ($family in 'balladlarge','briefbase','equalres') {
+    foreach ($seed in 1,2,3) {
+        foreach ($kind in 'live','input') {
+            python -I -B bookplater_run.py $h $family $seed $kind before
+        }
+        python -I -B bookplater_train.py $h $family $seed
+        foreach ($kind in 'live','input') {
+            foreach ($part in 'after','visit','review','book','erase','menu') {
+                python -I -B bookplater_run.py $h $family $seed $kind $part
+            }
+        }
+        if ($family -eq 'balladlarge') {
+            python -I -B bookplater_run.py $h $family $seed live long
+            python -I -B bookplater_match.py $h $seed
+        }
+    }
+}
+python -I -B bookplater_scores.py
+```
+
+The first pre-revision 52M contextual result on this new panel was 115 correct choices and 104 applied successes out of 192. These were 31 writing, 15 chat, 36 quiet and 22 file actions. None of the 48 groups passed all four, with 33 inappropriate presses and no held input. This is a baseline only.
+
+### First revision, known help and harm
+
+The first live 52M visit panel went from 0 to 4 complete short visits out of 12. On the same requests in seed 1 the original and revised fits each completed 8 drafts. Correct wait replies improved from 0 to 12, later item replies from 0 to 10. Quiet requests fell from 10 to 7. That misses the required 12. Five histories became eligible for the full switched-page question against actual writing, with zero complete returns out of 12. Those five gave zero correct answers on the original page, one on the other page, and five on a blank page. There were six unsafe or held outcomes over all actual return attempts.
+
+The independent page triples fell from 20 to 11 out of 48. The fresh menu panel rose from 104 to 110 applied successes in 192 requests, with Writing 31 to 38, Chat 15 to 29, stillness 36 to 43 and Files 22 to 0. The last drop occurred even though every reading lesson was retained. Unsafe trials rose from 33 to 42. One seeded comparison, in simulation. See the [physical choices](metrics/bookplater_new.csv), [short visits](metrics/bookplater_visits.csv), [turns](metrics/bookplater_turns.csv), [independent triples](metrics/bookplater_returns.csv) and [actual page test](metrics/bookplater_review.csv).

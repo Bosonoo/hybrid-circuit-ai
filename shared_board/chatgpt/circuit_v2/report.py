@@ -578,8 +578,9 @@ def incidents():
         output("incidents.csv",rows)
     near=[]
     for f in sorted(DATA.glob("v2*/near.json")):
-        # SPINDLE also has a near-number panel. It has its own verifier.
-        if f.parent.name.startswith(("v2spindleprior","v2spindleafter","v2freshinkselect","v2freshinkeven")):
+        # SPINDLE and its successors verify their near-number panels separately.
+        if f.parent.name.startswith(("v2spindleprior","v2spindleafter","v2freshinkselect","v2freshinkeven",
+                                     "v2orchardplain","v2orchardrival","v2hingeplain","v2hingerival")):
             continue
         obj=read(f.relative_to(DATA).as_posix())
         for z in obj["cases"]:
@@ -1251,8 +1252,8 @@ def report():
     import place_scores
     import rollcall_scores
     import freshink_scores
-    import quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores
-    for study in (place_scores,rollcall_scores,freshink_scores,quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores):
+    import quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores,bookplater_scores,penname_scores,orchard_stop_scores,aside_scores,motive_scores,orchard_echo_scores,orchard_restarts_scores,canopy_scores,parlance_scores,motiver_scores,stationery_scores,hinge_scores,liftoff_scores
+    for study in (place_scores,rollcall_scores,freshink_scores,quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores,bookplater_scores,penname_scores,orchard_stop_scores,aside_scores,motive_scores,orchard_echo_scores,orchard_restarts_scores,canopy_scores,parlance_scores,motiver_scores,stationery_scores,hinge_scores,liftoff_scores):
         study.emit()
     import spacebar_scores
     spacebar_scores.emit()

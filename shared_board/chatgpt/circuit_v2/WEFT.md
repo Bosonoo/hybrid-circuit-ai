@@ -170,3 +170,24 @@ All 36 fits completed the tests. Entries give correct replies out of 192, comple
 | GRU | Paired | 59 / 2 / 62 | 0 / 0 / 0 | 73 / 91 / 84 | All |
 
 None of the 36 [decisions](metrics/weft_decisions.csv) passed. Twenty-three protected the old marks, none finished an eight-answer story sequence. The most striking gain, five complete histories in the second large circuit with competition, did not survive the matched comparison against its own feedback cut. Zero of 18 [timing comparisons](metrics/weft_cycles.csv) and zero of 18 [word demonstrations](metrics/weft_teaching.csv) met their gain lines. The absence of a consistent timing benefit fit my prediction. The expected benefit from the word teacher did not materialise. See [retention](metrics/weft_previous.csv) and [role recall](metrics/weft_recall.csv).
+
+## WEFTR result
+
+All 36 fits and both wording sets finished. Each entry counts all four independent replies from a common saved state, out of 48. The first exam uses the same controlled requests as WEFT. In the final column the words and the wording have changed. Each cell shows seeds one, two and three. The small residual GRU comparison is matched to the small circuit. There is no size-matched GRU for the 52M result.
+
+| Body and treatment | Earlier course, first exam | Revised course, first exam | Revised course, new exam |
+|---|---|---|---|
+| 52M single | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 1 / 0 |
+| 52M settle | 1 / 5 / 0 | 0 / 11 / 0 | 1 / 2 / 1 |
+| 52M shown | 0 / 0 / 0 | 1 / 12 / 1 | 1 / 5 / 1 |
+| 52M paired | 0 / 0 / 0 | 0 / 7 / 2 | 0 / 3 / 1 |
+| Small circuit single | 0 / 0 / 0 | 1 / 0 / 0 | 0 / 0 / 0 |
+| Small circuit settle | 0 / 1 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Small circuit shown | 0 / 0 / 0 | 8 / 1 / 2 | 0 / 0 / 1 |
+| Small circuit paired | 0 / 0 / 0 | 16 / 3 / 3 | 0 / 1 / 1 |
+| Small GRU single | 0 / 0 / 0 | 0 / 7 / 0 | 0 / 0 / 0 |
+| Small GRU settle | 0 / 1 / 0 | 1 / 2 / 0 | 2 / 1 / 0 |
+| Small GRU shown | 0 / 0 / 0 | 14 / 17 / 24 | 2 / 3 / 6 |
+| Small GRU paired | 0 / 0 / 0 | 18 / 18 / 29 | 3 / 2 / 6 |
+
+See [comparisons](metrics/weftr_contrast.csv), [exam by condition](metrics/weftr_new.csv) and [decisions](metrics/weftr_decisions.csv). The visible gains for the small GRU on the first exam are larger than those for either circuit with these hints. The competitive 52M condition with placement labels fell from 52 to 28 individual answers out of 192 on seed one. The prediction of uniform improvement was wrong. Across bodies there were seven positive results on the narrow comparison of varied wording. Across the 36 fits there were four role-level passes in total on the original recall deck, zero on the fresh recall deck and only one fully correct eight-answer unfinished history. Eleven fits kept old skills and zero met all criteria. The original and fresh columns in the decisions table count zero to three roles per fit. Each role needs 20/24 correct immediately and after the user interruption and at most one on reset. The transfer prediction of a material drop was right. No route qualified. [TAPESTRY](TAPESTRY.md) separately tests whether teaching the entire sequence of changes helps.

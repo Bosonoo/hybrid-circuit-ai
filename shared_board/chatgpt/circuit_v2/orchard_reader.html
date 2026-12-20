@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>The changing story · Circuit V2</title>
+<style>
+:root{--bg:#efeee9;--ink:#222e2b;--dark:#193933;--soft:#56655f;--green:#1a5a48;--bad:#9b3c21;--line:#dcded4;--pap:#fffef9;--gold:#ebc56c;--shadow:0 1px 2px #1a281913}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+p,h1,h2,h3{margin:0}button,select{font:inherit;color:inherit}
+button,select,summary{cursor:pointer}
+button,select{border-radius:7px;padding:.55em .72em;font-size:14px;border:1px solid #bfcac1;background:var(--pap)}
+button:hover,select:hover{border-color:var(--green);background:#edf4ef}
+button.active,button.active:hover{background:var(--dark);color:#fff}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bb782d;outline-offset:3px}
+button:disabled{opacity:.46;cursor:default}
+.wrap{width:min(1440px,94%);margin-inline:auto}
+header{background:var(--dark);color:#f4f1e8;padding:24px 0 26px}
+.head{display:flex;align-items:end;justify-content:space-between;gap:25px}
+.tag,label>span,.badge{font:650 11px/1.3 system-ui;letter-spacing:.115em;text-transform:uppercase}
+header .tag{color:#ead59f}
+header p{font-size:14px;max-width:48ch;color:#cfdfd6}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.022em}
+h1{font-size:clamp(36px,4vw,53px);line-height:1.04;margin:7px 0 0}
+h2{font-size:26px;line-height:1.18}
+h3{font-weight:680;font-size:16px}
+.fields{display:grid;grid-template-columns:1.13fr .87fr .42fr 1fr 1.6fr;gap:12px;padding:20px 0}
+label>span{display:block;color:var(--soft);margin:0 0 5px 2px}
+select{width:100%;text-overflow:ellipsis}
+.fields label{min-width:0}
+section,.card{background:var(--pap);box-shadow:var(--shadow);border:1px solid var(--line);border-radius:12px}
+.request{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+#prompt{font:22px/1.45 Georgia,serif;padding-top:4px}
+.tag{color:var(--green)}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.request .row{flex-shrink:0}
+.panes{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;margin:15px 0}
+article{padding:22px;min-width:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:10px 0 17px;gap:8px;border-bottom:1px solid var(--line)}
+.stat{padding:0 4px}
+.stat span,.hint{display:block;font-size:13px;color:var(--soft)}
+.stat strong{display:block;font-size:clamp(18px,1.8vw,25px);font-weight:580;line-height:1.25;font-variant-numeric:tabular-nums}
+.opts{display:flex;justify-content:space-between;margin:16px 0;gap:9px;align-items:center;flex-wrap:wrap}
+.opts button,.request button{font-size:13px}
+#draft{padding:6px 14px 27px 1px;font:19px/1.73 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;height:clamp(340px,59vh,870px);scrollbar-color:#9fb8a9 transparent}
+mark{background:#e1eee1;color:var(--ink);border-radius:2px}
+mark.n{background:#ffdb9d}
+mark.o{background:#cbedde}
+mark.job{background:#dfdefe}
+mark.alt{background:#ffd1c6}
+mark.match{background:#f4e3b0}
+mark.late{background:#fedfca}
+.badge{display:inline-block;padding:.44em .72em;border-radius:10px;color:var(--bad);background:#fff1eb;letter-spacing:.04em}
+.badge.ok{color:var(--green);background:#e3f0e7}
+#context{font-size:13px;padding:15px 0 0;overflow-wrap:anywhere;color:#42554d}
+#legend{font-size:13px;color:var(--soft);margin-bottom:8px}
+#legend mark{padding:.16em .46em;margin-right:.28em;display:inline-block}
+.bar{background:#f2f0e7;height:10px;display:flex;margin-top:13px;gap:2px;overflow:hidden;border-radius:20px}
+.bar i{flex:1;background:#efd2c7}
+.bar i.ok{background:#3e856f}
+aside{display:flex;flex-direction:column;gap:14px;min-width:0}
+aside section{padding:20px}
+.tabs{display:flex;gap:5px;flex-wrap:wrap;margin:14px 0 8px}
+.tabs button{padding:.45em .67em;font-size:13px}
+#questions{overflow-wrap:anywhere}
+.turn{padding:12px 0;border-top:1px solid var(--line)}
+.turn p{font-size:14px}
+.turn .said{font:19px/1.28 Georgia,serif;padding:.34em .57em;background:#f0f4ed;border-radius:5px;margin:.4em 0;white-space:pre-wrap}
+.right{color:var(--green)}
+.fail{color:var(--bad)}
+#total{margin-left:auto}
+strong{font-weight:650}
+details summary{color:var(--green);font-weight:600}
+#evidence span{flex:1}
+#evidence div{padding:4px 0}
+#methods{margin:14px 0 35px;padding:17px 21px;color:var(--soft);font-size:14px}
+#methods p{margin-top:10px;max-width:96ch}
+code{word-break:break-all;font-size:12px}
+@media (max-width:950px){.head,.request{align-items:flex-start;flex-direction:column;gap:12px}.fields{grid-template-columns:1fr 1fr 1fr 1fr}.fields label:last-child{grid-column:1/-1}
+.panes{grid-template-columns:minmax(0,1fr)}#draft{height:min(62vh,580px)}}
+@media (max-width:620px){.fields{grid-template-columns:1fr 1fr}.wrap{width:94%}article,aside section,.request{padding:14px}.request .row{flex-shrink:1}.stats{grid-template-columns:1fr 1fr}.tabs button{font-size:12px}#prompt{font-size:20px}#draft{font-size:17px;height:48vh}.head{gap:8px}.opts{margin-block:9px}.tag{font-size:10px}header{padding:15px 0 17px}#total{margin-left:0}}
+#timeline{display:grid;gap:4px;margin:12px 0}
+#timeline .strip{display:flex;align-items:stretch;gap:2px;min-height:16px}
+#timeline .strip strong{font-size:12px;width:85px;overflow-wrap:anywhere}
+#timeline .strip i{border-radius:2px;flex:1;align-self:center;height:12px}
+#timeline .strip i[data-active]{cursor:pointer}
+#timeline .strip i[data-active]:hover{outline:2px solid #172420;outline-offset:1px}
+#readout{line-height:1.6}button[hidden]{display:none}
+</style></head><body>
+<header><div class="wrap head"><div><div class="tag">Hybrid Circuit AI &nbsp; / &nbsp; V2 &nbsp; / &nbsp; Private reading room</div><h1>The changing story</h1></div><p>Change just the object. Compare three lessons. Can the same model keep the original plan when a change is only a suggestion?</p></div></header>
+<main class="wrap">
+<form class="fields" onsubmit="return false">
+<label><span>Model</span><select id="arm"></select></label>
+<label><span>Lesson</span><select id="phase"></select></label>
+<label><span>Seed</span><select id="seed"></select></label>
+<label><span>Request</span><select id="kind"></select></label>
+<label><span>Story and object</span><select id="case"></select></label>
+</form>
+<section class="request"><div><div class="tag">You asked</div><p id="prompt"></p></div><div class="row"><button id="other">Swap object</button><button id="short">Ask for less</button><button id="swap">Before practice</button></div></section>
+<div class="panes">
+<article class="card">
+<div class="row"><h2>The draft</h2><span id="total" class="badge"></span></div>
+<div class="stats" id="stats"></div>
+<div class="opts"><div class="row" id="mode"><button class="active" id="terms">Details</button><button id="shared">Phrase matches</button><button id="plain">Plain</button></div><div class="row"><button id="start">Start</button><button id="late">Word 901</button><button id="end">End</button></div></div>
+<div id="legend"></div><div id="draft" role="region" tabindex="0" aria-label="Unedited draft"></div>
+<p id="context"></p>
+<div style="padding:10px 0"><div class="row"><h3>Where the details went</h3><span class="hint" id="scale"></span></div><div id="timeline" aria-label="Mentions by position"></div>
+<p class="hint" id="readout"></p></div>
+</article>
+<aside>
+<section><div class="row"><h2>What changed?</h2></div>
+<p class="hint" style="margin-top:7px">The first two answers are in sequence. Both later paths start from the same saved electrical state after those answers.</p>
+<div class="tabs"><button class="active" id="revised">Change it</button><button id="idea">Just discuss</button><button id="outside">Other requests</button></div>
+<p id="branch" class="hint" style="margin:8px 0"></p>
+<div id="questions"></div></section>
+<section><div class="row"><h3 id="group"></h3></div><div class="bar" id="bar"></div>
+<p class="hint" id="count" style="margin-top:8px"></p>
+<details style="margin-top:12px"><summary>What did this case pass?</summary><div id="evidence"></div></details>
+</section></aside></div>
+<section id="methods"><details><summary>Reading this experiment</summary>
+<p>Each seed has two sets of six requests with two alternative objects each. The added set changes the names and wording. "Previous" means SPINDLE. "More variety" and "Rival penalty" both use the revised course. Only the latter penalises a particular competing next piece during practice. The story and follow-ups use a single recurrent state. The story receives shared sampling noise within a pair. The short answers use greedy generation. A character filter limits the alphabet. There is no live desktop, mouse or Paint test here.</p>
+<p>For a long draft, look for at least 1,200 words, the name and object before and after word 900, no mention of the paired object, at least 90% distinct four-word runs, a stop, the job and a word related to the job. A short draft must be 15–180 words, include the name, object, job and job-related cue, exclude the other object and stop. Success also needs all eight later answers. The word checks can pass a story that makes little sense. Read the prose yourself.</p>
+<p>Highlights compare sequences of eight or more words in the two practice courses that were scanned. On long requests the strict check here requires no 32-word match and at most 15% combined coverage across the immediately preceding course and its parent. A third comparison course is excluded from this check. See the tables for separate checks. Similar passages can arise independently. These checks cannot establish original authorship. The other requests tab starts from fresh states and is available on the original request set. Long runs of a word can produce high counts without meaningful action. Each coloured cell below the draft marks a block with one or more occurrences of that word. A darker cell indicates more occurrences. Select one to jump to that block.</p>
+<p>Draft fingerprint &nbsp; <code id="sha"></code></p>
+</details></section>
+</main>
+<script>
+"use strict";
+const db=/*DATA*/{};
+const el=id=>document.getElementById(id);
+const opts=(id,items)=>{el(id).replaceChildren(...items.map(([v,t])=>new Option(t,v)))};
+const make=(tag,s,cls="")=>{const e=document.createElement(tag);e.className=cls;e.textContent=s;return e};
+opts("arm",Object.entries(db.fields));
+opts("seed",db.seeds.map(i=>[i,i]));
+const course={original:"Previous",plain:"More variety",rival:"Rival penalty"};
+opts("phase",db.phases.map(x=>[x,course[x]]));
+opts("kind",[["long","Long · original"],["short","Short · original"],["xlong","Long · new"],["xshort","Short · new"]]);
+opts("case",db.rows.slice(0,12).map(x=>[x.j,x.name+" · "+x.job+" · "+x.obj]));
+el("arm").value="onceballadlarge";el("case").value="0";el("kind").value="xlong";
+el("phase").value="plain";
+el("swap").hidden=db.phases.length<2;
+let page,style="terms",track="revised";
+function modes(ids,current){
+ for(let id of ids){el(id).classList.toggle("active",id===current);el(id).setAttribute("aria-pressed",String(id===current))}
+}
+function bandSize(){return page.a.nwords>600?100:page.a.nwords>120?25:10}
+function chart(){
+ const frag=el("timeline");frag.replaceChildren();
+ const step=bandSize(),tokens=page.s.toLowerCase().match(/[a-z]+(?:'[a-z]+)?/g)||[];
+ el("scale").textContent=step+" words per cell";
+ const groups=[[page.name,"#126e57"],[page.obj,"#996114"],[page.job,"#6358ad"],[page.alt,"#b4422a"]];
+ for(const [term,colour] of groups){
+   const r=make("div","","strip");r.append(make("strong",term));
+   for(let j=0;j<tokens.length;j+=step){
+     const n=tokens.slice(j,j+step).filter(w=>w===term.toLowerCase()).length;
+     const i=make("i");i.title=term+" · words "+(j+1)+" to "+Math.min(j+step,tokens.length)+" · "+n+" mentions";
+     i.style.backgroundColor=n?colour:"#e8e8e3";i.style.opacity=n?Math.min(.38+n*.16,1):1;
+     if(n){i.setAttribute("data-active","1");i.setAttribute("role","button");i.setAttribute("aria-label",i.title);i.tabIndex=0;
+       i.onclick=()=>jump(j);i.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();jump(j)}}}
+     r.append(i);
+   }frag.append(r)
+ }
+ const e=page.echo;
+ const n=e.name_pct===""?"Empty reply":e.name_count+" exact mentions of "+page.name+" ("+e.name_pct.toFixed(1)+"%)";
+ el("readout").textContent=n+". Longest adjacent run, "+e.adjacent+". Most frequent three-word phrase, "+e.peak_triple+" occurrences.";
+}
+function jump(j){const a=el("word"+j),b=el("draft");if(a)b.scrollTop+=a.getBoundingClientRect().top-b.getBoundingClientRect().top-10}
+function textView(){
+ modes(["terms","shared","plain"],style);
+ const d=el("draft");d.replaceChildren();
+ const leg=el("legend");leg.replaceChildren();
+ if(style==="terms")for(const [s,k] of [[page.name,"n"],[page.obj,"o"],[page.job,"job"],[page.alt,"alt"]])leg.append(make("mark",s,k));
+ else if(style==="shared")leg.textContent="Gold shows words in a shared sequence of eight or more.";
+ else leg.textContent="Original text, including spelling and unfinished sentences.";
+ const labels={[page.name.toLowerCase()]:"n",[page.obj]:"o",[page.job]:"job",[page.alt]:"alt"};
+ let j=0,p=0;
+ const f=document.createDocumentFragment();
+ for(let m of page.s.matchAll(/[a-z]+(?:'[a-z]+)?/gi)){
+   const w=m[0];
+   let css=style==="terms"&&Object.hasOwn(labels,w.toLowerCase())?labels[w.toLowerCase()]:style==="shared"&&page.marks[j]!=="0"?"match":"";
+   if(j%bandSize()===0||css){
+    f.append(document.createTextNode(page.s.slice(p,m.index)));
+    const e=make(css?"mark":"span",w,css);
+    if(j%bandSize()===0)e.id="word"+j;
+    f.append(e);
+    p=m.index+w.length;
+   }j++;
+ }
+ if(j!==page.a.nwords||j!==page.marks.length)throw Error("Word count mismatch");
+ f.append(document.createTextNode(page.s.slice(p)));d.append(f);
+ el("late").disabled=j<=900;
+ d.scrollTop=0;
+}
+function branch(){
+ modes(["revised","idea","outside"],track);
+ const list=track==="outside"?page.controls:page.qa.slice(0,2).concat(track==="idea"?page.qa.slice(5):page.qa.slice(2,5));
+ el("branch").textContent=track==="outside"?"Four independent requests about the same subject.":"A correct reply requires the expected word and a normal stop.";
+ const target=el("questions");target.replaceChildren();
+ for(const [q,a,needed,ok,stop] of list){
+  let row=make("div","","turn");row.append(make("p",q),make("div",a||"∅","said"),
+    make("div",(ok?"✓ Correct":"× Expected "+needed)+(stop==="end"?"":" · reached cap"),"hint "+(ok?"right":"fail")));target.append(row);
+ }
+}
+function draw(){
+ const list=db.rows.filter(x=>x.arm===el("arm").value&&x.seed===+el("seed").value&&x.kind===el("kind").value&&x.phase===el("phase").value);
+ page=list.find(x=>x.j===+el("case").value);
+ opts("case",list.map(x=>[x.j,x.name+" · "+x.job+" · "+x.obj]));el("case").value=String(page.j);
+ el("outside").hidden=!page.controls.length;
+ if(!page.controls.length&&track==="outside")track="revised";
+ const a=page.a;
+ el("prompt").textContent=page.ask;
+ el("short").textContent=page.kind.endsWith("long")?"Ask for less":"Ask for more";
+ el("swap").textContent="Try "+course[db.phases[(db.phases.indexOf(page.phase)+1)%db.phases.length]].toLowerCase();
+ el("sha").textContent=a.proof;
+ el("total").textContent=page.ok?"All checks passed":"Visit incomplete";
+ el("total").className="badge"+(page.ok?" ok":"");
+ const correct=page.qa.filter(q=>q[3]).length;
+ el("stats").replaceChildren(...[[a.nwords.toLocaleString("en"),"Words"],[page.end==="end"?"Stopped":"At cap","Ending"],[correct+" / 8","Follow-ups"],[page.span.union8,"Shared words"]].map(([n,k])=>{const e=make("div","","stat");e.append(make("strong",n),make("span",k));return e}));
+ el("context").textContent="Last full name at word "+(a.name_last||"—")+". Last "+page.obj+" at word "+(a.item_last||"—")+". Longest shared phrase across both scans, "+page.span.longest+" words.";
+ el("group").textContent="All 12 "+page.kind.replace(/^x/,"")+" requests on this fit";
+ el("bar").replaceChildren(...list.map(x=>{const i=make("i","",x.ok?"ok":"");i.title=x.name+" · "+x.obj;return i}));
+ el("count").textContent=list.filter(x=>x.a.needed).length+" drafts met the word checks and "+list.filter(x=>x.ok).length+" visits passed everything. Green marks complete visits.";
+ const tests=[["Draft checks including job and cue",a.needed],["Both object decisions",a.switch],["All eight later answers",a.all_answers]];
+ if(page.kind.endsWith("long"))tests.push(["Two-course phrase check",page.span.dual_limit]);
+ el("evidence").replaceChildren(...tests.map(([title,pass])=>{const div=make("div","","row");div.append(make("span",title),make("b",pass?"Pass":"Miss",pass?"right":"fail"));return div}));
+ textView();chart();branch();
+}
+for(const i of ["arm","phase","kind","seed","case"])el(i).onchange=draw;
+for(const m of ["terms","shared","plain"])el(m).onclick=()=>{style=m;textView()};
+for(const m of ["revised","idea","outside"])el(m).onclick=()=>{track=m;branch()};
+el("other").onclick=()=>{el("case").value=String(page.j^1);draw()};
+el("short").onclick=()=>{el("kind").value=page.kind.startsWith("x")?(page.kind.endsWith("long")?"xshort":"xlong"):(page.kind.endsWith("long")?"short":"long");draw()};
+el("swap").onclick=()=>{el("phase").value=db.phases[(db.phases.indexOf(page.phase)+1)%db.phases.length];draw()};
+el("start").onclick=()=>el("draft").scrollTop=0;
+el("end").onclick=()=>el("draft").scrollTop=el("draft").scrollHeight;
+el("late").onclick=()=>jump(900);
+draw();
+</script></body></html>

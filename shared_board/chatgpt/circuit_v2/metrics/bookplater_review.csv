@@ -1,0 +1,10 @@
+family,seed,kind,visits,started,visible,eligible,own,other,hidden,complete,unsafe,passed
+balladlarge,1,live,12,10,8,5,0,1,5,0,6,0
+balladlarge,1,input,12,8,6,2,0,0,2,0,0,0
+balladlarge,2,live,12,5,9,2,0,0,1,0,3,0
+balladlarge,2,input,12,0,9,0,0,0,0,0,0,0
+balladlarge,3,live,12,10,8,4,0,0,1,0,6,0
+balladlarge,3,input,12,9,7,2,0,0,1,0,0,0
+briefbase,1,live,12,10,0,0,0,0,0,0,0,0
+briefbase,1,input,12,0,0,0,0,0,0,0,0,0
+briefbase,2,live,12,11,0,0,0,0,0,0,6,0

@@ -89,3 +89,38 @@ foreach ($i in 1,2,3) {
 [MOOR](metrics/books_moor.csv) was compared with a short recent-history bank (SKIFF) and a larger one (HULL). Every fit of all three methods got zero complete pairs at short, middle and long distances. They also completed no six-turn FIRESIDE visit. The [six comparisons](metrics/books_moor_pairs.csv) all failed. Some fits reached the plateau criterion sooner than others. The table explicitly identifies matched stopping points.
 
 [EVEN](metrics/books_even.csv) repeated identical evidence to check whether tiny numerical differences could be mistaken for context use. All CPU checks and all 896 greedy decisions per fit on both devices agreed. On the local GPU, HULL gave 268 / 284 / 294 strict differences despite identical inputs. Largest deviation in a logit was 0.00000954. The numerical tolerance passed and exact repetition on those GPU scores failed. Do not count a preference based on those near ties as a new reasoning result.
+
+## Recovery of the remaining manuscript and pad evaluations
+
+Replayed the missing trials locally from the existing weights. No repeat training. The [twenty-one paired writing records](metrics/manuscript.csv) cover seven earlier approaches across the three seeds with eight prompts per fit. The same eight topics recur. None produced a qualifying long story, a completed long visit or a full visit across requests. These are the earlier manuscript criteria and the earlier simulated application. The later 52M language exams have different histories, scoring and limits.
+
+| Fit | Short stories | Short read | Complete short visits | Longest output in words | Wrong events in manuscript | Held inputs |
+| --- | --- | --- | --- | --- | --- | --- |
+| REBIND | 3 / 2 / 1 | 0 / 0 / 0 | 0 / 0 / 0 | 20 / 14 / 15 | 928 / 1,212 / 1,214 | 0 / 0 / 0 |
+| BINDERY | 7 / 6 / 8 | 8 / 5 / 8 | 3 / 2 / 7 | 3,413 / 3,660 / 3,513 | 137 / 2,292 / 0 | 0 / 1 / 0 |
+
+The [checkpoint comparison](metrics/pageclock_matched.csv) records unequal training stops on all three BINDERY comparisons. Practice changed in more than one stream. The [per-task trials](metrics/pageclock_trials.csv) record wrong-field and held events, including a held input on QUARTZ seed 2. Only QUARTZ seed 3 cleared the retention test. None of six comparisons met the combined improvement test. Word count alone would give a misleading impression here.
+
+These are the thirteen remaining pairs that were requested for recovery. Existing records were left intact. Run on a private root containing the original matching fits. Already completed histories are read from their existing receipts during scoring.
+
+```powershell
+$names = @('dispatchlinkbase3')
+foreach ($seed in 1,2,3) {
+    foreach ($kind in 'slate','quartz','rebind','bindery') {
+        $names += $kind + 'base' + $seed
+    }
+}
+foreach ($name in $names) {
+    $kind = $name.Substring(0,$name.Length-5)
+    $seed = $name.Substring($name.Length-1)
+    if (-not (Test-Path -LiteralPath (Join-Path $h "v2manuscript_$name"))) {
+        python -I -B -u manuscript_trial.py $name
+    }
+    if (-not (Test-Path -LiteralPath (Join-Path $h "v2backpage${kind}basefull$seed"))) {
+        python -I -B -u pageclock_pad.py $kind $seed
+    }
+}
+python -I -B report.py
+```
+
+Across the full [21-fit table](metrics/manuscript.csv), the held-input column sums to five. It records one in DISPATCHLINK seed 1, one each in BINDERY and QUARTZ seed 2, and two in SCRAPBOOK seed 2. These are simulated events. No real input was issued.

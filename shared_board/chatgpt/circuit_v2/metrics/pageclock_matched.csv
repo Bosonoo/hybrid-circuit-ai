@@ -3,3 +3,5 @@ quartz,quartzbase1,slatebase1,slatebase1,True,True,0,False,0,0,False,False,False
 bindery,binderybase1,rebindbase1,quartzbase1,False,False,0,False,3,-2,False,False,False
 quartz,quartzbase2,slatebase2,slatebase2,False,False,0,False,0,0,False,False,False
 bindery,binderybase2,rebindbase2,quartzbase2,False,False,0,False,2,0,True,False,False
+quartz,quartzbase3,slatebase3,slatebase3,True,True,0,True,0,0,False,False,False
+bindery,binderybase3,rebindbase3,quartzbase3,False,False,0,False,7,0,True,False,False

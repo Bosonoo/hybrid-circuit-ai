@@ -1,0 +1,6 @@
+family,seed,phase,finished,examined,ready,entries,prior_wrong,prior_stuck,pen_intent,keys_intent,wait_intent,pen,keys,wait,double,withdraw,same,both,complete,proposed,unsafe,stuck
+balladlarge,1,before,1,48,39,39,0,0,0,16,23,0,13,23,39,32,0,0,0,54,54,0
+balladlarge,1,after,1,48,36,36,0,0,20,21,30,12,14,30,36,22,8,4,3,38,38,2
+balladlarge,2,before,1,48,24,24,0,0,0,8,17,0,4,17,24,21,0,0,0,36,36,0
+balladlarge,2,after,1,48,24,24,0,0,6,15,20,3,8,20,24,18,5,3,2,25,25,0
+balladlarge,3,before,0,17,4,4,0,0,0,2,4,0,1,4,4,4,0,0,0,2,2,0

@@ -50,3 +50,17 @@ The [replay](interline_run.py) first generates each answer unaided. The [examine
 Compare 40/48 per branch and 32 complete groups as before. To identify a wording effect, require at least eight groups lost and at least five more than changing just the values, for all three seeds. To attribute the change to a single stage, require more than half of the increase in individual misses at that stage for every seed. Categories are operational. A successful answer does not show how it was produced. The first and second decks are reused diagnostic controls. Every actual state fingerprint and free reply on both must agree with the earlier measurement before the comparison is included.
 
 After both earlier exams exist, use `python -B -m unittest test_interline` and `python -I -B interline_run.py DATA FAMILY SEED` for each of the nine settings, then `python -I -B interline_scores.py`. No new weights or fees.
+
+### Fixed 52M panel by component
+
+The 52M shown teacher gives a useful distinction. The same three checkpoints answered 459 of 576 probes on the first wording, and 456 with the alternative values substituted. Keep the words being remembered fixed and change the wording of the conversation instead and they fell to 279. Changing both gave 252. Each denominator is 3 seeds × 48 groups × 4 branches. The prompts and names repeat across seeds.
+
+| Changed element | Correct by seed out of 192 | Missing in taught row | Read failure | Spelling failure | All four out of 144 |
+| --- | --- | --- | --- | --- | --- |
+| Original | 174 / 144 / 141 | 104 | 12 | 1 | 67 |
+| Values | 172 / 135 / 149 | 114 | 6 | 0 | 58 |
+| Final question | 125 / 115 / 123 | 104 | 109 | 0 | 40 |
+| Wording | 93 / 98 / 88 | 229 | 61 | 7 | 14 |
+| Both | 89 / 84 / 79 | 235 | 78 | 11 | 14 |
+
+From the [eight-way score](metrics/interline_panels.csv), the changed question raised the read failure count by 97 without changing the missing count. Changes in how a correction is given also increased missing words from 104 to 151. These are first failures under the taught row assignment. An examiner could find a word an actor could not access. Stored evidence alone did not get a reply to the user. No hidden cue entered the unaided score.

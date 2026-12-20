@@ -300,3 +300,25 @@ Nine V2 orders closed. The one active FRESHINK worker accounts for USD 1.547 of 
 The tenth rental received the release request at 10:07:29 UTC. After an ambiguous provider response its absence was independently confirmed at 10:07:54. Total monitored interval 13,989.4 seconds including setup, data, staging and shutdown. USD 1.752 posted, including transfer at the time of checking. The 10:08:30 statement total for all ten was **USD 24.203**. Allow another USD 1.005 across all ten for possible adjustments. Zero active, no changes to two unrelated exited resources.
 
 ORCHARD rechecked the statement and obtained one 4090, 32 GB disk included, at USD .435556/hour on 20 December. Contract start just before 10:10 UTC. Setup took about 41 seconds. Transfer quoted .013021/GB either way, allow 12 GB. Hard guard aims to end before 7.5 hours, early termination on cost, supervision, timing, integrity or progress failure. Buffered forecast USD 4.279, internal stop USD 5. Includes both rehearsal and the reference proof. Costs below the USD 50 internal guard including outstanding liability and full advertised contract. Record final statement separately. Assessment and source scans local. No paid evaluation or concurrent experimental renter.
+
+## ORCHARD interruption and recommencement
+
+Through 11:04:23 UTC on 20 December the eleventh V2 lease showed USD 0.411 including charges posted so far, bringing total V2 rental charges to USD 24.619. The preceding ten were closed. The single active lease was the same one, with the same guard. No new purchase. Remaining conservative allowance for this lease plus delayed charges across the ledger was USD 4.868 at that check. Charging continues during preparation, fit, verification, transfer and idle intervals. The first interrupted fit and its replacement are included in that clock. The final amount must come from a subsequent statement.
+
+Both larger seed-one, one-read arms completed a private 110-update calibration and a restart at 100 followed through 10,240, and their transferred weights were checked. The failed first execution stopped after logging update 320 and before the first periodic save. Its first seven receipts matched the replacement excluding timing. The local paper actuator, frozen reading probes, earlier manuscript recovery, and local notebook revision add no rental cost.
+
+## ORCHARD in progress • 20 December
+
+At 11:51:38 UTC, USD 0.766 was posted on the one active project lease. Together with ten closed leases this is USD 24.974. Conservative allowance for remaining liability and lag across the ledger was USD 4.513. Costs include the earlier interruption. Local handwriting, menu, occlusion and wording tests use existing hardware. They add no rental charge. These are interim figures.
+
+### 20 December, 12:06:27 UTC • active eleventh lease
+
+Billing showed USD 25.081 for V2, of which 0.873 was the open lease. The remaining conservative allowance for that lease and unsettled charges on earlier work was USD 4.406. Count the repeated pre-crash work here. No extra rental. The seed two one-read rival trainer stopped with exit status 139 after logging update 768 and succeeded from update 100. The bill includes disk and transfers as posted. This is an interim figure.
+
+### 20 December, 12:39:15 UTC • eleventh lease still active
+
+Posted costs are USD 25.332, including USD 1.124 for ORCHARD on the active machine and USD 24.208 for ten earlier rentals. The conservative estimate for remaining liability and late charges is USD 4.155. Local HINGE preparation, compatibility checks and response evaluation have no additional rental, disk or network charge. No second worker was acquired.
+
+### 20 December, 13:00:48 UTC • statement check
+
+USD 25.490 total, of which USD 1.282 is on the one active worker. USD 3.997 covers estimated remaining liability and posting lag. STATIONERY and its optional in-memory comparison are local. LIFTOFF reuses applied signals locally. There is no separately billed evaluation worker.

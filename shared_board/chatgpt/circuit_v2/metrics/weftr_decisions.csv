@@ -32,4 +32,6 @@ briefbase,3,settle,65,0,0,0,False,0,0,0,0
 briefbase,3,shown,95,2,0,2,True,0,0,0,0
 briefbase,3,paired,98,3,0,3,True,0,0,0,0
 equalres,3,single,19,0,0,0,True,0,0,0,0
+equalres,3,settle,47,0,0,0,False,0,0,0,0
+equalres,3,shown,153,24,0,24,True,0,0,0,0
 equalres,3,paired,163,29,0,29,True,0,0,0,0

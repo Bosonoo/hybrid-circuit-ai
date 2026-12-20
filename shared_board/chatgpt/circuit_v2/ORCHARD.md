@@ -73,3 +73,21 @@ foreach ($i in 1,2,3) {
 ```
 
 The [exam](orchard_run.py) can run `other`, `text` and `extra` separately. Model output, sources and raw tapes stay private. The public tables may report partial receipts while a fit or source search is outstanding. No operating system, physical keyboard, independent planner or live chat is involved.
+
+## Interrupted attempt
+
+The first seed-one one-read plain run stopped with a nonzero exit and no diagnostic traceback. The available memory counters recorded no kill. Preserve uncertainty about the cause. It logged the initial state at 100, measurements through 320 and a verified restart. The remote supervisor then kept the trainer separate from its transport and checked an exit receipt. The same fit restarted from the original verified update 100 and reached 10,240. All seven events agreed after excluding intervals, throughput and elapsed time. The [seven original events](metrics/orchard_interrupted.csv) are a failed execution receipt, not another fit. See [verification](orchard_stop_scores.py). The comparison and working settings remain unchanged.
+
+## What happens after the word OK?
+
+The [added diagnostic](orchard_echo_scores.py) is descriptive. It follows inspection of two early outputs and leaves the tests unchanged. Among 12 new long requests for each of the three original one-read larger seeds, all 36 visits acknowledged both a real and an imagined change. Zero got the object right on both paths. On the older wording the same measurement is 10, 8 and 8 of 12. Both the cases and the wording changed. This comparison by itself cannot identify the cause.
+
+On seed one after the changed course without a rival penalty, the corresponding figures on the original and added cases are 7 and 0. On the added set one draft repeated the requested name ten times consecutively. Six of six original pairs and two of six added pairs contained their respective objects and excluded their alternatives. Those facts cannot certify a coherent story. The [panel table](metrics/orchard_echo_panels.csv) counts different answers after the same saved state, adjacent name runs, common three-word runs and identical drafts within a pair. A recurring capitalised word away from sentence starts can belong to another character or be a common word. See the [separate logging decision](LEDGER.md). All this is after generation.
+
+After all three source checks for a seed, use `& $py -I -B orchard_reader.py $h orchard_first --seeds 1` for that seed. With all source checks use `& $py -I -B orchard_reader.py $h orchard_comparison`. The [local reader](orchard_reader.py) validates private evidence and writes a self-contained [reading view](orchard_reader.html) under `private_readings` in the private data area. It never opens a live screen. The generated files contain model output and can contain phrases from its source texts. Keep them out of Git. On long tasks the reader requires the strict joint threshold on the two associated courses. Other controls use fresh states. The public template contains no answers.
+
+### Second interrupted fit
+
+On seed two, the large one-read rival trainer exited with status 139 after the last logged update at 768. The machine reported a segmentation fault. The underlying cause is unresolved. Preserve all 14 records with the status, including the exact restart proof and raw log digest. The fresh process started again from the same calibrated update 100 and reached 10,240 at 12:06 UTC on 20 December. All 14 earlier records matched when timing was stripped. These are repeats within a single training stream. They buy no extra vote. See [receipt and loss comparison](metrics/orchard_stops.csv) and [checks](orchard_restarts_scores.py).
+
+`& $py -I -B orchard_restarts_scores.py`

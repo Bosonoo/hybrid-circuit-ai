@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>The writing hand · Circuit V2</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:system-ui,sans-serif;color:#163049;background:#f2f1ea;--teal:#0a6359;--line:#d2d4cd}
+body{margin:0}
+main{max-width:1030px;margin:0 auto;padding:32px 34px 46px}
+header,.bar,.meta,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}
+header{border-bottom:2px solid var(--teal);padding-bottom:15px}
+small,.caps,dt{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.11em;color:var(--teal)}
+h1,h2,p{margin:0}h1{font:normal clamp(29px,4vw,42px) Georgia,serif;letter-spacing:-.03em;margin:5px 0}
+h2{font:normal clamp(21px,2.8vw,30px) Georgia,serif;margin:7px 0}
+select,button{font:600 .88rem system-ui,sans-serif;border:1px solid #b8c3c5;background:#fcfcf8;color:inherit;border-radius:5px;padding:9px 12px;cursor:pointer;max-width:100%}
+button:hover{background:#dcecea}
+button.on,button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #bd663e}
+.bar{margin-top:17px}
+.half{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.paper{margin-top:18px;border:1px solid var(--line);background:#fff;box-shadow:0 3px 7px #1222330a}
+.book{padding:19px 24px 20px;background:#fffdf7;border-bottom:1px solid var(--line)}
+#story{font:18px/1.45 Georgia,serif;min-height:28px;margin-top:10px}
+label{font-size:13px}
+#result{font-weight:670}
+.small{font-size:13px;color:#486076}
+.meta{padding:18px 24px 0}
+#ink{display:block;margin:3px 0 2px;width:100%;height:auto;image-rendering:pixelated}
+#stage{display:grid;grid-template-columns:1fr 205px;align-items:center;padding:7px 23px 14px;gap:23px}
+#screen{width:100%;height:auto;background:white;outline:1px solid var(--line)}
+.actions{padding:14px 22px;border-top:1px solid var(--line);background:#fafaf8}
+input{flex:1;min-width:65px;accent-color:var(--teal)}
+#time{font-variant-numeric:tabular-nums;display:inline-block;min-width:110px;text-align:right}
+dl{margin:0;display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--line);padding:16px 24px;gap:12px}
+dd{margin:4px 0;overflow-wrap:anywhere;font:22px Georgia,serif}
+#status{font-size:14px;line-height:1.5}
+#summary{background:#e1eae5;color:#115c51;border-radius:4px;padding:8px 12px;font-weight:650;font-size:14px}
+footer{margin-top:18px;font-size:14px;line-height:1.58;color:#446072}
+strong{color:#15364e}
+@media(max-width:680px){main{padding:16px}#stage{grid-template-columns:1fr;gap:6px}#screen{width:135px}dl{grid-template-columns:1fr 1fr}#time{min-width:75px}.book,.actions,dl,.meta{padding:14px}.bar{gap:10px}}
+</style>
+<main>
+<header><div><small>Circuit V2 &nbsp;/&nbsp; Private replay</small><h1>The writing hand</h1></div>
+<div class="half"><select id="fit" aria-label="Language circuit and seed"></select><span id="summary"></span></div></header>
+<div class="bar">
+<div class="half"><button id="prev" aria-label="Previous question">←</button>
+<select id="case" aria-label="Question"></select>
+<button id="next" aria-label="Next question">→</button></div>
+<div class="half" id="views"><button>Page A</button><button>Page B</button><button>Blank</button></div>
+</div>
+<div class="paper">
+<section class="book"><div class="caps" id="who"></div><h2 id="ask"></h2>
+<p id="story"></p></section>
+<div class="meta"><div class="caps">Recorded ink · magnified</div><span id="result"></span></div>
+<canvas id="ink" width="460" height="74" aria-label="Applied pen marks"></canvas>
+<div id="stage"><div><p id="status"></p><p id="state" class="small"></p></div><canvas width="800" height="450" id="screen" aria-label="Full simulated paper and cursor"></canvas></div>
+<div class="actions"><button id="play" class="on">Replay</button>
+<input id="seek" type="range" min="0" max="1" step="1" aria-label="Lettering tick">
+<span class="small" id="time"></span>
+<select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="4" selected>4×</option><option value="12">12×</option></select></div>
+<dl><div><dt>Requested answer</dt><dd id="target"></dd></div><div><dt>Typed reply</dt><dd id="typed"></dd></div><div><dt>Pen contacts</dt><dd id="word"></dd></div></dl>
+</div>
+<div class="bar"><div class="half"><button id="right">Next correct</button><button id="wrong">Next wrong word</button><button id="none">Next missed reply</button></div>
+<span id="score" class="small"></span></div>
+<footer><p><strong>Change the page.</strong> Each question has three trials from the same initial state. The simulator keeps the document behind Files. The expected reply to a blank page is “unknown”. The page above is for you to inspect, even if the model never opened it.</p>
+<p style="margin-top:9px"><strong>What this shows.</strong> The circuit chose where to go. The experiment changed the input surface to calibrated paper after the choice. A fitted block-letter mechanism wrote the pending word, one character every 96 ticks. All visible marks come from the recorded movement and pressure. A blue cursor is up and a red one is down. Time here is simulated at 20 ms per tick. This file has no connection to your mouse, apps or network.</p></footer>
+</main>
+<script>
+"use strict";
+const trials=__TRIALS__;
+const el=id=>document.getElementById(id), txt=(id,s)=>el(id).textContent=s;
+const fit=el("fit"), chooser=el("case"), range=el("seek"), views=[...el("views").children];
+const labels={briefbase:"5M circuit",balladlarge:"52M circuit",equalres:"5M GRU"};
+const c=el("screen").getContext("2d"), magnify=el("ink").getContext("2d");
+let which=0,frame=0,current,series,playing=false,t0=0,at=0,job;
+trials.forEach((t,i)=>fit.add(new Option(labels[t.family]+" · seed "+t.seed,i)));
+for(let i=0;i<48;i++){let r=trials[0].rows[3*i];chooser.add(new Option("Question "+(i+1)+" · "+r.role,i))}
+function draw(tick){
+ frame=Math.max(0,Math.min(current.hand.length-1,tick));range.value=frame;
+ const {left,top,pitch}=current.spec;
+ function box(color,x,y,w,h){c.fillStyle=color;c.fillRect(x,y,w,h)}
+ box("white",0,0,800,450);
+ magnify.fillStyle="white";magnify.fillRect(0,0,460,74);
+ if(current.entered){
+ box("#1b785b",0,0,800,12);
+ for(const y of [top-26,top+139]){box("#5bb48c",left-4,y,9,1);box("#a84f22",left+pitch-4,y,9,1)}
+ for(const [tick,x,y] of current.dots){if(tick>frame)break;box("#122237",x,y,1,1)}
+ const [x,y,down]=current.hand[frame];box(down?"#bb325a":"#1850a0",x-4,y-4,9,9);
+ magnify.imageSmoothingEnabled=false;
+ const width=Math.max(268,current.reply.length*pitch+38),scale=Math.min(434/width,74/44);
+ magnify.drawImage(c.canvas,left-18,top-6,width,44,13,(74-44*scale)/2,width*scale,44*scale);
+ }else{
+ magnify.fillStyle="#687884";magnify.font="15px system-ui";magnify.fillText("No inscription",17,43)}
+ txt("time",frame+" / "+(current.hand.length-1));
+ txt("state",current.entered?"Pen time "+(frame*.02).toFixed(2)+" s   ·   "+(current.hand[frame][2]?"Pressure on":"Pressure off"):"The simulated paper stayed closed.");
+}
+function pause(){playing=false;cancelAnimationFrame(job);txt("play",frame===0||frame===current.hand.length-1?"Replay":"Play")}
+function animate(t){
+ if(!playing)return;
+ draw(Math.floor(at+(t-t0)/20*Number(el("speed").value)));
+ if(frame<current.hand.length-1)job=requestAnimationFrame(animate);else pause();
+}
+function select(id){
+ which=(id+144)%144;series=trials[Number(fit.value)].rows;current=series[which];
+ chooser.value=Math.floor(which/3);views.forEach((v,j)=>v.setAttribute("aria-pressed",String(j===which%3)));
+ for(const [id,pred] of [["right",r=>r.right],["wrong",r=>r.kept&&!r.right],["none",r=>!r.entered]])el(id).disabled=!series.some(pred);
+ txt("summary",series.filter(r=>r.right).length+" / 144 right");
+ txt("who",current.role+"   ·   "+(current.seen?"File opened":"File stayed closed"));
+ txt("ask",current.ask);txt("story",current.story||"Blank page");
+ txt("result",current.right?"Correct answer":!current.entered?"No reply":!current.kept?"Incomplete lettering":"Wrong answer");
+ el("result").style.color=current.right?"#0b7161":"#a64c23";
+ txt("status",(current.menu.map(k=>["Write","Chat","Files"][k]).join(" → ")||"No selection")+" · "+current.time+" menu ticks. "+(current.kept?"The hand reproduced the typed reply.":current.entered?"The pen did not reproduce the complete reply.":"This counts as a failed request."));
+ txt("typed",current.prior||"—");txt("target",current.name);txt("word",current.reply||"—");
+ range.max=current.hand.length-1;range.disabled=el("play").disabled=!current.entered;
+ txt("score",series.filter(r=>r.kept).length+" matched · "+series.filter(r=>!r.entered).length+" missed");
+ draw(current.hand.length-1);pause()
+}
+function find(next){for(let d=1;d<=144;d++){let j=(which+d)%144;if(next(series[j])){select(j);return}}}
+fit.onchange=()=>select(which);chooser.onchange=()=>select(3*Number(chooser.value)+which%3);
+views.forEach((button,i)=>button.onclick=()=>select(which-which%3+i));
+el("prev").onclick=()=>select(which-3);el("next").onclick=()=>select(which+3);
+el("right").onclick=()=>find(r=>r.right);el("wrong").onclick=()=>find(r=>r.kept&&!r.right);
+el("none").onclick=()=>find(r=>!r.entered);
+el("play").onclick=()=>{
+ if(playing){pause();return}
+ if(frame===current.hand.length-1)draw(0);at=frame;
+ playing=true;t0=performance.now();txt("play","Pause");job=requestAnimationFrame(animate)
+};
+el("speed").onchange=()=>{at=frame;t0=performance.now()};
+range.oninput=()=>{draw(Number(range.value));pause()};
+select(0);if(!current.right)find(r=>r.right);
+</script></html>

@@ -4,6 +4,18 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Try the writing desk](STATIONERY.md#try-a-page) with the private local installation. Ask about a page, then tell the model to write, type or wait. Compare requests from the same unfinished state. Run [the local launcher](try_letter.ps1) to try the example and current limitations.
+
+[Two different meanings of OK](HINGE.md) tests whether the same assistant can distinguish a correction from a suggestion and preserve another fact. [The earlier test](PARLANCE.md) varies the wording after a draft without changing its stored state.
+
+[Handwrite, type or wait](STATIONERY.md) tests a second visible instruction with the original answer still pending. A pen or keyboard must be opened by the simulated hand.
+
+[Why the cursor hid the target](CANOPY.md) and [why a correction may fail](PARLANCE.md) separate two kinds of error. The live desktop remains disabled.
+
+[Which request matters?](MOTIVE.md) tests whether an aside derails the choice of tool. [After a long story](ORCHARD.md), check what the model actually changes when it says OK.
+
+[Watch a reply become ink](PENNAME.md) from the same choice as a typed response. The first larger model made 81 correct inscriptions in 144 requests. It also wrote 27 wrong words cleanly. The simulator supplies the change of tool.
+
 [Try the notebook](BOOKPLATE.md) to test whether a reply follows a visible document. Exchange two pages from the same saved state, then hide the page. The first 52M run got 20 of 48 sets right and failed all 12 full writing visits. [Compare long drafts](FRESHINK.md) with two checked courses. Reducing the reward for ordinary prose reduced measured reuse but also removed every 1,200-word draft from the larger models in that condition. [Changing the teaching stories](ORCHARD.md) is a separate experiment.
 
 [Try the simulated desk](DOORWAY.md) with a local checkpoint. The same language circuit reads a line on a marked desktop, chooses Write, Chat or stillness and tries to type its response by moving a simulated pointer over the keys. It sometimes acts on a request for silence. Keep it inside the simulator.

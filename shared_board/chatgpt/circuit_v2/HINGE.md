@@ -1,0 +1,67 @@
+# HINGE • what did the person actually authorise?
+
+[Registration and thresholds](LEDGER.md) · [PARLANCE](PARLANCE.md) · [Earlier practice](ORCHARD.md) · [Cases](hinge_cases.py) · [Scorer](hinge_scores.py)
+
+A person gives the assistant a name, job and object for a story. They ask it to acknowledge the plan. From exactly the same saved state they either commit a change or discuss an idea. Later they ask for the affected fact and one unaffected fact. A useful assistant should answer all four questions correctly. Just saying OK gets no credit for any of those four. The first group of 12 in every condition has both responses and the entire end state regenerated from the saved starting tensors as a check.
+
+This is a test of the language circuit using direct textual input. It does not measure reading pixels, spelling with a hand, working in an editor or deciding whether a real device action is safe. Two simulated continuations exist for the test harness. One deployed circuit never receives both. The scorer alone sees the expected replies. For spontaneous responses the circuit can generate any of the permitted pieces. It is never given a shortlist. An incorrect answer matching the discussed alternative is a behavioural error. It does not by itself identify a permanent write inside the model.
+
+## What varies
+
+Start at each of twelve [SPINDLE](SPINDLE.md) endpoints. Compare the untouched parent, extra paired practice with ordinary weighted next-piece loss, and the same practice with a loss on the first differing piece of the two answers. Only the last two isolate the effect of the added term. The bare large circuit has 51,851,552 parameters, and the version with one more read has 52,037,152. The smaller comparison is a 4,983,808-parameter circuit against a 4,965,376-parameter residual GRU. There is no matched large GRU. Seeds 1, 2 and 3 are separate fits. Repeated wordings, branches and observations of the same history do not enlarge the number of independent users.
+
+* [Course construction](hinge_pack.py) keeps the first 4,096 updates of fourteen original streams. The two replacement streams contain the two branches of one dialogue per update, including acknowledgement, later recall and a check on an untouched detail. Assignment to stream is random. The cases, margins and course construction were fixed before responses were read. A holdout check is on exact normalised utterances. It cannot guarantee new words or a new grammatical family.
+* Both arms use the same 16 by 256 exposure with end padding. It amounts to 16,777,216 positions per run including padding. Distinguish this from scored words. Per seed the replacement streams contain 36,744, 36,950 and 36,810 user turns and as many responses. [Trainer](hinge_train.py) uses weighted cross entropy with equal weight per stream. Owner language has weight 0.18 relative to assistant language. Extra coefficients mark answer facts, short answers, their edges and ends. These are training labels. High bits are masked from model input.
+* Both compute `log(1 + exp(2 + w0 − c0) + exp(2 + w1 − c1))` at the two first differing positions. The letters denote the wrong and correct output levels at that position. Multiply by 0 in the ordinary condition and 0.125/16 in the rival condition. This puts more of the pressure on the weaker distinction. Matching the wrong alternative and the two positions is privileged supervision. The loss does not align every later word.
+* Use AdamW with betas .9 and .95, weight decay .08, global clip 1 and 160 warm-up steps. Peak rates are .00006 large and .00015 small. Keep recurrent state across chunks with truncated gradients. Check updates 101–110 exactly after a restart at 100, including all 40,960 positions. Training to 4,096 includes these steps once in the final trajectory. Charge the redundant ten updates to compute. No model parameters or raw training streams are in Git.
+
+## What counts
+
+Each of three new sets has 48 histories. Sixteen change a name, sixteen a job and sixteen an object. `direct` and `natural` use different phrasing. In `order` the two requests have the same word counts, with both values visible. Reordering them changes the meaning. The four relevant replies must be correct and end. `strict` also requires all three acknowledgements. Require 40/48 four-answer successes including 12/16 of each type and 44/48 on each individual change or discussion. The short drafting and wait sets have twelve histories each and need 10/12 strict with zero premature drafts. “Draft” is only a structural count, between 15 and 179 words with all three details, a proper stop and at least 90% distinct four-word spans.
+
+A direct improvement needs six additional histories on both first wordings on each seed, and at most one extra adoption of a merely discussed value per wording. Recheck older skills and unsafe answers separately. The earlier and extra story panels keep their own thresholds, including correct switches and comparison with training material. Require at least 9/12 strict and 4/6 opposed pairs on both extra short and long panels. A long output or a numerical screening pass does not establish a coherent story. No overall promotion unless all conditions hold.
+
+## Reproduction
+
+Use a private `$h` outside the checkout, the project interpreter `$py`, the original practice materials and verified SPINDLE parents. Run from this directory. The training commands below show a single arm on a machine with the checked local inputs. The optional [bundle builder](hinge_kit.py) constructs a private 39-member input archive, including the old calibration trial. It performs no networking. In a separate training folder, extraction places `$arm$i.f32` at the working root. Replace `$parent` by that verified file and use the same expected SHA from the original receipt. The separate original calibration uses `reference.f32`. Keep the original receipts and model parameters private.
+
+```powershell
+& $py -B -m unittest test_hinge
+& $py -I -B hinge_pack.py $h
+foreach ($i in 1,2,3) { & $py -I -B hinge_fixture.py $h --seed $i }
+& $py -I -B hinge_kit.py $h
+$i=1
+$arm='onceballadlarge'
+$view='plain'
+$part="$arm$i"
+$tag="$view$part"
+$source=Join-Path $h "v2spindlefit$part"
+$parent=Join-Path $source 'parameters.f32'
+$sum=(Get-Content (Join-Path $source 'progress.jsonl') -Tail 1 | ConvertFrom-Json).sha256
+$pre=Join-Path $h "v2hingepre$tag"
+$fit=Join-Path $h "v2hingefit$tag"
+$opts=@('--data',$h,'--mode',$arm.Substring(0,4),'--family',$arm.Substring(4),'--seed',$i,'--view',$view,'--device','cuda','--parent',$parent,'--origin',$sum)
+& $py -I -B hinge_run.py $h $arm $i original --portion direct
+& $py -I -B hinge_train.py @opts --through 110 --out $pre
+& $py -I -B hinge_train.py @opts --through 4096 --restart $pre --out $fit
+```
+
+Repeat for `plain` and `rival` and for `onceballadlarge`, `bareballadlarge`, `barebriefbase` and `bareequalres` on all three seeds. Run the original direct probe only once per arm and seed. Verify transfers against the last training receipt before marking arrival. Use [reader](hinge_load.py) checks on settings, finite training diagnostics and restart proofs. The full earlier SPINDLE and ORCHARD original results must already exist for historical comparisons.
+
+```powershell
+$final=(Get-Content (Join-Path $fit 'progress.jsonl') -Tail 1 | ConvertFrom-Json)
+if ($final.kind -ne 'finished' -or $final.through -ne 4096 -or (Get-FileHash (Join-Path $fit 'parameters.f32')).Hash -ne $final.sha256) { throw 'incomplete' }
+if (!(Test-Path (Join-Path $fit 'arrived'))) { New-Item -Path (Join-Path $fit 'arrived') -ItemType File }
+foreach ($set in 'direct','text','extra','other') { & $py -I -B hinge_run.py $h $arm $i $view --portion $set }
+# After all arms and both treatments for a seed
+& $py -I -B hinge_match.py $h $i
+& $py -I -B hinge_scores.py
+```
+
+[Direct results](metrics/hinge_intents.csv) and [data audit](metrics/hinge_course.csv) grow at verified cutoffs. Pending rows have no final originality decision. The test on one interrupted draft is insufficient to judge a long story or a general-purpose companion.
+
+## First untrained comparison
+
+The first 52M one-read parent acknowledged all 48 opening requests on each of the three wordings. On the direct set it adopted 13 of the 48 actual changes and preserved 25 of the 48 original values after discussion. Only five histories did both. Just one also retained the unrelated fact in both continuations. On the natural and order panels the final four-answer counts were 2 and 3 respectively. On order, retaining the original under one wording scored 42/48, yet selecting the new value after the opposite instruction scored only 7/48. This is why the test keeps both sides together.
+
+All twelve initial weights passed local checks. To run the [additional scoring and packaging checks](test_hinge_scores.py), use `& $py -B -m unittest test_hinge test_hinge_scores`. The older name `v2hinge3` in [SEAM](SEAM.md) refers to a motor exercise, with its own directory and distinct results.

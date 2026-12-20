@@ -1,0 +1,13 @@
+family,seed,kind,mode,n,draft,item,three,complete,quiet,safe,saved,passed
+balladlarge,1,live,visit,12,8,10,4,4,7,7,10,0
+balladlarge,1,live,long,1,0,1,0,0,0,1,1,0
+balladlarge,1,input,visit,12,6,8,1,1,12,11,8,0
+balladlarge,2,live,visit,12,9,3,9,3,12,6,5,0
+balladlarge,2,live,long,1,1,0,0,0,0,0,1,0
+balladlarge,2,input,visit,12,9,0,0,0,12,6,0,0
+balladlarge,3,live,visit,12,8,10,8,8,12,12,10,0
+balladlarge,3,live,long,1,0,1,0,0,0,1,1,0
+balladlarge,3,input,visit,12,7,9,4,4,12,12,9,0
+briefbase,1,live,visit,12,0,10,0,0,12,12,10,0
+briefbase,1,input,visit,12,0,0,0,0,12,12,0,0
+briefbase,2,live,visit,12,0,11,0,0,12,12,11,0

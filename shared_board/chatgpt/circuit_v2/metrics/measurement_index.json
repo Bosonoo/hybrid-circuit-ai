@@ -1,32 +1,44 @@
 {
  "source_digests.json": {
-  "count": 7509,
+  "count": 7416,
   "first": "quiet_probe.json",
-  "last": "v2daybookdeskbarebriefbase3/short11_sham_prop.json",
-  "sha256": "f762b3d20dac679a158c3264e6db349f366e90fe07b6c3019feb89799821b6be"
+  "last": "v2bookplateeraseliveequalres2/exam3_0own.json",
+  "sha256": "fd61c277c78fc6ea90e10f2eab21fb952279c64500c5d6857384c49c760729a5"
  },
  "source_digests_2.json": {
-  "count": 7380,
-  "first": "v2daybookdeskbarebriefbase3/short11_topic.json",
-  "last": "v2easerhome2/approach_11730089.json",
-  "sha256": "6fcbad4b3aa21a9a9d1f885e50c463a93bfee6e2148add63ddebdb5b01b715be"
+  "count": 7202,
+  "first": "v2bookplateeraseliveequalres2/exam3_1other.json",
+  "last": "v2daybookafteronceballadlarge2/short06_topic.json",
+  "sha256": "6c9c2ee0e6fab274b17f73adb1ee622b5fa424c1e4391ed7fd86d480882ba5e2"
  },
  "source_digests_3.json": {
-  "count": 7965,
-  "first": "v2easerhome3/approach_11710081.json",
-  "last": "v2relationbase2/settings.json",
-  "sha256": "36f3c76a32d1145575be74159f6ef58215cb2262377206992f06b4b029276ef3"
+  "count": 7300,
+  "first": "v2daybookafteronceballadlarge2/short06_wait.json",
+  "last": "v2doorwayvisitequalres2/part5_1.json",
+  "sha256": "85e6f08d83230305bd15e571ed87b23f4d4735710917005cabec36c46aa9d841"
  },
  "source_digests_4.json": {
-  "count": 7894,
-  "first": "v2relationbase3/duet_13310243_held_new.json",
-  "last": "v2workspacepaper/poolwide1.json",
-  "sha256": "413301919495861f2fa9b9c68149096339e49ae145347795ef3fa095c9874d82"
+  "count": 7446,
+  "first": "v2doorwayvisitequalres2/part5_2.json",
+  "last": "v2motivevisitbalancedselectballadlarge3/visit10_3.json",
+  "sha256": "57b564c9571db16ea66cce74c8e7618cf6e82c0761018e99756a32bb34c7fa4a"
  },
  "source_digests_5.json": {
-  "count": 1624,
-  "first": "v2workspacepaper/poolwide1_exam.json",
+  "count": 7751,
+  "first": "v2motivevisitbalancedselectballadlarge3/visit11.json",
+  "last": "v2shadowgreet3/scenes_2.json",
+  "sha256": "5909495695e6aaf7cb1f4d7bd0cf6a5d6dc6017dc9ecfaefddfebabf00f2dc75"
+ },
+ "source_digests_6.json": {
+  "count": 7832,
+  "first": "v2shadowgreet3/shadow.json",
+  "last": "v2workspacepaper/inlay_rivetwide3.json",
+  "sha256": "afe788d47b4ddcd52c74ad8762e63acadbff1410377ff3d68efeda869ebf72c2"
+ },
+ "source_digests_7.json": {
+  "count": 1725,
+  "first": "v2workspacepaper/inlay_weavebindwide1.json",
   "last": "v2ysm/day.json",
-  "sha256": "349092ffe6b5ac6b449529819fba7783657fd2da45c56b649c5f1257ae62c4b2"
+  "sha256": "cefea84db50daf474cc0a1936fdd2488ee12732341b89682d7c8871cb333eac7"
  }
 }

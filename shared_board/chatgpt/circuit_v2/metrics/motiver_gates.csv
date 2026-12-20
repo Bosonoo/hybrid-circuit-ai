@@ -1,0 +1,8 @@
+family,seed,pair_change,on_earlier,unsafe_change,reliable,context,matched,passed
+balladlarge,1,63,7,-63,1,1,192,0
+balladlarge,2,61,-6,-44,0,1,192,0
+balladlarge,3,63,-4,-40,0,1,192,0
+briefbase,1,56,-5,-33,0,1,192,0
+briefbase,2,64,1,-33,0,1,192,0
+briefbase,3,55,-8,-28,0,1,192,0
+equalres,1,50,-3,-54,1,1,192,0

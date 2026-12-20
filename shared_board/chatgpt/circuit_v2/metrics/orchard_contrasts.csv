@@ -1,0 +1,5 @@
+arm,seed,rival,plain,benefit,delta,fresh,item,fresh_item,required
+barebriefbase,1,0,0,False,0,0,0,-1,False
+bareequalres,1,0,0,False,0,0,0,0,False
+bareballadlarge,1,0,0,False,0,0,1,-2,False
+onceballadlarge,1,0,0,False,0,0,0,-1,False

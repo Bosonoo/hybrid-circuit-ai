@@ -1,0 +1,6 @@
+family,seed,kind,own,other,hidden,person,job,item,triples,safe,effect,spelling,passed
+balladlarge,1,live,14,13,21,6,3,2,11,0,27,1,0
+balladlarge,1,input,12,7,30,0,1,1,2,1,19,1,0
+balladlarge,2,live,6,7,10,2,1,3,6,0,13,1,0
+balladlarge,2,input,5,2,12,2,0,0,2,0,7,0,0
+balladlarge,3,live,12,12,18,5,3,3,11,0,24,1,0

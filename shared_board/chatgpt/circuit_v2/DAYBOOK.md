@@ -74,3 +74,18 @@ For the first seed the [overlap check](daybook_match.py) verified the private dr
 | Small GRU | 613/727 | 502/662 | 62 | 0 |
 
 These results reject original writing on this definition. There is substantial reuse even in the two pieces over 1,200 words. Producing a requested number of keystrokes and recombining familiar lines are weaker tests. Other language courses might add matches. Private draft text stays off the public branch.
+
+## Six large fits on the visible keyboard
+
+The two 52M variants across three seeds together produced 864 clean short-panel turns out of 864. This is 72 visits with 12 scored turns per visit. All six met the delivery line. No fit reached the threshold of nine story visits out of twelve. Story and follow-up visits for bare were 2/7/5 and for one read 4/5/6 per seed. Whole visits including the three controls were 2/6/2 and 4/4/3. The pooled counts are 29 story visits, 21 whole visits and 72/72 each on job and object. These six fits reused the same set of prompts. The direct examination after training gave the same counts. The direct examination before the course gave zero complete visits.
+
+The six long physical tests use just the first prompt. Bare drafts contained 1,309 / 1,304 / 2,409 words and the one-read drafts 1,292 / 1,292 / 1,262. Three failed first on draft content, three on the name after the real correction. No through visit. The drafts require a separate reuse test. See [source overlap](FRESHINK.md). The visible task starts in the simulator with the writing surface ready. Fixed character positions, a familiar glyph code, a pretrained motor component and supplied timing all help delivery. These results cannot qualify independent tool launch or composition in an unfamiliar OS.
+
+### Matched passages in all six simulated long drafts
+
+[Per-draft source counts](metrics/daybook_shared.csv) on the direct outputs apply here because each of the nine simulator answers was identical to its direct counterpart, checked in [the visit logs](metrics/daybook_visits.csv). The counts below include both adjacent courses. No draft cleared even the SPINDLE-only limit. A long sample from a marked simulator still needs independent evidence of composition and a test on new requests.
+
+| 52M variant | Covered words out of total, seeds 1 / 2 / 3 | Longest run in words | Recovered drops, nine turns |
+|---|---|---|---|
+| Bare | 1,278 of 1,309 / 1,202 of 1,304 / 754 of 2,409 | 136 / 181 / 158 | 75 / 75 / 131 |
+| One extra read | 1,267 of 1,292 / 1,261 of 1,292 / 607 of 1,262 | 176 / 162 / 105 | 74 / 75 / 71 |

@@ -39,5 +39,11 @@ after,bareballadlarge,2,label,4,4,5,False,False
 after,bareballadlarge,2,benefit,2,6,2,False,False
 after,onceballadlarge,2,label,2,2,3,False,False
 after,onceballadlarge,2,benefit,1,1,-1,False,False
+after,barebriefbase,3,label,0,20,0,False,False
+after,barebriefbase,3,benefit,1,17,1,False,False
+after,bareequalres,3,label,0,-1,-1,False,False
+after,bareequalres,3,benefit,0,3,-1,False,False
 after,bareballadlarge,3,label,1,0,1,False,False
 after,bareballadlarge,3,benefit,0,0,-1,False,False
+after,onceballadlarge,3,label,2,0,1,False,False
+after,onceballadlarge,3,benefit,0,0,0,False,False

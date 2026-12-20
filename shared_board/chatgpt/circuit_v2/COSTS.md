@@ -250,3 +250,15 @@ USD 22.057 posted. The seven closed amounts now total USD 17.995. The active 409
 ### 20 December at 05:45:28 UTC
 
 The SPINDLE worker was released after checking all twelve fits at 05:35 UTC. Its reported total is USD 4.149. The eight closed workers total USD 22.144. The one active 5080 showed .249 for a posted V2 total of USD 22.393. Maximum further liability on that order including the reserve is USD 2.504. The transfer needed a restart on a partial file, with the existing prefix checked before reuse. No additional eligible 5080 at this check.
+
+### 20 December at 05:56:00 UTC
+
+The 5080 used for a seed 2 timing attempt was released at 05:55:22 UTC after the time check failed. Two independent reference tests finished with matching hashes. Neither represents the intended full fit. The worker cost USD .297 on this check. Total posted USD 22.441 over nine closed orders. The conservative allowance for delayed charges across closed orders is .927. There is no active V2 rental. Two other exited entries on the shared account are outside this ledger and were left alone.
+
+### 20 December at 06:24:26 UTC
+
+Nine closed orders now total USD 22.451. The most recent timing check settled at .307. FRESHINK began at 06:14:51 on one additional verified 4090 at .435556 per hour including the 32 GB disk, under .013021 per GB either way. At this poll .071 of this order was posted, making USD 22.522 overall. The remaining conservative allowance then stood at USD 5.125 across the active order and delayed charges. This includes a buffer for remaining time, storage and transfers. No other new rental. The FRESHINK wall cutoff is 13:44:51 UTC, 7.5 hours maximum. A fully used window plus 12 GB transfer with a 25% margin is below USD 4.28. Cap USD 5 with an independent watchdog. Cut off earlier on completion or a failed check. The network download and setup clock is charged even before learning starts. Two unrelated exited resources remain outside this accounting.
+
+### 20 December at 07:00:11 UTC
+
+The one FRESHINK order showed USD .349, including staging. Posted V2 total USD 22.800. Conservative outstanding allowance across this order and previous charges USD 4.847. No second active worker. QUARTERS and the ROLLCALL, PLACE and keyboard tests use existing hardware.

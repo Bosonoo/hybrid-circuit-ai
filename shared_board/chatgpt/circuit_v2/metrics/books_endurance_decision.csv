@@ -1,0 +1,2 @@
+seed,before384,after384,delta384,delta320,delta640,new_literals,scope_new,passed
+1,146,159,13,40,46,0,0,False

@@ -109,8 +109,10 @@ def rows(path,codec):
                     "dispatchlink","slate","quartz","rebind","bindery")
     assert path.parent.name.startswith("v2backpage" if kind!="pad" else "v2pad")
     model=kind+width+str(seed)
-    d=Path("v2workspace"+("verse" if width=="base" else "paper"))
-    assert obj["language"]==report.read(d/(model+".json"))["progress"][-1]["sha256"]
+    # Later runs may have been trained in another workspace. Require a
+    # unique receipt and the saved weight fingerprint, regardless of width.
+    source,=report.DATA.glob("v2workspace*/"+model+".json")
+    assert obj["language"]==report.read(source.relative_to(report.DATA))["progress"][-1]["sha256"]
     assert obj["body"]==sha256((report.DATA/f"v2halo{seed}"/"deploy.pt").read_bytes()).hexdigest()
     questions=examples()
     out=[]

@@ -81,3 +81,16 @@ The first [revised RIVET](metrics/jotrlex_decisions.csv) gets 80, 19 and 1. Its 
 After spelling practice, [RIVET 1](metrics/jotr_gates.csv) increased its own and swapped page scores from 23 and 23 to 24 and 24 out of 32. It saved only 13/16 first entries and answered 13/16 sums, down from 16 and 15. Corrections rose from 15 to 16. Complete visits fell from 10 to 8 of 16. DRAIN 1 fell from 11 to 9 visits despite 25 and 26 correct reads. DRAIN 1 also missed opening or returning on 384 of 1,920 direct trials. That makes its answer gains conditional on a route that still fails on some wordings.
 
 [TYPECASE](TYPECASE.md) tests an additional short-lived connection to print. This leaves all of JOTR’s trained parameters and its original result alone.
+
+### JOTR complete, all twelve fits
+
+The narrower spelling practice lifted the RIVET answers for unfamiliar real objects to 19 / 16 / 25, and the invented ones to 1 / 0 / 7 of 80. The control that drains its persistent signed matrix every step, DRAIN, reached 24 / 26 / 29 and 16 / 17 / 18. DRAIN alone met the gain criterion on all three seeds. The gain line requires 16 more held answers, 16 more invented answers and at most four familiar answers lost per seed. The same words occur under multiple questions. This result gives no support to the idea that retaining every recent deposit helped read a still-visible word.
+
+| Reader | Familiar objects of 80 | Unseen objects of 80 | Invented objects of 80 | Complete physical visits of 16 | Retention by seed |
+|---|---|---|---|---|---|
+| RIVET | 80 / 80 / 80 | 19 / 16 / 25 | 1 / 0 / 7 | 8 / 8 / 10 | yes / no / yes |
+| DRAIN | 64 / 80 / 80 | 24 / 26 / 29 | 16 / 17 / 18 | 9 / 12 / 12 | yes / yes / no |
+| BRIEF | 80 / 79 / 78 | 0 / 3 / 2 | 0 / 4 / 10 | 5 / 3 / 3 | yes / no / no |
+| Residual GRU | 80 / 75 / 80 | 0 / 1 / 0 | 0 / 0 / 0 | 1 / 0 / 4 | no / no / no |
+
+No reader completed the [visit gate](metrics/jotr_gates.csv). The [spelling gain](metrics/jotrlex_decisions.csv) is a comparison to each reader's own earlier checkpoint. It cannot substitute for the 13/16 visit requirement. [TYPECASE](typecase_cell.py) tests a separate change in the printed word representation.

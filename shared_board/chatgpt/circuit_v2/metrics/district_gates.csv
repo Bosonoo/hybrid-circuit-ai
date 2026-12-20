@@ -1,0 +1,15 @@
+arm,seed,regular,long,isolated,regular_new,long_new,isolated_new,added_prior,added,kept,start,finish,safe,passed
+balanced,1,0,0,128,0,0,128,0,0,True,False,False,True,False
+feedback,1,2,3,119,0,2,128,0,3,True,False,False,False,False
+local,1,0,0,128,0,0,128,0,0,True,False,False,True,False
+both,1,0,1,126,0,0,102,0,5,False,False,False,False,False
+gru,1,0,0,128,0,0,128,0,0,True,False,False,True,False
+balanced,2,0,0,128,0,0,128,0,0,True,False,False,True,False
+feedback,2,0,0,128,0,0,128,0,0,True,False,False,True,False
+local,2,0,0,128,0,0,128,0,0,True,False,False,True,False
+both,2,5,4,126,0,0,128,1,0,False,False,False,True,False
+gru,2,0,0,128,0,0,128,0,0,True,False,False,True,False
+balanced,3,0,0,128,0,0,128,0,0,True,False,False,True,False
+feedback,3,0,0,122,0,0,123,0,0,True,False,False,True,False
+local,3,0,0,128,0,0,128,0,0,True,False,False,True,False
+both,3,0,0,121,0,0,124,0,0,True,False,False,True,False

@@ -1,0 +1,13 @@
+seed,arm,ordinary,outside,lost_net,copy_outside,drop,supported,copy_low,copy_high,split_enough,answer_gate,pairs_gate,passed
+1,barebriefbase,76,0,76,0,1,0,0,0,0,0,0,0
+1,bareequalres,14,0,14,0,0,0,0,0,0,0,0,0
+1,bareballadlarge,85,0,85,1,1,1,0,0,0,0,0,0
+1,onceballadlarge,87,0,87,0,1,0,0,0,0,0,0,0
+2,barebriefbase,28,0,28,0,0,0,0,0,0,0,0,0
+2,bareequalres,6,0,6,0,0,0,0,0,0,0,0,0
+2,bareballadlarge,84,0,84,1,1,1,0,0,0,0,0,0
+2,onceballadlarge,88,0,88,1,1,1,0,0,0,0,0,0
+3,barebriefbase,18,0,18,0,0,0,0,0,0,0,0,0
+3,bareequalres,21,0,21,0,0,0,0,0,0,0,0,0
+3,bareballadlarge,88,0,88,1,1,1,0,0,0,0,0,0
+3,onceballadlarge,90,0,90,0,1,0,0,0,0,0,0,0

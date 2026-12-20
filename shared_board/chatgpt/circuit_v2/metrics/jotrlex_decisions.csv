@@ -1,3 +1,13 @@
 run,seed,n,route,withheld_colour,withheld_colour_practice,withheld_colour_min_gap,withheld_colour_range,withheld_object,withheld_object_practice,withheld_object_min_gap,withheld_object_range,familiar_colour,familiar_colour_practice,familiar_colour_min_gap,familiar_colour_range,familiar_object,familiar_object_practice,familiar_object_min_gap,familiar_object_range,invented_colour,invented_colour_practice,invented_colour_min_gap,invented_colour_range,invented_object,invented_object_practice,invented_object_min_gap,invented_object_range,shown_colour,shown_object,blank_colour,blank_object,access,colour,within_gap,name_gap,withheld_delta,familiar_delta,invented_delta,passed
 rivetbase1,1,1920,1920,80,80,0,0,19,80,11,2,80,80,0,0,80,80,0,0,80,80,0,0,1,80,15,1,480,340,480,480,True,True,True,True,18,0,1,False
 drainbase1,1,1920,1536,64,64,0,16,24,64,0,6,64,64,0,16,64,64,0,16,64,64,0,16,16,64,0,5,384,296,384,384,False,False,False,False,23,0,16,True
+briefbase1,1,1920,1920,80,80,0,0,0,80,16,0,80,80,0,0,80,80,0,0,80,80,0,0,0,79,15,0,480,319,480,480,True,True,True,True,0,0,0,False
+equalres1,1,1920,1920,80,80,0,0,0,80,16,0,80,80,0,0,80,80,0,0,80,80,0,0,0,80,16,0,480,320,480,480,True,True,True,True,0,0,0,False
+rivetbase2,2,1920,1920,80,80,0,0,16,80,12,1,80,80,0,0,80,80,0,0,80,80,0,0,0,80,16,0,480,336,480,480,True,True,True,True,16,0,0,False
+drainbase2,2,1920,1920,80,80,0,0,26,80,10,1,80,80,0,0,80,80,0,0,80,80,0,0,17,80,12,2,480,363,480,480,True,True,True,True,26,0,17,True
+briefbase2,2,1920,1920,80,80,0,0,3,80,15,1,80,80,0,0,79,80,0,1,80,80,0,0,4,79,14,1,480,325,480,480,True,True,True,True,3,-1,4,False
+equalres2,2,1920,1920,79,80,0,1,1,79,14,1,79,80,0,1,75,73,-2,0,80,79,-1,0,0,73,13,0,477,301,480,480,True,True,True,True,1,-5,0,False
+rivetbase3,3,1920,1920,80,80,0,0,25,80,11,0,80,80,0,0,80,80,0,0,80,80,0,0,7,80,14,1,480,352,480,480,True,True,True,True,22,0,7,False
+drainbase3,3,1920,1920,80,80,0,0,29,80,10,1,80,80,0,0,80,80,0,0,80,80,0,0,18,80,12,1,480,367,480,480,True,True,True,True,29,5,18,True
+briefbase3,3,1920,1920,80,80,0,0,2,80,15,1,79,80,0,1,78,78,-1,1,80,80,0,0,10,78,12,0,479,326,480,480,True,True,True,True,2,-2,10,False
+equalres3,3,1920,1920,80,80,0,0,0,80,16,0,80,80,0,0,80,80,0,0,80,80,0,0,0,80,16,0,480,320,480,480,True,True,True,True,0,0,0,False

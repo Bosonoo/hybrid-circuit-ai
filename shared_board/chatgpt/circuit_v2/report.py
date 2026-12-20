@@ -579,7 +579,7 @@ def incidents():
     near=[]
     for f in sorted(DATA.glob("v2*/near.json")):
         # SPINDLE also has a near-number panel. It has its own verifier.
-        if f.parent.name.startswith(("v2spindleprior","v2spindleafter")):
+        if f.parent.name.startswith(("v2spindleprior","v2spindleafter","v2freshinkselect","v2freshinkeven")):
             continue
         obj=read(f.relative_to(DATA).as_posix())
         for z in obj["cases"]:
@@ -1246,6 +1246,14 @@ def report():
     typecase_scores.emit()
     import district_scores
     district_scores.emit()
+    import pressrun_scores
+    pressrun_scores.emit()
+    import place_scores
+    import rollcall_scores
+    import freshink_scores
+    import quarters_scores
+    for study in (place_scores,rollcall_scores,freshink_scores,quarters_scores):
+        study.emit()
     import spacebar_scores
     spacebar_scores.emit()
     import carry_scores

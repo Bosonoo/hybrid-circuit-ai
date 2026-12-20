@@ -1,0 +1,6 @@
+run,seed,held,raw_delta,invented,familiar,perturb,pieces,untaught,controls,passed
+rivetbase1,1,30,25,43,0,58,True,False,True,False
+equalres1,1,39,38,52,0,66,True,False,False,False
+rivetbase2,2,31,25,59,-3,103,True,False,True,False
+equalres2,2,39,30,57,4,88,True,False,False,False
+rivetbase3,3,34,34,33,0,95,True,False,True,False

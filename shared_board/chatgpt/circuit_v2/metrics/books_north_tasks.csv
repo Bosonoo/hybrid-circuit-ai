@@ -119,6 +119,16 @@ spinewide3,note,3,0,0,64,0,9
 spinewide3,redirect,31,0,0,64,0,31
 spinewide3,consent,31,0,0,64,2,6
 spinewide3,scene,45,0,0,64,15,0
+speechlarge1,count,7,0,0,64,0,21
+speechlarge1,transfer,9,0,0,64,0,27
+speechlarge1,match,5,0,0,64,1,9
+speechlarge1,order,1,0,0,64,0,10
+speechlarge1,repair,0,0,0,64,0,29
+speechlarge1,signal,32,0,0,64,5,22
+speechlarge1,note,3,0,0,63,0,8
+speechlarge1,redirect,33,0,0,64,1,31
+speechlarge1,consent,64,0,0,64,32,0
+speechlarge1,scene,28,0,0,63,5,0
 crossbarwide1,count,21,0,0,64,2,1
 crossbarwide1,transfer,13,0,0,64,0,23
 crossbarwide1,match,24,0,0,64,5,12

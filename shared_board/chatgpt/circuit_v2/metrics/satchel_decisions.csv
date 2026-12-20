@@ -23,5 +23,6 @@ after,bareequalres,2,9,2,5,2,2,2,3,0,0,0.0,0,False,False
 after,bareballadlarge,2,41,1,38,11,27,1,27,16,26,19.819834026124386,35,True,True
 after,onceballadlarge,2,45,0,42,12,33,1,30,21,32,19.502376273589103,35,True,True
 after,barebriefbase,3,19,0,18,11,11,11,7,0,0,0.0,0,False,False
+after,bareequalres,3,3,0,2,1,1,1,1,0,0,0.0,0,False,False
 after,bareballadlarge,3,35,0,43,26,43,6,17,17,37,18.805353850910972,36,True,True
 after,onceballadlarge,3,40,0,44,25,46,9,19,21,37,19.241435257839314,36,True,True

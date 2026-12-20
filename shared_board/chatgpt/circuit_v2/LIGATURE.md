@@ -99,3 +99,7 @@ The initial contact stayed correct on exactly 21, 17 and 36 questions respective
 ## All original tests
 
 The original whole-prefix rule failed on all twelve frozen bodies, including the large bare and one-read circuits, the small circuit and its residual GRU. On the difficult paired endings after interruption, both the muted and active paths scored **0/48 in every fit**. The gains in easier spellings did not carry over. See [all originals](metrics/ligature_decisions.csv). At the next public cutoff [nine selective-write comparisons](metrics/ligaturer_decisions.csv) were complete with zero overall passes. The larger bare circuit got 7, 0 and 10 of 48. The seed spread is substantial despite the same method and cases.
+
+## Final revision counts
+
+All twelve revised arms finished. Whole answers on the 48 paired-ending questions, seeds 1 / 2 / 3, were 7 / 0 / 10 for large bare, 4 / 0 / 11 with one extra read, 0 / 1 / 0 for the small circuit and 1 / 0 / 0 for the residual GRU. Both members of the opposed pair were right in 2 / 0 / 4, 1 / 0 / 4, 0 / 0 / 0 and 0 / 0 / 0 groups of 24 respectively. None passed the overall decision. More complete answers on one seed did not establish that selecting end writes performed better than the timing controls. [All decisions](metrics/ligaturer_decisions.csv).

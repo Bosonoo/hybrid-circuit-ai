@@ -1,6 +1,6 @@
 # Answering and acting on one printed request
 
-**Development study in progress.** A person gives something to a second person while a third person keeps a different object. The printed account disappears. On separate continuations from the same state the user asks who gave, received or retained the object, then requests a typed answer or a pointer selection. Repeat with only the first two people exchanged. Six correct decisions with complete names count as one reversal. The model also sees requests to open Write, answer in Chat and leave the screen alone. It can make the right spelling and still fail the request.
+**Original three-seed study complete.** A person gives something to a second person while a third person keeps a different object. The printed account disappears. On separate continuations from the same state the user asks who gave, received or retained the object, then requests a typed answer or a pointer selection. Repeat with only the first two people exchanged. Six correct decisions with complete names count as one reversal. The model also sees requests to open Write, answer in Chat and leave the screen alone. It can make the right spelling and still fail the request.
 
 [Time-stamped decisions](LEDGER.md) • [Messages and holdouts](dovetail_cases.py) • [Sensory conversion](dovetail_sense.py) • [Electrical update](dovetail_cell.py) • [Practice](dovetail_train.py) • [Interventions](dovetail_run.py) • [Scoring](dovetail_scores.py) • [Tests](test_dovetail.py)
 
@@ -83,3 +83,15 @@ Each command needs the original DOVETAIL fit for that body and seed. A repeat va
 ## First seed at all three sizes and controls
 
 The joint neighbouring-word and competing-write version (`both`) scored 48/48 original groups on each circuit size and 47/48 on the residual GRU. Reversing just the stored matrix transferred the appropriate answers in 48 / 48 / 47 groups respectively. Erasing it gave 0 / 0 / 0. On changed questions the figures were 0 / 2 / 3 for the large circuit, small circuit and GRU. With interruption they were **0 / 0 / 0**. None of the twelve seed-1 settings passed all requirements. [Decisions](metrics/dovetail_decisions.csv) report all four versions for all bodies. The independent motor trials are separate. Lending a correct spelling to the hand is not sufficient to show that the whole task survived.
+
+## All three seeds
+
+Count all six answers with correct name, request and earlier silence for each printed account pair. The same 48 pairs underlie each main column. These are decisions before movement. [The physical follow-up](FERRY.md) scores the resulting hand separately.
+
+| Both mechanisms | Familiar | Reworded account | Reworded question | Both changed | After one interruption | Exchanged bank | Erased bank |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 52M | 48 / 48 / 48 | 46 / 48 / 34 | 0 / 3 / 0 | 0 / 3 / 0 | 0 / 0 / 0 | 48 / 48 / 48 | 0 / 0 / 0 |
+| Small circuit | 48 / 48 / 0 | 44 / 48 / 0 | 2 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 48 / 48 / 0 | 0 / 0 / 0 |
+| Residual GRU | 47 / 18 / 48 | 44 / 10 / 48 | 3 / 0 / 4 | 3 / 0 / 5 | 0 / 0 / 0 | 47 / 18 / 48 | 0 / 0 / 0 |
+
+[All 36 original comparisons](metrics/dovetail_decisions.csv) failed the full gate. Complete failure of the small circuit's third seed and weaker second GRU fit are included. The familiar result survived across the three large fits. The expected general contribution of extra local propagation failed the controlled comparison. The predicted weakness on wording and silence was borne out. The [frozen bank bound](FOOTHOLD.md) explains why changing the address alone is unlikely to rescue the interrupted task. [DOVETAILR](metrics/dovetailr_decisions.csv) is a distinct lesson revision.

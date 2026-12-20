@@ -1,2 +1,4 @@
 seed,family,course,visits,opened,opening_bad,attempts,planned,occupied,ticks,dropped,wrong_surface,forbidden,wait,quiet,gave,words,studied,matched,name_pairs,contents,all_answers,qualified,passed,scored_words,kept,correct_delivery,followups_lost,new_wrong,new_bad,destination_changes,new_early,transferred,measured,preserved,narrow,source_ready
-1,balladlarge,spindle,4,14,4,44,44,32,955191,279,0,0,0,0,0,4899,,,1,3,1,,,0,4,4,5,0,0,0,2,2,0,0,0,0
+1,balladlarge,spindle,4,14,4,44,44,32,955191,279,0,0,0,0,0,4899,4171,4171,1,3,1,0,0,4899,4,4,5,0,0,0,2,2,4,0,0,1
+1,balladlarge,orchard,4,16,3,44,44,32,569354,189,0,0,0,1,0,3105,170,170,0,0,0,0,0,3105,4,4,0,0,0,0,2,2,4,1,1,1
+1,briefbase,spindle,4,16,0,44,44,32,825787,243,0,0,0,4,0,4134,3495,3495,0,0,0,0,0,4134,4,4,6,0,0,0,4,4,4,0,0,1

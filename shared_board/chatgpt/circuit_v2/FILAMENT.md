@@ -61,3 +61,18 @@ Read each cell as **seed 1 / seed 2**, with 24 opportunities per seed. The quali
 On familiar names the median surviving signed coefficient norm at the end of the interruption was 38.1% / 47.5% of the original deposit norm. Replacing only the selected residual terms with those of the other history reduced the average guided preference margin by 24.69 / 29.54 natural log units. **My prediction of more free opposite names was wrong on both seeds.** Neither gave even one opposite name when only those contributions moved. Restoring strength undid some failures without giving the answer in the prompt. The examiner nevertheless knew exactly which contacts to restore.
 
 We checked 31 attribute-by-deck receipts, including 19 with signed banks. The largest matrix or raw-echo error was below 0.00000048. In seed 1 the restoration clipped two entries each across the familiar and fresh object panels. None were clipped in either of the name restorations. See [the feedback test](FEEDBACK.md) for the comparison without examiner access to the stored word.
+
+## Complete frozen experiment
+
+All twelve bodies replayed on all six deck-by-field settings, including both small controls. Six large fits had the signed bank being dissected. The two small designs do not acquire that bank by taking part in this comparison. Prediction tests concern the large fits alone.
+
+| 52M reader and words | Ordinary | Remove selected pieces | Remove nearby pieces | Restore selected pieces |
+|---|---:|---:|---:|---:|
+| One additional read, familiar names | 4 / 3 / 5 | 0 / 0 / 0 | 4 / 3 / 6 | 7 / 14 / 19 |
+| One additional read, new names | 2 / 0 / 3 | 0 / 0 / 0 | 3 / 0 / 4 | 8 / 7 / 12 |
+| Bare, familiar names | 6 / 5 / 9 | 0 / 0 / 0 | 6 / 5 / 9 | 11 / 16 / 20 |
+| Bare, new names | 2 / 0 / 4 | 0 / 0 / 0 | 3 / 0 / 6 | 11 / 6 / 12 |
+
+Each cell is out of 24 per seed. After a user interruption, familiar name terms in the primary one-read series retained a median 38.1%, 47.5%, 41.0% of their original coefficient norms. Restoring their original strength improved 12 to 40 correct in the 72 repeated cases. The same intervention on new names took 5 to 27, while new occupations and objects each stayed at zero. Bare results were also zero on restored new occupations, and 0 / 0 / 1 on restored new objects.
+
+Swapping just the selected contributions changed the primary guided familiar-name margin by −24.69 / −29.54 / −31.42 natural log units. **No opposite name was freely produced on any of the six large fits.** The opposite-generation prediction failed throughout. The survival, margin, three-answer improvement and two small-gain predictions held on every primary fit. This supports investigating retention of names. It does not justify applying one rule to every kind of word. Restoration and selection still require privileged knowledge of which input pieces were relevant. See [all intervention differences](metrics/filament_changes.csv), [predictions](metrics/filament_predictions.csv) and the [independent word-opening test](ONSET.md).

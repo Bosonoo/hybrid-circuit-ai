@@ -372,3 +372,11 @@ Storage housekeeping applied transparent lossless compression to 519 private, re
 ### 20 December, 21:07:29 UTC
 
 Provider recount across all eleven V2 rentals still shows USD 26.033 posted, no active instance and USD 1.077 additional provision pending final charge reconciliation. Confirmed terminations and prior rental-specific records retained. Two unrelated inactive resources were not changed. No charge for the local electrical trace, user-feedback or visual feedback studies. Local electricity, hardware and labour are outside the project compute cap.
+
+### 20 December, 21:53:23 UTC
+
+The same 89 provider entries for eleven closed V2 rentals still total USD 26.033 posted. The delayed-charge allowance remains USD 1.077. No active rentals. Two stopped resources outside this work were left alone. FOOTHOLD, ONSET, SIGNPOST and its revised comparison run locally.
+
+### 20 December, 22:35:42 UTC
+
+Rechecked provider entries for all eleven V2 reservations, including the disks and transfers shown by the provider. USD 26.033 posted across 89 entries and USD 1.077 provision for later charges. No live rentals. Two unrelated exited resources were unchanged. WHOLEWORD, NOTEPAD, the visual trials and the ongoing writing, feedback and source checks use existing hardware. No new paid allocation.

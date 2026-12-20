@@ -1,0 +1,13 @@
+seed,kind,deck,single,delay,twins,crowd,reverse,safe,enough,improved,overall
+1,signed,old,0,0,0,29,2,1,1,1,0
+1,signed,new,0,0,0,23,4,1,0,1,0
+1,gru,old,0,0,7,22,-7,1,1,0,0
+1,gru,new,0,0,7,33,-1,1,1,1,0
+2,signed,old,0,0,0,32,3,1,1,1,0
+2,signed,new,0,0,0,18,4,1,1,0,0
+2,gru,old,0,0,3,24,-26,1,1,0,0
+2,gru,new,0,0,8,24,-31,1,1,0,0
+3,signed,old,0,0,0,33,3,1,1,1,0
+3,signed,new,0,0,0,30,6,1,1,1,0
+3,gru,old,0,0,4,38,-7,1,1,0,0
+3,gru,new,0,0,4,28,-14,1,1,0,0

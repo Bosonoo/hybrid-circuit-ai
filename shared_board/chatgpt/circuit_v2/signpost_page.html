@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>What did my click mean? · Circuit lab</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#102f31;background:#f5f3ed;--line:#bfd0c8;--accent:#006856;--muted:#416061;--paper:#fffefa}
+*{box-sizing:border-box}body{margin:0}main{width:min(1150px,96%);margin:auto;padding:25px 12px 60px}
+.eyebrow,.tag,.micro{font:700 12px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase}
+.eyebrow{display:flex;justify-content:space-between;color:var(--accent);border-bottom:2px solid;padding:0 0 9px}
+header{display:grid;grid-template-columns:1fr minmax(210px,28%);gap:28px;padding:18px 0 20px;align-items:center}
+h1{font:normal clamp(31px,4vw,53px)/1.06 Georgia,serif;letter-spacing:-.04em;margin:0 0 10px}
+p{line-height:1.55;margin:0;max-width:74ch}header p,.small{color:var(--muted);font-size:14px}
+#summary{padding:4px 0 4px 20px;border-left:1px solid #85aaa0}
+#score{font:normal clamp(28px,4vw,48px)/1 Georgia,serif;color:#006856}
+label{font-weight:600;min-width:0;display:grid;gap:4px;font-size:13px}
+button,input,select{font:inherit;accent-color:var(--accent);max-width:100%;min-width:0}
+button,select,input[type=number]{border:1px solid #9ab4aa;padding:8px 11px;border-radius:6px;background:#fffefa;color:inherit;font-size:14px;line-height:1.4}
+button,select{cursor:pointer}button{font-weight:600}button:hover,button[aria-pressed=true]{color:#fff;background:#0d5e53}button:disabled{cursor:default;background:#eee;color:#71817f}
+:focus-visible{outline:3px solid #bf5b00;outline-offset:2px}
+.options{display:grid;grid-template-columns:1.3fr 1.8fr .6fr .7fr 1.45fr;gap:10px}
+.explain{min-height:48px;margin:12px 0 6px;font-size:14px}
+.twins{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{background:var(--paper);min-width:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+h2{font-size:17px;margin:0;font-weight:650}article .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 14px;flex-wrap:wrap}
+.tag{color:#006856;letter-spacing:.035em;background:#e6f5ec;padding:3px 6px;border-radius:3px}
+.bad{color:#993909;background:#fbe9de}.neutral{color:#3d5358;background:#edf0ef}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;background:black}
+.readout{font:13px/1.55 ui-monospace,Consolas,monospace;letter-spacing:-.025em;color:#395957}
+.status{font-size:14px;font-weight:600}
+#track{display:flex;gap:4px;margin-top:14px}
+#track button{font-size:13px;border:0;flex:1;background:#dfe7e0;border-radius:4px;padding:6px 1px}
+#track button[aria-pressed=true]{color:#fff;background:var(--accent)}
+#track button:hover{background:#315e53;color:white}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+#seek{flex:1;min-width:110px}
+#play{width:84px;background:var(--accent);color:white}
+#count{font-variant-numeric:tabular-nums;font-size:13px;min-width:92px}
+.chart{margin-top:22px;padding:14px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+#squares{display:grid;grid-template-columns:repeat(32,1fr);gap:3px}
+#squares button{border-radius:2px;aspect-ratio:1;padding:0;border:none}
+#squares button[data-pass=true]{background:#047362}
+#squares button[data-pass=false]{background:#df9867}
+#squares button[aria-current=true]{outline:2px solid #102f31;box-shadow:0 0 0 2px white inset}
+.switch{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#condition{font-weight:640}
+summary{font-size:14px;color:#135950;cursor:pointer;font-weight:650;margin:12px 0}
+details p{font-size:14px;color:var(--muted);max-width:94ch;margin:6px 0}
+#warning{background:#ffd7bf;color:#773211;padding:14px;border-radius:6px}
+@media(max-width:760px){main{padding:14px 5px 32px}.options{grid-template-columns:1fr 1fr}.options label:last-child{grid-column:1/-1}.twins{gap:7px}article .bar{padding:8px;gap:5px}.tag,.readout{font-size:11px}h2{font-size:14px}.status{font-size:12px}.chart,header{grid-template-columns:1fr;gap:12px}#summary{display:flex;gap:12px;align-items:center;padding-left:10px}.eyebrow{font-size:10px}.controls{gap:6px}#seek{order:10;flex-basis:100%}#track button{font-size:11px}.explain{min-height:auto}.chart #squares{grid-template-columns:repeat(16,1fr)}}
+</style>
+<main>
+<div class="eyebrow"><span>Hybrid circuit AI &nbsp; / &nbsp; Signpost</span><span>Offline · lab replay</span></div>
+<header><div><h1>What did my click mean?</h1><p>Both histories start with the same pictures and the same click. Only the feedback changes. Watch what happens when the pictures move and the hand gets another try.</p></div>
+<div id="summary"><div id="score">…</div><div class="small">Pairs correct across both histories and both final layouts</div></div></header>
+<p id="loading">Checking the saved trials…</p>
+<p id="warning" hidden></p>
+<div id="app" hidden>
+<div class="options">
+<label>Memory<select id="model"><option value="signed">Signed circuit</option><option value="gru">GRU control</option></select></label>
+<label>Lesson<select id="lesson"><option value="single">One lesson</option><option value="delay">Longer pause</option><option value="twins">Lookalike pictures</option><option value="crowd">Four other lessons</option><option value="reverse">Changed answer</option><option value="missing">No feedback</option><option value="opposite">Misleading feedback</option><option value="exchange">Exchange memories</option><option value="erase">Erase memory</option><option value="sham">Keep own memory</option><option value="restart">Save and reload</option></select></label>
+<label>Seed<select id="seed"><option>1</option><option>2</option><option>3</option></select></label>
+<label>Pair<input type="number" min="1" max="128" id="pair" value="1"></label>
+<label>Final layout<select id="layout"><option value="0">First arrangement</option><option value="1">Swap left and right</option></select></label>
+</div>
+<p class="explain" id="note"></p>
+<div class="twins">
+<article><div class="bar"><h2>History A</h2><span class="tag" id="tag0"></span></div><canvas width="64" height="36" id="a" role="img" aria-label="First simulated view"></canvas><div class="bar"><span class="status" id="st0"></span><span class="readout" id="sig0"></span></div></article>
+<article><div class="bar"><h2>History B</h2><span class="tag" id="tag1"></span></div><canvas width="64" height="36" id="b" role="img" aria-label="Opposite simulated history"></canvas><div class="bar"><span class="status" id="st1"></span><span class="readout" id="sig1"></span></div></article>
+</div>
+<div id="track" aria-label="Recorded stages"></div>
+<div class="controls"><button id="play">Play</button><button id="back" title="Previous tick" aria-label="Previous tick">−1</button><button id="next" title="Next tick" aria-label="Next tick">+1</button><input id="seek" type="range" min="0" value="0" aria-label="Tick"><span id="count"></span><button id="mark">First mark</button><button id="finish">Final choice</button></div>
+<p class="small">The single green pixel is the cursor. Blue pixels show the choices and the feedback. The screens go blank after a press. The readout shows motion and pressure on a slower replay clock.</p>
+<div class="chart"><div><h2 id="condition"></h2><p class="small">Select a square to inspect a pair. Green means all four final clicks were right with valid earlier clicks. Orange means at least one requirement failed.</p><div class="switch" style="margin-top:10px"><button id="win">Next success</button><button id="fail">Next miss</button></div></div><div id="squares"></div></div>
+<details><summary>How to read the test</summary><p>A correct picture is assigned independently for each pair. On the first appearance the circuit breaks an exact tie to the left. The tick or cross arrives only after the hand presses. Weights stay fixed. The lesson changes 32 numerical memory values using an internal trace of the last choice. A layout swap starts again from the same saved state.</p><p>These are reconstructed 64 × 36 input frames and recorded hand signals. The captions and scores are for the observer. The model sees a marked display with a known two-choice arrangement and fixed places for feedback. A designed visual gate prevents movement on a blank display. Both readers use the same previously trained hand for their seed. The control panels keep the original grading target even when the intended test is to make the choice flip.</p><p id="provenance"></p></details>
+</div></main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id),canvases=[el("a"),el("b")].map(c=>c.getContext("2d",{willReadFrequently:true}));
+const notes={
+single:"After one visual lesson, the target appears in one of two new locations. Neither side of the display is permanently correct.",
+twins:"One bright pixel has moved between the two pictures. The hand has to remember which pattern it selected.",
+delay:"Twelve quiet ticks separate the first board from the mark. Both readers are designed to hold their memory during silence.",
+crowd:"Four different pairs and four more outcomes intervene. The last question returns to the original pictures.",
+reverse:"The second encounter changes which picture is correct. The hand sees another mark before the final choice.",
+missing:"The mark is withheld. Identical histories cannot legitimately give different answers.",
+opposite:"Both marks lie. Following the feedback should now lead to the wrong picture. The displayed score still counts only truthful choices.",
+exchange:"Just before the last display, the two histories exchange only the 32 committed values. A choice that follows the other history counts as a miss here.",
+erase:"Every committed memory value is zeroed before the final question. No earlier part of the trial is changed.",
+sham:"Each history gets its own memory back, checking that copying alone did not change the answer.",
+restart:"The state is serialized and restored in the same process before both final layouts. This checks the numerical round trip."};
+let data,chosen,cards,starts,total=0,n=0,j=0,handle=null;
+const sides=["left","right"];
+function stop(){clearTimeout(handle);handle=null;el("play").textContent="Play"}
+function showCard(card,t,u,out){
+ const drawing=card.body[u],pause=t>=drawing.length,f=card.wait&&t===drawing.length+card.wait;
+ const pos=pause?[...card.end[u],0,0]:drawing[t],down=pos[2],on=!!pos[3];
+ const blue=on?card.pattern[u]:f&&card.mark[u]>=0?data.mark[card.mark[u]]:[];
+ const pix=out.createImageData(64,36),a=pix.data;
+ for(let i=3;i<a.length;i+=4)a[i]=255;
+ for(const i of blue)a[4*i+2]=255;
+ a[(pos[1]*64+pos[0])*4+1]=down?160:255;
+ out.putImageData(pix,0,0);
+ return {pos,down,on,f,pause};
+}
+function draw(value){
+ n=Math.min(total-1,Math.max(0,value));el("seek").value=n;
+ let k=starts.findLastIndex(q=>n>=q),t=n-starts[k],stage=cards[k],final=k===cards.length-1;
+ for(let z=0;z<2;z++){
+  let u=j*2+z;
+  const {pos,down,on,f,pause}=showCard(stage,t,u,canvases[z]),arm=stage.aim[u],hit=stage.hit[u];
+  const acted=stage.tick[u]>0&&t>=stage.tick[u],tag=el("tag"+z);
+  let text="Waiting",kind="neutral";
+  if(f){text=["Cross","Tick"][stage.mark[u]]||"No mark";kind=stage.mark[u]===1?"":stage.mark[u]===0?"bad":"neutral"}
+  else if(on){text=final?"Final look":"Choosing"}
+  else if(acted){
+   const good=stage.valid[u]&&stage.gold[u]===hit;
+   text=final?(good?"Correct":"Miss"):down?"Press":"Released";kind=final?(good?"":"bad"):"neutral";
+  }else if(final&&t===data.steps-1){text="No press";kind="bad"}
+  tag.className="tag "+kind;tag.textContent=text;
+  let state=on?"Aiming "+sides[arm]:acted?(hit>=0?"Clicked "+sides[hit]:"Off target"):"Blank";
+  if(final&&acted)state+=" · wanted "+sides[stage.gold[u]];
+  el("st"+z).textContent=state;
+  let volts=pause?[0,0,0]:stage.volts[u][t];
+  el("sig"+z).textContent="x "+volts[0].toFixed(2)+"   y "+volts[1].toFixed(2)+"   p "+volts[2].toFixed(2);
+ }
+ el("count").textContent="Tick "+(n+1)+" / "+total;
+ Array.from(el("track").children).forEach((button,k2)=>button.setAttribute("aria-pressed",String(k===k2)));
+ el("next").disabled=n===total-1;el("back").disabled=n===0;
+}
+function seek(value){stop();draw(value)}
+function play(){
+ if(handle!==null){stop();return}
+ if(n===total-1)draw(0);
+ function run(){
+  if(n===total-1){stop();return}
+  const k=starts.findLastIndex(q=>n>=q),where=n-starts[k],c=cards[k];
+  const ms=c.wait&&where===data.steps+c.wait?1100:c.body[2*j][where]?.[3]?165:85;
+  handle=setTimeout(()=>{draw(n+1);run()},ms)
+ }
+ el("play").textContent="Pause";run()
+}
+function choose(value){
+ stop();const lesson=el("lesson").value,seed=el("seed").value,which=el("model").value;
+ chosen=data.panels[which+seed+lesson];let count=chosen.tape.length-2;
+ j=Math.min(data.count-1,Math.max(0,Math.trunc(value)||0));el("pair").value=j+1;
+ el("score").textContent=chosen.total+" / "+data.count;
+ el("condition").textContent="Pair "+(j+1)+" · "+(chosen.groups[j]?"Complete":"Missed a requirement");
+ el("note").textContent=notes[lesson]+(["opposite","exchange"].includes(lesson)?" All four clicks switched in "+chosen.opposite+" of 128 pairs.":"");
+ const grid=el("squares");grid.replaceChildren();
+ chosen.groups.forEach((hit,idx)=>{
+  let b=document.createElement("button");b.dataset.pass=String(!!hit);b.title="Pair "+(idx+1)+(hit?" complete":" incomplete");
+  b.setAttribute("aria-label",b.title);b.setAttribute("aria-current",String(idx===j));
+  b.onclick=()=>choose(idx);grid.append(b)
+ });
+ el("win").disabled=!chosen.total;el("fail").disabled=chosen.total===data.count;
+ el("provenance").textContent="Trial data SHA-256 "+chosen.source.slice(0,16)+"…";
+ cards=[...chosen.tape.slice(0,count),chosen.tape[count+Number(el("layout").value)]];
+ let track=el("track");track.replaceChildren();total=0;starts=[];
+ cards.forEach((card,idx)=>{
+  let start=total;starts.push(start);total+=data.steps+(card.wait?card.wait+1:0);
+  let btn=document.createElement("button");btn.textContent=idx===count?"Test":idx===0?"First":lesson==="reverse"?"Changed":"Other "+idx;
+  btn.onclick=()=>seek(start);track.append(btn)
+ });
+ el("seek").max=total-1;seek(0)
+}
+function find(want){for(let i=1;i<=data.count;i++){let x=(j+i)%data.count;if(chosen.groups[x]===want){choose(x);return}}}
+async function load(){
+ let stream=new Blob([Uint8Array.from(atob("__PANELS__"),x=>x.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream("deflate"));
+ data=await new Response(stream).json();
+ for(const field of ["seed","model","lesson"])el(field).onchange=()=>choose(j);
+ el("layout").onchange=()=>{let x=n;choose(j);seek(x)};
+ el("pair").onchange=()=>choose(Number(el("pair").value)-1);
+ el("next").onclick=()=>seek(n+1);el("back").onclick=()=>seek(n-1);el("play").onclick=play;
+ el("seek").oninput=()=>seek(Number(el("seek").value));
+ el("mark").onclick=()=>seek(starts[1]-1);el("finish").onclick=()=>seek(starts.at(-1));
+ el("win").onclick=()=>find(1);el("fail").onclick=()=>find(0);
+ choose(0);el("loading").hidden=true;el("app").hidden=false;
+}
+load().catch(e=>{el("warning").hidden=false;el("warning").textContent="Unable to play the saved trials. "+e.message});
+</script></html>

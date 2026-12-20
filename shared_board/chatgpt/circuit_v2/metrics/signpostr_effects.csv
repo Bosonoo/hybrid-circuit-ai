@@ -1,0 +1,13 @@
+seed,arm,deck,single,delay,twins,crowd,reverse,extra_unsafe,preferred
+1,original,old,0,0,7,-3,7,0,0
+1,original,new,0,0,7,7,3,0,0
+1,contrast,old,0,0,0,4,16,0,0
+1,contrast,new,0,0,0,-3,8,0,0
+2,original,old,0,0,3,-4,6,0,0
+2,original,new,0,0,8,7,7,0,0
+2,contrast,old,0,0,0,4,35,0,0
+2,contrast,new,0,0,0,1,42,0,0
+3,original,old,0,0,4,2,11,0,0
+3,original,new,0,0,4,3,1,0,0
+3,contrast,old,0,0,0,-3,21,0,0
+3,contrast,new,0,0,0,5,21,0,0

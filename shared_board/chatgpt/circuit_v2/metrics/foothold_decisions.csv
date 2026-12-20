@@ -1,0 +1,10 @@
+family,seed,n,account,gap,gap_possible,delayed,own_delay,ceiling_groups,delay_net,ask_net,p_initial,p_write,p_ask,p_query,protect,test_return
+balladlarge,1,288,288,107,107,90,24,0,5,211,1,1,1,1,1,0
+briefbase,1,288,288,87,87,80,26,0,0,194,1,1,1,1,1,0
+equalres,1,288,287,56,56,50,18,3,0,182,1,1,1,1,1,0
+balladlarge,2,288,288,14,14,16,3,0,0,130,1,1,0,1,1,0
+briefbase,2,288,288,0,0,0,0,0,0,154,1,1,1,1,1,0
+equalres,2,288,233,0,0,0,0,0,0,134,0,1,0,1,1,0
+balladlarge,3,288,288,3,3,2,0,0,0,179,1,1,1,1,1,0
+briefbase,3,288,202,2,2,2,0,0,0,59,0,1,0,1,1,0
+equalres,3,288,288,50,50,49,16,1,0,163,1,1,1,1,1,0

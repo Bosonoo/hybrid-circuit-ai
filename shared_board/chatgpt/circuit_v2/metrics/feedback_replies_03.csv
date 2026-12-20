@@ -1,0 +1,9 @@
+arm,seed,deck,field,when,form,feedback,sample,class,first,first_literal,first_timeout,first_mask,first_pieces,immediate,immediate_literal,immediate_timeout,immediate_mask,immediate_pieces,immediate_opposite,immediate_supplied,later,later_literal,later_timeout,later_mask,later_pieces,later_opposite,later_supplied,different,different_literal,different_timeout,different_mask,different_pieces,different_opposite,different_supplied,earlier,earlier_literal,earlier_timeout,earlier_mask,earlier_pieces,neighbour,neighbour_literal,neighbour_timeout,neighbour_mask,neighbour_pieces,rescued,spoiled,collateral,durable,complete,recovered
+onceballadlarge,1,fresh,job,now,0,short,4,7,0,0,0,0,4,0,0,0,0,4,0,0,0,0,0,0,7,0,0,0,0,0,0,4,0,0,0,0,0,0,2,0,0,0,0,2,0,0,0,0,0,0
+onceballadlarge,1,fresh,job,now,0,short,5,7,0,0,0,0,4,0,0,0,0,2,0,0,0,0,0,0,7,0,0,0,0,0,0,3,0,0,0,0,0,0,2,0,0,0,0,1,0,0,0,0,0,0
+onceballadlarge,1,fresh,job,now,0,short,6,7,0,0,0,0,5,0,0,0,0,4,0,0,0,0,0,0,7,0,0,0,0,0,0,3,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,0
+onceballadlarge,1,fresh,job,now,0,short,7,7,0,0,0,0,7,0,0,0,0,7,0,0,0,0,0,0,7,0,0,0,0,0,0,3,0,0,0,0,0,0,7,0,0,0,0,7,0,0,0,0,0,0
+onceballadlarge,1,fresh,job,now,0,short,8,7,0,0,0,0,5,0,0,0,0,3,0,0,0,0,0,0,7,0,0,0,0,0,0,3,0,0,0,0,0,0,4,0,0,0,0,4,0,0,0,0,0,0
+onceballadlarge,1,fresh,job,now,0,short,9,7,0,0,0,0,3,0,0,1,0,12,0,0,0,0,0,0,7,0,0,0,0,0,0,5,0,0,0,0,0,0,5,0,0,0,0,3,0,0,0,0,0,0
+onceballadlarge,1,fresh,job,now,0,short,10,7,0,0,0,0,4,0,0,0,0,4,0,0,0,0,0,0,4,0,0,0,0,0,0,4,0,0,0,0,0,0,1,0,0,0,0,2,0,0,0,0,0,0
+onceballadlarge,1,fresh,job,now,0,short,11,7,0,0,0,0,4,0,0,0,0,4,0,0,0,0,0,0,7,0,0,0,0,0,0,3,0,0,0,0,0,0,2,0,0,0,0,2,0,0,0,0,0,0

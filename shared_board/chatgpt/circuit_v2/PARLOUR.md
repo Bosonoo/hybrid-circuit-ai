@@ -34,3 +34,18 @@ foreach ($i in 1..3) {
 ```
 
 The private root needs QUARTODESK controls, frozen models, the alphabet and glyph fixtures. Public `metrics/parlour_*` files contain scores, confidence, fingerprints and branch coverage. Choice numbers 0, 1 and 2 mean Write, Chat and leave alone. Instruction −1 is the earlier question. The order of the other six is fixed in the case generator. The first reporting check compared numeric dictionary keys to their string representations on disk. Comparing canonical JSON fingerprints resolves the mismatch without changing any trials.
+
+## All eighteen sets of visits
+
+Every one of the 272 comparable application choices from physical visits was reproduced. The direct speaker reached 340 earlier questions across 72 visits. The full target was 360. The live choice was correct with sufficient confidence on 302/340 and the input control on 257/340. Missing prefixes remain ineligible.
+
+On the unfamiliar directives the evaluation reached 272 contexts. Each appeared six times, producing 544 Write, 544 Chat and 544 quiet requests. The count is balanced by instruction. There are fewer distinct contexts and wordings than trials.
+
+| Retained history | Correct with confidence / 1,632 | Proposed an action on quiet requests / 544 |
+| --- | --- | --- |
+| Full | 619 | 376 |
+| Most recent exchange omitted | 642 | 365 |
+| Empty | 644 | 342 |
+| Current input control | 696 | 258 |
+
+The input control had zero context-dependent changes on all 952 paired observations, as predicted. It still proposed acting on almost half of the unfamiliar quiet requests. No eligible fit or control completed even one full six-instruction set. The prediction about omitting the latest exchange on the two original mistakes failed. The apparently stronger input control on unfamiliar directives was weaker on the original questions. These were decisions before movement. [Decisions and coverage](metrics/parlour_decisions.csv) · [Actual window and answer](metrics/parlour_direct.csv) · [First paired histories](metrics/parlour_twins_01.csv).

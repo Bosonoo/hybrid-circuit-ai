@@ -47,3 +47,46 @@ foreach ($i in 1..3) {
 }
 & $py -I -B signpost_scores.py
 ```
+
+## First complete decision
+
+| Memory rule | Single | Delay | Close pictures | Four intervening pairs | Reversal |
+|---|---|---|---|---|---|
+| Signed, seeds 1 / 2 / 3 | 128 / 128 / 128 | 128 / 128 / 128 | 128 / 128 / 128 | 61 / 58 / 58 | 126 / 125 / 125 |
+| GRU, seeds 1 / 2 / 3 | 128 / 128 / 128 | 128 / 128 / 128 | 121 / 125 / 124 | 64 / 62 / 56 | 119 / 119 / 114 |
+
+All counts are out of 128 paired histories with four required final clicks per pair. Both rules followed the opposite assignment in 128 / 128 / 128 pairs when the feedback was inverted, and when the committed values alone were exchanged. With no feedback or after memory erasure neither could complete a pair. No stuck press or applied blank motion. All six failed the interference requirement. Neither the original advantage rule nor the full gate was met. The difference on the most similar pictures and the reversed lesson is descriptive. [Full decisions](metrics/signpost_decisions.csv) · [Pairwise comparison](metrics/signpost_effects.csv) · [Panel audit](metrics/signpost_panels.csv)
+
+The [offline player](signpost_view.py) reconstructs each screen from the verified currents and fresh synthetic layouts. The [blank template](signpost_page.html) includes no trace. On a machine with the private simulations, run `python -I -B signpost_view.py $h (Join-Path $h 'private_readings/two_memories.html')` from PowerShell with a new output filename. This version was checked offline on both histories of the first pair, every board of every panel. A browser reproduced all 7,356 RGB frames across 456 board replays. The checks also covered five display widths, selecting cases, marks, layout change and both controls. Only actual positions appear on the canvas. Rounded command labels are for readers. The panel score always refers to the original hidden assignments, even when a diagnostic should invert the answer.
+
+## SIGNPOSTR, one revision
+
+After a press keep half the difference between selected and unselected appearance instead of the selected key alone. It reverses when the choice changes. This is an extra designed operation, a second evaluation of an existing projection on an unchanged frame in the implementation, and zero extra values or trainable coefficients. The demonstrated tiles are recovered as a pair from the two options in the original lessons. Neither the later correct option nor its location enters this difference. Every demonstration is replayed in the original order. Match the hash of the 1,600 training batches, initialisation and held hand. The ordinary and revised readers each get the original questions and a second held deck. Their weights are frozen during evaluation.
+
+The second packet uses 1,280 ordinary and 256 lookalike drawings disjoint from those in the initial experiment and the 4,096 practice tiles. Drawing seed 8147359, layout seed 8147369. The initial attempt to seal the deck exposed a local variable shadowing the new generator. Renamed that function before training. The seal is `40b166e81ebe096255b43722a48f1cd4ad8d307b1dc2f8ab003fa0bee06f3373`. Nine tests passed, including visual transition parity for all six supervised choices and a check that reversing only the selected side reverses just the transient trace.
+
+```powershell
+& $py -B -m unittest test_signpost test_signpostr
+foreach ($i in 1..3) {
+    & $py -I -B -u signpostr_train.py $h $i
+    & $py -I -B -u signpostr_run.py $h $i
+}
+& $py -I -B signpostr_scores.py
+```
+
+[Change in wiring and pictures](signpostr_world.py) · [Matched course](signpostr_train.py) · [Test and independent replay](signpostr_run.py) · [Scores](signpostr_scores.py) · [Tests](test_signpostr.py)
+
+## Finished comparison with changed pictures
+
+Each entry is a number of **complete opposite pairs** out of 128 after four other lessons. The mixture is an engineered difference of the two pictured options. It is available only at the time of a choice. The extra pictured features are discarded before subsequent feedback arrives.
+
+| Body and packet | Original trace, seeds 1 / 2 / 3 | Difference trace, seeds 1 / 2 / 3 | Change |
+| --- | --- | --- | --- |
+| Signed, earlier | 61 / 58 / 58 | 90 / 90 / 91 | +29 / +32 / +33 |
+| Signed, fresh | 56 / 69 / 62 | 79 / 87 / 92 | +23 / +18 / +30 |
+| GRU, earlier | 64 / 62 / 56 | 86 / 86 / 94 | +22 / +24 / +38 |
+| GRU, fresh | 49 / 62 / 59 | 82 / 86 / 87 | +33 / +24 / +28 |
+
+On fresh drawings the revised signed circuit also got 125 / 128 / 128 single-lesson, delayed, near-twin and reversed pairs. Swapping the 32 stored values or inverting the feedback gave 125 / 128 / 128 opposite answers. With no feedback or erased memory it completed zero opposed pairs. The revised GRU had the same fresh single, delay and near-twin counts. Its fresh reversals were 117 / 86 / 107. All comparisons had zero counted unsafe outcomes on this small task.
+
+I expected at least 80 interference successes and at least 20 gained on each fresh signed fit. The first prediction missed by one in seed 1. The gain missed by two in seed 2. All interference counts were below the original 96 threshold. The predicted 10-pair advantage over the GRU failed on every fresh fit. The improvement through representing both alternatives is worth keeping as a lead. No second revision or general capability claim. [Per-fit counts](metrics/signpostr_decisions.csv) · [Gains and losses](metrics/signpostr_change.csv) · [Cross-family comparison](metrics/signpostr_effects.csv).

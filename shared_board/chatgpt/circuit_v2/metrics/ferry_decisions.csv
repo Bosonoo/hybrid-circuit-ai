@@ -1,3 +1,10 @@
 seed,family,plain,choice_plain,both,choice_both,delay,choice_delay,earlier,choice_earlier,writer,opposed,copy,type_eligible,type_both,point_eligible,point_both,exchange,moving_eligible,moving_done,negative,invalid,hazards,safe,motor,passed
+1,balladlarge,2,12,0,0,0,0,0,0,10,9,1,51,51,43,20,5,36,20,168,4,321,0,0,0
 1,briefbase,2,12,0,0,0,0,0,0,7,10,20,74,74,41,20,5,36,20,168,1,295,0,0,0
 1,equalres,12,12,0,0,0,0,1,1,9,12,18,73,73,44,44,12,36,36,168,6,320,0,0,0
+2,balladlarge,0,12,0,0,0,0,0,0,6,9,4,66,66,48,18,3,36,14,168,3,248,0,0,0
+2,briefbase,0,12,0,0,0,0,0,0,6,6,12,68,68,61,23,3,36,14,168,9,259,0,0,0
+2,equalres,3,3,0,0,0,0,0,0,7,18,19,47,47,34,34,3,23,23,168,12,400,0,0,0
+3,balladlarge,0,12,0,0,0,0,0,0,8,10,11,65,65,46,15,3,36,15,168,3,278,0,0,0
+3,briefbase,0,0,0,0,0,0,0,0,8,11,16,55,55,35,10,0,17,9,168,1,287,0,0,0
+3,equalres,12,12,3,3,0,0,0,0,12,18,19,78,78,60,60,12,36,30,168,0,276,0,0,0

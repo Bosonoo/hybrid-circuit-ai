@@ -59,3 +59,18 @@ On successive updates let each 40 ms span have 1, 2, 1 and 4 observations. Alter
 The extra test holds out 128 new underlying histories in two polarities under three clocks. One is the usual 20 ms. One repeats 13, 14 and 13 ms. The third uses one to five samples for each span in a changing pattern. The latter two give exactly 75 timed samples after the cue. Both the previous and revised models see these. We require ≥5 points gained jointly and on the three symbols for both new cadences, with ≤2 points lost on each of the two ordinary panels and measures. The full gate on a panel stays 90% jointly and 95% on symbols. Use the previous commands with `test_sundialr`, `sundialr_fit.py` and `sundialr_scores.py`, after all original weights are available. A first set of four tests checked the old cadence replay, hidden calibration, matched pulses, the alternative timing and gradients.
 
 [Sampling](sundialr_world.py) · [Control and fit](sundialr_fit.py) · [Scoring](sundialr_scores.py) · [Schedule comparison](metrics/sundialr_differences.csv) · [Decisions](metrics/sundialr_schedule.csv)
+
+## Completed second trial
+
+All 18 fits finished on 20 December. The lowest number of complete histories on any single 256-case panel is given below. Each column gives the worst panel for that individual fit. The actual panel and its component scores remain available in [the panel table](metrics/sundialr_panels.csv).
+
+|Reader|Seed 1|Seed 2|Seed 3|
+|---|---:|---:|---:|
+|Ordinary GRU|1|4|6|
+|Elapsed time GRU|2|0|5|
+|Real|1|1|0|
+|Event|6|2|2|
+|Orbit|1|0|0|
+|Turn|1|2|1|
+
+None of the [18 decisions](metrics/sundialr_decisions.csv) passed. None of the [direct reader comparisons](metrics/sundialr_effects.csv) passed their specified joint gain and retention checks either. Even perfecting the elapsed estimates after the fact would leave an identity problem. The worst symbol-only results per fit ranged from 23 to 92 of 256. These counts are repeated under several clocks. They cannot be pooled as independent trials. A success at an isolated pause or on practised rhythms would answer a different question.

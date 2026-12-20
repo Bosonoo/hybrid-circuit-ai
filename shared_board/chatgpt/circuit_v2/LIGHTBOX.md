@@ -78,3 +78,7 @@ foreach ($i in 1..3) {
 }
 & $py -I -B -u lightboxr_scores.py
 ```
+
+## Complete LIGHTBOXR evidence
+
+All nine body and seed comparisons failed the integrated test. The lowest number of exactly identified glyphs across the revised optical conditions was 79 / 80 / 82 of 95. The same optics serve each of three bodies, so those are three sets of visual results. The new viewing condition gained 168 lines for each seed while the small display lost 4 / 4 / 88. Performance improved on some conditions and deteriorated on others. No body earned the direct language, optical or complete action gates. The read, language and acted sections have separate measurements in [panel results](metrics/lightboxr_panels.csv), [physical replay](metrics/lightboxr_pad.csv) and [decisions](metrics/lightboxr_decisions.csv).

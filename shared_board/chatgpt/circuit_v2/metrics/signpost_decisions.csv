@@ -1,0 +1,7 @@
+seed,kind,single,delay,twins,crowd,reverse,missing,erased,inverted,transfer,unsafe,exact,effect,targets,predicted_single,predicted_crowd,passed
+1,signed,128,128,128,61,126,0,0,128,128,0,1,1,0,1,1,0
+1,gru,128,128,121,64,119,0,0,128,128,0,1,1,0,1,1,0
+2,signed,128,128,128,58,125,0,0,128,128,0,1,1,0,1,1,0
+2,gru,128,128,125,62,119,0,0,128,128,0,1,1,0,1,1,0
+3,signed,128,128,128,58,125,0,0,128,128,0,1,1,0,1,1,0
+3,gru,128,128,124,56,114,0,0,128,128,0,1,1,0,1,1,0

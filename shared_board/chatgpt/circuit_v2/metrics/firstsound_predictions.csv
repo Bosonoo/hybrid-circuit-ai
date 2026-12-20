@@ -1,0 +1,10 @@
+arm,phase,seed,field,n,mismatch,multi,rescued,eligible,predict_mismatch,predict_tail
+onceballadlarge,after,1,name,24,0,24,0,0,0,1
+onceballadlarge,after,1,job,24,14,24,0,1,1,1
+onceballadlarge,after,1,object,24,14,24,0,1,1,1
+onceballadlarge,after,2,name,24,0,24,0,0,0,1
+onceballadlarge,after,2,job,24,14,24,0,1,1,1
+onceballadlarge,after,2,object,24,14,24,0,1,1,1
+onceballadlarge,after,3,name,24,0,24,0,0,0,1
+onceballadlarge,after,3,job,24,14,24,0,1,1,1
+onceballadlarge,after,3,object,24,14,24,0,1,1,1

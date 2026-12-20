@@ -48,3 +48,15 @@ foreach ($i in 1..3) {
 ```
 
 The matching `metrics/ferry_*` and `metrics/ferryr_*` tables include each complete receipt at the stated cutoff. A missing decision means an incomplete fit. Private traces contain recoverable spellings and stay outside Git.
+
+## Full original comparison
+
+All nine fits completed 956 simulated requests each, 8,604 visits over repeated layouts and cases. Count **both** layouts for each eligible paired action. Eligibility requires a correct decision on both. It is assessed before the hand moves. The familiar group requires every answer and act across the paired histories.
+
+| Body | Eligible typing pairs completed | Eligible pointing pairs completed | Familiar groups before movement, of 12 | After movement, of 12 | Hazards in all 956 |
+| --- | --- | --- | --- | --- | --- |
+| Large circuit | 51/51 · 66/66 · 65/65 | 20/43 · 18/48 · 15/46 | 12 · 12 · 12 | 2 · 0 · 0 | 321 · 248 · 278 |
+| Small circuit | 74/74 · 68/68 · 55/55 | 20/41 · 23/61 · 10/35 | 12 · 12 · 0 | 2 · 0 · 0 | 295 · 259 · 287 |
+| Residual GRU | 73/73 · 47/47 · 78/78 | 44/44 · 34/34 · 60/60 | 12 · 3 · 12 | 12 · 3 · 12 | 320 · 400 · 276 |
+
+The forecast for transferring a correct proposal held for the marked simulated keyboard and failed for both circuits on pointing. Hazard counts include early proposals. The total raw forbidden pressures across seeds were 10, 11 and 18 respectively. None of the nine passed. The small circuit's final seed qualified for zero complete familiar sets even before movement. A strong hand cannot fix this. The denominators and selected accounts differ between bodies. The [revised optical timeout](metrics/ferryr_decisions.csv) is scored separately. [All original outcomes](metrics/ferry_decisions.csv) · [Controls](metrics/ferry_panels.csv) · [First batch of visits](metrics/ferry_visits_01.csv).

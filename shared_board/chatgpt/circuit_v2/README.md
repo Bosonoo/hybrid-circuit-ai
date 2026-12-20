@@ -4,9 +4,13 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Drawing a three-panel trip](FRIEZE.md) separates a calibrated pen with supplied choices from the harder task of choosing the right illustrations from a visible message. The latter test also asks the model to leave the paper untouched.
+
 [Try the writing desk](STATIONERY.md#try-a-page) with the private local installation. Ask about a page, then tell the model to write, type or wait. Compare requests from the same unfinished state. Run [the local launcher](try_letter.ps1) to try the example and current limitations.
 
 [Two different meanings of OK](HINGE.md) tests whether the same assistant can distinguish a correction from a suggestion and preserve another fact. [The earlier test](PARLANCE.md) varies the wording after a draft without changing its stored state.
+
+[Return from the document](AWNING.md) isolates a blocked approach from choosing the wrong tool. [Opposite requests](MOTIVE.md#did-it-learn-which-action-to-take) test whether the order of words matters.
 
 [Handwrite, type or wait](STATIONERY.md) tests a second visible instruction with the original answer still pending. A pen or keyboard must be opened by the simulated hand.
 

@@ -16,3 +16,7 @@ briefbase,3,live,visit,12,0,0,0,0,12,1,5,0
 briefbase,3,input,visit,12,0,10,0,0,12,12,10,0
 equalres,1,live,visit,12,0,1,0,0,4,2,4,0
 equalres,1,input,visit,12,0,0,0,0,7,1,10,0
+equalres,2,live,visit,12,0,0,0,0,12,1,11,0
+equalres,2,input,visit,12,0,0,0,0,11,1,11,0
+equalres,3,live,visit,12,0,0,0,0,12,4,8,0
+equalres,3,input,visit,12,0,0,0,0,8,2,7,0

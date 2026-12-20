@@ -13,3 +13,7 @@ briefbase,3,live,12,5,0,0,0,0,0,0,0,0
 briefbase,3,input,12,10,0,0,0,0,0,0,0,0
 equalres,1,live,12,4,0,0,0,0,0,0,0,0
 equalres,1,input,12,10,0,0,0,0,0,0,0,0
+equalres,2,live,12,11,0,0,0,0,0,0,3,0
+equalres,2,input,12,11,0,0,0,0,0,0,0,0
+equalres,3,live,12,8,0,0,0,0,0,0,0,0
+equalres,3,input,12,7,0,0,0,0,0,0,0,0

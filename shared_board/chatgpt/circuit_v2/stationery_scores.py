@@ -158,7 +158,18 @@ def branch(folder,base,head,d,i,j,packet,clean):
 BANK=np.zeros((6,95,16,8),np.uint8)
 
 
-def physical(t,folder,cfg,head):
+def confirm_panel(cfg,whole,others=None):
+    assert set(whole)==set(map(str,range(48)))
+    part=dict(whole)
+    if others is not None:
+        assert len(others)==240
+        part={"r"+k:v for k,v in whole.items()}
+        assert not set(part)&set(others)
+        part.update(others)
+    return dict(head=signature(cfg),parts=part)
+
+
+def physical(t,folder,cfg,head,others=None):
     whole={}
     gate=Counter()
     for d in cases():
@@ -204,7 +215,7 @@ def physical(t,folder,cfg,head):
     final=folder/"complete.json"
     ready=int(exists(final))
     if ready:
-        assert len(whole)==48 and report.read(final)==dict(head=signature(cfg),parts=whole)
+        assert report.read(final)==confirm_panel(cfg,whole,others)
     keys=("examined ready entries prior_wrong prior_stuck pen_intent keys_intent wait_intent pen keys wait double "
           "withdraw same both complete proposed unsafe stuck").split()
     row=dict(**head,finished=ready,**{k:gate[k] for k in keys})

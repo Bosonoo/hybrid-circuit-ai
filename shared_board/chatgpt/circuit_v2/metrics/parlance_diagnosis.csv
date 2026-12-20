@@ -1,0 +1,5 @@
+arm,condition,net_min,lure_drop_min,reliable,specific
+onceballadlarge,plan_choice,6,0,1,0
+onceballadlarge,swap_choice,0,0,0,0
+onceballadlarge,choice_plan,0,0,0,0
+onceballadlarge,choice_label,0,0,0,0

@@ -1252,8 +1252,8 @@ def report():
     import place_scores
     import rollcall_scores
     import freshink_scores
-    import quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores,bookplater_scores,penname_scores,orchard_stop_scores,aside_scores,motive_scores,orchard_echo_scores,orchard_restarts_scores,canopy_scores,parlance_scores,motiver_scores,stationery_scores,hinge_scores,liftoff_scores
-    for study in (place_scores,rollcall_scores,freshink_scores,quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores,bookplater_scores,penname_scores,orchard_stop_scores,aside_scores,motive_scores,orchard_echo_scores,orchard_restarts_scores,canopy_scores,parlance_scores,motiver_scores,stationery_scores,hinge_scores,liftoff_scores):
+    import quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores,bookplater_scores,penname_scores,orchard_stop_scores,aside_scores,motive_scores,orchard_echo_scores,orchard_restarts_scores,canopy_scores,parlance_scores,motiver_scores,stationery_scores,hinge_scores,liftoff_scores,stationeryr_scores,awning_scores,residue_scores,frieze_scores
+    for study in (place_scores,rollcall_scores,freshink_scores,quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores,bookplater_scores,penname_scores,orchard_stop_scores,aside_scores,motive_scores,orchard_echo_scores,orchard_restarts_scores,canopy_scores,parlance_scores,motiver_scores,stationery_scores,hinge_scores,liftoff_scores,stationeryr_scores,awning_scores,residue_scores,frieze_scores):
         study.emit()
     import spacebar_scores
     spacebar_scores.emit()

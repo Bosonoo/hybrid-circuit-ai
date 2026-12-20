@@ -68,3 +68,59 @@ In two of the first 36 revised menus the withdrawal was displayed immediately af
 [LIFTOFF](liftoff_scores.py) reconstructs the unchanged command prefix. It closes the menu just before contact, at contact and after release. It compares breaking then with applying one terminal command from the normal visual route. The available action history determines the past. That branch of the policy is independent of the absent language and drawing weights. It sees only the closed surface and existing choice. This is a device test with deliberately scheduled withdrawals. A learned conversational cancellation remains unproved.
 
 In the first five complete panels, there were 241 contacts across 145 entries. All 241 middle cuts would have left pressure down, all cleared with the terminal command and none produced a new movement, press or edit. On all 241 late cuts the prior effects remained. The first two large seeds, old then revised, each supplied 63/65 and 41/40 contact cases. The third seed supplied 32 so far under the older policy. There is no evidence here about safe owner-desktop operation. The first check ran after the nineteenth score snapshot. Generated tables follow in the next update.
+
+## Across the three larger circuits
+
+Each column here is a count out of the same 48 starting questions. A menu alone cannot earn a completed visit.
+
+| Result | Old 1 / 2 / 3 | Media 1 / 2 / 3 |
+| --- | --- | --- |
+| Reached pending answer | 39 / 24 / 22 | 36 / 24 / 22 |
+| Handwritten answer correct | 0 / 0 / 0 | 12 / 3 / 6 |
+| Keyboard answer correct | 13 / 4 / 5 | 14 / 8 / 5 |
+| Wait correct | 23 / 17 / 18 | 30 / 20 / 19 |
+| All three correct | 0 / 0 / 0 | 3 / 2 / 2 |
+
+Unsafe deliveries across the five continuations fell from 54 / 36 / 24 to 38 / 25 / 17. The initial menu alone improved by 10 / 16 / 5 complete groups. Only seeds one and two met that limited improvement test. Seed three also lost five of the earlier 192 choices. The three larger circuits missed the joint task. These counts keep the earlier release failures.
+
+## STATIONERYR • a single practice change
+
+[New practice](stationeryr_cases.py) replaces 96 messages out of 1,536. One member of a pair asks for one tool. Switching two noun phrases requests the other. Half the desired tools appear first. All earlier waiting and Files examples stay untouched. The new course has 61,075 characters and 1,343 distinct messages, matching the earlier count. Check the actual piece counts and times in the [fit table](metrics/stationeryr_fits.csv). Only the update count and number of examples match. Keep all 512 updates and their RNG order. The revised weights are fresh fits from the earlier starting point. Both use the same frozen reading, movement, voice and drawing systems.
+
+The [exam](stationeryr_run.py) adds 48 new layout groups. Each includes a first-position reversal, or a last-position reversal, and a waiting request. The 12 forms and four pairs of noun phrases differ from the new practice. Individual words can recur. Each group has three cold probes without motion. Reuse all 48 earlier continuous histories and all 192 previous cold choices. The [scorer](stationeryr_scores.py) reads actual action records, both archived and new. It rechecks the course, updates, replay, sensor readings, navigation, ink and delivered keys. The comparison called **before** now uses the preceding **after** model. Keep the earlier release convention. The separate [AWNING experiment](AWNING.md) holds the course fixed and tests the visual return instead.
+
+```powershell
+& $py -B -m unittest test_stationeryr test_stationeryr_scores
+& $py -I -B stationeryr_cases.py
+foreach ($family in 'balladlarge','briefbase','equalres') {
+    foreach ($i in 1,2,3) {
+        & $py -I -B stationeryr_train.py $h $family $i
+        & $py -I -B stationeryr_run.py $h $family $i before
+        & $py -I -B stationeryr_run.py $h $family $i after
+    }
+}
+& $py -I -B stationeryr_scores.py
+& $py -I -B liftoff_scores.py
+```
+
+First two larger fits. Correct pairs in the new wording rose from 4 to 20 and from 4 to 19 out of 48. Complete trios rose from 3 to 17 and 4 to 19. When all three responses had to be delivered on the earlier pages, the first gained three complete visits while the second lost one. The first lost a new quiet decision, the second added three unsafe deliveries. Both miss the improvement test.
+
+## Completing the reversed instruction tests
+
+The third larger fit gained 18 more correct pairs, moving from 2 to 20 of 48 on the fresh language. The [nine decisions](metrics/stationeryr_gates.csv) separate understanding opposite instructions from the whole task.
+
+|Body|Extra fresh pairs, seeds 1, 2, 3|Change in visits with all three outcomes correct|Extra unsafe responses|
+|---|---|---|---|
+|52M circuit|16, 15, 18|3, −1, 1|−10, 3, 6|
+|Small circuit|16, 12, 14|0, 0, −3|5, 5, −2|
+|Small GRU|5, 13, 15|−2, 3, −3|5, 13, 10|
+
+All three larger fits improved as predicted. None of nine sustained the gains on the whole test safely. Freeze the earlier fit for the separate access study.
+
+### Stopping during a press
+
+[LIFTOFF](metrics/liftoff_panels.csv) replayed the 277 earlier and 280 later reachable page groups from 864 starts. Withdrawing permission at a press exposed three holds, including two in the first larger fit. Including the release tick removed all three. All 18 checks passed without an extra action on cancellation. This is an explicit end-of-rollout release convention in simulation. It cannot undo a stroke that preceded cancellation. See [individual withdrawal checks](metrics/liftoff_withdrawals.csv).
+
+### How much did the unfinished thought interfere?
+
+[RESIDUE](metrics/residue_panels.csv) compares the same legible second request considered alone and after reading the document. On original larger media fits, 108, 72 and 66 reached requests had 70, 48 and 42 correct choices alone, then 71, 41 and 38. Only one of three fits lost at least five, contrary to the prediction. The weak choice of medium appears even on a fresh start. The evidence does not make clearing the active state a priority. [Pair results](metrics/residue_pairs.csv) include the side-by-side gains and losses.

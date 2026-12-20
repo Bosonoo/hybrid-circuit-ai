@@ -322,3 +322,11 @@ Posted costs are USD 25.332, including USD 1.124 for ORCHARD on the active machi
 ### 20 December, 13:00:48 UTC • statement check
 
 USD 25.490 total, of which USD 1.282 is on the one active worker. USD 3.997 covers estimated remaining liability and posting lag. STATIONERY and its optional in-memory comparison are local. LIFTOFF reuses applied signals locally. There is no separately billed evaluation worker.
+
+### 20 December, 13:18:45 UTC • one active worker
+
+Posted V2 charges were USD 25.622 including USD 1.414 for ORCHARD. The conservative estimate for unposted and remaining liability was USD 3.865. No added rental charge for the new local menu, replay or pressure checks. HINGE baseline measurements use local resources.
+
+### 20 December, 13:54:35 UTC • original and paired chapter courses
+
+The first ten V2 rentals total USD 24.208 posted. The only active rental, ORCHARD, shows USD 1.686, giving USD 25.894 posted. Allow another USD 3.593 for delayed billing and remaining exposure under the existing stop. This allowance is an upper estimate. The study of illustration contacts and training to interpret travel requests are local. No HINGE worker at this cutoff.

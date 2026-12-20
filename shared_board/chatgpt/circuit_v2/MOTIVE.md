@@ -109,3 +109,15 @@ All 36 fits now have the same 192 new requests, the previous 192 and the five sh
 The balanced selective fits correctly identified 180 / 187 / 185, 186 / 184 / 184 and 185 / 181 / 188 respectively before movement. All fits missed the joint gate. Only the residual GRU completed 40 groups of four on any seed. It reached 43 in the last seed but made an unsafe contact.
 
 On leading-Tale Files, balancing with selection restored the larger model from 5 / 8 / 3 to 47 / 48 / 48 choices out of 48. The prediction of at least ten more on two seeds held on all three. With the selective read held fixed, the changes in complete groups of four were +13 / +9 / +10, +8 / +12 / +11 and +11 / +14 / +13 respectively, without an increase in unsafe actions. Selection alone on top of balanced practice increased complete groups by 9 / 4 / 9 for the larger model. That misses the five-group minimum on seed two. With balanced practice, spreading the trained large model's conductances at test time cost 21 / 13 / 11 correct groups before movement. This helps separate what the reader learned from what was lost under the cursor. The larger model did not lead throughout. The control model also benefited. Full visits, including writing and consulting a page, remain separately scored.
+
+## Did it learn which action to take?
+
+Across all nine [MOTIVER evaluations](metrics/motiver_panels.csv), every revised policy got both halves of many more pairs right. Each pair asks for a different action using the same words, same displayed controls and matching subword counts. Each panel has 192 prompts on 48 layouts, two reversals per layout. The initial 192 menu trajectories from CANOPY reproduced in every fit. Eight panels per checkpoint include cold optical diagnostics and actual simulated contacts.
+
+| System | Opposite requests correct together, previous → revised out of 96 | Unsafe on those 192 new requests | Correct on 192 previous requests, difference |
+| --- | --- | --- | --- |
+| 52M | 5 → 68, 11 → 72, 11 → 74 | 76 → 17, 62 → 14, 54 → 7 | +7, −6, −4 |
+| Smaller circuit | 6 → 62, 4 → 68, 3 → 58 | 62 → 24, 55 → 21, 56 → 25 | −5, +1, −8 |
+| Matched small GRU | 4 → 54, 6 → 76, 3 → 60 | 66 → 14, 73 → 13, 41 → 15 | −3, +8, −9 |
+
+The revised 52M policy got 33 / 34 / 40 pairs when the desired action came first, and 35 / 38 / 34 when it came last. Removing contextual signals cost every model all its pairs. This tests order in a restricted problem. It does not show that each model can use an arbitrary instruction safely. Even the best score, 76 by the smaller GRU, misses 80. All nine missed the joint [gate](metrics/motiver_gates.csv). Only large seed one and GRU seeds one and two met the narrower improvement test with retention and no increase in unsafe acts on either set. This agrees with the prediction about harm to older skills.

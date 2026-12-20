@@ -4,15 +4,19 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Try the notebook](BOOKPLATE.md) to test whether a reply follows a visible document. Exchange two pages from the same saved state, then hide the page. The first 52M run got 20 of 48 sets right and failed all 12 full writing visits. [Compare long drafts](FRESHINK.md) with two checked courses. Reducing the reward for ordinary prose reduced measured reuse but also removed every 1,200-word draft from the larger models in that condition. [Changing the teaching stories](ORCHARD.md) is a separate experiment.
+
+[Try the simulated desk](DOORWAY.md) with a local checkpoint. The same language circuit reads a line on a marked desktop, chooses Write, Chat or stillness and tries to type its response by moving a simulated pointer over the keys. It sometimes acts on a request for silence. Keep it inside the simulator.
+
 Every variant [kept up with the moving target](DISTRICT.md), but none passed the concurrent memory task. A second course changes what the model gets to explore. [Changing a spelling boundary](TYPECASE.md) improved readout with only two additional successful circuit visits.
 
-[Recognising names and saying them](RECALL_TESTS.md) compares an unaided reply with selecting a likely spelling. [Protecting groups of rows](QUARTERS.md) and [time to decide](TIDEMARK.md) test what can be recovered from one live state. [Choosing what to store before speaking](WEFT.md) tests a learned way of writing words to four anonymous rows, with and without feedback. [Training for less repetition](FRESHINK.md) tests whether a long story can be told without recycling long passages of the training material. A registration or an unfinished arm earns no pass.
+[Recognising names and saying them](RECALL_TESTS.md) compares an unaided reply with selecting a likely spelling. [Protecting groups of rows](QUARTERS.md) and [time to decide](TIDEMARK.md) test what can be recovered from one live state. [Choosing what to store before speaking](WEFT.md) tests a learned way of writing words to four anonymous rows, with and without feedback. [Teaching which fact changes](TAPESTRY.md) tests whether a correction and a question can reach the same memory. [Training for less repetition](FRESHINK.md) tests whether a long story can be told without recycling long passages of the training material. [Changing the source of the stories](ORCHARD.md) separates new practice from an extra penalty for choosing the wrong name. A registration or an unfinished arm earns no pass.
 
 [One way of speaking at the visible keyboard](DAYBOOK.md) combines the latest language circuits with the pointer. The [question-order test](SECONDASK.md) asks how a second message could replace all 32 recent records even when the reply is still correct.
 
 [More live memory](LOFT.md) gives the same trained writer four times the rolling space. Its control disconnects just the older rows.
 
-[The notebook](NOTEBOOK.md) asks whether the pointer can save an entry, revise it, reopen it and answer from whatever is visible. [Whose words overwrite a thought?](SATCHEL.md) changes the speaker while keeping words fixed. [Learning which changes to accept](KEEPER.md) compares an explicit teacher with the effect of a memory decision on the answer it will give later.
+[Returning to a story](BOOKPLATE.md) asks the same question with the circuit’s own document, a different draft or a blank page. [The notebook](NOTEBOOK.md) asks whether the pointer can save an entry, revise it, reopen it and answer from whatever is visible. [Whose words overwrite a thought?](SATCHEL.md) changes the speaker while keeping words fixed. [Learning which changes to accept](KEEPER.md) compares an explicit teacher with the effect of a memory decision on the answer it will give later.
 
 [Can the writer keep talking about the story?](SPINDLE.md) asks for the object and occupation, then branches into changing the plan or only discussing it. The comparison includes short nonstory requests, roles and withheld number pairs. A direct writing result cannot certify a physical desktop visit.
 

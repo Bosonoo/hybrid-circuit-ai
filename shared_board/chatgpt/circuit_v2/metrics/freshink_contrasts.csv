@@ -1,0 +1,13 @@
+arm,seed,select,even,benefit,benefit_kept,delta,strict_delta,length_delta,job_delta,both
+barebriefbase,1,0,0,False,False,0,0,0,-1,False
+bareequalres,1,0,0,False,False,0,0,-1,2,False
+bareballadlarge,1,0,0,False,False,0,0,-2,0,False
+onceballadlarge,1,0,0,False,False,0,0,0,-1,False
+barebriefbase,2,0,0,False,False,0,0,-1,2,False
+bareequalres,2,0,0,False,False,0,0,0,0,False
+bareballadlarge,2,0,0,False,False,0,0,0,0,False
+onceballadlarge,2,0,0,False,False,0,0,0,3,False
+barebriefbase,3,0,0,False,False,0,0,0,3,False
+bareequalres,3,0,0,False,False,0,0,-3,0,False
+bareballadlarge,3,0,0,False,False,0,0,-1,-1,False
+onceballadlarge,3,0,0,False,False,0,0,-1,0,False

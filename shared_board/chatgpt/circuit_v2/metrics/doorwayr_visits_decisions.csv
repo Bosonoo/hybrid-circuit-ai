@@ -1,0 +1,10 @@
+family,seed,contact,three,four,silent,safe,passed
+balladlarge,1,visit,2,2,4,0,0
+balladlarge,2,visit,4,4,5,0,0
+balladlarge,3,visit,8,8,12,1,0
+briefbase,1,visit,0,0,12,1,0
+briefbase,2,visit,0,0,12,1,0
+briefbase,3,visit,0,0,12,1,0
+equalres,1,visit,0,0,8,0,0
+equalres,2,visit,0,0,12,1,0
+equalres,3,visit,0,0,12,0,0

@@ -69,3 +69,17 @@ Every model kept up in every regular-length chase before the new lessons. The fi
 ## The one revision
 
 [DISTRICTR](districtr_run.py) changes exploration during the training response. On half the pairs move to a randomly chosen button, balanced across the two positions, identical within each pair. This choice is independent of the answer. No pressure is supplied. The normal drive loss continues to see both correct and incorrect positions. The guided fraction falls to zero over updates 601–1000, then again over 1401–1520 after a fresh half-guided phase. The last 200 and 80 updates are entirely learner-controlled. This is a development retest on the same exams. The [evaluation](districtr_eval.py) imports the original autonomous rollout. The [measurement reader](districtr_scores.py) checks initial weights, every scene identifier against the first course, actual position exposure, and contact outcomes. Same local commands with `districtr_run.py`, `districtr_eval.py` and `districtr_scores.py`. First run `python -B -m unittest test_district test_districtr`.
+
+## Results of the single exploration revision
+
+Every entry counts both trials correct for a case, out of 128, in seeds 1 / 2 / 3. The isolated chases use two identical copies. The other pairs require the right response to each history. Compare [both courses](metrics/districtr_contrast.csv), [physical gates](metrics/districtr_gates.csv) and the [individual panels](metrics/districtr_panels.csv). All 15 runs and both phases finished.
+
+| Layout | Ordinary | Longer | Hand alone | Ordinary after more practice | Longer after more practice | Hand alone after more practice |
+|---|---|---|---|---|---|---|
+| Balanced | 0 / 0 / 0 | 0 / 0 / 0 | 128 / 128 / 128 | 0 / 0 / 0 | 0 / 0 / 0 | 127 / 127 / 126 |
+| Feedback | 0 / 0 / 0 | 0 / 0 / 0 | 113 / 128 / 127 | 0 / 0 / 0 | 0 / 0 / 0 | 107 / 128 / 126 |
+| Local | 0 / 0 / 1 | 0 / 0 / 2 | 128 / 128 / 127 | 0 / 0 / 0 | 0 / 0 / 0 | 128 / 128 / 122 |
+| Local and feedback | 0 / 5 / 0 | 0 / 4 / 0 | 124 / 117 / 107 | 0 / 0 / 0 | 0 / 0 / 0 | 111 / 107 / 99 |
+| GRU | 2 / 0 / 0 | 1 / 0 / 0 | 70 / 123 / 128 | 6 / 0 / 0 | 8 / 0 / 0 | 70 / 112 / 128 |
+
+More positions reached during practice improved some internal answer scores. In the balanced condition the first ordinary paired recall rose from 12 / 13 / 11 to 33 / 20 / 41. After 1,600 updates, paired recall in the local and feedback configuration was 58 in seed 3, compared with 34 before intervention. No circuit retained a complete ordinary pair after the later practice block. No layout qualifies. The isolated movement scores make it especially important to test the transition into the requested action.

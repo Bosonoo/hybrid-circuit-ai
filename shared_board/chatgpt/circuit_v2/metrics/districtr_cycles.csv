@@ -13,3 +13,4 @@ balanced,3,-4,-2,0,0,False
 feedback,3,3,-8,0,0,False
 local,3,0,1,0,1,False
 both,3,8,3,0,0,True
+gru,3,-2,1,0,0,False

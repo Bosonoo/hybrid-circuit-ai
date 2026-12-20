@@ -1251,8 +1251,8 @@ def report():
     import place_scores
     import rollcall_scores
     import freshink_scores
-    import quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores
-    for study in (place_scores,rollcall_scores,freshink_scores,quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores):
+    import quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores
+    for study in (place_scores,rollcall_scores,freshink_scores,quarters_scores,quarterss_scores,districtr_scores,tidemark_scores,weft_scores,swatch_scores,weftr_scores,doorway_scores,shutter_scores,doorwayr_scores,orchard_scores,tapestry_scores,bookplate_scores,interline_scores):
         study.emit()
     import spacebar_scores
     spacebar_scores.emit()

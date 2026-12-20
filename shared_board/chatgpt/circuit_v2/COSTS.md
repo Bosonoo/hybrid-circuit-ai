@@ -274,3 +274,29 @@ FRESHINK USD .641 posted and nine previous orders USD 22.451, for USD 23.092 pos
 ### 20 December at 08:00:11 UTC
 
 USD 23.246 posted, including USD .795 on the only active V2 order and USD 22.451 across the nine closed orders. USD 4.401 remains as a conservative allowance for this order and delayed costs. SWATCH and the practice variation use existing hardware. No new rental.
+
+### 20 December at 08:20:13 UTC
+
+USD 23.398 posted across all V2 orders. The only active order, FRESHINK, accounted for USD .947. The other nine orders were closed with USD 22.451 posted. Maximum unposted allowance USD 4.249. Two unrelated exited entries excluded. DOORWAY, SHUTTER and the live simulation work use local hardware.
+
+### 20 December at 08:39:02 UTC
+
+USD 23.535 posted, including USD 1.084 on the only active worker. Maximum further allowance USD 4.112. The earlier nine charges were unchanged. Two unrelated exited entries excluded. The first twelve FRESHINK weights were received and verified. The changed message course has no new rental.
+
+### 20 December at 09:00:15 UTC
+
+USD 23.693 posted, including USD 1.242 for FRESHINK. USD 3.954 additional conservative allowance. Nine other V2 orders closed, two unrelated exited entries untouched. ORCHARD is at the local fixture and lesson stage with no paid order. The new write assignment experiment uses existing hardware.
+
+### 20 December at 09:21:13 UTC
+
+USD 23.852 posted, including USD 1.401 for the one active order, maximum remaining allowance USD 3.795. Nine other V2 orders closed. No new charge for local studies. The command for the third one-read even fit returned an error. Inspection found a completed 10,240-step record and the four saved checkpoints. Rechecking the trial and restart receipts confirmed the same completed result. No training was repeated.
+
+### 20 December at 09:40:34 UTC
+
+Nine V2 orders closed. The one active FRESHINK worker accounts for USD 1.547 of USD 23.998 posted. Additional conservative allowance USD 3.649 including the remaining rental window and charges that could arrive later. No qualifying ORCHARD offer at the scan. No order placed for it. BOOKPLATE uses local resources.
+
+## V2FRESHINK close and V2ORCHARD start on 20 December
+
+The tenth rental received the release request at 10:07:29 UTC. After an ambiguous provider response its absence was independently confirmed at 10:07:54. Total monitored interval 13,989.4 seconds including setup, data, staging and shutdown. USD 1.752 posted, including transfer at the time of checking. The 10:08:30 statement total for all ten was **USD 24.203**. Allow another USD 1.005 across all ten for possible adjustments. Zero active, no changes to two unrelated exited resources.
+
+ORCHARD rechecked the statement and obtained one 4090, 32 GB disk included, at USD .435556/hour on 20 December. Contract start just before 10:10 UTC. Setup took about 41 seconds. Transfer quoted .013021/GB either way, allow 12 GB. Hard guard aims to end before 7.5 hours, early termination on cost, supervision, timing, integrity or progress failure. Buffered forecast USD 4.279, internal stop USD 5. Includes both rehearsal and the reference proof. Costs below the USD 50 internal guard including outstanding liability and full advertised contract. Record final statement separately. Assessment and source scans local. No paid evaluation or concurrent experimental renter.

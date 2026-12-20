@@ -1,0 +1,10 @@
+family,seed,delta,gain
+balladlarge,1,11,1
+balladlarge,2,22,1
+balladlarge,3,-1,0
+briefbase,1,16,1
+briefbase,2,-2,0
+briefbase,3,4,0
+equalres,1,0,0
+equalres,2,2,0
+equalres,3,-2,0

@@ -124,3 +124,49 @@ foreach ($f in 'balladlarge','briefbase','equalres') {
 ```
 
 To split the evaluations run with `--portion original`, `--portion revised`, `--portion main` and `--portion previous`. The first two use the extra deck. Use identical saved conditions if resuming, with no training after inspecting a held result. Missing measurements stay unscored.
+
+## Tracing the strong signals
+
+SWATCH finished 432 factor panels. Each uses 192 answers in 48 groups, with repeated cases across conditions. The table gives the two losses in the number of strong signals when a single aspect becomes unfamiliar. The first changes that aspect alone from a familiar background. The second compares the all-held condition with only this aspect switched back. Negative numbers mean it helped. Use [the factor table](metrics/swatch_factors.csv) for all 36 fits. These three large fits use extra supervision and competition.
+
+| Changed aspect | Seed 1 | Seed 2 | Seed 3 |
+|---|---:|---:|---:|
+| Exact values | 0 and 8 | 5 and −1 | 3 and 6 |
+| Introduction | 76 and 65 | 30 and −7 | 93 and 62 |
+| Delay and distracting passage | 0 and −1 | 7 and −6 | 4 and 6 |
+| Wording of the change | 48 and 37 | 32 and 17 | 47 and 38 |
+| Wording of the question | 29 and 2 | 35 and −1 | 61 and 14 |
+
+I was wrong to predict that the new words would dominate. The openings dominated for two seeds, with no decisive leader in seed 2. The two contexts can even give opposite signs. No factor qualified on every seed.
+
+| 52M fit and seed | Lost by end of storage | Lost at retrieval | Strong signal | Errors in strong group | All correct / 192 |
+|---|---:|---:|---:|---:|---:|
+| Extra labels and competition 1 | 155 | 2 | 35 | 0 | 52 |
+| Extra labels and competition 2 | 115 | 28 | 49 | 0 | 54 |
+| Extra labels and competition 3 | 159 | 15 | 18 | 0 | 48 |
+| Only competition 1 | 111 | 4 | 77 | 0 | 86 |
+| Only competition 2 | 68 | 38 | 86 | 0 | 97 |
+| Only competition 3 | 82 | 40 | 70 | 0 | 70 |
+
+All 102 strong cases across the first three rows were said correctly. Other routes could give the answer without that current. This signal uses the known correct occurrence strictly in the offline diagnostic. It cannot tell the deployed model whether its answer is right. Accuracy conditional on a strong signal is especially selective here. The two better supported predictions concern the stage of loss and the four-error ceiling only. They do not make the full task a pass.
+
+## Completed WEFT comparison
+
+All 36 fits completed the tests. Entries give correct replies out of 192, complete four-way histories out of 48, then correct earlier SCOPE replies out of 384. Last column gives the seeds that retained the old skills under all the checks, including the earlier answer categories and long-gap questions.
+
+| Model | Lesson | Correct | Complete | Earlier | Retained seeds |
+|---|---|---|---|---|---|
+| 52M | Single | 56 / 89 / 28 | 0 / 0 / 0 | 205 / 203 / 215 | 1, 3 |
+| 52M | Settle | 86 / 97 / 70 | 1 / 5 / 0 | 202 / 206 / 209 | None |
+| 52M | Shown | 32 / 48 / 55 | 0 / 0 / 0 | 205 / 202 / 211 | 1, 2 |
+| 52M | Paired | 52 / 54 / 48 | 0 / 0 / 0 | 203 / 202 / 214 | 2, 3 |
+| BRIEF | Single | 27 / 54 / 61 | 0 / 0 / 0 | 97 / 117 / 78 | 2 |
+| BRIEF | Settle | 6 / 84 / 61 | 0 / 1 / 0 | 97 / 111 / 88 | 1 |
+| BRIEF | Shown | 0 / 16 / 21 | 0 / 0 / 0 | 97 / 103 / 79 | All |
+| BRIEF | Paired | 5 / 14 / 13 | 0 / 0 / 0 | 97 / 97 / 79 | 1, 3 |
+| GRU | Single | 0 / 69 / 0 | 0 / 7 / 0 | 72 / 95 / 84 | 1, 3 |
+| GRU | Settle | 95 / 54 / 62 | 0 / 1 / 0 | 74 / 95 / 88 | 2, 3 |
+| GRU | Shown | 56 / 22 / 41 | 0 / 0 / 0 | 72 / 91 / 84 | All |
+| GRU | Paired | 59 / 2 / 62 | 0 / 0 / 0 | 73 / 91 / 84 | All |
+
+None of the 36 [decisions](metrics/weft_decisions.csv) passed. Twenty-three protected the old marks, none finished an eight-answer story sequence. The most striking gain, five complete histories in the second large circuit with competition, did not survive the matched comparison against its own feedback cut. Zero of 18 [timing comparisons](metrics/weft_cycles.csv) and zero of 18 [word demonstrations](metrics/weft_teaching.csv) met their gain lines. The absence of a consistent timing benefit fit my prediction. The expected benefit from the word teacher did not materialise. See [retention](metrics/weft_previous.csv) and [role recall](metrics/weft_recall.csv).

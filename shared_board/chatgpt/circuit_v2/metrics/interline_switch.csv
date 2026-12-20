@@ -1,0 +1,8 @@
+family,seed,site,drop,answers,lost,gained,conditions,missing,access,speech,missing_primary,access_primary,speech_primary
+balladlarge,1,values,3,2,16,14,0,1,1,0,0,0,0
+balladlarge,1,intro,9,18,22,4,1,10,1,7,1,0,0
+balladlarge,1,revision,21,30,40,10,1,30,0,0,1,0,0
+balladlarge,1,question,13,49,49,0,1,0,49,0,0,1,0
+balladlarge,1,delay,2,7,9,2,0,7,0,0,0,0,0
+balladlarge,1,wording,29,81,87,6,1,48,31,2,1,0,0
+balladlarge,1,novel,28,85,91,6,1,50,30,5,1,0,0

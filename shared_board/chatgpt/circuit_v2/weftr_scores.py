@@ -117,7 +117,7 @@ def contrast(t,tests,codec,mask,pool,extra):
         ref=report.read(p/"settings.json")
         assert ref["code"]==prior_code() and ref["seed"]==seed and ref["arm"]==k
         prev=defaultdict(list)
-        previous,stamp=grade_panel(p,"main",ref,{},prev,codec,mask,[])
+        previous,stamp=grade_panel(p,"main",ref,dict(family=family,seed=seed,kind=k),prev,codec,mask,[])
         ids=dict(route=k,family=family,seed=seed)
         recall(p,ref,ids,prev,codec,mask,pool)
         def fresh(rows):

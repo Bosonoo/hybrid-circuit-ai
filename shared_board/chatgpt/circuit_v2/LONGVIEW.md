@@ -88,3 +88,7 @@ Retain both initial short and long ORCHARD panels and their corresponding transf
 [Name and timing probes](metrics/longview_names.csv). On twelve new prompts per seed the existing 52M one-read model mentioned the intended name in the first 100 words in 8 / 6 / 7 drafts. After word 900 the counts were 1 / 0 / 2. Only 1 / 0 / 1 reached 1,200 words and 0 / 0 / 1 passed the combined name, variation, ending and length check. Neither 5M control used the requested name in the first 100 words or after word 900 on any seed. The small circuit reached 1,200 words 0 / 0 / 1 times. The residual GRU did so 1 / 0 / 1 times.
 
 Length is itself a bottleneck. A draft that stops at 70 words cannot provide a late reference, even if it could still answer a question about the lead. These results do not isolate forgetting. They predate the sustained and fading comparisons. Keep the ordinary study questions and source checks alongside this new set.
+
+## First training receipts
+
+The [first three fits](metrics/longview_fits.csv) reached 4,096 updates each. The two 52M continuations in seed 1 processed about 6,276 and 6,012 positions per second after resuming at 100. They needed 2,620 and 2,733 wall seconds for that stage. The smaller fading circuit reached about 34,909 positions per second and needed 471 seconds. This measures training in a shared local environment with other work active. The system checks after 100 are additional work. No generation or lasting benefit is implied by completion of fitting. The nine baselines above still describe the original parents.

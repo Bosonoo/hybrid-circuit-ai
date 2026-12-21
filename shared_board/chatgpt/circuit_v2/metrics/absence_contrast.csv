@@ -2,4 +2,7 @@ arm,seed,ink,empty,after_ink,after_empty,see_ink,see_blank,quiet,worst,threshold
 onceballadlarge,1,0,24,0,0,0,23,0,0,21,0,0,1,0
 barebriefbase,1,0,17,0,0,0,13,0,0,17,0,0,0,0
 bareequalres,1,0,0,0,0,0,0,0,0,18,0,0,0,0
+onceballadlarge,2,0,24,0,0,0,24,0,0,19,0,0,1,0
 barebriefbase,2,0,23,0,0,0,22,0,0,23,0,0,1,1
+bareequalres,2,-1,24,0,0,0,16,0,-1,23,0,0,1,1
+barebriefbase,3,0,24,0,0,0,16,0,0,24,0,0,1,1

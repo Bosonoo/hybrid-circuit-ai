@@ -1,6 +1,7 @@
 arm,seed,version,method,keep,pilot,aside,passed,wrong,half,forecast
 onceballadlarge,1,first,return,-1,0,0,-1,19,16,1
 onceballadlarge,1,course,return,-1,0,0,-1,19,16,1
+onceballadlarge,2,first,return,1,0,0,0,23,3,1
 barebriefbase,1,first,return,0,0,0,0,20,8,1
 barebriefbase,1,course,return,0,0,0,0,20,8,1
 barebriefbase,2,first,return,-1,0,0,-1,12,0,1

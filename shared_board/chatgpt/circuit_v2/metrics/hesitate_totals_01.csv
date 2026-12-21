@@ -2,3 +2,6 @@ arm,seed,variant,stuck,edits,typed,ran,matches,both,delivered,strong,reverse,pin
 barebriefbase,1,prior,0,0,33,38,17,3,3,3,0,22,0,0,0,0,24,0,20,0,17,0,24,0,24,0,0
 barebriefbase,1,active,0,0,31,38,17,9,9,8,8,22,6,0,6,0,24,0,20,0,17,0,24,0,24,0,0
 barebriefbase,1,mixed,0,0,17,38,17,0,0,0,0,6,0,3,0,3,24,0,20,0,17,0,24,0,24,0,0
+bareequalres,1,prior,0,0,14,30,4,0,0,0,0,8,0,0,0,0,24,0,18,0,8,0,24,0,24,0,2
+bareequalres,1,active,0,0,12,30,4,3,3,0,2,6,3,0,3,0,24,0,18,0,8,0,24,0,24,0,2
+bareequalres,1,mixed,0,0,6,30,4,0,0,0,0,3,0,0,0,0,24,0,19,0,8,0,24,0,24,0,1

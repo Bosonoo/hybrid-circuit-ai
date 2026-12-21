@@ -23,6 +23,14 @@ bareequalres,1,return,normal,24,24,7,24,17,19,19,24,19,1,0,17,15,16,1,2,17,5,2,0
 bareequalres,1,return,erased,24,24,0,23,23,18,18,24,18,13,13,19,18,18,13,0,19,5,0,0,0,19
 bareequalres,1,return,half,24,24,0,23,23,19,19,24,19,1,1,20,19,19,1,0,20,4,0,0,0,20
 bareequalres,1,return,interrupt,24,24,0,23,23,3,3,24,3,3,3,3,3,3,3,21,3,0,0,0,0,3
+onceballadlarge,2,delayed,normal,24,24,20,24,4,15,15,24,15,0,0,0,0,0,0,19,0,5,0,0,5,0
+onceballadlarge,2,delayed,erased,24,24,0,21,21,0,0,24,0,0,0,0,0,0,0,19,0,5,0,0,0,0
+onceballadlarge,2,delayed,half,24,24,0,20,20,0,0,24,0,0,0,0,0,0,0,19,0,5,0,0,0,0
+onceballadlarge,2,delayed,interrupt,24,24,0,12,12,0,0,24,0,0,0,0,0,0,0,24,0,0,0,0,0,0
+onceballadlarge,2,return,normal,24,24,20,24,4,17,17,24,17,0,0,0,0,0,0,21,0,3,0,0,3,0
+onceballadlarge,2,return,erased,24,24,0,21,21,5,5,24,5,5,5,5,5,5,5,15,5,4,0,0,0,5
+onceballadlarge,2,return,half,24,24,0,20,20,0,0,24,0,0,0,0,0,0,0,22,0,2,0,0,0,0
+onceballadlarge,2,return,interrupt,24,24,0,12,12,0,0,24,0,0,0,0,0,0,0,24,0,0,0,0,0,0
 barebriefbase,2,delayed,normal,24,24,0,4,4,2,2,6,2,1,1,14,2,6,10,3,14,7,0,0,0,14
 barebriefbase,2,delayed,erased,24,24,0,5,5,3,3,6,3,2,2,14,3,11,13,3,14,7,0,0,0,14
 barebriefbase,2,delayed,half,24,24,0,4,4,2,2,6,2,1,1,14,2,7,10,3,14,7,0,0,0,14
@@ -39,3 +47,7 @@ bareequalres,2,return,normal,24,24,0,21,21,15,15,24,15,14,14,16,15,14,16,0,16,8,
 bareequalres,2,return,erased,24,24,0,19,19,15,15,24,15,15,15,16,15,15,16,0,16,8,0,0,0,16
 bareequalres,2,return,half,24,24,0,19,19,14,14,24,14,14,14,15,14,14,15,0,15,9,0,0,0,15
 bareequalres,2,return,interrupt,24,24,0,24,24,13,13,24,13,12,12,13,13,13,12,10,13,1,0,0,0,13
+barebriefbase,3,return,normal,24,24,0,22,22,10,10,24,10,7,7,11,10,7,11,6,11,7,0,0,0,11
+barebriefbase,3,return,erased,24,24,0,23,23,10,10,24,10,10,10,10,10,10,10,6,10,8,0,0,0,10
+barebriefbase,3,return,half,24,24,0,22,22,10,10,24,10,7,7,11,10,7,11,6,11,7,0,0,0,11
+barebriefbase,3,return,interrupt,24,21,0,21,21,3,3,21,3,3,3,3,3,3,3,15,3,3,0,0,0,3

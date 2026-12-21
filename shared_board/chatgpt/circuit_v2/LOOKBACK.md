@@ -38,3 +38,17 @@ The [next experiment](CONSULT.md) returns strength from a provisional spelling b
 ```
 
 The initial local replay included 144 clips with 51,837 frames across the three readers. The independent renderer matched every shown tick, including 1,882 frame receipts. The browser reproduced 452 selected pixel hashes. The first view, controls, paired selector, movement, page jump and five display widths were checked offline.
+
+## All three seeds before confidence training
+
+[Physical results](metrics/lookback_panels.csv) · [Individual branches](metrics/lookback_benefit.csv) · [Restart and comparison](metrics/lookback_decisions.csv). Add the familiar and new questions within each fit. Each has 48 histories. A chance is a miss from the direct spelling that would be correct if the actual page were supplied. The actor receives no such assistance during selected movement. An actual repair requires inspection and a correct typed answer in that situation.
+
+| Writer | Chances by seed | Files proposed by seed | Repairs by seed | File openings where it knew the word |
+|---|---|---|---|---|
+| Smaller circuit | 30 / 9 / 17 | 4 / 0 / 0 | 0 / 0 / 0 | 4 / 0 / 0 |
+| 52M circuit | 23 / 6 / 23 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Smaller GRU | 19 / 29 / 2 | 10 / 0 / 0 | 0 / 0 / 0 | 10 / 0 / 0 |
+
+No benefit on those 56 / 52 / 50 occasions. After removal of the spelling bank the same four small-circuit and ten GRU file visits now repaired errors and passed the page changes. The first choice did not change. The removal made the fixed checks useful by damaging direct access. It provides no evidence of a decision caused by the damage. The 52M model never tried Files in either condition. This experiment is evidence for adding a return signal from provisional spelling to action. See [the trained choice](HESITATE.md) and [the limits on new wordings](EVERYQUESTION.md).
+
+Across the same repeated 144 scheduled episodes per family, the actual initial word was correct 92 / 105 / 109 times respectively. The explicit requests to read succeeded 101 / 41 / 79 times. They can refer to a file whose content differed from the intended word. All nine runs replayed 48 initial decisions. The third GRU fit missed the opportunity-count target even after erasure. The registered prediction was wrong on the first GRU fit.

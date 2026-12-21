@@ -1,4 +1,15 @@
 arm,seed,lesson,stage,measure,cause,total
+onceballadlarge,1,label,familiar,first,clear,10
+onceballadlarge,1,label,familiar,first,other,5
+onceballadlarge,1,label,familiar,first,write,9
+onceballadlarge,1,label,familiar,why,clear,10
+onceballadlarge,1,label,familiar,why,content,9
+onceballadlarge,1,label,familiar,why,file,5
+onceballadlarge,1,label,reworded,first,check,5
+onceballadlarge,1,label,reworded,first,other,1
+onceballadlarge,1,label,reworded,first,write,18
+onceballadlarge,1,label,reworded,why,content,23
+onceballadlarge,1,label,reworded,why,file,1
 barebriefbase,1,label,familiar,first,clear,16
 barebriefbase,1,label,familiar,first,other,2
 barebriefbase,1,label,familiar,first,write,6
@@ -27,3 +38,9 @@ bareequalres,1,label,reworded,first,write,13
 bareequalres,1,label,reworded,why,clear,1
 bareequalres,1,label,reworded,why,content,19
 bareequalres,1,label,reworded,why,file,4
+barebriefbase,2,label,familiar,first,clear,2
+barebriefbase,2,label,familiar,first,other,4
+barebriefbase,2,label,familiar,first,write,18
+barebriefbase,2,label,familiar,why,clear,2
+barebriefbase,2,label,familiar,why,content,18
+barebriefbase,2,label,familiar,why,file,4

@@ -44,3 +44,20 @@ Use the matched absolute training results, spelling interface, optics, private m
 ## Baseline on five-piece names
 
 The two completed small seed 1 absolute baselines each miss all twelve starts on the five-piece panel, for both matched and shuffled teaching. Neither writer has a qualified start for measuring a continuation here. On the shorter four-piece spelling diagnostic, shifting the following phrase one position let the circuit pass nine of twelve provisional spellings and the GRU seven. In each model the original score on these was zero. These are evaluations of the earlier weights. Relative training is a separate comparison.
+
+## First complete electrical comparison • seed 1
+
+[Decisions](metrics/codar_decisions.csv) · [Cases by length](metrics/codar_totals.csv)
+
+The new alignment helped the writer start a line with an unfamiliar name. That did not carry through a full interruption. No trial has been removed for a failed start.
+
+| Practice for the reply | Name pieces | Openings | Opening and continuation after distraction | Followed original and swapped pages | Unwanted on quiet requests |
+|---|---:|---:|---:|---:|---:|
+| Matched | 3 | 17/24 | 11/24 | 7/24 | 5/24 |
+| Shuffled | 3 | 18/24 | 9/24 | 0/24 | 0/24 |
+| Matched | 4 | 6/12 | 3/12 | 1/12 | 2/12 |
+| Shuffled | 4 | 7/12 | 3/12 | 0/12 | 0/12 |
+| Matched | 5 | 4/12 | 3/12 | 0/12 | 5/12 |
+| Shuffled | 5 | 5/12 | 0/12 | 0/12 | 0/12 |
+
+The matched writer gained 2, 6 and 4 openings over absolute alignment. However, the straightforward shuffled control also learnt to start longer lines. Neither longer matched panel reached the four required opening and continuation successes. All eight instances following the two different pages also stopped on the blank. Only one of the 24 longer cases passed the full change-of-page check. Three old opening, three correction and three reading examples were lost compared with the parent. These categories need not cover different examples. The rule permits at most two per skill. No promotion. The prediction of better openings with some effect and a regression held. Do not generalise from a single seed. The other fits are still in progress.

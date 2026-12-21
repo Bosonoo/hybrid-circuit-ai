@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Following a new story and ignoring an obsolete page](FOOTNOTE.md) • [Does it choose to check its own words?](EVERYQUESTION.md) • [Why confidence matters](HESITATE.md) • [What the next sentence requires](CODAR.md) • [The long writer’s name and its source](LEAFMARK.md) • [Changing how long a request stays active](LONGVIEW.md)
+
 [Can the long writer use its own opening?](REOPEN.md) • [When does rereading help or hurt?](CONSULT.md) • [Would the writer go back without being asked?](LOOKBACK.md) • [What did it write and what did the user ask?](BYLINE.md) • [How many stories also passed the conversation checks?](NARRATOR.md)
 
 [Comparing four hands on the same decisions](RAILS.md) • [Does sentence length change a memory?](DILUTION.md) • [Learning when to overwrite](STEWARD.md) • [All three seeds on earlier correction tests](WHOLEWORD.md#all-nine-parents-and-both-write-rules)

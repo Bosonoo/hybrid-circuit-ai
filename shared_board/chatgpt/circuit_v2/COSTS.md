@@ -404,3 +404,11 @@ Eleven V2 rentals are closed. The 89 provider lines still sum to USD 26.033 incl
 ### 21 December, 04:17:28 UTC
 
 Checked 89 charge lines across eleven closed V2 rentals. Total posted USD 26.033 including disk and traffic. Keep USD 1.077 against delayed charges. No rental in operation. Two unrelated exited resources unchanged. Notebook, conflict, confidence and story work including HINGE and the ongoing LONGVIEW phase ran on existing hardware.
+
+### 21 December, 05:04:46 UTC
+
+The 89 charge lines still total USD 26.033 with USD 1.077 reserved against late charges. All eleven V2 rentals are closed. The two unrelated exited resources remain untouched. No current rental. The first three LONGVIEW fits and new screen and memory checks use existing hardware.
+
+### 21 December, 05:28:53 UTC
+
+Repeated the check against live billing. The 89 posted lines across eleven closed V2 rentals still total USD 26.033 including traffic and disk. Keep the USD 1.077 delayed-charge allowance. Zero active rentals. Two unrelated exited resources are unchanged. All additional runs are local.

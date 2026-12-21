@@ -1,7 +1,10 @@
 arm,seed,primary,restart,retry_gain,retry_delayed,retry_spoiled,retry_net,grade_gain,grade_delayed,grade_spoiled,grade_net,hint_gain,hint_delayed,hint_spoiled,hint_net,teach_gain,teach_delayed,teach_spoiled,retry_low,hint_low,told_six,retained,suggestion_taken,proposed,changed
 onceballadlarge,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,20,13,0,1,1,1,1,1,23,20
 onceballadlarge,2,1,1,0,2,0,0,0,1,0,0,0,1,0,0,20,15,0,1,1,1,1,1,12,21
+onceballadlarge,3,1,0,0,0,0,0,-2,0,0,0,-1,0,0,0,20,13,0,1,1,1,1,1,13,22
 bareballadlarge,1,0,1,0,0,0,0,1,0,0,0,1,0,0,0,16,13,0,1,1,1,1,1,19,16
 bareballadlarge,2,0,1,-1,2,0,0,-1,1,0,0,-1,1,0,0,19,20,0,1,1,1,1,1,12,20
 barebriefbase,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+barebriefbase,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
 bareequalres,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+bareequalres,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0

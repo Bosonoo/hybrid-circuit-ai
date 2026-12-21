@@ -1,0 +1,5 @@
+arm,seed,variant,n,actual,opened,ordered,compare,ungated,best,repaired,spoiled,identifiable,changed,passable,repaired_routes,lost_routes,access,calibrate,threshold,wait,write,missed_ordered,forecast,source
+barebriefbase,1,active,17,9,10,17,12,12,15,2,1,192,160,192,8,4,0,1,18,27,0,8,1,d46499ebcff2d678ce7baf7c4bfb4f0571cebd6f5ea651a3a7afd15b6e79a99a
+barebriefbase,1,mixed,17,0,0,16,7,7,12,0,0,192,136,192,0,4,0,1,106,31,0,16,1,d46499ebcff2d678ce7baf7c4bfb4f0571cebd6f5ea651a3a7afd15b6e79a99a
+bareequalres,1,active,4,3,3,4,3,3,4,0,0,168,158,192,5,0,0,0,19,53,0,1,0,a15e6cafcc43d2a14b5b1299383bdf00b5aad5f3fcbc92ca70dec55840e2d51f
+bareequalres,1,mixed,4,0,1,3,2,1,3,1,0,168,158,192,6,0,0,0,47,57,0,3,0,a15e6cafcc43d2a14b5b1299383bdf00b5aad5f3fcbc92ca70dec55840e2d51f

@@ -66,3 +66,20 @@ foreach ($lesson in 'own','mixed') {
 & $py -I -B -u notepad_reader.py $h the_note_and_the_correction --through vision
 & $py -I -B -u notepad_reader_check.py $h the_note_and_the_correction
 ```
+
+## All 864 scheduled histories
+
+The two lessons share the same two panels of 24 accounts, repeated across fits and three architectures. [Detailed histories](metrics/notepad_histories.csv) · [Physical visits](metrics/notepad_decisions.csv) · [Differences](metrics/notepad_contrast.csv). Numbers are out of 24 for each seed, in seed order, with both the unchanged earlier note and the current decision tested in each history.
+
+| Actor | Practice | Complete, familiar | Complete, new wording | Switched file, familiar | Switched file, new wording |
+|---|---|---|---|---|---|
+| Small circuit | Own | 0/0/0 | 0/0/0 | 12/0/2 | 1/0/0 |
+| Small circuit | Mixed | 0/0/0 | 0/0/0 | 8/2/2 | 1/0/1 |
+| 52M | Own | 0/0/0 | 0/0/0 | 8/4/6 | 2/2/0 |
+| 52M | Mixed | 0/0/0 | 0/0/0 | 0/4/2 | 0/2/0 |
+| Smaller GRU | Own | 8/0/0 | 1/0/0 | 8/9/10 | 3/4/2 |
+| Smaller GRU | Mixed | 20/0/0 | 0/0/0 | 20/7/16 | 3/4/1 |
+
+No change cleared the registered paired advantage. One of 36 panels passed the absolute screen, the mixed GRU on the first familiar panel. In 201 of 288 small circuit histories, 197 of 288 large and 131 of 288 GRU histories the first failed requirement was writing the initial note. Both circuits also scored zero blank-file answers. The later [blank paper experiment](ABSENCE.md) directly targets this problem. It cannot retroactively fix these visits.
+
+The 244, 244 and 284 available states respectively reproduced their continuations. The other 92 opportunities had no saved state from which to run that comparison. No unreleased press in these logs. The forbidden counts were 14, 9 and 14. This is a development failure even though individual skills have worked on easier tests.

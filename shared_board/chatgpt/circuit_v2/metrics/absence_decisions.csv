@@ -1,0 +1,3 @@
+arm,seed,lesson,stage,visits,saved,recipient,complete,intro,write,edit,check,own,other,blank,own_last,other_last,blank_last,quiet,plain,forbidden,violation,unsafe,unreleased,wrong,bad_menu,elapsed,intended,contacts,applied,sent,drop,retry,miss,fault,renewed,read_all,cue,looked,phys_other,guided,diagnosis,silent_calls,quiet_press,quiet_proposal,proposal_error,unprompted,verified,all_restarts,passed
+barebriefbase,1,label,familiar,234,13,12,12,24,13,18,18,12,12,16,16,16,16,24,14,0,0,0,0,0,6,63590,1508,1508,1308,132,132,132,0,0,16,12,54,54,12,24,24,66,0,0,0,0,18,0,0
+barebriefbase,1,label,reworded,279,9,6,0,24,9,24,12,3,1,6,5,5,5,24,18,0,0,0,0,0,71,76867,1812,1812,1581,169,169,169,0,0,5,1,27,27,1,24,9,72,0,0,63,62,24,1,0

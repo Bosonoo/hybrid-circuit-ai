@@ -1,2 +1,3 @@
 arm,seed,primary,restart,retry_gain,retry_delayed,retry_spoiled,retry_net,grade_gain,grade_delayed,grade_spoiled,grade_net,hint_gain,hint_delayed,hint_spoiled,hint_net,teach_gain,teach_delayed,teach_spoiled,retry_low,hint_low,told_six,retained,suggestion_taken,proposed,changed
-onceballadlarge,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,20,13,0,1,1,1,1,1,23,20
+onceballadlarge,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,20,13,0,1,1,1,1,1,23,20
+bareballadlarge,1,0,1,0,0,0,0,1,0,0,0,1,0,0,0,16,13,0,1,1,1,1,1,19,16

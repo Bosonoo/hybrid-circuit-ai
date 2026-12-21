@@ -57,3 +57,7 @@ foreach ($i in 1..3) {
 ## First 52M fit • preliminary after the 22:33:59 inventory
 
 Seed 1 generated the exact delayed name, occupation and object in 1/24, 0/24, 0/24 with the parent, 12/24, 7/24, 12/24 with local writing and 5/24, 4/24, 8/24 with added protection. Erasing the new memory left zero of these 72 right in both fits. Local writing completed only 2/48 correction groups and matched 45/48 unrelated controls. The stricter gate completed zero groups but matched all 48 controls. This is generated text after an interruption. No sound, mouse or keyboard was involved. The same fixed scoring program will report every fit including the GRU. No selection based on one seed.
+
+## Repetition changed the interpretation
+
+Read [the decisions](metrics/wholeword_decisions.csv) as repeated tests of the same word histories. The biggest single result was 72/72 for the protected small model on seed 1. That model completed one of 48 edit groups. Its second seed got 18/72 and completed three groups. On the large local path the two totals were 31 and 18. On the protected large path they were 17 and 42. Local GRU got 29 and 29, protected GRU 38 and 18. A reliable advantage does not follow. [WORDTRACE](WORDTRACE.md) follows the actual writes and [CITATION](CITATION.md) tests giving them more direct training credit. All three seeds remain required.

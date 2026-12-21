@@ -1,0 +1,5 @@
+arm,seed,variant,primary,original,updated,before,after,blind_old,blind_new,groups_before,groups_after,repaired_groups,spoiled_groups,fixed,spoiled,fresh,installed,removed,deposits,original_fixed,original_hurt,original_net,complete,adopted,edits,preserved,forecast,safe,verified,blind,transfer,together,capable
+onceballadlarge,1,local,1,31,20,44,48,33,22,0,0,0,0,0,11,-11,8,4,4,10,21,-11,0,0,-1,0,0,1,1,0,0,0,0
+onceballadlarge,1,protect,0,17,19,28,24,10,16,0,0,0,0,10,8,2,10,14,-4,10,4,6,0,-2,0,-2,0,0,1,0,0,0,0
+barebriefbase,1,local,0,39,0,46,30,30,13,0,0,0,0,0,39,-39,8,24,-16,5,22,-17,0,2,0,1,0,0,1,0,0,0,0
+barebriefbase,1,protect,0,72,27,72,46,43,23,2,0,0,2,0,45,-45,0,26,-26,8,28,-20,-2,0,-1,-1,0,1,1,0,0,0,0

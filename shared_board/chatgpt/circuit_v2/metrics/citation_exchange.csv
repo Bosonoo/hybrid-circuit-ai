@@ -1,0 +1,13 @@
+arm,seed,deck,variant,fresh,repairs,erased_repairs,switched,changed,erase_right,sham
+onceballadlarge,1,fresh_name_delay,local,24,11,11,12,12,0,12
+onceballadlarge,1,fresh_name_delay,protect,24,4,4,5,4,1,5
+onceballadlarge,1,fresh_job_delay,local,24,6,6,6,4,0,6
+onceballadlarge,1,fresh_job_delay,protect,24,6,6,6,0,0,6
+onceballadlarge,1,fresh_object_delay,local,24,2,2,2,2,0,2
+onceballadlarge,1,fresh_object_delay,protect,24,8,8,8,4,0,8
+barebriefbase,1,fresh_name_delay,local,24,0,0,0,0,0,0
+barebriefbase,1,fresh_name_delay,protect,24,7,7,7,4,0,7
+barebriefbase,1,fresh_job_delay,local,24,0,0,0,0,0,0
+barebriefbase,1,fresh_job_delay,protect,24,8,8,8,4,0,8
+barebriefbase,1,fresh_object_delay,local,24,0,0,0,0,0,0
+barebriefbase,1,fresh_object_delay,protect,24,12,12,12,12,0,12

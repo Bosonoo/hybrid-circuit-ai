@@ -42,3 +42,9 @@ foreach ($i in 1..3) {
 }
 & $py -I -B feedback_scores.py
 ```
+
+## First comparison from the same saved answers
+
+See the [prediction and restart record](metrics/feedback_prediction.csv) and [condition counts](metrics/feedback_panels.csv). On the primary first-seed interrupted panel, a generic retry, a grade and an answer-free hint each gained zero immediate and zero delayed correct answers over the neutral continuation. Giving the answer gained 20 immediately and 13 after the delay. The large comparison fit gained 0, 1 and 1 immediately and zero delayed from those three weaker hints. Giving the answer gained 16 and 13.
+
+The one-read circuit produced the alternative name in 23 of 24 speculative cases and 20 of 24 actual changes. The other large fit did so 19 and 16 times. This is poor separation of a possible edit from a real one. An alternative reply alone cannot establish how it came about. Both restart checks passed. More seeds, different values and size controls remain necessary.

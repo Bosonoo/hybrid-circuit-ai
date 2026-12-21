@@ -1,0 +1,7 @@
+arm,seed,variant,name,job,object,fresh,minimum_gain,minimum_lost,minimum_other,new_name,new_job,new_object,changed,preserved,first_confident,path_confident,from_restart,fresh_gate,new_gate,edits_gate,quiet_gate,forecast_recall,forecast_failure,passed
+onceballadlarge,1,parent,1,0,0,1,0,-1,-1,10,0,0,0,48,46,4,1,0,0,0,1,0,1,0
+onceballadlarge,1,local,12,6,2,20,2,2,2,48,10,18,1,45,209,167,1,0,0,0,0,0,1,0
+onceballadlarge,1,protect,5,6,8,19,4,4,5,10,10,16,0,46,295,227,1,0,0,0,1,0,1,0
+barebriefbase,1,parent,0,0,0,0,0,-1,-1,1,0,0,0,48,35,0,1,0,0,0,1,0,1,0
+barebriefbase,1,local,0,0,0,0,0,0,0,4,3,4,0,45,152,95,1,0,0,0,0,0,1,0
+barebriefbase,1,protect,7,8,12,27,7,7,7,23,3,12,0,44,152,106,1,0,0,0,0,0,1,0

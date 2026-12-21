@@ -1,2 +1,4 @@
 seed,family,delay_gain,plain_change,delay_actions,narrow_delay,ask_gain,both_gain,wide_ordinary,wide_actions,early_ask,early_both,order,words,ready,passed
+1,balladlarge,19,-2,-84,23,9,8,-2,14,12,10,0,0,0,0
 1,briefbase,0,-48,0,29,-6,-4,-41,-123,4,5,0,0,0,0
+1,equalres,13,-11,-57,0,8,8,35,126,14,16,0,0,0,0

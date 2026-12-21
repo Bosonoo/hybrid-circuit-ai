@@ -380,3 +380,7 @@ The same 89 provider entries for eleven closed V2 rentals still total USD 26.033
 ### 20 December, 22:35:42 UTC
 
 Rechecked provider entries for all eleven V2 reservations, including the disks and transfers shown by the provider. USD 26.033 posted across 89 entries and USD 1.077 provision for later charges. No live rentals. Two unrelated exited resources were unchanged. WHOLEWORD, NOTEPAD, the visual trials and the ongoing writing, feedback and source checks use existing hardware. No new paid allocation.
+
+### 20 December, 23:49:27 UTC
+
+Read all 89 listed V2 entries again, including instance time, storage and traffic. Eleven V2 reservations closed, USD 26.033 posted and USD 1.077 remaining provision for delayed entries. No active rentals. Two unrelated exited resources were left alone. WORDTRACE, ABSENCE, AFTERIMAGE, CITATION, the PARAPHRASE checks and local viewer work have incurred no additional provider charges.

@@ -57,3 +57,15 @@ The loss was already severe **before the delayed question**. Every fit crossed t
 On the interrupted task, the action trace and feasible spellings allow at most **zero** complete six-way groups out of 48 on each circuit fit with the fixed reader. The GRU ceilings are 3 / 0 / 1. Changing what the reader attends to cannot reverse an earlier unauthorised proposal. No conclusion about information in the rest of the state follows from the linear bound. All panels reuse the same cases. Replaying an earlier query on new wording requires privileged paired input.
 
 [Decisions](metrics/foothold_decisions.csv) · [Enclosures](metrics/foothold_bounds.csv) · [Repairs and losses](metrics/foothold_cross.csv) · [Audit](metrics/foothold_receipts.csv)
+
+## Matching the question to a common history
+
+An independent [recount](paired_evidence.py) of the [bounds](metrics/foothold_bounds.csv) and [query substitutions](metrics/foothold_cross.csv) groups the same three fitted seeds. These are repeated simulated requests. The examiner knows the matching familiar question. The model receives an advantage it would have to learn to earn in use.
+
+| Body | Reworded spelling before → after of 864 | Repaired / spoiled | Complete groups before → after of 144 | Delayed spelling before → after of 864 |
+|---|---|---|---|---|
+| Large circuit | 262 → 782 | 520 / 0 | 3 → 77 | 27 → 32 |
+| Small circuit | 223 → 630 | 409 / 2 | 2 → 45 | 26 → 26 |
+| Small residual GRU | 263 → 742 | 480 / 1 | 7 → 87 | 34 → 34 |
+
+All 864 large-circuit spellings were reachable at the account, 124 immediately after an interruption, 108 after asking the delayed question and 816 after an unfamiliar question with no interruption. The familiar read on the delayed bank repaired six and spoiled one. This bound is specific to the spelling region and the frozen linear readout. A circuit could retain information elsewhere. [PARAPHRASE](PARAPHRASE.md) attempts to learn a better query with no familiar version supplied at test. [Per-seed recount](metrics/paired_queries.csv)

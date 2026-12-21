@@ -1,0 +1,11 @@
+arm,seed,variant,origins,installed,groups,pairs,adopted,follow,switch,parallel,name,job,object,apply,beside,consider,neighbor
+onceballadlarge,1,parent,0,0,0,0,1,-1,-1,-1,0,0,0,1,0,0,0
+onceballadlarge,1,local,22,47,0,0,0,5,4,14,11,5,6,3,5,3,6
+onceballadlarge,1,protect,16,19,0,0,2,6,2,10,4,7,5,7,1,8,2
+onceballadlarge,1,ref_local,33,46,0,0,0,15,12,18,14,13,6,8,4,11,6
+onceballadlarge,1,ref_protect,10,20,0,0,4,4,2,6,2,3,5,1,2,2,4
+barebriefbase,1,parent,0,0,0,0,0,-1,-1,-1,0,0,0,0,0,0,0
+barebriefbase,1,local,13,23,0,0,4,6,2,7,3,3,7,8,1,2,2
+barebriefbase,1,protect,23,36,0,0,2,10,8,13,6,10,7,6,2,9,4
+barebriefbase,1,ref_local,30,42,0,0,2,10,6,20,12,12,6,10,3,12,5
+barebriefbase,1,ref_protect,43,66,2,1,2,12,12,31,12,20,11,8,10,10,10

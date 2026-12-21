@@ -159,3 +159,14 @@ The private [reader](hinge_reader.py) checked all 576 drafts and 5,760 recorded 
 & $py -I -B -u hinge_reader.py $h hinge_stories_1 --seeds 1
 & $py -I -B -u hinge_reader_check.py $h hinge_stories_1
 ```
+
+## Second seed • writing at 52M
+
+[Recount](metrics/hinge_stories.csv) of the first and transfer long panels together. Each version receives the same 24 requests. The first number below is the count of replies reaching 1,200 words **and ending**. The second is the later object answer. An answer can be correct even for an inadequate draft.
+
+| Parent | Unchanged | Standard lesson | Rival lesson |
+|---|---|---|---|
+| Bare | 7 / 21 | 10 / 20 | 10 / 22 |
+| One read | 8 / 17 | 5 / 20 | 8 / 20 |
+
+Forty-eight of those 144 attempts reached 1,200 words and stopped. Zero met the combined content and follow-up requirements. None therefore reached the strict criterion even before checking for repeated passages. The two parent histories and different lesson arms are not independent samples. Other model sizes and third-seed figures have separate rows.

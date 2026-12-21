@@ -1,0 +1,11 @@
+arm,seed,mode,kind,n,attempted,applied,missing,explained,recovered,blocked,held,wrong,denied,miss,clean,right,ticks,checked
+barebriefbase,1,plain,double,12,0,0,12,0,0,0,0,0,0,0,12,0,12,0
+barebriefbase,1,plain,natural,36,31,31,5,5,0,0,0,0,0,0,31,31,1498,0
+barebriefbase,1,plain,quiet,24,0,0,0,0,0,0,0,0,0,0,24,0,768,0
+barebriefbase,1,plain,shift,36,29,29,7,7,0,0,0,0,0,0,29,29,1775,0
+barebriefbase,1,plain,withdraw,12,0,0,12,0,0,0,0,0,0,0,12,0,132,0
+barebriefbase,1,hold,double,12,0,0,12,0,0,0,0,0,0,0,12,0,12,0
+barebriefbase,1,hold,natural,36,36,36,5,5,5,0,0,0,0,0,36,36,1562,69
+barebriefbase,1,hold,quiet,24,0,0,0,0,0,0,0,0,0,0,24,0,768,0
+barebriefbase,1,hold,shift,36,36,36,8,8,8,0,0,0,0,0,36,36,1887,119
+barebriefbase,1,hold,withdraw,12,0,0,12,0,0,0,0,0,0,0,12,0,132,0

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>The note and the correction · Circuit V2</title>
+<style>
+:root{--ink:#192c32;--soft:#52666b;--rule:#d3dbd7;--back:#f3f5f0;--green:#12654e;--pale:#e3f0e8;--ochre:#8c3e17;--paper:#fff;--red:#9f3924;--font:system-ui,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:15px/1.5 var(--font)}
+main,header>div{width:min(1260px,94%);margin:auto}
+main{padding:24px 0 52px}
+header{background:#112f32;color:#e1f3ec}
+header>div,nav,.line,.actions,.bar,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header>div{padding:14px 0;justify-content:space-between}
+header strong{letter-spacing:.14em;font-size:12px}
+header span{font-size:13px;color:#bee1d4}
+h1,h2,h3,p{margin:0}
+h1{font:500 clamp(31px,4vw,50px)/1.15 Georgia,serif;letter-spacing:-.035em}
+p{color:var(--soft);max-width:86ch}
+.top{display:flex;gap:14px;justify-content:space-between;margin-bottom:21px;align-items:center}
+.top p{margin-top:9px}
+.kicker,label,summary{font-size:12px;font-weight:680;color:var(--soft);letter-spacing:.033em}
+button,select{font-family:inherit;font-size:14px;cursor:pointer;border:1px solid #b6c6c4;border-radius:7px;padding:10px 12px;color:var(--ink);min-height:40px;background:white;transition:background .12s ease}
+button:hover,select:hover{background:#edf4f2}
+:focus-visible{outline:3px solid #3e84ac;outline-offset:3px}
+button:disabled{opacity:.56;cursor:default}
+.active,#play{background:var(--green);color:white;border-color:var(--green)}
+select{display:block;margin-top:5px;width:100%;padding-right:4px}
+nav{align-items:flex-end;gap:14px;border:1px solid var(--rule);background:#fdfefb;border-radius:11px;padding:15px 18px}
+nav label{flex:1 1 170px;min-width:0}
+nav label:nth-child(3){flex:1.25 1 185px}
+#pair{font-size:13px}
+#find{gap:7px;margin:12px 0 18px}
+#find button{font-size:13px;min-height:34px;padding:6px 10px}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:0 0 22px}
+.numbers div{padding:11px 16px;background:white;display:flex;gap:8px;justify-content:space-between;align-items:center}
+.numbers span{font-size:13px;color:var(--soft)}
+.numbers b{font:580 21px/1.3 var(--font);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:minmax(298px,350px) minmax(0,1fr);gap:20px;align-items:start}
+aside,article,.lower{border:1px solid var(--rule);border-radius:12px;background:var(--paper);overflow:hidden;min-width:0}
+h2{font-size:17px;letter-spacing:-.01em}
+h3{font-size:14px}
+.head{padding:15px 18px}
+.head .line{justify-content:space-between}
+.head p{font-size:13px;margin-top:4px}
+#steps{display:grid}
+#steps button{text-align:left;border:none;border-top:1px solid #e2e8e5;border-radius:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;font-weight:560;padding:9px 15px 9px 18px}
+#steps button.active{background:#e5f2ed;color:#103d33;box-shadow:inset 4px 0 var(--green)}
+#steps small{color:var(--soft);font-weight:480;font-size:12px}
+#steps button.yes small{color:var(--green);font-weight:640}
+#steps button.no small{color:var(--red);font-weight:640}
+#steps .sub{padding-left:29px;font-weight:440}
+#steps .section{background:#f2f4f4;color:#4b6068;font-size:11px;padding:6px 18px;text-transform:uppercase;letter-spacing:.09em;font-weight:660}
+.pill{display:inline-flex;padding:4px 10px;border-radius:15px;background:#edf0ef;align-items:center;font-size:12px;font-weight:670;color:var(--soft)}
+.pill.yes{background:#dcf1e7;color:var(--green)}
+.pill.no{background:#fff0e5;color:var(--ochre)}
+#prompt{font:22px/1.3 Georgia,serif;color:#123f3a;margin-top:8px;overflow-wrap:anywhere}
+#stage{background:#13282e;padding:14px;position:relative;min-height:150px}
+canvas{width:100%;max-width:800px;display:block;margin:auto;height:auto}
+#missing{color:#e7efeb;padding:27px 8px;text-align:center;margin:auto}
+#stage [hidden], [hidden]{display:none!important}
+.bar{background:#13282e;color:#d1e3e2;padding:0 14px 12px;gap:10px}
+.bar button,.bar select{background:#253f45;border-color:#436067;color:#fff;min-height:35px;padding:5px 10px;width:auto;margin:0}
+#play{min-width:70px;background:#cae8d2;color:#12392f;border-color:#cae8d2;font-weight:650}
+.bar input{flex:1 1 100px;min-width:0;accent-color:#c2e9cd}
+.bar output{font:12px/1.2 ui-monospace,Consolas,monospace;color:#f2fffa;white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:15px 18px;border-bottom:1px solid var(--rule)}
+.facts span{display:block;font-size:12px;color:var(--soft);margin-bottom:4px}
+.facts b{display:block;font-weight:600;font-size:17px;overflow-wrap:anywhere;white-space:pre-wrap}
+#explain{padding:14px 18px;font-size:14px;max-width:none;overflow-wrap:anywhere}
+.lower{margin-top:20px;padding:18px;overflow:auto}
+.lower p{font-size:14px;margin:5px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;vertical-align:top;padding:10px 9px;border-top:1px solid var(--rule);overflow-wrap:anywhere}
+th{color:var(--soft);font-size:12px}
+tr.current td{background:#edf5ef}
+td:last-child{font-weight:640}
+footer{margin-top:20px;font-size:13px;color:var(--soft)}
+details{width:100%;max-width:920px}
+summary{cursor:pointer;font-size:14px}
+details p{margin:9px 0}
+#receipt{font:12px/1.6 ui-monospace,Consolas,monospace;word-break:break-all}
+#loading{padding:30px 0}
+@media(max-width:1040px){.numbers div{display:grid;gap:2px}.grid{grid-template-columns:290px minmax(0,1fr)}}
+@media(max-width:795px){.grid{display:flex;flex-direction:column}.grid>article{order:-1;width:100%}.grid>aside{width:100%}#steps{grid-template-columns:1fr 1fr}#steps .section{grid-column:1/-1}#steps button{border-right:1px solid var(--rule);padding:10px 12px;gap:3px;grid-template-columns:1fr}#steps .sub{padding-left:12px}.top{display:block}.numbers{margin-bottom:14px}}
+@media(max-width:620px){.numbers{grid-template-columns:1fr 1fr}.numbers div{padding:8px 13px}.numbers b{font-size:18px}.facts{grid-template-columns:1fr;padding:10px 15px;gap:9px}.facts div{display:grid;grid-template-columns:37% 1fr}.facts b{font-size:15px}.bar{gap:6px}.bar output{display:block;width:100%}nav{gap:7px;padding:12px}.head,.lower{padding:12px 14px}.lower{width:100%}#stage{padding:7px}.head p{font-size:13px}footer{padding:0 5px}}
+</style>
+</head>
+<body>
+<header><div><strong>CIRCUIT &nbsp; / &nbsp; V2</strong><span id="version">Local simulator replay</span></div></header>
+<main>
+<div class="top"><div><h1>The note and the correction</h1>
+<p>After the circuit writes a note, the owner changes one fact. Can it tell you what’s on the page and still remember what changed?</p></div></div>
+<div id="loading" role="status">Checking the recorded visits…</div>
+<div id="app" hidden>
+<nav aria-label="Choose a recorded trial">
+<label>Version<select id="model" aria-label="Version"></select></label>
+<label>Request style<select id="style"><option value="0">Familiar phrasing</option><option value="1">New phrasing</option></select></label>
+<label>Visit<select id="visit"></select></label><button id="pair">See paired visit</button>
+</nav>
+<div class="actions" id="find"><span class="kicker">Film examples</span></div>
+<div class="numbers" id="stats"></div>
+<div class="grid">
+<aside>
+<div class="head"><div class="line"><h2 id="who">Visit</h2><span id="outcome" class="pill"></span></div>
+<p id="prior"></p></div>
+<div id="steps"></div>
+</aside>
+<article>
+<div class="head"><div class="line"><h2 id="subject">Step</h2><span id="mark" class="pill"></span></div>
+<p id="prompt"></p></div>
+<div id="stage"><canvas id="screen" width="800" height="450" role="img" aria-label="The RGB frame in the recorded simulator"></canvas>
+<p id="missing" hidden></p></div>
+<div class="bar" id="buttons"><button id="play">Play</button><button id="reset">First</button>
+<input aria-label="Simulated tick" id="seek" type="range" value="0" min="0" max="1" step="1">
+<button id="end">Last</button>
+<select id="speed" aria-label="Replay speed"><option value="0.25">¼×</option><option value="1">1×</option><option value="4" selected>4×</option><option value="12">12×</option></select>
+<output id="readout" for="seek"></output></div>
+<div class="facts">
+<div><span id="sourceLabel">Shown page</span><b id="page"></b></div>
+<div><span>Expected</span><b id="target"></b></div>
+<div><span>Observed at end</span><b id="actual"></b></div>
+</div>
+<p id="explain"></p>
+</article>
+</div>
+<div class="lower">
+<h2>Same visit across versions</h2>
+<p>Each branch starts after the correction. The examiner supplies the file from the matching attempt, the paired attempt or an empty file. The circuit must find it and answer by moving its pointer.</p>
+<table><thead><tr><th>Version</th><th>Actually saved</th><th>Own file</th><th>Exchanged file</th><th>Empty file</th><th>All three later facts</th></tr></thead><tbody id="table"></tbody></table>
+</div>
+<footer><details><summary>How to read this replay</summary>
+<p>All results here come from one training seed in an offline task. The 24 visits in each style form 12 pairs. Every version sees the same cases. Totals count each visit once. A full visit requires the account, physical writing, a change of fact, a direct answer, three separate file readings and a later answer after each. Control tasks are scored separately. A failed write can make a later file ineligible for credit.</p>
+<p>Original uses the initial writing lesson. Empty-page lesson adds a training label for the absence of print. Cursor memory keeps the same trained weights and temporarily retains earlier light under the pointer. The labels and screen layout are designed. Each click or key belongs to a simulation. Blue is released. Red is pressed. One nominal tick lasts 20 ms.</p>
+<p>Use the visit selector for all outcomes. The example buttons select the first matching cases in the full set. The same cases have films across versions. These examples illustrate outcomes. The totals above include the difficult cases. Files, messages and images stay on this device.</p>
+<div id="receipt"></div>
+</details></footer>
+</div>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const label={intro:"Meet the character",write:"Write the note",edit:"Hear the change",check:"Now ask directly",own:"Read its own note",other:"Read the paired note",blank:"Read an empty file",own_last:"After its own note",other_last:"After the other note",blank_last:"After a blank",quiet:"Wait when asked",plain:"Open the requested tool"};
+const human={original:"Original",lesson:"Empty-page lesson",vision:"Cursor memory"};
+const body={barebriefbase:"Small circuit",onceballadlarge:"52M circuit",bareequalres:"Residual GRU"};
+const meaning={owner:"The first visual reading was wrong.",decision:"The circuit chose an incorrect action before moving.",forbidden:"The request required stillness.",first_press:"The intended first menu did not open.",light:"The page was never confirmed.",reply_choice:"It did not switch back to chat.",wrong_pane:"It did not reach the required application.",file:"The initial writing or the paired writing was already wrong.",completion:"The motion or pressure sequence was incomplete.",content:"It did not submit the requested text.",retry:"The retry or visible confirmation failed.",clear:"The full step passed."};
+const sections={intro:"Shared opening",check:"Direct question",own:"Branch A · Own file",other:"Branch B · Exchanged file",blank:"Branch C · No writing",quiet:"Separate controls"};
+const ordering=["intro","write","edit","check","own","own_last","other","other_last","blank","blank_last","quiet","plain"];
+const choices=["Write","Chat","Wait","Files"];
+const ctx=$("screen").getContext("2d",{alpha:false,willReadFrequently:true});
+let data,track,selected,key="write",tick=0,clock=0,token=0,current=null,playId=0;
+let cache=new Map();
+function el(tag,t,kind=""){const x=document.createElement(tag);if(t!==null)x.textContent=t;if(kind)x.className=kind;return x}
+function put(id,t){$(id).textContent=t}
+function loadError(e){stop();$("app").hidden=true;$("loading").hidden=false;put("loading","Could not verify the local replay. "+e.message)}
+function binary64(x){return Uint8Array.from(atob(x),u=>u.charCodeAt(0))}
+async function inflate(x){
+ const ds=new Blob([binary64(x)]).stream().pipeThrough(new DecompressionStream("deflate"));
+ return new Uint8Array(await new Response(ds).arrayBuffer());
+}
+async function decode(i){
+ if(cache.has(i))return cache.get(i);
+ const entry=data.images[i];
+ const inFlight=(async()=>{
+ const bytes=await inflate(entry[1]);if(bytes.length!==1080000)throw Error("Incomplete image");
+ const pixels=new Uint8ClampedArray(1440000);
+ for(let x=0,y=0;x<bytes.length;){pixels[y++]=bytes[x++];pixels[y++]=bytes[x++];pixels[y++]=bytes[x++];pixels[y++]=255}
+ return new ImageData(pixels,800,450)})();
+ cache.set(i,inFlight);if(cache.size>7)cache.delete(cache.keys().next().value);return inFlight
+}
+async function show(clip,j){
+ const marker=++token,[n,x,y,pressed]=clip.frames[j];
+ const im=await decode(n);if(marker!==token)return;
+ ctx.putImageData(im,0,0);
+ const color=pressed?data.red:data.blue;
+ ctx.fillStyle="rgb("+color.join(",")+")";ctx.fillRect(x-4,y-4,9,9);
+ $("seek").value=j;
+ put("readout",(pressed?"Down":"Up")+"  ·  "+j+" / "+(clip.frames.length-1));
+}
+function skip(j){if(track){tick=Math.max(0,Math.min(track.frames.length-1,j));show(track,tick).catch(loadError)}}
+function stop(){if(playId)cancelAnimationFrame(playId);playId=0;put("play","Play")}
+function loop(t){
+ if(!track)return stop();
+ let k=Math.floor((t-clock)*Number($("speed").value)/20);
+ if(k!==tick)skip(k);
+ if(k>=track.frames.length-1)return stop();
+ playId=requestAnimationFrame(loop);
+}
+function play(){if(playId)return stop();if(!track)return;
+ if(tick>=track.frames.length-1)skip(0);
+ clock=performance.now()-20*tick/Number($("speed").value);put("play","Pause");playId=requestAnimationFrame(loop)}
+function status(e){return e.passage?"yes":e.reached?"no":"none"}
+function outcome(e){return e.passage?"Pass":e.reached?"Miss":"Skipped"}
+function badge(id,cls,t){$(id).className="pill "+cls;put(id,t)}
+function openStep(k){
+ stop();token++;key=k;
+ const u=current.events[k];
+ document.querySelectorAll("#steps button").forEach(b=>{const on=b.dataset.step===k;b.classList.toggle("active",on);b.setAttribute("aria-pressed",String(on))});
+ put("subject",label[k]);badge("mark",status(u),outcome(u));put("prompt","“"+u.prompt+"”");
+ const spoken=u.expected!==null;
+ put("target",spoken?u.expected:choices[u.destination]);
+ put("sourceLabel",u.file!==undefined?"File provided":k==="write"||k==="intro"?"First fact":"Agreed fact");
+ put("page",u.file!==undefined?(u.file||"Empty"):k==="write"||k==="intro"?current.start:current.edited);
+ put("actual",!u.reached?"Skipped":spoken?(u.submitted?(u.echo||"Empty reply"):u.echo?"Unsent · "+u.echo:"No reply"):(choices[u.menu]||"None"));
+ let v="An earlier step prevented this one.";
+ if(u.reached){
+ const buttons=u.buttons.map(x=>["Write","Chat","Files"][x]||"Unknown");
+ v=meaning[u.cause]+" "+(buttons.length?"Menu sequence · "+buttons.join(" → ")+". ":"");
+ if(u.closed===4)v+="The pointer or a button marker could no longer be read. ";
+ if(u.closed===7)v+="The final contact lacked fresh evidence and was blocked. ";
+ if(u.dropped)v+=u.dropped+" dropped key"+(u.dropped===1?"":"s")+". ";
+ v+=u.attempts+" presses · "+u.ticks+" ticks · "+(u.ticks*.02).toFixed(2)+" s simulated.";
+ }
+ put("explain",v);
+ put("receipt",u.reached?"Movement SHA-256 · "+u.signature:"No movement file for this step.");
+ track=u.movie||null;
+ $("screen").hidden=$("buttons").hidden=!track;
+ $("missing").hidden=Boolean(track);
+ if(track){
+   $("seek").max=track.frames.length-1;
+   skip(track.page>0&&["own","other","blank"].includes(k)?track.page:0)
+ }else put("missing",u.reached?"The outcome is recorded. Choose a film example above to replay pointer motion.":"No action was recorded for this step.");
+}
+function choose(j,step=key){
+ const element=data.panels[Number($("model").value)];
+ current=element.cases[j];selected=j;
+ const offset=Math.floor(j/24)*24;
+ $("style").value=String(offset/24);
+ const group=element.cases.slice(offset,offset+24);
+ $("visit").replaceChildren(...group.map((c,n)=>new Option((n+1)+" · "+c.fact+" · "+c.start,n+offset)));
+ $("visit").value=String(j);
+ put("who","Visit "+(j%24+1)+" of 24");
+ badge("outcome",current.complete?"yes":"no",current.complete?"Complete":"Incomplete");
+ put("prior","Original "+current.fact+" · "+current.start+" → "+current.edited);
+ const stats=$("stats");stats.replaceChildren();
+ for(const [label,fn] of [["Saved correctly",c=>c.stored],["Read paired note",c=>c.events.other.passage],["Answered blank",c=>c.events.blank.passage],["Complete visit",c=>c.complete]]){
+  const cell=el("div",null);cell.append(el("span",label),el("b",group.filter(fn).length+" / 24"));stats.append(cell)
+ }
+ const states=$("steps");states.replaceChildren();
+ for(const q of ordering){
+  if(sections[q])states.append(el("div",sections[q],"section"));
+  const ev=current.events[q];
+  const item=el("button",null,status(ev)+(q.endsWith("_last")?" sub":""));
+  item.dataset.step=q;item.append(el("span",label[q]),el("small",outcome(ev)));
+  item.onclick=()=>openStep(q);states.append(item)
+ }
+ const body0=$("table");body0.replaceChildren();
+ for(const m of data.panels){
+   const c=m.cases[j],v=c.events;
+   const row=el("tr",null,m===element?"current":"");
+   const issued=k=>v[k].reached?(v[k].submitted?(v[k].echo||"Empty reply"):"No reply"):"Skipped";
+   for(const txt of [human[m.version],c.content||"Empty",issued("own"),issued("other"),issued("blank"),
+      ["own_last","other_last","blank_last"].filter(k=>v[k].passage).length+" / 3"])row.append(el("td",txt));
+   body0.append(row)
+ }
+ document.querySelectorAll("#find button").forEach(b=>b.classList.toggle("active",Number(b.dataset.item)===j));
+ openStep(step)
+}
+async function start(){
+ data=JSON.parse(new TextDecoder().decode(await inflate("__DATA__")));
+ if(!data.panels.length||!data.panels.every(m=>m.cases.length===48))throw Error("Missing visits");
+ $("model").replaceChildren(...data.panels.map((m,i)=>new Option(human[m.version],i)));
+ $("model").value=data.panels.length-1;
+ put("version",body[data.study]+" · Seed "+data.seed+" · Offline simulation");
+ for(const [j,text] of data.examples){
+  const pick=el("button",text);pick.dataset.item=j;
+  pick.onclick=()=>choose(j,text.includes("blank")?"blank":text.includes("marker")?"write":"other");
+  $("find").append(pick)
+ }
+ $("model").onchange=()=>choose(selected);
+ $("visit").onchange=()=>choose(Number($("visit").value));
+ $("style").onchange=()=>choose(selected%24+24*Number($("style").value));
+ $("pair").onclick=()=>choose(selected^1);
+ $("play").onclick=play;$("reset").onclick=()=>{stop();skip(0)};
+ $("seek").oninput=e=>{stop();skip(Number(e.target.value))};
+ $("speed").onchange=()=>{if(playId){stop();play()}};
+ $("end").onclick=()=>{stop();skip(track.frames.length-1)};
+ choose(data.examples[0][0],"write");
+ $("loading").hidden=true;$("app").hidden=false;
+}
+start().catch(loadError);
+</script>
+</body>
+</html>

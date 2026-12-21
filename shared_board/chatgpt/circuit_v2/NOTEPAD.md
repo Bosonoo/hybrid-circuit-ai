@@ -46,3 +46,23 @@ foreach ($i in 1..3) {
     }
 }
 ```
+
+## First short document trial
+
+[Counts](metrics/notepad_decisions.csv) • [Teaching absence](ABSENCE.md) • [Keeping recently seen pixels](AFTERIMAGE.md)
+
+Small circuit, first seed, 24 histories per wording. With practice on its own documents, 13 familiar and 9 reworded requests produced a valid saved note. The actor correctly handled 12 and 3 original pages, 12 and 1 exchanged pages and zero empty pages. Neither panel had any complete histories. The mixed lesson saved 12 and 8 notes, also with no complete histories. In its reworded panel it pressed on two quiet requests. The displayed keyboard can deliver many words and still make a bad decision unsafe. This is a failure under our own rule.
+
+The [screen examiner](notepad_run.py) uses the following continuation after fitting. The guided probes let us locate errors. Only the actor's own trajectory earns a complete visit. Run the [viewer](notepad_reader.py) after both follow-ups for the chosen fit. It uses the [empty template](notepad_reader.html) and writes a self-contained private page. The [independent check](notepad_reader_check.py) verifies every included case score, re-creates every selected frame from the original motions and compares its RGB values with the player data. The first-seed page covers all 48 histories in each of three conditions and includes 92 selected clips with 22,685 frames. The displayed clips are examples. Totals include all cases.
+
+```powershell
+foreach ($lesson in 'own','mixed') {
+    foreach ($phase in 'assist','live','verify') {
+        & $py -I -B -u notepad_run.py $h barebriefbase 1 $lesson $phase
+    }
+}
+& $py -I -B notepad_scores.py
+# After completing the ABSENCE and AFTERIMAGE replays
+& $py -I -B -u notepad_reader.py $h the_note_and_the_correction --through vision
+& $py -I -B -u notepad_reader_check.py $h the_note_and_the_correction
+```

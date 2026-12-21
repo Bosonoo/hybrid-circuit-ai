@@ -1,0 +1,13 @@
+arm,seed,variant,right,missing,retained,weak,lost,select,unused,early,query,joint,gate,pre,tied,border,predict_rows,predict_small,protect,question
+onceballadlarge,1,local,31,41,13,28,0,12,12,0,-1,-1,0,0,0,0,0,1,0,0
+onceballadlarge,1,protect,17,55,7,43,5,0,5,0,0,0,-1,0,0,0,0,1,0,0
+barebriefbase,1,local,39,33,7,26,0,7,7,0,-11,-11,0,0,0,0,0,1,0,0
+barebriefbase,1,protect,72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+bareequalres,1,local,29,43,14,22,7,13,6,0,-6,-6,-9,0,0,0,0,1,0,0
+bareequalres,1,protect,38,34,6,26,2,4,0,0,-5,-5,-9,0,0,0,0,1,0,0
+onceballadlarge,2,local,18,54,20,24,10,12,20,1,-1,1,0,1,0,0,0,1,0,0
+onceballadlarge,2,protect,42,30,20,10,0,20,2,0,1,1,0,0,0,0,1,1,0,0
+barebriefbase,2,local,27,45,19,26,0,12,7,0,0,0,7,0,0,0,0,1,0,0
+barebriefbase,2,protect,18,54,9,16,29,2,8,12,0,12,0,0,0,0,0,0,1,0
+bareequalres,2,local,29,43,13,22,8,7,6,1,-3,-2,-5,0,0,0,0,1,0,0
+bareequalres,2,protect,18,54,20,34,0,13,5,1,4,4,0,0,0,0,0,1,0,0

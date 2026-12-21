@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[The blank page](ABSENCE.md) • [What the cursor hides](AFTERIMAGE.md) • [Which deposits survive?](WORDTRACE.md) • [Teaching the source](CITATION.md) • [Testing a familiar question as teacher](PARAPHRASE.md) • [Check the pairing evidence from CSV alone](paired_evidence.py)
+
 [Can the same circuit read its own note after a correction?](NOTEPAD.md) • [Which spellings could this reader still recover?](FOOTHOLD.md) • [Where the speaker first goes wrong](ONSET.md) • [Can a whole word survive?](WHOLEWORD.md) • [A visual feedback experiment and its replay](SIGNPOST.md)
 
 [Can a click teach the next choice?](SIGNPOST.md) • [Can a hint repair an answer?](FEEDBACK.md) • [Which part of a memory survives?](FILAMENT.md) • [What to test before scaling](MEMORY_WORK.md) • [One full name and the check for copied prose](TAILPIECE.md#a-complete-name-and-a-failed-originality-test)

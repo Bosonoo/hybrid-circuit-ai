@@ -3,3 +3,7 @@ barebriefbase,1,0,0,False,0,0,-3,0,False
 bareequalres,1,0,0,False,0,0,1,-1,False
 bareballadlarge,1,0,0,False,0,0,1,0,False
 onceballadlarge,1,0,0,False,0,0,1,0,False
+barebriefbase,2,0,0,False,0,0,-1,1,False
+bareequalres,2,0,0,False,0,0,0,-1,False
+bareballadlarge,2,0,0,False,0,0,1,1,False
+onceballadlarge,2,0,0,False,0,0,1,-1,False

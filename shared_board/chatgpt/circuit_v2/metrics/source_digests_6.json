@@ -1,4 +1,13 @@
 {
+ "v2caravanrserialbriefbase1/fresh/trial26.json": "0ffe673717381713bac13e24d563fddf1271f0ced8fa31327bc266fe941fb31d",
+ "v2caravanrserialbriefbase1/fresh/trial27.json": "20119fa2f5b48d9252f183a798c192e48030602c5b32d1b44c34b97857785a53",
+ "v2caravanrserialbriefbase1/fresh/trial28.json": "f8cc98b2876bb716705473efdd91d1d2a65c898a7e98446358faa3f822420f91",
+ "v2caravanrserialbriefbase1/fresh/trial29.json": "564a30d226d0f39190136a735e5d2ab36b5e8da23e85dea9d6e39750cb94ca98",
+ "v2caravanrserialbriefbase1/fresh/trial3.json": "7b72d87b216568707599d58c7260ca1fac5c466f4dcc99306cda369d35992014",
+ "v2caravanrserialbriefbase1/fresh/trial30.json": "7c929a56729f8baca0924fb4b76773b8c4cd51111c4aa0b6d444b6feaf586b6d",
+ "v2caravanrserialbriefbase1/fresh/trial31.json": "ab1adbf015af314fd972d852c1062477bc9416521f9b03200c8be0e41c7eb6c3",
+ "v2caravanrserialbriefbase1/fresh/trial32.json": "5e1f1842b303bcd51145bcd65ba4b8012dc8d84b1ab978e5ad9af521cacd9771",
+ "v2caravanrserialbriefbase1/fresh/trial33.json": "69b3023df5697e6976dc4b865b70787fc13c6e094de5e855ebfbd5b8dd1219e6",
  "v2caravanrserialbriefbase1/fresh/trial34.json": "2dfa8bd00cbc4e35a66200424d88abb356a150b7bf3fc70bdb70101d519a5bb6",
  "v2caravanrserialbriefbase1/fresh/trial35.json": "26a3c0a2dcddca05fa5155c32257a5c61ec4c043dadd8fa429b56cd8c5e5bfc9",
  "v2caravanrserialbriefbase1/fresh/trial36.json": "a7d4a1da4fd6a7e286b77adffea1ad692dd4de8ecea867662e0affd50c953e05",
@@ -7274,15 +7283,5 @@
  "v2clausereopen2talk/talk_0.json": "bb0686a24b1d31cb84f23dd1ff0f65ff7e920c495fe4795690f75f73937d0943",
  "v2clausereopen2talk/talk_1.json": "ad8ce1a19f4ce7d3188a24684be5ff9d30b6da0c276c6436ec76978a7914ab48",
  "v2clausereopen2talk/talk_2.json": "d65804e441a754e1d42b8db387ea1ee7cc8a60e9300cdc9adfaeb9dde0d7831f",
- "v2clausereopen2talk/talk_3.json": "8a9adb371fd04c3352781f3a35bc51405ffed13338b676c977eff38d58d0db80",
- "v2clausereopen2talk/talk_4.json": "7a5226168d9f32d1ba1ac9bac4c624d502c8ac30190bb808b1545397a8173f05",
- "v2clausereopen2talk/talk_5.json": "9a695b896e9f9c9cf0e12e7b679e6c6851be2310db07c8fffea69cd6a43c0969",
- "v2clausereopen3held/clause_exam.json": "50173a5e00017cd6899d0780111613afc658cf1f1418c19e7a9a1c095c248f6e",
- "v2clausereopen3held/cut.json": "a56e4107bd25b6eb2789d58bec880d8b485ea7ad23e5e073f9ab9d73b7d56aab",
- "v2clausereopen3held/multi_0.json": "a26b2941015e4f450da463d28f9161bcea1c636938928d36d13dc35008a45669",
- "v2clausereopen3held/multi_1.json": "c2f3f0e549ce10694cf9d283dbe91768f80e5538856cd52565639348fd82f8e0",
- "v2clausereopen3held/multi_2.json": "ded40879c3ba0f8b2fc51360e9ff0b51a78424b2f16728fe2aebedadc841a688",
- "v2clausereopen3held/multi_3.json": "c1990e4defd48ff8c5ffc65664a01f07efc01c791d9c4f9ee08f34220286d3de",
- "v2clausereopen3held/multi_4.json": "80089109481a2d4311eae0a07be26a7ddd0f80a2e5120c72405812eff84ce21a",
- "v2clausereopen3held/multi_5.json": "e59e46bc89fc719e09adc580707e95cb8bcb7f339f9b8908ad86c5608da7a645"
+ "v2clausereopen2talk/talk_3.json": "8a9adb371fd04c3352781f3a35bc51405ffed13338b676c977eff38d58d0db80"
 }

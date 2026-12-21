@@ -1,0 +1,5 @@
+arm,seed,deck,trials,eligible,knows,needs,no_route,opening,waiting,chat,writing,no_start,stayed,looked,unneeded,offered,potential,got,edits,stuck,help,changed,unknown,kept,strict,matched,routed,paired,full,contrast,fixed,switched,selective,influence,length,same_pair,same_swap,coverage,passed,forecast
+barebriefbase,1,primary,576,576,155,420,1,339,159,78,0,0,71,274,65,575,410,79,0,0,31,31,21,15,21,53,2,2,0,21,31,0,0,0,18,1,0,0,0,1
+barebriefbase,1,practice,384,384,34,349,1,336,1,47,0,0,34,335,0,383,369,14,0,0,0,0,0,14,0,14,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+bareequalres,1,primary,576,576,101,472,3,433,142,1,0,0,1,423,8,573,432,16,0,0,8,8,1,0,1,11,0,0,0,1,8,0,0,0,3,0,0,0,0,0
+bareequalres,1,practice,384,384,1,375,8,384,0,0,0,0,0,375,1,376,376,2,0,0,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0

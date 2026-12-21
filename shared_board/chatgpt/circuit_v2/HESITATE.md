@@ -28,3 +28,9 @@ Require ≥12 matches, ≥75% both decisions correct, ≥70% delivered on both i
 ```
 
 Run from the V2 directory with the private data root and parent checkpoints. See [cases](hesitate_cases.py), [electrical transition](hesitate_cell.py), [training observations](hesitate_tape.py), [fit](hesitate_fit.py), [motor experiment](hesitate_run.py) and [independent examiner](hesitate_scores.py).
+
+## First circuit comparison
+
+On seed 1 of the small circuit the original, ordinary and reassigned writers all completed all 24 openings. For the preselected question they separately answered 22, 22 and 6 of 24. Across all eight questions, ten of the matched pairs came from “What is their name? Just one word.”, seven from “Only the name, please.” and none from the remaining six forms. On the first wording the learned writer delivered both answers using the appropriate routes in eight pairs, the original in three, and the reassigned control in none. The second wording gave one, zero, zero. Eight of its nine successes met the strong page tests. Eight successful choices also reversed both ways when only the statistics changed.
+
+Across the 38 actual responses per arm, including singletons on the pinned question, the learned model typed 31 correctly versus 33 with the original and 17 with the reassigned control. The ordinary model kept the 20 alternate-story, 17 revision, 24 cancellation and 24 inspection successes of the original, with no earlier actions or stuck controls. The forecast of a control loss was wrong. The model fails on paired choices, deliveries and reversals. See [VIEWGATE](VIEWGATE.md) for a closer look at where they were lost.

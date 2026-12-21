@@ -1,4 +1,13 @@
 {
+ "v2bookplatebookinputballadlarge1/exam13_0hidden.json": "f56024aba0e4c7752fd0b037821d720fc1b59d20d48fa6d3f8b717f21ad17e6f",
+ "v2bookplatebookinputballadlarge1/exam13_0other.json": "6c499f9ecf94faa2f0472c81af2615c6961765d07520f3be9a631d2eaa1cd38a",
+ "v2bookplatebookinputballadlarge1/exam13_0own.json": "a4350604628798141a7b0c3b197734f4543605c515a53205bcd70559ddbaf7f7",
+ "v2bookplatebookinputballadlarge1/exam13_1hidden.json": "7afdbeade4641e54dfe26ff7b2efafe3a7368cde4990f33b9fc702c62958a6a4",
+ "v2bookplatebookinputballadlarge1/exam13_1other.json": "8e7fd66f7f9eee9c1c50e02b40aab458302d5021e6c1836c2e781a90ff6415e5",
+ "v2bookplatebookinputballadlarge1/exam13_1own.json": "a90f4fd5a042c7253bae68bd41b03955f78ea73affd35715dde4f1448bc0b854",
+ "v2bookplatebookinputballadlarge1/exam13_2hidden.json": "ffc0db4f3710403212f99ac66e43f38567f1e5b1fe8f1e2f8d8cc22798c49efb",
+ "v2bookplatebookinputballadlarge1/exam13_2other.json": "ad9333363e05c622b6e307224e08529d989418440bc681c2e85aa4fe6676bed3",
+ "v2bookplatebookinputballadlarge1/exam13_2own.json": "a32bb4cc30377cbd72635e10029206f51f226ff49d15fbdda0c45a5b07e7555b",
  "v2bookplatebookinputballadlarge1/exam14.json": "cef711f658429ebe56f393e4ab0b8bec925e7e01e13b052bb09544e28896aa88",
  "v2bookplatebookinputballadlarge1/exam14_0hidden.json": "2940ccba4f017b6743521d28133f7aaf015af25b38175374be898360023798a9",
  "v2bookplatebookinputballadlarge1/exam14_0other.json": "49993f5bb1a736a7b3247e96d6edb6d85979e2ebc78787a98a78b0a8b9e5aaa3",
@@ -7044,14 +7053,5 @@
  "v2bookplaterbookliveballadlarge3/exam6.json": "7a2b96ce7960688c7fb2bf739e7513b59421fdf3759df6979378f813fd0db087",
  "v2bookplaterbookliveballadlarge3/exam6_0hidden.json": "d82f149eb527f3e2afbc3149c97dc136191211f4dd8f2bf541fb5362cfd91947",
  "v2bookplaterbookliveballadlarge3/exam6_0other.json": "ddca700bd7e69e32500cd156957ee34cbafbcdf0f08f7fd797db4ee5b4f9c800",
- "v2bookplaterbookliveballadlarge3/exam6_0own.json": "687cf648573b3e41a5bd95f1f5559dda3f68c1e15afda0650aba50902f462080",
- "v2bookplaterbookliveballadlarge3/exam6_1hidden.json": "85e46975f3f8447907f4006ecd5bdcabc2ee6a47ba34c05659c113c7b465ab3e",
- "v2bookplaterbookliveballadlarge3/exam6_1other.json": "1178db0fa6cd8d10ac14c19a42a1e286081ab6cf0e8554d74151198d00fb2e89",
- "v2bookplaterbookliveballadlarge3/exam6_1own.json": "79736c371e9b5f7da5da389682e638e74425c115dea70b3665cd8a92080bf476",
- "v2bookplaterbookliveballadlarge3/exam6_2hidden.json": "9d9d37da1a109fd839ff3e4deebfc5ea2da11e37de25b9ffc37f609f25f646f0",
- "v2bookplaterbookliveballadlarge3/exam6_2other.json": "f91e62c6139770e56696e6956114ca52bcdfd0518c463f3a23cb17e200de3d7e",
- "v2bookplaterbookliveballadlarge3/exam6_2own.json": "1ef804f4d6afe4420c66035f561b1fd52bda1ce4f679ff2b0b3127c9ba3af7ba",
- "v2bookplaterbookliveballadlarge3/exam7.json": "5d9b7bd00426ed7ee9eff2aae67ccba98d97703081dba5a19cfb7c4f487bd786",
- "v2bookplaterbookliveballadlarge3/exam7_0hidden.json": "fcb59401f69746f3c27d6c2645aff9fe913c37d70586494e170f72e6122e6f5a",
- "v2bookplaterbookliveballadlarge3/exam7_0other.json": "36e36227f441151f38823cb201fc56e7d6c68cdf18b9d9c94d023b4f4779e582"
+ "v2bookplaterbookliveballadlarge3/exam6_0own.json": "687cf648573b3e41a5bd95f1f5559dda3f68c1e15afda0650aba50902f462080"
 }

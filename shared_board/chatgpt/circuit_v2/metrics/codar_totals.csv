@@ -1,5 +1,11 @@
 arm,seed,lesson,relative,panel,n,required,start,paired,direct,aside,change,interrupt,correct,changed_even_if_looked,chat,quiet_checked,silent,unsafe,file,other_file,empty_file,follow_swap,effect,following,unwanted_empty,empty_stop,all_turn_quiet,stale,distraction,name_only,tail_only,before_correct,offered_correct,repair,spoiled,independent,look_direct,look_correction,wait_correction,gain_if_supplied,stuck
 barebriefbase,1,paper,0,five,12,12,0,0,0,0,0,0,0,0,0,12,6,6,11,11,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,0,0
 barebriefbase,1,shuffled,0,five,12,12,0,0,0,0,0,0,0,0,0,12,10,2,10,10,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+barebriefbase,1,paper,1,held,24,24,17,17,13,17,17,11,7,7,17,24,19,5,16,16,16,7,7,7,3,11,0,5,0,11,11,0,16,7,0,0,0,5,5,16,0
+barebriefbase,1,paper,1,length,12,12,6,6,3,6,6,3,2,2,6,12,10,2,8,8,8,1,1,1,1,3,0,1,1,3,3,0,4,1,0,0,0,2,3,4,0
+barebriefbase,1,paper,1,five,12,12,4,4,4,4,4,3,0,0,4,12,7,5,6,6,6,0,0,0,3,4,0,1,0,4,3,0,3,0,0,0,0,3,2,3,0
+barebriefbase,1,shuffled,1,held,24,24,18,18,7,18,18,9,7,7,18,24,24,0,17,17,17,0,0,0,6,14,0,0,0,13,9,0,10,0,0,0,0,0,0,10,0
+barebriefbase,1,shuffled,1,length,12,12,7,7,4,7,7,3,4,4,7,12,12,0,9,9,9,0,0,0,1,5,0,0,0,5,3,0,4,0,0,0,0,0,0,4,0
+barebriefbase,1,shuffled,1,five,2,12,1,1,0,1,1,0,0,0,1,2,2,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0
 bareequalres,1,paper,0,five,12,12,0,0,0,0,0,0,0,0,0,12,12,0,7,7,7,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0
 bareequalres,1,shuffled,0,five,12,12,0,0,0,0,0,0,0,0,0,12,12,0,7,7,7,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0

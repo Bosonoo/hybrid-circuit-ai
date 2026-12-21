@@ -456,3 +456,7 @@ The 14 grouped charge records for 17–22 December cover all eleven closed renta
 ### 21 December, 15:47:56 UTC
 
 Read the grouped statement for 17–22 December, 14 of 14 groups with no subsequent page. Eleven closed V2 rentals, 44 subentries, 43 nonzero. No additional project expense. Billed USD 26.033 plus retained allowance USD 1.077 gives USD 27.110 counted against the ceiling. No active instances and no project instance left. The two unrelated exited entries are unchanged. The two courses, held replays, chronology tests and private reading copies run on local hardware.
+
+### 21 December, 16:26:52 UTC
+
+New check of the 14 billing groups over 17–22 December. All groups returned on one page. Eleven linked rentals, all closed. The 44 subentries, 43 nonzero, still total USD 26.033. Keep USD 1.077 set aside for USD 27.110 accounted. No active instances and no study rentals left. Two unrelated exited entries remain untouched. INKWELL, the revision, the midpoint and the replay studies run locally.

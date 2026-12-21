@@ -2,3 +2,6 @@ arm,seed,version,pairs,worst_pp,lead,passes,qualifies,delayed,originals,actual,h
 barebriefbase,1,fade,0,0.0,0,0,0,0,6,0,0,0,0
 barebriefbase,1,independent,0,16.666666666666668,0,0,0,30,33,0,13,0,0
 barebriefbase,1,reminded,0,20.0,0,0,0,2,31,0,0,0,0
+bareequalres,1,fade,0,0.0,0,0,0,2,4,0,0,0,0
+bareequalres,1,independent,0,0.0,0,0,0,16,23,0,4,0,0
+bareequalres,1,reminded,0,2.0833333333333335,0,0,0,7,19,0,0,0,0

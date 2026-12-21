@@ -30,3 +30,23 @@ Unselective protection is dangerous. In this fit, holding control instead of con
 ## Reproduce
 
 Run `python -I -B test_codicil.py` then `python -I -B codicil.py ROOT balladlarge 1`. Repeat for `briefbase`, `equalres` and all three seeds. Run `python -I -B codicil_scores.py` in the same reporting environment. Public summaries include source hashes, each stop margin, row activity, initial margin, effects against the untreated question and effects against a matched post-neutral control. In the time table the count is the number still providing a valid piece at that contact. The first synthetic tests surfaced a dimension error in a reporting column, an incorrect stop sign in the examiner and a floating-point mismatch on a differently batched fixture. The corrected observer uses the native stop rule and full original six-query batch for the inlet. All three tests passed before any original result was examined.
+
+## All three large writers after the same stories
+
+Correct play sequences out of 48, before movement. For each fit the same numerical state after the story receives both questions. Order and permission are graded separately. Names of the interventions describe what the examiner replaced or prevented. The system cannot perform these exchanges on its own.
+
+|Local wiring|Seed 1|Seed 2|Seed 3|
+|---|---|---|---|
+|List sequence, untreated|48|46|48|
+|Play sequence, untreated|1|0|6|
+|Play with contents from list|48|46|48|
+|List with contents from play|1|0|6|
+|Play with list controls only, including bypass|1|0|6|
+|Play with list middle row only|48|6|22|
+|Play holding all four contents during the question|48|45|48|
+|Play holding all four, then a neutral acknowledgement|48|34|34|
+|Untreated play followed by the same acknowledgement|1|0|3|
+
+All four registered predictions for these proposals held. Content transfer added 47 / 46 / 42 exact proposals. Control transfer in bypass added zero. Holding content added 47 / 45 / 42 and replacing only the middle was most effective on seed 1. **No play permission** on the original prompt or following these content changes. The changes to the proposed order persisted past the question. With the extra neutral input, even the differences between content transfer and full holding grew on seed 2. These are states of a specific short-answer circuit. Neither a permanent erasure nor loss elsewhere in the writer follows from this test.
+
+The same full hold disrupted all large across-row fits, 31 / 39 / 7 down to 0 / 16 / 0 correct. The smaller local circuit went from 0 / 11 / 15 to 47 / 46 / 48 and the small residual GRU from 2 / 0 / 0 to 0 / 48 / 48. Freezing all the control groups on list questions gave 46 / 48 / 21 false go decisions in the large local fit. The useful question is which changes should survive a new prompt and which belong only to interpreting it. Compare [COMMA](COMMA.md) for matched changes to the input.

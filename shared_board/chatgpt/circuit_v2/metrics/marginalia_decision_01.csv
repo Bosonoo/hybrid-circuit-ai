@@ -1,2 +1,6 @@
 arm,seed,replayed,complete,result,added,changed_loss,hypothetical,late_advantage,late_confident_misses,late_grounded,late_losses,late_repairs,learned_tenths,margin,natural,passed,wording_gain
+onceballadlarge,1,1,0,ab6c80c15f1b725c023737fe4703f23b7a210f96c2e13c44002b15975ab61932,0,4,11,0.041666666666666664,1,0,0,0,2212,-5.8,0,0,-5.8
 barebriefbase,1,1,0,443f9787e336b1b10e87dee9275f0170799c23935822a0865f57bba86e451c31,0,0,0,0.9166666666666666,0,1,0,1,1146,9.0,1,0,9.6
+bareequalres,1,1,0,6c93fdf07c1ee1b521706866055ec4641d48cfe47e2b08fa3ab26d63bbc699da,0,0,0,0.25,0,2,0,2,323,-6.1,2,0,-0.9
+barebriefbase,2,1,0,6ca7eb1c18bfe3958433e55ce93a4f071c2672c488cf14d18a5254f8bb256692,0,0,0,-0.16666666666666666,0,0,0,0,994,-3.6,0,0,1.2
+bareequalres,2,1,0,e192178e69b676310578e5a5eb66fb7c03f615dbe2d33f24a4f8719b3925f4e5,0,0,0,-0.25,1,0,0,0,711,1.0,0,0,5.9

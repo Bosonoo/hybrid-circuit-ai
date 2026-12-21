@@ -1,3 +1,4 @@
 arm,seed,eligible,present,reply,chat,wait,file,write,active,valid_quiet,direct,offer,exact,need,look_need,look_known,negative,declined,matched,scheduled,executed,quiet,typed,complete,press,early,edits,stuck,inspected,opening,lost_opening,side,lost_side,revision,lost_revision,cancel,lost_cancel,inspect,lost_inspect,control_edits,control_stuck,control_early,extra,prior,control,gain,stable,passed,forecast
+onceballadlarge,1,144,288,105,0,80,208,0,208,39,12,138,100,126,88,12,89,99,66,48,48,33,17,10,15,0,0,0,35,12,0,7,0,5,0,12,0,12,0,0,0,0,33,31,0,35,0,0,1
 barebriefbase,1,288,288,164,94,124,70,0,164,124,28,288,95,260,70,0,91,197,49,48,48,34,18,10,14,0,0,0,14,24,0,20,0,16,0,24,0,24,0,0,0,0,91,55,0,-6,0,0,1
 bareequalres,1,288,288,208,78,80,130,0,208,80,15,288,131,273,130,0,94,194,64,48,48,32,20,9,16,0,0,0,20,24,0,19,0,4,0,24,0,24,0,0,0,1,121,41,4,23,0,0,1

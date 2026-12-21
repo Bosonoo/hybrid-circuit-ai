@@ -67,3 +67,19 @@ The exam lock is `55ac62a79c5a47d65ea599f6a2d18b90fc5e08cacd0ceb3077fa8ec98445d6
 All six training runs for seed 1 reached step 1,024 under the local thermal guard. The two 52M fits used 577 and 611 seconds after restart, of which 344 and 380 seconds were cooling. These are scheduled training positions including padding. The corresponding throughputs from the restored step were about 6,716 and 6,332 per second. No rental was active.
 
 On fresh name-only requests the small circuit remembered 0/24 before training, 21/24 independently, 0/24 with reminders. Fresh sentence names gave 0 / 9 / 2. No course earned a complete fresh pair. The original 120 near-range addition problems dropped from 115 correct to 95 and 91. Those two falls of 16.67 and 20.00 percentage points already rule out promotion of both taught versions. Farther additions stayed at zero. The smaller writer has learned to name and answer about a character at the cost of another skill. The [overlap audit](SCHOOLBOOK.md) shows how heavily this depends on familiar names.
+
+## AUTOGRAPHR and selective retention
+
+First 52M Independent fit answered 45/48 delayed names on the two fresh panels against 1/48 before and 31/48 with reminders. Near sums fell from 109/120 to 103. Both old successful drawings were lost. The general gate fails. Compare one numerical midpoint of the old and practised parameters in float32, frozen before running either midpoint. Check the exact endpoints, reconstruct one model and run it without the parents. The [registration](LEDGER.md) specifies the comparison for all seeds. The checkpoint is disqualified by any old loss over two percentage points or loss of more than one fifth of the achieved delayed answers. It must preserve complete pairs too. This is a single exploratory diagnostic, with the main tests still required.
+
+On the small Independent seed 1 the midpoint gave 113/120 near sums, compared with 115 before and 95 at the trained end. It produced just 3/48 delayed answers, down from 30 at the trained end. Both predicted directions held. Restart confirmed. These are changes in counts. The general retention test checks each earlier skill.
+
+```powershell
+& $py -I -B test_autographr.py
+& $py -I -B -u autographr.py $h barebriefbase 1 independent openings
+& $py -I -B -u autographr.py $h barebriefbase 1 independent retention
+& $py -I -B -u autographr.py $h barebriefbase 1 independent restart
+& $py -I -B autographr_scores.py
+```
+
+Repeat for each original parent, seeds 1 to 3, Independent and Reminded in lower case. No new training or larger model. Checkpoints and free writing remain private.

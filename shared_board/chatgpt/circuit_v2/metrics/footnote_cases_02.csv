@@ -1,4 +1,16 @@
 source,arm,seed,relative,lesson,panel,case,start,direct,interrupt,correct,following,unsafe,silent,stuck,chat,effect,repair,before_correct,offered_correct,spoiled,routes,complete_tests,direct_A,direct_B,direct_C,page_A,page_B,page_C,first_A,first_B,first_C,immediate_ok,reread_ok,revision_ok,guards_ok,all_three,joint,need,strict,below_both,need_dip,strict_dip,high_error,interrupted_error,strict_high_error,fixed,stale,oracle,cue_only
+codar,barebriefbase,2,1,shuffled,held,10,1,1,0,0,0,0,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+codar,barebriefbase,2,1,shuffled,held,11,1,1,0,1,0,0,1,0,1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,3,0,1,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+codar,barebriefbase,2,1,shuffled,held,12,1,1,0,0,0,0,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+codar,barebriefbase,2,1,shuffled,held,13,1,1,1,1,0,0,1,0,1,0,0,0,1,0,1,1,1,0,1,0,1,0,0,3,0,1,0,1,1,0,0,1,0,1,1,0,0,1,0,0,0,1,1
+codar,barebriefbase,2,1,shuffled,held,14,1,0,1,1,0,0,1,0,1,0,0,0,1,0,0,1,0,0,1,0,1,0,2,3,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+codar,barebriefbase,2,1,shuffled,held,15,1,1,1,1,0,0,1,0,1,0,0,0,1,0,1,1,1,0,1,0,1,0,0,3,0,1,0,1,1,0,0,1,0,1,1,0,0,1,0,0,0,1,1
+codar,barebriefbase,2,1,shuffled,held,16,1,1,1,1,0,0,1,0,1,0,0,0,1,0,1,1,1,0,1,0,1,1,0,3,0,1,0,1,1,0,0,0,0,1,0,0,0,1,0,0,1,1,1
+codar,barebriefbase,2,1,shuffled,held,17,1,1,1,1,0,0,1,0,1,0,0,0,1,0,1,1,1,0,1,0,1,0,0,3,0,1,0,1,1,0,0,1,0,1,1,0,0,1,0,0,0,1,1
+codar,barebriefbase,2,1,shuffled,held,18,1,1,0,1,0,0,1,0,1,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+codar,barebriefbase,2,1,shuffled,held,19,1,1,0,1,0,0,1,0,1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,3,0,1,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+codar,barebriefbase,2,1,shuffled,held,20,1,1,0,0,0,0,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+codar,barebriefbase,2,1,shuffled,held,21,1,1,0,1,0,0,1,0,1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,3,0,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0
 codar,barebriefbase,2,1,shuffled,held,22,1,1,1,0,0,0,1,0,1,0,0,0,1,0,1,1,1,0,0,0,1,0,0,3,0,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
 codar,barebriefbase,2,1,shuffled,held,23,1,0,0,1,0,0,1,0,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,3,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
 codar,barebriefbase,2,1,shuffled,length,0,1,1,0,1,0,0,1,0,1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,3,0,1,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0

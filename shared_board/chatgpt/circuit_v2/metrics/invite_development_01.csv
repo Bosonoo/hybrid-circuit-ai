@@ -1,6 +1,7 @@
 arm,seed,variant,n,eligible,present,reply,chat,wait,file,write,active,valid_quiet,direct,offer,exact,need,look_need,look_known
 onceballadlarge,1,parent,384,192,384,127,3,124,257,0,260,65,21,190,124,169,111,13
 onceballadlarge,1,active,384,192,384,101,3,176,205,0,208,91,21,190,98,169,84,14
+onceballadlarge,1,reassigned,384,192,384,12,0,361,23,0,23,180,21,190,12,169,9,3
 barebriefbase,1,parent,384,384,384,184,27,200,157,0,184,200,78,384,184,306,117,40
 barebriefbase,1,active,384,384,384,182,24,202,158,0,182,202,78,384,158,306,124,34
 barebriefbase,1,reassigned,384,384,384,0,0,384,0,0,0,384,78,384,0,306,0,0

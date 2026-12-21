@@ -13,6 +13,15 @@ def mark(source):
 
 
 class PaperTests(unittest.TestCase):
+    def test_settings_round_trip(self):
+        from unittest.mock import patch
+        from pathlib import Path
+        import json
+        import papertrail_run as exam
+        with patch.object(exam,"digest",return_value="h"):
+            cfg=exam.settings(Path("."),"model",1)
+        self.assertEqual(json.loads(json.dumps(cfg)),cfg)
+
     def test_identical_visible_question(self):
         r=compare(mark(True),mark(False))
         self.assertEqual([r[k] for k in ("delivered","unique","strict","source","readiness","file","direct")],

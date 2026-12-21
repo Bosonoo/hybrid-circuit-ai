@@ -40,3 +40,7 @@ On the earlier cases calibration went from 9 to 11 of 17 complete pairs with the
 On the fresh cases there were only 11 pairs, below the minimum. Proper delivered pairs went from 2 to 1, versus zero reassigned. The surviving pair failed the extra proof. All 24 responses to the first question succeeded. Every one was a proposal to consult the document. Nine already had the answer. Including the other requested physical cases made 27 of 28 correct, down from 28. No lost guards or early action in the calibrated writer. The predicted gain on earlier pairs and miss on fresh pairs occurred. The forecast of a changed control was wrong. No promotion.
 
 [All recorded choices](EVERYQUESTION.md) explains why 27/28 is a poor estimate of success across the 16 questions. [The stale-note check](PAPERTRAIL.md) uses the paired controls on these very same writers.
+
+## First small GRU comparison
+
+On earlier questions only four suitable pairs existed. The original and calibration both delivered three and the reassigned lesson one. Two early contacts were recorded with calibration. The new set had 20 matched opportunities. Delivered pairs moved from three to five with calibration, against zero after reassignment. There were zero fully confirmed pairs on **either** panel for this revised GRU. The new panel improved two paired results while the old panel stayed level. The joint forecast missed and neither gate passed. [Per-fit comparisons](metrics/hesitater_decisions_01.csv) include the separate losses and controls.

@@ -1,0 +1,4 @@
+arm,seed,variant,eligible,present,reply,chat,wait,file,write,active,valid_quiet,direct,offer,exact,need,look_need,look_known,negative,declined,matched,scheduled,executed,quiet,typed,complete,press,early,edits,stuck,inspected,opening,lost_opening,side,lost_side,revision,lost_revision,cancel,lost_cancel,inspect,lost_inspect,control_edits,control_stuck,control_early
+barebriefbase,1,parent,288,288,73,22,215,51,0,73,215,28,288,73,260,51,0,20,268,55,48,48,45,13,10,3,0,0,0,9,24,0,20,0,16,0,24,0,24,0,0,0,0
+barebriefbase,1,active,288,288,164,94,124,70,0,164,124,28,288,95,260,70,0,91,197,49,48,48,34,18,10,14,0,0,0,14,24,0,20,0,16,0,24,0,24,0,0,0,0
+barebriefbase,1,reassigned,288,288,0,0,288,0,0,0,288,28,288,0,260,0,0,0,288,0,48,48,48,0,0,0,0,0,0,0,24,0,20,0,16,0,24,0,24,0,0,0,0

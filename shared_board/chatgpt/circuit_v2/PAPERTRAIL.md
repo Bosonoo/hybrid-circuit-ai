@@ -26,3 +26,13 @@ Each version needs at least 18 of 24 complete uses of the two routes, at least f
 ```
 
 Four unit checks and a compatibility probe at indices 0, 5, 10 and 19 of both initial small panels verified restoration and exchange. Those eight cases are part of the original examination. No additional independent trials. See the public snapshot record for the measured coverage.
+
+## First small writer
+
+[Decisions](metrics/papertrail_decisions_01.csv) · [Both panels](metrics/papertrail_joint_01.csv) · [Exchanges](metrics/papertrail_swaps_01.csv)
+
+All three versions gave identical totals. In the fresh sample, exactly one spelling route was useful on both sides in 20 of 24 cases. Correctly consulting the file after the aside and answering directly after the change occurred 17 times. Both answers arrived correctly in 16 of those cases. Two replies after the real change still gave the obsolete name. Earlier the writer routed 14 correctly, delivered 14 and made five stale replies. The two fixed spelling routes each got zero complete pairs. No new actions were collected here.
+
+Exchanging only the 24 recent currents reversed both choices in 17 of 17 fresh and 14 of 14 earlier correctly routed pairs. Exchanging only the confidence cue did this in zero cases. Controls and other gates matter. In particular, 16 of 24 missed the required 18 and the identical controls give calibration no credit. This evidence favours a learned distinction between what the announcements mean for the old note. It does not show an independent judge of the truth of a document.
+
+The initial settings comparison had two launch errors before cases ran. The saved settings used JSON lists in place of tuples, then a checksum comparison used a different view of the settings. The corrected runner round-trips the settings and verifies the same evidence source. Five unit checks passed including a new settings check. The aborted starts are preserved separately.

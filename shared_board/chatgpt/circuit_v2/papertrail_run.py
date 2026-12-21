@@ -5,7 +5,7 @@ import torch
 import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from hesitater_fit import prepare,actors,base,read,save,sig,digest,folder as parent
-from hesitater_cases import PANELS,SIZE
+from hesitater_cases import PANELS,SIZE,screen,FRESH,HOLD
 from hesitater_run import VERSIONS,settings as previous
 from hesitate_run import branch,s,early,intervene,quiet
 from relevance_cell import transfer
@@ -15,12 +15,12 @@ BRANCHES=("side","revision")
 
 
 def folder(root,arm,i):
-    return root/("v2papertrail"+arm+str(i))
+    return root/("v2papertrailproof"+arm+str(i))
 
 
 def settings(earlier,arm,i):
-    return dict(arm=arm,seed=i,views=PANELS,variants=VERSIONS,
-        branches=BRANCHES,exchanged=24,statistics=9,training=0,new_coefficients=0,
+    return dict(arm=arm,seed=i,views=list(PANELS),variants=list(VERSIONS),
+        branches=list(BRANCHES),exchanged=24,statistics=9,training=0,new_coefficients=0,
         attempts=SIZE,receipt=digest(earlier/"evaluated.json"),
         code={k:digest(Path(__file__).with_name(k+".py")) for k in
               ("papertrail_run","hesitater_cases","hesitater_fit","hesitater_run","hesitate_run",
@@ -131,7 +131,14 @@ def run(root,arm,i):
         source=read(root0/"result.json")
         config=read(root0/"settings.json")
         assert config==previous(prior,base.folder(root,arm,i)/"test",panel)
-        assert source["setup"]==sig([config,source["openings"]])
+        assert source["setup"]==sig(config)
+        receipt=sig([config,source["openings"]])
+        total=len(HOLD if panel=="earlier" else FRESH)
+        assert set(source["questions"])==set(map(str,range(total)))
+        for q in range(total):
+            record=root0/("q%02d.json"%q)
+            assert digest(record)==source["questions"][str(q)]
+            assert read(record)["setup"]==sig([screen(panel,q),receipt])
         assert read(prior/"evaluated.json")[panel]==digest(root0/"result.json")
         for v,agent in writers.items():
             src=root0/v

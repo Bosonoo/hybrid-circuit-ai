@@ -4,7 +4,9 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
-[Following a new story and ignoring an obsolete page](FOOTNOTE.md) • [Does it choose to check its own words?](EVERYQUESTION.md) • [Why confidence matters](HESITATE.md) • [What the next sentence requires](CODAR.md) • [The long writer’s name and its source](LEAFMARK.md) • [Changing how long a request stays active](LONGVIEW.md)
+[When the writer looks back](REREAD.md) compares the original notebook, the trained choice to check, the two-sentence writer, longer drafts and the new test that leaves a story detail up to the model. The page can be verified offline using only the public tables.
+
+[Which memory changed the decision?](TELLTALE.md) • [Who chose the item?](SURPRISE.md) • [Following a new story and ignoring an obsolete page](FOOTNOTE.md) • [Does it choose to check its own words?](EVERYQUESTION.md) • [Why confidence matters](HESITATE.md) • [What the next sentence requires](CODAR.md) • [The long writer’s name and its source](LEAFMARK.md) • [Changing how long a request stays active](LONGVIEW.md)
 
 [Can the long writer use its own opening?](REOPEN.md) • [When does rereading help or hurt?](CONSULT.md) • [Would the writer go back without being asked?](LOOKBACK.md) • [What did it write and what did the user ask?](BYLINE.md) • [How many stories also passed the conversation checks?](NARRATOR.md)
 
@@ -158,3 +160,7 @@ The private results are the source of each reported number. Development results 
 [LOOKBACK](LOOKBACK.md) checks unprompted visits, [CONSULT](CONSULT.md) changes only the memory available and [CERTAINTY](CERTAINTY.md) shows why an internal spelling can be misleadingly strong. [RELEVANCE](RELEVANCE.md) asks whether a new name cancels the old one. [CODA](CODA.md) tests two short structured sentences typed on the simulated desk. [REOPEN](REOPEN.md) asks the frozen long writer to use a page shown by the examiner. Only the last study concerns actual longer drafts. No single checkpoint has shown all these behaviours.
 
 [SELFREAD](SELFREAD.md) and [SELFREADR](SELFREADR.md) pair an identical visible question with distinct histories that do or do not need checking. [METER](METER.md) and [HESITATE](HESITATE.md) separate confidence in a private answer from signals available before the hand moves. [CROSSCURRENT](CROSSCURRENT.md) tests what happens when a later statement conflicts with the written page. [LEAFMARK](LEAFMARK.md) adds a second source to the long writer's own memory. [CODALENGTH](CODALENGTH.md) and [CODAR](CODAR.md) examine where to resume after spelling a name. Read each study's limits on what the examiner supplied. New trials can appear in the ledger before their measurements are available.
+
+[SURPRISER](SURPRISER.md) tests whether the writer resolving its own earlier outputs helps it choose a detail coherently. Compare its spelling, silence, losses and sampled words separately from [the original opening test](SURPRISE.md).
+
+[TWINS](TWINS.md) asks whether two different discoveries the writer actually typed from identical requests lead to two appropriate continuations. A planned experiment has no score until its own records exist.

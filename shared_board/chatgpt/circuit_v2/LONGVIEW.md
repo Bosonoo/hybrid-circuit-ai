@@ -92,3 +92,11 @@ Length is itself a bottleneck. A draft that stops at 70 words cannot provide a l
 ## First training receipts
 
 The [first three fits](metrics/longview_fits.csv) reached 4,096 updates each. The two 52M continuations in seed 1 processed about 6,276 and 6,012 positions per second after resuming at 100. They needed 2,620 and 2,733 wall seconds for that stage. The smaller fading circuit reached about 34,909 positions per second and needed 471 seconds. This measures training in a shared local environment with other work active. The system checks after 100 are additional work. No generation or lasting benefit is implied by completion of fitting. The nine baselines above still describe the original parents.
+
+## Six matched first-seed fits
+
+All three parents completed both variants, 4,096 updates each. For each of the six, the full run reproduced the continuation checks recorded before exiting after step 110. The check resumes from update 100 and recomputes 101 through 110. The steady 5M electrical fit resumed at roughly 36,194 positions per second. The two small residual controls resumed at about 17,173 and 18,750. Wall time including local guard and verification was about 458, 959 and 877 seconds respectively. Training speed varies with concurrent work and cooling. No narrative, name or conversation score is inferred from these receipts.
+
+## When a story ends early
+
+[The last pages](CLOSINGS.md) checks how often a later question gets the right name or item after a short manuscript, and how often an author using those details on the last pages fails the subsequent questions. Its public counts depend only on the verified summaries. In the original large fits, 33 of 36 repeated attempts ended or reached the generation limit before a late mention could be scored.

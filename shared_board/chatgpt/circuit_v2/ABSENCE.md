@@ -74,3 +74,15 @@ On the small circuit's first seed, [the first command](absence_run.py) generated
 Both the original and equally long plain lesson got 0 of 96 blank examples during practice and 0 of 24 on the new questions. Adding the label brought practice to 96 and held questions to 17, short of the 18 predicted. Only 13 of the 24 also chose the correct action. All three versions got the printed answers 24/24 and the later memory question 20/24. The practice check includes 288 printed replies and 960 memory replies.
 
 In the physical follow-up, blank answers went from 0 to 16 on familiar wording and 0 to 6 on unfamiliar wording. Complete histories went from zero to 12 of 24 on the familiar questions. They stayed at zero on the reworded ones. The same [hand with optical continuity](AFTERIMAGE.md) tests a separate cause of failures. Only seed one of the small circuit is described here.
+
+## The full comparison
+
+Each entry below is a count out of 24 per fit in seed order. In the [separate blank exercise](metrics/absence_fresh.csv), the two circuit families scored zero without the special label. The GRU already answered 24 / 0 / 0 correctly. The equally long plain lesson left those results unchanged.
+
+| Family | Correct blank reply after teaching | Also chose correctly on blank | Correct printed word | After blank, earlier fact | Complete physical visit, usual wording | Complete physical visit, new wording |
+|---|---|---|---|---|---|---|
+| 52M | 24 / 24 / 19 | 23 / 24 / 17 | 24 / 24 / 24 | 21 / 19 / 20 | 8 / 4 / 5 | 0 / 1 / 0 |
+| Small | 17 / 23 / 24 | 13 / 22 / 16 | 24 / 24 / 24 | 20 / 24 / 24 | 12 / 0 / 2 | 0 / 0 / 0 |
+| GRU | 24 / 24 / 24 | 21 / 16 / 24 | 24 / 23 / 24 | 18 / 24 / 24 | 8 / 9 / 10 | 1 / 1 / 0 |
+
+Only seeds two and three of the small circuit and GRU passed the [isolated contrast](metrics/absence_contrast.csv). The blank improvement forecast missed small seed one, and missed the GRU seed one ceiling. For the 52M model each seed was already below the absolute retention requirement. No physical panel passed. Under [familiar wording](metrics/absence_decisions.csv) the number of restorable states ranged from 16 to 24 per fit. A missed edit can leave no state at that point. The fresh process replayed only the states reached. Trials that failed to get that far remain in the denominator. See [what happens if the hand can use recently hidden pixels](AFTERIMAGE.md).

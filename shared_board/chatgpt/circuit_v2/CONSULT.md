@@ -86,3 +86,17 @@ In each condition 19 revised names could be spelled in the direct examiner branc
 ## First matched small GRU
 
 [Paired visits](metrics/consultr_paired_total.csv) and [direct versus erased](metrics/consultr_overall.csv) show the difference between the two tests. After the revision this first GRU shifted from a successful direct answer to a successful inspection in six of seven eligible erasures. The delayed version scored zero of seven. The revision also made three unwanted quiet contacts. It got 18 unrelated visits and four real changes right in the paired study, with zero out of 24 correct on both. Eighteen obsolete names were submitted. Before revision it got zero pairs, zero unrelated and 16 changes. Neither method passes. A favourable result on an artificial erasure is insufficient for a writer facing two stories.
+
+## All three seeds and the two kinds of evidence
+
+One comparison removes the spelling artificially while keeping an otherwise identical history. A second asks whether the same name is an unrelated aside or a genuine correction. The distinction is crucial.
+
+| Writer | Eligible for erasure comparison | Both choices and answers right, current return | Other story right after revision | Real change right | Both histories right | Submitted stale word |
+|---|---|---|---|---|---|---|
+| 52M | 0 / 17 / 0 | 0 / 14 / 0 | 2 / 1 / 8 | 2 / 14 / 5 | 0 / 0 / 0 | 3 / 0 / 7 |
+| Small | 9 / 0 / 0 | 4 / 0 / 0 | 3 / 5 / 10 | 6 / 0 / 3 | 1 / 0 / 0 | 2 / 4 / 10 |
+| GRU | 7 / 0 / 0 | 6 / 0 / 0 | 18 / 13 / 4 | 4 / 6 / 1 | 0 / 0 / 0 | 18 / 13 / 5 |
+
+Counts in seed order. The [delayed comparison](metrics/consultr_overall.csv) got zero on the matched erasure pairs in every fit. Zero eligible examples do not permit a comparison. The four rightmost columns have 24 attempts per seed. The [original course](metrics/consultr_paired_total.csv) succeeded on both histories zero times for each fit. Six of nine revised fits lacked any eligible erasure pairs. The 52M second fit illustrates why the strong-looking 14 of 17 result needs the other test. It managed only one other-story reply and no paired success on real messages.
+
+There were no held controls in those paired summaries. The revised small writer still made contact during one and four announcement turns in seeds one and three. Seed two proposed or entered the edit route twice. Those errors are unacceptable for a live assistant. No model passed the [original](metrics/consult_decisions.csv), [revised](metrics/consultr_decisions.csv) or [joint](metrics/consultr_joint.csv) rule. The forecast of at least 12 successful interruptions was met only by the third large writer. Every writer missed 18 paired cases as expected. [The next study](RELEVANCE.md) separates use of a recent message from spelling strength.

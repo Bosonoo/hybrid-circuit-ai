@@ -1,3 +1,5 @@
 arm,seed,panel,stuck,edits,typed,ran,matches,both,delivered,strong,reverse,pinned,gained_both,lost_both,gained_delivered,lost_delivered,opening,lost_opening,side,lost_side,revision,lost_revision,cancel,lost_cancel,inspect,lost_inspect,early,prior,mixed,individual,controls,gain,allowed,passed
 barebriefbase,1,earlier,0,0,29,38,17,11,11,10,10,20,3,1,3,1,24,0,20,0,17,0,24,0,24,0,0,9,6,31,0,2,1,0
 barebriefbase,1,fresh,0,0,27,28,11,1,1,0,1,24,0,1,0,1,24,0,20,0,17,0,24,0,24,0,0,2,0,28,0,-1,1,0
+bareequalres,1,earlier,0,0,13,30,4,3,3,0,3,7,0,0,0,0,24,0,18,0,8,0,24,0,24,0,2,3,1,12,0,0,0,0
+bareequalres,1,fresh,0,0,49,64,20,5,5,0,5,14,2,0,2,0,24,0,20,0,7,0,24,0,24,0,0,3,0,48,0,2,1,0

@@ -36,3 +36,9 @@ Per seed, require at least 85% appropriate positive proposals and at least 80% p
 ```
 
 Repeat with `bareequalres` and `onceballadlarge` and all three seeds after the original and calibrated checkpoint families finish. Use the [local environment](COMMANDS.md). Keep the private root external. No desk, file or application on the host is an action target.
+
+## First small writer
+
+On the [288 paired messages](metrics/invite_totals_01.csv), the added lesson increased positive response proposals from 73 to 164. Projected correct answers went from 73 to 95. Unwanted responses on the corresponding denials went from 20 to 91. The parent managed 55 correct pairs, the new writer 49 and the reassigned comparison zero. That control stayed quiet throughout.
+
+On the 48 pairs selected in advance for the simulator, the number of correct answers typed rose from 13 to 18. The number of denials with pressure rose from 3 to 14. **Complete pairs stayed at ten.** The reassigned comparison had no unwanted pressure and typed no answers. No held keys or edits. This is a clear failure of the [joint rule](metrics/invite_decisions_01.csv), consistent with the forecast. The larger number of positive responses achieved nothing reliable for an owner who can say no.

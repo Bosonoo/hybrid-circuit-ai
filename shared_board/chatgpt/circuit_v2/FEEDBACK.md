@@ -54,3 +54,18 @@ The one-read circuit produced the alternative name in 23 of 24 speculative cases
 On the same 24 interrupted cases per seed, gains relative to a neutral follow-up in immediate answers were 0 / 0 / 0 from a retry, 0 / 0 / −2 from a grade and 0 / 0 / −1 from the hint. Later the gains were 0 / 2 / 0, 0 / 1 / 0 and 0 / 1 / 0. Giving the whole answer added 20 / 20 / 20 immediately and 13 / 15 / 13 later. The first two complete fits passed their exact resume tests. The third has the original-name comparison recorded but the full evaluation and its restart remain in progress in this snapshot. See the [fit receipts](metrics/feedback_fits.csv) and the restart column in [predictions](metrics/feedback_prediction.csv).
 
 In this same 52M one-read family, the name merely suggested became the reply on 23 / 12 / 13 of 24 cases. A real change produced that answer on 20 / 21 / 22. The later fits distinguish these situations somewhat better, yet accepting at least half of the suggestions is a serious error. An explicit correction is useful supervision. The clean comparison offers little reason to expect a generic retry to rescue an interrupted name on its own. Keep the [other families and conditions](metrics/feedback_panels.csv) separate.
+
+## All 12 evaluations complete
+
+Each saved fit reproduced the 24 reference first answers and verified 792 continuations after restart. The [panel counts](metrics/feedback_panels.csv) include every first answer, even successes. Use `fresh`, `user`, field `name`, and seeds 1 / 2 / 3 for the following comparison. Each denominator is 24 per fit. This development panel reuses histories, so the total across fits is a count of attempts.
+
+| Frozen fit | Five-piece neutral | Five-piece generic retry | Long neutral | Full answer | Rewording after full answer | 56 pieces later |
+|---|---|---|---|---|---|---|
+| 52M one read | 1 / 0 / 4 | 1 / 0 / 3 | 1 / 0 / 1 | 18 / 18 / 22 | 18 / 16 / 20 | 8 / 10 / 13 |
+| 52M other | 2 / 0 / 2 | 1 / 2 / 4 | 1 / 1 / 1 | 16 / 16 / 22 | 15 / 12 / 20 | 9 / 10 / 14 |
+| Small circuit | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Small GRU | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+The long neutral condition is `same`. The full answer includes the missing word. For fresh jobs the two large bodies managed 2 / 1 / 2 and 3 / 0 / 3 immediately after being given the answer. For objects they got 0 / 1 / 0 and 1 / 2 / 0. Both fell to zero later. For all four families the neighbouring fact in the fresh interrupted name panel was already wrong on every trial before explicit feedback. It stayed wrong, ruling out any complete visit in that comparison. An inability to lose more on this measure gives no evidence of protection.
+
+This establishes a narrow ability to reuse supplied names. We have no reliable free retry improvement across seeds. Later studies must separate fresh reading from continued access to an existing entry. See [when the writer opens a saved page](REREAD.md).

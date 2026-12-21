@@ -1,0 +1,16 @@
+arm,seed,lesson,mode,n,move,gain,loss,different,maximum
+onceballadlarge,1,paper,sham,57,0,0,0,0,0.0
+onceballadlarge,1,paper,zero,57,0,0,27,47,0.0
+onceballadlarge,1,paper,bank,76,0,0,13,33,0.0
+onceballadlarge,1,paper,recent,76,49,1,22,61,0.9999999944509641
+onceballadlarge,1,paper,parent,76,2,3,0,23,0.5108333826065063
+barebriefbase,1,paper,sham,45,0,0,0,0,0.0
+barebriefbase,1,paper,zero,45,0,0,18,36,0.0
+barebriefbase,1,paper,bank,60,0,1,8,25,0.0
+barebriefbase,1,paper,recent,60,42,0,13,37,0.9999999997660038
+barebriefbase,1,paper,parent,60,0,1,1,2,0.152124285697937
+bareequalres,1,paper,sham,45,0,0,0,0,0.0
+bareequalres,1,paper,zero,45,0,0,17,39,0.0
+bareequalres,1,paper,bank,60,0,0,9,27,0.0
+bareequalres,1,paper,recent,60,38,1,15,56,0.9999997304976773
+bareequalres,1,paper,parent,60,4,0,1,16,0.6602624654769897

@@ -45,3 +45,15 @@ On the first [familiar panel](metrics/afterimage_decisions.csv) after the blank 
 ## Fresh-process replay of both small panels
 
 [All 48 continuations](metrics/afterimage_restarts.csv) verified in a new process. On the 24 new wordings the circuit made nine correct saves, four correct reads of its own page, two of an exchanged page and eight of an empty page. Only one full visit passed. The original wording gave 18, 18, 16, 24 and 16 respectively. Earlier instructions explicitly requested the saved word. [LOOKBACK](LOOKBACK.md) gives it a chance to choose whether to go back when a question makes no mention of the document.
+
+## Matched hands and all nine writers
+
+In the [isolated comparison](metrics/afterimage_selection.csv) the ordinary circuit hand scored 60 / 61 / 62 correct and the GRU hand 67 / 65 / 70 out of 72. With the optical patch both reached 72 / 72 / 72 with no added violation. The GRU seed three gain of two fell below the forecast. The two sizes of circuit use the same hand per seed. There are six distinct hand fits here.
+
+| Writer | Complete with familiar text before | Complete after | Complete with new wording before | Complete after | New wording, quiet presses after |
+|---|---|---|---|---|---|
+| 52M | 8 / 4 / 5 | 10 / 10 / 13 | 0 / 1 / 0 | 0 / 1 / 0 | 0 / 0 / 4 |
+| Small | 12 / 0 / 2 | 16 / 2 / 8 | 0 / 0 / 0 | 1 / 0 / 0 | 0 / 0 / 9 |
+| GRU | 8 / 9 / 10 | 10 / 10 / 16 | 1 / 1 / 0 | 1 / 1 / 0 | 3 / 3 / 3 |
+
+[Changes](metrics/afterimage_change.csv) and [final counts](metrics/afterimage_decisions.csv) use 24 histories per seed. All nine familiar panels now have 24 correct blank responses, zero menu misses and zero quiet presses. Every panel replayed 24 direct continuations. In the altered wording, each writer still made menu errors and the patch increased the violation count by one on each of small seed three and GRU seed three. No writer qualifies. Recovering a covered marker helped execute choices, including some bad ones. Preserving a good motor policy cannot guarantee a safe choice.

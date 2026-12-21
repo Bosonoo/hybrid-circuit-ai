@@ -1,0 +1,3 @@
+phase,seed,variant,fresh,original,comparison,advantage,old,questions,transfer,baseline,wire,unit,partial,forecast,passed,receipt
+orchard,1,native,3,3,3,0,3,4,12,0,0,0,1,1,0,d259bbae0d7fcb491a46af64f51048f6ecd6e3b479f8bbcbe56061b2e3e3ab3d
+orchard,1,other,3,3,3,0,4,0,12,0,0,1,1,1,0,d259bbae0d7fcb491a46af64f51048f6ecd6e3b479f8bbcbe56061b2e3e3ab3d

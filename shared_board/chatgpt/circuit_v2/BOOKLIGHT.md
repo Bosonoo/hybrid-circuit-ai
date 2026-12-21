@@ -27,3 +27,9 @@ Use the three verified LEAFMARK fits and the original large examination for the 
 ```
 
 [New examples](booklight_cases.py) · [Measurements](booklight_run.py) · [Grading](booklight_scores.py)
+
+## ORCHARD, first seed
+
+The [original transfer](metrics/booklight_panels_01.csv) gap was reproducible at the spelling readout. The host distinguished owner and page in zero of twelve pairs. The complete small circuit substitution reached twelve, but changing only its lexical projection or only its spelling weights gave zero. The full small GRU substitution also reached twelve, its projection alone zero, its spelling weights alone one. This is compatible with a learned interaction between the incoming description and its reader.
+
+The [fresh test](metrics/booklight_decisions_01.csv) gave three correct source pairs for each complete substitution and three for the original host. Only four of twelve unrelated question pairs met the no-intrusion requirement for the small circuit and zero for the GRU. The strong original transfer result did not extend to the new panel. The forecast of gains on the old transfer and failure on the new material held. These are tests on a spelling output, without credit for any actual reply, click or story.

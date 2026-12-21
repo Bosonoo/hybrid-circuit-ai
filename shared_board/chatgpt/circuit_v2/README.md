@@ -150,3 +150,7 @@ The private results are the source of each reported number. Development results 
 ## Language, reasoning and writing work in progress
 
 [Following the request through to the end](REQUESTS.md) distinguishes the 5M writing interface, 18M and 52M language studies, longer exposure, self-written pages and the new matched request test. Read [the publication and coverage notes](PUBLICATION.md) for cutoffs and withheld material. [The experiment index](EXPERIMENTS.md) includes failed and partial studies. These model families have not passed one integrated desktop and conversation visit.
+
+### Does the writer choose to read its own page?
+
+[LOOKBACK](LOOKBACK.md) checks unprompted visits, [CONSULT](CONSULT.md) changes only the memory available and [CERTAINTY](CERTAINTY.md) shows why an internal spelling can be misleadingly strong. [RELEVANCE](RELEVANCE.md) asks whether a new name cancels the old one. [CODA](CODA.md) tests two short structured sentences typed on the simulated desk. [REOPEN](REOPEN.md) asks the frozen long writer to use a page shown by the examiner. Only the last study concerns actual longer drafts. No single checkpoint has shown all these behaviours.

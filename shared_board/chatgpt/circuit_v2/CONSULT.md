@@ -82,3 +82,7 @@ The paired lesson changed four of fifteen practice decisions. With the same smal
 | Outdated word submitted after a real change | 0 | 2 |
 
 In each condition 19 revised names could be spelled in the direct examiner branch for the histories reaching it. The separately trained return changes action selection. It does not change the spellings available from a matching prefix. The initial model listened quietly on 44 of 48 announcements and the revised one on 47. The results suggest a new error at the decision to speak or look compounded a real inability to recognise what happened in another story. These weak results rule out promoting the revision. Both pre-question mention and actual disposition must be studied. Waiting and reopening the wrong source are distinct failures.
+
+## First matched small GRU
+
+[Paired visits](metrics/consultr_paired_total.csv) and [direct versus erased](metrics/consultr_overall.csv) show the difference between the two tests. After the revision this first GRU shifted from a successful direct answer to a successful inspection in six of seven eligible erasures. The delayed version scored zero of seven. The revision also made three unwanted quiet contacts. It got 18 unrelated visits and four real changes right in the paired study, with zero out of 24 correct on both. Eighteen obsolete names were submitted. Before revision it got zero pairs, zero unrelated and 16 changes. Neither method passes. A favourable result on an artificial erasure is insufficient for a writer facing two stories.

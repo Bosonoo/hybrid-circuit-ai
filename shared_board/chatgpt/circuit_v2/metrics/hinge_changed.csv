@@ -23,7 +23,13 @@ seed,arm,now,base,direct,natural,order,false_writes,false_natural,false_order,us
 2,onceballadlarge,plain,original,1,4,8,10,9,2,0,0
 2,onceballadlarge,rival,original,3,5,10,12,8,4,0,0
 2,onceballadlarge,rival,plain,2,1,2,2,-1,2,0,0
+3,barebriefbase,plain,original,4,2,2,3,1,1,0,0
+3,barebriefbase,rival,original,4,2,3,3,1,1,0,0
+3,barebriefbase,rival,plain,0,0,1,0,0,0,0,0
+3,bareequalres,plain,original,0,0,2,2,0,0,0,0
 3,bareballadlarge,plain,original,-3,6,3,10,10,1,0,0
+3,bareballadlarge,rival,original,0,11,16,13,11,1,0,0
+3,bareballadlarge,rival,plain,3,5,13,3,1,0,0,0
 3,onceballadlarge,plain,original,0,7,10,11,13,2,0,0
 3,onceballadlarge,rival,original,-2,10,14,14,11,1,0,0
 3,onceballadlarge,rival,plain,-2,3,4,3,-2,-1,0,0

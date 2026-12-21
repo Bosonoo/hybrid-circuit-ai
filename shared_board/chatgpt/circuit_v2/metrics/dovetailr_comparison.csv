@@ -6,3 +6,4 @@ seed,family,delay_gain,plain_change,delay_actions,narrow_delay,ask_gain,both_gai
 2,briefbase,36,36,17,6,6,6,12,84,0,0,0,0,0,0
 2,equalres,0,-45,45,38,0,0,-48,93,8,3,0,0,0,0
 3,briefbase,8,7,-6,0,7,4,17,-29,1,0,0,0,0,0
+3,equalres,0,-38,-23,0,0,0,0,8,11,11,0,0,0,0

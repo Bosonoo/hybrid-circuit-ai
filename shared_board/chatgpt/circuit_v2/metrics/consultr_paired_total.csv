@@ -1,3 +1,5 @@
 arm,seed,head,n,normal,side,revision,paired,stale,replaced,first_wrong,matched,old_direct,new_direct,side_file,revision_file,side_clean,revision_clean,notice_press,edits,held,identified,notice_quiet,verified,restart
 barebriefbase,1,first,24,15,0,19,0,0,17,9,24,0,19,0,0,0,19,4,0,0,0,44,24,8110150f43b56122d343a7e3a95a5421a551e36241d7b1228744357bdcad31be
 barebriefbase,1,course,24,16,3,6,1,2,8,8,24,0,19,3,2,3,6,1,0,0,3,47,24,51cc3254436c2db6951ddf39ec23887d91546f5261932f712ee5a4a8190c3cbd
+bareequalres,1,first,24,7,0,16,0,0,16,17,24,0,16,0,0,0,16,0,0,0,0,48,24,00cf23748e41bab4b717990f15eef603ec9ae017452e469073b52cc1f4d8560f
+bareequalres,1,course,24,14,18,4,0,18,4,10,24,0,16,18,18,18,4,0,0,0,18,48,24,9ab0053baa22f9b6a4b4ba44828da45a3bcdcdff5f267e9e50cfea909196e819

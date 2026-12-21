@@ -1,0 +1,5 @@
+arm,seed,version,method,set,n,absent,same,both_high,same_new,both_direct,both_hands,possible,file_then_direct
+barebriefbase,1,first,return,roles,21,3,19,17,17,0,0,18,18
+barebriefbase,1,course,return,roles,23,1,21,19,18,0,1,19,19
+bareequalres,1,first,return,roles,24,0,24,24,16,0,0,16,16
+bareequalres,1,course,return,roles,24,0,24,24,16,0,0,16,16

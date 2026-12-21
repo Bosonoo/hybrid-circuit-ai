@@ -392,3 +392,7 @@ Checked 89 provider lines for eleven closed V2 rentals. Posted USD 26.033 includ
 ### 21 December, 01:24:34 UTC
 
 The V2 billing recheck found 89 posted lines for eleven closed resources, USD 26.033 including traffic and storage. Retain USD 1.077 for possible delayed billing. Zero running rentals. The two unrelated exited resources were unchanged. BYLINE, LOOKBACK, CONSULT, the paired revision and the private replay used existing hardware. No rental was ordered.
+
+### 21 December, 02:34:11 UTC
+
+The check still showed eleven closed V2 rentals and 89 provider lines, USD 26.033 posted for rental, disk and traffic. Keep USD 1.077 in reserve for late charges. No running rentals. Two unrelated exited resources left unchanged. REOPEN, CODA, CERTAINTY, RELEVANCE and ongoing language work used existing local hardware.

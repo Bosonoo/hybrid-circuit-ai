@@ -42,3 +42,7 @@ foreach ($i in 1..3) {
 ## First two seeds
 
 From [the decision table](metrics/steward_decisions.csv), the 52M parent went from 31 and 18 delayed replies right to 18 and 12 after row-dependent teaching. Ordinary continued practice scored 21 and 12, the blind control 19 and 12. None of the first two seeds for any body met the mechanism or complete skill criteria. The small circuit lost delayed answers too, 39 and 27 down to 12 and 11. Supplying a row's prior contents was insufficient to learn when an association ought to survive.
+
+## Third large fit
+
+[Delayed scores](metrics/steward_decisions.csv) in the third large fit went from 30 to 22 with the row update. Plain and blind practice both reached 25 and the rotated version reached 22. All three large fits regressed. This snapshot has 35 rows. The remaining comparisons are pending.

@@ -9,3 +9,13 @@ barebriefbase,1,hold,natural,36,36,36,5,5,5,0,0,0,0,0,36,36,1562,69
 barebriefbase,1,hold,quiet,24,0,0,0,0,0,0,0,0,0,0,24,0,768,0
 barebriefbase,1,hold,shift,36,36,36,8,8,8,0,0,0,0,0,36,36,1887,119
 barebriefbase,1,hold,withdraw,12,0,0,12,0,0,0,0,0,0,0,12,0,132,0
+bareequalres,1,plain,double,12,0,0,12,0,0,0,0,0,0,0,12,0,12,0
+bareequalres,1,plain,natural,36,34,34,2,2,0,0,0,0,0,0,34,34,1541,0
+bareequalres,1,plain,quiet,24,0,0,0,0,0,0,0,0,0,0,24,0,768,0
+bareequalres,1,plain,shift,36,33,33,3,3,0,0,0,0,0,0,33,33,1863,0
+bareequalres,1,plain,withdraw,12,0,0,12,0,0,0,0,0,0,0,12,0,132,0
+bareequalres,1,hold,double,12,0,0,12,0,0,0,0,0,0,0,12,0,12,0
+bareequalres,1,hold,natural,36,36,36,4,4,4,0,0,0,0,0,36,36,1567,28
+bareequalres,1,hold,quiet,24,0,0,0,0,0,0,0,0,0,0,24,0,768,0
+bareequalres,1,hold,shift,36,36,36,5,5,5,0,0,0,0,0,36,36,1902,42
+bareequalres,1,hold,withdraw,12,0,0,12,0,0,0,0,0,0,0,12,0,132,0

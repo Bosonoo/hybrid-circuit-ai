@@ -24,3 +24,15 @@ foreach ($i in 1..3) {
 At the same question after an empty reply, the writer's own actual story and a story swapped across two requests respectively, exact recall of the item was 12/9/2 for the 52M circuit, 10/3/3 for the smaller circuit and 5/3/4 for its GRU comparison. All are out of twelve repeated requests. Swapping the actual story changed ten, ten and eight answers. The 52M writer's two owner-only memory pathways stayed unchanged through replay of the draft. That does not keep the eventual answer fixed. Other activity continues and the question itself can write.
 
 In the separate controlled note, increasing a conflicting mention from one early occurrence to five reduced correct answers about the original request from 10 to 4 and from 12 to 7 for the 52M body on the two styles. Correctly answering both source questions with five mentions happened 0 and 1 times. In this study the examiner replays text through the internal writing channel. It never tests voluntary document selection. See [the independent physical check](LOOKBACK.md).
+
+## All three fits per family
+
+[Decisions](metrics/byline_decisions.csv) give the following counts out of twelve per seed. Columns list seeds 1, 2 and 3 in that order. Changes and repairs compare the matched reply after the real story with the one after replaying the other story.
+
+| Writer | Empty reply | Own draft | Other draft | Changed answer | Repaired / lost |
+|---|---|---|---|---|---|
+| 52M | 12, 12, 12 | 9, 10, 9 | 2, 5, 6 | 10, 7, 7 | 0/7, 0/5, 1/4 |
+| Small | 10, 11, 9 | 3, 7, 5 | 3, 7, 4 | 10, 8, 10 | 2/2, 3/3, 2/3 |
+| GRU | 5, 2, 6 | 3, 2, 2 | 4, 0, 3 | 8, 10, 8 | 1/0, 0/2, 1/0 |
+
+The content can perturb a response substantially even when the number of correct responses barely changes. No fit cleared the complete source groups. Querying the writer's own output can displace a detail from the request.

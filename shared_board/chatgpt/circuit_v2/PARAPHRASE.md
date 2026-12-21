@@ -55,3 +55,15 @@ foreach ($i in 1..3) {
 | GRU 1 | 95 / 94 | 89 / 73 | 98 / 86 | 80 / 77 | 12 |
 
 The large first seed gained 35 reworded replies but had zero complete six-answer sets on that panel. Ordinary answers gained 37. In the second large seed the teacher lost 12 against the frozen start. All four paired lessons lost new-term answers against their own frozen parents. The privileged possibility found by [FOOTHOLD](FOOTHOLD.md) survives as a diagnostic. The first attempt to teach it has missed both gates so far.
+
+## All nine paired fits
+
+The [decision table](metrics/paraphrase_decisions.csv) now includes all 36 versions. Changes below count correct answers relative to each frozen parent, ordered by seeds 1, 2 and 3.
+
+| Family | Equivalent-question teaching | Ordinary answers alone | Equivalent teaching, new terms |
+|---|---|---|---|
+| 52M | +35, −12, −27 | +37, −30, −38 | −11, −17, −17 |
+| Small | +4, +10, −37 | +4, +19, −37 | −10, −4, −32 |
+| GRU | +3, −6, −36 | −6, −29, −38 | −8, −2, −14 |
+
+The new terms got worse for every paired fit. All nine failed the mechanism and complete skill gates. The earlier familiar-query swaps were a diagnostic upper bound on a subset, and the attempted training did not reproduce those gains.

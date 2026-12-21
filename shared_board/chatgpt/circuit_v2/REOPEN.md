@@ -32,3 +32,16 @@ foreach ($i in 1..3) {
 ```
 
 All original prose, raw replies, strokes and model weights are kept outside the public checkout. Verify completed versus partial fits in the decision tables. No result on this page is a claim of unsupervised desktop use or a whole-model release.
+
+## All 72 attempts
+
+[Decisions for each course, seed and body](metrics/reopen_decisions.csv) · [Visits](metrics/reopen_visits.csv) · [Replies](metrics/reopen_answers.csv)
+
+| Writer | Entered draft / assigned | Usable pairs | Owner right on both | File right on both | Next sentence right on both | Changed file answer | Changed continuation |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 52M | 22/24 | 21 | 11 | 0 | 0 | 6 | 12 |
+| Small | 22/24 | 17 | 5 | 0 | 0 | 3 | 7 |
+| GRU | 21/24 | 16 | 4 | 0 | 0 | 1 | 7 |
+| Total | 65/72 | 54 | 20 | 0 | 0 | 10 | 26 |
+
+Each row combines two courses and three seeds on four repeated prompts. No family used the exchanged name successfully in a file answer or continuation. On the 54 qualified pairs the next sentence met the test three times without a page, twice with the actual page and four times with a blank. The real page repaired two continuations and spoiled three. Over all 72 assignments the corresponding counts are four, two and five, with two repairs and four losses. Changing the visible material affected output without demonstrating understanding of what had changed. This failure on longer drafts remains distinct from [the short writer](CODA.md).

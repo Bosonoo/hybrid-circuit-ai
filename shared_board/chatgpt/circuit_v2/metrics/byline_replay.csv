@@ -1,0 +1,16 @@
+arm,seed,mode,modified,correct,opposite,changed,repair,loss,stopped,tokens,words,error,match,only_here,often,donor,blocked
+onceballadlarge,1,own,0,9,0,0,0,0,12,17957,11143,3,2,0,2,0,0
+onceballadlarge,1,twin,0,2,6,10,0,7,12,17957,11143,10,7,6,7,7,0
+onceballadlarge,1,empty,0,12,0,3,3,0,12,12,0,0,0,0,0,0,0
+barebriefbase,1,own,-1,3,0,0,0,0,12,8075,5234,9,3,3,2,0,0
+barebriefbase,1,twin,-1,3,1,10,2,2,12,8075,5234,9,4,4,4,6,0
+barebriefbase,1,empty,-1,10,0,9,7,0,12,12,0,2,0,0,0,0,0
+bareequalres,1,own,-1,3,0,0,0,0,12,2608,1786,9,1,1,1,0,0
+bareequalres,1,twin,-1,4,0,8,1,0,12,2608,1786,8,1,1,1,5,0
+bareequalres,1,empty,-1,5,0,6,2,0,12,12,0,7,0,0,0,0,0
+onceballadlarge,2,own,0,10,0,0,0,0,12,13062,8845,2,0,0,0,0,0
+onceballadlarge,2,twin,0,5,5,7,0,5,12,13062,8845,7,5,5,5,6,0
+onceballadlarge,2,empty,0,12,0,2,2,0,12,12,0,0,0,0,0,0,0
+barebriefbase,2,own,-1,7,0,0,0,0,12,4885,3158,5,1,1,1,0,0
+barebriefbase,2,twin,-1,7,1,8,3,3,12,4885,3158,5,2,1,2,1,0
+barebriefbase,2,empty,-1,11,0,5,4,0,12,12,0,1,0,0,0,0,0

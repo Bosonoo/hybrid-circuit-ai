@@ -2,3 +2,4 @@ arm,seed,primary,restart,retry_gain,retry_delayed,retry_spoiled,retry_net,grade_
 onceballadlarge,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,20,13,0,1,1,1,1,1,23,20
 bareballadlarge,1,0,1,0,0,0,0,1,0,0,0,1,0,0,0,16,13,0,1,1,1,1,1,19,16
 barebriefbase,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+bareequalres,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0

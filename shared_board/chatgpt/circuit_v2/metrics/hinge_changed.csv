@@ -23,6 +23,7 @@ seed,arm,now,base,direct,natural,order,false_writes,false_natural,false_order,us
 2,onceballadlarge,plain,original,1,4,8,10,9,2,0,0
 2,onceballadlarge,rival,original,3,5,10,12,8,4,0,0
 2,onceballadlarge,rival,plain,2,1,2,2,-1,2,0,0
+3,bareballadlarge,plain,original,-3,6,3,10,10,1,0,0
 3,onceballadlarge,plain,original,0,7,10,11,13,2,0,0
 3,onceballadlarge,rival,original,-2,10,14,14,11,1,0,0
 3,onceballadlarge,rival,plain,-2,3,4,3,-2,-1,0,0

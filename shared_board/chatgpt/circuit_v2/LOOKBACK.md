@@ -21,3 +21,20 @@ foreach ($i in 1..3) {
 ```
 
 The parent weights, layout, marked screen reader, fixed press and release rules, echo retries and action limits are the same as in AFTERIMAGE. This remains a simulated one-word notebook. A model would have to choose to inspect a useful earlier passage, then continue writing consistently, before a claim about independent long-form rereading.
+
+## Small circuit, first physical result
+
+The circuit wrote all 24 newly introduced names on its simulated keyboard. For spontaneous questions with this wording it waited on all 24. Its diagnostic direct spelling got 1/24, erasure 0/24 and examiner-shown notes 24/24. When asked to read it physically selected Files and answered 24/24. On the familiar set it saved 18/24 correctly and voluntarily used Files four times. Each of those four answers tracked the swapped word as well as the original and answered “unknown” on blank. All four could already be spelled. Erasing the bank produced the same four looks. Restart reproduced the recorded decisions across all 48 histories.
+
+The [next experiment](CONSULT.md) returns strength from a provisional spelling before committing the first action. A different set of questions changes the base rate of direct spelling. The controlled comparison is between those two trained readers on the same new questions.
+
+## Inspect a recorded movement locally
+
+[Build](lookback_reader.py) and [verify](lookback_reader_check.py) using the private state and action archive. No capture, network, private data upload or operating system input. The viewer's examples are selected by recorded outcomes. The full denominators are visible independently of film selection. The replay includes alternate histories and synthetic names, so keep the resulting HTML outside Git.
+
+```powershell
+& $py -I -B -u lookback_reader.py $h when_to_look_back --through return
+& $py -I -B -u lookback_reader_check.py $h when_to_look_back
+```
+
+The initial local replay included 144 clips with 51,837 frames across the three readers. The independent renderer matched every shown tick, including 1,882 frame receipts. The browser reproduced 452 selected pixel hashes. The first view, controls, paired selector, movement, page jump and five display widths were checked offline.

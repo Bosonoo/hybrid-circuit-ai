@@ -38,3 +38,7 @@ foreach ($i in 1..3) {
 }
 & $py -I -B -u steward_scores.py
 ```
+
+## First two seeds
+
+From [the decision table](metrics/steward_decisions.csv), the 52M parent went from 31 and 18 delayed replies right to 18 and 12 after row-dependent teaching. Ordinary continued practice scored 21 and 12, the blind control 19 and 12. None of the first two seeds for any body met the mechanism or complete skill criteria. The small circuit lost delayed answers too, 39 and 27 down to 12 and 11. Supplying a row's prior contents was insufficient to learn when an association ought to survive.

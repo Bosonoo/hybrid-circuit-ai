@@ -1,0 +1,5 @@
+arm,seed,stage,state,all_cases,eligible,direct,direct_stop,forced,chance,success,seen,exchange,empty,identify,repair,strict_repair,unnecessary,spoiled,unsafe,stayed,files,chat,visits,holds,passed,explicit,requested,origin,quiet,moves,gate
+barebriefbase,1,familiar,normal,24,24,11,24,18,7,4,4,4,4,4,0,0,4,7,0,20,4,0,4,0,4,21,20,18,24,0,0
+barebriefbase,1,familiar,erased,24,24,0,24,18,18,4,4,4,4,4,4,4,0,0,0,20,4,0,4,0,4,21,20,18,24,0,0
+barebriefbase,1,names,normal,24,24,1,24,24,23,0,0,0,0,0,0,0,0,1,0,24,0,0,0,0,0,24,24,24,24,0,0
+barebriefbase,1,names,erased,24,24,0,24,24,24,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,24,24,24,24,0,0

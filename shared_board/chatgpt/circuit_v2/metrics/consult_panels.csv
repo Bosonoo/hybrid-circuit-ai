@@ -1,0 +1,9 @@
+arm,seed,method,state,assigned,n,direct,forced,chance,selected,success,flow,passed,identify,strict_repair,seen,repair,exchange,empty,chat,files,stayed,unnecessary,unsafe,spoiled,visits
+barebriefbase,1,delayed,normal,24,24,9,24,15,19,19,24,19,10,5,19,14,18,10,0,19,5,5,0,4,19
+barebriefbase,1,delayed,erased,24,24,0,24,24,19,19,24,19,11,11,19,19,18,11,0,19,5,0,0,0,19
+barebriefbase,1,delayed,half,24,24,0,24,24,19,19,24,19,10,10,19,19,18,10,0,19,5,0,0,0,19
+barebriefbase,1,delayed,interrupt,24,24,0,24,24,0,0,24,0,0,0,0,0,0,0,23,0,1,0,0,0,0
+barebriefbase,1,return,normal,24,24,9,24,15,17,17,24,17,5,3,14,12,13,5,3,14,7,2,0,4,14
+barebriefbase,1,return,erased,24,24,0,24,24,18,18,24,18,10,10,18,18,17,10,0,18,6,0,0,0,18
+barebriefbase,1,return,half,24,24,0,24,24,15,15,24,15,6,6,15,15,14,6,2,15,7,0,0,0,15
+barebriefbase,1,return,interrupt,24,24,0,24,24,1,1,24,1,1,1,1,1,1,1,21,1,2,0,0,0,1

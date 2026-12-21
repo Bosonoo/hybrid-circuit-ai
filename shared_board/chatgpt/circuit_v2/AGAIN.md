@@ -39,3 +39,7 @@ The immediate revised writer inspected 4 of 6 failed forecasts and 7 of 25 succe
 ```
 
 Use `--build` to regenerate after [rebuilding the upstream tables](PARCHMENTDESK.md). The report includes every completed pair of actor versions and flags successful replay explicitly. Partial sets remain in their original tables.
+
+## Small electrical writer, seed 1
+
+Both the original and adjusted versions achieved ten correct unassisted immediate continuations among 32 assigned histories. Of those ten, eight also visited the file after the remark, six delivered the correct line through that route, three passed the altered and blank page tests and one also passed the other branches. All 25 eligible direct interrupted forecasts were wrong. The two versions shared the same results on this comparison. On the artificial weakening, the adjusted version switched and passed both page controls twice and the original never did. These are the same underlying stories. Both physical replays completed.

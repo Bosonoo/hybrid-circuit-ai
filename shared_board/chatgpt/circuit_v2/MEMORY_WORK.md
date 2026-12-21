@@ -65,3 +65,11 @@ The new question is whether a temporary conflict can guide a useful check. A lar
 ## Separating repeated feedback from a decision to inspect
 
 [CARBON](CARBON.md) checks the effect of passing a different name back to the writer as it generates a long draft. UNDERPRINT tests whether the single early occurrence of a second error contributes to the later reply. [TWINS](TWINS.md) asks if a real file can restore a choice the owner never stated. [FAINTINK](FAINTINK.md) holds wording and manuscript fixed, varies the strength and content of the spelling memory, and tests whether the actor changes its own decision to consult the file. A forced copy can succeed on an inspected trial even when the unassisted actor would never go there. Score these separately.
+
+## What should win when the document disagrees with the owner?
+
+* [AGAIN](AGAIN.md) requires a correct unassisted immediate answer and later an unprompted return to a useful document. Also change only the page, hide it, or withdraw permission. [SIDETRACK](SIDETRACK.md) examines why holding the earlier choice can hurt real changes. [QUARTET](QUARTET.md) separates four locations where the trace may survive.
+* On the longer writer [INSETR](INSETR.md) separates telling which source to use from spelling its contents. [VERB](VERB.md) substitutes a permission voltage to test what determines the writer's choice when the owner requests an object. [PINMAP](PINMAP.md) checks the risk of crediting an architecture for the first 32 coordinates of a word vector.
+* The next meaningful test would give the actor a real choice about inspecting the draft, on identically worded requests with different reliability. Count a corrected direct mistake only when the actor chooses the paper by itself, follows an exchanged detail in a matched test and withholds a guess if there is no evidence. Include conflicting but obsolete paper and keep permission to consult separate from permission to edit.
+
+[REMIT](REMIT.md) tests the source decision on the draft itself. A common counterexample is an ordered request that names both sources. A bag of words cannot separate “give the hero in the story, not my request” from the reverse. Keep these failures visible when testing a later reader with order.

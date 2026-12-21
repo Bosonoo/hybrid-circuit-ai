@@ -1,0 +1,10 @@
+seed,replayed,both,n,negative,net,passed,positive,secondary,together,version,weakest
+1,1,87,128,87,87,0,128,0,0,same,0
+1,1,84,128,116,84,0,96,1,0,paired,36
+1,1,0,128,0,0,0,128,0,0,reassigned,0
+2,1,85,128,85,85,0,128,0,0,same,0
+2,1,83,128,115,83,0,96,1,0,paired,36
+2,1,0,128,0,0,0,128,0,0,reassigned,0
+3,1,84,128,84,84,0,128,0,0,same,0
+3,1,85,128,117,85,0,96,1,0,paired,36
+3,1,0,128,0,0,0,128,0,0,reassigned,0

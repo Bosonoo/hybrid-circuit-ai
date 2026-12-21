@@ -1,0 +1,13 @@
+seed,policy,panel,n,preserve,change,both
+1,learned,held,256,170,198,144
+1,learned,equal,64,1,63,0
+1,shuffled,held,256,78,203,45
+1,shuffled,equal,64,2,62,0
+2,learned,held,256,172,201,149
+2,learned,equal,64,2,62,0
+2,shuffled,held,256,141,115,36
+2,shuffled,equal,64,18,46,0
+3,learned,held,256,177,196,149
+3,learned,equal,64,2,62,0
+3,shuffled,held,256,107,175,46
+3,shuffled,equal,64,5,59,0

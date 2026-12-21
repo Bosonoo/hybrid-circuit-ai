@@ -39,3 +39,32 @@ $i = 1
 ```
 
 Local outputs use `v2insetr` plus the body and seed. Private states and text stay there. This is unfinished at the initial publication cutoff.
+
+## First two electrical panels • seed 1
+
+| Body | Version | Complete earlier /64 | Complete new /64 | New paired name mode /64 | Wrong uses on 512 owner questions | All four source comparisons /64 |
+|---|---|---:|---:|---:|---:|---:|
+| 52M | Old | 10 | 0 | 11 | 0 | 0 |
+| 52M | Queries | 22 | 0 | 25 | 242 | 0 |
+| 52M | Stories | 24 | 1 | 27 | 60 | 0 |
+| 52M | Mixed | 34 | 5 | 43 | 242 | 0 |
+| 52M | Exchanged | 0 | 0 | 0 | 128 | 0 |
+| Small circuit | Old | 5 | 0 | 3 | 0 | 0 |
+| Small circuit | Queries | 1 | 2 | 5 | 0 | 3 |
+| Small circuit | Stories | 1 | 4 | 20 | 0 | 9 |
+| Small circuit | Mixed | 8 | 12 | 36 | 83 | 1 |
+| Small circuit | Exchanged | 0 | 0 | 0 | 0 | 0 |
+
+On the 52M writer I predicted at least eight more name pairs in the earlier panel from the wording change. It got 17 → 30. The smallest of the four required changes was nine, short of twelve. Both sizes passed the isolated new-page spelling change, neither passed the complete screen. The smaller circuit also lost 19 earlier pairs on Queries. Blank or silent controls can avoid every wrong use by declining to use the page. Check both halves of the contrast.
+
+## On openings that the large writer actually produced
+
+Only four of six pairs had the required unambiguous characters on both drafts. Mixed practice made the writer follow the displayed name in two of those four pairs after a revision and after a discussion, against zero under the exchanged practice. My prediction of at least two held. The original INSET got zero. The new first-word score was five pairs at worst versus six earlier. One group followed both printed names and preserved the requested person's name on both sides in each history. This particular group measure does not include the object reply. The minimum net gain on the original view was one, below three. Worse, even holding the older state through the inspection, **21 previously correct current-object replies were lost** across 24 presentations. None was correct afterward. The protected requested-person answers lost zero. Running the ordinary state during reading lost three of those in addition. I was wrong to predict at most one newly spoiled owner answer. [VERB](VERB.md) tests the role of the first word in the object question.
+
+On the next sentence the trained writer began with the right name on 6/12 original, 6/12 changed and 2/12 blank views. Four, three and one respectively were also complete and on topic. With exchanged practice that was two, one and one. Mixed got two of four eligible pairs right on the opening name but zero complete sentence pairs. I predicted at least one. Both this and the full question screen failed. These tests supply the view. There is no evidence here for deciding independently to inspect it.
+
+## First small comparator and second large calibration
+
+The matched residual GRU setup completed 4, 12, 12, 38 and 0 earlier pairs in Old, Queries, Stories, Mixed and Exchanged respectively on seed 1. On the new pairs it got 0, 4, 4, 32 and 0. The all-wording source check gave 0, 8, 0, 40 and 0, with zero mistaken returns on the 512 crossed owner presentations in all five. Mixed still fell short of 48. On 52M seed 2, Mixed increased earlier completion from 6 to 62 but on new pairs from 0 to just 10. Stories alone got 13. Mixed had zero wrong owner activations and zero groups passing all crossed comparisons. The small and large parents differ in more than width.
+
+These numbers compare the 32-coordinate inputs to the reader. No recurrent parent executes during this part of the test. [PINMAP](PINMAP.md) checks whether those contacts alone can explain the apparent parent difference.

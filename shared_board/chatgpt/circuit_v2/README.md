@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[What voluntary rereading proves](AGAIN.md) · [After an interruption](SIDETRACK.md) · [Restoring pieces of the same memory](QUARTET.md) · [Printed or requested name](INSETR.md) · [When “Name” is a verb](VERB.md) · [Checking the word inputs](PINMAP.md) · [Separating the draft from the request](REMIT.md) · [Protecting an unfinished line](HAVEN.md)
+
 [Learning whether a page will help](PARCHMENT.md) · [Mouse and key test](PARCHMENTDESK.md) · [Same words, different need](SAMEPAGE.md) · [Seeing the opening of a long draft](FOLDBACK.md) · [Understanding a refusal](CAVEATR.md)
 
 [Can it choose to reread a sentence it invented?](TWINS.md) · [When the same memory gets weaker](FAINTINK.md) · [What survives between sentences?](OWNVOICE.md) · [The first spelling in the manuscript](UNDERPRINT.md)

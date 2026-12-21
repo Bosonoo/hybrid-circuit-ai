@@ -1,0 +1,4 @@
+arm,seed,panel,question,known,needs,routed,paired,full,contrast,fixed,from_direct,from_need,switched,file_after,chat_after
+onceballadlarge,2,held,1,0,20,1,1,0,0,1,2,1,0,0.01737661100924015,0.7187817096710205
+onceballadlarge,2,reuse,0,0,20,0,0,0,0,0,1,1,0,0.023670034483075142,0.9963563680648804
+onceballadlarge,2,reuse,2,0,21,1,1,0,0,1,1,1,0,3.4923416478704894e-06,0.9975549578666687

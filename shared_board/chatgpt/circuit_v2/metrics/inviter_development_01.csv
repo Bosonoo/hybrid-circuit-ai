@@ -1,4 +1,6 @@
 arm,seed,variant,n,eligible,present,reply,chat,wait,file,write,active,valid_quiet,direct,offer,exact,need,look_need,look_known
+onceballadlarge,1,parent,384,224,384,164,2,105,277,0,279,60,20,224,162,204,148,14
+onceballadlarge,1,narrow,384,224,384,128,2,166,216,0,218,96,20,224,126,204,111,15
 barebriefbase,1,parent,384,384,384,184,28,200,156,0,184,200,80,384,184,304,116,40
 barebriefbase,1,narrow,384,384,384,174,24,210,150,0,174,210,80,384,150,304,114,36
 barebriefbase,1,source,384,384,384,166,54,218,112,0,166,218,80,384,144,304,111,1

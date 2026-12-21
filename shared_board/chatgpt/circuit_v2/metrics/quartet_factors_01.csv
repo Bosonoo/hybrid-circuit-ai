@@ -1,0 +1,13 @@
+arm,seed,event,factor,n,pairs,single,all_but,needed,net,average,repaired,spoiled
+onceballadlarge,1,pause,body,16,128,0,1,0,2,0.25,2,0
+onceballadlarge,1,pause,bank,16,128,0,10,0,22,2.75,22,0
+onceballadlarge,1,pause,recent,16,128,0,11,0,26,3.25,26,0
+onceballadlarge,1,pause,return,16,128,0,9,0,20,2.5,20,0
+onceballadlarge,1,aside,body,16,128,0,0,0,0,0.0,0,0
+onceballadlarge,1,aside,bank,16,128,0,11,1,26,3.25,26,0
+onceballadlarge,1,aside,recent,16,128,0,11,1,26,3.25,26,0
+onceballadlarge,1,aside,return,16,128,0,9,1,18,2.25,18,0
+onceballadlarge,1,change,body,16,128,0,0,0,-1,-0.125,0,1
+onceballadlarge,1,change,bank,16,128,-8,-3,0,-33,-4.125,0,33
+onceballadlarge,1,change,recent,16,128,-7,0,0,-19,-2.375,5,24
+onceballadlarge,1,change,return,16,128,-3,0,0,-1,-0.125,8,9

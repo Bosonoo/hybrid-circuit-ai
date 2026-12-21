@@ -1,0 +1,17 @@
+arm,seed,mask,n,aside,near,gain,valid,selected,page,need,majority,sufficient,paused,changed,change_loss,lost_act,old,selected_old,veto
+onceballadlarge,1,0,16,0,11,0,13,0,13,13,1,0,0,8,0,0,0,0,0
+onceballadlarge,1,1,16,0,11,0,13,0,13,13,1,0,0,8,0,0,0,0,0
+onceballadlarge,1,2,16,0,11,0,13,0,13,8,1,0,0,0,8,8,1,1,1
+onceballadlarge,1,3,16,0,11,0,13,0,13,8,1,0,0,0,8,8,1,1,1
+onceballadlarge,1,4,16,0,11,0,13,0,10,13,1,0,0,1,8,8,0,0,1
+onceballadlarge,1,5,16,0,11,0,13,0,10,13,1,0,0,0,8,8,0,0,1
+onceballadlarge,1,6,16,2,9,2,13,2,11,3,0,0,1,0,8,8,2,2,1
+onceballadlarge,1,7,16,2,9,2,13,2,10,1,0,0,2,0,8,8,2,2,1
+onceballadlarge,1,8,16,0,11,0,13,0,13,13,1,0,0,5,4,4,0,0,1
+onceballadlarge,1,9,16,0,11,0,13,0,12,13,1,0,0,5,4,4,0,0,1
+onceballadlarge,1,10,16,0,11,0,13,0,13,6,0,0,0,0,8,8,2,2,1
+onceballadlarge,1,11,16,0,11,0,13,0,12,5,0,0,0,0,8,8,2,2,1
+onceballadlarge,1,12,16,0,11,0,13,0,5,13,1,0,1,3,7,8,0,0,1
+onceballadlarge,1,13,16,0,11,0,13,0,4,13,1,0,1,3,7,8,0,0,1
+onceballadlarge,1,14,16,11,0,11,13,7,5,0,0,1,10,0,8,8,10,7,1
+onceballadlarge,1,15,16,11,0,11,13,6,4,0,0,1,11,0,8,8,11,6,1

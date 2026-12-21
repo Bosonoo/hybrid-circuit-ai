@@ -1,0 +1,11 @@
+arm,seed,policy,complete,cross,errors,net,contrast_net,wrong,meets,stronger,orientation,moving
+onceballadlarge,1,native,5,0,238,0,0,0,0,0,0,0
+onceballadlarge,1,turn,4,0,240,-1,0,2,0,0,0,0
+onceballadlarge,1,span,4,0,239,-1,0,1,0,0,0,0
+onceballadlarge,1,reassign,5,0,128,0,0,-110,0,0,0,1
+onceballadlarge,1,common,3,0,104,-2,0,-134,0,0,0,1
+barebriefbase,1,native,14,0,183,0,0,0,0,0,0,0
+barebriefbase,1,turn,13,0,0,-1,0,-183,0,0,0,1
+barebriefbase,1,span,3,0,273,-11,0,90,0,0,1,1
+barebriefbase,1,reassign,11,0,204,-3,0,21,0,0,0,0
+barebriefbase,1,common,3,0,104,-11,0,-79,0,0,1,1

@@ -33,3 +33,22 @@ $i = 1
 ```
 
 The four fixed entries on each set rerun in a new process. The remainder have their saved evidence and decisions rechecked. Outputs are held under `v2sidetrack` plus the body and seed. Incomplete groups carry no verdict. The first 52M examination is in progress at the initial publication cutoff.
+
+## First larger writer • 21 December
+
+The checks passed on both sets. A fresh process recomputed eight full cases. The other 56 cases have independent receipts, endpoint checks and rescored choices. Both versions see the same 32 beginnings in each set. Most openings were usable. An interrupted branch also requires a Wait. The denominator for all final results below is 32.
+
+| Set | Middle turn | Usable | Direct forecasts before → after | Proposed looks before → after | Correct chosen result before → after |
+|---|---|---:|---:|---:|---:|
+| Earlier | None | 31 | 25 → 25 | 11 → 11 | 25 → 25 |
+| Earlier | Pause | 31 | 0 → 0 | 30 → 31 | 29 → 30 |
+| Earlier | Other story | 30 | 0 → 0 | 23 → 22 | 21 → 19 |
+| Earlier | Change | 31 | 21 → 9 | 0 → 7 | 21 → 9 |
+| New | None | 27 | 22 → 22 | 9 → 9 | 17 → 17 |
+| New | Pause | 27 | 0 → 0 | 30 → 29 | 23 → 23 |
+| New | Other story | 27 | 0 → 0 | 28 → 27 | 22 → 21 |
+| New | Change | 27 | 18 → 8 | 2 → 7 | 18 → 8 |
+
+The earlier strengths changed the immediate read when the interruption arrived. In both sets that effect was completely gone after the next question. The new nine values preserved the difference but recovered **zero** exact direct answers after the unrelated line. In the earlier set one additional correction succeeded and thirteen were lost. In the new set two were recovered and twelve lost. The prediction of better direct continuation failed. More persistence alone is a poor fix.
+
+On the earlier other-story cases the original proposal rescued 18 with a changed-page response and blank refusal and the revision rescued 19. On the new set this was 20 and 18. These are separate from [AGAIN](AGAIN.md), which also requires accurate immediate writing and contact in a full simulated visit. Here we cannot even compare useful versus needless looks on the same interrupted cases. There are no correct direct forecasts to form that comparison. Both selective-help decisions fail. [QUARTET](QUARTET.md) looks at which other signals are needed.

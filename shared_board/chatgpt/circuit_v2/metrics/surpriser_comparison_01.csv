@@ -35,3 +35,9 @@ bareequalres,2,earlier,1,parent,17,1,16,4,4
 bareequalres,2,fresh,1,reset,10,0,10,2,0
 bareequalres,2,fresh,1,ablated,9,0,9,-1,-1
 bareequalres,2,fresh,1,parent,10,1,9,5,3
+onceballadlarge,3,earlier,1,reset,11,0,11,0,0
+onceballadlarge,3,earlier,1,ablated,16,0,16,3,3
+onceballadlarge,3,earlier,1,parent,19,0,19,12,12
+onceballadlarge,3,fresh,1,reset,4,0,4,0,0
+onceballadlarge,3,fresh,1,ablated,7,0,7,0,0
+onceballadlarge,3,fresh,1,parent,8,0,8,2,2

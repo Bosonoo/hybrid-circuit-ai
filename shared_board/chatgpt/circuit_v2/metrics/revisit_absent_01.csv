@@ -15,3 +15,15 @@ onceballadlarge,1,original,2,9,write
 onceballadlarge,1,original,2,9,read
 onceballadlarge,1,original,2,11,write
 onceballadlarge,1,original,2,11,read
+onceballadlarge,1,effect,2,9,write
+onceballadlarge,1,effect,2,9,read
+barebriefbase,2,original,2,0,write
+barebriefbase,2,original,2,0,read
+barebriefbase,2,original,2,3,write
+barebriefbase,2,original,2,3,read
+barebriefbase,2,original,2,8,write
+barebriefbase,2,original,2,8,read
+barebriefbase,2,original,2,10,write
+barebriefbase,2,original,2,10,read
+barebriefbase,2,original,2,11,write
+barebriefbase,2,original,2,11,read

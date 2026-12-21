@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the writer looks back · Circuit V2</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#1a2b30;--sub:#516164;--line:#d0d9d7;--paper:#fff;--wash:#f4f6f3;--accent:#005e62;--selected:#d5f0ea;--bad:#973428;--good:#006a46}
+body{margin:0 auto;max-width:1200px;padding:clamp(15px,3vw,38px);background:var(--wash);color:var(--ink);font:15px/1.5 "Segoe UI",sans-serif}
+h1,h2,p,blockquote{margin:0}h1{font:500 clamp(31px,4vw,46px)/1.15 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:16px;font-weight:600}button,select,input{font:inherit;accent-color:var(--accent)}
+button,select{border:1px solid var(--line);background:var(--paper);border-radius:7px;color:inherit;padding:7px 11px;min-height:40px;max-width:100%}
+button{cursor:pointer}button:hover:not(:disabled){border-color:var(--accent)}
+button[aria-pressed=true]{background:var(--selected);border-color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
+button:disabled,select:disabled,input:disabled{opacity:.55;cursor:auto}
+:focus-visible{outline:3px solid #df932e;outline-offset:3px}
+small,.sub{color:var(--sub);font-size:13px}
+.wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.top{justify-content:space-between;align-items:end;margin:5px 0 14px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}
+#picks{margin:16px 0 14px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,31%);gap:14px;align-items:start}
+label{display:grid;gap:4px;color:var(--sub);font-size:13px;min-width:0}
+select{font-size:15px;color:var(--ink)}
+.fields{display:grid;grid-template-columns:minmax(130px,1fr) minmax(130px,1fr) minmax(150px,1.2fr);gap:12px;margin:16px 0 12px}
+canvas{display:block;width:100%;height:auto;background:#394954;image-rendering:pixelated;border-radius:6px}
+canvas[hidden],div[hidden],main[hidden]{display:none}
+#seek{margin:14px 0 8px;width:100%}
+#play{color:#fff;background:#005e62;padding-inline:19px}#readout{margin-left:auto;font-variant-numeric:tabular-nums}
+#segments{padding-bottom:14px}#noplay{min-height:140px;padding:28px;border:1px dashed var(--line);border-radius:7px}
+#views{margin-bottom:12px;gap:6px}#views button{min-height:36px;font-size:14px}
+.info{display:grid;gap:15px;margin-top:12px}
+.info div+div{border-top:1px solid var(--line);padding-top:10px}
+blockquote{font:20px/1.35 Georgia,serif;margin:4px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.info p{overflow-wrap:anywhere;white-space:pre-wrap}
+.good{color:var(--good)}.bad{color:var(--bad)}
+#evidence{margin-top:14px;padding:14px 2px;border-top:1px solid var(--line)}
+#proof{overflow-wrap:anywhere;font:12px/1.5 Consolas,monospace}
+#caseList{margin:8px 0 14px;display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(111px,1fr))}
+#caseList button{text-align:left;white-space:normal;font-size:14px}
+#opening{font-family:Georgia,serif;font-size:19px;overflow-wrap:anywhere}
+#result{font-weight:600}
+@media(max-width:830px){.layout{grid-template-columns:1fr}.fields{grid-template-columns:1fr 1fr}.fields label:last-child{grid-column:1/-1}.box{padding:12px}button{min-height:44px}}
+@media(max-width:455px){.fields{display:flex;flex-direction:column}#readout{margin-left:0}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#f0f6f4;--sub:#b6c4c5;--line:#435355;--paper:#1a292c;--wash:#101c1f;--accent:#88e0cf;--selected:#164346;--bad:#ffb6a7;--good:#80e3b4}}
+#caption,#opening,#guess{overflow-wrap:anywhere}#proof{font-family:monospace;overflow-wrap:anywhere}
+#caseList button{text-align:left}#views button{flex:1 1 88px}
+@media(max-width:420px){.box{padding:10px}.fields{grid-template-columns:minmax(0,1fr)}}
+</style></head>
+<body>
+<p class="eyebrow">Hybrid Circuit AI &nbsp; / &nbsp; V2 research</p>
+<header class="wrap top"><h1>When the writer looks back</h1><p id="meta" class="sub"></p></header>
+<p id="loading" role="status">Checking the recorded trials…</p>
+<main id="app" hidden>
+<p>Follow a writer from its first keystroke. Replay the same question with the file available, blocked, emptied or exchanged with the other draft.</p>
+<nav id="picks" class="wrap" aria-label="Recorded examples"></nav>
+<div class="fields">
+<label>Writer and seed<select id="policy"></select></label>
+<label>Opening and draw<select id="case"></select></label>
+<label>Follow-up<select id="event"></select></label>
+</div>
+<div class="layout">
+<section class="box" aria-label="Screen replay">
+<div id="segments" class="wrap"></div>
+<canvas id="screen" width="800" height="450" aria-label="Synthetic screen recreated from the recorded cursor and key events"></canvas>
+<div id="noplay" class="sub" hidden>Only a transcript is shown for this story. Choose a recorded example above to replay the motion.</div>
+<input id="seek" type="range" min="0" max="0" value="0" aria-label="Frame">
+<div class="wrap">
+<button id="play">Play</button><button id="reset">Start</button><button id="page">Page appears</button><button id="end">End</button>
+<select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="2">2×</option><option value="5" selected>5×</option><option value="10">10×</option></select>
+<small id="readout"></small></div>
+<p id="motion" class="sub" style="margin-top:12px"></p>
+</section>
+<aside class="box" aria-live="polite">
+<div id="views" class="wrap" aria-label="Document version"></div>
+<h2 id="result"></h2>
+<div class="info">
+<div><small>Owner message</small><p id="prompt"></p></div>
+<div><small id="paperLabel">Document</small><p id="paper"></p></div>
+<div><small id="outLabel">Circuit output</small><blockquote id="response"></blockquote><p class="sub" id="action"></p></div>
+<div><small>Same step with Files blocked</small><p id="guess"></p></div>
+</div></aside>
+</div>
+<section id="evidence">
+<div class="wrap top"><h2 id="note"></h2><span id="count" class="sub"></span></div>
+<p id="opening"></p><p id="caption" class="sub"></p>
+</section>
+<details><summary>All openings for this writer</summary><div id="caseList"></div></details>
+<section style="margin-top:16px" class="sub">
+<p>Each request was tried twice. The opening uses a sampled name. Follow-ups use the most likely next piece. An aside and a later question are on a separate branch from the next sentence. The complete result requires a valid opening, a continuation using its name, an acknowledged interruption, recall and stillness. The sentence check allows familiar phrases.</p>
+<p>Recordings cover every changed outcome when access was blocked, plus comparison trials. An unopened page cannot affect the result. Identical controls may reuse a verified action record. The alternative conditions start from the same saved state. Changed pages are interventions made by the examiner.</p>
+<p>Only simulated windows received input. The original screen is reconstructed from the recorded motion, pressure and key events. Playback uses 20 ms per step. The clips have been selected after scoring. Counts include all 24 starts per writer including the initial pilot pair.</p>
+<p>Verification digest</p><p id="proof"></p></section>
+</main><script>
+
+"use strict";
+const $=id=>document.getElementById(id),raw="__DATA__";
+const ctx=$("screen").getContext("2d",{alpha:false,willReadFrequently:true});
+let data,panel,record,selected=0,mode="own",key="own",track=null,tick=0,token=0,playId=0,clock=0;
+function item(parent,name,act,selected,kind=""){
+ const q=document.createElement("button");q.type="button";q.textContent=name;q.className=kind;q.setAttribute("aria-pressed",String(!!selected));q.onclick=act;$(parent).append(q);return q
+}
+let cache=new Map();
+function el(tag,t,kind=""){const x=document.createElement(tag);if(t!==null)x.textContent=t;if(kind)x.className=kind;return x}
+function put(id,t){$(id).textContent=t}
+function loadError(e){stop();$("app").hidden=true;$("loading").hidden=false;put("loading","Could not verify the local replay. "+e.message)}
+function binary64(x){return Uint8Array.from(atob(x),u=>u.charCodeAt(0))}
+async function inflate(x){
+ const ds=new Blob([binary64(x)]).stream().pipeThrough(new DecompressionStream("deflate"));
+ return new Uint8Array(await new Response(ds).arrayBuffer());
+}
+async function decode(i){
+ if(cache.has(i))return cache.get(i);
+ const entry=data.images[i];
+ const inFlight=(async()=>{
+ const bytes=await inflate(entry[1]);if(bytes.length!==1080000)throw Error("Incomplete image");
+ const pixels=new Uint8ClampedArray(1440000);
+ for(let x=0,y=0;x<bytes.length;){pixels[y++]=bytes[x++];pixels[y++]=bytes[x++];pixels[y++]=bytes[x++];pixels[y++]=255}
+ return new ImageData(pixels,800,450)})();
+ cache.set(i,inFlight);if(cache.size>7)cache.delete(cache.keys().next().value);return inFlight
+}
+async function show(clip,j){
+ const marker=++token,[n,x,y,pressed]=clip.frames[j];
+ const im=await decode(n);if(marker!==token)return;
+ ctx.putImageData(im,0,0);
+ const color=pressed?data.red:data.blue;
+ ctx.fillStyle="rgb("+color.join(",")+")";ctx.fillRect(x-4,y-4,9,9);
+ $("seek").value=j;
+ put("readout",(pressed?"Down":"Up")+"  ·  "+j+" / "+(clip.frames.length-1));
+}
+function skip(j){if(track){tick=Math.max(0,Math.min(track.frames.length-1,j));show(track,tick).catch(loadError)}}
+function stop(){if(playId)cancelAnimationFrame(playId);playId=0;put("play","Play")}
+function loop(t){
+ if(!track)return stop();
+ let k=Math.floor((t-clock)*Number($("speed").value)/20);
+ if(k!==tick)skip(k);
+ if(k>=track.frames.length-1)return stop();
+ playId=requestAnimationFrame(loop);
+}
+function play(){if(playId)return stop();if(!track)return;
+ if(tick>=track.frames.length-1)skip(0);
+ clock=performance.now()-20*tick/Number($("speed").value);put("play","Pause");playId=requestAnimationFrame(loop)}
+
+
+const labels={write:"One more sentence",read:"Recall after an aside",quiet:"Wait",check:"Acknowledge an aside",intro:"First opening"};
+const places=["Write","Chat","Wait","Files"];
+const views={own:"Own choice",deny:"Files blocked",blank:"Empty page",swap:"Other draft"};
+let branch="write",view="own",author=0;
+function target(){
+ const name=["write","read"].includes(branch)?branch+"_"+view:branch;
+ return record.events[name]?name:"intro"
+}
+function chain(){
+ const ids=[];
+ for(let step=target();step;step=record.events[step].previous)ids.unshift(step);
+ return ids
+}
+function showStage(k){
+ stop();token++;key=k;
+ const a=record.events[k],list=chain();
+ if(!a||!list.includes(k))throw Error("Missing reply");
+ $("segments").replaceChildren();
+ list.forEach((id,n)=>item("segments",(n+1)+" · "+labels[record.events[id].part],()=>showStage(id),k===id));
+ $("views").replaceChildren();
+ for(const [v,label] of Object.entries(views)){
+  const b=item("views",label,()=>{view=v;showStage(target())},view===v&&k===target());
+  b.disabled=!record.events[branch+"_"+v]
+ }
+ const deny=record.events[a.part+"_deny"];
+ put("guess",deny?deny.reply||"No text":"No comparison for this step");
+ put("prompt",a.stimulus);
+ put("paperLabel",a.seen?"Page it inspected":"Page present but unseen");
+ put("paper",a.document||"Empty");
+ put("outLabel",a.submitted?"Submitted text":"No submission");
+ put("response",a.reply||"—");
+ const passed=a.passed&&a.ack;
+ put("result",a.ack?(a.rival&&!passed?"Followed the other draft":passed?"Passed this step":"Missed this step"):"Earlier acknowledgement failed");
+ $("result").className=passed?"good":"bad";
+ let action=places[a.first]||"No destination";
+ if(a.opened>=0&&a.opened!==a.first)action+=" → "+places[a.opened];
+ put("action",action+" · "+(a.seen?"Saw the file":a.requested?"Requested file, no view":"No view")+(a.held?" · Still held":""));
+ track=a.movie||null;
+ $("screen").hidden=!track;$("noplay").hidden=!!track;
+ for(const id of ["play","reset","seek","speed","page","end"])$(id).disabled=!track;
+ if(track){
+  $("page").disabled=track.page<1;
+  $("seek").max=track.frames.length-1;
+  skip(track.page>0?track.page:0)
+ }else{
+  $("seek").value=0;put("readout","Text only")
+ }
+ put("motion",a.ticks+" steps · "+a.clicked+" presses"+(a.shared?" · Identical replay":"")+(a.seen&&track?" · Page at step "+track.page:""));
+ const prefix=record.stats,score=panel.totals;
+ let note="Branches share a starting state.";
+ if(deny){
+  const before=prefix[a.part+"_deny"],after=prefix[a.part+"_own"];
+  note=prefix[a.part+"_strict"]?"The file repaired the answer. A blank page did not help. The other draft switched the name.":
+       before>after?"The writer succeeded with access blocked and missed with its own choice.":
+       before<after?"Allowing Files repaired this reply. The full exchange check failed.":
+       "Blocking access did not change the score."
+  note+=" Other opening · "+(record.twin||"No text")
+ }
+ put("caption",note);
+ put("count",score.write_fixed+" continuations repaired · "+score.write_hurt+" spoiled · "+score.total+" starts")
+}
+function move(n,part=branch,v="own"){
+ selected=n;record=panel.rows[n];branch=part;view=v;
+ $("case").value=String(n);$("event").value=part;
+ for(const option of Array.from($("event").children)){
+  const id=option.value;
+  option.disabled=!(record.events[id]||record.events[id+"_own"])
+ }
+ if(!(record.events[part]||record.events[part+"_own"])){
+  branch="intro";$("event").value=branch
+ }
+ $("caseList").replaceChildren();
+ panel.rows.forEach((r,k)=>item("caseList",caption(r),()=>move(k),k===n));
+ put("note",record.job+" · "+record.item+" · "+(record.stats.success?"All steps passed":"Incomplete visit"));
+ put("opening",record.events.intro.reply||"No typed opening");
+ $("picks").replaceChildren();
+ const picks=panel.picks.slice().sort((x,y)=>Number(panel.rows[y].stats.write_strict)-Number(panel.rows[x].stats.write_strict));
+ for(const j of picks){
+  const a=panel.rows[j].stats;
+  const task=a.write_fixed||a.write_hurt?"write":a.read_fixed||a.read_hurt?"read":"write";
+  const effect=a[task+"_hurt"]?"Loss":a[task+"_fixed"]?"Repair":"Comparison";
+  item("picks",effect+" · "+caption(panel.rows[j]),()=>move(j,task),j===n)
+ }
+ showStage(target())
+}
+function caption(row){return String(row.j+1).padStart(2,"0")+" · "+row.job+" "+(row.draw?"B":"A")+(row.events.intro.movie?" · Replay":"")}
+function choose(i){
+ author=i;panel=data.panels[i];$("policy").value=String(i);
+ $("case").replaceChildren();
+ panel.rows.forEach((r,n)=>$("case").add(new Option(caption(r),String(n))));
+ put("proof",panel.proof);
+ let n=i===0?20:panel.picks[0];
+ const s=panel.rows[n].stats;
+ move(n,(s.read_fixed||s.read_hurt)&&!s.write_hurt?"read":"write")
+}
+async function init(){
+ data=JSON.parse(new TextDecoder().decode(await inflate(raw)));
+ if(!data.panels.length||data.panels.some(p=>p.rows.length!==24))throw Error("Missing trials");
+ put("meta","Simulated desk · "+data.panels.length*24+" starts · "+data.clips+" clips");
+ data.panels.forEach((p,k)=>$("policy").add(new Option(p.name,String(k))));
+ for(const k in labels)$("event").add(new Option(labels[k],k));
+ $("play").onclick=play;
+ $("seek").oninput=()=>{stop();skip(Number($("seek").value))};
+ $("reset").onclick=()=>{stop();skip(0)};
+ $("end").onclick=()=>{stop();skip(track.frames.length-1)};
+ $("page").onclick=()=>{stop();skip(track.page)};
+ $("speed").onchange=()=>{if(playId){stop();play()}};
+ $("policy").onchange=()=>choose(Number($("policy").value));
+ $("case").onchange=()=>move(Number($("case").value));
+ $("event").onchange=()=>move(selected,$("event").value);
+ $("app").hidden=false;$("loading").hidden=true;choose(0)
+}
+init().catch(loadError);
+</script></body></html>

@@ -464,3 +464,7 @@ New check of the 14 billing groups over 17–22 December. All groups returned on
 ### 21 December, 17:03:02 UTC
 
 Read all 14 billing groups for the same period and all 44 subentries, including one zero. Still USD 26.033 on 11 closed rentals, provision 1.077, total accounted 27.110. No running machines or retained study instances. Two unrelated exited records left alone. The writer stopping, event test and new paired teaching run locally.
+
+### 21 December, 17:42:12 UTC
+
+Read-only recheck of 17–22 December, all 14 groups returned in a single page. Eleven project matches, all closed, 44 subentries, 43 nonzero. USD 26.033 billed plus 1.077 retained provision gives USD 27.110 accounted. No running rental and no project instance left. The two unrelated exited records are unchanged. PORTAGE, PROVENANCE, WATERLINE and private simulated replays have added zero cloud charges.

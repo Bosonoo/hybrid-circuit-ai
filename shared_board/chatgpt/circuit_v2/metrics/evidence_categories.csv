@@ -10,13 +10,13 @@ books,practice counts,numbers,142
 books,question or response panel,digest only,3
 books,text or tokenizer,private,17
 books,training trace,numbers,3
-local,auxiliary record,digest only,138
-local,auxiliary record,numbers,921
+local,auxiliary record,digest only,119
+local,auxiliary record,numbers,1026
 local,auxiliary record,same as primary,5
-local,auxiliary record,same as supplemental,81
+local,auxiliary record,same as supplemental,82
 local,diagnostic response,numbers,5
 local,invalid or incomplete,unscored,1
-local,lesson or test material,digest only,13
+local,lesson or test material,digest only,11
 local,lesson or test material,numbers,50
 local,lesson or test material,same as primary,30
 local,lesson or test material,same as supplemental,36
@@ -25,13 +25,13 @@ local,question or response panel,same as supplemental,3
 local,simulator trace,digest only,8
 local,simulator trace,numbers,47
 local,simulator trace,same as supplemental,80
-local,training trace,numbers,216
+local,training trace,numbers,218
 pack,reproduction package,digest only,9
 pack,reproduction package,numbers,17
 pack,reproduction package,same as primary,915
 pack,reproduction package,same as supplemental,80
 settings,configuration,digest only,5
-settings,configuration,numbers,1682
+settings,configuration,numbers,1684
 settings,configuration,same as primary,1
 settings,configuration,same as supplemental,1
 worker,auxiliary record,digest only,40

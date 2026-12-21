@@ -1,5 +1,7 @@
 arm,seed,mode,n,corrected,strict,transferred
 barebriefbase,1,base,32,0,0,5
 barebriefbase,1,signal,32,5,2,11
+bareequalres,1,base,32,0,0,10
+bareequalres,1,signal,32,1,1,11
 onceballadlarge,1,base,32,0,0,15
 onceballadlarge,1,signal,32,1,1,19

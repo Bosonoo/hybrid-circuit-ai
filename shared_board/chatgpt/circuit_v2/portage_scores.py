@@ -29,7 +29,7 @@ def inputs(t,i):
     assert cfg["lock"]==lock()==fit.SEAL and cfg["seed"]==i and cfg["overlap"]==0
     assert cfg["stream"]==deck.sha(p/"stream.u16") and cfg["contrasts"]==deck.sha(p/"against.u16")
     t["data"].append(dict(**{k:v for k,v in cfg.items() if k not in ("code","row_hashes","rows","counts")},
-                 **cfg["counts"],**{"code_"+k:v for k,v in cfg["code"].items()},source=deck.sha(p/"settings.json")))
+                 **{"count_"+k:v for k,v in cfg["counts"].items()},**{"code_"+k:v for k,v in cfg["code"].items()},source=deck.sha(p/"settings.json")))
     for idx,proof in enumerate(cfg["row_hashes"]):
         t["streams"].append(dict(seed=i,position=idx,transfer=int(idx in ROWS),proof=proof))
     return True

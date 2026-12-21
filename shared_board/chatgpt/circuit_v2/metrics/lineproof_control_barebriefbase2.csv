@@ -1,2 +1,3 @@
 actor,seed,gate,total,maybe_read,maybe_base,maybe_right,maybe_light,maybe_best,maybe_hurt,maybe_repair,maybe_chosen_hurt,maybe_chosen_repair,actual_read,actual_base,actual_right,actual_light,actual_best,actual_hurt,actual_repair,actual_chosen_hurt,actual_chosen_repair,both_read,both_base,both_right,both_light,both_best,maybe_only,actual_only,must_separate,beyond_shared,receipt
 barebriefbase,2,original,48,15,14,18,25,25,0,11,0,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0,15,1,0,0,c528b9855e5c0e6927065999645455ebb61cd9415500a93ccf54b89ab448a223
+barebriefbase,2,release,48,15,14,16,22,22,0,8,0,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,15,1,0,0,d1c9aa29f4f62d49157f77969b1dc12a3165702a3f6b04e4489a55ecddf385a5

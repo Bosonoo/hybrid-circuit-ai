@@ -1,4 +1,16 @@
 actor,seed,course,against,telling,wording,n,repaired,spoiled,pp,changes,before,after,paired_pp,single_delta,primary,narrow
+onceballadlarge,1,ordinary,parent,plain,plain,512,281,0,54.8828125,384,0,136,35.416666666666664,20.3125,1,1
+onceballadlarge,1,ordinary,parent,plain,alternate,512,260,0,50.78125,384,0,104,27.083333333333332,18.5546875,0,1
+onceballadlarge,1,ordinary,parent,extra,plain,512,285,0,55.6640625,384,0,128,33.333333333333336,90.625,0,1
+onceballadlarge,1,ordinary,parent,extra,alternate,512,271,0,52.9296875,384,0,101,26.302083333333332,74.8046875,0,1
+onceballadlarge,1,paired,parent,plain,plain,512,276,0,53.90625,384,0,107,27.864583333333332,20.3125,1,1
+onceballadlarge,1,paired,parent,plain,alternate,512,268,0,52.34375,384,0,68,17.708333333333332,18.5546875,0,1
+onceballadlarge,1,paired,parent,extra,plain,512,259,0,50.5859375,384,0,120,31.25,90.625,0,1
+onceballadlarge,1,paired,parent,extra,alternate,512,264,0,51.5625,384,0,90,23.4375,74.8046875,0,1
+onceballadlarge,1,paired,ordinary,plain,plain,512,43,48,-0.9765625,384,136,107,-7.552083333333333,0.0,1,0
+onceballadlarge,1,paired,ordinary,plain,alternate,512,41,33,1.5625,384,104,68,-9.375,0.0,0,0
+onceballadlarge,1,paired,ordinary,extra,plain,512,14,40,-5.078125,384,128,120,-2.0833333333333335,0.0,0,0
+onceballadlarge,1,paired,ordinary,extra,alternate,512,49,56,-1.3671875,384,101,90,-2.8645833333333335,0.0,0,0
 barebriefbase,1,ordinary,parent,plain,plain,512,238,0,46.484375,384,0,55,14.322916666666666,0.0,1,1
 barebriefbase,1,ordinary,parent,plain,alternate,512,237,0,46.2890625,384,0,47,12.239583333333334,0.0,0,1
 barebriefbase,1,ordinary,parent,extra,plain,512,148,0,28.90625,384,0,20,5.208333333333333,0.0,0,1

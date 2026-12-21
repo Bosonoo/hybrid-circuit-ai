@@ -1,0 +1,13 @@
+arm,seed,frame,both,direct,refit,always,swap,current,former,flipped,certainty,checks,repairs,spoiled,grounded,net,edited,stale,spoiled_edit,forced_stale,forced_spoiled,bound,needed,separated,narrow,page,level
+onceballadlarge,1,familiar,18,14,14,4,9,24,18,13,17,34,11,8,8,566,27,15,6,33,25,29,14,5,0,1,0
+onceballadlarge,1,unseen,6,2,2,2,2,2,3,7,5,34,8,3,2,406,31,3,3,10,9,11,9,4,0,1,0
+onceballadlarge,1,order,20,40,40,8,16,13,40,35,20,48,0,20,0,592,24,18,18,33,33,41,1,0,0,0,0
+onceballadlarge,1,delay,24,27,27,9,17,27,29,17,24,40,5,7,3,630,25,7,7,27,22,31,3,2,0,1,0
+barebriefbase,1,familiar,0,0,0,0,0,0,0,0,0,34,9,0,3,156,0,9,0,22,0,0,0,0,0,1,0
+barebriefbase,1,unseen,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,13,0,0,0,0,0,0,0
+barebriefbase,1,order,0,0,0,0,0,0,0,0,0,45,2,0,2,225,0,16,0,26,0,0,0,0,0,0,0
+barebriefbase,1,delay,0,0,0,0,0,0,0,0,0,96,16,0,9,204,0,24,0,24,0,0,0,0,0,1,0
+bareequalres,1,familiar,0,0,0,0,0,0,0,0,0,36,12,0,8,114,0,4,0,17,0,0,0,0,0,1,0
+bareequalres,1,unseen,0,0,0,0,0,0,0,0,0,25,2,0,1,165,0,3,0,14,0,0,0,0,0,0,0
+bareequalres,1,order,0,0,0,0,0,0,0,0,0,52,3,0,3,148,0,13,0,19,0,0,0,0,0,1,0
+bareequalres,1,delay,0,0,0,0,0,0,0,0,0,18,1,0,1,172,0,5,0,19,0,0,0,0,0,0,0

@@ -24,3 +24,17 @@ Reproduce [MARGINALIA](MARGINALIA.md) first. Run each step in a separate process
 & $py -I -B waterline.py $h onceballadlarge 3 restart
 & $py -I -B waterline_scores.py
 ```
+
+## Results with all nine replays
+
+The output piece stayed fixed while the confidence contacts changed. Each triplet below is in seed order, over 48 continuations each. The 48 attempts reuse 24 opening prompts. Neither the seeds nor the five confidence levels add new wording families.
+
+| Writer | Visits at half strength | Visits at double strength | Switched toward uncertainty | Switched toward confidence | Correct at original setting vs denied |
+| --- | --- | --- | --- | --- | --- |
+| Smaller circuit | 0 / 0 / 1 | 37 / 12 / 1 | 0 / 0 / 1 | 37 / 12 / 1 | 8 / 7 / 12 vs 4 / 7 / 12 |
+| Small residual GRU | 0 / 14 / 48 | 30 / 3 / 15 | 0 / 14 / 33 | 30 / 3 / 0 | 4 / 5 / 1 vs 0 / 5 / 0 |
+| Larger circuit | 1 / 20 / 0 | 13 / 1 / 3 | 1 / 20 / 0 | 13 / 1 / 3 | 31 / 33 / 41 vs 33 / 42 / 38 |
+
+Changing the decision contacts moved 169/432 choices between the endpoints, 69 in the predicted direction for useful uncertainty and 100 the other way. The counts include both directions even for fits with the same total number of inspections. The decision also reversed partway along the scale in 52 cases. This rules out one simple monotonic rule shared by these writers.
+
+The larger second fit and GRU fits 2 and 3 passed the direction requirement. None of these reached the benefit threshold. Only larger fit 3 passed the benefit test. It had just three endpoint switches, all going toward the more confident contact. Both earlier weaver drafts lost their lookups at low confidence. At twice the original strength only the first lookup closed. I was wrong that both would close. None of the nine passed both requirements with either spelling release setting. See [the event counts](metrics/waterline_events_01.csv) and [decisions](metrics/waterline_results_01.csv).

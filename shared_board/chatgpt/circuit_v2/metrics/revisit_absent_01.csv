@@ -27,3 +27,11 @@ barebriefbase,2,original,2,10,write
 barebriefbase,2,original,2,10,read
 barebriefbase,2,original,2,11,write
 barebriefbase,2,original,2,11,read
+barebriefbase,2,effect,2,6,write
+barebriefbase,2,effect,2,6,read
+barebriefbase,2,effect,2,10,write
+barebriefbase,2,effect,2,10,read
+bareequalres,2,original,2,1,write
+bareequalres,2,original,2,1,read
+bareequalres,2,original,2,3,write
+bareequalres,2,original,2,3,read

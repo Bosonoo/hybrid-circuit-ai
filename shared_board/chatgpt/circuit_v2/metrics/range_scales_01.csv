@@ -17,3 +17,6 @@ barebriefbase,2,rms,8,24,10,10,0,0,4,2,0,48
 bareequalres,2,centred,8,28,13,13,3,3,4,3,0,48
 bareequalres,2,tanh8,8,24,12,13,3,2,4,3,0,48
 bareequalres,2,rms,8,30,13,13,3,3,4,3,0,48
+onceballadlarge,3,centred,8,32,13,13,3,3,6,3,0,48
+onceballadlarge,3,tanh8,8,27,12,13,3,2,6,3,0,48
+onceballadlarge,3,rms,8,32,13,13,3,3,6,3,0,48

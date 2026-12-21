@@ -4,7 +4,7 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
-[Does it go back to its own words?](OWN_DRAFT.md) · [Who changed the draft?](PROVENANCE.md) · [Confidence and checking](WATERLINE.md) · [What happened to the violin?](VIOLIN.md) · [Learning the consequences](PORTAGE.md) · [Can rewording fix it?](BEARINGS.md)
+[Does it go back to its own words?](OWN_DRAFT.md) · [Who changed the draft?](PROVENANCE.md) · [Confidence and checking](WATERLINE.md) · [What happened to the violin?](VIOLIN.md) · [Learning the consequences](PORTAGE.md) · [Can rewording fix it?](BEARINGS.md) · [Disagreement](TRIPWIRE.md) · [The writer chooses](GIFTBOX.md)
 
 [What voluntary rereading proves](AGAIN.md) · [After an interruption](SIDETRACK.md) · [Restoring pieces of the same memory](QUARTET.md) · [Printed or requested name](INSETR.md) · [When “Name” is a verb](VERB.md) · [Checking the word inputs](PINMAP.md) · [Separating the draft from the request](REMIT.md) · [Protecting an unfinished line](HAVEN.md)
 

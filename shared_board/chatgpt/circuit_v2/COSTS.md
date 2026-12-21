@@ -468,3 +468,7 @@ Read all 14 billing groups for the same period and all 44 subentries, including 
 ### 21 December, 17:42:12 UTC
 
 Read-only recheck of 17–22 December, all 14 groups returned in a single page. Eleven project matches, all closed, 44 subentries, 43 nonzero. USD 26.033 billed plus 1.077 retained provision gives USD 27.110 accounted. No running rental and no project instance left. The two unrelated exited records are unchanged. PORTAGE, PROVENANCE, WATERLINE and private simulated replays have added zero cloud charges.
+
+### 21 December, 18:32:36 UTC
+
+Read-only invoice and instance check. Still 14 groups on one page, 11 matched closed project rentals with 44 subentries, 43 nonzero. USD 26.033 billed plus 1.077 provision, 27.110 accounted against 200. No active rental or project instance. Two unrelated exited records untouched. No cloud charge for the new checks. Losslessly compressed four local course archives and 36 inactive intermediate checkpoints. Saved 2,675,461,812 bytes. Verified unchanged length and SHA-256 before and after each operation. No checkpoint or dataset removed or sent.

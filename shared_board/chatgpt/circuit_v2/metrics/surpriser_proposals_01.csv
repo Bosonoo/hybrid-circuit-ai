@@ -63,3 +63,11 @@ barebriefbase,3,fresh,1,parent,8,4,6,1,0,8,1,4,0,2,2,0,0
 barebriefbase,3,fresh,1,held,8,4,7,3,3,7,4,0,0,4,2,0,0
 barebriefbase,3,fresh,1,reset,8,4,7,2,1,6,3,2,0,4,2,0,0
 barebriefbase,3,fresh,1,ablated,8,3,7,2,0,4,2,0,0,4,2,0,0
+bareequalres,3,earlier,1,parent,16,15,16,1,0,30,1,0,0,8,4,0,0
+bareequalres,3,earlier,1,held,16,16,16,4,9,32,4,0,0,12,4,0,0
+bareequalres,3,earlier,1,reset,16,16,16,3,4,24,3,0,0,12,4,0,0
+bareequalres,3,earlier,1,ablated,16,12,16,3,4,22,3,0,0,12,4,0,0
+bareequalres,3,fresh,1,parent,8,6,7,1,0,12,1,0,0,4,2,0,0
+bareequalres,3,fresh,1,held,8,8,8,4,3,16,3,0,0,4,2,0,0
+bareequalres,3,fresh,1,reset,8,5,8,2,0,8,2,0,0,4,2,0,0
+bareequalres,3,fresh,1,ablated,8,6,8,3,2,11,2,0,0,4,2,0,0

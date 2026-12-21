@@ -43,3 +43,15 @@ Run in the project environment after restoring the matching synthetic measuremen
 [Twinlight reader](twinlight_reader.py) verified 1,512 pairs across nine fits and seven questions. The [desk player](inkwell_reader.py) includes all 144 starts in the first two seeds of each family, including the initial pilot. It contains the 1,204 recorded routes, some with an identical action record when a page was never opened. The post-score selection includes all changes in outcome when access was disabled, plus comparison cases. The [controls](inkwell_reader_check.py) were checked against all these routes. A separate simulator replay verified 129,245 frames across 132 selected clips with 1,668 distinct underlying frames. The same actions and a fresh scene must give the same cursor position, button state, letters, page, checksums and final image. The private player and all its synthetic text and pixels remain outside Git.
 
 The next question for writing is whether a decision made in a draft has consequences the writer can reason about. [VIOLIN](VIOLIN.md) and [PORTAGE](PORTAGE.md) first test that on an account the writer receives. The [long-form checks](CLOSINGS.md) still require attention to copied passages, changing subjects and whether the follow-up questions can be answered just from the original request.
+
+## All three seeds at the simulator
+
+The first release above kept the early pilot. On all nine actors there are 216 starts across 108 repeated-request pairs. Keeping every start, the small circuit's voluntary continuation with versus without Files scored 4 vs 1, 3 vs 3 and 9 vs 9. The larger circuit got 15 vs 15, 9 vs 12 and 19 vs 20. The small GRU got 2 vs 1, 2 vs 2 and 0 vs 0. Some starts never reached the follow-up. No writer cleared the full gate. The same named test can involve different prompts and opening choices on the direct language and simulated desktop tasks. The difference cannot be attributed solely to movement.
+
+```powershell
+& $py -I -B inkwell_reader.py $h why_max_returned_123 --seeds 1 2 3
+& $py -I -B inkwell_reader.py $h why_max_returned_123 --seeds 1 2 3 --verify
+& $py -I -B inkwell_reader_check.py $h why_max_returned_123
+```
+
+The expanded player verified 1,880 records, 205 selected clips, 181,432 frames and 2,069 distinct base images. The [confidence intervention](WATERLINE.md), [alternative signal](TRIPWIRE.md) and [stale page test](PROVENANCE.md) concern the decision to look. [GIFTBOX](GIFTBOX.md) asks whether the writer can use a detail it picked to work out what happens later.

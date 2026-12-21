@@ -1,4 +1,7 @@
 {
+ "v2bookplaterbooklivebriefbase1/exam9_2other.json": "bcf98fdd976ed1691f23ed7b5a637598e2c790ffd9c94afa69ee6f92b448e13f",
+ "v2bookplaterbooklivebriefbase1/exam9_2own.json": "070c75b53b82246ca42537f71598767c12483265b62f3e35fb95657d788aaed8",
+ "v2bookplaterbooklivebriefbase1/settings.json": "18a958b19388118faf4b12b1a0e21269961d900cfe175c2428e96fb89e54b46e",
  "v2bookplaterbooklivebriefbase2/exam0.json": "4f353c0e8bed59843a92dd90a2bfc154e70925ce1cc259ed31eb783aaeac22aa",
  "v2bookplaterbooklivebriefbase2/exam0_0hidden.json": "cdda2def9f7102d374be3622babe55e1c1697eb2a76ca04e3c1244241839cecc",
  "v2bookplaterbooklivebriefbase2/exam0_0other.json": "4a2d2e692fc38a9307ada1b84ded42af1e8ee0eaaa33cbb6fe65691574b8c091",
@@ -7101,7 +7104,5 @@
  "v2caravancontrolparallelballadlarge3/blind/trial36.json": "2f5684a90518bcc35b5592fd0cccb1f375e08e0a6e7bbb05d001cc41ffafea95",
  "v2caravancontrolparallelballadlarge3/blind/trial37.json": "39efb8c623f6003609b96f2492ff2d631c71e8f573460824c1b3eb33dbf6fd65",
  "v2caravancontrolparallelballadlarge3/blind/trial38.json": "88eb49fc3a0abdbded5f9cafb4742d89dcb2c0d4e81e1e73f60cd8c55706bdaa",
- "v2caravancontrolparallelballadlarge3/blind/trial39.json": "5fe9f3f2789de69b353d156595e77d09f001a57664ce0fd005a349c2191669bf",
- "v2caravancontrolparallelballadlarge3/blind/trial4.json": "41b6042ec6256c1869ebd4ffee33123bc787d26f0dc32a4d1e206eb42ffff445",
- "v2caravancontrolparallelballadlarge3/blind/trial40.json": "30459e40c91440793f1dd4185b5664e08d9f4f52b195c02685d50c1417163dba"
+ "v2caravancontrolparallelballadlarge3/blind/trial39.json": "5fe9f3f2789de69b353d156595e77d09f001a57664ce0fd005a349c2191669bf"
 }

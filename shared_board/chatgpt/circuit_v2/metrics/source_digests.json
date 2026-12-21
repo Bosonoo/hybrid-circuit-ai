@@ -177,6 +177,8 @@
  "v2afterimagebarebriefbase1/desk/familiar/set09.json": "4466afc39edf1e40b49753ab7b3f4e22f488b3308a4c207784f4a921bfee742e",
  "v2afterimagebarebriefbase1/desk/familiar/set10.json": "6408421743ca7a808cd96ec9cc7190097cd2bd3b02febb0d340d2388484e7c64",
  "v2afterimagebarebriefbase1/desk/familiar/set11.json": "ea08b21c556499862ca3f6fce6cda9a862e96ac2b3565b2f16d302cbc8c6705c",
+ "v2afterimagebarebriefbase1/desk/restart.json": "898749dfe32e9facafa411f8b645807a1d17e454ba31458a1d2788d14c5f1835",
+ "v2afterimagebarebriefbase1/desk/result.json": "d2cbdc6d6250f41f85924cd94429ddd5a3e50bde8b4c3f64f1109eee4e260f58",
  "v2afterimagebarebriefbase1/desk/reworded/assisted.json": "1782161d916d30197fb089cbd9f7c01e64112a9de44907e9a5e4f6430644fd2d",
  "v2afterimagebarebriefbase1/desk/reworded/set00.json": "5c18e04f3a3941e990cc151f8143ac3d877a08a07456b87ab33c9b37344559cf",
  "v2afterimagebarebriefbase1/desk/reworded/set01.json": "91e3fcfd3edae13b5456c1d761030ce55cac5e173082123dbcb6a8d5b5be228f",
@@ -189,6 +191,7 @@
  "v2afterimagebarebriefbase1/desk/reworded/set08.json": "0bb8a1cccbe38d956673281851f39a954ecb0605821cebc7630a55cc73eb3ddc",
  "v2afterimagebarebriefbase1/desk/reworded/set09.json": "3d48232a470f5bdaed113603571e1e0a1ee6967c87455c85e883a6d32a18c4ae",
  "v2afterimagebarebriefbase1/desk/reworded/set10.json": "e5dd0f040c7cbd9a81160dbe858aee3cbef623a67870b01671941264b9a682e5",
+ "v2afterimagebarebriefbase1/desk/reworded/set11.json": "2bb2919ef65677962ea5c36ea34833b2f904dc6b5afbe317a4c1055dce759372",
  "v2afterimagebarebriefbase1/desk/settings.json": "c67d594cd350b17f3b84ca9dde572468ccc069ae5f9759db2fd1895372effe9d",
  "v2afterimagebarebriefbase1/isolated.json": "f4748b398aa847917aa4bbb567c37f6efbb1af268e1cbd5e92d66d5ef90ce087",
  "v2afterimagebarebriefbase1/settings.json": "707c86488f3d18accf4bbdc9ae100b080c2c6634259ceff9c233371bbaa4211a",
@@ -8004,8 +8007,5 @@
  "v2bookplatebookinputballadlarge2/exam15_2other.json": "90634d1f87a843876f0f8dabf38526f6c69b4029f330b431f2411fc8ad863a5e",
  "v2bookplatebookinputballadlarge2/exam15_2own.json": "e2031a76fb0d13f3bc0bee9f99be9cb7c0e7bb61b3f190e8f4d1d453d88396fe",
  "v2bookplatebookinputballadlarge2/exam1_0hidden.json": "a22b3753cc4b83f6ea671cca07db20d356fde84b7a19cf2777de2a2c065beb9e",
- "v2bookplatebookinputballadlarge2/exam1_0other.json": "839b04d3c20fcb99c1149c8b27b1291fcd80d4f17357dde6571a6637929319a8",
- "v2bookplatebookinputballadlarge2/exam1_0own.json": "48e2c45f87aac4cd0b7e6dff140a66728a5c77cbb5f3c81baba895e7ca636c9d",
- "v2bookplatebookinputballadlarge2/exam1_1hidden.json": "2c3992c0841997fc9efea7e63c152e6e7725c47c83e9b4fc398f7530e3900696",
- "v2bookplatebookinputballadlarge2/exam1_1other.json": "ed92ebb54054f58fd9366b05318533e3e973ca9ffd460b93cb7360c04fcef551"
+ "v2bookplatebookinputballadlarge2/exam1_0other.json": "839b04d3c20fcb99c1149c8b27b1291fcd80d4f17357dde6571a6637929319a8"
 }

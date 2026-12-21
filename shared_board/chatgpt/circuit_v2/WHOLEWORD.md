@@ -61,3 +61,15 @@ Seed 1 generated the exact delayed name, occupation and object in 1/24, 0/24, 0/
 ## Repetition changed the interpretation
 
 Read [the decisions](metrics/wholeword_decisions.csv) as repeated tests of the same word histories. The biggest single result was 72/72 for the protected small model on seed 1. That model completed one of 48 edit groups. Its second seed got 18/72 and completed three groups. On the large local path the two totals were 31 and 18. On the protected large path they were 17 and 42. Local GRU got 29 and 29, protected GRU 38 and 18. A reliable advantage does not follow. [WORDTRACE](WORDTRACE.md) follows the actual writes and [CITATION](CITATION.md) tests giving them more direct training credit. All three seeds remain required.
+
+## All nine parents and both write rules
+
+Each entry lists seeds 1, 2 and 3 in order. The new words come from the same fixed histories across fits. Group credit requires the real change, its neighbour, the hypothetical and its neighbour all right. See [free replies](metrics/wholeword_decisions.csv) for the other marks.
+
+| Parent | Local delayed /72 | Protected delayed /72 | Local edits /48 | Protected edits /48 | Unrelated unchanged /48, local then protected |
+|---|---|---|---|---|---|
+| 52M circuit | 31, 18, 30 | 17, 42, 43 | 2, 0, 3 | 0, 0, 0 | 45, 47, 38 and 48, 44, 41 |
+| Small circuit | 39, 27, 24 | 72, 18, 15 | 0, 0, 0 | 1, 3, 0 | 44, 43, 44 and 45, 47, 45 |
+| Small GRU | 29, 29, 13 | 38, 18, 24 | 2, 0, 6 | 2, 1, 1 | 47, 46, 40 and 42, 47, 43 |
+
+The delayed gains reversed between seeds for every parent type. The third large local fit answered 30/72 but also gave the hypothetical replacement on 9/48. Its extra protection reduced this to six at the cost of all three complete groups. [STEWARD](STEWARD.md) tests whether a row can learn to use what it contains to decide whether to change.

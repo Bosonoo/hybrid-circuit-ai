@@ -2,3 +2,5 @@ seed,family,delay_gain,plain_change,delay_actions,narrow_delay,ask_gain,both_gai
 1,balladlarge,19,-2,-84,23,9,8,-2,14,12,10,0,0,0,0
 1,briefbase,0,-48,0,29,-6,-4,-41,-123,4,5,0,0,0,0
 1,equalres,13,-11,-57,0,8,8,35,126,14,16,0,0,0,0
+2,briefbase,36,36,17,6,6,6,12,84,0,0,0,0,0,0
+2,equalres,0,-45,45,38,0,0,-48,93,8,3,0,0,0,0

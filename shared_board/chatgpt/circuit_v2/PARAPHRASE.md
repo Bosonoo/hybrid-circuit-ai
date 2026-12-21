@@ -42,3 +42,16 @@ foreach ($i in 1..3) {
 }
 & $py -I -B -u paraphrase_scores.py
 ```
+
+## First four comparisons
+
+[Decision table](metrics/paraphrase_decisions.csv). Each cell below is the number of exact replies on reworded questions followed by the count on the new terms. Both are out of 288. The final column is the change in complete familiar groups under paired supervision.
+
+| Parent and seed | Frozen | Ordinary answers | True pairs | Shuffled | Earlier groups lost |
+|---|---|---|---|---|---|
+| Large 1 | 43 / 99 | 80 / 93 | 78 / 88 | 33 / 87 | 12 |
+| Large 2 | 132 / 101 | 102 / 77 | 120 / 84 | 128 / 70 | 15 |
+| Small 1 | 82 / 87 | 86 / 83 | 86 / 77 | 72 / 74 | 10 |
+| GRU 1 | 95 / 94 | 89 / 73 | 98 / 86 | 80 / 77 | 12 |
+
+The large first seed gained 35 reworded replies but had zero complete six-answer sets on that panel. Ordinary answers gained 37. In the second large seed the teacher lost 12 against the frozen start. All four paired lessons lost new-term answers against their own frozen parents. The privileged possibility found by [FOOTHOLD](FOOTHOLD.md) survives as a diagnostic. The first attempt to teach it has missed both gates so far.

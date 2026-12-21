@@ -1,0 +1,4 @@
+seed,missing,recovered,spoiled,net,nearest_change,maximum,step_check,replay,conversion,hold_prediction,constant_prediction,alternative
+1,16,12,0,12,32,0.0,1,1,1,1,1,0
+2,23,21,0,21,29,0.0,1,1,1,1,1,0
+3,11,10,0,10,24,0.0,1,1,1,1,1,0

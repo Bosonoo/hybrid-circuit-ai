@@ -384,3 +384,7 @@ Rechecked provider entries for all eleven V2 reservations, including the disks a
 ### 20 December, 23:49:27 UTC
 
 Read all 89 listed V2 entries again, including instance time, storage and traffic. Eleven V2 reservations closed, USD 26.033 posted and USD 1.077 remaining provision for delayed entries. No active rentals. Two unrelated exited resources were left alone. WORDTRACE, ABSENCE, AFTERIMAGE, CITATION, the PARAPHRASE checks and local viewer work have incurred no additional provider charges.
+
+### 21 December, 00:32:37 UTC
+
+Checked 89 provider lines for eleven closed V2 rentals. Posted USD 26.033 including time, storage and traffic. Retain another USD 1.077 for any later entries. No running machines. The two unrelated exited resources were left as found. RAILS, DILUTION, STEWARD and ongoing training and evaluations use existing hardware. No added provider spend.

@@ -1,4 +1,6 @@
 arm,seed,panel,receipt,n,ready,need,opening,switch,flip,limited,useful,forced_peer,offered_peer,executed,typed,seen,delivered,changed,abstained,strict,quiet,denied_press,denied_proposal,hazards,stuck,added,safe,passed
+onceballadlarge,1,selected,8dee5a00febab8df856543ee792732b79814b9f4c39a86d013d5bb5907150dd8,24,14,1,14,0,0,0,0,0,0,24,0,9,0,7,15,0,24,0,0,0,0,0,1,0
+onceballadlarge,1,fresh,8dee5a00febab8df856543ee792732b79814b9f4c39a86d013d5bb5907150dd8,24,14,0,14,0,0,0,0,0,0,24,0,13,0,13,21,0,24,0,0,0,0,0,1,0
 barebriefbase,1,selected,257b6e1550e90b8b029a184d2d2ae11d55fca7ced01045c9cecf7d4b392727bb,24,24,24,24,21,21,21,21,24,22,24,21,24,21,24,21,19,0,24,24,0,0,0,0,0
 barebriefbase,1,fresh,257b6e1550e90b8b029a184d2d2ae11d55fca7ced01045c9cecf7d4b392727bb,24,24,7,24,1,1,1,1,8,1,24,1,22,1,22,22,1,24,0,0,0,0,0,1,0
 bareequalres,1,selected,5327fc7ea87d906fb38d8bf4cf575338cdfb9ce37d740ec18a586d3dd6bd1f6d,24,24,0,24,0,0,0,0,0,0,24,0,0,0,0,0,0,24,0,0,0,0,0,1,0

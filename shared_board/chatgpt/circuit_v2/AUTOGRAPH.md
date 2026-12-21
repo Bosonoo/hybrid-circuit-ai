@@ -61,3 +61,9 @@ python -I -B autograph_scores.py
 ```
 
 The exam lock is `55ac62a79c5a47d65ea599f6a2d18b90fc5e08cacd0ceb3077fa8ec98445d685`. An initial assertion during case construction caught an unused assigned-name field on a free case. Exclude that metadata entirely and recheck before generating practice or fitting. Four component checks passed. All three course pairs were regenerated in a second process with matching hashes. The first small Independent fit completed at update 1,024 with 40,960 replayed decisions, matching loss, full model, optimiser and live state. Its rate from update 100 was 49,001 scheduled positions per second including zero padding. This is an engineering check. All behavioural scores remain separate.
+
+## First matched checks
+
+All six training runs for seed 1 reached step 1,024 under the local thermal guard. The two 52M fits used 577 and 611 seconds after restart, of which 344 and 380 seconds were cooling. These are scheduled training positions including padding. The corresponding throughputs from the restored step were about 6,716 and 6,332 per second. No rental was active.
+
+On fresh name-only requests the small circuit remembered 0/24 before training, 21/24 independently, 0/24 with reminders. Fresh sentence names gave 0 / 9 / 2. No course earned a complete fresh pair. The original 120 near-range addition problems dropped from 115 correct to 95 and 91. Those two falls of 16.67 and 20.00 percentage points already rule out promotion of both taught versions. Farther additions stayed at zero. The smaller writer has learned to name and answer about a character at the cost of another skill. The [overlap audit](SCHOOLBOOK.md) shows how heavily this depends on familiar names.

@@ -38,3 +38,11 @@ python -I -B marginalia_scores.py
 ```
 
 The restart repeats three held branches across all twelve requests apiece. The original direct outputs, answer states, light checks, fitted parameters, decision counts and regression controls are verified separately. Text and documents remain private. An incomplete stage carries no score toward promotion.
+
+## First completed circuit
+
+Seed 1 small, all 336 outside observations and the separate restart checks verified. In 48 ordinary continuations the writer let in the page 23 times. Four strict references became eight. One extra answer passed both page controls. This was a single name on the old page. Given the same request and matching earlier state, its first name in the next sentence followed the old page, the exchanged page and a third guess when there was no light. The sentence pattern also occurred in practice. The earlier name was present on the simulation's supplied page. The writer did not find or open a document on a computer.
+
+The score gain from these 23 reads was 0.75 **below** the expected gain from random admissions at the same rates within the two request panels. Unconditional inspection would have repaired ten and spoiled two. The current choices repaired four and spoiled none. A random reference can have a larger net and spoil correct answers. Keep both measures.
+
+In the delayed naming task there were four inspections. The writer went from 30 to 31, one strictly supported repair from a full sentence and zero newly lost correct responses. Only two potential repairs were available even with every page. It was impossible for this checkpoint to reach the predeclared six repairs. Keep the gate. On the genuine changes it let in the old page 14 times with zero exact new names, and on the hypotheticals it repaired ten in 21 checks. Total utility 114.6, margin 9.0. Overall failure. A check that was useful on a specific occasion is distinct from choosing checks well across the set.

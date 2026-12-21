@@ -1,0 +1,9 @@
+arm,seed,version,both,change_only,conflict,copy,copy_first,copy_two,delayed_keep,done,either,first,imagined,imagined_later,item,keep,later,maybe_ack,n,now,other_known,paired,panel,passed,peer,read,real_ack,recovered,regressed,repeat_only,said,stale,stopped,three,truncated,two,valid
+barebriefbase,1,independent,3,0,20,24,24,24,5,0,5,18,4,4,6,6,13,24,24,14,4,4,familiar,0,0,18,24,1,2,10,18,1,24,18,0,18,21
+barebriefbase,1,independent,3,1,21,12,22,19,7,0,6,18,5,3,7,7,10,24,24,9,6,3,new,0,0,10,24,1,0,4,10,1,24,12,0,15,21
+barebriefbase,1,reminded,0,0,19,24,24,24,0,0,19,24,19,18,5,0,19,24,24,19,0,0,familiar,0,0,24,24,0,0,5,24,0,24,24,0,24,20
+barebriefbase,1,reminded,0,1,20,13,24,19,0,0,10,24,10,10,6,0,10,24,24,9,6,0,new,0,0,13,24,1,0,5,13,0,24,15,0,19,20
+bareequalres,1,independent,3,3,18,20,21,20,3,0,11,24,11,10,0,4,17,24,24,18,0,4,familiar,0,0,24,24,0,1,5,24,0,24,24,0,24,19
+bareequalres,1,independent,0,4,19,9,22,15,5,0,3,24,3,3,0,5,9,24,24,9,6,0,new,0,0,12,24,0,0,4,12,1,24,14,0,18,19
+bareequalres,1,reminded,0,2,15,21,22,21,0,0,11,24,11,11,0,0,13,24,24,14,0,0,familiar,0,0,21,24,0,1,9,21,0,22,24,0,24,15
+bareequalres,1,reminded,0,2,15,13,23,16,0,0,5,23,5,4,0,0,6,24,24,6,5,0,new,0,0,11,24,0,0,9,11,1,23,13,0,17,15

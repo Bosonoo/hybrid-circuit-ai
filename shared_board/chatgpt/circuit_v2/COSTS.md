@@ -452,3 +452,7 @@ The detailed charge report for 17–22 December returned 14 top-level records an
 ### 21 December, 14:55:02 UTC
 
 The 14 grouped charge records for 17–22 December cover all eleven closed rentals. The eleven matches still total USD 26.033, including 43 nonzero items in 44 subentries. No further page. Zero active rentals and no V2 instance left on the list. Two unrelated exited resources stay untouched. Keep USD 1.077 for any additional charges, USD 27.110 including this provision. The desk replays, inspection experiments, SELFNAME checks and AUTOGRAPH training all use local hardware.
+
+### 21 December, 15:47:56 UTC
+
+Read the grouped statement for 17–22 December, 14 of 14 groups with no subsequent page. Eleven closed V2 rentals, 44 subentries, 43 nonzero. No additional project expense. Billed USD 26.033 plus retained allowance USD 1.077 gives USD 27.110 counted against the ceiling. No active instances and no project instance left. The two unrelated exited entries are unchanged. The two courses, held replays, chronology tests and private reading copies run on local hardware.

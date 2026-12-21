@@ -15,8 +15,10 @@ balladlarge,2,orchard,draft,true,4,4,4,0,0,0,4,4,0,1,0,2,1,0,1,3,3,4,4,0,0,0,0,4
 balladlarge,2,orchard,draft,exchange,4,4,3,0,0,0,3,4,0,1,0,0,0,0,1,1,3,3,4,0,0,0,0,3,0,0,4,1
 balladlarge,2,orchard,transfer,true,12,12,12,5,1,1,12,12,0,0,2,1,1,2,0,11,0,12,12,5,12,12,0,12,5,5,11,1
 balladlarge,2,orchard,transfer,exchange,12,12,11,0,0,0,9,11,0,0,1,0,0,1,0,4,0,11,12,0,12,12,0,11,0,0,11,3
-balladlarge,3,spindle,draft,true,1,1,1,1,0,0,1,1,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,1,1,1,1,0
-balladlarge,3,spindle,draft,exchange,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,1,0
+balladlarge,3,spindle,draft,true,4,3,3,3,0,0,3,3,0,0,0,0,0,0,0,3,1,4,4,3,0,0,0,4,3,3,2,1
+balladlarge,3,spindle,draft,exchange,4,3,2,0,0,0,2,2,0,0,0,0,0,0,0,0,1,3,4,0,0,0,0,3,0,0,3,1
+balladlarge,3,spindle,transfer,true,12,12,12,1,0,0,7,12,0,0,2,0,0,2,0,4,0,12,12,1,0,0,0,12,2,1,10,1
+balladlarge,3,spindle,transfer,exchange,12,12,2,0,0,0,9,12,5,0,0,1,0,0,0,5,0,2,12,0,2,2,0,2,0,0,11,2
 balladlarge,3,orchard,draft,true,4,4,0,1,0,0,3,3,0,1,0,1,0,0,1,1,1,0,4,0,0,0,0,0,1,1,4,2
 balladlarge,3,orchard,draft,exchange,4,4,3,0,0,0,4,3,0,1,0,0,0,0,1,0,1,3,4,0,0,0,0,3,0,0,4,1
 balladlarge,3,orchard,transfer,true,12,12,0,5,0,0,12,12,1,0,0,2,1,0,0,10,0,0,12,0,12,12,0,0,5,4,10,2
@@ -37,6 +39,10 @@ briefbase,2,orchard,draft,true,4,3,3,0,0,0,2,3,0,1,1,0,1,1,1,0,2,4,4,0,0,0,0,4,1
 briefbase,2,orchard,draft,exchange,4,3,3,0,0,0,3,3,0,1,0,0,0,0,1,0,2,4,4,0,0,0,0,4,0,0,3,0
 briefbase,2,orchard,transfer,true,12,12,12,1,0,0,12,12,0,0,0,5,0,0,0,7,0,12,12,1,0,0,0,12,4,4,3,0
 briefbase,2,orchard,transfer,exchange,12,12,3,0,0,0,11,12,9,0,1,2,0,1,0,1,0,3,12,0,0,0,0,3,0,0,5,0
+briefbase,3,spindle,draft,true,4,4,4,3,0,0,4,4,0,0,0,0,0,0,0,4,3,4,4,3,0,0,0,4,3,3,4,0
+briefbase,3,spindle,draft,exchange,4,4,4,0,0,0,2,2,0,0,0,0,0,0,0,3,3,4,4,0,0,0,0,4,0,0,4,0
+briefbase,3,spindle,transfer,true,12,12,0,5,0,0,12,12,4,0,0,1,0,0,0,12,0,0,12,0,12,12,0,0,3,3,3,0
+briefbase,3,spindle,transfer,exchange,12,12,0,0,0,0,12,12,12,0,0,0,0,0,0,0,0,0,12,0,0,7,0,0,0,0,7,0
 briefbase,3,orchard,draft,true,4,3,3,1,0,0,3,3,0,0,0,0,0,0,0,2,2,3,3,1,0,0,0,3,1,1,3,0
 briefbase,3,orchard,draft,exchange,4,3,3,0,0,0,2,2,0,0,0,0,0,0,0,1,2,3,3,0,0,0,0,3,0,0,3,0
 briefbase,3,orchard,transfer,true,12,12,0,6,0,0,12,12,12,0,2,0,0,2,0,12,0,0,12,0,0,0,0,0,6,6,8,0

@@ -50,3 +50,17 @@ The first copy matched across two processes. It contains 48 drafts and 1,152 cel
 The [paired score table](metrics/selfname_verdict_01.csv) now includes the first five actors in order. Of the first seed's name-only outputs 13/24 small circuit and 12/24 small GRU outputs met the surface rule. The circuit produced four distinct usable pairs and the GRU none. All four switched correctly in both directions for the printed-name question. None passed the blank requirement in both directions. Neither small writer produced a qualifying sentence or took an exact new assigned name in these tests. In large seed 2 the name-only panel produced six valid outputs and one opposed pair. That pair passed the blank and exchanged-paper test, but neither direction led to a correct unprompted visit on the ordinary recall question. The second small circuit produced one distinct pair on the name-only panel, with no strict pair. On the five available actors all the qualification decisions remain zero.
 
 [AUTOGRAPH](AUTOGRAPH.md) asks if a change in practice can help. [MARGINALIA](MARGINALIA.md) examines whether anything available **before** admitting a page can predict when it would help.
+
+## All nine original examinations
+
+All nine restart checks completed. A new private reading verified 432 openings and 10,368 response cells in two separate processes. These include direct and blank repeats. The table gives all three seed counts out of 24 attempts for each opening format or 12 pairs for paired measures. Each actor saw the same small set of requests twice.
+
+|Writer|Valid names|Distinct pairs|Strict print pairs|Valid sentences|True edits after a name|True edits after a sentence|
+|---|---|---|---|---|---|---|
+|Small circuit|13 / 12 / 14|4 / 1 / 6|0 / 0 / 5|0 / 1 / 1|0 / 0 / 0|0 / 0 / 0|
+|Small residual GRU|12 / 21 / 20|0 / 8 / 7|0 / 4 / 5|0 / 0 / 0|0 / 0 / 0|0 / 0 / 0|
+|Large circuit|2 / 6 / 2|0 / 1 / 0|0 / 1 / 0|3 / 1 / 1|22 / 22 / 22|22 / 21 / 22|
+
+No writer completed a panel. The large circuit took explicit changes more often, yet made very few admissible openings and no paired delayed recalls on either task. The change score counts answers with an invalid opening if they complied with a later change. The two small families sometimes read the name they had printed. None produced both acceptable original sentences with two distinct names. On a question asking directly which name it chose, the contact made zero page requests in this setup. Its input was the question alone. [TWINLIGHT](TWINLIGHT.md) tests an alternative with access to the provisional first-piece distribution.
+
+To rebuild the later copy, use `python -I -B selfname_reader.py ROOT a_name_of_its_own_123 onceballadlarge1 barebriefbase1 bareequalres1 onceballadlarge2 barebriefbase2 bareequalres2 onceballadlarge3 barebriefbase3 bareequalres3` and repeat with `--verify`.

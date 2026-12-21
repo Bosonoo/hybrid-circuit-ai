@@ -472,3 +472,7 @@ Read-only recheck of 17–22 December, all 14 groups returned in a single page. 
 ### 21 December, 18:32:36 UTC
 
 Read-only invoice and instance check. Still 14 groups on one page, 11 matched closed project rentals with 44 subentries, 43 nonzero. USD 26.033 billed plus 1.077 provision, 27.110 accounted against 200. No active rental or project instance. Two unrelated exited records untouched. No cloud charge for the new checks. Losslessly compressed four local course archives and 36 inactive intermediate checkpoints. Saved 2,675,461,812 bytes. Verified unchanged length and SHA-256 before and after each operation. No checkpoint or dataset removed or sent.
+
+### 21 December, 19:24:22 UTC
+
+Read-only recheck showed 14 billing groups on one page. All 11 project contracts were closed, with 44 subentries of which 43 were nonzero. Still USD 26.033 charged, 1.077 provision, 27.110 accounted through this check against the USD 200 ceiling. No project instance, no active rental. Two unrelated exited entries unchanged. The new training, teaching probes and simulations ran locally.

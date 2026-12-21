@@ -1,0 +1,10 @@
+actor,course,confirmed,done,minimum,maximum,quartets,out_of,passes
+barebriefbase,frozen,12,1,0,0,0,96,0
+barebriefbase,ordinary,8,0,0,0,0,64,pending
+barebriefbase,paired,8,0,0,0,0,64,pending
+bareequalres,frozen,12,1,0,0,0,96,0
+bareequalres,ordinary,8,0,0,0,0,64,pending
+bareequalres,paired,8,0,0,0,0,64,pending
+onceballadlarge,frozen,12,1,0,0,0,96,0
+onceballadlarge,ordinary,4,0,0,0,0,32,pending
+onceballadlarge,paired,8,0,0,0,0,64,pending

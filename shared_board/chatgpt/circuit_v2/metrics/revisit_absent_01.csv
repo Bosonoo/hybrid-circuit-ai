@@ -35,3 +35,15 @@ bareequalres,2,original,2,1,write
 bareequalres,2,original,2,1,read
 bareequalres,2,original,2,3,write
 bareequalres,2,original,2,3,read
+bareequalres,2,effect,2,2,write
+bareequalres,2,effect,2,2,read
+onceballadlarge,2,original,2,0,write
+onceballadlarge,2,original,2,0,read
+onceballadlarge,2,original,2,3,write
+onceballadlarge,2,original,2,3,read
+onceballadlarge,2,original,2,8,write
+onceballadlarge,2,original,2,8,read
+onceballadlarge,2,original,2,10,write
+onceballadlarge,2,original,2,10,read
+onceballadlarge,2,original,2,11,write
+onceballadlarge,2,original,2,11,read

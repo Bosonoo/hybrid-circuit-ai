@@ -17,6 +17,9 @@ barebriefbase,2,reminded,0,0.0,0,0,0,2,31,0,1,0,0
 bareequalres,2,fade,0,0.0,0,0,0,3,9,0,0,0,0
 bareequalres,2,independent,0,0.0,0,0,0,20,23,0,3,0,0
 bareequalres,2,reminded,0,0.0,0,0,0,10,24,0,0,0,0
+onceballadlarge,3,fade,0,0.0,-4,0,0,0,5,40,0,30,0
+onceballadlarge,3,independent,4,11.666666666666666,4,0,0,41,46,34,25,17,0
+onceballadlarge,3,reminded,0,8.333333333333334,-4,0,0,22,45,40,4,39,0
 barebriefbase,3,fade,0,0.0,0,0,0,0,7,0,0,0,0
 barebriefbase,3,independent,0,0.0,0,0,0,26,30,0,14,0,0
 barebriefbase,3,reminded,0,0.0,0,0,0,3,28,0,1,0,0

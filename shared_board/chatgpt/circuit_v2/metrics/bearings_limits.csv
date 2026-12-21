@@ -7,6 +7,8 @@ barebriefbase,1,paired,1,plain,64,204,183,36,57,240,147,0,0,0,0,0
 barebriefbase,1,paired,1,extra,64,181,107,21,95,202,86,0,0,0,0,0
 barebriefbase,2,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
 barebriefbase,2,frozen,1,extra,64,0,0,0,0,0,0,0,0,0,0,0
+barebriefbase,2,ordinary,1,plain,64,256,257,5,4,261,252,0,0,0,0,0
+barebriefbase,2,ordinary,1,extra,64,243,188,1,56,244,187,0,0,0,0,0
 barebriefbase,2,paired,1,plain,64,280,225,7,62,287,218,0,0,0,0,0
 barebriefbase,2,paired,1,extra,64,240,204,12,48,252,192,0,0,0,0,0
 barebriefbase,3,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
@@ -19,6 +21,10 @@ bareequalres,1,paired,1,plain,64,72,26,0,46,72,26,0,0,0,0,0
 bareequalres,1,paired,1,extra,64,32,32,0,0,32,32,0,0,0,0,0
 bareequalres,2,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
 bareequalres,2,frozen,1,extra,64,0,0,0,0,0,0,0,0,0,0,0
+bareequalres,2,ordinary,1,plain,64,168,191,72,49,240,119,0,0,0,0,0
+bareequalres,2,ordinary,1,extra,64,100,151,83,32,183,68,0,0,0,0,0
+bareequalres,2,paired,1,plain,64,124,165,55,14,179,110,0,0,0,0,0
+bareequalres,2,paired,1,extra,64,111,137,39,13,150,98,0,0,0,0,0
 bareequalres,3,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
 bareequalres,3,frozen,1,extra,64,0,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,1,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
@@ -29,5 +35,7 @@ onceballadlarge,1,paired,1,plain,64,276,268,87,95,363,181,0,0,0,0,0
 onceballadlarge,1,paired,1,extra,64,259,264,112,107,371,152,0,4,0,0,0
 onceballadlarge,2,frozen,1,plain,64,48,96,64,16,112,32,0,0,0,0,0
 onceballadlarge,2,frozen,1,extra,64,29,32,3,0,32,29,0,0,0,0,0
+onceballadlarge,2,paired,1,plain,64,327,307,31,51,358,276,0,2,0,0,0
+onceballadlarge,2,paired,1,extra,64,369,302,51,118,420,251,1,10,0,0,0
 onceballadlarge,3,frozen,1,plain,64,31,136,105,0,136,31,0,0,0,0,0
 onceballadlarge,3,frozen,1,extra,64,48,104,64,8,112,40,0,0,0,0,0

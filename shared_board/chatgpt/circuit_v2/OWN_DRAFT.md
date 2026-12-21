@@ -55,3 +55,15 @@ The first release above kept the early pilot. On all nine actors there are 216 s
 ```
 
 The expanded player verified 1,880 records, 205 selected clips, 181,432 frames and 2,069 distinct base images. The [confidence intervention](WATERLINE.md), [alternative signal](TRIPWIRE.md) and [stale page test](PROVENANCE.md) concern the decision to look. [GIFTBOX](GIFTBOX.md) asks whether the writer can use a detail it picked to work out what happens later.
+
+## Checking a word versus carrying a thought
+
+[SIDELIGHTR](SIDELIGHTR.md) and [PROOFWORD](PROOFWORD.md) ask whether to look while writing. [TOLLGATE](TOLLGATE.md) measures which look would have helped. [COUNTERSIGN](COUNTERSIGN.md) and [DYE](DYE.md) test whether the paper supplies an earlier colour when a different answer is needed. [READIN](READIN.md) moves the view to before the question, and [TRESTLE](TRESTLE.md) tests the link between a container and its destination.
+
+A separate test deliberately takes away the page. [SCRIPTORIUM](SCRIPTORIUM.md) measures what the writer can carry through a long piece of its own prose. [EXEMPLAR](EXEMPLAR.md) and [UNSPOOL](UNSPOOL.md) check what the course demonstrates and how far practice feedback can travel. [CREDIT](CREDIT.md) changes the training feedback alone. Inspecting a page, extracting a word, choosing which version is current and using a detail in a new inference each need separate evidence.
+
+## Two places where a correct word can still go wrong
+
+[CALLING](CALLING.md) compares three questions asked of an identical saved writer after the last word. The first large writer could supply a correct name in response to the wrong question. [CAPTIONER](CAPTIONER.md) changes the question and the paper independently while a draft is still in progress. An examiner supplies that view. It tests what the writer could use if it looked.
+
+[LETTERBOX](LETTERBOX.md) covers a different error. A writer that sees every letter of two instructions can discard which field was requested and which was excluded. [LETTERBOXR](LETTERBOXR.md) keeps the order of the pieces. The selection test cannot earn credit for a click, a useful reply or voluntary inspection.

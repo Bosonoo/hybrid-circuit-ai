@@ -52,3 +52,16 @@ The checks passed on both sets. A fresh process recomputed eight full cases. The
 The earlier strengths changed the immediate read when the interruption arrived. In both sets that effect was completely gone after the next question. The new nine values preserved the difference but recovered **zero** exact direct answers after the unrelated line. In the earlier set one additional correction succeeded and thirteen were lost. In the new set two were recovered and twelve lost. The prediction of better direct continuation failed. More persistence alone is a poor fix.
 
 On the earlier other-story cases the original proposal rescued 18 with a changed-page response and blank refusal and the revision rescued 19. On the new set this was 20 and 18. These are separate from [AGAIN](AGAIN.md), which also requires accurate immediate writing and contact in a full simulated visit. Here we cannot even compare useful versus needless looks on the same interrupted cases. There are no correct direct forecasts to form that comparison. Both selective-help decisions fail. [QUARTET](QUARTET.md) looks at which other signals are needed.
+
+## Replaying rejected openings
+
+The first large fit finished the original comparison. On small seed 1, case zero stopped the original runner at its comparison with PARCHMENT. The earlier table records a raw spelling match even after a failure to submit an opening. An unsubmitted story cannot pass SIDETRACK. On the original, immediate branch this affected small cases 0 and 24 and GRU cases 8, 16 and 24 in seed 1. All 288 old reference grades in these three first-seed comparisons were checked from the response, end marker and reference. The large fit needed no change.
+
+The [evaluation wrapper](sidetrack_review.py) first checks the original grade, then changes a private comparison copy for unsubmitted original and aside responses only. The genuine change has its own target. The wrapper preserves the original episode, score, selection, state, seeds and unsuccessful starts. For the remaining fits substitute the following after the preceding PARCHMENT exam. This is an examiner repair. The original runner and the stopped setup file are preserved.
+
+```powershell
+python -I -B test_sidetrack_review.py
+python -I -B sidetrack_review.py $h barebriefbase 1
+python -I -B sidetrack_review.py $h barebriefbase 1 --restart
+python -I -B sidetrack_scores.py
+```

@@ -70,3 +70,7 @@ All 24 free openings qualified. Only one of twelve requests produced different a
 | Owner | 178 | 94 | 96 | 368 | 372 |
 
 The writer trace recovered the original case better than its erased condition, 180 vs 152. For the current case after an actual change it got 38/96 vs 50/96 after erasure. Its complete scenarios fell from 16/96 erased to 8/96 intact. Giving the opening explicitly yielded 311 vs 324 total and using the familiar syntax yielded 368 vs 352. No complete start in any of these six exams. They have restart receipts. No comparison winner on this evidence.
+
+## Training cutoff
+
+All 18 full fits reached step 1,024 and the saved checkpoint and step-log digests agreed. The known prefix check stopped one preflight. Its recorded attempt and repair remain alongside the others. See the individual exam tables for validation. Training completion provides no evidence of a correct choice or of remembering its consequences.

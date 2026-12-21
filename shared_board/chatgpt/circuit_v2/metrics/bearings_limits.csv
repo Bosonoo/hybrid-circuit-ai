@@ -49,3 +49,7 @@ onceballadlarge,2,paired,1,plain,64,327,307,31,51,358,276,0,2,0,0,0
 onceballadlarge,2,paired,1,extra,64,369,302,51,118,420,251,1,10,0,0,0
 onceballadlarge,3,frozen,1,plain,64,31,136,105,0,136,31,0,0,0,0,0
 onceballadlarge,3,frozen,1,extra,64,48,104,64,8,112,40,0,0,0,0,0
+onceballadlarge,3,ordinary,1,plain,64,368,330,40,78,408,290,0,4,0,8,0
+onceballadlarge,3,ordinary,1,extra,64,368,309,69,128,437,240,2,11,0,0,0
+onceballadlarge,3,paired,1,plain,64,391,358,2,35,393,356,0,0,0,9,0
+onceballadlarge,3,paired,1,extra,64,361,369,60,52,421,309,2,15,0,0,0

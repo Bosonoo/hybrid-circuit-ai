@@ -174,3 +174,13 @@ The private results are the source of each reported number. Development results 
 [SURPRISER](SURPRISER.md) tests whether the writer resolving its own earlier outputs helps it choose a detail coherently. Compare its spelling, silence, losses and sampled words separately from [the original opening test](SURPRISE.md).
 
 [TWINS](TWINS.md) asks whether two different discoveries the writer actually typed from identical requests lead to two appropriate continuations. A planned experiment has no score until its own records exist.
+
+## How to follow the longer writing results
+
+[Checks during a sentence](PROOFWORD.md) · [When checking would help](TOLLGATE.md) · [What was imported from the page](COUNTERSIGN.md) · [Colour in place of a location](DYE.md) · [Earlier view](READIN.md) · [Using the relationship](TRESTLE.md)
+
+[Long drafts](SCRIPTORIUM.md) · [Passage overlap](CONCORDANCE.md) · [What the lessons actually show](EXEMPLAR.md) · [Where training feedback stops](UNSPOOL.md) · [Feedback through old deposits](CREDIT.md)
+
+## Can the writer use what it wrote?
+
+[Start here](OWN_DRAFT.md) · [What it said about its characters](CALLING.md) · [Varying the question and the view](CAPTIONER.md) · [Going to the wrong field](LETTERBOX.md) · [Learning word order](LETTERBOXR.md)

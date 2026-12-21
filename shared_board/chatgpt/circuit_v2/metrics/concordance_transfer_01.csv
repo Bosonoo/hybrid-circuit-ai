@@ -1,0 +1,7 @@
+actor,seed,course,engine,restart,settings,n,distinct,own,own_pair,sham,sham_pair,swapped,swapped_pair,resist,resist_pair,erased,erased_pair,bilateral,lost,passed
+barebriefbase,1,early,graph,1,ae5059b76061d43bcd8e5de8e17e32af22905d64ef00bf7c7ddb85ac37a4f3bf,12,2,0,0,0,0,0,0,2,1,0,0,0,0,0
+bareequalres,1,early,graph,1,bdc8f70c0b659bce6340377a4dec8fb0cffab0a7cdd636c7f88efc15852da75f,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,1,early,graph,1,f4e9f65813142ff4477590a3ce8ecef5daceed6b972abdce05ca8910dc8a9d5b,12,9,8,1,8,1,0,0,11,4,8,2,0,0,0
+barebriefbase,1,open,graph,1,5a77b78fca9c0d36d5f51153d001138c7e8c9ac39b89200a0314e161d4e63b85,12,4,1,0,1,0,0,0,0,0,0,0,0,0,0
+bareequalres,1,open,graph,1,ce144093cdf293e9fc4a53e26a46adc89b8c891e90caa0c8e43b365a1ec7f306,12,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,1,open,graph,1,2e049d9ea3aa6dbe19609be9afc6e1085d887696efbcbf987e122db38b1d7c41,12,10,12,3,12,3,0,0,12,3,12,2,0,1,0

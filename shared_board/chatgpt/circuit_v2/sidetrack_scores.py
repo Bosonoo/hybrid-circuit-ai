@@ -10,6 +10,7 @@ import report
 from sidetrack_run import (parent,read,settings,folder,restore,MODELS,choices,decide,line,ARMS,
              COUNT,REPLAY,SETS,EVENTS,VARIANTS,VIEWS,OBJECTS,ENDS,stream,material,sig,digest)
 from sidetrack_measure import sum_up
+from sidetrack_review import contract,archived
 
 HOME=report.DATA
 
@@ -90,6 +91,10 @@ def check(t,a,i,cases,deck):
     tag=dict(arm=a,seed=i)
     assert cfg==settings(HOME,a,i,deck)
     t["settings"].append(dict(**{k:v for k,v in cfg.items() if k!="code"},**cfg["code"]))
+    reviewed=(root/"review.json").is_file()
+    if reviewed:
+        assert get(root/"review.json")==contract(cfg)
+        t["repairs"].append(dict(**tag,**contract(cfg),receipt=digest(root/"review.json")))
     prev=parent(HOME,a,i)
     previous=prev/"exam"/"fresh"
     src=get(previous/"choices.json")["receipts"]
@@ -117,6 +122,9 @@ def check(t,a,i,cases,deck):
             if panel=="earlier":
                 assert digest(previous/path.name)==src[j]
                 earlier=get(previous/path.name)["tree"]
+                if reviewed:
+                    earlier,facts=archived(earlier,q)
+                    t["labels"].extend(dict(**focus,j=j,**v) for v in facts)
             record(t,focus,trial["record"],q,j,earlier)
             examples.append(trial["record"])
             t["receipts"].append(dict(**focus,j=j,sec=trial["seconds"],stage=trial["index"],proof=refs[-1]))

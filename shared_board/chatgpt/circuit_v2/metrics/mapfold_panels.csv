@@ -149,3 +149,15 @@ onceballadlarge,3,frozen,1,plain,both,0,0,16,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,3,frozen,1,extra,plain,0,0,16,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,3,frozen,1,extra,alternate,0,0,16,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,3,frozen,1,extra,both,0,0,8,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,3,ordinary,1,plain,plain,16,8,32,16,16,8,32,0,0,0,0,0,0
+onceballadlarge,3,ordinary,1,plain,alternate,16,8,32,16,16,8,0,0,0,0,0,0,0
+onceballadlarge,3,ordinary,1,plain,both,16,8,32,16,16,8,0,0,0,0,0,0,0
+onceballadlarge,3,ordinary,1,extra,plain,15,4,32,15,16,11,32,0,0,0,0,0,0
+onceballadlarge,3,ordinary,1,extra,alternate,16,6,32,16,17,10,0,2,1,0,0,0,0
+onceballadlarge,3,ordinary,1,extra,both,8,2,32,8,15,6,0,0,0,0,0,0,0
+onceballadlarge,3,paired,1,plain,plain,16,8,32,16,16,8,32,0,0,0,0,0,0
+onceballadlarge,3,paired,1,plain,alternate,16,8,32,16,16,8,0,0,0,0,0,0,0
+onceballadlarge,3,paired,1,plain,both,16,8,32,16,16,8,0,0,0,0,0,0,0
+onceballadlarge,3,paired,1,extra,plain,16,9,32,16,16,7,32,3,3,0,0,0,0
+onceballadlarge,3,paired,1,extra,alternate,16,7,32,16,17,9,0,3,2,0,0,0,0
+onceballadlarge,3,paired,1,extra,both,14,8,32,14,15,6,0,2,2,0,0,0,0

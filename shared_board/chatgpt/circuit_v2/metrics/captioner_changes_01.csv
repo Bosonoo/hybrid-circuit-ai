@@ -1,0 +1,17 @@
+actor,seed,course,restarted,panel,move,name_plus,name_minus,name_net,name_after,object_plus,object_minus,object_net,object_after,job_plus,job_minus,job_net,job_after,triplet_plus,triplet_minus,triplet_net,triplet_after,hold,candidate
+onceballadlarge,1,prior,1,carry,paper,0,0,0,22,0,0,0,18,0,0,0,0,0,0,0,0,1,0
+onceballadlarge,1,prior,1,carry,visible,0,0,0,22,0,0,0,18,0,0,0,0,0,0,0,0,1,0
+onceballadlarge,1,prior,1,carry,practice,0,0,0,22,0,0,0,18,15,0,15,15,12,0,12,12,1,1
+onceballadlarge,1,prior,1,carry,common,0,1,-1,21,1,3,-2,16,12,0,12,12,8,0,8,8,0,0
+onceballadlarge,1,prior,1,return,paper,1,0,1,19,0,6,-6,3,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,1,prior,1,return,visible,1,0,1,19,0,1,-1,3,0,0,0,0,0,0,0,0,1,0
+onceballadlarge,1,prior,1,return,practice,1,0,1,19,6,0,6,15,10,0,10,10,2,0,2,2,1,0
+onceballadlarge,1,prior,1,return,common,0,0,0,18,3,2,1,10,1,0,1,1,0,0,0,0,0,0
+barebriefbase,1,prior,1,carry,paper,1,0,1,11,1,0,1,9,0,0,0,0,0,0,0,0,1,0
+barebriefbase,1,prior,1,carry,visible,1,0,1,11,0,0,0,9,0,0,0,0,0,0,0,0,1,0
+barebriefbase,1,prior,1,carry,practice,1,0,1,11,1,0,1,9,3,0,3,3,1,0,1,1,1,0
+barebriefbase,1,prior,1,carry,common,1,4,-3,7,0,7,-7,1,1,0,1,1,0,0,0,0,0,0
+barebriefbase,1,prior,1,return,paper,0,0,0,7,0,1,-1,0,0,0,0,0,0,0,0,0,1,0
+barebriefbase,1,prior,1,return,visible,0,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+barebriefbase,1,prior,1,return,practice,0,0,0,7,7,0,7,8,0,0,0,0,0,0,0,0,1,0
+barebriefbase,1,prior,1,return,common,0,4,-4,3,1,0,1,2,0,0,0,0,0,0,0,0,0,0

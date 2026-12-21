@@ -62,3 +62,48 @@ foreach ($arm in 'prior','early','open') {
 ```
 
 For writing, the graph covers one float32 transition only. Compare to eager execution on 216 independent contacts before each exam. All states and input tensors enter afresh. A host sampler uses the same double-precision calculation for every arm. Eager GPU and CPU are separate settings. A graph timing result is not a frame timing claim. At the first documentation cutoff, preparation and CPU mechanism tests had been completed. Consult the ledger for progress.
+
+## First small writer and private verification
+
+Seed 1 of the 5M circuit. Direct language, four formats of 24 starts, two draws per request. The first three runs restored eight saved continuations for the parent and fourteen each for the two adapted writers, including interventions. The following totals count each ordinary start once and exclude the interventions. A draft's word count excludes any earlier line.
+
+|Writer|Qualifying opening|Words total|1,200 and stopped|Uses its name past 900|Name answer|Object answer|Job answer|Continuity|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|Entry|27|5,094|0|0|22|15|0|0|
+|Early|30|62,045|9|5|20|3|0|0|
+|Open|31|53,180|6|5|23|3|0|0|
+
+These are drawn continuations, never a single 62,045-word story. The two new fits gained length at a large cost in object answers. Neither qualifies. One draft repeated its chosen name 428 times in 2,053 words and gave the name as the job. Longer output does not prove plot maintenance. [The direct overlap check](CONCORDANCE.md) measures only the latest practice stream.
+
+With all three verified conditions the [reading tool](scriptorium_reader.py) builds a private local document from signed output. It includes every original and fails on a changed restart receipt. The two traces also have 48 groups of original, erased and exchanged continuations. Identical copies are verified but omitted. These 144 triples contain 432 displayed drafts including repeats. Choose an unused local title for each writer.
+
+```powershell
+python -I -B scriptorium_reader.py $h barebriefbase 1 a_character_through_a_long_draft_small_1
+python -I -B scriptorium_reader.py $h barebriefbase 1 a_character_through_a_long_draft_small_1 --verify
+```
+
+## Matched GRU, first seed
+
+Reading across the four formats in the same order as the electrical comparison, each condition has 96 starts. The earlier model completed one draft at 1,200 words or more. The early update finished 24 and the open update 10. Each had zero fully qualified starts. Exact name, object and job follow-ups were 4/11/1 before, 6/0/1 with early and 4/3/1 with open. The early version used its own valid name after word 900 in only one trial. One reworded request asked for a composer with a hammer. The writer chose a name and later gave it correctly. Its opening already changed the profession to carpenter. This case illustrates why a name answer alone is insufficient. All saved replay checks succeeded.
+
+See [what the derivative could reach](UNSPOOL.md) and [the one planned revision](CREDIT.md). The first series remains the comparator.
+
+## One training change
+
+[The single revision](CREDIT.md) targets a specific limit of the derivative seen by the deposit weights. [The block audit](UNSPOOL.md) and [the practice text audit](EXEMPLAR.md) are measured on the teaching examples. Neither result is a held answer. The original fits, prompts, samples and thresholds remain the comparison.
+
+## First 52M writer, all three conditions
+
+All four panels were checked against the original response digests. Each row includes 96 starts, two draws under each of 48 instructions. Questions about the request can have a correct answer even when a draft failed. Natural stop and the limit are distinct. The late checks start at word 901.
+
+| Course | Words | ≥1,200 words | Also stopped | Own name late | Object late | Screen | Also recalls name and object | Name / object / job | All criteria |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---:|
+| Parent | 19,988 | 5 | 5 | 2 | 6 | 1 | 0 | 64 / 51 / 0 | 0 |
+| Early | 134,040 | 72 | 64 | 51 | 25 | 15 | 7 | 57 / 37 / 0 | 0 |
+| Open | 119,990 | 56 | 53 | 49 | 18 | 18 | 5 | 65 / 40 / 0 | 0 |
+
+On the held return panel there were 9 and 10 pairs with different valid names on the early and open courses. Of the resulting 18 and 20 draws, **zero** followed the exchanged trace in both the late use and the answer. The corresponding correct use of the original name before intervention occurred in 8 and 12, the same totals with the trace erased. The trace can affect the text. These comparisons fail to establish that this particular voltage is what carries the character. The difference in length from the parent also includes the lesson and shared weight changes.
+
+A selected example from open, carry, draw 1, case 3 counted 1,954 words. It retained both chosen name and torch and got those follow-ups right. Asked for the job it repeated the character's name. The narrative jumps between subjects. In another, open, return, draw 1, case 10, the opening itself described the person as the requested object. These examples were selected after scoring. The mechanical screen cannot certify a coherent story.
+
+Parent, early and open repeated 8, 14 and 14 saved continuations respectively. The private reading generated with the same command as above for `onceballadlarge 1` has 144 comparison groups and 432 response views including repeats. Both render and verify produced digest `d8d66d40f2dbbdc18fe1df71e074f1947bc5f45c959bb102b62c5fe29cea2d92`. [CAPTIONER](CAPTIONER.md) varies the wording of the job question much earlier.

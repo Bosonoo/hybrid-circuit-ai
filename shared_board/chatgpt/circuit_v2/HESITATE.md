@@ -38,3 +38,18 @@ Across the 38 actual responses per arm, including singletons on the pinned quest
 ## Matched smaller GRU
 
 On the smaller GRU, seed 1 gave only four pairs, below the required twelve. The earlier and reassigned comparisons gave zero and the learned menu delivered three pairs correctly, with no pair passing the additional page tests. Two reversed under the readiness swap. On the first question six of 24 were right and across selected physical trials twelve of thirty were right. The protection check also failed. An apparent three of four cannot substitute for an adequately varied test.
+
+## A failed practice set
+
+The third small GRU reached the end of the 192 initial accounts without a single question form containing both a correct and an incorrect forecast. Its paired lesson stops before fitting. Preserve the failed setup. A missing fit is ineligible for dependent comparisons. Do not score it as a model that chose the wrong action every time. The [stopped-course recount](hesitate_stop_scores.py) rebuilds the frozen practice set and verifies the parent and question groups. It supplies no responses to the circuit.
+
+```powershell
+python -I -B hesitate_stop_scores.py $h
+python -I -B hesitate_stop_scores.py
+```
+
+Look for `metrics/hesitate_no_pairs.csv` and `metrics/hesitate_practice_forms.csv` after a verified recount.
+
+## Verified stop counts
+
+The independent reconstruction verified all 192 practice accounts, 20 printed forms, 2,496 missed forecasts and zero correct forecasts. The 1,728 guard rows bring the total to 4,224. The number of matched hit and miss pairs was zero. This is an upstream practice failure. There is no held result from the unfitted intervention.

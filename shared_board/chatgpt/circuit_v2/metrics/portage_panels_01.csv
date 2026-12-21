@@ -47,6 +47,14 @@ bareequalres,2,paired,plain,plain,0,124,0,0,0,5,0
 bareequalres,2,paired,plain,alternate,0,165,0,0,0,5,0
 bareequalres,2,paired,extra,plain,0,111,0,0,0,5,0
 bareequalres,2,paired,extra,alternate,0,137,0,0,0,5,0
+onceballadlarge,3,ordinary,plain,plain,0,368,0,0,1,5,0
+onceballadlarge,3,ordinary,plain,alternate,0,330,0,8,1,5,0
+onceballadlarge,3,ordinary,extra,plain,2,368,0,0,1,5,0
+onceballadlarge,3,ordinary,extra,alternate,0,309,0,0,1,5,0
+onceballadlarge,3,paired,plain,plain,0,391,8,8,1,5,0
+onceballadlarge,3,paired,plain,alternate,0,358,0,8,1,5,0
+onceballadlarge,3,paired,extra,plain,2,361,0,0,1,5,0
+onceballadlarge,3,paired,extra,alternate,1,369,0,0,1,5,0
 barebriefbase,3,ordinary,plain,plain,0,158,0,8,0,5,0
 barebriefbase,3,ordinary,plain,alternate,0,131,0,8,0,5,0
 barebriefbase,3,ordinary,extra,plain,0,144,0,8,0,5,0

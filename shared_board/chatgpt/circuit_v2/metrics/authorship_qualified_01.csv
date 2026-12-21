@@ -1,5 +1,12 @@
 actor,seed,course,passed,older_loss,accepted
+onceballadlarge,1,owner,0,25.0,0
+onceballadlarge,1,writer,0,16.666666666666668,0
 barebriefbase,1,owner,0,25.0,0
 barebriefbase,1,writer,0,16.666666666666668,0
 bareequalres,1,owner,0,25.0,0
 bareequalres,1,writer,0,20.833333333333332,0
+onceballadlarge,2,owner,0,22.65625,0
+barebriefbase,2,owner,0,20.833333333333332,0
+barebriefbase,2,writer,0,25.0,0
+bareequalres,2,owner,0,29.166666666666668,0
+bareequalres,2,writer,0,33.333333333333336,0

@@ -2,3 +2,12 @@ actor,seed,arm,qualifies,joint_cross,joint_toward,joint_away,confidence_cross,co
 onceballadlarge,1,original,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,1,scramble,0,0,0,0,6,6,0,0,0,0
 onceballadlarge,1,lexical,0,0,0,0,6,6,0,1,0,1
+barebriefbase,1,original,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,scramble,0,0,0,0,2,2,0,2,0,2
+barebriefbase,1,lexical,0,0,0,0,6,6,0,1,0,1
+bareequalres,1,original,0,0,0,0,0,0,0,0,0,0
+bareequalres,1,scramble,0,0,0,0,9,9,0,3,0,3
+bareequalres,1,lexical,0,0,0,0,8,8,0,1,0,1
+onceballadlarge,2,original,0,0,0,0,4,4,0,0,0,0
+onceballadlarge,2,scramble,0,0,0,0,3,3,0,0,0,0
+onceballadlarge,2,lexical,0,0,0,0,4,4,0,0,0,0

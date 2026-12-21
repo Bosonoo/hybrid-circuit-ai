@@ -21,3 +21,15 @@ python -I -B sightline_scores.py
 ```
 
 Repeat `all` and `restart` for `onceballadlarge`, `barebriefbase` and `bareequalres` seeds 1–3. The labelled pilot is the first pair, also included in the full run. Check all saved movements, typed results and states before comparing. The first large pilot had 22 routes and 14,603 ticks including controls sharing prefixes. Movement and text archives were byte-identical to INKWELLR. That pair had zero marker losses. It is an identity check, with no evidence for recovery.
+
+## Large circuit, first fit
+
+The same three lost label starts recovered. On 24 starts, 16 complete visits became 18, two improved and none lost. That remains 16 to 18 on omitting the two implementation pilot cases. Read successes changed from 18 to 20, successful written continuations from 16 to 18. There was no contact on stale evidence. The passage gain missed the target of four. It is possible to recover a physical route without improving the answer. The pilot cases are included throughout unless explicitly marked. Fresh replay is recorded separately.
+
+## Second 52M actor
+
+The second 52M fit went from 13 to 18 complete starts out of 24. Five attempts recovered and no completion was lost. Two additional wrong destinations rule out a pass. Both came from the same introductory request in case 6, one for each draw. Both had already selected the reply field before either hand moved. After preserving light the hand reached that field. The expected writing destination is a convention even for the prompt that asks only for a name. Retain both mistakes and test explicit directions in [LETTERBOX](LETTERBOX.md).
+
+## When a better landing makes the outcome worse
+
+[LETTERBOX](LETTERBOX.md) replays the chosen destination before the hand moves and checks pairs with opposite instructions. [LETTERBOXR](LETTERBOXR.md) changes only that destination contact and its practice. The existing motor results stand.

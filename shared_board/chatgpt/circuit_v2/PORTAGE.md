@@ -33,3 +33,15 @@ From this folder use an empty private destination for new outputs with the verif
 Use the reporting data root from `report.py` for the last command. See `portage_cases.py` and `portage_data.py` for the curriculum, `portage_play.py` for unassisted scoring, `portage_scores.py` for score receipts, and the corresponding `metrics/portage_*` tables as they arrive. Raw answer text, practice streams and checkpoints stay private.
 
 The first frozen 52M parent already had 408/512 single-word answers on the main panel. That makes the registered prediction of a 30-point format gain impossible. It scored 0/512 on correctness. Keep form, world state and language retention separate.
+
+## After 18 event replays
+
+The two courses reached update 1,024 for each of the three families and three seeds. [CASEMAP](CASEMAP.md) and [MAPFOLD](MAPFOLD.md) separate the causes. All 18 have matching replay receipts for the selected branches. The following counts are individual answers out of 512 on the plain telling and question, followed by the number of 64 histories with all eight answers correct. An all-eight result covers one exact wording.
+
+| Family | Ordinary seeds 1 / 2 / 3 | Ordinary all eight | Paired seeds 1 / 2 / 3 | Paired all eight |
+|---|---|---|---|---|
+| Small | 238 / 256 / 158 | 0 / 0 / 0 | 204 / 280 / 254 | 0 / 0 / 0 |
+| GRU | 194 / 168 / 106 | 0 / 0 / 0 | 72 / 124 / 135 | 0 / 0 / 0 |
+| Large | 281 / 373 / 368 | 0 / 4 / 0 | 276 / 327 / 391 | 0 / 0 / 0 |
+
+The paired advantage missed the five-point requirement on at least one fit in every family. Across four forms per fit the 576 repeated transport groups all failed. This answers a different question from how well the writer held its old skills. Individual retention scores and projection checks remain separate.

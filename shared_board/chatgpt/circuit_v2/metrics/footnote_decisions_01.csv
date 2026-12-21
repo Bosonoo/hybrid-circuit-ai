@@ -19,8 +19,12 @@ bareequalres,1,0,length,0,0,0,0,0,0,0,0
 bareequalres,1,1,five,0,0,0,0,0,1,0,0
 bareequalres,1,1,held,1,1,0,1,0,1,0,0
 bareequalres,1,1,length,1,1,0,1,0,1,0,0
+bareequalres,2,0,five,0,0,0,0,0,0,0,0
 bareequalres,2,0,held,2,2,0,2,0,0,0,0
 bareequalres,2,0,length,0,0,0,0,0,0,0,0
+bareequalres,2,1,five,0,0,0,0,0,1,0,0
+bareequalres,2,1,held,1,1,0,1,0,0,0,0
+bareequalres,2,1,length,0,0,0,0,0,0,0,0
 bareequalres,3,0,held,11,11,0,11,0,1,0,0
 bareequalres,3,0,length,0,0,0,0,0,1,0,0
 onceballadlarge,1,0,five,0,0,0,0,0,0,0,0

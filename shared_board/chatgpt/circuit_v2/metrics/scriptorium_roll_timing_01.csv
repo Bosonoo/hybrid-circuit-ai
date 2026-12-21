@@ -1,0 +1,13 @@
+actor,seed,engine,part,entry,early,open,gain,late_gate,ready,complete
+onceballadlarge,1,graph,carry,0,13,9,4,1,0,0
+onceballadlarge,1,graph,fresh,1,11,15,-4,0,0,0
+onceballadlarge,1,graph,return,0,15,18,-3,0,0,0
+onceballadlarge,1,graph,single,1,12,7,5,1,0,0
+barebriefbase,1,graph,carry,0,0,2,-2,0,0,0
+barebriefbase,1,graph,fresh,0,3,2,1,0,0,0
+barebriefbase,1,graph,return,0,0,1,-1,0,0,0
+barebriefbase,1,graph,single,0,2,0,2,0,0,0
+bareequalres,1,graph,carry,0,0,0,0,0,0,0
+bareequalres,1,graph,fresh,0,0,0,0,0,0,0
+bareequalres,1,graph,return,0,1,0,1,0,0,0
+bareequalres,1,graph,single,0,0,0,0,0,0,0

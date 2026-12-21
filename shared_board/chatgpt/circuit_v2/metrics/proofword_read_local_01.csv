@@ -1,0 +1,6 @@
+actor,seed,arm,panel,looks,strict,broken,word,harm,name_delta,item_delta,replay,constant,passed,long
+onceballadlarge,1,expected,carry,5,1,3,4,0,1,0,1,0,0,0
+onceballadlarge,1,expected,fresh,12,0,1,1,0,1,-2,1,0,0,0
+onceballadlarge,1,shuffled,carry,5,1,3,4,0,1,0,1,0,0,0
+onceballadlarge,1,attempt,carry,4,0,3,4,0,1,0,1,0,0,0
+onceballadlarge,1,attempt,fresh,12,0,1,1,0,1,-2,1,0,0,0

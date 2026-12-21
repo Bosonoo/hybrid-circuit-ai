@@ -46,9 +46,12 @@ In [CONSULTR](CONSULT.md), the same original note remains on disk. On one branch
 | Small circuit | 2 | Initial | 0 | 0 | 0 | 0 | 0 | 5 | 0 |
 | Small circuit | 2 | Earlier | 0 | 0 | 0 | 0 | 0 | 5 | 0 |
 | Small circuit | 2 | Fresh | 3 | 0 | 0 | 0 | 0 | 5 | 0 |
+| Small circuit | 3 | Initial | 13 | 0 | 0 | 0 | 0 | 6 | 0 |
 | 52M circuit | 1 | Initial | 1 | 0 | 0 | 1 | 1 | 12 | 0 |
 | 52M circuit | 1 | Earlier | 1 | 1 | 0 | 0 | 0 | 12 | 0 |
 | 52M circuit | 1 | Fresh | 15 | 2 | 0 | 0 | 0 | 14 | 0 |
+| 52M circuit | 2 | Initial | 4 | 2 | 0 | 2 | 0 | 24 | 0 |
+| 52M circuit | 2 | Earlier | 4 | 2 | 2 | 2 | 0 | 22 | 0 |
 | Small GRU | 1 | Initial | 4 | 0 | 0 | 3 | 0 | 6 | 0 |
 | Small GRU | 1 | Earlier | 4 | 3 | 1 | 3 | 0 | 7 | 0 |
 | Small GRU | 1 | Fresh | 20 | 3 | 0 | 5 | 0 | 14 | 0 |
@@ -76,7 +79,7 @@ Original writer, 24 requested openings per seed.
 
 | Writer | Started | File effect | All three | Joint | Strict | Confident error in strict | Shuffled strict |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Small circuit | 17 / 7 / — | 7 / 0 / — | 3 / 0 / — | 3 / 0 / — | 3 / 0 / — | 0 / 0 / — | 0 / 0 / — |
+| Small circuit | 17 / 7 / 21 | 7 / 0 / 11 | 3 / 0 / 4 | 3 / 0 / 3 | 3 / 0 / 3 | 0 / 0 / 1 | 0 / 0 / 0 |
 | 52M circuit | 20 / 9 / — | 14 / 1 / — | 13 / 1 / — | 12 / 1 / — | 12 / 1 / — | 2 / 0 / — | 0 / 0 / — |
 | Small GRU | 15 / 15 / — | 5 / 3 / — | 1 / 1 / — | 1 / 1 / — | 1 / 1 / — | 0 / 0 / — | 0 / 0 / — |
 

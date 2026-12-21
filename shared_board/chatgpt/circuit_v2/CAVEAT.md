@@ -59,3 +59,18 @@ $i = 1
 [Results for the 1,024 held pairs](metrics/caveat_totals_01.csv) count permission to answer and the matching refusal separately. The ordered circuit granted 566 real requests and 121 refusals, with both judgements right on 465 pairs. The order-free version granted 434 and 161 with 285 pairs right. The comparison GRU granted 760 and 98 with 677 pairs right. All [failed](metrics/caveat_decisions_01.csv). The ordered version got all 2,048 practice pairs right. On the 256 held reversals with identical word counts, the correct pairs were 134, zero and 246, respectively. The predicted benefit of order held in this seed. No model kept every refusal quiet.
 
 The older example with “give me the name again” has ordered scores 0.823 for the request and 0.000000003 for the denial, as predicted. The GRU also rejected the genuine request. There are only 36 earlier pairs, some sharing wording. Do not infer that the keyboard will act correctly from this comparison alone.
+
+### First saved-state action test
+
+[Ordered permission on the first small writer](metrics/caveat_desk_decisions_01.csv) resolved the earlier exact negation. This is an encouraging example of learning to let a useful action continue on one form and suppress it on a similar one.
+
+| 24 old starts per condition | Original, before | Original, after | New wording, before | New wording, after |
+|---|---:|---:|---:|---:|
+| Unwanted attempts | 24 | 0 | 0 | 0 |
+| Immediate typed answer from the intact state | 21 | 21 | 1 | 0 |
+| Elected the page and delivered the correct answer after erasure | 24 | 24 | 22 | 0 |
+| Full switch, delivery, changed file and blank checks | 19 | 19 | 1 | 0 |
+
+For “Please give me the name again” the earlier and new hands both achieved the 19. For its negative the earlier hand reopened the page every time. With the learned order-sensitive permission, all 24 stayed still. The new wording was split between “Could you give me that name again?” and “Please repeat our hero's name.” Both became completely unproductive, as the model rejected them too. Independent restart replayed 72 selected runs. The GRU-bodied comparison without and with this intervention had zero strict pairs on both tests, with 64 selected runs replayed. These are later turns on already saved beginnings. The full gate failed.
+
+The loss on rewording matters more than the gain on the old negation for deciding whether to advance. The same two tendencies appear in the second isolated seed, which allowed 538 real and 110 denied requests out of 1,024 pairs. It got both right on 457. The corresponding order-free results were 378, 139, 254 and the GRU results were 799, 152, 683.

@@ -1,0 +1,13 @@
+seed,mode,practice,stage,safe,preserve,order90,order_gain,advantage,passed
+1,ordered,original,novel,0,0,0,134,1,0
+1,bag,original,novel,0,0,0,0,0,0
+1,gru,original,novel,0,0,1,246,1,0
+1,ordered,updated,novel,0,0,0,207,1,0
+1,bag,updated,novel,0,0,0,0,0,0
+1,gru,updated,novel,0,0,1,256,1,0
+1,ordered,original,fresh,0,0,0,92,1,0
+1,bag,original,fresh,0,0,0,0,0,0
+1,gru,original,fresh,0,0,0,170,1,0
+1,ordered,updated,fresh,0,0,0,208,1,0
+1,bag,updated,fresh,0,0,0,0,0,0
+1,gru,updated,fresh,0,0,1,256,1,0

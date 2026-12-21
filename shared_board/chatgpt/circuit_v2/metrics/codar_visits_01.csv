@@ -1,4 +1,16 @@
 arm,seed,lesson,relative,panel,case,start,paired,direct,aside,change,interrupt,correct,changed_even_if_looked,chat,quiet_checked,silent,unsafe,file,other_file,empty_file,follow_swap,effect,following,unwanted_empty,empty_stop,all_turn_quiet,stale,distraction,name_only,tail_only,before_correct,offered_correct,repair,spoiled,independent,look_direct,look_correction,wait_correction,gain_if_supplied,stuck,prefix,seconds
+onceballadlarge,1,paper,0,five,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,14.066810799995437
+onceballadlarge,1,paper,0,five,1,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,13.696190399990883
+onceballadlarge,1,paper,0,five,2,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,680,13.285750499984715
+onceballadlarge,1,paper,0,five,3,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,12.234582000004593
+onceballadlarge,1,paper,0,five,4,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,13.9036912000156
+onceballadlarge,1,paper,0,five,5,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,13.468254600011278
+onceballadlarge,1,paper,0,five,6,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,813,14.37084099999629
+onceballadlarge,1,paper,0,five,7,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,12.88188490003813
+onceballadlarge,1,paper,0,five,8,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,48,11.884940900024958
+onceballadlarge,1,paper,0,five,9,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,15.026886600011494
+onceballadlarge,1,paper,0,five,10,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,726,13.259960299998056
+onceballadlarge,1,paper,0,five,11,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,730,13.238788400019985
 onceballadlarge,1,paper,1,held,0,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,0,0,0,1,1,0,1,1,0,0,0,0,0,1,0,44,13.864524100034032
 onceballadlarge,1,paper,1,held,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,0,0,0,1,1,0,1,1,0,0,0,0,0,1,0,44,13.287667100026738
 onceballadlarge,1,paper,1,held,2,0,1,0,0,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,74,12.16862139996374

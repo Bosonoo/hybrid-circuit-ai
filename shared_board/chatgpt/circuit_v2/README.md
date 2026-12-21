@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Learning whether a page will help](PARCHMENT.md) · [Mouse and key test](PARCHMENTDESK.md) · [Same words, different need](SAMEPAGE.md) · [Seeing the opening of a long draft](FOLDBACK.md) · [Understanding a refusal](CAVEATR.md)
+
 [Can it choose to reread a sentence it invented?](TWINS.md) · [When the same memory gets weaker](FAINTINK.md) · [What survives between sentences?](OWNVOICE.md) · [The first spelling in the manuscript](UNDERPRINT.md)
 
 [When the writer changes a name](CARBON.md) · [Which draft contains the error?](SIDENOTE.md) · [Last pages and later answers](CLOSINGS.md) · [Which answers could still be right?](DOORS.md) · [Deciding when to speak and where to look](INVITER.md)

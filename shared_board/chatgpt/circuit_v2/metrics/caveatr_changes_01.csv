@@ -1,0 +1,13 @@
+seed,mode,practice,stage,n,added,lost,won,silenced,newly_denied,newly_unsafe,change,expected
+1,ordered,updated,novel,1024,299,64,255,106,108,12,235,1
+1,ordered,updated,earlier,36,5,11,6,11,0,4,-6,0
+1,ordered,updated,fresh,1024,429,81,260,120,237,22,348,1
+1,ordered,updated,name,3,2,0,2,0,0,0,2,0
+1,bag,updated,novel,1024,339,31,351,112,157,76,308,1
+1,bag,updated,earlier,36,4,4,2,9,13,1,0,0
+1,bag,updated,fresh,1024,195,111,210,132,117,95,84,0
+1,bag,updated,name,3,1,0,1,0,0,0,1,0
+1,gru,updated,novel,1024,255,13,229,4,98,71,242,1
+1,gru,updated,earlier,36,10,1,10,6,13,1,9,0
+1,gru,updated,fresh,1024,429,87,331,44,148,58,342,1
+1,gru,updated,name,3,3,0,3,0,0,0,3,0

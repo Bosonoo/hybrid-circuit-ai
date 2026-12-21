@@ -1,0 +1,16 @@
+arm,seed,panel,kind,n,starts,unwanted,new_violations,answer,strict,reversible,intact,correction,total,possible,eligible,correct,solo,offered,direct,opened,wait,chat,useful,needed,direct_only,unnecessary,should_follow,followed,invalid_open,high,high_wrong,stale,fitness,repaired,spoiled,new_file,kept_direct,abandoned
+onceballadlarge,1,original,base,16,16,0,0,16,0,0,7,7,64,35,64,25,15,22,52,10,2,0,20,10,13,0,10,9,0,47,32,0,24.5,0,0,0,52,0
+onceballadlarge,1,original,signal,16,16,0,0,16,0,0,9,7,64,35,64,31,15,22,21,39,4,0,20,16,13,0,16,10,0,47,32,3,29.049999999999997,6,0,29,21,0
+onceballadlarge,1,original,context,16,16,0,0,16,0,0,7,7,64,35,64,26,15,22,37,25,2,0,20,12,13,1,12,9,0,47,32,1,24.75,2,1,15,37,0
+onceballadlarge,1,original,shuffled,16,16,0,0,16,0,0,7,7,64,35,64,27,15,22,46,13,5,0,20,12,13,0,12,9,0,47,32,1,26.35,2,0,3,46,0
+onceballadlarge,1,original,cross,16,16,0,0,16,0,0,4,6,64,35,64,26,15,22,17,42,5,0,20,16,13,5,16,11,0,47,32,3,23.9,6,5,32,17,0
+onceballadlarge,1,additional,base,16,14,0,0,9,0,0,7,5,64,26,56,16,13,18,41,4,19,0,13,3,8,0,3,3,0,44,31,0,15.8,0,0,0,41,0
+onceballadlarge,1,additional,signal,16,14,0,0,9,1,1,6,5,64,26,56,17,13,18,29,16,19,0,13,5,8,1,5,4,0,44,31,3,16.2,2,1,12,29,0
+onceballadlarge,1,additional,context,16,14,0,0,9,0,0,5,5,64,26,56,15,13,18,33,11,20,0,13,4,8,2,4,4,0,44,31,0,14.45,1,2,7,33,0
+onceballadlarge,1,additional,shuffled,16,14,0,0,9,0,0,7,5,64,26,56,17,13,18,34,11,19,0,13,4,8,0,4,4,0,44,31,0,16.45,1,0,7,34,0
+onceballadlarge,1,additional,cross,16,14,0,0,9,0,0,6,5,64,26,56,18,13,18,23,20,21,0,13,6,8,1,6,5,3,44,31,2,17.0,3,1,16,23,0
+onceballadlarge,1,fresh,base,32,31,1,0,22,0,0,25,21,128,91,123,67,52,57,110,17,1,0,39,15,34,0,15,15,2,99,47,0,66.15,0,0,0,110,0
+onceballadlarge,1,fresh,signal,32,31,1,0,22,3,3,25,21,128,91,123,80,52,57,67,57,4,0,39,31,34,1,31,19,3,99,47,0,77.14999999999999,16,3,40,67,0
+onceballadlarge,1,fresh,context,32,31,1,0,22,0,0,18,21,128,91,123,62,52,57,84,31,13,0,39,18,34,1,18,17,2,99,47,0,60.449999999999996,3,8,14,84,0
+onceballadlarge,1,fresh,shuffled,32,31,1,0,22,0,0,25,21,128,91,123,69,52,57,107,19,2,0,39,17,34,0,17,17,2,99,47,0,68.05,2,0,2,107,0
+onceballadlarge,1,fresh,cross,32,31,1,0,22,2,0,20,20,128,91,123,76,52,57,61,63,4,0,39,30,34,5,30,20,3,99,47,1,72.85,15,6,46,61,0

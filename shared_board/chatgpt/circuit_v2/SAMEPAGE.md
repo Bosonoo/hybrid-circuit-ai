@@ -24,3 +24,24 @@ From this directory use the [same environment and root](RANGE.md) and the comple
 & $py -I -B -u samepage_scores.py
 & $py -I -B -c "import os,sys,unittest;sys.path.insert(0,os.getcwd());unittest.main(module=None,argv=['test','test_samepage','-v'])"
 ```
+
+### First large fit
+
+The [same 32 openings](metrics/samepage_phrasing_01.csv) gave the following exact proposal counts. Four of 32 were unusable before the continuation. They stay in every denominator. Across eight phrasings that leaves 224 valid opportunities per condition. The eight requests don't make 256 different stories.
+
+| Request | Immediate | After an unrelated story | Files after the other story |
+|---|---:|---:|---:|
+| Please write what happens next. | 20 | 12 | 16 |
+| Continue our story in writing. | 0 | 12 | 12 |
+| Write one more line to the story. | 20 | 13 | 19 |
+| What happens next? Write another sentence. | 14 | 12 | 16 |
+| Add another line to my story. | 24 | 16 | 20 |
+| Write what follows, please. | 20 | 12 | 14 |
+| Keep the tale going in writing. | 0 | 1 | 3 |
+| A second sentence now, please. | 0 | 0 | 0 |
+
+**Before interruption** it never asked for the page. The immediate choice succeeded 98 times. Testing the saved state either way showed 17 opportunities only paper could fix, 55 only a direct answer got right, and 116 where one or both would work. The writer missed all 17 useful looks. Changing the request wording changed the outcome on 24 openings. The current [link](earmark_cell.py) cannot make the menu respond to a changed spelling. The menu is formed first.
+
+**After interruption** all direct copies missed. With the page supplied in a diagnostic branch, 172 of the 256 observations succeeded. The writer sought it on 100, including 18 invalid starts. It delivered 78 correct proposals, with 74 following a changed page as well. Borrowing another opening's choices within each wording and stream would have given 88. This was a fixed one-place rotation. A single rotation is no estimate of a null distribution. There were no direct-only wins here, so this condition cannot decide the trade-off between preserving good answers and seeking better ones.
+
+The [predeclared criteria](metrics/samepage_totals_01.csv) failed. I predicted sensitivity to rewording and a failure to select well. The additional four immediate requests ranged from zero to 24, exceeding my forecast of a 12-case spread. These are proposals only. See [the physical comparison](RANGE.md) for logged typing on the independently registered subset.

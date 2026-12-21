@@ -1,0 +1,13 @@
+arm,seed,phase,history,pair,eligible,long,f_distinct,follow_first,follow_name,preserve,strict
+onceballadlarge,1,fade,change,0,1,0,1,0,0,0,0
+onceballadlarge,1,fade,change,1,1,0,1,0,0,0,0
+onceballadlarge,1,fade,change,2,0,1,1,0,0,0,0
+onceballadlarge,1,fade,change,3,1,0,1,0,0,1,0
+onceballadlarge,1,fade,change,4,0,0,1,0,0,0,0
+onceballadlarge,1,fade,change,5,1,0,1,0,0,0,0
+onceballadlarge,1,fade,sham,0,1,0,1,0,0,0,0
+onceballadlarge,1,fade,sham,1,1,0,1,0,0,0,0
+onceballadlarge,1,fade,sham,2,0,1,1,0,0,0,0
+onceballadlarge,1,fade,sham,3,1,0,1,0,0,0,0
+onceballadlarge,1,fade,sham,4,0,0,1,0,0,0,0
+onceballadlarge,1,fade,sham,5,1,0,1,0,0,0,0

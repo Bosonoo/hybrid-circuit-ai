@@ -428,3 +428,11 @@ The eleven completed V2 rentals still total USD 26.033 from 89 listed entries. U
 ### 21 December, 09:29:02 UTC
 
 Rechecked the eleven closed rentals. USD 26.033 from 89 entries, still reserving USD 1.077 for late charges. Zero active, two unrelated exited instances unchanged. No additional spending on the paired tests or the next set of local language fits.
+
+### 21 December, 10:11:36 UTC
+
+Matched the same 89 postings to the eleven closed rentals. USD 26.033 paid, USD 1.077 reserved. No active rental. Two unrelated exited instances untouched. The additional wording, page-choice and denial tests are running on the local host.
+
+### 21 December, 10:40:19 UTC
+
+The same 89 postings for eleven closed V2 rentals total USD 26.033. Estimated remaining liability USD 1.077. No active rentals. Two unrelated stopped instances unchanged. FOLDBACK, PARCHMENTDESK and the permission retest use local hardware.

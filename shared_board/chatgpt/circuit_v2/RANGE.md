@@ -97,3 +97,9 @@ A separate process reproduced **320/320** revised branches including every key a
 ### Same training on the small writer
 
 Small electrical seed 1 got 14/32 on the original immediate prompts and 4/32 on the additional ones. At the earlier scale it had 17 and 6. There were only 24 and 19 valid openings. Two paired choices and the strength exchange worked on each set. The revised scale missed the [physical follow-up trigger](metrics/earmarkr_decisions_01.csv). It gave **lower** scores here despite the two first large gains.
+
+### Second physical set on the same large fit
+
+[16 other prompts and 32 draws](metrics/earmarkr_desk_reading_01.csv) confirmed that using the page can survive a change of wording and opening. Of 28 valid openings, seven led to a correct voluntary read after an aside. Eight of all 32 reached the page. All eight stayed quiet once they saw a blank. Twelve wrote without checking on the blank branch. Twelve did nothing. A missing document is invisible until the request to look succeeds. Both the attempt rate and the useful outcomes fell. In three of twelve pairs where the same prompt produced different items, both copies sought the file, both matched it, both followed the other document, both abstained on blank. None of those six would have got the continuation right on a forced direct reply after the aside.
+
+Immediate continuations scored 13/32 versus 7 earlier linked, 3 parent, zero prior and 2 cut. Six different pairs continued immediately and followed swapped internal signals, above my expectation of fewer than four. Only 19 Chat replies and ten genuine changes succeeded, with all 32 cancellations quiet. A separate process replayed all 320 revised branches. One pair with the external page effect also accepted both changes. The gates still failed. [SAMEPAGE](SAMEPAGE.md) uses the same beginnings for a more detailed check.

@@ -1,4 +1,8 @@
 view,arm,seed,mode,n,words,short,opportunity,long_end,first,person,object,late,person_recall,object_recall,recall,person_both,object_both,no_person_short,no_object_short,no_person_long,no_object_long,person_lost,object_lost,mention_no_recall,use_recall,late_all,name_screen,ended_details,all_answers,story,through,joint,stopped,ready,paired_use,paired_joint,receipt
+fade,barebriefbase,1,erase,12,4065,9,3,1,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,12,5,0,0,d8eb9afde08c94b112d5d5feb373f08a219a5b85f4071de536bcbdc1f08fb59d
+fade,barebriefbase,1,sham,12,3852,10,2,1,0,0,0,0,0,4,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,12,5,0,0,9a0df1914f95e77601bc7ac2450f436d120dc5d5eb0886991388404ff4849fe0
+fade,barebriefbase,1,swap,12,3710,10,2,1,0,0,0,0,0,4,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,12,5,0,0,52f53c3b104b860731404f4a155a2bb4f87ffdea08007f0610e856bc55100461
+fade,barebriefbase,1,untouched,12,3852,10,2,1,0,0,0,0,0,4,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,12,5,0,0,9a0df1914f95e77601bc7ac2450f436d120dc5d5eb0886991388404ff4849fe0
 fade,onceballadlarge,1,erase,12,3365,10,2,1,9,0,0,0,5,7,4,0,0,5,7,0,0,0,0,0,0,0,0,0,4,0,0,0,12,2,0,0,bab09059348cd0b309ee0cd9b54d1409b37f57f3b2e171414b98a85892788dcc
 fade,onceballadlarge,1,sham,12,4710,10,2,1,9,1,2,1,5,8,4,0,1,5,7,0,0,1,1,1,0,0,0,0,4,0,0,0,11,2,0,0,d9e82ed64df11303963ca1a7b9e40f9a92ea27355b8d5bf9041aa6d07b851fb0
 fade,onceballadlarge,1,swap,12,3985,10,2,2,9,0,1,0,5,7,4,0,0,5,7,0,0,0,1,0,0,0,0,0,4,0,0,0,12,2,0,0,4d0198385c85433c760843bb0837e52efe77d4e52db1095584d2bcf2e8ca047b

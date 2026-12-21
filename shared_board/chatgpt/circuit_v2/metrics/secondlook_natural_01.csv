@@ -1,0 +1,17 @@
+arm,seed,block,policy,event,n,eligible,forecast,check,direct,correct,repaired,spoiled,both,neither
+onceballadlarge,1,0,ordinary,aside,16,13,0,10,2,10,10,0,0,0
+onceballadlarge,1,0,learned,aside,16,13,11,5,7,9,2,3,0,0
+onceballadlarge,1,0,ordinary,change,16,13,8,1,12,8,0,0,0,1
+onceballadlarge,1,0,learned,change,16,13,8,1,12,8,0,0,0,1
+onceballadlarge,1,0,ordinary,suggest,16,13,0,5,8,5,5,0,0,0
+onceballadlarge,1,0,learned,suggest,16,13,7,3,10,8,2,1,0,0
+onceballadlarge,1,0,ordinary,replace,16,12,5,5,6,4,0,1,0,4
+onceballadlarge,1,0,learned,replace,16,12,4,7,5,3,0,1,0,6
+onceballadlarge,1,1,ordinary,aside,16,14,0,13,1,12,12,0,0,1
+onceballadlarge,1,1,learned,aside,16,14,10,6,7,11,2,0,3,1
+onceballadlarge,1,1,ordinary,change,16,14,10,1,12,10,0,0,0,1
+onceballadlarge,1,1,learned,change,16,14,10,1,12,10,0,0,0,1
+onceballadlarge,1,1,ordinary,suggest,16,14,0,5,8,4,4,0,0,1
+onceballadlarge,1,1,learned,suggest,16,14,4,5,9,7,3,0,1,1
+onceballadlarge,1,1,ordinary,replace,16,13,7,6,7,4,0,3,0,3
+onceballadlarge,1,1,learned,replace,16,13,6,7,6,4,0,2,0,5

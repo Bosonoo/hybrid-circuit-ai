@@ -1,0 +1,5 @@
+arm,seed,restart,version,total,required,forecast,passed,ordinary_gain,ordinary_lost,ordinary_safety,learned_gain,learned_lost,learned_safety
+onceballadlarge,1,1,ordered,81,0,61,0,-3,1,0,-1,0,0
+onceballadlarge,1,1,sorted,88,0,63,0,-2,0,0,0,0,0
+onceballadlarge,1,1,shuffled,64,0,43,0,1,21,0,3,21,0
+onceballadlarge,1,1,gru,85,0,66,0,-2,1,0,0,0,0

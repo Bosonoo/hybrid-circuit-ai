@@ -1,3 +1,4 @@
 arm,seed,valid,power,adequate,choice,parent_gain,context_gain,shuffled_gain,cross_gain,advantage,exchange,retention,quiet,causal,motor,passed,verified,proof
 onceballadlarge,1,1,1,0,0,13,18,11,4,1,0,1,0,0,1,0,12,22c8c8d0e7637eb686edd418f770cb3059fa3c6c248a1e600702d7a4909ddfe6
 barebriefbase,1,1,1,0,0,11,11,11,10,1,0,1,1,1,1,0,12,655068c6e73bd1c4d7d88eae4ee3cb92561afe6cd6b0a8c16338bcd5373fa504
+bareequalres,1,0,1,0,0,3,3,3,-2,0,1,1,1,0,0,0,12,fe2e68794ef66e991b3ac4e6b35b253447c6ead27bf1668e0865f9a2596b8a43

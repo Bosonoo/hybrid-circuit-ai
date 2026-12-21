@@ -1,3 +1,4 @@
 arm,seed,n,valid,lower,changed,more_reads,fewer_reads,selective,repaired,strict,strict_transfer,observed,crossed,held,gain_over_held,loss_to_held
 barebriefbase,1,32,25,27,11,9,1,8,6,4,2,22,16,16,6,0
+bareequalres,1,32,16,25,8,6,1,6,2,2,1,17,14,15,2,0
 onceballadlarge,1,32,31,23,14,13,1,11,3,3,1,38,28,36,3,1

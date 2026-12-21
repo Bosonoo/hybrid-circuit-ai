@@ -1,7 +1,13 @@
 arm,seed,variant,earlier,fresh,passed,prediction
+onceballadlarge,1,prior,3,5,0,0
+onceballadlarge,1,active,3,5,0,0
+onceballadlarge,1,mixed,3,5,0,0
 barebriefbase,1,prior,14,16,0,1
 barebriefbase,1,active,14,16,0,1
 barebriefbase,1,mixed,14,16,0,1
+barebriefbase,2,prior,4,6,0,0
+barebriefbase,2,active,4,6,0,0
+barebriefbase,2,mixed,4,6,0,0
 bareequalres,1,prior,5,5,0,0
 bareequalres,1,active,5,5,0,0
 bareequalres,1,mixed,5,5,0,0

@@ -15,8 +15,12 @@ bareequalres,1,original,change,12,0,12,2,1,0,1,0,0,9
 bareequalres,1,original,sham,12,0,12,2,1,0,1,0,0,9
 bareequalres,1,fade,change,12,0,12,2,2,0,0,0,0,9
 bareequalres,1,fade,sham,12,0,12,3,3,0,0,0,0,9
+bareequalres,1,steady,change,12,0,12,0,0,0,0,0,0,9
+bareequalres,1,steady,sham,12,0,12,0,0,0,0,0,0,9
 onceballadlarge,2,original,change,12,4,8,2,2,0,0,0,0,6
 onceballadlarge,2,original,sham,12,4,8,2,2,0,0,0,0,6
+onceballadlarge,2,steady,change,12,2,10,3,3,0,0,0,0,7
+onceballadlarge,2,steady,sham,12,3,9,3,3,0,0,0,0,7
 barebriefbase,2,original,change,12,0,12,6,6,0,0,0,0,11
 barebriefbase,2,original,sham,12,0,12,7,7,0,0,0,0,11
 bareequalres,2,original,change,12,0,12,3,3,0,0,0,0,11

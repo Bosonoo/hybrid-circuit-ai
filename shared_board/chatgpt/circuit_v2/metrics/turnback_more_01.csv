@@ -1,0 +1,5 @@
+arm,seed,policy,version,eligible,first,full,blank,over_swapped,passed
+onceballadlarge,1,ordered,real,4,2,0,0,0,0
+onceballadlarge,1,sorted,real,4,2,0,0,0,0
+onceballadlarge,1,shuffled,real,4,2,0,0,0,0
+onceballadlarge,1,gru,real,4,2,0,0,0,0

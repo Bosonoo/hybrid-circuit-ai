@@ -1,0 +1,5 @@
+arm,seed,policy,own_update,own_requested,own_opening_a,own_opening_b,own_visible_a,own_visible_b,other_update,other_requested,other_opening_a,other_opening_b,other_visible_a,other_visible_b,extra,weakest,contact,useful,always_wrong_source,owner_used,printed_pairs,first_pairs,lost,strict,sentence,receipt
+onceballadlarge,1,ordered,21,10,22,0,10,0,21,10,0,22,0,10,21,36,1,1,24,0,2,5,0,0,0,10a865922304c011bb45413e458c34822237b82e1548e45474e6f2d1fde2d567
+onceballadlarge,1,sorted,21,12,22,0,10,0,21,6,0,22,2,10,21,36,1,1,24,24,2,5,0,0,0,16d28c8a5707f9a3f69b42a16b442ae0a6c74a983e4b88ad27b498116901d815
+onceballadlarge,1,shuffled,21,12,6,0,12,0,21,10,3,0,8,0,21,0,0,0,24,24,0,0,0,0,0,0a6ec4d5e3cb9df6324b1f86d9f0bbbce81a35a52d43f8fa108627ea1d5a339f
+onceballadlarge,1,gru,21,10,22,0,10,0,21,10,0,22,0,10,21,24,0,1,24,0,2,5,0,0,0,cf616b893ea8c0a765d41f8b1ceadf987720c750d9964e6184a13b9ecba8c3cf

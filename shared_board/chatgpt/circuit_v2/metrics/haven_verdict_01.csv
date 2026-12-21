@@ -1,0 +1,9 @@
+seed,arm,block,policy,exact,gain,over_shuffled,from_always,lost_checks,early_extra,net,weakest,minimum,old,suggestions,hazard,blank,n,complete,mechanism,broad
+1,onceballadlarge,0,ordinary,0,0,-4,11,0,0,0,0,4,6,5,3,0,16,0,0,0
+1,onceballadlarge,0,always,11,11,7,0,25,0,-11,-8,0,16,0,3,0,16,0,0,0
+1,onceballadlarge,0,learned,11,11,7,0,2,0,1,-1,3,7,3,3,0,16,0,0,0
+1,onceballadlarge,0,shuffled,4,4,0,7,6,0,-5,-3,4,7,3,3,0,16,0,0,0
+1,onceballadlarge,1,ordinary,0,0,-4,10,0,0,0,0,4,5,2,4,0,16,1,0,0
+1,onceballadlarge,1,always,10,10,6,0,31,0,-8,-10,0,22,0,4,0,16,0,0,0
+1,onceballadlarge,1,learned,10,10,6,0,1,0,2,-1,4,8,1,4,0,16,2,0,0
+1,onceballadlarge,1,shuffled,4,4,0,6,4,0,0,-2,4,8,1,4,0,16,2,0,0

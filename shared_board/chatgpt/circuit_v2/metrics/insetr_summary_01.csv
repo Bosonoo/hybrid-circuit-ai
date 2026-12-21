@@ -79,3 +79,13 @@ barebriefbase,3,mixed,earlier,57,64,52,64,53,57,64,0
 barebriefbase,3,mixed,later,22,64,12,64,26,14,64,0
 barebriefbase,3,exchanged,earlier,0,64,0,0,0,0,64,0
 barebriefbase,3,exchanged,later,0,64,0,0,0,0,64,0
+bareequalres,3,old,earlier,34,64,3,48,22,17,64,0
+bareequalres,3,old,later,21,64,0,51,14,8,64,0
+bareequalres,3,queries,earlier,33,64,18,50,24,25,64,0
+bareequalres,3,queries,later,43,64,19,64,32,21,64,0
+bareequalres,3,stories,earlier,26,64,2,48,20,9,64,0
+bareequalres,3,stories,later,32,64,0,38,14,16,64,0
+bareequalres,3,mixed,earlier,37,64,33,64,41,35,64,0
+bareequalres,3,mixed,later,30,64,4,48,26,4,64,0
+bareequalres,3,exchanged,earlier,1,64,0,0,0,0,64,0
+bareequalres,3,exchanged,later,0,64,0,0,0,0,64,0

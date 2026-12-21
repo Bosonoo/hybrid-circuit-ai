@@ -55,3 +55,11 @@ onceballadlarge,3,fresh,1,parent,8,3,6,1,0,5,1,2,2,4,4,0,0
 onceballadlarge,3,fresh,1,held,8,7,6,2,3,13,3,0,0,8,0,0,0
 onceballadlarge,3,fresh,1,reset,8,7,6,2,3,9,2,0,0,8,0,0,0
 onceballadlarge,3,fresh,1,ablated,8,2,6,2,1,6,3,0,0,8,0,0,0
+barebriefbase,3,earlier,1,parent,16,5,13,2,0,10,2,0,0,4,4,0,0
+barebriefbase,3,earlier,1,held,16,7,15,3,4,14,3,0,0,12,0,0,0
+barebriefbase,3,earlier,1,reset,16,7,15,2,3,11,3,0,0,12,0,0,0
+barebriefbase,3,earlier,1,ablated,16,6,15,2,4,13,3,0,0,12,0,0,0
+barebriefbase,3,fresh,1,parent,8,4,6,1,0,8,1,4,0,2,2,0,0
+barebriefbase,3,fresh,1,held,8,4,7,3,3,7,4,0,0,4,2,0,0
+barebriefbase,3,fresh,1,reset,8,4,7,2,1,6,3,2,0,4,2,0,0
+barebriefbase,3,fresh,1,ablated,8,3,7,2,0,4,2,0,0,4,2,0,0

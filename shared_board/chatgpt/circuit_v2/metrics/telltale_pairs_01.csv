@@ -25,3 +25,13 @@ bareequalres,2,shuffled,changed,24,13,7,0,7,0,0,a21dc26da2f9d8c842ef65a8394caa15
 bareequalres,2,shuffled,direct,24,13,6,0,5,0,0,a21dc26da2f9d8c842ef65a8394caa159f5b6aadb9f5d366593ae7d25cb068b2
 onceballadlarge,3,paper,changed,24,15,13,0,12,0,1,11801eb475e942d9db1ff68674a220f7e70cfa960795d4fd800bafd44da491aa
 onceballadlarge,3,paper,direct,24,15,12,0,12,0,1,11801eb475e942d9db1ff68674a220f7e70cfa960795d4fd800bafd44da491aa
+onceballadlarge,3,shuffled,changed,24,19,12,0,12,0,1,1ccce825ac699e3ce10e2c604a3663beb6addf82d71c12a7f5cea74022ed24db
+onceballadlarge,3,shuffled,direct,24,19,12,0,12,0,1,1ccce825ac699e3ce10e2c604a3663beb6addf82d71c12a7f5cea74022ed24db
+barebriefbase,3,paper,changed,24,16,8,0,8,0,0,78f65b636c0285ad83c6140f18887b778279c36b15f3b5c0361b8a9df8c125c8
+barebriefbase,3,paper,direct,24,16,13,0,11,0,1,78f65b636c0285ad83c6140f18887b778279c36b15f3b5c0361b8a9df8c125c8
+barebriefbase,3,shuffled,changed,24,20,12,0,12,0,1,a6eb230ebc27c7c53e1c03f6afec2546e2e865ee953071a211f0cbdc6de4077e
+barebriefbase,3,shuffled,direct,24,20,20,0,18,0,1,a6eb230ebc27c7c53e1c03f6afec2546e2e865ee953071a211f0cbdc6de4077e
+bareequalres,3,paper,changed,24,24,17,0,17,0,1,30d984bfb7a433e372e5d989660cf6780505e471c6f347407c775690ff1cb53d
+bareequalres,3,paper,direct,24,24,24,0,24,0,1,30d984bfb7a433e372e5d989660cf6780505e471c6f347407c775690ff1cb53d
+bareequalres,3,shuffled,changed,24,23,21,0,21,0,1,e9818ec9ca8e10897891e509d73f07dd41a1c043a365e7e673aa429ae8698f7e
+bareequalres,3,shuffled,direct,24,23,21,0,21,0,1,e9818ec9ca8e10897891e509d73f07dd41a1c043a365e7e673aa429ae8698f7e

@@ -1,0 +1,5 @@
+arm,seed,policy,mode,version,eligible,first,name,joint,gain,over_swapped,spoiled,update_lost,user_lost,passed
+onceballadlarge,1,ordered,insulated,real,4,5,2,1,1,2,0,0,0,0
+onceballadlarge,1,sorted,insulated,real,4,5,2,0,1,2,0,0,0,0
+onceballadlarge,1,shuffled,insulated,real,4,0,0,0,2,0,0,0,0,0
+onceballadlarge,1,gru,insulated,real,4,5,2,1,1,2,0,0,0,0

@@ -448,3 +448,7 @@ The latest charge review still found 89 items attributable to the eleven release
 ### 21 December, 12:59:58 UTC
 
 The detailed charge report for 17–22 December returned 14 top-level records and no further page. Exactly eleven matched this project's eleven closed rental receipts. Their absolute charges total USD 26.033. The current grouped view has 44 child items, 43 nonzero. The older invoice listing independently agrees at USD 26.033 on 43 nonzero items. Grouping and period boundaries change the line count. I could not reproduce the earlier 89 lines from that view and did not add one report to another. Keep USD 1.077 provision for late charges, USD 27.110 including that provision. No rentals active, two unrelated exited resources untouched. QUARTET, VERB, PINMAP, REMIT and HAVEN use local hardware.
+
+### 21 December, 14:55:02 UTC
+
+The 14 grouped charge records for 17–22 December cover all eleven closed rentals. The eleven matches still total USD 26.033, including 43 nonzero items in 44 subentries. No further page. Zero active rentals and no V2 instance left on the list. Two unrelated exited resources stay untouched. Keep USD 1.077 for any additional charges, USD 27.110 including this provision. The desk replays, inspection experiments, SELFNAME checks and AUTOGRAPH training all use local hardware.

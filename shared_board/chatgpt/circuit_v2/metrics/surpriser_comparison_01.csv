@@ -41,3 +41,9 @@ onceballadlarge,3,earlier,1,parent,19,0,19,12,12
 onceballadlarge,3,fresh,1,reset,4,0,4,0,0
 onceballadlarge,3,fresh,1,ablated,7,0,7,0,0
 onceballadlarge,3,fresh,1,parent,8,0,8,2,2
+barebriefbase,3,earlier,1,reset,3,0,3,0,0
+barebriefbase,3,earlier,1,ablated,1,0,1,0,0
+barebriefbase,3,earlier,1,parent,4,0,4,0,0
+barebriefbase,3,fresh,1,reset,2,1,1,2,0
+barebriefbase,3,fresh,1,ablated,4,1,3,0,0
+barebriefbase,3,fresh,1,parent,0,1,-1,4,0

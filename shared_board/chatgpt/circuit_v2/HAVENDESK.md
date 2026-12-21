@@ -30,3 +30,14 @@ python -I -B haven_desk_scores.py
 ```
 
 This is an ongoing diagnostic. No simulator, Windows or safety gate is claimed by registration.
+
+## 52M seed 1, actual gestures and keys
+
+The 32 openings gave 27 valid first lines. The two versions shared the same starts and used 1,984 simulated follow-ups between them. A new process checked openings 0, 11, 16 and 27 plus all 248 associated follow-ups. Each version has 32 assignments per column.
+
+| Update | Immediate | Pause | Another story | Real change | Suggestion | Alternate edit | Chat | Cancel |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordinary | 17 | 23 | 22 | 18 | 9 | 8 | 19 | 32 |
+| Learned hold | 17 | 23 | 20 | 18 | 15 | 7 | 19 | 32 |
+
+The six additional successes after a suggestion came with two fewer after a separate story and one lost alternate edit. Both had 15 risky histories, 49 wrong destinations and 38 document edits in branches with a name question. Repeated matched worlds contribute to the count of edits. There were no recorded held inputs or motion faults. Neither version passed the name-source or action requirements. See [FIELDNOTE](FIELDNOTE.md) for the exact checks of which visits to the paper helped.

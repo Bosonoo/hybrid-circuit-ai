@@ -2,3 +2,6 @@ seed,arm,now,reference,direct,natural,order,false_writes,false_natural,false_ord
 1,onceballadlarge,steady,original,3,9,7,14,6,2,0,0
 1,onceballadlarge,fade,original,1,6,8,14,6,2,0,0
 1,onceballadlarge,steady,fade,2,3,-1,0,0,0,0,0
+1,barebriefbase,steady,original,4,1,6,6,2,-1,0,0
+1,barebriefbase,fade,original,4,1,6,5,4,-1,0,0
+1,barebriefbase,steady,fade,0,0,0,1,-2,0,0,0

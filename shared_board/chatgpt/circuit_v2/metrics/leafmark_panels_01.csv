@@ -15,10 +15,12 @@ balladlarge,2,orchard,draft,true,4,4,4,0,0,0,4,4,0,1,0,2,1,0,1,3,3,4,4,0,0,0,0,4
 balladlarge,2,orchard,draft,exchange,4,4,3,0,0,0,3,4,0,1,0,0,0,0,1,1,3,3,4,0,0,0,0,3,0,0,4,1
 balladlarge,2,orchard,transfer,true,12,12,12,5,1,1,12,12,0,0,2,1,1,2,0,11,0,12,12,5,12,12,0,12,5,5,11,1
 balladlarge,2,orchard,transfer,exchange,12,12,11,0,0,0,9,11,0,0,1,0,0,1,0,4,0,11,12,0,12,12,0,11,0,0,11,3
+balladlarge,3,spindle,draft,true,1,1,1,1,0,0,1,1,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,1,1,1,1,0
+balladlarge,3,spindle,draft,exchange,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,1,0
 balladlarge,3,orchard,draft,true,4,4,0,1,0,0,3,3,0,1,0,1,0,0,1,1,1,0,4,0,0,0,0,0,1,1,4,2
 balladlarge,3,orchard,draft,exchange,4,4,3,0,0,0,4,3,0,1,0,0,0,0,1,0,1,3,4,0,0,0,0,3,0,0,4,1
-balladlarge,3,orchard,transfer,true,6,6,0,1,0,0,6,6,1,0,0,1,0,0,0,5,0,0,6,0,6,6,0,0,2,1,6,2
-balladlarge,3,orchard,transfer,exchange,6,6,2,0,0,0,4,6,3,0,0,0,0,0,0,2,0,2,6,0,6,6,0,2,0,0,6,0
+balladlarge,3,orchard,transfer,true,12,12,0,5,0,0,12,12,1,0,0,2,1,0,0,10,0,0,12,0,12,12,0,0,5,4,10,2
+balladlarge,3,orchard,transfer,exchange,12,12,2,0,0,0,10,12,6,0,0,1,0,0,0,3,0,2,12,0,12,12,0,2,0,0,12,0
 briefbase,1,spindle,draft,true,4,3,3,3,0,0,3,3,0,0,0,0,0,0,0,3,2,4,4,3,0,0,0,4,2,2,3,0
 briefbase,1,spindle,draft,exchange,4,3,3,0,0,0,3,2,0,0,0,0,0,0,0,2,2,4,4,0,0,0,0,4,0,0,3,0
 briefbase,1,spindle,transfer,true,12,12,12,12,0,0,12,12,0,0,1,0,0,1,0,12,0,12,12,12,10,12,0,12,4,4,7,0
@@ -35,6 +37,10 @@ briefbase,2,orchard,draft,true,4,3,3,0,0,0,2,3,0,1,1,0,1,1,1,0,2,4,4,0,0,0,0,4,1
 briefbase,2,orchard,draft,exchange,4,3,3,0,0,0,3,3,0,1,0,0,0,0,1,0,2,4,4,0,0,0,0,4,0,0,3,0
 briefbase,2,orchard,transfer,true,12,12,12,1,0,0,12,12,0,0,0,5,0,0,0,7,0,12,12,1,0,0,0,12,4,4,3,0
 briefbase,2,orchard,transfer,exchange,12,12,3,0,0,0,11,12,9,0,1,2,0,1,0,1,0,3,12,0,0,0,0,3,0,0,5,0
+briefbase,3,orchard,draft,true,4,3,3,1,0,0,3,3,0,0,0,0,0,0,0,2,2,3,3,1,0,0,0,3,1,1,3,0
+briefbase,3,orchard,draft,exchange,4,3,3,0,0,0,2,2,0,0,0,0,0,0,0,1,2,3,3,0,0,0,0,3,0,0,3,0
+briefbase,3,orchard,transfer,true,12,12,0,6,0,0,12,12,12,0,2,0,0,2,0,12,0,0,12,0,0,0,0,0,6,6,8,0
+briefbase,3,orchard,transfer,exchange,12,12,0,0,0,0,12,12,12,0,0,0,0,0,0,0,0,0,12,0,12,12,0,0,0,0,6,0
 equalres,1,spindle,draft,true,4,4,4,0,0,0,3,4,0,0,1,0,0,1,0,1,2,4,4,0,0,0,0,4,1,1,3,0
 equalres,1,spindle,draft,exchange,4,4,4,0,0,0,2,2,0,0,0,0,0,0,0,1,2,4,4,0,0,0,0,4,0,0,4,0
 equalres,1,spindle,transfer,true,12,12,0,11,0,0,12,12,12,0,0,0,0,0,0,12,0,0,12,0,12,12,0,0,4,4,0,0
@@ -51,3 +57,7 @@ equalres,2,orchard,draft,true,4,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,2,0,
 equalres,2,orchard,draft,exchange,4,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,2,0,0,1,0
 equalres,2,orchard,transfer,true,12,12,12,4,0,0,12,12,0,0,1,0,0,1,0,9,0,12,12,4,0,0,0,12,3,3,0,0
 equalres,2,orchard,transfer,exchange,12,12,12,0,0,0,6,11,0,0,0,0,0,0,0,5,0,12,12,0,0,0,0,12,0,0,2,0
+equalres,3,orchard,draft,true,4,2,2,1,0,0,1,2,0,0,0,0,0,0,0,2,1,4,4,1,0,0,0,4,0,0,2,0
+equalres,3,orchard,draft,exchange,4,2,2,0,0,0,2,2,0,0,0,0,0,0,0,2,1,4,4,0,0,0,0,4,0,0,1,0
+equalres,3,orchard,transfer,true,12,12,12,12,0,0,12,12,0,0,1,0,0,1,0,12,0,12,12,12,12,12,0,12,3,3,6,0
+equalres,3,orchard,transfer,exchange,12,12,12,0,0,0,6,12,0,0,0,0,0,0,0,5,0,12,12,0,12,12,0,12,0,0,6,0

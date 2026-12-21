@@ -26,3 +26,20 @@ python -I -B secondlook_scores.py
 ```
 
 This study is in progress. Its four scoring and state tests passed before launch. See [the desk control](HAVENDESK.md) for autonomous action, which is measured separately.
+
+## First receipt, 52M seed 1
+
+All 32 records were checked. Three selected cases and all later controls are kept apart. The restart reproduced 1, 13 and 20. The ordinary writer inspected 23 times after the unrelated remark, repairing 22 forecasts and spoiling none. The learned hold inspected 11 times, repairing four and spoiling three. The actual chosen exact continuations were 22/32 and 20/32 respectively before contact. The stronger direct forecast (0 to 21) and the lower use of the page went together.
+
+Here each row keeps the same 27 eligible starts after an unrelated story, including 16 cases in which the learned actor would **not** actually look. "Three views" requires the correct continuation on the original, following the exchanged item and waiting on blank.
+
+| Incoming spelling bank | Incoming recent field | Exact after view | Three views | Repairs on the three selected errors |
+|---|---|---:|---:|---:|
+| Learned | Learned | 12 | 1 | 0 |
+| Ordinary | Learned | 12 | 1 | 0 |
+| Learned | Ordinary | 24 | 21 | 3 |
+| Learned | Zero | 0 | 0 | 0 |
+
+In the three known misses the first different piece was number four counting from one. One lost the clean boundary following the name. Replacing recent activity met the prediction on those cases. Of the remaining 29 there were 24 eligible comparisons. Only one more **chosen** answer improved, from a forecast already wrong. No two further correct forecasts were lost and recovered. The generalisation requirement failed.
+
+Preserving a real instruction is a separate problem. Replacing recent activity left correct responses after looking at 0/27 and 0/25 for the two real edit requests. For the latter, exact obsolete responses rose from 19 to 20, including one newly wrong chosen answer. The substitution is an examiner test. Never install it. See [REBOUND](REBOUND.md) for an attempt to learn the change without access to a second history.

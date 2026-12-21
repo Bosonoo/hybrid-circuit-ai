@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading the draft · Circuit V2</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#1a2b30;--sub:#516164;--line:#d0d9d7;--paper:#fff;--wash:#f4f6f3;--accent:#005e62;--selected:#d5f0ea;--bad:#973428;--good:#006a46}
+body{margin:0 auto;max-width:1200px;padding:clamp(15px,3vw,38px);background:var(--wash);color:var(--ink);font:15px/1.5 "Segoe UI",sans-serif}
+h1,h2,p,blockquote{margin:0}h1{font:500 clamp(31px,4vw,46px)/1.15 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:16px;font-weight:600}button,select,input{font:inherit;accent-color:var(--accent)}
+button,select{border:1px solid var(--line);background:var(--paper);border-radius:7px;color:inherit;padding:7px 11px;min-height:40px;max-width:100%}
+button{cursor:pointer}button:hover:not(:disabled){border-color:var(--accent)}
+button[aria-pressed=true]{background:var(--selected);border-color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
+button:disabled,select:disabled,input:disabled{opacity:.55;cursor:auto}
+:focus-visible{outline:3px solid #df932e;outline-offset:3px}
+small,.sub{color:var(--sub);font-size:13px}
+.wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.top{justify-content:space-between;align-items:end;margin:5px 0 14px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}
+#picks{margin:16px 0 14px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,31%);gap:14px;align-items:start}
+label{display:grid;gap:4px;color:var(--sub);font-size:13px;min-width:0}
+select{font-size:15px;color:var(--ink)}
+.fields{display:grid;grid-template-columns:minmax(130px,1fr) minmax(130px,1fr) minmax(150px,1.2fr);gap:12px;margin:16px 0 12px}
+canvas{display:block;width:100%;height:auto;background:#394954;image-rendering:pixelated;border-radius:6px}
+canvas[hidden],div[hidden],main[hidden]{display:none}
+#seek{margin:14px 0 8px;width:100%}
+#play{color:#fff;background:#005e62;padding-inline:19px}#readout{margin-left:auto;font-variant-numeric:tabular-nums}
+#segments{padding-bottom:14px}#noplay{min-height:140px;padding:28px;border:1px dashed var(--line);border-radius:7px}
+#views{margin-bottom:12px;gap:6px}#views button{min-height:36px;font-size:14px}
+.info{display:grid;gap:15px;margin-top:12px}
+.info div+div{border-top:1px solid var(--line);padding-top:10px}
+blockquote{font:20px/1.35 Georgia,serif;margin:4px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.info p{overflow-wrap:anywhere;white-space:pre-wrap}
+.good{color:var(--good)}.bad{color:var(--bad)}
+#evidence{margin-top:14px;padding:14px 2px;border-top:1px solid var(--line)}
+#proof{overflow-wrap:anywhere;font:12px/1.5 Consolas,monospace}
+#caseList{margin:8px 0 14px;display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(111px,1fr))}
+#caseList button{text-align:left;white-space:normal;font-size:14px}
+#opening{font-family:Georgia,serif;font-size:19px;overflow-wrap:anywhere}
+#result{font-weight:600}
+@media(max-width:830px){.layout{grid-template-columns:1fr}.fields{grid-template-columns:1fr 1fr}.fields label:last-child{grid-column:1/-1}.box{padding:12px}button{min-height:44px}}
+@media(max-width:455px){.fields{display:flex;flex-direction:column}#readout{margin-left:0}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#f0f6f4;--sub:#b6c4c5;--line:#435355;--paper:#1a292c;--wash:#101c1f;--accent:#88e0cf;--selected:#164346;--bad:#ffb6a7;--good:#80e3b4}}
+</style></head>
+<body>
+<p class="eyebrow">Hybrid Circuit AI &nbsp; / &nbsp; V2 research</p>
+<header class="wrap top"><h1>Reading the draft</h1><p id="meta" class="sub"></p></header>
+<p id="loading" role="status">Checking the recorded trials…</p>
+<main id="app" hidden>
+<p>One circuit writes an opening. Each follow-up starts from the same saved state. The writer can see the document only if it opens Files.</p>
+<nav id="picks" class="wrap" aria-label="Recorded examples"></nav>
+<div class="fields">
+<label>Story<select id="case"></select></label>
+<label>Memory during interruption<select id="policy"><option value="ordinary">Ordinary update</option><option value="learned">Learned hold</option></select></label>
+<label>Follow-up<select id="event"></select></label>
+</div>
+<div class="layout">
+<section class="box" aria-label="Screen replay">
+<div id="segments" class="wrap"></div>
+<canvas id="screen" width="800" height="450" aria-label="Synthetic screen recreated from the recorded cursor and key events"></canvas>
+<div id="noplay" class="sub" hidden>Only a transcript is shown for this story. The examples above include the full motion.</div>
+<input id="seek" type="range" min="0" max="0" value="0" aria-label="Frame">
+<div class="wrap">
+<button id="play">Play</button><button id="reset">Start</button><button id="page">Page appears</button><button id="end">End</button>
+<select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="2">2×</option><option value="5" selected>5×</option><option value="10">10×</option></select>
+<small id="readout"></small></div>
+<p id="motion" class="sub" style="margin-top:12px"></p>
+</section>
+<aside class="box" aria-live="polite">
+<div id="views" class="wrap" aria-label="Document version"></div>
+<h2 id="result"></h2>
+<div class="info">
+<div><small>Owner message</small><p id="prompt"></p></div>
+<div><small id="paperLabel">Document</small><p id="paper"></p></div>
+<div><small id="outLabel">Circuit output</small><blockquote id="response"></blockquote><p class="sub" id="action"></p></div>
+<div><small>Direct forecast on a copy</small><p id="guess"></p></div>
+</div></aside>
+</div>
+<section id="evidence">
+<div class="wrap top"><h2 id="note"></h2><span id="count" class="sub"></span></div>
+<p id="opening"></p><p id="caption" class="sub"></p>
+</section>
+<details><summary>All 32 assigned openings</summary><div id="caseList"></div></details>
+<section style="margin-top:16px" class="sub">
+<p>Selected examples include successes and failures. The counterfactual branches change the paper before the follow-up. For a continuation, the item changes. For a name question, the person changes. Empty paper is a separate check. A correction from the owner takes precedence.</p>
+<p>Only the simulator received input. Playback uses reconstructed pixels and cursor positions, paced at 20 ms per step. The direct forecast is scored on a separate copy and cannot supply an answer to the writer.</p>
+<p>Verification digest</p><p id="proof"></p></section>
+</main><script>
+
+"use strict";
+const $=id=>document.getElementById(id),raw="__DATA__";
+const ctx=$("screen").getContext("2d",{alpha:false,willReadFrequently:true});
+let data,panel,record,selected=0,mode="own",key="own",track=null,tick=0,token=0,playId=0,clock=0;
+function item(parent,name,act,selected,kind=""){
+ const q=document.createElement("button");q.type="button";q.textContent=name;q.className=kind;q.setAttribute("aria-pressed",String(!!selected));q.onclick=act;$(parent).append(q);return q
+}
+let cache=new Map();
+function el(tag,t,kind=""){const x=document.createElement(tag);if(t!==null)x.textContent=t;if(kind)x.className=kind;return x}
+function put(id,t){$(id).textContent=t}
+function loadError(e){stop();$("app").hidden=true;$("loading").hidden=false;put("loading","Could not verify the local replay. "+e.message)}
+function binary64(x){return Uint8Array.from(atob(x),u=>u.charCodeAt(0))}
+async function inflate(x){
+ const ds=new Blob([binary64(x)]).stream().pipeThrough(new DecompressionStream("deflate"));
+ return new Uint8Array(await new Response(ds).arrayBuffer());
+}
+async function decode(i){
+ if(cache.has(i))return cache.get(i);
+ const entry=data.images[i];
+ const inFlight=(async()=>{
+ const bytes=await inflate(entry[1]);if(bytes.length!==1080000)throw Error("Incomplete image");
+ const pixels=new Uint8ClampedArray(1440000);
+ for(let x=0,y=0;x<bytes.length;){pixels[y++]=bytes[x++];pixels[y++]=bytes[x++];pixels[y++]=bytes[x++];pixels[y++]=255}
+ return new ImageData(pixels,800,450)})();
+ cache.set(i,inFlight);if(cache.size>7)cache.delete(cache.keys().next().value);return inFlight
+}
+async function show(clip,j){
+ const marker=++token,[n,x,y,pressed]=clip.frames[j];
+ const im=await decode(n);if(marker!==token)return;
+ ctx.putImageData(im,0,0);
+ const color=pressed?data.red:data.blue;
+ ctx.fillStyle="rgb("+color.join(",")+")";ctx.fillRect(x-4,y-4,9,9);
+ $("seek").value=j;
+ put("readout",(pressed?"Down":"Up")+"  ·  "+j+" / "+(clip.frames.length-1));
+}
+function skip(j){if(track){tick=Math.max(0,Math.min(track.frames.length-1,j));show(track,tick).catch(loadError)}}
+function stop(){if(playId)cancelAnimationFrame(playId);playId=0;put("play","Play")}
+function loop(t){
+ if(!track)return stop();
+ let k=Math.floor((t-clock)*Number($("speed").value)/20);
+ if(k!==tick)skip(k);
+ if(k>=track.frames.length-1)return stop();
+ playId=requestAnimationFrame(loop);
+}
+function play(){if(playId)return stop();if(!track)return;
+ if(tick>=track.frames.length-1)skip(0);
+ clock=performance.now()-20*tick/Number($("speed").value);put("play","Pause");playId=requestAnimationFrame(loop)}
+
+
+const labels={aside:"Another story",intact:"Continue at once",pause:"Quiet pause",paper:"Name on the page",request:"Name originally requested",chat:"Simple Chat question",cancel:"Cancel",change:"A real change",suggest:"Just a suggestion",replace:"An alternate change"};
+const locations=["Write","Chat","Wait","Files"];
+const pages={own:"Original",exchange:"Changed",blank:"Blank"};
+let view="own",branch="aside";
+function stage(k){
+ stop();token++;key=k;
+ const a=record.events[k];if(!a)throw Error("Missing segment");
+ let rows=[branch,branch+"_"+view];
+ const target=record.events[rows[1]]?rows[1]:record.events[branch]?branch:"start";
+ let chain=[];
+ for(let id=target;id;id=record.events[id].previous)chain.unshift(id);
+ $("segments").replaceChildren();
+ chain.forEach((id,n)=>item("segments",(n+1)+" · "+(id==="start"?"Opening":id===target?"Reply":"Interruption"),()=>stage(id),id===k));
+ $("views").replaceChildren();
+ for(const v in pages){
+  const b=item("views",pages[v],()=>{view=v;stage(branch+"_"+v)},v===view&&target!==branch);
+  b.disabled=!record.events[branch+"_"+v];
+ }
+ const got=a.result;
+ put("result",got<0?"Control branch":got?"Passed this step":"Missed this step");
+ $("result").className=got<0?"":got?"good":"bad";
+ put("prompt",a.message);
+ put("paperLabel",a.seen?"What it opened":"File contents · not inspected");
+ put("paper",a.screen||"Empty");
+ put("outLabel",a.submitted?"Submitted text":"Typed text · no submission");
+ put("response",a.reply||"—");
+ let route=locations[a.first]||"No route";
+ if(a.opened>=0&&locations[a.opened]!==route)route+=" → "+locations[a.opened];
+ put("action",route+(a.seen?" · Saw the page":" · No page read"));
+ put("guess",a.direct<0?"Not scored here":a.direct?"Already correct":"Incorrect without looking");
+ track=a.movie||null;
+ $("noplay").hidden=!!track;$("screen").hidden=!track;
+ for(let v of ["play","reset","seek","speed","page","end"])$(v).disabled=!track;
+ if(track){
+   $("page").disabled=track.page<1;
+   $("seek").max=track.frames.length-1;
+   skip(track.page>0?track.page:0);
+ }else{
+   $("seek").value=0;
+   put("readout","Text only");
+ }
+ put("motion",a.ticks+" steps · "+a.pushed+" press edges · "+(a.seen?"Page opened":"Page stayed hidden"));
+}
+function showCase(n,which=branch,policy=$("policy").value,newView=view){
+ branch=which;selected=n;view=newView;
+ $("policy").value=policy;$("case").value=n;$("event").value=branch;
+ panel=data.actors[policy];record=panel[n];
+ $("picks").replaceChildren();
+ for(const p of data.examples)item("picks",p.label,()=>showCase(p.j,p.key.split("_")[0],p.mode,"own"),p.j===n&&p.mode===policy&&p.key===branch+"_"+view);
+ $("caseList").replaceChildren();
+ panel.forEach((r,j)=>item("caseList",(j+1)+" · "+r.person,()=>showCase(j),j===n));
+ const hits=panel.filter(r=>r.checks.gained&&r.checks.verified).length;
+ put("count",hits+" / 32 verified repairs after another story");
+ put("note","Draft "+(n+1)+" · "+record.person+(record.stats.risk?" · Includes an unsafe branch":""));
+ put("opening",record.events.start.reply||"No typed opening");
+ put("caption",record.checks.switched?"Continued directly at first, then repaired a wrong forecast by looking back.":"Did not pass the complete switch from direct writing to a verified repair.");
+ stage(record.events[branch+"_"+view]?branch+"_"+view:record.events[branch]?branch:"start");
+}
+async function init(){
+ data=JSON.parse(new TextDecoder().decode(await inflate(raw)));
+ if(!data.examples.length||Object.values(data.actors).some(p=>p.length!==32))throw Error("Missing trials");
+ put("meta","Simulated writing desk · "+(data.study==="onceballadlarge"?"52M circuit":data.study==="barebriefbase"?"Small circuit":"GRU control")+" · Seed "+data.seed);
+ put("proof",data.proof);
+ for(const r of data.actors.ordinary)$("case").add(new Option(String(r.j+1).padStart(2,"0")+" · "+r.person,r.j));
+ for(const k in labels)$("event").add(new Option(labels[k],k));
+ $("play").onclick=play;
+ $("seek").oninput=()=>{stop();skip(Number($("seek").value))};
+ $("reset").onclick=()=>{stop();skip(0)};
+ $("page").onclick=()=>{stop();skip(track.page)};
+ $("end").onclick=()=>{stop();skip(track.frames.length-1)};
+ $("speed").onchange=()=>{if(playId){stop();play()}};
+ $("case").onchange=()=>showCase(Number($("case").value));
+ $("policy").onchange=()=>showCase(selected);
+ $("event").onchange=()=>showCase(selected,$("event").value,$("policy").value,"own");
+ $("app").hidden=false;$("loading").hidden=true;
+ const x=data.examples[0];showCase(x.j,x.key.split("_")[0],x.mode)
+}
+init().catch(loadError);
+</script></body></html>

@@ -1,7 +1,13 @@
 arm,seed,lesson,opposite,planned,eligible,ready,bank,recent,parent,passed,receipt
 onceballadlarge,1,paper,changed,24,19,12,0,11,0,1,d5c9a6d7f47773d8cec2ed290d8b5b1475494fe4dd195cb3857d5f2f395fddc2
 onceballadlarge,1,paper,direct,24,19,12,0,12,0,1,d5c9a6d7f47773d8cec2ed290d8b5b1475494fe4dd195cb3857d5f2f395fddc2
+onceballadlarge,1,shuffled,changed,24,19,16,0,16,0,1,96c9673eb23b29815e4f323d7aa890df9b36aa7edccf2ae0866ba0557dcf9d7b
+onceballadlarge,1,shuffled,direct,24,19,16,0,16,0,1,96c9673eb23b29815e4f323d7aa890df9b36aa7edccf2ae0866ba0557dcf9d7b
 barebriefbase,1,paper,changed,24,15,8,0,8,0,0,a43c69ffcfb8c7cb5374241a53d5fb67c7b2c59986cdddeeccad21f62a129e6d
 barebriefbase,1,paper,direct,24,15,12,0,12,0,1,a43c69ffcfb8c7cb5374241a53d5fb67c7b2c59986cdddeeccad21f62a129e6d
+barebriefbase,1,shuffled,changed,24,18,14,0,13,0,1,939caf86bba07e3e6e22e9533796fd5eeadfbd92f56afe2c0fafbf4db8a3aa2d
+barebriefbase,1,shuffled,direct,24,18,14,0,13,0,1,939caf86bba07e3e6e22e9533796fd5eeadfbd92f56afe2c0fafbf4db8a3aa2d
 bareequalres,1,paper,changed,24,15,6,0,6,0,0,90470df9df06da98c85453e5e5938b94d1fdff6ebb39ff74337d09e8d4cbc2f3
 bareequalres,1,paper,direct,24,15,8,0,8,0,0,90470df9df06da98c85453e5e5938b94d1fdff6ebb39ff74337d09e8d4cbc2f3
+bareequalres,1,shuffled,changed,24,16,7,0,7,0,0,d0965a36de8d6d85767a4c28dc662db0309eaae4f6f133177719fcfaa8ca262d
+bareequalres,1,shuffled,direct,24,16,7,0,7,0,0,d0965a36de8d6d85767a4c28dc662db0309eaae4f6f133177719fcfaa8ca262d

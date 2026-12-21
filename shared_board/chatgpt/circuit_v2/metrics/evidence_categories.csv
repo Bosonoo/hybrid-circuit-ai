@@ -10,9 +10,9 @@ books,practice counts,numbers,142
 books,question or response panel,digest only,3
 books,text or tokenizer,private,17
 books,training trace,numbers,3
-local,auxiliary record,digest only,107
-local,auxiliary record,numbers,883
-local,auxiliary record,same as primary,5
+local,auxiliary record,digest only,106
+local,auxiliary record,numbers,947
+local,auxiliary record,same as primary,6
 local,auxiliary record,same as supplemental,81
 local,diagnostic response,numbers,5
 local,invalid or incomplete,unscored,1
@@ -31,7 +31,7 @@ pack,reproduction package,numbers,17
 pack,reproduction package,same as primary,915
 pack,reproduction package,same as supplemental,80
 settings,configuration,digest only,5
-settings,configuration,numbers,1675
+settings,configuration,numbers,1680
 settings,configuration,same as primary,1
 settings,configuration,same as supplemental,1
 worker,auxiliary record,digest only,40

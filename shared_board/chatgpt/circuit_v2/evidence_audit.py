@@ -301,7 +301,10 @@ def inventory(deep=False):
     snapshot=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
     present={x.as_posix() for x in paths}
     assert len(present)==len(paths)
-    unseen=measured.keys()-present
+    # Additional hashed inputs may have a private, non-JSON suffix.
+    # Keep the original JSON denominator and distinguish absent JSON.
+    outside={k for k in measured if Path(k).suffix not in (".json",".jsonl")}
+    unseen=measured.keys()-present-outside
     extra=[p for p in paths if p.as_posix() not in measured]
     print(snapshot,len(paths),"records",len(measured),"primary",len(extra),"extra",flush=True)
     docs=[]
@@ -329,9 +332,10 @@ def inventory(deep=False):
             checked=Counter(pool.map(verified,measured.items()))
             print("primary digests",checked,flush=True)
         else:
-            checked={"present":len(measured)-len(unseen),"missing":len(unseen)}
+            checked={"present":len(measured)-len(outside)-len(unseen),"missing":len(unseen),
+                     "other_suffix_unchecked":len(outside)}
     assert marker==indexed()[1],"report changed during audit"
-    assert len(docs)+len(measured)-len(unseen)==len(paths)
+    assert len(docs)+len(measured)-len(outside)-len(unseen)==len(paths)
     assert len(set(x["id"] for x in docs))==len(docs)
     summaries=[dict(group=g,role=r,state=s,n=n) for (g,r,s),n in sorted(controls.items())]
     published={}
@@ -342,6 +346,7 @@ def inventory(deep=False):
             published[nm]=blob
     manifest=dict(utc=snapshot,files=len(paths),primary=len(measured),supplementary=len(extra),
                   primary_index=marker,primary_check=dict(checked),missing_primary=len(unseen),
+                  outside_json=len(outside),
                   groups=dict(Counter(family(p) for p in extra)),dispositions=dict(Counter(x["state"] for x in docs)),
                   tables={k:sign(v) for k,v in published.items()})
     for name,blob in published.items():
@@ -377,7 +382,9 @@ def verify():
                 refs.append(row["id"])
                 json.loads(row["fields"])
     assert n==len(found)==meta["supplementary"]
-    assert n+len(chosen)-meta["missing_primary"]==meta["files"]
+    outside=sum(Path(k).suffix not in (".json",".jsonl") for k in chosen)
+    assert outside==meta.get("outside_json",0)
+    assert n+len(chosen)-outside-meta["missing_primary"]==meta["files"]
     assert set(refs)<=found and not any(counts.values())
     print(meta["files"],"records accounted for,",n,"supplemental,",len(refs),"numeric entries")
 

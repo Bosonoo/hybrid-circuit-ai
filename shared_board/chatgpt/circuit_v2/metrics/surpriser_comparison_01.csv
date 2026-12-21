@@ -1,0 +1,13 @@
+arm,seed,panel,replayed,against,repaired,spoiled,net,tail_reduction,menu_tail_reduction
+onceballadlarge,1,earlier,1,reset,14,0,14,0,0
+onceballadlarge,1,earlier,1,ablated,12,0,12,0,0
+onceballadlarge,1,earlier,1,parent,18,0,18,18,18
+onceballadlarge,1,fresh,1,reset,9,0,9,0,0
+onceballadlarge,1,fresh,1,ablated,10,0,10,0,0
+onceballadlarge,1,fresh,1,parent,4,0,4,2,2
+barebriefbase,1,earlier,1,reset,13,0,13,1,1
+barebriefbase,1,earlier,1,ablated,10,0,10,1,1
+barebriefbase,1,earlier,1,parent,24,1,23,3,3
+barebriefbase,1,fresh,1,reset,4,0,4,0,0
+barebriefbase,1,fresh,1,ablated,5,0,5,0,0
+barebriefbase,1,fresh,1,parent,7,0,7,4,4

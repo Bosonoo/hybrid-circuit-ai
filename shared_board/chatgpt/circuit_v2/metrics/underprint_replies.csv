@@ -1,0 +1,13 @@
+branch,background,early,change,change_id,change_changed,discussion,discussion_id,discussion_changed,switches,other_damage,follows
+exact_unchanged,exact,unchanged,later,1,0,later,1,0,0,0,0
+restore_unchanged,restore,unchanged,fallback,2,0,fallback,2,0,0,0,0
+a_unchanged,a,unchanged,fallback,2,0,fallback,2,0,0,0,0
+b_unchanged,b,unchanged,fallback,2,0,fallback,2,0,0,0,0
+exact_f,exact,f,later,1,0,later,1,0,0,0,0
+restore_f,restore,f,fallback,2,0,fallback,2,0,0,0,0
+a_f,a,f,fallback,2,0,fallback,2,0,0,0,0
+b_f,b,f,fallback,2,0,fallback,2,0,0,0,0
+exact_b,exact,b,later,1,0,later,1,0,0,0,0
+restore_b,restore,b,fallback,2,0,fallback,2,0,0,0,0
+a_b,a,b,fallback,2,0,fallback,2,0,0,0,0
+b_b,b,b,fallback,2,0,fallback,2,0,0,0,0

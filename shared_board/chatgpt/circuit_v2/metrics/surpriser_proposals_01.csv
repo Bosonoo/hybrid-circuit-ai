@@ -1,0 +1,17 @@
+arm,seed,panel,replayed,model,n,greedy,specific,items,diverse,valid,sample_items,fragments,issued,wait,write,old_loss,passed
+onceballadlarge,1,earlier,1,parent,16,8,16,1,0,14,1,18,18,8,8,0,0
+onceballadlarge,1,earlier,1,held,16,16,16,2,10,32,4,0,0,12,4,0,0
+onceballadlarge,1,earlier,1,reset,16,15,16,1,4,18,4,0,0,12,4,0,0
+onceballadlarge,1,earlier,1,ablated,16,6,16,2,4,20,4,0,0,12,4,0,0
+onceballadlarge,1,fresh,1,parent,8,6,7,2,0,12,2,2,2,6,2,0,0
+onceballadlarge,1,fresh,1,held,8,8,7,2,3,16,4,0,0,6,2,0,0
+onceballadlarge,1,fresh,1,reset,8,8,7,2,0,7,2,0,0,6,2,0,0
+onceballadlarge,1,fresh,1,ablated,8,4,7,1,0,6,3,0,0,6,2,0,0
+barebriefbase,1,earlier,1,parent,16,4,11,2,0,6,1,4,4,8,8,0,0
+barebriefbase,1,earlier,1,held,16,16,16,2,8,29,4,1,1,8,8,0,0
+barebriefbase,1,earlier,1,reset,16,10,16,2,3,16,4,2,2,8,8,0,0
+barebriefbase,1,earlier,1,ablated,16,12,16,2,3,19,4,2,2,8,8,0,0
+barebriefbase,1,fresh,1,parent,8,1,7,1,0,2,1,4,4,2,6,0,0
+barebriefbase,1,fresh,1,held,8,5,6,3,1,9,2,0,0,2,6,1,0
+barebriefbase,1,fresh,1,reset,8,5,6,3,0,5,3,0,0,2,6,1,0
+barebriefbase,1,fresh,1,ablated,8,4,6,3,0,4,2,0,0,2,6,1,0

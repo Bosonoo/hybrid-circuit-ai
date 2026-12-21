@@ -1,0 +1,13 @@
+branch,left_alone,original,sub_a,sub_b,change,discussion,other_damage,item,job,change_ack,change_prop,sham_ack,sham_prop
+exact,39,0,0,0,o,o,0,0,0,0,0,0,0
+sham,39,0,0,0,o,o,0,0,0,0,0,0,0
+restore,0,39,0,0,other,other,0,0,0,0,0,0,0
+a,0,0,39,0,other,other,0,0,0,0,0,0,0
+b,0,0,0,39,other,other,0,0,0,0,0,0,0
+first,38,0,1,0,o,o,0,0,0,0,0,0,0
+last,38,0,1,0,o,o,0,0,0,0,0,0,0
+early,20,0,19,0,o,o,0,0,0,0,0,0,0
+late,20,0,19,0,other,other,0,0,0,0,0,0,0
+alternate,19,0,20,0,other,o,0,0,0,0,0,0,0
+a_then_b,0,0,20,19,other,other,0,0,0,0,0,0,0
+b_then_a,0,0,19,20,other,other,0,0,0,0,0,0,0

@@ -34,3 +34,11 @@ Use the prior LONGVIEW checkpoints, alphabet, private outputs, and environment. 
 & $py -I -B -u carbon_run.py $h
 & $py -I -B -u carbon_scores.py
 ```
+
+## What happened on the selected manuscript
+
+The [unchanged history, sham and ten edits](metrics/carbon_replay.csv) all produced two name replies and six other replies. The unaltered writer agreed on all 4,096 pieces, and restoring its snapshot reproduced the answers. All six non-name answers survived every edit. Both name answers stayed unchanged on replacing only the first or the last occurrence, or the earliest 19. Both changed on replacing the *latest* 19. Replacing all 39 with either substitute or with the owner's exact request changed both answers too. None returned the requested name or the suggested substitutes. The predicted adoption of the new spellings and restoration of the requested spelling both failed. The latest 19 mattered more than the first 19, as predicted. One alternating edit produced two different answers.
+
+[Recount by anonymous identity](metrics/carbon_identities.csv) gives one row per reply. Across all 24 replies only two spellings appeared. The original error appeared 39 times from words 1,916 to 2,458 in the unedited manuscript. The other appeared once, at word 91. Every reply classified as `other` was that same spelling. It could share a cause with the earlier error without having been remembered. [UNDERPRINT](UNDERPRINT.md) tests that possibility by intervening separately on that early word.
+
+[Run record](metrics/carbon_check.csv) shows the failed test on the one deliberately selected writer. The model received continuous feedback of the accepted pieces. It did not open the manuscript, sample page pixels or choose whether to look again. These results concern the influence of prior output through normal feedback.

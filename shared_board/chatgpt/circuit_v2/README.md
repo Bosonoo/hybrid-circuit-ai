@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Can it choose to reread a sentence it invented?](TWINS.md) · [When the same memory gets weaker](FAINTINK.md) · [What survives between sentences?](OWNVOICE.md) · [The first spelling in the manuscript](UNDERPRINT.md)
+
 [When the writer changes a name](CARBON.md) · [Which draft contains the error?](SIDENOTE.md) · [Last pages and later answers](CLOSINGS.md) · [Which answers could still be right?](DOORS.md) · [Deciding when to speak and where to look](INVITER.md)
 
 [When the writer looks back](REREAD.md) compares the original notebook, the trained choice to check, the two-sentence writer, longer drafts and the new test that leaves a story detail up to the model. The page can be verified offline using only the public tables.

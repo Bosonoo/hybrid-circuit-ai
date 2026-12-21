@@ -39,3 +39,16 @@ foreach ($i in 1..3) {
 ```
 
 The proposals, fitted checkpoints, cut states and responses stay private. A row without a completed restart is ineligible. A shared practice name never appears on the reserve. Broader pretraining can contain common word fragments. A repeated fantasy detail, even when well formed, is not a test of literary quality.
+
+## First larger proposal result
+
+Results below are the first 52M seed. All four variants saw the same eight fresh requests and two draws each. The [proposal table](metrics/surpriser_proposals_01.csv) counts which words the actor would emit. [TWINS](TWINS.md) separately requires it to type and submit the response. The choices update on accepted model contacts. One contact may contain several letters.
+
+| 52M seed 1 | Valid first lines of 16 | Different valid discoveries on both tries of 8 | Valid first lines on the earlier 32 | Quiet on new denials of 8 |
+|---|---:|---:|---:|---:|
+| Parent | 12 | 0 | 14 | 6 |
+| Held | 16 | 3 | 32 | 6 |
+| Reset | 7 | 0 | 18 | 6 |
+| Ablated | 6 | 0 | 20 | 6 |
+
+The held version produced a valid first line on every sample. Removing the trained feedback during the same checkpoint's replies cost ten of the sixteen successes. Holding and resetting had zero of the counted terminal fragments on the reserve, so the comparative fragment test failed. Held used only two items in its most probable replies, had three different pairs where four were required, and proposed writing on two of eight denials. The current evidence does not meet the goal. The extra spelling memory resets at each new question. Its ability to keep a short answer together alone does not supply the next sentence.

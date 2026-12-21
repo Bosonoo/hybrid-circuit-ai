@@ -1,4 +1,10 @@
 arm,seed,panel,question,assigned,available,known,need,neither,chat,file,proposed_file,wait,write,got,kept,help,waste,seek,mistake,changed,unknown,strict,address,always,edits,stuck,matched,routed,paired,full,contrast,fixed,switched,selective,influence
+onceballadlarge,1,held,0,24,24,0,8,1,0,24,24,0,0,8,0,8,0,8,0,2,8,2,8,8,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,1,held,1,24,24,0,9,0,0,24,24,0,0,9,0,9,0,9,0,4,9,4,9,9,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,1,held,2,24,24,0,9,0,0,24,24,0,0,9,0,9,0,9,0,4,9,4,9,9,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,1,reuse,0,24,24,0,12,0,0,24,24,0,0,12,0,12,0,12,0,6,12,6,12,12,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,1,reuse,1,24,24,0,12,0,0,24,24,0,0,12,0,12,0,12,0,6,12,6,12,12,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,1,reuse,2,24,24,0,11,1,0,24,24,0,0,11,0,11,0,11,0,5,11,5,11,11,0,0,0,0,0,0,0,0,0,0,0
 barebriefbase,1,held,0,24,24,0,24,0,0,24,24,0,0,24,0,24,0,24,0,24,6,6,24,24,0,0,0,0,0,0,0,0,0,0,0
 barebriefbase,1,held,1,24,24,0,24,0,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0
 barebriefbase,1,held,2,24,24,0,24,0,0,24,24,0,0,24,0,24,0,24,0,24,0,0,24,24,0,0,0,0,0,0,0,0,0,0,0

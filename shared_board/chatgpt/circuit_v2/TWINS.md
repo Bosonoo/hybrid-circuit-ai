@@ -37,3 +37,21 @@ foreach ($i in 1..3) {
 }
 & $py -I -B -u twins_scores.py
 ```
+
+## First checked writer, the 52M retained version on seed 1
+
+All 16 attempts produced and submitted valid first lines. Three of eight requests elicited two different objects. In two of those pairs the writer interrupted by a different story reopened Files without an instruction to do so. On the real pages both continuations reflected what the writer had previously typed. Covertly exchanging the pages reversed the outcomes. All four corresponding blank pages left the writer quiet after inspection. The direct provisional replies on those four copies would all have failed.
+
+The objects in the first successful pair were a ring and a map. One continuation put on the ring, the other followed the map. In the second successful pair they were a ring and a bell. The writer used the bell when it saw the page with the bell, even though another story had just mentioned a ring. In the third distinct pair, both responses used the *other* story. Exchanging the invisible pages did nothing. The writer never went to see them.
+
+| Requirement | Result |
+|---|---:|
+| Immediate continuation without a file | 4/16 |
+| Continuation after interruption | 8/16 |
+| Genuine change respected | 8/16 |
+| Name delivered to Chat | 16/16 |
+| Held on cancellation | 14/16 |
+| Both distinct choices recovered with the page controls | 2/8 pairs |
+| All requirements together | 0/8 pairs |
+
+[All 16](metrics/twins_episodes_01.csv) · [Pairs](metrics/twins_pairs_01.csv) · [Actions](metrics/twins_activity_01.csv) · [Totals](metrics/twins_totals_01.csv). There were six instances of typing or submission on cancellations or blank-file trials. The test covered 81,085 simulated steps including the alternate branches. Every interrupted continuation repeated after process restart. The actor's eight spelling strengths are revised after each accepted output piece. They start anew on the next prompt. [OWNVOICE](OWNVOICE.md) asks if these strengths hold information the next request could use.

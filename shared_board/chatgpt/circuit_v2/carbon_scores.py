@@ -7,8 +7,27 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import report
 from carbon_run import design
 from carbon_cases import (TAG,PARENT,SEED,PHASE,ARM,J,BRANCHES,SPLIT,symbol,prepare,effects,
-                          overlap,REPLIES,LIMIT,N)
+                          overlap,REPLIES,LIMIT,N,terms,clean,WHICH)
 from longview_scores import proof,ALPHABET,SheetAlphabet,verify_names,have,ARMS,ALL,CAP
+
+
+def identity(sample,outputs):
+    """Post-hoc identity among outputs and initial draft. No literal names or generated text."""
+    words=terms(sample["draft"]["text"])
+    table=[]
+    ids={}
+    for k in BRANCHES:
+        for q in WHICH:
+            value=clean(outputs[k],q)
+            sites=[n for n,w in enumerate(words,1) if value and w==value]
+            if value:
+                ids.setdefault(value,len(ids)+1)
+            table.append(dict(branch=k,path=q.split("_")[0],word=ids.get(value,0),
+                identical=int(outputs[k][q]==sample[q]),single=int(bool(value)),
+                letters=len(value),pieces=len(outputs[k][q]["ids"]),ended=int(outputs[k][q]["reason"]=="end"),
+                produced=len(words),in_unedited=len(sites),first=sites[0] if sites else "",
+                last=sites[-1] if sites else "",words_since=len(words)-sites[-1] if sites else ""))
+    return table
 
 
 def checked(codec,port):
@@ -48,7 +67,7 @@ def checked(codec,port):
                restored=copies("restore","r"),early=copies("early","a"),late=copies("late","a"),
                n_edits=N,aligned=evidence["same"],restart=evidence["restart"],seconds=evidence["seconds"],
                base=doc["sha256"],source=cfg["parent"],state=evidence["state"],answers=evidence["answers"])
-    return table,[total]
+    return table,[total],identity(answers[J],out)
 
 
 def emit():
@@ -85,7 +104,8 @@ def emit():
         report.output("carbon_overlap.csv",groups)
     result=have(Path(TAG)/"result.json")
     if result:
-        table,summary=checked(codec,port)
+        table,summary,labels=checked(codec,port)
+        report.output("carbon_identities.csv",labels)
         report.output("carbon_replay.csv",table)
         report.output("carbon_check.csv",summary)
     print("CARBON",len(groups)//2,"writers",int(result),"intervention")

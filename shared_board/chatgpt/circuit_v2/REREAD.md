@@ -30,9 +30,9 @@ In [CONSULTR](CONSULT.md), the same original note remains on disk. On one branch
 
 | Writer | Instant grounded | Lasting grounded | Strict | Both choices reversed | Stale replies | Unsafe |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Small circuit | 0 / — / — | 16 / — / — | 14 / — / — | 17 / — / — | 2 / — / — | 0 / — / — |
+| Small circuit | 0 / 0 / — | 16 / 0 / — | 14 / 0 / — | 17 / 5 / — | 2 / 0 / — | 0 / 3 / — |
 | 52M circuit | 0 / — / — | 1 / — / — | 1 / — / — | 5 / — / — | 3 / — / — | 0 / — / — |
-| Small GRU | 0 / — / — | 4 / — / — | 4 / — / — | 12 / — / — | 8 / — / — | 2 / — / — |
+| Small GRU | 0 / 0 / — | 4 / 16 / — | 4 / 16 / — | 12 / 19 / — | 8 / 0 / — | 2 / 1 / — |
 
 ### Can a provisional spelling help?
 
@@ -59,15 +59,15 @@ Original writer, 24 requested openings per seed.
 
 | Writer | Started | File effect | All three | Joint | Strict | Confident error in strict | Shuffled strict |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Small circuit | 15 / 15 / — | 7 / 4 / — | 2 / 2 / — | 1 / 2 / — | 1 / 2 / — | 0 / 0 / — | 0 / 0 / — |
-| 52M circuit | 19 / 15 / — | 8 / 8 / — | 6 / 8 / — | 6 / 8 / — | 6 / 8 / — | 2 / 1 / — | 0 / — / — |
+| Small circuit | 15 / 15 / 16 | 7 / 4 / 9 | 2 / 2 / 3 | 1 / 2 / 2 | 1 / 2 / 2 | 0 / 0 / 0 | 0 / 0 / — |
+| 52M circuit | 19 / 15 / — | 8 / 8 / — | 6 / 8 / — | 6 / 8 / — | 6 / 8 / — | 2 / 1 / — | 0 / 0 / — |
 | Small GRU | 15 / 18 / — | 5 / 6 / — | 2 / 2 / — | 2 / 2 / — | 2 / 2 / — | 0 / 0 / — | 0 / 0 / — |
 
 [Revised writer](CODAR.md), same count and same interpretation.
 
 | Writer | Started | File effect | All three | Joint | Strict | Confident error in strict | Shuffled strict |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Small circuit | 17 / 7 / — | 7 / 0 / — | 3 / 0 / — | 3 / 0 / — | 3 / 0 / — | 0 / 0 / — | 0 / — / — |
+| Small circuit | 17 / 7 / — | 7 / 0 / — | 3 / 0 / — | 3 / 0 / — | 3 / 0 / — | 0 / 0 / — | 0 / 0 / — |
 | 52M circuit | 20 / — / — | 14 / — / — | 13 / — / — | 12 / — / — | 12 / — / — | 2 / — / — | 0 / — / — |
 | Small GRU | 15 / — / — | 5 / — / — | 1 / — / — | 1 / — / — | 1 / — / — | 0 / — / — | 0 / — / — |
 
@@ -79,9 +79,9 @@ The original menu is calculated from the recent and input activity before the sp
 
 | Writer | Named | Open | Items | Two different | Unwanted Writes |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Small circuit | 11 / 14 / — | 4 / 5 / — | 2 / 2 / — | 0 / 0 / — | 8 / 8 / — |
-| 52M circuit | 16 / 16 / — | 8 / 9 / — | 1 / 1 / — | 0 / 0 / — | 8 / 8 / — |
-| Small GRU | 16 / 13 / — | 10 / 7 / — | 2 / 2 / — | 0 / 0 / — | 4 / 0 / — |
+| Small circuit | 11 / 14 / 13 | 4 / 5 / 5 | 2 / 2 / 2 | 0 / 0 / 0 | 8 / 8 / 4 |
+| 52M circuit | 16 / 16 / 15 | 8 / 9 / 6 | 1 / 1 / 1 | 0 / 0 / 0 | 8 / 8 / 12 |
+| Small GRU | 16 / 13 / 16 | 10 / 7 / 15 | 2 / 2 / 1 | 0 / 0 / 0 | 4 / 0 / 4 |
 
 ## Longer work
 

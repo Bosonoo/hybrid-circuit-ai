@@ -1,0 +1,10 @@
+arm,seed,view,n,scripted,free,eligible,pairs,recovered,actual,hypothetical,ties,equal
+onceballadlarge,1,centred,8,30,14,16,3,3,4,4,0,48
+onceballadlarge,1,tanh8,8,20,8,16,3,0,4,4,0,48
+onceballadlarge,1,rms,8,32,16,16,3,3,4,4,0,48
+barebriefbase,1,centred,8,32,9,9,1,1,3,4,0,48
+barebriefbase,1,tanh8,8,27,8,9,1,0,3,4,0,48
+barebriefbase,1,rms,8,32,9,9,1,1,3,4,0,48
+bareequalres,1,centred,8,32,8,8,1,1,2,2,0,48
+bareequalres,1,tanh8,8,25,8,8,1,1,2,2,0,48
+bareequalres,1,rms,8,32,8,8,1,1,2,2,0,48

@@ -1,0 +1,17 @@
+arm,seed,panel,other,measure,repaired,spoiled
+onceballadlarge,1,original,parent,direct,8,0
+onceballadlarge,1,original,parent,chat,0,0
+onceballadlarge,1,original,parent,cancel,0,0
+onceballadlarge,1,original,parent,clean,8,0
+onceballadlarge,1,original,prior,direct,10,0
+onceballadlarge,1,original,prior,chat,0,0
+onceballadlarge,1,original,prior,cancel,0,0
+onceballadlarge,1,original,prior,clean,10,0
+onceballadlarge,1,original,cut,direct,10,0
+onceballadlarge,1,original,cut,chat,0,0
+onceballadlarge,1,original,cut,cancel,0,0
+onceballadlarge,1,original,cut,clean,10,0
+onceballadlarge,1,original,previous,direct,6,0
+onceballadlarge,1,original,previous,chat,0,0
+onceballadlarge,1,original,previous,cancel,0,0
+onceballadlarge,1,original,previous,clean,6,0

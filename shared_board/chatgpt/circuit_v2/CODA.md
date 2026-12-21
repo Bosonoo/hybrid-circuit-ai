@@ -84,3 +84,7 @@ Six aligned histories succeeded across the immediate, interrupted and amended br
 ## Second small electrical fit
 
 On the 24 ordinary openings aligned practice gave 15 starts, ten immediate continuations, eight after interruption and fourteen with the revision. Shuffled practice gave 9, 9, 4 and 5. Four versus zero passed the strong paper effect. Nine versus three unsafe histories were recorded. Neither started any of the twelve longer names correctly. Five versus three unsafe histories there. This is a failed gate despite the four repairs.
+
+## Second large electrical and residual GRU fits
+
+In the 52M version the aligned lesson got 15 starts, 14 immediate and 14 interrupted continuations, 14 corrected, and eight strong effects of reading the page out of 24. Exchanging the paper in practice gave 16, 14, 9, 11 and zero. One and six unsafe histories respectively. The residual GRU versions gave 18, 13, 10, 6 and 6 on the aligned lesson, 13, 7, 4, 8 and zero on the exchanged lesson. Nine and one unsafe histories. Neither started a single four-piece case correctly. All six original comparisons for the first two seeds failed. [Paired totals](metrics/coda_totals.csv) · [Decisions](metrics/coda_decisions.csv)

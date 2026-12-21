@@ -1,3 +1,5 @@
 arm,seed,variant,n,pairs,replayed,start,match,wrote,available,aside,notice,opened,direct,own,exchange,corrected,cancel,chat,empty,effect,all_checks,safe,provisional,original,repair,shared,unsafe,edits,held,other_error,ticks,presses,distinct,continued,confirmed,complete,typed,changed,clarity,guard,matched,predicted
 onceballadlarge,1,parent,16,8,1,12,16,16,16,16,16,8,8,8,0,4,14,12,8,0,4,10,0,8,0,0,2,6,0,0,82228,2278,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,1,held,16,8,1,16,16,16,16,16,16,8,4,8,4,8,14,16,8,4,2,10,0,4,4,7,2,6,0,0,81085,2242,3,2,2,0,0,0,0,0,0,1
+onceballadlarge,1,reset,16,8,1,7,16,16,16,16,16,8,2,4,0,3,15,7,8,0,2,11,0,2,0,1,1,5,0,0,80857,2237,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,held,16,8,1,9,12,12,16,16,16,12,3,4,2,0,16,9,12,2,0,16,0,3,2,5,0,0,0,0,59714,1569,1,1,1,0,0,0,0,1,0,1

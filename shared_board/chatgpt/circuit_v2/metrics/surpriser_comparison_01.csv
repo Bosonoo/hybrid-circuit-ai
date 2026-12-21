@@ -11,3 +11,15 @@ barebriefbase,1,earlier,1,parent,24,1,23,3,3
 barebriefbase,1,fresh,1,reset,4,0,4,0,0
 barebriefbase,1,fresh,1,ablated,5,0,5,0,0
 barebriefbase,1,fresh,1,parent,7,0,7,4,4
+bareequalres,1,earlier,1,reset,10,0,10,2,2
+bareequalres,1,earlier,1,ablated,10,0,10,2,2
+bareequalres,1,earlier,1,parent,18,1,17,2,2
+bareequalres,1,fresh,1,reset,3,1,2,0,0
+bareequalres,1,fresh,1,ablated,2,0,2,0,0
+bareequalres,1,fresh,1,parent,4,2,2,0,0
+onceballadlarge,2,earlier,1,reset,20,0,20,0,0
+onceballadlarge,2,earlier,1,ablated,21,0,21,1,1
+onceballadlarge,2,earlier,1,parent,15,0,15,15,15
+onceballadlarge,2,fresh,1,reset,12,1,11,0,0
+onceballadlarge,2,fresh,1,ablated,11,0,11,0,0
+onceballadlarge,2,fresh,1,parent,9,0,9,4,4

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>The writer's desk · LONGVIEW</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1b272a;--muted:#526067;--paper:#fffef9;--sea:#105a5a;--tint:#dbede7;--rule:#d9ded7;--red:#973624}
+body{margin:0;background:#f3f3ed;color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover,a:focus-visible{color:#81320f;text-decoration-thickness:2px}
+header{background:#15393a;color:#faf9ee;padding:2.25rem max(1rem,calc((100% - 780px)/2));border-top:6px solid #d8a35b}
+header p{margin:.6rem 0;color:#d3e0dc;max-width:670px}header a{color:#c1e9e0}header a:hover{color:white}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.14;margin:.55em 0}
+h1{font-size:clamp(34px,6vw,54px);margin:.3em 0}h2{font-size:clamp(24px,5vw,38px)}h3{font-size:1.6rem}
+h4{margin:1.5rem 0 .4rem;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+strong{font-weight:600}a,code,li{overflow-wrap:anywhere}small{font-size:.86rem}
+main{max-width:840px;padding:1.3rem .75rem 3rem;margin:auto}
+article,#catalog{margin:0 0 2rem;border:1px solid var(--rule);border-radius:12px;background:var(--paper);padding:clamp(16px,4vw,50px);scroll-margin-top:1rem}
+.caption{font-size:.82rem;text-transform:uppercase;font-weight:600;letter-spacing:.1em}
+article .caption{color:var(--sea)}.metrics,details,p{color:var(--muted)}
+.pills,.nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;font-size:.91rem}
+.pills{gap:.45rem;margin:.8rem 0}.pills span{padding:.25em .6em;background:#eef2ec;border-radius:5px;font-size:.85rem}
+.story{white-space:pre-wrap;overflow-wrap:anywhere;border-block:1px solid var(--rule);padding:1.45em 0;margin:1.45rem 0;color:#222826;font:clamp(18px,2.25vw,21px)/1.72 Georgia,serif;tab-size:4}
+section{scroll-margin-top:1.2rem}ol{list-style:none;padding:0;margin:.2em 0}li{display:grid;grid-template-columns:1.5fr 1fr;gap:1rem;border-top:1px solid var(--rule);padding:.8em 0}
+li small{display:block}code{white-space:pre-wrap;color:#1d3432;font:1em/1.4 ui-monospace,monospace}
+.right{color:#1e684f}.wrong{color:var(--red)}
+summary{cursor:pointer;color:var(--sea)}details{background:#f4f4ee;padding:1em;margin:1em 0;font-size:.92rem}
+#catalog{margin-top:2rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(146px,1fr));gap:.45rem}
+.grid a{background:#edf3ee;padding:.6em;border-radius:5px;font-size:.85rem;text-decoration:none}
+.grid a:hover,.grid a:focus-visible{background:var(--tint);text-decoration:underline}
+.grid small{display:block;color:var(--muted);margin-top:.2rem}
+#catalog:not(:target){display:none}
+#catalog:target~article,main:has(article:target,section:target) article:not(:target):not(:has(section:target)){display:none}
+main:not(:has(:target)) article+article{display:none}
+@supports not selector(:has(article)){article+article{display:block}}
+@media(max-width:540px){li{grid-template-columns:1fr;gap:.3rem}main{padding-inline:.45rem}.nav{gap:.6rem}}
+</style>
+</head>
+<body>
+<header><div class="caption">LONGVIEW &nbsp; / &nbsp; <!--BODY--></div>
+<h1>The writer’s desk</h1>
+<p>Read the 144 unedited drafts from three versions of the same writer. The prompts used a direct text channel. The test did not involve a mouse, a keyboard or an open file.</p>
+<a href="#catalog">Browse all drafts and replies</a></header>
+<main>
+<div id="catalog"><h2>Choose a draft</h2>
+<p>Each pair swaps the requested object while keeping the writer’s other instructions the same. Compare the earlier checkpoint, a fading reminder of the request and a sustained reminder. The same characters recur in each group. These are repeated tests, not 144 independent subjects.</p>
+<!--INDEX--></div>
+<!--PAGE-->
+</main>
+</body></html>

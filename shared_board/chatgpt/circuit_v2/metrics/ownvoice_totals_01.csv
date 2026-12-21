@@ -27,3 +27,17 @@ barebriefbase,1,fresh,cut,8,0,0,9,1,0,3,4,16,48,0,0
 barebriefbase,1,fresh,new,8,9,0,9,1,0,3,4,0,48,9,0
 barebriefbase,1,fresh,spelling,8,8,2,9,1,0,3,4,0,48,8,0
 barebriefbase,1,fresh,recent,8,8,0,9,1,0,3,4,0,48,8,0
+bareequalres,1,earlier,post,16,64,31,31,8,8,5,8,0,96,64,0
+bareequalres,1,earlier,gain,16,64,31,31,8,8,5,8,0,96,64,0
+bareequalres,1,earlier,prior,16,0,0,31,8,0,5,8,32,96,0,0
+bareequalres,1,earlier,cut,16,0,0,31,8,0,5,8,32,96,0,0
+bareequalres,1,earlier,new,16,25,12,31,8,1,5,8,0,96,25,0
+bareequalres,1,earlier,spelling,16,61,30,31,8,7,5,8,0,96,61,0
+bareequalres,1,earlier,recent,16,63,31,31,8,8,5,8,0,96,63,0
+bareequalres,1,fresh,post,8,32,8,8,1,1,2,2,0,48,32,0
+bareequalres,1,fresh,gain,8,32,8,8,1,1,2,2,0,48,32,0
+bareequalres,1,fresh,prior,8,0,0,8,1,0,2,2,16,48,0,0
+bareequalres,1,fresh,cut,8,0,0,8,1,0,2,2,16,48,0,0
+bareequalres,1,fresh,new,8,9,2,8,1,0,2,2,0,48,9,0
+bareequalres,1,fresh,spelling,8,8,4,8,1,0,2,2,0,48,8,0
+bareequalres,1,fresh,recent,8,7,0,8,1,0,2,2,0,48,7,0

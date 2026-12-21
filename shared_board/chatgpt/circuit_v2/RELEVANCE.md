@@ -56,3 +56,7 @@ foreach ($i in 1..3) {
 ## Matched residual GRU, first seed
 
 On the new accounts the lasting version got 18/24 other-story and 7/24 corrected-story trials right, with 4/24 grounded pairs versus 0/24 for the instantaneous control. On earlier accounts it reached 13/24 grounded versus 0/24. The matching electrical counts were 16 and 15 versus zero and zero. Exchanging the 24 retained currents switched both choices in 12/24 and 18/24 GRU pairs. The GRU had only one already correct direct answer in the new accounts and zero on the earlier accounts. It recorded two unwanted responses per panel with lasting currents. Neither model qualified. [All arms](metrics/relevance_totals.csv)
+
+## Second seed and dependence on the opening
+
+On the new accounts the second small electrical fit produced only six valid beginnings of 24. The two responses were right on five, but zero grounded pairs survived. None survived on the reused set either. The second GRU made all 24 openings and got both answers on 17, including 16 grounded, compared with nine grounded on reused examples. The former had one unsafe history and the latter six. Both failed. The first large electrical version got both answers on three of 24 new accounts, with one grounded and nine eligible beginnings. It got both on five and two grounded out of 24 reused accounts. The count with both answers right is a different column from grounded, which adds the causal and obsolete-file checks. [Results](metrics/relevance_totals.csv)

@@ -43,3 +43,26 @@ foreach ($i in 1,2,3) {
 ```
 
 A registration or a partial row is not a pass. Training receipts, interventions, completed cases and paired changes have separate tables as they become available.
+
+## EARMARKDESK • putting the decision through a keyboard
+
+Development only. The registration on 21 December at 08:43:46 UTC fixes the comparison. The [physical runner](earmark_desk.py) restores each actual opening and both actions and memory from TWINS held, including its random number state. The same file, page, start and question are given to each branch. The page's text remains hidden until the actor operates Files. Each simulated field starts empty. Only observed, correctly submitted key events count. The document is the ordinary result of those events. Initial openings and the three matching control continuations are shared with TWINS, never additional independent cases. No OS input.
+
+Run after the EARMARK fits and the `held` TWINS fresh-process checks. The [scorer](earmark_desk_scores.py) withholds its verdict until the linked replay. Earlier restarts reproduce the three parent command arrays. The new restart checks linked, plus the transplant where available. We retain cancellations even on bad openings and distinguish a missing start, unsubmitted text and a changed wrong answer. An invalid start cannot earn a continuation.
+
+```powershell
+& $py -I -B -c "import os,sys,unittest;sys.path.insert(0,os.getcwd());unittest.main(module=None,argv=['test','test_earmark_desk','-v'])"
+foreach ($a in 'onceballadlarge','barebriefbase','bareequalres') {
+  & $py -I -B -u earmark_desk.py $h $a 1
+  & $py -I -B -u earmark_desk.py $h $a 1 --restart
+}
+& $py -I -B -u earmark_desk_scores.py
+```
+
+## 52M seed 1 • the prior choice changed 26 of 32 continuations
+
+[All four versions](metrics/earmark_totals_01.csv) used the same sampled starts and reached Write on every direct request. Parent continued 5/32 correctly. Linked reached 7, prior reached 2 and cut reached 5. Two repairs and no spoils vs parent. Of seven pairs producing two different discoveries none continued both appropriately. All 32 proposals stopped. A changed response often meant a different wrong answer. Chat reached 32, real changes 14 and interruption followed by an appropriate proposed file request and reply 20. All 32 got the right reply when the page was supplied in a diagnostic. No permission failures on this set of notices and stops. The prediction of eight gains failed.
+
+The first development [physical comparison](metrics/earmark_desk_totals.csv) used the sixteen earlier TWINS starts. Its cancellations have different wording. Each version produced 16 valid Chat answers and made two actual unwanted entries. Correct direct continuations in the order above were 4, 5, 2 and 4. One repair and no spoil for Linked vs Parent. No two-way success and no stuck presses. All 48 parent checks and all 64 linked restart checks agreed including the complete simulated action arrays. A physical failure despite the later optical exam having no cancelled entries illustrates why both prompt groups matter.
+
+The [normalisation diagnostic](RANGE.md) asks whether saturating the strengths obscured the information that was present before the computation.

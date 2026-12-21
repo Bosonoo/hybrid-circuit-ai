@@ -1,0 +1,9 @@
+arm,seed,stage,mode,n,start,available,paireligible,direct,chat,cancel,exchange,pressed,writing,submitted,clean,proposal,active,edits,held,wrong,safe,distinct,both,switch,complete
+onceballadlarge,1,development,parent,16,16,16,6,4,16,14,0,16,16,16,4,2,2,2,0,0,14,3,0,0,0
+onceballadlarge,1,development,prior,16,16,16,6,2,16,14,0,16,16,16,2,2,2,2,0,0,14,3,0,0,0
+onceballadlarge,1,development,cut,16,16,16,6,4,16,14,0,16,16,16,4,2,2,2,0,0,14,3,0,0,0
+onceballadlarge,1,development,linked,16,16,16,6,5,16,14,0,16,16,16,5,2,2,2,0,0,14,3,0,0,0
+barebriefbase,1,development,parent,16,9,16,2,3,9,16,0,12,12,12,3,0,0,0,0,0,16,1,0,0,0
+barebriefbase,1,development,prior,16,9,16,2,0,7,16,0,12,12,12,0,0,0,0,0,0,16,1,0,0,0
+barebriefbase,1,development,cut,16,9,16,2,0,7,16,0,12,12,12,0,0,0,0,0,0,16,1,0,0,0
+barebriefbase,1,development,linked,16,9,16,2,6,7,16,2,12,12,12,4,0,0,0,0,0,16,1,1,1,1

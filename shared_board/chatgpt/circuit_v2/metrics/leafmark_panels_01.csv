@@ -1,8 +1,16 @@
 family,seed,course,panel,arm,n,qualified,owner,read,continuation,combined,name_shift,sentence_shift,ask_shift,alone,actual,blank,changed,gained,lost,visible,inferred,request,marker,sources,control,same_blank,no_name,blank_owner,contains,initial,ends,single
+balladlarge,1,spindle,draft,true,4,4,4,3,1,0,4,4,0,1,1,0,1,1,1,4,4,4,4,3,0,0,0,4,4,4,3,1
+balladlarge,1,spindle,draft,exchange,4,4,3,0,0,0,1,2,0,1,0,2,0,0,1,2,4,3,4,0,0,0,0,3,0,0,3,0
+balladlarge,1,spindle,transfer,true,12,12,12,12,0,0,12,12,0,0,0,0,0,0,0,12,0,12,12,12,0,0,0,12,3,3,4,0
+balladlarge,1,spindle,transfer,exchange,12,12,12,0,0,0,5,11,0,0,0,0,0,0,0,3,0,12,12,0,4,10,0,12,0,0,7,0
 balladlarge,1,orchard,draft,true,4,4,4,2,0,0,4,4,0,0,1,0,0,1,0,3,2,4,4,2,0,0,0,4,1,1,3,0
 balladlarge,1,orchard,draft,exchange,4,4,4,0,0,0,3,3,0,0,1,1,0,1,0,3,2,4,4,0,0,0,0,4,0,0,3,0
 balladlarge,1,orchard,transfer,true,12,12,0,2,0,0,11,12,12,0,2,0,1,2,0,10,0,0,12,0,0,0,0,0,7,7,11,0
 balladlarge,1,orchard,transfer,exchange,12,12,11,0,0,0,4,12,1,0,2,0,0,2,0,7,0,11,12,0,5,8,0,11,0,0,5,0
+briefbase,1,spindle,draft,true,4,3,3,3,0,0,3,3,0,0,0,0,0,0,0,3,2,4,4,3,0,0,0,4,2,2,3,0
+briefbase,1,spindle,draft,exchange,4,3,3,0,0,0,3,2,0,0,0,0,0,0,0,2,2,4,4,0,0,0,0,4,0,0,3,0
+briefbase,1,spindle,transfer,true,12,12,12,12,0,0,12,12,0,0,1,0,0,1,0,12,0,12,12,12,10,12,0,12,4,4,7,0
+briefbase,1,spindle,transfer,exchange,12,12,12,0,0,0,8,10,0,0,0,0,0,0,0,5,0,12,12,0,3,6,0,12,0,0,7,0
 briefbase,1,orchard,draft,true,4,2,2,2,0,0,2,2,0,0,0,0,0,0,0,2,2,3,3,2,0,0,0,3,0,0,2,0
 briefbase,1,orchard,draft,exchange,4,2,2,0,0,0,2,1,0,0,0,0,0,0,0,2,2,3,3,0,0,0,0,3,0,0,2,0
 briefbase,1,orchard,transfer,true,12,12,12,12,0,0,12,12,0,0,1,3,1,1,0,12,0,12,12,12,12,12,0,12,5,5,1,0

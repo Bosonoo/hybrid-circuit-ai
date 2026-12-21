@@ -114,3 +114,24 @@ The [earlier direct language examination](metrics/longview_previous.csv) gave 21
 Steady seed 1 ended every draft. Ten of twelve were between 8 and 60 words. The two longer ones were 1,770 and 2,065 words. In the first it used the requested name once, at word 221. In the second it never used it. Zero of twelve qualified. Both longer drafts missed both follow-up names. Two of the short ones had eight correct answers. The restore copy reproduced the outcomes. Erasing the 128 values reduced the long drafts to 1,059 and 1,444 words. Exchanging them gave 2,208 words in the second case. None yielded a successful late name. Compare [the named drafts](metrics/longview_named_01.csv), [summaries](metrics/longview_names.csv) and [CLOSINGS](CLOSINGS.md).
 
 The earlier direct text exam returned exactly the same count as Fade, 213/384, with one fewer correct Items answer and one more correct Effect answer. No all-twelve group succeeded. This is one parent, one seed and two versions. The new practice so far has not fixed maintaining a name throughout a long story. It does not include visual rereading in the long drafts.
+
+## Can it write and answer the next questions?
+
+All twelve of each length on the first 52M fit have arrived in the [direct examination](metrics/longview_pending.csv). The original question set and the transfer questions use different stories. Here "all eight" requires the specified words and stops for object, occupation and both branches of a real versus imagined change. Separate futures start at a saved state. Full success additionally requires the draft criteria. Twelve requests come from six pairs in each panel.
+
+| Version | Long drafts reaching 1,200 | Both name and item after word 900 | All eight after a long answer | Full long | All eight after a short answer | Full short |
+|---|---:|---:|---:|---:|---:|---:|
+| Earlier ORCHARD | 5 | 2 | 2 | 0 | 5 | 2 |
+| Fading | 4 | 3 | 6 | 0 | 7 | 3 |
+| Sustained | 8 | 2 | 1 | 0 | 7 | 3 |
+| Earlier, transfer | 5 | 0 | 0 | 0 | 0 | 0 |
+| Fading, transfer | 4 | 1 | 0 | 0 | 0 | 0 |
+| Sustained, transfer | 4 | 0 | 0 | 0 | 0 | 0 |
+
+### One instructive near miss
+
+In [draft 5, zero-based](metrics/longview_drafts_01.csv) of the sustained 52M original long set, the model wrote 1,469 words. The name occurred 46 times, from word 1 to word 1,406. The chosen instrument occurred 54 times from word 10 to 1,459. It retained the occupation, stopped on its own, and 98.7% of four-word sequences were distinct. All eight short answers were correct, including accepting the changed object only on the real branch. The required occupation-related vocabulary never appeared. On a qualitative read the events drift, with a contradiction about seeing the instrument and little occupational substance. Length and word retention overstate its storytelling. No purposefully consulted page, screen input, keyboard or human quality pass here. This example was picked after scoring to illustrate the distinction. It was not the typical result.
+
+[FOLIO](folio_reader.py) builds a private unabridged reader with all 144 attempts from these panels and 1,152 responses. It checks each content hash, recomputes each story and answer score, escapes model text, and verifies the displayed drafts, links and answer count. Use `& $py -I -B -u folio_reader.py $h onceballadlarge 1 the_folio_52m_1` with all twelve receipts present. The [template](folio_reader.html) contains no generated draft. The first local build had SHA-256 `362196a8d55a61ca6cfebce40a7f38e58eb39b164bceaec348c425c7d0aaa4e0`. The related brand-new name exams are separate.
+
+Sustained and fading versions on the two smaller bodies also finished training on seed 2. [Verified fits](metrics/longview_fits.csv) record 4,096 updates on each and include the exact checkpoint and replay proofs. Fade completed on the larger third seed in 2,862 wall seconds, about 5,742 positions per second in the main phase. No result on these jobs follows from their completion alone.

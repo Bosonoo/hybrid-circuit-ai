@@ -1,0 +1,9 @@
+arm,seed,phase,gain,both_losses,both_recovered,own_misses,harm_vs_ordinary,own_real_losses,own_real_back,first_pairs,name_pairs,first_gain,name_gain,powered,protected,reading,passed
+onceballadlarge,1,fade,ordinary,7,0,5,0,4,0,0,0,-1,0,1,0,0,0
+onceballadlarge,1,fade,quarter,7,7,0,0,4,4,0,0,0,0,1,1,0,0
+onceballadlarge,1,fade,small,7,7,0,0,4,4,0,0,0,1,1,1,0,0
+onceballadlarge,1,fade,clamped,7,7,0,0,4,4,0,0,-1,0,1,1,0,0
+onceballadlarge,1,steady,ordinary,4,0,3,0,1,0,0,0,0,0,1,0,0,0
+onceballadlarge,1,steady,quarter,4,4,2,2,1,1,0,0,0,0,1,0,0,0
+onceballadlarge,1,steady,small,4,4,1,2,1,1,0,0,1,0,1,0,0,0
+onceballadlarge,1,steady,clamped,4,4,0,4,1,1,0,0,0,0,1,1,0,0

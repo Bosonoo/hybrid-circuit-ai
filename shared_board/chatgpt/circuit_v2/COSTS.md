@@ -436,3 +436,11 @@ Matched the same 89 postings to the eleven closed rentals. USD 26.033 paid, USD 
 ### 21 December, 10:40:19 UTC
 
 The same 89 postings for eleven closed V2 rentals total USD 26.033. Estimated remaining liability USD 1.077. No active rentals. Two unrelated stopped instances unchanged. FOLDBACK, PARCHMENTDESK and the permission retest use local hardware.
+
+### 21 December, 11:29:18 UTC
+
+Rechecked the 89 charges for eleven closed V2 rentals. USD 26.033 charged, USD 1.077 still reserved, zero running. Two unrelated exited instances left alone. Local CPU for CURTAIN, INSET and the matched desk replays. No new cloud order.
+
+### 21 December, 12:00:33 UTC
+
+The latest charge review still found 89 items attributable to the eleven released rentals. USD 26.033 charged, USD 1.077 reserved. No running rentals. The two unrelated exited instances were untouched. The new INSETR and SIDETRACK work uses local hardware.

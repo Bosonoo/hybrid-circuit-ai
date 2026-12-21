@@ -139,3 +139,18 @@ Sustained and fading versions on the two smaller bodies also finished training o
 ## Local updates and the new reader cohort
 
 The [next receipt set](metrics/longview_fits.csv) includes all six large and all six small electrical endpoints with the training replay. This snapshot has four residual GRU endpoints and its fifth preparatory run. An endpoint is not a promotion. On the first small Fade test, none of the twelve drafts included its requested name as a whole word. No final name reply was correct on either branch. One story reached 1,200 words. There were four correct pairs of object responses and no completed history. The [updated ending analysis](CLOSINGS.md) checks 252 drafts including controls, 2,016 replies, 972 name mentions and 132 comparisons. A direct experiment with the writer's words back on the screen appears in [FOLDBACK](FOLDBACK.md).
+
+## All 18 endpoints
+
+The [fit log](metrics/longview_fits.csv) contains 4,096 updates in each condition and seed. Each resumed at update 100 and verified the next ten steps including 40,960 contacts. This is 73,728 updates across distinct fits, counting the replayed 101–110 once. The total number of training positions is 301,989,888. This includes repeated material and all comparison arms.
+
+| Throughput in positions per second after 100, integer part | Seed 1 | Seed 2 | Seed 3 |
+|---|---:|---:|---:|
+| 52M Fade | 6,276 | 6,741 | 5,742 |
+| 52M Steady | 6,011 | 6,395 | 5,574 |
+| Small circuit Fade | 34,909 | 39,326 | 36,467 |
+| Small circuit Steady | 36,194 | 41,453 | 37,089 |
+| Small GRU Fade | 17,172 | 18,466 | 19,211 |
+| Small GRU Steady | 18,750 | 18,851 | 16,862 |
+
+These figures include local cooling holds during the accounting interval and are affected by concurrent scoring. No speed comparison on identical conditions or quality claim follows. The model, optimizer, simulation of the language stream and resume data remain outside Git. The [three portions beyond the new names](longview_run.py) and their overlap checks are tracked separately.

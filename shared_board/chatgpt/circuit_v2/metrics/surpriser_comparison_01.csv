@@ -23,3 +23,15 @@ onceballadlarge,2,earlier,1,parent,15,0,15,15,15
 onceballadlarge,2,fresh,1,reset,12,1,11,0,0
 onceballadlarge,2,fresh,1,ablated,11,0,11,0,0
 onceballadlarge,2,fresh,1,parent,9,0,9,4,4
+barebriefbase,2,earlier,1,reset,10,2,8,0,0
+barebriefbase,2,earlier,1,ablated,10,0,10,0,0
+barebriefbase,2,earlier,1,parent,8,0,8,1,1
+barebriefbase,2,fresh,1,reset,4,0,4,0,0
+barebriefbase,2,fresh,1,ablated,4,0,4,0,0
+barebriefbase,2,fresh,1,parent,2,0,2,0,0
+bareequalres,2,earlier,1,reset,14,2,12,1,1
+bareequalres,2,earlier,1,ablated,14,2,12,-1,-1
+bareequalres,2,earlier,1,parent,17,1,16,4,4
+bareequalres,2,fresh,1,reset,10,0,10,2,0
+bareequalres,2,fresh,1,ablated,9,0,9,-1,-1
+bareequalres,2,fresh,1,parent,10,1,9,5,3

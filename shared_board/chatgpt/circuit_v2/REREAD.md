@@ -43,6 +43,7 @@ In [CONSULTR](CONSULT.md), the same original note remains on disk. On one branch
 | Small circuit | 1 | Initial | 17 | 3 | 0 | 9 | 8 | 22 | 0 |
 | Small circuit | 1 | Earlier | 17 | 9 | 6 | 11 | 10 | 20 | 0 |
 | Small circuit | 1 | Fresh | 11 | 2 | 0 | 1 | 0 | 24 | 0 |
+| 52M circuit | 1 | Initial | 1 | 0 | 0 | 1 | 1 | 12 | 0 |
 | Small GRU | 1 | Initial | 4 | 0 | 0 | 3 | 0 | 6 | 0 |
 | Small GRU | 1 | Earlier | 4 | 3 | 1 | 3 | 0 | 7 | 0 |
 | Small GRU | 1 | Fresh | 20 | 3 | 0 | 5 | 0 | 14 | 0 |
@@ -59,7 +60,7 @@ Original writer, 24 requested openings per seed.
 
 | Writer | Started | File effect | All three | Joint | Strict | Confident error in strict | Shuffled strict |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Small circuit | 15 / 15 / 16 | 7 / 4 / 9 | 2 / 2 / 3 | 1 / 2 / 2 | 1 / 2 / 2 | 0 / 0 / 0 | 0 / 0 / — |
+| Small circuit | 15 / 15 / 16 | 7 / 4 / 9 | 2 / 2 / 3 | 1 / 2 / 2 | 1 / 2 / 2 | 0 / 0 / 0 | 0 / 0 / 0 |
 | 52M circuit | 19 / 15 / — | 8 / 8 / — | 6 / 8 / — | 6 / 8 / — | 6 / 8 / — | 2 / 1 / — | 0 / 0 / — |
 | Small GRU | 15 / 18 / — | 5 / 6 / — | 2 / 2 / — | 2 / 2 / — | 2 / 2 / — | 0 / 0 / — | 0 / 0 / — |
 
@@ -69,7 +70,7 @@ Original writer, 24 requested openings per seed.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Small circuit | 17 / 7 / — | 7 / 0 / — | 3 / 0 / — | 3 / 0 / — | 3 / 0 / — | 0 / 0 / — | 0 / 0 / — |
 | 52M circuit | 20 / — / — | 14 / — / — | 13 / — / — | 12 / — / — | 12 / — / — | 2 / — / — | 0 / — / — |
-| Small GRU | 15 / — / — | 5 / — / — | 1 / — / — | 1 / — / — | 1 / — / — | 0 / — / — | 0 / — / — |
+| Small GRU | 15 / 15 / — | 5 / 3 / — | 1 / 1 / — | 1 / 1 / — | 1 / 1 / — | 0 / 0 / — | 0 / — / — |
 
 The original menu is calculated from the recent and input activity before the spelling output. [TELLTALE](TELLTALE.md) asks what actually changes the choice. A useful check after an interruption can arise from a learned response to the meaning of the interruption. It is insufficient to attribute that choice to uncertainty about the next word.
 

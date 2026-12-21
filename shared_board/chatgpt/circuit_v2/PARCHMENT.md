@@ -65,3 +65,7 @@ Frozen large parent seed 1 with 31 valid opening lines of 32. The fresh 128 deci
 Fails overall and is very close to, but below, 80% needed. Fails the changed page test, four switches and zero unwanted actions. The 13 gains and three reversals trigger motor inspection given no new unsafe *visit*. A stricter rule on unsafe action type would exclude it. No promotion. Twelve beginnings across three panels were reprocessed in a second process. The synthetic exchange unit fixture initially compared decimal control values with round-tripped float32 values. It was corrected to generate the actual float32 values. No fit or criterion changed.
 
 An independent recount checked every case digest and reconstructed the choices. The first run of the public verification script stopped because the list of panels had not been imported. The fix imports the unchanged list. The rerun confirmed the verdict, including the trigger for [simulated actions](PARCHMENTDESK.md). It has no effect on the learner or the decisions.
+
+## First small fit
+
+The first small circuit registered 27→38 correct on the 128 fresh requests before movement. It beat context and reassignment by eleven each and gained ten against exchange. It met the paired internal-evidence and quiet criteria and failed overall accuracy and choice. See [equal-cost comparisons](DETOUR.md). A motor follow-up was triggered. This differs from the large model's failure on the quiet criterion.

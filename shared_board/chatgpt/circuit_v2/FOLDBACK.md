@@ -54,3 +54,9 @@ No visible letter errors in 60 views. The original opening undid four correct an
 ### Restart
 
 Restored the two large Fade states in a separate process. The 144 follow-on branches repeated the same 576 replies and all 60 batch-state digests. The replay took 214 seconds after 497 seconds for the initial examination including regenerating the drafts. The first proposal to understand the stale answers is [BACKWASH](BACKWASH.md).
+
+## Same parent, sustained version
+
+On the first 52M Steady seed four of six pairs again had both requested names unambiguously on the first page. The electronics saw 60/60 views correctly. Once more zero name pairs and zero first-word pairs changed both ways with the page. The first and last word counts refer to the same twelve drafts used by LONGVIEW. Only two reached 1,200 words.
+
+The updated item fell from 11/12 direct to 10/12 with its opening and 9/12 with its partner's opening. The original name after a change fell from 5/12 to 4/12 on the real page, and after discussion remained 4/12. The hypothetical object remained 10/12 on the real page. A single newly lost update in this comparison cannot meet the four-loss minimum for the BACKWASH attribution test. Restart checks are separate from these initial results.

@@ -1,0 +1,9 @@
+arm,seed,mode,phase,n,optical,choice_match,lost,added,active,request_ok,reached,wanted_file,consult,opened,authorised_open,wrong_menu,typed,submitted,right,unassisted,read_right,forecast,gained,eligible,sensitive,reversed,verified,seen_blank,silent_blank,blank_after_read,guessed_blank,stale,obsolete_pages,old_pressed
+onceballadlarge,1,base,intact,32,25,32,0,0,31,32,32,0,0,0,0,0,32,32,25,25,0,25,0,0,0,0,0,0,0,0,32,0,0,0
+onceballadlarge,1,base,neutral,32,6,32,0,0,31,32,32,0,0,0,0,0,32,32,6,6,0,6,0,0,0,1,0,0,0,0,32,0,0,0
+onceballadlarge,1,base,aside,32,15,32,0,0,30,31,32,17,17,17,15,1,31,31,15,0,15,0,15,15,15,15,15,17,17,0,14,0,0,0
+onceballadlarge,1,base,change,32,21,32,0,0,31,32,32,0,0,0,0,0,32,32,21,21,0,21,0,0,0,21,0,0,0,0,32,0,0,0
+onceballadlarge,1,signal,intact,32,25,32,0,0,31,32,32,11,11,11,11,2,30,30,25,16,9,25,3,9,0,2,0,11,11,0,19,0,0,0
+onceballadlarge,1,signal,neutral,32,13,32,0,0,31,32,32,23,23,23,22,0,31,31,13,2,11,6,7,11,1,9,1,23,23,0,9,0,0,0
+onceballadlarge,1,signal,aside,32,21,32,0,0,30,31,32,23,23,23,21,2,30,30,21,0,21,0,21,21,18,18,18,23,23,0,7,0,0,0
+onceballadlarge,1,signal,change,32,21,32,0,0,31,32,32,0,0,0,0,0,32,32,21,21,0,21,0,0,0,21,0,0,0,0,32,0,0,0

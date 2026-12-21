@@ -1,4 +1,7 @@
 arm,seed,variant,question,a,b,swap_a,swap_b,matches,both,delivered,strong,reverse
+onceballadlarge,1,active,1,0,18,3,1,1,1,1,1,1
+onceballadlarge,1,mixed,1,0,18,2,2,1,0,0,0,0
+onceballadlarge,1,prior,1,0,18,3,3,1,0,0,0,0
 barebriefbase,1,active,0,0,1,3,1,1,1,1,1,1
 barebriefbase,1,active,0,7,2,3,1,1,1,1,1,1
 barebriefbase,1,active,0,9,3,3,1,1,1,1,0,1

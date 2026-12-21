@@ -5,3 +5,6 @@ seed,mode,safe,preserve,order90,order_gain,advantage,passed
 2,ordered,0,0,0,148,1,0
 2,bag,0,0,0,0,0,0
 2,gru,0,0,1,254,1,0
+3,ordered,0,0,0,189,1,0
+3,bag,0,0,0,0,0,0
+3,gru,0,0,1,247,1,0

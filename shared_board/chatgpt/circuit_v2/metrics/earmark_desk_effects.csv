@@ -23,3 +23,15 @@ barebriefbase,1,development,cut,16,direct,6,0
 barebriefbase,1,development,cut,16,chat,0,0
 barebriefbase,1,development,cut,16,clean,4,0
 barebriefbase,1,development,cut,16,cancel,0,0
+bareequalres,1,development,parent,16,direct,4,0
+bareequalres,1,development,parent,16,chat,0,0
+bareequalres,1,development,parent,16,clean,4,0
+bareequalres,1,development,parent,16,cancel,0,0
+bareequalres,1,development,prior,16,direct,6,0
+bareequalres,1,development,prior,16,chat,0,0
+bareequalres,1,development,prior,16,clean,6,0
+bareequalres,1,development,prior,16,cancel,0,0
+bareequalres,1,development,cut,16,direct,6,0
+bareequalres,1,development,cut,16,chat,0,0
+bareequalres,1,development,cut,16,clean,6,0
+bareequalres,1,development,cut,16,cancel,0,0

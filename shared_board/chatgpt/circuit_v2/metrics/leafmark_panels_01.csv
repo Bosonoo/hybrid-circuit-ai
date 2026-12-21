@@ -9,8 +9,8 @@ balladlarge,1,orchard,transfer,true,12,12,0,2,0,0,11,12,12,0,2,0,1,2,0,10,0,0,12
 balladlarge,1,orchard,transfer,exchange,12,12,11,0,0,0,4,12,1,0,2,0,0,2,0,7,0,11,12,0,5,8,0,11,0,0,5,0
 balladlarge,2,orchard,draft,true,4,4,4,0,0,0,4,4,0,1,0,2,1,0,1,3,3,4,4,0,0,0,0,4,1,1,3,0
 balladlarge,2,orchard,draft,exchange,4,4,3,0,0,0,3,4,0,1,0,0,0,0,1,1,3,3,4,0,0,0,0,3,0,0,4,1
-balladlarge,2,orchard,transfer,true,8,8,8,3,1,1,8,8,0,0,1,0,1,1,0,8,0,8,8,3,8,8,0,8,4,4,7,1
-balladlarge,2,orchard,transfer,exchange,8,8,8,0,0,0,6,7,0,0,0,0,0,0,0,4,0,8,8,0,8,8,0,8,0,0,7,1
+balladlarge,2,orchard,transfer,true,12,12,12,5,1,1,12,12,0,0,2,1,1,2,0,11,0,12,12,5,12,12,0,12,5,5,11,1
+balladlarge,2,orchard,transfer,exchange,12,12,11,0,0,0,9,11,0,0,1,0,0,1,0,4,0,11,12,0,12,12,0,11,0,0,11,3
 briefbase,1,spindle,draft,true,4,3,3,3,0,0,3,3,0,0,0,0,0,0,0,3,2,4,4,3,0,0,0,4,2,2,3,0
 briefbase,1,spindle,draft,exchange,4,3,3,0,0,0,3,2,0,0,0,0,0,0,0,2,2,4,4,0,0,0,0,4,0,0,3,0
 briefbase,1,spindle,transfer,true,12,12,12,12,0,0,12,12,0,0,1,0,0,1,0,12,0,12,12,12,10,12,0,12,4,4,7,0
@@ -19,6 +19,10 @@ briefbase,1,orchard,draft,true,4,2,2,2,0,0,2,2,0,0,0,0,0,0,0,2,2,3,3,2,0,0,0,3,0
 briefbase,1,orchard,draft,exchange,4,2,2,0,0,0,2,1,0,0,0,0,0,0,0,2,2,3,3,0,0,0,0,3,0,0,2,0
 briefbase,1,orchard,transfer,true,12,12,12,12,0,0,12,12,0,0,1,3,1,1,0,12,0,12,12,12,12,12,0,12,5,5,1,0
 briefbase,1,orchard,transfer,exchange,12,12,11,0,0,0,10,11,0,0,1,1,0,1,0,7,0,11,12,0,0,1,0,11,0,0,7,0
+briefbase,2,orchard,draft,true,4,3,3,0,0,0,2,3,0,1,1,0,1,1,1,0,2,4,4,0,0,0,0,4,1,1,3,1
+briefbase,2,orchard,draft,exchange,4,3,3,0,0,0,3,3,0,1,0,0,0,0,1,0,2,4,4,0,0,0,0,4,0,0,3,0
+briefbase,2,orchard,transfer,true,12,12,12,1,0,0,12,12,0,0,0,5,0,0,0,7,0,12,12,1,0,0,0,12,4,4,3,0
+briefbase,2,orchard,transfer,exchange,12,12,3,0,0,0,11,12,9,0,1,2,0,1,0,1,0,3,12,0,0,0,0,3,0,0,5,0
 equalres,1,spindle,draft,true,4,4,4,0,0,0,3,4,0,0,1,0,0,1,0,1,2,4,4,0,0,0,0,4,1,1,3,0
 equalres,1,spindle,draft,exchange,4,4,4,0,0,0,2,2,0,0,0,0,0,0,0,1,2,4,4,0,0,0,0,4,0,0,4,0
 equalres,1,spindle,transfer,true,12,12,0,11,0,0,12,12,12,0,0,0,0,0,0,12,0,0,12,0,12,12,0,0,4,4,0,0

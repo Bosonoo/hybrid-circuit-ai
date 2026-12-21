@@ -1,2 +1,3 @@
 arm,seed,phase,eligible,min_strict,min_net,prop_loss,net_over_direct,first_pairs,first_net,reading,useful,optical,restarted,exposure,replies,digest,requester_pass,wording_pass
 onceballadlarge,1,fade,4,0,-1,4,-1,0,-1,0,0,60,1,496.53285220003454,70355bf464950fe33d3a01039724eaca52d763ae42419af04bba756f29435275,c79c537785e1e503ed337620bdb206045dfd9308898266506678822fffb0dcda,0,0
+onceballadlarge,1,steady,4,0,-1,1,0,0,0,0,0,60,1,685.8148798000184,6950d2d1f18064e656ce86fd2058cdaf75cd78d7de55dacfc4a1c4baaa867303,b1e9b9b17ef1257cb564c486aec48e59704b135a32513ffa9d358d509207680b,0,0

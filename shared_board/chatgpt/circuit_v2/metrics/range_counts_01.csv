@@ -1,0 +1,5 @@
+arm,seed,writer,usable,now,known,repair,spoil,exact,name,wait,route,missing,unstopped,miss_name,miss_transition,miss_action,miss_stop,miss_length,after_name,preferred,only_sampling,greedy,too_early,page,changed,both,saved,hurt
+onceballadlarge,1,parent,32,5,13,8,0,5,15,0,32,27,0,12,13,2,0,0,10,9,0,5,0,,,,,
+onceballadlarge,1,linked,32,7,28,21,0,7,18,0,32,25,0,12,12,1,0,0,11,20,0,7,0,9,11,1,5,3
+onceballadlarge,1,prior,32,2,6,5,1,2,12,0,32,30,0,12,16,2,0,0,10,12,2,4,0,,,,,
+onceballadlarge,1,cut,32,5,10,5,0,5,19,0,32,27,0,12,15,0,0,0,14,10,0,4,0,,,,,

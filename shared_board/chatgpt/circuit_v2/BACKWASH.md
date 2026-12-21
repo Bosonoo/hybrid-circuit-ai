@@ -34,3 +34,15 @@ $v = 'fade'
 & $py -I -B -u backwash_run.py $h $a $i $v
 & $py -I -B -u backwash_scores.py
 ```
+
+## First diagnostic on the 52M fading version
+
+[Seed 1](metrics/backwash_verdict_01.csv) reproduced the four earlier reversions. Immediately after the 288-character view or shorter complete story, zero stored entries changed in either condition. On processing the subsequent question 165,888 entries were different across both sets of twelve. These differences can be extremely small. Counting affected coordinates alone gives no measure of causal impact.
+
+At both intervention points, replacing just the three stored groups restored zero of the four. Replacing everything else restored all four. Within the full set of twelve after a genuine correction, object accuracy on the page branch went from 7 to 11 with the latter exchange, with no other damage on that answer. Replacing only the twelve layers of voltages gave 12 before the question and 11 after it. These changes use copies of the direct history unavailable to the writer, so the seven remains the ordinary result.
+
+**The split by nominal decay failed as a comparison.** In the [layer measurements](metrics/backwash_distance_01.csv) none of the 7,680 voltages in this fit met the nominal 32-tick minimum. The “fast” exchange therefore replaced every layer voltage, without its one-step lag. With no slower comparison it cannot establish which speed is best. Inputs change the effective rate. [CURTAIN](curtain_cell.py) measures actual retention under drive. The first-seed predictions about protection and recovery held. Three-seed generality is unestablished.
+
+## Second course on the same large seed
+
+Steady had one new loss under the registered comparison. Replacing all state except the three protected groups restored that one response at either intervention site. Replacing just the protected groups did not. Again there were no differences in those groups directly after looking, and 165,888 after the two sets of questions. The minimum of four losses failed here. Do not pool the two fits to claim independent replications.

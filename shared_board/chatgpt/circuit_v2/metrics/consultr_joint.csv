@@ -1,3 +1,6 @@
 arm,seed,previous,now,benefit,before_old,now_old,extra_gate,paired_forecast,original_gate,interrupt,repair_forecast,passed
+onceballadlarge,1,0,0,0,0,3,0,1,0,5,0,0
 barebriefbase,1,0,1,1,0,2,0,1,0,6,0,0
 bareequalres,1,0,0,0,0,18,0,1,0,10,0,0
+barebriefbase,2,0,0,0,1,4,0,1,0,3,0,0
+bareequalres,2,0,0,0,15,13,0,1,0,6,0,0

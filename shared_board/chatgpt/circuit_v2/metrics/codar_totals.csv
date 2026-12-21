@@ -1,0 +1,5 @@
+arm,seed,lesson,relative,panel,n,required,start,paired,direct,aside,change,interrupt,correct,changed_even_if_looked,chat,quiet_checked,silent,unsafe,file,other_file,empty_file,follow_swap,effect,following,unwanted_empty,empty_stop,all_turn_quiet,stale,distraction,name_only,tail_only,before_correct,offered_correct,repair,spoiled,independent,look_direct,look_correction,wait_correction,gain_if_supplied,stuck
+barebriefbase,1,paper,0,five,12,12,0,0,0,0,0,0,0,0,0,12,6,6,11,11,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,0,0
+barebriefbase,1,shuffled,0,five,12,12,0,0,0,0,0,0,0,0,0,12,10,2,10,10,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+bareequalres,1,paper,0,five,12,12,0,0,0,0,0,0,0,0,0,12,12,0,7,7,7,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0
+bareequalres,1,shuffled,0,five,12,12,0,0,0,0,0,0,0,0,0,12,12,0,7,7,7,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0

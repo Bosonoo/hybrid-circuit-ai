@@ -1,0 +1,46 @@
+# Let the remaining words begin where the name ends
+
+[Registration](LEDGER.md) · [First probe](CODALENGTH.md) · [New cases](codar_cases.py) · [Fit and transition](codar_fit.py) · [Simulator](codar_run.py) · [Results code](codar_scores.py) · [Tests](test_codar.py)
+
+This is the single revision of [CODA](CODA.md). The first version practised opening lines that always began with a three-piece name. In the first small fit a fourth piece could survive in the electrical bank but disappear when combined with the rest of the sentence. A longer unknown name gives a test of where the next words begin.
+
+## One change
+
+Let `x` be the 12 × 16 retrieved spelling currents, `s` the ordinary 16-sign stop code, `u` a learned series of 12 phrase currents and `g` its 12 mixing coefficients. Keep the same learned projections and change how their outputs line up.
+
+```text
+p(t) = softmax over t of 16 × mean(x[t] × s)
+y[j] = x[j] + sum for t from 0 through j of p(t) × g[j − t] × (u[j − t] − x[j])
+```
+
+Every possible stop contributes to the same output. This introduces a supplied assumption about the usefulness of the end of a word. It can interfere with other responses. No correct length, answer or menu decision is supplied in testing. A single spelling read is already available before any character is emitted. This calculation uses no future observed character.
+
+The revised and absolute fits have the same 76,842 trainable coefficients, the same 6,434 local state values and the same parent and hand. The precomputed 12 × 12 relative indices and masks are constants. A dense implementation adds a 12 × 12 by 12 × 16 multiply (2,304 multiply-accumulates per example per reading), a 192-element comparison, a 12-way softmax, matrix weighting, reduction and elementwise work. It does not run a substantially larger network. Compare wall times in the receipts. The zero mixer leaves inherited behaviour exactly intact before fitting.
+
+## Training and comparisons
+
+Use the exact earlier practice contact hashes for the aligned and shuffled lessons. Rebuild from each common parent. Identical order, loss and 1,536 updates with the original rates. Positive Files labels in practice, fixed word boundaries, tested literary patterns, letter interface and simulated hand are all inherited. Check exact agreement at restart from 100 through 110. Examine the 24 short openings, 12 longer and 12 new five-piece openings without adding any of these to the story practice. The original fit is replayed on the new length. These are matched simulated desktop visits, not an open-ended story test.
+
+Keep the previous whole-visit gates including losses on earlier notebook skills, exchanges of the actual delivered pages, quiet and the paired lesson margin. Separately test for at least six additional correct four-piece starts and at least four additional five-piece starts, no more than two lost three-piece starts in total, and at least four successful interrupted pairs at each longer length. A partial experiment cannot pass. The next process repeats the interruption from the writer's achieved visual state.
+
+```powershell
+& $py -B -m unittest test_codar
+foreach ($i in 1..3) {
+  foreach ($arm in 'barebriefbase','bareequalres','onceballadlarge') {
+    & $py -B -I -u codar_fit.py $h $arm $i
+    foreach ($lesson in 'paper','shuffled') {
+      & $py -B -I -u codar_run.py $h $arm $i $lesson
+      & $py -B -I -u codar_run.py $h $arm $i $lesson --restart
+      & $py -B -I -u codar_run.py $h $arm $i $lesson --legacy
+      & $py -B -I -u codar_run.py $h $arm $i $lesson --legacy --restart
+    }
+  }
+}
+& $py -B -I -u codar_scores.py
+```
+
+Use the matched absolute training results, spelling interface, optics, private models and state from CODA. `relative=0` denotes the unchanged model on the additional length. Its two other lengths remain in the CODA tables. The smaller residual GRU gets the same new projections. There is no equal-size large GRU. No operating system, command or private content is sent anywhere.
+
+## Baseline on five-piece names
+
+The two completed small seed 1 absolute baselines each miss all twelve starts on the five-piece panel, for both matched and shuffled teaching. Neither writer has a qualified start for measuring a continuation here. On the shorter four-piece spelling diagnostic, shifting the following phrase one position let the circuit pass nine of twelve provisional spellings and the GRU seven. In each model the original score on these was zero. These are evaluations of the earlier weights. Relative training is a separate comparison.

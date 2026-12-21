@@ -396,3 +396,11 @@ The V2 billing recheck found 89 posted lines for eleven closed resources, USD 26
 ### 21 December, 02:34:11 UTC
 
 The check still showed eleven closed V2 rentals and 89 provider lines, USD 26.033 posted for rental, disk and traffic. Keep USD 1.077 in reserve for late charges. No running rentals. Two unrelated exited resources left unchanged. REOPEN, CODA, CERTAINTY, RELEVANCE and ongoing language work used existing local hardware.
+
+### 21 December, 03:37:30 UTC
+
+Eleven V2 rentals are closed. The 89 provider lines still sum to USD 26.033 including rental, disk and traffic. Allow USD 1.077 for possible late charges. No rental running. Two unrelated exited entries left untouched. New history comparisons, local training, checks of the memory boundary and the notebook experiments use existing hardware. Transparent local file compression on 263 inactive project archives and checkpoints saved 7,462,839,915 allocated bytes. The before and after content hashes matched for each file.
+
+### 21 December, 04:17:28 UTC
+
+Checked 89 charge lines across eleven closed V2 rentals. Total posted USD 26.033 including disk and traffic. Keep USD 1.077 against delayed charges. No rental in operation. Two unrelated exited resources unchanged. Notebook, conflict, confidence and story work including HINGE and the ongoing LONGVIEW phase ran on existing hardware.

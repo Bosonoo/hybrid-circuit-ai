@@ -27,6 +27,8 @@ seed,arm,now,base,direct,natural,order,false_writes,false_natural,false_order,us
 3,barebriefbase,rival,original,4,2,3,3,1,1,0,0
 3,barebriefbase,rival,plain,0,0,1,0,0,0,0,0
 3,bareequalres,plain,original,0,0,2,2,0,0,0,0
+3,bareequalres,rival,original,1,0,1,0,0,0,0,0
+3,bareequalres,rival,plain,1,0,-1,-2,0,0,0,0
 3,bareballadlarge,plain,original,-3,6,3,10,10,1,0,0
 3,bareballadlarge,rival,original,0,11,16,13,11,1,0,0
 3,bareballadlarge,rival,plain,3,5,13,3,1,0,0,0

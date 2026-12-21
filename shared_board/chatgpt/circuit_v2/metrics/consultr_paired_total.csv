@@ -1,5 +1,11 @@
 arm,seed,head,n,normal,side,revision,paired,stale,replaced,first_wrong,matched,old_direct,new_direct,side_file,revision_file,side_clean,revision_clean,notice_press,edits,held,identified,notice_quiet,verified,restart
+onceballadlarge,1,first,24,0,0,8,0,0,16,24,12,0,16,0,0,0,15,0,0,0,0,48,24,bf41d9bb291129ab0364309cdecbadbc814d5cb6d612f90d1d074110c2967eb5
+onceballadlarge,1,course,24,1,2,2,0,3,3,23,12,0,16,6,8,2,3,0,0,0,2,48,24,76ff3b6c33a7877c61048e6aeb45c9d01ca48ba1cc694fa0ff099bde6ac54766
 barebriefbase,1,first,24,15,0,19,0,0,17,9,24,0,19,0,0,0,19,4,0,0,0,44,24,8110150f43b56122d343a7e3a95a5421a551e36241d7b1228744357bdcad31be
 barebriefbase,1,course,24,16,3,6,1,2,8,8,24,0,19,3,2,3,6,1,0,0,3,47,24,51cc3254436c2db6951ddf39ec23887d91546f5261932f712ee5a4a8190c3cbd
 bareequalres,1,first,24,7,0,16,0,0,16,17,24,0,16,0,0,0,16,0,0,0,0,48,24,00cf23748e41bab4b717990f15eef603ec9ae017452e469073b52cc1f4d8560f
 bareequalres,1,course,24,14,18,4,0,18,4,10,24,0,16,18,18,18,4,0,0,0,18,48,24,9ab0053baa22f9b6a4b4ba44828da45a3bcdcdff5f267e9e50cfea909196e819
+barebriefbase,2,first,24,2,0,2,0,1,15,22,6,0,19,0,0,0,15,0,8,0,0,48,24,ead504909f3029eeaf75b3d029c51369c351ad44c22149239d4043a722d33fd8
+barebriefbase,2,course,24,2,5,0,0,4,0,22,6,0,19,17,16,2,2,0,2,0,2,48,24,1623fecba8511a378f5d5a881b8959e762371da1657b89b419721fc9a3d886b8
+bareequalres,2,first,24,8,15,7,0,15,7,16,24,5,18,14,14,8,7,0,0,0,12,48,24,f10206c599501d953f1d1b2f5d89dabc944fbe293ad7d12dfb248c162871377b
+bareequalres,2,course,24,6,13,6,0,13,6,18,24,5,18,13,13,6,6,0,0,0,11,48,24,459c4eec7d6e137ff4dceddf88de017fb6d26634152f1f8713a9da345d417f53

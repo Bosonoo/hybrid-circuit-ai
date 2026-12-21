@@ -70,3 +70,7 @@ A secondary blank-page test initially counted the deliberate Files press itself 
 & $py -I -B -u coda_reader.py $h the_second_sentence
 & $py -I -B -u coda_reader.py $h the_second_sentence --verify
 ```
+
+## First matched residual GRU
+
+On the same 24 requests the GRU with matched pages wrote 15 openings correctly, completed 10 after an interruption and had five strong paper effects. The exchanged practice control wrote 16 correctly, completed eight after interruption and had zero strong effects. Their unsolicited counts were one and zero on this panel. Neither got any four-piece opening right. Both this GRU and the small electrical model showed effects under the strong page change and blank control. Their first seeds are comparisons of two small models. The result cannot isolate an advantage of electrical units. [Totals](metrics/coda_totals.csv) · [Decisions](metrics/coda_decisions.csv)

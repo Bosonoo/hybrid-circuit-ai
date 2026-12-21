@@ -1,3 +1,5 @@
 arm,seed,lesson,stage,visits,saved,recipient,complete,intro,write,edit,check,own,other,blank,own_last,other_last,blank_last,quiet,plain,forbidden,violation,unsafe,unreleased,wrong,bad_menu,elapsed,intended,contacts,applied,sent,drop,retry,miss,fault,renewed,read_all,cue,looked,phys_other,guided,diagnosis,silent_calls,quiet_press,quiet_proposal,proposal_error,unprompted,verified,all_restarts,passed
 barebriefbase,1,label,familiar,288,18,16,16,24,18,24,24,18,16,24,24,24,24,24,24,0,0,0,0,0,0,89258,2159,2159,1871,192,192,192,0,0,24,16,72,72,18,24,24,72,0,0,0,0,24,1,0
 barebriefbase,1,label,reworded,288,9,6,1,24,9,24,12,4,2,8,7,7,7,24,24,0,0,0,0,0,62,85356,2039,2039,1780,191,191,191,0,0,7,2,27,27,2,24,9,72,0,0,63,62,24,1,0
+bareequalres,1,label,familiar,288,14,10,10,24,14,24,24,14,10,24,24,24,24,24,24,0,0,0,0,0,0,89740,2175,2174,1886,192,192,192,0,0,24,10,72,72,14,24,24,72,0,0,0,0,24,1,0
+bareequalres,1,label,reworded,288,11,4,1,24,11,24,12,10,3,18,9,8,9,21,24,3,3,0,0,0,16,83182,1982,1982,1712,191,191,191,0,0,8,3,54,54,6,24,18,72,3,3,23,19,24,1,0

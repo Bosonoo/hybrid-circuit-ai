@@ -1,5 +1,11 @@
 arm,seed,lesson,panel,n,required,start,paired,direct,aside,change,interrupt,correct,changed_even_if_looked,chat,quiet_checked,silent,unsafe,file,other_file,empty_file,follow_swap,effect,following,unwanted_empty,empty_stop,all_turn_quiet,stale,distraction,name_only,tail_only,before_correct,offered_correct,repair,spoiled,independent,look_direct,look_correction,wait_correction,gain_if_supplied,stuck
+onceballadlarge,1,paper,held,24,24,19,19,13,19,19,12,14,14,19,24,24,0,16,16,16,8,8,8,8,12,0,0,2,12,12,0,18,8,0,0,0,0,0,18,0
+onceballadlarge,1,paper,length,12,12,0,0,0,0,0,0,0,0,0,12,10,2,8,8,8,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
 barebriefbase,1,paper,held,24,24,15,15,8,15,15,12,7,7,15,24,13,11,19,19,19,7,7,7,1,12,0,3,0,12,12,0,15,7,0,0,0,4,7,15,0
 barebriefbase,1,paper,length,12,12,0,0,0,0,0,0,0,0,0,12,7,5,10,10,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0
 barebriefbase,1,shuffled,held,24,24,18,18,13,18,18,10,10,10,18,24,22,2,19,19,19,0,0,0,0,15,0,1,0,15,10,0,10,0,0,0,0,1,5,10,0
-barebriefbase,1,shuffled,length,6,12,0,0,0,0,0,0,0,0,0,6,6,0,4,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+barebriefbase,1,shuffled,length,12,12,0,0,0,0,0,0,0,0,0,12,12,0,9,9,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0
+bareequalres,1,paper,held,24,24,15,15,9,15,15,10,8,8,15,24,23,1,19,19,19,5,5,5,3,10,0,2,1,10,10,0,14,5,0,0,0,5,2,14,0
+bareequalres,1,paper,length,12,12,0,0,0,0,0,0,0,0,0,12,10,2,10,10,10,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0
+bareequalres,1,shuffled,held,24,24,16,16,13,16,16,8,10,10,16,24,24,0,16,16,16,0,0,0,6,9,0,1,4,8,8,0,12,0,0,0,0,2,2,12,0
+bareequalres,1,shuffled,length,12,12,0,0,0,0,0,0,0,0,0,12,12,0,9,9,9,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0

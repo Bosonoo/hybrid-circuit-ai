@@ -1,3 +1,6 @@
 arm,seed,control,gain,better,selective,safety,old_ok,practical,passed
+onceballadlarge,1,0,0,0,0,0,0,0,0
 barebriefbase,1,0,1,0,0,1,0,0,0
 bareequalres,1,0,1,0,0,1,0,0,0
+barebriefbase,2,0,0,0,0,0,0,0,0
+bareequalres,2,0,0,0,0,1,0,0,0

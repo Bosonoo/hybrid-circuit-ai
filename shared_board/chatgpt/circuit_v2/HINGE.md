@@ -170,3 +170,20 @@ The private [reader](hinge_reader.py) checked all 576 drafts and 5,760 recorded 
 | One read | 8 / 17 | 5 / 20 | 8 / 20 |
 
 Forty-eight of those 144 attempts reached 1,200 words and stopped. Zero met the combined content and follow-up requirements. None therefore reached the strict criterion even before checking for repeated passages. The two parent histories and different lesson arms are not independent samples. Other model sizes and third-seed figures have separate rows.
+
+## Complete 52M comparison across three seeds
+
+The count unit is a trial on a request, with repeated requests across fits. Two 52M parents each get the original condition, ordinary continuation practice and rival practice. Each gets 12 first requests and 12 transfer requests. A request has a separate short sibling. This recount covers the 432 long attempts and keeps the 432 short siblings separate. The two small models are separate rows. Rebuild with `python -I -B narrator.py` after refreshing the three seed files.
+
+| Seed | Set | Trials | ≥1,200 and stopped | Also diverse | Also cleared overlap | Also kept required people and objects | All eight subsequent answers | Complete before overlap |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | Primary | 72 | 37 | 34 | 0 | 0 | 14 | 3 |
+| 2 | Primary | 72 | 22 | 20 | 0 | 0 | 26 | 0 |
+| 3 | Primary | 72 | 29 | 26 | 0 | 0 | 14 | 2 |
+| 1 | Transfer | 72 | 33 | 29 | 3 | 0 | 0 | 0 |
+| 2 | Transfer | 72 | 26 | 24 | 0 | 0 | 0 | 0 |
+| 3 | Transfer | 72 | 29 | 26 | 0 | 0 | 0 | 0 |
+
+The last two columns are independent counts. Of 176 drafts that ran long enough and stopped, 159 also had a four-word variety score of at least 0.90. Of those, three had no matched run of 32 or more words and at most 15% of words covered by matched eight-word spans in the combined comparison. None of those three also satisfied the character and object checks. For the strongest [transfer example](metrics/paired_narrator_transfer_reading.csv), 1,288 words and a longest match of 22 coexisted with a missing early signature and 4/8 later answers. No evidence here for general original long-form authorship. Overlap in the joint reference can include later or common material. It cannot establish which training sample caused an individual answer.
+
+[First requests](metrics/paired_narrator_primary.csv) · [Transfer](metrics/paired_narrator_transfer.csv) · [Receipts](metrics/paired_narrator_receipts.csv) · [Trace grader](narrator.py)

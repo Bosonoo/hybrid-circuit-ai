@@ -1,0 +1,6 @@
+actor,seed,version,conservative,distinct,examined,lower,menu,passed,sham,stored,switches,visible,proof
+barebriefbase,1,original,-1.0,20,40,0,4,0,0,4,3,4,01ee9a7d99f4b241162e0b25563f8db4c1a4618f076f72a12d9599e67ebc428a
+barebriefbase,1,effect,-0.5,22,44,0,2,0,0,2,2,2,b31735e5a4db8ba82ddcc1c98087fccf8aff05a5cd1fca85fccde6245e6dc8a4
+bareequalres,1,original,-1.5,18,36,5,8,0,0,8,5,8,5d1fa8b892933c56a6b55fc43416bd6beaaa80789ed5bc0891e26fc3c83c30bc
+bareequalres,1,effect,-1.5,24,48,6,2,0,0,2,7,2,ce12608aafc87108f952db43fd215b07825a0d173cd884b817209c2d777d7c4d
+onceballadlarge,1,original,0.0,20,40,0,4,0,0,4,0,4,53b575a0231d7590aacaadc628504ff5941f6de037b6a0ed457c83a4a957b9ae

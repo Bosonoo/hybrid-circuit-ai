@@ -1,0 +1,5 @@
+arm,seed,version,worst,prior_valid,full_valid,half_valid,prior_later,full_later,half_later,prior_both_recall,full_both_recall,half_both_recall,prior_both_whole,full_both_whole,half_both_whole,prior_line,full_line,half_line,prior_keep,full_keep,half_keep,prior_edit,full_edit,half_edit,prior_success,full_success,half_success,retain
+onceballadlarge,1,independent,8.333333333333334,7,46,26,1,45,21,0,21,2,0,0,0,0,9,0,0,24,2,36,35,42,0,3,0,0
+barebriefbase,1,independent,1.6666666666666667,6,33,18,0,30,3,0,10,0,0,0,0,0,14,1,0,13,1,0,0,0,0,0,0,0
+barebriefbase,1,reminded,1.6666666666666667,6,31,16,0,2,2,0,0,0,0,0,0,0,2,1,0,0,2,0,0,0,0,0,0,1
+bareequalres,1,independent,2.0833333333333335,4,23,8,2,16,5,0,2,1,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0

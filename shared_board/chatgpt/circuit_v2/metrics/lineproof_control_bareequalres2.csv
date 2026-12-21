@@ -1,0 +1,2 @@
+actor,seed,gate,total,maybe_read,maybe_base,maybe_right,maybe_light,maybe_best,maybe_hurt,maybe_repair,maybe_chosen_hurt,maybe_chosen_repair,actual_read,actual_base,actual_right,actual_light,actual_best,actual_hurt,actual_repair,actual_chosen_hurt,actual_chosen_repair,both_read,both_base,both_right,both_light,both_best,maybe_only,actual_only,must_separate,beyond_shared,receipt
+bareequalres,2,original,48,26,3,15,22,22,0,19,0,12,25,0,0,0,0,0,0,0,0,19,0,0,0,0,7,6,0,0,7473e635c4584f03de23eb2644743661830738bd5c2e81f70d37ca691bac79e8

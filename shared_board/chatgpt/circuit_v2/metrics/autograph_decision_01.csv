@@ -1,7 +1,16 @@
 arm,seed,version,pairs,worst_pp,lead,passes,qualifies,delayed,originals,actual,hypothetical,confusion,direct
+onceballadlarge,1,fade,0,0.0,0,0,0,1,7,36,0,10,0
+onceballadlarge,1,independent,0,16.666666666666668,0,0,0,45,46,35,24,15,1
+onceballadlarge,1,reminded,0,16.666666666666668,0,0,0,31,46,42,0,41,0
 barebriefbase,1,fade,0,0.0,0,0,0,0,6,0,0,0,0
 barebriefbase,1,independent,0,16.666666666666668,0,0,0,30,33,0,13,0,0
 barebriefbase,1,reminded,0,20.0,0,0,0,2,31,0,0,0,0
 bareequalres,1,fade,0,0.0,0,0,0,2,4,0,0,0,0
 bareequalres,1,independent,0,0.0,0,0,0,16,23,0,4,0,0
 bareequalres,1,reminded,0,2.0833333333333335,0,0,0,7,19,0,0,0,0
+barebriefbase,2,fade,0,0.0,0,0,0,3,4,0,0,0,0
+barebriefbase,2,independent,0,0.0,0,0,0,24,26,0,14,0,0
+barebriefbase,2,reminded,0,0.0,0,0,0,2,31,0,1,0,0
+bareequalres,2,fade,0,0.0,0,0,0,3,9,0,0,0,0
+bareequalres,2,independent,0,0.0,0,0,0,20,23,0,3,0,0
+bareequalres,2,reminded,0,0.0,0,0,0,10,24,0,0,0,0

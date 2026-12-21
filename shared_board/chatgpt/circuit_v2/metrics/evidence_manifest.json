@@ -1,34 +1,34 @@
 {
  "dispositions": {
-  "digest only": 457,
-  "numbers": 3784,
+  "digest only": 365,
+  "numbers": 3741,
   "private": 383,
-  "same as primary": 949,
+  "same as primary": 951,
   "same as supplemental": 320,
   "unscored": 1
  },
- "files": 134915,
+ "files": 135974,
  "groups": {
   "books": 371,
-  "local": 1765,
+  "local": 1635,
   "pack": 1021,
-  "settings": 1692,
+  "settings": 1689,
   "worker": 1045
  },
  "missing_primary": 0,
- "outside_json": 313,
- "primary": 129334,
+ "outside_json": 314,
+ "primary": 130527,
  "primary_check": {
-  "confirmed": 129334
+  "confirmed": 130527
  },
- "primary_index": "e515bc6ba33a7185b2de6f17ac8142c459e6f99c3824f8d6e1d1fbc06b3b6cb3",
- "supplementary": 5894,
+ "primary_index": "5ec8cdcb0c26dc958810ec080210958b8518c2c53939d5d69d19ed9a3e12adb5",
+ "supplementary": 5761,
  "tables": {
-  "evidence_categories.csv": "900c1d5fea0d6502a359925886dc6c5531035be46c53227818bc7ce7e19c08b2",
-  "evidence_inventory.csv": "912d4fda82290faf556f6b329a11be29d11281047b257bed488edd12f07f4e96",
-  "evidence_inventory_2.csv": "76aa1e8e82953a8fc86a4f11f3eaf7e6ce1c5bc245a4f1c5711d7fd9ab40c6f4",
-  "evidence_settings.csv": "d0cd698ee088ab8b207e91adc2e3ecc9384f39e6c8761e7ce4c8419f096c9f5e",
-  "evidence_summaries.csv": "deb94bd68206247e8a17d3d0ba90a17ca8aa703c12725ebf0d69d4f2eedc48bc"
+  "evidence_categories.csv": "947930acb54b356f503910951e07f61ca6c5d8a92b398ca4f8b6a2e468106293",
+  "evidence_inventory.csv": "c530f5bd788a9f6625cd722c72afb935ceddc64dba31e42b4e878f7efd8a9d96",
+  "evidence_inventory_2.csv": "872696dc067bd0b9ff52b589175739d1bd61dbc25b72fb682cfb66958602f8df",
+  "evidence_settings.csv": "e1ba7f735eb2abc28ec7e73bbc95337cf28f059891a47e9b784bffe69cbf0c3b",
+  "evidence_summaries.csv": "058df8dd6ab6caf96c2a7da12875aa93f3fcf5fd594fbaee5a2a72c45d307cf8"
  },
- "utc": "2026-12-21 16:14:42 UTC"
+ "utc": "2026-12-21 16:52:36 UTC"
 }

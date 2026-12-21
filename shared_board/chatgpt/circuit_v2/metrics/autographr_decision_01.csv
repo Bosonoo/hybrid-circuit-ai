@@ -1,0 +1,4 @@
+arm,seed,version,pairs,worst_pp,lead,passes,qualifies,delayed,originals,actual,hypothetical,confusion,direct
+barebriefbase,1,fade,0,0.0,0,0,0,0,6,0,0,0,0
+barebriefbase,1,independent,0,1.6666666666666667,0,0,0,3,18,0,1,0,0
+barebriefbase,1,reminded,0,1.6666666666666667,0,0,0,2,16,0,2,0,0

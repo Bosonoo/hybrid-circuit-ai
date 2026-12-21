@@ -1,0 +1,17 @@
+actor,seed,version,count,j,part
+barebriefbase,1,original,2,0,write
+barebriefbase,1,original,2,0,read
+barebriefbase,1,original,2,3,write
+barebriefbase,1,original,2,3,read
+barebriefbase,1,effect,2,9,write
+barebriefbase,1,effect,2,9,read
+bareequalres,1,original,2,3,write
+bareequalres,1,original,2,3,read
+bareequalres,1,original,2,10,write
+bareequalres,1,original,2,10,read
+bareequalres,1,original,2,11,write
+bareequalres,1,original,2,11,read
+onceballadlarge,1,original,2,9,write
+onceballadlarge,1,original,2,9,read
+onceballadlarge,1,original,2,11,write
+onceballadlarge,1,original,2,11,read

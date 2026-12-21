@@ -460,3 +460,7 @@ Read the grouped statement for 17–22 December, 14 of 14 groups with no subsequ
 ### 21 December, 16:26:52 UTC
 
 New check of the 14 billing groups over 17–22 December. All groups returned on one page. Eleven linked rentals, all closed. The 44 subentries, 43 nonzero, still total USD 26.033. Keep USD 1.077 set aside for USD 27.110 accounted. No active instances and no study rentals left. Two unrelated exited entries remain untouched. INKWELL, the revision, the midpoint and the replay studies run locally.
+
+### 21 December, 17:03:02 UTC
+
+Read all 14 billing groups for the same period and all 44 subentries, including one zero. Still USD 26.033 on 11 closed rentals, provision 1.077, total accounted 27.110. No running machines or retained study instances. Two unrelated exited records left alone. The writer stopping, event test and new paired teaching run locally.

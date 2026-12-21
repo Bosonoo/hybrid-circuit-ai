@@ -2,3 +2,6 @@ arm,seed,policy,mode,version,eligible,first,name,joint,gain,over_swapped,spoiled
 onceballadlarge,1,same,insulated,real,4,5,2,1,1,2,0,0,0,0
 onceballadlarge,1,paired,insulated,real,4,5,2,0,1,2,0,0,0,0
 onceballadlarge,1,reassigned,insulated,real,4,5,0,0,2,0,3,3,0,0
+barebriefbase,1,same,insulated,real,0,4,0,0,0,0,0,0,0,0
+barebriefbase,1,paired,insulated,real,0,4,0,0,0,0,0,0,0,0
+barebriefbase,1,reassigned,insulated,real,0,4,0,0,0,0,0,0,0,0

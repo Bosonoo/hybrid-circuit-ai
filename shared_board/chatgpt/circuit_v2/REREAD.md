@@ -77,7 +77,7 @@ Original writer, 24 requested openings per seed.
 | Writer | Started | File effect | All three | Joint | Strict | Confident error in strict | Shuffled strict |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Small circuit | 17 / 7 / — | 7 / 0 / — | 3 / 0 / — | 3 / 0 / — | 3 / 0 / — | 0 / 0 / — | 0 / 0 / — |
-| 52M circuit | 20 / 9 / — | 14 / 1 / — | 13 / 1 / — | 12 / 1 / — | 12 / 1 / — | 2 / 0 / — | 0 / — / — |
+| 52M circuit | 20 / 9 / — | 14 / 1 / — | 13 / 1 / — | 12 / 1 / — | 12 / 1 / — | 2 / 0 / — | 0 / 0 / — |
 | Small GRU | 15 / 15 / — | 5 / 3 / — | 1 / 1 / — | 1 / 1 / — | 1 / 1 / — | 0 / 0 / — | 0 / 0 / — |
 
 The original menu is calculated from the recent and input activity before the spelling output. [TELLTALE](TELLTALE.md) asks what actually changes the choice. A useful check after an interruption can arise from a learned response to the meaning of the interruption. It is insufficient to attribute that choice to uncertainty about the next word.

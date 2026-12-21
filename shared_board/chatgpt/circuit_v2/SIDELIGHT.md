@@ -28,3 +28,7 @@ foreach ($part in 'carry','fresh') {
 ```
 
 The first seed of every family chose threshold 1, catching no requested names in the 48 guided passages. Each had 24 opportunities labelled positive. Replaying them after restart matched. [LAMPMARK](LAMPMARK.md) separates timing, spelling and threshold choice under examiner control. Other seeds and actual story comparisons are pending.
+
+## All nine held timing exams
+
+24 reference opportunities in 48 paragraphs per fit. None of the nine found a single marked site. False requests per seed were 0/0/0 for small, 0/0/0 for GRU and 0/3/0 for large. Learned cutoffs were 1/.25/1, 1/.06/1 and 1/.08/.10 respectively. All nine repeated exactly. Thresholds under one can still emit requests in free writing. The first large seed had no requests across 3,118 and 20,098 opportunities. Its second seed requested twice on its continuations and neither earned a strict pass. [SIDELIGHTR](SIDELIGHTR.md) changes only the inputs to that decision.

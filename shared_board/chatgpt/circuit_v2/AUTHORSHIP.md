@@ -46,3 +46,27 @@ foreach ($phase in 'events','check','openings','retention','restart') {
 }
 & $py -I -B authorship_scores.py
 ```
+
+## Seed two check on an inactive chunk ending
+
+The first small writer preflight at seed 2 correctly halted at update 0. The comparison to the inherited model passed, but the new trace ended the full chunk at zero. Every writer contact in that chunk had already seen a reset. Requiring an active value after the last reset gave an invalid failure. The three first chunks had 53, 57 and 59 writer onsets with lexical activity, but just 1, 0 and 1 rows active as writer after their last reset. Preserve the stopped first attempt.
+
+For seed 2 writer only, in each family use [the wrapper](authorship_check.py). The same full 4,096 decisions must match, plus the 464 decisions through position 29, which has writer activity. Require nonzero values there and zero after complete padding. Require both random streams and parameters unchanged by preflight. No changed samples, labels, training or test scores. The small preflight and ten-update replay succeeded with 1,152 nonzero prefix values. [Evidence](authorship_prefix_scores.py).
+
+```powershell
+python -I -B -u authorship_check.py $h barebriefbase pre --attempt 2
+python -I -B -u authorship_check.py $h barebriefbase fit --attempt 1
+```
+
+Substitute `bareequalres` and `onceballadlarge` with attempt 1 on those two preflights. Earlier trials keep the original invocation.
+
+## First large comparison
+
+All 24 free openings qualified. Only one of twelve requests produced different answers across the two draws. Each opening goes through four scenarios, two questions of each of three kinds per scenario. The following counts are out of 192 each. The same openings recur.
+
+| Source of extra evidence | Original case | Current case | Implied destination | Total answers | After erasing extra values |
+|---|---:|---:|---:|---:|---:|
+| Writer | 180 | 95 | 93 | 368 | 340 |
+| Owner | 178 | 94 | 96 | 368 | 372 |
+
+The writer trace recovered the original case better than its erased condition, 180 vs 152. For the current case after an actual change it got 38/96 vs 50/96 after erasure. Its complete scenarios fell from 16/96 erased to 8/96 intact. Giving the opening explicitly yielded 311 vs 324 total and using the familiar syntax yielded 368 vs 352. No complete start in any of these six exams. They have restart receipts. No comparison winner on this evidence.

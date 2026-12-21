@@ -20,3 +20,9 @@ bareequalres,2,rms,8,30,13,13,3,3,4,3,0,48
 onceballadlarge,3,centred,8,32,13,13,3,3,6,3,0,48
 onceballadlarge,3,tanh8,8,27,12,13,3,2,6,3,0,48
 onceballadlarge,3,rms,8,32,13,13,3,3,6,3,0,48
+barebriefbase,3,centred,8,29,7,7,3,3,0,0,0,48
+barebriefbase,3,tanh8,8,25,6,7,3,2,0,0,0,48
+barebriefbase,3,rms,8,29,7,7,3,3,0,0,0,48
+bareequalres,3,centred,8,32,16,16,3,3,9,8,0,48
+bareequalres,3,tanh8,8,26,15,16,3,2,9,8,0,48
+bareequalres,3,rms,8,32,16,16,3,3,9,8,0,48

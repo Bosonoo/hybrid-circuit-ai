@@ -7,3 +7,7 @@ onceballadlarge,1,steady,ordinary,4,0,3,0,1,0,0,0,0,0,1,0,0,0
 onceballadlarge,1,steady,quarter,4,4,2,2,1,1,0,0,0,0,1,0,0,0
 onceballadlarge,1,steady,small,4,4,1,2,1,1,0,0,1,0,1,0,0,0
 onceballadlarge,1,steady,clamped,4,4,0,4,1,1,0,0,0,0,1,1,0,0
+barebriefbase,1,fade,ordinary,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,fade,quarter,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,fade,small,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,fade,clamped,0,0,0,0,0,0,0,0,0,0,0,0,0,0

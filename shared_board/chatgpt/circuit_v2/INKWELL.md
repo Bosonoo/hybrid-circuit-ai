@@ -56,3 +56,17 @@ INKWELLR adds a single supplied persistent trace for the visually accepted, none
 ```
 
 Repeat for each actor and seed from the original run. The exact gate includes no lost delayed answers, no lost continuations, no additional wrong commitments and zero initial seeks. The earlier study and both results remain visible.
+
+## Final comparison of these two versions
+
+[Revised outcomes](metrics/inkwellr_summary_01.csv) · [Changes from the original](metrics/inkwellr_comparison_01.csv) · [Did uncertainty help?](REVISIT.md)
+
+The table gives all 24 starts per seed in seed order. Success is the joint test on the same submitted opening with separate restored continuations, delays and quiet branches. The gain and harm columns compare the actual continuation with access denied on the same request after the same opening. Denial also removes the journey to Files. File use needs a page read with correct light. Three separate seeds share the cases.
+
+| Writer | Complete before | Complete after | Successful continuations after | Successful with access denied after | File visits after | Fixed / spoiled after |
+|---|---|---|---|---|---|---|
+| Small | 4, 3, 0 | 4, 5, 0 | 4, 5, 9 | 1, 5, 9 | 8, 1, 0 | 3/0, 0/0, 0/0 |
+| Small GRU | 1, 2, 0 | 3, 2, 0 | 4, 2, 0 | 2, 2, 0 | 11, 0, 7 | 2/0, 0/0, 0/0 |
+| Large | 15, 9, 16 | 16, 13, 16 | 16, 14, 19 | 17, 18, 20 | 1, 5, 2 | 0/1, 0/4, 0/1 |
+
+The revision eliminated all initial looks, with original counts 18, 22, 0 for the small circuit, 24, 22, 0 for the GRU, and 2, 24, 0 for the large. None of the nine revised tests qualified. All restarted. The large writers got the same continuation totals on a blank page as on their own page. Equal counts alone do not imply equal trajectories. The earlier and revised six large tests both produced **zero net positive evidence from inspection** on this endpoint. Do not infer that their improved complete scores are a result of reading the file.

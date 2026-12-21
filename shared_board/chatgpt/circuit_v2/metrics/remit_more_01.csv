@@ -2,3 +2,6 @@ arm,seed,policy,version,eligible,first,full,blank,over_swapped,passed
 onceballadlarge,1,same,real,4,2,0,0,0,0
 onceballadlarge,1,paired,real,4,2,0,0,0,0
 onceballadlarge,1,reassigned,real,4,1,0,0,0,0
+barebriefbase,1,same,real,0,0,0,0,0,0
+barebriefbase,1,paired,real,0,0,0,0,0,0
+barebriefbase,1,reassigned,real,0,0,0,0,0,0

@@ -1,0 +1,173 @@
+"""SIGHTLINE. Keep the writer, file choice and hand. Retain covered menu light on a missed mark."""
+from pathlib import Path
+import argparse
+import time
+import sys
+import numpy as np
+import torch
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import inkwell_cases as task
+import inkwellr_run as control
+import afterimage_cell as sight
+from inkwell_run import visit,save,replay_existing
+from notepad_desk import replay_scene,checkpoint,restore_state,fingerprint
+from marginalia_run import read,store,digest,signature
+
+SEAL="5501e8426758a6a80ed3eab72b79741c0ceea4a011933507cb673cb5cff4855b"
+EDITOR=6000
+LIMIT=64
+CODE=("afterimage_cell","sightline_run","inkwellr_cell","inkwellr_run","inkwell_cases","inkwell_cell","inkwell_run","marginalia_run","marginalia_cell",
+      "bookplate_cell","bookplate_run","bookplate_world","bookplate_cases","notepad_desk",
+      "notepad_cases","daybook_cell","doorway_cell","doorway_world","ribbon_cell",
+      "ribbon_port","ribbon_screen","keyway_world","keyway_cell","keywayr_cell",
+      "selfname_cases","autograph_cases","autograph_course","autograph_play")
+PHASE=("pilot","all","restart")
+
+
+class Hand(sight.Retina):
+    def __init__(self,source):
+        super().__init__(source,True)
+        self.seed=source.seed
+        self.birth=source.birth
+
+
+def folder(h,a,i):
+    return h/("v2sightline"+a+str(i))
+
+
+def spec(h,a,i):
+    cfg=control.spec(h,a,i)
+    p=control.folder(h,a,i)
+    loaded=read(p/"settings.json")
+    assert all(loaded[n]==v for n,v in cfg.items())
+    hashes=[digest(p/("pair"+str(j)+".json")) for j in task.VISITS]
+    assert read(p/"restart.json")==dict(config=digest(p/"settings.json"),checks=hashes,restored=1)
+    assert cfg["protocol"]==SEAL and sight.MAXAGE==12 and sight.CURRENTS==1769
+    return dict(**dict(cfg,files={k:digest(Path(__file__).with_name(k+".py")) for k in CODE}),
+          baseline=digest(p/"settings.json"),baseline_restart=digest(p/"restart.json"),
+          age=sight.MAXAGE,extra_state=sight.CURRENTS,extra_weights=0)
+
+
+def construct(h,a,i):
+    c,actors,tiles=control.construct(h,a,i)
+    assert c==read(control.folder(h,a,i)/"settings.json")
+    c.update(spec(h,a,i))
+    return c,[Hand(r) for r in actors],tiles
+
+
+def pair(h,a,i,j,suite,restart=False):
+    cfg,actors,tiles=suite
+    p=folder(h,a,i)
+    file=p/("pair"+str(j)+".json")
+    if file.exists() and not restart:
+        return replay_existing(file,cfg)
+    if restart:
+        assert file.exists()
+        replay_existing(file,cfg)
+    tape={}
+    actions={}
+    saved={}
+    def keep(d,phase,carry):
+        if carry is None:
+            return
+        key=phase+str(j)+"_"+str(d)
+        path=p/(key+".pt")
+        if restart:
+            assert path.is_file()
+        saved[key]=checkpoint(path,carry)
+        if restart:
+            for_resume[d,phase]=restore_state(path)
+            assert fingerprint(for_resume[d,phase][0])==fingerprint(carry[0])
+            assert for_resume[d,phase][1]==carry[1]
+        else:
+            for_resume[d,phase]=carry
+    for_resume={}
+    sheets={}
+    for d in task.SAMPLES:
+        req=task.row(j,d)
+        first,sheets[d]=visit(actors,tiles,req,tape,actions,None,"","intro","own")
+        keep(d,"start",first)
+    for d in task.SAMPLES:
+        if (d,"start") not in for_resume:
+            continue
+        req=task.row(j,d)
+        start=for_resume[d,"start"]
+        visit(actors,tiles,req,tape,actions,start,sheets[d],"quiet","own")
+        later,page=visit(actors,tiles,req,tape,actions,start,sheets[d],"check","own")
+        keep(d,"aside",later)
+        for k,phase,doc in (("write","start",sheets[d]),("read","aside",page)):
+            if (d,phase) not in for_resume:
+                continue
+            for arm in task.BRANCH:
+                view={"own":doc,"deny":doc,"blank":"","swap":sheets[1-d]}[arm]
+                key=str(d)+"_"+k+"_own"
+                if arm!="own" and tape[key]["receipt"]["first"]!=3:
+                    # Identical policy inputs up to the first decision. A screen
+                    # that never opened is invisible. Recheck every applied move.
+                    original=tape[key]
+                    twin=str(d)+"_"+k+"_"+arm
+                    moves=actions[key]
+                    _,content=replay_scene(tiles,req,k,original["cursor"],view,moves,
+                                           original["receipt"],original["text"])
+                    tape[twin]=dict(original,condition=arm,doc=view,stored=content,shared=key)
+                    actions[twin]=moves
+                else:
+                    visit(actors,tiles,req,tape,actions,for_resume[d,phase],view,k,arm)
+                    if arm!="own":
+                        alt=str(d)+"_"+k+"_"+arm
+                        t=tape[alt]["receipt"]
+                        assert t["before"]==tape[key]["receipt"]["before"]
+                        assert t["visible"]==tape[key]["receipt"]["visible"]
+                        if arm=="deny":
+                            assert not t["page_calls"] and t["first"]!=3
+                        elif t["appeared"]>=0:
+                            assert t["appeared"]==tape[key]["receipt"]["appeared"]
+                            u=t["appeared"]
+                            assert np.array_equal(actions[alt][:u],actions[key][:u])
+    batch=dict(config=signature(cfg),j=j,checkpoints=saved,
+               segments={k:z["receipt"] for k,z in tape.items()})
+    # Canonicalise cursor coordinates before the private round trip.
+    for v in tape.values():
+        if v["cursor"] is not None:
+            v["cursor"]=[float(n) for n in v["cursor"]]
+    save(file,batch,actions,tape)
+    return replay_existing(file,cfg)
+
+
+@torch.inference_mode()
+def run(h,a,i,phase):
+    torch.set_num_threads(1)
+    torch.use_deterministic_algorithms(True)
+    t=time.monotonic()
+    suite=construct(h,a,i)
+    cfg=suite[0]
+    p=folder(h,a,i)
+    p.mkdir(exist_ok=True)
+    meta=p/"settings.json"
+    if not meta.exists() and phase!="restart":
+        store(meta,cfg)
+    assert cfg==read(meta)
+    print(a,i,phase,cfg["practice"],cfg["right"],cfg["confident"],cfg["added"],flush=True)
+    seen=[]
+    for j in task.VISITS:
+        data=pair(h,a,i,j,suite,phase=="restart")
+        jumps=list(data["segments"].values())
+        print(j,len(jumps),sum(x["ticks"] for x in jumps),
+              sum(x["complete"] for x in jumps),round(time.monotonic()-t,2),flush=True)
+        seen.append(digest(p/("pair"+str(j)+".json")))
+        if phase=="pilot":
+            return
+    done=p/("restart.json" if phase=="restart" else "result.json")
+    complete=dict(config=digest(meta),checks=seen,restored=int(phase=="restart"))
+    if not done.exists():
+        store(done,complete)
+    assert read(done)==complete
+
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("h",type=Path)
+    cli.add_argument("a",choices=task.ACTORS)
+    cli.add_argument("i",type=int,choices=task.SEEDS)
+    cli.add_argument("phase",choices=PHASE)
+    run(**vars(cli.parse_args()))

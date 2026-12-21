@@ -1,3 +1,5 @@
 arm,seed,version,eligible,first,full,blank,over_swapped,passed
 onceballadlarge,1,real,4,2,0,0,0,0
 onceballadlarge,1,swapped,4,0,0,0,0,0
+barebriefbase,1,real,0,0,0,0,0,0
+barebriefbase,1,swapped,0,0,0,0,0,0

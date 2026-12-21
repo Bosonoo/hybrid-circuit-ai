@@ -15,3 +15,15 @@ At the 24 marked sites the learned score was stronger than all earlier positions
 Ordering an inspection at the exact target gave 14/24 correct insertions with a space and 11 followed by more letters. Denied and blank 0/24. Changing only the visible opening name produced the new one in 16 cases, with 13 successful transfers requiring correct behaviour on both visible versions and a miss under denial. All visible prefixes were read exactly. Both processes agreed. This is evidence that the returned spelling can be useful if the right time is known.
 
 An important qualification comes from a [spacing check](metrics/lampmark_spacing.csv). The original unspaced contact had **16 correct letter sequences**, but every one of them ran into the previous word. Correct spacing brought valid insertions from zero to 14, while two fewer letter sequences were correct. This distinction was examined after seeing the first result. Run `python -I -B lampmark_words.py $h --build` to add new fits and rerun without `--build` to verify.
+
+## All three seeds
+
+[Recorded outcomes](metrics/lampmark_scores_01.csv) and [rank comparisons](metrics/lampmark_ranks_01.csv). Each triplet follows seed order. Use 24 marked sites per fit.
+
+| Writer | Learned score above every earlier site | Best hits under two false calls | Forced correct name and space | Correct and then more letters | Both-way page transfer |
+|---|---|---|---|---|---|
+| Small | 6, 4, 0 | 1, 0, 0 | 14, 4, 17 | 14, 4, 17 | 12, 3, 16 |
+| Small GRU | 2, 1, 4 | 0, 0, 1 | 15, 11, 14 | 14, 9, 13 | 13, 8, 13 |
+| Large | 0, 0, 7 | 0, 0, 2 | 14, 7, 10 | 11, 7, 9 | 13, 6, 7 |
+
+Even allowing the examiner to optimise the threshold on these very cases, the best large result was 2/24. Forced timing puts the same writers in a much better position. All nine match on repeat. Recurrent state, spelling, marker selection, request timing and full prose have different failure modes.

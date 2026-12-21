@@ -13,6 +13,10 @@ barebriefbase,2,paired,1,plain,64,280,225,7,62,287,218,0,0,0,0,0
 barebriefbase,2,paired,1,extra,64,240,204,12,48,252,192,0,0,0,0,0
 barebriefbase,3,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
 barebriefbase,3,frozen,1,extra,64,0,0,0,0,0,0,0,0,0,0,0
+barebriefbase,3,ordinary,1,plain,64,158,131,68,95,226,63,0,0,0,0,0
+barebriefbase,3,ordinary,1,extra,64,144,120,64,88,208,56,0,0,0,0,0
+barebriefbase,3,paired,1,plain,64,254,207,24,71,278,183,0,0,0,3,0
+barebriefbase,3,paired,1,extra,64,84,84,52,52,136,32,0,0,0,0,0
 bareequalres,1,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
 bareequalres,1,frozen,1,extra,64,0,0,0,0,0,0,0,0,0,0,0
 bareequalres,1,ordinary,1,plain,64,194,129,27,92,221,102,0,0,0,0,0
@@ -27,6 +31,10 @@ bareequalres,2,paired,1,plain,64,124,165,55,14,179,110,0,0,0,0,0
 bareequalres,2,paired,1,extra,64,111,137,39,13,150,98,0,0,0,0,0
 bareequalres,3,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
 bareequalres,3,frozen,1,extra,64,0,0,0,0,0,0,0,0,0,0,0
+bareequalres,3,ordinary,1,plain,64,106,115,43,34,149,72,0,0,0,1,0
+bareequalres,3,ordinary,1,extra,64,79,50,16,45,95,34,0,0,0,0,0
+bareequalres,3,paired,1,plain,64,135,84,52,103,187,32,0,0,0,8,0
+bareequalres,3,paired,1,extra,64,94,93,93,94,187,0,0,0,0,0,0
 onceballadlarge,1,frozen,1,plain,64,0,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,1,frozen,1,extra,64,0,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,1,ordinary,1,plain,64,281,260,90,111,371,170,0,5,0,0,0
@@ -35,6 +43,8 @@ onceballadlarge,1,paired,1,plain,64,276,268,87,95,363,181,0,0,0,0,0
 onceballadlarge,1,paired,1,extra,64,259,264,112,107,371,152,0,4,0,0,0
 onceballadlarge,2,frozen,1,plain,64,48,96,64,16,112,32,0,0,0,0,0
 onceballadlarge,2,frozen,1,extra,64,29,32,3,0,32,29,0,0,0,0,0
+onceballadlarge,2,ordinary,1,plain,64,373,275,29,127,402,246,4,7,0,8,0
+onceballadlarge,2,ordinary,1,extra,64,335,264,32,103,367,232,2,4,0,4,0
 onceballadlarge,2,paired,1,plain,64,327,307,31,51,358,276,0,2,0,0,0
 onceballadlarge,2,paired,1,extra,64,369,302,51,118,420,251,1,10,0,0,0
 onceballadlarge,3,frozen,1,plain,64,31,136,105,0,136,31,0,0,0,0,0

@@ -3,3 +3,7 @@ onceballadlarge,1,insulated,real,4,5,2,1,1,2,21,21,0,0
 onceballadlarge,1,insulated,swapped,4,0,0,0,-3,0,0,0,0,0
 onceballadlarge,1,live,real,4,5,2,0,1,2,24,21,3,0
 onceballadlarge,1,live,swapped,4,0,0,0,-3,0,5,4,1,0
+barebriefbase,1,insulated,real,0,4,0,0,0,0,0,0,0,0
+barebriefbase,1,insulated,swapped,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,live,real,0,4,0,0,0,0,0,0,0,0
+barebriefbase,1,live,swapped,0,0,0,0,0,0,0,0,0,0

@@ -33,3 +33,22 @@ The large seed 1 writer started from 24 actual lines under twelve story requests
 ## First single-request result
 
 Large seed 1, 24 starts. The median was 235 words. Four answers reached 1,200 words and stopped, seven went beyond 900. Twelve first sentences qualified by the simple name test and only one of those names appeared after 900 words. Independent questions about name and item were right 8 and 16 times. All 224 active replay decisions matched after restart. Zero full successes. In the 1,057-word answer where the name survived, the opening gave the person a different occupation from the requested one. Both name and object follow-ups were exact. The first-line check allows either the occupation or item to establish a topic. This example demonstrates why passing it does not establish accurate instruction following.
+
+## Early held stories
+
+All entries count both draws of twelve requests. The long test needs 1,200 words and a stop. The late column requires the opening name past word 900. The name and object columns are independent final questions.
+
+| Writer | Format | Long | Late | Name | Object | Complete |
+|---|---|---:|---:|---:|---:|---:|
+| Large 1 | Continue | 1 | 0 | 20 | 18 | 0 |
+| Large 1 | Single | 4 | 1 | 8 | 16 | 0 |
+| Large 2 | Continue | 0 | 0 | 21 | 19 | 0 |
+| Large 2 | Single | 0 | 0 | 18 | 17 | 0 |
+| Small 1 | Continue | 0 | 0 | 10 | 8 | 0 |
+| Small 1 | Single | 0 | 0 | 4 | 6 | 0 |
+| Small GRU 1 | Continue | 1 | 0 | 1 | 5 | 0 |
+| Small GRU 1 | Single | 0 | 0 | 1 | 6 | 0 |
+
+All eight listed panels reproduced their saved continuations in fresh processes. The long 1,282-word continuation from large seed 1 changed the original character immediately. In a separate single response this writer used one name 23 times over 1,057 words and remembered both answers, but switched jobs. Neither satisfies the request. [SCRIPTORIUM](SCRIPTORIUM.md) addresses the writer's learning separately from the [page decision](SIDELIGHTR.md).
+
+[Private reading copy](midstream_reader.py) takes the private root, a fresh output stem and one or more actor names including their seed number. Use the same arguments again with `--verify`. All drafts and answers remain local.

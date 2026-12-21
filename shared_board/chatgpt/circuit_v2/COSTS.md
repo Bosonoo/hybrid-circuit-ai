@@ -476,3 +476,7 @@ Read-only invoice and instance check. Still 14 groups on one page, 11 matched cl
 ### 21 December, 19:24:22 UTC
 
 Read-only recheck showed 14 billing groups on one page. All 11 project contracts were closed, with 44 subentries of which 43 were nonzero. Still USD 26.033 charged, 1.077 provision, 27.110 accounted through this check against the USD 200 ceiling. No project instance, no active rental. Two unrelated exited entries unchanged. The new training, teaching probes and simulations ran locally.
+
+### 21 December, 20:43:47 UTC
+
+All 14 billing groups still fit one page. 11 closed project contracts with 44 items, 43 nonzero, total USD 26.033. Allowance for reconciliation USD 1.077. Accounted USD 27.110 against the USD 200 ceiling. No project instance present. No running rental. Two unrelated exited records left untouched. All new work uses local resources. No third-party model or messaging service.

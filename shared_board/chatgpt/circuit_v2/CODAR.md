@@ -65,3 +65,7 @@ The matched writer gained 2, 6 and 4 openings over absolute alignment. However, 
 ## First small GRU comparison
 
 [Matched counts](metrics/codar_totals.csv) on three, four and five pieces gave 15 / 4 / 7 openings, 10 / 4 / 4 interrupted completions and 5 / 2 / 1 full paper effects. The first denominator is 24 and the others are twelve. With shuffled training the openings were 21 / 9 / 9 and page effects 0 / 0 / 0. The revised matched writer lost one old example in each of opening, correction and reading, which is within the earlier retention tolerance. The forecast of failure with the expected pattern of changes missed this time. The [combined gate](metrics/codar_decisions.csv) still fails. A correct beginning and a plausible ending can occur together without using a specific earlier page.
+
+## First matched GRU
+
+In the boundary revision the aligned small GRU began 15/24 regular stories, 4/12 four-piece and 7/12 five-piece. Gains in openings over the earlier rule were 0, 4 and 7. Corresponding interrupted successes were 10, 4 and 4, including 5, 2 and 1 with strong paper effects. No five-piece revised story succeeded after a genuine correction. No recorded unsafe histories on those three panels. The shuffled controls started 21, 9 and 9, with zero strong effects. Like the small circuit, the GRU failed the overall criterion. [Decisions](metrics/codar_decisions.csv) · [By panel](metrics/codar_totals.csv)

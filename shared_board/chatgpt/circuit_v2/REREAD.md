@@ -59,16 +59,16 @@ Original writer, 24 requested openings per seed.
 
 | Writer | Started | File effect | All three | Joint | Strict | Confident error in strict | Shuffled strict |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Small circuit | 15 / — / — | 7 / — / — | 2 / — / — | 1 / — / — | 1 / — / — | 0 / — / — | 0 / — / — |
+| Small circuit | 15 / 15 / — | 7 / 4 / — | 2 / 2 / — | 1 / 2 / — | 1 / 2 / — | 0 / 0 / — | 0 / 0 / — |
 | 52M circuit | 19 / — / — | 8 / — / — | 6 / — / — | 6 / — / — | 6 / — / — | 2 / — / — | 0 / — / — |
-| Small GRU | 15 / — / — | 5 / — / — | 2 / — / — | 2 / — / — | 2 / — / — | 0 / — / — | 0 / — / — |
+| Small GRU | 15 / 18 / — | 5 / 6 / — | 2 / 2 / — | 2 / 2 / — | 2 / 2 / — | 0 / 0 / — | 0 / — / — |
 
 [Revised writer](CODAR.md), same count and same interpretation.
 
 | Writer | Started | File effect | All three | Joint | Strict | Confident error in strict | Shuffled strict |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Small circuit | 17 / — / — | 7 / — / — | 3 / — / — | 3 / — / — | 3 / — / — | 0 / — / — | 0 / — / — |
-| 52M circuit | — / — / — | — / — / — | — / — / — | — / — / — | — / — / — | — / — / — | — / — / — |
+| 52M circuit | 20 / — / — | 14 / — / — | 13 / — / — | 12 / — / — | 12 / — / — | 2 / — / — | 0 / — / — |
 | Small GRU | 15 / — / — | 5 / — / — | 1 / — / — | 1 / — / — | 1 / — / — | 0 / — / — | 0 / — / — |
 
 The original menu is calculated from the recent and input activity before the spelling output. [TELLTALE](TELLTALE.md) asks what actually changes the choice. A useful check after an interruption can arise from a learned response to the meaning of the interruption. It is insufficient to attribute that choice to uncertainty about the next word.
@@ -79,7 +79,7 @@ The original menu is calculated from the recent and input activity before the sp
 
 | Writer | Named | Open | Items | Two different | Unwanted Writes |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Small circuit | 11 / — / — | 4 / — / — | 2 / — / — | 0 / — / — | 8 / — / — |
+| Small circuit | 11 / 14 / — | 4 / 5 / — | 2 / 2 / — | 0 / 0 / — | 8 / 8 / — |
 | 52M circuit | 16 / 16 / — | 8 / 9 / — | 1 / 1 / — | 0 / 0 / — | 8 / 8 / — |
 | Small GRU | 16 / — / — | 10 / — / — | 2 / — / — | 0 / — / — | 4 / — / — |
 

@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[When the writer changes a name](CARBON.md) · [Which draft contains the error?](SIDENOTE.md) · [Last pages and later answers](CLOSINGS.md) · [Which answers could still be right?](DOORS.md) · [Deciding when to speak and where to look](INVITER.md)
+
 [When the writer looks back](REREAD.md) compares the original notebook, the trained choice to check, the two-sentence writer, longer drafts and the new test that leaves a story detail up to the model. The page can be verified offline using only the public tables.
 
 [Which memory changed the decision?](TELLTALE.md) • [Who chose the item?](SURPRISE.md) • [Following a new story and ignoring an obsolete page](FOOTNOTE.md) • [Does it choose to check its own words?](EVERYQUESTION.md) • [Why confidence matters](HESITATE.md) • [What the next sentence requires](CODAR.md) • [The long writer’s name and its source](LEAFMARK.md) • [Changing how long a request stays active](LONGVIEW.md)

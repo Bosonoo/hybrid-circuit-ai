@@ -43,3 +43,7 @@ This pattern is consistent with a spelling conflict. In the original model, the 
 The [first 52M shuffled lesson](metrics/surprise_decisions_01.csv) proposed valid starts on all 16 explicit and all 16 open requests. Yet all its valid open starts chose the same item. The corresponding original lesson achieved 16 and 8. The next aligned seed gave 16 and 9. None of the three produced two valid, different discoveries in response to the same request. Each made eight unwanted Write proposals on cancellations.
 
 On the first small circuit the counts were 11 explicit and four open, or 12 and eight shuffled, with eight unwanted proposals in each case. The small GRU gave 16 and ten, or 15 and eleven after reassignment, with four unwanted proposals in each. Two item types occurred across distinct prompts in some of the smaller fits. That is different from choosing successively different items for one fixed request. We observed no such pair. [The revision](SURPRISER.md) tests the effect of carrying the chosen contacts forward. [TWINS](TWINS.md) asks if that choice survives an interruption and changes the next line.
+
+## Two more aligned writers
+
+In seed 2 the 52M writer gave 16/16 correct openings with the item supplied and 9/16 with an open choice. The small circuit gave 14/16 and 5/16. Both failed to produce two valid distinct discoveries from the same request and both had eight unwanted proposals. These are [proposal scores](metrics/surprise_decisions_01.csv). They do not count mouse presses.

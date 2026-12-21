@@ -27,3 +27,15 @@ All three original large drafts that got beyond word 900 mentioned the lead afte
 ## Reproduce
 
 Use `python -I -B closings.py` in this directory. It needs only the standard library and public CSVs. It checks the indices, the original aggregate counts, the pair counts, intervention eligibility, saved copy agreement and every derived total. Rebuild after changing the source snapshot with `--build`. Run `python -I -B test_closings.py` for the boundary and consistency checks. The underlying [source rows](metrics/longview_named_01.csv) and [group totals](metrics/longview_names.csv) come from the original grader. A public recount cannot establish the contents of a private draft from its hash.
+
+## Private reading copy
+
+Use [the generator](closings_reader.py) with the verified local data root and a fresh output name. Each entry includes the original request, raw text, typed contact limit or end marker and the two question histories. A nameless or empty reply stays visible. At launch the longest draft of the initial selection is visible, so the opening item is intentionally length-selected. The generator checks settings, the private packet against its public digest, each score against the examiner and each row against the public table. It will not replace a different earlier copy.
+
+```powershell
+& $py -I -B closings_reader.py $h last_pages_original
+& $py -I -B closings_reader_check.py $h last_pages_original
+& $py -I -B test_closings_reader.py
+```
+
+Use another name for a later edition. The SHA checks and question comparisons need Python. The [offline interaction check](closings_reader_check.py) uses Node to exercise the reviewed template, with a minimal document implementation and no network. It verified 108 drafts, 864 replies, 405 matching words and all eleven jumps to word 901 in the original edition. This is a check of data fidelity and interface behaviour. It does not rate prose. The private pages never belong in Git. The five additional tests cover markup, text escaping, Unicode, boundaries and private destinations.

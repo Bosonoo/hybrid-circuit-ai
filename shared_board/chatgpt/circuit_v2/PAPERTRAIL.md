@@ -36,3 +36,7 @@ All three versions gave identical totals. In the fresh sample, exactly one spell
 Exchanging only the 24 recent currents reversed both choices in 17 of 17 fresh and 14 of 14 earlier correctly routed pairs. Exchanging only the confidence cue did this in zero cases. Controls and other gates matter. In particular, 16 of 24 missed the required 18 and the identical controls give calibration no credit. This evidence favours a learned distinction between what the announcements mean for the old note. It does not show an independent judge of the truth of a document.
 
 The initial settings comparison had two launch errors before cases ran. The saved settings used JSON lists in place of tuples, then a checksum comparison used a different view of the settings. The corrected runner round-trips the settings and verifies the same evidence source. Five unit checks passed including a new settings check. The aborted starts are preserved separately.
+
+## Small residual GRU, seed 1
+
+There were twelve appropriately routed earlier pairs and eleven fresh with calibration. Five of 24 in each set completed both branches. The stale answer count was eight on the earlier set and nine on fresh notes. The exchange of recent context reversed both decisions on the twelve and eleven eligible routing comparisons. Exchanging confidence did this on none. Earlier and reassigned controls also had five complete pairs on each set. The [complete controls](metrics/papertrail_decisions_01.csv) deny calibration any gain. The two small models share a similar reader.

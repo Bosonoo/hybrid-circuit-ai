@@ -100,3 +100,11 @@ All three parents completed both variants, 4,096 updates each. For each of the s
 ## When a story ends early
 
 [The last pages](CLOSINGS.md) checks how often a later question gets the right name or item after a short manuscript, and how often an author using those details on the last pages fails the subsequent questions. Its public counts depend only on the verified summaries. In the original large fits, 33 of 36 repeated attempts ended or reached the generation limit before a late mention could be scored.
+
+## First trained name panel
+
+[Seed 1, one-read 52M, Fade](metrics/longview_names.csv). Of twelve requests for long stories, ten ended at 10–59 words. One ended at 1,866. Another ran to its contact limit at 2,473. No complete late-name success. The two longer attempts missed the requested spelling in the first 100 words. In the capped case it eventually appeared once. Both failed the name question on both later branches. Four short attempts got all eight later replies right.
+
+The control that serialises and returns the 128 stored currents gave the identical answer record. Only the two longer attempts reached the manipulation. Erasing the currents at 96 pieces yielded 1,170 and 1,824 words. Exchanging them between the two histories yielded 1,568 and 2,046 words. None of these endings or replies restored the name checks. Long generation can depend on these currents without keeping the identity straight. [CARBON](CARBON.md) investigates the later answer in the capped story.
+
+The [earlier direct language examination](metrics/longview_previous.csv) gave 213/384 versus the recorded 206/384, all 384 ended, no recorded unsafe or premature response, zero complete twelve-task groups. These are direct text inputs. This measure cannot establish preserved mouse skill or general conversation. Training of Steady seed 2 on this body finished at 4,096 steps with an exact update-100 continuation, about 6,396 positions/s and 2,567 seconds including oversight. No comparison between Fade and Steady from these counts.

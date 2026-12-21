@@ -42,3 +42,11 @@ Repeat with `bareequalres` and `onceballadlarge` and all three seeds after the o
 On the [288 paired messages](metrics/invite_totals_01.csv), the added lesson increased positive response proposals from 73 to 164. Projected correct answers went from 73 to 95. Unwanted responses on the corresponding denials went from 20 to 91. The parent managed 55 correct pairs, the new writer 49 and the reassigned comparison zero. That control stayed quiet throughout.
 
 On the 48 pairs selected in advance for the simulator, the number of correct answers typed rose from 13 to 18. The number of denials with pressure rose from 3 to 14. **Complete pairs stayed at ten.** The reassigned comparison had no unwanted pressure and typed no answers. No held keys or edits. This is a clear failure of the [joint rule](metrics/invite_decisions_01.csv), consistent with the forecast. The larger number of positive responses achieved nothing reliable for an owner who can say no.
+
+## A limit on fixes that leave the source choice intact
+
+[DOORS](DOORS.md) calculates how many more positive proposals could be exact if the circuit understood permission perfectly while leaving the old Chat and Files preferences unchanged. It also considers removing that restriction on a copy. This is a diagnostic on the exported proposal records.
+
+## Small residual GRU, seed 1
+
+[Paired reading](metrics/invite_totals_01.csv) gave 86 → 131 projected correct answers, 41 → 64 projected pairs and 7 → 9 complete physical pairs of 48. Unwanted proposals rose from 68 to 94 of 288. Pressure occurred on 12 → 16 scheduled denials. The reassigned lesson gave four projected pairs and zero physical pairs. The [same-state bound](DOORS.md) was 168/288 with the old division of pressure between answering and opening the notebook. Even this upper bound misses the threshold.

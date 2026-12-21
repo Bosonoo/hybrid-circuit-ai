@@ -2,3 +2,6 @@ arm,seed,variant,n,eligible,present,reply,chat,wait,file,write,active,valid_quie
 barebriefbase,1,parent,384,384,384,184,27,200,157,0,184,200,78,384,184,306,117,40
 barebriefbase,1,active,384,384,384,182,24,202,158,0,182,202,78,384,158,306,124,34
 barebriefbase,1,reassigned,384,384,384,0,0,384,0,0,0,384,78,384,0,306,0,0
+bareequalres,1,parent,384,384,384,182,47,202,135,0,182,202,158,384,174,226,123,12
+bareequalres,1,active,384,384,384,183,79,201,104,0,183,201,158,384,183,226,92,12
+bareequalres,1,reassigned,384,384,384,131,38,253,93,0,131,253,158,384,125,226,81,12

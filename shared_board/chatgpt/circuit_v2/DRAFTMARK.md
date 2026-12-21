@@ -35,3 +35,22 @@ Use the [local environment](COMMANDS.md) and the private drafts. The scorer veri
 & $py -B -m unittest test_draftmark
 & $py -I -B draftmark_scores.py
 ```
+
+## Completed HINGE coverage
+
+The expanded table preserves the earlier 179 panels, 2,148 individual rows and 1,074 pairs field for field. It adds 61 late panels of twelve drafts each, making 240 panels, 2,880 drafts and 1,440 pairs. All are prior outputs. The newer [wrong-name check](SIDENOTE.md) uses this same coverage.
+
+Each cell below gives manuscripts of at least 1,200 words out of 24, manuscripts that long with the name early and late out of 24, and complete lexical pairs out of 12. Both long request sets combined, by seed. Earlier language and source-copy checks still apply. A capped answer can satisfy the lexical test.
+
+| HINGE course | Writer | Seed 1 | Seed 2 | Seed 3 |
+|---|---|---|---|---|
+| Plain | Large | 15 / 6 / 1 | 10 / 3 / 1 | 11 / 6 / 1 |
+| Plain | Large one read | 14 / 6 / 1 | 5 / 4 / 0 | 9 / 5 / 1 |
+| Plain | Small electrical | 3 / 0 / 0 | 1 / 0 / 0 | 3 / 0 / 0 |
+| Plain | Small residual GRU | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Rival | Large | 13 / 3 / 0 | 10 / 3 / 1 | 6 / 2 / 0 |
+| Rival | Large one read | 12 / 4 / 0 | 8 / 5 / 1 | 10 / 8 / 2 |
+| Rival | Small electrical | 4 / 0 / 0 | 0 / 0 / 0 | 4 / 0 / 0 |
+| Rival | Small residual GRU | 2 / 0 / 0 | 0 / 0 / 0 | 3 / 0 / 0 |
+
+Nine of 144 large-model pairs maintained the same requested name across both drafts and each of the two appropriate late objects under this narrow definition. Larger models differ in earlier training. [NARRATOR](NARRATOR.md) checks what remains after natural stops and textual reuse are considered.

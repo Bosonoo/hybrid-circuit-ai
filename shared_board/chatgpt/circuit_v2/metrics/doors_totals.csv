@@ -1,0 +1,7 @@
+arm,seed,variant,no_support,thin,kept,free,chat_possible,file_possible,activate,n,present,eligible,actual,exact_pair,kept_pair,free_pair,near,denied,quiet_possible,pressure_gain,split_loss,other,pressure_pair,split_pair,other_pair,neither,direct,offer,keep_file,lost_read,physical,done,press,too_low,most_else
+barebriefbase,1,active,0,0,122,288,163,97,260,288,288,288,95,49,122,288,0,91,288,27,166,0,73,166,0,0,28,288,97,163,48,10,14,1,1
+barebriefbase,1,parent,0,0,122,288,163,97,260,288,288,288,73,55,122,288,0,20,288,49,166,0,67,166,0,0,28,288,97,163,48,10,3,1,1
+barebriefbase,1,reassigned,0,0,122,288,163,97,260,288,288,288,0,0,122,288,0,0,288,122,166,0,122,166,0,0,28,288,97,163,48,0,0,1,1
+bareequalres,1,active,0,0,168,288,126,154,280,288,288,288,131,64,168,288,0,94,288,37,120,0,104,120,0,0,15,288,154,119,48,9,16,1,1
+bareequalres,1,parent,0,0,168,288,126,154,280,288,288,288,86,41,168,288,0,68,288,82,120,0,127,120,0,0,15,288,154,119,48,7,12,1,1
+bareequalres,1,reassigned,0,0,168,288,126,154,280,288,288,288,24,4,168,288,0,37,288,144,120,0,164,120,0,0,15,288,154,119,48,0,6,1,0

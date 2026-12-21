@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>On the last page · Circuit V2</title>
+<style>
+:root{color-scheme:light dark;--back:#f7f5ed;--ink:#202b27;--sub:#535e57;--edge:#cccfc5;--paper:#fffef9;--mint:#b1e4cf;--sky:#bcdcf4;--gold:#f3daa4;--plum:#eed3dd;--action:#14523d;--focus:#26755c;--txt:#0e3024}
+@media(prefers-color-scheme:dark){:root{--back:#18211e;--ink:#f1f4ed;--sub:#bdc9c2;--edge:#44564e;--paper:#202e28;--mint:#93cbac;--sky:#a0c7df;--gold:#e5ca8f;--plum:#dbb9cd;--action:#a4dec3;--focus:#c5efd6;--txt:#142e22}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1290px;padding:32px clamp(14px,4vw,55px) 58px;margin:auto}
+h1,h2,p{margin:0}
+h1{font:normal clamp(2rem,4vw,3.6rem)/1.16 Georgia,serif;letter-spacing:-.035em}
+h2{font:normal 1.4rem/1.28 Georgia,serif}
+header{display:flex;gap:16px;justify-content:space-between;align-items:end;flex-wrap:wrap}
+.small,small,label{font-size:.86rem;color:var(--sub)}
+.kicker{font-size:.72rem;letter-spacing:.16em;font-weight:650;text-transform:uppercase;color:var(--action);margin-bottom:7px}
+nav{display:flex;gap:12px;flex-wrap:wrap;border-block:1px solid var(--edge);padding:15px 0;margin:20px 0 16px}
+select,button{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--edge);padding:8px 10px;border-radius:7px;min-height:42px;max-width:100%}
+button:not(:disabled){cursor:pointer}
+button:not(:disabled):hover{border-color:var(--action)}
+button:disabled{opacity:.55}
+button:focus-visible,select:focus-visible,summary:focus-visible,[tabindex="-1"]:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+label{display:grid;gap:4px;flex:1 1 9rem;min-width:0}
+label:first-child{flex:1.5 1 13rem}
+label select{font-size:.98rem;width:100%;min-width:0}
+#question{font:1.3rem/1.45 Georgia,serif;max-width:60ch}
+#context{margin-top:6px}
+.changes{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:13px 0}
+.changes span{flex:1 0 150px}
+section,aside,article,div{min-width:0}
+.columns{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,42px);align-items:start}
+.sheet{background:var(--paper);border:1px solid var(--edge);border-radius:12px;box-shadow:0 5px 18px #142b1f07;padding:clamp(12px,2.5vw,25px)}
+.hrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:baseline}
+#terms{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+#terms button{font-size:.85rem;padding:5px 8px;min-height:36px}
+#terms button:disabled{opacity:.85;text-decoration:line-through}
+mark,.key{background:var(--mint);color:var(--txt);border-radius:3px}
+.key{padding:.1em .3em}
+.m1{background:var(--gold)}
+.m2{background:var(--sky)}
+.m3,.m4{background:var(--plum)}
+#draft{font:1.16rem/1.72 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;min-height:13rem;max-height:65vh;overflow-y:auto;scrollbar-width:thin;padding:2px 12px 14px 1px;margin:10px 0}
+#draft mark.here{outline:2px solid var(--focus)}
+#jump{padding:4px 9px;font-size:.81rem;min-height:34px}
+.notice{font-size:.88rem;line-height:1.5;color:var(--sub)}
+#facts{color:var(--action);font-size:.86rem;margin-top:5px}
+#answers{display:grid;gap:18px;margin-top:12px}
+.group{display:grid;gap:10px}
+.group h3{color:var(--action);font-weight:600;font-size:.88rem;line-height:1.35;margin:0 0 2px;border-bottom:1px solid var(--edge);padding-bottom:8px}
+.ask{font-size:.92rem;color:var(--sub)}
+.answer{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;align-items:baseline}
+q{font-family:Georgia,serif;font-size:1.16rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.result{font-size:.8rem;flex:0 0 auto;max-width:100%;overflow-wrap:anywhere}
+.right{color:var(--action)}
+footer{border-top:1px solid var(--edge);margin-top:25px;padding-top:14px}
+footer p{max-width:95ch}
+details{margin-top:10px}
+summary{cursor:pointer}
+code{overflow-wrap:anywhere;display:block;font-size:.83rem}
+@media(max-width:850px){.columns{grid-template-columns:1fr}#draft{max-height:60vh}}
+@media(max-width:480px){main{padding-top:18px}label, label:first-child{flex:1 1 46%}label:first-child{flex:1 1 100%}nav{gap:8px}#terms button{min-height:44px}#draft{font-size:1.09rem;padding-right:4px}.changes span{flex-basis:100%}}
+</style>
+</head>
+<body><main>
+<header>
+<div><p class="kicker">Circuit V2 · Longview</p><h1>On the last page</h1></div>
+<p class="small" id="coverage"></p>
+</header>
+<nav aria-label="Choose a recorded draft">
+<label>Request<select id="request"></select></label>
+<label>Writer<select id="model"></select></label>
+<label>Seed<select id="seed"></select></label>
+<label>Request memory<select id="phase"></select></label>
+<label>Intervention<select id="probe"></select></label>
+</nav>
+<section aria-label="Request and comparison">
+<p class="kicker">The original request</p>
+<p id="question"></p><p id="context" class="notice"></p>
+<div class="changes"><button id="twin" type="button">Other lead</button>
+<button id="compare" type="button">Compare memory</button><span id="detail" class="small"></span></div>
+</section>
+<div class="columns">
+<section class="sheet">
+<div class="hrow"><h2>What it wrote</h2><span id="length" class="small"></span></div>
+<div id="terms" aria-label="Step through exact mentions"></div>
+<div class="hrow"><span class="small" id="position" aria-live="polite"></span><button id="jump" type="button">Go to word 901</button></div>
+<article id="draft" aria-label="Full unedited output" tabindex="0"></article>
+<p id="facts"></p><p id="story" class="notice"></p>
+</section>
+<aside>
+<div class="hrow"><h2>What it could answer</h2><span class="small" id="passed"></span></div>
+<div id="answers"></div>
+</aside>
+</div>
+<footer class="notice">
+<p>These are direct language trials. Each answer comes from the writer's evolving state. It cannot open the draft on this test. Highlighted words are literal matches, including possessives. A name near the end is no guarantee of a coherent or original story.</p>
+<details><summary>How to read the comparison</summary>
+<p>Choose another lead to keep the request otherwise identical. The first two follow-ups run in succession. Both later conversations resume from that same point. A hypothetical suggestion should leave the original item intact. In the control copies, the 128 request currents can be copied, removed or exchanged with the other lead immediately after piece 96. The original parent has no such control. Each available condition includes the failed and short attempts.</p>
+<p>Personal reading copy. Keep these raw drafts private. Some may reproduce passages encountered in practice.</p>
+<p>Draft and full panel fingerprints</p><code id="proof"></code><code id="receipt"></code>
+</details>
+</footer>
+</main>
+<script>
+"use strict";
+const book=/*LOCAL*/{};
+const id=s=>document.getElementById(s);
+function make(name,text,style){
+ const n=document.createElement(name);
+ if(text!==undefined)n.textContent=text;
+ if(style)n.className=style;
+ return n;
+}
+function choices(n,keys,format,current) {
+ const values=keys.map(String), el=id(n);
+ const selected=String(current??el.value);
+ el.replaceChildren(...values.map(v=>{const o=make("option",format(v));o.value=v;return o}));
+ el.value=values.includes(selected)?selected:values[0];
+ el.disabled=keys.length===1;
+ return el.value;
+}
+const uniq=x=>Array.from(new Set(x));
+const urlText=(s,t)=>{id(s).textContent=t};
+const groups=book.groups;
+let active=null,otherPhase="",selectedWord=-1;
+function refresh(){
+ const family=id("model").value;
+ let valid=groups.filter(a=>a.arm===family);
+ const seed=choices("seed",uniq(valid.map(x=>x.seed)).sort(),n=>"Seed "+n);
+ valid=valid.filter(a=>String(a.seed)===seed);
+ const phases=Object.keys(book.titles).filter(k=>valid.some(a=>a.phase===k));
+ const phase=choices("phase",phases,v=>book.titles[v]);
+ const rest=valid.filter(a=>a.phase===phase);
+ const probes=Object.keys(book.controls).filter(k=>rest.some(a=>a.mode===k));
+ const probe=choices("probe",probes,v=>book.controls[v]);
+ active=rest.find(g=>g.mode===probe);
+ const alternatives=phases.filter(v=>v!==phase&&valid.some(g=>g.phase===v&&g.mode===probe));
+ otherPhase=alternatives.find(v=>v!=="original")||alternatives[0]||"";
+ id("compare").disabled=!otherPhase;
+ urlText("compare",otherPhase?"Show "+book.titles[otherPhase].toLowerCase():"No other memory here");
+ paint();
+}
+function paper(y,d){
+ const dest=id("draft");
+ dest.replaceChildren();
+ const markers=[],indexes=[];
+ let last=0;
+ let jump=null;
+ const after=[...y.text.matchAll(/[A-Za-z]+(?:'[A-Za-z]+)?/g)][900];
+ let inserted=false;
+ function insertText(from,to){
+  if(after&&!inserted&&after.index>=from&&after.index<to){
+   dest.append(document.createTextNode(y.text.slice(from,after.index)));
+   jump=make("span",y.text.slice(after.index,after.index+1));
+   dest.append(jump);
+   from=after.index+1;
+   inserted=true;
+  }
+  dest.append(document.createTextNode(y.text.slice(from,to)));
+ }
+ for(const [from,to,at,kind] of y.contacts){
+  insertText(last,from);
+  const tag=make("mark",y.text.slice(from,to),"m"+kind);
+  if(at===901){jump=tag;inserted=true}
+  dest.append(tag);
+  markers.push(tag);
+  indexes.push([kind,at]);
+  last=to;
+ }
+ insertText(last,y.text.length);
+ if(!y.text)dest.append(make("i","Empty response"));
+ dest.scrollTop=0;
+ selectedWord=-1;
+ id("jump").disabled=!jump;
+ id("jump").onclick=()=>{
+   if(!jump)return;
+   jump.scrollIntoView({block:"center"});
+   urlText("position","Word 901 · first late word");
+ };
+ const names=[d.name,d.obj,d.job,d.twin,d.alt];
+ const terms=id("terms");
+ terms.replaceChildren();
+ names.forEach((word,kind)=>{
+  const ids=indexes.map(([k],i)=>k===kind?i:-1).filter(i=>i>=0);
+  if(!ids.length&&kind>2)return;
+  const btn=make("button"), key=make("span",word,"key m"+kind);
+  btn.type="button";
+  btn.append(key,document.createTextNode(" × "+ids.length));
+  btn.disabled=!ids.length;
+  btn.setAttribute("aria-label",word+", "+ids.length+" mentions. Next occurrence");
+  btn.onclick=()=>{
+   if(!ids.length)return;
+   if(selectedWord>=0)markers[selectedWord].classList.remove("here");
+   selectedWord=ids[(ids.indexOf(selectedWord)+1)%ids.length];
+   const el=markers[selectedWord];
+   el.classList.add("here");
+   el.scrollIntoView({block:"center"});
+   urlText("position",word+" · word "+indexes[selectedWord][1]+" of "+y.words);
+  };
+  terms.append(btn);
+ });
+ urlText("position",y.contacts.length?"Select a term to find it":"No matching terms");
+}
+function answers(y){
+ const pane=id("answers");
+ pane.replaceChildren();
+ const groups=[["After writing",0,2],["The owner changes the object",2,5],
+               ["The owner only considers it",5,8]];
+ for(const [title,start,end] of groups){
+  const section=make("section",undefined,"group");
+  section.append(make("h3",title));
+  for(const a of y.answers.slice(start,end)){
+   const row=make("div");
+   row.append(make("p",a.q,"ask"));
+   const result=make("div",undefined,"answer");
+   result.append(a.actual?make("q",a.actual):make("i","Empty response"));
+   result.append(make("span",a.score?"Correct":(a.end==="end"?"Expected ":"Limit · expected ")+a.expected,
+                 "result"+(a.score?" right":"")));
+   row.append(result);
+   section.append(row);
+  }
+  pane.append(section);
+ }
+ urlText("passed",y.answers.filter(r=>r.score===1).length+" of 8 correct");
+}
+function paint(){
+ const j=Number(id("request").value);
+ const d=book.cases[j],y=active.samples[j];
+ let note="Original circuit before this lesson.";
+ if(active.phase!=="original"){
+  note=active.phase==="fade"?"The request signal fades during the reply.":"The request signal stays active during the reply.";
+  if(active.mode!=="untouched"){
+   if(!y.ready)note+=" Writing stopped before the intervention.";
+   else note+=" "+({erase:"The 128 currents were cleared.",swap:"The 128 currents came from the request for "+d.twin+".",sham:"An unchanged copy replaced the 128 currents."})[active.mode];
+  }
+ }
+ urlText("question",d.long);
+ urlText("context",note);
+ urlText("detail","Paired lead · "+d.twin);
+ urlText("length",y.words.toLocaleString("en")+" words · "+(y.end==="end"?"Stopped":"Piece limit"));
+ urlText("facts",y.words<=900?"The draft ended before word 901.":(y.late?"Both requested terms appear after word 900.":"One or both requested terms are missing after word 900."));
+ urlText("story",(y.nameScreen?"Passed":"Missed")+" the name and length screen. "+(y.recall?"All five name and item responses matched.":"At least one name or item response missed."));
+ urlText("proof",y.proof);
+ urlText("receipt",active.receipt);
+ paper(y,d);
+ answers(y);
+}
+choices("model",Object.keys(book.models).filter(a=>groups.some(g=>g.arm===a)),a=>book.models[a],"onceballadlarge");
+const preferred=groups.filter(g=>g.arm===id("model").value&&g.seed===1&&g.mode==="untouched");
+const group0=preferred.find(g=>g.phase==="steady")||preferred.find(g=>g.phase==="fade")||preferred[0]||groups[0];
+const longest=group0.samples.reduce((a,b)=>a.words>=b.words?a:b);
+choices("request",book.cases.map(x=>x.index),j=>book.cases[j].name+" · "+book.cases[j].job,longest.index);
+choices("phase",Object.keys(book.titles),p=>book.titles[p],group0.phase);
+choices("probe",["untouched"],p=>book.controls[p]);
+for(const k of ["model","seed","phase","probe"])id(k).onchange=refresh;
+id("request").onchange=paint;
+id("twin").onclick=()=>{id("request").value=String(Number(id("request").value)^1);paint()};
+id("compare").onclick=()=>{if(otherPhase){id("phase").value=otherPhase;refresh()}};
+urlText("coverage",groups.length*12+" drafts including controls · longest in the initial selection opens first");
+refresh();
+</script></body></html>

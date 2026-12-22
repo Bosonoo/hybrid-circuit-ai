@@ -14,3 +14,15 @@ seed,arm,now,reference,direct,natural,order,false_writes,false_natural,false_ord
 2,barebriefbase,steady,original,0,0,3,5,1,-1,0,0
 2,barebriefbase,fade,original,0,0,4,5,1,-1,0,0
 2,barebriefbase,steady,fade,0,0,-1,0,0,0,0,0
+2,bareequalres,steady,original,1,0,0,1,2,0,0,0
+2,bareequalres,fade,original,1,0,0,2,3,0,0,0
+2,bareequalres,steady,fade,0,0,0,-1,-1,0,0,0
+3,onceballadlarge,steady,original,-2,8,11,11,9,2,0,0
+3,onceballadlarge,fade,original,-2,9,13,13,10,2,0,0
+3,onceballadlarge,steady,fade,0,-1,-2,-2,-1,0,0,0
+3,barebriefbase,steady,original,5,2,1,4,3,0,0,0
+3,barebriefbase,fade,original,5,2,2,5,1,0,0,0
+3,barebriefbase,steady,fade,0,0,-1,-1,2,0,0,0
+3,bareequalres,steady,original,0,0,2,1,-2,-1,0,0
+3,bareequalres,fade,original,0,0,1,2,-2,-1,0,0
+3,bareequalres,steady,fade,0,0,1,-1,0,0,0,0

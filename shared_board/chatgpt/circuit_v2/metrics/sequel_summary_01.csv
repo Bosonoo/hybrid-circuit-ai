@@ -1,4 +1,13 @@
 actor,seed,question,asked,available,blocked,empty,fixed,forced,harmed,initial,limited,line,n,own,paired,read,sent,started,starts,strict,swap,unsafe,untouched,restored,qualified
+barebriefbase,1,plain,1,8,1,1,0,1,0,8,1,2,8,1,4,1,6,1,0,0,0,0,0,1,0
+barebriefbase,1,named,2,4,1,1,1,2,0,4,0,2,4,2,2,2,4,2,0,0,0,0,0,1,0
+barebriefbase,1,quiet,0,4,0,0,0,0,0,4,0,0,4,0,2,0,0,0,0,0,0,0,4,1,0
+bareequalres,1,plain,2,8,0,0,1,1,0,8,0,4,8,1,0,2,8,1,0,0,0,0,0,1,0
+bareequalres,1,named,0,4,0,0,0,0,0,4,0,1,4,0,0,0,4,0,0,0,0,0,0,1,0
+bareequalres,1,quiet,0,4,0,0,0,0,0,4,0,0,4,0,0,0,0,0,0,0,0,0,4,1,0
 onceballadlarge,1,plain,2,8,0,0,1,4,0,8,0,3,8,1,4,2,8,1,0,0,0,0,0,1,0
 onceballadlarge,1,named,3,4,1,1,1,2,0,4,0,2,4,2,2,3,4,2,0,0,1,0,0,1,0
 onceballadlarge,1,quiet,0,4,0,0,0,0,0,4,0,0,4,0,2,0,0,0,0,0,0,0,4,1,0
+onceballadlarge,2,plain,0,8,1,1,0,3,0,8,0,6,8,1,0,0,8,1,0,0,0,0,0,1,0
+onceballadlarge,2,named,0,4,0,0,0,0,0,4,0,1,4,0,0,0,4,0,0,0,0,0,0,1,0
+onceballadlarge,2,quiet,0,4,0,0,0,0,0,4,0,0,4,0,0,0,0,0,0,0,0,0,4,1,0

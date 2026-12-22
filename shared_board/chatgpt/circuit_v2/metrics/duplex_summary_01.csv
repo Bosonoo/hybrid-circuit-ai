@@ -8,3 +8,6 @@ barebriefbase,2,local,1,0,0,64,62,16,3,0,64
 barebriefbase,2,gru,1,0,0,60,38,5,3,0,60
 bareequalres,2,local,1,0,0,64,35,17,7,0,64
 onceballadlarge,3,local,1,0,0,64,43,12,3,0,64
+barebriefbase,3,local,1,0,0,64,40,21,9,0,64
+barebriefbase,3,gru,1,0,0,60,36,6,3,0,60
+bareequalres,3,local,1,0,0,64,44,19,11,0,64

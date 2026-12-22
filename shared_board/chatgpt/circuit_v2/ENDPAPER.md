@@ -55,3 +55,20 @@ A local guard stopped the large early seed 1 at 82 C after 402 seconds during si
 |Early|34|Item|6|10|7|9|
 
 Neither showed the predicted net item loss of three or more. Position in a draft changes the answers in both directions. Among seven open drafts that answered both correctly at 32 pieces, five kept the name and three kept the item. On the four such early examples these counts were three and two. The short occupation deficit needs explanation before testing decline. The small seed-one open and early circuits had only three and four eligible drafts, the open small recurrent control two. They miss the coverage requirement of twelve.
+
+## All 18 replays • 22 December
+
+Every rerun reproduced its decision and 576 replies. Qualifying drafts had the writer's chosen opening name and continued beyond 1,024 pieces counting the end symbol. Use only transfer prompts. Each row below gives exact replies at 32 and at the end or 4,096, whichever came first. The same draft is tested from saved states, without feeding earlier answers back. Two starts per prompt and the two courses overlap. Counts describe repeated samples.
+
+|52M course and seed|Drafts|Name|Lost / recovered|Object|Lost / recovered|Occupation|
+|---|---:|---:|---:|---:|---:|---:|
+|Early 1|34|29 → 21|11 / 3|6 → 9|2 / 5|0 → 0|
+|Early 2|32|31 → 24|7 / 0|8 → 6|5 / 3|1 → 0|
+|Early 3|29|29 → 16|13 / 0|10 → 5|7 / 2|0 → 0|
+|Open 1|33|30 → 23|8 / 1|8 → 9|4 / 5|0 → 0|
+|Open 2|30|28 → 19|10 / 1|13 → 6|9 / 2|1 → 0|
+|Open 3|29|28 → 21|7 / 0|10 → 5|6 / 1|0 → 0|
+
+I predicted a net object loss of at least three. Only Early 3 and Open 2 and 3 met that condition. No course cleared it on all seeds. Across the six fits the name fell from 175 to 124 out of 187, with 56 losses and five recoveries. Object performance went from 55 to 40, with substantial turnover. The two courses both had an occupation answer only on seed 2, and lost both. Low early accuracy limits how much later loss can be measured. No claim about whether the information was erased follows from a failed answer.
+
+The small circuit supplied 4/5/6 eligible samples early and 3/2/5 open. The corresponding GRU counts were 1/1/1 and 2/1/0. None reached the minimum of 12. The scored replays include **all** short and unsuccessful starts as well. [Recallwatch](RECALLWATCH.md) joins the long cases to later opportunities for inspection.

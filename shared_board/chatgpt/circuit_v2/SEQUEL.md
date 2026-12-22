@@ -29,3 +29,29 @@ Use the environment and private data root from [AUTHORSDESK](AUTHORSDESK.md). Re
 & $py -I -B -u sequel_run.py $h onceballadlarge 1 restart
 & $py -I -B sequel_scores.py
 ```
+
+## CHECKWHY
+
+[Recorded pressures](metrics/checkwhy_record.csv) · [Policy decisions](metrics/checkwhy_policy.csv) · [Case totals](metrics/checkwhy_recount.csv) · [Reconstruction](checkwhy.py) · [Audit](checkwhy_scores.py) · [Public checks](test_checkwhy.py)
+
+Which part of the writer decided to go back? The first turn contains several distinct currents. The three route levels determine whether to write, answer or stay quiet. If the route is active a positive signal from a learned comparison of the provisional response with the writing trace favours looking. A separate contact can veto it if the page appears obsolete. Another veto applies if the current request seems to supply the proposed word itself. These are specialised contacts and supplied thresholds. The comparison signal is not a probability of being wrong.
+
+For every own choice, compare the actual simulator response against the same start with access compulsory or blocked, including button counts, motion, visible text hashes, application and final state. Require the entire trajectory to agree with the appropriate control. Only then can the examiner recombine these measured results to ask how one different access choice would have played out. This holds only for a single branch from that start. It does not justify bypassing stale information or cancellation in use.
+
+The first large writer had a positive drive eight times. The “carry on” wording activated the obsolete-page veto on all four drafts. Accounting for this veto alone, four more checks would have preserved a name in one more sentence. A different veto blocked the first wording twice. Both of those lost an otherwise helpful read. The two actual checks were on the same wording and the same original request across its twin drafts. No asymmetric choice tested whether it preferred the more useful draft. On the smaller seed 1 circuit, one actual check gave one correct new name in eight attempts. Denying all or forcing all also gave one. Its only asymmetric choice had equal effects. This is retrospective for those two fits.
+
+The paired test exchanges *which draft* received each single check within the same original prompt and follow-up. A comparison with zero such pairs has exactly one allocation and carries no information about discrimination. The extra-check counts across policies overlap. The rerun below restores all numeric decisions including exact gate boundaries. Rebuild the private scorer only when the corresponding SEQUEL rows are refreshed.
+
+```powershell
+& $py -I -B sequel_scores.py
+& $py -I -B checkwhy_scores.py
+& $py -I -B test_checkwhy.py --public
+```
+
+## Four verified parents
+
+In eight plain continuation requests per fit, fresh sentences carrying the right name with own, denied and compulsory access respectively were 1, 0 and 4 for large seed 1, 1, 1 and 3 for large seed 2, 1, 1 and 1 for small seed 1, and 1, 0 and 1 for the comparison writer seed 1. They elected to inspect on 2, 0, 1 and 2 of the eight attempts. Ordinary fresh sentence counts were 3, 6, 2 and 4. No plain continuation passed the full strict other-draft control. Each preserved four silent periods. The small circuit and comparison had one and two asymmetric inspection pairs respectively. The small circuit tied. In the comparison writer one of two pairs favoured the actual allocation. Two of the four possible allocations did at least as well. The larger writers had no such pairs. [Recount](metrics/checkwhy_recount.csv) covers all 84 totals for these fits including explicit requests. The controls check against the same 320 archived visits. These are paired repeated measurements on four histories per fit, with no credit for alternative allocation.
+
+## Interpretation
+
+A name can return on a continuation. We cannot yet show consistent choice of a useful moment to turn back when asked only to continue. [PAGEFLIP](PAGEFLIP.md) asks which part of a draft the hand can find. [PROTAGONIST](PROTAGONIST.md) checks if what it found can overrule the owner's original job on a question about the draft.

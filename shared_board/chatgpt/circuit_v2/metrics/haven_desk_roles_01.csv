@@ -23,3 +23,15 @@ barebriefbase,1,learned,1,16,paper,3,0,0,0,4,0,0,0,0,0,0,0,0,0,0
 barebriefbase,1,learned,1,16,request,2,2,2,0,2,0,0,0,0,0,0,2,0,0,0
 barebriefbase,1,learned,2,32,paper,6,0,0,0,9,0,0,0,0,0,0,0,0,0,0
 barebriefbase,1,learned,2,32,request,5,5,5,0,5,0,0,0,0,0,0,5,0,0,0
+bareequalres,1,ordinary,0,16,paper,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+bareequalres,1,ordinary,0,16,request,4,4,4,1,4,1,1,0,0,0,1,4,2,2,2
+bareequalres,1,ordinary,1,16,paper,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+bareequalres,1,ordinary,1,16,request,4,4,4,0,4,0,0,0,0,0,0,4,0,0,0
+bareequalres,1,ordinary,2,32,paper,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0
+bareequalres,1,ordinary,2,32,request,8,8,8,1,8,1,1,0,0,0,1,8,2,2,2
+bareequalres,1,learned,0,16,paper,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+bareequalres,1,learned,0,16,request,4,4,4,1,4,1,1,0,0,0,1,4,2,2,2
+bareequalres,1,learned,1,16,paper,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+bareequalres,1,learned,1,16,request,4,4,4,0,4,0,0,0,0,0,0,4,0,0,0
+bareequalres,1,learned,2,32,paper,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0
+bareequalres,1,learned,2,32,request,8,8,8,1,8,1,1,0,0,0,1,8,2,2,2

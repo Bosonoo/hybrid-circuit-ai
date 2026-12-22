@@ -34,3 +34,9 @@ On 48 matched development starts the unchanged writer cleared the mechanical pro
 ## Second 52M fit
 
 After replay the mechanical prose scores were 3, 4 and 2 of 48 in the original, opposing current and scrambled conditions. Long natural stops were 23, 15 and 16. Total generated words fell from 59,138 to 50,512 under genuine feedback. There were two fewer late names. Name and item answers rose from 30 and 12 to 31 and 15. Job answers and complete stories stayed at zero. Losing eight long stories fails the retention rule. The promising increase in the first fit is insufficient to adopt the change.
+
+## Third large writer and the three-seed decision
+
+The first seed 3 attempt halted under the thermal or storage check. The exception does not distinguish those two causes. Keep that stopped attempt. After waiting for capacity, the unchanged second attempt and independent replay reproduced the recorded decision. Seed 3 produced 63,306 / 67,687 / 65,170 words in original, opposing and shuffled conditions. The screen counts were 4 / 5 / 3 and long natural stops 22 / 18 / 19. The opposing current gained five late names, one follow-up name and one item. Job answers and complete stories were still zero. Four fewer long natural endings and the small gain on the prose screen missed the gate.
+
+Across the three 52M fits the mechanical screen increased from 11 to 21 of 144 development starts. Shuffled got 10. Long naturally ended stories fell from 75 to 60 under the intervention, versus 62 shuffled. None of these 432 trajectories met the complete story conditions. These are overlapping requests and matched sampling streams. More penalty on repeated wording did not solve long writing. **Do not adopt** on this evidence. The separate [stop comparison](WICKLIVER.md) removes the instantaneous increase in the chance of stopping.

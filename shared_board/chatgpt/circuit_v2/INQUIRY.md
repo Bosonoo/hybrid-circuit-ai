@@ -42,3 +42,26 @@ Follow the root and writer setup for UNDERLINE. Transfer additionally requires t
 & $py -I -B inquiry_scores.py
 & $py -I -B tracequery_scores.py
 ```
+
+## INQUIRYR • move the keys too
+
+[Additional wording](inquiryr_cases.py) · [Training](inquiryr_run.py) · [Scoring](inquiryr_scores.py) · [Test](test_inquiryr.py) · [Summary](metrics/inquiryr_summary_01.csv) · [Learning curves](metrics/inquiryr_training_01.csv)
+
+One revision. Recompute deposits on each step and let the existing key projection move with the topic. Train 12,352 local or 12,512 with the GRU key, instead of just 4,640. Keep the same spelling alphabet, observations, lessons, teacher, shuffle, rate and batch order. No parameters added. Repeat the earlier fixed and query-only tests exactly. The extra panel adds four sets of question wording and four sentence frames on 64 new value assignments, both source orders, six answers each. The words being asked about come from the same held lists. No added practice. The paired arm must meet the original thresholds on both wording panels. Also require at least four more complete fresh groups than training the query alone. No inference about a trained hand from changing the deposit rule.
+
+First large writer, restored and retrained. On the original held questions, 393 fixed, 319 query pair, 295 joint pair. I expected to get some of that loss back. It grew. On the extra panel the counts were 485, 498 and 449 out of 768, complete paired histories 7, 6 and 0 of 64. Joint answer-only and shuffled practice got 457 and 202, no complete groups. Joint pairing lost 106 previously right style answers and 130 regular. The learning signal for matching did reach the keys but the experiment failed. No adoption. Re-run after INQUIRY using the same identifiers and private root.
+
+```powershell
+& $py -I -B test_inquiryr.py
+& $py -I -B inquiryr_run.py $h onceballadlarge 1 local
+& $py -I -B inquiryr_run.py $h onceballadlarge 1 local --restart
+& $py -I -B inquiryr_scores.py
+```
+
+## Additional frozen seed 1 comparisons
+
+Fixed, answer, paired and shuffled, out of 768. Small circuit with local contacts 321, 322, 327, 114 and with GRU contacts 282, 257, 254, 66. Comparison writer with local contacts 429, 383, 383, 220. Paired spoiled 41, 15 and 53 earlier readings respectively. The small positive result on one contact does not qualify. Keep the distinction between the GRU key comparison and the GRU writing parent.
+
+## Further wording and retention
+
+The first joint-key revision on the extra 768-answer set got 479 versus 426 unchanged for the small circuit with local keys, 465 versus 459 with GRU keys, and 510 versus 531 for the GRU writer with local keys. Complete groups were 8, 6 and 14 of 64. On 52M seed 2 the same further panel gave 475 paired, 495 answer, 134 shuffled and 593 unchanged. The query-only pair got 413. On the older unseen questions the fixed 52M seed 2 got 257/768 and the query pair got 251. Joints that helped one setting did not clear the transfer gate. See the [revised panels](metrics/inquiryr_summary_01.csv).

@@ -1,34 +1,36 @@
 {
  "dispositions": {
-  "digest only": 2201,
-  "numbers": 5668,
+  "digest only": 3846,
+  "numbers": 6469,
   "private": 383,
   "same as primary": 952,
-  "same as supplemental": 340,
+  "same as supplemental": 343,
   "unscored": 1
  },
- "files": 153183,
+ "files": 155902,
  "groups": {
   "books": 371,
-  "local": 5182,
+  "local": 7564,
   "pack": 1021,
-  "settings": 1926,
+  "settings": 1993,
   "worker": 1045
  },
  "missing_primary": 0,
  "outside_json": 582,
- "primary": 144220,
+ "primary": 144490,
  "primary_check": {
-  "confirmed": 144220
+  "confirmed": 144490
  },
- "primary_index": "f12dc45a572ea7eebad67a21032e5a78f366fcc15e8e871b64ff505a4389f7c0",
- "supplementary": 9545,
+ "primary_index": "b27e36ff6a402eee50a79106bd51755977fde90d3391203429d829dea735fce8",
+ "supplementary": 11994,
  "tables": {
-  "evidence_categories.csv": "ce105cc73b6460af4da85ca1794eb4d372e265b02c7a9040c27c5c02fa417493",
-  "evidence_inventory.csv": "2ae3dc8533f34da353c16a1eaf17c5cb3b254939e1293439b1b672f936402b38",
-  "evidence_inventory_2.csv": "76fc1c97adb706b4d37da343b71be2a4a4c361e6d7bc51c8176dd5b3d02895f5",
-  "evidence_settings.csv": "8f9d50e66be495a4ab23551cf60a8bc6ffd1b1c6b04ea1962cf816282bf3e7e9",
-  "evidence_summaries.csv": "c5f0c6fe339d414d908bc1738c3ebb07a2efb1f3486007285699c7817f989368"
+  "evidence_categories.csv": "f2642aa3b3cfbf10dc2313637288948ec9289d58d01223c7458e03e78ee6c628",
+  "evidence_inventory.csv": "856d12d41c36ddfa41aa0347890e39563f6decd95d41d9cb380ed7c276970ffd",
+  "evidence_inventory_2.csv": "c6f5db39175f444471af0bdd88f755bead8bde3dc015f7d907a11234a781e46b",
+  "evidence_inventory_3.csv": "60ff4dc16733d5a9e834561ff2a9d805ee1da0c916158defbe69512c1e290cd6",
+  "evidence_inventory_4.csv": "1239d085869f836b0d1ead2b2c2e6d1c58d0632adf5136ebdcc14f769752d3d6",
+  "evidence_settings.csv": "f1310ff66f2e042d6c8dab596428a5315b1918bb32200a5c181481ee12e4eb2d",
+  "evidence_summaries.csv": "f0c684a095780a668265fc518a1b359c67da0f107c0bcfcb384a1e9577ce364c"
  },
- "utc": "2026-12-22 11:33:49 UTC"
+ "utc": "2026-12-22 13:00:52 UTC"
 }

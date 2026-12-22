@@ -38,3 +38,16 @@ Run in this directory. `$h` is the external research root with the verified SCRI
 & $py -I -B duplex_scores.py
 & $py -I -B duplexr_scores.py
 ```
+
+## All original fits and the first ten revisions
+
+Independent restarts verified all twelve original fits. Counts below are complete pairs out of 64 when the question and both accounts change. No original or revised fit has passed the full test. All have zero on longer inputs. The two smaller comparison types change different components.
+
+|Writer / key computation|Original seeds 1 / 2 / 3|Revised seeds 1 / 2 / 3|Revised blind panel|
+|---|---|---|---|
+|52M / local|0 / 0 / 3|26 / 9 / 25|10 / 5 / 12|
+|Small / local|4 / 3 / 9|29 / 12 / 31|11 / 6 / 9|
+|Small / GRU|0 / 3 / 3|3 / 13 / pending|12 / 8 / pending|
+|GRU / local|12 / 7 / 11|21 / 19 / pending|11 / 8 / pending|
+
+The increased variety helped on the crossed condition in the first ten matches. The separate blind cases remain far below the standard and on 52M seed 2 ordinary pairs regressed from 64 to 53. Do not substitute better training scores for that result.

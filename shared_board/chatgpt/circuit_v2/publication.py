@@ -15,7 +15,7 @@ import subprocess
 
 HERE=Path(__file__).resolve().parent
 PREFIX="shared_board/chatgpt/circuit_v2/"
-LEDGERS=("LEDGER_17.md","LEDGER_18.md","LEDGER_19.md","LEDGER_20.md","LEDGER.md")
+LEDGERS=("LEDGER_17.md","LEDGER_18.md","LEDGER_19.md","LEDGER_20.md","LEDGER_21.md","LEDGER.md")
 OUT="PUBLIC_FILES.csv"
 ID=re.compile(r"\bV2[A-Z0-9]+\b")
 
@@ -114,9 +114,32 @@ def index():
     def links(seq):
         return " ".join(f"[{p[7:9] if p!='LEDGER.md' else 'now'}·{n}]({p}?plain=1#L{n})" for p,n in seq)
     for key in ids:
-        docs=set(files[key])|{p.name for p in reports if key[2:]==p.stem}
+        docs=set(files[key])|{p.name for p in reports if key[2:]==p.stem and key!="V2DYE"}
         related=" ".join(f"[{p[:-3]}]({p})" for p in sorted(docs))
         lines.append(f"| {key} | {links(titles[key])} | {links(appearances[key])} | {related} |")
+    # Link literal short titles separately. A filename match does not rename a study.
+    short=defaultdict(list)
+    other=[]
+    labels={p.stem for p in reports}
+    for name,start,end,title,keys,heads in ledgers:
+        for term in sorted(set(re.findall(r"\b[A-Z][A-Z0-9_]{2,}\b",title))&labels):
+            short[term].append((name,start))
+        if not heads:
+            other.append((name,start,title))
+    lines.extend(["","## Reports under short names","",
+        "These are headings containing the exact capitalised name of a report. A heading can refer to "
+        "several studies. Names can recur in unrelated experiments. In particular, "
+        "[DYE](DYE.md) tests copying a colour into a place answer. The earlier V2DYE tested sight.",
+        "","| Report | Heading lines |","|---|---|"])
+    for t,where in sorted(short.items()):
+        lines.append(f"| [{t}]({t}.md) | {links(where)} |")
+    lines.extend(["","## Headings without a full identifier","",
+        "Each of these entries is also included in the CSV, with first and last line, IDs and title.",
+        "","| Ledger line | Entry |","|---|---|"])
+    for name,start,title in other:
+        clean=title.replace("[","&#91;").replace("]","&#93;").replace("<","&lt;")
+        lines.append(f"| {links([(name,start)])} | {clean} |")
+    assert len({(p,n) for p,n,_ in other})==sum(not e[5] for e in ledgers)
     (HERE/"EXPERIMENTS.md").write_bytes(("\n".join(lines)+"\n").encode("utf8"))
     print(len(ids),"identifiers",len(ledgers),"ledger entries",sum(not k[4] for k in ledgers),"no full identifier")
 

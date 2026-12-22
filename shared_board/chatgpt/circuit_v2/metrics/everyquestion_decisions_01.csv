@@ -10,6 +10,8 @@ hesitater,barebriefbase,1,earlier,192,-48,-330,-48,-330,0,8,4,2,6,2,3,0
 hesitater,barebriefbase,1,fresh,384,-197,-1410,-197,-1410,0,16,12,2,14,1,2,0
 hesitater,barebriefbase,2,earlier,192,-10,-34,-10,-34,0,8,8,0,8,1,0,0
 hesitater,barebriefbase,2,fresh,384,-46,-211,-46,-211,0,16,15,0,15,3,2,0
+hesitater,barebriefbase,3,earlier,192,-65,-451,-65,-451,0,8,6,0,6,4,1,0
+hesitater,barebriefbase,3,fresh,384,-149,-1042,-149,-1042,0,16,11,1,12,7,3,0
 hesitater,bareequalres,1,earlier,192,-91,-663,-91,-663,0,8,3,3,6,2,2,0
 hesitater,bareequalres,1,fresh,384,-205,-1533,-205,-1533,0,16,7,5,12,4,2,0
 hesitater,bareequalres,2,earlier,192,-23,-157,-23,-157,0,8,7,1,7,0,0,0
@@ -17,3 +19,4 @@ hesitater,bareequalres,2,fresh,384,-118,-808,-118,-808,0,16,16,0,16,0,0,0
 hesitater,onceballadlarge,1,earlier,192,-9,-54,-9,-54,0,8,7,0,7,1,1,0
 hesitater,onceballadlarge,1,fresh,384,-67,-412,-67,-412,0,16,12,0,12,2,0,0
 hesitater,onceballadlarge,2,earlier,192,-53,-408,-53,-408,0,8,0,6,6,1,5,0
+hesitater,onceballadlarge,2,fresh,384,-135,-971,-135,-971,0,16,5,8,13,2,5,0

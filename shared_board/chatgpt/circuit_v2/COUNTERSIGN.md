@@ -28,3 +28,15 @@ python -I -B countersign_scores.py
 ```
 
 The result files contain numerical traces, digests, controls and scores. Text, fitted vectors and model files stay private.
+
+## All records
+
+Here is the decision test on each free course and parent. Figures are exact answers out of 576 for seeds 1, 2 and 3 before the charge for a view. The two conditions compare the interaction rule with its earlier evidence intact and exchanged. [Decisions on both decks](metrics/countersign_tests_01.csv) also include the tests against erasure and the safety checks.
+
+| Writer | Ordinary, intact / exchanged | Paired, intact / exchanged |
+|---|---|---|
+| Small | 134, 296, 117 / 137, 295, 116 | 129, 326, 163 / 129, 326, 163 |
+| GRU | 0, 29, 8 / 0, 29, 8 | 18, 70, 21 / 20, 69, 21 |
+| 52M | 274, 322, 217 / 274, 322, 217 | 302, 296, 249 / 302, 296, 249 |
+
+The intact version looked 4,597 times in the 10,368 repeated free choices, gaining 743 replies and losing 349. Replacing the evidence gave two more correct replies overall. The totals in a row may agree even when individual outputs differ. Of 1,728 six-answer visits, 31 were complete with no view, 28 with the seven basic signals and 21 with the extra interaction. All the remaining complete visits came from large seed two. No free or supplied condition passed. See [what the wrong answers said](DYE.md).

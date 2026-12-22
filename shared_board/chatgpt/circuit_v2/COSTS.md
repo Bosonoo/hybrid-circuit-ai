@@ -484,3 +484,7 @@ All 14 billing groups still fit one page. 11 closed project contracts with 44 it
 ### 21 December, 23:18:41 UTC
 
 A read-only check returned all 14 billing groups on one page. Eleven closed project contracts, 44 underlying entries, 43 nonzero. USD 26.033 charged, USD 1.077 retained as provision, USD 27.110 accounted against the USD 200 ceiling. No running rental and no project instance present. Two unrelated exited entries remain untouched. All new training and tests ran locally.
+
+### 22 December, 00:40:05 UTC
+
+The complete billing query returned fourteen groups including eleven closed project rentals and all 44 underlying project items, 43 nonzero. Total charged USD 26.033. Allowance for reconciliation USD 1.077. Accounted USD 27.110 against the USD 200 ceiling. No active rentals or project instances. Two unrelated exited entries left untouched. The additional simulated desk, training and replay work used local resources. No paid model calls.

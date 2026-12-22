@@ -32,3 +32,15 @@ python -I -B tollgate_scores.py
 ```
 
 The first thirteen free configurations included a large paired writer that would have looked 558 times on 576 forks. It would have repaired 143 and spoiled 120 for 296 correct before fees, against 296.5 expected from matched random allocation. The initial small paired seed 2 would have repaired 32 and spoiled two. Its 156 checks were worth exactly the matched random expectation. An apparent gain over a writer that never looks can still be a rule about the question alone. See the ledger for later receipts.
+
+## Both courses, all three seeds
+
+For each row the two lists give exact answers out of 576 using the seven signals and, after the slash, the contact with products. Display raw counts before the fee. [Pass decisions](metrics/tollgate_tests_01.csv) use the fee and all registered conditions.
+
+| Free choice | Ordinary practice, seeds 1, 2, 3 | Paired practice, seeds 1, 2, 3 |
+|---|---|---|
+| Small | 106, 304, 126 / 166, 304, 118 | 106, 314, 167 / 129, 300, 136 |
+| GRU | 0, 29, 10 / 0, 29, 8 | 20, 68, 22 / 20, 67, 22 |
+| 52M | 268, 332, 217 / 264, 332, 229 | 296, 310, 247 / 292, 302, 243 |
+
+Across all 18 repeated free-choice evaluations the seven-signal rule would have repaired 687 replies and spoiled 322, raising correct answers from 2,577 to 2,942. The 4,464 inspections would cost 446.4 answers at the registered rate. Complete visits fell from 31 to 28. Its best margin above giving out the same number of views at random within each matched group was just half an answer in a fit. The products let one small circuit gain four over matched random. Neither design met the full requirements in any free or supplied condition. The log includes all the misses. [Adding the earlier choice itself](COUNTERSIGN.md) was also tested.

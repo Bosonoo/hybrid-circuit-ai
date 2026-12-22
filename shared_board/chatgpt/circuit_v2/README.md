@@ -4,6 +4,12 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Did the writer check the right draft?](PAGEMATE.md) · [When the hand succeeds](SIGHTLINE.md) · [Where a word ends](WORDEND.md) · [How the sentence continues](TURNPAGE.md) · [What was actually typed](PAGEBREAK.md)
+
+[The writer's own words](RESONANCE.md) · [The owner's corrections](RESONANCER.md) · [What the question means](JOBCUE.md) · [Across a longer conversation](FACET.md) · [Acting on the instruction](COUNTERMAND.md) · [Ignoring an irrelevant destination](COUNTERMANDR.md)
+
+For an introduction to the evidence, [see the results](RESULTS.md). Several experiments reuse the same openings. A count of completed visits can improve through movement alone. Look for paired missing or exchanged pages, wrong answers caused by looking and preservation of genuine corrections.
+
 [Does it go back to its own words?](OWN_DRAFT.md) · [Who changed the draft?](PROVENANCE.md) · [Confidence and checking](WATERLINE.md) · [What happened to the violin?](VIOLIN.md) · [Learning the consequences](PORTAGE.md) · [Can rewording fix it?](BEARINGS.md) · [Disagreement](TRIPWIRE.md) · [The writer chooses](GIFTBOX.md)
 
 [What voluntary rereading proves](AGAIN.md) · [After an interruption](SIDETRACK.md) · [Restoring pieces of the same memory](QUARTET.md) · [Printed or requested name](INSETR.md) · [When “Name” is a verb](VERB.md) · [Checking the word inputs](PINMAP.md) · [Separating the draft from the request](REMIT.md) · [Protecting an unfinished line](HAVEN.md)

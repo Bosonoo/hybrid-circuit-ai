@@ -33,3 +33,23 @@ The second 52M fit went from 13 to 18 complete starts out of 24. Five attempts r
 ## When a better landing makes the outcome worse
 
 [LETTERBOX](LETTERBOX.md) replays the chosen destination before the hand moves and checks pairs with opposite instructions. [LETTERBOXR](LETTERBOXR.md) changes only that destination contact and its practice. The existing motor results stand.
+
+## All nine replays
+
+Each row has 24 starts. The two opening samples share each of 12 requests. “Recovered” counts ordinary menu failures with the same earlier actions which now reach the correct editor. A different editor is a failure even when it is exactly where the model initially chose to go. The completion columns require the other stages, including the owner's interruption. They allow finishing from memory. See [the matched counts](metrics/sightline_deltas_01.csv) and [individual visits](metrics/sightline_items_01.csv).
+
+| Writer and seed | Recovered | Extra wrong menu | Complete before → after | Net benefit of a look on continuations, repaired / spoiled | Strict repairs |
+|---|---:|---:|---:|---:|---:|
+| Small 1 | 2/2 | 0 | 4→4 | 3 / 0 | 2 |
+| Small 2 | 2/4 | 2 | 5→7 | 0 / 0 | 0 |
+| Small 3 | 12/14 | 2 | 0→0 | 0 / 0 | 0 |
+| GRU 1 | 2/2 | 0 | 3→4 | 3 / 0 | 1 |
+| GRU 2 | 2/2 | 0 | 2→2 | 0 / 0 | 0 |
+| GRU 3 | 5/5 | 0 | 0→0 | 0 / 0 | 0 |
+| 52M 1 | 3/3 | 0 | 16→18 | 0 / 1 | 0 |
+| 52M 2 | 8/10 | 2 | 13→18 | 0 / 1 | 0 |
+| 52M 3 | 4/6 | 2 | 16→20 | 0 / 0 | 0 |
+
+Each replay also passed the tape check after restart. Removing the development pair leaves the same before and after numerators on 22 starts. No completed start was lost by adding the optical trace. No extra forbidden press, wrong field after the menu or held input appeared. None of the routes had to stop for a press on remembered pixels alone. Each fit still made four wrong destination choices on the full task. The specific movement gate passed small seed one, all GRUs and large seed one. All predictions held. The full retrieval gate failed every time.
+
+The comparison in the last two columns is within the revised desk. Its control prevents access, including the extra trip. The strict score also requires a blank page to fail and the other draft to change the answer to that draft's name. The 52M writers each completed at least 18 starts. None repaired a continuation by looking. A better trip to the intended window and a better use of the words on it are separate achievements. [PAGEMATE](PAGEMATE.md) checks which draft they chose to inspect.

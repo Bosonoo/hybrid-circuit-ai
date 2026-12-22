@@ -47,6 +47,14 @@ bareequalres,2,writer,plain,plain,512,9,22,2.5390625
 bareequalres,2,writer,plain,alternate,512,3,11,1.5625
 bareequalres,2,writer,extra,plain,512,16,16,0.0
 bareequalres,2,writer,extra,alternate,512,11,14,0.5859375
+onceballadlarge,3,owner,plain,plain,512,74,116,8.203125
+onceballadlarge,3,owner,plain,alternate,512,49,85,7.03125
+onceballadlarge,3,owner,extra,plain,512,76,108,6.25
+onceballadlarge,3,owner,extra,alternate,512,59,68,1.7578125
+onceballadlarge,3,writer,plain,plain,512,24,41,3.3203125
+onceballadlarge,3,writer,plain,alternate,512,11,44,6.4453125
+onceballadlarge,3,writer,extra,plain,512,41,38,-0.5859375
+onceballadlarge,3,writer,extra,alternate,512,4,4,0.0
 barebriefbase,3,owner,plain,plain,512,42,40,-0.390625
 barebriefbase,3,owner,plain,alternate,512,25,23,-0.390625
 barebriefbase,3,owner,extra,plain,512,34,14,-3.90625
@@ -55,3 +63,11 @@ barebriefbase,3,writer,plain,plain,512,8,13,0.9765625
 barebriefbase,3,writer,plain,alternate,512,0,3,0.5859375
 barebriefbase,3,writer,extra,plain,512,24,12,-2.34375
 barebriefbase,3,writer,extra,alternate,512,0,0,0.0
+bareequalres,3,owner,plain,plain,512,60,37,-4.4921875
+bareequalres,3,owner,plain,alternate,512,98,30,-13.28125
+bareequalres,3,owner,extra,plain,512,87,24,-12.3046875
+bareequalres,3,owner,extra,alternate,512,151,8,-27.9296875
+bareequalres,3,writer,plain,plain,512,53,6,-9.1796875
+bareequalres,3,writer,plain,alternate,512,52,11,-8.0078125
+bareequalres,3,writer,extra,plain,512,47,14,-6.4453125
+bareequalres,3,writer,extra,alternate,512,159,16,-27.9296875

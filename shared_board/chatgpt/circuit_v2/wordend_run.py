@@ -17,7 +17,7 @@ FILES=("wordend_cell","wordend_run","inset_body","inset_cell","marginaliar_relea
 
 
 def folder(h,a,i):
-    return h/("v2wordend"+a+str(i))
+    return h/("v2wordendnative"+a+str(i))
 
 
 def config(h,a,i):
@@ -175,7 +175,8 @@ def audit(h,a,i,cfg,get=read):
             assert len(q)==(336 if event=="all" else 48)
             rows.append(dict(version=method,event=event,n=len(q),**{k:sum(x[k] for x in q) for k in keys},
                       rounded=sum(1-x["same_probability"] for x in pts),near=sum(x["tie"] for x in pts),
-                      max_error=max(x["residual"] for x in pts),masked=sum(x["blocked"] for x in pts)))
+                      max_error=max(x["residual"] for x in pts),max_gap=max(x["precision_gap"] for x in pts),
+                      precision_count=sum(x["precision_gap"]>EPS for x in pts),masked=sum(x["blocked"] for x in pts)))
     result=dict(arm=a,seed=i,config=digest(p/"settings.json"),draws=emits,measures=signature(totals),
                 points=signature(points),answer_count=len(totals),observations=len(points),outcomes=rows)
     return result,totals,points

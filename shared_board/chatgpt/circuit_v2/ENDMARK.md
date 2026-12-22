@@ -48,4 +48,18 @@ Use completed MARGINALIA records. Repeat the middle two commands below for each 
 & $py -I -B lineproof.py $h --verify
 ```
 
-The release study remains open for additional seeds. No screenshots, generated text, machine-specific paths or weights belong in the repository.
+No screenshots, generated text, machine-specific paths or weights belong in the repository.
+
+## Results after all nine releases
+
+[Full recheck](BYHEART.md) · [Paired counts](metrics/byheartr_summary_01.csv)
+
+On the natural invitation, direct, forced before, forced after, voluntary before and voluntary after give the following numbers out of 48. The three entries in each cell are the training seeds.
+
+| Writer | Direct | Forced earlier | Forced after | Earlier choice | Same choice after |
+|---|---|---|---|---|---|
+| Small | 4, 7, 12 | 12, 13, 13 | 12, 13, 13 | 8, 7, 12 | 8, 7, 12 |
+| Small GRU | 0, 5, 0 | 4, 9, 2 | 4, 9, 2 | 4, 5, 1 | 4, 5, 1 |
+| Large | 33, 42, 38 | 4, 22, 35 | 34, 22, 35 | 31, 33, 41 | 32, 33, 41 |
+
+Only the first large fit passed the narrow release check. None passed the general check. The first writer's improvement did not transfer to the next two. The three large fits still lost 27, 36, 29 previously correct answers to genuine corrections under forced access. A voluntary lookup can improve one answer and also revive old text. [WORDEND](WORDEND.md) measures the competing probabilities at the moment emission stops. [PAGEBREAK](PAGEBREAK.md) takes the controlled change to simulated contact and typing.

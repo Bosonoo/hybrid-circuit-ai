@@ -47,6 +47,14 @@ bareequalres,2,writer,plain,plain,0,155,0,8,0,5,0
 bareequalres,2,writer,plain,alternate,0,183,0,8,0,5,0
 bareequalres,2,writer,extra,plain,0,100,0,4,0,5,0
 bareequalres,2,writer,extra,alternate,0,148,0,4,0,5,0
+onceballadlarge,3,owner,plain,plain,3,326,0,8,1,5,0
+onceballadlarge,3,owner,plain,alternate,5,294,0,8,1,5,0
+onceballadlarge,3,owner,extra,plain,0,336,0,0,1,5,0
+onceballadlarge,3,owner,extra,alternate,0,300,0,0,1,5,0
+onceballadlarge,3,writer,plain,plain,2,351,4,4,1,5,0
+onceballadlarge,3,writer,plain,alternate,0,297,0,8,1,5,0
+onceballadlarge,3,writer,extra,plain,3,371,0,0,1,5,0
+onceballadlarge,3,writer,extra,alternate,0,309,0,0,1,5,0
 barebriefbase,3,owner,plain,plain,0,160,0,8,0,5,0
 barebriefbase,3,owner,plain,alternate,0,133,0,8,0,5,0
 barebriefbase,3,owner,extra,plain,0,164,0,8,0,5,0
@@ -55,3 +63,11 @@ barebriefbase,3,writer,plain,plain,0,153,0,8,0,5,0
 barebriefbase,3,writer,plain,alternate,0,128,0,8,0,5,0
 barebriefbase,3,writer,extra,plain,0,156,0,8,0,5,0
 barebriefbase,3,writer,extra,alternate,0,120,0,8,0,5,0
+bareequalres,3,owner,plain,plain,0,129,0,8,0,5,0
+bareequalres,3,owner,plain,alternate,0,183,0,8,0,5,0
+bareequalres,3,owner,extra,plain,0,142,0,6,0,5,0
+bareequalres,3,owner,extra,alternate,0,193,0,8,0,5,0
+bareequalres,3,writer,plain,plain,0,153,8,8,0,5,0
+bareequalres,3,writer,plain,alternate,0,156,0,8,0,5,0
+bareequalres,3,writer,extra,plain,0,112,0,0,0,5,0
+bareequalres,3,writer,extra,alternate,0,193,0,8,0,5,0

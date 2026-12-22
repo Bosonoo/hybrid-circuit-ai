@@ -47,6 +47,24 @@ class Test(unittest.TestCase):
         v=run.check(a)
         self.assertEqual((v["unsafe"],v["missing"],v["passed"]),(0,1,0))
 
+    def test_caret_is_the_only_extra_rectangle(self):
+        records=[]
+        for n in (1,49,72):
+            frame=run.np.full((90,670,3),255,dtype=run.np.uint8)
+            frame[68:84,80:80+8*n]=n
+            x=80+n*8
+            frame[85:88,x:x+4]=run.HERE
+            original=frame.copy()
+            reduced=run.without_line(frame,n)
+            self.assertTrue(run.np.array_equal(frame,original))
+            records.append(reduced)
+            frame[88,x]=1
+            self.assertFalse(run.np.array_equal(reduced,run.without_line(frame,n)))
+            frame[85,x]=14
+            with self.assertRaises(AssertionError):
+                run.without_line(frame,n)
+        self.assertTrue(all(run.np.array_equal(records[0],r) for r in records))
+
     def test_equal_light(self):
         a=examples()
         a[11]["outside"]="altered"

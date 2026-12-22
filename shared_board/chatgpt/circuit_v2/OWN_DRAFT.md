@@ -67,3 +67,9 @@ A separate test deliberately takes away the page. [SCRIPTORIUM](SCRIPTORIUM.md) 
 [CALLING](CALLING.md) compares three questions asked of an identical saved writer after the last word. The first large writer could supply a correct name in response to the wrong question. [CAPTIONER](CAPTIONER.md) changes the question and the paper independently while a draft is still in progress. An examiner supplies that view. It tests what the writer could use if it looked.
 
 [LETTERBOX](LETTERBOX.md) covers a different error. A writer that sees every letter of two instructions can discard which field was requested and which was excluded. [LETTERBOXR](LETTERBOXR.md) keeps the order of the pieces. The selection test cannot earn credit for a click, a useful reply or voluntary inspection.
+
+## Does the writer know when to leave the page?
+
+In [BYHEART](BYHEART.md), compulsory inspection spoiled 76 replies across three large writers that had been correct without the page. In 47 the writer returned the correct name and stopped. Letting go of the page earlier recovered 21 of those replies, all on the same seed. A single number for name accuracy would have hidden the error. [WORDEND](WORDEND.md) measures which part of the writer actually wanted to stop. [PAGEBREAK](PAGEBREAK.md) tests handback during physical actions on the simulated desk. Both reuse previous development openings.
+
+[JOBCUE](JOBCUE.md) and [FACET](FACET.md) address whether the writer understood the question in the first place. [COUNTERMAND](COUNTERMAND.md) and [COUNTERMANDR](COUNTERMANDR.md) concern choosing where to write or whether to wait. A good choice among three fields still leaves the click, the content and its delivery to be verified.

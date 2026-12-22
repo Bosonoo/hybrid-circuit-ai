@@ -56,7 +56,9 @@ def info(x,y,logits,mask,remain,enabled,released,r,weight):
         assert boundary>=0 and (letter==STOP)==(w>=boundary)
     hand=float((2.*enabled.sigmoid()-1.).clamp_min(0.))
     release=float(released.sigmoid())
-    assert abs(w-hand*remain*(1.-float(q[STOP])*release))<EPS
+    native_stop=float(y.softmax(-1)[STOP])
+    alternative=hand*remain*(1.-float(q[STOP])*release)
+    assert abs(w-hand*remain*(1.-native_stop*release))<EPS
     return dict(stop=int(letter==STOP),body_end=int(own==STOP),page_end=int(document==STOP),
         blocked=int(not mask[int(logits.argmax())]),native_blocked=int(not mask[int(x.argmax())]),
         printed_blocked=int(not mask[int(y.argmax())]),same=int(own==letter),
@@ -64,7 +66,7 @@ def info(x,y,logits,mask,remain,enabled,released,r,weight):
         writer_stop=float(p[STOP]),paper_stop=float(q[STOP]),combined_stop=float(z[STOP]),
         body_top=float(p[own]),page_top=float(q[document]),combined_top=float(z[letter]),
         writer_printable=float(p[mask].sum()),paper_printable=float(q[mask].sum()),
-        weight=w,hold=float(remain),gate=hand,release=release,release_logit=float(released),
+        weight=w,native_stop=native_stop,precision_gap=abs(w-alternative),hold=float(remain),gate=hand,release=release,release_logit=float(released),
         pressure=float(r),boundary=boundary,margin=margin,residual=delta,tie=int(margin<=EPS),
         beyond=int(a and w>=boundary),oppose=int(a),zero_change=int(own!=letter),
         suppress_change=int(change!=letter),suppress_end=int(change==STOP),
@@ -88,6 +90,11 @@ def table(field,state):
     current=Reading(active,None,enable[:,0],release[:,0],level[:,0])
     scores,g=field.currents(current)
     weights=g*level
+    # Exact native gate with the same precision and batch shape as the running circuit.
+    stop=scores.softmax(-1)[:,0,STOP]
+    use=(2.*enable[:,0].sigmoid()-1.).clamp_min(0.)*(level[:,0]>0.)
+    rebuilt=use*(1.-stop*release[:,0].sigmoid())*level[:,0]
+    assert torch.equal(rebuilt,weights[:,0])
     return scores,weights,level[:,0],enable[:,0],release[:,0]
 
 

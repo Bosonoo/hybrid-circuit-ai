@@ -645,3 +645,7 @@ bareequalres,1,early,graph,swap,8,1,10,13,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,
 bareequalres,1,early,graph,swap,9,1,1546,2401,1,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,fcd922fb2ce3126725a880e6bb209f52c4566eab679581217f613a9b39e6ff6c,0,0,0,0
 bareequalres,1,early,graph,swap,10,1,449,734,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,f65f0aedad487f2b7cfe368ab034b28210b2bfd72c88ec42cb2da574d618aef7,0,0,0,0
 bareequalres,1,early,graph,swap,11,1,538,819,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,36d69390a74685ac488e1e80d70cd2a5f5235ef1f50bed551950f6e5767b1bb1,0,0,0,0
+onceballadlarge,2,prior,graph,carry,0,0,10,16,1,1,1,0,0,0,0,1,0,1,0,1,1,0,1,0,0,0,1,0,0,0,566d9026136d5c51ed6927e124e43c49ce47ddc6450524fe02ed24171cdcb1de,0,1,1,0
+onceballadlarge,2,prior,graph,carry,1,0,33,54,1,1,1,1,0,0,0,1,0,1,0,0,1,0,1,1,0,0,1,0,0,0,2baf4c0d81027e6846c59fc384ae532c921072ad9310dfcd85424aa4befa3cb1,0,1,1,0
+onceballadlarge,2,prior,graph,carry,2,0,10,16,1,1,1,0,0,0,0,1,0,1,0,1,1,0,1,0,0,0,1,1,0,0,91e5a30602aca6306819e6f29de52b50c66a9584d6d690728c80ead4e26fe547,0,1,1,0
+onceballadlarge,2,prior,graph,carry,3,0,13,19,1,1,1,0,0,0,0,1,0,1,0,1,1,0,1,0,0,0,1,1,0,0,375533a86d1eb99bea29a8e31e453254ce85167bacf8b57b8898155c553315e3,0,1,0,0

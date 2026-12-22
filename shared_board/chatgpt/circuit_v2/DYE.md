@@ -22,3 +22,24 @@ python -I -B dye_scores.py
 ```
 
 Use the verified private GIFTBOX files under `report.DATA`. Tables `dye_signals`, `dye_panels`, `dye_groups` and `dye_items` carry the totals, wording by switch, full groups and individual hashes. Small circuit, residual GRU and 52M circuit, seeds 1–3 and two teaching courses. The GRU is matched to the small circuit. Only the free modes test a self-selected colour.
+
+## Full recount
+
+Both courses and all three seeds for all three parents have now been counted. Each course contributes 192 repeated destination questions per seed. Keep the 96 underlying worlds and 24 opening samples per actor and course separate from the number of questions. [Every condition](metrics/dye_signals_01.csv) has eligibility and control counts. A single saved history may support many probes.
+
+| Who chose the colour | Writer | Place correct without → with a late page | Repaired | Spoiled | Spoils saying original colour | Spoils following a substituted colour |
+|---|---|---:|---:|---:|---:|---:|
+| Writer | Small | 179→0 | 0 | 179 | 173 | 4/4 |
+| Writer | GRU | 40→4 | 0 | 36 | 36 | 0/2 |
+| Writer | 52M | 525→90 | 10 | 445 | 439 | 49/57 |
+| Supplied | Small | 196→17 | 3 | 182 | 170 | 170/182 |
+| Supplied | GRU | 187→24 | 2 | 165 | 165 | 138/165 |
+| Supplied | 52M | 563→198 | 17 | 382 | 366 | 190/382 |
+
+Free choices, ordinary then paired practice, exact copied-colour spoils over total spoils for seeds 1/2/3.
+
+* Small circuit 16/16, 75/75, 14/20 and 0/0, 68/68, 0/0.
+* GRU 0/0, 7/7, 8/8 and 0/0, 10/10, 11/11.
+* Large circuit 69/73, 94/94, 48/48 and 80/82, 94/94, 54/54.
+
+Eleven of the twelve evaluable free fits met the copying criterion. Four of five evaluable fits met the swap criterion. Across the 660 direct-to-page losses, 648 answers were the original colour, four another place, eight neither. This is consistent with an overly direct spelling route. On only 63 of those losses could we substitute a different self-chosen colour. On these, 53 followed the substituted colour. No complete pair of starts met the full location requirement on either deck. The forced late view can be a liability even when it faithfully reads the right word. [Giving the writer time to use the view](READIN.md) is tested separately.

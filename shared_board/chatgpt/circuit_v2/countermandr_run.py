@@ -10,10 +10,23 @@ import countermandr_fit as fit
 import countermand_run as parent
 from countermandr_fit import sha,signature,store,read
 from countermand_run import old,eye
+from keyway_world import HERE,PAPER
 
 PANEL="aside"
 TESTS=(*parent.TESTS,PANEL)
 MODES=parent.MODES
+
+
+def without_line(rgb,length):
+    """Examiner copy only. The unchanged RGB frame goes to the lens."""
+    assert 1<=length<=72
+    x=80+8*length
+    # Screen.line renders a 4 by 3 caret just below the last character.
+    assert (rgb[85:88,x:x+4]==HERE).all()
+    fixed=rgb.copy()
+    fixed[68:84,80:80+72*8]=0
+    fixed[85:88,x:x+4]=PAPER
+    return fixed
 
 
 def material(h,i):
@@ -27,8 +40,7 @@ def material(h,i):
         layout=eye.layout(c.SALT+137*i,m*12+j,i-1)
         env=eye.Reading(tiles,layout.copy(),text)
         rgb=env.frame()
-        fixed=rgb.copy()
-        fixed[68:84,80:80+72*8]=0
+        fixed=without_line(rgb,len(text))
         actual=eye.line(optics["light"],rgb,68)
         direct=eye.clean(text)
         exact=int(actual is not None and np.array_equal(actual,direct))

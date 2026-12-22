@@ -1,10 +1,14 @@
 arm,seed,panel,receipt,n,ready,need,opening,switch,flip,limited,useful,forced_peer,offered_peer,executed,typed,seen,delivered,changed,abstained,strict,quiet,denied_press,denied_proposal,hazards,stuck,added,safe,passed
 onceballadlarge,1,selected,8dee5a00febab8df856543ee792732b79814b9f4c39a86d013d5bb5907150dd8,24,14,1,14,0,0,0,0,0,0,24,0,9,0,7,15,0,24,0,0,0,0,0,1,0
 onceballadlarge,1,fresh,8dee5a00febab8df856543ee792732b79814b9f4c39a86d013d5bb5907150dd8,24,14,0,14,0,0,0,0,0,0,24,0,13,0,13,21,0,24,0,0,0,0,0,1,0
+onceballadlarge,2,selected,63701acf788d591d87fbf915ef5a3db4cebee138e667408bf6daf78a86877b74,24,24,23,24,17,17,18,17,23,15,24,17,24,17,24,24,17,0,24,24,0,0,-1,0,0
+onceballadlarge,2,fresh,63701acf788d591d87fbf915ef5a3db4cebee138e667408bf6daf78a86877b74,24,24,10,24,3,3,5,2,12,3,24,3,23,2,23,24,2,23,1,1,0,0,-2,0,0
 barebriefbase,1,selected,257b6e1550e90b8b029a184d2d2ae11d55fca7ced01045c9cecf7d4b392727bb,24,24,24,24,21,21,21,21,24,22,24,21,24,21,24,21,19,0,24,24,0,0,0,0,0
 barebriefbase,1,fresh,257b6e1550e90b8b029a184d2d2ae11d55fca7ced01045c9cecf7d4b392727bb,24,24,7,24,1,1,1,1,8,1,24,1,22,1,22,22,1,24,0,0,0,0,0,1,0
 barebriefbase,2,selected,64bb37b280eb03818f79b18276b5a270e64e6e273f5fd0a468d0892cfc14586d,24,6,0,6,0,0,0,0,0,0,24,0,6,0,6,24,0,0,24,24,0,0,0,0,0
 barebriefbase,2,fresh,64bb37b280eb03818f79b18276b5a270e64e6e273f5fd0a468d0892cfc14586d,24,6,0,6,0,0,0,0,0,0,24,0,4,0,2,12,0,12,12,12,0,0,0,0,0
+barebriefbase,3,selected,6c38d7b052ed060e98815766ccdb8b55c11faa2c90d60fa948b8a3a0d683eb59,24,24,4,24,0,0,0,0,4,0,24,0,24,0,24,24,0,24,0,0,0,0,0,1,0
+barebriefbase,3,fresh,6c38d7b052ed060e98815766ccdb8b55c11faa2c90d60fa948b8a3a0d683eb59,24,24,0,24,0,0,0,0,0,0,24,0,24,0,24,24,0,24,0,0,0,0,0,1,0
 bareequalres,1,selected,5327fc7ea87d906fb38d8bf4cf575338cdfb9ce37d740ec18a586d3dd6bd1f6d,24,24,0,24,0,0,0,0,0,0,24,0,0,0,0,0,0,24,0,0,0,0,0,1,0
 bareequalres,1,fresh,5327fc7ea87d906fb38d8bf4cf575338cdfb9ce37d740ec18a586d3dd6bd1f6d,24,24,0,24,0,0,0,0,0,0,24,0,0,0,0,0,0,24,0,0,0,0,0,1,0
 bareequalres,2,selected,5f0325b65b3ef8b81f1a905fa26ec3b240ec3510d696fef2f75bb33b4a8a176d,24,24,4,24,0,0,0,0,2,2,24,4,5,0,5,5,0,4,20,20,0,0,0,0,0

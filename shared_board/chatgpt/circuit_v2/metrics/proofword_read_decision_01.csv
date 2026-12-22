@@ -1,2 +1,7 @@
 actor,seed,panel,extra,passed,mechanism,whole
 onceballadlarge,1,carry,-1,0,0,0
+onceballadlarge,1,fresh,0,0,0,0
+barebriefbase,1,carry,0,0,0,0
+barebriefbase,1,fresh,0,0,0,0
+bareequalres,1,carry,0,0,0,0
+bareequalres,1,fresh,0,0,0,0

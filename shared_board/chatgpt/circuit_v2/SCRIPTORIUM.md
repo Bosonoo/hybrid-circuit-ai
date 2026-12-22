@@ -107,3 +107,44 @@ On the held return panel there were 9 and 10 pairs with different valid names on
 A selected example from open, carry, draw 1, case 3 counted 1,954 words. It retained both chosen name and torch and got those follow-ups right. Asked for the job it repeated the character's name. The narrative jumps between subjects. In another, open, return, draw 1, case 10, the opening itself described the person as the requested object. These examples were selected after scoring. The mechanical screen cannot certify a coherent story.
 
 Parent, early and open repeated 8, 14 and 14 saved continuations respectively. The private reading generated with the same command as above for `onceballadlarge 1` has 144 comparison groups and 432 response views including repeats. Both render and verify produced digest `d8d66d40f2dbbdc18fe1df71e074f1947bc5f45c959bb102b62c5fe29cea2d92`. [CAPTIONER](CAPTIONER.md) varies the wording of the job question much earlier.
+
+## Second small circuit and GRU
+
+Each condition again contains 96 starts from 48 requests. The independent process checks passed. A later reference to the name alone cannot establish that a passage makes sense. The questions were scored on every start, including stories that failed early.
+
+| Writer and lesson | Words | ≥1,200 words | Also stopped | Own name late | Object late | Screen | Name / object / job answers | All criteria |
+|---|---:|---:|---:|---:|---:|---:|---|---:|
+| Small parent | 4,969 | 1 | 1 | 0 | 0 | 0 | 21 / 33 / 6 | 0 |
+| Small early | 54,359 | 12 | 12 | 7 | 1 | 1 | 25 / 13 / 4 | 0 |
+| Small open | 54,813 | 11 | 11 | 7 | 2 | 2 | 19 / 10 / 2 | 0 |
+| GRU parent | 4,091 | 0 | 0 | 0 | 0 | 0 | 8 / 6 / 0 | 0 |
+| GRU early | 41,188 | 10 | 9 | 1 | 0 | 1 | 7 / 2 / 0 | 0 |
+| GRU open | 57,986 | 16 | 12 | 2 | 0 | 1 | 7 / 2 / 1 | 0 |
+
+No start combined the screen with both name and object answers. The small circuit's object answers dropped from 33 to 13 and 10. The change in practice also changed the length of the history before the question. This comparison cannot distinguish forgetting caused by new weights from difficulty after a longer delay.
+
+## Temperature stop on the second 52M writer
+
+The first early fit for seed two stopped before the final 1,024 update checkpoint. The last periodic trainer report was 960. The last completed monitor call was at 997, which is the step in the stopped marker. The last cooling wait occurred at 1,010, when the device reached 82 °C during a pause at that same update. The 254 observations show continuous AC and a minimum of 19,856 MiB free disk. The interrupted fit is excluded from all success rates and retained in the work records.
+
+Private fingerprints, in order settings, samples, partial steps, stop and approved 100 checkpoint.
+
+```text
+88d31a23bda75125bc6242214cf872d2de829b151c94a49f17a8e7de5d57b443
+a161a1d1e5d095419266132e5fab38f2730f47c2c8be85bce246d38e05b02059
+41478ca9a358bec609597973e7d5c0c4b6373ce03d45c4fa37425080f8bccac4
+039cc63cd0c1b244266bb6f6a0b47737e4fa1d8748d3679d9ed16038968e2d52
+e62ac936638167a2bb7758f1d84afad034018e0ae0c17819161b88579d1f3747
+```
+
+Resume the same stream at 100 including optimiser, live currents and randomness. Keep the 10 update replay, 79 °C pause, 74 °C return, 82 °C hard stop and disk reserve. The new local scheduling check waits for 71 °C or below for 24 seconds and no more than three other Python workers. Hold competing launches until this fit exits. A first wrapper attempt failed its temperature query before starting a training process. Read the complete sensor result before checking its exit code.
+
+```powershell
+& $py -I -B -u scriptorium_fit.py $h onceballadlarge 2 early fit --attempt 2
+```
+
+## Second large fit, recovery
+
+The second attempt on the early course started after a sustained temperature check at 70 °C. It restored the verified state at 100. The ten-update proof agreed on all 40,960 decisions, the full loss vector and the final state and optimiser fingerprint. Fit completed at 1,024. The remaining 924 updates took 699.0 seconds including 436.2 seconds of cooling. The inherited training timer reported 5,521.05 pieces per second. The 167 readings stayed on AC, reached 80 °C and had at least 29,366 MiB of free disk and 1,918 MiB free on the graphics device. Neither the stopped fit nor its private files have been removed.
+
+The new private `v2scriptoriumfitearlyonceballadlarge2/u001024.pt` was verified by SHA-256 `8594123ae4527fd8cfa8997b5005c06ab36f8ca5d122b0d05ee5d1325d22474e`. The two proof documents match after parsing. The proof fingerprint `1633244cc01b8ea542466b9f848b5fc3c8570a3b1a18806d7f64e38435c6db3a` covers sorted JSON as in `book_train.signature`. The checkpoint and sample fingerprints cover raw bytes. A secondary manual check first used the raw file digest for the proof and failed. Rechecking with the actual definition verified time series, configuration, replay, both checkpoints, step log and final approval. No sample or threshold was changed.

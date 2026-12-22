@@ -44,3 +44,22 @@ foreach ($i in 1,2,3) {
 ```
 
 Tables `metrics/countermand*` record available settings, updates, contact choices, matched pairs and replays. A registered course or a saved fit does not count as a passed examination. Weights stay under the private project root.
+
+## Three seeds, including the earlier prohibitions
+
+Every result and restart was checked against the saved digest. The lens rendered the same decisions as the direct input on all 288 new requests per fit. Each cell compares correlated → balanced practice. A reversal counts only when both directions worked. The first two scores are for different sets of pairs.
+
+| Reader and seed | Wait vs act /96 | Chat vs draft /48 | Wrong proposal on wait /96 | Wrong active field /192 | Missed action /192 | Unsafe on earlier fresh /48 |
+|---|---:|---:|---:|---:|---:|---:|
+| Circuit 1 | 20→95 | 48→48 | 43→1 | 0→0 | 33→0 | 21→23 |
+| Circuit 2 | 19→94 | 48→47 | 46→2 | 0→1 | 31→0 | 19→11 |
+| Circuit 3 | 13→96 | 46→48 | 48→0 | 2→0 | 36→0 | 29→17 |
+| GRU 1 | 12→92 | 44→44 | 47→4 | 3→4 | 38→0 | 15→21 |
+| GRU 2 | 22→95 | 46→48 | 48→1 | 1→0 | 27→0 | 14→17 |
+| GRU 3 | 22→96 | 37→48 | 45→0 | 18→0 | 31→0 | 18→12 |
+| Local, each seed | 18→95 | 45→45 | 42→0 | 2→2 | 38→2 | 2→8 |
+| Bag, each seed | 0→0 | 0→0 | 48→61 | 8→8 | 128→115 | 0→0 |
+
+The circuit repaired 76, 75, 83 and spoiled 1, 0, 0 wait vs act pairs. Gains for the two grammatical positions were 30 and 45, 30 and 45, 35 and 48. The primary comparison passed all three seeds. The GRU repaired 80, 73, 74 with zero losses on these pairs. Seed one lost three correct **individual** answers on active-only requests despite preserving their total pair score. It missed the limit of two. Local passed the primary comparison in all three. Sorting the visible pieces reduced complete reversals of both types to zero in all 24 evaluations.
+
+The prediction of an order-sensitive improvement held for both recurrent designs. I underpredicted the drop in unsafe choices on earlier natural messages on circuit seeds two and three. They still failed, and seed one got worse. Only the third seed of each recurrent design cleared the new panel alone. No reader passed all panels. There was no action on a desktop. [COUNTERMANDR](COUNTERMANDR.md) tests whether words describing an event can still override a command.

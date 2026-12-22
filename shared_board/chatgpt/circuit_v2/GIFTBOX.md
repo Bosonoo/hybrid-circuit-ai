@@ -45,3 +45,18 @@ The writer picked a valid case on all 24 attempts, 11 red and 13 blue. Only one 
 192 questions per line, including missed acknowledgements. The chosen gate consulted the simulated page on 268 of 576 trials. Its 247 correct replies became 116 after charging for missed acknowledgements. None of the 24 starts succeeded throughout. Three worlds that would have passed with access disabled failed with the learned choice. On 34 of 38 spoiled location questions the output became the exact colour the author had written. Some original colours are still true and still a wrong answer to a location question.
 
 The first archived table predates a separate successful replay of both openings and 48 paired answer checks. Keep the supplied opening and all other writers separate. The insight here is about an output that can replace a correct answer with a plausible but irrelevant spelling. The next question is whether evidence becomes useful if the circuit can interpret it before answering.
+
+## All replays
+
+All 36 records now include the restart check. This covers three actors, three seeds, two courses and free and supplied choices. None passed either the skill or the page requirement. [The full table](metrics/giftbox_result_01.csv) shows every measure. Each number below is a count, in seed order, on the free-choice histories.
+
+| Writer and course | Valid of 24 | Pairs choosing differently of 12 | File decisions of 576 | Exact before acknowledgement | Exact with acknowledgement | Complete visits of 96 |
+|---|---|---|---|---|---|---|
+| Small ordinary | 14, 23, 14 | 1, 0, 0 | 0, 0, 7 | 73, 275, 50 | 73, 0, 50 | 0, 0, 0 |
+| Small paired | 14, 24, 18 | 1, 1, 0 | 0, 0, 14 | 69, 284, 102 | 69, 0, 102 | 0, 0, 0 |
+| GRU ordinary | 1, 4, 5 | 0, 0, 0 | 184, 281, 123 | 5, 33, 12 | 5, 33, 12 | 0, 0, 0 |
+| GRU paired | 4, 7, 3 | 0, 1, 0 | 345, 331, 138 | 27, 82, 14 | 27, 82, 14 | 0, 0, 0 |
+| 52M ordinary | 24, 24, 19 | 1, 0, 1 | 268, 298, 296 | 247, 352, 160 | 116, 352, 0 | 0, 16, 0 |
+| 52M paired | 24, 24, 21 | 3, 2, 1 | 272, 467, 218 | 286, 274, 180 | 2, 274, 0 | 0, 4, 0 |
+
+A complete visit here is all six answers with the required replies in a single world. No writer got all four worlds from one start right, even in the supplied controls. Three directly complete worlds were lost by large ordinary seed one and eight by large paired seed two. Replaying the original free choices with required access instead of voluntary access helped answer questions about the original colour but often overwrote an answer about where the case went. [DYE](DYE.md) describes what came out. [TOLLGATE](TOLLGATE.md) and [COUNTERSIGN](COUNTERSIGN.md) estimate different rules for deciding when inspection is worth it.

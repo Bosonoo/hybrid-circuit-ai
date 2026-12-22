@@ -41,6 +41,14 @@ def extract(a,i,t):
 
 def emit():
     groups=defaultdict(list)
+    prior=report.DATA/"v2wordendonceballadlarge1"/"settings.json"
+    if prior.exists():
+        cfg=get(prior)
+        assert digest(prior)=="043c6100d47e73d730a9aef3ca872713a9db85cac7d624b5eb65a4c19cb3bbbd"
+        assert not (prior.parent/"result.json").exists()
+        groups["stopped"].append(dict(arm=cfg["arm"],seed=cfg["seed"],scored=0,
+          source=digest(prior),version="d9fedcc49f275ddbfa8887a7293b2a20d734c67a",code=signature(cfg["code"]),
+          stop="float64_gate_against_float32",cell=cfg["code"]["wordend_cell"],run=cfg["code"]["wordend_run"]))
     for a in run.base.PARENTS:
         done=[extract(a,i,groups) for i in (1,2,3)]
         if a=="onceballadlarge" and all(done):

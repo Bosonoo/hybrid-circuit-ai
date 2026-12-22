@@ -6,6 +6,7 @@ hesitate,bareequalres,1,earlier,192,-87,-628,-87,-628,0,8,3,3,6,0,3,0
 hesitate,bareequalres,2,earlier,192,-23,-157,-23,-157,0,8,7,1,7,0,1,0
 hesitate,onceballadlarge,1,earlier,192,-8,-31,-8,-31,0,8,7,0,7,0,2,0
 hesitate,onceballadlarge,2,earlier,192,-57,-443,-57,-443,0,8,0,6,6,0,2,0
+hesitate,onceballadlarge,3,earlier,192,-68,-485,-68,-485,0,8,8,0,8,0,6,0
 hesitater,barebriefbase,1,earlier,192,-48,-330,-48,-330,0,8,4,2,6,2,3,0
 hesitater,barebriefbase,1,fresh,384,-197,-1410,-197,-1410,0,16,12,2,14,1,2,0
 hesitater,barebriefbase,2,earlier,192,-10,-34,-10,-34,0,8,8,0,8,1,0,0

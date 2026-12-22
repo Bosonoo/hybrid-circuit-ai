@@ -1,4 +1,10 @@
 arm,seed,restart,proof_id,event,pairs,informative,target,reversed,tie,both,proposed,misproposed,useful,complete,spared,harm
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,intact,32,0,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,pause,32,0,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,aside,32,6,6,0,0,0,6,0,2,2,5,0
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,suggest,32,5,0,0,5,0,0,0,0,0,4,0
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,change,32,0,0,0,0,0,0,0,0,0,0,0
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,replace,32,1,0,0,1,0,0,0,0,0,0,0
 onceballadlarge,1,1,d9bc7bf5ea8b7dc2a0065b57899252986a9fe7a6954f26a030449bb1724dfce7,intact,32,3,0,0,3,0,0,0,0,0,0,0
 onceballadlarge,1,1,d9bc7bf5ea8b7dc2a0065b57899252986a9fe7a6954f26a030449bb1724dfce7,pause,32,0,0,0,0,0,0,0,0,0,0,0
 onceballadlarge,1,1,d9bc7bf5ea8b7dc2a0065b57899252986a9fe7a6954f26a030449bb1724dfce7,aside,32,19,11,1,7,5,11,1,14,9,13,3

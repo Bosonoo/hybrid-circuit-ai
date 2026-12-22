@@ -1,7 +1,9 @@
 actor,seed,without_boundary,restarted,total,write_own_gain,write_own_loss,read_own_gain,read_own_loss,success_gain,success_loss,rest_gain,rest_loss,start_gain,start_loss,aside_gain,aside_loss,write_strict_gain,write_strict_loss,read_strict_gain,read_strict_loss,wrong_rise,unsought_rise,stuck_rise,mistakes_rise,unordered_rise,twice_rise,matched,changed,changed_after_view,different_history,absent,added,pre_just,post_just,pre_attempts,post_attempts,pre_contact,post_contact,same_start_repaired,clean,transfer,original,qualified,passed
 barebriefbase,1,0,1,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,0,0,0,0,0,0,0,2511,2511,2511,2511,0,1,0,0,0,0
 barebriefbase,1,1,1,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,0,2391,2391,2391,2391,0,1,0,0,0,0
-bareequalres,1,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,0,0,0,0,0,0,0,2548,2548,2548,2548,0,1,0,0,0,0
-bareequalres,1,1,0,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,0,2416,2416,2416,2416,0,1,0,0,0,0
+bareequalres,1,0,1,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,0,0,0,0,0,0,0,2548,2548,2548,2548,0,1,0,0,0,0
+bareequalres,1,1,1,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,0,2416,2416,2416,2416,0,1,0,0,0,0
 onceballadlarge,1,0,1,24,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,1,1,0,0,0,1,0,2483,2533,2482,2532,1,1,0,0,0,0
 onceballadlarge,1,1,1,22,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,1,1,0,0,0,1,0,2335,2385,2334,2384,1,1,0,0,0,0
+onceballadlarge,2,0,1,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,0,0,0,0,0,0,0,2826,2826,2826,2826,0,1,0,0,0,0
+onceballadlarge,2,1,1,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,0,2631,2631,2631,2631,0,1,0,0,0,0

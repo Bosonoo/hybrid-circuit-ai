@@ -134,6 +134,12 @@ onceballadlarge,2,0,4,1,reuse,10,0,2,0,2,1,mixed
 onceballadlarge,2,0,1,1,reuse,11,0,1,0,1,1,prior
 onceballadlarge,2,0,1,2,reuse,11,0,2,0,2,2,active
 onceballadlarge,2,0,1,2,reuse,11,0,2,0,2,2,mixed
+onceballadlarge,3,6,1,2,held,0,0,2,0,2,2,prior
+onceballadlarge,3,6,1,2,held,0,0,2,0,2,2,active
+onceballadlarge,3,6,1,2,held,0,0,2,0,2,2,mixed
+onceballadlarge,3,0,10,3,reuse,10,0,3,0,3,3,prior
+onceballadlarge,3,0,10,3,reuse,10,0,3,0,3,3,active
+onceballadlarge,3,0,10,3,reuse,10,0,3,0,3,3,mixed
 barebriefbase,1,0,3,1,held,1,0,2,0,1,2,prior
 barebriefbase,1,0,3,1,held,1,0,2,0,3,2,active
 barebriefbase,1,0,3,2,held,1,0,2,0,3,2,mixed

@@ -57,3 +57,7 @@ Each anchor response matched the previous decoder run. All 288 replies on the fi
 The first three rows have 96 repeated trials per column, the last two 192. The primary change gained 13 and 19 on the two return stems and reduced name substitutions by 51. The ending met the first seed threshold. Neither the noun nor the stem met its own threshold. At most one complete triple out of 24 on each return wording. No general question pass.
 
 Hold the first stem and “job” fixed. On the original question simply dropping “title” raised correct professions from 0 to 13 of 24 on carry and 0 to 7 on return. Giving the character's name in place of the job fell from 20 and 13 to zero on each. At carry, draw 0, request 0 the writer had opened with Indy, a weaver, and a necklace. The two answers were Indy and weaver. No new page or information about the person was shown. This is a causal effect of changing the ending on these saved states. It leaves open whether the word, length or a context learned with that word is responsible.
+
+## Four available fits
+
+On the direct “job” question with the final “Just the job title.”, zero correct out of 48 each for large seeds 1 and 2, small and GRU seed 1. Drop only the last word before the period and the same states scored 20, 13, 3 and 3. Giving the name instead fell from 33, 9, 0 and 1 to zero in every case. Only the first large fit met the registered ending contrast. None met the complete gate. Repeated questions across two draws are correlated.

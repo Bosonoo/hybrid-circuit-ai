@@ -1,4 +1,15 @@
 {
+ "v2bookplateeraseliveequalres1/exam2_1other.json": "520187748bcf539480dfc5ce0be5a4c22cb1d029c030d3c2dc5ee15379785e91",
+ "v2bookplateeraseliveequalres1/exam2_1own.json": "92c135491d22da598e91b46ddf02ac3e5c3d9d29e36d0302faac3a2feb1512eb",
+ "v2bookplateeraseliveequalres1/exam2_2other.json": "0add4a8fbb081b3fec119ec844b3d53cfb097cc28b358d7e11457db13fc8bb12",
+ "v2bookplateeraseliveequalres1/exam2_2own.json": "a81267e184e8b186e352a5bd696ef68038dee22abd16d54a742e7ae4a5ea9bfd",
+ "v2bookplateeraseliveequalres1/exam3.json": "df490ebd4b139eec4372b8e5ca59eb37cc5e7da431f63c81e445d0b70f814071",
+ "v2bookplateeraseliveequalres1/exam3_0other.json": "dccd484f3f034cef7563d2c2d03de7ec09b503dd8c5a8e3534ca3e0f4fbb8e6e",
+ "v2bookplateeraseliveequalres1/exam3_0own.json": "7b0d13c8c5b873f4055a2b5bc90289d6cc74bf75461ff25b8ff35f9bca9babce",
+ "v2bookplateeraseliveequalres1/exam3_1other.json": "6f20bcb39b871498fc341cf6ab7a22ca59332a5c80dc3f7ac4976929539dd3b9",
+ "v2bookplateeraseliveequalres1/exam3_1own.json": "30030c4519ca28dd86a099d08b87127be579d14b73f3b380e40a9604b2fd5ace",
+ "v2bookplateeraseliveequalres1/exam3_2other.json": "22e482649b0ed5f656c24fba077c2104153eed56a4a4ec5f79220eba561a4d61",
+ "v2bookplateeraseliveequalres1/exam3_2own.json": "0f3bd14abea0474d5be06fdc1ad7c7ac97e19446e0bc67f5692a2fbf6a094d3f",
  "v2bookplateeraseliveequalres1/exam4.json": "442062ef2ad1b08911eeff4ec9838a8ccfb0215a93bfd0a21d2c1b0fad2b17e9",
  "v2bookplateeraseliveequalres1/exam4_0other.json": "5f8107cba11c93b62ba3ef7fde404360545c7f231145c1ed9b2aa834318baccb",
  "v2bookplateeraseliveequalres1/exam4_0own.json": "af3c92a78787e5f0aab5208a15946463d9e2717201e1e21c8ee2efd05243aaff",
@@ -7039,16 +7050,5 @@
  "v2bookplatervisitinputballadlarge2/visit2.json": "683049dea5ef5c2ae7d035016ea0d5b2b102406b6a786ec137b4a1b5c2646cf3",
  "v2bookplatervisitinputballadlarge2/visit2_0.json": "11e2562af7f341b025b1e1042b0ec065977f210f8e16531b31a7e14ac2b9bc40",
  "v2bookplatervisitinputballadlarge2/visit2_1.json": "ee94a75740207b3fa0d91fc571eead4f128c037c60816a8aa1789b992d0cfc3f",
- "v2bookplatervisitinputballadlarge2/visit2_2.json": "a54824476d75472e38370b95cd0205439b2ddf0b1498a2d0ca94a3727394902c",
- "v2bookplatervisitinputballadlarge2/visit3.json": "1b858a48314e34f351be6812141dfecedac9caf6bc475545276508a0e1566d21",
- "v2bookplatervisitinputballadlarge2/visit3_0.json": "5115edbc19cdbfdc8ca0943e7efc98d4dd397e5546b8accaeec1b7d3ff3df036",
- "v2bookplatervisitinputballadlarge2/visit3_1.json": "3f2a620b82a740bda717a19fb8b769f2d39a921818cfc80089ec226f901e18a4",
- "v2bookplatervisitinputballadlarge2/visit3_2.json": "c125c97e8e69a61f55a6cec3de0897040e3b52b2b110562c7a65f5e93a73e976",
- "v2bookplatervisitinputballadlarge2/visit3_3.json": "59926544d00907ad08b96401d40b339928126976e8f9120b1c06f8cea9b04e3f",
- "v2bookplatervisitinputballadlarge2/visit4.json": "79fdde0002abc7cd228f0b8f6805a956a1f4db6a3bcb13c141fec577e2f8f046",
- "v2bookplatervisitinputballadlarge2/visit4_0.json": "e8d85214c5d56f892533ee2488dd50f90a0d8b9a1fdfe811ff9df9711d240d3e",
- "v2bookplatervisitinputballadlarge2/visit4_1.json": "4361ea55c145013321c30c8553ecc73d518016645708a8b8ea40dc84fe5825f5",
- "v2bookplatervisitinputballadlarge2/visit4_2.json": "4f5db60aa776c44037d1ff89830fc9a779e7e65477b418214406c2e7c4fa0098",
- "v2bookplatervisitinputballadlarge2/visit4_3.json": "123b5fc1e6adbfb22b5cf2d374f9717395a13f85e38468f6043adac1a4c08c6b",
- "v2bookplatervisitinputballadlarge2/visit5.json": "1866ef773eab683b902995b36f39ef518df0f0b8641426dfa65b07fc7b71908b"
+ "v2bookplatervisitinputballadlarge2/visit2_2.json": "a54824476d75472e38370b95cd0205439b2ddf0b1498a2d0ca94a3727394902c"
 }

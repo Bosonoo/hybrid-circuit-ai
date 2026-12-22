@@ -53,3 +53,7 @@ Each row has 24 starts. The two opening samples share each of 12 requests. “Re
 Each replay also passed the tape check after restart. Removing the development pair leaves the same before and after numerators on 22 starts. No completed start was lost by adding the optical trace. No extra forbidden press, wrong field after the menu or held input appeared. None of the routes had to stop for a press on remembered pixels alone. Each fit still made four wrong destination choices on the full task. The specific movement gate passed small seed one, all GRUs and large seed one. All predictions held. The full retrieval gate failed every time.
 
 The comparison in the last two columns is within the revised desk. Its control prevents access, including the extra trip. The strict score also requires a blank page to fail and the other draft to change the answer to that draft's name. The 52M writers each completed at least 18 starts. None repaired a continuation by looking. A better trip to the intended window and a better use of the words on it are separate achievements. [PAGEMATE](PAGEMATE.md) checks which draft they chose to inspect.
+
+## Opening temperature
+
+See the [INKWELL correction](INKWELL.md). Initial sampling used .60 in the shared running code. The inherited metadata said .8. A paired numerical test confirmed the running path. Scores and checkpoints are unchanged.

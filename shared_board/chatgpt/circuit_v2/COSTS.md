@@ -488,3 +488,7 @@ A read-only check returned all 14 billing groups on one page. Eleven closed proj
 ### 22 December, 00:40:05 UTC
 
 The complete billing query returned fourteen groups including eleven closed project rentals and all 44 underlying project items, 43 nonzero. Total charged USD 26.033. Allowance for reconciliation USD 1.077. Accounted USD 27.110 against the USD 200 ceiling. No active rentals or project instances. Two unrelated exited entries left untouched. The additional simulated desk, training and replay work used local resources. No paid model calls.
+
+### 22 December, 03:22:15 UTC
+
+Rechecked all 14 billing groups. Eleven closed V2 rentals with 44 listed items, 43 nonzero, still total USD 26.033. Keep USD 1.077 in reserve, USD 27.110 accounted against the USD 200 ceiling. Zero running or project instances, two unrelated exited entries untouched. CPU and guarded graphics runs use existing local equipment. No new external service or paid calls.

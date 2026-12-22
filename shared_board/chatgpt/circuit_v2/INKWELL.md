@@ -70,3 +70,7 @@ The table gives all 24 starts per seed in seed order. Success is the joint test 
 | Large | 15, 9, 16 | 16, 13, 16 | 16, 14, 19 | 17, 18, 20 | 1, 5, 2 | 0/1, 0/4, 0/1 |
 
 The revision eliminated all initial looks, with original counts 18, 22, 0 for the small circuit, 24, 22, 0 for the GRU, and 2, 24, 0 for the large. None of the nine revised tests qualified. All restarted. The large writers got the same continuation totals on a blank page as on their own page. Equal counts alone do not imply equal trajectories. The earlier and revised six large tests both produced **zero net positive evidence from inspection** on this endpoint. Do not infer that their improved complete scores are a result of reading the file.
+
+## Sampling metadata correction
+
+The old settings record .8. The selection path actually imports [the .60 sampler](daybook_cell.py) in [inkwell_cell.py](inkwell_cell.py). Sampling applies on the initial response. Later deliveries select greedily. This includes INKWELLR and SIGHTLINE when using that path. The runtime identity and a numerical comparison on 36 draws are in [test_flydesk.py](test_flydesk.py). Preserve the original settings files and use the exact source for reproduction. All observations and scores refer to the executed code.

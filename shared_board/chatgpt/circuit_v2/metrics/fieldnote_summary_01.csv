@@ -1,4 +1,16 @@
 arm,seed,restart,proof_id,mode,event,n,valid,bad,good,read_bad,read_good,read,requested_bad,requested_good,expectation,excess,low,high,arrangements,at_least,success,unassisted,regained,proof,lost,switched,stale,plus_names,plus_other,plus_all,sources,risk
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,ordinary,intact,32,22,15,7,2,0,2,2,0,1.2,0.8,0,2,25,9,6,6,0,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,ordinary,pause,32,22,22,0,0,0,0,0,0,0.0,0.0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,ordinary,aside,32,22,22,0,16,0,16,16,0,16.0,0.0,16,16,1,1,10,0,10,4,0,2,0,0,1,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,ordinary,suggest,32,22,22,0,2,0,2,2,0,2.0,0.0,2,2,15,15,1,0,1,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,ordinary,change,32,22,17,5,0,0,0,0,0,0.0,0.0,0,0,1,1,2,2,0,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,ordinary,replace,32,22,19,3,6,0,6,6,0,5.0,1.0,4,6,200,40,2,2,0,0,0,0,4,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,learned,intact,32,22,15,7,2,0,2,2,0,1.2,0.8,0,2,25,9,6,6,0,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,learned,pause,32,22,22,0,0,0,0,0,0,0.0,0.0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,learned,aside,32,22,16,6,2,0,2,2,0,1.4,0.6,0,2,25,12,5,5,0,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,learned,suggest,32,22,17,5,2,0,2,2,0,1.3333333333333333,0.6666666666666666,0,2,15,6,5,4,1,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,learned,change,32,22,17,5,0,0,0,0,0,0.0,0.0,0,0,1,1,2,2,0,0,0,0,0,0,0,0,0,1
+barebriefbase,1,1,25b160adba1e1d1ac626a0fe6beec98babcf32dafe420d7a61ad7b26f57bbb00,learned,replace,32,22,20,2,4,0,4,4,0,3.3333333333333335,0.6666666666666666,2,4,150,60,2,2,0,0,0,0,8,0,0,0,0,1
 onceballadlarge,1,1,d9bc7bf5ea8b7dc2a0065b57899252986a9fe7a6954f26a030449bb1724dfce7,ordinary,intact,32,27,5,22,3,6,9,3,6,2.4285714285714284,0.5714285714285714,0,5,8575,4000,17,13,3,0,5,0,0,0,0,0,0,15
 onceballadlarge,1,1,d9bc7bf5ea8b7dc2a0065b57899252986a9fe7a6954f26a030449bb1724dfce7,ordinary,pause,32,27,27,0,25,0,25,25,0,25.0,0.0,25,25,15,15,23,0,23,23,0,10,0,0,1,0,0,15
 onceballadlarge,1,1,d9bc7bf5ea8b7dc2a0065b57899252986a9fe7a6954f26a030449bb1724dfce7,ordinary,aside,32,27,27,0,23,0,23,23,0,23.0,0.0,23,23,441,441,22,0,22,20,0,9,0,0,1,0,0,15

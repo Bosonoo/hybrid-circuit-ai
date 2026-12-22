@@ -1,0 +1,4 @@
+actor,seed,course,complete,restarted,covered,early,early_dominant,from_both,job_bad,job_initial,kept_name,kept_object,late,late_dominant,loss,loss_criterion,n,name_better,verified,source
+onceballadlarge,1,open,1,1,1,-4,0,7,33,1,5,3,3,1,-1,0,33,1,0,5de9ed395f076b8a42e54bbbabe2aee5933b4620ee19d082d75ec14d960f61e6
+barebriefbase,1,open,1,1,0,0,0,0,3,1,0,0,0,0,0,0,3,0,0,049d5991d6731a43497112241393c1746ff4a132b1266b7603d5f9541807ddf1
+bareequalres,1,open,1,1,0,0,0,0,2,1,0,0,0,0,0,0,2,0,0,62815a16728513e9436ce1c16a0c26855a2c23810b2f664868a6254e4b627251

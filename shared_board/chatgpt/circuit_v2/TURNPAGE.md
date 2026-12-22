@@ -28,3 +28,9 @@ Reproduce [MARGINALIA and its first release](ENDMARK.md) in the private data roo
 ```
 
 Repeat for `onceballadlarge`, `barebriefbase` and `bareequalres` with seeds 1–3. Keep the GRU comparison in proportion. It is matched at small scale and shares the earlier mechanisms. There is no matched 52M GRU. This study uses no physical desktop. The regenerated results are private. Public receipts carry counts, hashes, failure categories and paired changes.
+
+## First 52M writer
+
+With compulsory access the old +40 release gave 34/48 correct ordinary continuations. Cutting off the retrieved spelling when the page predicted a stop raised this to 41/48, up from 33 without seeing the text. On explicitly requested continuations the three scores were 7, 8 and 9. All four formerly correct continuations that collapsed to a name under +40 recovered. No formerly correct continuation or requested short answer was lost relative to +40. The repair criterion passed.
+
+The original voluntary decision made just two visits on 48 ordinary continuations. It got 32/48 with each release and 9/48 on explicit requests. Across the 336 trials it inspected 48 times, scoring 227 on either release. It earned no additional successful continuation and zero strict repairs in the decisive test. The earlier decision is a separate obstacle. The actor did not qualify. A fresh process repeated 36 question histories. These are rendered readings of short openings. No file navigation was required.

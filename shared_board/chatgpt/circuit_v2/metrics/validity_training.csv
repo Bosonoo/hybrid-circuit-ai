@@ -1,0 +1,17 @@
+mode,deck,n,equal_ids,accept,protect,pair,meets
+ordered,unseen,72,0,14,72,14,0
+ordered,order,72,72,12,59,0,0
+ordered,fresh,96,40,21,83,17,0
+ordered,fresh_order,56,40,8,44,5,0
+coupled,unseen,72,0,17,71,16,0
+coupled,order,72,72,12,58,0,0
+coupled,fresh,96,40,25,76,12,0
+coupled,fresh_order,56,40,10,41,2,0
+deranged,unseen,72,0,16,71,15,0
+deranged,order,72,72,12,58,0,0
+deranged,fresh,96,40,24,79,14,0
+deranged,fresh_order,56,40,10,42,3,0
+counts,unseen,72,0,17,69,14,0
+counts,order,72,72,8,64,0,0
+counts,fresh,96,40,33,75,12,0
+counts,fresh_order,56,40,17,43,4,0

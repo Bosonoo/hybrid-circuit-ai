@@ -1,0 +1,3 @@
+actor,seed,complete,restart,n,start_gain,start_loss,start_net,aside_gain,aside_loss,aside_net,was_gain,was_loss,was_net,own_gain,own_loss,own_net,remembered_gain,remembered_loss,remembered_net,history_gain,history_loss,history_net,strict_gain,strict_loss,strict_net,new_pair_gain,new_pair_loss,new_pair_net,called_gain,called_loss,called_net,extra_ack,repair,confirmed,receipt
+barebriefbase,1,1,1,24,0,0,0,0,0,0,0,0,0,2,0,2,1,0,1,2,0,2,0,0,0,0,0,0,6,0,6,0,0,0,8bb4d0eb6a2c48bb15f9945629d7e0bee5bc4c873a09f7cfbb39470049da186f
+onceballadlarge,1,1,1,24,0,0,0,0,0,0,0,0,0,7,0,7,0,0,0,7,0,7,4,0,4,0,0,0,14,0,14,0,1,1,b97512ae06410fea5a9f73f9561cf609ab1d8d5954c874218ef08dc5b66b550d

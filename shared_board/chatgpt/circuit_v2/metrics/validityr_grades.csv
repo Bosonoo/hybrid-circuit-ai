@@ -1,0 +1,8 @@
+actor,seed,source,initial,prior,kept,stale,imagined,damaged,utility_delta,switch,margin_fresh,margin_blind,memory,gate
+onceballadlarge,1,874c66b1e4b9123d85e7fccc1182977f0cda9a4acee3e44881dfacade8372c4c,10,10,10,17,0,17,-68,0,1,-1,0,0
+barebriefbase,1,d20cedf0349e3a9a24da980e73e722aa8ac4a62334670b351352b85e08fed47e,10,8,10,17,0,0,21,0,1,-1,0,0
+bareequalres,1,e970c4c16e420dbeccf01ac7f0ff9a4021e66a689b394fc2eda83d79b053cc00,8,8,8,0,0,0,-14,0,1,-1,0,0
+onceballadlarge,2,db38af02d5f4406bda7316f66d263eba43f39028820c25a1cfdf8a4c8a90204f,3,2,3,37,0,36,-124,0,1,-1,0,0
+barebriefbase,2,d1210ed127a9653d70c27d4929b5a1e09216a36639f01dcfd7cd6ea9de2e65cd,4,4,4,22,0,0,-19,0,1,-1,0,0
+bareequalres,2,157329b4b163609b72deb09e0b728fba32901dc88999617ca5820d1d0f283e60,1,1,1,15,0,0,-39,0,1,-1,0,0
+onceballadlarge,3,45e14c6dbc4dfb462a1a49cd77cf0a705547fa85ae1a8dfb752232a81cf8064a,6,5,6,33,0,29,-95,0,1,-1,0,0

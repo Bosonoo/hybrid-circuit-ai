@@ -7,3 +7,11 @@ onceballadlarge,1,0,5,0,9,5,0,17,8,wrong,8,4,1
 onceballadlarge,1,0,1,0,1,1,0,1,1,wrong_refusal,1,1,1
 onceballadlarge,1,0,4,0,8,4,0,16,7,wrong_word,7,3,1
 onceballadlarge,1,0,5,0,9,5,0,9,5,can_gain,5,4,1
+barebriefbase,1,10,10,0,11,0,0,48,3,any,3,0,1
+barebriefbase,1,5,5,0,5,0,0,21,0,high,0,0,1
+barebriefbase,1,5,5,0,6,0,0,27,3,lower,3,0,1
+barebriefbase,1,10,10,0,10,0,0,10,1,right,1,0,1
+barebriefbase,1,0,0,0,1,0,0,38,2,wrong,2,0,1
+barebriefbase,1,0,0,0,0,0,0,0,0,wrong_refusal,0,0,1
+barebriefbase,1,0,0,0,1,0,0,38,2,wrong_word,2,0,1
+barebriefbase,1,0,0,0,1,0,0,1,0,can_gain,0,0,1

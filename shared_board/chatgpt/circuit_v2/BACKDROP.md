@@ -10,11 +10,11 @@ The examiner removes the name, occupation, object and all words from both applic
 
 | Writer | Valid openings /48 | Single place words | Different place pairs /24 | Eligible endings | Different ending pairs /24 | Other differing detail pairs /24 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 52M | 40, 40, pending | 15, 21, pending | 1, 2, pending | 25, 28, pending | 3, 7, pending | 14, 16, pending |
+| 52M | 40, 40, 34 | 15, 21, 15 | 1, 2, 1 | 25, 28, 20 | 3, 7, 4 | 14, 16, 13 |
 | Small | 11, 7, 10 | 5, 4, 3 | 1, 0, 0 | 8, 5, 6 | 2, 1, 1 | 4, 1, 2 |
 | Small GRU | 3, 5, 4 | 0, 0, 1 | 0, 0, 0 | 0, 4, 2 | 0, 0, 0 | 1, 1, 1 |
 
-The first 52M missed the predicted ending minimum by one pair. The second cleared it. None of their 53 eligible closing words appeared in the first eight words. The fixed early window that helped with names would miss all of these. Only three and four distinct places qualified. The [next reader test](LIMELIGHT.md) needs balanced pages as well as a separate transfer check on these real outputs. Earlier panel aggregates have been inspected, so this is an exploratory transfer set.
+The first 52M missed the predicted ending minimum by one pair. The second and third cleared it. Only two of 73 eligible closing words across these three fits appeared in the first eight words. The fixed early window that helped with names would miss all of these. Only three, four and four distinct places qualified. The [next reader test](LIMELIGHT.md) needs balanced pages as well as a separate transfer check on these real outputs. Earlier panel aggregates have been inspected, so this is an exploratory transfer set.
 
 ```powershell
 & $py -I -B test_backdrop.py

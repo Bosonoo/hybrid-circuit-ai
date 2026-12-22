@@ -43,5 +43,9 @@ onceballadlarge,3,steady,change,12,5,7,0,0,0,0,0,0,4
 onceballadlarge,3,steady,sham,12,5,7,0,0,0,0,0,0,4
 barebriefbase,3,original,change,12,0,12,3,3,0,0,0,0,10
 barebriefbase,3,original,sham,12,0,12,2,2,0,0,0,0,10
+barebriefbase,3,fade,change,12,0,12,6,6,0,0,0,0,10
+barebriefbase,3,fade,sham,12,0,12,6,6,0,0,0,0,10
+barebriefbase,3,steady,change,12,0,12,2,2,0,0,0,0,10
+barebriefbase,3,steady,sham,12,0,12,2,2,0,0,0,0,10
 bareequalres,3,original,change,12,0,12,3,3,0,0,0,1,10
 bareequalres,3,original,sham,12,0,12,4,4,0,0,0,1,10

@@ -4,6 +4,12 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[Can a long draft support a later reply?](AUTHORSDESK.md) · [When to challenge a new name](WORDWATCH.md) · [Which detail did the question ask for?](PLACEMARKR.md)
+
+[Writer after an interruption](CARRYONR.md) · [What prevented the check?](POSTLUDE.md) · [Why it chose to look](MISGIVING.md) · [Decision in the simulator](SELFDOUBT.md) · [Can the page become obsolete?](VALIDITY.md) · [Owner correction in the same visit](EDITDESK.md)
+
+[Writing at length](SCRIPTORIUM.md) · [Limits on the long drafts](PROSELINE.md) · [Repetition](WICK.md) · [While generating](WICKLIVE.md) · [Ordinary word or mistaken name](WORDWATCH.md) · [Ambiguity and attention](LIMELIGHTR.md) · [Original source and reading choice](PLACEMARKR.md)
+
 [Following the writer's own decision](FLYDESKR.md) · [How original was the next sentence?](NOVELLINE.md) · [A mistake mid-story](MOTIFR.md) · [Stale edits](SAFEKEEP.md) · [Cost of a check](INKLINGR.md)
 
 [What did the author decide?](BACKDROP.md) · [Two sentences on the same page](LIMELIGHT.md) · [Changing the question alone](PLAYBILL.md) · [Real long drafts](FRONTISPIECE.md) · [Predicting the value of looking](PLACEMARK.md)

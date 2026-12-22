@@ -1,2 +1,3 @@
 actor,seed,actual,error,exact_text,margin,matched,passed,random,seen,versus_low,restored,source,proof
 onceballadlarge,1,33.6,0.0,48,-1.6000000000000014,48,0,33.1,24,-1.0,1,08e8da895020d35bf61796ab58e7716d270c1baf46b6b4198b6ac9a4c482b4a6,972ce475d6bbe40ee49adbc1490455ac4ae0521c704d38f961f79972436e24bd
+barebriefbase,1,9.7,0.0,48,-0.3000000000000007,48,0,9.7625,3,0.0,1,838825f23e9f7e83abf5f4fac3a22c1b241fb99cd016eaaff3bbb873bcbe4784,6a1e8ceb740f3d114747f506c55d2e3dffa319d173fda0b5644d6e1c40898ba1

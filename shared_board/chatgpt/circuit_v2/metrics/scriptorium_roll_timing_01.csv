@@ -23,6 +23,10 @@ bareequalres,2,graph,carry,0,0,0,0,0,0,0
 bareequalres,2,graph,fresh,0,0,2,-2,0,0,0
 bareequalres,2,graph,return,0,1,0,1,0,0,0
 bareequalres,2,graph,single,0,0,0,0,0,0,0
+onceballadlarge,3,graph,carry,0,15,12,3,0,0,0
+onceballadlarge,3,graph,fresh,0,20,20,0,0,0,0
+onceballadlarge,3,graph,return,0,14,15,-1,0,0,0
+onceballadlarge,3,graph,single,0,8,9,-1,0,0,0
 barebriefbase,3,graph,carry,0,3,2,1,0,0,0
 barebriefbase,3,graph,fresh,0,3,3,0,0,0,0
 barebriefbase,3,graph,return,0,1,1,0,0,0,0

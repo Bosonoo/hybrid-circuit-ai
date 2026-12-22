@@ -121,6 +121,13 @@ bareequalres,3,early,graph,single,1,24,9958,3,9886,9790,9624,540,1,0,0,0,0,0,24,
 bareequalres,3,early,graph,sham,1,24,13848,4,13776,13680,13503,843,6,0,0,0,0,0,21,0,0,9,6,6
 bareequalres,3,early,graph,erase,1,24,14297,4,14225,14129,13948,790,12,0,0,0,0,0,21,0,0,11,5,6
 bareequalres,3,early,graph,swap,1,24,10223,1,10151,10055,9879,538,2,0,0,0,0,0,21,0,0,9,4,5
+onceballadlarge,3,early,graph,carry,1,24,30816,16,30744,30648,30466,1859,16,6,1,21,0,0,24,0,0,21,10,6
+onceballadlarge,3,early,graph,fresh,1,24,43263,20,43191,43095,42906,2570,3,0,0,0,0,0,24,0,0,10,20,10
+onceballadlarge,3,early,graph,return,1,24,40937,19,40865,40769,40577,2683,18,0,0,0,0,0,22,0,0,15,20,7
+onceballadlarge,3,early,graph,single,1,24,22369,11,22310,22243,22121,1429,4,0,0,0,0,0,17,0,0,10,8,10
+onceballadlarge,3,early,graph,sham,1,24,40937,19,40865,40769,40577,2683,18,0,0,0,0,0,22,0,0,15,20,7
+onceballadlarge,3,early,graph,erase,1,24,37471,18,37399,37303,37111,2520,30,8,0,23,0,0,22,0,0,23,16,5
+onceballadlarge,3,early,graph,swap,1,24,45985,19,45913,45817,45625,3363,14,0,0,0,0,0,22,0,0,15,13,7
 barebriefbase,3,open,graph,carry,1,24,16722,5,16650,16554,16368,663,0,0,0,0,0,0,24,0,0,7,8,5
 barebriefbase,3,open,graph,fresh,1,24,21155,7,21083,20987,20797,1025,20,0,0,0,0,0,24,0,0,10,7,5
 barebriefbase,3,open,graph,return,1,24,13133,3,13061,12965,12781,645,1,0,0,0,0,0,24,0,0,8,6,5
@@ -135,6 +142,13 @@ bareequalres,3,open,graph,single,1,24,8204,2,8132,8036,7863,428,3,0,0,0,0,0,23,0
 bareequalres,3,open,graph,sham,1,24,6248,0,6176,6083,5917,379,4,0,0,0,0,0,23,0,0,10,4,9
 bareequalres,3,open,graph,erase,1,24,13052,4,12980,12888,12718,738,2,0,0,0,0,0,23,0,0,9,5,9
 bareequalres,3,open,graph,swap,1,24,10024,1,9952,9856,9664,594,22,0,0,0,0,0,23,0,0,12,5,6
+onceballadlarge,3,open,graph,carry,1,24,29655,12,29583,29489,29306,1897,30,12,2,42,0,0,24,32,2,21,14,16
+onceballadlarge,3,open,graph,fresh,1,24,46771,21,46699,46603,46414,2876,0,0,0,0,0,0,24,0,0,7,14,10
+onceballadlarge,3,open,graph,return,1,24,37789,18,37717,37621,37429,2509,2,0,0,0,0,0,22,0,0,9,10,5
+onceballadlarge,3,open,graph,single,1,24,24913,12,24854,24786,24666,1557,6,0,0,0,0,0,17,0,0,10,19,5
+onceballadlarge,3,open,graph,sham,1,24,37789,18,37717,37621,37429,2509,2,0,0,0,0,0,22,0,0,9,10,5
+onceballadlarge,3,open,graph,erase,1,24,37800,16,37728,37632,37440,2563,3,0,0,0,0,0,22,0,0,8,8,6
+onceballadlarge,3,open,graph,swap,1,24,40236,17,40164,40068,39876,2895,3,0,0,0,0,0,22,0,0,9,11,5
 barebriefbase,3,prior,graph,carry,1,24,700,0,635,559,487,76,8,0,0,0,0,0,24,0,0,9,4,2
 barebriefbase,3,prior,graph,fresh,1,24,3002,1,2930,2834,2673,250,22,0,0,0,0,0,24,0,0,11,9,3
 barebriefbase,3,prior,graph,return,1,24,1315,0,1243,1148,1029,169,10,0,0,0,0,0,24,0,0,11,4,7
@@ -143,3 +157,7 @@ bareequalres,3,prior,graph,carry,1,24,4730,0,4658,4566,4426,359,11,0,0,0,0,0,23,
 bareequalres,3,prior,graph,fresh,1,24,14002,4,13930,13834,13660,843,0,0,0,0,0,0,24,0,0,7,6,5
 bareequalres,3,prior,graph,return,1,24,2794,0,2722,2629,2503,252,10,0,0,0,0,0,24,0,0,10,6,4
 bareequalres,3,prior,graph,single,1,24,4845,1,4774,4682,4530,349,7,0,0,0,0,0,24,0,0,10,9,5
+onceballadlarge,3,prior,graph,carry,1,24,267,0,195,112,39,79,16,2,1,17,0,0,24,0,0,17,2,3
+onceballadlarge,3,prior,graph,fresh,1,24,322,0,250,157,47,65,4,0,0,0,0,0,24,0,0,9,6,11
+onceballadlarge,3,prior,graph,return,1,24,280,0,208,114,14,84,8,0,0,0,0,0,16,0,0,9,1,9
+onceballadlarge,3,prior,graph,single,1,24,256,0,206,159,99,38,2,0,0,0,0,0,12,0,0,8,12,3

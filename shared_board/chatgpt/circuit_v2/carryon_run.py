@@ -1,0 +1,175 @@
+"""CARRYON. One companion visit resumed after an actual interrupted draft, in simulation."""
+from pathlib import Path
+import sys
+import argparse
+import time
+import torch
+import numpy as np
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import flydeskr_run as src
+from flydeskr_run import (task,visit,signature,digest,store,read,save,replay_existing,restore_state,
+                    replay_scene,checkpoint,fingerprint,PHASE)
+import flydesk_scores as trial
+from flydesk_scores import key
+
+AFTER=("write","read","quiet")
+CODE=(*src.CODE,"carryon_run","flydesk_scores")
+
+
+def folder(h,a,i):
+    return h/("v2carryon"+a+str(i))
+
+
+def source(h,a,i,get=read):
+    p=src.folder(h,a,i)
+    cfg=get(p/"settings.json")
+    expected=src.spec(h,a,i)
+    assert all(cfg[k]==v for k,v in expected.items())
+    checks=[digest(p/("pair"+str(j)+".json")) for j in task.VISITS]
+    assert get(p/"result.json")==dict(config=digest(p/"settings.json"),checks=checks,restored=0)
+    assert get(p/"restart.json")==dict(config=digest(p/"settings.json"),checks=checks,restored=1)
+    return cfg
+
+
+def spec(h,a,i,get=read):
+    p=src.folder(h,a,i)
+    cfg=source(h,a,i,get)
+    return dict(actor=a,seed=i,parent=digest(p/"restart.json"),config=signature(cfg),salt=task.SALT,
+         phases=list(AFTER),limits=cfg["limits"],engine=str(torch.__version__),hand=signature(cfg["hand"]),
+         protocol=task.lock(),files={k:digest(Path(__file__).with_name(k+".py")) for k in CODE})
+
+
+def construct(h,a,i):
+    p=src.folder(h,a,i)
+    cfg,actors,tiles=src.construct(h,a,i)
+    assert cfg==source(h,a,i) and cfg==read(p/"settings.json")
+    return spec(h,a,i),actors,tiles
+
+
+def resume(h,a,i,j,d,prior,previous):
+    name="aside"+str(j)+"_"+str(d)
+    if name not in prior["checkpoints"]:
+        assert not previous.get(key(d,"check"),{}).get("receipt",{}).get("complete",0)
+        return
+    file=src.folder(h,a,i)/(name+".pt")
+    assert digest(file)==prior["checkpoints"][name]
+    page,cursor=restore_state(file)
+    z=previous[key(d,"check")]
+    assert z["receipt"]["complete"] and z["receipt"]["review"]==fingerprint(page)
+    ref=previous[key(d,"read")]
+    assert tuple(ref["cursor"])==cursor and ref["doc"]==z["stored"]
+    assert ref["receipt"]["before"]==fingerprint(page)
+    return (page,cursor),z["stored"]
+
+
+def pair(h,a,i,j,suite,restart=False):
+    cfg,actors,tiles=suite
+    p=folder(h,a,i)
+    file=p/("pair"+str(j)+".json")
+    if file.exists():
+        original=replay_existing(file,cfg)
+        if not restart:
+            return original
+    else:
+        assert not restart
+    b=src.folder(h,a,i)
+    prev,prior=trial.extract(h,a,i,j,read(b/"settings.json"),read,src)
+    tape={}
+    actions={}
+    saved={}
+    starts={}
+    for d in task.SAMPLES:
+        live=resume(h,a,i,j,d,prev,prior)
+        if live is None:
+            continue
+        req=task.row(j,d)
+        state,paper=live
+        starts[str(d)]=prev["checkpoints"]["aside"+str(j)+"_"+str(d)]
+        later,actual=visit(actors,tiles,req,tape,actions,state,paper,"write","own")
+        baseline=key(d,"write")
+        first=tape[baseline]
+        assert first["receipt"]["before"]==prior[key(d,"check")]["receipt"]["review"]
+        first_access=first["receipt"]["first"]
+        for arm in task.BRANCH:
+            if arm=="own":
+                continue
+            view={"forced":paper,"deny":paper,"blank":"","swap":prior[key(1-d,"intro")]["stored"]}[arm]
+            alt=key(d,"write",arm)
+            if (arm in ("deny","blank","swap") and first_access!=3) or (arm=="forced" and first_access in (2,3)):
+                moves=actions[baseline]
+                _,content=replay_scene(tiles,req,"write",first["cursor"],view,moves,
+                                       first["receipt"],first["text"])
+                tape[alt]=dict(first,condition=arm,doc=view,stored=content,shared=baseline)
+                actions[alt]=moves
+            else:
+                visit(actors,tiles,req,tape,actions,state,view,"write",arm)
+            m=tape[alt]["receipt"]
+            assert (m["before"],m["visible"])==(first["receipt"]["before"],first["receipt"]["visible"])
+            if arm=="deny":
+                assert m["first"]!=3 and not m["page_calls"]
+            elif arm in ("blank","swap"):
+                assert m["appeared"]==first["receipt"]["appeared"]
+                u=m["appeared"]
+                if u>=0:
+                    assert np.array_equal(actions[alt][:u],actions[baseline][:u])
+        if later is None:
+            continue
+        name="continuation"+str(j)+"_"+str(d)
+        dest=p/(name+".pt")
+        if restart:
+            assert dest.is_file()
+        saved[name]=checkpoint(dest,later)
+        if restart:
+            later=restore_state(dest)
+        assert fingerprint(later[0])==first["receipt"]["review"]
+        answer,sheet=visit(actors,tiles,req,tape,actions,later,actual,"read","own")
+        assert tape[key(d,"read")]["doc"]==actual
+        if answer is not None:
+            visit(actors,tiles,req,tape,actions,answer,sheet,"quiet","own")
+    batch=dict(config=signature(cfg),j=j,checkpoints=saved,parents=starts,
+               earlier=digest(b/file.name),segments={k:z["receipt"] for k,z in tape.items()})
+    for obj in tape.values():
+        if obj["cursor"] is not None:
+            obj["cursor"]=[float(n) for n in obj["cursor"]]
+    save(file,batch,actions,tape)
+    return replay_existing(file,cfg)
+
+
+
+@torch.inference_mode()
+def run(h,a,i,phase):
+    torch.set_num_threads(1)
+    torch.use_deterministic_algorithms(True)
+    t=time.monotonic()
+    suite=construct(h,a,i)
+    cfg=suite[0]
+    p=folder(h,a,i)
+    p.mkdir(exist_ok=True)
+    meta=p/"settings.json"
+    if not meta.exists() and phase!="restart":
+        store(meta,cfg)
+    assert cfg==read(meta)
+    print(a,i,phase,cfg["protocol"],flush=True)
+    seen=[]
+    for j in task.VISITS:
+        data=pair(h,a,i,j,suite,phase=="restart")
+        jumps=list(data["segments"].values())
+        print(j,len(jumps),sum(x["ticks"] for x in jumps),
+              sum(x["complete"] for x in jumps),round(time.monotonic()-t,2),flush=True)
+        seen.append(digest(p/("pair"+str(j)+".json")))
+        if phase=="pilot":
+            return
+    done=p/("restart.json" if phase=="restart" else "result.json")
+    complete=dict(config=digest(meta),checks=seen,restored=int(phase=="restart"))
+    if not done.exists():
+        store(done,complete)
+    assert read(done)==complete
+
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("h",type=Path)
+    cli.add_argument("a",choices=task.ACTORS)
+    cli.add_argument("i",type=int,choices=task.SEEDS)
+    cli.add_argument("phase",choices=PHASE)
+    run(**vars(cli.parse_args()))

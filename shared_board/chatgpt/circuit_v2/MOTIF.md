@@ -20,7 +20,7 @@ Require at least 12 eligible sites and at least half caught first, at most four 
 
 | Writer | Eligible positions | First catches | Unscheduled drafts of 48 | Fixed first catches | Fixed unscheduled |
 | --- | --- | --- | --- | --- | --- |
-| 52M | 33 / 30 / pending | 0 / 0 / pending | 0 / 1 / pending | 1 / 0 / pending | 43 / 40 / pending |
+| 52M | 33 / 30 / 24 | 0 / 0 / 0 | 0 / 1 / 3 | 1 / 0 / 2 | 43 / 40 / 38 |
 | Small | 7 / 3 / 7 | 0 / 0 / 0 | 1 / 2 / 1 | 0 / 0 / 0 | 46 / 40 / 45 |
 | Small GRU | 1 / 1 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 47 / 41 / 42 |
 

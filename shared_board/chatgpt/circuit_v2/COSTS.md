@@ -500,3 +500,7 @@ Read-only reconciliation returned all 14 billing groups, 11 closed project renta
 ### 22 December, 06:45:19 UTC
 
 Provider statement ending 23 December UTC at the time of the query included 14 billing groups with no further page. The eleven closed V2 rentals matched 44 details, 43 nonzero, summing to USD 26.033. Including the existing USD 1.077 provision leaves USD 27.110 accounted against 200. No active project or other running rental. The two unrelated stopped entries remain untouched. Subsequent eye, page, typing and story trials continue on existing hardware.
+
+### 22 December, 08:17:29 UTC
+
+The provider returned 14 statement groups through the current check, covering all eleven closed V2 rentals. Their 44 detailed entries, 43 nonzero, total USD 26.033. The USD 1.077 provision still leaves USD 27.110 accounted against the existing USD 200 limit. No active rentals and no remaining V2 machine. The two unrelated exited resources remain untouched. No rental, storage or transfer was added by the latest local story, reading, interruption or feedback trials.

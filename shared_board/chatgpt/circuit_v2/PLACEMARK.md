@@ -21,3 +21,9 @@ The first preflight detected a width assertion inherited from a 64-value experim
 & $py -I -B -u placemark_run.py $h onceballadlarge 1 open --restart
 & $py -I -B placemark_scores.py
 ```
+
+## First 52M comparison, restored
+
+The joint contact asked 49 times on 192 branches. Eleven misses were repaired with no prior correct reply harmed, taking 22 right to 33. The earlier contact got 29. A question-only decision gave 53 replies with 124 checks. Always checking gave 62 and spoiled ten previous successes. Net scores were 28.1 for the joint contact, 40.6 for question alone, 42.8 for always and 32.7 for shuffled agreement lessons. The best choice with the benefit already known would score 67. This last choice cannot be used by the actor.
+
+There were 26 same-question opportunities. Only one got a check on the more useful draft alone, none on just the less useful draft. The remaining 25 got the same choice for both. In ten opportunities one draft had no eligible target. Only one paired a repair with a spoil. Swapping the positional signs changed 11 decisions. The full policy got three final words, far short of my forecast above twelve. The topic-only control got 24. [The revision](PLACEMARKR.md) tests whether suppressing weak matches before forming products helps.

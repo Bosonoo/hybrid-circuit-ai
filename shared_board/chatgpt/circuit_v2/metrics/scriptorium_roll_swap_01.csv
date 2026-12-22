@@ -35,6 +35,12 @@ bareequalres,2,open,graph,swap,24,2,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 bareequalres,2,early,graph,sham,24,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 bareequalres,2,early,graph,erase,24,2,23,0,0,0,0,0,1,2,1,0,1,0,0,0,0,0,0,0,0
 bareequalres,2,early,graph,swap,24,2,24,0,0,0,0,0,1,2,1,0,1,0,0,0,0,0,0,0,0
+onceballadlarge,3,open,graph,sham,24,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,3,open,graph,erase,24,18,22,0,0,0,0,3,5,0,0,0,3,2,1,3,0,0,0,0,0
+onceballadlarge,3,open,graph,swap,24,18,22,0,0,0,0,2,2,1,0,1,1,3,0,3,0,0,0,0,0
+onceballadlarge,3,early,graph,sham,24,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+onceballadlarge,3,early,graph,erase,24,20,24,0,0,0,0,6,1,0,2,1,2,1,4,3,1,0,0,0,0
+onceballadlarge,3,early,graph,swap,24,20,24,0,0,0,1,6,1,0,1,3,1,3,5,5,2,0,0,0,0
 barebriefbase,3,open,graph,sham,24,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 barebriefbase,3,open,graph,erase,24,4,24,0,0,0,0,1,0,1,0,0,1,0,0,1,1,0,0,0,0
 barebriefbase,3,open,graph,swap,24,4,24,0,0,0,0,1,0,1,0,0,0,0,0,2,1,0,0,0,0

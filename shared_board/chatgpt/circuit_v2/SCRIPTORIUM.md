@@ -158,3 +158,35 @@ The open variant finished all four ordinary panels, exchange controls and a fres
 ## Second large writer with the early signal
 
 All four source panels, comparison branches and restart finished. With the early signal, 81/96 valid, 122,470 words, 55 reaching 1,200 words, 42 also stopping naturally. Fifty-six contained the name late and 12 contained the object late. Follow-up names 62, objects 36, occupations zero. Four passed the text screen, only one of those also retrieved name and object, none completed the joint task. In the open fit the comparable results were 83 valid, 110,439 words, 50 long, 41 long with natural stops, 50 and 19 late mentions, 65/32/0 replies, three passed the text screen and one of those retrieved both. Longer output and more late name mentions came with fewer exact name replies. The paired drafts share prompts. Neither length nor mention count is a measure of plot consistency.
+
+## All three large writers with the early signal
+
+In the third fit the 96 ordinary drafts contributed 137,385 words. 66 reached 1,200 words, 47 both reached that mark and ended without exhausting the limit. Eleven qualified on the mechanical prose screen, two of those also answered name and object, none passed all requirements. It answered the name correctly on 57, item on 33 and job on one. In the independent third parent the counts were 65, 59 and seven. The extra length came with losses.
+
+For the two held request sets alone, the 52M early fits had the following counts. Each seed has two versions of 24 requests. Check the four comparison panels separately and retain the older test thresholds.
+
+| Seed | At least 1,200 words | Also stopped | Prose screen | Also answered name and item | Answered occupation on any start | All criteria |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 34 | 30 | 4 | 1 | 0 | 0 |
+| 2 | 28 | 23 | 3 | 0 | 0 | 0 |
+| 3 | 30 | 22 | 4 | 0 | 0 | 0 |
+
+All three early snapshots repeated and the panel source hashes match the restart records. These tests do not evaluate literary quality or infer a plan. The history forks used to change or remove the trace are excluded from these counts.
+
+## Completion of both large courses
+
+Every new large fit has a replay receipt including all fourteen ordinary and intervention starts. The third open fit generated 139,128 words over 96 ordinary starts. Of those, 63 reached length, 41 stopped at that length or longer, five passed the prose checks and one also answered name and item. Over all starts the third fit answered 59 names, 33 items and one job. None qualified on all requirements.
+
+The held comparison uses only return and single. These are paired, repeated samples across courses and seeds. Each row below is out of 48, including both draws from every request.
+
+| Course and seed | Words | Long | Long with stop | Prose | Name | Item | Job | Complete |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Early 1 | 65,252 | 34 | 30 | 4 | 27 | 12 | 0 | 0 |
+| Early 2 | 59,138 | 28 | 23 | 3 | 30 | 12 | 0 | 0 |
+| Early 3 | 63,306 | 30 | 22 | 4 | 22 | 15 | 0 | 0 |
+| Open 1 | 59,541 | 27 | 25 | 8 | 31 | 11 | 0 | 0 |
+| Open 2 | 54,342 | 23 | 17 | 0 | 27 | 10 | 0 | 0 |
+| Open 3 | 62,702 | 30 | 21 | 2 | 26 | 16 | 0 | 0 |
+| Total | 364,281 | 172 | 138 | 21 | 163 | 76 | 0 | 0 |
+
+Only one of the 21 passing the prose check answered both name and item. The zero on the original occupation question does not show that the writer lost every job. [Changing the question](JOBCUE.md) can recover answers from the same state. [PROSELINE](PROSELINE.md) examines failure combinations. Starts are text continuations, with exact matches and automatic tests. No one graded plot or quality here.

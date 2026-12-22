@@ -19,5 +19,8 @@ bareequalres,1,attempt,carry,6,0,0,0,0,0,0,1,0,0,0
 bareequalres,1,attempt,fresh,4,0,0,0,0,0,0,1,0,0,0
 onceballadlarge,2,expected,carry,5,0,0,0,0,-1,0,1,0,0,0
 onceballadlarge,2,expected,fresh,0,0,0,0,0,0,0,1,0,0,0
+onceballadlarge,2,shuffled,carry,5,0,0,0,0,-1,0,1,0,0,0
+onceballadlarge,2,shuffled,fresh,0,0,0,0,0,0,0,1,0,0,0
 onceballadlarge,2,attempt,carry,5,0,0,0,0,-1,0,1,0,0,0
 onceballadlarge,2,attempt,fresh,0,0,0,0,0,0,0,1,0,0,0
+barebriefbase,2,attempt,carry,7,0,0,0,0,0,-1,1,0,0,0

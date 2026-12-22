@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+* [What works and what failed](RESULTS.md) • [Simulated checks with the hand](PASTPAGE.md), [trying to keep writing in that document](DESKGLASS.md) and [the visibility of an interruption in memory](PARENTHESISR.md). [Verify the three additional sets of inputs](supplement.py). An experiment can appear in the ledger before its first trial.
+
 * [Voluntary reading while continuing a story](STORYGLASS.md) and [a test of relevance](STORYGLASSR.md) ask whether the writer's **own earlier choice** changes a later sentence. Compare with [four complete attempts to produce and revisit a document](PASTPAGE.md), a separate, ongoing hand study. Neither a simulated read nor a successful keystroke shows that the plot makes sense.
 
 * [Lessons for new names](WIDECOURSE.md), [when to consult the file](PAGECALL.md), [writing the name into memory](LIVEINK.md), [learning the correct sequence](LIVEINKR.md) and [the effect of rewording at two distinct times](TURNPHRASE.md) examine why a name can be available and still used incorrectly.

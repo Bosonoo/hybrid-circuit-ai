@@ -524,3 +524,7 @@ Fresh statement and instance check. Eleven closed project contracts, all 14 stat
 ### 22 December, 15:47:37 UTC
 
 The refreshed statement returned all 14 groups and no next page. Eleven attributable closed contracts with 44 detailed entries, 43 nonzero, still total USD 26.033. With USD 1.077 held back, USD 27.110 accounted against the USD 200 limit. No active rentals and no project instances left. The two unrelated exited resources are unchanged. Additional checking, spelling, typing and story research here used only the existing machine.
+
+### 22 December, 19:19:52 UTC
+
+All eleven local rental receipts are closed. A fresh provider check found no V2 instances and no running instances, with the two unrelated exited entries left untouched. The charge listing since 16 December returned 89 rows in total. Its 43 rows linked to the eleven project rentals still sum to USD 26.033. This is a separate query from the grouped statement above. Keep USD 1.077 in reserve for late charges. USD 27.110 accounted against USD 200. The additional trials used existing local hardware.

@@ -1,0 +1,7 @@
+writer,seed,course,replayed,test,pairs,active,gap,extreme,flips,edge10,max_loss,behavior,support,passed,request_edge10,previous_gate,simpler_gap,disagreement,rows
+barebriefbase,1,open,1,screen,0,0,0,4096,4096,0,0,0,0,0,0,0,0,0,c1118e5745e1bffdb9cbde51eba5a42507695a1528b66a413bf9ee0f957219b4
+barebriefbase,1,open,1,repeat,0,0,0,4096,4096,0,0,0,0,0,0,0,0,0,c1118e5745e1bffdb9cbde51eba5a42507695a1528b66a413bf9ee0f957219b4
+barebriefbase,1,open,1,new,0,0,0,4096,4096,0,0,0,0,0,0,0,0,0,5586b176d19960e0fa3cbc0d21d32d13a810862038998b49e9233761ecabc963
+onceballadlarge,1,open,1,screen,10,6,8,64,4096,70,0,1,1,1,72,1,0,0,89eb6ed078cf210ab5deabd2e10d736dc1e6be3da0d14b691b6a49a9e694aa18
+onceballadlarge,1,open,1,repeat,10,6,8,64,4096,70,0,1,1,1,72,1,0,0,89eb6ed078cf210ab5deabd2e10d736dc1e6be3da0d14b691b6a49a9e694aa18
+onceballadlarge,1,open,1,new,0,0,0,4096,4096,-187,0,1,1,0,15,0,2,2,e5d4542034710e6269f0a13f846f7a842cf67b6114c07eb2c21b49139b4c6df8

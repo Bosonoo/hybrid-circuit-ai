@@ -6,64 +6,64 @@
   "sha256": "44c0857f96a953548460cae1a2975121af947c50a7b72fb287a09f1044906b3c"
  },
  "source_digests_10.json": {
-  "count": 7497,
-  "first": "v2dovetailballadlarge3/separate/steps2.json",
-  "last": "v2gallerybase1/house_14771221.json",
-  "sha256": "94f52e99fd508fc8174fd4345b1b047b5a8d443335b1ce04907d131709787532"
+  "count": 7493,
+  "first": "v2dovetailballadlarge3/check/settings.json",
+  "last": "v2friezerotate3/trial3.json",
+  "sha256": "43b2da165fc7f10a5f28630c7a63fec19a867c3a952048d898eef7b4739caa08"
  },
  "source_digests_11.json": {
-  "count": 7003,
-  "first": "v2gallerybase1/settings.json",
-  "last": "v2hesitateronceballadlarge3/earlier/active/q00/v07.json",
-  "sha256": "bfb9cbfbd0c3d3631591721dcfffdf140df22f64caa5efa1ed2060b8243cecbd"
+  "count": 7010,
+  "first": "v2friezerotate3/trial30.json",
+  "last": "v2hesitateronceballadlarge3/earlier/active/open09.json",
+  "sha256": "2668ab25226bc8eb4e4205eedfec6b4a6eec1f496a355fb50792d0b01ad7c0c2"
  },
  "source_digests_12.json": {
-  "count": 7138,
-  "first": "v2hesitateronceballadlarge3/earlier/active/q00/v08.json",
-  "last": "v2jobcuebarebriefbase2/result.json",
-  "sha256": "2ed6b1e6c23be40f814431688d0bf3628259e1f45f77d6ac3270a6c12b81d784"
+  "count": 7130,
+  "first": "v2hesitateronceballadlarge3/earlier/active/open10.json",
+  "last": "v2jbk/panel_extra.json",
+  "sha256": "184d837617e3486cc9da7775c24a50f54b861c362c543b32fe6e0e8ffb299c08"
  },
  "source_digests_13.json": {
-  "count": 7336,
-  "first": "v2jobcuebarebriefbase2/return.json",
-  "last": "v2motiveerasebalancedselectbriefbase1/exam8_0own.json",
-  "sha256": "7f390a9b6bc0c869e5df9f0f10d1bfa7f0fe65b0be0a245229bbbdaebf46d523"
+  "count": 7351,
+  "first": "v2jbk/panel_short.json",
+  "last": "v2motiveerasebalancedselectbriefbase1/exam10_1other.json",
+  "sha256": "36933e4d4330c0f933aa80e3d7c57b5b91a2248e85bfa587704fc4571f7bf4d4"
  },
  "source_digests_14.json": {
-  "count": 7205,
-  "first": "v2motiveerasebalancedselectbriefbase1/exam8_1other.json",
-  "last": "v2parchmentonceballadlarge1/lesson/case08.json",
-  "sha256": "9726de637400888d510f5428fa6e973ae849526251d45a8b55456d36c5fb2969"
+  "count": 7202,
+  "first": "v2motiveerasebalancedselectbriefbase1/exam10_1own.json",
+  "last": "v2parchmentonceballadlarge1/desk/start18.json",
+  "sha256": "555a7890ef615c8488a3865669c8a94c9d41703c236b429c45bac8307230d047"
  },
  "source_digests_15.json": {
-  "count": 7507,
-  "first": "v2parchmentonceballadlarge1/lesson/case09.json",
-  "last": "v2recent1/novel_19.json",
-  "sha256": "7d9d714ae4532efdafbf05cb676e59374511d504f399f008c7e750a1e2d637db"
+  "count": 7479,
+  "first": "v2parchmentonceballadlarge1/desk/start19.json",
+  "last": "v2reboundonceballadlarge1/case56.private",
+  "sha256": "82cb3256e48ad68fa4de05cdfc9e18b2dee2ae8f139780c2db24aa75ff787c0f"
  },
  "source_digests_16.json": {
-  "count": 7164,
-  "first": "v2recent1/novel_20.json",
-  "last": "v2selfreadrbareequalres1/reuse7/result.json",
-  "sha256": "83343fc609d109360e8216a5f26496a8d6d5495c711f431d4eb01b76e57391db"
+  "count": 7184,
+  "first": "v2reboundonceballadlarge1/case57.json",
+  "last": "v2selfreadrbarebriefbase3/reuse10/v09.json",
+  "sha256": "be29f723b73ede02faf13168c3b2b314dc7be352c5e8a03ce48c64cbf0cb2a18"
  },
  "source_digests_17.json": {
-  "count": 7578,
-  "first": "v2selfreadrbareequalres1/reuse8/result.json",
-  "last": "v2stationeryrafterballadlarge3/r39_keys.json",
-  "sha256": "9fb249bc761fba9c6cabc05299c9db3b3caca7d211155274b0777beda5db25b2"
+  "count": 7579,
+  "first": "v2selfreadrbarebriefbase3/reuse10/v10.json",
+  "last": "v2stationeryrafterballadlarge2/r32_double.json",
+  "sha256": "6803dff224e8fbe9929fc97a6b253a8b046016a0e5b89c4864a5b74f932221ea"
  },
  "source_digests_18.json": {
-  "count": 7083,
-  "first": "v2stationeryrafterballadlarge3/r39_pen.json",
-  "last": "v2switchyardbriefbase2/inputacross/front/trial82.json",
-  "sha256": "148d872585ef4949eb357fb42dd7b09243f93a2fa8ac571691d0040f921133a5"
+  "count": 7096,
+  "first": "v2stationeryrafterballadlarge2/r32_keys.json",
+  "last": "v2switchyardbriefbase1/livelocal/front/trial8.json",
+  "sha256": "87979348a1a5747b5ff65d63a4a7da3dda1299c4f9d99a49f4fff68e41249c50"
  },
  "source_digests_19.json": {
-  "count": 7109,
-  "first": "v2switchyardbriefbase2/inputacross/front/trial83.json",
-  "last": "v2telltalebarebriefbase3/shuffled/result.json",
-  "sha256": "d43c30b2c5a4457c4af8dfb044d55cf95ff17d625795eec6b43f1fbfc0f68ceb"
+  "count": 7094,
+  "first": "v2switchyardbriefbase1/livelocal/front/trial80.json",
+  "last": "v2tapestryshownequalres3/settings.json",
+  "sha256": "4105c27b8ca585b9891a81b95617ef5c6d282302da2569e2731768a4bdbc6f30"
  },
  "source_digests_2.json": {
   "count": 7476,
@@ -72,10 +72,16 @@
   "sha256": "919f8156a79a1ee57ecf0cf47218083a5391902abf3ccc02bceca47536b4f86c"
  },
  "source_digests_20.json": {
-  "count": 7593,
-  "first": "v2telltalebarebriefbase3/shuffled/settings.json",
+  "count": 7669,
+  "first": "v2tapestrysingleballadlarge1/draft.json",
+  "last": "v2workspaceverse/stanzalarge2.json",
+  "sha256": "8cff94d8124a698c25c5ccc3e7d53bf2b630f2925e2d6d7a5ab6b408966f95e0"
+ },
+ "source_digests_21.json": {
+  "count": 142,
+  "first": "v2workspaceverse/stanzalarge2_exam.json",
   "last": "v2ysm/day.json",
-  "sha256": "f67801ef1a9f023ff066ac8abdd9694667b86b2e66f19257fc2818d0328be7b0"
+  "sha256": "a03a83bc67389283a2c733cbfe89dab24759810c17ca7914ef557808cdd19e7b"
  },
  "source_digests_3.json": {
   "count": 7052,
@@ -84,39 +90,39 @@
   "sha256": "8405e0a05378f200b5736e1cf7f7664fe4154cdeebbada205ba7f40f8ae60063"
  },
  "source_digests_4.json": {
-  "count": 7012,
+  "count": 7013,
   "first": "v2bookplatervisitinputballadlarge1/visit9_2.json",
-  "last": "v2caravanparallelballadlarge3/known/trial78.json",
-  "sha256": "417b39f5fe6f354e21ac2d5c9a917443ae07a7f52a55756b55373665b4202fd8"
+  "last": "v2caravanparallelballadlarge3/known/trial57.json",
+  "sha256": "12fe10ca0937af6f37be25ab76a5caa10555b786da74b9c51eda3dea2f1266ac"
  },
  "source_digests_5.json": {
   "count": 7104,
-  "first": "v2caravanparallelballadlarge3/known/trial79.json",
-  "last": "v2caravanrparallelequalres2/reverse/trial61.json",
-  "sha256": "04a151a7fa6193796bb5fe37204aa6aa2b2be67cc000a213ec7c7b7613cfd6cc"
+  "first": "v2caravanparallelballadlarge3/known/trial58.json",
+  "last": "v2caravanrparallelequalres2/reverse/trial40.json",
+  "sha256": "b671455477843072757c02dafe9eab92b20ec17e5f8d667488ddf75f95ec5764"
  },
  "source_digests_6.json": {
-  "count": 7190,
-  "first": "v2caravanrparallelequalres2/reverse/trial62.json",
-  "last": "v2caravanserialbriefbase1/fresh/trial6.json",
-  "sha256": "8dac8e38ccd55a7bb1b2d35a7b44e27ae8351188664f27c25955378029f89fc1"
+  "count": 7189,
+  "first": "v2caravanrparallelequalres2/reverse/trial41.json",
+  "last": "v2caravanserialbriefbase1/fresh/trial38.json",
+  "sha256": "0f00b264f256d9a090c042f79ad9168715be8520d4b23e24693fb498801d4417"
  },
  "source_digests_7.json": {
-  "count": 7092,
-  "first": "v2caravanserialbriefbase1/fresh/trial60.json",
-  "last": "v2codaronceballadlarge2/shuffled/desk/held/first12.json",
-  "sha256": "71c1391a5ce533fd62ead7ddfe0e1d8729b73305bd0fb9c6c9ec3ae85417dc2b"
+  "count": 7094,
+  "first": "v2caravanserialbriefbase1/fresh/trial39.json",
+  "last": "v2codaronceballadlarge2/shuffled/desk/five/turn02.json",
+  "sha256": "ea6e066a4e8301fc1f6b10b166e5062902b0104b85fff7149deb8fa54b35ed51"
  },
  "source_digests_8.json": {
-  "count": 7015,
-  "first": "v2codaronceballadlarge2/shuffled/desk/held/first13.json",
-  "last": "v2daybookdeskbareballadlarge2/long00_item.json",
-  "sha256": "473503828ce67f87f016c793117ae50d8a62227850c09e8381756b09627fe660"
+  "count": 7014,
+  "first": "v2codaronceballadlarge2/shuffled/desk/five/turn03.json",
+  "last": "v2daybookdeskbareballadlarge1/short10_sham_ack.json",
+  "sha256": "5b020bdcacac023a4da8f3a65160d421c42549571938df2f0c9920b86aca35b0"
  },
  "source_digests_9.json": {
-  "count": 7357,
-  "first": "v2daybookdeskbareballadlarge2/long00_job.json",
-  "last": "v2dovetailballadlarge3/separate/steps1.json",
-  "sha256": "a0bad1b6d76bd7679220c1259f2702cd8d6d1a8c139c32e1d10aa5f47760a993"
+  "count": 7355,
+  "first": "v2daybookdeskbareballadlarge1/short10_sham_name.json",
+  "last": "v2dovetailballadlarge3/check/result.json",
+  "sha256": "3121ac3c3aa82ab8350d475323d87a7eba634e3740ea6daa44944ce40fa17e68"
  }
 }

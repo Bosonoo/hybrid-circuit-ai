@@ -1,0 +1,5 @@
+actor,seed,complete,restored,result,count,actual,added_at_loss,aside,decided,direct,fixed,form,full,hit,lost,n,passed,primary,read,recovered,requested,screen,silent,spoiled,stable,stale,suggestion,test,topic,transferred,turns,unnecessary_delta,valid
+barebriefbase,1,1,1,71beab12125fd8ad6d1201a9cbd123e107589648504aefe8e04dfdb43a055e26,4000,0,0,0,0,8,0,earlier,0,8,0,16,0,1,4,0,0,12,16,0,8,0,0,live,people,0,8,0,12
+bareequalres,1,1,1,dc13f7d692afc6ae5ddff194e77eb70bdd540c5b2a39e3bf218015102ffa9b13,4000,0,4,0,0,0,4,earlier,0,4,4,16,0,1,16,4,0,4,16,0,0,0,0,live,people,0,8,0,4
+onceballadlarge,1,1,1,66523400e9c95054e7ed7b85c03eabc6ab0ca5771da3056cccffbafadea4cce8,4000,0,0,0,0,12,0,earlier,0,12,0,16,0,1,0,0,0,12,16,0,12,0,0,live,people,0,8,0,12
+onceballadlarge,2,1,1,48c42e3f09a446dd52bf331f05e706252858ad5c213bd86203c0ccc3fcdb5961,4000,0,0,0,0,8,0,earlier,0,8,0,16,0,1,2,0,0,4,16,0,8,0,0,live,people,0,8,-4,8

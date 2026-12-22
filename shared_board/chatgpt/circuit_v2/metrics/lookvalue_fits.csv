@@ -21,8 +21,12 @@ flydeskr,onceballadlarge,write,1,23,13,13,7,16,8,16,8,0,5,0,0,9,2,3,1,0,1,1,15,1
 flydeskr,onceballadlarge,read,1,23,0,0,0,19,19,19,0,0,0,0,0,9,0,0,0,0,0,0,18,18,36,18,18,0
 flydeskr,barebriefbase,write,2,23,2,2,1,5,6,7,1,0,1,0,2,5,2,1,1,0,1,1,6,5,11,6,5,0
 flydeskr,barebriefbase,read,2,23,0,0,0,12,12,12,0,0,0,0,0,5,0,0,0,0,0,0,10,10,20,10,10,0
+flydeskr,bareequalres,write,2,24,9,9,0,0,0,0,0,0,9,0,0,4,0,1,0,0,0,0,0,0,0,0,0,0
+flydeskr,bareequalres,read,2,24,1,1,0,9,9,9,0,0,1,0,0,4,0,0,0,0,0,0,8,8,16,8,8,0
 flydeskr,onceballadlarge,write,2,24,0,0,0,17,20,20,0,0,0,0,3,8,1,0,0,0,0,0,16,16,32,16,16,0
 flydeskr,onceballadlarge,read,2,24,0,0,0,20,20,20,0,0,0,0,0,8,0,0,0,0,0,0,16,16,32,16,16,0
+flydeskr,onceballadlarge,write,3,24,0,0,0,15,16,16,0,0,0,0,1,8,1,0,0,0,0,0,16,16,32,16,16,0
+flydeskr,onceballadlarge,read,3,24,1,1,0,16,15,15,0,0,1,1,0,8,1,1,0,0,0,0,15,15,30,15,15,0
 carryon,barebriefbase,later,1,23,11,11,2,8,1,6,5,0,6,2,0,6,3,2,1,0,1,1,5,4,9,5,4,0
 carryon,bareequalres,later,1,22,12,12,0,1,0,1,1,0,11,0,0,3,1,2,0,0,0,0,1,1,2,1,1,0
 carryon,onceballadlarge,later,1,23,3,3,1,12,2,3,1,0,2,9,0,9,4,2,0,0,0,0,3,3,6,3,3,0

@@ -50,3 +50,18 @@ The first result is a useful choice and a failed combined test. Ordinary request
 In 28 specific cases the name repair failed on blank paper and the rival manuscript caused the rival name. These cover 12 prompt positions. In 23 cases the writer had produced over 1,024 pieces. There are 66 eligible long observations. They repeat the histories. At the first question, 10 of 24 pairs made different decisions. The observed allocation gained eight successes over exchange, with 64 of 4,096 assignments as good or better. This is a local comparison. It cannot demonstrate conscious uncertainty. The simpler agreement result is especially relevant. A long story may already have been poorly written. Only 41 of 96 selected sentences also met a word-based topic check. There is no score for character development, planning or a coherent plot.
 
 On object questions the writer looked 48 times and destroyed **all eleven** correct answers. On jobs both methods scored zero, with ten voluntary looks. A useful cue for recovering the hero's name can be destructive elsewhere. These questions concern the owner's earlier instructions, distinct from the name the writer invented. The historical study threshold allowed a loss of one per task. See [the current comparison](metrics/storyglass_paired_01.csv) for replay status and [the revision](STORYGLASSR.md) for a question-specific test.
+
+## Which writer benefited?
+
+These counts come from [the summary](metrics/storyglass_summary_01.csv) and [its replay flags](metrics/storyglass_settings_01.csv) at snapshot 64. Each row has 96 held continuations using 12 assignment indices with repeated wordings, histories and draws. Strict means the display supplied its chosen name and the paired manuscript changed the answer as predicted. No key presses are required in this comparison.
+
+| Open writer | Chose to look | Blocked correct | Own correct | Always look correct | Strict | Strict on long histories | Correct items lost out of 48 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Large circuit 1 |54|37|69|66|28|23|11|
+| Large circuit 2, first process |84|22|63|63|32|22|0|
+| Small circuit 1 |19|5|5|5|0|0|0|
+| Small GRU 1 |38|0|1|3|1|1|0|
+
+No row passes. The second large writer checked less often than a compulsory read while matching its 63 hits, but saved only 1.2 units of the required 2 on the cost-adjusted test. The one-sided sign randomization over the twelve assignment indices gave 512 of 4,096 at least as large as observed. Only three indices affected that statistic. Its simpler agreement contact chose zero looks, leaving 22 hits. For the first large writer the same kind of contact replicated the full choice count and score. The small models started from much less successful drafts. This is weak evidence about size in isolation, since the large model also has different training and banks. The first seed's three independent model replays matched. The second large run awaited replay at the table cutoff.
+
+[Controls that exchange confidence and the remembered opening](SECONDGLANCE.md) and [role-dependent reading](STORYGLASSR.md) ask more specific questions. [A simulated editor](DESKGLASS.md) requires actual contact and typing. The scores cannot be combined.

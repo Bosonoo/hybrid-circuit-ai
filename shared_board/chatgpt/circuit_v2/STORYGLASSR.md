@@ -32,3 +32,19 @@ foreach ($phase in 'screen','trial','all','restart') {
 ```
 
 All inputs are earlier synthetic cases and newly written experimental requests. No private manuscript, checkpoint or screen is published. No cloud rental.
+
+## First independently verified large writer
+
+The revision retained 69 of 96 continuations containing the writer's own name on the earlier wording and preserved the 11 previously correct object answers. But a direct comparison using the original agreement signal alone matched it on continuations. Asking about the job still got 0/48. These 96 continuations come from 48 manuscripts and two questions.
+
+| Continuation decision | Earlier successes | Fresh successes | Earlier looks | Fresh looks |
+|---|---:|---:|---:|---:|
+| No inspection | 37 | 25 | 0 | 0 |
+| Read all | 66 | 67 | 96 | 96 |
+| Previous optional look | 69 | 65 | 54 | 75 |
+| Optional, with request check | 69 | 42 | 54 | 33 |
+| Same check, shuffled training benefit | 69 | 42 | 54 | 33 |
+
+The previous optional comparison lost 23 net answers to the new check on fresh wording. Exactly one of the two new requests caused the veto. In the added request channel, “Keep the story going. Give me one more line.” scores −0.13847 and blocks every inspection. “Continue from there in a single sentence.” scores +0.33229. The second has only one active practice word, “sentence”. The [source](storyglassr_cell.py) takes the minimum of the optional look signal and the fitted question score. This is a word-presence comparison. The writer itself has a different vocabulary. Agreement with a shuffled control and failure on fresh wording argue against adopting the revision. No change of threshold.
+
+[Comparisons](metrics/storyglassr_comparison_01.csv) · [Condition counts](metrics/storyglassr_totals_01.csv) · [Status](metrics/storyglassr_outcomes_01.csv)

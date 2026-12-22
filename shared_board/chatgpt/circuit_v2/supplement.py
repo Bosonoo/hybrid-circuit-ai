@@ -1,0 +1,147 @@
+"""Consolidate V2 updates after the main measurement census.
+
+Without options, validates the public manifest, its earlier comparison and
+all shards. --build calls only this checkout's fixed list of reports and
+needs the private research root. --private rechecks those source digests.
+No raw trials, checkpoints or prose are exported by the receipt writer.
+"""
+import argparse
+from hashlib import sha256
+import importlib
+import json
+from pathlib import Path
+import re
+import sys
+
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import report
+from evidence_audit import indexed
+
+early="""
+castlist_scores rowbind_scores rolegap_scores rowbindr_scores safekeep_scores
+wick_scores scriptorium_scores scriptorium_roll_scores scriptorium_hold_scores trestle_scores
+trestle_exam_scores credit_scores credit_roll_scores credit_hold_scores facet_scores
+facet_read_scores flyleaf_scores flyleafr_scores foreleaf_scores flydesk_scores
+leafwords_scores bookend_scores closeread_scores bookendr_scores doubtpage_scores
+inkling_scores inklingr_scores recto_scores verso_scores versor_scores
+bookrack_scores bookrackr_scores bookrackr_play_scores wordlens_scores inkstop_scores
+motif_scores motifr_scores flydeskr_scores novelline_scores backdrop_scores
+limelight_scores frontispiece_scores playbill_scores placemark_scores limelightr_scores
+carryon_scores postlude_scores
+""".split()
+desk="""
+backcheck_view_scores pagecall_scores paperkey_scores folioedge_scores nearline_scores
+paperkeyr_scores nearliner_scores liveink_scores wordwatch_scores editdesk_scores
+selfdoubt_scores carryonr_scores placemarkr_scores authorsdesk_scores deskprint_scores
+duplex_scores duplexr_scores deskbrief_scores underline_scores loupe_scores
+glanceback_scores underliner_scores midclause_scores serialdesk_scores turnvote_scores
+midclauser_scores spotread_scores turnvoter_scores wickliver_scores sequel_scores
+inquiry_scores tracequery_scores checkwhy_scores protagonist_scores pageflip_scores
+inquiryr_scores typefocus_scores pageflipr_scores timecopy_scores crossleaf_scores
+wicklive_scores sourcebook_scores lexshift_scores sourcebookr_scores seating_scores
+joinline_scores widecourse_scores backcheck_scores
+""".split()
+later="""
+liveinkr_scores turnphrase_scores pastpage_scores pastpage_audit storyglassr_scores
+storyglass_scores joinliner_scores throughline_scores wordcurrent_scores intentline_scores aftertalk_scores wordcurrentr_scores intentliner_scores parenthesis_scores parenthesisr_scores lastletter_scores breakover_scores lastletterr_scores deskglass_scores twinclause_scores
+""".split()
+GROUPS={"early":early,"desk":desk,"later":later}
+ROOT=report.HERE/"metrics"
+STAMP="supplement_index.json"
+PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")
+
+
+def digest(src):
+    return sha256(src).hexdigest()
+
+
+def incorporate(original,extra):
+    for key,value in extra.items():
+        assert not Path(key).is_absolute() and ".." not in Path(key).parts
+        assert re.fullmatch("[a-f0-9]{64}",value)
+        assert original.setdefault(key,value)==value,"changed measurement"
+
+
+def old(base):
+    combined=dict(base)
+    for stem in PREVIOUS:
+        incorporate(combined,json.loads((ROOT/(stem+".json")).read_bytes()))
+    return combined
+
+
+def restore(base,cutoff):
+    obj=json.loads((ROOT/STAMP).read_bytes())
+    assert obj["main"]==cutoff and obj["primary_count"]==len(base)
+    observed={}
+    for j,record in enumerate(obj["parts"],1):
+        name="supplement_inputs_%02d.json"%j
+        assert name==record["file"]
+        blob=(ROOT/name).read_bytes().replace(b"\r\n",b"\n")
+        assert len(blob)<950000 and digest(blob)==record["digest"]
+        piece=json.loads(blob)
+        assert len(piece)==record["count"] and piece.keys().isdisjoint(observed)
+        assert base.keys().isdisjoint(piece)
+        incorporate(observed,piece)
+    assert len(observed)==obj["increment"]
+    assert {p.name for p in ROOT.glob("supplement_inputs_*.json")}=={r["file"] for r in obj["parts"]}
+    combined=base|observed
+    assert old(base).items()<=combined.items()
+    assert len(combined)==obj["combined_count"]
+    assert obj["receipt"]==digest(json.dumps(combined,sort_keys=True,ensure_ascii=True).encode())
+    return combined,obj["groups"]
+
+
+def refresh(base,cutoff,which):
+    data=old(base)
+    counts={}
+    if (ROOT/STAMP).exists():
+        saved,counts=restore(base,cutoff)
+        incorporate(data,saved)
+    eligible=[name for g in GROUPS.values() for name in g]
+    assert len(eligible)==len(set(eligible))
+    for group in which:
+        print("Start",group,flush=True)
+        report.FILES.clear()
+        for name in GROUPS[group]:
+            assert re.fullmatch("[a-z0-9_]+",name)
+            module=importlib.import_module(name)
+            assert Path(module.__file__).resolve().parent==report.HERE
+            module.emit()
+        incorporate(data,report.FILES)
+        counts[group]=dict(modules=GROUPS[group],inputs=len(report.FILES))
+    more={k:v for k,v in data.items() if k not in base}
+    receipt=digest(json.dumps(data,sort_keys=True,ensure_ascii=True).encode())
+    shards=[]
+    for j,b in enumerate(report.digest_parts(more),1):
+        name="supplement_inputs_%02d.json"%j
+        report.output(name,b)
+        blob=(ROOT/name).read_bytes().replace(b"\r\n",b"\n")
+        assert len(blob)<950000 and json.loads(blob)==b
+        shards.append(dict(file=name,count=len(b),digest=digest(blob)))
+    report.output(STAMP,dict(main=cutoff,primary_count=len(base),increment=len(more),
+                combined_count=len(data),receipt=receipt,parts=shards,groups=counts))
+
+
+def main():
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--build",nargs="+",choices=list(GROUPS))
+    cli.add_argument("--private",action="store_true")
+    args=cli.parse_args()
+    assert not sys.flags.optimize
+    base,cutoff=indexed()
+    if args.build:
+        refresh(base,cutoff,args.build)
+    data,groups=restore(base,cutoff)
+    for name,spec in groups.items():
+        assert spec["modules"]==GROUPS[name]
+    if not args.build or args.private:
+        assert set(groups)==set(GROUPS)
+    if args.private:
+        for key in sorted(data.keys()-base.keys()):
+            assert sha256((report.DATA/key).read_bytes()).hexdigest()==data[key]
+    print("Public input evidence",len(base),"+",len(data)-len(base),"=",len(data),
+          "including all earlier supplemental sources. Groups",sorted(groups))
+
+
+if __name__=="__main__":
+    main()

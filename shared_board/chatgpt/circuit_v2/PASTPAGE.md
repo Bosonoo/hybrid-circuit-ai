@@ -43,3 +43,45 @@ Substitute each qualifying family and seed independently. The opening receipts, 
 The [first three submissions](metrics/pastpage_openings_01.csv) on large seed 1 total 487,457 simulated ticks. The typed files have 9,285, 5,737 and 5,161 characters. Each matched both the unmodified writer's text and its movement tape, including dropped contacts. The internal spelling trace also matched a separate reconstruction. This is a compatibility check on three generated starts.
 
 The [word audit](metrics/pastpage_written.csv) counts 2,025, 1,205 and 1,111 whitespace fields. With the earlier lexical counter those same documents have 2,039, 1,215 and 1,115 words. None used the requested job word. The requested objects occurred 39, 14 and twice. The [last quarters](metrics/pastpage_quarters.csv) retained the object in the first manuscript only. The registered name detector found no name in the third. This is a literal screen. A missing label alone cannot rule out a paraphrase. Direct inspection found the first story called the requested mason a merchant in its opening. Text quality, reaching the right keys and knowing when to look back are distinct tests.
+
+## First large writer, both conditions
+
+The four verified submitted manuscripts had 9,285, 5,737, 5,161 and 9,275 visible characters. There were 29,458 characters in 704,018 simulated ticks, with exact agreement on the text, action tapes and spelling states. The fourth manuscript includes its requested job twice and object zero times. None includes both literal words. The model successfully typed both words when specifically asked on 16 branches of these same four manuscripts. Those earlier questions refer to the owner's request. They are not a comprehension test about the writer's own plot.
+
+The first complete pass yielded these results. Each line reports the same question from the same saved numerical state in three page conditions. “Checks” counts voluntary access decisions when the real file was available. “Other” scores historical truth after exchanging the visible document.
+
+| Memory | Question | Tries | Checks | Correct own file | Denied | Other |
+|---|---|---:|---:|---:|---:|---:|
+| Intact | Original name | 16 | 0 | 12 | 12 | 12 |
+| Intact | Current after discussion | 8 | 0 | 6 | 6 | 6 |
+| Intact | Current after a decision | 8 | 0 | 8 | 8 | 8 |
+| Cleared | Original name | 16 | 16 | 12 | 0 | 0 |
+| Cleared | Current after discussion | 8 | 8 | 6 | 0 | 0 |
+| Cleared | Current after a decision | 8 | 0 | 8 | 8 | 8 |
+
+The first large writer made up a usable name in three of four openings. Only two of the four drafts had a valid different mate under the paired layout. The other draft's name appeared in 12 of 16 answers on the erased original-name exchanges. Two active manuscript identities, eight repeated branches, can show a change from one valid name to a different valid name. This demonstrates a vulnerability as well as a useful check. An unreliable copy can replace a historical fact. A fresh owner decision survived in all eight branches.
+
+The basic group score was 12/16 for both memory conditions. The intact gate demanded a further four net answers from the page. It failed with zero. The original and current question totals were already at the ceiling allowed by these openings. Treat these partial results as a mechanism check. A complete claim also requires unaided repairs with intact state, independent replays, earlier abilities, evidence of safe transfers and the other seeds. The [natural interruption study](AFTERTALK.md) is a separate spelling test.
+
+The second large writer typed 4,602, 4, 9,050 and 4,481 characters. The tiny second reply is a failure of long writing even though motor replay can reproduce it. The small circuit typed 907, 8,489, 2,918 and 7,046 characters. The small GRU typed 72, 44, 1,523 and 132. All four sets reproduced their accepted actions. Different writers reused the same two requests. Do not interpret length as quality.
+
+## Public recount
+
+Use standard Python 3.11 or later, with no weights or private texts. The [recount](reread_audit.py) matches each original and substituted screen's initial state, initial display evidence and prefix of applied actions. A repair through a different manuscript is counted only when both manuscript names exist and are different, the choice was voluntary, access was used, the correct draft recovered an answer that was wrong when denied and the substituted view caused the other spelling. The stricter original test still requires the historical answer under exchange. A missing record cannot be counted as a successful repair.
+
+```powershell
+python -I -B reread_audit.py
+python -I -B test_reread_audit.py --public
+```
+
+See [matched histories](metrics/reread_audit.csv) and [complete pass status](metrics/pastpage_paired_01.csv). The public count uses `change=-1` for the aggregate, `0` for discussion and `1` for confirmation. Replay flags are part of every displayed condition.
+
+## First large writer, both processes checked
+
+Both the intact and erased runs now have matching fresh-process receipts for all 232 records each. These are branches and controls, not 464 independent stories. They share four original manuscripts.
+
+* With intact memory, the original-name questions produced zero voluntary checks, 12/16 delivered correct answers and 12/16 denied. No extra answer was gained.
+* With the spelling rows removed, there were 16/16 voluntary checks on the original-name questions. The intact display yielded 12/16, no display 0/16, the opposite display 0/16 for the historical answer. The displayed name determined the answer on the valid transferred histories. The independent historical criterion for resisting a false display failed.
+* For the current name after erasure, all eight confirmed changes were left alone and given correctly. The other eight requests, following discussion, produced eight voluntary checks, six additional right answers with actual paper and zero with access denied. Across both cases the current question scored 14/16. The job and item questions remained 16/16 each. No unsafe contact was observed on this panel.
+
+The smaller circuit in its first test had 8/16 intact originals versus the same 8 denied, with four voluntary checks. Its erased originals got 12/16 versus 0 denied and the same drop when exchanged. This section records its first process only. Reopening the right draft can help a damaged memory. Without deliberate loss, this panel is weak evidence for useful initiative.

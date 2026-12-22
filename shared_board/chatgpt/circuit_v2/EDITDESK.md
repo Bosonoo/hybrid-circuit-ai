@@ -36,3 +36,7 @@ The first large writer had a distinct proposed replacement on 19 of 24 starts. I
 ## First completed comparison
 
 The independent replays completed. On the same 24 starts, with a discussion branch and a change branch, large, small circuit and small GRU respectively produced 4, 2, 0 full discussion histories and 2, 0, 0 change histories. **All three got zero pairs through both histories.** Strict paper effects were 2, 1, 0. All three had zero recorded permission attempts, stuck controls and wrong destinations in the ordinary histories. These are seed 1 results. [Summary](metrics/editdesk_summary_01.csv).
+
+## Second large fit
+
+After restart there were 20 valid starts among 24, 11 ready for both branches, three complete opposing history pairs and zero strict page-swap effects. The comparable name totals after a discussion were 8 with access versus 4 denied. After a real change the totals were 8 versus 10. Four new obsolete answers appeared when the normal policy had access to the old draft. The read can make matters worse after a correction. The gate fails.

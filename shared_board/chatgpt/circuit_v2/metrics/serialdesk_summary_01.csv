@@ -1,0 +1,7 @@
+actor,seed,form,mode,available,content,turns,reached,exact,first3,four,recheck,again,resume,still,safe,visit_ok,entire,first_name,last,plain,file,look,ticks,overwrite,invalid_answer,wrong_proposal,wrong_contact,unsafe,prohibited,total_raw,presses,applied,ink,dropped,limit,gate,replay,passed
+onceballadlarge,1,prior,own,8,0,48,8,42,6,6,6,6,6,8,8,6,0,6,8,8,20,20,26866,0,4,0,0,0,0,840,840,780,612,40,0,1,1,0
+onceballadlarge,1,prior,deny,8,0,48,8,30,2,2,0,2,2,8,8,2,0,2,8,8,0,0,23128,0,4,0,0,0,0,747,747,707,539,40,0,1,1,0
+onceballadlarge,1,prior,preview,8,0,48,8,41,5,5,5,6,6,8,8,5,0,5,8,8,13,13,26370,0,4,0,0,0,0,832,832,779,611,40,0,1,1,0
+onceballadlarge,1,new,own,8,0,48,8,32,2,2,2,2,4,8,8,2,0,2,8,8,16,16,23663,0,4,0,0,0,0,774,774,718,574,40,0,0,1,0
+onceballadlarge,1,new,deny,8,0,48,8,35,3,3,0,4,4,8,8,3,0,3,8,8,0,0,24670,0,4,0,0,0,0,810,810,770,602,40,0,0,1,0
+onceballadlarge,1,new,preview,8,0,48,8,36,4,4,0,4,4,8,8,4,0,4,8,8,6,6,24086,0,4,0,0,0,0,784,784,738,580,40,0,0,1,0

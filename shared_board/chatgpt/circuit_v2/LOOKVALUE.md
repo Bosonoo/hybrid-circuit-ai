@@ -35,3 +35,7 @@ The later name question had one informative favourable assignment on seed 3. On 
 ## Public replay
 
 Run `python -I -B test_lookvalue.py` from this directory. The calculation requires only Python 3.10+ and the CSV inputs. The test exhausts the binary two-attempt outcomes and checks the grouped exchange. `python -I -B lookvalue.py --build` regenerates the four tables when new original or revised sets have restarted. Each group requires all 24 starts, a complete report and an independent process replay. Fields `swing` and `coin_twice` are in half answers when comparing to the coin. `neutral` means the correctness measure did not change, even if the words, movement or effort did. No access to the checkpoint, private drafts or alert labels is required. No model was fitted here.
+
+### Second refresh
+
+The next verified replay brought the public comparison to 30 panels and 360 pairs. The three large writers' short continuation totals and inspection counts are unchanged. The added panel keeps its separate family and seed. The [long draft trial](SEQUEL.md) changes both the time preceding a check and the request to continue.

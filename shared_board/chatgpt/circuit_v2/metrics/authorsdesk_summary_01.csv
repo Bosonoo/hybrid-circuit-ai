@@ -1,3 +1,5 @@
 actor,seed,finished,n,controls,matched,events,restarted,passed,words,long,long_done,valid_file,delivered,prose,content,ack,own,deny,blank,forced,look_own,item_own,job_own,line_own,resumed,repaired,spoiled,donor,strict,distinct_pair,change_complete,keep_complete,revision,complete,sum_ticks,sum_presses,sum_applied,sum_dropped,sum_wrong_proposal,sum_wrong_contact,sum_prohibited,sum_unsafe,sum_look,sum_file
 barebriefbase,1,1,4,3,2,139,1,0,4069,2,2,3,4,0,0,4,2,2,2,2,0,0,0,2,3,0,0,0,0,2,0,2,0,0,528513,22717,22528,326,0,0,0,0,55,55
+bareequalres,1,1,4,3,2,139,1,0,359,0,0,1,4,0,0,4,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,116895,3891,3717,150,0,0,0,0,40,40
 onceballadlarge,1,1,4,3,2,139,1,0,6406,3,3,3,4,1,0,4,2,1,1,3,1,0,1,2,3,1,0,1,1,2,3,1,1,0,791256,33499,33316,427,0,0,0,0,49,49
+onceballadlarge,2,1,4,3,2,139,1,0,3799,1,1,2,4,0,0,4,1,1,1,1,0,0,0,0,0,0,0,0,0,0,2,1,1,0,517614,21354,21172,315,0,0,0,0,48,48

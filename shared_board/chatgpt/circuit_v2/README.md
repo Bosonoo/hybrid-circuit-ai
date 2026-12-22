@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+* [Does it check the page to continue?](SEQUEL.md) starts after a 52M writer has typed a long draft and been interrupted. [Several trips back](SERIALDESK.md), [which word it chooses](SPOTREAD.md) and [trying to teach that choice](INQUIRY.md) separate access, selection and writing. [Turn endings](LASTCLAUSE.md), [opposing messages](TURNVOTE.md) and [an attempted early warning](MIDCLAUSE.md) cover errors and limitations.
+
 * [The choice to check](LOOKVALUE.md) compares measured access and a matched allocation of checks across three large writers. [The simulated long writer](AUTHORSDESK.md) and [its new two-source reader](GLANCEBACK.md) test whether that behaviour reaches the hand. [Which detail matters](UNDERLINER.md) and [what was expected before a word](MIDCLAUSE.md) cover the role and timing tests.
 
 [Request versus manuscript](DUPLEX.md) · [Words in real drafts](DESKBRIEF.md) · [Teaching where to look](UNDERLINE.md) · [Which word carried the answer](LOUPE.md) · [Physical retest](GLANCEBACK.md) · [Checking overlap](DESKPRINT.md)

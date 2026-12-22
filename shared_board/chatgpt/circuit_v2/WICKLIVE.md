@@ -30,3 +30,7 @@ Repeat with `barebriefbase` and `bareequalres` and seeds 1, 2 and 3. All share t
 ## First large writer replay
 
 On 48 matched development starts the unchanged writer cleared the mechanical prose screen on 4, the opposing current on 12 and scrambled feedback on 5. Long natural stops fell from 30 to 27 and late names fell by two. Follow-up names rose from 27 to 30, objects fell from 12 to 11, jobs stayed at zero. All three variants had zero complete stories. The prose criterion is a measured property of the output including repetition and placement. There is no human quality judgement. The first seed met the narrower rule. Retain the less favourable changes and wait for all three writers before adopting this.
+
+## Second 52M fit
+
+After replay the mechanical prose scores were 3, 4 and 2 of 48 in the original, opposing current and scrambled conditions. Long natural stops were 23, 15 and 16. Total generated words fell from 59,138 to 50,512 under genuine feedback. There were two fewer late names. Name and item answers rose from 30 and 12 to 31 and 15. Job answers and complete stories stayed at zero. Losing eight long stories fails the retention rule. The promising increase in the first fit is insufficient to adopt the change.

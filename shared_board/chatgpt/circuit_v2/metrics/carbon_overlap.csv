@@ -49,3 +49,5 @@ barebriefbase,3,steady,change,12,0,12,2,2,0,0,0,0,10
 barebriefbase,3,steady,sham,12,0,12,2,2,0,0,0,0,10
 bareequalres,3,original,change,12,0,12,3,3,0,0,0,1,10
 bareequalres,3,original,sham,12,0,12,4,4,0,0,0,1,10
+bareequalres,3,fade,change,12,0,12,0,0,0,0,0,0,9
+bareequalres,3,fade,sham,12,0,12,0,0,0,0,0,0,9

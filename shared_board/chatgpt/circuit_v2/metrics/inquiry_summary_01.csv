@@ -1,0 +1,13 @@
+actor,seed,kind,panel,arm,answers,both,complete,swaps,source,fixed,spoiled,ties,set0,set1,set2,set3,name,job,item,gate
+onceballadlarge,1,local,new,fixed,393,2,0,5,758,0,0,1,121,118,78,76,30,8,20,-1
+onceballadlarge,1,local,new,answer,321,8,4,42,665,45,117,2,103,144,39,35,19,12,22,-1
+onceballadlarge,1,local,new,paired,319,8,4,45,663,50,124,0,102,145,35,37,20,11,22,0
+onceballadlarge,1,local,new,shuffle,134,0,0,20,680,13,272,0,47,32,35,20,5,2,0,-1
+onceballadlarge,1,local,retention,fixed,402,2,1,4,763,0,0,0,86,110,105,101,26,6,7,-1
+onceballadlarge,1,local,retention,answer,338,1,0,0,768,40,104,0,72,88,91,87,10,12,3,-1
+onceballadlarge,1,local,retention,paired,354,1,0,0,767,41,89,1,76,93,92,93,10,13,4,0
+onceballadlarge,1,local,retention,shuffle,142,0,0,0,766,30,290,0,21,38,48,35,0,0,2,-1
+onceballadlarge,1,local,common,fixed,768,128,64,0,768,0,0,0,192,192,192,192,64,64,64,-1
+onceballadlarge,1,local,common,answer,684,62,25,0,768,0,84,0,173,172,164,175,25,64,61,-1
+onceballadlarge,1,local,common,paired,680,62,25,0,768,0,88,0,172,173,163,172,25,64,60,0
+onceballadlarge,1,local,common,shuffle,298,1,0,0,767,0,470,0,88,90,63,57,6,23,2,-1

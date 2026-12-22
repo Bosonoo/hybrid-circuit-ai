@@ -36,3 +36,9 @@ After the corresponding open SCRIPTORIUM graph replay and MOTIF run, use the sig
 ```
 
 Use `barebriefbase` and `bareequalres` for the smaller controls, seeds 1–3. Report any completed panel separately from a successful replay. No result is implied by registration or the archive alignment test.
+
+## First 52M outcome
+
+[Rebuilt counts](metrics/midclause_alarms_01.csv). Two processes reproduced all 48 original trajectories, covering 61,398 words and 7,496 possible locations. The new signal noticed 18 changes in isolation and caught 17 of 33 as the very first check. The older disagreement rule spent most checks too early and caught one. Moving the forecast by seven letters still caught 13. Substituting the preceding forecast caught zero. All 18 isolated detections disappeared when the comparison used the other author's early trace.
+
+It failed both costs. It challenged 27 untouched drafts, with 39 calls if unlimited. It also challenged four of the 33 introductions. The forecast alone generated exactly the same first-hit and unscheduled indicators on each held draft. Replacing the spelling alignment made no difference to those two totals. This is a test of simulated warning times. A new name was deliberately inserted, and there was no file operation or repair.

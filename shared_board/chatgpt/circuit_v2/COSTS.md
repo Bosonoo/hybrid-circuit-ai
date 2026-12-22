@@ -512,3 +512,7 @@ Reconciled all eleven closed V2 contracts in the fourteen available statement gr
 ### 22 December, 10:32:59 UTC
 
 All 14 statement groups returned without pagination. The 11 signed rental records are closed. The 44 line items, 43 nonzero, still total USD 26.033. Allowing USD 1.077 for uncertainty leaves USD 27.110 accounted against the USD 200 limit. No active rentals. No V2 resources remain with the provider. The two unrelated exited entries remain untouched. All additional trials reported here ran locally.
+
+### 22 December, 11:49:59 UTC
+
+The eleven closed contracts still account for USD 26.033 in the fourteen statement groups. 44 items, 43 nonzero. No active rentals and none of this study's instances left. USD 1.077 provision brings the charged and reserved total to USD 27.110 out of USD 200. The new writing, reading and query checks use local hardware.

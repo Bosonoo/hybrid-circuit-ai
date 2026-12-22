@@ -1,0 +1,2 @@
+actor,seed,kind,setup,base,course,steps,rate,batch,clip,weight,initial,changed,ready,matched,transfer,replayed,score
+onceballadlarge,1,local,e63aaa24c31eb6d77b90c24dc53844fa8c004d03ce9db9cf4232e09a9958b2df,4dc87c03bc8d4ffac7b33a7ac50b1f6ba997d829e3d83cc0be87135ac911f744,d0450d9b1af245a8dee1b06e6203b13329907e10b6960c862e533c5961cc05c4,256,0.001,16,1.0,2.0,15956,4640,1,1,1,1,91870358c86f07966a34dd4d56f95ce020066a5fa259a349bc62566e076c0577

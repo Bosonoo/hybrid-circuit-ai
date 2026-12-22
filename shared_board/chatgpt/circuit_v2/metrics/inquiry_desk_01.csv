@@ -1,0 +1,17 @@
+actor,seed,kind,style,arm,pack,available,fixed,hit,items,jobs,n,name_spoiled,names,present,spoiled,gate
+onceballadlarge,1,local,new,answer,earlier,24,0,16,4,8,24,0,4,22,4,0
+onceballadlarge,1,local,new,answer,fresh,48,0,27,8,10,48,3,9,44,8,0
+onceballadlarge,1,local,new,fixed,earlier,24,0,20,8,8,24,0,4,22,0,0
+onceballadlarge,1,local,new,fixed,fresh,48,0,35,10,13,48,0,12,44,0,0
+onceballadlarge,1,local,new,paired,earlier,24,0,16,4,8,24,0,4,22,4,0
+onceballadlarge,1,local,new,paired,fresh,48,0,27,8,10,48,3,9,44,8,0
+onceballadlarge,1,local,new,shuffle,earlier,24,0,9,1,6,24,2,2,22,11,0
+onceballadlarge,1,local,new,shuffle,fresh,48,0,8,1,6,48,11,1,44,27,0
+onceballadlarge,1,local,prior,answer,earlier,24,0,16,4,8,24,0,4,22,4,0
+onceballadlarge,1,local,prior,answer,fresh,48,0,27,8,10,48,3,9,44,8,0
+onceballadlarge,1,local,prior,fixed,earlier,24,0,20,8,8,24,0,4,22,0,0
+onceballadlarge,1,local,prior,fixed,fresh,48,0,35,10,13,48,0,12,44,0,0
+onceballadlarge,1,local,prior,paired,earlier,24,0,16,4,8,24,0,4,22,4,0
+onceballadlarge,1,local,prior,paired,fresh,48,0,27,8,10,48,3,9,44,8,0
+onceballadlarge,1,local,prior,shuffle,earlier,24,0,9,1,6,24,2,2,22,11,0
+onceballadlarge,1,local,prior,shuffle,fresh,48,0,8,1,6,48,11,1,44,27,0

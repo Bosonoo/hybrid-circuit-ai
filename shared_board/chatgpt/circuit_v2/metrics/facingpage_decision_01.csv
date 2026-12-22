@@ -1,0 +1,5 @@
+writer,seed,completed,repeated,result,access,causal,chosen,direct,eligible,forced,job_loss,kind,name_loss,object_loss,opening,passed,scramble,twist
+onceballadlarge,1,1,0,3d98e8f872a7bd013e1cbfe09907b04c054766029c8ea747bf2a23776db7ce3c,1,6,6,0,20,14,0,two,0,1,0,0,0,1
+onceballadlarge,1,1,0,3d98e8f872a7bd013e1cbfe09907b04c054766029c8ea747bf2a23776db7ce3c,1,12,12,0,17,16,0,three,0,1,0,1,0,4
+onceballadlarge,2,1,0,38f7177af6835410b295d427195b94ed6dfe26bb21f7d6d69f5c6c76d83043a7,1,10,10,0,18,12,0,two,6,0,0,0,0,0
+onceballadlarge,2,1,0,38f7177af6835410b295d427195b94ed6dfe26bb21f7d6d69f5c6c76d83043a7,1,11,11,0,13,12,0,three,6,0,0,0,0,0

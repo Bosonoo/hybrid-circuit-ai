@@ -40,3 +40,18 @@ foreach ($i in 1,2,3) {
 ```
 
 Use the `twinclause_*` tables. Order 0 gives the occupation first. Order 1 gives the object first. `paired` compares requests, `pairs` preserves individual changes, `complete` requires every response and both orders on the same draw. Check `replayed` before interpreting a finished fit. Initial vocabulary, state and score fixtures passed. The model results depend on the actual attempts.
+
+## First 52M replay
+
+Each column gives the same 12 assignments × two draws. The first number puts the occupation first, the second puts the object first. These are repeated questions, not 192 different jobs.
+
+|Frame|Both details in opening|Exact occupation|Exact object|All six|
+|---|---:|---:|---:|---:|
+|Paired by “and”|16 → 7|0 → 0|4 → 8|0|
+|Two things|9 → 4|0 → 0|7 → 5|0|
+|Two explicit roles|14 → 15|0 → 0|9 → 8|0|
+|Main character and important thing|0 → 2|0 → 0|1 → 4|0|
+
+The second order spoiled 9, 6, 3 and 0 previously successful openings and rescued 0, 1, 4 and 2. The two held frames disagreed on seven and two draws. That is insufficient for the registered attribution test. Swapping just the mutable bank switched success both ways in zero of those nine. The original scores do not establish that the first occupation was determinative. Every part failed the behavioural requirement.
+
+A separate audit counts short answers after ignoring case or stripping punctuation. The occupation was mentioned in 20 of 192 replies, never on its own. The learner answered the object question 46 times exactly. Ignoring punctuation raises that to 48. All 384 short replies stopped. Failures persisted even with these looser checks. [The paired training trial](CROSSORDER.md) uses the original short-answer score.

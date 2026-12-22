@@ -78,7 +78,37 @@
 <text x="385" y="377" font-size="13" font-weight="400" text-anchor="start" fill="#506471">Both decisions and all five answers</text>
 <rect x="716" y="125" width="337" height="265" rx="9" fill="#ffffff" stroke="#dbe2e3"/>
 <text x="732" y="152" font-size="17" font-weight="700" text-anchor="start" fill="#192e3b">Circuit   /   seed 3</text>
-<text x="733" y="249" font-size="16" font-weight="400" text-anchor="start" fill="#617480">Pending measurement</text>
+<path d="M770,297 H1034" stroke="#d8e1e6" stroke-width="1"/>
+<text x="761" y="302" font-size="12" font-weight="400" text-anchor="end" fill="#506471">0%</text>
+<path d="M770,237 H1034" stroke="#d8e1e6" stroke-width="1"/>
+<text x="761" y="242" font-size="12" font-weight="400" text-anchor="end" fill="#506471">50%</text>
+<path d="M770,177 H1034" stroke="#d8e1e6" stroke-width="1"/>
+<text x="761" y="182" font-size="12" font-weight="400" text-anchor="end" fill="#506471">100%</text>
+<text x="772" y="317" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">0</text>
+<text x="824" y="317" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">1</text>
+<text x="876" y="317" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">2</text>
+<text x="928" y="317" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">4</text>
+<text x="980" y="317" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">8</text>
+<text x="1032" y="317" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">16</text>
+<polyline points="772,177.000 824,202.806 876,224.810 928,250.081 980,282.299 1032,295.267" fill="none" stroke="#276294" stroke-width="2.7"/>
+<circle cx="772" cy="177.000" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>0 messages, continuous, 100.00% retained</title></circle>
+<circle cx="824" cy="202.806" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>1 messages, continuous, 78.50% retained</title></circle>
+<circle cx="876" cy="224.810" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>2 messages, continuous, 60.16% retained</title></circle>
+<circle cx="928" cy="250.081" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>4 messages, continuous, 39.10% retained</title></circle>
+<circle cx="980" cy="282.299" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>8 messages, continuous, 12.25% retained</title></circle>
+<circle cx="1032" cy="295.267" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>16 messages, continuous, 1.44% retained</title></circle>
+<polyline points="772,177.000 824,185.499 876,196.161 928,209.922 980,241.149 1032,270.510" fill="none" stroke="#b74622" stroke-width="2.7" stroke-dasharray="7 4"/>
+<circle cx="772" cy="177.000" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>0 messages, cut, 100.00% retained</title></circle>
+<circle cx="824" cy="185.499" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>1 messages, cut, 92.92% retained</title></circle>
+<circle cx="876" cy="196.161" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>2 messages, cut, 84.03% retained</title></circle>
+<circle cx="928" cy="209.922" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>4 messages, cut, 72.56% retained</title></circle>
+<circle cx="980" cy="241.149" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>8 messages, cut, 46.54% retained</title></circle>
+<circle cx="1032" cy="270.510" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>16 messages, cut, 22.08% retained</title></circle>
+<path d="M732,332 H1036" stroke="#d8e1e6" stroke-width="1"/>
+<text x="731" y="356" font-size="14" font-weight="700" text-anchor="start" fill="#192e3b">Complete after 8</text>
+<text x="926" y="357" font-size="16" font-weight="700" text-anchor="end" fill="#276294">0/128</text>
+<text x="1024" y="357" font-size="16" font-weight="700" text-anchor="end" fill="#b74622">29/128</text>
+<text x="731" y="377" font-size="13" font-weight="400" text-anchor="start" fill="#506471">Both decisions and all five answers</text>
 <rect x="24" y="401" width="337" height="265" rx="9" fill="#ffffff" stroke="#dbe2e3"/>
 <text x="40" y="428" font-size="17" font-weight="700" text-anchor="start" fill="#192e3b">GRU   /   seed 1</text>
 <path d="M78,573 H342" stroke="#d8e1e6" stroke-width="1"/>
@@ -114,7 +144,6 @@
 <text x="39" y="653" font-size="13" font-weight="400" text-anchor="start" fill="#506471">Both decisions and all five answers</text>
 <rect x="370" y="401" width="337" height="265" rx="9" fill="#ffffff" stroke="#dbe2e3"/>
 <text x="386" y="428" font-size="17" font-weight="700" text-anchor="start" fill="#192e3b">GRU   /   seed 2</text>
-<text x="688" y="427" font-size="13" font-weight="400" text-anchor="end" fill="#844416">Replay pending</text>
 <path d="M424,573 H688" stroke="#d8e1e6" stroke-width="1"/>
 <text x="415" y="578" font-size="12" font-weight="400" text-anchor="end" fill="#506471">0%</text>
 <path d="M424,513 H688" stroke="#d8e1e6" stroke-width="1"/>
@@ -148,7 +177,37 @@
 <text x="385" y="653" font-size="13" font-weight="400" text-anchor="start" fill="#506471">Both decisions and all five answers</text>
 <rect x="716" y="401" width="337" height="265" rx="9" fill="#ffffff" stroke="#dbe2e3"/>
 <text x="732" y="428" font-size="17" font-weight="700" text-anchor="start" fill="#192e3b">GRU   /   seed 3</text>
-<text x="733" y="525" font-size="16" font-weight="400" text-anchor="start" fill="#617480">Pending measurement</text>
+<path d="M770,573 H1034" stroke="#d8e1e6" stroke-width="1"/>
+<text x="761" y="578" font-size="12" font-weight="400" text-anchor="end" fill="#506471">0%</text>
+<path d="M770,513 H1034" stroke="#d8e1e6" stroke-width="1"/>
+<text x="761" y="518" font-size="12" font-weight="400" text-anchor="end" fill="#506471">50%</text>
+<path d="M770,453 H1034" stroke="#d8e1e6" stroke-width="1"/>
+<text x="761" y="458" font-size="12" font-weight="400" text-anchor="end" fill="#506471">100%</text>
+<text x="772" y="593" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">0</text>
+<text x="824" y="593" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">1</text>
+<text x="876" y="593" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">2</text>
+<text x="928" y="593" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">4</text>
+<text x="980" y="593" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">8</text>
+<text x="1032" y="593" font-size="13" font-weight="400" text-anchor="middle" fill="#506471">16</text>
+<polyline points="772,453.000 824,511.212 876,531.132 928,566.738 980,573.000 1032,573.000" fill="none" stroke="#276294" stroke-width="2.7"/>
+<circle cx="772" cy="453.000" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>0 messages, continuous, 100.00% retained</title></circle>
+<circle cx="824" cy="511.212" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>1 messages, continuous, 51.49% retained</title></circle>
+<circle cx="876" cy="531.132" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>2 messages, continuous, 34.89% retained</title></circle>
+<circle cx="928" cy="566.738" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>4 messages, continuous, 5.22% retained</title></circle>
+<circle cx="980" cy="573.000" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>8 messages, continuous, 0.00% retained</title></circle>
+<circle cx="1032" cy="573.000" r="3.3" fill="#276294" stroke="#276294" stroke-width="2"><title>16 messages, continuous, 0.00% retained</title></circle>
+<polyline points="772,453.000 824,502.317 876,512.409 928,560.771 980,572.999 1032,573.000" fill="none" stroke="#b74622" stroke-width="2.7" stroke-dasharray="7 4"/>
+<circle cx="772" cy="453.000" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>0 messages, cut, 100.00% retained</title></circle>
+<circle cx="824" cy="502.317" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>1 messages, cut, 58.90% retained</title></circle>
+<circle cx="876" cy="512.409" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>2 messages, cut, 50.49% retained</title></circle>
+<circle cx="928" cy="560.771" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>4 messages, cut, 10.19% retained</title></circle>
+<circle cx="980" cy="572.999" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>8 messages, cut, 0.00% retained</title></circle>
+<circle cx="1032" cy="573.000" r="3.3" fill="#ffffff" stroke="#b74622" stroke-width="2"><title>16 messages, cut, 0.00% retained</title></circle>
+<path d="M732,608 H1036" stroke="#d8e1e6" stroke-width="1"/>
+<text x="731" y="632" font-size="14" font-weight="700" text-anchor="start" fill="#192e3b">Complete after 8</text>
+<text x="926" y="633" font-size="16" font-weight="700" text-anchor="end" fill="#276294">0/128</text>
+<text x="1024" y="633" font-size="16" font-weight="700" text-anchor="end" fill="#b74622">0/128</text>
+<text x="731" y="653" font-size="13" font-weight="400" text-anchor="start" fill="#506471">Both decisions and all five answers</text>
 <text x="26" y="704" font-size="15" font-weight="700" text-anchor="start" fill="#192e3b">Horizontal axis shows the number of intervening messages, at the six measured intervals.</text>
 <text x="26" y="730" font-size="14" font-weight="400" text-anchor="start" fill="#192e3b">The selected row can change with the question. A surviving voltage alone does not guarantee a correct answer.</text>
 <text x="26" y="752" font-size="13" font-weight="400" text-anchor="start" fill="#435968">BREAKOVER   /   Fixed weights   /   Selective writes also apply to earlier deposits and later corrections.</text>

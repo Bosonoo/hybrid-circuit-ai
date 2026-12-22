@@ -4,7 +4,9 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
-* [What works and what failed](RESULTS.md) • [Simulated checks with the hand](PASTPAGE.md), [trying to keep writing in that document](DESKGLASS.md) and [the visibility of an interruption in memory](PARENTHESISR.md). [Verify the three additional sets of inputs](supplement.py). An experiment can appear in the ledger before its first trial.
+* [What was the next word in your draft?](FACINGPAGE.md) asks two versions of one story the same question, with a [reproducible list of opportunities](CHAPTERMARK.md). [Request routing](DRAFTROOM.md) and [joint practice](DRAFTROOMR.md) test whether the owner wanted a reply or an edit. These are distinct from the [whole editor visit](DESKGLASS.md).
+
+* [What works and what failed](RESULTS.md) • [Simulated checks with the hand](PASTPAGE.md), [trying to keep writing in that document](DESKGLASS.md) and [the visibility of an interruption in memory](PARENTHESISR.md). [Verify the supplementary inputs](supplement.py). An experiment can appear in the ledger before its first trial.
 
 * [Voluntary reading while continuing a story](STORYGLASS.md) and [a test of relevance](STORYGLASSR.md) ask whether the writer's **own earlier choice** changes a later sentence. Compare with [four complete attempts to produce and revisit a document](PASTPAGE.md), a separate, ongoing hand study. Neither a simulated read nor a successful keystroke shows that the plot makes sense.
 

@@ -1,0 +1,9 @@
+actor,seed,arm,alarm,calls,candidates,decoy,donor,hit,insert_first,n,net,noticed,prior,same_initial,suppressed,unchanged,valid,words,met,replayed,accepted,receipt
+onceballadlarge,1,both,27,39,7496,4,0,17,5,48,17,18,1,0,18,0,33,61398,0,1,0,e417b0eedda5da7fff32a0bd2e59b3ac2901bcc6cce7864159d34c32edbaedc7
+onceballadlarge,1,earlier,18,25,7496,4,0,17,5,48,17,18,1,0,18,0,33,61398,0,1,0,e417b0eedda5da7fff32a0bd2e59b3ac2901bcc6cce7864159d34c32edbaedc7
+onceballadlarge,1,first,18,25,7496,4,0,17,5,48,17,18,1,0,18,0,33,61398,0,1,0,e417b0eedda5da7fff32a0bd2e59b3ac2901bcc6cce7864159d34c32edbaedc7
+onceballadlarge,1,lag,39,605,7496,10,0,0,18,48,0,1,13,0,1,0,33,61398,0,1,0,e417b0eedda5da7fff32a0bd2e59b3ac2901bcc6cce7864159d34c32edbaedc7
+onceballadlarge,1,never,0,0,7496,0,0,0,0,48,0,0,0,0,0,0,33,61398,0,1,0,e417b0eedda5da7fff32a0bd2e59b3ac2901bcc6cce7864159d34c32edbaedc7
+onceballadlarge,1,recent,1,1,7496,0,0,0,0,48,0,0,0,0,0,0,33,61398,0,1,0,e417b0eedda5da7fff32a0bd2e59b3ac2901bcc6cce7864159d34c32edbaedc7
+onceballadlarge,1,shift,6,107,7496,0,0,0,1,48,0,0,1,0,0,0,33,61398,0,1,0,e417b0eedda5da7fff32a0bd2e59b3ac2901bcc6cce7864159d34c32edbaedc7
+onceballadlarge,1,turned,1,1,7496,0,0,0,0,48,0,0,0,0,0,0,33,61398,0,1,0,e417b0eedda5da7fff32a0bd2e59b3ac2901bcc6cce7864159d34c32edbaedc7

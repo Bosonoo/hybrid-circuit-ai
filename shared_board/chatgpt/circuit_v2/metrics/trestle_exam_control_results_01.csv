@@ -1,0 +1,3 @@
+actor,seed,course,telling,wording,all_eight,correct,separate,unseen_belief,flip_axes,required,passed,grade,source,seconds
+barebriefbase,1,addition,control,control,0,285,8,8,0,5,0,90f8ca647dc9ac577c625b75baa4f77678d92193382345ef935fb149d12c3090,8914b3bbd15f00ebb8cf61fcfde834752ec6357073dc34c521a35ec9e80dd072,7.3331453000428155
+barebriefbase,1,product,control,control,0,268,8,8,0,5,0,598e5e4fcb49e0cde644513e960fa6b23ff12aab0384f5b50d7721324e333a63,6e7cb88b3bde11b02ccb8581b74e19a694ed3a969bcdd6644c7a450cfaa4e1f8,6.462986500002444

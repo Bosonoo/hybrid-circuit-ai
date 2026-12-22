@@ -1,6 +1,11 @@
 writer,seed,course,exam,edge10,lost,added10,over_displaced10,plain_delta,flip_gap,extreme,flips,original_gate,passed
 barebriefbase,1,open,prior,-17,0,6,-11,0,0,4096,4096,0,0
+barebriefbase,2,open,prior,-9,0,0,-7,0,0,4096,4096,0,0
 bareequalres,1,open,prior,-27,0,4,-2,0,0,4096,4096,0,0
+bareequalres,2,open,prior,0,0,4,3,0,0,4096,4096,0,0
 onceballadlarge,1,open,prior,53,0,149,404,-2,8,64,4096,1,1
+onceballadlarge,2,open,prior,-73,0,-79,187,-10,4,256,4096,0,0
 barebriefbase,1,open,new,-3,0,22,0,0,0,4096,4096,0,0
+bareequalres,1,open,new,-21,0,6,-4,0,0,4096,4096,0,0
 onceballadlarge,1,open,new,-127,0,-81,221,-15,-1,3584,4096,0,0
+onceballadlarge,2,open,new,-35,0,17,114,-8,-1,4096,4096,0,0

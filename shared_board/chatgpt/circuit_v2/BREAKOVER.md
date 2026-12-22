@@ -31,3 +31,20 @@ Run after the corresponding matched PARENTHESISR replay. All experiments use one
 ![Average fraction of the original proposal-row voltage retained as more people are introduced. Numbers beneath the lines count completed opposed pairs.](metrics/breakover_retention.svg)
 
 Run `python -I -B breakover_plot.py --build` after the [reporter](breakover_scores.py). Omit `--build` to verify the saved diagram against the published CSV files alone. Each point averages 256 cumulative products. The two panels within a seed compare model families. Each row can have a different initial deposit. A flat trace can correspond to keeping an empty or incorrect value. The accompanying counts test the actual answers.
+
+## All six checks after restart
+
+Each column below uses 128 paired unfamiliar histories with eight intervening mentions of other people. A point needs both histories with every probe correct. The late decision columns are the *lower* of the two scores out of 256 when the last decision is a real replacement or a mere suggestion. The late questions count individual histories. They do not require a complete pair.
+
+|Writer|Original|Truncate|Binary|Smooth|Displaced|Retained before → after|Late initial and current|Late proposal|
+|---|---:|---:|---:|---:|---:|---|---:|---:|
+|Circuit 1|8|84|84|74|0|.336 → .789|214|184|
+|Circuit 2|0|0|0|0|0|.0004 → .0008|1|226|
+|Circuit 3|0|29|29|5|0|.123 → .465|41|122|
+|GRU 1|0|7|7|0|0|.066 → .162|60|68|
+|GRU 2|61|101|101|96|0|.478 → .882|114|116|
+|GRU 3|0|0|0|0|0|.000 → .000|75|154|
+
+The controlled comparison failed on all six fits. The prediction of a consistent improvement was wrong. Truncation rescued 76 pairs for circuit 1 and 40 for GRU 2, yet rescued none for circuit 2 or GRU 3. The joint late-decision requirement failed in every fit. Switching the permission to a different row could preserve practically all of the **initial numerical value** at the probed site while producing zero correct pairs. That site can already contain a wrong or absent association at the first decision. The intervention acts from the start, including initial deposits. This experiment alone cannot attribute the gain to improved retention of an originally valid trace.
+
+Use [the per-fit curves](metrics/breakover_retention.svg) to compare elapsed writes and correct pairs. The prediction about costs on real changes is only supported as a risk. Low absolute late scores alone cannot establish how much harm the cut caused. No new write rule is adopted.

@@ -43,9 +43,10 @@ joinline_scores widecourse_scores backcheck_scores
 """.split()
 later="""
 liveinkr_scores turnphrase_scores pastpage_scores pastpage_audit storyglassr_scores
-storyglass_scores joinliner_scores throughline_scores wordcurrent_scores intentline_scores aftertalk_scores wordcurrentr_scores intentliner_scores parenthesis_scores parenthesisr_scores lastletter_scores breakover_scores lastletterr_scores deskglass_scores twinclause_scores
+storyglass_scores joinliner_scores throughline_scores wordcurrent_scores intentline_scores aftertalk_scores wordcurrentr_scores intentliner_scores parenthesis_scores parenthesisr_scores lastletter_scores breakover_scores lastletterr_scores deskglass_scores twinclause_scores deskglassr_scores crossorder_scores
 """.split()
-GROUPS={"early":early,"desk":desk,"later":later}
+focused="draftroom_scores draftroomr_scores chaptermark_scores facingpage_scores".split()
+GROUPS={"early":early,"desk":desk,"later":later,"focused":focused}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

@@ -1,0 +1,3 @@
+actor,seed,course,restart,phase,done,failed,reason,wall,wait,steps,highest,begin,finish
+onceballadlarge,1,early,1,main2,1,0,finished,1271.917,381.526,32730,79.0,413201752f1672fcc036b1f2b3541be2f4426d6aa045960fcea3d06b3a3be7ea,78600037ea28409478cb6212ae530488696ef763b54a519227447ada1b7ba444
+onceballadlarge,1,early,1,restart1,1,0,finished,26.478,2.909,533,75.0,2994a224bfbbd0db969fe3f514bd9967510a053ce9787e1c0aea4e14a490dba0,cbdf4af442bc9ade1175f62810aacbe789d4bff6e2948f6f9cb3b94bb165a41a

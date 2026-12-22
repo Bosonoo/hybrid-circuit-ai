@@ -528,3 +528,11 @@ The refreshed statement returned all 14 groups and no next page. Eleven attribut
 ### 22 December, 19:19:52 UTC
 
 All eleven local rental receipts are closed. A fresh provider check found no V2 instances and no running instances, with the two unrelated exited entries left untouched. The charge listing since 16 December returned 89 rows in total. Its 43 rows linked to the eleven project rentals still sum to USD 26.033. This is a separate query from the grouped statement above. Keep USD 1.077 in reserve for late charges. USD 27.110 accounted against USD 200. The additional trials used existing local hardware.
+
+### 22 December, 20:03:37 UTC
+
+The direct charge query since 16 December still returned 89 items with 43 linked to the 11 verified closed V2 contracts. USD 26.033 billed plus USD 1.077 held back for settlement, USD 27.110 accounted. No active instances, no V2 instances stored and two unrelated stopped entries left alone. The new permission, reading, voice and training checks are local. No change to the USD 200 project ceiling.
+
+### 22 December, 20:42:28 UTC
+
+The latest direct check returned 89 rows since 16 December, 43 linked to all 11 closed project contracts. USD 26.033 billed. Keeping the USD 1.077 provision leaves USD 27.110 charged or reserved of USD 200. No active rentals or stored project instances. The two unrelated stopped entries were left alone. All four new focused studies and the concurrent writer and editor work use local hardware.

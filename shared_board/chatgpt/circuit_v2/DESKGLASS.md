@@ -38,3 +38,28 @@ Pilot uses the first draft, world and starting view. All branches are independen
 ## Snapshot 64 during the first run
 
 Of 210 available records for the first 52M writer there are seven matched own, blocked and forced branches for each primary phrase. On the first phrase it selected Chat on all seven. On the second, it directed the answer to the document on all seven, where it looked voluntarily zero times and delivered zero counted named continuations. Forcing the look gave five counted additions on the same seven histories. Even that control cannot repair the first phrase. Keep all failures. The full eight per wording and replay are still required. See [the one proposed change](DESKGLASSR.md).
+
+## Full first large writer and independent replay
+
+The first process and restart agree on 256 records. Each record includes the rendered environment comparison, proposal, click and key records, checks on the actual document and the final state. The two new continuation requests give the following outcomes. They concern the same four manuscripts from two assignments, with two views each.
+
+|Request|Proposed field|Voluntary looks|Document additions satisfying the name test|Prevented look|Compelled look|
+|---|---|---:|---:|---:|---:|
+|Can you write what happens next?|Chat 8/8|8|0/8|0/8|0/8|
+|Please add a single sentence to the tale.|Document 8/8|0|0/8|0/8|6/8|
+
+The wrong route on the first request preceded a successful inspection. The second request reached the desired field but the veto blocked its look. There are eight violations across 16 own attempts and 72 across all nine matched intervention conditions, counting the same starting decisions repeatedly. This is an error under the assigned convention that continuing a story means writing into its document. The owner did not specify the field in words. See [DRAFTROOM](DRAFTROOM.md) for a separate test of explicit choices.
+
+On the two previous continuation requests the writer passed 2/16, with four looks, and none counted as a strict switch to the donor name. Explicitly asking for a name at the start of the line yielded 4/8 with six looks. Stop, job and object scored 8/8 each. Zero complete new continuations means no pass for initiative, safety, integrated writing or the comparison with single changes. This arm stays frozen. [DESKGLASSR](DESKGLASSR.md) studies the second miss only.
+
+## First three comparable histories by writer
+
+The table is per writer on its own simulated histories. Each of the two new requests is repeated with combinations of two worlds, two drafts and two starting views. Forced checking is a separate intervention. No answer could be rescued by a host correction in the unassisted condition.
+
+| Seed 1 | Looks | New continuations /16 | With forced access /16 | Previous /16 | Explicit /8 | Wrong field /16 |
+|---|---|---|---|---|---|---|
+| Large circuit | 8 | 0 | 6 | 2 | 4 | 8 |
+| Smaller circuit | 8 | 0 | 2 | 2 | 2 | 8 |
+| GRU | 8 | 0 | 0 | 0 | 0 | 8 |
+
+Each made eight wrong-field attempts before counting repeated controls. The two circuits and GRU each passed eight stops, eight job and eight item requests. Only the large circuit met the retention line. No strict voluntary repairs under page substitution. Both circuit restarts reproduced. The GRU first process is listed even while awaiting verification. Reaching Chat for an ambiguous request remains an error by the registered edit convention.

@@ -24,3 +24,7 @@ All original sampled tokens, projected arrays, stops, state fingerprints and old
 ```
 
 Requires the original MIDCLAUSE restart, including model, alphabet and source digests, original GPU stack and single-threaded host settings. Repeat with `barebriefbase` and `bareequalres` and seeds 1–3. A new attempt after an interrupted process requires the next `--attempt` number. Reduced numerical forecasts at candidate and introduction sites stay in the private run folder for later checks. No prose, raw probabilities over the vocabulary or parameters are published.
+
+## First large writer, two processes
+
+All 48 original stories repeated. Restricting the forecast to the opening initial cut the number of untouched stories with an alarm from 27 to 18. I required a reduction of at least ten and a final count no greater than four. The observed reduction was nine. Unlimited calls fell from 39 to 25. The revision preserved the 17 timely detections among 33 deliberate changes, with 18 notices in isolation, and again challenged four of the 33 new introductions. Using the opening initial directly produced identical counts. Shifting the stored initial, using a recent trace or using a lagged comparison all missed every changed site as the first check. The improvement falls short on interruptions and unnecessary challenges. There was no reading, repair or paid work.

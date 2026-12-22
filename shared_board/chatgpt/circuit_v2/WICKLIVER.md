@@ -24,3 +24,7 @@ As before require a gain of four in the screen, at least three above the scrambl
 ```
 
 Use the same GPU software, thermal guard and bounded CPU threads as WICKLIVE. The other two families are `barebriefbase` and `bareequalres`. Attempt numbers are separate from seeds. A new attempt following interruption must use a fresh `--attempt` number. All token sequences, raw drafts and binary states stay in the private run root. No paid work.
+
+## First large writer, provisional across seeds
+
+Across 48 assignments the original, adjusted and shuffled trajectories produced 65,252, 65,084 and 66,605 words. The mechanical screen went 4, 14, 5. Adjustment repaired twelve and spoiled two. Long endings were 30, 32, 27 and late names 27, 28, 28. Name questions were 27, 28, 22 and objects 12, 10, 13. Occupations and complete visits were **zero** throughout. This meets the screen on this writer alone. The drop in object answers is exactly at the permitted loss. The second process reproduced the registered 16-piece witnesses from position 32 and rescored the private drafts. It did not regenerate the entire manuscripts. No judgement about eventual fluency or plot follows from the gain.

@@ -65,3 +65,15 @@ These counts come from [the summary](metrics/storyglass_summary_01.csv) and [its
 No row passes. The second large writer checked less often than a compulsory read while matching its 63 hits, but saved only 1.2 units of the required 2 on the cost-adjusted test. The one-sided sign randomization over the twelve assignment indices gave 512 of 4,096 at least as large as observed. Only three indices affected that statistic. Its simpler agreement contact chose zero looks, leaving 22 hits. For the first large writer the same kind of contact replicated the full choice count and score. The small models started from much less successful drafts. This is weak evidence about size in isolation, since the large model also has different training and banks. The first seed's three independent model replays matched. The second large run awaited replay at the table cutoff.
 
 [Controls that exchange confidence and the remembered opening](SECONDGLANCE.md) and [role-dependent reading](STORYGLASSR.md) ask more specific questions. [A simulated editor](DESKGLASS.md) requires actual contact and typing. The scores cannot be combined.
+
+## All three open writers at 52M
+
+Twenty-four assignments, two drafts each, two questions from each ending. Values count repeated outcomes out of 96, rather than independent stories. Each object and occupation question has 48 attempts.
+
+| Seed | Direct | Optional | Looks | Always | Fixed first position | Repairs and spoils | Strict repairs | Strict after long story | Objects direct → optional |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 37 | 69 | 54 | 66 | 73 | 32 and 0 | 28 | 23 | 11 → 0 |
+| 2 | 22 | 63 | 84 | 63 | 66 | 41 and 0 | 32 | 22 | 10 → 10 |
+| 3 | 35 | 44 | 60 | 42 | 51 | 10 and 1 | 5 | 4 | 16 → 1 |
+
+A strict repair requires an initial failure, legible distinct names, success with the real document, failure with a blank and use of the other name on substitution. All three improved on the name test, none passed the full check. The supplied first-position reader did better on this particular question in all three. Job answers were zero with and without the optional read. The third writer fell short of six strict repairs, lost 15 object answers and had the same 512 of 4,096 randomisation tail count as seed two. Seeds one and two have repeated exactly. Third result from its first process here. This test rewards a new sentence with a name. It cannot establish that the writer attends when uncertain or follows its plot.

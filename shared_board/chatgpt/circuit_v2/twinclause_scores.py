@@ -76,6 +76,19 @@ def part(data,h,a,i,get):
                 data["draws"].append(dict(**head,**{k:v for k,v in x.items() if k not in ("marks","draw")},
                     receipt=digest(path)))
                 data["detail"].extend(dict(**head,case=j,**r) for j,r in enumerate(x["marks"]))
+                if level=="ordinary" and panel[1] in ("job","item"):
+                    import re
+                    raw=run.read(p/(key+"_ordinary.private"))[d]
+                    assert signature(raw)==x["transcript"]
+                    for j,(sample,mark) in enumerate(zip(raw,x["marks"],strict=True)):
+                        text=sample["text"].strip()
+                        tokens=re.findall("[a-z]+",text.lower())
+                        w=cases.facts(j)[int(panel[1]=="item")]
+                        other=cases.facts(j)[int(panel[1]=="job")]
+                        data["format"].append(dict(**head,case=j,kind=panel[1],reply=mark["reply"],
+                            success=mark["success"],fold=int(text.casefold()==w),only=int(tokens==[w]),
+                            contains=int(w in tokens),other=int(other in tokens),ended=mark["stop"],
+                            single=int(len(tokens)==1),blank=int(not tokens)))
     if not done:
         return
     obj,paired=run.result(p,a,events)

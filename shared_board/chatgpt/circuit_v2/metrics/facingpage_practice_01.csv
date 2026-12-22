@@ -1,0 +1,17 @@
+writer,seed,completed,repeated,positions,source,draw,kind,missing,panel,used
+onceballadlarge,1,1,0,113291,8db9cea0faceb2b993f0bae9e3cbe4d3d9a6447f66cc797f51bafe7cbae4fd78,0,two,0,carry,9
+onceballadlarge,1,1,0,113291,8db9cea0faceb2b993f0bae9e3cbe4d3d9a6447f66cc797f51bafe7cbae4fd78,0,three,0,carry,7
+onceballadlarge,1,1,0,113291,8db9cea0faceb2b993f0bae9e3cbe4d3d9a6447f66cc797f51bafe7cbae4fd78,1,two,0,carry,9
+onceballadlarge,1,1,0,113291,8db9cea0faceb2b993f0bae9e3cbe4d3d9a6447f66cc797f51bafe7cbae4fd78,1,three,0,carry,7
+onceballadlarge,1,1,0,113291,8db9cea0faceb2b993f0bae9e3cbe4d3d9a6447f66cc797f51bafe7cbae4fd78,0,two,0,fresh,11
+onceballadlarge,1,1,0,113291,8db9cea0faceb2b993f0bae9e3cbe4d3d9a6447f66cc797f51bafe7cbae4fd78,0,three,0,fresh,10
+onceballadlarge,1,1,0,113291,8db9cea0faceb2b993f0bae9e3cbe4d3d9a6447f66cc797f51bafe7cbae4fd78,1,two,0,fresh,11
+onceballadlarge,1,1,0,113291,8db9cea0faceb2b993f0bae9e3cbe4d3d9a6447f66cc797f51bafe7cbae4fd78,1,three,0,fresh,10
+onceballadlarge,2,1,0,100292,e6ede863cc7d171c1c8726355fe41f840dd57b33d3f0c1faf0d897f5a1203526,0,two,0,carry,11
+onceballadlarge,2,1,0,100292,e6ede863cc7d171c1c8726355fe41f840dd57b33d3f0c1faf0d897f5a1203526,0,three,0,carry,10
+onceballadlarge,2,1,0,100292,e6ede863cc7d171c1c8726355fe41f840dd57b33d3f0c1faf0d897f5a1203526,1,two,0,carry,11
+onceballadlarge,2,1,0,100292,e6ede863cc7d171c1c8726355fe41f840dd57b33d3f0c1faf0d897f5a1203526,1,three,0,carry,10
+onceballadlarge,2,1,0,100292,e6ede863cc7d171c1c8726355fe41f840dd57b33d3f0c1faf0d897f5a1203526,0,two,0,fresh,8
+onceballadlarge,2,1,0,100292,e6ede863cc7d171c1c8726355fe41f840dd57b33d3f0c1faf0d897f5a1203526,0,three,0,fresh,7
+onceballadlarge,2,1,0,100292,e6ede863cc7d171c1c8726355fe41f840dd57b33d3f0c1faf0d897f5a1203526,1,two,0,fresh,8
+onceballadlarge,2,1,0,100292,e6ede863cc7d171c1c8726355fe41f840dd57b33d3f0c1faf0d897f5a1203526,1,three,0,fresh,7

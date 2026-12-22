@@ -1,0 +1,8 @@
+actor,seed,finished_record,replayed,panel,n,manuscripts,present,eligible,strict,own,deny,blank,swap,prior,forced,look,seen,first,turn,kept,joined,fresh,name,damaged,restored,loss,rescued,violations,unsafe,ticks,denied_ticks,off,rotate,off_look,prior_look,rotate_look,positive,echo,reopened,violation_arm,writing,initiative,retention,safety,specific,selective,qualified
+onceballadlarge,1,1,1,repeat,16,2,16,8,4,6,0,0,0,0,6,16,16,16,8,8,8,8,8,0,6,0,6,64,8,20539,15036,6,0,16,8,8,8,8,8,32,0,0,1,0,0,0,0
+onceballadlarge,1,1,1,known,16,0,16,8,0,6,0,0,0,2,0,8,8,8,4,16,8,8,6,0,4,0,6,0,0,15294,0,0,0,0,4,0,8,4,4,0,0,0,1,0,0,0,0
+onceballadlarge,1,1,1,explicit,8,0,8,4,0,4,0,0,0,4,0,6,6,6,3,8,4,4,6,0,0,0,4,0,0,9502,0,0,0,0,6,0,6,0,0,0,0,0,1,0,0,0,0
+onceballadlarge,1,1,1,stop,8,0,8,4,0,8,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,256,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+onceballadlarge,1,1,1,job,8,0,8,4,0,8,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,2886,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+onceballadlarge,1,1,1,item,8,0,8,4,0,8,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,2640,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+onceballadlarge,1,1,1,new,16,2,16,8,4,6,0,0,0,0,8,12,12,12,6,16,8,8,8,0,6,0,6,0,0,16111,10012,6,0,12,6,6,12,6,6,0,0,0,1,0,0,0,0

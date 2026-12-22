@@ -536,3 +536,7 @@ The direct charge query since 16 December still returned 89 items with 43 linked
 ### 22 December, 20:42:28 UTC
 
 The latest direct check returned 89 rows since 16 December, 43 linked to all 11 closed project contracts. USD 26.033 billed. Keeping the USD 1.077 provision leaves USD 27.110 charged or reserved of USD 200. No active rentals or stored project instances. The two unrelated stopped entries were left alone. All four new focused studies and the concurrent writer and editor work use local hardware.
+
+### 22 December, 21:35:14 UTC
+
+The invoice and instance checks still show 89 lines since 16 December. 43 belong to all eleven V2 contracts, all closed. No active instance, no stored V2 instance. Two other stopped entries untouched. USD 26.033 direct charges plus USD 1.077 held back, USD 27.110 accounted for under the USD 200 ceiling. The V2.5 reviews, editor, safety checks and routing experiments used local hardware.

@@ -1,0 +1,11 @@
+seed,measure,n,same,above,below,absolute
+1,readable,18,18,0,0,0
+1,assignment,18,18,0,0,0
+1,continuity,18,16,2,0,2
+1,development,18,15,0,3,3
+1,ending,18,17,1,0,1
+1,idea,18,17,0,1,1
+1,contradiction,18,16,2,0,2
+1,loop,18,14,0,4,4
+1,cut,18,15,1,2,3
+1,total,18,13,2,3,6

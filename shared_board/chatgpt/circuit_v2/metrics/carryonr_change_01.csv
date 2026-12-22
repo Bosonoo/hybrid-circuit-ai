@@ -2,4 +2,6 @@ actor,seed,complete,restart,n,start_gain,start_loss,start_net,aside_gain,aside_l
 barebriefbase,1,1,1,24,0,0,0,0,0,0,0,0,0,2,0,2,1,0,1,2,0,2,0,0,0,0,0,0,6,0,6,0,0,0,8bb4d0eb6a2c48bb15f9945629d7e0bee5bc4c873a09f7cfbb39470049da186f
 bareequalres,1,1,1,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6fd12dd6c2846889c017a7ff6b89ae3309ef8641f25d1e515b6d77cd9effb987
 onceballadlarge,1,1,1,24,0,0,0,0,0,0,0,0,0,7,0,7,0,0,0,7,0,7,4,0,4,0,0,0,14,0,14,0,1,1,b97512ae06410fea5a9f73f9561cf609ab1d8d5954c874218ef08dc5b66b550d
+barebriefbase,2,1,1,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9902b6bc22dcd9dd0d0f5e73177c0917b9df6d1c01ff0ae8951d12e0ab6f1e6d
+bareequalres,2,0,0,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0,87458bf33369bc8cc3f7bd94647bb28e47345cd7ed3347dcffcbf5cd0f14cc76
 onceballadlarge,2,1,1,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1d6ee252af9639179c88aa40c2c3744bf55f2150290f72a84311cca62ca4097e

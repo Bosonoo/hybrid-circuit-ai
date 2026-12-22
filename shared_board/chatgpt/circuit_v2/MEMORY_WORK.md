@@ -1,5 +1,7 @@
 # From receiving a correction to learning from experience
 
+[V2.5 goals and integration order](V2_5.md) · [Independent story reading](BOOKCLUB.md) · [Correction to recovery counts](RECONCILE.md) · [Screen changes during a press](RELEASEPOINT.md)
+
 These questions are a work list. A proposed test has no result until it has an entry in the [ledger](LEDGER.md), measured output and an independent score. The common goal is to give a single circuit a useful experience, freeze its global weights and see what it can do later. An internal change in electrical state is allowed. A replayed transcript, an answer list and an external planner are excluded from normal trials.
 
 | Next question | Evidence or comparison already available | Decisive check |

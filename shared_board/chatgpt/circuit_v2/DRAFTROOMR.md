@@ -1,5 +1,7 @@
 # Joint practice on the request and where to put the words
 
+**Retention warning.** The second circuit seed met the previous numerical retention test while making eight new stop violations and five new wrong-field choices. See [the paired audit](RECONCILE.md). For the new [companion trial](V2_5.md), every formerly safe case must remain safe.
+
 [Earlier choices](DRAFTROOM.md) · [Protocol](LEDGER.md) · [Course and checks](draftroomr_cases.py) · [Training](draftroomr_run.py) · [Tests](test_draftroomr.py) · [Recount](draftroomr_scores.py) · [Summary](metrics/draftroomr_decision_01.csv)
 
 ## Test

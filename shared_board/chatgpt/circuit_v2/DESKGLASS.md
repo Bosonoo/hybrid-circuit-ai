@@ -1,5 +1,7 @@
 # Can the reader help the hand continue a story?
 
+**Measurement correction.** Use [the matched recount](RECONCILE.md) for improvements from checking. A correct answer with no denial run previously received a rescue flag. Treat the missing comparison as unknown and keep it out of rescue totals. The original results and failed decision remain for audit.
+
 [Register](LEDGER.md) · [Predecessor](JOINLINER.md) · [Language comparison](STORYGLASS.md) · [Questions and scores](deskglass_cases.py) · [Actor](deskglass_cell.py) · [Private replay](deskglass_run.py) · [Tests](test_deskglass.py) · [Tables](deskglass_scores.py)
 
 One history starts with a request to invent a name and write about a job and an object. The model wrote through the marked keyboard, then dealt with an interruption. Restore the earlier GLANCEBACK state, manuscript and actual cursor after that aside. Each branch presents only a raster request, with the same jitter and layout among its controls. A reported yes requires its own press and release, visible key echoes and submission. The first field is occupied. Each tap appends to the previous contents and the examiner replays the entire action tape from the start. The hand's pointer cannot be moved onto the right control by the examiner.

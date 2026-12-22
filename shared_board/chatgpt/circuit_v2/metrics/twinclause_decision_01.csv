@@ -1,2 +1,5 @@
 writer,seed,finished_record,replayed,receipt,words,brief,visit,passed,eligible,lead,carried
 onceballadlarge,1,1,1,d81020a86db4efd597dae6a27a21cec907c33e7daf5cd3dc9c57791a9840921c,0,0,0,0,0,0,0
+barebriefbase,1,1,1,50dfdbbf48ba29c3f27a57909a9c314d1b6628ca6e9ffb141d4e7d28f18206fc,0,0,0,0,,,
+bareequalres,1,1,1,f4ca85fe49da42484b30bf699d1a7dfea17f338a09cfda236e533050aaf0feeb,0,0,0,0,,,
+onceballadlarge,2,1,0,7031f3fdea9e58e15942134009c84c4ed37bee48481ae95651d34e2cf6682e7b,0,0,0,0,1,1,0

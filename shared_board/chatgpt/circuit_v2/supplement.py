@@ -45,7 +45,7 @@ later="""
 liveinkr_scores turnphrase_scores pastpage_scores pastpage_audit storyglassr_scores
 storyglass_scores joinliner_scores throughline_scores wordcurrent_scores intentline_scores aftertalk_scores wordcurrentr_scores intentliner_scores parenthesis_scores parenthesisr_scores lastletter_scores breakover_scores lastletterr_scores deskglass_scores twinclause_scores deskglassr_scores crossorder_scores
 """.split()
-focused="draftroom_scores draftroomr_scores chaptermark_scores facingpage_scores".split()
+focused="draftroom_scores draftroomr_scores chaptermark_scores facingpage_scores facingpager_scores bookclub_scores releasepoint_scores writeway_scores".split()
 GROUPS={"early":early,"desk":desk,"later":later,"focused":focused}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"

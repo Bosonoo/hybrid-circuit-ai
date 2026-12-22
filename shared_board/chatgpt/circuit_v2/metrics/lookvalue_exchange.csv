@@ -1,8 +1,8 @@
 course,actor,phase,n,full,all_pass,nonzero,swing,possibilities,at_least,opposite_tail,min_leave_one_out,max_leave_one_out
 carryon,barebriefbase,later,2,0,0,1,1,2,1,1,0,1
-carryon,bareequalres,later,1,0,0,0,0,1,1,1,0,0
+carryon,bareequalres,later,2,0,0,0,0,1,1,1,0,0
 carryon,onceballadlarge,later,2,0,0,0,0,1,1,1,0,0
-carryonr,barebriefbase,later,1,0,0,1,1,2,1,1,0,1
+carryonr,barebriefbase,later,2,0,0,1,1,2,1,1,0,1
 carryonr,bareequalres,later,1,0,0,0,0,1,1,1,0,0
 carryonr,onceballadlarge,later,2,0,0,3,3,8,1,1,2,3
 flydesk,barebriefbase,read,2,0,0,0,0,1,1,1,0,0

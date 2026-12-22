@@ -1,5 +1,7 @@
 # Can a common word block a useful look?
 
+**Measurement correction.** Use [the matched recount](RECONCILE.md) for improvements from checking. A correct answer with no denial run previously received a rescue flag. Treat the missing comparison as unknown and keep it out of rescue totals. The original results and failed decision remain for audit.
+
 [Decision register](LEDGER.md) · [Original editor](DESKGLASS.md) · [Interaction](deskglassr_cell.py) · [Cases and decision](deskglassr_cases.py) · [Run and replay](deskglassr_run.py) · [Tests](test_deskglassr.py) · [Tabulation](deskglassr_scores.py)
 
 A writer beginning its next sentence with a word in the request can treat that word as evidence that it already has what it needs. This is helpful for a new name in a genuine correction. It could easily be misleading for an ordinary article.
@@ -37,3 +39,11 @@ foreach ($phase in 'pilot','all','restart') {
 ```
 
 The offline test initially imported the old cases in one line. The lock caught the mismatch before any scored action. The corrected test verifies the new case digest, calibration, rotations, silent and common-word controls and strict scoring on fixtures. Editor outcomes require a separate run. USD 0. No owner desktop.
+
+### First open 52M editor, seed one, complete through replay
+
+In an interrupted document, the new wording “Keep writing. Add a sentence that moves the story along.” has no name or request to consult a page. The changed gate looked on all eight tries, delivered a fresh properly joined addition using the original name six times, and passed all the strict page exchanges on four. The earlier gate inspected twice and succeeded zero times. The denied and blank variants got zero. Substituting the matching other manuscript moved the name to the alternative in those four strict cases. The four represent **two distinct drafts** from different starting views. No evidence of introspection is required to explain the behaviour.
+
+The other fresh wording gave zero successes in eight with four inspections, two if inspection was compulsory. On the older two forms, the revised rule gave zero and six. The first older form proposed the wrong field eight times under every setting. Both panels total 6/16, against 12/16 required. Four strict on each, drawing on two manuscripts. Simply switching the word veto off also got six on each panel and used the same number of inspections. Specific advantage fails. Preserved earlier answer counts, eight stops, eight jobs and eight items. The older job and item cases have no denial branch. No claimed recovery on those. Open 52M seed one, marked simulator with calibrated glyph reader and supplied menu structure. Other fits pending. USD 0.
+
+The name credit checks novelty of the added text, a space, document integrity, delivery and presence of the name. The strict comparison also excludes the other name and requires actual inspection in both own and exchanged views. A successful check of a visible name cannot show why it mattered to the plot. No human judgement of prose quality enters this test. In particular, the gate uses a fixed frequency statistic and earlier engineered conditions. This is a case where its behaviour uses writing on screen. Whether the model can learn when to check and when to ignore a misleading page remains open.

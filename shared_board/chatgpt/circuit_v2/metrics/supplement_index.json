@@ -1,8 +1,8 @@
 {
- "combined_count": 164025,
+ "combined_count": 166062,
  "groups": {
   "desk": {
-   "inputs": 12027,
+   "inputs": 12349,
    "modules": [
     "backcheck_view_scores",
     "pagecall_scores",
@@ -55,7 +55,7 @@
    ]
   },
   "early": {
-   "inputs": 3874,
+   "inputs": 3907,
    "modules": [
     "castlist_scores",
     "rowbind_scores",
@@ -107,16 +107,20 @@
    ]
   },
   "focused": {
-   "inputs": 409,
+   "inputs": 780,
    "modules": [
     "draftroom_scores",
     "draftroomr_scores",
     "chaptermark_scores",
-    "facingpage_scores"
+    "facingpage_scores",
+    "facingpager_scores",
+    "bookclub_scores",
+    "releasepoint_scores",
+    "writeway_scores"
    ]
   },
   "later": {
-   "inputs": 5908,
+   "inputs": 7527,
    "modules": [
     "liveinkr_scores",
     "turnphrase_scores",
@@ -143,25 +147,25 @@
    ]
   }
  },
- "increment": 18737,
+ "increment": 20774,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7248,
-   "digest": "857ec596308aa39ef8525ba23e11b842b1e94b5029458e09d66c177f172ee880",
+   "count": 7268,
+   "digest": "e2c4fe7e666f1fa0bebd0c44284ee0f8ff318224649a4d733cb4e98740c053c0",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7000,
-   "digest": "e3fec7efee3b7d98435b8488d192ebbd2f91ef8316b8382eb78608b72cd6b4ac",
+   "count": 7014,
+   "digest": "65d69f6093c1bd6fcef90ef61bb505deeb0aac7d4c18ec6d7695077e25898be8",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 4489,
-   "digest": "0de70a458b930c4190ebc2024ee4c1f3eb95dcc41f6728a22556c1856628a209",
+   "count": 6492,
+   "digest": "af7f390c17c653b968c5c925c4bf1f7d3852c4f6e5c225ecc0b191a6457851a2",
    "file": "supplement_inputs_03.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "093171d721e52f093225ae6208e5c1804ba3e4d7a3c3404153d347017c62d271"
+ "receipt": "1d1b9c12dc674949be4581f825fce3505b8ce4a0f5fb84f2251f644b335aee6f"
 }

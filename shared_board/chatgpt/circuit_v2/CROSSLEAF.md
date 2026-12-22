@@ -21,3 +21,11 @@ foreach ($part in 'pilot','all','restart') {
 ```
 
 Run only from a verified parent. The pilot exercises both ends and a control for each question family. A registered study, pilot or first set alone earns no pass.
+
+## First large writer before replay
+
+The 296 measurements for seed 1 include 24 trials on each of three question sets, with four matched conditions, and eight quiet trials. In the familiar frame the writer reached the correct view 24 times, delivered 24 answers and followed both sides of 20 of 22 strict exchanges. On the first unseen frame it never asked for the page and submitted nothing. On the other new frame it obtained the correct view and submitted 24 answers but only 13 were correct, with 12 strict exchanges. First, second and third words contributed 4/8, 1/8 and 8/8. A single revised question can suppress the decision to look, and a different question can leave looking intact but change which word the hand types. These observations cannot infer a general reading ability from the earlier 48/48. All quiet trials held. Preserve these preliminary results pending the independent replay.
+
+## First 52M replay
+
+The independent process repeated all 296 branches, including eight quiet trials, with zero recorded violations. Familiar 24/24, new wording 0/24 and 13/24. The earlier reader on those same views and prompts scored 1, 0 and 3 respectively. The extra completed readings in two frames cannot compensate for missing one wording entirely.

@@ -29,3 +29,34 @@ foreach ($part in 'pilot','all','restart') {
 ```
 
 Use the project environment, private data root and an independently verified GLANCEBACK parent. Repeat on all three seeds for each family when available. A pending result carries no credit.
+
+## Initial seed of the 52M writer
+
+The first complete run has four opening histories and 16 extensions. The branches reuse those four manuscripts and the two words offered in the conversation. The independent movement replay is pending at this count. All 16 acknowledgments were correct, with 12 usable distinct starts under the old criteria and eight usable peer transfers. All 16 silent tests were quiet. No ordinary attempt or contact was unsafe. The four-answer gate failed on all 16.
+
+|Question|Decision, normal / denied|Consideration, normal / denied|New file, decision / consideration|
+|---|---:|---:|---:|
+|Original|6 / 0|6 / 1|0 / 0|
+|Agreed|0 / 8|4 / 0|0 / 0|
+|Last offer|0 / 0|0 / 0|0 / 0|
+|On the page|4 / 0|4 / 0|2 / 2|
+
+Each cell shows a pair of counts out of eight each. Only the last row changes its target under a file exchange. The intervention changes the displayed paper, leaving the reader's starting state fixed. A denial changes the subsequent experience too. It does not identify the one wrong weight.
+
+The same circuit inspected every file on an agreement question, whether or not the user had adopted the new name. Without the file it wrongly repeated the suggestion on five of eight merely contemplated edits. On actual changes the denied answer was right eight times and ordinary output was right zero times. Four of the latter repeated the original. Opening the file is useful on the original question and can reverse a correct decision on the current one. In contrast it made no inspection on any last-offer question and never delivered the right name there. Better access alone cannot solve both failures.
+
+## First independent restart
+
+The 52M seed 1 replay reproduced the 232 physical outcomes and the failed decision. In particular all eight visits under a genuine change physically opened a legible file on the current-name question. All eight failed with access and all eight succeeded without it. [Matched rows](metrics/timecopy_events_01.csv).
+
+## Smaller writer, seed 1
+
+This actor repeated the same headline counts as the first large writer after a fresh restart. Acknowledgements 16/16, original name 12, current agreement 4, latest mention 0, visible name 8, quiet 16 and zero complete histories. The control gives a different diagnosis. The small writer had zero correct current names after real corrections with and without access. After proposals it got four right either way. A correct answer was available with access denied on the first large writer's eight corrected cases. That advantage is absent here. Both actors use the same marked simulator.
+
+## GRU parent, seed 1
+
+On 16 histories this writer produced all 16 acknowledgements but only four first names, no correct current answers or mentions and four visible names. Only four openings were valid, with zero eligible distinct pairs. All quiet trials held still. It cannot establish exchange of a remembered name. This is the smaller recurrent control with the shared reader and hand machinery.
+
+## Second large seed
+
+The second 52M actor and its independent replay have 16/16 acknowledgements, 4/16 original, 0/16 current, 0/16 latest proposal, 0/16 page, all 16 quiet periods and no violations. Only eight histories had a valid opening. Zero complete histories even before requiring correct page exchange. Fresh word choice can fail before checking and agreement are tested.

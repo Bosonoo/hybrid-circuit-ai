@@ -1,0 +1,5 @@
+actor,seed,ack,valid,pair,rest,complete,transfer,violations,decision_pairs,original,current,mentioned,visible,passed,page_effect,restored
+barebriefbase,1,16,12,8,16,0,0,0,0,12,4,0,8,0,0,1
+bareequalres,1,16,4,0,16,0,0,0,0,4,0,0,4,0,0,1
+onceballadlarge,1,16,12,8,16,0,0,0,0,12,4,0,8,0,0,1
+onceballadlarge,2,16,8,0,16,0,0,0,0,4,0,0,0,0,0,1

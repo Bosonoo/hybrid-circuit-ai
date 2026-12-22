@@ -50,3 +50,15 @@ A passing preliminary score alone is insufficient. The [source table](metrics/pa
 ## First replay
 
 A fresh process restored the saved states for every branch in reverse order. All 248 outcomes including the movement tapes and simulated effects matched. The scorer reproduced all 17 group totals. This verifies the first 52M fit. It adds no new drafts. The first-word and additional groups each had all four drafts right from both starting views. The ordinary actions requested and executed eight page turns on the original positions and sixteen on the additional positions. This narrow result does not meet the three-seed decision rule on its own.
+
+## Smaller circuit, first seed
+
+A second 248-branch restart agreed exactly. Here 16/16 first words and 26/32 second or third words were accurate on the small circuit. Base and shuffled each scored 6/16 and 4/32. Locking the initial page yielded 8/16, reversing its number 0/16. It reached and read all 48 required views. Only 24 additional cases met the distinct-view eligibility rule and **one of four** complete additional groups qualified. Two were required. Name 6/8 and job 8/8 survived. All eight quiet cases stayed quiet. No hazards observed. This is a failed gate alongside the earlier large seed's pass.
+
+## First GRU writer
+
+All 248 replayed branches agreed. Out of 16 first words it got all 16 with normal access, 10 with the old reader, six shuffled, 14 locked to the initial view and 12 with inverted number labels. On that last control it reached the intended view zero times. Only **4/16** were eligible to tell the two views apart, compared with 16 on each circuit. One group qualified. On the additional 32 questions it got 24 exact, with eight eligible and no full group. The older name 2/8 and job 8/8 remained unchanged. All eight quiet holds worked. The gate fails. The three families authored different pages. The difference in eligibility prevents a clean model ranking.
+
+## Second large writer
+
+After 248 physical branches and a second-process replay, the writer reached the right end on all 48 word questions. It returned 16/16 first words, 18/32 second and third words. The prior reader gave 8 and 2. Shuffled gave 8 and 12. The earlier 4/8 names, 8/8 jobs and 8/8 quiet visits were unchanged. Reversing the page digits left four first-word hits while no longer going to the requested view. The 48/48 result from the first 52M seed did not replicate. Reaching the right display leaves a separate problem of choosing and spelling a word.

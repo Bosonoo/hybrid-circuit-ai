@@ -1,5 +1,13 @@
 # Circuit V2 development results
 
+**Can it go back and check something it wrote?** In a [first 52M comparison](STORYGLASS.md) a general request to add a sentence led to 54 inspections on 96 trials. It used its opening name successfully 69 times versus 37 when the page was unavailable. Under a strict test in 28 cases it needed the page and followed the name on a substituted manuscript. A simpler agreement signal made the same choices. The reader was trained to find an opening name. It lost all eleven previously correct object answers by looking. These numbers cover repeated continuations from 48 histories in a simulated reading test. No evidence of a general ability to recognise uncertainty follows.
+
+* [Words and memory](LIVEINKR.md) • Practising the actual order of request, writing and interruption helped both recurrent readers keep the original separate from the current draft. On the hardest holdout none of six readers got even one complete pair. [An examiner changing the wording](TURNPHRASE.md) lifted the three circuit fits to 127, 104 and 126 of 128. That intervention explains a failure. It cannot be used during deployment.
+* [Reaching the writing surface](PASTPAGE.md) • A separate 52M simulator trial delivered 9,285 characters over 224,718 ticks and reproduced the old movement tape with an added memory. Its opening had the wrong occupation. The current movement experiment retains short, failed and ineligible attempts.
+* [Work in progress](STORYGLASSR.md) • Test whether a more selective voluntary read preserves unrelated answers. Keep direct access, denied access, swapped documents and the physical hand separate.
+
+## Earlier supervised reference
+
 **The first large writer learned to go to either end of the displayed draft and type the requested word.** It did this on 48/48 repeated position questions across four writings in a marked simulator. This is one verified seed. A request explicitly specifies which word. The stronger question is whether a companion can notice that it needs the page during an ordinary conversation or while writing.
 
 * [PAGEFLIP and TYPEFOCUS](TYPEFOCUS.md) • The original 52M hand made 16/16 correct inspections but typed 0/16 first words. On the smaller circuit it was 6/16. Each had all 16 present. Restricting attention to the right source alone repaired zero.

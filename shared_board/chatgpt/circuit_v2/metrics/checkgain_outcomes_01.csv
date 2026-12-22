@@ -9,7 +9,7 @@ barebriefbase,1,open,1,0,18,0,0,0,0,0,0,0,0
 barebriefbase,1,early,1,-2,20,0,0,0,0,0,0,0,0
 barebriefbase,2,open,1,-2,49,0,0,0,0,0,0,0,0
 barebriefbase,2,early,1,-36,1,18,0,0,0,0,0,0,0
-barebriefbase,3,open,0,,,,,,,,,,
+barebriefbase,3,open,1,0,17,0,0,0,0,0,0,0,0
 barebriefbase,3,early,0,,,,,,,,,,
 bareequalres,1,open,1,0,50,9,0,1,0,0,0,0,0
 bareequalres,1,early,1,0,60,0,0,0,0,0,0,0,0

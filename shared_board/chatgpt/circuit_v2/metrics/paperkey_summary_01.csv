@@ -1,0 +1,4 @@
+actor,seed,arm,run_replayed,ack,valid,pair,rest,complete,transfer,violations,decision_pairs,original,current,mentioned,visible,passed,page_effect,last,last_before,plain,plain_before,quiet,all_violations,ambiguous,ambiguous_before,stale,extra,extra_seen,explicit,active
+barebriefbase,1,without,1,16,12,8,16,0,0,0,0,0,8,16,0,0,0,4,4,4,4,4,0,4,3,0,0,0,16,72
+onceballadlarge,1,select,1,16,12,8,16,4,0,0,2,4,10,16,4,0,0,4,4,4,4,4,0,1,3,0,32,32,16,72
+onceballadlarge,1,without,1,16,12,8,16,0,0,0,0,0,8,16,4,0,0,4,4,4,4,4,0,4,3,0,0,0,16,72

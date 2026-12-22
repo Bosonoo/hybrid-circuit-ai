@@ -1,0 +1,7 @@
+seed,actor,verified,names_simple,names_rich,frames_simple,frames_rich,names,frames,general,decision,restraint,earlier,passed
+1,rich,1,31,44,6,11,1,0,0,0,0,1,0
+1,grurich,1,43,47,33,12,1,0,0,0,0,1,0
+2,rich,1,24,45,18,84,1,1,0,0,1,1,0
+2,grurich,1,21,29,23,34,1,1,0,0,0,1,0
+3,rich,1,24,40,14,21,1,0,0,0,0,1,0
+3,grurich,1,13,38,8,47,0,0,0,0,0,1,0

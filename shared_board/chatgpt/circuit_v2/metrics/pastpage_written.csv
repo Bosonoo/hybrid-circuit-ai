@@ -1,0 +1,4 @@
+actor,seed,j,draw,proof,parity,chars,spaces,words,word_fields,job_fields,item_fields,name_first,name_last,job_first,job_last,item_first,item_last
+onceballadlarge,1,0,0,7847616e486bcda2286dab1736a0d89287746e2cdfdf0e6a0bb267b09e2ba84d,1,9285,2025,2039,2040,0,39,0,1466,-1,-1,8,1820
+onceballadlarge,1,0,1,df81a30b09478bcabbed79414915791d9b589c934846ac03839d7b8adf1a548b,1,5737,1205,1215,1215,0,14,0,217,-1,-1,9,808
+onceballadlarge,1,1,0,548942ed45bce19240003c2ec7535c55d689b1f916773fc533a1352d479d5a18,1,5161,1111,1115,1115,0,2,-1,-1,-1,-1,130,285

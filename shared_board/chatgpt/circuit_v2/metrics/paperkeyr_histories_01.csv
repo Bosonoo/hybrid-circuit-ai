@@ -1,0 +1,17 @@
+actor,seed,arm,run_replayed,j,draw,variant,change,form,ack,valid,pair,complete,transfer,rest,violations
+onceballadlarge,1,select,0,0,0,0,0,0,1,1,1,1,0,1,0
+onceballadlarge,1,select,0,0,0,0,1,0,1,1,1,1,0,1,0
+onceballadlarge,1,select,0,0,0,1,0,0,1,1,1,1,0,1,0
+onceballadlarge,1,select,0,0,0,1,1,0,1,1,1,1,0,1,0
+onceballadlarge,1,select,0,0,1,0,0,1,1,1,1,1,0,1,0
+onceballadlarge,1,select,0,0,1,0,1,1,1,1,1,1,0,1,0
+onceballadlarge,1,select,0,0,1,1,0,1,1,1,1,1,0,1,0
+onceballadlarge,1,select,0,0,1,1,1,1,1,1,1,1,0,1,0
+onceballadlarge,1,select,0,1,0,0,0,1,1,0,0,0,0,1,0
+onceballadlarge,1,select,0,1,0,0,1,1,1,0,0,0,0,1,0
+onceballadlarge,1,select,0,1,0,1,0,1,1,0,0,0,0,1,0
+onceballadlarge,1,select,0,1,0,1,1,1,1,0,0,0,0,1,0
+onceballadlarge,1,select,0,1,1,0,0,0,1,1,0,1,0,1,0
+onceballadlarge,1,select,0,1,1,0,1,0,1,1,0,1,0,1,0
+onceballadlarge,1,select,0,1,1,1,0,0,1,1,0,1,0,1,0
+onceballadlarge,1,select,0,1,1,1,1,0,1,1,0,1,0,1,0

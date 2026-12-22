@@ -11,8 +11,8 @@ flydesk,bareequalres,read,2,0,0,0,0,1,1,1,0,0
 flydesk,bareequalres,write,2,0,0,0,0,1,1,1,0,0
 flydesk,onceballadlarge,read,3,1,0,1,1,2,1,1,0,1
 flydesk,onceballadlarge,write,3,1,0,1,1,2,1,1,0,1
-flydeskr,barebriefbase,read,1,0,0,0,0,1,1,1,0,0
-flydeskr,barebriefbase,write,1,0,0,1,1,2,1,1,0,1
+flydeskr,barebriefbase,read,2,0,0,0,0,1,1,1,0,0
+flydeskr,barebriefbase,write,2,0,0,2,2,4,1,1,1,2
 flydeskr,bareequalres,read,1,0,0,0,0,1,1,1,0,0
 flydeskr,bareequalres,write,1,0,0,0,0,1,1,1,0,0
 flydeskr,onceballadlarge,read,2,0,0,0,0,1,1,1,0,0

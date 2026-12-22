@@ -121,5 +121,7 @@ bareequalres,2,fresh,sidelightrreadscramble,1,7,11,0,0,0,0,0,0,0,0,1,1,0,0,0.3,0
 bareequalres,2,fresh,sidelightrreadscramble,1,9,12,0,0,0,0,0,0,0,0,1,1,0,0,0.3,0.9999946482068484,06f7dd450dc9a583338c70c3d9231cfae4b4d515ee7734bce0b60f5d52fff66e
 onceballadlarge,3,carry,sidelightrreadlexical,0,9,7,1,1,0,0,1,0,0,0,1,1,0,0,0.3,0.5086068606439839,f6ee289a64faf00cf44b305a4eeae417b958f664d3802f0263fe68e805a7b715
 onceballadlarge,3,carry,sidelightrreadlexical,1,11,6,1,0,0,0,0,0,0,0,1,1,0,0,0.3,0.5041340690300364,1456cb048cbbc37cf81ad96e1195560d69773a13898e8ecc8ba673ea18ca83bb
+onceballadlarge,3,carry,sidelightrreadscramble,1,0,33,1,0,0,1,0,0,1,0,0,0,0,0,0.7,0.9979901466190748,26f08cd8330c86ddc45cc00b703b00a4fcb0efa89c1497d15c438886e965a728
 onceballadlarge,3,fresh,sidelightrreadlexical,0,4,12,0,0,0,0,0,1,0,1,1,0,0,0,0.3,0.377356441876434,6ace458d4c1bc544d5990f4600010ca920ff3d939fb5c83f7e037a7bac206677
 onceballadlarge,3,fresh,sidelightrreadlexical,1,6,67,1,0,0,1,0,0,0,0,1,0,0,0,0.3,0.9999988433966488,38c0e04df23766a41948f761235718e91f0632c9a2d0ef88fa0bd86ab07ebaa8
+onceballadlarge,3,fresh,sidelightrreadscramble,1,6,57,1,0,0,1,0,0,0,0,1,0,0,0,0.7,0.9712094692768989,449beea209a8c03bb432dd6d9b0f5f0fbcaaee884614baa518cee00a1f22e331

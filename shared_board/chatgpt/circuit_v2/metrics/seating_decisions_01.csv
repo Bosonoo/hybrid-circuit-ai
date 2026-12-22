@@ -1,0 +1,7 @@
+seed,actor,verified,competition,grouping,ungrouped,transfer
+1,circuit,1,1,0,1,0
+1,gru,1,1,0,1,0
+2,circuit,1,1,0,1,0
+2,gru,1,1,0,0,0
+3,circuit,1,1,0,1,0
+3,gru,1,1,0,1,0

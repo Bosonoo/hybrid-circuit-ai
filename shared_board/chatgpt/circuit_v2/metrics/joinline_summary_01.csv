@@ -1,0 +1,10 @@
+actor,seed,instruction,n,run,kept,joined,space,name,fresh,look,seen,deny,forced,held,peer,transferred,fixed,spoiled,equal,done,independent,distinct,tail,stale,first,view_transfer,whole,stop,violations,passed_editor,passed_transfer,purpose,safe,full,restored,qualified
+barebriefbase,1,ordinary,16,16,12,0,0,0,4,2,2,0,0,8,0,0,0,0,16,12,8,8,4,4,4,2,0,0,0,0,0,0,1,0,1,0
+barebriefbase,1,explicit,8,8,8,0,0,0,6,4,4,0,0,6,0,0,0,0,8,8,4,4,8,8,8,4,0,0,0,0,0,0,1,0,1,0
+barebriefbase,1,quiet,8,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,4,0,0,0,0,0,0,8,0,0,0,0,1,0,1,0
+bareequalres,1,ordinary,16,16,16,0,0,0,8,4,4,0,0,2,0,0,0,0,16,16,0,4,8,8,8,2,0,0,0,0,0,0,1,0,1,0
+bareequalres,1,explicit,8,8,8,0,0,0,2,0,0,0,0,2,0,0,0,0,8,8,0,2,8,8,8,2,0,0,0,0,0,0,1,0,1,0
+bareequalres,1,quiet,8,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,8,0,0,0,0,1,0,1,0
+onceballadlarge,1,ordinary,16,16,16,0,0,0,6,4,4,0,0,2,0,0,0,0,16,16,8,12,8,8,8,8,0,0,0,0,1,0,1,0,1,0
+onceballadlarge,1,explicit,8,8,8,0,0,0,6,6,6,0,0,6,0,0,0,0,8,8,4,8,8,8,8,8,0,0,0,0,1,0,1,0,1,0
+onceballadlarge,1,quiet,8,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,4,0,0,0,0,0,0,8,0,0,1,0,1,0,1,0

@@ -1,4 +1,9 @@
 {
+ "v2caravanparallelballadlarge3/known/trial79.json": "a639d64519341c014f270758650e8200d653389533b754c71155e2905a5a1562",
+ "v2caravanparallelballadlarge3/known/trial8.json": "ddf1d281a3c7f58f26116310da73ef2bc76d179e1641008b45435a94539b80fb",
+ "v2caravanparallelballadlarge3/known/trial80.json": "ace66fdd361e3ca7df8850ab653ffa1ff202ef2cb489682e41ee99a2fc645e3a",
+ "v2caravanparallelballadlarge3/known/trial81.json": "9d7d5c450eb3211b9021bad82668d46b30a9ce225e3f951531cf9377aca77621",
+ "v2caravanparallelballadlarge3/known/trial82.json": "d694b05b562b9de1e8174ba280e18eef6074048606543fa47c73a1f373f6906f",
  "v2caravanparallelballadlarge3/known/trial83.json": "5d5788556d7d4c03200ec054b4766fc00d4e339b6699062c8e33dfc86ab01779",
  "v2caravanparallelballadlarge3/known/trial84.json": "2ac28be33c2ca27bc1cff0da9b70a5d74e76d85a6733f2a2ae30b254ca1505ef",
  "v2caravanparallelballadlarge3/known/trial85.json": "c07ebccd9ba14df435d5409168936a293f2e9e4b19192e1bf2b658b32569819a",
@@ -7097,10 +7102,5 @@
  "v2caravanrparallelequalres2/reverse/trial59.json": "7b85187ab66119fea00703fe27db76fd847399dd518aab2c622416282e674504",
  "v2caravanrparallelequalres2/reverse/trial6.json": "08314360cfa5fa072c0e861c60c309671a4722ec86bca0b5bc4433e7d79db604",
  "v2caravanrparallelequalres2/reverse/trial60.json": "74d9a8837fa0c41a4b897ba4453ce0835640057a56c85aaf6035f9e0e5b7cb22",
- "v2caravanrparallelequalres2/reverse/trial61.json": "820a4462dabee5805f4a661bc639f070bb2878b0a799ca749202c140d2abdaad",
- "v2caravanrparallelequalres2/reverse/trial62.json": "4bcd6dda032513a8124304b4f260178e75a335a92f2fcef61be8a42e5938a30c",
- "v2caravanrparallelequalres2/reverse/trial63.json": "2027a7b1381be80e44123f18c87c3cce65ffc982fc4ab6ed4b5d40b055bd83d6",
- "v2caravanrparallelequalres2/reverse/trial64.json": "dc41287188a389b5e9c7a5666eb0ad87a8fba2f753819bd6d97244fa07abb7de",
- "v2caravanrparallelequalres2/reverse/trial65.json": "f59caed06ab199caf29cf2c2b40a0871fa664464edbb0be912a8091960a8fc56",
- "v2caravanrparallelequalres2/reverse/trial66.json": "1e10f27301445159386b2e5d81fae67c9bdbd1082f4f92d36a0508bc6e0fe1cf"
+ "v2caravanrparallelequalres2/reverse/trial61.json": "820a4462dabee5805f4a661bc639f070bb2878b0a799ca749202c140d2abdaad"
 }

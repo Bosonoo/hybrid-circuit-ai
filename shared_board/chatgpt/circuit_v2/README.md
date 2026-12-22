@@ -4,6 +4,10 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+* [Voluntary reading while continuing a story](STORYGLASS.md) and [a test of relevance](STORYGLASSR.md) ask whether the writer's **own earlier choice** changes a later sentence. Compare with [four complete attempts to produce and revisit a document](PASTPAGE.md), a separate, ongoing hand study. Neither a simulated read nor a successful keystroke shows that the plot makes sense.
+
+* [Lessons for new names](WIDECOURSE.md), [when to consult the file](PAGECALL.md), [writing the name into memory](LIVEINK.md), [learning the correct sequence](LIVEINKR.md) and [the effect of rewording at two distinct times](TURNPHRASE.md) examine why a name can be available and still used incorrectly.
+
 * [The first writer to answer 48 position questions](PAGEFLIPR.md) learned where to read on a two-view file. [Check what it does when a manuscript changes](CROSSLEAF.md). [Lost names and voluntary checking](RECALLWATCH.md) and [the cost of a poor check](CHECKGAIN.md) show why finding a word on request is easier than choosing a useful time to consult the page.
 
 * [Does it check the page to continue?](SEQUEL.md) starts after a 52M writer has typed a long draft and been interrupted. [Several trips back](SERIALDESK.md), [which word it chooses](SPOTREAD.md) and [trying to teach that choice](INQUIRY.md) separate access, selection and writing. [Turn endings](LASTCLAUSE.md), [opposing messages](TURNVOTE.md) and [an attempted early warning](MIDCLAUSE.md) cover errors and limitations.

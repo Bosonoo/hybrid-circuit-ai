@@ -1,0 +1,34 @@
+# When is the opening name actually relevant?
+
+[Registered rules and predictions](LEDGER.md) · [Original writer](STORYGLASS.md) · [Question current](storyglassr_cell.py) · [Cases](storyglassr_cases.py) · [Live experiment](storyglassr_run.py) · [Fixture](test_storyglassr.py) · [Audit](storyglassr_scores.py)
+
+A request to continue can make rereading the beginning worthwhile. The very same page may damage an answer about the object in the owner's instructions. The first writer made that mistake on every object it could already recall. This experiment isolates one added signal.
+
+## Choice
+
+The earlier circuit proposes whether to inspect. Give it a second electrical reading of the present question. Learn the value of its own opening for that question from what happened in comparable earlier visits. Use only the 192 practice examples already available in STORYGLASS, including all failures. The target is the change in correctness between compulsory and denied access, minus one tenth per inspection.
+
+The new projection receives normalised binary word presence for the visible question. The hand-built contact splits on ASCII letters and folds case. Any word outside practice contributes zero. Solve the ridge regression with penalty one without an intercept. Both this current and the earlier score must be positive to trigger a voluntary look. These are supplied design choices. The learned scalar can veto, never find the answer. It uses no file text, trial type, target, age or error flag on a test. The comparison is limited by the tiny number of independent phrasings. Even a gain could result from learning a few words associated with writing. A fully unknown request defaults to no inspection.
+
+Controls include the earlier decision, the new signal alone, agreement plus the new signal and a score taught on randomly reordered practice outcomes. Keep the direct, forced, older, first-word, shuffled and exchanged comparisons. No extra acquisition or language labels are provided. Tests use the same sensor and lexical mechanism as the earlier long-answer study. There is no keyboard, OS, or mouse credit. The earlier model and its continuation retain the ability to get the whole question wrong.
+
+## Evidence
+
+A `screen` table is just a retrospective calculation on the earlier verified outcomes. It earns no credit for a revised live decision. A `repeat` table uses the restored numerical story, generates before consulting any earlier examiner outcomes and checks the result against the appropriate prior free answer. A `new` table adds four further requests using identical stories and no exposure to the new outcomes. It independently recomputes all counterfactuals after the choice. In each case the projected read current can receive the file only where actually requested. Reopening the model and repeating both sets is required. Inspect `storyglassr_comparison` and `storyglassr_outcomes` tables when available.
+
+For the two full sets separately require the entire earlier gate and a two-answer-equivalent advantage over the new request alone at the inspection charge. Preserve both unrelated skills to within one answer. The timing test has just twelve independently flipped groups. A tie with the simpler comparison limits attribution. The baseline on jobs can be zero, so also report job totals. No number of successful name checks compensates for missing dialogue skills.
+
+## Repeat
+
+Require a verified [STORYGLASS](STORYGLASS.md) restart. Use its original environment. Change family, seed and course to each available fit. The optional `trial` runs the first four batches only.
+
+```powershell
+& $py -I -B -u test_storyglassr.py
+foreach ($phase in 'screen','trial','all','restart') {
+    & $py -I -B -u storyglassr_run.py $h onceballadlarge 1 open $phase
+    if ($LASTEXITCODE) { throw 'storyglassr' }
+}
+& $py -I -B -u storyglassr_scores.py
+```
+
+All inputs are earlier synthetic cases and newly written experimental requests. No private manuscript, checkpoint or screen is published. No cloud rental.

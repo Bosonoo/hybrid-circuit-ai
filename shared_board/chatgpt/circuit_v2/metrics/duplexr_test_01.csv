@@ -69,3 +69,17 @@ barebriefbase,3,local,both,665,602,0,22
 barebriefbase,3,local,length,204,176,0,0
 barebriefbase,3,local,brief,733,701,1,-15
 barebriefbase,3,local,blind,581,500,0,4
+barebriefbase,3,gru,regular,748,728,1,-5
+barebriefbase,3,gru,wording,743,718,1,16
+barebriefbase,3,gru,frame,635,572,0,15
+barebriefbase,3,gru,both,622,544,0,11
+barebriefbase,3,gru,length,210,184,0,0
+barebriefbase,3,gru,brief,753,736,1,-5
+barebriefbase,3,gru,blind,589,522,0,12
+bareequalres,3,local,regular,733,698,1,-20
+bareequalres,3,local,wording,723,684,1,-4
+bareequalres,3,local,frame,670,606,0,4
+bareequalres,3,local,both,645,572,0,8
+bareequalres,3,local,length,193,160,0,0
+bareequalres,3,local,brief,739,705,0,-19
+bareequalres,3,local,blind,609,522,0,6

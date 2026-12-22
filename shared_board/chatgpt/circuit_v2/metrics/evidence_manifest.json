@@ -1,36 +1,37 @@
 {
  "dispositions": {
-  "digest only": 3846,
-  "numbers": 6469,
+  "digest only": 6131,
+  "numbers": 8966,
   "private": 383,
   "same as primary": 952,
-  "same as supplemental": 343,
+  "same as supplemental": 351,
   "unscored": 1
  },
- "files": 155902,
+ "files": 161275,
  "groups": {
   "books": 371,
-  "local": 7564,
+  "local": 12205,
   "pack": 1021,
-  "settings": 1993,
+  "settings": 2142,
   "worker": 1045
  },
  "missing_primary": 0,
  "outside_json": 582,
- "primary": 144490,
+ "primary": 145073,
  "primary_check": {
-  "confirmed": 144490
+  "confirmed": 145073
  },
- "primary_index": "b27e36ff6a402eee50a79106bd51755977fde90d3391203429d829dea735fce8",
- "supplementary": 11994,
+ "primary_index": "bb558a843022a2be601686e41737721938523d4f2f8682ca86a676bd04f6ac09",
+ "supplementary": 16784,
  "tables": {
-  "evidence_categories.csv": "f2642aa3b3cfbf10dc2313637288948ec9289d58d01223c7458e03e78ee6c628",
-  "evidence_inventory.csv": "856d12d41c36ddfa41aa0347890e39563f6decd95d41d9cb380ed7c276970ffd",
-  "evidence_inventory_2.csv": "c6f5db39175f444471af0bdd88f755bead8bde3dc015f7d907a11234a781e46b",
-  "evidence_inventory_3.csv": "60ff4dc16733d5a9e834561ff2a9d805ee1da0c916158defbe69512c1e290cd6",
-  "evidence_inventory_4.csv": "1239d085869f836b0d1ead2b2c2e6d1c58d0632adf5136ebdcc14f769752d3d6",
-  "evidence_settings.csv": "f1310ff66f2e042d6c8dab596428a5315b1918bb32200a5c181481ee12e4eb2d",
-  "evidence_summaries.csv": "f0c684a095780a668265fc518a1b359c67da0f107c0bcfcb384a1e9577ce364c"
+  "evidence_categories.csv": "02f145a026f0b1dc9b1dbea76d1b23ac0606d8adf4a126f761d0d27a219eabb1",
+  "evidence_inventory.csv": "938e95281d3ed7fa0691ba7dd34f012852f3f6b7dab2cf63bd11b235c4ee4245",
+  "evidence_inventory_2.csv": "1dbfbcc8a8d28dbce48b5b45783801bb9cbffd9af4403df8789443d19c1fd8a1",
+  "evidence_inventory_3.csv": "ebde1649251101cd7a8f24f73798f943ad7970b8b71e9c037d03c6716e89f2d1",
+  "evidence_inventory_4.csv": "ebdeefbda6402c9cf0dd38a39fe18b6f7fd838a5666e52df6324728ca019bae5",
+  "evidence_settings.csv": "e22e3ccbcaadfad5e77ac14240a4326a8dad02febef7f2da8a42f332d902258e",
+  "evidence_summaries.csv": "191ad1aec436e1dcfba9b8ccd5ec2100732d1ae201a34b55ba83e7ebe302c627",
+  "evidence_summaries_2.csv": "fba69f127e6775f84310b3d024369768e6e98650f9467133558239c84f12843d"
  },
- "utc": "2026-12-22 13:00:52 UTC"
+ "utc": "2026-12-22 15:24:49 UTC"
 }

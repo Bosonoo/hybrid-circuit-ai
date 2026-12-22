@@ -37,6 +37,8 @@ bareequalres,2,steady,change,12,0,12,3,2,0,1,0,0,6
 bareequalres,2,steady,sham,12,0,12,4,3,0,1,0,0,6
 onceballadlarge,3,original,change,12,4,7,2,2,1,1,1,1,6
 onceballadlarge,3,original,sham,12,4,7,2,2,1,1,1,1,6
+onceballadlarge,3,fade,change,12,3,9,1,1,0,0,1,1,5
+onceballadlarge,3,fade,sham,12,4,8,1,1,0,0,1,1,5
 barebriefbase,3,original,change,12,0,12,3,3,0,0,0,0,10
 barebriefbase,3,original,sham,12,0,12,2,2,0,0,0,0,10
 bareequalres,3,original,change,12,0,12,3,3,0,0,0,1,10

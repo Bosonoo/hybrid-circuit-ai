@@ -64,3 +64,7 @@ To inspect without sending any example to a service, use a previously completed 
 & $py -I -B leafwords.py $h onceballadlarge 1 --verify
 & $py -I -B leafwords_scores.py
 ```
+
+## Small controls, first seed
+
+The small circuit and small GRU had ten and eight strict repairs out of 192 primary forks. Seven and six were selective under the twin check. Across all 336 short held trials there were 17 and zero newly stale replies. Only the GRU passed the first-seed combined gate. The large writer and small circuit failed it. The number of opportunities and willingness to make a change differ across fits. [Checking after a long draft](DOUBTPAGE.md) is a separate question.

@@ -1,0 +1,10 @@
+actor,seed,mode,suite,decks,winners,trust,names,complete,fired,exact,source
+onceballadlarge,1,reference,earlier,14,14,24,24,14,192,180,101630a69d57c293e18b092c7eb0b17c501e177f345bb2e00053d599372f0deb
+onceballadlarge,1,reference,new,9,9,24,24,9,192,168,303aad6648d16595b59fbf58bcccb9508b34177463892fd938e18f29d1a08314
+onceballadlarge,1,reference,outside,8,8,24,22,7,192,150,5ab8dfbea0b8b1d54adda29510c688f63881915d58916c5a094cb97c14e66a58
+onceballadlarge,1,target,earlier,14,14,24,24,14,192,175,c9429a7b32912191979d87c959bdf71c82ddec241a99486e0a5afbaa5c4b05b6
+onceballadlarge,1,target,new,5,5,24,23,5,192,159,f638906587a2b0729d213ec280630d45fd411fcc17052e9ab12eb998c9c453cd
+onceballadlarge,1,target,outside,10,10,24,22,9,192,146,8dcb01a4db7fdd7278f092b604451fdd7c36e36a99d3507e1df030e72261465f
+onceballadlarge,1,rotate,earlier,2,5,24,15,2,192,101,bcf9c03a1b207164afdc407d21698b93f77004ee4ebc47360c10d2152201e172
+onceballadlarge,1,rotate,new,3,6,24,17,2,192,108,962ccde7a18cdd419af422046b45d817e18a87f10c8b92aa9c3e117986f09aa4
+onceballadlarge,1,rotate,outside,3,5,24,21,2,192,118,fadd3b688f620d53581b2dc3dec3b7a3aed366e07f8fae657ef45bc0936efc11

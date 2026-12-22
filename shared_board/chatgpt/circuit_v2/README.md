@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+[What made the author look back?](DOUBTPAGE.md) · [Simulated reading and typing](BOOKENDR.md) · [Conflicting sources](BOOKRACKR.md) · [Spelling and stopping](WORDLENS.md) · [When to continue](INKSTOP.md) · [Which word was requested?](ROLEGAP.md)
+
 [Choosing to reread](FLYLEAF.md) · [At the end of a long story](FORELEAF.md) · [What faded](ENDPAPER.md) · [When the opening is stale](FLYLEAFR.md) · [Finding Files by hand](FLYDESK.md)
 
 [Did the writer check the right draft?](PAGEMATE.md) · [When the hand succeeds](SIGHTLINE.md) · [Where a word ends](WORDEND.md) · [How the sentence continues](TURNPAGE.md) · [What was actually typed](PAGEBREAK.md)

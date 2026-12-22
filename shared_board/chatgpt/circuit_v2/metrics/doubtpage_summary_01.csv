@@ -1,0 +1,9 @@
+actor,seed,blocked,correct,hazard,inspect,measured_gain,measured_harm,n,proposed,sample,seen,strict,restored
+onceballadlarge,1,31,36,0,40,5,0,48,24,any,24,4,1
+onceballadlarge,1,15,15,0,18,0,0,22,11,high,11,0,1
+onceballadlarge,1,16,21,0,22,5,0,26,13,lower,13,4,1
+onceballadlarge,1,31,31,0,31,0,0,31,16,right,16,0,1
+onceballadlarge,1,0,5,0,9,5,0,17,8,wrong,8,4,1
+onceballadlarge,1,0,1,0,1,1,0,1,1,wrong_refusal,1,1,1
+onceballadlarge,1,0,4,0,8,4,0,16,7,wrong_word,7,3,1
+onceballadlarge,1,0,5,0,9,5,0,9,5,can_gain,5,4,1

@@ -1,4 +1,10 @@
 actor,seed,course,complete,restarted,covered,early,early_dominant,from_both,job_bad,job_initial,kept_name,kept_object,late,late_dominant,loss,loss_criterion,n,name_better,verified,source
 onceballadlarge,1,open,1,1,1,-4,0,7,33,1,5,3,3,1,-1,0,33,1,0,5de9ed395f076b8a42e54bbbabe2aee5933b4620ee19d082d75ec14d960f61e6
+onceballadlarge,1,early,1,1,1,-4,0,4,34,1,3,2,1,1,-3,0,34,1,0,8b7afb275d7fe10705d56b5345e36ba943d199ad032c71a4f8cb09246c12fa29
 barebriefbase,1,open,1,1,0,0,0,0,3,1,0,0,0,0,0,0,3,0,0,049d5991d6731a43497112241393c1746ff4a132b1266b7603d5f9541807ddf1
+barebriefbase,1,early,1,1,0,0,0,0,4,1,0,0,0,0,0,0,4,0,0,f5150ca5546eac374720b3d1acbee21b812ecdfff9816e5e70ee8a9ba329889f
 bareequalres,1,open,1,1,0,0,0,0,2,1,0,0,0,0,0,0,2,0,0,62815a16728513e9436ce1c16a0c26855a2c23810b2f664868a6254e4b627251
+bareequalres,1,early,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,6deee64bcd11215c5161907467aed974ec08deda3d9145a0bf13cf93ace80730
+onceballadlarge,2,open,1,1,1,11,1,12,29,1,7,4,-4,0,7,1,30,1,1,f21ea63d719a589c18bc010fb2a0480ac0b162854909affca7105469cbc750f5
+barebriefbase,2,open,1,1,0,2,1,1,2,1,1,0,0,0,2,0,2,1,0,e951e21b294006f7818ff62c33a393ba4fa579441a7aa2d4edf88dc499013dee
+bareequalres,2,open,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,a7a034463b47641aa33719906b992af8fba92159eb5d0763d86acabd57d3400b

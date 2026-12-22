@@ -1,0 +1,9 @@
+actor,seed,course,restart,alone,body,calibrated,delivered,eligible,first,folded,inspected,light,n,name_top,reader_on,slots,source,spelling,stopped,strongest,unaided,viewport,what,wrong_name
+onceballadlarge,1,open,1,29,41,41,31,41,29,41,24,48,48,28,20,41,own,28,41,28,31,41,name,0
+onceballadlarge,1,open,1,0,40,39,0,48,48,39,47,48,48,41,48,39,own,0,39,0,11,39,object,35
+onceballadlarge,1,open,1,0,35,34,0,48,48,34,1,48,48,41,46,34,own,0,34,0,0,34,job,29
+onceballadlarge,1,open,1,16,41,41,22,41,33,41,13,48,48,32,48,41,own,32,41,32,18,41,line,0
+onceballadlarge,1,open,1,29,0,0,31,41,28,0,24,48,48,0,0,0,request,0,0,0,31,0,name,0
+onceballadlarge,1,open,1,0,48,48,0,48,48,48,47,48,48,0,48,48,request,0,48,0,11,48,object,35
+onceballadlarge,1,open,1,0,48,48,0,48,48,48,1,48,48,0,36,48,request,0,48,0,0,48,job,29
+onceballadlarge,1,open,1,16,0,0,22,41,28,0,13,48,48,0,48,0,request,0,0,0,18,0,line,0

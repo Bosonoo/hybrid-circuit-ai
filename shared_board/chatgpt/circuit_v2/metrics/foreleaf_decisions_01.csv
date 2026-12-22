@@ -1,2 +1,5 @@
 actor,seed,course,restart,benefit10,choices,disagreed,exact,hurt,long_drafts,matched,net_item,net_job,new_sentences,passed,possible,selective,strict,swapped_loss,used,data,cleared
 onceballadlarge,1,open,1,-14,37,0,53,3,33,288,-11,0,2,0,10,2,3,3,7,253b50bc1002c062445bd58dda02e7ee94728737a6add9a5d862e9f13c35694d,0
+barebriefbase,1,open,1,-18,18,0,11,0,3,288,0,0,0,0,0,0,0,0,0,97a0c1a126cad7963fd6ef100e61b2908f4dad385774c5638b8943719535be02,0
+bareequalres,1,open,1,-50,60,0,2,0,2,288,0,0,0,0,1,1,1,0,1,75d2ac996650623e5e619c3a577f3652f15fbba5151ca4d0afc70580c78ca3ba,0
+onceballadlarge,1,early,0,32,38,0,50,3,34,288,-12,0,6,0,16,4,9,1,10,c9320b42d950d48ebed08746184daf8b5525293e9a6039b15600bf8eb405e938,0

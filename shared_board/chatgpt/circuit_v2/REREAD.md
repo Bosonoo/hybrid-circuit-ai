@@ -56,6 +56,8 @@ In [CONSULTR](CONSULT.md), the same original note remains on disk. On one branch
 | 52M circuit | 2 | Earlier | 4 | 2 | 2 | 2 | 0 | 22 | 0 |
 | 52M circuit | 2 | Fresh | 24 | 12 | 7 | 6 | 4 | 24 | 0 |
 | 52M circuit | 3 | Initial | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
+| 52M circuit | 3 | Earlier | 0 | 0 | 0 | 0 | 0 | 20 | 0 |
+| 52M circuit | 3 | Fresh | 9 | 5 | 0 | 2 | 2 | 23 | 0 |
 | Small GRU | 1 | Initial | 4 | 0 | 0 | 3 | 0 | 6 | 0 |
 | Small GRU | 1 | Earlier | 4 | 3 | 1 | 3 | 0 | 7 | 0 |
 | Small GRU | 1 | Fresh | 20 | 3 | 0 | 5 | 0 | 14 | 0 |
@@ -84,7 +86,7 @@ Original writer, 24 requested openings per seed.
 | Writer | Started | File effect | All three | Joint | Strict | Confident error in strict | Shuffled strict |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Small circuit | 17 / 7 / 21 | 7 / 0 / 11 | 3 / 0 / 4 | 3 / 0 / 3 | 3 / 0 / 3 | 0 / 0 / 1 | 0 / 0 / 0 |
-| 52M circuit | 20 / 9 / 18 | 14 / 1 / 7 | 13 / 1 / 5 | 12 / 1 / 4 | 12 / 1 / 4 | 2 / 0 / 2 | 0 / 0 / — |
+| 52M circuit | 20 / 9 / 18 | 14 / 1 / 7 | 13 / 1 / 5 | 12 / 1 / 4 | 12 / 1 / 4 | 2 / 0 / 2 | 0 / 0 / 0 |
 | Small GRU | 15 / 15 / 22 | 5 / 3 / 19 | 1 / 1 / 19 | 1 / 1 / 19 | 1 / 1 / 19 | 0 / 0 / 5 | 0 / 0 / 0 |
 
 The original menu is calculated from the recent and input activity before the spelling output. [TELLTALE](TELLTALE.md) asks what actually changes the choice. A useful check after an interruption can arise from a learned response to the meaning of the interruption. It is insufficient to attribute that choice to uncertainty about the next word.

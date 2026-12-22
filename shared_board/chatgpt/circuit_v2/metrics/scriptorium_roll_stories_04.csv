@@ -641,3 +641,11 @@ bareequalres,2,early,graph,swap,8,1,11,15,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,
 bareequalres,2,early,graph,swap,9,1,766,1331,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,ac97c5ed2b651690891a7282742f3cf37312f4c2b1564b46d55908ad0eafe854,0,1,0,0
 bareequalres,2,early,graph,swap,10,1,26,43,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,a8328e72478ea02a5cd898eb669d33a2b4fcac0d001cf0f73f7005c5030c034a,0,0,0,0
 bareequalres,2,early,graph,swap,11,1,20,24,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,cdbf18adf2bc81fd5912e3cc15fe930cd23192d0ec719531e1cf6bead3bfff8e,0,0,0,0
+barebriefbase,3,prior,graph,carry,0,0,2,4,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,09430d464f2413e7dda79090b52facc5b672f68ae0dca60950388352133adc6a,0,1,0,0
+barebriefbase,3,prior,graph,carry,1,0,10,16,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,ca0229ff387c737ebc7812c426a729e775dee0e5f5a34865ae2de3a2497fde29,0,1,0,0
+barebriefbase,3,prior,graph,carry,2,0,9,14,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,5a93c85fe86e583b3e10445050b50730dc32ac22f9977154c7e4ee9bce7c81e6,1,0,0,0
+barebriefbase,3,prior,graph,carry,3,0,13,20,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,6cec63f2a99a13446b7b05babc6b393e7138e7d2b0a7c91505e0c051d3e217e0,0,0,0,0
+barebriefbase,3,prior,graph,carry,4,0,10,15,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,323f3413240a87e78ea67f09b34305bbb54c81231466ef2b4f135da942461dee,0,0,0,0
+barebriefbase,3,prior,graph,carry,5,0,10,16,1,1,1,0,0,0,0,1,0,1,0,1,1,0,0,1,0,0,1,1,0,0,d665fa1e1e06aa722835bb104fb26488153d0c5ef12612b643c0f64fa5c7116b,0,0,1,0
+barebriefbase,3,prior,graph,carry,6,0,10,17,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,e6ac089d5e79cababb94d803df943f490e6f76e20cb04406e89b67a9077379cf,0,0,0,0
+barebriefbase,3,prior,graph,carry,7,0,13,18,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,adc5d215758dc7fb6b28a27cc7c532f1b570955b2580a4dff7b6169d0abaca1e,0,0,0,0

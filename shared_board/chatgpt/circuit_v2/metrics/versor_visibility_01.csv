@@ -1,0 +1,17 @@
+actor,seed,course,restart,eligible,kind,light,n,name_top,reader_on,source,spelling,stopped,strongest,what
+onceballadlarge,1,open,1,41,real,48,48,35,48,own,35,41,35,name
+onceballadlarge,1,open,1,48,real,48,48,1,48,own,17,39,20,object
+onceballadlarge,1,open,1,48,real,48,48,0,48,own,12,34,12,job
+onceballadlarge,1,open,1,41,real,48,48,33,48,own,32,41,33,line
+onceballadlarge,1,open,1,41,real,48,48,0,48,request,0,0,0,name
+onceballadlarge,1,open,1,48,real,48,48,0,48,request,24,48,24,object
+onceballadlarge,1,open,1,48,real,48,48,0,48,request,10,48,16,job
+onceballadlarge,1,open,1,41,real,48,48,0,48,request,0,0,0,line
+onceballadlarge,1,open,1,41,swapped,48,48,7,48,own,0,41,7,name
+onceballadlarge,1,open,1,48,swapped,48,48,0,48,own,1,39,3,object
+onceballadlarge,1,open,1,48,swapped,48,48,1,48,own,0,34,1,job
+onceballadlarge,1,open,1,41,swapped,48,48,5,48,own,0,41,5,line
+onceballadlarge,1,open,1,41,swapped,48,48,0,48,request,0,0,0,name
+onceballadlarge,1,open,1,48,swapped,48,48,0,48,request,0,48,8,object
+onceballadlarge,1,open,1,48,swapped,48,48,0,48,request,0,48,12,job
+onceballadlarge,1,open,1,41,swapped,48,48,0,48,request,0,0,0,line

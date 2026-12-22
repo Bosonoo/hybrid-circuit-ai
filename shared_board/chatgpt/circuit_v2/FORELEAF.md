@@ -49,3 +49,7 @@ The 48 prompts are paired draws on 24 requests. These data cannot establish reli
 & $py -I -B foreleaf_read.py $h onceballadlarge 1 open
 & $py -I -B foreleaf_read.py $h onceballadlarge 1 open --verify
 ```
+
+## First small controls on the open course
+
+After restart, the small circuit gave 10/48 names, one continuation, and no correct job or object replies. It recovered no answer. The small GRU gave two names including one strict repair, no continuation, job or object. The large writer's three strict repairs and both of these controls missed the full gate. Only three small circuit drafts and two small GRU drafts reached the length test. A difference at the end could reflect what happened in producing the story itself.

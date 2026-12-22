@@ -42,3 +42,16 @@ A local guard stopped the large early seed 1 at 82 C after 402 seconds during si
 & $py -I -B -u endpaper_cool.py $h onceballadlarge 1 early --attempt 2
 & $py -I -B -u endpaper_cool.py $h onceballadlarge 1 early --restart
 ```
+
+## The last panel recovered • 22 December
+
+[Replaying](endpaper_cool.py) the first early 52M seed from the missing panel preserved the other three. The final and earlier checks in a new process matched. All occupation answers below are zero. The groups are different drafts and cannot be paired by membership.
+
+|First 52M writer|Long transfer drafts with chosen names|Detail|32 pieces|256|1,024|End or 4,096|
+|---|---:|---|---:|---:|---:|---:|
+|Open|33|Name|30|23|16|23|
+|Open|33|Item|8|12|8|9|
+|Early|34|Name|29|21|16|21|
+|Early|34|Item|6|10|7|9|
+
+Neither showed the predicted net item loss of three or more. Position in a draft changes the answers in both directions. Among seven open drafts that answered both correctly at 32 pieces, five kept the name and three kept the item. On the four such early examples these counts were three and two. The short occupation deficit needs explanation before testing decline. The small seed-one open and early circuits had only three and four eligible drafts, the open small recurrent control two. They miss the coverage requirement of twelve.

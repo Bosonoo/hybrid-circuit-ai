@@ -1,0 +1,5 @@
+actor,seed,added,address,before,control,eligible,failures,loss_lines,mode,negative,positive,present,stop,stop_loss,restored,result
+onceballadlarge,1,84,1,83,1,61,92,-1,test,0,144,144,30,-1,1,debd9efd22662e6667a207c5d5673aaf21d7371494bb54819cbd2ac6aabe1799
+onceballadlarge,1,77,1,76,1,68,90,-1,extra,0,144,144,31,-1,1,debd9efd22662e6667a207c5d5673aaf21d7371494bb54819cbd2ac6aabe1799
+onceballadlarge,1,51,1,50,1,95,55,22,earlier,0,137,137,5,0,1,debd9efd22662e6667a207c5d5673aaf21d7371494bb54819cbd2ac6aabe1799
+onceballadlarge,1,61,1,60,1,79,64,22,new,0,137,137,5,0,1,debd9efd22662e6667a207c5d5673aaf21d7371494bb54819cbd2ac6aabe1799

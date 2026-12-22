@@ -35,3 +35,7 @@ After the prior FLYLEAF restart with identical single-thread settings. Substitut
 ## Wording preflight
 
 The ordered contact got both sides right on 14 of 72 new wording pairs and **zero of 72** equal-word pairs. For the equal-word challenge, genuine changes were recognised 12 times and discussion 59 times, which never coincided on both halves of one pair. On new wording the sorted control got 17, counts alone 8, shuffled target 4. On equal words those controls got 0, 0 and 3. The short intervening remark retained the 14 and zero. These measurements concern only the added current. They fail its wording gate. Check any observed rescue of a particular draft against this limitation.
+
+## First 52M open writer
+
+The attempted protection against outdated drafts preserved all ten strict repairs in the 336 short held trials. It reduced the 17 newly stale responses after genuine changes to 11, missing the requirement of zero. The paired intervention on the contact cost six when exchanged. Wording and safety both failed. This run was replayed independently.

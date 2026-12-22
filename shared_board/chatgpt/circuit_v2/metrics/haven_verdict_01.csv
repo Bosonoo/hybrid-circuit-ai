@@ -15,3 +15,11 @@ seed,arm,block,policy,exact,gain,over_shuffled,from_always,lost_checks,early_ext
 1,barebriefbase,1,always,3,3,2,0,4,0,3,-2,0,9,0,0,0,16,0,0,0
 1,barebriefbase,1,learned,3,3,2,0,0,0,0,-2,0,3,1,0,0,16,0,0,0
 1,barebriefbase,1,shuffled,1,1,0,2,2,0,-3,-2,0,5,1,0,0,16,0,0,0
+1,bareequalres,0,ordinary,0,0,-4,10,0,0,0,0,0,3,2,2,0,16,0,0,0
+1,bareequalres,0,always,10,10,6,0,11,0,12,-4,0,17,0,2,0,16,0,0,0
+1,bareequalres,0,learned,10,10,6,0,1,0,5,0,0,4,1,2,0,16,0,0,0
+1,bareequalres,0,shuffled,4,4,0,6,4,0,0,-2,0,6,1,2,0,16,0,0,0
+1,bareequalres,1,ordinary,0,0,-3,8,0,0,0,0,0,2,2,4,0,16,0,0,0
+1,bareequalres,1,always,8,8,5,0,10,0,10,-3,0,12,0,4,0,16,0,0,0
+1,bareequalres,1,learned,8,8,5,0,0,0,4,0,1,4,2,4,0,16,0,1,0
+1,bareequalres,1,shuffled,3,3,0,5,0,0,5,0,1,5,2,4,0,16,0,0,0

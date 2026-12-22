@@ -1,0 +1,15 @@
+actor,seed,reader,panel,before,donor,passed,gain
+onceballadlarge,1,local,regular,768,768,1,0
+onceballadlarge,1,local,wording,748,736,1,44
+onceballadlarge,1,local,frame,704,660,0,31
+onceballadlarge,1,local,both,680,622,1,26
+onceballadlarge,1,local,length,201,182,0,0
+onceballadlarge,1,local,brief,768,766,0,0
+onceballadlarge,1,local,blind,535,452,0,6
+barebriefbase,1,local,regular,759,752,1,-3
+barebriefbase,1,local,wording,750,734,1,25
+barebriefbase,1,local,frame,658,630,0,19
+barebriefbase,1,local,both,652,618,0,25
+barebriefbase,1,local,length,195,174,0,0
+barebriefbase,1,local,brief,759,748,1,-4
+barebriefbase,1,local,blind,522,436,0,8

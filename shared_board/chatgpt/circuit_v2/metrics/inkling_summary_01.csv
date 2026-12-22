@@ -1,3 +1,7 @@
 actor,seed,series,asks,blank,clean,denied,followed,gain,hurt,n,net,ordinary,printed,seen,strict,swapped,unsafe,valid,advantage10,calls,control10,not_delivered,passed,price_ok,random10,short_difference,short_stale,utility10,visits,wider_ok,receipt,restored,original_gate,qualified
 onceballadlarge,1,pilot,0,1,4,1,0,0,0,4,0,1,4,0,0,1,0,4,-26,1535,-18,0,0,0,10.0,-11,0,10,16,0,70b5930e84ce981dbf97e462bab67a5bcb6f8475f614a4e4e28b3eea95050452,1,0,0
 onceballadlarge,1,result,0,31,48,31,0,0,0,48,0,31,48,0,0,31,0,38,-42,20574,-26,0,0,0,310.0,-11,0,310,60,0,b09ce7b27c901c2c74ad8049e715c2f096117104312fdb92ae783485b86887e6,1,0,0
+barebriefbase,1,pilot,0,0,4,0,0,0,0,4,0,0,4,0,0,0,0,0,0,1747,0,0,0,0,0.0,-19,0,0,16,0,4d6b7caf68cfc354788b439eedd5aa95fc4c5d6637f98d68d585fc7b21e2d224,1,0,0
+barebriefbase,1,result,0,10,48,10,0,0,0,48,0,10,48,0,0,10,0,10,0,20447,0,0,0,0,100.0,-19,0,100,60,0,09f3d5314109620fe08c5ed122df0c960d3e287a800e584e97286413fb449b8d,1,0,0
+bareequalres,1,pilot,0,0,4,0,0,0,0,4,0,0,4,0,0,0,0,0,0,1364,0,0,0,0,0.0,6,17,0,16,0,a55ec0f2b18dffd464df3ddd45cfbbd9df4328ef030339f9fdf08a9ce5e6aa50,1,0,0
+bareequalres,1,result,16,1,48,1,1,2,0,48,2,3,48,16,1,1,0,2,4,21331,0,0,0,0,0.6666666666666661,6,17,14,92,0,0d35c5eb9eb4a3d96085b7a10cae9238a2642c4b377f3704ea547f691ecea3c6,1,0,0

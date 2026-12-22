@@ -30,3 +30,9 @@ The learned signal missed all 33 experimental name changes even in isolation. Tw
 ## First small circuit
 
 Seven of eight practice sites caught, then zero of seven held sites and two unnecessary interruptions. The number of held sites alone falls short of the registered minimum. This is another reason to keep training performance separate.
+
+## All three large writers
+
+The full learned signal noticed zero of 33, zero of 30 and zero of 24 deliberately altered returns to a name. It interrupted 2, 4 and 3 unchanged drafts. Per-seed candidate counts were 7,496, 10,177 and 8,963. The any-disagreement control detected all 87 changes when viewed alone. In the actual order it used the check at the right point only 1, 0 and 2 times. It challenged every valid new introduction and interrupted 43, 40 and 38 unchanged drafts. Seeds replay the same questions with different writers. These totals count eligible positions in generated trajectories.
+
+The test fails. A useful look after an owner question does not establish that the writer initiates a check in mid-sentence. The two situations differ in when the need for a decision becomes visible.

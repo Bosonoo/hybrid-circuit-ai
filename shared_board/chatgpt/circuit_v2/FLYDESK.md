@@ -38,3 +38,7 @@ The writer also opened Files on 16 acknowledgment requests. Only one of those ac
 ## First small circuit
 
 The original reached seven continuations versus zero denied on 24 starts. Four had the strict page effect. Six pairs had distinct valid names. The low opening count of 14, four successful acknowledgments and no complete sets all fell short. Keep the replay column in [the results](metrics/flydesk_summary_01.csv) with each score.
+
+## All three large fits
+
+[Public replay](LOOKVALUE.md) verifies that the outcomes with access forced or denied reproduce the alternatives actually chosen. On immediate continuations the seed 2 writer obtained 20/24 and seed 3 obtained 16/24 without attempting Files. Forcing a visit dropped these scores to 17 and 15. Compared to exchanging the assignment within pairs of drafts, the immediate decisions bought a single extra success on seed 1, none on the two others. The seven strict uses on seed 1 matter for page content. They do not establish reliable choice of when to look. The no-inspection result is specific to the immediate follow-up. The seed 3 writer checked twice when asked the name after an interruption and recovered one answer.

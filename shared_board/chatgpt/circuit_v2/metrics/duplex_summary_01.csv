@@ -1,0 +1,4 @@
+actor,seed,reader,restarted,passed,qualified,regular,wording,frame,both,length,brief
+onceballadlarge,1,local,1,0,0,64,9,4,0,0,64
+barebriefbase,1,local,1,0,0,64,27,14,4,0,64
+barebriefbase,1,gru,1,0,0,64,28,0,0,0,64

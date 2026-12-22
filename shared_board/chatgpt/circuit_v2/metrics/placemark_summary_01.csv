@@ -21,3 +21,14 @@ barebriefbase,1,never,0,1,0,0,60,0,8,0,6,0,0,0,5,222
 barebriefbase,1,peer,0,1,0,0,65,145,8,18,21,3,6,0,0,222
 barebriefbase,1,reverse,0,1,0,0,62,148,8,18,21,3,6,0,3,222
 barebriefbase,1,shuffle,0,1,0,0,60,150,8,18,21,3,6,0,5,222
+bareequalres,1,agree,0,1,1,0,-43,63,4,2,2,0,0,1,36,36
+bareequalres,1,always,0,1,0,0,-152,192,4,4,4,0,0,0,145,36
+bareequalres,1,blank_trace,0,1,0,0,0,0,4,0,0,0,0,0,-7,36
+bareequalres,1,cue,0,1,0,0,-8,8,4,0,0,0,0,0,1,36
+bareequalres,1,early,0,1,0,0,-44,44,4,0,0,0,0,0,37,36
+bareequalres,1,fixed,0,1,1,0,-106,146,4,4,4,0,0,0,99,36
+bareequalres,1,full,1,1,0,12,-7,7,4,0,0,0,0,0,0,36
+bareequalres,1,never,0,1,0,0,0,0,4,0,0,0,0,0,-7,36
+bareequalres,1,peer,0,1,0,0,-11,11,4,0,0,0,0,1,4,36
+bareequalres,1,reverse,0,1,0,0,-5,5,4,0,0,0,0,0,-2,36
+bareequalres,1,shuffle,0,1,0,0,-23,23,4,0,0,0,0,0,16,36

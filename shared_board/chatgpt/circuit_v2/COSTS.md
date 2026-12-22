@@ -504,3 +504,11 @@ Provider statement ending 23 December UTC at the time of the query included 14 b
 ### 22 December, 08:17:29 UTC
 
 The provider returned 14 statement groups through the current check, covering all eleven closed V2 rentals. Their 44 detailed entries, 43 nonzero, total USD 26.033. The USD 1.077 provision still leaves USD 27.110 accounted against the existing USD 200 limit. No active rentals and no remaining V2 machine. The two unrelated exited resources remain untouched. No rental, storage or transfer was added by the latest local story, reading, interruption or feedback trials.
+
+### 22 December, 09:41:26 UTC
+
+Reconciled all eleven closed V2 contracts in the fourteen available statement groups. USD 26.033 in direct charges across 44 itemised entries, 43 nonzero. USD 1.077 provision. USD 27.110 accounted against USD 200. No running rentals or remaining V2 machines. The two unrelated exited resources remain untouched. The additional writing, rereading and word-selection studies use the existing local installation. No additional paid work.
+
+### 22 December, 10:32:59 UTC
+
+All 14 statement groups returned without pagination. The 11 signed rental records are closed. The 44 line items, 43 nonzero, still total USD 26.033. Allowing USD 1.077 for uncertainty leaves USD 27.110 accounted against the USD 200 limit. No active rentals. No V2 resources remain with the provider. The two unrelated exited entries remain untouched. All additional trials reported here ran locally.

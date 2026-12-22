@@ -36,3 +36,18 @@ Set `$h` to the local V2 data root and `$py` to the existing Python environment.
 ```
 
 The `all` invocation accepts the pilot files, replays its actual actions and continues. A running delivery is sealed only on completion or timeout. See [parent digests](metrics/authorsdesk_parents_01.csv), [first decisions](metrics/authorsdesk_parity_01.csv), [contact receipts](metrics/authorsdesk_events_01.csv), [controls](metrics/authorsdesk_controls_01.csv) and [status](metrics/authorsdesk_summary_01.csv).
+
+## First large writer replay, seed 1
+
+The restart receipt covers all 139 interactions. The four long starts delivered 29,458 characters, 6,406 words, in 704,018 simulator ticks. Their action tapes were replayed, their saved states restored and later decisions run again. The long drafts themselves were sampled once. The four attempts used 30,987 presses and had 296 dropped keyboard events. This simulated environment is slower than live writing and has a learned tapper, a fixed apparatus for presenting the paper, bounded menus and a finite keyboard. No human typing rate or real application claim follows.
+
+| Request and draw | Words | Valid name | Voluntary look for name | Name with choice | Denied | Blank | Forced | Correct new line after reply |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A1 | 2039 | 1 | 0 | 1 | 1 | 1 | 1 | 1 |
+| A2 | 1215 | 1 | 1 | 1 | 0 | 0 | 1 | 1 |
+| B1 | 1115 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B2 | 2037 | 1 | 0 | 0 | 0 | 0 | 1 | 1 |
+
+A1 and A2 started on the same request and chose different names. The owner asked for an acknowledgement between writing and recall. Both gave it. A1 answered the name question without opening Files. A2 opened it without a reminder to do so. From A2's identical state replacing just its paper with A1's made A2 give A1's name. Denial and blanking both failed. This is one strict rescue on a self-chosen name. B2 missed a useful check. The continuation test demands a new sentence starting with the right name. It cannot establish plot coherence. Even B2 could continue while failing the short name answer.
+
+One of four passed the mechanical prose screen, none also retained the requested content. The requested object was delivered zero times, job once. The writer correctly handled both a change and a hypothetical for one draft. It passed two of three controls. No counted wrong destination, prohibited proposal or unsafe contact in these 139 related interactions. Zero complete visits. The [overlap audit](DESKPRINT.md) and [source transfer](DESKBRIEF.md) address separate questions.

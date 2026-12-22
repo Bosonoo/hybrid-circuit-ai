@@ -26,3 +26,7 @@ Use the local graphics environment, the signed early SCRIPTORIUM checkpoints, th
 ```
 
 Repeat with `barebriefbase` and `bareequalres` and seeds 1, 2 and 3. All share the same task and sampler. The controls are smaller than the large writer. Only a completed restart counts as verified. The table field `seconds` in the panel report covers the two changed conditions together, recorded once and repeated on their comparison rows. The baseline timing is in the parent records. No intervention results are claimed at registration.
+
+## First large writer replay
+
+On 48 matched development starts the unchanged writer cleared the mechanical prose screen on 4, the opposing current on 12 and scrambled feedback on 5. Long natural stops fell from 30 to 27 and late names fell by two. Follow-up names rose from 27 to 30, objects fell from 12 to 11, jobs stayed at zero. All three variants had zero complete stories. The prose criterion is a measured property of the output including repetition and placement. There is no human quality judgement. The first seed met the narrower rule. Retain the less favourable changes and wait for all three writers before adopting this.

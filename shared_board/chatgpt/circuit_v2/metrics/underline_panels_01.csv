@@ -1,0 +1,13 @@
+actor,seed,reader,checked,gate,panel,arm,both,one,opposite,owner_item,owner_job,owner_name,page_item,page_job,page_name,side,ties,words
+onceballadlarge,1,local,1,0,roles,frozen,2,14,62,75,66,123,85,49,122,696,9,520
+onceballadlarge,1,local,1,0,roles,guided,9,20,1,71,74,79,93,73,85,767,0,475
+onceballadlarge,1,local,1,0,roles,shuffled,0,0,24,45,80,86,51,12,42,634,1,316
+onceballadlarge,1,local,1,0,roles,spell,6,15,2,72,75,72,83,68,67,766,0,437
+onceballadlarge,1,local,1,0,style,frozen,0,1,39,57,56,117,35,33,114,689,18,412
+onceballadlarge,1,local,1,0,style,guided,2,5,8,62,72,81,32,62,110,760,1,419
+onceballadlarge,1,local,1,0,style,shuffled,0,0,29,37,56,39,8,5,49,586,2,194
+onceballadlarge,1,local,1,0,style,spell,1,2,4,63,79,80,26,46,108,763,0,402
+onceballadlarge,1,local,1,0,regular,frozen,64,128,0,128,128,128,128,128,128,768,0,768
+onceballadlarge,1,local,1,0,regular,guided,64,128,0,128,128,128,128,128,128,768,0,768
+onceballadlarge,1,local,1,0,regular,shuffled,59,121,0,128,126,126,128,125,128,768,0,761
+onceballadlarge,1,local,1,0,regular,spell,64,128,0,128,128,128,128,128,128,768,0,768

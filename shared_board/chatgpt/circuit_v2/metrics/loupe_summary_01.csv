@@ -1,0 +1,13 @@
+actor,seed,reader,replay,panel,arm,n,side,peak,missed_first,missed_late,recovered,tie,top_three,nontarget,other,opposite
+onceballadlarge,1,local,1,roles,frozen,768,696,528,240,8,0,0,682,86,81,67
+onceballadlarge,1,local,1,roles,guided,768,767,482,286,7,0,0,690,70,214,2
+onceballadlarge,1,local,1,roles,shuffled,768,634,420,348,104,0,0,586,30,173,58
+onceballadlarge,1,local,1,roles,spell,768,766,446,322,9,0,0,682,96,223,3
+onceballadlarge,1,local,1,style,frozen,768,689,426,342,14,0,0,580,192,93,42
+onceballadlarge,1,local,1,style,guided,768,760,426,342,7,0,0,602,136,194,12
+onceballadlarge,1,local,1,style,shuffled,768,586,266,502,72,0,0,495,143,216,68
+onceballadlarge,1,local,1,style,spell,768,763,415,353,13,0,0,581,160,186,6
+onceballadlarge,1,local,1,regular,frozen,768,768,768,0,0,0,0,768,0,0,0
+onceballadlarge,1,local,1,regular,guided,768,768,768,0,0,0,0,768,0,0,0
+onceballadlarge,1,local,1,regular,shuffled,768,768,766,2,5,0,0,768,0,2,0
+onceballadlarge,1,local,1,regular,spell,768,768,768,0,0,0,0,768,0,0,0

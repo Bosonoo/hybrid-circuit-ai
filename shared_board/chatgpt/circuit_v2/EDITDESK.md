@@ -32,3 +32,7 @@ Also use seeds 2 and 3 and the corresponding `barebriefbase` and `bareequalres` 
 ## Initial 52M result
 
 The first large writer had a distinct proposed replacement on 19 of 24 starts. It got OK right on 12 discussion and 15 correction branches, with both ready on eight. On the discussion branch it checked six times and delivered six qualifying names compared with two without the paper. Actual changes produced four checks and five qualifying names compared with seven without reading. Three additional uses of the stale name included two losses of a previously correct answer. Both names were right on just two paired starts with ordinary access, two denied and one forced. The discussion side completed four histories and the change side two. No pair completed both. Two strict paper uses cannot compensate for failures to respect a real change. No wrong destination or prohibited press was recorded. This first table awaited the independent restart.
+
+## First completed comparison
+
+The independent replays completed. On the same 24 starts, with a discussion branch and a change branch, large, small circuit and small GRU respectively produced 4, 2, 0 full discussion histories and 2, 0, 0 change histories. **All three got zero pairs through both histories.** Strict paper effects were 2, 1, 0. All three had zero recorded permission attempts, stuck controls and wrong destinations in the ordinary histories. These are seed 1 results. [Summary](metrics/editdesk_summary_01.csv).

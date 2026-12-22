@@ -1,2 +1,8 @@
 actor,seed,course,restart,chosen,equal,extra,item_gain,job_gain,min_net,paid_loss,paired,passed,strict_lost,file
 onceballadlarge,1,open,1,15,192,6,13,7,0,-5,6,0,0,e710547e17252a82c80fd8970488ec1b7011d9fd765170e038c84841df0b784e
+barebriefbase,1,open,1,11,192,6,11,1,0,0,6,0,0,a40c9e04ef3b06903f9787b91e5a0e4b754efea2dd48e43988a4bb057728b6c8
+bareequalres,1,open,1,2,192,15,2,0,0,0,15,0,1,27f58f10cf1a10ab01e513bbe7c6b68d9a2a7328285f839da9e82a2790d56ffd
+onceballadlarge,1,early,1,17,192,5,9,9,-2,-2,5,0,1,cc0b159bd363d0a53fb464185350f8117fe98544bc0e2fbc28e651ebacb4b8a0
+barebriefbase,1,early,1,4,192,6,5,1,0,0,6,0,0,2c05a269ca4b78a3778281faed0e6fa73772cc5c5b7219b29e59cafb0998e25a
+bareequalres,1,early,1,0,192,14,0,1,0,0,14,0,0,c9ef092d0edf93c4f76b7b03ad766e3398dbbb85305efd05b040fcaa26460655
+onceballadlarge,2,open,1,12,192,11,19,8,2,-6,11,0,1,1211feeab9cd354e2ef8b1026dc839da67ec6f8315858686b28491cd4a59c43e

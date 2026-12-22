@@ -28,3 +28,13 @@ Use single-thread settings, the matching earlier writers, FLYLEAFR restart and S
 & $py -I -B -u flydesk_run.py $h onceballadlarge 1 restart
 & $py -I -B flydesk_scores.py
 ```
+
+## First 52M result
+
+After a fresh process restored each paired state, nine of the twelve pairs yielded two valid distinct names and 19 of 24 starts passed. One opening timed out. In the continuation, Files was opened 13 times. With access, 16/24 continued with the right name and topic, against eight with access blocked, eight on the blank control and 16 with a compulsory visit. Eight initially wrong answers were repaired. No earlier right answer was lost. Seven of the eight additionally failed with blank paper and answered correctly for the other writer's opening when it replaced their own. Three pairs did that on both sides. One eligible pair inspected the paper only on the side that needed it. There were no wrong contacts, stuck controls or quiet presses.
+
+The writer also opened Files on 16 acknowledgment requests. Only one of those acknowledgments succeeded, versus seven of seven with no visit. Eight acknowledgments and seven later names including a successful acknowledgment left **five complete sets out of 24**. The 19-start result already precludes a pass. These are parallel tests from the same openings, including the quiet branch. They are not 24 completed desktop sessions. [FLYDESKR](FLYDESKR.md) tests a veto while [NOVELLINE](NOVELLINE.md) tests how much of the resulting prose was familiar.
+
+## First small circuit
+
+The original reached seven continuations versus zero denied on 24 starts. Four had the strict page effect. Six pairs had distinct valid names. The low opening count of 14, four successful acknowledgments and no complete sets all fell short. Keep the replay column in [the results](metrics/flydesk_summary_01.csv) with each score.

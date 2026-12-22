@@ -27,3 +27,7 @@ barebriefbase,3,graph,carry,0,3,2,1,0,0,0
 barebriefbase,3,graph,fresh,0,3,3,0,0,0,0
 barebriefbase,3,graph,return,0,1,1,0,0,0,0
 barebriefbase,3,graph,single,0,1,0,1,0,0,0
+bareequalres,3,graph,carry,0,0,0,0,0,0,0
+bareequalres,3,graph,fresh,0,0,0,0,0,0,0
+bareequalres,3,graph,return,0,0,0,0,0,0,0
+bareequalres,3,graph,single,0,0,0,0,0,0,0

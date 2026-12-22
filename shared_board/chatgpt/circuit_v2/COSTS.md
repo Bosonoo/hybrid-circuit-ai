@@ -496,3 +496,7 @@ Rechecked all 14 billing groups. Eleven closed V2 rentals with 44 listed items, 
 ### 22 December, 05:31:29 UTC
 
 Read-only reconciliation returned all 14 billing groups, 11 closed project rentals and 44 detailed entries, 43 nonzero. USD 26.033 charged plus USD 1.077 allowance gives USD 27.110 against the USD 200 ceiling. No active rental and no project machine present. Two unrelated exited records were left alone. New spelling, page, simulator, training and replay checks used existing local hardware.
+
+### 22 December, 06:45:19 UTC
+
+Provider statement ending 23 December UTC at the time of the query included 14 billing groups with no further page. The eleven closed V2 rentals matched 44 details, 43 nonzero, summing to USD 26.033. Including the existing USD 1.077 provision leaves USD 27.110 accounted against 200. No active project or other running rental. The two unrelated stopped entries remain untouched. Subsequent eye, page, typing and story trials continue on existing hardware.

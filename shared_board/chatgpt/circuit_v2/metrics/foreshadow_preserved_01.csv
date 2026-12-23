@@ -1,0 +1,17 @@
+seed,arm,task,n,before,now,repairs,spoils,meets
+1,original,remember,24,23,23,0,0,1
+1,original,change,24,21,21,0,0,1
+1,original,talk,24,0,0,0,0,0
+1,original,stop,24,0,0,0,0,1
+1,persist,remember,24,23,24,1,0,1
+1,persist,change,24,21,17,2,6,0
+1,persist,talk,24,0,7,7,0,0
+1,persist,stop,24,0,24,24,0,1
+1,forecast,remember,24,23,24,1,0,1
+1,forecast,change,24,21,14,2,9,0
+1,forecast,talk,24,0,6,6,0,0
+1,forecast,stop,24,0,24,24,0,1
+1,renew,remember,24,23,24,1,0,1
+1,renew,change,24,21,14,3,10,0
+1,renew,talk,24,0,7,7,0,0
+1,renew,stop,24,0,24,24,0,1

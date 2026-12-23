@@ -57,3 +57,7 @@ Earlier tasks regressed too. On active three-turn trials the reader fell from 1,
 ## Second seed
 
 The same order of treatments got 91/90/55/196 complete groups of 576. The recurrent control improved from last place to first. It completed 332/384 opening turns with unfamiliar accounts and familiar revision frames. The persistent circuit got 44, with all three role predictions right in 172. This separates a wrong action on the first turn from missing content. Every second fit failed both prior-skill tests. Results remain preliminary until the third independent training and replay.
+
+## Three seeds complete
+
+Out of 576 groups each, retaining a proposal got **97/91/126**, recomputing got 97/90/89, sorting the contacts got 70/55/66 and the small recurrent control got 10/196/113. The benefit of 34 groups in the last seed on unfamiliar opening language with familiar revisions did not repeat. On harder revisions the persistent path got only 12/0/0 of 384 groups. Every one of the twelve fits failed both the earlier-skill and safety requirements. Exact training restart, output replay and all 27,648 intervention histories are included in the public test. Do not add the intervention histories to the number of independent problems.

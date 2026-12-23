@@ -1,0 +1,16 @@
+seed,arm,against,form,n,old,new,repairs,spoils,gain,meets,reuse,same,delayed,time_gate,promote
+1,persist,original,common,96,0,3,3,0,3,1,0,0,21,1,0
+1,persist,original,novel,96,0,0,0,0,0,0,0,0,21,1,0
+1,persist,original,far,96,0,4,4,0,4,0,0,0,21,1,0
+1,forecast,original,common,96,0,4,4,0,4,1,0,0,17,1,0
+1,forecast,original,novel,96,0,0,0,0,0,0,0,0,17,1,0
+1,forecast,original,far,96,0,1,1,0,1,0,0,0,17,1,0
+1,renew,original,common,96,0,5,5,0,5,1,0,0,18,1,0
+1,renew,original,novel,96,0,0,0,0,0,0,0,0,18,1,0
+1,renew,original,far,96,0,1,1,0,1,0,0,0,18,1,0
+1,forecast,persist,common,96,3,4,4,3,1,1,1,0,-4,0,0
+1,forecast,persist,novel,96,0,0,0,0,0,0,1,42,-4,0,0
+1,forecast,persist,far,96,4,1,1,4,-3,0,1,20,-4,0,0
+1,forecast,renew,common,96,5,4,4,5,-1,0,1,2,-1,0,0
+1,forecast,renew,novel,96,0,0,0,0,0,0,1,43,-1,0,0
+1,forecast,renew,far,96,1,1,1,1,0,0,1,48,-1,0,0

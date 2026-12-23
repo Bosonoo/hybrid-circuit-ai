@@ -1,0 +1,10 @@
+arm,form,slot,seeds,eligible,low,decline,uncoupled
+forecast,common,actor,1,0,0,0,0
+forecast,common,device,1,0,0,0,0
+forecast,common,signal,1,0,0,0,0
+forecast,far,actor,1,0,0,0,0
+forecast,far,device,1,0,0,0,0
+forecast,far,signal,1,0,0,0,0
+forecast,novel,actor,1,0,0,0,0
+forecast,novel,device,1,0,0,0,0
+forecast,novel,signal,1,0,0,0,0

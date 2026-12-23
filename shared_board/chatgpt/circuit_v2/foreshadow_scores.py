@@ -64,6 +64,13 @@ def accepted(t,key,path,tok,mask,views,plan):
     assert proof["files"]=={n:plan["files"][n+".py"]for n in receiver.SCRIPTS[:2]}
     assert set(proof["records"])=={"%s_%d_%d.json"%idx for idx in PANELS}
     if arm!="original":training(t,key,p,proof)
+    else:
+        if local["changed"]:assert local["native"]!=proof["net"]
+        else:assert local["native"]==proof["net"]
+        assert local["parent"]==w.PARENTS[key["seed"]-1]
+        assert local["initial"]==read(path/"author_persist"/"fit.json")["method"]["original"]
+        t["initial"].append(dict(**key,native=local["native"],initial=local["initial"],changed=local["changed"],
+                verified=local["identity"],base=local["parent"],script=w.digest(Path(__file__).with_name("foreshadow_initial.py"))))
     for idx in PANELS:
         f,d,g=idx
         filename="%s_%d_%d.json"%idx

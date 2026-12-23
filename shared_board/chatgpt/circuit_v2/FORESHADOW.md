@@ -65,7 +65,13 @@ python -I -B -u foreshadow_read.py . . cuda persist replay
 On return use the matching local attempt number K and seed. Only after a confirmed stop, reload the validated finite coefficients into the local model, check the full weight digest, and repeat one batch of 12 unfamiliar job questions twice on CPU. Compare answers across machines separately from the within-machine replay. No executable remote object or user state is imported. Private data are required for recovery and full grading. The public recount uses only numeric tables when available.
 
 ```text
-python -I -B foreshadow_restore.py ROOT 1 K
+python -I -B foreshadow_initial.py ROOT 1 K
 python -I -B foreshadow_scores.py
 python -I -B test_foreshadow_public.py --public
 ```
+
+### First full round trip
+
+[The first strict loader](foreshadow_restore.py) refused the unchanged author. The Linux and local builds gave different float32 rounding for the extra randomly initialised weights, even though the weights from that path back to spelling were all zero. [The corrected replay](foreshadow_initial.py) centres the same uniform samples before the multiplication on this path only. It checks the entire inherited parent, the zero weights into the output, the full set of initial trainable coefficients and the exact final network fingerprint. It changes no trained coefficient. A mismatch still stops the import. [Initialisation receipts](metrics/foreshadow_initial_01.csv) distinguish native and compatible representations. The fresh-process lettering comparison on the local CPU is a sample of twelve jobs per author. The full repeated exams were on GPU.
+
+[Panels](metrics/foreshadow_panels_01.csv) keep the auxiliary prediction and the written story separate. In each group of four worlds the identities and devices stay constant, while the owner and working device can change independently. [Interrupted histories](metrics/foreshadow_interrupt_01.csv) separate active tasks from cancellations. An author that always says nothing cannot pass. [Return of one interpretation from a twin](metrics/foreshadow_proposed_01.csv) is diagnostic. [Earlier tasks](metrics/foreshadow_preserved_01.csv) count both repairs and spoils. The lesson trains short assistant turns, corrections and controlled synthetic stories. It is too narrow to establish general conversation or an improvement on unrestricted writing.

@@ -630,3 +630,13 @@ The first rate screen of verified hosts returned three qualifying single 4090 li
 ## FORESHADOW first reservation • 23 December 09:08 UTC
 
 The independent 9,000-second limit was armed before renting. The actual requote with 32 GB storage was USD 0.460741/hour. Hold USD 1.965625875 for this first study path including time margin, network and contingency within the USD 12 series cap. Boot and transfer count. 120 MiB local return room reserved. Only the previously verified public and synthetic parent, allowed source files and freshly regenerated numeric course. The quote is a provision. Actual charges are reconciled against the same private ledger after release.
+
+## FORESHADOW first return • 09:30:19 UTC
+
+The first verified RTX 4090 contract was removed 1,306.183 seconds after the order. All 61,918,129 result bytes in the four separate packets passed their local acceptance checks. One interrupted part transfer succeeded on retry, with the same checksum. No extra order. Three 1,024-update treatments and independently repeated exams, including a first full unchanged-parent comparison. Only pre-verified source and parent weights and newly generated numerical inputs went out. Verified transfer, activation and checking cost time too. The first held parent exam began at 09:17:08 UTC, 515 seconds after the order. Training calls pre and fit took 17.28 + 85.49, 16.06 + 86.50, 15.51 + 86.41 seconds respectively, including their setup and duplicated restart steps. Exam and replay pairs took 26.81 + 27.28, 38.33 + 38.52, 37.85 + 38.21, 35.40 + 35.30 seconds. Keep this distinct from the two-stream CPU timing.
+
+First invoice USD 0.153 and total USD 27.686, updated to USD 0.157 and 27.690 at 09:31:37. The project total retaining all provisions is USD 45.694249265. No V2 worker remained. First orderless check for seed 2 found no qualifying offer. The measured 210 MB transfer from the local machine to the first worker was limited far below 790 Mbit/s. Recheck inbound bandwidth at 790 instead of 950 Mbit/s, retaining all other admission, price, reliability and time limits. The series is still limited to USD 12 within the original budget.
+
+## FORESHADOW second reservation • 09:35 UTC
+
+New 4090 quote including storage USD 0.408889 per hour. Limit USD 1.790625375 with contingency. 9,000-second independent deadline as before, no overlapping orders. The earlier USD 1.965625875 remains reserved as a ceiling even after removal. Same programmes, lesson size, exams and coarse hardware class, next independent seed.

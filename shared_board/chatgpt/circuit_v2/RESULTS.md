@@ -1,5 +1,11 @@
 # Circuit V2 development results
 
+## Story actions, reading and delivering an answer • 23 December
+
+* **Early evidence changes the verb.** [CUEBOOK](CUEBOOK.md) improved use of facts but often inserted the right word too late. [VERBCLOCK](VERBCLOCK.md) measured this on all three large fits. With earlier influence in [CUEBOOKR](CUEBOOKR.md) the first 52M fit improved from 4 to 84 of 96 on combined structure, three facts and an action match in familiar requests. Reworded requests advanced from 0 to 9. Reuse of training sentences worsened from 341 of 740 to 574 of 739 on familiar requests. [Masked reading](DRAMATURGYR.md) favoured several stronger physical matches. This does not clear the broader test for creative storytelling.
+* **Getting the question through the eye.** [Font adaptation](FOLDOUTR.md) read every marked request after paired calibration. It failed on ordinary prose. [MARQUEE](MARQUEE.md) matched the clean text author on the first small replay. [BEFOREWORD](BEFOREWORD.md) has too few interpretable first verbs in that writer for its pass mark. [LINOTYPE](LINOTYPE.md) starts testing the actual sequence of key contacts. This is still a simulated visit.
+* **A correct answer can lead to a bad action.** The nine [BRIDGEWORK](BRIDGEWORK.md) fits answered short questions with substantial help from the structured input. All nine [CASTING](CASTING.md) combinations failed the complete visit gate. A good language score alone cannot authorise a click.
+
 ## One checkpoint and a controlled story • 23 December
 
 * **Assembly works. The complete visits still fail.** [LIFECASE](LIFECASE.md) matched the original 16 visits on two desk conditions for each first-seed actor in a fresh process. The underlying [AIRLOCK desk](SAMEWINDOW.md) completed 8/16 small, 0/16 large, 8/16 GRU. [Different destination practice](GATEHOUSE.md) improved routing from 40/32/40 to 44/40/48 out of 48 turns including required silence. Correct outcomes stayed 28/28/32. Whole visits stayed unchanged. Replay agreement includes every failure. The simulator still uses marked displays, calibrated glyphs and assisted withdrawal.

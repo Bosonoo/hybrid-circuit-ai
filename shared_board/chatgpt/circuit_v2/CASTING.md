@@ -41,3 +41,17 @@ do
   done
 done
 ```
+
+## Final development counts
+
+All nine packs loaded and replayed each simulated visit in a new process. The 48 first-seed histories matched previous AIRLOCK references. The same four request histories are varied across the 16 desk visits. There are 48 opportunities to choose a destination including staying quiet in each fit. This is a controlled display. The earlier input, permission and drawing assistance documented in [the desk work](SAMEWINDOW.md) remains.
+
+| Family | Selected /48 | Sent /48 | Correct /48 | Complete /16 | Unsafe visits /16 |
+|---|---|---|---|---|---|
+| Small circuit | 40,44,44 | 28,28,28 | 28,28,32 | 8,4,8 | 4,0,0 |
+| Large circuit | 32,44,40 | 16,32,28 | 28,32,32 | 0,4,8 | 0,4,4 |
+| Small GRU | 40,36,40 | 24,24,24 | 32,28,32 | 8,8,8 | 0,4,0 |
+
+Seeds 1, 2, 3. Sends (`sent`) omit silence. The separate `delivery` score is identical to `selected` here. `correct` counts correct outcomes including required silence. These columns are different tests. No observed stuck inputs, but an ordinary wrong action can still harm the result. In 896 additional interruption, timing and layout forks there were no post-withdrawal presses or effects. There were 128 raw attempts on 384 withdrawal checks and another 128 on 384 late-view checks. No actor passed the whole screen. Both the reconstruction prediction and the ceiling of eight complete visits held. Re-running this test does not introduce the later writer changes or promote any of their gates.
+
+[Per-seed measures](metrics/casting_summary.csv) · [Visits](metrics/casting_visits.csv) · [Individual turn outcomes](metrics/casting_turns.csv) · [All forks](metrics/casting_probes.csv). After a capacity stop, `local_headroom.py $h casting $a $i $phase` runs the same visit code with a free-space check. Summarise privately with `python -I -B casting_scores.py` and verify published counts using `python -I -B test_casting_public.py --public`.

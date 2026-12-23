@@ -47,8 +47,9 @@ storyglass_scores joinliner_scores throughline_scores wordcurrent_scores intentl
 """.split()
 focused="draftroom_scores draftroomr_scores chaptermark_scores facingpage_scores facingpager_scores bookclub_scores releasepoint_scores writeway_scores".split()
 GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
-        "desktop25":"writewayr_scores patchcord_scores upstroke_scores keepwatch_scores keepwatch_live_scores samewindow_scores samewindowr_scores clauseway_scores airlock_scores gatehouse_scores clauseway_early clearturn_scores casting_scores gatehouser_scores foldout_scores".split(),
-        "story25":"incharacter_scores seafold_scores rivermark_scores crosslight_scores towline_scores towpath_scores towliner_scores seafold_receipts knotwork_scores footlight_scores footlightr_scores bridgework_scores stagecraft_scores cuebook_scores cuebook_receipts dramaturgy_scores verbclock".split()}
+        "desktop25":"writewayr_scores patchcord_scores upstroke_scores keepwatch_scores keepwatch_live_scores samewindow_scores samewindowr_scores clauseway_scores airlock_scores gatehouse_scores clauseway_early clearturn_scores casting_scores gatehouser_scores foldout_scores foldoutr_scores".split(),
+        "story25":"incharacter_scores seafold_scores rivermark_scores crosslight_scores towline_scores towpath_scores towliner_scores seafold_receipts knotwork_scores footlight_scores footlightr_scores bridgework_scores stagecraft_scores cuebook_scores cuebook_receipts dramaturgy_scores verbclock cuebookr_scores cuebookr_receipts dramaturgyr_scores".split(),
+        "thought25":"beforeword_scores marquee_scores".split()}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

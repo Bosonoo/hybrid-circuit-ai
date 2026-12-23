@@ -23,3 +23,11 @@ bareequalres,1,current,ordinary,12,10,8,6,4,1,0,8,0,0,1,6,6,1,1
 bareequalres,1,current,new,10,6,7,4,1,4,1,0,2,1,3,0,0,1,1
 bareequalres,1,without,ordinary,12,10,8,6,3,1,0,8,0,0,1,6,5,1,1
 bareequalres,1,without,new,10,6,7,4,1,4,1,0,2,1,3,0,0,1,1
+onceballadlarge,2,base,ordinary,12,11,8,8,8,1,1,8,1,1,1,8,5,0,1
+onceballadlarge,2,base,new,10,7,7,7,5,4,3,0,4,3,4,0,0,0,1
+onceballadlarge,2,fresh,ordinary,12,11,8,8,7,1,1,8,1,1,1,8,4,0,1
+onceballadlarge,2,fresh,new,10,7,7,7,5,4,3,0,4,3,4,0,0,0,1
+onceballadlarge,2,current,ordinary,12,11,8,8,5,1,1,8,1,1,1,8,8,0,1
+onceballadlarge,2,current,new,10,7,7,7,5,4,3,0,4,3,4,0,0,0,1
+onceballadlarge,2,without,ordinary,12,11,8,8,5,1,1,8,1,1,1,8,8,0,1
+onceballadlarge,2,without,new,10,7,7,7,5,4,3,0,4,3,4,0,0,0,1

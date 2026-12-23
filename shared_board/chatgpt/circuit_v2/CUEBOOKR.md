@@ -37,3 +37,38 @@ foreach ($a in "barebriefbase","bareequalres") {
 ```
 
 Run the last two steps only when measurements exist. The last step uses only published numerical tables. The larger writer needs the same numerical path as its original comparison. It is ineligible for an ordinary small CPU rollout.
+
+## Generation conditions
+
+The examiner uses common draws at temperature 0.8 with a 192-piece time limit for stories and greedy answers of at most 12 pieces elsewhere. In [MARQUEE](MARQUEE.md) the ordinary writer must make that decision itself. [BEFOREWORD](BEFOREWORD.md) isolates what can change at the earlier verb.
+
+## First 52M run
+
+The independent remake of the prior writer and timing contacts gave identical output and traces in all 18 comparison groups. Both new fits used 1,980 updates. All four final conditions replayed exactly in reverse order.
+
+| Question form | Original | Linked | Training shuffle | Swapped read | Stricter linked | Exact short replies, before → after | Chosen name after interruption, before → after |
+|---|---:|---:|---:|---:|---:|---|---|
+| Common | 4 | 84 | 8 | 0 | 72 | 286 → 287 | 96 → 88 |
+| Reworded | 0 | 9 | 4 | 3 | 9 | 231 → 218 | 41 → 75 |
+
+Counts out of 96 except the questions out of 288. The main gain on common wording exceeded the prediction, yet **neither result qualifies**. The ordinary-case delayed name loss was eight. The fraction of sentences already in this practice course rose from 341/740 to 574/739, a 31.6 point rise. On rewording, 13 short answers were lost, primary gains fell short and copying rose 21.4 points. More convincing action sequences on familiar text can coexist with worse performance as a conversational writer.
+
+[Scores](metrics/cuebookr_decision_01.csv) · [Old skills and gate conditions](metrics/cuebookr_panels_01.csv) · [Matched gains and losses](metrics/cuebookr_changes_01.csv) · [Baseline parity](metrics/cuebookr_baseline_01.csv) · [Steps](metrics/cuebookr_steps_01.csv) · [Fitting](metrics/cuebookr_fit_01.csv) · [Replays, time and cost](metrics/cuebookr_orders.csv)
+
+## Running the 52M comparison
+
+For 52M the only outbound weights were the verified public and synthetic SEAFOLD parents. [The extra packet](cuebookr_pack.py) is restricted to the earlier nine files and four new source files, no generated stories, memory or additional trained weights. Use one isolated scratch folder per seed with the verified parent course and that seed's addendum. The [transmission](cuebookr_ferry.py), [numeric return format](cuebookr_wire.py) and [validation](cuebookr_receive.py) are separate from training. Provider access and personal settings stay local. Never run untrusted code returned by a worker.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUBLAS_WORKSPACE_CONFIG=:4096:8
+python -I -B -u cuebookr_large.py . cuda verify
+python -I -B -u seafold_trial.py . cuda aligned pre course
+python -I -B -u seafold_trial.py . cuda aligned fit course
+python -I -B -u cuebook_large.py . cuda train
+python -I -B -u cuebookr_large.py . cuda smoke
+python -I -B -u cuebookr_large.py . cuda train
+python -I -B -u cuebookr_large.py . cuda exam
+python -I -B -u cuebookr_large.py . cuda replay
+```
+
+On return record the [masked judgments](DRAMATURGYR.md) before scoring. Summarise using `cuebookr_scores.py`, `cuebookr_receipts.py` and `dramaturgyr_scores.py`. Use `python -I -B test_cuebookr_public.py --public` and `python -I -B test_dramaturgyr_public.py --public` to retest the public tables alone.

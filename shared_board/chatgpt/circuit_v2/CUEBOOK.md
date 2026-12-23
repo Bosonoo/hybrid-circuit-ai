@@ -76,3 +76,19 @@ The first paid attempt stopped after the parent transfer because the caller pass
 On the common joint measure the shuffled switch got 5 and opposite evidence 0. Both scored 0 on reworded trials. The first panel cleared this study's gate. The reworded panel failed. Adding the required job material left only five common stories and zero reworded successes. The [masked quality test](DRAMATURGY.md) and [read timing](VERBCLOCK.md) show why these improvements alone fall short. These are sibling branches within 24 worlds, with an earlier aligned writer for comparison, not free owner dialogue.
 
 [Answers](metrics/cuebook_panels_01.csv) · [Criteria](metrics/cuebook_decision_01.csv) · [Per-case changes](metrics/cuebook_changes_01.csv).
+
+## Second 52M author
+
+All four conditions verified in reverse order. In the common condition the author used the role, item and signal together with structure in 2/96 without reading and 42/96 with it. Both shuffled and opposite readings got zero. Exact short responses rose from 126 to 269 of 288. With rewording the story count rose from 0 to 8 and the short responses from 70 to 232. The common panel passed the narrow test and the reworded one failed. Only 3 common stories covered the expected material, one with no rival. None covered it on the reworded test. The small writer's first forward-only report has no passing panel. Reverse confirmation was still pending at this initial reading.
+
+## Third author and three-seed result
+
+All three large fits rebuilt their corresponding original author weights and replayed every exam. The third common joint count rose from 2 to 32. Shuffled got 3, exchange zero. On reworded instructions it rose from 1 to 2, with shuffled 1 and exchange zero. The large writer cleared the CUEBOOK common criterion on 3/3 seeds, reworded on 0/3. The broader claim fails.
+
+| Seed | Short questions, common /288 | Reworded /288 | Common joint, off → on /96 | Reworded joint, off → on /96 | Common plus material /96 | All four common worlds /24 |
+|---|---|---|---|---|---|---|
+| 1 | 286 | 231 | 1 → 41 | 0 → 3 | 5 | 3 |
+| 2 | 269 | 232 | 2 → 42 | 0 → 8 | 3 | 3 |
+| 3 | 274 | 211 | 2 → 32 | 1 → 2 | 2 | 0 |
+
+Across the repeated development situations that is 829/864 and 674/864 exact short answers. The much harder question is how the chosen device is used. The [action tests](DRAMATURGY.md) and [timing](VERBCLOCK.md) fail to justify a claim of stronger storytelling. Some valid prose can miss a practice-pattern test. These runs do not establish free-form reasoning, long plots, an unassisted reader or safe desktop use. A change to earlier access is under way.

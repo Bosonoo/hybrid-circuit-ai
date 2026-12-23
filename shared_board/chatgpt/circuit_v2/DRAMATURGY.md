@@ -26,3 +26,25 @@ The public check recovers every group, outcome and threshold from the anonymised
 ## First comparison after locking the six seed-one ratings
 
 The learned read beat no added read three times, lost once and tied twice. Its six summed ratings were 16 points higher. Against the shuffled control it won three, lost two and tied one, ten points higher. Against exchanged evidence it won three and tied three, 21 points higher. It missed the declared four wins against each control. The original narrow action check plus all required material with no rival gave zero out of 96 on each wording. With the material and rival conditions relaxed but role, instrument, late signal and structure required, the narrow score was 4/96 common and 0/96 reworded. These mixed stories support more accurate nouns, with further work needed on actions and their consequences. [Masked pairs](metrics/dramaturgy_comparisons_01.csv).
+
+## Second masked reading before scoring
+
+Seed two in masked order. Common case 2. All four lose the solution. The first two openings are hard to parse. A spoon and a scarecrow add incidental detail without explaining the warning. Common 10. The bell finally rings in 0 without a convincing account of how. The person and object match in 2 but the action is obscure. Common 18. Twins 0 and 2 have a readable sequence yet the source of the flash is missing. Blowing a gong and ringing a trumpet lose physical credit. Novel 4. In 0 a light reaches the families despite a damaged opening. The two matching versions substitute a loud burst. In 2 the lantern is lit but causes a blast. Novel 12. Four identical fluent beginnings abandon the flag and skip the warning. Novel 20. The final example brings in a trumpet through a surreal image. All four struggle to connect a chosen action to the result.
+
+## Second comparison after unmasking
+
+Four wins, one loss, one tie over no added read, nine points higher overall. Three wins, one loss, two ties over the shuffled version, three points higher. Five wins, no losses and one tie over exchanged evidence, 14 points higher. The shuffled comparison failed. The narrow action, material and no-rivals measure was zero on both wordings. With the material and no-rivals conditions lifted, two stories per wording matched the narrow action criterion along with the job, item, signal and structure.
+
+## Third masked reading
+
+Seed three in masked order. Common 2. A beat is audible in 0 even though the drum was broken. The sailor in 3 never uses the working horn. Common 10. At 3 the bell is shaken, heard and followed by a rescue. That is an unusually clear chain, with a wrong occupation and an unexplained detective. Common 18. At 0 the weaver does strike the gong, though the use of a wooden gong as a striker is odd. Both matching copies lose the waiting village in confused sensory descriptions. Novel 4. At 1 the signal reaches the village through the unusable horn. The two versions with the correct baker and lantern break down after that choice. Novel 12. The three matching pieces skip from naming the flag to safety. In 3 it is unclear what is raised. Novel 20. An unexpected bicycle adds little. The printer in 3 starts reflecting on the danger but ends without a warning.
+
+After unmasking, four wins, a loss and a tie against each of off and shuffled, 11 total points higher in each comparison. Five wins, no losses and a tie against exchanged evidence, 14 points higher. Repeated stories counted as ties where paired. The first and second authors already prevented a three-seed preference pass.
+
+| Seed | Common narrow action plus three facts /96 | With material and no rivals /96 | Reworded narrow plus facts /96 | With material and no rivals /96 |
+|---|---|---|---|---|
+| 1 | 4 | 0 | 0 | 0 |
+| 2 | 2 | 0 | 2 | 0 |
+| 3 | 4 | 1 | 0 | 0 |
+
+All learned timing conditions. The requirement of a ten-point advantage on each wording and seed was missed, as predicted. An initial hand-scored preference on some excerpts is compatible with deep failures of event order, physical use and plot. Human preference and originality remain untested.

@@ -29,3 +29,19 @@ foreach ($a in 'barebriefbase','onceballadlarge','bareequalres') {
 ```
 
 The last command needs only published rows. [CUEBOOK](CUEBOOK.md) is a separate attempt to influence writing inside sentences.
+
+## What changed after nine independent fits
+
+Each cell gives seeds 1, 2 and 3 in order. All replays were exact. A question is only right if the answer ends correctly. Each group requires all twelve answers in its four related situations. The same situations recur across fits. The extra challenge has 96 questions.
+
+| Writer | Common /288 | Reworded /288 | Challenge /96 | Whole common /24 | Whole reworded /24 | Older /96 | Openings kept /192 |
+|---|---|---|---|---|---|---|---|
+| Small circuit | 283, 285, 284 | 228, 231, 244 | 71, 54, 78 | 21, 22, 21 | 3, 2, 4 | 12, 12, 1 | 192, 192, 192 |
+| 52M circuit | 284, 286, 280 | 232, 164, 256 | 77, 66, 82 | 22, 23, 19 | 5, 0, 9 | 23, 18, 19 | 179, 192, 192 |
+| Small GRU | 193, 193, 192 | 97, 88, 154 | 43, 27, 48 | 0, 0, 0 | 0, 0, 0 | 8, 13, 4 | 192, 189, 192 |
+
+The small circuit advanced on the core criterion on all seeds. The challenge failed on seed 2. The 52M writer broke too many openings on seed 1 and failed the reworded test on seed 2. The GRU missed the core every time. None reached the stronger group requirement. Starting scores with no additional read were 12, 27, 22 for the small circuit, 39, 15, 9 for the 52M and 11, 15, 8 for the GRU on the 288 reworded questions. All older scores were unchanged and poor. Protecting an earlier answer has limited value if it was wrong in the first place.
+
+On the 96 familiar job answers, the second propagation improved the small circuits from 2, 0, 3 to 96, 96, 96, and the large ones from 0, 0, 3 to 96, 96, 95. On reworded questions the same change took the large writers from 4, 0, 1 to 87, 11, 91. The variation is substantial. The open gate retained only 33, 40, 4 small and 34, 38, 9 large openings. The prediction that continuous spelling would disrupt openings was right. I was too pessimistic on the extra challenge on four of six circuit fits, and too optimistic on unfamiliar wording in large seed 2. There is no matched 52M GRU. The contact lessons differ between families. These tests give no reason to scale up on their own.
+
+[Counts and pass decisions](metrics/bridgework_decisions_01.csv) · [All controls](metrics/bridgework_panels_01.csv) · [Fit and replay checks](metrics/bridgework_fits_01.csv)

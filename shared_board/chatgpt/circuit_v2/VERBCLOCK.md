@@ -21,3 +21,11 @@ Of 96 common stories the 52M first fit with learned timing named its working ins
 ```
 
 Only the reporting step needs the original private numerical results. Keep the old ablations, replays, reversed device feasibility and the matched cases with identical issued prefixes. No training or extra cost.
+
+## Second 52M author
+
+Two compatible versus 33 incompatible classified first uses with familiar phrasing, 35 more unclassified mentions. The added instrument read first crossed half only at the item in 32/35 aligned examples. It averaged 0.00058 at the start of the action and 0.91015 at the item. Both common predictions held. On reworded prompts there were 4 compatible and 18 incompatible actions, 21 more unclassified, and 10/22 late. The timing prediction cannot simply be extended to the second wording.
+
+## Third 52M author and the pattern
+
+The third author had two compatible and 29 incompatible first uses on familiar prompts, plus 51 other constructions. All 31 classifiable reads were late. Reworded had three compatible, 19 incompatible, 36 unclassified and 18 of 22 late. The common predictions held in all three fits. Across 288 common histories there were 218 first working-item mentions, only 94 with a recognised action, nine compatible with it. Of these 94, 91 first crossed half on the item. This is a conditional timing statistic, not a general error rate. See [the new test of earlier access](CUEBOOKR.md).

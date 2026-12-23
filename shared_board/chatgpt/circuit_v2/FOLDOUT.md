@@ -32,3 +32,18 @@ foreach ($i in 1,2,3) {
 ```
 
 The last command reads only public tables. Replaying in reverse checks all input hashes, counts and control outcomes. Early implementation checks caught a one-line editor assertion on the lower rows and a spare cursor left behind by a blank first line. The renderer now draws these cells on cleared paper with the original base screen primitive. Neither issue changes an existing experiment.
+
+## All three runs reproduced
+
+The reader is the same fixed projection across the three scene and shuffle seeds. The rows below repeat those three outcomes wherever they agree. The same 867 distinct requests recur across layouts. A four-world group changes each of two facts independently. A distinct result means all four output codes differ.
+
+| Face | Tail exact /867 | Wide exact /867 | Wide correct characters | Correct calibration /867 | Shuffled /867 |
+|---|---|---|---|---|---|
+| 0 | 97 | 867 | 100% | 867 | 0 |
+| 1 | 97 | 867 | 100% | 867 | 0 |
+| 2 | 0 | 0 | 59.20% | 867 | 0 |
+| 3 | 9 | 9 | 94.22% | 867 | 0 |
+| 4 | 0 | 0 | 64.29% | 867 | 0 |
+| 5 | 0 | 0 | 75.02% | 867 | 0 |
+
+The old tail never separated all four members of a group. The prediction of poor separation held. If interpreted as all four collapsing to one in at least half the groups, that stronger prediction failed. Only 65/192 collapsed all the way. With four lines, all 192 groups were separable even when spelling was entirely wrong. All checked negative views were withheld and changing the unseen task or other panel did not change the read. The labelled card is an examiner intervention. The ordinary reader failed on every unfamiliar face. [Rows](metrics/foldout_inputs_01.csv) · [Replays](metrics/foldout_runs_01.csv) · [A test of unlabelled paired views](FOLDOUTR.md).

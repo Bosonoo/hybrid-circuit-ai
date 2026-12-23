@@ -1,0 +1,5 @@
+author,seed,form,good,sound,baseline,permuted,exchange,gain,effect,loss,answers_lost,old_loss,new_speech,names_lost,copy_gain,verified,passes
+barebriefbase,1,common,58,40,0,11,0,47,58,-20,0,3,1,-28,0.6519871774921415,0,0
+barebriefbase,1,novel,2,1,0,0,0,2,2,-22,10,3,1,-28,0.41619305950228197,0,0
+onceballadlarge,1,common,84,72,4,8,0,76,84,0,-1,1,0,8,0.3159144936546831,1,0
+onceballadlarge,1,novel,9,9,0,4,3,5,6,-35,13,1,0,-34,0.2135603345280765,1,0

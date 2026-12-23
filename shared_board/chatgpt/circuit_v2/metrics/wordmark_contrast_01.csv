@@ -4,3 +4,8 @@ seed,panel,pairs,net,gru,drop,followed
 1,unknown_take,70,52,70,70,68
 1,mepped_take,56,52,56,56,56
 1,late_take,0,-8,0,0,0
+2,take,94,1,94,94,94
+2,fresh_take,90,0,90,90,90
+2,unknown_take,88,74,88,88,84
+2,mepped_take,88,74,88,88,86
+2,late_take,0,-8,0,-2,0

@@ -7,3 +7,7 @@ seed,track,arm,strict,readable,fidelity,continuity,cause,ending,distinct,total,p
 2,scenes,contrast,0,0,0,-2,0,0,0,-2,0
 2,open,plain,1,-2,-2,1,1,-1,-1,-4,0
 2,open,contrast,1,0,1,0,-2,0,0,1,0
+3,scenes,plain,3,0,3,2,0,0,0,5,0
+3,scenes,contrast,0,0,0,-2,-1,0,0,-2,0
+3,open,plain,0,-3,-3,1,-1,0,0,-6,0
+3,open,contrast,1,1,0,0,-1,0,0,0,0

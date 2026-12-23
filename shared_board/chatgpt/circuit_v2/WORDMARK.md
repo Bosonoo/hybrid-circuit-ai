@@ -29,3 +29,11 @@ One more contact helped on its local test. Require all four answers in both oppo
 | Both directions |2|2|0|0|2|
 
 Using the same invented verb forced the different prepositions to do work. Adding “directly” displaced that cue. Under trace exchange the 70 and 56 correct reversals fell to zero, with 68 and 56 matching the donor. Gain margins were only 1 and 0 on familiar transfers. The invented case missed its 70 threshold. Negated and joined single-account results fell 76 to 72 and 96 to 86 versus original. No pass. Two seeds still pending. This is a useful clue about timing, not evidence for general understanding of a new verb.
+
+## Second seed • word position matters
+
+Using the next word gave 94 / 90 / 88 / 88 / 0 of 96 complete pairs on take, fresh take, unfamiliar verb, invented verb and the delayed cue. The original turn gate got 94 / 90 / 0 / 2 / 4. Tying the directions gave 5 / 20 / 14 / 14 / 8. The reference GRU and unchanged reader had no such hits. The three-word comparison is still needed. The ordinary gap and joined checks lost four and five hits. Same data and repeated opposite histories, no pass.
+
+## Third seed and decision
+
+Taking the next word yielded 96 / 96 / 44 / 72 / 0 pairs of 96 in the same five conditions. The earlier turn gate had 96 / 94 / 0 / 0 / 0. On the two unfamiliar verbs, exchanging the permission currents spoiled all 44 and 72 formerly correct reversals and matched 30 and 68 donor responses respectively. On earlier single accounts the flat case went from 43 to 16 and joined from 96 to 86. The three next-word tests on the delayed cue scored 0 / 0 / 0. A specific improvement can disappear when the clue moves by just one word. No seed passes. Seed three after the current table cutoff.

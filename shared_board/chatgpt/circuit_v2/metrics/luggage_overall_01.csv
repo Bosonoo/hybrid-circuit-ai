@@ -1,0 +1,17 @@
+seed,arm,language,transport,passed
+1,relay,0,0,0
+1,repeat,0,0,0
+1,pooled,0,0,0
+1,gru,0,0,0
+1,prior,0,0,0
+1,first,0,0,0
+1,last,0,0,0
+1,keyword,0,0,0
+2,relay,0,0,0
+2,repeat,0,0,0
+2,pooled,0,0,0
+2,gru,0,0,0
+2,prior,0,0,0
+2,first,0,0,0
+2,last,0,0,0
+2,keyword,0,0,0

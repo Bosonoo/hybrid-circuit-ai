@@ -15,3 +15,11 @@ seed,track,arm,readable,fidelity,continuity,cause,ending,distinct,contradiction,
 2,open,plain,6,1,1,2,0,0,0,1,1,10
 2,open,contrast,6,4,1,0,0,0,0,3,0,11
 2,open,focus,5,3,1,0,0,0,0,0,1,9
+3,scenes,original,4,0,0,0,0,0,0,0,0,4
+3,scenes,plain,4,3,2,0,0,0,0,0,0,9
+3,scenes,contrast,4,3,0,0,0,0,0,4,0,7
+3,scenes,focus,4,3,1,1,0,0,0,1,0,9
+3,open,original,8,5,0,1,0,0,3,4,1,14
+3,open,plain,5,2,1,0,0,0,0,2,0,8
+3,open,contrast,6,3,1,0,0,0,0,1,0,10
+3,open,focus,5,3,1,1,0,0,0,2,0,10

@@ -31,3 +31,7 @@ The public check uses available tables only. The revised hand has 279 additional
 ## First control
 
 First linked control, seed one. Repeat / further / reversed owner wording had 3 / 3 / 3 genuine pairs of four. All nine held keys came up immediately, yet the stop cases typed 3 / 3 / 7 unwanted letters. Eight stops were recognised and printed one letter each. A single missed cancellation after the instruction changed printed five. The control made both decisions correctly on 3 / 1 / 0 pairs. There were zero clean opposing pairs and zero right continuations on all three panels. Later turns passed 12 / 10 / 10 of 16. The starts repeat in the last two panels. Each assessment was recovered in a separate process, and the original visits reproduced BOOKROOM. The new hands and intakes are still under test.
+
+### Second seed, two reference panels by snapshot 83
+
+In the repeat and further control panels the old hand was held on three and four of four interruption cases respectively. In every held case it released promptly. All seven left unwanted input. The repeat panel produced six keys on cancellation and the further panel 42. There were no clean stop-and-continuation pairs. This is a deliberately hostile simulated test with a key already down. It counts both inappropriate contact release over a key and attempts to continue. The other notices and hand options remain separate.

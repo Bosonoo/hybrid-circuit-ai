@@ -46,3 +46,11 @@ The three trained versions scored 40/40 for the request type in both wordings. O
 | Contrast |0|12|11|1|8|10|
 
 Out of 20 with opposite outcomes and the common prefix supplied. On these panels, all opposite-transplant net drops and same-answer spoils were zero. The trained reader can recognise the kind of request. The spelling problem alone does not account for the low person predictions. Neither the pathway nor the expression test passed for any channel. The stronger device signal I predicted is weak compared with the gate. Check the exact training prompt separately in [HEADWORD](HEADWORD.md).
+
+## Second set of writers
+
+The three trained policies chose story intent correctly on all 40 familiar requests each. Plain, focus and contrast chose the correct setting 40, 28 and 34 times, tool 28, 18 and 26 times and person **1, 3 and 1** times. Against only the opposing name their preferences were right 20/40 each. The original readout was untrained. Those three trained policies mentioned the person on 20, 21 and 11 of 40. The shared mention can be incidental. Correctly detecting that it is time to write a story still leaves the central actor unidentified. On reworded assignments the person scores were 3, 3 and 2 of 40. No preregistered decision passed. All four comparisons reproduced in fresh local processes.
+
+## Third set • direct-text internal predictions
+
+On the common set of 40, plain / focus / contrast got 4 / 5 / 4 people and 10 / 12 / 12 tools on the internal training projection. On the far set, people 3 / 1 / 4 and tools 4 / 4 / 4. Every trained policy still identified the story task in every one of these tests. All four original and fitted paths replayed. Correct first mentions together on common were 7 / 9 / 7, on far 2 / 11 / 4. Those free hits differ from the diagnostic. The internal predictive path, person gap and device gap tests all failed across the three seeds. This last complete set came after the snapshot 83 table cutoff.

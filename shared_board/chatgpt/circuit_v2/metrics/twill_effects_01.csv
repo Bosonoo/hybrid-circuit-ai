@@ -2,3 +2,6 @@ seed,panel,before,after,best,delta,repairs,spoils,meets
 1,take,4,75,16,59,71,0,1
 1,fresh_take,6,89,16,73,83,0,1
 1,unknown_take,2,14,9,5,14,2,0
+2,take,7,85,11,74,78,0,1
+2,fresh_take,4,89,15,74,85,0,1
+2,unknown_take,5,9,12,-3,8,4,0

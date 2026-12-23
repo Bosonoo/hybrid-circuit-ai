@@ -19,3 +19,18 @@ Forty drafts were marked before opening the seed-one key. Four requested scenes 
 ## Seed two • 23 December UTC
 
 One masked assistant reading of forty outputs. On the four assigned scenes original, plain, focus and contrast earned 5 / 7 / 10 / 8 of 48. On the six freer requests they scored 14 / 10 / 9 / 11 of 72. No comparison passed. All four versions failed to resolve the dispute in the boat story. The original could produce a longer exchange, then changed the cast and the nature of the conflict. Shorter lessons often led to an object associated with a familiar story ending without making it useful to the new characters. The request to return a present repeatedly produced an unrelated sense of the opening word. Familiarity with these requests and reuse of some base outputs still limit the value of this single reading.
+
+## Third reading and decision • 23 December UTC
+
+Forty more drafts, judged in masked order before opening the key. The table gives points, with the same reader, requests and rubric throughout. Each column is a separate seed. Perfect scores would be 48 on the four requested scenes and 72 on the six more open stories.
+
+| Course | Scenes 1 | Scenes 2 | Scenes 3 | Open 1 | Open 2 | Open 3 |
+|---|---:|---:|---:|---:|---:|---:|
+| Original | 10 | 5 | 4 | 17 | 14 | 14 |
+| Plain | 8 | 7 | 9 | 12 | 10 | 8 |
+| Focus | 8 | 10 | 9 | 11 | 9 | 10 |
+| Contrast | 3 | 8 | 7 | 10 | 11 | 10 |
+
+The clearest example on seed three was the map and library. One draft began with a reason to search, to get the map back to a child. The search dissolved into changing names and the map acquired another owner. Another kept bringing the same map into view without using its distinctive mark to get anywhere. On the inventor story all four versions asked about starting. Three blank outputs on the returned present request count in the denominator.
+
+All three lessons scored below their own starting point on all three open sets. Across seeds those totals were 45 for the parent, 30 plain, 30 focus and 31 contrast out of 216. Longer output alone earned nothing. The most legible replies in some cases were questions with no story. The total includes readability points for these, so read the premise, cause and ending columns too. None passes. Avoid promoting the short-scene lesson to the general writer. One assistant could recognise previous drafts, wrote practice material and knows the task. This small repeated panel cannot establish a general difference in creativity.

@@ -91,3 +91,22 @@ The second seed matched all 12 old replies per version in the independent restor
 | Reworded, contrast |10|5|2|0|23|102/417|2|
 
 New settings, 8 trials each, both right 1 / 0 / 3 / 0 on familiar wording and 0 / 0 / 0 / 1 on distant wording. Zero written successes and zero entire interactions over 384. On 24 old examples per skill the scores for recall, update, talk, stop were 19/19/2/0, 23/22/5/24, 23/22/5/22 and 21/22/5/24. Median time per fit step was 0.09869, 0.09965 and 0.09975 seconds in training order. The manuscript tests had already been graded before this count. A gain in passing structure again did not provide the requested event.
+
+## Seed three and decision • 23 December UTC
+
+All four parents or trained copies reproduced 12/12 retained replies locally. Again the following rows use 40 requests apiece.
+
+| Wording, version | Person | Device | Both | Effect | Structure | Practice lines | Callback |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Familiar, original |5|7|1|0|0|0/54|0|
+| Familiar, plain |17|16|7|1|35|279/558|3|
+| Familiar, focus |18|14|9|0|36|129/606|1|
+| Familiar, contrast |15|14|7|0|35|181/580|1|
+| Reworded, original |8|2|1|0|0|0/44|0|
+| Reworded, plain |16|9|2|1|30|219/496|0|
+| Reworded, focus |21|16|11|0|35|101/559|0|
+| Reworded, contrast |19|6|4|1|31|123/529|1|
+
+On new settings both were right 1 / 0 / 2 / 1 of 8 familiar and 1 / 1 / 0 / 1 reworded. The older recall, update, talk, stop totals were 22/21/2/0, 24/24/4/24, 24/23/4/24 and 24/24/4/24 out of 24 per skill. Median step times 0.09846, 0.09876 and 0.09940 seconds. Across three seeds, four versions and 96 repeated requests each, no strict story or complete visit in 1,152 attempts. The [separate masked reading](DUSTJACKET.md) also found no case for promotion.
+
+On the familiar settings, the focus course improved simultaneous person and device mentions from 3 to 10, 5 to 7 and 1 to 9 of 40. It did not carry that through to an effect in most trials, and the contrast course did not reliably beat focus. Keep the parent. These are short, synthetic, text-only tests. A template-shaped reply or the appearance of two requested terms can still give the wrong account of the event.

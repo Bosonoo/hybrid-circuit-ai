@@ -22,3 +22,14 @@ For the first seed, matched ordinary and fresh opposing transfers went from 4 an
 | Direction |89|81|77|42|24|7|7|24|
 
 The first four denominators are 96 and the last four are 24. Complete short stories rose from 7 to 12 of 24, with both sides of the reversal rising from 1 to 3 of 12. The turned writer reused 168 of 201 sentence occurrences by the practice comparison. Losing 35 joined answers and three corrections fails retention. Passive and familiar transfer gains support the limited follow-up criterion on this seed. The decision still needs seeds two and three and cannot qualify this model for use.
+
+## Second writer • 23 December UTC
+
+Ordinary transfers improved from 7 to 85 of 96 opposing pairs. New combinations improved from 4 to 89, all 85 changes repairs with no spoiled pairs. The strongest alternative got 15 on that panel. Unfamiliar verbs moved 5 to 9 with eight repairs and four losses. On the latter two opposed forms the changed writer was right on 15 and 88 individual answers, so testing only the second form would give the wrong impression.
+
+| Seed two | Common | Active | Passive | Joined | Remember | Correct a fact | Talk | Stop |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Prior |82|78|8|77|23|21|3|24|
+| Direction |93|69|52|19|12|22|6|24|
+
+Short assigned stories improved 5 → 15 of 24 individually and 1 → 5 of 12 on both sides together. Here 182/217 sentences occurred in practice. Testing the short assigned event is useful. It cannot establish better long-form writing. The loss of 58 joined-clause answers and eleven of 24 earlier recall answers rules out adoption. All 450 result batches were checked through the scorer, including negative controls. The third writer remains pending.

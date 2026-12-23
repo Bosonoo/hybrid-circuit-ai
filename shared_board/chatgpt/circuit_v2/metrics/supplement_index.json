@@ -1,5 +1,5 @@
 {
- "combined_count": 172786,
+ "combined_count": 173307,
  "groups": {
   "desk": {
    "inputs": 15614,
@@ -55,7 +55,7 @@
    ]
   },
   "desktop25": {
-   "inputs": 1039,
+   "inputs": 1384,
    "modules": [
     "writewayr_scores",
     "patchcord_scores",
@@ -68,7 +68,10 @@
     "airlock_scores",
     "gatehouse_scores",
     "clauseway_early",
-    "clearturn_scores"
+    "clearturn_scores",
+    "casting_scores",
+    "gatehouser_scores",
+    "foldout_scores"
    ]
   },
   "early": {
@@ -164,7 +167,7 @@
    ]
   },
   "story25": {
-   "inputs": 349,
+   "inputs": 525,
    "modules": [
     "incharacter_scores",
     "seafold_scores",
@@ -174,34 +177,42 @@
     "towpath_scores",
     "towliner_scores",
     "seafold_receipts",
-    "knotwork_scores"
+    "knotwork_scores",
+    "footlight_scores",
+    "footlightr_scores",
+    "bridgework_scores",
+    "stagecraft_scores",
+    "cuebook_scores",
+    "cuebook_receipts",
+    "dramaturgy_scores",
+    "verbclock"
    ]
   }
  },
- "increment": 27498,
+ "increment": 28019,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7267,
-   "digest": "001d4b91b128d44cdd7a6b9bbf7c93733b0b4a5b50c50606bb6abee6f38107ea",
+   "count": 7291,
+   "digest": "8ae60ce9c3f1c97c6256ce8e2fe1f6ab15ea4541e0f31198a2c6134059fe917c",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7149,
-   "digest": "7dc6a422b0675fc05b27cb54367e52ea5e758acc4843a21961ea924340da1584",
+   "count": 7155,
+   "digest": "bc07889be3a56714a9f0179f0521d4a0b6d0ad036fd50e7e510190c538883734",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 6866,
-   "digest": "306ecfb05e4ebeea85238b75660a70faa2422f07de9b40a62f0e4cd9688ef055",
+   "count": 6847,
+   "digest": "124ed1d87b5516ac935ef26f01c226d519458db73987adb01da76085054231ee",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6216,
-   "digest": "ee14e1f881ba5f71fa1b559683a3bf9f4b828ec2ad6d2af9474211aeaeff3e5d",
+   "count": 6726,
+   "digest": "7133293102deee81f77761a9847636a481a063f3dd2eef408279dcc233ec987a",
    "file": "supplement_inputs_04.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "b98c4fe35bb90ba96184eb9537c7ff049996a00250debde95079b626cd9da886"
+ "receipt": "359f95b62356a3f9ac4dc6541db7052bccde03ec9dba137446e12229fad1c7c2"
 }

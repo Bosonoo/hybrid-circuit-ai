@@ -588,3 +588,17 @@ No additional spend for these measurements. Applied transparent compression to 1
 ### Third author returned • 23 December at 02:58 UTC
 
 Attempt 13. One verified 4090, quoted USD 0.431112/hour including 32 GB of storage, USD 0.923169 conservative forecast with setup, transfers and 25% contingency. Bound independently before creation. Verified 52 outbound parts and the runtime. Returned the frozen, trained and control results. Destruction confirmed at 02:57:29 UTC after 795.899 seconds. First bill USD 0.085 including posted traffic. The earlier stopped attempt 12 rose from 0.017 to 0.048. All 23 V2 rentals closed. Two unrelated stopped entries left untouched. Latest project total USD 26.793 posted and 10.089911 held against possible later charges. USD 36.882911 accounted against USD 200. The hold includes earlier individual upper forecasts even where removal was much earlier.
+
+### 03:14 UTC recheck on 23 December
+
+Posted lines for attempt 13 rose to USD 0.100. All 23 V2 leases are closed. USD 26.808 posted plus 10.074911 held, USD 36.882911 committed. CASTING and BRIDGEWORK use local resources. See [all receipts](SEAFOLD.md).
+
+### CUEBOOK · first two attempts, 23 December at 04:41:31 UTC
+
+Budget for the study USD 5 total within the existing USD 200 ceiling. No use of the USD 40 reserve. [Orders](metrics/cuebook_orders.csv), [charges at recheck](metrics/cuebook_charges.csv), [totals](metrics/cuebook_billing.csv) and [attempt records](metrics/cuebook_failures.csv). Repeated checks are cumulative. Count only the last value for each lease. Total held includes full provisional quotes for unfinished billing as well as older holds.
+
+Both seed-one attempts used a single verified 4090 at USD 0.431112/hour including 32 GB disk, ingress USD 0.005208333 and egress USD 0.0078125 per GB. Buffered projection USD 0.977057292 each, independent cutoff 5,093 seconds, one active order at a time. The first closed at 04:19:53 after 356.671 seconds with an early verifier failure, no fit, USD 0.044 posted. The second closed at 04:40:20 after 1,073.293 seconds. One part needed another send. All 52 checked. Verified the return before disposal. First successful receipt USD 0.128. Through 25 closed project leases, USD 26.980 posted and 11.857025 held for possible adjustments. USD 38.837025 accounted for. Billing can arrive late.
+
+For the usable run 18.224, 33.032, 24.556, 66.052 and 66.269 seconds went to initial fitting, continuation, switch fitting, evaluation and replay. Combined about 208 seconds of the 1,073 elapsed. Transmission alone took about 639 seconds. Future reuse should account for setup, retrieval and any restarts. No measured 5090 comparison. The third attempt was launched for the second seed at 04:54 UTC. Later checks supersede these amounts.
+
+Only the owner-approved HINGE restart points at 1,024, 2,048 and 3,072 across 12 large fits were removed on 23 December. The operation verified the starting conditions, final models, 4,096-step checkpoints, training and test records and preserved their fingerprints. All 36 intermediate files are now unavailable. A rerun from an earlier state is required to inspect these intermediate optimisers. All twelve final checkpoints and their tests remain local. No private weights or trajectories were published.

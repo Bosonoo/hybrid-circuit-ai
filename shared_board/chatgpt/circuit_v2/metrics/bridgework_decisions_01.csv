@@ -1,0 +1,9 @@
+actor,seed,common,novel,challenge,minimum_gain,control,maximum_drop,new_speech,unchanged,whole_common,whole_novel,pass_core,pass_challenge,candidate,strong,replay
+barebriefbase,1,283,228,71,216,1,0,0,192,21,3,1,1,1,0,1
+onceballadlarge,1,284,232,77,193,1,0,0,179,22,5,0,1,0,0,1
+bareequalres,1,193,97,43,86,1,0,0,192,0,0,0,0,0,0,1
+barebriefbase,2,285,231,54,204,1,0,0,192,22,2,1,0,0,0,1
+onceballadlarge,2,286,164,66,149,1,0,0,192,23,0,0,0,0,0,1
+bareequalres,2,193,88,27,73,1,0,0,189,0,0,0,0,0,0,1
+barebriefbase,3,284,244,78,222,1,0,0,192,21,4,1,1,1,0,1
+bareequalres,3,192,154,48,146,1,0,0,192,0,0,0,0,0,0,1

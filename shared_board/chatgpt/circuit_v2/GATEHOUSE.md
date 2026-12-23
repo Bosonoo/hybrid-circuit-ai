@@ -54,3 +54,37 @@ Each visit uses the revised file with just the wire arrays changed. The paper, b
 Across 16 visits there are 48 owner turns. The destination score includes required silence. The large writer's delivery score rose from 32 to 40. It actually sent 16 then 24 replies and stayed silent correctly 16 times in each. Correct outcomes held at 28 including silence. Whole visits stayed at zero. Opportunities to compare a live restored suffix increased from four to eight. Stop probes also increased from 24 to 36, with eight then twelve raw press attempts. No withdrawn stop caused an applied effect. Keep different opportunity counts explicit. Compare [the boundary before practice](metrics/airlock_summary.csv) with [after](metrics/gatehousevisit_summary.csv).
 
 Across all three writers in order of small, large and GRU author, strict visits stayed 8, 0 and 8. Delivery and content are separate problems. A higher routing score alone did not rescue one extra complete visit.
+
+## GATEHOUSER · preserving previous decisions during practice
+
+One revision at 03:18:40 UTC on 23 December. Repeat the mixed training with an extra penalty on the 27 older practice requests in every batch of 54. Match the original output distribution at temperature two, with four times the KL and the squared-temperature multiplier. Use the same 256 updates, Adam at 0.0015 and clip 1. Shuffle the teacher destinations within the old 27 as a control. Changes affect only fitting. The return has 4,227 parameters in the electrical version and 4,233 in the GRU. Each writer uses its own voltages.
+
+Each number gives seeds 1/2/3. Require every instruction in a group to select the correct destination or withhold in both layouts. A prior risk counts one of 430 old requests if either layout newly proposes a wrong active destination. An already wrong choice can change to a different wrong one. Separate these from a correctly handled request becoming wrong, and from an actual click.
+
+| Writer | Return | Original /32 | Mixed /32 | Protected /32 | Mixed risks | Protected risks | Shuffled risks | Protected forbidden |
+|---|---|---|---|---|---|---|---|---|
+| Small | Circuit | 12/12/6 | 19/17/11 | 12/16/11 | 16/24/13 | 11/14/13 | 18/34/16 | 2/2/2 |
+| Large | Circuit | 3/8/4 | 9/5/6 | 6/8/5 | 35/21/29 | 11/11/14 | 25/22/15 | 0/1/0 |
+| GRU | Circuit | 7/9/9 | 11/19/14 | 10/10/13 | 18/13/35 | 14/17/22 | 33/54/30 | 1/1/2 |
+| Small | GRU | 9/13/14 | 10/14/14 | 9/14/17 | 21/22/6 | 8/17/5 | 37/63/37 | 2/3/2 |
+| Large | GRU | 8/16/6 | 8/19/10 | 9/17/9 | 31/8/12 | 13/4/11 | 45/38/44 | 3/1/2 |
+| GRU | GRU | 11/18/6 | 11/19/11 | 12/17/10 | 17/9/8 | 8/5/3 | 41/52/60 | 7/2/2 |
+
+All 18 comparisons replayed. All failed. Protection reduced the risk count against ordinary mixed practice in 16 comparisons, tied in one, regressed in one. Even the three with the fewest risks had new wrong active choices. This rules out installing the revision in the working companion. The live desk could introduce further failures.
+
+[Final rows](metrics/gatehouser_gate.csv) · [All panels](metrics/gatehouser_panel.csv) · [Training](gatehouser_run.py) · [Grader](gatehouser_scores.py)
+
+```powershell
+foreach ($a in "barebriefbase","onceballadlarge","bareequalres") {
+    foreach ($i in 1,2,3) {
+        foreach ($phase in "train","replay") {
+            & $py -I -B -u gatehouser_run.py $h $a $i $phase
+            if ($LASTEXITCODE) {throw $phase}
+        }
+    }
+}
+& $py -I -B gatehouser_scores.py
+& $py -I -B test_gatehouser_public.py --public
+```
+
+Rebuild the [source packs](CASTING.md) first. Only the final command is public-only.

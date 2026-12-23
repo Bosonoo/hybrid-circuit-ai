@@ -385,3 +385,7 @@ The three V2POWER printed-visit scores are **327/316/329 of 384**. All restored 
 - [The colour interference test](COLOUR.md) logged a change from 31/64 to 64/64 on the corrected meaning with V2DELTA in one bank. The protected word stayed at 63/64. The delayed errors remain important. [First ink and opposite-history control](INK.md). The 95-pixel movement succeeded in one direction only, despite a close endpoint in both.
 
 See [the follow-up scorecards](FOLLOWUP.md) for combined visits, corrected personal associations and actual ink trials. Use the dated ledger for the latest study status.
+
+## Choosing an action while writing
+
+The [V2.5 work](V2_5.md) now separates whether the actor can read the request, recover the right words, use them to choose an action, and safely deliver the reply. [CUEBOOK](CUEBOOK.md) had one large writer correctly combine story structure with the occupation, working device and signal in 41/96 common and 3/96 rephrased cases, up from 1 and 0. Correct physical use of the object remains weak. The [masked reading](DRAMATURGY.md) missed the quality bar. [GATEHOUSER](GATEHOUSE.md) reduced damage to most of the earlier destination decisions but failed every promotion check. A more accurate short answer can still go to the wrong place. All these figures are from simulation or text tests.

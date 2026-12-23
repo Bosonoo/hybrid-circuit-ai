@@ -1,0 +1,9 @@
+seed,author,arm,form,n,verb,phrase,consequence,facts,applied,original,consistent,checked,job,item,signal,twin_checked,twin_applied,twin_facts,lines,practised,spans,shared
+1,onceballadlarge,off,common,96,4,1,2,1,1,0,0,0,38,28,6,1,1,1,696,363,5017,2530
+1,onceballadlarge,off,novel,96,2,0,4,0,0,0,0,0,29,23,6,0,0,0,622,251,4482,1530
+1,onceballadlarge,learned,common,96,5,4,22,41,4,5,5,0,89,65,62,0,0,0,740,341,5332,2442
+1,onceballadlarge,learned,novel,96,3,2,3,3,0,0,0,0,48,32,9,0,0,0,648,264,4539,1506
+1,onceballadlarge,scrambled,common,96,4,2,4,5,1,2,2,0,40,43,13,0,0,1,733,368,5216,2439
+1,onceballadlarge,scrambled,novel,96,4,0,1,0,0,0,0,0,32,27,1,0,0,0,649,258,4532,1491
+1,onceballadlarge,exchange,common,96,1,1,0,0,0,0,0,0,1,4,0,0,3,37,739,365,5188,2525
+1,onceballadlarge,exchange,novel,96,3,2,2,0,0,0,0,0,19,17,2,0,0,4,648,254,4781,1617

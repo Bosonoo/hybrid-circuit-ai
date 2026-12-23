@@ -1,0 +1,7 @@
+author,seed,form,change,n,same,success,strict,short_all,complete,instant,delayed,role,tool,signal,detail,answer_job,answer_tool,answer_effect,concurrent,coherent
+barebriefbase,1,common,same_job,48,0,0,0,0,0,31,32,7,0,0,0,19,3,0,0,0
+barebriefbase,1,common,swap_device,48,0,0,0,0,0,31,32,0,0,0,0,0,0,0,0,0
+barebriefbase,1,common,swap_owner,48,0,0,0,0,0,33,34,0,0,0,0,3,12,2,0,0
+barebriefbase,1,novel,same_job,48,1,0,0,0,0,10,9,4,0,0,0,9,1,0,0,0
+barebriefbase,1,novel,swap_device,48,1,0,0,0,0,9,10,0,0,0,0,0,1,0,0,0
+barebriefbase,1,novel,swap_owner,48,1,0,0,0,0,10,9,0,0,0,0,0,11,3,0,0

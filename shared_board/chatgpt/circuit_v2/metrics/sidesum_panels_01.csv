@@ -20,6 +20,13 @@ barebriefbase,2,other,12,10,2,6,3,6,0,12,0
 barebriefbase,2,reset,12,1,12,0,0,0,0,12,0
 barebriefbase,2,first,96,1,96,0,0,0,0,96,0
 barebriefbase,2,both,384,7,328,0,0,0,0,384,0
+onceballadlarge,2,plain,12,2,11,2,0,2,0,12,0
+onceballadlarge,2,add,12,6,4,0,0,0,0,12,0
+onceballadlarge,2,symbol,12,9,2,0,1,1,1,12,0
+onceballadlarge,2,other,12,6,4,6,3,6,0,12,0
+onceballadlarge,2,reset,12,1,12,0,0,0,0,12,0
+onceballadlarge,2,first,96,1,96,0,0,0,0,96,0
+onceballadlarge,2,both,384,1,384,0,0,0,0,384,0
 barebriefbase,3,plain,12,3,6,4,0,4,0,12,0
 barebriefbase,3,add,12,8,3,0,0,0,1,12,0
 barebriefbase,3,symbol,12,6,4,0,0,0,0,12,0

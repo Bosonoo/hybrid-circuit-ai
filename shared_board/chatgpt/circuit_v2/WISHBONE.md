@@ -34,3 +34,26 @@ python -I -B wishbone_visit.py ROOT 1 again
 ```
 
 Run independently for 2 and 3. Adam 0.004 with global norm clip one, 1,024 updates × 32 four-turn histories and a further 32 single-message rehearsals per update. Delay is measured in incoming messages. This first study has neither elapsed clock time nor the writer's outgoing words feeding back during the interruption.
+
+## First replayed result
+
+There were 384 histories per panel. A group requires all four variants of a history including a correction, a hypothetical, an unrelated report and withdrawal. The three sets of revision phrases are crossed with two forms of the initial account. The newest set also changes the follow-up questions. The six panels reuse 24 worlds with four assignments each.
+
+| First fit, all four revisions right out of 96 | Practised revision | Earlier challenge | New revision and questions |
+|---|---:|---:|---:|
+| Kept intention, usual account | 85 | 9 | 3 |
+| Recomputed intention, usual account | 87 | 10 | 0 |
+| Kept intention, reworded account | 0 | 0 | 0 |
+| Recomputed intention, reworded account | 0 | 0 | 0 |
+
+That is **97/576 either way**. Sorting the local contacts got 70, and the small GRU control got 10. The first clean success already includes hand-coded clause boundaries, explicit channels and several auxiliary teaching targets. It does not earn credit for a typed sentence.
+
+The first failure on the hardest wording came well before the interruption. The complete first-turn score for the persistent treatment fell from 384 to zero on each reworded panel. This criterion includes how to update and whether to speak as well as the facts. With familiar initial wording, the same reader passed 374, 230 and 256 of 384 revision turns. After a cancellation, it proposed at least one unwanted reply to the four requests 0, 32 and 2 times out of 96 respectively. Count raw replies even when an earlier decision already failed.
+
+Earlier tasks regressed too. On active three-turn trials the reader fell from 1,673 to 1,432 of 2,592. It made 152 previously correct quiet trials wrong on the same task despite 209 repairs. All four treatments failed the earlier-skill and quiet checks. The overall numbers provide no basis for replacing the old controller. This is the **first** fit.
+
+[Seed decisions](metrics/wishbone_decision_01.csv) · [Cases by panel and intervention](metrics/wishbone_panels_01.csv) · [Prior skills](metrics/wishbone_earlier_01.csv) · [Comparison](metrics/wishbone_difference_01.csv). Use `python -I -B wishbone_scores.py` with the local evidence and `python -I -B test_wishbone_public.py --public` with only these public files.
+
+## Second seed
+
+The same order of treatments got 91/90/55/196 complete groups of 576. The recurrent control improved from last place to first. It completed 332/384 opening turns with unfamiliar accounts and familiar revision frames. The persistent circuit got 44, with all three role predictions right in 172. This separates a wrong action on the first turn from missing content. Every second fit failed both prior-skill tests. Results remain preliminary until the third independent training and replay.

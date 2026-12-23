@@ -1,5 +1,11 @@
 # Circuit V2 development results
 
+## Answering the right request before acting • 23 December UTC
+
+* **Aiming the hand and choosing the response remain different problems.** [BROADSHEET](metrics/broadsheet_decision_01.csv) 52M in three seeds completed 4/3/2 visits of 16 on the marked simulator. All complete visits were quiet. Delivery irrespective of meaning was 40/40, 40/40 and 35/40. The three smaller circuit results were 4/2/0 clean visits. [UNDERTONE](metrics/undertone_panels_01.csv) in the first large fit restored all eight greetings by replacing the inherited core state, but lost all three correct own-name answers. It is a diagnostic intervention.
+* **What should persist?** [WISHBONE](WISHBONE.md) semantic revisions, first two seeds. Of 576 complete groups the additional recurrent proposal got 97/91, renewed evidence 97/90, sorted contacts 70/55 and the local GRU 10/196. None preserved all earlier requirements. [FOREPLAN](metrics/foreplan_panels_01.csv) access to facts throughout writing got 39/39/41 familiar and 6/9/17 altered events of 48 in the three large authors. Four ticks got 0/2/0 and 1/2/1. The held factual projection tied continuous recomputation. There is still no demonstration that the writer needs an additional persistent plan.
+* **[FORESHADOW](FORESHADOW.md) is in progress.** Three new 52M language paths matched their starting behaviour at zero output gain, took actual small optimisation steps and repeated their two updates from the local save. The first full GPU course is underway with identical lessons across treatments. It has its own [cost limit](COSTS.md). No full course score at this cutoff.
+
 ## Keeping a decision through a new message • 23 December UTC
 
 * [UNPRESS](UNPRESS.md) first small seed. On 12 active-key interruptions the old hand left a visible character every time. [Revised contact](PINIONR.md) avoided ten edits. Both hands continued 11/12 positive requests. Two stop decisions still caused a submission, one follow-up regressed and no pair satisfied the old zero-motion gate. The earlier [geometric test](KEYEDGE.md) and [placement study](PINION.md) use supplied decisions.

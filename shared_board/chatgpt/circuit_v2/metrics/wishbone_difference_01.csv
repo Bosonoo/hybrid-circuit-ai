@@ -1,0 +1,13 @@
+seed,source,form,n,carry,renew,gain,enough
+1,practised,common,96,85,87,-2,0
+1,practised,novel,96,0,0,0,0
+1,challenged,common,96,9,10,-1,0
+1,challenged,novel,96,0,0,0,0
+1,new,common,96,3,0,3,0
+1,new,novel,96,0,0,0,0
+2,practised,common,96,91,90,1,0
+2,practised,novel,96,0,0,0,0
+2,challenged,common,96,0,0,0,0
+2,challenged,novel,96,0,0,0,0
+2,new,common,96,0,0,0,0
+2,new,novel,96,0,0,0,0

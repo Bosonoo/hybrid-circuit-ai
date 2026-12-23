@@ -1,0 +1,20 @@
+# Does an interruption defeat arithmetic, or was it already wrong?
+
+[Registration](LEDGER.md) · [Same frozen writer](BOOKSTAND.md) · [Interruption](HELDVOICE.md) · [Diagnostic](sidesum_run.py) · [Scoring](sidesum_scores.py)
+
+The aside in the earlier story experiment uses the base writer without adding the event readout. Compare that writer using the same twelve-piece limit, legal mask, greedy output and stop, before any story, after the first report, and after the first and competing reports. Replay fresh starts and check against the earlier 32 panels as their verified archives arrive. The exact arithmetic question recurs. Each of the 96 one-report and 384 two-report answers per fit shares the same target. Repetitions are useful interference tests, not hundreds of separate arithmetic facts. Verify the exact reply, spelling, first candidate rank, legal support, number of different answers, terminations and count of numeric replies. The original grade requires the spelled-out answer and a stop, ignoring case and trailing .!? punctuation. Do not count a number inside another answer as an exact reply.
+
+Use six sums, opposite operand orders and three expression forms. There are 12 entries in each form, with sums four to nine. A small extra panel includes the exact number word as a copying probe, weekdays and simple greetings. It does not enter the addition gate. Keep at least 10/12 on each form and the exact clean answer to two plus three, lose at most two points on that question after two reports, and reproduce the prior aside and the whole replay exactly. Questions may have been met in training. No general arithmetic claim.
+
+```powershell
+& $py -I -B -u sidesum_run.py $h $a $i exam
+& $py -I -B -u sidesum_run.py $h $a $i replay
+& $py -I -B sidesum_scores.py
+& $py -I -B test_sidesum_public.py --public
+```
+
+Use the corresponding BOOKSTAND actor and seed, dependencies and data root. These runs are local. No raw answers in Git.
+
+## First writer
+
+Small seed 1 missed the exact question alone, after one report (0/96) and after both reports (0/384), matching all 32 stored panels. Four of twelve plain arithmetic questions, zero of twelve in each alternate format. Twelve empty copies of the same question all gave one identical error. The 384 interrupted answers had fifteen different normalised forms. Both initial-capital and lower-case spellings were available. The first lower-case piece ranked first on the fresh question, which says little about the completed word. Neither a bare digit nor a numerical mention explained the failed cases. [Scores](metrics/sidesum_panels_01.csv). This is a failure of the clean skill as well. The joint gate stays failed.

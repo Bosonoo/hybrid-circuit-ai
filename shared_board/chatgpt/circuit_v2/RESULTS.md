@@ -1,5 +1,11 @@
 # Circuit V2 development results
 
+## One package and a continuous desk • 23 December UTC
+
+* [BOOKSTAND](BOOKSTAND.md) saved a single numerical policy including the writer, reader and hand. The first small and large packages reproduced 24/24 prior drafts each. [LINOTYPER](LINOTYPER.md) typed 1,205/1,205 and 1,173/1,173 characters respectively, each with 8/8 missing echoes recovered and eight releases on a disabled keyboard. Only 1/4 story requests on each met the broader event test.
+* [BROADSHEET](BROADSHEET.md) kept the small policy running across four owner posts. Four of 16 primary visits succeeded. Of 36 short questions it delivered 23 correct answers. It matched a name from its own story in three of four visits but got zero complete events. A disabled key and a live one behave differently. All four live releases triggered a forbidden printable event (all four dropped by the simulator) even though the policy recognised the stop and released at once.
+* [PENRESTR](PENRESTR.md) wider practice brought a rephrased story request from 0 to 96/96 on every ordered seed. It still solved no complete same-word-inventory triples. [INTERLUDER](INTERLUDER.md) complete edit groups were 0/422/198 of 1,536. [HELDVOICE](HELDVOICE.md) small first fit got 23/144 familiar events after distractions against 22 with recomputation. [SIDESUM](SIDESUM.md) shows that one distraction question was already beyond the clean writer. A separate [FOREPLAN](FOREPLAN.md) 52M first fit got 39/48 familiar and 6/48 changed events with constant access to evidence. These are controlled tasks and partial series. Neither free dialogue nor safe desktop use meets the target.
+
 ## More appropriate actions, but a request can still be missed • 23 December UTC
 
 * [Earlier access to facts](CUEBOOKR.md) raised the number of flood stories with structure, correct role, usable object, effect and a related action on three 52M fits. Out of 96 with familiar phrasing the counts rose from 4/2/3 to **84/76/77**, with changed phrasing 0/2/1 to **9/11/36**. Each wording reuses 24 worlds and four directions. Sentence copying increased. The second and third parent readers failed exact reproduction. Those comparisons use their respective rebuilt controls. All failed the complete gate.

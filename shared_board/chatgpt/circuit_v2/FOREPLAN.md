@@ -37,3 +37,7 @@ foreach ($phase in "exam","replay") {
 ## First completed replay
 
 Small circuit 1 can equivalently keep 192 currents once or recalculate on all 96 stories. Familiar full events out of 48 were 29 both ways, 0 on the four-piece pulse, 1 with removal after 24 and 0 with switched evidence. There were only three additional compatible actions for the donor item. The later spelling path still read its original values. Identifying the requested device fell in six cases when switching occupations. Reworded whole events were just 2 intact. Neither wording passed. The decision table records differences for pulse, erase and exchange. Read actual counts from [panels](metrics/foreplan_panels_01.csv).
+
+## First 52M fit
+
+On familiar wording, carry and continuous gave 39 complete events of 48, with identical output. The four-piece pulse gave zero. Removing just this projection at 24 gave 2. Swapping it gave zero for the original target and nine extra compatible actions on the donor's item. The occupation control lost one item. This clears the familiar causal screen for one author. On changed wording the corresponding event counts were 6, 6, 1, 1 and zero. The donor comparison there gained 15 but switching occupations lost eight items. Failed. This result favours sustained access over a brief pulse. The simple recalculation control already matches sustained access. It provides no advantage to storing a projection when the facts are unchanged.

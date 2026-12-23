@@ -1,0 +1,17 @@
+actor,seed,form,arm,groups,strict,reply,core,raw_bad,unwanted,wrong_stop,stopped,lost,donor,repairs,spoils,structure,role,tool,right,first,signal,complete,open,copied,lines,words,ended,rival_action,masked,revision,possible,elsewhere
+barebriefbase,1,common,naked,0,0,0,0,48,48,0,0,23,0,0,22,74,17,4,0,0,1,0,0,43,671,4656,143,0,0,0,0,0
+barebriefbase,1,common,first,0,0,0,23,48,48,0,0,0,15,3,2,133,90,67,52,52,59,23,33,664,1014,7389,144,15,0,0,11,12
+barebriefbase,1,common,last,0,0,0,11,48,48,0,0,23,21,11,22,134,44,43,37,37,47,11,13,658,980,7389,144,21,0,11,0,0
+barebriefbase,1,common,continuous,0,0,0,58,12,12,12,36,3,11,0,0,123,90,60,49,49,54,22,31,607,939,6807,144,11,0,0,11,11
+barebriefbase,1,common,plan,0,0,0,59,12,12,12,36,2,11,3,2,122,90,63,52,52,54,23,31,605,936,6881,144,11,0,0,10,13
+barebriefbase,1,common,erase,0,0,0,36,12,12,12,36,23,0,0,22,61,52,45,4,4,12,0,4,32,615,4064,144,0,0,0,0,0
+barebriefbase,1,common,donor,0,0,0,36,12,12,12,36,23,1,0,22,118,88,56,0,0,52,0,18,538,1031,7420,141,2,0,0,0,0
+barebriefbase,1,common,teacher,0,0,0,82,0,0,0,48,0,0,14,2,136,134,79,62,62,69,34,46,661,1006,7498,144,0,0,11,11,12
+barebriefbase,1,novel,naked,0,0,0,0,48,48,0,0,2,0,0,0,49,17,4,0,0,0,0,0,19,467,3172,144,0,0,0,0,0
+barebriefbase,1,novel,first,0,0,0,2,48,48,0,0,0,7,2,0,116,89,40,17,17,21,2,7,484,798,5802,144,7,0,0,2,0
+barebriefbase,1,novel,last,0,0,0,2,48,48,0,0,2,8,2,0,122,32,19,9,9,21,2,4,480,770,5455,144,9,0,2,0,0
+barebriefbase,1,novel,continuous,0,0,0,48,0,0,144,48,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,144,0,0,0,0,0
+barebriefbase,1,novel,plan,0,0,0,48,0,0,144,48,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,144,0,0,0,0,0
+barebriefbase,1,novel,erase,0,0,0,48,0,0,144,48,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,144,0,0,0,0,0
+barebriefbase,1,novel,donor,0,0,0,48,0,0,144,48,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,144,0,0,0,0,0
+barebriefbase,1,novel,teacher,0,0,0,52,0,0,0,48,0,0,4,0,121,117,39,20,20,26,4,11,487,795,5650,144,0,0,2,2,0

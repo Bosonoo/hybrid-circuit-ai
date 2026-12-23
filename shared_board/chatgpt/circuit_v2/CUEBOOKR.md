@@ -98,3 +98,7 @@ The broad event check combines structure, job, usable item, signal and action fr
 ## Replay update at snapshot 70
 
 The second small circuit now also has exact replay. It reached 47/96 and 0/96 combined events on the two wordings. All five fits in that snapshot have internal replays. The two reconstructed historical references remain ineligible for a fully matched pass.
+
+## Completed small circuit fits
+
+The three ordered small RC authors went from 0 / 0 / 1 to 58 / 47 / 52 of 96 on the broad familiar whole-event screen. The stricter registered measure gave 40 / 40 / 38 with the extra influence. On changed wording the broad comparison was 0 / 0 / 0 to 2 / 0 / 0. Earlier short answers there dropped 244→234, 246→232 and 253→246 of 288. Familiar sentence reuses rose from 47/759 to 544/762, 71/771 to 504/698 and 81/672 to 561/784. This remains a material common-wording improvement with a clear reuse cost. It does not show that the writers can generalise the plan. [Results](metrics/cuebookr_panels_01.csv).

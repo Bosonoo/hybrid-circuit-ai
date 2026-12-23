@@ -1,0 +1,8 @@
+actor,seed,group,n,different,mode,word,digit,mention,blank,ended,invalid
+barebriefbase,1,plain,12,4,5,4,0,4,0,12,0
+barebriefbase,1,add,12,9,2,0,0,0,0,12,0
+barebriefbase,1,symbol,12,6,7,0,0,0,0,12,0
+barebriefbase,1,other,12,11,2,5,2,5,0,12,0
+barebriefbase,1,reset,12,1,12,0,0,0,0,12,0
+barebriefbase,1,first,96,8,63,0,0,0,0,96,0
+barebriefbase,1,both,384,15,148,0,0,0,0,384,0

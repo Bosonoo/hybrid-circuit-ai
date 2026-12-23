@@ -44,3 +44,15 @@ The hand faithfully delivered a ten-character response to a request for silence,
 ## First large replay • the motor screen passes
 
 The 52M seed 1 writer and hand reproduced all 24 ordinary drafts on the marked screen. This includes four stories, two intentional silences and all 1,406 intended characters. The other 16 tests yielded eight recoveries after a dropped key and eight releases with no subsequent effect. The run had 72,982 ticks, 2,913 proposed contacts across visits, 38 snapshots during contact and two quiet snapshots. All 40 replays matched. Eleven short answers out of twelve were correct. Just six of eight earlier responses and zero of four stories met the content test. Delivery passes in this one fit. The combined test fails. The controller still relies on calibrated vision, supplied keyboard geometry and echo logic. A disappeared work surface differs from reading a text cancellation on an active work surface.
+
+## Second small circuit
+
+1,819/1,819 required characters, 8/8 drops recovered and 8/8 interruption releases. There was one unwanted response on an ordinary silence case. Of twelve short answers all were right, five of eight old tasks survived and zero of four story events passed. The author and the physical text agreed. The 87,765 simulation ticks and 39 held restarts cover the 40 independent visits including variants.
+
+## Third small circuit
+
+987/987 characters and all eight drops and eight releases successful across 52,534 ticks. Two unwanted answers, 12/12 short answers, 3/8 older outcomes, zero of four completed events. Forty restart sites with contact down reproduced. All three original small circuits failed the integrated gate, despite typing the text that they had proposed.
+
+## Second large circuit
+
+The 52M second fit delivered 1,198 of 1,198 characters, recovered eight drops and released after eight interruptions over 62,235 ticks. No unwanted response, 10/12 short replies, 7/8 previous tasks, 0/4 complete story events. It has one fact-complete story without the requisite compatible action. Motor criterion only.

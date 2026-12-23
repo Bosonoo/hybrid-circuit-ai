@@ -45,3 +45,11 @@ The second 52M run rebuilt a different earlier reader, despite reproducing all e
 ## First transfer to a different reader
 
 In large seed 2, with the historical reader, the extra 192 interactions learnt with the new reader shifted preferred action from 24 to 42 of 42 familiar paired sites and 18 to 28 of 29 unfamiliar sites. Exchanging the device reduces these to 1 and 3. This comparison is **ineligible** for the original matched claim. The source reader failed exact replication. The test examines probabilities at the preselected verb site with a prefix supplied. It cannot establish autonomous timing, drafting quality or safety.
+
+## Other paired sites
+
+Small seed 2 preferred compatible actions at 7→20 of 22 familiar sites and 9→14 of 14 changed sites. Only the familiar panel passes. In the third 52M cross-reader diagnostic the paired preference was 26→43 of 43 familiar sites and 19→32 of 35 changed sites. Instrument exchange left 0 and 4. One of 2,221 changed-prefix checks differed. Both third large panels are ineligible because the historical reader did not match. Preserve these failures and [case counts](metrics/beforeword_panels_01.csv) alongside the direction of change.
+
+## Last small circuit
+
+Third small seed 12→21 of 23 familiar sites, 3→4 of four changed sites. The familiar distribution passed. Four sites are insufficient under the registered criterion. No three-seed success on unfamiliar wording.

@@ -27,3 +27,11 @@ foreach ($phase in "exam","replay") {
 ```
 
 The public check independently recomputes per-instance delivery and withholding, comparisons to the unaided parent including losses, and the two decisions. No external application or content was accessed.
+
+## First small result, including negative controls
+
+The selective response correctly reproduced 24/24 drafts, 1,205 characters, 8/8 retries and 8/8 releases. Across all 40 synthetic visits there were 63,132 ticks and 37 restarts under contact, all reproduced exactly. Earlier requests 6→7 of eight, short answers 12→12 of twelve, complete stories 0→1 of four, unwanted reply 1→0. The earlier response lost no correct old answer. Using early access unconditionally cost one such answer while gaining one story. Practising the story role has not solved the original wording failure. The physical screen passes and combined visit fails. [Controls](metrics/linotyper_contrast_01.csv) · [Delivery](metrics/linotyper_panels_01.csv).
+
+## First 52M comparison
+
+1,173/1,173 characters on 24 ordinary visits, 8/8 drops and 8/8 releases over 62,494 ticks. No unwanted silent reply, no lost earlier correct answer, 11/12 short, 6/8 older, 1/4 fact-complete and action-compatible. Old motor and replay evidence holds. The story changed from zero to one on four specific visits and failed the joint criterion. This single comparison is too small to estimate an open-ended writing gain.

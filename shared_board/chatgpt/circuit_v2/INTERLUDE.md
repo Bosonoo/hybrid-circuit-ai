@@ -27,3 +27,20 @@ foreach ($i in 1,2,3) {
 ```
 
 The test consumes only the numeric tables once produced. The first four-update sample of each arm ran, with serial and closed decisions identical. The full runs need independent replay. Using these decisions for an actual delayed story is a separate experiment.
+
+## First intervention screen
+
+The first ordered circuit got 2,198 of 3,270 unique messages correct. Error by operation matters more than that total. It took **zero** of the 2,304 occurrences of a genuine correction, retaining all possibilities and all reports about another story. The GRU took 1,278. No model solved both sides of any of the 1,152 repeated minimal contrasts. This fails before generation. These are operation labels, separately assisted, and there are many repetitions of each sentence frame. [Conditions](metrics/interlude_panels_01.csv) · [Decisions](metrics/interlude_decision_01.csv).
+
+## All three fits
+
+Each row covers 2,304 occurrences per edit kind. The same turns recur across different earlier histories. These are permission decisions on individual messages. See [per-message readings](metrics/interlude_votes_01.csv) and [the joint recount](test_interlude_public.py).
+
+| Arm | Genuine correction accepted | Imagined change kept separate | Other story kept separate | Cancels | Initial deposit of 192 |
+|---|---|---|---|---|---|
+| RC | 0 / 0 / 432 | 2304 / 2304 / 2016 | 2304 / 2304 / 2004 | 1464 / 1584 / 1941 | 169 / 131 / 118 |
+| GRU | 1278 / 1263 / 144 | 300 / 864 / 432 | 1152 / 369 / 1446 | 1875 / 1728 / 720 | 96 / 153 / 96 |
+| Sorted | 168 / 552 / 504 | 1740 / 2112 / 2292 | 1992 / 1692 / 2076 | 2160 / 2304 / 2304 | 168 / 96 / 136 |
+| Shuffled labels | 0 / 0 / 9 | 2304 / 2304 / 2292 | 2304 / 2304 / 2280 | 0 / 0 / 0 | 0 / 0 / 2 |
+
+All 12 replays agreed. None solved both sides of even one equal-piece opposition. The operation target is not being learnt in a form that reliably generalises. The strong protection scores are explained in part by failing to take any correction. [HELDVOICE](HELDVOICE.md) measures the cost to an actual story.

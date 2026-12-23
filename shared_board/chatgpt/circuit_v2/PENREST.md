@@ -35,3 +35,7 @@ Seed 1's ordered circuit separated 635/1,008 pairs including 181 of the 324 iden
 ## Wording and repeats
 
 Ordered circuit seed 2 separated 581/1,008 pairs and 156/324 with identical bags, with 260 negative errors and 803 valid openings. GRU separated 406 and 46, with 326 negative errors and 685 openings. Across seeds 1 and 2 the ordered circuit classified all 96 familiar story requests as stories and none of the 96 changed requests. These are 96 repeats of just one fresh request sentence in different circumstances. Neither seed demonstrates a general misunderstanding of unfamiliar phrasing from this one observation. The accompanying paired safety failures make both models ineligible.
+
+## Three replays
+
+The ordered circuit separated 181/156/90 of 324 pairs with the same bag of pieces. GRU 118/46/74. Sorting scored zero on every seed. On all 1,008 pairs the ordered circuit got both sides right 635/581/382 times and GRU 514/406/419. Each circuit seed recognised 96/96 stories with the old request and 0/96 with the single changed request. The matched GRU recognised 5/92/1 of the changed requests. Circuit false openings on the 1,008 withheld negatives were 325/260/362 and earlier correctly silent 16/14/11 of 24. All failed. Changing order clearly has an effect. The user cannot rely on restraint even on this small artificial vocabulary.

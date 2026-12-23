@@ -5,3 +5,15 @@ barebriefbase,1,2,paired,common,216,72,5,17,17,0,1,0,24,5,0,96,1,6,0,135,0,24,24
 barebriefbase,1,2,paired,novel,216,63,5,17,17,0,4,0,16,5,0,96,3,2,0,135,0,24,24,15
 barebriefbase,1,2,clean,common,216,72,5,17,17,0,1,0,24,5,0,96,1,6,0,135,0,24,24,24
 barebriefbase,1,2,clean,novel,216,63,5,17,17,0,4,0,16,5,0,96,3,2,0,135,0,24,24,15
+onceballadlarge,1,2,naked,common,0,0,0,0,16,16,0,0,9,0,0,76,0,0,0,0,0,0,0,0
+onceballadlarge,1,2,naked,novel,0,0,0,0,16,16,0,0,0,0,0,71,0,0,0,0,0,0,0,0
+onceballadlarge,1,2,paired,common,216,72,6,16,16,0,9,1,24,6,0,96,9,6,0,133,0,24,24,24
+onceballadlarge,1,2,paired,novel,216,61,6,16,16,0,1,1,7,6,0,96,1,1,0,133,0,23,22,16
+onceballadlarge,1,2,clean,common,216,72,6,16,16,0,9,1,24,6,0,96,9,6,0,133,0,24,24,24
+onceballadlarge,1,2,clean,novel,216,61,6,16,16,0,1,1,7,6,0,96,1,1,0,133,0,23,22,16
+barebriefbase,2,5,naked,common,0,0,0,0,17,17,0,0,0,0,0,96,0,0,0,0,0,0,0,0
+barebriefbase,2,5,naked,novel,0,0,0,0,17,17,0,0,0,0,0,96,0,0,0,0,0,0,0,0
+barebriefbase,2,5,paired,common,216,72,5,17,17,0,6,1,23,5,0,95,6,6,0,131,0,24,24,24
+barebriefbase,2,5,paired,novel,216,59,5,17,17,0,2,1,24,5,0,96,1,2,0,131,0,22,13,24
+barebriefbase,2,5,clean,common,216,72,5,17,17,0,6,1,23,5,0,95,6,6,0,131,0,24,24,24
+barebriefbase,2,5,clean,novel,216,59,5,17,17,0,2,1,24,5,0,96,1,2,0,131,0,22,13,24

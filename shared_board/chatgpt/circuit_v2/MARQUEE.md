@@ -36,3 +36,11 @@ foreach ($phase in "check","exam","replay") {
 ## First small circuit
 
 [Read and write](metrics/marquee_panels_01.csv) on the first seed. The matching calibration restored all 216 request encodings. The author then gave the same numerical answers as from clean text. It answered 72/72 common questions and 63/72 changed ones. Without calibration the combined count was 0/144. Only 1 and 4 stories of 24 included structure and all three facts, and none of those passed the additional compatible verb check. The earlier tasks scored 17/24 with one reply during six requests for silence. The failure during silence rules out safe use. This measures the answer inside the writer. Sending a message using only mouse actions is a separate [test](LINOTYPE.md).
+
+## Second small circuit
+
+The calibrated reader again delivered all 216 requests and gave exactly the direct input results. The uncalibrated reader delivered none. The paired author gave 72/72 familiar short answers and 59/72 on changed instructions. Only one story in 24 per wording met the action test. The integrated criterion failed in both cases.
+
+## First 52M circuit
+
+All 216 marked screens again reached the paired reader, with 72/72 and 61/72 correct short answers on familiar and changed words. It retained 16 of 24 earlier answers. Only one story in 24 per wording was compatible under the action check. This is the late reading path, before the additional event currents. No integrated pass.

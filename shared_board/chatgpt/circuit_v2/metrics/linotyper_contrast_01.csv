@@ -1,0 +1,11 @@
+author,seed,face,mode,older,wrong_voice,whole,facts,answers,loss,gain,old_loss,old_gain
+barebriefbase,1,2,original,6,1,0,0,12,0,0,0,0
+barebriefbase,1,2,full,5,1,1,1,12,1,1,1,0
+barebriefbase,1,2,selected,7,0,1,1,12,0,2,0,1
+barebriefbase,1,2,silence,7,0,0,0,12,0,1,0,1
+barebriefbase,1,2,story,6,1,1,1,12,0,1,0,0
+onceballadlarge,1,2,original,6,0,0,0,11,0,0,0,0
+onceballadlarge,1,2,full,6,0,1,1,11,0,1,0,0
+onceballadlarge,1,2,selected,6,0,1,1,11,0,1,0,0
+onceballadlarge,1,2,silence,6,0,0,0,11,0,0,0,0
+onceballadlarge,1,2,story,6,0,1,1,11,0,1,0,0

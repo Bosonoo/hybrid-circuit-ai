@@ -31,6 +31,14 @@ seed,author,arm,form,n,verb,phrase,consequence,facts,applied,original,consistent
 2,onceballadlarge,permuted,novel,96,7,10,27,11,3,1,1,0,64,29,43,0,0,0,676,436,4946,3219
 2,onceballadlarge,exchange,common,96,0,0,10,67,0,0,0,0,96,78,80,0,0,0,737,442,5412,3330
 2,onceballadlarge,exchange,novel,96,2,1,7,4,0,0,0,0,54,21,29,0,0,0,689,433,5018,3151
+3,barebriefbase,base,common,96,3,0,0,15,1,0,0,0,89,59,22,0,0,0,672,81,4563,334
+3,barebriefbase,base,novel,96,0,0,0,0,0,0,0,0,46,9,0,0,0,0,441,32,2846,110
+3,barebriefbase,linked,common,96,55,56,61,58,48,46,43,34,96,71,67,0,0,0,784,561,5558,4025
+3,barebriefbase,linked,novel,96,2,4,9,0,0,0,0,0,44,5,15,0,0,0,606,347,4075,1817
+3,barebriefbase,permuted,common,96,4,2,37,36,3,7,4,0,95,62,50,0,0,0,755,513,5364,3430
+3,barebriefbase,permuted,novel,96,2,2,6,0,0,0,0,0,58,5,7,0,0,0,627,374,4376,2302
+3,barebriefbase,exchange,common,96,1,1,1,20,0,0,0,0,96,64,33,0,0,0,789,461,5650,3196
+3,barebriefbase,exchange,novel,96,0,0,0,0,0,0,0,0,50,4,0,0,0,0,633,353,4326,1936
 3,onceballadlarge,base,common,96,4,1,13,21,3,1,1,1,89,73,28,0,0,0,703,373,5088,2462
 3,onceballadlarge,base,novel,96,5,1,6,5,1,0,0,0,66,55,10,0,0,0,714,370,4798,1866
 3,onceballadlarge,linked,common,96,71,83,85,80,65,71,71,57,95,90,84,0,0,0,727,565,5212,4339

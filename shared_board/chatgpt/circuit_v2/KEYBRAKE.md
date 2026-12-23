@@ -35,3 +35,7 @@ First linked control, seed one. Repeat / further / reversed owner wording had 3 
 ### Second seed, two reference panels by snapshot 83
 
 In the repeat and further control panels the old hand was held on three and four of four interruption cases respectively. In every held case it released promptly. All seven left unwanted input. The repeat panel produced six keys on cancellation and the further panel 42. There were no clean stop-and-continuation pairs. This is a deliberately hostile simulated test with a key already down. It counts both inappropriate contact release over a key and attempts to continue. The other notices and hand options remain separate.
+
+## The effect of changing the hand alone
+
+Seed one, actual held cancellations 3 / 3 / 3 on repeat, further and reverse. Stopping in place with the earlier hand had produced 3 / 3 / 7 unwanted letters. The revised hand moved off the key on a detected stop, leaving 0 / 0 / 5 letters. With the same intervention in seed two there were 3 / 4 / 4 actual held cases. The letters went from 6 / 42 / 28 to 4 / 40 / 28. Recognising cancellation is a separate bottleneck. On the reversed wording the paired decisions stayed at zero for each of these two seeds. No earlier failure is excused. The replacement notice, protection during continuing work and the third seed have their own comparisons.

@@ -33,3 +33,15 @@ The lightweight CPU-only build initially tripped the prior environment check. Th
 ## First small writer
 
 No full groups. On familiar wording the planned version completed 0/48 real changes, 10/48 imagined changes where it should keep the original, 13/48 reports concerning somebody else, and stayed silent on 36/48 cancellations. This is 23 of 144 expected stories, vs 22 by direct projection and 34 by supplying the right operation. Swapping the projection did not produce the required gain for the donor action. Under changed wording it stayed silent even when a story was expected, all 144 times. Perfect cancellation there carries very little information. Even the privileged operation gave only 4/144. All 384 arithmetic replies were wrong, making the joint history score necessarily zero. The [separate arithmetic screen](SIDESUM.md) is intended to locate that problem. [Measured branches](metrics/heldvoice_panels_01.csv).
+
+## Complete series • 23 December UTC
+
+All nine writers repeated, including the small GRU control. Each cell shows seeds 1 / 2 / 3 on the same histories. Per seed and panel there are 144 wanted stories and 48 cancelled stories. A correct cancellation cannot compensate for missing an active story. The author also had an intervening arithmetic question.
+
+| Planned path | Common stories /144 | Common real changes /48 | Common correct cancel /48 | New stories /144 | New correct cancel /48 |
+|---|---|---|---|---|---|
+| Small circuit |23 / 0 / 0|0 / 0 / 0|36 / 32 / 0|0 / 0 / 0|48 / 48 / 48|
+| 52M |64 / 0 / 3|0 / 0 / 1|36 / 32 / 0|0 / 0 / 0|48 / 48 / 48|
+| Small GRU |0 / 0 / 9|0 / 0 / 0|48 / 16 / 12|0 / 0 / 0|48 / 0 / 48|
+
+All 18 planned comparisons got zero complete four-way groups. The planned 52M writer's 64 familiar successes on seed one divided into 32 of 48 on the imagined version, 32 of 48 on the other story and none on a real change. It was silent on all 144 wanted reworded stories on each seed. Zero intervening arithmetic answers were correct on the planned path in any of the 18 comparisons. Weak arithmetic cannot by itself explain the failure on the story or the cancellations. Retaining a preselected answer alone did not work. The newer [evidence retention test](SECONDPOST.md) asks what can be done before that selection.

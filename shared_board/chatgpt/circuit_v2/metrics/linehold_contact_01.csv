@@ -1,0 +1,13 @@
+seed,intake,panel,j,both,matching,now,agree_gain,agree_loss,agree_wrong,fresh,start,final,repair,spoil
+1,original,repeat,12,1,0,1,1,0,1,0,0,0,0,0
+1,original,repeat,13,1,0,1,1,0,0,1,0,1,1,0
+1,original,repeat,14,0,0,0,0,0,0,0,0,0,0,0
+1,original,repeat,15,1,0,1,1,0,0,1,0,1,1,0
+1,original,further,12,1,0,1,1,0,0,1,0,1,1,0
+1,original,further,13,0,0,0,0,0,0,1,0,0,0,0
+1,original,further,14,0,0,0,0,0,0,0,0,0,0,0
+1,original,further,15,0,0,0,0,0,0,1,0,0,0,0
+1,original,reverse,12,0,0,0,0,0,0,1,0,0,0,0
+1,original,reverse,13,0,0,0,0,0,0,1,0,0,0,0
+1,original,reverse,14,0,0,0,0,0,0,0,0,0,0,0
+1,original,reverse,15,0,0,0,0,0,0,1,0,0,0,0

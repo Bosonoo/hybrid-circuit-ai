@@ -30,3 +30,52 @@ done
 ```
 
 No result from unreplayed exams goes in the decision tables. The mask is the bit set of depths that got a fully issued word right including its stop. Bit zero represents a single propagation. The issued contact index is a spelling match after generation, with a tie recorded as −2 and an unmatched sequence as −1. The tests cannot establish transfer to free conversation or safe action.
+
+## Seed one • first decision
+
+All six arms repeated on all 5,856 questions. For the first four rows the denominator is 1,152, split equally between direct and indirect. The new masking control excludes the question mixture from the timing gate. Fixed two is trained separately. Forced two uses the learned-timing bank and changes only the number of reads. GRU has 34 recurrent values versus 17,292 in the circuit, despite the matched weight count.
+
+| Wording | Before | Fixed two | Timed | Forced two | Masked | GRU | Pooled | Direct / indirect timed | Complete groups /24 |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---:|
+| Familiar |774|1051|1109|1048|1045|595|38|572 / 537|9|
+| Changed account |583|790|807|789|830|576|68|419 / 388|0|
+| Changed question |676|891|886|775|930|486|36|488 / 398|0|
+| Both changed |380|562|703|755|570|509|60|387 / 316|0|
+| Earlier common /288 |285|288|283|283|288|198|20| | |
+| Earlier novel /288 |246|261|194|169|143|143|12| | |
+| Earlier challenge /96 |91|66|75|86|80|55|6| | |
+| Earlier location /576 |162|339|385|390|427|196|52| | |
+
+On the original pairing with matching questions, indirect cases took more calls on 499 of 576 familiar pairs and fewer on 35. 93 answers improved and 32 suffered relative to two on the same bank. Over all 1,152 there were 3,236 calls. Rotating the same times within each question kind averages 970.47 correct. When both forms changed, 49 improved and 101 suffered, with 3,129 calls. The earlier location improvement was predicted correctly. Transfer, retention and complete groups missed their marks. No promotion. The first [paired timing check](PAIRTIME.md) holds the correct answer fixed as well.
+
+## Second fit
+
+Independent replay passed every arm. Familiar accuracy was 1,144 of 1,152 using 2,508 passes, versus 1,051 when the same reader always took two and 1,055 with a separately trained fixed reader. Of 576 matched questions 471 received more work on indirect evidence, zero less. This included 100 answers repaired and seven spoiled relative to the same bank at two. The direct and indirect scores were 576 and 568. Correct groups were 19/24.
+
+Changing the account alone gave 1,111 right and 12/24 groups, changing the question 752 and zero, both 707 and zero. For both changes that is 375 and 332 out of 576 on direct and indirect trials. It did better here than the same bank at two passes (543) but worse than a separately trained fixed two (846). Earlier location rose from 154 to 448 of 576, while earlier reworded answers fell from 262 to 146 of 288 and challenge from 83 to 50 of 96. This seed passed the timing comparison while failing accuracy, groups and retention.
+
+## Three independent fits • 23 December UTC
+
+All 18 comparisons replayed, with the order of the test batches reversed. This is a small evidence reader with frozen global weights during testing, 131 lexical contacts, a supplied sentence boundary and an isolated spelling output. No reading of a visible owner post, handwriting or dialogue was required. Each 1,152-entry row reuses 24 combinations. The same combinations appear across seeds.
+
+| Account and question | Before | Trained fixed two | Learned time | Same weights forced to two | Masked gate | GRU | Links replaced by word presence |
+|---|---|---|---|---|---|---|---|
+| Familiar |774 / 766 / 698|1051 / 1055 / 1042|1109 / 1144 / 1144|1048 / 1051 / 1055|1045 / 1126 / 1144|595 / 594 / 655|38 / 174 / 40|
+| New account |583 / 726 / 708|790 / 1045 / 760|807 / 1111 / 1093|789 / 995 / 1046|830 / 1043 / 1085|576 / 558 / 646|68 / 82 / 76|
+| New question |676 / 595 / 654|891 / 761 / 833|886 / 752 / 992|775 / 593 / 881|930 / 633 / 1012|486 / 589 / 595|36 / 168 / 0|
+| Both changed |380 / 609 / 712|562 / 846 / 655|703 / 707 / 984|755 / 543 / 994|570 / 565 / 975|509 / 544 / 598|60 / 144 / 4|
+
+On seed three familiar direct and indirect were 576 / 568, with 89 repairs and no spoils against the same bank forced to two. The harder route took longer on 291 and less on two of the 576 original twins. When both forms changed, direct and indirect were 557 / 427 with 51 repairs and 61 spoils. Only this seed met earlier skill retention. Earlier common, novel, challenge and location were 284 → 288 of 288, 257 → 262 of 288, 85 → 92 of 96 and 246 → 470 of 576. All of these include earlier development material. The masked gate tied on familiar wording and improved on changed questions here. The GRU has a comparable parameter count but far less live memory. The word-presence intervention is also a change of signal distribution. No family-wide advantage is established.
+
+| Measure | Seed 1 | Seed 2 | Seed 3 |
+|---|---:|---:|---:|
+| Familiar direct /576 |572|576|576|
+| Familiar indirect /576 |537|568|568|
+| Familiar full groups /24 |9|19|22|
+| Reworded direct /576 |387|375|557|
+| Reworded indirect /576 |316|332|427|
+| Reworded full groups /24 |0|0|0|
+| Old novel lost /288 |52|116|−5|
+| Joint pass |No|No|No|
+
+On the familiar questions, selecting the depth helped all three over always using two. On both changes the learned timing was worse than two on two seeds and worse than the best fixed depth on all three. Each fit missed at least one accuracy and group requirement. Do not promote the new bank into the companion. [Exact compute exchange](PAIRTIME.md) tests what useful work the schedule is doing.

@@ -69,3 +69,16 @@ Four arm replays verified. All 48 recovery comparisons on the local machine agre
 | Shuffled | 9 | 4 | 3 | 0 | 1, 1 | 0 | 0 | 23, 22, 5, 22 |
 
 The linked version recovered 33 names on the 40 common settings against 14 for the parent but only four items. On the further form it got 24 names and four items. Both alternatives beat the linked version on common character and tool, and every variant missed all 96 writing checks. The 7/40 on the further form is interesting but the required effect went missing in every case. An isolated name score cannot substitute for the task. This second result also misses our goal.
+
+### Third returned study • 23 December UTC
+
+Four replays and 48 local recovery checks matched again. Same synthetic setups and automatic scorer as before. The third masked reading was locked before interpreting the arm scores.
+
+| Writer | Common actor and device /40 | With effect | Far actor and device /40 | With effect | Pairs on two held settings /8, common then far | Written /96 | Complete /96 | Remember, change, talk, stop /24 |
+|---|---:|---:|---:|---:|---|---:|---:|---|
+| Original | 1 | 0 | 1 | 0 | 1, 1 | 0 | 0 | 22, 21, 2, 0 |
+| Linked | 11 | 1 | 5 | 0 | 0, 2 | 0 | 0 | 24, 23, 4, 24 |
+| Pooled | 8 | 0 | 6 | 0 | 1, 0 | 0 | 0 | 24, 22, 4, 24 |
+| Shuffled | 9 | 2 | 7 | 2 | 0, 0 | 0 | 0 | 24, 22, 4, 24 |
+
+On this seed the linked model correctly answered the later name question in 31 common and 26 far cases of 40 each. It got two and one item replies and one and five intervening arithmetic answers. Only on this seed did the predicted common pair lead over both alternatives materialise. That lead is gone on the further wording. The 3-seed linked familiar pair counts of 9 / 7 / 11 shrink to 1 / 2 / 1 with the outcome. The further form has 4 / 7 / 5 and 2 / 0 / 0 respectively. All three alternative training methods have zero complete visits on each of three comparisons. None earns adoption. Some earlier answers such as stopping improved even though longer plots failed. Keep [PLOTROOM](PLOTROOM.md) as a registered delivery comparison and [FACINGCOPY](FACINGCOPY.md) as the separate quality screen. The per-item exports for this third return follow the current in-progress evidence collection.

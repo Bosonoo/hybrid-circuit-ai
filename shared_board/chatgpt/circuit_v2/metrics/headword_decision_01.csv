@@ -1,6 +1,8 @@
 seed,arm,practice_name,practice_device,problem_lead
+1,original,0,0,12
 1,plain,0,0,38
 1,focus,0,0,46
+1,contrast,0,0,58
 2,original,0,0,0
 2,plain,0,1,64
 2,focus,0,1,10

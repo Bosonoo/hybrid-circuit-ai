@@ -4,3 +4,4 @@ seed,arm,after,over_empty,strict,extra,retain,immediate,meets
 3,live,-1,-1,0,1,-1,0,0
 1,linked,5,6,1,0,2,3,0
 2,linked,1,1,1,4,-1,1,0
+3,linked,-1,-1,0,0,1,1,0

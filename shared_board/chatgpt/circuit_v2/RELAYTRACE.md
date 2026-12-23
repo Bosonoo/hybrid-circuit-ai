@@ -11,3 +11,11 @@ Count the difference between learned stopping and the average of every reassignm
 On the combined old forms the learned and fixed type choices matched 576/576, including the same 517 successful replies. Fifty questions were missed by every one of the eight paths, leaving 526/576 as the most a perfect selector could get from these paths. For the new location tasks the circuit got 177/576 and the selector ceiling was 250. Among the 533 location responses which were exactly the same at seven and eight passes, 387 were wrong. Settling on an answer did not certify it.
 
 For public reconstruction run `python -I -B relaytrace_scores.py` after the RELAYTIME tables are available, then `python -I -B test_relaytrace_public.py --public`. The confidence column tests the dominant contact mass before combining with the writer. It is distinct from the probability of the final issued spelling.
+
+## First-seed replay
+
+Large model recovery verified. The small circuit also followed the simple fixed-by-kind rule in all 576 main decisions and all 576 location decisions. It scored 514 and 188 in those sets, with 55 and 315 answers out of reach of any of the eight steps. On new locations its final two choices agreed 531 times and were wrong together 355 times. The small GRU got 290 and 96 respectively from its ordinary single output. The recurrence cost on that model is not captured by a count of relay steps. None met this comparison. The further [PAIRTIME](PAIRTIME.md) intervention on the separate variable-distance test has a different answer about when allocation helps.
+
+## Group check
+
+The first public check incorrectly required the number of completed blocks to be the same in two different reports. RELAYTRACE keeps the 24 common and 24 novel blocks separate on its combined line. RELAYTIME requires all 24 responses across the two wordings for each of 24 blocks. Corrected the verifier to reconstruct both the sum of successes and their intersection from the individual answers. Checked both against their respective tables. No result or pass mark changed.

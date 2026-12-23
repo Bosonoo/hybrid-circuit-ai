@@ -28,3 +28,13 @@ The second seed completed before the first. On 40 practised requests plain, focu
 ## Seed three • supervised currents only
 
 On the 40 practice examples plain, focus and contrast got 9 / 6 / 8 people, 8 / 12 / 8 tools and 2 / 2 / 3 pairs. Replacing the people alone with reserved names gave 3 / 2 / 2 people and 6 / 11 / 6 tools. No opposing ownership pair had both people's answers right in either comparison. With all four changes the person totals were 4 / 5 / 4 and the tool totals 10 / 12 / 12. The intent totals were 40 in every case. No practised person or tool gate passed here. The strong device result on the second seed was not a property of all the authors. The untrained readout remains a pipeline control.
+
+## Seed one and all-seed result
+
+In plain / focus / contrast order the first author identified 15 / 19 / 14 practised people and 29 / 22 / 29 tools of 40. For opposing ownership pairs it got both people right 0 / 0 / 0 out of 20. Replacing the names alone led to 5 / 9 / 5 people and 27 / 23 / 28 tools. All four wording factors together gave 7 / 8 / 7 people and 19 / 17 / 21 tools. All three trained versions got 40 request types correct even on that last set. The untouched head is a random control.
+
+No arm on any seed passed the practice name test. Unfamiliar words did not explain the ownership failure on questions with the original names. Learning the broad request type is markedly easier than learning which actor belongs in the answer. This is a supervised probe inside the author. It cannot tell us that improving the probe will make the writer say the correct thing.
+
+## Predicted problem versus request wording
+
+Across 320 paired changes per factor, the extra net losses on the device probe from changing the problem rather than the request were 38 / 64 / 56 in plain, 46 / 10 / 28 in focus and 58 / 38 / 68 in contrast. All nine signs agree with the prediction. Those are aggregate paired errors. The stricter requirement of a substantial effect at both ends of the other wording factors is separate.

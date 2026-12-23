@@ -33,3 +33,14 @@ Ordinary transfers improved from 7 to 85 of 96 opposing pairs. New combinations 
 | Direction |93|69|52|19|12|22|6|24|
 
 Short assigned stories improved 5 → 15 of 24 individually and 1 → 5 of 12 on both sides together. Here 182/217 sentences occurred in practice. Testing the short assigned event is useful. It cannot establish better long-form writing. The loss of 58 joined-clause answers and eleven of 24 earlier recall answers rules out adoption. All 450 result batches were checked through the scorer, including negative controls. The third writer remains pending.
+
+## Third writer and decision • 23 December UTC
+
+All 450 batches repeated in a fresh process. Transfer pairs rose from 4 to 72 on ordinary examples and 2 to 76 on fresh combinations out of 96 each. On the latter the change repaired 75 and spoiled one, with the best alternative at 24. With new verbs the result went from 1 to 6, below the strongest control at 9. On these unseen verbs one direction scored 12 versus 89 in the other.
+
+| Seed three | Common | Active | Passive | Joined | Remember | Correct a fact | Talk | Stop |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Prior |72|69|16|58|24|23|7|24|
+| Direction |81|59|47|27|24|22|7|24|
+
+Assigned story success went from 9 to 12 of 24, and paired success from zero to four out of 12. Here 165 of 205 sentence occurrences matched practice. This is useful progress on the specified reversal. All three lost at least 31 joined-clause answers and all three missed the unfamiliar-verb gate. None qualified. Pursue the narrower [CUSTODY](CUSTODY.md) test of which links a change should affect. Leave the general author and the V2.5 candidate unchanged.

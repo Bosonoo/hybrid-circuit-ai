@@ -39,3 +39,7 @@ done
 ```
 
 For a small repeatability check use `original repeat probe` after the first seed number. The stronger historical stop-and-go test still applies. The earlier raw-attempt measure counts withdrawal motion as an attempt on a quiet turn. The clean score allows withdrawal alone and separately counts any typed mark.
+
+## First local comparison • one panel
+
+Replayed all eight branches on the original intake, seed 1, prior layout. Of the four requests to continue, three reached the field under both conditions. Zero of those three retained the fresh wording before the hold, all three after. Two answers became correct and one was still wrong even though preserved. No new unsafe turn or later lost answer appeared. Neither the full contact gate nor the strict visit gate passed. This is an early observation on familiar wording, before the other panels and seeds.

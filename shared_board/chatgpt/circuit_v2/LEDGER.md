@@ -2,6 +2,54 @@
 
 Earlier registers, unchanged and in reverse time order, are in [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-23 23:04:39 UTC • PAGEKEEP registration • carry the report into a later question
+
+Frozen 52M linked author plus two-pass question path, learned SECONDPOST memory return versus no return on the same weights, KEEPWORD and PINIONR under LINEHOLD at contact. [Cases, decisions, forecasts, costs and gates](PAGEKEEP.md). Same marked simulated interface, all seeds, matched visits, no rental or physical input. Expect gains on direct jobs and some releases, no combined success. Keep the timed option as a separate comparison.
+
+## 2026-12-23 23:03:50 UTC • SECONDPOST first replay • useful write timing remains tied to wording
+
+Seed one, 842/864 familiar, 81/96 groups. Both forms changed 289 and zero. The privileged timing diagnostic recovered 727 and 32, no carry 24 and zero. Opposing-state exchange transferred every paired answer, including errors, and sham matched. The first and the correction write both fail on novel material. [Study](SECONDPOST.md). Two seeds to follow. The archive cut during fitting, with the first complete comparison to follow as a supplement.
+
+## 2026-12-23 22:59:54 UTC • PLOTLINE and FACINGCOPY • third recovery and negative decision
+
+Three main fits, parent and controls back locally, 48/48 recovery comparisons agree on seed three. Locked the last 50 readings before unmasking. Linked versus original 6 vs 0 /48 assignments and 6 vs 9 /72 open. No net win on open writing in any seed. Linked got 11/40 common actors with tools, just one also with effect. Far 5 with zero. No complete story visit. All earlier baselines kept. [Numbers](PLOTLINE.md) and [reading](FACINGCOPY.md). No promotion and no extra rental. The first publication cut while this ran has fewer archived readers, to be followed by the full tables.
+
+## 2026-12-23 22:54:30 UTC • PLOTLINE last GPU recovery • seed 3
+
+Four exam and replay archives verified, 62,817,719 bytes. Released 22:53:27 UTC after 1,064.948 seconds. USD 0.114 on this order when checked. All 50 V2 workers confirmed closed. USD 30.443 posted, USD 80.606645 with provisions. See [costs](COSTS.md). Local numerical recovery and masked reading before attributing any quality results. No new rental.
+
+## 2026-12-23 22:49:44 UTC • HELDVOICE • final replay on 9 writers and 18 task panels
+
+Large planned writers 64 / 0 / 3 of 144 common stories and zero of 144 reworded on each fit. Real changes 0 / 0 / 1 of 48 common. Planned cancellation 36 / 32 / 0 common, all 48 reworded while refusing every wanted reworded story. Every planned fit also failed arithmetic. See [HELDVOICE](HELDVOICE.md) for small circuit and GRU. No promotion.
+
+## 2026-12-23 22:48:05 UTC • RELAYTIMER and PAIRTIME • three seeds closed, both criteria missed
+
+All 18 exams replayed. Learned timing vs two forced passes on the same weights, familiar 1,109 / 1,144 / 1,144 vs 1,048 / 1,051 / 1,055 of 1,152. Both reworded 703 / 707 / 984 vs 755 / 543 / 994. No complete 48-answer group under both changes. Identical-target timing exchanges cost 262 / 175 / 84 familiar and 122 / 112 / 29 reworded answers. The retrospective fixed-by-kind controls beat the learned times on all three both-reworded sets. Only the third protected earlier scores. [Reader comparison](RELAYTIMER.md) and [same-budget interventions](PAIRTIME.md). Learned timing carries useful information, no promotion.
+
+## 2026-12-23 22:43:12 UTC • HEADWORD, LINEHOLD, RELAYTIMER and PAIRTIME • early and completed checks
+
+HEADWORD replayed the first author. All three missed the practised name criterion. LINEHOLD first four continue cases 0 → 2 answers right, all three delivered under both now match their own uninterrupted text. RELAYTIMER seed two passes the timing comparison but loses 116/288 earlier novel answers net. Paired time exchange with same target drops 1,144 → 969 out of 1,152 on familiar material. Check [PAIRTIME](PAIRTIME.md) for the stronger baseline and [LINEHOLD](LINEHOLD.md) for the remaining cases.
+
+## 2026-12-23 22:36:36 UTC • PLOTLINE • third local verification and bounded writer order
+
+Three matched local fits verified, causal inputs and recovery checked. Numerical teaching package 17,489,920 bytes apart from the approved weights-only parent. Registered three-seed test still in progress. New 4090 provision USD 1.723125375. Earlier 49 orders closed. [Rates and governor](COSTS.md).
+
+## 2026-12-23 22:35:09 UTC • SECONDPOST • register learning which account to carry across posts
+
+[Plan, predictions and thresholds](SECONDPOST.md). Three seeds. A single write conductance controls the relationship evidence for later questions. Main fit receives delayed answer targets only. Compare supervision, word order, GRU switch, no carry, hold, erasure, donor and examiner operations. CPU, no new rental or change to the desk yet.
+
+## 2026-12-23 22:31:28 UTC • RELAYTIMER and PAIRTIME • seed one replayed with matched work
+
+Timed 1,109/1,152 on familiar recombinations at 3,236 calls. Forced two on the same bank 1,048, equal-work exchange 847, retrospective schedule by type 1,133. Both changes of wording 703 vs 755, 581, 828. Old novel 246 → 194 of 288, challenge 91 → 75 of 96. Small comparison reader only, no writer. Both miss registered requirements. [Scores](RELAYTIMER.md) and [control](PAIRTIME.md).
+
+## 2026-12-23 22:29:14 UTC • PAIRTIME • timing intervention registered on existing results
+
+[Protocol](PAIRTIME.md). Hold words, question, desired answer and joint compute constant. Exchange only the two stopping times. Compare also with the strongest post-hoc depth by question kind within budget and report all eight caps. Seed one aggregate seen, no new fit. Predict stronger evidence on familiar than on changed wording. No paid work.
+
+## 2026-12-23 22:28:07 UTC • TWILL • third writer confirmed, all three fail
+
+Seed 3 reproduced all 450 batches. Ordinary opposing handovers 4 → 72/96 and fresh combinations 2 → 76. Unfamiliar verbs 1 → 6 versus best alternative 9. For seeds 1 / 2 / 3, opposed short-story pairs 1 / 1 / 0 → 3 / 5 / 4 of 12. Earlier joined answers lost 35 / 58 / 31 of 96. Supports the limited follow-up criterion on familiar verbs. Do not install. [Details](TWILL.md).
+
 ## 2026-12-23 22:13:48 UTC • V2RELAYTIMER • pre-fit registration of the controlled timing revision
 
 [Same question, different route](RELAYTIMER.md). Vary whether the working item is identified directly or through a location while holding the bag of words, question and length fixed. First registered point of intervention is practice, with the same word bank architecture. Three seeds, equal-exposure fixed two, dynamic, masked gate and small GRU. Test the frozen parent, force all depths, reassign within question kind and remove co-occurrence. Expect the location score to improve, weaker held wording, no combined pass. CPU only.

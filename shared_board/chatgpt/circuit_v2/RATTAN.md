@@ -1,0 +1,34 @@
+# Can the person who owns the working tool use it in the story?
+
+Keep every WICKERR and WHETSTONE result and decision. New hypothesis. A signed local connection between a person and an item will help the writer give the right person an action, especially when the same words assign the same device to someone else. This can fail even when a separate classifier gets the answer. No exam-time classifications, supplied plan, filtered verb, answer replacement, search, sentence template or verifier. No graphics or motor credit for this direct-text study.
+
+Fix seeds 1/2/3. Use the same local forecast author and 128 WHETSTONE practice batches with exactly the same spelling targets, Adam, learning rate, order, eight epochs, rank, cap, split and replay. The WICKERR varied window and its pooled control come from exactly equal letter and auxiliary-label practice. Choose this comparison before seeing its replays. Discard all three classification outputs. Keep a 32 by 32 signed trace and delayed 32-value inquiry within the same recurrent state. Compute from the actual pieces of the present owner turn only, using the fixed existing tokenizer, its letter traces and word boundaries. Complete any pending keys at the reply boundary. Keep tanh of inquiry through the matrix and tanh of inquiry alone as 64 currents through the reply. The other 64 take pairwise averages of the live 128 forecast currents. All earlier memory, reply generation and personal associations in the main author continue. No new event trace across different requests in this comparison. Expect that to limit delayed results. The supplied user and reply boundaries are a real limitation.
+
+Three new fits per seed. Use linked, pooled, and linked with just the 64 relational channels shuffled in fitting using the existing bijection. Each gets the same extra state and fitting work. Compare against original local author and WHETSTONE live. During the exam keep the other history and sampling draws fixed. Transfer only the new currents separately between same-item opposite-owner twins and between opposite-working-item twins. Test sham, reversals of order on replay and exact continuation in a fresh process. Require zero-influence parity, shifted future invariance, exact target alignment, no classifier, teacher message or shortlist at inference, and equivalence to the streamed letter sensor to 0.001. Stop and report any integrity failure. Run a two-batch technical test before behaviour. Use local compute, zero new spend, 17 GiB free disk floor.
+
+Keep the FORESHADOW 3 × 96 questions per wording set, 96 direct stories per set, earlier skills and 128 delayed histories. Report whole stories, first usable event in order, prose overlap, causal exchanges, complete groups, unsolicited speech, stop and name retention. For each seed and wording require at least ten more broad events than each of pooled, shuffled, local original and live, ten strict ordered stories, three complete four-way groups, five fewer broad successes on each swap and at least five more opposite-owner pairs with the right first job than pooled. Keep the WHETSTONE regression limits relative to the local original. No new broken silence, answers to cancelled requests or loss of complete positive continuations. Even a positive result applies only to the designated worlds and wording families, not open storytelling. Predict better short job answers and more right job mentions on familiar accounts, but at least one failed event and interruption criterion. If role answers improve before stories do, inspect the actual writing before another fit.
+
+This is the [registered design](LEDGER.md) for an open experiment. See the original [forecast writer](FORESHADOW.md), [spoken output comparison](WHETSTONE.md) and [local connections](WICKERR.md). No new author has qualified.
+
+## Technical status
+
+The first two practice batches contain 62 owner turns. The original writer matched the new one at initialisation on 384 steps including changed-future checks. The streaming path and original word inputs agreed to within 0.000000239. The full 3,968 seed-one practice turns had a largest absolute error below 0.00000048. All three two-batch spelling fits reproduced the first post-restart epoch. Their final practice losses were 0.11945 / 0.12125 / 0.12131 for linked, pooled and shuffled. They are engineering checks only. Full comparisons remain open.
+
+The alphabet contains 4,088 base pieces and eight special positions. The leaky sensor uses a fixed numerical table of 4,096 × 209 constants. Each piece has at most one alphabetic run, with a possible leading delimiter. [The cell](rattan_cell.py) precomputes the same affine change as reading the constituent letters. The added region has 14,371 frozen parameters after discarding the learned class outputs and contributes 1,562 live values. [The converter](rattan_pack.py) checks every practice post and [the trainer](rattan_train.py) matches every target and the mask. [The reader](rattan_exam.py) carries one continuous state per stream, 30,015 values in total. A new message resets the local word and association region. The rest of the author continues. The examiner can exchange the 64 final currents through a separate diagnostic branch. No other state crosses histories. No received ground truth or answer candidates are used.
+
+Run after both the relevant WICKERR and WHETSTONE stages in the same local environment. The full comparison needs the original local forecast and the WHETSTONE live results for that seed. The test in a separate process reopens a saved numerical state from before writing, including the future sampling draws and frozen author identity. It also reruns all ordinary and exchanged panels in reverse order.
+
+```powershell
+$archive = $env:CIRCUIT_V2_HOME
+$seed = 1
+python -I -B rattan_pack.py $archive $seed tiny
+foreach ($arm in 'linked','pooled','shuffled') {
+    foreach ($leg in 'pre','fit') {
+        python -I -B rattan_train.py $archive $seed $arm cpu tiny $leg
+        if ($LASTEXITCODE) { throw $leg }
+    }
+}
+python -I -B rattan_exam.py $archive $seed cpu cuda linked tiny check
+```
+
+Use `full` instead of `tiny` for the packing and fitting stages of seeds 1 to 3, then run `rattan_exam.py` with `cpu cuda` and each arm followed by `full exam` then `full replay`. After the tables exist, use `python -I -B test_rattan_public.py --public` for independent recounts. The code and training checks precede the first publication of the measurement tables.

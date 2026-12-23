@@ -29,3 +29,11 @@ foreach ($part in 'probe','exam','replay') {
 ```
 
 Seed 1, forecast, first twelve original familiar contexts. All twelve stories and 36 short answers reproduced the source machine. This startup probe does not score any changed assignment.
+
+## First two comparisons
+
+In seed 1 on familiar language, rotating every job group made the forecast's starting job class right on 34, 36 and 33 of 96 instead of 3. Renewal changed 3 to 28, 33 and 31. For the same three rotations both job answers were right in just 4, 3 and 1 of 48 owner pairs on forecast, 4, 2 and 3 on renewal. Neither got a complete event pair on any of these rotations. Excluding some job and device combinations during practice seems to have affected the first prediction. Removing that difference does not explain away poor assignment of the person to the item. [WICKER](WICKER.md) tests local association. The original assignment reproduced 96 forecast and 93 renewal stories across machines, all within-host replays exact.
+
+## Second forecast seed
+
+On the familiar introductions the second seed predicted the right initial job on 2/96 within-group worlds and 44/96 for the east rotation. First job mentions were correct in 36 and 47. Only 5 and 3 stories respectively passed the broad event check. The other four rotations gave 2, 2, 3 and 4. The easier relationship raised an initial probe without establishing a whole-event improvement. [All rotations](metrics/crossgrain_panels_01.csv) preserve the unhelpful cases too.

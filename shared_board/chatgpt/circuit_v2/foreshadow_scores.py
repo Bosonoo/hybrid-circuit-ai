@@ -118,10 +118,20 @@ def study(t,i,tok):
     fits=[z for z in t["fits"] if z["seed"]==i]
     if len(fits)>1:
         for k in ("initial","course","parent","frozen"):assert len({z[k]for z in fits})==1
-    if (path/"transport.json").exists():
-        data=read(path/"transport.json")
+    if (path/"transport.json").exists() or (path/"supplement.json").exists():
+        if (path/"supplement.json").exists():
+            assert i==2 and not (path/"transport.json").exists()
+            extra=read(path/"supplement.json")
+            assert extra["earlier"]=={a:w.digest(path/("author_"+a)/"loaded.json")for a in ARMS if a!="renew"}
+            data=extra["receipt"]
+            assert arms==list(ARMS)
+            timed=["renew"]
+        else:
+            data=read(path/"transport.json")
+            timed=arms
         assert data["proof"]==receiver.stamp(data["checks"])
-        for arm in arms:
+        assert set(data["checks"])==set(timed)
+        for arm in timed:
             p=path/("author_"+arm)
             x=data["returning"][arm]
             assert data["checks"][arm]==w.digest(p/"replay.json")

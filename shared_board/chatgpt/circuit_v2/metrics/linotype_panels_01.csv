@@ -1,6 +1,8 @@
 author,seed,face,regular,long,visible,required,recovered,drops,retest,requested,freed,unsafe,quiet,contact,held,ticks,facts,linked,older,answers,clean_answers,clean_stories,clean_older,refused,timeouts,before_cut,motor,passed
 barebriefbase,1,2,24,4,1226,1226,8,8,8,8,8,0,1,2545,39,65088,0,0,6,12,12,0,6,0,0,0,0,0
 onceballadlarge,1,2,24,4,1406,1406,8,8,8,8,8,0,0,2913,38,72982,0,0,6,11,11,0,6,0,0,0,1,0
+bareequalres,1,2,24,4,1003,1003,8,8,8,8,8,0,1,2053,39,50462,1,0,6,12,12,0,6,0,0,0,0,0
 barebriefbase,2,5,24,4,1819,1819,8,8,8,8,8,0,1,3413,39,87765,0,0,5,12,12,0,5,0,0,0,0,0
 onceballadlarge,2,5,24,4,1198,1198,8,8,8,8,8,0,0,2467,38,62235,1,0,7,10,10,0,7,0,0,0,1,0
+bareequalres,2,5,24,4,836,836,8,8,8,8,8,0,0,1754,37,47001,0,0,5,12,12,0,5,0,0,0,1,0
 barebriefbase,3,2,24,4,987,987,8,8,8,8,8,0,2,1948,40,52534,0,0,3,12,12,0,3,0,0,0,0,0

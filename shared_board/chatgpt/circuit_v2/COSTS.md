@@ -640,3 +640,37 @@ First invoice USD 0.153 and total USD 27.686, updated to USD 0.157 and 27.690 at
 ## FORESHADOW second reservation • 09:35 UTC
 
 New 4090 quote including storage USD 0.408889 per hour. Limit USD 1.790625375 with contingency. 9,000-second independent deadline as before, no overlapping orders. The earlier USD 1.965625875 remains reserved as a ceiling even after removal. Same programmes, lesson size, exams and coarse hardware class, next independent seed.
+
+## FORESHADOW second release and third preflight • 09:58 UTC
+
+The session broke during the last fit. Three packets reached the host and were checked before the break. The fourth and a combined timing receipt did not. Removal confirmed at 09:56:51 UTC after 1,298.047 seconds. The earlier USD 0.157 was a partial posting. The first charge rose to 0.211 and the second was 0.141 then still settling. The full 09:58:18 inventory had 98 line items for 32 V2 assignments at USD 27.889. Including reserves the upper total is USD 47.484875 rounded up. The two earlier 4090 quote limits remain in that amount. Third preflight, with no order yet, USD 1.723126 upper bound for the next 4090 at USD 0.388889/h. Maintain all earlier cutoffs and require another actual price check.
+
+## FORESHADOW third reservation • 09:59:15 UTC
+
+The final price check yielded USD 0.371852/hour including storage. Upper allowance USD 1.6656255, putting the three reservations at USD 5.421876750 of the USD 12 series cap. Independent 9,000 s stop, no overlap. The first two leases have confirmed termination. With earlier provisions, USD 49.150501 rounded up is accounted for. This is a ceiling, not an invoice.
+
+## FORESHADOW startup failure • 10:09:28 UTC
+
+The third rental never connected during the ten-minute startup allowance. The caller released it at 10:09:28 UTC after 613.174 s total. No training data or weights transferred. At 10:09:36 the three invoice amounts visible were USD 0.211, 0.171 and 0.006. At 10:10:09 UTC 33 V2 assignments and 99 charges totalled USD 27.922. The provisional ceiling with retained reservations is unchanged. Two unrelated exited entries were left alone. Further checks remain subject to the original USD 12 limit, including all failed attempts. The orderless check for a single renewal comparison found five eligible 4090 offers starting at USD 0.408889/h. The failed and disconnected quotes are excluded. No new allowance.
+
+## FORESHADOW • one return repair • 10:11:50 UTC
+
+The live recheck for the one missing comparison in seed 2 gave USD 0.408889/hour with storage. Its provision including transfer and the buffer is USD 1.790625375. Series provision USD 7.212502125 of 12. V2 provision to date no more than USD 50.941127 including the earlier holds. Same independent time and cost limits. Do not rerun the three verified fits.
+
+## One missing comparison returned • 10:24 UTC
+
+The fourth FORESHADOW lease was removed after 741.141 s. Transfer preparation dominated the work. 162.6 s to reach the worker, all 52 parts transferred by 461.07 s, warm and final fits 15.155 and 68.908 s, exam and independent replay 35.054 and 35.121 s. The return was verified before release. The visible charges were USD 0.211, 0.171, 0.009 and 0.066 in order. USD 27.990 across 34 V2 assignments and 102 charges at 10:24:40. Provisions of USD 22.95113 still held. Two unrelated exited records excluded. For the replacement of the failed seed-3 startup, a no-order check found three single 4090 offers with a lowest USD 0.431112/h and USD 1.86563 buffered cost. Keep the maximum USD 2.50 per attempt, USD 12 across attempts and USD 160 working cap, with the remaining USD 40 set aside.
+
+## Third author, second startup • 10:25:33 UTC
+
+Repriced to USD 0.4311111/hour with storage, working allowance USD 1.865628. Reject the last replacement quote as well as the earlier failed listings. Hold USD 9.078130125 of the USD 12 FORESHADOW limit, V2 upper accounting approximately USD 52.807 including all earlier provisions. One lease only, independent cutoff at no more than 9,000 seconds. The fourth comparison for seed 2 came back in the separate previous packet.
+
+## Third author's four returns and closure • 10:42 UTC
+
+All four light and active payloads, 62,088,098 bytes total, recovered and verified before shutdown. Provider removal confirmed at 10:42:12 UTC after 999.295 s from order. First connection 33.2 s, last upload block at 273.03 s, original evaluation at about 320 s elapsed. The three post-restart fitting processes used 66.335, 66.112 and 68.284 s respectively. Idle, setup, transfers, failed and partial attempts count too. [Phase timings](metrics/foreshadow_clock_01.csv) are separate from end-to-end time.
+
+At 10:42:50 there were no project rentals. All 35 have confirmed removal, two unrelated exited entries unchanged. The 105 visible charges for V2 totalled USD 28.118. FORESHADOW in order USD 0.211, 0.171, 0.009, 0.076 and 0.118, USD 0.585 so far. Preserve the USD 24.688754 of provisions pending settlement. Total conservative account USD 52.806754. No further order is implied.
+
+## Settlement check on 23 December at 10:55:24 UTC
+
+The fifth FORESHADOW rental now shows USD 0.157. All five together show 0.624. Across 35 V2 rentals and 105 billing rows the total posted amount is USD 28.157 and remaining provisions USD 24.649754. This leaves the same conservative total of USD 52.806754. All project rentals have confirmed removal. The two unrelated exited entries were untouched. The WICKER, WILLOW, WICKERR, WHETSTONE and RATTAN work uses existing local equipment.

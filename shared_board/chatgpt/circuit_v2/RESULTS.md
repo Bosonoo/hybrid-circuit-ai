@@ -1,5 +1,15 @@
 # Circuit V2 development results
 
+## Can the writer say what its circuits have picked out? • 23 December UTC
+
+**The writer still loses the plot on fresh requests.** All figures below are in seed order. The same worlds appear in more than one condition.
+
+* [FORESHADOW](FORESHADOW.md) completed the 52M comparison. On each 96-story panel, teaching a forecast produced **4 / 5 / 3** broad events with familiar wording, **0 / 0 / 1** with new wording and **1 / 1 / 2** on a further set. Only **1 / 0 / 0** legitimate interrupted tasks of 96 resumed successfully. It matched 540/829, 515/818 and 543/826 sentences to practice on the familiar panel. No release.
+* [CANDLEWICK](CANDLEWICK.md) tracked the actual first mention. The trained internal readout indicated the right tool immediately beforehand on **66/71, 63/66, 72/72** familiar attempts. The writer gave it first on **27/71, 27/66, 27/72**. Another 25 / 30 / 24 stories lacked a recognised item. My prediction that the tool information would usually fade was wrong. The job forecast was rarely right to begin with.
+* [CROSSGRAIN](CROSSGRAIN.md) made pairings more familiar. In one rotation initial job predictions rose from 3 / 2 to 34 / 44 of 96 on the first two forecasts, while broad events went from 4 / 5 to 1 / 3. [LAMPDESK](LAMPDESK.md) put the writer in the visible keyboard simulation. The first two forecasts finished 1 / 0 of 16 main visits on the repeated panel and 0 / 0 further. The sole complete visit was quiet.
+* [WICKER](WICKER.md) isolated the relation between a person and their tool. The learned links solved 89 / 90 / 92 of 96 familiar arrangements and both swapped owners in 42 / 43 / 44 of 48 pairs, versus zero pairs with pooled currents or a small GRU. Rewording gave **0 / 4 / 5** arrangements. [WILLOW](WILLOW.md) restored the examiner's earlier search signal to get **86 / 88 / 88**, or restored just the ownership matrix to get **2 / 5 / 6**. This is a class-labelled diagnostic. The writer never received those examiner answers.
+* [WICKERR](WICKERR.md) is testing two ways to improve the inquiry. [WHETSTONE](WHETSTONE.md) and [RATTAN](RATTAN.md) are testing whether internal evidence can guide free spelling while preserving earlier conversation. Fitting or recovering a hidden classification earns no story, reading or motor credit. See [V2.5](V2_5.md) for the remaining integrated tests.
+
 ## When the right tool is available but the wrong word gets written • 23 December UTC
 
 * [FORESHADOW](FORESHADOW.md) first full 52M seed. The unchanged writer, recurrent addition, supervised forecast and renewed evidence got **0/3/4/5** broad events from 96 familiar prompts and **0/0/0/0** from 96 reworded prompts. On another set of phrasings the figures were 0/4/1/1. The forecast model got 17/128 interrupted histories. Sixteen were cancellations. **Only one of the 96 requests to continue succeeded.** The other trained arms also got just one. The forecast got 89/96 direct item questions, 40 job questions and 85 effects. Its earlier correction score fell from 21 to 14 of 24 while requested silence rose from zero to 24. No selection.

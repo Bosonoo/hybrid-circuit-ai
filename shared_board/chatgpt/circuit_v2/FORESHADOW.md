@@ -2,7 +2,7 @@
 
 [Predictions and pass lines](LEDGER.md) · [Smaller semantic test](WISHBONE.md) · [Earlier factual reader](CUEBOOKR.md) · [Costs](COSTS.md)
 
-The earlier writer could begin ringing a bell and then insert a lantern. Does it help to teach it to anticipate the whole event before it starts writing? Can it keep an unfinished idea when a second message intervenes? Test these separately. **In progress.** This is a language test on generated messages with supplied turn markers. Separate desk visits test the eye and hand. An answer here earns no desktop score.
+The earlier writer could begin ringing a bell and then insert a lantern. Does it help to teach it to anticipate the whole event before it starts writing? Can it keep an unfinished idea when a second message intervenes? Test these separately. **All three seeds completed. No candidate promoted.** This is a language test on generated messages with supplied turn markers. Separate desk visits test the eye and hand. An answer here earns no desktop score.
 
 ## One writer
 
@@ -75,3 +75,34 @@ python -I -B test_foreshadow_public.py --public
 [The first strict loader](foreshadow_restore.py) refused the unchanged author. The Linux and local builds gave different float32 rounding for the extra randomly initialised weights, even though the weights from that path back to spelling were all zero. [The corrected replay](foreshadow_initial.py) centres the same uniform samples before the multiplication on this path only. It checks the entire inherited parent, the zero weights into the output, the full set of initial trainable coefficients and the exact final network fingerprint. It changes no trained coefficient. A mismatch still stops the import. [Initialisation receipts](metrics/foreshadow_initial_01.csv) distinguish native and compatible representations. The fresh-process lettering comparison on the local CPU is a sample of twelve jobs per author. The full repeated exams were on GPU.
 
 [Panels](metrics/foreshadow_panels_01.csv) keep the auxiliary prediction and the written story separate. In each group of four worlds the identities and devices stay constant, while the owner and working device can change independently. [Interrupted histories](metrics/foreshadow_interrupt_01.csv) separate active tasks from cancellations. An author that always says nothing cannot pass. [Return of one interpretation from a twin](metrics/foreshadow_proposed_01.csv) is diagnostic. [Earlier tasks](metrics/foreshadow_preserved_01.csv) count both repairs and spoils. The lesson trains short assistant turns, corrections and controlled synthetic stories. It is too narrow to establish general conversation or an improvement on unrestricted writing.
+
+### Restoring a partial comparison
+
+The second return lost its connection during the last fit. The first three accepted packets still had their full replay checks. Reject partial results from a broken fit. [The single-arm packer](foreshadow_single.py) requires all three sealed predecessors, no earlier fourth comparison, identical parent and lesson, sufficient space and no active predecessor. It accepts only the missing renewal arm. A later independent worker repeated its two training phases and both exams from the registered initial condition. [The recovery reader](foreshadow_finish.py) checks its clocks and hashes, keeps the other three byte-identical, runs twelve new local replays and writes the supplemental local receipt.
+
+```powershell
+& $py -I -B foreshadow_finish.py $h 4
+& $py -I -B foreshadow_scores.py
+& $py -I -B test_foreshadow_public.py --public
+```
+
+In the above recovery command 4 is the local ordinal of the checked packet in this series. It is not a provider identifier. The [time table](metrics/foreshadow_clock_01.csv) includes timings only where the complete phase receipt exists. The separate [fit table](metrics/foreshadow_fits_01.csv) includes all verified training times from the returned files. No saving is assumed for a failed attempt.
+
+## All three seeds
+
+The [returned packets](metrics/foreshadow_exam_01.csv) passed full fresh-process replay on each training host. The twelve local spot checks for each of twelve authors reproduced all 144 sampled results. Nine fits ran 1,024 optimiser updates each with ten exactly repeated steps after the 64th. The other three authors were untrained references. All panel counts below are in seed order. The probes revisit the same small set of worlds.
+
+| Condition | Familiar complete events /96 | Reworded /96 | Far wording /96 | Right job /96 | Right item /96 | Right effect /96 | Complete positive resumptions /96 |
+|---|---|---|---|---|---|---|---|
+| Original | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 17, 10, 5 | 4, 2, 6 | 0, 0, 0 | 0, 0, 0 |
+| Persist | 3, 4, 0 | 0, 1, 1 | 4, 4, 4 | 45, 41, 41 | 54, 54, 50 | 48, 51, 57 | 1, 0, 0 |
+| Forecast | 4, 5, 3 | 0, 0, 1 | 1, 1, 2 | 40, 40, 36 | 89, 88, 89 | 85, 90, 91 | 1, 0, 0 |
+| Renew | 5, 2, 2 | 0, 0, 1 | 1, 1, 2 | 42, 41, 38 | 87, 87, 87 | 84, 90, 85 | 1, 0, 0 |
+
+Job, item and effect are **separate familiar one-word questions**. No condition scored even one complete four-way group of 24 on any wording. The supervised forecast got a large advantage on item and signal compared with plain persistence. The additional recurrence over renewed evidence showed no reliable improvement in event writing or holding a request. Swapping only the recurrent proposal altered 29, 63 and 49 of 96 far stories with the forecast. Altering prose need not make it correct.
+
+**The interruption comparison failed.** Forecast completed 17, 0 and 30 of 128 full visits. Of these, 16, 0 and 30 were cancellations. It withheld output on 84, 96 and 79 of 96 legitimate requests to resume. Neither a history count dominated by cancellations nor the 24/24 in its separate old stop test is a valid measure of readiness.
+
+**The writing comparison failed.** The supervised forecast matched 540/829, 515/818 and 543/826 familiar story sentences exactly to practice. The original had no such matches on this synthetic exercise and generally did not follow the expected form. There is no basis here for a claim of greater creativity, human-level prediction or long-term coherence. Earlier correction results of 21/19/21 moved to 14/22/24 of 24. Earlier ordinary replies remained low at 6/5/8 of 24. [The decision file](metrics/foreshadow_decision_01.csv) rejects all candidates.
+
+The [further tests](CANDLEWICK.md) track actual timing. [CROSSGRAIN](CROSSGRAIN.md) asks whether a distribution shift explains the occupation error. [WHETSTONE](WHETSTONE.md) tests better coupling of a proposal to spelling. [WICKER](WICKER.md) isolates how a relational signal could form, and [LAMPDESK](LAMPDESK.md) tests the original authors' physical delivery on the marked simulator. None rescues a FORESHADOW failure after the fact.

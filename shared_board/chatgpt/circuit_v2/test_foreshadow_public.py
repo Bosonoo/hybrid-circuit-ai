@@ -84,6 +84,16 @@ def test():
             assert v["repaired"]==v["event"]*(1-live["event"])
             assert v["spoiled"]==live["event"]*(1-v["event"])
             if how=="copy"or a=="renew":assert v["raw"]==live["raw"]
+    clock=load("clock")
+    for row in clock:
+        matches=[e for e in exams if e["seed"]==row["seed"] and e["arm"]==row["arm"]]
+        assert len(matches)==1 and (row["seed"]!=2 or row["arm"]=="renew")
+        assert len(row["return_hash"])==64 and (int(row["size"])>0)==(row["phase"]=="replay")
+    for e in exams:
+        times=[row for row in clock if row["seed"]==e["seed"]and row["arm"]==e["arm"]]
+        if times:
+            assert [r["phase"]for r in times]==([] if e["arm"]=="original" else ["pre","fit"])+["exam","replay"]
+            assert len({r["return_hash"]for r in times})==1
     sources=load("sources")
     assert sum(s["arms"]for s in sources)==len(exams)
     for s in sources:

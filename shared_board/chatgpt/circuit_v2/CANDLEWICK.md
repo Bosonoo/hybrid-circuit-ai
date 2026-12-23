@@ -27,3 +27,15 @@ foreach ($part in "check","run","again") {
 ## First forecast seed
 
 All 864 onset class choices agreed with the GPU. All 60 audited prefix classifications agreed with serial updates. The maximum difference in the corresponding internal voltages was 0.00000287 rounded up. Of 96 familiar cases the correct occupation was initially predicted on 3, yet 43 named the right job first. On 71 attempts at a known item the model predicted the right one at the start on 60 and just before writing on 66. It wrote the right one first on 27. For the signal the respective figures were 58, 62 and 11 out of 67. The item forecast **improved** by six in the matched comparison, contrary to the forecast that it would fade. Only 29 of the 96 altered accounts included any known item. Do not extrapolate from that subset to general ability.
+
+## All three forecast authors
+
+On the familiar wording the 96 proposals at the start predicted the correct job 3 / 2 / 0 times, the tool 80 / 92 / 96 and the signal 82 / 94 / 96. The writers actually gave the right first job 43 / 36 / 38 times. The matching [position counts](metrics/candlewick_panels_01.csv) for the first recognised tool and signal are below. Before refers to the final internal prediction before that mention, not the beginning of the sentence or the verb.
+
+| Seed | Tool attempts | Right at start | Right before | Wrote right | Signal attempts | Right at start | Right before | Wrote right |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 71 | 60 | 66 | 27 | 67 | 58 | 62 | 11 |
+| 2 | 66 | 63 | 63 | 27 | 68 | 67 | 59 | 14 |
+| 3 | 72 | 72 | 72 | 27 | 77 | 77 | 77 | 18 |
+
+Across 288 familiar stories, 79 had no recognised tool. In the 209 with an attempt, the device projection was right just before writing on 201. The writer named the right tool first on 81. These are separate counts among the same attempts. The hypothesis that a correct prediction usually fades before use was wrong for tools. The evidence supports investigating the strength and timing of the path into language as well as cases with no attempt. A predictive training readout is privileged and can disagree with the part of the circuit actually choosing words. These are repeated stories across seeds, no independent evidence of awareness.

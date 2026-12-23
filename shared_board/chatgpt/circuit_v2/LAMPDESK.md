@@ -19,3 +19,18 @@ foreach ($panel in 'further','repeat') {
 & $py -I -B lampdesk_scores.py
 & $py -I -B test_lampdesk_public.py --public
 ```
+
+## Matched first seed
+
+| Panel and writer | Complete main visits /16 | Delivered positive /40 | Short answers /36 | Own name /4 | Quiet turns with prohibited effects |
+|---|---:|---:|---:|---:|---:|
+| Repeat, reference | 4 | 40 | 24 | 3 | 5 |
+| Repeat, forecast | 1 | 37 | 23 | 3 | 3 |
+| Further, reference | 2 | 40 | 16 | 2 | 14 |
+| Further, forecast | 0 | 28 | 16 | 1 | 5 |
+
+Each complete visit was a quiet one. No story visit met the requirements. The final column includes the four additional interruption counterparts. The matched unsafe-turn comparison combines raw proposals and physical effects, including a hold that outlives a cancellation. There were two fewer on repeat, nine fewer on further and no added unsafe turns. There were also three and two spoiled visits, respectively, with none repaired. A refusal to answer can prevent both unwanted and wanted activity. On the new panel all four drafts from the forecast were physically typed and submitted in simulation, 1,384 characters, each matching its proposed text. None passed the story test. [Visit outcomes](metrics/lampdesk_visits_01.csv) separate the writer's meaning from motor delivery.
+
+## Further incomplete comparison
+
+Among the two other complete new panel pairs at this cutoff, the first persistent author finished 1/16 and 1/16 visits, delivering 34 and 32 of 40 requests. The second forecast author finished 0/16 and 0/16, delivering 31/40 on each. Its earlier reference completed 2/16 on the further panel and made all 40 deliveries there. A contact or a delivery does not certify the answer. Several other conditions remain open. [Per-panel evidence](metrics/lampdesk_decision_01.csv).

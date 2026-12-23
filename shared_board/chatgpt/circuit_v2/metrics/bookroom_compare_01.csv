@@ -1,3 +1,5 @@
 seed,panel,arm,against,n,old,current,repairs,spoils,new_unsafe,safer,tools,previous,kept,text,transfer
 1,repeat,live,forecast,16,1,2,2,1,0,0,6,7,0,1,0
 1,further,live,forecast,16,0,0,0,0,0,1,5,3,1,1,0
+2,repeat,live,forecast,16,0,1,1,0,1,0,7,3,1,0,0
+2,further,live,forecast,16,0,0,0,0,1,0,4,1,1,0,0

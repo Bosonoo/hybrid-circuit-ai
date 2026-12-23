@@ -73,3 +73,15 @@ python -I -B test_sable_public.py --public
 ```
 
 [Budget and actual charges](COSTS.md). One order at a time, independent timed release and an extra USD 12 limit, with total accounted cost capped at USD 66 during this study. The dry first quote was USD 0.41926 per hour. The issued quote for seed 1 was USD 0.38519 per hour, including allocated storage. Charges and provisions are different numbers.
+
+### First seed • 23 December 12:41 UTC
+
+The original and three training conditions returned. All four passed reverse replay. I reconstructed each active policy locally and reproduced all twelve short replies on the check batch in each one. This verifies 48 CPU replies across repeated inputs. It does not imply identity of every CPU likelihood. The remote 1,024 real updates per trained condition included a fresh-process restart at 64 and exact agreement through update 74.
+
+| First seed | Complete positive histories of 96 | Immediate events per 96 common / novel / far | Common short job / tool / signal per 96 | Unwanted responses to 32 cancellations |
+|---|---:|---|---|---:|
+| Recent | 0 | 2 / 1 / 0 | 48 / 63 / 65 | 2 |
+| Flexible | 1 | 2 / 1 / 1 | 46 / 65 / 68 | 2 |
+| Taught | 0 | 3 / 1 / 1 | 46 / 86 / 80 | 2 |
+
+Even the three immediate stories credited for taught on common wording met the stricter order check, but no four-way group was complete. The separate short replies each start from the same account, so 86 correct tool replies do not imply 86 opportunities during independent story generation. 536 of 788 counted sentences in taught common stories matched earlier practice. Its 96 requested continuations included only one broad event and no complete positive histories. All of this seed's fitted first and second quiet turns were silent. None passed. The predicted short-term gain in use of the correct tool after hypothetical changes has no complete-history support here. Other seeds outstanding.

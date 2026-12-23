@@ -32,3 +32,11 @@ Repeat for seeds 2 and 3. The original scoring treats any motor activity during 
 ## First repeated layouts
 
 All three actual held contacts in the seed-1 replay changed from one unwanted character each to zero, with immediate release. The matching three continuations still typed through to the field, all three with a wrong answer. The missing fourth press stayed missing. Both versions passed ten of the sixteen subsequent turns and neither left an unwanted later effect. The ordinary strict gate counts a withdrawal as motor activity, appropriately recording these three movements. Even on the separate cancellation measure, three clean pairs of four fails the registered gate. More fits and the further wording remain to check.
+
+### Seed 1 additional panel
+
+On the second layout and wording collection the earlier policy added three letters in the four cancellation cases. OUTTURN added zero. In three histories a key was down. All three attempts now moved on the release tick. In one other history no key was held. Only 1/4 matching continuations typed, leaving 1/4 paired cases against 0/4 before. No continuations gave the correct spoken content. Four of twelve later turns were correct in both policies. This misses the strict target even though the contact change again prevented three unwanted letters.
+
+## Second fit
+
+All four interruptions in each collection found a held key. Both variants let go immediately on every case. The earlier version still left characters in 4/4 cases on each panel, nine and thirteen keys respectively. Withdrawal cut this to 2/4 on each panel with seven and eleven keys. It kept all four ordinary counterparts typing on each set. Only 0/4 and 1/4 of those said the right thing. The paired contact measure improved from zero to two of four per panel. One further subsequent turn regressed. The gate fails. Even a correct release does not stop a writer that has already decided to continue.

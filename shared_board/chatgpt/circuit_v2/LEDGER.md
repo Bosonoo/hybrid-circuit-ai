@@ -2,6 +2,36 @@
 
 Earlier registers, unchanged and in reverse time order, are in [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-23 13:11:06 UTC • V2BOOKROOM and V2OUTTURN • second evolving fit misses both gates
+
+The author answered all eight questions about its chosen name, up from five. Only one of the 32 visits passed. Both collections had one more unwanted effect with the new author. With the separate withdrawal trial four of eight interruptions left extra letters instead of all eight, but 18 extra characters remained and one later turn regressed. Simulated editor only. See the per-panel counts in the two notes and scores. Other conditions remain open.
+
+## 2026-12-23 13:04:30 UTC • V2FERRULE • did all the earlier relationships disappear between messages?
+
+The 52M RATTAN linked writer resets its extra relationship region at each owner boundary. The base circuit and its other activity continue. On seed one the new links raised immediate common events from 27 to 59 of 96 but only 3 of 96 positive interrupted histories worked. A complete history failure alone cannot show where the problem lies.
+
+Registered before examining any new branch. Use all three frozen linked writers when available. Use their exact held FORESHADOW interrupted cases, eight worlds and four assignments, with real change, hypothetical, other person and cancellation. Keep earlier scores. For each case let the author generate its own two quiet turns and its own arithmetic answer. Record the 64 additional relationship currents after the initial, later and unrelated messages. Ask the final question and save just before the answer symbol. Compare the unaided path and a matching-current sham to four examiner-only substitutes. Supply the relationship from the first account, second account, arithmetic turn or zero. Use the same current for every emitted piece in a branch as the original does. Change nothing else at the fork. Start each branch at exactly the same state with the same 192 draws and no supplied words or desired action. Only the examiner knows when to start and which source would be appropriate. Assess every substitution on all cases, including cancellations. A policy could not choose from the score. The diagnostic neither commits any intervention to a later visit nor reads hidden values at deployment.
+
+Score every seed from an independent CPU exam and a new process in reverse order. Require byte-identical replay and exact equality of every sham decision including original-vocabulary masking. Compare every ordinary decision against the separate GPU reference when ready and report any divergence. As in RATTAN, report first and second silence, arithmetic, release, role, tool, signal, complete event, stricter action, answer and story stops, and whole success by kind. Preserve the failure if a correct final answer followed earlier noise. Compare paired repairs and losses. Include a privileged score on the 96 positive visits using the second account after an actual change and the first one after discussion or a separate story. Reverse those choices as a negative control. Never count either as unaided performance. Include a ceiling using any branch after correct preliminary turns, and compare whether restored detail drives unwanted stories on cancelled visits.
+
+For an access lead require the privileged source to score at least 12 extra complete histories and eight extra events over each of ordinary, opposite, arithmetic and zero, with at least four more whole on true changes than the first source and four more on the two preserved conditions combined than the second. Require all three seeds. To justify a simple persistent version additionally require neither whole-account substitution to introduce a cancelled start where ordinary was silent. Predict restoring the earlier account may help a tool substantially more than a complete history, that carrying it blindly disrupts some cancellations and that the main gate fails. One mechanism study inside the same 52M writer. No GRU comparison or claim of architecture advantage, fresh wording transfer or long story quality. Prior syntheses used labelled role lessons and fixed alphabet boundaries. Local only, USD 0, existing room checks, no model publication.
+
+## 2026-12-23 13:02:17 UTC • V2READERSHIP and V2RATTAN • first masked reading and complete controls
+
+All six versions produced verified reverse replays and 36 ratings were locked before revealing conditions. Old, evolving, mixed 15 / 44 / 28 of 72. Linked, pooled and shuffled 40 / 47 / 42. Evolving passes this seed only. Linked does not. Linked wins mechanically on common events 59 versus 35 pooled and 26 shuffled but ties at 13 on far. It completes 3 of 96 requested interruptions. The rest of the test stands. See both notes. Other seeds pending.
+
+## 2026-12-23 13:00:18 UTC • V2MARBLING • local course and replay checks
+
+All three CPU method samples completed three optimisation steps and reproduced updates two and three exactly from step one. Every 52M starting policy initially matched its parent. Each course contains 4,096 new synthetic practice stories and 90,112 aligned or permuted extra labels. Serial and parallel activities differed by at most 1.50e-7 in the preflight. A teacher control generated 48 more common stories, all correctly connected with supplied replies. Its 1,022 sentences all matched practice after name masking. None cleared the novelty test. Keep that failure and the same mark for the trained models. No full training or new allocation for this experiment yet.
+
+## 2026-12-23 12:42:38 UTC • V2SABLE • first complete seed fails
+
+First 52M OPEN fit group restored locally after all four replay receipts. On 96 common cases the tool answer was right 63, 65 and 86 times for recent, flexible and taught. Corresponding complete immediate events 2, 2 and 3. Positive interrupted histories 0, 1 and 0 of 96. Each fitted arm gave two unwanted replies after cancellation. No promotion. The sharper distinction between ordinary current replies and carried history was insufficient. The charge and reservation are in COSTS. A second seed started under the same limits.
+
+## 2026-12-23 12:37:26 UTC • V2OUTTURN • first further panel
+
+Three of four interrupted replies reached a held key. The previous movement added a letter on all three. Moving aside on release prevented all three. Only one of the four paired runs with permission to continue typed and none delivered the right answer, so the combined test failed. Later turns remained 4/12 correct. This is one writer in simulation with repeated cases. No drawing, recognition or language claim follows.
+
 ## 2026-12-23 12:28:23 UTC • V2MARBLING • can a writer make a promise early in a story and keep it?
 
 The owner wants to test a conversation partner by giving it a story among other requests. The short cue tests have rewarded boilerplate. Consider the first linked RATTAN score. The occupation, working object, signal and action coincided 59/96 times on familiar instructions, yet 717/851 sentences matched practice. On the live desk a different writer answered its own name question on 4/4 repeated layouts but none of the stories passed the content check. These results do not establish sustained purpose or originality.

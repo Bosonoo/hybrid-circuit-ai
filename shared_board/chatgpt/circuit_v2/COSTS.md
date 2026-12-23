@@ -686,3 +686,15 @@ At 12:15:00 UTC the initial worker still had not reached the required runtime. N
 ## Second SABLE attempt • 12:16 UTC
 
 The tighter search returned five eligible offers at the dry check. Order issued 12:16:13 on a different verified RTX 4090 at USD 0.431112/h including the 32 GB storage quote. USD 0.00520834 and 0.0078125/GB transfer, 2.5-hour independent cutoff. Hold USD 1.865628 including the buffer. First and second reservations together USD 3.576256, cumulative conservative total USD 56.383009. Includes the entire earlier unsuccessful reservation.
+
+### SABLE first complete worker • 23 December 12:36 UTC
+
+The second SABLE order completed its final replay and returned 63,679,766 bytes of bounded evidence and learned changes. Removal was confirmed at 12:35:52 after 1,178.881 seconds. Posted USD 0.141 on this order and USD 0.009 on the earlier failed start. The project audit at 12:36:28 matched 109 charge rows, USD 28.307. Keep USD 28.076009 provision including delayed billing and the full unused part of recent reservations. Conservative total USD 56.383009. All 37 V2 assignments removed. Other shared resources untouched.
+
+### SABLE second seed • 23 December 12:41 UTC
+
+Following full receipt checks and local parent parity, the fresh dry run quoted USD 0.408889 per hour. The actual on-demand offer at 12:41:00 UTC was USD 0.454815 per hour including the disk rate. Reserved USD 1.945626 with the bandwidth and safety margins for one independently bounded assignment. The first completed run including setup and return took under 20 minutes. This second seed retains the 2.5-hour cutoff. Conservative project total USD 58.328635, prior 37 removed. The new amount is a ceiling through the reservation, subject to the next posted-cost check.
+
+### SABLE second-seed setup stopped • 23 December 12:51 UTC
+
+Free disk space fell below the 17 GiB floor during setup. The input transfer completed. The first evaluation did not start. The capacity wait expired and the independent release procedure confirmed removal after 612.271 seconds. USD 0.066 posted for this attempt. At 12:51:26 all 38 assignments were removed, 112 charge lines corresponded to USD 28.373 with a further USD 29.955635 provision. Conservative total USD 58.328635. No new allocation until local return capacity is restored. No gate or seed change.

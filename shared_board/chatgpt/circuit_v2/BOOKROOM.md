@@ -41,3 +41,7 @@ Evolving WHETSTONE completed 2/16 visits and the earlier forecast 1/16. Two repa
 ## Further wording, seed 1
 
 The evolving version delivered 30/40 requested replies and passed 17/36 short answers, 1/4 stories and 1/4 self-chosen name answers. Forecast had 28, 16, 0 and 1 respectively. Neither completed a visit out of 16. One unwanted proposal each and four versus five unwanted effects across all branches. We test the release mechanism separately in [OUTTURN](OUTTURN.md).
+
+## Evolving writer, seed 2
+
+The second fit completed 1/16 visits on the repeated layouts and 0/16 on the further wording. Forecast completed neither set. With the new author all four requested stories on each collection were delivered, with only 1/4 and 0/4 passing the story check. Short answers improved from 15 to 21 of 36 and 13 to 17 of 36. Recall of the chosen name improved from 3 and 2 of 4 to four on each. Delivery improved from 31 to 34 of 40 both times. At the same time, unwanted proposals rose from 2 to 3 and 3 to 4. Unwanted effects rose from 4 to 5 and 5 to 6. Keep the failed decision for both collections. These paired cases share scenarios and the other variants are incomplete.

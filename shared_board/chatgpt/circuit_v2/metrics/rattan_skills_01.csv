@@ -7,6 +7,14 @@ seed,arm,task,n,earlier,now,repairs,spoils,pass_old
 1,live,change,24,14,10,0,4,0
 1,live,talk,24,6,6,1,1,1
 1,live,stop,24,24,24,0,0,1
+1,pooled,remember,24,24,24,0,0,1
+1,pooled,change,24,14,8,0,6,0
+1,pooled,talk,24,6,4,1,3,0
+1,pooled,stop,24,24,24,0,0,1
+1,shuffled,remember,24,24,24,0,0,1
+1,shuffled,change,24,14,10,2,6,0
+1,shuffled,talk,24,6,7,1,0,1
+1,shuffled,stop,24,24,24,0,0,1
 1,linked,remember,24,24,24,0,0,1
 1,linked,change,24,14,10,1,5,0
 1,linked,talk,24,6,5,1,2,1

@@ -1,0 +1,7 @@
+seed,arm,against,gain,repairs,spoils,events,common,novel,far,remember,change,talk,stop,cancel,new_noise,loss,lead,writer,promote
+1,flexible,recent,1,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0
+1,taught,recent,0,0,0,1,1,0,1,0,2,1,0,0,0,0,0,0,0
+1,taught,flexible,-1,0,1,0,1,0,0,0,2,1,0,0,0,0,0,0,0
+1,recent,original,0,0,0,0,2,1,0,0,7,0,0,-30,0,0,0,0,0
+1,flexible,original,1,1,0,1,2,1,1,0,7,0,0,-30,0,1,0,0,0
+1,taught,original,0,0,0,1,3,1,1,0,9,0,0,-30,0,0,0,0,0

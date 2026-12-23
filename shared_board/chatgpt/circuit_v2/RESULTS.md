@@ -1,8 +1,12 @@
 # Circuit V2 development results
 
+## An accurate answer is only part of a visit • 23 December UTC
+
+On [BOOKROOM](BOOKROOM.md) seed two, the evolving author got eight of eight name questions but finished only one of 32 visits. [OUTTURN](OUTTURN.md) reduced unwanted typed characters from 22 to 18 on that seed. [SABLE](SABLE.md) answered the direct tool question 86/96 on the first taught fit and completed zero of 96 requested interruptions. The second assignment stopped before evaluation. [MARBLING](MARBLING.md) checks longer causal stories. The teacher exemplars themselves fail the originality test. [FERRULE](FERRULE.md) is a registered diagnostic at this cut.
+
 ## Better at choosing a protagonist, still losing the task • 23 December UTC
 
-[The first linked writer](RATTAN.md) moved from 27 to 59 of 96 complete story events on familiar requests. On harder wording the score stayed at 13. On familiar requests, 717 of its 851 sentences matched practice exactly. It only finished 3/96 positive histories after an interruption. The full control comparison and masked readings remain open.
+[The first linked writer](RATTAN.md) moved from 27 to 59 of 96 complete story events on familiar requests. On harder wording the score stayed at 13. On familiar requests, 717 of its 851 sentences matched practice exactly. It only finished 3/96 positive histories after an interruption. The [masked reading](READERSHIP.md) of the first seed favoured the evolving writer over its earlier control by 44 to 15 of 72. Linked scored 40 and its two controls scored 47 and 42. Additional fits remain open.
 
 [The first desk comparison](BOOKROOM.md) found that the earlier evolving author typed all four drafts on the repeated layouts. All four failed the requested content. It completed two visits of sixteen, versus one previously. On the further layouts both completed zero. A [separate contact study](OUTTURN.md) investigates why letting go of a held button to stop can still type a key.
 

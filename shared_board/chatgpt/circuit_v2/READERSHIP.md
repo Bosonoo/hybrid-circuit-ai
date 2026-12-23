@@ -9,3 +9,18 @@ Six dimensions from 0 to 2 each. Readability from disjoint pieces to natural, gr
 Compare live with old and mixed, linked with live, pooled and shuffled. Require at least four strict wins of six against every listed control, mean total advantage of two points, gain of three cumulative causal points, no cumulative losses of readability, fidelity, continuity, ending or distinctiveness, on every seed. Report the earlier reuse and retention costs separately. Expect improvement in task fidelity for live on the familiar sample but no reliable gain on distinctiveness. Do not use these six scenarios to assert creativity or long-story ability. Restrict the interpretation to these outputs and this one masked reader.
 
 See the [local reader](readership.py), [numerical export](readership_scores.py) and [independent recount](test_readership_public.py). The comparison is pending complete generations. No inference about human ratings or long drafts follows.
+
+### First locked reading • 23 December 13:01 UTC
+
+One masked AI reading across six scenarios in the first training seed. All 36 grades were saved before making the order visible. The three familiar comparisons add six story ratings of up to twelve points. Each row here covers two cases in each wording group.
+
+| Method | Readable | Fidelity | Continuity | Cause | Ending | Distinctive | Sum of 72 | Contradictions | Loops |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Original | 7 | 3 | 0 | 2 | 3 | 0 | 15 | 4 | 1 |
+| Evolving | 11 | 8 | 6 | 8 | 6 | 5 | 44 | 3 | 0 |
+| Mixed training | 8 | 4 | 3 | 5 | 5 | 3 | 28 | 6 | 1 |
+| Linked | 9 | 9 | 5 | 8 | 6 | 3 | 40 | 2 | 0 |
+| Pooled | 11 | 6 | 6 | 9 | 10 | 5 | 47 | 4 | 0 |
+| Shuffled links | 9 | 7 | 4 | 8 | 9 | 5 | 42 | 3 | 2 |
+
+Evolving met the single-seed screen against its own controls. It had at least four wins and sixteen more total points. The linked version better preserved some requested facts. It won as few as one of six against one of its controls and missed the screen. In one of the better passages the flood carried away something two children had built. In others a fair was suddenly replaced by a driver at a failing bridge, or the rescuer's identity changed. Generic rescue scenes, inconsistent tools and copied phrasing are still common. A distinctive detail can be distinctive within a draft while being copied from practice. The reader knew the overall research and grammar. Familiar structure could make some conditions recognisable. The single-seed pass is provisional and gives no evidence of independent human preference or length transfer.

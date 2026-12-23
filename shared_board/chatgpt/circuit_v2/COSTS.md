@@ -776,3 +776,25 @@ Order to confirmed removal took 1,822.664 seconds. Recovered all 62,916,890 byte
 ## CHAPBOOK first order • 23 December 18:25 UTC
 
 Eligible RTX 4090, USD 0.40/hour compute and 0.010667/hour disk, USD 0.006511 per GB each way. The independent 9,000-second cutoff was active before ordering. First CHAPBOOK contract bound at 18:25:52 UTC with USD 1.796626125 protected for this run including transfer, evaluation, setup, idle time and margin. Total project exposure with provisions USD 71.46352, of which USD 29.637 had already posted. Only the verified public and synthetic parent export, reproducible numerical lessons and allowed programs. No local memory, optimiser, private words or screen. Release on failure or checked return. The numerical tables in this cut precede the first full course.
+
+## CHAPBOOK first return • 23 December UTC
+
+All four receipts returned, 62,662,406 bytes across three fitted changes and the reference evidence. Setup, training, exams, independent replay, retrieval and termination took 1,167.185 seconds including confirmation. Full fits took roughly 120, 120 and 121 seconds. Verified removal at 18:45:15. At 18:45:36 the provider listed all 45 project orders closed, with three posted lines totalling USD 0.109 for this order. Across V2 USD 29.746 posted plus 41.717516 protected gives USD 71.463516. This is provisional. No other machines changed.
+
+## CHAPBOOK second order • 23 December UTC
+
+After the first rental was closed, all 48 cross-machine spot checks agreed. All earlier 45 project rentals had posted entries. The second quote at order was USD 0.4000/h for the RTX 4090 plus 0.008889/h for storage. Per GB in and out cost USD 0.002604 and 0.003906. Bound at 18:49:26 with independent 9,000 second cutoff running from 18:49:20. Hold USD 1.790625375 including transfer allowances and margin. Including the earlier posted and reserved amount, USD 73.254142 is committed in the ledger. The combined first two CHAPBOOK limits are USD 3.587252 within USD 10. Only one worker at a time.
+
+## CHAPBOOK second return • 23 December 19:17 UTC
+
+Recovery covered 62,615,379 bytes. Removal confirmed at 19:17:01 UTC, 1,661.656 s from order record. Fresh billing check 19:17:30 had all 46 project bindings closed and 138 line items matched, no active project worker. Second USD 0.156 visible, first USD 0.109. USD 29.902 all posted, continue holding USD 43.352142 for a total of USD 73.254142 with outstanding provisions. Other entries left alone. Independent local reconstruction and blinded reading are separate from receipt of the four results.
+
+## CHAPBOOK third order • 23 December 19:21 UTC
+
+All four second-seed versions reproduced 12/12 local retained replies. Dry check ended before order. The live quote was different. The prior 46 closed workers were accounted. A single 4090 with 32 GB storage was bound at 19:21:12 UTC, with a guard armed before binding. USD 0.466667/h plus 0.011852/h disk and 0.005333/GB in each direction, reserve USD 2.025626625 including contingency. Three orders USD 5.612878125 held, cumulative USD 75.279768625 allowing for rounding, below USD 10 new and USD 80 cumulative. Independent 9,000 s cutoff from 19:21:05, earlier on receipt or failure. No change to payload, never concurrent.
+
+## CHAPBOOK three returned workers • 23 December UTC
+
+Third full result recovered before release, 62,669,523 bytes. Removal confirmed at 19:43:18 after 1,332.419 seconds. By 19:44:15 all 47 tracked V2 workers were closed, 141 visible billing items, no project worker active. No change to unrelated entries. USD 0.109 / 0.156 / 0.153 visible for these three workers. Posted USD 0.418 for CHAPBOOK together, USD 30.055 across V2. Retain the unused authorisation margins of USD 45.224768 for a conservative USD 75.279768 including postings. These amounts may settle later. The USD 200 cap and USD 40 reserve still apply.
+
+Across the three serial orders 4,161.260 seconds elapsed from the order records through confirmed removal. The nine fitting commands accounted for 1003.502 seconds (24.1%). Training occupied only part of each reservation. Setup, course transfer, exams, replays, verified retrieval and closure matter. Each complete fit has 1,024 distinct updates. Timed fit commands start from step 64 after the separate restart check. This omits the offline validation and blind reading, and is not a speed comparison with the local GPU.

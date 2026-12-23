@@ -23,7 +23,9 @@
 <rect x="516" y="221" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="221" width="28.75" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="231" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">23 / 96</text>
-<text x="748" y="231" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="221" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="221" width="88.75" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="231" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">71 / 96</text>
 <text x="36" y="260" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">New phrasing</text>
 <rect x="284" y="250" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="284" y="250" width="1.25" height="9" fill="#576580" rx="2"/>
@@ -31,7 +33,9 @@
 <rect x="516" y="250" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="250" width="20" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="260" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">16 / 96</text>
-<text x="748" y="260" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="250" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="250" width="41.25" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="260" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">33 / 96</text>
 <text x="36" y="289" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Distant phrasing</text>
 <rect x="284" y="279" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="284" y="279" width="2.5" height="9" fill="#576580" rx="2"/>
@@ -39,13 +43,16 @@
 <rect x="516" y="279" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="279" width="20" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="289" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">16 / 96</text>
-<text x="748" y="289" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="279" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="279" width="25" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="289" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">20 / 96</text>
 <text x="36" y="318" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">After a digression</text>
 <rect x="284" y="308" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="485" y="318" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 96</text>
 <rect x="516" y="308" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="717" y="318" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 96</text>
-<text x="748" y="318" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="308" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="949" y="318" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 96</text>
 <rect x="24" y="328" width="932" height="32" fill="#e6eeeb" rx="4"/>
 <text x="36" y="350" font-size="16" font-weight="700" fill="#1f524e" text-anchor="start">02    Masked reading</text>
 <text x="36" y="383" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">Story score</text>

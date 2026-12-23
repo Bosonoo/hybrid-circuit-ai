@@ -1,0 +1,6 @@
+seed,panel,pairs,net,gru,drop,followed
+1,take,94,1,94,94,93
+1,fresh_take,88,0,88,88,88
+1,unknown_take,70,52,70,70,68
+1,mepped_take,56,52,56,56,56
+1,late_take,0,-8,0,0,0

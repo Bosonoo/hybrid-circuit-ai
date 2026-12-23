@@ -27,3 +27,7 @@ python -I -B test_sumtable_public.py --public
 ## First five checked panels
 
 In author one, before these lessons and then with recent, flexible or taught refinement, exact answers on the 162 practice-order prompts were 38 / 95 / 93 / 95. On the other 54 they were 10 / 5 / 5 / 6. The original interruption question worked from rest on all four. With the taught version it was then lost in 29 of 128 visits. On seed two the taught version gave 90/162 and 9/54. Two plus three already failed from rest. All five fits have zero complete new orders with familiar totals across all six forms. This weakens a simple account in which an interruption causes all the arithmetic errors. Further fits are pending.
+
+## Nine available comparisons
+
+On seed two, original, recent, flexible and taught got 21 / 93 / 91 / 90 out of 162 inside and 5 / 10 / 9 / 9 of 54 outside. Recent and flexible each got one new order with a familiar answer right on all six questions. None got the original aside right from rest or after either report. The third taught author had 89/162 and 8/54, yet its original interruption example went from wrong at rest to right in 111/128 histories. The earlier spoken context can help a frequent reply even with poor transfer to a new way of making the same number. Three comparisons remain.

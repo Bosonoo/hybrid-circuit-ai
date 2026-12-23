@@ -5,3 +5,6 @@ seed,arm,form,retained,reuse,cause,roles,events,tight,groups,owner,tool,complete
 2,linked,common,1,0,1,1,70,70,8,8,5,1,0
 2,linked,novel,1,0,1,1,21,21,1,7,4,1,0
 2,linked,far,1,0,1,1,13,13,0,6,7,1,0
+3,linked,common,1,0,1,1,71,71,7,8,5,1,0
+3,linked,novel,1,0,1,1,33,33,2,6,7,1,0
+3,linked,far,1,0,0,0,20,20,0,10,16,1,0

@@ -1,0 +1,16 @@
+seed,arm,panel,n,both,take_only,give_only,neither
+1,linked,take,96,4,78,8,6
+1,linked,fresh_take,96,6,76,6,8
+1,linked,unknown_take,96,2,80,9,5
+1,turn,take,96,75,13,8,0
+1,turn,fresh_take,96,89,4,2,1
+1,turn,unknown_take,96,14,2,78,2
+1,tied,take,96,16,33,31,16
+1,tied,fresh_take,96,16,14,58,8
+1,tied,unknown_take,96,9,16,56,15
+1,current,take,96,8,49,20,19
+1,current,fresh_take,96,12,31,38,15
+1,current,unknown_take,96,9,33,36,18
+1,gru,take,96,8,36,41,11
+1,gru,fresh_take,96,10,32,39,15
+1,gru,unknown_take,96,9,32,35,20

@@ -41,3 +41,16 @@ All nine training runs completed 1,024 updates and matched the next ten training
 ## First persistent trace
 
 The first recurrent trace, seed one, has 96 requested starts and 32 cancellations. With the original wording it opened 12 wanted stories and one cancelled story. Five met the event check. Four met the combined quiet, event and sum check. With the same histories and four other closing questions, it opened 43 wanted stories and six cancelled ones. Seven met the event check and six met the combination. On 24 fresh requested starts and eight cancellations, it opened six wanted and one unwanted, with three events and zero complete. It answered the intervening sum on 51 of the repeated 128 and 18 of the fresh 32. These are opening counts, not an assertion of fluent prose. The other arms and repetitions are needed before crediting the new state. This measurement arrived after the tables for snapshot 81.
+
+## First complete comparison • 23 December UTC
+
+All four branches reached an independently verified repeat on seed one. For the ordinary interrupted wording the 96 requested starts, 32 cancellations and 128 sums came from the same histories. The number of unwanted openings counts actual output after cancellation. A whole visit also demands an appropriate reply during the interruption.
+
+| Condition | Wanted openings | Unwanted | Exact events | Whole visits | Sum right |
+|---|---:|---:|---:|---:|---:|
+| Current evidence plus forecast | 12 | 1 | 4 | 3 | 31 |
+| Persistent | 12 | 1 | 5 | 4 | 51 |
+| Current activity | 6 | 0 | 2 | 2 | 41 |
+| GRU comparison | 12 | 1 | 5 | 4 | 45 |
+
+Removing the persistent trace reduced the five events to one, exchanging it gave four. With the changed wording the same writers in table order opened 45 / 43 / 41 / 43 wanted stories but also 6 / 6 / 4 / 6 unwanted ones. With the new settings only the GRU completed a whole visit, one of 32. Immediate familiar stories passed the strict event screen 59 / 58 / 51 / 53 times, dropping to 13 / 15 / 6 / 16 on distant wording. Nothing passed the full study. The persistent writer had some useful information but failed to use it consistently, and this evidence does not distinguish it from the GRU.

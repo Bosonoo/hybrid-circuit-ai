@@ -17,6 +17,12 @@ seed,arm,answer,practice,familiar,inside,holdout,outside
 2,recent,4,461,12,10,6,6
 2,recent,5,258,12,9,12,2
 2,recent,6,112,6,3,24,2
+2,flexible,4,461,12,10,6,6
+2,flexible,5,258,12,9,12,1
+2,flexible,6,112,6,3,24,2
 2,taught,4,461,12,10,6,5
 2,taught,5,258,12,9,12,2
 2,taught,6,112,6,3,24,2
+3,taught,4,436,12,7,6,5
+3,taught,5,264,12,8,12,3
+3,taught,6,139,6,3,24,0

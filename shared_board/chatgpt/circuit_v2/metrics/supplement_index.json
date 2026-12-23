@@ -1,6 +1,27 @@
 {
- "combined_count": 182225,
+ "combined_count": 182934,
  "groups": {
+  "binding25": {
+   "inputs": 1782,
+   "modules": [
+    "whetstone_scores",
+    "rattan_scores",
+    "readership_scores",
+    "backleaf_scores",
+    "sumtable_scores",
+    "rushes_scores",
+    "twill_scores",
+    "keybrake_scores",
+    "chapbook_local",
+    "chapbook_teacher",
+    "chapbook_scores",
+    "dustjacket_scores",
+    "titlepage_scores",
+    "wordmark_scores",
+    "luggage_scores",
+    "headword_scores"
+   ]
+  },
   "desk": {
    "inputs": 15614,
    "modules": [
@@ -141,7 +162,7 @@
    ]
   },
   "intention25": {
-   "inputs": 4885,
+   "inputs": 4155,
    "modules": [
     "wishbone_scores",
     "foreshadow_local",
@@ -149,13 +170,10 @@
     "lampdesk_scores",
     "candlewick_scores",
     "crossgrain_scores",
-    "whetstone_scores",
     "wicker_scores",
     "willow_scores",
     "wickerr_scores",
-    "rattan_scores",
     "salter_scores",
-    "readership_scores",
     "caesura_scores",
     "bookroom_scores",
     "sable_local",
@@ -170,17 +188,12 @@
     "quench_scores",
     "lamplight_scores",
     "oncue_scores",
-    "backleaf_scores",
     "carrytone_scores",
     "counterphrase_scores",
     "keepword_scores",
     "sable_numbers",
-    "sumtable_scores",
     "twoends_scores",
-    "twoendsr_scores",
-    "rushes_scores",
-    "twill_scores",
-    "keybrake_scores"
+    "twoendsr_scores"
    ]
   },
   "later": {
@@ -236,7 +249,7 @@
    ]
   },
   "thought25": {
-   "inputs": 1710,
+   "inputs": 1752,
    "modules": [
     "beforeword_scores",
     "marquee_scores",
@@ -264,40 +277,40 @@
    ]
   }
  },
- "increment": 36937,
+ "increment": 37646,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7367,
-   "digest": "2cb66d8f924827958436bbb56e8325bef0141541db5f7f58748797e0f348a90f",
+   "count": 7368,
+   "digest": "537297f1c656d8eb10a4792d96e10063fdb0fe76cda1df3da9f3ec3e2461eedf",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7269,
-   "digest": "414873b0ab1b8f5e4b3b59a53f314ecedf7099b6308e345d3a3664bf7519a3f9",
+   "count": 7274,
+   "digest": "ea741d1412bde9a36a13b50bf61ac8db5aa69ac6ae02e8e5e2a90c11f0159cad",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7227,
-   "digest": "894fd172da5abe0d965557ac76761d4e31b6d2d69301fceeb604051cc3e0e14b",
+   "count": 7246,
+   "digest": "3dc55807ec7008ff53d6e8e353566dcca7395fe7e516b75d217e037df66df8c7",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6892,
-   "digest": "6aa9c84cbe5c1d41d0a715830ffdee99062ab0e494a14b51f4e541689e872e75",
+   "count": 6880,
+   "digest": "f628c10a0ce6513f6f44dd8780c5afb051643bc6a7de6987ab760b4460c294fa",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7265,
-   "digest": "4764c7b3c97d91eefbb1e4b1ec0a61aedc5362160460a195e1771f34fdab7495",
+   "count": 7271,
+   "digest": "3c906e1ae3a5ca6d7d8ebb67c205dcd8d519787b99412e2b70be6691fbed8930",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 917,
-   "digest": "2028a4962f5330d58b60f060377d5cb7042005a58d0cd8353cb394fe6ef35194",
+   "count": 1607,
+   "digest": "b7e17862919d447092ace4bd7ad0fcf0052bde93bc2feb44c14317e69bd8d5ec",
    "file": "supplement_inputs_06.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "ab957df9aea762378f4e3a98b3a476b8ed2af52d3edc8dcb9b642b764ed7957f"
+ "receipt": "a928910b8b516b36d340365401d39534b84a4d6251cd4e71fab5a90f4aba8210"
 }

@@ -1,0 +1,4 @@
+seed,panel,before,after,best,delta,repairs,spoils,meets
+1,take,4,75,16,59,71,0,1
+1,fresh_take,6,89,16,73,83,0,1
+1,unknown_take,2,14,9,5,14,2,0

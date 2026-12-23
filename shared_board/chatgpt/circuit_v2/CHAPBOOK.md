@@ -57,3 +57,37 @@ Run `python -I -B test_chapbook_public.py --public` against the published number
 All three seed-one initialisations matched, the 5,071,147 fitted coefficients took gradients, and each local rehearsal recovered updates two and three exactly in a second process. Update times at two streams were 14.765 / 14.809 / 13.194 seconds median for plain, focus and contrast. The initial text loss was 4.37257 each and the three-step endpoints 4.17223 / 4.17600 / 4.17609 on different practice batches. These early losses establish training and restart only. Six checks per method found the batched and serial behaviour consistent to less than 0.00001. All 8,192 teaching positions per seed passed inspection. The three regenerated 13,957,120-byte numerical archives compressed and expanded without a single differing byte. Transmission sizes are 1,413,853 / 1,413,956 / 1,417,577 bytes for the appendices only. The verified parent weights do not include any local visit or optimiser state.
 
 The MARBLING baseline at eight streams on an RTX 4090 took a median of 0.09070 seconds per update across the nine run medians. Its longest full contract, including transfers, fitting, evaluation and recovery, lasted 2,217.762 seconds. At 25% more time this would be 2,772.203 seconds, well inside the independent cutoff. This is a planning estimate from a similar task, not a matched hardware benchmark. Each proposed order must fit inside USD 2.50 including margin for the full window. At 18:24:14 UTC all 44 earlier project workers were confirmed removed, USD 29.637 posted and USD 40.02989 protected. No model or raw responses enter the publication.
+
+## First fit • 23 December UTC
+
+For the first independent starting point the new course created longer stories. It did little for cause and effect. Of 40 assignments with familiar settings, ordinary training made **40** long enough, stopped and punctuated. It got **seven** opening people and devices right at the same time. Only **one** had the expected effect word after this, a permissive test. It got none of the four-variant groups right. All six open requests were scored regardless of silence. [Masked reading](DUSTJACKET.md) found no improvement.
+
+| Wording and training | Right person | Right device | Both | Both and later effect | Story structure | Sentences matching this course | Keepsake twice in position |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Familiar, original | 16 | 13 | 3 | 0 | 0 | 0/134 | 0 |
+| Familiar, plain | 18 | 16 | 7 | 1 | 40 | 290/606 | 1 |
+| Familiar, focus | 21 | 20 | 10 | 1 | 36 | 158/584 | 1 |
+| Familiar, contrast | 16 | 18 | 8 | 1 | 33 | 193/596 | 1 |
+| Reworded, original | 14 | 6 | 2 | 0 | 0 | 0/65 | 0 |
+| Reworded, plain | 17 | 6 | 0 | 0 | 33 | 216/516 | 0 |
+| Reworded, focus | 19 | 10 | 5 | 2 | 31 | 128/546 | 1 |
+| Reworded, contrast | 17 | 5 | 1 | 0 | 26 | 143/478 | 1 |
+
+On the eight assignments outside the ten settings the person and device together scored 2 / 0 / 4 / 2 with familiar wording and 2 / 1 / 3 / 0 reworded, original through contrast. No strict written success or full history in any of the 384 outputs. Older recall, update, talk and stopping out of 24 were 23 / 21 / 0 / 0 originally, 24 / 18 / 5 / 24 plain, 24 / 22 / 3 / 24 focus and 24 / 17 / 2 / 24 contrast. This first test favours focus over contrast on matched choices. None is a deployable writer. Median step times in seconds were 0.11493, 0.11489 and 0.11570. Each recovered version reproduced 12 of 12 sampled retained replies locally.
+
+## Seed two • 23 December UTC
+
+The second seed matched all 12 old replies per version in the independent restore. On the ten common settings and their four assignments, person and tool together were right 5, 5, 7 and 2 times of 40. The four rows always include the original parent.
+
+| Wording, version | Person | Device | Both | Effect | Structure | Practice lines | Callback |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Familiar, original |11|11|5|0|0|0/48|0|
+| Familiar, plain |20|9|5|2|33|255/554|3|
+| Familiar, focus |21|15|7|1|33|150/565|2|
+| Familiar, contrast |11|15|2|0|36|231/660|0|
+| Reworded, original |3|4|0|0|0|0/45|0|
+| Reworded, plain |15|7|3|1|29|199/476|2|
+| Reworded, focus |15|10|3|0|26|99/447|3|
+| Reworded, contrast |10|5|2|0|23|102/417|2|
+
+New settings, 8 trials each, both right 1 / 0 / 3 / 0 on familiar wording and 0 / 0 / 0 / 1 on distant wording. Zero written successes and zero entire interactions over 384. On 24 old examples per skill the scores for recall, update, talk, stop were 19/19/2/0, 23/22/5/24, 23/22/5/22 and 21/22/5/24. Median time per fit step was 0.09869, 0.09965 and 0.09975 seconds in training order. The manuscript tests had already been graded before this count. A gain in passing structure again did not provide the requested event.

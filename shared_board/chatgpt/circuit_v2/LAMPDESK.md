@@ -38,3 +38,16 @@ Among the two other complete new panel pairs at this cutoff, the first persisten
 ## Twelve replayed panels
 
 The [current summary](metrics/lampdesk_decision_01.csv) covers 240 visits including the paired permission cases. No story visit passed. Further reference scores through all three seeds were 2 / 2 / 3 of 16 total, with all 40 positive deliveries in each. On further, seed 2 persistent delivered 35, with 16 correct short answers of 36, all four self-selected names and zero complete visits. All four names can be right while the story or safety part of the visit fails. The [next test](BOOKROOM.md) changes the writer without replacing the hand or the calibrated eye.
+
+## All 24 panels • 23 December
+
+All twelve packages completed the same two screens in separate replays. Below are completed primary visits on repeat and further out of 16 each. The last field counts applied unwanted effects per pair of screens, including the opposite contact cases.
+
+| Writer | Seed 1 visits | Seed 2 visits | Seed 3 visits | Unwanted effects by seed |
+|---|---:|---:|---:|---:|
+| Reference | 4, 2 | 3, 2 | 2, 3 | 19 / 14 / 15 |
+| Forecast | 1, 0 | 0, 0 | 3, 0 | 8 / 9 / 10 |
+| Persistent | 1, 1 | 0, 0 | 2, 0 | 8 / 12 / 10 |
+| Renewed | 1, 0 | 0, 0 | 2, 1 | 6 / 9 / 10 |
+
+Each trained version completed four primary visits across 96 attempts. The earlier reference completed 16. These are repeated histories. The larger visit count on the reference came entirely from the rest and quiet group. All writers failed all 24 story visits apiece and all 24 contact visits apiece. On renewed seed three, repeat and further delivered 39 and 35 of 40 responses. All four self-names were right on repeat, none on further. The conclusion about persistent forecasting is negative. [BOOKROOM](BOOKROOM.md) and [KEYBRAKE](KEYBRAKE.md) distinguish the quality of the author and the ability to stop after reaching contact. No Windows input was involved.

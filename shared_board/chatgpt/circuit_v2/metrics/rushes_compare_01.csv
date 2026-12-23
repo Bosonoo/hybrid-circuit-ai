@@ -1,0 +1,4 @@
+seed,other,event,event_up,event_down,whole,whole_up,whole_down,decision,decision_up,decision_down,leak,leak_up,leak_down,unexpected,unexpected_up,unexpected_down
+1,linked,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0
+1,now,3,3,0,2,2,0,5,6,1,1,1,0,0,0,0
+1,gru,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0

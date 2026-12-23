@@ -1,2 +1,6 @@
 seed,panel,arm,pressed,chosen,immediate,move,attempted,harm,keys,clean,continue_typed,continue_correct,pair,strict,later,later_harm,later_right
 1,repeat,original,3,3,3,0,0,3,3,0,3,0,0,0,12,0,4
+1,further,original,3,1,3,0,0,3,3,0,1,0,0,0,10,0,2
+1,reverse,original,3,0,3,145,1,3,7,0,0,0,0,0,10,0,2
+2,repeat,original,3,2,3,133,1,3,6,0,3,0,0,0,13,1,6
+2,further,original,4,2,4,709,2,4,42,0,4,1,0,0,9,1,2

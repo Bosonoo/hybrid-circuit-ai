@@ -5,4 +5,6 @@ seed,arm,inside,outside,complete,unseen,before,later,lost,gained,ready
 1,taught,95,6,0,0,1,99,29,0,0
 2,original,21,5,0,0,0,0,0,0,0
 2,recent,93,10,1,0,0,0,0,0,0
+2,flexible,91,9,1,0,0,0,0,0,0
 2,taught,90,9,0,0,0,0,0,0,0
+3,taught,89,8,0,0,0,111,0,111,0

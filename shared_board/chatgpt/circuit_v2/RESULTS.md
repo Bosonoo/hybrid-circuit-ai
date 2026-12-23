@@ -1,5 +1,12 @@
 # Circuit V2 development results
 
+## Keeping a decision through a new message • 23 December UTC
+
+* [UNPRESS](UNPRESS.md) first small seed. On 12 active-key interruptions the old hand left a visible character every time. [Revised contact](PINIONR.md) avoided ten edits. Both hands continued 11/12 positive requests. Two stop decisions still caused a submission, one follow-up regressed and no pair satisfied the old zero-motion gate. The earlier [geometric test](KEYEDGE.md) and [placement study](PINION.md) use supplied decisions.
+* [BROADSHEET](BROADSHEET.md) small seeds 1/2/3 finished 4/2/0 of 16 four-message visits. First 52M seed finished 4. No complete story visit. [UNDERTONE](UNDERTONE.md) small seed 1 recovered four greetings by resetting the inherited state and thereby lost all three previously correct invented names. All 32 sham controls reproduced.
+* [FOREPLAN](FOREPLAN.md) second small and large continuous and copied projection conditions tied at 21 and 39 familiar events of 48, 0 and 9 changed. A short initial pulse scored 1 and 2 familiar, 0 and 2 changed. [WISHBONE](WISHBONE.md) tests a revisable intention against continual access to current associations. Its registration is not a result.
+* [BOOKSTAND](BOOKSTAND.md) all six circuit packages match the corresponding local implementations. [SIDESUM](SIDESUM.md) first large writer still missed the arithmetic interruption in isolation as well as after two reports. Old skills, safe operation and reliable transfer remain open.
+
 ## One package and a continuous desk • 23 December UTC
 
 * [BOOKSTAND](BOOKSTAND.md) saved a single numerical policy including the writer, reader and hand. The first small and large packages reproduced 24/24 prior drafts each. [LINOTYPER](LINOTYPER.md) typed 1,205/1,205 and 1,173/1,173 characters respectively, each with 8/8 missing echoes recovered and eight releases on a disabled keyboard. Only 1/4 story requests on each met the broader event test.

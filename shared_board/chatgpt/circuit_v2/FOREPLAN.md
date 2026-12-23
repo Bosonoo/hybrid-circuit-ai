@@ -41,3 +41,7 @@ Small circuit 1 can equivalently keep 192 currents once or recalculate on all 96
 ## First 52M fit
 
 On familiar wording, carry and continuous gave 39 complete events of 48, with identical output. The four-piece pulse gave zero. Removing just this projection at 24 gave 2. Swapping it gave zero for the original target and nine extra compatible actions on the donor's item. The occupation control lost one item. This clears the familiar causal screen for one author. On changed wording the corresponding event counts were 6, 6, 1, 1 and zero. The donor comparison there gained 15 but switching occupations lost eight items. Failed. This result favours sustained access over a brief pulse. The simple recalculation control already matches sustained access. It provides no advantage to storing a projection when the facts are unchanged.
+
+## Second matched fits
+
+Small seed 2 familiar complete events out of 48 for continuous, carry, pulse, erase and swap respectively 21/21/1/1/0. On changed phrasing none of those five conditions succeeded even once. Large seed 2 gave 39/39/2/4/0 and 9/9/2/0/0. Its independently rebuilt reader is ineligible for a comparison with historical outputs. It is the same reader on both sides of this within-run contrast. Neither seed-2 fit passed the full causal screen. [WISHBONE](WISHBONE.md) adds a recurrent proposal and changes the evidence through a conversation. This study keeps a static projection of fixed evidence.

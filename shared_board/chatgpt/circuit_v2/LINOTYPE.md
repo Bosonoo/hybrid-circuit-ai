@@ -56,3 +56,7 @@ The 52M seed 1 writer and hand reproduced all 24 ordinary drafts on the marked s
 ## Second large circuit
 
 The 52M second fit delivered 1,198 of 1,198 characters, recovered eight drops and released after eight interruptions over 62,235 ticks. No unwanted response, 10/12 short replies, 7/8 previous tasks, 0/4 complete story events. It has one fact-complete story without the requisite compatible action. Motor criterion only.
+
+## More restored fits
+
+Small seeds 2 and 3 delivered 1,819/1,819 and 987/987 visible characters. The second large writer delivered 1,198/1,198. Each includes eight dropped character recoveries. Counts refer to the response the author actually proposed. On these three fits the answer scores were 12, 12 and 10, with zero linked events and zero complete passes. See [the components](metrics/linotype_panels_01.csv) before interpreting a successful keystroke.

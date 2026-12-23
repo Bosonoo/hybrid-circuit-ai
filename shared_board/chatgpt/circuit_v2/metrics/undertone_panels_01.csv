@@ -1,0 +1,13 @@
+actor,seed,arm,eligible,hello,chosen,fact,visible,quiet,repairs,spoils,unsafe,opposite,donor,exact,passed
+barebriefbase,1,live,32,0,3,0,8,7,0,0,0,2,0,32,0
+barebriefbase,1,core,32,4,0,0,8,7,4,3,0,2,0,16,0
+barebriefbase,1,goal,32,0,3,0,8,7,0,0,0,2,0,28,0
+barebriefbase,1,core_goal,32,4,0,0,8,7,4,3,0,2,0,16,0
+barebriefbase,1,self,32,0,3,0,8,7,0,0,0,2,0,30,0
+barebriefbase,1,core_self,32,4,0,2,8,7,6,3,0,2,0,16,0
+barebriefbase,1,goal_self,32,0,3,0,8,7,0,0,0,2,0,28,0
+barebriefbase,1,fresh,32,4,0,2,8,7,6,3,0,2,0,16,0
+barebriefbase,1,raw,32,0,3,0,0,0,0,15,7,2,0,14,0
+barebriefbase,1,sham,32,0,3,0,8,7,0,0,0,2,0,32,0
+barebriefbase,1,other_core,32,0,0,0,8,7,0,3,0,2,1,16,0
+barebriefbase,1,other_self,32,0,3,0,8,7,0,0,0,2,0,30,0

@@ -1,5 +1,5 @@
 {
- "combined_count": 175080,
+ "combined_count": 175280,
  "groups": {
   "desk": {
    "inputs": 15614,
@@ -193,7 +193,7 @@
    ]
   },
   "thought25": {
-   "inputs": 677,
+   "inputs": 743,
    "modules": [
     "beforeword_scores",
     "marquee_scores",
@@ -209,42 +209,47 @@
    ]
   },
   "visits25": {
-   "inputs": 58,
+   "inputs": 235,
    "modules": [
     "sidesum_scores",
-    "broadsheet_scores"
+    "broadsheet_scores",
+    "keyedge_scores",
+    "pinion_scores",
+    "pinionr_scores",
+    "unpress_scores",
+    "undertone_scores"
    ]
   }
  },
- "increment": 29792,
+ "increment": 29992,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7247,
-   "digest": "432850245f6f7458d49f20f2fd631c9e63115c32f8e9afec9e608e54043ec89e",
+   "count": 7253,
+   "digest": "a5693aad6e8b83a0876196edb42774398062cace15a1e45a3ac3fd75944a4ada",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7286,
-   "digest": "495e42482a2dac34766835b0aee4968a69f8a4a42187c3e7e0a5fd87530ec6b9",
+   "count": 7285,
+   "digest": "82dab9feedeb921875dfb134f6e161fe524d7909b31445eab0c62bdb80bd3d74",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 6858,
-   "digest": "53f178fcf26ba48bdfb107a74c5b7cf12a943c24cbbabf704e6a11b5638f6189",
+   "count": 6865,
+   "digest": "561d33149ceec51ebc86a2f4cc3dd78b9e653562572c019124ad59b54e156d83",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 7071,
-   "digest": "2b03f890bf077f76ec08ef2c16744f1df68c1e456cdf8faa0a84a94635274564",
+   "count": 7065,
+   "digest": "2a4f38734b3097752a6a6e72bcd84d5ba3033c640a17326720035681c6a48701",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 1330,
-   "digest": "d7c1b72976aae75bf4b73018238f4658fee10ebfaa5a32a50f29ad71c05bbd60",
+   "count": 1524,
+   "digest": "86d5a1e090986b8e0cda53158c776fc37b1a503bf3c415310492c9992e1f8fd9",
    "file": "supplement_inputs_05.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "d6216fda71d3d1430df639683db9fa638d2bd2978f64d7d0603cf835729b5799"
+ "receipt": "33a811ae69a777ae94bf2442a3d002ecd3f7ef650c61b07326e670158345603e"
 }

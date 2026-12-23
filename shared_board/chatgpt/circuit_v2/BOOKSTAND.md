@@ -36,3 +36,11 @@ Small RC seed 1, 5,690,233 counted coefficients, 24,511,763 bytes on disk. The s
 ## First large package
 
 Large RC seed 1 restored from 213,524,593 bytes with 52,940,185 counted coefficients. It matched 24 ordinary drafts, 2,304 prefix ticks and one full trace of 7,089 ticks with 295 visible characters. Load here was 2.856 seconds, excluding interpreter setup. The same no-field stop followed submission. This verifies packaging and replay, not a successful conversation.
+
+## More packages
+
+Small seeds 2 and 3 and large seed 2 have standalone parity with the in-process implementation, 24 drafts and 2,304 prefix actions each. Full first traces covered 8,196, 6,537 and 7,368 ticks respectively. At this comparison cutoff the corresponding prior LINOTYPER archive was pending. The zero in the historical match column with archived = 0 means unavailable. Large seed 2 also has the inherited parent contact mismatch documented under [CUEBOOKR](CUEBOOKR.md).
+
+## Both circuit sizes through seed 3
+
+All six packages agreed with their corresponding local construction for 24 drafts and 2,304 prefix ticks per package. Large seed 3 completed 7,010 ticks in its separate full first trial. As on seed 2 the reader has a different origin from the historical comparison. Only the two seed-1 packages had separate historical receipts at this cutoff. Use [archived and matched_restore](metrics/bookstand_fits.csv) to distinguish the comparisons.

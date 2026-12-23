@@ -55,3 +55,7 @@ Each column gives the same 12 assignments × two draws. The first number puts th
 The second order spoiled 9, 6, 3 and 0 previously successful openings and rescued 0, 1, 4 and 2. The two held frames disagreed on seven and two draws. That is insufficient for the registered attribution test. Swapping just the mutable bank switched success both ways in zero of those nine. The original scores do not establish that the first occupation was determinative. Every part failed the behavioural requirement.
 
 A separate audit counts short answers after ignoring case or stripping punctuation. The occupation was mentioned in 20 of 192 replies, never on its own. The learner answered the object question 46 times exactly. Ignoring punctuation raises that to 48. All 384 short replies stopped. Failures persisted even with these looser checks. [The paired training trial](CROSSORDER.md) uses the original short-answer score.
+
+## Second open large writer, replayed
+
+In the same four frames the number of openings containing both details went 17 to 9, 12 to 5, 11 to 17 and 7 to 5 of 24 when their order was switched. The direction depends on the framing. In the two held forms, switching only the mutable bank exchanged success in one of ten and zero of four disagreeing pairs. Complete six-response outcomes remained zero in all four forms. These conditions repeat assignments and random draws.

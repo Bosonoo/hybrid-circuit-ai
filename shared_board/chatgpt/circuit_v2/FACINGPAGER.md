@@ -39,3 +39,7 @@ The original fixture exposed an absent display column. I fixed the fixture but t
 ```
 
 Use each seed from 1 to 3 and the same commands for `barebriefbase` and `bareequalres` after the matching original trial has replayed. All opportunities are branches of previously generated drafts. They are correlated within manuscript. Measurements are retrospective transfer within these writers. USD 0.
+
+## Second large writer, replayed
+
+The incidental-quote gate retained 12/18 two-word and 12/13 three-word quotation pairs on this writer. Four previously right object answers were lost. In the new plain task, 18 pairs had usable quotations and 16 had usable names. The writer got both words right in 12 and both names in seven, with four complete outcomes out of 24 opportunities. No improvement on the registered aggregate. All 18 same-word order reversals lost the quotation pair, including with compulsory reading. There were no complete order reversals. The problems on the first writer transfer unevenly. A reliable fix still needs the writer to answer the intended question after inspecting evidence.

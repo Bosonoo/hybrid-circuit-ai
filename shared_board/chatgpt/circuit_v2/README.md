@@ -4,6 +4,9 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+* **One visit.** [The restorable actor](LIFECASE.md) runs in the [marked simulator](SAMEWINDOW.md). It can repeat the same decisions in a fresh process. The [withdrawal trials](KEEPWATCH.md), [request teaching](GATEHOUSE.md), [isolated author](CLAUSEWAY.md) and [unwanted name substitution](CLEARTURN.md) explain why correct movement can still end in the wrong reply. Reproduction is ahead of reliable task completion.
+* **One story.** [Matched worlds](RIVERMARK.md) separate fluent form from changing a solution when the facts change. See the [writing course](INCHARACTER.md), [temporary compute and verification](SEAFOLD.md), [costs](COSTS.md) and [two steps along stored relationships](TOWLINE.md). These are separate experiments. No trained solver supplies answers to the published writer.
+
 * [What V2.5 should achieve](V2_5.md) gives the single-checkpoint target, limits, phases and a worked demonstration. [Current measurements](RESULTS.md) include negative outcomes. See the [paired scoring correction](RECONCILE.md), [independent masked story readings](BOOKCLUB.md) and [mid-press interlock](RELEASEPOINT.md).
 * [The writer's own decision](WRITEWAY.md) and [one revision](WRITEWAYR.md) test the gap between the existing request trace and the destination. [Using an earlier name](DESKGLASSR.md) and [selecting useful evidence](FACINGPAGER.md) have separate encouraging and harmful cases. No supervised Windows or owner desktop release.
 

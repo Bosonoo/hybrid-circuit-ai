@@ -37,3 +37,15 @@ Using the project interpreter, set `$h` to the private data root. Repeat for all
 ```
 
 The last command needs only standard Python and the CSVs. [Fit receipts](metrics/writeway_fit_01.csv) · [Losses](metrics/writeway_loss_01.csv) · [Parity](metrics/writeway_parity_01.csv) · [Presentations](metrics/writeway_presentations_01.csv) · [Actions](metrics/writeway_actions_01.csv) · [Scores](metrics/writeway_summary_01.csv) · [Decisions](metrics/writeway_decision_01.csv). Use every numbered shard for a recount.
+
+### Complete comparison after all nine process replays
+
+Cells separate seeds one, two and three. The first table above includes only seed one. These measurements use the last request contact, before the revision. Old role choices started at 195/432 on all writers.
+
+| Writer | New triples from blank /16 | After unrelated owner history /16 | Earlier /96 | Inferred /8 | Old roles /432 | Former stops activated | New opposite fields |
+|---|---|---|---|---|---|---|---|
+| 52M | 4, 0, 0 | 2, 0, 0 | 0, 0, 0 | 4, 4, 3 | 249, 220, 248 | 14, 11, 20 | 32, 21, 24 |
+| Small | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 6, 6, 6 | 240, 246, 280 | 26, 16, 16 | 37, 42, 63 |
+| GRU writer | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 6, 7, 5 | 212, 250, 225 | 47, 21, 41 | 45, 33, 55 |
+
+The first seed's narrow advantage failed to replicate. Each of the other eight got zero first-panel triples and zero after an unrelated earlier request. All nine added stop violations and wrong-field choices. The expected interference did appear. The 96 earlier sets are more important than the apparent gain in pooled role accuracy, because the complementary instruction and its stop all have to work in the same model. The standalone routing contact had much more specialised preparation. See [the same-size temporal revision](WRITEWAYR.md) for the narrower test of timing.

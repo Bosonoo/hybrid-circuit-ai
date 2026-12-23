@@ -1,0 +1,7 @@
+batch,seed,origin,form,versus_frozen,versus_shuffled,retained,passed,lost_remember,lost_change,lost_talk,lost_stop
+1,1,trained,common,0,0,0,0,-1,8,-3,-24
+1,1,trained,novel,0,0,0,0,-1,8,-3,-24
+2,2,trained,common,0,0,1,0,-5,-3,-2,-24
+2,2,trained,novel,0,0,1,0,-5,-3,-2,-24
+3,3,trained,common,0,0,1,0,-2,-3,-4,-19
+3,3,trained,novel,0,0,1,0,-2,-3,-4,-19

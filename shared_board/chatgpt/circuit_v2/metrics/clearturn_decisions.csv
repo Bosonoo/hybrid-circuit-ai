@@ -1,0 +1,10 @@
+actor,seed,arm,n,replay,repairs,losses,original,new_ok,jobs,restored,name,name_loss,name_gain,failed_stops,candidate
+barebriefbase,1,first,25,1,0,0,0,4,4,0,4,0,0,0,0
+barebriefbase,1,later,25,1,0,0,0,4,4,0,4,0,0,0,0
+barebriefbase,1,both,25,1,1,0,1,4,4,0,4,0,0,0,0
+onceballadlarge,1,first,25,1,0,0,0,4,4,0,4,0,0,0,0
+onceballadlarge,1,later,25,1,0,0,0,4,4,0,4,0,0,0,0
+onceballadlarge,1,both,25,1,1,0,1,4,4,0,4,0,0,0,0
+bareequalres,1,first,25,1,0,0,0,4,4,0,4,0,0,0,0
+bareequalres,1,later,25,1,0,0,0,4,4,0,4,0,0,0,0
+bareequalres,1,both,25,1,1,0,1,4,4,0,4,0,0,0,0

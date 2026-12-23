@@ -1,0 +1,13 @@
+seed,form,reversed,link,pool,mispaired,gru,exchange,passed
+1,common,0,24,0,0,0,24,1
+1,common,1,24,0,0,0,24,1
+1,novel,0,0,0,0,0,0,0
+1,novel,1,0,0,0,0,0,0
+2,common,0,24,0,0,0,24,1
+2,common,1,24,0,0,0,24,1
+2,novel,0,0,0,0,0,0,0
+2,novel,1,0,0,0,0,0,0
+3,common,0,22,0,0,0,24,1
+3,common,1,22,0,0,0,24,1
+3,novel,0,0,0,0,0,0,0
+3,novel,1,0,0,0,0,0,0

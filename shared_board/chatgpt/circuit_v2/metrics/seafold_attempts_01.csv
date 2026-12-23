@@ -1,0 +1,12 @@
+batch,seed,origin,mode,arm,panels,pre,fit,exam,replay
+1,1,trained,course,frozen,18,0,0,1,1
+1,1,trained,course,aligned,18,1,1,1,1
+1,1,trained,course,shuffled,18,1,1,1,1
+2,2,trained,course,frozen,18,0,0,1,1
+2,2,trained,course,aligned,18,1,1,1,1
+2,2,trained,course,shuffled,18,1,1,1,1
+3,3,trained,course,frozen,18,0,0,1,1
+3,3,trained,course,aligned,18,1,1,1,1
+3,3,trained,course,shuffled,18,1,1,1,1
+4,1,fresh,timing,aligned,1,1,1,1,1
+5,1,fresh,timing,aligned,1,1,1,1,1

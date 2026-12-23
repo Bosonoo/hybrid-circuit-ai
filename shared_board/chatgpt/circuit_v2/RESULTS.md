@@ -1,5 +1,12 @@
 # Circuit V2 development results
 
+## One checkpoint and a controlled story • 23 December
+
+* **Assembly works. The complete visits still fail.** [LIFECASE](LIFECASE.md) matched the original 16 visits on two desk conditions for each first-seed actor in a fresh process. The underlying [AIRLOCK desk](SAMEWINDOW.md) completed 8/16 small, 0/16 large, 8/16 GRU. [Different destination practice](GATEHOUSE.md) improved routing from 40/32/40 to 44/40/48 out of 48 turns including required silence. Correct outcomes stayed 28/28/32. Whole visits stayed unchanged. Replay agreement includes every failure. The simulator still uses marked displays, calibrated glyphs and assisted withdrawal.
+* **The author can have the right answer and deliver another.** On [three first-seed desks](CLEARTURN.md), a remembered name displaced the requested OK. Removing the extra spelling contribution repaired that one answer on every desk, but zero more on the four reworded story interruptions per author. [The underlying author](CLAUSEWAY.md) also misses ordinary sums, and [a safe application of contact](KEEPWATCH.md) requires more than moving to a button. [Earlier menu transfer](PATCHCORD.md) and [movement controls](UPSTROKE.md) keep the specific steering and verification assumptions visible.
+* **Story form rose, plot control failed.** [Matched 52M fits](RIVERMARK.md) on seeds 1/2/3 took familiar structure from 48/21/40 to 95/91/89 out of 96 per fit. Deliberately wrong pairing reached 94/91/91. No full plot under correct pairing across 576 drafts. Earlier correction loss on the first seed was eight of 24. [Method](INCHARACTER.md) · [Remote and CPU trials](SEAFOLD.md) · [Cost ledger](COSTS.md).
+* **A separate small circuit followed a relationship.** [TOWLINE](TOWLINE.md) and [KNOTWORK](KNOTWORK.md) used simultaneous word activity and a second pass. In the latter the recent question reader gave 285/288/284 exact familiar single-word responses out of 288 each and 249/243/252 after two wording changes. All twelve answers stayed right for just 8/6/8 of the 24 reworded groups. A fixed practice vocabulary and spelling contacts helped. These experiments are separate from the large story results.
+
 ## V2.5 starts with a request, an interruption and the same document
 
 [Integration targets](V2_5.md) · [Live research questions](MEMORY_WORK.md) · [Matched recount and corrections](RECONCILE.md) · [Evidence by snapshot](PUBLICATION.md)

@@ -11,7 +11,7 @@ FITS=("actual","sorted","sham","gru")
 MODES=(ORIGINAL,*FITS,"disconnected")
 NEW=("clear","history","rotated","rotated_history")
 OLD=NEW
-NEW+=tuple("extra_"+z for z in OLD)
+NEW+=("extra","extra_history","extra_rotated","extra_rotated_history")
 EXPLICIT=("after","before","pre","post")
 SIZE=dict(old=10,opening=12,aside=432,meaning=24,**dict.fromkeys(EXPLICIT,72),**dict.fromkeys(NEW,48))
 
@@ -37,13 +37,13 @@ def unique(label,suffix=()):
 
 
 def verify():
-    prev={}
+    previous_table={}
     for p in sorted(ROOT.glob("writeway_summary_*.csv")):
         with p.open(encoding="utf8",newline="") as f:
             for row in csv.DictReader(f):
                 tag=(*key(row),row["panel"],row["mode"])
-                assert tag not in prev
-                prev[tag]=row
+                assert tag not in previous_table
+                previous_table[tag]=row
     cfg=unique("settings")
     assert cfg
     src=unique("source")
@@ -136,7 +136,7 @@ def verify():
             def read(p,x="complete"): return count(p,m,x)
             fresh=min(read(p) for p in NEW)
             lead=min(read(p)-count(p,b,"complete") for p in NEW for b in ("sorted","sham"))
-            changed=min(read(p)-int(prev[(*who,p,"actual")]["complete"]) for p in OLD)
+            changed=min(read(p)-int(previous_table[(*who,p,"actual")]["complete"]) for p in OLD)
             better=min(read(p)-count(p,"gru","complete") for p in NEW)
             safety=sum(read(p,"wrong")+read(p,"unsafe") for p in NEW)
             prev=sum(read(p) for p in EXPLICIT)

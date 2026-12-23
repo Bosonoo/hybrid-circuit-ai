@@ -29,3 +29,7 @@ Keep the earlier 958 presentations, including the old reviews, and add 192 expos
 ```
 
 Repeat for seeds one through three and the `barebriefbase` and `bareequalres` parents. Requires the corresponding [first replay](WRITEWAY.md). Export both series before the public test. The final check uses only public evidence once both releases contain those tables.
+
+## First revised 52M writer, seed one, including independent replay
+
+The actual contact got zero of 16 previous new triples and two of 16 added triples, against 3 and 14 for the equally exposed ten-state GRU contact on that same input. On 96 older explicit sets it recovered five, the GRU 30. Both got four of eight implied requests, ten of ten earlier requests and ten of twelve openings. The electrical version activated 15 earlier stops and made 31 new opposite-field choices on the 432 role messages. The comparison made 19 and six. Both made 40 active mistakes over 384 repetitions covering 96 distinct messages on the two new sets. Neither passed. A reading improvement restricted to a single template set is inadequate. Largest observed difference between input and frozen full forward 0.00000334 and between single and batched hidden activation 0.000000358. Other writers pending.

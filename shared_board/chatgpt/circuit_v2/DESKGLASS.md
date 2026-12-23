@@ -65,3 +65,7 @@ The table is per writer on its own simulated histories. Each of the two new requ
 | GRU | 8 | 0 | 0 | 0 | 0 | 8 |
 
 Each made eight wrong-field attempts before counting repeated controls. The two circuits and GRU each passed eight stops, eight job and eight item requests. Only the large circuit met the retention line. No strict voluntary repairs under page substitution. Both circuit restarts reproduced. The GRU first process is listed even while awaiting verification. Reaching Chat for an ambiguous request remains an error by the registered edit convention.
+
+## Second large writer, original approach
+
+Replay completed. The writer inspected eight of sixteen new continuation requests. None passed. It chose the wrong field on eight. Earlier continuations improved from two with page access denied to four on the checked writer. It passed all eight stops, all eight item replies and all eight occupation replies. No whole visit passed the new continuation line. The first GRU writer in the preceding table has also replayed.

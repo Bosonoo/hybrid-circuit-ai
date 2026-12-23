@@ -1,2 +1,5 @@
 actor,seed,restored,n,with_extra,without,repaired,spoiled,net,read_repairs,missing,preserved,passed
+barebriefbase,1,1,32,8,8,0,0,0,0,0,0,0
+bareequalres,1,1,32,14,8,6,0,6,6,0,1,0
 onceballadlarge,1,1,32,14,8,6,0,6,6,0,0,0
+onceballadlarge,2,1,32,8,8,0,0,0,0,0,1,0

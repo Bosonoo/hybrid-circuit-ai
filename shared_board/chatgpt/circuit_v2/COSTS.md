@@ -540,3 +540,51 @@ The latest direct check returned 89 rows since 16 December, 43 linked to all 11 
 ### 22 December, 21:35:14 UTC
 
 The invoice and instance checks still show 89 lines since 16 December. 43 belong to all eleven V2 contracts, all closed. No active instance, no stored V2 instance. Two other stopped entries untouched. USD 26.033 direct charges plus USD 1.077 held back, USD 27.110 accounted for under the USD 200 ceiling. The V2.5 reviews, editor, safety checks and routing experiments used local hardware.
+
+### 22 December, 22:42:20 UTC
+
+89 charge records since 16 December. 43 linked to eleven closed project contracts. USD 26.033 charged plus 1.077 provisioned leaves 27.110 accounted against USD 200. Zero active instances, two unrelated stopped entries untouched. The quotes for 47 eligible single 4090 offers started at USD 0.3187/h with a median of 0.54407. The 50 single 5090 offers started at USD 0.47409/h with a median of 0.76407. These are a time-limited survey before setup, transfers and billing adjustments. No new rental. KEEPWATCH, the interrupted INCHARACTER fit and initial SEAFOLD preparation are local.
+
+### 22 December, 23:31:49 UTC
+
+First SEAFOLD attempt. One 4090, 32 GB requested, USD 0.312593/h including disk, USD 0.006104 per GB each way. USD 0.458664 provisioned with contingency. Closed at 23:31:22 UTC after 518.973 s including the failed runtime startup and the delay confirming shutdown. Two charges, 0.043 and 0.001, total USD 0.044. The 91 charge records since 16 December include USD 26.077 direct project spend. With the previous USD 1.077 provision and the full new reservation less the posted 0.044 held against late billing, USD 27.568664 is charged or earmarked. No other project worker in use.
+
+### 22 December, 23:47:46 UTC
+
+All 13 project workers confirmed removed. Trial one since adjusted from USD 0.044 to 0.055. Trial two, the same packet on a fresh single 4090, cost USD 0.057 to date (0.055 + 0.002, initially 0.047). USD 0.408889/h including 32 GB disk, 0.002604 per incoming and 0.003906 per outgoing GB. USD 0.514168 provisioned with the same limits as trial one. Closed at 23:45:20 UTC after 627.227 seconds. Matched charges in 93 billing records since 16 December total USD 26.145. Reserve 1.077 and retain both forecast balances (0.860831 combined) pending reconciliation. Total posted or reserved 28.082831 of USD 200. Both test runs used freshly initialised weights.
+
+### 23 December, 00:13:19 UTC
+
+Third SEAFOLD attempt, first with the approved export. A single 4090 at USD 0.408889/h including disk, USD 0.002604 per incoming and 0.003906 per outgoing GB. Provision 0.836168 including the slower link and shutdown. Confirmed removal at 00:09:24 UTC after 308.814 s. No training, lost local headroom during outbound transfer. USD 0.014 initially, then 0.032 + 0.001 = USD 0.033. All 14 project workers gone. 95 billing records since 16 December. USD 26.178 posted, 1.077 earlier provision and remaining SEAFOLD provisions 1.663999. USD 28.918999 accounted. Retain original USD 200 ceiling. A fourth supervised trial must fit the existing pilot maximum of USD 3 including prior reservations.
+
+### 23 December, 00:31:58 UTC
+
+SEAFOLD attempt four. No upload or training. The provider was loading software through the full ten-minute boot window. Verified exclusive numerical space before order. USD 0.408889/h with disk, 0.00390625 per GB each direction. Full USD 0.855699 provision. Confirmed removed at 00:31:38.978 after 612.349 s, independently checked gone. First receipt 0.001. All 15 closed. 96 billing records. Total posted USD 26.179, including USD 0.146 across these four trials. Keep USD 29.774698 charged or earmarked on the project ledger, including all previous full provisions pending adjustment.
+
+The USD 3 pilot **risk** check now reconciles closed course contracts before another attempt. Keep both timing reservations intact. For the two finished course orders the remaining all-in allowance is the higher of 125% of postings or 125% of all elapsed rental, 0.035/h rate headroom, 0.20 additional hours, 12 GB inbound and 1 GB outbound. Every contract must have a positive receipt and a confirmed end. Remove only the future hours on already destroyed study instances. Keep full new forecasts and late-billing provisions at project level. Reject another order if risk exceeds USD 3, if the study forecast exceeds USD 1.32, or if project commitments including the extra quote exceed USD 160 before reserve.
+
+### 23 December, 00:53:23 UTC
+
+Fifth SEAFOLD attempt completed all three first-seed arms. Single 4090 at USD 0.408889/h including disk, 0.00260417/GB incoming and 0.00390625/GB outgoing. USD 0.836168 provisioned including shutdown. Removal confirmed at 00:48:50.995 UTC after 868.784 s. First 0.078 then 0.102 + 0.003 + 0.001 = USD 0.106. The first four now show 0.055, 0.057, 0.033 and 0.002. Thus USD 0.253 posted for all five. All 16 V2 contracts gone, two unrelated stopped resources untouched. USD 26.286 posted across V2, retained provision 4.324865, total charged or held 30.610865. Keep original pilot risk limit USD 3. Separately reserve at most USD 3 for the paired confirmation seeds including any additional failed attempts, subject to the current phase cap. Do not count the USD 3 twice as spend when actual orders are posted.
+
+### 23 December, 02:00:50 UTC
+
+The invoices now show 0.055, 0.057, 0.033, 0.002, 0.112, 0.057, 0.066, 0.089 and 0.052 for SEAFOLD 1 through 9. Total USD 0.523. The four confirmation attempts cost USD 0.264 so far. Attempts 6 through 8 each quoted 0.408889/h including disk, 0.00260417/GB in and 0.00390625/GB out. Attempt 9 quoted 0.431112/h, 0.00520833/GB in and 0.0078125/GB out. All 20 V2 contracts confirmed absent. For attempt 10 the order call gave no usable contract and the supervisor could find no matching worker. More than four minutes after submission two further inventories matched the initial stopped resources exactly. No new billing line. Retain it as a failed launch and recheck late billing. No export on 10.
+
+USD 26.556 posted across V2. Hold another USD 7.486536 against the full earlier forecasts and reserve, total 34.042536. Reconciliation by observation time in `metrics/seafold_billing.csv` and `metrics/seafold_charges.csv`. These are repeated views of the same charges. Do not sum snapshots. `metrics/seafold_attempts.csv` uses the first available receipt for each launch and records transport and shutdown time. For admission under the separate USD 3 confirmation cutoff re-evaluate every closed duration, late fees and buffers before accepting another quote.
+
+### 23 December, 02:18:09 UTC
+
+Attempt 11, second writer confirmation, one RTX 4090. Quoted USD 0.490371/h with disk, 0.00260417/GB in and 0.00390625/GB out. Forecast 0.994038, independent cutoff 4,808 seconds. Two numerical returns verified before shutdown. Confirmed removed after 935.192 s, with no V2 lease active. First receipt 0.087, updated to 0.093 at this snapshot. USD 26.649 posted across the project and USD 8.387574 still held against possible adjustments. Total 35.036574 with the full earlier holds. At 02:19:32 the next preflight showed 26.660 and 8.37657 respectively. Recheck the full live inventory before new work.
+
+### 23 December, 02:26:39 UTC
+
+Attempt 12 ended before fitting. Quote USD 0.431112/h including disk, 0.00520833/GB in and 0.0078125/GB out. Forecast 0.923168, independent cutoff 4,761 seconds. Removal confirmed at 02:25:58 UTC after 283.087 s. First posted amount USD 0.017. The preceding amount for attempt 11 is now USD 0.104. All 22 prior project leases absent. Total 26.677 posted and 9.282742 held, 35.959742 of USD 200 accounted for including conservative late-charge holds.
+
+### Local work and admission • 23 December at 02:41 UTC
+
+No additional spend for these measurements. Applied transparent compression to 10 inactive V2 practice archives and 105 inactive private numerical checkpoints more than 24 hours old. Verified a single file link, unchanged byte length and SHA-256 before and after each and kept the receipts locally. Recovered 2,123,972,255 bytes of disk allocation. No removal, model substitution, cross-device transfer or change to the local safety floor. Available space still varies substantially. The overnight private CPU timing replay completed. See [SEAFOLD](SEAFOLD.md).
+
+### Third author returned • 23 December at 02:58 UTC
+
+Attempt 13. One verified 4090, quoted USD 0.431112/hour including 32 GB of storage, USD 0.923169 conservative forecast with setup, transfers and 25% contingency. Bound independently before creation. Verified 52 outbound parts and the runtime. Returned the frozen, trained and control results. Destruction confirmed at 02:57:29 UTC after 795.899 seconds. First bill USD 0.085 including posted traffic. The earlier stopped attempt 12 rose from 0.017 to 0.048. All 23 V2 rentals closed. Two unrelated stopped entries left untouched. Latest project total USD 26.793 posted and 10.089911 held against possible later charges. USD 36.882911 accounted against USD 200. The hold includes earlier individual upper forecasts even where removal was much earlier.

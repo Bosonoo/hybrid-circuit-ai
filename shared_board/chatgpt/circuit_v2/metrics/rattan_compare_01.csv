@@ -13,7 +13,13 @@ seed,arm,against,form,n,local,other,repairs,spoils,identical,pair_gain,gain
 1,linked,shuffled,far,96,13,13,10,10,2,2,0
 2,linked,old,common,96,70,5,68,3,0,33,65
 2,linked,live,common,96,70,22,54,6,0,33,48
+2,linked,pooled,common,96,70,29,46,5,0,34,41
+2,linked,shuffled,common,96,70,25,50,5,0,33,45
 2,linked,old,novel,96,21,0,21,0,0,11,21
 2,linked,live,novel,96,21,6,17,2,0,11,15
+2,linked,pooled,novel,96,21,7,16,2,0,11,14
+2,linked,shuffled,novel,96,21,4,19,2,0,11,17
 2,linked,old,far,96,13,1,13,1,0,4,12
 2,linked,live,far,96,13,12,9,8,0,3,1
+2,linked,pooled,far,96,13,11,10,8,0,5,2
+2,linked,shuffled,far,96,13,15,11,13,0,2,-2

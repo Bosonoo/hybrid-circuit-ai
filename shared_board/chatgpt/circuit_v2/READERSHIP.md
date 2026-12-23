@@ -24,3 +24,18 @@ One masked AI reading across six scenarios in the first training seed. All 36 gr
 | Shuffled links | 9 | 7 | 4 | 8 | 9 | 5 | 42 | 3 | 2 |
 
 Evolving met the single-seed screen against its own controls. It had at least four wins and sixteen more total points. The linked version better preserved some requested facts. It won as few as one of six against one of its controls and missed the screen. In one of the better passages the flood carried away something two children had built. In others a fair was suddenly replaced by a driver at a failing bridge, or the rescuer's identity changed. Generic rescue scenes, inconsistent tools and copied phrasing are still common. A distinctive detail can be distinctive within a draft while being copied from practice. The reader knew the overall research and grammar. Familiar structure could make some conditions recognisable. The single-seed pass is provisional and gives no evidence of independent human preference or length transfer.
+
+### Second locked reading • 23 December 16:09 UTC
+
+In the same six assignments the second set of fits scored as follows. The last column counts clipped endings. The two one-off fragments end just when the warning is needed.
+
+| Method | Readable | Fidelity | Continuity | Cause | Ending | Distinctive | Sum of 72 | Contradictions | Loops | Cut |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Original | 6 | 4 | 2 | 2 | 7 | 2 | 23 | 3 | 1 | 0 |
+| Evolving | 9 | 5 | 2 | 5 | 9 | 5 | 35 | 6 | 0 | 1 |
+| Mixed training | 9 | 5 | 1 | 4 | 8 | 4 | 31 | 5 | 0 | 1 |
+| Linked | 11 | 8 | 7 | 8 | 11 | 5 | 50 | 3 | 1 | 0 |
+| Pooled | 11 | 8 | 8 | 10 | 11 | 5 | 53 | 2 | 0 | 0 |
+| Shuffled links | 11 | 7 | 4 | 6 | 11 | 4 | 43 | 5 | 0 | 0 |
+
+Evolving won as few as two comparisons and linked won none against its strongest control. Neither cleared this seed. In the first three samples a warning sometimes came from the wrong rescuer, a broken mirror did its job anyway and unrelated children appeared in place of the ones in danger. A few of the clearest stories hinged on the same dog or lost shoe. The request-specific facts and the quality of the narrative need separate measurement.

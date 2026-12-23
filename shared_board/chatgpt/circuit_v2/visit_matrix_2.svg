@@ -55,17 +55,35 @@
 <rect x="24" y="328" width="932" height="32" fill="#e6eeeb" rx="4"/>
 <text x="36" y="350" font-size="16" font-weight="700" fill="#1f524e" text-anchor="start">02    Masked reading</text>
 <text x="36" y="383" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">Story score</text>
-<text x="284" y="383" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
-<text x="516" y="383" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
-<text x="748" y="383" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="284" y="373" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="373" width="38.333" height="9" fill="#576580" rx="2"/>
+<text x="485" y="383" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">23 / 72</text>
+<rect x="516" y="373" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="373" width="58.333" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="383" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">35 / 72</text>
+<rect x="748" y="373" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="373" width="83.333" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="383" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">50 / 72</text>
 <text x="36" y="412" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Cause and effect</text>
-<text x="284" y="412" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
-<text x="516" y="412" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
-<text x="748" y="412" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="284" y="402" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="402" width="20" height="9" fill="#576580" rx="2"/>
+<text x="485" y="412" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">2 / 12</text>
+<rect x="516" y="402" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="402" width="50" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="412" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">5 / 12</text>
+<rect x="748" y="402" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="402" width="80" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="412" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">8 / 12</text>
 <text x="36" y="441" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Ending</text>
-<text x="284" y="441" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
-<text x="516" y="441" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
-<text x="748" y="441" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="284" y="431" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="431" width="70" height="9" fill="#576580" rx="2"/>
+<text x="485" y="441" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">7 / 12</text>
+<rect x="516" y="431" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="431" width="90" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="441" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">9 / 12</text>
+<rect x="748" y="431" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="431" width="110" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="441" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">11 / 12</text>
 <rect x="24" y="451" width="932" height="32" fill="#e6eeeb" rx="4"/>
 <text x="36" y="473" font-size="16" font-weight="700" fill="#1f524e" text-anchor="start">03    Familiar desk</text>
 <text x="36" y="506" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Replies delivered</text>

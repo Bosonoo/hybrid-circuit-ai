@@ -34,3 +34,13 @@ python -I -B ferrule_run.py $env:CIRCUIT_V2_HOME 1 replay
 python -I -B ferrule_scores.py
 python -I -B test_ferrule_public.py --public
 ```
+
+## Second linked writer
+
+The 512 repeated comparison records matched exactly, including the unaltered answer tapes. On the 96 active stories the natural path started 30 and gave four complete events. The matching earlier account, chosen by the examiner, started 23 and gave nine complete events. The opposite account gave 21 starts and one event. Swapping in the unrelated conversation gave 39 starts and four events, zeroing gave 39 starts and three. A retrospective choice of the best available event would have given 13. No intervention produced a complete active visit. This is the opposite sign from seed one on the event change. The assignment is still unreliable.
+
+Only 3/96 active visits answered the same arithmetic aside correctly. Across the 32 cancellation visits the ordinary writer started once, the original-account intervention twice and the later account once. Starting more stories would not by itself resolve the content or cancellation failures.
+
+## Third linked writer
+
+Unaided 41 starts and zero complete events on 96 active visits. Examiner-chosen appropriate account 48 starts and one event. The original account gave 47 and one, recent 43 and one. The unrelated turn gave 42 and zero. The best available across interventions had three full events. Arithmetic correct on 47/96. Cancellations with a new start out of 32 rose from three to six with either earlier account. None of the three seeds qualifies. Substitution changes behaviour. Giving the writer the earlier relationship wholesale often fails and can spoil a legitimate cancellation. All third-seed shams matched. The GPU comparison is separate and remains open at this reading.

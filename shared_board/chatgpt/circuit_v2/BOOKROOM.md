@@ -61,3 +61,18 @@ Across seeds the live writer completed 2 / 1 / 3 repeated visits and 0 / 0 / 2 f
 ## Linked writer, second seed
 
 On the earlier layout it finished 3/16 visits, two more than the evolving author. On the further wording both finished zero. It got 4/4 and 3/4 answers right about a name it had chosen, 26 and 16 of 36 short answers right and 34 and 35 of 40 wanted responses delivered. None of eight stories passed the full story test. Three and five unwanted proposals accompanied five and seven unwanted effects. Even on this marked simulator there is no promotion. [Where complete visits fail](V2_5.md#where-a-complete-visit-breaks) separates failures of language and delivery across the three completed evolving fits.
+
+## All six linked desk panels
+
+Three independently fitted authors. Each count below is the same 16 underlying histories re-evaluated under two sets of conditions. The writer and control were both applied to the same saved cases. The additional counterfactual branches count in safety. All paired simulator replays completed. The third seed's independent full GPU writing test had not closed at this comparison. Treat that comparison as pending.
+
+| Seed and panel | Evolving visits | Linked visits | Repaired | Spoiled | Short answers before → after, of 36 | Linked self-name, of 4 | Linked deliveries, of 40 |
+|---|---:|---:|---:|---:|---|---:|---:|
+| 1 repeat | 2 | 5 | 3 | 0 | 22 → 25 | 4 | 31 |
+| 1 further | 0 | 0 | 0 | 0 | 17 → 20 | 2 | 31 |
+| 2 repeat | 1 | 3 | 2 | 0 | 21 → 26 | 4 | 34 |
+| 2 further | 0 | 0 | 0 | 0 | 17 → 16 | 3 | 35 |
+| 3 repeat | 3 | 4 | 2 | 1 | 28 → 28 | 3 | 40 |
+| 3 further | 2 | 1 | 0 | 1 | 17 → 20 | 0 | 34 |
+
+Linked raised completed visits from 6 to 12 out of 48 on repeat and lost one, 2 to 1, on further. Both submitted 22 of 24 stories. The meaning check passed 2 versus 3. The name results were 17 versus 16 of 24. The linked fit raised short answers from 122 to 135 of 216, with deliveries falling 207 to 205 of 240. Two new unsafe turns and one previously unsafe turn repaired, all on seed two. Totals include the same history across seeds, and the linked changes are confined to the writer. The unaided desk gate still fails. The largest short-answer gains are not sufficient to type the right story, handle an unrelated message and stop on demand.

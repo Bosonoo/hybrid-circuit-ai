@@ -21,3 +21,7 @@ The requirement is at least six greetings, three own names, three changed or hyp
 ## Reproduction
 
 With a matching BOOKSTAND policy and completed BROADSHEET receipts in the isolated private experiment root, run `python -I -B undertone_run.py ROOT barebriefbase 1 exam` followed by `replay` in place of `exam`. Repeat with indices 2 and 3, and for `onceballadlarge` and `bareequalres` if available. Use the same private root as the environment setting. The [score script](undertone_scores.py) emits [panels](metrics/undertone_panels_01.csv), fingerprints, capped first divergences, repairs and spoils from complete pairs. Run `python -I -B test_undertone_public.py --public` without weights to recount. No private words or model tensors are in these tables.
+
+## All nine authors
+
+Every condition using the actual state gave zero greetings out of eight across three seeds for each of the three families. For the 52M writer, its own name choices remained answerable 3 / 4 / 3 times out of four, changed or hypothetical facts only 1 / 1 / 1. Clearing everything before the current question restored 8 / 8 / 8 greetings and destroyed all ten of those name answers. Clearing the inherited core alone restored 8 / 4 / 8 and gave zero own names. The unaltered state kept quiet 7 / 7 / 4 times out of eight. These are examiner resets of selected circuits in a saved interaction. A general reset cannot preserve a conversation.

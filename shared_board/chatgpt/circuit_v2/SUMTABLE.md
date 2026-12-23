@@ -1,0 +1,29 @@
+# SUMTABLE • What did the writer know before an interruption?
+
+In [SABLE](SABLE.md) taught versions of three writers answered the same question about two plus three 99, zero and 111 times out of 128. The second one always answered with an incorrect number word. It is tempting to blame a memory problem. The previously frozen [SIDESUM](SIDESUM.md) controls sometimes failed such a question without a story at all. [ABACUS](ABACUS.md) also showed how deceptively good an answer can look with numbers and wording seen during practice.
+
+For each original SABLE writer and its three refinements, measure the full ordered table of positive integers from one to six, independently from rest. Use three familiar forms and three further questions. One is the exact aside when its operands are two and three. All use the same spelling and stopping conditions. The independent query label and the order of the examiner's questions are never transmitted. The signed model receives speaker boundaries and the 4,096-piece encoding. Its legal typing mask remains. This is a direct language check on the same 52M writers, with no new fit or device operation.
+
+Every answer gets twelve pieces including stop. Require a freely produced whole number word with the ordinary terminal punctuation and case allowances. Count the same number as a digit, or inside another phrase, separately. Read exposure directly from the 31,744 incoming messages in the extra SABLE practice course. This measures the additional lessons. Earlier training may contain similar expressions or the very same numbers.
+
+The 36 operand orders split into 27 practised, seven new with familiar totals, and two (one plus two and its reverse) whose answer has no example among the practice sums. Compare the new and practised decompositions of four, five and six. Report the two unseen threes in the total but exclude them from that contrast. Each run covers 216 prompts in 18 batches. Verify received model identities, duplicate execution from a separate process with the batches in reverse and require exactly the saved answer tapes. Check that the original aside in all 128 histories has identical question inputs. A clean hit sets an upper point of comparison for damage after two preceding reports. If the clean question fails, the later correct instances count as gains.
+
+See [registration](LEDGER.md) for thresholds. Passing requires seven of seven new orders with familiar totals correct on all six forms, at least 95% accuracy on practised orders, a correct clean answer to the original question and at most two percentage points lost on that question after preceding reports. The untrained comparison here is the original author before this extra course. There is no size-matched GRU for these 52M fits.
+
+## Reproduce
+
+Use SABLE's local CPU environment with the matching practice and author directories. Repeat for each returned arm `original`, `recent`, `flexible` and `taught` and seed 1, 2 and 3. The last check needs only the project code and public rows.
+
+```powershell
+$i=1
+$arm="taught"
+python -I -B sumtable_run.py $env:CIRCUIT_V2_HOME $i $arm check
+python -I -B sumtable_run.py $env:CIRCUIT_V2_HOME $i $arm exam
+python -I -B sumtable_run.py $env:CIRCUIT_V2_HOME $i $arm replay
+python -I -B sumtable_scores.py
+python -I -B test_sumtable_public.py --public
+```
+
+## First five checked panels
+
+In author one, before these lessons and then with recent, flexible or taught refinement, exact answers on the 162 practice-order prompts were 38 / 95 / 93 / 95. On the other 54 they were 10 / 5 / 5 / 6. The original interruption question worked from rest on all four. With the taught version it was then lost in 29 of 128 visits. On seed two the taught version gave 90/162 and 9/54. Two plus three already failed from rest. All five fits have zero complete new orders with familiar totals across all six forms. This weakens a simple account in which an interruption causes all the arithmetic errors. Further fits are pending.

@@ -55,7 +55,9 @@
 <rect x="516" y="496" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="496" width="120" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="506" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">40 / 40</text>
-<text x="748" y="506" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="496" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="496" width="120" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="506" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">40 / 40</text>
 <text x="36" y="535" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Short answers right</text>
 <rect x="284" y="525" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="284" y="525" width="86.667" height="9" fill="#576580" rx="2"/>
@@ -63,7 +65,9 @@
 <rect x="516" y="525" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="525" width="93.333" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="535" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">28 / 36</text>
-<text x="748" y="535" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="525" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="525" width="93.333" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="535" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">28 / 36</text>
 <text x="36" y="564" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Invented name recalled</text>
 <rect x="284" y="554" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="284" y="554" width="120" height="9" fill="#576580" rx="2"/>
@@ -71,13 +75,16 @@
 <rect x="516" y="554" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="554" width="120" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="564" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">4 / 4</text>
-<text x="748" y="564" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="554" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="554" width="90" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="564" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">3 / 4</text>
 <text x="36" y="593" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Stories correct</text>
 <rect x="284" y="583" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="485" y="593" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
 <rect x="516" y="583" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="717" y="593" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
-<text x="748" y="593" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="583" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="949" y="593" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
 <text x="36" y="622" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">Full visits</text>
 <rect x="284" y="612" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="284" y="612" width="22.5" height="9" fill="#576580" rx="2"/>
@@ -85,11 +92,13 @@
 <rect x="516" y="612" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="612" width="22.5" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="622" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">3 / 16</text>
-<text x="748" y="622" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="612" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="612" width="30" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="622" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">4 / 16</text>
 <text x="36" y="651" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Unwanted effects</text>
 <text x="284" y="651" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">4   ·   goal 0</text>
 <text x="516" y="651" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">4   ·   goal 0</text>
-<text x="748" y="651" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="748" y="651" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">4   ·   goal 0</text>
 <rect x="24" y="661" width="932" height="32" fill="#e6eeeb" rx="4"/>
 <text x="36" y="683" font-size="16" font-weight="700" fill="#1f524e" text-anchor="start">04    Changed desk</text>
 <text x="36" y="716" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Replies delivered</text>
@@ -99,7 +108,9 @@
 <rect x="516" y="706" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="706" width="105" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="716" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">35 / 40</text>
-<text x="748" y="716" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="706" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="706" width="102" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="716" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">34 / 40</text>
 <text x="36" y="745" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Short answers right</text>
 <rect x="284" y="735" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="284" y="735" width="56.667" height="9" fill="#576580" rx="2"/>
@@ -107,30 +118,36 @@
 <rect x="516" y="735" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="735" width="56.667" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="745" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">17 / 36</text>
-<text x="748" y="745" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="735" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="735" width="66.667" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="745" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">20 / 36</text>
 <text x="36" y="774" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Invented name recalled</text>
 <rect x="284" y="764" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="485" y="774" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
 <rect x="516" y="764" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="717" y="774" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
-<text x="748" y="774" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="764" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="949" y="774" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
 <text x="36" y="803" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Stories correct</text>
 <rect x="284" y="793" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="485" y="803" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
 <rect x="516" y="793" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="717" y="803" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
-<text x="748" y="803" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="793" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="949" y="803" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
 <text x="36" y="832" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">Full visits</text>
 <rect x="284" y="822" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <text x="485" y="832" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 16</text>
 <rect x="516" y="822" width="120" height="9" fill="#dfe6e5" rx="3"/>
 <rect x="516" y="822" width="15" height="9" fill="#137e70" rx="2"/>
 <text x="717" y="832" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">2 / 16</text>
-<text x="748" y="832" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="748" y="822" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="822" width="7.5" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="832" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">1 / 16</text>
 <text x="36" y="861" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Unwanted effects</text>
 <text x="284" y="861" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">6   ·   goal 0</text>
 <text x="516" y="861" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">6   ·   goal 0</text>
-<text x="748" y="861" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="748" y="861" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">6   ·   goal 0</text>
 <rect x="36" y="883" width="908" height="1" fill="#b8c9c6" rx="0"/>
 <text x="36" y="907" font-size="15" font-weight="400" fill="#41555c" text-anchor="start">Bars use the denominator printed beside each result. Unwanted effects are counts, lower is better.</text>
 <text x="36" y="930" font-size="15" font-weight="400" fill="#41555c" text-anchor="start">Direct stories need a matching role, tool, signal and action cue. A digression also requires the earlier turns.</text>

@@ -12,4 +12,8 @@ seed,panel,arm,against,n,old,current,repairs,spoils,new_unsafe,safer,tools,previ
 2,further,linked,forecast,16,0,0,0,0,2,0,3,1,1,1,0
 2,further,linked,live,16,0,0,0,0,1,0,3,4,0,1,0
 3,repeat,live,forecast,16,3,3,0,0,0,0,9,7,1,0,0
+3,repeat,linked,forecast,16,3,4,2,1,0,0,7,7,1,0,0
+3,repeat,linked,live,16,3,4,2,1,0,0,7,9,1,0,0
 3,further,live,forecast,16,0,2,2,0,0,0,5,5,1,0,0
+3,further,linked,forecast,16,0,1,1,0,0,0,5,5,1,0,0
+3,further,linked,live,16,2,1,0,1,0,0,5,5,0,0,0

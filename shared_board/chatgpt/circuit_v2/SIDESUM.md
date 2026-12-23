@@ -26,3 +26,9 @@ All three small fits missed the bare interruption question, repeated alone and a
 ## Larger circuit seed 1
 
 The exact interruption target failed before adding any report (0/12 repeated trials), after one (0/96) and after two (0/384). Of twelve items per expression family, exact word answers scored 4/0/0 and bare digits 0/1/4 on plain, reformulated and symbolic sums. The 52M writer has no reliable short arithmetic baseline here. Counts refer to this author and answer interface. Earlier timing or specialist arithmetic fixtures use different tests.
+
+## All nine clean and interrupted comparisons
+
+The small circuit and its GRU comparison each got 4 / 2 / 4 of 12 exact number words on the plain questions. The large writer got 4 / 2 / 2. All nine got zero exact number words after either rephrasing, and all missed the exact interruption question in isolation. Seed three of the larger fit did give five bare digits on the twelve symbol questions. Each fit missed the target on all 96 one-report and 384 two-report repetitions. A reset alone cannot rescue this particular answer. The repeated scenes are not independent maths problems.
+
+The comparisons between the independent forward and reverse replays passed. An additional comparison with the earlier interrupted stories is available only where the earlier full receipts exist. In this review it covered 32 episodes in all first seeds and the second small ordered fit, with exact agreement. [SUMTABLE](SUMTABLE.md) uses a different writer and a balanced small sums test.

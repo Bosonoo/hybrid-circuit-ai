@@ -1,0 +1,4 @@
+seed,arm,after,over_empty,strict,extra,retain,immediate,meets
+1,live,4,6,0,0,-1,2,0
+2,live,1,1,0,3,0,0,0
+1,linked,5,6,1,0,2,3,0

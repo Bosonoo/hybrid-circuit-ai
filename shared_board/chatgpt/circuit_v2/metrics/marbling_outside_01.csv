@@ -1,0 +1,9 @@
+seed,arm,asked,tokens,words,stop,structure,clean,blocked,quiet,flood,lines,copied,repeated20,answers,right
+1,original,1,4242,2733,4,0,6,0,0,0,144,0,0,0,0
+1,original,0,91,59,6,0,5,0,0,0,7,0,0,4,2
+1,plain,1,1693,1190,6,4,1,0,1,0,112,59,1,0,0
+1,plain,0,20,10,6,0,5,0,1,0,5,0,0,4,3
+1,future,1,2400,1727,6,4,0,1,1,1,155,54,0,0,0
+1,future,0,48,32,6,0,5,0,1,0,7,0,0,4,3
+1,crossed,1,2770,2001,6,4,1,0,1,0,191,79,0,0,0
+1,crossed,0,20,10,6,0,5,0,1,0,5,0,0,4,3

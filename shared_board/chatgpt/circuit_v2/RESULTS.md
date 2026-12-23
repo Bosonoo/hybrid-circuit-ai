@@ -1,5 +1,13 @@
 # Circuit V2 development results
 
+## What improved in the same companion • 23 December UTC
+
+[BOOKROOM](BOOKROOM.md) completed **13/96** visits with linked relationships, up from **8/96**. The improvement was confined to the earlier wording. With further wording the score fell from 2/48 to 1/48. Both versions delivered 22 of 24 requested stories. Only two before and three after met the content test. Two new unsafe turns remain a separate reason to reject this version. These are three seeds on repeated simulated histories with a calibrated reader.
+
+There is useful progress in one part of writing. In two 52M fits [RATTAN](RATTAN.md) moved from 27 to 59 and 22 to 70 events out of 96 on familiar descriptions. On the most changed descriptions the same comparison gave 13 to 13 and 12 to 13. In the second [masked reading](READERSHIP.md), a simpler control scored better. Teaching longer stories about floods in [MARBLING](MARBLING.md) made it much easier to write an evacuation and sometimes brought the same evacuation to an unrelated story. [Read the ratings](LAMPLIGHT.md). These are different writer experiments.
+
+The first smaller [relationship test](TWOENDSR.md) gave 92 of 96 opposite pairs with known transfer verbs. It missed every pair with unfamiliar verbs. [The greeting test](UNDERTONE.md) restored every missed greeting of the three large fits by starting afresh but lost all ten correct own names. Both failures matter to a companion. [Visit goals and remaining gaps](V2_5.md).
+
 ## The most common error is delivering a wrong answer • 23 December UTC
 
 [Across the whole visit](V2_5.md#where-a-complete-visit-breaks), eight of 96 simulated visits passed with the evolving writer. Of 148 missed turns, 83 delivered the wrong answer and 33 ended before giving a first character. Correcting only missing answers would leave most visits incomplete. [The second linked writer](BOOKROOM.md) passed three earlier visits and zero with further wording. None of its eight stories satisfied the full requirement.

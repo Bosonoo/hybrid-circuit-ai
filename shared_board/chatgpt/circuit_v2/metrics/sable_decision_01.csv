@@ -5,3 +5,9 @@ seed,arm,all,positive,events,erased,loss,cancels,noise,stories,answers,interrupt
 1,taught,21,0,1,0,0,2,0,0,0,0,1,0
 2,original,0,0,0,0,0,32,256,0,0,0,0,0
 2,recent,0,0,0,0,0,3,0,0,0,0,1,0
+2,flexible,0,0,0,0,0,0,0,0,0,0,0,0
+2,taught,0,0,1,0,0,4,0,0,0,0,-2,0
+3,original,0,0,0,0,0,32,256,0,0,0,0,0
+3,recent,24,0,0,0,0,4,0,0,0,0,-2,0
+3,flexible,23,0,0,0,0,2,0,0,0,0,0,0
+3,taught,26,0,0,0,0,0,0,0,0,0,-2,0

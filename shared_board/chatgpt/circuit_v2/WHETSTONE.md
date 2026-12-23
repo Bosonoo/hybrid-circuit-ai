@@ -85,3 +85,7 @@ A local GPU reading reached 85 degrees Celsius around the first RATTAN replay. T
 ## The shuffled comparison
 
 Seed 1, same 96 tasks per wording panel. With permuted evidence the broad check gave 9, 8 and 3, with the first-action check at 9, 8 and 3. The evolving path gave 27, 16 and 13 and the held path 29, 21 and 12. Original was 4, 0 and 1. The treatment looks useful on this first set of immediate stories. It did not transfer to reliable delayed behaviour. All four versions failed to get any four-assignment world fully right. Still 647 of 830 sentences on the familiar set for the permuted variant match practice, compared to 669 of 796 for evolving. Judge actual prose separately using [READERSHIP](READERSHIP.md).
+
+## Second complete set
+
+For original, live, held, permuted in that order, broad events on the repeated requests were 5, 22, 27, 12 of 96. First rewording 0, 6, 8, 3. Further rewording 1, 12, 12, 5. No set of four assignments was completely right. Live got the tool on 88/96 familiar stories, the occupation on 28. Held got the tool on 92 and the occupation on 28. Both added two responses after cancellation and got zero complete active interruptions. No pass. A more stable proposed event can still be attached to the wrong person.

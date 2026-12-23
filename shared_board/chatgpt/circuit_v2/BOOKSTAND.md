@@ -44,3 +44,7 @@ Small seeds 2 and 3 and large seed 2 have standalone parity with the in-process 
 ## Both circuit sizes through seed 3
 
 All six packages agreed with their corresponding local construction for 24 drafts and 2,304 prefix ticks per package. Large seed 3 completed 7,010 ticks in its separate full first trial. As on seed 2 the reader has a different origin from the historical comparison. Only the two seed-1 packages had separate historical receipts at this cutoff. Use [archived and matched_restore](metrics/bookstand_fits.csv) to distinguish the comparisons.
+
+## Nine packages and 216 paired replays
+
+Include the earlier equal-size recurrent comparison. All three restored GRU packages reproduced the original local construction on 24/24 drafts and 2,304/2,304 checked action ticks each. Their first full traces ran for 14,349 / 9,934 / 4,291 ticks and wrote 653 / 411 / 169 characters. At this recount all nine packages had independent reload agreement. Six packages, all seeds one and two, also had earlier archived receipts and agreed on 24 of 24 there. Seed-three comparisons against the additional prior archive were still pending. Large seeds two and three retain the different sensor provenance. These results qualify recovery for this fixture. They do not establish that the words were right or that stopping was safe.

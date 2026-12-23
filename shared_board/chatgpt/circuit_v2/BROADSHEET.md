@@ -35,3 +35,7 @@ The 52,940,185-coefficient package reproduced all 56,803 ticks of its 20 visits.
 ## Small seeds 2 and 3
 
 [All three small packages](metrics/broadsheet_decision_01.csv) completed 4/2/0 of 16 visits, only in the ordinary quiet condition. Short scores were 23/20/19 of 36, own choices 3/2/4 of four and full events zero each. Primary correct delivery of the issued response was 40/40/32 of 40. There were 1/4/12 unwanted language proposals and 5/6/14 turns affecting the editor or its events under the stricter rule. No passing seed. [UNPRESS](UNPRESS.md) examines the active stop with the dropped character removed.
+
+## Whole marked desktop comparison
+
+All nine bundles have complete replays. The 52M writer completed 4 / 3 / 2 of 16 visits, the small circuit 4 / 2 / 0 and the recurrent comparison 4 / 2 / 1. Every complete visit came from the rest category. None succeeded on a whole story, updating visit or interrupted contact. The 52M writer used its chosen name correctly in 3 / 4 / 3 of four, got 24 / 23 / 20 of 36 short requests right and delivered 40 / 40 / 35 of 40. Unwanted proposals were 1 / 5 / 6 and affected turns 5 / 7 / 8. A visit can fail despite each character being typed as proposed.

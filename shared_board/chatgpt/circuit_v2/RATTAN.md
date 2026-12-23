@@ -46,3 +46,7 @@ The complete controls give 35 / 16 / 13 events for pooled, 26 / 13 / 13 for shuf
 ### Second linked replay • 23 December 14:24 UTC
 
 The linked writer changed worker binding 28→81, tool 88→86, compatible signal 81→86 and broad events 22→70 out of 96 on common wording. Eight of 24 four-way groups succeeded. The familiar occupation follow-up rose 37→82. Event counts in the two other wordings were 6→21 and 12→13, with 1 and 0 complete groups. Of 852 common sentences, 745 match training under the masked test. A new cancellation mistake counts against the linked course. Waiting for the two control replays and the masked reading. No promotion.
+
+### Second comparison • 23 December 16:10 UTC
+
+Pooled scored 29 / 7 / 11 of 96 complete events in the three wordings, shuffled 25 / 4 / 15. The larger result on familiar accounts did not carry through the smallest [masked test](READERSHIP.md), where pooled got 53/72 and linked 50/72. No positive interrupted completion in the linked fit, one new action after cancellation. The earlier skills requirement also failed.

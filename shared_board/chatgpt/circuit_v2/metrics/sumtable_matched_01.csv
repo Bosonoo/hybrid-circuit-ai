@@ -1,0 +1,16 @@
+seed,arm,answer,practice,familiar,inside,holdout,outside
+1,original,4,383,12,2,6,0
+1,original,5,259,12,6,12,5
+1,original,6,138,6,1,24,5
+1,recent,4,383,12,12,6,3
+1,recent,5,259,12,12,12,2
+1,recent,6,138,6,2,24,0
+1,flexible,4,383,12,12,6,3
+1,flexible,5,259,12,12,12,2
+1,flexible,6,138,6,2,24,0
+1,taught,4,383,12,12,6,3
+1,taught,5,259,12,12,12,3
+1,taught,6,138,6,2,24,0
+2,taught,4,461,12,10,6,5
+2,taught,5,258,12,9,12,2
+2,taught,6,112,6,3,24,2

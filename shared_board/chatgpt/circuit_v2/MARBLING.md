@@ -57,3 +57,21 @@ python -I -B marbling_read.py . . cuda "$1" replay
 ```
 
 The fit phase loads the private step-64 state and requires updates 65 through 74 to replay exactly. The exam and reverse replay use separate processes. The original, ordinary, predictive and crossed runs use identical random draws. Read only bounded numeric results through `marbling_wire.py` and `marbling_receive.py`. On return `python -I -B marbling_initial.py $h $i $k` checks the local receipt sequence number `$k` for that seed and reconstructs the exact model. Local check cases use the first twelve retained answers. No generated passage, ordering key, identifier or checkpoint belongs in the public tables.
+
+## Transport timing • first worker
+
+The synthetic teaching archive took 316.68 seconds of its 320-second limit to send. Before any further request I checked [lossless transfer](marbling_light.py) locally. Compress only that sealed teaching archive, unpack to exactly the original byte count and check the SHA-256 on both sides before use. Same training, return verifier, independent time limit and maximum costs. On local round trips of the three 14,213,120-byte archives, the transmitted streams would be 1,892,143 / 1,894,533 / 1,892,882 bytes. These are byte counts on synthetic lessons. They do not measure runtime or reduce the weight payload. Use `python -I -B test_marbling_light.py` for the local positive and negative checks. Seed one still uses the original transfer, and the later path is pending its first remote use.
+
+## Seed one, checked on return
+
+All three new authors completed 1,024 updates including the ten compared steps after restart. All four passed local reload on twelve held replays each. In original, plain, future and crossed order, structure on familiar requests was 4 / 46 / 38 / 42 of 48. Combined words across these drafts were 3,197 / 11,109 / 9,933 / 11,030. The extended writers reused 884 of 1,015, 649 of 920 and 809 of 983 sentences by the registered check. Combined facts reached 0 / 2 / 0 / 1, connected stories and complete histories zero throughout. With changed wording structure was 0 / 5 / 0 / 6. All 48 changed requests together got five words from the forecasting writer. The familiar name replies improved from 5 to 42 with ordinary practice. Its tool replies reached just one. Old corrections fell 21 to 17, 18 and 17 of 24. All three new fits made 8/24 on ordinary talk and 24/24 on stopping, both originally zero. No author qualifies. The separate masked read is in [LAMPLIGHT](LAMPLIGHT.md).
+
+## Second transfer
+
+The losslessly packed seed-two lesson appendix reached the worker and matched after expansion. All four arms finished on the remote worker, with 103.28 / 100.24 / 102.87 seconds on the three main fit commands. Each ran both evaluations. Returned bytes and removal are recorded in [costs](COSTS.md). Local replay and reader ratings are separate checks.
+
+## Second local check and unassisted scores
+
+Each condition passed 12/12 on local reload. For earlier then changed wording, 48 each, the old author got 0 and 0 for structure. The longer plain lessons gave 43 and 37, aligned forecasting 40 and 27, crossed forecasting 47 and 41. On familiar wording 43 of the plain texts answered with the right name, three with the right object. One of 48 gave the working action. A single plain story on changed wording met the three fact test. The crossed course also had one. No story on any arm got through the full linked event check or the complete visit. On familiar stories 755 of 947 plain sentences matched practice. Nine stories on aligned forecasting had the repeated-span flag, zero on plain.
+
+Earlier memory was 19/24 and 19/24 on changes. Plain, forecast and crossed got 24/23/24 on memory and each 20 on changes. All three gave 6/24 ordinary replies and 24/24 stops versus 2/24 and 0/24 before. This is a real gain on stopping on these text tests. Accurate open conversation remains a separate unsolved problem.

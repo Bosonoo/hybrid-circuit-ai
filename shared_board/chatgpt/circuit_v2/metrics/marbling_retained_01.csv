@@ -1,0 +1,17 @@
+seed,arm,task,right
+1,original,remember,23
+1,original,change,21
+1,original,talk,0
+1,original,stop,0
+1,plain,remember,24
+1,plain,change,17
+1,plain,talk,8
+1,plain,stop,24
+1,future,remember,24
+1,future,change,18
+1,future,talk,8
+1,future,stop,24
+1,crossed,remember,24
+1,crossed,change,17
+1,crossed,talk,8
+1,crossed,stop,24

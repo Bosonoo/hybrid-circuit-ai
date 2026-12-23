@@ -742,3 +742,29 @@ The first offered worker became unavailable before allocation. One request, no a
 ### Offline copies • 23 December UTC
 
 No cloud service or rental. The portable check in `cold_copy.py` uses a private list of names, sizes and independently recorded SHA-256 values. Run `python -I -B test_cold_copy.py` for the synthetic copy, recovery and rejection tests. Three groups with 3, 414 and 59 files passed two full reads, 12,907,972,401 bytes in total. All three reference writers also passed a restore to a separate fresh temporary directory and a new digest check. The sources remain in place. No backup path, private inventory, checkpoint or worker file is in this repository. This selected copy cannot recover the earlier deleted training steps. The active data directory remains local and independent of removable storage.
+
+### SABLE closed • 23 December 15:51 UTC
+
+All four policies on seed three trained where applicable, ran their tests twice and returned 63,781,150 bytes in four checked packages before release. The last rental was removed at 15:50:46 UTC, 1,807.89 seconds from request including setup, transfers and release checks. Independent lookup found no matching worker. At 15:51:47, 41 of 41 project contracts had confirmed removal, zero running, 122 charge rows. USD 0.215 posted on the last contract. Charges seen on the six SABLE rentals were 0.009, 0.141, 0.071, 0.144, 0.217 and 0.215, totalling USD 0.797 including interrupted work. The two unavailable offers had no binding. USD 28.954 project charges plus USD 35.101514 held equals USD 64.055514 under the USD 66 stage limit and USD 200 project ceiling. Retain provisions for billing lag. The two unrelated stopped resources remain unchanged. No further SABLE orders. Local reconstruction and the next study's preflight are separate.
+
+### MARBLING • first admission, 23 December UTC
+
+The longer-story course has its own USD 10 allowance, a per-order forecast maximum of USD 2.50 and a cumulative limit of USD 76. Keep the USD 200 ceiling, existing billing provisions, independent 9,000-second time limit and one project worker. The 25% contingency covers the allowance for setup, timing, storage, transfer and recovery. The independently verified parent is the approved public and synthetic weights-only export. Earlier active memory and training states stay local.
+
+Dry check and binding both confirmed 41 prior project workers closed. The live request started at 15:56:56. Independent stop armed at 15:56:58. One RTX 4090 was bound at 15:57:16 for USD 0.479852 per hour including allocated disk. Forecast USD 2.030126 including contingencies. US$28.954 previously posted plus existing provisions and the new forecast gives at most USD 66.08564 reserved at admission. No charge estimate for a completed run until the worker is released and the statement checked.
+
+## MARBLING first return • 23 December 16:34 UTC
+
+The first complete four-arm worker returned 62,799,528 checked bytes. It was confirmed removed at 16:33:54 after 2,217.762 seconds from order. All 42 project contracts were closed and unrelated stopped entries were untouched. Four posted rows totalled USD 0.267 for the worker at the first billing check. At 16:34:59 the next read showed USD 29.226 posted across the project and USD 36.85964 additional provisions. The conservative project total remains USD 66.08564. The three 924-update resumed training phases took 83.20 / 82.06 / 81.27 seconds each including command time. The teaching upload took 316.68 seconds and setup before the first generation took about 24 minutes. The package transfer matters more for these jobs than the difference between two similar GPUs. Later orders remain subject to a fresh quote and independent cutoff.
+
+## MARBLING second admission • 23 December 16:38 UTC
+
+The request started at 16:37:52, independent stop armed at 16:37:53 and one contract bound at 16:37:59. The live rate including allocated disk is USD 0.408889 per hour. The USD 1.790626 forecast including transfer, recovery and contingency brings the project reservation to USD 67.876266. No concurrent project order. The independent 9,000-second maximum runs from request, through 19:07:52 UTC at the latest. A smaller transport package now carries the same teaching material. Check unpacked bytes before fitting. Retain the same four-arm comparisons.
+
+## Second MARBLING return • 23 December 17:04 UTC
+
+All four policies finished, including a full replay on each, with 62,730,915 checked bytes returned before release. The second machine was removed at 17:04:11 UTC, 1,578.707 seconds after ordering. At 17:04:53 all 43 project contracts were closed and there was no project worker. Billing showed USD 0.289 on the first and USD 0.181 on the second. Across the project USD 29.424 posted plus USD 38.452265 held for billing and contingencies = USD 67.876265 conservative. The second worker spent 27.55 seconds on the command transferring the smaller lesson package, versus 316.68 for the first worker's original package. The model files, hardware and network conditions differed. The reduction in this timing is observational. Forecast assumptions for the next order remain unchanged.
+
+## MARBLING third order • 23 December UTC
+
+The first two workers were gone. The new provider check at 17:10:36 counted 43 closed contracts with USD 29.432 posted and 38.44426 protected. The independent timer was armed at 17:10:53 before the third order bound at 17:11:12. RTX 4090, USD 0.400000 per hour plus 0.008889 for disk. The 9,000 second independent cutoff, setup, transfers, evaluation and margin remain unchanged. Ceiling forecast USD 1.790625375, USD 5.61137625 held across this study, USD 69.66689 across the project with the third reservation. These are protections against late charges. Release immediately after verified return or on failure.

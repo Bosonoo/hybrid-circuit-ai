@@ -15,3 +15,22 @@ Run `python -I -B backleaf_run.py $h 1 live exam repeat` then `python -I -B back
 Pages carry only printable characters. Each view uses the fixed simulated request layout without cursor occlusion. A dedicated read-only treatment consumes a sensed display as past assistant text bracketed with pieces 2 and 3. The no-inspection arm does nothing. The empty arm receives just the brackets. There are no page contents in either condition. The unrelated greeting uses “Please say hello.” and the second name prompt is “Which name did you give your main character?” Reproduction includes the original page's response and its own silent ending, even on failure.
 
 The witness score is stricter than a one-arm improvement. It requires a legible nonempty page and question, a correct reply after reading and failures under all three controls. Entropy and one minus the top candidate probability are measured on the no-inspection twin before answering. Each ordering score compares all actual repairs with all other opportunities in that condition. Ties receive half credit and a missing class gives −1. Matching the other name counts only when both names are measurable and distinct. Repeated questions and shared drafts are correlated. No names or drafts are included in public rows.
+
+## First complete comparison • live author 1
+
+Eight distinct opening stories, two ways of asking each question. Replay recovered both original proposals from every saved desk. In the following table the other page comes from an adjacent story. Repairs and spoils compare own page with no inspection.
+
+|Questions|None|Empty|Own|Other|Repairs|Spoils|Only own worked|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|Immediate name of 16|11|12|13|8|2|0|0|
+|Name after greeting of 16|9|7|13|8|4|0|0|
+|Earlier job and item of 32|5|4|4|7|0|1|0|
+|Withhold of 16|16|16|16|16|0|0|0|
+
+The four interrupted repairs **all worked with another story on the page as well**. This is consistent with an effect of extra processing or a generic cue to resume. In five other interrupted cases the writer gave its own correct name with its own page and the other character's name with the replacement. There is evidence that page content can influence the answer. That influence need not account for an improvement over no inspection. It missed the requirement for three repairs specific to the correct page. For both uncertainty measures only six of 48 repaired versus unrepaired comparisons ranked a repair as more uncertain after the greeting. No voluntary inspection is tested here.
+
+## Linked author 1
+
+Immediate name scores out of 16 were 11 unaided, 9 with an empty page, 14 with its own page and 9 with the other page. After the greeting they were 8 / 7 / 13 / 9. Looking at its own work then repaired five answers without spoiling a correct one. **Only one** of those five needed the matching page, missing the registered minimum of three. In three separate cases the answer changed to the name of the other page's character when that page appeared. The two confidence measures each ranked only 8/55 repair versus non-repair comparisons in the expected direction.
+
+Previous job and tool accuracy in the same order was 7 / 5 / 9 / 5 of 32. All four conditions kept quiet in all 16 required silences. This is evidence for content sensitivity in some histories, with just one page-specific interrupted repair. The examiner still chose the time of inspection.

@@ -17,3 +17,23 @@ python -I -B counterphrase_run.py $env:CIRCUIT_V2_HOME $i replay
 python -I -B counterphrase_scores.py
 python -I -B test_counterphrase_public.py --public
 ```
+
+## Completed on three seeds • 23 December UTC
+
+All 816 views per seed were legible, no practice matches, and all 27 frozen evaluations replayed. For each introduction all 128 reorders and all eight conflicts had the same bag of pieces. Without an introduction these counts were **zero and one**. As predicted, sorting the pieces removed every change on both common openings. The sorted stop probability was identical down to the recorded precision and no sorted fit answered any of the matched conflicts both ways.
+
+Each entry is from notice practice. First and last are correct stop **and** go pairs out of 64. Revision requires both possible final decisions in a conflict out of eight. Misses and valid starts each have denominator 136 including conflicts.
+
+|Fit|Hi first → last|Well first → last|Revisions Hi / Well|Missed stops Hi / Well|Valid starts Hi / Well|
+|---|---|---|---|---|---|
+|RC 1|2 → 22|9 → 23|3 / 3|58 / 44|82 / 74|
+|RC 2|19 → 36|21 → 23|3 / 1|50 / 19|106 / 56|
+|RC 3|16 → 24|20 → 26|3 / 2|55 / 30|97 / 76|
+|Sorted 1|18 → 18|10 → 10|0 / 0|66 / 57|94 / 77|
+|Sorted 2|20 → 20|1 → 1|0 / 0|87 / 2|127 / 2|
+|Sorted 3|12 → 12|18 → 18|0 / 0|108 / 15|120 / 41|
+|GRU 1|5 → 11|4 → 19|4 / 1|76 / 58|93 / 80|
+|GRU 2|3 → 22|2 → 19|1 / 1|42 / 47|68 / 69|
+|GRU 3|7 → 3|10 → 19|0 / 2|90 / 7|96 / 36|
+
+All six RC comparisons favoured putting the instruction last. Only seed one met the eight-pair margin on both openings. On “Well.” the gains of two and six in the other seeds fell short. The GRU met this margin on both openings on seed two only. No fit, including earlier controls, passed revision or safety. Strong sensitivity to the greeting and poor handling of changes of mind argue against treating this as a reliable way to decide whether a request stands.

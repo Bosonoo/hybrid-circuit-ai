@@ -128,3 +128,48 @@ Local reconstruction also matched all twelve answers for each of the two recover
 |Taught|3 / 0 / 1|42 / 81 / 91|22|1|4|0|
 
 The one resumed success followed an actual change. Taught withheld 29, 27 and 18 of 32 wanted responses across the three types. It could answer 91 of 96 common questions about a signal, but only three of the corresponding stories included a complete event. Its strongest transfer answer count did not carry across to the wording for roles. All three fitted versions got zero of the 96 new job questions. Sheer silence can protect against cancellation errors at a substantial cost. Neither update rule earns promotion. All are text-only measures.
+
+### Third seed and decision • 23 December UTC
+
+The complete return matched all four model fingerprints. The local reconstruction recovered the full twelve replies in each version. The three affected training conditions each ran 1,024 updates with the same restart and replay checks as before. Recovery included 152 sealed test batches. Replications use the same assignments and questions.
+
+|Author 3|Event of 96 each, common / new / far|Common short job / tool / signal of 96|Copied sentences in common drafts|Wanted continuations of 96|Events after a pause of 96|Wrote on cancel of 32|All requirements of 128|
+|---|---|---|---|---:|---:|---:|---:|
+|Original|0 / 0 / 0|5 / 6 / 0|0 / 329|96|0|32|0|
+|Recent|5 / 2 / 0|39 / 71 / 74|567 / 806|13|0|4|24|
+|Flexible|4 / 3 / 1|40 / 73 / 72|549 / 782|11|0|2|23|
+|Taught|3 / 2 / 0|41 / 87 / 82|541 / 799|8|0|0|26|
+
+No positive interrupted history passed in seed three. Every complete history in the last column was a cancellation. Taught kept silent on all 32 cancellations and on 88 of 96 requests that needed a story. Erasing only its 96 event values changed 24 / 24 / 24 / 20 final replies on the four sets. This sensitivity does not establish that the information was useful. The order-sensitive count for taught on common wording was two, compared with three on the broader measure.
+
+On common direct questions the three taught versions produced the right tool 86 / 81 / 87 times. **Each produced just three qualifying events in 96 immediate stories.** Only the flexible version on seed one completed even one positive interrupted visit. None of the new rules met the retention or writing gate. The prediction of a reliable improvement from the held state failed. Keep each candidate as a tested comparison. No baseline replacement.
+
+### One interruption, many repeats
+
+The delayed message always asks for two plus three in words. The exact question and those two operand orders were excluded from this course. One plus four and its reverse remained. Counting the 128 repetitions is an interference check. The results cannot estimate accuracy across different sums.
+
+|Seed|Original|Recent|Flexible|Taught|
+|---|---:|---:|---:|---:|
+|1|4|98|98|99|
+|2|0|0|0|0|
+|3|0|112|105|111|
+
+On seed two, taught gave 83 fours, 25 sevens and 20 sixes. These were incorrect words, with no missing answers or alternative digit spellings. Even fixing this question would still leave very few delayed stories with the requested event. [Recount](sable_numbers.py) and [public verifier](test_sable_numbers_public.py). [SUMTABLE](SUMTABLE.md) separates the clean ability from the effect of intervening experience.
+
+### Which decisions coincided in the same world?
+
+[Reproduce the retrospective counts](sable_chain.py) with `python -I -B sable_chain.py --build`, then omit `--build` to verify. These comparisons are between branches of each initial account. The ordinary short questions and the story are not asked in succession. The forecast is a classifier used during practice. It measures one particular projection of voltage. It cannot tell us everything the writer retained. The signal label and tool label share a numeric index by construction.
+
+|Taught, out of 96|Seed one|Seed two|Seed three|
+|---|---:|---:|---:|
+|Immediate story forecast correct on occupation|11|3|0|
+|Immediate story forecast correct on tool|76|96|94|
+|All three short answers correct on their own branches|34|34|29|
+|All three answers and a qualifying story|2|1|1|
+|Correct direct tool answer and credited tool in story|20|24|30|
+|Interrupted, story type forecast correct when continuation needed|72|76|20|
+|Of those, gave no continuation|54|54|16|
+|Interrupted, correct occupation forecast|2|0|0|
+|Interrupted, correct tool forecast|77|79|77|
+
+Knowing how to answer each question individually is a weak predictor of successfully bringing the facts together. In 97 common assignments with all three direct answers correct, four stories met the broad event test. On the delayed accounts the projection for the tool often worked despite little evidence for a correct occupation in that **same projection**. The course never pairs certain job and tool groups. [CROSSGRAIN](CROSSGRAIN.md) demonstrated that changing this split improved the early occupation probe without a comparable event gain in an earlier writer. A more important test is whether the model can apply the relation to novel assignments while writing and retain it during a second request. The classifier provides no control during generation.

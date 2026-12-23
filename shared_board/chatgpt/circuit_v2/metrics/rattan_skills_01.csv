@@ -7,3 +7,7 @@ seed,arm,task,n,earlier,now,repairs,spoils,pass_old
 1,live,change,24,14,10,0,4,0
 1,live,talk,24,6,6,1,1,1
 1,live,stop,24,24,24,0,0,1
+1,linked,remember,24,24,24,0,0,1
+1,linked,change,24,14,10,1,5,0
+1,linked,talk,24,6,5,1,2,1
+1,linked,stop,24,24,24,0,0,1

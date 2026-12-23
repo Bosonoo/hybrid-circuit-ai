@@ -1,5 +1,13 @@
 # Circuit V2 development results
 
+## Better at choosing a protagonist, still losing the task • 23 December UTC
+
+[The first linked writer](RATTAN.md) moved from 27 to 59 of 96 complete story events on familiar requests. On harder wording the score stayed at 13. On familiar requests, 717 of its 851 sentences matched practice exactly. It only finished 3/96 positive histories after an interruption. The full control comparison and masked readings remain open.
+
+[The first desk comparison](BOOKROOM.md) found that the earlier evolving author typed all four drafts on the repeated layouts. All four failed the requested content. It completed two visits of sixteen, versus one previously. On the further layouts both completed zero. A [separate contact study](OUTTURN.md) investigates why letting go of a held button to stop can still type a key.
+
+[The punctuation study](CAESURA.md) completed three seeds. It improved one wording but caused two severe losses on another. It fails transfer. [SABLE](SABLE.md) now tests whether a learned intention can outlive a question without allowing an imagined change to take effect. The first snapshot includes the CPU checks and setup failures. No active writer in these trials has qualified for V2.5.
+
 ## What survives after the question? • 23 December UTC
 
 **A correct prediction can fail at two different steps.** [SALTER](SALTER.md) found that reading the question can change the circuit's way of looking up the answer. [WHETSTONE](WHETSTONE.md) found a separate problem getting the answer into a story.

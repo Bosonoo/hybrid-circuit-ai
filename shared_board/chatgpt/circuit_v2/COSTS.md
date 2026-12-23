@@ -674,3 +674,15 @@ At 10:42:50 there were no project rentals. All 35 have confirmed removal, two un
 ## Settlement check on 23 December at 10:55:24 UTC
 
 The fifth FORESHADOW rental now shows USD 0.157. All five together show 0.624. Across 35 V2 rentals and 105 billing rows the total posted amount is USD 28.157 and remaining provisions USD 24.649754. This leaves the same conservative total of USD 52.806754. All project rentals have confirmed removal. The two unrelated exited entries were untouched. The WICKER, WILLOW, WICKERR, WHETSTONE and RATTAN work uses existing local equipment.
+
+## SABLE • one active seed at 12:05 UTC
+
+Ordered at 12:04:59 UTC on 23 December after local fitting, restart, permission, package and live budget checks. This is project rental 36. Only the first seed. One verified RTX 4090, 32 GB allocation, USD 0.385186/h upper quote including storage, plus transfer, independent cutoff at 2.5 hours. Maximum total provision including contingency USD 1.710628. Earlier committed USD 52.806754. Account USD 54.517382 including this order until charges settle. The bounded reservation replaces the earlier sample quote, which incurred zero. No storage of private material on an external archive.
+
+## First SABLE startup timed out
+
+At 12:15:00 UTC the initial worker still had not reached the required runtime. No parent or synthetic package was sent. Removed and confirmed at 12:15:08 after 609.221 seconds including cleanup. At 12:15:22 all 36 project leases had confirmed closure. The new charge was USD 0.006 in one row. Total USD 28.163 posted and USD 26.354381 provisioned, conservative account USD 54.517381. Count this unsuccessful lease against the project and study ceilings. For retries use a different quote, storage bandwidth at least 2,000 and transfer rates at most USD 0.014/GB each. Keep the independent limit and preallocated return. Permit a brief pause up to 150 seconds on a transient local space dip between phases while maintaining the 17 GiB floor.
+
+## Second SABLE attempt • 12:16 UTC
+
+The tighter search returned five eligible offers at the dry check. Order issued 12:16:13 on a different verified RTX 4090 at USD 0.431112/h including the 32 GB storage quote. USD 0.00520834 and 0.0078125/GB transfer, 2.5-hour independent cutoff. Hold USD 1.865628 including the buffer. First and second reservations together USD 3.576256, cumulative conservative total USD 56.383009. Includes the entire earlier unsuccessful reservation.

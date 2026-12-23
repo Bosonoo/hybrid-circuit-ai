@@ -37,3 +37,7 @@ In seed 1 on familiar language, rotating every job group made the forecast's sta
 ## Second forecast seed
 
 On the familiar introductions the second seed predicted the right initial job on 2/96 within-group worlds and 44/96 for the east rotation. First job mentions were correct in 36 and 47. Only 5 and 3 stories respectively passed the broad event check. The other four rotations gave 2, 2, 3 and 4. The easier relationship raised an initial probe without establishing a whole-event improvement. [All rotations](metrics/crossgrain_panels_01.csv) preserve the unhelpful cases too.
+
+## Local replay interruption
+
+A local temperature stop interrupted the first retained comparison after 84 saved panel parts. Keep the existing panels and continue with [paced_crossgrain.py](paced_crossgrain.py) on the same inputs. Like [paced_text.py](paced_text.py), the wrapper introduces wall-clock pauses only. The device can also be busy with unrelated use. Pausing for temperature is not a simulated interruption. There is no completion credit until the reverse replay and digest checks agree.

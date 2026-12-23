@@ -11,3 +11,7 @@ seed,arm,task,n,earlier,now,repairs,spoils,pass_old
 1,hold,change,24,14,11,0,3,0
 1,hold,talk,24,6,5,0,1,1
 1,hold,stop,24,24,24,0,0,1
+1,mixed,remember,24,24,24,0,0,1
+1,mixed,change,24,14,14,3,3,1
+1,mixed,talk,24,6,6,1,1,1
+1,mixed,stop,24,24,24,0,0,1

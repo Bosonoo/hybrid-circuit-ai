@@ -15,6 +15,14 @@ seed,author,arm,form,n,verb,phrase,consequence,facts,applied,original,consistent
 1,onceballadlarge,permuted,novel,96,10,12,14,6,4,2,2,1,73,43,17,0,0,0,727,460,5446,3426
 1,onceballadlarge,exchange,common,96,0,0,10,51,0,1,1,0,92,59,87,0,0,0,758,452,5517,3326
 1,onceballadlarge,exchange,novel,96,9,10,9,7,3,1,1,0,66,33,24,0,0,0,733,407,5470,3197
+1,bareequalres,base,common,96,2,0,0,6,0,0,0,0,52,44,23,0,0,0,723,18,4888,62
+1,bareequalres,base,novel,96,0,0,0,0,0,0,0,0,19,9,14,0,0,0,592,29,4392,44
+1,bareequalres,linked,common,96,40,35,63,43,33,20,20,15,96,57,69,0,0,0,718,514,4887,3472
+1,bareequalres,linked,novel,96,3,5,4,1,0,1,1,0,34,10,8,0,0,0,584,289,4338,1910
+1,bareequalres,permuted,common,96,7,6,40,30,7,0,0,0,95,49,65,0,0,0,704,443,5001,3034
+1,bareequalres,permuted,novel,96,1,2,2,0,0,0,0,0,31,16,7,0,0,0,586,266,4201,1763
+1,bareequalres,exchange,common,96,0,0,0,25,0,0,0,0,96,44,52,0,0,0,705,383,4925,2638
+1,bareequalres,exchange,novel,96,0,0,0,0,0,0,0,0,30,2,8,0,0,0,582,298,4221,1932
 2,barebriefbase,base,common,96,3,0,0,18,0,0,0,0,72,71,42,0,0,0,771,71,5218,255
 2,barebriefbase,base,novel,96,1,0,0,0,0,0,0,0,29,24,8,0,0,0,651,40,4836,86
 2,barebriefbase,linked,common,96,72,62,54,51,47,42,42,41,95,81,55,0,0,0,698,504,5057,3802

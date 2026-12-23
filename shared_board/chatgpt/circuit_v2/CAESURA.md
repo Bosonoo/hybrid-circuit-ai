@@ -30,3 +30,18 @@ python -I -B test_caesura_public.py --public
 ```
 
 Trial status is open until a locked replay is available. Marks of -1 on the reused baselines indicate absent sensor input. Their zero prior column is a placeholder, with earlier panel equality checked record by record against the original test instead.
+
+## All three held replays
+
+The complete comparisons failed on every seed. The full stop did help one hard question family. It also damaged another. These are complete arrangements out of 96, in seed order. Each needs all three answers.
+
+| Wording | Previous window | Two boundary changes |
+|---|---|---|
+| Familiar | 87, 92, 88 | 96, 96, 96 |
+| First rewording | 67, 51, 64 | 1, 63, 8 |
+| Further rewording | 6, 6, 11 | 42, 52, 48 |
+| Reverse | 6, 7, 3 | 2, 0, 2 |
+| Negation | 48, 37, 33 | 76, 79, 79 |
+| Second new ending | 85, 69, 75 | 92, 88, 86 |
+
+On the first rewording, changing the inquiry window alone gave 0, 22, 0. Changing the binding path alone gave 57, 35, 36. On further wording these controls gave 40, 40, 42 and 20, 56, 48. Moving the question to the front gave 42, 52, 48 with both changes, while removing internal sentence ends gave 0, 3, 43. Punctuation prevents some accidental associations. It does not teach reversed relations. The GRU was weak even on practice, so this does not show an advantage over a trained general recurrent reader. Retain the earlier controls. [Panel results](metrics/caesura_panels_01.csv) and [gate](metrics/caesura_decision_01.csv).

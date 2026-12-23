@@ -33,3 +33,11 @@ python -I -B test_bookroom_public.py --public
 ```
 
 The language state changes at incoming messages and confirmed emissions. Physical time and the hand keep advancing during the visit. The eye and owner pane use calibrated geometry and typography. A separate interrupt path can stop a press. It cannot supply an ordinary reply. An unread request, bad answer, unfinished spelling, wrong-field action or unwanted response still costs the visit. Report the auxiliary path and all limitations alongside every result.
+
+## First repeat, seed 1
+
+Evolving WHETSTONE completed 2/16 visits and the earlier forecast 1/16. Two repaired, one spoiled. Tool answers slipped from 7 to 6, contrary to the prediction. It delivered 34/40 requested attempts and got 22/36 short answers right including delivery. Forecast delivered 37/40 and got 23/36. Both delivered all four story texts, but each got **zero of four** through the story content check. This failure lies in what was written. All four answers about the evolving writer's chosen name passed, compared to three for forecast. Both had three unwanted effects on the interruption condition. All of this is in a simulated editor. Failed the gate.
+
+## Further wording, seed 1
+
+The evolving version delivered 30/40 requested replies and passed 17/36 short answers, 1/4 stories and 1/4 self-chosen name answers. Forecast had 28, 16, 0 and 1 respectively. Neither completed a visit out of 16. One unwanted proposal each and four versus five unwanted effects across all branches. We test the release mechanism separately in [OUTTURN](OUTTURN.md).

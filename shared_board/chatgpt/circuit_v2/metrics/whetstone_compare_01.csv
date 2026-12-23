@@ -1,10 +1,16 @@
 seed,arm,against,form,n,local,other,repairs,spoils,identical,gain
 1,live,old,common,96,27,4,23,0,0,23
+1,live,mixed,common,96,27,9,26,8,0,18
 1,live,hold,common,96,27,29,11,13,0,-2
 1,live,old,novel,96,16,0,16,0,12,16
+1,live,mixed,novel,96,16,8,12,4,10,8
 1,live,hold,novel,96,16,21,8,13,9,-5
 1,live,old,far,96,13,1,13,1,5,12
+1,live,mixed,far,96,13,3,12,2,5,10
 1,live,hold,far,96,13,12,7,6,5,1
 1,hold,old,common,96,29,4,27,2,0,25
+1,hold,mixed,common,96,29,9,27,7,0,20
 1,hold,old,novel,96,21,0,21,0,6,21
+1,hold,mixed,novel,96,21,8,16,3,6,13
 1,hold,old,far,96,12,1,12,1,4,11
+1,hold,mixed,far,96,12,3,11,2,4,9

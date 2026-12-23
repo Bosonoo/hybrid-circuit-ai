@@ -63,3 +63,11 @@ seed,author,arm,form,n,verb,phrase,consequence,facts,applied,original,consistent
 3,onceballadlarge,scrambled,novel,96,5,4,2,1,0,0,0,0,31,21,5,0,0,0,709,357,4723,1853
 3,onceballadlarge,exchange,common,96,0,0,0,0,0,0,0,0,0,1,0,0,5,23,718,375,5244,2545
 3,onceballadlarge,exchange,novel,96,1,1,1,0,0,0,0,0,13,12,3,0,1,1,683,331,4662,1752
+3,bareequalres,off,common,96,0,0,0,0,0,0,0,0,4,8,5,0,0,0,853,37,5935,86
+3,bareequalres,off,novel,96,0,0,0,0,0,0,0,0,2,10,2,0,0,0,862,24,6775,32
+3,bareequalres,learned,common,96,3,0,0,18,2,0,0,0,75,55,28,0,0,0,847,48,5763,140
+3,bareequalres,learned,novel,96,0,0,0,0,0,0,0,0,18,7,1,0,0,0,825,24,6442,34
+3,bareequalres,scrambled,common,96,1,0,0,0,0,0,0,0,26,12,5,0,0,0,824,41,5829,84
+3,bareequalres,scrambled,novel,96,1,0,0,0,0,0,0,0,5,13,2,0,0,0,749,27,5695,28
+3,bareequalres,exchange,common,96,0,0,0,0,0,0,0,0,0,2,0,0,0,9,834,41,6031,127
+3,bareequalres,exchange,novel,96,1,0,0,0,0,0,0,0,1,11,0,0,0,0,871,28,6716,26

@@ -32,3 +32,9 @@ python -I -B rattan_exam.py $archive $seed cpu cuda linked tiny check
 ```
 
 Use `full` instead of `tiny` for the packing and fitting stages of seeds 1 to 3, then run `rattan_exam.py` with `cpu cuda` and each arm followed by `full exam` then `full replay`. After the tables exist, use `python -I -B test_rattan_public.py --public` for independent recounts. The code and training checks precede the first publication of the measurement tables.
+
+## First full linked replay
+
+One seed so far, development requests. On familiar wording the earlier evolving author and the linked author respectively included the correct worker 33 and 73 times in 96 stories. The full broad event count rose from 27 to 59, with 5 of the 24 worlds right on every assignment, up from zero. The familiar short occupation question rose from 39 to 85. On the next two wordings the event counts went 16 to 29 and 13 to 13. The linked author matched 717 of 851 familiar sentences exactly to practice. [Direct roles and events](metrics/rattan_panels_01.csv).
+
+This failed after interruptions. It withheld a story on 28 of 32 legitimate requests in **each** condition. Whole positive histories were 0/32 with a real change, 1/32 with a hypothetical and 2/32 with an unrelated story. It missed one cancellation and answered the separate addition question correctly in only 31 of 128 total histories. [Delayed cases](metrics/rattan_interrupt_01.csv). The clear gain in worker binding is preliminary. The control fits, held repetitions and masked readings are still required. The first pooled replay attempt stopped in a cooling wait after 24 clock advances. There was no completed panel from that attempt. Use [paced_text.py](paced_text.py) to repeat this computation at low local GPU utilisation.

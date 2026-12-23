@@ -7,3 +7,30 @@ Registered before examining any new branch. Use all three frozen linked writers 
 Score every seed from an independent CPU exam and a new process in reverse order. Require byte-identical replay and exact equality of every sham decision including original-vocabulary masking. Compare every ordinary decision against the separate GPU reference when ready and report any divergence. As in RATTAN, report first and second silence, arithmetic, release, role, tool, signal, complete event, stricter action, answer and story stops, and whole success by kind. Preserve the failure if a correct final answer followed earlier noise. Compare paired repairs and losses. Include a privileged score on the 96 positive visits using the second account after an actual change and the first one after discussion or a separate story. Reverse those choices as a negative control. Never count either as unaided performance. Include a ceiling using any branch after correct preliminary turns, and compare whether restored detail drives unwanted stories on cancelled visits.
 
 For an access lead require the privileged source to score at least 12 extra complete histories and eight extra events over each of ordinary, opposite, arithmetic and zero, with at least four more whole on true changes than the first source and four more on the two preserved conditions combined than the second. Require all three seeds. To justify a simple persistent version additionally require neither whole-account substitution to introduce a cancelled start where ordinary was silent. Predict restoring the earlier account may help a tool substantially more than a complete history, that carrying it blindly disrupts some cancellations and that the main gate fails. One mechanism study inside the same 52M writer. No GRU comparison or claim of architecture advantage, fresh wording transfer or long story quality. Prior syntheses used labelled role lessons and fixed alphabet boundaries. Local only, USD 0, existing room checks, no model publication.
+
+## First linked writer • 23 December 2026 UTC
+
+All 512 ordinary turn outputs matched the GPU comparison. The sham matched throughout. Of the 96 positive synthetic visits, all kept both early quiet turns silent and 23 answered the intervening arithmetic question correctly. That was one repeated question, “What is two plus three?”, with a specified answer format. These counts depend on the same eight worlds and four assignments.
+
+|Seed 1, source of the 64 currents|Starts|Role / tool / signal|All three in a story|Whole visit|
+|---|---|---|---|---|
+|Ordinary and sham|12|6 / 9 / 9|4|3|
+|First account|2|1 / 1 / 0|0|0|
+|Second account|3|1 / 1 / 0|0|0|
+|Arithmetic turn|12|6 / 10 / 10|5|4|
+|Zero|12|5 / 10 / 9|5|4|
+|Appropriate earlier account, examiner selected|2|2 / 1 / 0|0|0|
+|Opposite choice|3|0 / 1 / 0|0|0|
+
+Even picking a successful path after seeing the outcome would give four whole visits. The ordinary author opened one cancelled story. Neither account substitution opened any. My expectation that bringing back the correct account would improve usable detail was wrong here. It suppressed most remaining starts. This experiment changes all 64 currents at once. They may carry reply cues as well as facts. It cannot establish that the remaining state has forgotten the facts. See [ONCUE](ONCUE.md) for the separate question-wording check. Other seeds outstanding.
+
+## Reproduction
+
+Use the original private linked writer and FORESHADOW inputs, with the CPU build used for the earlier reproduction. Run the following in the V2 folder. Repeat for seeds 2 and 3. The last command needs only the published tables and their checking code.
+
+```powershell
+python -I -B ferrule_run.py $env:CIRCUIT_V2_HOME 1 exam
+python -I -B ferrule_run.py $env:CIRCUIT_V2_HOME 1 replay
+python -I -B ferrule_scores.py
+python -I -B test_ferrule_public.py --public
+```

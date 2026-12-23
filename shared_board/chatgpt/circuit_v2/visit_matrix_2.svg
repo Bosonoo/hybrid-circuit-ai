@@ -1,0 +1,179 @@
+<svg width="980" height="1020" viewBox="0 0 980 1020" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">V2.5 writing and editor outcomes, seed 2</title>
+<desc id="desc">Direct story, interruption, reading and completed visits. Exact counts accompany each bar.</desc>
+<g font-family="Segoe UI, Arial, sans-serif" font-variant-numeric="tabular-nums">
+<rect x="0" y="0" width="980" height="1020" fill="#fafaf6" rx="0"/>
+<rect x="0" y="0" width="980" height="6" fill="#187a72" rx="0"/>
+<text x="36" y="43" font-size="15" font-weight="700" fill="#16675f" text-anchor="start">HYBRID CIRCUIT AI    /    V2.5 DEVELOPMENT</text>
+<text x="944" y="43" font-size="15" font-weight="700" fill="#16675f" text-anchor="end">SEED 02</text>
+<text x="36" y="89" font-size="34" font-weight="700" fill="#192d38" text-anchor="start">How far does each writer get?</text>
+<text x="36" y="120" font-size="17" font-weight="400" fill="#192d38" text-anchor="start">One 52M starting point. Each column follows a writer from direct text to the simulated editor.</text>
+<rect x="284" y="147" width="13" height="13" fill="#576580" rx="3"/>
+<text x="307" y="161" font-size="19" font-weight="700" fill="#192d38" text-anchor="start">Forecast</text>
+<rect x="516" y="147" width="13" height="13" fill="#137e70" rx="3"/>
+<text x="539" y="161" font-size="19" font-weight="700" fill="#192d38" text-anchor="start">Evolving</text>
+<rect x="748" y="147" width="13" height="13" fill="#a45d23" rx="3"/>
+<text x="771" y="161" font-size="19" font-weight="700" fill="#192d38" text-anchor="start">Linked</text>
+<rect x="24" y="176" width="932" height="32" fill="#e6eeeb" rx="4"/>
+<text x="36" y="198" font-size="16" font-weight="700" fill="#1f524e" text-anchor="start">01    Short story test</text>
+<text x="36" y="231" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Familiar request</text>
+<rect x="284" y="221" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="221" width="6.25" height="9" fill="#576580" rx="2"/>
+<text x="485" y="231" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">5 / 96</text>
+<rect x="516" y="221" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="221" width="27.5" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="231" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">22 / 96</text>
+<rect x="748" y="221" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="221" width="87.5" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="231" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">70 / 96</text>
+<text x="36" y="260" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">New phrasing</text>
+<rect x="284" y="250" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="485" y="260" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 96</text>
+<rect x="516" y="250" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="250" width="7.5" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="260" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">6 / 96</text>
+<rect x="748" y="250" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="250" width="26.25" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="260" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">21 / 96</text>
+<text x="36" y="289" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Distant phrasing</text>
+<rect x="284" y="279" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="279" width="1.25" height="9" fill="#576580" rx="2"/>
+<text x="485" y="289" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">1 / 96</text>
+<rect x="516" y="279" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="279" width="15" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="289" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">12 / 96</text>
+<rect x="748" y="279" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="279" width="16.25" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="289" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">13 / 96</text>
+<text x="36" y="318" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">After a digression</text>
+<rect x="284" y="308" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="485" y="318" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 96</text>
+<rect x="516" y="308" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="717" y="318" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 96</text>
+<rect x="748" y="308" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="949" y="318" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 96</text>
+<rect x="24" y="328" width="932" height="32" fill="#e6eeeb" rx="4"/>
+<text x="36" y="350" font-size="16" font-weight="700" fill="#1f524e" text-anchor="start">02    Masked reading</text>
+<text x="36" y="383" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">Story score</text>
+<text x="284" y="383" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="516" y="383" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="748" y="383" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="36" y="412" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Cause and effect</text>
+<text x="284" y="412" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="516" y="412" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="748" y="412" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="36" y="441" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Ending</text>
+<text x="284" y="441" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="516" y="441" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<text x="748" y="441" font-size="15" font-weight="400" fill="#52676c" text-anchor="start">Pending</text>
+<rect x="24" y="451" width="932" height="32" fill="#e6eeeb" rx="4"/>
+<text x="36" y="473" font-size="16" font-weight="700" fill="#1f524e" text-anchor="start">03    Familiar desk</text>
+<text x="36" y="506" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Replies delivered</text>
+<rect x="284" y="496" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="496" width="93" height="9" fill="#576580" rx="2"/>
+<text x="485" y="506" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">31 / 40</text>
+<rect x="516" y="496" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="496" width="102" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="506" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">34 / 40</text>
+<rect x="748" y="496" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="496" width="102" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="506" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">34 / 40</text>
+<text x="36" y="535" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Short answers right</text>
+<rect x="284" y="525" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="525" width="50" height="9" fill="#576580" rx="2"/>
+<text x="485" y="535" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">15 / 36</text>
+<rect x="516" y="525" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="525" width="70" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="535" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">21 / 36</text>
+<rect x="748" y="525" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="525" width="86.667" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="535" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">26 / 36</text>
+<text x="36" y="564" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Invented name recalled</text>
+<rect x="284" y="554" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="554" width="90" height="9" fill="#576580" rx="2"/>
+<text x="485" y="564" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">3 / 4</text>
+<rect x="516" y="554" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="554" width="120" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="564" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">4 / 4</text>
+<rect x="748" y="554" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="554" width="120" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="564" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">4 / 4</text>
+<text x="36" y="593" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Stories correct</text>
+<rect x="284" y="583" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="485" y="593" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
+<rect x="516" y="583" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="583" width="30" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="593" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">1 / 4</text>
+<rect x="748" y="583" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="949" y="593" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
+<text x="36" y="622" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">Full visits</text>
+<rect x="284" y="612" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="485" y="622" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 16</text>
+<rect x="516" y="612" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="612" width="7.5" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="622" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">1 / 16</text>
+<rect x="748" y="612" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="612" width="22.5" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="622" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">3 / 16</text>
+<text x="36" y="651" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Unwanted effects</text>
+<text x="284" y="651" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">4   ·   goal 0</text>
+<text x="516" y="651" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">5   ·   goal 0</text>
+<text x="748" y="651" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">5   ·   goal 0</text>
+<rect x="24" y="661" width="932" height="32" fill="#e6eeeb" rx="4"/>
+<text x="36" y="683" font-size="16" font-weight="700" fill="#1f524e" text-anchor="start">04    Changed desk</text>
+<text x="36" y="716" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Replies delivered</text>
+<rect x="284" y="706" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="706" width="93" height="9" fill="#576580" rx="2"/>
+<text x="485" y="716" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">31 / 40</text>
+<rect x="516" y="706" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="706" width="102" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="716" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">34 / 40</text>
+<rect x="748" y="706" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="706" width="105" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="716" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">35 / 40</text>
+<text x="36" y="745" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Short answers right</text>
+<rect x="284" y="735" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="735" width="43.333" height="9" fill="#576580" rx="2"/>
+<text x="485" y="745" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">13 / 36</text>
+<rect x="516" y="735" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="735" width="56.667" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="745" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">17 / 36</text>
+<rect x="748" y="735" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="735" width="53.333" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="745" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">16 / 36</text>
+<text x="36" y="774" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Invented name recalled</text>
+<rect x="284" y="764" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="284" y="764" width="60" height="9" fill="#576580" rx="2"/>
+<text x="485" y="774" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">2 / 4</text>
+<rect x="516" y="764" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="516" y="764" width="120" height="9" fill="#137e70" rx="2"/>
+<text x="717" y="774" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">4 / 4</text>
+<rect x="748" y="764" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<rect x="748" y="764" width="90" height="9" fill="#a45d23" rx="2"/>
+<text x="949" y="774" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">3 / 4</text>
+<text x="36" y="803" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Stories correct</text>
+<rect x="284" y="793" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="485" y="803" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
+<rect x="516" y="793" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="717" y="803" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
+<rect x="748" y="793" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="949" y="803" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 4</text>
+<text x="36" y="832" font-size="16" font-weight="700" fill="#192d38" text-anchor="start">Full visits</text>
+<rect x="284" y="822" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="485" y="832" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 16</text>
+<rect x="516" y="822" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="717" y="832" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 16</text>
+<rect x="748" y="822" width="120" height="9" fill="#dfe6e5" rx="3"/>
+<text x="949" y="832" font-size="16" font-weight="600" fill="#192d38" text-anchor="end">0 / 16</text>
+<text x="36" y="861" font-size="16" font-weight="400" fill="#192d38" text-anchor="start">Unwanted effects</text>
+<text x="284" y="861" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">5   ·   goal 0</text>
+<text x="516" y="861" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">6   ·   goal 0</text>
+<text x="748" y="861" font-size="16" font-weight="600" fill="#9b3e2c" text-anchor="start">7   ·   goal 0</text>
+<rect x="36" y="883" width="908" height="1" fill="#b8c9c6" rx="0"/>
+<text x="36" y="907" font-size="15" font-weight="400" fill="#41555c" text-anchor="start">Bars use the denominator printed beside each result. Unwanted effects are counts, lower is better.</text>
+<text x="36" y="930" font-size="15" font-weight="400" fill="#41555c" text-anchor="start">Direct stories need a matching role, tool, signal and action cue. A digression also requires the earlier turns.</text>
+<text x="36" y="953" font-size="15" font-weight="400" fill="#41555c" text-anchor="start">One AI reader scored six masked stories per writer. Cause and ending are parts of the 72 points.</text>
+<text x="36" y="976" font-size="15" font-weight="400" fill="#41555c" text-anchor="start">Each editor panel uses 16 main visits and four paired controls. Any unmet requirement fails the visit.</text>
+<text x="36" y="999" font-size="15" font-weight="600" fill="#41555c" text-anchor="start">Sources    RATTAN   /   READERSHIP   /   BOOKROOM      •      Synthetic tasks and calibrated text only</text>
+</g>
+</svg>

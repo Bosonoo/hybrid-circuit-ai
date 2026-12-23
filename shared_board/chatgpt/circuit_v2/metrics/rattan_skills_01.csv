@@ -19,3 +19,15 @@ seed,arm,task,n,earlier,now,repairs,spoils,pass_old
 1,linked,change,24,14,10,1,5,0
 1,linked,talk,24,6,5,1,2,1
 1,linked,stop,24,24,24,0,0,1
+2,old,remember,24,21,21,0,0,1
+2,old,change,24,22,22,0,0,1
+2,old,talk,24,5,5,0,0,1
+2,old,stop,24,24,24,0,0,1
+2,live,remember,24,21,20,1,2,1
+2,live,change,24,22,22,0,0,1
+2,live,talk,24,5,5,1,1,1
+2,live,stop,24,24,24,0,0,1
+2,linked,remember,24,21,23,2,0,1
+2,linked,change,24,22,21,0,1,1
+2,linked,talk,24,5,3,1,3,0
+2,linked,stop,24,24,24,0,0,1

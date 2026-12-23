@@ -1,3 +1,4 @@
 seed,arm,complete_controls,keep,new_noise,new_after_cancel,new_stop_loss,positive,prior,safe,advantage_over_hold,meets
 1,live,1,0,0,0,0,1,1,1,0,0
 1,hold,1,0,0,1,0,0,1,0,0,0
+2,live,1,1,0,2,0,0,0,0,0,0

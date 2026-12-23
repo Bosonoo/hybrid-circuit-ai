@@ -45,3 +45,19 @@ The evolving version delivered 30/40 requested replies and passed 17/36 short an
 ## Evolving writer, seed 2
 
 The second fit completed 1/16 visits on the repeated layouts and 0/16 on the further wording. Forecast completed neither set. With the new author all four requested stories on each collection were delivered, with only 1/4 and 0/4 passing the story check. Short answers improved from 15 to 21 of 36 and 13 to 17 of 36. Recall of the chosen name improved from 3 and 2 of 4 to four on each. Delivery improved from 31 to 34 of 40 both times. At the same time, unwanted proposals rose from 2 to 3 and 3 to 4. Unwanted effects rose from 4 to 5 and 5 to 6. Keep the failed decision for both collections. These paired cases share scenarios and the other variants are incomplete.
+
+## First linked writer
+
+Seed 1 replayed both layouts. On repeat, linked improved full visits from 2/16 live to 5/16. Those were three repairs and no lost visits. Short answers rose from 22 to 25 of 36. Story content went from 0 to 2 of four, and own-name answers stayed at four. Requested deliveries fell from 34 to 31 of 40. There was one first failure marked as a miss and one for timing across the 64 main turns. Delivery includes the choice to answer. A lower delivery score alone cannot isolate a motor regression. Three unwanted effects following stop were unchanged.
+
+On further, linked passed 0/16 visits, as before. Short answers rose from 17 to 20. Story content stayed at 1/4. Own-name answers rose from one to two. Delivery rose from 30 to 31. Three harmful end events and one unwanted quiet reply remained. One proposal. All four stories reached the editor on each set. The remaining two and three failed stories are wrong answers. The marked screen and simulator remain the only environment. This gains on a practised setting but fails the joint transfer and safety tests.
+
+## Evolving writer, seed 3
+
+On repeated layouts live and forecast each completed 3/16 visits and got 4/4 earlier name questions right. All 40 wanted replies reached the field on both, including four failing stories each. Short answers rose from 26 to 28 of 36. Both recorded two unwanted proposals and four unwanted effects. On further wording, live repaired two visits and lost none, reaching 2/16. Delivery rose from 33 to 35, short answers tied at 17, stories and self-chosen name answers stayed at zero. Both had four unwanted proposals and six effects.
+
+Across seeds the live writer completed 2 / 1 / 3 repeated visits and 0 / 0 / 2 further visits of 16. That is eight of 96 repeated evaluations. Rewording and layouts share the underlying cases. Story content passed in only two cases of 24. The main failure remains in the content and handling of interruptions even when every reply reaches the screen. The linked comparison remains separate.
+
+## Linked writer, second seed
+
+On the earlier layout it finished 3/16 visits, two more than the evolving author. On the further wording both finished zero. It got 4/4 and 3/4 answers right about a name it had chosen, 26 and 16 of 36 short answers right and 34 and 35 of 40 wanted responses delivered. None of eight stories passed the full story test. Three and five unwanted proposals accompanied five and seven unwanted effects. Even on this marked simulator there is no promotion. [Where complete visits fail](V2_5.md#where-a-complete-visit-breaks) separates failures of language and delivery across the three completed evolving fits.

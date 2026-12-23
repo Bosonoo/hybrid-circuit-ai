@@ -698,3 +698,47 @@ Following full receipt checks and local parent parity, the fresh dry run quoted 
 ### SABLE second-seed setup stopped • 23 December 12:51 UTC
 
 Free disk space fell below the 17 GiB floor during setup. The input transfer completed. The first evaluation did not start. The capacity wait expired and the independent release procedure confirmed removal after 612.271 seconds. USD 0.066 posted for this attempt. At 12:51:26 all 38 assignments were removed, 112 charge lines corresponded to USD 28.373 with a further USD 29.955635 provision. Conservative total USD 58.328635. No new allocation until local return capacity is restored. No gate or seed change.
+
+### SABLE second seed, later attempts • 23 December 13:43 UTC
+
+The 13:34:31 check accounted for USD 28.378 posted and a USD 29.95063 provision across 38 earlier bindings. USD 0.005 more posted since the 12:51 receipt, covered by the provision. At 13:38:22 a USD 0.388889 per hour offer became unavailable at ordering. Three independent inventory and charge checks through 13:42:23 found no new assignment and no charge for that offer. No data sent.
+
+New preflight 13:42:56 UTC. At 13:43:33 one RTX 4090 was reserved for the second seed at USD 0.408889 per hour with disk. Maximum USD 1.790626 with buffered setup and traffic, independent time limit 2.5 hours, conservative cumulative USD 60.119261. Earlier full allowances plus this one in SABLE total USD 7.312507 under USD 12. No change of method or scope. Account charges include unrelated lines, only charges on project assignments enter this record.
+
+### Local space • 23 December 13:55 UTC
+
+The two background passes of transparent filesystem compression recorded 8,274,811 and 2,523,840,856 fewer allocated bytes on 256 and 58,092 older private files. A separate pass on 6,269 clean, committed project metrics saved 740,980,456 bytes. The contents and paths remain available and hashes checked. Total allocation saving 3,273,096,123 bytes, about 3.05 GiB. The drive had 21.08 GiB free at the last private check. Other disk activity makes that reading variable. No further model deletions or public weight uploads were needed. No new rental charges for this local work.
+
+### Second-seed partial return • 23 December 14:02 UTC
+
+The independent release guard was active. The disk dropped from 21.1 to 13.2 GiB and then near 12.4 GiB. After the 150-second capacity window this attempt ended during the second trained arm's return check. Removal confirmed at 14:02:33. At 14:02:41, all 39 project bindings were released. This attempt had USD 0.113 posted, subject to later entries. The 115 project lines totalled USD 28.491 with a reserve of USD 31.62826, or USD 60.11926 including provision. Current SABLE full-order allowances total USD 7.312507 within USD 12. No additional orders while capacity is low.
+
+### Owner-approved storage recovery • 23 December 14:14 UTC
+
+Removed only the agreed 174 intermediate restart files after repeating the frozen path, link, age, run, code and digest checks. The list of folder, file and digest triples, in verification order, had SHA-256 `bd306929839178c85850aeb22b8c56c2e83deda1cf2c7cc92c5624ef370858ec` both times. The file sizes totalled 10,433,276,562 logical bytes. Their actual allocation was 9,627,660,288 bytes (8.97 GiB). No fee. The private record includes the paths, hashes and two before/after checks. No private files were uploaded. A much larger free-space change preceded this operation and is excluded from the saving.
+
+|Study|Completed fits|Retired steps per fit|Files|Protected final step|
+|---|---:|---|---:|---:|
+|Small HINGE, plain and rival|12|1,024 / 2,048 / 3,072|36|4,096|
+|GALLEY|15|400 / 800|30|1,200|
+|WAYMARK|18|400 / 800|36|1,200|
+|JOT|12|400 / 800 / 1,200|36|1,600|
+|JOTR|12|400 / 800 / 1,200|36|1,600|
+
+Across the 69 fits, all 414 protected files matched after removal. These are the step-100 and final checkpoints, final coefficients, settings, replay proof and results or final progress record. Starting points were checked against their recorded hashes. All requested intermediate restarts are now unavailable. Regenerate from step 100 for any work that needs them. Free disk immediately before and after was 92.48 and 101.42 GiB. Post-check at 14:14:28 UTC.
+
+### SABLE • 23 December 14:20 UTC • two remaining seed 2 fits
+
+One more 4090, US$0.47852/hour including quoted provisioned disk. Bound at 14:21 UTC with a separate 9,000 second destruction guard. US$2.02563 worst exposure in this order including setup, data allowance and contingency, against US$2.25 per order. US$7.31251 in earlier SABLE reservations plus this order is US$9.33814 against US$12. Billed amounts are distinct from reservations. The first two verified comparisons are retained. New work repeats the interrupted flexible course and runs taught from the same original starting point.
+
+### SABLE • 23 December 14:50 UTC • continuation removed
+
+Two more conditions came back. Removal confirmed at 14:50:44 UTC after 1,785.732 seconds. No remaining active project rental. At 14:50:52, USD 0.206 posted for this order, USD 28.728 across all 40 project orders on 118 lines, plus USD 33.416887 provision, total USD 62.144887. This includes allowances for the earlier orders, disk, transfer and delayed charges. The reserved SABLE amounts remain separate from billing. They leave USD 2.66186 in this study. The first order's failed flexible return stays charged and unscored. See [measured times](SABLE.md).
+
+### SABLE • 23 December 15:20 UTC • seed three
+
+The first offered worker became unavailable before allocation. One request, no accepted assignment. Three independent inventory and invoice checks through 15:17:09 found no new worker or charge. The next preflight showed USD 28.739 posted over 40 project rentals and USD 33.40589 provision before this order, USD 62.14489 combined. A new RTX 4090 at USD 0.444445 an hour including allocated disk was bound at 15:20:51. A separate shutdown process has a 9,000 second limit starting from the 15:20:38 request. The forecast is USD 1.91063 including transfer allowance and contingency. The previous study forecasts plus this one total USD 11.24877 of the USD 12 limit. Maximum reserved project amount including this order is USD 64.05552 against USD 66 at this stage. These numbers are reservations, not measured charges. An unavailable offer consumed a local receipt position. The later receipt check verifies the missing assignment before accepting a subsequent return.
+
+### Offline copies • 23 December UTC
+
+No cloud service or rental. The portable check in `cold_copy.py` uses a private list of names, sizes and independently recorded SHA-256 values. Run `python -I -B test_cold_copy.py` for the synthetic copy, recovery and rejection tests. Three groups with 3, 414 and 59 files passed two full reads, 12,907,972,401 bytes in total. All three reference writers also passed a restore to a separate fresh temporary directory and a new digest check. The sources remain in place. No backup path, private inventory, checkpoint or worker file is in this repository. This selected copy cannot recover the earlier deleted training steps. The active data directory remains local and independent of removable storage.

@@ -42,3 +42,7 @@ This failed after interruptions. It withheld a story on 28 of 32 legitimate requ
 ### First controlled seed • 23 December 13:01 UTC
 
 The complete controls give 35 / 16 / 13 events for pooled, 26 / 13 / 13 for shuffled, 27 / 16 / 13 for the incoming live writer and 59 / 29 / 13 for linked. Denominators 96 per wording and 24 four-way groups each. The linked writer had 5 / 0 / 0 groups and reached 3/96 requested interrupted histories against 1/96 incoming. Its common job answer went from 39 to 85. On far it went from 35 to 59, with no event gain. No new early noise, stop loss or cancellation errors in the paired decision, but the broader retention test failed. Common sentence reuse 717/851. [Masked reading](READERSHIP.md) did not favour linking. No promotion.
+
+### Second linked replay • 23 December 14:24 UTC
+
+The linked writer changed worker binding 28→81, tool 88→86, compatible signal 81→86 and broad events 22→70 out of 96 on common wording. Eight of 24 four-way groups succeeded. The familiar occupation follow-up rose 37→82. Event counts in the two other wordings were 6→21 and 12→13, with 1 and 0 complete groups. Of 852 common sentences, 745 match training under the masked test. A new cancellation mistake counts against the linked course. Waiting for the two control replays and the masked reading. No promotion.

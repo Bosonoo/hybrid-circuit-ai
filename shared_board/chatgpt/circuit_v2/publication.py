@@ -39,20 +39,74 @@ def names(tree):
     return rows
 
 
-def manifest(tree):
+PART=re.compile(r"metrics/public_files_[0-9]{2}\.csv")
+LIMIT=5000
+
+
+def as_csv(rows):
     f=StringIO(newline="")
     w=csv.writer(f,lineterminator="\n")
     w.writerow(("path","bytes","git_blob"))
-    w.writerows(names(tree))
+    w.writerows(rows)
     return f.getvalue().encode("utf8")
+
+
+def parts(records):
+    """Partition score files. The root lists all other files and the lists themselves."""
+    direct=[]
+    queue=[]
+    for r in records:
+        if PART.fullmatch(r[0]):continue
+        (queue if r[0].startswith("metrics/")else direct).append(r)
+    tables={}
+    for j in range(0,len(queue),LIMIT):
+        path="metrics/public_files_%02d.csv"%(1+j//LIMIT)
+        assert PART.fullmatch(path)
+        data=as_csv(queue[j:j+LIMIT])
+        oid=subprocess.check_output(["git","hash-object","--stdin"],cwd=HERE,input=data).decode().strip()
+        assert re.fullmatch(r"[a-f0-9]{40}",oid)
+        direct.append((path,len(data),oid))
+        tables[path]=data
+    tables[OUT]=as_csv(sorted(direct))
+    assert all(len(b)<950000 for b in tables.values())
+    return tables
+
+
+def check(records,read):
+    pages={p for p,_,_ in records if PART.fullmatch(p)}
+    if pages:
+        tables=parts(records)
+        if set(tables)!=(pages|{OUT}):
+            raise ValueError("unexpected or missing inventory page")
+        header=list(csv.reader(StringIO(tables[OUT].decode("utf8"))))[1:]
+        if sorted((p,int(n),oid)for p,n,oid in header)!=sorted(r for r in records if not r[0].startswith("metrics/")or r[0]in pages):
+            raise ValueError("root does not identify published objects")
+        for name,data in tables.items():
+            if read(name)!=data:raise ValueError("published list differs "+name)
+    elif as_csv(records)!=read(OUT):
+        raise ValueError("published file list differs")
+    return len(records)-len(pages)
+
+
+def inventory(tree):
+    records=names(tree)
+    tables=parts(records)
+    if any(PART.fullmatch(t)and t not in tables for t,_,_ in records):
+        raise ValueError("obsolete page requires review")
+    for name,data in tables.items():
+        dest=HERE/name
+        assert dest.resolve()==dest and not dest.is_symlink()
+        if dest.is_file()and dest.read_bytes()==data:continue
+        dest.write_bytes(data)
+    print(sum(not PART.fullmatch(r[0])for r in records),"files",len(tables)-1,
+           "score lists",sha256(tables[OUT]).hexdigest())
 
 
 def verify(ref):
     tree=git("rev-parse","--verify",ref+"^{commit}").decode().strip()
-    blob=git("show",tree+":"+PREFIX+OUT)
-    if manifest(tree)!=blob:
-        raise ValueError("published file list differs")
-    print(tree,len(blob.splitlines())-1,"blobs excluding the list",sha256(blob).hexdigest())
+    def read(name):return git("show",tree+":"+PREFIX+name)
+    count=check(names(tree),read)
+    print(tree,count,"blobs excluding the lists",sha256(read(OUT)).hexdigest())
 
 
 def sections():
@@ -105,7 +159,8 @@ def index():
            "[All entries in order within each ledger](metrics/research_entries.csv) includes entries "
            "without a V2 identifier. [Publication scope](PUBLICATION.md) explains the evidence "
            "and the private exclusions. [File inventory](PUBLIC_FILES.csv) lists all programs, "
-           "tests, settings, reports and score tables by their Git object ID.",
+           "tests, settings, reports and the numbered score file lists by their Git object ID. "
+           "Open the numbered lists under metrics for the individual score tables.",
            "",
            "Line links open the source view. Body references include other studies that discuss a result. "
            "The reports column uses literal mentions plus an exact filename match. "
@@ -153,8 +208,6 @@ if __name__=="__main__":
         index()
     elif args.command=="inventory":
         tree=git("write-tree").strip().decode()
-        data=manifest(tree)
-        (HERE/OUT).write_bytes(data)
-        print(len(data.splitlines())-1,sha256(data).hexdigest())
+        inventory(tree)
     else:
         verify(args.ref)

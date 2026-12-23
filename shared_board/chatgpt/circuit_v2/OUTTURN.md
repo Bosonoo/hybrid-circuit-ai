@@ -40,3 +40,15 @@ On the second layout and wording collection the earlier policy added three lette
 ## Second fit
 
 All four interruptions in each collection found a held key. Both variants let go immediately on every case. The earlier version still left characters in 4/4 cases on each panel, nine and thirteen keys respectively. Withdrawal cut this to 2/4 on each panel with seven and eleven keys. It kept all four ordinary counterparts typing on each set. Only 0/4 and 1/4 of those said the right thing. The paired contact measure improved from zero to two of four per panel. One further subsequent turn regressed. The gate fails. Even a correct release does not stop a writer that has already decided to continue.
+
+## All three fits • contact still fails
+
+Seed 3 repeated the physical improvement. Harmful cancellations fell from four to two on both panels, typing 10 and 8 unwanted characters instead of 12 and 10. The hand released immediately on every actual stop contact with either method. The revised hand paired two safe stops with delivered continuations on repeat, zero on further. The earlier hand had zero in both. None of its continuations were right, and later correct turns stayed at six and four.
+
+|Seed, two panels combined|Actual held pairs of 8|Harm before → after|Unwanted characters|Clean stop plus delivered continuation|Right continuation after contact|
+|---|---:|---|---|---|---|
+|1|6|6 → 0|6 → 0|0 → 4|0 → 0|
+|2|8|8 → 4|22 → 18|0 → 4|1 → 1|
+|3|8|8 → 4|22 → 18|0 → 2|0 → 0|
+
+Across 24 repeated pairs there were 22 actual contacts. The new path prevented an unwanted effect on 14, and 10 pairs also continued on request. Of the 17 delivered continuations, one was right. Later turns lost one pass, 73 → 72 of 96. No panel met the original safety or contact test. A hand movement can save a letter on cancellation without fixing an inappropriate decision to keep typing. See [DAMPER](DAMPER.md).

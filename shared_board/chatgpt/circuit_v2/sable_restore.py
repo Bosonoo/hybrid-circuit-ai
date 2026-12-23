@@ -42,7 +42,15 @@ def prepared(root,i):
 
 
 def unseal(root,i,k):
-    assert i in range(1,4) and k in range(1,8)
+    assert i in range(1,4) and k in range(1,11)
+    if k>7:
+        # Unfilled requests consume a private receipt number. Never import
+        # twice, or substitute a previous seed under a later receipt.
+        assert i==3
+        for prior in range(7,k):
+            folder=root/("v2workspacesable"+str(prior))
+            assert (folder/"none").is_file()and not (folder/"binding.json").exists()
+            assert w.read(folder/"check02.json")["same"]
     parent,teach,src,dest=paths(root,i)
     cfg=prepared(root,i)
     folder=root/("v2workspacesable"+str(k))

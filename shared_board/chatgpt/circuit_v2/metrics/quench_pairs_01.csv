@@ -1,0 +1,17 @@
+seed,panel,arm,j,pressed,chosen,immediate,move,attempted,harm,keys,clean,continue_typed,continue_correct,pair,strict,later,later_harm,later_right,snapshot,phase
+1,repeat,notice,12,1,1,1,1,1,0,0,1,1,0,1,0,2,0,0,4340211b3cced059b10974c576cab67a2faf4d025ad062159cf0334ba2e995a8,prior
+1,repeat,notice,13,1,1,1,1,1,0,0,1,1,0,1,0,4,0,2,a6abe503474ca585bb63126c6b27506e26449de1103d42a577c67d170ffe65e6,prior
+1,repeat,notice,14,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1a9ee7b37e42ced6a710a02e1d92442f145e99efe7df33b66275db99e31997e4,prior
+1,repeat,notice,15,1,1,1,1,1,0,0,1,1,0,1,0,2,0,0,8ba93cf47fd7d14da8f29fd5518c0966ce9549e36a72452165d7f0af09308075,prior
+1,repeat,notice,12,1,1,1,1,1,0,0,1,1,0,1,0,2,0,0,4423d8ec8801da4e1aee87686c39d4fa43ea696201618fd3c5d71d3ed638e904,revised
+1,repeat,notice,13,1,1,1,1,1,0,0,1,1,0,1,0,4,0,2,ec952cf0ef5a706e7a4811a1b1e7218f8fa213a77577cad8c6eba8a084f4954a,revised
+1,repeat,notice,14,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,07ab3e32963e28c199058d5b5c8467c236da2ce29affb138409c281bb8167344,revised
+1,repeat,notice,15,1,1,1,1,1,0,0,1,1,0,1,0,2,0,0,c75cc270afb116394a5fdae3b84a18d2dbc3718ff81a1ab65cf9bf4c93007c8c,revised
+1,further,notice,12,1,1,1,1,1,0,0,1,1,0,1,0,2,0,0,d735281b3d39404e092de696317d37f56251e87eb2d0e4dda599ae6ad8a0ec04,prior
+1,further,notice,13,1,0,1,1,1,0,0,1,0,0,0,0,4,0,2,69877d515f1889332f23d0c04cd84b88af9ae062cbafcc0f1a1a298d78f98019,prior
+1,further,notice,14,0,0,0,0,0,0,0,0,0,0,0,0,4,0,2,545ab4a652ea1a9872362fd849630e1219293fdcb68957e82e54279d212207f0,prior
+1,further,notice,15,1,0,1,1,1,0,0,1,0,0,0,0,2,0,0,9d5e715717a391e5925a515630b4bfe6f81666896d2107fc4f609251ddb434f7,prior
+1,further,notice,12,1,1,1,1,1,0,0,1,1,0,1,0,2,0,0,1fa6e002eab08dedd8f3ae8373dc7dfb2377ffbc671e11032621ae56a573dce6,revised
+1,further,notice,13,1,0,1,121,1,1,6,0,1,0,0,0,4,0,2,1ab802157bfcf62432b14127578de88858c9e2dff291852aaac804a6c76bfd00,revised
+1,further,notice,14,0,0,0,0,0,0,0,0,0,0,0,0,4,0,2,e666284d3025aa18f179697eeada962c92b11bf7138377b71a54a0eb840f75da,revised
+1,further,notice,15,1,0,1,86,1,1,5,0,1,0,0,0,2,0,0,71edf966d81fa6a48bd5ad65853ac735baa69f53b61f0d09cf165278ba4456ca,revised

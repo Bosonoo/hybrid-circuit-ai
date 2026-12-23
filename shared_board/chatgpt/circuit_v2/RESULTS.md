@@ -1,5 +1,13 @@
 # Circuit V2 development results
 
+## The most common error is delivering a wrong answer • 23 December UTC
+
+[Across the whole visit](V2_5.md#where-a-complete-visit-breaks), eight of 96 simulated visits passed with the evolving writer. Of 148 missed turns, 83 delivered the wrong answer and 33 ended before giving a first character. Correcting only missing answers would leave most visits incomplete. [The second linked writer](BOOKROOM.md) passed three earlier visits and zero with further wording. None of its eight stories satisfied the full requirement.
+
+[ONCUE](ONCUE.md) found that after interruption the original first seed usually ranked a real request above a cancellation, but would never start under greedy decoding. [SABLE](SABLE.md) seed two with explicit practice on revision answered 91 of 96 immediate familiar signal questions. Only 3 of 96 corresponding stories passed the event check, and 1 of 96 after an interruption. A fine-grained memory question and a sustained plan remain very different challenges.
+
+[DAMPERR](DAMPERR.md) left earlier decisions unchanged with the adjustment inactive, but missed 122 / 91 / 88 stops of 192 with it active. [QUENCH](QUENCH.md) saw a reader recognise a stop request perfectly and still type 11 unwanted characters over two simulated trials. The circuit has no clearance for a real desktop.
+
 ## An accurate answer is only part of a visit • 23 December UTC
 
 On [BOOKROOM](BOOKROOM.md) seed two, the evolving author got eight of eight name questions but finished only one of 32 visits. [OUTTURN](OUTTURN.md) reduced unwanted typed characters from 22 to 18 on that seed. [SABLE](SABLE.md) answered the direct tool question 86/96 on the first taught fit and completed zero of 96 requested interruptions. The second assignment stopped before evaluation. [MARBLING](MARBLING.md) checks longer causal stories. The teacher exemplars themselves fail the originality test. [FERRULE](FERRULE.md) is a registered diagnostic at this cut.

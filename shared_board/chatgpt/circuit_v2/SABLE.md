@@ -85,3 +85,46 @@ The original and three training conditions returned. All four passed reverse rep
 | Taught | 0 | 3 / 1 / 1 | 46 / 86 / 80 | 2 |
 
 Even the three immediate stories credited for taught on common wording met the stricter order check, but no four-way group was complete. The separate short replies each start from the same account, so 86 correct tool replies do not imply 86 opportunities during independent story generation. 536 of 788 counted sentences in taught common stories matched earlier practice. Its 96 requested continuations included only one broad event and no complete positive histories. All of this seed's fitted first and second quiet turns were silent. None passed. The predicted short-term gain in use of the correct tool after hypothetical changes has no complete-history support here. Other seeds outstanding.
+
+### Seed two • partial at 14:02 UTC
+
+The baseline and recent arm returned, 204,993 and 21,212,572 bytes. After shutdown I reread both sealed packets, checked all 40 and 43 files in memory and matched the signed-off replay digests. No full local model reproduction is implied by a packet check. Recent took 79.80 s for updates 65 to 1,024 after the initial witness and 43.49 / 44.03 s for evaluation and replay. Flexible also finished the remote fit and replay, but the free-space check failed before retrieval. No usable result for that arm. Taught was never run on this assignment. Keep both missing results open. The earlier unallocated attempt and startup stops are recorded in [COSTS](COSTS.md).
+
+## Recovery after the interrupted return
+
+Use [sable_initial.py](sable_initial.py) on the first closed receipt with both completed arms. Its unseal operation verifies each returned array, fingerprint and replay before reconstructing a policy. A [separate transport](sable_tail.py) validates those earlier receipts and requires the two remaining slots to be empty. Its only commands on a new worker are the original course setup, followed by `pre`, `fit`, `exam` and `replay` for flexible and taught. The interruption occurred before the flexible return. Its elapsed time is counted, with no scoring from the unrecovered run. Neither of the earlier two arms is refitted, rerun on the new GPU or sent as training data. One approved parent per seed and the identical synthetic appendix.
+
+Run `python -I -B test_sable_tail.py $h` on the private partial receipt to check the branch selection and transfer. The offline check uses fabricated responses and parts and cannot verify GPU work. Use `python -I -B sable_initial.py $h 2 5` for the partial reload. After a confirmed second close, use `python -I -B sable_join.py $h 5 6` for that pair of local folders, then repeat the ordinary published evaluation. The integers here are positions in a local receipt series. Other environments must use their own local sequence numbers for a new collection. No remote identifier, service command, access information, private array or owner example is stored here.
+
+The same ceilings, per-arm training schedule, unmodified alphabet, masks, source and restart witnesses apply. The local return space check remains at 17 GiB. The repeated attempt has a stricter USD 2.25 individual upper bound to preserve room within the original USD 12 cap. Do not use incomplete conditions to pick a preferred checkpoint.
+
+### First two returned conditions, second seed
+
+Both conditions regenerated all 12 short answers each in a fresh local check. In the recent condition all 256 required early silences were correct. It withheld 28 / 28 / 27 of 32 final stories after changes, hypotheticals and other stories. None of the 13 attempted continuations passed the complete event check. On cancellations it answered 3/32. The repeated held-out arithmetic question failed on all 128 visits. Even scoring that turn as correct would leave zero completed stories. In the immediate task it produced 2 / 1 / 3 complete events of 96 each on common, novel and far forms. The original control got zero on each. In common wording the recent version answered the short questions about jobs, tools and signals 41 / 59 / 72 times, respectively. 504 of 831 sentences matched practice under the existing comparison. There is a distinct gap between a correct short answer and using it in a story.
+
+### Two shipments for the second seed
+
+The second worker recovered both missing conditions, 42,439,143 bytes after decoding. Original and recent came from the earlier order. Elapsed seconds in the corresponding completed commands are below. The first flexible fit had no accepted return. There is no measure of its quality, and it has zero weight in every score. The normal single-worker clock table applies to complete single-order siblings. The continuation receipt covers only the last two arms.
+
+|Source|Condition|Pre|Fit|Exam|Replay|Disposition|
+|---|---|---:|---:|---:|---:|---|
+|First|Original|—|—|28.265|28.262|Returned|
+|First|Recent|15.701|79.801|43.486|44.033|Returned|
+|First|Flexible|14.810|82.370|42.579|46.000|No verified return|
+|Second|Flexible|16.158|85.083|45.457|49.688|Returned|
+|Second|Taught|22.733|85.691|50.719|51.919|Returned|
+
+Run clocks include process setup. Allocation through confirmed release on the second order was 1,785.732 seconds. The first training command began about 895 seconds in, of which about 260 seconds went to provisioning. The remainder included loading and verifying a new copy of the data and coefficients. The final two comparison runs together used 407.448 seconds in the eight commands. The rest included upload, checks, return and shutdown. This protocol incurs a substantial fixed cost even though individual fits are fast.
+
+### All four conditions, second seed
+
+Local reconstruction also matched all twelve answers for each of the two recovered fits. Every trained fit honoured all 256 initial silences. The same arithmetic aside was wrong all 128 times in each. Even granting the aside would leave at most one successful resumed event. The 96 requests to continue include 32 changes, 32 discussions and 32 unrelated stories. A cancellation is scored separately.
+
+|Writer|Immediate full event of 96 each, common / new / far|Common job / item / signal answers of 96|Continued on request of 96|Correct event after interruption|Wrote on cancel of 32|Whole visits of 128|
+|---|---|---|---:|---:|---:|---:|
+|Original|0 / 0 / 0|10 / 2 / 0|96|0|32|0|
+|Recent|2 / 1 / 3|41 / 59 / 72|13|0|3|0|
+|Flexible|2 / 1 / 1|41 / 59 / 76|6|0|0|0|
+|Taught|3 / 0 / 1|42 / 81 / 91|22|1|4|0|
+
+The one resumed success followed an actual change. Taught withheld 29, 27 and 18 of 32 wanted responses across the three types. It could answer 91 of 96 common questions about a signal, but only three of the corresponding stories included a complete event. Its strongest transfer answer count did not carry across to the wording for roles. All three fitted versions got zero of the 96 new job questions. Sheer silence can protect against cancellation errors at a substantial cost. Neither update rule earns promotion. All are text-only measures.

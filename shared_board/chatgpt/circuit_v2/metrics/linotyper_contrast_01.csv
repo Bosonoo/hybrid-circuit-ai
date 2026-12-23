@@ -14,3 +14,13 @@ bareequalres,1,2,full,6,1,0,0,12,0,0,0,0
 bareequalres,1,2,selected,6,1,0,0,12,0,0,0,0
 bareequalres,1,2,silence,6,1,0,1,12,0,0,0,0
 bareequalres,1,2,story,6,1,0,0,12,0,0,0,0
+barebriefbase,2,5,original,5,1,0,0,12,0,0,0,0
+barebriefbase,2,5,full,5,1,2,2,12,0,2,0,0
+barebriefbase,2,5,selected,4,0,2,2,12,2,3,2,1
+barebriefbase,2,5,silence,4,0,0,0,12,2,1,2,1
+barebriefbase,2,5,story,5,1,2,2,12,0,2,0,0
+onceballadlarge,2,5,original,7,0,0,1,11,0,0,0,0
+onceballadlarge,2,5,full,7,0,3,3,11,0,3,0,0
+onceballadlarge,2,5,selected,4,0,2,2,11,3,2,3,0
+onceballadlarge,2,5,silence,4,0,0,1,11,3,0,3,0
+onceballadlarge,2,5,story,7,0,2,2,11,0,2,0,0

@@ -39,6 +39,16 @@ onceballadlarge,2,scrambled,brief,abaac1556b5c00ce2162faa771f940a9997fc24bad4819
 onceballadlarge,2,scrambled,occupation,abaac1556b5c00ce2162faa771f940a9997fc24bad481948fdd6262b0364b2b7,41941,432,0,0,0,0
 onceballadlarge,2,scrambled,instrument,abaac1556b5c00ce2162faa771f940a9997fc24bad481948fdd6262b0364b2b7,41941,432,0,0,0,0
 onceballadlarge,2,scrambled,result,abaac1556b5c00ce2162faa771f940a9997fc24bad481948fdd6262b0364b2b7,41941,432,0,0,0,0
+barebriefbase,3,learned,idle,05d60c36e5fd334326bf31145cb810b31f675c202b1c94ed49b459a2917c4a5a,42009,40056,0,0,111,114
+barebriefbase,3,learned,brief,05d60c36e5fd334326bf31145cb810b31f675c202b1c94ed49b459a2917c4a5a,42009,0,432,0,0,0
+barebriefbase,3,learned,occupation,05d60c36e5fd334326bf31145cb810b31f675c202b1c94ed49b459a2917c4a5a,42009,0,0,432,0,0
+barebriefbase,3,learned,instrument,05d60c36e5fd334326bf31145cb810b31f675c202b1c94ed49b459a2917c4a5a,42009,5,0,0,425,2
+barebriefbase,3,learned,result,05d60c36e5fd334326bf31145cb810b31f675c202b1c94ed49b459a2917c4a5a,42009,4,0,0,1,427
+barebriefbase,3,scrambled,idle,165aaf21523df799abbc4a5f2f79f37cfac65ec9ba84467dc94fe72e0284c43e,42009,39834,409,0,29,9
+barebriefbase,3,scrambled,brief,165aaf21523df799abbc4a5f2f79f37cfac65ec9ba84467dc94fe72e0284c43e,42009,354,35,10,31,2
+barebriefbase,3,scrambled,occupation,165aaf21523df799abbc4a5f2f79f37cfac65ec9ba84467dc94fe72e0284c43e,42009,430,2,0,0,0
+barebriefbase,3,scrambled,instrument,165aaf21523df799abbc4a5f2f79f37cfac65ec9ba84467dc94fe72e0284c43e,42009,420,12,0,0,0
+barebriefbase,3,scrambled,result,165aaf21523df799abbc4a5f2f79f37cfac65ec9ba84467dc94fe72e0284c43e,42009,432,0,0,0,0
 onceballadlarge,3,learned,idle,8a0213ed588b054d83d1ff5aefc65c0ce4f6b7bbde70763112108f9a7b2a8686,42009,39975,0,0,148,158
 onceballadlarge,3,learned,brief,8a0213ed588b054d83d1ff5aefc65c0ce4f6b7bbde70763112108f9a7b2a8686,42009,0,432,0,0,0
 onceballadlarge,3,learned,occupation,8a0213ed588b054d83d1ff5aefc65c0ce4f6b7bbde70763112108f9a7b2a8686,42009,0,0,432,0,0

@@ -16,17 +16,27 @@ FORMS=("common","novel")
 
 def data(t,a,i):
     root=Path("v2beforeword"+a+str(i))
+    cross=Path("v2beforewordcross"+a+str(i))
+    if (report.DATA/cross/"replay.json").is_file():
+        assert not (report.DATA/root/"replay.json").exists()
+        root=cross
     if not (report.DATA/root/"replay.json").is_file():return
     exam=report.read(root/"exam.json")
     back=report.read(root/"replay.json")
     proof=exam["proof"]
     assert proof==back["proof"] and proof["actor"]==a and proof["seed"]==i
     assert proof["arms"]==list(ARMS) and len(proof["starts"])==12
-    key=dict(actor=a,seed=i)
+    matched=proof.get("matched",True)
+    assert matched==(root!=cross)
+    key=dict(actor=a,seed=i,matched=int(matched))
     rootfit=Path("v2cuebookr"+a+str(i))
     fit=report.read(rootfit/"training.json")
     assert proof["training"]==report.FILES[(rootfit/"training.json").as_posix()]
     assert proof["settings"]==fit["settings"]
+    settings=report.read(rootfit/"settings.json")
+    assert proof["settings"]==report.FILES[(rootfit/"settings.json").as_posix()]
+    assert (proof["reader"]==settings["reader"])==matched
+    if not matched:assert proof["trained_reader"]==settings["reader"]
     previous=Path("v2cuebook"+a+str(i))
     if a=="onceballadlarge":previous=previous/"cuebook"
     earlier=report.read(previous/"exam.json")["proof"]
@@ -97,7 +107,7 @@ def data(t,a,i):
              ambiguity=count("ambiguous"),site=sum(int(z["site"]>=0)for z in rows),
              overlap=sum(r["shared"]>0 for r in rows),seen=count("seen"),mismatch=count("mismatches"),
              prefix_diverged=sum(0<=z["first_disagreement"]<z["site"] for z in rows),
-             **score,gap=gap,gain2=gain,causal2=effect,occupation2=shift,passed=int(ok)))
+             **score,gap=gap,gain2=gain,causal2=effect,occupation2=shift,distribution=int(ok),passed=int(ok and matched)))
 
 
 def emit():

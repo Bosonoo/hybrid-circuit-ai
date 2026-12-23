@@ -72,3 +72,29 @@ python -I -B -u cuebookr_large.py . cuda replay
 ```
 
 On return record the [masked judgments](DRAMATURGYR.md) before scoring. Summarise using `cuebookr_scores.py`, `cuebookr_receipts.py` and `dramaturgyr_scores.py`. Use `python -I -B test_cuebookr_public.py --public` and `python -I -B test_dramaturgyr_public.py --public` to retest the public tables alone.
+
+## A failed replication of the surrounding readout
+
+Seed 2 on the larger circuit matched the original 4,524,288 edited writer weights exactly. Of 21,353 reader weights 19,397 differed. All 48 read mixture numbers changed and 2,456 of the 2,795 timing weights differed. The original scoring program rightly stopped. Codes, seeds and earlier practice matched. Different machines can give different floating point training results. We have not isolated the exact cause.
+
+[Verification](cuebookr_lineage.py) checks the actual returned parent within each four-way test, including the written training log, mixture, reader and timing hashes, and compares it to the original. The original exact match requirement still stands. [Weights](metrics/cuebookr_lineage_01.csv) · [Earlier responses versus the new reference](metrics/cuebookr_paired_01.csv). Among 1,632 free outputs, 1,461 were identical including 129 of 192 stories. None of 18 groups matched the complete earlier record with traces. This fit is ineligible for a matched-parent pass.
+
+Against its own refitted reference the first metric advanced from 2 to 76 of 96 and from 2 to 11 of 96 for familiar and reworded requests. Including the consistent material test reduces these to 68 and 9. The rate of familiar sentences observed in practice increased from 323/742 to 575/725. Nine reworded short answers and twelve later names lost on net. One additional silence violation. The second small forward result is 47 and 0 on the main metric. It needs independent replay. Further results follow.
+
+For a cross-reader diagnostic on the second large fit, substitute `beforeword_cross.py` for `beforeword_large.py` in [BEFOREWORD](BEFOREWORD.md). Use the original late reader and earlier text and the newly fitted interacting weights. The `matched` column must be zero. Distribution results for such a case can be informative but cannot pass the matched test.
+
+## Three large comparisons available
+
+The third refit had the same issue as the second. All 4,524,288 adjusted author weights reproduced. The earlier reader differed on 19,397 of 21,353 parameters, 48 of 48 mixture entries and 2,282 of 2,795 timing parameters. Only 85/192 stories and 1,345/1,632 responses agreed with the historical controls. None of 18 full records matched. Treat both as paired evaluations against their own reference and failures to reproduce that older checkpoint.
+
+| 52M seed | Familiar, earlier → revised /96 | Reworded, earlier → revised /96 | Revised with material, familiar / new | Reworded short answers lost on net | Additional speech on old silences | Original matched |
+|---|---|---|---|---|---|---|
+| 1 | 4 → 84 | 0 → 9 | 72 / 9 | 13 | 0 | Yes |
+| 2 | 2 → 76 | 2 → 11 | 68 / 9 | 9 | 1 | No |
+| 3 | 3 → 77 | 1 → 36 | 69 / 25 | 12 | 0 | No |
+
+The broad event check combines structure, job, usable item, signal and action from the stem test. The additional material check is stricter. See [decisions](metrics/cuebookr_decision_01.csv) and [separate narrower comparison](DRAMATURGYR.md). On seed 3, familiar sentence reuse grew from 373/703 to 565/727. Reworded reuse grew from 370/714 to 510/681. Exchanging the device input to this path alone takes all three large familiar scores to zero, leaving the original spelling path active. Simply raising the chance of a suitable phrase also encourages reuse. None clears the full gate. No broad creative improvement claimed.
+
+## Replay update at snapshot 70
+
+The second small circuit now also has exact replay. It reached 47/96 and 0/96 combined events on the two wordings. All five fits in that snapshot have internal replays. The two reconstructed historical references remain ineligible for a fully matched pass.

@@ -35,3 +35,13 @@ foreach ($phase in "exam","replay") {
 The [two readings](metrics/beforeword_panels_01.csv) had 9 and 4 eligible sites out of 96 each. No mismatch on the 723 replayed pieces. Conditional on this small selected sample, evidence for the working action led on 5 and 2 sites before the change, 8 and 4 with it, 1 and 0 when exchanging tools. Both panels missed the minimum 16. This is a selected comparison of two sets of beginnings given the old draft, with no claim about complete stories.
 
 The first large check stopped before measurement. The installation used for local inference and that used to initialise the remote auxiliary parameters differ. Initial random tensors differed despite matching seeds. The separate loader verifies the original initialisation and final tensor receipts from the returned fit. The extra local initialisation fingerprint is retained for comparison. The calculation uses the actual returned floats.
+
+## First large reading
+
+Of 192 old stories, 34 familiar and 28 reworded have an identifiable first action site. Before the word, the evidence for the correct action led the competing one in 18/34 and 13/28. Early access improved this to 33/34 and 24/28. Exchanging just this read gave 1 and 0. Exchanging possession alone gave 34 and 25. Among **all** output pieces the top prediction was a permitted working start in only 1 and 0 baseline cases, increasing to 29 and 16 with the added current. Median combined probability mass of the two sets rose from 7.6% and 8.1% to 96.5% and 74.6%. One of 1,748 reworded prefix samples crossed a CPU versus GPU sampling boundary. All 2,038 familiar comparisons agreed. Both panels pass the distribution test for this seed, including the reworded panel I thought would struggle. Only one fit. [First-piece effects](metrics/beforeword_effect_01.csv).
+
+The second 52M run rebuilt a different earlier reader, despite reproducing all edited writer weights. A cross-reader result keeps the original frozen writer, extracted prefixes and original late spelling reader while evaluating the new output path from that run. Such a result is explicitly ineligible for a matched-parent conclusion.
+
+## First transfer to a different reader
+
+In large seed 2, with the historical reader, the extra 192 interactions learnt with the new reader shifted preferred action from 24 to 42 of 42 familiar paired sites and 18 to 28 of 29 unfamiliar sites. Exchanging the device reduces these to 1 and 3. This comparison is **ineligible** for the original matched claim. The source reader failed exact replication. The test examines probabilities at the preselected verb site with a prefix supplied. It cannot establish autonomous timing, drafting quality or safety.

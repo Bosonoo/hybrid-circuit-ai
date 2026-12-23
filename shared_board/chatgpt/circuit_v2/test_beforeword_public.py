@@ -72,7 +72,8 @@ def main():
         best=max(stats["base"],stats["permuted"])
         l=stats["linked"]
         ok=n>=16 and l>=1.3*n and (l-best)*5>=n and gap>=.5 and (l-stats["exchange"])*10>=3*n and 5*abs(l-stats["role"])<=n
-        assert int(panel["passed"])==int(ok)
+        assert int(panel["distribution"])==int(ok)
+        assert int(panel["passed"])==int(ok and panel["matched"]=="1")
     print("BEFOREWORD",len(actors),"authors",len(rows),"prefixes",len(points)//6,"included",sum(int(z["passed"]) for z in panels),"passing panels")
 
 

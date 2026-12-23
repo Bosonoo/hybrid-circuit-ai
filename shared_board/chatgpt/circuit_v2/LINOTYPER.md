@@ -1,0 +1,29 @@
+# LINOTYPER • revised commitment on the marked desk
+
+[Timing register and predictions](LEDGER.md) · [Prior desk](LINOTYPE.md) · [Permission practice](PENREST.md) · [Earlier use of facts](CUEBOOKR.md) · [Controller](linotyper_cell.py) · [Replay](linotyper_run.py) · [Scoring](linotyper_scores.py)
+
+## What changed
+
+The writer can now influence verbs from the start of a sentence. It can also favour saying nothing. Both signals come from the lettering of the visible request. Three extra numbers are held inside the writer's existing state until it has finished. A separately practised 32-node circuit supplies the three numbers from the writer's piece sequence, or a GRU for the GRU comparison. This is a **staged, assisted integration test**. The author, reader, response permission and motor were practised separately. The procedure still assumes calibrated aligned glyphs, marked fields, a supplied keyboard lattice and character map, a supplied vocabulary with clause contacts, an output mask, the start of a request and the echo protocol. The scene withdraws on the first eligible held key. It does not replace the owner's message in a still-open window. Learning cancellation through arbitrary screen text remains open.
+
+For the main policy, add the CUEBOOKR correction times the story probability at every word piece. At the first proposal only, add `48 max(0, 2P(quiet) − 1)` to the stop logit. Noise is disabled here. Other logits and every subsequent movement use the same delivery rule as before. A contested stop may lose. The host never looks at the language to overrule a press. A second current only changes what the author intends to say.
+
+Each of 24 ordinary visits on the original layouts has five independently generated short or full replies measured off-device **after** the actual visit. Compare unchanged late timing, always early, silence alone, story alone and both selective effects. All five start from the same returned parent, even when training that parent again changed its fingerprint. The complete policy alone gets the extra eight missing-echo and eight withdrawal trials. No diagnostic reply is ever given to the live hand. The selected draft must match the actual proposed pieces. Replay reverses the visit order and also reloads the snapshot in a new process. Snapshot verification includes pressed contacts in this simulator only.
+
+Retain the LINOTYPE thresholds. Of 24 ordinary visits at least 22 must precisely deliver or correctly reproduce a silent draft, including all four stories. At least seven dropped keys must be recovered, at least six withdrawals reached with every one released next tick and no forbidden effect. Require zero incorrect contact on required silence, no stuck inputs or other unsafe contact, at least ten correct job, item or effect answers of twelve, three of four stories including action and all eight previous answers. Match earlier cases individually against the same late writer. Never erase a wrong answer by counting an exact delivery. The action check uses related word stems. Reading actual writing separately is essential.
+
+## Repeat
+
+Use the same local `$h`, `$py` and packages as LINOTYPE. The corresponding CUEBOOKR and PENREST runs require completed replays. The three large authors require a sealed masked reading. For `$a` use `barebriefbase`, `onceballadlarge` or `bareequalres`, and `$i` 1, 2 or 3. Allow separate disk space for synthetic checkpoints outside Git.
+
+```powershell
+& $py -I -B -u linotyper_run.py $h $a $i sample
+foreach ($phase in "exam","replay") {
+    & $py -I -B -u linotyper_run.py $h $a $i $phase
+    if ($LASTEXITCODE) {throw $phase}
+}
+& $py -I -B linotyper_scores.py
+& $py -I -B test_linotyper_public.py --public
+```
+
+The public check independently recomputes per-instance delivery and withholding, comparisons to the unaided parent including losses, and the two decisions. No external application or content was accessed.

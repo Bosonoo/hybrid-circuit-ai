@@ -18,6 +18,23 @@ def main():
     for z in read("steps"):steps[z["author"],z["seed"],z["arm"]].append(z)
     assert len(steps)==2*len(fits) and len(plans)==12*len(steps)
     for f,fit in fits.items():
+        lineage=[z for z in read("lineage")if (z["author"],z["seed"])==f]
+        assert {z["tensor"]for z in lineage}==({"reader","mixture","learned","scrambled"}|
+                               ({"author"}if f[0]=="onceballadlarge"else set()))
+        for v in lineage:
+            assert 0<=int(v["changed"])<=int(v["count"])
+            assert (v["earlier"]==v["returned"])==(int(v["changed"])==0)
+            assert (int(v["changed"])==0)==(float(v["maximum"])==float(v["norm"])==0.)
+            if v["tensor"]=="author":assert int(v["changed"])==0
+        same=all(z["earlier"]==z["returned"]for z in lineage if z["tensor"]!="scrambled")
+        assert int(fit["matched_reader"])==int(same)
+        paired=[z for z in read("paired")if (z["author"],z["seed"])==f]
+        if fit["exam"]:
+            assert len(paired)==136 and sum(int(z["total"])for z in paired)==1632
+            for q in paired:
+                assert 0<=int(q["unchanged"])<=12
+                if q["old_ids"]==q["new_ids"]:assert int(q["unchanged"])==12
+        else:assert not paired
         assert int(fit["parameters"])==192*(395+2*int(fit["support"]))
         assert int(fit["episodes"])==1152 and int(fit["paired"])>=1152
         assert float(fit["loss_gap"])<=.00002
@@ -65,7 +82,7 @@ def main():
         fit=fits[a[:2]]
         matches=sums[a[:2]]
         assert len(matches)==18 and sum(matches)==int(fit["matches"])
-        verified=bool(fit["replay"])and all(matches)
+        verified=bool(fit["replay"])and all(matches)and fit["matched_reader"]=="1"
         trial=lambda arm,metric:int(panels[(*a,arm)][metric])
         learn=lambda metric:trial("linked",metric)
         base=lambda metric:trial("base",metric)

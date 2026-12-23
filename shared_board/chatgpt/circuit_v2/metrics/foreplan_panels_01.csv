@@ -1,0 +1,13 @@
+actor,seed,reader_match,form,arm,structure,role,tool,signal,named_again,first,right,rival,rival_action,complete,open,words,lines,copied,spans,seen,after,same,ended,few,possible,known,same_as_original,masked
+barebriefbase,1,1,common,continuous,48,48,39,34,46,36,36,0,0,29,30,2923,375,266,2683,1985,0,48,48,0,36,36,48,0
+barebriefbase,1,1,common,carry,48,48,39,34,46,36,36,0,0,29,30,2923,375,266,2683,1985,0,48,48,0,36,36,48,0
+barebriefbase,1,1,common,brief,44,48,30,13,34,1,1,0,0,0,6,2725,370,19,2485,151,0,0,48,3,8,8,0,0
+barebriefbase,1,1,common,erase,47,47,25,19,31,1,1,0,0,1,7,2968,401,90,2728,683,48,0,48,0,6,6,0,0
+barebriefbase,1,1,common,exchange,47,48,29,34,45,0,0,6,3,0,22,3181,435,227,2941,1465,48,0,47,0,28,28,0,0
+barebriefbase,1,1,common,role,48,48,39,37,48,36,36,0,0,29,31,2948,388,280,2708,1976,48,0,48,0,36,36,0,0
+barebriefbase,1,1,novel,continuous,46,29,10,10,21,10,10,1,0,2,2,2571,311,157,2331,1144,0,48,48,1,10,10,48,0
+barebriefbase,1,1,novel,carry,46,29,10,10,21,10,10,1,0,2,2,2571,311,157,2331,1144,0,48,48,1,10,10,48,0
+barebriefbase,1,1,novel,brief,43,39,12,10,6,0,0,7,1,0,1,2576,343,38,2336,98,0,0,48,3,4,5,0,0
+barebriefbase,1,1,novel,erase,45,29,8,11,8,0,0,4,0,0,0,2646,359,72,2406,494,47,1,48,1,1,1,1,0
+barebriefbase,1,1,novel,exchange,47,29,2,7,18,0,0,7,6,0,0,2546,315,153,2306,1036,47,1,48,1,6,6,1,0
+barebriefbase,1,1,novel,role,47,29,8,7,17,6,6,0,0,0,0,2492,304,153,2252,1062,46,2,48,1,6,6,2,0

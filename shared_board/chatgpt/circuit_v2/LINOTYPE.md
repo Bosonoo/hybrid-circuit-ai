@@ -23,3 +23,24 @@ foreach ($phase in "sample","exam","replay") {
 ```
 
 The pass marks and predictions are in [the preregistration](LEDGER.md). This is an ongoing study.
+
+## Smoke and scoring
+
+The first small circuit in the sample reached submit after 197 ticks, including four confirmed glyphs, a held ordinary key at the save point and a released pointer before the field closed. The normal terminal screen has no active field so issue 2 after submit is expected. There is no credit for correctness or persistence from the sample. The question panels, contact failure tests and interrupted recoveries require full exam and replay receipts.
+
+```powershell
+& $py -I -B linotype_scores.py
+& $py -I -B test_linotype_public.py --public
+```
+
+In the summary, `quiet` counts requested silences that suffered a proposal to move or press. A motor pass includes these constraints and successful same-text delivery on at least 22 of the 24 normal trials including all four stories. A joint pass also checks the language. Tables retain the narrower action stem and component scores, contact and release information, failed closures and the separate direct answer for each request. Numerical digests permit checking equality without publishing replies.
+
+## Small seed 1
+
+The normal visits matched all 24 independently generated drafts including one actual silence. Of 1,226 characters typed in the normal trials, 1,137 came from the four stories of 280, 414, 176 and 267 characters. All eight dropped keys were retried, all eight withdrawals led to release in one tick with no later effect. The simulator records those eight revoked contacts as misses. The 40 visits took 65,088 simulated ticks. The first pass took 295.94 s including setup. The reverse check including resumed suffixes took 468.44 s including a wait for local headroom. Of 40 saved states 39 held an actual simulated button. All ten-step and complete suffix checks agreed. [Panels](metrics/linotype_panels_01.csv) · [Cases](metrics/linotype_visits_01.csv).
+
+The hand faithfully delivered a ten-character response to a request for silence, including a focus press and submission. This fails the motor and joint gates even with perfect draft transfer. The earlier questions lost one ordinary response too, giving 6/8 earlier tasks. All twelve facts were right but none of the four stories passed even the structure-and-facts combination. This writer needs better decisions before contact. The negative result is kept intact. No ordinary screen, unmarked keys or live app is covered.
+
+## First large replay • the motor screen passes
+
+The 52M seed 1 writer and hand reproduced all 24 ordinary drafts on the marked screen. This includes four stories, two intentional silences and all 1,406 intended characters. The other 16 tests yielded eight recoveries after a dropped key and eight releases with no subsequent effect. The run had 72,982 ticks, 2,913 proposed contacts across visits, 38 snapshots during contact and two quiet snapshots. All 40 replays matched. Eleven short answers out of twelve were correct. Just six of eight earlier responses and zero of four stories met the content test. Delivery passes in this one fit. The combined test fails. The controller still relies on calibrated vision, supplied keyboard geometry and echo logic. A disappeared work surface differs from reading a text cancellation on an active work surface.

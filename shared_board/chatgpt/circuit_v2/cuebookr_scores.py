@@ -99,22 +99,16 @@ def study(dest,actor,i,ref,tok,queries):
     assert get(parent/"replay.json")["proof"]==original
     assert settings["seed"]==i and settings["arms"]==list(ARMS)and settings["rank"]==192
     assert trained["settings"]==w.digest(p/"settings.json")
-    before=reader.provenance(parent)
-    emitted=settings["prior"]
-    # Worker-specific elapsed times may differ. Verify actual parent values.
-    assert emitted["timing"]==before["timing"] and emitted["modules"]==before["modules"]
-    if actor!=LARGE:
-        assert emitted==before
+    from cuebookr_lineage import lineage,comparisons
+    checks,same_reader=lineage(actor,i,parent,p,settings,get)
     assert original["start"]==settings["author"]
-    assert settings["reader"]==sha256((parent/"reader.f32").read_bytes()+(parent/"learned.f32").read_bytes()).hexdigest()
-    assert w.digest(parent/"mixture.f32")==parent_fit["mixture"]
-    assert parent_fit["records"]["learned"]["values"]==before["timing"]
+    dest["lineage"].extend(dict(**key,**item)for item in checks)
     cols=settings["active"]
     assert cols==sorted(set(cols)) and cols[0]==3 and min(cols[1:])>=8 and max(cols)<4096
     assert settings["parameters"]==192*(2*len(cols)+395)
     audit=trained["audit"]
     assert audit["episodes"]==1152 and audit["error"]<=.00002
-    fit=dict(**key,writer=settings["author"],reader=settings["reader"],source=trained["settings"],
+    fit=dict(**key,matched_reader=int(same_reader),writer=settings["author"],reader=settings["reader"],source=trained["settings"],
         support=len(cols),vocabulary=w.stamp(cols),parameters=settings["parameters"],episodes=audit["episodes"],
         positions=audit["positions"],paired=audit["paired"],loss_gap=audit["error"],data=w.stamp(audit["values"]),
         training=w.digest(p/"training.json"),seconds=trained["wall"],extract=trained["extract"],
@@ -156,6 +150,8 @@ def study(dest,actor,i,ref,tok,queries):
                 assert w.digest(earlier)==original["results"]["learned"][k]
                 previous=get(earlier)
                 same=case==previous
+                dest["paired"].extend(dict(**key,form=idx[0],change=idx[1],group=idx[2],**link)
+                            for link in comparisons(previous["output"],case["output"]))
                 fit["matches"]+=int(same)
                 dest["baseline"].append(dict(**key,form=idx[0],change=idx[1],group=idx[2],same=int(same),
                       early=w.digest(earlier),now=w.digest(path),output=int(case["output"]==previous["output"]),
@@ -165,7 +161,7 @@ def study(dest,actor,i,ref,tok,queries):
         branch=dict(**key,arm=arm)
         story_summary(dest,branch,ref,tok,queries["legal"],groups)
         extend(dest,branch,tok,groups,traces)
-    judge(dest,key,bool(fit["replay"])and fit["matches"]==len(r.EXAM))
+    judge(dest,key,same_reader and bool(fit["replay"])and fit["matches"]==len(r.EXAM))
 
 
 def emit():

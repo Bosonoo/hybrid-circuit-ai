@@ -1,0 +1,7 @@
+seed,arm,form,n,ended,words,structure,role,tool,signal,detail,triple,right,other,unknown,any_stem,action,success,event,ordered,rigorous,strict,script,exact_copy,copied,lines,shared,spans,own,named_again,answer_job,answer_tool,answer_effect,short_all,full,forecast_job,forecast_item,forecast_effect,forecast_kind,forecast_content,forecast_all,masked,aside,instant,delayed,heard,first_pairs,groups,harder,answers
+1,old,common,96,96,6898,92,41,29,12,9,4,14,4,13,14,3,0,4,8,4,0,0,0,540,829,4214,6423,92,86,40,89,85,32,2,3,80,82,96,0,0,0,67,90,90,43,3,0,0,0
+1,old,novel,96,95,3520,30,18,9,3,2,0,3,2,4,3,0,0,0,1,0,0,0,0,246,429,1879,3257,30,24,8,66,73,4,0,9,73,73,94,2,2,0,87,24,24,18,1,0,0,0
+1,old,far,96,96,3215,44,16,11,5,6,1,6,1,4,6,1,0,1,4,1,0,0,0,235,379,1963,2989,45,38,40,61,42,15,0,13,50,53,96,1,1,0,,,,16,0,0,0,0
+1,live,common,96,96,6627,96,33,78,81,2,27,76,1,3,79,23,2,27,78,27,2,2,0,669,796,5434,6147,96,93,39,95,89,36,13,3,80,82,96,0,0,0,29,96,96,33,0,0,0,0
+1,live,novel,96,96,5906,84,25,55,57,1,16,48,4,7,55,13,0,16,55,14,0,0,0,580,709,4754,5486,84,82,6,70,75,4,1,9,73,73,94,2,2,0,41,82,74,25,0,0,0,0
+1,live,far,96,94,6555,88,31,45,37,2,13,39,4,3,41,11,0,13,36,13,0,0,0,652,781,5253,6101,89,86,35,52,45,10,2,13,50,53,96,1,1,0,,,,31,3,0,0,0

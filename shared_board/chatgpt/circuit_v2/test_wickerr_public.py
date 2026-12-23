@@ -16,7 +16,7 @@ def load(k):
     for i,file in enumerate(files,1):
         assert file.name.endswith(f"_{i:02d}.csv")
         with file.open(encoding="utf8",newline="")as f:
-            rows=[{k:(int(v)if v.isdigit()and len(v)<10 else v)for k,v in x.items()}for x in csv.DictReader(f)]
+            rows=[{k:(int(v)if v.removeprefix('-').isdigit()and len(v)<10 else v)for k,v in x.items()}for x in csv.DictReader(f)]
         assert 0<len(rows)<=1900
         out+=rows
     return out

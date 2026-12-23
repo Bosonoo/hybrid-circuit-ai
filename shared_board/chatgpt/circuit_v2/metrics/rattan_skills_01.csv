@@ -1,0 +1,9 @@
+seed,arm,task,n,earlier,now,repairs,spoils,pass_old
+1,old,remember,24,24,24,0,0,1
+1,old,change,24,14,14,0,0,1
+1,old,talk,24,6,6,0,0,1
+1,old,stop,24,24,24,0,0,1
+1,live,remember,24,24,24,0,0,1
+1,live,change,24,14,10,0,4,0
+1,live,talk,24,6,6,1,1,1
+1,live,stop,24,24,24,0,0,1

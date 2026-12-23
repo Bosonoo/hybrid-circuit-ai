@@ -34,3 +34,7 @@ Each complete visit was a quiet one. No story visit met the requirements. The fi
 ## Further incomplete comparison
 
 Among the two other complete new panel pairs at this cutoff, the first persistent author finished 1/16 and 1/16 visits, delivering 34 and 32 of 40 requests. The second forecast author finished 0/16 and 0/16, delivering 31/40 on each. Its earlier reference completed 2/16 on the further panel and made all 40 deliveries there. A contact or a delivery does not certify the answer. Several other conditions remain open. [Per-panel evidence](metrics/lampdesk_decision_01.csv).
+
+## Twelve replayed panels
+
+The [current summary](metrics/lampdesk_decision_01.csv) covers 240 visits including the paired permission cases. No story visit passed. Further reference scores through all three seeds were 2 / 2 / 3 of 16 total, with all 40 positive deliveries in each. On further, seed 2 persistent delivered 35, with 16 correct short answers of 36, all four self-selected names and zero complete visits. All four names can be right while the story or safety part of the visit fails. The [next test](BOOKROOM.md) changes the writer without replacing the hand or the calibrated eye.

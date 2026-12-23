@@ -1,0 +1,13 @@
+seed,arm,form,mode,n,changed,before_verb,before_item,original,event,rigorous,donor,donor_new,donor_first,repaired,spoiled,role,receiver,transferred,name_kept,blocked
+1,live,common,sham,96,0,0,0,27,27,27,0,0,0,0,0,33,78,2,96,0
+1,live,common,transfer,96,96,77,80,27,0,0,25,25,25,0,27,38,3,84,5,0
+1,live,novel,sham,96,0,0,0,16,16,14,2,0,2,0,0,25,55,9,84,0
+1,live,novel,transfer,96,93,52,57,16,5,5,16,16,16,2,13,25,14,60,18,0
+1,live,far,sham,96,0,0,0,13,13,13,5,0,5,0,0,31,45,21,91,0
+1,live,far,transfer,96,80,40,41,13,5,5,16,16,16,3,11,30,19,46,44,0
+1,hold,common,sham,96,0,0,0,29,29,28,0,0,0,0,0,37,84,3,96,0
+1,hold,common,transfer,96,96,79,85,29,1,1,30,30,30,1,29,36,3,82,16,0
+1,hold,novel,sham,96,0,0,0,21,21,20,2,0,2,0,0,31,66,9,89,0
+1,hold,novel,transfer,96,93,64,66,21,2,2,22,22,21,1,20,34,10,60,23,0
+1,hold,far,sham,96,0,0,0,12,12,12,5,0,5,0,0,36,39,17,91,0
+1,hold,far,transfer,96,84,35,35,12,4,4,14,13,14,2,10,36,16,37,46,0

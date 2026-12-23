@@ -67,3 +67,17 @@ The first serial hold check failed in the examiner because it expected a hold af
 ## First full fitting, 23 December UTC
 
 All three extra connections use 268,032 trained coefficients in seed 1. The new interaction saw 55,774 response pieces over 3,968 turns per epoch and 633 possible practice output columns. The first to final epoch losses went from 0.24489 to 0.13513 for live, 0.24266 to 0.13528 for held and 0.25959 to 0.13628 for shuffled. The small endpoint difference between the three under teacher prefixes is a warning to test actual stories. No writing gain can be inferred from these losses. The other seeds, output comparisons and interventions are separate ongoing checks.
+
+## Initial complete writing replays
+
+One seed, 24 situations, four opposing assignments, three wording sets. [Panels](metrics/whetstone_panels_01.csv) report repeated samples with the same draws. Broad events need a correct factual story with a compatible action stem. The separate ordered check demands more specific wording and use before the expected signal. Neither test judges the writing as literature.
+
+| Read | Broad events common, novel, far /96 | Ordered and specific /96 | Job on common /96 | Tool on common /96 | Effect on common /96 | Common sentences found in practice |
+|---|---|---|---|---|---|---|
+| Original local | 4, 0, 1 | 4, 0, 1 | 41 | 29 | 12 | 540/829 |
+| Evolving | 27, 16, 13 | 27, 14, 13 | 33 | 78 | 81 | 669/796 |
+| Held | 29, 21, 12 | 28, 20, 12 | 37 | 84 | 78 | 660/817 |
+
+Here the columns for job, tool and effect refer to the story itself. On the separate familiar questions, the evolving path answered 39 / 95 / 89, and held answered 40 / 94 / 92. Holding the early interpretation did better than the evolving one on two story panels. No variant in this table got a whole group. On the 96 valid resumptions, original and evolving each got one, held got zero. Holding added one unwanted response after cancellation. Neither kept the earlier skills within the registered limit. A control with permuted evidence must still be examined. [The live desk comparison](BOOKROOM.md) keeps the evolving version for its safety comparison.
+
+A local GPU reading reached 85 degrees Celsius around the first RATTAN replay. The numerical replay completed. I stopped two waiting admissions before their next CUDA starts. Further local WHETSTONE and RATTAN exams use [paced_text.py](paced_text.py). The wrapper checks the temperature while waiting or between numerical steps and never supplies additional model steps or inputs. Its waits count in elapsed time. Use `python -I -B paced_text.py ROOT whetstone 1 mixed exam` then `replay`, substituting the appropriate experiment, seed and arm. No machine settings were altered.

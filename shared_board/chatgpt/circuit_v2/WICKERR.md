@@ -30,3 +30,18 @@ The [runner](wickerr_run.py) inherits the original restart, leakage and step che
 ## First run
 
 The first seed, subject to full public recount, produced 87/96 on common, 67/96 novel, 6/96 far, 33/96 gaps, 6/96 reversed, 88/96 qualifier and 48/96 negated. On the novel set the old link with varied practice alone managed 10, the fixed course with the new window 57 and the original 0. Far fell from 39 to 6. The corresponding common comparison lost three worlds versus practice alone and lost four previously correct pairs on an examiner swap. These are already enough misses to prevent promotion. The original expectation that changing practice would help more than the operator did not hold on the novel panel. The other seeds and full receipts are still in progress.
+
+## Complete comparisons, three seeds
+
+Each cell gives complete arrangements out of 96, seeds 1 / 2 / 3. Required all three attributes correct on each of four requests. The four rows vary one factor at a time within a common design.
+
+| Timing and course | Common | Novel | Far | Gaps | Reversed | Qualifier | Negated |
+|---|---|---|---|---|---|---|---|
+| Ordered, fixed | 89 / 90 / 92 | 0 / 4 / 5 | 39 / 34 / 47 | 38 / 39 / 47 | 3 / 8 / 7 | 40 / 48 / 48 | 59 / 60 / 67 |
+| Ordered, varied | 90 / 91 / 89 | 10 / 12 / 8 | 38 / 50 / 41 | 26 / 25 / 35 | 1 / 2 / 3 | 90 / 89 / 88 | 75 / 82 / 67 |
+| Window, fixed | 86 / 89 / 91 | 57 / 48 / 37 | 29 / 5 / 42 | 27 / 13 / 21 | 3 / 2 / 4 | 86 / 81 / 74 | 31 / 40 / 51 |
+| Window, varied | 87 / 92 / 88 | 67 / 51 / 64 | 6 / 6 / 11 | 33 / 35 / 35 | 6 / 7 / 3 | 88 / 79 / 80 | 48 / 37 / 33 |
+
+The predicted stronger effect of practice variation was wrong on novel. The window alone did more there. It lost on far and negation. The varied ordered course actually did better on the new qualifiers than the combination. No primary treatment qualifies. On familiar, its 39 / 44 / 41 profession pairs dropped to 38 / 42 / 40 successful donor pairs with the item. Four, four and three originally right pairs with the item were lost. Neither pooled treatment nor GRU earned a full four-arrangement group on any panel. Inspect the individual answers too because several GRUs underfit the practice. The two word totals across the same 16,384 practice posts were 637,724 / 637,108 / 636,936 for fixed and 650,008 / 649,580 / 649,152 for varied.
+
+[SALTER](SALTER.md) asks whether reading the question itself interferes with the association. That test cannot change these results.

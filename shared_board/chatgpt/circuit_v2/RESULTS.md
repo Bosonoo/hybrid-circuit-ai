@@ -1,5 +1,14 @@
 # Circuit V2 development results
 
+## What survives after the question? • 23 December UTC
+
+**A correct prediction can fail at two different steps.** [SALTER](SALTER.md) found that reading the question can change the circuit's way of looking up the answer. [WHETSTONE](WHETSTONE.md) found a separate problem getting the answer into a story.
+
+* In [WICKERR](WICKERR.md), giving the small circuit more varied phrasing and changing when it reads a word's neighbours raised **0 / 4 / 5 to 67 / 51 / 64** of 96 on one new wording set, while **39 / 34 / 47 fell to 6 / 6 / 11** on a further set. Each mark requires the right profession, available tool and effect on four questions.
+* On the latter cases, experimentally restoring just the pre-question inquiry gave **66 / 45 / 48**. Restoring only the stored associations gave **7 / 6 / 12**. This identifies a problem under intervention. There is no early access to a future question in ordinary use. [CAESURA](CAESURA.md) tests whether ordinary visible punctuation can help.
+* In the first 52M writer, connecting each word choice more directly to the internal prediction raised the mechanical event count from **4 / 0 / 1 to 27 / 16 / 13** across familiar, new and further wording, each out of 96. These triplets are three forms for **one seed**. Freezing the prediction at reply onset scored 29 / 21 / 12 and produced one more unwanted response after cancellation. Neither version completed every variant of a single group. The live version repeated 669 of 796 familiar sentences from practice. The shuffled control and other seeds remain open.
+* [RATTAN](RATTAN.md) gives the actual author access to the signed association. [READERSHIP](READERSHIP.md) specifies a masked reading to separate a better answer key score from better prose. [BOOKROOM](BOOKROOM.md) takes the two new variants to the same simulated keyboard. These studies are in progress. The other twelve [LAMPDESK](LAMPDESK.md) panels available here contain **zero** successful story visits. No checkpoint meets V2.5.
+
 ## Can the writer say what its circuits have picked out? • 23 December UTC
 
 **The writer still loses the plot on fresh requests.** All figures below are in seed order. The same worlds appear in more than one condition.

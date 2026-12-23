@@ -45,8 +45,14 @@ The complete controls give 35 / 16 / 13 events for pooled, 26 / 13 / 13 for shuf
 
 ### Second linked replay • 23 December 14:24 UTC
 
-The linked writer changed worker binding 28→81, tool 88→86, compatible signal 81→86 and broad events 22→70 out of 96 on common wording. Eight of 24 four-way groups succeeded. The familiar occupation follow-up rose 37→82. Event counts in the two other wordings were 6→21 and 12→13, with 1 and 0 complete groups. Of 852 common sentences, 745 match training under the masked test. A new cancellation mistake counts against the linked course. Waiting for the two control replays and the masked reading. No promotion.
+The linked writer changed worker binding 28→81, tool 88→86, compatible signal 81→86 and broad events 22→70 out of 96 on common wording. Eight of 24 four-way groups succeeded. The familiar occupation follow-up rose 37→82. Event counts in the two other wordings were 6→21 and 12→13, with 1 and 0 complete groups. Of 852 common sentences, 745 match a practice sentence after splitting at sentence punctuation and retaining lowercased words including names. A new cancellation mistake counts against the linked course. Waiting for the two control replays and the masked reading. No promotion.
 
 ### Second comparison • 23 December 16:10 UTC
 
 Pooled scored 29 / 7 / 11 of 96 complete events in the three wordings, shuffled 25 / 4 / 15. The larger result on familiar accounts did not carry through the smallest [masked test](READERSHIP.md), where pooled got 53/72 and linked 50/72. No positive interrupted completion in the linked fit, one new action after cancellation. The earlier skills requirement also failed.
+
+### Third linked writer and decision • 23 December UTC
+
+The final common comparison changed correct worker 25→81, tool 93→90, signal 92→89, broad events 23→71, exact group of four 0→7 and occupation follow-up 31→72. The three forms had 71 / 33 / 20 events versus 23 / 16 / 16 for the incoming author, 27 / 17 / 19 for pooled and 15 / 5 / 8 for shuffled. Denominators 96 per form. The third author did not finish a positive interrupted history, made three additional responses after cancellation and missed the retention test. It reused 688 of 851 common sentences. The lookup compares word sequences against the 3,584 synthetic practice stories and retains names. The separate [reading](READERSHIP.md) hides the model identity.
+
+All three fits improved on the immediate mechanical check for familiar requests. Only the third improved the furthest form by more than one story. No promotion. The third replay resolves the earlier pending comparison in [BOOKROOM](BOOKROOM.md). The same language capability still has to survive reading, selection and delivery on screen.

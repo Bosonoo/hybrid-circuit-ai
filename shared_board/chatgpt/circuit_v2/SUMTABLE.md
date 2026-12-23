@@ -31,3 +31,24 @@ In author one, before these lessons and then with recent, flexible or taught ref
 ## Nine available comparisons
 
 On seed two, original, recent, flexible and taught got 21 / 93 / 91 / 90 out of 162 inside and 5 / 10 / 9 / 9 of 54 outside. Recent and flexible each got one new order with a familiar answer right on all six questions. None got the original aside right from rest or after either report. The third taught author had 89/162 and 8/54, yet its original interruption example went from wrong at rest to right in 111/128 histories. The earlier spoken context can help a frequent reply even with poor transfer to a new way of making the same number. Three comparisons remain.
+
+## All twelve replays • 23 December UTC
+
+| Seed | Writer | Seen /162 | Held /54 | Six forms /7 | Familiar /30 | Other way /42 | 2+3 alone | After reports /128 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+|1|original|38|10|0|9|10|1|4|
+|1|recent|95|5|0|26|5|1|98|
+|1|flexible|93|5|0|26|5|1|98|
+|1|taught|95|6|0|26|6|1|99|
+|2|original|21|5|0|2|5|0|0|
+|2|recent|93|10|1|22|10|0|0|
+|2|flexible|91|9|1|22|9|0|0|
+|2|taught|90|9|0|22|9|0|0|
+|3|original|17|3|0|0|3|0|0|
+|3|recent|91|8|0|17|8|0|112|
+|3|flexible|90|9|0|17|9|0|105|
+|3|taught|89|8|0|18|8|0|111|
+
+Seen and held refer to the order of operands in these extra lessons. Six forms counts held orders with a familiar sum answered correctly in every wording. The two adjacent columns restrict attention to totals of four, five and six, comparing rehearsed orders against unseen ones. They have different numbers of trials. The last two columns concern a single repeated question in different preceding histories.
+
+No fit passed. On taught seed one, familiar orders making four, five or six received 26/30 correct replies. With different operands or order for those same totals it answered 6/42 correctly. On the second seed the original aside already failed without an interruption and was never recovered in any of the four conditions. On the third, all three refinements gained on the repeated “two plus three” after two reports, with 112, 105 and 111 correct replies on 128 visits. None of those three answered even one held order correctly on all six wordings. Saying one familiar total after an interruption is a poor test of general addition.

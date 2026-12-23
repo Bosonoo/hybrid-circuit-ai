@@ -54,3 +54,16 @@ All four branches reached an independently verified repeat on seed one. For the 
 | GRU comparison | 12 | 1 | 5 | 4 | 45 |
 
 Removing the persistent trace reduced the five events to one, exchanging it gave four. With the changed wording the same writers in table order opened 45 / 43 / 41 / 43 wanted stories but also 6 / 6 / 4 / 6 unwanted ones. With the new settings only the GRU completed a whole visit, one of 32. Immediate familiar stories passed the strict event screen 59 / 58 / 51 / 53 times, dropping to 13 / 15 / 6 / 16 on distant wording. Nothing passed the full study. The persistent writer had some useful information but failed to use it consistently, and this evidence does not distinguish it from the GRU.
+
+## All four branches on the second writer • 23 December
+
+Again 96 wanted, 32 cancellations and 128 intervening sums on the same underlying situations. Subtract any unwanted opening from total openings to count wanted starts. Replayed in a separate process. The same statuses and opportunities feed each arm.
+
+| Method | Correct immediate events of 96 | Wanted openings | Unwanted | Delayed events | Whole visits | Sum right |
+|---|---:|---:|---:|---:|---:|---:|
+| Current evidence plus forecast |70|30|1|4|0|4|
+| Persistent |65|27|0|4|0|1|
+| Current activity |57|8|0|1|0|3|
+| GRU comparison |65|37|0|2|0|6|
+
+The first column uses the strict immediate event grade. These are parallel screens. The immediate and delayed columns are not a matched estimate of the effect of waiting. Erasing the persistent trace left 2 delayed events, exchanging it left 3. Changed closing questions produced 69 / 67 / 68 / 63 wanted openings and 17 / 14 / 14 / 15 unwanted ones. With changed questions only 5 / 5 / 6 / 5 complete events appeared. Fresh histories gave 0 / 0 / 1 / 2. All four retained 23 / 21 / 3 / 24 of 24 for each of remembering, updating, ordinary replies and stopping. No complete visit under any of those three conditions. Retained facts alone cannot establish successful interruption. The second writer fails alongside the first.

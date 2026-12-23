@@ -37,3 +37,7 @@ On the first four rows the largest absolute signed difference gave 300 of 384, a
 ## Second seed • the same cost on passive requests
 
 On the four rows with an invented verb within three word positions of the cue the competing update achieved **84 / 86 / 84 / 84** out of 96 for a total of 338/384. The single first position achieved 88 / 0 / 0 / 0. A sum achieved 84 / 64 / 42 / 76. Keeping the strongest signed difference improved by 158 pairs over the best single position. It gave 2/96 beyond the tested span. Once more exchanging timings left zero correct on those first four rows. There were 20 fewer correct passive results and four fewer known pairs. The gate failed again. The ordinary GRU control still gave zero. Tables due in the next refresh.
+
+## Third seed and conclusion • 23 December
+
+The competing contact got 74, 78, 78 and 82 of 96 paired cases within three steps, 312/384. The corresponding sum gave 44, 4, 22 and 84. The competing score dropped to 6/96 on the longer out-of-window wording. The simple GRU still gave zero. Against the best fixed position the margins across the four in-window panels were 140, 158 and 154 additional pairs of 384 for seeds 1 through 3. All three lost too much on passive requests, with 10, 20 and 17 fewer successes respectively. The retention requirement rules out immediate use in the writer. The large-author experiment [CUSTODY](CUSTODY.md) separately tests a delayed adjustment within the earlier coordinate system.

@@ -15,3 +15,11 @@ seed,arm,language,transport,passed
 2,first,0,0,0
 2,last,0,0,0
 2,keyword,0,0,0
+3,relay,0,0,0
+3,repeat,0,0,0
+3,pooled,0,0,0
+3,gru,0,0,0
+3,prior,0,0,0
+3,first,0,0,0
+3,last,0,0,0
+3,keyword,0,0,0

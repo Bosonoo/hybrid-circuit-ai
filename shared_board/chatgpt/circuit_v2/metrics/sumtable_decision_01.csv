@@ -7,4 +7,7 @@ seed,arm,inside,outside,complete,unseen,before,later,lost,gained,ready
 2,recent,93,10,1,0,0,0,0,0,0
 2,flexible,91,9,1,0,0,0,0,0,0
 2,taught,90,9,0,0,0,0,0,0,0
+3,original,17,3,0,2,0,0,0,0,0
+3,recent,91,8,0,0,0,112,0,112,0
+3,flexible,90,9,0,0,0,105,0,105,0
 3,taught,89,8,0,0,0,111,0,111,0

@@ -3,3 +3,5 @@ seed,arm,strict,readable,fidelity,continuity,cause,ending,distinct,total,passed
 1,linked,1,-2,1,-1,-1,-4,-2,-7,0
 2,live,2,0,0,0,1,1,1,4,0
 2,linked,0,0,0,-1,-2,0,0,-3,0
+3,live,2,-1,1,-2,2,-3,-1,-4,0
+3,linked,2,-1,-1,-1,-1,2,0,0,0

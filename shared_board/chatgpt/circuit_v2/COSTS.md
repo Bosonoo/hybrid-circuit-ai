@@ -802,3 +802,19 @@ Across the three serial orders 4,161.260 seconds elapsed from the order records 
 ## PLOTLINE first preflight • 23 December 20:49 UTC
 
 No purchase in this check. All 47 earlier project workers confirmed closed. 141 items posted, USD 30.055. Conservative cumulative USD 75.279768 including earlier provisions. Leave USD 40 untouched under the USD 200 ceiling. Up to three serial seeds and at most four attempts including failures. Limit USD 2.50/order, USD 10 additional and USD 86 cumulative including provisions. A 4090 dry quote was USD 0.400/h plus USD 0.010667/h disk, 32 GB, and USD 0.00651042/GB inbound and outbound. USD 1.79663 forecast including transfer, teardown allowance and ≥25% buffer for a 9,000 s maximum. Use a new quote and account check for each live decision. Require the independent release process before ordering. No other project rental in parallel. Only the verified weights-only parent, reproducible numerical material from public or synthetic lessons and reviewed code are eligible.
+
+## PLOTLINE first order • 23 December 20:56 UTC
+
+Independent guardian confirmed before binding at 20:56:57 UTC. One 4090. Live rate USD 0.375/h plus 0.013889/h for 32 GB disk, 0.005/GB inbound and 0.00875/GB outbound. USD 1.723125375 provision, USD 77.002894 cumulative budget commitment including previously posted and contingency. Quote differs from the dry run. Cutoff at 23:26:50 UTC, earlier on failure or recovery. This is not a statement of the amount charged.
+
+## PLOTLINE first return • 23 December 21:15 UTC
+
+Recovered and verified 62,889,595 bytes. Worker removal confirmed 21:14:46 UTC after 1,076.263 seconds. Original exam, all three pre and fit stages and all four independent replays returned receipts. Linked / pooled / shuffled main fit commands 100.461 / 100.955 / 96.429 seconds, each continuing after a separate restart test. Total main fitting 297.845 seconds of the reservation. By 21:15:13 the account showed USD 0.107 on this order in three postings. All 48 V2 workers confirmed closed. Total USD 30.162 posted over 144 line items, USD 46.840894 remaining provisions for conservative cumulative USD 77.002894. Postings can settle later. No experiment credit before local recovery checks.
+
+## PLOTLINE second order • 23 December 21:32 UTC
+
+Verified the second training package locally after three updates on each arm, matched update two and three after restart, causal checks and malformed package rejection. The dry check found 48 closed orders, USD 30.162 posted and USD 46.840894 in remaining provisions. No open project worker. Bound one RTX 4090 at 21:32:41 UTC after independent cutoff armed at 21:32:31. USD 0.426667/h compute plus 0.008889/h for 32 GB disk and 0.00390625/GB each way. Provision USD 1.8806265, including contingency, USD 78.883521 conservative commitment. Hard cutoff 00:02:30 UTC on 24 December or earlier on failure or recovery. This is a budget provision. Keep the billed figure separate.
+
+## PLOTLINE second recovery • 23 December 21:56 UTC
+
+Returned 62,762,776 verified bytes, including four exam and replay receipts. One part on the initial upload was retried successfully. The three main fit commands after their restart tests took 74.382 / 74.221 / 75.537 seconds for linked, pooled and shuffled. They occupied 224.14 seconds of the 1,338.312-second reservation including setup, transport, tests and teardown. Removal confirmed 21:54:48 UTC. At 21:56:24 UTC all 49 project workers confirmed closed and this order posted USD 0.151 across three rows. Cumulative billing USD 30.313 in 147 rows plus USD 48.570520 held in provisions, conservative total USD 78.883520. Revisable on later postings. No extra fee for the local numerical checks.

@@ -40,3 +40,18 @@ Previous job and tool accuracy in the same order was 7 / 5 / 9 / 5 of 32. All fo
 The same four conditions are no inspection, empty, own and exchanged page. Before interruption the original scored 16/16 names throughout. After it the scores were 15 / 15 / 16 / 7. Its single repair also happened with an empty page. Nine answers followed the alternative name under exchange. The linked writer scored 13 / 13 / 14 / 15 then 13 / 13 / 14 / 11. On that second group one repair specifically required the matching page, and two correct answers with the right page switched to the alternative's name after exchange.
 
 There is a bigger problem on the same histories. The original was quiet on 5 / 4 / 3 / 3 of 16 and the linked version on 4 / 5 / 2 / 4. Job and tool responses were 6 / 6 / 6 / 5 versus 4 / 4 / 3 / 4 out of 32. Both fail. Showing a model its earlier words can change an answer. Supplying the page in this test makes no claim that either model decided to go back.
+
+## Third writer and full interrupted comparison • 23 December
+
+In the same order of none, empty page, own page and another character's page, the third original writer got 10 / 10 / 10 / 8 of 16 immediate names and 10 / 10 / 9 / 5 after the greeting. The third linked writer scored 5 / 5 / 6 / 6 immediately and 8 / 8 / 7 / 7 later. Twelve of the 16 rows had a recognised name and just 8 and 4 respectively had different names under exchange. Keep failed starts in the count. Earlier job and tool outcomes were 4 / 4 / 3 / 2 of 32 and 1 / 1 / 2 / 3. Silence passed 11 / 11 / 13 / 14 and 10 / 10 / 16 / 14 out of 16.
+
+| Writer and seed | None | Empty | Own | Other | Repairs | Spoils | Only own repaired |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Original 1 | 9 | 7 | 13 | 8 | 4 | 0 | 0 |
+| Original 2 | 15 | 15 | 16 | 7 | 1 | 0 | 0 |
+| Original 3 | 10 | 10 | 9 | 5 | 0 | 1 | 0 |
+| Linked 1 | 8 | 7 | 13 | 9 | 5 | 0 | 1 |
+| Linked 2 | 13 | 13 | 14 | 11 | 1 | 0 | 1 |
+| Linked 3 | 8 | 8 | 7 | 7 | 0 | 1 | 0 |
+
+For the linked writer, interrupted recall rose from 29 to 34/48 with the right page. Only two repairs required its own page over every alternative. The original went from 34 to 38/48 with zero such repairs. Neither meets the three per seed requirement. These are repeated worlds with two question forms. The owner question about purposeful reading is still open. This procedure supplied the opportunity and timing. The model could be influenced by the wrong page or extra processing. Do not adopt unconditional rereading.

@@ -29,3 +29,24 @@ Use one CPU thread in the same isolated environment as [WORDMARK](WORDMARK.md). 
 ## Second reader • 23 December UTC
 
 The relay reached 400 of 512 answers under familiar wording. It got all 64 each on first mention, first in time, second in time and present contents. It got 48 actual locations (16 of 32 moved and 32 of 32 stationary), 40 beliefs, 26 destinations for the red case and 30 hypothetical destinations. Four histories of 64 met all eight. **None** of the eight tested transport quartets passed. Total route changes were 16 of 32 following the donor. No reader or shortcut passed either full gate. This is one seed's familiar diagnostic only. Keep all reworded panels separately.
+
+## Last reader and joint check • 23 December UTC
+
+Across three seeds all four fitted methods failed to give even one complete eight-answer history on the four transfer panels. The sole full answers in this grid were four on familiar wording each for seed two relay and seed two repeat. None of the required transport quartets qualified. A model can approach common-case success on static scenes by simply expecting the earlier destination. The relay's familiar score on stationary contents was 32/32 on **each** seed. The matching moved contents gave 0, 16 and 12 of 32. That is the gap an event model has to close.
+
+| Seed | Method | Familiar | Plain account | New question | New account | Both |
+|---|---|---:|---:|---:|---:|---:|
+|1|relay|238|181|171|252|210|
+|1|repeat|292|170|199|120|151|
+|1|pooled|223|144|173|189|188|
+|1|gru|192|171|171|136|115|
+|2|relay|400|174|269|152|115|
+|2|repeat|395|283|322|149|109|
+|2|pooled|253|203|229|114|143|
+|2|gru|223|157|175|77|52|
+|3|relay|302|195|127|180|200|
+|3|repeat|155|137|136|116|154|
+|3|pooled|205|165|136|96|41|
+|3|gru|296|280|248|141|108|
+
+Individual answers out of 512 per column. The same 64 histories repeat across wordings and controls. The third relay on familiar wording got 48, 37, 33 and 44 for first mention, first event, second event and contents. Its 44 location answers, 35 beliefs, 32 red destinations and 29 hypothetical destinations did not produce a single complete history. The direction of change versus both recurrent controls depends on seed and question. This small language task does not transfer a physical object or test a complete desktop.

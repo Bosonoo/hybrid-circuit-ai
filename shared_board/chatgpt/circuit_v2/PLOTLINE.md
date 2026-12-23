@@ -43,3 +43,29 @@ Inside the sealed, isolated Linux GPU job run `python -I -B plotline_read.py . .
 ### First local fit check • 23 December UTC
 
 On seed one each of the three new arms trained for three steps in two streams. A second process restored step one, recomputed steps two and three, and checked the entire updated model, optimiser, state, output signatures and losses. First mean text loss was 4.37257 in all cases, last 4.17597 / 4.17598 / 4.17597 in linked / pooled / permuted order. The original reader clock checked 32 ticks at width 29,495. This verifies short training and restoration, with no score on writing a new story.
+
+### First returned study • 23 December UTC
+
+Seed one. All four independent runs reproduced the generated pieces and final states in their own replay. All 48 local restoration probes agreed, 12 per path. The key comparison remains to be repeated on seeds two and three.
+
+| Writer | Common actor and device /40 | With effect | Far actor and device /40 | With effect | Pairs on two held settings /8, common then far | Written /96 | Complete /96 | Remember, change, talk, stop /24 |
+|---|---|---|---|---|---|---|---|---|
+| Original | 3 | 0 | 2 | 0 | 2, 2 | 0 | 0 | 23, 21, 0, 0 |
+| Linked | 9 | 1 | 4 | 2 | 3, 0 | 0 | 0 | 24, 22, 4, 24 |
+| Pooled | 9 | 1 | 3 | 0 | 2, 1 | 0 | 0 | 24, 21, 3, 24 |
+| Shuffled | 7 | 0 | 3 | 1 | 1, 1 | 1 | 0 | 24, 21, 3, 24 |
+
+The extra training made the writers stop on request. The proposed relationship signal tied pooled on common pairs. My predicted familiar advantage over that control is absent. Across the 96 repeated assignments, only the shuffled fit cleared the mechanical writing criterion once. Even that attempt missed a follow-up. Recall of the item was very weak. The linked writer gave three correct answers in 40 common cases and two in 40 far ones. Compare the independent reading and the screen visit separately.
+
+### Second returned study • 23 December UTC
+
+Four arm replays verified. All 48 recovery comparisons on the local machine agreed again. Same repeated 96 setups as the first study.
+
+| Writer | Common actor and device /40 | With effect | Far actor and device /40 | With effect | Pairs on two held settings /8, common then far | Written /96 | Complete /96 | Remember, change, talk, stop /24 |
+|---|---:|---:|---:|---:|---|---:|---:|---|
+| Original | 5 | 0 | 0 | 0 | 1, 0 | 0 | 0 | 19, 19, 2, 0 |
+| Linked | 7 | 2 | 7 | 0 | 1, 1 | 0 | 0 | 23, 22, 5, 22 |
+| Pooled | 8 | 2 | 3 | 0 | 1, 1 | 0 | 0 | 23, 22, 5, 22 |
+| Shuffled | 9 | 4 | 3 | 0 | 1, 1 | 0 | 0 | 23, 22, 5, 22 |
+
+The linked version recovered 33 names on the 40 common settings against 14 for the parent but only four items. On the further form it got 24 names and four items. Both alternatives beat the linked version on common character and tool, and every variant missed all 96 writing checks. The 7/40 on the further form is interesting but the required effect went missing in every case. An isolated name score cannot substitute for the task. This second result also misses our goal.

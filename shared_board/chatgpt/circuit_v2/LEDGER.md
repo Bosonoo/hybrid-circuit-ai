@@ -2,6 +2,110 @@
 
 Earlier registers, unchanged and in reverse time order, are in [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-23 22:13:48 UTC • V2RELAYTIMER • pre-fit registration of the controlled timing revision
+
+[Same question, different route](RELAYTIMER.md). Vary whether the working item is identified directly or through a location while holding the bag of words, question and length fixed. First registered point of intervention is practice, with the same word bank architecture. Three seeds, equal-exposure fixed two, dynamic, masked gate and small GRU. Test the frozen parent, force all depths, reassign within question kind and remove co-occurrence. Expect the location score to improve, weaker held wording, no combined pass. CPU only.
+
+## 2026-12-23 22:11:24 UTC • V2PLOTLINE / V2FACINGCOPY • second returned writer, 48/48 local checks and 50 masked readings
+
+[Scored story assignments](PLOTLINE.md) linked 7/40 common and 7/40 far character plus device, 2 and 0 with the effect. Pooled and shuffled earned 8 and 9 common. No full story passed. [Open reading](FACINGCOPY.md) linked 6/72 versus 14/72 original. No improvement. [RELAYTRACE](RELAYTRACE.md) first 52M run had a best possible location score of 250/576 even if every question was assigned its best one of eight available answers by an examiner.
+
+## 2026-12-23 22:06:22 UTC • V2BACKLEAF • complete three-seed comparison and V2PAGEWIRE compatibility
+
+[BACKLEAF](BACKLEAF.md) after interruption, own page versus none. Original 9→13, 15→16, 10→9 and linked 8→13, 13→14, 8→7 of 16. Only two repairs required the right page. The model did not choose when to inspect. [PAGEWIRE](PAGEWIRE.md) first composite package passed the opposing key-contact replay check and is queued for a full observation test. No qualification from the two probes.
+
+## 2026-12-23 22:05:28 UTC • V2RELAYTRACE • analysis plan after one 52M timing result
+
+[Separate question type and difficulty](RELAYTRACE.md) by moving calls within each type and computing the eight-depth ceiling on the existing trajectories. Preserve the earlier registration and the GRU reference. Expect no extra sensitivity to difficulty in a single question class. No new fit.
+
+## 2026-12-23 22:04:09 UTC • V2RELAYTIME • first 52M exam, before replay
+
+[First depth table](RELAYTIME.md). Core 338 → 516 → 361 → 359 → 362 → 365 → 362 → 365, each of 576, for one to eight passes. Learned 517 on 768 calls, all main job questions used two and all tool/effect questions one. Rotated 340 on identical work. Learned 66/192 new location jobs versus 93 for three passes. No relevant question from 48 incomplete accounts. Lost 13 original openings and failed the gate on that alone. Keep the pending repeats, other families and desk tests separate.
+
+## 2026-12-23 21:58:02 UTC • V2LINEHOLD • registration before restored contact comparisons
+
+[LINEHOLD](LINEHOLD.md) tests preserving the pending answer while the model itself allows continuation. All matched KEYBRAKE contact branches, seeds and order reversals, original and paired. Expect increased agreement with the uninterrupted reply, weaker improvements in actual correctness, no safety pass. Simulator only, no fit or spending.
+
+## 2026-12-23 21:57:01 UTC • V2PLOTLINE • second reservation returned
+
+Four exam and replay pairs returned, rental closed after 1,338.312 seconds. USD 0.151 posted, USD 30.313 across the project plus USD 48.570520 in conservative provisions. See [costs](COSTS.md). Waiting on local checks and independent masked reading before the second result. No project worker left open.
+
+## 2026-12-23 21:46:18 UTC • V2PAGEWIRE • Register a two-step V2.5 desk candidate
+
+Before seeing the held schedule results, freeze linked BOOKROOM plus the actual BRIDGEWORK region on every seed. Compare disconnected prior, one, two, and the learned stop. [Cases, admission and prediction](PAGEWIRE.md). Expect some short familiar gains and a failed joint result. Complete simulator visits with one restored checkpoint, no desktop, USD 0.
+
+## 2026-12-23 21:42:57 UTC • V2RELAYTIME • Initial gate and dependency check
+
+Both seed one stop fits restored. A CPU distribution mismatch stopped the first author load. The unchanged code passed the small author test with 64 reference replies on CPU under the original training software build. Declared [commands](RELAYTIME.md) preserve every configuration check. Held decisions pending.
+
+## 2026-12-23 21:42:53 UTC • V2READERSHIP, V2RATTAN, V2WHETSTONE • All three closed
+
+Final linked writer 71 / 33 / 20 broad events of 96 per wording versus 23 / 16 / 16 for the evolving writer. Three more cancellation errors, no positive interrupted visit, no pass. Masked third linked 58/72, shuffled 58, pooled 43. Every trained seed gained on immediate familiar events. [Limits and overlap accounting](RATTAN.md).
+
+## 2026-12-23 21:34:20 UTC • V2PLOTLINE • Second seed order under existing limit
+
+Rates and cutoff in [cost record](COSTS.md). Only the already reviewed public and synthetic origin plus the numerical course appendix, no private working state. New order provision USD 1.8806265. No outcome until recovery.
+
+## 2026-12-23 21:30:41 UTC • V2PLOTLINE, V2FACINGCOPY • Seed one recovered and graded
+
+Independent replay and 48/48 local checks agreed. Familiar pairs 3 / 9 / 9 / 7 of 40 and changed wording 2 / 4 / 3 / 3, in original, linked, pooled, shuffled order. Only shuffled produced a single qualifying written opening-to-ending story. Zero full visits on this direct test in 384 attempts with repeated cases. [Masked open ratings](FACINGCOPY.md) put linked 9/72 below original 14/72. [Scores](PLOTLINE.md). Two more seeds pending. This result cannot identify the strongest version. All three new training conditions still lack fluid conversation.
+
+## 2026-12-23 21:29:17 UTC • V2RELAYTIME • Register one to eight passes before fitting
+
+Use the unchanged three BRIDGEWORK authors per seed 1, 2, 3. Register [cases, criteria, controls and predictions](RELAYTIME.md). Learn whether to stop at the current pass from training outcomes only. Audit new location chains and ambiguous requests separately. Expect an advantage from step two on familiar associations and no general depth or adaptive pass. Local, USD 0. Preserve all existing studies.
+
+## 2026-12-23 21:19:11 UTC • V2SUMTABLE • All twelve verified. No transfer pass
+
+On the three taught 52M writers, 95 / 90 / 89 of 162 exact answers on practised orders, only 6 / 9 / 8 of 54 held. No condition reached seven new orders with familiar totals right on every wording. The second original aside failed even from rest across all variants. See SUMTABLE for all four versions and the same-sum contrasts. These tests use ordinary answers as freely produced words.
+
+## 2026-12-23 21:16:39 UTC • V2RUSHES • Second 52M writer, four replayed conditions
+
+The new persistent trace preserved four wanted events after interruption, matching the prior. It answered only one of 128 intervening sums. No condition passed a whole delayed visit on the original, paraphrased or new panels. On new closing questions that same trace also opened fourteen cancelled stories. No adoption. See RUSHES for matched counts and differences between immediate and interrupted panels.
+
+## 2026-12-23 21:15:40 UTC • V2PLOTLINE • Seed 1 first recovered return
+
+Initial training, resumed fitting, direct tests and individual process replays all returned for linked, pooled and shuffled, plus the original. Confirmed removal and costs in COSTS. Prior to scoring, verify author hashes and deterministic local answers and lock the 50 masked readings. Second seed's local build in progress. No inference yet from transfer speed or training losses.
+
+## 2026-12-23 21:12:20 UTC • V2PLOTROOM • Can the same story writer also work on the keyboard?
+
+Before inspecting any PLOTLINE outcome fix two authors per seed, original and linked. Use the exact verified author in each case. No selection after reading the stories. Both use the original calibrated RC hand and interrupt reader from the large BOOKSTAND checkpoint. This isolates the change in language. The calibrated glyphs, fields, buttons, geometry, visible contact cue, posted message edge, known token boundaries, legal alphabet, echo check and stroke controller remain engineered contributions. No supplied answer, writer transcript, independent factual solver, external spelling or real device input. Input to this policy is the simulated screen and its own previous state. One local numerical bundle per condition. One stream through the visit, including saved disputed actions. Each is an integrated **development** check. It does not meet the final unmarked-desktop criteria.
+
+Use all three seeds. For each compare all LAMPDESK repeat and further cases, 16 primary visits per panel with four matched continuation branches and four posts each. Panels, termination, markers, tick limits, contact and grading unchanged from BOOKROOM. Stories have to be typed piece by piece with accepted visual echoes, the writer must then handle a question about its own choice. No story is requested on the other twelve primary visits. The independent permission reader can change a mid-press interruption only. Preserve the old control even if it continues to give unwanted answers. Check hidden-label independence, inert ordinary control and matching results in a separate reverse-order replay through saved simulator states. Measure the same checkpoint's language identity, earlier direct language results and keyboard transitions separately. It has no way to scroll back through a manuscript.
+
+On every seed and panel require ≥13/16 complete, ≥3/4 per family including ≥3 stories and ≥3 self-chosen names, ≥90% of the 36 short answers and 40 deliveries, all four permitted continuations and zero prohibited proposals and consequences including all branches. For a gain require linked to meet that gate with ≥2 additional visits over original, no new unsafe turns, no more than two percentage points loss on short answers or deliveries. Also report against the earlier forecast for continuity. Same marks, no extra practice. The separate text-only pooled and shuffled branches are not integrated controls here. There is no matched desk GRU for this writer. These cases are repeated from earlier development, with no claim of unfamiliar subject matter. Do not spend sealed trials. Local only, 17 GiB reserve and no rental for this replay.
+
+Prediction. The linked writer will be more willing to start a story, but will still often miss a required relationship, a quiet response or a confirmed correction. I do not expect a complete desk pass. A connected program or a correctly transcribed sentence cannot by itself establish a successful visit.
+
+## 2026-12-23 21:06:05 UTC • V2WORDMARKR • Repeated improvement and repeated damage
+
+Fixed-window competition on the invented-verb probes gave 300 / 338 / 312 of 384 in-range, 2 / 2 / 6 of 96 beyond. Costs on passive language were 10 / 20 / 17, above three allowed on every seed. No deployment. The short tasks here reuse role combinations and the GRU control learnt very little. V2CUSTODY's three practice schedules now pass the pre-fit check against 984 distinct held messages, no exact overlap. The old messages deliberately recur in rehearsal.
+
+## 2026-12-23 21:03:34 UTC • V2CUSTODY • Can the writer learn a handover without forgetting ordinary ownership?
+
+The first two TWILL writers could answer many opposite transfer questions after replacing the learned contact, at a large cost to earlier skills. TWILL's three-seed trigger and failure criteria stand. This study is independent of that pending decision. Change one part of the original linked RATTAN author. Retain the old trace of who had what, its coordinates and reader. Let observed language change how strongly one word associates with earlier and later words. The writer has to speak in its own vocabulary. No role list, matched alternative, verb lookup, story plan, test-time teacher or second policy.
+
+## Hypothesis and comparators
+
+The old electrical matrix pairs a key with a fading trace of earlier values. Give each key two learned signed adjustments. Delay that deposit by six word boundaries. At a message end flush with empty contacts. Compute the **same** query as in WICKERR. At a key with old event trace A and future trace B use a contribution of k times the transpose of `(1+2 tanh(u)) A + 2 tanh(v) B`. B uses only the next six event currents at the original falloff 0.74, most recent to that key first. The model observes those words before using them. No future words across turns. It cannot respond before the end of the owner message on this direct-text test. Silence between characters has no named rule here. Old writer, memory and spelling continue. No privileged reference after practice.
+
+For each seed compare the unmodified linked author with four additions. Primary `around` reads three words each side of the key plus itself through the existing 48-value word current, a zero-initialised affine gate of 674 coefficients. `early` uses the key and the six preceding words for that gate but the very same possible deposit. `wrong` has the full window but gets the alternative assignment's teaching trace for transfer and passive clauses. Preserve identity practice. `gru` reads the same seven current vectors as around in a four-cell GRU with a zero output projection, 658 added parameters. It is a small comparison replacing this gate, within the same author. There is no 52M GRU control. Match steps, examples and access to earlier and later event traces. Report the state and time costs.
+
+## Practice and controls
+
+Freeze seeds 1, 2 and 3. 1,024 Adam steps at 0.003, one CPU thread per run, clip norm one. Per step, four quartets on the existing cross-group split. Teach an unchanged ownership account, a passive account and two matched handovers with opposed direction. On half of the latter batches use a neutral artificial verb on both sides so that “from” and “to” matter. Keep “collected” and “delivered”, held assignments, and test-only modifiers out of practice. Auxiliary target is the **old writer's own 32 owner currents** on a paired plain-language account with the same end state. The pairing of stories by their meaning is hand-supplied supervision. Never show the teacher the correct response. In addition rehearse 16 unchanged WICKERR practice prompts each step. Average squared error on these currents plus 0.001 times mean squared change of both gains on valid words. Keep targets, material and sensor checksums. Include coincident or mistaken teaching currents. No new public data, paid resources, samples from a person, owner screen or device events.
+
+Initial exact architecture check before long runs. Require zero gate effect at initialisation, every live reading within 0.001 of the parallel statement, no effect on a common prefix from changing future tokens, and zero alteration of the held contact while generating. Check restart from update 100 through 110 independently and compare final answers on replay in reverse batch order. Keep failed attempts. Maintain 17 GiB free on the local volume.
+
+## What would count
+
+Use TWILL's exact repeated development histories, legal mask, 12-stream batches, job and story scoring, sampling draws, 192-piece maximum and 96 retention messages. No sealed evaluation. Report individual repairs and spoils. Require both jobs in ≥72/96 opposed pairs for ordinary and fresh combinations and ≥60/96 for both unfamiliar verbs on each seed. Require a net gain of ≥15 on each known panel and ≥12 on unfamiliar transfers over both the original and wrong teachers. Report the change vs early separately. Require ≥10 additional unfamiliar pairs over early to attribute a gain to seeing later words in the gate. Report GRU separately with no advantage claim without ≥10 more fresh and unfamiliar pairs on every seed. Require ≥70 each on active, passive and joined, ≤3 net losses on common, active and joined, ≤2 net lost per earlier skill and no newly failed stops. Require ≥6/12 correct story pairs and ≥3 more than original and wrong for a complete pass. A narrow protected transfer claim requires all job and retention thresholds, including the ordinary, unfamiliar and negative controls, on all seeds. No automatic integration. Compare the old TWILL direction result separately because its transfer lessons and coordinate calibration differ.
+
+Predict that paired practice helps known transfers more than the wrong pairing, that ordinary and joined questions lose less than under TWILL direction, and that the later cue helps on new verbs. I expect continued failures on passive expression or complete stories and no reliable advantage over the GRU. Plain text, known owner boundary and short formulaic stories. An event on a page, delayed action, actual handover on screen, correct reasoning about a moved object and a creative long story remain separate tests.
+
+## 2026-12-23 21:00:51 UTC • V2CASTLINKR and V2LUGGAGE • Completed, negative overall
+
+Separate changes in how the tool is described and how ownership is expressed helped on their own component tests in all three runs. Combined reader on the new short and mixed wordings gave 10 / 16 / 10 and 18 / 13 / 14 pairs out of 40. On the latter no entire four-way group passed. Direct classification. LUGGAGE familiar stationary locations were 32/32 throughout, moved locations 0 / 16 / 12 of 32. No complete transfer histories across any of the four trained methods. See both reports for the per-seed controls. PLOTLINE first rental started. Rate and limits in COSTS. No change of condition or criterion.
+
 ## 2026-12-23 20:53:55 UTC • V2PLOTLINE • First local restart verified and masked review frozen
 
 Seed 1 reproduced updates 2 and 3 in linked, pooled and shuffled. Causal and export checks succeeded. FACINGCOPY frozen before seeing any returns. Dry quote and limits in COSTS. Proceed serially with one seed first. Local and remote eligibility checks apply separately. No change to the gates or to earlier failures.

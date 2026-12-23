@@ -1,0 +1,11 @@
+seed,track,arm,readable,fidelity,continuity,cause,ending,distinct,contradiction,loop,cut,total
+1,scenes,original,4,0,2,0,0,0,1,0,0,6
+1,scenes,focus,2,4,0,1,0,0,0,4,0,7
+1,scenes,linked,1,3,1,1,1,2,2,2,0,9
+1,scenes,pooled,1,2,0,0,0,0,1,3,0,3
+1,scenes,shuffled,2,3,1,1,0,1,0,3,0,8
+1,open,original,5,4,2,1,1,1,1,2,2,14
+1,open,focus,2,4,1,0,0,0,0,1,0,7
+1,open,linked,2,4,1,0,1,1,1,4,0,9
+1,open,pooled,1,2,0,0,0,0,1,3,0,3
+1,open,shuffled,4,3,0,1,0,0,1,1,0,8

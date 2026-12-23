@@ -1,0 +1,4 @@
+seed,minimum,groups,pool,gru,reverse,novel,donor,loss,prior_pass,recent,groups_new,margin,extra,old_loss,spaces,cue,also_spaces,also_cue,component_space,component_function,passed
+1,6,0,6,6,12,2,23,15,0,10,0,4,0,2,24,10,21,12,1,1,0
+2,9,0,7,9,11,0,12,10,0,13,0,8,2,-23,27,12,21,4,1,1,0
+3,7,0,-4,6,15,0,14,7,0,10,0,-2,0,3,18,8,16,8,1,1,0

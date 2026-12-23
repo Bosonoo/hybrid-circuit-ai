@@ -39,3 +39,18 @@ In the same six assignments the second set of fits scored as follows. The last c
 | Shuffled links | 11 | 7 | 4 | 6 | 11 | 4 | 43 | 5 | 0 | 0 |
 
 Evolving won as few as two comparisons and linked won none against its strongest control. Neither cleared this seed. In the first three samples a warning sometimes came from the wrong rescuer, a broken mirror did its job anyway and unrelated children appeared in place of the ones in danger. A few of the clearest stories hinged on the same dog or lost shoe. The request-specific facts and the quality of the narrative need separate measurement.
+
+### Third locked reading • 23 December UTC
+
+All 36 ratings locked before the identities were revealed. Same small scenarios as the first two fits. No cut drafts.
+
+| Method | Readable | Fidelity | Continuity | Cause | Ending | Distinctive | Sum of 72 | Contradictions | Loops |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Original | 8 | 5 | 4 | 4 | 9 | 5 | 35 | 6 | 1 |
+| Evolving | 11 | 6 | 8 | 10 | 8 | 7 | 50 | 5 | 0 |
+| Mixed training | 12 | 5 | 10 | 8 | 11 | 8 | 54 | 5 | 0 |
+| Linked | 11 | 8 | 9 | 10 | 11 | 9 | 58 | 3 | 0 |
+| Pooled | 8 | 9 | 6 | 7 | 8 | 5 | 43 | 2 | 3 |
+| Shuffled links | 12 | 7 | 10 | 11 | 9 | 9 | 58 | 5 | 0 |
+
+Linked and shuffled tied on total. Each primary condition had only two strict wins over both controls. In the last assignment all six drafts chose the miner although the gardener alone had the working device. Most of those drafts were readable. Some of the strongest endings used the same handful of familiar patterns. The mechanical gains on known situations did not establish a separate improvement in writing quality on all seeds.

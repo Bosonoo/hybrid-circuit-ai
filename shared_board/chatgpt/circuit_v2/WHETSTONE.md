@@ -89,3 +89,7 @@ Seed 1, same 96 tasks per wording panel. With permuted evidence the broad check 
 ## Second complete set
 
 For original, live, held, permuted in that order, broad events on the repeated requests were 5, 22, 27, 12 of 96. First rewording 0, 6, 8, 3. Further rewording 1, 12, 12, 5. No set of four assignments was completely right. Live got the tool on 88/96 familiar stories, the occupation on 28. Held got the tool on 92 and the occupation on 28. Both added two responses after cancellation and got zero complete active interruptions. No pass. A more stable proposed event can still be attached to the wrong person.
+
+## Third complete set • 23 December UTC
+
+Each panel has 96 generated attempts per condition. In original / live / held / shuffled order the broad totals were 4 / 23 / 26 / 8 on common, 1 / 16 / 15 / 1 on novel, 2 / 16 / 17 / 6 on far. The stricter result agrees with those totals. Common live got 93 tools and 25 workers. Held got 91 and 29. No entire group of four in any condition. Each of the two main courses added an answer after cancellation, neither completed a positive interruption, neither passed. Across the three seeds, letting this forecast evolve did not earn a consistent advantage over keeping it unchanged.

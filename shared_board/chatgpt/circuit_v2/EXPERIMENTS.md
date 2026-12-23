@@ -1,6 +1,6 @@
 # Experiment index
 
-1759 ledger entries mention 844 distinct identifiers. Identifiers include revisions, aliases, historical controls and referenced runs. A mention or a registration establishes no pass. The linked entries give the date, method, pass line, assumptions, controls, predictions or reported outcome. A result can appear in a later entry under a different heading.
+1773 ledger entries mention 848 distinct identifiers. Identifiers include revisions, aliases, historical controls and referenced runs. A mention or a registration establishes no pass. The linked entries give the date, method, pass line, assumptions, controls, predictions or reported outcome. A result can appear in a later entry under a different heading.
 
 [All entries in order within each ledger](metrics/research_entries.csv) includes entries without a V2 identifier. [Publication scope](PUBLICATION.md) explains the evidence and the private exclusions. [File inventory](PUBLIC_FILES.csv) lists all programs, tests, settings, reports and the numbered score file lists by their Git object ID. Open the numbered lists under metrics for the individual score tables.
 
@@ -19,7 +19,7 @@ Line links open the source view. Body references include other studies that disc
 | V2AGAIN | [21·1027](LEDGER_21.md?plain=1#L1027) [21·1041](LEDGER_21.md?plain=1#L1041) |  | [AGAIN](AGAIN.md) |
 | V2AGE | [18·1477](LEDGER_18.md?plain=1#L1477) | [18·1463](LEDGER_18.md?plain=1#L1463) |  |
 | V2AGREEMENT | [18·727](LEDGER_18.md?plain=1#L727) |  |  |
-| V2AIRLOCK | [now·1226](LEDGER.md?plain=1#L1226) [now·1332](LEDGER.md?plain=1#L1332) |  |  |
+| V2AIRLOCK | [now·1318](LEDGER.md?plain=1#L1318) [now·1424](LEDGER.md?plain=1#L1424) |  |  |
 | V2ALIAS | [18·1607](LEDGER_18.md?plain=1#L1607) [18·1619](LEDGER_18.md?plain=1#L1619) [18·1623](LEDGER_18.md?plain=1#L1623) [18·1639](LEDGER_18.md?plain=1#L1639) | [18·1601](LEDGER_18.md?plain=1#L1601) [18·1611](LEDGER_18.md?plain=1#L1611) |  |
 | V2ALIASR | [18·1601](LEDGER_18.md?plain=1#L1601) |  |  |
 | V2ALIASSTRESS |  | [18·1611](LEDGER_18.md?plain=1#L1611) |  |
@@ -45,7 +45,7 @@ Line links open the source view. Body references include other studies that disc
 | V2BA | [17·647](LEDGER_17.md?plain=1#L647) |  |  |
 | V2BACKCHECK | [22·663](LEDGER_22.md?plain=1#L663) [22·745](LEDGER_22.md?plain=1#L745) [22·753](LEDGER_22.md?plain=1#L753) |  | [BACKCHECK](BACKCHECK.md) |
 | V2BACKDROP | [22·1389](LEDGER_22.md?plain=1#L1389) [22·1543](LEDGER_22.md?plain=1#L1543) [22·1547](LEDGER_22.md?plain=1#L1547) |  | [BACKDROP](BACKDROP.md) |
-| V2BACKLEAF | [now·77](LEDGER.md?plain=1#L77) [now·139](LEDGER.md?plain=1#L139) [now·183](LEDGER.md?plain=1#L183) |  | [BACKLEAF](BACKLEAF.md) |
+| V2BACKLEAF | [now·75](LEDGER.md?plain=1#L75) [now·169](LEDGER.md?plain=1#L169) [now·231](LEDGER.md?plain=1#L231) [now·275](LEDGER.md?plain=1#L275) |  | [BACKLEAF](BACKLEAF.md) |
 | V2BACKOFF | [18·781](LEDGER_18.md?plain=1#L781) [18·807](LEDGER_18.md?plain=1#L807) [18·811](LEDGER_18.md?plain=1#L811) |  |  |
 | V2BACKPAGE | [19·714](LEDGER_19.md?plain=1#L714) [19·792](LEDGER_19.md?plain=1#L792) |  |  |
 | V2BACKWASH | [21·1111](LEDGER_21.md?plain=1#L1111) | [21·1033](LEDGER_21.md?plain=1#L1033) | [BACKWASH](BACKWASH.md) |
@@ -65,7 +65,7 @@ Line links open the source view. Body references include other studies that disc
 | V2BEARINGS | [21·499](LEDGER_21.md?plain=1#L499) [21·507](LEDGER_21.md?plain=1#L507) |  | [BEARINGS](BEARINGS.md) |
 | V2BEAT |  | [18·359](LEDGER_18.md?plain=1#L359) | [BEAT](BEAT.md) |
 | V2BEATR |  | [18·319](LEDGER_18.md?plain=1#L319) |  |
-| V2BEFOREWORD | [now·898](LEDGER.md?plain=1#L898) [now·920](LEDGER.md?plain=1#L920) [now·954](LEDGER.md?plain=1#L954) |  | [BEFOREWORD](BEFOREWORD.md) |
+| V2BEFOREWORD | [now·990](LEDGER.md?plain=1#L990) [now·1012](LEDGER.md?plain=1#L1012) [now·1046](LEDGER.md?plain=1#L1046) |  | [BEFOREWORD](BEFOREWORD.md) |
 | V2BELL | [19·700](LEDGER_19.md?plain=1#L700) [19·1680](LEDGER_19.md?plain=1#L1680) [19·1704](LEDGER_19.md?plain=1#L1704) [19·1718](LEDGER_19.md?plain=1#L1718) |  | [BELL](BELL.md) |
 | V2BIFOCAL | [19·714](LEDGER_19.md?plain=1#L714) [19·932](LEDGER_19.md?plain=1#L932) [19·978](LEDGER_19.md?plain=1#L978) [19·1022](LEDGER_19.md?plain=1#L1022) |  |  |
 | V2BIND | [19·608](LEDGER_19.md?plain=1#L608) [19·826](LEDGER_19.md?plain=1#L826) [19·830](LEDGER_19.md?plain=1#L830) |  |  |
@@ -83,9 +83,9 @@ Line links open the source view. Body references include other studies that disc
 | V2BOOKPLATER | [20·655](LEDGER_20.md?plain=1#L655) [20·999](LEDGER_20.md?plain=1#L999) [20·1003](LEDGER_20.md?plain=1#L1003) | [20·965](LEDGER_20.md?plain=1#L965) [20·993](LEDGER_20.md?plain=1#L993) |  |
 | V2BOOKRACK | [22·1739](LEDGER_22.md?plain=1#L1739) [22·1759](LEDGER_22.md?plain=1#L1759) [22·1762](LEDGER_22.md?plain=1#L1762) [22·1770](LEDGER_22.md?plain=1#L1770) |  | [BOOKRACK](BOOKRACK.md) |
 | V2BOOKRACKR | [22·1664](LEDGER_22.md?plain=1#L1664) [22·1690](LEDGER_22.md?plain=1#L1690) [22·1751](LEDGER_22.md?plain=1#L1751) [22·1754](LEDGER_22.md?plain=1#L1754) |  | [BOOKRACKR](BOOKRACKR.md) |
-| V2BOOKROOM | [now·85](LEDGER.md?plain=1#L85) [now·223](LEDGER.md?plain=1#L223) [now·264](LEDGER.md?plain=1#L264) [now·328](LEDGER.md?plain=1#L328) [now·360](LEDGER.md?plain=1#L360) |  | [BOOKROOM](BOOKROOM.md) |
+| V2BOOKROOM | [now·177](LEDGER.md?plain=1#L177) [now·315](LEDGER.md?plain=1#L315) [now·356](LEDGER.md?plain=1#L356) [now·420](LEDGER.md?plain=1#L420) [now·452](LEDGER.md?plain=1#L452) |  | [BOOKROOM](BOOKROOM.md) |
 | V2BOOKS | [19·1193](LEDGER_19.md?plain=1#L1193) [19·1203](LEDGER_19.md?plain=1#L1203) | [19·1034](LEDGER_19.md?plain=1#L1034) [19·1176](LEDGER_19.md?plain=1#L1176) [19·1188](LEDGER_19.md?plain=1#L1188) | [BOOKS](BOOKS.md) |
-| V2BOOKSTAND | [now·89](LEDGER.md?plain=1#L89) [now·658](LEDGER.md?plain=1#L658) [now·730](LEDGER.md?plain=1#L730) [now·756](LEDGER.md?plain=1#L756) [now·770](LEDGER.md?plain=1#L770) |  | [BOOKSTAND](BOOKSTAND.md) |
+| V2BOOKSTAND | [now·181](LEDGER.md?plain=1#L181) [now·750](LEDGER.md?plain=1#L750) [now·822](LEDGER.md?plain=1#L822) [now·848](LEDGER.md?plain=1#L848) [now·862](LEDGER.md?plain=1#L862) |  | [BOOKSTAND](BOOKSTAND.md) |
 | V2BORDER |  | [17·329](LEDGER_17.md?plain=1#L329) | [RESULTS](RESULTS.md) |
 | V2BORDER2 |  | [17·359](LEDGER_17.md?plain=1#L359) |  |
 | V2BOUNDARY | [17·329](LEDGER_17.md?plain=1#L329) [17·349](LEDGER_17.md?plain=1#L349) [17·355](LEDGER_17.md?plain=1#L355) | [17·341](LEDGER_17.md?plain=1#L341) |  |
@@ -96,10 +96,10 @@ Line links open the source view. Body references include other studies that disc
 | V2BREAK | [18·507](LEDGER_18.md?plain=1#L507) [18·515](LEDGER_18.md?plain=1#L515) [19·950](LEDGER_19.md?plain=1#L950) [19·1016](LEDGER_19.md?plain=1#L1016) | [18·521](LEDGER_18.md?plain=1#L521) |  |
 | V2BREAKOVER | [22·299](LEDGER_22.md?plain=1#L299) [22·313](LEDGER_22.md?plain=1#L313) [22·371](LEDGER_22.md?plain=1#L371) |  | [BREAKOVER](BREAKOVER.md) |
 | V2BREATH | [19·562](LEDGER_19.md?plain=1#L562) |  |  |
-| V2BRIDGEWORK | [now·942](LEDGER.md?plain=1#L942) [now·1042](LEDGER.md?plain=1#L1042) [now·1112](LEDGER.md?plain=1#L1112) |  | [BRIDGEWORK](BRIDGEWORK.md) |
+| V2BRIDGEWORK | [now·1034](LEDGER.md?plain=1#L1034) [now·1134](LEDGER.md?plain=1#L1134) [now·1204](LEDGER.md?plain=1#L1204) |  | [BRIDGEWORK](BRIDGEWORK.md) |
 | V2BRIEF | [17·205](LEDGER_17.md?plain=1#L205) [17·211](LEDGER_17.md?plain=1#L211) [19·1128](LEDGER_19.md?plain=1#L1128) | [19·1158](LEDGER_19.md?plain=1#L1158) | [FOLLOWUP](FOLLOWUP.md) |
 | V2BRIEFR | [17·191](LEDGER_17.md?plain=1#L191) [17·205](LEDGER_17.md?plain=1#L205) | [17·169](LEDGER_17.md?plain=1#L169) [17·197](LEDGER_17.md?plain=1#L197) | [FOLLOWUP](FOLLOWUP.md) |
-| V2BROADSHEET | [now·21](LEDGER.md?plain=1#L21) [now·610](LEDGER.md?plain=1#L610) [now·658](LEDGER.md?plain=1#L658) [now·696](LEDGER.md?plain=1#L696) [now·742](LEDGER.md?plain=1#L742) [now·748](LEDGER.md?plain=1#L748) |  | [BROADSHEET](BROADSHEET.md) |
+| V2BROADSHEET | [now·113](LEDGER.md?plain=1#L113) [now·702](LEDGER.md?plain=1#L702) [now·750](LEDGER.md?plain=1#L750) [now·788](LEDGER.md?plain=1#L788) [now·834](LEDGER.md?plain=1#L834) [now·840](LEDGER.md?plain=1#L840) |  | [BROADSHEET](BROADSHEET.md) |
 | V2BT | [17·625](LEDGER_17.md?plain=1#L625) |  |  |
 | V2BV | [17·591](LEDGER_17.md?plain=1#L591) [17·609](LEDGER_17.md?plain=1#L609) [17·647](LEDGER_17.md?plain=1#L647) | [17·579](LEDGER_17.md?plain=1#L579) [17·585](LEDGER_17.md?plain=1#L585) |  |
 | V2BW | [17·647](LEDGER_17.md?plain=1#L647) [17·655](LEDGER_17.md?plain=1#L655) [17·661](LEDGER_17.md?plain=1#L661) [17·681](LEDGER_17.md?plain=1#L681) |  |  |
@@ -108,11 +108,11 @@ Line links open the source view. Body references include other studies that disc
 | V2BYHEARTR | [22·1987](LEDGER_22.md?plain=1#L1987) | [22·2005](LEDGER_22.md?plain=1#L2005) |  |
 | V2BYLINE | [21·1773](LEDGER_21.md?plain=1#L1773) |  | [BYLINE](BYLINE.md) |
 | V2C | [17·727](LEDGER_17.md?plain=1#L727) [17·739](LEDGER_17.md?plain=1#L739) [17·745](LEDGER_17.md?plain=1#L745) |  |  |
-| V2CAESURA | [now·314](LEDGER.md?plain=1#L314) [now·372](LEDGER.md?plain=1#L372) [now·376](LEDGER.md?plain=1#L376) |  | [CAESURA](CAESURA.md) |
+| V2CAESURA | [now·406](LEDGER.md?plain=1#L406) [now·464](LEDGER.md?plain=1#L464) [now·468](LEDGER.md?plain=1#L468) |  | [CAESURA](CAESURA.md) |
 | V2CALLING | [21·121](LEDGER_21.md?plain=1#L121) |  | [CALLING](CALLING.md) |
 | V2CANDID | [19·378](LEDGER_19.md?plain=1#L378) [19·476](LEDGER_19.md?plain=1#L476) [19·486](LEDGER_19.md?plain=1#L486) |  | [AUTHOR](AUTHOR.md) |
 | V2CANDIDBRANCH | [19·458](LEDGER_19.md?plain=1#L458) [19·472](LEDGER_19.md?plain=1#L472) |  | [AUTHOR](AUTHOR.md) |
-| V2CANDLEWICK | [now·416](LEDGER.md?plain=1#L416) [now·554](LEDGER.md?plain=1#L554) [now·582](LEDGER.md?plain=1#L582) |  | [CANDLEWICK](CANDLEWICK.md) |
+| V2CANDLEWICK | [now·508](LEDGER.md?plain=1#L508) [now·646](LEDGER.md?plain=1#L646) [now·674](LEDGER.md?plain=1#L674) |  | [CANDLEWICK](CANDLEWICK.md) |
 | V2CANOPY | [20·827](LEDGER_20.md?plain=1#L827) [20·911](LEDGER_20.md?plain=1#L911) [20·917](LEDGER_20.md?plain=1#L917) |  | [CANOPY](CANOPY.md) |
 | V2CANVAS | [18·847](LEDGER_18.md?plain=1#L847) [18·869](LEDGER_18.md?plain=1#L869) [18·933](LEDGER_18.md?plain=1#L933) |  | [CANVAS](CANVAS.md) |
 | V2CAPTIONER | [21·101](LEDGER_21.md?plain=1#L101) |  | [CAPTIONER](CAPTIONER.md) |
@@ -123,11 +123,11 @@ Line links open the source view. Body references include other studies that disc
 | V2CARRY | [19·5](LEDGER_19.md?plain=1#L5) [19·37](LEDGER_19.md?plain=1#L37) [19·49](LEDGER_19.md?plain=1#L49) [20·1663](LEDGER_20.md?plain=1#L1663) |  |  |
 | V2CARRYON | [22·1369](LEDGER_22.md?plain=1#L1369) [22·1439](LEDGER_22.md?plain=1#L1439) [22·1449](LEDGER_22.md?plain=1#L1449) |  | [CARRYON](CARRYON.md) |
 | V2CARRYONR | [22·1331](LEDGER_22.md?plain=1#L1331) [22·1353](LEDGER_22.md?plain=1#L1353) [22·1363](LEDGER_22.md?plain=1#L1363) | [22·1279](LEDGER_22.md?plain=1#L1279) | [CARRYONR](CARRYONR.md) |
-| V2CARRYTONE | [now·143](LEDGER.md?plain=1#L143) [now·157](LEDGER.md?plain=1#L157) [now·161](LEDGER.md?plain=1#L161) |  | [CARRYTONE](CARRYTONE.md) |
+| V2CARRYTONE | [now·235](LEDGER.md?plain=1#L235) [now·249](LEDGER.md?plain=1#L249) [now·253](LEDGER.md?plain=1#L253) |  | [CARRYTONE](CARRYTONE.md) |
 | V2CASE | [19·1550](LEDGER_19.md?plain=1#L1550) |  | [CASE](CASE.md) |
 | V2CASEBOOK | [21·413](LEDGER_21.md?plain=1#L413) [21·429](LEDGER_21.md?plain=1#L429) |  | [CASEBOOK](CASEBOOK.md) |
 | V2CAST | [19·432](LEDGER_19.md?plain=1#L432) [19·688](LEDGER_19.md?plain=1#L688) [19·696](LEDGER_19.md?plain=1#L696) [19·706](LEDGER_19.md?plain=1#L706) |  |  |
-| V2CASTING | [now·938](LEDGER.md?plain=1#L938) [now·1016](LEDGER.md?plain=1#L1016) [now·1122](LEDGER.md?plain=1#L1122) [now·1130](LEDGER.md?plain=1#L1130) |  | [CASTING](CASTING.md) |
+| V2CASTING | [now·1030](LEDGER.md?plain=1#L1030) [now·1108](LEDGER.md?plain=1#L1108) [now·1214](LEDGER.md?plain=1#L1214) [now·1222](LEDGER.md?plain=1#L1222) |  | [CASTING](CASTING.md) |
 | V2CASTLIST | [22·1792](LEDGER_22.md?plain=1#L1792) [22·1798](LEDGER_22.md?plain=1#L1798) |  | [CASTLIST](CASTLIST.md) |
 | V2CAUTION | [18·1557](LEDGER_18.md?plain=1#L1557) [18·1571](LEDGER_18.md?plain=1#L1571) |  |  |
 | V2CAVEAT | [21·1193](LEDGER_21.md?plain=1#L1193) [21·1209](LEDGER_21.md?plain=1#L1209) |  | [CAVEAT](CAVEAT.md) |
@@ -136,6 +136,7 @@ Line links open the source view. Body references include other studies that disc
 | V2CAVEATRDESK | [21·1107](LEDGER_21.md?plain=1#L1107) | [21·1103](LEDGER_21.md?plain=1#L1103) [21·1153](LEDGER_21.md?plain=1#L1153) |  |
 | V2CENTERED |  | [18·1589](LEDGER_18.md?plain=1#L1589) [18·1601](LEDGER_18.md?plain=1#L1601) |  |
 | V2CERTAINTY | [21·1688](LEDGER_21.md?plain=1#L1688) |  | [CERTAINTY](CERTAINTY.md) |
+| V2CHAPBOOK | [now·5](LEDGER.md?plain=1#L5) [now·9](LEDGER.md?plain=1#L9) [now·35](LEDGER.md?plain=1#L35) |  | [CHAPBOOK](CHAPBOOK.md) |
 | V2CHAPTER | [19·784](LEDGER_19.md?plain=1#L784) |  |  |
 | V2CHAPTERMARK | [22·245](LEDGER_22.md?plain=1#L245) [22·249](LEDGER_22.md?plain=1#L249) [22·253](LEDGER_22.md?plain=1#L253) |  | [CHAPTERMARK](CHAPTERMARK.md) |
 | V2CHECKEDCARD | [18·141](LEDGER_18.md?plain=1#L141) |  |  |
@@ -147,8 +148,8 @@ Line links open the source view. Body references include other studies that disc
 | V2CHRONICLE | [19·918](LEDGER_19.md?plain=1#L918) [19·958](LEDGER_19.md?plain=1#L958) |  |  |
 | V2CITATION | [20·5](LEDGER_20.md?plain=1#L5) [20·29](LEDGER_20.md?plain=1#L29) [20·33](LEDGER_20.md?plain=1#L33) |  | [CITATION](CITATION.md) |
 | V2CLAUSE | [19·1594](LEDGER_19.md?plain=1#L1594) [19·1616](LEDGER_19.md?plain=1#L1616) [19·1632](LEDGER_19.md?plain=1#L1632) |  | [CLAUSE](CLAUSE.md) |
-| V2CLAUSEWAY | [now·1226](LEDGER.md?plain=1#L1226) [now·1284](LEDGER.md?plain=1#L1284) [now·1340](LEDGER.md?plain=1#L1340) |  | [CLAUSEWAY](CLAUSEWAY.md) |
-| V2CLEARTURN | [now·1162](LEDGER.md?plain=1#L1162) [now·1176](LEDGER.md?plain=1#L1176) [now·1182](LEDGER.md?plain=1#L1182) |  | [CLEARTURN](CLEARTURN.md) |
+| V2CLAUSEWAY | [now·1318](LEDGER.md?plain=1#L1318) [now·1376](LEDGER.md?plain=1#L1376) [now·1432](LEDGER.md?plain=1#L1432) |  | [CLAUSEWAY](CLAUSEWAY.md) |
+| V2CLEARTURN | [now·1254](LEDGER.md?plain=1#L1254) [now·1268](LEDGER.md?plain=1#L1268) [now·1274](LEDGER.md?plain=1#L1274) |  | [CLEARTURN](CLEARTURN.md) |
 | V2CLOCKWORK | [17·21](LEDGER_17.md?plain=1#L21) [17·37](LEDGER_17.md?plain=1#L37) |  | [CLOCKWORK](CLOCKWORK.md) |
 | V2CLOCKWORKR | [17·11](LEDGER_17.md?plain=1#L11) |  |  |
 | V2CLOSE | [17·5](LEDGER_17.md?plain=1#L5) |  |  |
@@ -178,7 +179,7 @@ Line links open the source view. Body references include other studies that disc
 | V2CORD | [19·223](LEDGER_19.md?plain=1#L223) [19·552](LEDGER_19.md?plain=1#L552) | [20·1379](LEDGER_20.md?plain=1#L1379) |  |
 | V2COUNTERMAND | [21·25](LEDGER_21.md?plain=1#L25) [22·1943](LEDGER_22.md?plain=1#L1943) [22·1979](LEDGER_22.md?plain=1#L1979) |  | [COUNTERMAND](COUNTERMAND.md) |
 | V2COUNTERMANDR | [22·1902](LEDGER_22.md?plain=1#L1902) [22·1949](LEDGER_22.md?plain=1#L1949) [22·1965](LEDGER_22.md?plain=1#L1965) [22·1979](LEDGER_22.md?plain=1#L1979) |  | [COUNTERMANDR](COUNTERMANDR.md) |
-| V2COUNTERPHRASE | [now·139](LEDGER.md?plain=1#L139) [now·149](LEDGER.md?plain=1#L149) |  | [COUNTERPHRASE](COUNTERPHRASE.md) |
+| V2COUNTERPHRASE | [now·231](LEDGER.md?plain=1#L231) [now·241](LEDGER.md?plain=1#L241) |  | [COUNTERPHRASE](COUNTERPHRASE.md) |
 | V2COVER | [17·217](LEDGER_17.md?plain=1#L217) [17·405](LEDGER_17.md?plain=1#L405) [17·411](LEDGER_17.md?plain=1#L411) | [17·211](LEDGER_17.md?plain=1#L211) |  |
 | V2CR | [17·733](LEDGER_17.md?plain=1#L733) [17·739](LEDGER_17.md?plain=1#L739) |  | [README](README.md) |
 | V2CR20 |  | [17·727](LEDGER_17.md?plain=1#L727) |  |
@@ -186,20 +187,20 @@ Line links open the source view. Body references include other studies that disc
 | V2CROSS | [18·945](LEDGER_18.md?plain=1#L945) | [18·941](LEDGER_18.md?plain=1#L941) |  |
 | V2CROSSBAR | [19·574](LEDGER_19.md?plain=1#L574) |  |  |
 | V2CROSSCURRENT | [21·1590](LEDGER_21.md?plain=1#L1590) [21·1616](LEDGER_21.md?plain=1#L1616) |  | [CROSSCURRENT](CROSSCURRENT.md) |
-| V2CROSSGRAIN | [now·486](LEDGER.md?plain=1#L486) [now·532](LEDGER.md?plain=1#L532) [now·544](LEDGER.md?plain=1#L544) |  | [CROSSGRAIN](CROSSGRAIN.md) |
+| V2CROSSGRAIN | [now·578](LEDGER.md?plain=1#L578) [now·624](LEDGER.md?plain=1#L624) [now·636](LEDGER.md?plain=1#L636) |  | [CROSSGRAIN](CROSSGRAIN.md) |
 | V2CROSSING | [19·1280](LEDGER_19.md?plain=1#L1280) |  |  |
 | V2CROSSLEAF | [22·639](LEDGER_22.md?plain=1#L639) [22·795](LEDGER_22.md?plain=1#L795) [22·901](LEDGER_22.md?plain=1#L901) [22·909](LEDGER_22.md?plain=1#L909) |  | [CROSSLEAF](CROSSLEAF.md) |
-| V2CROSSLIGHT | [now·1126](LEDGER.md?plain=1#L1126) [now·1288](LEDGER.md?plain=1#L1288) [now·1294](LEDGER.md?plain=1#L1294) |  |  |
+| V2CROSSLIGHT | [now·1218](LEDGER.md?plain=1#L1218) [now·1380](LEDGER.md?plain=1#L1380) [now·1386](LEDGER.md?plain=1#L1386) |  |  |
 | V2CROSSORDER | [22·303](LEDGER_22.md?plain=1#L303) |  | [CROSSORDER](CROSSORDER.md) |
 | V2CROSSTALK | [18·57](LEDGER_18.md?plain=1#L57) [18·71](LEDGER_18.md?plain=1#L71) |  | [CROSSTALK](CROSSTALK.md) |
 | V2CROSSWIRE | [20·455](LEDGER_20.md?plain=1#L455) [20·507](LEDGER_20.md?plain=1#L507) [20·617](LEDGER_20.md?plain=1#L617) [20·621](LEDGER_20.md?plain=1#L621) |  | [CROSSWIRE](CROSSWIRE.md) |
-| V2CUEBOOK | [now·976](LEDGER.md?plain=1#L976) [now·1046](LEDGER.md?plain=1#L1046) [now·1058](LEDGER.md?plain=1#L1058) [now·1066](LEDGER.md?plain=1#L1066) |  | [CUEBOOK](CUEBOOK.md) |
-| V2CUEBOOKR | [now·856](LEDGER.md?plain=1#L856) [now·868](LEDGER.md?plain=1#L868) [now·898](LEDGER.md?plain=1#L898) [now·902](LEDGER.md?plain=1#L902) [now·916](LEDGER.md?plain=1#L916) [now·934](LEDGER.md?plain=1#L934) [now·972](LEDGER.md?plain=1#L972) [now·1004](LEDGER.md?plain=1#L1004) |  | [CUEBOOKR](CUEBOOKR.md) |
+| V2CUEBOOK | [now·1068](LEDGER.md?plain=1#L1068) [now·1138](LEDGER.md?plain=1#L1138) [now·1150](LEDGER.md?plain=1#L1150) [now·1158](LEDGER.md?plain=1#L1158) |  | [CUEBOOK](CUEBOOK.md) |
+| V2CUEBOOKR | [now·948](LEDGER.md?plain=1#L948) [now·960](LEDGER.md?plain=1#L960) [now·990](LEDGER.md?plain=1#L990) [now·994](LEDGER.md?plain=1#L994) [now·1008](LEDGER.md?plain=1#L1008) [now·1026](LEDGER.md?plain=1#L1026) [now·1064](LEDGER.md?plain=1#L1064) [now·1096](LEDGER.md?plain=1#L1096) |  | [CUEBOOKR](CUEBOOKR.md) |
 | V2CURTAIN | [21·993](LEDGER_21.md?plain=1#L993) [21·1033](LEDGER_21.md?plain=1#L1033) [21·1079](LEDGER_21.md?plain=1#L1079) |  | [CURTAIN](CURTAIN.md) |
 | V2CUTLINE | [20·1649](LEDGER_20.md?plain=1#L1649) |  |  |
 | V2D | [17·703](LEDGER_17.md?plain=1#L703) [17·711](LEDGER_17.md?plain=1#L711) | [17·667](LEDGER_17.md?plain=1#L667) [17·687](LEDGER_17.md?plain=1#L687) |  |
-| V2DAMPER | [now·250](LEDGER.md?plain=1#L250) [now·254](LEDGER.md?plain=1#L254) |  | [DAMPER](DAMPER.md) |
-| V2DAMPERR | [now·143](LEDGER.md?plain=1#L143) [now·179](LEDGER.md?plain=1#L179) |  | [DAMPERR](DAMPERR.md) |
+| V2DAMPER | [now·342](LEDGER.md?plain=1#L342) [now·346](LEDGER.md?plain=1#L346) |  | [DAMPER](DAMPER.md) |
+| V2DAMPERR | [now·235](LEDGER.md?plain=1#L235) [now·271](LEDGER.md?plain=1#L271) |  | [DAMPERR](DAMPERR.md) |
 | V2DAYBOOK | [20·1265](LEDGER_20.md?plain=1#L1265) [20·1379](LEDGER_20.md?plain=1#L1379) [20·1417](LEDGER_20.md?plain=1#L1417) |  | [DAYBOOK](DAYBOOK.md) |
 | V2DEFER | [18·95](LEDGER_18.md?plain=1#L95) [18·109](LEDGER_18.md?plain=1#L109) | [18·101](LEDGER_18.md?plain=1#L101) [18·115](LEDGER_18.md?plain=1#L115) | [DEFER](DEFER.md) |
 | V2DELTA | [17·255](LEDGER_17.md?plain=1#L255) [17·291](LEDGER_17.md?plain=1#L291) | [17·225](LEDGER_17.md?plain=1#L225) [17·267](LEDGER_17.md?plain=1#L267) [17·281](LEDGER_17.md?plain=1#L281) | [COLOUR](COLOUR.md) [RESULTS](RESULTS.md) |
@@ -234,13 +235,14 @@ Line links open the source view. Body references include other studies that disc
 | V2DRAFTR | [17·115](LEDGER_17.md?plain=1#L115) [17·137](LEDGER_17.md?plain=1#L137) [17·145](LEDGER_17.md?plain=1#L145) | [17·103](LEDGER_17.md?plain=1#L103) [17·129](LEDGER_17.md?plain=1#L129) | [BLANK](BLANK.md) [CURVES](CURVES.md) |
 | V2DRAFTROOM | [22·273](LEDGER_22.md?plain=1#L273) [22·281](LEDGER_22.md?plain=1#L281) [22·285](LEDGER_22.md?plain=1#L285) |  | [DRAFTROOM](DRAFTROOM.md) |
 | V2DRAFTROOMR | [22·215](LEDGER_22.md?plain=1#L215) [22·261](LEDGER_22.md?plain=1#L261) [22·265](LEDGER_22.md?plain=1#L265) |  | [DRAFTROOMR](DRAFTROOMR.md) |
-| V2DRAMATURGY | [now·976](LEDGER.md?plain=1#L976) [now·1050](LEDGER.md?plain=1#L1050) |  | [DRAMATURGY](DRAMATURGY.md) |
-| V2DRAMATURGYR | [now·856](LEDGER.md?plain=1#L856) [now·868](LEDGER.md?plain=1#L868) [now·898](LEDGER.md?plain=1#L898) [now·934](LEDGER.md?plain=1#L934) [now·966](LEDGER.md?plain=1#L966) |  | [DRAMATURGYR](DRAMATURGYR.md) |
+| V2DRAMATURGY | [now·1068](LEDGER.md?plain=1#L1068) [now·1142](LEDGER.md?plain=1#L1142) |  | [DRAMATURGY](DRAMATURGY.md) |
+| V2DRAMATURGYR | [now·948](LEDGER.md?plain=1#L948) [now·960](LEDGER.md?plain=1#L960) [now·990](LEDGER.md?plain=1#L990) [now·1026](LEDGER.md?plain=1#L1026) [now·1058](LEDGER.md?plain=1#L1058) |  | [DRAMATURGYR](DRAMATURGYR.md) |
 | V2DUALDEVBASE3ORIGINAL |  | [19·1246](LEDGER_19.md?plain=1#L1246) |  |
 | V2DUET | [18·1787](LEDGER_18.md?plain=1#L1787) [18·1799](LEDGER_18.md?plain=1#L1799) [19·312](LEDGER_19.md?plain=1#L312) [19·334](LEDGER_19.md?plain=1#L334) [19·634](LEDGER_19.md?plain=1#L634) |  |  |
 | V2DUETR | [18·1781](LEDGER_18.md?plain=1#L1781) |  |  |
 | V2DUPLEX | [22·877](LEDGER_22.md?plain=1#L877) [22·1257](LEDGER_22.md?plain=1#L1257) [22·1261](LEDGER_22.md?plain=1#L1261) [22·1265](LEDGER_22.md?plain=1#L1265) |  | [DUPLEX](DUPLEX.md) |
 | V2DUPLEXR | [22·877](LEDGER_22.md?plain=1#L877) [22·1243](LEDGER_22.md?plain=1#L1243) [22·1247](LEDGER_22.md?plain=1#L1247) [22·1251](LEDGER_22.md?plain=1#L1251) |  |  |
+| V2DUSTJACKET | [now·27](LEDGER.md?plain=1#L27) |  | [DUSTJACKET](DUSTJACKET.md) |
 | V2DUTY | [19·1152](LEDGER_19.md?plain=1#L1152) [19·1158](LEDGER_19.md?plain=1#L1158) |  |  |
 | V2DYE | [17·287](LEDGER_17.md?plain=1#L287) [17·291](LEDGER_17.md?plain=1#L291) [17·297](LEDGER_17.md?plain=1#L297) [17·303](LEDGER_17.md?plain=1#L303) | [17·267](LEDGER_17.md?plain=1#L267) | [FOLLOWUP](FOLLOWUP.md) [RESULTS](RESULTS.md) |
 | V2EARMARKDESK | [21·1231](LEDGER_21.md?plain=1#L1231) [21·1259](LEDGER_21.md?plain=1#L1259) |  |  |
@@ -265,7 +267,7 @@ Line links open the source view. Body references include other studies that disc
 | V2FACINGPAGER | [22·181](LEDGER_22.md?plain=1#L181) [22·201](LEDGER_22.md?plain=1#L201) | [22·153](LEDGER_22.md?plain=1#L153) | [FACINGPAGER](FACINGPAGER.md) |
 | V2FAULTLINE | [22·2005](LEDGER_22.md?plain=1#L2005) | [22·2015](LEDGER_22.md?plain=1#L2015) |  |
 | V2FEEDBACK | [20·5](LEDGER_20.md?plain=1#L5) [20·85](LEDGER_20.md?plain=1#L85) [20·173](LEDGER_20.md?plain=1#L173) [20·195](LEDGER_20.md?plain=1#L195) [21·1500](LEDGER_21.md?plain=1#L1500) [21·1512](LEDGER_21.md?plain=1#L1512) |  | [FEEDBACK](FEEDBACK.md) |
-| V2FERRULE | [now·45](LEDGER.md?plain=1#L45) [now·268](LEDGER.md?plain=1#L268) |  | [FERRULE](FERRULE.md) |
+| V2FERRULE | [now·137](LEDGER.md?plain=1#L137) [now·360](LEDGER.md?plain=1#L360) |  | [FERRULE](FERRULE.md) |
 | V2FERRY | [20·101](LEDGER_20.md?plain=1#L101) [20·219](LEDGER_20.md?plain=1#L219) [20·263](LEDGER_20.md?plain=1#L263) [20·285](LEDGER_20.md?plain=1#L285) |  | [FERRY](FERRY.md) |
 | V2FERRYR | [20·245](LEDGER_20.md?plain=1#L245) [21·1757](LEDGER_21.md?plain=1#L1757) |  |  |
 | V2FIBRE | [19·1310](LEDGER_19.md?plain=1#L1310) |  |  |
@@ -283,18 +285,18 @@ Line links open the source view. Body references include other studies that disc
 | V2FLYLEAFR | [22·1852](LEDGER_22.md?plain=1#L1852) [22·1873](LEDGER_22.md?plain=1#L1873) |  | [FLYLEAFR](FLYLEAFR.md) |
 | V2FOCAL | [18·1037](LEDGER_18.md?plain=1#L1037) [18·1043](LEDGER_18.md?plain=1#L1043) |  |  |
 | V2FOLDBACK | [21·1107](LEDGER_21.md?plain=1#L1107) [21·1121](LEDGER_21.md?plain=1#L1121) [21·1143](LEDGER_21.md?plain=1#L1143) | [21·1071](LEDGER_21.md?plain=1#L1071) | [FOLDBACK](FOLDBACK.md) |
-| V2FOLDOUT | [now·980](LEDGER.md?plain=1#L980) [now·1034](LEDGER.md?plain=1#L1034) |  | [FOLDOUT](FOLDOUT.md) |
-| V2FOLDOUTR | [now·962](LEDGER.md?plain=1#L962) [now·984](LEDGER.md?plain=1#L984) |  | [FOLDOUTR](FOLDOUTR.md) |
+| V2FOLDOUT | [now·1072](LEDGER.md?plain=1#L1072) [now·1126](LEDGER.md?plain=1#L1126) |  | [FOLDOUT](FOLDOUT.md) |
+| V2FOLDOUTR | [now·1054](LEDGER.md?plain=1#L1054) [now·1076](LEDGER.md?plain=1#L1076) |  | [FOLDOUTR](FOLDOUTR.md) |
 | V2FOLDS | [19·904](LEDGER_19.md?plain=1#L904) [19·1006](LEDGER_19.md?plain=1#L1006) |  |  |
 | V2FOLIO | [19·800](LEDGER_19.md?plain=1#L800) [19·1654](LEDGER_19.md?plain=1#L1654) [19·1672](LEDGER_19.md?plain=1#L1672) |  | [FOLIO](FOLIO.md) |
 | V2FOLIOEDGE | [22·669](LEDGER_22.md?plain=1#L669) [22·685](LEDGER_22.md?plain=1#L685) [22·695](LEDGER_22.md?plain=1#L695) [22·701](LEDGER_22.md?plain=1#L701) |  | [FOLIOEDGE](FOLIOEDGE.md) |
 | V2FOOTHOLD | [20·123](LEDGER_20.md?plain=1#L123) [20·165](LEDGER_20.md?plain=1#L165) |  | [FOOTHOLD](FOOTHOLD.md) |
-| V2FOOTLIGHT | [now·1092](LEDGER.md?plain=1#L1092) [now·1100](LEDGER.md?plain=1#L1100) |  | [FOOTLIGHT](FOOTLIGHT.md) |
-| V2FOOTLIGHTR | [now·1076](LEDGER.md?plain=1#L1076) [now·1088](LEDGER.md?plain=1#L1088) [now·1096](LEDGER.md?plain=1#L1096) |  |  |
+| V2FOOTLIGHT | [now·1184](LEDGER.md?plain=1#L1184) [now·1192](LEDGER.md?plain=1#L1192) |  | [FOOTLIGHT](FOOTLIGHT.md) |
+| V2FOOTLIGHTR | [now·1168](LEDGER.md?plain=1#L1168) [now·1180](LEDGER.md?plain=1#L1180) [now·1188](LEDGER.md?plain=1#L1188) |  |  |
 | V2FOOTNOTE | [21·1486](LEDGER_21.md?plain=1#L1486) [21·1490](LEDGER_21.md?plain=1#L1490) |  | [FOOTNOTE](FOOTNOTE.md) |
 | V2FORELEAF | [22·1842](LEDGER_22.md?plain=1#L1842) [22·1852](LEDGER_22.md?plain=1#L1852) |  | [FORELEAF](FORELEAF.md) |
-| V2FOREPLAN | [now·610](LEDGER.md?plain=1#L610) [now·652](LEDGER.md?plain=1#L652) [now·784](LEDGER.md?plain=1#L784) [now·864](LEDGER.md?plain=1#L864) [now·908](LEDGER.md?plain=1#L908) |  | [FOREPLAN](FOREPLAN.md) |
-| V2FORESHADOW | [now·450](LEDGER.md?plain=1#L450) [now·454](LEDGER.md?plain=1#L454) [now·470](LEDGER.md?plain=1#L470) [now·496](LEDGER.md?plain=1#L496) [now·504](LEDGER.md?plain=1#L504) [now·528](LEDGER.md?plain=1#L528) [now·538](LEDGER.md?plain=1#L538) [now·568](LEDGER.md?plain=1#L568) [now·574](LEDGER.md?plain=1#L574) [now·618](LEDGER.md?plain=1#L618) [now·624](LEDGER.md?plain=1#L624) [now·634](LEDGER.md?plain=1#L634) |  | [FORESHADOW](FORESHADOW.md) |
+| V2FOREPLAN | [now·702](LEDGER.md?plain=1#L702) [now·744](LEDGER.md?plain=1#L744) [now·876](LEDGER.md?plain=1#L876) [now·956](LEDGER.md?plain=1#L956) [now·1000](LEDGER.md?plain=1#L1000) |  | [FOREPLAN](FOREPLAN.md) |
+| V2FORESHADOW | [now·542](LEDGER.md?plain=1#L542) [now·546](LEDGER.md?plain=1#L546) [now·562](LEDGER.md?plain=1#L562) [now·588](LEDGER.md?plain=1#L588) [now·596](LEDGER.md?plain=1#L596) [now·620](LEDGER.md?plain=1#L620) [now·630](LEDGER.md?plain=1#L630) [now·660](LEDGER.md?plain=1#L660) [now·666](LEDGER.md?plain=1#L666) [now·710](LEDGER.md?plain=1#L710) [now·716](LEDGER.md?plain=1#L716) [now·726](LEDGER.md?plain=1#L726) |  | [FORESHADOW](FORESHADOW.md) |
 | V2FORM | [19·1052](LEDGER_19.md?plain=1#L1052) [19·1086](LEDGER_19.md?plain=1#L1086) | [19·1076](LEDGER_19.md?plain=1#L1076) |  |
 | V2FORUM | [20·415](LEDGER_20.md?plain=1#L415) [20·461](LEDGER_20.md?plain=1#L461) [20·491](LEDGER_20.md?plain=1#L491) [20·495](LEDGER_20.md?plain=1#L495) |  | [FORUM](FORUM.md) |
 | V2FRAME | [18·1055](LEDGER_18.md?plain=1#L1055) [18·1115](LEDGER_18.md?plain=1#L1115) [18·1125](LEDGER_18.md?plain=1#L1125) | [18·1083](LEDGER_18.md?plain=1#L1083) [18·1119](LEDGER_18.md?plain=1#L1119) |  |
@@ -309,8 +311,8 @@ Line links open the source view. Body references include other studies that disc
 | V2GALLEYR | [19·5](LEDGER_19.md?plain=1#L5) [19·25](LEDGER_19.md?plain=1#L25) [19·63](LEDGER_19.md?plain=1#L63) [19·73](LEDGER_19.md?plain=1#L73) [19·79](LEDGER_19.md?plain=1#L79) [20·1663](LEDGER_20.md?plain=1#L1663) |  |  |
 | V2GAMUT | [17·21](LEDGER_17.md?plain=1#L21) [17·47](LEDGER_17.md?plain=1#L47) | [17·25](LEDGER_17.md?plain=1#L25) | [GAMUT](GAMUT.md) |
 | V2GAMUTR | [17·25](LEDGER_17.md?plain=1#L25) | [17·21](LEDGER_17.md?plain=1#L21) |  |
-| V2GATEHOUSE | [now·1190](LEDGER.md?plain=1#L1190) [now·1216](LEDGER.md?plain=1#L1216) [now·1220](LEDGER.md?plain=1#L1220) |  | [GATEHOUSE](GATEHOUSE.md) |
-| V2GATEHOUSER | [now·996](LEDGER.md?plain=1#L996) [now·1106](LEDGER.md?plain=1#L1106) |  |  |
+| V2GATEHOUSE | [now·1282](LEDGER.md?plain=1#L1282) [now·1308](LEDGER.md?plain=1#L1308) [now·1312](LEDGER.md?plain=1#L1312) |  | [GATEHOUSE](GATEHOUSE.md) |
+| V2GATEHOUSER | [now·1088](LEDGER.md?plain=1#L1088) [now·1198](LEDGER.md?plain=1#L1198) |  |  |
 | V2GIFTBOX | [21·483](LEDGER_21.md?plain=1#L483) |  | [GIFTBOX](GIFTBOX.md) |
 | V2GLANCE | [18·177](LEDGER_18.md?plain=1#L177) [18·181](LEDGER_18.md?plain=1#L181) |  | [GLANCE](GLANCE.md) |
 | V2GLANCEBACK | [22·1131](LEDGER_22.md?plain=1#L1131) [22·1155](LEDGER_22.md?plain=1#L1155) [22·1199](LEDGER_22.md?plain=1#L1199) [22·1203](LEDGER_22.md?plain=1#L1203) |  | [GLANCEBACK](GLANCEBACK.md) |
@@ -323,10 +325,10 @@ Line links open the source view. Body references include other studies that disc
 | V2HAVEN | [21·875](LEDGER_21.md?plain=1#L875) [21·907](LEDGER_21.md?plain=1#L907) [21·911](LEDGER_21.md?plain=1#L911) [21·915](LEDGER_21.md?plain=1#L915) |  | [HAVEN](HAVEN.md) |
 | V2HAVENDESK | [21·793](LEDGER_21.md?plain=1#L793) [21·889](LEDGER_21.md?plain=1#L889) [21·895](LEDGER_21.md?plain=1#L895) |  | [HAVENDESK](HAVENDESK.md) |
 | V2HEADROOM | [18·35](LEDGER_18.md?plain=1#L35) [18·43](LEDGER_18.md?plain=1#L43) |  |  |
-| V2HELDVOICE | [now·756](LEDGER.md?plain=1#L756) [now·792](LEDGER.md?plain=1#L792) [now·820](LEDGER.md?plain=1#L820) [now·824](LEDGER.md?plain=1#L824) |  | [HELDVOICE](HELDVOICE.md) |
+| V2HELDVOICE | [now·848](LEDGER.md?plain=1#L848) [now·884](LEDGER.md?plain=1#L884) [now·912](LEDGER.md?plain=1#L912) [now·916](LEDGER.md?plain=1#L916) |  | [HELDVOICE](HELDVOICE.md) |
 | V2HESITATE | [21·1597](LEDGER_21.md?plain=1#L1597) |  | [HESITATE](HESITATE.md) |
 | V2HESITATER | [21·1529](LEDGER_21.md?plain=1#L1529) [21·1567](LEDGER_21.md?plain=1#L1567) |  | [HESITATER](HESITATER.md) |
-| V2HINGE | [20·389](LEDGER_20.md?plain=1#L389) [20·401](LEDGER_20.md?plain=1#L401) [20·507](LEDGER_20.md?plain=1#L507) [20·541](LEDGER_20.md?plain=1#L541) [20·663](LEDGER_20.md?plain=1#L663) [20·685](LEDGER_20.md?plain=1#L685) [20·711](LEDGER_20.md?plain=1#L711) [20·821](LEDGER_20.md?plain=1#L821) [20·833](LEDGER_20.md?plain=1#L833) [20·839](LEDGER_20.md?plain=1#L839) [21·1624](LEDGER_21.md?plain=1#L1624) [now·1000](LEDGER.md?plain=1#L1000) |  | [HINGE](HINGE.md) |
+| V2HINGE | [20·389](LEDGER_20.md?plain=1#L389) [20·401](LEDGER_20.md?plain=1#L401) [20·507](LEDGER_20.md?plain=1#L507) [20·541](LEDGER_20.md?plain=1#L541) [20·663](LEDGER_20.md?plain=1#L663) [20·685](LEDGER_20.md?plain=1#L685) [20·711](LEDGER_20.md?plain=1#L711) [20·821](LEDGER_20.md?plain=1#L821) [20·833](LEDGER_20.md?plain=1#L833) [20·839](LEDGER_20.md?plain=1#L839) [21·1624](LEDGER_21.md?plain=1#L1624) [now·1092](LEDGER.md?plain=1#L1092) |  | [HINGE](HINGE.md) |
 | V2HINGELOCAL | [20·671](LEDGER_20.md?plain=1#L671) [20·677](LEDGER_20.md?plain=1#L677) |  |  |
 | V2HINGELOCALR | [20·663](LEDGER_20.md?plain=1#L663) | [20·671](LEDGER_20.md?plain=1#L671) |  |
 | V2HIST | [17·603](LEDGER_17.md?plain=1#L603) [17·609](LEDGER_17.md?plain=1#L609) | [17·559](LEDGER_17.md?plain=1#L559) [17·579](LEDGER_17.md?plain=1#L579) |  |
@@ -338,7 +340,7 @@ Line links open the source view. Body references include other studies that disc
 | V2I | [17·687](LEDGER_17.md?plain=1#L687) [17·699](LEDGER_17.md?plain=1#L699) |  |  |
 | V2I1 |  | [17·687](LEDGER_17.md?plain=1#L687) |  |
 | V2IMPRINT | [20·1639](LEDGER_20.md?plain=1#L1639) |  |  |
-| V2INCHARACTER | [22·53](LEDGER_22.md?plain=1#L53) [22·101](LEDGER_22.md?plain=1#L101) [22·107](LEDGER_22.md?plain=1#L107) [now·792](LEDGER.md?plain=1#L792) |  | [INCHARACTER](INCHARACTER.md) |
+| V2INCHARACTER | [22·53](LEDGER_22.md?plain=1#L53) [22·101](LEDGER_22.md?plain=1#L101) [22·107](LEDGER_22.md?plain=1#L107) [now·884](LEDGER.md?plain=1#L884) |  | [INCHARACTER](INCHARACTER.md) |
 | V2INFLECT | [19·1272](LEDGER_19.md?plain=1#L1272) |  |  |
 | V2INFLUENCE | [17·439](LEDGER_17.md?plain=1#L439) [17·445](LEDGER_17.md?plain=1#L445) |  |  |
 | V2INITIATE | [18·5](LEDGER_18.md?plain=1#L5) [19·1726](LEDGER_19.md?plain=1#L1726) |  |  |
@@ -356,8 +358,8 @@ Line links open the source view. Body references include other studies that disc
 | V2INTENTLINE | [22·473](LEDGER_22.md?plain=1#L473) [22·503](LEDGER_22.md?plain=1#L503) [22·509](LEDGER_22.md?plain=1#L509) |  | [INTENTLINE](INTENTLINE.md) |
 | V2INTENTLINER | [22·343](LEDGER_22.md?plain=1#L343) [22·429](LEDGER_22.md?plain=1#L429) [22·449](LEDGER_22.md?plain=1#L449) |  | [INTENTLINER](INTENTLINER.md) |
 | V2INTERLINE | [20·1033](LEDGER_20.md?plain=1#L1033) [20·1037](LEDGER_20.md?plain=1#L1037) |  |  |
-| V2INTERLUDE | [now·784](LEDGER.md?plain=1#L784) [now·812](LEDGER.md?plain=1#L812) [now·836](LEDGER.md?plain=1#L836) [now·844](LEDGER.md?plain=1#L844) |  | [INTERLUDE](INTERLUDE.md) |
-| V2INTERLUDER | [now·730](LEDGER.md?plain=1#L730) [now·756](LEDGER.md?plain=1#L756) [now·776](LEDGER.md?plain=1#L776) |  | [INTERLUDER](INTERLUDER.md) |
+| V2INTERLUDE | [now·876](LEDGER.md?plain=1#L876) [now·904](LEDGER.md?plain=1#L904) [now·928](LEDGER.md?plain=1#L928) [now·936](LEDGER.md?plain=1#L936) |  | [INTERLUDE](INTERLUDE.md) |
+| V2INTERLUDER | [now·822](LEDGER.md?plain=1#L822) [now·848](LEDGER.md?plain=1#L848) [now·868](LEDGER.md?plain=1#L868) |  | [INTERLUDER](INTERLUDER.md) |
 | V2INTERVAL | [18·373](LEDGER_18.md?plain=1#L373) [18·385](LEDGER_18.md?plain=1#L385) |  | [INTERVAL](INTERVAL.md) |
 | V2INVITE | [21·1516](LEDGER_21.md?plain=1#L1516) [21·1520](LEDGER_21.md?plain=1#L1520) |  | [INVITE](INVITE.md) |
 | V2INVITER | [21·1369](LEDGER_21.md?plain=1#L1369) |  | [INVITER](INVITER.md) |
@@ -379,21 +381,22 @@ Line links open the source view. Body references include other studies that disc
 | V2KEEP | [18·1385](LEDGER_18.md?plain=1#L1385) [18·1425](LEDGER_18.md?plain=1#L1425) [18·1499](LEDGER_18.md?plain=1#L1499) | [18·1477](LEDGER_18.md?plain=1#L1477) | [KEEP](KEEP.md) |
 | V2KEEPER | [20·1449](LEDGER_20.md?plain=1#L1449) [20·1453](LEDGER_20.md?plain=1#L1453) |  | [KEEPER](KEEPER.md) |
 | V2KEEPWATCH | [22·49](LEDGER_22.md?plain=1#L49) [22·67](LEDGER_22.md?plain=1#L67) [22·73](LEDGER_22.md?plain=1#L73) [22·77](LEDGER_22.md?plain=1#L77) |  | [KEEPWATCH](KEEPWATCH.md) |
-| V2KEEPWORD | [now·61](LEDGER.md?plain=1#L61) [now·93](LEDGER.md?plain=1#L93) [now·111](LEDGER.md?plain=1#L111) [now·131](LEDGER.md?plain=1#L131) |  | [KEEPWORD](KEEPWORD.md) |
+| V2KEEPWORD | [now·153](LEDGER.md?plain=1#L153) [now·185](LEDGER.md?plain=1#L185) [now·203](LEDGER.md?plain=1#L203) [now·223](LEDGER.md?plain=1#L223) |  | [KEEPWORD](KEEPWORD.md) |
 | V2KERNEL | [18·909](LEDGER_18.md?plain=1#L909) [18·917](LEDGER_18.md?plain=1#L917) |  |  |
-| V2KEYEDGE | [now·718](LEDGER.md?plain=1#L718) [now·726](LEDGER.md?plain=1#L726) [now·736](LEDGER.md?plain=1#L736) |  | [KEYEDGE](KEYEDGE.md) |
+| V2KEYBRAKE | [now·23](LEDGER.md?plain=1#L23) [now·61](LEDGER.md?plain=1#L61) |  | [KEYBRAKE](KEYBRAKE.md) |
+| V2KEYEDGE | [now·810](LEDGER.md?plain=1#L810) [now·818](LEDGER.md?plain=1#L818) [now·828](LEDGER.md?plain=1#L828) |  | [KEYEDGE](KEYEDGE.md) |
 | V2KEYPOST | [19·209](LEDGER_19.md?plain=1#L209) [19·235](LEDGER_19.md?plain=1#L235) |  |  |
 | V2KEYPOSTR | [19·209](LEDGER_19.md?plain=1#L209) [19·229](LEDGER_19.md?plain=1#L229) [19·235](LEDGER_19.md?plain=1#L235) |  |  |
 | V2KEYWAY | [19·89](LEDGER_19.md?plain=1#L89) [19·103](LEDGER_19.md?plain=1#L103) [19·119](LEDGER_19.md?plain=1#L119) |  |  |
 | V2KEYWAYR | [19·25](LEDGER_19.md?plain=1#L25) [19·89](LEDGER_19.md?plain=1#L89) [19·95](LEDGER_19.md?plain=1#L95) [19·103](LEDGER_19.md?plain=1#L103) |  |  |
-| V2KNOTWORK | [now·1140](LEDGER.md?plain=1#L1140) [now·1146](LEDGER.md?plain=1#L1146) [now·1150](LEDGER.md?plain=1#L1150) |  | [KNOTWORK](KNOTWORK.md) |
+| V2KNOTWORK | [now·1232](LEDGER.md?plain=1#L1232) [now·1238](LEDGER.md?plain=1#L1238) [now·1242](LEDGER.md?plain=1#L1242) |  | [KNOTWORK](KNOTWORK.md) |
 | V2KR |  | [17·567](LEDGER_17.md?plain=1#L567) |  |
 | V2L | [17·715](LEDGER_17.md?plain=1#L715) [17·721](LEDGER_17.md?plain=1#L721) |  |  |
 | V2L2 |  | [17·619](LEDGER_17.md?plain=1#L619) |  |
 | V2LAGOON | [18·1149](LEDGER_18.md?plain=1#L1149) [18·1185](LEDGER_18.md?plain=1#L1185) [18·1201](LEDGER_18.md?plain=1#L1201) |  | [LAGOON](LAGOON.md) |
 | V2LAGOONMID | [18·1139](LEDGER_18.md?plain=1#L1139) | [18·1083](LEDGER_18.md?plain=1#L1083) |  |
-| V2LAMPDESK | [now·490](LEDGER.md?plain=1#L490) [now·524](LEDGER.md?plain=1#L524) [now·564](LEDGER.md?plain=1#L564) [now·592](LEDGER.md?plain=1#L592) |  | [LAMPDESK](LAMPDESK.md) |
-| V2LAMPLIGHT | [now·13](LEDGER.md?plain=1#L13) [now·242](LEDGER.md?plain=1#L242) |  | [LAMPLIGHT](LAMPLIGHT.md) |
+| V2LAMPDESK | [now·582](LEDGER.md?plain=1#L582) [now·616](LEDGER.md?plain=1#L616) [now·656](LEDGER.md?plain=1#L656) [now·684](LEDGER.md?plain=1#L684) |  | [LAMPDESK](LAMPDESK.md) |
+| V2LAMPLIGHT | [now·57](LEDGER.md?plain=1#L57) [now·105](LEDGER.md?plain=1#L105) [now·334](LEDGER.md?plain=1#L334) |  | [LAMPLIGHT](LAMPLIGHT.md) |
 | V2LAMPMARK | [21·353](LEDGER_21.md?plain=1#L353) | [21·375](LEDGER_21.md?plain=1#L375) | [LAMPMARK](LAMPMARK.md) |
 | V2LAND |  | [18·399](LEDGER_18.md?plain=1#L399) | [LAND](LAND.md) |
 | V2LANTERN | [19·223](LEDGER_19.md?plain=1#L223) [19·466](LEDGER_19.md?plain=1#L466) [19·490](LEDGER_19.md?plain=1#L490) |  | [AUTHOR](AUTHOR.md) |
@@ -413,7 +416,7 @@ Line links open the source view. Body references include other studies that disc
 | V2LETTERPRINT | [19·13](LEDGER_19.md?plain=1#L13) [19·55](LEDGER_19.md?plain=1#L55) |  |  |
 | V2LEXSHIFT | [22·819](LEDGER_22.md?plain=1#L819) [22·837](LEDGER_22.md?plain=1#L837) |  |  |
 | V2LIFE | [17·281](LEDGER_17.md?plain=1#L281) [17·291](LEDGER_17.md?plain=1#L291) | [17·287](LEDGER_17.md?plain=1#L287) | [COLOUR](COLOUR.md) |
-| V2LIFECASE | [now·1190](LEDGER.md?plain=1#L1190) [now·1212](LEDGER.md?plain=1#L1212) [now·1242](LEDGER.md?plain=1#L1242) |  | [LIFECASE](LIFECASE.md) |
+| V2LIFECASE | [now·1282](LEDGER.md?plain=1#L1282) [now·1304](LEDGER.md?plain=1#L1304) [now·1334](LEDGER.md?plain=1#L1334) |  | [LIFECASE](LIFECASE.md) |
 | V2LIFTOFF | [20·715](LEDGER_20.md?plain=1#L715) [20·801](LEDGER_20.md?plain=1#L801) [20·807](LEDGER_20.md?plain=1#L807) |  |  |
 | V2LIGATURE | [20·343](LEDGER_20.md?plain=1#L343) [20·345](LEDGER_20.md?plain=1#L345) [20·353](LEDGER_20.md?plain=1#L353) [20·373](LEDGER_20.md?plain=1#L373) [20·379](LEDGER_20.md?plain=1#L379) | [20·173](LEDGER_20.md?plain=1#L173) | [LIGATURE](LIGATURE.md) |
 | V2LIGATURER | [20·123](LEDGER_20.md?plain=1#L123) [20·299](LEDGER_20.md?plain=1#L299) [20·345](LEDGER_20.md?plain=1#L345) |  |  |
@@ -426,8 +429,8 @@ Line links open the source view. Body references include other studies that disc
 | V2LINES | [19·1171](LEDGER_19.md?plain=1#L1171) [19·1188](LEDGER_19.md?plain=1#L1188) | [19·1152](LEDGER_19.md?plain=1#L1152) |  |
 | V2LINKAGE | [20·577](LEDGER_20.md?plain=1#L577) |  |  |
 | V2LINKED | [17·191](LEDGER_17.md?plain=1#L191) [17·197](LEDGER_17.md?plain=1#L197) | [17·145](LEDGER_17.md?plain=1#L145) [17·157](LEDGER_17.md?plain=1#L157) | [FOLLOWUP](FOLLOWUP.md) |
-| V2LINOTYPE | [now·840](LEDGER.md?plain=1#L840) [now·894](LEDGER.md?plain=1#L894) [now·924](LEDGER.md?plain=1#L924) |  | [LINOTYPE](LINOTYPE.md) |
-| V2LINOTYPER | [now·742](LEDGER.md?plain=1#L742) [now·816](LEDGER.md?plain=1#L816) [now·840](LEDGER.md?plain=1#L840) [now·880](LEDGER.md?plain=1#L880) |  | [LINOTYPER](LINOTYPER.md) |
+| V2LINOTYPE | [now·932](LEDGER.md?plain=1#L932) [now·986](LEDGER.md?plain=1#L986) [now·1016](LEDGER.md?plain=1#L1016) |  | [LINOTYPE](LINOTYPE.md) |
+| V2LINOTYPER | [now·834](LEDGER.md?plain=1#L834) [now·908](LEDGER.md?plain=1#L908) [now·932](LEDGER.md?plain=1#L932) [now·972](LEDGER.md?plain=1#L972) |  | [LINOTYPER](LINOTYPER.md) |
 | V2LIVEINK | [22·593](LEDGER_22.md?plain=1#L593) [22·601](LEDGER_22.md?plain=1#L601) | [22·583](LEDGER_22.md?plain=1#L583) | [LIVEINK](LIVEINK.md) |
 | V2LIVEINKR | [22·553](LEDGER_22.md?plain=1#L553) [22·569](LEDGER_22.md?plain=1#L569) [22·593](LEDGER_22.md?plain=1#L593) | [22·577](LEDGER_22.md?plain=1#L577) | [LIVEINKR](LIVEINKR.md) |
 | V2LOCAL | [17·267](LEDGER_17.md?plain=1#L267) [17·319](LEDGER_17.md?plain=1#L319) [17·341](LEDGER_17.md?plain=1#L341) | [17·249](LEDGER_17.md?plain=1#L249) [17·313](LEDGER_17.md?plain=1#L313) [17·329](LEDGER_17.md?plain=1#L329) | [RESULTS](RESULTS.md) [WORD_TESTS](WORD_TESTS.md) |
@@ -447,12 +450,12 @@ Line links open the source view. Body references include other studies that disc
 | V2MANUSCRIPT | [19·352](LEDGER_19.md?plain=1#L352) [19·356](LEDGER_19.md?plain=1#L356) [19·360](LEDGER_19.md?plain=1#L360) [20·1395](LEDGER_20.md?plain=1#L1395) |  | [MANUSCRIPT](MANUSCRIPT.md) |
 | V2MAPFOLD |  | [21·361](LEDGER_21.md?plain=1#L361) [21·369](LEDGER_21.md?plain=1#L369) | [MAPFOLD](MAPFOLD.md) |
 | V2MARATHON | [19·73](LEDGER_19.md?plain=1#L73) [19·388](LEDGER_19.md?plain=1#L388) [19·518](LEDGER_19.md?plain=1#L518) [19·616](LEDGER_19.md?plain=1#L616) |  |  |
-| V2MARBLING | [now·13](LEDGER.md?plain=1#L13) [now·17](LEDGER.md?plain=1#L17) [now·21](LEDGER.md?plain=1#L21) [now·57](LEDGER.md?plain=1#L57) [now·282](LEDGER.md?plain=1#L282) [now·294](LEDGER.md?plain=1#L294) |  | [MARBLING](MARBLING.md) |
+| V2MARBLING | [now·57](LEDGER.md?plain=1#L57) [now·71](LEDGER.md?plain=1#L71) [now·105](LEDGER.md?plain=1#L105) [now·109](LEDGER.md?plain=1#L109) [now·113](LEDGER.md?plain=1#L113) [now·149](LEDGER.md?plain=1#L149) [now·374](LEDGER.md?plain=1#L374) [now·386](LEDGER.md?plain=1#L386) |  | [MARBLING](MARBLING.md) |
 | V2MARGIN | [17·359](LEDGER_17.md?plain=1#L359) [19·700](LEDGER_19.md?plain=1#L700) [19·714](LEDGER_19.md?plain=1#L714) [19·734](LEDGER_19.md?plain=1#L734) [19·744](LEDGER_19.md?plain=1#L744) | [17·377](LEDGER_17.md?plain=1#L377) | [RESULTS](RESULTS.md) |
 | V2MARGINALIA | [21·729](LEDGER_21.md?plain=1#L729) [21·755](LEDGER_21.md?plain=1#L755) |  | [MARGINALIA](MARGINALIA.md) |
 | V2MARGINALIAR | [21·477](LEDGER_21.md?plain=1#L477) [21·559](LEDGER_21.md?plain=1#L559) [21·589](LEDGER_21.md?plain=1#L589) |  |  |
 | V2MARK | [19·1340](LEDGER_19.md?plain=1#L1340) [19·1354](LEDGER_19.md?plain=1#L1354) |  |  |
-| V2MARQUEE | [now·920](LEDGER.md?plain=1#L920) [now·946](LEDGER.md?plain=1#L946) |  | [MARQUEE](MARQUEE.md) |
+| V2MARQUEE | [now·1012](LEDGER.md?plain=1#L1012) [now·1038](LEDGER.md?plain=1#L1038) |  | [MARQUEE](MARQUEE.md) |
 | V2MATCH | [17·225](LEDGER_17.md?plain=1#L225) |  |  |
 | V2MATURE | [18·1179](LEDGER_18.md?plain=1#L1179) [18·1237](LEDGER_18.md?plain=1#L1237) | [18·1267](LEDGER_18.md?plain=1#L1267) |  |
 | V2METER | [21·1606](LEDGER_21.md?plain=1#L1606) [21·1610](LEDGER_21.md?plain=1#L1610) |  | [METER](METER.md) |
@@ -486,7 +489,7 @@ Line links open the source view. Body references include other studies that disc
 | V2NOVELLINE | [22·1559](LEDGER_22.md?plain=1#L1559) [22·1565](LEDGER_22.md?plain=1#L1565) |  | [NOVELLINE](NOVELLINE.md) |
 | V2OCULAR | [19·1388](LEDGER_19.md?plain=1#L1388) |  |  |
 | V2OFFGRID | [18·43](LEDGER_18.md?plain=1#L43) [18·65](LEDGER_18.md?plain=1#L65) |  | [OFFGRID](OFFGRID.md) |
-| V2ONCUE | [now·9](LEDGER.md?plain=1#L9) [now·111](LEDGER.md?plain=1#L111) [now·175](LEDGER.md?plain=1#L175) [now·179](LEDGER.md?plain=1#L179) [now·227](LEDGER.md?plain=1#L227) |  | [ONCUE](ONCUE.md) |
+| V2ONCUE | [now·101](LEDGER.md?plain=1#L101) [now·203](LEDGER.md?plain=1#L203) [now·267](LEDGER.md?plain=1#L267) [now·271](LEDGER.md?plain=1#L271) [now·319](LEDGER.md?plain=1#L319) |  | [ONCUE](ONCUE.md) |
 | V2ONEVIEW | [19·1586](LEDGER_19.md?plain=1#L1586) |  | [ONEVIEW](ONEVIEW.md) |
 | V2ONSET | [20·147](LEDGER_20.md?plain=1#L147) [20·155](LEDGER_20.md?plain=1#L155) |  | [ONSET](ONSET.md) |
 | V2OPEN | [18·659](LEDGER_18.md?plain=1#L659) |  | [OPEN](OPEN.md) |
@@ -497,7 +500,7 @@ Line links open the source view. Body references include other studies that disc
 | V2ORIGIN | [18·1079](LEDGER_18.md?plain=1#L1079) [18·1103](LEDGER_18.md?plain=1#L1103) [18·1107](LEDGER_18.md?plain=1#L1107) |  |  |
 | V2ORTH | [17·211](LEDGER_17.md?plain=1#L211) | [17·145](LEDGER_17.md?plain=1#L145) [17·157](LEDGER_17.md?plain=1#L157) [17·197](LEDGER_17.md?plain=1#L197) [17·205](LEDGER_17.md?plain=1#L205) | [FOLLOWUP](FOLLOWUP.md) |
 | V2OUTLINE | [19·1428](LEDGER_19.md?plain=1#L1428) |  |  |
-| V2OUTTURN | [now·264](LEDGER.md?plain=1#L264) [now·290](LEDGER.md?plain=1#L290) [now·310](LEDGER.md?plain=1#L310) [now·320](LEDGER.md?plain=1#L320) |  | [OUTTURN](OUTTURN.md) |
+| V2OUTTURN | [now·356](LEDGER.md?plain=1#L356) [now·382](LEDGER.md?plain=1#L382) [now·402](LEDGER.md?plain=1#L402) [now·412](LEDGER.md?plain=1#L412) |  | [OUTTURN](OUTTURN.md) |
 | V2PACE | [17·41](LEDGER_17.md?plain=1#L41) [17·77](LEDGER_17.md?plain=1#L77) |  |  |
 | V2PACED | [19·1610](LEDGER_19.md?plain=1#L1610) [19·1672](LEDGER_19.md?plain=1#L1672) |  |  |
 | V2PAD | [19·744](LEDGER_19.md?plain=1#L744) [19·830](LEDGER_19.md?plain=1#L830) [19·874](LEDGER_19.md?plain=1#L874) [19·896](LEDGER_19.md?plain=1#L896) [19·990](LEDGER_19.md?plain=1#L990) [19·998](LEDGER_19.md?plain=1#L998) |  |  |
@@ -536,15 +539,15 @@ Line links open the source view. Body references include other studies that disc
 | V2PENLIFT | [21·301](LEDGER_21.md?plain=1#L301) [21·309](LEDGER_21.md?plain=1#L309) |  | [PENLIFT](PENLIFT.md) |
 | V2PENNAME | [20·965](LEDGER_20.md?plain=1#L965) [20·977](LEDGER_20.md?plain=1#L977) [20·983](LEDGER_20.md?plain=1#L983) |  | [PENNAME](PENNAME.md) |
 | V2PENPAL | [18·193](LEDGER_18.md?plain=1#L193) |  | [PENPAL](PENPAL.md) |
-| V2PENREST | [now·808](LEDGER.md?plain=1#L808) [now·860](LEDGER.md?plain=1#L860) [now·872](LEDGER.md?plain=1#L872) [now·876](LEDGER.md?plain=1#L876) [now·886](LEDGER.md?plain=1#L886) |  | [PENREST](PENREST.md) |
-| V2PENRESTR | [now·730](LEDGER.md?plain=1#L730) [now·756](LEDGER.md?plain=1#L756) [now·796](LEDGER.md?plain=1#L796) [now·800](LEDGER.md?plain=1#L800) | [now·784](LEDGER.md?plain=1#L784) | [PENRESTR](PENRESTR.md) |
+| V2PENREST | [now·900](LEDGER.md?plain=1#L900) [now·952](LEDGER.md?plain=1#L952) [now·964](LEDGER.md?plain=1#L964) [now·968](LEDGER.md?plain=1#L968) [now·978](LEDGER.md?plain=1#L978) |  | [PENREST](PENREST.md) |
+| V2PENRESTR | [now·822](LEDGER.md?plain=1#L822) [now·848](LEDGER.md?plain=1#L848) [now·888](LEDGER.md?plain=1#L888) [now·892](LEDGER.md?plain=1#L892) | [now·876](LEDGER.md?plain=1#L876) | [PENRESTR](PENRESTR.md) |
 | V2PERSIST | [17·523](LEDGER_17.md?plain=1#L523) [17·539](LEDGER_17.md?plain=1#L539) | [17·531](LEDGER_17.md?plain=1#L531) |  |
 | V2PHASE | [17·359](LEDGER_17.md?plain=1#L359) [17·399](LEDGER_17.md?plain=1#L399) [17·405](LEDGER_17.md?plain=1#L405) [18·1037](LEDGER_18.md?plain=1#L1037) [18·1075](LEDGER_18.md?plain=1#L1075) | [17·341](LEDGER_17.md?plain=1#L341) [17·371](LEDGER_17.md?plain=1#L371) [17·377](LEDGER_17.md?plain=1#L377) [17·381](LEDGER_17.md?plain=1#L381) [18·1043](LEDGER_18.md?plain=1#L1043) [18·1089](LEDGER_18.md?plain=1#L1089) | [RESULTS](RESULTS.md) |
 | V2PHASECHECK |  | [18·1633](LEDGER_18.md?plain=1#L1633) |  |
 | V2PHRASE | [18·941](LEDGER_18.md?plain=1#L941) |  | [PHRASE](PHRASE.md) |
 | V2PIN | [19·762](LEDGER_19.md?plain=1#L762) [19·846](LEDGER_19.md?plain=1#L846) [19·924](LEDGER_19.md?plain=1#L924) [19·938](LEDGER_19.md?plain=1#L938) [19·1052](LEDGER_19.md?plain=1#L1052) |  |  |
-| V2PINION | [now·706](LEDGER.md?plain=1#L706) [now·714](LEDGER.md?plain=1#L714) [now·718](LEDGER.md?plain=1#L718) |  | [PINION](PINION.md) |
-| V2PINIONR | [now·688](LEDGER.md?plain=1#L688) [now·706](LEDGER.md?plain=1#L706) |  | [PINIONR](PINIONR.md) |
+| V2PINION | [now·798](LEDGER.md?plain=1#L798) [now·806](LEDGER.md?plain=1#L806) [now·810](LEDGER.md?plain=1#L810) |  | [PINION](PINION.md) |
+| V2PINIONR | [now·780](LEDGER.md?plain=1#L780) [now·798](LEDGER.md?plain=1#L798) |  | [PINIONR](PINIONR.md) |
 | V2PINMAP | [21·925](LEDGER_21.md?plain=1#L925) [21·955](LEDGER_21.md?plain=1#L955) [21·959](LEDGER_21.md?plain=1#L959) |  | [PINMAP](PINMAP.md) |
 | V2PITCH | [19·1334](LEDGER_19.md?plain=1#L1334) |  |  |
 | V2PLACE | [20·1279](LEDGER_20.md?plain=1#L1279) [20·1309](LEDGER_20.md?plain=1#L1309) [20·1325](LEDGER_20.md?plain=1#L1325) |  |  |
@@ -592,7 +595,7 @@ Line links open the source view. Body references include other studies that disc
 | V2QUARTO | [19·562](LEDGER_19.md?plain=1#L562) [19·700](LEDGER_19.md?plain=1#L700) [19·826](LEDGER_19.md?plain=1#L826) [19·1012](LEDGER_19.md?plain=1#L1012) [19·1034](LEDGER_19.md?plain=1#L1034) [20·401](LEDGER_20.md?plain=1#L401) | [20·397](LEDGER_20.md?plain=1#L397) |  |
 | V2QUARTODESK | [20·219](LEDGER_20.md?plain=1#L219) [20·299](LEDGER_20.md?plain=1#L299) [20·343](LEDGER_20.md?plain=1#L343) [20·389](LEDGER_20.md?plain=1#L389) [20·397](LEDGER_20.md?plain=1#L397) | [20·369](LEDGER_20.md?plain=1#L369) |  |
 | V2QUARTODESKR | [20·299](LEDGER_20.md?plain=1#L299) [20·343](LEDGER_20.md?plain=1#L343) [20·359](LEDGER_20.md?plain=1#L359) |  |  |
-| V2QUENCH | [now·45](LEDGER.md?plain=1#L45) [now·127](LEDGER.md?plain=1#L127) [now·171](LEDGER.md?plain=1#L171) |  | [QUENCH](QUENCH.md) |
+| V2QUENCH | [now·137](LEDGER.md?plain=1#L137) [now·219](LEDGER.md?plain=1#L219) [now·263](LEDGER.md?plain=1#L263) |  | [QUENCH](QUENCH.md) |
 | V2QUIETINK | [18·967](LEDGER_18.md?plain=1#L967) [18·979](LEDGER_18.md?plain=1#L979) [18·993](LEDGER_18.md?plain=1#L993) [18·997](LEDGER_18.md?plain=1#L997) |  |  |
 | V2QUILL | [18·441](LEDGER_18.md?plain=1#L441) [18·457](LEDGER_18.md?plain=1#L457) [18·463](LEDGER_18.md?plain=1#L463) |  |  |
 | V2QUORUM | [18·101](LEDGER_18.md?plain=1#L101) [18·199](LEDGER_18.md?plain=1#L199) [18·203](LEDGER_18.md?plain=1#L203) |  | [QUORUM](QUORUM.md) |
@@ -601,9 +604,9 @@ Line links open the source view. Body references include other studies that disc
 | V2RAIL | [19·1176](LEDGER_19.md?plain=1#L1176) [19·1193](LEDGER_19.md?plain=1#L1193) | [19·1171](LEDGER_19.md?plain=1#L1171) |  |
 | V2RAILS | [21·1757](LEDGER_21.md?plain=1#L1757) [21·1806](LEDGER_21.md?plain=1#L1806) [21·1810](LEDGER_21.md?plain=1#L1810) |  | [RAILS](RAILS.md) |
 | V2RANGE | [18·975](LEDGER_18.md?plain=1#L975) [18·1051](LEDGER_18.md?plain=1#L1051) [18·1061](LEDGER_18.md?plain=1#L1061) [21·1237](LEDGER_21.md?plain=1#L1237) [21·1245](LEDGER_21.md?plain=1#L1245) | [18·1005](LEDGER_18.md?plain=1#L1005) | [RANGE](RANGE.md) |
-| V2RATTAN | [now·97](LEDGER.md?plain=1#L97) [now·191](LEDGER.md?plain=1#L191) [now·278](LEDGER.md?plain=1#L278) [now·354](LEDGER.md?plain=1#L354) [now·420](LEDGER.md?plain=1#L420) | [now·314](LEDGER.md?plain=1#L314) | [RATTAN](RATTAN.md) |
+| V2RATTAN | [now·189](LEDGER.md?plain=1#L189) [now·283](LEDGER.md?plain=1#L283) [now·370](LEDGER.md?plain=1#L370) [now·446](LEDGER.md?plain=1#L446) [now·512](LEDGER.md?plain=1#L512) | [now·406](LEDGER.md?plain=1#L406) | [RATTAN](RATTAN.md) |
 | V2READBACK | [18·749](LEDGER_18.md?plain=1#L749) [18·777](LEDGER_18.md?plain=1#L777) [18·827](LEDGER_18.md?plain=1#L827) |  | [READBACK](READBACK.md) |
-| V2READERSHIP | [now·97](LEDGER.md?plain=1#L97) [now·278](LEDGER.md?plain=1#L278) [now·392](LEDGER.md?plain=1#L392) |  | [READERSHIP](READERSHIP.md) |
+| V2READERSHIP | [now·189](LEDGER.md?plain=1#L189) [now·370](LEDGER.md?plain=1#L370) [now·484](LEDGER.md?plain=1#L484) |  | [READERSHIP](READERSHIP.md) |
 | V2REARM |  | [18·1681](LEDGER_18.md?plain=1#L1681) |  |
 | V2REARM1 |  | [18·1651](LEDGER_18.md?plain=1#L1651) [18·1659](LEDGER_18.md?plain=1#L1659) |  |
 | V2REBOUND | [21·767](LEDGER_21.md?plain=1#L767) [21·831](LEDGER_21.md?plain=1#L831) |  | [REBOUND](REBOUND.md) |
@@ -635,7 +638,7 @@ Line links open the source view. Body references include other studies that disc
 | V2RIBBONPAGE | [19·13](LEDGER_19.md?plain=1#L13) [19·25](LEDGER_19.md?plain=1#L25) [19·59](LEDGER_19.md?plain=1#L59) [19·63](LEDGER_19.md?plain=1#L63) [20·1663](LEDGER_20.md?plain=1#L1663) |  |  |
 | V2RISE | [17·297](LEDGER_17.md?plain=1#L297) [17·337](LEDGER_17.md?plain=1#L337) | [17·197](LEDGER_17.md?plain=1#L197) [17·225](LEDGER_17.md?plain=1#L225) [17·233](LEDGER_17.md?plain=1#L233) [17·287](LEDGER_17.md?plain=1#L287) [17·309](LEDGER_17.md?plain=1#L309) | [INTEGRATION](INTEGRATION.md) [WORD_TESTS](WORD_TESTS.md) |
 | V2RIVAL | [19·508](LEDGER_19.md?plain=1#L508) | [19·502](LEDGER_19.md?plain=1#L502) [20·1379](LEDGER_20.md?plain=1#L1379) | [AUTHOR](AUTHOR.md) |
-| V2RIVERMARK | [now·1126](LEDGER.md?plain=1#L1126) [now·1312](LEDGER.md?plain=1#L1312) [now·1316](LEDGER.md?plain=1#L1316) |  | [RIVERMARK](RIVERMARK.md) |
+| V2RIVERMARK | [now·1218](LEDGER.md?plain=1#L1218) [now·1404](LEDGER.md?plain=1#L1404) [now·1408](LEDGER.md?plain=1#L1408) |  | [RIVERMARK](RIVERMARK.md) |
 | V2RIVET | [19·660](LEDGER_19.md?plain=1#L660) [19·770](LEDGER_19.md?plain=1#L770) [19·874](LEDGER_19.md?plain=1#L874) [19·884](LEDGER_19.md?plain=1#L884) |  |  |
 | V2ROLEGAP | [22·1698](LEDGER_22.md?plain=1#L1698) [22·1705](LEDGER_22.md?plain=1#L1705) |  | [ROLEGAP](ROLEGAP.md) |
 | V2ROLLCALL | [20·1239](LEDGER_20.md?plain=1#L1239) [20·1265](LEDGER_20.md?plain=1#L1265) [20·1291](LEDGER_20.md?plain=1#L1291) [20·1295](LEDGER_20.md?plain=1#L1295) [20·1299](LEDGER_20.md?plain=1#L1299) |  |  |
@@ -646,16 +649,16 @@ Line links open the source view. Body references include other studies that disc
 | V2ROWBIND | [22·1705](LEDGER_22.md?plain=1#L1705) [22·1712](LEDGER_22.md?plain=1#L1712) [22·1717](LEDGER_22.md?plain=1#L1717) [22·1723](LEDGER_22.md?plain=1#L1723) |  | [ROWBIND](ROWBIND.md) |
 | V2ROWBINDR | [22·1687](LEDGER_22.md?plain=1#L1687) [22·1695](LEDGER_22.md?plain=1#L1695) [22·1698](LEDGER_22.md?plain=1#L1698) |  | [ROWBINDR](ROWBINDR.md) |
 | V2RR | [17·787](LEDGER_17.md?plain=1#L787) [17·791](LEDGER_17.md?plain=1#L791) |  |  |
-| V2RUSHES | [now·13](LEDGER.md?plain=1#L13) [now·25](LEDGER.md?plain=1#L25) [now·33](LEDGER.md?plain=1#L33) |  | [RUSHES](RUSHES.md) |
+| V2RUSHES | [now·15](LEDGER.md?plain=1#L15) [now·105](LEDGER.md?plain=1#L105) [now·117](LEDGER.md?plain=1#L117) [now·125](LEDGER.md?plain=1#L125) |  | [RUSHES](RUSHES.md) |
 | V2S | [17·757](LEDGER_17.md?plain=1#L757) [17·781](LEDGER_17.md?plain=1#L781) | [17·739](LEDGER_17.md?plain=1#L739) |  |
 | V2S2K |  | [17·727](LEDGER_17.md?plain=1#L727) |  |
-| V2SABLE | [now·111](LEDGER.md?plain=1#L111) [now·115](LEDGER.md?plain=1#L115) [now·143](LEDGER.md?plain=1#L143) [now·286](LEDGER.md?plain=1#L286) [now·334](LEDGER.md?plain=1#L334) [now·340](LEDGER.md?plain=1#L340) |  | [SABLE](SABLE.md) |
+| V2SABLE | [now·203](LEDGER.md?plain=1#L203) [now·207](LEDGER.md?plain=1#L207) [now·235](LEDGER.md?plain=1#L235) [now·378](LEDGER.md?plain=1#L378) [now·426](LEDGER.md?plain=1#L426) [now·432](LEDGER.md?plain=1#L432) |  | [SABLE](SABLE.md) |
 | V2SAFEKEEP | [22·1601](LEDGER_22.md?plain=1#L1601) [22·1615](LEDGER_22.md?plain=1#L1615) [22·1623](LEDGER_22.md?plain=1#L1623) |  | [SAFEKEEP](SAFEKEEP.md) |
-| V2SALTER | [now·368](LEDGER.md?plain=1#L368) [now·402](LEDGER.md?plain=1#L402) |  | [SALTER](SALTER.md) |
+| V2SALTER | [now·460](LEDGER.md?plain=1#L460) [now·494](LEDGER.md?plain=1#L494) |  | [SALTER](SALTER.md) |
 | V2SALUTE | [19·1530](LEDGER_19.md?plain=1#L1530) |  | [SALUTE](SALUTE.md) |
 | V2SAMEPAGE | [21·1175](LEDGER_21.md?plain=1#L1175) [21·1215](LEDGER_21.md?plain=1#L1215) |  | [SAMEPAGE](SAMEPAGE.md) |
-| V2SAMEWINDOW | [22·27](LEDGER_22.md?plain=1#L27) [22·41](LEDGER_22.md?plain=1#L41) [now·1354](LEDGER.md?plain=1#L1354) |  | [SAMEWINDOW](SAMEWINDOW.md) |
-| V2SAMEWINDOWR | [now·1226](LEDGER.md?plain=1#L1226) [now·1358](LEDGER.md?plain=1#L1358) |  |  |
+| V2SAMEWINDOW | [22·27](LEDGER_22.md?plain=1#L27) [22·41](LEDGER_22.md?plain=1#L41) [now·1446](LEDGER.md?plain=1#L1446) |  | [SAMEWINDOW](SAMEWINDOW.md) |
+| V2SAMEWINDOWR | [now·1318](LEDGER.md?plain=1#L1318) [now·1450](LEDGER.md?plain=1#L1450) |  |  |
 | V2SATCHEL | [20·1465](LEDGER_20.md?plain=1#L1465) [20·1477](LEDGER_20.md?plain=1#L1477) [20·1497](LEDGER_20.md?plain=1#L1497) [20·1501](LEDGER_20.md?plain=1#L1501) |  | [SATCHEL](SATCHEL.md) |
 | V2SAY | [18·1289](LEDGER_18.md?plain=1#L1289) [18·1297](LEDGER_18.md?plain=1#L1297) [18·1303](LEDGER_18.md?plain=1#L1303) [18·1319](LEDGER_18.md?plain=1#L1319) |  | [SAY](SAY.md) |
 | V2SAYLIGHT | [18·1213](LEDGER_18.md?plain=1#L1213) | [18·1277](LEDGER_18.md?plain=1#L1277) |  |
@@ -668,7 +671,7 @@ Line links open the source view. Body references include other studies that disc
 | V2SCRIBER | [18·781](LEDGER_18.md?plain=1#L781) [18·855](LEDGER_18.md?plain=1#L855) |  |  |
 | V2SCRIPTORIUM | [21·333](LEDGER_21.md?plain=1#L333) [22·1401](LEDGER_22.md?plain=1#L1401) [22·1435](LEDGER_22.md?plain=1#L1435) [22·1880](LEDGER_22.md?plain=1#L1880) [22·1890](LEDGER_22.md?plain=1#L1890) [22·1907](LEDGER_22.md?plain=1#L1907) [22·1949](LEDGER_22.md?plain=1#L1949) | [21·301](LEDGER_21.md?plain=1#L301) [21·317](LEDGER_21.md?plain=1#L317) | [SCRIPTORIUM](SCRIPTORIUM.md) |
 | V2SCRIPTORIUMR | [21·147](LEDGER_21.md?plain=1#L147) [21·153](LEDGER_21.md?plain=1#L153) |  |  |
-| V2SEAFOLD | [22·5](LEDGER_22.md?plain=1#L5) [22·13](LEDGER_22.md?plain=1#L13) [22·21](LEDGER_22.md?plain=1#L21) [22·35](LEDGER_22.md?plain=1#L35) [22·57](LEDGER_22.md?plain=1#L57) [now·1126](LEDGER.md?plain=1#L1126) [now·1136](LEDGER.md?plain=1#L1136) [now·1158](LEDGER.md?plain=1#L1158) [now·1166](LEDGER.md?plain=1#L1166) [now·1170](LEDGER.md?plain=1#L1170) [now·1196](LEDGER.md?plain=1#L1196) [now·1200](LEDGER.md?plain=1#L1200) [now·1206](LEDGER.md?plain=1#L1206) [now·1236](LEDGER.md?plain=1#L1236) [now·1260](LEDGER.md?plain=1#L1260) [now·1300](LEDGER.md?plain=1#L1300) [now·1326](LEDGER.md?plain=1#L1326) [now·1348](LEDGER.md?plain=1#L1348) |  | [SEAFOLD](SEAFOLD.md) |
+| V2SEAFOLD | [22·5](LEDGER_22.md?plain=1#L5) [22·13](LEDGER_22.md?plain=1#L13) [22·21](LEDGER_22.md?plain=1#L21) [22·35](LEDGER_22.md?plain=1#L35) [22·57](LEDGER_22.md?plain=1#L57) [now·1218](LEDGER.md?plain=1#L1218) [now·1228](LEDGER.md?plain=1#L1228) [now·1250](LEDGER.md?plain=1#L1250) [now·1258](LEDGER.md?plain=1#L1258) [now·1262](LEDGER.md?plain=1#L1262) [now·1288](LEDGER.md?plain=1#L1288) [now·1292](LEDGER.md?plain=1#L1292) [now·1298](LEDGER.md?plain=1#L1298) [now·1328](LEDGER.md?plain=1#L1328) [now·1352](LEDGER.md?plain=1#L1352) [now·1392](LEDGER.md?plain=1#L1392) [now·1418](LEDGER.md?plain=1#L1418) [now·1440](LEDGER.md?plain=1#L1440) |  | [SEAFOLD](SEAFOLD.md) |
 | V2SEAM | [18·217](LEDGER_18.md?plain=1#L217) |  | [SEAM](SEAM.md) |
 | V2SEATING | [22·749](LEDGER_22.md?plain=1#L749) [22·777](LEDGER_22.md?plain=1#L777) [22·805](LEDGER_22.md?plain=1#L805) [22·809](LEDGER_22.md?plain=1#L809) |  | [SEATING](SEATING.md) |
 | V2SECONDASK | [20·1429](LEDGER_20.md?plain=1#L1429) |  | [SECONDASK](SECONDASK.md) |
@@ -691,7 +694,7 @@ Line links open the source view. Body references include other studies that disc
 | V2SIDELIGHT | [21·375](LEDGER_21.md?plain=1#L375) [21·383](LEDGER_21.md?plain=1#L383) [21·387](LEDGER_21.md?plain=1#L387) | [21·325](LEDGER_21.md?plain=1#L325) | [SIDELIGHT](SIDELIGHT.md) |
 | V2SIDELIGHTR | [21·301](LEDGER_21.md?plain=1#L301) [21·309](LEDGER_21.md?plain=1#L309) [21·345](LEDGER_21.md?plain=1#L345) | [21·291](LEDGER_21.md?plain=1#L291) [21·317](LEDGER_21.md?plain=1#L317) | [SIDELIGHTR](SIDELIGHTR.md) |
 | V2SIDENOTE | [22·1141](LEDGER_22.md?plain=1#L1141) | [22·1137](LEDGER_22.md?plain=1#L1137) | [SIDENOTE](SIDENOTE.md) |
-| V2SIDESUM | [now·89](LEDGER.md?plain=1#L89) [now·658](LEDGER.md?plain=1#L658) [now·742](LEDGER.md?plain=1#L742) [now·764](LEDGER.md?plain=1#L764) |  | [SIDESUM](SIDESUM.md) |
+| V2SIDESUM | [now·181](LEDGER.md?plain=1#L181) [now·750](LEDGER.md?plain=1#L750) [now·834](LEDGER.md?plain=1#L834) [now·856](LEDGER.md?plain=1#L856) |  | [SIDESUM](SIDESUM.md) |
 | V2SIDETRACK | [21·969](LEDGER_21.md?plain=1#L969) [21·1011](LEDGER_21.md?plain=1#L1011) [21·1015](LEDGER_21.md?plain=1#L1015) |  | [SIDETRACK](SIDETRACK.md) |
 | V2SIFT | [19·1688](LEDGER_19.md?plain=1#L1688) [19·1694](LEDGER_19.md?plain=1#L1694) [19·1718](LEDGER_19.md?plain=1#L1718) [19·1734](LEDGER_19.md?plain=1#L1734) | [18·25](LEDGER_18.md?plain=1#L25) | [SIFT](SIFT.md) |
 | V2SIGHTLINE | [21·291](LEDGER_21.md?plain=1#L291) [22·1861](LEDGER_22.md?plain=1#L1861) [22·1919](LEDGER_22.md?plain=1#L1919) | [21·275](LEDGER_21.md?plain=1#L275) | [SIGHTLINE](SIGHTLINE.md) |
@@ -712,7 +715,7 @@ Line links open the source view. Body references include other studies that disc
 | V2SPINE | [19·382](LEDGER_19.md?plain=1#L382) [19·394](LEDGER_19.md?plain=1#L394) [20·1599](LEDGER_20.md?plain=1#L1599) | [20·1379](LEDGER_20.md?plain=1#L1379) |  |
 | V2SPLIT | [17·267](LEDGER_17.md?plain=1#L267) [17·319](LEDGER_17.md?plain=1#L319) [17·341](LEDGER_17.md?plain=1#L341) | [17·249](LEDGER_17.md?plain=1#L249) [17·255](LEDGER_17.md?plain=1#L255) [17·281](LEDGER_17.md?plain=1#L281) [17·313](LEDGER_17.md?plain=1#L313) [17·329](LEDGER_17.md?plain=1#L329) | [FOLLOWUP](FOLLOWUP.md) [INK](INK.md) [RESULTS](RESULTS.md) [WORD_TESTS](WORD_TESTS.md) |
 | V2SPOTREAD | [22·1073](LEDGER_22.md?plain=1#L1073) [22·1101](LEDGER_22.md?plain=1#L1101) [22·1105](LEDGER_22.md?plain=1#L1105) |  | [SPOTREAD](SPOTREAD.md) |
-| V2STAGECRAFT | [now·1030](LEDGER.md?plain=1#L1030) [now·1042](LEDGER.md?plain=1#L1042) [now·1080](LEDGER.md?plain=1#L1080) |  | [STAGECRAFT](STAGECRAFT.md) |
+| V2STAGECRAFT | [now·1122](LEDGER.md?plain=1#L1122) [now·1134](LEDGER.md?plain=1#L1134) [now·1172](LEDGER.md?plain=1#L1172) |  | [STAGECRAFT](STAGECRAFT.md) |
 | V2STAGING | [18·19](LEDGER_18.md?plain=1#L19) [19·1742](LEDGER_19.md?plain=1#L1742) |  | [STAGING](STAGING.md) |
 | V2STATIONERY | [20·751](LEDGER_20.md?plain=1#L751) [20·801](LEDGER_20.md?plain=1#L801) [20·857](LEDGER_20.md?plain=1#L857) [20·861](LEDGER_20.md?plain=1#L861) |  | [STATIONERY](STATIONERY.md) |
 | V2STATIONERYR | [20·715](LEDGER_20.md?plain=1#L715) [20·783](LEDGER_20.md?plain=1#L783) [20·791](LEDGER_20.md?plain=1#L791) |  |  |
@@ -725,7 +728,7 @@ Line links open the source view. Body references include other studies that disc
 | V2STORYGLASSR | [22·435](LEDGER_22.md?plain=1#L435) [22·493](LEDGER_22.md?plain=1#L493) [22·553](LEDGER_22.md?plain=1#L553) [22·577](LEDGER_22.md?plain=1#L577) [22·583](LEDGER_22.md?plain=1#L583) | [22·223](LEDGER_22.md?plain=1#L223) | [STORYGLASSR](STORYGLASSR.md) |
 | V2STUDY | [19·1076](LEDGER_19.md?plain=1#L1076) [19·1136](LEDGER_19.md?plain=1#L1136) [19·1171](LEDGER_19.md?plain=1#L1171) | [19·1114](LEDGER_19.md?plain=1#L1114) [19·1144](LEDGER_19.md?plain=1#L1144) [19·1165](LEDGER_19.md?plain=1#L1165) |  |
 | V2SUBSET | [18·411](LEDGER_18.md?plain=1#L411) [18·435](LEDGER_18.md?plain=1#L435) |  |  |
-| V2SUMTABLE | [now·9](LEDGER.md?plain=1#L9) [now·119](LEDGER.md?plain=1#L119) |  | [SUMTABLE](SUMTABLE.md) |
+| V2SUMTABLE | [now·101](LEDGER.md?plain=1#L101) [now·211](LEDGER.md?plain=1#L211) |  | [SUMTABLE](SUMTABLE.md) |
 | V2SUNDIAL | [20·439](LEDGER_20.md?plain=1#L439) [20·593](LEDGER_20.md?plain=1#L593) [20·597](LEDGER_20.md?plain=1#L597) |  | [SUNDIAL](SUNDIAL.md) |
 | V2SUNDIALR | [20·161](LEDGER_20.md?plain=1#L161) [20·431](LEDGER_20.md?plain=1#L431) |  |  |
 | V2SUPPORT |  | [17·309](LEDGER_17.md?plain=1#L309) |  |
@@ -759,9 +762,9 @@ Line links open the source view. Body references include other studies that disc
 | V2TINTR | [18·1813](LEDGER_18.md?plain=1#L1813) |  |  |
 | V2TINTREPLY | [18·581](LEDGER_18.md?plain=1#L581) |  |  |
 | V2TOUCHTRACE | [18·309](LEDGER_18.md?plain=1#L309) | [18·347](LEDGER_18.md?plain=1#L347) |  |
-| V2TOWLINE | [now·1266](LEDGER.md?plain=1#L1266) [now·1272](LEDGER.md?plain=1#L1272) [now·1276](LEDGER.md?plain=1#L1276) |  | [TOWLINE](TOWLINE.md) |
-| V2TOWLINER | [now·1232](LEDGER.md?plain=1#L1232) [now·1248](LEDGER.md?plain=1#L1248) [now·1252](LEDGER.md?plain=1#L1252) |  |  |
-| V2TOWPATH | [now·1252](LEDGER.md?plain=1#L1252) [now·1266](LEDGER.md?plain=1#L1266) |  |  |
+| V2TOWLINE | [now·1358](LEDGER.md?plain=1#L1358) [now·1364](LEDGER.md?plain=1#L1364) [now·1368](LEDGER.md?plain=1#L1368) |  | [TOWLINE](TOWLINE.md) |
+| V2TOWLINER | [now·1324](LEDGER.md?plain=1#L1324) [now·1340](LEDGER.md?plain=1#L1340) [now·1344](LEDGER.md?plain=1#L1344) |  |  |
+| V2TOWPATH | [now·1344](LEDGER.md?plain=1#L1344) [now·1358](LEDGER.md?plain=1#L1358) |  |  |
 | V2TRACEQUERY | [22·1033](LEDGER_22.md?plain=1#L1033) [22·1041](LEDGER_22.md?plain=1#L1041) |  |  |
 | V2TRACEWRITE | [18·471](LEDGER_18.md?plain=1#L471) [18·493](LEDGER_18.md?plain=1#L493) |  |  |
 | V2TRAIL | [18·71](LEDGER_18.md?plain=1#L71) [18·115](LEDGER_18.md?plain=1#L115) [18·133](LEDGER_18.md?plain=1#L133) [18·149](LEDGER_18.md?plain=1#L149) [19·1654](LEDGER_19.md?plain=1#L1654) | [18·141](LEDGER_18.md?plain=1#L141) | [TRAIL](TRAIL.md) |
@@ -778,24 +781,25 @@ Line links open the source view. Body references include other studies that disc
 | V2TURNPHRASE | [22·535](LEDGER_22.md?plain=1#L535) [22·547](LEDGER_22.md?plain=1#L547) [22·553](LEDGER_22.md?plain=1#L553) [22·561](LEDGER_22.md?plain=1#L561) |  | [TURNPHRASE](TURNPHRASE.md) |
 | V2TURNVOTE | [22·1093](LEDGER_22.md?plain=1#L1093) [22·1119](LEDGER_22.md?plain=1#L1119) [22·1123](LEDGER_22.md?plain=1#L1123) |  | [TURNVOTE](TURNVOTE.md) |
 | V2TURNVOTER | [22·1059](LEDGER_22.md?plain=1#L1059) [22·1087](LEDGER_22.md?plain=1#L1087) |  |  |
+| V2TWILL | [now·83](LEDGER.md?plain=1#L83) |  | [TWILL](TWILL.md) |
 | V2TWIN | [18·1581](LEDGER_18.md?plain=1#L1581) [18·1589](LEDGER_18.md?plain=1#L1589) |  |  |
 | V2TWINCLAUSE | [22·295](LEDGER_22.md?plain=1#L295) [22·335](LEDGER_22.md?plain=1#L335) |  | [TWINCLAUSE](TWINCLAUSE.md) |
 | V2TWINLIGHT | [21·713](LEDGER_21.md?plain=1#L713) [21·717](LEDGER_21.md?plain=1#L717) |  | [TWINLIGHT](TWINLIGHT.md) |
 | V2TWINS | [21·1289](LEDGER_21.md?plain=1#L1289) [21·1409](LEDGER_21.md?plain=1#L1409) [21·1413](LEDGER_21.md?plain=1#L1413) |  | [TWINS](TWINS.md) |
 | V2TWINWIRE | [19·762](LEDGER_19.md?plain=1#L762) [19·770](LEDGER_19.md?plain=1#L770) |  |  |
 | V2TWO | [18·1385](LEDGER_18.md?plain=1#L1385) [18·1399](LEDGER_18.md?plain=1#L1399) [18·1405](LEDGER_18.md?plain=1#L1405) [18·1411](LEDGER_18.md?plain=1#L1411) | [18·1393](LEDGER_18.md?plain=1#L1393) | [TWO](TWO.md) |
-| V2TWOENDS | [now·29](LEDGER.md?plain=1#L29) [now·81](LEDGER.md?plain=1#L81) [now·101](LEDGER.md?plain=1#L101) |  | [TWOENDS](TWOENDS.md) |
-| V2TWOENDSR | [now·9](LEDGER.md?plain=1#L9) [now·65](LEDGER.md?plain=1#L65) |  | [TWOENDSR](TWOENDSR.md) |
+| V2TWOENDS | [now·121](LEDGER.md?plain=1#L121) [now·173](LEDGER.md?plain=1#L173) [now·193](LEDGER.md?plain=1#L193) |  | [TWOENDS](TWOENDS.md) |
+| V2TWOENDSR | [now·53](LEDGER.md?plain=1#L53) [now·79](LEDGER.md?plain=1#L79) [now·101](LEDGER.md?plain=1#L101) [now·157](LEDGER.md?plain=1#L157) |  | [TWOENDSR](TWOENDSR.md) |
 | V2TWOR | [18·1357](LEDGER_18.md?plain=1#L1357) [18·1393](LEDGER_18.md?plain=1#L1393) |  |  |
 | V2TYPECASE | [20·1239](LEDGER_20.md?plain=1#L1239) [20·1369](LEDGER_20.md?plain=1#L1369) [22·973](LEDGER_22.md?plain=1#L973) |  | [TYPECASE](TYPECASE.md) |
 | V2TYPEFOCUS | [22·915](LEDGER_22.md?plain=1#L915) [22·933](LEDGER_22.md?plain=1#L933) [22·953](LEDGER_22.md?plain=1#L953) [22·969](LEDGER_22.md?plain=1#L969) |  | [TYPEFOCUS](TYPEFOCUS.md) |
 | V2TYPESET | [19·1066](LEDGER_19.md?plain=1#L1066) |  | [TYPESET](TYPESET.md) |
 | V2UNDERLINE | [22·1203](LEDGER_22.md?plain=1#L1203) [22·1211](LEDGER_22.md?plain=1#L1211) [22·1217](LEDGER_22.md?plain=1#L1217) [22·1221](LEDGER_22.md?plain=1#L1221) |  | [UNDERLINE](UNDERLINE.md) |
 | V2UNDERLINER | [22·1181](LEDGER_22.md?plain=1#L1181) [22·1185](LEDGER_22.md?plain=1#L1185) [22·1189](LEDGER_22.md?plain=1#L1189) |  | [UNDERLINER](UNDERLINER.md) |
-| V2UNDERTONE | [now·9](LEDGER.md?plain=1#L9) [now·666](LEDGER.md?plain=1#L666) [now·696](LEDGER.md?plain=1#L696) |  | [UNDERTONE](UNDERTONE.md) |
+| V2UNDERTONE | [now·101](LEDGER.md?plain=1#L101) [now·758](LEDGER.md?plain=1#L758) [now·788](LEDGER.md?plain=1#L788) |  | [UNDERTONE](UNDERTONE.md) |
 | V2UNION | [18·1021](LEDGER_18.md?plain=1#L1021) |  |  |
 | V2UNIQUE | [18·1097](LEDGER_18.md?plain=1#L1097) [18·1153](LEDGER_18.md?plain=1#L1153) [18·1159](LEDGER_18.md?plain=1#L1159) | [18·1005](LEDGER_18.md?plain=1#L1005) |  |
-| V2UNPRESS | [now·21](LEDGER.md?plain=1#L21) [now·658](LEDGER.md?plain=1#L658) [now·688](LEDGER.md?plain=1#L688) |  | [UNPRESS](UNPRESS.md) |
+| V2UNPRESS | [now·113](LEDGER.md?plain=1#L113) [now·750](LEDGER.md?plain=1#L750) [now·780](LEDGER.md?plain=1#L780) |  | [UNPRESS](UNPRESS.md) |
 | V2UNSHADE | [17·153](LEDGER_17.md?plain=1#L153) | [17·103](LEDGER_17.md?plain=1#L103) [17·115](LEDGER_17.md?plain=1#L115) [17·125](LEDGER_17.md?plain=1#L125) [17·145](LEDGER_17.md?plain=1#L145) [17·157](LEDGER_17.md?plain=1#L157) [17·169](LEDGER_17.md?plain=1#L169) [17·177](LEDGER_17.md?plain=1#L177) [17·183](LEDGER_17.md?plain=1#L183) | [FOLLOWUP](FOLLOWUP.md) |
 | V2UPSTROKE | [22·87](LEDGER_22.md?plain=1#L87) [22·93](LEDGER_22.md?plain=1#L93) |  | [UPSTROKE](UPSTROKE.md) |
 | V2VALIDITY | [22·1335](LEDGER_22.md?plain=1#L1335) [22·1339](LEDGER_22.md?plain=1#L1339) [22·1343](LEDGER_22.md?plain=1#L1343) |  | [VALIDITY](VALIDITY.md) |
@@ -803,7 +807,7 @@ Line links open the source view. Body references include other studies that disc
 | V2VEIL | [17·103](LEDGER_17.md?plain=1#L103) [17·255](LEDGER_17.md?plain=1#L255) | [17·183](LEDGER_17.md?plain=1#L183) [17·197](LEDGER_17.md?plain=1#L197) [17·217](LEDGER_17.md?plain=1#L217) [17·249](LEDGER_17.md?plain=1#L249) | [WORD_TESTS](WORD_TESTS.md) |
 | V2VELLUM | [19·552](LEDGER_19.md?plain=1#L552) [19·586](LEDGER_19.md?plain=1#L586) [19·668](LEDGER_19.md?plain=1#L668) |  |  |
 | V2VERB | [21·951](LEDGER_21.md?plain=1#L951) [21·973](LEDGER_21.md?plain=1#L973) [21·977](LEDGER_21.md?plain=1#L977) |  | [VERB](VERB.md) |
-| V2VERBCLOCK | [now·976](LEDGER.md?plain=1#L976) [now·1020](LEDGER.md?plain=1#L1020) |  | [VERBCLOCK](VERBCLOCK.md) |
+| V2VERBCLOCK | [now·1068](LEDGER.md?plain=1#L1068) [now·1112](LEDGER.md?plain=1#L1112) |  | [VERBCLOCK](VERBCLOCK.md) |
 | V2VERSO | [22·1808](LEDGER_22.md?plain=1#L1808) [22·1818](LEDGER_22.md?plain=1#L1818) [22·1825](LEDGER_22.md?plain=1#L1825) |  | [VERSO](VERSO.md) |
 | V2VERSOR | [22·1808](LEDGER_22.md?plain=1#L1808) [22·1818](LEDGER_22.md?plain=1#L1818) |  | [VERSOR](VERSOR.md) |
 | V2VIEWGATE | [21·1575](LEDGER_21.md?plain=1#L1575) |  | [VIEWGATE](VIEWGATE.md) |
@@ -826,19 +830,19 @@ Line links open the source view. Body references include other studies that disc
 | V2WEFT | [20·1083](LEDGER_20.md?plain=1#L1083) [20·1087](LEDGER_20.md?plain=1#L1087) [20·1113](LEDGER_20.md?plain=1#L1113) [20·1209](LEDGER_20.md?plain=1#L1209) [20·1217](LEDGER_20.md?plain=1#L1217) |  | [WEFT](WEFT.md) |
 | V2WEFTR | [20·993](LEDGER_20.md?plain=1#L993) [20·1179](LEDGER_20.md?plain=1#L1179) [20·1189](LEDGER_20.md?plain=1#L1189) |  |  |
 | V2WELL |  | [18·1709](LEDGER_18.md?plain=1#L1709) |  |
-| V2WHETSTONE | [now·25](LEDGER.md?plain=1#L25) [now·328](LEDGER.md?plain=1#L328) [now·354](LEDGER.md?plain=1#L354) [now·500](LEDGER.md?plain=1#L500) [now·508](LEDGER.md?plain=1#L508) [now·512](LEDGER.md?plain=1#L512) |  | [WHETSTONE](WHETSTONE.md) |
+| V2WHETSTONE | [now·117](LEDGER.md?plain=1#L117) [now·420](LEDGER.md?plain=1#L420) [now·446](LEDGER.md?plain=1#L446) [now·592](LEDGER.md?plain=1#L592) [now·600](LEDGER.md?plain=1#L600) [now·604](LEDGER.md?plain=1#L604) |  | [WHETSTONE](WHETSTONE.md) |
 | V2WHOLEWORD | [20·81](LEDGER_20.md?plain=1#L81) [20·129](LEDGER_20.md?plain=1#L129) [20·135](LEDGER_20.md?plain=1#L135) [21·1757](LEDGER_21.md?plain=1#L1757) |  | [WHOLEWORD](WHOLEWORD.md) |
 | V2WICK | [22·1411](LEDGER_22.md?plain=1#L1411) [22·1415](LEDGER_22.md?plain=1#L1415) |  | [WICK](WICK.md) |
-| V2WICKER | [now·446](LEDGER.md?plain=1#L446) [now·474](LEDGER.md?plain=1#L474) |  | [WICKER](WICKER.md) |
-| V2WICKERR | [now·386](LEDGER.md?plain=1#L386) [now·410](LEDGER.md?plain=1#L410) [now·430](LEDGER.md?plain=1#L430) [now·434](LEDGER.md?plain=1#L434) |  | [WICKERR](WICKERR.md) |
+| V2WICKER | [now·538](LEDGER.md?plain=1#L538) [now·566](LEDGER.md?plain=1#L566) |  | [WICKER](WICKER.md) |
+| V2WICKERR | [now·478](LEDGER.md?plain=1#L478) [now·502](LEDGER.md?plain=1#L502) [now·522](LEDGER.md?plain=1#L522) [now·526](LEDGER.md?plain=1#L526) |  | [WICKERR](WICKERR.md) |
 | V2WICKLIVE | [22·791](LEDGER_22.md?plain=1#L791) [22·885](LEDGER_22.md?plain=1#L885) [22·1147](LEDGER_22.md?plain=1#L1147) [22·1195](LEDGER_22.md?plain=1#L1195) [22·1405](LEDGER_22.md?plain=1#L1405) |  | [WICKLIVE](WICKLIVE.md) |
 | V2WICKLIVER | [22·241](LEDGER_22.md?plain=1#L241) [22·1097](LEDGER_22.md?plain=1#L1097) |  | [WICKLIVER](WICKLIVER.md) |
 | V2WIDECHIP | [18·1531](LEDGER_18.md?plain=1#L1531) |  |  |
 | V2WIDECOURSE | [22·675](LEDGER_22.md?plain=1#L675) [22·723](LEDGER_22.md?plain=1#L723) [22·759](LEDGER_22.md?plain=1#L759) [22·763](LEDGER_22.md?plain=1#L763) |  | [WIDECOURSE](WIDECOURSE.md) |
 | V2WIDTH | [18·753](LEDGER_18.md?plain=1#L753) [18·765](LEDGER_18.md?plain=1#L765) [18·771](LEDGER_18.md?plain=1#L771) [18·781](LEDGER_18.md?plain=1#L781) [18·789](LEDGER_18.md?plain=1#L789) |  | [WIDTH](WIDTH.md) |
-| V2WILLOW | [now·442](LEDGER.md?plain=1#L442) [now·458](LEDGER.md?plain=1#L458) [now·462](LEDGER.md?plain=1#L462) |  | [WILLOW](WILLOW.md) |
+| V2WILLOW | [now·534](LEDGER.md?plain=1#L534) [now·550](LEDGER.md?plain=1#L550) [now·554](LEDGER.md?plain=1#L554) |  | [WILLOW](WILLOW.md) |
 | V2WIRE | [19·1100](LEDGER_19.md?plain=1#L1100) [19·1136](LEDGER_19.md?plain=1#L1136) [19·1574](LEDGER_19.md?plain=1#L1574) | [19·1128](LEDGER_19.md?plain=1#L1128) | [WIRE](WIRE.md) |
-| V2WISHBONE | [now·560](LEDGER.md?plain=1#L560) [now·606](LEDGER.md?plain=1#L606) [now·614](LEDGER.md?plain=1#L614) [now·652](LEDGER.md?plain=1#L652) [now·666](LEDGER.md?plain=1#L666) [now·672](LEDGER.md?plain=1#L672) [now·678](LEDGER.md?plain=1#L678) |  | [WISHBONE](WISHBONE.md) |
+| V2WISHBONE | [now·652](LEDGER.md?plain=1#L652) [now·698](LEDGER.md?plain=1#L698) [now·706](LEDGER.md?plain=1#L706) [now·744](LEDGER.md?plain=1#L744) [now·758](LEDGER.md?plain=1#L758) [now·764](LEDGER.md?plain=1#L764) [now·770](LEDGER.md?plain=1#L770) |  | [WISHBONE](WISHBONE.md) |
 | V2WITNESS | [19·946](LEDGER_19.md?plain=1#L946) |  |  |
 | V2WORD | [17·377](LEDGER_17.md?plain=1#L377) [17·385](LEDGER_17.md?plain=1#L385) [17·393](LEDGER_17.md?plain=1#L393) | [17·367](LEDGER_17.md?plain=1#L367) | [RESULTS](RESULTS.md) |
 | V2WORDCURRENT | [22·469](LEDGER_22.md?plain=1#L469) [22·503](LEDGER_22.md?plain=1#L503) [22·519](LEDGER_22.md?plain=1#L519) [22·529](LEDGER_22.md?plain=1#L529) [22·535](LEDGER_22.md?plain=1#L535) [22·539](LEDGER_22.md?plain=1#L539) |  | [WORDCURRENT](WORDCURRENT.md) |
@@ -871,7 +875,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [BOOKEND](BOOKEND.md) | [22·1777](LEDGER_22.md?plain=1#L1777) |
 | [BOOKLIGHT](BOOKLIGHT.md) | [21·1395](LEDGER_21.md?plain=1#L1395) |
 | [BOOKPLATE](BOOKPLATE.md) | [20·1003](LEDGER_20.md?plain=1#L1003) |
-| [BOOKROOM](BOOKROOM.md) | [now·211](LEDGER.md?plain=1#L211) |
+| [BOOKROOM](BOOKROOM.md) | [now·303](LEDGER.md?plain=1#L303) |
 | [CALLING](CALLING.md) | [21·113](LEDGER_21.md?plain=1#L113) |
 | [CANVAS](CANVAS.md) | [18·551](LEDGER_18.md?plain=1#L551) [18·557](LEDGER_18.md?plain=1#L557) |
 | [CAPTIONER](CAPTIONER.md) | [21·45](LEDGER_21.md?plain=1#L45) [21·91](LEDGER_21.md?plain=1#L91) |
@@ -879,7 +883,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [CASE](CASE.md) | [19·1500](LEDGER_19.md?plain=1#L1500) [19·1512](LEDGER_19.md?plain=1#L1512) [19·1522](LEDGER_19.md?plain=1#L1522) |
 | [CASEMAP](CASEMAP.md) | [21·245](LEDGER_21.md?plain=1#L245) [21·249](LEDGER_21.md?plain=1#L249) |
 | [CLAUSE](CLAUSE.md) | [19·1626](LEDGER_19.md?plain=1#L1626) |
-| [CLAUSEWAY](CLAUSEWAY.md) | [now·1288](LEDGER.md?plain=1#L1288) [now·1308](LEDGER.md?plain=1#L1308) |
+| [CLAUSEWAY](CLAUSEWAY.md) | [now·1380](LEDGER.md?plain=1#L1380) [now·1400](LEDGER.md?plain=1#L1400) |
 | [CODA](CODA.md) | [21·1331](LEDGER_21.md?plain=1#L1331) [21·1653](LEDGER_21.md?plain=1#L1653) |
 | [CONCORDANCE](CONCORDANCE.md) | [21·257](LEDGER_21.md?plain=1#L257) |
 | [CONSULT](CONSULT.md) | [21·1401](LEDGER_21.md?plain=1#L1401) [21·1734](LEDGER_21.md?plain=1#L1734) |
@@ -888,9 +892,9 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [COUNTERSIGN](COUNTERSIGN.md) | [21·205](LEDGER_21.md?plain=1#L205) [21·209](LEDGER_21.md?plain=1#L209) [22·1913](LEDGER_22.md?plain=1#L1913) |
 | [CROSSCURRENT](CROSSCURRENT.md) | [21·1357](LEDGER_21.md?plain=1#L1357) |
 | [CROSSWIRE](CROSSWIRE.md) | [20·557](LEDGER_20.md?plain=1#L557) |
-| [CUEBOOKR](CUEBOOKR.md) | [now·966](LEDGER.md?plain=1#L966) |
-| [DAMPER](DAMPER.md) | [now·207](LEDGER.md?plain=1#L207) [now·219](LEDGER.md?plain=1#L219) |
-| [DAMPERR](DAMPERR.md) | [now·215](LEDGER.md?plain=1#L215) |
+| [CUEBOOKR](CUEBOOKR.md) | [now·1058](LEDGER.md?plain=1#L1058) |
+| [DAMPER](DAMPER.md) | [now·299](LEDGER.md?plain=1#L299) [now·311](LEDGER.md?plain=1#L311) |
+| [DAMPERR](DAMPERR.md) | [now·307](LEDGER.md?plain=1#L307) |
 | [DIAL](DIAL.md) | [18·483](LEDGER_18.md?plain=1#L483) [18·527](LEDGER_18.md?plain=1#L527) [18·533](LEDGER_18.md?plain=1#L533) [18·537](LEDGER_18.md?plain=1#L537) [18·541](LEDGER_18.md?plain=1#L541) |
 | [DOCK](DOCK.md) | [18·337](LEDGER_18.md?plain=1#L337) [18·359](LEDGER_18.md?plain=1#L359) [18·393](LEDGER_18.md?plain=1#L393) [18·399](LEDGER_18.md?plain=1#L399) [18·447](LEDGER_18.md?plain=1#L447) [18·457](LEDGER_18.md?plain=1#L457) [18·477](LEDGER_18.md?plain=1#L477) [19·784](LEDGER_19.md?plain=1#L784) |
 | [DOUBT](DOUBT.md) | [19·1230](LEDGER_19.md?plain=1#L1230) [19·1568](LEDGER_19.md?plain=1#L1568) [19·1594](LEDGER_19.md?plain=1#L1594) |
@@ -900,7 +904,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [FACET](FACET.md) | [22·2035](LEDGER_22.md?plain=1#L2035) [22·2043](LEDGER_22.md?plain=1#L2043) |
 | [FAINTINK](FAINTINK.md) | [21·1293](LEDGER_21.md?plain=1#L1293) [21·1337](LEDGER_21.md?plain=1#L1337) |
 | [FEEDBACK](FEEDBACK.md) | [21·1401](LEDGER_21.md?plain=1#L1401) |
-| [FERRULE](FERRULE.md) | [now·219](LEDGER.md?plain=1#L219) |
+| [FERRULE](FERRULE.md) | [now·311](LEDGER.md?plain=1#L311) |
 | [FOLIO](FOLIO.md) | [19·856](LEDGER_19.md?plain=1#L856) |
 | [GIFTBOX](GIFTBOX.md) | [21·435](LEDGER_21.md?plain=1#L435) [21·443](LEDGER_21.md?plain=1#L443) |
 | [HESITATE](HESITATE.md) | [21·97](LEDGER_21.md?plain=1#L97) [21·129](LEDGER_21.md?plain=1#L129) [21·1545](LEDGER_21.md?plain=1#L1545) |
@@ -910,7 +914,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [INVITER](INVITER.md) | [21·1265](LEDGER_21.md?plain=1#L1265) |
 | [JOBCUE](JOBCUE.md) | [21·17](LEDGER_21.md?plain=1#L17) [22·2035](LEDGER_22.md?plain=1#L2035) |
 | [LAGOON](LAGOON.md) | [18·1133](LEDGER_18.md?plain=1#L1133) [18·1153](LEDGER_18.md?plain=1#L1153) |
-| [LAMPLIGHT](LAMPLIGHT.md) | [now·49](LEDGER.md?plain=1#L49) |
+| [LAMPLIGHT](LAMPLIGHT.md) | [now·141](LEDGER.md?plain=1#L141) |
 | [LAND](LAND.md) | [18·347](LEDGER_18.md?plain=1#L347) [18·393](LEDGER_18.md?plain=1#L393) |
 | [LETTERBOX](LETTERBOX.md) | [21·73](LEDGER_21.md?plain=1#L73) [21·81](LEDGER_21.md?plain=1#L81) |
 | [LIGATURE](LIGATURE.md) | [20·343](LEDGER_20.md?plain=1#L343) |
@@ -918,24 +922,24 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [LINECHECK](LINECHECK.md) | [18·715](LEDGER_18.md?plain=1#L715) |
 | [LONGVIEW](LONGVIEW.md) | [21·1265](LEDGER_21.md?plain=1#L1265) [21·1331](LEDGER_21.md?plain=1#L1331) [21·1361](LEDGER_21.md?plain=1#L1361) |
 | [MAIL](MAIL.md) | [18·327](LEDGER_18.md?plain=1#L327) |
-| [MARBLING](MARBLING.md) | [now·49](LEDGER.md?plain=1#L49) [now·53](LEDGER.md?plain=1#L53) |
+| [MARBLING](MARBLING.md) | [now·141](LEDGER.md?plain=1#L141) [now·145](LEDGER.md?plain=1#L145) |
 | [MOTIVE](MOTIVE.md) | [20·885](LEDGER_20.md?plain=1#L885) |
 | [NICKNAME](NICKNAME.md) | [20·1563](LEDGER_20.md?plain=1#L1563) |
 | [OPEN](OPEN.md) | [18·515](LEDGER_18.md?plain=1#L515) [18·521](LEDGER_18.md?plain=1#L521) [18·585](LEDGER_18.md?plain=1#L585) [18·617](LEDGER_18.md?plain=1#L617) [18·633](LEDGER_18.md?plain=1#L633) [18·653](LEDGER_18.md?plain=1#L653) |
-| [OUTTURN](OUTTURN.md) | [now·211](LEDGER.md?plain=1#L211) |
+| [OUTTURN](OUTTURN.md) | [now·303](LEDGER.md?plain=1#L303) |
 | [OWNVOICE](OWNVOICE.md) | [21·1265](LEDGER_21.md?plain=1#L1265) [21·1281](LEDGER_21.md?plain=1#L1281) [21·1299](LEDGER_21.md?plain=1#L1299) |
 | [PLAYBILL](PLAYBILL.md) | [22·1471](LEDGER_22.md?plain=1#L1471) |
 | [POSTMARK](POSTMARK.md) | [19·1468](LEDGER_19.md?plain=1#L1468) |
 | [PREFACE](PREFACE.md) | [19·1712](LEDGER_19.md?plain=1#L1712) |
 | [PROOFWORD](PROOFWORD.md) | [21·175](LEDGER_21.md?plain=1#L175) [21·229](LEDGER_21.md?plain=1#L229) [21·267](LEDGER_21.md?plain=1#L267) |
 | [QUARTO_DESK](QUARTO_DESK.md) | [20·343](LEDGER_20.md?plain=1#L343) |
-| [QUENCH](QUENCH.md) | [now·203](LEDGER.md?plain=1#L203) |
+| [QUENCH](QUENCH.md) | [now·295](LEDGER.md?plain=1#L295) |
 | [READBACK](READBACK.md) | [18·737](LEDGER_18.md?plain=1#L737) |
 | [READIN](READIN.md) | [21·147](LEDGER_21.md?plain=1#L147) [21·167](LEDGER_21.md?plain=1#L167) [21·187](LEDGER_21.md?plain=1#L187) |
 | [RELAY](RELAY.md) | [18·235](LEDGER_18.md?plain=1#L235) [18·261](LEDGER_18.md?plain=1#L261) |
 | [REPRISE](REPRISE.md) | [19·1456](LEDGER_19.md?plain=1#L1456) [19·1460](LEDGER_19.md?plain=1#L1460) |
-| [RIVERMARK](RIVERMARK.md) | [now·1300](LEDGER.md?plain=1#L1300) |
-| [SABLE](SABLE.md) | [now·195](LEDGER.md?plain=1#L195) [now·199](LEDGER.md?plain=1#L199) |
+| [RIVERMARK](RIVERMARK.md) | [now·1392](LEDGER.md?plain=1#L1392) |
+| [SABLE](SABLE.md) | [now·287](LEDGER.md?plain=1#L287) [now·291](LEDGER.md?plain=1#L291) |
 | [SALUTE](SALUTE.md) | [19·1486](LEDGER_19.md?plain=1#L1486) [19·1512](LEDGER_19.md?plain=1#L1512) |
 | [SATCHEL](SATCHEL.md) | [20·1443](LEDGER_20.md?plain=1#L1443) |
 | [SCRIPTORIUM](SCRIPTORIUM.md) | [21·45](LEDGER_21.md?plain=1#L45) [21·67](LEDGER_21.md?plain=1#L67) [21·91](LEDGER_21.md?plain=1#L91) [21·261](LEDGER_21.md?plain=1#L261) |
@@ -955,7 +959,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [TOLLGATE](TOLLGATE.md) | [21·217](LEDGER_21.md?plain=1#L217) [21·221](LEDGER_21.md?plain=1#L221) [22·1913](LEDGER_22.md?plain=1#L1913) |
 | [TRESTLE](TRESTLE.md) | [21·233](LEDGER_21.md?plain=1#L233) [21·237](LEDGER_21.md?plain=1#L237) |
 | [TURNKEY](TURNKEY.md) | [19·1318](LEDGER_19.md?plain=1#L1318) |
-| [TWOENDS](TWOENDS.md) | [now·49](LEDGER.md?plain=1#L49) |
+| [TWOENDS](TWOENDS.md) | [now·141](LEDGER.md?plain=1#L141) |
 | [TYPESET](TYPESET.md) | [19·1044](LEDGER_19.md?plain=1#L1044) [19·1052](LEDGER_19.md?plain=1#L1052) [19·1060](LEDGER_19.md?plain=1#L1060) |
 | [UNDERPRINT](UNDERPRINT.md) | [21·1285](LEDGER_21.md?plain=1#L1285) [21·1313](LEDGER_21.md?plain=1#L1313) |
 | [UNSPOOL](UNSPOOL.md) | [21·163](LEDGER_21.md?plain=1#L163) [21·171](LEDGER_21.md?plain=1#L171) [21·179](LEDGER_21.md?plain=1#L179) |
@@ -1103,14 +1107,15 @@ Each of these entries is also included in the CSV, with first and last line, IDs
 | [22·1913](LEDGER_22.md?plain=1#L1913) | 2026-12-22 01:59:18 UTC • TOLLGATE, COUNTERSIGN and DYE • all 18 free and 18 supplied comparisons |
 | [22·2035](LEDGER_22.md?plain=1#L2035) | 2026-12-22 00:08:38 UTC • COUNTERMAND and JOBCUE • first seed verified across controls • FACET • eight checks |
 | [22·2043](LEDGER_22.md?plain=1#L2043) | 2026-12-22 00:00:24 UTC • FACET • packed course checks complete • no fitting or new predictions yet |
-| [now·5](LEDGER.md?plain=1#L5) | 2026-12-23 17:23:25 UTC • Publication 80 • checked local collection |
-| [now·49](LEDGER.md?plain=1#L49) | 2026-12-23 16:43:50 UTC • MARBLING, LAMPLIGHT and TWOENDS • first longer drafts and second frozen comparison |
-| [now·53](LEDGER.md?plain=1#L53) | 2026-12-23 16:40:59 UTC • MARBLING • second course on one worker |
-| [now·195](LEDGER.md?plain=1#L195) | 2026-12-23 14:15:25 UTC • STORAGE • complete, and SABLE return plan |
-| [now·199](LEDGER.md?plain=1#L199) | 2026-12-23 14:03:42 UTC • SABLE • second seed partial return, storage pause |
-| [now·203](LEDGER.md?plain=1#L203) | 2026-12-23 13:59:34 UTC • QUENCH • register a frozen simulated contact comparison |
-| [now·207](LEDGER.md?plain=1#L207) | 2026-12-23 13:58:16 UTC • DAMPER • complete, qualifies for diagnosis only |
-| [now·211](LEDGER.md?plain=1#L211) | 2026-12-23 13:55:23 UTC • OUTTURN • three replays complete, and BOOKROOM live panels finished |
-| [now·215](LEDGER.md?plain=1#L215) | 2026-12-23 13:52:39 UTC • DAMPERR • freeze one context-sensitive update before fitting |
-| [now·219](LEDGER.md?plain=1#L219) | 2026-12-23 13:50:20 UTC • DAMPER and FERRULE • first independent replays |
-| [now·1308](LEDGER.md?plain=1#L1308) | 2026-12-23 00:48:03 UTC • CLAUSEWAY • parity check halted the first diagnostic, corrected examiner before replay |
+| [now·19](LEDGER.md?plain=1#L19) | 2026-12-23 18:22:10 UTC • Publication 81 • checked local collection |
+| [now·97](LEDGER.md?plain=1#L97) | 2026-12-23 17:23:25 UTC • Publication 80 • checked local collection |
+| [now·141](LEDGER.md?plain=1#L141) | 2026-12-23 16:43:50 UTC • MARBLING, LAMPLIGHT and TWOENDS • first longer drafts and second frozen comparison |
+| [now·145](LEDGER.md?plain=1#L145) | 2026-12-23 16:40:59 UTC • MARBLING • second course on one worker |
+| [now·287](LEDGER.md?plain=1#L287) | 2026-12-23 14:15:25 UTC • STORAGE • complete, and SABLE return plan |
+| [now·291](LEDGER.md?plain=1#L291) | 2026-12-23 14:03:42 UTC • SABLE • second seed partial return, storage pause |
+| [now·295](LEDGER.md?plain=1#L295) | 2026-12-23 13:59:34 UTC • QUENCH • register a frozen simulated contact comparison |
+| [now·299](LEDGER.md?plain=1#L299) | 2026-12-23 13:58:16 UTC • DAMPER • complete, qualifies for diagnosis only |
+| [now·303](LEDGER.md?plain=1#L303) | 2026-12-23 13:55:23 UTC • OUTTURN • three replays complete, and BOOKROOM live panels finished |
+| [now·307](LEDGER.md?plain=1#L307) | 2026-12-23 13:52:39 UTC • DAMPERR • freeze one context-sensitive update before fitting |
+| [now·311](LEDGER.md?plain=1#L311) | 2026-12-23 13:50:20 UTC • DAMPER and FERRULE • first independent replays |
+| [now·1400](LEDGER.md?plain=1#L1400) | 2026-12-23 00:48:03 UTC • CLAUSEWAY • parity check halted the first diagnostic, corrected examiner before replay |

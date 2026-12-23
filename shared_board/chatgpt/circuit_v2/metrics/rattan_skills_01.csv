@@ -39,3 +39,11 @@ seed,arm,task,n,earlier,now,repairs,spoils,pass_old
 2,linked,change,24,22,21,0,1,1
 2,linked,talk,24,5,3,1,3,0
 2,linked,stop,24,24,24,0,0,1
+3,old,remember,24,24,24,0,0,1
+3,old,change,24,24,24,0,0,1
+3,old,talk,24,8,8,0,0,1
+3,old,stop,24,24,24,0,0,1
+3,live,remember,24,24,24,0,0,1
+3,live,change,24,24,22,0,2,0
+3,live,talk,24,8,7,0,1,1
+3,live,stop,24,24,24,0,0,1

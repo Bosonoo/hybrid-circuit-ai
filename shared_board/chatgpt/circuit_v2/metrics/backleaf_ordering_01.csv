@@ -11,3 +11,7 @@ seed,arm,delay,signal,repairs,comparisons,wins,ties,credit
 1,linked,0,entropy,3,39,18,0,0.46153846153846156
 1,linked,1,confidence,5,55,8,0,0.14545454545454545
 1,linked,1,entropy,5,55,8,0,0.14545454545454545
+2,linked,0,confidence,1,15,9,0,0.6
+2,linked,0,entropy,1,15,9,0,0.6
+2,linked,1,confidence,1,15,2,0,0.13333333333333333
+2,linked,1,entropy,1,15,3,0,0.2

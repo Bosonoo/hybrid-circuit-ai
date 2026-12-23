@@ -34,3 +34,9 @@ The four interrupted repairs **all worked with another story on the page as well
 Immediate name scores out of 16 were 11 unaided, 9 with an empty page, 14 with its own page and 9 with the other page. After the greeting they were 8 / 7 / 13 / 9. Looking at its own work then repaired five answers without spoiling a correct one. **Only one** of those five needed the matching page, missing the registered minimum of three. In three separate cases the answer changed to the name of the other page's character when that page appeared. The two confidence measures each ranked only 8/55 repair versus non-repair comparisons in the expected direction.
 
 Previous job and tool accuracy in the same order was 7 / 5 / 9 / 5 of 32. All four conditions kept quiet in all 16 required silences. This is evidence for content sensitivity in some histories, with just one page-specific interrupted repair. The examiner still chose the time of inspection.
+
+## Second author's two versions
+
+The same four conditions are no inspection, empty, own and exchanged page. Before interruption the original scored 16/16 names throughout. After it the scores were 15 / 15 / 16 / 7. Its single repair also happened with an empty page. Nine answers followed the alternative name under exchange. The linked writer scored 13 / 13 / 14 / 15 then 13 / 13 / 14 / 11. On that second group one repair specifically required the matching page, and two correct answers with the right page switched to the alternative's name after exchange.
+
+There is a bigger problem on the same histories. The original was quiet on 5 / 4 / 3 / 3 of 16 and the linked version on 4 / 5 / 2 / 4. Job and tool responses were 6 / 6 / 6 / 5 versus 4 / 4 / 3 / 4 out of 32. Both fail. Showing a model its earlier words can change an answer. Supplying the page in this test makes no claim that either model decided to go back.

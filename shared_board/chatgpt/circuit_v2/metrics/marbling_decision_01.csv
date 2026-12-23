@@ -3,3 +3,11 @@ seed,arm,remember,change,talk,stop,loss,retention,draft,benefit,promote
 1,plain,24,17,8,24,4,0,0,0,0
 1,future,24,18,8,24,3,0,0,0,0
 1,crossed,24,17,8,24,4,0,0,0,0
+2,original,19,19,2,0,0,0,0,0,0
+2,plain,24,20,6,24,-1,0,0,0,0
+2,future,23,20,6,24,-1,0,0,0,0
+2,crossed,24,20,6,24,-1,0,0,0,0
+3,original,22,21,2,0,0,0,0,0,0
+3,plain,24,23,8,21,-2,0,0,0,0
+3,future,24,23,8,23,-2,0,0,0,0
+3,crossed,24,23,8,21,-2,0,0,0,0

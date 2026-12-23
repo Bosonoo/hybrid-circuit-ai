@@ -768,3 +768,11 @@ All four policies finished, including a full replay on each, with 62,730,915 che
 ## MARBLING third order • 23 December UTC
 
 The first two workers were gone. The new provider check at 17:10:36 counted 43 closed contracts with USD 29.432 posted and 38.44426 protected. The independent timer was armed at 17:10:53 before the third order bound at 17:11:12. RTX 4090, USD 0.400000 per hour plus 0.008889 for disk. The 9,000 second independent cutoff, setup, transfers, evaluation and margin remain unchanged. Ceiling forecast USD 1.790625375, USD 5.61137625 held across this study, USD 69.66689 across the project with the third reservation. These are protections against late charges. Release immediately after verified return or on failure.
+
+## MARBLING third return • 23 December 17:41 UTC
+
+Order to confirmed removal took 1,822.664 seconds. Recovered all 62,916,890 bytes before removal at 17:41:13 UTC. The 17:41:42 provider check confirmed 44/44 closed and zero live project workers, two unrelated stopped resources untouched. In order, USD 0.289 / 0.189 / 0.205 visible on these three contracts, USD 0.683 summed. Project USD 29.637 on 132 attributable entries. Continue to protect USD 40.02989 for delayed charges, contingencies and other provisions, or USD 69.66689 total. The protected portion is an upper allowance and may change as charges settle.
+
+## CHAPBOOK first order • 23 December 18:25 UTC
+
+Eligible RTX 4090, USD 0.40/hour compute and 0.010667/hour disk, USD 0.006511 per GB each way. The independent 9,000-second cutoff was active before ordering. First CHAPBOOK contract bound at 18:25:52 UTC with USD 1.796626125 protected for this run including transfer, evaluation, setup, idle time and margin. Total project exposure with provisions USD 71.46352, of which USD 29.637 had already posted. Only the verified public and synthetic parent export, reproducible numerical lessons and allowed programs. No local memory, optimiser, private words or screen. Release on failure or checked return. The numerical tables in this cut precede the first full course.

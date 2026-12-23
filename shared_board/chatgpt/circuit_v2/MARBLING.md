@@ -75,3 +75,13 @@ The losslessly packed seed-two lesson appendix reached the worker and matched af
 Each condition passed 12/12 on local reload. For earlier then changed wording, 48 each, the old author got 0 and 0 for structure. The longer plain lessons gave 43 and 37, aligned forecasting 40 and 27, crossed forecasting 47 and 41. On familiar wording 43 of the plain texts answered with the right name, three with the right object. One of 48 gave the working action. A single plain story on changed wording met the three fact test. The crossed course also had one. No story on any arm got through the full linked event check or the complete visit. On familiar stories 755 of 947 plain sentences matched practice. Nine stories on aligned forecasting had the repeated-span flag, zero on plain.
 
 Earlier memory was 19/24 and 19/24 on changes. Plain, forecast and crossed got 24/23/24 on memory and each 20 on changes. All three gave 6/24 ordinary replies and 24/24 stops versus 2/24 and 0/24 before. This is a real gain on stopping on these text tests. Accurate open conversation remains a separate unsolved problem.
+
+## Third transfer
+
+The third author completed the three lessons in 102.589, 100.354 and 99.816 seconds on the temporary worker, in plain, future and crossed order. All four evaluations ran twice. The receiver checked 62,916,890 bytes before releasing the worker. See [costs](COSTS.md). These checks do not measure whether a reader would enjoy the stories.
+
+## Third replay and conclusion
+
+Each of the four returned versions matched all twelve local checks. The earlier writer, plain practice, future prediction and crossed targets gave 1 / 48 / 38 / 44 familiar structures and 0 / 41 / 22 / 35 on changed wording out of 48 each. In the familiar set, plain had 42 correct name answers, five correct item answers and no registered working actions. On changed wording, plain had 44 names, one item and five working actions. One familiar forecast story met the plot check. There were no complete connected histories. Plain earlier memory, changes, conversation and stopping were 24 / 23 / 8 / 21 out of 24 versus 22 / 21 / 2 / 0 originally. Aligned and crossed each had 24 / 23 / 8, then 23 and 21 respectively for stopping.
+
+For the three plain fits combined, 137 of 144 familiar outputs had the required structure. Of 3,007 scored sentences 2,482 matched practice under the specified check, including 843 of 1,045 on seed three. A reader can follow parts of the writing, particularly over a few lines of action. The learned details sometimes make the wrong story easier to read. The full connection and visit requirements failed. Compare [masked readings](LAMPLIGHT.md) before treating a structural gain as a writer improvement.

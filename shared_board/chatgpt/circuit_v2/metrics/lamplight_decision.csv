@@ -3,3 +3,11 @@ seed,track,arm,strict,readable,fidelity,continuity,cause,ending,distinct,total,p
 1,taught,future,0,-1,0,-2,1,1,0,-1,0
 1,open,plain,3,0,0,2,4,2,2,10,0
 1,open,future,1,-1,-1,-2,-1,0,-1,-6,0
+2,taught,plain,4,2,4,3,3,3,3,18,1
+2,taught,future,0,0,0,-1,-1,-2,-2,-5,0
+2,open,plain,1,-3,-3,1,3,1,-1,-2,0
+2,open,future,3,0,1,1,-1,0,1,3,0
+3,taught,plain,4,4,3,3,6,4,2,22,1
+3,taught,future,0,-2,-1,-2,-4,-3,-2,-14,0
+3,open,plain,2,-1,1,2,1,1,2,6,0
+3,open,future,1,0,-1,-1,0,0,-2,-4,0

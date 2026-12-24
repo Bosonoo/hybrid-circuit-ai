@@ -2,6 +2,54 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 01:20:56 UTC • SOURCEVIEWR, TENOR, CHARGEWELL and ROLELENS • partial replays
+
+First seed on four repeated desk stories. SOURCEVIEWR's risk current looked back 14 times and recovered seven of seven missed name replies from the 16 questions, tying the expected repair from cost-matched chance. No delivered typing claim. TENOR preserves all 48 return drafts in the first pair of parent intervention tests and corrects 36 and 37 name endings, also matched by the GRU gate. Its taught complete responses on new four-way openings are only 32, 4 and 70 of 256. CHARGEWELL normalisation lifts 289 to 445 of 864 in the delayed gate on the changed panel, with zero full groups and additional wrong replacements. ROLELENS under changed wording shows job information readable in 30/48 after the second pass then 7/48 after compression, 4/48 in the outgoing signal, 21/48 actually written. Privileged diagnostic only. Details and exact replay commands in the four study files. No new charge or promotion.
+
+## 2026-12-24 01:12:18 UTC • ROLELENS • registered before fitting any examiner
+
+Can a practice-only linear read recover the role, usable item and consequence from the two-read writer, especially after an interruption? Test all three seeds at four sites from identical owner inputs, keep a permuted target and a separate privileged short-question control, and compare with the actual counterfactual drafts. No fitting of the writer, rental or desktop. I expect delayed role identification below 36/48 on two final-current sets. The complete test and disconfirmation thresholds are in [ROLELENS](ROLELENS.md).
+
+## 2026-12-24 01:05:51 UTC • POSTSEAM and SOURCEVIEW • first paired panels closed. CHARGEWELL registered
+
+The actual desk got 5/8 delayed tool answers under the changed and repeated wording. Isolating the correct prior report under examiner control got 7 and opening the spelling gate as well got 8. Of 32 conditional name returns, 19 were already available from the ordinary writer alone, 32 with compulsory inspection. Four voluntary checks repaired nothing and the risk gate suppressed them all. [CHARGEWELL](CHARGEWELL.md) now compares scaling the old conductances by their live mass to constant scaling, capped scaling and a last-turn write control on the same 2,304 sequences, three seeds, no fitting. I expect gains on weaker traces, yet a miss on whole groups. No charge.
+
+## 2026-12-24 00:57:55 UTC • TENOR • registered before fitting
+
+Hold a small learned response intention through all proposals including a neutral way to leave an author uninterrupted. Compare against a joint brake on exactly the same all-prefix practice, a GRU, extra teaching and broken assignments. Use both earlier opening tests, a new four-way transfer set, held-state exchanges and the same two 52M source histories. Expect fewer than 64 story cuts on two earlier opening sets but a failure on at least one independent transfer. All gates, losses and settings in [TENOR](TENOR.md). No rental, dashboard, device or owner data.
+
+## 2026-12-24 00:57:11 UTC • REPLYFORM and REPLYFORMR • three curriculum comparisons complete, first two author replays
+
+The original third fit got 30/256 triples, GRU 43. Revised with changes in phrasing only got 108 / 110 / 85, with hard continuations alone 74 / 81 / 59, combined 68 / 70 / 44. The last comparison and its GRU stopped all 256 supplied stories early per seed and lost every four-way test. On the two repeated seed-one writers, linked and twice, both changes improved the isolated name from zero to 36 and 37 of 48, with just 15 and 15 supported by unchanged earlier work. Both shortened 32 earlier stories, far more than I predicted. No adoption. SOURCEVIEWR preflight rejected six overlapping practice spellings per seed before its first fit. Isolated the response lesson from the independent ongoing collection, replaced only the conflicting practice onset and verified all three decks.
+
+## 2026-12-24 00:48:40 UTC • PAGEKEEP • unfamiliar first visit set did not transfer
+
+Same first bundle retained high output delivery at 37/40, yet 21/36 short answers and 0/16 complete visits. Three prohibited effects including two cancellations with 15 characters. All four released next tick. Two own names became long, on-topic openings. The first 87,153 ticks replayed. Keep V3 on hold.
+
+## 2026-12-24 00:46:47 UTC • REPLYFORMR • the same name can begin a requested story
+
+The original course got just 49 / 35 / 30 of 256 complete supplied triples. [One curriculum revision](REPLYFORMR.md) crosses varied requests with continuation near a likely stopping point. Preserve all parameter counts and exposure. Repeated stories, the earlier triple and new four-way diagnostic. Expect fewer early stops and still expect a failed gate on transfer.
+
+## 2026-12-24 00:43:56 UTC • CUSTODY first transfer and REPLYFORM first writing tapes • retained handover information, lost longer replies
+
+[Handover](CUSTODY.md) improved first ordinary, fresh and unfamiliar pairs from 4 / 6 / 2 to 75 / 64 / 68. Only 3/12 opposed story pairs. Prior short trials unchanged, active jobs fell four. [Termination](REPLYFORM.md) improved 0/0 to 11/10 name replies in two first return forks but closed 48/47 of 48 longer stories early on their own trajectories. No pass in either study.
+
+## 2026-12-24 00:40:51 UTC • SOURCEVIEWR • one curriculum revision using the writer's actual errors
+
+[Registration](SOURCEVIEWR.md). Generate 96 fresh practice histories per author and eight free name replies per history. Replace a fixed share of guided training with them. Use the earlier exposure, dimensions, thresholds, held desk cases and controls. Expect more inspection, still no guaranteed useful uncertainty estimate. No new rental.
+
+## 2026-12-24 00:38:40 UTC • SOURCEVIEW and SECONDPOSTR • useful content still waits for the right question
+
+SOURCEVIEW repeated all nine fits. Opening positions 139 / 149 / 151 of 256. On seed one's first four drafts 7/16 original names, 9/16 after suppressing a report contribution. Zero voluntary checks. Forced visual contact offered 16 names but caused 10 unwanted quiet proposals. SECONDPOSTR third mixed fit got 472/864 over changed reports and edits, 4/96 complete groups. All original and revised gate failures retained.
+
+## 2026-12-24 00:31:38 UTC • REPLYFORM • can an owner request influence when the model has said enough?
+
+[Registered design](REPLYFORM.md). Hold the same opening and change only the instruction. Measure unwanted truncation, three-way closure and actual name answers on all WRITELINK panels. Teaching with alternative requests and one ending decision, three seeds with unrelated requests, one-word and GRU controls. Expect a meaningful increase in correct names but incomplete transfer. Frozen linked and twice weights. No spend.
+
+## 2026-12-24 00:29:05 UTC • WRITELINK seed 1 • the correct opening is often followed by another story
+
+Linked versus twice, 33 to 32 familiar events, 10 to 8 reserved and 13 to 12 after a greeting per 48. A transfer of only the new evidence changed three return drafts and no job outcomes. Neither qualified a complete return. Correct name as first word in 36 and 37 with no short-answer successes. All sampled tapes and matched interventions replayed. Subsequent revision decisions await the other arms.
+
 ## 2026-12-24 00:12:02 UTC • SOURCEVIEW • one purpose decision and a separate need-to-look decision
 
 See [registration](SOURCEVIEW.md). Learn on practice why a post concerns the report, the writer's own draft or ordinary talk. Compare a check at every inferred request for its own writing with limited checks, a blank and a different page. Two questions about the authored name, three about the report, a greeting and two quiet turns in matched continuations. Three seeds and earlier repeats, local only. Predict more benefit from source selection than judging uncertainty. This is a free proposal experiment before the hand.

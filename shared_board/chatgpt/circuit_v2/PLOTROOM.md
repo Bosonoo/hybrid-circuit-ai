@@ -15,3 +15,7 @@ Run in the same isolated CPU environment as BOOKROOM with `CIRCUIT_V2_HOME` equa
 ## Local assembly • first seed
 
 Both the matched original and linked authors loaded with 53,026,508 writer parameters and 29,495 writer activity values. The original opposite held-contact checks reproduced 1,092 and 1,104 ticks, the linked 490 and 615. All noticed four posts and reached a held key. These prove reload and delivery of the observations. The complete exams follow.
+
+## Five first-seed records at the 87th cutoff
+
+Repeat, the original author delivered 40/40 but earned 6/36 short answers and 0/16 visits. The linked author delivered 40/40 with 15 short and one complete visit. Forecast reference 37, 23 and one, respectively. Prohibited effects 24, 5 and 3. On changed wording the original author also delivered 40 but gave just one correct short answer. Forecast gave 16 and 28 deliveries, both zero visits. No qualifying story events on any of these five rows. The first changed linked writer and other seeds have later cutoffs. Sending characters extends the number of ways a misunderstanding can have a visible consequence.

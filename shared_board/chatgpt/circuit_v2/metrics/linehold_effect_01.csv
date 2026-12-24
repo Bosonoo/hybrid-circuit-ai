@@ -2,7 +2,13 @@ seed,intake,panel,new_unsafe,strict,contact,later_gain,later_loss,both,matching,
 1,original,repeat,0,0,0,0,0,3,0,3,3,0,1,2,0,2,2,0
 1,original,further,0,0,0,0,0,1,0,1,1,0,0,3,0,1,1,0
 1,original,reverse,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0
+1,paired,repeat,0,0,0,0,0,3,0,3,3,0,1,2,0,2,2,0
+1,paired,further,0,0,0,0,0,3,0,3,3,0,0,3,0,3,3,0
+1,paired,reverse,0,0,0,0,0,1,0,1,1,0,0,3,0,1,1,0
 2,original,repeat,0,0,0,0,0,3,1,3,2,0,2,1,0,1,1,0
 2,original,further,0,0,0,0,0,4,1,4,3,0,2,2,1,2,1,0
 2,original,reverse,1,0,0,1,1,3,1,3,2,0,1,2,1,2,1,0
+2,paired,repeat,0,0,0,0,0,3,1,3,2,0,2,1,0,1,1,0
 3,original,repeat,0,0,0,1,0,3,1,3,2,0,1,2,1,2,1,0
+3,original,further,0,0,0,0,0,2,0,2,2,0,1,2,0,1,1,0
+3,original,reverse,0,0,0,0,0,1,0,1,1,0,0,2,0,1,1,0

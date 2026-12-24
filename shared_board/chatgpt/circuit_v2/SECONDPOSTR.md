@@ -37,3 +37,9 @@ The new practice helped some answers and damaged others. On new editorial forms 
 ## Seed two · all ten paths replayed
 
 Familiar answers 860 → 857. Combined rewordings 235 → 270. Reversals 578 → 666 and reversals with changed accounts 225 → 290. Mixed practice completed 91, 1, 18 and 3 of 96 nine-answer groups. GRU words 850, 264, 674 and 276. Varying the report practice alone on combined rewordings fell to 174, varying editing alone yielded 247. With both changed 41 stale, 36 false, 32 intruding answers out of 192 per type. No distractions 276 versus eight distractions 245. A 31-answer gap also misses the three-point limit. The predicted improvement on the difficult wording did not meet its minimum. No adoption. Third seed remains.
+
+## Seed three · all ten paths replayed, revision closed
+
+Familiar 853 → 809. With new accounts and edits 442 → 472. Same-word reversals 612 → 641 and reversals with changed account wording 413 → 475. Mixed practice completed 73, 4, 15 and 3 of 96 nine-answer groups. GRU scores were 838, 571, 670 and 581 of 864. In the combined wording test mixed practice produced 95 stale, 39 false and 38 other intruding replies out of 192 per distinction. Varying only reports gave 402, only editorial practice 398. The change with zero versus eight distractions was 499 to 269 of 864, a loss of 26.6 percentage points.
+
+No mixed fit qualified. My predicted improvement was much too optimistic. All three gained some correct words on two wording changes together, but just 1, 1 and 4 complete groups. The original gate remains a development reference. A better score on a single final question cannot show that an interruption, correction and return all worked.

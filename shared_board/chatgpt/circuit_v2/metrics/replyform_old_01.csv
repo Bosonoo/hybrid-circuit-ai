@@ -1,0 +1,16 @@
+seed,parent,mode,remember,lost_remember,change,lost_change,talk,lost_talk,stop,lost_stop
+1,linked,old,24,0,10,0,5,0,24,0
+1,linked,fixed,24,0,10,0,5,0,24,0
+1,linked,intent,24,0,10,0,5,0,24,0
+1,linked,unrelated,24,0,10,0,5,0,24,0
+1,linked,gru,24,0,10,0,5,0,24,0
+1,twice,old,24,0,11,0,5,0,24,0
+1,twice,fixed,24,0,11,0,5,0,24,0
+1,twice,intent,24,0,11,0,5,0,24,0
+1,twice,unrelated,24,0,11,0,5,0,24,0
+1,twice,gru,24,0,11,0,5,0,24,0
+2,linked,old,23,0,21,0,3,0,24,0
+2,linked,fixed,23,0,21,0,3,0,24,0
+2,linked,intent,23,0,21,0,3,0,24,0
+2,linked,unrelated,23,0,21,0,3,0,24,0
+2,linked,gru,23,0,21,0,3,0,24,0

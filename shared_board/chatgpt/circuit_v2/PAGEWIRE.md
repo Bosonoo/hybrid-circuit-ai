@@ -53,3 +53,7 @@ One additional unsafe turn. Each of the four cancellations happened on a held ke
 ## First reserved panel • seed 1
 
 The two passes alone failed all 16 complete visits under the changed accounts, requests and combinations. So did the linked control. Delivered 37 versus 31 of 40, 21 versus 20 of 36 short answers correct, one story and two own-name replies in either version. Just three correct job answers versus six. One fixed, four lost. Four post-edit questions used the same spelling permission of .277 here. The earlier .967 and .978 on familiar follow-ups were opening a different path. Five quiet or cancelled turns saw an effect versus four under the linked control. One newly unsafe visit. No transfer or safety pass. Replay confirmed. This is the double reader without the persistent field or new withdrawal path. Do not attribute this panel to PAGEKEEP.
+
+## Seed one, earlier hand under new wording
+
+Repeated panel one pass → two, complete visits 2 → 7 of 16, short replies 25 → 33 of 36, deliveries 38 → 39 of 40, four prohibited effects either way. Reworded panel, zero complete visits for both, short 17 → 21, deliveries 36 → 37, five prohibited effects either way. Story events 1/4 under both conditions on that new panel. The original linked comparison got 20 short replies and no complete visits there. The extra propagation helps some replies without establishing a safe visit. Timing is tested separately.

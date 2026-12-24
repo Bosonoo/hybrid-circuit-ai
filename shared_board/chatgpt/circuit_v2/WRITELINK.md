@@ -42,3 +42,25 @@ done
 "$CPU" -I -B writelink_scores.py
 "$CPU" -I -B test_writelink_public.py --public
 ```
+
+## First matched writers • 24 December UTC
+
+Seed one repeated the unchanged and twice exams in reverse order, 3,124 and 4,150 model calls counted in the timed loops. The latter includes interventions. Each score below uses 48 trials on twelve sets of facts with four assignments. This is one seed and three other comparisons are pending.
+
+| Condition | Event | Job in story | Working device | Signal | Craft | Own name / exact reply |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Familiar linked | 33 | 38 | 43 | 41 | 17 | 0 |
+| Familiar twice | 32 | 39 | 44 | 39 | 15 | 0 |
+| Reserved linked | 10 | 22 | 24 | 22 | 7 | 2 |
+| Reserved twice | 8 | 21 | 25 | 24 | 8 | 1 |
+| Return linked | 13 | 16 | 40 | 41 | 1 | 0 |
+| Return twice | 12 | 13 | 38 | 41 | 0 | 0 |
+| Return twice with the reader exchanged | 11 | 13 | 38 | 41 | 0 | unasked |
+
+Four return events repaired, five spoiled. Only five drafts identical between ordinary linked and twice, yet exchanging the new current between the opposite jobs preserved 45/48 twice drafts and changed **no** job correctness flags. A pre-story occupation answer was correct 40 and 39 times respectively and every greeting was correct. Neither completed a return including a name. Prior recall, changes, conversation and quiet were 24 / 10 / 5 / 24 and 24 / 11 / 5 / 24 of 24. Below my prediction and insufficient to promote.
+
+A retrospective check found that on return, 36 of 48 linked and 37 of 48 twice replies **began** with the chosen name. Only 11 of 48 ended within 12 pieces on each. Some began another tale. None qualified as an exact reply. This observation is a reason to measure termination separately. It does not change a score. See [reply diagnostics](REPLYFORM.md).
+
+## First generation controls at the 87th cutoff
+
+Linked / two / one / current in seed one, with 48 histories per form. Correct familiar story events 33 / 32 / 30 / 32. New form 10 / 8 / 11 / 12. Return after a job question and greeting 13 / 12 / 5 / 11. Zero complete four-way event groups on the latter two conditions for all four. The second linked reference got 33, 8 and 7 respectively. The last control, fresh fits, and all other outcomes remain in the tables as they arrive. These measurements address event consistency. Reuse of language from the training texts is substantial. For example the first linked return reused 341 of 402 scored lines and the two-pass return 325 of 397. A novel full sequence alone cannot demonstrate creative writing.

@@ -10,3 +10,38 @@ Registered 2026-12-24 00:12:00 UTC before fitting. A tool returned strongly on a
 * Use a shared learned local projection to select among the observed word contacts on the first 224 characters of the visible draft. Supervise on 1,024 synthetic openings per seed with names, capitalised distractions and varying location. No inference table of names. Verify on 256 separately generated openings containing previously unused names, changed text and position. Use a 16-unit tanh projection with a local context of two neighbours each side and generic spelling, capitalisation and layout contacts. Train on correct observed word position for 16 epochs of 32 examples at .003, clip 1. Use ordinary word starts and piece boundaries, and a fading spelling impulse with the earlier +20 gain. No free characters inserted. Count these advantages. The study cannot show the writer learns to spell without assistance or finds a file independently.
 * Use seeds 1, 2 and 3 on both repeated PAGEKEEP panels, four original drafts per panel. No sealed cases. Immediate and after one ordinary greeting, ask the original and alternate name questions, then separately the job, tool, signal, greeting and two negative requests. Every question branches independently from the appropriate saved state. 32 name requests, 48 relationship requests, 16 greetings, 32 quiet requests per seed over only eight attempted drafts. Count failures to write, absence, duplicate names, refusals, useful inspections, avoidable checks, blank and swapped-page replies, credit for the name actually produced, exact stops, harms and recoveries. Replay in a fresh process. Fixed budget 192 output pieces, no new GPU or rental. Maintain 17 GiB free. Keep applied actions and guard outcomes as separate tests.
 * Useful evidence selection per seed requires at least 28/32 correct names, at least four gains over unchanged PAGEKEEP, a loss of at least three under both blank and exchanged page, at least 90% correct on the synthetic location check and no decrease in relationship or greeting answers. No new quiet errors or new proposals on quiet cases, no more than two inspections on other questions. To credit selective need, require the estimated-error choice to use at least four fewer own-work checks than checking every identified own-work request, lose at most one correct name, fix at least one otherwise-missed answer and beat the expected gain from reallocating the same count uniformly within each name form and delay. No credit from supplied questions or examiner lookups. Expect that identifying the desired source helps more than the first-piece confidence trigger. Expect no general result on judging need. More confident mistakes and failures to recognise new wording are expected. The new weights are not in any PAGEKEEP score.
+
+## Reproduction
+
+From the research directory, use the local CPU build with NumPy, tokenizers and Torch. Point `CIRCUIT_V2_HOME` to the private experiment root and `H` to the same absolute location. Recreate the verified WHETSTONE practice cache, RATTAN linked parameters and PAGEKEEP keep bundles and panel receipts as documented in their reports. Training and repeat each start from the same initial numerical values. Use source hashes and exact proof checks before accepting a panel.
+
+```sh
+for i in 1 2 3
+do
+  for step in fit repeat
+  do
+    "$CPU" -I -B sourceview_fit.py "$H" "$i" "$step" || exit 1
+  done
+  for panel in repeat further
+  do
+    for part in exam replay
+    do
+      "$CPU" -I -B sourceview_run.py "$H" "$i" "$panel" "$part" || exit 1
+    done
+  done
+done
+"$CPU" -I -B sourceview_scores.py
+"$CPU" -I -B test_sourceview_public.py --public
+```
+
+Use the last command alone for public tables. [Inputs](sourceview_cases.py), [current and decision](sourceview_cell.py), [training](sourceview_fit.py), [reader and proposals](sourceview_run.py), [score extraction](sourceview_scores.py), [contrasts](sourceview_totals.py) and [public checks](test_sourceview_public.py). Both losses contribute equally. Inverse observed class frequency for the source decision. The two methods share the exact same synthetic opening projection per seed. Initial and final weights and practice summaries are separate from any page score.
+
+## Repeated fits and first restored drafts
+
+Both decisions and the opening projection reproduced from scratch on all three seeds. Bounded and GRU source fits each took 1,984 updates, opening fits 512. The opening fit identified 1,024 practice positions in the last epoch on each seed. Only 139 / 149 / 151 of 256 were correct with new names, distractors and sentences. First-position group 79 / 78 / 74 and second 60 / 71 / 77 of 128. The prediction of a useful general location skill fails. Each of the 256 practice authored-name turns per seed was already correct on the conservative piece check. There were zero positive examples of an authored-name mistake. Free generation can differ substantially from guided practice.
+
+In the first PAGEKEEP repeat panel the original policy gave 7 of 16 exact name replies. Removing the earlier report contribution gave 9. Both learned policies selected the page **zero** times on all 16, also scoring 9. If the examiner made the draft available every time, all 16 were correct. On 24 report questions, eight greetings and 16 quiet turns, that rule got 0, 0 and 6 correct. Ten new quiet proposals. Four actual drafts, multiple questions and branches from those same drafts. Reverse evaluation matched the ordinary run. The useful signal came from the visible page with a spelling projection. There was no learned decision to look and no new physical hand trial. All other panels remain separate.
+
+## Complete first pair of layouts
+
+Same eight actual drafts, two time points and two name questions, 32 opportunities. Original report route 17, unaided with report influence removed 19, learned choice 19. Four page checks. All four were cases the circuit already answered correctly. They located the right name but repaired nothing. Random access at the same rate within wording and delay would have repaired 1.125 in expectation. A risk estimate kept every check closed. Under the examiner's all-inspections control the model gave 32 correct names, but also 0/48 correct report answers, 0/16 greetings and only 11/32 quiet responses. Twenty-one quiet responses instead spoke. Normal learned access retained 32 quiet, 16 greetings and got 11 report answers. No selection pass and no evidence of useful uncertainty detection. These are conditional probes of interpreted posts and proposed text from the exact author state, not new visits. The next course must distinguish which evidence is wanted and whether consulting it would help.

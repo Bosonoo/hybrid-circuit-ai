@@ -1,0 +1,16 @@
+seed,parent,mode,whole,gain_control,common,reserved,delay,pre,cut,returned,lost,delta,name_loss,passed
+1,linked,old,0,0,0,2,0,0,0,0,0,0,0,0
+1,linked,fixed,0,0,37,23,36,48,48,0,0,36,0,0
+1,linked,intent,49,49,9,12,11,0,48,0,0,11,0,0
+1,linked,unrelated,0,0,25,12,20,0,48,0,0,20,0,0
+1,linked,gru,62,62,28,21,24,0,48,0,0,24,0,0
+1,twice,old,0,0,0,1,0,0,0,0,0,0,0,0
+1,twice,fixed,0,0,33,23,37,48,48,0,0,37,0,0
+1,twice,intent,49,49,7,11,10,0,47,0,0,10,0,0
+1,twice,unrelated,0,0,21,14,22,0,48,0,0,22,0,0
+1,twice,gru,62,62,24,20,28,0,47,0,0,28,0,0
+2,linked,old,0,0,40,43,39,0,0,39,0,0,0,0
+2,linked,fixed,0,0,47,43,48,48,48,0,0,9,0,0
+2,linked,intent,35,35,44,43,44,0,48,0,0,5,0,0
+2,linked,unrelated,0,0,40,43,39,0,48,0,0,0,0,0
+2,linked,gru,30,30,40,43,39,0,48,0,0,0,0,0

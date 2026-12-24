@@ -1,0 +1,13 @@
+seed,panel,control,prior,after,delta,repaired,spoiled
+1,take,linked,4,75,71,71,0
+1,take,early,61,75,14,18,4
+1,take,wrong,1,75,74,74,0
+1,take,gru,77,75,-2,4,6
+1,fresh_take,linked,6,64,58,58,0
+1,fresh_take,early,56,64,8,13,5
+1,fresh_take,wrong,0,64,64,64,0
+1,fresh_take,gru,70,64,-6,4,10
+1,unknown_take,linked,2,68,66,66,0
+1,unknown_take,early,40,68,28,30,2
+1,unknown_take,wrong,0,68,68,68,0
+1,unknown_take,gru,68,68,0,5,5

@@ -1,8 +1,8 @@
 {
- "combined_count": 184864,
+ "combined_count": 185367,
  "groups": {
   "binding25": {
-   "inputs": 3060,
+   "inputs": 3145,
    "modules": [
     "whetstone_scores",
     "rattan_scores",
@@ -227,7 +227,7 @@
    ]
   },
   "memory25": {
-   "inputs": 291,
+   "inputs": 451,
    "modules": [
     "postcut_scores",
     "pagekeep_scores",
@@ -237,7 +237,7 @@
    ]
   },
   "reason25": {
-   "inputs": 322,
+   "inputs": 532,
    "modules": [
     "pagewire_scores",
     "linehold_scores",
@@ -288,6 +288,15 @@
     "bookstand_scores"
    ]
   },
+  "view25": {
+   "inputs": 125,
+   "modules": [
+    "sourceview_scores",
+    "replyform_scores",
+    "sourceviewr_scores",
+    "replyformr_scores"
+   ]
+  },
   "visits25": {
    "inputs": 1164,
    "modules": [
@@ -301,7 +310,7 @@
    ]
   },
   "writing25": {
-   "inputs": 309,
+   "inputs": 420,
    "modules": [
     "plotline_local",
     "plotline_scores",
@@ -312,13 +321,13 @@
    ]
   },
   "writingdesk25": {
-   "inputs": 33,
+   "inputs": 117,
    "modules": [
     "writelink_scores"
    ]
   }
  },
- "increment": 39576,
+ "increment": 40079,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
@@ -332,26 +341,26 @@
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7315,
-   "digest": "9773f0a02aa7be8874e24decc32b7191c051271c522f2a1d50346a9e5d6501a7",
+   "count": 7342,
+   "digest": "eeb51aa91d9a58eabb6fb96bf19aa6c64ca571800ac5b205da795b0f2451c265",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6866,
-   "digest": "0eef94656683234c0f6fd48189fa854ec15dd65d2b3dac1aa7a484f44f3cf725",
+   "count": 6844,
+   "digest": "e934926e53b9330cae025307bff6537177025dc96e912da7ce508932ed63a689",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7261,
-   "digest": "78ba5f0dcc703605b4cf29149d1e8ab0eae7bb3d4d676153acac45ad78f4cd9c",
+   "count": 7271,
+   "digest": "c70b0e8b3b0ad12f2dcb410e42ba739a7fd8ce160cdb6a20ba98f4576ee6fd08",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 3438,
-   "digest": "ce9cbb1141107ba6a946701380b0e5f80ed747f568d0a5943e6fc84dba6b5468",
+   "count": 3926,
+   "digest": "b676e5d8e1cba16842c8788b248fd104cb6528668a77b0195793c3fb13d99f09",
    "file": "supplement_inputs_06.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "1f5ada62b6e2c23f4fe0ae9936c17de306fae026b0af82b4aa29b1a0330c303e"
+ "receipt": "3b4ba5d77453a80c2e8b5fbd5bb688eabc4ad8bd20c6adbe99188d3d8a186a32"
 }

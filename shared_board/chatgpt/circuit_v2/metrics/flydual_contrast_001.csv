@@ -1,0 +1,10 @@
+seed,reader,holder,delayed,summed,simultaneous,net,lost,better,useful
+1,gru,slots,0,0,0,0,0,0,0
+1,gru,tied,0,0,0,0,0,0,0
+1,rc,slots,24,0,0,24,0,1,1
+2,gru,slots,0,0,0,0,0,0,0
+2,gru,tied,0,0,0,0,0,0,0
+2,rc,slots,0,0,0,0,0,0,0
+3,gru,slots,0,0,24,-24,0,0,0
+3,gru,tied,0,0,0,0,0,0,0
+3,rc,slots,24,24,24,0,0,0,0

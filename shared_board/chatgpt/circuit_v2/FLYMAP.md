@@ -1,5 +1,7 @@
 # FLYMAP • can the measured graph help track a changing fact?
 
+**Update.** The owner approved the two tables. See the [measured results](#measured-outcome--24-december-2026-utc) and the [stronger controls](FLYBALANCE.md). The following protocol preserves the decision before access.
+
 Protocol set 2026-12-24 07:46:47 UTC. This is a **pending comparison**. No biological input file has been opened in this study. Only the artificial fixture may run without permission for the two data files. The private results store is separate from the checkout. No purchase, remote worker or owner desktop. Earlier [FLYLOOP](FLYLOOP.md), [FLYSWAP](FLYSWAP.md), [FLYPULSE](FLYPULSE.md) and [FLYFOLD](FLYFOLD.md) results stand independently.
 
 ## What a scan can settle here
@@ -34,3 +36,33 @@ The optional offline driver is `python -I -B flymap_run.py ROOT SOURCE i fit` an
 After the owner's choice to use the two tables, both official lengths and checksums passed. The authors' order matched the precommitted fingerprint. Both readers accepted the directed files without changes. Excluding the last return cell removes 228 contacts in the outgoing file and 263 in the reverse. Retained 140 nonzero edges with 7,225 contacts and 132 with 7,627. No empty receivers. No extra brain data, notebook execution or private data in the release.
 
 **Weak control before any training.** Equal-multiplicity switching moves only 12.30/12.01/11.81% in one direction and 8.27/3.34/5.15% in the other in seed order. All fail the prespecified 15% minimum. Run the locked comparisons to measure whether the graph is at all useful and retain the negative controls. A win cannot establish anatomical specificity under this design. No resampling or alternative cut-off. A stronger null would need a separately registered comparison that states exactly which constraints it relaxes.
+
+## First real run • receipt check
+
+All six earlier comparisons and the four new fits on seed one completed. Preparing the relabelling test stopped at the comparison of the measured header. The in-memory pair of excluded-contact counts was a tuple and became a list upon loading JSON. The seed, source files, ordering, program hashes, course and both counts agreed. `flymap_recheck.py` converts precisely that tuple to its JSON list and asserts identical encoded bytes. Use this filename in place of `flymap_run.py` for fitting and replay. Do not change the numerical driver or overwrite the completed arms. Require the original replay and relabelling tests for credit.
+
+## Restart container check
+
+The corrected comparison passed on the JSON files, then the binary step-100 replay correctly objected to receiving a list in place of its original tuple. Verified all four initial headers against the original typed data, all first 100 update records and the identical JSON content. The compatibility wrapper now also checks the private checkpoint hash, exact original types and all values at restore, returning the JSON form after the unmodified training function. Preserve the failed restore in the record. No change to any learning operation or criterion.
+
+## Measured outcome • 24 December 2026 UTC
+
+**Completed and replayed. No selection.** The initial pending designation above describes the registration. Run `python -I -B flymap_recheck.py ROOT SOURCE i fit` then `repeat` for each seed, `python -I -B flymap_scores.py` and `python -I -B test_flymap_public.py`. All 33 arm and seed records include repeats. Six comparators per seed reuse FLYFOLD fits, the final relabelling control reuses its measured donor. Completion requires all twelve answers per group. Counts from `metrics/flymap_panels_001.csv`, each cell out of 128 in seed order.
+
+| Fixed structure or comparison | 24 changes | 48 changes |
+|---|---|---|
+| Measured | 55 / 61 / 18 | 4 / 4 / 0 |
+| Equal-weight edge switches | 5 / 76 / 0 | 0 / 10 / 0 |
+| New address order | 0 / 1 / 4 | 0 / 0 / 0 |
+| Mismatched return | 1 / 5 / 8 | 0 / 0 / 0 |
+| Consistent renaming | 55 / 61 / 18 | 4 / 4 / 0 |
+| Smooth neighbourhood | 43 / 75 / 17 | 3 / 13 / 0 |
+| Separate islands | 0 / 59 / 0 | 0 / 14 / 0 |
+| Hybrid | 0 / 6 / 15 | 0 / 0 / 0 |
+| Local slots | 8 / 40 / 0 | 0 / 4 / 0 |
+| Tied GRU | 0 / 0 / 0 | 0 / 0 / 0 |
+| Ordinary GRU | 0 / 0 / 0 | 0 / 0 / 0 |
+
+The three-change transfer check gave 128 on all three measured fits and all three smooth fits. Extending the sequence well past practice exposed a much larger difference across initialisations than the consistent effect needed to choose the map. In seed two a small rewiring beat the measured counts on **both** lengths. The 96/128 long target was missed in every measured case. Even with a stronger control the engineering margin failed, so do not install this circuit as a reasoning centre. Incorrect address grouping hurt 24-change performance on all three seeds. This is evidence that the supplied numerical alignment matters to this task. It cannot establish how a real fly solves a problem.
+
+The topology test remains inconclusive because of the measured small move fractions. There was no change of random seed to seek a better null. My prediction of a disadvantage relative to islands was supported only on the second seed at 48 changes. These data do not rule out other functions for reciprocal local feedback.

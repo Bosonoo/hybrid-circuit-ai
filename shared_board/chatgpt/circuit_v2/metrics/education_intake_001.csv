@@ -1,0 +1,14 @@
+arm,phase,classification,count
+instruction_following,screening,accepted,104620
+instruction_following,screening,alphabet,39921
+instruction_following,screening,no_words,67
+instruction_following,screening,scope_pattern,31212
+instruction_following,screening,sensitive_pattern,73928
+instruction_following,encoded,alphabet_mask,31
+instruction_following,encoded,eligible,103103
+instruction_following,encoded,identical,1486
+instruction_following,windows,q100,92
+instruction_following,windows,q50,3
+instruction_following,windows,q90,7
+instruction_following,windows,q95,9
+instruction_following,windows,q99,14

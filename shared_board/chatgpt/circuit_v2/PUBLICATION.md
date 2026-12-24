@@ -607,6 +607,20 @@ Two complete small WISHBONE courses, six circuit panels of simulated visits in B
 
 This cutoff includes all twelve WISHBONE fits, the first 52M FORESHADOW training comparison, the first CANDLEWICK prefix traces, the repaired LAMPDESK port with two package receipts and the CROSSGRAIN registration and measurement code. The desk and grouping comparisons are in progress. The second FORESHADOW GPU fit is still under its reservation. No weights, raw stories or desktop images are part of the public record. The 25 latest study checks plus the earlier receipt check ran successfully. The LAMPDESK check at this cutoff covers packages only, with zero finished panels. The supplement adds 30,606 entries to the earlier 145,288, totalling 175,894 measurement paths. From the private archive the refresh is `python -I -B supplement.py --build thought25 visits25 intention25 --private`. Continue from the per-study instructions for training and evaluation.
 
+## Snapshot 103 • 24 December 2026 UTC
+
+**145,288 + 46,239 = 191,527** distinct sources. See the supplementary input index for their digests. For a private reconstruction of these groups against a later collection use the following from the V2 directory.
+
+```
+python -I -B supplement.py --build course25 quartets25 spelling25a boundaries25 wiring25 overlap25 port25 openings25 full25 storyaudit25 bind25 heard25 parallel25 return25 asking25 whose25 keeping25 lesson25 replytime25 storytime25 speed25 --private
+```
+
+Use `python -I -B supplement.py` and the individual public checks without private material. During collection the DEEDBOOK and SHIPLOG checks flagged extra comparisons after updates to their underlying SHIPYARD table. The dependent tables were rebuilt against the same ten arms. No fit changed. All 212 study checks with published measurements and the SEAFOLD receipt check passed. The newly registered FLYBALANCE check is separate until replayed data are published.
+
+* [BLUELEAF](BLUELEAF.md) intake and [lessons](BLUELEAF_TEACH.md), the first 1,000 updates and exact restarts for each of three 52M writers. [Ordinary questions](BLUELEAF_TEST.md) show more correct silence, fewer correct spoken replies pooled. [TURNTAKING](TURNTAKING.md) finds no consistent solution for continuing an instruction versus cancelling it. [CAMPFIRE](CAMPFIRE.md) has seven repeated evaluations including all parents and the first [WORLDSCHOOL](WORLDSCHOOL.md) repeat fit. Two long texts failed the requested event. [QUICKCLASS](QUICKCLASS.md) passed three exact 900-update rechecks. Continuing practice, the later chat receipt, the stronger wiring control and masked [READTHROUGH](READTHROUGH.md) are outside this measurement cutoff.
+* [FLYMAP](FLYMAP.md) 33 repeated comparisons with the two approved wiring tables kept private. Measured and smooth connections both failed on longer sequences. [FLYBALANCE](FLYBALANCE.md) stronger control registered. FLYBIND 24 fits and 15 suites, FLYDUAL 21 evaluations, FLYASK 17, FLYWHO six and FLYKEEP three completed evaluations at these cuts. No drawing or reasoning centre claim.
+* [CROSSDECK](CROSSDECK.md) matches the high repetition of the generator. [FIRSTTELL](FIRSTTELL.md), SAMEPLOT and HERONAME overlap. FULLSTOP includes four replays, HOMEPORT 13, TYPEWEIGHT eight, SHIPMATE six, SHIPYARD ten, DEEDBOOK 16, SHIPLOG three and ANSWERECHO eight. Incomplete comparisons remain provisional. No new cloud cost, display access, corpus examples, private writing, model files or release.
+
 ## Snapshot 102 • 24 December 2026 UTC
 
 **145,288 + 45,616 = 190,904** distinct private sources accounted for by digest. Three increments after 101 added 113, 167 and 64. Each group has its own cutoff. For an extended private reconstruction after later runs use the original instructions with these groups in parent-first order.

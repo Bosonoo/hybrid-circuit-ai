@@ -105,7 +105,14 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "asking25":["flyask_scores"],
         "whose25":["flywho_scores"],
         "spelling25a":["heroname_scores"],
-        "keeping25":["flykeep_scores"]}
+        "keeping25":["flykeep_scores"],
+        "boundaries25":["fullstop_scores"],
+        "wiring25":["flymap_scores"],
+        "overlap25":["crossdeck_scores"],
+        "lesson25":["education_scores","education_prose"],
+        "speed25":["quickclass_scores"],
+        "storytime25":["campfire_scores"],
+        "replytime25":["turntaking_scores"]}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

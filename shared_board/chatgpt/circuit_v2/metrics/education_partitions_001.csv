@@ -1,0 +1,4 @@
+arm,section,fits1024,fits512,long,multi,short,taught_if_used,tokens,visits
+instruction_following,course,74428,44942,5084,47540,20934,37062116,73384980,96803
+instruction_following,dev,2448,1445,166,1552,696,1182008,2342582,3143
+instruction_following,sealed,2428,1531,179,1542,727,1190376,2361272,3157

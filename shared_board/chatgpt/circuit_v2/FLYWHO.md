@@ -18,3 +18,7 @@ A pair earns a correct recipient result only when **both** questions are answere
 ## One frozen electrical reader • snapshot 102
 
 Seed two, delayed product. All 288 eight-way groups followed the slower activity and ownership swaps correctly. Both noun traces rescued all pairs. Neither the earlier article nor zeros restored a pair. The unassisted result remains zero pairs. The predicted separation held in this one fit. The study requires all three. Run `python -I -B flywho_run.py ROOT 2 rc product check` followed by `exam` and `replay` in place of `check`.
+
+## Three delayed-product fits
+
+On the eight-way combination of two noun traces, two choices of the slower activity and two ownership states, the three electrical readers got 288 / 288 / 288. The three GRU readers got 0 / 0 / 0 with the same holder. However, the article control also restored 288 / 0 / 288 on the electrical fits and an empty trace restored 0 / 0 / 288. Unaided pairs were already 288 / 0 / 288. The stronger inference that only a noun trace can open the answer consistently fails. Only electrical seed two passed all requested checks. No action, text or general intelligence claim. [Decision table](metrics/flywho_decision_001.csv).

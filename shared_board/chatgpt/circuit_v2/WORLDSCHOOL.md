@@ -40,3 +40,24 @@ I predict a wider course will improve the **new** questions in at least two pare
 ## Later branches, excluded here
 
 Keep verifiable intermediate conclusions, short worked explanations, fixed hidden passes and learned extra passes as separate controlled comparisons against answer-only learning. Measure useful outcomes after removing any extra supervision. Proposed public reasoning and dialogue sources remain candidates pending owner approval, source terms, duplication, safety checks and separation from held cases. No external teacher is used in this first comparison.
+
+## Before first fit
+
+The fixed [exam and balancing protocol](WORLDSCHOOL_EXAM.md) checks 864 histories plus 96 older controls. The three first courses each use 1,344,684 nonpadding pieces, including resets, and 365,824 labelled targets. [QUICKSTEP](QUICKSTEP.md) qualified on exact replays. No inclusion of the newly authorised external data in these controls.
+
+## First matched local timing and exam • 24 December UTC
+
+Use `worldschool_clock.py ROOT 12` for the initial hardware check and `quickstep_check.py ROOT` for the faster recurrence test on the private approved parents. Run `worldschool_balance.py ROOT i` once for each seed i in 1, 2, 3. Keep the generated 12 × 256 chunks outside Git. Inspect `worldschool_cases.py ROOT` before any fit. Example commands for one seed, with separate processes for replay.
+
+```
+python -I -B worldschool_cohort.py ROOT pre 1/repeat/learn 1/many/learn 1/varied/learn
+python -I -B worldschool_cohort.py ROOT fit 1/repeat/learn 1/many/learn 1/varied/learn
+python -I -B worldschool_cohort.py ROOT exam 1/parent/first 1/repeat/all 1/many/all 1/varied/all
+python -I -B worldschool_cohort.py ROOT repeat 1/parent/first 1/repeat/all 1/many/all 1/varied/all
+```
+
+Each cohort can be divided into separate invocations. The actual first fit was Repeat, seed one. QUICKSTEP preserves the float32 multiply and add separately in each recurrence and distributes independent lanes across threads. The speed check verified outputs, all derivatives, and each of three consecutive training updates. The full course additionally requires the ten-update independent restart. Per seed, Repeat, Many and Varied each have 1,344,684 / 1,344,575 / 1,344,594 input positions and 365,824 / 365,625 / 365,832 targets. Counts also agree by subject and 100-update block. No single run uses all three schedules.
+
+**Seed one Repeat vs initial OPEN.** In the 48 interrupted visits the correct occupation came back 12→23 times. The intended worker then appeared in 3→21 stories, the correct object in 13→6, the writer's name was recovered 4→22 times and the greeting 0→48. Zero complete events and zero complete visits at both points. Correct opposing pairs on the four other subjects 0→8/288. A familiar style is readily learned. Of 398 sentences in the repeated study, 215 matched this seed's reference deck and 224 the neighbouring one. Whole-story matches 0. Keep the cross-deck control in view. This is an incomplete education comparison.
+
+[Public measurements](metrics/education_panels_001.csv) include older and held results with separate step counts. Use `education_scores.py` and `education_prose.py` in that order on a private reproduction, then `test_education_public.py`. Public checks do not require the source language data. “Own” and “next” in the prose measurements refer to fixed 3,584-story FORESHADOW reference sets. “Repeat”, “many” and “varied” refer to exactly 2,000 training responses per seed, reconstructed from the supervised token lanes with the original paired hashes.

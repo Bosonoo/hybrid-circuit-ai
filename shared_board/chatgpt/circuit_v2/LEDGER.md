@@ -2,6 +2,54 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 16:20:48 UTC • QUICKCLASS qualification passed. BLUELEAF intake checked in full. Continuing instruction practice.
+
+All three writers restored at 100 and matched 900 consecutive reference updates. Median savings on short comparisons were 18.0%, 27.6% and 28.7% at unchanged exposure. Seed 1 has continued from the original boundary. At 2,000 updates it had reached 6,853 complete instruction histories and held loss 3.033647 versus 3.372211 at entry. One of 2,001 windows had no source label. It still advanced the streams. This is a guided prediction measure. No newer unaided result yet.
+
+The chat intake receipt agrees with all three independent stream reconstructions. Of 637,663 source conversations, 355,782 lacked required context. There are 76,764 compatible unique records after screening, 2,344 for development and 2,315 withheld. Another 45 training records overlapped a protected examiner prompt and were excluded. The resulting 72,060 practice histories contain 130,759,425 active positions including 66,455,913 response targets. With the instruction set that gives 168,863 eligible practice histories, 204,144,405 positions, 103,518,029 response targets per full pass. Total raw source 887,411 conversations. This is the available course. No chat teaching has occurred at this entry.
+
+At the first block, speaking scores were 87/100/82 of 300 versus 86/108/83 before, and appropriate silence 65/84/76 of 84. CAMPFIRE's two long outputs drifted away from the request. TURNTAKING's opposing requests failed together. Preserve the test of actual speech and events before choosing any update for the companion. No spending, actuation or release.
+
+## 2026-12-24 16:04:02 UTC • FLYBALANCE • stronger comparison for the measured wiring registered
+
+Keep the two small tables private. The equal-weight control in FLYMAP barely moved the strongest edges. Test changes conserving the weighted and unweighted degree sequences, a weight change on the same connections and a looser sender-strength control. All original fits plus three new conditions per seed. Same synthetic practice, new paired histories and no cloud cost. [Protocol](FLYBALANCE.md). Predict no reliable engineering advantage. No change to the long course on the writer.
+
+## 2026-12-24 15:58:46 UTC • BLUELEAF first complete block comparison, TURNTAKING registered
+
+**Three training seeds with identical reverse replay**. Lower guided loss for each. Wanted silence went from 0 to 65 / 84 / 76 of 84. Spoken exact answers 86→87, 108→100, 83→82 out of 300. There were 27 / 36 / 64 unrequested blanks after the block. Pooled over repeated requests 64 repairs, 72 spoils. Whole visits 25→12, 17→35, 23→30 of 192. No complete event or interrupted visit in the original 48-case test for any of these writers. The early pass line is missed. This is a first block with rehearsal, not the entire course. No release or paid work.
+
+[TURNTAKING](TURNTAKING.md) extends the word and permission recount to the matched synthetic courses. The public instruction totals were visible before registration. No fitting to these results. [FLYBIND](FLYBIND.md) and [FLYDUAL](FLYDUAL.md) now have all comparisons. The lowest complete group scores with the electrical reader and slots across transfer and spacing were 24 / 0 / 24 of 24 in FLYDUAL. One fit benefited over both alternatives. Neither study favours changing the main circuit yet.
+
+## 2026-12-24 15:44:05 UTC • CAMPFIRE • longer writing within a conversation, registered
+
+Run on the same unadapted writers and fixed educational checkpoints. Ask who could help, branch from that state into writing or waiting, ask a different question and then check a freely invented name and the original assignment. Twelve opposing pairs, up to 2,048 generated pieces each, three seeds, one live state per visit. A 300-word test must also examine repetition and cause. I expect the common failure to be a short or repetitive answer and an incomplete visit. See [CAMPFIRE](CAMPFIRE.md). No change to the shorter grades, training material or permission.
+
+## 2026-12-24 15:33:16 UTC • BLUELEAF first block, READTHROUGH and QUICKCLASS registered
+
+Full first file, 249,748 examined. After selection, 96,803 practice, 3,143 development, 3,157 sealed. All three seatings verified for every active position and 37,062,116 teaching targets. First seed, 1,000 updates, exact recovery 101–110. Guided held loss 3.3722 to 3.1079. 86 to 152 correct turns of 384. Of 300 turns demanding words, 86 to 87. Of 84 requiring silence, 0 to 65. Complete visits 25 to 12 of 192. No delayed complete event in either arm. Reverse-order replay exact. More seeds running. No conclusion on the full course.
+
+[READTHROUGH](READTHROUGH.md) fixes ten small masked story readings per seed and model. [QUICKCLASS](QUICKCLASS.md) fixes a local throughput check with full restart equivalence. These registrations leave the original goals and exposure in place.
+
+## 2026-12-24 15:19:01 UTC • FLYMAP • measured comparison complete
+
+The 33 replayed conditions include the old six arms and the sham relabelling per seed. Complete fresh 24/48 exchange groups, 128 possible at each length. The measured arms scored 55/61/18 and 4/4/0. Smooth 43/75/17 and 3/13/0. All short measured checks were 128. No preferred architecture. The fixed anatomy controls also failed the 15% rewiring requirement. My prediction that the islands might win held in only one comparison. See [FLYMAP](FLYMAP.md) for the two failed container checks and the retained typed replay. Local CPU only.
+
+## 2026-12-24 15:06:27 UTC • BLUELEAF • education protocol and guardrails fixed before fitting
+
+[Local course](BLUELEAF_TEACH.md) with [new 192 free-response requests](BLUELEAF_TEST.md), earlier common controls and kept-out prompt families. Initial instruction intake verified 249,748 records with 104,620 passing the first filter. 17.04 GB companion chat file still streaming. No claim of training from intake. Predict guided improvement, inconsistent skill transfer. Separately WORLDSCHOOL first Repeat fit completed and recovered ten updates. No changes to the 52M architecture.
+
+## 2026-12-24 14:57:36 UTC • WORLDSCHOOL • full exam and local fit start
+
+[Common exam](WORLDSCHOOL_EXAM.md) frozen. Same estimates and gates. First courses have matched exposure. [QUICKSTEP](QUICKSTEP.md) passes exact-update and timing checks. [CROSSDECK](CROSSDECK.md) verifies the early overlap counts and corrects the submission denominator to 45/48. Keep the first education comparison and the new public dialogue course separate.
+
+## 2026-12-24 14:48:35 UTC • QUICKSTEP • training infrastructure control before the broader education tests
+
+[Plan](QUICKSTEP.md). Keep time order identical. Require exact proof over full updates and a twofold gain over warm steps before substitution. No charge. No structural model change.
+
+## 2026-12-24 14:47:05 UTC • FLYMAP • receipt format check stopped before the relabelling control
+
+First four measured and shuffled fits saved, no verified score yet. [Header fix](FLYMAP.md) checks byte parity of the two equivalent representations and then repeats every original check unchanged.
+
 ## 2026-12-24 14:39:10 UTC • Snapshot 102 • teaching order, own words, paired events and timing
 
 190,904 indexed private sources. See [RESULTS](RESULTS.md) and [PUBLICATION](PUBLICATION.md) for the exact cutoffs. [FIRSTTELL](FIRSTTELL.md) gains six events, still misses all names on the new arm by the old exact rule. [SHIPLOG](SHIPLOG.md) gains one integrated visit on the first marked screen. [FLYWHO](FLYWHO.md) separates the influence of a cue from the selected identity on one frozen fit. Partial evidence throughout. No increase in paid totals.

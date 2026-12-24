@@ -28,3 +28,7 @@ Primary measure is groups correct on all 12 histories, both final questions and 
 Delayed product and local slots, standard / transfer / spaced / long out of 24 groups. Electrical reader 24 / 24 / 24 / 24 and 24 / 0 / 0 / 0 for seeds one and two. Sum control on seed two also 24 / 0 / 0 / 0. GRU reader with product on the same slots 0 / 0 / 0 / 0 and 24 / 0 / 0 / 0. The ideal contact examiner got all groups with the local slots, none with the tied GRU store. The ideal examiner is supplied the event. No family preference follows from these partial runs.
 
 Use `python -I -B flydual_run.py ROOT 1 check`, then `fit rc product` and `repeat rc product` in place of `check`. Evaluate via `python -I -B flydual_exam.py ROOT 1 rc product exam` and `replay` in place of `exam`. Repeat with the other reader, condition and seed arguments from the fit and run tables.
+
+## Completed comparisons • 24 December
+
+The delayed electrical reader with slots got **24 / 0 / 24** groups on the lower of transfer and spaced. The sum version got 0 / 0 / 24 and the simultaneous version 0 / 0 / 24. The GRU reader with the same store got 0 / 0 / 0, 0 / 0 / 0 and 0 / 0 / 24 respectively. The GRU reader using the tied store got zero for each comparison. [Recount](metrics/flydual_contrast_001.csv). Some readers can handle both articles even with extra gaps. My positive prediction about at least one reader held. Delaying the product failed to show a consistent gain. See [FLYWHO](FLYWHO.md) for the difference between holding the right answer and responding at the right time.

@@ -48,3 +48,7 @@ Each main schedule has 4,608 events, 32 groups. Extra signals occur at other ins
 ## All three seeds • snapshot 102
 
 With local slots on the spaced panel the split electrical reader got 0 / 32 / 0 complete groups out of 32. Full got 14 / 0 / 20. Crossed got 22 / 0 / 0. Twenty-four fits and nine suites across holders. The isolated success did not repeat across seeds. The stored people and correct operation must be right together.
+
+## All controls • 24 December
+
+All 15 suites, including the contact examiner and both control readers. Taking the lower of standard and spaced, each out of 32 groups with local slots, the private name channels got **0 / 32 / 0** with an electrical reader versus **0 / 0 / 4** with the GRU. For compact the same scores were 16 / 15 / 6 and 16 / 32 / 2. Within-branch scored 5 / 30 / 0 and 0 / 0 / 0. With the tied holder every tested reader had zero. Only the second electrical fit with slots cleared the per-fit comparison. No design passed across three seeds. [Decision table](metrics/flybind_decision_001.csv).

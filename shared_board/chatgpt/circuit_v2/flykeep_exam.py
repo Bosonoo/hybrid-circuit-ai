@@ -50,9 +50,9 @@ def run(h,i,k,a,again):
     order=-1 if again else 1
     minds={}
     for v in holders:
-        brain,b,prior=vault.load(h,i,v)
-        assert lib.digest(brain)==b["last"] and prior==base["parents"][v]
-        data["parents"][v]=dict(net=b["last"],source=prior,n=brain.n,width=brain.width)
+        brain,b,parent_digest=vault.load(h,i,v)
+        assert lib.digest(brain)==b["last"] and parent_digest==base["parents"][v]
+        data["parents"][v]=dict(net=b["last"],source=parent_digest,n=brain.n,width=brain.width)
         minds[v]=brain
     for n in d.PANELS[::order]:
         r.free(h)

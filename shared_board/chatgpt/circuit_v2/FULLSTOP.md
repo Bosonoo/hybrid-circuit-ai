@@ -11,3 +11,20 @@ Written 2026-12-24 14:12:35 UTC. The first [HERONAME](HERONAME.md) recount found
 ## Expectations
 
 I expect ≥12 of the 34 first forward reader's right starts without a completed reply to be turned into clean answers by one of the two removals, or by asking for a short reply. Require at least 12 net additional correct answers per affected fit, at most two spoiled correct starts, no more than one additional unrelated name on the arithmetic question for a wording remedy, and no loss of more than one clean answer on an already successful fit. A changed question cannot establish a general remedy. If the inner layer already restarts stories, priority is diverse practice alternating tasks after writing. All criteria are diagnostic and the old scores stay unchanged. This is a short generation experiment and earns no screen, planning, safety or originality credit.
+
+## First four replays • 24 December 2026 UTC
+
+These are the same 48 interrupted drafts for each variant of an individual writer. The examiner reopens a state, never the page. First two seeds have the complete exam in both orders. Each column counts stopped answers giving the actual chosen name out of 48. The final column scores an arithmetic request and accepts 4 or four. A story that failed to finish or choose a recognised name still counts in the denominator.
+
+| Fit | Original | Other phrasing | Original plus one word | Other plus one word | Hero, just the name | Sum |
+|---|---|---|---|---|---|---|
+| 1 normal | 0 | 4 | 31 | 45 | 47 | 3 |
+| 1 forward | 0 | 2 | 30 | 46 | 47 | 6 |
+| 2 normal | 39 | 47 | 47 | 47 | 46 | 18 |
+| 2 forward | 10 | 41 | 44 | 45 | 45 | 36 |
+
+In the first forward fit, 34 original answers started with the right name and none stopped with it. The request explicitly asking for the hero's name recovered all 34 and another 13. Just adding a two-word brevity cue to the original question recovered 21 of the 34 and lost one original correct opening. My forecast of at least 12 repairs held for this writer by wording. Removing either or both late influences on the same question gave **zero** here. In seed two forward the three altered returns gave 33, 36 and 3 correct versus 10 with the full writer. A single change to the output path is not a reliable cure.
+
+None of the four fits started any arithmetic answer with its character's name. This says little about computing sums, since there is just one repeated problem. The same saved history can clearly support a useful name answer when the question invites the appropriate response form. A practised request, a prompt-specific shortcut or a favourable phrasing can all contribute. We need better switching into ordinary brief answers across tasks without special instructions. [Counts](metrics/fullstop_panels_001.csv) and [paired records](metrics/fullstop_items_001.csv).
+
+Run `python -I -B fullstop_run.py ROOT 1 forward check`, substituting `exam` and `replay` in separate processes, and varying reader and seed. Rebuild the FIRSTTELL and HERONAME tables before `fullstop_scores.py`. Our first cross-check stopped when the second forward variant had not yet been included in the preceding name table. Refreshing those receipts made all 1,728 comparisons consistent. No output or grade changed. Use `test_fullstop_public.py` to verify.

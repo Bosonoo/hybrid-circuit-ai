@@ -5,3 +5,9 @@ seed,against,form,same,role_won,role_lost,event_won,event_lost,tool_won,tool_los
 1,reverse,common,1,7,1,15,9,3,6,8,8,0,0,0,0
 1,reverse,far,1,1,2,2,3,6,8,6,8,1,0,0,0
 1,reverse,return,0,10,3,12,5,12,3,4,7,0,0,0,0
+2,normal,common,5,6,2,7,7,3,6,4,9,1,23,0,0
+2,normal,far,0,10,1,6,4,6,8,5,7,0,24,0,0
+2,normal,return,0,9,1,11,1,4,4,6,3,0,29,3,2
+2,reverse,common,2,4,1,7,6,4,6,4,9,4,6,0,0
+2,reverse,far,0,6,4,6,4,6,4,9,5,1,17,0,0
+2,reverse,return,0,7,5,12,2,10,4,9,4,1,12,3,3

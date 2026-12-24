@@ -1,6 +1,6 @@
 # Could part of a fly brain help the circuit reason?
 
-Research note, 24 December 2026 UTC. **Use the wiring as a candidate way of keeping and revising a fact. There is no evidence here for putting it in charge of the companion.** No scanned neural tree, measured connection table, live brain state or human recording was used in the fitted circuits below. The earlier FLYDESK name refers to a visual task.
+Research note, 24 December 2026 UTC. **Use the wiring as a candidate way of keeping and revising a fact. There is no evidence here for putting it in charge of the companion.** The early trials used synthetic wiring. The [FLYMAP update](FLYMAP.md) uses two measured connection tables. Neither used scanned neuron shapes, live brain activity or human recordings. The earlier FLYDESK name refers to a visual task.
 
 ## What would it mean to copy a shape?
 
@@ -82,3 +82,7 @@ The most useful next test is to retain **both** sets of possessions together and
 These readers use artificial connections, two named items, six people and a small grammar. A changing state must preserve the two owners while it interprets a new question. [FLYBIND](FLYBIND.md) and [FLYWORD](FLYWORD.md) find strongly different outcomes across fits. With two articles in the same memory, [FLYDUAL](FLYDUAL.md) seed one with an electrical reader, a delayed product and local slots passed 24/24 groups on each main condition and after 36 exchanges. The second achieved 24 on standard and none on transfer or with gaps.
 
 In the second fit, [FLYASK](FLYASK.md) puts “now” before the noun instead of after it. From the same accounts, 0 → 288 correct pairs. The GRU reader also recovered. Restoring the short noun trace from the other item still gave the recipient's correct answers. That surprised me. [FLYWHO](FLYWHO.md) then changed the longer activity and the two owners independently. All 288 groups followed both changes and their combination, with either short noun trace. “The” and zero did not suffice. On this fit the short trace appears to control whether to respond. Other activity determines which item the question refers to. These are examiner changes. [FLYKEEP](FLYKEEP.md) is a separate test of a learned remedy. The measured [FLYMAP](FLYMAP.md) study is separate again.
+
+## Update • two measured tables
+
+The [completed measured comparison](FLYMAP.md#measured-outcome--24-december-2026-utc) matched the smooth circuit on short sequences. Both broke down with longer sequences. All three measured fits completed 128/128 short groups. In order of seed, they managed 55/61/18 groups at 24 exchanges and only 4/4/0 at 48. The shuffled connections changed too little to test the anatomical claim. I would keep switchable local maintenance as a research question. V2.5 has no reason from these results to require these exact connections.

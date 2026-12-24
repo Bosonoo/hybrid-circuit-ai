@@ -1,0 +1,20 @@
+# QUICKCLASS • can the actual language course run faster without changing it?
+
+Frozen 2026-12-24 15:33:13 UTC. Infrastructure check only. Same 52,464,160 coefficient OPEN model, 4,524,288 trainable, current seed-specific parents, streams, causal state, optimizer, precision and effective exposures as [BLUELEAF](BLUELEAF_TEACH.md). Use the existing QUICKSTEP recurrence. Local, no rental, no new data. Retain all previous fits.
+
+Test CUDA graph replay of the forward, supervised losses, backward and gradient norm on the same private fixed-shape 12 × 256 windows. Refill the changing state and examples each time, including the true target denominator. Adam remains outside the graph. Rebuild after a process exit. All physical actions disabled. Use the reference implementation for windows with no source labels. Keep the same storage and temperature limits, and refuse a nonfinite norm before the optimizer update.
+
+* After learning the first block conventionally, restore update 100 for each available seed. Compare 64 successive updates in each of two paths, reversing order on the second seed. No course change, extra training exposure in selected weights or model selection. Discard these throwaway copies. Require exact agreement on all step receipts, including state and optimizer for the first ten and last update. Check against the uninterrupted recorded rows. Compare the replayed first 1,000 update checkpoint itself before using the accelerated path for any continuation. Test earlier, later and unrelated histories on resumed controls. A trace cannot replace state in a held evaluation.
+* Predict 15–30% savings in training wall time under load. Require ≥10% median gain across all three seeds over updates 11–64, no seed slower, exact checks and peak device memory below 6.5 GiB. Report compilation, rechecks, variance and cold start separately. At most one declared implementation repair on a mismatch. No accuracy credit for higher throughput.
+
+## Timing and qualification
+
+The 64-update check passed across the three seeds, including identical optimizer, writer and returned state comparisons. Warm median step times were about 194 / 221 / 220 ms in the reference versus 159 / 160 / 157 ms with captured operations. This covers a supervised update, excluding cold start, preparation, evaluation and saving. The full qualification also requires an exact replay to the reference step 1,000 in all three fits.
+
+Use `python -I -B quickclass.py PRIVATE ROOT check 1 2 3` then `python -I -B quickclass.py PRIVATE ROOT end 1 2 3`. If qualified, `python -I -B blueleaf_quick.py PRIVATE ROOT audit` verifies the six receipts and `python -I -B blueleaf_quick.py PRIVATE ROOT 1 instruction_following 3` takes at most three further blocks. The trainer holds the same stream and weights. Pause feeding the GPU at a sampled 83 °C until the reading reaches at most 79 °C, with a 300-second upper limit for cooling, keeping the 86 °C rejection and 17 GiB reserve. Log each acceleration, pause, script and source separately. The unmodified trainer remains usable. These changes cannot alter examples, moments, step decisions or pass lines.
+
+## Qualification result • 24 December UTC
+
+Passed. All 900 replayed updates per seed from update 100 through 1,000 matched the reference receipts and final writer, optimizer and live state. Per-seed median time reductions in the 64-update comparison were 17.95%, 27.56% and 28.73%. All fell inside the predicted range. The 900-update rechecks took 184.93, 169.84 and 170.66 seconds total, with cold capture 6.72, 1.54 and 1.98 seconds. Their median updates took 162.79, 163.22 and 162.86 ms. The largest measured device allocation across both checks was 2,365,812,736 bytes. See `metrics/quickclass_trials_001.csv` and the tick tables. The device reached 84 °C during qualification. Cooling breaks on later continuations are additional time. These measurements do not estimate end-to-end savings for the whole course.
+
+The original update-1,000 checkpoint is the continuation point. No extra learner examples are carried into that model from the timing tests.

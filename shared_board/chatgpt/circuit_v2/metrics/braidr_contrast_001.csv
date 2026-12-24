@@ -5,6 +5,9 @@ seed,against,form,other,same,fix,spoil,more,less,recovered,lost
 1,once,common,common,6,5,4,2,1,0,1
 1,once,far,far,18,2,4,2,2,1,1
 1,once,return,return,6,6,2,4,3,0,0
+1,gru,common,common,8,7,2,3,1,0,0
+1,gru,far,far,12,1,3,1,2,2,0
+1,gru,return,return,2,5,1,3,2,0,0
 1,twice,return,transfer,8,4,2,3,3,0,0
 2,linked,common,common,4,5,5,2,3,6,0
 2,linked,far,far,0,3,2,3,5,2,0
@@ -12,8 +15,14 @@ seed,against,form,other,same,fix,spoil,more,less,recovered,lost
 2,once,common,common,12,8,3,1,2,2,0
 2,once,far,far,6,3,4,2,3,1,1
 2,once,return,return,11,2,4,2,4,3,2
+2,gru,common,common,10,5,3,1,2,3,0
+2,gru,far,far,4,5,4,2,3,0,0
+2,gru,return,return,1,2,3,2,4,8,3
 2,twice,return,transfer,7,1,3,1,1,39,0
 3,linked,common,common,7,6,2,4,0,2,1
 3,linked,far,far,4,2,5,4,5,7,5
 3,linked,return,return,3,5,4,5,4,2,2
+3,once,common,common,20,5,1,2,0,4,0
+3,once,far,far,15,1,1,3,1,8,4
+3,once,return,return,8,6,1,6,1,2,0
 3,twice,return,transfer,7,5,3,5,2,2,0

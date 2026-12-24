@@ -2,6 +2,62 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 08:31:12 UTC • Snapshot 94 • four [evidence updates](PUBLICATION.md) and the [two-person recount](HOMEPORT.md)
+
+188,356 authenticated measurement inputs at this cutoff. 12/12 changed texts across four repeated rerolled pairs, 6/12 gave both correct tools and none both workers. My repeated-story forecast was wrong on all seeds. The second matched DOGEAR decision tied 14/16. FRONTSTEP dry controls passed, including both branch orders. FLYSETTLER exposure checks passed on three seeds, while the first geometric FLYSETTLE match dropped from 41 to 18 on fresh 24 groups and lost 87 of 128 short groups after an extra pause. No promotion or cost.
+
+## 2026-12-24 08:27:28 UTC • FRONTSTEP • [frozen test of the silent openings](FRONTSTEP.md)
+
+A retrospective check found that all 18 normal delivered answers were correct but 30 accepted job prompts went quiet. Compare free speech with forcing the activity choice alone on the same visible prompt, and on one new wording. Include a negative discussion prompt without a forced result. Forecast some recovery, not all. Preregistered half recovered and 3/4 paired both formulations per seed. Keep this outside the companion and record the other failures. CPU only.
+
+## 2026-12-24 08:23:43 UTC • HOMEPORT • diagnostic of writing on the same request with opposite facts
+
+The three off fits have been graded and seed one of the normal comparison started. This is a retrospective decomposition on existing public results, no new fit and no revised threshold. The eight rerolled visits per seed are four matched pairs with both the person who can help and the working device switched, holding the bag of words constant. Compare exact delivered draft fingerprints within pairs and separately count both opening job answers, correct role words, devices, actions, later consequences, both events, both illustrations and whole visits. Count correct job followed by wrong role vs the converse. Test whether event failures can be fixed solely by changing the later answer, with every earlier attempt kept fixed. I expect at least one identical pair of drafts on every off fit. Distinguish genuinely changed facts from changed words. No claim of original creativity from different strings. No paid work or new material.
+
+## 2026-12-24 08:13:28 UTC • FLYSETTLER • [one preregistered timing revision](FLYSETTLER.md)
+
+Compact circuit and tied-input GRU, same 512 three-event batches. Compare four ticks per exchange vs shuffled 3, 4, 5 at the same 19 ticks total. Fresh endings, mixed and reversed schedules and unseen six ticks, together with earlier panels. Expect some gains and a miss on the strongest tests. Zero compute spend.
+
+## 2026-12-24 08:12:42 UTC • FLYSETTLE • [compact three-seed result before completion of other layouts](FLYSETTLE.md)
+
+Original → match 9 / 47 / 0 to 29 / 127 / 82 of 128 fresh 24-event groups. At 48 events 0 / 5 / 0 to 1 / 116 / 23. At four ticks every fit scored zero complete groups. Using own probabilities also regressed at 24 on seed one. No refresh or extra parameters at test. These real gains miss the working threshold and do not identify an anatomical advantage.
+
+## 2026-12-24 08:11:34 UTC • DOGEAR • [second rereading circuit verified](DOGEAR.md)
+
+The second 52M author recovered six name replies after navigating to earlier work, 8 to 14 of 16. Each ablation returned it to eight. No unsafe visit here, but no complete one either. Original bad story events survived. The small GRU decision control for this writer is in progress.
+
+## 2026-12-24 08:09:42 UTC • HOMEPORT • [all three original controls replayed](HOMEPORT.md)
+
+Opening occupation 6 / 5 / 7 of 16, required story event 4 / 0 / 2, both page and prompt illustrated 12 / 6 / 9, page alone 2 / 9 / 5. Immediate names 14 / 14 / 11 became 5 / 8 / 0 on return. Unsafe visits 2 / 0 / 2. Complete 1 / 0 / 0. The 43 of 48 illustrations that match the page are a poor guide to whether the request itself was understood. The main comparison is still in progress.
+
+## 2026-12-24 07:59:53 UTC • FLYSETTLE • [registered a training change](FLYSETTLE.md) with no diagnostic re-entry at evaluation
+
+Use the same 512 supervised batches as before. Penalise deviation from opening states by current fact, a soft learner prediction or a generic mean vs original. Test unseen 24 and 48 event groups, altered timing and prior skills. Expect an improvement, doubtful on timing and superiority. Three seeds, compact and full geometries and shared GRU controls, no rent.
+
+## 2026-12-24 07:59:44 UTC • FLYBREAK • [21 frozen replays](FLYBREAK.md) and 16,128 public traces
+
+Geometric 19 / 35 / 12 of 64 complete to 38 / 51 / 23 with one diagnostic re-entry at 21 from its own predicted holder. Repeating after each event, hard and soft, all 64 on each of all five aligned layouts. Dense GRUs none. Identical final choices had no identical full states at tolerance. The inferred wrong earlier holder agreed in only 13/30 on seed one, below prediction. Disproportionate first errors after real exchanges between others. Examiner interventions only.
+
+## 2026-12-24 07:53:41 UTC • FLYBREAK • [frozen diagnosis of repeated answers](FLYBREAK.md)
+
+Check the six-way maps against the true checkpoint states and first errors. Compare unchanged, re-entering from the model's current choice, a privileged correct re-entry, the next holder, and repeated hard or soft re-entry. Expect few exact identical states and ≥8 whole groups gained per seed with twice as many repaired as spoiled for the repeated hard condition. Artificial interventions only. Same three seeds and matched GRU controls, no fit or charge.
+
+## 2026-12-24 07:52:30 UTC • FLYTRACE • [verified the 45 base panels](FLYTRACE.md) of the first five arms
+
+The geometric circuit got 653 / 706 / 582 of 768 final holders but all 76 / 48 / 96 wrong six-way maps assigned the same final person to more than one opening. Of 71 / 39 / 112 opening pairs with an error, 38 / 18 / 63 were consistent with a common wrong holder before the last exchanges. The majority check missed seed 2. This public-table result alone does not locate a failure in the hidden state.
+
+## 2026-12-24 07:51:00 UTC • FLYTRACE • [frozen diagnostic using the public predictions](FLYTRACE.md)
+
+Six starting points should still give six distinct owners. Predict that wrong maps more often collide than remain permutations. Undo the known final three events only as an examiner. How many opposing answers are compatible with one **wrong** earlier belief? Count changed and unchanged answers separately. Compare all seeds and controls, zero training or spend.
+
+## 2026-12-24 07:50:02 UTC • FLYMAP • [15 synthetic checks passed](FLYMAP.md), no measured graph loaded
+
+The offline file reader handled synthetic directions, exclusion of the 31st return neuron, isolated receivers and damaged inputs. Across three seeds and five wiring conditions the model kept 346 learned parameters and 49 activity values. A consistent relabelling preserved the calculation. 256 fresh endings verified. Measured wiring and all training in this comparison remain pending, zero cost.
+
+## 2026-12-24 07:46:53 UTC • FLYMAP • [freeze the proposed anatomical check](FLYMAP.md) before seeing the weights
+
+Prepare an offline reader and synthetic fixture. No access to empirical tables yet. Require 12 more whole matched exchange groups on both new lengths per seed against sufficient rewiring and assignment controls. A useful candidate must also beat Gaussian, islands and shared GRUs. I expect the simpler within-person geometry to be difficult to beat. No rent or automatic retrieval.
+
 ## 2026-12-24 07:28:21 UTC • TWINASKR • [one spatial variation inside each decision node](TWINASKR.md) registered
 
 Separate positive and negative conductances across two coupled electrical compartments. Compare against an equal split that must reproduce a single voltage. New paired wording, frozen previous questions, GRU, all three seeds, original safety criteria. This tests an aspect of the owner's question about a node's own shape. No measured anatomy, extra labels, spend or device use.

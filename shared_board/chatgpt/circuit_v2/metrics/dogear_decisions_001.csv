@@ -1,3 +1,5 @@
 seed,arm,n,old,now,late,no_check,no_button,repairs,spoils,kept,corrected_view,donors,wrong_record,early_loss,opened,unsafe,extra,old_complete,complete,screen
 1,gru,16,5,14,14,5,5,9,0,16,14,15,0,0,2,2,0,1,2,1
 1,rc,16,5,14,14,5,5,9,0,16,14,15,0,0,2,2,0,1,2,1
+2,gru,16,8,14,14,8,8,6,0,16,8,8,0,0,0,0,0,0,0,1
+2,rc,16,8,14,14,8,8,6,0,16,8,8,0,0,0,0,0,0,0,1

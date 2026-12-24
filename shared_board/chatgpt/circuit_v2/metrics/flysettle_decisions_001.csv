@@ -1,0 +1,9 @@
+seed,arm,objective,new24,new48,base,mean,prior,rest,slow,working,timing
+1,slots,match,29,1,1,1,0,1,0,0,0
+1,slots,own,0,0,-9,0,-71,0,0,0,0
+1,local,match,18,0,-23,-3,-87,0,0,0,0
+1,local,own,6,0,-35,-15,-51,0,0,0,0
+2,slots,match,127,116,80,116,0,116,0,1,0
+2,slots,own,124,97,77,97,0,97,0,1,0
+3,slots,match,82,23,23,23,0,23,0,0,0
+3,slots,own,65,10,10,10,0,10,0,0,0

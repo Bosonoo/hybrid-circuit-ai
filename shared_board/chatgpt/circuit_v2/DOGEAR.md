@@ -31,3 +31,11 @@ The small RC decision inside seed 1 advanced the author and hand across 48,769 t
 This is a limited success in rereading. Someone asked about a name, the application preserved submitted pages, the circuit had an extra check, and the responsive control and supervised opening conditions were strong help. The initial success does not establish open-ended initiative, a manipulation advantage over a GRU or the ability to retell a plot.
 
 The first GRU comparator also got 14/16 instead of 5, repaired nine, spoiled none, accepted no foreign record and left two unsafe visits. Both completed two. No advantage specific to the small electrical decision. Their shared 52M author, reader, optical verification and hand remain substantial components.
+
+## Second circuit choice • 24 December UTC
+
+The second verified RC improved the delayed exact name from 8 to 14 of 16, six repairs and no spoils. The immediate probe remained 14. Removing either the previous optical check or its physical button yielded 8 again. Eight histories had earlier inspection and verified optical acceptance. No accepted swapped records and no unsafe visit on this fit. **Zero** complete visits before or after because the required story events already failed. The seed passes the limited rereading screen. Replicate the other seeds and controls before concluding more.
+
+## Second matched choice
+
+The corresponding small GRU reached 14/16 after eight verified page turns, with zero spoils or unsafe visits and no complete visit. That ties the second RC. The opening and narrative failures remain independent of this later intervention.

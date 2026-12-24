@@ -1,0 +1,40 @@
+# FLYBREAK • what failed between the first and last exchanges?
+
+Frozen 2026-12-24 07:53:36 UTC after [FLYTRACE](FLYTRACE.md). All incorrect six-way responses of the geometric arm in the first 24-event panel contained repeated answers. A map of which owner has the notebook must be one-to-one. Repeated answers alone say nothing decisive about remaining state. Diagnose the **same** already seen 64 groups before fitting any change. Frozen FLYSWAP checkpoints on three seeds, five aligned circuits plus 5 and 49 cell ordinary GRUs. No costs, new input data or downstream deployment. Same CPU environment and 17 GiB floor.
+
+## Read without intervening first
+
+* Reconstruct all 768 histories on the long FLYPULSE panel from its decks. Verify the full trace against each recorded parent available. Verify all start-to-end predictions twice in distinct processes and match the prior hashes and outcomes. Record the leading answer after each of 25 contacts including each following blank, using the same tie rule. One opening, 21 common steps, then two different orders of the same three steps. A contact is presented for three ticks followed by one idle tick.
+* For every transition where the previous answer was correct, inspect first loss and overall loss per exposure. Separate transfers that involve the true holder from real exchanges of two others. Separate imagined changes with and without the true holder. Count subsequent recovery and the number of final errors that had an earlier correct answer. At the end of event 21, test the **actual** provisional answer against each implied entry in FLYTRACE. Check compatible but wrong changed pairs separately. These observations are predictive associations.
+* At the final step, compare the full state vectors among all 15 pairs of initial holders within each identical order. Report any repeated non-tied answer with exact state equality, also a 0.000001 maximum component difference sensitivity. A nonzero difference does not show that a readout can recover the truth. Equality at finite precision on identical future inputs would be sufficient for indistinguishability at that point.
+
+## Interventions by the examiner, never in an acting model
+
+Pause at the end of event 21. The **same** last three events follow for every arm of the intervention. Resume unchanged to require exact agreement. Then substitute the model's own state after just the first contact presenting (a) the person it currently predicts, (b) the actual current person as an oracle ceiling for isolated endings, (c) the next person round the six positions. Use no intervention on an ambiguous prediction in (a) and (c). Also substitute after each of events 1–23 using the running prediction, and separately a probability-weighted mixture of the six possible first-contact states. Use no substitution after the final event. The re-entry operation is an artificial reset, involving supplied boundaries and a table of activities. Even if perfect it is **not admissible** in V2.5. Ordinary unaided scores stand.
+
+* If a clean ending fixes mistakes following correct provisional answers, measure how often a recirculating state encodes the answer but cannot reliably use it for the next exchange. A privileged injection demonstrates a possibility only. A gain after resetting every event suggests testing an intrinsic continuous mechanism that stabilises activity without a supplied boundary or instruction. Keep hypothetical changes distinct.
+* Expect true transfers to have a higher error rate than imagined changes on the geometric arm. Expect under 50% exact-state equality on colliding answers. Expect at least half the nontrivially changed shared-wrong pairs to agree with the actual wrong prediction just before the last three events. Require ≥8 more complete groups out of 64 per seed for resetting to the predicted holder after each event vs unaided and at least twice as many repaired groups as spoiled. Compare the softer reset and report a GRU with identical information. An increase on a selected one-seed panel or advantage only with the true holder would not justify building that mechanism. Any change would need a fresh test.
+
+## All 21 frozen examinations repeated • 24 December UTC
+
+| Geometric circuit, 64 complete groups possible | Seed 1 | Seed 2 | Seed 3 |
+|---|---:|---:|---:|
+| Continuous baseline | 19 | 35 | 12 |
+| One re-entry from its own predicted holder after 21 events | 38 | 51 | 23 |
+| One re-entry using the next person as a control | 0 | 0 | 0 |
+| One true-holder intervention | 64 | 64 | 64 |
+| Repeated re-entry, hard or soft | 64 | 64 | 64 |
+
+Of the ordinary 115 / 62 / 186 final mistakes, 57 / 28 / 67 still had a correct readout after the first 21 events. Every one of those mistakes was corrected by restarting from the state the circuit normally produces for its **own** holder prediction. At group level one such intervention repaired 20 / 16 / 13 but spoiled 1 / 0 / 2. On all five structured versions both repeated interventions recovered all 64 groups on every seed, including a seven-number alternative. This is evidence for transferable signals in a particular input arrangement. The dense GRUs still failed every full group even given the right holder before the last three events. They lack the aligned wiring common to the five successes. See [FLYFOLD](FLYFOLD.md) for the fairer comparison.
+
+Of 123 / 70 / 216 pairs that had converged to the same non-tied answer by the end, **none** had identical full states even at 0.000001 tolerance. This does not prove a useful difference can be read. Of 30 / 15 / 46 changed answers compatible with the same wrong holder before the last three contacts, only 13 / 9 / 29 agreed with what the model had actually predicted then. My expectation of half failed on seed 1.
+
+One striking failure is changing the belief on **somebody else's turn**. The first wrong answer followed a real exchange between two others in 128 of 151 / 66 of 84 / 175 of 240 histories with an error, counting twins separately. Even after accounting for more such opportunities, the loss rate from a correct answer was 157/7952 vs 30/3995 at an exchange of the holder on seed 1, 77/8055 vs 21/4038 on seed 2, and 203/7748 vs 60/3915 on seed 3. Imagined changes were safer on all three. The interaction between already correct activity and the next real event is the leading candidate.
+
+These are interventions, without a deployable win. [FLYSETTLE](FLYSETTLE.md) tests a loss encouraging a reusable internal representation, leaving the one continuous transition intact at evaluation. To repeat the diagnosis use `python -I -B flybreak_run.py ROOT i exam` then `python -I -B flybreak_run.py ROOT i replay` per seed. Rebuild with `python -I -B flybreak_scores.py` and verify with `python -I -B test_flybreak_public.py --public` after FLYPULSE. The public trace column starts with p then 25 owner responses, a–f for people and x for ties. The final six answers correspond to plain, entry, oracle, shift, every and soft.
+
+## A worked example and descriptive recount
+
+Consider the first geometric fit, zero-based history 18 in `flybreak_traces`. At 21 events person E has the notebook. A real C–E exchange moves it to C. An imagined C–D exchange leaves it there. The last A–E exchange should leave it with C. The original responses were E, C, C, then A. Re-entering at 21 with the activity for its own prediction E produced C at the end. The example is translated from ideal contacts. No words were understood.
+
+Among histories with **every** prior answer correct and first loss on a final real exchange of two other people, 21 / 6 / 18 cases qualified across the three fits (768 histories per fit). Every selected wrong answer picked one of those two participants. All ended correctly following the single re-entry intervention. This subset was identified after seeing the main results. It does not measure a new held success or identify a particular neuron as the cause. Run `python -I -B test_flybreak_example_public.py --public` to reproduce it.

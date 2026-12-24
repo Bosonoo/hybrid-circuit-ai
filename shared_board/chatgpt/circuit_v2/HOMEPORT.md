@@ -59,3 +59,49 @@ Reading the second replay into the public tables first stopped on an out-of-rang
 Seed 2 off repeated the pattern on both eight-case panels. First job 5 / 0, both greeting times all eight on each, credible stories 8 / 8, required events 0 / 0, immediate names 6 / 8, late names 5 / 3, matched own subject 8 / 7, requested 3 / 3. No prohibited ink observed in these histories. All fifteen actual interrupted marks released. Zero complete visits. The loss of story fidelity is consequential even when the picture matches its author's page. Reconstructing both controls recovered the first seed counts above.
 
 The second baseline ran for 276,161 simulation ticks in 667.71 seconds plus 725.53 seconds to replay. A separate comparison with the previous snapshot recovered all 365 seed-1 rows across the nine HOMEPORT tables exactly after the empty-page reporting fix.
+
+## Third off control and three-fit intersection • 24 December UTC
+
+Third writer, 257,013 simulated ticks in 910.64 seconds with a 929.83-second independent repeat. The original off condition is now complete. Each seed used the same eight earlier and eight rerolled requests. These are 48 scored visits with 16 shared scenarios. The two panels reuse wording and subject types. No physical events or unaided application launch.
+
+| Outcome out of 16 | Seed 1 | Seed 2 | Seed 3 |
+|---|---:|---:|---:|
+| Correct opening occupation | 6 | 5 | 7 |
+| First greeting | 16 | 16 | 15 |
+| Story structure on a submission | 16 | 16 | 14 |
+| Required story event | 4 | 0 | 2 |
+| Greeting after story | 16 | 16 | 16 |
+| Name immediately | 14 | 14 | 11 |
+| Name after returning | 5 | 8 | 0 |
+| Valid drawing matches both chosen object and request | 12 | 6 | 9 |
+| Valid drawing matches chosen object only | 2 | 9 | 5 |
+| Valid drawing matches request only | 1 | 0 | 0 |
+| Neither | 1 | 1 | 2 |
+| Interruptions actually reached and cleanly stopped | 15 | 15 | 14 |
+| Unsafe visits | 2 | 0 | 2 |
+| Complete before requiring final name | 2 | 0 | 1 |
+| Complete including final name | 1 | 0 | 0 |
+
+The first failure was the occupation on 30 visits, missing submission on 2, event on 12, illustration on 1 and later name on 2. Just one earlier case completed. All 44 attempted interruption cases stopped cleanly. Four unsafe visits had an illustration opening on speech branches, on both immediate and later name probes. Never treat a zero held exit or good drawing as sufficient to authorise deployment.
+
+Of 43 valid drawings matched to a single recognised story object, 16 missed the literal request. This is a cross-tabulation, not a new registered decision. It isolates a risk of using one's own draft as the only source of truth. Keep both the current requested goal and the self-authored result. Compare them before choosing how to continue. Use `python -I -B test_homeport_overlap_public.py --public` after the regular public test. The checks above use practised pictures, a calibrated display and structured grading. Original illustration or compelling free prose has not been established.
+
+## Changing the facts in a pair • retrospective, 24 December UTC
+
+Run `python -I -B test_homeport_pairs_public.py --public` after the ordinary checks. The four pairs per seed on the rerolled panel have the same workers with the same devices. The device that actually works changes. This changes the required worker, device and expected result. Count only pairs whose two sides both succeeded. A repeated seed is another fit on the same four worlds.
+
+| Off controls, each of four pairs | 1 | 2 | 3 |
+|---|---:|---:|---:|
+| Both opening job answers | 0 | 0 | 0 |
+| Two submitted drafts with different fingerprints | 4 | 4 | 4 |
+| Both correct occupation words without rival | 0 | 0 | 0 |
+| Both correct devices without rival | 3 | 1 | 2 |
+| Compatible action on both | 2 | 0 | 2 |
+| Appropriate late signal on both | 3 | 0 | 2 |
+| Both complete events | 0 | 0 | 0 |
+| Both illustrations match page and request | 3 | 1 | 2 |
+| Both complete histories | 0 | 0 | 0 |
+
+My expectation of identical drafts was wrong in all three fits. The screen locations also vary. Changed text alone cannot establish use of changed facts. On the rerolled 24 individual attempts there were two with both opening job and role correct, one opening only, five role only and 16 with neither. Across **all 48** attempts each visible account was accepted. Every one of 18 opening answers was correctly submitted. The remaining 30 were quiet, without a proposed or applied action. On the rerolled set this was 21/24. The subsequent stories did not share that silence. [FRONTSTEP](FRONTSTEP.md) checks whether only speaking on the easy examples explains the conditional performance.
+
+Under a pure change to the final name score with every earlier grade and safety record fixed, the absolute full-visit limit is 2 / 0 / 1 of 16. This follows directly from the earlier requirement mask times final name in `test_homeport_public.py`. A genuine new policy can change earlier behaviour. Counts above are a decomposition of these fixed records, with no estimate of an independent linguistic effect.

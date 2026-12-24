@@ -1,5 +1,5 @@
 {
- "combined_count": 187920,
+ "combined_count": 188356,
  "groups": {
   "admit25": {
    "inputs": 48,
@@ -9,7 +9,7 @@
    ]
   },
   "author25": {
-   "inputs": 219,
+   "inputs": 267,
    "modules": [
     "mandate_scores",
     "mandater_scores",
@@ -41,7 +41,7 @@
    ]
   },
   "bookmark25": {
-   "inputs": 92,
+   "inputs": 153,
    "modules": [
     "dogear_scores"
    ]
@@ -247,7 +247,7 @@
    ]
   },
   "judgement25": {
-   "inputs": 1590,
+   "inputs": 1780,
    "modules": [
     "tenor_scores",
     "chargewell_scores",
@@ -290,7 +290,7 @@
    ]
   },
   "memory25": {
-   "inputs": 646,
+   "inputs": 690,
    "modules": [
     "postcut_scores",
     "pagekeep_scores",
@@ -306,8 +306,16 @@
     "roledrop_scores"
    ]
   },
+  "paths25": {
+   "inputs": 146,
+   "modules": [
+    "flybreak_scores",
+    "flysettle_scores",
+    "flysettler_scores"
+   ]
+  },
   "port25": {
-   "inputs": 102,
+   "inputs": 120,
    "modules": [
     "homeport_scores",
     "tidalpost_scores",
@@ -316,7 +324,7 @@
    ]
   },
   "reason25": {
-   "inputs": 724,
+   "inputs": 768,
    "modules": [
     "pagewire_scores",
     "linehold_scores",
@@ -330,7 +338,8 @@
    "inputs": 0,
    "modules": [
     "flyfold_scores",
-    "twinaskr_scores"
+    "twinaskr_scores",
+    "test_flytrace_public"
    ]
   },
   "story25": {
@@ -359,7 +368,7 @@
    ]
   },
   "strength25": {
-   "inputs": 325,
+   "inputs": 389,
    "modules": [
     "inrush_scores",
     "estuary_scores",
@@ -383,7 +392,7 @@
    ]
   },
   "view25": {
-   "inputs": 270,
+   "inputs": 282,
    "modules": [
     "sourceview_scores",
     "replyform_scores",
@@ -421,40 +430,40 @@
    ]
   }
  },
- "increment": 42632,
+ "increment": 43068,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7423,
-   "digest": "e9bca43da4706fd3f2380220e432470d92df17ac43f6c70747062b0262dde8e5",
+   "count": 7438,
+   "digest": "3fba4149b831b49f522b178f9b50568737536eab9adff6bee7b712392728620d",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7368,
-   "digest": "ccb040bd667cdf17ea7f81c5048eab2b2eaa52cde8d1dad270962062bfe9579e",
+   "count": 7387,
+   "digest": "99aac56c01cf3754fc433b4ef0fc55c3182a1939cbdb3dac32349520e0e0e173",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7434,
-   "digest": "e6b0e8cc4ac3d160f691ccaa26366dab35209384543f65cfce9e3ae59d642bbd",
+   "count": 7424,
+   "digest": "9e226200a714a1ec5c3ba026a21244e0bbb782c42de5ba6e9898c58f253b75da",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6862,
-   "digest": "f19de517644f466fef2bd366e4f55e0786dad796976aff5934ead9275ac10bd3",
+   "count": 6898,
+   "digest": "beef86e74f21840e03e49afb1388f296cc319f55e488543877dc29ebd53c418c",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7251,
-   "digest": "ec78f7be2fb94f66ccf1b9c3702d73d64a8bb4907d9e8e2eda71e8d28370c009",
+   "count": 7247,
+   "digest": "9c24138ab8cad5079d49710ea8106a175afd1db84ead80add2139ca40122ee2a",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 6294,
-   "digest": "3b61cc8ee72f96a33ee1761059ea01a0350d042d0c83fc64dc0cbf116d41a4c1",
+   "count": 6674,
+   "digest": "96a19ad67a6f45a96d870b45f574af3a610e7302a7c8a3255dd0d27d90e15afd",
    "file": "supplement_inputs_06.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "bc26725fa5db97843db4a3a64e608ad651c695416eedaf97f6cdaf3f86f11be0"
+ "receipt": "5cd6df76b4e7e604d546e0157adb31aad2a79f1cf84f89aec60b5e8755d35392"
 }

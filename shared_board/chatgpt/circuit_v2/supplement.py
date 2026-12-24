@@ -68,7 +68,8 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "carry25":"leafturn_scores pageseal_scores turnstiler_scores flyloop_scores flywake_scores flybranch_scores".split(),
         "bookmark25":["dogear_scores"],
         "exchange25":"flyswap_scores flypulse_scores twinask_scores".split(),
-        "shape25":"flyfold_scores twinaskr_scores".split()}
+        "shape25":"flyfold_scores twinaskr_scores test_flytrace_public".split(),
+        "paths25":"flybreak_scores flysettle_scores flysettler_scores".split()}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

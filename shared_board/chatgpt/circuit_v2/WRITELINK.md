@@ -72,3 +72,7 @@ The GRU interaction control on the same first author had 34 / 7 / 15 of 48 corre
 ## Second comparison
 
 On common, changed and interrupted stories the second two-pass writer got 36 / 1 / 5 events of 48. Its linked parent had 33 / 8 / 7 and the GRU 33 / 7 / 11. Two complete interrupted returns including the chosen name, against five for the parent and six for the GRU. Transferring the returned state never moved the group count on this particular delayed deck. More returned evidence in itself did not protect the event. See [ROLELENS](ROLELENS.md) and [INRUSH](INRUSH.md) for where some of the information goes.
+
+## All original comparisons • 24 December UTC
+
+[Final gates](metrics/writelink_decision_01.csv). Returning through both passes gave 12 / 5 / 9 events in 48 interrupted stories per seed. The linked reference had 13 / 7 / 10. Both passes completed 0 / 2 / 0 whole interrupted visits. Role changes on return were −3 / −3 / +1, below the predicted four extra jobs in at least two fits. Gains over one pass were 7 / −3 / −1. The GRU return beat the two-pass return by 3 / 6 / 2, still below the promotion threshold of 24 events. The author here receives text, uses a structured bank and a learned lexical return. These results give no evidence for transferring the writing path to an actual keyboard.

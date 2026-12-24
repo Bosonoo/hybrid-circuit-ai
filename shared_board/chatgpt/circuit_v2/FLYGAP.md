@@ -38,3 +38,7 @@ Each of the two joint readers saw exactly the same words across the four real sc
 | Seed 2, quarter speed and quiet output | 0 | 1 | 0 | 0 | 0 |
 
 The seed one hold-only condition still emitted contacts on empty samples. Across the after-punctuation test it made 18,720 extra signals (13 contacts × five blank samples × 288). Both and slow passed the first seed. The prediction of a transferable fix failed on seed two. Preventing state updates can preserve a wrong interpretation. In seed one, the GRU reader on the electrical holder got 0 then 24 on the first two schedules, both zero after holding. With its own GRU holder the same reader never completed a group on this test. No reliable timing upgrade. A [separate check on the contacts themselves](FLYLINING.md) has been registered.
+
+## Third electrical reader
+
+Across ordinary, five blanks inside, after each sentence, one random burst and concealed wording, original complete groups were 18 / 13 / 18 / 0 / 0, out of 24. With hold and suppression they were 18 / 18 / 18 / 18 / 0. Quarter-speed leakage plus suppression gave 18 / 24 / 18 / 21 / 0. The third GRU reader with the same electrical holder gave 24 / 0 / 7 / 0 / 0 and 24 / 24 / 24 / 24 / 0 with both changes. Neither family gained consistently over its three fits. [Participant errors](FLYLINING.md) expose the loss hidden by a single successful question.

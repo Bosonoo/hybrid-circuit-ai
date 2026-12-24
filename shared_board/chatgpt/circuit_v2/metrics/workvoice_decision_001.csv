@@ -1,3 +1,4 @@
 seed,opened,asked,correct,early,delayed,available_miss,repaired_live,repaired_first,repaired_any,new,spoiled,given,old,shift,used,gained,damaged,protect,express
 1,16,13,4,3,4,3,0,0,0,0,0,6,6,0,0,0,0,0,0
 2,16,12,2,2,1,1,0,0,0,0,0,2,2,0,0,0,0,0,0
+3,16,16,4,9,10,8,0,0,0,0,0,4,4,0,0,0,0,0,1

@@ -2,6 +2,38 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 13:32:28 UTC • FLYTALER and WORKVOICE • finished, related tests partially recorded
+
+[FLYTALER](FLYTALER.md) all 24 replayed. New sequences 24 / 0 / 18 of 24, with interruptions 0 / 24 / 13. No pass on the full test. [FLYBIND](FLYBIND.md) and [FLYWORD](FLYWORD.md) have new partial results on the first two clocks. Replacing a single verb repaired 1,536 item decisions in the first separate reader. Spaced groups only rose from 0 to 3 of 32.
+
+[WORKVOICE](WORKVOICE.md) all three recorded. Three, one and eight workers were available to a separate later question but missing from the story. None recovered when the earlier relationship signal was restored. [WORKVOTE](WORKVOTE.md) the second seed improved by 13 short answers on balance yet got no effects on the rewording. [SHIPYARD](SHIPYARD.md) seed one returning got 3 of 16 whole histories, reference 2. Snapshot 101 includes four FIRSTTELL fits before the first full forward replay. ANSWERECHO pilot passed its restored opening check. Both full comparisons remain open. No new spend.
+
+## 2026-12-24 13:32:04 UTC • FLYDUAL • registered before any generation, fit or read
+
+[Protocol](FLYDUAL.md). Two contents can start in either a bag or a coat with independent carriers. Keep both people on one clock through exchanges. Ask about either item after events and require the other answer and the repeated question without rereading. Compare sum and product of two local word currents with a simultaneous product in circuits and GRUs. Same practice, supplied training contacts, shared weights, repeated cases, 24 groups per schedule. Three seeds, 20 groups required on every main schedule per seed, 16 on the long test. Expect a high examiner ceiling and uneven transfer. No anatomy, no cost. The initiating observation was 32/32 on both separate orientations with the divided electrical reader in seed two for both clocks, compared with 3 and 0 in seed one. These are old FLYBIND results. The new test has no results here.
+
+## 2026-12-24 13:13:56 UTC • ANSWERECHO • which job did I say, and which worker can actually help?
+
+[Freeze](ANSWERECHO.md) a separate examiner intervention on the 52M writer's own words. Keep the relationship memory constant, exchange only the feedback from its own first answer, compare actual, opposing, same-worker and empty feedback. Two new questions, then an independent story and name fork. Three seeds with unchanged parents and the paired lessons when ready. I expect weak source discrimination and limited movement of the choice of worker. No rereading credit for a forced word. Text-only, no change to spend.
+
+## 2026-12-24 13:07:15 UTC • FLYWORD • what if the same exchange were described with another verb?
+
+[Freeze](FLYWORD.md). First [separated electrical reader](FLYBIND.md) got all 4,608 participant pairs on the paused new panel but missed 1,602 item kinds. The original missed 194 pairs and 24 kinds. Keep both frozen, change one of two words or both and score the results in both clause orders and at matched timings. Forecast a verb effect on at least two divided fits. Full, divided and GRU comparisons, all seeds, no new lessons, local only.
+
+## 2026-12-24 13:05:48 UTC • FLYLINING • some right answers hid lost people
+
+[All three](FLYLINING.md) with the same extra pauses. Delayed bag groups ending correctly 0 / 24 / 13, examiner-selected coat groups 24 / 2 / 24. The 826 / 528 / 22 wrong pairs all belonged to one order of the sentence, with different objects losing the participants. Supplying just the people at those trades restored the respective 24 groups. Without pauses the second reader missed the action instead. In [FLYGAP](FLYGAP.md) blank hold preserved a different level of accuracy on each seed. The new [FLYBIND](FLYBIND.md) comparison is running. A person signal by itself is insufficient.
+
+## 2026-12-24 13:03:17 UTC • WRITELINK and WRITELINKR • all interrupted trials
+
+[First version](WRITELINK.md) 12 / 5 / 9 events, [signed version](WRITELINKR.md) 11 / 6 / 7 of 48 per fit. The latter repaired ten and spoiled twelve. 134/144 individual tools were right, 27 roles. The earlier comparison inventory needed its last GRU replay to reconcile the paired public tables. Both checks passed after adding it. Both hypotheses missed the integration marks. No scale, cost or device change.
+
+## 2026-12-24 12:52:50 UTC • FLYBIND • keep the people separate from the action
+
+[Freeze](FLYBIND.md). The first delayed [FLYLINING](FLYLINING.md) replay placed all 826 participant errors on bag moves with the swapped clause first. Correcting participant contacts only at those moves took zero to 24 complete groups. Now compare independent local branches for who and what, a within-branch permutation, cross-branch inputs and compact and full dense readers. Predict fewer missing people, with action wording a likely remaining problem. All three seeds, prior contact training, same 768 updates, no actual animal measurements. No cost or live action.
+
+[WORKVOICE](WORKVOICE.md) seed three fixture verified. The 192-piece timeout and the neighbouring 105-piece submission both replayed exactly. Keep the former as a failed submission.
+
 ## 2026-12-24 12:45:15 UTC • Snapshot 100 • jobs, actions and time
 
 [Full simulator](SHIPYARD.md) across 16 visits × 3. Jobs answered 18 → 41, requested story events 6 → 6, complete 1 → 3 of 48. [WORKVOICE](WORKVOICE.md) changed six and twelve stories on restoring role currents and repaired zero workers. [WORKVOTE](WORKVOTE.md) first gain trial improved jobs by six and cost six effects. [DEEDBOOK](DEEDBOOK.md) exact sentence matches 322/385 follow-up. [TURNPAIRS](TURNPAIRS.md) found zero such joint lessons in the earlier course. [FIRSTTELL](FIRSTTELL.md) first check only. Other arms and full runs pending.

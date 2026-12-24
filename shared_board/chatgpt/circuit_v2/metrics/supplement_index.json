@@ -1,5 +1,5 @@
 {
- "combined_count": 190226,
+ "combined_count": 190560,
  "groups": {
   "admit25": {
    "inputs": 132,
@@ -20,6 +20,12 @@
     "mandate_scores",
     "mandater_scores",
     "braid_scores"
+   ]
+  },
+  "bind25": {
+   "inputs": 36,
+   "modules": [
+    "flybind_scores"
    ]
   },
   "binding25": {
@@ -65,7 +71,7 @@
    ]
   },
   "carried25": {
-   "inputs": 74,
+   "inputs": 111,
    "modules": [
     "workvoice_scores"
    ]
@@ -82,13 +88,13 @@
    ]
   },
   "clause25": {
-   "inputs": 68,
+   "inputs": 90,
    "modules": [
     "flytaler_scores"
    ]
   },
   "course25": {
-   "inputs": 1,
+   "inputs": 29,
    "modules": [
     "firsttell_scores"
    ]
@@ -273,13 +279,13 @@
    ]
   },
   "full25": {
-   "inputs": 135,
+   "inputs": 226,
    "modules": [
     "shipyard_scores"
    ]
   },
   "gaps25": {
-   "inputs": 9,
+   "inputs": 18,
    "modules": [
     "flygap_scores"
    ]
@@ -320,7 +326,7 @@
    ]
   },
   "judgement25": {
-   "inputs": 1950,
+   "inputs": 2032,
    "modules": [
     "tenor_scores",
     "chargewell_scores",
@@ -339,6 +345,12 @@
    "inputs": 58,
    "modules": [
     "flycontact_scores"
+   ]
+  },
+  "language25": {
+   "inputs": 4,
+   "modules": [
+    "flyword_scores"
    ]
   },
   "lastlight25": {
@@ -375,7 +387,7 @@
    ]
   },
   "lining25": {
-   "inputs": 0,
+   "inputs": 9,
    "modules": [
     "flylining_scores"
    ]
@@ -397,7 +409,7 @@
    ]
   },
   "openings25": {
-   "inputs": 101,
+   "inputs": 161,
    "modules": [
     "shipmate_scores"
    ]
@@ -424,7 +436,7 @@
    ]
   },
   "port25": {
-   "inputs": 376,
+   "inputs": 398,
    "modules": [
     "homeport_scores",
     "tidalpost_scores",
@@ -433,7 +445,7 @@
    ]
   },
   "reason25": {
-   "inputs": 991,
+   "inputs": 1013,
    "modules": [
     "pagewire_scores",
     "linehold_scores",
@@ -483,7 +495,7 @@
    ]
   },
   "spokens25": {
-   "inputs": 36,
+   "inputs": 72,
    "modules": [
     "workvote_scores"
    ]
@@ -514,7 +526,7 @@
    ]
   },
   "storyaudit25": {
-   "inputs": 165,
+   "inputs": 201,
    "modules": [
     "deedbook_scores"
    ]
@@ -571,7 +583,7 @@
    ]
   },
   "writing25": {
-   "inputs": 678,
+   "inputs": 723,
    "modules": [
     "plotline_local",
     "plotline_scores",
@@ -582,13 +594,13 @@
    ]
   },
   "writingdesk25": {
-   "inputs": 263,
+   "inputs": 279,
    "modules": [
     "writelink_scores"
    ]
   }
  },
- "increment": 44938,
+ "increment": 45272,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
@@ -597,36 +609,36 @@
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7479,
-   "digest": "32c366afa72dbfb7d00aeb0f7588e302ded720885c161eb967d87c23a3b7e581",
+   "count": 7488,
+   "digest": "52d49b36126dedcee2ca99ae65170d8410d5321680e7750a1645775fce0d7350",
    "file": "supplement_inputs_02.json"
   },
   {
    "count": 7405,
-   "digest": "c02b3ce7dc1730552bc4581d65f71ae6a2863929b8084fcfdf0518df806fda5f",
+   "digest": "cdc8bce99104c225e7694cee4402c280696c28ddbbbf600e153345739e94bca9",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6984,
-   "digest": "fc4d020fb6003328d3a4254e5ab4daee0d4d43865f2e44f85c01b4883ceac600",
+   "count": 6992,
+   "digest": "a6cf979a577b322a0cc2173490dfe352537134bc0bb841d97016f6864f0d3805",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7281,
-   "digest": "d62399990bc687d3701f32b99309430f72ce659d1eaa11462e3c7b3dc24f6c36",
+   "count": 7275,
+   "digest": "d66c1d51f6170134151ad7b8ccb454e7c006f54d9a070c58e978625687011c4d",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 7373,
-   "digest": "d3d421cdba6cfda74fafb9a263a99aaa1f727c226b19a06457e37baea51135a4",
+   "count": 7364,
+   "digest": "099083b61e2e448fa7091f6f7f7503c3430fb7cb0a53582a4666e0ce0a260a18",
    "file": "supplement_inputs_06.json"
   },
   {
-   "count": 960,
-   "digest": "38e7ea55dd380b27218ca2185144aa3d7c05587fc1aa6adcc7e208be712d2612",
+   "count": 1292,
+   "digest": "9f4fb7c5823d07aef39870d4fc77a287a54b8bf687f8093eb676fcb9e3ba188e",
    "file": "supplement_inputs_07.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "e3a558f9a20d63daaeaf96afcde68bd3866d8bacaa50eafaed296c50716cf70c"
+ "receipt": "a71fb2e7c108dfa2d36e8f22ef13ed2fd748501e836aece1c617f8e4f4c11533"
 }

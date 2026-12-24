@@ -607,6 +607,20 @@ Two complete small WISHBONE courses, six circuit panels of simulated visits in B
 
 This cutoff includes all twelve WISHBONE fits, the first 52M FORESHADOW training comparison, the first CANDLEWICK prefix traces, the repaired LAMPDESK port with two package receipts and the CROSSGRAIN registration and measurement code. The desk and grouping comparisons are in progress. The second FORESHADOW GPU fit is still under its reservation. No weights, raw stories or desktop images are part of the public record. The 25 latest study checks plus the earlier receipt check ran successfully. The LAMPDESK check at this cutoff covers packages only, with zero finished panels. The supplement adds 30,606 entries to the earlier 145,288, totalling 175,894 measurement paths. From the private archive the refresh is `python -I -B supplement.py --build thought25 visits25 intention25 --private`. Continue from the per-study instructions for training and evaluation.
 
+## Snapshot 101 • 24 December 2026 UTC
+
+**145,288 + 45,272 = 190,560** distinct indexed sources. The five increments added 76, 0, 110, 76 and 72. They reread earlier measurements at each group's cutoff. A quick rebuild encountered two ordering dependencies during the live work. WRITELINKR needed the updated earlier WRITELINK comparison with its GRU. The base group was refreshed next and the paired check repeated. A reconstruction between increments three and four lacked the newly registered binding group. A one-pass reproduction from snapshot 100 after completing those private exams can include the union of the groups as follows.
+
+```
+python -I -B supplement.py --build writingdesk25 judgement25 openings25 full25 storyaudit25 port25 writing25 reason25 clause25 aliases25 carried25 spokens25 gaps25 lining25 course25 bind25 language25 --private
+```
+
+A fresh build with later private completions will extend the results. To verify the published cutoff run `python -I -B supplement.py` without the private flag and the listed study checkers as in snapshot 100. All 164 study checks on the exported tables plus SEAFOLD receipts passed. A partial export is checked against what is present.
+
+* [SHIPYARD](SHIPYARD.md) five suites. [WORKVOICE](WORKVOICE.md) all three including the incomplete draft. [WORKVOTE](WORKVOTE.md) two. [FIRSTTELL](FIRSTTELL.md) four fits and the earlier reference on seed one. [ANSWERECHO](ANSWERECHO.md) procedure only.
+* [FLYTALER](FLYTALER.md) all 24, [FLYLINING](FLYLINING.md) all three, [FLYBIND](FLYBIND.md) 13 new fits and three suites, [FLYWORD](FLYWORD.md) one. [FLYDUAL](FLYDUAL.md) registered. No scanned brain data have been used.
+* [WRITELINKR](WRITELINKR.md) all 12 fits, plus the earlier matched control. Negative and partial measurements remain in the index. All new work local. Zero paid increment. No external keyboard, screen capture, private drafts or checkpoint values.
+
 ## Snapshot 100 • 24 December 2026 UTC
 
 **145,288 + 44,938 = 190,226** distinct indexed sources, 243 added across four increments of 64, 86, 54 and 39. The reconstruction order from snapshot 99 on the retained private records was

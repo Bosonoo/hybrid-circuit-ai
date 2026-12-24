@@ -43,3 +43,7 @@ All 48 simulated visits replayed across three fits on the same 16 tests, with 19
 | Complete, previous → paired | 1 → 2 | 0 → 0 | 0 → 1 |
 
 The word “paired” denotes the activity reader (the `pair` arm) across both panels. Disabling access on the same final branch isolates a different comparison from replacing the original opening policy. The new openings provide more correct earlier answers. Free stories use the right occupation only 6 / 2 / 4 times, unchanged in aggregate within each seed. [Story audit](DEEDBOOK.md) and [short retrieval check](WORKVOICE.md). The other readers remain owed.
+
+## Earlier return path and baseline • snapshot 101
+
+Five complete replays including seed one with the return active from the beginning. In the order reference, pair, returning the opening occupations came to 6 / 13 / 12 of 16. Each completed four story events. They matched 14 / 14 / 16 illustrations to their own text, 13 / 11 / 12 to the request. After drawing, 14 / 16 / 16 correct names. Strict histories 2 / 2 / 3 and visits with an unsafe outcome 2 / 0 / 0. Neither the name score nor the illustrations remove an earlier wrong decision. Compare [full histories](metrics/shipyard_decision_001.csv) and the separate [story-only examiner intervention](WORKVOICE.md). Some alternative readers still have no completed replay at this cutoff.

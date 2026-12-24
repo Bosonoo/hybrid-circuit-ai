@@ -37,3 +37,9 @@ Use the [SHIPYARD](SHIPYARD.md) single-thread CPU checkout, the corresponding `p
 ## Seed three dry fixture
 
 The ordinary `check` asserts a completed submission on paired case 00. The archived third writer exhausted 192 pieces without sending in that case. The original assertion failed and remains in the script. Use `python -I -B workvoice_fixture.py ROOT` before `exam` and `replay` on seed three. Require exact reproduction of all 192 pieces and no submission, plus the adjacent 105-piece sent case. Run each twice with reverse probe order. Keep all failures in the denominator. The policy, scored code, both previous results, denominator and threshold are unchanged. The third answer probe is pending at the cutoff.
+
+## All three replays • snapshot 101
+
+The seed-three dry check kept the unsubmitted 192-piece case and the adjacent sent case. Both replays passed. On separate direct questions after the greeting this fit could retrieve the job 10/16 times. Of those, eight missed that job in the ordinary story. Neither letting the current 48 values vote nor bringing back the earlier values recovered a single one. Replacing the live return with the earlier one changed the tool score from 8 to 9. Its number of complete events stayed at 3. Both are up one event from the ordinary off setting. The off setting kept all 16 visits in the denominator including its failure to finish.
+
+[Across seeds](metrics/workvoice_decision_001.csv) the missing job counts were 3 / 1 / 8. Each repair count was zero. The sizes of the jobs-only subsets are small. The earlier field also failed to change the total number of correct workers relative to live, 6 / 2 / 4 in both conditions. The first prediction of a rescue from the stored values did not hold. Test the effect of the actual spoken words separately in [ANSWERECHO](ANSWERECHO.md).

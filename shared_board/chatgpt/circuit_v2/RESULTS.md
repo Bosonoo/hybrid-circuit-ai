@@ -1,5 +1,13 @@
 # Circuit V2 development results
 
+## Does the circuit keep the right detail? • 24 December UTC
+
+**[Reading a sequence of exchanges](FLY_REVIEW.md).** Keeping the names in their own branch protected participants in the first electrical fit. With interruptions it got 4,608 of 4,608 person pairs right while 1,602 decisions about what changed were wrong. Giving it a familiar verb recovered 864 of those decisions but only three of 32 complete groups. The larger reader with no split got 14 groups on the original wording and 12 after this change. All three original and revised [word practice comparisons](FLYTALER.md) missed the joint standard. The anatomical question remains open.
+
+**[Hearing a job and writing a story](WORKVOICE.md).** On a separate branch after an interruption the writer could answer which worker could help, yet omit that worker or use the wrong one when asked to write. That happened 3 / 1 / 8 times on the same 16 scenes per seed. Restoring the earlier 48 relationship values or letting the live ones influence the next word repaired zero of these 12. [The second short-answer reader](WORKVOTE.md) did get more short answers right when its earlier evidence was rescaled. On changed wording it recovered 14 answers and lost none. It still got **zero of 16** effects and zero whole triples. The [simulator](SHIPYARD.md) variant with an earlier return path got three of 16 complete in the first seed, including 16 correct late names but only four complete events.
+
+[Practising both activities together](FIRSTTELL.md) and [testing the effect of its own earlier words](ANSWERECHO.md) are unfinished here. These are different studies from the small split reader and its supplied word signals. No quality or desktop claim follows from a short answer.
+
 ## What carries from an answer into a story? • 24 December UTC
 
 **[SHIPYARD](SHIPYARD.md) • three simulator repeats of the same 16 visits.** Asking for someone's job before writing gave a large improvement on the answer with a paired activity reader. It went from 6 / 5 / 7 to 13 / 12 / 16. The number of stories getting the full event right stayed at 4 / 0 / 2. The illustrations matched the author's own story 14 / 16 / 13 times and the request 11 / 6 / 9. Page access at the end raised exact names from 7 / 7 / 0 to 16 / 12 / 10. Only 2 / 0 / 1 complete visits. Some controls are still running. No claim about a real desktop.

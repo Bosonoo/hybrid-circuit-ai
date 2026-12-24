@@ -36,3 +36,11 @@ done
 ```
 
 Earlier and revised language trials may run concurrently. A comparison can only be calculated after both constituent replays. Keep the generated private text, pending state and all fitted weights outside Git.
+
+## All twelve revised fits and replays • 24 December UTC
+
+[Scores](metrics/writelinkr_panels_01.csv), [paired switches](metrics/writelinkr_signed_01.csv), [comparison](metrics/writelinkr_decision_01.csv). Signed two-pass return gave 11 / 6 / 7 complete events in 48 interrupted trials per seed, compared with 12 / 5 / 9 with the earlier normalisation and 13 / 7 / 10 linked. Repairs 5 / 2 / 3 and losses 6 / 1 / 5 versus the earlier normalisation. 0 / 1 / 0 also answered the initial job, greeting and later name correctly. The revised two-pass writer named the right tool in 47 / 39 / 48 cases but met the role check in only 12 / 8 / 7. The matched revised GRU path produced 12 / 6 / 12 events. No fit cleared the integration line. Changing the sense of the return improved very few complete actions even when it improved tool use. Do not count an individual named tool as a successful story.
+
+The public checker initially found a mismatch. The new tables already compared the final GRU with the original, while the earlier public tables still lacked that one reference. Regenerating `writingdesk25` after `judgement25` from the completed original receipts allowed both public checks to agree with the complete comparison. No result, policy or grading rule changed.
+
+The forecast of at least four more correctly used occupations on changed immediate wording in two runs was wrong. The three paired differences from the prior twice path were +1 / +3 / −2. The corresponding complete event changes were +3 / +6 / −5. This also illustrates why a change on one wording was insufficient for selection.

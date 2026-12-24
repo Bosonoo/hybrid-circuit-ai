@@ -95,7 +95,9 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "gaps25":["flygap_scores"],
         "pairs25":["turnpairs_scores"],
         "lining25":["flylining_scores"],
-        "course25":["firsttell_scores"]}
+        "course25":["firsttell_scores"],
+        "bind25":["flybind_scores"],
+        "language25":["flyword_scores"]}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

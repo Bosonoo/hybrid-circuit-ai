@@ -4,3 +4,7 @@ seed,arm,mode,after,necessary,extras,quiet
 1,tied,hard,0,0,18720,0
 2,slots,hard,0,0,18720,-24
 2,slots,cross,0,0,18720,1
+2,tied,hard,0,0,18720,0
+3,slots,hard,0,0,18720,5
+3,slots,cross,0,0,18720,24
+3,tied,hard,0,0,18720,0

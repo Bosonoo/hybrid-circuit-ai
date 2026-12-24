@@ -43,3 +43,7 @@ done
 ```
 
 The local generation and training schedules may overlap on different checkpoints. Use the original CPU wheels from the setup with access to the same tokenizer. Loading the old task vocabulary only supplies practice words. The examiner grades completed generations. Keep fitted weights, optimiser, stories and restorable histories outside the checkout.
+
+## First two-pass writer replayed
+
+All three training runs passed their 336-step neutral check and ten-update restart comparison. The first two-pass writer then gave 32, 7 and 13 correct events of 48 on familiar, unfamiliar and interrupted requests. Compare linked parent 33, 10 and 13. On interrupted events three repairs and three spoils cancelled. Jobs in those stories fell from 16 to 14, tools improved from 40 to 44 and consequences from 41 to 44. None of the 48 returned the right name. Transplanting the 48 currents cut worker hits from 14 to 12. There were 360 practice sentences among 423 scored. I expected stronger interrupted writing. This writer cannot clear the declared gate even before finishing all controls. [ROLEDROP](ROLEDROP.md) checks whether the relationships are available when the story starts.

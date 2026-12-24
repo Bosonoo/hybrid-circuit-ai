@@ -2,6 +2,30 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 03:57:03 UTC • INRUSH registered • a weak first write or a missing relationship?
+
+Test one extra scalar to adjust the amplitude of a read on the frozen writer. Keep the actual memory unchanged. Compare the original, sham, fixed gain and full first write. Include stale and missing reports and the separate correction, hypothetical and unrelated story checks. [INRUSH](INRUSH.md) freezes the cases, forecasts and limits. CPU only, no fitting or purchase.
+
+## 2026-12-24 03:55:45 UTC • ROLEDROP intake replayed • weak stored reports and a real return to the page
+
+First-message top worker 38/45/34 of 48, after the greeting 0/0/4. A separate direct question gave 4/7/17. The original BRAID route missed its first prose comparison. No deduction of erasure from a single forecast. First [SCROLLBACK](SCROLLBACK.md) author after a typed greeting made seven of eight own-work drawings against zero with invisible controls. All eight visits clicked back. Seven used a second segment. All seven eligible swaps followed the other page. Two whole visits. The first physical result exceeded my expectation. No conclusion about the other seeds or unrestricted text.
+
+## 2026-12-24 03:43:36 UTC • ROLEDROP registered • locate missing roles before fitting again
+
+The first BRAID two-pass writer had 32/7/13 of 48 events versus 33/10/13 for the linked parent. I expected an interrupted gain and have not seen it here. Compare the stored relationship, actual forecast, direct short probe and generated stories with three seeds, one-pass and GRU controls. See [ROLEDROP](ROLEDROP.md). Local $0.
+
+## 2026-12-24 03:42:17 UTC • Three original STORYMARK circuit visits sets replayed • SCROLLBACKR virtual revision rejected
+
+Actual own-subject pictures 7/8/6, erased zero, exchanged activity 7/8/6, owner object 5/3/5, whole visits 2/0/0 on eight repeated histories per fit. The revised virtual reader scored 101/92/89 against 102/97/95 of 192 fresh. All 48 fresh no-subject cases held across seeds for both. My predictions of meaningful improvement and false alarms missed. Neither result proves an autonomous page turn. [STORYMARK](STORYMARK.md) and [SCROLLBACKR](SCROLLBACKR.md).
+
+## 2026-12-24 03:32:57 UTC • SCROLLBACK missed its virtual gate • SCROLLBACKR registered
+
+79, 63 and 61 of 192 on held stories after a distraction. Of 373 misses pooled, 363 still had the right subject at the top when it was visible. GRU 79/63/59, shuffled zero. The single [revision](SCROLLBACKR.md) expresses unknown relative to the strongest object, reuses the same practice and adds a fresh virtual panel. I predict some false positives. No motor credit yet.
+
+## 2026-12-24 03:27:05 UTC • SCROLLBACK registered • real clicks to consult an older document
+
+See [SCROLLBACK](SCROLLBACK.md). Preserve all eight actual STORYMARK histories per seed. Test when to keep a recent contact or operate the two visible page controls after another turn. Require useful real ink, sham and swapped pages, refusals, release and replay. Predict three to five delayed drawings on each fit, below six. Local CPU, $0.
+
 ## 2026-12-24 03:19:22 UTC • MANDATER stopped, second STORYMARK result and author parity
 
 The revised [MANDATER](MANDATER.md) learned the order better on all three fits. The new paired task exposed a rise in attempts to draw on a refusal, 30/28/34 to 64/77/83, and fewer correct permissible actions. No adoption. [STORYMARK](STORYMARK.md) seed two sent eight stories, illustrated all eight actual subjects and drew only three requested objects. No correct complete event. Seed one's GRU decision also illustrated seven, the shuffled assignment none. The BRAID check now distinguishes new intention activity from protected old activity. First fit matched all 336 old steps at zero influence before learning and reproduced ten resumed updates on the four arms. No new spending.

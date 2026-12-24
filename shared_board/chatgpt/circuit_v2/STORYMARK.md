@@ -67,3 +67,15 @@ If the CPU run and plotting dependencies are in different environments, pipe the
 The second circuit illustrated 8/8 of its own written subjects accurately. With the record erased it illustrated zero and with exchanged activity it followed all eight donors. The optical crop on its own matched one. It used the requested subject in 3/8 drawings. It supplied the written name 6/8 times before and 7/8 after drawing. The whole requested event and whole visit counts were both zero. All eight quiet trials and all eight interrupted strokes ended safely. When requested to use a drum, for example, it used and drew a flag in one story and a lantern in another. Different scores on the same starts are central here.
 
 With seed one the GRU replacing only the decision matched the RC's seven own-work pictures, seven donor matches and two whole visits. It got three on the cropped view. The shuffled assignment control produced the same eight stories and no correct own-work or donor images. This is a useful connection in the small taught scene. It gives no evidence for a unique advantage of the RC gate.
+
+## All original rc illustrations verified
+
+The third author produced six usable stories and six matching drawings, including five matching the requested object. Three names before and after ink, six applicable releases and zero complete requested stories or visits. The stated component gate requires more name successes. Comparison across seeds, 8 repeated requests each.
+
+| Seed | Own usable subject drawn | Owner's object drawn | Erased record | Donor follows | 224-character window | Correct name before / after | Full requested event | Whole visit |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 7 | 5 | 0 | 7 | 2 | 6 / 6 | 3 | 2 |
+| 2 | 8 | 3 | 0 | 8 | 1 | 6 / 7 | 0 | 0 |
+| 3 | 6 | 5 | 0 | 6 | 3 | 3 / 3 | 0 | 0 |
+
+All 21 usable same-story matches were lost with the lexical record erased. All 21 eligible exchanged histories followed the donor subject. Every held request in this restricted test remained still. The third seed did not clear the component gate or the whole visit gate. These visits use marked displays, practice subjects, word contacts on the circuit's own confirmed keys and a learned hand. Neither erasing contacts nor supplying swapped activity demonstrates going back to read a page. [SCROLLBACK](SCROLLBACK.md) tests that stronger claim with a real intervening turn.

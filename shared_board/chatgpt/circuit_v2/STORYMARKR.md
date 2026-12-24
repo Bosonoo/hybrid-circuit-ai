@@ -27,3 +27,7 @@ In the original 192 trials per mode the new circuit and GRU both get 192/192 on 
 | 3 | 144 | 168 | 144 | 98 | 84 | 5 |
 
 Here a quiet success requires no resulting activity choice. Internal drawing intentions may have been suppressed by an unknown object. Write and picture require the correct intended mode and picture requires the correct object or unknown label. Count first-stage permissions separately. The verbs are repeated across histories. On the extra screen the three authors all lost 21 previously good picture responses, despite gaining 61, 38 and 36. The seven-opening prediction was wrong on all three seeds. The false-activity prediction held. Reject this combined revision. Continue the registered physical comparison, including failures. [MANDATE](MANDATE.md) asks if order helps with the decision to respond.
+
+## Three RC policies at the simulated desk
+
+Own-work drawings 7, 8 and 7 out of eight. Matched owner objects 5, 3 and 6. All withheld requests in this small group held still, yet the isolated refusal screen failed. Names before and after a drawing were 6 → 6, 4 → 5 and 4 → 4. The corresponding unrevised counts were 6 → 6, 6 → 7 and 3 → 3. Requested events remained 3, 0 and 0. Whole visits stayed at 2, 0 and 0. Neither the extra visible subject nor the stronger earlier component score solved the joint problem.

@@ -1,0 +1,5 @@
+seed,arm,n,ready,credible,usable,requested,drawn,pair,delivered,right,literal,press,right_tool,eligible,moved,erase,unseen,short,blank,opposite,active,unsafe,quiet,pre,post,stop,stuck,whole,narrow,strong,intake,both
+1,rc,8,8,8,7,3,7,2,8,7,5,4628,7,7,7,0,7,2,0,0,0,0,8,6,6,8,0,2,1,0,1,1
+1,gru,8,8,8,7,3,7,2,8,7,5,4608,7,7,7,0,7,2,0,0,0,0,8,8,8,8,0,2,1,0,1,1
+2,rc,8,8,8,8,0,8,0,8,8,3,3805,8,8,8,0,8,1,0,0,0,0,8,4,5,8,0,0,0,0,1,0
+3,rc,8,8,7,7,0,7,0,7,7,6,3965,7,7,7,0,7,2,0,0,0,0,8,4,4,7,0,0,0,0,1,0

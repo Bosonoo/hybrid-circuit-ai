@@ -1,5 +1,15 @@
 # Circuit V2 development results
 
+## What the reader retained and what the wiring changed • 24 December UTC
+
+**Rereading helped a specific follow-up.** In [DOGEAR](DOGEAR.md) the three circuit selectors produced the correct name in 14 / 14 / 10 of 16 later visits, up from 5 / 8 / 0. The small GRU control tied all three. Remove either the previous visual check or the button and all three reverted. The model is asked about its own character and has a marked control. This is narrower than spontaneous browsing while composing. Complete visits reached just 2 / 0 / 0.
+
+**Correction to that test.** Two negative cases on the third fit never received a substitute. The original examiner counted legitimate admissions as false. [DOGEARX](DOGEARX.md) retains that grade, verifies actual changes, and restores the exact later state for missing substitutions. Both additional RC page inspections rejected the replacement. Of 48 changed opportunities 33 were actually inspected, with zero false admissions. This check requires an optically distinguishable page. The earlier unsafe visits did not disappear.
+
+**Choosing to speak.** [FRONTSTEP](FRONTSTEP.md) seed 1 delivered six correct replies to sixteen visible questions and did nothing on ten. With only speaking forced it delivered thirteen correctly and picked the rival on the remaining three. Forced speech carries no companion credit. On a different question form voluntary speech gave five correct and three wrong. The remaining seeds determine how consistent this effect is.
+
+**A brain as a template.** See [the engineering assessment](FLY_REVIEW.md). Within the same electrical equations, separating the input locations inside each node changed the number of complete request groups by −15 / +31 / −7 against pooling, with more unwanted choices every time. The first [FLYFOLD](FLYFOLD.md) fit suggests the simple arrangement of inputs matters greatly on short sequences. An aligned GRU matched the geometric circuit at three events. The circuit stayed ahead at 24 but got just one complete group of 128 at 48. [WINGCASE](WINGCASE.md) separately reproduced an older picture preference being outweighed by intervening deposits in 123 of 123 signed losses. The stored contribution is an analysis of the recorded updates alone. No measured fly wiring or branching neuron is part of this writer.
+
 ## Silence, story roles and the next event • 24 December UTC
 
 The [three HOMEPORT controls](HOMEPORT.md) submitted 46 stories from 48 openings. **30 of 48 job questions received no answer despite a correct visual intake. All 18 attempted job answers were correct.** [FRONTSTEP](FRONTSTEP.md) tests what is available if the model is made to choose speech in simulation. Only the unmodified choice counts for the companion.

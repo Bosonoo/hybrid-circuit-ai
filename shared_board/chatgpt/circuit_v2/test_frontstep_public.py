@@ -19,7 +19,7 @@ def group(t):
         raw=z["raw"]
         assert raw in (-1,0,1,2)
         assert int(raw>=0)==z["accepted"]
-        probs=[z[p]for p in ("resting","saying","drawing")]
+        probs=[float(z[p])for p in ("resting","saying","drawing")]
         assert all(math.isfinite(x)and 0<=x<=1 for x in probs)
         if raw>=0:
             assert abs(sum(probs)-1)<.000001 and raw==probs.index(max(probs))

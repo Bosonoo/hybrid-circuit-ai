@@ -47,3 +47,16 @@ The three-event transfer panel stayed 128/128 in every compact fit. Across 48 ev
 ## Counterexample in the first geometric fit
 
 For this 49-value approximate layout, seed one scored 41 → 18 at 24 and 2 → 0 at 48 events on the fresh groups. Matching the opening repaired seven of the first 128 groups and spoiled 30. On three-event questions it still got all 128. The same cue with extra blank time dropped from all 128 to 41. A result from six aligned voltages and one level cannot be assigned to the wider loop.
+
+## All three original 49-value loops • 24 December UTC
+
+Direct recount of the two matching proofs per course. Same label order as above. No downloaded graph. All three short transfer tests on the geometric fits stayed at 128 of 128 in all four courses.
+
+| Complete groups of 128 | Original | Match | Own | Mean |
+|---|---|---|---|---|
+| 24 events | 41 / 84 / 29 | 18 / 122 / 27 | 6 / 121 / 30 | 21 / 17 / 107 |
+| 48 events | 2 / 15 / 0 | 0 / 67 / 0 | 0 / 62 / 0 | 0 / 0 / 2 |
+| Extra pause at 48 | 0 / 14 / 0 | 0 / 66 / 0 | 0 / 63 / 0 | 0 / 0 / 0 |
+| Longer exposure at 48 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+The first forecast of a positive effect of matching the original activity was correct for the seven-value circuit at the two main lengths. It failed to predict the geometric results. Two of three lost ground at 24. At 48 only the second improved. On seed three a content-independent contraction scored 107 at 24 and only two at 48. It would be misleading to keep only a single length or seed. Histories without a single intervening error out of 1,536 in the 48-event group changed from 576 / 876 / 340 to 238 / 1,238 / 116. Temporal reliability and a preference for this shape both fail. Compare the aligned GRU separately when available.

@@ -1,5 +1,5 @@
 {
- "combined_count": 188356,
+ "combined_count": 188648,
  "groups": {
   "admit25": {
    "inputs": 48,
@@ -9,7 +9,7 @@
    ]
   },
   "author25": {
-   "inputs": 267,
+   "inputs": 283,
    "modules": [
     "mandate_scores",
     "mandater_scores",
@@ -41,13 +41,13 @@
    ]
   },
   "bookmark25": {
-   "inputs": 153,
+   "inputs": 225,
    "modules": [
     "dogear_scores"
    ]
   },
   "carry25": {
-   "inputs": 250,
+   "inputs": 286,
    "modules": [
     "leafturn_scores",
     "pageseal_scores",
@@ -190,6 +190,13 @@
     "postlude_scores"
    ]
   },
+  "entry25": {
+   "inputs": 54,
+   "modules": [
+    "frontstep_scores",
+    "wingcase_scores"
+   ]
+  },
   "exchange25": {
    "inputs": 99,
    "modules": [
@@ -247,7 +254,7 @@
    ]
   },
   "judgement25": {
-   "inputs": 1780,
+   "inputs": 1792,
    "modules": [
     "tenor_scores",
     "chargewell_scores",
@@ -290,7 +297,7 @@
    ]
   },
   "memory25": {
-   "inputs": 690,
+   "inputs": 712,
    "modules": [
     "postcut_scores",
     "pagekeep_scores",
@@ -307,7 +314,7 @@
    ]
   },
   "paths25": {
-   "inputs": 146,
+   "inputs": 172,
    "modules": [
     "flybreak_scores",
     "flysettle_scores",
@@ -315,7 +322,7 @@
    ]
   },
   "port25": {
-   "inputs": 120,
+   "inputs": 156,
    "modules": [
     "homeport_scores",
     "tidalpost_scores",
@@ -324,7 +331,7 @@
    ]
   },
   "reason25": {
-   "inputs": 768,
+   "inputs": 812,
    "modules": [
     "pagewire_scores",
     "linehold_scores",
@@ -334,8 +341,21 @@
     "secondpost_scores"
    ]
   },
-  "shape25": {
+  "reserve25": {
+   "inputs": 60,
+   "modules": [
+    "dogearx_scores",
+    "wingspar_scores"
+   ]
+  },
+  "rotation25": {
    "inputs": 0,
+   "modules": [
+    "flyrot_scores"
+   ]
+  },
+  "shape25": {
+   "inputs": 71,
    "modules": [
     "flyfold_scores",
     "twinaskr_scores",
@@ -368,7 +388,7 @@
    ]
   },
   "strength25": {
-   "inputs": 389,
+   "inputs": 453,
    "modules": [
     "inrush_scores",
     "estuary_scores",
@@ -392,7 +412,7 @@
    ]
   },
   "view25": {
-   "inputs": 282,
+   "inputs": 288,
    "modules": [
     "sourceview_scores",
     "replyform_scores",
@@ -430,40 +450,40 @@
    ]
   }
  },
- "increment": 43068,
+ "increment": 43360,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7438,
-   "digest": "3fba4149b831b49f522b178f9b50568737536eab9adff6bee7b712392728620d",
+   "count": 7446,
+   "digest": "96879419d025ffbd06170f598a8dab42aee6cc363cd604f3381c2b5860d7bcc6",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7387,
-   "digest": "99aac56c01cf3754fc433b4ef0fc55c3182a1939cbdb3dac32349520e0e0e173",
+   "count": 7405,
+   "digest": "63cc4f360bdbfa79712bd2dece437aa68c94b3b4832ca8d6656399acdab4856a",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7424,
-   "digest": "9e226200a714a1ec5c3ba026a21244e0bbb782c42de5ba6e9898c58f253b75da",
+   "count": 7406,
+   "digest": "47cf29ff22be9e804421da877a21b7d59bf002a383462f49bedac111265cd98d",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6898,
-   "digest": "beef86e74f21840e03e49afb1388f296cc319f55e488543877dc29ebd53c418c",
+   "count": 6935,
+   "digest": "35c5afc5888f3203f0d45dee906d4d384dff7b06c124caa1f83422c6cadd71c1",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7247,
-   "digest": "9c24138ab8cad5079d49710ea8106a175afd1db84ead80add2139ca40122ee2a",
+   "count": 7250,
+   "digest": "191410511e8d60ad5fd9539e480a7f145577e54a7eb419ac12da77bcaf4201fa",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 6674,
-   "digest": "96a19ad67a6f45a96d870b45f574af3a610e7302a7c8a3255dd0d27d90e15afd",
+   "count": 6918,
+   "digest": "c2d570deba00215b769ca16a362a763652965db57c3c7d0b44cc4572918a6f35",
    "file": "supplement_inputs_06.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "5cd6df76b4e7e604d546e0157adb31aad2a79f1cf84f89aec60b5e8755d35392"
+ "receipt": "28e611d1dbfa6121a609805b0ed198d8551cf4f4fc1fd92e5e4ee66326434945"
 }

@@ -1,0 +1,34 @@
+# Could part of a fly brain help the circuit reason?
+
+Research note, 24 December 2026 UTC. **Use the wiring as a candidate way of keeping and revising a fact. There is no evidence here for putting it in charge of the companion.** No scanned neural tree, measured connection table, live brain state or human recording was used in the fitted circuits below. The earlier FLYDESK name refers to a visual task.
+
+## What would it mean to copy a shape?
+
+There are three different designs to test.
+
+1. **A cell with branches.** Put several voltages in one node. Vary where a signal enters and let current flow between the parts. Compare to the same equations with the inputs evenly divided. This tests the cost and benefit of separate compartments. In [TWINASKR](TWINASKR.md), the preselected split did worse than the original reader on all three fits. Relative to the pooled version of the same equations the changes were −15, +31 and −7 out of 512. There is no consistent benefit on distinguishing a request from a prohibition.
+2. **A map of neighbours.** Keep the rule inside every cell fixed and change which cells can talk. A scan can supply locations, contacts and counts. It cannot tell us what task this copy will learn, or provide the trained strengths for this circuit. Disturbing the map while preserving the amount of input and output is a useful comparison. It controls part of the change in capacity.
+3. **A recurring operation.** A population follows the current cue. Another can keep a goal active. Feedback between them may let the goal persist while the input changes. In the wrong circumstances it can also keep a cancelled request alive. The switch between listening and holding is as important as the loop itself. We can test that operation with many different maps.
+
+## What the papers contribute
+
+The [adult brain reconstruction](https://www.nature.com/articles/s41586-024-07558-y) is an anatomical resource. A [motion-cell experiment](https://www.nature.com/articles/s41586-022-04428-3) shows that even a single passive compartment can produce useful nonlinear interactions. A [study of navigation](https://www.nature.com/articles/s41586-026-11144-9) motivated the two populations in [FLYLOOP](FLYLOOP.md). The minute circuit tested here takes the broad arrangement and fitted angular spread as a starting point. It uses our own electrical dynamics, inputs and tasks. It does not reproduce the animal's behaviour.
+
+A [whole-connectome preprint by Cho, Kang and Kim](https://arxiv.org/html/2610.10014v1) is a reason to take layout seriously. They fitted one model for addition and another to match descriptions to events. With edges drawn from a male fly's central nervous system they reported 61.59% on their paired language test, versus 44.17% when the connections were rearranged preserving directed degrees. Those are the authors' results on an artificial learner with separately trained edge weights. They give no score for stories, spontaneous conversation or this companion. A performance gap could depend on what was chosen for input and readout.
+
+## The most informative failure
+
+Suppose E has the notebook. C and E trade bags. C imagines swapping with D. A and E then make a real exchange. The notebook should still be with C. In one [verified history](test_flybreak_example_public.py) the circuit reported C after each of the first two events and then A. It reacted to the latest real trade despite having the right answer just before it.
+
+A [retrospective count](FLYBREAK.md) selected histories where every answer was right until the final exchange between two other people. In all 45 such first errors on the geometric fits the wrong choice was one of the two participants. A correct final read can hide an earlier error. Restoring a state chosen by the examiner helped, but only learning that behaviour inside the circuit would count. [FLYSETTLE](FLYSETTLE.md) tested exactly that distinction. Matching a previous state during practice improved a much smaller seven-value circuit on all three 24-event fits. Effects in the 49-value geometric circuit were mixed. One extra tick of input broke long tracking in the tested versions. [FLYSETTLER](FLYSETTLER.md) addresses cue length.
+
+Two other limitations are easy to miss.
+
+* In [FLYLOOP](FLYLOOP.md) the circuit could hold, replace and resume a direction in every long pair. It failed to stay cancelled in every long pair. [FLYWAKE](FLYWAKE.md) shows both residual activity and new distractions can drive that behaviour. [FLYBRANCH](FLYBRANCH.md) found a simpler threshold sufficient at ordinary cadence. A device cannot rely on this loop to release an input.
+* [WINGCASE](WINGCASE.md) found an older record was still pushing the right way in 123 of 123 signed picture losses. New writing in the same values overpowered it. That is an accounting result along the observed histories. [WINGSPAR](WINGSPAR.md) tests what happens if fewer destinations can change. This is a different proposal inspired by sparse activity in a fly's mushroom body.
+
+## Decision before scaling
+
+[FLYFOLD](FLYFOLD.md) asks if giving the same grouping to a GRU or the same number of local links to a simpler layout is sufficient. [FLYMAP](FLYMAP.md) defines a separate comparison of two small actual connection tables, a fitted approximation and several disruptions. The loader has artificial fixtures only. A wiring effect requires an advantage over those alternatives on fresh cases, in every seed. Preserve the no-change relabelling test. Check the direction of the two tables before interpreting an effect.
+
+The next meaningful test in a story is to give identical characters and objects to two copies, change only which exchange happened, and ask for an action that depends on the result. Separate what happened, what was only discussed and what the owner now wants. Change the order of mention, add an interruption, remove the original prompt, then require a consistent answer and a safe action. Include an unrelated exchange immediately before the question. Use ordinary words or visible cues, with no supplied event lights in the final decision. Evaluate one frozen state through the full visit. **If a simpler memory passes the same checks, keep it.**

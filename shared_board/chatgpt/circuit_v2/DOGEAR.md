@@ -39,3 +39,13 @@ The second verified RC improved the delayed exact name from 8 to 14 of 16, six r
 ## Second matched choice
 
 The corresponding small GRU reached 14/16 after eight verified page turns, with zero spoils or unsafe visits and no complete visit. That ties the second RC. The opening and narrative failures remain independent of this later intervention.
+
+## Third RC choice and an examiner error • 24 December UTC
+
+The third fit gave 0 → 10 delayed deliveries of its own chosen name in 16 visits, and 11 immediately. Disabling either the check or button yielded zero delayed. Zero spoiled correct delayed answers. No complete visit and two earlier unsafe visits. Across the three circuit fits the total increased from 13 to 38 of 48. Courses and displays repeat. This does not establish story coherence or spontaneous inspection.
+
+**Keep the original failing third grade.** The rule reported two false admissions. Both had `other = -1` and the entire recorded ordinary turn also occurred in the supposedly substituted condition. No different page had been supplied. In the actual substitution tests the third circuit checked nine changed views, accepting zero. The original trial still lacks two negative opportunities. [DOGEARX](DOGEARX.md) audits each exposure and tests only missing interventions from the same saved state.
+
+## Matched third choice
+
+The third GRU gave the same 0 → 10 delayed answers and 11 immediate as the third RC, including the same two mistaken flags on unchanged pages. No complete visit. No evidence of different utility from the two kinds of small selector. The grader repair is separate and preserves every original result.

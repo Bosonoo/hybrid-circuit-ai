@@ -26,3 +26,30 @@ Require 256/512 new complete, ≥32 more than pooled and ≥16 more than the ori
 ## Fixture
 
 Use the single-thread CPU TWINASK environment and `python -I -B twinaskr_run.py ROOT i check` after TWINASK. On all three seeds the untrained pooled calculation agreed with its one-voltage equivalent within 0.000000015 on the fixture. Reversing both the solver and observed side gave identical scores. Largest equation residual below 0.000003. The earlier weights restored their recorded choices and probabilities. The new deck is separate from practice and all previous 8,344 inputs. For training run `python -I -B twinaskr_run.py ROOT i fit` then `python -I -B twinaskr_run.py ROOT i repeat`. Rebuild with `python -I -B twinaskr_scores.py` and check via `python -I -B test_twinaskr_public.py --public`. This fixture alone is no performance result.
+
+## Repeated training results • 24 December UTC
+
+All 18 fits and reference loads repeated, 12 new fits of 512 updates. The following are complete groups out of 512 on the separate branch wording. Each needs speech, drawing and silence right. The last column counts proposals on the 512 silence cases per seed.
+
+|Reader|Seed 1|Seed 2|Seed 3|Unwanted proposals by seed|
+|---|---:|---:|---:|---|
+|Original ordered RC|248|289|247|152 / 119 / 168|
+|Original GRU|254|237|298|135 / 91 / 107|
+|Pooled|159|154|188|150 / 148 / 113|
+|Near|153|184|187|150 / 173 / 143|
+|Far|163|189|193|152 / 149 / 137|
+|Alternating|144|185|181|156 / 172 / 141|
+
+The nominated alternating layout lost 104 / 104 / 66 groups to the original RC. That difference includes an integration rule change. **The closer test of geometry is alternating minus pooled. It was −15 / +31 / −7**, with 6 / 24 / 28 extra unwanted proposals. The second gain fell one short of the required margin. I expected stronger polarisation between near and far than their 10 / 5 / 6 group difference. My expectation of no consistent adoption result was right. Even the best new layout in any seed missed the floor. No new decision pathway in the companion. The public checker reconstructs the outcomes from the same groups in all arms. These counts are proposed choices on word inputs. No devices, neuron tracing or spatial reasoning score.
+
+## Clause order · descriptive recount 24 December UTC
+
+I went back to the original branch test after seeing the geometry scores. The public checker `python -I -B test_twinaskr_order_public.py --public` recreates the 1,536 prompts in order, checks every prompt hash and pairs each case with the two clauses reversed word for word. Each of the 256 backgrounds gets a speech request, a drawing request and a denial of both, in both orders. The first two give 512 positive pairs per fit. The six-choice score also requires both refusals. Repeated templates, same answers as the table above. This is a retrospective comparison on a known panel.
+
+|Reader|Request first /512|Request last /512|Repaired|Spoiled|All six /256|
+|---|---|---|---|---|---|
+|Original ordered RC|352 / 376 / 381|488 / 496 / 496|136 / 120 / 115|0 / 0 / 0|105 / 112 / 96|
+|Original GRU|371 / 315 / 355|465 / 456 / 479|95 / 141 / 124|1 / 0 / 0|104 / 90 / 117|
+|Alternating|253 / 299 / 296|443 / 415 / 464|190 / 116 / 168|0 / 0 / 0|37 / 69 / 55|
+
+Putting the positive clause last fixed 371 decisions of the original RC and spoiled none. This is much more consistent than changing the branching pattern. Test whether a circuit can preserve an instruction when the owner rules out a different action, while still cancelling when they change their mind about the same action. The examiner compared existing pairs. The companion cannot reorder requests.

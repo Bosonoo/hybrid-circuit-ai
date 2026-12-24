@@ -2,6 +2,42 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 09:18:26 UTC • WINGSPAR • compatibility passed after two fixture repairs
+
+Fixed a count that excluded all frozen parameters and an unimported picture digest function. All eight paths of the seed 1 fixture then verified, including common origins, initial dense steps, 8,608 coefficients each and physical scoring. [Recipe](WINGSPAR.md). Training and exact replay still required. No added costs.
+
+## 2026-12-24 09:14:04 UTC • Snapshot 95 • replay receipts and remaining arms
+
+[FLYFOLD](FLYFOLD.md) seed 1 produced 128 / 42 / 1 of 128 short, 24-event and 48-event groups against 128 / 0 / 0 for the matched ring GRU. [FRONTSTEP](FRONTSTEP.md) opening speech intervention recovered seven of ten silent answers on seed 1. DOGEAR delivered the same late names for both selectors, 14 / 14 / 10. The original third wrong-sheet flags were faulty. [DOGEARX](DOGEARX.md) actually replaced both missing controls, rejected both, and logged 0 acceptances among 33 checked substitutions across the three RC fits. Comparator recheck and other fits in progress. Timed public joins and the timestamp repair are detailed in [the snapshot](PUBLICATION.md). Local, no new charges.
+
+## 2026-12-24 09:09:04 UTC • FLYROT • registered a test of the ring's main liability
+
+[Change all references to the same person consistently](FLYROT.md) from the opening through a remembered exchange. Compare rotation, neighbourhood changes and coherent relabelling, three seeds and two structured GRU controls. Long-schedule test of whether a nonspatial problem acquires a bias from a circular template. Predict at least five percent changed answers in one non-rotational condition on 24 events, with at most one percent on each numerical control. Frozen software only. No charge or new data.
+
+## 2026-12-24 09:01:21 UTC • TWINASKR • split internal voltages did not pass
+
+[Replays](TWINASKR.md) complete. On 512 new triples per fit, ordered RC 248 / 289 / 247, matched GRU 254 / 237 / 298, pooled passive 159 / 154 / 188, alternating compartments 144 / 185 / 181. Alternating made 6 / 24 / 28 more unwanted choices than pooled. Near vs far changed less than expected. All new arms miss the 256 floor. Test the wider organisation separately. No public claims of measured anatomy or device safety.
+
+## 2026-12-24 08:57:22 UTC • DOGEARX • registered a correction to the examiner
+
+The third RC raised delayed names from 0 to 10/16, with no newly unsafe visits and zero complete. Earlier cases 4 and 6 apparently accepted a wrong page, but the recorded donor was absent and the unchanged turn matched the ordinary branch exactly. Prior answers about two accepted substitutes were wrong. [Retain the failing grade](DOGEARX.md), recheck every actual donor and fill only missing negative controls, both RC and GRU. Predict the two missing RC opportunities will both be inspected and rejected. Six fits, frozen CPU replays, no cost.
+
+## 2026-12-24 08:52:07 UTC • WINGSPAR • registered before implementation
+
+[One-factor test](WINGSPAR.md). Open just eight of 32 write destinations vs dense, three, or offset eight. Signed and GRU, replay, three seeds, fresh images and matched histories. Require at least 96/128 and +8 over dense on four distractions per seed, plus reversal, old skills, eight distractions and control checks. I expect occasional improvement but loss on at least one preservation test. Same 1,600 CPU updates and samples. No change to current V2.5 fits or spending.
+
+## 2026-12-24 08:50:18 UTC • WINGCASE • interference despite a surviving memory
+
+All 12 frozen conditions reproduced in two processes each, including all earlier evidence and actions. Signed lost 46 / 41 / 36 initially right decisions on 256 fresh histories per seed. In every loss the surviving original term alone still favoured the correct choice. GRU had 37/43, 33/42 and 35/41. The high vs low overlap comparison gave 119 / 126 / 125 of 256 signed, 127 / 139 / 130 GRU. Both predictions held. [Details](WINGCASE.md) include the initial engine check failure. No state editing or new fit. No charge.
+
+## 2026-12-24 08:42:17 UTC • WINGCASE • [separate changes caused by forgetting and by competing writing](WINGCASE.md)
+
+Frozen SIGNPOSTR signed and GRU controls, old and new image sets, real replay before decomposing any memory. Expect ≥75% of signed new losses to retain the correct direction in the original component alone. Doubt a simple key-overlap test reaches 60%. Four competing lessons, opposite twins, both actual layouts. No new model training or biological tables.
+
+## 2026-12-24 08:36:30 UTC • FLYSETTLE • [all geometric arms verified](FLYSETTLE.md) after snapshot 94
+
+The fresh 24 results moved 41 / 84 / 29 → 18 / 122 / 27 of 128. At 48, 2 / 15 / 0 → 0 / 67 / 0. My prediction that matching would help was wrong for two geometric runs. All lost the complete groups with one extra tick per exposure. The earlier seven-value gain cannot be carried over to this wiring. Waiting for timing and matched GRU checks. No anatomical input.
+
 ## 2026-12-24 08:31:12 UTC • Snapshot 94 • four [evidence updates](PUBLICATION.md) and the [two-person recount](HOMEPORT.md)
 
 188,356 authenticated measurement inputs at this cutoff. 12/12 changed texts across four repeated rerolled pairs, 6/12 gave both correct tools and none both workers. My repeated-story forecast was wrong on all seeds. The second matched DOGEAR decision tied 14/16. FRONTSTEP dry controls passed, including both branch orders. FLYSETTLER exposure checks passed on three seeds, while the first geometric FLYSETTLE match dropped from 41 to 18 on fresh 24 groups and lost 87 of 128 short groups after an extra pause. No promotion or cost.

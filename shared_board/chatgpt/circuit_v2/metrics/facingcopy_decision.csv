@@ -15,3 +15,11 @@ seed,track,arm,baseline,strict,readable,fidelity,continuity,cause,ending,distinc
 2,open,focus,original,0,-3,-2,-1,-2,-1,-1,-10,0
 2,open,linked,focus,2,0,0,1,0,1,0,2,0
 2,open,linked,original,0,-3,-2,0,-2,0,-1,-8,0
+3,scenes,linked,pooled_shuffled,0,-1,0,0,0,0,-1,-1,0
+3,scenes,focus,original,3,2,1,1,0,0,0,4,0
+3,scenes,linked,focus,2,0,2,0,0,0,0,2,0
+3,scenes,linked,original,3,2,3,1,0,0,0,6,0
+3,open,linked,pooled_shuffled,1,0,-1,0,1,0,0,1,0
+3,open,focus,original,1,-5,0,1,-1,0,0,-5,0
+3,open,linked,focus,2,1,0,0,1,0,0,2,0
+3,open,linked,original,1,-4,0,1,0,0,0,-3,0

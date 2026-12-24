@@ -35,3 +35,15 @@ The selective response correctly reproduced 24/24 drafts, 1,205 characters, 8/8 
 ## First 52M comparison
 
 1,173/1,173 characters on 24 ordinary visits, 8/8 drops and 8/8 releases over 62,494 ticks. No unwanted silent reply, no lost earlier correct answer, 11/12 short, 6/8 older, 1/4 fact-complete and action-compatible. Old motor and replay evidence holds. The story changed from zero to one on four specific visits and failed the joint criterion. This single comparison is too small to estimate an open-ended writing gain.
+
+## Final nine panels
+
+Nine completed independent replays, 40 visits per fit, repeated contexts. These are comparisons of earlier calibrated writers, not the combined PAGEKEEP policy. Scores in seed order. Recovered drops count the eight planned trials. A trial without a typed attempt may never drop anything. Old answers lost compare with this author's earlier path.
+
+| Model | Required characters seen / required | Recovered drops /8 | Releases / presented | Correct short /12 | Linked stories /4 | Earlier /8 | Lost | Motor passes |
+|---|---|---|---|---|---|---|---|---|
+| Small circuit |1205/1205, 1179/1179, 1037/1037|8,8,6|8/8, 8/8, 6/6|12,12,10|1,2,2|7,4,4|0,2,0|yes, yes, no|
+| Large circuit |1173/1173, 1204/1204, 1297/1297|8,8,6|8/8, 8/8, 6/6|11,11,10|1,2,2|6,4,6|0,3,1|yes, yes, no|
+| Small GRU |338/991, 897/897, 1062/1062|6,8,8|7/7, 8/8, 8/8|12,12,12|0,2,1|6,5,5|0,0,0|no, yes, no|
+
+The larger circuit typed all 3,674 intended characters in the ordinary cases. Only five of its twelve small stories passed both the factual and action test. Its third fit had six recovery opportunities against the seven required. The small circuit's third and GRU's first and third each violated one quiet request. No fit earned the combined result. No larger GRU here. The last comparator replay finished after the cut for snapshot 85.

@@ -1,0 +1,6 @@
+seed,arm,familiar,both,mirror,cross,drop,passed,retained,improved,adopt,gain_familiar,gain_editor,gain_facts,gain_both,gain_no_gap,gain_long_gap,gain_mirror,gain_cross
+1,delayed,1,0,0,0,12,0,1,0,0,0,0,0,0,0,0,0,0
+1,stories,1,0,0,0,8,0,1,0,0,3,-54,68,83,85,89,-36,37
+1,edits,1,0,0,0,-5,0,1,0,0,0,-21,70,25,22,39,89,13
+1,mixed,1,0,0,0,-9,0,1,1,0,-3,-38,179,112,104,125,87,130
+1,gru,1,0,0,0,118,0,1,1,0,-5,-19,259,203,198,92,80,201

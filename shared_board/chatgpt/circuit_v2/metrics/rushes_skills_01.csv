@@ -7,4 +7,7 @@ seed,arm,remember,change,talk,stop
 2,carry,23,21,3,24
 2,now,23,21,3,24
 2,gru,23,21,3,24
+3,linked,24,23,7,24
 3,carry,24,22,8,24
+3,now,24,23,7,24
+3,gru,24,24,7,24

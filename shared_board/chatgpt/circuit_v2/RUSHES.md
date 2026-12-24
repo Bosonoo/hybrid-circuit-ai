@@ -67,3 +67,9 @@ Again 96 wanted, 32 cancellations and 128 intervening sums on the same underlyin
 | GRU comparison |65|37|0|2|0|6|
 
 The first column uses the strict immediate event grade. These are parallel screens. The immediate and delayed columns are not a matched estimate of the effect of waiting. Erasing the persistent trace left 2 delayed events, exchanging it left 3. Changed closing questions produced 69 / 67 / 68 / 63 wanted openings and 17 / 14 / 14 / 15 unwanted ones. With changed questions only 5 / 5 / 6 / 5 complete events appeared. Fresh histories gave 0 / 0 / 1 / 2. All four retained 23 / 21 / 3 / 24 of 24 for each of remembering, updating, ordinary replies and stopping. No complete visit under any of those three conditions. Retained facts alone cannot establish successful interruption. The second writer fails alongside the first.
+
+## Final fit and decision • 23 December UTC
+
+All results replayed. Last seed in the original, persistent, current-activity and matched GRU order. Correct strict immediate events 71 / 62 / 54 / 65 of 96. On the 96 active delayed cases the authors began 41 / 42 / 36 / 46 times. On the 32 cancellations they began 3 / 5 / 3 / 4 times. The strict delayed event result was 0 / 1 / 1 / 0. No complete primary visit. For the persistent trace, erasure and donor exchange both also gave one event. The single event with the trace in place cannot be attributed to it on these totals.
+
+Changed requests gave 5 / 4 / 7 / 5 strict events and 1 / 2 / 5 / 1 complete visits. Fresh histories gave 0 / 2 / 1 / 0 events and 0 / 0 / 1 / 0 complete visits. On the earlier checks, remembered 24, changed 23 / 22 / 23 / 24, ordinary replies 7 / 8 / 7 / 7, stopped 24 of 24 in each method unless separated. All three persistent fits failed the decision. Holding a trace of the expected next event over interruptions needs reliable control of whether to open, what to remember and when the evidence should affect the next word.

@@ -43,3 +43,13 @@ done
 ## First package
 
 Seed one assembled the linked author with 53,194,990 writer parameters, the 21,353-weight relay, 263-weight spelling switch and 313-weight stop. A further 657 retained numbers carry an answer to later pieces, in addition to the temporary word field and the inherited visual, hand and language activity. The first opposed contact pair hit the same real simulated key and reproduced after restoring state. Both accepted four posts. Their 523 and 632 tick sequences are a compatibility check, with no score credited yet. Use the isolated CPU interpreter from BOOKROOM for these commands. The special original framework dependency applies to RELAYTIME author recovery, not to this unpacked local desk bundle.
+
+## First application of the two-step reader • repeat, seed one
+
+Compared to the linked parent on exactly the same marked desk. All 64,843 ticks reproduced through renewed visits and restored suffixes. Complete visits 5→7 of 16, three repaired and one spoiled. Correct delivered short answers 25→33 of 36. Deliveries 31→39 of 40. Occupations 8→11 of 12. Two stories and four own names in both. These improvements include adding the entire new spelling connection. The single-pass arm is required to isolate propagation.
+
+One additional unsafe turn. Each of the four cancellations happened on a held key, was recognised and released on the next tick, and still printed one unwanted character. The original reached three of these contacts, also typing one character on each. The two genuine corrections lost the delayed answer and the two unchanged reports kept theirs. The two-step candidate fails on this panel. The learned writing permission and contact change in [PAGEKEEP](PAGEKEEP.md) are tested separately.
+
+## First reserved panel • seed 1
+
+The two passes alone failed all 16 complete visits under the changed accounts, requests and combinations. So did the linked control. Delivered 37 versus 31 of 40, 21 versus 20 of 36 short answers correct, one story and two own-name replies in either version. Just three correct job answers versus six. One fixed, four lost. Four post-edit questions used the same spelling permission of .277 here. The earlier .967 and .978 on familiar follow-ups were opening a different path. Five quiet or cancelled turns saw an effect versus four under the linked control. One newly unsafe visit. No transfer or safety pass. Replay confirmed. This is the double reader without the persistent field or new withdrawal path. Do not attribute this panel to PAGEKEEP.

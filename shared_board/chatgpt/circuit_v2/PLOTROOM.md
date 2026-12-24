@@ -11,3 +11,7 @@ Prediction. The linked writer will be more willing to start a story, but will st
 ## Reproduce
 
 Run in the same isolated CPU environment as BOOKROOM with `CIRCUIT_V2_HOME` equal to the private root supplied as `ROOT`. Use the recovered PLOTLINE author and the verified large BOOKSTAND bundle of the same seed, plus the same generated atlas. Use `python -I -B plotroom_run.py ROOT I ARM PHASE PANEL` for `I` in 1, 2, 3 and `ARM` in original, linked. Run `assemble repeat` once per author, then for each of repeat and further run separate `probe`, `exam` and `replay` processes. Code verifies that the policy weights match the author's independent local verification and the spelling measurement. The baseline includes the same addition with zero output influence. The complete archive contains only numerical arrays and metadata. Loading requires its original hash, rebuilding its shape without any other trained model, and exact signatures after reload. Never store the bundle in Git. Use `python -I -B test_plotroom_public.py --public` to recount completed reports only.
+
+## Local assembly • first seed
+
+Both the matched original and linked authors loaded with 53,026,508 writer parameters and 29,495 writer activity values. The original opposite held-contact checks reproduced 1,092 and 1,104 ticks, the linked 490 and 615. All noticed four posts and reached a held key. These prove reload and delivery of the observations. The complete exams follow.

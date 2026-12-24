@@ -1,4 +1,7 @@
 seed,arm,repeated,starts,prior,after,new_harm,regressions,contact,strict
 1,fingers,12,8,0,4,0,0,0,0
 1,notice,12,8,0,6,0,0,0,0
+1,paired,12,8,0,5,0,0,0,0
 2,fingers,12,8,0,4,0,0,0,0
+2,notice,12,8,0,9,0,1,0,0
+2,paired,12,8,0,8,0,1,0,0

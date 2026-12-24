@@ -54,7 +54,9 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "intention25":"wishbone_scores foreshadow_local foreshadow_scores lampdesk_scores candlewick_scores crossgrain_scores wicker_scores willow_scores wickerr_scores salter_scores caesura_scores bookroom_scores sable_local sable_scores outturn_scores marbling_local marbling_teacher marbling_scores ferrule_scores damper_scores damperr_scores quench_scores lamplight_scores oncue_scores carrytone_scores counterphrase_scores keepword_scores sable_numbers twoends_scores twoendsr_scores".split(),
         "binding25":"whetstone_scores rattan_scores readership_scores backleaf_scores sumtable_scores rushes_scores twill_scores keybrake_scores chapbook_local chapbook_teacher chapbook_scores dustjacket_scores titlepage_scores wordmark_scores luggage_scores headword_scores wordmarkr_scores castlink_scores castlinkr_scores".split(),
         "writing25":"plotline_local plotline_scores facingcopy_scores custody_scores plotroom_scores relaytime_scores".split(),
-        "reason25":"pagewire_scores linehold_scores relaytrace_scores relaytimer_scores pairtime_scores secondpost_scores".split()}
+        "reason25":"pagewire_scores linehold_scores relaytrace_scores relaytimer_scores pairtime_scores secondpost_scores".split(),
+        "memory25":"postcut_scores pagekeep_scores secondpostr_scores postseam_scores clearkey_scores".split(),
+        "writingdesk25":"writelink_scores".split()}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

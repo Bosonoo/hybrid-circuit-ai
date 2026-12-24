@@ -1,0 +1,4 @@
+seed,reader,arm,actual,early,blank,trace,activity,both,conflict,gain,spoiled,lead,supported
+1,rc,product,288,288,288,288,288,288,0,0,0,0,0
+2,gru,product,0,288,288,288,0,288,0,288,0,288,0
+2,rc,product,0,288,288,288,0,288,0,288,0,288,0

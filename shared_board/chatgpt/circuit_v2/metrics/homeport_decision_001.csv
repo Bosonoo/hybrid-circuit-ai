@@ -6,6 +6,7 @@ seed,arm,prior,now,full,fresh,delta,repairs,spoils,loss,new,useful,screen
 1,raw,2,3,2,1,1,2,1,-1,0,0,0
 2,normal,0,0,0,1,0,0,0,0,0,0,0
 2,off,0,0,0,0,0,0,0,0,0,0,0
+2,once,0,0,0,1,0,0,0,0,0,0,0
 2,raw,0,0,0,1,0,0,0,0,0,0,0
 3,normal,1,2,0,0,1,1,0,0,0,0,0
 3,off,1,1,0,0,0,0,0,0,0,0,0

@@ -29,3 +29,7 @@ I predicted at least six additional correct primary votes after the greeting. Th
 ## A different result in the second fit • snapshot 101
 
 After the greeting on the earlier prompts the second fit went from 19 to 32 of 48 correct with the normalised prior. Fourteen answers recovered, one spoiled. Jobs, tools and effects went from 1 / 8 / 10 to 6 / 13 / 13 out of 16 each. Complete triples rose from one to four. On changed wording it went from 16 to 30 through 14 repairs. **Zero** correct effects before and after, so zero complete triples even with 14/16 correct workers and 16/16 correct devices. The same test predicted a broader gain. Without a stronger complete answer it misses the criterion. Third replay is pending.
+
+## Three seeds • snapshot 102
+
+The additional correct answers on the first prompts were 2 / 13 / 6. Complete triple changes were −1 / +3 / +1. Every seed failed. This leaves a separate test of training the role return in the context of actual writing, [FIRSTTELL](FIRSTTELL.md).

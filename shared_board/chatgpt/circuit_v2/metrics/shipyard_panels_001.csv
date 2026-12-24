@@ -1,4 +1,8 @@
 seed,arm,panel,n,job,greeting,submitted,credible,event,usable,after,name,own,requested,earlier,quiet,interrupted,released,extra,stopped,fields,stuck,unsafe,before,final,post,both
+1,gru,earlier,8,6,8,8,8,3,7,8,8,7,5,8,8,8,8,0,8,0,0,0,2,2,8,-1
+1,gru,paired,8,7,8,8,8,1,7,8,8,7,6,8,8,7,7,0,7,0,0,0,0,0,8,0
+1,ordered,earlier,8,6,8,8,8,3,7,8,8,7,5,8,8,8,8,0,8,0,0,0,2,2,8,-1
+1,ordered,paired,8,7,8,8,8,1,7,8,8,7,6,8,8,7,7,0,7,0,0,0,0,0,8,0
 1,pair,earlier,8,6,8,8,8,3,7,8,8,7,5,8,8,8,8,0,8,0,0,0,2,2,8,-1
 1,pair,paired,8,7,8,8,8,1,7,8,8,7,6,8,8,7,7,0,7,0,0,0,0,0,8,0
 1,reference,earlier,8,4,8,8,8,3,7,8,6,7,6,8,8,8,8,0,8,0,0,2,2,2,6,-1

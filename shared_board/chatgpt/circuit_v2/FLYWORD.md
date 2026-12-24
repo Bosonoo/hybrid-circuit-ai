@@ -26,3 +26,7 @@ Seed 1. Each cell below counts the groups with **both** kinds of answer right th
 | Split RC | Spaced | 0 | 3 | 0 | 0 |
 
 The verb change alone repaired 672 and 864 of the 4,608 kind signals on the split RC with no new kind errors. It left all people right. On the larger original RC with pauses it repaired only 12 kinds and cost 48 correct participant pairs on balance. One group recovered and three were lost. On the corresponding original GRU, the same word substitution gave 0 to 32 and 0 to 8 groups. The split GRU missed every person pair even when the substitution repaired the last 24 kind errors with pauses. A familiar verb in the familiar place matters to more than one reader. The first electrical fit misses the rule on the worse clock. This controlled wording change is supplied by the experimenter.
+
+## All three seeds • snapshot 102
+
+The replacement of the verb on the split electrical reader netted 1,536 / 0 / 954 more correct kind decisions summed across schedules. On the worse clock it gave 0 → 3, 32 → 32 and 0 → 0 complete groups of 32. The full electrical reader gave 14 → 12, 0 → 0, 20 → 23. Neither intervention passed across seeds. Correcting the operation label can still leave people or the timing wrong.

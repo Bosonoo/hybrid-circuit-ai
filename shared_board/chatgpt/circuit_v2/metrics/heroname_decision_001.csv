@@ -1,0 +1,6 @@
+seed,arm,form,hit,strict,repeated,excess,edge,different,investigate
+1,forward,return,34,0,15,34,30,29,1
+1,normal,return,41,0,6,41,28,30,1
+1,reverse,return,34,0,10,34,30,31,1
+2,normal,return,46,39,2,7,36,43,0
+3,normal,return,39,2,12,37,28,22,1

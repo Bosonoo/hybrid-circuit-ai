@@ -2,6 +2,62 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 14:39:10 UTC • Snapshot 102 • teaching order, own words, paired events and timing
+
+190,904 indexed private sources. See [RESULTS](RESULTS.md) and [PUBLICATION](PUBLICATION.md) for the exact cutoffs. [FIRSTTELL](FIRSTTELL.md) gains six events, still misses all names on the new arm by the old exact rule. [SHIPLOG](SHIPLOG.md) gains one integrated visit on the first marked screen. [FLYWHO](FLYWHO.md) separates the influence of a cue from the selected identity on one frozen fit. Partial evidence throughout. No increase in paid totals.
+
+## 2026-12-24 14:37:09 UTC • FLYMAP • real contacts checked, layout comparison limited before fitting
+
+The two authorised [tables](FLYMAP.md) and order check pass. The conservative shuffle moves too few synapses on every seed. Run the frozen three-seed comparison with no eligibility for an anatomical specificity claim. Predict the task-specific simpler controls hold up. All local.
+
+## 2026-12-24 14:35:41 UTC • BLUELEAF intake registration • complete owner-selected NVIDIA instruction-following and chat v3 release, 20,250,303,823 data bytes
+
+[Protocol](BLUELEAF.md). Stream locally, both official digests required for full coverage. Expect a high incomplete fraction in chat. Private rolling pages only. Hypothesis, safety limits, source attribution and intake rules frozen before selection. No extra charge or teaching yet.
+
+## 2026-12-24 14:21:48 UTC • WORLDSCHOOL first education comparison and CROSSDECK registered
+
+[WORLDSCHOOL](WORLDSCHOOL.md) keeps 52,464,160 coefficients. Time check passed on the local GPU. Three real updates and two replayed, 2,544,006,144 peak allocated bytes, steady steps 1.095 to 1.284 s. CPU-only runtime first verified the source but could not inspect CUDA. Corrected by using the installed GPU environment. Compare short repeated lessons, ten blocks at the same scope and ten blocks with richer worlds and different consequences. Freeze slots, inputs, answer counts, clocks, seeds, old skills and safety screens. Expect some transfer and interference. No scale change or rental. [CROSSDECK](CROSSDECK.md) will check independent practice overlap at equal reference size. Additional worked-solution teacher proposals are pending separate tests. No external dataset added.
+
+## 2026-12-24 14:16:37 UTC • WORLDSCHOOL • timing and diversity plan at fixed 52M
+
+The owner prioritises more diverse teaching before model growth. Use the same three approved [SEAFOLD](SEAFOLD.md) OPEN parents of exactly 52,464,160 trained coefficients, their own 28,197 live values and tokenizer. Hold the set of 4,524,288 adjustable coefficients fixed. The earlier side recount suggests the generator itself makes most of the sentence matches likely. Independently recheck [DEEDBOOK](DEEDBOOK.md) at 1 to 5 contiguous sentences without crossing stories. Compare the practice writer and the actual simulated writer against neighbouring practice decks. I expect practice-to-practice single-sentence overlap above 75% on every seed. Do not infer a memory limit or creativity from overlap. Keep the original weights and all earlier research.
+
+Before creating or scoring a new lesson: local **timing only**. Use the first verified OPEN weights, SEAFOLD controls, original 224-tick training data, 12 active rows padded to 256 timestamps with idle boundaries. Three actual batch updates, replay the last two from the first, include a free generation trace and numerical checks, measure elapsed seconds and peak allocated bytes on the laptop GPU. No saved weights, synthetic histories only. I expect a serial scan to fit under 6.4 GiB and take over 0.3 seconds per update. Stop on changed sources, non-finite values, failed replays, free disk below 17 GiB, high temperature or insufficient memory. Fall back to smaller timed row counts, preserving exposure by accumulation if needed. No rental, downloads or new data permissions implied. Register the fixed-exposure education comparison separately before fitting it.
+
+## 2026-12-24 14:12:38 UTC • HERONAME first audit and FULLSTOP registered • separate memory and a suitable reply
+
+Interrupted, all 48. Normal, forward and reverse seed one began with the right name 41, 34 and 34 times, every strict score zero. Of the forward 34, 15 continued with the next three opening words, all 34 ran out of time, and the unrelated comparison gave four matches. Seed two normal began with the right name in 46 and stopped correctly in 39. [FULLSTOP](FULLSTOP.md) freezes the weights and exchanges the questions or removes each learned spelling influence from the reply alone. I expect at least 12 repairs in one condition in the first forward fit. Local only. No truncation credit.
+
+## 2026-12-24 14:08:58 UTC • HERONAME • what the follow-up score misses
+
+[FIRSTTELL](FIRSTTELL.md) seed one reverse order got 13/48 interrupted story events and 19 workers, compared with original 14 and 16 and forward 20 and 26. No exact names on any of those 144 questions. Some inspected failed answers started with the right name and continued. [Audit](HERONAME.md) this on all archived stories and arms. Expect ≥24 correct opening words on forward seed one. Keep the strict score and identify effects of repeating the story. Observational, local, no spending.
+
+## 2026-12-24 14:03:21 UTC • FLYKEEP • can the reader learn to preserve the useful signal unassisted?
+
+[FLYWHO](FLYWHO.md) seed two delayed electrical product passed the eight-way test on 288/288 histories with two noun traces, two question activities and two carrier assignments. Zero successes with “the” or an empty connection in the ordinary activity and carrier condition. Supplying the correct short trace is an examiner advantage. [FLYASK](FLYASK.md) shows 0 opposite answers under the other noun's trace, contradicting my predicted content switch.
+
+Register [FLYKEEP](FLYKEEP.md) before further training. Change only the lifetime of eight short connections or the amplitude of incoming evidence. Same training, added matched 18-exchange histories, all three seeds and control families. Expect some rescue with half-charge and no consistent lead from learning the lifetime. No new spend.
+
+## 2026-12-24 13:56:37 UTC • FLYASK first probe and FLYWHO registered
+
+Seed two, electrical delayed product. Terminal question with “now” last, 0 of 288 pairs. Moving “now” earlier, replacing it with a blank or rewinding only the short trace to the noun each gave 288. Rewinding only other lexical activity gave zero. Contrary to my prediction, the other noun’s trace gave 288 right and zero following the donor. [Check the two functions independently](FLYWHO.md) with both possible requests, both carriers and both noun traces. Also use “the” and zero. Expect at least 240 of 288 complete eight-way pairs on that reader and no reliable advantage across seeds. Frozen snapshots only, no paid work.
+
+## 2026-12-24 13:52:56 UTC • FLYDUAL first learned replay and FLYASK • registered
+
+Delayed product, electrical reader seed two. On the ordinary schedule 24/24 complete groups. On the unfamiliar one zero despite all 6,912 exchange signals correct and 288/288 histories with both named carriers correct throughout. It never attempted a reply. [FLYASK](FLYASK.md) will change only the timing of “now” in the last question, then rewind or exchange only the preceding word's electrical trace. Expect ≥240 paired recoveries out of 288 with moving or omitting that word and at least half with a short trace alone. No fitting or bill. The first two examiner-only holders retained all 24 complete groups through 36 exchanges. Neither GRU holder completed any. Keep their onset limitation from [FLYFIRST](FLYFIRST.md) in view.
+
+## 2026-12-24 13:50:29 UTC • SAMEPLOT • freeze the alternate story comparisons before counting
+
+[Protocol](SAMEPLOT.md). Earlier marginal counts of correct events were known. With the same assigned working device, switch who has it. With the same worker, switch which device is working. Check both stories and all four together after a greeting. Expect fewer than ten of the first 20 interrupted story event matches to have a correct opposite-worker story and ≤1 complete quartet. Require four added opposite-worker pairs and two complete groups over both prior and reverse for each seed for a transfer claim. Examine earlier answers, the name and retained skills separately. No training or cost.
+
+## 2026-12-24 13:42:23 UTC • FIRSTTELL one new replay and SHIPLOG registered • direct results ahead of the simulator
+
+The first full forward author replayed. Same 48 scripts. Interrupted stories matching the event 14→20, correct occupations 16→26, correct device 42→44, accepted final effects 43→38, openings 41→42, greetings 48→48, own-name follow-ups 0→0. Familiar and reworded full events 32→36 and 7→11. No promotion. The opposite practice direction and remaining fits are outstanding.
+
+[SHIPLOG](SHIPLOG.md) will put exactly the newly practised role weights into the existing sealed returning desk and repeat all 16 controlled visits against original and reverse, three seeds. I expect at least two added event matches in seed one with at most one added whole visit, and no broad pass. Keep old tests, activations, no-camera and safety limitations. CPU only. No new spending.
+
+[FLYDUAL](FLYDUAL.md) all schedules generated. The first dry check stopped before the optimiser when a local group counter shadowed the update function. Renamed the counter. Seed one then passed all reader and holder combinations with zero observed difference in the single-tick state check. 2,056 new reader weights and 288 reader values for the electrical circuit. GRU reader 2,108 and 240. Both add 62 holder and content values. No score from this check.
+
 ## 2026-12-24 13:32:28 UTC • FLYTALER and WORKVOICE • finished, related tests partially recorded
 
 [FLYTALER](FLYTALER.md) all 24 replayed. New sequences 24 / 0 / 18 of 24, with interruptions 0 / 24 / 13. No pass on the full test. [FLYBIND](FLYBIND.md) and [FLYWORD](FLYWORD.md) have new partial results on the first two clocks. Replacing a single verb repaired 1,536 item decisions in the first separate reader. Spaced groups only rose from 0 to 3 of 32.

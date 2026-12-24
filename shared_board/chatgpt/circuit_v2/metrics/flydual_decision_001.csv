@@ -1,0 +1,12 @@
+seed,reader,arm,holder,ordinary,transfer,spaced,hidden,long,least,loss,worse,accepted,durable
+1,gru,product,slots,0,0,0,0,0,0,0,0,0,0
+1,gru,product,tied,0,0,0,0,0,0,0,0,0,0
+1,ideal,given,slots,24,24,24,24,24,2304,0,24,1,1
+1,ideal,given,tied,0,0,0,0,0,504,0,0,0,0
+1,rc,product,slots,24,24,24,0,24,2304,0,24,1,1
+2,gru,product,slots,24,0,0,0,0,0,0,0,0,0
+2,gru,product,tied,0,0,0,0,0,0,0,0,0,0
+2,ideal,given,slots,24,24,24,24,24,2304,0,24,1,1
+2,ideal,given,tied,0,0,0,0,0,1298,0,0,0,0
+2,rc,product,slots,24,0,0,0,0,0,0,0,0,0
+2,rc,sum,slots,24,0,0,0,0,0,0,0,0,0

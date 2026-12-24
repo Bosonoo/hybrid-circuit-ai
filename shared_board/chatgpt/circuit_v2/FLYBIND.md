@@ -44,3 +44,7 @@ Thirteen of 24 new fits and three of 15 suites. Compare the seed-one readers on 
 | Split GRU | Spaced | 0 | 4,584 | 0 | 0 |
 
 Each main schedule has 4,608 events, 32 groups. Extra signals occur at other instants. Splitting the reader protected people on the first electrical fit but cost too many actions. The split GRU missed the person signal on every exchange including familiar wording. Check the other seeds before attributing this to the branch type. [FLYWORD](FLYWORD.md) keeps the timing fixed.
+
+## All three seeds • snapshot 102
+
+With local slots on the spaced panel the split electrical reader got 0 / 32 / 0 complete groups out of 32. Full got 14 / 0 / 20. Crossed got 22 / 0 / 0. Twenty-four fits and nine suites across holders. The isolated success did not repeat across seeds. The stored people and correct operation must be right together.

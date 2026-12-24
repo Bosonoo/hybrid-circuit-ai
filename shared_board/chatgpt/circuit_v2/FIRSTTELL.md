@@ -34,3 +34,9 @@ For each i in 1–3 and A in `forward reverse once gru` run `python -I -B firstt
 ## Four fits, no new scored arm • snapshot 101
 
 Seed one passed the one-batch check and completed the 32 batches. Seed two passed its one-batch check. The four fits on seed one completed 512 steps each with the registered restart check. The one scored line at this cutoff is the rechecked earlier author for seed 1. Only a successful independent replay of a trained arm earns a comparison. [ANSWERECHO](ANSWERECHO.md) keeps the state before the first answer as a separate test of the influence of words the model hears from itself.
+
+## First full contrast • snapshot 102
+
+All 12 teaching fits in the ledger. Two verified new evaluations at this cutoff. Seed one on 48 interrupted visits, original → job first → story first. Jobs 41 → 42 → 42, matching workers in the prose 16 → 26 → 19, effects 43 → 38 → 41, complete events 14 → 20 → 13, own name and stop 0 → 0 → 0. Recovering ten workers cost five matched consequences on balance. The order of practice matters on this fit. It is unsafe to treat the improvement as whole-visit progress on its own.
+
+[SAMEPLOT](SAMEPLOT.md) breaks the histories into opposing pairs. [HERONAME](HERONAME.md) counts a correctly started reply separately. [ANSWERECHO](ANSWERECHO.md) changes the feedback from a previous reply, and [SHIPLOG](SHIPLOG.md) repeats the new training order in the earlier simulator. These tests share participants and situations. Use the `firsttell` panels, skills, old, changes, steps and decision records for individual counts. A new order still needs to work across all three seeds.

@@ -1,2 +1,6 @@
 seed,arm,remember,change,talk,stop
 1,normal,24,11,5,24
+1,forward,24,11,6,24
+1,reverse,24,11,6,24
+2,normal,23,21,3,24
+3,normal,24,22,7,24

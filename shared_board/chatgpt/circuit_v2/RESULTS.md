@@ -1,5 +1,15 @@
 # Circuit V2 development results
 
+## Better starts, unfinished replies • 24 December UTC
+
+**[A name can be present even in a failed reply](HERONAME.md).** After a greeting and story, the first education comparison produced 34/48 correct opening names but zero finished one-name replies. Fifteen continued with at least the next three words of the opening. The unmodified reader in this comparison began 41/48 correctly. On the second and third unmodified fits the counts were 46 and 39, with 39 and two exact. A low exact score can reflect failure to stop. [FULLSTOP](FULLSTOP.md) checks this.
+
+**[An extra lesson changed the story](FIRSTTELL.md).** In the first comparison, job answer then story improved interrupted event checks 14→20/48. The reverse order got 13. With the same working tool and reversed jobs, the number of pairs with both stories right went from 1/24 to 5/24. Only 1/12 groups had all four versions correct. The forward writer lost five correct consequences and gained ten appropriate workers. No individual event check establishes originality or an imaginative plot.
+
+**[The same lesson on the simulated desk](SHIPLOG.md).** First fit, 16 visits. The prior checkpoint got three complete, the new one four. Twelve right opening jobs, five right story events, 14 requested pictures and 16 late name replies with the page available. No pair in which both opposite versions passed. This remains a marked screen with separately taught parts, never a live OS test.
+
+**[Holding two facts together](FLY_REVIEW.md).** With a short-lived connection, one reader passed 24/24 groups even through 36 exchanges. Another held both carriers yet answered none of the first 288 paired questions with “now” at the end. Swaps distinguish the signal to answer from the identity of the thing asked about. No anatomical template or demonstrated general reasoning centre.
+
 ## Does the circuit keep the right detail? • 24 December UTC
 
 **[Reading a sequence of exchanges](FLY_REVIEW.md).** Keeping the names in their own branch protected participants in the first electrical fit. With interruptions it got 4,608 of 4,608 person pairs right while 1,602 decisions about what changed were wrong. Giving it a familiar verb recovered 864 of those decisions but only three of 32 complete groups. The larger reader with no split got 14 groups on the original wording and 12 after this change. All three original and revised [word practice comparisons](FLYTALER.md) missed the joint standard. The anatomical question remains open.

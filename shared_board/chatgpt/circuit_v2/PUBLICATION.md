@@ -607,6 +607,20 @@ Two complete small WISHBONE courses, six circuit panels of simulated visits in B
 
 This cutoff includes all twelve WISHBONE fits, the first 52M FORESHADOW training comparison, the first CANDLEWICK prefix traces, the repaired LAMPDESK port with two package receipts and the CROSSGRAIN registration and measurement code. The desk and grouping comparisons are in progress. The second FORESHADOW GPU fit is still under its reservation. No weights, raw stories or desktop images are part of the public record. The 25 latest study checks plus the earlier receipt check ran successfully. The LAMPDESK check at this cutoff covers packages only, with zero finished panels. The supplement adds 30,606 entries to the earlier 145,288, totalling 175,894 measurement paths. From the private archive the refresh is `python -I -B supplement.py --build thought25 visits25 intention25 --private`. Continue from the per-study instructions for training and evaluation.
 
+## Snapshot 102 • 24 December 2026 UTC
+
+**145,288 + 45,616 = 190,904** distinct private sources accounted for by digest. Three increments after 101 added 113, 167 and 64. Each group has its own cutoff. For an extended private reconstruction after later runs use the original instructions with these groups in parent-first order.
+
+```
+python -I -B supplement.py --build spokens25 port25 openings25 full25 storyaudit25 writing25 reason25 bind25 language25 course25 heard25 parallel25 return25 quartets25 asking25 whose25 spelling25a keeping25 --private
+```
+
+To verify this public cutoff run `python -I -B supplement.py` and the individual checks. 172 study checks plus the SEAFOLD receipt check passed, alongside the visit matrix, failures, overlap, SABLE and cold-copy checks. Tests check consistency, including negative results. Missing fits have no score.
+
+* [FIRSTTELL](FIRSTTELL.md) 12 new or previously indexed fits and two new exam replays. [SAMEPLOT](SAMEPLOT.md) and [HERONAME](HERONAME.md) recount the same answers. [ANSWERECHO](ANSWERECHO.md) three interventions. [SHIPLOG](SHIPLOG.md) one complete replay through the marked simulator. All exploratory. [RELAYTIME](RELAYTIME.md) all nine, [WORKVOTE](WORKVOTE.md) all three. Other earlier registrations remain at their last verified cuts including HOMEPORT 12, SHIPMATE 6, SHIPYARD 7, TYPEWEIGHT 2 new arms.
+* [FLYBIND](FLYBIND.md) 24 fits and nine suites. [FLYWORD](FLYWORD.md) all three seeds. [FLYDUAL](FLYDUAL.md) seven evaluation records including two privileged replays. [FLYASK](FLYASK.md) three and [FLYWHO](FLYWHO.md) one frozen replay. [FLYKEEP](FLYKEEP.md) one trained reader, no exam at this cut. All use artificial wiring.
+* [FULLSTOP](FULLSTOP.md) implementation, [WORLDSCHOOL](WORLDSCHOOL.md) design, timing and initial generator, [CROSSDECK](CROSSDECK.md) question only. Later measurements will be separate. No new spending, live desktop, private drafts, corpus copies or model weights. The source listing shows prototype changes between table cutoffs.
+
 ## Snapshot 101 • 24 December 2026 UTC
 
 **145,288 + 45,272 = 190,560** distinct indexed sources. The five increments added 76, 0, 110, 76 and 72. They reread earlier measurements at each group's cutoff. A quick rebuild encountered two ordering dependencies during the live work. WRITELINKR needed the updated earlier WRITELINK comparison with its GRU. The base group was refreshed next and the paired check repeated. A reconstruction between increments three and four lacked the newly registered binding group. A one-pass reproduction from snapshot 100 after completing those private exams can include the union of the groups as follows.
@@ -841,3 +855,7 @@ Updated `thought25 visits25 intention25` with `supplement.py --build thought25 v
 The 31 named study checks including the latest intent and hand tests, plus the earlier receipt test, were successful. The primary 145,288 measurement paths and 32,572 supplemental paths together give 177,860 verified sources at this cutoff. The latest private refresh ran `python -I -B supplement.py --build story25 desktop25 thought25 visits25 intention25 --private`. Use `python -I -B supplement.py` to check the public index, then the relevant public recounts. Reported sizes count paths and rows, never independent trials.
 
 Includes the full three-seed FORESHADOW results and costs, seven CANDLEWICK conditions, nine LAMPDESK panels, the first CROSSGRAIN rotations, the first full WHETSTONE fittings, all nine WICKER fits and all nine WILLOW controls. The contrast between initial forecasts, actual responses and earlier skill loss matters. The working files for WICKERR and RATTAN include their registrations, provisional observations and scoring code. Their measurement tables are pending the next refresh. The other continuing runs keep their earlier cutoffs. The latest bill adds a small settlement after the last GPU closed. No project rental remains. No private drafts, devices, personal data or model files are part of this archive.
+
+### Additional local work at 102
+
+[BLUELEAF](BLUELEAF.md) intake only, [FLYMAP](FLYMAP.md) measured input and weak control disclosed. Neither has exam credit in this snapshot. These studies keep the data files and page outputs off Git. No new model evidence in the source code itself.

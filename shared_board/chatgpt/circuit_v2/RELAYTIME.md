@@ -65,3 +65,7 @@ The circuit learned a strikingly simple allocation. All occupations received two
 ## First replay complete, all three author comparisons
 
 The result above matched the saved large responses and traces in a separate process. On the smaller circuit, one / two / three / timed scored 329 / 511 / 355 / 514 of 576 with the same number of calls as the larger circuit in each comparison. The small GRU gave 290 on the same questions, without access to these intermediate steps. The timing switch satisfies the narrow timing mark for the small circuit on seed one. No arm satisfies the quality requirements. The two sizes also differ in architecture and prior lessons. No 52M GRU for comparison. These are direct short answers with a supplied inventory. [PAGEWIRE](PAGEWIRE.md) measures actual delivery on its own device.
+
+## All nine held comparisons • snapshot 102
+
+Across 576 questions per fit, two fixed propagations → timed. Small circuit 511 → 514, 516 → 536, 528 → 531. Large 516 → 517, 450 → 477, 536 → 538. The timed calls were 768 / 962 / 768 against 1,152. Matched small GRU 290 / 281 / 346 with its own recurrence. Only seed two met the quality mark on each circuit size. The large fit also missed the timing mark on seeds one and two. The switch can save calls with little change in accuracy. It does not reliably earn a quality upgrade. Extra calls can undo a correct answer. No claims about a 52M GRU or an autonomous general reasoning policy.

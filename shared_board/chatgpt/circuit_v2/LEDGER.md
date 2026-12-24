@@ -2,6 +2,32 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 12:45:15 UTC • Snapshot 100 • jobs, actions and time
+
+[Full simulator](SHIPYARD.md) across 16 visits × 3. Jobs answered 18 → 41, requested story events 6 → 6, complete 1 → 3 of 48. [WORKVOICE](WORKVOICE.md) changed six and twelve stories on restoring role currents and repaired zero workers. [WORKVOTE](WORKVOTE.md) first gain trial improved jobs by six and cost six effects. [DEEDBOOK](DEEDBOOK.md) exact sentence matches 322/385 follow-up. [TURNPAIRS](TURNPAIRS.md) found zero such joint lessons in the earlier course. [FIRSTTELL](FIRSTTELL.md) first check only. Other arms and full runs pending.
+
+[FLYFIRST](FLYFIRST.md) initial timing errors in two of three fitted GRUs. [FLYVAULTR](FLYVAULTR.md) 17 / 33 / 3 complete new long groups after final-sample training, below 40. [FLYTALER](FLYTALER.md) practice produced opposite results between the first two fits when reading at a different speed. [FLYGAP](FLYGAP.md) holding across pauses preserved one right and one wrong reading. [FLYLINING](FLYLINING.md) awaits replay. No anatomical inputs. [Publication](PUBLICATION.md) has the exact per-study cutoff, 190,226 indexed sources. Local only, no added rental or spending.
+
+## 2026-12-24 12:32:13 UTC • FLYLINING • who moved the other object?
+
+[Diagnostic](FLYLINING.md). The second joint reader returned every correct bag answer on long pauses but 528 pairs of people were wrong. Freeze a split by event type, transfer to coats by exchanging the two wires, examiner-only selective repairs and a perfect-signal control. Expect most of the 528 to be at coat events. No result here is a learned second query. No new training.
+
+## 2026-12-24 12:27:07 UTC • FIRSTTELL • freeze the writing lessons
+
+[Registration](FIRSTTELL.md). 32 × 16 synthetic visits per seed, same material and length in two orders. Ask for the occupation then a story across a break, or the reverse. Continue a 48-value return for 512 updates on the same 52M writer. Test both original parents and fresh lesson order, matched one-pass and GRU returns. Require delayed gains, no meaningful earlier losses, causal exchange, restart, matched exposures and free text. I expect the occupation gain on at least two fits, uncertain complete events and no universal advantage. CPU only. Keep simulator and text claims separate.
+
+## 2026-12-24 12:26:00 UTC • TURNPAIRS • retrospective practice audit
+
+[Original deck count](TURNPAIRS.md) matched 49,152 synthetic histories across the three fits, plus the subset drawn from them. 2,562 job questions, 3,584 stories per seed. Zero job then story, zero story then job within a visit. The first 2,048 figure counted the single-question subset only. No new fit or claim that earlier global pretraining lacked a particular sequence.
+
+## 2026-12-24 12:14:52 UTC • FLYGAP • freeze separate clocks before the run
+
+[Cases, predictions, controls and decisions](FLYGAP.md). The first electrical joint reader went 24 to zero complete groups with long pauses. Restore the same checkpoints. Compare continued evolution, silence at output only, waiting in the lexical cell only, both, quarter increments. Two new schedules, same people and words, matched timing, no-label blank detection, electrical and GRU holders, crossed reader. No fit, no rental. Predict both will recover ≥20 groups per electrical seed, extend events without inhibition, possibly no loss in final answers.
+
+## 2026-12-24 12:12:56 UTC • FLYORIGIN • post hoc recount of FLYTALE and available FLYTALER answers
+
+[Methods and scope](FLYORIGIN.md). Original hard electrical combined panel kept the initial owner on 576 / 576 / 146 of 576. Among 466 answers which required a change the three scores were 0 / 0 / 54. First joint revised comparison 466, and all 110 unchanged right. Fresh 24/24 groups, falling to 0/24 on the same stories with pauses. One seed. Controls and repeats in progress. Logged after seeing those outcomes. No new fit, no alteration of earlier thresholds.
+
 ## 2026-12-24 12:00:41 UTC • WORKVOTE • registered frozen spelling comparison
 
 [Protocol](WORKVOTE.md). Ask the companion about the worker, item or effect from identical post-answer and post-greeting states across three fits. Test the existing raw spelling vote against normalised, fixed gain, single propagation, erased, swapped and sham. Keep all writes as they were. Examine free spoken words, alternative wording and harm as well as reader accuracy. Local CPU, no new fit or device. Based on a separate newly replayed [WORKVOICE](WORKVOICE.md) result. That later outcome enters the next snapshot.

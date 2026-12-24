@@ -607,6 +607,23 @@ Two complete small WISHBONE courses, six circuit panels of simulated visits in B
 
 This cutoff includes all twelve WISHBONE fits, the first 52M FORESHADOW training comparison, the first CANDLEWICK prefix traces, the repaired LAMPDESK port with two package receipts and the CROSSGRAIN registration and measurement code. The desk and grouping comparisons are in progress. The second FORESHADOW GPU fit is still under its reservation. No weights, raw stories or desktop images are part of the public record. The 25 latest study checks plus the earlier receipt check ran successfully. The LAMPDESK check at this cutoff covers packages only, with zero finished panels. The supplement adds 30,606 entries to the earlier 145,288, totalling 175,894 measurement paths. From the private archive the refresh is `python -I -B supplement.py --build thought25 visits25 intention25 --private`. Continue from the per-study instructions for training and evaluation.
 
+## Snapshot 100 • 24 December 2026 UTC
+
+**145,288 + 44,938 = 190,226** distinct indexed sources, 243 added across four increments of 64, 86, 54 and 39. The reconstruction order from snapshot 99 on the retained private records was
+
+```
+python -I -B supplement.py --build first25 weak25 clause25 aliases25 carried25 spokens25 --private
+python -I -B supplement.py --build openings25 full25 storyaudit25 admit25 writing25 reason25 port25 --private
+python -I -B supplement.py --build first25 weak25 clause25 aliases25 carried25 spokens25 gaps25 pairs25 --private
+python -I -B supplement.py --build clause25 aliases25 carried25 spokens25 gaps25 lining25 course25 --private
+```
+
+All 162 study recounts and the separate SEAFOLD receipt check exited successfully. The partial studies check only records available here. The public reader can use `python -I -B supplement.py` and the individual `test_NAME_public.py --public` commands. See [the results](RESULTS.md), [study index](EXPERIMENTS.md) and [reading and memory](FLY_REVIEW.md). These counts concern files at each study's cutoff. Later completions await a separate refresh. All additional work local. No change to rental exposure. No physical input, private texts, drafts, transferred model weights or raw brain records here.
+
+* [SHIPMATE](SHIPMATE.md) three opening replays. [SHIPYARD](SHIPYARD.md) the three paired full-visit suites, 48 runs across the same 16 scripts. [DEEDBOOK](DEEDBOOK.md) nine story comparisons, [WORKVOICE](WORKVOICE.md) two replays and [WORKVOTE](WORKVOTE.md) one. [TURNPAIRS](TURNPAIRS.md) all lessons and [FIRSTTELL](FIRSTTELL.md) the first check.
+* [FLYFIRST](FLYFIRST.md) all six, [FLYVAULTR](FLYVAULTR.md) all eighteen, [FLYTALER](FLYTALER.md) all eighteen new fits and fourteen of 24 suites including both electrical seeds 1 and 2. The four readers per seed and family include one borrowed reference. [FLYORIGIN](FLYORIGIN.md) the corresponding changed-answer recount, [FLYGAP](FLYGAP.md) three suites. [FLYLINING](FLYLINING.md) method only.
+* Additional partial and negative comparisons include HEADWATER, TYPEWEIGHT, SOUNDINGS, RELAYTIME (9,792 requests), PLOTROOM (16 panels and 1,280 posts) and PAGEWIRE (22 panels and 1,760 posts). Neither of the latter two passed transfer. Use the per-panel tables for the exact selection of alternatives and dates. Scheduled work without a receipt is not an outcome.
+
 ## Snapshot 99 • 24 December 2026 UTC
 
 **145,288 + 44,695 = 189,983** distinct indexed source paths. Added 631 in four increments of 185, 355, 75 and 16. This is an inventory, not a count of independent experiments. Rebuild from the previous private sources, the new completed receipts at cutoff and the per-study instructions. In particular the [word readers](FLYTALE.md) need the [earlier store/pair fits](FLYVAULT.md). The exact group refresh order was

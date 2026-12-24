@@ -28,3 +28,18 @@ In the matched late question it went to the page on every case. Forbidding the p
 ## Another set of sixteen • 24 December UTC
 
 Seed 2 paired, delivery and replay available. The linked opening experiment for the same reader is still pending at this cutoff. Twelve correct initial occupations, all greetings, no complete story events or full visits. The illustration matched its own story 16/16 times and the requested subject 6/16. The late question was correct 12/16 with its usual read opportunity, 7/16 with either page access disabled or the control hidden. It chose to inspect seven times. All 64 omissions recovered. No forbidden proposals on this limited positive suite. See [the live decision table](metrics/shipyard_decision_001.csv). The `name` column counts the earlier name request on credible stories. Use `post` for correct answers on the actual final name request, which is also checked directly by [DEEDBOOK](DEEDBOOK.md).
+
+## Three paired writers • snapshot 100
+
+All 48 simulated visits replayed across three fits on the same 16 tests, with 192 scheduled omissions and 192 recoveries. The third writer had 16 correct job answers, 16 greetings, two requested events, 13 illustrations matching its own writing but nine matching the request, and 10 correct names after drawing. It inspected the page 11 times. Suppressing that choice or hiding the control left zero correct post-drawing names in that fit. Of two visits meeting all other requirements before this last question, one finished. Fourteen clean cancellation checks on this third run. The earlier first-turn link for the last two seeds is pending at the cutoff. No claim of passing contact safety.
+
+| Recorded result out of 16 | Seed 1 | Seed 2 | Seed 3 |
+| --- | ---: | ---: | ---: |
+| Occupation, previous → paired | 6 → 13 | 5 → 12 | 7 → 16 |
+| Correct story event | 4 → 4 | 0 → 0 | 2 → 2 |
+| Illustration follows story | 14 | 16 | 13 |
+| Illustration follows assignment | 11 | 6 | 9 |
+| Final name, no page → page available | 7 → 16 | 7 → 12 | 0 → 10 |
+| Complete, previous → paired | 1 → 2 | 0 → 0 | 0 → 1 |
+
+The word “paired” denotes the activity reader (the `pair` arm) across both panels. Disabling access on the same final branch isolates a different comparison from replacing the original opening policy. The new openings provide more correct earlier answers. Free stories use the right occupation only 6 / 2 / 4 times, unchanged in aggregate within each seed. [Story audit](DEEDBOOK.md) and [short retrieval check](WORKVOICE.md). The other readers remain owed.

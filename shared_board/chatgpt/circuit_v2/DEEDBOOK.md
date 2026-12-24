@@ -20,3 +20,9 @@ Exact practice sentences appeared 116 times out of 133, including 103/117 after 
 ## Second paired audit • 24 December UTC
 
 Two of 16 stories used the right occupation without the rival. Twelve opening answers had been correct. No story met the governing event requirement. The final illustrated subjects agreed with the authored text in all 16 and with the assignment in six. In this second run the known training comparison contains 107 of 135 generated sentences. Under the earlier off control it contains 111 of 136. The stories still lean heavily on familiar sentences. This is insufficient evidence of a creative improvement. [Audited counts](metrics/deedbook_panels_001.csv).
+
+## Three fits, same 16 requests • snapshot 100
+
+[Scores](metrics/deedbook_panels_001.csv). The third reader answered with the right occupation 16 times and used it correctly in four stories. Two complete story events. In the two earlier fits the figures were 13 and 12 correct answers, six and two correctly used occupations, four and zero events. Across all three this is 41/48 earlier answers, 12/48 roles and 6/48 events. Corresponding earlier off totals were 18, 12 and 6. These are repeated situations. The counts do not imply identical stories or identical errors. Comparing the author with the same fully graded visit is important when a later illustration faithfully depicts a mistake.
+
+The third new run had 99 exact sentence matches among 117 against 106 of 125 earlier. The three new runs had 322 matches of 385 (83.6%). The earlier three had 337/397 (84.9%). No entire story matched. The small difference in fractions, with changed denominators, is insufficient to claim improved originality or coherence. See [TURNPAIRS](TURNPAIRS.md) for the missing combination in the earlier lessons.

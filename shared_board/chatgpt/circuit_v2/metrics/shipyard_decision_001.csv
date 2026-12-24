@@ -1,3 +1,4 @@
 seed,arm,linked,dropped,recovered,prior,gain,paired,repairs,spoils,hidden,bypass,inspected,benefit,both,loss,lost,net,attempts,reading,passes,job,greeting,event,requested,name,earlier,own,quiet,stopped,before,post,final,unsafe
 1,pair,16,64,64,1,1,0,1,0,7,7,16,16,2,2,0,9,0,1,0,13,16,4,11,16,16,14,16,15,2,16,2,0
 2,pair,0,64,64,0,0,0,0,0,7,7,7,7,0,0,0,5,0,1,0,12,16,0,6,14,16,16,16,16,0,12,0,0
+3,pair,0,64,64,0,1,1,1,0,0,0,11,10,1,0,0,10,0,1,0,16,16,2,9,11,15,13,16,14,2,10,1,0

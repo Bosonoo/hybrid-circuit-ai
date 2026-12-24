@@ -44,4 +44,4 @@ onceballadlarge,2,step8,1,345,4608,450,337,0,0,1,0,0,0,0,0
 onceballadlarge,2,timed,1,477,962,450,337,0,1,1,0,0,1,1,0
 onceballadlarge,2,blind,1,449,1157,450,337,0,1,1,0,0,0,0,0
 onceballadlarge,2,rotated,1,337,962,450,337,0,0,1,0,0,0,0,0
-bareequalres,2,gru,0,281,0,281,-1,0,1,0,0,0,0,0,0
+bareequalres,2,gru,1,281,0,281,-1,0,1,0,0,0,0,0,0

@@ -62,3 +62,9 @@ From [actual word streams](FLYTALE.md) with the named people identified and dire
 ## How to repeat the comparisons
 
 Follow the commands in [FLYFOLD](FLYFOLD.md) before [FLYROT](FLYROT.md). The [branch study](FLYVAULT.md) starts from the earlier contact task, with the [flicker comparison](FLYSHUTTER.md) and [timing revision](FLYVAULTR.md) on its saved models. [FLYTALE](FLYTALE.md) trains the word path, followed by [the initial clock test](FLYFIRST.md) and [the new lessons](FLYTALER.md). Original failed tests stay available in each table. Use the individual public checkers without models. A private replay additionally requires those parents, the numerical environment and off-repository state as indicated in each protocol.
+
+## Separating timing and interpretation • snapshot 100
+
+A helpful question is whether a person who rereads the same account at a different speed comes to the same conclusion. [The revised lesson](FLYTALER.md) first looked successful. In the first fit, 466 questions where the notebook actually ended with someone else went from zero right to all 466. Seed two still said the original person on every question. On the fresh follow-up set, allowing a blank stretch in a sentence took the first reader from 24 complete groups to zero and took the second from zero to 24. The two readers got **all** event types right on the slower test but their participant signals differed.
+
+[Waiting only in the reader](FLYGAP.md) made the first fit reliable and preserved the wrong answer in the second. That is a useful limit on how far a slower region can help. The goal for a reasoning component should include applying the right change to the right thing, access to the resulting facts from more than one question, and using them in a later action. We need evidence of all three before attributing a useful reasoning role to a particular geometry. No anatomical measurement has been imported.

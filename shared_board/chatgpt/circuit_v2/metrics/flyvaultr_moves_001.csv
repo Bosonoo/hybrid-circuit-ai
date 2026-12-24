@@ -1,3 +1,13 @@
 seed,arm,source,old,later,repairs,spoils,gain
 1,slots,parent,5,17,12,0,12
 1,slots,early,5,17,12,0,12
+1,tied,parent,0,0,0,0,0
+1,tied,early,0,0,0,0,0
+2,slots,parent,10,33,23,0,23
+2,slots,early,10,33,23,0,23
+2,tied,parent,0,0,0,0,0
+2,tied,early,0,0,0,0,0
+3,slots,parent,0,3,3,0,3
+3,slots,early,0,3,3,0,3
+3,tied,parent,0,0,0,0,0
+3,tied,early,0,0,0,0,0

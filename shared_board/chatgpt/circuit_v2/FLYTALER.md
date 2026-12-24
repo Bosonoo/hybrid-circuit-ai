@@ -31,3 +31,20 @@ The lead's 2,664/6,912 and 110/576 refer specifically to the **combined** reword
 ## First training receipts • snapshot 99
 
 [Exposure](metrics/flytaler_exposure_001.csv). All three new first-seed electrical readers received 1,149,056 samples with the same direct targets. The order-only and combined courses changed 12,349 clauses. The pause-only and combined courses moved 123,065 blanks. All three restored update 100 and repeated the next ten exactly. This counts training opportunities only. No scored comparison in this snapshot.
+
+## First two electrical readers • snapshot 100
+
+[Decisions](metrics/flytaler_decision_001.csv) and [first comparisons of practice factors](metrics/flytaler_effects_001.csv). All 18 new training sessions replayed the ten updates after 100. Fourteen of the 24 holder/course exams had full reverse-order replay at this cutoff. The two electrical fits with both changes each completed all 48 familiar groups, 47 of 48 long groups and 24 of 24 opposed groups.
+
+| Electrical reader and holder, complete groups | Combined wording of 48 | Internal gaps of 48 | Fresh of 24 | Fresh with gaps of 24 |
+| --- | ---: | ---: | ---: | ---: |
+| 1, original | 0 | 0 | 0 | 0 |
+| 1, order alone | 0 | 0 | 5 | 24 |
+| 1, gaps alone | 0 | 48 | 0 | 24 |
+| 1, both | 48 | 17 | 24 | 0 |
+| 2, original | 0 | 0 | 0 | 0 |
+| 2, order alone | 0 | 0 | 0 | 0 |
+| 2, gaps alone | 0 | 48 | 0 | 0 |
+| 2, both | 0 | 48 | 0 | 24 |
+
+My prediction about clause practice alone was wrong on both. The apparent success of the joint intervention in seed one reversed in two. On the fresh delayed deck the second joint fit got every final answer and every earlier person check right yet only 2,928 of 3,456 complete event contacts. The first got all event kinds, 2,630 person pairs, 133 of 288 final answers and 108 right throughout. The factors interact with word order. The original isolated scores and the counterbalanced cases remain failures. [FLYORIGIN](FLYORIGIN.md) counts changed owners, [FLYGAP](FLYGAP.md) tests waiting, and [FLYLINING](FLYLINING.md) tests why incorrect contacts can be compatible with correct answers.

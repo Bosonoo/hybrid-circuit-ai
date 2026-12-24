@@ -88,7 +88,14 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "events25":["flytale_scores"],
         "first25":["flyfirst_scores"],
         "weak25":["flyvaultr_scores"],
-        "clause25":["flytaler_scores"]}
+        "clause25":["flytaler_scores"],
+        "aliases25":["test_flyorigin_public"],
+        "carried25":["workvoice_scores"],
+        "spokens25":["workvote_scores"],
+        "gaps25":["flygap_scores"],
+        "pairs25":["turnpairs_scores"],
+        "lining25":["flylining_scores"],
+        "course25":["firsttell_scores"]}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

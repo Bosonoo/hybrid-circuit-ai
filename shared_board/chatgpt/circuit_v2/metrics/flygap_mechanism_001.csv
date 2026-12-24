@@ -1,0 +1,6 @@
+seed,arm,mode,after,necessary,extras,quiet
+1,slots,hard,0,0,18720,23
+1,slots,cross,0,0,18720,-24
+1,tied,hard,0,0,18720,0
+2,slots,hard,0,0,18720,-24
+2,slots,cross,0,0,18720,1

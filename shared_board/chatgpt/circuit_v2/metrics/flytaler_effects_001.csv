@@ -1,0 +1,7 @@
+seed,arm,mode,order,gaps,duo,delay,factor,relative
+1,slots,cross,0,3,-48,48,0,0
+1,slots,hard,0,48,48,17,0,1
+1,tied,cross,0,0,0,0,0,0
+1,tied,hard,0,0,0,0,0,0
+2,slots,cross,-48,0,-48,48,0,0
+2,slots,hard,0,48,0,48,0,0

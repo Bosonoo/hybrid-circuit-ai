@@ -31,3 +31,7 @@ seed,arm,j,same,same_name,job,role,used,action,event,strict,post,final
 3,normal,1,0,1,0,0,1,1,0,0,0,0
 3,normal,2,0,1,0,0,1,1,0,0,0,0
 3,normal,3,0,0,0,0,0,0,0,0,0,0
+3,pair,0,0,0,1,0,0,0,0,0,0,0
+3,pair,1,0,0,1,0,1,1,0,0,0,0
+3,pair,2,0,1,1,0,1,1,0,0,1,0
+3,pair,3,0,1,1,0,0,0,0,0,1,0

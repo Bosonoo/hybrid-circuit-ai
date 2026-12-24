@@ -1,5 +1,13 @@
 # Circuit V2 development results
 
+## What carries from an answer into a story? • 24 December UTC
+
+**[SHIPYARD](SHIPYARD.md) • three simulator repeats of the same 16 visits.** Asking for someone's job before writing gave a large improvement on the answer with a paired activity reader. It went from 6 / 5 / 7 to 13 / 12 / 16. The number of stories getting the full event right stayed at 4 / 0 / 2. The illustrations matched the author's own story 14 / 16 / 13 times and the request 11 / 6 / 9. Page access at the end raised exact names from 7 / 7 / 0 to 16 / 12 / 10. Only 2 / 0 / 1 complete visits. Some controls are still running. No claim about a real desktop.
+
+**[Inspecting the drafts](DEEDBOOK.md).** The right job appeared in the story in 12/48 visits before and after. Of 385 sentences in the new stories, 322 matched a lesson exactly. There is no clear increase in originality. The first two [memory restorations](WORKVOICE.md) changed six and twelve drafts without recovering a single additional missing occupation. [Making a memory louder](WORKVOTE.md) in the first fit improved jobs and damaged answers about consequences. [An audit of the lessons](TURNPAIRS.md) found zero examples combining the two requests on the same history. [FIRSTTELL](FIRSTTELL.md) tests that missing combination. Only the first input check is archived here.
+
+**[Timing in the smaller circuit](FLY_REVIEW.md).** With events supplied, intervening on the last visible signal during practice improved complete 96-event groups on fresh schedules from 5 / 10 / 0 to 17 / 33 / 3 out of 48. All three [missed the marks](FLYVAULTR.md). Reading the words is harder. [The first two readers](FLYTALER.md) learned opposite dependencies on blank time. Inserting pauses changed 24 correct groups to zero in the first and zero to 24 in the second. [Holding the state](FLYGAP.md) preserved a correct reading in one and a wrong one in the other. [FLYLINING](FLYLINING.md) will test how much of the other object's history was actually readable. No measured animal wiring is in these tests.
+
 ## Does the shape help a circuit reason? • 24 December UTC
 
 **[An anatomical comparison is still open](FLY_REVIEW.md).** The following are trained artificial arrangements. [Keeping neighbours intact](FLYROT.md) changed zero of 384 answers in each of three local-loop fits. Altering the neighbours changed 47 / 34 / 74 answers with one reassignment and 50 / 45 / 85 with another. Some right answers became wrong. [Local versus uniform](FLYFOLD.md) on 24-event groups came out 42 / 64 / 17 against 4 / 6 / 83, out of 128. Placement matters but there is no consistent advantage from copying the ideal ring.

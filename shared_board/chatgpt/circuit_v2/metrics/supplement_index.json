@@ -1,5 +1,5 @@
 {
- "combined_count": 189308,
+ "combined_count": 189352,
  "groups": {
   "admit25": {
    "inputs": 48,
@@ -47,7 +47,7 @@
    ]
   },
   "branch25": {
-   "inputs": 5,
+   "inputs": 29,
    "modules": [
     "flyvault_scores"
    ]
@@ -237,7 +237,7 @@
    ]
   },
   "full25": {
-   "inputs": 0,
+   "inputs": 57,
    "modules": [
     "shipyard_scores"
    ]
@@ -297,6 +297,12 @@
    "inputs": 58,
    "modules": [
     "flycontact_scores"
+   ]
+  },
+  "lastlight25": {
+   "inputs": 8,
+   "modules": [
+    "flyshutter_scores"
    ]
   },
   "later": {
@@ -447,6 +453,12 @@
     "dramaturgyr_scores"
    ]
   },
+  "storyaudit25": {
+   "inputs": 129,
+   "modules": [
+    "deedbook_scores"
+   ]
+  },
   "strength25": {
    "inputs": 549,
    "modules": [
@@ -510,7 +522,7 @@
    ]
   }
  },
- "increment": 44020,
+ "increment": 44064,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
@@ -519,36 +531,36 @@
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7433,
-   "digest": "2e108a36a8e2f232867b1ab878b25e6ce52fbf42f5587726df32b63252564678",
+   "count": 7435,
+   "digest": "bf811a0762171c211252613005a21665aa35349600a40170cde3c5074a6a6b35",
    "file": "supplement_inputs_02.json"
   },
   {
    "count": 7395,
-   "digest": "5a8ae6c4579f965d997803ff0ced182778defe3e465e23e42de28088b3c0576d",
+   "digest": "d3f94b2ce9a3cec26a304b45532b1e05268afcb88d36c58d5f9d8005a751fa73",
    "file": "supplement_inputs_03.json"
   },
   {
    "count": 6962,
-   "digest": "9c62714f1ce049bd6e7367b5855b238a69fb23135244854d8d92258395d61d83",
+   "digest": "ebe0d9928488cb7f7b42e387b91f9294cde74290ad36d8c0687f2795f08db4d4",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7266,
-   "digest": "ea0dc419565fb74a4ce0c489cd1631351d8b5b437e9c4b09e7f77c00f8484fc8",
+   "count": 7267,
+   "digest": "b895e7b15eed007892b81c8893c024208df2140e049e0efc090cae4cd3659716",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 7482,
-   "digest": "bfc8d023df4763f261e50dc45fe73935320d5a9c2f01d9467b9e8f529527ea8b",
+   "count": 7480,
+   "digest": "b782dac33b716549593096b740eb032c65e357c796c924b9581aaa42682fe83d",
    "file": "supplement_inputs_06.json"
   },
   {
-   "count": 26,
-   "digest": "817fc885f1c3bde57d6e6c7a6eca9187a9c2f192a0a51eed9f0d0286d7ad2fc5",
+   "count": 69,
+   "digest": "e23a7b4cbdf5060779727bf83723dacb16ca0dada98d306d73c3f1989cf34790",
    "file": "supplement_inputs_07.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "aae3ff8c549b90ddb8dbf06794afb9d106df4e432f14e797df8e440e7c21c553"
+ "receipt": "cfce3b97ec356f838cc9da9a858f2955ff9ae411abf52ffad130daafa762036b"
 }

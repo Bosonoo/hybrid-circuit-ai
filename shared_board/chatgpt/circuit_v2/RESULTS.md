@@ -1,5 +1,11 @@
 # Circuit V2 development results
 
+## Finding the name and losing the worker • 24 December UTC
+
+[SHIPYARD](SHIPYARD.md), first seed. When asked for a name it had chosen itself, the 52M writer inspected its rendered work and typed **16/16** correct answers. Removing access or disabling the page move left 7/16 with either change. It inspected every time. This tests the usefulness of returning after a specific question, with a visible control and trained reading assistance. It leaves selective checking on an ambiguous request open. Two complete visits against a requirement of eight. Two unwanted replies on the larger [SHIPMATE](SHIPMATE.md) test remain a release blocker.
+
+[DEEDBOOK](DEEDBOOK.md) on that checkpoint. It delivered 13 correct answers about occupations and used the correct occupation in only four of those stories. On the comparison with known examples, 116/133 sentences were exact matches, close to the earlier 120/136. No quality or originality claim. [FLYSHUTTER](FLYSHUTTER.md) separately located the effect of one fluctuating input in the final sample of an exchange. The first two [FLYVAULT](FLYVAULT.md) electrical fits both got all 48 groups correct after 12 exchanges and 29 then 39 after 96 exchanges across four timing conditions. The first corresponding GRU got 11 and zero groups. Supplied contacts. These small circuits do not speak for the writer.
+
 ## When a long look changes an answer • 24 December UTC
 
 One trade shown for four ticks was enough to reverse a correct answer, on all three seven-value circuit parents. [FLYBEAT](FLYBEAT.md) locates the error during exposure. [FLYCONTACT](FLYCONTACT.md) tried changing which connections meet. None of 24 fits completed even one of the 64 long groups on either main timing. [FLYONSET](FLYONSET.md) tried updating only on change and on the first fit fixed all 30 real trades, while breaking all 60 where the holder was not involved.

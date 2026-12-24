@@ -3,3 +3,11 @@ seed,arm,route,before,after,repaired,spoiled
 1,slots,store_shift,29,0,0,29
 1,slots,store_plain,29,0,0,29
 1,slots,sham,29,29,0,0
+1,tied,live_pair,0,0,0,0
+1,tied,store_shift,0,0,0,0
+1,tied,store_plain,0,0,0,0
+1,tied,sham,0,0,0,0
+2,slots,live_pair,39,0,0,39
+2,slots,store_shift,39,0,0,39
+2,slots,store_plain,39,0,0,39
+2,slots,sham,39,39,0,0

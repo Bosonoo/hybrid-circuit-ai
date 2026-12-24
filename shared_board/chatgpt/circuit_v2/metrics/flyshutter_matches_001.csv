@@ -1,0 +1,13 @@
+seed,arm,source,panel,states,current,choices
+1,slots,constant,pauses,1,1,1
+1,slots,constant,early,1,1,1
+1,slots,constant,begin,1,1,1
+1,slots,alternating,both,1,1,1
+1,slots,alternating,late,1,1,1
+1,slots,end,low,1,1,1
+1,tied,constant,pauses,1,1,1
+1,tied,constant,early,1,1,1
+1,tied,constant,begin,1,1,1
+1,tied,alternating,both,1,1,1
+1,tied,alternating,late,1,1,1
+1,tied,end,low,1,1,1

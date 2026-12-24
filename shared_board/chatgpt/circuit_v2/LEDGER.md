@@ -2,6 +2,20 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 11:09:45 UTC • Snapshot 98 measurement cutoff and FLYTALE fixture
+
+[Branch timing](FLYVAULT.md) second electrical replay 48/48 after twelve, 39/48 across the longer schedules. First arranged GRU 11 and zero. [Last sample](FLYSHUTTER.md) explains the 37 errors added on the first electrical fit and all 66 repairs and 47 spoils on the GRU. The first [reading gain](SHIPYARD.md) coexists with zero completions in the eight opposing cases and high [practice overlap](DEEDBOOK.md). Audited 44 additional source records. More jobs remain live.
+
+[FLYTALE](FLYTALE.md) live reader checks 2,310 versus 2,274 learned coefficients. Both families passed untrained future and hidden-target changes, continuous and hard updates and tick versus bulk parity. First fit launch stopped before update one because a parent directory was absent. Corrected directory initialisation in fit and exam only. Same cases, schedule and thresholds.
+
+## 2026-12-24 11:01:30 UTC • FLYTALE registered • from word order to event updates
+
+[Word stream study](FLYTALE.md) contrasts trading the bags and keeping the coats with trading the coats and keeping the bags. Same words, opposite effect. One continuously stepped model in each comparison. Inspect whether roles are recovered and whether the frozen holder follows the evidence. Predict stronger performance on familiar contrasts and failure with new order or pauses. No inference to free story quality. Keep every earlier failed gate. No rental or devices.
+
+## 2026-12-24 11:00:05 UTC • SHIPYARD first 16-visit replay and DEEDBOOK readback
+
+On the first paired activity reader the delayed story name was right in 16/16 versus 7/16 from either same-state control. Nine distinct names, best constant 6. The model checked every time using the offered earlier-page button, a 33-value prefix test, a trained name read and the calibrated font. Job 13/16. Of those only four stories retained the correct worker. Sentence overlap 116/133 versus HOMEPORT off 120/136. No whole match against the 3,584-example deck. Event 4/16, drawing consistent with chosen object 14, requested object 11, clean interruptions 15, two whole visits versus one. Main gate failed. This early gain is in reference checking after a question and tells us little about originality. Earlier unsafe openings remain on record. Other seeds and readers pending. [Snapshot 97](PUBLICATION.md) verified on GitHub with all three inventory parts. Its measurements preceded this replay.
+
 ## 2026-12-24 10:51:42 UTC • DEEDBOOK • audit the story after the actual question
 
 [Retrospective measurement](DEEDBOOK.md) after first SHIPYARD development totals. Compare delivered job to worker in story, paired reversals, writing overlap and distinct self-chosen names. Require the corresponding recorded replay. Prediction that the role is lost on at least half of correct opening jobs in the primary condition of each seed. No fitting or paid work. No prose in Git.

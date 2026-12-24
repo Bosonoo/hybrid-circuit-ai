@@ -1,3 +1,14 @@
 seed,arm,route,base,history,short,long,steady,simple,noise,passed
 1,slots,store_pair,128,24,48,29,24,180,30,0
+1,slots,store_shift,0,0,0,0,0,180,30,0
+1,slots,store_plain,0,0,0,0,0,180,30,0
 1,slots,live_pair,0,0,0,0,0,150,0,0
+1,slots,live_shift,0,0,0,0,0,150,0,0
+1,slots,live_plain,0,0,0,0,0,150,0,0
+1,tied,store_pair,74,0,11,0,0,180,30,0
+1,tied,store_shift,101,0,15,0,0,180,30,0
+1,tied,store_plain,96,0,6,0,0,180,30,0
+1,tied,live_pair,0,0,0,0,0,150,0,0
+1,tied,live_shift,0,0,0,0,0,150,0,0
+1,tied,live_plain,0,0,0,0,0,150,0,0
+2,slots,store_pair,128,24,48,39,38,180,30,0

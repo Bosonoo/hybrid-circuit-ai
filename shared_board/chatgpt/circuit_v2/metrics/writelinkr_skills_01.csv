@@ -3,3 +3,7 @@ seed,arm,remember,change,talk,stop
 1,once,24,9,5,24
 1,current,24,8,5,24
 1,gru,24,9,5,24
+2,twice,22,20,3,24
+2,once,24,20,3,24
+2,current,23,20,3,24
+2,gru,23,21,3,24

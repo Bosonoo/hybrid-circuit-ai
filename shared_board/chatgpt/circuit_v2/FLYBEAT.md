@@ -27,3 +27,7 @@ For all three original compact circuit fits, all 30 required single changes were
 All six original fixture failures remain in `metrics/flybeat_fixtures_*`. The aligned 192-row computation agreed exactly in reversed execution and retained every unpadded holder on this first set. No repeated padding answer contributes to a score. The first archive includes the three original compact parents, fixed fits and junction controls, plus corresponding available GRUs. The fixed second and original and fixed third GRUs were pending at cutoff.
 
 Starting with the relevant saved parent fits and repeats from [FLYSETTLE](FLYSETTLE.md), [FLYSETTLER](FLYSETTLER.md) and [FLYCONTACT](FLYCONTACT.md), the original numerical check used `python -I -B flybeat_run.py ROOT 1 slots B exam` for B in `match fixed ordinary together separate shift`, then `replay`. The aligned command is `python -I -B flybeat_aligned.py ROOT i A ready exam` then `replay` for i in 1–3, A in `slots tied`. It uses only parents already replayed. `python -I -B supplement.py --build response25 --private` rebuilds tables. Run `python -I -B test_flybeat_public.py --public` without models.
+
+## All 36 pairings • 24 December UTC
+
+Strict alternation appeared in each of the three electrical match fits and the first matching tied GRU. Five conditions of the third GRU were stable on this isolated experiment. That observation does not rescue the 48-event duration failure. [Decisions](metrics/flybeat_decisions_001.csv).

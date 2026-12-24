@@ -84,7 +84,11 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "branch25":["flyvault_scores"],
         "full25":["shipyard_scores"],
         "lastlight25":["flyshutter_scores"],
-        "storyaudit25":["deedbook_scores"]}
+        "storyaudit25":["deedbook_scores"],
+        "events25":["flytale_scores"],
+        "first25":["flyfirst_scores"],
+        "weak25":["flyvaultr_scores"],
+        "clause25":["flytaler_scores"]}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

@@ -1,8 +1,8 @@
 {
- "combined_count": 189352,
+ "combined_count": 189983,
  "groups": {
   "admit25": {
-   "inputs": 48,
+   "inputs": 104,
    "modules": [
     "turnstile_scores",
     "headwater_scores"
@@ -47,7 +47,7 @@
    ]
   },
   "branch25": {
-   "inputs": 29,
+   "inputs": 78,
    "modules": [
     "flyvault_scores"
    ]
@@ -67,6 +67,12 @@
     "flyloop_scores",
     "flywake_scores",
     "flybranch_scores"
+   ]
+  },
+  "clause25": {
+   "inputs": 6,
+   "modules": [
+    "flytaler_scores"
    ]
   },
   "cycle25": {
@@ -209,6 +215,12 @@
     "wingcase_scores"
    ]
   },
+  "events25": {
+   "inputs": 30,
+   "modules": [
+    "flytale_scores"
+   ]
+  },
   "exchange25": {
    "inputs": 99,
    "modules": [
@@ -221,6 +233,12 @@
    "inputs": 30,
    "modules": [
     "wingdrift_scores"
+   ]
+  },
+  "first25": {
+   "inputs": 8,
+   "modules": [
+    "flyfirst_scores"
    ]
   },
   "focused": {
@@ -237,7 +255,7 @@
    ]
   },
   "full25": {
-   "inputs": 57,
+   "inputs": 96,
    "modules": [
     "shipyard_scores"
    ]
@@ -278,7 +296,7 @@
    ]
   },
   "judgement25": {
-   "inputs": 1810,
+   "inputs": 1950,
    "modules": [
     "tenor_scores",
     "chargewell_scores",
@@ -300,7 +318,7 @@
    ]
   },
   "lastlight25": {
-   "inputs": 8,
+   "inputs": 24,
    "modules": [
     "flyshutter_scores"
    ]
@@ -333,7 +351,7 @@
    ]
   },
   "memory25": {
-   "inputs": 758,
+   "inputs": 915,
    "modules": [
     "postcut_scores",
     "pagekeep_scores",
@@ -343,13 +361,13 @@
    ]
   },
   "onset25": {
-   "inputs": 4,
+   "inputs": 24,
    "modules": [
     "flyonset_scores"
    ]
   },
   "openings25": {
-   "inputs": 41,
+   "inputs": 60,
    "modules": [
     "shipmate_scores"
    ]
@@ -362,7 +380,7 @@
    ]
   },
   "paths25": {
-   "inputs": 218,
+   "inputs": 270,
    "modules": [
     "flybreak_scores",
     "flysettle_scores",
@@ -370,7 +388,7 @@
    ]
   },
   "port25": {
-   "inputs": 268,
+   "inputs": 364,
    "modules": [
     "homeport_scores",
     "tidalpost_scores",
@@ -379,7 +397,7 @@
    ]
   },
   "reason25": {
-   "inputs": 834,
+   "inputs": 969,
    "modules": [
     "pagewire_scores",
     "linehold_scores",
@@ -403,19 +421,19 @@
    ]
   },
   "response25": {
-   "inputs": 138,
+   "inputs": 150,
    "modules": [
     "flybeat_scores"
    ]
   },
   "rotation25": {
-   "inputs": 12,
+   "inputs": 36,
    "modules": [
     "flyrot_scores"
    ]
   },
   "shape25": {
-   "inputs": 109,
+   "inputs": 147,
    "modules": [
     "flyfold_scores",
     "twinaskr_scores",
@@ -454,7 +472,7 @@
    ]
   },
   "storyaudit25": {
-   "inputs": 129,
+   "inputs": 147,
    "modules": [
     "deedbook_scores"
    ]
@@ -504,8 +522,14 @@
     "undertone_scores"
    ]
   },
+  "weak25": {
+   "inputs": 7,
+   "modules": [
+    "flyvaultr_scores"
+   ]
+  },
   "writing25": {
-   "inputs": 557,
+   "inputs": 677,
    "modules": [
     "plotline_local",
     "plotline_scores",
@@ -522,7 +546,7 @@
    ]
   }
  },
- "increment": 44064,
+ "increment": 44695,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
@@ -531,36 +555,36 @@
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7435,
-   "digest": "bf811a0762171c211252613005a21665aa35349600a40170cde3c5074a6a6b35",
+   "count": 7464,
+   "digest": "2e51da1079eb9e5884d610bcfeb31efd8cc0d83c015f9f1c23bcf2a124612bba",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7395,
-   "digest": "d3f94b2ce9a3cec26a304b45532b1e05268afcb88d36c58d5f9d8005a751fa73",
+   "count": 7404,
+   "digest": "83174ac3a43946d0bf088dbfc96b56fbd0970b2de112b5cbbfc548f701259236",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6962,
-   "digest": "ebe0d9928488cb7f7b42e387b91f9294cde74290ad36d8c0687f2795f08db4d4",
+   "count": 6976,
+   "digest": "d6336e62b2f1f2c3b15c3a93d7d423be322843364b5b9be8fb658ac5ae36ae5e",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7267,
-   "digest": "b895e7b15eed007892b81c8893c024208df2140e049e0efc090cae4cd3659716",
+   "count": 7290,
+   "digest": "5ea3cf2197ca76ee1759c5dac3dfa67b067a567c74cefa0258a0914ee5f632b2",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 7480,
-   "digest": "b782dac33b716549593096b740eb032c65e357c796c924b9581aaa42682fe83d",
+   "count": 7393,
+   "digest": "68cd9d9bb75abe5b60bb84bb60893cb45b4a71a4a3ea8b7823e0d74f45151cfc",
    "file": "supplement_inputs_06.json"
   },
   {
-   "count": 69,
-   "digest": "e23a7b4cbdf5060779727bf83723dacb16ca0dada98d306d73c3f1989cf34790",
+   "count": 712,
+   "digest": "fff68a35d33ce05d72004c9e6de1c81630af059953b5e9768fdcd273684586ef",
    "file": "supplement_inputs_07.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "cfce3b97ec356f838cc9da9a858f2955ff9ae411abf52ffad130daafa762036b"
+ "receipt": "bad89456ea826cff1aaab6096c94897dde3cd371befa2e8a807e465fb78ac873"
 }

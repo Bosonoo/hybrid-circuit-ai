@@ -27,3 +27,7 @@ An improvement on the varied schedule requires ≥96 of 128 complete on the fres
 Use the [FLYSWAP](FLYSWAP.md) local single-thread CPU environment. For each i in 1, 2 and 3 run `python -I -B flysettler_run.py ROOT i check`. Require the previous FLYSETTLE fit and its independent repeat for the same seed and arm. Then for each arm `slots` and `tied` run `python -I -B flysettler_run.py ROOT i arm fit` followed by `python -I -B flysettler_run.py ROOT i arm repeat`. Fitting either comparison does not alter its parents. Public reconstruction uses `python -I -B flysettler_scores.py` then `python -I -B test_flysettler_public.py --public`.
 
 The first 12 letters in a group encode two histories in order, six possible opening owners each. Letters a–f mean the final choice in that world. An x means no unique choice within the 0.000001 tolerance. The joint result requires both directions of the duration schedule for all twelve answers. This uses many repeated experiences. Treat 128 as the number of paired groups, with only three training seeds.
+
+## All timed comparisons • 24 December UTC
+
+Zero of 128 groups survived both clock orders for every one of the 18 electrical and GRU comparisons. Each group required the same two event permutations with all six initial holders. Neither the original nor the matched fixed and varied schedules support a claim of immunity to dwell time. Individual and constant-clock distinctions remain available in [scores](metrics/flysettler_scores_001.csv) and [decisions](metrics/flysettler_decisions_001.csv).

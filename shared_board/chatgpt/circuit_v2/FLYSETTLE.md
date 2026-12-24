@@ -60,3 +60,7 @@ Direct recount of the two matching proofs per course. Same label order as above.
 | Longer exposure at 48 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
 
 The first forecast of a positive effect of matching the original activity was correct for the seven-value circuit at the two main lengths. It failed to predict the geometric results. Two of three lost ground at 24. At 48 only the second improved. On seed three a content-independent contraction scored 107 at 24 and only two at 48. It would be misleading to keep only a single length or seed. Histories without a single intervening error out of 1,536 in the 48-event group changed from 576 / 876 / 340 to 238 / 1,238 / 116. Temporal reliability and a preference for this shape both fail. Compare the aligned GRU separately when available.
+
+## Aligned controls complete • 24 December UTC
+
+The GRU with shared inputs solved 128/128 at both new lengths on its first fitted match condition and zero joint groups at either length for seeds 2 and 3. The GRU in the larger geometric arrangement solved all 128 in its second match fit and none on the first and third. These favourable results were also obtained on those same seeds with the own-state control. The sole electrical slot match fit to meet the nominal working score was seed 2, at 127 and 116 groups. Every one of the 24 comparison rows failed the timing test. [All comparisons](metrics/flysettle_decisions_001.csv).

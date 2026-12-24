@@ -8,6 +8,12 @@ seed,arm,course,both,gain,spoiled
 2,slots,original,0,0,0
 2,slots,fixed,0,0,0
 2,slots,varied,0,0,0
+2,tied,original,0,0,0
+2,tied,fixed,0,0,0
+2,tied,varied,0,0,0
 3,slots,original,0,0,0
 3,slots,fixed,0,0,0
 3,slots,varied,0,0,0
+3,tied,original,0,0,0
+3,tied,fixed,0,0,0
+3,tied,varied,0,0,0

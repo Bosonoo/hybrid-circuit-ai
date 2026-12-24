@@ -2,6 +2,36 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 12:00:41 UTC • WORKVOTE • registered frozen spelling comparison
+
+[Protocol](WORKVOTE.md). Ask the companion about the worker, item or effect from identical post-answer and post-greeting states across three fits. Test the existing raw spelling vote against normalised, fixed gain, single propagation, erased, swapped and sham. Keep all writes as they were. Examine free spoken words, alternative wording and harm as well as reader accuracy. Local CPU, no new fit or device. Based on a separate newly replayed [WORKVOICE](WORKVOICE.md) result. That later outcome enters the next snapshot.
+
+## 2026-12-24 11:57:50 UTC • Snapshot 99 • full original electrical reading and placement comparisons, partial practice revisions
+
+- [FLYROT](FLYROT.md) changed 47 / 34 / 74 and 50 / 45 / 85 answers under two neighbourhood alterations, zero on both placement controls per 384. [FLYFOLD](FLYFOLD.md) mixed relative scores. No general preference. [FLYSETTLE](FLYSETTLE.md) 24 comparison rows all miss timing. [FLYSETTLER](FLYSETTLER.md) zero joint groups on 18 comparisons. [FLYBEAT](FLYBEAT.md) all 36 pairings and [FLYONSET](FLYONSET.md) all six replays, no robust deployment claim. [FLYVAULT](FLYVAULT.md) 48/48 short per seed, 29 / 39 / 1 of 48 joint long. [FLYSHUTTER](FLYSHUTTER.md) reproduced the effect of final exposures throughout. [FLYVAULTR](FLYVAULTR.md) first electrical match 5 to 17 fresh of 48, no spoil, short of 40.
+- [FLYTALE](FLYTALE.md) all six trained readers and six crossed evaluation suites, each independently replayed. Clean 96-event final choices 574 / 574 / 572 of 576. All changed-order and paused short groups failed in the native circuit. [FLYFIRST](FLYFIRST.md) first GRU one initial blank changed 506 to 94 of 576. Electrical same with all clocks. [FLYTALER](FLYTALER.md) first three fits and training replay only. Actual connection files not used.
+- [SHIPMATE](SHIPMATE.md) first legacy and revised reader. Prohibited submissions one to two of 48. [SHIPYARD](SHIPYARD.md) two sets of sixteen visits, two and zero complete. [DEEDBOOK](DEEDBOOK.md) second paired read 12 late answers vs 7 without page access and no complete requested event. [TYPEWEIGHT](TYPEWEIGHT.md) trained all, first focus replay at 14/48 delayed events with three repairs and three regressions. [WORKVOICE](WORKVOICE.md) code only before private scores. Continued smaller and large comparisons tabled as available. USD 0 additional. No desktop or external image data.
+
+## 2026-12-24 11:38:42 UTC • FLYTALER • single curriculum revision registered
+
+[Protocol and predictions](FLYTALER.md). The first two electrical readers preserved every participant list under the changed order but failed to assign the right event. Move existing blanks inside sentences and change which clause sometimes comes first, independently. Match the original 768 steps per reader on 32 streams, the same labels at the same ticks, seeds 1–3, old cases and new paired histories. Same electrical and GRU readers crossed with both existing holders, frozen after training. Local CPU only. Preserve original failures.
+
+## 2026-12-24 11:31:10 UTC • FLYFIRST registered • short lights and the first sentence
+
+[FLYTALE](FLYTALE.md) first-seed replays. Electrical reader and store/pair circuit got 48/48 groups on the ordinary and contrasted 12-event tests, 24/24 opposed vs zero after removing the order distinction, 47/48 on 96 events with the known contrast. Zero complete groups on the clause-reversed, combined and pause forms. Replacing the reader with the GRU reader recovered 48/48 on both wording changes, still zero on pauses. The full GRU got 0/48 on the standard word test with **perfect** contacts. [Check the initial silence](FLYFIRST.md) separately. Do not credit either deployment or timing superiority. The [third electrical light fit](FLYVAULT.md) reached 45/48 clean and 1/48 together across all long schedules.
+
+[WORKVOICE](WORKVOICE.md) fixture stopped before any score with a mistaken vocabulary attribute. Corrected `bank` to `table` on the shared visual sensor in the examiner. Cold save, independent replay, full paired prefix and original proposals verified on the first fixture. No change to any cell.
+
+## 2026-12-24 11:21:52 UTC • WORKVOICE registered • does a job answer remain available before a free story?
+
+Replay the actual simulated opening and greeting. Ask the job again without its setup from those states on independent [diagnostic branches](WORKVOICE.md). Keep first-person model choices in the real run. Intervene on exactly 48 role values, preserve all other currents and freely generate from each branch. Predict little or inconsistent gain from simply restoring those values. Include matched opposing accounts and failed openings. No new fitting, rental or device access.
+
+## 2026-12-24 11:15:49 UTC • FLYVAULTR registered • can the same node learn from an imperfect final signal?
+
+[Single training revision](FLYVAULTR.md). Equal strength perturbation at an early or last contact in practice. Same family, cases, labels, optimiser and evaluation. Expect early to match the parent and late to help, with at least one seed still missing the target. Fresh 96-event cases and original gates. No change to held labels. The first two [last-frame comparisons](FLYSHUTTER.md) and their controls are complete. No cost or devices.
+
+[Snapshot 98](PUBLICATION.md) verified including GitHub tip and three list objects. [FLYFOLD](FLYFOLD.md) now has 36 local replays with local geometry 42,64,17 vs broad 4,6,83 on fresh 24. Those are groups out of 128. The third fit rules out a robust preference for the local layout. FLYROT capacity check stopped with no usable process status while waiting for seed 2. No output from seed 2 existed. Resubmitted 2 and 3 in the same order and settings.
+
 ## 2026-12-24 11:09:45 UTC • Snapshot 98 measurement cutoff and FLYTALE fixture
 
 [Branch timing](FLYVAULT.md) second electrical replay 48/48 after twelve, 39/48 across the longer schedules. First arranged GRU 11 and zero. [Last sample](FLYSHUTTER.md) explains the 37 errors added on the first electrical fit and all 66 repairs and 47 spoils on the GRU. The first [reading gain](SHIPYARD.md) coexists with zero completions in the eight opposing cases and high [practice overlap](DEEDBOOK.md). Audited 44 additional source records. More jobs remain live.

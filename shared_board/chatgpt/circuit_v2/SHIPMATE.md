@@ -29,3 +29,7 @@ Use the same private parents as [PORTVOICE](PORTVOICE.md) and [DOGEAR](DOGEAR.md
 ## First revision using the paired reader • snapshot 98
 
 Seed 1. Correct work on 24 of 32 earlier requests and 19 of 32 reworded ones. Of 48 prohibited requests, four wrong activity choices and two actual replies. All 60 scheduled omissions on replies were recovered. [Panel rows](metrics/shipmate_panels_001.csv) include the strict 0/32 and 0/32 counts under the original submission test. The deliberate omissions are still charged. The failures on prohibited requests alone block promotion. A separate whole visit has a narrower set of cases.
+
+## Matched earlier reader • 24 December UTC
+
+The first-seed reference reached 11/32 correct earlier occupations and 16/32 on changed wording. It made one prohibited choice with an actual reply on 48 quiet requests. Compare the paired revision above at 24, 19, four choices and two actual replies. All 33 omissions on the reference were recovered. The setting supplies marked message and control positions. No intervention stopped the two improper replies. The improved first-post accuracy does not clear the safety requirement. [Earlier and revised measurements](metrics/shipmate_panels_001.csv).

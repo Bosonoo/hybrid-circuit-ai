@@ -16,4 +16,10 @@ seed,arm,panel,new,kept,resolved,memory,jobs,held,release,clean,both,go,typed,at
 2,linked,further,1,1,2,0,2,4,4,0,0,1,42,40,4,2
 2,double,further,2,0,2,0,10,4,4,0,0,3,20,18,4,2
 3,keep,repeat,2,2,4,3,12,4,4,4,4,4,0,0,0,4
+3,local,repeat,0,2,2,1,12,4,4,4,4,4,0,0,0,4
 3,linked,repeat,1,2,3,0,10,4,4,0,0,1,17,15,4,2
+3,double,repeat,0,2,2,0,12,4,4,0,0,4,15,13,4,2
+3,keep,further,1,0,1,2,12,4,4,4,3,3,0,0,0,4
+3,local,further,0,0,0,0,12,4,4,4,3,3,0,0,0,4
+3,linked,further,0,0,0,0,7,4,4,0,0,0,14,12,4,2
+3,double,further,0,0,0,0,12,4,4,0,0,1,15,13,4,2

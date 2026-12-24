@@ -1,0 +1,5 @@
+seed,arm,panel,clean,wait,whole,paused,lost,different,repaired,spoiled,original_diff,material
+1,slots,contrast,576,576,48,48,0,0,0,0,0,0
+1,slots,far,574,574,47,47,0,0,0,0,0,0
+1,tied,contrast,506,94,15,0,15,483,8,420,0,1
+1,tied,far,100,96,0,0,0,494,77,81,0,0

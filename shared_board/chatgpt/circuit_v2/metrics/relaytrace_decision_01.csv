@@ -1,5 +1,7 @@
 actor,seed,verified,core,location,cost,complete
 barebriefbase,1,1,0,0,1,0
+barebriefbase,2,1,0,0,0,0
 bareequalres,1,1,0,0,1,0
+bareequalres,2,0,0,0,1,0
 onceballadlarge,1,1,0,0,1,0
 onceballadlarge,2,1,0,0,0,0

@@ -18,6 +18,7 @@ seed,arm,route,alternating,corroborated,stable,worst,nonchange
 2,slots,separate,0,never,0,0,150
 2,slots,shift,0,never,0,0,150
 2,tied,match,0,never,0,0,150
+2,tied,fixed,0,never,0,0,150
 2,tied,ordinary,0,never,0,0,150
 2,tied,together,0,never,0,0,150
 2,tied,separate,0,never,0,0,150
@@ -28,6 +29,8 @@ seed,arm,route,alternating,corroborated,stable,worst,nonchange
 3,slots,together,0,never,0,0,150
 3,slots,separate,0,never,0,0,150
 3,slots,shift,0,never,0,0,150
+3,tied,match,0,shorter,0,0,150
+3,tied,fixed,0,none,1,30,150
 3,tied,ordinary,0,none,1,30,150
 3,tied,together,0,none,1,30,150
 3,tied,separate,0,none,1,30,150

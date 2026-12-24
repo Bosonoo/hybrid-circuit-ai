@@ -1,4 +1,7 @@
 seed,arm,panel,n,read,match,chosen,delivered,right,correct,other,rival,prohibited,effect,moved,pressure,sent,ink,guard,drops,recovered,residual,restored,attempts,applied,held,fields,elapsed,passed
+1,reference,old,32,32,14,0,14,11,11,2,1,0,0,0,0,0,0,14,14,14,0,11,122,122,0,0,6350,0
+1,reference,new,32,32,19,0,18,16,16,2,0,0,0,0,0,0,0,18,18,18,0,16,160,160,0,0,7610,0
+1,reference,quiet,48,48,47,1,1,0,0,0,0,1,1,1,1,1,0,1,1,1,0,47,7,7,0,0,4738,47
 1,revision_pair,old,32,32,32,0,32,24,24,2,6,0,0,0,0,0,0,32,32,32,0,24,302,302,0,0,11460,0
 1,revision_pair,new,32,32,28,0,26,19,19,5,2,0,0,0,0,0,0,26,26,26,0,19,244,244,0,0,9867,0
 1,revision_pair,quiet,48,48,44,4,2,0,0,0,0,2,2,2,2,2,0,2,2,2,0,44,15,15,0,0,5017,44

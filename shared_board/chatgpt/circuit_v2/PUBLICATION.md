@@ -607,6 +607,24 @@ Two complete small WISHBONE courses, six circuit panels of simulated visits in B
 
 This cutoff includes all twelve WISHBONE fits, the first 52M FORESHADOW training comparison, the first CANDLEWICK prefix traces, the repaired LAMPDESK port with two package receipts and the CROSSGRAIN registration and measurement code. The desk and grouping comparisons are in progress. The second FORESHADOW GPU fit is still under its reservation. No weights, raw stories or desktop images are part of the public record. The 25 latest study checks plus the earlier receipt check ran successfully. The LAMPDESK check at this cutoff covers packages only, with zero finished panels. The supplement adds 30,606 entries to the earlier 145,288, totalling 175,894 measurement paths. From the private archive the refresh is `python -I -B supplement.py --build thought25 visits25 intention25 --private`. Continue from the per-study instructions for training and evaluation.
 
+## Snapshot 99 • 24 December 2026 UTC
+
+**145,288 + 44,695 = 189,983** distinct indexed source paths. Added 631 in four increments of 185, 355, 75 and 16. This is an inventory, not a count of independent experiments. Rebuild from the previous private sources, the new completed receipts at cutoff and the per-study instructions. In particular the [word readers](FLYTALE.md) need the [earlier store/pair fits](FLYVAULT.md). The exact group refresh order was
+
+```
+python -I -B supplement.py --build shape25 paths25 rotation25 response25 onset25 branch25 lastlight25 events25 admit25 openings25 full25 storyaudit25
+python -I -B supplement.py --build port25 writing25 reason25 memory25 judgement25
+python -I -B supplement.py --build rotation25 branch25 lastlight25 events25 first25 weak25 clause25 openings25 full25 port25
+python -I -B supplement.py --build lastlight25 events25 first25 weak25 clause25 --private
+python -I -B supplement.py
+```
+
+At cutoff, completed replays include 36 FLYFOLD comparisons, three FLYROT suites, 54 FLYSETTLE and 18 FLYSETTLER fits, all 36 FLYBEAT checks, six FLYONSET, 36 FLYVAULT, six FLYSHUTTER, six FLYTALE reader fits and six FLYTALE evaluation suites. FLYFIRST contains both seed-one cells. FLYVAULTR includes only the three conditions of the first electrical seed. FLYTALER includes three first-seed fits and no behavioural result. No measured wiring test.
+
+[SHIPMATE](SHIPMATE.md) has two opening readers on one seed, [SHIPYARD](SHIPYARD.md) two sets of complete visit attempts out of the intended comparison and [DEEDBOOK](DEEDBOOK.md) eight sets of audited histories. The second visiting reader's opening parity test remains separate. [TYPEWEIGHT](TYPEWEIGHT.md) contains 12 verified training fits, three baseline exams and one additional focused comparison. Includes updated partial response, memory, stop, clock and writing tables. [WORKVOICE](WORKVOICE.md) and [WORKVOTE](WORKVOTE.md) include setups only here. Later arrivals including the first WORKVOICE diagnostic belong in the following update. All earlier privacy exclusions stand. Local CPU and simulator, zero new charges.
+
+The 155 public study checks through FLYTALER passed, plus SEAFOLD receipt checks, both visit rebuilds, ONCUE overlap, the SABLE comparisons and the cold-copy check. Pending scores do not enter those checks. No release or change to the owner environment.
+
 ## Snapshot 98 • 24 December 2026 UTC
 
 **145,288 + 44,064 = 189,352** distinct source paths. Added 44 verified records. Use the snapshot 97 build and `python -I -B supplement.py --build branch25 lastlight25 openings25 full25 storyaudit25 --private`, then `python -I -B supplement.py`. Public checks passed for the 151 studies through [DEEDBOOK](DEEDBOOK.md), the SEAFOLD receipts, visit rebuilds, overlap, comparison and cold-copy checks. The extra files in this archive are study setup and reader code for [FLYTALE](FLYTALE.md). Its trained scores and later repeats of other work are outside this cutoff.

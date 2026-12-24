@@ -5,6 +5,8 @@ slots,ordinary,none
 slots,separate,never
 slots,shift,never
 slots,together,never
+tied,fixed,none
+tied,match,none
 tied,ordinary,none
 tied,separate,none
 tied,shift,none

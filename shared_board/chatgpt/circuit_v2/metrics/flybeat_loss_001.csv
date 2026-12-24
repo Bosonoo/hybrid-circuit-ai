@@ -37,6 +37,8 @@ seed,arm,route,panel,total,wrong,good,last,earlier,shorter,never,dominant
 2,slots,shift,held,18,18,0,0,0,0,18,never
 2,tied,match,all,90,90,0,0,0,0,90,never
 2,tied,match,held,18,18,0,0,0,0,18,never
+2,tied,fixed,all,90,90,0,0,0,0,90,never
+2,tied,fixed,held,18,18,0,0,0,0,18,never
 2,tied,ordinary,all,90,90,0,0,0,0,90,never
 2,tied,ordinary,held,18,18,0,0,0,0,18,never
 2,tied,together,all,90,90,0,0,0,0,90,never
@@ -57,6 +59,10 @@ seed,arm,route,panel,total,wrong,good,last,earlier,shorter,never,dominant
 3,slots,separate,held,18,18,0,0,0,0,18,never
 3,slots,shift,all,90,90,0,0,0,0,90,never
 3,slots,shift,held,18,18,0,0,0,0,18,never
+3,tied,match,all,90,30,60,0,0,30,0,shorter
+3,tied,match,held,18,6,12,0,0,6,0,shorter
+3,tied,fixed,all,90,0,90,0,0,0,0,none
+3,tied,fixed,held,18,0,18,0,0,0,0,none
 3,tied,ordinary,all,90,0,90,0,0,0,0,none
 3,tied,ordinary,held,18,0,18,0,0,0,0,none
 3,tied,together,all,90,0,90,0,0,0,0,none

@@ -17,3 +17,7 @@ Run `"$CPU" -I -B propername_scores.py` after the component replays, then `pytho
 In the first 25 completed BOOKROOM through PAGEKEEP panels (12, 4, 5 and 4 respectively) there are 100 attempts, with repeated histories. The old mark counted 66. Eighty-four attempts met the minimum story form and delivery together. Of the 66 name passes, 64 followed usable stories and 63 also reused the apparent name in the story. Eighteen attempts had a successful requested story event, 12 paired it with a correct name and 11 completed the full visit. The two excess name passes occurred in the two PLOTROOM further panels.
 
 The separate first PAGETURN scan repeat panel adds one greeting repeat and one more excess name pass, scoring four isolated, three after a usable story, two paired with correct events and two complete. The verifier checks case numbers, receipt, story and answer hashes, all four-turn outcomes and parent scores in the component tables. These totals describe this cutoff only.
+
+## Snapshot 89 recount
+
+In 132 overlapping opportunities across 33 source panels, 94 apparent name successes included 91 following an actual qualifying story. Only 17 appeared alongside a successful requested event and 16 belonged to a whole visit. This denominator pools controls, repeated cases and competing versions to diagnose scoring. It is unsuitable as a success rate for an individual companion.

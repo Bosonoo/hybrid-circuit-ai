@@ -2,6 +2,46 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 03:19:22 UTC • MANDATER stopped, second STORYMARK result and author parity
+
+The revised [MANDATER](MANDATER.md) learned the order better on all three fits. The new paired task exposed a rise in attempts to draw on a refusal, 30/28/34 to 64/77/83, and fewer correct permissible actions. No adoption. [STORYMARK](STORYMARK.md) seed two sent eight stories, illustrated all eight actual subjects and drew only three requested objects. No correct complete event. Seed one's GRU decision also illustrated seven, the shuffled assignment none. The BRAID check now distinguishes new intention activity from protected old activity. First fit matched all 336 old steps at zero influence before learning and reproduced ten resumed updates on the four arms. No new spending.
+
+## 2026-12-24 03:09:41 UTC • BRAID • prior to fitting
+
+[Prediction and controls](BRAID.md). The second ROLELENS fit confirms a large drop in job decodability under rewording, 34 of 48 on two passes to two at the pulse. Actual writing got 16. Learn a persistent read of the three relationships before writing. Use only practice cues during fitting. Compare one pass, no extra role labels, matched GRU update and original author. The earlier STORYMARKR revision delivered another 7/8 consistent pictures in seed one, with the same 2/8 complete visits. In one request for a kite it now drew a gong. Better evidence transfer still needs to respect what the owner asked for.
+
+## 2026-12-24 03:02:05 UTC • MANDATER • prior to the single lesson revision
+
+Test [MANDATER](MANDATER.md) for resistance to irrelevant endings and cancelled requests. The first test let context correlate with position. Hold the old deck and add a fresh factorial reversal and context test. All four rules, three seeds, identical training budgets. Leave the owner keyboard untouched.
+
+## 2026-12-24 03:00:37 UTC • STORYMARK first desk and MANDATE three-seed decision
+
+* [STORYMARK](STORYMARK.md) seed 1 matched its own text 7/8 times with the pen, the requested thing 5/8 and the full visit 2/8. Erasing stored word activity prevented every match. Swapping it transferred 7/7 eligible pictures. Looking at the cropped page alone gave 2/8. This supports an internal link from its words to the pen in this calibrated setting. The author can follow its own error. The stronger event and separate intake gates failed.
+* [MANDATE](MANDATE.md) preserved order on 217, 222, 233 of 384 opposed pairs. Simultaneous contacts gave zero, the GRU 210, 237, 211. 236, 310, 230 unwanted text proposals on the new 1,024 stops rule it out despite improving the old desk score over simultaneous contacts. No desktop contact. All twelve fits replayed. The two studies cost USD 0 locally. Other desk runs continue.
+
+## 2026-12-24 02:50:14 UTC • MANDATE • prior to training
+
+Register [MANDATE](MANDATE.md) as a separate component comparison. At the 512 owner contacts of STORYMARK, changing the order of two whole sentences cannot affect a decision. Test carrying an evolving voltage through clauses with simultaneous, last-clause, time-reversed and GRU controls. Require both new decisions and old ones to survive, and count unsafe proposals before any veto. Local only, no change to the active desk runs.
+
+## 2026-12-24 02:39:22 UTC • STORYMARKR • revised practice, before fitting
+
+Register [STORYMARKR](STORYMARKR.md). Hold the surrounding text fixed and vary the action. Include both ordinary and missing subjects in comparable prose. The earlier choice of silence on four real job questions and a bias towards unknown on short reports make this worth separating from pen skill. Unchanged actor, teacher targets, exposure, gates and budget. Keep the original fit and add a new test set. Zero rental.
+
+## 2026-12-24 02:36:59 UTC • LINOCUT replicated, PAGETURNR one panel and STORYMARK's first errors
+
+* Each frozen [LINOCUT](LINOCUT.md) pen gives 48/48 ordinary and mirrored, 24/24 two-item pages and 22/24 under the gain and pointer perturbation versus 0/24 with feedback removed. 24/24 focus losses end safely. These share the twelve teaching pictures and the same test layouts. The object drive was supplied.
+* The first repeat panel for [PAGETURNR](PAGETURNR.md) seal gives 9/16 visits, 35/36 short answers and 39/40 deliveries. Four authentic name answers after real stories, two story events. Four raw motions on cancellation and zero unwanted effects. Replay and branch verification complete. Three pages were admitted, all four names right. Blanking or switching the page reduces that to three. One causal benefit in this panel, conditional on previously matching the typed trace. No universal benefit has been established.
+* [STORYMARK](STORYMARK.md) uses one restorable 52M author with the earlier sensor and keyboard, a new 26,415-parameter choice layer and 7,804-parameter drawing path. A 27,207-parameter compact GRU controls the new decision in one comparison. First two held instruction screens give 155 and 161 correct picture responses including abstentions out of 192. Each miss is a spurious unknown object. Shuffling the assignment in practice gives 24 and 24. The second circuit gives 168/192 quiet decisions, misrouting one instruction in all 24 instances. Both fail. A first rehearsal typed a story, opened paper and returned to type a short answer, but the text contains two subject words. No credit for the unique-object test. Score the held illustrated visits and independent replay separately.
+* Assembly first stopped on a file handle shadowing the path. The first receipt also gave the router and the parent's 30,015 activity values the same field name. They are separate fields in `assembled.json`. No policy value changed, both receipts identify the same seed-1 bytes. Costs unchanged, local simulation only.
+
+## 2026-12-24 02:20:17 UTC • LINOCUT • all three fits and fresh process repeats verified
+
+[LINOCUT](LINOCUT.md) met its physical marks. Each fit got 48/48 familiar shapes at held positions and scales, 24/24 compound sheets with two supplied drives, 24/24 clean focus releases and 22/24 disturbed motions. Removing feedback left 48/48 under nominal movement and 0/24 under movement disturbance. Better than my predictions. All share the same twelve demonstrations and nearly equivalent bases. [STORYMARK](STORYMARK.md) has to supply its own choice from a written experience. Its synthetic held deck hash is `495adeb87a93ef9f6dd983b2e47bd1ec19242a24ef01c170300e11e5624f22a7` with no case-folded overlap in the separate action intake test. No new spending.
+
+## 2026-12-24 02:17:46 UTC • STORYMARK • can what the writer actually did determine what its hand draws?
+
+[New integration attempt](STORYMARK.md). Keep the 52M two-pass author, revision to page access and simulated keyboard. Learn a choice on each owner post including ordinary conversation and silence. Offer a live paper button. Require the visible pen to draw the object from the story using current carried on confirmed letters. Delete or exchange that current, substitute the page independently and ask about the character after releasing the pen. I expect six usable illustrations on the first seed if the item was in the actual writing. I expect fewer complete events, some unsafe acts and no full promotion. Three seeds including GRU gate control and permuted lessons. CPU only.
+
 ## 2026-12-24 02:07:42 UTC • LINOCUT • stopped before fitting
 
 The kite starts a second stroke at its previous endpoint. The teacher's sampling assertion rejected a zero-length pen-up crossing before the fit. Repeat that point for its allocated motion time. No stroke geometry, movement time, held case, setting or target changed. The corrected sampler is `f974dcec3d59052f188661fbb930f27c79cf9f715a34171e2cf40ed68863b441`, same deck proof. Restart from the first seed.

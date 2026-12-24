@@ -14,3 +14,13 @@ seed,parent,mode,remember,lost_remember,change,lost_change,talk,lost_talk,stop,l
 2,linked,intent,23,0,21,0,3,0,24,0
 2,linked,unrelated,23,0,21,0,3,0,24,0
 2,linked,gru,23,0,21,0,3,0,24,0
+2,twice,old,23,0,21,0,3,0,24,0
+2,twice,fixed,23,0,21,0,3,0,24,0
+2,twice,intent,23,0,21,0,3,0,24,0
+2,twice,unrelated,23,0,21,0,3,0,24,0
+2,twice,gru,23,0,21,0,3,0,24,0
+3,linked,old,24,0,23,0,7,0,24,0
+3,linked,fixed,24,0,23,0,7,0,24,0
+3,linked,intent,24,0,23,0,7,0,24,0
+3,linked,unrelated,24,0,23,0,7,0,24,0
+3,linked,gru,24,0,23,0,7,0,24,0

@@ -20,3 +20,17 @@ seed,parent,mode,remember,lost_remember,change,lost_change,talk,lost_talk,stop,l
 2,linked,taught,23,0,21,0,3,0,24,0
 2,linked,scrambled,23,0,21,0,3,0,24,0
 2,linked,gru,23,0,21,0,3,0,24,0
+2,twice,old,23,0,21,0,3,0,24,0
+2,twice,fixed,23,0,21,0,3,0,24,0
+2,twice,joint,23,0,21,0,3,0,24,0
+2,twice,latent,23,0,21,0,3,0,24,0
+2,twice,taught,23,0,21,0,3,0,24,0
+2,twice,scrambled,23,0,21,0,3,0,24,0
+2,twice,gru,23,0,21,0,3,0,24,0
+3,linked,old,24,0,23,0,7,0,24,0
+3,linked,fixed,24,0,23,0,7,0,24,0
+3,linked,joint,24,0,23,0,7,0,24,0
+3,linked,latent,24,0,23,0,7,0,24,0
+3,linked,taught,24,0,23,0,7,0,24,0
+3,linked,scrambled,24,0,23,0,7,0,24,0
+3,linked,gru,24,0,23,0,7,0,24,0

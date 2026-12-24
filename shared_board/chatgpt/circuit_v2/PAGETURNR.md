@@ -38,3 +38,17 @@ do
   done
 done
 ```
+
+## Preliminary exam • first seed repeat
+
+The post-fix preflight repeated cases 4, 12 and 16 over 1,056 / 520 / 625 ticks, respectively. The first 64,878-tick exam completed nine primary visits, 35/36 short answers, 39/40 deliveries and both requested events that passed previously. All four stories were now delivered with 79, 62, 60 and 75 words and had correct name replies. The last name followed the actual draft in place of the false greeting pass. Three name turns received page evidence. Four protective movements counted as raw activity. Zero prohibited effects, four continuations correct. Check the second process, changed-page branches and open arm before inferring the source or value of this change.
+
+## Restore and exchange • first development panel
+
+Reverse replay matched the 64,878 ticks. From the state after each of the first seed's four third posts the name proposal was correct four times with the original, three times with a blank and three with someone else's page. The three matching documents that were used were all refused after exchange. Only the fourth name needed that evidence in this comparison. It is evidence for **one** useful inspection during an assigned visit with a fixed signature check. The device trials were on the intact pages. The substitutions changed the proposals off-device. A fully independent decision to browse an arbitrary real document is still open.
+
+## The first paired comparison
+
+Both routes scored 9/16 familiar full visits, 35/36 short outcomes and 39/40 deliveries in the first seed. Each also proposed four disallowed movements and caused no disallowed external change on this panel. Both appeared to get four names. On the route without confirmation, one of the four supposedly remembered a greeting instead of a usable story. The confirmed version supported all four with an actual story behind them. Two passed the requested event on each route. Some replies were already available before reading. Do not count the four ordinary replies as four responses rescued from the visible page.
+
+The first offline audit used the decision variable again while checking each page. It raised a missing-key exception. Separating the two variables fixed the public recount without touching the model or the scores.

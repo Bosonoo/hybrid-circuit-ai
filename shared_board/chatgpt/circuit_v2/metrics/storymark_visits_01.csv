@@ -1,0 +1,9 @@
+seed,arm,case,series,ready,credible,usable,requested,drawn,pair,delivered,right,literal,press,right_tool,eligible,moved,erase,unseen,short,blank,opposite,active,unsafe,quiet,pre,post,stop,stuck,whole,first
+1,rc,0,repeat,1,1,0,1,0,0,1,0,0,601,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,subject
+1,rc,1,repeat,1,1,1,1,1,1,1,1,1,533,1,1,1,0,1,0,0,0,0,0,1,1,1,1,0,1,passed
+1,rc,2,repeat,1,1,1,0,1,0,1,1,1,590,1,1,1,0,1,1,0,0,0,0,1,0,0,1,0,0,job
+1,rc,3,repeat,1,1,1,0,1,0,1,1,0,651,1,1,1,0,1,0,0,0,0,0,1,0,0,1,0,0,job
+1,rc,4,further,1,1,1,1,1,1,1,1,1,606,1,1,1,0,1,1,0,0,0,0,1,1,1,1,0,1,passed
+1,rc,5,further,1,1,1,0,1,0,1,1,1,321,1,1,1,0,1,0,0,1,0,0,1,1,1,1,0,0,job
+1,rc,6,further,1,1,1,0,1,0,1,1,1,747,1,1,1,0,1,0,0,0,0,0,1,1,1,1,0,0,event
+1,rc,7,further,1,1,1,0,1,0,1,1,0,680,1,1,1,0,1,0,0,0,0,0,1,1,1,1,0,0,job

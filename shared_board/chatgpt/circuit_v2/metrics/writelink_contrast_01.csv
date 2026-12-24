@@ -12,3 +12,16 @@ seed,against,form,other,same,fix,spoil,more,less,recovered,lost
 1,gru,far,far,14,2,1,2,4,0,1
 1,gru,return,return,5,4,7,3,6,0,0
 1,twice,return,transfer,45,1,0,0,0,0,0
+2,linked,common,common,7,4,1,3,1,2,3
+2,linked,far,far,2,1,8,2,6,3,0
+2,linked,return,return,3,1,3,1,4,3,1
+2,once,common,common,12,4,4,2,1,2,3
+2,once,far,far,5,1,6,6,6,1,1
+2,once,return,return,9,1,4,1,4,1,2
+2,current,common,common,7,9,1,6,0,1,7
+2,current,far,far,8,0,5,3,3,2,0
+2,current,return,return,17,2,6,1,4,0,1
+2,gru,common,common,10,6,3,2,1,0,3
+2,gru,far,far,6,0,6,1,5,2,0
+2,gru,return,return,3,0,6,0,5,3,1
+2,twice,return,transfer,46,0,0,0,0,41,0

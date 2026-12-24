@@ -68,9 +68,9 @@ def check():
             z=take("branches")
             validate(z)
             for j,v in enumerate(z[::5]):
-                x=turns[4*j+3]
-                assert x["page_stamp"]==v["page"]and x["eye_accept"]==v["admitted"]
-                if v["issued"]:assert x["right"]==v["correct"]
+                answer=turns[4*j+3]
+                assert answer["page_stamp"]==v["page"]and answer["eye_accept"]==v["admitted"]
+                if v["issued"]:assert answer["right"]==v["correct"]
         q=turns[:64]
         assert sum(v["passed"]for v in visits[:16])==x["good"]
         assert sum(r["right"]*r["delivery"]for r in q if r["request"]and r["slot"]!="story")==x["short"]

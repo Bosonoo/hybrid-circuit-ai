@@ -14,3 +14,13 @@ seed,parent,mode,whole,gain_control,common,reserved,delay,pre,cut,returned,lost,
 2,linked,intent,35,35,44,43,44,0,48,0,0,5,0,0
 2,linked,unrelated,0,0,40,43,39,0,48,0,0,0,0,0
 2,linked,gru,30,30,40,43,39,0,48,0,0,0,0,0
+2,twice,old,0,0,39,46,41,0,0,41,0,0,0,0
+2,twice,fixed,0,0,47,46,47,48,48,0,0,6,0,0
+2,twice,intent,35,35,43,46,45,0,48,0,0,4,0,0
+2,twice,unrelated,0,0,39,46,41,0,48,0,0,0,0,0
+2,twice,gru,30,30,39,46,41,0,48,0,0,0,0,0
+3,linked,old,0,0,6,11,2,0,0,2,0,0,0,0
+3,linked,fixed,0,0,30,29,30,48,48,0,0,28,0,0
+3,linked,intent,30,30,15,12,13,0,48,0,0,11,0,0
+3,linked,unrelated,0,0,30,27,30,0,48,0,0,28,0,0
+3,linked,gru,43,43,27,26,30,0,48,0,0,28,0,0

@@ -47,6 +47,10 @@ seed,arm,j,same,same_name,job,role,used,action,event,strict,post,final
 2,ordered,1,0,0,0,0,0,0,0,0,0,0
 2,ordered,2,0,0,1,0,1,0,0,0,0,0
 2,ordered,3,0,0,0,0,0,0,0,0,0,0
+2,gru,0,0,0,1,0,0,0,0,0,1,0
+2,gru,1,0,0,0,0,0,0,0,0,0,0
+2,gru,2,0,0,1,0,1,0,0,0,0,0
+2,gru,3,0,0,0,0,0,0,0,0,0,0
 2,returning,0,0,0,1,0,0,0,0,0,1,0
 2,returning,1,0,0,1,0,0,0,0,0,1,0
 2,returning,2,0,0,1,0,1,0,0,0,0,0
@@ -63,3 +67,7 @@ seed,arm,j,same,same_name,job,role,used,action,event,strict,post,final
 3,pair,1,0,0,1,0,1,1,0,0,0,0
 3,pair,2,0,1,1,0,1,1,0,0,1,0
 3,pair,3,0,1,1,0,0,0,0,0,1,0
+3,returning,0,0,1,1,0,0,0,0,0,1,0
+3,returning,1,0,1,1,0,1,1,0,0,1,0
+3,returning,2,0,1,1,0,1,1,0,0,1,0
+3,returning,3,0,0,1,0,0,0,0,0,1,0

@@ -2,6 +2,84 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 18:34:50 UTC • RAILPASS • registered transfer from one step to many
+
+Can a short lesson on two consecutive actions preserve the learned table while improving use of it? [RAILPASS](RAILPASS.md) clones the frozen long circuit and GRU weights, with matched independent, answer-return and silent-list practice. Both legs are drawn exclusively from earlier practice facts. Fresh longer routes, no external answer. Prediction is a gain on the first electrical start with self feedback, greater difficulty without it. Use 512 updates only and score 32 steps. CPU only.
+
+## 2026-12-24 18:33:36 UTC • GROVER, WORLDSCHOOL and ROOTPRESS • checks before the next training block
+
+The third small circuit finished with 110/114 reserved after 114/115 on the monitor, mastery at 75 and sustained transfer first at 11,375. Eight subsequent sampled practice dips from mastery, worst 32/300. Other two 114 each. All three GRUs 114. The shuffled and unregularised arms are still running. NIGHTBUS finds a limitation on continued use of the circuit's own answer. At 8 steps the first two circuit fits finished 330 and 2,560 of 2,622 routes. All these counts repeated. See the next measurement export for additional scores.
+
+At fixed 1,000 updates the first 52M [WORLDSCHOOL](WORLDSCHOOL.md) Repeat, Many and Varied fits completed 8, 10 and 32 of 288 opposing non-story pairs. Ordinary visits 15, 13, 12/192 versus 25 before. Zero complete interrupted story events in 48 each. All three replays and the masked reading of 50 cases are in hand for the next cut. Seed 2 started. The separate [ROOTPRESS](ROOTPRESS.md) diagnostic found 0/36 strong opposing gradients and smaller later steps. Proceed with the single rate change in [BLUELIFT](BLUELIFT.md). [TRAMLINE](TRAMLINE.md) passed the CPU cache, gradient, prefix and scoring checks.
+
+## 2026-12-24 18:28:34 UTC • NIGHTBUS • registered fixed-weight use of a learned rule across many commands
+
+Can [GROVER](GROVER.md) answer correctly over 2 to 16 consecutive trips? Change the number of commands and the availability of its own answer. Two of three circuit starts and all three GRU starts have a checked 114/114 at one leg. Register [NIGHTBUS](NIGHTBUS.md) before scoring longer trips. All original fits and negative controls, no new weights. Keep externally reset runs as diagnostic controls. Expect failure on at least one continuous requirement.
+
+## 2026-12-24 18:14:54 UTC • GROVER • second completed circuit and comparator
+
+Two of three starts checked. The second circuit reached 300 practice answers and 115 monitored at the end, 114/114 reserved, mastery 75, first qualifying arrival 12,650, 12 later sampled practice dips from mastery onwards. The second GRU reached the same final counts with mastery 75 and arrival 27,000. First circuit and GRU also 114/114. Confirmatory decision still open. First CROSSSEAT recombination with layer one from the place donor reached 99.41% across the 114 targets, 112/114 at least nine tenths across donors and 105/114 on every donor. Random 12.91%, calibrated 99.91%. Artificially assembled states for diagnosis, no change to the actual writer.
+
+## 2026-12-24 18:08:06 UTC • TRAMLINE • registered an actual 52M test of delayed learning
+
+[TRAMLINE](TRAMLINE.md) gives the existing writer the same hidden table through its language port and asks for unassisted text. Train just the last electrical layer of disposable copies, verify the cached computation, keep no-decay and shuffled controls, test wording and ordinary skills. Expect memorisation. I doubt reliable generalisation and retention. No new sources, rental or device access. Separate these results from the smaller end-to-end fits and the continuing broad education trial.
+
+## 2026-12-24 18:04:22 UTC • GROVE • all 15 short fits finished, no delayed success
+
+[All five arms](GROVE.md) and every seed reached 300/300 practice, none reached even 50% final transfer. Decayed electrical 25/11/6, plain electrical 2/3/1, decayed GRU 1/0/3, plain GRU 2/3/2, electrical shuffled 9/6/5, each out of 114. Predicted an advantage on the 50% measure, wrong. Keep the longer study on a new deck separate. In that study both first fits passed the delayed test but each lost practice answers temporarily.
+
+## 2026-12-24 17:59:30 UTC • CROSSSEAT • can two earlier states yield a genuinely different answer?
+
+The first [GROVER](GROVER.md) circuit and GRU reached 114/114 on reserved cases. [RINGREAD](RINGREAD.md) suggests distinct roles for the two paths through layer 2 in the first circuit. [CROSSSEAT](CROSSSEAT.md) now tests **every** eligible pair of practice prefixes, with one carrying the required start, the other the command. Predict success for the first circuit. Require it across all three to call it reproducible. Keep the calibrated and random partitions as controls. No new fitting or rental.
+
+## 2026-12-24 17:51:25 UTC • BLUELIFT • one conditional revision frozen before the diagnostic
+
+[BLUELIFT](BLUELIFT.md) will fork from the exact start of the three disappointing instruction blocks. Use the original peak rate unless the preregistered rehearsal conflict test selects a change in rehearsal weight instead. One change only across eligible seeds. Keep original stops and compare matched answers and old skills, including at the old stop. I doubt a reliable all-skill improvement. Local compute only.
+
+## 2026-12-24 17:45:32 UTC • RINGREAD • registered a check of what the successful-looking fit uses
+
+The first GROVER electrical trajectory is promising on 115 monitored cases, with early perfect practice, occasional losses of practice answers and a delayed transfer rise. No final or multi-seed decision yet. [RINGREAD](RINGREAD.md) tests the actual effect of swapping the evolving voltages and the one-tick input traces separately. Retrospective, local only. Expect at least one large effect and some shared structure even among the wrong-answer scores.
+
+## 2026-12-24 17:38:41 UTC • BLUELEAF • first instruction plateau, ROOTPRESS registered
+
+The first writer reached 19,000 updates and 64,292 of 96,803 practice records, with 9,672 windows left. Three improvements below 0.2% triggered the prescribed stop. Guided loss 3.37221 at entry, 2.83150 at 16k, 2.82744, 2.82289 and 2.81935. READMETER replay shows opening and deeper positions both improved over the three blocks. Actual generated short final replies all correct on 29→18→9 of 192 at 0/1k/19k. Complete ordinary visits 25→12→7, exact requested silences 0→65→66 of 84. No adoption. Before choosing the single revision, [ROOTPRESS](ROOTPRESS.md) will check the gradient directions, parameter movement and any role of rehearsal. Expect small direct opposition. Disposable local states only.
+
+## 2026-12-24 17:33:09 UTC • GROVER • registered a new 32,000-step fixed course
+
+[GROVER](GROVER.md) follows a late, partial improvement on the first GROVE circuit. The second fit barely moved. Keep the original 8,000-step study intact. One fresh deck, three starting points, same thresholds and controls. Predict at least one ≥50% electrical transfer with decay, doubt a reliable delayed pass. Local CPU only.
+
+## 2026-12-24 17:26:20 UTC • BLUELEAF • seed 1 instruction stopped by the original progress rule. STITCHCLOCK registered
+
+19,000 updates on 19,001 windows. 64,292 of 96,803 practice requests completed. Loss still fell 2.831497 → 2.827444 → 2.822892 → 2.819349, but the last three changes were under 0.2% apiece. This is a stopped first stage. The file was scanned fully, the eligible practice stream partially traversed. Inspect [READMETER](READMETER.md), ordinary replies, story tests and TINBOX at this point before choosing a revision. [STITCHCLOCK](STITCHCLOCK.md) will independently replay changing-history electrical fits to locate when extrapolation emerged. No new costs.
+
+## 2026-12-24 17:20:06 UTC • GROVE registered • separate late generalisation from a change in teaching
+
+Use the actual writer's electrical layers on a fixed 300-cell practice table. 8,000 updates per fit, independent comparison against no decay, a similar-size GRU and shuffled practice. Check sustained practice mastery before a delayed rise and verify on a final withheld panel. No timing or accuracy credit from the earlier changing course. See [frozen test](GROVE.md).
+
+## 2026-12-24 17:03:55 UTC • FLYSTITCH • shorter gradient control. WAYBILL registered for the 52M language writer
+
+On the same linked course, keeping the voltages and cutting the training gradient every three changes gave 0 / 0 / 0 complete groups at 48. Corresponding full gradients gave 126 / 125 / 87. The minimum gains over the two longer tests were 126 / 125 / 71. This passes the separate gradient comparison on the small measured design. [WAYBILL](WAYBILL.md) asks whether these ideas transfer to reading natural text and continuing a story. No increase in scale or change to the running education study.
+
+## 2026-12-24 16:59:14 UTC • BLUELEAF • resumed from the last complete block after an I/O interruption
+
+Seed 1 instruction process stopped after printing window 12,300 with 12,299 updates. The system reported a read error at the same time, then briefly could not see the source folder. No Python traceback. Last full receipt is window 12,001 at 12,000 updates, 40,657 histories, guided loss 2.858467, zero misses on the stop rule. Re-run the unfinished work from there. Training stays local. Copied only the preprocessed arrays, manifests and layouts to stable private storage and verified both against the original digests, including all six lesson orders. Original source files untouched. No extra lesson, no change to the code path, no credit for interrupted work. [Recovery](BLUELEAF_TEACH.md).
+
+## 2026-12-24 16:55:22 UTC • FLYSTITCH • first paired results on measured contacts
+
+Grouping unchanged exchange cues into histories of twelve raised complete 48-event tests from 6 / 8 / 0 to 126 / 125 / 87 of 128, with no losses of previously complete groups. Six exact independent replays. Third fit below 96, so this design misses. At 96 changes, 128 / 119 / 22. Same aligned inputs, 49 states and 346 coefficients, changed opening count and credit duration. Comparison against shortened gradient and controls in progress. [Details](FLYSTITCH.md).
+
+## 2026-12-24 16:45:49 UTC • TINBOX registered • a story as one request in a conversation
+
+[Protocol](TINBOX.md). 24 free openings from the same 52M writers. Save state after an interruption, then compare discussing a change and actually making it. Require the writer's own name, the right place in a paragraph and a later answer about the original place. Test each of the four worlds together on 12 situations. No exact match to the 75 prompts in either approved practice split. I expect more short locations correct than complete paragraphs, unlikely to reach 6/12 complete location sets and 3/12 all-task sets per seed. Fresh process replay, no account, display or cloud use.
+
+## 2026-12-24 16:40:19 UTC • FLYBALANCE result and FLYSTITCH registration. READMETER registered.
+
+All 42 replay receipts agree. At 24 events measured 64/65/18 of 128, strongly perturbed equal-strength-and-degree 12/1/8, smooth 38/71/19. At 48 measured 2/3/0 and smooth 2/12/0. The weaker constraint preserving receiver counts beat the measured case on seed three. None earned adoption. [FLYBALANCE](FLYBALANCE.md) retains the three separate failures for exact topology, edge weights and practical benefit.
+
+[FLYSTITCH](FLYSTITCH.md) keeps 96 exchange cues per update and compares 32 short vs eight continuous histories. Three seeds, 512 updates, GRU and short controls, no downloads. Need 96 groups and gains of 12 on both new long sets per seed before preferring the longer practice. I expect some help at 24, no adoption of the exact map at 96.
+
+[READMETER](READMETER.md) separates gains on openings, middle pieces and stopping in the existing 52M guided evaluation. The scorer-only layout check assigned all 60,925 and 175,296 held response targets. No change to the fit, data selection or decision tests. Compare identical restored states and paired exam receipts. Predict more first-piece improvement per target than for the body but more total saving on the body, and more risk of an early end. No deployment claims or cloud expense.
+
 ## 2026-12-24 16:20:48 UTC • QUICKCLASS qualification passed. BLUELEAF intake checked in full. Continuing instruction practice.
 
 All three writers restored at 100 and matched 900 consecutive reference updates. Median savings on short comparisons were 18.0%, 27.6% and 28.7% at unchanged exposure. Seed 1 has continued from the original boundary. At 2,000 updates it had reached 6,853 complete instruction histories and held loss 3.033647 versus 3.372211 at entry. One of 2,001 windows had no source label. It still advanced the streams. This is a guided prediction measure. No newer unaided result yet.

@@ -1,0 +1,4 @@
+arm,seed,mid,extra,advanced,dips,minimum,weakest,first_dip,peak,fastest,end_fast,transient,late_steady,sustained
+rc,1,68,47,1,12,121,27,700,991.91845703125,87,8375,0,0,0
+gru,1,1,114,1,1,285,77,28575,24.320993423461914,63,28675,0,1,0
+gru,2,2,113,1,1,71,71,26150,32.47215270996094,65,26250,0,1,0

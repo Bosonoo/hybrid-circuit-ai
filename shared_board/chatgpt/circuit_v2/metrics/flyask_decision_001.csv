@@ -11,6 +11,7 @@ seed,reader,arm,actual,early,blank,trace,activity,both,conflict,gain,spoiled,lea
 2,rc,current,0,288,288,0,288,288,0,0,0,-288,0
 2,rc,product,0,288,288,288,0,288,0,288,0,288,0
 2,rc,sum,0,144,144,144,0,144,0,144,0,144,0
+3,gru,current,288,288,288,288,288,288,0,0,0,0,0
 3,gru,product,0,288,288,288,0,288,0,288,0,288,0
 3,gru,sum,0,288,288,0,0,288,0,0,0,0,0
 3,rc,current,288,288,288,288,288,288,0,0,0,0,0

@@ -1,5 +1,5 @@
 {
- "combined_count": 191527,
+ "combined_count": 192299,
  "groups": {
   "admit25": {
    "inputs": 132,
@@ -15,7 +15,7 @@
    ]
   },
   "asking25": {
-   "inputs": 85,
+   "inputs": 90,
    "modules": [
     "flyask_scores"
    ]
@@ -26,6 +26,12 @@
     "mandate_scores",
     "mandater_scores",
     "braid_scores"
+   ]
+  },
+  "balance25": {
+   "inputs": 117,
+   "modules": [
+    "flybalance_scores"
    ]
   },
   "bind25": {
@@ -58,6 +64,12 @@
     "castlinkr_scores"
    ]
   },
+  "bluelift25": {
+   "inputs": 0,
+   "modules": [
+    "bluelift_scores"
+   ]
+  },
   "bookmark25": {
    "inputs": 225,
    "modules": [
@@ -65,7 +77,7 @@
    ]
   },
   "boundaries25": {
-   "inputs": 38,
+   "inputs": 57,
    "modules": [
     "fullstop_scores"
    ]
@@ -105,10 +117,22 @@
     "flytaler_scores"
    ]
   },
+  "clocked25": {
+   "inputs": 6,
+   "modules": [
+    "stitchclock_scores"
+   ]
+  },
   "course25": {
-   "inputs": 148,
+   "inputs": 164,
    "modules": [
     "firsttell_scores"
+   ]
+  },
+  "crossseat25": {
+   "inputs": 4,
+   "modules": [
+    "crossseat_scores"
    ]
   },
   "cycle25": {
@@ -291,7 +315,7 @@
    ]
   },
   "full25": {
-   "inputs": 374,
+   "inputs": 465,
    "modules": [
     "shipyard_scores"
    ]
@@ -302,8 +326,20 @@
     "flygap_scores"
    ]
   },
+  "grove25": {
+   "inputs": 105,
+   "modules": [
+    "grove_scores"
+   ]
+  },
+  "grover25": {
+   "inputs": 83,
+   "modules": [
+    "grover_scores"
+   ]
+  },
   "heard25": {
-   "inputs": 209,
+   "inputs": 309,
    "modules": [
     "answerecho_scores"
    ]
@@ -366,7 +402,7 @@
    ]
   },
   "keeping25": {
-   "inputs": 36,
+   "inputs": 44,
    "modules": [
     "flykeep_scores"
    ]
@@ -411,7 +447,7 @@
    ]
   },
   "lesson25": {
-   "inputs": 95,
+   "inputs": 131,
    "modules": [
     "education_scores",
     "education_prose"
@@ -433,6 +469,12 @@
     "clearkey_scores"
    ]
   },
+  "meter25": {
+   "inputs": 30,
+   "modules": [
+    "readmeter_scores"
+   ]
+  },
   "onset25": {
    "inputs": 24,
    "modules": [
@@ -440,7 +482,7 @@
    ]
   },
   "openings25": {
-   "inputs": 180,
+   "inputs": 218,
    "modules": [
     "shipmate_scores"
    ]
@@ -479,7 +521,7 @@
    ]
   },
   "port25": {
-   "inputs": 494,
+   "inputs": 546,
    "modules": [
     "homeport_scores",
     "tidalpost_scores",
@@ -530,9 +572,21 @@
    ]
   },
   "return25": {
-   "inputs": 112,
+   "inputs": 135,
    "modules": [
     "shiplog_scores"
+   ]
+  },
+  "ringread25": {
+   "inputs": 4,
+   "modules": [
+    "ringread_scores"
+   ]
+  },
+  "rootpress25": {
+   "inputs": 0,
+   "modules": [
+    "rootpress_scores"
    ]
   },
   "rotation25": {
@@ -556,13 +610,13 @@
    ]
   },
   "speed25": {
-   "inputs": 12,
+   "inputs": 48,
    "modules": [
     "quickclass_scores"
    ]
   },
   "spelling25a": {
-   "inputs": 101,
+   "inputs": 115,
    "modules": [
     "heroname_scores"
    ]
@@ -571,6 +625,12 @@
    "inputs": 108,
    "modules": [
     "workvote_scores"
+   ]
+  },
+  "stitch25": {
+   "inputs": 132,
+   "modules": [
+    "flystitch_scores"
    ]
   },
   "story25": {
@@ -599,13 +659,13 @@
    ]
   },
   "storyaudit25": {
-   "inputs": 291,
+   "inputs": 327,
    "modules": [
     "deedbook_scores"
    ]
   },
   "storytime25": {
-   "inputs": 31,
+   "inputs": 35,
    "modules": [
     "campfire_scores"
    ]
@@ -634,6 +694,12 @@
     "bookstand_scores"
    ]
   },
+  "tinbox25": {
+   "inputs": 36,
+   "modules": [
+    "tinbox_scores"
+   ]
+  },
   "view25": {
    "inputs": 288,
    "modules": [
@@ -655,6 +721,12 @@
     "undertone_scores"
    ]
   },
+  "waybill25": {
+   "inputs": 6,
+   "modules": [
+    "waybill_scores"
+   ]
+  },
   "weak25": {
    "inputs": 42,
    "modules": [
@@ -662,7 +734,7 @@
    ]
   },
   "whose25": {
-   "inputs": 30,
+   "inputs": 65,
    "modules": [
     "flywho_scores"
    ]
@@ -691,45 +763,45 @@
    ]
   }
  },
- "increment": 46239,
+ "increment": 47011,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7470,
-   "digest": "1b919fdf8f3c860304dfd7ebbe750ae4079a719e507253ba15a1d9f298002264",
+   "count": 7474,
+   "digest": "5f888b40e78816ecebc273d7ea3fc20a28a8ff5a0fad7d111ed0d6256010f9b7",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7515,
-   "digest": "aad8122c3384a3cf1f156c01cf3709e4e3de8155bd3584ed825250822d7b268a",
+   "count": 7531,
+   "digest": "ead52e830bfbbc55df0ff36bad34de42dcee30628f56a943ea71fe72fddb1763",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7434,
-   "digest": "c3cad1db9717ddd2760cbb62e6b0ac091392cce64ccf9221656a3370f92b140c",
+   "count": 7458,
+   "digest": "735287631af5e57b4f764a9a88911909404308f1e878284d1d72276bdb1c4097",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 7026,
-   "digest": "7a56d5c075e640417c83e0b428de693df25df552ffa6c149ac66fe9ee687a15f",
+   "count": 7071,
+   "digest": "4f741e3075eb75fc57550f45db67aa3ed585b6603d21a0606a17a1d1652884fb",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7195,
-   "digest": "cac55c1e7ef439c951c7b09d6318b1341e80346f998e017621cf0a2a9552d4a5",
+   "count": 7123,
+   "digest": "c1c31c6d6fb4a5af575962b3695754fcf2392bd308eaca78c0e8fd55c9a01d94",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 7415,
-   "digest": "1c1f12f7d0f0fd8e25c37fc06e7c6e1649e60946213c9e478adb6f5c7bd2181c",
+   "count": 7420,
+   "digest": "f27e40add6d10bf96cfade3755273c6ce1c89edd8e1edab52ad04d8392011eb5",
    "file": "supplement_inputs_06.json"
   },
   {
-   "count": 2184,
-   "digest": "e01ffd3ce434bb1bf2e00b8979de6732f0b3de2ddaa2895bb642c31aaa95827f",
+   "count": 2934,
+   "digest": "7d12882b0dc55862e3283bb3160aec627608c26cb3f8c9a228389996742d589f",
    "file": "supplement_inputs_07.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "09fe2dd9864e13c1a86b509869c2c3da17825680653002041a58d90ed74326f6"
+ "receipt": "99a5e272e4a578c94fdd0ca03704ab826109785088ef3881dd2b2740467cdba9"
 }

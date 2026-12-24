@@ -1,0 +1,4 @@
+arm,seed,mastery,arrival,lag,low,rise,practice,monitor,reserved,best,early,robust,delayed,sharp
+rc,1,75,8375,8300,1,100,300,115,114,115,2,1,1,1
+gru,1,100,27275,27175,1,8775,300,115,114,115,1,1,1,1
+gru,2,75,27000,26925,1,850,300,115,114,115,2,1,1,1

@@ -17,6 +17,15 @@ seed,arm,step,subject,attempts,blocked,both,complete,exact,final,final_pair,firs
 1,instruction_following,1000,revision,72,0,0,0,20,3,0,0,121,0,12,24,3,7,24
 1,instruction_following,1000,select,24,0,0,0,0,0,0,0,42,0,12,0,0,0,24
 1,instruction_following,1000,talk,72,0,0,0,32,1,0,15,149,0,12,0,1,0,24
+1,instruction_following,19000,all,384,0,0,7,137,9,0,67,874,7,96,84,8,18,192
+1,instruction_following,19000,copy,24,0,0,2,2,2,0,2,173,7,12,0,2,0,24
+1,instruction_following,19000,format,24,0,0,0,0,0,0,0,54,0,12,0,0,0,24
+1,instruction_following,19000,intent,72,0,0,1,49,1,0,24,71,0,12,60,1,12,24
+1,instruction_following,19000,place,72,0,0,1,30,3,0,19,196,0,12,0,2,0,24
+1,instruction_following,19000,reason,24,0,0,3,3,3,0,3,60,0,12,0,3,0,24
+1,instruction_following,19000,revision,72,0,0,0,18,0,0,0,114,0,12,24,0,6,24
+1,instruction_following,19000,select,24,0,0,0,0,0,0,0,48,0,12,0,0,0,24
+1,instruction_following,19000,talk,72,0,0,0,35,0,0,19,158,0,12,0,0,0,24
 2,parent,0,all,384,0,3,17,108,51,18,40,1239,2,96,84,21,84,192
 2,parent,0,copy,24,0,0,3,3,3,0,3,146,0,12,0,2,0,24
 2,parent,0,format,24,0,0,0,0,0,0,0,95,0,12,0,0,0,24

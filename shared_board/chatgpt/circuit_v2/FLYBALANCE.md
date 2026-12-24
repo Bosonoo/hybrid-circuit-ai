@@ -23,3 +23,28 @@ A topology signal here needs ≥12 extra measured groups over both balance and i
 All nine seeded perturbations passed on the first draw. Balance moved 69.41 / 72.48 / 80.21% of original mass away from the original outgoing support, and 69.61 / 79.59 / 70.13% on the reverse. Every total and degree was exact. Inputs moved 73.69 / 71.90 / 71.64% and 68.01 / 78.43 / 67.12%, changing outgoing strengths. Weights held every edge in place and moved 47.58 / 40.35 / 45.27% and 46.41 / 41.22 / 43.52% of contact mass. These controls meet the movement check. A changed connection does not imply a changed decision. Verified all 256 fresh endings against the practice and preceding study decks.
 
 From the V2 directory use `python -I -B flybalance_cell.py SOURCE` and `python -I -B flybalance_cases.py`, then `python -I -B flybalance_run.py fixture`. For the actual private replay use `python -I -B flybalance_run.py ROOT SOURCE fit 1 2 3` then `python -I -B flybalance_run.py ROOT SOURCE repeat 3 2 1`. Use the same private source folder as FLYMAP. Fitted comparators are hash-verified and retested against the original held predictions. No original training or study files are modified.
+
+## Result • 24 December 2026 UTC
+
+All 42 attempts have matching replays, including nine new fits. Each number counts one of the same 128 paired histories, requiring the whole set of 12 owner decisions to be correct. The short, long and double columns have 3, 24 and 48 events. Values are seeds 1 / 2 / 3.
+
+| Wiring | Short | Long | Double |
+|---|---|---|---|
+| Measured | 128 / 128 / 128 | 64 / 65 / 18 | 2 / 3 / 0 |
+| Consistent relabelling | 128 / 128 / 128 | 64 / 65 / 18 | 2 / 3 / 0 |
+| Weak equal-weight switches | 128 / 128 / 128 | 10 / 77 / 1 | 0 / 11 / 0 |
+| Address order changed | 114 / 128 / 128 | 0 / 0 / 5 | 0 / 0 / 0 |
+| Mismatched return | 128 / 128 / 128 | 4 / 4 / 7 | 0 / 0 / 0 |
+| Balance | 128 / 128 / 128 | 12 / 1 / 8 | 0 / 0 / 0 |
+| Weights | 128 / 128 / 128 | 2 / 13 / 21 | 0 / 0 / 0 |
+| Inputs | 128 / 128 / 128 | 1 / 28 / 45 | 0 / 0 / 1 |
+| Smooth neighbourhood | 128 / 128 / 128 | 38 / 71 / 19 | 2 / 12 / 0 |
+| Islands | 128 / 128 / 128 | 0 / 52 / 0 | 0 / 11 / 0 |
+| Hybrid | 128 / 128 / 128 | 0 / 10 / 11 | 0 / 0 / 0 |
+| Six slots | 128 / 128 / 128 | 7 / 48 / 0 | 0 / 8 / 0 |
+| Tied GRU | 128 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Plain 49-state GRU | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+**No preference passed.** The measured circuit led Balance by 52 / 64 / 10 groups at 24 changes. This is interesting evidence that a particular arrangement can help against one which has the same number and weight of links at each end. Yet smooth beat it on seeds two and three at 24, and the registered lead over Inputs reversed on seed three. My expectation of a consistent cost for that looser control was wrong. Changing only contact counts on fixed edges sometimes helped as well. The 48-change result is too close to zero to prefer any design. We measured an exact relabelling control, substantial perturbations and a failure to meet the engineering threshold, as predicted. See [all comparisons](metrics/flybalance_panels_001.csv) and [tests of the separate claims](metrics/flybalance_decision_001.csv).
+
+The learner received clean currents naming the people and the type of event. This task grants the hard part of reading a story. The connection tables give the counts between two sets of cells, without the shape of individual branches inside a neuron. [FLYSTITCH](FLYSTITCH.md) changes the length of practice with the same raw exchanges before making a further architectural decision.

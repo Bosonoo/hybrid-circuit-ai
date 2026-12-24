@@ -1,5 +1,6 @@
 seed,arm,step,against,exact_more,good_nll,more_pairs,more_events,more_visits,lowest_prior,more_unwanted,more_short_unwanted,pairwise_gate
 1,instruction_following,1000,parent,-11,1,1,0,0,0,-310,-65,0
+1,instruction_following,19000,parent,-20,1,30,0,0,-1,-318,-66,0
 1,repeat,1000,parent,0,0,8,0,0,0,-296,0,0
 2,instruction_following,1000,parent,14,1,2,0,0,1,-296,-84,0
 3,instruction_following,1000,parent,5,1,4,0,0,-1,-294,-76,0

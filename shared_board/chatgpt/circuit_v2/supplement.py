@@ -112,7 +112,19 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "lesson25":["education_scores","education_prose"],
         "speed25":["quickclass_scores"],
         "storytime25":["campfire_scores"],
-        "replytime25":["turntaking_scores"]}
+        "replytime25":["turntaking_scores"],
+        "balance25":["flybalance_scores"],
+        "stitch25":["flystitch_scores"],
+        "tinbox25":["tinbox_scores"],
+        "grove25":["grove_scores"],
+        "waybill25":["waybill_scores"],
+        "grover25":["grover_scores"],
+        "meter25":["readmeter_scores"],
+        "rootpress25":["rootpress_scores"],
+        "clocked25":["stitchclock_scores"],
+        "ringread25":["ringread_scores"],
+        "crossseat25":["crossseat_scores"],
+        "bluelift25":["bluelift_scores"]}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

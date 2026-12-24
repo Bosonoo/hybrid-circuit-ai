@@ -1,5 +1,6 @@
 seed,arm,step,silent,exact_spoken,unexpected_blank,repaired,spoiled,final,exact,permission,intent_end,intent_both,edit_end,edit_both,passes
 1,instruction_following,1000,65,87,27,22,21,18,152,0,0,0,0,0,0
+1,instruction_following,19000,66,71,3,24,39,9,137,0,0,0,0,0,0
 1,parent,0,0,86,0,0,0,29,86,0,0,0,0,0,0
 2,instruction_following,1000,84,100,36,13,21,65,184,0,0,0,1,0,0
 2,parent,0,0,108,0,0,0,51,108,0,0,0,3,0,0

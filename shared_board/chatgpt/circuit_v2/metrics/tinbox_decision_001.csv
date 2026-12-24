@@ -1,0 +1,6 @@
+seed,arm,step,locations,complete,gain,valid,sums,worst_recall,screen
+1,instruction_following,1000,0,0,0,7,6,1,0
+1,instruction_following,10000,0,0,0,5,12,-2,0
+1,instruction_following,19000,0,0,0,4,9,-2,0
+2,instruction_following,1000,0,0,0,3,2,-4,0
+3,instruction_following,1000,0,0,0,4,0,-10,0

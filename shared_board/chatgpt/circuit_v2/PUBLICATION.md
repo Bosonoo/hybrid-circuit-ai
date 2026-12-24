@@ -607,6 +607,20 @@ Two complete small WISHBONE courses, six circuit panels of simulated visits in B
 
 This cutoff includes all twelve WISHBONE fits, the first 52M FORESHADOW training comparison, the first CANDLEWICK prefix traces, the repaired LAMPDESK port with two package receipts and the CROSSGRAIN registration and measurement code. The desk and grouping comparisons are in progress. The second FORESHADOW GPU fit is still under its reservation. No weights, raw stories or desktop images are part of the public record. The 25 latest study checks plus the earlier receipt check ran successfully. The LAMPDESK check at this cutoff covers packages only, with zero finished panels. The supplement adds 30,606 entries to the earlier 145,288, totalling 175,894 measurement paths. From the private archive the refresh is `python -I -B supplement.py --build thought25 visits25 intention25 --private`. Continue from the per-study instructions for training and evaluation.
 
+## Snapshot 104 • 24 December 2026 UTC
+
+**145,288 + 47,011 = 192,299** distinct source records. This snapshot fixes the measurement cut for each study. Some associated notes describe newer results still awaiting their tables. The next cut will bring those records forward. Use the per-arm receipts and replay flags to identify completed results. No release decision or new rental.
+
+```
+python -I -B supplement.py --build balance25 full25 storyaudit25 return25 stitch25 clocked25 grove25 grover25 ringread25 crossseat25 waybill25 speed25 lesson25 tinbox25 meter25 storytime25 replytime25 rootpress25 bluelift25 --private
+```
+
+As elsewhere, a build over later private material can include additional sessions. The published checks run directly against the frozen public scores. All 222 study checks passed for the recorded studies, as did the separate SEAFOLD receipt check. An initial attempt to regrade GROVER failed when a CSV reader compared gradient peaks as strings. Rechecking decimal magnitudes fixed this. The network, fitting method, original records, choices and decision rules stayed fixed.
+
+* [FLYBALANCE](FLYBALANCE.md) and [FLYSTITCH](FLYSTITCH.md) include stronger controls and all 54 short, linked and truncated comparisons in the latter. Two simple layouts solved all longer groups when given six aligned identities and flags. [STITCHCLOCK](STITCHCLOCK.md) includes three retrospective replay pairs. The measured layout did not earn a recommendation. [WAYBILL](WAYBILL.md) is a separate text study. This cut contains its three prepared decks.
+* [GROVE](GROVE.md) contains all 15 short fits. [GROVER](GROVER.md) records five starts including three checked long fits at this cutoff. The two [RINGREAD](RINGREAD.md) and [CROSSSEAT](CROSSSEAT.md) fits are frozen seed-one interventions. Neither assembled states nor a fresh label at test can count as spontaneous skill. [NIGHTBUS](NIGHTBUS.md), [RAILPASS](RAILPASS.md) and [TRAMLINE](TRAMLINE.md) record the prospective follow-ups.
+* [WORLDSCHOOL](WORLDSCHOOL.md) and [BLUELEAF](BLUELEAF_TEACH.md) include ten generic evaluations, 24 instruction checkpoint records across three seeds and seven ordinary panels at this cut. The first instruction stop after 19,000 updates is partial. Coverage and prose, [READMETER](READMETER.md), [TINBOX](TINBOX.md), [CAMPFIRE](CAMPFIRE.md) and [TURNTAKING](TURNTAKING.md) give learning measures separately from unaided answers. SHIPYARD, DEEDBOOK and SHIPLOG include further arms. The first masked readings and the gradient, revised-rate, multiple-leg and writer transfer tests are outside the numeric cutoff. Private responses, models, data and the approved fly tables are excluded.
+
 ## Snapshot 103 • 24 December 2026 UTC
 
 **145,288 + 46,239 = 191,527** distinct sources. See the supplementary input index for their digests. For a private reconstruction of these groups against a later collection use the following from the V2 directory.

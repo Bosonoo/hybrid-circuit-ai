@@ -1,0 +1,4 @@
+seed,shift,magnitude,short,long,double,sham,margin,count_gap,simple_gap,short_gap,topology,value,engineering
+1,1,1,128,64,2,0,2,2,0,0,0,0,0
+2,1,1,128,65,3,0,3,3,-9,0,0,0,0
+3,1,1,128,18,0,0,-27,-3,-1,0,0,0,0

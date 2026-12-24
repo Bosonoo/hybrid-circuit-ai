@@ -51,3 +51,26 @@ python -I -B blueleaf_read.py ROOT 1 instruction_following 1000 repeat
 ```
 
 Repeat with seeds 2 and 3. The command ending in `block 1` resumes the most recent verified boundary and takes up to another thousand weight updates. The final integer caps the number of blocks. The continuous first ten replayed updates must be made in a different process from `pre`. Take the final step number from `done.json` for each source. Change the source argument to `chat` for the second file. The code requires a completed first source before starting chat. The first checkpoint in a new file retains the trained writer and optimizer. Empty windows have no gradient. The 50-update ramp uses optimizer steps, while the remainder of cosine decay is tied to position in the current file so the endpoint can be fixed before fitting.
+
+## Complete source and chat accounting • 24 December 2026 UTC
+
+Both files matched their release sizes and SHA-256. Their combined 20,250,303,823 raw bytes contain 887,411 source conversations. Chat has 637,663, including 355,782 without the required input. A total of 77,366 passed the first filter. Another 600 failed the existing output alphabet and two were identical. Of 76,764 remaining, 2,344 had development family hashes and 2,315 were withheld. The remaining 72,105 included 45 cases with a prompt matching the protected examiner list. Those were removed before stream assignment. No exact cross-file duplicate passed both filters. Exclusions are conservative, mechanical and potentially uneven across tasks. See `metrics/education_intake_001.csv`.
+
+| Measure | Instruction | Chat | Both |
+|---|---:|---:|---:|
+| Practice histories | 96,803 | 72,060 | 168,863 |
+| With multiple turns | 47,540 | 42,167 | 89,707 |
+| Positions carried through the model | 73,384,980 | 130,759,425 | 204,144,405 |
+| Positions supervised from the final reply | 37,062,116 | 66,455,913 | 103,518,029 |
+| Reserved development | 3,143 | 2,344 | 5,487 |
+| Sealed | 3,157 | 2,315 | 5,472 |
+
+These are **available** positions per complete course, with the simulator rehearsal counted separately. About 19.0% of the original conversations are assigned to practice. The independent audits reconstructed all source inputs, final-turn labels, visit boundaries and padding. Practice requires 28,673 / 28,668 / 28,673 windows for instruction and 51,083 / 51,093 / 51,088 for chat. An all-context window advances the stream without an Adam step. The count of windows is an upper bound on optimizer updates. See `metrics/education_progress_001.csv` for actual coverage.
+
+The short guided tests use 192 development families per file. Chat offers 1,073 such families. The selected conversations contain 175,296 supervised positions compared to 60,925 in the instruction panel. These are different distributions. Compare a writer with its own baseline on each. The [READMETER](READMETER.md) diagnostic separates first pieces, text deeper in the reference, and stopping.
+
+## Local recovery during the first course
+
+An input read fault coincided with an abrupt exit after printing window 12,300 on the first instruction fit. There was no Python exception identifying the cause. The protected course was present again after a brief loss of access. Use `python -I -B blueleaf_cache.py SOURCE HOME PARENT/blueleaf-checked-v3 instruction_following chat` with both private roots outside any checkout. The cache holds 11 files per split, 166,726,450 and 286,261,833 bytes. It contains only previously prepared binary tables, token streams, provenance records, selection and seating. No additional download or raw history is needed. Keep it private like the source. Both material and selection digests match `metrics/education_sources_001.csv`. All three lane plans per split reconstruct. In subsequent commands, use this cache as the course root.
+
+The recovery command is `python -I -B -u blueleaf_quick.py CACHE HOME 1 instruction_following 30`. The last complete history entry was 12,000 / window 12,001. At least 299 updates had to be redone. They receive no additional credit. The wrapper checks the old parameter, stream, optimiser and carry receipts at restart and continues the unchanged stop rule. This records a storage interruption separately from quality and time measurements. The earlier sources remain unmodified.

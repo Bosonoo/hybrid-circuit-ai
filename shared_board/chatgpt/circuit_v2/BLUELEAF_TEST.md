@@ -22,3 +22,26 @@ Original writer → instruction block, identical fresh-process replay. These are
 Final-turn gains −11, +14, +5 are all below +20. Correct spoken responses collectively fell 277→269 over 900 repeated turns even though the total including silence rose 277→494. Analysis of the paired ongoing request, withdrawal and changes appears in [TURNTAKING](TURNTAKING.md). A request for silence receives credit only on an immediate emitted stop. [Ordinary scores](metrics/education_ordinary_001.csv) and [paired turn changes](metrics/education_changes_001.csv).
 
 At these first checkpoints every seed also got zero of 48 complete warning events in the original interrupted setting. Invented character names recovered 4→1, 39→29, 3→8. Other complete reasoning pairs 0→1, 0→2, 0→4 of 288. The easier prediction of better average token loss held. No practical language improvement is established.
+
+## First instruction plateau • figures for seed 1
+
+Checked two opposite evaluation orders with identical proof on the writer that stopped at 19,000 updates. This is one of the three starts. Only the request and writing traces and the last inherited layer changed, 4,524,288 of 52,464,160 coefficients. It consumed 64,292 of 96,803 training conversations, 19,001 of 28,673 windows. This is a stopped trial. The remainder of this file and the next file are not part of this result.
+
+| Free responses | Parent | 1,000 | 19,000 |
+|---|---:|---:|---:|
+| Exact when a reply was needed /300 | 86 | 87 | 71 |
+| Correctly silent /84 | 0 | 65 | 66 |
+| Correct final turns /192 | 29 | 18 | 9 |
+| Complete visits /192 | 25 | 12 | 7 |
+| Both opposing visits entirely correct /96 | 5 | 2 | 0 |
+| New non-story opposing histories /288 | 0 | 1 | 30 |
+| Earlier interrupted story, own name /48 | 4 | 1 | 32 |
+| Earlier interrupted story, structure /48 | 19 | 32 | 44 |
+| Earlier interrupted story, all event facts and action /48 | 0 | 0 | 0 |
+| New long story, own name /48 | 3 | 2 | 31 |
+| New long story, structure /48 | 2 | 14 | 46 |
+| New long story, all event facts and action /48 | 0 | 0 | 0 |
+
+The 30 pairs break down as 18 on the intent task on new situations, 10 on the same task with changed wording, one each on verbs with new situations and changed wording. Zero on the long conditions and zero paired successes on parcels or supplies. The intent task asks about earlier colour choices, including withdrawals. It does not require pressing a button. On the old 24 controls per task, change/remember/stop/talk went from 21/23/0/0 to 20/24/24/4. The loss of a change answer is 4.17 points on that small panel. [CAMPFIRE](CAMPFIRE.md) prose reached a median 65 words from 13, maximum 160 from 29, zero long passes and zero complete story/discussion histories out of 24. [TINBOX](TINBOX.md) had 9/24 sums against 0 at entry and 12 at step 10,000, only 1/48 histories with both location answers and 0/48 correct story events. The arithmetic improvement did not keep growing.
+
+**Do not promote.** Silence inflates the combined short-turn score while actual answers get worse. Correcting a name on demand and connecting the people, working equipment and consequences while writing are separate tests. See [READMETER](READMETER.md), [ROOTPRESS](ROOTPRESS.md) and [BLUELIFT](BLUELIFT.md).

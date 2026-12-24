@@ -1,5 +1,8 @@
 back,front,spurious,seed,reader,arm,holder,ordinary,transfer,spaced,hidden,long,least,loss,worse,accepted,durable
 0,24,0,2,gru,before,slots,24,0,0,0,0,0,0,0,0,0
 0,0,0,2,gru,before,tied,0,0,0,0,0,0,0,0,0,0
+24,24,0,2,gru,half,slots,24,24,24,0,24,2304,0,24,1,1
+0,0,0,2,gru,half,tied,0,0,0,0,0,1298,0,0,0,0
 0,24,0,2,rc,before,slots,24,0,0,0,0,0,0,0,0,0
+24,24,0,2,rc,charge,slots,24,24,24,0,24,2304,0,24,1,1
 24,24,0,2,rc,half,slots,24,24,24,0,24,2304,0,24,1,1

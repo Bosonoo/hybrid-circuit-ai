@@ -1,0 +1,7 @@
+arm,seed,length,mastery,arrival,lag,early,final,both,best,retained
+measured,1,12,224,208,-16,384,384,32,384,1
+measured,1,48,224,224,0,384,382,31,384,1
+measured,2,12,272,240,-32,384,384,32,384,1
+measured,2,48,272,352,80,294,381,30,383,1
+measured,3,12,240,224,-16,384,384,32,384,1
+measured,3,48,240,304,64,320,365,21,382,1

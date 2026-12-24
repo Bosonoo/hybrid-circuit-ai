@@ -1,0 +1,5 @@
+seed,arm,route,before,after,repaired,spoiled
+1,slots,live_pair,29,0,0,29
+1,slots,store_shift,29,0,0,29
+1,slots,store_plain,29,0,0,29
+1,slots,sham,29,29,0,0

@@ -1,0 +1,5 @@
+seed,arm,objective,target,diff24,diff48,edge
+1,slots,match,tied,-99,-127,0
+1,slots,own,tied,-128,-128,0
+2,slots,match,tied,127,116,1
+2,slots,own,tied,124,97,1

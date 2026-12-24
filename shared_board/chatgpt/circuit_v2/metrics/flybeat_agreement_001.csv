@@ -1,0 +1,11 @@
+arm,route,result
+slots,fixed,never
+slots,match,earlier
+slots,ordinary,none
+slots,separate,never
+slots,shift,never
+slots,together,never
+tied,ordinary,none
+tied,separate,none
+tied,shift,none
+tied,together,none

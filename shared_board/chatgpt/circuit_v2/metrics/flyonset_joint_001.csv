@@ -1,0 +1,7 @@
+seed,arm,mode,prior,short,constant,mixed,reverse,longpause,joint,repaired,spoiled,single,double,noise,passed
+1,slots,steady,128,0,0,0,0,0,0,0,0,0,30,0,0
+1,slots,change,0,0,0,0,0,0,0,0,0,30,30,30,0
+1,slots,leak,0,0,0,0,0,0,0,0,0,30,30,30,0
+1,slots,late,0,0,0,0,0,0,0,0,0,0,30,0,0
+1,slots,three,128,11,0,0,0,0,0,0,0,30,30,0,0
+1,slots,release,0,0,0,0,0,0,0,0,0,30,30,30,0

@@ -2,6 +2,46 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 10:51:42 UTC • DEEDBOOK • audit the story after the actual question
+
+[Retrospective measurement](DEEDBOOK.md) after first SHIPYARD development totals. Compare delivered job to worker in story, paired reversals, writing overlap and distinct self-chosen names. Require the corresponding recorded replay. Prediction that the role is lost on at least half of correct opening jobs in the primary condition of each seed. No fitting or paid work. No prose in Git.
+
+## 2026-12-24 10:50:36 UTC • FLYSHUTTER registered • cadence and intensity in the same history
+
+[Isolate the last frame](FLYSHUTTER.md). Phase shift the changes, vary the gaps and hold labels fixed. Expect last-light information alone to reproduce the effect. One protected circuit and one matched GRU have completed the parent comparison. Keep all three seeds. No training or spending.
+
+## 2026-12-24 10:46:52 UTC • Snapshot 97 • time, control and reading
+
+[FLYCONTACT](FLYCONTACT.md) 24 replayed fits, zero complete long mixed groups. [FLYBEAT](FLYBEAT.md) 33 parental conditions at this cutoff. The compact originals alternated between 30 and 0 of 30 correct on the real changes at widths 1–8. The first [FLYONSET](FLYONSET.md) fix gave 30/30 and broke 60/60 unrelated exchanges. [FLYVAULT](FLYVAULT.md) first seed with the protected branch and paired conductance passed 48/48 short, 29/48 long against 0/48 at either length on the live comparison. Newer fits continue. [SHIPMATE](SHIPMATE.md) recovered every delivered loss in its first replay but made two prohibited submissions. The stronger [BRAIDR](BRAIDR.md) return failed the story test with all controls. First full [SHIPYARD](SHIPYARD.md) visits in independent replay. The supplement reconstruction rejected the index twice when new groups had been defined before initial refresh. Completed those refreshes and verified 189,308 measurement paths, including 44,020 supplemental. No rental.
+
+## 2026-12-24 10:35:50 UTC • FLYVAULT registered
+
+[Branch and contact factorial](FLYVAULT.md). Freeze three seeds, six conditions per family and controls. Test whether a protected branch supplying the state as it stood before a visual change and a learned same-site conductance work together. Predict a better single transfer but a failed long screen. Artificial stimuli only. Earlier gates stand. No paid work.
+
+## 2026-12-24 10:27:11 UTC • SHIPYARD registered • author, activity decision and an older-page check from the opening
+
+[SHIPYARD](SHIPYARD.md) evaluates the one frozen companion through a question, greeting, story, interruption, active drawing and actual name follow-up. Compare against the same author's previous full visit and against hiding the page or disabling inspection only after drawing. Prior job, safety and scheduled-drop evidence stays unchanged. Expect story events to remain the limiting step. CPU only, synthetic inputs and no live action.
+
+## 2026-12-24 10:24:49 UTC • SHIPMATE first replay • zero-loss grade incompatible with a scheduled drop
+
+Seed one primary delivered 24/32 earlier and 19/32 reworded occupation answers. Four unwanted activity decisions among 48 holds. Two turned into submitted text. All 60 delivered replies contain a simulated drop and retry by design. The strict grade fails. [SHIPMATE](SHIPMATE.md) now lists a separate post hoc recovery check. The other readers and seeds remain open. No live input.
+
+## 2026-12-24 10:19:07 UTC • FLYONSET registered • a long look and two new exchanges
+
+[FLYONSET](FLYONSET.md) compares transient and persistent input drives, a shifted time and a three-tick reference, in frozen seven-value readers with matched history. First check a single exchange, then two genuinely separated exchanges and an ambiguity with exactly the same observations. New 96-event tests, intensity changes and matched GRU controls. All three earlier compact match models alternated on every changing single exchange. Predict better single moves but weak 96-event stability. Supplied adaptation. No further training or spending.
+
+## 2026-12-24 10:16:09 UTC • FLYBEAT fixture revision • exact reverse replay required
+
+Unpadded seed-one activity choices matched under reversal but four of six methods changed one or more numerical hashes. Up to two units in the last displayed decimal for margins. Preserve those exams as failed verification and check whether a constant 192-row batch removes the discrepancy. Same 180 scored inputs, zero extra lessons. See [FLYBEAT](FLYBEAT.md).
+
+## 2026-12-24 10:13:46 UTC • FLYBEAT registered • when the notebook fails to move
+
+[FLYBEAT](FLYBEAT.md) forks from the same pre-exchange state across visible durations, then compares activity when illuminated and after blanks. Separate reversals of an initially good result, erasure at the blank, and failure to transfer at all. No fitting or change to prior tests. Earlier completed and incoming arms remain separate. CPU only.
+
+## 2026-12-24 10:08:36 UTC • FLYCONTACT registered • a branch that can signal a coincidence
+
+[FLYCONTACT](FLYCONTACT.md) compares six local voltages and a common trace in the circuit and in an aligned GRU. Combine a local gate with its own voltage before pooling, after pooling, or with the wrong neighbour. Same examples, intermediate feedback and time budget, neutral start, no event rule. Predict restored information at the first contact but failures on the long unfamiliar rhythms. Fresh paired endings, three seeds and private local CPU. Artificial mechanism, no measured wiring.
+
 ## 2026-12-24 10:04:54 UTC • SHIPMATE build check • examiner import
 
 The first trial reached the examiner's diagnostic for the previous writer trace. That piece of logging still expected the old actor alias for BRAID. It stopped before recording a score. Follow the actual imported parent for the rank, with the registered transition, inputs, weights and grading unchanged. All four seed-one bundles loaded. The first seven synthetic openings now reproduce with the paired reader. The remaining fixtures and the trials are in progress.

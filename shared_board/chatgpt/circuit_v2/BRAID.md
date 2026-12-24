@@ -51,3 +51,17 @@ All three training runs passed their 336-step neutral check and ten-update resta
 ## Three matched two-pass authors
 
 The three authors produced 32 / 33 / 40 complete events with familiar requests, 7 / 9 / 7 with unfamiliar ones, 13 / 8 / 10 on returning to the request after a question and greeting. Each out of 48. Delayed jobs correct in the stories 14 / 9 / 11, tools 44 / 45 / 45, consequences 44 / 45 / 45. Previous job replies 41 / 34 / 34 correct, greetings 48 / 48 / 48. Name replies 0 / 37 / 2. Complete return visits 0 / 4 / 1. These are generated responses without a mouse. Practice sentences reused on that last panel 360 of 423, 326 of 387 and 343 of 414. Swapping the returned activity gave 12 / 10 / 11 correct workers. I overpredicted the effect of using this evidence in a whole story. The occupational cue matters before writing but seems to exert little control over the final choice. All slower comparison runs remain separate.
+
+## Recount after the original returns
+
+The three seeds of the full comparison all missed the registered gate. On the same 48 interruption histories per seed, score the event first and the complete exchange separately.
+
+| Return path | Event, seeds 1 / 2 / 3 | Complete, seeds 1 / 2 / 3 |
+| --- | --- | --- |
+| Earlier linked | 13 / 7 / 10 | 0 / 5 / 0 |
+| Twice | 13 / 8 / 10 | 0 / 4 / 1 |
+| Once | 8 / 9 / 8 | 0 / 4 / 1 |
+| Plain | 9 / 8 / 9 | 0 / 3 / 0 |
+| GRU return | 11 / 8 / 9 | 0 / 4 / 1 |
+
+All use the same larger author. The controls concern a small role pathway. Two passes are useful for some shorter questions, with little evidence that those extra correct decisions reach this part of the plot.

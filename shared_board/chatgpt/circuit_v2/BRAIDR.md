@@ -20,3 +20,17 @@ Use `python -I -B braidr_run.py ROOT i arm phase` in the BRAID CPU environment a
 The last replay of twice completed. On the same interrupted cases 10 → 11 of 48 stories met the event check (4 repaired, 3 spoiled), 11 → 12 had the worker, 45 → 43 the tool, 45 → 46 the consequence. Chosen names were 2 → 2 (2 repaired and 2 spoiled). Earlier occupation answers held at 34, greetings at 48 and whole visits went from 1 to 0. Earlier and unfamiliar immediate story events were the same 40 and 7 of 48 as before.
 
 Across three repeated panels the total interrupted events went from 31 to 32 (9 repaired, 8 lost). The whole visits fell from 5 to 2. Exact name replies 39 → 41. Practice sentences made up 1,029 of 1,224 and 1,026 of 1,244. Different sentence counts make the percentage shift hard to interpret. This is evidence against promoting the revised read on this test. The scores measure named story details, with repeated histories. Read full stories separately for prose quality.
+
+## All five returns in each seed
+
+The stronger read increased the number of events over every alternative on the first and third seed. On the second the plain return got ten and twice got seven. The separate three-seed requirement fails. The earlier linked comparison remains unchanged.
+
+| Return | Event of 48, seeds 1 / 2 / 3 | Complete of 48, seeds 1 / 2 / 3 |
+| --- | --- | --- |
+| Linked | 13 / 7 / 10 | 0 / 5 / 0 |
+| Twice | 14 / 7 / 11 | 0 / 2 / 0 |
+| Once | 10 / 9 / 6 | 0 / 4 / 0 |
+| Plain | 11 / 10 / 7 | 0 / 2 / 0 |
+| GRU | 10 / 8 / 8 | 0 / 4 / 0 |
+
+The event is a restricted description check. Whole visits add occupation, greeting and character-name replies. The fact that the model produces more text is not itself a measure of creative writing.

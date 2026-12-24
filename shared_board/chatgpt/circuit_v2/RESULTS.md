@@ -1,5 +1,13 @@
 # Circuit V2 development results
 
+## When a long look changes an answer • 24 December UTC
+
+One trade shown for four ticks was enough to reverse a correct answer, on all three seven-value circuit parents. [FLYBEAT](FLYBEAT.md) locates the error during exposure. [FLYCONTACT](FLYCONTACT.md) tried changing which connections meet. None of 24 fits completed even one of the 64 long groups on either main timing. [FLYONSET](FLYONSET.md) tried updating only on change and on the first fit fixed all 30 real trades, while breaking all 60 where the holder was not involved.
+
+[FLYVAULT](FLYVAULT.md) protects the state that existed when the current event began and lets a learned local conductance influence the shared current. In the **first seed** all 48 groups were right through twelve events. At 96 events, 47/48 correct on each clean schedule and 29/48 across all four. A good short result, a failed long gate and pending comparisons. These are designed branches, with supplied participant and reality signals. No scan or language enters that test.
+
+At the simulated desk [SHIPMATE](SHIPMATE.md) delivered 24/32 earlier and 19/32 reworded job answers in the first fit. Two prohibited replies were submitted. The complete [SHIPYARD](SHIPYARD.md) visit is in progress. [BRAIDR](BRAIDR.md) gained one interrupted story event across the three seeds and lost three whole visits. No case for saying prose improved on those measurements.
+
 ## Does better memory reach the user? • 24 December UTC
 
 On 16 groups of familiar simulated posts [PORTVOICE](PORTVOICE.md) increased complete activity choices from 6 / 4 / 3 to 16 / 16 / 16 across the three seeds. A simpler ordered reader also solved them. On new wording both reached just 4 / 4 / 4. All three revised fits proposed four unwanted actions on 32 explicit requests to stay quiet. They could read every message exactly. [SHIPMATE](SHIPMATE.md) is the next simulated delivery check. No improvement in prose follows from an activity decision alone.

@@ -8,4 +8,7 @@ seed,against,form,other,same,fix,spoil,more,less,recovered,lost
 1,current,common,common,9,5,5,3,3,0,1
 1,current,far,far,12,1,5,1,4,0,1
 1,current,return,return,10,5,4,4,4,0,0
+1,gru,common,common,12,4,6,3,4,0,0
+1,gru,far,far,14,2,1,2,4,0,1
+1,gru,return,return,5,4,7,3,6,0,0
 1,twice,return,transfer,45,1,0,0,0,0,0

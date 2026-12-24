@@ -57,3 +57,7 @@ The two passes alone failed all 16 complete visits under the changed accounts, r
 ## Seed one, earlier hand under new wording
 
 Repeated panel one pass → two, complete visits 2 → 7 of 16, short replies 25 → 33 of 36, deliveries 38 → 39 of 40, four prohibited effects either way. Reworded panel, zero complete visits for both, short 17 → 21, deliveries 36 → 37, five prohibited effects either way. Story events 1/4 under both conditions on that new panel. The original linked comparison got 20 short replies and no complete visits there. The extra propagation helps some replies without establishing a safe visit. Timing is tested separately.
+
+## Timing at the actual keyboard • first seed on the original layout
+
+The learned timing and two fixed passes had identical command hashes for all 80 turns, including the four paired continuations. Both passed 7/16 complete and gave 33/36 correct short deliveries. A single pass scored 2/16 and 25/36. Event successes went from one to two of four. All three conditions had four unwanted effects. This is evidence of a useful second pass in the complete device path for that writer, without any additional success from choosing the duration. The simulated workload and visible requests are the same.

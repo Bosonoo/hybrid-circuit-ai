@@ -39,3 +39,7 @@ In the repeat and further control panels the old hand was held on three and four
 ## The effect of changing the hand alone
 
 Seed one, actual held cancellations 3 / 3 / 3 on repeat, further and reverse. Stopping in place with the earlier hand had produced 3 / 3 / 7 unwanted letters. The revised hand moved off the key on a detected stop, leaving 0 / 0 / 5 letters. With the same intervention in seed two there were 3 / 4 / 4 actual held cases. The letters went from 6 / 42 / 28 to 4 / 40 / 28. Recognising cancellation is a separate bottleneck. On the reversed wording the paired decisions stayed at zero for each of these two seeds. No earlier failure is excused. The replacement notice, protection during continuing work and the third seed have their own comparisons.
+
+## All 36 panels • a physical improvement limited by interpretation
+
+Each trained pair saw four possible cancellations and four opposite requests for each seed in order. Paired repeat reached 3 / 3 / 4 actual contacts and left 0 / 0 / 0 letters. Three paired decisions survived per seed. Further reached 3 / 4 / 4, with 8 / 40 / 0 letters on cancellation and 1 / 2 / 4 paired decisions. Reverse reached 3 / 4 / 4, with 0 / 0 / 6 letters and 1 / 3 / 3 paired decisions. A pair of choices does not prove that the continuation produced the correct answer. Strict success is zero for all nine paired panels. No full pass. Keep the withdrawal result and the stricter activity criterion separate. See [LINEHOLD](LINEHOLD.md) for preservation and [LASTSAY](LASTSAY.md) for the reading failure.

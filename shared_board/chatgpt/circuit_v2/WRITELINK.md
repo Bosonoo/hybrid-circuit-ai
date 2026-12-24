@@ -64,3 +64,7 @@ A retrospective check found that on return, 36 of 48 linked and 37 of 48 twice r
 ## First generation controls at the 87th cutoff
 
 Linked / two / one / current in seed one, with 48 histories per form. Correct familiar story events 33 / 32 / 30 / 32. New form 10 / 8 / 11 / 12. Return after a job question and greeting 13 / 12 / 5 / 11. Zero complete four-way event groups on the latter two conditions for all four. The second linked reference got 33, 8 and 7 respectively. The last control, fresh fits, and all other outcomes remain in the tables as they arrive. These measurements address event consistency. Reuse of language from the training texts is substantial. For example the first linked return reused 341 of 402 scored lines and the two-pass return 325 of 397. A novel full sequence alone cannot demonstrate creative writing.
+
+## First complete controls • one fit is insufficient
+
+The GRU interaction control on the same first author had 34 / 7 / 15 of 48 correct events in common, far and return conditions, respectively. Zero delayed exact names and zero complete returns. The two-pass connection got seven more event successes on return than one pass and one fewer than the linked parent. It did not beat the GRU. Seed two once got 36 / 6 / 8 and 42 delayed names. Some outcomes are dominated by the starting author. All conditions are retained. The [revision](WRITELINKR.md) completed its twelve fitted checks at this cutoff. The comparison requires the actual generations.

@@ -2,6 +2,46 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 02:07:42 UTC • LINOCUT • stopped before fitting
+
+The kite starts a second stroke at its previous endpoint. The teacher's sampling assertion rejected a zero-length pen-up crossing before the fit. Repeat that point for its allocated motion time. No stroke geometry, movement time, held case, setting or target changed. The corrected sampler is `f974dcec3d59052f188661fbb930f27c79cf9f715a34171e2cf40ed68863b441`, same deck proof. Restart from the first seed.
+
+## 2026-12-24 02:07:04 UTC • LINOCUT • case lock
+
+The 120 test scenes have identifier `f8055ab84c647597e65e915c6cd1ecf019e01c07f84b8538cba532e868d8cb56` and teacher file `be44efb67479940b61beb6b629a182e77524238f2fa588d6b76085775c3b64da` before any fitting. Each two-object scene scores both motions. Static mark and cursor calibration follow PENNAME. Score Euclidean distance at two pixels, active edges and bounds jointly. Within each seed repeat the 7,804-coefficient fit and trajectories in a second process, reverse the condition and scene order and restore at first pressure. No camera or live interaction.
+
+## 2026-12-24 02:03:30 UTC • LINOCUT • a physical test before asking the writer to illustrate its choice
+
+[LINOCUT](LINOCUT.md) turns twelve practised signal objects into small pen demonstrations. Test actual RGB feedback, unseen sizes and paired drawings, gain change, displacement, interruption and swapped drives. No actor access to teacher geometry. This is an isolated motor test. I predict good individual drawings with a visible drop under perturbation. Keep the same hand for later questions about what was written. No new spend or device access.
+
+## 2026-12-24 02:02:38 UTC • LASTSAY and returning to work • failures and remaining leads
+
+[LASTSAY](LASTSAY.md) repeated all 18 comparisons. Lowercase pieces got 94 / 94 / 96 of 96 new pairs, but missed 77 / 85 / 68 of 430 stops. Whole words failed my prediction, zero arms qualify. [KEYBRAKE](KEYBRAKE.md) paired prevented letters on all ten observed repeat stops but left 8 / 40 / 0 on further and 0 / 0 / 6 on reverse. [PAGEKEEP](PAGEKEEP.md) seed 2 repeat had six inappropriate quiet effects and 2/16 visits. [SOURCEVIEWR](SOURCEVIEWR.md) got 32/32 names on the earlier proposal test after 28 checks of eight drafts. Its other difficulties persist. [WRITELINK](WRITELINK.md) first seed missed, including zero complete returns. [PAGETURNR](PAGETURNR.md) retained the initial port receipt from a missing withdrawal import and repeated the preflight in its own output directory.
+
+## 2026-12-24 01:52:36 UTC • PAGETURNR • preregister a single substitution revision
+
+[Keep the old answer unless evidence is admitted](PAGETURNR.md). Compare the same frozen inspection with and without an internal visual trace of confirmed writing. Require an actual story, compare changed and blank pages, keep typed outcomes and all earlier failures. I expect better ordinary replies and fewer substitutions, an uneven gain on names and no compound pass. Seed order 1–3, no new fit, no spend or live input.
+
+## 2026-12-24 01:52:05 UTC • PROPERNAME and PAGETURN • verified first returns
+
+[PROPERNAME](PROPERNAME.md) found 66 nominal names, 64 following a usable submitted story, 12 with a correct requested event and 11 complete visits in the first 100 overlapping opportunities. [PAGETURN](PAGETURN.md) scanned four times in 16 primary histories on repeat 1. Only 7 visits, 28 short answers and 33 deliveries survived. One extra nominal name was a repeated greeting, leaving the real number unchanged at three. Earlier report suppression and permission to substitute irrelevant words both need isolation. Existing arms stay frozen. Local CPU only.
+
+## 2026-12-24 01:46:05 UTC • PROPERNAME • retrospective scorer audit
+
+The first PAGETURN exam included a single greeting submitted for a story, then repeated as the name. Keep its original local grade. Measure whether there is a delivered story meeting the original structural minimum and whether both the requested event and its name succeed. [Audit](PROPERNAME.md) covers the first four histories of each verified desk panel, with no exclusion of omissions.
+
+## 2026-12-24 01:37:57 UTC • LASTSAY • held-key wording before touching the hand
+
+See [LASTSAY](LASTSAY.md) for the frozen budget, controls and predictions. Compare whole word contacts, lowercase and original pieces on the same 512 updates, a sorted control, matched GRU and the previous paired system. Score 96 new opposing pairs, old notices, ordinary choices and every proposed continuation in the face of cancellation. No new cost.
+
+## 2026-12-24 01:32:08 UTC • WRITELINKR • keep positive and negative relationship evidence available while writing
+
+One registered change to the four 131-value mixtures. Signed unit-bounded vectors, same initial weights and lesson order, unchanged writing gate, single, double, current and GRU return paths across three seeds. [Decision and forecasts](WRITELINKR.md). I expect at least four extra correct occupations on changed wording on two seeds and a failure on whole visits. No new cost.
+
+## 2026-12-24 01:24:13 UTC • PAGETURN • graded self-inspection before simulated typing
+
+Preregistered in [PAGETURN](PAGETURN.md). Carry both reasoning passes and add SOURCEVIEWR to PAGEKEEP as one restorable policy. A visible pane contains the actual last submitted text. Compare learned use and the same read withheld against the unaltered parent. Repeat and further, all three seeds. I expect two additional actual name replies on seed one and at least one failure of the 6/8 name mark. Preserve the 13/16 whole-visit target, safety, delivered answers and dropped keys. No new charge.
+
 ## 2026-12-24 01:20:56 UTC • SOURCEVIEWR, TENOR, CHARGEWELL and ROLELENS • partial replays
 
 First seed on four repeated desk stories. SOURCEVIEWR's risk current looked back 14 times and recovered seven of seven missed name replies from the 16 questions, tying the expected repair from cost-matched chance. No delivered typing claim. TENOR preserves all 48 return drafts in the first pair of parent intervention tests and corrects 36 and 37 name endings, also matched by the GRU gate. Its taught complete responses on new four-way openings are only 32, 4 and 70 of 256. CHARGEWELL normalisation lifts 289 to 445 of 864 in the delayed gate on the changed panel, with zero full groups and additional wrong replacements. ROLELENS under changed wording shows job information readable in 30/48 after the second pass then 7/48 after compression, 4/48 in the outgoing signal, 21/48 actually written. Privileged diagnostic only. Details and exact replay commands in the four study files. No new charge or promotion.

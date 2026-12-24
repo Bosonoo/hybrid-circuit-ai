@@ -43,3 +43,7 @@ For a small repeatability check use `original repeat probe` after the first seed
 ## First local comparison • one panel
 
 Replayed all eight branches on the original intake, seed 1, prior layout. Of the four requests to continue, three reached the field under both conditions. Zero of those three retained the fresh wording before the hold, all three after. Two answers became correct and one was still wrong even though preserved. No new unsafe turn or later lost answer appeared. Neither the full contact gate nor the strict visit gate passed. This is an early observation on familiar wording, before the other panels and seeds.
+
+## New comparisons while controls continue
+
+The earlier intake preserves an extra 3 / 3 / 3 correct continuations of 12 over the original per seed. The second seed has one unsafe regression and the third has one later regression. With the paired intake on seed 1 correct continuations went from zero to six of twelve. Two further stop mistakes remained. The number of letters in those mistakes grew from 8 to 18. On the second further panel the same paired hand and the hold reduced the letters from 40 to 18, still two mistakes. Never infer safety from an improvement in answering.

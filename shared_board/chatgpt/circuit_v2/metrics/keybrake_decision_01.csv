@@ -6,3 +6,5 @@ seed,arm,repeated,starts,prior,after,new_harm,regressions,contact,strict
 2,notice,12,8,0,9,0,1,0,0
 2,paired,12,8,0,8,0,1,0,0
 3,fingers,12,8,0,2,0,0,0,0
+3,notice,12,8,0,8,0,0,0,0
+3,paired,12,8,0,10,0,0,0,0

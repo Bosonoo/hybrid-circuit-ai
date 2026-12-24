@@ -1,8 +1,8 @@
 {
- "combined_count": 185367,
+ "combined_count": 185700,
  "groups": {
   "binding25": {
-   "inputs": 3145,
+   "inputs": 3189,
    "modules": [
     "whetstone_scores",
     "rattan_scores",
@@ -199,6 +199,18 @@
     "twoendsr_scores"
    ]
   },
+  "judgement25": {
+   "inputs": 490,
+   "modules": [
+    "tenor_scores",
+    "chargewell_scores",
+    "rolelens_scores",
+    "pageturn_scores",
+    "writelinkr_scores",
+    "lastsay_scores",
+    "propername_scores"
+   ]
+  },
   "later": {
    "inputs": 9661,
    "modules": [
@@ -227,7 +239,7 @@
    ]
   },
   "memory25": {
-   "inputs": 451,
+   "inputs": 524,
    "modules": [
     "postcut_scores",
     "pagekeep_scores",
@@ -237,7 +249,7 @@
    ]
   },
   "reason25": {
-   "inputs": 532,
+   "inputs": 574,
    "modules": [
     "pagewire_scores",
     "linehold_scores",
@@ -289,7 +301,7 @@
    ]
   },
   "view25": {
-   "inputs": 125,
+   "inputs": 174,
    "modules": [
     "sourceview_scores",
     "replyform_scores",
@@ -310,7 +322,7 @@
    ]
   },
   "writing25": {
-   "inputs": 420,
+   "inputs": 442,
    "modules": [
     "plotline_local",
     "plotline_scores",
@@ -321,46 +333,46 @@
    ]
   },
   "writingdesk25": {
-   "inputs": 117,
+   "inputs": 149,
    "modules": [
     "writelink_scores"
    ]
   }
  },
- "increment": 40079,
+ "increment": 40412,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7388,
-   "digest": "a684fd63e8a1eae32235a81e8524fd7acc5199e36b6d5ebaab2204563ffc360b",
+   "count": 7391,
+   "digest": "5d75568b7238c0408075f4e082c61db32d98cb5dd87d5d0e41a2a6791d4e6d9c",
    "file": "supplement_inputs_01.json"
   },
   {
    "count": 7308,
-   "digest": "5a79738a9776fe0f9149921211632f91e4abff44329433cff4d7d94b419b06f8",
+   "digest": "d0709d243c6db7ba39a46dc731f56964212a4f980a7b7685469cc892d0886345",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7342,
-   "digest": "eeb51aa91d9a58eabb6fb96bf19aa6c64ca571800ac5b205da795b0f2451c265",
+   "count": 7367,
+   "digest": "ff53079a3fb6bb997160deef0d02e4b834a1755d628638d501d956183e939ec2",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6844,
-   "digest": "e934926e53b9330cae025307bff6537177025dc96e912da7ce508932ed63a689",
+   "count": 6837,
+   "digest": "9fedf267c480c8f392d5000d6c97816587791c3edaa660a9ab8acec09c0f3abe",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7271,
-   "digest": "c70b0e8b3b0ad12f2dcb410e42ba739a7fd8ce160cdb6a20ba98f4576ee6fd08",
+   "count": 7283,
+   "digest": "9427d99811aa734e8575cfad36c013ca8b2b936d8447a614f2e00f3991da9a58",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 3926,
-   "digest": "b676e5d8e1cba16842c8788b248fd104cb6528668a77b0195793c3fb13d99f09",
+   "count": 4226,
+   "digest": "00f9453ab7936b7d9fa6be8cd45f09822fde6e685054f983f9a9cd2ec48cdba6",
    "file": "supplement_inputs_06.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "3b4ba5d77453a80c2e8b5fbd5bb688eabc4ad8bd20c6adbe99188d3d8a186a32"
+ "receipt": "1b7ea007b8d985bd2254ccbd1207936e35b3ee6b51f55a5508e59d5b1ddc0eea"
 }

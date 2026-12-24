@@ -1,0 +1,4 @@
+seed,local,scramble,broad,cut,vector,gru4,gru49,sham,minimum,other,gain,cut_loss,control_loss,donor,passed
+1,192,64,64,64,256,147,191,1,0,29,128,128,64,64,0
+2,192,64,64,64,256,84,179,1,0,0,128,128,64,64,0
+3,192,64,64,64,256,118,184,1,0,0,128,128,64,64,0

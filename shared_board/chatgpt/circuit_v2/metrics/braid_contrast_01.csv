@@ -16,4 +16,7 @@ seed,against,form,other,same,fix,spoil,more,less,recovered,lost
 3,linked,common,common,7,6,2,4,0,2,1
 3,linked,far,far,4,2,5,4,5,3,4
 3,linked,return,return,4,5,5,4,4,0,0
+3,once,common,common,20,5,1,2,0,3,0
+3,once,far,far,15,1,1,3,1,4,4
+3,once,return,return,15,3,1,3,1,0,1
 3,twice,return,transfer,29,1,1,1,1,2,0

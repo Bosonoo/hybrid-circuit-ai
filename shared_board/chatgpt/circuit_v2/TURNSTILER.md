@@ -23,3 +23,18 @@ Prioritise the primary change for a later integrated test only if on **every nat
 In the MANDATER CPU environment run `python -I -B turnstiler_run.py ROOT i check`, then `fit` and `repeat` in place of `check`, for each seed i. Verify MANDATER and TURNSTILE first. Rebuild via `python -I -B turnstiler_scores.py` and check the archived choices, training counts and decision with `python -I -B test_turnstiler_public.py --public`. Private weights stay outside Git.
 
 Verified test material before training. Suite of 6,808 rows, SHA-256 `af6bd72841f0fd6eb5dacc9fcfc5f24de6248763dfe84f1f61e55bef231ac744`. Exact case-insensitive comparison found no full-prompt practice matches among the added trials on any seed.
+
+## All 30 fits • reject the change
+
+All 15,360 original optimiser updates, outputs and weights repeated in a separate process in reverse fit order. The native input had 1,081/1,096/1,079 more distinct terms than distinct individual contact patterns among 1,517/1,533/1,517 terms on seeds 1/2/3. Signed four-contact spread and unsigned four both removed every **individual term** collision. No entire input clause disappeared. Composite clause interference remains possible.
+
+| Ordered circuit | Old | Spread |
+|---|---|---|
+| New triple jointly right of 512 | 8 / 8 / 12 | 7 / 4 / 7 |
+| Unwanted proposals on the new negative member of 512 | 172 / 147 / 154 | 220 / 198 / 230 |
+| Earlier triples right of 80 | 77 / 75 / 72 | 48 / 52 / 55 |
+| Earlier cross pairs right of 1,024 | 687 / 677 / 652 | 626 / 606 / 622 |
+| Earlier cross prohibited choices | 134 / 150 / 165 | 222 / 264 / 228 |
+| Original negative panel prohibited choices | 56 / 24 / 13 | 3 / 3 / 1 |
+
+The earlier cross valid choices improved by 49/48/68, paired with 88/114/63 more improperly active negative choices. All three native spread fits answered the reminder correctly. The GRU's new triples also fell by 1/20/16 of 512. All six failed the screen. I was right about eliminating individual collisions and missing the full test. My forecast of better prior triples was wrong on every seed. Preserve the earlier labels, the poor new results and the difference between proposals and execution. An improved negative panel alone would have selected an unsafe change. Test how the circuit binds negation to a specific activity before redesigning the vocabulary again.

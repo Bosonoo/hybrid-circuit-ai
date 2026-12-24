@@ -18,3 +18,13 @@ I expect the greeting to cost at least four names compared with the story on two
 ## Replay
 
 Run `python -I -B pageseal_run.py ROOT 1 check` in the original HOMEPORT CPU environment. For each i after both HOMEPORT off replays run `python -I -B pageseal_run.py ROOT i exam` and `python -I -B pageseal_run.py ROOT i replay`. Regenerate with `python -I -B pageseal_scores.py` and verify public counts and matching ordinary actions via `python -I -B test_pageseal_public.py --public`. Compare distinct donors separately. The unrelated-record contrast requires a different trace wherever evaluated for promotion. No documents or individual voltages in the public tables.
+
+## First control, one seed
+
+The restarted seed 1 replay matched 69,329 simulated steps per pass. With its ordinary decisions it delivered the right chosen name in 14/16 directly after writing, 6/16 after a greeting, 5/16 on returning from an illustration attempt. Two question visits produced unwanted ink at each position. Requiring speech as an examiner yielded 16, 7 and 6 respectively. A large loss came before the drawing.
+
+At that final question with speech selected, putting the earlier submission in view gave 6. Restoring only the saved check gave 6. Doing **both** gave 16, repairing 10 with zero spoils. An unrelated check gave 6. All 16 correct checks matched and the model admitted 16 under both interventions. This is evidence that the combination can still support the answer, not that the writer can go back on its own. It required examiner help with the decision, view and 33-number record. The initial export read the checksum before registering the source and failed. Reading the parent measurement first fixed this bookkeeping issue without changing the recorded actions. Await the other fits.
+
+## Second sealed baseline
+
+Seed 2 off produced 14/16 name deliveries immediately, 12/16 after another greeting and 8/16 on return from drawing. Limiting the response type to speech, restoring just the earlier page or restoring just the earlier check each gave 8/16. Both together gave 14/16, six repaired and none spoiled. The unrelated check also gave 8/16. The same 366,709 simulator ticks were examined and replayed in separate processes. No recovery on these branches is an unaided navigation claim. See [DOGEAR](DOGEAR.md) for the intervention that asks the actor itself to operate a page control.

@@ -1,0 +1,7 @@
+seed,model,direct,immediate,retain,parallel,oneway,stale,original,corrected,chain,rotate,protected,neighbour,guard,reflect,always,passed
+1,gru,0,5,-5,15,24,-33,0,9,9,9,-4,0,0,4,2,0
+1,signed,0,10,25,33,52,-1,1,40,47,45,-10,-1,0,19,1,0
+2,gru,0,3,11,20,26,-9,1,7,12,11,-2,1,0,4,3,0
+2,signed,0,21,22,43,59,-2,1,41,48,46,-4,-3,0,24,11,0
+3,gru,0,3,12,20,26,-11,1,13,16,15,-6,-3,0,10,7,0
+3,signed,0,9,22,34,48,-2,1,34,43,42,-6,-5,0,14,1,0

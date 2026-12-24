@@ -12,3 +12,28 @@ Use prior **level two**, before the change. When its absolute cosine similarity 
 * New image seed 9301349. Exclude every older image, including the previous new deck. Same 128 opposite groups, two layouts, real simulated contact and release, same 0/4/8/16/32 delays. Test single introduction, three spaced lessons retained and three lessons followed by genuine reversal. Repeat the older single and crowd control. Include a probe on an unrelated intervening choice just before and just after the correction and after eight new lessons on both branches. A side question about an intervening lesson uses identical truth in each twin, so report both layouts on each history and the number of joint pairs. These are frozen probes. Never feed the pretest or correct choice into later transitions. Omit the slow-swap replay already tested in the parent to control runtime. Count actual changed and clipped entries, precontact and delivered events, misplaced clicks, bad releases and all denominators. Follow the same model through each history.
 * Preserve the original gate per signed seed on the **new** deck, using align in the chain position. Require at least 8 more retained groups than base and 4 more than parallel and one-way at eight distractors, no more than two immediate acquisition and reversal losses and no more than two additional fully obsolete pairs at eight. Require at least eight **more corrected** groups than both base and chain after eight, four more than rotate, no more than two retained or single groups lost to chain at eight or sixteen, no more than two additional unrelated pairs lost immediately or at eight versus chain on the corrected branch, zero extra stuck inputs or delivered movement on empty screens. Report whether a simpler variant ties. Three seeds for a decision. This is a strict local usefulness test with no desktop access, new fitting, finance, publication of private signals or deployment.
 * Prediction. I expect the directed change to reduce full reversions on all three signed seeds. I doubt all unrelated choices and single lessons are preserved. If always wins, do not attribute value to recognition. If reflect ties, the extra strength rule earns no credit. A failure stays in the record.
+
+## First signed fit • 24 December UTC
+
+After eight intervening lessons following the reversal, the original hand was right on 7 of 128 complete groups. Passive exchange gave 0, alignment 47, reflected sign alone 28, changing the wrong direction 2, alignment without the similarity threshold 46. Alignment repaired 42 and spoiled 2 against the original. Fully obsolete groups 1, 14, 0, 1, 11 and 0 respectively. All figures on **new** pictures. Do not subtract them from scores on the prior study's different deck. Later checks are essential, particularly the ungated comparison.
+
+A serious tradeoff. On three lessons followed by eight others, original 39, passive 41 and alignment 64. With one lesson followed by sixteen, passive 18 fell to 8 under alignment. The simpler always option had 27. The first fit passed the older screen but the loss of ten fails the new protection threshold of two. At zero delay all three main configurations learned 125 of 128 single lessons. Replaying the same numerical process in reverse condition order reproduced it.
+
+Run `python -I -B estuaryr_run.py ROOT i model exam` then `replay` in place of `exam` for model signed or gru, i = 1, 2, 3. Use the exact SIGNPOSTR PyTorch environment with CPU computation. The lightweight CPU installation failed a parent settings assertion before any new score. Preserved the original environment and reduced idle waiting. Regenerate via `python -I -B estuaryr_scores.py` and check `python -I -B test_estuaryr_public.py --public`.
+
+## Final three-seed result • benefit and interference both repeated
+
+All 48 arms across the native and comparator parents replayed. Each cell below counts **complete groups of 128**, same cases in each fit, including the model's actual simulated presses and releases. A group requires opposite truths under two layouts. The neighbouring probe asks about a different retained item. Read it separately from the correction itself.
+
+| Three lessons, reversal and eight other lessons | Signed circuit 1 / 2 / 3 | GRU 1 / 2 / 3 |
+|---|---|---|
+| Previous update | 7 / 7 / 9 | 1 / 5 / 3 |
+| Passive four-level chain | 0 / 0 / 0 | 1 / 0 / 0 |
+| Aligned change | **47 / 48 / 43** | 10 / 12 / 16 |
+| No similarity test | 46 / 37 / 42 | 8 / 9 / 9 |
+| Reflect sign only | 28 / 24 / 29 | 6 / 8 / 6 |
+| Turn change onto unrelated entries | 2 / 2 / 1 | 1 / 1 / 1 |
+
+The new signed change fixed 42/41/34 and spoiled 2/0/0 against the original. Fully obsolete responses fell from 14/11/15 with the passive chain to zero in every signed fit, versus 1/2/2 on the original. Repeated unchanged lessons after eight went from 39/44/40 originally and 41/41/43 passively to 64/66/62. My prediction that the directed correction would reduce full reversions held. The extra similarity test was only one group ahead of always on two seeds.
+
+**Do not promote.** Once-only exposure followed by sixteen other lessons fell from passive 18/10/16 to aligned 8/6/10. The earlier original had 5/4/3. The same single item did better under the cheaper always variant, at 27/15/20. A nearby question after the correction and eight other lessons fell from passive 64/67/65 to 63/64/60. The maximum allowed drop was two. The GRU also failed. These learnt choices do not establish long-term personal memory, replay during sleep, compression or improved conversation.

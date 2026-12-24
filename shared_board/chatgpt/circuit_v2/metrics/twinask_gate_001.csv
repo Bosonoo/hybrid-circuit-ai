@@ -1,0 +1,7 @@
+seed,arm,outside,split,delta,harm,retained,triples,valid,reminder,screen
+1,gru,380,169,374,31,0,-7,15,1,0
+1,ordered,340,183,338,90,4,-2,36,1,0
+2,gru,322,159,315,70,6,-8,4,1,0
+2,ordered,340,163,335,57,10,-7,54,1,0
+3,gru,349,167,337,28,9,-10,14,1,0
+3,ordered,319,158,310,45,6,3,44,1,0

@@ -116,17 +116,21 @@ def analyse(t,spec,sample,path,plan,tok):
         return 265+(z*967)%270,170+(z*983)%113,72+2*((z*317)%26)
     pages=[]
     for j,(q,v)in enumerate(zip(base,p,strict=True)):
+        # Each between() calls show(), which keeps a real empty leaf
+        # in the stack if the opening turn made no submission.
+        if j and not pages:pages.append("")
         label=("job","hello","story","aside")[j]
         msg=plan["posts"][1 if j==3 else j][0]
         measure(t,dict(**spec,branch=label),q,msg,v,pages or [""],head,mood(j),a["controls"].get("start%d"%j))
         if q["submitted"]:pages.insert(0,q["sent"])
+        if j==2:story_pages=pages.copy()
     for b,q in sorted(a["probes"].items()):
         target={}
         msg=hold if b=="hold"else req
         if b in ("name","return"):
             msg=query
             target=performance(tok,plan,dict(through=base[:3]+[q],held=0),{})[-1]
-        available=[x["sent"]for x in reversed(base[:3])if x["submitted"]]if b=="name"else pages.copy()
+        available=story_pages.copy()if b=="name"else pages.copy()
         if b=="return"and a["probes"]["delayed"]["submitted"]:
             available.insert(0,a["probes"]["delayed"]["sent"])
         measure(t,dict(**spec,branch=b),q,msg,target,available or [""],head,mood(3),a["controls"].get(b))

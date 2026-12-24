@@ -1,5 +1,5 @@
 {
- "combined_count": 187297,
+ "combined_count": 187920,
  "groups": {
   "admit25": {
    "inputs": 48,
@@ -9,7 +9,7 @@
    ]
   },
   "author25": {
-   "inputs": 203,
+   "inputs": 219,
    "modules": [
     "mandate_scores",
     "mandater_scores",
@@ -40,8 +40,25 @@
     "castlinkr_scores"
    ]
   },
+  "bookmark25": {
+   "inputs": 92,
+   "modules": [
+    "dogear_scores"
+   ]
+  },
+  "carry25": {
+   "inputs": 250,
+   "modules": [
+    "leafturn_scores",
+    "pageseal_scores",
+    "turnstiler_scores",
+    "flyloop_scores",
+    "flywake_scores",
+    "flybranch_scores"
+   ]
+  },
   "cycle25": {
-   "inputs": 18,
+   "inputs": 132,
    "modules": [
     "backflow_scores",
     "estuaryr_scores"
@@ -173,6 +190,14 @@
     "postlude_scores"
    ]
   },
+  "exchange25": {
+   "inputs": 99,
+   "modules": [
+    "flyswap_scores",
+    "flypulse_scores",
+    "twinask_scores"
+   ]
+  },
   "focused": {
    "inputs": 953,
    "modules": [
@@ -222,7 +247,7 @@
    ]
   },
   "judgement25": {
-   "inputs": 1500,
+   "inputs": 1590,
    "modules": [
     "tenor_scores",
     "chargewell_scores",
@@ -265,7 +290,7 @@
    ]
   },
   "memory25": {
-   "inputs": 601,
+   "inputs": 646,
    "modules": [
     "postcut_scores",
     "pagekeep_scores",
@@ -275,14 +300,14 @@
    ]
   },
   "paper25": {
-   "inputs": 336,
+   "inputs": 360,
    "modules": [
     "scrollback_scores",
     "roledrop_scores"
    ]
   },
   "port25": {
-   "inputs": 53,
+   "inputs": 102,
    "modules": [
     "homeport_scores",
     "tidalpost_scores",
@@ -291,7 +316,7 @@
    ]
   },
   "reason25": {
-   "inputs": 677,
+   "inputs": 724,
    "modules": [
     "pagewire_scores",
     "linehold_scores",
@@ -299,6 +324,13 @@
     "relaytimer_scores",
     "pairtime_scores",
     "secondpost_scores"
+   ]
+  },
+  "shape25": {
+   "inputs": 0,
+   "modules": [
+    "flyfold_scores",
+    "twinaskr_scores"
    ]
   },
   "story25": {
@@ -327,7 +359,7 @@
    ]
   },
   "strength25": {
-   "inputs": 211,
+   "inputs": 325,
    "modules": [
     "inrush_scores",
     "estuary_scores",
@@ -372,7 +404,7 @@
    ]
   },
   "writing25": {
-   "inputs": 442,
+   "inputs": 490,
    "modules": [
     "plotline_local",
     "plotline_scores",
@@ -383,46 +415,46 @@
    ]
   },
   "writingdesk25": {
-   "inputs": 231,
+   "inputs": 263,
    "modules": [
     "writelink_scores"
    ]
   }
  },
- "increment": 42009,
+ "increment": 42632,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7413,
-   "digest": "3fd0d532b7c8df64068ced65b3a56985f7ecf1b08987a357aa555b398cd0d7c8",
+   "count": 7423,
+   "digest": "e9bca43da4706fd3f2380220e432470d92df17ac43f6c70747062b0262dde8e5",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7322,
-   "digest": "d885f1c19252143d8c1037b6f85ab0b07221dd7567c9570116b751e0055444ac",
+   "count": 7368,
+   "digest": "ccb040bd667cdf17ea7f81c5048eab2b2eaa52cde8d1dad270962062bfe9579e",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7432,
-   "digest": "13170f110831f2f46a6fb8da87e34aed4cfe3ab378f7f0720cc4a51ae68ca51a",
+   "count": 7434,
+   "digest": "e6b0e8cc4ac3d160f691ccaa26366dab35209384543f65cfce9e3ae59d642bbd",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 6840,
-   "digest": "a8dcdbfea8cfceaca2afb634031b46621ceb8942817133bcb681e3895dc4ecd7",
+   "count": 6862,
+   "digest": "f19de517644f466fef2bd366e4f55e0786dad796976aff5934ead9275ac10bd3",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7295,
-   "digest": "f002b4369dd43b95f566ec3159c8f6d605cbc9e9e6b566b56112f59a627dbf95",
+   "count": 7251,
+   "digest": "ec78f7be2fb94f66ccf1b9c3702d73d64a8bb4907d9e8e2eda71e8d28370c009",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 5707,
-   "digest": "73e0825e95e9916c6eda181f44aeefdbec48a9439d3380669fccde8416fdb907",
+   "count": 6294,
+   "digest": "3b61cc8ee72f96a33ee1761059ea01a0350d042d0c83fc64dc0cbf116d41a4c1",
    "file": "supplement_inputs_06.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "a2e5977cbca4c78324a79fa0dccb2f6820c1730e7ef0d9859b1b7eecc8f5c8c8"
+ "receipt": "bc26725fa5db97843db4a3a64e608ad651c695416eedaf97f6cdaf3f86f11be0"
 }

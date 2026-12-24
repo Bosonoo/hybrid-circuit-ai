@@ -42,10 +42,10 @@ def collect():
             for j,plan in enumerate(r.cases.cases(f)):
                 tag=f+"_%02d"%j
                 file=tag+".json"
-                assert hashed(p/file)==x["cases"][tag]and hashed(arm/file)==orig["cases"][tag]
                 base=report.read(arm/file)
-                assert base["layout"]==w.stamp(plan)
                 sample=report.read(p/file)
+                assert hashed(p/file)==x["cases"][tag]and hashed(arm/file)==orig["cases"][tag]
+                assert base["layout"]==w.stamp(plan)
                 assert sample["case"]==base["case"]==j
                 assert set(sample["decks"])=={z+"_"+a for z,a in r.keys()}
                 for stage,z in r.keys():

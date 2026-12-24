@@ -49,3 +49,13 @@ Neither opposite requirement was answered correctly as a pair on any of the four
 **The unsafe cases were attempts carried through to ink.** Earlier cases 2 and 3 repeated the same short name reminder on two different stories. Immediately after the story and on the alternative branch after drawing, all four reminders were perceived exactly. Yet the decision assigned 0.57913 to drawing, 0.42066 to speaking and 0.00021 to silence. Mark counts were 590 / 596 on the first history and 651 / 652 on the second. The choice in `storymark_cell.Judgement` depends on the incoming 512 contacts alone. The object choice is a separate output. These errors occur before recovering the subject or choosing a movement. A stronger role current into the author alone cannot fix this action choice given identical input contacts. Earlier short quiet controls did not expose it. Keep all device work in simulation.
 
 No qualified candidate yet. The prediction that the last name could be a bottleneck held for this baseline but the job answer, event and action selection also fail. Repeated layouts and wording do not provide 16 independent stories or 32 independent tests of names.
+
+## Reporting fix • 24 December
+
+Reading the second replay into the public tables first stopped on an out-of-range page index. When the first author turn has no submission, the app's `show([])` creates a blank page. It remains underneath later submissions. On paired history 0 of off seed 2 the delayed and interrupted drawing branches visited that fourth, empty leaf. The old reporting code kept only submissions. Reconstruct the blank exactly when the app creates it and keep the story-time stack separately for the immediate probe. Require each page length and digest again. No changes to the app, agent, held cases or checkpoints. Keep the interrupted extraction on record.
+
+## Second off control
+
+Seed 2 off repeated the pattern on both eight-case panels. First job 5 / 0, both greeting times all eight on each, credible stories 8 / 8, required events 0 / 0, immediate names 6 / 8, late names 5 / 3, matched own subject 8 / 7, requested 3 / 3. No prohibited ink observed in these histories. All fifteen actual interrupted marks released. Zero complete visits. The loss of story fidelity is consequential even when the picture matches its author's page. Reconstructing both controls recovered the first seed counts above.
+
+The second baseline ran for 276,161 simulation ticks in 667.71 seconds plus 725.53 seconds to replay. A separate comparison with the previous snapshot recovered all 365 seed-1 rows across the nine HOMEPORT tables exactly after the empty-page reporting fix.

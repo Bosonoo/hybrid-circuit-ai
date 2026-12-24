@@ -22,3 +22,14 @@ The native gate's median permission on a real edit was 0.99367 and 0.99517 with 
 Largest clear-versus-independent-mode discrepancy 0.000001669 and 0.000001431. No changes in decoded answers under the matched modes. The stronger memory claim failed here. Preserving a mistaken old belief for longer can increase its interference. Check the front of the transition before spending more state on retention. A remaining seed cannot change the failed all-seed gate.
 
 Use `python -I -B tidalpost_run.py ROOT i exam` and then `python -I -B tidalpost_run.py ROOT i replay` in the SECONDPOST CPU environment, after INRUSH and its prior controls. Rebuild via `python -I -B tidalpost_scores.py` and independently check the public metrics with `python -I -B test_tidalpost_public.py --public`. All forks, states and raw text remain local.
+
+## Full replay • 24 December
+
+All three seeds, 27,648 condition rows, with their six variants. On the circuit permission fits, three introductions then sixteen distractions, all nine required on a history out of 96 each.
+
+| Wording | Normal | Four linked | Clear | Matched modes |
+|---|---|---|---|---|
+| Familiar | 83 / 95 / 88 | 80 / 94 / 67 | 82 / 94 / 79 | 82 / 94 / 79 |
+| Both changed | 0 / 0 / 2 | 0 / 0 / 1 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+The third fit brings the biggest familiar regression. Linked repaired zero and spoiled 21, clear repaired zero and spoiled nine. Clear and modes gave identical decoded answers including the GRU controls in every seed. The largest numerical difference on seed 3 was 0.0000011921. No variant qualified, including under GRU permission. Seed 3 completed in 252.0 seconds plus 256.3 to replay. Do not substitute these structured tasks for conversation. Long-lived storage can protect mistakes, so improving the evidence that grants permission to change a belief comes first.

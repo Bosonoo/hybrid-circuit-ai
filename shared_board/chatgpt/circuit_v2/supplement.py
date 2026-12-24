@@ -64,7 +64,11 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "strength25":"inrush_scores estuary_scores braidr_scores".split(),
         "cycle25":"backflow_scores estuaryr_scores".split(),
         "port25":"homeport_scores tidalpost_scores soundings_scores typeweight_scores".split(),
-        "admit25":"turnstile_scores headwater_scores".split()}
+        "admit25":"turnstile_scores headwater_scores".split(),
+        "carry25":"leafturn_scores pageseal_scores turnstiler_scores flyloop_scores flywake_scores flybranch_scores".split(),
+        "bookmark25":["dogear_scores"],
+        "exchange25":"flyswap_scores flypulse_scores twinask_scores".split(),
+        "shape25":"flyfold_scores twinaskr_scores".split()}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

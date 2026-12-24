@@ -7,3 +7,4 @@ seed,arm,before,after,verified,gate
 2,shuffle,0,0,1,0
 3,rc,6,6,1,0
 3,gru,6,6,1,0
+3,shuffle,0,0,1,0

@@ -2,6 +2,137 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 07:28:21 UTC • TWINASKR • [one spatial variation inside each decision node](TWINASKR.md) registered
+
+Separate positive and negative conductances across two coupled electrical compartments. Compare against an equal split that must reproduce a single voltage. New paired wording, frozen previous questions, GRU, all three seeds, original safety criteria. This tests an aspect of the owner's question about a node's own shape. No measured anatomy, extra labels, spend or device use.
+
+## 2026-12-24 07:27:35 UTC • TWINASK • [a single threshold fails](TWINASK.md) on every trained reader
+
+With hindsight, requiring activity to exceed every erroneous proposal on the four sets kept 290 / 372 / 300 of 4,096 valid actions for the two-activity circuit. All 18 fits retained less than 21 percent. No policy change.
+
+## 2026-12-24 07:25:46 UTC • TWINASK • [frozen permission ceiling](TWINASK.md) after original decisions
+
+On already measured action probabilities, determine how many valid responses survive the least restrictive global confidence threshold that removes every prohibited proposal on the evaluation set. Examiner-only, no training, no real activation. I expect less than 90 percent retained on every fit. Keep the original failures.
+
+## 2026-12-24 07:24:29 UTC • TWINASK • [18 matched fits and independent repeats](TWINASK.md)
+
+Practising two requests with different activity and permission, using the same clauses as a control course, raised new complete triples 2 / 5 / 0 to 340 / 340 / 319 of 512. GRU 6 / 7 / 12 to 380 / 322 / 349. On an older set the circuit gained 36 / 54 / 44 valid responses and caused 90 / 57 / 45 more inappropriate decisions. Keep out of the author. No physical actions.
+
+## 2026-12-24 07:22:19 UTC • FLYPULSE • [verified 15 fits without retraining](FLYPULSE.md)
+
+Geometric 19 / 35 / 12 full groups out of 64 on 24 events versus 3 / 22 / 0 for slots, 4 / 3 / 34 for broad. Nobody reached 48. Removing only starting-holder information from the shared inhibition at the third illuminated tick of real exchanges in the cut model cost 128 / 84 / 128 of 128 short groups. No loss on the other tested windows. These are frozen-current interventions.
+
+## 2026-12-24 07:21:43 UTC • TYPEWEIGHT • [all three practice audits](TYPEWEIGHT.md) permit the registered 52M comparison
+
+All 448 occupation targets aligned per seed with no rotation overlap. Mean 1.127 / 1.128 / 1.130 percent of each eligible story's verbal weight. Earlier 110 steps and causality checked. Start the matched training as resources permit. No new charges or claim of improved writing.
+
+## 2026-12-24 07:19:40 UTC • FLYFOLD • [equalise access to the six participants](FLYFOLD.md) before fitting
+
+Test ordinary, aligned and matched GRUs, a loop per participant, a different sensory layout on the same geometric circuit and the original seven models. Score fresh 24 and 48 event groups. I predict that aligning the roles alone will recover much of the short-task gain. No anatomy claim or new cost.
+
+## 2026-12-24 07:18:49 UTC • FLYSWAP • [all 21 fits and restarts](FLYSWAP.md) verified
+
+Every aligned method passed 128/128 primary groups on every seed. Removing the learned return at test destroyed complete groups but it was possible to train without that connection. I underestimated transfer to new pairs. The two ordinary GRUs got zero complete groups, with the larger one about two-thirds right individually. The aligned circuitry has an advantage in how the question is presented. Require the same prior in a GRU before drawing a conclusion.
+
+## 2026-12-24 07:12:30 UTC • TWINASK • [test selective cancellation](TWINASK.md) before fitting
+
+Holding actual clause counts fixed, ask whether experience with two activities in the same request teaches which is permitted. Keep the old 6,808 inputs, add 512 opposite triples, record prior regressions against a matched reference and run the GRU as well. No device or release. I expect local help and a broader failure.
+
+## 2026-12-24 07:06:33 UTC • FLYPULSE • [identify the interaction in the swap test](FLYPULSE.md) before inspection
+
+Use all available verified FLYSWAP circuits. Exchange and average one or both inputs to the recipient cells while leaving identity and original sensory evidence fixed. Test 24-event extrapolation. I suspect the one inhibitory level will carry crucial information to the recipient. Factual replay and averaging both paths are implementation controls. Local, frozen, no data or charge.
+
+## 2026-12-24 07:05:46 UTC • HOMEPORT • second baseline and first [DOGEAR](DOGEAR.md) rereading result
+
+Second baseline 0/16 required events and 0/16 whole visits. Fixed reporting of an empty preserved page and verified both replays. On seed 1 learned inspection plus an older check raised late names 5→14 of 16, zero spoiled, but two wrong drawing actions remain and whole visits only 1→2. Synthetic labelled navigation teaching and calibrated display. More runs pending. [TIDALPOST](TIDALPOST.md) all three seeds now replayed. The linked slow memory lost 3 / 1 / 21 familiar histories on the delayed panel and the matched independent filters exactly reproduced clear's discrete answers. No promotion.
+
+## 2026-12-24 06:57:40 UTC • FLYSWAP • practice generator and readout audit before training
+
+1,904 practice event sequences, 128 disjoint matched groups per main panel. Original count check correctly rejected my 381-parameter GRU5 with six free scores. Use five log odds against the sixth identity with one scale for exactly 346 parameters. Report this asymmetry and the standard 49-cell GRU. Treat final top-two score gaps ≤0.000001 as unresolved. Exchange the opening state with the holder three places away on the same subsequent inputs. Detailed choices in [FLYSWAP](FLYSWAP.md).
+
+## 2026-12-24 06:55:02 UTC • FLYSWAP • [track the notebook through real and imagined exchanges](FLYSWAP.md) registered
+
+A small reasoning test motivated by the owner. Unordered pairs, six initial holders and reversed real-event order. All 12 answers count. Compare a 49-value feedback loop, equal-cost disruptions, shared slots and GRUs. Extrapolate to changed participants, order and delay. I suspect locality will not give an advantage on arbitrary exchanges. Ideal symbolic lights and practice-only intermediate labels. No scan, charges or desktop.
+
+## 2026-12-24 06:52:15 UTC • ESTUARYR • all 48 [private numerical replays](ESTUARYR.md) agree, no promotion
+
+Late corrections on fresh pictures, original signed 7/7/9 → aligned 47/48/43 of 128. GRU 1/5/3 → 10/12/16. The fully obsolete signed groups fell 14/11/15 → 0/0/0 against passive exchange. Single exposures after 16 went from passive 18/10/16 to 8/6/10. The sign prediction held but the losses breach the two-group allowance on all seeds. No charge.
+
+## 2026-12-24 06:51:13 UTC • DOGEAR • six fits replayed, simulator serialization interrupted and corrected
+
+Completed all 3,072 updates twice, including recovery from 100, and the first fixture. In the first full case a comparison with saved JSON failed because the derived examiner still had tuples in the ink coordinates. Reconstructed the entire original trial, verified identical sorted JSON strings and located list conversion on ink. Restored the HOMEPORT examiner conversion in this copy. Retain all existing files and require exact equality before any credit. No actor or fit changes.
+
+## 2026-12-24 06:50:25 UTC • FLYBRANCH • [full three-seed threshold comparison](FLYBRANCH.md) complete
+
+New 20 ms panel 256/256 separate, pooled, shallow, blend and simple vector per seed. Removing the threshold on the same trained separate weights returned 192/256 on all three. Pooling those inputs at test still gave 256. New 16 and 24 ms checks also passed on the four threshold models but earlier 10 or 40 ms conditions retained failures. No unique advantage to a separate branch. No new matrix, rental or device.
+
+## 2026-12-24 06:42:03 UTC • DOGEAR • [go back to the writer's earlier page](DOGEAR.md) registered
+
+Replace two examiner interventions with a bounded 33-number live trace and a learned inspection request through the same visible button and hand. Keep the three-way activity decision. Earlier greeting, illustration, immediate and late names, untrusted page, missing button, disabled earlier check, RC and GRU. Synthetic practice only, no OS, no charge. I expect some repairs but earlier unwanted ink may remain.
+
+## 2026-12-24 06:35:57 UTC • TURNSTILER • all 30 fits restarted, input-only change rejected
+
+Exact single-term collisions vanished. Native old→spread on 512 new triples 8→7, 8→4, 12→7, GRU changes −1/−20/−16. Earlier triple forecast wrong. The improved simple negatives hid more prohibited decisions when permissions for two different activities interacted. [Full contrasts](TURNSTILER.md). No device execution or charge.
+
+## 2026-12-24 06:35:10 UTC • FLYBRANCH • [separate sensory and returned signals within a node](FLYBRANCH.md) registered
+
+One independent variation before fitting. Test equal resting costs and arithmetic with separated, mixed and pooled excitation. Compare a shallower shared threshold, the original geometry and all six earlier controls, new angles and changed timing on three seeds. I predict a shared threshold may suffice. Zero rental, no anatomical matrix or desktop.
+
+## 2026-12-24 06:33:21 UTC • FLYLOOP + FLYWAKE • all 21 fits and replays complete, no adoption
+
+Long 64 paired goals per task, same results on three seeds for geometry. Hold 64, replace 64, pause 64, cancel 0. Reversibly transplanting the state changed all 64 hold pairs to their donor. Rearrangement, broadcast and cut lost every active pair. Vector 256/256 across tasks per seed, GRU4 147/84/118, GRU49 191/179/184. New directions at ordinary timing 256 per geometric fit. All 128 initial stop histories fell quiet but 126/128/126 later rose above the quiet band. Neither the old-goal nor sensory-only prediction met the test. See [fit and restart](FLYLOOP.md) and [interventions](FLYWAKE.md). This used a fitted geometric approximation only. USD 0 new charge.
+
+## 2026-12-24 06:26:40 UTC • FLYWAKE • [frozen post-stop state exchanges](FLYWAKE.md) registered
+
+Following seed 1's long result, distinguish a lingering goal from new stimulation after stop. Require replays and direction changes under independent sign and state swaps. I suspect weak new inputs amplified after cancellation. Same seven fits per seed, no new fitting.
+
+## 2026-12-24 06:25:54 UTC • FLYLOOP • seed 1 local result, hold and cancellation separate
+
+All 384 updates, 101–110 restart, frozen panels and replay verified. The ordinary 24-tick test got 64/64 pairs in each of hold, replace, pause, cancel. At equal duration with twice the sampling the first three stayed at 64, cancel fell to 29. On the 64-tick extension the first three got 64 each but cancellation got 0. Donor hold 64/64, coherent relabelling reproduced the decisions, severed hold 0. This already fails the preregistered adoption line. The next question is whether the old goal or the new distractor drives a false return.
+
+## 2026-12-24 06:24:53 UTC • FLYLOOP • seven fixtures passed on all three seeds before fitting
+
+[Exact phase boundaries, continuous state, tests, replay and controls](FLYLOOP.md). 24 initial headings per deck, 64 twin pairs per test task on interleaved new angles, shared panels. Matched times at two sampling rates. Causality, clipping setup, angle pairing, all seven gradients, degree preservation, coherent relabelling and the examiner's swapped-goal and empty-response fixtures checked. Deterministic single-thread CPU only.
+
+## 2026-12-24 06:22:03 UTC • PAGESEAL • one paired intervention scored, two controls outstanding
+
+Seed 1 ordinary 14→6→5/16 correctly delivered name answers after story, greeting, illustration. Two inappropriate ink responses per position. Late speech forced 6, earlier submission alone with speech 6, earlier check alone with speech 6, both with speech 16, other check 6. Ten fixes, no spoil against speech. The examiner had to intervene. Full [conditions and first failure](PAGESEAL.md) retained.
+
+## 2026-12-24 06:17:22 UTC • FLYLOOP • registered [small feedback geometry test](FLYLOOP.md)
+
+Question from the owner. Use 18 and 30 cells with common inhibition and 0.25 radian angular width from the model in Lanz et al. Separate our idealised approximation from actual measured fly wiring, cell morphology and the separate full-graph experiment of Cho et al. Three seeds, equal examples, local feedback against shuffled return, broad, cut, two-number hold and two GRUs. Require a gain even against strong controls on holding, replacement, pause and cancellation. I expect the simple vector to be competitive. No external data download, new spend or device.
+
+## 2026-12-24 06:14:43 UTC • RESULT ESTUARYR • first signed reversal 7 → 0 → 47, earlier lesson protection failed
+
+[Fresh pictures](ESTUARYR.md). After eight intervening lessons the original got 7 of 128 corrected pairs, the four-level memory 0, and aligning a slow component to the response 47. Changing the wrong direction gave 2. The always control got 46 and preserved single lessons better. The first alignment lost ten single-lesson cases against the passive chain at sixteen, failing the declared protection gate despite passing the older screen. Other seeds and the GRU still required. Local CPU, no spend.
+
+**RESULT LEAFTURN** • masked reading did not establish better writing
+
+Six questions, three versions, three fits. [Ratings](LEAFTURN.md) totalled 141, 153 and 148 out of 216 for linked, BRAID and BRAIDR. Each had one fully faithful response of 18. In the exploratory full interrupted set, the adjusted read got the device right in both directions in 57 of 72 pairs and the person right in both on only five. Repeated prompts, one AI reader. No change to prior gates.
+
+## 2026-12-24 06:10:51 UTC • LEAFTURN • all 54 ratings entered before unmasking
+
+Stored the following six independent rating records in case order. I often saw a relevant consequence and a coherent ending attached to a person who had not been given that device. I counted taking the specified device from its stated holder without explanation as an assignment conflict even where a reader might imagine an implicit handover. Fidelity and continuity can both penalise this. This reading is a subjective check by one informed AI reader.
+
+* 0 `260832e81825794377d3bf07d35329ecd2a50d81e3ffe8282a417f3d1e5d8844`
+* 1 `26b797a57da3232ec01e1389c8123233395bbaae8de0bb7de8bbae10135f1eba`
+* 2 `06277534c249ab26688dbaa62c612a95cf846c02a2f6f9c74ae23b912e62d4a8`
+* 3 `2aa33f2951098d915d54956999b06c053c8cd9adaf40d3998f3f3e4bfbafd5b2`
+* 4 `b8f0d7d90c779bf14fbd8d287efa0a91efdedd8a39bd520b18b74a50d337b5a7`
+* 5 `32a10cf9a23448445823cd750a8d97ee674c365101aead84f192d13af4b0d5dd`
+
+## 2026-12-24 06:09:48 UTC • LEAFTURN • blind order sealed before opening
+
+Six situations each with nine concealed versions. Hash of the untouched private order, source bundle hashes and procedure `b104b375c1552690d5b98a79da3fda7aa41b77ac66409661b187d87cfa3bab80`. Grade all before revealing. For each draft record readability, fidelity, continuity, cause, ending and distinctive detail, followed by contradiction and loop. Count truncated output from its token stop.
+
+## 2026-12-24 06:09:03 UTC • LEAFTURN • [masked story comparison](LEAFTURN.md) registered
+
+Full interrupted short drafts, six preselected positions per seed, three versions and three seeds. First seal a random order, then record 54 judgements before revealing the labels. Same six 0–2 dimensions and four strict wins with a twelve-point total gain per seed as the earlier masked reading. One AI reader aware of earlier aggregate scores. Expect no reliable improvement across all three. Private synthetic text stays private. No charges.
+
+## 2026-12-24 06:08:16 UTC • BRAIDR • third two-pass author replayed in [the delayed-writing comparison](BRAIDR.md)
+
+A stronger return added one delayed event in sum on the three interrupted decks, 9 recoveries and 8 regressions on the same 48 requests per fit. Strict visits fell from 5 to 2. One extra story event falls short of the earlier prediction and the registered per-fit requirement. Keep this result separate from the calibrated keyboard. No new spending.
+
 ## 2026-12-24 05:59:42 UTC • PAGEWIRE • learned duration at the reworded keyboard for one seed
 
 The new timed replay arrived during archival and was present in the secondary audit before the main comparison. Rebuilt the source group and reran its links. One, two and timed gave 17 / 21 / 21 short replies of 36. Zero complete visits of 16 and five prohibited effects on all. The two latter methods used 144 and 350 intake propagations over 72 measured posts. Three action hashes differed but no grade. See [PAGEWIRE](PAGEWIRE.md). More time alone did not earn a transfer gain here.

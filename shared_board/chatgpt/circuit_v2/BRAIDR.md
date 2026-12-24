@@ -14,3 +14,9 @@ Two-pass return stories, 48 opportunities per author. Stronger delayed evidence 
 On return, exact name answers 0 → 0 and 37 → 39. Strict visits 0 → 0 and 4 → 2. The second writer repaired one whole visit and spoiled three. Improved retrieval by itself failed to give the four extra delayed events and worker matches required for either author. The expectation of that margin on at least two seeds can no longer be met. Keep collecting the remaining results. [TYPEWEIGHT](TYPEWEIGHT.md) examines how much the original training objective rewards actually writing that one word.
 
 Use `python -I -B braidr_run.py ROOT i arm phase` in the BRAID CPU environment after the three INRUSH screens. For each seed and arm in twice, once, plain, gru use phases check, exam, replay. Run `python -I -B braidr_scores.py` then `python -I -B test_braidr_public.py --public`. Settings and learned parameters are identical to the respective BRAID runs. The difference in this replay is one live effective mass value and how the next post uses it.
+
+## Third writer and all paired main runs
+
+The last replay of twice completed. On the same interrupted cases 10 → 11 of 48 stories met the event check (4 repaired, 3 spoiled), 11 → 12 had the worker, 45 → 43 the tool, 45 → 46 the consequence. Chosen names were 2 → 2 (2 repaired and 2 spoiled). Earlier occupation answers held at 34, greetings at 48 and whole visits went from 1 to 0. Earlier and unfamiliar immediate story events were the same 40 and 7 of 48 as before.
+
+Across three repeated panels the total interrupted events went from 31 to 32 (9 repaired, 8 lost). The whole visits fell from 5 to 2. Exact name replies 39 → 41. Practice sentences made up 1,029 of 1,224 and 1,026 of 1,244. Different sentence counts make the percentage shift hard to interpret. This is evidence against promoting the revised read on this test. The scores measure named story details, with repeated histories. Read full stories separately for prose quality.

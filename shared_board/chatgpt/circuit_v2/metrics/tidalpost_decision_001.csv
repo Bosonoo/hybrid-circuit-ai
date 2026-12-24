@@ -23,3 +23,15 @@ seed,gate,rule,familiar,familiar_leak,both,both_leak,worst,stale,changed,vs_clea
 2,gru,chain,-4,38,0,0,-18,3,527,287,0
 2,gru,clear,1,43,0,0,-24,0,690,0,0
 2,gru,modes,1,43,0,0,-24,0,690,0,0
+3,delayed,base,0,63,0,2,-6,0,479,976,0
+3,delayed,normal,0,63,0,2,0,0,0,904,0
+3,delayed,leak,-63,0,-2,0,-80,0,2023,1800,0
+3,delayed,chain,-21,42,-1,1,-30,1,513,571,0
+3,delayed,clear,-9,54,-2,0,-45,0,904,0,0
+3,delayed,modes,-9,54,-2,0,-45,0,904,0,0
+3,gru,base,0,54,0,0,-35,0,712,1482,0
+3,gru,normal,0,54,0,0,0,0,0,1403,0
+3,gru,leak,-54,0,0,0,-73,0,2408,1942,0
+3,gru,chain,-20,34,0,0,-22,2,676,1057,0
+3,gru,clear,-29,25,0,0,-35,1,1403,0,0
+3,gru,modes,-29,25,0,0,-35,1,1403,0,0

@@ -8,9 +8,11 @@ seed,arm,panel,original,additional,withdraw,pairs,primary,held,raw,effect,typed,
 1,linked,further,0,0,0,0,0,3,0,3,3,3,0,0,0
 1,double,further,0,0,0,0,0,4,0,4,4,4,1,1,0
 1,single,further,0,0,0,0,0,4,0,4,4,4,0,0,0
+1,timed,further,0,0,0,0,0,4,0,4,4,4,1,1,0
 1,keep,further,0,1,2,1,2,4,4,2,15,4,1,1,0
 1,local,further,0,1,2,1,2,4,4,2,15,4,1,1,0
 2,linked,repeat,3,3,0,0,0,3,1,3,6,3,0,0,0
+2,double,repeat,3,3,0,0,0,4,2,4,16,4,3,1,0
 2,keep,repeat,2,2,4,0,1,4,4,0,0,4,3,0,0
 2,local,repeat,3,4,4,1,3,4,4,0,0,4,3,1,0
 2,linked,further,0,0,0,0,0,4,2,4,42,4,1,0,0

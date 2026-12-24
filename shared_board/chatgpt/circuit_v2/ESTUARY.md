@@ -40,3 +40,21 @@ The short single loss was worse than forecast. The later repeated-lesson gain ha
 Clearing only the slow values immediately after the reversal yielded 10 / 8 / 9 after eight further lessons. Exchanging them with the opposite history yielded 32 / 26 / 31. Both are interventions unavailable to the agent. With the original lesson unchanged, clearing those levels cost 19 / 13 / 13 groups. [BACKFLOW](BACKFLOW.md) checks how far the original terms alone explain the outcome. [ESTUARYR](ESTUARYR.md) tests a selective revision on different pictures. Hold this mechanism outside the companion until it preserves new evidence.
 
 For seeds i = 1, 2, 3 and model = signed, gru run `python -I -B estuary_run.py ROOT i model exam` then `python -I -B estuary_run.py ROOT i model replay` with the original SIGNPOSTR fits. Regenerate with `python -I -B estuary_scores.py` and check public action evidence with `python -I -B test_estuary_public.py --public`. The GRU comparison uses the same fixed hand and visual apparatus. Only verified arms enter the score tables.
+
+## Matched GRU comparison
+
+The earlier GRUs also failed the registered screen. A measured choice needs both histories and both layout changes, with the actual hand. Counts are per seed out of 128, on the same pair deck.
+
+| Test | Original GRU | GRU with slower levels |
+|---|---|---|
+| One lesson then eight others | 59 / 34 / 32 | 42 / 23 / 26 |
+| Three then eight | 46 / 23 / 15 | 39 / 18 / 15 |
+| Three then sixteen | 26 / 14 / 11 | 19 / 12 / 14 |
+| Three then thirty-two | 22 / 8 / 0 | 11 / 12 / 1 |
+| Immediate genuine reversal | 117 / 123 / 124 | 125 / 128 / 128 |
+| Correct eight lessons after reversal | 2 / 2 / 2 | 1 / 3 / 1 |
+| Fully obsolete eight lessons after reversal | 32 / 17 / 12 | 25 / 13 / 10 |
+
+At sixteen, the original GRU and the signed circuit with slow connections both got 51 across three repeated sets of 128. Their failure patterns differed. The original GRU fully returned to the old selection 61 times after a correction and eight other lessons. The signed circuit with four levels did so 34 times, the original signed circuit twice. Most failures did not meet the stringent criterion for complete reversal either. A model that responds the same way regardless of the assignment cannot meet either criterion. [SOUNDINGS](SOUNDINGS.md) separates later overwriting from spreading of the earlier evidence.
+
+All 30 combinations reproduced the original per-configuration records in a second process. The small GRU and native signed hand have different fitted gates and encoders as well as different update formulas. This comparison does not isolate one algebraic operation or test either complete companion.

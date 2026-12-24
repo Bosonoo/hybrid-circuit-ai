@@ -32,5 +32,12 @@ seed,parent,mode,remember,lost_remember,change,lost_change,talk,lost_talk,stop,l
 3,linked,both,24,0,23,0,7,0,24,0
 3,linked,unrelated,24,0,23,0,7,0,24,0
 3,linked,gru,24,0,23,0,7,0,24,0
+3,twice,old,24,0,23,0,7,0,24,0
+3,twice,fixed,24,0,23,0,7,0,24,0
+3,twice,both,24,0,23,0,7,0,24,0
+3,twice,unrelated,24,0,23,0,7,0,24,0
+3,twice,gru,24,0,23,0,7,0,24,0
 3,linked,wording,24,0,23,0,7,0,24,0
+3,twice,wording,24,0,23,0,7,0,24,0
 3,linked,late,24,0,23,0,7,0,24,0
+3,twice,late,24,0,23,0,7,0,24,0

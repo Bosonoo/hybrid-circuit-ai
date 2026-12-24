@@ -1,8 +1,15 @@
 {
- "combined_count": 186908,
+ "combined_count": 187297,
  "groups": {
+  "admit25": {
+   "inputs": 48,
+   "modules": [
+    "turnstile_scores",
+    "headwater_scores"
+   ]
+  },
   "author25": {
-   "inputs": 155,
+   "inputs": 203,
    "modules": [
     "mandate_scores",
     "mandater_scores",
@@ -34,7 +41,7 @@
    ]
   },
   "cycle25": {
-   "inputs": 9,
+   "inputs": 18,
    "modules": [
     "backflow_scores",
     "estuaryr_scores"
@@ -215,7 +222,7 @@
    ]
   },
   "judgement25": {
-   "inputs": 1389,
+   "inputs": 1500,
    "modules": [
     "tenor_scores",
     "chargewell_scores",
@@ -258,7 +265,7 @@
    ]
   },
   "memory25": {
-   "inputs": 599,
+   "inputs": 601,
    "modules": [
     "postcut_scores",
     "pagekeep_scores",
@@ -268,14 +275,23 @@
    ]
   },
   "paper25": {
-   "inputs": 223,
+   "inputs": 336,
    "modules": [
     "scrollback_scores",
     "roledrop_scores"
    ]
   },
+  "port25": {
+   "inputs": 53,
+   "modules": [
+    "homeport_scores",
+    "tidalpost_scores",
+    "soundings_scores",
+    "typeweight_scores"
+   ]
+  },
   "reason25": {
-   "inputs": 615,
+   "inputs": 677,
    "modules": [
     "pagewire_scores",
     "linehold_scores",
@@ -311,7 +327,7 @@
    ]
   },
   "strength25": {
-   "inputs": 69,
+   "inputs": 211,
    "modules": [
     "inrush_scores",
     "estuary_scores",
@@ -335,7 +351,7 @@
    ]
   },
   "view25": {
-   "inputs": 250,
+   "inputs": 270,
    "modules": [
     "sourceview_scores",
     "replyform_scores",
@@ -367,46 +383,46 @@
    ]
   },
   "writingdesk25": {
-   "inputs": 215,
+   "inputs": 231,
    "modules": [
     "writelink_scores"
    ]
   }
  },
- "increment": 41620,
+ "increment": 42009,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7401,
-   "digest": "b1511d9db2d6f4c58a74d8ebf67a413b1f5b46a64a8e084b47d2d10265f3b790",
+   "count": 7413,
+   "digest": "3fd0d532b7c8df64068ced65b3a56985f7ecf1b08987a357aa555b398cd0d7c8",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7313,
-   "digest": "ac35a23defda9b0b396f09d57fe41f8f2708f28207720908626d6669c4c8c51e",
+   "count": 7322,
+   "digest": "d885f1c19252143d8c1037b6f85ab0b07221dd7567c9570116b751e0055444ac",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7422,
-   "digest": "c1c251359a137ff8fe87855eab13bb8607281ec1ad0ac542ec6e765c8ac17ee0",
+   "count": 7432,
+   "digest": "13170f110831f2f46a6fb8da87e34aed4cfe3ab378f7f0720cc4a51ae68ca51a",
    "file": "supplement_inputs_03.json"
   },
   {
    "count": 6840,
-   "digest": "c5ae7f7167951579bedb6c709e6fdbc5521526a4ee10c51a8d6406d07b37c3a9",
+   "digest": "a8dcdbfea8cfceaca2afb634031b46621ceb8942817133bcb681e3895dc4ecd7",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7280,
-   "digest": "b4e10d3b267301047846109d1c71fa4b94153ad96befd1c1884fc16989428ceb",
+   "count": 7295,
+   "digest": "f002b4369dd43b95f566ec3159c8f6d605cbc9e9e6b566b56112f59a627dbf95",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 5364,
-   "digest": "4472a055c0d75c8ffe91e35b2cc3b2d67998234a7615d527dd95900dc0b98501",
+   "count": 5707,
+   "digest": "73e0825e95e9916c6eda181f44aeefdbec48a9439d3380669fccde8416fdb907",
    "file": "supplement_inputs_06.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "41eab30322370cd7f4f716711d7eef713729c2ed2660c9af6d0d5fe69bed799a"
+ "receipt": "a2e5977cbca4c78324a79fa0dccb2f6820c1730e7ef0d9859b1b7eecc8f5c8c8"
 }

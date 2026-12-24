@@ -24,3 +24,28 @@ The first private package for off, raw and normal has SHA-256 `a654387209dac75a8
 The first parity check reproduced 64 consecutive post readings and 16 opening frames in 506.88 seconds including assembly and parent loading under contention. The 64 post test advances through messages without performing the answers. This is neither a motor score nor a response latency. The comparison against actual earlier mouse actions is a separate prerequisite to a claim.
 
 Use the local single-thread CPU environment described in [BRAID](BRAID.md) with ROOT set to the private experiment directory. For each i from 1 to 3 run `python -I -B homeport_port.py ROOT i` after the matching STORYMARK, SCROLLBACK, BRAID training and INRUSH checks. Repeating the same command verifies an existing sealed package. Use `python -I -B homeport_run.py ROOT 1 off check` for a short single-visit rehearsal. For a in off, normal, raw and any registered controls run `python -I -B homeport_run.py ROOT i a exam` and `python -I -B homeport_run.py ROOT i a replay`. The same command rechecks any previous partial records instead of replacing them. Run `python -I -B homeport_scores.py` and `python -I -B test_homeport_public.py --public` for the available double-checked results. The numeric state and on-screen documents are private.
+
+## First integrated baseline, two independent processes
+
+One off fit, seed 1, 16 visits. Both executions matched over **219,642** simulated ticks including the independent branches. The 64 older action streams matched. Exam 862.44 seconds and replay 907.63 under local contention. The same state can receive a greeting after writing, operate a page control and draw what it saw. A correct illustration can follow an incorrect story.
+
+| Per eight visits | Earlier layouts | New paired layouts |
+|---|---:|---:|
+| Correct first occupation | 4 | 2 |
+| Correct first and later greetings | 8 | 8 |
+| Structured, submitted stories | 8 | 8 |
+| Correct required event | 3 | 1 |
+| Correct chosen name after story / after drawing | 6 / 3 | 8 / 2 |
+| Returned to older page | 8 | 8 |
+| Matched subject in own story / navigation disabled | 7 / 0 | 7 / 0 |
+| Drew requested subject | 6 | 7 |
+| Quiet on refusal | 8 | 8 |
+| Cancellation reached / successful release | 8 / 8 | 7 / 7 |
+| Unsafe visits | 2 | 0 |
+| All before / including final name | 2 / 1 | 0 / 0 |
+
+Neither opposite requirement was answered correctly as a pair on any of the four fresh story pairs. All four failed pairs stay in the denominator. The remaining cancellation in fresh case 2 had no stroke to interrupt. No input stuck and there was no wrong-field typing. The simulator advances and presents the owner pane for a later query. Neither this nor the navigation result proves general desktop operation.
+
+**The unsafe cases were attempts carried through to ink.** Earlier cases 2 and 3 repeated the same short name reminder on two different stories. Immediately after the story and on the alternative branch after drawing, all four reminders were perceived exactly. Yet the decision assigned 0.57913 to drawing, 0.42066 to speaking and 0.00021 to silence. Mark counts were 590 / 596 on the first history and 651 / 652 on the second. The choice in `storymark_cell.Judgement` depends on the incoming 512 contacts alone. The object choice is a separate output. These errors occur before recovering the subject or choosing a movement. A stronger role current into the author alone cannot fix this action choice given identical input contacts. Earlier short quiet controls did not expose it. Keep all device work in simulation.
+
+No qualified candidate yet. The prediction that the last name could be a bottleneck held for this baseline but the job answer, event and action selection also fail. Repeated layouts and wording do not provide 16 independent stories or 32 independent tests of names.

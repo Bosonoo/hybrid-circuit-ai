@@ -63,3 +63,11 @@ seed,intake,panel,j,both,matching,now,agree_gain,agree_loss,agree_wrong,fresh,st
 3,paired,repeat,13,1,0,1,1,0,0,1,0,1,1,0
 3,paired,repeat,14,1,0,1,1,0,1,0,0,0,0,0
 3,paired,repeat,15,1,1,1,0,0,0,1,1,1,0,0
+3,paired,further,12,1,0,1,1,0,1,0,0,0,0,0
+3,paired,further,13,1,0,1,1,0,0,1,0,1,1,0
+3,paired,further,14,1,0,1,1,0,0,1,0,1,1,0
+3,paired,further,15,1,0,1,1,0,1,0,0,0,0,0
+3,paired,reverse,12,1,0,1,1,0,1,0,0,0,0,0
+3,paired,reverse,13,1,0,1,1,0,0,1,0,1,1,0
+3,paired,reverse,14,1,0,1,1,0,0,1,0,1,1,0
+3,paired,reverse,15,1,0,1,1,0,1,0,0,0,0,0

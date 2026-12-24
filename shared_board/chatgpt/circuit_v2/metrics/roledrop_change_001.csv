@@ -2,9 +2,9 @@ seed,arm,kind,start,end,ask,lost,gained,fixed,spoiled,heard,missed,write,query,d
 1,gru,role,38,0,4,38,0,4,0,0,0,1,0,0
 1,gru,tool,36,1,14,35,0,13,0,0,0,1,1,0
 1,gru,signal,44,2,8,42,0,6,0,0,0,1,0,0
-1,once,role,19,0,4,19,0,4,0,0,0,0,0,0
-1,once,tool,40,4,14,36,0,10,0,0,0,1,0,0
-1,once,signal,36,2,8,34,0,8,2,0,0,1,0,0
+1,once,role,19,0,4,19,0,4,0,48,0,0,0,0
+1,once,tool,40,4,14,36,0,10,0,48,0,1,0,0
+1,once,signal,36,2,8,34,0,8,2,48,1,1,0,0
 1,plain,role,40,0,4,40,0,4,0,0,0,1,0,0
 1,plain,tool,1,0,14,1,0,14,0,0,0,0,1,0
 1,plain,signal,0,2,8,0,2,8,2,0,0,0,0,0
@@ -14,9 +14,9 @@ seed,arm,kind,start,end,ask,lost,gained,fixed,spoiled,heard,missed,write,query,d
 2,gru,role,45,0,7,45,0,7,0,0,0,1,0,0
 2,gru,tool,43,0,23,43,0,23,0,0,0,1,1,0
 2,gru,signal,38,0,8,38,0,8,0,0,0,1,0,0
-2,once,role,13,0,7,13,0,7,0,0,0,0,0,0
-2,once,tool,42,1,23,41,0,22,0,0,0,1,1,0
-2,once,signal,20,0,8,20,0,8,0,0,0,0,0,0
+2,once,role,13,0,7,13,0,7,0,48,0,0,0,0
+2,once,tool,42,1,23,41,0,22,0,48,0,1,1,0
+2,once,signal,20,0,8,20,0,8,0,48,0,0,0,0
 2,plain,role,0,0,7,0,0,7,0,0,0,0,0,0
 2,plain,tool,0,0,23,0,0,23,0,0,0,0,1,0
 2,plain,signal,0,0,8,0,0,8,0,0,0,0,0,0
@@ -32,6 +32,6 @@ seed,arm,kind,start,end,ask,lost,gained,fixed,spoiled,heard,missed,write,query,d
 3,plain,role,0,0,17,0,0,17,0,0,0,0,1,0
 3,plain,tool,0,0,21,0,0,21,0,0,0,0,1,0
 3,plain,signal,0,0,18,0,0,18,0,0,0,0,1,0
-3,twice,role,34,4,17,30,0,13,0,0,0,1,1,0
-3,twice,tool,17,18,21,6,7,8,5,0,0,0,0,0
-3,twice,signal,42,1,18,41,0,17,0,0,0,1,1,0
+3,twice,role,34,4,17,30,0,13,0,48,3,1,1,0
+3,twice,tool,17,18,21,6,7,8,5,48,1,0,0,0
+3,twice,signal,42,1,18,41,0,17,0,48,0,1,1,0

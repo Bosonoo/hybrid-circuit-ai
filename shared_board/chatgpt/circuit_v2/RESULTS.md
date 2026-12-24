@@ -1,5 +1,21 @@
 # Circuit V2 development results
 
+## First continuous HOMEPORT control • 24 December UTC
+
+[HOMEPORT](HOMEPORT.md) replayed the first 16 synthetic visits across 219,642 simulator ticks and matched 64 earlier action streams. The writer submitted all sixteen stories. It returned to an older page 16 times after an interruption and drew a subject it had used 14 times, versus zero with navigation disabled. The current hand is restricted to twelve practised illustrations. The simulator provided the new posts and panes.
+
+The account, action and safety failures matter more for V2.5. Six opening occupation answers, four required story events and **one whole visit** succeeded. The writer could deliver its chosen name 14 times after writing and five after drawing. Two visits led to ink on spoken-answer requests. [TURNSTILE](TURNSTILE.md) traced one action-selection error to unseen adjacent phrases exciting unrelated learned channels. A simple intervention repaired this question across all three original gates but also raised unwanted activity elsewhere. It does not qualify as a fix.
+
+In [BRAIDR](BRAIDR.md) the first two authors passed along better evidence before speaking but delivered 14 and 7 required events in 48 interrupted requests versus 13 and 8 before. [TIDALPOST](TIDALPOST.md) found strong resistance to **genuine** rephrased changes before the longer-term memory had a chance to help. [PAGESEAL](PAGESEAL.md), [TYPEWEIGHT](TYPEWEIGHT.md), [HEADWATER](HEADWATER.md) and [SOUNDINGS](SOUNDINGS.md) isolate the separate causes. No integrated promotion.
+
+## A useful memory can preserve a mistake • 24 December UTC
+
+In [ESTUARY](ESTUARY.md), an electrical hand learned from visible outcomes. After three demonstrations followed by sixteen unrelated lessons it remembered the right choice on 3 / 1 / 2 of 128 tests. Four communicating timescales brought that to 20 / 20 / 11. The original GRU scored 26 / 14 / 11. The two totals of 51 successes each refer to the same 128 pairs repeated across three fits. Each success requires both opposite lessons and both left-right layouts. At eight intervening lessons the slower circuit failed to improve retention. Teach a genuine reversal and then eight other lessons and it fell from 10 / 5 / 5 to 0 / 1 / 1 **correct**. No candidate passed. [BACKFLOW](BACKFLOW.md) measures an older influence coming back. [ESTUARYR](ESTUARYR.md), [SOUNDINGS](SOUNDINGS.md) and [TIDALPOST](TIDALPOST.md) separate selective correction, later writes and transfer to words.
+
+The writer can sometimes go back and use what it wrote. In [SCROLLBACK](SCROLLBACK.md) it illustrated the object on its previous page on 7 / 8 / 6 of eight requests after an intervening conversation. Hiding the page controls left 0 / 0 / 0. Changing the page changed the illustration on the eligible cases. The GRU navigation comparison matched it. Only 2 / 0 / 0 met the whole task. The simulated companion had a reason to look for an illustration and learned how to operate supplied controls. This does not establish that an unrestricted writer senses its own uncertainty and chooses to reread.
+
+[HOMEPORT](HOMEPORT.md) tests the next combined 52M checkpoint on the same task and eight rerolled visits. The earlier [INRUSH](INRUSH.md) improvements concerned internal forecasts. [BRAIDR](BRAIDR.md) measures what reaches the page, including failed follow-ups. The objective remains a [single V2.5 visit](V2_5.md), with earlier skills, cancellations and unwanted actions checked independently. No qualification for V3, real desktop control or open-ended writing yet.
+
 ## What improved in the same companion • 23 December UTC
 
 [BOOKROOM](BOOKROOM.md) completed **13/96** visits with linked relationships, up from **8/96**. The improvement was confined to the earlier wording. With further wording the score fell from 2/48 to 1/48. Both versions delivered 22 of 24 requested stories. Only two before and three after met the content test. Two new unsafe turns remain a separate reason to reject this version. These are three seeds on repeated simulated histories with a calibrated reader.

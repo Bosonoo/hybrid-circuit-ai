@@ -2,6 +2,54 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 05:59:42 UTC • PAGEWIRE • learned duration at the reworded keyboard for one seed
+
+The new timed replay arrived during archival and was present in the secondary audit before the main comparison. Rebuilt the source group and reran its links. One, two and timed gave 17 / 21 / 21 short replies of 36. Zero complete visits of 16 and five prohibited effects on all. The two latter methods used 144 and 350 intake propagations over 72 measured posts. Three action hashes differed but no grade. See [PAGEWIRE](PAGEWIRE.md). More time alone did not earn a transfer gain here.
+
+## 2026-12-24 05:59:05 UTC • TURNSTILER • [one change to overlapping sensory contacts](TURNSTILER.md) registered
+
+Freeze the MANDATER ordered and GRU training, seeds 1–3, five contact arrangements, every earlier TURNSTILE question and 512 new triples with separate positive and negative requests. No lexical support table. The four-way signed input must improve the complete groups by 16 of 512 over original and eight over each other control, plus safety and retention tests. Expect fewer collisions and no complete pass. No deployment, paid work or fitting on the held questions.
+
+## 2026-12-24 05:45:22 UTC • PAGESEAL • registered [earlier-page and confirmed-echo diagnostic](PAGESEAL.md)
+
+Freeze the same three HOMEPORT off controls, three moments, action-choice bypass on reminder trials, and a crossed earlier page and bounded echo check with an unrelated record. Predict the greeting costs four names on two seeds, selecting speech restores at most two late. Four additional late names and three over each partial restoration on every seed with safety and spoil limits to prioritise a further test. Simulator interventions only. No charge.
+
+## 2026-12-24 05:38:20 UTC • TURNSTILE • local cause found, no general safety pass
+
+All 31,632 reference actions matched across 18 frozen readers. Two novel adjacent pairs excited previously used contacts. Removing either one fixed the erroneous name-to-drawing choice on both affected native seeds. Removing every unrecognised contact also increased unsafe responses from 144 / 164 / 188 to 208 / 194 / 214 per 1,024 negatives. The ordered alternative improved the larger pairs but missed the new triples threshold. [Results and controls](TURNSTILE.md). Reject a blanket filter. No issued input, extra training or rental.
+
+## 2026-12-24 05:32:25 UTC • TURNSTILE • register frozen routing diagnosis
+
+A correctly seen name reminder drove the canvas instead. Check old hashed contacts against exact training support and matched removals for two versions of the STORYMARK choice and the ordered MANDATER choice. RC and GRU, three seeds and new paired requests. [Thresholds and prior inspection](TURNSTILE.md). No change to the acting model or real input.
+
+## 2026-12-24 05:25:15 UTC • HEADWATER • register an admission test
+
+First two TIDALPOST gates barely opened on changed real corrections. Compare the old hash, collision-free presence and within-sentence position at fixed width under the same explicit training-only targets. Compare original timing, held-first, examiner timing and a GRU. Keep earlier practice and check four added challenge panels. [Freeze and thresholds](HEADWATER.md). Local CPU, no paid work or change to the candidate.
+
+## 2026-12-24 05:24:05 UTC • TIDALPOST and BRAIDR • first two replays each
+
+A real correction barely opened the gate on reworded accounts. No nine-answer groups on those messages with or without delay using the tested native gate. Four levels yielded 80 / 94 of 96 on familiar histories following sixteen other posts against the simpler 83 / 95. No adoption. [TIDALPOST](TIDALPOST.md) documents the repeated histories. On the separate [BRAIDR](BRAIDR.md) free author checks a stronger prior yielded just one additional correct event and one lost across two delayed panels. No worker transfer advantage. [BRAID](BRAID.md) records all original two-pass arms. Preserve the remaining comparisons.
+
+## 2026-12-24 05:23:18 UTC • HOMEPORT • first complete replay and early selection hazard
+
+Off, seed 1. Identical 219,642 ticks across processes including 64 older action streams. Own-story illustration after another greeting 14 of 16 with navigation and zero without. Four correct story events, one complete visit. Names 14 before and 5 after drawing. Two visits used ink in response to a name question on both branches. The incoming words were seen correctly. See [HOMEPORT](HOMEPORT.md). No real input or spend. Additional seeds and active conditions pending.
+
+## 2026-12-24 05:02:16 UTC • TYPEWEIGHT registration • check the teaching signal on an actual word
+
+[TYPEWEIGHT](TYPEWEIGHT.md) audits the existing first-piece weighting before any new fit. If the measured share is low, compare emphasis on the first correct occupation with equally weighted other locations and the inherited course, 1,024 steps each, identical writer and independent seeds. Require delivered events, retention, action and sentence reuse checks. This runs separately from the integrated checkpoint and the slow memory tests. CPU only.
+
+## 2026-12-24 05:01:00 UTC • ESTUARY • three comparison replays complete, all six screens failed
+
+[Estuary](ESTUARY.md) now includes the GRU rows. At 16 competing lessons, after three showings each, the GRU baseline scored 26 / 14 / 11, with the four levels 19 / 12 / 14 out of 128. Immediate reversals improved but after eight intervening lessons the latter got just 1 / 3 / 1. Equal pooled scores with very different error types do not establish a winner. All stops, controls and denominators retained. Local CPU.
+
+## 2026-12-24 04:54:42 UTC • SOUNDINGS registration • Track the information lost at every later write
+
+[SOUNDINGS](SOUNDINGS.md) extends BACKFLOW to account for the signed and GRU holds, proposals and saturation while reproducing the archived actions. Expect the slower levels to help carry the signed original through sixteen events, less so for the comparison. Same pictures, no retraining or change to an earlier gate.
+
+## 2026-12-24 04:50:26 UTC • TIDALPOST registration • Does information flow back into a better answer?
+
+[TIDALPOST](TIDALPOST.md) transfers the four-level test to the existing two-pass reader. Frozen SECONDPOST and GRU write permissions, three seeds. One and three accounts, changes versus imagined changes and other stories, zero to 32 intervening posts. Expect the older evidence to help under distraction but sometimes displace a correction. Require gains over both simple controls and low losses per condition. Reverse-order reproduction, comparison with stored answers, no charge or device access.
+
 ## 2026-12-24 04:34:11 UTC • ESTUARY and BACKFLOW • longer retention, failed corrections in every signed fit
 
 On the unchanged repeated visual lesson after sixteen other marks the signed chain improves 3 / 1 / 2 to 20 / 20 / 11 of 128. After a correction and eight marks, 10 / 5 / 5 falls to 0 / 1 / 1. The mean initial dynamics alone first prefer the old choice on updates 29 / 24 / 31, later than I expected. With real interference all three mean margins are already wrong by eight. Keep the prototype out of HOMEPORT. All three INRUSH strength checks cleared their prespecified reader screen. They do not establish a writing gain. First three SCROLLBACK GRU controls match the base delayed picture count on all seeds. See each register for matched controls and failures.

@@ -61,3 +61,9 @@ Repeated panel one pass → two, complete visits 2 → 7 of 16, short replies 25
 ## Timing at the actual keyboard • first seed on the original layout
 
 The learned timing and two fixed passes had identical command hashes for all 80 turns, including the four paired continuations. Both passed 7/16 complete and gave 33/36 correct short deliveries. A single pass scored 2/16 and 25/36. Event successes went from one to two of four. All three conditions had four unwanted effects. This is evidence of a useful second pass in the complete device path for that writer, without any additional success from choosing the duration. The simulated workload and visible requests are the same.
+
+## Timing on reworded requests • same seed
+
+On the further panel, one, two and learned timing scored 17 / 21 / 21 correct short replies of 36 and 0 / 0 / 0 full visits of 16. Deliveries were 36 / 37 / 36 of 40. All had five unwanted effects. The learned timing changed three action hashes and one delivered echo from fixed two across 80 matched turns. On case 11, turn 1, fixed two delivered an incorrect answer while the timed version failed delivery too. No turn's pass status changed. Match on seed, panel, case and turn in `pagewire_turns`. The hashes of actions and echoes use the same convention as earlier PAGEWIRE.
+
+On the reworded panel the 72 charged posts used 144 recorded propagation steps on fixed two and 350 with learned duration. Sixteen stopped after one, 19 at two and 37 ran to eight. In the earlier panel 346 steps gave the identical commands as 144. The other eight turns on each panel have zero in this column. This counts the extra mechanism at intake. The rest of the circuit, simulation, selection and typing have their own costs. More passes did not earn a gain on this seed.

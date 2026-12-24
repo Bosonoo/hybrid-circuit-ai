@@ -23,3 +23,15 @@ seed,panel,control,prior,after,delta,repaired,spoiled
 2,unknown_take,early,28,71,43,43,0
 2,unknown_take,wrong,0,71,71,71,0
 2,unknown_take,gru,61,71,10,15,5
+3,take,linked,4,58,54,54,0
+3,take,early,48,58,10,19,9
+3,take,wrong,0,58,58,58,0
+3,take,gru,64,58,-6,6,12
+3,fresh_take,linked,2,66,64,64,0
+3,fresh_take,early,52,66,14,27,13
+3,fresh_take,wrong,0,66,66,66,0
+3,fresh_take,gru,63,66,3,11,8
+3,unknown_take,linked,1,66,65,65,0
+3,unknown_take,early,32,66,34,43,9
+3,unknown_take,wrong,0,66,66,66,0
+3,unknown_take,gru,67,66,-1,10,11

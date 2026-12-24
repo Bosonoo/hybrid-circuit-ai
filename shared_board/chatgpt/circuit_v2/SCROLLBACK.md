@@ -64,3 +64,11 @@ done
 ```
 
 Seed one first used `scrollback_fit.py` with `check`. Initial `scrollback_run.py` exam stopped after persisting the first numeric point set. The JSON round trip represented point pairs as lists and the grader expected tuples. The switch to the existing STORYMARK codec in `scrollback_io.py` checks the same digest and the original file. A first relative launch also stopped at an omitted import before any scoring. Corrected before measurement. The original `prime` / `again` interruptions remain intact. The installable parameter set is the sealed STORYMARK base plus 885 or 857 route parameters bound by a combined digest. They are loaded as one policy in the evaluator. Navigation adds 16 or 12 recurrent levels, a visual indicator and one selected route. It never calls a second author. Simulated time here means counted control ticks, not measured human reaction time.
+
+## Three replayed writers on the delayed illustration request
+
+The eight starting stories per seed included seven, eight and six that left a recognisable subject on the page. Every one of these 21 was illustrated correctly after the greeting. With navigation controls hidden there were zero successful returns. The delivered pictures followed the exchanged page on all 21 eligible visits. Only two, zero and zero whole visits passed. Having a subject on a page does not imply the writer followed the original request. All three seeds typed all eight greetings. The first two GRU comparisons have the same 7 and 8 delayed recoveries. This is limited to the supplied simulator, familiar controls and generated stories, with correlated visits and numerical swaps. The earlier navigation failures and the quiet and stop controls matter as much as these examples.
+
+## Navigation controls
+
+All three base GRU navigators now also reached 7 / 8 / 6 of eight page-matched pictures per seed with the same writers. The complete groups were 2 / 0 / 0. Hiding the page controls left zero matched pictures on each delayed run in both families. This supports the usefulness of the page. It gives no basis for preferring electrical navigation to this GRU comparison. Unusable pages and an extra drawing when no unique object could be scored are retained in the records.

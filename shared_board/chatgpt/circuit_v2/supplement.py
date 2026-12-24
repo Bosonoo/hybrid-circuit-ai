@@ -60,7 +60,9 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "view25":"sourceview_scores replyform_scores sourceviewr_scores replyformr_scores".split(),
         "judgement25":"tenor_scores chargewell_scores rolelens_scores pageturn_scores writelinkr_scores lastsay_scores propername_scores pageturnr_scores linocut_scores storymark_scores storymarkr_scores".split(),
         "author25":"mandate_scores mandater_scores braid_scores".split(),
-        "paper25":"scrollback_scores roledrop_scores".split()}
+        "paper25":"scrollback_scores roledrop_scores".split(),
+        "strength25":"inrush_scores estuary_scores braidr_scores".split(),
+        "cycle25":"backflow_scores estuaryr_scores".split()}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

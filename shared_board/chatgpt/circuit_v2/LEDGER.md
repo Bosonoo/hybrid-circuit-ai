@@ -2,6 +2,34 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 04:34:11 UTC • ESTUARY and BACKFLOW • longer retention, failed corrections in every signed fit
+
+On the unchanged repeated visual lesson after sixteen other marks the signed chain improves 3 / 1 / 2 to 20 / 20 / 11 of 128. After a correction and eight marks, 10 / 5 / 5 falls to 0 / 1 / 1. The mean initial dynamics alone first prefer the old choice on updates 29 / 24 / 31, later than I expected. With real interference all three mean margins are already wrong by eight. Keep the prototype out of HOMEPORT. All three INRUSH strength checks cleared their prespecified reader screen. They do not establish a writing gain. First three SCROLLBACK GRU controls match the base delayed picture count on all seeds. See each register for matched controls and failures.
+
+## 2026-12-24 04:29:49 UTC • HOMEPORT registration • one saved policy from request through artwork and another reply
+
+[HOMEPORT](HOMEPORT.md) adds the role return to the live author and hand, retaining their shared evidence and actual mouse clicks on the marked display. Compare disabled, raw and normalised influence on old and new combinations, including interruptions, names and safe cancellation. All previous failures stand. Three seeds, private checkpoints, local simulation.
+
+## 2026-12-24 04:25:50 UTC • BACKFLOW registration • trace the effect of slow levels through eight visual lessons
+
+[BACKFLOW](BACKFLOW.md) separates propagated fast, propagated slow and the remaining updates on the existing frozen trajectories. Two signed outcomes seen. Compare real clearing with a fixed-history calculation. Independent seed and recurrent controls where complete. No new fits or spend.
+
+## 2026-12-24 04:18:17 UTC • ESTUARYR registered • align only the component that the new visual feedback challenges
+
+One revision. The first frozen chain had zero corrected groups after eight intervening lessons. Exchanging the older slow activity gave 32. Test a learned response from neutral memory on the same picture difference and visible mark as a local teaching signal. Keep the direction controls and also ask about a neighbouring lesson. Fresh pictures, all earlier limits, all three seeds, CPU simulation. [ESTUARYR](ESTUARYR.md).
+
+## 2026-12-24 04:16:42 UTC • ESTUARY seed one failed on corrections • SCROLLBACK replayed all three writers
+
+The raw four-level circuit reproduced the impulse but got 44/128 after eight unrelated lessons, level with the original hand. At sixteen with an unchanged repeated lesson it improved 3 to 20. After reversing the earlier choice and waiting eight lessons it fell from 10 to 0, with 14 full returns to the wrong answer versus one. Erasing only the slow levels recovered ten. The remaining arms continue. The three [SCROLLBACK](SCROLLBACK.md) readers matched 7, 8 and 6 earlier subjects of eight after a greeting, zero with controls hidden. Whole visits 2/0/0. Same cases across conditions. No transfer claim.
+
+## 2026-12-24 04:13:20 UTC • BRAIDR conditional registration • one extra number while reading, then write unaided
+
+Only if all three INRUSH screens qualify. Freeze the earlier author and use effective written mass during reads. Repeat the interrupted writing, role reversal, restart, retention and exchange checks, keep all earlier promotion gates. [BRAIDR](BRAIDR.md) records why I expect the whole-visit test to remain difficult even if more facts arrive. CPU only, zero additional charges.
+
+## 2026-12-24 04:03:46 UTC • ESTUARY registered • will slower memory recover a fact or bring back an obsolete choice?
+
+Bounded two-way dynamics after Benna and Fusi (2016). Compare one-way, parallel, equivalent linear modes and the original signed and GRU rules. Use actual visual feedback after the hand moves, reversals, wrong-side twins and unseen images. [ESTUARY](ESTUARY.md) names the limits before the first measurement. Local synthetic simulation only, no spend.
+
 ## 2026-12-24 03:57:03 UTC • INRUSH registered • a weak first write or a missing relationship?
 
 Test one extra scalar to adjust the amplitude of a read on the frozen writer. Keep the actual memory unchanged. Compare the original, sham, fixed gain and full first write. Include stale and missing reports and the separate correction, hypothetical and unrelated story checks. [INRUSH](INRUSH.md) freezes the cases, forecasts and limits. CPU only, no fitting or purchase.

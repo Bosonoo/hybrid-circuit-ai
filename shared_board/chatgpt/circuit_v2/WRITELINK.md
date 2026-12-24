@@ -68,3 +68,7 @@ Linked / two / one / current in seed one, with 48 histories per form. Correct fa
 ## First complete controls • one fit is insufficient
 
 The GRU interaction control on the same first author had 34 / 7 / 15 of 48 correct events in common, far and return conditions, respectively. Zero delayed exact names and zero complete returns. The two-pass connection got seven more event successes on return than one pass and one fewer than the linked parent. It did not beat the GRU. Seed two once got 36 / 6 / 8 and 42 delayed names. Some outcomes are dominated by the starting author. All conditions are retained. The [revision](WRITELINKR.md) completed its twelve fitted checks at this cutoff. The comparison requires the actual generations.
+
+## Second comparison
+
+On common, changed and interrupted stories the second two-pass writer got 36 / 1 / 5 events of 48. Its linked parent had 33 / 8 / 7 and the GRU 33 / 7 / 11. Two complete interrupted returns including the chosen name, against five for the parent and six for the GRU. Transferring the returned state never moved the group count on this particular delayed deck. More returned evidence in itself did not protect the event. See [ROLELENS](ROLELENS.md) and [INRUSH](INRUSH.md) for where some of the information goes.

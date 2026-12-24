@@ -1,0 +1,4 @@
+seed,model,direct,immediate,retain,parallel,oneway,modes,stale,opposing_histories,revise,slow_remove,slow_swap,old_without,screen
+1,signed,0,11,0,14,34,14,13,46,-10,19,33,-10,0
+2,signed,0,14,-10,9,23,6,8,24,-4,13,25,-7,0
+3,signed,0,9,-5,14,31,9,11,30,-4,13,31,-8,0

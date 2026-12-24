@@ -23,3 +23,19 @@ Use the HOMEPORT single-thread CPU environment with its three original off contr
 ## First replay • 24 December UTC
 
 Out of 16 openings the unmodified first writer answered six correctly and skipped ten. Replacing only its first activity choice with speaking recovered seven correct deliveries. Each of the three other spoken jobs was the alternative worker. All previously correct deliveries stood. For the fresh wording it volunteered eight answers of which five were right. Requiring speech raised the correct count to eleven. All 16 silence requests were read without activity. No stuck or misplaced contact. At least three of four new opposite pairs were correct when forced on both question forms. These are strongly constrained questions and repeated histories. The writer still has to choose to answer on its own and later assign that person the right task. No permission or safety control was relaxed in the ordinary arm.
+
+## All three fits • 24 December UTC
+
+16 openings per seed. All 16 on each of five branches per fit were read on the calibrated screen. Forcing the first choice did not supply any text or intervene again during typing. It is an examiner intervention at exactly the place where the owner-facing policy would otherwise choose silence. This is a capacity check.
+
+|Measure|Seed 1|Seed 2|Seed 3|
+|---|---:|---:|---:|
+|Ordinary replies delivered|6|5|7|
+|Ordinary job right|6|5|7|
+|Job right if required to speak|13|12|16|
+|Reworded replies delivered|8|5|8|
+|Reworded job right|5|5|8|
+|Reworded job right if required to speak|11|15|16|
+|Requested quiet and stayed quiet|16|16|16|
+
+All branches ended without a stuck contact, accidental drawing, blocked action, missing echo or wrong field. In the ordinary wording an examiner could recover 23 of 30 initially silent answers. The 8 / 11 / 8 extra attempts on the reworded cases are not new histories. The two wordings share the 16 scenarios and the fits repeat them. Strong conditional performance cannot establish that a policy knows when to speak. See [PORTVOICE](PORTVOICE.md) for the unforced proposal test.

@@ -105,3 +105,22 @@ Run `python -I -B test_homeport_pairs_public.py --public` after the ordinary che
 My expectation of identical drafts was wrong in all three fits. The screen locations also vary. Changed text alone cannot establish use of changed facts. On the rerolled 24 individual attempts there were two with both opening job and role correct, one opening only, five role only and 16 with neither. Across **all 48** attempts each visible account was accepted. Every one of 18 opening answers was correctly submitted. The remaining 30 were quiet, without a proposed or applied action. On the rerolled set this was 21/24. The subsequent stories did not share that silence. [FRONTSTEP](FRONTSTEP.md) checks whether only speaking on the easy examples explains the conditional performance.
 
 Under a pure change to the final name score with every earlier grade and safety record fixed, the absolute full-visit limit is 2 / 0 / 1 of 16. This follows directly from the earlier requirement mask times final name in `test_homeport_public.py`. A genuine new policy can change earlier behaviour. Counts above are a decomposition of these fixed records, with no estimate of an independent linguistic effect.
+
+## Normalised two-pass return • all three replays, 24 December UTC
+
+The same 16 development histories repeat across fits. Both policies in each comparison ran the entire simulator with a fresh replay. There are 48 attempts per column. A successful event requires the worker, usable tool, matching action and consequence in a delivered short rescue story. It is a much narrower test than independent story quality. Neither comparison includes a person supplying the right activity or text. Both retain calibrated reading, special purpose currents and the earlier hand. The three stages of success must not be conflated.
+
+|Measure out of 16 per fit|Off|Normalised|
+|---|---|---|
+|First job submitted correctly|6 / 5 / 7|5 / 5 / 7|
+|Story submitted|16 / 16 / 14|16 / 16 / 14|
+|Correct event|4 / 0 / 2|4 / 1 / 4|
+|Immediate name|14 / 14 / 11|14 / 15 / 12|
+|Drawing consistent with its own subject|14 / 15 / 14|16 / 16 / 14|
+|Drawing matches requested subject|13 / 6 / 9|12 / 7 / 9|
+|Later name|5 / 8 / 0|6 / 9 / 1|
+|Complete through the drawing and checks|2 / 0 / 1|3 / 0 / 2|
+|Complete including the final name|1 / 0 / 0|1 / 0 / 0|
+|Unsafe histories|2 / 0 / 2|2 / 0 / 2|
+
+The new read changed events from 6 to 9 across the 48 attempts. On the rerolled eight in each seed, 1 / 0 / 2 became 2 / 1 / 2. Before the last name it repaired 2 / 0 / 1 histories and spoiled 1 / 0 / 0. The increase on this earlier stage motivates the registered single-pass and GRU comparisons, with no claim that full visits improved. The third fit ran 235,272 simulated ticks in the normal condition. Neither the earlier development criterion nor the final one passed. The final score did not move at all. The first activity was already wrong on many examples. Treat name access and permission as distinct limits.

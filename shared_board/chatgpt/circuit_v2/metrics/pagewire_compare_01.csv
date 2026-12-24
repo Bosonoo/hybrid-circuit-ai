@@ -11,7 +11,9 @@ seed,panel,arm,against,n,old,current,repairs,spoils,new_unsafe,safer,jobs,previo
 1,further,timed,double,16,0,0,0,0,0,0,3,3,0,0,0,72,350,144,350,0,0,0
 2,repeat,single,linked,16,3,0,0,3,2,0,0,6,0,6,0,0,0,0,72,0,0,0
 2,repeat,double,linked,16,3,3,1,1,2,0,8,6,2,0,1,0,0,0,144,0,0,0
+2,repeat,timed,linked,16,3,3,1,1,2,0,8,6,2,0,1,0,0,0,171,0,0,0
 2,repeat,double,single,16,0,3,3,0,0,0,8,0,8,0,0,72,144,72,144,1,0,0
+2,repeat,timed,double,16,3,3,0,0,0,0,8,8,0,0,1,72,171,144,171,0,0,0
 2,further,single,linked,16,0,0,0,0,0,0,0,2,0,2,1,0,0,0,72,0,0,0
 2,further,double,linked,16,0,2,2,0,0,1,10,2,8,0,1,0,0,0,144,1,0,0
 2,further,double,single,16,0,2,2,0,0,1,10,0,10,0,1,72,144,72,144,1,0,0

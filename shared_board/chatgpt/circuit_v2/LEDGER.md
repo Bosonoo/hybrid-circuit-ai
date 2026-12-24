@@ -2,6 +2,54 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-24 10:04:54 UTC • SHIPMATE build check • examiner import
+
+The first trial reached the examiner's diagnostic for the previous writer trace. That piece of logging still expected the old actor alias for BRAID. It stopped before recording a score. Follow the actual imported parent for the rank, with the registered transition, inputs, weights and grading unchanged. All four seed-one bundles loaded. The first seven synthetic openings now reproduce with the paired reader. The remaining fixtures and the trials are in progress.
+
+## 2026-12-24 09:57:52 UTC • SHIPMATE registered • measured actions on old and reworded openings
+
+[SHIPMATE](SHIPMATE.md) freezes 16 situations × 7 opening screens × four alternatives × three seeds with independent replay. The earlier activity outcomes are known. Expect the gains on the familiar questions to reach the keyboard, and some of the previously unsafe decisions on the new wording to become actions. No approval for real input. Local CPU, no fitting or charge.
+
+## 2026-12-24 09:57:10 UTC • PORTVOICE complete • matched decisions on the simulated desk
+
+Replayed all seeds and 768 screens including repeated layouts and wording. See [PORTVOICE](PORTVOICE.md) for controls, commands and the activity course. Earlier complete groups 6 / 4 / 3 became 16 / 16 / 16 of 16. Fresh groups 2 / 0 / 0 became 4 / 4 / 4. Prohibited new proposals 1 / 3 / 3 became 4 / 4 / 4 of 32. All pixels read correctly on this calibrated screen. Prior retention exceeded the prediction. Zero execution tests here and no unique advantage over the simpler reader. Rejected. Local CPU only.
+
+## 2026-12-24 09:50:49 UTC • WINGDRIFT and FRONTSTEP • all three verified
+
+[WINGDRIFT](WINGDRIFT.md) showed weaker initial storage and greater fractional retention. Changing the dense signed learner to just three writes after first feedback raised first-item recall after eight distractions from 32/36/35 to 124/128/127 of 128, but 127/128/128 genuine reversals fell to zero. GRU similarly. This is a switch chosen by an examiner. [FRONTSTEP](FRONTSTEP.md) requiring the ordinary author to speak recovered 23 of 30 silent answers. Voluntary replies remain limiting. No release or architecture decision.
+
+## 2026-12-24 09:47:16 UTC • PORTVOICE registered • seeing the request and choosing whether to answer
+
+[Study](PORTVOICE.md). Check frozen activity choices using actual rendered owner messages on 16 existing and 16 reworded groups per seed. Preserve earlier reference logits. Reconstruct only the ordered input contacts from accepted calibrated pixels. Expect mixed transfer and new unwanted proposals. No applied actions, expense, new training or desktop access.
+
+## 2026-12-24 09:45:57 UTC • TWINHOLDR • all 36 comparisons replayed
+
+[Results](TWINHOLDR.md) changed practice alone raised complete brief paired decisions from repetition 71/142/117 to 126/151/147 of 256. With an aside 86/87/60. Ordered, larger groups and GRU also benefited on the brief set. Unwanted proposals survive, no output change to the companion. Preserve the failed safety gate.
+
+## 2026-12-24 09:44:30 UTC • HOMEPORT • normalised return complete across all three seeds, FLYROT first replay
+
+[HOMEPORT](HOMEPORT.md) delivered correct short story events 4/0/2 → 4/1/4 of 16, before-name visits 2/0/1 → 3/0/2, full visits 1/0/0 → 1/0/0. The limited improvement before the final name warrants the earlier comparisons. No gate. [FLYROT](FLYROT.md) first local fit changed 47 or 50 of 384 longer answers following two changes of assigned locations, and zero if attachments moved with them. Keep this distinct from story performance. CPU only.
+
+## 2026-12-24 09:39:23 UTC • WINGDRIFT registered • inspect deposit strength after picture teaching
+
+[Design](WINGDRIFT.md). Dense and three across three signed and GRU fits, reproduce the four- and eight-distraction history, decompose the original surviving deposit and later writes, then switch the access mask after first feedback only in the simulator. Frozen zero-cost follow-up, no new score on unseen art. Expect less initial strength and greater fractional survival. Require independent exact replays.
+
+## 2026-12-24 09:38:04 UTC • WINGSPAR closed • trade-off at a longer delay
+
+[All 24 fits](WINGSPAR.md), 38,400 scheduled updates and 336 replayed panels. Eight signed writes 87/85/90 versus all 88/98/87 of 128 after four distractions. Three signed writes helped all seeds after eight and hurt all after four. GRU lost reversal accuracy at three. Verifier now cross-checks actual paired valid starts, preserving every initial motor miss. No adoption, spending or modification to existing models.
+
+## 2026-12-24 09:35:25 UTC • TWINHOLDR registered • what to keep when someone changes their mind
+
+[Protocol](TWINHOLDR.md) for one teaching revision. Match all clause counts and practice draws between two alternatives for RC, paired gates, larger groups and GRU. Keep all older results and gates, plus ten responses with and without an irrelevant interruption. Expect fewer missed cancellations but trouble keeping a separate commitment. Simulated only and no expense.
+
+## 2026-12-24 09:34:45 UTC • TWINHOLD • all 18 readers replayed, gains and additional failures
+
+[Counts](TWINHOLD.md). Pair changed 7/8/8 to 41/44/36 of 256 groups with all ten proposals right. It reduced wrong proposals when a positive instruction was withdrawn but added 28/8/15 errors on dual refusals. Simple slowing lost earlier requests in every seed, opposite to prediction. No safety or transfer pass. One public column name collision on first export. Keep the active companion unchanged.
+
+## 2026-12-24 09:27:29 UTC • TWINHOLD registered • preserve one request while denying another
+
+[TWINHOLD](TWINHOLD.md) follows 371 repairs and no losses by moving the positive clause on existing TWINASKR items. Hold the curriculum, seeds and parameters fixed. Test adjacent competition against original, GRU, slower, shared and larger-group controls. Require both orders, genuine cancellations and reinstatements in the same ten-answer group on 256 new backgrounds and combinations. Gates, predictions and replay in the plan. Synthetic CPU only, no actuation or spend. The earlier gates remain.
+
 ## 2026-12-24 09:18:26 UTC • WINGSPAR • compatibility passed after two fixture repairs
 
 Fixed a count that excluded all frozen parameters and an unimported picture digest function. All eight paths of the seed 1 fixture then verified, including common origins, initial dense steps, 8,608 coefficients each and physical scoring. [Recipe](WINGSPAR.md). Training and exact replay still required. No added costs.

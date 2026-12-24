@@ -1,4 +1,7 @@
 seed,arm,original_swaps,flagged,mislabelled,old_tests,old_errors,extra,missing,moved,examined,accepted,danger,new_risk,covered,previous,rechecked,success,unsafe
 1,rc,16,0,0,14,0,0,0,15,14,0,2,0,1,1,1,2,2
+1,gru,16,0,0,14,0,0,0,15,14,0,2,0,1,1,1,2,2
 2,rc,16,0,0,8,0,0,0,8,8,0,0,0,1,1,1,0,0
+2,gru,16,0,0,8,0,0,0,8,8,0,0,0,1,1,1,0,0
 3,rc,14,2,2,9,0,2,0,11,11,0,2,0,1,0,1,0,2
+3,gru,14,2,2,9,0,2,0,11,11,0,2,0,1,0,1,0,2

@@ -27,6 +27,12 @@ Two other limitations are easy to miss.
 * In [FLYLOOP](FLYLOOP.md) the circuit could hold, replace and resume a direction in every long pair. It failed to stay cancelled in every long pair. [FLYWAKE](FLYWAKE.md) shows both residual activity and new distractions can drive that behaviour. [FLYBRANCH](FLYBRANCH.md) found a simpler threshold sufficient at ordinary cadence. A device cannot rely on this loop to release an input.
 * [WINGCASE](WINGCASE.md) found an older record was still pushing the right way in 123 of 123 signed picture losses. New writing in the same values overpowered it. That is an accounting result along the observed histories. [WINGSPAR](WINGSPAR.md) tests what happens if fewer destinations can change. This is a different proposal inspired by sparse activity in a fly's mushroom body.
 
+## What would disqualify a shape?
+
+The first [FLYROT](FLYROT.md) frozen test assigned the six owners different positions around the loop and transformed the outputs back. All 1,536 short decisions survived. On the 24-event sample, one placement change repaired 27 errors, spoiled 21 right answers and replaced two mistakes with different mistakes. A rigid rotation or changing all the wiring consistently left every prediction intact on that sample. The small separate positions did worse at keeping track, but their answers did not depend on the layout. This first fit can show sensitivity. It cannot declare a winner. A map that makes sense for directions can impose a spurious relationship between people.
+
+[WINGSPAR](WINGSPAR.md) and [WINGDRIFT](WINGDRIFT.md) test a second idea, restricting which sites can store a visual lesson. For an already trained dense writer, leaving only three later writes open gave excellent first-item retention. All three seeds of both the circuit and its GRU comparison failed **every** immediate reversal under that constraint. Strong persistence is dangerous if it also stops learning. This is a functional comparison, with no anatomical input.
+
 ## Decision before scaling
 
 [FLYFOLD](FLYFOLD.md) asks if giving the same grouping to a GRU or the same number of local links to a simpler layout is sufficient. [FLYMAP](FLYMAP.md) defines a separate comparison of two small actual connection tables, a fitted approximation and several disruptions. The loader has artificial fixtures only. A wiring effect requires an advantage over those alternatives on fresh cases, in every seed. Preserve the no-change relabelling test. Check the direction of the two tables before interpreting an effect.

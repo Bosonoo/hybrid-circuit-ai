@@ -26,3 +26,26 @@ The input seal is `4f2e150e4256da3094f076aca58ace831caf1f0758fad48ba22e428a33b80
 ## First compatibility results • 24 December UTC
 
 The first restore read the number of parameters still requiring gradients on a frozen reference, which is zero. Replaced the count with the total stored parameters and required the archived practice count to agree. The second fixture found a missing `stamp` import in this study's copy of the vision grader. Added that original import without changing either model. Kept the checks and reran from the start. All four paths on each of signed and GRU have 8,608 fitted numbers in the tested memory mechanism. Both reconstructed the exact first dense update, made distinct changed updates, and ran and scored eight intervening lessons for each path. No fixture contributes a test result. No reference weights or grades were altered.
+
+## Verification amendment · 24 December UTC
+
+The first replay exposed an incorrect expectation in the public verifier. The two opposite histories for a pair must have the same first press. If the learner misses both, neither can be correct. Of the first 112 replayed panels, the recorded first valid pair counts were 125 on eight panels, 127 on 96 and 128 on eight. Verify the correct initial count against the actual paired valid starts, within 0–128, including all misses in the test denominator. Every original grade and promotion criterion stays in place. This corrects a verifier assumption and changes no model, simulator trial or record.
+
+## All 24 fits • 24 December UTC
+
+Every paired count is out of 128 (both histories, both final layouts). The first two result columns are the fresh interference tests. The last is what happens when the lesson actually changes. Each cell lists seeds 1, 2 and 3. All fit proofs were checked after the 100-step restart and all exam proofs matched the separate replay. No unverified fit was selected. See [per-seed decisions](metrics/wingspar_decisions_001.csv).
+
+|Memory|Permitted updates|Four distractions|Eight distractions|Reversal|
+|---|---|---|---|---|
+|Signed|All 32|88 / 98 / 87|32 / 36 / 35|127 / 128 / 128|
+|Signed|8|87 / 85 / 90|33 / 30 / 38|127 / 128 / 128|
+|Signed|3|86 / 85 / 80|46 / 43 / 37|127 / 128 / 128|
+|Signed|Offset 8|76 / 77 / 59|40 / 30 / 31|127 / 128 / 128|
+|GRU|All 32|92 / 87 / 82|38 / 25 / 46|115 / 98 / 111|
+|GRU|8|87 / 79 / 81|37 / 33 / 44|122 / 124 / 120|
+|GRU|3|90 / 90 / 79|54 / 60 / 57|81 / 70 / 68|
+|GRU|Offset 8|57 / 56 / 62|29 / 22 / 25|108 / 124 / 110|
+
+Eight signed writes repaired 17 / 13 / 19 groups and spoiled 18 / 26 / 16 on the four-lesson test. It beat the offset control but failed the main gain and retention test. My forecast of an occasional gain and an overall miss held. Reversal learning degraded with three GRU writes but my expectation of that trade-off for the signed circuit was wrong. That circuit gained 14 / 7 / 2 groups after eight distractions and lost 2 / 13 / 7 after four. The sparse rule changes both what gets stored first and how much of it remains. Do not call that a universal gain. A small secondary advantage is a reason to check storage strength directly. It cannot support increasing the model size.
+
+In all eight methods per seed, exact sham and restart traces equalled the corresponding fresh single trace, and missing and erased feedback won zero opposite pairs. No held or stray event in any of the 336 panels. All physical activity here is simulator output from the separate earlier SIGNPOSTR apparatus. This does not test a visible document or a companion's lifetime memory.

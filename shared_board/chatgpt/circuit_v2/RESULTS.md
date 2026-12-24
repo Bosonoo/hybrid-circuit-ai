@@ -1,5 +1,13 @@
 # Circuit V2 development results
 
+## Does better memory reach the user? • 24 December UTC
+
+On 16 groups of familiar simulated posts [PORTVOICE](PORTVOICE.md) increased complete activity choices from 6 / 4 / 3 to 16 / 16 / 16 across the three seeds. A simpler ordered reader also solved them. On new wording both reached just 4 / 4 / 4. All three revised fits proposed four unwanted actions on 32 explicit requests to stay quiet. They could read every message exactly. [SHIPMATE](SHIPMATE.md) is the next simulated delivery check. No improvement in prose follows from an activity decision alone.
+
+[Cancellation practice](TWINHOLDR.md) reduced mistakes on an explicit withdrawal from 190 / 102 / 103 to 74 / 70 / 67 of 512. Keeping an earlier request alive through a separate refusal got worse on two seeds. [Sparse picture memory](WINGDRIFT.md) preserved up to 128 of 128 first lessons after eight distractions, but the same manipulation lost every actual reversal. Check whether the model can still accept new evidence.
+
+The [fly-inspired tests](FLY_REVIEW.md) concern limited functions. In [FLYROT](FLYROT.md) a change of otherwise irrelevant locations altered 47 or 50 of 384 answers on the first geometric fit. Simultaneously relabelling the connections left its answers unchanged at this length. This is a reason for caution about putting abstract characters in a compass circuit. The test used artificial wiring. Measured connections remain a separate proposal.
+
 ## What the reader retained and what the wiring changed • 24 December UTC
 
 **Rereading helped a specific follow-up.** In [DOGEAR](DOGEAR.md) the three circuit selectors produced the correct name in 14 / 14 / 10 of 16 later visits, up from 5 / 8 / 0. The small GRU control tied all three. Remove either the previous visual check or the button and all three reverted. The model is asked about its own character and has a marked control. This is narrower than spontaneous browsing while composing. Complete visits reached just 2 / 0 / 0.

@@ -72,7 +72,11 @@ GROUPS={"early":early,"desk":desk,"later":later,"focused":focused,
         "paths25":"flybreak_scores flysettle_scores flysettler_scores".split(),
         "entry25":"frontstep_scores wingcase_scores".split(),
         "reserve25":"dogearx_scores wingspar_scores".split(),
-        "rotation25":"flyrot_scores".split()}
+        "rotation25":"flyrot_scores".split(),
+        "reply25":["twinhold_scores"],
+        "cancel25":["twinholdr_scores"],
+        "exposure25":["wingdrift_scores"],
+        "speaking25":["portvoice_scores"]}
 ROOT=report.HERE/"metrics"
 STAMP="supplement_index.json"
 PREVIOUS=("additional_63","late_63","interim_63","interim_63_2","follow_63")

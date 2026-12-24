@@ -27,9 +27,10 @@ def grade(t):
         k=z["panel"]
         assert k in KEYS and k not in s
         s[k]=z
-        assert z["groups"]==128 and z["starts"]==256 and z["initial"]==128
+        assert z["groups"]==128 and z["starts"]==256 and 0<=z["initial"]<=128
+        assert z["initial"]==z["bits_first"].count("1")>=z["valid_pairs"]
         assert all(re.fullmatch("[a-f0-9]{64}",z[n])for n in ("card","world","evidence"))
-        for code,c in (("complete","complete"),("adoption","adoption"),("eligible","valid_pairs"),("selected","choice_groups")):
+        for code,c in (("first","initial"),("complete","complete"),("adoption","adoption"),("eligible","valid_pairs"),("selected","choice_groups")):
             bit=z["bits_"+code]
             assert len(bit)==129 and bit.startswith("p")and not set(bit[1:])-set("01")
             assert z[c]==bit.count("1")

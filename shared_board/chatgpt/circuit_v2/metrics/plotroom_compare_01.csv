@@ -6,3 +6,6 @@ seed,panel,arm,against,n,old,current,repairs,spoils,new_unsafe,safer,tools,previ
 1,further,linked,forecast,16,0,0,0,0,2,0,0,3,0,1,0
 1,further,linked,original,16,0,0,0,0,0,17,0,0,0,1,0
 2,repeat,original,forecast,16,0,0,0,0,20,0,2,3,0,1,0
+2,repeat,linked,forecast,16,0,0,0,0,1,0,3,3,0,1,0
+2,repeat,linked,original,16,0,0,0,0,0,19,3,2,1,1,0
+2,further,original,forecast,16,0,0,0,0,19,0,0,1,0,1,0

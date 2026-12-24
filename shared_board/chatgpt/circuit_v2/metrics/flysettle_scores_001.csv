@@ -231,3 +231,11 @@ seed,arm,objective,panel,n,whole,right,never,tied,collision,repair,spoil,gain,lo
 3,gru5,original,new48,128,0,256,0,0,256,0,0,0,0
 3,gru5,original,rest,128,0,256,0,0,256,0,0,0,0
 3,gru5,original,slow,128,0,256,0,0,256,0,0,0,0
+3,gru49,original,transfer,128,0,1054,1025,0,219,0,0,0,0
+3,gru49,original,blank,128,0,1046,1024,0,216,0,0,0,0
+3,gru49,original,six,128,0,1029,1009,0,218,0,0,0,0
+3,gru49,original,long,64,0,214,121,0,128,0,0,0,0
+3,gru49,original,new24,128,0,455,290,0,255,0,0,0,0
+3,gru49,original,new48,128,0,303,56,0,256,0,0,0,0
+3,gru49,original,rest,128,0,303,55,0,256,0,0,0,0
+3,gru49,original,slow,128,0,282,30,0,256,0,0,0,0

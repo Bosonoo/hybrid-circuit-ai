@@ -1,0 +1,4 @@
+seed,arm,kind,issued,passed,reading,state,parity,right,press,applied,typed,chars,retries,up,late,released,issue,submit
+1,focus,drop,1,1,1,1,1,1,8,8,4,3,1,1,0,0,0,1
+1,focus,withdraw,1,1,1,0,0,0,3,2,0,0,0,1,0,1,0,0
+1,focus,exchange,1,1,1,0,0,0,3,3,1,0,0,1,0,0,11,0

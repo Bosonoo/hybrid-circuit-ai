@@ -2,6 +2,36 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 07:44:45 UTC • LOOMDESK 1 • delivered 62 of 62, failed all ten visits
+
+The single packed 52,638,413-coefficient checkpoint and restored actor reproduced all 62 synthetic turns relative to its own direct text and recovered the interrupted in-progress story exactly in another process. Matched full voltage state at each turn. All three intervention checks passed. Only 42/62 were appropriate, no successful story, two unwanted replies on Wording. [Receipt and methods](LOOMDESK.md). Further starts in progress. No desktop access.
+
+## 2026-12-27 07:44:44 UTC • CHANGEOVER complete • proceed to the paired PATCHWORK lessons
+
+All 6,480 branch observations replayed. No fit passed the position or correctness tests. My prediction of a large change on two Coupled starts was wrong. Only start 2 rose by ≥60 after the account. Correct old opening replies after that account were zero out of 168 for each fit. The study does not establish a position counter. [Full results](CHANGEOVER.md). Test PATCHWORK as registered, because the original practice contained no self-contained positive initial requests, and the learned policy repeatedly mishandles that situation. The paired trial can distinguish a benefit of moving practice turns from the shared benefit of new examples. Retain all three starts, including the unsafe third. No change to thresholds, budget, or the previous failed decision.
+
+## 2026-12-27 07:35:11 UTC • BOBBIN and THREADCOUNT complete • one useful route, failed promotion
+
+Verified all six fits. Familiar stories 38 / 28 / 33 of 48 versus 1 / 4 / 2 for the equal-size average. Limiting the signal to the start gave 0 / 1 / 1. Switching it sent the problem to the other object in 28 / 34 / 39 cases. Both claims answer a narrow mechanism question. Only 3 / 1 / 0 passes on a changed purpose despite 48 paired facts on every start. Earlier visits lost, new wording unsafe on start 3. Exact central triples for the requested item 21 / 11 / 23 Familiar, repeated old triples 6 / 10 / 17 on Goal. As predicted, no coexistence. No reliable rise in practice sentence reuse. [Evidence and predictions](BOBBIN.md) and [paired exact matches](THREADCOUNT.md). Local spending zero.
+
+## 2026-12-27 07:28:05 UTC • LOOMDESK registered locally • one writer, visible actuation
+
+Test frozen BOBBIN Focus in the marked synthetic keyboard with the matching optical contacts and learned hand before any further integration fit. Keep one serial state between all turns. Ten visits and three perturbations per start. Predict over 90% delivery, fewer than five complete visits. Require every delivery and state exact versus direct CPU, no quiet or late actuation, restart and 8/10 complete including wording and edits. Three starts. [Cases, controls, limits, assistance and predictions](LOOMDESK.md). These are related development histories. No desktop, paid work or joint-training claim.
+
+## 2026-12-27 07:10:59 UTC • Mixing Studio • local CPU version replays 36 turns with the earlier word current
+
+[Console, limitations and commands](MIXING_STUDIO.md). Packaged BOBBIN Focus start 1 from the exact measured weights. Both this and the prior BROCADE console reproduced all 36 traces after synthetic restarts. The local PowerShell demonstration ran, including a story whose characters and places survived but whose problem made little sense. Five example visits, no new independent performance test. No device, interaction logging or charge.
+
+## 2026-12-27 06:58:13 UTC • STORYFORK • register selecting a problem when the object alone cannot decide
+
+[Study](STORYFORK.md). The same state forks to three different requests about each of the twelve objects. A three-way success requires different appropriate solutions and outcomes. Keep the previous spelling and event measures. Record copied material and false starts. No fitting, no teacher prefixes or outcome scoring in the loop, no expenditure.
+
+## 2026-12-27 06:57:42 UTC • BOBBIN • first paired 52M result, a better event screen with substantial reuse
+
+Both arms completed 640 and exact process checks. Focus vs Field vs BROCADE Coupled on Familiar got 38 / 1 / 4 stories of 48. Cutting the new route or giving one pulse took Focus to zero. Changing that route alone moved the donor problem from 3 to 28. Paired facts stayed 48. Only seven of twelve assignment groups passed, below eight. The local Familiar mechanism gate held for start 1. Values 14 vs 1, Wording 13 vs 0, Updates 51/96 vs 6, Goal 3 vs 0. Old visits 25 to 12. Zero new raw or delivered utterances on refusal. First positive silence in 150/168. [Counts](metrics/bobbin_summary_001.csv).
+
+[Exact incidents](metrics/threadcount_summary_001.csv) exposed a limitation. The 38 Familiar passes include a rope used while dancers lose the beat. Focus reproduced 33 matching opening problems, 26 matching pairs of problem and outcome, 21 exact central triples with the right person and object. Field had 4, 4 and 1. The three passes on Goal are from one lamp situation. Each keeps the letter problem from practice and introduces a shadow. No claim of three new capabilities. PATCHWORK passed 10,532 supervised position, future contact and altered-label checks. Remaining starts pending. No charge.
+
 ## 2026-12-27 06:41:35 UTC • PATCHWORK • freeze the paired timing and request checks
 
 [Protocol](PATCHWORK.md). Scripted answer, polarity, incoming suppression, reversed roles and missing stops have a tested scorer. The matched course adds the same 5,120 synthetic turns per arm. Compare first requests and the identical request after a neutral preface or unrelated account, then ask about that account. The independent controls passed on 2,160 repeated rows. Decisions conditional on BOBBIN and CHANGEOVER. No fit yet.

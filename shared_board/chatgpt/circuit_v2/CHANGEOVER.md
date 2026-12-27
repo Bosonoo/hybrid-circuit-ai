@@ -24,3 +24,22 @@ Use the BROCADE deterministic environment with the first-stage and BOBBIN receip
     python -I -B changeover_counts.py
 
 The writer condition keeps the prior writer only. Links keeps only the prior association bank. Check both stripped arms against account and cold. Prefix violations are counted per exposed case although a shared prefix was reused.
+
+## Result • all six fits, 27 December
+
+None passed either comparison. Each group contains the same 168 positive first requests, measured in each condition. Totals count requests per fit. The four modified positions are behavioural probes. Degrees of movement in either direction do not estimate the effect of training a new policy.
+
+| Fit | Number spoken cold | Additional after preface | Additional after account | Additional with prior writer only | Additional with prior bank only | Correct cold / after account |
+| --- | --- | --- | --- | --- | --- | --- |
+| BROCADE 1 | 12 | −9 | 3 | −10 | 14 | 0 / 0 |
+| BROCADE 2 | 42 | 27 | 75 | 60 | 57 | 5 / 0 |
+| BROCADE 3 | 68 | −4 | −5 | −19 | 9 | 0 / 0 |
+| BOBBIN 1 | 18 | 1 | 24 | −5 | 29 | 1 / 0 |
+| BOBBIN 2 | 54 | 21 | 61 | 42 | 45 | 7 / 0 |
+| BOBBIN 3 | 26 | 27 | 45 | 23 | 25 | 0 / 0 |
+
+I predicted a rise of at least 60 on two BROCADE starts and retention of two thirds of the rise in the writer alone. Only the second met both. I correctly predicted little useful gain and at least one unwanted response. Starts 1 made four errors each on the negative target comparisons. On start 3 the preface itself elicited a response for every one of the 216 visits on both fits. This repeats the same prefix. There is no evidence of a consistent simple turn counter. An account sometimes elicits speech, yet that speech often answers the wrong question.
+
+The practical decision is to compare placement during training in PATCHWORK. The two arms share explicit ordinary requests and earlier answer labels and differ in their ordering. Earlier practice did not teach a substantive first reply at all. Evaluate actual replies including quiet ones. More attempts alone will be a failure.
+
+[Paired decisions](metrics/changeover_gates_001.csv) · [Per-condition evidence](metrics/changeover_summary_001.csv)

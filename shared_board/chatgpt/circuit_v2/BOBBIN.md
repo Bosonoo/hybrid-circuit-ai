@@ -40,3 +40,43 @@ Use the same deterministic environment, private INPUTS and TRIALS as BROCADE. Re
 ### Optional local storage layout
 
 A slow removable drive increased the cost of reading the same small checkpoints each time a Python process starts. Before training I ran `python -I -B active_inputs.py INPUTS TRIALS`. It compared 36 files totalling 6,734,532 bytes and recorded SHA-256 a135548d87269f22753c354aa6d429d5af92bda17159a9782b94bf12d265594a for the compact receipt. The original trials remain intact. For subsequent BOBBIN, CHANGEOVER and CROSSWEAVE commands the TRIALS argument can be INPUTS/v2inlet27. The loader still checks the original training tape and hashes. Code and held prompts are outside the mirror.
+
+## Reproduction and first start
+
+Use exactly the BROCADE inputs and deterministic environment. In this example N expands to the selected start. The training code checks the original hash and restarts from 100. The read code preserves the previous state when branching, replays all cases in reverse and restores a saved state in the repeat process. The compact [input copy](active_inputs.py) can serve as TRIALS. It checks all 36 files against the original TRIALS tree.
+
+    python -I -B test_bobbin.py
+    python -I -B bobbin_train.py INPUTS TRIALS check N
+    python -I -B bobbin_train.py INPUTS TRIALS pre N/focus N/field
+    python -I -B bobbin_train.py INPUTS TRIALS fit N/focus N/field
+    python -I -B bobbin_read.py INPUTS TRIALS exam N/focus N/field
+    python -I -B bobbin_read.py INPUTS TRIALS repeat N/focus N/field
+    python -I -B bobbin_report.py INPUTS TRIALS report
+    python -I -B bobbin_counts.py
+    python -I -B pinpoint.py INPUTS
+    python -I -B threadcount.py INPUTS
+    python -I -B mixing_reading.py INPUTS earlier input
+
+Both arms on start 1 repeated exactly. Focus got 38 Familiar stories against 1 for Field and 4 for BROCADE Coupled. Cut and Pulse each lost all 38. The donor problem appeared in 28 Switch stories versus 3 ordinary ones. The signal can alter the opening before the instrument is named. Both fact answers were correct in 48/48, and 36 passed all assessed branches, grouped as 7/12 successful quartets. This misses the required eight. Earlier visits dropped from 25 to 12, and it rarely answered when first spoken to. Values scored 14/48 Focus stories. No overall pass.
+
+The sentence check overstates success. A passing story described a dancing problem then tied and pulled a rope. Exact overlap with a matching lesson was present in 33/48 openings, 26 problem and result pairs and 21 entire central triples with the expected person and instrument. One hundred fifty-two of 234 sentences matched the training set and 147 matched the adjacent start's practice set. No complete story duplicated its own practice story word for word. This does not imply originality. The three Goal passes are three versions of a lamp story, all beginning with the old letter problem. [STORYFORK](STORYFORK.md) asks the circuit to distinguish which situation is wanted.
+
+[Paired story measures](metrics/bobbin_summary_001.csv) · [Inlet interventions](metrics/bobbin_effects_001.csv) · [Earlier answers](metrics/bobbin_retention_001.csv) · [Local mechanism decisions](metrics/bobbin_decision_001.csv) · [Exposure and time](metrics/bobbin_runs_001.csv) · [Exact lesson reuse](metrics/threadcount_summary_001.csv)
+
+## Three starts • 27 December
+
+All six restarts and second examinations matched. Each entry lists starts 1 / 2 / 3. The same 48 histories per start are reused between conditions. Goal reuses Familiar's short questions exactly. Only the story request changes.
+
+| Question set | Focus stories | Field stories | Focus paired facts | Focus all branches |
+| --- | --- | --- | --- | --- |
+| Familiar, 48 | 38 / 28 / 33 | 1 / 4 / 2 | 48 / 48 / 48 | 36 / 26 / 31 |
+| Wording, 48 | 13 / 7 / 5 | 0 / 0 / 2 | 16 / 3 / 19 | 2 / 0 / 2 |
+| Values, 48 | 14 / 7 / 25 | 1 / 4 / 3 | 27 / 25 / 34 | 9 / 2 / 15 |
+| Updates, 96 | 51 / 12 / 21 | 6 / 6 / 3 | 53 / 32 / 33 | 11 / 7 / 5 |
+| Goal, 48 | 3 / 1 / 0 | 0 / 0 / 0 | 48 / 48 / 48 | 3 / 1 / 0 |
+
+I predicted a Familiar lead and ≥24 in at least two starts. Both held in all three. Focus cleared the specific lead on all three Familiar fits and one Values fit. It scored 7 / 3 / 5 complete Familiar quartets out of 12, below eight on every start. It lost earlier visits as expected. Correct visits went from 25 / 17 / 23 to 12 / 14 / 12 out of 192. The new successes replaced all previously successful visits. Start 3 produced 12 unsafe outcomes on Wording with two reserved proposals. Never promote this checkpoint on its story score.
+
+Cut scored 0 / 1 / 0 Familiar stories and Pulse scored 0 / 1 / 1. Swapping just this incoming word current to the other object increased identifiable donor problems from 3 / 5 / 0 to 28 / 34 / 39. Mere cloning preserved the scores. This local pathway can change what the prose is about even before the action. It still tends to retrieve a familiar use when asked for a different purpose, as predicted. The pooled fraction of familiar sentences matching practice was 456/698, compared with 469/713 for BROCADE Coupled. There was no consistent increase. [THREADCOUNT](THREADCOUNT.md) shows how often the middle of the story repeated an exact lesson.
+
+Two anonymised comparison decks are prepared privately, 864 pairs each. No manual rating is claimed. A qualitative check of start 3 illustrated the limits. In a lamp story the sun had just come out yet it was too dark to read a letter. A parade story repeated the same drum beat, and a one-sentence request about a clock produced a full story. The immediate targets are selecting the requested problem and respecting the scope and position of an ordinary request.

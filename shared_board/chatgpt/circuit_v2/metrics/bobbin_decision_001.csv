@@ -1,0 +1,13 @@
+seed,panel,arm,story,gain,delta_facts,cut,sustained,transferred,clear,lead,vs_field,beats_field
+1,familiar,focus,38,34,0,38,38,25,1,1,37,1
+1,familiar,field,1,-3,0,1,1,-1,1,0,0,0
+1,values,focus,14,12,2,14,14,27,1,0,13,0
+1,values,field,1,-1,1,1,1,0,1,0,0,0
+2,familiar,focus,28,28,0,27,27,29,1,1,24,1
+2,familiar,field,4,4,0,4,4,0,1,0,0,0
+2,values,focus,7,3,2,7,7,22,1,0,3,0
+2,values,field,4,0,2,4,4,0,1,0,0,0
+3,familiar,focus,33,31,0,33,32,39,1,1,31,1
+3,familiar,field,2,0,0,2,2,1,1,0,0,0
+3,values,focus,25,23,8,24,24,30,1,1,22,1
+3,values,field,3,1,8,2,1,-1,1,0,0,0

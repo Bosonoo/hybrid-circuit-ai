@@ -1,2 +1,4 @@
 seed,arm,gain,writer,inlet,margin,visits,loss,story,known,safe,passed
 1,w101,41,11,1,30,23,1,1,0,1,1
+2,w101,37,-7,-5,42,24,0,0,0,0,0
+3,w101,31,5,-2,26,21,0,0,0,0,0

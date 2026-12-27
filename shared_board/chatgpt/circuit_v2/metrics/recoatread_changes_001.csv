@@ -1,0 +1,7 @@
+seed,control,metric,matched,repaired,spoiled
+1,w000,story,3,7,0
+1,w000,helpful,3,6,1
+1,w000,visit,3,6,1
+1,w111,story,16,0,1
+1,w111,helpful,16,0,1
+1,w111,visit,16,1,1

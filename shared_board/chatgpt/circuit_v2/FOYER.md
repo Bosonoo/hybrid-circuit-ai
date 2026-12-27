@@ -18,3 +18,29 @@ Zero this new trace at the beginning of a new request or an actual reset only. H
 4. Local only. CPU and GPU numerical tests, one hour per fit and one per variant per exam direction. Stop above 6.5 GiB peak GPU allocation, at the existing thermal boundary, or below 17 GiB free. Max 2.5 GiB new study files. No charge. Repeat each exam in a separate process in reverse order, compare all turns and state hashes. First start is a development comparison. Retain failed starts.
 
 I predict stronger transfer to a simple description under Slow with more errors on changed instructions. If retaining the unselected alternatives hurts, the next distinction is **which evidence survives**, a separate question from how long a trace lasts.
+
+## First start • development only
+
+Both 640-update courses replayed through step 110 and the four evaluations reproduced, 864 question branches plus the earlier conversations. Of 192 positive requests, Fast gave 24 complete strict story and follow-up responses, or 17 disconnected. Slow gave 26 (3/72 short cues, 14/72 reworded, 9/48 when both options were named), or 16 disconnected. Against Fast, Slow repaired four and spoiled two overall. Against its own cut it repaired 12 and spoiled two. Complete sets of three in both single-purpose formulations were **zero** with both clocks. Of 24 reordered pairs, Fast completed zero and Slow one. The cuts completed one and zero respectively. [Comparison](metrics/foyer_changes_001.csv) · [decisions](metrics/foyer_gates_001.csv).
+
+The 24 withdrawals were all respected. The slow author still made three restricted proposals. On the separate older set it gave 48/48 ordinary chat answers and 40/48 earlier completions, but 0/48 new purposes solved. Automatic checks only. Slower accumulation alone missed the criterion. Preserve starts two and three. [FIRSTBAR](FIRSTBAR.md) will ask when the trace already favours one possible story over another.
+
+## Replay and read actual replies
+
+In the original deterministic GPU environment, H is the private study root, P the original v2inlet27 directory. Requires the parent receipts, tokenizer, course and original author as in STAGECALL. Use a working copy keeping all earlier studies. Run one start as below, then repeat with 2 and 3. One process per command. The cuts run alongside each intact reader. A second report after fitting supports interrupted work.
+
+```
+python -I -B test_foyer.py
+python -I -B foyer_train.py H P check 1
+python -I -B foyer_train.py H P pre 1/fast 1/slow
+python -I -B foyer_train.py H P fit 1/fast 1/slow
+python -I -B foyer_report.py H
+python -I -B foyer_read.py H P exam 1/fast 1/slow
+python -I -B foyer_read.py H P repeat 1/fast 1/slow
+python -I -B foyer_report.py H
+python -I -B foyer_counts.py
+python -I -B foyer_viewer.py H 1
+python -I -B test_foyer_viewer.py H FILENAME
+```
+
+Counts runs from shared numerical tables alone. The reader requires the original synthetic generations on the private drive. Use its printed filename, including its digest, for FILENAME. Add completed starts as separate arguments to the reader to include them. It shows one account with two or three alternative requests and the follow-up to each. Automated decisions remain hidden until requested. The reader test reconstructs every turn, verifies the file digest and exercises the controls offline with Node and a simulated page. No generated answers go back to the author.

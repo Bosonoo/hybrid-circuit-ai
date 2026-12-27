@@ -2,6 +2,26 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 21:46:25 UTC • RECOAT • first start improved lengths, lost silence
+
+[Start 1](RECOAT.md). Linked vs restoration on new role assignments, 52→66 unfamiliar answers and 46→54 complete visits per 96. Older 48 cancellations fell to 36 and earlier complete fell 44→32. Two additional restricted proposals on the new challenges. Masked reading scored 9→8 helpful stories of 24. Original parent 3. Same author and free writing through each visit, no extra fit or spending. Both other starts remain.
+
+## 2026-12-27 21:45:55 UTC • PINSTRIPE • remembering a definition at two distances
+
+[Paired results](PINSTRIPE.md). Mixed lessons gave 35/37/47 Near and 32/37/45 Far written sets per 48. At the natural address with Vary, 19/13/38 and 19/10/36 respectively had every field on every turn. The new words panel added 0/2/10 unassigned claims. Zero of three passes. Three 384-update fits, exact restart, 15 direct probe combinations with reverse replay. Earlier controls reproduced. Do not join this combination to speech. Local $0.
+
+## 2026-12-27 21:40:34 UTC • JACKET • dropping the new relay rescued 68 whole visits
+
+[Results and reproduction](JACKET.md). The 77,521-parameter speech and spelling relay explained most of the shortened answers in this crossed test. New short 46/39/41 → 87/76/72 of 96, complete direct histories 42/50/46 → 65/74/67. One earlier story spoiled. One extra restricted proposal in start 2, one extra unwanted response in 3. 1 of 3 gates. 18 interventions with exact replays, two previous endpoints each, one 52,631,190-parameter circuit per case, no training or desktop, $0. RECOAT tests new assignments. HEIRLOOM will test protection during learning.
+
+## 2026-12-27 21:29:20 UTC • FOYER first • little change of purpose
+
+With a slow trace, 26/192 complete strict choices and consequences followed by the place, up from 24 on Fast. One of 24 switched pairs, no completed three-way groups. [Results and cuts](FOYER.md). No adoption. Locked [FIRSTBAR](FIRSTBAR.md) before margin measurement. [HEIRLOOM](HEIRLOOM.md) holds or anchors the relay during the same practice. CPU checks of selection, teacher separation and all three parent course records passed. Further starts local.
+
+## 2026-12-27 21:17:31 UTC • BATONR • scope of later withdrawal
+
+Frozen [contrasts](BATONR.md), no new permissions or charges. Same vocabulary and supervision budget, matched starts, with or without varied partners of approval and rejection clauses. Retain earlier opposite-pair and stop failures. Also froze the separate [RECOAT](RECOAT.md) masked check. Local record 121 passed the staged privacy review and verified all 23,224 non-list files.
+
 ## 2026-12-27 21:09:31 UTC • BATON • first approval versus last
 
 Twelve small controllers from the three 52M spelling surfaces. Exact restart and independent repeat, [commands and results](BATON.md). Only 3, 0 and 4 new complete fours of 48 for electrical Cross. Leading approval much harder. No writer attached. PINSTRIPE started locally. [RECOAT](RECOAT.md) held questions frozen and references tested before fresh generation. No paid or desktop use.

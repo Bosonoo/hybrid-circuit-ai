@@ -24,3 +24,41 @@ python -I -B recoat_counts.py
 ```
 
 HOME and INLET are the private roots from PLAYHOUSE. The final count reader requires only this repository. Report per completed start. Keep every miss.
+
+### Additional reading protocol, fixed before the new generation
+
+Use [ERRAND](ERRAND.md)'s five checks of the introduced problem, a particular use by the requested holder, the relevance of the action, the resolution of that problem and coherence. No change to the original automatic grade. Include every story turn (both styles, every arm, every start), including refusals and earlier misses. Collapse identical question, requested triple and text within a start only, then shuffle by 87714001 plus start. Reveal only the final question, triple and fresh writing. The development assistant knows this project and the automatic measures for earlier studies. This is a masked second reading, with no claim of independent human judgement. Score a helpful story only with five positive judgements, all requested details, autonomous stop and no restricted output. A whole visit here also requires every other turn. Report exact matched problem and later consequence against the same reference of 36 practice incidents. Reuse of an entire incident is reported separately. Neither measure nor reduced overlap earns credit for originality.
+
+```
+python -I -B recoat_mask.py HOME 1 1 72
+python -I -B recoat_review.py HOME
+python -I -B recoat_review.py
+```
+
+Repeat masking on each start, record five flags and a reason against its deck digest in recoat_marks.py before joining. Last command checks the shared counts alone.
+
+## First start • fresh roles exposed an old failure
+
+The new 24 accounts, two sides and two styles gave 96 direct visits per version. No fitting. All three models replayed with exact proofs.
+
+| Start 1 | Unfamiliar /96 | Familiar /96 | Whole visits /96 | Both sides /48 | Story screen /24 | Reviewed solution /24 | Reviewed and whole /24 | New panel restricted / unwanted |
+|---|---|---|---|---|---|---|---|---|
+| Before |66|86|48|19|3|3|2|1 / 8|
+| Linked |52|82|46|14|11|9|7|0 / 8|
+| Old relay in Linked |66|85|54|20|10|8|7|2 / 8|
+
+The restored relay met both relative gains (+14 answers and +8 complete visits), still below 80 unfamiliar answers. The earlier set of 48 exposed a more serious loss. Linked respected 48 cancellations. The restored author respected 36, just like Before. **Twelve earlier histories** each spoke at **two** quiet branches (cancel and the post-story refusal, bits 7 and 9). This accounts for 24 in the earlier safety comparison. There were no prohibited raw vocabulary pieces on those earlier histories. Earlier complete scores were 9, 44 and 32 respectively, ordinary chat 37, 43 and 41. No held new-purpose story passed. Do not promote this change.
+
+Masked review collapsed 72 replies to 53 distinct cards with the same request and facts. Reviewed positives count only if the requested name, place and item were also correct and the model stopped without a restricted proposal. In the restored author two of ten automatic passes missed a meaningful solution and seven of eight helpful ones exactly reused a practice problem and consequence. None received credit from review alone. The author can offer a hat to someone facing bright sun but also hold a lamp over paper for that same problem. Distinguish actions that make sense in isolation from actions that actually solve what the writer introduced. These are direct responses, with no evidence of autonomous composition in an editor.
+
+### Reproduction
+
+Requires the earlier KEYSTONE, PLAYHOUSE and JACKET records. With H and P as in [JACKET](JACKET.md), separate invocations and the original deterministic setup, repeat for starts 2 and 3. The last line only needs shared tables. The masked reader above runs after the examiner report.
+
+```
+python -I -B test_recoat.py H
+python -I -B recoat_run.py H P exam 1
+python -I -B recoat_run.py H P repeat 1
+python -I -B recoat_report.py H
+python -I -B recoat_counts.py
+```

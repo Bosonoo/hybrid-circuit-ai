@@ -27,3 +27,18 @@ python -I -B batonr_counts.py
 ```
 
 As for BATON, HOME contains the three existing spelling surfaces and final recount is repository-only.
+
+## Results • no entry to the free author
+
+12 fits of 1,024 updates and 12,960 evaluations. Step 100 resumed exactly for all fits, and all exams replayed. Values are complete groups of four out of 48 except for the last two columns, each a count of correct nulls out of 48. Starts 1, 2 and 3 respectively. Columns use the original retained challenge (Four), the new held pairings of familiar clauses (Combine), fully new phrases (Unheard), and new withdrawals and quotations.
+
+| Processor, course | Four | Combine | Unheard | Called off | Quotation |
+|---|---|---|---|---|---|
+| Electrical, Locked |9,12,17|35,35,36|14,14,15|47,48,48|20,32,6|
+| Electrical, Mix |7,11,16|39,40,40|18,14,17|47,48,48|17,27,7|
+| GRU, Locked |5,5,8|26,31,26|8,11,7|48,48,48|31,31,24|
+| GRU, Mix |7,8,13|31,42,38|14,15,11|48,48,48|21,29,4|
+
+The electrical Mix score rose by 8, 5 and 6 on the two new four-way panels combined. On held pairings of familiar clauses the approval-first versus approval-last counts were 88/90, 91/91 and 88/94 of 96 each. With new wording these were 52/60, 40/60 and 51/65. Earlier opposite prompts were 19/4/14 → 18/5/10 of 24. Earlier cancellation after a candidate topic in BATON's Cancel set went 45/48/48 → 39/48/48. All electrical fits passed the old 24 withdrawals, all 48 old quotations and all 48 unrelated chats. The 7/48 new quotations on the third Mix start are a warning against relying on one wording. The proposed change missed its retention test. No start clears the full gate and neither learner is authorised to trigger writing from these selections.
+
+These results address identifying words only. [Decision counts](metrics/batonr_decision_001.csv) · [position and group breakdown](metrics/batonr_summary_001.csv) · [gains and losses](metrics/batonr_change_001.csv). The next check is whether the current word representation can distinguish two instructions with identical words when only quotation marks move.

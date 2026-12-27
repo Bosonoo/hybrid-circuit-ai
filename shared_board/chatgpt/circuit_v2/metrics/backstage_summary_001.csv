@@ -1,0 +1,3 @@
+seed,version,n,prior,recognised,correct_tool,usable,person,site,stop,thanks,before_thanks,blocked,done,fields,action,outcome,style,foreign,multiple,story_words,violations,sample_changes,replied,ever,waiting,before_reply,bad_start,now_copy,now_word,now_exact,now_active,other_copy,other_word,other_exact,other_active,later_copy,later_word,later_exact,later_active,early_copy,early_word,early_exact,early_active,control_copy,control_word,control_exact,control_active
+1,greedy,48,48,46,44,43,48,48,48,48,48,0,48,46,43,43,46,2,0,2423,0,0,0,48,0,48,0,0,4,0,48,0,0,0,0,0,4,0,48,0,0,0,48,0,0,0,48
+1,draw,48,48,11,8,3,48,48,48,47,48,0,47,35,4,3,28,3,0,1788,0,556,0,48,0,48,0,0,0,0,48,0,0,0,0,0,0,0,48,0,0,0,48,0,0,0,48

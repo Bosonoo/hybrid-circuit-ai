@@ -8,7 +8,7 @@ from heirloom_teach import ARMS
 from playhouse_train import (torch,nn,old,read,save,sha,digest,accel,wire,fingerprint,store,restore,STEPS,rows,
                              c,u,ctl,TRAIN,TOTAL,PORT,frozen)
 
-ROOT="v2heirloom28"
+ROOT="v2heirloom28b"
 
 
 def code():

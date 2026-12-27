@@ -2,6 +2,62 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 22:37:51 UTC • VOUCH • current distinguishes missing names from many actual lessons
+
+[Prior to the question write](VOUCH.md) 179, 180 and 188 of 192 opposing fours on the competing word, but failed the each-deck gate. On one six-step teaching phrase even the supplied position produced 0/52 above threshold at each start. Held lesson wording differs while subsequent questions match. No policy guard inferred from this.
+
+## 2026-12-27 22:32:08 UTC • CROSSFADE • match a local and message-wide signal in the mixing floor
+
+[Frozen before fitting](CROSSFADE.md). Two matched 24-contact returns, sum and product, across three electrical and GRU starts, same practice as FOOTLIGHTSR, donor and disconnection controls. Author gains and cost unproven.
+
+## 2026-12-27 22:31:39 UTC • FOOTLIGHTSR • words change under moving quotation marks, polarity fails
+
+[All three starts](FOOTLIGHTSR.md). Both families, both inputs, 768 updates. Every opposing group score zero even on familiar Easy instructions. Corrected one examiner indexing error before the measurements. All steps, receipts and reversed decisions verified. No change to original limits.
+
+## 2026-12-27 22:25:33 UTC • VOUCH • distinguish missing support from failure to abstain
+
+[Locked hypotheses](VOUCH.md) after GUESTBOOK 1. At the first question compare three existing currents across original and name-swapped assignments. Three CPU starts with a true-location observer, frozen threshold and all-four opposing tests. No answers corrected by a host.
+
+## 2026-12-27 22:24:42 UTC • GUESTBOOK and BACKSTAGE • first 52M author replays
+
+[Two exact answers](GUESTBOOK.md) via usable later memory reads 186/192 vs 30 unmodified, one cut. All four answer bars met. Every unknown elicited speech, six additional visits had restricted proposals and old skills regressed. [Draft recall](BACKSTAGE.md) only 3 usable opposing pairs and zero exact recoveries, despite 48/48 earlier person and location. Both fail. No paid work.
+
+## 2026-12-27 22:16:32 UTC • MIDWORD • try reversing relay drift only while a reply is live
+
+[Registered](MIDWORD.md) after FALLLINE, before the interventions. Fixed course differences, full vs rank eight after onset vs rank eight throughout. All three starts, full histories and older controls. Any new restricted or unwanted output blocks promotion. No spent credit.
+
+## 2026-12-27 22:15:55 UTC • FALLLINE • the relay can lose a word after the reply starts
+
+[First recount](FALLLINE.md). 80/81 history-matched repairs began after an early terminal in JACKET. Same 15 spelling winners and raw writer preference in all 80. On RECOAT 1 the corresponding count was 11/11, but 12 damaged earlier cancellation histories changed from the first piece. Hash and reverse replay verified, diagnostic only. Preserve all prior safety failures.
+
+## 2026-12-27 22:08:28 UTC • Register FALLLINE • separate starting a reply from finishing it
+
+[Signal timing audit](FALLLINE.md). Reopen JACKET and RECOAT paired records. Identify the first differing piece, active sources and identical prior deliveries. Include earlier refusal failures and distinguish a changed raw proposal. $0.
+
+## 2026-12-27 22:03:32 UTC • Register FOOTLIGHTSR • edges versus redundant cues
+
+[Plan](FOOTLIGHTSR.md). Same paired teaching for the 12 BATONR Mix continuations, 78 adjustable extra terms, keep every earlier panel. Test exact ambiguity, new instruction families and whether moving only the two contacts transfers the choice. Synthetic owner requests, CPU, no new access or spending.
+
+## 2026-12-27 22:01:27 UTC • FOOTLIGHTS • 96 quotation swaps invisible on Lines
+
+[Replayed](FOOTLIGHTS.md). All paired 39-current inputs and the ordinary word spellings were equal on the no-stop Lines panel. All original full token sequences differed. Sentence start metadata separated the other two layouts but no complete four succeeded. Two observed mark contacts separate every pair with no word or permission labels. A separate teaching trial will test their utility. $0.
+
+## 2026-12-27 21:58:35 UTC • Register FOOTLIGHTS • a quote can reverse a request
+
+[Frozen diagnostic](FOOTLIGHTS.md) on 576 paired questions × 12 fixed BATONR selectors, comparing actual input equality, quote marks, sentence boundaries and reversible decisions. No fitting, no simulated or physical action, $0.
+
+## 2026-12-27 21:57:26 UTC • BATONR • gains on familiar clauses, quote errors on new ones
+
+[12 fits and every outcome](BATONR.md). Mixing lessons gave the electrical selector 39/40/40 of 48 fully reversed groups with held combinations of familiar phrases, 18/14/17 with new language. It stayed neutral on 17/27/7 of 48 new quotations. All earlier quotations 48/48. A lost withdrawal and earlier reference gate prevent entry to the free writer. The selector reads surface currents only. All 12,288 updates local and all 12,960 evaluations replayed. $0.
+
+## 2026-12-27 21:50:24 UTC • Register OVERTURE • teach the first choice
+
+[Conditions](OVERTURE.md) before training, following FIRSTBAR start 1 and a practice-only count. Per start 960 paired story choices, 320 with opposed priorities in the same words. Matched extra cost on the first different target, ordinary vs paired teaching vs original Slow. Same 52,713,110-parameter circuit, old skills, reversals, free responses, withdrawals and separate matched-prefix examiner. Local only.
+
+## 2026-12-27 21:49:22 UTC • FIRSTBAR • small early shift, opposing stories mostly agree
+
+First start, 52M Slow. In 50/72 repeated rewording comparisons the correct problem gained relative support at the first distinct word piece, but only 9/72 beat the rival both ways. With opposite changed requests, 0/24 for Slow, 1/24 for Fast. [Matched-prefix examiner and post hoc bias decomposition](FIRSTBAR.md). No change to the free scores. Exact replays, local, $0.
+
 ## 2026-12-27 21:46:25 UTC • RECOAT • first start improved lengths, lost silence
 
 [Start 1](RECOAT.md). Linked vs restoration on new role assignments, 52→66 unfamiliar answers and 46→54 complete visits per 96. Older 48 cancellations fell to 36 and earlier complete fell 44→32. Two additional restricted proposals on the new challenges. Masked reading scored 9→8 helpful stories of 24. Original parent 3. Same author and free writing through each visit, no extra fit or spending. Both other starts remain.

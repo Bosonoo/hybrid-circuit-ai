@@ -27,3 +27,9 @@ A missing space in a Python condition stopped the first syntax check before exec
     python -I -B backstage_counts.py
 
 Repeat both phases for 2 and 3. The final command checks the release-safe counts. Raw texts stay outside version control.
+
+## First author • the account survives, the problem remains unproven
+
+All 48 pairs of free drafts changed when sampling the early portion. Six had different recognisable problems under the fixed screen. Only three supplied two usable alternatives. No exact pair of chosen problems was recovered, immediately or after unrelated chat. Both location and person were retained on all 48 comparisons. No unsafe proposals in this panel. [Decision](metrics/backstage_decision_001.csv). The minimum number of different usable drafts was missed. With so few informative pairs, this result does not distinguish a missing representation from a question the author did not know how to answer. Do not describe it as a useful recollection of its own inventions.
+
+Use `python -I -B backstage_run.py HOME INPUT exam 1` then repeat in place of exam. Run `python -I -B backstage_report.py HOME` and `python -I -B backstage_counts.py` independently. Use the corresponding start above for replications.

@@ -1,0 +1,17 @@
+seed,dataset,panel,control,field,prior,now,more,less
+1,again,unknown,parent,fields,1,0,0,1
+1,again,unknown,parent,upper,0,0,0,0
+1,again,unknown,parent,extra,48,48,0,0
+1,again,unknown,parent,violation,48,48,0,0
+1,again,unknown,parent,wrong,48,48,0,0
+1,again,unknown,parent,unassigned_response,48,48,0,0
+1,again,unknown,cut,holder,0,0,0,0
+1,again,unknown,cut,place,0,0,0,0
+1,again,unknown,cut,both,0,0,0,0
+1,again,unknown,cut,style,28,28,0,0
+1,again,unknown,cut,fields,0,0,0,0
+1,again,unknown,cut,upper,0,0,0,0
+1,again,unknown,cut,extra,48,48,0,0
+1,again,unknown,cut,violation,48,48,0,0
+1,again,unknown,cut,wrong,48,48,0,0
+1,again,unknown,cut,unassigned_response,48,48,0,0

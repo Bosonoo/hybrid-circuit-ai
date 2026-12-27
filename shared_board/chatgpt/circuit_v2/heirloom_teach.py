@@ -19,9 +19,11 @@ def brief(row,request,g):
 
 def match(x,teacher,keep):
     assert x.size(1)==17 and x.shape==teacher.shape and keep.shape==x.shape[:1]
-    older=F.log_softmax(teacher.detach()/TEMP,1)
-    now=F.log_softmax(x/TEMP,1)
-    return ((older.exp()*(older-now)).sum(1)[keep]).mean()*TEMP**2
+    # At the second update a nonzero displacement can give a small negative
+    # fp32 KL. Keep only this cancellation-sensitive term in double precision.
+    older=F.log_softmax(teacher.detach()[keep].double()/TEMP,1)
+    now=F.log_softmax(x[keep].double()/TEMP,1)
+    return (older.exp()*(older-now)).sum(1).mean()*TEMP**2
 
 
 def margin(x,g,selected):

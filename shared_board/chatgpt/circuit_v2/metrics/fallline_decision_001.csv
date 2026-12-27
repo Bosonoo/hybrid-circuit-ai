@@ -1,0 +1,5 @@
+deck,seed,n,old,new,gains,loss,matched,prior,early,open,relay,term,switch,same,same15,ready,contact,restricted,extra,lead
+jacket,1,96,46,87,41,0,30,11,30,0,26,30,30,30,30,30,30,0,0,1
+jacket,2,96,39,76,38,1,27,11,26,0,25,26,26,26,26,26,26,1,0,1
+jacket,3,96,41,72,31,0,24,7,24,0,22,24,24,24,24,24,24,0,1,1
+recoat,1,96,52,66,14,0,11,3,11,0,11,11,11,11,11,11,11,2,0,1

@@ -23,3 +23,15 @@ python -I -B firstbar_counts.py
 ```
 
 The last step checks the shareable evidence alone. The examiner results must not be summed with the free outputs.
+
+## First start • replayed
+
+Both alternatives outranked their rival on 10/72 short, 8/72 reworded and 1/24 reversed pairs for Fast. Slow gave 9, 9 and 0 respectively. No pair of reversals followed a swapped request current from an initially correct result. The two replays agreed. Both failed. On the changed goal, the slow author actually finished one pair in free writing even though the diagnostic did not solve one with supplied introductions. Its own introduction or phrasing can take it elsewhere.
+
+### Additional analysis after start 1
+
+Take the signed margins x and y, each correct token minus its rival, for **opposite** goals under one shared prefix. Write s = (x + y)/2, b = (x − y)/2. A positive s means preference shifted toward the target when the goal changed. Both can be right only when s exceeds |b| plus the tie allowance. This is an identity for these two predictions. The common preference can include context, style and practice frequency. It cannot identify a particular faulty node.
+
+For Slow the median signed shift was .040, .091 and .021 logits compared with a median absolute common preference of .717, .608 and .681. In 50 of 72 reworded comparisons the shift favoured the request, vs 48 with the trace zeroed at the question boundary. Only 9 were both right. The medians summarize separate distributions. With changed intent, 14/24 moved towards the target, yet zero passed. An echo that carries some evidence may still be too weak, or already disagree with the purpose. A later intervention must improve free answers too.
+
+`python -I -B firstbar_shift.py --record` rebuilds [this table](metrics/firstbar_shift_001.csv) from the public evidence, omit the flag to verify only. Margins are integer units of 10⁻⁸ logits, ties within 10⁻⁵. Swap lift is half the shift difference between own and donor, summarised by the median. Values are descriptive with repeated branches. See [OVERTURE](OVERTURE.md) for a separate training test.

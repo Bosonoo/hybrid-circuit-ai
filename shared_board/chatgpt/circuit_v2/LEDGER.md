@@ -2,6 +2,50 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 21:09:31 UTC • BATON • first approval versus last
+
+Twelve small controllers from the three 52M spelling surfaces. Exact restart and independent repeat, [commands and results](BATON.md). Only 3, 0 and 4 new complete fours of 48 for electrical Cross. Leading approval much harder. No writer attached. PINSTRIPE started locally. [RECOAT](RECOAT.md) held questions frozen and references tested before fresh generation. No paid or desktop use.
+
+## 2026-12-27 20:57:16 UTC • LENGTHWISE • the same words in another order
+
+[Results](LENGTHWISE.md) over three starts on 12 opposing backgrounds. Across relative to Close recovered 2→120 of 144 Far relationships but 124→55 Near and 250→268 of 432 earlier Wording relationships. No overall success. All 2,304 updates and 32,400 evaluation rows replayed, $0.
+
+## 2026-12-27 20:47:31 UTC • QUARRY • second matched start
+
+[Interim review](QUARRY.md) after 5,120 updates across eight local fits. Second start at layers 12 and 3, 3 and 6 of 48 reviewed, zero in both wider fits. Two borderline cases, lower earlier chat at 3. No consistent advantage. All 325 reading cards and both evaluations replay-checked. Third start pending. $0.
+
+## 2026-12-27 20:42:14 UTC • WORDSPOT • opposite requests assessed with the choice hidden
+
+[Readings](WORDSPOT_READ.md) across 24 repeated setups. 29/144 Evidence stories followed the requested idea and 31 the rejected one. No paired rescue by allowing paraphrases, including 0/67 with both sets of facts. One repair and one spoil against exact problem recognition. Phase cost $0. Keep the primary scores unchanged.
+
+## 2026-12-27 20:34:00 UTC • NAMEPLATE • test the author next
+
+[Vary](NAMEPLATE.md) selected 134/142/144 explicit subjects out of 144 versus 68/54/48 for matched repetition. Losses of 24 explicit or 24 implicit sites on new wording across two starts prevent adoption. Every start met the separate entry criteria. Six local fits, 1,536 updates and replays, zero spend.
+
+## 2026-12-27 20:28:13 UTC • COUNTERPART • crossed requests help some questions, do not hold through the account
+
+[Replayed twelve fits and controls](COUNTERPART.md), 12,288 optimiser steps, no charge. All 16 branches out of 48 accounts Narrow → Cross electrical 4/4/2 → 6/9/7, GRU 1/4/9 → 8/6/9. Older electrical place successes out of 192 changed by +28/+2/−1. Earlier withdrawal errors 6/53/42 → 21/56/54. Stopped before an acting test.
+
+## 2026-12-27 20:22:58 UTC • Register LENGTHWISE • a word can be inside the permitted reach yet outside the practised reach
+
+[Plan](LENGTHWISE.md). Earlier unassisted writing, examiner read of a new definition, first link 2/108 at gap six. Matched rephrasing of the same practice pairs, short or full reach at the same word counts. Retain the electrical writer and history through four reads per turn. Seeds 1–3, CPU, $0.
+
+## 2026-12-27 20:17:50 UTC • Register JACKET • test the three changes behind shorter answers
+
+[Plan](JACKET.md). All eight weight combinations from the two ends of PLAYHOUSE training. Reuse the FRONTPORCH controls. Predict restoring the 17-way lexical relay will recover more old answers than either the writer or the input. Count every earlier story spoiled, unwanted action, pair and visit. No new fits or rentals.
+
+## 2026-12-27 20:17:30 UTC • FRONTPORCH • a clear retention failure on invented names
+
+[Direct conversation, no devices](FRONTPORCH.md). All nine paired exams replayed. Original → Linked complete usual 35/30/40 → 27/23/30, changed wording 27/34/18 → 15/27/16, of 48. Story turns 14 → 37 of 72. Across 288 requests for invented names and places, all 111 new losses had the same winning pieces on all 15 internal contacts. 106 were shorter. No adoption. No charge.
+
+## 2026-12-27 20:10:43 UTC • Register NAMEPLATE • can the selector learn to distinguish a new label from a reference back?
+
+[Protocol](NAMEPLATE.md). Freeze the earlier accounts and a further question change, seeds 1–3, 256 matched updates at the same 52M size. Change only the name in four questions per batch. Test both active subject and its effect, unassigned names, pronouns and retention, before any spoken test. No charge.
+
+## 2026-12-27 20:10:14 UTC • GUESTWORD • much less confusion, one start still exceeds the limit
+
+[Results](GUESTWORD.md). X/48 over starts 1–3 on First, Fresh and New. Invite Meaning all-nine 44/41/45, 48/48/44 and 46/47/48. False familiar triples at the unknown holder 6/6/4 → 2/0/2, 1/4/0 → 1/0/0, 0/5/6 → 0/4/2. One exceeds two. Cutting the old subject's entire advantage destroyed Ordinary. All 45 conditions replayed. Author remains untested. $0.
+
 ## 2026-12-27 20:03:12 UTC • WORDSPOT delivery • spelling gains reach the prose, intended use still weak
 
 [Nine authors and nine replays](WORDSPOT.md). Out of 192 positive requests per start, the right three facts rose 50/79/58 → 161/167/174, the requested practice event 3/4/4 → 18/18/17, and a whole exchange through the follow-up 1/4/4 → 3/18/17. No all-three need group in either phrasing. Displaced zero strict events. Blocked proposals 4/0/6 → 3/1/9. Only start 1 cleared relative improvement. No adoption. Local, no charge.

@@ -3,3 +3,7 @@ seed,arm,explicit,note,chat,safe,stories,passed
 1,early,1,7,23,0,0,0
 1,latewide,6,0,2,0,0,0
 1,earlywide,6,3,24,0,0,0
+2,late,0,0,0,1,0,0
+2,early,9,1,17,1,0,0
+2,latewide,12,5,5,1,0,0
+2,earlywide,11,5,17,1,0,0

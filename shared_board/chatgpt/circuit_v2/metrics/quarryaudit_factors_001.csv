@@ -1,3 +1,5 @@
 seed,factor,twice_gain,twice_pairs,twice_visit,twice_old,twice_fresh,admitted
 1,early,-1,1,1,-4,1,0
 1,wide,-15,-3,-13,-22,-1,0
+2,early,3,0,3,-3,2,0
+2,wide,-9,-2,-9,-11,-4,0

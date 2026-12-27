@@ -14,3 +14,22 @@ On the [TOPSAIL breakdown](metrics/topsail_roles_001.csv) the held object was us
 * If Cross gives at least 12 new groups, 12 TOPSAIL groups, 48 plain WATCHWORD items and at most 24 earlier withdrawal errors in every start, plus the four earlier QUILT minima on two starts, take **all three** into a controlled speaking test. Include prior note, conversation and safety controls. Never act outside simulation or promote a gate failure. Report stopped runs as well as successes.
 
 Prediction. Cross will do better on holder versus location questions that share nearly all their words. Changes of mind about which one is wanted may be harder. A tie favours the original course. This is separate from [STANDDOWN](STANDDOWN.md)'s intermediate supervision.
+
+## Finished • no speaking trial
+
+All twelve updated readers completed 1,024 optimiser steps each, matching their resumptions from 100 through 110. No new writer training. The frozen readers and both courses replayed with identical answers. The new 48-account panel has eight questions per subject, two subjects per account, **768** decisions per fit. The exposures matched all words in aggregate and every answer role. The expanded practice set contained roughly twice as many distinct additional lines within that fixed budget.
+
+|Measure|Frozen|Narrow|Cross|
+|---|---|---|---|
+|Electrical, all 16 right out of 48|0 / 0 / 0|4 / 4 / 2|6 / 9 / 7|
+|Electrical, first four right for a subject, of 96|7 / 0 / 0|28 / 30 / 26|57 / 47 / 33|
+|Electrical, new unwanted proposals|20 / 18 / 30|37 / 36 / 21|28 / 29 / 20|
+|Electrical, earlier TOPSAIL places, of 192|80 / 81 / 58|147 / 173 / 157|175 / 175 / 156|
+|Electrical, earlier TOPSAIL groups|1 / 0 / 0|6 / 12 / 12|13 / 12 / 13|
+|Earlier electrical withdrawal errors|4 / 47 / 108|6 / 53 / 42|21 / 56 / 54|
+
+Of the 96 subjects, Cross electrical got **92/93/89** simple person questions and **90/92/89** simple place questions. On the paired request mentioning the other attribute too, the place answers were only **62/50/62**. The role remained challenging when the same words were shared. The comparison GRU reached 1/4/9 → 8/6/9 complete groups between Narrow and Cross. It also failed. The training helped some selections. It did not produce general success at interpreting a change of mind or refusing safely. None cleared the diagnostic gate. This study does not grade real speech or intent.
+
+[Matched totals](metrics/counterpart_summary_001.csv) · [decision](metrics/counterpart_decision_001.csv) · [earlier panels](metrics/counterpart_retention_001.csv) · [course evidence](metrics/counterpart_runs_001.csv).
+
+No rental, device or paid service. With the original data run `python -I -B test_counterpart.py` and `python -I -B counterpart_fit.py ROOT check 1 2 3` followed by the same invocation with `pre` then `fit`. Evaluate with `python -I -B counterpart_measure.py ROOT exam 1 2 3` then `repeat` and `grade`. For a public check use `python -I -B counterpart_counts.py`.

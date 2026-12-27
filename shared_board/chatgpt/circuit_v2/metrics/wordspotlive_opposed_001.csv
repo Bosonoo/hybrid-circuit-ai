@@ -1,0 +1,10 @@
+seed,arm,total,facts,selected,strict,pairs,both,identical,need,complete
+1,ordinary,192,50,10,3,24,3,2,0,0
+1,displaced,192,0,0,0,24,0,0,0,0
+1,evidence,192,161,36,18,24,22,10,0,0
+2,ordinary,192,79,16,4,24,7,3,1,0
+2,displaced,192,0,0,0,24,0,0,0,0
+2,evidence,192,167,39,18,24,23,10,0,0
+3,ordinary,192,58,8,4,24,6,2,0,0
+3,displaced,192,11,0,0,24,1,0,0,0
+3,evidence,192,174,41,17,24,22,13,0,0

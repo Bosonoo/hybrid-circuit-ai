@@ -3,3 +3,7 @@ seed,arm,mode,n,passed,problem,foreign,unmatched,action,effect,both,complete_les
 1,early,both,48,9,15,18,15,8,15,10,5,0,7,2,0,8,9,6,5,0
 1,latewide,both,48,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0
 1,earlywide,both,48,1,0,0,48,0,0,0,0,0,0,0,1,0,0,0,0,0
+2,late,both,48,7,12,23,13,8,10,5,2,0,4,3,0,5,6,2,2,0
+2,early,both,48,5,16,17,15,7,6,5,4,0,5,0,0,4,4,4,3,0
+2,latewide,both,48,1,0,0,48,0,0,0,0,0,0,0,1,0,0,0,0,0
+2,earlywide,both,48,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0

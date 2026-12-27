@@ -1,0 +1,27 @@
+# LENGTHWISE • teach the same relationship over a wider stretch of language
+
+## Observation and design before training
+
+The internal test in [GUESTWORD](GUESTWORD.md) missed many changes in wording. Of 432 repeated Wording cases the first relationship was recoverable using its true address on 2/108 for “In our game ... is another name for the ...”, 68/120 for “When I say ...”, 67/108 for “By ...” and 96/96 for “For now ...”. The first has a gap of six word positions. The others have four. The [floor](loom_cell.py) can directly connect words up to six apart. The [BYNAME](BYNAME.md) four lessons used gaps of three or four. A longer interval is confounded with wording here. Check a change to training at the same size before adding a wider set of connections.
+
+* Compare two versions from each of the three protected BYNAME deposits. Reuse the exact 384 sets of 16 messages with four independent ordered pairs per message, no queries, chains or intended answers in practice. In half the messages in each update rehearse their original wording. Rephrase all four statements in the other eight, e.g. “On this page, tor means the bell” or “Tor, on this page, means the bell”. **Close** uses a leading qualifier. **Across** places it after the label. Same words, same relations, same number of words, messages and timings. Test teaching gaps of six against shorter gaps with matching vocabulary. This changes context and absolute position along with distance. Keep an unchanged control. All previous gates stand.
+* Keep 1,617 moving coefficients, question projection and other components frozen. Same protected loss and independent earlier rehearsal as BYNAME. Adam .0015, clip 1, checkpoint and resume from 100 through 110 exactly. Single CPU thread, local, 17 GiB reserve, under 1 GiB added private material, one hour per start per phase. Zero charge. No new data source or device activity.
+* For each start and the First, Fresh and New GUESTWORD sets measure the first link and whole path recoverable with an examiner address at the first question. Compare to all previous results exactly for the original deposit. Measure all nine spellings on the unaided address too, through the same four reads and Invite. On the 12 New assignments add a new pair of definition wordings with the same wording moved across the subject and new question forms from NAMEPLATE. These are repeated backgrounds with opposite meanings. Keep teaching phrases and test sentences separate. Prespecify the holder prompts and their paired timing before fitting. No retraining the selector in this comparison.
+* Across should deliver ≥24 additional intact **whole paths** out of 144 Wording probes over Close, and ≥12/48 additional intact paths on the new six-position definitions. Require ≥24/48 unassisted all-nine on the new far and on **each** earlier Wording deck. No more than two formerly good all-nine lost per Ordinary, Meaning and Distance deck relative to unchanged. Report any new unknown matches, missed assignments and losses with short qualifiers. Require no increase in unassigned familiar responses to count as a success. A negative result remains in the record even if the first link alone improves.
+* If an address improvement helps but the old subject still wins on new questions, combine the fixed Across candidate with NAMEPLATE Vary as a separate factor after both controls finish. Retain all starts and GUESTWORD delivery entry criteria and recheck on the new six-position panel. No spoken claim from this experiment.
+
+Prediction. Training the far endpoint should help when the qualifier moves, but transfer to a long explanation using different words is less certain. If the fixed writing step cannot adapt, inspect its outgoing currents and interference first.
+
+## Outcome • learns a different position, misses the joint goal
+
+The original deposit replayed all earlier GUESTWORD first-question paths exactly. Two groups of 384 updates per start (1,617 coefficients able to move, 33 additional gradient-protected parameters) with verified restarts from 100 through 110, then reverse-order evaluation of all 32,400 question rows. Timings include active competition, separate slower checks omitted. Nothing was spoken.
+
+|Whole path from the examiner's address|Close 1 / 2 / 3|Across 1 / 2 / 3|
+|---|---|---|
+|Three earlier Wording sets /144|96 / 68 / 86|106 / 72 / 90|
+|Held near /48|38 / 38 / 48|13 / 18 / 24|
+|Held far /48|1 / 0 / 1|36 / 38 / 46|
+
+Far puts the destination **six word positions** after the alias. The matched rearrangement raises the stored paths from 2 to 120 over three starts but loses 69 on Near. The gain on earlier wording falls short at every start. Crucially far all-nine with the circuit's own choice reached 19 / 13 / 39, well below stored paths for two starts. Prior subject won 2 / 15 / 0 of the first Far questions under the competition. At the third start 11/48 New unknowns returned a familiar triple, up from 2/48. Every start failed. Opposite assignments and short vs long versions repeat 12 accounts per deck.
+
+[Decisions](metrics/lengthwise_decision_001.csv) · [gates](metrics/lengthwise_gates_001.csv) · [proofs](metrics/lengthwise_runs_001.csv). Rerun `python -I -B lengthwise_fit.py ROOT check 1 2 3`, same with `pre`, `fit`, then `python -I -B lengthwise_measure.py ROOT exam 1 2 3`, same with `repeat`, `grade`. The standalone `python -I -B lengthwise_counts.py` checks practice, counts and matched changes. Local CPU, $0.

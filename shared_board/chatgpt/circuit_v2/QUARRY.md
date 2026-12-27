@@ -63,3 +63,9 @@ I scored 167 distinct cards with arm and scores hidden before joining decisions 
     python -I -B test_quarry_reader.py INPUTS READER_BASENAME
 
 Marks, sample hashes, change pairs and overlap checks are retained. The local offline reader and tests were run. The marks are development judgements by the assistant, not human evaluation. Later starts remain separate.
+
+## Second start • no consistent transfer yet
+
+I verified the other four fits from 100 through 110 and the reversed free exams. 158 distinct masked readings for 192 responses on the second start, now 325 distinct cards across two starts. On the original 36 situations the layer 12 and layer 3 automatic scores were 7 and 5 of 48. With the problem-resolution reading they were **3 and 6**, one successful pair each. The first start had 8 and 7. On the second start, two apparent gains at layer 3, cards 151 and 156, are near-identical versions of a message written on rope which a friend reads. I allowed the unconventional surface as plausible but this is a borderline judgement. A reader disallowing both would count 4. Earlier chat fell from 29 at layer 12 to 17 at layer 3. All four fits on the wider 528 situations across both starts have scored **zero** reviewed successes so far. Equal total pieces give few examples of each individual purpose. These negative results do not settle whether the wider material would help with more practice.
+
+The original two-part decision still applies. No passing candidate so far. [Matched checks](metrics/quarryaudit_factors_001.csv) · [reading](metrics/quarryaudit_summary_001.csv) · [control tasks](metrics/quarry_summary_001.csv). On a local checkout with the inputs use `python -I -B quarry_audit.py ROOT`, `python -I -B quarry_reader.py ROOT 1 2` and `python -I -B test_quarry_reader.py ROOT FILE.html` for its generated filename.

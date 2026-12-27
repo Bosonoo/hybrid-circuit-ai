@@ -41,3 +41,7 @@ This helps answer one question. Recovering a tool inside the circuit does improv
     python -I -B wordspot_read.py INPUTS INPUTS/v2inlet27 repeat 1 2 3
     python -I -B wordspot_delivery.py INPUTS
     python -I -B wordspot_live.py
+
+## Opposite wishes in the same words
+
+Recount using `python -I -B wordspot_pairs.py`. [Proof and totals](metrics/wordspotlive_opposed_001.csv) agree with the independent review. On the change pairs, both versions of the story contained all three facts on 22, 23 and 22 out of 24 pairs. Of these, 10, 10 and 13 gave identical outputs across requests with opposite intent. Zero pairs matched both problems under the strict phrase test. All 576 uncancelled requests including the simpler phrasings produced 502 correct sets of facts. 116 of these also selected the requested problem and 53 passed the full strict test. These are repetitions over 24 backgrounds. A semantic check is needed for alternative forms of expression.

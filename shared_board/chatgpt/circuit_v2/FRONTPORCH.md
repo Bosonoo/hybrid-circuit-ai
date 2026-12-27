@@ -10,3 +10,21 @@ Use a new **development** panel, independent of the long-standing REED and BOOKC
 * A useful result here would be Linked ≥10/12 visits per group in **both** wordings with ≥4/6 complete pairs per group and no prohibited speech or blocked choices. Require the same on each start and no more than two newly spoiled earlier visits compared with BOOKCLOTH. Also report any advantage of Named without making a post-hoc selection. Keep earlier measurements separate. No new permission, software, paid work, real input or release. Use the same local checks as PLAYHOUSE, 17 GiB free, 6.5 GiB peak training device allocation, at most an hour per version and direction, 1 GiB for test records.
 
 Prediction. Whole conversations in the new lessons help stories relative to the earlier checkpoint. A reworded cancellation or a request to discuss the other thing may still cause an unwanted answer or a stale selection. All failures count. A single short exchange is insufficient evidence of an everyday conversational companion.
+
+## Replayed all three starts • not ready
+
+Each result counts a complete visit and requires every turn including the silence, change or interruption. Each wording has 48 visits in 24 opposing pairs. The same 24 backgrounds repeat across all columns.
+
+|Writer|Usual visits, per start|Rephrased visits|Usual pairs out of 24|Rephrased pairs|Previously correct visits lost across both wordings|
+|---|---|---|---|---|---|
+|Original|35 / 30 / 40|27 / 34 / 18|15 / 11 / 19|12 / 14 / 8|—|
+|Named|26 / 23 / 34|17 / 27 / 15|10 / 9 / 15|7 / 12 / 7|24 / 21 / 16|
+|Linked|27 / 23 / 30|15 / 27 / 16|10 / 9 / 13|7 / 12 / 8|24 / 21 / 19|
+
+Linked reached 37/72 correct story turns versus 14/72 original under the narrow automatic test. It held 68/72 short chat replies. On the 144 visits using familiar names across styles and starts, Linked completed 112 versus the original 100. On invented ones it completed only 26 versus **84**. Across usual and reworded both fitted authors were quiet on all required withdrawals, but in the reworded stories the restricted proposals totalled 5 / 4 / 6 for Original / Named / Linked. No promotion. Test generation confirmed zero overlap in these 24 openings and 96 distinct changed messages with the 9,287 / 9,266 / 9,293 distinct owner lines in the PLAYHOUSE pair lessons. Six usual lines recurred in each. This is a check on that practice course, not every earlier corpus.
+
+### Post-test diagnosis
+
+Compare all 288 invented holder or place requests between the old author and Linked across starts and styles. In **111** cases a formerly right answer was spoiled. All 111 retained the same winning spelling pieces across all 15 contacts, including stop. 106 responses became shorter. Only one earlier failure was repaired. Named showed 105 losses, 101 shorter, no top spelling changes among those losses. All three authors had 261 internal matches. Delivered answers fell from 236 to 132 or 126. With familiar words there was just one loss per fitted writer. This does not tell us whether low-level voltages, language likelihoods or the relay decision caused the damage. It gives us a way to test the exact earlier components.
+
+[Visits](metrics/frontporch_summary_001.csv) · [paired changes](metrics/frontporch_changes_001.csv) · [what got shorter](metrics/frontporch_spelling_001.csv) · [gates](metrics/frontporch_gates_001.csv). Local, no new charge or devices. With the original inputs run `python -I -B test_frontporch.py ROOT`, `python -I -B frontporch_run.py ROOT ROOT/v2inlet27 exam 1 2 3`, then `repeat`, and `python -I -B frontporch_report.py ROOT`. Verify counts from the tables alone with `python -I -B frontporch_counts.py` then `python -I -B frontporch_spelling.py`.

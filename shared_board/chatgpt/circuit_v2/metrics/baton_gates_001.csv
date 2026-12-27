@@ -1,0 +1,5 @@
+arm,primary,admit,gain,earlier,preference
+rc_parallel,0,0,-1,-2,0
+rc_cross,0,0,-1,-2,0
+gru_parallel,0,0,-1,-3,0
+gru_cross,0,0,-1,-3,0

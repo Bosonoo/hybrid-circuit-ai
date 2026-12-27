@@ -22,3 +22,22 @@ The active delivery comparison therefore qualifies on every start. It uses the s
     python -I -B wordspot_probe.py INPUTS INPUTS/v2inlet27 repeat 1 2 3
     python -I -B wordspot_probe.py INPUTS INPUTS/v2inlet27 grade 1 2 3
     python -I -B wordspot_counts.py
+
+## Unprompted delivery, all three starts replayed
+
+|Seed|Matching three facts out of 192, ordinary → evidence|Exact requested event out of 192|Event repaired / spoiled|Correct through subsequent question|Blocked proposals on request panel|
+|---|---|---|---|---|---|
+|1|50 → 161|3 → 18|15 / 0|1 → 3|4 → 3|
+|2|79 → 167|4 → 18|14 / 0|4 → 18|0 → 1|
+|3|58 → 174|4 → 17|16 / 3|4 → 17|6 → 9|
+
+The displaced arm got 0 / 0 / 11 sets of facts and zero requested events. Every unmodified replay agreed with the prior author. Each request score includes all eight positive branches at the same 24 accounts. All 24 withdrawal branches stayed silent in each matched condition. The restrictive proposal count includes opening and follow-up. All earlier chat, ordinary story totals and complete visit totals held in Evidence. At most 1 / 0 / 1 previously correct earlier examples per category were lost. Only start 1 met the **relative** gate. None met the actual PROMPTBOOK requirement. In particular, at zero of the 24 accounts did it reliably choose all three problems, in either phrasing, on any start. The positives are the strict recognisable practice sequences of [PROMPTBOOK](PROMPTBOOK.md), without a supplied prefix. Alternative phrasings can fail this test. It cannot award general originality or sound reasoning.
+
+This helps answer one question. Recovering a tool inside the circuit does improve the nouns and occasionally the actions it writes. Most of the requested situations still go wrong. The polarity and phrasing of what to do with that tool deserve a separate experiment. No adoption. No additional charge, teacher, instruction labels, editor, live keyboard or operating system.
+
+[Relative gates](metrics/wordspotlive_gates_001.csv) · [request outcomes](metrics/wordspotlive_choice_summary_001.csv) · [earlier tests](metrics/wordspotlive_summary_001.csv) · [individual changes](metrics/wordspotlive_changes_001.csv)
+
+    python -I -B wordspot_read.py INPUTS INPUTS/v2inlet27 exam 1 2 3
+    python -I -B wordspot_read.py INPUTS INPUTS/v2inlet27 repeat 1 2 3
+    python -I -B wordspot_delivery.py INPUTS
+    python -I -B wordspot_live.py

@@ -1,0 +1,4 @@
+seed,arm,base,before,after,repairs,spoils,turn_loss,passed
+1,linked,rc,11,10,2,3,6,0
+2,linked,rc,9,9,2,2,6,0
+3,linked,rc,12,13,3,2,5,0

@@ -2,6 +2,58 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 20:03:12 UTC • WORDSPOT delivery • spelling gains reach the prose, intended use still weak
+
+[Nine authors and nine replays](WORDSPOT.md). Out of 192 positive requests per start, the right three facts rose 50/79/58 → 161/167/174, the requested practice event 3/4/4 → 18/18/17, and a whole exchange through the follow-up 1/4/4 → 3/18/17. No all-three need group in either phrasing. Displaced zero strict events. Blocked proposals 4/0/6 → 3/1/9. Only start 1 cleared relative improvement. No adoption. Local, no charge.
+
+## 2026-12-27 19:57:24 UTC • FOYER • registered two speeds for a return from the owner's message
+
+[FOYER](FOYER.md) retains a second mixture of the same projected pieces inside the writer. Half or 1/64 per valid incoming piece. Match 52M parents, total mutable values, courses, timing and optimiser. Include connection cuts, earlier language, safety and the full paired request test. Three local starts, no rental.
+
+## 2026-12-27 19:56:49 UTC • LIBRETTO 1 • evidence about the request weakens before the first word
+
+[Replayed start 1](LIBRETTO.md), STAGECALL Request. A temporary observer over all 36 labels recovered 65 and 62 of 72 needs from current words, 7 and 20 from the return signal. Given the correct tool, 67/68 vs 28/44. A word count cannot tell the reversals apart. The native return reached 2/24 pairs. 11/15 individual needs correctly introduced in the original free writing, not observer performance. Starts 2 and 3 outstanding. $0.
+
+## 2026-12-27 19:52:11 UTC • ENDCAP • registered repairing words that stop early
+
+[ENDCAP](ENDCAP.md) keeps the integrated PLAYHOUSE packs fixed. Let agreement with the last piece excite the next contact in the same spelling. Compare the ordinary competition, 12 and 24 forward, and reversed. Reproduce the earlier 16 direct visits and add 48 visits with independently composed two to four piece names and locations. Count mistakes before any correction. No teacher, devices or rental.
+
+## 2026-12-27 19:49:45 UTC • GUESTWORD • registered when to return to an earlier subject
+
+[GUESTWORD](GUESTWORD.md) gives the earlier subject a bonus only to the extent the existing reader invites it. Full, none, opposite and learned invitation. Two replayed decks and a third with new labels and assignments. Check intrusions, repairs and losses. No new fit or external cost.
+
+## 2026-12-27 19:49:44 UTC • BYNAMER • the previous subject helped and sometimes intruded
+
+[Both](BYNAMER.md) improved 31/10/42 to 44/41/45 of 48 original meanings. On new assignments 39/23/32 became 48/48/44. Nine internal spellings required, with ordinary pronouns repaired. Original words with changed phrasing still weak. Unknown labels triggered 6/6/4 and 1/4/0 incorrect familiar triples, previous subject the strongest candidate in 20/21. Blocked author test, no safety pass. Replayed CPU, $0.
+
+## 2026-12-27 19:48:25 UTC • PLAYHOUSE • 264 simulator turns, seven stories gained and seven other visits lost
+
+[Three packages](PLAYHOUSE.md) typed with 1,401/1,431/1,456 simulated presses, 88/88 matched direct outputs and states per start, no invalid proposals in the main trial. 10/9/13 of 16 complete versus 11/9/12 for the earlier electrical reader. All twelve stories contained helpful actions on masked reading. Nine also passed the earlier exact requirements. Seven complete visits. Short replies slipped, 6/6/5 previously correct turns lost, no joint promotion. The hidden local simulator and offline comparisons passed. No real input, $0.
+
+## 2026-12-27 19:36:59 UTC • LIBRETTO • registered separating the owner's request from what gets written
+
+On the first STAGECALL start the Local path gave 28/192 strict choices vs 3/192 earlier and 24/192 through Request. Neither got all three needs right on even one shared account. [LIBRETTO](LIBRETTO.md) measures whether each need was recoverable from the frozen electrical request trace before speaking. Compare word counts, order, embeddings, learned goal, a context cut and shuffled labels. Separate observer only, no keys, global updates or rental.
+
+## 2026-12-27 19:28:50 UTC • BYNAMER • registered a second look at the subject
+
+[BYNAMER](BYNAMER.md) freezes all three protected BYNAME deposits. Compare the earlier subject with the incoming words using evidence in the circuit's own association bank. Read alone, read and retained subject, unchanged, flat and displaced controls. Repeat on earlier and fresh assignments before considering delivery. No additional training, state or rental.
+
+## 2026-12-27 19:28:18 UTC • STANDDOWN • failed the withdrawal and retention gates
+
+[STANDDOWN](STANDDOWN.md) taught the circuit how the permission to act changed during an instruction. 12/14/17 of 48 opposed pairs complete, versus 12/7/16 with only the final decision taught, 2/11/10 with that extra current disconnected and 12/9/16 for the GRU History fit. Wrong decisions on 55/67/69 of 288 withdrawn requests. Start 3 got worse. Twelve local fits and all repeats recounted. No delivery or desktop. $0.
+
+## 2026-12-27 19:27:03 UTC • BYNAME • can follow new definitions, failed to retain the subject across ordinary questions
+
+[BYNAME](BYNAME.md) wrote unfamiliar term→tool into the existing bank. Three verified starts. Learned writes with protection and four settling reads changed 0/0/2 to **31/10/42** of 48 on nine internal spellings, with 36/9/41 on a longer chain. Wording 14/1/4. Supplying the true start address only during diagnosis recovered every Meaning chain. The ordinary “Where is it?” had the right place 47/48/47 but no object, so every ordinary strict history failed. No author run admitted. Six 384-update CPU fits, $0.
+
+## 2026-12-27 19:13:41 UTC • BYNAME • preflight count corrected before update one
+
+I checked effective coefficients against optimiser storage by mistake. The earlier projection includes 1,650 values in the optimiser. Its immutable question row of 32 weights and one bias has exactly zero gradient, leaving 1,617 effective. Check both, keep the earlier lock on every retained coefficient and the original exposure. No fit or evaluation had occurred.
+
+## 2026-12-27 19:11:11 UTC • BYNAME • teach a word, then ask the writer to reason with it
+
+[Register](BYNAME.md) three existing 52M Linked writers with a 1,617-coefficient deposit comparison, zero added memory and a choice of how many associations to follow. Two invented names swap their meanings between otherwise identical histories. Distinguish remembering a definition, using it to find the right person, following to the right place and writing about that decision. Reuse the existing single state. All outcomes count, including earlier roles wrongly spoken and absent names treated as familiar. No rental, new data source or real input.
+
 ## 2026-12-27 19:02:52 UTC • WORDSPOT • internal gain, delivery activated
 
 [192/192](WORDSPOT.md) tool spellings per author with a single change to the attention given to names already stored. Original 31/86/51. Displacing this evidence gave zero on each. All three spellings 30/86/50→168/190/176. Replays agree. Apply it without a trigger to the frozen free authors as registered, all turns, failures included. Earlier site, speech and safety tests still stand.

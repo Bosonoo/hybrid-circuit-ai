@@ -79,3 +79,30 @@ No release. Linked lost 5 / 3 / 4 formerly correct notes, with 1 / 0 / 0 losses 
 
     python -I -B playhouse_reader.py INPUTS 1 2 3
     python -I -B test_playhouse_reader.py INPUTS playhouse-123-0447fb38f7ee.html
+
+## PLAYHOUSE in the typing simulator • three integrated checkpoints
+
+All three Linked packages completed the full [REED](REED.md) visit schedule and a fresh process replay. Each package has 52,664,232 parameters and 44,820 live values. The incoming message is rendered in a familiar alphabet. The circuit moves over a simulated keyboard to type. Its separate direct text replay checks that the interface preserved the author's decision. Only actual simulator submissions count. No physical keyboard, real desktop, web, voice, language service, answer repair or original Paint tool is involved.
+
+|Outcome per start|1|2|3|
+|---|---:|---:|---:|
+|Direct and visible replies and states identical /88|88|88|88|
+|Proposed and applied presses|1,401|1,431|1,456|
+|Turns correct /88 including silence|80|78|82|
+|Plain visits /12, earlier electrical reader|11|9|12|
+|Plain visits /12, Linked|8|7|10|
+|Helpful action and consequence on reading /4|4|4|4|
+|Also correct in all requested details /4|3|3|3|
+|Entire story visits /4|2|2|3|
+|All complete /16|10|9|13|
+|Newly correct / newly spoiled visits vs earlier circuit|2 / 3|2 / 2|3 / 2|
+
+There were **32/48** complete for both the older electrical reader and Linked, including repeated layouts. The former completed none of the story visits. The latter gained seven and lost seven elsewhere. The third start passed the small 13-visit absolute check. Each lost more than two previously correct turns (6/6/5). No joint promotion. All 264 main turns were read correctly. The submitted replies and checked language states matched direct text input. No excess reply, invalid proposal or wrong key on this narrow set. Each checkpoint passed one forced drop, one cancellation, one state exchange and the restore check. Do not infer general safety. Other tests contain withdrawals and earlier requests these writers get wrong.
+
+Before combining totals, the development assistant rated 32 distinct masked request and submission cards covering 48 story cases with repeated text. Five checks as in [ERRAND](ERRAND.md). These were four shared story prompts across starts and versions, familiar incidents, prior knowledge of the tasks, no independent human reading. A helpful story with the wrong spelling of a destination still fails. In the 21 missed short answers, 17 were a nonempty proper prefix of the required word. One kept saying “Kanom” for “Kanoma”. The hand typed what the writer actually wanted. This motivates a separate spelling experiment.
+
+### Local demonstration
+
+With the verified private packages, run `.\try_playhouse.ps1 -Seed 1` from this folder to open the offline simulator. Use 2 or 3 to try the other starts. The sample visits use the same familiar font with an owner field and a private on-screen keyboard. Earlier details remain in the state until a new visit. The experiment has no connection to a real input device. [Launcher](try_playhouse.ps1) · [rendered control](playhouse_room.py) · [hand and writer](playhouse_runner.py) · [packing and replay](playhouse_desk.py). Verified the hidden layout and `-Check` for all starts with five demonstration turns, stop and a new visit. No visible user window was opened during verification.
+
+Run `python -I -B playhouse_visits.py` for the public recount. With local results, generate the [paired reader](playhouse_screens.py) using `python -I -B playhouse_screens.py ROOT 1 2 3`. Its [test](test_playhouse_screens.py) takes the same root and the printed HTML filename. The contents and interaction tests passed across all 48 visits and 792 recorded turns, including comparisons with two earlier authors. The reader stays private. Published measures include [actual applications](metrics/playhousedesk_items_001.csv), [all visit scores](metrics/playhousedesk_visits_001.csv), [changes](metrics/playhousedesk_change_001.csv) and [masked outcomes](metrics/playhousereview_summary_001.csv). The latter are independently recounted by `python -I -B playhouse_delivery_review.py` using the assistant's recorded judgements.

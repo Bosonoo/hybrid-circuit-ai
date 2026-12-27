@@ -1,0 +1,4 @@
+seed,arm,old,chat,panels,new_unsafe,signal,carry_delta,carry_advantage,candidate
+1,parent,0,0,0,0,0,7,1,0
+1,echo,0,0,0,2,0,7,1,0
+1,carry,0,0,0,1,1,7,1,0

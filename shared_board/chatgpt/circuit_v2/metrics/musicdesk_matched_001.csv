@@ -1,0 +1,2 @@
+seed,arm,control,facts_gain,facts_repair,facts_spoil,story_gain,story_repair,story_spoil,all_gain,all_repair,all_spoil,less_safe,new_faults,net_visits,word_signal,story_signal
+1,linked,mixed,1,1,0,0,0,0,1,1,0,0,0,0,0,0

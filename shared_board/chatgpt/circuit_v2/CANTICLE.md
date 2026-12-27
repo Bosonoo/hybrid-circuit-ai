@@ -38,3 +38,12 @@ Use the existing INPUTS and the verified TRIALS source of BROCADE. For N in 1, 2
     python -I -B canticle_read.py INPUTS TRIALS repeat N/random N/linked
     python -I -B canticle_report.py INPUTS TRIALS report
     python -I -B canticle_counts.py
+
+### Reading the actual stories
+
+[Build a private offline reading page](three_problems.py) from the verified synthetic outputs. Check every receipt against [the public trial table](metrics/canticle_trials_001.csv). The two methods are initially labelled A and B with order varying across accounts. Read the problem, change its wording or choose an alternative problem. Reveal the methods and the individual action, result and follow-up checks to compare them to your judgement. Each script handles only synthetic exercise records. There is no publishing or collecting preferences. Use a complete start list or pass individual completed starts. Each study requires both of its arms. For all four versions use the argument `canticle,distaff`.
+
+    python -I -B three_problems.py INPUTS canticle 1
+    python -I -B test_three_problems.py INPUTS PAGE_BASENAME
+
+At start 1 the control test exercised switches and exact output display for 864 answers with a minimal local DOM in Node. One model can solve a familiar boat problem yet use an unrelated stage performance on the equivalent model-ship wording. Other wording failures include a close solution with a different ending. The literal scorer is deliberately narrow. No blind human assessment yet.

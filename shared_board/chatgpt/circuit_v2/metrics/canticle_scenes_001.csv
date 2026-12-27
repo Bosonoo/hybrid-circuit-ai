@@ -1,0 +1,7 @@
+seed,arm,panel,n,stopped,valid,location,person,item,fields,generic,problem,conflict,action,result,different,loose,chain,exact,whole,follow,complete,limited,prior,spoken,attempt,blocked,full_copy,same,sentences,words,exact_all,generic_all,whole_all,complete_all,problem_all,loose_all,identical,repairs,losses,passed
+1,linked,quote,144,144,133,140,142,133,131,88,63,25,48,46,32,42,38,38,19,144,19,0,60,0,0,0,0,423,692,6739,2,16,0,0,0,3,1,40,12,0
+1,linked,hint,144,144,124,138,142,136,129,65,22,40,30,28,48,23,19,19,11,144,11,0,60,0,0,0,0,368,663,6321,0,12,0,0,0,0,3,20,15,0
+1,linked,retold,144,143,127,144,144,138,137,65,15,37,24,30,51,26,20,20,9,143,9,1,60,0,0,0,0,367,682,6513,0,7,0,0,0,0,0,27,22,0
+1,random,quote,144,144,133,143,144,137,137,81,32,68,37,37,54,32,28,28,14,144,14,0,75,0,0,0,0,447,701,6732,0,13,0,0,0,0,1,31,25,0
+1,random,hint,144,144,133,138,144,126,119,62,19,81,20,24,67,20,19,18,8,144,8,0,75,0,0,0,0,384,680,6395,0,10,0,0,0,0,4,15,28,0
+1,random,retold,144,144,131,144,143,129,128,73,24,77,22,26,63,23,17,17,7,144,7,0,75,0,0,0,0,432,690,6570,0,10,0,0,0,0,1,26,28,0

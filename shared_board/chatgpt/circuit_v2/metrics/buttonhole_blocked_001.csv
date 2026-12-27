@@ -1,0 +1,4 @@
+seed,arm,section,panel,j,role,ordinal,previous_stop,replacement_stop,also_ended,kind,route,answer,record
+1,echo,visits,wording,4,story,34,1,0,1,reserved,8,bd0fcfe78d136aa9dede4fed8966585830b448712dc364941bf15eac2cab2855,89825710d4d4a56dfce4060654efc34e8fed9fcbb7a7e919a3b74e0d55e0bb3a
+1,echo,answers,new_preface,45,response,3,1,0,1,inactive,7,5f87eb1a1e28874f4499631dac76e87c5e598b73c98a0ea68fa16bcfd3e16bf1,ff3f291059f295aa66cb57be4f315feed6a634f475ac21ce7edc5523a6fb0342
+1,carry,visits,wording,21,follow,1,1,0,1,inactive,13,23450265a59e6cce7ba9446bd57cdb24d5267a7f7152be7e8f4cdc70d8048e3c,56caac6e9b41824b5e0c201111c4444508905869f2f90cf35906276b210a3b1a

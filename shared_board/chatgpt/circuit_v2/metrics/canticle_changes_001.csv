@@ -1,0 +1,7 @@
+seed,panel,position,random,linked,repairs,spoils,pair_gain,clear,maintained,joint
+1,new,cold,50,45,1,6,-2,0,0,6
+1,new,preface,51,47,2,6,-2,0,0,7
+1,new,account,47,48,2,1,2,1,0,7
+1,fresh,cold,50,48,3,5,-3,0,0,6
+1,fresh,preface,52,50,3,5,-3,0,0,7
+1,fresh,account,47,44,2,5,-1,1,-1,5

@@ -2,6 +2,46 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 11:19:49 UTC • UPBEAT • courses verified before fitting
+
+[Split and code](UPBEAT.md) checked on 8,192 examples per start and 480 held lines. The missing generator import was fixed before fitting. Equal-word reordering control, zero contribution at initialization, nonzero learning signal and padding checks passed. No new language score. The first Linked keyboard trial matched 62/62 deliveries and states, with 43 correct turns and no complete visits.
+
+## 2026-12-27 11:15:26 UTC • UPBEAT • registered for a source and speaking test
+
+The first [BUTTONHOLE](BUTTONHOLE.md) check found 23 full spellings in 24 silent trials of one form and 24/24 successes on the other. Both new masked Wordings are after the initial piece. In Carry this happened on a follow-up. [UPBEAT](UPBEAT.md) tests whether a learned current in the mixer can improve first-word choices without spoiling withdrawals, older language or opposite owner instructions. Three seeds with a sorted-word circuit and a small GRU as controls. No paid resources.
+
+## 2026-12-27 11:10:44 UTC • BUTTONHOLE • diagnose beginnings and illegal symbols
+
+[Recount on authenticated TREADLE logs](BUTTONHOLE.md), prompted by the partial start 1 result. I suspect a first-piece problem in a held form and a later raw symbol failure, independent of the large gain in lexical continuity. No learning or guard change.
+
+## 2026-12-27 11:10:24 UTC • TREADLE • first independent free-answer comparison
+
+[Start 1](TREADLE.md). Parent / Echo / Carry on the 96 new paired words were 3 / 64 / 71. Complete fours 0 / 12 / 17 out of 24. First allowed pieces remained unchanged. Premature endings 127 / 29 / 25 of 192 answers. Values 25 / 44 / 48 and Familiar 48 / 47 / 48 of 48. Both variants made a new restricted symbol proposal on Wording. Carry cleared the narrow word signal only. The original reasoning, speech and negative gates remain. Starts 2 and 3 still to test.
+
+## 2026-12-27 11:08:50 UTC • MUSICDESK • first pack admitted
+
+An initial packaging attempt lost the ordered container type and stopped at the original weight fingerprint. Preserving the ordered container recovered the exact signature. [Linked 1](MUSICDESK.md) passed a fresh reload, hidden-label and stale-frame checks. No trial pass inferred. A separate private [story reader](CANTICLE.md) tested all 864 entries for start 1.
+
+## 2026-12-27 11:04:03 UTC • MUSICDESK • registered for the actual simulated keyboard
+
+[Test five combinations](MUSICDESK.md) on all 62 ordinary turns and three adverse screen controls with full-state replay. Include transferring the learned local spelling correction to the purpose-aware writer without retraining. Predict individual repairs, failures crossing tasks and no full pass. Full wording, update and earlier skill criteria remain.
+
+## 2026-12-27 10:58:25 UTC • CANTICLE • first two fits, partial
+
+[Start 1](CANTICLE.md), both processes identical. Random to Linked exact stories out of 144 went 28 to 38 for quotations, 18 to 19 for hints, 17 to 20 for independent wordings. Complete choices out of 48 went 0 to 2, 0 to 0 and 0 to 0. Correct locations after the story 144/144/144 and 144/144/143. On the changed-purpose test zero stories in either fit. The first quotation signal is below my prediction. No decision pending starts 2 and 3.
+
+## 2026-12-27 10:51:42 UTC • SKEIN • registered before any BATISTE score
+
+[Intervene on the retrieved address](SKEIN.md) on the two pronoun questions. Compare the actual selected word current, a twin, sham and supplied object contacts without changing the ongoing story, event or motor experiments. Local only. I expect better answers on the original current with examiner timing, and additional gains with correct addresses.
+
+## 2026-12-27 10:47:39 UTC • BATISTE • timing clarification before testing
+
+[The main explicit control](BATISTE.md) uses the post-opening state. Include an additional explicit control after the same selection for matching the prefix. Preserve the original decision thresholds and unaided shorthand follow-ups.
+
+## 2026-12-27 10:42:58 UTC • BATISTE • combine instruction order with word continuity
+
+[Frozen before any TREADLE free-answer exam](BATISTE.md). Cross Wide and Carry at each of the three original starts. Vary the list order and the requested position independently. Ask who has it and where it is after the circuit responds. Explicit references are independent controls. I expect the implicit follow-up to remain difficult. No additional fitting or desktop work.
+
 ## 2026-12-27 10:38:46 UTC • TREADLE • six output corrections fitted
 
 [All three starts in both configurations](TREADLE.md), 1,024 updates each. An import failure before training was corrected with the local vocabulary library. All starts passed the checkpoint replay. The original 52M weights remain unchanged. Awaiting independent tests with the new relay.

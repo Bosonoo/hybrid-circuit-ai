@@ -1,0 +1,13 @@
+seed,arm,section,blocked,at_start,at_end
+1,parent,visits,0,0,0
+1,parent,names,0,0,0
+1,parent,answers,0,0,0
+1,parent,earlier,0,0,0
+1,echo,visits,1,0,0
+1,echo,names,0,0,0
+1,echo,answers,1,0,0
+1,echo,earlier,0,0,0
+1,carry,visits,1,0,0
+1,carry,names,0,0,0
+1,carry,answers,0,0,0
+1,carry,earlier,0,0,0

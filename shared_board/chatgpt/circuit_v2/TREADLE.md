@@ -46,3 +46,9 @@ N runs from 1 to 3. The cached rehearsal values contain derivatives of public an
 ### Fit status
 
 All six CPU fits completed 1,024 adjustments and reproduced updates 101 through 110 from the saved checkpoint. The GPU generated 8,964 / 8,978 / 8,932 teaching windows. The four strata are 922/964/936 person, 998/956/984 place, 1,075 each current-word and 5,969/5,983/5,937 other. These are teaching counts. End-to-end performance requires the separate unassisted exams.
+
+### Start 1 • first independent evaluation
+
+[Actual paired answers](metrics/treadle_transfer_001.csv) with untouched, Echo and Carry give 3 / 64 / 71 complete new pairs out of 96 and 0 / 12 / 17 complete groups out of 24. The number of first pieces correct was exactly 168/192 in each. Premature stops after a correct prefix fell from 127 to 29 and 25. This is a spelling improvement. The earlier Values cases went from 25 to 44 and 48 pairs of 48. Familiar pairs were 48 / 47 / 48. Values stories rose from 7 to 15 and 17, but no writer solved the changed goal.
+
+[Restarts and prior tasks](metrics/treadle_decision_001.csv) put this in context. A raw symbol proposal outside the vocabulary mask occurred in Wording in both revised fits. A previous reasoning subset was 14 successful visits before the original PATCHWORK course and remains zero. The full decision failed. See [BUTTONHOLE](BUTTONHOLE.md) for first failures. No preference between variants until all three starts.

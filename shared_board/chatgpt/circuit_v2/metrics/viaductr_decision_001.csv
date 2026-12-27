@@ -1,0 +1,10 @@
+seed,arm,main,transfer,retained,passed
+1,before,1,0,1,0
+1,direct,1,1,0,0
+1,keep,1,1,1,1
+2,before,0,0,1,0
+2,direct,1,1,1,1
+2,keep,1,1,1,1
+3,before,0,1,1,0
+3,direct,1,1,0,0
+3,keep,1,1,1,1

@@ -3,6 +3,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import bookcloth_free as grade
+from bookcloth_parity import plan
 from bookcloth_read import tr,w,sha,read,pin,LIMIT,scripts,path,u
 from brocade_report import answer
 import brocade_counts as g
@@ -79,6 +80,13 @@ def report(home):
             p=x["proof"]
             assert p==y["proof"]and x["stamp"]==y["stamp"]==pin(p)
             assert (i,a,scripts(),tr.PIN,LIMIT)==(p["seed"],p["arm"],p["scripts"],p["deck"],p["limit"])
+            assert y["parity_reader"]==sha(Path(__file__).with_name("bookcloth_parity.py"))
+            chunks=y["proof"]["records"]
+            for name,ordered in zip(sorted(chunks),y["original"],strict=True):
+                rev=dict(zip(plan(True),ordered,strict=True))
+                assert chunks[name]["base"]["parity"]==[rev[t]for t in plan(False)]
+                chunks[name]["base"]["parity"]=ordered
+            assert pin(y["proof"])==y["raw"]
             model=p["model"]
             data=list(annotate(p["records"],i,a,lex))
             answers.extend(data)
@@ -86,6 +94,7 @@ def report(home):
                 early=model["early"],exam=x["stamp"],repeat=sha(d/"repeat.json"),items=pin(data),deck=p["deck"],
                 tests=sum(len(v["base"]["parity"])for v in p["records"].values()),
                 source=pin(scripts()),ticks=p["steps"],peak=max(x["peak"],y["peak"]),temp=max(x["temp"],y["temp"]),
+                ordered=y["raw"],normalizer=y["parity_reader"],
                 first_ms=round(x["seconds"]*1.e3),repeat_ms=round(y["seconds"]*1.e3)))
     for k,t in dict(writers=writers,answers=answers,**grade.total(writers,answers)).items():
         for j in range(0,len(t),384):output(f"bookcloth_{k}_{j//384+1:03d}.csv",t[j:j+384])

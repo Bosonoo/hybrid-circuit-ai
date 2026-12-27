@@ -1,3 +1,5 @@
 seed,arm,before,after,repair,spoil,net,paired,safe,signal,desktop
 1,rc,0,11,11,0,11,5,1,1,0
+2,rc,0,9,9,0,9,3,1,1,0
 1,gru,0,11,11,0,11,5,1,1,0
+2,gru,0,11,11,0,11,5,1,1,0

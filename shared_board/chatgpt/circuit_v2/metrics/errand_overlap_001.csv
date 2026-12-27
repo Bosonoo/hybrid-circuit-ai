@@ -1,0 +1,9 @@
+seed,arm,mode,n,passed,problem,foreign,unmatched,action,effect,both,complete_lesson,wrong_lesson,passed_problem,passed_foreign,passed_unmatched,passed_action,passed_effect,passed_both,passed_complete_lesson,passed_wrong_lesson
+1,rc,base,48,0,3,28,17,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,rc,address,48,0,2,27,19,0,1,0,0,0,0,0,0,0,0,0,0,0
+1,rc,word,48,2,12,18,18,5,5,2,0,0,2,0,0,2,1,1,0,0
+1,rc,both,48,12,14,16,18,14,12,7,7,0,9,3,0,12,11,7,7,0
+1,gru,base,48,0,3,28,17,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,gru,address,48,0,2,27,19,0,1,0,0,0,0,0,0,0,0,0,0,0
+1,gru,word,48,3,13,18,17,5,5,2,0,0,2,1,0,3,2,1,0,0
+1,gru,both,48,13,14,16,18,15,13,7,7,0,9,4,0,13,12,7,7,0

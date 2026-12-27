@@ -2,6 +2,42 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 14:12:20 UTC • ERRAND and MARQUETRY • first exam and replay
+
+The additional purpose audit gives 6/48 and 5/48 narrative successes for electrical and GRU selection, from automatic 12 and 13. Only one electrical pair. In separate free reply tests the earlier author solved 0/1/0/0 of 48 complete four-answer groups across familiar, wording, new nouns and gap panels. The return path scored 48/30/28/25, mean 48/28/27/13 and GRU 48/26/25/28. No specific architecture claim. Further seeds in progress. See the private readers for actual answers and the anonymised review.
+
+## 2026-12-27 14:00:03 UTC • ERRAND • check narrative cause separately
+
+A reader flagged three possible false positives. Preserve all earlier official scores. [Separate audit](ERRAND.md) over every Both story and all four variants for overlap, including early matched decisions and failures. Mask identities before manually reviewing the active condition, preserve prior exposure limits. No new fitting or cost. Next planning priority is fixed-size early versus late evidence crossed with causal diversity.
+
+## 2026-12-27 13:58:47 UTC • ARCHWAYR • materials and controls locked
+
+Fresh d4 and d6 coupled groups, combined digest f155869b. Practice 0d9319ac, c9093a10, 6bb94b6a. Keep the original joint optimizer and existing outcomes. Score original and varied on the new panel. No charge.
+
+## 2026-12-27 13:54:17 UTC • ARCHWAYR • one teaching revision on unchanged hardware
+
+[Before first fit](ARCHWAYR.md). Retain every numerical start, activity rule, ordered scenario, address, action and length exposure in links. Change the diversity and clause order of practice instructions. Repeat every original item and add independent four- and six-link scenarios with single or opposed terms. Frozen gates include unchanged earlier duties and unwanted replies. Local CPU only. Expect an improvement and remaining failures on rephrased contrasts.
+
+## 2026-12-27 13:51:34 UTC • BOOKCLOTH • first spoken comparison, reverse indexing repaired
+
+Preserved failed order check. [Receipt correction only](BOOKCLOTH.md) verified both reruns. Electrical 0 → 43/48 sets of facts and 0 → 12 stories with the required action, outcome and style. 9 whole visits and 11 chat regressions. GRU selection 0 → 13 stories. No adoption.
+
+## 2026-12-27 13:51:33 UTC • ARCHWAY • start and stop work, new instructions fail
+
+The circuit's internal response scores 24/24 groups across each familiar depth 1–4 and 6, 23/24 at five on each start. Two reads and shuffled budgets both score zero on familiar depth four. The learned return threshold tied the supplied threshold on three through five. New wording at four only 5 / 11 / 4 despite 24 / 24 / 24 correct starting sites. Older-task preservation also failed. Both encoders admitted on all starts. [Spoken trial](ARCHWAY.md) signature 9d6f28da, all branches and old duties fixed now.
+
+## 2026-12-27 13:43:23 UTC • VIADUCTR • all three pass the supplied-start test
+
+Recounted 216 panels after six exact restarts and independent replays. Four-link groups on “in” 43 / 11 / 40 → 47 / 46 / 46 of 48, fresh “sits in” 29 / 0 / 37 → 48 / 48 / 48. All 96 earlier accounts retained per Keep start. The predicted transfer failure did not happen. The strict advantage over Direct failed on start two where Direct already retained all 96. Only the deposit was trained, on disconnected statements. Read the [limits and commands](VIADUCTR.md) before interpreting this as answering a question. No rental.
+
+## 2026-12-27 13:38:23 UTC • ARCHWAY • exact lesson and read controls frozen
+
+Cases cd6cd417, practice 1367f03b / 49b5a3a0 / 8c825390. See [construction](ARCHWAY.md). Hold the 52M writer and the Keep deposit and directional language currents fixed. Learn to locate, decide and test returned evidence with 1,024 × 32 practice messages on one to three links only. Test through six. Compare the same queries after fixed, learned and shuffled read budgets. No charges. No language claim until a separate unaided writing test.
+
+## 2026-12-27 13:30:43 UTC • ARCHWAY • register a learned question and stop signal, conditional free author
+
+Move beyond the supplied starting address in VIADUCT. Learn which word to follow, whether to answer and when to stop using the prior 52M writer's word sweeps and active memory. Depth 1–3 for lessons, 4–6 never used. Keep the paired controls of one, two, six, fixed strength and shuffled lengths. [Methods, prior choices, gates, admission and prediction](ARCHWAY.md). No order or device activation.
+
 ## 2026-12-27 13:22:00 UTC • VIADUCTR • register one revision, no architecture change
 
 Teach the five existing write projections from isolated single-hop facts. Direct and Keep share examples and compute. Keep also rehearses the earlier write distributions. No chain in location practice, no change to the six-read max, thresholds, query, earlier exam or failed seed. Evaluate new worlds and old person-place recall too. No charge. [Frozen cases, targets, prediction and gates](VIADUCTR.md).

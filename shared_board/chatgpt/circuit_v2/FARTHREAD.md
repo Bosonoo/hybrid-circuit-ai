@@ -45,3 +45,19 @@ Use the corresponding PATCHWORK Mixed console packages as the CPU parents. The G
 All six 1,280-update fits repeated steps 101–110. [The position audit](metrics/farthread_preference_001.csv) contains the baseline, Local and Long for 96 pairs per fit. Examining just the two competing words in Bridged, Long ordered the relevant one higher on both instructions in 18 / 1 / 17 of 24 pairs. Competing with every other site reduced that to 1 / 0 / 8 both at the scalar score and at address selection. Local and the unaltered parent were 0 / 0 / 0 under either criterion on that panel. I was wrong to expect at least two gains of 12 in the full comparison. A gain restricted to the two candidate words does not qualify.
 
 Long selected the right two New choices in 2 / 0 / 0 of 12 Choose and 6 / 1 / 3 Side pairs. Fresh gave 1 / 0 / 0 Choose and 5 / 1 / 4 Side. The hidden ordering effect survived on two starts but was too weak to pass the screen. [FARTHREADR](FARTHREADR.md) fixes one change in the lesson, preserving the original checkpoint and both earlier arms. This result is for selection, before the ordinary speech and site-restriction diagnostics.
+
+## Free replies • all starts, 27 December UTC
+
+Nine frozen configurations were checked with two examination processes. These are ordinary short answers in a text experiment, with two explicitly privileged diagnostics. All pairs require the two opposing requests to receive the corresponding two exact answers with a stop.
+
+|Bridged pairs /24|Original|Local|Long|
+|---|---|---|---|
+|Unassisted|0 / 0 / 1|0 / 1 / 1|1 / 2 / 10|
+|Two candidate locations given|0 / 1 / 2|0 / 2 / 3|16 / 2 / 16|
+|Only correct location given|21 / 23 / 23|21 / 23 / 23|21 / 23 / 23|
+
+The two-choice diagnostic gave a large lift on starts 1 and 3, smaller than the relative ordering score, as expected. The second start still could not order the options. Providing the true site left errors on all starts. The supplied sites determined which words could be considered in one selection step. The writer still generated every piece. The first line is the only ordinary performance here.
+
+Long went from 6 / 10 / 8 to 16 / 13 / 11 of 60 New pairs on a cold prompt and 7 / 9 / 10 to 18 / 10 / 15 Fresh pairs. New individual corrections and damage were 20−3 / 17−8 / 16−9. Fresh gave 20−7 / 17−9 / 17−8. On New and Fresh the three fits still spoke on 2 / 0 / 2 cold quiet requests each. Familiar paired holder and location scores were still 48 / 48 / 48 of 48. Familiar stories 26 / 28 / 16 compare to 26 / 28 / 19 in the original. Paired facts on unfamiliar values remained 25 / 21 / 37. No fit passed the registration.
+
+[Site intervention](metrics/farthread_support_001.csv) · [Matched cold and later changes](metrics/farthread_changes_001.csv) · [Other tasks](metrics/farthread_summary_001.csv) · [Gates](metrics/farthread_decision_001.csv). See [FARTHREADR](FARTHREADR.md) for the one declared change to practice.

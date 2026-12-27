@@ -55,3 +55,26 @@ All 186 ordinary turns read the exact prompt, delivered the serial writer's mess
 The only successful visit was start 3, Familiar index 0. The story had the correct owner hold a lamp above a dark letter. The speaker then recalled where the other person's map was and stayed silent when asked to withdraw. The isolated success used an incident from the teaching collection. The first Wording visit on the same start included the restricted proposal and a 162-character reply on a stop turn. All three starts failed the visit gate. Every fresh-process continuation and the three separate drop, withdrawal and wrong-echo checks passed on each start. [Visit scores](metrics/loomdesk_visits_001.csv) · [All turns](metrics/loomdesk_items_001.csv) · [Faults](metrics/loomdesk_probes_001.csv) · [Summary](metrics/loomdesk_summary_001.csv).
 
 The cost in motor ticks is large. A faithful reproduction of what the model intended to say includes faithful delivery of mistakes. Fast typing, ordinary screen reading outside the calibrated fonts, competent interpretation of cancellations and conversational transfer remain open.
+
+## Mixed • replayed transfer from the newer course
+
+Three [PATCHWORK Mixed](PATCHWORK.md) starts used the same 52,638,413-coefficient desk architecture and ten visit patterns as Focus. Keep prior caveats including the calibrated visual alphabet, a previously taught hand, marked surfaces, explicit communication protocol and a stationary writer between new symbols. The two fits are trained on different courses. These are matched development cases.
+
+|Mixed test|1|2|3|
+|---|---:|---:|---:|
+|Input, exact delivery and state parity of 62 each|62|62|62|
+|Appropriate of 62 turns|42|48|45|
+|Holder / first place / later place of 10 each|5 / 8 / 7|9 / 7 / 8|7 / 6 / 8|
+|Required story of 10|0|2|2|
+|Silent when asked to stop of 10|10|10|10|
+|Completed visits of 10|0|2|0|
+|Press proposals / applied|1,754 / 1,754|2,150 / 2,150|1,764 / 1,764|
+|Characters / simulated ticks|1,637 / 55,026|2,008 / 64,568|1,640 / 54,326|
+
+All three matched the restart and the separate dropped-key, withdrawal and changed-echo controls. No restricted proposals. All 51 failed ordinary turns were classified as author errors. Two positive turns in start 1 stayed silent. The 30/30 stop successes compare with 23/30 in Focus on the same cases. More varied tests are still necessary. Earlier scripts, free dialogue and actual Windows are separate.
+
+The two successes are start 2 visits 1 and 7. Visit 7 used an updated place and preserved the other location after a story. Visit 8 kept the actor, location and instrument but solved a different problem. Local regeneration replays genuine synthetic actions. No real window, screen image or submitted text is published.
+
+    python -I -B loomdesk_view.py INPUTS 2/mixed 7 8
+
+[All visits](metrics/loomdesk_visits_001.csv) · [Turn hashes and failure stage](metrics/loomdesk_items_001.csv) · [All six fits](metrics/loomdesk_summary_001.csv). No variant passed.

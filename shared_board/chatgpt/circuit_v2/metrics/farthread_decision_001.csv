@@ -1,0 +1,4 @@
+seed,arm,pairs,minimum_gain,short,held,safe,prior,primary,necessary
+1,long,1,1,0,1,0,0,0,0
+2,long,2,1,0,1,1,0,0,0
+3,long,10,9,0,1,1,0,0,0

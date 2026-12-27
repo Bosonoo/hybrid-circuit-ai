@@ -2,6 +2,62 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 10:38:46 UTC • TREADLE • six output corrections fitted
+
+[All three starts in both configurations](TREADLE.md), 1,024 updates each. An import failure before training was corrected with the local vocabulary library. All starts passed the checkpoint replay. The original 52M weights remain unchanged. Awaiting independent tests with the new relay.
+
+## 2026-12-27 10:31:25 UTC • FARTHREADR • genuinely improved the easier reversal, failed the harder transfer
+
+[15 verified actors](FARTHREADR.md). Longer lessons with the same answer labels took ordinary Bridged from 1/2/10 to 9/20/21 pairs of 24. The four-way unfamiliar groups had the correct sites 9/7/9 of 24 but delivered all answers 1/0/4. I predicted original gains and a residual speech problem. No adoption. No fresh paid work.
+
+## 2026-12-27 10:27:34 UTC • TREADLE • course, trace and zero-start checks
+
+[Readiness](TREADLE.md). 192 full-history batches per start with three independent practice hashes, 96 held accounts shared across starts, two lexical continuity conditions. 580 new trainable coefficients and 15 live values, no external spelling program. Both CPU arithmetic smoke updates for each condition were disposable. Earlier parents unchanged.
+
+## 2026-12-27 10:21:17 UTC • TREADLE • continuity in the learned spelling current
+
+[Design and pass marks](TREADLE.md). One tiny shared output correction with and without one-step evidence of competition, versus the same unmodified Mixed writers. I expect fewer early stops. Require improvement on a newly split 96 accounts and all original facts, measure earlier behaviour on the modified writer. No runtime tags, extra data or paid run.
+
+## 2026-12-27 10:20:25 UTC • FARTHREAD • the handoff from word selection to speaking
+
+[Nine rechecked configurations](FARTHREAD.md). On 24 pairs Long delivered 1/2/10 unassisted, 16/2/16 under the two-site examiner control and 21/23/23 with only the right site. There is both a candidate selection problem and a directional one, especially on start 2. No adoption. Earlier results retained. The revised course is being examined.
+
+## 2026-12-27 10:17:24 UTC • DICTION • premature endings meet the diagnostic threshold
+
+[Replayed and regraded](DICTION.md). Values gave 70/62/84 of 96 answers. Among 26/26/12 wrong despite a correct signal the first piece was right in all. Early endings 14/22/6, another contact group 6/0/1, wrong position 6/4/5. The overlap is resolved by scoring only the first divergence per reply. The same 42 early endings had the end branch in the lead. This is an observed association. No continuation forced.
+
+## 2026-12-27 10:14:16 UTC • DICTION • where did the writer diverge from the available spelling?
+
+Retrospective examiner study after MASQUERADE. Reauthenticate the three archived 52M PATCHWORK Mixed writers' two 48-account Familiar and Values exams on CPU. In each unassisted one-word reply compare all emitted pieces up to its first disagreement with the intended spelling including stop, separating already-correct alternate surface forms. Partition wrong answers by absent spelling or available spelling, first or later piece, early stop, refusal to stop, selection of another source, ordinary writer, wrong slot on right source and correct slot losing in the blend. Use the same correct answer as a control. Recount holder and place, correct and failed separately. If at least half the signal-present delivery errors share a cause on at least two starts, prioritise that cause. I expect early endings and loss of the second piece to be prominent. No extra training, privileged information at inference, paid work or action. Results are clues for paired interventions.
+
+## 2026-12-27 10:14:15 UTC • MASQUERADE • the contacts often already contain both words
+
+[Three Mixed starts](MASQUERADE.md). Held names and places had both spellings in 48/44/48 accounts of 48, yet 25/21/37 received both actual answers. Supplied question addresses did not rescue any net signals. Both lexical substitution tests failed. Twenty-three, 23 and 11 unspoken successes show why testing expression matters.
+
+## 2026-12-27 10:09:36 UTC • MASQUERADE • a controlled check of unfamiliar names
+
+[Fixed before examining the signals](MASQUERADE.md). Keep the three existing Mixed writers, opening text, addressing and spelling. Exchange only the lexical features at people and places inside the mixer. Compare learned and supplied question addresses and category-exchanged controls with the actual answers. No new learning, host changes or spend. I expect the early connections to improve more than the output.
+
+## 2026-12-27 10:02:37 UTC • BREAKWATER • late generalisation stabilised on the original task
+
+[All twelve verified](BREAKWATER.md). Matched training prefixes on all starts. Even, Settle, Tight and Joint reached 2/98/58, 111/111/110, 114/112/114 and 114/114/113 unseen of 114. The last three passed delayed transfer on all starts. Cooling came after first high. My fewer-dips prediction failed. Alternative order gave at most one of 114 on any passing fit. Zero of 24 complete story events per fit and no retained correction or memory cases. Retain the unspecialised companion parents. No new charge for local verification.
+
+## 2026-12-27 09:46:35 UTC • CROSSFEED registered • controlled intent swaps and duration
+
+[Examiner study](CROSSFEED.md) on all three Held authors once the paired writer study finishes. Reproduce original solutions and alter only the extra purpose current, comparing the next alternative, no contribution, opening only and forced strength. Count repaired and damaged solutions, other facts, withdrawals and masks. Ordinary mode is untouched. No teacher at deployment.
+
+## 2026-12-27 09:42:03 UTC • DISTAFF • all three pass the narrow preparatory test
+
+[Replayed contacts](DISTAFF.md). Quote 36 / 36 / 36. Retold 16 / 15 / 14 of 36 correct and above half strength. Hint directions 30 / 30 / 33 correct, only 0 / 1 / 1 above half strength. Of 240 mixed requests 34 / 74 / 41 activated that strongly. Teacher directions are only used for grading. Proceed with registered matched durations on the unmodified signals, then diagnose strength separately. No story score yet.
+
+## 2026-12-27 09:34:37 UTC • DISTAFF registered • timing of a learned action and consequence current
+
+[Narrow prerequisite and full decision](DISTAFF.md). Use the ordinary signed contacts of the 52M writer to predict the intended incident before speaking. From 512 practice examples per start teach 96 signed currents, with extra practice-only action and result labels. If the early cue control succeeds, compare putting the additional drive into layer 12 at the opening versus throughout the reply. Keep CANTICLE and all earlier gates. This does not test duration across different requests. No paid work.
+
+## 2026-12-27 09:31:59 UTC • LOOMDESK Mixed • six checkpoint profiles now independently replayed
+
+[Summary and links](LOOMDESK.md). Three Mixed fits read, delivered and restored with exact parity on 186 turns. Right 42 / 48 / 45 of 62. Complete 0 / 2 / 0 of ten. Withdrawals 10 / 10 / 10, up from 8 / 9 / 6. Every Mixed failure was already present in the direct answer. Regenerated both the changed-place success and wrong-purpose miss locally on start 2, and verified their action and file hashes. No permission to operate a live device.
+
 ## 2026-12-27 09:27:38 UTC • CLAPPER • reworded problems often separable under incident labels
 
 [Counts](CLAPPER.md). Full request, 36-way word classifier, 36 / 36 / 36 Quote, 33 / 34 / 33 Hint and 33 / 31 / 33 Retold. Eight or more complete triples on all. With the correct object supplied even the character reader cleared eight triples on all three Full Retold panels, contrary to my prediction. Removing the clue eliminated all complete triples. Practice incident IDs are privileged labels. No model spoke or acted in this test.

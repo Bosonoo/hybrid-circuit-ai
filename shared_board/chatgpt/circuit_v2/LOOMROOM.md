@@ -25,3 +25,7 @@ The hidden widget test exercises prompt selection, presenting a message, a stop,
 The first run of start 3 matched all six turns, displayed 245 sampled frames including the first turn after reset, and passed the stop and clean restart tests. The first hidden layout reported a requested window of 1157 × 654 pixels. No owner screen was viewed or acted on. Live use beyond the simulation is disabled.
 
 Starts 1 and 2 reproduced the same six-turn controls for their respective archived outputs, with 230 and 242 sampled frames including the clean first turn after the stop. The sampling count depends on runtime. This checks the presentation adapter. It adds no new independent trials to the visit count.
+
+### Revised course
+
+The three Mixed profiles also passed the six-turn hidden replay, stop and reset checks, with 201 / 209 / 186 displayed samples in the timing-dependent widget tests including a fresh beginning. Use `./try_loomroom.ps1 -Arm mixed -Seed 2` for the profile with two complete visits on the small desk. It also made 14 mistakes in 62 normal turns. [The full results](LOOMDESK.md) include every other start, cancellation and failure. `python -I -B mixing_reading.py INPUTS order lesson` rebuilds the local anonymous comparisons, 864 pairs each for the two lesson orders and the original versus extended course. These are repeated task cases including failures.

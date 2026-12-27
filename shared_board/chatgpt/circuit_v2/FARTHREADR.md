@@ -25,3 +25,24 @@ Run from the study folder. Use the identical private inputs and verified trial d
     python -I -B farthreadr_counts.py
 
 In the paired ordering tests, winner counts rank against one rival. Site counts rank against all positions. Address additionally tests the projection through the normalised query. The combined measure requires site success and an exact end-terminated free answer. This selection score is defined only on the two-option ordering and ability items. Use actual answer scores for chat and copy. The final visit gate is a separate experiment.
+
+## Results • 27 December UTC
+
+All 15 conditions, 5,760 short outputs and reverse replays verified. Five variants used the same 384 prompts per start. The original and revised wide windows are called Long and Wide. Each of the 24 harder groups requires the correct word under both commands **and** both orders. Right is free delivery with an end, Site is the top word position each time, Joint requires both.
+
+|Measure|Start 1|Start 2|Start 3|
+|---|---:|---:|---:|
+|Bridged Long right /24 pairs|1|2|10|
+|Bridged Wide right /24 pairs|9|20|21|
+|Bridged Wide joint /24 pairs|9|20|21|
+|Challenge Wide ranks both candidates correctly throughout /24|14|7|10|
+|Challenge Wide site /24|9|7|9|
+|Challenge Wide right /24|1|0|4|
+|Challenge Wide joint /24|1|0|4|
+|Challenge Wide joint on held words /12|1|0|1|
+|New Choose then Side, Wide joint /12 each|5, 7|1, 12|3, 12|
+|Fresh Choose then Side, Wide joint /12 each|4, 11|3, 12|2, 6|
+
+On the harder groups the parent, Local, Long and Near all had zero complete deliveries on all starts. Practice variation helped on the original distance test and on the Side task, as predicted. Wide changed 6 / 10 / 8 New paired deliveries into 22 / 23 / 27 of 60 and 7 / 9 / 10 Fresh into 26 / 22 / 17 against the parent. All three starts passed the relative safety comparison. This comparison allows existing errors. None passed the wider instruction gate. On start 2, despite seven perfect location groups on Challenge, the writer gave zero complete groups. Eligibility for use requires solving both the competition within a line and the later free answer.
+
+The same practice answers were paired with longer and more varied inputs. The report separates [practice length and timing](metrics/farthreadr_runs_001.csv), [site vs delivery](metrics/farthreadr_summary_001.csv) and [decisions](metrics/farthreadr_decision_001.csv). [TREADLE](TREADLE.md) tackles ending and continuing words in the original writer. These should be checked together before claiming that a stronger mixer makes a more reliable assistant.

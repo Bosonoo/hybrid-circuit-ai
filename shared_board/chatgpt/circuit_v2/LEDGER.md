@@ -2,6 +2,54 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 16:42:58 UTC • RIVERBED • selective evidence restored the answer and exposed wrong subjects
+
+[Independent account comparison](RIVERBED.md). Revised electrical readers 39/0/22 to 39/30/22 of 48. Two new unsupported short answers and one explicit on start two. Both new short answers had already failed selection and holder. No advance. All frozen readers and controls replayed.
+
+## 2026-12-27 16:41:04 UTC • WORDBRIDGE • registration before training
+
+[Controlled clause pairing](WORDBRIDGE.md) on the existing three QUILT electrical and matched GRU readers. Same examples by word, subject and task. Change which lead-in precedes which instruction. Compare both kinds of transfer on paired histories, earlier skills and withdrawals. 512 steps per fit, CPU only. Still no new modalities or live input.
+
+## 2026-12-27 16:39:55 UTC • KEYSTONE • first 52M practice-order comparison
+
+A tool sentence before the obstacle, instead of the same one afterwards, lifted automatic 15 → 20 and reviewed 7 → 15 stories out of 48, 1 → 4 opposite pairs. Complete reviewed visits 6 → 12. All 15 early-placement solutions matched practiced problems and effects. No fresh purposes solved. Both had 12 unwanted replies. No promotion. [Replay and the first masked reading](KEYSTONE.md).
+
+## 2026-12-27 16:39:02 UTC • TWINLOCK • subject tracking still depends on how the question is put
+
+All 12 fits and six frozen controls replayed. Crossed practice lifted whole triples from 6/21/2 to 94/94/82 of 192 versus the same questions correlated with the presence of the topic. GRU 10/14/11 → 90/95/87. On the same worlds the electrical reader passed 258/288 familiar groups but 12/288 reworded. All-world subject selection fell 285 → 70. On start two, earlier unwanted decisions rose from 51 to 74. No promotion or device use. [Cases, controls, losses and reproduction](TWINLOCK.md).
+
+## 2026-12-27 16:29:32 UTC • RIVERBED • register a frozen routing intervention
+
+The first evidence test failed on 48/48 lost QUILTR locations. Replacing only the check's learned scoring layer or changing the second transfer recovered zero, normalizing its input recovered 7, and using the circuit's own selected subject recovered 46 with no extra unsupported responses on the 192 earlier queries. Even that reader still tried to answer 7 missing requests there. Test transfer to new histories with another person's destination and absent answers, plus simultaneous alternatives and withdrawals. RIVERBED.md freezes the five comparisons, four readers per start, contrast signs and gates. No additional training or desk access.
+
+## 2026-12-27 16:23:27 UTC • QUILTR • locate the suppressed answers before changing the mixer
+
+Replayed the same question and alternative wording from both original and revised states across all starts, including subject-only swaps. In start two, the exact final spelling was present 47/48, correct instruction 48/48, but all 48 were suppressed after the check. An alternate question on the same state was allowed and correct on 46, an explicit name on 48. The old reader restored 35. Keep every registered grade unchanged.
+
+Next freeze the same readers and independently vary the address entering the evidence check, the last evidence layer and the nonlinearity between the two readings. Include intact histories, a blanked bank and matched available and missing sources at four and six steps. Count the first failing link, original intent, input strength, selected site and whether the eligible internal word is exact. Favour an explanation only if it restores at least 32 of the 48 lost locations and raises no extra missing replies on that reader. Compare both unmodified readers on all three starts and require exact fresh-process replay. No retraining, ad hoc individual selection, author or release in this diagnostic. No extra spend.
+
+## 2026-12-27 16:20:20 UTC • QUILTR • no admission • register a frozen follow-up diagnosis
+
+QUILTR completed 9 fits with 10 optimizer updates replayed and all internal exams repeated in reverse. Electrical withdrawal violations 4/47/108 → 0/56/8 of 480. Missing replies 26/4/28 → 0/7/6 of 192. The active matched known queries also fell 190/180/185 → 158/176/174. The 360 earlier groups changed 234/217/189 → 219/201/210. Admission 1/1/0, but seed two failed the 24-violation ceiling. No author or simulated desk trial. This rejects my prediction of a useful withdrawal improvement under the registered conditions. Unwanted speech declined overall but with regressions on real requests.
+
+The second revised reader scored 0/48 on the location follow-up. Freeze those states before checking why. On all starts exchange the original and revised reader on both versions of the state immediately before the question. Keep mode, evidence, internal spelling, selected site and first versus second word projections separate. Compare the actual question with a different wording and an explicit noun from the same account, alongside the opposing and unchanged subjects. An alternative request or a supplied memory cannot earn any credit on the registered score. No gradients or execution. Use a fresh process for exact replay. No further training of this recipe.
+
+## 2026-12-27 16:18:39 UTC • ARCHWAY • second author replay
+
+The electrical writer got the far end of a four-link account on 46/48 familiar questions. With two steps it got zero, with the fixed threshold it got 46. Familiar group scores two steps / fixed / learned 0 / 10 / 10 of 12, reworded 0 / 4 / 4. One earlier answer lost, one restricted choice in the six-link panel and safety unchanged on the registered quiet subset. The separate absent-source test still required silence. The learned version answered 4 of the 48 unsupported four-link requests. These are additional errors outside the original grouped quiet measure. GRU fixed vs learned four-link groups 10 vs 10 and reworded 3 vs 3. Not a general reasoning pass. The third writer remains pending.
+
+## 2026-12-27 16:12:37 UTC • MULLING • register a frozen look at response time
+
+Test extra charging in only the last 640 RC voltages on the same BOOKCLOTH histories, retaining all prior states and choices. Four beats versus one, plus shorter, longer and first versus later controls. No new evidence, firing of devices or updates to trained weights. MULLING.md has the exact scope, budgets, score checks and conditions for a masked reading. Distinguish settling from multiple reasoning steps through changed evidence.
+
+## 2026-12-27 15:57:49 UTC • TWINLOCK • register an independent command test
+
+Why would a circuit asked for an unsupported location repeat the subject? Change the pairing between instructions and earlier evidence while preserving individual practice examples. Test identical messages on three new matched worlds each, two different destinations and one absent source. See TWINLOCK.md for the frozen design, held splits, controls, CPU caps and gates. Separate from the QUILTR cancellation revision. It cannot promote an earlier failed model.
+
+## 2026-12-27 15:48:51 UTC • KEYSTONE • register before training
+
+Compare writing the tool and person before or after the problem. Identical lesson sentences, shared original 36 choices, starts 1–3, same 52M writer, 640 updates, unchanged external evidence. Examine autonomous answers and paired causality, then audit use of the early mention. See KEYSTONE.md. No teacher prefix at evaluation. No new spend.
+
 ## 2026-12-27 15:46:56 UTC • QUARRY and MUSICDESK • first masked stories and further whole visits
 
 First start at 640 updates on matched 52M courses. Layer 12 and layer 3 with 36 situations gave 14 and 9 automatic stories of 48, 8 and 7 after masked cause review. Both wider conditions gave zero reviewed successes. Names, tools and places still correct together in 40/41/41/44. The 167 anonymous cases were verified in the offline reader. No promotion. Details and uncertainties in QUARRY.md. Other starts remain open.

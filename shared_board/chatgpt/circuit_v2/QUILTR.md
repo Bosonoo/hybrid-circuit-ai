@@ -25,3 +25,28 @@ Out of 16,384 practice cases the changed counts were 1,952/1,901/1,878 on starts
     python -I -B quiltr_trace.py INPUTS
 
 Use the same private parent directory, single-threaded CPU, numerical determinism and activation conditions as QUILT.
+
+## Result • incomplete control of cancelled requests
+
+With only the practice withdrawals changed, the three electrical readers proposed 0/56/8 answers on 480 cancellations each. Earlier they proposed 4/47/108. These are 4/2/100 repairs and 0/11/0 newly unwanted answers. On 192 absent queries the old 26/4/28 became 0/7/6. Matched correct answers **when evidence really was available** went 190/180/185 → 158/176/174. The 360 complete internal groups went 234/217/189 → 219/201/210. There were 34/23/67 repairs and 49/39/46 losses. See the individual reports for separate changes of state, which can occur without speaking.
+
+The second fit exceeds the cancellation allowance and the third misses the positive admission check. The single allowed revision ends here. No writer run, threshold change or admission based on an average across starts. All three mean and GRU controls remain in the tables.
+
+### Where the location disappeared
+
+The second electrical reader got all 48 immediate requests for a location and their intended starting sites right. Its location spelling contact had 47 correct words through stop. It proposed none. The very first availability check was negative 48 times. On the identical bank and prior subject, changing “Where is it?” to “Which place did it go to?” produced 46 correct internal answers. Median command weight went from .392 to .876. Median evidence at the first link went from −7.367 to +7.191. The command weight also blends a general guess with the selected source address before checking for support.
+
+Frozen interventions on the exactly matched short question, with no labels to the model, gave seven correct when normalising the blended address, zero replacing just the evidence head, zero with the alternative second lookup and 46 when checking the selected address directly. Always allowing responses gave 47 but also spoke 48 times out of 48 with a zero bank. The selected address check kept the zero-bank panel quiet and did not increase the seven unsupported choices on the two longer panels. The comparison follows a selected failure. RIVERBED tests the idea on additional histories with another possible holder. Separate whether a question is supported from whether a correct answer is delivered.
+
+The first paired export omitted empty fields for the control-only rows. The exporter now writes them explicitly. The first evidence check tried normalising an already normalised probability output again. The original-path equality assertion stopped it. After correction all saved trials replayed. No policy weights changed during these checks.
+
+    python -I -B quiltr_witness.py INPUTS exam
+    python -I -B quiltr_witness.py INPUTS repeat
+    python -I -B quiltr_witness.py
+    python -I -B quiltr_paired.py write
+    python -I -B quiltr_paired.py
+    python -I -B quiltr_meter.py INPUTS exam
+    python -I -B quiltr_meter.py INPUTS repeat
+    python -I -B quiltr_meter.py
+
+The three checks without arguments use public tables. The meter records probability, norm and evidence statistics in millionths. These are interventions at the internal reader, with a supplied text interface and learned word contacts. The model has not demonstrated free spelling, optical reading or autonomous permission here.

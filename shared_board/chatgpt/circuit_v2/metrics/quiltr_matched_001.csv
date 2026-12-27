@@ -1,0 +1,10 @@
+seed,arm,groups_repaired,groups_spoiled,groups_net,withdraw_repaired,withdraw_spoiled,withdraw_net,missing_repaired,missing_spoiled,missing_net,where_repaired,where_spoiled,where_net,subjects_repaired,subjects_spoiled,subjects_net,quartets_repaired,quartets_spoiled,quartets_net,switches_repaired,switches_spoiled,switches_net,four_repaired,four_spoiled,four_net,six_repaired,six_spoiled,six_net,known_repaired,known_spoiled,known_net
+1,rc,34,49,-15,4,0,4,26,0,26,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,4,0,4,2,34,-32
+1,mean,54,37,17,36,0,36,2,0,2,2,0,2,0,0,0,0,0,0,0,0,0,22,0,22,14,0,14,,,
+1,gru,44,45,-1,0,10,-10,18,2,16,0,2,-2,0,0,0,0,0,0,0,0,0,0,4,-4,0,6,-6,,,
+2,rc,23,39,-16,2,11,-9,4,7,-3,0,33,-33,0,0,0,2,0,2,0,0,0,0,6,-6,0,5,-5,8,12,-4
+2,mean,24,54,-30,18,6,12,0,0,0,42,0,42,0,0,0,1,0,1,3,0,3,6,6,0,8,0,8,,,
+2,gru,19,36,-17,14,0,14,1,6,-5,1,1,0,0,0,0,0,0,0,0,0,0,8,0,8,6,0,6,,,
+3,rc,67,46,21,100,0,100,24,2,22,0,0,0,12,0,12,2,0,2,0,0,0,48,0,48,38,0,38,3,14,-11
+3,mean,65,36,29,22,2,20,12,12,0,6,2,4,0,0,0,0,0,0,0,0,0,16,0,16,6,2,4,,,
+3,gru,49,61,-12,74,0,74,24,17,7,0,1,-1,12,0,12,0,0,0,0,0,0,36,0,36,26,0,26,,,

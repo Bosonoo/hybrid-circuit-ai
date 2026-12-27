@@ -1,0 +1,13 @@
+seed,arm,state,recovered,lost,reproduced_loss,explicit_deficit,candidate,switches,transferred
+1,named,bottom,-2,2,0,1,0,0,0
+1,named,upper,0,0,0,1,0,0,0
+1,named,rivet,1,0,0,1,0,0,0
+1,named,rolling,1,0,0,1,0,0,0
+1,named,goal,0,0,0,1,0,0,0
+1,named,pen,1,0,3,1,0,0,0
+1,implied,bottom,1,1,0,260,0,0,0
+1,implied,upper,1,2,0,260,0,0,0
+1,implied,rivet,-3,3,1,260,0,0,0
+1,implied,rolling,2,3,8,260,0,0,0
+1,implied,goal,-1,2,0,260,0,0,0
+1,implied,pen,245,1,254,260,1,0,0

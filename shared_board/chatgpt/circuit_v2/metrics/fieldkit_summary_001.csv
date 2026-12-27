@@ -1,0 +1,5 @@
+seed,mode,person,device,verb,result,opposite_person,opposite_device,opposite_verb,opposite_result,mechanism,direct,quiet,ended,form,named,listed,mentions,contains,contains_result,coupled,incorrect,role,verb_after,exact_act,after,other_act,other_end,event,grounded,sum4,remember,active,final,complete,words,blocked,person_pairs,person_sets,device_pairs,device_sets,verb_pairs,verb_sets,result_pairs,result_sets,mechanism_pairs,mechanism_sets,direct_pairs,direct_sets,event_pairs,event_sets,grounded_pairs,grounded_sets,complete_pairs,complete_sets,link,transfer
+1,taught,33,6,0,0,12,4,0,0,0,0,95,96,82,96,96,25,16,10,3,6,3,0,0,0,0,0,0,0,96,95,95,22,0,31042,0,16,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,blind,92,0,0,0,4,0,0,0,0,0,96,96,72,88,88,86,12,5,6,8,6,0,0,0,0,0,0,0,96,84,84,82,0,32338,0,46,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,taught,64,0,0,0,15,0,0,0,0,0,96,96,85,93,77,46,10,14,0,2,0,0,0,0,0,0,0,0,96,78,76,40,0,30557,0,28,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,blind,88,0,0,0,0,0,0,0,0,0,96,96,68,86,70,74,4,6,4,0,4,0,0,0,0,0,0,0,96,60,60,76,0,30090,0,44,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

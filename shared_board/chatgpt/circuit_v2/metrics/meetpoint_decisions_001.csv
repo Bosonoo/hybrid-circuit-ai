@@ -1,0 +1,13 @@
+learner,mode,arm,pass_all,causal,ahead
+rc,hard,feedback,0,0,0
+rc,hard,present,0,0,0
+rc,hard,lag,0,0,0
+rc,soft,feedback,0,0,0
+rc,soft,present,0,0,0
+rc,soft,lag,0,0,0
+gru,hard,feedback,1,1,1
+gru,hard,present,0,0,0
+gru,hard,lag,0,0,0
+gru,soft,feedback,1,1,1
+gru,soft,present,0,0,0
+gru,soft,lag,0,0,0

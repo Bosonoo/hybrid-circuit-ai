@@ -1,0 +1,34 @@
+# FARECHECK • can saying an answer spoil the next one?
+
+Registered 2026-12-24 19:53:14 UTC before replay. The **second** [ANCHORLINE](ANCHORLINE.md) circuit with learned feedback remembered 2,112/2,116 starts after 32 legs, and 621/2,116 if asked the same question on leg four. Every immediate answer and journey was correct in the latter group. The first circuit lost just 34 delayed answers. This diagnosis is motivated by those measurements. There is no fitted revision here. Reuse the frozen Feedback fits, seeds 1–3 of both circuit and GRU, both Hard and Soft. A question is a single learned symbol and answer readout. There is no echo of the emitted station during the question. A failure can only implicate processing the question and producing the answer together.
+
+## One extra tick, two possible sources
+
+* Reproduce the original 2,116 retained journeys and saved scores in full. Use the **same** pre-question numerical state for all branches at 4. Compute the same answer, then independently retain or restore the 32 meeting voltages and all remaining recurrent activity. The four corners are intact question (both advance), protected trace (only the rest advances), only trace (only the trace advances), and side probe (neither advances). Give every branch identical travel inputs and its own held continuation current. Check the first and last corners against original interrupted and uninterrupted trials. No route or correct station enters this operation. These are examiner interventions.
+* Reproduce on a second fixed deck, seed 9449911. At each of 23 first destinations generate four new common sequences of 31 instructions, rotating through all 23 origins for each. Exclude the previous routes. Use both a single question at 4 and repeated questions at 4, 8, 16 and 24. Grade every answer, the first erroneous leg, final answer and complete itinerary. Repeat the exams in reverse order and verify hashes. No further training. CPU one thread, 17 GiB storage floor and no rental.
+* On branches of each trajectory probe at legs 4, 5, 8, 12, 16, 24 and 32. Probe at most once per leg. Record actual charge displacement on a question, fraction of trace retained, and 23-way answer margin against the strongest competitor. Additional probes have **no** influence on subsequent observations. Compare the lag to failure, donor studies in ANCHORLINE and the interventions directly. Record repairs, spoils and agreement with the uninterrupted route per case. Keep the first saved state hash to verify matching. Count the same starting path once per branch.
+* Where the intact question loses ≥10 percentage points of final recall versus side probe, call the trace a dominant cause only if protecting it recovers ≥80% of the net loss, the opposite intervention recovers ≤20%, and the protected journey loses ≤2 points versus the side probe. Report pilots with less than a ten-point loss as inconclusive about dominance. A protective rule must earn ≥90% last answers, ≥75% travel, ≥70% all answers and moves, and ≤2 points travel loss relative to uninterrupted on **each** fresh schedule, carrier and seed. This study alone cannot recommend blanket write suppression. [MEETPOINT](MEETPOINT.md) requires accepting changes as well as resisting others.
+* Prediction. Restoring the 32 voltages after a question will rescue most of the striking second-seed loss. Several interviews could also disturb the rest of the route. I do not expect a universal benefit, especially on fits where an uninterrupted trip already drops the original place.
+
+Replay `python -I -B farecheck_run.py HOME exam 1/rc` and `repeat` with the same family and seed, then `1/gru`, then seeds 2 and 3. Audit `python -I -B test_farecheck_public.py`. Anonymous scores, station choices, error positions and proof digests are sufficient for the public recount. Model states stay private.
+
+## The result of restoring just the trace • 2026-12-24 20:11:23 UTC
+
+Each of the six learners reproduced its original interruptions and the new assessments in reverse order. On all three **electrical** fits, protecting the 32 values across a question passed the registered checks on both kinds of feedback and both held question schedules. The active cells of the rest of the traveller kept advancing. The examiner chose when to protect the trace. The model still produced every answer itself. This is a diagnostic success.
+
+The table gives the four-question schedule on 2,116 fresh journeys. Each pair shows continuing as usual followed by restoring only the trace. A whole trip requires all five answers and all 32 moves.
+
+| Learner | Soft final origin | Soft whole trip | Hard whole trip |
+|---|---|---|---|
+| Circuit 1 | 1,639 → 2,116 | 1,501 → 1,990 | 1,524 → 2,018 |
+| Circuit 2 | 144 → 2,112 | 32 → 2,111 | 32 → 2,112 |
+| Circuit 3 | 111 → 2,116 | 10 → 1,833 | 8 → 1,868 |
+| GRU 1 | 1,961 → 2,115 | 1,942 → 2,114 | 1,942 → 2,114 |
+| GRU 2 | 1,547 → 2,108 | 1,452 → 2,056 | 1,454 → 2,057 |
+| GRU 3 | 1,492 → 2,115 | 1,430 → 2,115 | 1,430 → 2,115 |
+
+* On new single-question Soft journeys, circuits 2 and 3 had all 2,116 answers right at leg four. Just one leg later a separate probe gave 539 and 498. At leg 32 they had partly recovered to 593 and 658. Restoring the rest of the network alone gave the same last counts. Restoring only the 32 values gave 2,112 and 2,116. This strongly supports an effect of allowing the question to change the trace. The question drove one tick and the answer was read from it. Spoken words were never fed back on this tick.
+* Holding the trace during four questions repaired 477, 1,968 and 2,005 **final** Soft circuit answers, with zero spoiled final answers. The corresponding GRU counts were 154, 561 and 623, also zero spoiled. This doesn't guarantee travel was preserved. On GRU 2, clean travel at Soft dropped 2,116 → 2,064 relative to the side probe (2.46 points). Hard fell to 2,065. This missed the two-point ceiling on both. The result is sensitive to the interaction between the ongoing activity and the introduced probe.
+* On the single fresh question, the first circuit lost only 38 final answers to begin with. The formal ten-point loss criterion for identifying the dominant cause applied to the other two circuits and passed. With four questions it applied and passed on all three circuits. I expected a large seed 2 rescue, and underestimated its reliability across electrical starts. The GRU did not earn all the same checks. The protected condition has an examiner-supplied restore operation on a designated question. No autonomous permission or language claim.
+
+[Time course](metrics/farecheck_times_001.csv), [per-fit results](metrics/farecheck_totals_001.csv) and [original decisions](metrics/farecheck_decisions_001.csv). [ANCHORLINER](ANCHORLINER.md) removes all examiner restores during assessment and changes only how it practises. [MEETPOINT](MEETPOINT.md) adds cases where it actually needs to change its answer.

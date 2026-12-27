@@ -1,0 +1,9 @@
+seed,comparison,origin,alternate,version,n,eligible,wins,ties,gain,passed
+1,situation,known,items,literal,24,24,23,0,66.77835,1
+1,situation,known,items,masked,24,24,22,0,66.77835,1
+1,situation,people,both,literal,24,24,22,0,55.9232,1
+1,situation,people,both,masked,24,24,22,0,55.9232,1
+2,situation,known,items,literal,24,24,16,3,26.02825,1
+2,situation,known,items,masked,24,24,16,3,27.07308,1
+2,situation,people,both,literal,24,24,16,4,50.61768,1
+2,situation,people,both,masked,24,24,17,4,50.3157,1

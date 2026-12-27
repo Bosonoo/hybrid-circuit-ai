@@ -1,5 +1,5 @@
 {
- "combined_count": 192299,
+ "combined_count": 193888,
  "groups": {
   "admit25": {
    "inputs": 132,
@@ -14,6 +14,18 @@
     "test_flyorigin_public"
    ]
   },
+  "anchorline25": {
+   "inputs": 96,
+   "modules": [
+    "anchorline_scores"
+   ]
+  },
+  "anchorliner25": {
+   "inputs": 72,
+   "modules": [
+    "anchorliner_scores"
+   ]
+  },
   "asking25": {
    "inputs": 90,
    "modules": [
@@ -26,6 +38,12 @@
     "mandate_scores",
     "mandater_scores",
     "braid_scores"
+   ]
+  },
+  "backticket25": {
+   "inputs": 54,
+   "modules": [
+    "backticket_scores"
    ]
   },
   "balance25": {
@@ -64,8 +82,14 @@
     "castlinkr_scores"
    ]
   },
+  "bluechat25": {
+   "inputs": 15,
+   "modules": [
+    "bluechat_scores"
+   ]
+  },
   "bluelift25": {
-   "inputs": 0,
+   "inputs": 35,
    "modules": [
     "bluelift_scores"
    ]
@@ -86,6 +110,12 @@
    "inputs": 78,
    "modules": [
     "flyvault_scores"
+   ]
+  },
+  "calico25": {
+   "inputs": 6,
+   "modules": [
+    "calico_scores"
    ]
   },
   "cancel25": {
@@ -117,20 +147,32 @@
     "flytaler_scores"
    ]
   },
+  "clearspan25": {
+   "inputs": 0,
+   "modules": [
+    "clearspan_scores"
+   ]
+  },
   "clocked25": {
-   "inputs": 6,
+   "inputs": 24,
    "modules": [
     "stitchclock_scores"
    ]
   },
   "course25": {
-   "inputs": 164,
+   "inputs": 244,
    "modules": [
     "firsttell_scores"
    ]
   },
+  "crewcall25": {
+   "inputs": 46,
+   "modules": [
+    "crewcall_scores"
+   ]
+  },
   "crossseat25": {
-   "inputs": 4,
+   "inputs": 30,
    "modules": [
     "crossseat_scores"
    ]
@@ -295,6 +337,12 @@
     "wingdrift_scores"
    ]
   },
+  "farecheck25": {
+   "inputs": 18,
+   "modules": [
+    "farecheck_scores"
+   ]
+  },
   "first25": {
    "inputs": 24,
    "modules": [
@@ -314,8 +362,14 @@
     "writeway_scores"
    ]
   },
+  "forkline25": {
+   "inputs": 133,
+   "modules": [
+    "forkline_scores"
+   ]
+  },
   "full25": {
-   "inputs": 465,
+   "inputs": 612,
    "modules": [
     "shipyard_scores"
    ]
@@ -333,13 +387,13 @@
    ]
   },
   "grover25": {
-   "inputs": 83,
+   "inputs": 285,
    "modules": [
     "grover_scores"
    ]
   },
   "heard25": {
-   "inputs": 309,
+   "inputs": 378,
    "modules": [
     "answerecho_scores"
    ]
@@ -402,7 +456,7 @@
    ]
   },
   "keeping25": {
-   "inputs": 44,
+   "inputs": 111,
    "modules": [
     "flykeep_scores"
    ]
@@ -447,16 +501,34 @@
    ]
   },
   "lesson25": {
-   "inputs": 131,
+   "inputs": 160,
    "modules": [
     "education_scores",
     "education_prose"
+   ]
+  },
+  "linescan25": {
+   "inputs": 2,
+   "modules": [
+    "linescan_scores"
    ]
   },
   "lining25": {
    "inputs": 9,
    "modules": [
     "flylining_scores"
+   ]
+  },
+  "meetpoint25": {
+   "inputs": 96,
+   "modules": [
+    "meetpoint_scores"
+   ]
+  },
+  "meetpointr25": {
+   "inputs": 94,
+   "modules": [
+    "meetpointr_scores"
    ]
   },
   "memory25": {
@@ -475,6 +547,12 @@
     "readmeter_scores"
    ]
   },
+  "nightbus25": {
+   "inputs": 30,
+   "modules": [
+    "nightbus_scores"
+   ]
+  },
   "onset25": {
    "inputs": 24,
    "modules": [
@@ -482,7 +560,7 @@
    ]
   },
   "openings25": {
-   "inputs": 218,
+   "inputs": 294,
    "modules": [
     "shipmate_scores"
    ]
@@ -535,6 +613,12 @@
     "test_sameplot_public"
    ]
   },
+  "railpass25": {
+   "inputs": 102,
+   "modules": [
+    "railpass_scores"
+   ]
+  },
   "reason25": {
    "inputs": 1035,
    "modules": [
@@ -546,6 +630,12 @@
     "secondpost_scores"
    ]
   },
+  "relaycar25": {
+   "inputs": 0,
+   "modules": [
+    "relaycar_scores"
+   ]
+  },
   "reply25": {
    "inputs": 27,
    "modules": [
@@ -553,7 +643,7 @@
    ]
   },
   "replytime25": {
-   "inputs": 0,
+   "inputs": 24,
    "modules": [
     "turntaking_scores"
    ]
@@ -572,21 +662,33 @@
    ]
   },
   "return25": {
-   "inputs": 135,
+   "inputs": 195,
    "modules": [
     "shiplog_scores"
    ]
   },
+  "returntrip25": {
+   "inputs": 72,
+   "modules": [
+    "returntrip_scores"
+   ]
+  },
   "ringread25": {
-   "inputs": 4,
+   "inputs": 30,
    "modules": [
     "ringread_scores"
    ]
   },
   "rootpress25": {
-   "inputs": 0,
+   "inputs": 2,
    "modules": [
     "rootpress_scores"
+   ]
+  },
+  "roster25": {
+   "inputs": 0,
+   "modules": [
+    "test_roster_public"
    ]
   },
   "rotation25": {
@@ -616,7 +718,7 @@
    ]
   },
   "spelling25a": {
-   "inputs": 115,
+   "inputs": 185,
    "modules": [
     "heroname_scores"
    ]
@@ -625,6 +727,12 @@
    "inputs": 108,
    "modules": [
     "workvote_scores"
+   ]
+  },
+  "spokes25": {
+   "inputs": 34,
+   "modules": [
+    "spokes_scores"
    ]
   },
   "stitch25": {
@@ -659,13 +767,13 @@
    ]
   },
   "storyaudit25": {
-   "inputs": 327,
+   "inputs": 381,
    "modules": [
     "deedbook_scores"
    ]
   },
   "storytime25": {
-   "inputs": 35,
+   "inputs": 55,
    "modules": [
     "campfire_scores"
    ]
@@ -676,6 +784,13 @@
     "inrush_scores",
     "estuary_scores",
     "braidr_scores"
+   ]
+  },
+  "swatchbook25": {
+   "inputs": 15,
+   "modules": [
+    "swatchbook_scores",
+    "test_swatchbook_cross_public"
    ]
   },
   "thought25": {
@@ -698,6 +813,12 @@
    "inputs": 36,
    "modules": [
     "tinbox_scores"
+   ]
+  },
+  "tramline25": {
+   "inputs": 17,
+   "modules": [
+    "tramline_scores"
    ]
   },
   "view25": {
@@ -734,7 +855,7 @@
    ]
   },
   "whose25": {
-   "inputs": 65,
+   "inputs": 90,
    "modules": [
     "flywho_scores"
    ]
@@ -743,6 +864,12 @@
    "inputs": 84,
    "modules": [
     "flymap_scores"
+   ]
+  },
+  "wordgap25": {
+   "inputs": 48,
+   "modules": [
+    "wordgap_scores"
    ]
   },
   "writing25": {
@@ -763,45 +890,45 @@
    ]
   }
  },
- "increment": 47011,
+ "increment": 48600,
  "main": "808bdc9d6e71110a5349c2be30a8281c2ccb037cd4919054d02976c3d0fdc60a",
  "parts": [
   {
-   "count": 7474,
-   "digest": "5f888b40e78816ecebc273d7ea3fc20a28a8ff5a0fad7d111ed0d6256010f9b7",
+   "count": 7500,
+   "digest": "01e5f703b5d78a4e0debda4bb45f6dabe23ac12695d0c6b55af2e94b29794ef9",
    "file": "supplement_inputs_01.json"
   },
   {
-   "count": 7531,
-   "digest": "ead52e830bfbbc55df0ff36bad34de42dcee30628f56a943ea71fe72fddb1763",
+   "count": 7541,
+   "digest": "d0f4f433a1c0b45f6ae493d2ce916d618842360ae81a5e4e23b03353e87fce31",
    "file": "supplement_inputs_02.json"
   },
   {
-   "count": 7458,
-   "digest": "735287631af5e57b4f764a9a88911909404308f1e878284d1d72276bdb1c4097",
+   "count": 7462,
+   "digest": "a389958f0cb918e9253dd0b61feaf1655594e23b15506af731338eed90c91192",
    "file": "supplement_inputs_03.json"
   },
   {
-   "count": 7071,
-   "digest": "4f741e3075eb75fc57550f45db67aa3ed585b6603d21a0606a17a1d1652884fb",
+   "count": 7200,
+   "digest": "20531cde43a047f0d7025d04e6a86b06ca0c0a355239a6cd6645b65feb364b21",
    "file": "supplement_inputs_04.json"
   },
   {
-   "count": 7123,
-   "digest": "c1c31c6d6fb4a5af575962b3695754fcf2392bd308eaca78c0e8fd55c9a01d94",
+   "count": 7004,
+   "digest": "155c258e6223ddb1505dc6e5a446765ee76352c098c3d4d639a86c5308e2f9c1",
    "file": "supplement_inputs_05.json"
   },
   {
-   "count": 7420,
-   "digest": "f27e40add6d10bf96cfade3755273c6ce1c89edd8e1edab52ad04d8392011eb5",
+   "count": 7475,
+   "digest": "8cea193b1664a82c559b81670040f0f072ac75f8f0c8dedc5297ce0f6b25baa7",
    "file": "supplement_inputs_06.json"
   },
   {
-   "count": 2934,
-   "digest": "7d12882b0dc55862e3283bb3160aec627608c26cb3f8c9a228389996742d589f",
+   "count": 4418,
+   "digest": "c6e9c08d3e5b9ff315b90429d6ed0074847a6ed21a65522981b08e1dba060923",
    "file": "supplement_inputs_07.json"
   }
  ],
  "primary_count": 145288,
- "receipt": "99a5e272e4a578c94fdd0ca03704ab826109785088ef3881dd2b2740467cdba9"
+ "receipt": "b62ec5456b77b334e23000205238eb15db7137375c38e5f5c739e4e46ea592c4"
 }

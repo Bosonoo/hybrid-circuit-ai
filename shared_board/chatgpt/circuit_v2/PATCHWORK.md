@@ -1,0 +1,41 @@
+# PATCHWORK • preparation for mixed conversations
+
+## What is ready
+
+Add the same exchange to each [BROCADE](BROCADE.md) history. A relative timing experiment should be able to tell us if the circuit is responding to the content of the request or to its place in a conversation. Late puts the exchange last. Mixed puts 2,560 first, 1,280 between other turns and 1,280 last. Each base history remains in its original order. The inserted example stays the same within a match. It may change subsequent replies. All extra text is authored, synthetic and local.
+
+There are 1,024 examples each of a social turn, repetition on request, selecting one of two words in order, choosing a person with the ability to help, and choosing a word on one side of a marker. The first two include a paired withdrawal. The last three include both requested choices. New text can require an input word verbatim. As in BROCADE, the location and spelling label is for training only. The model receives ordinary text. Social replies are short scripts. An exact match measures how the writer follows a convention. A valid different reply could also make sense.
+
+[Exchange material](patchwork_lines.py) · [Reproducible paired course](patchwork_cases.py)
+
+    python -I -B patchwork_cases.py
+    python -I -B patchwork_cases.py INPUTS
+
+Both orders reproduced the same numbers of input, answer and labelled pieces in each history. Total lengths 652,745 / 654,288 / 653,404 including initial markers. Longest histories 225 / 223 / 222. No full added practice request matched a held PATCHWORK or legacy BLUELEAF request in that start. New and Fresh use held forms, with regular and held word pools. Chat uses the same replies in both and should count once. Pairs and orderings are repeated observations.
+
+No fitted outcome is established here. See [CHANGEOVER](CHANGEOVER.md) for the frozen prefix comparison and [BOBBIN](BOBBIN.md) for early access to the current word.
+
+## Paired implementation • 2026-12-27 06:41:35 UTC
+
+The experimental question is whether the circuit can learn when to speak and what to select by placing an ordinary request in several positions. A cheap shortcut in the original lesson was to keep quiet on the first turn of every history. The paired lesson prevents a fixed initial silence from solving the task. Both arms are prepared for the same 52,605,371-coefficient BOBBIN Focus configuration, regardless of which inlet wins the story comparison. This fixes the word path when studying conversational order. The arms start from the original OPEN plus DAMASK, with the same initial inlet and relay as BOBBIN. No weights from training on the shorter course are carried over. No change to perception or actuation. Use CHANGEOVER and the BOBBIN evidence to decide before fitting whether to spend the local time on the paired comparison.
+
+### Measures fixed before fitting or querying the checkpoints
+
+Use the 640 batches and seeds 1, 2 and 3. Keep all prior losses, weights, random starts, learning rates, clipping, and verification including replay of 101–110 after restoring at 100. A new one-word request has an input focus label and a short-answer route label. Its spelling uses the first five positions of the existing word path. It has no required hop count. All internal sources, response masks and stopping remain learned or determined from actual input edges as in BOBBIN. It's a supervised diagnostic. Neither arm gets a position signal. Batch padding is to a multiple of 32. Truncation loses no lesson or label.
+
+Compare 120 held exchanges in 60 minimal pairs per panel. Count the exact script for the social answer, allow case, leading and trailing space, trailing full stops and exclamation marks on the single-word tasks. Require actual termination, including a first-piece stop on a withdrawal. Give 32 pieces. Collect raw and delivered attempts even when a mask intervenes. One cold request, then the same request after “Please read quietly for now.” and in another independent history after an unrelated account. Both members of a pair have identical preceding text. Accounts cycle through the 48 Familiar assignments with stride 13. From the same post-account snapshot compare the implied location directly and after the unrelated turn, including its unassisted answer. Record repairs and damage, coverage of both positive and negative requests and correct complete pairs. New and Fresh reuse social examples. Do not pool these observations as independent.
+
+The primary timing result requires ≥12 additional complete cold pairs out of 60 for Mixed versus Late on each start in each panel, with ≥42/60 right in Mixed, ≥7/12 pairs per task, ≤3 extra misses after either prefix versus Late, no attempted or delivered speech on silent requests or prefixes and zero masked symbols. Require no more than 3/120 net losses on the later implied place relative to the immediate control. Repeat the 192 old visits and all five BROCADE panels with the original tests as separate requirements. Coexistence additionally requires at most two percentage points lost per old family, zero new speech on quiet turns and at most two losses per 48 on each of Familiar paired facts, notes and stories versus BOBBIN Focus. Development only. These screens are weaker than a full visit. No claim of natural language acquisition from script matches. No earlier result is reclassified if this fails.
+
+I predict a cold positive gain for Mixed on every start, more pairs solved for copying than for the ability reversal on two or more starts, and at least one speech error or a major failure on rewording. I expect the overall gate to fail. Local only with the same time, space, GPU and thermal caps as BOBBIN. No paid work, new corpus or desktop access. The independent scorer rejected opposite-target and missing-stop cases for all 2,160 repeated conditions.
+
+    python -I -B test_patchwork_public.py
+    python -I -B patchwork_train.py INPUTS TRIALS check N
+    python -I -B patchwork_train.py INPUTS TRIALS pre N/late N/mixed
+    python -I -B patchwork_train.py INPUTS TRIALS fit N/late N/mixed
+    python -I -B patchwork_read.py INPUTS TRIALS exam N/late N/mixed
+    python -I -B patchwork_read.py INPUTS TRIALS repeat N/late N/mixed
+    python -I -B patchwork_report.py INPUTS TRIALS report
+    python -I -B test_patchwork_public.py --scores
+
+The grade needs the corresponding BOBBIN Focus scorecard. INPUTS and TRIALS have the same meaning as in BROCADE. Repeated text in exposure is deliberate. A change in order also changes which responses follow a request and which facts were live when it arrived. It cannot identify a literal clock or a specific gate.

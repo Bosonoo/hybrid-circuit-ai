@@ -1,0 +1,5 @@
+seed,mode,dominant,scored_names,over_fixed,eligible,both,strict,passed
+1,taught,1,3,23,11,8,8,0
+1,blind,1,3,6,4,4,4,0
+2,taught,0,5,50,14,10,10,0
+2,blind,1,4,10,16,8,8,0

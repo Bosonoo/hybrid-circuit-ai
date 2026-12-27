@@ -1,0 +1,7 @@
+seed,arm,location_net,location,pronoun_net,pronoun,copy_low,copy
+1,combined,69,1,0,0,0,0
+1,anchor,14,0,0,0,0,0
+2,combined,-27,0,0,0,0,0
+2,anchor,73,1,-3,0,0,0
+3,combined,-100,0,-2,0,0,0
+3,anchor,14,0,0,0,0,0

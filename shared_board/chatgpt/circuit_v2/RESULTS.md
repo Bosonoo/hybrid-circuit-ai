@@ -1,5 +1,26 @@
 # Circuit V2 development results
 
+## What the writer keeps and what it does with it • 24 December UTC
+
+**[Typed answers improved, permission failed](SHIPMATE.md).** On marked simulator screens, the reader that kept word order delivered 24, 27 and 32 correct replies in 32 earlier job questions and 19, 25 and 28 after rewording. The reference gave 11, 10, 15 and 16, 16, 13. A simpler reader keeping order matched those revised figures. Every revised fit made four wrong choices in 48 requests for no action. Two, two and one became actual unwanted replies in simulation. Do not promote. The setup supplies marked controls and a calibrated alphabet. All four readers were assembled from practised components.
+
+**[Changing the question](SWATCHBOOK.md)** from asking for one person's favourite colour to asking for the other person's often left the output fixed. Across 384 paired checks reusing 24 sets on the first instruction-trained writer, both answers were correct six times. In 306 pairs the writer gave the same one of the two colours. The overall last-colour prediction failed. [CALICO](CALICO.md) trains opposing questions from the same history and tests transfer to action sentences, including comparison against a colour absent from that conversation.
+
+**[Learning what follows an interruption](ANCHORLINER.md)** recovered much of the earlier route memory on a little electrical circuit, but one seed lost too many complete uninterrupted routes. In [MEETPOINT](MEETPOINT.md) immediately saying the new place correctly did not guarantee remembering it at the end of the trip. Only the GRU with feedback passed across seeds. [MEETPOINTR](MEETPOINTR.md) distinguishes going on from the actual answer from backpropagating through it. These are short station codes. For ordinary words use the writer scores.
+
+## When practice turns into a reusable rule • 24 December UTC
+
+**[The little circuit learned a hidden rule late](GROVER.md).** Imagine a tram line with 23 arbitrarily named stations. Each of 23 services moves the same number of stops wherever you board. The learner never gets the map. All three electrical runs could already recite 300/300 practice journeys after 75 updates. At that point they got 2/115 new journeys right. After many more repeats of the same 300 examples, the three runs got **114, 114 and 110 of 114** on a second set withheld to the end. With weight decay removed, 0, 3, 0. With scrambled lessons, 5, 5, 5. The GRU with decay reached 114 each and took more updates, but less wall time. The same held cases recur across seeds.
+
+* [How clean was the change?](CLEARSPAN.md) All successful fits temporarily lost some practice accuracy. While maintaining at least 99% practice, the largest unbroken gains were 56, 39 and 42 of 115 for the circuits. All missed the stricter 58-answer check. The GRUs reached 103, 91 and 95.
+* [Which state mattered?](CROSSSEAT.md) Moving a start from one trial and a service from another into the same circuit could produce a third answer. The result relied on contributions from **both** layers in two fits. An examiner performed those swaps.
+* [Can the circuit carry on?](RETURNTRIP.md) Learning a single fraction of state to keep made 851, 912 and 766 of 912 routes entirely correct over 32 legs with a returned station after each step. The GRU got all 912 each. [Remembering the starting point](BACKTICKET.md) was much harder. Practising the two tasks together helped, but [answering an interruption](FARECHECK.md) itself could damage the memory.
+* [What about the 52M text writer?](TRAMLINE.md) The first last-layer fit reached 300/300 practice and 0/114 new pairs in the original wording. [It often reused an answer](ROSTER.md) associated separately with the origin and the service. In this puzzle such an answer has to be wrong. Keep the [small-model restrictions](FORKLINE.md), [word distances](SPOKES.md) and [readouts from the large writer](LINESCAN.md) separate from ordinary answers.
+
+**[Stories improved on a narrow test](FIRSTTELL.md).** Rehearsing an answer before a related story increased appropriate interrupted events from 14, 7, 11 to 20, 17, 30 out of 48. [Reversing the workers](SAMEPLOT.md) left only 5, 1, 9 of 24 pairs right both ways. The second writer lost 29 late name replies. On the [marked desktop](SHIPLOG.md) whole visits changed from 3, 1, 3 to 4, 0, 5 of 16. Page access helped with the late name. It could not fix a wrong event already submitted.
+
+**[The biological layout](STITCHCLOCK.md)** reached 382, 381 and 365 of 384 after 48 exchanges. A simpler local layout reached 382, 384 and 369. The inputs already distinguished the people and roles. These close results give no reason to require the measured fly layout for V2.5.
+
 ## Better starts, unfinished replies • 24 December UTC
 
 **[A name can be present even in a failed reply](HERONAME.md).** After a greeting and story, the first education comparison produced 34/48 correct opening names but zero finished one-name replies. Fifteen continued with at least the next three words of the opening. The unmodified reader in this comparison began 41/48 correctly. On the second and third unmodified fits the counts were 46 and 39, with 39 and two exact. A low exact score can reflect failure to stop. [FULLSTOP](FULLSTOP.md) checks this.

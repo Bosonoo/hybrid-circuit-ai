@@ -32,3 +32,26 @@ The first circuit and GRU have independently completed 32,000 updates and the re
 Neither kept ≥99% practice continuously. At 8,250, 8,275 and 8,300 the circuit got 72, 17 and 104 transfer answers, with 300, 121 and 300 practice answers. The registered 100-step rise measured from the **last** low sample to sustained high counts part of a recovery. It would be misleading to say the entire rule was acquired in 100 updates. The broader rise from the first >30% took 2,075 updates. A further important distinction is that the GRU used fewer seconds to run the full course despite reaching the mark later by update count. Concurrent load varied. These are not controlled timing rankings.
 
 The arbitrary symbol identifiers were fixed for this task and repeated at every update. See [RINGREAD](RINGREAD.md) for the causal test on the two kinds of state and [CROSSSEAT](CROSSSEAT.md) for a harder two-donor control. Successful transfer of a table of movements cannot certify language understanding.
+
+## Frozen answer key and decay controls • 2026-12-24 19:35:01 UTC
+
+All nine electrical and all three regularised GRU histories below reached 300/300 practice and reproduced their first ten updates from the early save. The shuffled practice answers have the original histogram. The original rule is retained for measuring generalisation. Each column reports the same tests on three independent starts. The GRU without decay is a separate pending comparison.
+
+| Model | At first practice mastery /115 | At 8,000 /115 | At 32,000 /115 | Independent /114 |
+|---|---|---|---|---|
+| Electrical, 0.2 decay | 2 / 2 / 2 | 68 / 3 / 7 | 115 / 115 / 114 | 114 / 114 / 110 |
+| Electrical, zero decay | 5 / 1 / 2 | 3 / 5 / 1 | 4 / 1 / 0 | 0 / 3 / 0 |
+| Electrical, shuffled answers and 0.2 decay | 5 / 6 / 10 | 3 / 4 / 4 | 1 / 7 / 12 | 5 / 5 / 5 |
+| GRU, 0.2 decay | 1 / 2 / 0 | 1 / 2 / 2 | 115 / 115 / 115 | 114 / 114 / 114 |
+
+The regularised electrical traveller first mastered practice by update 75 on every fit. It first met the sustained joint mark at 8,375, 12,650 and 11,375. GRU practice at 100, 75 and 75, joint mark at 27,275, 27,000 and 27,375. My doubt that the electrical learner would pass the original delay test on every seed was misplaced. **All three regularised learners of each kind passed.** The controls with altered answers and the electrical ones without weight decay failed, as predicted. The result supports delayed rule generalisation by the small native transition on this split. Different draws, widths, learning rates and tasks can change whether and when it occurs.
+
+The stricter test of **continuous practice mastery** failed for all six successful learners. On the electrical side there were 12, 12 and 8 below-threshold practice samples, with lows of 121, 109 and 32 of 300. The GRUs dipped once each, to 285, 71 and 273. Though each qualified by the original sharp rise criterion, the last weak sample can be a sudden dip during a gradual rise. Only the second electrical fit and all three GRUs maintained the joint threshold at every sample of the final thousand. Full-interval stability and the final checkpoint are different criteria.
+
+Besides the one-step test, [RETURNTRIP](RETURNTRIP.md) tried many decisions in one continuous state. [BACKTICKET](BACKTICKET.md) tested loss of information during those decisions. [TRAMLINE](TRAMLINE.md) tests the fixed operation with the existing 52M reader and actual free response. No general-purpose behaviour follows from the table above.
+
+## All 15 fits checked • 2026-12-24 20:19:41 UTC
+
+The three GRUs with **zero** decay scored 1 / 2 / 0 of 115 at mastery, 1 / 3 / 1 at 8,000, 2 / 2 / 1 at 32,000 and 1 / 0 / 0 of 114 independently. All three finished on 300/300 practice. The first two held practice above threshold continuously while missing generalisation. The third dropped once, to 284/300. All three restarted exactly. The two regularised families each cleared the original delay gate on every seed. None of the nine controls did. The electrical fits took 1,080 / 1,040 / 1,039 seconds of training with decay, the corresponding GRUs 544 / 534 / 495. First arrival took fewer updates for the circuit. Concluding a universal speed advantage would require equal wall time, independent task draws and comparable implementation quality.
+
+[Every measured curve](metrics/grover_series_001.csv) is sampled every 25 updates and split across numbered files. [Summaries](metrics/grover_results_001.csv) and [all verified fits](metrics/grover_fits_001.csv) distinguish the two generalisation decks and count every initialisation. [FORKLINE](FORKLINE.md) isolates the effect of freezing the first layer and shared symbol codes.

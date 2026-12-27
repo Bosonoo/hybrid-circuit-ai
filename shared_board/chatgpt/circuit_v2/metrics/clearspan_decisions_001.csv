@@ -1,0 +1,15 @@
+study,arm,need,n,delayed,major,transition,full,substantial,uninterrupted
+forkline,last,297,2,0,0,0,0,0,0
+forkline,last,300,2,0,0,0,0,0,0
+grover,gru,297,3,3,3,1,1,1,0
+grover,gru,300,3,3,3,1,1,1,0
+grover,plain,297,3,0,0,0,1,0,0
+grover,plain,300,3,0,0,0,1,0,0
+grover,raw,297,3,0,0,0,1,0,0
+grover,raw,300,3,0,0,0,1,0,0
+grover,rc,297,3,3,0,0,1,0,0
+grover,rc,300,3,3,0,0,1,0,0
+grover,shuffled,297,3,0,0,0,1,0,0
+grover,shuffled,300,3,0,0,0,1,0,0
+tramline,decay,297,1,0,0,0,0,0,0
+tramline,decay,300,1,0,0,0,0,0,0

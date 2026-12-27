@@ -1,0 +1,13 @@
+seed,arm,control,metric,n,repairs,spoils,gain
+1,full,parent,names,384,25,21,4
+1,full,parent,action,96,8,0,8
+1,full,parent,ordinary,192,0,23,-23
+1,full,parent,stories,24,0,0,0
+1,full,plain,names,384,23,24,-1
+1,full,plain,action,96,7,4,3
+1,full,plain,ordinary,192,0,9,-9
+1,full,plain,stories,24,0,0,0
+1,plain,parent,names,384,25,20,5
+1,plain,parent,action,96,5,0,5
+1,plain,parent,ordinary,192,2,16,-14
+1,plain,parent,stories,24,0,0,0

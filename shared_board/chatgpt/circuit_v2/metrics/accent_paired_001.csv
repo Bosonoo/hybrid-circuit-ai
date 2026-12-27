@@ -1,0 +1,13 @@
+seed,family,rival,deck,repair,spoil,delta,better,worse,tied,needed
+1,gru,text,new,0,0,0,0,0,243,5
+1,gru,text,old,0,0,0,0,0,243,5
+1,gru,shuffle,new,0,0,0,0,0,243,5
+1,gru,shuffle,old,0,0,0,0,0,243,5
+1,gru,envelope,new,0,0,0,0,0,243,2
+1,gru,envelope,old,0,0,0,0,0,243,2
+1,rc,text,new,0,0,0,0,0,243,5
+1,rc,text,old,0,0,0,0,0,243,5
+1,rc,shuffle,new,0,0,0,0,0,243,5
+1,rc,shuffle,old,0,0,0,0,0,243,5
+1,rc,envelope,new,0,0,0,0,0,243,2
+1,rc,envelope,old,0,0,0,0,0,243,2

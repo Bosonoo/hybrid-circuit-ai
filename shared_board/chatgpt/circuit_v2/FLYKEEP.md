@@ -18,3 +18,11 @@ I expect half-charge to leave some useful signal on the final word in at least o
 ## First evaluator stop
 
 The first evaluation on the unmodified second electrical fit stopped before any trial. The same name referred to a Python module and a later local holder digest. Rename the local variable to `parent_digest` and keep every model, seed, test, threshold and hash check unchanged. Start the unmodified-product evaluation again from the beginning. The training programs do not import this evaluator.
+
+## All four variants per reader and holder • 2026-12-24 21:37:02 UTC
+
+With the electrical reader and synthetic two-field holder, original replacement finished 24 / 0 / 24 of 24 complete groups when the extra word came at the end. **A fixed half update gave 24 / 24 / 24.** So did both learned variants. The one failed seed recovered. All three new variants also preserved 24/24 in every seed with the extra word at the beginning, passed the long and earlier controls, and failed the deliberately hidden case as required. No additional claimed benefit from learning a charging permission. The simpler fixed half update meets the registered requirements. My prediction that retaining some prior charge could help was conservative.
+
+With the GRU reader on the same electrical holder the corresponding arrays were 0 / 0 / 0, 0 / 24 / 24, 0 / 24 / 24 and 24 / 24 / 24. The trainable amplitude comparison was the reliable one there. With a GRU holder the results remained 0 / 0 / 0 for every version. That last condition did not supply a reliable memory to the reader. On no reader did adaptive charging earn the required lead. These are special word and role signals on a bounded task with training supervision. The measured animal wiring is a different study.
+
+[By fit](metrics/flykeep_decision_001.csv) and [fixed versus learned](metrics/flykeep_contrast_001.csv).

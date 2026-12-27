@@ -1,0 +1,12 @@
+seed,stage,n,repaired,lost
+1,intro,96,0,0
+1,owner,96,4,29
+1,gap,96,0,0
+1,implied,96,7,7
+1,revoke,96,0,60
+1,direct,96,3,23
+1,replacement,96,0,0
+1,present,96,41,0
+1,absent,96,0,0
+1,to_absent,96,41,0
+1,to_present,96,0,0

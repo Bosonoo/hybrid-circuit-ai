@@ -1,0 +1,10 @@
+seed,arm,step,subject,attempts,blocked,both,complete,exact,final,final_pair,first,length,limit,pairs,quiet,raw,unwanted,visits
+1,bluechat,1000,all,384,0,0,7,140,9,0,70,1048,27,96,84,9,19,192
+1,bluechat,1000,copy,24,0,0,0,0,0,0,0,257,19,12,0,0,0,24
+1,bluechat,1000,format,24,0,0,0,0,0,0,0,143,8,12,0,0,0,24
+1,bluechat,1000,intent,72,0,0,1,49,1,0,24,68,0,12,60,1,12,24
+1,bluechat,1000,place,72,0,0,0,29,1,0,20,197,0,12,0,1,0,24
+1,bluechat,1000,reason,24,0,0,6,6,6,0,6,66,0,12,0,6,0,24
+1,bluechat,1000,revision,72,0,0,0,17,0,0,0,115,0,12,24,0,7,24
+1,bluechat,1000,select,24,0,0,0,0,0,0,0,46,0,12,0,0,0,24
+1,bluechat,1000,talk,72,0,0,0,39,1,0,20,156,0,12,0,1,0,24

@@ -1,0 +1,9 @@
+learner,arm,improved,worst,prior,enough
+rc,frozen,3,99,1,0
+rc,separate,2,8,1,1
+rc,self,2,4,1,0
+rc,list,2,-29,0,0
+gru,frozen,0,6,0,1
+gru,separate,0,0,0,1
+gru,self,0,0,0,1
+gru,list,0,1,0,0

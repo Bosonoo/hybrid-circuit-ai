@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-@@HASH@@'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Circuit • a reader for paired stories</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152d31;--muted:#485b5f;--line:#cbd4cf;--paper:#fffef8;--mint:#087667;--rust:#9c3c25;color-scheme:light}
+body{margin:0;background:#f1f1e9;color:var(--ink);font:16px/1.55 "Segoe UI",sans-serif}
+main{margin:auto;max-width:1400px;padding:32px clamp(14px,3vw,48px)}
+header{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.eyebrow,label{font-size:.76rem;letter-spacing:.09em;font-weight:650;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(31px,4vw,52px)/1.14 Georgia,serif;letter-spacing:-.035em;margin:9px 0 12px}
+h2{font:normal 1.5rem/1.4 Georgia,serif}
+header p{max-width:68ch}
+.muted,footer{font-size:.9rem;color:var(--muted)}
+.controls{margin:26px 0 12px;display:flex;flex-wrap:wrap;align-items:end;gap:12px;border-top:1px solid var(--line);padding-top:16px}
+label{display:flex;gap:5px;flex-direction:column;max-width:100%}
+select,button{font:500 15px/1.3 "Segoe UI",sans-serif;min-height:43px;color:var(--ink);background:var(--paper);border:1px solid #aab9b0;border-radius:6px;padding:9px;cursor:pointer;max-width:100%}
+option{color:var(--ink)}
+button{padding:10px 15px;font-weight:600}
+button:hover,select:hover{background:#e2ede6}
+button:focus-visible,select:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+button.em{color:white;background:#185652;border-color:transparent}
+button.em:hover{background:#0c4844}
+[hidden]{display:none!important}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:13px;justify-content:space-between;margin:18px 0}
+nav div{display:flex;gap:8px;align-items:center}
+#position{font-variant-numeric:tabular-nums;font-size:.9rem}
+#total{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:20px 0 13px;background:#173936;border-radius:9px;color:#fafcf6;gap:16px;padding:18px 24px}
+#total strong{font-weight:500;font-size:1.5rem;display:block;letter-spacing:.01em}
+#total span{font-size:.88rem;color:#d7e8de}
+#stories{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+article{background:var(--paper);border:1px solid #dcded3;border-radius:10px;overflow:hidden;min-width:0}
+.intro{padding:22px clamp(18px,2.3vw,31px) 20px;min-height:11rem}
+.intro .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:13px}
+.prompt{font-size:.96rem;color:#234146;white-space:pre-wrap;line-height:1.55}
+.checks{display:flex;flex-wrap:wrap;gap:6px 15px;padding:12px clamp(18px,2.3vw,31px);border-top:1px solid #e2e6dd;background:#f4f6ee;font-size:.84rem;font-weight:600;align-items:center}
+.pass{color:var(--mint)}.miss{color:var(--rust)}
+.copy{padding:28px clamp(18px,2.3vw,31px) 34px;font:1.14rem/1.72 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid #e2e6dd;min-height:20rem}
+#remark{max-width:96ch}
+details{border-top:1px solid var(--line);padding-top:15px;margin:25px 0 0;max-width:100ch}
+summary{cursor:pointer;font-weight:650}
+details p{margin:10px 0}
+footer{padding-top:14px;overflow-wrap:anywhere}
+@media(max-width:850px){#stories{grid-template-columns:1fr}#total{grid-template-columns:1fr 1fr}.intro{min-height:0}.controls label{min-width:120px;flex:1 0 38%}.copy{font-size:1.075rem}}
+@media print{body,article{background:white}main{padding:0}.controls,nav button,details{display:none}#stories{display:block}article{page-break-before:always}#total{color:var(--ink);background:white}#total span{color:inherit}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">Hybrid Circuit AI &nbsp; / &nbsp; V2.5 &nbsp; / &nbsp; 52M</div>
+<h1>When one fact changes</h1>
+<p>Read two drafts from the same writer. Does the right person act, does the tool work, and does the result make sense?</p></div>
+<button id="show" aria-pressed="true">Hide scores</button></header>
+<section class="controls" aria-label="Choose a comparison">
+<label>Writer<select id="seed"></select></label>
+<label>Lesson<select id="kind"></select></label>
+<label>Situation<select id="world"></select></label>
+<label id="switcher">Change<select id="axis"></select></label>
+<label id="arranger">Version<select id="setting"></select></label>
+</section>
+<div id="total" aria-label="All cases for the selected writer and lesson"></div>
+<div id="remark" class="muted"></div>
+<nav aria-label="Browse pairs"><div><button id="prev" aria-label="Previous pair">←</button>
+<span id="position" aria-live="polite"></span><button class="em" id="next">Next pair →</button></div>
+<span class="muted" id="condition"></span></nav>
+<section id="stories" aria-label="Model outputs"></section>
+<details><summary>How to read the checks</summary>
+<p>These are local, synthetic writing tests. Each writer has 52,464,160 parameters. You are seeing its original free text as decoded, including repetition and incomplete sentences. Unbroken strings of 40 or more letters are hidden in brackets. The marks use the original text. Only requests and stories appear. The scoring probes and teacher continuations are excluded. Nothing is sent from this page.</p>
+<p>Names and tools are scored by word match. An action check requires an owner and tool in an allowed positive construction. An event adds a later effect under each test’s own wording rules. An earlier setting can pass even with an implausible sentence. A paraphrase can miss. Read for sense, consistency, pacing and individual voice. These checks alone cannot establish literary quality.</p>
+<p>In the invented-tool trials the writer responds to a sum after drafting. The witness check requires a second mention of the introduced name, a finished story and a correct witness reply. Owner recall uses a later separate question. Overlapping histories recur in multiple comparisons and across fits. The row of totals counts each recorded draft in the selected lesson once.</p></details>
+<footer id="foot"></footer>
+</main>
+<script type="application/json" id="saved">@@PAYLOAD@@</script>
+<script>@@CODE@@</script>
+</body></html>

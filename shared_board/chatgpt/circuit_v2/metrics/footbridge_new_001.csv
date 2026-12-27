@@ -1,0 +1,10 @@
+seed,arm,form,histories,pairs,first,first_pairs,second,second_pairs,legs,legs_pairs,quiet,quiet_pairs,order,order_pairs,finished,finished_pairs,sentence,sentence_pairs,familiar,familiar_pairs,copy_first,copy_first_pairs,report,report_pairs,cancel,cancel_pairs,complete,complete_pairs,identical,identical_pairs
+1,average,seen,78,39,78,39,3,0,3,0,77,38,0,0,75,37,0,0,0,0,3,0,0,0,3,0,0,0,28,14
+1,average,next,78,39,78,39,0,0,0,0,77,38,0,0,42,12,0,0,0,0,0,0,0,0,0,0,0,0,78,39
+1,average,place,78,39,78,39,0,0,0,0,68,32,0,0,66,32,0,0,0,0,2,0,0,0,0,0,0,0,30,15
+1,mapped,seen,78,39,78,39,68,30,68,30,77,38,0,0,77,38,0,0,0,0,0,0,0,0,67,29,0,0,0,0
+1,mapped,next,78,39,78,39,0,0,0,0,77,38,0,0,42,12,0,0,0,0,0,0,0,0,0,0,0,0,78,39
+1,mapped,place,78,39,78,39,0,0,0,0,68,32,0,0,66,32,0,0,0,0,2,0,0,0,0,0,0,0,30,15
+1,rotated,seen,78,39,78,39,0,0,0,0,78,39,0,0,72,34,0,0,0,0,2,0,0,0,0,0,0,0,0,0
+1,rotated,next,78,39,78,39,0,0,0,0,77,38,0,0,42,12,0,0,0,0,0,0,0,0,0,0,0,0,78,39
+1,rotated,place,78,39,78,39,0,0,0,0,68,32,0,0,66,32,0,0,0,0,2,0,0,0,0,0,0,0,30,15

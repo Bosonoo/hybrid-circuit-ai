@@ -1,0 +1,7 @@
+model,arm,checked,marked,verdict
+grover,gru,3,0,0
+grover,plain,3,3,1
+grover,raw,3,3,1
+grover,rc,3,0,0
+grover,shuffled,3,3,1
+tramline,decay,1,1,-1

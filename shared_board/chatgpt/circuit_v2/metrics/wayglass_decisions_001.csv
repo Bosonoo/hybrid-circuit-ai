@@ -1,0 +1,5 @@
+family,arm,worst_fit,smallest_drop,delayed,effect
+rc,split,300,-4,3,0
+rc,cross,300,-4,3,0
+gru,split,300,0,1,0
+gru,cross,300,0,3,0

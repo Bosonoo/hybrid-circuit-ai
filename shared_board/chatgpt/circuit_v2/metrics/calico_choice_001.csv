@@ -1,0 +1,10 @@
+seed,arm,worst_change,stable,useful,prefer
+1,plain,-12,0,0,-1
+1,rival,-9,0,0,0
+1,unused,-11,0,0,-1
+2,plain,2,0,0,-1
+2,rival,2,1,0,0
+2,unused,2,1,0,-1
+3,plain,0,0,0,-1
+3,rival,0,1,0,0
+3,unused,0,0,0,-1

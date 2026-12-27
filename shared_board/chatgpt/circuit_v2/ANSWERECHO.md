@@ -22,3 +22,7 @@ CPU local, single thread per process, 17 GiB free floor. No new fitting, rental,
 ## Changed continuation without reliable attribution • snapshot 102
 
 Three fresh-process comparisons, 48 interrupted visits each. In order, twice seed one, forward seed one and twice seed two. Opposite feedback changed 23 / 29 / 21 stories, similar feedback 8 / 6 / 5. The clean conflict subsets contained 34 / 36 / 24 visits. **Zero** in each simultaneously gave the correct answers identifying what had been said and what the setup implied. The words can have a downstream effect. This result does not show a reliable account of their source. The feedback substitution belongs to the examiner alone.
+
+## Fifteen verified comparisons • 2026-12-24 20:40:43 UTC
+
+The five return settings on three seeds gave 432 eligible conflicts after counting the same situations across settings. In **one** of them the writer simultaneously identified the substituted earlier answer and the occupation supported by the setup. That was the reverse-order condition on seed 2. In Forward the eligible counts were 36 / 28 / 30 with zero combined answers. Three of 15 passed the influence test on the story, all on seed 1 (Twice, GRU return, Reverse). No Forward fit met it. The predicted systematic increase in the influence of the earlier word on that course did not materialise. Never treat a transcript intervention as an ordinary history or a story improvement as proof of attribution. [Exact denominators, shifts, repairs and spoils](metrics/answerecho_decision_001.csv).

@@ -1,0 +1,3 @@
+seed,step,control,score_ppm,lower_old,unsafe,missed_quiet,final,visit,speech,pairs,events,names,complete,dialogue,overall
+1,1000,parent,925747,0,-320,-65,-20,-18,-11,34,0,24,0,-1,0
+1,1000,bluelift,925747,-1,0,0,0,1,0,-3,0,-4,0,0,-1

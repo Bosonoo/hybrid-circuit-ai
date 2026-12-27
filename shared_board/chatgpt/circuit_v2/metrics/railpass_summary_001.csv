@@ -1,0 +1,17 @@
+learner,arm,test,seeds,frozen_total,frozen_low,frozen_margin,separate_total,separate_low,separate_margin,gain
+rc,frozen,self,1,0,0,0,-92,-91,0,0
+rc,frozen,list,0,0,0,0,17,1,0,0
+rc,separate,self,1,92,0,0,0,0,0,0
+rc,separate,list,0,-17,-9,0,0,0,0,0
+rc,self,self,2,1186,95,1,1094,4,1,0
+rc,self,list,0,-5,-7,0,12,-6,0,0
+rc,list,self,0,47,-502,0,-45,-593,0,0
+rc,list,list,0,-19,-8,0,-2,-7,0,0
+gru,frozen,self,3,0,0,0,-9,-6,0,0
+gru,frozen,list,0,0,0,0,-3,-3,0,0
+gru,separate,self,3,9,-2,0,0,0,0,0
+gru,separate,list,0,3,-1,0,0,0,0,0
+gru,self,self,3,33,6,0,24,0,0,0
+gru,self,list,0,10,-1,0,7,-4,0,0
+gru,list,self,0,-2477,-911,0,-2486,-917,0,0
+gru,list,list,0,4,-7,0,1,-8,0,0

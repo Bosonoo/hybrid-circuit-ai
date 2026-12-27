@@ -15,3 +15,7 @@ I predict that in the first forward fit fewer than half of the 20 passing interr
 ## Repeated situations • snapshot 102
 
 Seed one, interrupted, same working item and opposed people. Original, forward and reverse got both events on 1, 5 and 0 out of 24. In the 20 forward stories passing the event test, 10 had a successful opposite partner. I expected fewer than ten. Only one of twelve situations had all four correct. More right stories in isolation overstates reliability when the fact changes. No adoption.
+
+## All three order comparisons • 2026-12-24 20:40:43 UTC
+
+In the interrupted panel, alternate who can do the job with the working item unchanged. Both story events right out of 24 were 1/0/2 on the original author, 5/1/9 on Forward and 0/0/2 on Reverse. All four variations of the situation were correct for only 1/0/1 of 12 groups on Forward. There were **zero complete opposite pairs** after requiring the conversation and the later name too, on every one of these nine fits. The registered multi-seed claims failed. The history order offered a partial learning effect with little consistent transfer. [Scores](metrics/sameplot_panels_001.csv) and [decisions](metrics/sameplot_decision_001.csv).

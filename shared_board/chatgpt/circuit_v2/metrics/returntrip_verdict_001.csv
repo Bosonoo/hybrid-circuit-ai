@@ -1,0 +1,5 @@
+learner,mode,pass_count,content_count,responsive_wins,constant_delta,constant_min,fixed_delta,fixed_min
+rc,hard,2,-1,0,-405,-273,1216,6
+rc,soft,2,2,0,-431,-284,1168,6
+gru,hard,3,-1,0,0,0,17,0
+gru,soft,3,3,0,0,0,19,0

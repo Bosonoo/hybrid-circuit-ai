@@ -1,0 +1,7 @@
+seed,arm,hard,rivals,kept,donor,subtract,complete_gain,signal,joint
+1,rc,1,1,1,1,0,0,1,0
+1,gru,0,1,1,1,0,0,0,0
+2,rc,1,1,1,1,0,0,1,0
+2,gru,0,0,1,1,0,0,0,0
+3,rc,1,1,1,1,0,0,1,0
+3,gru,0,0,1,1,0,0,0,0

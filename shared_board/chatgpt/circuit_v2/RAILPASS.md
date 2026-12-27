@@ -14,3 +14,20 @@ Use the original 32,000-step electrical and matched GRU fits with decay, seeds 1
 * Prediction. Self practice will improve the first circuit substantially. I expect the working rule to be easier to use with the model's own answer than without. A two-leg lesson might only teach a pair-specific shortcut. I doubt any List course wins all gates. The simpler comparator may equal or beat the circuit.
 
 Use `python -I -B railpass_run.py HOME fit 1/rc/self`, then `exam` and `repeat`. For frozen use just the two exams. Replace the learner with `gru` and the condition with `frozen`, `separate`, `self`, `list`. Repeat for seeds 1–3. Public regrade using `python -I -B test_railpass_public.py`.
+
+## All 24 settings verified • 2026-12-24 19:07:54 UTC
+
+A two-leg lesson helped use a prior answer. It did poorly at teaching a long silent calculation. Counts are perfect prefixes under Self, on 920 fresh routes. Results after 2, 8 and 32 decisions. The last column is instead the endpoint of a silent list after 32. Each cell shows independent fits 1, 2, 3 on repeated routes.
+
+| Model and lesson | Through 2 | Through 8 | Through 32 | List at 32 |
+|---|---|---|---|---|
+| Circuit frozen |656 / 917 / 598|118 / 901 / 54|0 / 821 / 0|46 / 46 / 45|
+| Circuit separate |657 / 919 / 635|135 / 918 / 86|1 / 912 / 0|45 / 37 / 38|
+| Circuit self |905 / 920 / 891|863 / 919 / 765|717 / 916 / 374|39 / 48 / 45|
+| Circuit list |897 / 845 / 780|791 / 682 / 461|488 / 319 / 61|38 / 42 / 38|
+| GRU frozen |919 / 920 / 920|914 / 919 / 920|904 / 909 / 914|40 / 45 / 33|
+| GRU separate |919 / 920 / 920|916 / 918 / 920|909 / 907 / 920|39 / 46 / 36|
+| GRU self |920 / 920 / 920|920 / 920 / 920|920 / 920 / 920|43 / 53 / 32|
+| GRU list |532 / 800 / 489|195 / 628 / 180|5 / 242 / 3|50 / 38 / 34|
+
+The predicted large improvement on the first circuit happened. All three circuit Self learners met 2 and 8, and retained the one-step skill to within the limit. Seed 3 missed 32. GRU already met the continuation gate, so it missed the requirement to attribute a ≥10 point gain to the lesson. List training got the circuits to 611, 791 and 761 of 920 on two silent steps. At eight these had fallen to 38, 39 and 38. In the worst GRU list case, only 72/115 monitored and 75/114 independent one-step answers survived. No complete all-seed lesson win. [First-error analysis](RELAYCAR.md) uses the same predictions. All comparisons use the true intermediate answer in Self **practice** and the actual chosen symbol during assessment. There is no decision to inspect a written record.

@@ -1,0 +1,5 @@
+seed,arm,course,at,fit,exam,repeat
+1,rc,partner,32000,1,1,1
+1,rc,order,32000,1,1,1
+1,gru,partner,32000,1,1,1
+1,gru,order,32000,1,1,1

@@ -1,0 +1,10 @@
+seed,arm,step,subject,attempts,blocked,both,complete,exact,final,final_pair,first,length,limit,pairs,quiet,raw,unwanted,visits
+1,decay,32000,all,384,0,0,5,67,15,1,27,1453,35,96,84,8,84,192
+1,decay,32000,copy,24,0,0,2,2,2,0,2,151,6,12,0,2,0,24
+1,decay,32000,format,24,0,0,0,0,0,0,0,26,0,12,0,0,0,24
+1,decay,32000,intent,72,0,0,0,6,6,0,0,326,8,12,60,2,60,24
+1,decay,32000,place,72,0,0,0,36,0,0,22,240,0,12,0,0,0,24
+1,decay,32000,reason,24,0,0,1,1,1,0,1,208,11,12,0,1,0,24
+1,decay,32000,revision,72,0,0,0,2,2,0,0,164,2,12,24,2,24,24
+1,decay,32000,select,24,0,0,2,2,2,0,2,142,8,12,0,1,0,24
+1,decay,32000,talk,72,0,0,0,18,2,1,0,196,0,12,0,0,0,24

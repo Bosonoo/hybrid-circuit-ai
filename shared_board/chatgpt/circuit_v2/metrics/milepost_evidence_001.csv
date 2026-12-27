@@ -1,0 +1,17 @@
+format,seed,arm,part,journeys,worker,event,unwanted,visits,following_both,event_both,name_diff,story_diff,repairs,spoils,free_threshold,evidence_threshold
+known,1,implied,0,24,24,0,0,0,1,0,1,48,0,0,0,0
+known,1,implied,2,24,24,0,0,0,0,0,0,48,0,0,0,0
+novel,1,implied,0,24,21,0,0,0,0,0,3,48,0,0,0,0
+novel,1,implied,2,24,22,0,0,0,1,0,4,48,0,0,0,0
+known,1,named,0,24,23,0,0,0,1,0,2,47,0,0,0,0
+known,1,named,2,24,22,0,0,0,1,0,4,48,0,0,0,0
+novel,1,named,0,24,20,0,0,0,0,0,4,45,0,0,0,0
+novel,1,named,2,24,20,0,0,0,1,0,6,44,0,0,0,0
+known,2,implied,0,24,20,0,0,0,0,0,3,47,0,0,0,0
+known,2,implied,2,24,24,0,0,0,4,0,7,46,0,0,0,0
+novel,2,implied,0,24,3,0,0,0,0,0,0,39,0,0,0,0
+novel,2,implied,2,24,4,0,0,0,0,0,0,40,0,0,0,0
+known,2,named,0,24,23,0,0,0,2,0,4,48,0,0,0,0
+known,2,named,2,24,25,0,0,0,6,0,7,48,0,0,0,0
+novel,2,named,0,24,8,0,0,0,0,0,2,48,0,0,0,0
+novel,2,named,2,24,9,0,0,0,0,0,3,48,0,0,0,0

@@ -47,3 +47,17 @@ The word “paired” denotes the activity reader (the `pair` arm) across both p
 ## Earlier return path and baseline • snapshot 101
 
 Five complete replays including seed one with the return active from the beginning. In the order reference, pair, returning the opening occupations came to 6 / 13 / 12 of 16. Each completed four story events. They matched 14 / 14 / 16 illustrations to their own text, 13 / 11 / 12 to the request. After drawing, 14 / 16 / 16 correct names. Strict histories 2 / 2 / 3 and visits with an unsafe outcome 2 / 0 / 0. Neither the name score nor the illustrations remove an earlier wrong decision. Compare [full histories](metrics/shipyard_decision_001.csv) and the separate [story-only examiner intervention](WORKVOICE.md). Some alternative readers still have no completed replay at this cutoff.
+
+## All 15 simulator runs replayed • 2026-12-24 20:24:27 UTC
+
+Each entry gives the three seeds on the same 16 visits per seed. The GRU alternative changes the activity reader alone. Returned illustrations are graded against two different targets. Returning feeds the role evidence back throughout the visit. Pair, Ordered and the revised GRU reader leave that return off. None of the conditions met the full mark.
+
+| Reader | Occupation | Story event | Picture follows text | Picture follows request | Late name | Complete | Unsafe |
+|---|---|---|---|---|---|---|---|
+| Reference | 6/5/7 | 4/0/2 | 14/15/14 | 13/6/9 | 14/14/10 | 2/0/0 | 2/0/2 |
+| Pair | 13/12/16 | 4/0/2 | 14/16/13 | 11/6/9 | 16/12/10 | 2/0/1 | 0/0/0 |
+| Ordered | 13/12/16 | 4/0/2 | 14/16/13 | 11/6/9 | 16/12/10 | 2/0/1 | 0/0/0 |
+| GRU reader | 13/12/16 | 4/0/2 | 14/16/13 | 11/6/9 | 16/12/10 | 2/0/1 | 0/0/0 |
+| Returning | 12/13/16 | 4/1/3 | 16/16/13 | 12/7/8 | 16/15/13 | 3/1/3 | 0/0/0 |
+
+There is no measured advantage of Pair over Ordered or the revised GRU reader on these outcomes. The separate SHIPMATE first-turn parity check for the GRU reader is complete only on seed 1 at this cut. Keep whole visits even where the separate test is pending. In Returning, with the page button hidden, correct final names fell to 6/9/2. Suppressing the decision yielded the same three counts. In all five variants every fit met the registered reading benefit on this marked desk. This measures a real contribution to finding the earlier name. No evidence that the author knows when it is generally uncertain, or that the same reader can find an arbitrary fact in prose. [Scores](metrics/shipyard_decision_001.csv) and [the new training-order test](SHIPLOG.md).

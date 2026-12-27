@@ -1,0 +1,4 @@
+run,seed,invariant,near_changes,far_given,distance_loss,fit,motivate
+residual,1,1,96,1,24,True,1
+residual,2,1,96,0,20,True,1
+residual,3,1,96,0,27,True,1

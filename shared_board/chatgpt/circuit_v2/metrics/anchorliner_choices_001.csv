@@ -1,0 +1,5 @@
+learner,mode,gain,worst,side,through,lesson
+rc,hard,5794,-52,0,1,0
+rc,soft,5745,-46,0,1,0
+gru,hard,1795,1,0,1,1
+gru,soft,1782,0,0,1,1

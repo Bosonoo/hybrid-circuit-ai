@@ -1,0 +1,7 @@
+seed,arm,course,control,n,before,after,repair,spoil,common,neither,short_before,short_after,event_before,event_after,actions,tie_change
+1,rc,partner,islands,1944,936,959,90,67,869,918,746,976,745,978,0,0
+1,rc,partner,order,1944,949,959,64,54,895,931,706,976,685,978,10,0
+1,rc,order,islands,1944,936,949,144,131,805,864,746,706,745,685,-10,0
+1,gru,partner,islands,1944,1073,958,216,331,742,655,801,443,764,437,0,0
+1,gru,partner,order,1944,729,958,351,122,607,864,991,443,1005,437,498,0
+1,gru,order,islands,1944,1073,729,108,452,621,763,801,991,764,1005,-498,0

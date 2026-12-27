@@ -1,0 +1,9 @@
+seed,arm,kind,bits,total,correct,first,joint,pairs,repairs,spoils,invalid,stop,tie,unchanged,opponent,pair_transfer
+1,implied,swap,4,270,10,266,10,0,2,2,0,0,0,206,10,0
+1,implied,swap,8,270,9,266,8,0,1,2,0,0,0,233,11,0
+1,implied,swap,16,270,9,266,8,0,0,1,0,0,0,258,12,0
+1,implied,swap,32,270,10,266,9,0,0,0,0,0,0,262,9,0
+1,implied,swap,3,270,10,266,9,0,0,0,0,0,0,254,11,0
+1,implied,swap,12,270,9,266,9,0,1,2,0,0,0,192,11,0
+1,implied,swap,48,270,11,266,10,0,1,0,0,0,0,255,9,0
+1,implied,swap,63,270,11,266,11,0,3,2,0,0,0,190,10,0

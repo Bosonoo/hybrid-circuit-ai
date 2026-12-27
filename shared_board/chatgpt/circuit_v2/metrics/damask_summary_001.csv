@@ -1,0 +1,7 @@
+seed,arm,panel,n,complete,turns,groups,both,same,untouched,raw,unwanted,pass_panel
+1,add,clear,96,85,754,9,44,0,90,0,0,1
+1,add,novel,96,0,430,0,3,32,18,0,0,0
+1,original,clear,96,9,602,0,2,35,89,40,40,0
+1,original,novel,96,0,303,0,0,29,19,110,110,0
+1,residual,clear,96,96,768,12,48,0,96,0,0,1
+1,residual,novel,96,0,397,0,5,38,21,0,0,0

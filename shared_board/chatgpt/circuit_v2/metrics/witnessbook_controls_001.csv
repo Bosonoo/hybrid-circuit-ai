@@ -1,0 +1,9 @@
+seed,mode,scope,n,exact,source_active,donor_active,recovered,original
+1,taught,world,672,614,614,614,0,665
+1,taught,outside,8448,4740,4740,4740,0,8360
+1,blind,world,672,564,564,564,0,588
+1,blind,outside,8448,5472,5472,5472,0,7392
+2,taught,world,672,463,449,434,0,532
+2,taught,outside,8448,1451,1397,1066,0,6688
+2,blind,world,672,336,336,320,0,420
+2,blind,outside,8448,2460,2460,1944,0,5280

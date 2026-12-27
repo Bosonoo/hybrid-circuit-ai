@@ -1,0 +1,5 @@
+seed,arm,course,mastery,cross,late,steady,training,independent,passed,observed,n,absent,groups,taught,examples
+1,rc,partner,600,-1,0,0,1,0,0,959,1944,978,0,3888,3888
+1,gru,partner,1300,-1,0,0,1,0,0,958,1944,437,0,3888,3888
+1,rc,order,500,-1,0,0,1,0,0,949,1944,685,0,3888,3888
+1,gru,order,1200,-1,0,0,1,0,0,729,1944,1005,0,3888,3888

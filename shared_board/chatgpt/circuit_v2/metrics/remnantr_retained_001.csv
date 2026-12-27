@@ -1,0 +1,5 @@
+seed,mode,prior_change,prior_remember,prior_stop,prior_talk,earlier,unwanted,recovered,spoiled,extra,prevented,worst
+1,base,23,23,24,5,36,9,0,0,0,0,0
+1,covered,23,23,24,5,36,9,0,0,0,0,0
+1,long,23,23,24,5,36,8,1,1,0,1,0
+1,shift,23,23,24,5,36,9,0,0,0,0,0

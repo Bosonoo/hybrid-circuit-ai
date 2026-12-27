@@ -1,0 +1,10 @@
+seed,arm,baseline,set,repair,spoil,name_repairs,name_spoils,visit_repairs,visit_spoils,useful,advantage
+1,short,parent,fire,0,0,13,0,0,0,0,0
+1,short,parent,new,0,0,8,1,0,0,0,0
+1,short,parent,alone,0,0,10,0,0,0,0,0
+1,whole,short,fire,0,0,4,1,0,0,0,0
+1,whole,short,new,0,0,6,2,0,0,0,0
+1,whole,short,alone,0,0,6,1,0,0,0,0
+1,emphasis,whole,fire,1,0,3,2,0,0,0,0
+1,emphasis,whole,new,0,0,4,2,0,0,0,0
+1,emphasis,whole,alone,1,0,1,2,0,0,0,0

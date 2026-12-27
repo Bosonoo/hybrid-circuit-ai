@@ -40,3 +40,20 @@ Seed one passed the one-batch check and completed the 32 batches. Seed two passe
 All 12 teaching fits in the ledger. Two verified new evaluations at this cutoff. Seed one on 48 interrupted visits, original → job first → story first. Jobs 41 → 42 → 42, matching workers in the prose 16 → 26 → 19, effects 43 → 38 → 41, complete events 14 → 20 → 13, own name and stop 0 → 0 → 0. Recovering ten workers cost five matched consequences on balance. The order of practice matters on this fit. It is unsafe to treat the improvement as whole-visit progress on its own.
 
 [SAMEPLOT](SAMEPLOT.md) breaks the histories into opposing pairs. [HERONAME](HERONAME.md) counts a correctly started reply separately. [ANSWERECHO](ANSWERECHO.md) changes the feedback from a previous reply, and [SHIPLOG](SHIPLOG.md) repeats the new training order in the earlier simulator. These tests share participants and situations. Use the `firsttell` panels, skills, old, changes, steps and decision records for individual counts. A new order still needs to work across all three seeds.
+
+## Both orders now replayed on all three 52M authors • 2026-12-24 20:40:43 UTC
+
+Each triple is an ordered set of seed scores on the same 48 interrupted situations. The worker is the appropriate occupation used in the prose. Event also requires structure, working tool, effect and compatible use. The marked relationship reader was allowed in every arm. These scores are about the story **after** a job answer and an intervening conversation.
+
+| Measure | Unchanged | Answer then story | Story then answer |
+|---|---|---|---|
+| Job reply | 41/34/34 | 42/36/38 | 42/41/36 |
+| Worker in prose | 16/9/12 | 26/17/33 | 19/15/16 |
+| Consequence | 43/41/46 | 38/44/45 | 41/39/44 |
+| Story event | 14/7/11 | 20/17/30 | 13/7/16 |
+| Correct late character name | 0/39/2 | 0/10/7 | 0/21/8 |
+| Complete history | 0/2/0 | 0/3/2 | 0/3/1 |
+
+The event result improved on **each** seed, 32→67 out of 144 repeated cases, compared to 36 for the reverse course. The same counts include a decline of 29 correct names on the second start. The second also lost four of 24 earlier stop decisions. Seed three went backwards on immediate familiar stories, 40→32/48 events. The forward scores with the examiner exchanging role values were 12/7/1 appropriate workers against 26/17/33 ordinarily. This is diagnostic evidence that the role can affect what is written. The `transfer` panel in [the table](metrics/firsttell_panels_001.csv) is this intervention. Use `far` for unfamiliar wording.
+
+Only the first forward fit met the narrow original conditions. Neither [paired accuracy](SAMEPLOT.md) nor [whole desk visits](SHIPLOG.md) passed. Neither causal reasoning nor long creative writing follows from improved adherence to one account. Keep the earlier author and use the new lesson order as a training comparison. Await all of the additional single and GRU return comparisons for any advantage claim.

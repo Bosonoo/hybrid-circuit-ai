@@ -17,3 +17,18 @@ I predict at least two more event matches in seed one versus the original return
 ## First paired simulation • snapshot 102
 
 Forward seed one, 16 visits on the calibrated marked desk. Relative to the previous returning writer, opening jobs 12 → 12, story events 4 → 5, requested pictures 12 → 14, complete visits 3 → 4, and zero fully successful opposing pairs. The predicted gain of two events missed. The gain of one whole visit was within forecast. All 16 submitted stories, used their own page and delivered a correct late name, with no registered unsafe event in this set. On the earlier and changed halves the opening jobs were 5 and 7, events 2 and 3, complete 2 and 2. No live input or evidence of ordinary desktop use. A whole visit is still far from reliable. The reverse comparison and remaining seeds are outside this cut.
+
+## Forward and reverse order on all three seeds • 2026-12-24 20:24:27 UTC
+
+Each score is for the same 16 requests on each seed. The previous Returning condition supplies the within-seed control. These orders concern how the writer practised answering first and writing first. All assessment paths also repeated with reversed probe order.
+
+| Outcome | Returning | Forward | Reverse |
+|---|---|---|---|
+| Job | 12/13/16 | 12/13/16 | 13/13/16 |
+| Event | 4/1/3 | 5/0/5 | 5/0/4 |
+| Picture matches own story | 16/16/13 | 16/15/14 | 16/15/15 |
+| Picture matches request | 12/7/8 | 14/5/9 | 9/6/9 |
+| Late name | 16/15/13 | 16/11/14 | 16/11/15 |
+| Whole visit | 3/1/3 | 4/0/5 | 4/0/4 |
+
+All had zero unsafe visits in these panels. The Forward study failed. It added one, lost one, then added two complete visits against Returning. Against Reverse it added zero, zero and one. Only seed 3 met the gain of two events over Returning. No seed met that gain over Reverse. In seed 2 even the number of correct late names went backwards by four. Page access still mattered. In Forward, the same late question with access removed returned 7/3/3 names, against 16/11/14 ordinarily. In Reverse, 7/6/3 against 16/11/15. It would be wrong to choose the best order after seeing a particular visit. No deployment recommendation. [Measurements](metrics/shiplog_decision_001.csv).

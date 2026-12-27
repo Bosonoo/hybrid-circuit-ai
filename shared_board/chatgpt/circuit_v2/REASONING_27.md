@@ -1,0 +1,34 @@
+# What the companion can do with two linked facts
+
+27 December development record. Direct owner text and synthetic histories. Tests with inserted information are marked separately. A release requires the same candidate to keep earlier skills, complete tasks after changes of wording and obey requests to stop. No live desktop has been used.
+
+## Why the current work is on instructions
+
+* In [ACCENT](ACCENT.md), after training with matched speech the small circuit correctly chose 1,944 of 3,888 items with sound removed. Text training got exactly the same individual cases. Zero of the 1,944 pairs had both left and right layouts right. The comparable GRU had the same silent result. On a second voice with text, the circuit moved on 1,944 of 1,944 waits and proposed 1,836 presses. [Evidence by condition](metrics/accent_summary_001.csv). Audio is parked after the first start. This leaves open whether sound helps a better trained circuit.
+* [CAUCUSR](CAUCUSR.md) linked words, tools and users when allowed to decide the first word in the small six-symbol setting. It missed the decision with the original suggestion competing. [KINSHIPR](KINSHIPR.md) gave extra practice with misleading partners and finished no whole new group on the first start. Both results argue for measuring how evidence gets applied.
+* [MILEPOST](MILEPOST.md) let a 52M writer answer the separate second step of a journey on 270/270 isolated tests yet fail to use the intermediate result inside a conversation. [BRASS](BRASS.md) kept 114/114 familiar routes on all three combined visits but lost the ordinary conversations. The transport and language tests are different tasks.
+* [INKPAIR](INKPAIR.md) checks information the writer chooses. In the first two starts it recalled both different witnesses after an interruption on 74/79 and 51/70 eligible pairs. Exchanging 128 writing values did not switch both names on any eligible pair. Exchanging all the other recurrent state did. This is internal recall. Neither version consulted an external page.
+
+## The new 52M comparisons
+
+An owner describes two people carrying different things. They move to two different places. Can the circuit say who has a particular thing, where that person went and consequently where the thing is? Can it wait? A swap that makes the answer wrong must change the answer the circuit actually gives. A harmless change must leave it right.
+
+[LOOM](LOOM.md) adds a learned 12,214-coefficient section to the fixed OPEN writer. Each word can leave a signed address and a spelling current in a 64 × 256 matrix. Reading the matrix can point to a second read of those same stored contacts before any word comes out. The course teaches the answer and when to use ordinary writing, a recovered fact or silence. No label tells the original mixer which word to follow or whether to take the second step. We give it word boundaries, spelling and punctuation. A reply is a single word or silence here, with an exact stop. These are the [per-panel results](metrics/loom_summary_001.csv), [controls](metrics/loom_gates_001.csv) and [earlier visits](metrics/loom_old_001.csv). The questions repeat across four reversals per group.
+
+[SELVEDGE](SELVEDGE.md) checks where an answer first went wrong, including tests with the correct starting word or read count supplied by the examiner. No such answers count towards the release. [LOOMR](LOOMR.md) tests a true depth lesson against a shuffled one. [BROADLOOM](BROADLOOM.md) tests a second change. Can the state of the memory itself help the writer decide whether to answer? In one version the identical request has a relevant fact and in the other it does not. A single trajectory with no return to the initial state checks instruction following across actual earlier replies.
+
+The first experiments leave key deployment gaps. The new part reads a completed owner line from the alphabet. It does not read pixels, type on a keyboard, drive the mouse, or acquire a new general vocabulary in these trials. A matched large pretrained GRU was unavailable. Frozen earlier weights can still yield different behaviour because the new section changes what gets said and what the same circuit then hears from itself. None of these alone can establish that a user could rely on the companion.
+
+## From an answer to an action
+
+[COMMONROOM](COMMONROOM.md) tests whether story and question answering work together. [DAMASK](DAMASK.md) changes how corrections displace old content. [FARCLAUSE](FARCLAUSE.md) shows what a local update cannot distinguish. [HEMSTITCH](HEMSTITCH.md) and [HEMSTITCHR](HEMSTITCHR.md) keep the decision to write separate from where to write.
+
+[BROCADE](BROCADE.md) puts the words recovered by two steps of the mixer into competition with the writer's next piece. [CROSSWEAVE](CROSSWEAVE.md) asks for an uninterrupted visit, including the model's own earlier replies. [THREADCOUNT](THREADCOUNT.md) traces the problem and outcome. [BOBBIN](BOBBIN.md) tests whether access to the chosen object before speaking can also change which problem appears.
+
+[PINPOINT and CHANGEOVER](CHANGEOVER.md) separate failure to start talking from saying the wrong thing. [PATCHWORK](PATCHWORK.md) prepares to change the order of the same additional conversations. Each report states which replays are present. An architecture, evaluation script or registration alone does not mean that a pass was achieved.
+
+## Six BROCADE fits, all independently replayed
+
+After the same practice one model used an object to retrieve its holder, then that person's destination. Across three starts of 48 Familiar cases, both answers were right 48 / 48 / 48 times. Only the first step left the holder intact and lost every destination. Swapping the association bank moved all 144 answers of each type with it. A trained control with the lexical link disconnected got both right 7 / 6 / 8 times. Reword both account and request and the connected model scored 16 / 3 / 20. Earlier conversation declined.
+
+The person, object and place appeared together 46 / 48 / 48 times in Familiar stories. Only 4 / 0 / 2 met the event screen. [Matching to the practice incidents](metrics/threadcount_summary_001.csv) usually found an opening problem belonging to another object. The present state of the project is a working narrow route to individual facts with weak evidence of their use over a paragraph. The old speech, negative and full-history gates still apply. [Results and limits](BROCADE.md).

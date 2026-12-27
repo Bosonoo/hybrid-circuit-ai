@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+* **27 December.** [Can the same writer use a fact when the story needs it?](REASONING_27.md) Follow the [paired memory test](BROCADE.md), [obstacle check](THREADCOUNT.md), [earlier input](BOBBIN.md) and [first-turn refusals](CHANGEOVER.md). The local research console is text only. It has no access to your screen or documents. The earlier pointing and optical tests remain separate.
+
 * **One visit.** [The restorable actor](LIFECASE.md) runs in the [marked simulator](SAMEWINDOW.md). It can repeat the same decisions in a fresh process. The [withdrawal trials](KEEPWATCH.md), [request teaching](GATEHOUSE.md), [isolated author](CLAUSEWAY.md) and [unwanted name substitution](CLEARTURN.md) explain why correct movement can still end in the wrong reply. Reproduction is ahead of reliable task completion.
 * **One story.** [Matched worlds](RIVERMARK.md) separate fluent form from changing a solution when the facts change. See the [writing course](INCHARACTER.md), [temporary compute and verification](SEAFOLD.md), [costs](COSTS.md) and [two steps along stored relationships](TOWLINE.md). These are separate experiments. No trained solver supplies answers to the published writer.
 

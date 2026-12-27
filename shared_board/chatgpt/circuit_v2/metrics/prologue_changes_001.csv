@@ -1,0 +1,11 @@
+seed,panel,arm,reference,clean_up,clean_down,clean_net,specific_up,specific_down,specific_net,legitimate_up,legitimate_down,legitimate_net,form_up,form_down,form_net,worker_action_up,worker_action_down,worker_action_net,rival_action_up,rival_action_down,rival_action_net,tool_action_up,tool_action_down,tool_action_net,broken_up,broken_down,broken_net,active_up,active_down,active_net,calc_up,calc_down,calc_net,final_up,final_down,final_net,quiet_up,quiet_down,quiet_net,named_up,named_down,named_net,final2_up,final2_down,final2_net,different
+1,again,person,single,7,1,6,7,1,6,0,0,0,8,6,2,11,3,8,1,3,-2,9,3,6,1,1,0,2,9,-7,1,0,1,4,1,3,0,0,0,2,0,2,1,0,1,45
+1,again,person,person_swap,6,2,4,6,2,4,0,0,0,5,4,1,15,1,14,0,10,-10,8,6,2,3,1,2,4,7,-3,1,0,1,2,0,2,0,0,0,0,0,0,1,0,1,35
+1,again,person,person_blank,6,4,2,6,4,2,0,0,0,8,4,4,7,6,1,2,1,1,8,5,3,1,2,-1,0,20,-20,0,0,0,5,1,4,0,0,0,0,0,0,1,0,1,42
+1,again,person,person_twice,5,3,2,5,3,2,0,0,0,8,4,4,6,5,1,1,3,-2,5,6,-1,1,1,0,9,3,6,0,0,0,5,2,3,0,0,0,0,2,-2,0,3,-3,47
+1,again,tool,single,3,4,-1,3,4,-1,0,0,0,11,15,-4,7,8,-1,1,5,-4,3,10,-7,3,1,2,8,2,6,0,1,-1,2,3,-1,0,0,0,0,0,0,0,0,0,42
+1,again,tool,tool_swap,2,2,0,2,2,0,0,0,0,3,4,-1,5,1,4,1,1,0,4,2,2,2,0,2,1,3,-2,0,1,-1,0,1,-1,0,0,0,2,2,0,0,0,0,23
+1,again,tool,tool_blank,1,2,-1,1,2,-1,0,0,0,3,12,-9,6,2,4,1,6,-5,5,6,-1,2,2,0,3,4,-1,1,2,-1,3,2,1,0,0,0,0,2,-2,0,0,0,37
+1,again,tool,tool_twice,4,7,-3,4,7,-3,0,0,0,8,10,-2,3,13,-10,1,1,0,4,18,-14,4,2,2,12,2,10,0,1,-1,2,7,-5,0,0,0,0,0,0,0,1,-1,48
+1,fresh,person,single,2,2,0,2,3,-1,0,0,0,12,8,4,9,2,7,0,7,-7,6,4,2,1,1,0,8,8,0,1,1,0,0,3,-3,0,0,0,1,0,1,0,0,0,45
+1,fresh,tool,single,1,2,-1,1,2,-1,0,0,0,6,9,-3,7,3,4,1,8,-7,6,7,-1,1,1,0,10,5,5,1,0,1,1,3,-2,0,0,0,0,0,0,0,0,0,45

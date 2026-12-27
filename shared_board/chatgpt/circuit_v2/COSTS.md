@@ -826,3 +826,151 @@ The local third-seed package passed the original provenance, learning replay, ma
 ## PLOTLINE third recovery • 23 December 22:54 UTC
 
 Recovered and verified 62,817,719 bytes before release, with four exams and four independent replays. Main linked / pooled / shuffled fit commands after their restart checks took 139.132 / 127.628 / 119.283 seconds. That is 386.043 out of 1,064.948 seconds including preparation, transport, validation and teardown. Release confirmed 22:53:27 UTC, before cutoff. At 22:54:03 all 50 project workers were closed. Three postings each on the three PLOTLINE orders, USD 0.107 / 0.167 / 0.114. Total project USD 30.443 posted over 150 rows plus USD 50.163645 provision remaining, conservative total USD 80.606645 of USD 200. Further settlement can change these figures. No additional orders required for local recovery or blinded reading.
+
+## Education, hidden operation and interruption tests • 2026-12-24 21:39:41 UTC
+
+All new runs described in [BLUELEAF](BLUELEAF_TEACH.md), [BLUECHAT](BLUECHAT.md), [WORLDSCHOOL](WORLDSCHOOL.md), [GROVER](GROVER.md), [FORKLINE](FORKLINE.md), [TRAMLINE](TRAMLINE.md), [ANCHORLINER](ANCHORLINER.md), [MEETPOINT](MEETPOINT.md), [CREWCALL](CREWCALL.md) and [SWATCHBOOK](SWATCHBOOK.md) through this entry used existing local hardware. No paid transfer, compute or storage was initiated for these comparisons. Incremental provider cost USD 0. Keep the preceding posted estimate and the full outstanding provision. It is an accounting snapshot, not a live balance or statement that later billing is settled. The limits and private-data exclusions remain unchanged.
+
+## CROSSTOWN timing and first full seed • 26 December 2026 05:23 UTC
+
+Read the live statement again, matching each project order individually. All 50 original orders are closed. Those 50 now total USD 30.462 posted, plus the USD 50.163645 prior provision. First timing and stalled transfer closed after 499.94 seconds with USD 1.945838 reserved and USD 0.083 posted at this check. The second order is a single 5090 with 40 GB disk, rate ceiling USD 0.46536/hour (observed 0.462519), 2.2 hours including return, USD 1.480475 reserved. The running statement shifted between two reads, with the later read counting USD 0.319 posted in total for these two orders. No second simultaneous rental. Independent watchdog verifies identity and observes time and progress. The earlier of the 07:02:01 UTC cutoff and completion ends this order. Allow both reservations in full against the budget and avoid double-counting their interim bills. Total conservative exposure USD 84.051958 of the current USD 120 limit and overall USD 200 ceiling. Local restarts, exams and controls incur no rental charge.
+
+## First completed 52M seed • 26 December 2026 06:10 UTC
+
+The second order closed after 4,814.6 s. The live inventory confirmed its absence. It supplied three complete 32,000-step fits with restart checks, two frozen time courses and two secondary 8,000-step replays. First two delivery times were 516 and 536 s including verification. The current invoice had USD 0.083 and USD 0.605 on the two orders, USD 31.150 posted for V2 overall. The ledger continues to allow their full USD 3.426313 provision plus the older USD 50.163645, a total of USD 84.051958 including the USD 30.462 original billed subtotal. New invoices can settle after release. Each further group rechecks the full project statement before admission.
+
+## Independent repeat • 26 December 2026 06:15 UTC
+
+The first request for seed 2 failed during creation or binding. No worker or charge was identified for it. The guard closed after 163.6 s, with no matching label or identifier in the live inventory. At 06:14 UTC the first two orders had USD 0.718 posted together. The repeat request passed a new check and bound one 5090, 40 GB storage, USD 0.4653625/h ceiling, UTC cutoff 08:51:09, all-in allowance USD 1.713157 for 2.6 h including contingency. At most USD 85.765115 held against the same USD 120 / 200 limits. No grant to transfer local checkpoints. The only learned input is the approved OPEN seed 2 parameter file.
+
+## 26 December 07:38 UTC • second complete three-arm transfer
+
+The early release supervisor confirmed absence twice. All three seed 2 writers, both endpoint averages, both paired frozen readings, and a 200-update HOMEROOM timing are back locally. One weight file also came back through a verified second numerical transfer while the external disk was slow. The ordinary mirror reported a release stop after 84 MiB of that file. Its continuation is from the verified copy with the same hash. No extra order. Six transfers of 209,856,640 bytes each account for 1.259 GB of tensor payload before metadata and retries. The quote includes a 3 GB outbound allowance.
+
+| Attempt | Quoted rate ceiling incl. disk | Measured s to removal | Reserved USD | Billed USD so far |
+|---|---:|---:|---:|---:|
+| 1 | see first return | 499.9 | 1.945838 | 0.083 |
+| 2 | see first return | 4814.6 | 1.480475 | 0.635 |
+| 3 | unbound | 163.6 | 0 | 0 |
+| 4 | 0.465362 | 4919.0 | 1.713157 | 0.628 |
+
+The running posted figure is USD 31.808 for V2. USD 85.765115 stays committed with the earlier large contingency and the full three issued order ceilings. No active machine in the check. Posted charges may still settle. Exact post-flight weights and identifying receipts stay private.
+
+## 26 December 07:44 UTC • third main seed
+
+Attempt 5 is bound to one 5090, 40 GB, 2.6 h maximum including all transfer and removal, cutoff 10:16:30 UTC. Same USD 0.465362 maximum quote per hour including storage, observed USD 0.462519. With allowances for traffic, setup, cleanup and 25% extra, add at most USD 1.713157. Gross prior USD 85.765115 plus this ceiling gives USD 87.478272 committed. At 4,919 seconds, the preceding slow full round with a duplicate weight return still fits with 25% buffer. Allow at least 1,400 seconds for final receipt in this job. A verified local buffer now separates return verification from archiving on the external drive. The preceding partial mirror was verified after completing the remaining bytes from that recovery copy.
+
+## 26 December 08:41 UTC • third main seed released
+
+Attempt 5 returned intact and was removed at 08:41:08 UTC after 3,638.9 s. All three run receipts verified, both averaged endpoints verified and both writing trajectories reproduced in fresh processes. The finance query confirmed zero active machines. The third main seed posted USD 0.454 and attempt 4 settled from 0.628 to 0.635. Current V2 total USD 32.275 posted (30.462 + 1.813), USD 87.478272 reserved including those charges and earlier provisions. The paid clock has stopped for this group. A further verified archive copy is in progress locally.
+
+The temporary return area has less than 13.5 GiB free, so the next group will write directly to the study drive with more than 21 GiB required before launch. The operator keeps the time allowance of at least 1,400 seconds for transfer and independent verification. This preserves the free space checks and the fixed measurements. A retired temporary duplicate must first match the independent returned digest and the verified primary copy. No earlier checkpoints are being removed.
+
+## 26 December 08:46 UTC • HOMEROOM first four controls
+
+One 5090, 40 GB, order 6. Actual rate USD 0.462519 per hour under the USD 0.465363 storage-inclusive ceiling. Stop no later than 11:58:33 UTC. The existing 200-step test projected about 1,100 seconds a fit before transfer. The new order requires fresh timings and a separate forecast before each complete fit. With a 25% buffer and setup, delivery and cleanup in the allowance, reserve USD 2.062178. V2 posted USD 32.275 before this order. Conservative full commitment USD 89.540450, including all older ceilings. No new dataset or private training state sent.
+
+## 26 December, 10.17 UTC • first HOMEROOM return
+
+All four fits received and checked. The worker was gone after 5,367 seconds including delivery and teardown. The new entry is USD 0.690. The latest earlier postings are USD 30.462 plus USD 0.083, 0.635, 0.635 and 0.487. Together USD 32.992 now posted, including the small earlier adjustments. Gross ceiling still USD 89.540450, with each order counted at its previous allowance and no active machine at this check. The prior order's duplicate weights were verified on the archive drive.
+
+## 26 December, 10.18 UTC • second HOMEROOM return in progress
+
+Live admission at 10:17:18, one 5090 with 40 GB, storage-inclusive upper quote USD 0.465363 per hour. Observed USD 0.462519. 3.2-hour hard cutoff by 13:29:18 UTC including setup and teardown, elapsed time 5,367 seconds on the previous matched job. Total budget provision including allowances and 25% buffer USD 2.062178. Prior maximum 89.540450, current maximum USD 91.602628. No other machine live at admission.
+
+## 26 December, 11.58 UTC • second HOMEROOM return
+
+Order 7 delivered all four checked weights, records and restart evidence. Removal confirmed after 6,058 seconds, no outstanding rental. Posted cost USD 0.768. Six charged orders this study period total USD 3.298. Previous V2 entries USD 30.462, so USD 33.760 posted at this check and USD 91.602628 conservative commitment. Peak and idle transfer time remain part of these charges.
+
+## 26 December 11.59 UTC • third HOMEROOM run
+
+Admission at 11:59:28 UTC. Live quote USD 0.465363/h with storage, observed USD 0.462519, 40 GB and one 5090. Prior posted USD 33.760 and no other live instance. Reserve USD 2.062178 including setup, delivery, exit and 25% contingency. Conservative maximum USD 93.664806 including previous full allowances. Stop by 15:11:28 UTC or earlier on completion, timing failure, inactivity or closure. Four fits planned, preceding order 6,058 seconds. No increase to the USD 120 interim ceiling or overall USD 200.
+
+## 26 December 13.29 UTC • HOMEROOM complete, BREAKWATER 1
+
+The eighth order returned all four fixed endpoints and training replays. Destruction verified after 5,216.1 seconds. First partial bill USD 0.652 updated to USD 0.671 at the 13.29 check. Seven closed rentals total USD 3.969. Including earlier V2 charges of USD 30.462 gives **USD 34.431 posted** before the next rental's first statement. Maximum through the eighth order USD 93.664806.
+
+The optional internal transfer cache refused its dry check because of available space. No order was issued in that check. At 13:28:22 UTC the original external-volume route accepted one RTX 5090 (40 GB rented storage) with no other live order. Existing guard, one client, quote USD 0.465363/h, live USD 0.462519/h, whole-order maximum USD 2.120349 including setup, disk, both ways, shutdown and 25% buffer. Conservative cumulative USD 95.785155. Hard cutoff 16:46:22 UTC, earlier at completion or failed resource checks. No increase to overall USD 200 or USD 120 interim cap.
+
+## 26 December 15.12 UTC • BREAKWATER first return and STORYPORT first order
+
+All four seed 1 returns verified. The ninth order closed at 15:11:44 UTC after 6,202 s. Rechecked disappearance and eight posted charges (one earlier request had no allocation). A partial statement at USD 0.781 and a failed follow-up query were replaced by a complete read of USD 0.786 on this rental, and USD 0.693 on the earlier third HOMEROOM rental. Current posted total including earlier charges is USD 30.462 + USD 4.777 = **USD 35.239**. The provider can still update recent charges. No other live instance when the new order was admitted.
+
+At 15:12:43 UTC one 5090 was admitted for TINKER Fixed and Varied on seed 1. Quote approximately USD 0.465363/h, observed USD 0.462519/h. Absolute cutoff 17:27:43 UTC, or earlier on completion, transfer, timing or health failure. The USD 1.509561 reservation includes the existing setup, storage, bandwidth, teardown and 25% margin checks. Total maximum including prior reservations USD 97.294716 under the USD 120 interim and USD 200 project ceilings. No private checkpoint, owner material, held exam or instruction dataset supplied.
+
+26 December 15:35 UTC. STORYPORT TINKER seed 1 fixed and varied returned and matched checksums. Order 10 gone after 1,264.9 s including setup and recovery. No live machines at the check. First positive line USD 0.154. Posted extra across orders 1–10 USD 4.962 including disk and transfer, positive project sum with the earlier USD 30.462 is USD 35.424. Late charges can change this. No reduction of the conservative USD 97.294716 exposure.
+
+15:36 UTC. WAYFARER seed 1 Combined and Anchor admitted in one order at USD 0.465362/h quoted, USD 2.120349 including contingencies under the USD 3/order gate. Conservative cumulative USD 99.415065. Cutoff 18:54:17 UTC or sooner on completion or independent release. Local verified return staging uses the faster internal volume before a second verified copy to the study drive, with disk guards on both. No additional permitted inputs.
+
+## 26 December 16:51 UTC • first matched wording pair returned
+
+WAYFARER seed 1 Combined and Anchor both verified. Order 11 closed at 16:49:57 UTC, elapsed 4,420 s. The subsequent live check showed no rental. Its first posted line was USD 0.556. Updated positive totals for the ten allocated machines in orders 1–11, including changed late charges, USD 5.546. Earlier USD 30.462 plus this gives **USD 36.008**. Budget cumulative maximum maintained at USD 99.415065.
+
+The next dry check admitted a single 5090 for the five seed 2 STORYPORT arms, original D path. A local call with an extra argument failed at argument parsing and made no rental. The corrected request was accepted at 16:51:19 UTC, bound 16:51:25 UTC. Quoted USD 0.465362/h and observed USD 0.462519/h. Independent cutoff 20:09:19 UTC, earlier on completion or failed checks. USD 2.120349 including setup, storage, return transfers, cleanup and contingency. Total conservative allocation USD **101.535414**, inside the study USD 120 and project USD 200 limits. Only certified synthetic data and the approved weights, without personal information, live state or third-party teaching data.
+
+## 26 December 17.29 UTC • partial STORYPORT return and WAYFARER 2
+
+Order 12 closed at 17:27:20 UTC after 2,161.7 s and the external resource list was checked empty. Positive lines USD 5.827 for eleven charged rentals plus earlier USD 30.462 gives **USD 36.289** at this check. USD 0.259 first posted on this order. The cost includes a failed transfer. Whole and Short verified on the local study drive. The remote Emphasis and Fixed reached the training and packing stages but did not return verified weight files before the time-limited receipt fetch failed. No scores for those two, no confirmed training of Varied. Retain the timings and rerun from the signed initial input, with no change to conditions. Keep the entire order allowance in the budget.
+
+At 17:29:09 UTC the next independent quote qualified. A single 5090 for WAYFARER Combined and Anchor 2, 40 GB space, rate cap USD 0.465363/h. Bound 17:29:14. New 2.95-hour hard cutoff 20:26:09 UTC. Earlier full elapsed time with this verified second copy was 4,420 s. New provision USD 1.916753 including setup, verification, byte traffic, storage and 25% buffer. Prior USD 101.535414, maximum USD 103.452167. Only the original weights and approved synthetic course. No group or project allowance increase.
+
+### 26 December • matched wording return and interrupted writing recovery
+
+WAYFARER 2 verified both 32,000-update deliveries. Fitting alone took 1,816.9 and 1,821.7 seconds. Release requested at 18:44:10 UTC, closure recorded at 18:44:33 UTC after 4,524.25 seconds. Independent inventory found no instance, one new posted charge of USD 0.550. The twelve billed runs in this series sum to USD 6.377. Prior project baseline USD 30.462 brings the observed total to **USD 36.839** pending adjustments. Keep the inclusive provision USD 103.452167.
+
+At 18:45:36 UTC started the already registered STORYPORT seed 2 recovery of Emphasis, Fixed and Varied from the original parent. Preserve the two prior returns and the earlier interruption. No enrolment of new data. Same timing, restoration and equipment limits. One 5090 at a live rate of USD 0.462519/hour, quote cap USD 0.465363 and 2.35 h absolute cutoff 21:06:36 UTC. Use the independently verified local staging path. Allow USD 1.567731 including the 25% margin, storage and traffic. New conservative total USD 105.019898, within the USD 120 study provision and USD 200 project ceiling. Do not treat a reservation as a charge.
+
+### 26 Dec • STORYPORT recovery and WAYFARER
+
+* Recovery 14 for STORYPORT seed 2 ran from 18.45.36 to 19.02.19 UTC, 1,002.58 seconds. All three remaining candidates arrived and verified. Posted charge US$0.130 in the first settlement query. The preceding lease had moved from $0.550 to $0.562. All 13 issued leases in the current series were closed and absent from the live inventory at 19.02.47. Posted $6.519 plus the prior $30.462 gives **$36.981**. Keep $105.019898 provisioned, including the pessimistic allowances for unavailable time and transfers.
+* One subsequent WAYFARER seed 3 preflight timed out on the account check before ordering. Independent inventory verified no new lease or order. The retry began at 19.07.02 UTC, Combined and Anchor on a single 5090, quoted $0.465362/hr, displayed $0.462519/hr. Bound 2.95 hours through 22.04.02 UTC with earlier automatic release. New allowance $1.916753, provision $106.936651. Posted charges are reconciled separately. No private state or personal data exported.
+
+### 26 December, 20.21 UTC • WAYFARER seed 3
+
+The two 32,000-update trainings returned and verified. Combined 0fb36d8e16170e00, Anchor 3074b78fa215872d. Lease 15 removed at 20.21.02 UTC after 4,439.84 seconds including setup, transfer, checking and closure. Independent inventory confirmed removal, no live study order. First charge USD 0.552. Recovery 14 rose to USD 0.135. Posted positive lines for the 14 issued leases now USD 7.082, earlier USD 30.462, total **USD 37.544**. The provision stays at USD 106.936651. Public scores require two separate local exams.
+
+At 20.25.37 UTC the independent check admitted STORYPORT seed 3 on one 5090. Whole, Short, Emphasis, Fixed and Varied in one group. Maximum quoted USD 0.465363/hour, observed USD 0.462519/hour, 40 GB storage, 3.1 hours absolute limit through 23.31.37 UTC. Stop early on completion, failure or resource limits. The order allowance including transfers and contingency is USD 2.004008. New total provision USD **108.940659**, against the USD 120 study and USD 200 project ceilings. The direct archive path uses the same verified receipt format with the [durable local delivery check](study_drain.py), tested on the previous two types of real return.
+
+### 26 December, 21.16 UTC • last story pair returned and tool checks running
+
+Lease 16 closed at 21.15.42 UTC after 3,004.78 s. Verified all five STORYPORT 3 materials (Whole, Short, Emphasis, Fixed, Varied). Inventory showed it gone and all 15 issued orders billed at least once. First posted bill USD 0.353 for this group. Total positive project invoices then USD 37.897 (30.462 earlier + 7.435 on these orders). Provision USD 108.940659.
+
+Lease 17 starts at 21.16.45 UTC for the seed 1 Varied and Single arms of WAYFARER, 32,000 steps each. One 5090 with 40 GB disk after the full-account and independent price checks. Quote bound USD 0.465363/h, initial inventory USD 0.462519/h. Absolute release by 00.13.45 UTC on 27 December with earlier stop for completion or failure. Maximum duration 2.95 h. Additional provision USD 1.916753 including a transfer allowance and contingency brings the study total allowance used to USD 110.857412. USD 120 for this sequence and USD 200 project-wide remain the limits.
+
+### 26 December, 22.52 UTC • two more wording controls
+
+Lease 17 closed at 22.50.38 after 5,632.35 s. Both 32,000-step endpoints were returned and checked. The supplier showed no remaining rentals and billed all 16 issued orders. USD 0.714 posted for this pair. The earlier charge on lease 16 rose to USD 0.365. Positive project postings now USD 38.623, comprising USD 30.462 earlier and USD 8.161 on these orders. Provision USD 110.857412.
+
+After a fresh check, lease 18 began at 22.52.12 for Varied and Single on seed 2. Same family, 40 GB disk, USD 0.465363 hourly upper quote, USD 0.462519 first inventory. Absolute cutoff 01.49.12 UTC on 27 December, with immediate earlier release on completion or failure. Prior elapsed × 1.25 fits the 2.95 h cap. USD 1.916753 additional provision brings the cumulative reservation to USD 112.774165. All return artifacts go onto the separate private trial volume. Contended disk and final readback accounted for much of lease 17's last 23 minutes.
+
+### 27 December, 00.11 UTC • wording seed 2 returned
+
+Lease 18 released early and confirmed closed at 00.11.25 after 4,753.66 s. Both 32,000-step endpoints returned and verified. The provider posted USD 0.598 for this pair. All 17 issued rentals accounted for, none active at the check. Positive project postings USD 39.221 (earlier 30.462 plus 8.759 on this set). Cumulative conservative provision USD 112.774165. Account credit and unrelated use are excluded. The system volume is again affected by virtual memory growth. Continue keeping all new checkpoints on the separate private trial volume with its own space guard.
+
+### 27 December, 00.15 UTC • wording seed 3
+
+Lease 19 began at 00.15.05 after two admission checks, no live sibling and a fresh price within the limit. RTX 5090 with 40 GB disk. Hourly quote cap USD 0.465363, first inventory USD 0.462519. Last comparable pair took 4,753.66 seconds including return. Adding 25% gives 5,942.1 seconds, inside 10,620 seconds. Watchdog cutoff 03.12.05 UTC, release sooner on completion or failure. Verified public and synthetic starting weights only. Checkpoints returned to the private trial drive. Additional provision USD 1.916753 including transfer and margin. Cumulative USD 114.690918, with USD 120 ceiling for this series and USD 200 project-wide.
+
+### 27 December, 01.34 UTC • WAYFARER third start
+
+Both endpoints verified and released at 01.32.37 after 4,651.91 seconds. Gone from current inventory. At the fresh billing check, seed 3 had USD 0.578 posted. The earlier seed 2 posting had settled at USD 0.604, up 0.006 from the previous check. All 18 issued rentals billed, no outstanding instances. Total positive project charges USD 39.805 including the prior 30.462. Conservative cumulative provision remains USD 114.690918. The local mixing work has no rental charges.
+
+### 27 December, 01.35 UTC • BREAKWATER start 2
+
+Order 20 for the previously registered four coexistence fits. Live admission twice after the previous closure. RTX 5090, 40 GB disk, upper quote USD 0.465363 per hour and initial inventory USD 0.462519. Last matching four-arm job took 6,202 s. Its buffered forecast 7,752.5 s fits 11,880 s. Absolute cutoff 04.53.10 UTC, earlier release on completion or failure with independent watchdog. Additional conservative provision USD 2.120349, cumulative USD 116.811267. Verified public/synthetic weights only, no owner data. Limits unchanged at USD 120 for this series and USD 200 project-wide.
+
+### 27 December, 03.19 UTC • BREAKWATER second start closed
+
+All four final weights returned with verified receipts. The job released at 03.18.55 after 6,225.05 seconds and was absent from the next inventory. Posted USD 0.792 at this check. All 19 issued rentals billed, none active. Project total USD 40.597 in positive posted charges including the prior USD 30.462. Conservative cumulative provision USD 116.811267. Old research is moving to local removable storage. Paused between orders for the owner's drive change.
+
+### 27 December, 03.59 UTC • BREAKWATER start 3
+
+Order 21. Final planned rental for this comparison. Two live admissions for one RTX 5090, 40 GB storage, quoted maximum USD 0.465363 per hour, initial inventory USD 0.462519 per hour. Last matching end-to-end order took 6,225.05 seconds. Buffered 7,781.32 seconds fits the independent 11,880-second cap, including the four verified transfers. Hard cutoff 07.17.01 UTC. Close earlier on failure or verified completion. Provision USD 2.120349 including storage, transfer and margin. Cumulative provision USD 118.931616 within USD 120 series and USD 200 project. Same synthetic material and approved weight-only export. HEMSTITCH uses local CPU only.
+
+### 27 December, 05.46 UTC • BREAKWATER third start closed
+
+The four returns passed their local checks before release at 05.45.18 after 6,376.35 seconds. The inventory no longer listed this rental. Latest invoice check shows USD 0.809 on order 21 and USD 0.802 on order 20 after a late adjustment of USD 0.010. All 20 issued rentals billed, none active. Net positive posted charges counted here USD 30.462 earlier plus USD 10.954 current, USD 41.416 project total at this check. Conservative cumulative provision USD 118.931616. No new orders planned. The 12 full training arms all returned. Their development exams and independent replays have separate completion criteria. Local CPU and GPU work adds no billed compute.
+
+### 27 December, 06.17 UTC • posted settlement
+
+The last line rose USD 0.021 to USD 0.830. Updated total USD 30.462 plus USD 10.975 = USD 41.437. All 20 issued orders have corresponding charges, zero active. The higher provision used for admission remains unchanged. No new order.

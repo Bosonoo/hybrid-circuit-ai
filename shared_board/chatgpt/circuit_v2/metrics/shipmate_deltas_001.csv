@@ -1,0 +1,7 @@
+seed,panel,reference,candidate,fixed,spoiled,gain
+1,old,11,24,13,0,13
+1,new,16,19,3,0,3
+2,old,10,27,17,0,17
+2,new,16,25,9,0,9
+3,old,15,32,17,0,17
+3,new,13,28,15,0,15

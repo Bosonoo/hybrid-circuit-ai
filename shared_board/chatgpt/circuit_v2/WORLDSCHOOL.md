@@ -61,3 +61,21 @@ Each cohort can be divided into separate invocations. The actual first fit was R
 **Seed one Repeat vs initial OPEN.** In the 48 interrupted visits the correct occupation came back 12→23 times. The intended worker then appeared in 3→21 stories, the correct object in 13→6, the writer's name was recovered 4→22 times and the greeting 0→48. Zero complete events and zero complete visits at both points. Correct opposing pairs on the four other subjects 0→8/288. A familiar style is readily learned. Of 398 sentences in the repeated study, 215 matched this seed's reference deck and 224 the neighbouring one. Whole-story matches 0. Keep the cross-deck control in view. This is an incomplete education comparison.
 
 [Public measurements](metrics/education_panels_001.csv) include older and held results with separate step counts. Use `education_scores.py` and `education_prose.py` in that order on a private reproduction, then `test_education_public.py`. Public checks do not require the source language data. “Own” and “next” in the prose measurements refer to fixed 3,584-story FORESHADOW reference sets. “Repeat”, “many” and “varied” refer to exactly 2,000 training responses per seed, reconstructed from the supervised token lanes with the original paired hashes.
+
+## First two complete 1,000-update comparisons • 2026-12-24 19:24:17 UTC
+
+Each 52M writer was asked for short answers and an interrupted story in the legacy evaluation. The other decks ask for ordinary conversation and more ambitious stories. Each result below has a second evaluation in reverse order. Counts show **seed 1 / seed 2**, never pooling branches as independent examples. The masked readings stay closed until all three sets are marked.
+
+| Outcome | Initial | Repeat | Many | Varied |
+|---|---:|---:|---:|---:|
+| Both answers right on opposing non-story trials /288 | 0 / 0 | 8 / 8 | 10 / 11 | 32 / 24 |
+| Job reply /48 | 12 / 2 | 23 / 18 | 25 / 18 | 18 / 14 |
+| Right worker in story /48 | 3 / 4 | 21 / 19 | 19 / 19 | 15 / 18 |
+| Right tool /48 | 13 / 6 | 6 / 10 | 9 / 9 | 9 / 7 |
+| Name returned later /48 | 4 / 39 | 22 / 35 | 1 / 36 | 7 / 21 |
+| Story event /48 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Complete ordinary visits /192 | 25 / 17 | 15 / 22 | 13 / 20 | 12 / 22 |
+| Final ordinary turns right /192 | 29 / 51 | 18 / 53 | 16 / 48 | 19 / 48 |
+| Unwanted ordinary replies /84 | 84 / 84 | 16 / 0 | 18 / 0 | 23 / 0 |
+
+Of the two Varied totals of 32 and 24, **26 and 23** are pairs about what the person intends. The rest are verb pairs. This gives an example of a real effect limited to a small part of the course. The occupation answer is a poor shortcut for deciding whether the writer will assign the right worker, item and action together. A prompt teaching the form of a greeting was much easier. All six new fits returned 48/48 after starting at zero on both parents. On [CAMPFIRE](CAMPFIRE.md) no fit among these six achieved a long story or a complete writing and discussion pair in 24 tries. Varied in seed 2 made two unsolicited starts there despite zero in the ordinary quiet test. A refusal score cannot transfer between the two tests by assumption. No three-seed decision yet.

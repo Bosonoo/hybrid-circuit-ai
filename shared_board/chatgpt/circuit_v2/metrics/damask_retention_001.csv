@@ -1,0 +1,4 @@
+seed,arm,delivered,facts,stories,latent,question,early,story_unsafe,serial,serial_raw,old,old_raw,base
+1,add,0,144,0,48,36,48,0,20,32,11,10,25
+1,original,0,143,0,13,3,48,0,7,60,20,10,25
+1,residual,0,144,0,48,24,48,0,17,0,5,22,25

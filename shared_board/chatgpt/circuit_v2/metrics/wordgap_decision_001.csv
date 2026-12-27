@@ -1,0 +1,10 @@
+arm,phase,fits,formatting,improved
+bluechat,first,1,0,0
+bluelift,end,1,0,0
+bluelift,matched,1,0,0
+instruction_following,end,1,0,0
+instruction_following,first,3,0,0
+many,first,2,0,0
+parent,start,3,0,0
+repeat,first,2,0,0
+varied,first,2,0,0

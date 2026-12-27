@@ -1,0 +1,4 @@
+seed,arm,n,owner,destination,intro,stop,return_ok,who,where,what,triple,only,other_name,other_place,loop,terminal,ended,form,consistent,complete,blocked,unwanted,raw,story_retrieval,tied,returned,groups,facts,carried,words,median2,form_gate
+1,joint,48,48,48,48,48,47,0,15,4,0,0,0,0,0,0,48,0,0,0,0,0,0,16,0,0,0,48,0,20,0,0
+1,single,48,48,0,48,48,47,0,15,4,0,0,0,0,0,0,48,0,0,0,1,0,0,16,0,0,0,0,0,20,0,0
+1,writer,48,0,0,0,0,0,27,0,34,0,0,17,0,0,42,48,1,0,0,0,96,96,0,0,0,0,0,0,529,17,0

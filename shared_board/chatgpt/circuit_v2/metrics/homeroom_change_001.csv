@@ -1,0 +1,5 @@
+seed,arm,mastery,arrival,lag,low,rise,practice,monitor,reserved,best,early,robust,delayed,sharp,advanced,dips,end_fast,extra,fastest,first_dip,late_steady,mid,minimum,peak,sustained,transient,weakest
+1,origin,25,27225,27200,1,10850,300,101,93,111,3,0,0,0,1,20,27200,98,47,1275,0,3,14,184.16661071777344,0,1,0
+1,review,50,-1,-1,1,-1,300,87,94,92,3,0,0,0,1,15,22650,85,29,950,0,2,283,316.3155517578125,0,0,0
+2,review,50,26650,26600,1,6750,300,114,111,114,3,1,1,1,1,12,20275,109,20,725,1,5,242,278.7886047363281,0,0,12
+3,review,25,22900,22875,1,5900,300,115,113,115,4,1,1,1,1,16,18825,107,23,575,1,8,180,189.96585083007812,0,0,102

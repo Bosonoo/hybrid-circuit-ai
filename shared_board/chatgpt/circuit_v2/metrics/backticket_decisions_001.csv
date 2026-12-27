@@ -1,0 +1,13 @@
+learner,arm,carrier,impossible,combined,earlier
+rc,fixed,hard,0,0,0
+rc,constant,hard,1,0,0
+rc,responsive,hard,1,0,0
+rc,fixed,soft,0,0,0
+rc,constant,soft,1,0,0
+rc,responsive,soft,1,0,0
+gru,fixed,hard,1,0,0
+gru,constant,hard,1,0,0
+gru,responsive,hard,1,0,0
+gru,fixed,soft,1,0,0
+gru,constant,soft,1,0,0
+gru,responsive,soft,1,0,0

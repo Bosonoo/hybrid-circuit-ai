@@ -1,0 +1,13 @@
+seed,arm,compared,repair,spoil,visit_repair,visit_spoil,prevented,new_error,name_up,name_down,met
+1,emphasis,direct,0,0,0,0,0,1,2,2,0
+1,emphasis,aside,0,0,0,0,2,1,1,2,0
+1,parent,direct,0,0,0,0,0,0,1,1,0
+1,parent,aside,0,0,0,0,0,0,1,0,0
+1,short,direct,0,0,0,0,0,0,7,4,0
+1,short,aside,0,0,0,0,2,0,4,5,0
+1,whole,direct,0,0,0,0,0,1,3,3,0
+1,whole,aside,0,0,0,0,4,1,1,4,0
+2,parent,direct,0,0,0,0,0,0,0,0,0
+2,parent,aside,0,0,0,0,0,0,0,0,0
+3,parent,direct,0,0,0,0,0,0,0,0,0
+3,parent,aside,0,0,0,0,0,0,0,0,0

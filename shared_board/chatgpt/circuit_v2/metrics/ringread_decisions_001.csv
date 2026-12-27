@@ -1,0 +1,6 @@
+arm,valid,alignment,full,voltage,delay
+rc,1,1,1,1,1
+raw,0,0,0,0,0
+gru,1,0,1,0,0
+plain,0,0,0,0,0
+shuffled,0,0,0,0,0

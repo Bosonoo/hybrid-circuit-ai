@@ -1,0 +1,16 @@
+seed,base,candidate,panel,n,before,after,repair,spoil,both,gain
+1,anchor,combined,usual,114,68,114,46,0,68,46
+1,anchor,combined,brief,684,4,684,680,0,4,680
+1,anchor,combined,long,228,0,0,0,0,0,0
+1,anchor,combined,novel,912,4,684,680,0,4,680
+1,anchor,combined,all,1026,72,798,726,0,72,726
+2,anchor,combined,usual,114,113,114,1,0,113,1
+2,anchor,combined,brief,684,10,604,594,0,10,594
+2,anchor,combined,long,228,3,2,2,3,0,-1
+2,anchor,combined,novel,912,13,606,596,3,10,593
+2,anchor,combined,all,1026,126,720,597,3,123,594
+3,anchor,combined,usual,114,87,114,27,0,87,27
+3,anchor,combined,brief,684,8,680,672,0,8,672
+3,anchor,combined,long,228,0,29,29,0,0,29
+3,anchor,combined,novel,912,8,709,701,0,8,701
+3,anchor,combined,all,1026,95,823,728,0,95,728

@@ -1,0 +1,13 @@
+arm,before,course,split,n,gain,smallest,other,helpful
+rc,fixed,team,binding,3,74,-26,-4,0
+rc,fixed,team,outside,3,27,-4,-26,0
+rc,fixed,rich,binding,3,229,64,2,1
+rc,fixed,rich,outside,3,46,2,64,0
+rc,team,rich,binding,3,155,23,0,0
+rc,team,rich,outside,3,19,0,23,0
+gru,fixed,team,binding,3,-110,-80,-16,0
+gru,fixed,team,outside,3,8,-16,-80,0
+gru,fixed,rich,binding,3,21,-25,9,0
+gru,fixed,rich,outside,3,90,9,-25,0
+gru,team,rich,binding,3,131,18,-24,0
+gru,team,rich,outside,3,82,-24,18,0

@@ -8,6 +8,9 @@ seed,arm,valid,both,matched,exact,lost,gained,shift,contrast,kept,influence
 2,once,24,0,16,0,1,1,1,1,0,0
 2,gru,28,0,20,0,1,0,0,0,0,0
 2,forward,28,0,14,0,1,0,0,-1,0,0
+2,reverse,34,1,24,1,1,1,0,0,0,0
 3,twice,24,0,14,0,1,0,0,1,0,0
 3,once,20,0,14,0,0,1,2,3,0,0
+3,gru,26,0,16,0,0,1,4,1,0,0
 3,forward,30,0,18,0,0,0,0,0,0,0
+3,reverse,28,0,18,0,1,0,0,-1,0,0

@@ -1,0 +1,17 @@
+seed,control,measure,repairs,spoils
+1,writer,owner,48,0
+1,writer,destination,48,0
+1,writer,only,0,0
+1,writer,consistent,0,0
+1,writer,return_ok,47,0
+1,writer,complete,0,0
+1,writer,stop,48,0
+1,writer,form,0,1
+1,single,owner,0,0
+1,single,destination,48,0
+1,single,only,0,0
+1,single,consistent,0,0
+1,single,return_ok,0,0
+1,single,complete,0,0
+1,single,stop,0,0
+1,single,form,0,0

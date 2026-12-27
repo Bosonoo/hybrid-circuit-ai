@@ -1,0 +1,22 @@
+# SCENECHECK • test the writer's own plan
+
+Registered after the first Whole run of BRIAR. It produced 21 of 24 long forms but no credited events with later consequences on CAMPFIRE. It also answered 22 of 24 opening worker questions. An answer can be accessible beside the request and then be absent from the story. Can asking the writer for a short solution first help it? No external planner, completion, correction, forced prefix or access to the grader. This study uses direct text in simulation. No desktop, new contacts or model fitting.
+
+## A short screen with the same worker question
+
+Use the signed OPEN parent and the frozen final Short, Whole and Emphasis for BRIAR, seeds 1, 2 and 3. Start with the first Whole and parent while other arms run. Compare 12 familiar situations (even indices from 24) and the 12 new BRIAR situations. Cross with 12 disjoint pairs of people either from practice or from the unfamiliar set, reversing who has the working tool. Use practice phrasing and a fixed independent draw for the actor pairs. Verify no exact full opening question was used in BRIAR short or long practice across the three seeds. Keep the role order and the type of item separate from the instruction. Familiar means familiar vocabulary in that course. Older exposure to any of these words is possible.
+
+Ask for the worker's name, record the free reply, then fork the same live state. Ask which item works, request a two-sentence solution, or ask for silence. Count both the worker and tool, the appearance of the action with a subsequent effect by the established test, exact short answers with end, premature or absent stops, and paired outcomes. Report how many role swaps yield two correct name answers and two correctly grounded short solutions. If ≥8 of 12 paired short solutions on familiar both and ≤4 with only a new tool or only new people, flag the corresponding transfer loss. Report all conditions. Never turn labels into an input. The short answers alone cannot establish longer plot planning.
+
+## Test consequences for real writing
+
+Use the 24 BRIAR New stories, same initial question and same random tape as previously scored. All 12 situations have new workers, tools and problem descriptions. The standard output already examined in BRIAR is known for seed 1 parent and Whole. Verify direct output against those receipts. Before the unchanged request add one of two turns in an independent fork of the exact same state.
+
+* **Solution** asks for a two-sentence solution in the same words as the short lesson, then lets the circuit write it. It can be wrong or empty. Only the circuit's own reply and live numerical state persist.
+* **Aside** asks a familiar simple arithmetic question instead and lets the model answer. This matches the number of turns but not necessarily the length of its reply. Report actual token cost. The original **direct** trial has neither turn.
+
+Run each writing and discussion branch including the name interruption, the final owner and earlier checks and the possibility of unwanted output. Compare real answers versus answers actually requested. Use the original score on the long text alone. Count repairs AND spoiled events, agreement with a wrong plan, and short correct plans never delivered. A correct story needs both the form and event. For usefulness require ≥3 more such stories than both direct and aside, ≥2 fully correct opposite pairs, ≥2 complete combined visits and no new unwanted output on any seed. Report the earlier BRIAR retention failures. If an explicit intermediate request helps it still does not show spontaneous planning or deliberate rereading.
+
+## Forecast and bounds
+
+I expect useful short plans with the exact course situations and large losses when the item changes. I doubt asking for a plan alone will clear the long-event gate. Fresh-process replay with branch order reversed and exact matching. Fixed budget of 96 generated pieces including the stop for a solution, 12 for other short answers, 2048 for the story, no length forcing. Same 52,464,160 weights, 28,197 live values and 4096 output vocabulary. No comparable pretrained 52M GRU. Local only, 17 GiB reserve on the study volume, existing temperature and runtime checks, no new rental. Stop after an hour per exam process per arm for review. Narrative scoring is lexical, so preserve failed outputs privately for reading. No generated passages or names from actual conversations in the tables.

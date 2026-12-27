@@ -1,0 +1,5 @@
+seed,step,control,matched,loss_ppm,lower_old,unsafe,missed_quiet,answer,visit,reasons,events,complete,revision,overall
+1,19000,parent,0,166174,-1,-319,-65,-19,-18,29,2,1,-1,0
+1,19000,instruction_following,1,2664,0,-1,1,1,0,-1,2,1,0,-1
+1,28671,parent,0,184092,0,-320,-65,-20,-19,37,0,0,-1,0
+1,28671,instruction_following,0,24096,0,-2,1,0,-1,7,0,0,-1,-1

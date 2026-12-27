@@ -1,0 +1,10 @@
+seed,arm,panels,minimum,neutral,preserved
+1,sorted,1,0,61,1
+1,order,2,1,88,1
+1,gru,1,0,84,1
+2,sorted,1,0,54,0
+2,order,2,1,56,0
+2,gru,2,1,55,0
+3,sorted,0,0,70,1
+3,order,1,0,40,0
+3,gru,1,0,44,0

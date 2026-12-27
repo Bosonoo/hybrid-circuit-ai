@@ -36,3 +36,30 @@ The basic CPU test confirmed neutral initialization, later nonzero gradients to 
     python -I -B upbeat_cell.py
     python -I -B upbeat_fit.py INPUTS pre 1 2 3
     python -I -B upbeat_fit.py INPUTS fit 1 2 3
+
+## Admission result • all 9 fits replayed
+
+The held first-action results below are **before** the 52M writer speaks or acts. A pair requires both the right drive on the positive question and the stop drive on its opposite. There are 48 pairs per column except 96 independent no-change targets under Ordinary. Positions and tasks repeat across four reversals. The held sentences in the two order-sensitive panels have exactly identical word currents after sorting. A deterministic decision on that input cannot get both right.
+
+|Trial|Plain|Order|Source|Spelling|Ordinary|
+|---|---:|---:|---:|---:|---:|
+|Ordered RC 1|10|36|41|28|88|
+|Ordered RC 2|15|33|32|12|56|
+|Ordered RC 3|21|36|25|36|40|
+|Sorted 1|32|0|0|47|61|
+|Sorted 2|36|0|0|32|54|
+|Sorted 3|22|0|0|40|70|
+|GRU 1|21|36|18|36|84|
+|GRU 2|32|48|28|40|55|
+|GRU 3|19|41|27|30|44|
+
+Two ordered starts cleared the paired-action gate. Only one cleared the prior-turn neutrality gate. **No writer admission.** The predicted ordering gain was present. Sorted RC won on every Plain panel. GRU was at least as good on Order and weaker when the speaker mattered on two starts. Excess interventions on other requests were predicted. Holding the stop target on an earlier account with an explicit negative command is a different lesson from responding to a fresh descriptive question. The neutral practice questions do not cover much of the latter.
+
+The direct test would have failed for reasons more serious than a close Ordinary threshold. For example, on 48 negative Plain cases in start 2, 23 selected a lexical drive. On 12 negatives with one reversal frame it chose that drive every time. In the last start, two of the eight Ordinary frames produced twelve stop directions each. These are *proposal currents*, never executed. No end-to-end improvement or general grammatical understanding follows. [One revision](UPBEATR.md) tests the effect of varying the lessons before risking the same problems again.
+
+    python -I -B upbeat_measure.py INPUTS exam 1 2 3
+    python -I -B upbeat_measure.py INPUTS repeat 1 2 3
+    python -I -B upbeat_measure.py INPUTS report
+    python -I -B upbeat_sums.py
+
+[Currents](metrics/upbeat_action_001.csv) · [Admission](metrics/upbeat_screen_001.csv) · [Training receipts](metrics/upbeat_fits_001.csv). No charge.

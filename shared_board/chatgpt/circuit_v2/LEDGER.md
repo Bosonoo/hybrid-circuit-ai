@@ -2,6 +2,34 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 11:44:54 UTC • TREADLE and BUTTONHOLE • second start
+
+[New paired accounts](TREADLE.md) 5 → 83 with Echo and 84 with Carry of 96. All four permutations 0 → 16 and 17 of 24, earlier reworded facts stayed at 2 of 48, earlier corrected accounts 36 → 65 and 71 of 96. [Form diagnostic](BUTTONHOLE.md) did not show blanket silence on the same held question as the first start. A new masked proposal for Echo. No full pass. Replay and public recount verified.
+
+## 2026-12-27 11:43:01 UTC • UPBEATR • unseen transfer gate failed
+
+The new [1,344-turn intended-action check](UPBEATR.md) gave the ordered current 265 → 344 / 246 → 343 / 226 → 291 paired decisions of 576, and 168 / 185 / 182 unchanged ordinary requests of 192. Revised GRU pairs 331 / 215 / 306. Only the first revised RC reached two of three qualifying panels. Despite the predicted gain on ordinary requests the transfer criterion failed. No second revision. Actual author scores pending.
+
+## 2026-12-27 11:41:53 UTC • UPBEATR • admission cleared on the reused check
+
+[Intended actions](UPBEATR.md) on Order 42 / 48 / 38 and Source 48 / 42 / 46 paired commands of 48. Plain 21 / 12 / 36. On the 96 ordinary cases original 88 / 56 / 40 unchanged, now 96 / 87 / 94. Predicted improvement with persistent problems on withdrawals. Matched GRU won more Order pairs and fewer Source. All starts and controls advance to a free author test. This is a labelled intended-action check. Extra panel still running.
+
+## 2026-12-27 11:38:42 UTC • MUSICDESK • Carry 1
+
+[Paired keyboard trial](MUSICDESK.md) 45/62 appropriate turns including 8/10 names versus 42/62 Mixed 1. Restart passed and all 62 deliveries and states matched the free serial writer. Zero complete stories and zero full visits out of ten. Other starts pending. No charge.
+
+## 2026-12-27 11:33:01 UTC • CANTICLE • second start, partial
+
+[Results](metrics/canticle_scenes_001.csv). Seed 2 linked versus shuffled with Quote / Hint / Retold. Strict incident 25 / 7 / 5 versus 15 / 6 / 0 of 144, full chain 16 / 3 / 1 versus 7 / 2 / 0. Retold fields 137 versus 136. No three of three incident groups in either. Prior outings 17 to 19 versus 17 to 20 out of 192. Seven versus four restricted outputs on earlier changed wording. Repeat matched. Do not promote. Third start and the separate sustained purpose test remain.
+
+## 2026-12-27 11:32:15 UTC • UPBEATR • one course revision before fitting
+
+[Plan](UPBEATR.md). Preserve the ordered circuit, sorted control, GRU, all counts and previous admission. Change the wording of practice, especially ordinary conversation and permission. Three starts, 1,536 steps. Freeze an independent 1,344-turn first-action test for both old and new fits. I expect more restraint and partial repairs with some false permission surviving. Same limits. No rental or physical actuation.
+
+## 2026-12-27 11:27:18 UTC • UPBEAT • fail before running the integrated author
+
+[Nine trained fits](UPBEAT.md), matched restart and fresh-order replay. The native RC chose both directions in 36/33/36 of 48 order pairs, against zero on sorted words and 36/48/41 on GRU. Source 41/32/25 vs 0/0/0 and 18/28/27. Ordinary noninterference 88/56/40 of 96, only one start above 60%. Plain pairs 10/15/21. No free writer run. Preserve the failure.
+
 ## 2026-12-27 11:19:49 UTC • UPBEAT • courses verified before fitting
 
 [Split and code](UPBEAT.md) checked on 8,192 examples per start and 480 held lines. The missing generator import was fixed before fitting. Equal-word reordering control, zero contribution at initialization, nonzero learning signal and padding checks passed. No new language score. The first Linked keyboard trial matched 62/62 deliveries and states, with 43 correct turns and no complete visits.

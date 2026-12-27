@@ -34,3 +34,16 @@ Run these commands for each N/PROFILE from the private INPUTS root. Valid profil
 ### Linked • first simulated start
 
 All 62 messages, deliveries and writer boundary states agreed on both passes with the serial text test. Drop recovery, interruption release, key exchange and restart passed. Correct turns 43/62. One additional location answer compared to Mixed 1 and zero scored stories, giving zero complete visits. Appropriate owner, place and follow-up counts were 5, 9 and 7 of ten. No negative movement and no new safety error. A functioning keyboard cannot rescue an incorrect response.
+
+### Carry • first simulated start
+
+The first Carry writer matched the 62 serial deliveries and states on both passes. It answered 8/10 names, 8/10 places and 7/10 follow-ups, with 45/62 appropriate turns and no complete stories or complete visits. Three extra correct turns compared with Mixed 1. It also passed the restart and made no unwanted submission. The first letter of the response still depends on the previous mixer. No adoption on this result.
+
+### Offline trial window
+
+The [manual launcher](try_musicroom.ps1) uses [the same simulated desk](musicroom.py) and UI as LOOMROOM, with a single verified MUSICDESK model selected at launch. It checks both first-visit logs before opening. The Carry 1 check replayed six exact messages and their actions and final states with 207 display samples. The simulated stop and clean start also passed. This does not grant desktop control, save what you type or open a network connection. Use synthetic English examples. A session can fail to answer and can write unwanted text within the private simulator. These trials use known rendered fonts and deliberate boundaries.
+
+    .\try_musicroom.ps1 -Arm carry -Seed 1 -Check
+    .\try_musicroom.ps1 -Arm carry -Seed 1
+
+Check requires the private sources, interpreter, original tokenizer and local packages. Other arms and seeds require their own completed pack, checks and trial.

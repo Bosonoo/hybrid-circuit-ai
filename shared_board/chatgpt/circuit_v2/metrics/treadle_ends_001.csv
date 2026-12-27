@@ -5,3 +5,9 @@ seed,arm,side,available,correct,initial,stopped
 1,echo,2,48,48,2,0
 1,carry,1,48,48,12,0
 1,carry,2,48,48,2,0
+2,parent,1,44,28,13,13
+2,parent,2,44,34,10,10
+2,echo,1,44,44,13,0
+2,echo,2,44,44,10,0
+2,carry,1,44,44,13,0
+2,carry,2,44,43,10,1

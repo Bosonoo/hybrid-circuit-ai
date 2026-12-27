@@ -11,3 +11,15 @@ seed,arm,section,blocked,at_start,at_end
 1,carry,names,0,0,0
 1,carry,answers,0,0,0
 1,carry,earlier,0,0,0
+2,parent,visits,0,0,0
+2,parent,names,0,0,0
+2,parent,answers,0,0,0
+2,parent,earlier,0,0,0
+2,echo,visits,1,1,0
+2,echo,names,0,0,0
+2,echo,answers,1,0,0
+2,echo,earlier,0,0,0
+2,carry,visits,1,1,0
+2,carry,names,0,0,0
+2,carry,answers,0,0,0
+2,carry,earlier,0,0,0

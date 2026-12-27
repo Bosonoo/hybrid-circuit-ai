@@ -1,0 +1,10 @@
+seed,arm,original,varied,panels,positive,neutral,kept
+1,sorted,60,118,0,1,1,1
+1,order,265,344,2,1,1,1
+1,gru,367,331,2,0,1,1
+2,sorted,30,78,0,1,1,1
+2,order,246,343,1,1,1,1
+2,gru,205,215,0,1,1,1
+3,sorted,56,120,1,1,1,1
+3,order,226,291,0,1,1,1
+3,gru,286,306,1,1,1,1

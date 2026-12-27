@@ -13,3 +13,39 @@ On replayed WORDBRIDGE histories [CORKBOARD](CORKBOARD.md) changed one part of t
 * Primary change for Separate versus Shared is ≥6 extra full new groups, with at least 24/48 for Separate, no more unwanted responses on the new exam or WATCHWORD, and ≤8 losses in **total** earlier QUILT groups. Require it on all three electrical starts. For adoption also require the previous QUILT gate, ≥36/48 WATCHWORD pairs, ≥72/96 new-wording WORDBRIDGE groups, no unwanted replies on any cancellation and no state changes on withdrawals. Keep all opening errors, wrong and missed operations, failures on absent information and newly spoiled groups. Report matched GRU comparisons separately.
 * An internal score is not a spoken result. Test the prespecified Separate authors in the existing REED simulator and longer conversation only if at least two electrical starts meet the original QUILT admission minima, and **each** has ≤24 earlier withdrawal replies of 480, ≥48 plain WATCHWORD successes of 96 and ≥12 new groups. No rescue by substituting Shared. Earlier acceptance gates still stand. Do not promote an unsafe author. Use three starts even if one is weak.
 * I expect the additional paired language practice to improve both arms. I expect Separate to find more old commands embedded in a new question. I am less confident it will resolve a refusal expressed using the same words as permission. A tie favours the simpler shared reading rule and neither result measures unrestricted conversation.
+
+## Outcome • all three starts and both readers
+
+All twelve 1,024-step fits verified, including 100→110 restart and two complete test orders. Separate did **not** qualify for the simulator or the longer conversations. My prediction that it would find more requests was partly right about individual choices but wrong about complete sets. Each of 48 groups requires seven decisions for each of two subjects. A failure anywhere costs the whole group.
+
+| Counts | Electrical 1 / 2 / 3 | GRU 1 / 2 / 3 |
+|---|---|---|
+| Groups before new practice | 1 / 0 / 0 | 1 / 2 / 0 |
+| Shared | 6 / 6 / 6 | 4 / 10 / 9 |
+| Separate | 6 / 5 / 5 | 3 / 13 / 9 |
+| Separate single requests, of 480 | 298 / 321 / 299 | 290 / 343 / 359 |
+| Wrongly active on 192 withdrawals | 16 / 39 / 14 | 44 / 26 / 7 |
+| Wrongly active on 480 earlier withdrawals | 0 / 49 / 54 | 16 / 62 / 26 |
+| Earlier QUILT groups, of 360 | 197 / 185 / 232 | 196 / 183 / 209 |
+| Previous WATCHWORD pairs, of 48 | 16 / 9 / 16 | 9 / 14 / 18 |
+| New WORDBRIDGE wording, of 96 | 33 / 9 / 30 | 24 / 16 / 15 |
+
+[Decision](metrics/topsail_decision_001.csv) · [individual commands](metrics/topsail_summary_001.csv) · [earlier checks](metrics/topsail_retention_001.csv) · [changes](metrics/topsail_contrast_001.csv). Returning Separate to the mean on the same weights produced 4 / 2 / 2 electrical groups. This intervention alone would have overstated the case. The equally trained Shared comparison matched or beat Separate.
+
+### Further breakdown after the result
+
+On the first four questions of each account, before contradictory clauses, the electrical Separate fits selected the right target in **564 of 576** holder questions and **566 of 576** place questions. Their correct decisions were **536 vs 292**. On 150 place questions they chose to give the person instead. “Where are they keeping it now?” succeeded 84/96 times. “What's the name of its current location?” succeeded 18/96 times, with 56 person decisions. The preceding topic lines, words and worlds can differ between these groups. There are only six formulations repeated over two subjects, eight accounts and three runs. No causal claim about the word “name” alone. [Per-wording counts](metrics/topsail_roles_001.csv). The independent [STANDDOWN](STANDDOWN.md) course tests a later change of mind.
+
+    python -I -B test_topsail.py
+    python -I -B topsail_cases.py
+    python -I -B topsail_fit.py INPUTS check 1 2 3
+    python -I -B topsail_fit.py INPUTS pre 1 2 3
+    python -I -B topsail_fit.py INPUTS fit 1 2 3
+    python -I -B topsail_measure.py INPUTS exam 1 2 3
+    python -I -B topsail_measure.py INPUTS repeat 1 2 3
+    python -I -B topsail_measure.py INPUTS grade 1 2 3
+    python -I -B topsail_counts.py
+    python -I -B topsail_breaks.py write
+    python -I -B topsail_breaks.py
+
+Use the same CPU and vocabulary environment as the QUILT starts with all math libraries at one thread. All language and keyboard claims require a separate live test. These trials end at the internal answer.

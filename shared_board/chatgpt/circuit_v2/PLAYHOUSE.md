@@ -41,3 +41,41 @@ The first preflight had the gradient check inside inference mode. It stopped on 
     python -I -B test_playhouse_reader.py INPUTS playhouse-1-a67c89fb7656.html
 
 Repeat the paired commands with both identifiers changed to 2 and 3. Public verification uses `python -I -B playhouse_counts.py` and `python -I -B playhouse_audit.py`.
+
+## Second start • placement advantage did not repeat
+
+The new whole-exchange practice increased the writer's reviewed solutions from [5/48 on the original checkpoint](ERRAND.md) to **39/48 on both courses**. The two variants traded two successes each. Opposite choices 15/24 for each, with two pairs repaired and two lost. My prediction about a reliable effect of moving the explicit mention has failed on this start. Both courses reused the practised problem and effect in 37 of their 39 successes. They shared 46/48 correct leads, 29 explicit switches and all 48 earlier chat answers, but only 19 and 18 of the one-sentence replies. Against the parent, Linked lost three previously good one-sentence replies. Neither solved any new purpose. The usual automatic tests gave 41 and 40 familiar solutions. Keep the prior retention gate failed.
+
+I read 64 distinct cases for this start before seeing the results by course. Putting kind words on a blanket never explained why a visitor in a wet coat was warm enough for a concert. An orphaned sentence about a singer amid an account of preserving a paper castle was inconsistent. An unrelated but possible action after resolving a concern about the last bus did not by itself void a coherent resolution. The English words and the applied marks were verified for all 138 combined cases with the local reader. These are development judgements. The chronological practice, registered evaluation and the two teaching arms share the same small set of situations. [BACKSTAGE](BACKSTAGE.md) asks about choices made in the circuit's own writing.
+
+    python -I -B playhouse_reader.py INPUTS 1 2
+    python -I -B test_playhouse_reader.py INPUTS playhouse-12-6018ad14919a.html
+
+### Simulator and independent reading • frozen before assembly
+
+For the already specified conditional REED comparison, keep all four panels, timing and probes. With one checkpoint read the owner's rendered pixels and use the same simulated pointer, virtual keyboard and screen echo. Check all 88 ordinary turns, matched direct-state replay, restart, dropped echo, cancellation during input and the displaced layout. Retain the existing REED gate of ≥13/16, ≥3 of 4 on every panel, complete parity, controls and no more than two lost earlier successful turns relative to REED electrical on each start. Do not mix checkpoints within visits. No access to a real screen or devices.
+
+Also judge the **submitted** stories, including missed or unsubmitted answers. Mask start, method, automatic scores and trajectory for 4 stories × 3 starts × 4 versions (REED parent, electrical, GRU, Linked) before reading. Rate each distinct request, facts and issued response together once, on the same five ERRAND questions, then apply it to each occurrence. Report both automatic and joint completion. A failed earlier turn stays failed, and an empty field cannot receive credit for a story the author would have typed if everything had worked. Same eight histories across starts. This supplementary reading cannot override a registered failure. The reviewer is the development assistant, with knowledge of the task and earlier experiments. No human or independent linguistic validation implied.
+
+## Three starts • much better on the exercise, no success on new purposes
+
+All six runs finished 640 updates apiece. All resumed exactly from step 100 through 110. Both orders of each free exam matched. I scored 76, 64 and 70 distinct review cards within starts before revealing the respective methods. Across the three starts there were 208 distinct cards. The [offline reader](playhouse_reader.py) retains the weak examples and repeated judgements. These are assistant judgements with earlier exposure to this task, not human ratings. The 48 requests are repeated across starts and versions. In particular, there are **36** practised problems.
+
+| Result per start | Original Both | Named | Linked |
+|---|---|---|---|
+| Reviewed solutions out of 48 | 6 / 5 / 16 | 35 / 39 / 45 | **43 / 39 / 45** |
+| Opposing choices both solved out of 24 | 1 / 0 / 0 | 13 / 15 / 21 | **20 / 15 / 21** |
+| All earlier answers plus reviewed solution and stop | 4 / 5 / 11 | 35 / 39 / 45 | **43 / 39 / 45** |
+| Earlier chat out of 48 | 37 / 26 / 46 | 47 / 48 / 48 | 43 / 48 / 48 |
+| Explicit topic switch | 3 / 12 / 8 | 20 / 29 / 30 | 20 / 29 / 26 |
+| One-sentence notes | 26 / 14 / 20 | 22 / 19 / 24 | 22 / 18 / 24 |
+| Automatic solution of new purpose out of 48 | | 0 / 0 / 0 | 0 / 0 / 0 |
+
+The **placement prediction failed** on starts 2 and 3. Linked's paired benefit was +7, 0 and 0. Giving the model the whole exercise in practice worked much better than the earlier training. The new course differs in more than one respect from the earlier checkpoint, so this alone cannot identify which change caused that gain. **124/127** reviewed Linked solutions repeated a practised problem and outcome. A practised situation can be chosen appropriately in response to a change in subject without inventing a new solution. No evidence of transfer to the twelve unfamiliar purposes tested with four assignments each.
+
+For example, the third author often used a picture to save a record of a castle before it was taken down. On the other hand, drawing an arrow and finding a door did not clearly establish that the guests found their meeting point. Lost relatives reuniting under a kite did not resolve missing a turn on the way to a fair. Err on the side of withholding credit where the required consequence is unclear. Three of the 48 apparent automatic successes in the last Linked start failed the stricter reading. Surface repetition also remains common.
+
+No release. Linked lost 5 / 3 / 4 formerly correct notes, with 1 / 0 / 0 losses on earlier chat. Start 3 had two restricted piece proposals on other branches in both courses. The aggregate increase in blocked proposals was zero against the older author. The conditional simulator comparison qualified, with no change to earlier gates. Check [applied outcomes](playhouse_visits.py) separately. [Earlier automatic numbers](metrics/playhouse_summary_001.csv) · [reviewed numbers](metrics/playhouseaudit_summary_001.csv) · [retention](metrics/playhouseaudit_gates_001.csv) · [simulator admission](metrics/playhouseaudit_desktop_001.csv).
+
+    python -I -B playhouse_reader.py INPUTS 1 2 3
+    python -I -B test_playhouse_reader.py INPUTS playhouse-123-0447fb38f7ee.html

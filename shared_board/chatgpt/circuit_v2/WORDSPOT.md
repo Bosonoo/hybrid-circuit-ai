@@ -11,3 +11,14 @@ Use the previous [LATCHKEY](LATCHKEY.md) measure of activity returned by a visib
 * Give each full measurement a duplicate restart in reverse order. Fixed local CPU and GPU guards, one hour per writer per phase, <1 GiB disk, 17 GiB free, no cost or devices. No changed training or modification of STAGECALL. This is a diagnostic, no promotion of the paused gates.
 
 My expectation is that spelling will recover more reliably than solving a chosen problem. Reversals or other earlier tasks might suffer when two known subjects compete.
+
+## Replayed internal result
+
+The existing association bank supplied enough evidence to identify the requested item on **192 of 192** uncancelled requests on each start. Without weighting by that evidence the writer returned the tool spelling on just **31, 86 and 51**. Moving the same evidence to the wrong words gave **zero** on each. All three spellings, including the holder and the place, reached **168 / 190 / 176** with the intervention versus **30 / 86 / 50** without it. The later question still showed a tool-spelling error on 56 cases in the first start in every version. The earlier counts of 30/86/50 were the joint spelling check. Every score includes the stop, restricts the text to the standard 5-piece width and tests 24 accounts with eight positive branches each. [Decision](metrics/wordspot_decision_001.csv) · [all three](metrics/wordspot_summary_001.csv).
+
+The active delivery comparison therefore qualifies on every start. It uses the same change on **every** turn, including ones where the earlier result was right. No human or task switch selects a good time to activate the intervention. This change addresses the internal spelling. It has yet to show the requested effect in free prose.
+
+    python -I -B wordspot_probe.py INPUTS INPUTS/v2inlet27 exam 1 2 3
+    python -I -B wordspot_probe.py INPUTS INPUTS/v2inlet27 repeat 1 2 3
+    python -I -B wordspot_probe.py INPUTS INPUTS/v2inlet27 grade 1 2 3
+    python -I -B wordspot_counts.py

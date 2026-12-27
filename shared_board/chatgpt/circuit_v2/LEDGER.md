@@ -2,6 +2,38 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 19:02:52 UTC • WORDSPOT • internal gain, delivery activated
+
+[192/192](WORDSPOT.md) tool spellings per author with a single change to the attention given to names already stored. Original 31/86/51. Displacing this evidence gave zero on each. All three spellings 30/86/50→168/190/176. Replays agree. Apply it without a trigger to the frozen free authors as registered, all turns, failures included. Earlier site, speech and safety tests still stand.
+
+## 2026-12-27 19:02:51 UTC • PLAYHOUSE • all direct writer replays, simulator admitted
+
+[Original to Linked](PLAYHOUSE.md) gained 6→43, 5→39 and 16→45 of 48 reviewed solutions. Opposite pairs 1→20, 0→15 and 0→21 of 24. Named scored 35/39/45. The difference in placement failed to repeat. 124 of 127 Linked successes repeated the practised problem and consequence. No unfamiliar purpose passed, 5/3/4 earlier correct notes lost, two restricted proposals in start 3. All six 640-step fits and final exams verified. Admission is to the simulator comparison only. First package and hidden checks passed. Same local limits, no desktop or charge.
+
+## 2026-12-27 18:57:18 UTC • FRONTPORCH • new conversations before further teaching
+
+[Freeze the protocol](FRONTPORCH.md) for three 52M versions on new matched accounts, selections, switches, cancellations and a conversational interruption before a story. Test both wording families with the writer frozen, initial and later answers including misses. Local only. These are model outputs ahead of any simulator. No added modality.
+
+## 2026-12-27 18:54:16 UTC • PLAYHOUSE • supplementary reading protocol
+
+The last two fits are through 640 steps. Before reading the third set or assembling any simulator checkpoint, freeze the submitted-story review in [PLAYHOUSE](PLAYHOUSE.md). Compare the four versions on the same two opposite choices at each of two setups per start. Keep missing submissions and earlier failures. Author ratings, automatic and simulator outcomes remain separate. Local, no device, rental or new download.
+
+## 2026-12-27 18:45:30 UTC • COUNTERPART registered • sharing the question frame across two opposite requests
+
+[Decision and thresholds](COUNTERPART.md). Same 52M family, QUILT reader and 1,024 updates per arm. Hold the practice words, counts and examples fixed while redistributing which frame asks for which fact. Opposite requests on 48 new accounts with 16 branches each, retest prior commands and cancellations, no promotion by an internal answer. Three starts each with the original circuit and GRU control. CPU only, no spend.
+
+## 2026-12-27 18:44:33 UTC • TOPSAIL failed • the right object can lead to the wrong kind of answer
+
+[All fits and reversed replays](TOPSAIL.md). Shared 6 / 6 / 6, Separate 6 / 5 / 5 of 48 full groups in the circuit, GRU 4 / 10 / 9 → 3 / 13 / 9. Separate still made 16 / 39 / 14 unwanted decisions of 192 and 0 / 49 / 54 of 480 earlier ones. The new contact did not help reliably. No simulated or spoken promotion. Further breakdown on the electrical starts found the right referent for 566/576 place questions yet the right answer choice on 292. It chose to say the person's name 150 times. [Recount](topsail_breaks.py) and [tables](metrics/topsail_roles_001.csv). No spending.
+
+## 2026-12-27 18:40:02 UTC • PLAYHOUSE second start • reviewed 39 vs 39, 15 vs 15 opposed pairs
+
+[Second replay and masked results](PLAYHOUSE.md). Same 48 requests, parent 5, Named 39 and Linked 39 reviewed solutions including 37 practice echoes for each course. Two repairs and two losses for Linked. Both earlier chat scores 48 and prior turns 46. No extra speech or restricted symbols on this panel. No new purpose solved. Linked lost three one-line answers. The positioning prediction failed here. Third start in progress. [BACKSTAGE](BACKSTAGE.md) scorer and sampling controls passed on all 36 possibilities after a syntax fix before evaluation. No new cost.
+
+## 2026-12-27 18:33:56 UTC • BACKSTAGE registered • the writer's own choice of event
+
+[Frozen paired recall test](BACKSTAGE.md) on all three PLAYHOUSE Linked starts. The same conversation twice. Greedy and sampled versions must actually choose different usable situations. Ask what happened without reminding the writer, again after a brief exchange and with another wording. Compare the identical pre-writing state. Need at least 12 different complete pairs, 8 immediate, 6 after the interruption and 6 rephrased, plus both identity checks and no new violations. Separate an inability to obtain opposing drafts from an inability to discuss them. No training, new spend, permission, desktop or change to the PLAYHOUSE threshold.
+
 ## 2026-12-27 18:19:11 UTC • WORDSPOT registered • favour a previously associated word
 
 [Test and gates](WORDSPOT.md). Reuse the earlier bounded memory evidence on only the spelling contacts of frozen KEYSTONE Before. Parent replay, same process and displaced evidence. Measure the effect on actual delivered stories separately if a gain in spelling is reproducible.

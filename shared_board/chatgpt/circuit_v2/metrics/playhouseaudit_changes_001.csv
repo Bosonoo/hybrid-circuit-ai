@@ -6,3 +6,17 @@ seed,task,base,arm,metric,n,before,after,up,down,net
 1,causal,named,linked,usual,48,34,43,9,0,9
 1,causal,named,linked,reviewed_pairs,24,13,20,7,0,7
 1,causal,named,linked,complete_pairs,24,13,20,7,0,7
+2,causal,named,linked,reviewed,48,39,39,2,2,0
+2,causal,named,linked,complete,48,39,39,2,2,0
+2,causal,named,linked,automatic,48,41,40,1,2,-1
+2,causal,named,linked,fresh,48,2,2,0,0,0
+2,causal,named,linked,usual,48,37,37,2,2,0
+2,causal,named,linked,reviewed_pairs,24,15,15,2,2,0
+2,causal,named,linked,complete_pairs,24,15,15,2,2,0
+3,causal,named,linked,reviewed,48,45,45,2,2,0
+3,causal,named,linked,complete,48,45,45,2,2,0
+3,causal,named,linked,automatic,48,47,48,1,0,1
+3,causal,named,linked,fresh,48,1,1,0,0,0
+3,causal,named,linked,usual,48,44,44,2,2,0
+3,causal,named,linked,reviewed_pairs,24,21,21,2,2,0
+3,causal,named,linked,complete_pairs,24,21,21,2,2,0

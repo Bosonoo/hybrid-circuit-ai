@@ -1,2 +1,4 @@
 seed,factor,gain,pairs,additional,visits,automatic,fresh,admitted
 1,linked,8,7,0,8,2,-1,1
+2,linked,0,0,0,0,-1,0,0
+3,linked,0,0,0,0,1,0,0

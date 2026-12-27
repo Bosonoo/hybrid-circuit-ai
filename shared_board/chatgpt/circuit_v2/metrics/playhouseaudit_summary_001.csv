@@ -1,3 +1,7 @@
 seed,arm,n,pairs,old_pairs,visits,need,use,applies,resolves,clear,semantic,reviewed,automatic,usual,both,optimistic,missed,complete,fresh,ambiguous
 1,named,48,13,19,13,44,45,39,39,36,35,35,42,34,35,7,0,35,1,0
 1,linked,48,20,21,20,46,44,44,44,45,43,43,44,43,43,1,0,43,0,0
+2,named,48,15,17,15,48,44,43,43,41,39,39,41,37,39,2,0,39,2,0
+2,linked,48,15,16,15,46,44,42,41,40,39,39,40,37,39,1,0,39,2,0
+3,named,48,21,23,21,48,48,48,46,47,45,45,47,44,45,2,0,45,1,2
+3,linked,48,21,24,21,48,48,46,45,46,45,45,48,44,45,3,0,45,1,1

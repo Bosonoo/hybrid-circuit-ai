@@ -1,0 +1,7 @@
+seed,arm,gain,effect,positive,spoken,plain,complete,limit,passed,author
+1,rc,0,0,1,0,96,6,0,0,0
+1,gru,-1,0,0,16,94,3,0,0,0
+2,rc,-1,0,0,49,93,5,0,0,0
+2,gru,3,0,0,62,94,13,0,0,0
+3,rc,-1,0,1,54,95,5,0,0,0
+3,gru,0,0,0,26,93,9,0,0,0

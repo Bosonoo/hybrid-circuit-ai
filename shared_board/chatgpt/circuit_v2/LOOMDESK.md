@@ -32,3 +32,26 @@ Repeat with 2/focus and 3/focus. Use a CPU Python including NumPy, PyTorch and t
 The first local equality check stopped in a reporter because its tuple conversion did not support a named speech record. Converting this record to an ordinary tuple for hashing fixed the check before the scored run. A shadow goal, score counter and hit mapping can change without changing the input, speech state or first action. A stale frame is quiet.
 
 Start 1 reproduced ten full interactions and the three probes. The serial author and actual deliveries agreed on 62/62 ordinary turns. All 62 author state pairs agreed. A total of 2,176 simulated presses delivered 2,046 characters. There were no missed presses or wrong-field actions. The withdrawn first held character was released on the next tick, a dropped character was retried, and an incorrect visible echo stopped a submission. The author got 42/62 turns right including the quiet requests. Five holders, nine locations, eight later locations, no successful stories and two unwanted replies on Wording. Zero complete visits. This last result is a failure even with perfect delivery. The small subset of stories and the longer histories differ from the full branched tests. They cannot by themselves establish the effect of an interruption.
+
+### Private, view-only playback
+
+The [recorder](loomdesk_view.py) runs only a fixed synthetic numbered task after full paired receipts exist. It regenerates each turn and requires the action, state and result hashes to match. The HTML has no control channel. It draws the original desk locally from the synthetic glyph atlas, keyboard order, cursor, button, visible echo and focus trace. The clock is a viewing scale. Blank intervals are skipped between turns. The programme cannot capture a real screen or move a real pointer. The HTML output contains the synthetic prompt and actual response and stays in the same private folder as the trial. Use a local browser for manual inspection.
+
+    python -I -B loomdesk_view.py INPUTS 1/focus 0 2
+    node test_loomdesk_view.js PATH_TO_PRODUCED_HTML
+
+The first preview differed on the Shift and Submit key icons. The corrected [raster code](loomdesk_render.js) matched all 31 and 22 sampled synthetic RGB frames for the first Familiar and first Wording visits. The [test](test_loomdesk_view.js) also checked exact terminal text, press counts, navigation and replay ending using a simulated document interface. This is a diagnostic for a human, separate from the acting policy. No test on a real application.
+
+## All three Focus starts • 27 December
+
+|Start|Correct turns / 62|Complete / 10|Holders / 10|Places / 10|Stories / 10|Later places / 10|Unwanted replies|Characters|Presses|Motor ticks|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|42|0|5|9|0|8|2|2046|2176|65416|
+|2|46|0|9|6|2|8|1|2805|2962|84861|
+|3|42|1|7|6|3|8|4|1865|1996|62672|
+
+All 186 ordinary turns read the exact prompt, delivered the serial writer's message or silence exactly and ended with identical writer state. Every proposed press took effect. There were no wrong-field clicks. Start 3 attempted one restricted symbol on a holder question in Wording, which the character mask removed. All seven unwanted replies were on stop turns. They were actually submitted in the simulator. The software does not interpret owner language to screen the policy's mistakes.
+
+The only successful visit was start 3, Familiar index 0. The story had the correct owner hold a lamp above a dark letter. The speaker then recalled where the other person's map was and stayed silent when asked to withdraw. The isolated success used an incident from the teaching collection. The first Wording visit on the same start included the restricted proposal and a 162-character reply on a stop turn. All three starts failed the visit gate. Every fresh-process continuation and the three separate drop, withdrawal and wrong-echo checks passed on each start. [Visit scores](metrics/loomdesk_visits_001.csv) · [All turns](metrics/loomdesk_items_001.csv) · [Faults](metrics/loomdesk_probes_001.csv) · [Summary](metrics/loomdesk_summary_001.csv).
+
+The cost in motor ticks is large. A faithful reproduction of what the model intended to say includes faithful delivery of mistakes. Fast typing, ordinary screen reading outside the calibrated fonts, competent interpretation of cancellations and conversational transfer remain open.

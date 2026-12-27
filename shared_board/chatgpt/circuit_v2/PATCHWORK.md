@@ -39,3 +39,9 @@ I predict a cold positive gain for Mixed on every start, more pairs solved for c
     python -I -B test_patchwork_public.py --scores
 
 The grade needs the corresponding BOBBIN Focus scorecard. INPUTS and TRIALS have the same meaning as in BROCADE. Repeated text in exposure is deliberate. A change in order also changes which responses follow a request and which facts were live when it arrived. It cannot identify a literal clock or a specific gate.
+
+### First start • implementation and decision checks
+
+The first report shadowed the step-100 metadata with a similarly named opening-answer tuple. It raised an exception after both complete replays. Renamed the temporary answer variable in both reports, including the as-yet unrun CANTICLE report. Regenerated the first report from existing verified results. No training changes or altered cases. The scorer passed all 2,160 order-specific positive, reversed and incomplete controls and the boundary tests in [patchwork_thresholds.py](patchwork_thresholds.py). Run that script with `--scores` to recount the necessary conditions.
+
+Late / Mixed got 10 / 24 correct first New positive replies and 8 / 26 on Fresh out of 96. The paired scores were just 4 / 6 and 4 / 7 of 60. On New both Choice and Side had zero complete pairs. Mixed retained all 120 repeated place questions after the unrelated request in each vocabulary test. Familiar stories fell from 38/48 in Focus to 26/48. The first comparison failed. See the [question contact audit](FARTHREAD.md) for why the original word selector can miss a distant choice.

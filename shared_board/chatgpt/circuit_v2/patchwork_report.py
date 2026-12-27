@@ -58,9 +58,9 @@ def collect(home,i,arm,ref,public):
             for j,(task,_,target)in enumerate(deck):
                 batch=proof["prompts"][name][str(j-j%12)]
                 def reply(key):return answer(batch[key],j%12,lex,g.SHORTER)
-                pre=reply(position+"_start")if position!="cold"else None
+                opening_response=reply(position+"_start")if position!="cold"else None
                 direct,later=(reply("direct"),reply("later"))if position=="account"else(None,None)
-                public["answers"].append(g.item(i,arm,name,j,position,task,target,reply(position),pre,direct,later))
+                public["answers"].append(g.item(i,arm,name,j,position,task,target,reply(position),opening_response,direct,later))
     for v in fit["tape"]:
         public["curve"].append(dict(seed=i,arm=arm,
             **{k:v[k]for k in ("j","ticks","live","pieces","marked","cost","grad","prompt","precise","source")},

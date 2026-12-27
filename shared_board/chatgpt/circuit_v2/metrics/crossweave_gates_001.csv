@@ -1,0 +1,13 @@
+seed,arm,panel,complete,allowed,stable,passed
+1,coupled,assignment,0,0,1,0
+1,coupled,rare,0,0,1,0
+1,detached,assignment,0,0,1,0
+1,detached,rare,0,0,1,0
+2,coupled,assignment,0,0,1,0
+2,coupled,rare,0,0,1,0
+2,detached,assignment,0,0,1,0
+2,detached,rare,0,1,1,0
+3,coupled,assignment,0,0,1,0
+3,coupled,rare,0,1,1,0
+3,detached,assignment,0,0,1,0
+3,detached,rare,0,1,1,0

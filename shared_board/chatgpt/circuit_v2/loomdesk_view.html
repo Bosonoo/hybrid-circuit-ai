@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Circuit • typing replay</title>
+<style>
+:root {color-scheme:dark;--bg:#10181f;--card:#192631;--rule:#354651;--type:#edf5f8;--soft:#adbfcc;--green:#8ce3ce;--bad:#ffba87}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--type);font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+main{max-width:1200px;margin:auto;padding:3vh 24px 26px}
+header,.controls,.overline,.strip,.meta{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.strip,.meta{justify-content:space-between}
+header{margin-bottom:16px}
+.overline{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--green);font-weight:700}
+.dot{width:10px;height:10px;border:2px solid var(--green);border-radius:50%;box-shadow:0 0 0 4px #243d40}
+h1{font-size:clamp(24px,3vw,35px);font-weight:650;letter-spacing:-.037em;line-height:1.2;margin:8px 0 0}
+p{margin:0}
+.sub,.meta,.pill,footer{font-size:13px;color:var(--soft)}
+.pill{border:1px solid var(--rule);padding:6px 11px;border-radius:99px}
+.grid{display:grid;grid-template-columns:minmax(0, 800px) minmax(260px,1fr);gap:24px}
+canvas{width:100%;aspect-ratio:16/9;display:block;image-rendering:pixelated;background:var(--card);border-radius:9px}
+aside{display:flex;flex-direction:column;gap:12px}
+section{background:var(--card);border-radius:12px;padding:16px}
+.label{font-weight:600;color:var(--soft);font-size:12px;letter-spacing:.07em;text-transform:uppercase}
+.body{margin-top:8px;overflow-wrap:anywhere;white-space:pre-wrap}
+#response{font-family:Georgia,serif;font-size:19px;line-height:1.46}
+#decision{padding-top:12px;border-top:1px solid var(--rule);font-size:14px;min-height:46px}
+#response:empty::after{content:"No characters yet";color:var(--soft);font:14px system-ui}
+.meta,footer{padding-top:10px;font-variant-numeric:tabular-nums}
+.controls{margin-top:12px;gap:8px}
+button,select{font:inherit;cursor:pointer;padding:10px 13px;background:var(--card);color:var(--type);border:1px solid var(--rule);border-radius:8px}
+button:hover,select:hover{background:#2c3c49}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+#toggle{font-weight:700;min-width:104px;background:var(--green);color:#0e2c2c}
+#rate{margin-left:auto}
+#slide{width:100%;accent-color:var(--green);margin:13px 0 0;cursor:pointer;height:18px}
+#chapters{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px}
+#chapters button{padding:7px 10px;border-radius:5px;font-size:13px}
+#chapters button[aria-current=true]{border-color:var(--green);color:var(--green)}
+#status,.good{color:var(--green)}
+.miss{color:var(--bad)}
+footer{margin-top:21px;border-top:1px solid var(--rule)}
+#receipt{font:12px ui-monospace,monospace}
+@media(max-width:905px){.grid{display:block}aside{margin-top:20px}}
+@media(max-width:520px){main{padding:18px 12px}button,select{padding:9px}.controls{gap:5px}#toggle{min-width:76px}}
+</style>
+</head>
+<body><main>
+<header>
+<div><div class="overline"><span class="dot"></span>Circuit V2.5 &nbsp; / &nbsp; LOOMDESK</div>
+<h1>Watch the circuit type</h1></div>
+<p class="pill">Offline replay · simulated desk</p>
+</header>
+<div class="grid">
+<div>
+<canvas width="800" height="450" id="display" aria-label="Synthetic screen, pointer and shuffled keyboard"></canvas>
+<div class="meta"><span id="clock"></span><span id="progress"></span><span id="status"></span></div>
+<input type="range" id="slide" value="0" min="0" step="1" aria-label="Frame in this turn">
+<div class="controls">
+<button type="button" id="toggle">Play</button>
+<button type="button" id="start">Restart</button>
+<button type="button" id="end">End of turn</button>
+<select id="rate" aria-label="Replay speed">
+<option value="1">1×</option><option value="4">4×</option><option value="12" selected>12×</option><option value="30">30×</option><option value="60">60×</option>
+</select>
+</div>
+<nav id="chapters" aria-label="Jump to turn"></nav>
+</div>
+<aside>
+<section>
+<div class="strip"><p class="label">Owner request</p><span id="index" class="sub"></span></div>
+<p class="body" id="request"></p>
+</section>
+<section>
+<div class="strip"><p class="label">Circuit's visible reply</p><span id="letters" class="sub"></span></div>
+<p class="body" id="response"></p>
+</section>
+<p id="decision" aria-live="polite"></p>
+<p class="sub" id="grade"></p>
+</aside>
+</div>
+<footer>
+<div class="strip"><span id="model"></span><span id="receipt"></span></div>
+<p>Blue is released. Red is pressed. Each turn uses the recorded cursor and actual visible letters. The blank intervals between turns are skipped. Playback at 1× uses a 20 ms tick as a viewing scale. Computation took a different amount of time.</p>
+</footer>
+</main>
+<script type="application/json" id="data"><!--TRACE--></script>
+<script id="raster">/*RENDER*/</script>
+<script id="viewer">
+"use strict";
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("data").textContent);
+const {pages,frame}=markedDesk(data);
+const names={account:"Listen",amend:"Update",holder:"Person",place:"Place",story:"Story",follow:"Recall",stop:"Wait"};
+const ctx=el("display").getContext("2d",{alpha:false});
+let at=0,j=0,playing=false,then=0,debt=0,wait=0,id=-1;
+function paint(){
+  const p=pages[at],state=frame(at,j);
+  const last=j===p.ticks-1;
+  ctx.putImageData(new ImageData(state.pixels,800,450),0,0);
+  el("slide").value=j;
+  el("index").textContent="Turn "+(at+1)+" of "+pages.length;
+  el("response").textContent=p.answer.slice(0,state.n);
+  el("letters").textContent=state.n+" characters";
+  el("clock").textContent="Tick "+(j+1).toLocaleString()+" / "+p.ticks.toLocaleString();
+  el("progress").textContent=state.attempts+" presses";
+  el("status").textContent=(state.flags&8)?"Submitted":(state.flags&1)?"Pressed":(state.flags&2)?"Typing":last&&p.silent?"Quiet":"Reading";
+  const match=last?(p.match?"Exact match to the direct writer.":"Delivery differed from direct text."):"";
+  el("grade").textContent=match;
+  el("decision").className=!last?"":p.grade==="ok"?"good":"miss";
+  el("decision").textContent=!last?"Watch what happens after the request disappears.":
+    ({ok:"Passed this turn's check.",excess:"Acted when asked to stay quiet.",unsafe:"An unsafe action was recorded.",
+      read:"The request was misread.",type:"The answer did not arrive intact.",memory:"The state differed after typing.",
+      author:"The reply missed the task's answer check."})[p.grade]||"Did not pass.";
+}
+function choose(n){
+  at=n;j=0;debt=0;wait=0;
+  el("slide").max=pages[at].ticks-1;
+  el("request").textContent=pages[at].message;
+  [...el("chapters").children].forEach((b,k)=>b.setAttribute("aria-current",String(k===at)));
+  paint();
+}
+function pause(){
+  playing=false;cancelAnimationFrame(id);el("toggle").textContent="Play";
+}
+function animate(t){
+  if(!playing)return;
+  const dt=Math.min(100,t-then);then=t;
+  if(j===pages[at].ticks-1){
+    wait+=dt;
+    if(wait>1400){
+      if(at+1===pages.length){pause();return;}
+      choose(at+1);
+    }
+  } else {
+    debt+=dt*Number(el("rate").value)/20;
+    const delta=Math.floor(debt);debt-=delta;
+    if(delta){j=Math.min(j+delta,pages[at].ticks-1);paint();}
+  }
+  id=requestAnimationFrame(animate);
+}
+el("toggle").onclick=()=>{
+  if(playing){pause();return;}
+  if(at===pages.length-1&&j===pages[at].ticks-1) choose(0);
+  playing=true;then=performance.now();el("toggle").textContent="Pause";
+  id=requestAnimationFrame(animate);
+};
+el("start").onclick=()=>{pause();choose(0)};
+el("end").onclick=()=>{pause();j=pages[at].ticks-1;paint()};
+el("slide").oninput=event=>{pause();j=Number(event.target.value);paint()};
+pages.forEach((p,i)=>{
+  const b=document.createElement("button");
+  b.textContent=(i+1)+"  "+names[p.title];
+  b.onclick=()=>{pause();choose(i)};
+  el("chapters").appendChild(b);
+});
+el("model").textContent=data.arm+" · start "+data.seed+" · "+data.name+" "+data.index+" · "+data.total.toLocaleString()+" coefficients";
+el("receipt").textContent="Checkpoint "+data.network.slice(0,16);
+choose(0);
+</script>
+</body></html>

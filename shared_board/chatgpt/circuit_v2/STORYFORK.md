@@ -24,3 +24,19 @@ The 432 requests per start in [the cases](storyfork_cases.py) fit the alphabet l
     python -I -B test_storyfork.py --scores
 
 Repeat with N/mixed after that PATCHWORK checkpoint finishes. The opponent labels are only in the examiner. The familiar trials also test whether the same uncued story and old state are reproduced before accepting the comparison. Per-prompt speech violations in the output table repeat the one initial and one cancellation test nine times for the same prefix. Divide within a panel by three for a count of unsafe prefixes. Cases are never independent replicates of these checks.
+
+## Six frozen comparisons • 27 December
+
+No start solved all three requests from a common prefix even once. The following numerator is a complete taught action and corresponding result in order, with the right actor, location, instrument, required form and termination, and without a competing result. The two sets of three numbers are separate seeds. The denominator per number is 144.
+
+|What the request said|Field|Focus|Focus, any appropriate story about the item|
+|---|---|---|---|
+|Problem quoted|4 / 0 / 0|37 / 2 / 8|102 / 5 / 16|
+|Brief clue|2 / 4 / 3|25 / 15 / 28|90 / 67 / 84|
+|Problem retold|3 / 0 / 1|20 / 8 / 7|73 / 20 / 18|
+
+Each of those 18 panels had **0/48 fully correct three-way choices**. The story typically changed with the request. For example, on the first Focus start none of the 48 Retold sets returned identical text three times. Getting the requested sequence was much harder than writing about the right item. All 2,592 later location answers were correct. All 18 panels had no speech on the opening or withdrawal, and no blocked proposals. Those silences are on branches of a familiar history. [LOOMDESK](LOOMDESK.md) includes other wording, serial state changes and real simulated key delivery. The two screens have different outcomes.
+
+Both predictions held. Each Focus start beat its Field counterpart for the easier item-level test on all three cue forms. The stronger result failed on every comparison. The action vocabulary and examiner are narrow. A different valid solution can be missed. The early lesson had given the writer **no clue which of the three possible incidents to choose**. [CANTICLE](CANTICLE.md) will give it that opportunity and compare correct with shuffled training clues.
+
+[Per-start dialogue counts](metrics/storyfork_summary_001.csv) · [Item counts](metrics/storyfork_items_001.csv) · [All trials](metrics/storyfork_trials_001.csv) · [Fit and repeat receipts](metrics/storyfork_runs_001.csv). The reverse replay and 432 grading controls passed.

@@ -2,6 +2,42 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 08:41:48 UTC • PATCHWORK first matched pair and FARTHREAD first contact result
+
+PATCHWORK first replayed pair failed. Cold pairs New 4→6, Fresh 4→7 of 60, 120/120 later repeated places intact in each. Familiar stories 38→26/48 versus Focus. Report-only variable collision corrected before extracting the tables. FARTHREAD first contact fit had 18 relative reversals on Bridged, 1/24 pairs on top after other words compete, zero for Local. No claim about spoken replies yet. The artificial values of the distant-influence test and earlier fit were separate. No charged work.
+
+## 2026-12-27 08:39:25 UTC • FARTHREAD • register the two position controls before the free exam
+
+First site screen on Bridged. The new cue selected each correct word over its alternative in 18/24 pairs, and over all words in 1/24. Add examiner-only versions excluding every word except the two candidates and then all but the desired one. Check whether the author will deliver it. Predict a smaller free lift than the ordering gain and remaining errors after correct selection on two starts. Frozen histories, scored free reply first, no credits for privileged targets. See [FARTHREAD](FARTHREAD.md).
+
+## 2026-12-27 08:31:37 UTC • FARTHREAD registered • resolve distant choices inside the mixing floor
+
+After seed 1 PATCHWORK, observed that both candidate-centred local windows are unchanged on all 72 Side pairs across starts and vocabulary panels. This fixes their initial relative preference, even though later decisions can differ. Compare the same 8,576 extra coefficients with local and full-message influence on the original choice. Require 18/24 complete site choices and +12 on Bridged for each of three starts. Free replies require 16/24 and +8 over both controls plus earlier safety and coexistence requirements. Expect a site choice gain on at least two starts and an overall miss. [Cases, controls, labels and thresholds](FARTHREAD.md). No new monetary spend.
+
+## 2026-12-27 08:26:52 UTC • LOOMROOM • in-memory simulation available
+
+The new [local simulator window](LOOMROOM.md) sends the visible owner line to LOOMDESK as pixels. Same checkpoint and per-tick code. No physical devices, files used as conversation memory or network. All three six-turn first cases matched the original action and state checks, including the deliberately shown success on the third start. The hidden window checked selecting a case, message submission to the simulator, Stop and reset. Reproductions do not add new success counts.
+
+## 2026-12-27 08:16:03 UTC • FOREGO registered • when does a matched request release an answer?
+
+After seven unwanted submissions, keep the same Focus and Mixed weights. Compare 48 familiar assignments after the account and after a second question, with matched answer/hold requests, including owner versus reported comments and a reversal keeping every word. Require ≥43 pairs and 10 whole groups with no raw or delivered violations per panel, stage and seed. Test writer, spelling and route influence at the first output with eight isolated examiner swaps. Expect over 40 immediate Familiar answers per Focus fit, stronger writer-pair influence on two starts and failure on Source throughout. [Exact design, decision and costs](FOREGO.md). Local only. The PATCHWORK fitting course stays unchanged.
+
+## 2026-12-27 08:10:29 UTC • STORYFORK frozen writers and LOOMDESK Focus • fail
+
+STORYFORK replayed 2,592 unaided responses from the six BOBBIN starts and passed all 432 examiner controls. All 18 panels scored zero of 48 complete triples despite perfect later location answers. Focus Retold exact events were 20 / 8 / 7 versus Field 3 / 0 / 1 of 144. No candidate passed. LOOMDESK Focus closed at 0 / 0 / 1 complete visits of ten and 42 / 46 / 42 appropriate turns of 62. Reading, serial delivery, author state and restart agreed throughout. Seven unwanted sends and one masked symbol. Drop, cancellation of a held press and wrong-echo tests passed on each. See [STORYFORK](STORYFORK.md) and [LOOMDESK](LOOMDESK.md). PATCHWORK timing comparison running locally as registered.
+
+## 2026-12-27 08:01:47 UTC • CROSSWEAVER • carry the new writer through an interruption
+
+Transfer BOBBIN Focus to the unchanged CROSSWEAVE text visits. Same standards, remedies and regressions counted on identical requests. Include Mixed and Linked if their independent paired examinations finish. Predict ≥12 additional interrupted Familiar stories on two starts, fewer than 32 complete on all, weaker held values. [Cases and comparison](CROSSWEAVER.md). Local zero cost.
+
+## 2026-12-27 08:01:02 UTC • CROSSWEAVE finished • 144 familiar fact sets, eight full interrupted visits
+
+Three BROCADE Coupled fits achieved all 48 factual sets per start during a scripted interrupted interaction, including a real or imagined edit. First failures during the story 43 / 44 / 45 times. Complete 3 / 2 / 3. Held values only 21 / 25 / 19 factual sets and 1 / 1 / 0 complete. Detached managed 2 / 2 / 0 familiar sets. Unwanted replies on cancellation. 96 within-visit state restores, 1,152 visits across conditions, no panel passed. All predictions held. Supplied one missing import for the original reporter. [Records and replay](CROSSWEAVE.md).
+
+## 2026-12-27 07:49:04 UTC • CANTICLE registered • compare informative practice with the same clues shuffled
+
+The writer's earlier question did not specify which of three problems to solve. Keep every original answer. Give a truthful clue for 512 of the 640 matched pairs, or the same set shuffled within each object. Matched effective training size and padded budget, unchanged 52M configuration. Three starts. Require the STORYFORK gates and track earlier losses. Predict more complete triples on exact quotations and failures on retellings. [Cases, predictions, thresholds and costs](CANTICLE.md). Only the course and scorer controls have been checked so far. No STORYFORK or PATCHWORK fit results yet.
+
 ## 2026-12-27 07:44:45 UTC • LOOMDESK 1 • delivered 62 of 62, failed all ten visits
 
 The single packed 52,638,413-coefficient checkpoint and restored actor reproduced all 62 synthetic turns relative to its own direct text and recovered the interrupted in-progress story exactly in another process. Matched full voltage state at each turn. All three intervention checks passed. Only 42/62 were appropriate, no successful story, two unwanted replies on Wording. [Receipt and methods](LOOMDESK.md). Further starts in progress. No desktop access.

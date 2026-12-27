@@ -45,3 +45,7 @@ The same circuit answered both the holder and the place question, stayed quiet w
 
     python -I -B studio_records.py INPUTS
     python -I -B studio_records.py
+
+## Starts 2 and 3 • 27 December
+
+All 36 turns from the fixed menu per start repeated in fresh processes. All three Focus starts had zero unwanted replies on 11 required silences in this particular sequence and no missed positive starts, blocked pieces or length cutoffs. Total output words were 233 / 167 / 155. The five stories in Familiar, Values, Wording, Goal, Updates order had 38–47–7–49–42 words on start 1, 51–8–5–48–5 on start 2 and 31–53–3–7–5 on start 3. These are lengths. The speakers made factual and permission mistakes on other questions in [LOOMDESK](LOOMDESK.md). The [interactive keyboard simulator](LOOMROOM.md) and the direct [console](try_mixer.ps1) allow inspection of the same writer with and without optical and hand activity.

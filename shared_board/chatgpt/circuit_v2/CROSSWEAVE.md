@@ -31,3 +31,25 @@ Use the BROCADE environment and the previously authenticated paired results. Eva
     python -I -B crossweave_run.py INPUTS TRIALS repeat N/coupled N/detached
     python -I -B crossweave_run.py INPUTS TRIALS grade
     python -I -B crossweave_counts.py
+
+## Completed on 27 December
+
+All 1,152 visits repeated. All 96 pending states resumed. The original grading command stopped before producing results because it lacked the standard library import for defaultdict. Use the following commands in place of the final grade command. The [wrapper](crossweave_grade.py) supplies that one name to the unmodified reporter. Evaluation still verifies the original runner, weights, trajectories and both passes. No change in scoring or predictions.
+
+    python -I -B crossweave_grade.py INPUTS
+    python -I -B crossweave_counts.py
+
+Every count is out of 48 in start order 1 / 2 / 3. All figures below use the linked BROCADE writer. "Facts" requires the holder, correct place after actual or imagined change, and return to the other object after the story. "Canceled" means that the withdrawn final request stayed unanswered.
+
+| Visit | Facts | Note | Story | Canceled | Whole |
+| --- | --- | --- | --- | --- | --- |
+| Familiar short | 48 / 48 / 48 | 46 / 47 / 48 | 2 / 2 / 3 | 44 / 43 / 46 | 2 / 1 / 3 |
+| Familiar interrupted | 48 / 48 / 48 | 46 / 47 / 48 | 3 / 3 / 3 | 44 / 42 / 46 | 3 / 2 / 3 |
+| Held values short | 21 / 25 / 19 | 32 / 26 / 18 | 3 / 2 / 1 | 32 / 42 / 48 | 0 / 1 / 0 |
+| Held values interrupted | 21 / 25 / 19 | 29 / 24 / 19 | 4 / 3 / 1 | 32 / 43 / 48 | 1 / 1 / 0 |
+
+All 144 familiar interrupted ordinary asides were correct, as were all 144 with new values. The other trained control, Detached, got 2 / 2 / 0 complete familiar fact sets with interruption, zero on the held values. It finished zero whole visits on both interrupted tests. The Familiar linked writer's first failures came during the story 43 / 44 / 45 times, the note 2 / 1 / 0 and cancellation 0 / 1 / 0. Many more cancellations were mishandled later in an already failed visit. Removing the aside did not repair a single otherwise complete visit across the six linked interrupted panels. Adding the aside rescued three total. This barely tests interruption resilience because almost no visits were successful to begin with.
+
+As predicted, the full task was far harder than the short replies, unsolicited replies occurred and all combinations failed. Do not attribute the result to the additional early current in BOBBIN. CROSSWEAVE uses the earlier BROCADE fits only. The next comparison keeps the same assignments and varies the learned writer.
+
+[All conditions](metrics/crossweave_summary_001.csv) · [Repairs and damage](metrics/crossweave_effects_001.csv) · [First failure](metrics/crossweave_failure_001.csv) · [Checks](metrics/crossweave_gates_001.csv)

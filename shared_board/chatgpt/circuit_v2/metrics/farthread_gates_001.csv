@@ -1,0 +1,15 @@
+seed,panel,kind,measure,n,parent,local,wide,gains,losses,met
+1,new,choose,score,12,0,0,2,2,0,0
+1,new,choose,address,12,0,0,2,2,0,0
+1,new,side,score,12,0,0,6,6,0,1
+1,new,side,address,12,1,0,6,6,0,1
+1,new,able,score,12,0,2,3,1,0,-1
+1,new,able,address,12,0,2,3,1,0,-1
+1,fresh,choose,score,12,0,0,1,1,0,0
+1,fresh,choose,address,12,0,0,1,1,0,0
+1,fresh,side,score,12,0,0,5,5,0,0
+1,fresh,side,address,12,0,0,5,5,0,0
+1,fresh,able,score,12,0,1,1,0,0,-1
+1,fresh,able,address,12,1,1,1,0,0,-1
+1,bridged,choose,score,24,0,0,1,1,0,0
+1,bridged,choose,address,24,0,0,1,1,0,0

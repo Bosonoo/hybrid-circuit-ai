@@ -39,3 +39,9 @@ The local cue path adds 8,576 coefficients. Each alternative has 52,613,947 coef
     python -I -B farthread_speech.py
 
 Use the corresponding PATCHWORK Mixed console packages as the CPU parents. The GPU reads the matching verified originals. Use N = 1, 2, 3 and the same INPUTS and TRIALS convention as PATCHWORK. The current directory is the study folder. All fresh-process comparisons are by full records. No private model or authored reply is stored here.
+
+### Three-start selection result
+
+All six 1,280-update fits repeated steps 101–110. [The position audit](metrics/farthread_preference_001.csv) contains the baseline, Local and Long for 96 pairs per fit. Examining just the two competing words in Bridged, Long ordered the relevant one higher on both instructions in 18 / 1 / 17 of 24 pairs. Competing with every other site reduced that to 1 / 0 / 8 both at the scalar score and at address selection. Local and the unaltered parent were 0 / 0 / 0 under either criterion on that panel. I was wrong to expect at least two gains of 12 in the full comparison. A gain restricted to the two candidate words does not qualify.
+
+Long selected the right two New choices in 2 / 0 / 0 of 12 Choose and 6 / 1 / 3 Side pairs. Fresh gave 1 / 0 / 0 Choose and 5 / 1 / 4 Side. The hidden ordering effect survived on two starts but was too weak to pass the screen. [FARTHREADR](FARTHREADR.md) fixes one change in the lesson, preserving the original checkpoint and both earlier arms. This result is for selection, before the ordinary speech and site-restriction diagnostics.

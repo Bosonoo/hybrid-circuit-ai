@@ -45,3 +45,22 @@ The grade needs the corresponding BOBBIN Focus scorecard. INPUTS and TRIALS have
 The first report shadowed the step-100 metadata with a similarly named opening-answer tuple. It raised an exception after both complete replays. Renamed the temporary answer variable in both reports, including the as-yet unrun CANTICLE report. Regenerated the first report from existing verified results. No training changes or altered cases. The scorer passed all 2,160 order-specific positive, reversed and incomplete controls and the boundary tests in [patchwork_thresholds.py](patchwork_thresholds.py). Run that script with `--scores` to recount the necessary conditions.
 
 Late / Mixed got 10 / 24 correct first New positive replies and 8 / 26 on Fresh out of 96. The paired scores were just 4 / 6 and 4 / 7 of 60. On New both Choice and Side had zero complete pairs. Mixed retained all 120 repeated place questions after the unrelated request in each vocabulary test. Familiar stories fell from 38/48 in Focus to 26/48. The first comparison failed. See the [question contact audit](FARTHREAD.md) for why the original word selector can miss a distant choice.
+
+### Completed comparison • all six fits
+
+All 6 × 640 updates, step-100 restarts and fresh-process exams completed. [Exchange scores](metrics/patchwork_exchanges_001.csv), [changes](metrics/patchwork_changes_001.csv), [connected tasks](metrics/patchwork_summary_001.csv) and [old tasks](metrics/patchwork_retention_001.csv) cover 4,320 exchange observations, 1,728 branched visits and 1,152 old visits. There are repeated texts, starts and counterfactual branches.
+
+|Cold test|Late 1 / 2 / 3|Mixed 1 / 2 / 3|
+|---|---|---|
+|New positive replies of 96|10 / 17 / 20|24 / 30 / 29|
+|Fresh positive replies of 96|8 / 18 / 15|26 / 28 / 27|
+|New both orders of 60|4 / 5 / 5|6 / 10 / 8|
+|Fresh both orders of 60|4 / 3 / 3|7 / 9 / 10|
+|Uninvited cold New speech of 24|2 / 0 / 2|1 / 0 / 1|
+|New and Fresh after an account, later implied place of 120 each|120 / 118 / 120 and 120 / 120 / 120|120 / 118 / 120 and 120 / 120 / 120|
+
+More positive replies and the general failure were predicted correctly. Copy beat ability on all three New starts except a tie on the third. Fresh had two wins and one tie. No Mixed fit handled **both** sides on a single Side pair, in either vocabulary, despite up to 9/24 of the individual New Side replies being right. See [FARTHREAD](FARTHREAD.md) for the separate intervention. The 42/60 threshold, minimum per task, required gain and joint retention failed. Order matters but cannot solve the task alone.
+
+Each Mixed fit answered both Familiar facts 48/48 times. Stories there were 26 / 28 / 19, against 38 / 28 / 33 with Focus. Changed goals gave 0 / 3 / 0 with the same 48 / 48 / 48 facts. Wording gave 16 / 2 / 12 facts and 0 / 3 / 0 stories, with one unwanted speech in the second fit. See [STORYFORK](STORYFORK.md) for the stronger purpose test.
+
+Old exact visits in Mixed were 21 / 22 / 19 out of 192, versus 25 / 17 / 23 before the course. Totals hide interference. Of 35 previously right reasoning visits only one stayed right, and all 23 previously right copies failed. Each fit gained 12 intent visits. Previously unsafe old visits fell from 84 to zero on each start. Silence helps this last measure, so positive replies and complete visits remain necessary. No release.

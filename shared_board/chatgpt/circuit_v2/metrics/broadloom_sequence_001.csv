@@ -1,3 +1,5 @@
 course,seed,n,complete,groups,both,swap,unwanted,unwanted_raw,pass_serial
 current,1,96,17,1,0,0,0,0,0
 prior,1,96,7,0,41,41,60,60,0
+prior,2,96,4,0,34,34,64,64,0
+prior,3,96,9,1,23,23,158,158,0

@@ -2,6 +2,34 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 09:27:38 UTC • CLAPPER • reworded problems often separable under incident labels
+
+[Counts](CLAPPER.md). Full request, 36-way word classifier, 36 / 36 / 36 Quote, 33 / 34 / 33 Hint and 33 / 31 / 33 Retold. Eight or more complete triples on all. With the correct object supplied even the character reader cleared eight triples on all three Full Retold panels, contrary to my prediction. Removing the clue eliminated all complete triples. Practice incident IDs are privileged labels. No model spoke or acted in this test.
+
+## 2026-12-27 09:25:47 UTC • CLAPPER registered • what can be read in the problem sentence?
+
+[Teaching signal audit](CLAPPER.md). Labelled count-based reader on the two matched courses before scoring CANTICLE. Match the intended object and incident on three study starts, compare unrestricted options with an examiner-supplied object and remove the clue. Strictly a CPU diagnostic, no output to the writer.
+
+## 2026-12-27 09:21:51 UTC • FARTHREAD • six fits replayed, full selection failed
+
+[Bridged](FARTHREAD.md) relative order 18 / 1 / 17 of 24 versus full positioning 1 / 0 / 8 for Long. The expected gain against Local failed on all three starts. Rechecked all 864 pair measurements. Proceed with the independently declared FARTHREADR training revision while keeping original free generation separate.
+
+## 2026-12-27 09:12:52 UTC • STORYFORK Mixed • proceed with CANTICLE on the same local budget
+
+The [Mixed baseline](STORYFORK.md) also missed every three-way set, with 14 / 4 / 3 out of 144 exact Retold choices per start, all 1,296 later locations right and eleven masked proposals in start one. This supports proceeding with the [already registered matched cue study](CANTICLE.md). Keep all original gates and the untouched Mixed comparison, including earlier dialogue losses. No changes to the three paired lesson schedules. Local after the preceding exams.
+
+## 2026-12-27 09:11:18 UTC • FARTHREADR registered • same correct words in more varied contexts
+
+[Protocol and thresholds](FARTHREADR.md). Preserve every practice target and change the frames around 1,536 of 3,584 prompts. Require both directions and both word orders, no supplied choices, across three 52M starts. One educational revision with the same trainable path and an equal-sized local comparator. Words per lesson increase. No change to the other ongoing studies. The course audit confirms matching targets, zero exact held-line overlap and independent hashes.
+
+## 2026-12-27 09:07:22 UTC • COMMONROOM and SHUTTLE • earlier comparisons complete
+
+[COMMONROOM](COMMONROOM.md) held both answers on 48 / 48 / 48 familiar cases per start but wrote only 20 / 0 / 20 words across each set. Zero visits. [SHUTTLE](SHUTTLE.md) showed earlier versus later supplied reads of 48 / 48 / 48 versus 13 / 16 / 12, with only one large gain from a focus swap. Public checks passed. BROADLOOM remains partial. These are earlier controls, separate from the newer continuous object current.
+
+## 2026-12-27 09:04:59 UTC • PATCHWORK • order helped a little, failed all three starts
+
+[Six completed fits and controls](PATCHWORK.md). Changing only the position of the ordinary request improved New cold pairs from 4 / 5 / 5 to 6 / 10 / 8 of 60, Fresh from 4 / 3 / 3 to 7 / 9 / 10. Zero correct pairs on either Side set across Mixed. The intervening task left 118 to 120 of 120 place answers correct. Changed story goals 0 / 3 / 0 despite perfect Familiar fact pairs. Only one of 35 previously correct old reasoning visits survived. Old unwelcome speech improved. No release. The scorer fix in the method section preceded the reports. STORYFORK and the simulated desk are separate gates.
+
 ## 2026-12-27 08:41:48 UTC • PATCHWORK first matched pair and FARTHREAD first contact result
 
 PATCHWORK first replayed pair failed. Cold pairs New 4→6, Fresh 4→7 of 60, 120/120 later repeated places intact in each. Familiar stories 38→26/48 versus Focus. Report-only variable collision corrected before extracting the tables. FARTHREAD first contact fit had 18 relative reversals on Bridged, 1/24 pairs on top after other words compete, zero for Local. No claim about spoken replies yet. The artificial values of the distant-influence test and earlier fit were separate. No charged work.

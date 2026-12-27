@@ -40,3 +40,7 @@ Each of those 18 panels had **0/48 fully correct three-way choices**. The story 
 Both predictions held. Each Focus start beat its Field counterpart for the easier item-level test on all three cue forms. The stronger result failed on every comparison. The action vocabulary and examiner are narrow. A different valid solution can be missed. The early lesson had given the writer **no clue which of the three possible incidents to choose**. [CANTICLE](CANTICLE.md) will give it that opportunity and compare correct with shuffled training clues.
 
 [Per-start dialogue counts](metrics/storyfork_summary_001.csv) · [Item counts](metrics/storyfork_items_001.csv) · [All trials](metrics/storyfork_trials_001.csv) · [Fit and repeat receipts](metrics/storyfork_runs_001.csv). The reverse replay and 432 grading controls passed.
+
+### Mixed • three more writers and 1,296 more stories
+
+Mixed completed no three-way set on any panel. Quotation gave 13 / 11 / 8 exact choices, Hint 12 / 14 / 16 and Retold 14 / 4 / 3, each out of 144 per start. Retold satisfied the whole-event screen 2 / 4 / 2 times. All 1,296 follow-up locations were right. Eleven masked proposals occurred in the first start (6 Hint and 5 Retold) despite silent starts and withdrawals. This is a failure even on the limited script-based task. The 432 grader controls and the second exam passed. Across 3,888 stories no panel passed. This completes the comparison with Mixed in advance of the educational test.

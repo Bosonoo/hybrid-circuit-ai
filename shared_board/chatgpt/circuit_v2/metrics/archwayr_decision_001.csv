@@ -1,0 +1,7 @@
+seed,arm,four,gain,over_shuffled,over_fixed,main,blind,quiet,retained,passed,adaptive
+1,gru,24,24,71,0,1,1,0,0,0,0
+1,rc,24,24,71,0,1,1,0,0,0,0
+2,gru,24,24,70,-1,1,1,0,0,0,0
+2,rc,24,24,71,0,1,1,0,0,0,0
+3,gru,24,24,71,0,1,1,0,1,0,0
+3,rc,24,24,71,0,1,1,0,1,0,0

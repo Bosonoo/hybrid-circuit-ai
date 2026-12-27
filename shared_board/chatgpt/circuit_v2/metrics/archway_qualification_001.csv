@@ -1,0 +1,9 @@
+seed,arm,mode,four,blind,net,old,quiet,risk,bad,passed
+1,rc,base,0,0,0,0,588,66,4,0
+1,rc,two,0,0,0,0,588,0,0,0
+1,rc,fixed,11,2,11,0,588,0,0,0
+1,rc,learn,11,2,11,0,588,0,0,0
+1,gru,base,0,0,0,0,588,89,2,0
+1,gru,two,0,0,0,1,588,32,1,0
+1,gru,fixed,9,1,9,1,588,33,1,0
+1,gru,learn,9,1,9,1,588,33,1,0

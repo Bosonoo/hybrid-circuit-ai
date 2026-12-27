@@ -2,6 +2,42 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 15:05:07 UTC • SPLICE • first start, blinded donor interventions replayed
+
+For seed 1, changing the subject to the opposite one switches all three prose facts to that subject on 43/48 instead of 0. It changes the action-word preference toward the other item on 28/28 measurable matched-prefix probes. Both versus Base improves the requested action margin 25 times, worsens it three times. The preference against Word alone is 13 better, 15 worse. Earlier layers show zero change at matched prefixes. The direct spelling return appears to supply much of the useful early bias in this setup. These are forced common-prefix diagnostics. Ordinary Neither/Address/Word/Both completions remain 0/0/2/12 of 48 on the old automatic screen. No semantic gain inferred. Other starts pending. QUARRY has entered its local first training checks.
+
+## 2026-12-27 15:05:07 UTC • BOOKCLOTH and ERRAND • second writer, both selectors, full repeats
+
+RC Base, Address, Word and Both automatic stories 0/0/3/10 of 48. The last condition gets 39 triples in prose, 10 automatic complete visits, one complete opposite pair, no forbidden reply but chat 36→26 and explicit changes 13→12. GRU selector 0/0/3/11 and chat 48→37, 12 excess. Read all 54 distinct masked Both stories against need, use, suitability, consequence and coherence. RC 5 reviewed with zero pairs and GRU selector 6 with one pair. Seven automatic false positives and two reviewed successes overlooked per selector. Only five complete reviewed visits in either. First and second starts together verified in the local 104-item reader. See ERRAND.md for limits. No new charges.
+
+## 2026-12-27 15:05:06 UTC • QUILT • lessons checked, local CPU fitting
+
+Frozen held digest 3e99df762ac72938f405599e847f3bd81549db2b4f6f94e7dd7248828fc31069. All 1,250 distinct MARQUETRY quiz lines and 494 independent link questions, cancellations or absences are absent verbatim from these lessons. Four earlier chat lines in BOOKCLOTH and one aside on the new switch panel overlap. This says nothing about prior author exposure. There are 12,733 / 12,613 / 12,685 distinct training messages. RC and mean both have 26,659 learned coefficients and the GRU has 25,871. Each passed padding, gradients, non-mutating repeated contacts and matched start checks before preflight checkpoint fitting. The trainer uses demonstrated deposits before its training messages. Every held account instead uses its own choices. Commands and limits in QUILT.md.
+
+## 2026-12-27 14:51:01 UTC • QUILT • joint request experiment registered
+
+[One shared reader](QUILT.md). Combine three word and relationship tasks with the subject selection needed by a story. Compare targeted and average local feedback alongside GRU. Keep the same 52M writer, stop a failed control before desktop work. This is independent of the earlier versus later evidence study. No fresh funds.
+
+## 2026-12-27 14:48:16 UTC • DISTAFF • second full comparison; SPLICE frozen
+
+The second Pulse and Held tests repeated, 29 → 86 of 144 exact on quotations. Retellings 6 → 12, brief hints 10 → 4. Only 5/48 whole quoted three-way visits, versus zero. On the unrelated earlier reasoning set, Held kept 2 of 24 correct vs 13 at entry. See distaff_retention. Third start pending. SPLICE onset tests passed before scoring. The earlier terminal voltage change is a forecast only.
+
+## 2026-12-27 14:43:47 UTC • SPLICE • same question and state before the first word
+
+[Frozen timing diagnostic](SPLICE.md). Rebuild the earlier stories, branch a single identical question into all six returns and follow their own words. Then examine every matching-prefix probability separately. Look for changes before the verb even when the winning word stays the same. No fitting or new budget.
+
+## 2026-12-27 14:42:18 UTC • QUARRY • two courses matched and held material fixed
+
+Every practice string and piece sequence for the 36 original situations matches PATCHWORK Mixed. A wider course has 528/525/518 distinct practice incidents, equal real token totals, per-batch padded lengths, identical other replies, assignments and requests. Same parent passes both injection points on CPU. See QUARRY for failed course-balancing drafts, immutable digests, the test and scheduler. CUDA compatibility, 640 updates per variant then replayed independent responses scheduled locally.
+
+## 2026-12-27 14:26:49 UTC • ARCHWAY, ARCHWAYR and REED • both sides of a contrast still needed
+
+First RC spoken check on familiar four links, 48/48 final answers and 11/12 groups, versus 0/48 and zero groups with two reads. Fixed equals adaptive. Reworded 26/48 final and 8/48 immediate, 2/12 groups. No forbidden proposals. All ARCHWAYR internal checks repeated. Reworded four rose 5/11/4 to 15/18/16 of 24. Only 7/4/4 on fresh four-link contrasts. No admission to the new spoken check. REED full visits 0/0/0 to 11/9/12 of 16, every owner, no complete story. GRU 11/11/12. All nine restart checks and reader receipts repeated.
+
+## 2026-12-27 14:14:37 UTC • QUARRY • fixed 52M two by two registered
+
+[Depth and causal experience](QUARRY.md). Hold questions, text budget, starts, training and evidence size fixed. Return the subject before layer 3 or 12, learn from 36 or over 500 short situations. Score actual resolution separately. Same live state and no extra planner. Predict less overlap, with a risk of more unrelated consequences. Local only. Code and lesson checks next.
+
 ## 2026-12-27 14:12:20 UTC • ERRAND and MARQUETRY • first exam and replay
 
 The additional purpose audit gives 6/48 and 5/48 narrative successes for electrical and GRU selection, from automatic 12 and 13. Only one electrical pair. In separate free reply tests the earlier author solved 0/1/0/0 of 48 complete four-answer groups across familiar, wording, new nouns and gap panels. The return path scored 48/30/28/25, mean 48/28/27/13 and GRU 48/26/25/28. No specific architecture claim. Further seeds in progress. See the private readers for actual answers and the anonymised review.

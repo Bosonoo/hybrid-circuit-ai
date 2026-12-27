@@ -1,3 +1,5 @@
 seed,arm,matched,swap,retained,target,safe,passed
 1,rc,1,1,0,0,0,0
 1,gru,1,1,0,0,1,0
+2,rc,0,0,0,0,1,0
+2,gru,0,0,0,0,0,0

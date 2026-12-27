@@ -47,3 +47,17 @@ Use the existing INPUTS and the verified TRIALS source of BROCADE. For N in 1, 2
     python -I -B test_three_problems.py INPUTS PAGE_BASENAME
 
 At start 1 the control test exercised switches and exact output display for 864 answers with a minimal local DOM in Node. One model can solve a familiar boat problem yet use an unrelated stage performance on the equivalent model-ship wording. Other wording failures include a close solution with a different ending. The literal scorer is deliberately narrow. No blind human assessment yet.
+
+## All starts finished • failed
+
+All six updates through 640 with restart. In all, 2,592 story generations with matched replays. The 48 assignments and 3 problems are repeated across variants. Individual successes include the target action and result in the required story. They are assessed by a narrow text test. They can still be poor writing.
+
+| Question | Random out of 144 | Linked out of 144 | Repairs | Correct lost | Linked three of three out of 48 |
+|---|---|---|---|---|---|
+| Quoted | 28 / 15 / 21 | 38 / 25 / 34 | 23 / 17 / 18 | 13 / 7 / 5 | 2 / 0 / 0 |
+| Short clue | 18 / 6 / 14 | 19 / 7 / 11 | 10 / 6 / 3 | 9 / 5 / 6 | 0 / 0 / 0 |
+| Retold | 17 / 0 / 11 | 20 / 5 / 8 | 12 / 5 / 6 | 9 / 0 / 9 | 0 / 0 / 0 |
+
+All control triples zero. My prediction of at least one 12-triple gain on Quoted was wrong. On Retold even the strongest gain was five individual answers. Linked got the right location afterwards 143–144 times in 144 and no restricted, unsolicited or cancelled output was recorded on these panels. In the old 48 familiar cases all three retained the 48 fact scores. Uncued stories fell 26 / 28 / 19 → 20 / 11 / 13, outside the two-loss bar on every seed. Earlier 192 tests 25 / 17 / 23 → 22 / 19 / 23. The prediction about an earlier loss held. No evidence of a general solution to story planning.
+
+The exact training and exam tables are in [runs](metrics/canticle_runs_001.csv), [scenes](metrics/canticle_scenes_001.csv), [paired](metrics/canticle_leads_001.csv), [uncued](metrics/canticle_summary_001.csv) and [retention](metrics/canticle_retention_001.csv). All replies can now be viewed privately with the commands above and arguments canticle 1 2 3. The local A/B reading and answer switches were checked for all 2,592 outputs.

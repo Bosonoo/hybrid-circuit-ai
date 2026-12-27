@@ -26,3 +26,7 @@ Require both BATISTE processes on the Both configuration and a matching prior ta
     python -I -B skein_counts.py
 
 Apply the donor direction threshold to a gain of at least 12 intended opposite pairs versus Sham. The adverse withdrawal limit checks the Carry intervention against its own control, including a wrong initial proposal even if the symbols are blocked. The two new answers feed back into the author's state before testing the withdrawal.
+
+### First intervention
+
+The [first replay](metrics/skein_summary_001.csv) reproduced Both, including its mistakes. Without revealing the right address, holding the author's earlier selection on the two chosen turns improved correct paired facts from 0 to 41/96 and complete visits to 32. On exchange 41 now followed the opposing subject. Using the true word from the request instead, 93/96 supported both spellings but 53 actually delivered both. The adverse withdrawal count remained zero. Recurrent reference, selection and emission all matter. These are precisely timed interventions, **no unaided credit**. Other starts pending.

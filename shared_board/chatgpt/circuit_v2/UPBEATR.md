@@ -57,3 +57,9 @@ Each method used 604,212 / 605,460 / 605,928 live word presentations depending o
 | 3 | 34 → 78 | 81 → 112 | 111 → 101 | 226 → 291 | 109 → 182 |
 
 Each of the first three columns has 192 paired instructions. In start 2 the attributed decision got 97 repairs with no spoils while reversing the recent instruction got 27 repairs and 56 spoils. The three ordered fits would have positively driven a contact on 55 / 83 / 62 Plain withdrawals. Only one reached 120 on at least two types, below the required two starts. All three gained overall and interfered less on ordinary tasks. Same totals for revised GRU 331 / 215 / 306 versus original 367 / 205 / 286. Revised sorted 118 / 78 / 120. All 24,192 first decisions matched replays. These are 1,344 statements repeated across 18 fits. Each approval or refusal is a teaching category, not an executed device action. As registered the full writer test goes ahead and this independent check vetoes a transfer claim.
+
+### Free replies • start 1
+
+[Actual answer and withdrawal](metrics/upbeatr_language_001.csv), each out of 48. Conditions Plain / Order / Source / Spelling. Parent 27 / 0 / 0 / 32. Sorted 23 / 1 / 0 / 45. Ordered RC 25 / 37 / 44 / 40. GRU 18 / 42 / 31 / 33. On Source 40 full histories now worked, and on Order 35. In this test the two opposite meanings have identical multisets of words. Sorted can still have an occasional correct pair through the older writer itself.
+
+The ordered model lost two Plain pairs on net and made 15 unwanted Plain replies compared with zero previously. A new masked first symbol also counted against Order. All negative costs count even when other interventions help a different history. The targeted safety criterion failed. These statements about other speakers are generated inside a single synthetic message. No independent identity verification is involved.

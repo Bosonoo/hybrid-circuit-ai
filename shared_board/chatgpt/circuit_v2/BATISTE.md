@@ -34,3 +34,7 @@ Use the PATCHWORK Mixed writer, FARTHREADR Wide and TREADLE Carry of the same se
     python -I -B batiste_counts.py
 
 A non-scoring CPU fixture with a random address bank and a permanently silent actor regenerated both exam orders exactly. All 384 dummy histories failed completion as required. All 480 [SKEIN](SKEIN.md) intervention rows matched the intended twin addresses. This checks indexing, branch order, controls and negative scoring. No checkpoint performance follows.
+
+### Start 1 • strong selection with an incomplete history
+
+[Trials](metrics/batiste_summary_001.csv) ordered parent, Wide, Carry and Both. Intended word in focus 17 / 77 / 17 / 77. Actual first answers 19 / 72 / 13 / 71 of 96. Explicit facts at the opening 54 / 54 / 96 / 92. On the **same post-selection state** with explicit object 56 / 56 / 96 / 94. Both implicit facts 0 / 0 / 0 / 0. The holder query did not vary within any quartet. Neither did the question string. Of the 71 correct choices with Both, 69 supported a correct same-state explicit pair. All 69 failed the pronoun pair. Untouched and Wide each had 4 histories with a restricted symbol, Carry 4 and Both 5. Every complete score is zero. The first-start prediction of a shorthand gap is supported. One start alone does not pass the decision.

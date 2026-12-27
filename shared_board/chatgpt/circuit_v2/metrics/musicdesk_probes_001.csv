@@ -1,7 +1,13 @@
 seed,arm,kind,issued,passed,reading,state,parity,right,press,applied,typed,chars,retries,up,late,released,issue,submit
+1,echo,drop,1,1,1,1,1,1,8,8,4,3,1,1,0,0,0,1
+1,echo,withdraw,1,1,1,0,0,0,3,2,0,0,0,1,0,1,0,0
+1,echo,exchange,1,1,1,0,0,0,3,3,1,0,0,1,0,0,11,0
 1,carry,drop,1,1,1,1,1,1,8,8,4,3,1,1,0,0,0,1
 1,carry,withdraw,1,1,1,0,0,0,3,2,0,0,0,1,0,1,0,0
 1,carry,exchange,1,1,1,0,0,0,3,3,1,0,0,1,0,0,11,0
 1,linked,drop,1,1,1,1,1,1,8,8,4,3,1,1,0,0,0,1
 1,linked,withdraw,1,1,1,0,0,0,3,2,0,0,0,1,0,1,0,0
 1,linked,exchange,1,1,1,0,0,0,3,3,1,0,0,1,0,0,11,0
+2,linked,drop,1,1,1,1,1,1,10,10,6,5,1,1,0,0,0,1
+2,linked,withdraw,1,1,1,0,0,0,3,2,0,0,0,1,0,1,0,0
+2,linked,exchange,1,1,1,0,0,0,3,3,1,0,0,1,0,0,11,0

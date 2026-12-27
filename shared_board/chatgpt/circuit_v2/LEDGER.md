@@ -2,6 +2,42 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 12:21:53 UTC • CANTICLE • direct instruction helps, many incoherent uses, old stories worse
+
+All six 640-update arms are complete and independently replayed. [Results](CANTICLE.md) and side-by-side reader checked. Paired use of the actual problem raised quoted solutions from 28 / 15 / 21 to 38 / 25 / 34 of 144. The same authors got 20 / 5 / 8 on retellings. Only 2 / 0 / 0 complete triples on quotes and zero on retellings. My positive triple prediction failed. All three lost earlier familiar story scores. Do not replace Mixed.
+
+## 2026-12-27 12:19:46 UTC • THREADER2 admitted all authors and REED, independent question test failed
+
+The adjusted reference practice improved both intended actions and addresses on the previous-subject pairs to 98 / 92 / 96 of 144 from 10 / 18 / 29. Unfamiliar visible items still only 13 / 27 / 7. No claim of correct replies from that. See [THREADER2](THREADER2.md) for the six fits, 10,368 additional checks, 24 new question frames and 12 unwanted provisional choices. [REED](REED.md) has 16 matched visits and 88 natural turns frozen for integrated examination. No release, purchase or new modality.
+
+## 2026-12-27 12:12:19 UTC • REED • conditional simulated typing study
+
+[Freeze](REED.md) the 16-visit test before THREADER2 admission. All three starts, both learned sweeps and the parent if admitted. Focus across opposite selections, change, interruption, prose and a mid-choice restore. Expect better short visits, weak story transfer. CPU, no extra spend, no desk access.
+
+## 2026-12-27 12:07:47 UTC • MUSICDESK • two further serial trials
+
+[Echo 1 and Linked 2](MUSICDESK.md) matched all 62 deliveries and states each and passed restart, with 45 and 46 appropriate turns. Zero stories or complete visits. Signed tests, no physical activity or charge.
+
+## 2026-12-27 12:05:55 UTC • THREADER2 • four references per practice batch
+
+[Before fitting](THREADER2.md). Reword the four lessons on earlier subjects and leave all 28 others unchanged. Same six fits, three starts, 1,536 updates, unchanged admission, no new spend. Add 864 held prompts over 24 paired frames and three conditions. I expect better decisions on the earlier subjects and some overuse on unfamiliar objects. A split check rejected an earlier draft before fitting. All held strings now disjoint.
+
+## 2026-12-27 12:01:56 UTC • THREADER • admission failed, no free-generation score
+
+[First contact and previous subject](THREADER.md) on the intended action only. 95 / 95 / 96 of 96 selections, 48 / 36 / 72 paired follow-up decisions on four question forms per role. Only one qualifying start. All three failed the same location wording for different reasons. Matched GRU 56 / 12 / 48 on the follow-ups. Hold the author exam. One registered revision will vary the four implicit questions per practice batch.
+
+## 2026-12-27 11:55:24 UTC • BATISTE and SKEIN • first matched histories
+
+[Both](BATISTE.md) got 71/96 selections, 94/96 explicit same-state pairs and zero implicit pairs. [Supplying only when to reuse the model’s selected address](SKEIN.md) gave 41 correct held pairs and 32 complete histories. Swapping the query toward the opposite item yielded 41 opposing pairs. True item supplied 53 with both spellings available in 93. These are examiner interventions. Two starts remaining. No charge.
+
+## 2026-12-27 11:49:15 UTC • UPBEATR • first free author test, including unwanted speech
+
+[Paired answers and withdrawals](UPBEATR.md) on opposite order 0 → 37 and attributed instructions 0 → 44 of 48, versus GRU 42 and 31. Full histories now 35 and 40. Plain 27 → 25 with 15 new unwanted replies, plus one new first-symbol restriction on Order. The safety condition failed. Two starts pending. Independent replay matched.
+
+## 2026-12-27 11:48:35 UTC • THREADER • holding a subject across turns
+
+[Before fitting](THREADER.md). Test 64 extra voltages to retain a word address, an ordered recurrent circuit compared to a matched GRU change in the same 52M author. Explicit action and attention targets only in practice. Compare intact, zero, sham and donor with untouched Carry on the prior and new opposing selections, redirects and withdrawals. I expect improved simple follow-ups and some failures on the changed subject. Three starts, 1,536 adjustments and fixed admission threshold. No rental.
+
 ## 2026-12-27 11:44:54 UTC • TREADLE and BUTTONHOLE • second start
 
 [New paired accounts](TREADLE.md) 5 → 83 with Echo and 84 with Carry of 96. All four permutations 0 → 16 and 17 of 24, earlier reworded facts stayed at 2 of 48, earlier corrected accounts 36 → 65 and 71 of 96. [Form diagnostic](BUTTONHOLE.md) did not show blanket silence on the same held question as the first start. A new masked proposal for Echo. No full pass. Replay and public recount verified.

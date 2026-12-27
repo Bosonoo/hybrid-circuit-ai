@@ -47,3 +47,7 @@ The [manual launcher](try_musicroom.ps1) uses [the same simulated desk](musicroo
     .\try_musicroom.ps1 -Arm carry -Seed 1
 
 Check requires the private sources, interpreter, original tokenizer and local packages. Other arms and seeds require their own completed pack, checks and trial.
+
+### Echo 1 and Linked 2
+
+[Same desk](metrics/musicdesk_summary_001.csv). Echo 1 repeated the Carry 1 totals of 45/62, with 8 / 8 / 7 right names, places and follow-ups. Linked 2 got 46/62 with 9 / 7 / 8 respectively. Both matched all 62 serial outcomes and boundary states without a new safety error, and passed the restart. Again both scored zero stories and zero complete histories. The simulation checks are useful only in combination with appropriate answers.

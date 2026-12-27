@@ -1,0 +1,7 @@
+seed,arm,conditions,passed
+1,rc,2,0
+1,gru,2,0
+2,rc,0,0
+2,gru,0,0
+3,rc,2,0
+3,gru,2,0

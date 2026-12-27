@@ -2,6 +2,28 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 15:46:56 UTC • QUARRY and MUSICDESK • first masked stories and further whole visits
+
+First start at 640 updates on matched 52M courses. Layer 12 and layer 3 with 36 situations gave 14 and 9 automatic stories of 48, 8 and 7 after masked cause review. Both wider conditions gave zero reviewed successes. Names, tools and places still correct together in 40/41/41/44. The 167 anonymous cases were verified in the offline reader. No promotion. Details and uncertainties in QUARRY.md. Other starts remain open.
+
+MUSICDESK Held and Weave starts 1 and 2 now reproduce all 62 authored turns per fit through the screen and hand with the same state but no complete visits or story successes. Correct turns 42/46 and 45/47. In 40 visits the first loss was at holder 8 times, place 6, story 26. The third start still depends on DISTAFF. No extra compute spend or live input. QUILTR preflight passed and training has begun.
+
+## 2026-12-27 15:40:14 UTC • QUILT • stopped before execution. QUILTR • register one revision
+
+All nine 2,048-update readers reproduced their ten restart updates and all held probes. Focused runs gave 42/38/42 of 48 subject triples, 35/33/28 of 48 reworded quartets, 15/10/10 single and 8/9/7 opposed four-link groups per 24, and 4/11/4 of 24 full interrupted pairs. All three hit the numerical entry minima. Withdrawal errors were 4/47/108 per 480, so no QUILT author was admitted. The other two starts exceeded 24. All 58 false missing-source decisions across the three runs were classified as repeat-a-word. With only the address supplied by the examiner all 576 missing queries had low evidence and all 576 matched available ones had high evidence. The post-hoc diagnostic first assumed grouped rows where the stored paths alternate, then mis-indexed the notes during the fix. Both attempts stopped on assertions. Correct replay checks each applicable original outcome.
+
+QUILTR.md freezes the sole revision before fitting. Change practice withdrawal phrasing only. Keep original seeds, positive requests, gate, old floors, 2,048 updates, controls and costs. Score the other errors even if withdrawal improves. No spend or real actuators.
+
+## 2026-12-27 15:32:42 UTC • QUILT • first internal replay, freeze the error breakdown
+
+First focused run recognised 42/48 references with all three words intact, 35/48 rephrased quartets, 15/24 single and 8/24 opposed four-link groups, 4/24 interrupted pairs. One and two reads gave zero four-link groups. Selective mixing scored 234/360 primary groups against 209 mean, 156 with the focus replaced at evaluation and 196 GRU. The earlier .55 stopping rule got 237, spoiling the prediction that the learned depth would matter here. Four of 480 withdrawals and 26 of 192 missing-source turns activated a reply. These are proposed internal actions. No author claim. Finish starts 2 and 3.
+
+After all three repeat, replay focused fits only, same internal cases without fitting. For every four- and six-link missing source, pair it with the identical wording for the available source. Inspect site, command, returned evidence and willingness to answer separately. As a diagnostic replace only the query by the named source after scoring the ordinary decision. Does the reader lack an absence test, lose the named site, or switch away from a relationship question? Inspect the first failed turn of each interrupted history and the short-note prompts. Do not let examiner substitutions enter actual replies. Same local limits. These are post-hoc diagnostics, no new pass or selection rights.
+
+## 2026-12-27 15:11:58 UTC • REED and MUSICDESK • where visits first failed
+
+New retrospective recount from the turn records in visit_breakdown.py. In the three REED electrical selections 32/48 completed, 12 first failed at writing the story, two at selection and two at place. With MUSICDESK Echo, Carry and Linked combined over the three starts, 5/90 visits completed. Of 85 failures, 52 first failed on the story. The differing visit sets and paired histories make these diagnostic counts, not a ranking across studies. Held and Weave are running. All nine baseline and Linked runs preserve exact turn parity and successful restoration. Purpose, compatible event and safe instruction choice still matter. No live activity.
+
 ## 2026-12-27 15:05:07 UTC • SPLICE • first start, blinded donor interventions replayed
 
 For seed 1, changing the subject to the opposite one switches all three prose facts to that subject on 43/48 instead of 0. It changes the action-word preference toward the other item on 28/28 measurable matched-prefix probes. Both versus Base improves the requested action margin 25 times, worsens it three times. The preference against Word alone is 13 better, 15 worse. Earlier layers show zero change at matched prefixes. The direct spelling return appears to supply much of the useful early bias in this setup. These are forced common-prefix diagnostics. Ordinary Neither/Address/Word/Both completions remain 0/0/2/12 of 48 on the old automatic screen. No semantic gain inferred. Other starts pending. QUARRY has entered its local first training checks.

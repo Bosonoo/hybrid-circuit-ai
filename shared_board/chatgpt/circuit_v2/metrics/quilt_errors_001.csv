@@ -1,0 +1,4 @@
+seed,positive,negative,quiet_paired,named_yes,named_no,switched,notes_ok,notes_fact,notes_kind,wrongtask,wrongsite,accepted,missed,write,select,switch,chat,cancel,follow
+1,190,26,166,192,0,32,32,32,48,26,0,0,0,0,18,10,6,0,0
+2,180,4,176,192,0,4,33,33,36,4,0,0,0,0,13,0,12,0,0
+3,185,28,164,192,0,28,36,36,36,28,0,0,0,0,8,11,9,0,9

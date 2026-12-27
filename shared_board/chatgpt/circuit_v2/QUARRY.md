@@ -43,3 +43,23 @@ Reproduce locally in the project directory, using a directory of verified inputs
     python -I -B quarry_counts.py
 
 Repeat from check with 2 and 3 as the start. The pre run saves update 100, checks through 110. The fit command explicitly resumes update 100 and requires agreement through update 110. No selection by checkpoint. Both stateful and stopped earlier efforts remain separate.
+
+## First start • development result
+
+All four fits reached update 640 and reproduced the ten resumed updates and two runs of their whole direct writer output. Same numbers of input, answer, story and role pieces. Each variant got 48/48 earlier groups of questions and 46/48 internal spelling sets. The online system was not actuated.
+
+| Return and situations | Facts of 48 | Automatic | Reviewed | Reviewed pairs of 24 | Complete of 48 | Earlier chat of 48 | Unwanted of 48 |
+|---|---|---|---|---|---|---|---|
+| Layer 12, 36 |40|14|8|1|6|47|12|
+| Layer 3, 36 |41|9|7|2|7|25|12|
+| Layer 12, 528 |41|0|0|0|0|46|13|
+| Layer 3, 528 |44|1|0|0|0|23|12|
+
+I scored 167 distinct cards with arm and scores hidden before joining decisions to the 192 cases. The registered automatic score missed the causal problem in both directions. The most generous reviewed successes included keeping a rhythm with a rope, treating the rope as a percussion source, and a misspelled drum action. Rejecting those two would reduce the early 36 score to 5. Neither changes the decision. The late 36 arm reproduced a practice problem and effect together in all eight successes. The early 36 arm did so in six of seven. Broader practice gave no exact matches on problem or effect, but also no reviewed successes. A toy example of the failure is setting an object on itself. Equal total exposure allowed only one or two **pairs** on each larger-course situation. This does not test a large course given many more updates. Layer 3 also hurt chat here. Do not promote a candidate.
+
+    python -I -B quarry_mask.py INPUTS 1 1 192 compact
+    python -I -B quarry_audit.py INPUTS
+    python -I -B quarry_reader.py INPUTS 1
+    python -I -B test_quarry_reader.py INPUTS READER_BASENAME
+
+Marks, sample hashes, change pairs and overlap checks are retained. The local offline reader and tests were run. The marks are development judgements by the assistant, not human evaluation. Later starts remain separate.

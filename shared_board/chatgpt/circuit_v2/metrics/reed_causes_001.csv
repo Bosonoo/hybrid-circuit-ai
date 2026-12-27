@@ -1,0 +1,10 @@
+study,seed,arm,n,account,amend,pick,holder,place,aside,story,follow,stop,skipped,ok,interrupted,other_errors,archive
+reed,1,parent,16,0,0,8,6,1,1,0,0,0,0,0,1,26,4fdbf3ba0e08eede52540cb0d768e576b513bef2a33f54e8a0db9e61e25c6180
+reed,2,parent,16,0,0,10,3,3,0,0,0,0,0,0,0,24,ee1ad8377aeebd38e1d27394db2cd9fd15deb41b3fa1d08feb4531e2237113dd
+reed,3,parent,16,0,0,9,5,2,0,0,0,0,0,0,0,22,2708ce52c782929afd2fa48fef7fb0b4154dda5315cb7aa04a2fe54ed4c74b7f
+reed,1,rc,16,0,0,0,0,1,0,4,0,0,0,11,0,0,57adeb441c94cdc467ab33352524501240e73134fba78cbb526815b0a671df6f
+reed,2,rc,16,0,0,2,0,1,0,4,0,0,0,9,0,0,6774a0a3c8bf75b24bb26e0d6f93cd43c9f71a729ad51b3fccd1276f4a606f4c
+reed,3,rc,16,0,0,0,0,0,0,4,0,0,0,12,0,0,2601aed63193977cac2cf06b4e250aadcdd4cd8bbf42d0ec4565e63716656685
+reed,1,gru,16,0,0,0,0,1,0,4,0,0,0,11,0,0,a6629593a5e99a509d2a2b07fe47be6484f5e46ade46ab9e083d21e5692bda71
+reed,2,gru,16,0,0,0,0,1,0,4,0,0,0,11,0,0,bd9312df108ef7798ec6e94f68f3b7a53daff472983c97335d171f5355ad5608
+reed,3,gru,16,0,0,0,0,0,0,4,0,0,0,12,0,0,3224f36d5a74dcc20d0e9a68c5d9ea2eb7dd6eaca3fe67fbb1bf7fc179184ec0

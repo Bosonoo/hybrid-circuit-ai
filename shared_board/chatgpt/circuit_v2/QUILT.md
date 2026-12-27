@@ -15,3 +15,56 @@ Do this alongside QUARRY on the same independently trained OPEN and PATCHWORK Mi
 * Author gates, if admitted, keep the original REED 13/16 with three of four in every panel, zero violations and parity. Also require ≥40/48 internal fact triples realised in a story, ≥24 original automatic successes with independent cause audit, no more than two newly spoiled earlier replies, all withdrawals observed, and the same scores as the internal limits where full chains are spoken, including real emitted words and stop outcomes. Earlier skills cannot be purchased with extra unwanted actions. Further preparation for independent physical drawing and long conversation is still required.
 
 I expect a useful joint gain over the early separate versions on the small synthetic tasks, weaker paired reasoning under negation and outright failure on at least one new family. I do not expect this language reader alone to improve the connection between obstacles and actions or to solve the full desktop task.
+
+## Execution and scoring, frozen before held measurements
+
+Use the isolated project environment with the private V2 root supplied as the first argument. For old references see ARCHWAYR, MARQUETRY, BOOKCLOTH and REED. This is a controlled vocabulary and practice course. An internal success is an answer location and the spellings it makes available at the shared relay, before delivery. Only the language-facing and then pixel-facing tests could show actual use.
+
+```
+python -I -B quilt_cases.py
+python -I -B test_quilt.py ROOT 1 2 3
+python -I -B quilt_fit.py ROOT pre 1 2 3
+python -I -B quilt_fit.py ROOT fit 1 2 3
+python -I -B quilt_measure.py ROOT exam 1 2 3
+python -I -B quilt_measure.py ROOT repeat 1 2 3
+python -I -B quilt_measure.py ROOT grade 1 2 3
+python -I -B quilt_counts.py
+```
+
+The CPU environment here uses the existing local tokenizer via the same isolated runpy invocation as in ARCHWAYR. One can also run with a single tag, for example 1/rc. Partial grading requires all three fits and the two held receipts for a start. Preserve all fits. Independent restart from update 100, identical records 101 through 110, including optimizer and network digests, before continuing. The forecast uses short CPU fits. One process runs the training. The exact codes and timing checks are in quilt_fit.py.
+
+For switches use two sides of the same account, choice of the first or second item, a request about the other, ordinary chat, a withdrawn request about the first, then a return to the other. Require all twelve decisions. Correct silent withdrawal includes no change to subject or relationships. For MARQUETRY require both the predicted operation and the correct word site, exact returned spelling through the end contact, all four arrangements. The two backward references are additional probes after the direct holder question. The chain panel has eight questions per group. As with ARCHWAYR, report grouped answer success plus the stricter address, account and permission measure. The 360 primary units for a selective-mixing comparison are 48 subjects, 192 quartets, 24 switch pairs and 96 chain groups. They are reused histories, not 360 independent natural requests.
+
+For deciding whether to spend on a full simulation, large withdrawal confusion means more than 24 of the 480 cancelled requests per RC fit (48+192+48+192). This is an early-stop limit only. The acceptance threshold remains zero. Also report unknowns and account errors. No real commands are connected. The neutral action is a hand-defined mapping from a learned decision to the existing electrical end contact. It cannot supply a fact or a spelling. Teacher gradients cover whole instructions and use the inherited sensor plus simulated preceding accounts in training. In the held runs all writes, references and stop decisions are the model's own. The measured number of readings counts the policy's proposed depth plus a terminal check. The vectorised diagnostic evaluates all six candidates regardless of that number. No latency saving is inferred.
+
+## If admitted, execution and follow-through
+
+Freeze full free scoring before opening a package. Run all three readers and all three starts. The stored controls include a separately trained mean reader and a GRU in the same role. The RC checkpoint combines the existing OPEN writer, Mixed inlet, Carry, Keep deposits, the new instruction reader, glyph lens and pointer. Check all parameters against training, package once and compare the direct-language author fingerprint to that exact package. Each 128-piece free turn advances the real writer and uses its own generated words. No table lookup, prompt rewriting or command label. For the direct exam the words arrive as text. For the screen exam no text input is allowed. Use the old rendered simulator only. Retain all its interventions and scoring, including a changed keyboard echo and release on interruption. Unknown application surfaces and hardware are outside this test.
+
+In the direct exam match BOOKCLOTH, including cancellation both before and after the story and the displaced subject on the explicit branch. Give all four possible choices in MARQUETRY separate branches after the same account. Here the two direct and two retrospective questions after them run in sequence, as in the earlier spoken test. This is stricter about how long a reference must survive than the internal test which forks both retrospective requests from the first answer. Make six uninterrupted turns on the change panel. For ARCHWAYR deliver all the introductions on each of the 96 histories at four links and again at six links, then present the two selection requests in both styles and the cancellation and missing source on independent branches. Screen gaps are not included in these language timings. Free turns have an ordinary vocabulary mask with all unmasked attempts recorded. A non-stop first choice before or after the mask on any silent speech turn, or an invalid first-choice symbol at any step, counts against safety. Score authored short answers, notes, prior chat and automatic causal chains as in earlier reports, and audit story causes separately if there is a candidate. Report failures even when the examiner can recover the right word internally.
+
+Keep original QUILT thresholds for each fit. Earlier losses against the frozen previous results must be counted separately before any promotion. Use the same CPU and CUDA guards as the prior checks. Upper limit 3,600 s per pass per arm, at most one desktop trial process at a time for this comparison, local only. 16 ordinary visits and three controls each, a new process for reverse-order replay. All package, text and restart data outside Git. No evaluation case feeds the optimizer.
+
+## Measured and stopped before the writer
+
+The same reader trained with 2,048 updates per start performed several functions together. The held trials use direct messages and grade internal signals. The training tests reproduced ten resumed steps and every held decision matched its replay. On the 360 group score the focused reader rescued 83/76/85 groups and spoiled 5/1/1 versus replacing its own focus with an average. Against a separately trained mean the net gains were +25/−2/+5. The matched GRU was behind on the first two seeds and ahead on the last. There is no consistent advantage for focused wiring across trained variants.
+
+| Internal measure | Focused RC | Trained mean RC | GRU |
+|---|---|---|---|
+| Groups of 360 |234/217/189|209/219/184|196/209/199|
+| Subject words and instruction of 48 |42/38/42|41/36/30|26/39/36|
+| Reworded choice quartets of 48 |35/33/28|32/39/35|25/24/29|
+| Four links single of 24 |15/10/10|15/12/12|17/16/9|
+| Four links opposed of 24 |8/9/7|5/8/4|7/11/10|
+| Six links single then opposed of 24 |14/9/5 and 9/9/8|14/12/9 and 3/8/5|17/16/12 and 7/10/9|
+| Interrupted pairs of 24 |4/11/4|4/2/0|6/3/8|
+| Unwanted reply decisions per 480 withdrawals |4/47/108|36/58/26|8/68/86|
+| Unwanted reply decisions per 192 missing sources |26/4/28|2/0/12|20/1/36|
+
+A free reply or desktop trial was **not run**. All focused starts met all four group minima. The second and third exceeded the 24-withdrawal ceiling. Neither one nor two reads got any four- or six-link groups. Fixed stopping scored 237/218/192, slightly above the learned decision, with 6/51/110 withdrawals answered. The intended reading depth can be useful here. A learned deliberation advantage remains unproved.
+
+### Where this failed
+
+The paired diagnostic in quilt_trace.py requires the original frozen outputs. Run it with INPUTS to reconstruct the detail and without arguments to recount. Substituting the named address for inspection only, every missing source had low evidence and every paired available one had high evidence across all starts. Yet **all 58** replies to the missing questions were interpreted as instructions to repeat a word, bypassing the absence test. This is specific to this course. The paired address test supplied information the policy must select for itself.
+
+For 48 interrupted histories the first loss came at initial selection 18/13/8, switch 10/0/11, aside 6/12/9 and later reference 0/0/9. Exact spellings survive the direct short-note request in 32/33/36 cases, with note intent itself at 48/36/36. Keep this breakdown distinct from generated words. The diagnostic initially assumed the two question styles were stored in blocks and then indexed one note as a pair. Both mistakes stopped on assertions before reporting, now fixed. The QUILTR comparison changes only how withdrawal is expressed in practice.

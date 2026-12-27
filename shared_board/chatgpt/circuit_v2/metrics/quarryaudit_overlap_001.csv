@@ -1,0 +1,5 @@
+seed,arm,mode,n,passed,problem,foreign,unmatched,action,effect,both,complete_lesson,wrong_lesson,passed_problem,passed_foreign,passed_unmatched,passed_action,passed_effect,passed_both,passed_complete_lesson,passed_wrong_lesson
+1,late,both,48,14,18,11,19,15,16,12,10,0,12,1,1,14,13,10,10,0
+1,early,both,48,9,15,18,15,8,15,10,5,0,7,2,0,8,9,6,5,0
+1,latewide,both,48,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,earlywide,both,48,1,0,0,48,0,0,0,0,0,0,0,1,0,0,0,0,0

@@ -21,3 +21,7 @@ On start 1, “Who looks after the … right now?” got no response in 24/24 ca
 ### Second start
 
 There was no repeat of the exact first-start silence. For held holder forms 0 and 1 the untouched writer was correct on 3 and 2 of 24, Carry 23 and 21. The 23 and 24 correct openings rule out a general inability to start a name. The held place forms were 8 of 20 and 6 of 28 for the parent, then 17 and 28 with Carry. Both Echo and Carry had a blocked symbol on the Wording location for case 27, position 0. Wording already had one masked proposal in the parent summary. Echo separately had a blocked proposal at the second position of a new-words reply in account 84. The vocabulary check suppressed these proposals. No claim of unrestricted safety.
+
+### Third start
+
+Held holder forms 0 and 1 had 22 and 6 right openings out of 24 on both the parent and Carry. Complete spellings 6 and 0 became 16 and 6. For held locations the right openings stayed 8 of 20 and 28 of 28. Both came through for Carry from 0 and 4 respectively. The original 18 wrong first pieces for the second holder wording remain wrong. No blocked proposal in this start. Across all three starts the six masked symbols in the exported list are counted even though the resulting reply might have been acceptable. All 1,728 word trials checked.

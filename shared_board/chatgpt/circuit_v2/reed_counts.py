@@ -149,7 +149,7 @@ def totals(runs,trials,costs):
         elapsed=sum(q["seconds_ms"]for q in times[key])
         allok=sum(completed)
         n=sum(len(s["turns"])for s in deck[:16])
-        measures={k:sum(x[k]for x in ordinary)for k in (*FLAGS,"press","applied","submit","chars","wrong","bad","ticks")}
+        measures={k:sum(x[k]for x in ordinary)for k in (*FLAGS,"press","applied","submit","chars","wrong","late","bad","ticks")}
         pipeline=all(measures[k]==n for k in ("reading","parity","state","safe"))
         per=[sum(completed[k:k+4])for k in range(0,16,4)]
         paired=sum(all(completed[k:k+2])for k in range(0,12,2))

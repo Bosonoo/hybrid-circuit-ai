@@ -48,7 +48,8 @@ def actor(home,out,i,a):
     for v in params:v.zero_()
     def neutral(z):
         return {k:v for k,v in z.items()if k not in
-                ("subject","prime","choice","location","force","score","mass")}
+                ("subject","prime","choice","location","force","score","mass",
+                 "lexical","rowquery","rowsubject")}
     test=list(u.w.exam(lex,i))[:12]
     logging,history=talk.say([r[0]for r in test],limit=SHORTER)
     assert neutral(logging)==origin["intro"]and fit.fingerprint(history[:2])==origin["owner"]

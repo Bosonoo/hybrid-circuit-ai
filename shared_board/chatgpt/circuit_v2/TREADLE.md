@@ -56,3 +56,9 @@ All six CPU fits completed 1,024 adjustments and reproduced updates 101 through 
 ### Start 2 • repeat of the unassisted evaluation
 
 Untouched / Echo / Carry complete new pairs 5 / 83 / 84 of 96, four-way groups 0 / 16 / 17 of 24. No pair was lost on this deck. Earlier Values 21 / 44 / 43, Familiar 48 / 48 / 48, Wording 2 / 2 / 2 of 48. Updates 36 / 65 / 71 of 96. Earlier Values stories 10 / 14 / 14. No change on the Goal stories at 3 / 3 / 3. An extra blocked proposal in Echo among new replies, and an earlier masked symbol in Wording for all three. There was little separation on new paired responses between the learned arms. The off-task and earlier checks remain necessary.
+
+### Start 3 and comparison
+
+New pairs 4 / 56 / 65 of 96, four-way groups 0 / 9 / 14 of 24. Values 37 / 48 / 48, Familiar 48 / 48 / 48, Wording 12 / 14 / 8 of 48, Updates 33 / 48 / 50 of 96. Values stories 19 / 28 / 28 but zero on Goal. No new restricted proposals in start 3. Carry preserved the opening and learnt to finish a word it previously cut short, including a complete name and destination for 65 of 96. It also lost Wording facts.
+
+Across starts, 3 / 5 / 4 became 71 / 84 / 65. Carry lost none of the few previously correct new pairs. Its advantage over Echo on the same new cases was 7 / 1 / 9. Same number of weights. Five of six trained combinations met the narrow improvement rule. **Zero of nine candidates**. Earlier gate failures stand. The 15 values appear useful sometimes and do not justify changing the fact that all three earlier-language checks failed. Recompute all 864 comparisons via treadle_counts.py.

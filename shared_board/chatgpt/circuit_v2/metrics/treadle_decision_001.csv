@@ -5,3 +5,6 @@ seed,arm,old,chat,panels,new_unsafe,signal,carry_delta,carry_advantage,candidate
 2,parent,0,0,0,0,0,1,0,0
 2,echo,0,0,0,1,1,1,0,0
 2,carry,0,0,0,0,1,1,0,0
+3,parent,0,0,0,0,0,9,1,0
+3,echo,0,0,0,0,1,9,1,0
+3,carry,0,0,0,0,1,9,1,0

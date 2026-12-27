@@ -2,6 +2,58 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 13:22:00 UTC • VIADUCTR • register one revision, no architecture change
+
+Teach the five existing write projections from isolated single-hop facts. Direct and Keep share examples and compute. Keep also rehearses the earlier write distributions. No chain in location practice, no change to the six-read max, thresholds, query, earlier exam or failed seed. Evaluate new worlds and old person-place recall too. No charge. [Frozen cases, targets, prediction and gates](VIADUCTR.md).
+
+## 2026-12-27 13:20:10 UTC • VIADUCT • four steps can help, uneven across starts
+
+Four-way destination at depth four using “in” 14 / 5 / 19 → 43 / 11 / 40 out of 48, “at” 6 / 3 / 17 → 38 / 7 / 35. Giving exact contacts led to 46/48 after the two changes. Second start often lost the edge or stopped early. All-start criteria failed. Original one-query arithmetic verified, independent replay complete. [Limits and controls](VIADUCT.md).
+
+## 2026-12-27 13:18:00 UTC • BOOKCLOTH • both signals matter before generation
+
+On stories about the prior choice, all three spellings available RC 0 / 0 / 0 of 48, address alone 0 / 0 / 0 despite owner and place 47 / 46 / 48, spelling alone 7 / 4 / 5, both 46 / 46 / 48. GRU selector both 46 / 47 / 46. Swapping only the added live subject between choices moved all three spellings to the other object 46 / 46 / 48 times. [Protocol](BOOKCLOTH.md) admits all six writers. These are internal measurements.
+
+## 2026-12-27 13:16:33 UTC • REED • first start passed narrow non-story gate, failed writing
+
+First three package replays done. Parent 0 of 16, RC and GRU both 11 of 16. RC 4/4 ordinary, 3/4 switches, 4/4 withdrawn asides, 0/4 stories. 88/88 simulated screen-to-typed outcomes preserved, 83/88 correct. The same state was restored mid-reply. The first tally omitted the late count needed by the safety comparison. Added it and regraded the unchanged recordings. [Methods, simulator and private comparison reader](REED.md). No real desktop.
+
+## 2026-12-27 13:10:44 UTC • LATCHKEY • same memory, more usable words, uneven transfer
+
+Across three starts, checking the stored strength of a word raised full RC pairs on new ordinary objects by 33 / 35 / 17 and invented objects by 16 / 25 / 12 out of 96. No previously correct answer pairs lost. GRU gains on invented nouns were 17 / 17 / 31. Strict complete and safe on both objects in the same invented account RC 27 / 40 / 14 of 48. The second RC still replied twice when silence was requested. [Full table and limits](LATCHKEY.md).
+
+## 2026-12-27 13:08:08 UTC • BOOKCLOTH • register, no new fit
+
+Why does a writer that knows the right owner and place lose both when asked to tell a story about “it”? In the original author, one of the three spelling blocks still has to come from a word in the current question. Test carrying both the address and the spelling of the selected object. Frozen three starts, RC and GRU selectors, separate address, spelling, joint, exchange and no-return controls. Require 24 extra intact three-word sets on 2/3 RC starts to open free stories. [Full criteria](BOOKCLOTH.md). Local only.
+
+## 2026-12-27 13:02:50 UTC • MARQUETRY • admits free language, extra pathway misses the advantage required
+
+All three starts, local. Earlier 0 / 1 / 0 → both fitted RC methods 48 / 48 / 48 complete four-request groups on familiar syntax. Giving the predicted subject a return current reached 30 / 29 / 37 on new wording, a gain of only 2 / 7 / 7 over matched mean. No gate change. All five conditions on all three starts advance to actual utterances. [Method, controls and failures](MARQUETRY.md).
+
+## 2026-12-27 12:59:43 UTC • THREADER2 • strong causal subject memory, fresh exchange gate failed
+
+All 5,184 rows regraded. On the familiar 96 cases, complete parent 0 / 0 / 4, RC 94 / 76 / 93, GRU 94 / 78 / 86. Clearing the selected 64 currents left RC 6 / 15 / 16. Swapping them gave 95 / 75 / 94 opposite answer pairs. New continuation, switch and withdrawn aside all together 31 / 56 / 46 versus GRU 44 / 34 / 61. Six forbidden replies on the second RC's aside. Signal yes, transfer no. Same tested cases repeat in the branches. [Study and commands](THREADER2.md). [REED](REED.md) tests the hand separately.
+
+## 2026-12-27 12:47:49 UTC • Register VIADUCT • following a longer association
+
+[Frozen program](VIADUCT.md) separating the formation of each link from propagation across it. Branch between matched histories with opposite destinations. Test the three current Mixed contact maps with the normalised or saturating return, an optional within-line residual correction and a separate hand-set stopping rule. I predict failures by four edges. No generated reply, release decision or paid run.
+
+## 2026-12-27 12:38:19 UTC • Register MARQUETRY • choosing a task when both subjects are familiar
+
+[Design and thresholds](MARQUETRY.md). Two questions on the same screen, four crossing answers, then explicit withdrawal. Compare equal training and size with the associated word's own context returning to the action decision versus a mean. One current inside the same recurrent transition. Keep the original frozen assessment and added-GRU comparison. No new data source or spending.
+
+## 2026-12-27 12:34:39 UTC • TREADLE, BUTTONHOLE • all starts and replay
+
+New-account pairs out of 96 changed from 3 / 5 / 4 to 64 / 83 / 56 with extra weights and 71 / 84 / 65 with the same weights trained with 15 live currents. Third-start reworded facts fell 12→8 of 48. No complete candidate. [First failures](BUTTONHOLE.md). The first [THREADER2](THREADER2.md) full-author job stopped in the pre-exam parity assertion. The new output had three extra examiner-only fields absent in the original file. Excluded exactly these new keys when comparing to Carry. Still require every inherited field, state hash and noiseless start identically. No scored answer or fit change.
+
+## 2026-12-27 12:32:24 UTC • LATCHKEY • strong improvement in where to look for a new word
+
+Both intended word sites, new items 12 / 22 / 22 → 96 / 96 / 94 of 96. Invented names 32 / 27 / 25 → 96 / 96 / 93. This gain disappears with an unrelated bank. Matched GRU also passes. Only 3 / 3 / 0 paired actions AND sites on two competing invented names. [All results and admissions](LATCHKEY.md). Keep all three starts in the free answer test. No permission decisions or intention scores were improved by this intervention.
+
+## 2026-12-27 12:25:09 UTC • LATCHKEY register • word competition and existing associations
+
+[Frozen diagnostic](LATCHKEY.md) on current author and matched GRU changes. Does the 64-output strength of a word's first link tell the trained selector which new object matters? Compare with unchanged, identical, flat and unrelated currents. No optimiser, practice examples, answers or stored word tape. I expect a narrow gain, and poor separation of two equally familiar items. Full free trial conditional on independent gains in both new sets. Keep the original admissions and failures.
+
 ## 2026-12-27 12:21:53 UTC • CANTICLE • direct instruction helps, many incoherent uses, old stories worse
 
 All six 640-update arms are complete and independently replayed. [Results](CANTICLE.md) and side-by-side reader checked. Paired use of the actual problem raised quoted solutions from 28 / 15 / 21 to 38 / 25 / 34 of 144. The same authors got 20 / 5 / 8 on retellings. Only 2 / 0 / 0 complete triples on quotes and zero on retellings. My positive triple prediction failed. All three lost earlier familiar story scores. Do not replace Mixed.

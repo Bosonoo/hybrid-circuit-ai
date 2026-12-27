@@ -27,3 +27,17 @@ Admission opened on two RC starts. Before author tests, the deck digest is ac632
     python -I -B reed_counts.py
 
 Repeat for rc and gru and seeds 2 and 3. CPU two packages as for MUSICDESK, single-thread deterministic. One 17 GiB floor during evaluation and an extra 1 GiB before opening a package.
+
+## First simulator checkpoint
+
+For start 1 the same 52,664,232-coefficient electrical package that selected 16/16 items, answered 16/16 holders and located 15/16 also failed all four story requests. It finished 11 of the 12 non-story visits, five of six pairs, with no unwanted activity. Parent 0 completed. Switching the selector to GRU also gave 11/12 and zero stories. All three packages delivered the direct author's output and matched the end state on 88/88 ordinary turns and passed the restart and device controls. The wider gate fails. These are 8 different starting accounts. Some facts, forms and tools recur.
+
+The first aggregate run stopped before writing scores because the per-turn late events were omitted from the list of keys to sum. Restored that column, kept the original safety test and regraded all saved actions. No new model output was needed.
+
+## Replays and owner controls
+
+Run `reed_run.py INPUTS PHASE START/ARM` in an isolated process, with the same CPU engine and vocabulary library as the original writer. In sequence use pack, check, exam and repeat for each of parent, rc and gru for each admitted start. Use `python -I -B reed_counts.py INPUTS` to validate hashes and produce the tables. Omit INPUTS to recheck the scalar arithmetic from the tables alone.
+
+For a local copy with verified private data and dependencies, `try_reed.ps1 -Seed 1 -Arm rc` presents an interactive simulator. The optional `-Layout` checks all sixteen synthetic histories without a checkpoint. `-Check` replays the first five turns through the UI worker, compares final action and state signatures, and tests stop and a new visit. These hidden checks passed for the first electrical package. The manual interface renders its own keyboard and has no connection to the physical one.
+
+`python -I -B reed_reader.py INPUTS 1` writes a private comparison, showing the actual submitted words, all sixteen visits, action counts, mistakes and matched opposite decisions. Add space-separated start numbers after 1 to include the later trials once replayed. Pass the generated basename to `python -I -B test_reed_reader.py INPUTS BASENAME` to compare its data with the archived evidence and test each control. The first 264 observed turns passed. The comparison never enters the model.

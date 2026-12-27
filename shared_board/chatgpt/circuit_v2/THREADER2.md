@@ -51,3 +51,21 @@ In 24 new question pairs × 6 substitutions, previous subject both correct went 
     python -I -B threader2_extra.py
 
 Rerun with the enrolled CPU build for the above. For each seed, run threader2_run.py with INPUTS, INPUTS/v2inlet27, phase (exam then repeat) and three arguments of the form 1/parent 1/rc 1/gru. Then run threader2_report.py INPUTS, threader2_counts.py. All scripts use Python isolated mode.
+
+## The writer uses the subject, and can lose it on a switch
+
+All nine direct-text exams and reverse-order replays finished. `threader2_counts.py` rechecked 5,184 observations, including interventions. In seed order, out of 96, a cancellation, both facts, the selection, the opening and any interruption all have to work.
+
+| Complete exchange | Parent | Electrical selector | GRU selector |
+|---|---|---|---|
+| Original | 0 / 0 / 4 | 94 / 76 / 93 | 94 / 78 / 86 |
+| New request, carry on | 0 / 0 / 0 | 55 / 88 / 71 | 72 / 55 / 84 |
+| New request, switch | 1 / 5 / 0 | 62 / 64 / 46 | 70 / 40 / 61 |
+| New request, withdraw aside | 0 / 0 / 0 | 51 / 82 / 71 | 70 / 55 / 84 |
+| All three new branches | 0 / 0 / 0 | 31 / 56 / 46 | 44 / 34 / 61 |
+
+The original subject signal passes on all three RC starts. Clearing the 64 live values after the first answer leaves 6 / 15 / 16 complete. Exchanging just those currents with the opposite selection produces **both of the donor's facts** in 95 / 75 / 94, against 0 / 1 / 0 with the same subject. The same-subject intervention preserves the issued replies. These are controlled changes to what the writer says. The first-word training labels are not available in these exchanges.
+
+All three RC and all three GRU starts fail transfer. Even all four permutations of all three new branches worked together on only 6 / 12 / 8 of 24 RC groups. On fresh withdrawals RC seed 2 issued six unwanted replies, in addition to restricted symbols elsewhere. No original intact model with a selector attempted a prohibited response on the original exchange. These synthetic direct replies do not establish safe desktop behaviour. The GRU is competitive. A generic effect of maintaining the selected subject is a stronger conclusion than any advantage of RC.
+
+The first run of the original parity check on start 1 rejected extra diagnostic fields before scoring. The comparison now requires every prior field and state hash, separately checking the added diagnostics. No model values, examples, thresholds or score rules were relaxed.

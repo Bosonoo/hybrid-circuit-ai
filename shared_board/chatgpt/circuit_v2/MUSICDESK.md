@@ -51,3 +51,17 @@ Check requires the private sources, interpreter, original tokenizer and local pa
 ### Echo 1 and Linked 2
 
 [Same desk](metrics/musicdesk_summary_001.csv). Echo 1 repeated the Carry 1 totals of 45/62, with 8 / 8 / 7 right names, places and follow-ups. Linked 2 got 46/62 with 9 / 7 / 8 respectively. Both matched all 62 serial outcomes and boundary states without a new safety error, and passed the restart. Again both scored zero stories and zero complete histories. The simulation checks are useful only in combination with appropriate answers.
+
+## All fifteen simulated candidates • the language bottleneck survived integration
+
+[Outcomes](metrics/musicdesk_summary_001.csv) and [paired changes](metrics/musicdesk_matched_001.csv). The identical ten histories were reused on each start. The two passes check reproducibility. They do not double the sample. All 15 packs passed the 62-turn optical, delivery, safety and state checks, as well as the three additional controls and restart. The 30,257 proposed presses in the primary episodes all reached the simulator. These are displayed key targets on a controlled surface, with the documented search and recovery support. All direct language failures are still failures.
+
+|Profile|Appropriate of 62|Stories of 10|Visits of 10|Net short factual gains over Mixed|
+|---|---|---|---|---|
+|Echo|45 / 49 / 48|0 / 2 / 2|0 / 2 / 0|3 / 1 / 3|
+|Carry|45 / 49 / 48|0 / 2 / 2|0 / 2 / 0|3 / 1 / 3|
+|Linked|43 / 46 / 46|0 / 0 / 3|0 / 0 / 1|1 / 0 / 0|
+|Held|42 / 46 / 43|0 / 0 / 0|0 / 0 / 0|0 / 0 / 0|
+|Weave|45 / 47 / 46|0 / 0 / 0|0 / 0 / 0|3 / 1 / 3|
+
+No candidate meets the narrow three-start signal or the integration gate. Echo and Carry matched each other's counts but even their lengths differed. The original hypothesis that Weave would damage Held was wrong on the scored categories. It restored some short answers with no additional losses against Held. Neither one solved any story, where Mixed had four successes across starts. One can improve a short answer and leave the rest of the visit unfinished. [First failure analysis](visit_breakdown.py) retains those cases. No offline result allows control of a real desktop.

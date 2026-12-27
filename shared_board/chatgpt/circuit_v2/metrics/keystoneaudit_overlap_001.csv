@@ -1,3 +1,7 @@
 seed,arm,mode,n,passed,problem,foreign,unmatched,action,effect,both,complete_lesson,wrong_lesson,intro,wrong_intro,stated,fitted,passed_problem,passed_foreign,passed_unmatched,passed_action,passed_effect,passed_both,passed_complete_lesson,passed_wrong_lesson,passed_intro,passed_wrong_intro,passed_stated,passed_fitted
 1,after,both,48,15,14,14,20,14,19,9,5,0,16,0,0,14,10,4,1,12,15,7,5,0,0,0,0,10
 1,before,both,48,20,26,5,17,22,25,18,14,0,45,0,29,26,18,2,0,19,20,14,14,0,20,0,20,18
+2,after,both,48,12,15,18,15,13,14,5,1,0,5,0,0,15,6,6,0,6,9,3,1,0,0,0,0,6
+2,before,both,48,12,23,14,11,12,11,8,5,1,44,1,36,23,10,2,0,10,9,7,5,0,12,0,12,10
+3,after,both,48,25,30,9,9,23,24,17,13,0,8,1,0,30,21,4,0,21,21,16,13,0,0,0,0,21
+3,before,both,48,27,41,0,7,29,27,25,20,0,48,0,41,41,27,0,0,25,24,22,20,0,27,0,27,27

@@ -1,0 +1,8 @@
+seed,task,base,arm,metric,n,before,after,up,down,net
+1,causal,named,linked,reviewed,48,35,43,8,0,8
+1,causal,named,linked,complete,48,35,43,8,0,8
+1,causal,named,linked,automatic,48,42,44,2,0,2
+1,causal,named,linked,fresh,48,1,0,0,1,-1
+1,causal,named,linked,usual,48,34,43,9,0,9
+1,causal,named,linked,reviewed_pairs,24,13,20,7,0,7
+1,causal,named,linked,complete_pairs,24,13,20,7,0,7

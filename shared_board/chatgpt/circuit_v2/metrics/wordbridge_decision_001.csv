@@ -1,0 +1,7 @@
+seed,arm,joint,new,keep,recombine,transfer,passed
+1,rc,0,2,0,0,0,0
+1,gru,4,1,0,0,0,0
+2,rc,1,0,0,0,0,0
+2,gru,0,0,0,0,0,0
+3,rc,2,0,1,0,0,0
+3,gru,3,0,1,0,0,0

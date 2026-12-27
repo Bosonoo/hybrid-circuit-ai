@@ -12,3 +12,25 @@ The original [BROCADE](BROCADE.md) rule tests a name plus an object, an action s
 ## First paired read
 
 50 distinct outputs across 96 Both decisions, cross-checked against each source. The published automatic scores stay at 12 and 13. With the additional problem and resolution check the electrical and GRU selectors pass 6 and 5 of 48. Only 1 and 0 opposed pairs, 4 and 5 full visits, neither both visits of any pair. One success apiece without exact reuse of both its practice problem and outcome. I rejected three examples about a missed bus, two that confused a destination with its door and a garbled continuation among the electrical automatic passes. Two decisions were borderline. This is an assistant judgement masked by output identity, with prior exposure to examples, pending independent judgement. The offline reader verifies the same texts and lets another reader judge first.
+
+## All six replays checked
+
+The same 48 requests were used for each start. Across 288 responses there were 157 distinct combinations of cue, requested facts and output. The aggregate counts retain the repeats. The table counts the original automatic decisions, the independent reading, cases passing only one, and whether both opposing stories work on the same account. The full visit also requires the earlier exchanges, the withdrawal and no fault. The comparisons are repeated on the same cases. They do not estimate success on ordinary user requests.
+
+|Selector and start|Automatic /48|Reviewed /48|Automatic only|Reviewed only|Story pairs /24|Visits /48|Visit pairs /24|Reviewed without both practice sentences|
+|---|---|---|---|---|---|---|---|---|
+|RC 1|12|6|6|0|1|4|0|1|
+|RC 2|10|5|7|2|0|5|0|0|
+|RC 3|22|16|8|2|0|11|0|1|
+|GRU 1|13|5|8|0|0|5|0|1|
+|GRU 2|11|6|7|2|1|5|1|1|
+|GRU 3|20|15|7|2|0|15|0|2|
+
+The electrical author solved 27 of 144 requested problems by this reading, with just **one of 72** pairs and zero successful pairs of full visits. Twenty-five of those 27 used the practice problem and matching effect verbatim under the word comparison. Some unusual solutions do count. An improvised shade can help someone read in the sun, and a message written on an odd surface can still help someone who actually reads it. Lighting a sheet of paper does not by itself resolve a missed bus. I treated ambiguous destinations as unresolved. This is a masked assistant review with prior familiarity. An independent human review is outstanding.
+
+[Original automatic counts](metrics/bookcloth_summary_001.csv) · [Reviewed totals](metrics/errand_summary_001.csv) · [Reader decisions](metrics/errand_judgements_001.csv) · [Overlap](metrics/errand_overlap_001.csv). From the private verified replays, run the following to rebuild the comparisons and offline reading cards. Use the content-addressed filename it prints for FILE. Only the last line is needed to verify the public arithmetic.
+
+    python -I -B errand_counts.py INPUTS
+    python -I -B errand_reader.py INPUTS 1 2 3
+    python -I -B test_errand_reader.py INPUTS FILE
+    python -I -B errand_counts.py

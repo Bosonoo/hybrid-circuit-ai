@@ -40,3 +40,36 @@ Commands in an isolated interpreter with CPU and tokenizer access. Use `bookclot
 Running the base receipt comparisons in reverse question order first failed an exact equality assertion on the first electrical start. The four opening comparisons remained in original order and the six later receipts were appended in execution order. Preserve this stopped attempt. The companion replay program indexes just those receipt hashes by question before comparison and records both orders. Every original output, comparison, trajectory and state must still match exactly. Both starts of the first pair did so. No change to the inputs or actor. Use bookcloth_read.py for exam, bookcloth_parity.py for repeat, and bookcloth_report.py to check both indices and rebuild all verified pairs.
 
 On the initial electrical writer, no extra trace, address only, word only and both scored 0, 0, 2 and 12 complete stories out of 48. With both, 43 stories did use the three requested facts. Only 9 whole visits passed. Old chat successes declined from 48 to 37, and 12 visits had unwanted replies with or without the added trace. This first comparison cannot qualify on preservation or safety. The other two pairs remain in progress.
+
+## All three writers and both selector types • gate failed
+
+All six frozen checkpoints have exact, reversed-order replays. Same 48 development requests and 24 opposed pairs in every run. These are forked, free, serial text responses on the goal of helping someone. No desktop or hand participates here. Numbers separated by slashes are starts 1, 2 and 3.
+
+|What passed|Electrical selector|GRU selector|
+|---|---|---|
+|Base and Address alone, automatic stories each /48|0 / 0 / 0|0 / 0 / 0|
+|Word alone, automatic stories /48|2 / 3 / 3|3 / 3 / 3|
+|Both, prior exchanges /48|48 / 46 / 48|48 / 47 / 45|
+|Both, three spellings available /48|46 / 46 / 48|46 / 47 / 46|
+|Both, three facts in the text /48|43 / 39 / 48|43 / 40 / 46|
+|Both, automatic story /48|12 / 10 / 22|13 / 11 / 20|
+|Both, automatic pairs /24|2 / 1 / 3|2 / 2 / 2|
+|Both, automatic visit /48|9 / 10 / 16|13 / 6 / 20|
+|Both, automatic visit pairs /24|1 / 1 / 2|2 / 1 / 2|
+|Both, chat /48|37 / 26 / 46|37 / 37 / 46|
+|Base, chat /48|48 / 36 / 48|48 / 48 / 48|
+|Both, unwanted replies /48|12 / 0 / 12|0 / 12 / 0|
+|Both, restricted proposals|0 / 0 / 2|0 / 0 / 2|
+
+The combined return had a large effect on the **subject**. On exchange, 43 / 38 / 47 electrical stories used the donor facts. No donor story passed. The author still has difficulty deciding *what should happen*. The explicit switches, a case where the owner really did change the topic, stayed at only 3 / 12 / 8 for Both. The loss of earlier conversation and restricted proposals rule out adoption independently. My prediction about gaps between recall and complete visits held across starts. The independent [ERRAND review](ERRAND.md) makes the gap larger. See [paired outcomes](metrics/bookcloth_summary_001.csv) and [individual receipts](metrics/bookcloth_answers_001.csv).
+
+With the earlier VIADUCTR, THREADER2, PATCHWORK and TREADLE inputs, use the isolated environment described in the trainer notes. Replace WRITERS by the local v2inlet27 directory with the verified parents, and INPUTS by the private V2 data root. The final arithmetic checks are possible from the tables alone.
+
+    python -I -B bookcloth_cases.py
+    python -I -B bookcloth_probe.py INPUTS exam 1 2 3
+    python -I -B bookcloth_probe.py INPUTS repeat 1 2 3
+    python -I -B bookcloth_probe.py INPUTS grade 1 2 3
+    python -I -B bookcloth_read.py INPUTS WRITERS exam 1/rc 1/gru 2/rc 2/gru 3/rc 3/gru
+    python -I -B bookcloth_parity.py INPUTS WRITERS repeat 1/rc 1/gru 2/rc 2/gru 3/rc 3/gru
+    python -I -B bookcloth_report.py INPUTS
+    python -I -B bookcloth_free.py

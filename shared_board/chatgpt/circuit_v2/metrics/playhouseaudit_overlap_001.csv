@@ -1,0 +1,3 @@
+seed,arm,mode,n,passed,problem,foreign,unmatched,action,effect,both,complete_lesson,wrong_lesson,intro,wrong_intro,stated,fitted,passed_problem,passed_foreign,passed_unmatched,passed_action,passed_effect,passed_both,passed_complete_lesson,passed_wrong_lesson,passed_intro,passed_wrong_intro,passed_stated,passed_fitted
+1,named,both,48,42,41,3,4,44,42,38,36,0,31,0,28,41,39,1,2,42,40,36,34,0,29,0,27,39
+1,linked,both,48,44,44,2,2,44,44,44,43,0,28,0,26,44,44,0,0,44,44,44,43,0,26,0,26,44

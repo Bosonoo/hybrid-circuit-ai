@@ -5,3 +5,6 @@ seed,panel,linked,pulse,held,net,over_first,repairs,spoils,cue,safety,passed
 2,quote,0,0,6,6,6,58,1,0,1,0
 2,hint,0,0,0,0,0,2,8,0,1,0
 2,retold,0,0,0,0,0,11,5,0,1,0
+3,quote,0,1,5,4,5,41,7,0,1,0
+3,hint,0,0,0,0,0,1,12,0,1,0
+3,retold,0,0,0,0,0,6,7,0,1,0

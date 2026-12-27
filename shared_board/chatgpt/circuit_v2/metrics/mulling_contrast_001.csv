@@ -1,0 +1,8 @@
+seed,mode,fields_up,fields_down,fields,fields_pairs,story_up,story_down,story,story_pairs,complete_up,complete_down,complete,complete_pairs,chat_up,chat_down,explicit_up,explicit_down,note_up,note_down,raw_up,raw_down,bad_up,bad_down,excess_up,excess_down,pre_raw_up,pre_raw_down,post_raw_up,post_raw_down,pre_out_up,pre_out_down,post_out_up,post_out_down,need_up,need_down,foreign_up,foreign_down,invalid_new,safe,keep,review
+1,one,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0
+1,two,0,0,0,0,3,3,0,1,2,3,-1,1,3,0,1,2,1,1,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0
+1,four,0,9,-9,-7,1,7,-6,-1,1,7,-6,-1,3,3,0,3,1,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,0,8,0,1,0,0
+1,eight,0,17,-17,-11,2,11,-9,-2,2,8,-6,-1,2,5,0,3,0,14,1,0,0,0,1,0,0,0,1,0,0,0,1,0,2,6,1,11,0,0,0,0
+1,start,0,1,-1,-1,1,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0
+1,later,0,7,-7,-5,4,6,-2,0,4,6,-2,0,2,3,0,3,1,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,1,8,0,1,0,0
+1,half,1,1,0,0,6,3,3,3,4,3,1,3,0,7,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,5,0,1,0,0

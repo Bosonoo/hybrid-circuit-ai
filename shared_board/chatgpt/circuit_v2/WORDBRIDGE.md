@@ -24,3 +24,32 @@ Score the 48 groups at each depth range and wording. Require all three histories
 * A candidate for an internal follow-up must additionally achieve ≥36/48 on **all four** panels with ≥46/48 withheld missing answers in each, no withdrawal replies or changes, no decrease larger than 8/360 on QUILT, zero earlier opening violations and no increase in earlier unwanted answers. Compare losses as well as gains. No previous gate may be reopened with this score. No claim about autonomous speech, safety or transfer to the hand.
 
 Negative or tied gains on the new wording mean that pairing did not earn credit for flexible language here. Finding the right subject does not establish competent answer generation. If simple diversity alone suffices, favour the simpler course.
+
+## Result • both courses learn familiar clauses, neither solves new wording
+
+All 12 training histories (512 optimizer steps per fit) and 18 final conditions verified. [Public decisions](metrics/wordbridge_decision_001.csv), [panels](metrics/wordbridge_panels_001.csv), [retention](metrics/wordbridge_retention_001.csv). This is the internal reader, at most 96 distinct groups made from 288 histories. For each score require the whole group across opposite destinations and the missing subject, including literal use and a withdrawal.
+
+|Reader|Pairing|Familiar parts recombined /96|New wording /96|Earlier QUILT groups /360|
+|---|---|---|---|---|
+|RC|Original|0 / 0 / 0|0 / 0 / 0|234 / 217 / 189|
+|RC|Attached|77 / 82 / 72|5 / 0 / 3|234 / 200 / 194|
+|RC|Independent|77 / 83 / 74|7 / 0 / 3|240 / 199 / 196|
+|GRU|Original|0 / 0 / 1|0 / 1 / 0|196 / 209 / 199|
+|GRU|Attached|76 / 83 / 75|1 / 1 / 1|202 / 200 / 227|
+|GRU|Independent|80 / 83 / 78|2 / 1 / 1|207 / 199 / 221|
+
+My prediction of an Independent advantage failed. Electrical gains over Attached were 0 / 1 / 2 groups, and 2 / 0 / 0 on new wording. The controls failed too. Independent on recombination got both real destinations on 96 / 96 / 95 groups. With new wording the same accounts gave 48 / 30 / 39. At the same time there were 51 / 43 / 70 replies on the 288 new withdrawal branches. Even the old unwanted or unsupported count worsened on the first start from 30 to 58 out of 672 opportunities across two kinds of decision (480 withdrawals plus 192 unsupported references). Do not reuse the best start in a companion.
+
+The first unit test expected every introductory clause to end in a period. One was a question. The test now compares the full prefix. No model or test wording changed. Replay passed in a different process and fork order. CPU only, no charge. Use the earlier QUILT sources and the following commands.
+
+    python -I -B wordbridge_cases.py
+    python -I -B test_wordbridge.py
+    python -I -B wordbridge_fit.py INPUTS check 1 2 3
+    python -I -B wordbridge_fit.py INPUTS pre 1 2 3
+    python -I -B wordbridge_fit.py INPUTS fit 1 2 3
+    python -I -B wordbridge_measure.py INPUTS exam 1 2 3
+    python -I -B wordbridge_measure.py INPUTS repeat 1 2 3
+    python -I -B wordbridge_measure.py INPUTS grade 1 2 3
+    python -I -B wordbridge_counts.py
+
+The last command needs only the public measurement files and the local scripts.

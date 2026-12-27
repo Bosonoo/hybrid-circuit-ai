@@ -40,3 +40,33 @@ All three met the narrow admission test. As predicted the longer retellings were
     python -I -B distaff_sense.py INPUTS repeat 1 2 3
     python -I -B distaff_sense.py INPUTS report
     python -I -B distaff_sense.py verify
+
+## Finished • the quotation mattered more than the duration
+
+Compare the same instrument in three different situations. Give a phrase from the problem, a short hint or a rewording. The writer has to choose and use the right action, with an appropriate effect. The action and outcome marks are automatic and the problems are from practice. Repetition of the same problem under another name counts on these development screens.
+
+| Request | Pulse, correct of 144 | Held, correct of 144 | Repaired | Spoiled | Held, all three of 48 |
+| --- | --- | --- | --- | --- | --- |
+| Quoted | 46 / 29 / 33 | 83 / 86 / 67 | 49 / 58 / 41 | 12 / 1 / 7 | 10 / 6 / 5 |
+| Hint | 17 / 10 / 14 | 6 / 4 / 3 | 1 / 2 / 1 | 12 / 8 / 12 | 0 / 0 / 0 |
+| Retold | 19 / 6 / 11 | 17 / 12 / 10 | 14 / 11 / 6 | 16 / 5 / 7 | 0 / 0 / 0 |
+
+Even on quotations, Pulse already had 2/0/1 three-way groups and Linked had 2/0/0. The gains of 8/6/4 over Pulse missed the minimum of 12 each. With a hint, the signal at the start sometimes worked better. On ordinary familiar requests, compared with Linked, Held lost 10/6/7 story successes. All six missed at least one legacy requirement. Outside these purpose trials there were also unwanted replies or vocabulary problems. The quotation improvement does not qualify the approach for adoption. In particular it does not show an ability to infer and keep a novel purpose.
+
+All six 640-step fits resumed exactly over ten updates. Same practice exposure by tokens within each start and 4,726,939 adjusted coefficients for either duration. The trained writer had 52,692,637 coefficients. Final fit phase times were 302/262/234 s for Pulse and 268/235/213 s for Held. Each exam and independent repeat took between 163 and 212 s. Peak CUDA allocation was below 1.6 GiB. No rented compute. Exact time, step count, source and checkpoint hashes in distaff_runs and distaff_curve. The 4,320 short exchanges, 1,728 branched visits and 1,152 earlier visits include repeats. Preserve all gates, counts and separate components.
+
+### Reproduce the writing and compare the actual outputs
+
+For I in 1, 2, 3 use the private study root for INPUTS and its v2inlet27 directory for INLET. Run one start at a time. First run the sensory preparation above.
+
+    python -I -B distaff_train.py INPUTS INLET check I
+    python -I -B distaff_train.py INPUTS INLET pre I/pulse I/held
+    python -I -B distaff_train.py INPUTS INLET fit I/pulse I/held
+    python -I -B distaff_read.py INPUTS INLET exam I/pulse I/held
+    python -I -B distaff_read.py INPUTS INLET repeat I/pulse I/held
+    python -I -B distaff_report.py INPUTS INLET report I/pulse I/held
+    python -I -B distaff_counts.py
+    python -I -B three_problems.py INPUTS canticle,distaff 1 2 3
+    python -I -B test_three_problems.py INPUTS three-problems-5184-97ead20434f6.html
+
+The last two steps produced and tested an offline comparison in v2mixingstudio/reading. The 5,184 free replies come from 432 matched histories with three alternatives and four writer settings. Inspectors can hide the scores before comparing actual stories. No requests, stories or screenshots of the screen are required to rerun distaff_counts.py from the shared results.

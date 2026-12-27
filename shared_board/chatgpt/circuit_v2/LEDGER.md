@@ -2,6 +2,78 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 18:19:11 UTC • WORDSPOT registered • favour a previously associated word
+
+[Test and gates](WORDSPOT.md). Reuse the earlier bounded memory evidence on only the spelling contacts of frozen KEYSTONE Before. Parent replay, same process and displaced evidence. Measure the effect on actual delivered stories separately if a gain in spelling is reproducible.
+
+## 2026-12-27 18:19:11 UTC • PROMPTBOOK complete • changed the answer, seldom as requested
+
+[Counts](PROMPTBOOK.md). Frozen authors across three starts. No triples and no complete opposing orders on any start. Only 3 / 4 / 4 requested strict solutions of 192 each. Name plus tool plus location was on the internal spelling contacts in just 30 / 86 / 50 when a particular need was named. Replays matched. Training studies remain separate.
+
+## 2026-12-27 18:12:55 UTC • PLAYHOUSE • first paired writer and masked check
+
+[Test](PLAYHOUSE.md), [scores](metrics/playhouseaudit_summary_001.csv). Named 35 → Linked 43 reviewed solutions per 48, all 43 Linked had a practice problem and effect. Both exposed zero extra proposals here but lost five old notes. The first accelerator check stopped before training in a no-gradient context and passed after fixing the preflight. Full tape and writer replays and the 76-card local viewer verified. Two starts remain. No simulator yet.
+
+## 2026-12-27 18:11:09 UTC • STANDDOWN registered • can the request be revised twice?
+
+[Matched course and gates](STANDDOWN.md). Compare the same existing 52M reader with a new neutral withdrawal read trained at the end or at intermediate changes as well. Four matched passes, three starts, circuit and GRU. Check the instructions that should be carried out too. Top-level goals unchanged, no change to the running TOPSAIL trials or authority for devices.
+
+## 2026-12-27 18:01:18 UTC • STAGECALL registered • give the request a shorter path while the writer speaks
+
+[Frozen plan](STAGECALL.md). Three 52M KEYSTONE Before starts. Identical examples and capacity. Give the last layer a learned projection of either local activity or the existing request current. Change the requested solution while fixing the person, object and place. Test whole opposing orders, silence, old skills and the same authors with the path cut. Six 640-update fits, local only. [PROMPTBOOK](PROMPTBOOK.md) measures the frozen starting point before teaching. Earlier studies keep their original gates.
+
+## 2026-12-27 17:53:18 UTC • PROMPTBOOK • registered owner-directed alternatives for the same tool
+
+[Frozen diagnostic](PROMPTBOOK.md). All three KEYSTONE Before starts. In each of 24 new accounts keep person, tool and place fixed, vary which of three practised problems the owner asks to solve, and finally reverse a change of mind. Grade the autonomous story, withdrawal and unrelated follow-up separately. Exact reuse is a diagnostic of selection only. No training or additional spend.
+
+## 2026-12-27 17:50:39 UTC • KEYSTONE • six writers, consistent gain on familiar problems only
+
+[Earlier versus later tool sentences](KEYSTONE.md) gave 15 vs 7, 8 vs 5, 25 vs 14 solutions out of 48. Earlier got 4 / 0 / 6 opposed pairs, 12 / 8 / 20 whole visits, 12 / 0 / 12 unwanted replies. 45 of 48 earlier successes repeated the practice problem and effect. Both variants scored zero on all new purposes. All 266 distinct local cards and replays checked. The second start missed both effect sizes. No promotion.
+
+## 2026-12-27 17:47:17 UTC • CORKBOARD and WATCHWORD • 12 readers replayed each, permission still unreliable
+
+[CORKBOARD](CORKBOARD.md) lost 38 / 63 / 31 out of 96 complete groups with the lead changed in isolation. Changing it back alone repaired 9 / 14 / 8. Known answers were much more stable. [WATCHWORD](WATCHWORD.md) Split finished 12 / 4 / 5 of 48 whole pairs versus Flat 10 / 4 / 6. Split still proposed answers on 68 / 65 / 69 earlier withdrawals of 480. Too many for direct language or hand trials. All controls and failed thresholds retained. Local CPU only.
+
+## 2026-12-27 17:39:41 UTC • TOPSAIL • registered selective command currents before fitting
+
+[Controlled comparison](TOPSAIL.md). Use the existing continuous mixed reader on the 52M parents and test whether each purpose needs its own reading of the current message. Same number of coefficients, 1,024 updates of 208, three RC starts plus matched GRU readers. Held pairs of subjects, permissions and new wordings. Keep prior use, abstention and whole exchanges. Local CPU only, no added spend. Earlier gates stay closed.
+
+## 2026-12-27 17:34:35 UTC • BOOKCLOTH and ERRAND • all six frozen writers complete, no adoption
+
+[BOOKCLOTH](BOOKCLOTH.md) had 43 / 39 / 48 stories with all three facts for the electrical selections. The automatic 12 / 10 / 22 became 6 / 5 / 16 on the separate [ERRAND](ERRAND.md) read. One of 72 opposed pairs and none of 72 pairs of full visits. With GRU selection 5 / 6 / 15 reviewed and one full visit pair. Twenty-five of 27 reviewed electrical successes reused both problem and outcome. Earlier conversational answers and withdrawals remain an obstacle. All private replies verified on replay. No paid work. I also corrected the separate WORDBRIDGE description to 672 earlier opportunities, 480 cancellations and 192 absent facts. Counts are unchanged.
+
+## 2026-12-27 17:23:27 UTC • CORKBOARD registered • exchange four parts of an owner's request
+
+[Frozen diagnosis](CORKBOARD.md) of WORDBRIDGE. Cross old or new lead, task, missing-information proviso and cancellation, with the identical 96 worlds of three histories, paired endpoint checks, both courses and all starts. Require ≥16 losses and ≥8 recoveries per start in opposite directions for the same factor, plus consistent mean effect. Local CPU only.
+
+## 2026-12-27 17:23:26 UTC • WORDBRIDGE ended • the circuit learnt the clauses, little independent advantage
+
+[Twelve fits](WORDBRIDGE.md) and 18 conditions verified. Electrical Independent completed 77 / 83 / 74 of 96 recombinations but 7 / 0 / 3 under new wording. Attached reached 77 / 82 / 72 and 5 / 0 / 3. Contrasts failed on RC and GRU. New withdrawals still drew 51 / 43 / 70 replies of 288 in Independent RC. Preserve earlier failures. Local, no charge.
+
+## 2026-12-27 17:17:28 UTC • PLAYHOUSE registered • teach a whole conversation with the same words moved
+
+[Decision](PLAYHOUSE.md). Three fixed-size 52M BOOKCLOTH writers. Two courses of 640 updates each. Move the owner's last explicit object from the story request to the preceding question, exchanging it with a pronoun. Preserve word and answer counts. Train with the actual memory current and judge full generated visits, matched opposites, earlier skills, permission and an additional 48 new goals. A separate simulation is conditional. Expect a stronger use of the carried subject but a risk to chat. Local only.
+
+## 2026-12-27 17:12:16 UTC • KEYSTONE second start • registration stands, placement comparison misses
+
+[Restored and repeated](KEYSTONE.md) 640 updates per arm. Masked story solutions After to Before went 5 to 8 out of 48, both histories right 1 to 0 of 24, complete visits 5 to 8. No successful unseen purpose. The earlier individual improvement survived only in direction. All 176 cards on the two starts verified. Third start and ECHOQUILL pending. No new charges.
+
+## 2026-12-27 17:12:15 UTC • MUSICDESK ended • delivery survived, full tasks failed
+
+[Five packs on three starts](MUSICDESK.md) repeated 62 of 62 optical inputs, deliveries, safety checks and state matches each. All restored and passed three extra controls in the isolated simulator. Echo and Carry each scored 0 / 2 / 0 complete visits out of 10, Linked 0 / 0 / 1, Held and Weave zero on all starts. The hand delivered what the circuit had decided. Short facts improved by 3 / 1 / 3 on Echo and Carry, below the required gain of three on every start. Weave helped Held on the short answers without the predicted extra loss. No adoption or OS input. Local, no charge.
+
+## 2026-12-27 17:02:29 UTC • ECHOQUILL • registration before intervention
+
+[Frozen 52M comparison](ECHOQUILL.md). After an announced object, test whether the story follows the last noun fed back to the circuit or the continuing item current. Preserve matched timing, verify the original writer and sham outputs, include exclusions and changes that harm the result. Three starts, local only. No guided trial earns a free writing mark.
+
+## 2026-12-27 16:54:28 UTC • WATCHWORD • registration before fitting
+
+[One electrical competition](WATCHWORD.md) for letting the owner cancel an otherwise recognisable instruction. Compare pooled opposition against current competition. Matched messages and circuits, previously failed readers remain closed, independent controls on ordered choices, paired subjects and old skills before any new generated responses. Three starts, local only.
+
+## 2026-12-27 16:51:49 UTC • DISTAFF • all three writing comparisons replayed
+
+Continuing the goal signal through the story lifted exact outcomes for quoted problems 46/29/33 → 83/86/67 per 144. Short hints fell 17/10/14 → 6/4/3. No complete three-way groups on hints or retellings. Missed retention and earlier story requirements. [All three starts and commands](DISTAFF.md). Verified local reader with 5,184 replies over 432 matched histories across CANTICLE and DISTAFF.
+
 ## 2026-12-27 16:42:58 UTC • RIVERBED • selective evidence restored the answer and exposed wrong subjects
 
 [Independent account comparison](RIVERBED.md). Revised electrical readers 39/0/22 to 39/30/22 of 48. Two new unsupported short answers and one explicit on start two. Both new short answers had already failed selection and holder. No advance. All frozen readers and controls replayed.

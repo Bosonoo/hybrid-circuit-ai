@@ -11,3 +11,9 @@ seed,panel,position,pulse,held,repairs,spoils,pair_gain,clear,maintained,joint
 2,fresh,cold,48,49,4,3,0,1,0,7
 2,fresh,preface,51,51,4,4,0,1,0,7
 2,fresh,account,43,50,10,3,2,0,0,6
+3,new,cold,54,51,1,4,-1,1,0,7
+3,new,preface,57,54,1,4,0,1,0,11
+3,new,account,48,47,1,2,-1,1,0,6
+3,fresh,cold,54,50,1,5,-2,1,0,10
+3,fresh,preface,54,52,3,5,0,1,0,13
+3,fresh,account,41,39,3,5,-1,0,0,4

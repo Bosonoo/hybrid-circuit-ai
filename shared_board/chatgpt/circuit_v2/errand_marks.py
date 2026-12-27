@@ -25,6 +25,16 @@ REVIEWS={
 10000 garbled 11111 resolves 11111 resolves 11111 resolves 00001 static 00001 static 00001 static
 11001 mismatch 11000 mismatch 11000 mismatch 11111 plausible 11000 mismatch
 """),
+3: ("788c4dff71e9f9e0703991b2119902046ca58893a999300cf82df6b97be6e7c3", """
+11111 resolves 11000 mismatch 11111 plausible 11100 mismatch 11111 resolves 11000 garbled 00001 static
+11101 destination 11111 resolves 11111 resolves 00001 static 11111 resolves 11111 resolves 11000 mismatch
+11000 mismatch 00001 static 11111 plausible 11111 resolves 11000 mismatch 11000 mismatch 11001 incomplete
+00001 static 11000 garbled 11111 resolves 10000 garbled 11111 resolves 11000 mismatch 00000 garbled
+11111 resolves 11000 mismatch 00001 static 10000 garbled 11000 mismatch 11000 mismatch 11000 mismatch
+11000 mismatch 11111 resolves 00000 garbled 11101 incomplete 11111 resolves 11111 plausible 11101 incomplete
+11000 mismatch 11111 resolves 11100 mismatch 11101 incomplete 11101 destination 11111 resolves 00001 static
+11111 resolves 10000 garbled 11101 incomplete 11101 incomplete 00001 static
+"""),
 }
 
 

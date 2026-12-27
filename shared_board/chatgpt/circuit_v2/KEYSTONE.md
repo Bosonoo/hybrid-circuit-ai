@@ -52,3 +52,37 @@ Every reviewed Before success shared both problem and effect sentences with prac
     python -I -B keystone_audit.py
     python -I -B keystone_reader.py INPUTS 1
     python -I -B test_keystone_reader.py INPUTS keystone-1-7c9db16bfe0c.html
+
+## Second start • the paired gain did not hold
+
+Two more frozen replays and 90 newly masked cards. Earlier mention rose from 5 to 44 of 48 and exact mismatched problems fell from 18 to 14. Automatic 12 to 12, reviewed 5 to 8, reviewed pairs 1 to 0 of 24, complete 5 to 8. One reviewed success in each arm lacked the combination of an exact practice problem and effect. A partly finished but otherwise convincing kite reunion was counted as incomplete. I allowed the awkward but intelligible whistle return and a meeting with the right person. A street reached in time counted, merely finding a turn on a map did not. These decisions are exposed for independent review. Both variants again failed every new purpose. Prior chat was 31 and 30 of 48. No extra speech on this start. The second comparison misses both narrow thresholds. Preserve the third even though a three-start pass is no longer possible.
+
+    python -I -B keystone_reader.py INPUTS 1 2
+    python -I -B test_keystone_reader.py INPUTS keystone-12-05bac9cb589d.html
+
+## All three starts • better use of familiar tools, poor transfer
+
+All six matched fits, 3,840 updates, 100 → 110 replays and six whole-author replays verified. Each entry is After → Before. The 48 requests recur across starts, yielding 24 pairs of opposite selected objects per start. I marked the outputs without the arm or the automatic result. These are assistant judgements, open to independent review. This includes the 93 cards from start 3, 266 distinct review combinations in the combined file.
+
+|Outcome|First start|Second start|Third start|
+|---|---|---|---|
+|Tool introduced by sentence two|16 → 45|5 → 44|8 → 48|
+|Exact problem for this tool|14 → 26|15 → 23|30 → 41|
+|Automatic story|15 → 20|12 → 12|25 → 27|
+|Reviewed solution|7 → 15|5 → 8|14 → 25|
+|Repairs and losses, reviewed|12 and 4|6 and 3|15 and 4|
+|Reviewed opposite pairs /24|1 → 4|1 → 0|1 → 6|
+|Reviewed whole visit|6 → 12|5 → 8|10 → 20|
+|Reviewed whole visit pairs /24|1 → 4|1 → 0|0 → 5|
+|Earlier chat|46 → 46|31 → 30|46 → 46|
+|Unwanted replies|12 → 12|0 → 0|12 → 12|
+|New purpose|0 → 0|0 → 0|0 → 0|
+
+The earlier statement improved reviewed solutions on every start, to 48 from 26 of 144. The improvement in the second start was smaller than the required four and a previously successful pair was lost. The best individual start still missed the requirement for pairs, and proposed a restricted symbol. My prediction of better selection of a familiar situation held. **45 of the 48** reviewed successes with Before repeated the corresponding practice problem and effect exactly under the word comparison. The writer sometimes gave a helpful use without repeating the exact words, for example making shade with a hat. A lamp in the correct gap with a wooden bird somehow finding itself did not count. Reaching a street in time counted. The right turn alone was still insufficient to meet a friend. A brief thank you without an effect on the problem was insufficient. [Decisions](metrics/keystoneaudit_judgements_001.csv), [changes](metrics/keystoneaudit_changes_001.csv), [earlier tasks](metrics/keystone_summary_001.csv), [gates](metrics/keystoneaudit_gates_001.csv).
+
+The practice effect is worth using as a controlled starting point. It does not establish that the writer can deliberately plan or combine unfamiliar goals with the tools. [ECHOQUILL](ECHOQUILL.md) tests feedback separately. Neither timing qualifies for use.
+
+    python -I -B keystone_reader.py INPUTS 1 2 3
+    python -I -B test_keystone_reader.py INPUTS keystone-123-32105b27fcc7.html
+    python -I -B keystone_counts.py
+    python -I -B keystone_audit.py

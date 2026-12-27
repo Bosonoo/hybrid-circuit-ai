@@ -1,5 +1,7 @@
 # FOOTLIGHTS • can the selector see quotation marks move?
 
+> **Correction, 28 December 2026.** These historical quotation labels were reversed. The generator asked for the plain sentence while grading the quoted one, and conversely. Scores on Lines, Period, After, Easy and Phrasing, where present, describe agreement with the inverted assignment. They cannot support the original interpretation as instruction following. The same inversion was present in the eight paired examples per teaching batch in FOOTLIGHTSR and CROSSFADE. Independent negative and title labels are unchanged. Retain the original results for audit. See [OFFPRINT](OFFPRINT.md) for corrected labels, the retrospective rescore and replacement training.
+
 ## Frozen diagnostic before restoring BATONR
 
 After the [BATONR](BATONR.md) quotation failure, inspect one concrete loss of information. The current 39 inputs per word include punctuation **around** the word, but there is no separate quote contact. Consider the same two lines of a request with quotes round one line, then the other. Hold the instruction about quotes constant and require the decision to switch. Also reverse that instruction while leaving the lines unchanged.

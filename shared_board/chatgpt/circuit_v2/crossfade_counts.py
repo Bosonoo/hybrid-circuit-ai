@@ -58,7 +58,8 @@ def total(fits,steps,items):
                     assert t[u+"mass"]==50000000 or t[u+"majority"]==int(t[u+"mass"]>50000000)
                 if t["panel"]in ("lines","easy","phrasing"):
                     twin,=mates[t["panel"],t["j"],t["part"]^1]
-                    assert t["swap_top"]==twin["top"]
+                    assert t["swap_top"]==twin["top"]and t["swap_reject"]==twin["desired"]
+                    assert abs(t["swap_mass"]-twin["wrong"])<=2000
                     assert t["cut_top"]==twin["cut_top"]
                     partner,=mates[t["panel"],t["j"],t["part"]^2]
                     assert partner["case"]!=t["case"]
@@ -74,7 +75,10 @@ def total(fits,steps,items):
                 donor=[int(all(t["swap_hit"]for t in q))for q in subset.values()]
                 results[a,h,"cut"]=dropped
                 if h in ("lines","easy","phrasing"):
-                    assert not any(dropped)and not any(donor)
+                    # With no marks the two opposite answers see the same thing.
+                    # Swapping real marks can rescue a consistently reversed rule.
+                    assert not any(dropped)
+                    assert not any(u and v for u,v in zip(group,donor,strict=True))
 
                 off=sum(int(all(t["off_hit"]for t in q))for q in subset.values())
                 before_ok=sum(t["hit"]for t in y)

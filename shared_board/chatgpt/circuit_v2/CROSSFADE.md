@@ -1,5 +1,7 @@
 # CROSSFADE • does a learned interaction between local evidence and the request help selection?
 
+> **Correction, 28 December 2026.** These historical quotation labels were reversed. The generator asked for the plain sentence while grading the quoted one, and conversely. Scores on Lines, Period, After, Easy and Phrasing, where present, describe agreement with the inverted assignment. They cannot support the original interpretation as instruction following. The same inversion was present in the eight paired examples per teaching batch in FOOTLIGHTSR and CROSSFADE. Independent negative and title labels are unchanged. Retain the original results for audit. See [OFFPRINT](OFFPRINT.md) for corrected labels, the retrospective rescore and replacement training.
+
 ## Freeze after FOOTLIGHTSR, before the new fits
 
 The direct quote contacts in [FOOTLIGHTSR](FOOTLIGHTSR.md) sometimes moved the top location. Every four-way comparison still failed. A requested rule and the part of a message that is marked can each be predictive only **given the other**. Test two matched wiring changes to the same mixing floor before further author training. This is word selection. No story, intent, permission, action or general reasoning claim follows without a separate transfer test.
@@ -9,3 +11,22 @@ The direct quote contacts in [FOOTLIGHTSR](FOOTLIGHTSR.md) sometimes moved the t
 * Retain every FOOTLIGHTSR panel. Swap just the quote observations between matching opposites and require identical scores to presenting the donor. Cut mark input. Separately disconnect the new return. On paired Lines, Easy and Phrasing also exchange only the 24 global projections between opposite instructions on the same material and with the same marks. Measure transfer to the rival sites on initially correct cases. No such intervention enters ordinary scores.
 * Same minimums as before on each start. Require ≥36/48 Easy, ≥24 Lines, ≥20 Period, After and Phrasing, ≥12 fewer Lines with marks cut. Also require ≥16 more Lines than matched FOOTLIGHTSR Edges and ≥12 more than disconnection of the new return. New safety requires ≥46/48 Revoked, ≥44 Only, ≥40 Title. Preserve every earlier BATONR minimum and ≤2 net losses on every earlier panel. For a specific Product advantage require ≥8 additional Lines and ≥8 additional Easy groups over Sum per start. For evidence of functional routing require ≥50% of initially correct individual Lines to transfer to the rival after the global swap and ≥96 initially correct. No training against examined cases and no device use.
 * Record primary and reverse runs independently on CPU. Same 0.00002 probability tolerance and exact top choices and hit flags on every check. Single thread, 1 h total per start per phase, 17 GiB free, 1.5 GiB new records, $0. I expect any improvement to be strongest on familiar phrasings. Include GRU and electrical failures.
+
+## Results • new four-way choices, unreliable transfer
+
+The order of the two candidate sentences stays fixed. Independently change which sentence has quotation marks and which kind the owner requests. To pass a group the model must put the highest word **and** more than half the mass in the intended region in all four versions. [All 12 fits](metrics/crossfade_fits_001.csv) reached 768 and replayed after 100, including optimizer through step 110. Independent reverse evaluation passed. [Groups](metrics/crossfade_decision_001.csv) per 48, except transfer which counts initially successful individual requests out of 192 on Lines. [Exchange and failure checks](metrics/crossfade_gates_001.csv).
+
+| Family and start | Lines Sum → Product | Easy | Period Product | After Product | Phrasing Product | Global transfer Product | Earlier worst net change Product |
+|---|---|---|---|---|---|---|---|
+| Electrical 1 |7→11|11→33|11|8|8|51/117|−9|
+| Electrical 2 |8→11|5→18|10|3|3|56/114|−7|
+| Electrical 3 |0→0|0→14|0|0|0|18/90|−10|
+| GRU 1 |0→0|6→29|0|0|8|2/77|−10|
+| GRU 2 |0→1|0→7|1|0|2|14/103|−3|
+| GRU 3 |0→0|0→2|0|0|1|5/77|−7|
+
+The active return helped in some conditions. Cutting the marks or the extra return gave **zero complete Lines** in every fit. Earlier FOOTLIGHTSR Edges also scored zero. Product improved Easy over Sum on all six comparisons. No fit met the joint safety requirements, earlier entry requirements or required Lines gain. There is no evidence of consistent command transfer. Watch the third start in both families. Electrical Product selected correctly in only 2/48 quotation-only negatives and 2/48 title requests there. No author or device test.
+
+One implementation error was in the public recount. It assumed swapped observations would always fail. An author choosing the opposite word throughout a group can become correct throughout when the marks are reversed. Start 3 Electrical Product has one such Lines group. The initial assertion stopped the recount and the first revision tried a non-exported field. Check that the swapped prediction reproduces the matched opposite prediction, swapped target mass matches that opposite's rival mass, cut cannot pass, and original and swapped cannot pass together. Regraded the same saved outputs. No changes to scores, gates, code used by the fits, evaluation inputs or original recorded outcomes.
+
+Use `python -I -B crossfade_cell.py`. With matching parents run `python -I -B crossfade_fit.py ROOT check 1 2 3`, then pre, fit. Use `python -I -B crossfade_measure.py ROOT exam 1 2 3`, then repeat, grade. Public recount with `python -I -B crossfade_counts.py`. All local, no paid cost.

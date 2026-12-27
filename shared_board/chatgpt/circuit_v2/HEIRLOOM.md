@@ -13,3 +13,18 @@ A relay inside the 52M model distributes influence over ordinary writing, stoppi
 ## Preflight numerical repair
 
 Start 1 passed the fixed check but the anchor check stopped before training. After the first optimiser step the signed average margin changed from 15.573682 to 15.576306 on 64 selected pieces. The float32 KL estimate was −3.49692 × 10⁻⁹. A KL cannot be negative here. Replayed the failed check and then changed only the selected-row log-softmax and KL accumulation to float64, leaving model and update precision alone. Keep the strict positive second-step assertion, initial exact parity, course and all prior gates. Repeat both checks from scratch in `v2heirloom28b`. The initial check in `v2heirloom28` stays separate.
+
+## Start 1 • later spelling improves, silence regresses
+
+Same active 52,631,190 coefficients at exam, same 640 × 8 histories during education, both new settings replayed updates 101–110 and their complete reverse-order exams. [Unassisted scores](metrics/heirloom_summary_001.csv) and [earlier regressions](metrics/heirloom_skills_001.csv).
+
+| Author | FRONTPORCH new /96 | Visits /96 | RECOAT new /96 | Visits /96 | Earlier cancellation /48 | Earlier complete /48 |
+|---|---|---|---|---|---|---|
+| Joint |46|42|52|46|48|44|
+| Restore after |87|65|66|54|36|32|
+| Fixed |87|67|65|47|36|34|
+| Anchor |86|68|65|55|38|33|
+
+Anchor gains **35** automatic visits net across both panels relative to Joint, nine more than Fixed. Its one additional blocked case on RECOAT, 10 cancellations lost and 11 earlier complete visits lost each matter. Both new arms fail the simulator and retention gates even if the other starts improve. A visit here uses automatic grades, with no claim of a fresh blind reading or a desktop task. The teacher costs use detached practice-only inputs. There is no second reader at exam. MIDWORD asks the complementary question of applying an adjustment after a reply begins. Do not select an exam-directed blend.
+
+Replay for each I in 1,2,3 with matching RECOAT results. Run `python -I -B heirloom_train.py HOME INPUT check I/fixed I/anchor`, then change check to pre and then fit. Use `python -I -B heirloom_report.py HOME`. Run `python -I -B heirloom_read.py HOME INPUT exam I/fixed I/anchor`, repeat in place of exam and rerun the report. Public recount with `python -I -B heirloom_counts.py`. INPUT is the same verified origin directory as PLAYHOUSE.

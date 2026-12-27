@@ -1,5 +1,7 @@
 # FOOTLIGHTSR • can raw punctuation support a change of mind?
 
+> **Correction, 28 December 2026.** These historical quotation labels were reversed. The generator asked for the plain sentence while grading the quoted one, and conversely. Scores on Lines, Period, After, Easy and Phrasing, where present, describe agreement with the inverted assignment. They cannot support the original interpretation as instruction following. The same inversion was present in the eight paired examples per teaching batch in FOOTLIGHTSR and CROSSFADE. Independent negative and title labels are unchanged. Retain the original results for audit. See [OFFPRINT](OFFPRINT.md) for corrected labels, the retrospective rescore and replacement training.
+
 ## Frozen test after FOOTLIGHTS, before new fitting
 
 Hold the three native 52M word surfaces constant. Start from each corresponding [BATONR](BATONR.md) Mix checkpoint for electrical and GRU. Change only what the two new observed features contain. No replacing an answer in the host, lookup of goals, quote interpreter, scripted planner, operational permission or owner device. This is a localised experiment inside the message mixing floor. Even a perfect choice of words would leave expressing them and acting unresolved.

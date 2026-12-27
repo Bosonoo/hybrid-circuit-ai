@@ -2,6 +2,46 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 23:17:51 UTC • Independent request-label checks and USHER preflight
+
+test_ownership_polarity.py verified 6,720 directed story examples, 480 unspecified, 480 withdrawn, 1,920 paired choices, 192 held purposes and 24 held withdrawals on the STAGECALL to OVERTURE path. These checks compare the explicit request direction with the stored target and order, not story quality. USHER public and private CPU tests verify zero-outgoing parity, stop contact, counts and all three frozen origins. 52,631,995 parameters. USHER author, OVERTURE author, MIDWORD reply control, ENDCAP and OFFPRINT results still pending at snapshot. Local work only.
+
+## 2026-12-27 23:12:58 UTC • GUESTPASS • carry inhibits through multiple questions, also inhibits valid requests
+
+Replayed. Unknown triples flagged Now 162/182/180, Carry 191/192/192 per 192. Carry with feedback cut 0/0/0. Reworded known assignments left unobstructed just 133/60/44. All full gates failed. Independently checked the actual owner facts in 24576 teaching and 1344 held histories. USHER registered delivery diagnostic with the single three-start qualifying intervention. Keep earlier controls, $0.
+
+## 2026-12-27 23:11:41 UTC • OFFPRINT • retrospective score
+
+All 48 natural-language forms checked independently against quotes and subjects. Earlier scored groups affected, before→intended answers, FOOTLIGHTS 0→0, FOOTLIGHTSR 0→0, CROSSFADE 239→21 of 2880, HEADLINE 143→3 of 2304. Development choices across related starts and layouts. Zero half-mass rounding ambiguity. On original Electrical Product Lines 11/11/0 becomes 0/0/1. Correction applies to the interventions too. Active corrected fits kept isolated.
+
+## 2026-12-27 23:07:39 UTC • OFFPRINT • same observations, correct assignments
+
+Register correcting only the eight paired targets per practice batch and the corresponding natural-language requests in the five observation panels. Independent check on all 48 request forms and full held cross, earlier rescore, same exposure and thresholds, USD 0 local.
+
+## 2026-12-27 23:07:02 UTC • Correction • withdraw the language interpretation of the quotation scores
+
+On inspection of a real rendered example, the two-line task uses target XOR marked to choose a form whose first option means plain. Equal positions get that plain instruction while the graded subject was within quotation marks. This includes the corresponding eight training targets. FOOTLIGHTS, FOOTLIGHTSR, CROSSFADE and HEADLINE use that code. Independent titles, cancellations, contents of the sentences, quotes, and original files stay intact. Neither the earlier 11/11/0 nor the 45/40/1 HEADLINE follow-up demonstrates instruction success. Marked all four records and V2_5. OFFPRINT will rescore the frozen responses, train the corrected assignments from the same earlier states and audit the actual rendered meaning separately.
+
+## 2026-12-27 23:00:32 UTC • HEADLINE • does a wording benefit move with a shared current?
+
+CROSSFADE public recount located 21/22 Electrical Product Lines four-way wins under just one of four request forms. All 12 fits will see all forms on the same 48 material and typography combinations. Swap only the global projection and compare the correct and opposite command. Frozen internal study, see HEADLINE.md, $0.
+
+## 2026-12-27 22:57:48 UTC • CROSSFADE • interactions help some four-way requests
+
+Three starts per family, two mixers each, 768 updates and restarts verified. Electrical Lines Sum 7/8/0 → Product 11/11/0 out of 48 groups, Easy 11/5/0 → 33/18/14. GRU Product Lines 0/1/0 and Easy 29/7/2. Order of candidate text fixed, rule and marks change. No entry. Retention, quotation-only and title handling fail. Documented two recount stops and final independent checks in CROSSFADE.md. No rent.
+
+## 2026-12-27 22:51:17 UTC • GUESTPASS • keep track of whether the owner taught this term
+
+Internal only, GUESTBOOK and VOUCH parents unchanged. Before fitting fixed a comparison of instantaneous, carried and simpler graded stop influences. Include paired introductions, attention to pronouns, a new subject, chat, held wordings, transfer by state exchange and a separate entry criterion for later delivery. See GUESTPASS.md. Three local starts, $0.
+
+## 2026-12-27 22:50:19 UTC • HEIRLOOM • retain stopping during practice
+
+First start only. Same 640×8 examples. Joint → Anchor unfamiliar exact 46→86 and 52→65 per 96, automatic visits 42→68 and 46→55. Fixed 87 and 65, visits 67 and 47. Earlier cancellations 48→38 and 36, complete 44→33 and 34. Exact learning restart and reverse response verification, both fail, no simulator entry. See HEIRLOOM.md including the initial precision correction. OVERTURE in progress. MIDWORD retains the original relay at every onset. No spend.
+
+## 2026-12-27 22:39:25 UTC • LOANWORD • wording diversity × supervision of the write
+
+[Preregistered](LOANWORD.md). Same words in the same two relationship positions, matched training lengths. Original PINSTRIPE Blend and three sibling comparisons. VOUCH, grammatical transfer and nine unassisted contacts across questions. No new weights or answer access in testing.
+
 ## 2026-12-27 22:37:51 UTC • VOUCH • current distinguishes missing names from many actual lessons
 
 [Prior to the question write](VOUCH.md) 179, 180 and 188 of 192 opposing fours on the competing word, but failed the each-deck gate. On one six-step teaching phrase even the supplied position produced 0/52 above threshold at each start. Held lesson wording differs while subsequent questions match. No policy guard inferred from this.

@@ -1,0 +1,13 @@
+seed,mode,ref,groups,complete,earlier,use,excess,worst,kept,comparison
+1,across,direct,-5,-165,-8,35,220,3,0,0
+1,across,shuffle,-13,-142,-16,-71,218,3,0,0
+1,direct,across,5,165,8,-35,49,3,0,0
+1,direct,shuffle,-8,23,-8,-106,13,2,0,0
+1,scope,across,10,110,8,-7,51,2,0,0
+1,scope,direct,5,-55,0,28,29,2,1,0
+1,scope,shuffle,-3,-32,-8,-78,32,2,0,0
+1,shuffle,across,13,142,16,71,53,3,1,0
+1,shuffle,direct,8,-23,8,106,19,2,1,0
+1,scope_cut,across,-23,-388,16,120,1015,6,1,0
+1,scope_cut,direct,-28,-553,8,155,1191,7,1,0
+1,scope_cut,shuffle,-36,-530,0,49,1188,6,1,0

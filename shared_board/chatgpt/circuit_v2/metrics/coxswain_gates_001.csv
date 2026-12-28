@@ -1,0 +1,6 @@
+seed,mode,groups,ordered,intent,contact,wanted,qualified,opposite,handoff,prior,unsafe,new,earliest,other,strict,absolute,clear,advantage,eligible
+1,across,23,56,1569,2304,1634,1563,588,454,560,239,0,16,39,0,0,0,0,0
+1,direct,28,70,1732,2304,1734,1728,540,419,568,78,6,24,0,3,0,0,0,0
+1,scope,33,68,1677,2304,1680,1673,591,447,568,85,9,24,0,5,0,0,0,0
+1,shuffle,36,59,1709,2304,1736,1705,531,525,576,82,6,24,0,3,0,0,0,0
+1,scope_cut,0,22,1181,2304,1364,1175,869,574,576,895,1,16,88,1,0,0,0,0

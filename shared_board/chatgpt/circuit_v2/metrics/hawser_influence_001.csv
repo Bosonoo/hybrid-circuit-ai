@@ -1,0 +1,5 @@
+seed,panel,arm,control,full,delta,lost,follow,lead,cut,helpful,dominant
+1,four,writer,12,20,19,0,0,21,22,1,1
+1,four,association,12,20,-2,1,1,-21,1,0,0
+1,scatter,writer,13,20,18,0,0,18,20,1,1
+1,scatter,association,13,20,0,0,0,-18,2,0,0

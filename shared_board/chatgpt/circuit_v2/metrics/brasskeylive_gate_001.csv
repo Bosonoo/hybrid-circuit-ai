@@ -2,3 +2,6 @@ seed,arm,older_delta,fresh_delta,gain,targets,prior_lost,later_lost,twins,later,
 1,linked,3,3,0,0,19,0,3,0,0,0,0,0
 1,joint,5,12,1,0,10,0,3,0,0,0,0,0
 1,posts,5,13,1,0,9,2,3,0,0,0,0,0
+2,linked,2,2,0,0,24,0,8,0,2,0,0,0
+2,joint,4,19,1,0,8,0,9,0,2,0,0,0
+2,posts,4,19,1,0,8,5,9,0,2,0,0,0

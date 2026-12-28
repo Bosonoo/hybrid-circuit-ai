@@ -5,3 +5,9 @@ seed,control,panel,n,before,after,repairs,spoils
 1,streetcar,split,48,19,19,0,0
 1,streetcar,return,16,3,3,0,0
 1,streetcar,cancel,16,16,16,0,0
+2,streetcar,earlier,16,5,9,4,0
+2,settype,earlier,16,12,9,0,3
+2,settype,fresh,48,35,28,1,8
+2,streetcar,split,48,30,30,0,0
+2,streetcar,return,16,8,9,1,0
+2,streetcar,cancel,16,16,16,0,0

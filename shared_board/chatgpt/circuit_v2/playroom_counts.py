@@ -104,7 +104,7 @@ def total(runs,items,prior,orders,tools,stories,packs):
             more=sum(v["excess"]for v in histories)
             raw=sum(v["raw"]for v in histories)
             cancelled=sum(v["quiet"]for v in subset["study","cancel"])
-            severe=max(loss[k]for k in ("ordinary_earlier","ordinary_fresh","prior","commands"))
+            severe=max(loss[k]for k in ("act","split","ordinary_earlier","ordinary_fresh","prior","commands"))
             act=sum(fours(now["act"],"whole"))
             split=sum(fours(now["split"],"whole"))
             assert all(len(now[k])==48 for k in ("act","split"))

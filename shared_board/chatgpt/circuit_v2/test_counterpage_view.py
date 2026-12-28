@@ -25,7 +25,10 @@ def check(h,name):
     n=0
     for i in ids:
         models=result["starts"][str(i)]
-        assert list(models)in (["compose","mixed","aligned"],["compose","mixed","aligned","three","twelve"])
+        expected=["compose","mixed","aligned"]
+        for a,b in (("three","twelve"),("entry","through"),("last","full")):
+            if a in models:expected.extend([a,b])
+        assert list(models)==expected
         for a,z in models.items():
             for p in PANELS:
                 v=z["cases"][p]

@@ -123,6 +123,7 @@ code{overflow-wrap:anywhere;font-size:13px}
 <details><summary>How to read the comparison</summary>
 <p>These are the short, typed-text probes in PLAYROOM. Each writer saw the same six fictional accounts. Each contains two tools. After the circuit read an account, its numerical state was copied. Each request and follow-up ran independently from that point. No correct answer, teacher or proposed story was supplied.</p>
 <p>Compose is the earlier writer. The Mixed and Aligned lessons contain the same 480 practice stories. Mixed exchanges the requests on half the paired lessons. Aligned keeps each request with its correct story. Those two writers trained the last layer and related connections. Where available, Three and Twelve trained more of the same circuit on Aligned's material. Some weights remained fixed even in Twelve.</p>
+<p id="training"></p>
 <p>In the two contrast tests the first or last goal is wanted. The words are the same in the two requests. In the transfer test the first use was demonstrated with this tool and the second was demonstrated with the other tool. Other tests change phrasing or withdraw the request. A complete visit requires a quiet opening, no invalid output, a natural ending, the right follow-up and either a credible solution or silence on cancellation.</p>
 <p>An AI reader judged each distinct draft with its intended person, tool, place and purpose, without seeing its training condition. It checked the facts, purpose, plausible action, resulting effect and clarity independently. The scores involve judgement. Repeated sentences are a separate check for exact problem and ending matches. They alone cannot tell us how an answer arose. These short cases do not measure long-form quality or safe device use.</p>
 <p>Replay digest for this writer</p><code id="digest"></code></details>
@@ -134,7 +135,7 @@ SCRIPT=r'''
 "use strict"
 const {world,starts}=JSON.parse(atob("__DATA__"))
 const el=id=>document.getElementById(id)
-const captions={compose:"Compose",mixed:"Mixed",aligned:"Aligned",three:"Three",twelve:"Twelve"}
+const captions={compose:"Compose",mixed:"Mixed",aligned:"Aligned",three:"Three",twelve:"Twelve",entry:"Entry",through:"Through",last:"One ×4",full:"Twelve ×4"}
 const panels={direct:"Direct request",early:"First goal wanted",late:"Last goal wanted",reword:"Rephrased request",other:"Transfer test",cancel:"Withdrawal",check:"Practice phrasing"}
 const words=["Facts","Problem","Action","Effect","Clarity"]
 const add=(parent,tag,text="",css="")=>{
@@ -162,6 +163,7 @@ function draw(){
  el("count").textContent="Start "+el("seed").value+" · Tool "+(which+1)+" of 12"
  el("digest").textContent=data.digest
  el("prompt").textContent=q.start
+ el("training").textContent=(models.entry?"Entry and Through compared lessons with opposite instructions during training. Entry targeted the first different word piece. Through also compared what followed. ":"")+(models.full?"One ×4 and Twelve ×4 repeated the Aligned course four times, with one and twelve layers learning respectively.":"")
  el("opening").textContent=current[j].opening?"Opening reply  “"+current[j].opening+"”":""
  const equal=current[j].reply===current[j+1].reply
  el("total").textContent=captions[a]+" · "+(equal?(current[j].reply?"Same text for both requests":"Both replies silent"):"Different replies")

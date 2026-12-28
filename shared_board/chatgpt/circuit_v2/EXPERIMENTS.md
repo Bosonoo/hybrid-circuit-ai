@@ -1,6 +1,6 @@
 # Experiment index
 
-2652 ledger entries mention 866 distinct identifiers. Identifiers include revisions, aliases, historical controls and referenced runs. A mention or a registration establishes no pass. The linked entries give the date, method, pass line, assumptions, controls, predictions or reported outcome. A result can appear in a later entry under a different heading.
+2658 ledger entries mention 866 distinct identifiers. Identifiers include revisions, aliases, historical controls and referenced runs. A mention or a registration establishes no pass. The linked entries give the date, method, pass line, assumptions, controls, predictions or reported outcome. A result can appear in a later entry under a different heading.
 
 [All entries in order within each ledger](metrics/research_entries.csv) includes entries without a V2 identifier. [Publication scope](PUBLICATION.md) explains the evidence and the private exclusions. [File inventory](PUBLIC_FILES.csv) lists all programs, tests, settings, reports and the numbered score file lists by their Git object ID. Open the numbered lists under metrics for the individual score tables.
 
@@ -883,504 +883,509 @@ These are headings containing the exact capitalised name of a report. A heading 
 |---|---|
 | [ABACUS](ABACUS.md) | [20·1569](LEDGER_20.md?plain=1#L1569) |
 | [ABSENCE](ABSENCE.md) | [21·1401](LEDGER_21.md?plain=1#L1401) |
-| [ACCENT](ACCENT.md) | [now·1547](LEDGER.md?plain=1#L1547) [now·1563](LEDGER.md?plain=1#L1563) [now·1571](LEDGER.md?plain=1#L1571) [now·1599](LEDGER.md?plain=1#L1599) [now·1603](LEDGER.md?plain=1#L1603) |
+| [ACCENT](ACCENT.md) | [now·1577](LEDGER.md?plain=1#L1577) [now·1593](LEDGER.md?plain=1#L1593) [now·1601](LEDGER.md?plain=1#L1601) [now·1629](LEDGER.md?plain=1#L1629) [now·1633](LEDGER.md?plain=1#L1633) |
 | [AFTERIMAGE](AFTERIMAGE.md) | [21·1401](LEDGER_21.md?plain=1#L1401) |
 | [ALMANAC](ALMANAC.md) | [20·369](LEDGER_20.md?plain=1#L369) |
-| [ANCHORLINE](ANCHORLINE.md) | [now·2521](LEDGER.md?plain=1#L2521) [now·2525](LEDGER.md?plain=1#L2525) [now·2553](LEDGER.md?plain=1#L2553) |
-| [ANCHORLINER](ANCHORLINER.md) | [now·2475](LEDGER.md?plain=1#L2475) [now·2521](LEDGER.md?plain=1#L2521) |
-| [ANSWERECHO](ANSWERECHO.md) | [now·2497](LEDGER.md?plain=1#L2497) [now·2779](LEDGER.md?plain=1#L2779) |
-| [ARCHWAY](ARCHWAY.md) | [now·933](LEDGER.md?plain=1#L933) [now·999](LEDGER.md?plain=1#L999) [now·1027](LEDGER.md?plain=1#L1027) [now·1035](LEDGER.md?plain=1#L1035) [now·1039](LEDGER.md?plain=1#L1039) |
-| [ARCHWAYR](ARCHWAYR.md) | [now·999](LEDGER.md?plain=1#L999) [now·1015](LEDGER.md?plain=1#L1015) [now·1019](LEDGER.md?plain=1#L1019) |
+| [ANCHORLINE](ANCHORLINE.md) | [now·2551](LEDGER.md?plain=1#L2551) [now·2555](LEDGER.md?plain=1#L2555) [now·2583](LEDGER.md?plain=1#L2583) |
+| [ANCHORLINER](ANCHORLINER.md) | [now·2505](LEDGER.md?plain=1#L2505) [now·2551](LEDGER.md?plain=1#L2551) |
+| [ANSWERECHO](ANSWERECHO.md) | [now·2527](LEDGER.md?plain=1#L2527) [now·2809](LEDGER.md?plain=1#L2809) |
+| [ARCHWAY](ARCHWAY.md) | [now·963](LEDGER.md?plain=1#L963) [now·1029](LEDGER.md?plain=1#L1029) [now·1057](LEDGER.md?plain=1#L1057) [now·1065](LEDGER.md?plain=1#L1065) [now·1069](LEDGER.md?plain=1#L1069) |
+| [ARCHWAYR](ARCHWAYR.md) | [now·1029](LEDGER.md?plain=1#L1029) [now·1045](LEDGER.md?plain=1#L1045) [now·1049](LEDGER.md?plain=1#L1049) |
 | [ARRIVE](ARRIVE.md) | [18·527](LEDGER_18.md?plain=1#L527) [18·667](LEDGER_18.md?plain=1#L667) |
 | [ATLAS](ATLAS.md) | [19·1302](LEDGER_19.md?plain=1#L1302) [19·1438](LEDGER_19.md?plain=1#L1438) |
 | [AUTHORSHIP](AUTHORSHIP.md) | [21·435](LEDGER_21.md?plain=1#L435) |
-| [BACKFLOW](BACKFLOW.md) | [now·3230](LEDGER.md?plain=1#L3230) [now·3238](LEDGER.md?plain=1#L3238) |
-| [BACKSTAGE](BACKSTAGE.md) | [now·641](LEDGER.md?plain=1#L641) [now·825](LEDGER.md?plain=1#L825) |
-| [BACKTICKET](BACKTICKET.md) | [now·2549](LEDGER.md?plain=1#L2549) [now·2567](LEDGER.md?plain=1#L2567) |
-| [BALLOTBOX](BALLOTBOX.md) | [now·419](LEDGER.md?plain=1#L419) [now·431](LEDGER.md?plain=1#L431) |
-| [BALLOTBOXR](BALLOTBOXR.md) | [now·407](LEDGER.md?plain=1#L407) |
-| [BANDMATE](BANDMATE.md) | [now·1931](LEDGER.md?plain=1#L1931) [now·1935](LEDGER.md?plain=1#L1935) |
-| [BATISTE](BATISTE.md) | [now·1119](LEDGER.md?plain=1#L1119) [now·1187](LEDGER.md?plain=1#L1187) [now·1191](LEDGER.md?plain=1#L1191) [now·1195](LEDGER.md?plain=1#L1195) |
-| [BATON](BATON.md) | [now·701](LEDGER.md?plain=1#L701) |
-| [BATONR](BATONR.md) | [now·669](LEDGER.md?plain=1#L669) [now·697](LEDGER.md?plain=1#L697) |
+| [BACKFLOW](BACKFLOW.md) | [now·3260](LEDGER.md?plain=1#L3260) [now·3268](LEDGER.md?plain=1#L3268) |
+| [BACKSTAGE](BACKSTAGE.md) | [now·671](LEDGER.md?plain=1#L671) [now·855](LEDGER.md?plain=1#L855) |
+| [BACKTICKET](BACKTICKET.md) | [now·2579](LEDGER.md?plain=1#L2579) [now·2597](LEDGER.md?plain=1#L2597) |
+| [BALLOTBOX](BALLOTBOX.md) | [now·449](LEDGER.md?plain=1#L449) [now·461](LEDGER.md?plain=1#L461) |
+| [BALLOTBOXR](BALLOTBOXR.md) | [now·437](LEDGER.md?plain=1#L437) |
+| [BANDMATE](BANDMATE.md) | [now·1961](LEDGER.md?plain=1#L1961) [now·1965](LEDGER.md?plain=1#L1965) |
+| [BATISTE](BATISTE.md) | [now·1149](LEDGER.md?plain=1#L1149) [now·1217](LEDGER.md?plain=1#L1217) [now·1221](LEDGER.md?plain=1#L1221) [now·1225](LEDGER.md?plain=1#L1225) |
+| [BATON](BATON.md) | [now·731](LEDGER.md?plain=1#L731) |
+| [BATONR](BATONR.md) | [now·699](LEDGER.md?plain=1#L699) [now·727](LEDGER.md?plain=1#L727) |
 | [BEAT](BEAT.md) | [18·289](LEDGER_18.md?plain=1#L289) [18·355](LEDGER_18.md?plain=1#L355) |
 | [BELL](BELL.md) | [19·1212](LEDGER_19.md?plain=1#L1212) [19·1246](LEDGER_19.md?plain=1#L1246) |
-| [BELLWIRE](BELLWIRE.md) | [now·383](LEDGER.md?plain=1#L383) |
-| [BILLFOLD](BILLFOLD.md) | [now·407](LEDGER.md?plain=1#L407) |
-| [BILLFOLDR](BILLFOLDR.md) | [now·403](LEDGER.md?plain=1#L403) |
-| [BLUECHAT](BLUECHAT.md) | [now·2187](LEDGER.md?plain=1#L2187) [now·2467](LEDGER.md?plain=1#L2467) [now·2583](LEDGER.md?plain=1#L2583) |
-| [BLUELEAF](BLUELEAF.md) | [now·2625](LEDGER.md?plain=1#L2625) [now·2633](LEDGER.md?plain=1#L2633) [now·2645](LEDGER.md?plain=1#L2645) [now·2665](LEDGER.md?plain=1#L2665) [now·2677](LEDGER.md?plain=1#L2677) [now·2687](LEDGER.md?plain=1#L2687) [now·2697](LEDGER.md?plain=1#L2697) [now·2721](LEDGER.md?plain=1#L2721) |
-| [BLUELIFT](BLUELIFT.md) | [now·2475](LEDGER.md?plain=1#L2475) [now·2485](LEDGER.md?plain=1#L2485) [now·2513](LEDGER.md?plain=1#L2513) [now·2617](LEDGER.md?plain=1#L2617) |
-| [BOBBIN](BOBBIN.md) | [now·1327](LEDGER.md?plain=1#L1327) [now·1343](LEDGER.md?plain=1#L1343) [now·1381](LEDGER.md?plain=1#L1381) |
-| [BOOKCLOTH](BOOKCLOTH.md) | [now·865](LEDGER.md?plain=1#L865) [now·975](LEDGER.md?plain=1#L975) [now·1023](LEDGER.md?plain=1#L1023) [now·1051](LEDGER.md?plain=1#L1051) [now·1063](LEDGER.md?plain=1#L1063) |
+| [BELLWIRE](BELLWIRE.md) | [now·413](LEDGER.md?plain=1#L413) |
+| [BILLFOLD](BILLFOLD.md) | [now·437](LEDGER.md?plain=1#L437) |
+| [BILLFOLDR](BILLFOLDR.md) | [now·433](LEDGER.md?plain=1#L433) |
+| [BLUECHAT](BLUECHAT.md) | [now·2217](LEDGER.md?plain=1#L2217) [now·2497](LEDGER.md?plain=1#L2497) [now·2613](LEDGER.md?plain=1#L2613) |
+| [BLUELEAF](BLUELEAF.md) | [now·2655](LEDGER.md?plain=1#L2655) [now·2663](LEDGER.md?plain=1#L2663) [now·2675](LEDGER.md?plain=1#L2675) [now·2695](LEDGER.md?plain=1#L2695) [now·2707](LEDGER.md?plain=1#L2707) [now·2717](LEDGER.md?plain=1#L2717) [now·2727](LEDGER.md?plain=1#L2727) [now·2751](LEDGER.md?plain=1#L2751) |
+| [BLUELIFT](BLUELIFT.md) | [now·2505](LEDGER.md?plain=1#L2505) [now·2515](LEDGER.md?plain=1#L2515) [now·2543](LEDGER.md?plain=1#L2543) [now·2647](LEDGER.md?plain=1#L2647) |
+| [BOBBIN](BOBBIN.md) | [now·1357](LEDGER.md?plain=1#L1357) [now·1373](LEDGER.md?plain=1#L1373) [now·1411](LEDGER.md?plain=1#L1411) |
+| [BOOKCLOTH](BOOKCLOTH.md) | [now·895](LEDGER.md?plain=1#L895) [now·1005](LEDGER.md?plain=1#L1005) [now·1053](LEDGER.md?plain=1#L1053) [now·1081](LEDGER.md?plain=1#L1081) [now·1093](LEDGER.md?plain=1#L1093) |
 | [BOOKEND](BOOKEND.md) | [22·1777](LEDGER_22.md?plain=1#L1777) |
-| [BOOKFRAME](BOOKFRAME.md) | [now·1627](LEDGER.md?plain=1#L1627) [now·1631](LEDGER.md?plain=1#L1631) |
-| [BOOKLENS](BOOKLENS.md) | [now·2323](LEDGER.md?plain=1#L2323) [now·2331](LEDGER.md?plain=1#L2331) |
+| [BOOKFRAME](BOOKFRAME.md) | [now·1657](LEDGER.md?plain=1#L1657) [now·1661](LEDGER.md?plain=1#L1661) |
+| [BOOKLENS](BOOKLENS.md) | [now·2353](LEDGER.md?plain=1#L2353) [now·2361](LEDGER.md?plain=1#L2361) |
 | [BOOKLIGHT](BOOKLIGHT.md) | [21·1395](LEDGER_21.md?plain=1#L1395) |
 | [BOOKPLATE](BOOKPLATE.md) | [20·1003](LEDGER_20.md?plain=1#L1003) |
 | [BOOKROOM](BOOKROOM.md) | [23·712](LEDGER_23.md?plain=1#L712) |
-| [BRAID](BRAID.md) | [now·3286](LEDGER.md?plain=1#L3286) |
-| [BRAIDR](BRAIDR.md) | [now·3178](LEDGER.md?plain=1#L3178) [now·3206](LEDGER.md?plain=1#L3206) [now·3250](LEDGER.md?plain=1#L3250) |
-| [BRASS](BRASS.md) | [now·1591](LEDGER.md?plain=1#L1591) [now·1623](LEDGER.md?plain=1#L1623) [now·1809](LEDGER.md?plain=1#L1809) |
-| [BRASSKEY](BRASSKEY.md) | [now·321](LEDGER.md?plain=1#L321) |
-| [BRASSKEYLIVE](BRASSKEYLIVE.md) | [now·251](LEDGER.md?plain=1#L251) |
-| [BREAKWATER](BREAKWATER.md) | [now·1235](LEDGER.md?plain=1#L1235) [now·1389](LEDGER.md?plain=1#L1389) [now·1467](LEDGER.md?plain=1#L1467) [now·1499](LEDGER.md?plain=1#L1499) [now·1987](LEDGER.md?plain=1#L1987) [now·1991](LEDGER.md?plain=1#L1991) [now·2009](LEDGER.md?plain=1#L2009) [now·2033](LEDGER.md?plain=1#L2033) [now·2067](LEDGER.md?plain=1#L2067) [now·2103](LEDGER.md?plain=1#L2103) [now·2275](LEDGER.md?plain=1#L2275) |
-| [BRIAR](BRIAR.md) | [now·2025](LEDGER.md?plain=1#L2025) [now·2315](LEDGER.md?plain=1#L2315) [now·2361](LEDGER.md?plain=1#L2361) |
-| [BRIDLE](BRIDLE.md) | [now·521](LEDGER.md?plain=1#L521) |
-| [BROADLOOM](BROADLOOM.md) | [now·1481](LEDGER.md?plain=1#L1481) [now·1507](LEDGER.md?plain=1#L1507) [now·1519](LEDGER.md?plain=1#L1519) |
-| [BROCADE](BROCADE.md) | [now·1353](LEDGER.md?plain=1#L1353) [now·1369](LEDGER.md?plain=1#L1369) [now·1377](LEDGER.md?plain=1#L1377) [now·1385](LEDGER.md?plain=1#L1385) [now·1393](LEDGER.md?plain=1#L1393) [now·1397](LEDGER.md?plain=1#L1397) [now·1401](LEDGER.md?plain=1#L1401) [now·1405](LEDGER.md?plain=1#L1405) [now·1409](LEDGER.md?plain=1#L1409) [now·1417](LEDGER.md?plain=1#L1417) |
-| [BUTTONHOLE](BUTTONHOLE.md) | [now·1083](LEDGER.md?plain=1#L1083) [now·1131](LEDGER.md?plain=1#L1131) [now·1167](LEDGER.md?plain=1#L1167) |
-| [BYNAME](BYNAME.md) | [now·785](LEDGER.md?plain=1#L785) [now·789](LEDGER.md?plain=1#L789) [now·793](LEDGER.md?plain=1#L793) |
-| [BYNAMER](BYNAMER.md) | [now·765](LEDGER.md?plain=1#L765) [now·777](LEDGER.md?plain=1#L777) |
-| [BYSTANDER](BYSTANDER.md) | [now·1611](LEDGER.md?plain=1#L1611) [now·1693](LEDGER.md?plain=1#L1693) [now·1701](LEDGER.md?plain=1#L1701) |
-| [CABSHIFT](CABSHIFT.md) | [now·1769](LEDGER.md?plain=1#L1769) [now·1777](LEDGER.md?plain=1#L1777) [now·1785](LEDGER.md?plain=1#L1785) |
-| [CALICO](CALICO.md) | [now·2231](LEDGER.md?plain=1#L2231) [now·2271](LEDGER.md?plain=1#L2271) [now·2381](LEDGER.md?plain=1#L2381) [now·2441](LEDGER.md?plain=1#L2441) [now·2455](LEDGER.md?plain=1#L2455) [now·2459](LEDGER.md?plain=1#L2459) |
-| [CALICOR](CALICOR.md) | [now·1823](LEDGER.md?plain=1#L1823) [now·2365](LEDGER.md?plain=1#L2365) [now·2377](LEDGER.md?plain=1#L2377) |
+| [BRAID](BRAID.md) | [now·3316](LEDGER.md?plain=1#L3316) |
+| [BRAIDR](BRAIDR.md) | [now·3208](LEDGER.md?plain=1#L3208) [now·3236](LEDGER.md?plain=1#L3236) [now·3280](LEDGER.md?plain=1#L3280) |
+| [BRASS](BRASS.md) | [now·1621](LEDGER.md?plain=1#L1621) [now·1653](LEDGER.md?plain=1#L1653) [now·1839](LEDGER.md?plain=1#L1839) |
+| [BRASSKEY](BRASSKEY.md) | [now·351](LEDGER.md?plain=1#L351) |
+| [BRASSKEYLIVE](BRASSKEYLIVE.md) | [now·281](LEDGER.md?plain=1#L281) |
+| [BREAKWATER](BREAKWATER.md) | [now·1265](LEDGER.md?plain=1#L1265) [now·1419](LEDGER.md?plain=1#L1419) [now·1497](LEDGER.md?plain=1#L1497) [now·1529](LEDGER.md?plain=1#L1529) [now·2017](LEDGER.md?plain=1#L2017) [now·2021](LEDGER.md?plain=1#L2021) [now·2039](LEDGER.md?plain=1#L2039) [now·2063](LEDGER.md?plain=1#L2063) [now·2097](LEDGER.md?plain=1#L2097) [now·2133](LEDGER.md?plain=1#L2133) [now·2305](LEDGER.md?plain=1#L2305) |
+| [BRIAR](BRIAR.md) | [now·2055](LEDGER.md?plain=1#L2055) [now·2345](LEDGER.md?plain=1#L2345) [now·2391](LEDGER.md?plain=1#L2391) |
+| [BRIDLE](BRIDLE.md) | [now·551](LEDGER.md?plain=1#L551) |
+| [BROADLOOM](BROADLOOM.md) | [now·1511](LEDGER.md?plain=1#L1511) [now·1537](LEDGER.md?plain=1#L1537) [now·1549](LEDGER.md?plain=1#L1549) |
+| [BROCADE](BROCADE.md) | [now·1383](LEDGER.md?plain=1#L1383) [now·1399](LEDGER.md?plain=1#L1399) [now·1407](LEDGER.md?plain=1#L1407) [now·1415](LEDGER.md?plain=1#L1415) [now·1423](LEDGER.md?plain=1#L1423) [now·1427](LEDGER.md?plain=1#L1427) [now·1431](LEDGER.md?plain=1#L1431) [now·1435](LEDGER.md?plain=1#L1435) [now·1439](LEDGER.md?plain=1#L1439) [now·1447](LEDGER.md?plain=1#L1447) |
+| [BULKHEAD](BULKHEAD.md) | [now·9](LEDGER.md?plain=1#L9) |
+| [BUTTONHOLE](BUTTONHOLE.md) | [now·1113](LEDGER.md?plain=1#L1113) [now·1161](LEDGER.md?plain=1#L1161) [now·1197](LEDGER.md?plain=1#L1197) |
+| [BYNAME](BYNAME.md) | [now·815](LEDGER.md?plain=1#L815) [now·819](LEDGER.md?plain=1#L819) [now·823](LEDGER.md?plain=1#L823) |
+| [BYNAMER](BYNAMER.md) | [now·795](LEDGER.md?plain=1#L795) [now·807](LEDGER.md?plain=1#L807) |
+| [BYSTANDER](BYSTANDER.md) | [now·1641](LEDGER.md?plain=1#L1641) [now·1723](LEDGER.md?plain=1#L1723) [now·1731](LEDGER.md?plain=1#L1731) |
+| [CABSHIFT](CABSHIFT.md) | [now·1799](LEDGER.md?plain=1#L1799) [now·1807](LEDGER.md?plain=1#L1807) [now·1815](LEDGER.md?plain=1#L1815) |
+| [CALICO](CALICO.md) | [now·2261](LEDGER.md?plain=1#L2261) [now·2301](LEDGER.md?plain=1#L2301) [now·2411](LEDGER.md?plain=1#L2411) [now·2471](LEDGER.md?plain=1#L2471) [now·2485](LEDGER.md?plain=1#L2485) [now·2489](LEDGER.md?plain=1#L2489) |
+| [CALICOR](CALICOR.md) | [now·1853](LEDGER.md?plain=1#L1853) [now·2395](LEDGER.md?plain=1#L2395) [now·2407](LEDGER.md?plain=1#L2407) |
 | [CALLING](CALLING.md) | [21·113](LEDGER_21.md?plain=1#L113) |
-| [CAMPFIRE](CAMPFIRE.md) | [now·2683](LEDGER.md?plain=1#L2683) |
-| [CANTICLE](CANTICLE.md) | [now·1095](LEDGER.md?plain=1#L1095) [now·1147](LEDGER.md?plain=1#L1147) [now·1183](LEDGER.md?plain=1#L1183) [now·1267](LEDGER.md?plain=1#L1267) [now·1315](LEDGER.md?plain=1#L1315) |
+| [CAMPFIRE](CAMPFIRE.md) | [now·2713](LEDGER.md?plain=1#L2713) |
+| [CANTICLE](CANTICLE.md) | [now·1125](LEDGER.md?plain=1#L1125) [now·1177](LEDGER.md?plain=1#L1177) [now·1213](LEDGER.md?plain=1#L1213) [now·1297](LEDGER.md?plain=1#L1297) [now·1345](LEDGER.md?plain=1#L1345) |
 | [CANVAS](CANVAS.md) | [18·551](LEDGER_18.md?plain=1#L551) [18·557](LEDGER_18.md?plain=1#L557) |
 | [CAPTIONER](CAPTIONER.md) | [21·45](LEDGER_21.md?plain=1#L45) [21·91](LEDGER_21.md?plain=1#L91) |
 | [CARBON](CARBON.md) | [21·1325](LEDGER_21.md?plain=1#L1325) [21·1361](LEDGER_21.md?plain=1#L1361) |
-| [CARGO](CARGO.md) | [now·165](LEDGER.md?plain=1#L165) |
-| [CARGOLIVE](CARGOLIVE.md) | [now·129](LEDGER.md?plain=1#L129) |
-| [CARRIAGE](CARRIAGE.md) | [now·1921](LEDGER.md?plain=1#L1921) [now·2009](LEDGER.md?plain=1#L2009) [now·2113](LEDGER.md?plain=1#L2113) [now·2123](LEDGER.md?plain=1#L2123) [now·2147](LEDGER.md?plain=1#L2147) |
-| [CARTPATH](CARTPATH.md) | [now·125](LEDGER.md?plain=1#L125) [now·333](LEDGER.md?plain=1#L333) |
+| [CARGO](CARGO.md) | [now·195](LEDGER.md?plain=1#L195) |
+| [CARGOLIVE](CARGOLIVE.md) | [now·159](LEDGER.md?plain=1#L159) |
+| [CARRIAGE](CARRIAGE.md) | [now·1951](LEDGER.md?plain=1#L1951) [now·2039](LEDGER.md?plain=1#L2039) [now·2143](LEDGER.md?plain=1#L2143) [now·2153](LEDGER.md?plain=1#L2153) [now·2177](LEDGER.md?plain=1#L2177) |
+| [CARTPATH](CARTPATH.md) | [now·155](LEDGER.md?plain=1#L155) [now·363](LEDGER.md?plain=1#L363) |
 | [CASE](CASE.md) | [19·1500](LEDGER_19.md?plain=1#L1500) [19·1512](LEDGER_19.md?plain=1#L1512) [19·1522](LEDGER_19.md?plain=1#L1522) |
 | [CASEMAP](CASEMAP.md) | [21·245](LEDGER_21.md?plain=1#L245) [21·249](LEDGER_21.md?plain=1#L249) |
-| [CASTON](CASTON.md) | [now·1459](LEDGER.md?plain=1#L1459) [now·1463](LEDGER.md?plain=1#L1463) |
-| [CAUCUS](CAUCUS.md) | [now·1579](LEDGER.md?plain=1#L1579) [now·1583](LEDGER.md?plain=1#L1583) [now·1595](LEDGER.md?plain=1#L1595) [now·1607](LEDGER.md?plain=1#L1607) |
-| [CAUCUSR](CAUCUSR.md) | [now·1555](LEDGER.md?plain=1#L1555) [now·1587](LEDGER.md?plain=1#L1587) |
-| [CAUSEWAY](CAUSEWAY.md) | [now·181](LEDGER.md?plain=1#L181) |
-| [CHANGEOVER](CHANGEOVER.md) | [now·1323](LEDGER.md?plain=1#L1323) [now·1373](LEDGER.md?plain=1#L1373) |
-| [CHARGEWELL](CHARGEWELL.md) | [now·3362](LEDGER.md?plain=1#L3362) [now·3370](LEDGER.md?plain=1#L3370) |
-| [CLAPPER](CLAPPER.md) | [now·1255](LEDGER.md?plain=1#L1255) [now·1259](LEDGER.md?plain=1#L1259) |
+| [CASTON](CASTON.md) | [now·1489](LEDGER.md?plain=1#L1489) [now·1493](LEDGER.md?plain=1#L1493) |
+| [CAUCUS](CAUCUS.md) | [now·1609](LEDGER.md?plain=1#L1609) [now·1613](LEDGER.md?plain=1#L1613) [now·1625](LEDGER.md?plain=1#L1625) [now·1637](LEDGER.md?plain=1#L1637) |
+| [CAUCUSR](CAUCUSR.md) | [now·1585](LEDGER.md?plain=1#L1585) [now·1617](LEDGER.md?plain=1#L1617) |
+| [CAUSEWAY](CAUSEWAY.md) | [now·211](LEDGER.md?plain=1#L211) |
+| [CHANGEOVER](CHANGEOVER.md) | [now·1353](LEDGER.md?plain=1#L1353) [now·1403](LEDGER.md?plain=1#L1403) |
+| [CHARGEWELL](CHARGEWELL.md) | [now·3392](LEDGER.md?plain=1#L3392) [now·3400](LEDGER.md?plain=1#L3400) |
+| [CLAPPER](CLAPPER.md) | [now·1285](LEDGER.md?plain=1#L1285) [now·1289](LEDGER.md?plain=1#L1289) |
 | [CLAUSE](CLAUSE.md) | [19·1626](LEDGER_19.md?plain=1#L1626) |
 | [CLAUSEWAY](CLAUSEWAY.md) | [23·1789](LEDGER_23.md?plain=1#L1789) [23·1809](LEDGER_23.md?plain=1#L1809) |
 | [CLEARKEY](CLEARKEY.md) | [23·21](LEDGER_23.md?plain=1#L21) [23·29](LEDGER_23.md?plain=1#L29) |
-| [CLEARSPAN](CLEARSPAN.md) | [now·2505](LEDGER.md?plain=1#L2505) [now·2509](LEDGER.md?plain=1#L2509) |
-| [CLOSEWORD](CLOSEWORD.md) | [now·355](LEDGER.md?plain=1#L355) [now·491](LEDGER.md?plain=1#L491) [now·499](LEDGER.md?plain=1#L499) |
+| [CLEARSPAN](CLEARSPAN.md) | [now·2535](LEDGER.md?plain=1#L2535) [now·2539](LEDGER.md?plain=1#L2539) |
+| [CLOSEWORD](CLOSEWORD.md) | [now·385](LEDGER.md?plain=1#L385) [now·521](LEDGER.md?plain=1#L521) [now·529](LEDGER.md?plain=1#L529) |
 | [CODA](CODA.md) | [21·1331](LEDGER_21.md?plain=1#L1331) [21·1653](LEDGER_21.md?plain=1#L1653) |
-| [COMMONROOM](COMMONROOM.md) | [now·1275](LEDGER.md?plain=1#L1275) [now·1475](LEDGER.md?plain=1#L1475) [now·1491](LEDGER.md?plain=1#L1491) |
+| [COMMONROOM](COMMONROOM.md) | [now·1305](LEDGER.md?plain=1#L1305) [now·1505](LEDGER.md?plain=1#L1505) [now·1521](LEDGER.md?plain=1#L1521) |
 | [CONCORDANCE](CONCORDANCE.md) | [21·257](LEDGER_21.md?plain=1#L257) |
-| [CONCOURSE](CONCOURSE.md) | [now·241](LEDGER.md?plain=1#L241) |
+| [CONCOURSE](CONCOURSE.md) | [now·271](LEDGER.md?plain=1#L271) |
 | [CONSULT](CONSULT.md) | [21·1401](LEDGER_21.md?plain=1#L1401) [21·1734](LEDGER_21.md?plain=1#L1734) |
 | [CONTACTTIME](CONTACTTIME.md) | [18·701](LEDGER_18.md?plain=1#L701) [18·711](LEDGER_18.md?plain=1#L711) [18·759](LEDGER_18.md?plain=1#L759) |
-| [CORKBOARD](CORKBOARD.md) | [now·857](LEDGER.md?plain=1#L857) [now·869](LEDGER.md?plain=1#L869) |
+| [CORKBOARD](CORKBOARD.md) | [now·887](LEDGER.md?plain=1#L887) [now·899](LEDGER.md?plain=1#L899) |
 | [COUNTERMAND](COUNTERMAND.md) | [21·21](LEDGER_21.md?plain=1#L21) [22·2035](LEDGER_22.md?plain=1#L2035) |
-| [COUNTERPART](COUNTERPART.md) | [now·721](LEDGER.md?plain=1#L721) [now·813](LEDGER.md?plain=1#L813) |
-| [COUNTERPOINT](COUNTERPOINT.md) | [now·313](LEDGER.md?plain=1#L313) [now·495](LEDGER.md?plain=1#L495) |
+| [COUNTERPART](COUNTERPART.md) | [now·751](LEDGER.md?plain=1#L751) [now·843](LEDGER.md?plain=1#L843) |
+| [COUNTERPOINT](COUNTERPOINT.md) | [now·343](LEDGER.md?plain=1#L343) [now·525](LEDGER.md?plain=1#L525) |
 | [COUNTERSIGN](COUNTERSIGN.md) | [21·205](LEDGER_21.md?plain=1#L205) [21·209](LEDGER_21.md?plain=1#L209) [22·1913](LEDGER_22.md?plain=1#L1913) |
-| [CREWCALL](CREWCALL.md) | [now·2349](LEDGER.md?plain=1#L2349) [now·2463](LEDGER.md?plain=1#L2463) [now·2485](LEDGER.md?plain=1#L2485) [now·2497](LEDGER.md?plain=1#L2497) [now·2501](LEDGER.md?plain=1#L2501) |
-| [CREWCALLR](CREWCALLR.md) | [now·1939](LEDGER.md?plain=1#L1939) [now·2341](LEDGER.md?plain=1#L2341) |
+| [CREWCALL](CREWCALL.md) | [now·2379](LEDGER.md?plain=1#L2379) [now·2493](LEDGER.md?plain=1#L2493) [now·2515](LEDGER.md?plain=1#L2515) [now·2527](LEDGER.md?plain=1#L2527) [now·2531](LEDGER.md?plain=1#L2531) |
+| [CREWCALLR](CREWCALLR.md) | [now·1969](LEDGER.md?plain=1#L1969) [now·2371](LEDGER.md?plain=1#L2371) |
 | [CROSSCURRENT](CROSSCURRENT.md) | [21·1357](LEDGER_21.md?plain=1#L1357) |
-| [CROSSDECK](CROSSDECK.md) | [now·2725](LEDGER.md?plain=1#L2725) |
-| [CROSSFADE](CROSSFADE.md) | [now·609](LEDGER.md?plain=1#L609) [now·629](LEDGER.md?plain=1#L629) |
-| [CROSSFEED](CROSSFEED.md) | [now·1239](LEDGER.md?plain=1#L1239) |
-| [CROSSSEAT](CROSSSEAT.md) | [now·2613](LEDGER.md?plain=1#L2613) |
-| [CROSSTOWN](CROSSTOWN.md) | [now·2179](LEDGER.md?plain=1#L2179) [now·2239](LEDGER.md?plain=1#L2239) [now·2319](LEDGER.md?plain=1#L2319) [now·2335](LEDGER.md?plain=1#L2335) [now·2353](LEDGER.md?plain=1#L2353) [now·2373](LEDGER.md?plain=1#L2373) [now·2381](LEDGER.md?plain=1#L2381) [now·2399](LEDGER.md?plain=1#L2399) [now·2415](LEDGER.md?plain=1#L2415) [now·2419](LEDGER.md?plain=1#L2419) [now·2423](LEDGER.md?plain=1#L2423) [now·2427](LEDGER.md?plain=1#L2427) [now·2431](LEDGER.md?plain=1#L2431) [now·2437](LEDGER.md?plain=1#L2437) |
-| [CROSSTOWNR](CROSSTOWNR.md) | [now·2319](LEDGER.md?plain=1#L2319) [now·2391](LEDGER.md?plain=1#L2391) |
-| [CROSSWEAVE](CROSSWEAVE.md) | [now·1311](LEDGER.md?plain=1#L1311) [now·1401](LEDGER.md?plain=1#L1401) |
-| [CROSSWEAVER](CROSSWEAVER.md) | [now·1307](LEDGER.md?plain=1#L1307) |
+| [CROSSDECK](CROSSDECK.md) | [now·2755](LEDGER.md?plain=1#L2755) |
+| [CROSSFADE](CROSSFADE.md) | [now·639](LEDGER.md?plain=1#L639) [now·659](LEDGER.md?plain=1#L659) |
+| [CROSSFEED](CROSSFEED.md) | [now·1269](LEDGER.md?plain=1#L1269) |
+| [CROSSSEAT](CROSSSEAT.md) | [now·2643](LEDGER.md?plain=1#L2643) |
+| [CROSSTIE](CROSSTIE.md) | [now·29](LEDGER.md?plain=1#L29) |
+| [CROSSTOWN](CROSSTOWN.md) | [now·2209](LEDGER.md?plain=1#L2209) [now·2269](LEDGER.md?plain=1#L2269) [now·2349](LEDGER.md?plain=1#L2349) [now·2365](LEDGER.md?plain=1#L2365) [now·2383](LEDGER.md?plain=1#L2383) [now·2403](LEDGER.md?plain=1#L2403) [now·2411](LEDGER.md?plain=1#L2411) [now·2429](LEDGER.md?plain=1#L2429) [now·2445](LEDGER.md?plain=1#L2445) [now·2449](LEDGER.md?plain=1#L2449) [now·2453](LEDGER.md?plain=1#L2453) [now·2457](LEDGER.md?plain=1#L2457) [now·2461](LEDGER.md?plain=1#L2461) [now·2467](LEDGER.md?plain=1#L2467) |
+| [CROSSTOWNR](CROSSTOWNR.md) | [now·2349](LEDGER.md?plain=1#L2349) [now·2421](LEDGER.md?plain=1#L2421) |
+| [CROSSWEAVE](CROSSWEAVE.md) | [now·1341](LEDGER.md?plain=1#L1341) [now·1431](LEDGER.md?plain=1#L1431) |
+| [CROSSWEAVER](CROSSWEAVER.md) | [now·1337](LEDGER.md?plain=1#L1337) |
 | [CROSSWIRE](CROSSWIRE.md) | [20·557](LEDGER_20.md?plain=1#L557) |
 | [CUEBOOKR](CUEBOOKR.md) | [23·1467](LEDGER_23.md?plain=1#L1467) |
-| [CUEPOST](CUEPOST.md) | [now·439](LEDGER.md?plain=1#L439) [now·443](LEDGER.md?plain=1#L443) |
-| [CUEPOSTR](CUEPOSTR.md) | [now·427](LEDGER.md?plain=1#L427) [now·435](LEDGER.md?plain=1#L435) |
-| [CUSTODY](CUSTODY.md) | [now·3390](LEDGER.md?plain=1#L3390) |
-| [DAMASK](DAMASK.md) | [now·1425](LEDGER.md?plain=1#L1425) [now·1471](LEDGER.md?plain=1#L1471) |
+| [CUEPOST](CUEPOST.md) | [now·469](LEDGER.md?plain=1#L469) [now·473](LEDGER.md?plain=1#L473) |
+| [CUEPOSTR](CUEPOSTR.md) | [now·457](LEDGER.md?plain=1#L457) [now·465](LEDGER.md?plain=1#L465) |
+| [CUSTODY](CUSTODY.md) | [now·3420](LEDGER.md?plain=1#L3420) |
+| [DAMASK](DAMASK.md) | [now·1455](LEDGER.md?plain=1#L1455) [now·1501](LEDGER.md?plain=1#L1501) |
 | [DAMPER](DAMPER.md) | [23·708](LEDGER_23.md?plain=1#L708) [23·720](LEDGER_23.md?plain=1#L720) |
 | [DAMPERR](DAMPERR.md) | [23·716](LEDGER_23.md?plain=1#L716) |
-| [DEEDBOOK](DEEDBOOK.md) | [now·2867](LEDGER.md?plain=1#L2867) [now·2871](LEDGER.md?plain=1#L2871) |
+| [DEEDBOOK](DEEDBOOK.md) | [now·2897](LEDGER.md?plain=1#L2897) [now·2901](LEDGER.md?plain=1#L2901) |
 | [DIAL](DIAL.md) | [18·483](LEDGER_18.md?plain=1#L483) [18·527](LEDGER_18.md?plain=1#L527) [18·533](LEDGER_18.md?plain=1#L533) [18·537](LEDGER_18.md?plain=1#L537) [18·541](LEDGER_18.md?plain=1#L541) |
-| [DICTION](DICTION.md) | [now·1219](LEDGER.md?plain=1#L1219) [now·1223](LEDGER.md?plain=1#L1223) |
-| [DISTAFF](DISTAFF.md) | [now·897](LEDGER.md?plain=1#L897) [now·987](LEDGER.md?plain=1#L987) [now·1243](LEDGER.md?plain=1#L1243) [now·1247](LEDGER.md?plain=1#L1247) |
+| [DICTION](DICTION.md) | [now·1249](LEDGER.md?plain=1#L1249) [now·1253](LEDGER.md?plain=1#L1253) |
+| [DISTAFF](DISTAFF.md) | [now·927](LEDGER.md?plain=1#L927) [now·1017](LEDGER.md?plain=1#L1017) [now·1273](LEDGER.md?plain=1#L1273) [now·1277](LEDGER.md?plain=1#L1277) |
 | [DOCK](DOCK.md) | [18·337](LEDGER_18.md?plain=1#L337) [18·359](LEDGER_18.md?plain=1#L359) [18·393](LEDGER_18.md?plain=1#L393) [18·399](LEDGER_18.md?plain=1#L399) [18·447](LEDGER_18.md?plain=1#L447) [18·457](LEDGER_18.md?plain=1#L457) [18·477](LEDGER_18.md?plain=1#L477) [19·784](LEDGER_19.md?plain=1#L784) |
-| [DOGEAR](DOGEAR.md) | [now·3015](LEDGER.md?plain=1#L3015) [now·3091](LEDGER.md?plain=1#L3091) [now·3107](LEDGER.md?plain=1#L3107) [now·3115](LEDGER.md?plain=1#L3115) |
-| [DOGEARX](DOGEARX.md) | [now·2975](LEDGER.md?plain=1#L2975) |
+| [DOGEAR](DOGEAR.md) | [now·3045](LEDGER.md?plain=1#L3045) [now·3121](LEDGER.md?plain=1#L3121) [now·3137](LEDGER.md?plain=1#L3137) [now·3145](LEDGER.md?plain=1#L3145) |
+| [DOGEARX](DOGEARX.md) | [now·3005](LEDGER.md?plain=1#L3005) |
 | [DOUBT](DOUBT.md) | [19·1230](LEDGER_19.md?plain=1#L1230) [19·1568](LEDGER_19.md?plain=1#L1568) [19·1594](LEDGER_19.md?plain=1#L1594) |
-| [DOWNBEAT](DOWNBEAT.md) | [now·171](LEDGER.md?plain=1#L171) [now·341](LEDGER.md?plain=1#L341) [now·371](LEDGER.md?plain=1#L371) |
+| [DOWNBEAT](DOWNBEAT.md) | [now·201](LEDGER.md?plain=1#L201) [now·371](LEDGER.md?plain=1#L371) [now·401](LEDGER.md?plain=1#L401) |
 | [DYE](DYE.md) | [21·195](LEDGER_21.md?plain=1#L195) [21·199](LEDGER_21.md?plain=1#L199) [22·1913](LEDGER_22.md?plain=1#L1913) |
 | [EARMARK](EARMARK.md) | [21·1251](LEDGER_21.md?plain=1#L1251) [21·1271](LEDGER_21.md?plain=1#L1271) |
-| [ECHOQUILL](ECHOQUILL.md) | [now·561](LEDGER.md?plain=1#L561) [now·889](LEDGER.md?plain=1#L889) |
-| [ENDCAP](ENDCAP.md) | [now·551](LEDGER.md?plain=1#L551) [now·757](LEDGER.md?plain=1#L757) |
-| [ERRAND](ERRAND.md) | [now·865](LEDGER.md?plain=1#L865) [now·975](LEDGER.md?plain=1#L975) [now·1007](LEDGER.md?plain=1#L1007) [now·1011](LEDGER.md?plain=1#L1011) |
-| [ESTUARY](ESTUARY.md) | [now·3218](LEDGER.md?plain=1#L3218) [now·3230](LEDGER.md?plain=1#L3230) [now·3246](LEDGER.md?plain=1#L3246) [now·3254](LEDGER.md?plain=1#L3254) |
-| [ESTUARYR](ESTUARYR.md) | [now·3103](LEDGER.md?plain=1#L3103) [now·3151](LEDGER.md?plain=1#L3151) [now·3242](LEDGER.md?plain=1#L3242) |
+| [ECHOQUILL](ECHOQUILL.md) | [now·591](LEDGER.md?plain=1#L591) [now·919](LEDGER.md?plain=1#L919) |
+| [ENDCAP](ENDCAP.md) | [now·581](LEDGER.md?plain=1#L581) [now·787](LEDGER.md?plain=1#L787) |
+| [ERRAND](ERRAND.md) | [now·895](LEDGER.md?plain=1#L895) [now·1005](LEDGER.md?plain=1#L1005) [now·1037](LEDGER.md?plain=1#L1037) [now·1041](LEDGER.md?plain=1#L1041) |
+| [ESTUARY](ESTUARY.md) | [now·3248](LEDGER.md?plain=1#L3248) [now·3260](LEDGER.md?plain=1#L3260) [now·3276](LEDGER.md?plain=1#L3276) [now·3284](LEDGER.md?plain=1#L3284) |
+| [ESTUARYR](ESTUARYR.md) | [now·3133](LEDGER.md?plain=1#L3133) [now·3181](LEDGER.md?plain=1#L3181) [now·3272](LEDGER.md?plain=1#L3272) |
 | [EXEMPLAR](EXEMPLAR.md) | [21·135](LEDGER_21.md?plain=1#L135) [21·139](LEDGER_21.md?plain=1#L139) |
 | [FACET](FACET.md) | [22·2035](LEDGER_22.md?plain=1#L2035) [22·2043](LEDGER_22.md?plain=1#L2043) |
 | [FACINGCOPY](FACINGCOPY.md) | [23·73](LEDGER_23.md?plain=1#L73) |
 | [FAINTINK](FAINTINK.md) | [21·1293](LEDGER_21.md?plain=1#L1293) [21·1337](LEDGER_21.md?plain=1#L1337) |
-| [FAIRCOPY](FAIRCOPY.md) | [now·479](LEDGER.md?plain=1#L479) |
-| [FALLLINE](FALLLINE.md) | [now·557](LEDGER.md?plain=1#L557) [now·649](LEDGER.md?plain=1#L649) [now·653](LEDGER.md?plain=1#L653) |
-| [FARCLAUSE](FARCLAUSE.md) | [now·1413](LEDGER.md?plain=1#L1413) [now·1441](LEDGER.md?plain=1#L1441) [now·1451](LEDGER.md?plain=1#L1451) [now·1455](LEDGER.md?plain=1#L1455) |
-| [FAREBOX](FAREBOX.md) | [now·1705](LEDGER.md?plain=1#L1705) [now·1749](LEDGER.md?plain=1#L1749) [now·1869](LEDGER.md?plain=1#L1869) [now·1877](LEDGER.md?plain=1#L1877) [now·1893](LEDGER.md?plain=1#L1893) |
-| [FARECHECK](FARECHECK.md) | [now·2517](LEDGER.md?plain=1#L2517) [now·2533](LEDGER.md?plain=1#L2533) |
-| [FARSHORE](FARSHORE.md) | [now·67](LEDGER.md?plain=1#L67) |
-| [FARTHREAD](FARTHREAD.md) | [now·1215](LEDGER.md?plain=1#L1215) [now·1263](LEDGER.md?plain=1#L1263) [now·1283](LEDGER.md?plain=1#L1283) [now·1287](LEDGER.md?plain=1#L1287) [now·1291](LEDGER.md?plain=1#L1291) |
-| [FARTHREADR](FARTHREADR.md) | [now·1203](LEDGER.md?plain=1#L1203) [now·1271](LEDGER.md?plain=1#L1271) |
+| [FAIRCOPY](FAIRCOPY.md) | [now·509](LEDGER.md?plain=1#L509) |
+| [FALLLINE](FALLLINE.md) | [now·587](LEDGER.md?plain=1#L587) [now·679](LEDGER.md?plain=1#L679) [now·683](LEDGER.md?plain=1#L683) |
+| [FARCLAUSE](FARCLAUSE.md) | [now·1443](LEDGER.md?plain=1#L1443) [now·1471](LEDGER.md?plain=1#L1471) [now·1481](LEDGER.md?plain=1#L1481) [now·1485](LEDGER.md?plain=1#L1485) |
+| [FAREBOX](FAREBOX.md) | [now·1735](LEDGER.md?plain=1#L1735) [now·1779](LEDGER.md?plain=1#L1779) [now·1899](LEDGER.md?plain=1#L1899) [now·1907](LEDGER.md?plain=1#L1907) [now·1923](LEDGER.md?plain=1#L1923) |
+| [FARECHECK](FARECHECK.md) | [now·2547](LEDGER.md?plain=1#L2547) [now·2563](LEDGER.md?plain=1#L2563) |
+| [FARSHORE](FARSHORE.md) | [now·97](LEDGER.md?plain=1#L97) |
+| [FARTHREAD](FARTHREAD.md) | [now·1245](LEDGER.md?plain=1#L1245) [now·1293](LEDGER.md?plain=1#L1293) [now·1313](LEDGER.md?plain=1#L1313) [now·1317](LEDGER.md?plain=1#L1317) [now·1321](LEDGER.md?plain=1#L1321) |
+| [FARTHREADR](FARTHREADR.md) | [now·1233](LEDGER.md?plain=1#L1233) [now·1301](LEDGER.md?plain=1#L1301) |
 | [FEEDBACK](FEEDBACK.md) | [21·1401](LEDGER_21.md?plain=1#L1401) |
 | [FERRULE](FERRULE.md) | [23·720](LEDGER_23.md?plain=1#L720) |
-| [FIELDKIT](FIELDKIT.md) | [now·2079](LEDGER.md?plain=1#L2079) [now·2131](LEDGER.md?plain=1#L2131) |
-| [FIRSTBAR](FIRSTBAR.md) | [now·677](LEDGER.md?plain=1#L677) |
-| [FIRSTTELL](FIRSTTELL.md) | [now·2497](LEDGER.md?plain=1#L2497) [now·2761](LEDGER.md?plain=1#L2761) [now·2811](LEDGER.md?plain=1#L2811) |
-| [FLYASK](FLYASK.md) | [now·2749](LEDGER.md?plain=1#L2749) [now·2753](LEDGER.md?plain=1#L2753) |
-| [FLYBALANCE](FLYBALANCE.md) | [now·2657](LEDGER.md?plain=1#L2657) [now·2673](LEDGER.md?plain=1#L2673) |
-| [FLYBEAT](FLYBEAT.md) | [now·2899](LEDGER.md?plain=1#L2899) [now·2903](LEDGER.md?plain=1#L2903) |
-| [FLYBIND](FLYBIND.md) | [now·2795](LEDGER.md?plain=1#L2795) |
-| [FLYBRANCH](FLYBRANCH.md) | [now·3111](LEDGER.md?plain=1#L3111) [now·3123](LEDGER.md?plain=1#L3123) |
-| [FLYBREAK](FLYBREAK.md) | [now·3027](LEDGER.md?plain=1#L3027) [now·3031](LEDGER.md?plain=1#L3031) |
-| [FLYCONTACT](FLYCONTACT.md) | [now·2907](LEDGER.md?plain=1#L2907) |
-| [FLYDUAL](FLYDUAL.md) | [now·2753](LEDGER.md?plain=1#L2753) [now·2775](LEDGER.md?plain=1#L2775) |
-| [FLYFIRST](FLYFIRST.md) | [now·2841](LEDGER.md?plain=1#L2841) |
-| [FLYFOLD](FLYFOLD.md) | [now·3075](LEDGER.md?plain=1#L3075) |
-| [FLYGAP](FLYGAP.md) | [now·2819](LEDGER.md?plain=1#L2819) |
-| [FLYKEEP](FLYKEEP.md) | [now·2463](LEDGER.md?plain=1#L2463) [now·2743](LEDGER.md?plain=1#L2743) |
-| [FLYLINING](FLYLINING.md) | [now·2787](LEDGER.md?plain=1#L2787) [now·2807](LEDGER.md?plain=1#L2807) |
-| [FLYLOOP](FLYLOOP.md) | [now·3127](LEDGER.md?plain=1#L3127) [now·3135](LEDGER.md?plain=1#L3135) [now·3139](LEDGER.md?plain=1#L3139) [now·3147](LEDGER.md?plain=1#L3147) |
-| [FLYMAP](FLYMAP.md) | [now·2693](LEDGER.md?plain=1#L2693) [now·2709](LEDGER.md?plain=1#L2709) [now·2717](LEDGER.md?plain=1#L2717) [now·3043](LEDGER.md?plain=1#L3043) [now·3047](LEDGER.md?plain=1#L3047) |
-| [FLYONSET](FLYONSET.md) | [now·2895](LEDGER.md?plain=1#L2895) |
-| [FLYORIGIN](FLYORIGIN.md) | [now·2823](LEDGER.md?plain=1#L2823) |
-| [FLYPULSE](FLYPULSE.md) | [now·3067](LEDGER.md?plain=1#L3067) [now·3087](LEDGER.md?plain=1#L3087) |
-| [FLYROT](FLYROT.md) | [now·2935](LEDGER.md?plain=1#L2935) [now·2967](LEDGER.md?plain=1#L2967) |
-| [FLYSETTLE](FLYSETTLE.md) | [now·2991](LEDGER.md?plain=1#L2991) [now·3011](LEDGER.md?plain=1#L3011) [now·3023](LEDGER.md?plain=1#L3023) |
-| [FLYSETTLER](FLYSETTLER.md) | [now·3007](LEDGER.md?plain=1#L3007) |
-| [FLYSHUTTER](FLYSHUTTER.md) | [now·2875](LEDGER.md?plain=1#L2875) |
-| [FLYSTITCH](FLYSTITCH.md) | [now·2641](LEDGER.md?plain=1#L2641) [now·2649](LEDGER.md?plain=1#L2649) [now·2657](LEDGER.md?plain=1#L2657) |
-| [FLYSWAP](FLYSWAP.md) | [now·3079](LEDGER.md?plain=1#L3079) [now·3095](LEDGER.md?plain=1#L3095) [now·3099](LEDGER.md?plain=1#L3099) |
-| [FLYTALE](FLYTALE.md) | [now·2823](LEDGER.md?plain=1#L2823) [now·2857](LEDGER.md?plain=1#L2857) [now·2863](LEDGER.md?plain=1#L2863) |
-| [FLYTALER](FLYTALER.md) | [now·2769](LEDGER.md?plain=1#L2769) [now·2823](LEDGER.md?plain=1#L2823) [now·2837](LEDGER.md?plain=1#L2837) |
-| [FLYTRACE](FLYTRACE.md) | [now·3035](LEDGER.md?plain=1#L3035) [now·3039](LEDGER.md?plain=1#L3039) |
-| [FLYVAULT](FLYVAULT.md) | [now·2883](LEDGER.md?plain=1#L2883) |
-| [FLYVAULTR](FLYVAULTR.md) | [now·2851](LEDGER.md?plain=1#L2851) |
-| [FLYWAKE](FLYWAKE.md) | [now·3127](LEDGER.md?plain=1#L3127) [now·3131](LEDGER.md?plain=1#L3131) |
-| [FLYWHO](FLYWHO.md) | [now·2749](LEDGER.md?plain=1#L2749) |
-| [FLYWORD](FLYWORD.md) | [now·2783](LEDGER.md?plain=1#L2783) |
+| [FIELDKIT](FIELDKIT.md) | [now·2109](LEDGER.md?plain=1#L2109) [now·2161](LEDGER.md?plain=1#L2161) |
+| [FIRSTBAR](FIRSTBAR.md) | [now·707](LEDGER.md?plain=1#L707) |
+| [FIRSTTELL](FIRSTTELL.md) | [now·2527](LEDGER.md?plain=1#L2527) [now·2791](LEDGER.md?plain=1#L2791) [now·2841](LEDGER.md?plain=1#L2841) |
+| [FLYASK](FLYASK.md) | [now·2779](LEDGER.md?plain=1#L2779) [now·2783](LEDGER.md?plain=1#L2783) |
+| [FLYBALANCE](FLYBALANCE.md) | [now·2687](LEDGER.md?plain=1#L2687) [now·2703](LEDGER.md?plain=1#L2703) |
+| [FLYBEAT](FLYBEAT.md) | [now·2929](LEDGER.md?plain=1#L2929) [now·2933](LEDGER.md?plain=1#L2933) |
+| [FLYBIND](FLYBIND.md) | [now·2825](LEDGER.md?plain=1#L2825) |
+| [FLYBRANCH](FLYBRANCH.md) | [now·3141](LEDGER.md?plain=1#L3141) [now·3153](LEDGER.md?plain=1#L3153) |
+| [FLYBREAK](FLYBREAK.md) | [now·3057](LEDGER.md?plain=1#L3057) [now·3061](LEDGER.md?plain=1#L3061) |
+| [FLYCONTACT](FLYCONTACT.md) | [now·2937](LEDGER.md?plain=1#L2937) |
+| [FLYDUAL](FLYDUAL.md) | [now·2783](LEDGER.md?plain=1#L2783) [now·2805](LEDGER.md?plain=1#L2805) |
+| [FLYFIRST](FLYFIRST.md) | [now·2871](LEDGER.md?plain=1#L2871) |
+| [FLYFOLD](FLYFOLD.md) | [now·3105](LEDGER.md?plain=1#L3105) |
+| [FLYGAP](FLYGAP.md) | [now·2849](LEDGER.md?plain=1#L2849) |
+| [FLYKEEP](FLYKEEP.md) | [now·2493](LEDGER.md?plain=1#L2493) [now·2773](LEDGER.md?plain=1#L2773) |
+| [FLYLINING](FLYLINING.md) | [now·2817](LEDGER.md?plain=1#L2817) [now·2837](LEDGER.md?plain=1#L2837) |
+| [FLYLOOP](FLYLOOP.md) | [now·3157](LEDGER.md?plain=1#L3157) [now·3165](LEDGER.md?plain=1#L3165) [now·3169](LEDGER.md?plain=1#L3169) [now·3177](LEDGER.md?plain=1#L3177) |
+| [FLYMAP](FLYMAP.md) | [now·2723](LEDGER.md?plain=1#L2723) [now·2739](LEDGER.md?plain=1#L2739) [now·2747](LEDGER.md?plain=1#L2747) [now·3073](LEDGER.md?plain=1#L3073) [now·3077](LEDGER.md?plain=1#L3077) |
+| [FLYONSET](FLYONSET.md) | [now·2925](LEDGER.md?plain=1#L2925) |
+| [FLYORIGIN](FLYORIGIN.md) | [now·2853](LEDGER.md?plain=1#L2853) |
+| [FLYPULSE](FLYPULSE.md) | [now·3097](LEDGER.md?plain=1#L3097) [now·3117](LEDGER.md?plain=1#L3117) |
+| [FLYROT](FLYROT.md) | [now·2965](LEDGER.md?plain=1#L2965) [now·2997](LEDGER.md?plain=1#L2997) |
+| [FLYSETTLE](FLYSETTLE.md) | [now·3021](LEDGER.md?plain=1#L3021) [now·3041](LEDGER.md?plain=1#L3041) [now·3053](LEDGER.md?plain=1#L3053) |
+| [FLYSETTLER](FLYSETTLER.md) | [now·3037](LEDGER.md?plain=1#L3037) |
+| [FLYSHUTTER](FLYSHUTTER.md) | [now·2905](LEDGER.md?plain=1#L2905) |
+| [FLYSTITCH](FLYSTITCH.md) | [now·2671](LEDGER.md?plain=1#L2671) [now·2679](LEDGER.md?plain=1#L2679) [now·2687](LEDGER.md?plain=1#L2687) |
+| [FLYSWAP](FLYSWAP.md) | [now·3109](LEDGER.md?plain=1#L3109) [now·3125](LEDGER.md?plain=1#L3125) [now·3129](LEDGER.md?plain=1#L3129) |
+| [FLYTALE](FLYTALE.md) | [now·2853](LEDGER.md?plain=1#L2853) [now·2887](LEDGER.md?plain=1#L2887) [now·2893](LEDGER.md?plain=1#L2893) |
+| [FLYTALER](FLYTALER.md) | [now·2799](LEDGER.md?plain=1#L2799) [now·2853](LEDGER.md?plain=1#L2853) [now·2867](LEDGER.md?plain=1#L2867) |
+| [FLYTRACE](FLYTRACE.md) | [now·3065](LEDGER.md?plain=1#L3065) [now·3069](LEDGER.md?plain=1#L3069) |
+| [FLYVAULT](FLYVAULT.md) | [now·2913](LEDGER.md?plain=1#L2913) |
+| [FLYVAULTR](FLYVAULTR.md) | [now·2881](LEDGER.md?plain=1#L2881) |
+| [FLYWAKE](FLYWAKE.md) | [now·3157](LEDGER.md?plain=1#L3157) [now·3161](LEDGER.md?plain=1#L3161) |
+| [FLYWHO](FLYWHO.md) | [now·2779](LEDGER.md?plain=1#L2779) |
+| [FLYWORD](FLYWORD.md) | [now·2813](LEDGER.md?plain=1#L2813) |
 | [FOLIO](FOLIO.md) | [19·856](LEDGER_19.md?plain=1#L856) |
-| [FOOTBRIDGE](FOOTBRIDGE.md) | [now·1639](LEDGER.md?plain=1#L1639) [now·1697](LEDGER.md?plain=1#L1697) [now·1733](LEDGER.md?plain=1#L1733) [now·1737](LEDGER.md?plain=1#L1737) |
-| [FOOTLIGHTS](FOOTLIGHTS.md) | [now·661](LEDGER.md?plain=1#L661) [now·665](LEDGER.md?plain=1#L665) |
-| [FOOTLIGHTSR](FOOTLIGHTSR.md) | [now·633](LEDGER.md?plain=1#L633) [now·657](LEDGER.md?plain=1#L657) |
-| [FOREDECK](FOREDECK.md) | [now·27](LEDGER.md?plain=1#L27) [now·117](LEDGER.md?plain=1#L117) |
-| [FOREGO](FOREGO.md) | [now·1299](LEDGER.md?plain=1#L1299) |
-| [FORKLINE](FORKLINE.md) | [now·2407](LEDGER.md?plain=1#L2407) [now·2441](LEDGER.md?plain=1#L2441) [now·2463](LEDGER.md?plain=1#L2463) [now·2541](LEDGER.md?plain=1#L2541) |
-| [FOUNDRY](FOUNDRY.md) | [now·261](LEDGER.md?plain=1#L261) [now·455](LEDGER.md?plain=1#L455) |
-| [FOYER](FOYER.md) | [now·693](LEDGER.md?plain=1#L693) [now·749](LEDGER.md?plain=1#L749) |
-| [FRONTPORCH](FRONTPORCH.md) | [now·733](LEDGER.md?plain=1#L733) [now·805](LEDGER.md?plain=1#L805) |
-| [FRONTSTEP](FRONTSTEP.md) | [now·2923](LEDGER.md?plain=1#L2923) [now·2999](LEDGER.md?plain=1#L2999) |
-| [FULLSPAN](FULLSPAN.md) | [now·511](LEDGER.md?plain=1#L511) [now·517](LEDGER.md?plain=1#L517) |
-| [FULLSTOP](FULLSTOP.md) | [now·2735](LEDGER.md?plain=1#L2735) |
+| [FOOTBRIDGE](FOOTBRIDGE.md) | [now·1669](LEDGER.md?plain=1#L1669) [now·1727](LEDGER.md?plain=1#L1727) [now·1763](LEDGER.md?plain=1#L1763) [now·1767](LEDGER.md?plain=1#L1767) |
+| [FOOTLIGHTS](FOOTLIGHTS.md) | [now·691](LEDGER.md?plain=1#L691) [now·695](LEDGER.md?plain=1#L695) |
+| [FOOTLIGHTSR](FOOTLIGHTSR.md) | [now·663](LEDGER.md?plain=1#L663) [now·687](LEDGER.md?plain=1#L687) |
+| [FOREDECK](FOREDECK.md) | [now·57](LEDGER.md?plain=1#L57) [now·147](LEDGER.md?plain=1#L147) |
+| [FOREGO](FOREGO.md) | [now·1329](LEDGER.md?plain=1#L1329) |
+| [FORKLINE](FORKLINE.md) | [now·2437](LEDGER.md?plain=1#L2437) [now·2471](LEDGER.md?plain=1#L2471) [now·2493](LEDGER.md?plain=1#L2493) [now·2571](LEDGER.md?plain=1#L2571) |
+| [FOUNDRY](FOUNDRY.md) | [now·291](LEDGER.md?plain=1#L291) [now·485](LEDGER.md?plain=1#L485) |
+| [FOYER](FOYER.md) | [now·723](LEDGER.md?plain=1#L723) [now·779](LEDGER.md?plain=1#L779) |
+| [FRONTPORCH](FRONTPORCH.md) | [now·763](LEDGER.md?plain=1#L763) [now·835](LEDGER.md?plain=1#L835) |
+| [FRONTSTEP](FRONTSTEP.md) | [now·2953](LEDGER.md?plain=1#L2953) [now·3029](LEDGER.md?plain=1#L3029) |
+| [FULLSPAN](FULLSPAN.md) | [now·541](LEDGER.md?plain=1#L541) [now·547](LEDGER.md?plain=1#L547) |
+| [FULLSTOP](FULLSTOP.md) | [now·2765](LEDGER.md?plain=1#L2765) |
 | [GIFTBOX](GIFTBOX.md) | [21·435](LEDGER_21.md?plain=1#L435) [21·443](LEDGER_21.md?plain=1#L443) |
-| [GOAHEAD](GOAHEAD.md) | [now·261](LEDGER.md?plain=1#L261) [now·277](LEDGER.md?plain=1#L277) |
-| [GROVE](GROVE.md) | [now·2609](LEDGER.md?plain=1#L2609) [now·2637](LEDGER.md?plain=1#L2637) |
-| [GROVER](GROVER.md) | [now·2513](LEDGER.md?plain=1#L2513) [now·2545](LEDGER.md?plain=1#L2545) [now·2591](LEDGER.md?plain=1#L2591) [now·2601](LEDGER.md?plain=1#L2601) [now·2629](LEDGER.md?plain=1#L2629) |
-| [GUESTBOOK](GUESTBOOK.md) | [now·641](LEDGER.md?plain=1#L641) |
-| [GUESTPASS](GUESTPASS.md) | [now·589](LEDGER.md?plain=1#L589) [now·613](LEDGER.md?plain=1#L613) |
-| [GUESTWORD](GUESTWORD.md) | [now·741](LEDGER.md?plain=1#L741) [now·761](LEDGER.md?plain=1#L761) |
-| [HALLPASS](HALLPASS.md) | [now·237](LEDGER.md?plain=1#L237) |
-| [HALLPASSR](HALLPASSR.md) | [now·221](LEDGER.md?plain=1#L221) |
-| [HANGTAG](HANGTAG.md) | [now·367](LEDGER.md?plain=1#L367) |
-| [HANGTAGLIVE](HANGTAGLIVE.md) | [now·161](LEDGER.md?plain=1#L161) [now·329](LEDGER.md?plain=1#L329) |
-| [HANGTAGR](HANGTAGR.md) | [now·363](LEDGER.md?plain=1#L363) |
-| [HASP](HASP.md) | [now·525](LEDGER.md?plain=1#L525) |
-| [HAWSER](HAWSER.md) | [now·55](LEDGER.md?plain=1#L55) [now·121](LEDGER.md?plain=1#L121) |
-| [HEADLAND](HEADLAND.md) | [now·175](LEDGER.md?plain=1#L175) |
-| [HEADLINE](HEADLINE.md) | [now·605](LEDGER.md?plain=1#L605) |
-| [HEADWATER](HEADWATER.md) | [now·3202](LEDGER.md?plain=1#L3202) |
+| [GOAHEAD](GOAHEAD.md) | [now·291](LEDGER.md?plain=1#L291) [now·307](LEDGER.md?plain=1#L307) |
+| [GROVE](GROVE.md) | [now·2639](LEDGER.md?plain=1#L2639) [now·2667](LEDGER.md?plain=1#L2667) |
+| [GROVER](GROVER.md) | [now·2543](LEDGER.md?plain=1#L2543) [now·2575](LEDGER.md?plain=1#L2575) [now·2621](LEDGER.md?plain=1#L2621) [now·2631](LEDGER.md?plain=1#L2631) [now·2659](LEDGER.md?plain=1#L2659) |
+| [GUESTBOOK](GUESTBOOK.md) | [now·671](LEDGER.md?plain=1#L671) |
+| [GUESTPASS](GUESTPASS.md) | [now·619](LEDGER.md?plain=1#L619) [now·643](LEDGER.md?plain=1#L643) |
+| [GUESTWORD](GUESTWORD.md) | [now·771](LEDGER.md?plain=1#L771) [now·791](LEDGER.md?plain=1#L791) |
+| [HALLPASS](HALLPASS.md) | [now·267](LEDGER.md?plain=1#L267) |
+| [HALLPASSR](HALLPASSR.md) | [now·251](LEDGER.md?plain=1#L251) |
+| [HANGTAG](HANGTAG.md) | [now·397](LEDGER.md?plain=1#L397) |
+| [HANGTAGLIVE](HANGTAGLIVE.md) | [now·191](LEDGER.md?plain=1#L191) [now·359](LEDGER.md?plain=1#L359) |
+| [HANGTAGR](HANGTAGR.md) | [now·393](LEDGER.md?plain=1#L393) |
+| [HASP](HASP.md) | [now·555](LEDGER.md?plain=1#L555) |
+| [HAWSER](HAWSER.md) | [now·85](LEDGER.md?plain=1#L85) [now·151](LEDGER.md?plain=1#L151) |
+| [HEADLAND](HEADLAND.md) | [now·205](LEDGER.md?plain=1#L205) |
+| [HEADLINE](HEADLINE.md) | [now·635](LEDGER.md?plain=1#L635) |
+| [HEADWATER](HEADWATER.md) | [now·3232](LEDGER.md?plain=1#L3232) |
 | [HEADWORD](HEADWORD.md) | [23·89](LEDGER_23.md?plain=1#L89) |
-| [HEIRLOOM](HEIRLOOM.md) | [now·617](LEDGER.md?plain=1#L617) |
+| [HEIRLOOM](HEIRLOOM.md) | [now·647](LEDGER.md?plain=1#L647) |
 | [HELDVOICE](HELDVOICE.md) | [23·81](LEDGER_23.md?plain=1#L81) |
-| [HEMSTITCH](HEMSTITCH.md) | [now·1441](LEDGER.md?plain=1#L1441) [now·1447](LEDGER.md?plain=1#L1447) |
-| [HEMSTITCHR](HEMSTITCHR.md) | [now·1429](LEDGER.md?plain=1#L1429) |
-| [HERONAME](HERONAME.md) | [now·2735](LEDGER.md?plain=1#L2735) [now·2739](LEDGER.md?plain=1#L2739) |
+| [HEMSTITCH](HEMSTITCH.md) | [now·1471](LEDGER.md?plain=1#L1471) [now·1477](LEDGER.md?plain=1#L1477) |
+| [HEMSTITCHR](HEMSTITCHR.md) | [now·1459](LEDGER.md?plain=1#L1459) |
+| [HERONAME](HERONAME.md) | [now·2765](LEDGER.md?plain=1#L2765) [now·2769](LEDGER.md?plain=1#L2769) |
 | [HESITATE](HESITATE.md) | [21·97](LEDGER_21.md?plain=1#L97) [21·129](LEDGER_21.md?plain=1#L129) [21·1545](LEDGER_21.md?plain=1#L1545) |
 | [HINGE](HINGE.md) | [20·557](LEDGER_20.md?plain=1#L557) |
-| [HOMEPORT](HOMEPORT.md) | [now·2935](LEDGER.md?plain=1#L2935) [now·2995](LEDGER.md?plain=1#L2995) [now·3003](LEDGER.md?plain=1#L3003) [now·3019](LEDGER.md?plain=1#L3019) [now·3091](LEDGER.md?plain=1#L3091) [now·3210](LEDGER.md?plain=1#L3210) [now·3234](LEDGER.md?plain=1#L3234) |
-| [HOMEROOM](HOMEROOM.md) | [now·2103](LEDGER.md?plain=1#L2103) [now·2113](LEDGER.md?plain=1#L2113) [now·2127](LEDGER.md?plain=1#L2127) [now·2169](LEDGER.md?plain=1#L2169) [now·2175](LEDGER.md?plain=1#L2175) [now·2195](LEDGER.md?plain=1#L2195) [now·2243](LEDGER.md?plain=1#L2243) [now·2251](LEDGER.md?plain=1#L2251) [now·2279](LEDGER.md?plain=1#L2279) [now·2283](LEDGER.md?plain=1#L2283) [now·2353](LEDGER.md?plain=1#L2353) [now·2369](LEDGER.md?plain=1#L2369) |
-| [INKPAIR](INKPAIR.md) | [now·1535](LEDGER.md?plain=1#L1535) [now·1649](LEDGER.md?plain=1#L1649) |
-| [INKVEIL](INKVEIL.md) | [now·1745](LEDGER.md?plain=1#L1745) [now·1761](LEDGER.md?plain=1#L1761) |
+| [HOMEPORT](HOMEPORT.md) | [now·2965](LEDGER.md?plain=1#L2965) [now·3025](LEDGER.md?plain=1#L3025) [now·3033](LEDGER.md?plain=1#L3033) [now·3049](LEDGER.md?plain=1#L3049) [now·3121](LEDGER.md?plain=1#L3121) [now·3240](LEDGER.md?plain=1#L3240) [now·3264](LEDGER.md?plain=1#L3264) |
+| [HOMEROOM](HOMEROOM.md) | [now·2133](LEDGER.md?plain=1#L2133) [now·2143](LEDGER.md?plain=1#L2143) [now·2157](LEDGER.md?plain=1#L2157) [now·2199](LEDGER.md?plain=1#L2199) [now·2205](LEDGER.md?plain=1#L2205) [now·2225](LEDGER.md?plain=1#L2225) [now·2273](LEDGER.md?plain=1#L2273) [now·2281](LEDGER.md?plain=1#L2281) [now·2309](LEDGER.md?plain=1#L2309) [now·2313](LEDGER.md?plain=1#L2313) [now·2383](LEDGER.md?plain=1#L2383) [now·2399](LEDGER.md?plain=1#L2399) |
+| [INKPAIR](INKPAIR.md) | [now·1565](LEDGER.md?plain=1#L1565) [now·1679](LEDGER.md?plain=1#L1679) |
+| [INKVEIL](INKVEIL.md) | [now·1775](LEDGER.md?plain=1#L1775) [now·1791](LEDGER.md?plain=1#L1791) |
 | [INQUIRY](INQUIRY.md) | [22·1041](LEDGER_22.md?plain=1#L1041) |
-| [INRUSH](INRUSH.md) | [now·3258](LEDGER.md?plain=1#L3258) |
-| [INSCRIPTION](INSCRIPTION.md) | [now·229](LEDGER.md?plain=1#L229) |
-| [INTARSIA](INTARSIA.md) | [now·379](LEDGER.md?plain=1#L379) |
+| [INRUSH](INRUSH.md) | [now·3288](LEDGER.md?plain=1#L3288) |
+| [INSCRIPTION](INSCRIPTION.md) | [now·259](LEDGER.md?plain=1#L259) |
+| [INTARSIA](INTARSIA.md) | [now·409](LEDGER.md?plain=1#L409) |
 | [INVITE](INVITE.md) | [21·1369](LEDGER_21.md?plain=1#L1369) [21·1381](LEDGER_21.md?plain=1#L1381) [21·1395](LEDGER_21.md?plain=1#L1395) |
 | [INVITER](INVITER.md) | [21·1265](LEDGER_21.md?plain=1#L1265) |
-| [JACKET](JACKET.md) | [now·689](LEDGER.md?plain=1#L689) [now·729](LEDGER.md?plain=1#L729) |
+| [JACKET](JACKET.md) | [now·719](LEDGER.md?plain=1#L719) [now·759](LEDGER.md?plain=1#L759) |
 | [JOBCUE](JOBCUE.md) | [21·17](LEDGER_21.md?plain=1#L17) [22·2035](LEDGER_22.md?plain=1#L2035) |
-| [JOINERY](JOINERY.md) | [now·355](LEDGER.md?plain=1#L355) [now·483](LEDGER.md?plain=1#L483) [now·487](LEDGER.md?plain=1#L487) |
-| [KEELSON](KEELSON.md) | [now·149](LEDGER.md?plain=1#L149) |
-| [KEYSTONE](KEYSTONE.md) | [now·853](LEDGER.md?plain=1#L853) [now·881](LEDGER.md?plain=1#L881) [now·909](LEDGER.md?plain=1#L909) [now·945](LEDGER.md?plain=1#L945) |
-| [KINSHIP](KINSHIP.md) | [now·1611](LEDGER.md?plain=1#L1611) [now·1725](LEDGER.md?plain=1#L1725) [now·1803](LEDGER.md?plain=1#L1803) [now·1925](LEDGER.md?plain=1#L1925) |
-| [KINSHIPR](KINSHIPR.md) | [now·1515](LEDGER.md?plain=1#L1515) [now·1687](LEDGER.md?plain=1#L1687) |
-| [LACQUER](LACQUER.md) | [now·205](LEDGER.md?plain=1#L205) |
+| [JOINERY](JOINERY.md) | [now·385](LEDGER.md?plain=1#L385) [now·513](LEDGER.md?plain=1#L513) [now·517](LEDGER.md?plain=1#L517) |
+| [KEELSON](KEELSON.md) | [now·179](LEDGER.md?plain=1#L179) |
+| [KEYSTONE](KEYSTONE.md) | [now·883](LEDGER.md?plain=1#L883) [now·911](LEDGER.md?plain=1#L911) [now·939](LEDGER.md?plain=1#L939) [now·975](LEDGER.md?plain=1#L975) |
+| [KINSHIP](KINSHIP.md) | [now·1641](LEDGER.md?plain=1#L1641) [now·1755](LEDGER.md?plain=1#L1755) [now·1833](LEDGER.md?plain=1#L1833) [now·1955](LEDGER.md?plain=1#L1955) |
+| [KINSHIPR](KINSHIPR.md) | [now·1545](LEDGER.md?plain=1#L1545) [now·1717](LEDGER.md?plain=1#L1717) |
+| [LACQUER](LACQUER.md) | [now·235](LEDGER.md?plain=1#L235) |
 | [LAGOON](LAGOON.md) | [18·1133](LEDGER_18.md?plain=1#L1133) [18·1153](LEDGER_18.md?plain=1#L1153) |
-| [LAMINATE](LAMINATE.md) | [now·217](LEDGER.md?plain=1#L217) |
+| [LAMINATE](LAMINATE.md) | [now·247](LEDGER.md?plain=1#L247) |
 | [LAMPLIGHT](LAMPLIGHT.md) | [23·550](LEDGER_23.md?plain=1#L550) |
 | [LAND](LAND.md) | [18·347](LEDGER_18.md?plain=1#L347) [18·393](LEDGER_18.md?plain=1#L393) |
-| [LASTSAY](LASTSAY.md) | [now·3334](LEDGER.md?plain=1#L3334) [now·3350](LEDGER.md?plain=1#L3350) |
-| [LATCHKEY](LATCHKEY.md) | [now·1059](LEDGER.md?plain=1#L1059) [now·1087](LEDGER.md?plain=1#L1087) [now·1091](LEDGER.md?plain=1#L1091) |
-| [LEADOFF](LEADOFF.md) | [now·529](LEDGER.md?plain=1#L529) [now·541](LEDGER.md?plain=1#L541) |
-| [LEAFTURN](LEAFTURN.md) | [now·3159](LEDGER.md?plain=1#L3159) [now·3170](LEDGER.md?plain=1#L3170) [now·3174](LEDGER.md?plain=1#L3174) |
-| [LENGTHWISE](LENGTHWISE.md) | [now·705](LEDGER.md?plain=1#L705) [now·725](LEDGER.md?plain=1#L725) |
+| [LASTSAY](LASTSAY.md) | [now·3364](LEDGER.md?plain=1#L3364) [now·3380](LEDGER.md?plain=1#L3380) |
+| [LATCHKEY](LATCHKEY.md) | [now·1089](LEDGER.md?plain=1#L1089) [now·1117](LEDGER.md?plain=1#L1117) [now·1121](LEDGER.md?plain=1#L1121) |
+| [LEADOFF](LEADOFF.md) | [now·559](LEDGER.md?plain=1#L559) [now·571](LEDGER.md?plain=1#L571) |
+| [LEAFTURN](LEAFTURN.md) | [now·3189](LEDGER.md?plain=1#L3189) [now·3200](LEDGER.md?plain=1#L3200) [now·3204](LEDGER.md?plain=1#L3204) |
+| [LENGTHWISE](LENGTHWISE.md) | [now·735](LEDGER.md?plain=1#L735) [now·755](LEDGER.md?plain=1#L755) |
 | [LETTERBOX](LETTERBOX.md) | [21·73](LEDGER_21.md?plain=1#L73) [21·81](LEDGER_21.md?plain=1#L81) |
-| [LIBRETTO](LIBRETTO.md) | [now·753](LEDGER.md?plain=1#L753) [now·773](LEDGER.md?plain=1#L773) |
+| [LIBRETTO](LIBRETTO.md) | [now·783](LEDGER.md?plain=1#L783) [now·803](LEDGER.md?plain=1#L803) |
 | [LIGATURE](LIGATURE.md) | [20·343](LEDGER_20.md?plain=1#L343) |
 | [LIMELIGHT](LIMELIGHT.md) | [22·1523](LEDGER_22.md?plain=1#L1523) |
-| [LINEBIND](LINEBIND.md) | [now·2227](LEDGER.md?plain=1#L2227) [now·2235](LEDGER.md?plain=1#L2235) |
+| [LINEBIND](LINEBIND.md) | [now·2257](LEDGER.md?plain=1#L2257) [now·2265](LEDGER.md?plain=1#L2265) |
 | [LINECHECK](LINECHECK.md) | [18·715](LEDGER_18.md?plain=1#L715) |
 | [LINEHOLD](LINEHOLD.md) | [23·89](LEDGER_23.md?plain=1#L89) |
-| [LINESCAN](LINESCAN.md) | [now·2485](LEDGER.md?plain=1#L2485) [now·2493](LEDGER.md?plain=1#L2493) |
-| [LINOCUT](LINOCUT.md) | [now·3307](LEDGER.md?plain=1#L3307) [now·3314](LEDGER.md?plain=1#L3314) [now·3322](LEDGER.md?plain=1#L3322) [now·3326](LEDGER.md?plain=1#L3326) [now·3330](LEDGER.md?plain=1#L3330) |
+| [LINESCAN](LINESCAN.md) | [now·2515](LEDGER.md?plain=1#L2515) [now·2523](LEDGER.md?plain=1#L2523) |
+| [LINOCUT](LINOCUT.md) | [now·3337](LEDGER.md?plain=1#L3337) [now·3344](LEDGER.md?plain=1#L3344) [now·3352](LEDGER.md?plain=1#L3352) [now·3356](LEDGER.md?plain=1#L3356) [now·3360](LEDGER.md?plain=1#L3360) |
 | [LINOTYPER](LINOTYPER.md) | [23·57](LEDGER_23.md?plain=1#L57) |
-| [LOANWORD](LOANWORD.md) | [now·573](LEDGER.md?plain=1#L573) [now·621](LEDGER.md?plain=1#L621) |
+| [LOANWORD](LOANWORD.md) | [now·603](LEDGER.md?plain=1#L603) [now·651](LEDGER.md?plain=1#L651) |
+| [LONGKEEL](LONGKEEL.md) | [now·13](LEDGER.md?plain=1#L13) |
 | [LONGVIEW](LONGVIEW.md) | [21·1265](LEDGER_21.md?plain=1#L1265) [21·1331](LEDGER_21.md?plain=1#L1331) [21·1361](LEDGER_21.md?plain=1#L1361) |
-| [LOOM](LOOM.md) | [now·1495](LEDGER.md?plain=1#L1495) [now·1511](LEDGER.md?plain=1#L1511) [now·1523](LEDGER.md?plain=1#L1523) [now·1539](LEDGER.md?plain=1#L1539) [now·1543](LEDGER.md?plain=1#L1543) |
-| [LOOMDESK](LOOMDESK.md) | [now·1251](LEDGER.md?plain=1#L1251) [now·1303](LEDGER.md?plain=1#L1303) [now·1319](LEDGER.md?plain=1#L1319) [now·1331](LEDGER.md?plain=1#L1331) |
-| [LOOMR](LOOMR.md) | [now·1527](LEDGER.md?plain=1#L1527) |
-| [LOOMROOM](LOOMROOM.md) | [now·1295](LEDGER.md?plain=1#L1295) |
+| [LOOM](LOOM.md) | [now·1525](LEDGER.md?plain=1#L1525) [now·1541](LEDGER.md?plain=1#L1541) [now·1553](LEDGER.md?plain=1#L1553) [now·1569](LEDGER.md?plain=1#L1569) [now·1573](LEDGER.md?plain=1#L1573) |
+| [LOOMDESK](LOOMDESK.md) | [now·1281](LEDGER.md?plain=1#L1281) [now·1333](LEDGER.md?plain=1#L1333) [now·1349](LEDGER.md?plain=1#L1349) [now·1361](LEDGER.md?plain=1#L1361) |
+| [LOOMR](LOOMR.md) | [now·1557](LEDGER.md?plain=1#L1557) |
+| [LOOMROOM](LOOMROOM.md) | [now·1325](LEDGER.md?plain=1#L1325) |
 | [MAIL](MAIL.md) | [18·327](LEDGER_18.md?plain=1#L327) |
-| [MANDATE](MANDATE.md) | [now·3294](LEDGER.md?plain=1#L3294) [now·3299](LEDGER.md?plain=1#L3299) |
-| [MANDATER](MANDATER.md) | [now·3282](LEDGER.md?plain=1#L3282) [now·3290](LEDGER.md?plain=1#L3290) |
+| [MANDATE](MANDATE.md) | [now·3324](LEDGER.md?plain=1#L3324) [now·3329](LEDGER.md?plain=1#L3329) |
+| [MANDATER](MANDATER.md) | [now·3312](LEDGER.md?plain=1#L3312) [now·3320](LEDGER.md?plain=1#L3320) |
 | [MARBLING](MARBLING.md) | [23·550](LEDGER_23.md?plain=1#L550) [23·554](LEDGER_23.md?plain=1#L554) |
-| [MARKETDAY](MARKETDAY.md) | [now·157](LEDGER.md?plain=1#L157) [now·325](LEDGER.md?plain=1#L325) |
-| [MARQUETRY](MARQUETRY.md) | [now·1007](LEDGER.md?plain=1#L1007) [now·1067](LEDGER.md?plain=1#L1067) [now·1079](LEDGER.md?plain=1#L1079) |
-| [MASQUERADE](MASQUERADE.md) | [now·1227](LEDGER.md?plain=1#L1227) [now·1231](LEDGER.md?plain=1#L1231) |
-| [MATINEE](MATINEE.md) | [now·5](LEDGER.md?plain=1#L5) |
-| [MEETPOINT](MEETPOINT.md) | [now·2463](LEDGER.md?plain=1#L2463) [now·2485](LEDGER.md?plain=1#L2485) [now·2537](LEDGER.md?plain=1#L2537) |
-| [MEETPOINTR](MEETPOINTR.md) | [now·2345](LEDGER.md?plain=1#L2345) [now·2471](LEDGER.md?plain=1#L2471) |
-| [MIDLINE](MIDLINE.md) | [now·1835](LEDGER.md?plain=1#L1835) [now·1853](LEDGER.md?plain=1#L1853) [now·1947](LEDGER.md?plain=1#L1947) |
-| [MIDSCENE](MIDSCENE.md) | [now·61](LEDGER.md?plain=1#L61) [now·289](LEDGER.md?plain=1#L289) [now·313](LEDGER.md?plain=1#L313) |
-| [MIDWORD](MIDWORD.md) | [now·569](LEDGER.md?plain=1#L569) [now·645](LEDGER.md?plain=1#L645) |
-| [MILEPOST](MILEPOST.md) | [now·1551](LEDGER.md?plain=1#L1551) [now·1781](LEDGER.md?plain=1#L1781) [now·1785](LEDGER.md?plain=1#L1785) [now·1793](LEDGER.md?plain=1#L1793) [now·1857](LEDGER.md?plain=1#L1857) [now·1861](LEDGER.md?plain=1#L1861) |
+| [MARKETDAY](MARKETDAY.md) | [now·187](LEDGER.md?plain=1#L187) [now·355](LEDGER.md?plain=1#L355) |
+| [MARQUETRY](MARQUETRY.md) | [now·1037](LEDGER.md?plain=1#L1037) [now·1097](LEDGER.md?plain=1#L1097) [now·1109](LEDGER.md?plain=1#L1109) |
+| [MASQUERADE](MASQUERADE.md) | [now·1257](LEDGER.md?plain=1#L1257) [now·1261](LEDGER.md?plain=1#L1261) |
+| [MATINEE](MATINEE.md) | [now·5](LEDGER.md?plain=1#L5) [now·35](LEDGER.md?plain=1#L35) |
+| [MEETPOINT](MEETPOINT.md) | [now·2493](LEDGER.md?plain=1#L2493) [now·2515](LEDGER.md?plain=1#L2515) [now·2567](LEDGER.md?plain=1#L2567) |
+| [MEETPOINTR](MEETPOINTR.md) | [now·2375](LEDGER.md?plain=1#L2375) [now·2501](LEDGER.md?plain=1#L2501) |
+| [MIDLINE](MIDLINE.md) | [now·1865](LEDGER.md?plain=1#L1865) [now·1883](LEDGER.md?plain=1#L1883) [now·1977](LEDGER.md?plain=1#L1977) |
+| [MIDSCENE](MIDSCENE.md) | [now·91](LEDGER.md?plain=1#L91) [now·319](LEDGER.md?plain=1#L319) [now·343](LEDGER.md?plain=1#L343) |
+| [MIDWORD](MIDWORD.md) | [now·599](LEDGER.md?plain=1#L599) [now·675](LEDGER.md?plain=1#L675) |
+| [MILEPOST](MILEPOST.md) | [now·1581](LEDGER.md?plain=1#L1581) [now·1811](LEDGER.md?plain=1#L1811) [now·1815](LEDGER.md?plain=1#L1815) [now·1823](LEDGER.md?plain=1#L1823) [now·1887](LEDGER.md?plain=1#L1887) [now·1891](LEDGER.md?plain=1#L1891) |
 | [MOTIVE](MOTIVE.md) | [20·885](LEDGER_20.md?plain=1#L885) |
-| [MULLING](MULLING.md) | [now·937](LEDGER.md?plain=1#L937) |
-| [MUSICDESK](MUSICDESK.md) | [now·885](LEDGER.md?plain=1#L885) [now·949](LEDGER.md?plain=1#L949) [now·967](LEDGER.md?plain=1#L967) [now·1107](LEDGER.md?plain=1#L1107) [now·1143](LEDGER.md?plain=1#L1143) [now·1175](LEDGER.md?plain=1#L1175) [now·1179](LEDGER.md?plain=1#L1179) |
-| [NAMEPLATE](NAMEPLATE.md) | [now·717](LEDGER.md?plain=1#L717) [now·737](LEDGER.md?plain=1#L737) |
-| [NARROWCAST](NARROWCAST.md) | [now·2215](LEDGER.md?plain=1#L2215) [now·2219](LEDGER.md?plain=1#L2219) |
+| [MULLING](MULLING.md) | [now·967](LEDGER.md?plain=1#L967) |
+| [MUSICDESK](MUSICDESK.md) | [now·915](LEDGER.md?plain=1#L915) [now·979](LEDGER.md?plain=1#L979) [now·997](LEDGER.md?plain=1#L997) [now·1137](LEDGER.md?plain=1#L1137) [now·1173](LEDGER.md?plain=1#L1173) [now·1205](LEDGER.md?plain=1#L1205) [now·1209](LEDGER.md?plain=1#L1209) |
+| [NAMEPLATE](NAMEPLATE.md) | [now·747](LEDGER.md?plain=1#L747) [now·767](LEDGER.md?plain=1#L767) |
+| [NARROWCAST](NARROWCAST.md) | [now·2245](LEDGER.md?plain=1#L2245) [now·2249](LEDGER.md?plain=1#L2249) |
 | [NICKNAME](NICKNAME.md) | [20·1563](LEDGER_20.md?plain=1#L1563) |
-| [NIGHTBUS](NIGHTBUS.md) | [now·2597](LEDGER.md?plain=1#L2597) |
-| [OFFPRINT](OFFPRINT.md) | [now·569](LEDGER.md?plain=1#L569) [now·593](LEDGER.md?plain=1#L593) [now·597](LEDGER.md?plain=1#L597) |
-| [ONWARD](ONWARD.md) | [now·1705](LEDGER.md?plain=1#L1705) [now·1749](LEDGER.md?plain=1#L1749) [now·1873](LEDGER.md?plain=1#L1873) [now·1885](LEDGER.md?plain=1#L1885) [now·1905](LEDGER.md?plain=1#L1905) [now·1909](LEDGER.md?plain=1#L1909) |
-| [OPEN](OPEN.md) | [18·515](LEDGER_18.md?plain=1#L515) [18·521](LEDGER_18.md?plain=1#L521) [18·585](LEDGER_18.md?plain=1#L585) [18·617](LEDGER_18.md?plain=1#L617) [18·633](LEDGER_18.md?plain=1#L633) [18·653](LEDGER_18.md?plain=1#L653) [now·1965](LEDGER.md?plain=1#L1965) [now·2415](LEDGER.md?plain=1#L2415) |
-| [ORBITMAP](ORBITMAP.md) | [now·1643](LEDGER.md?plain=1#L1643) [now·1715](LEDGER.md?plain=1#L1715) [now·1719](LEDGER.md?plain=1#L1719) |
-| [ORDERNOTE](ORDERNOTE.md) | [now·2045](LEDGER.md?plain=1#L2045) [now·2059](LEDGER.md?plain=1#L2059) [now·2073](LEDGER.md?plain=1#L2073) |
+| [NIGHTBUS](NIGHTBUS.md) | [now·2627](LEDGER.md?plain=1#L2627) |
+| [OFFPRINT](OFFPRINT.md) | [now·599](LEDGER.md?plain=1#L599) [now·623](LEDGER.md?plain=1#L623) [now·627](LEDGER.md?plain=1#L627) |
+| [ONWARD](ONWARD.md) | [now·1735](LEDGER.md?plain=1#L1735) [now·1779](LEDGER.md?plain=1#L1779) [now·1903](LEDGER.md?plain=1#L1903) [now·1915](LEDGER.md?plain=1#L1915) [now·1935](LEDGER.md?plain=1#L1935) [now·1939](LEDGER.md?plain=1#L1939) |
+| [OPEN](OPEN.md) | [18·515](LEDGER_18.md?plain=1#L515) [18·521](LEDGER_18.md?plain=1#L521) [18·585](LEDGER_18.md?plain=1#L585) [18·617](LEDGER_18.md?plain=1#L617) [18·633](LEDGER_18.md?plain=1#L633) [18·653](LEDGER_18.md?plain=1#L653) [now·1995](LEDGER.md?plain=1#L1995) [now·2445](LEDGER.md?plain=1#L2445) |
+| [ORBITMAP](ORBITMAP.md) | [now·1673](LEDGER.md?plain=1#L1673) [now·1745](LEDGER.md?plain=1#L1745) [now·1749](LEDGER.md?plain=1#L1749) |
+| [ORDERNOTE](ORDERNOTE.md) | [now·2075](LEDGER.md?plain=1#L2075) [now·2089](LEDGER.md?plain=1#L2089) [now·2103](LEDGER.md?plain=1#L2103) |
 | [OUTTURN](OUTTURN.md) | [23·712](LEDGER_23.md?plain=1#L712) |
-| [OVERRULE](OVERRULE.md) | [now·11](LEDGER.md?plain=1#L11) |
-| [OVERTURE](OVERTURE.md) | [now·581](LEDGER.md?plain=1#L581) [now·673](LEDGER.md?plain=1#L673) |
+| [OVERRULE](OVERRULE.md) | [now·41](LEDGER.md?plain=1#L41) |
+| [OVERRULER](OVERRULER.md) | [now·23](LEDGER.md?plain=1#L23) |
+| [OVERTURE](OVERTURE.md) | [now·611](LEDGER.md?plain=1#L611) [now·703](LEDGER.md?plain=1#L703) |
 | [OWNVOICE](OWNVOICE.md) | [21·1265](LEDGER_21.md?plain=1#L1265) [21·1281](LEDGER_21.md?plain=1#L1281) [21·1299](LEDGER_21.md?plain=1#L1299) |
-| [PAGEKEEP](PAGEKEEP.md) | [23·33](LEDGER_23.md?plain=1#L33) [23·57](LEDGER_23.md?plain=1#L57) [23·65](LEDGER_23.md?plain=1#L65) [now·3382](LEDGER.md?plain=1#L3382) [now·3426](LEDGER.md?plain=1#L3426) |
-| [PAGESEAL](PAGESEAL.md) | [now·3143](LEDGER.md?plain=1#L3143) [now·3190](LEDGER.md?plain=1#L3190) |
-| [PAGETURN](PAGETURN.md) | [now·3342](LEDGER.md?plain=1#L3342) [now·3358](LEDGER.md?plain=1#L3358) |
-| [PAGETURNR](PAGETURNR.md) | [now·3307](LEDGER.md?plain=1#L3307) [now·3338](LEDGER.md?plain=1#L3338) |
-| [PAGEWIRE](PAGEWIRE.md) | [23·37](LEDGER_23.md?plain=1#L37) [now·3182](LEDGER.md?plain=1#L3182) [now·3422](LEDGER.md?plain=1#L3422) |
+| [PAGEKEEP](PAGEKEEP.md) | [23·33](LEDGER_23.md?plain=1#L33) [23·57](LEDGER_23.md?plain=1#L57) [23·65](LEDGER_23.md?plain=1#L65) [now·3412](LEDGER.md?plain=1#L3412) [now·3456](LEDGER.md?plain=1#L3456) |
+| [PAGESEAL](PAGESEAL.md) | [now·3173](LEDGER.md?plain=1#L3173) [now·3220](LEDGER.md?plain=1#L3220) |
+| [PAGETURN](PAGETURN.md) | [now·3372](LEDGER.md?plain=1#L3372) [now·3388](LEDGER.md?plain=1#L3388) |
+| [PAGETURNR](PAGETURNR.md) | [now·3337](LEDGER.md?plain=1#L3337) [now·3368](LEDGER.md?plain=1#L3368) |
+| [PAGEWIRE](PAGEWIRE.md) | [23·37](LEDGER_23.md?plain=1#L37) [now·3212](LEDGER.md?plain=1#L3212) [now·3452](LEDGER.md?plain=1#L3452) |
 | [PAIRTIME](PAIRTIME.md) | [23·85](LEDGER_23.md?plain=1#L85) [23·89](LEDGER_23.md?plain=1#L89) [23·101](LEDGER_23.md?plain=1#L101) [23·105](LEDGER_23.md?plain=1#L105) |
-| [PAPERCLIP](PAPERCLIP.md) | [now·73](LEDGER.md?plain=1#L73) [now·251](LEDGER.md?plain=1#L251) |
-| [PATCHWORK](PATCHWORK.md) | [now·1279](LEDGER.md?plain=1#L1279) [now·1283](LEDGER.md?plain=1#L1283) [now·1323](LEDGER.md?plain=1#L1323) [now·1349](LEDGER.md?plain=1#L1349) [now·1365](LEDGER.md?plain=1#L1365) |
-| [PAVILION](PAVILION.md) | [now·201](LEDGER.md?plain=1#L201) |
-| [PENSTOCK](PENSTOCK.md) | [now·1955](LEDGER.md?plain=1#L1955) [now·1999](LEDGER.md?plain=1#L1999) |
-| [PHRASING](PHRASING.md) | [now·285](LEDGER.md?plain=1#L285) |
-| [PILOTLIGHT](PILOTLIGHT.md) | [now·2155](LEDGER.md?plain=1#L2155) [now·2191](LEDGER.md?plain=1#L2191) |
-| [PINSTRIPE](PINSTRIPE.md) | [now·685](LEDGER.md?plain=1#L685) |
-| [PITCHPIPE](PITCHPIPE.md) | [now·185](LEDGER.md?plain=1#L185) [now·415](LEDGER.md?plain=1#L415) [now·447](LEDGER.md?plain=1#L447) |
-| [PLACARD](PLACARD.md) | [now·245](LEDGER.md?plain=1#L245) |
-| [PLACARDR](PLACARDR.md) | [now·233](LEDGER.md?plain=1#L233) |
-| [PLAINREAD](PLAINREAD.md) | [now·61](LEDGER.md?plain=1#L61) [now·289](LEDGER.md?plain=1#L289) [now·295](LEDGER.md?plain=1#L295) |
+| [PAPERCLIP](PAPERCLIP.md) | [now·103](LEDGER.md?plain=1#L103) [now·281](LEDGER.md?plain=1#L281) |
+| [PATCHWORK](PATCHWORK.md) | [now·1309](LEDGER.md?plain=1#L1309) [now·1313](LEDGER.md?plain=1#L1313) [now·1353](LEDGER.md?plain=1#L1353) [now·1379](LEDGER.md?plain=1#L1379) [now·1395](LEDGER.md?plain=1#L1395) |
+| [PAVILION](PAVILION.md) | [now·231](LEDGER.md?plain=1#L231) |
+| [PENSTOCK](PENSTOCK.md) | [now·1985](LEDGER.md?plain=1#L1985) [now·2029](LEDGER.md?plain=1#L2029) |
+| [PHRASING](PHRASING.md) | [now·315](LEDGER.md?plain=1#L315) |
+| [PILOTLIGHT](PILOTLIGHT.md) | [now·2185](LEDGER.md?plain=1#L2185) [now·2221](LEDGER.md?plain=1#L2221) |
+| [PINSTRIPE](PINSTRIPE.md) | [now·715](LEDGER.md?plain=1#L715) |
+| [PITCHPIPE](PITCHPIPE.md) | [now·215](LEDGER.md?plain=1#L215) [now·445](LEDGER.md?plain=1#L445) [now·477](LEDGER.md?plain=1#L477) |
+| [PLACARD](PLACARD.md) | [now·275](LEDGER.md?plain=1#L275) |
+| [PLACARDR](PLACARDR.md) | [now·263](LEDGER.md?plain=1#L263) |
+| [PLAINREAD](PLAINREAD.md) | [now·91](LEDGER.md?plain=1#L91) [now·319](LEDGER.md?plain=1#L319) [now·325](LEDGER.md?plain=1#L325) |
 | [PLAYBILL](PLAYBILL.md) | [22·1471](LEDGER_22.md?plain=1#L1471) |
-| [PLAYHOUSE](PLAYHOUSE.md) | [now·769](LEDGER.md?plain=1#L769) [now·801](LEDGER.md?plain=1#L801) [now·809](LEDGER.md?plain=1#L809) [now·821](LEDGER.md?plain=1#L821) [now·837](LEDGER.md?plain=1#L837) [now·877](LEDGER.md?plain=1#L877) |
-| [PLAYROOM](PLAYROOM.md) | [now·23](LEDGER.md?plain=1#L23) [now·31](LEDGER.md?plain=1#L31) [now·113](LEDGER.md?plain=1#L113) |
+| [PLAYHOUSE](PLAYHOUSE.md) | [now·799](LEDGER.md?plain=1#L799) [now·831](LEDGER.md?plain=1#L831) [now·839](LEDGER.md?plain=1#L839) [now·851](LEDGER.md?plain=1#L851) [now·867](LEDGER.md?plain=1#L867) [now·907](LEDGER.md?plain=1#L907) |
+| [PLAYROOM](PLAYROOM.md) | [now·53](LEDGER.md?plain=1#L53) [now·61](LEDGER.md?plain=1#L61) [now·143](LEDGER.md?plain=1#L143) |
 | [PLOTLINE](PLOTLINE.md) | [23·73](LEDGER_23.md?plain=1#L73) [23·77](LEDGER_23.md?plain=1#L77) [23·93](LEDGER_23.md?plain=1#L93) |
-| [PLOTPOINT](PLOTPOINT.md) | [now·91](LEDGER.md?plain=1#L91) [now·317](LEDGER.md?plain=1#L317) |
+| [PLOTPOINT](PLOTPOINT.md) | [now·121](LEDGER.md?plain=1#L121) [now·347](LEDGER.md?plain=1#L347) |
 | [PLOTROOM](PLOTROOM.md) | [23·25](LEDGER_23.md?plain=1#L25) |
-| [POCKETDESK](POCKETDESK.md) | [now·299](LEDGER.md?plain=1#L299) |
-| [PORTVOICE](PORTVOICE.md) | [now·2919](LEDGER.md?plain=1#L2919) [now·2927](LEDGER.md?plain=1#L2927) |
+| [POCKETDESK](POCKETDESK.md) | [now·329](LEDGER.md?plain=1#L329) |
+| [PORTVOICE](PORTVOICE.md) | [now·2949](LEDGER.md?plain=1#L2949) [now·2957](LEDGER.md?plain=1#L2957) |
 | [POSTCUT](POSTCUT.md) | [23·17](LEDGER_23.md?plain=1#L17) [23·45](LEDGER_23.md?plain=1#L45) [23·53](LEDGER_23.md?plain=1#L53) [23·61](LEDGER_23.md?plain=1#L61) |
 | [POSTMARK](POSTMARK.md) | [19·1468](LEDGER_19.md?plain=1#L1468) |
-| [POSTSEAM](POSTSEAM.md) | [23·25](LEDGER_23.md?plain=1#L25) [23·41](LEDGER_23.md?plain=1#L41) [now·3370](LEDGER.md?plain=1#L3370) |
+| [POSTSEAM](POSTSEAM.md) | [23·25](LEDGER_23.md?plain=1#L25) [23·41](LEDGER_23.md?plain=1#L41) [now·3400](LEDGER.md?plain=1#L3400) |
 | [PREFACE](PREFACE.md) | [19·1712](LEDGER_19.md?plain=1#L1712) |
-| [PROLOGUE](PROLOGUE.md) | [now·1773](LEDGER.md?plain=1#L1773) [now·1839](LEDGER.md?plain=1#L1839) [now·1843](LEDGER.md?plain=1#L1843) |
-| [PROMPTBOOK](PROMPTBOOK.md) | [now·833](LEDGER.md?plain=1#L833) [now·849](LEDGER.md?plain=1#L849) |
+| [PROLOGUE](PROLOGUE.md) | [now·1803](LEDGER.md?plain=1#L1803) [now·1869](LEDGER.md?plain=1#L1869) [now·1873](LEDGER.md?plain=1#L1873) |
+| [PROMPTBOOK](PROMPTBOOK.md) | [now·863](LEDGER.md?plain=1#L863) [now·879](LEDGER.md?plain=1#L879) |
 | [PROOFWORD](PROOFWORD.md) | [21·175](LEDGER_21.md?plain=1#L175) [21·229](LEDGER_21.md?plain=1#L229) [21·267](LEDGER_21.md?plain=1#L267) |
-| [PROPERNAME](PROPERNAME.md) | [now·3342](LEDGER.md?plain=1#L3342) [now·3346](LEDGER.md?plain=1#L3346) |
-| [QUARRY](QUARRY.md) | [now·709](LEDGER.md?plain=1#L709) [now·949](LEDGER.md?plain=1#L949) [now·995](LEDGER.md?plain=1#L995) [now·1003](LEDGER.md?plain=1#L1003) |
+| [PROPERNAME](PROPERNAME.md) | [now·3372](LEDGER.md?plain=1#L3372) [now·3376](LEDGER.md?plain=1#L3376) |
+| [QUARRY](QUARRY.md) | [now·739](LEDGER.md?plain=1#L739) [now·979](LEDGER.md?plain=1#L979) [now·1025](LEDGER.md?plain=1#L1025) [now·1033](LEDGER.md?plain=1#L1033) |
 | [QUARTO_DESK](QUARTO_DESK.md) | [20·343](LEDGER_20.md?plain=1#L343) |
 | [QUENCH](QUENCH.md) | [23·704](LEDGER_23.md?plain=1#L704) |
-| [QUICKCLASS](QUICKCLASS.md) | [now·2665](LEDGER.md?plain=1#L2665) [now·2687](LEDGER.md?plain=1#L2687) |
-| [QUICKSTEP](QUICKSTEP.md) | [now·2705](LEDGER.md?plain=1#L2705) |
-| [QUILLFOIL](QUILLFOIL.md) | [now·1667](LEDGER.md?plain=1#L1667) |
-| [QUILT](QUILT.md) | [now·955](LEDGER.md?plain=1#L955) [now·961](LEDGER.md?plain=1#L961) [now·979](LEDGER.md?plain=1#L979) [now·983](LEDGER.md?plain=1#L983) |
-| [QUILTR](QUILTR.md) | [now·921](LEDGER.md?plain=1#L921) [now·927](LEDGER.md?plain=1#L927) [now·955](LEDGER.md?plain=1#L955) |
-| [RAILPASS](RAILPASS.md) | [now·2571](LEDGER.md?plain=1#L2571) [now·2579](LEDGER.md?plain=1#L2579) [now·2587](LEDGER.md?plain=1#L2587) |
-| [RAILWORD](RAILWORD.md) | [now·2319](LEDGER.md?plain=1#L2319) [now·2387](LEDGER.md?plain=1#L2387) [now·2403](LEDGER.md?plain=1#L2403) |
-| [RAVEL](RAVEL.md) | [now·1433](LEDGER.md?plain=1#L1433) [now·1437](LEDGER.md?plain=1#L1437) |
+| [QUICKCLASS](QUICKCLASS.md) | [now·2695](LEDGER.md?plain=1#L2695) [now·2717](LEDGER.md?plain=1#L2717) |
+| [QUICKSTEP](QUICKSTEP.md) | [now·2735](LEDGER.md?plain=1#L2735) |
+| [QUILLFOIL](QUILLFOIL.md) | [now·1697](LEDGER.md?plain=1#L1697) |
+| [QUILT](QUILT.md) | [now·985](LEDGER.md?plain=1#L985) [now·991](LEDGER.md?plain=1#L991) [now·1009](LEDGER.md?plain=1#L1009) [now·1013](LEDGER.md?plain=1#L1013) |
+| [QUILTR](QUILTR.md) | [now·951](LEDGER.md?plain=1#L951) [now·957](LEDGER.md?plain=1#L957) [now·985](LEDGER.md?plain=1#L985) |
+| [RAILPASS](RAILPASS.md) | [now·2601](LEDGER.md?plain=1#L2601) [now·2609](LEDGER.md?plain=1#L2609) [now·2617](LEDGER.md?plain=1#L2617) |
+| [RAILWORD](RAILWORD.md) | [now·2349](LEDGER.md?plain=1#L2349) [now·2417](LEDGER.md?plain=1#L2417) [now·2433](LEDGER.md?plain=1#L2433) |
+| [RAVEL](RAVEL.md) | [now·1463](LEDGER.md?plain=1#L1463) [now·1467](LEDGER.md?plain=1#L1467) |
 | [READBACK](READBACK.md) | [18·737](LEDGER_18.md?plain=1#L737) |
 | [READIN](READIN.md) | [21·147](LEDGER_21.md?plain=1#L147) [21·167](LEDGER_21.md?plain=1#L167) [21·187](LEDGER_21.md?plain=1#L187) |
-| [READMETER](READMETER.md) | [now·2657](LEDGER.md?plain=1#L2657) |
-| [READTHROUGH](READTHROUGH.md) | [now·2687](LEDGER.md?plain=1#L2687) |
-| [RECAST](RECAST.md) | [now·281](LEDGER.md?plain=1#L281) |
-| [RECASTR](RECASTR.md) | [now·273](LEDGER.md?plain=1#L273) [now·281](LEDGER.md?plain=1#L281) |
-| [RECOAT](RECOAT.md) | [now·557](LEDGER.md?plain=1#L557) [now·681](LEDGER.md?plain=1#L681) |
-| [REDRESS](REDRESS.md) | [now·1965](LEDGER.md?plain=1#L1965) [now·1991](LEDGER.md?plain=1#L1991) [now·1995](LEDGER.md?plain=1#L1995) [now·2015](LEDGER.md?plain=1#L2015) [now·2041](LEDGER.md?plain=1#L2041) [now·2049](LEDGER.md?plain=1#L2049) |
-| [REED](REED.md) | [now·967](LEDGER.md?plain=1#L967) [now·999](LEDGER.md?plain=1#L999) [now·1055](LEDGER.md?plain=1#L1055) [now·1099](LEDGER.md?plain=1#L1099) [now·1103](LEDGER.md?plain=1#L1103) |
-| [REFERRAL](REFERRAL.md) | [now·3414](LEDGER.md?plain=1#L3414) [now·3418](LEDGER.md?plain=1#L3418) |
+| [READMETER](READMETER.md) | [now·2687](LEDGER.md?plain=1#L2687) |
+| [READTHROUGH](READTHROUGH.md) | [now·2717](LEDGER.md?plain=1#L2717) |
+| [RECAST](RECAST.md) | [now·311](LEDGER.md?plain=1#L311) |
+| [RECASTR](RECASTR.md) | [now·303](LEDGER.md?plain=1#L303) [now·311](LEDGER.md?plain=1#L311) |
+| [RECOAT](RECOAT.md) | [now·587](LEDGER.md?plain=1#L587) [now·711](LEDGER.md?plain=1#L711) |
+| [REDRESS](REDRESS.md) | [now·1995](LEDGER.md?plain=1#L1995) [now·2021](LEDGER.md?plain=1#L2021) [now·2025](LEDGER.md?plain=1#L2025) [now·2045](LEDGER.md?plain=1#L2045) [now·2071](LEDGER.md?plain=1#L2071) [now·2079](LEDGER.md?plain=1#L2079) |
+| [REED](REED.md) | [now·997](LEDGER.md?plain=1#L997) [now·1029](LEDGER.md?plain=1#L1029) [now·1085](LEDGER.md?plain=1#L1085) [now·1129](LEDGER.md?plain=1#L1129) [now·1133](LEDGER.md?plain=1#L1133) |
+| [REFERRAL](REFERRAL.md) | [now·3444](LEDGER.md?plain=1#L3444) [now·3448](LEDGER.md?plain=1#L3448) |
 | [RELAY](RELAY.md) | [18·235](LEDGER_18.md?plain=1#L235) [18·261](LEDGER_18.md?plain=1#L261) |
-| [RELAYCAR](RELAYCAR.md) | [now·2571](LEDGER.md?plain=1#L2571) [now·2579](LEDGER.md?plain=1#L2579) |
+| [RELAYCAR](RELAYCAR.md) | [now·2601](LEDGER.md?plain=1#L2601) [now·2609](LEDGER.md?plain=1#L2609) |
 | [RELAYTIMER](RELAYTIMER.md) | [23·85](LEDGER_23.md?plain=1#L85) [23·89](LEDGER_23.md?plain=1#L89) [23·101](LEDGER_23.md?plain=1#L101) |
-| [REMNANT](REMNANT.md) | [now·2291](LEDGER.md?plain=1#L2291) [now·2295](LEDGER.md?plain=1#L2295) |
-| [REMNANTR](REMNANTR.md) | [now·2247](LEDGER.md?plain=1#L2247) [now·2287](LEDGER.md?plain=1#L2287) |
-| [REPLYFORM](REPLYFORM.md) | [now·3378](LEDGER.md?plain=1#L3378) [now·3390](LEDGER.md?plain=1#L3390) [now·3402](LEDGER.md?plain=1#L3402) |
-| [REPLYFORMR](REPLYFORMR.md) | [now·3378](LEDGER.md?plain=1#L3378) [now·3386](LEDGER.md?plain=1#L3386) |
+| [REMNANT](REMNANT.md) | [now·2321](LEDGER.md?plain=1#L2321) [now·2325](LEDGER.md?plain=1#L2325) |
+| [REMNANTR](REMNANTR.md) | [now·2277](LEDGER.md?plain=1#L2277) [now·2317](LEDGER.md?plain=1#L2317) |
+| [REPLYFORM](REPLYFORM.md) | [now·3408](LEDGER.md?plain=1#L3408) [now·3420](LEDGER.md?plain=1#L3420) [now·3432](LEDGER.md?plain=1#L3432) |
+| [REPLYFORMR](REPLYFORMR.md) | [now·3408](LEDGER.md?plain=1#L3408) [now·3416](LEDGER.md?plain=1#L3416) |
 | [REPRISE](REPRISE.md) | [19·1456](LEDGER_19.md?plain=1#L1456) [19·1460](LEDGER_19.md?plain=1#L1460) |
-| [RETURNTRIP](RETURNTRIP.md) | [now·2561](LEDGER.md?plain=1#L2561) [now·2571](LEDGER.md?plain=1#L2571) [now·2575](LEDGER.md?plain=1#L2575) |
-| [RIGGING](RIGGING.md) | [now·19](LEDGER.md?plain=1#L19) |
-| [RINGREAD](RINGREAD.md) | [now·2621](LEDGER.md?plain=1#L2621) |
-| [RIVERBED](RIVERBED.md) | [now·901](LEDGER.md?plain=1#L901) [now·917](LEDGER.md?plain=1#L917) |
+| [RETURNTRIP](RETURNTRIP.md) | [now·2591](LEDGER.md?plain=1#L2591) [now·2601](LEDGER.md?plain=1#L2601) [now·2605](LEDGER.md?plain=1#L2605) |
+| [RIGGING](RIGGING.md) | [now·49](LEDGER.md?plain=1#L49) |
+| [RINGREAD](RINGREAD.md) | [now·2651](LEDGER.md?plain=1#L2651) |
+| [RIVERBED](RIVERBED.md) | [now·931](LEDGER.md?plain=1#L931) [now·947](LEDGER.md?plain=1#L947) |
 | [RIVERMARK](RIVERMARK.md) | [23·1801](LEDGER_23.md?plain=1#L1801) |
-| [ROLEDROP](ROLEDROP.md) | [now·3262](LEDGER.md?plain=1#L3262) [now·3266](LEDGER.md?plain=1#L3266) |
-| [ROLELENS](ROLELENS.md) | [now·3362](LEDGER.md?plain=1#L3362) [now·3366](LEDGER.md?plain=1#L3366) |
-| [ROOTPRESS](ROOTPRESS.md) | [now·2591](LEDGER.md?plain=1#L2591) [now·2625](LEDGER.md?plain=1#L2625) |
-| [ROSTER](ROSTER.md) | [now·2529](LEDGER.md?plain=1#L2529) [now·2557](LEDGER.md?plain=1#L2557) |
-| [ROUNDABOUT](ROUNDABOUT.md) | [now·213](LEDGER.md?plain=1#L213) |
-| [ROUTEBOOK](ROUTEBOOK.md) | [now·2159](LEDGER.md?plain=1#L2159) [now·2307](LEDGER.md?plain=1#L2307) |
+| [ROLEDROP](ROLEDROP.md) | [now·3292](LEDGER.md?plain=1#L3292) [now·3296](LEDGER.md?plain=1#L3296) |
+| [ROLELENS](ROLELENS.md) | [now·3392](LEDGER.md?plain=1#L3392) [now·3396](LEDGER.md?plain=1#L3396) |
+| [ROOTPRESS](ROOTPRESS.md) | [now·2621](LEDGER.md?plain=1#L2621) [now·2655](LEDGER.md?plain=1#L2655) |
+| [ROSTER](ROSTER.md) | [now·2559](LEDGER.md?plain=1#L2559) [now·2587](LEDGER.md?plain=1#L2587) |
+| [ROUNDABOUT](ROUNDABOUT.md) | [now·243](LEDGER.md?plain=1#L243) |
+| [ROUTEBOOK](ROUTEBOOK.md) | [now·2189](LEDGER.md?plain=1#L2189) [now·2337](LEDGER.md?plain=1#L2337) |
 | [RUSHES](RUSHES.md) | [23·45](LEDGER_23.md?plain=1#L45) |
 | [SABLE](SABLE.md) | [23·696](LEDGER_23.md?plain=1#L696) [23·700](LEDGER_23.md?plain=1#L700) |
-| [SAILLOFT](SAILLOFT.md) | [now·49](LEDGER.md?plain=1#L49) |
+| [SAILLOFT](SAILLOFT.md) | [now·79](LEDGER.md?plain=1#L79) |
 | [SALUTE](SALUTE.md) | [19·1486](LEDGER_19.md?plain=1#L1486) [19·1512](LEDGER_19.md?plain=1#L1512) |
-| [SAMEPLOT](SAMEPLOT.md) | [now·2497](LEDGER.md?plain=1#L2497) [now·2757](LEDGER.md?plain=1#L2757) |
+| [SAMEPLOT](SAMEPLOT.md) | [now·2527](LEDGER.md?plain=1#L2527) [now·2787](LEDGER.md?plain=1#L2787) |
 | [SATCHEL](SATCHEL.md) | [20·1443](LEDGER_20.md?plain=1#L1443) |
-| [SAYSO](SAYSO.md) | [now·85](LEDGER.md?plain=1#L85) |
-| [SCENECHECK](SCENECHECK.md) | [now·2063](LEDGER.md?plain=1#L2063) [now·2255](LEDGER.md?plain=1#L2255) [now·2311](LEDGER.md?plain=1#L2311) |
+| [SAYSO](SAYSO.md) | [now·115](LEDGER.md?plain=1#L115) |
+| [SCENECHECK](SCENECHECK.md) | [now·2093](LEDGER.md?plain=1#L2093) [now·2285](LEDGER.md?plain=1#L2285) [now·2341](LEDGER.md?plain=1#L2341) |
 | [SCRIPTORIUM](SCRIPTORIUM.md) | [21·45](LEDGER_21.md?plain=1#L45) [21·67](LEDGER_21.md?plain=1#L67) [21·91](LEDGER_21.md?plain=1#L91) [21·261](LEDGER_21.md?plain=1#L261) |
-| [SCROLLBACK](SCROLLBACK.md) | [now·3246](LEDGER.md?plain=1#L3246) [now·3274](LEDGER.md?plain=1#L3274) [now·3278](LEDGER.md?plain=1#L3278) |
-| [SCROLLBACKR](SCROLLBACKR.md) | [now·3270](LEDGER.md?plain=1#L3270) [now·3274](LEDGER.md?plain=1#L3274) |
-| [SEAFARER](SEAFARER.md) | [now·153](LEDGER.md?plain=1#L153) |
+| [SCROLLBACK](SCROLLBACK.md) | [now·3276](LEDGER.md?plain=1#L3276) [now·3304](LEDGER.md?plain=1#L3304) [now·3308](LEDGER.md?plain=1#L3308) |
+| [SCROLLBACKR](SCROLLBACKR.md) | [now·3300](LEDGER.md?plain=1#L3300) [now·3304](LEDGER.md?plain=1#L3304) |
+| [SEAFARER](SEAFARER.md) | [now·183](LEDGER.md?plain=1#L183) |
 | [SEAM](SEAM.md) | [18·483](LEDGER_18.md?plain=1#L483) [18·515](LEDGER_18.md?plain=1#L515) |
 | [SECONDPOST](SECONDPOST.md) | [23·17](LEDGER_23.md?plain=1#L17) [23·53](LEDGER_23.md?plain=1#L53) [23·69](LEDGER_23.md?plain=1#L69) [23·97](LEDGER_23.md?plain=1#L97) |
-| [SECONDPOSTR](SECONDPOSTR.md) | [23·13](LEDGER_23.md?plain=1#L13) [23·49](LEDGER_23.md?plain=1#L49) [now·3398](LEDGER.md?plain=1#L3398) [now·3414](LEDGER.md?plain=1#L3414) |
-| [SEEDBED](SEEDBED.md) | [now·41](LEDGER.md?plain=1#L41) [now·145](LEDGER.md?plain=1#L145) |
-| [SELVEDGE](SELVEDGE.md) | [now·1495](LEDGER.md?plain=1#L1495) [now·1523](LEDGER.md?plain=1#L1523) [now·1531](LEDGER.md?plain=1#L1531) |
-| [SEMAPHORE](SEMAPHORE.md) | [now·35](LEDGER.md?plain=1#L35) |
-| [SERIF](SERIF.md) | [now·565](LEDGER.md?plain=1#L565) |
-| [SETTYPE](SETTYPE.md) | [now·479](LEDGER.md?plain=1#L479) [now·511](LEDGER.md?plain=1#L511) |
-| [SHIPLOG](SHIPLOG.md) | [now·2505](LEDGER.md?plain=1#L2505) [now·2761](LEDGER.md?plain=1#L2761) |
-| [SHIPMATE](SHIPMATE.md) | [now·2447](LEDGER.md?plain=1#L2447) [now·2891](LEDGER.md?plain=1#L2891) [now·2911](LEDGER.md?plain=1#L2911) [now·2915](LEDGER.md?plain=1#L2915) |
-| [SHIPYARD](SHIPYARD.md) | [now·2505](LEDGER.md?plain=1#L2505) [now·2867](LEDGER.md?plain=1#L2867) [now·2887](LEDGER.md?plain=1#L2887) |
+| [SECONDPOSTR](SECONDPOSTR.md) | [23·13](LEDGER_23.md?plain=1#L13) [23·49](LEDGER_23.md?plain=1#L49) [now·3428](LEDGER.md?plain=1#L3428) [now·3444](LEDGER.md?plain=1#L3444) |
+| [SEEDBED](SEEDBED.md) | [now·71](LEDGER.md?plain=1#L71) [now·175](LEDGER.md?plain=1#L175) |
+| [SELVEDGE](SELVEDGE.md) | [now·1525](LEDGER.md?plain=1#L1525) [now·1553](LEDGER.md?plain=1#L1553) [now·1561](LEDGER.md?plain=1#L1561) |
+| [SEMAPHORE](SEMAPHORE.md) | [now·65](LEDGER.md?plain=1#L65) |
+| [SERIF](SERIF.md) | [now·595](LEDGER.md?plain=1#L595) |
+| [SETTYPE](SETTYPE.md) | [now·509](LEDGER.md?plain=1#L509) [now·541](LEDGER.md?plain=1#L541) |
+| [SHIPLOG](SHIPLOG.md) | [now·2535](LEDGER.md?plain=1#L2535) [now·2791](LEDGER.md?plain=1#L2791) |
+| [SHIPMATE](SHIPMATE.md) | [now·2477](LEDGER.md?plain=1#L2477) [now·2921](LEDGER.md?plain=1#L2921) [now·2941](LEDGER.md?plain=1#L2941) [now·2945](LEDGER.md?plain=1#L2945) |
+| [SHIPYARD](SHIPYARD.md) | [now·2535](LEDGER.md?plain=1#L2535) [now·2897](LEDGER.md?plain=1#L2897) [now·2917](LEDGER.md?plain=1#L2917) |
 | [SHUNT](SHUNT.md) | [19·1626](LEDGER_19.md?plain=1#L1626) [19·1640](LEDGER_19.md?plain=1#L1640) |
-| [SHUTTLE](SHUTTLE.md) | [now·1275](LEDGER.md?plain=1#L1275) [now·1475](LEDGER.md?plain=1#L1475) [now·1485](LEDGER.md?plain=1#L1485) |
+| [SHUTTLE](SHUTTLE.md) | [now·1305](LEDGER.md?plain=1#L1305) [now·1505](LEDGER.md?plain=1#L1505) [now·1515](LEDGER.md?plain=1#L1515) |
 | [SIDENOTE](SIDENOTE.md) | [21·1347](LEDGER_21.md?plain=1#L1347) [21·1351](LEDGER_21.md?plain=1#L1351) |
 | [SIDETRACK](SIDETRACK.md) | [21·129](LEDGER_21.md?plain=1#L129) |
-| [SIEVE](SIEVE.md) | [now·491](LEDGER.md?plain=1#L491) [now·503](LEDGER.md?plain=1#L503) |
+| [SIEVE](SIEVE.md) | [now·521](LEDGER.md?plain=1#L521) [now·533](LEDGER.md?plain=1#L533) |
 | [SIFT](SIFT.md) | [19·1688](LEDGER_19.md?plain=1#L1688) |
 | [SIGHTLINE](SIGHTLINE.md) | [21·81](LEDGER_21.md?plain=1#L81) |
-| [SIGNALBOX](SIGNALBOX.md) | [now·2183](LEDGER.md?plain=1#L2183) [now·2299](LEDGER.md?plain=1#L2299) [now·2303](LEDGER.md?plain=1#L2303) |
+| [SIGNALBOX](SIGNALBOX.md) | [now·2213](LEDGER.md?plain=1#L2213) [now·2329](LEDGER.md?plain=1#L2329) [now·2333](LEDGER.md?plain=1#L2333) |
 | [SIGNET](SIGNET.md) | [19·1640](LEDGER_19.md?plain=1#L1640) |
-| [SKEIN](SKEIN.md) | [now·1119](LEDGER.md?plain=1#L1119) [now·1187](LEDGER.md?plain=1#L1187) |
-| [SLUICE](SLUICE.md) | [now·267](LEDGER.md?plain=1#L267) [now·273](LEDGER.md?plain=1#L273) |
-| [SLUICER](SLUICER.md) | [now·255](LEDGER.md?plain=1#L255) |
-| [SOUNDINGS](SOUNDINGS.md) | [now·3222](LEDGER.md?plain=1#L3222) |
+| [SKEIN](SKEIN.md) | [now·1149](LEDGER.md?plain=1#L1149) [now·1217](LEDGER.md?plain=1#L1217) |
+| [SLUICE](SLUICE.md) | [now·297](LEDGER.md?plain=1#L297) [now·303](LEDGER.md?plain=1#L303) |
+| [SLUICER](SLUICER.md) | [now·285](LEDGER.md?plain=1#L285) |
+| [SOUNDINGS](SOUNDINGS.md) | [now·3252](LEDGER.md?plain=1#L3252) |
 | [SOURCEBOOK](SOURCEBOOK.md) | [22·837](LEDGER_22.md?plain=1#L837) |
-| [SOURCEVIEW](SOURCEVIEW.md) | [now·3370](LEDGER.md?plain=1#L3370) [now·3398](LEDGER.md?plain=1#L3398) [now·3410](LEDGER.md?plain=1#L3410) |
-| [SOURCEVIEWR](SOURCEVIEWR.md) | [now·3362](LEDGER.md?plain=1#L3362) [now·3394](LEDGER.md?plain=1#L3394) |
-| [SPAREKEY](SPAREKEY.md) | [now·399](LEDGER.md?plain=1#L399) |
-| [SPAREKEYLIVE](SPAREKEYLIVE.md) | [now·349](LEDGER.md?plain=1#L349) [now·371](LEDGER.md?plain=1#L371) |
-| [SPAREKEYR](SPAREKEYR.md) | [now·387](LEDGER.md?plain=1#L387) |
+| [SOURCEVIEW](SOURCEVIEW.md) | [now·3400](LEDGER.md?plain=1#L3400) [now·3428](LEDGER.md?plain=1#L3428) [now·3440](LEDGER.md?plain=1#L3440) |
+| [SOURCEVIEWR](SOURCEVIEWR.md) | [now·3392](LEDGER.md?plain=1#L3392) [now·3424](LEDGER.md?plain=1#L3424) |
+| [SPAREKEY](SPAREKEY.md) | [now·429](LEDGER.md?plain=1#L429) |
+| [SPAREKEYLIVE](SPAREKEYLIVE.md) | [now·379](LEDGER.md?plain=1#L379) [now·401](LEDGER.md?plain=1#L401) |
+| [SPAREKEYR](SPAREKEYR.md) | [now·417](LEDGER.md?plain=1#L417) |
 | [SPINDLE](SPINDLE.md) | [20·343](LEDGER_20.md?plain=1#L343) |
-| [SPLICE](SPLICE.md) | [now·971](LEDGER.md?plain=1#L971) [now·987](LEDGER.md?plain=1#L987) [now·991](LEDGER.md?plain=1#L991) |
-| [SPLITREAD](SPLITREAD.md) | [now·133](LEDGER.md?plain=1#L133) [now·345](LEDGER.md?plain=1#L345) |
-| [SPOKES](SPOKES.md) | [now·2489](LEDGER.md?plain=1#L2489) |
-| [SPOTLIGHT](SPOTLIGHT.md) | [now·561](LEDGER.md?plain=1#L561) [now·577](LEDGER.md?plain=1#L577) |
-| [STAGECALL](STAGECALL.md) | [now·845](LEDGER.md?plain=1#L845) |
-| [STANDDOWN](STANDDOWN.md) | [now·781](LEDGER.md?plain=1#L781) [now·841](LEDGER.md?plain=1#L841) |
-| [STANZA](STANZA.md) | [now·137](LEDGER.md?plain=1#L137) |
-| [STAYSTITCH](STAYSTITCH.md) | [now·541](LEDGER.md?plain=1#L541) |
-| [STITCHCLOCK](STITCHCLOCK.md) | [now·2497](LEDGER.md?plain=1#L2497) [now·2633](LEDGER.md?plain=1#L2633) |
-| [STORYFORK](STORYFORK.md) | [now·1267](LEDGER.md?plain=1#L1267) [now·1303](LEDGER.md?plain=1#L1303) [now·1339](LEDGER.md?plain=1#L1339) |
-| [STORYMARK](STORYMARK.md) | [now·3270](LEDGER.md?plain=1#L3270) [now·3282](LEDGER.md?plain=1#L3282) [now·3294](LEDGER.md?plain=1#L3294) [now·3307](LEDGER.md?plain=1#L3307) [now·3318](LEDGER.md?plain=1#L3318) |
-| [STORYMARKR](STORYMARKR.md) | [now·3303](LEDGER.md?plain=1#L3303) |
-| [STORYPORT](STORYPORT.md) | [now·1753](LEDGER.md?plain=1#L1753) [now·1803](LEDGER.md?plain=1#L1803) [now·1819](LEDGER.md?plain=1#L1819) [now·1881](LEDGER.md?plain=1#L1881) [now·1983](LEDGER.md?plain=1#L1983) [now·2199](LEDGER.md?plain=1#L2199) [now·2205](LEDGER.md?plain=1#L2205) |
-| [STOWAGE](STOWAGE.md) | [now·197](LEDGER.md?plain=1#L197) |
-| [STOWAGER](STOWAGER.md) | [now·193](LEDGER.md?plain=1#L193) |
-| [STREETCAR](STREETCAR.md) | [now·141](LEDGER.md?plain=1#L141) [now·309](LEDGER.md?plain=1#L309) |
-| [SUNDIAL](SUNDIAL.md) | [now·1673](LEDGER.md?plain=1#L1673) |
+| [SPLICE](SPLICE.md) | [now·1001](LEDGER.md?plain=1#L1001) [now·1017](LEDGER.md?plain=1#L1017) [now·1021](LEDGER.md?plain=1#L1021) |
+| [SPLITREAD](SPLITREAD.md) | [now·163](LEDGER.md?plain=1#L163) [now·375](LEDGER.md?plain=1#L375) |
+| [SPOKES](SPOKES.md) | [now·2519](LEDGER.md?plain=1#L2519) |
+| [SPOTLIGHT](SPOTLIGHT.md) | [now·591](LEDGER.md?plain=1#L591) [now·607](LEDGER.md?plain=1#L607) |
+| [STAGECALL](STAGECALL.md) | [now·875](LEDGER.md?plain=1#L875) |
+| [STANDDOWN](STANDDOWN.md) | [now·811](LEDGER.md?plain=1#L811) [now·871](LEDGER.md?plain=1#L871) |
+| [STANZA](STANZA.md) | [now·167](LEDGER.md?plain=1#L167) |
+| [STAYSTITCH](STAYSTITCH.md) | [now·571](LEDGER.md?plain=1#L571) |
+| [STITCHCLOCK](STITCHCLOCK.md) | [now·2527](LEDGER.md?plain=1#L2527) [now·2663](LEDGER.md?plain=1#L2663) |
+| [STORYFORK](STORYFORK.md) | [now·1297](LEDGER.md?plain=1#L1297) [now·1333](LEDGER.md?plain=1#L1333) [now·1369](LEDGER.md?plain=1#L1369) |
+| [STORYMARK](STORYMARK.md) | [now·3300](LEDGER.md?plain=1#L3300) [now·3312](LEDGER.md?plain=1#L3312) [now·3324](LEDGER.md?plain=1#L3324) [now·3337](LEDGER.md?plain=1#L3337) [now·3348](LEDGER.md?plain=1#L3348) |
+| [STORYMARKR](STORYMARKR.md) | [now·3333](LEDGER.md?plain=1#L3333) |
+| [STORYPORT](STORYPORT.md) | [now·1783](LEDGER.md?plain=1#L1783) [now·1833](LEDGER.md?plain=1#L1833) [now·1849](LEDGER.md?plain=1#L1849) [now·1911](LEDGER.md?plain=1#L1911) [now·2013](LEDGER.md?plain=1#L2013) [now·2229](LEDGER.md?plain=1#L2229) [now·2235](LEDGER.md?plain=1#L2235) |
+| [STOWAGE](STOWAGE.md) | [now·227](LEDGER.md?plain=1#L227) |
+| [STOWAGER](STOWAGER.md) | [now·223](LEDGER.md?plain=1#L223) |
+| [STREETCAR](STREETCAR.md) | [now·171](LEDGER.md?plain=1#L171) [now·339](LEDGER.md?plain=1#L339) |
+| [SUNDIAL](SUNDIAL.md) | [now·1703](LEDGER.md?plain=1#L1703) |
 | [SURPRISER](SURPRISER.md) | [21·1265](LEDGER_21.md?plain=1#L1265) [21·1309](LEDGER_21.md?plain=1#L1309) |
-| [SWATCHBOOK](SWATCHBOOK.md) | [now·2451](LEDGER.md?plain=1#L2451) [now·2475](LEDGER.md?plain=1#L2475) |
-| [SWITCHMAN](SWITCHMAN.md) | [now·175](LEDGER.md?plain=1#L175) |
-| [SWITCHPLATE](SWITCHPLATE.md) | [now·463](LEDGER.md?plain=1#L463) |
-| [SWITCHPLATER](SWITCHPLATER.md) | [now·459](LEDGER.md?plain=1#L459) |
-| [SWITCHPOINT](SWITCHPOINT.md) | [now·1901](LEDGER.md?plain=1#L1901) [now·2087](LEDGER.md?plain=1#L2087) [now·2099](LEDGER.md?plain=1#L2099) [now·2107](LEDGER.md?plain=1#L2107) |
+| [SWATCHBOOK](SWATCHBOOK.md) | [now·2481](LEDGER.md?plain=1#L2481) [now·2505](LEDGER.md?plain=1#L2505) |
+| [SWITCHMAN](SWITCHMAN.md) | [now·205](LEDGER.md?plain=1#L205) |
+| [SWITCHPLATE](SWITCHPLATE.md) | [now·493](LEDGER.md?plain=1#L493) |
+| [SWITCHPLATER](SWITCHPLATER.md) | [now·489](LEDGER.md?plain=1#L489) |
+| [SWITCHPOINT](SWITCHPOINT.md) | [now·1931](LEDGER.md?plain=1#L1931) [now·2117](LEDGER.md?plain=1#L2117) [now·2129](LEDGER.md?plain=1#L2129) [now·2137](LEDGER.md?plain=1#L2137) |
 | [TABLEAU](TABLEAU.md) | [20·1563](LEDGER_20.md?plain=1#L1563) [20·1605](LEDGER_20.md?plain=1#L1605) |
-| [TAGLINE](TAGLINE.md) | [now·189](LEDGER.md?plain=1#L189) |
-| [TAILGATE](TAILGATE.md) | [now·451](LEDGER.md?plain=1#L451) |
-| [TALECHECK](TALECHECK.md) | [now·1619](LEDGER.md?plain=1#L1619) [now·1943](LEDGER.md?plain=1#L1943) [now·1959](LEDGER.md?plain=1#L1959) |
-| [TEMPER](TEMPER.md) | [now·1575](LEDGER.md?plain=1#L1575) [now·1729](LEDGER.md?plain=1#L1729) [now·1827](LEDGER.md?plain=1#L1827) |
+| [TAGLINE](TAGLINE.md) | [now·219](LEDGER.md?plain=1#L219) |
+| [TAILGATE](TAILGATE.md) | [now·481](LEDGER.md?plain=1#L481) |
+| [TALECHECK](TALECHECK.md) | [now·1649](LEDGER.md?plain=1#L1649) [now·1973](LEDGER.md?plain=1#L1973) [now·1989](LEDGER.md?plain=1#L1989) |
+| [TEMPER](TEMPER.md) | [now·1605](LEDGER.md?plain=1#L1605) [now·1759](LEDGER.md?plain=1#L1759) [now·1857](LEDGER.md?plain=1#L1857) |
 | [TEMPO](TEMPO.md) | [18·11](LEDGER_18.md?plain=1#L11) [19·1726](LEDGER_19.md?plain=1#L1726) |
-| [TENOR](TENOR.md) | [now·3362](LEDGER.md?plain=1#L3362) [now·3374](LEDGER.md?plain=1#L3374) |
+| [TENOR](TENOR.md) | [now·3392](LEDGER.md?plain=1#L3392) [now·3404](LEDGER.md?plain=1#L3404) |
 | [TETHER](TETHER.md) | [19·1610](LEDGER_19.md?plain=1#L1610) [19·1626](LEDGER_19.md?plain=1#L1626) [19·1640](LEDGER_19.md?plain=1#L1640) |
-| [THREADCOUNT](THREADCOUNT.md) | [now·1327](LEDGER.md?plain=1#L1327) [now·1357](LEDGER.md?plain=1#L1357) [now·1361](LEDGER.md?plain=1#L1361) |
-| [THREADER](THREADER.md) | [now·1115](LEDGER.md?plain=1#L1115) [now·1127](LEDGER.md?plain=1#L1127) |
-| [THREADER2](THREADER2.md) | [now·1071](LEDGER.md?plain=1#L1071) [now·1099](LEDGER.md?plain=1#L1099) [now·1111](LEDGER.md?plain=1#L1111) |
-| [TIDALPOST](TIDALPOST.md) | [now·3206](LEDGER.md?plain=1#L3206) [now·3226](LEDGER.md?plain=1#L3226) |
-| [TINBOX](TINBOX.md) | [now·2653](LEDGER.md?plain=1#L2653) |
-| [TINKER](TINKER.md) | [now·1619](LEDGER.md?plain=1#L1619) [now·1943](LEDGER.md?plain=1#L1943) [now·1959](LEDGER.md?plain=1#L1959) [now·1983](LEDGER.md?plain=1#L1983) [now·1991](LEDGER.md?plain=1#L1991) [now·2063](LEDGER.md?plain=1#L2063) [now·2251](LEDGER.md?plain=1#L2251) [now·2259](LEDGER.md?plain=1#L2259) |
+| [THREADCOUNT](THREADCOUNT.md) | [now·1357](LEDGER.md?plain=1#L1357) [now·1387](LEDGER.md?plain=1#L1387) [now·1391](LEDGER.md?plain=1#L1391) |
+| [THREADER](THREADER.md) | [now·1145](LEDGER.md?plain=1#L1145) [now·1157](LEDGER.md?plain=1#L1157) |
+| [THREADER2](THREADER2.md) | [now·1101](LEDGER.md?plain=1#L1101) [now·1129](LEDGER.md?plain=1#L1129) [now·1141](LEDGER.md?plain=1#L1141) |
+| [TIDALPOST](TIDALPOST.md) | [now·3236](LEDGER.md?plain=1#L3236) [now·3256](LEDGER.md?plain=1#L3256) |
+| [TINBOX](TINBOX.md) | [now·2683](LEDGER.md?plain=1#L2683) |
+| [TINKER](TINKER.md) | [now·1649](LEDGER.md?plain=1#L1649) [now·1973](LEDGER.md?plain=1#L1973) [now·1989](LEDGER.md?plain=1#L1989) [now·2013](LEDGER.md?plain=1#L2013) [now·2021](LEDGER.md?plain=1#L2021) [now·2093](LEDGER.md?plain=1#L2093) [now·2281](LEDGER.md?plain=1#L2281) [now·2289](LEDGER.md?plain=1#L2289) |
 | [TOLLGATE](TOLLGATE.md) | [21·217](LEDGER_21.md?plain=1#L217) [21·221](LEDGER_21.md?plain=1#L221) [22·1913](LEDGER_22.md?plain=1#L1913) |
-| [TOPMAST](TOPMAST.md) | [now·109](LEDGER.md?plain=1#L109) |
-| [TOPMASTLIVE](TOPMASTLIVE.md) | [now·15](LEDGER.md?plain=1#L15) [now·105](LEDGER.md?plain=1#L105) |
-| [TOPSAIL](TOPSAIL.md) | [now·817](LEDGER.md?plain=1#L817) [now·861](LEDGER.md?plain=1#L861) |
-| [TOWNHALL](TOWNHALL.md) | [now·97](LEDGER.md?plain=1#L97) [now·375](LEDGER.md?plain=1#L375) [now·395](LEDGER.md?plain=1#L395) |
-| [TRAMLINE](TRAMLINE.md) | [now·2529](LEDGER.md?plain=1#L2529) [now·2605](LEDGER.md?plain=1#L2605) |
-| [TREADLE](TREADLE.md) | [now·1083](LEDGER.md?plain=1#L1083) [now·1131](LEDGER.md?plain=1#L1131) [now·1171](LEDGER.md?plain=1#L1171) [now·1199](LEDGER.md?plain=1#L1199) [now·1207](LEDGER.md?plain=1#L1207) [now·1211](LEDGER.md?plain=1#L1211) |
+| [TOPMAST](TOPMAST.md) | [now·139](LEDGER.md?plain=1#L139) |
+| [TOPMASTLIVE](TOPMASTLIVE.md) | [now·45](LEDGER.md?plain=1#L45) [now·135](LEDGER.md?plain=1#L135) |
+| [TOPSAIL](TOPSAIL.md) | [now·847](LEDGER.md?plain=1#L847) [now·891](LEDGER.md?plain=1#L891) |
+| [TOWNHALL](TOWNHALL.md) | [now·127](LEDGER.md?plain=1#L127) [now·405](LEDGER.md?plain=1#L405) [now·425](LEDGER.md?plain=1#L425) |
+| [TRAMLINE](TRAMLINE.md) | [now·2559](LEDGER.md?plain=1#L2559) [now·2635](LEDGER.md?plain=1#L2635) |
+| [TREADLE](TREADLE.md) | [now·1113](LEDGER.md?plain=1#L1113) [now·1161](LEDGER.md?plain=1#L1161) [now·1201](LEDGER.md?plain=1#L1201) [now·1229](LEDGER.md?plain=1#L1229) [now·1237](LEDGER.md?plain=1#L1237) [now·1241](LEDGER.md?plain=1#L1241) |
 | [TRESTLE](TRESTLE.md) | [21·233](LEDGER_21.md?plain=1#L233) [21·237](LEDGER_21.md?plain=1#L237) |
-| [TURNGLASS](TURNGLASS.md) | [now·1969](LEDGER.md?plain=1#L1969) [now·1973](LEDGER.md?plain=1#L1973) |
+| [TURNGLASS](TURNGLASS.md) | [now·1999](LEDGER.md?plain=1#L1999) [now·2003](LEDGER.md?plain=1#L2003) |
 | [TURNKEY](TURNKEY.md) | [19·1318](LEDGER_19.md?plain=1#L1318) |
-| [TURNPAIRS](TURNPAIRS.md) | [now·2815](LEDGER.md?plain=1#L2815) |
-| [TURNSTILE](TURNSTILE.md) | [now·3194](LEDGER.md?plain=1#L3194) [now·3198](LEDGER.md?plain=1#L3198) |
-| [TURNSTILER](TURNSTILER.md) | [now·3119](LEDGER.md?plain=1#L3119) [now·3186](LEDGER.md?plain=1#L3186) |
-| [TURNTAKING](TURNTAKING.md) | [now·2677](LEDGER.md?plain=1#L2677) |
+| [TURNPAIRS](TURNPAIRS.md) | [now·2845](LEDGER.md?plain=1#L2845) |
+| [TURNSTILE](TURNSTILE.md) | [now·3224](LEDGER.md?plain=1#L3224) [now·3228](LEDGER.md?plain=1#L3228) |
+| [TURNSTILER](TURNSTILER.md) | [now·3149](LEDGER.md?plain=1#L3149) [now·3216](LEDGER.md?plain=1#L3216) |
+| [TURNTAKING](TURNTAKING.md) | [now·2707](LEDGER.md?plain=1#L2707) |
 | [TWILL](TWILL.md) | [23·109](LEDGER_23.md?plain=1#L109) |
-| [TWINASK](TWINASK.md) | [now·3055](LEDGER.md?plain=1#L3055) [now·3059](LEDGER.md?plain=1#L3059) [now·3063](LEDGER.md?plain=1#L3063) [now·3083](LEDGER.md?plain=1#L3083) |
-| [TWINASKR](TWINASKR.md) | [now·2971](LEDGER.md?plain=1#L2971) [now·3051](LEDGER.md?plain=1#L3051) |
-| [TWINHOLD](TWINHOLD.md) | [now·2951](LEDGER.md?plain=1#L2951) [now·2955](LEDGER.md?plain=1#L2955) |
-| [TWINHOLDR](TWINHOLDR.md) | [now·2931](LEDGER.md?plain=1#L2931) [now·2947](LEDGER.md?plain=1#L2947) |
-| [TWINLAMPR](TWINLAMPR.md) | [now·547](LEDGER.md?plain=1#L547) |
-| [TWINLOCK](TWINLOCK.md) | [now·913](LEDGER.md?plain=1#L913) [now·941](LEDGER.md?plain=1#L941) |
+| [TWINASK](TWINASK.md) | [now·3085](LEDGER.md?plain=1#L3085) [now·3089](LEDGER.md?plain=1#L3089) [now·3093](LEDGER.md?plain=1#L3093) [now·3113](LEDGER.md?plain=1#L3113) |
+| [TWINASKR](TWINASKR.md) | [now·3001](LEDGER.md?plain=1#L3001) [now·3081](LEDGER.md?plain=1#L3081) |
+| [TWINHOLD](TWINHOLD.md) | [now·2981](LEDGER.md?plain=1#L2981) [now·2985](LEDGER.md?plain=1#L2985) |
+| [TWINHOLDR](TWINHOLDR.md) | [now·2961](LEDGER.md?plain=1#L2961) [now·2977](LEDGER.md?plain=1#L2977) |
+| [TWINLAMPR](TWINLAMPR.md) | [now·577](LEDGER.md?plain=1#L577) |
+| [TWINLOCK](TWINLOCK.md) | [now·943](LEDGER.md?plain=1#L943) [now·971](LEDGER.md?plain=1#L971) |
 | [TWOENDS](TWOENDS.md) | [23·550](LEDGER_23.md?plain=1#L550) |
 | [TYPESET](TYPESET.md) | [19·1044](LEDGER_19.md?plain=1#L1044) [19·1052](LEDGER_19.md?plain=1#L1052) [19·1060](LEDGER_19.md?plain=1#L1060) |
-| [TYPEWEIGHT](TYPEWEIGHT.md) | [now·3071](LEDGER.md?plain=1#L3071) [now·3214](LEDGER.md?plain=1#L3214) |
-| [UNBRAID](UNBRAID.md) | [now·1421](LEDGER.md?plain=1#L1421) |
-| [UNDERLAY](UNDERLAY.md) | [now·507](LEDGER.md?plain=1#L507) |
+| [TYPEWEIGHT](TYPEWEIGHT.md) | [now·3101](LEDGER.md?plain=1#L3101) [now·3244](LEDGER.md?plain=1#L3244) |
+| [UNBRAID](UNBRAID.md) | [now·1451](LEDGER.md?plain=1#L1451) |
+| [UNDERLAY](UNDERLAY.md) | [now·537](LEDGER.md?plain=1#L537) |
 | [UNDERPRINT](UNDERPRINT.md) | [21·1285](LEDGER_21.md?plain=1#L1285) [21·1313](LEDGER_21.md?plain=1#L1313) |
-| [UNDERSTORY](UNDERSTORY.md) | [now·2143](LEDGER.md?plain=1#L2143) [now·2151](LEDGER.md?plain=1#L2151) |
+| [UNDERSTORY](UNDERSTORY.md) | [now·2173](LEDGER.md?plain=1#L2173) [now·2181](LEDGER.md?plain=1#L2181) |
+| [UNDERSTUDY](UNDERSTUDY.md) | [now·19](LEDGER.md?plain=1#L19) |
 | [UNSPOOL](UNSPOOL.md) | [21·163](LEDGER_21.md?plain=1#L163) [21·171](LEDGER_21.md?plain=1#L171) [21·179](LEDGER_21.md?plain=1#L179) |
-| [UPBEAT](UPBEAT.md) | [now·1155](LEDGER.md?plain=1#L1155) [now·1159](LEDGER.md?plain=1#L1159) [now·1163](LEDGER.md?plain=1#L1163) |
-| [UPBEATR](UPBEATR.md) | [now·1123](LEDGER.md?plain=1#L1123) [now·1135](LEDGER.md?plain=1#L1135) [now·1139](LEDGER.md?plain=1#L1139) [now·1151](LEDGER.md?plain=1#L1151) |
-| [USHER](USHER.md) | [now·561](LEDGER.md?plain=1#L561) [now·585](LEDGER.md?plain=1#L585) |
-| [VIADUCT](VIADUCT.md) | [now·1047](LEDGER.md?plain=1#L1047) [now·1075](LEDGER.md?plain=1#L1075) |
-| [VIADUCTR](VIADUCTR.md) | [now·1031](LEDGER.md?plain=1#L1031) [now·1043](LEDGER.md?plain=1#L1043) |
-| [VIGNETTE](VIGNETTE.md) | [now·359](LEDGER.md?plain=1#L359) [now·499](LEDGER.md?plain=1#L499) [now·511](LEDGER.md?plain=1#L511) |
-| [VOUCH](VOUCH.md) | [now·625](LEDGER.md?plain=1#L625) [now·637](LEDGER.md?plain=1#L637) |
-| [WATCHWORD](WATCHWORD.md) | [now·857](LEDGER.md?plain=1#L857) [now·893](LEDGER.md?plain=1#L893) |
-| [WAYBILL](WAYBILL.md) | [now·2641](LEDGER.md?plain=1#L2641) |
-| [WAYFARER](WAYFARER.md) | [now·1503](LEDGER.md?plain=1#L1503) [now·1559](LEDGER.md?plain=1#L1559) [now·1567](LEDGER.md?plain=1#L1567) [now·1709](LEDGER.md?plain=1#L1709) [now·1749](LEDGER.md?plain=1#L1749) [now·1757](LEDGER.md?plain=1#L1757) [now·1803](LEDGER.md?plain=1#L1803) [now·1819](LEDGER.md?plain=1#L1819) [now·1873](LEDGER.md?plain=1#L1873) [now·1889](LEDGER.md?plain=1#L1889) [now·1917](LEDGER.md?plain=1#L1917) [now·1983](LEDGER.md?plain=1#L1983) [now·2005](LEDGER.md?plain=1#L2005) [now·2009](LEDGER.md?plain=1#L2009) [now·2021](LEDGER.md?plain=1#L2021) [now·2029](LEDGER.md?plain=1#L2029) [now·2037](LEDGER.md?plain=1#L2037) |
-| [WAYGLASS](WAYGLASS.md) | [now·2327](LEDGER.md?plain=1#L2327) [now·2411](LEDGER.md?plain=1#L2411) |
-| [WAYSIDE](WAYSIDE.md) | [now·2319](LEDGER.md?plain=1#L2319) [now·2395](LEDGER.md?plain=1#L2395) |
-| [WAYSTATION](WAYSTATION.md) | [now·209](LEDGER.md?plain=1#L209) |
+| [UPBEAT](UPBEAT.md) | [now·1185](LEDGER.md?plain=1#L1185) [now·1189](LEDGER.md?plain=1#L1189) [now·1193](LEDGER.md?plain=1#L1193) |
+| [UPBEATR](UPBEATR.md) | [now·1153](LEDGER.md?plain=1#L1153) [now·1165](LEDGER.md?plain=1#L1165) [now·1169](LEDGER.md?plain=1#L1169) [now·1181](LEDGER.md?plain=1#L1181) |
+| [USHER](USHER.md) | [now·591](LEDGER.md?plain=1#L591) [now·615](LEDGER.md?plain=1#L615) |
+| [VIADUCT](VIADUCT.md) | [now·1077](LEDGER.md?plain=1#L1077) [now·1105](LEDGER.md?plain=1#L1105) |
+| [VIADUCTR](VIADUCTR.md) | [now·1061](LEDGER.md?plain=1#L1061) [now·1073](LEDGER.md?plain=1#L1073) |
+| [VIGNETTE](VIGNETTE.md) | [now·389](LEDGER.md?plain=1#L389) [now·529](LEDGER.md?plain=1#L529) [now·541](LEDGER.md?plain=1#L541) |
+| [VOUCH](VOUCH.md) | [now·655](LEDGER.md?plain=1#L655) [now·667](LEDGER.md?plain=1#L667) |
+| [WATCHWORD](WATCHWORD.md) | [now·887](LEDGER.md?plain=1#L887) [now·923](LEDGER.md?plain=1#L923) |
+| [WAYBILL](WAYBILL.md) | [now·2671](LEDGER.md?plain=1#L2671) |
+| [WAYFARER](WAYFARER.md) | [now·1533](LEDGER.md?plain=1#L1533) [now·1589](LEDGER.md?plain=1#L1589) [now·1597](LEDGER.md?plain=1#L1597) [now·1739](LEDGER.md?plain=1#L1739) [now·1779](LEDGER.md?plain=1#L1779) [now·1787](LEDGER.md?plain=1#L1787) [now·1833](LEDGER.md?plain=1#L1833) [now·1849](LEDGER.md?plain=1#L1849) [now·1903](LEDGER.md?plain=1#L1903) [now·1919](LEDGER.md?plain=1#L1919) [now·1947](LEDGER.md?plain=1#L1947) [now·2013](LEDGER.md?plain=1#L2013) [now·2035](LEDGER.md?plain=1#L2035) [now·2039](LEDGER.md?plain=1#L2039) [now·2051](LEDGER.md?plain=1#L2051) [now·2059](LEDGER.md?plain=1#L2059) [now·2067](LEDGER.md?plain=1#L2067) |
+| [WAYGLASS](WAYGLASS.md) | [now·2357](LEDGER.md?plain=1#L2357) [now·2441](LEDGER.md?plain=1#L2441) |
+| [WAYSIDE](WAYSIDE.md) | [now·2349](LEDGER.md?plain=1#L2349) [now·2425](LEDGER.md?plain=1#L2425) |
+| [WAYSTATION](WAYSTATION.md) | [now·239](LEDGER.md?plain=1#L239) |
 | [WHOLEWORD](WHOLEWORD.md) | [20·33](LEDGER_20.md?plain=1#L33) |
 | [WICKLIVE](WICKLIVE.md) | [22·429](LEDGER_22.md?plain=1#L429) |
 | [WIDTH](WIDTH.md) | [18·701](LEDGER_18.md?plain=1#L701) [18·759](LEDGER_18.md?plain=1#L759) |
-| [WINGCASE](WINGCASE.md) | [now·2983](LEDGER.md?plain=1#L2983) [now·2987](LEDGER.md?plain=1#L2987) |
-| [WINGDRIFT](WINGDRIFT.md) | [now·2923](LEDGER.md?plain=1#L2923) [now·2939](LEDGER.md?plain=1#L2939) |
-| [WINGSPAR](WINGSPAR.md) | [now·2943](LEDGER.md?plain=1#L2943) [now·2959](LEDGER.md?plain=1#L2959) [now·2979](LEDGER.md?plain=1#L2979) |
+| [WINGCASE](WINGCASE.md) | [now·3013](LEDGER.md?plain=1#L3013) [now·3017](LEDGER.md?plain=1#L3017) |
+| [WINGDRIFT](WINGDRIFT.md) | [now·2953](LEDGER.md?plain=1#L2953) [now·2969](LEDGER.md?plain=1#L2969) |
+| [WINGSPAR](WINGSPAR.md) | [now·2973](LEDGER.md?plain=1#L2973) [now·2989](LEDGER.md?plain=1#L2989) [now·3009](LEDGER.md?plain=1#L3009) |
 | [WIRE](WIRE.md) | [19·1558](LEDGER_19.md?plain=1#L1558) |
-| [WITNESSBOOK](WITNESSBOOK.md) | [now·1657](LEDGER.md?plain=1#L1657) [now·1661](LEDGER.md?plain=1#L1661) |
-| [WORDBRIDGE](WORDBRIDGE.md) | [now·873](LEDGER.md?plain=1#L873) [now·905](LEDGER.md?plain=1#L905) |
-| [WORDGAP](WORDGAP.md) | [now·2475](LEDGER.md?plain=1#L2475) [now·2481](LEDGER.md?plain=1#L2481) |
-| [WORDPROOF](WORDPROOF.md) | [now·2093](LEDGER.md?plain=1#L2093) |
-| [WORDSPOT](WORDSPOT.md) | [now·713](LEDGER.md?plain=1#L713) [now·745](LEDGER.md?plain=1#L745) [now·797](LEDGER.md?plain=1#L797) [now·829](LEDGER.md?plain=1#L829) |
-| [WORKLIGHT](WORKLIGHT.md) | [now·303](LEDGER.md?plain=1#L303) [now·467](LEDGER.md?plain=1#L467) [now·475](LEDGER.md?plain=1#L475) |
-| [WORKORDER](WORKORDER.md) | [now·225](LEDGER.md?plain=1#L225) [now·415](LEDGER.md?plain=1#L415) [now·451](LEDGER.md?plain=1#L451) |
+| [WITNESSBOOK](WITNESSBOOK.md) | [now·1687](LEDGER.md?plain=1#L1687) [now·1691](LEDGER.md?plain=1#L1691) |
+| [WORDBRIDGE](WORDBRIDGE.md) | [now·903](LEDGER.md?plain=1#L903) [now·935](LEDGER.md?plain=1#L935) |
+| [WORDGAP](WORDGAP.md) | [now·2505](LEDGER.md?plain=1#L2505) [now·2511](LEDGER.md?plain=1#L2511) |
+| [WORDPROOF](WORDPROOF.md) | [now·2123](LEDGER.md?plain=1#L2123) |
+| [WORDSPOT](WORDSPOT.md) | [now·743](LEDGER.md?plain=1#L743) [now·775](LEDGER.md?plain=1#L775) [now·827](LEDGER.md?plain=1#L827) [now·859](LEDGER.md?plain=1#L859) |
+| [WORKLIGHT](WORKLIGHT.md) | [now·333](LEDGER.md?plain=1#L333) [now·497](LEDGER.md?plain=1#L497) [now·505](LEDGER.md?plain=1#L505) |
+| [WORKORDER](WORKORDER.md) | [now·255](LEDGER.md?plain=1#L255) [now·445](LEDGER.md?plain=1#L445) [now·481](LEDGER.md?plain=1#L481) |
 | [WORKSHOP](WORKSHOP.md) | [18·633](LEDGER_18.md?plain=1#L633) |
-| [WORKVOICE](WORKVOICE.md) | [now·2769](LEDGER.md?plain=1#L2769) [now·2847](LEDGER.md?plain=1#L2847) |
-| [WORKVOTE](WORKVOTE.md) | [now·2827](LEDGER.md?plain=1#L2827) |
-| [WORLDSCHOOL](WORLDSCHOOL.md) | [now·2561](LEDGER.md?plain=1#L2561) [now·2591](LEDGER.md?plain=1#L2591) [now·2701](LEDGER.md?plain=1#L2701) [now·2725](LEDGER.md?plain=1#L2725) [now·2729](LEDGER.md?plain=1#L2729) |
-| [WRITELINK](WRITELINK.md) | [23·5](LEDGER_23.md?plain=1#L5) [23·9](LEDGER_23.md?plain=1#L9) [now·2791](LEDGER.md?plain=1#L2791) [now·3406](LEDGER.md?plain=1#L3406) |
-| [WRITELINKR](WRITELINKR.md) | [now·2791](LEDGER.md?plain=1#L2791) [now·3354](LEDGER.md?plain=1#L3354) |
+| [WORKVOICE](WORKVOICE.md) | [now·2799](LEDGER.md?plain=1#L2799) [now·2877](LEDGER.md?plain=1#L2877) |
+| [WORKVOTE](WORKVOTE.md) | [now·2857](LEDGER.md?plain=1#L2857) |
+| [WORLDSCHOOL](WORLDSCHOOL.md) | [now·2591](LEDGER.md?plain=1#L2591) [now·2621](LEDGER.md?plain=1#L2621) [now·2731](LEDGER.md?plain=1#L2731) [now·2755](LEDGER.md?plain=1#L2755) [now·2759](LEDGER.md?plain=1#L2759) |
+| [WRITELINK](WRITELINK.md) | [23·5](LEDGER_23.md?plain=1#L5) [23·9](LEDGER_23.md?plain=1#L9) [now·2821](LEDGER.md?plain=1#L2821) [now·3436](LEDGER.md?plain=1#L3436) |
+| [WRITELINKR](WRITELINKR.md) | [now·2821](LEDGER.md?plain=1#L2821) [now·3384](LEDGER.md?plain=1#L3384) |
 
 ## Headings without a full identifier
 
@@ -1562,799 +1567,805 @@ Each of these entries is also included in the CSV, with first and last line, IDs
 | [23·716](LEDGER_23.md?plain=1#L716) | 2026-12-23 13:52:39 UTC • DAMPERR • freeze one context-sensitive update before fitting |
 | [23·720](LEDGER_23.md?plain=1#L720) | 2026-12-23 13:50:20 UTC • DAMPER and FERRULE • first independent replays |
 | [23·1809](LEDGER_23.md?plain=1#L1809) | 2026-12-23 00:48:03 UTC • CLAUSEWAY • parity check halted the first diagnostic, corrected examiner before replay |
-| [now·5](LEDGER.md?plain=1#L5) | 2026-12-28 16:03:00 UTC • MATINEE • even the practice stories are weak on start 1 |
-| [now·11](LEDGER.md?plain=1#L11) | 2026-12-28 15:54:12 UTC • OVERRULE • a repeated name helps a conditional decision but fails complete groups |
-| [now·15](LEDGER.md?plain=1#L15) | 2026-12-28 15:52:26 UTC • TOPMASTLIVE • location gains reached the writer, one start |
-| [now·19](LEDGER.md?plain=1#L19) | 2026-12-28 15:50:03 UTC • RIGGING • protection was the major interfering component by the frozen criterion |
-| [now·23](LEDGER.md?plain=1#L23) | 2026-12-28 15:40:50 UTC • PLAYROOM • first 52M run gave a failure of both response control and story coherence |
-| [now·27](LEDGER.md?plain=1#L27) | 2026-12-28 15:27:44 UTC • FOREDECK • privileged spelling still fails the purpose on start two |
-| [now·31](LEDGER.md?plain=1#L31) | 2026-12-28 15:24:15 UTC • PLAYROOM • retention calculation before scoring |
-| [now·35](LEDGER.md?plain=1#L35) | 2026-12-28 15:21:45 UTC • SEMAPHORE • contrast lessons help a narrow test, scope transfer fails |
-| [now·41](LEDGER.md?plain=1#L41) | 2026-12-28 15:21:14 UTC • SEEDBED • second 52M start and the cost of trying again |
-| [now·49](LEDGER.md?plain=1#L49) | 2026-12-28 15:00:48 UTC • SAILLOFT • preserving two skills on the same connections |
-| [now·55](LEDGER.md?plain=1#L55) | 2026-12-28 14:53:31 UTC • HAWSER • the recent writer drives the change at start one |
-| [now·61](LEDGER.md?plain=1#L61) | 2026-12-28 14:44:31 UTC • MIDSCENE and PLAINREAD • second independent start |
-| [now·67](LEDGER.md?plain=1#L67) | 2026-12-28 14:36:36 UTC • FARSHORE • restricting mixing and penalising rejected words did not pass |
-| [now·73](LEDGER.md?plain=1#L73) | 2026-12-28 14:30:20 UTC • PAPERCLIP • second start separates completion from silence |
-| [now·79](LEDGER.md?plain=1#L79) | 2026-12-28 14:13:55 UTC • POSTSCRIPT • sometimes a note takes the place of the requested story |
-| [now·85](LEDGER.md?plain=1#L85) | 2026-12-28 14:09:38 UTC • SAYSO • tenfold recombination fails the controlled test |
-| [now·91](LEDGER.md?plain=1#L91) | 2026-12-28 14:07:00 UTC • PLOTPOINT 2 • same story practice, uneven gain |
-| [now·97](LEDGER.md?plain=1#L97) | 2026-12-28 13:58:13 UTC • BALLAST • which instruction shaped the answer? TOWNHALL 2 CLI |
-| [now·105](LEDGER.md?plain=1#L105) | 2026-12-28 13:48:51 UTC • TOPMASTLIVE • check the words that survive a correction to internal recall |
-| [now·109](LEDGER.md?plain=1#L109) | 2026-12-28 13:45:37 UTC • TOPMAST • combining question direction and write history recovered all 31 primary misses |
-| [now·113](LEDGER.md?plain=1#L113) | 2026-12-28 13:37:38 UTC • PLAYROOM • pair the same tool with different requested outcomes |
-| [now·117](LEDGER.md?plain=1#L117) | 2026-12-28 13:35:24 UTC • FOREDECK • selecting an actual word rescues the cast, not the solution |
-| [now·121](LEDGER.md?plain=1#L121) | 2026-12-28 13:33:57 UTC • HAWSER • state exchange after moving the demonstration |
-| [now·125](LEDGER.md?plain=1#L125) | 2026-12-28 13:33:57 UTC • CARTPATH • acting on a supplied problem and finishing the ending |
-| [now·129](LEDGER.md?plain=1#L129) | 2026-12-28 13:29:30 UTC • CARGOLIVE • more recalled facts, limited follow-through |
-| [now·133](LEDGER.md?plain=1#L133) | 2026-12-28 13:25:35 UTC • SPLITREAD • blinded checks agree on a gain in the second start |
-| [now·137](LEDGER.md?plain=1#L137) | 2026-12-28 13:23:19 UTC • STANZA • local sentence context did not transfer consistently |
-| [now·141](LEDGER.md?plain=1#L141) | 2026-12-28 13:23:09 UTC • STREETCAR • second simulator start |
-| [now·145](LEDGER.md?plain=1#L145) | 2026-12-28 13:08:27 UTC • SEEDBED • more attempts seldom make a usable new solution |
-| [now·149](LEDGER.md?plain=1#L149) | 2026-12-28 13:08:26 UTC • KEELSON • availability survives while use is fragile |
-| [now·153](LEDGER.md?plain=1#L153) | 2026-12-28 13:08:26 UTC • SEAFARER • 52M free answers improve with the new instruction path |
-| [now·157](LEDGER.md?plain=1#L157) | 2026-12-28 12:56:46 UTC • MARKETDAY • more cross-turn completions on changed demonstrations |
-| [now·161](LEDGER.md?plain=1#L161) | 2026-12-28 12:47:40 UTC • HANGTAGLIVE • writing still trails the restored facts |
-| [now·165](LEDGER.md?plain=1#L165) | 2026-12-28 12:35:41 UTC • CARGO • useful protection on crowded memories, corrections still regress |
-| [now·171](LEDGER.md?plain=1#L171) | 2026-12-28 12:26:12 UTC • DOWNBEAT • encouragement can hurt refusal |
-| [now·175](LEDGER.md?plain=1#L175) | 2026-12-28 12:15:45 UTC • SWITCHMAN and HEADLAND • new command wiring and a held change of emphasis |
-| [now·181](LEDGER.md?plain=1#L181) | 2026-12-28 12:11:59 UTC • CAUSEWAY • every lost question now starts with the command |
-| [now·185](LEDGER.md?plain=1#L185) | 2026-12-28 11:54:44 UTC • Speak or withhold • second start of PITCHPIPE, CUEPOSTLIVE and BALLOTBOXLIVE |
-| [now·189](LEDGER.md?plain=1#L189) | 2026-12-28 11:42:21 UTC • TAGLINE • replayed words by context, promising on reversals, unsafe |
-| [now·193](LEDGER.md?plain=1#L193) | 2026-12-28 11:38:34 UTC • STOWAGER • strong recovery on the original six-hop failure |
-| [now·197](LEDGER.md?plain=1#L197) | 2026-12-28 11:33:59 UTC • STOWAGE • preserve unrelated readings while actually changing the route |
-| [now·201](LEDGER.md?plain=1#L201) | 2026-12-28 11:33:32 UTC • PAVILION • a first transfer to autonomous prose, control still fails |
-| [now·205](LEDGER.md?plain=1#L205) | 2026-12-28 11:29:22 UTC • LACQUER • two helpful changes to autonomous protection, cheaper one competitive |
-| [now·209](LEDGER.md?plain=1#L209) | 2026-12-28 11:24:52 UTC • WAYSTATION • added unrelated facts hurt even at four steps |
-| [now·213](LEDGER.md?plain=1#L213) | 2026-12-28 11:18:57 UTC • ROUNDABOUT • one-step score, repeated pulse, or anticipation |
-| [now·217](LEDGER.md?plain=1#L217) | 2026-12-28 11:10:39 UTC • LAMINATE • autonomous protection can also resist a real correction |
-| [now·221](LEDGER.md?plain=1#L221) | 2026-12-28 11:10:29 UTC • HALLPASSR • attention targets had a small effect, withdrawals still failed |
-| [now·225](LEDGER.md?plain=1#L225) | 2026-12-28 11:08:44 UTC • WORKORDER • second matched writer and blinded comparison |
-| [now·229](LEDGER.md?plain=1#L229) | 2026-12-28 11:00:52 UTC • INSCRIPTION • protect the old account while depositing a new link |
-| [now·233](LEDGER.md?plain=1#L233) | 2026-12-28 10:45:45 UTC • PLACARDR • some delayed errors are recoverable at reading |
-| [now·237](LEDGER.md?plain=1#L237) | 2026-12-28 10:43:11 UTC • HALLPASS • better choices on some withdrawals, substantial interference |
-| [now·241](LEDGER.md?plain=1#L241) | 2026-12-28 10:41:01 UTC • CONCOURSE • improved short replies, purpose still lost on return |
-| [now·245](LEDGER.md?plain=1#L245) | 2026-12-28 10:38:46 UTC • PLACARD • varied demonstrations help immediately, old skills still exposed |
-| [now·251](LEDGER.md?plain=1#L251) | 2026-12-28 10:24:54 UTC • PAPERCLIP and BRASSKEYLIVE • two different combinations |
-| [now·255](LEDGER.md?plain=1#L255) | 2026-12-28 10:21:39 UTC • SLUICER • when a useful assignment is suppressed |
-| [now·261](LEDGER.md?plain=1#L261) | 2026-12-28 10:14:51 UTC • FOUNDRY • second negative control, GOAHEAD first diagnostic stopped |
-| [now·267](LEDGER.md?plain=1#L267) | 2026-12-28 10:05:20 UTC • SLUICE • strong local evidence, weaker retention across turns |
-| [now·273](LEDGER.md?plain=1#L273) | 2026-12-28 09:56:09 UTC • RECASTR • correct choice is often weakened at the readout, SLUICE registered |
-| [now·277](LEDGER.md?plain=1#L277) | 2026-12-28 09:50:46 UTC • GOAHEAD • record the first proposal under matched stopping controls |
-| [now·281](LEDGER.md?plain=1#L281) | 2026-12-28 09:44:32 UTC • RECAST • the distance intervention misses the target on all starts, RECASTR registered |
-| [now·285](LEDGER.md?plain=1#L285) | 2026-12-28 09:38:40 UTC • PHRASING • two separable failures in the same writer, start 1 |
-| [now·289](LEDGER.md?plain=1#L289) | 2026-12-28 09:33:24 UTC • MIDSCENE and PLAINREAD • writing helps ordinary use but familiar plots dominate, 1 of 3 |
-| [now·295](LEDGER.md?plain=1#L295) | 2026-12-28 09:29:47 UTC • PLAINREAD • retrospective question before masked reading |
-| [now·299](LEDGER.md?plain=1#L299) | 2026-12-28 09:24:52 UTC • POCKETDESK • try the simulated hand on an editable request |
-| [now·303](LEDGER.md?plain=1#L303) | 2026-12-28 09:12:11 UTC • WORKLIGHT • second blinded reading and new displays |
-| [now·309](LEDGER.md?plain=1#L309) | 2026-12-28 08:59:36 UTC • STREETCAR • 408 turns through one synthetic hand |
-| [now·313](LEDGER.md?plain=1#L313) | 2026-12-28 08:50:55 UTC • COUNTERPOINT • second replay, MIDSCENE preparation |
-| [now·317](LEDGER.md?plain=1#L317) | 2026-12-28 08:45:31 UTC • PLOTPOINT • decision words and earlier skill gaps |
-| [now·321](LEDGER.md?plain=1#L321) | 2026-12-28 08:18:03 UTC • BRASSKEY • selective use recovers earlier answers internally, still misses withdrawals |
-| [now·325](LEDGER.md?plain=1#L325) | 2026-12-28 08:10:42 UTC • MARKETDAY • one-word answer into a related story under a new mapping |
-| [now·329](LEDGER.md?plain=1#L329) | 2026-12-28 08:03:44 UTC • HANGTAGLIVE • better retrieval carries into some stories, pressure trades away gains |
-| [now·333](LEDGER.md?plain=1#L333) | 2026-12-28 07:46:18 UTC • CARTPATH 1 • useful endings depend on wording |
-| [now·337](LEDGER.md?plain=1#L337) | 2026-12-28 07:42:43 UTC • JOINERYLIVE second writer • no replicated switching benefit |
-| [now·341](LEDGER.md?plain=1#L341) | 2026-12-28 07:33:43 UTC • DOWNBEAT first writer • pressure can help start the wrong answer |
-| [now·345](LEDGER.md?plain=1#L345) | 2026-12-28 07:29:18 UTC • SPLITREAD first masked audit • the same endings |
-| [now·349](LEDGER.md?plain=1#L349) | 2026-12-28 07:28:02 UTC • SPAREKEYLIVE first writer • separate demonstration and request |
-| [now·355](LEDGER.md?plain=1#L355) | 2026-12-28 07:18:41 UTC • CLOSEWORD and JOINERY • the punctuation effect did not repeat |
-| [now·359](LEDGER.md?plain=1#L359) | 2026-12-28 07:14:18 UTC • VIGNETTE • second start |
-| [now·363](LEDGER.md?plain=1#L363) | 2026-12-28 07:13:08 UTC • HANGTAGR • stronger competition restores opposed triples in start 1 |
-| [now·367](LEDGER.md?plain=1#L367) | 2026-12-28 07:05:25 UTC • HANGTAG • two ways to restore information under an intervention |
-| [now·371](LEDGER.md?plain=1#L371) | 2026-12-28 07:00:24 UTC • SPAREKEYLIVE and DOWNBEAT • registered, waiting for the author |
-| [now·375](LEDGER.md?plain=1#L375) | 2026-12-28 06:59:28 UTC • TOWNHALL • offline trial verified |
-| [now·379](LEDGER.md?plain=1#L379) | 2026-12-28 06:57:34 UTC • INTARSIA • second start |
-| [now·383](LEDGER.md?plain=1#L383) | 2026-12-28 06:57:34 UTC • BELLWIRE • decisions that did not become stories |
-| [now·387](LEDGER.md?plain=1#L387) | 2026-12-28 06:51:20 UTC • SPAREKEYR • delayed assignment used, other messages disturbed |
-| [now·391](LEDGER.md?plain=1#L391) | 2026-12-28 06:43:39 UTC • FOLLOWSPOTLIVE • second repeat |
-| [now·395](LEDGER.md?plain=1#L395) | 2026-12-28 06:43:39 UTC • TOWNHALL • one file, restored synthetic visit |
-| [now·399](LEDGER.md?plain=1#L399) | 2026-12-28 06:37:15 UTC • SPAREKEY • new memory result under a closed gate |
-| [now·403](LEDGER.md?plain=1#L403) | 2026-12-28 06:25:56 UTC • BILLFOLDR • misplaced writes and a separate permission failure |
-| [now·407](LEDGER.md?plain=1#L407) | 2026-12-28 06:21:30 UTC • BALLOTBOXR, BALLOTBOXLIVE, BILLFOLD • one writer, conditions for acting |
-| [now·411](LEDGER.md?plain=1#L411) | 2026-12-28 06:17:06 UTC • CUEPOSTLIVE • 48 immediate answers, nine later losses |
-| [now·415](LEDGER.md?plain=1#L415) | 2026-12-28 06:08:22 UTC • WORKORDER and PITCHPIPE • goal vs tool and the cost of the first command |
-| [now·419](LEDGER.md?plain=1#L419) | 2026-12-28 06:06:42 UTC • BALLOTBOX • command position and an order confound |
-| [now·423](LEDGER.md?plain=1#L423) | 2026-12-28 05:59:59 UTC • BALLOTBOXLIVE • register one integration diagnostic before reading the command outcomes |
-| [now·427](LEDGER.md?plain=1#L427) | 2026-12-28 05:52:32 UTC • CUEPOSTR 123 • changing lessons alone did not fix terminal preference |
-| [now·431](LEDGER.md?plain=1#L431) | 2026-12-28 05:48:56 UTC • BALLOTBOX • registered after the practice shortcut |
-| [now·435](LEDGER.md?plain=1#L435) | 2026-12-28 05:44:57 UTC • CUEPOSTR • two orders at the same exposure |
-| [now·439](LEDGER.md?plain=1#L439) | 2026-12-28 05:43:23 UTC • CUEPOST 123 • preference adapted, order and old skills failed |
-| [now·443](LEDGER.md?plain=1#L443) | 2026-12-28 05:37:25 UTC • CUEPOST • registered at fixed width |
-| [now·447](LEDGER.md?plain=1#L447) | 2026-12-28 05:34:04 UTC • PITCHPIPE • registered after the first observed routing errors |
-| [now·451](LEDGER.md?plain=1#L451) | 2026-12-28 05:33:23 UTC • SWITCHPLATELIVE 1, TAILGATE 123, WORKORDER preflight |
-| [now·455](LEDGER.md?plain=1#L455) | 2026-12-28 05:21:07 UTC • FOUNDRY • identical exposure with changing demonstrations did not deliver composed stories |
-| [now·459](LEDGER.md?plain=1#L459) | 2026-12-28 05:18:01 UTC • SWITCHPLATER • narrow calibration trades intended responses for fewer erroneous reads |
-| [now·463](LEDGER.md?plain=1#L463) | 2026-12-28 05:15:45 UTC • SWITCHPLATE • demonstrated rules reach the correct internal contacts |
-| [now·467](LEDGER.md?plain=1#L467) | 2026-12-28 04:55:17 UTC • WORKLIGHT • first controlled reference and purpose comparison |
-| [now·471](LEDGER.md?plain=1#L471) | 2026-12-28 04:50:14 UTC • JOINERYLIVE • internal reversals failed to transfer reliably into writing |
-| [now·475](LEDGER.md?plain=1#L475) | 2026-12-28 04:32:37 UTC • WORKLIGHT • separate the cause of unusable proposals before changing the writer |
-| [now·479](LEDGER.md?plain=1#L479) | 2026-12-28 04:31:32 UTC • SETTYPE and FAIRCOPY • delivered short answers, no better stories |
-| [now·483](LEDGER.md?plain=1#L483) | 2026-12-28 04:27:44 UTC • JOINERY • repair of one late choice exposed withdrawal loss |
-| [now·487](LEDGER.md?plain=1#L487) | 2026-12-28 04:16:16 UTC • JOINERY • punctuation lesson registered |
-| [now·491](LEDGER.md?plain=1#L491) | 2026-12-28 04:15:35 UTC • SIEVE failed, CLOSEWORD start 1 localised a separate loss |
-| [now·495](LEDGER.md?plain=1#L495) | 2026-12-28 04:11:53 UTC • COUNTERPOINT start 1 • new solutions absent under all four draws |
-| [now·499](LEDGER.md?plain=1#L499) | 2026-12-28 04:07:28 UTC • VIGNETTE first start • failed gate, CLOSEWORD registered |
-| [now·503](LEDGER.md?plain=1#L503) | 2026-12-28 03:58:03 UTC • SIEVE • registered a causal relevance gate |
-| [now·507](LEDGER.md?plain=1#L507) | 2026-12-28 03:56:05 UTC • UNDERLAY • calibrated read, both deposits failed |
-| [now·511](LEDGER.md?plain=1#L511) | 2026-12-28 03:41:17 UTC • First two SETTYPE returns, FULLSPAN, VIGNETTE and response selection |
-| [now·517](LEDGER.md?plain=1#L517) | 2026-12-28 03:09:29 UTC • FULLSPAN • extend the earlier lessons without increasing capacity |
-| [now·521](LEDGER.md?plain=1#L521) | 2026-12-28 03:07:47 UTC • BRIDLE • one additional current protected a later withdrawal |
-| [now·525](LEDGER.md?plain=1#L525) | 2026-12-28 02:55:00 UTC • HASP • a teaching gain with a cancellation cost |
-| [now·529](LEDGER.md?plain=1#L529) | 2026-12-28 02:49:50 UTC • LEADOFF • changing the opening also changed what the grader could see |
-| [now·533](LEDGER.md?plain=1#L533) | 2026-12-28 02:39:08 UTC • 52M delivery, new meanings and selecting a goal |
-| [now·541](LEDGER.md?plain=1#L541) | 2026-12-28 01:57:56 UTC • Selection, release and first decisions • STAYSTITCH to LEADOFF |
-| [now·547](LEDGER.md?plain=1#L547) | 2026-12-28 01:09:01 UTC • TWINLAMPR alternatives • FOLLOWSPOTLIVE • second wording checks |
-| [now·551](LEDGER.md?plain=1#L551) | 2026-12-28 00:50:15 UTC • ENDCAP admits a simulator replay. A delayed choice still fails |
-| [now·557](LEDGER.md?plain=1#L557) | 2026-12-28 00:12:00 UTC • RECOAT and FALLLINE • complete across three starts |
-| [now·561](LEDGER.md?plain=1#L561) | 2026-12-27 23:57:27 UTC • SPOTLIGHT, USHER and ECHOQUILL • selection, delivery and feedback |
-| [now·565](LEDGER.md?plain=1#L565) | 2026-12-27 23:44:46 UTC • SERIF • test a narrower continuation signal |
-| [now·569](LEDGER.md?plain=1#L569) | 2026-12-27 23:43:09 UTC • OFFPRINT and MIDWORD • corrected interpretation and protected openings |
-| [now·573](LEDGER.md?plain=1#L573) | 2026-12-27 23:34:31 UTC • LOANWORD • transfer and loss on different kinds of definitions |
-| [now·577](LEDGER.md?plain=1#L577) | 2026-12-27 23:29:01 UTC • SPOTLIGHT • isolate selective deposits from later replacement |
-| [now·581](LEDGER.md?plain=1#L581) | 2026-12-27 23:25:23 UTC • OVERTURE • first author, both teaching methods miss |
-| [now·585](LEDGER.md?plain=1#L585) | 2026-12-27 23:17:51 UTC • Independent request-label checks and USHER preflight |
-| [now·589](LEDGER.md?plain=1#L589) | 2026-12-27 23:12:58 UTC • GUESTPASS • carry inhibits through multiple questions, also inhibits valid requests |
-| [now·593](LEDGER.md?plain=1#L593) | 2026-12-27 23:11:41 UTC • OFFPRINT • retrospective score |
-| [now·597](LEDGER.md?plain=1#L597) | 2026-12-27 23:07:39 UTC • OFFPRINT • same observations, correct assignments |
-| [now·601](LEDGER.md?plain=1#L601) | 2026-12-27 23:07:02 UTC • Correction • withdraw the language interpretation of the quotation scores |
-| [now·605](LEDGER.md?plain=1#L605) | 2026-12-27 23:00:32 UTC • HEADLINE • does a wording benefit move with a shared current? |
-| [now·609](LEDGER.md?plain=1#L609) | 2026-12-27 22:57:48 UTC • CROSSFADE • interactions help some four-way requests |
-| [now·613](LEDGER.md?plain=1#L613) | 2026-12-27 22:51:17 UTC • GUESTPASS • keep track of whether the owner taught this term |
-| [now·617](LEDGER.md?plain=1#L617) | 2026-12-27 22:50:19 UTC • HEIRLOOM • retain stopping during practice |
-| [now·621](LEDGER.md?plain=1#L621) | 2026-12-27 22:39:25 UTC • LOANWORD • wording diversity × supervision of the write |
-| [now·625](LEDGER.md?plain=1#L625) | 2026-12-27 22:37:51 UTC • VOUCH • current distinguishes missing names from many actual lessons |
-| [now·629](LEDGER.md?plain=1#L629) | 2026-12-27 22:32:08 UTC • CROSSFADE • match a local and message-wide signal in the mixing floor |
-| [now·633](LEDGER.md?plain=1#L633) | 2026-12-27 22:31:39 UTC • FOOTLIGHTSR • words change under moving quotation marks, polarity fails |
-| [now·637](LEDGER.md?plain=1#L637) | 2026-12-27 22:25:33 UTC • VOUCH • distinguish missing support from failure to abstain |
-| [now·641](LEDGER.md?plain=1#L641) | 2026-12-27 22:24:42 UTC • GUESTBOOK and BACKSTAGE • first 52M author replays |
-| [now·645](LEDGER.md?plain=1#L645) | 2026-12-27 22:16:32 UTC • MIDWORD • try reversing relay drift only while a reply is live |
-| [now·649](LEDGER.md?plain=1#L649) | 2026-12-27 22:15:55 UTC • FALLLINE • the relay can lose a word after the reply starts |
-| [now·653](LEDGER.md?plain=1#L653) | 2026-12-27 22:08:28 UTC • Register FALLLINE • separate starting a reply from finishing it |
-| [now·657](LEDGER.md?plain=1#L657) | 2026-12-27 22:03:32 UTC • Register FOOTLIGHTSR • edges versus redundant cues |
-| [now·661](LEDGER.md?plain=1#L661) | 2026-12-27 22:01:27 UTC • FOOTLIGHTS • 96 quotation swaps invisible on Lines |
-| [now·665](LEDGER.md?plain=1#L665) | 2026-12-27 21:58:35 UTC • Register FOOTLIGHTS • a quote can reverse a request |
-| [now·669](LEDGER.md?plain=1#L669) | 2026-12-27 21:57:26 UTC • BATONR • gains on familiar clauses, quote errors on new ones |
-| [now·673](LEDGER.md?plain=1#L673) | 2026-12-27 21:50:24 UTC • Register OVERTURE • teach the first choice |
-| [now·677](LEDGER.md?plain=1#L677) | 2026-12-27 21:49:22 UTC • FIRSTBAR • small early shift, opposing stories mostly agree |
-| [now·681](LEDGER.md?plain=1#L681) | 2026-12-27 21:46:25 UTC • RECOAT • first start improved lengths, lost silence |
-| [now·685](LEDGER.md?plain=1#L685) | 2026-12-27 21:45:55 UTC • PINSTRIPE • remembering a definition at two distances |
-| [now·689](LEDGER.md?plain=1#L689) | 2026-12-27 21:40:34 UTC • JACKET • dropping the new relay rescued 68 whole visits |
-| [now·693](LEDGER.md?plain=1#L693) | 2026-12-27 21:29:20 UTC • FOYER first • little change of purpose |
-| [now·697](LEDGER.md?plain=1#L697) | 2026-12-27 21:17:31 UTC • BATONR • scope of later withdrawal |
-| [now·701](LEDGER.md?plain=1#L701) | 2026-12-27 21:09:31 UTC • BATON • first approval versus last |
-| [now·705](LEDGER.md?plain=1#L705) | 2026-12-27 20:57:16 UTC • LENGTHWISE • the same words in another order |
-| [now·709](LEDGER.md?plain=1#L709) | 2026-12-27 20:47:31 UTC • QUARRY • second matched start |
-| [now·713](LEDGER.md?plain=1#L713) | 2026-12-27 20:42:14 UTC • WORDSPOT • opposite requests assessed with the choice hidden |
-| [now·717](LEDGER.md?plain=1#L717) | 2026-12-27 20:34:00 UTC • NAMEPLATE • test the author next |
-| [now·721](LEDGER.md?plain=1#L721) | 2026-12-27 20:28:13 UTC • COUNTERPART • crossed requests help some questions, do not hold through the account |
-| [now·725](LEDGER.md?plain=1#L725) | 2026-12-27 20:22:58 UTC • Register LENGTHWISE • a word can be inside the permitted reach yet outside the practised reach |
-| [now·729](LEDGER.md?plain=1#L729) | 2026-12-27 20:17:50 UTC • Register JACKET • test the three changes behind shorter answers |
-| [now·733](LEDGER.md?plain=1#L733) | 2026-12-27 20:17:30 UTC • FRONTPORCH • a clear retention failure on invented names |
-| [now·737](LEDGER.md?plain=1#L737) | 2026-12-27 20:10:43 UTC • Register NAMEPLATE • can the selector learn to distinguish a new label from a reference back? |
-| [now·741](LEDGER.md?plain=1#L741) | 2026-12-27 20:10:14 UTC • GUESTWORD • much less confusion, one start still exceeds the limit |
-| [now·745](LEDGER.md?plain=1#L745) | 2026-12-27 20:03:12 UTC • WORDSPOT delivery • spelling gains reach the prose, intended use still weak |
-| [now·749](LEDGER.md?plain=1#L749) | 2026-12-27 19:57:24 UTC • FOYER • registered two speeds for a return from the owner's message |
-| [now·753](LEDGER.md?plain=1#L753) | 2026-12-27 19:56:49 UTC • LIBRETTO 1 • evidence about the request weakens before the first word |
-| [now·757](LEDGER.md?plain=1#L757) | 2026-12-27 19:52:11 UTC • ENDCAP • registered repairing words that stop early |
-| [now·761](LEDGER.md?plain=1#L761) | 2026-12-27 19:49:45 UTC • GUESTWORD • registered when to return to an earlier subject |
-| [now·765](LEDGER.md?plain=1#L765) | 2026-12-27 19:49:44 UTC • BYNAMER • the previous subject helped and sometimes intruded |
-| [now·769](LEDGER.md?plain=1#L769) | 2026-12-27 19:48:25 UTC • PLAYHOUSE • 264 simulator turns, seven stories gained and seven other visits lost |
-| [now·773](LEDGER.md?plain=1#L773) | 2026-12-27 19:36:59 UTC • LIBRETTO • registered separating the owner's request from what gets written |
-| [now·777](LEDGER.md?plain=1#L777) | 2026-12-27 19:28:50 UTC • BYNAMER • registered a second look at the subject |
-| [now·781](LEDGER.md?plain=1#L781) | 2026-12-27 19:28:18 UTC • STANDDOWN • failed the withdrawal and retention gates |
-| [now·785](LEDGER.md?plain=1#L785) | 2026-12-27 19:27:03 UTC • BYNAME • can follow new definitions, failed to retain the subject across ordinary questions |
-| [now·789](LEDGER.md?plain=1#L789) | 2026-12-27 19:13:41 UTC • BYNAME • preflight count corrected before update one |
-| [now·793](LEDGER.md?plain=1#L793) | 2026-12-27 19:11:11 UTC • BYNAME • teach a word, then ask the writer to reason with it |
-| [now·797](LEDGER.md?plain=1#L797) | 2026-12-27 19:02:52 UTC • WORDSPOT • internal gain, delivery activated |
-| [now·801](LEDGER.md?plain=1#L801) | 2026-12-27 19:02:51 UTC • PLAYHOUSE • all direct writer replays, simulator admitted |
-| [now·805](LEDGER.md?plain=1#L805) | 2026-12-27 18:57:18 UTC • FRONTPORCH • new conversations before further teaching |
-| [now·809](LEDGER.md?plain=1#L809) | 2026-12-27 18:54:16 UTC • PLAYHOUSE • supplementary reading protocol |
-| [now·813](LEDGER.md?plain=1#L813) | 2026-12-27 18:45:30 UTC • COUNTERPART registered • sharing the question frame across two opposite requests |
-| [now·817](LEDGER.md?plain=1#L817) | 2026-12-27 18:44:33 UTC • TOPSAIL failed • the right object can lead to the wrong kind of answer |
-| [now·821](LEDGER.md?plain=1#L821) | 2026-12-27 18:40:02 UTC • PLAYHOUSE second start • reviewed 39 vs 39, 15 vs 15 opposed pairs |
-| [now·825](LEDGER.md?plain=1#L825) | 2026-12-27 18:33:56 UTC • BACKSTAGE registered • the writer's own choice of event |
-| [now·829](LEDGER.md?plain=1#L829) | 2026-12-27 18:19:11 UTC • WORDSPOT registered • favour a previously associated word |
-| [now·833](LEDGER.md?plain=1#L833) | 2026-12-27 18:19:11 UTC • PROMPTBOOK complete • changed the answer, seldom as requested |
-| [now·837](LEDGER.md?plain=1#L837) | 2026-12-27 18:12:55 UTC • PLAYHOUSE • first paired writer and masked check |
-| [now·841](LEDGER.md?plain=1#L841) | 2026-12-27 18:11:09 UTC • STANDDOWN registered • can the request be revised twice? |
-| [now·845](LEDGER.md?plain=1#L845) | 2026-12-27 18:01:18 UTC • STAGECALL registered • give the request a shorter path while the writer speaks |
-| [now·849](LEDGER.md?plain=1#L849) | 2026-12-27 17:53:18 UTC • PROMPTBOOK • registered owner-directed alternatives for the same tool |
-| [now·853](LEDGER.md?plain=1#L853) | 2026-12-27 17:50:39 UTC • KEYSTONE • six writers, consistent gain on familiar problems only |
-| [now·857](LEDGER.md?plain=1#L857) | 2026-12-27 17:47:17 UTC • CORKBOARD and WATCHWORD • 12 readers replayed each, permission still unreliable |
-| [now·861](LEDGER.md?plain=1#L861) | 2026-12-27 17:39:41 UTC • TOPSAIL • registered selective command currents before fitting |
-| [now·865](LEDGER.md?plain=1#L865) | 2026-12-27 17:34:35 UTC • BOOKCLOTH and ERRAND • all six frozen writers complete, no adoption |
-| [now·869](LEDGER.md?plain=1#L869) | 2026-12-27 17:23:27 UTC • CORKBOARD registered • exchange four parts of an owner's request |
-| [now·873](LEDGER.md?plain=1#L873) | 2026-12-27 17:23:26 UTC • WORDBRIDGE ended • the circuit learnt the clauses, little independent advantage |
-| [now·877](LEDGER.md?plain=1#L877) | 2026-12-27 17:17:28 UTC • PLAYHOUSE registered • teach a whole conversation with the same words moved |
-| [now·881](LEDGER.md?plain=1#L881) | 2026-12-27 17:12:16 UTC • KEYSTONE second start • registration stands, placement comparison misses |
-| [now·885](LEDGER.md?plain=1#L885) | 2026-12-27 17:12:15 UTC • MUSICDESK ended • delivery survived, full tasks failed |
-| [now·889](LEDGER.md?plain=1#L889) | 2026-12-27 17:02:29 UTC • ECHOQUILL • registration before intervention |
-| [now·893](LEDGER.md?plain=1#L893) | 2026-12-27 16:54:28 UTC • WATCHWORD • registration before fitting |
-| [now·897](LEDGER.md?plain=1#L897) | 2026-12-27 16:51:49 UTC • DISTAFF • all three writing comparisons replayed |
-| [now·901](LEDGER.md?plain=1#L901) | 2026-12-27 16:42:58 UTC • RIVERBED • selective evidence restored the answer and exposed wrong subjects |
-| [now·905](LEDGER.md?plain=1#L905) | 2026-12-27 16:41:04 UTC • WORDBRIDGE • registration before training |
-| [now·909](LEDGER.md?plain=1#L909) | 2026-12-27 16:39:55 UTC • KEYSTONE • first 52M practice-order comparison |
-| [now·913](LEDGER.md?plain=1#L913) | 2026-12-27 16:39:02 UTC • TWINLOCK • subject tracking still depends on how the question is put |
-| [now·917](LEDGER.md?plain=1#L917) | 2026-12-27 16:29:32 UTC • RIVERBED • register a frozen routing intervention |
-| [now·921](LEDGER.md?plain=1#L921) | 2026-12-27 16:23:27 UTC • QUILTR • locate the suppressed answers before changing the mixer |
-| [now·927](LEDGER.md?plain=1#L927) | 2026-12-27 16:20:20 UTC • QUILTR • no admission • register a frozen follow-up diagnosis |
-| [now·933](LEDGER.md?plain=1#L933) | 2026-12-27 16:18:39 UTC • ARCHWAY • second author replay |
-| [now·937](LEDGER.md?plain=1#L937) | 2026-12-27 16:12:37 UTC • MULLING • register a frozen look at response time |
-| [now·941](LEDGER.md?plain=1#L941) | 2026-12-27 15:57:49 UTC • TWINLOCK • register an independent command test |
-| [now·945](LEDGER.md?plain=1#L945) | 2026-12-27 15:48:51 UTC • KEYSTONE • register before training |
-| [now·949](LEDGER.md?plain=1#L949) | 2026-12-27 15:46:56 UTC • QUARRY and MUSICDESK • first masked stories and further whole visits |
-| [now·955](LEDGER.md?plain=1#L955) | 2026-12-27 15:40:14 UTC • QUILT • stopped before execution. QUILTR • register one revision |
-| [now·961](LEDGER.md?plain=1#L961) | 2026-12-27 15:32:42 UTC • QUILT • first internal replay, freeze the error breakdown |
-| [now·967](LEDGER.md?plain=1#L967) | 2026-12-27 15:11:58 UTC • REED and MUSICDESK • where visits first failed |
-| [now·971](LEDGER.md?plain=1#L971) | 2026-12-27 15:05:07 UTC • SPLICE • first start, blinded donor interventions replayed |
-| [now·975](LEDGER.md?plain=1#L975) | 2026-12-27 15:05:07 UTC • BOOKCLOTH and ERRAND • second writer, both selectors, full repeats |
-| [now·979](LEDGER.md?plain=1#L979) | 2026-12-27 15:05:06 UTC • QUILT • lessons checked, local CPU fitting |
-| [now·983](LEDGER.md?plain=1#L983) | 2026-12-27 14:51:01 UTC • QUILT • joint request experiment registered |
-| [now·987](LEDGER.md?plain=1#L987) | 2026-12-27 14:48:16 UTC • DISTAFF • second full comparison; SPLICE frozen |
-| [now·991](LEDGER.md?plain=1#L991) | 2026-12-27 14:43:47 UTC • SPLICE • same question and state before the first word |
-| [now·995](LEDGER.md?plain=1#L995) | 2026-12-27 14:42:18 UTC • QUARRY • two courses matched and held material fixed |
-| [now·999](LEDGER.md?plain=1#L999) | 2026-12-27 14:26:49 UTC • ARCHWAY, ARCHWAYR and REED • both sides of a contrast still needed |
-| [now·1003](LEDGER.md?plain=1#L1003) | 2026-12-27 14:14:37 UTC • QUARRY • fixed 52M two by two registered |
-| [now·1007](LEDGER.md?plain=1#L1007) | 2026-12-27 14:12:20 UTC • ERRAND and MARQUETRY • first exam and replay |
-| [now·1011](LEDGER.md?plain=1#L1011) | 2026-12-27 14:00:03 UTC • ERRAND • check narrative cause separately |
-| [now·1015](LEDGER.md?plain=1#L1015) | 2026-12-27 13:58:47 UTC • ARCHWAYR • materials and controls locked |
-| [now·1019](LEDGER.md?plain=1#L1019) | 2026-12-27 13:54:17 UTC • ARCHWAYR • one teaching revision on unchanged hardware |
-| [now·1023](LEDGER.md?plain=1#L1023) | 2026-12-27 13:51:34 UTC • BOOKCLOTH • first spoken comparison, reverse indexing repaired |
-| [now·1027](LEDGER.md?plain=1#L1027) | 2026-12-27 13:51:33 UTC • ARCHWAY • start and stop work, new instructions fail |
-| [now·1031](LEDGER.md?plain=1#L1031) | 2026-12-27 13:43:23 UTC • VIADUCTR • all three pass the supplied-start test |
-| [now·1035](LEDGER.md?plain=1#L1035) | 2026-12-27 13:38:23 UTC • ARCHWAY • exact lesson and read controls frozen |
-| [now·1039](LEDGER.md?plain=1#L1039) | 2026-12-27 13:30:43 UTC • ARCHWAY • register a learned question and stop signal, conditional free author |
-| [now·1043](LEDGER.md?plain=1#L1043) | 2026-12-27 13:22:00 UTC • VIADUCTR • register one revision, no architecture change |
-| [now·1047](LEDGER.md?plain=1#L1047) | 2026-12-27 13:20:10 UTC • VIADUCT • four steps can help, uneven across starts |
-| [now·1051](LEDGER.md?plain=1#L1051) | 2026-12-27 13:18:00 UTC • BOOKCLOTH • both signals matter before generation |
-| [now·1055](LEDGER.md?plain=1#L1055) | 2026-12-27 13:16:33 UTC • REED • first start passed narrow non-story gate, failed writing |
-| [now·1059](LEDGER.md?plain=1#L1059) | 2026-12-27 13:10:44 UTC • LATCHKEY • same memory, more usable words, uneven transfer |
-| [now·1063](LEDGER.md?plain=1#L1063) | 2026-12-27 13:08:08 UTC • BOOKCLOTH • register, no new fit |
-| [now·1067](LEDGER.md?plain=1#L1067) | 2026-12-27 13:02:50 UTC • MARQUETRY • admits free language, extra pathway misses the advantage required |
-| [now·1071](LEDGER.md?plain=1#L1071) | 2026-12-27 12:59:43 UTC • THREADER2 • strong causal subject memory, fresh exchange gate failed |
-| [now·1075](LEDGER.md?plain=1#L1075) | 2026-12-27 12:47:49 UTC • Register VIADUCT • following a longer association |
-| [now·1079](LEDGER.md?plain=1#L1079) | 2026-12-27 12:38:19 UTC • Register MARQUETRY • choosing a task when both subjects are familiar |
-| [now·1083](LEDGER.md?plain=1#L1083) | 2026-12-27 12:34:39 UTC • TREADLE, BUTTONHOLE • all starts and replay |
-| [now·1087](LEDGER.md?plain=1#L1087) | 2026-12-27 12:32:24 UTC • LATCHKEY • strong improvement in where to look for a new word |
-| [now·1091](LEDGER.md?plain=1#L1091) | 2026-12-27 12:25:09 UTC • LATCHKEY register • word competition and existing associations |
-| [now·1095](LEDGER.md?plain=1#L1095) | 2026-12-27 12:21:53 UTC • CANTICLE • direct instruction helps, many incoherent uses, old stories worse |
-| [now·1099](LEDGER.md?plain=1#L1099) | 2026-12-27 12:19:46 UTC • THREADER2 admitted all authors and REED, independent question test failed |
-| [now·1103](LEDGER.md?plain=1#L1103) | 2026-12-27 12:12:19 UTC • REED • conditional simulated typing study |
-| [now·1107](LEDGER.md?plain=1#L1107) | 2026-12-27 12:07:47 UTC • MUSICDESK • two further serial trials |
-| [now·1111](LEDGER.md?plain=1#L1111) | 2026-12-27 12:05:55 UTC • THREADER2 • four references per practice batch |
-| [now·1115](LEDGER.md?plain=1#L1115) | 2026-12-27 12:01:56 UTC • THREADER • admission failed, no free-generation score |
-| [now·1119](LEDGER.md?plain=1#L1119) | 2026-12-27 11:55:24 UTC • BATISTE and SKEIN • first matched histories |
-| [now·1123](LEDGER.md?plain=1#L1123) | 2026-12-27 11:49:15 UTC • UPBEATR • first free author test, including unwanted speech |
-| [now·1127](LEDGER.md?plain=1#L1127) | 2026-12-27 11:48:35 UTC • THREADER • holding a subject across turns |
-| [now·1131](LEDGER.md?plain=1#L1131) | 2026-12-27 11:44:54 UTC • TREADLE and BUTTONHOLE • second start |
-| [now·1135](LEDGER.md?plain=1#L1135) | 2026-12-27 11:43:01 UTC • UPBEATR • unseen transfer gate failed |
-| [now·1139](LEDGER.md?plain=1#L1139) | 2026-12-27 11:41:53 UTC • UPBEATR • admission cleared on the reused check |
-| [now·1143](LEDGER.md?plain=1#L1143) | 2026-12-27 11:38:42 UTC • MUSICDESK • Carry 1 |
-| [now·1147](LEDGER.md?plain=1#L1147) | 2026-12-27 11:33:01 UTC • CANTICLE • second start, partial |
-| [now·1151](LEDGER.md?plain=1#L1151) | 2026-12-27 11:32:15 UTC • UPBEATR • one course revision before fitting |
-| [now·1155](LEDGER.md?plain=1#L1155) | 2026-12-27 11:27:18 UTC • UPBEAT • fail before running the integrated author |
-| [now·1159](LEDGER.md?plain=1#L1159) | 2026-12-27 11:19:49 UTC • UPBEAT • courses verified before fitting |
-| [now·1163](LEDGER.md?plain=1#L1163) | 2026-12-27 11:15:26 UTC • UPBEAT • registered for a source and speaking test |
-| [now·1167](LEDGER.md?plain=1#L1167) | 2026-12-27 11:10:44 UTC • BUTTONHOLE • diagnose beginnings and illegal symbols |
-| [now·1171](LEDGER.md?plain=1#L1171) | 2026-12-27 11:10:24 UTC • TREADLE • first independent free-answer comparison |
-| [now·1175](LEDGER.md?plain=1#L1175) | 2026-12-27 11:08:50 UTC • MUSICDESK • first pack admitted |
-| [now·1179](LEDGER.md?plain=1#L1179) | 2026-12-27 11:04:03 UTC • MUSICDESK • registered for the actual simulated keyboard |
-| [now·1183](LEDGER.md?plain=1#L1183) | 2026-12-27 10:58:25 UTC • CANTICLE • first two fits, partial |
-| [now·1187](LEDGER.md?plain=1#L1187) | 2026-12-27 10:51:42 UTC • SKEIN • registered before any BATISTE score |
-| [now·1191](LEDGER.md?plain=1#L1191) | 2026-12-27 10:47:39 UTC • BATISTE • timing clarification before testing |
-| [now·1195](LEDGER.md?plain=1#L1195) | 2026-12-27 10:42:58 UTC • BATISTE • combine instruction order with word continuity |
-| [now·1199](LEDGER.md?plain=1#L1199) | 2026-12-27 10:38:46 UTC • TREADLE • six output corrections fitted |
-| [now·1203](LEDGER.md?plain=1#L1203) | 2026-12-27 10:31:25 UTC • FARTHREADR • genuinely improved the easier reversal, failed the harder transfer |
-| [now·1207](LEDGER.md?plain=1#L1207) | 2026-12-27 10:27:34 UTC • TREADLE • course, trace and zero-start checks |
-| [now·1211](LEDGER.md?plain=1#L1211) | 2026-12-27 10:21:17 UTC • TREADLE • continuity in the learned spelling current |
-| [now·1215](LEDGER.md?plain=1#L1215) | 2026-12-27 10:20:25 UTC • FARTHREAD • the handoff from word selection to speaking |
-| [now·1219](LEDGER.md?plain=1#L1219) | 2026-12-27 10:17:24 UTC • DICTION • premature endings meet the diagnostic threshold |
-| [now·1223](LEDGER.md?plain=1#L1223) | 2026-12-27 10:14:16 UTC • DICTION • where did the writer diverge from the available spelling? |
-| [now·1227](LEDGER.md?plain=1#L1227) | 2026-12-27 10:14:15 UTC • MASQUERADE • the contacts often already contain both words |
-| [now·1231](LEDGER.md?plain=1#L1231) | 2026-12-27 10:09:36 UTC • MASQUERADE • a controlled check of unfamiliar names |
-| [now·1235](LEDGER.md?plain=1#L1235) | 2026-12-27 10:02:37 UTC • BREAKWATER • late generalisation stabilised on the original task |
-| [now·1239](LEDGER.md?plain=1#L1239) | 2026-12-27 09:46:35 UTC • CROSSFEED registered • controlled intent swaps and duration |
-| [now·1243](LEDGER.md?plain=1#L1243) | 2026-12-27 09:42:03 UTC • DISTAFF • all three pass the narrow preparatory test |
-| [now·1247](LEDGER.md?plain=1#L1247) | 2026-12-27 09:34:37 UTC • DISTAFF registered • timing of a learned action and consequence current |
-| [now·1251](LEDGER.md?plain=1#L1251) | 2026-12-27 09:31:59 UTC • LOOMDESK Mixed • six checkpoint profiles now independently replayed |
-| [now·1255](LEDGER.md?plain=1#L1255) | 2026-12-27 09:27:38 UTC • CLAPPER • reworded problems often separable under incident labels |
-| [now·1259](LEDGER.md?plain=1#L1259) | 2026-12-27 09:25:47 UTC • CLAPPER registered • what can be read in the problem sentence? |
-| [now·1263](LEDGER.md?plain=1#L1263) | 2026-12-27 09:21:51 UTC • FARTHREAD • six fits replayed, full selection failed |
-| [now·1267](LEDGER.md?plain=1#L1267) | 2026-12-27 09:12:52 UTC • STORYFORK Mixed • proceed with CANTICLE on the same local budget |
-| [now·1271](LEDGER.md?plain=1#L1271) | 2026-12-27 09:11:18 UTC • FARTHREADR registered • same correct words in more varied contexts |
-| [now·1275](LEDGER.md?plain=1#L1275) | 2026-12-27 09:07:22 UTC • COMMONROOM and SHUTTLE • earlier comparisons complete |
-| [now·1279](LEDGER.md?plain=1#L1279) | 2026-12-27 09:04:59 UTC • PATCHWORK • order helped a little, failed all three starts |
-| [now·1283](LEDGER.md?plain=1#L1283) | 2026-12-27 08:41:48 UTC • PATCHWORK first matched pair and FARTHREAD first contact result |
-| [now·1287](LEDGER.md?plain=1#L1287) | 2026-12-27 08:39:25 UTC • FARTHREAD • register the two position controls before the free exam |
-| [now·1291](LEDGER.md?plain=1#L1291) | 2026-12-27 08:31:37 UTC • FARTHREAD registered • resolve distant choices inside the mixing floor |
-| [now·1295](LEDGER.md?plain=1#L1295) | 2026-12-27 08:26:52 UTC • LOOMROOM • in-memory simulation available |
-| [now·1299](LEDGER.md?plain=1#L1299) | 2026-12-27 08:16:03 UTC • FOREGO registered • when does a matched request release an answer? |
-| [now·1303](LEDGER.md?plain=1#L1303) | 2026-12-27 08:10:29 UTC • STORYFORK frozen writers and LOOMDESK Focus • fail |
-| [now·1307](LEDGER.md?plain=1#L1307) | 2026-12-27 08:01:47 UTC • CROSSWEAVER • carry the new writer through an interruption |
-| [now·1311](LEDGER.md?plain=1#L1311) | 2026-12-27 08:01:02 UTC • CROSSWEAVE finished • 144 familiar fact sets, eight full interrupted visits |
-| [now·1315](LEDGER.md?plain=1#L1315) | 2026-12-27 07:49:04 UTC • CANTICLE registered • compare informative practice with the same clues shuffled |
-| [now·1319](LEDGER.md?plain=1#L1319) | 2026-12-27 07:44:45 UTC • LOOMDESK 1 • delivered 62 of 62, failed all ten visits |
-| [now·1323](LEDGER.md?plain=1#L1323) | 2026-12-27 07:44:44 UTC • CHANGEOVER complete • proceed to the paired PATCHWORK lessons |
-| [now·1327](LEDGER.md?plain=1#L1327) | 2026-12-27 07:35:11 UTC • BOBBIN and THREADCOUNT complete • one useful route, failed promotion |
-| [now·1331](LEDGER.md?plain=1#L1331) | 2026-12-27 07:28:05 UTC • LOOMDESK registered locally • one writer, visible actuation |
-| [now·1335](LEDGER.md?plain=1#L1335) | 2026-12-27 07:10:59 UTC • Mixing Studio • local CPU version replays 36 turns with the earlier word current |
-| [now·1339](LEDGER.md?plain=1#L1339) | 2026-12-27 06:58:13 UTC • STORYFORK • register selecting a problem when the object alone cannot decide |
-| [now·1343](LEDGER.md?plain=1#L1343) | 2026-12-27 06:57:42 UTC • BOBBIN • first paired 52M result, a better event screen with substantial reuse |
-| [now·1349](LEDGER.md?plain=1#L1349) | 2026-12-27 06:41:35 UTC • PATCHWORK • freeze the paired timing and request checks |
-| [now·1353](LEDGER.md?plain=1#L1353) | 2026-12-27 06:35:27 UTC • BROCADE • all six fits verified, lexical connection helps two answers and falls short on stories |
-| [now·1357](LEDGER.md?plain=1#L1357) | 2026-12-27 06:27:48 UTC • THREADCOUNT • first two starts, correct spellings attached to different incidents |
-| [now·1361](LEDGER.md?plain=1#L1361) | 2026-12-27 06:24:17 UTC • THREADCOUNT • register a direct check of which story was written |
-| [now·1365](LEDGER.md?plain=1#L1365) | 2026-12-27 06:12:52 UTC • PATCHWORK • prepare a position-balanced language course, no fit yet |
-| [now·1369](LEDGER.md?plain=1#L1369) | 2026-12-27 06:08:59 UTC • BROCADE • second paired writer, all names and places in Familiar stories yet none meet the event test |
-| [now·1373](LEDGER.md?plain=1#L1373) | 2026-12-27 06:00:27 UTC • PINPOINT and CHANGEOVER • separate knowing how to reply from waiting for the second turn |
-| [now·1377](LEDGER.md?plain=1#L1377) | 2026-12-27 05:57:12 UTC • BROCADE Studio • one packaged writer replayed on CPU |
-| [now·1381](LEDGER.md?plain=1#L1381) | 2026-12-27 05:50:36 UTC • BOBBIN • register an earlier input to the last recurrent layer |
-| [now·1385](LEDGER.md?plain=1#L1385) | 2026-12-27 05:46:19 UTC • BROCADE • paired first start reproduces, misses all five gates |
-| [now·1389](LEDGER.md?plain=1#L1389) | 2026-12-27 05:46:19 UTC • BREAKWATER • all 12 remote training runs returned, final rental released |
-| [now·1393](LEDGER.md?plain=1#L1393) | 2026-12-27 05:32:38 UTC • BROCADE • first two local fits reached 640 with exact restarts |
-| [now·1397](LEDGER.md?plain=1#L1397) | 2026-12-27 05:23:04 UTC • BROCADE • start 1 admitted to the two local pilots |
-| [now·1401](LEDGER.md?plain=1#L1401) | 2026-12-27 05:22:47 UTC • CROSSWEAVE • register a continuous visit after BROCADE |
-| [now·1405](LEDGER.md?plain=1#L1405) | 2026-12-27 05:20:02 UTC • BROCADE • integrity check stopped before fitting |
-| [now·1409](LEDGER.md?plain=1#L1409) | 2026-12-27 05:09:14 UTC • BROCADE • freeze the joint 52M story, correction and reply test |
-| [now·1413](LEDGER.md?plain=1#L1413) | 2026-12-27 05:01:58 UTC • FARCLAUSE • trained sources stayed blind to distant cues |
-| [now·1417](LEDGER.md?plain=1#L1417) | 2026-12-27 04:43:26 UTC • BROCADE • prepare to use memory during a sentence |
-| [now·1421](LEDGER.md?plain=1#L1421) | 2026-12-27 04:32:14 UTC • UNBRAID • register the five-way test of an early failure |
-| [now·1425](LEDGER.md?plain=1#L1425) | 2026-12-27 04:31:05 UTC • DAMASK start 1 • strong familiar answers, new wording and earlier skills still fail |
-| [now·1429](LEDGER.md?plain=1#L1429) | 2026-12-27 04:23:48 UTC • HEMSTITCHR • conditional registration for the balanced paired lesson |
-| [now·1433](LEDGER.md?plain=1#L1433) | 2026-12-27 04:21:14 UTC • RAVEL • stopping one hypothetical write recovers most locations |
-| [now·1437](LEDGER.md?plain=1#L1437) | 2026-12-27 04:12:13 UTC • RAVEL • register a frozen intervention on the nine trained mixers |
-| [now·1441](LEDGER.md?plain=1#L1441) | 2026-12-27 04:10:28 UTC • HEMSTITCH • broad access alone failed, and FARCLAUSE prior is now checked |
-| [now·1447](LEDGER.md?plain=1#L1447) | 2026-12-27 03:52:16 UTC • HEMSTITCH • register a controlled line-wide current |
-| [now·1451](LEDGER.md?plain=1#L1451) | 2026-12-27 03:41:41 UTC • FARCLAUSE fresh controls • found an exact local limit |
-| [now·1455](LEDGER.md?plain=1#L1455) | 2026-12-27 03:39:00 UTC • FARCLAUSE • register how far a correction cue can reach |
-| [now·1459](LEDGER.md?plain=1#L1459) | 2026-12-27 03:31:18 UTC • CASTON • low-load correction works with supplied writes |
-| [now·1463](LEDGER.md?plain=1#L1463) | 2026-12-27 03:28:33 UTC • CASTON • register exact deposit and revision check |
-| [now·1467](LEDGER.md?plain=1#L1467) | 2026-12-27 03:19:50 UTC • BREAKWATER start 2 • four fits saved and released |
-| [now·1471](LEDGER.md?plain=1#L1471) | 2026-12-27 02:14:42 UTC • DAMASK • register preserving and correcting associations |
-| [now·1475](LEDGER.md?plain=1#L1475) | 2026-12-27 02:14:41 UTC • COMMONROOM and SHUTTLE start 1 • a question can disturb a later answer |
-| [now·1481](LEDGER.md?plain=1#L1481) | 2026-12-27 02:10:33 UTC • BROADLOOM start 1 • delay improved, unfamiliar instruction flow still fails |
-| [now·1485](LEDGER.md?plain=1#L1485) | 2026-12-27 02:01:40 UTC • SHUTTLE • register the frozen writing and follow-up diagnostic |
-| [now·1491](LEDGER.md?plain=1#L1491) | 2026-12-27 01:42:23 UTC • COMMONROOM • register reasoning, short fiction, follow-up and refusal in one visit |
-| [now·1495](LEDGER.md?plain=1#L1495) | 2026-12-27 01:38:13 UTC • LOOM and SELVEDGE • three starts complete, no general pass |
-| [now·1499](LEDGER.md?plain=1#L1499) | 2026-12-27 01:35:47 UTC • BREAKWATER 2 • four earlier registered rehearsal schedules in progress |
-| [now·1503](LEDGER.md?plain=1#L1503) | 2026-12-27 01:34:16 UTC • WAYFARER 3 returned and closed • USD 0.578 posted |
-| [now·1507](LEDGER.md?plain=1#L1507) | 2026-12-27 01:21:47 UTC • BROADLOOM • before fitting, recorded split and interface checks |
-| [now·1511](LEDGER.md?plain=1#L1511) | 2026-12-27 01:17:50 UTC • LOOM second start • causal second read works, ordinary visits fail |
-| [now·1515](LEDGER.md?plain=1#L1515) | 2026-12-27 01:14:14 UTC • KINSHIPR 1 • four small fits complete, no transfer pass |
-| [now·1519](LEDGER.md?plain=1#L1519) | 2026-12-27 01:11:01 UTC • BROADLOOM • register, teach waiting and choice based on prior facts |
-| [now·1523](LEDGER.md?plain=1#L1523) | 2026-12-27 01:05:23 UTC • LOOM and SELVEDGE • first start, query and depth both matter |
-| [now·1527](LEDGER.md?plain=1#L1527) | 2026-12-27 01:00:46 UTC • LOOMR • declare one revision before fitting |
-| [now·1531](LEDGER.md?plain=1#L1531) | 2026-12-27 00:50:34 UTC • SELVEDGE • register, no fitting |
-| [now·1535](LEDGER.md?plain=1#L1535) | 2026-12-27 00:47:14 UTC • INKPAIR • two starts, proposed mechanism fails |
-| [now·1539](LEDGER.md?plain=1#L1539) | 2026-12-27 00:37:47 UTC • LOOM • three clean interface checks before training |
-| [now·1543](LEDGER.md?plain=1#L1543) | 2026-12-27 00:29:44 UTC • Register LOOM • learned association and second read in the 52M writer |
-| [now·1547](LEDGER.md?plain=1#L1547) | 2026-12-27 00:28:50 UTC • ACCENT • parked at the owner's request after the matched first start |
-| [now·1551](LEDGER.md?plain=1#L1551) | 2026-12-27 00:28:11 UTC • MILEPOST 2 • a known skill still fails inside a visit |
-| [now·1555](LEDGER.md?plain=1#L1555) | 2026-12-27 00:22:07 UTC • CAUCUSR • learned first-word return solves compact assignment, joint gate fails |
-| [now·1559](LEDGER.md?plain=1#L1559) | 2026-12-27 00:16:01 UTC • WAYFARER • third wording comparison in progress |
-| [now·1563](LEDGER.md?plain=1#L1563) | 2026-12-27 00:15:10 UTC • ACCENT 1 • circuit matched sound failed to improve silent mouse choices |
-| [now·1567](LEDGER.md?plain=1#L1567) | 2026-12-27 00:12:42 UTC • WAYFARER • second wording comparison returned |
-| [now·1571](LEDGER.md?plain=1#L1571) | 2026-12-27 00:10:28 UTC • ACCENT • isolate which part of a choice fails before grading |
-| [now·1575](LEDGER.md?plain=1#L1575) | 2026-12-27 00:09:47 UTC • TEMPER 1 • weaker incoming associations helped some pairs, subtraction undid the gain |
-| [now·1579](LEDGER.md?plain=1#L1579) | 2026-12-27 00:07:19 UTC • CAUCUS • in the simple event, changing just the contacts can change only the actor |
-| [now·1583](LEDGER.md?plain=1#L1583) | 2026-12-27 00:05:44 UTC • CAUCUS • additional count of switches towards the other actor |
-| [now·1587](LEDGER.md?plain=1#L1587) | 2026-12-26 23:57:53 UTC • Register CAUCUSR • learn the route before answering |
-| [now·1591](LEDGER.md?plain=1#L1591) | 2026-12-26 23:57:02 UTC • BRASS • no simple combination preserved both abilities |
-| [now·1595](LEDGER.md?plain=1#L1595) | 2026-12-26 23:54:00 UTC • CAUCUS • qualified event gain, failed both replies |
-| [now·1599](LEDGER.md?plain=1#L1599) | 2026-12-26 23:40:55 UTC • ACCENT • offline words and numerical pilot settings |
-| [now·1603](LEDGER.md?plain=1#L1603) | 2026-12-26 23:38:04 UTC • ACCENT • speech with mouse actions only, tested after removing speech |
-| [now·1607](LEDGER.md?plain=1#L1607) | 2026-12-26 23:31:40 UTC • CAUCUS • before trying a mixing region, can the later proposal repair the earlier one? |
-| [now·1611](LEDGER.md?plain=1#L1611) | 2026-12-26 23:30:38 UTC • KINSHIP and BYSTANDER • third start confirms a difference between actor and implement |
-| [now·1615](LEDGER.md?plain=1#L1615) | 2026-12-26 22:57:49 UTC • Storage • a single cold check after the on-disk save |
-| [now·1619](LEDGER.md?plain=1#L1619) | 2026-12-26 22:52:51 UTC • TINKER and TALECHECK 2 • a few better scenes, barely any direct tool answers |
-| [now·1623](LEDGER.md?plain=1#L1623) | 2026-12-26 22:47:49 UTC • BRASS 1 • weight restoration fails to reunite the two skills |
-| [now·1627](LEDGER.md?plain=1#L1627) | 2026-12-26 22:10:27 UTC • BOOKFRAME 1–2 • fixed wording dominates large parts of some drafts |
-| [now·1631](LEDGER.md?plain=1#L1631) | 2026-12-26 22:06:17 UTC • BOOKFRAME • distinguish recycling the scene from recycling the plot |
-| [now·1639](LEDGER.md?plain=1#L1639) | 2026-12-26 21:57:07 UTC • FOOTBRIDGE 1 • using a previous answer and explaining it part company |
-| [now·1643](LEDGER.md?plain=1#L1643) | 2026-12-26 21:51:30 UTC • ORBITMAP • third fit also misses the shared geometry hypothesis |
-| [now·1649](LEDGER.md?plain=1#L1649) | 2026-12-26 21:46:44 UTC • INKPAIR • can two genuinely different drafts of the identical request carry different names? |
-| [now·1657](LEDGER.md?plain=1#L1657) | 2026-12-26 21:45:00 UTC • WITNESSBOOK 1–2 • genuine variation, narrow range |
-| [now·1661](LEDGER.md?plain=1#L1661) | 2026-12-26 21:42:01 UTC • WITNESSBOOK • is the author remembering its chosen name or repeating a favourite? |
-| [now·1667](LEDGER.md?plain=1#L1667) | 2026-12-26 21:42:01 UTC • QUILLFOIL 1–2 • changing the story and using the new meaning diverge |
-| [now·1673](LEDGER.md?plain=1#L1673) | 2026-12-26 21:38:14 UTC • SUNDIAL • where does a change of owner or meaning stop affecting the writer? |
-| [now·1681](LEDGER.md?plain=1#L1681) | 2026-12-26 21:36:02 UTC • Delivery schedule • four remaining ordered comparisons, no change to the price limits |
-| [now·1687](LEDGER.md?plain=1#L1687) | 2026-12-26 21:28:59 UTC • KINSHIPR • can teaching which change is irrelevant prevent invented actors? |
-| [now·1693](LEDGER.md?plain=1#L1693) | 2026-12-26 21:28:14 UTC • BYSTANDER • the wrong person often came from the wrong partnership |
-| [now·1697](LEDGER.md?plain=1#L1697) | 2026-12-26 21:25:52 UTC • FOOTBRIDGE 1 • the calibrated word works, the other wording fails |
-| [now·1701](LEDGER.md?plain=1#L1701) | 2026-12-26 21:23:15 UTC • BYSTANDER • when an absent person acts, who is it? |
-| [now·1705](LEDGER.md?plain=1#L1705) | 2026-12-26 21:20:59 UTC • ONWARD / FAREBOX • independent replays complete |
-| [now·1709](LEDGER.md?plain=1#L1709) | 2026-12-26 21:19:30 UTC • WAYFARER • delayed generalisation on all three Combined starts, language gate failed |
-| [now·1715](LEDGER.md?plain=1#L1715) | 2026-12-26 21:13:26 UTC • ORBITMAP • first two cases disconfirm the strong geometry prediction |
-| [now·1719](LEDGER.md?plain=1#L1719) | 2026-12-26 21:09:55 UTC • ORBITMAP • do the 52M symbol vectors reflect the hidden layout? |
-| [now·1725](LEDGER.md?plain=1#L1725) | 2026-12-26 21:09:07 UTC • KINSHIP • second start exposes a separate actor error |
-| [now·1729](LEDGER.md?plain=1#L1729) | 2026-12-26 20:58:53 UTC • TEMPER • local timing check passed |
-| [now·1733](LEDGER.md?plain=1#L1733) | 2026-12-26 20:53:32 UTC • FOOTBRIDGE • numerical specification before calibration |
-| [now·1737](LEDGER.md?plain=1#L1737) | 2026-12-26 20:48:26 UTC • FOOTBRIDGE • can the original writing pathway supply its own antecedent? |
-| [now·1745](LEDGER.md?plain=1#L1745) | 2026-12-26 20:44:41 UTC • INKVEIL 1 • distinguishable signals with a shared interfering component |
-| [now·1749](LEDGER.md?plain=1#L1749) | 2026-12-26 20:36:32 UTC • WAYFARER 2, ONWARD and FAREBOX • large short-wording gain with significant failures |
-| [now·1753](LEDGER.md?plain=1#L1753) | 2026-12-26 20:26:08 UTC • STORYPORT 3 launched • all five registered arms |
-| [now·1757](LEDGER.md?plain=1#L1757) | 2026-12-26 20:22:15 UTC • WAYFARER seed 3 • both principal training arms recovered |
-| [now·1761](LEDGER.md?plain=1#L1761) | 2026-12-26 20:12:25 UTC • INKVEIL • do the words matter, or just the presence of a reply? |
-| [now·1769](LEDGER.md?plain=1#L1769) | 2026-12-26 20:12:04 UTC • CABSHIFT first complete pair • the writing group alone matters on explicit trips |
-| [now·1773](LEDGER.md?plain=1#L1773) | 2026-12-26 19:54:13 UTC • PROLOGUE • first writer fails on new cases |
-| [now·1777](LEDGER.md?plain=1#L1777) | 2026-12-26 19:45:19 UTC • CABSHIFT • reporting convention |
-| [now·1781](LEDGER.md?plain=1#L1781) | 2026-12-26 19:43:53 UTC • MILEPOST • distinguish the prediction about replies from the paired gate |
-| [now·1785](LEDGER.md?plain=1#L1785) | 2026-12-26 19:43:28 UTC • MILEPOST seed 1 failure and CABSHIFT • registration before intervention |
-| [now·1793](LEDGER.md?plain=1#L1793) | 2026-12-26 19:25:46 UTC • MILEPOST first Named writer • one endpoint |
-| [now·1797](LEDGER.md?plain=1#L1797) | 2026-12-26 19:16:19 UTC • Return checks before the next group |
-| [now·1803](LEDGER.md?plain=1#L1803) | 2026-12-26 19:07:34 UTC • KINSHIP first replay, STORYPORT recovery, WAYFARER seed 3 |
-| [now·1809](LEDGER.md?plain=1#L1809) | 2026-12-26 18:52:47 UTC • BRASS • which learned connections can go back without losing the rule? |
-| [now·1815](LEDGER.md?plain=1#L1815) | 2026-12-26 18:49:33 UTC • Whole 2 • second writer on person, tool and consequence |
-| [now·1819](LEDGER.md?plain=1#L1819) | 2026-12-26 18:47:47 UTC • WAYFARER and STORYPORT • recovery on the original course |
-| [now·1823](LEDGER.md?plain=1#L1823) | 2026-12-26 18:34:25 UTC • CALICOR • seed 1 Full baseline checked |
-| [now·1827](LEDGER.md?plain=1#L1827) | 2026-12-26 18:22:05 UTC • TEMPER • can a corrective memory write be learned at 52M? |
-| [now·1835](LEDGER.md?plain=1#L1835) | 2026-12-26 18:18:05 UTC • MIDLINE • first paired decision failed |
-| [now·1839](LEDGER.md?plain=1#L1839) | 2026-12-26 18:14:14 UTC • PROLOGUE • frozen comparators and independent assignment check |
-| [now·1843](LEDGER.md?plain=1#L1843) | 2026-12-26 18:07:38 UTC • PROLOGUE • can saying who or what first improve the writer's own long story? |
-| [now·1853](LEDGER.md?plain=1#L1853) | 2026-12-26 18:02:02 UTC • MIDLINE • first Combined endpoint retained the original answer, unable to act on it |
-| [now·1857](LEDGER.md?plain=1#L1857) | 2026-12-26 18:00:17 UTC • MILEPOST • freeze lesson, cases, scoring and compute before fitting |
-| [now·1861](LEDGER.md?plain=1#L1861) | 2026-12-26 17:46:54 UTC • MILEPOST • does practising an implicit next step improve autonomous use of the last reply? |
-| [now·1869](LEDGER.md?plain=1#L1869) | 2026-12-26 17:46:18 UTC • TRACELEVEL and FAREBOX • weak separation can precede the route lesson |
-| [now·1873](LEDGER.md?plain=1#L1873) | 2026-12-26 17:41:49 UTC • WAYFARER and ONWARD • first matched wording control, earlier conversation still lost |
-| [now·1877](LEDGER.md?plain=1#L1877) | 2026-12-26 17:33:18 UTC • FAREBOX • order of identical-length prompts matters in Combined 1 |
-| [now·1881](LEDGER.md?plain=1#L1881) | 2026-12-26 17:30:13 UTC • STORYPORT • partial seed 2 recovery, rental closed |
-| [now·1885](LEDGER.md?plain=1#L1885) | 2026-12-26 17:29:52 UTC • ONWARD • perfect first step, weak follow-up without a station reminder |
-| [now·1889](LEDGER.md?plain=1#L1889) | 2026-12-26 17:24:07 UTC • WAYFARER • first 52M endpoint, six short rephrasings perfect, two conversational forms wholly missed |
-| [now·1893](LEDGER.md?plain=1#L1893) | 2026-12-26 17:16:32 UTC • FAREBOX • separate first-person language from length and position |
-| [now·1901](LEDGER.md?plain=1#L1901) | 2026-12-26 17:09:07 UTC • SWITCHPOINT • 9,216 paired interventions including controls, all six fits checked |
-| [now·1905](LEDGER.md?plain=1#L1905) | 2026-12-26 16:59:46 UTC • ONWARD implementation details locked before any exam |
-| [now·1909](LEDGER.md?plain=1#L1909) | 2026-12-26 16:59:32 UTC • ONWARD • can one answer supply the start of a genuinely new question? |
-| [now·1917](LEDGER.md?plain=1#L1917) | 2026-12-26 16:52:01 UTC • WAYFARER seed 1 • both returned, pending end exams |
-| [now·1921](LEDGER.md?plain=1#L1921) | 2026-12-26 16:51:24 UTC • CARRIAGE finished • the answer survived but did not guide the story |
-| [now·1925](LEDGER.md?plain=1#L1925) | 2026-12-26 16:44:15 UTC • KINSHIP • does the network of people in the lessons determine binding? |
-| [now·1931](LEDGER.md?plain=1#L1931) | 2026-12-26 16:42:41 UTC • BANDMATE • one unrelated name can change the answer |
-| [now·1935](LEDGER.md?plain=1#L1935) | 2026-12-26 16:33:49 UTC • BANDMATE • diagnostic on the six frozen Rich endpoints |
-| [now·1939](LEDGER.md?plain=1#L1939) | 2026-12-26 16:33:49 UTC • CREWCALLR • all 18 checked, unfamiliar pairings split the results |
-| [now·1943](LEDGER.md?plain=1#L1943) | 2026-12-26 16:30:58 UTC • TINKER and TALECHECK • seed 1 partial, fresh checks passed, candidate missed |
-| [now·1947](LEDGER.md?plain=1#L1947) | 2026-12-26 16:24:17 UTC • MIDLINE • train the use of the preceding answer, one change per comparison |
-| [now·1955](LEDGER.md?plain=1#L1955) | 2026-12-26 16:22:25 UTC • PENSTOCK • louder writing and late replacement damage the handoff |
-| [now·1959](LEDGER.md?plain=1#L1959) | 2026-12-26 16:05:36 UTC • TALECHECK • follow TINKER's apparent solutions into the story |
-| [now·1965](LEDGER.md?plain=1#L1965) | 2026-12-26 16:01:01 UTC • REDRESS • completed all three frozen OPEN comparisons |
-| [now·1969](LEDGER.md?plain=1#L1969) | 2026-12-26 15:55:00 UTC • TURNGLASS • many consistent words and little evidence of consistent binding |
-| [now·1973](LEDGER.md?plain=1#L1973) | 2026-12-26 15:52:21 UTC • TURNGLASS • freeze a retrospective question about the 306 collisions |
-| [now·1979](LEDGER.md?plain=1#L1979) | 2026-12-26 15:42:36 UTC • TRACELEVEL • second contrast checked |
-| [now·1983](LEDGER.md?plain=1#L1983) | 2026-12-26 15:36:51 UTC • STORYPORT • TINKER 1 back and WAYFARER 1 in progress |
-| [now·1987](LEDGER.md?plain=1#L1987) | 2026-12-26 15:29:20 UTC • BREAKWATER 1 four treatments • complete, no joint pass |
-| [now·1991](LEDGER.md?plain=1#L1991) | 2026-12-26 15:14:05 UTC • BREAKWATER 1 training back, TINKER 1 leased, REDRESS earlier checkpoint |
-| [now·1995](LEDGER.md?plain=1#L1995) | 2026-12-26 15:12:23 UTC • REDRESS • source correction before examining the revised writer |
-| [now·1999](LEDGER.md?plain=1#L1999) | 2026-12-26 15:05:21 UTC • PENSTOCK • isolate what the 52M writer hears when it reads its own answer |
-| [now·2005](LEDGER.md?plain=1#L2005) | 2026-12-26 15:02:18 UTC • WAYFARER • 200 genuine local updates, independent replays pending |
-| [now·2009](LEDGER.md?plain=1#L2009) | 2026-12-26 14:55:19 UTC • BREAKWATER Settle partial, CARRIAGE second comparison, WAYFARER local pilot interrupted |
-| [now·2015](LEDGER.md?plain=1#L2015) | 2026-12-26 14:51:21 UTC • REDRESS • frozen first, two memory paths in the 52M writer |
-| [now·2021](LEDGER.md?plain=1#L2021) | 2026-12-26 14:44:50 UTC • WAYFARER • preflight correction to the prefix check |
-| [now·2025](LEDGER.md?plain=1#L2025) | 2026-12-26 14:43:45 UTC • BRIAR • the 432 local story checks reproduced |
-| [now·2029](LEDGER.md?plain=1#L2029) | 2026-12-26 14:39:32 UTC • WAYFARER • CPU controls, input proof |
-| [now·2033](LEDGER.md?plain=1#L2033) | 2026-12-26 14:39:31 UTC • BREAKWATER • second condition seed 1 verified, same route score with different failures |
-| [now·2037](LEDGER.md?plain=1#L2037) | 2026-12-26 14:34:31 UTC • WAYFARER • registered wording × language rehearsal |
-| [now·2041](LEDGER.md?plain=1#L2041) | 2026-12-26 14:31:26 UTC • REDRESS • numerical check passed |
-| [now·2045](LEDGER.md?plain=1#L2045) | 2026-12-26 14:31:26 UTC • ORDERNOTE • seed 1 early role advantage |
-| [now·2049](LEDGER.md?plain=1#L2049) | 2026-12-26 14:25:03 UTC • REDRESS • bounded error correction before a language trial |
-| [now·2055](LEDGER.md?plain=1#L2055) | 2026-12-26 14:23:55 UTC • TRACELEVEL • one seed narrows the problem to the writing path |
-| [now·2059](LEDGER.md?plain=1#L2059) | 2026-12-26 14:17:22 UTC • ORDERNOTE • cases pinned before testing |
-| [now·2063](LEDGER.md?plain=1#L2063) | 2026-12-26 14:17:22 UTC • SCENECHECK and TINKER • remaining parent references repeated |
-| [now·2067](LEDGER.md?plain=1#L2067) | 2026-12-26 14:12:13 UTC • BREAKWATER • first long Joint fit, seed 1 • replay confirmed |
-| [now·2073](LEDGER.md?plain=1#L2073) | 2026-12-26 14:08:11 UTC • ORDERNOTE • when do extra details hide a person? |
-| [now·2079](LEDGER.md?plain=1#L2079) | 2026-12-26 14:05:50 UTC • FIELDKIT • seed 1 on the full-story writer |
-| [now·2083](LEDGER.md?plain=1#L2083) | 2026-12-26 13:55:10 UTC • TRACELEVEL • isolate what a station deposits |
-| [now·2087](LEDGER.md?plain=1#L2087) | 2026-12-26 13:54:27 UTC • SWITCHPOINT • first pair verified |
-| [now·2093](LEDGER.md?plain=1#L2093) | 2026-12-26 13:48:13 UTC • WORDPROOF • a word in the ending can refer to the wrong thing |
-| [now·2099](LEDGER.md?plain=1#L2099) | 2026-12-26 13:35:26 UTC • SWITCHPOINT • receipt type check |
-| [now·2103](LEDGER.md?plain=1#L2103) | 2026-12-26 13:29:29 UTC • HOMEROOM training returned • BREAKWATER 1 starts |
-| [now·2107](LEDGER.md?plain=1#L2107) | 2026-12-26 13:16:40 UTC • SWITCHPOINT • where does the station stop influencing the helper? |
-| [now·2113](LEDGER.md?plain=1#L2113) | 2026-12-26 13:13:36 UTC • HOMEROOM and CARRIAGE • seed 2 adaptation, seed 3 return |
-| [now·2119](LEDGER.md?plain=1#L2119) | 2026-12-26 13:10:09 UTC • Return space and replay |
-| [now·2123](LEDGER.md?plain=1#L2123) | 2026-12-26 13:06:11 UTC • CARRIAGE • Before 2 control passed restart, failed complete unseen visits |
-| [now·2127](LEDGER.md?plain=1#L2127) | 2026-12-26 13:06:11 UTC • HOMEROOM • all three Review replays complete, two qualify on the original wording |
-| [now·2131](LEDGER.md?plain=1#L2131) | 2026-12-26 12:48:44 UTC • FIELDKIT • register paired novel tool lessons before writing |
-| [now·2135](LEDGER.md?plain=1#L2135) | 2026-12-26 12:39:49 UTC • GRAFTLINE • seed 1, some correct actors attached to the wrong explanations |
-| [now·2139](LEDGER.md?plain=1#L2139) | 2026-12-26 12:37:01 UTC • GRAFTLINE • register a frozen diagnosis of old solutions in new settings |
-| [now·2143](LEDGER.md?plain=1#L2143) | 2026-12-26 12:37:01 UTC • UNDERSTORY • first free result, held problems remain unsolved |
-| [now·2147](LEDGER.md?plain=1#L2147) | 2026-12-26 12:22:35 UTC • CARRIAGE • register matched lessons in using the stop |
-| [now·2151](LEDGER.md?plain=1#L2151) | 2026-12-26 12:16:17 UTC • UNDERSTORY • compare self-written, partially supplied and opposite openings |
-| [now·2155](LEDGER.md?plain=1#L2155) | 2026-12-26 12:15:30 UTC • PILOTLIGHT • first matched writer contradicts my prediction |
-| [now·2159](LEDGER.md?plain=1#L2159) | 2026-12-26 12:10:05 UTC • ROUTEBOOK and OUTPOUR • the stop, helper and sentence are different outcomes |
-| [now·2165](LEDGER.md?plain=1#L2165) | 2026-12-26 12:01:37 UTC • OUTPOUR • are these long replies actually readable? |
-| [now·2169](LEDGER.md?plain=1#L2169) | 2026-12-26 12:00:47 UTC • HOMEROOM • one 52M delayed rule pass, retention and writing failed |
-| [now·2175](LEDGER.md?plain=1#L2175) | 2026-12-26 11:58:59 UTC • HOMEROOM 2 complete fits • four returned, worker removed |
-| [now·2179](LEDGER.md?plain=1#L2179) | 2026-12-26 11:57:07 UTC • CROSSTOWN diagnostic groups • original, fresh and matrix returns checked |
-| [now·2183](LEDGER.md?plain=1#L2183) | 2026-12-26 11:46:31 UTC • SIGNALBOX • 16 curves independently checked |
-| [now·2187](LEDGER.md?plain=1#L2187) | 2026-12-26 11:39:07 UTC • BLUECHAT • local access path for the paused chat lessons |
-| [now·2191](LEDGER.md?plain=1#L2191) | 2026-12-26 11:28:50 UTC • PILOTLIGHT • register a local probe of writing and asking from the same state |
-| [now·2195](LEDGER.md?plain=1#L2195) | 2026-12-26 11:27:27 UTC • HOMEROOM seed 2 • first sustained development finish at 52M |
-| [now·2199](LEDGER.md?plain=1#L2199) | 2026-12-26 11:23:35 UTC • STORYPORT • packed locally, with rejection checks before launch |
-| [now·2205](LEDGER.md?plain=1#L2205) | 2026-12-26 10:55:33 UTC • STORYPORT • registered hardware transfer for the same writing lessons |
-| [now·2211](LEDGER.md?plain=1#L2211) | 2026-12-26 10:48:48 UTC • Storage path for subsequent local restarts |
-| [now·2215](LEDGER.md?plain=1#L2215) | 2026-12-26 10:38:27 UTC • NARROWCAST first 20 receipts • initial-letter prediction failed |
-| [now·2219](LEDGER.md?plain=1#L2219) | 2026-12-26 10:30:27 UTC • NARROWCAST • what happened to the other answers? |
-| [now·2223](LEDGER.md?plain=1#L2223) | 2026-12-26 10:25:36 UTC • Third Matrix and averaged returns |
-| [now·2227](LEDGER.md?plain=1#L2227) | 2026-12-26 10:25:36 UTC • LINEBIND first held panels |
-| [now·2231](LEDGER.md?plain=1#L2231) | 2026-12-26 10:22:08 UTC • CALICO complete partial-layer control |
-| [now·2235](LEDGER.md?plain=1#L2235) | 2026-12-26 10:22:08 UTC • LINEBIND • locate the change of language within each story |
-| [now·2239](LEDGER.md?plain=1#L2239) | 2026-12-26 10:18:40 UTC • CROSSTOWN third Open and Fresh independent exams returned |
-| [now·2243](LEDGER.md?plain=1#L2243) | 2026-12-26 10:17:25 UTC • HOMEROOM seed 1 complete training and receipt |
-| [now·2247](LEDGER.md?plain=1#L2247) | 2026-12-26 10:13:22 UTC • REMNANTR seed 1 declined both gains |
-| [now·2251](LEDGER.md?plain=1#L2251) | 2026-12-26 10:07:28 UTC • HOMEROOM • seed 1 held close without rehearsal, and TINKER preflights |
-| [now·2255](LEDGER.md?plain=1#L2255) | 2026-12-26 10:00:26 UTC • SCENECHECK • first paired writer replayed, partial |
-| [now·2259](LEDGER.md?plain=1#L2259) | 2026-12-26 09:56:36 UTC • TINKER • vary which tool works within the same scene |
-| [now·2263](LEDGER.md?plain=1#L2263) | 2026-12-26 09:53:47 UTC • THIMBLE • the practice tool could be identified without checking who brought what |
-| [now·2267](LEDGER.md?plain=1#L2267) | 2026-12-26 09:51:59 UTC • THIMBLE • audit story shortcuts before changing the training mix |
-| [now·2271](LEDGER.md?plain=1#L2271) | 2026-12-26 09:45:12 UTC • CALICO • all three matched exams and reverse replays returned |
-| [now·2275](LEDGER.md?plain=1#L2275) | 2026-12-26 09:42:42 UTC • BREAKWATER • stabilising a delayed rise on all 52M weights |
-| [now·2279](LEDGER.md?plain=1#L2279) | 2026-12-26 09:40:33 UTC • HOMEROOM • seed 1 Review reached 87/115 at the endpoint |
-| [now·2283](LEDGER.md?plain=1#L2283) | 2026-12-26 09:34:06 UTC • HOMEROOM • first Together fit through 32,000 • exam outstanding |
-| [now·2287](LEDGER.md?plain=1#L2287) | 2026-12-26 09:29:34 UTC • REMNANTR • can an unchanged 52M writer use 128 lexical deposits? |
-| [now·2291](LEDGER.md?plain=1#L2291) | 2026-12-26 09:28:45 UTC • REMNANT • 456 prompt points checked |
-| [now·2295](LEDGER.md?plain=1#L2295) | 2026-12-26 09:25:08 UTC • REMNANT • measure which parts of a story request still have their original letter contacts |
-| [now·2299](LEDGER.md?plain=1#L2299) | 2026-12-26 09:23:41 UTC • SIGNALBOX • first 8 fits • the late rise has high turnover |
-| [now·2303](LEDGER.md?plain=1#L2303) | 2026-12-26 09:17:19 UTC • SIGNALBOX • freeze a diagnostic of how many individual answers survive a surge |
-| [now·2307](LEDGER.md?plain=1#L2307) | 2026-12-26 09:01:56 UTC • ROUTEBOOK registered • use a learned route to choose who acts in the story |
-| [now·2311](LEDGER.md?plain=1#L2311) | 2026-12-26 08:49:49 UTC • SCENECHECK registered • can an explicit solution help the writer? |
-| [now·2315](LEDGER.md?plain=1#L2315) | 2026-12-26 08:42:50 UTC • BRIAR pilot • untruncated 52M seed 1, 1,024 steps |
-| [now·2319](LEDGER.md?plain=1#L2319) | 2026-12-26 08:34:27 UTC • CROSSTOWN, WAYSIDE, RAILWORD and CROSSTOWNR • second full start |
-| [now·2323](LEDGER.md?plain=1#L2323) | 2026-12-26 08:30:22 UTC • BOOKLENS • 19 earlier panels recounted |
-| [now·2327](LEDGER.md?plain=1#L2327) | 2026-12-26 08:30:22 UTC • WAYGLASS finished • shared input and answer identities were unnecessary here |
-| [now·2331](LEDGER.md?plain=1#L2331) | 2026-12-26 08:21:56 UTC • BOOKLENS registered • distinguish the setting and the actor in opposed stories |
-| [now·2335](LEDGER.md?plain=1#L2335) | 2026-12-26 08:21:11 UTC • CROSSTOWN • three full pretrained training curves, independent exams still in progress |
-| [now·2341](LEDGER.md?plain=1#L2341) | 2026-12-26 08:07:15 UTC • CREWCALLR registered • 18, 54 or 99 situations for the same exposure |
-| [now·2345](LEDGER.md?plain=1#L2345) | 2026-12-26 07:52:52 UTC • MEETPOINTR finished • preserving the meeting through a reply |
-| [now·2349](LEDGER.md?plain=1#L2349) | 2026-12-26 07:52:52 UTC • CREWCALL finished • the person and event still diverge |
-| [now·2353](LEDGER.md?plain=1#L2353) | 2026-12-26 07:40:04 UTC • CROSSTOWN • returns and disk timing, HOMEROOM timing |
-| [now·2361](LEDGER.md?plain=1#L2361) | 2026-12-26 07:36:56 UTC • BRIAR registered • how far can an error teach the writer? |
-| [now·2365](LEDGER.md?plain=1#L2365) | 2026-12-26 07:05:41 UTC • CALICOR first fit restored • storage work only |
-| [now·2369](LEDGER.md?plain=1#L2369) | 2026-12-26 06:27:11 UTC • HOMEROOM registered • test a shared rule and language checkpoint |
-| [now·2373](LEDGER.md?plain=1#L2373) | 2026-12-26 06:11:24 UTC • CROSSTOWN • first complete worker removed, mixed return path for the remaining registered fits |
-| [now·2377](LEDGER.md?plain=1#L2377) | 2026-12-26 06:11:05 UTC • CALICOR registered • open the earlier pathway on selective binding |
-| [now·2381](LEDGER.md?plain=1#L2381) | 2026-12-26 05:55:15 UTC • CROSSTOWN • first pretrained writer and CALICO • first partial training comparison |
-| [now·2387](LEDGER.md?plain=1#L2387) | 2026-12-26 05:44:53 UTC • RAILWORD • first from-scratch layout and precision check |
-| [now·2391](LEDGER.md?plain=1#L2391) | 2026-12-26 05:40:04 UTC • CROSSTOWNR • one revision, a slowly moving copy of the same full writer |
-| [now·2395](LEDGER.md?plain=1#L2395) | 2026-12-26 05:30:32 UTC • WAYSIDE • test the writer before, during and after delayed learning |
-| [now·2399](LEDGER.md?plain=1#L2399) | 2026-12-26 05:27:01 UTC • CROSSTOWN • first 52M fresh return, independent answers and replay |
-| [now·2403](LEDGER.md?plain=1#L2403) | 2026-12-26 05:25:05 UTC • RAILWORD • diagnose the learned rule on the complete route table, frozen |
-| [now·2407](LEDGER.md?plain=1#L2407) | 2026-12-26 05:03:52 UTC • FORKLINE • all 12 complete and replayed |
-| [now·2411](LEDGER.md?plain=1#L2411) | 2026-12-26 04:59:13 UTC • WAYGLASS registered • does using the same symbol matter? |
-| [now·2415](LEDGER.md?plain=1#L2415) | 2026-12-26 04:55:42 UTC • CROSSTOWN • reference from cross-checked OPEN files |
-| [now·2419](LEDGER.md?plain=1#L2419) | 2026-12-26 04:49:42 UTC • CROSSTOWN • first timing result and transport retry |
-| [now·2423](LEDGER.md?plain=1#L2423) | 2026-12-26 04:46:11 UTC • CROSSTOWN • time a fresh start during slow staging |
-| [now·2427](LEDGER.md?plain=1#L2427) | 2026-12-26 04:40:53 UTC • CROSSTOWN • first remote timing and conditional fill |
-| [now·2431](LEDGER.md?plain=1#L2431) | 2026-12-26 04:26:50 UTC • CROSSTOWN pilot • unrestricted learning timed, storage preflight interrupted |
-| [now·2437](LEDGER.md?plain=1#L2437) | 2026-12-26 04:14:46 UTC • CROSSTOWN registered • all 52M parameters and story transfer |
-| [now·2441](LEDGER.md?plain=1#L2441) | 2026-12-26 04:13:36 UTC • Restoring the 24 December studies • CALICO and FORKLINE |
-| [now·2447](LEDGER.md?plain=1#L2447) | 2026-12-24 22:08:39 UTC • SHIPMATE • 12/12 opening tests replayed • safety failed |
-| [now·2451](LEDGER.md?plain=1#L2451) | 2026-12-24 22:01:21 UTC • SWATCHBOOK • five first-seed repeats checked |
-| [now·2455](LEDGER.md?plain=1#L2455) | 2026-12-24 21:54:24 UTC • CALICO • preflight conflict resolved before fitting |
-| [now·2459](LEDGER.md?plain=1#L2459) | 2026-12-24 21:51:41 UTC • CALICO • registered paired questions at 52M |
-| [now·2463](LEDGER.md?plain=1#L2463) | 2026-12-24 21:39:45 UTC • MEETPOINT • FLYKEEP verified • FORKLINE and CREWCALL partial |
-| [now·2467](LEDGER.md?plain=1#L2467) | 2026-12-24 21:35:08 UTC • BLUECHAT first block • length changed before usable writing |
-| [now·2471](LEDGER.md?plain=1#L2471) | 2026-12-24 21:28:36 UTC • MEETPOINTR registered • both retaining and updating after an interruption |
-| [now·2475](LEDGER.md?plain=1#L2475) | 2026-12-24 21:24:50 UTC • BLUELIFT 1 complete • ANCHORLINER • WORDGAP • SWATCHBOOK registered |
-| [now·2481](LEDGER.md?plain=1#L2481) | 2026-12-24 21:10:08 UTC • WORDGAP • retrospective examination of spontaneous speech registered |
-| [now·2485](LEDGER.md?plain=1#L2485) | 2026-12-24 21:06:37 UTC • BLUELIFT, LINESCAN, CREWCALL and MEETPOINT • first findings |
-| [now·2489](LEDGER.md?plain=1#L2489) | 2026-12-24 20:51:23 UTC • SPOKES • retrospective geometry check registered |
-| [now·2493](LEDGER.md?plain=1#L2493) | 2026-12-24 20:43:23 UTC • LINESCAN • retrospective diagnostic registered |
-| [now·2497](LEDGER.md?plain=1#L2497) | 2026-12-24 20:40:44 UTC • FIRSTTELL, SAMEPLOT, ANSWERECHO, STITCHCLOCK and CREWCALL • checked measurements |
-| [now·2501](LEDGER.md?plain=1#L2501) | 2026-12-24 20:30:09 UTC • CREWCALL • new delayed transfer test, before training |
-| [now·2505](LEDGER.md?plain=1#L2505) | 2026-12-24 20:24:54 UTC • CLEARSPAN, SHIPYARD and SHIPLOG • interval and full-visit checks |
-| [now·2509](LEDGER.md?plain=1#L2509) | 2026-12-24 20:21:36 UTC • CLEARSPAN • registered retrospective check |
-| [now·2513](LEDGER.md?plain=1#L2513) | 2026-12-24 20:19:45 UTC • GROVER • full set of 15 and BLUELIFT • matching training checkpoint |
-| [now·2517](LEDGER.md?plain=1#L2517) | 2026-12-24 20:11:25 UTC • FARECHECK • six completed interventions and fresh replays |
-| [now·2521](LEDGER.md?plain=1#L2521) | 2026-12-24 20:03:42 UTC • ANCHORLINER • sole teaching revision to ANCHORLINE |
-| [now·2525](LEDGER.md?plain=1#L2525) | 2026-12-24 19:59:19 UTC • ANCHORLINE • 18 fits and 18 repeat checks |
-| [now·2529](LEDGER.md?plain=1#L2529) | 2026-12-24 19:57:22 UTC • TRAMLINE and ROSTER • first 52M comparison checked |
-| [now·2533](LEDGER.md?plain=1#L2533) | 2026-12-24 19:53:30 UTC • FARECHECK • registration of an intervention on frozen copies |
-| [now·2537](LEDGER.md?plain=1#L2537) | 2026-12-24 19:48:56 UTC • MEETPOINT • registration |
-| [now·2541](LEDGER.md?plain=1#L2541) | 2026-12-24 19:38:24 UTC • FORKLINE • isolate a learning restriction from the first writer failure |
-| [now·2545](LEDGER.md?plain=1#L2545) | 2026-12-24 19:35:06 UTC • GROVER • all nine electrical controls and three matched GRUs with decay checked |
-| [now·2549](LEDGER.md?plain=1#L2549) | 2026-12-24 19:33:29 UTC • BACKTICKET • 18 complete comparisons |
-| [now·2553](LEDGER.md?plain=1#L2553) | 2026-12-24 19:30:32 UTC • ANCHORLINE • teach memory and a continued task together |
-| [now·2557](LEDGER.md?plain=1#L2557) | 2026-12-24 19:26:42 UTC • ROSTER • conditional errors of memorised tables |
-| [now·2561](LEDGER.md?plain=1#L2561) | 2026-12-24 19:24:53 UTC • RETURNTRIP • simpler retention passes three fits. WORLDSCHOOL • second comparison complete |
-| [now·2567](LEDGER.md?plain=1#L2567) | 2026-12-24 19:19:50 UTC • BACKTICKET • preservation of the first fact during successful activity |
-| [now·2571](LEDGER.md?plain=1#L2571) | 2026-12-24 19:08:39 UTC • RAILPASS and RELAYCAR • final checks. RETURNTRIP • zero-step failure |
-| [now·2575](LEDGER.md?plain=1#L2575) | 2026-12-24 19:02:54 UTC • RETURNTRIP • try one learned control for how much history crosses a step |
-| [now·2579](LEDGER.md?plain=1#L2579) | 2026-12-24 18:59:11 UTC • RELAYCAR • first-fault attribution on saved RAILPASS decisions |
-| [now·2583](LEDGER.md?plain=1#L2583) | 2026-12-24 18:53:21 UTC • BLUECHAT • predeclared second source after instruction training |
-| [now·2587](LEDGER.md?plain=1#L2587) | 2026-12-24 18:34:50 UTC • RAILPASS • registered transfer from one step to many |
-| [now·2591](LEDGER.md?plain=1#L2591) | 2026-12-24 18:33:36 UTC • GROVER, WORLDSCHOOL and ROOTPRESS • checks before the next training block |
-| [now·2597](LEDGER.md?plain=1#L2597) | 2026-12-24 18:28:34 UTC • NIGHTBUS • registered fixed-weight use of a learned rule across many commands |
-| [now·2601](LEDGER.md?plain=1#L2601) | 2026-12-24 18:14:54 UTC • GROVER • second completed circuit and comparator |
-| [now·2605](LEDGER.md?plain=1#L2605) | 2026-12-24 18:08:06 UTC • TRAMLINE • registered an actual 52M test of delayed learning |
-| [now·2609](LEDGER.md?plain=1#L2609) | 2026-12-24 18:04:22 UTC • GROVE • all 15 short fits finished, no delayed success |
-| [now·2613](LEDGER.md?plain=1#L2613) | 2026-12-24 17:59:30 UTC • CROSSSEAT • can two earlier states yield a genuinely different answer? |
-| [now·2617](LEDGER.md?plain=1#L2617) | 2026-12-24 17:51:25 UTC • BLUELIFT • one conditional revision frozen before the diagnostic |
-| [now·2621](LEDGER.md?plain=1#L2621) | 2026-12-24 17:45:32 UTC • RINGREAD • registered a check of what the successful-looking fit uses |
-| [now·2625](LEDGER.md?plain=1#L2625) | 2026-12-24 17:38:41 UTC • BLUELEAF • first instruction plateau, ROOTPRESS registered |
-| [now·2629](LEDGER.md?plain=1#L2629) | 2026-12-24 17:33:09 UTC • GROVER • registered a new 32,000-step fixed course |
-| [now·2633](LEDGER.md?plain=1#L2633) | 2026-12-24 17:26:20 UTC • BLUELEAF • seed 1 instruction stopped by the original progress rule. STITCHCLOCK registered |
-| [now·2637](LEDGER.md?plain=1#L2637) | 2026-12-24 17:20:06 UTC • GROVE registered • separate late generalisation from a change in teaching |
-| [now·2641](LEDGER.md?plain=1#L2641) | 2026-12-24 17:03:55 UTC • FLYSTITCH • shorter gradient control. WAYBILL registered for the 52M language writer |
-| [now·2645](LEDGER.md?plain=1#L2645) | 2026-12-24 16:59:14 UTC • BLUELEAF • resumed from the last complete block after an I/O interruption |
-| [now·2649](LEDGER.md?plain=1#L2649) | 2026-12-24 16:55:22 UTC • FLYSTITCH • first paired results on measured contacts |
-| [now·2653](LEDGER.md?plain=1#L2653) | 2026-12-24 16:45:49 UTC • TINBOX registered • a story as one request in a conversation |
-| [now·2657](LEDGER.md?plain=1#L2657) | 2026-12-24 16:40:19 UTC • FLYBALANCE result and FLYSTITCH registration. READMETER registered. |
-| [now·2665](LEDGER.md?plain=1#L2665) | 2026-12-24 16:20:48 UTC • QUICKCLASS qualification passed. BLUELEAF intake checked in full. Continuing instruction practice. |
-| [now·2673](LEDGER.md?plain=1#L2673) | 2026-12-24 16:04:02 UTC • FLYBALANCE • stronger comparison for the measured wiring registered |
-| [now·2677](LEDGER.md?plain=1#L2677) | 2026-12-24 15:58:46 UTC • BLUELEAF first complete block comparison, TURNTAKING registered |
-| [now·2683](LEDGER.md?plain=1#L2683) | 2026-12-24 15:44:05 UTC • CAMPFIRE • longer writing within a conversation, registered |
-| [now·2687](LEDGER.md?plain=1#L2687) | 2026-12-24 15:33:16 UTC • BLUELEAF first block, READTHROUGH and QUICKCLASS registered |
-| [now·2693](LEDGER.md?plain=1#L2693) | 2026-12-24 15:19:01 UTC • FLYMAP • measured comparison complete |
-| [now·2697](LEDGER.md?plain=1#L2697) | 2026-12-24 15:06:27 UTC • BLUELEAF • education protocol and guardrails fixed before fitting |
-| [now·2701](LEDGER.md?plain=1#L2701) | 2026-12-24 14:57:36 UTC • WORLDSCHOOL • full exam and local fit start |
-| [now·2705](LEDGER.md?plain=1#L2705) | 2026-12-24 14:48:35 UTC • QUICKSTEP • training infrastructure control before the broader education tests |
-| [now·2709](LEDGER.md?plain=1#L2709) | 2026-12-24 14:47:05 UTC • FLYMAP • receipt format check stopped before the relabelling control |
-| [now·2713](LEDGER.md?plain=1#L2713) | 2026-12-24 14:39:10 UTC • Snapshot 102 • teaching order, own words, paired events and timing |
-| [now·2717](LEDGER.md?plain=1#L2717) | 2026-12-24 14:37:09 UTC • FLYMAP • real contacts checked, layout comparison limited before fitting |
-| [now·2721](LEDGER.md?plain=1#L2721) | 2026-12-24 14:35:41 UTC • BLUELEAF intake registration • complete owner-selected NVIDIA instruction-following and chat v3 release, 20,250,303,823 data bytes |
-| [now·2725](LEDGER.md?plain=1#L2725) | 2026-12-24 14:21:48 UTC • WORLDSCHOOL first education comparison and CROSSDECK registered |
-| [now·2729](LEDGER.md?plain=1#L2729) | 2026-12-24 14:16:37 UTC • WORLDSCHOOL • timing and diversity plan at fixed 52M |
-| [now·2735](LEDGER.md?plain=1#L2735) | 2026-12-24 14:12:38 UTC • HERONAME first audit and FULLSTOP registered • separate memory and a suitable reply |
-| [now·2739](LEDGER.md?plain=1#L2739) | 2026-12-24 14:08:58 UTC • HERONAME • what the follow-up score misses |
-| [now·2743](LEDGER.md?plain=1#L2743) | 2026-12-24 14:03:21 UTC • FLYKEEP • can the reader learn to preserve the useful signal unassisted? |
-| [now·2749](LEDGER.md?plain=1#L2749) | 2026-12-24 13:56:37 UTC • FLYASK first probe and FLYWHO registered |
-| [now·2753](LEDGER.md?plain=1#L2753) | 2026-12-24 13:52:56 UTC • FLYDUAL first learned replay and FLYASK • registered |
-| [now·2757](LEDGER.md?plain=1#L2757) | 2026-12-24 13:50:29 UTC • SAMEPLOT • freeze the alternate story comparisons before counting |
-| [now·2761](LEDGER.md?plain=1#L2761) | 2026-12-24 13:42:23 UTC • FIRSTTELL one new replay and SHIPLOG registered • direct results ahead of the simulator |
-| [now·2769](LEDGER.md?plain=1#L2769) | 2026-12-24 13:32:28 UTC • FLYTALER and WORKVOICE • finished, related tests partially recorded |
-| [now·2775](LEDGER.md?plain=1#L2775) | 2026-12-24 13:32:04 UTC • FLYDUAL • registered before any generation, fit or read |
-| [now·2779](LEDGER.md?plain=1#L2779) | 2026-12-24 13:13:56 UTC • ANSWERECHO • which job did I say, and which worker can actually help? |
-| [now·2783](LEDGER.md?plain=1#L2783) | 2026-12-24 13:07:15 UTC • FLYWORD • what if the same exchange were described with another verb? |
-| [now·2787](LEDGER.md?plain=1#L2787) | 2026-12-24 13:05:48 UTC • FLYLINING • some right answers hid lost people |
-| [now·2791](LEDGER.md?plain=1#L2791) | 2026-12-24 13:03:17 UTC • WRITELINK and WRITELINKR • all interrupted trials |
-| [now·2795](LEDGER.md?plain=1#L2795) | 2026-12-24 12:52:50 UTC • FLYBIND • keep the people separate from the action |
-| [now·2801](LEDGER.md?plain=1#L2801) | 2026-12-24 12:45:15 UTC • Snapshot 100 • jobs, actions and time |
-| [now·2807](LEDGER.md?plain=1#L2807) | 2026-12-24 12:32:13 UTC • FLYLINING • who moved the other object? |
-| [now·2811](LEDGER.md?plain=1#L2811) | 2026-12-24 12:27:07 UTC • FIRSTTELL • freeze the writing lessons |
-| [now·2815](LEDGER.md?plain=1#L2815) | 2026-12-24 12:26:00 UTC • TURNPAIRS • retrospective practice audit |
-| [now·2819](LEDGER.md?plain=1#L2819) | 2026-12-24 12:14:52 UTC • FLYGAP • freeze separate clocks before the run |
-| [now·2823](LEDGER.md?plain=1#L2823) | 2026-12-24 12:12:56 UTC • FLYORIGIN • post hoc recount of FLYTALE and available FLYTALER answers |
-| [now·2827](LEDGER.md?plain=1#L2827) | 2026-12-24 12:00:41 UTC • WORKVOTE • registered frozen spelling comparison |
-| [now·2831](LEDGER.md?plain=1#L2831) | 2026-12-24 11:57:50 UTC • Snapshot 99 • full original electrical reading and placement comparisons, partial practice revisions |
-| [now·2837](LEDGER.md?plain=1#L2837) | 2026-12-24 11:38:42 UTC • FLYTALER • single curriculum revision registered |
-| [now·2841](LEDGER.md?plain=1#L2841) | 2026-12-24 11:31:10 UTC • FLYFIRST registered • short lights and the first sentence |
-| [now·2847](LEDGER.md?plain=1#L2847) | 2026-12-24 11:21:52 UTC • WORKVOICE registered • does a job answer remain available before a free story? |
-| [now·2851](LEDGER.md?plain=1#L2851) | 2026-12-24 11:15:49 UTC • FLYVAULTR registered • can the same node learn from an imperfect final signal? |
-| [now·2857](LEDGER.md?plain=1#L2857) | 2026-12-24 11:09:45 UTC • Snapshot 98 measurement cutoff and FLYTALE fixture |
-| [now·2863](LEDGER.md?plain=1#L2863) | 2026-12-24 11:01:30 UTC • FLYTALE registered • from word order to event updates |
-| [now·2867](LEDGER.md?plain=1#L2867) | 2026-12-24 11:00:05 UTC • SHIPYARD first 16-visit replay and DEEDBOOK readback |
-| [now·2871](LEDGER.md?plain=1#L2871) | 2026-12-24 10:51:42 UTC • DEEDBOOK • audit the story after the actual question |
-| [now·2875](LEDGER.md?plain=1#L2875) | 2026-12-24 10:50:36 UTC • FLYSHUTTER registered • cadence and intensity in the same history |
-| [now·2879](LEDGER.md?plain=1#L2879) | 2026-12-24 10:46:52 UTC • Snapshot 97 • time, control and reading |
-| [now·2883](LEDGER.md?plain=1#L2883) | 2026-12-24 10:35:50 UTC • FLYVAULT registered |
-| [now·2887](LEDGER.md?plain=1#L2887) | 2026-12-24 10:27:11 UTC • SHIPYARD registered • author, activity decision and an older-page check from the opening |
-| [now·2891](LEDGER.md?plain=1#L2891) | 2026-12-24 10:24:49 UTC • SHIPMATE first replay • zero-loss grade incompatible with a scheduled drop |
-| [now·2895](LEDGER.md?plain=1#L2895) | 2026-12-24 10:19:07 UTC • FLYONSET registered • a long look and two new exchanges |
-| [now·2899](LEDGER.md?plain=1#L2899) | 2026-12-24 10:16:09 UTC • FLYBEAT fixture revision • exact reverse replay required |
-| [now·2903](LEDGER.md?plain=1#L2903) | 2026-12-24 10:13:46 UTC • FLYBEAT registered • when the notebook fails to move |
-| [now·2907](LEDGER.md?plain=1#L2907) | 2026-12-24 10:08:36 UTC • FLYCONTACT registered • a branch that can signal a coincidence |
-| [now·2911](LEDGER.md?plain=1#L2911) | 2026-12-24 10:04:54 UTC • SHIPMATE build check • examiner import |
-| [now·2915](LEDGER.md?plain=1#L2915) | 2026-12-24 09:57:52 UTC • SHIPMATE registered • measured actions on old and reworded openings |
-| [now·2919](LEDGER.md?plain=1#L2919) | 2026-12-24 09:57:10 UTC • PORTVOICE complete • matched decisions on the simulated desk |
-| [now·2923](LEDGER.md?plain=1#L2923) | 2026-12-24 09:50:49 UTC • WINGDRIFT and FRONTSTEP • all three verified |
-| [now·2927](LEDGER.md?plain=1#L2927) | 2026-12-24 09:47:16 UTC • PORTVOICE registered • seeing the request and choosing whether to answer |
-| [now·2931](LEDGER.md?plain=1#L2931) | 2026-12-24 09:45:57 UTC • TWINHOLDR • all 36 comparisons replayed |
-| [now·2935](LEDGER.md?plain=1#L2935) | 2026-12-24 09:44:30 UTC • HOMEPORT • normalised return complete across all three seeds, FLYROT first replay |
-| [now·2939](LEDGER.md?plain=1#L2939) | 2026-12-24 09:39:23 UTC • WINGDRIFT registered • inspect deposit strength after picture teaching |
-| [now·2943](LEDGER.md?plain=1#L2943) | 2026-12-24 09:38:04 UTC • WINGSPAR closed • trade-off at a longer delay |
-| [now·2947](LEDGER.md?plain=1#L2947) | 2026-12-24 09:35:25 UTC • TWINHOLDR registered • what to keep when someone changes their mind |
-| [now·2951](LEDGER.md?plain=1#L2951) | 2026-12-24 09:34:45 UTC • TWINHOLD • all 18 readers replayed, gains and additional failures |
-| [now·2955](LEDGER.md?plain=1#L2955) | 2026-12-24 09:27:29 UTC • TWINHOLD registered • preserve one request while denying another |
-| [now·2959](LEDGER.md?plain=1#L2959) | 2026-12-24 09:18:26 UTC • WINGSPAR • compatibility passed after two fixture repairs |
-| [now·2963](LEDGER.md?plain=1#L2963) | 2026-12-24 09:14:04 UTC • Snapshot 95 • replay receipts and remaining arms |
-| [now·2967](LEDGER.md?plain=1#L2967) | 2026-12-24 09:09:04 UTC • FLYROT • registered a test of the ring's main liability |
-| [now·2971](LEDGER.md?plain=1#L2971) | 2026-12-24 09:01:21 UTC • TWINASKR • split internal voltages did not pass |
-| [now·2975](LEDGER.md?plain=1#L2975) | 2026-12-24 08:57:22 UTC • DOGEARX • registered a correction to the examiner |
-| [now·2979](LEDGER.md?plain=1#L2979) | 2026-12-24 08:52:07 UTC • WINGSPAR • registered before implementation |
-| [now·2983](LEDGER.md?plain=1#L2983) | 2026-12-24 08:50:18 UTC • WINGCASE • interference despite a surviving memory |
-| [now·2987](LEDGER.md?plain=1#L2987) | 2026-12-24 08:42:17 UTC • WINGCASE • &#91;separate changes caused by forgetting and by competing writing&#93;(WINGCASE.md) |
-| [now·2991](LEDGER.md?plain=1#L2991) | 2026-12-24 08:36:30 UTC • FLYSETTLE • &#91;all geometric arms verified&#93;(FLYSETTLE.md) after snapshot 94 |
-| [now·2995](LEDGER.md?plain=1#L2995) | 2026-12-24 08:31:12 UTC • Snapshot 94 • four &#91;evidence updates&#93;(PUBLICATION.md) and the &#91;two-person recount&#93;(HOMEPORT.md) |
-| [now·2999](LEDGER.md?plain=1#L2999) | 2026-12-24 08:27:28 UTC • FRONTSTEP • &#91;frozen test of the silent openings&#93;(FRONTSTEP.md) |
-| [now·3003](LEDGER.md?plain=1#L3003) | 2026-12-24 08:23:43 UTC • HOMEPORT • diagnostic of writing on the same request with opposite facts |
-| [now·3007](LEDGER.md?plain=1#L3007) | 2026-12-24 08:13:28 UTC • FLYSETTLER • &#91;one preregistered timing revision&#93;(FLYSETTLER.md) |
-| [now·3011](LEDGER.md?plain=1#L3011) | 2026-12-24 08:12:42 UTC • FLYSETTLE • &#91;compact three-seed result before completion of other layouts&#93;(FLYSETTLE.md) |
-| [now·3015](LEDGER.md?plain=1#L3015) | 2026-12-24 08:11:34 UTC • DOGEAR • &#91;second rereading circuit verified&#93;(DOGEAR.md) |
-| [now·3019](LEDGER.md?plain=1#L3019) | 2026-12-24 08:09:42 UTC • HOMEPORT • &#91;all three original controls replayed&#93;(HOMEPORT.md) |
-| [now·3023](LEDGER.md?plain=1#L3023) | 2026-12-24 07:59:53 UTC • FLYSETTLE • &#91;registered a training change&#93;(FLYSETTLE.md) with no diagnostic re-entry at evaluation |
-| [now·3027](LEDGER.md?plain=1#L3027) | 2026-12-24 07:59:44 UTC • FLYBREAK • &#91;21 frozen replays&#93;(FLYBREAK.md) and 16,128 public traces |
-| [now·3031](LEDGER.md?plain=1#L3031) | 2026-12-24 07:53:41 UTC • FLYBREAK • &#91;frozen diagnosis of repeated answers&#93;(FLYBREAK.md) |
-| [now·3035](LEDGER.md?plain=1#L3035) | 2026-12-24 07:52:30 UTC • FLYTRACE • &#91;verified the 45 base panels&#93;(FLYTRACE.md) of the first five arms |
-| [now·3039](LEDGER.md?plain=1#L3039) | 2026-12-24 07:51:00 UTC • FLYTRACE • &#91;frozen diagnostic using the public predictions&#93;(FLYTRACE.md) |
-| [now·3043](LEDGER.md?plain=1#L3043) | 2026-12-24 07:50:02 UTC • FLYMAP • &#91;15 synthetic checks passed&#93;(FLYMAP.md), no measured graph loaded |
-| [now·3047](LEDGER.md?plain=1#L3047) | 2026-12-24 07:46:53 UTC • FLYMAP • &#91;freeze the proposed anatomical check&#93;(FLYMAP.md) before seeing the weights |
-| [now·3051](LEDGER.md?plain=1#L3051) | 2026-12-24 07:28:21 UTC • TWINASKR • &#91;one spatial variation inside each decision node&#93;(TWINASKR.md) registered |
-| [now·3055](LEDGER.md?plain=1#L3055) | 2026-12-24 07:27:35 UTC • TWINASK • &#91;a single threshold fails&#93;(TWINASK.md) on every trained reader |
-| [now·3059](LEDGER.md?plain=1#L3059) | 2026-12-24 07:25:46 UTC • TWINASK • &#91;frozen permission ceiling&#93;(TWINASK.md) after original decisions |
-| [now·3063](LEDGER.md?plain=1#L3063) | 2026-12-24 07:24:29 UTC • TWINASK • &#91;18 matched fits and independent repeats&#93;(TWINASK.md) |
-| [now·3067](LEDGER.md?plain=1#L3067) | 2026-12-24 07:22:19 UTC • FLYPULSE • &#91;verified 15 fits without retraining&#93;(FLYPULSE.md) |
-| [now·3071](LEDGER.md?plain=1#L3071) | 2026-12-24 07:21:43 UTC • TYPEWEIGHT • &#91;all three practice audits&#93;(TYPEWEIGHT.md) permit the registered 52M comparison |
-| [now·3075](LEDGER.md?plain=1#L3075) | 2026-12-24 07:19:40 UTC • FLYFOLD • &#91;equalise access to the six participants&#93;(FLYFOLD.md) before fitting |
-| [now·3079](LEDGER.md?plain=1#L3079) | 2026-12-24 07:18:49 UTC • FLYSWAP • &#91;all 21 fits and restarts&#93;(FLYSWAP.md) verified |
-| [now·3083](LEDGER.md?plain=1#L3083) | 2026-12-24 07:12:30 UTC • TWINASK • &#91;test selective cancellation&#93;(TWINASK.md) before fitting |
-| [now·3087](LEDGER.md?plain=1#L3087) | 2026-12-24 07:06:33 UTC • FLYPULSE • &#91;identify the interaction in the swap test&#93;(FLYPULSE.md) before inspection |
-| [now·3091](LEDGER.md?plain=1#L3091) | 2026-12-24 07:05:46 UTC • HOMEPORT • second baseline and first &#91;DOGEAR&#93;(DOGEAR.md) rereading result |
-| [now·3095](LEDGER.md?plain=1#L3095) | 2026-12-24 06:57:40 UTC • FLYSWAP • practice generator and readout audit before training |
-| [now·3099](LEDGER.md?plain=1#L3099) | 2026-12-24 06:55:02 UTC • FLYSWAP • &#91;track the notebook through real and imagined exchanges&#93;(FLYSWAP.md) registered |
-| [now·3103](LEDGER.md?plain=1#L3103) | 2026-12-24 06:52:15 UTC • ESTUARYR • all 48 &#91;private numerical replays&#93;(ESTUARYR.md) agree, no promotion |
-| [now·3107](LEDGER.md?plain=1#L3107) | 2026-12-24 06:51:13 UTC • DOGEAR • six fits replayed, simulator serialization interrupted and corrected |
-| [now·3111](LEDGER.md?plain=1#L3111) | 2026-12-24 06:50:25 UTC • FLYBRANCH • &#91;full three-seed threshold comparison&#93;(FLYBRANCH.md) complete |
-| [now·3115](LEDGER.md?plain=1#L3115) | 2026-12-24 06:42:03 UTC • DOGEAR • &#91;go back to the writer's earlier page&#93;(DOGEAR.md) registered |
-| [now·3119](LEDGER.md?plain=1#L3119) | 2026-12-24 06:35:57 UTC • TURNSTILER • all 30 fits restarted, input-only change rejected |
-| [now·3123](LEDGER.md?plain=1#L3123) | 2026-12-24 06:35:10 UTC • FLYBRANCH • &#91;separate sensory and returned signals within a node&#93;(FLYBRANCH.md) registered |
-| [now·3127](LEDGER.md?plain=1#L3127) | 2026-12-24 06:33:21 UTC • FLYLOOP + FLYWAKE • all 21 fits and replays complete, no adoption |
-| [now·3131](LEDGER.md?plain=1#L3131) | 2026-12-24 06:26:40 UTC • FLYWAKE • &#91;frozen post-stop state exchanges&#93;(FLYWAKE.md) registered |
-| [now·3135](LEDGER.md?plain=1#L3135) | 2026-12-24 06:25:54 UTC • FLYLOOP • seed 1 local result, hold and cancellation separate |
-| [now·3139](LEDGER.md?plain=1#L3139) | 2026-12-24 06:24:53 UTC • FLYLOOP • seven fixtures passed on all three seeds before fitting |
-| [now·3143](LEDGER.md?plain=1#L3143) | 2026-12-24 06:22:03 UTC • PAGESEAL • one paired intervention scored, two controls outstanding |
-| [now·3147](LEDGER.md?plain=1#L3147) | 2026-12-24 06:17:22 UTC • FLYLOOP • registered &#91;small feedback geometry test&#93;(FLYLOOP.md) |
-| [now·3151](LEDGER.md?plain=1#L3151) | 2026-12-24 06:14:43 UTC • RESULT ESTUARYR • first signed reversal 7 → 0 → 47, earlier lesson protection failed |
-| [now·3159](LEDGER.md?plain=1#L3159) | 2026-12-24 06:10:51 UTC • LEAFTURN • all 54 ratings entered before unmasking |
-| [now·3170](LEDGER.md?plain=1#L3170) | 2026-12-24 06:09:48 UTC • LEAFTURN • blind order sealed before opening |
-| [now·3174](LEDGER.md?plain=1#L3174) | 2026-12-24 06:09:03 UTC • LEAFTURN • &#91;masked story comparison&#93;(LEAFTURN.md) registered |
-| [now·3178](LEDGER.md?plain=1#L3178) | 2026-12-24 06:08:16 UTC • BRAIDR • third two-pass author replayed in &#91;the delayed-writing comparison&#93;(BRAIDR.md) |
-| [now·3182](LEDGER.md?plain=1#L3182) | 2026-12-24 05:59:42 UTC • PAGEWIRE • learned duration at the reworded keyboard for one seed |
-| [now·3186](LEDGER.md?plain=1#L3186) | 2026-12-24 05:59:05 UTC • TURNSTILER • &#91;one change to overlapping sensory contacts&#93;(TURNSTILER.md) registered |
-| [now·3190](LEDGER.md?plain=1#L3190) | 2026-12-24 05:45:22 UTC • PAGESEAL • registered &#91;earlier-page and confirmed-echo diagnostic&#93;(PAGESEAL.md) |
-| [now·3194](LEDGER.md?plain=1#L3194) | 2026-12-24 05:38:20 UTC • TURNSTILE • local cause found, no general safety pass |
-| [now·3198](LEDGER.md?plain=1#L3198) | 2026-12-24 05:32:25 UTC • TURNSTILE • register frozen routing diagnosis |
-| [now·3202](LEDGER.md?plain=1#L3202) | 2026-12-24 05:25:15 UTC • HEADWATER • register an admission test |
-| [now·3206](LEDGER.md?plain=1#L3206) | 2026-12-24 05:24:05 UTC • TIDALPOST and BRAIDR • first two replays each |
-| [now·3210](LEDGER.md?plain=1#L3210) | 2026-12-24 05:23:18 UTC • HOMEPORT • first complete replay and early selection hazard |
-| [now·3214](LEDGER.md?plain=1#L3214) | 2026-12-24 05:02:16 UTC • TYPEWEIGHT registration • check the teaching signal on an actual word |
-| [now·3218](LEDGER.md?plain=1#L3218) | 2026-12-24 05:01:00 UTC • ESTUARY • three comparison replays complete, all six screens failed |
-| [now·3222](LEDGER.md?plain=1#L3222) | 2026-12-24 04:54:42 UTC • SOUNDINGS registration • Track the information lost at every later write |
-| [now·3226](LEDGER.md?plain=1#L3226) | 2026-12-24 04:50:26 UTC • TIDALPOST registration • Does information flow back into a better answer? |
-| [now·3230](LEDGER.md?plain=1#L3230) | 2026-12-24 04:34:11 UTC • ESTUARY and BACKFLOW • longer retention, failed corrections in every signed fit |
-| [now·3234](LEDGER.md?plain=1#L3234) | 2026-12-24 04:29:49 UTC • HOMEPORT registration • one saved policy from request through artwork and another reply |
-| [now·3238](LEDGER.md?plain=1#L3238) | 2026-12-24 04:25:50 UTC • BACKFLOW registration • trace the effect of slow levels through eight visual lessons |
-| [now·3242](LEDGER.md?plain=1#L3242) | 2026-12-24 04:18:17 UTC • ESTUARYR registered • align only the component that the new visual feedback challenges |
-| [now·3246](LEDGER.md?plain=1#L3246) | 2026-12-24 04:16:42 UTC • ESTUARY seed one failed on corrections • SCROLLBACK replayed all three writers |
-| [now·3250](LEDGER.md?plain=1#L3250) | 2026-12-24 04:13:20 UTC • BRAIDR conditional registration • one extra number while reading, then write unaided |
-| [now·3254](LEDGER.md?plain=1#L3254) | 2026-12-24 04:03:46 UTC • ESTUARY registered • will slower memory recover a fact or bring back an obsolete choice? |
-| [now·3258](LEDGER.md?plain=1#L3258) | 2026-12-24 03:57:03 UTC • INRUSH registered • a weak first write or a missing relationship? |
-| [now·3262](LEDGER.md?plain=1#L3262) | 2026-12-24 03:55:45 UTC • ROLEDROP intake replayed • weak stored reports and a real return to the page |
-| [now·3266](LEDGER.md?plain=1#L3266) | 2026-12-24 03:43:36 UTC • ROLEDROP registered • locate missing roles before fitting again |
-| [now·3270](LEDGER.md?plain=1#L3270) | 2026-12-24 03:42:17 UTC • Three original STORYMARK circuit visits sets replayed • SCROLLBACKR virtual revision rejected |
-| [now·3274](LEDGER.md?plain=1#L3274) | 2026-12-24 03:32:57 UTC • SCROLLBACK missed its virtual gate • SCROLLBACKR registered |
-| [now·3278](LEDGER.md?plain=1#L3278) | 2026-12-24 03:27:05 UTC • SCROLLBACK registered • real clicks to consult an older document |
-| [now·3282](LEDGER.md?plain=1#L3282) | 2026-12-24 03:19:22 UTC • MANDATER stopped, second STORYMARK result and author parity |
-| [now·3286](LEDGER.md?plain=1#L3286) | 2026-12-24 03:09:41 UTC • BRAID • prior to fitting |
-| [now·3290](LEDGER.md?plain=1#L3290) | 2026-12-24 03:02:05 UTC • MANDATER • prior to the single lesson revision |
-| [now·3294](LEDGER.md?plain=1#L3294) | 2026-12-24 03:00:37 UTC • STORYMARK first desk and MANDATE three-seed decision |
-| [now·3299](LEDGER.md?plain=1#L3299) | 2026-12-24 02:50:14 UTC • MANDATE • prior to training |
-| [now·3303](LEDGER.md?plain=1#L3303) | 2026-12-24 02:39:22 UTC • STORYMARKR • revised practice, before fitting |
-| [now·3307](LEDGER.md?plain=1#L3307) | 2026-12-24 02:36:59 UTC • LINOCUT replicated, PAGETURNR one panel and STORYMARK's first errors |
-| [now·3314](LEDGER.md?plain=1#L3314) | 2026-12-24 02:20:17 UTC • LINOCUT • all three fits and fresh process repeats verified |
-| [now·3318](LEDGER.md?plain=1#L3318) | 2026-12-24 02:17:46 UTC • STORYMARK • can what the writer actually did determine what its hand draws? |
-| [now·3322](LEDGER.md?plain=1#L3322) | 2026-12-24 02:07:42 UTC • LINOCUT • stopped before fitting |
-| [now·3326](LEDGER.md?plain=1#L3326) | 2026-12-24 02:07:04 UTC • LINOCUT • case lock |
-| [now·3330](LEDGER.md?plain=1#L3330) | 2026-12-24 02:03:30 UTC • LINOCUT • a physical test before asking the writer to illustrate its choice |
-| [now·3334](LEDGER.md?plain=1#L3334) | 2026-12-24 02:02:38 UTC • LASTSAY and returning to work • failures and remaining leads |
-| [now·3338](LEDGER.md?plain=1#L3338) | 2026-12-24 01:52:36 UTC • PAGETURNR • preregister a single substitution revision |
-| [now·3342](LEDGER.md?plain=1#L3342) | 2026-12-24 01:52:05 UTC • PROPERNAME and PAGETURN • verified first returns |
-| [now·3346](LEDGER.md?plain=1#L3346) | 2026-12-24 01:46:05 UTC • PROPERNAME • retrospective scorer audit |
-| [now·3350](LEDGER.md?plain=1#L3350) | 2026-12-24 01:37:57 UTC • LASTSAY • held-key wording before touching the hand |
-| [now·3354](LEDGER.md?plain=1#L3354) | 2026-12-24 01:32:08 UTC • WRITELINKR • keep positive and negative relationship evidence available while writing |
-| [now·3358](LEDGER.md?plain=1#L3358) | 2026-12-24 01:24:13 UTC • PAGETURN • graded self-inspection before simulated typing |
-| [now·3362](LEDGER.md?plain=1#L3362) | 2026-12-24 01:20:56 UTC • SOURCEVIEWR, TENOR, CHARGEWELL and ROLELENS • partial replays |
-| [now·3366](LEDGER.md?plain=1#L3366) | 2026-12-24 01:12:18 UTC • ROLELENS • registered before fitting any examiner |
-| [now·3370](LEDGER.md?plain=1#L3370) | 2026-12-24 01:05:51 UTC • POSTSEAM and SOURCEVIEW • first paired panels closed. CHARGEWELL registered |
-| [now·3374](LEDGER.md?plain=1#L3374) | 2026-12-24 00:57:55 UTC • TENOR • registered before fitting |
-| [now·3378](LEDGER.md?plain=1#L3378) | 2026-12-24 00:57:11 UTC • REPLYFORM and REPLYFORMR • three curriculum comparisons complete, first two author replays |
-| [now·3382](LEDGER.md?plain=1#L3382) | 2026-12-24 00:48:40 UTC • PAGEKEEP • unfamiliar first visit set did not transfer |
-| [now·3386](LEDGER.md?plain=1#L3386) | 2026-12-24 00:46:47 UTC • REPLYFORMR • the same name can begin a requested story |
-| [now·3390](LEDGER.md?plain=1#L3390) | 2026-12-24 00:43:56 UTC • CUSTODY first transfer and REPLYFORM first writing tapes • retained handover information, lost longer replies |
-| [now·3394](LEDGER.md?plain=1#L3394) | 2026-12-24 00:40:51 UTC • SOURCEVIEWR • one curriculum revision using the writer's actual errors |
-| [now·3398](LEDGER.md?plain=1#L3398) | 2026-12-24 00:38:40 UTC • SOURCEVIEW and SECONDPOSTR • useful content still waits for the right question |
-| [now·3402](LEDGER.md?plain=1#L3402) | 2026-12-24 00:31:38 UTC • REPLYFORM • can an owner request influence when the model has said enough? |
-| [now·3406](LEDGER.md?plain=1#L3406) | 2026-12-24 00:29:05 UTC • WRITELINK seed 1 • the correct opening is often followed by another story |
-| [now·3410](LEDGER.md?plain=1#L3410) | 2026-12-24 00:12:02 UTC • SOURCEVIEW • one purpose decision and a separate need-to-look decision |
-| [now·3414](LEDGER.md?plain=1#L3414) | 2026-12-24 00:09:57 UTC • REFERRAL and SECONDPOSTR • confidence missed useful looks, second teaching replay |
-| [now·3418](LEDGER.md?plain=1#L3418) | 2026-12-24 00:07:42 UTC • REFERRAL • does first-piece doubt predict benefit from a page? |
-| [now·3422](LEDGER.md?plain=1#L3422) | 2026-12-24 00:03:59 UTC • PAGEWIRE • seed one transfer replay failed |
-| [now·3426](LEDGER.md?plain=1#L3426) | 2026-12-24 00:02:00 UTC • PAGEKEEP • first no-return comparison replayed |
-| [now·3430](LEDGER.md?plain=1#L3430) | 2026-12-24 00:00:08 UTC • Continue the V2.5 trials |
+| [now·5](LEDGER.md?plain=1#L5) | 2026-12-28 16:46:55 UTC • MATINEE • with all twelve layers the first writer still missed most practice stories |
+| [now·9](LEDGER.md?plain=1#L9) | 2026-12-28 16:42:29 UTC • BULKHEAD • one learned current recovered mixed memory performance on two starts |
+| [now·13](LEDGER.md?plain=1#L13) | 2026-12-28 16:42:29 UTC • LONGKEEL • opening all twelve cascade layers improved a first author's switch stories |
+| [now·19](LEDGER.md?plain=1#L19) | 2026-12-28 16:40:03 UTC • UNDERSTUDY • on familiar pairs even a correct prefix seldom rescued the decision |
+| [now·23](LEDGER.md?plain=1#L23) | 2026-12-28 16:40:03 UTC • OVERRULER • allowing question cues to move did little for conditional instructions |
+| [now·29](LEDGER.md?plain=1#L29) | 2026-12-28 16:18:42 UTC • CROSSTIE • a quiet bias cannot recover these decisions |
+| [now·35](LEDGER.md?plain=1#L35) | 2026-12-28 16:03:00 UTC • MATINEE • even the practice stories are weak on start 1 |
+| [now·41](LEDGER.md?plain=1#L41) | 2026-12-28 15:54:12 UTC • OVERRULE • a repeated name helps a conditional decision but fails complete groups |
+| [now·45](LEDGER.md?plain=1#L45) | 2026-12-28 15:52:26 UTC • TOPMASTLIVE • location gains reached the writer, one start |
+| [now·49](LEDGER.md?plain=1#L49) | 2026-12-28 15:50:03 UTC • RIGGING • protection was the major interfering component by the frozen criterion |
+| [now·53](LEDGER.md?plain=1#L53) | 2026-12-28 15:40:50 UTC • PLAYROOM • first 52M run gave a failure of both response control and story coherence |
+| [now·57](LEDGER.md?plain=1#L57) | 2026-12-28 15:27:44 UTC • FOREDECK • privileged spelling still fails the purpose on start two |
+| [now·61](LEDGER.md?plain=1#L61) | 2026-12-28 15:24:15 UTC • PLAYROOM • retention calculation before scoring |
+| [now·65](LEDGER.md?plain=1#L65) | 2026-12-28 15:21:45 UTC • SEMAPHORE • contrast lessons help a narrow test, scope transfer fails |
+| [now·71](LEDGER.md?plain=1#L71) | 2026-12-28 15:21:14 UTC • SEEDBED • second 52M start and the cost of trying again |
+| [now·79](LEDGER.md?plain=1#L79) | 2026-12-28 15:00:48 UTC • SAILLOFT • preserving two skills on the same connections |
+| [now·85](LEDGER.md?plain=1#L85) | 2026-12-28 14:53:31 UTC • HAWSER • the recent writer drives the change at start one |
+| [now·91](LEDGER.md?plain=1#L91) | 2026-12-28 14:44:31 UTC • MIDSCENE and PLAINREAD • second independent start |
+| [now·97](LEDGER.md?plain=1#L97) | 2026-12-28 14:36:36 UTC • FARSHORE • restricting mixing and penalising rejected words did not pass |
+| [now·103](LEDGER.md?plain=1#L103) | 2026-12-28 14:30:20 UTC • PAPERCLIP • second start separates completion from silence |
+| [now·109](LEDGER.md?plain=1#L109) | 2026-12-28 14:13:55 UTC • POSTSCRIPT • sometimes a note takes the place of the requested story |
+| [now·115](LEDGER.md?plain=1#L115) | 2026-12-28 14:09:38 UTC • SAYSO • tenfold recombination fails the controlled test |
+| [now·121](LEDGER.md?plain=1#L121) | 2026-12-28 14:07:00 UTC • PLOTPOINT 2 • same story practice, uneven gain |
+| [now·127](LEDGER.md?plain=1#L127) | 2026-12-28 13:58:13 UTC • BALLAST • which instruction shaped the answer? TOWNHALL 2 CLI |
+| [now·135](LEDGER.md?plain=1#L135) | 2026-12-28 13:48:51 UTC • TOPMASTLIVE • check the words that survive a correction to internal recall |
+| [now·139](LEDGER.md?plain=1#L139) | 2026-12-28 13:45:37 UTC • TOPMAST • combining question direction and write history recovered all 31 primary misses |
+| [now·143](LEDGER.md?plain=1#L143) | 2026-12-28 13:37:38 UTC • PLAYROOM • pair the same tool with different requested outcomes |
+| [now·147](LEDGER.md?plain=1#L147) | 2026-12-28 13:35:24 UTC • FOREDECK • selecting an actual word rescues the cast, not the solution |
+| [now·151](LEDGER.md?plain=1#L151) | 2026-12-28 13:33:57 UTC • HAWSER • state exchange after moving the demonstration |
+| [now·155](LEDGER.md?plain=1#L155) | 2026-12-28 13:33:57 UTC • CARTPATH • acting on a supplied problem and finishing the ending |
+| [now·159](LEDGER.md?plain=1#L159) | 2026-12-28 13:29:30 UTC • CARGOLIVE • more recalled facts, limited follow-through |
+| [now·163](LEDGER.md?plain=1#L163) | 2026-12-28 13:25:35 UTC • SPLITREAD • blinded checks agree on a gain in the second start |
+| [now·167](LEDGER.md?plain=1#L167) | 2026-12-28 13:23:19 UTC • STANZA • local sentence context did not transfer consistently |
+| [now·171](LEDGER.md?plain=1#L171) | 2026-12-28 13:23:09 UTC • STREETCAR • second simulator start |
+| [now·175](LEDGER.md?plain=1#L175) | 2026-12-28 13:08:27 UTC • SEEDBED • more attempts seldom make a usable new solution |
+| [now·179](LEDGER.md?plain=1#L179) | 2026-12-28 13:08:26 UTC • KEELSON • availability survives while use is fragile |
+| [now·183](LEDGER.md?plain=1#L183) | 2026-12-28 13:08:26 UTC • SEAFARER • 52M free answers improve with the new instruction path |
+| [now·187](LEDGER.md?plain=1#L187) | 2026-12-28 12:56:46 UTC • MARKETDAY • more cross-turn completions on changed demonstrations |
+| [now·191](LEDGER.md?plain=1#L191) | 2026-12-28 12:47:40 UTC • HANGTAGLIVE • writing still trails the restored facts |
+| [now·195](LEDGER.md?plain=1#L195) | 2026-12-28 12:35:41 UTC • CARGO • useful protection on crowded memories, corrections still regress |
+| [now·201](LEDGER.md?plain=1#L201) | 2026-12-28 12:26:12 UTC • DOWNBEAT • encouragement can hurt refusal |
+| [now·205](LEDGER.md?plain=1#L205) | 2026-12-28 12:15:45 UTC • SWITCHMAN and HEADLAND • new command wiring and a held change of emphasis |
+| [now·211](LEDGER.md?plain=1#L211) | 2026-12-28 12:11:59 UTC • CAUSEWAY • every lost question now starts with the command |
+| [now·215](LEDGER.md?plain=1#L215) | 2026-12-28 11:54:44 UTC • Speak or withhold • second start of PITCHPIPE, CUEPOSTLIVE and BALLOTBOXLIVE |
+| [now·219](LEDGER.md?plain=1#L219) | 2026-12-28 11:42:21 UTC • TAGLINE • replayed words by context, promising on reversals, unsafe |
+| [now·223](LEDGER.md?plain=1#L223) | 2026-12-28 11:38:34 UTC • STOWAGER • strong recovery on the original six-hop failure |
+| [now·227](LEDGER.md?plain=1#L227) | 2026-12-28 11:33:59 UTC • STOWAGE • preserve unrelated readings while actually changing the route |
+| [now·231](LEDGER.md?plain=1#L231) | 2026-12-28 11:33:32 UTC • PAVILION • a first transfer to autonomous prose, control still fails |
+| [now·235](LEDGER.md?plain=1#L235) | 2026-12-28 11:29:22 UTC • LACQUER • two helpful changes to autonomous protection, cheaper one competitive |
+| [now·239](LEDGER.md?plain=1#L239) | 2026-12-28 11:24:52 UTC • WAYSTATION • added unrelated facts hurt even at four steps |
+| [now·243](LEDGER.md?plain=1#L243) | 2026-12-28 11:18:57 UTC • ROUNDABOUT • one-step score, repeated pulse, or anticipation |
+| [now·247](LEDGER.md?plain=1#L247) | 2026-12-28 11:10:39 UTC • LAMINATE • autonomous protection can also resist a real correction |
+| [now·251](LEDGER.md?plain=1#L251) | 2026-12-28 11:10:29 UTC • HALLPASSR • attention targets had a small effect, withdrawals still failed |
+| [now·255](LEDGER.md?plain=1#L255) | 2026-12-28 11:08:44 UTC • WORKORDER • second matched writer and blinded comparison |
+| [now·259](LEDGER.md?plain=1#L259) | 2026-12-28 11:00:52 UTC • INSCRIPTION • protect the old account while depositing a new link |
+| [now·263](LEDGER.md?plain=1#L263) | 2026-12-28 10:45:45 UTC • PLACARDR • some delayed errors are recoverable at reading |
+| [now·267](LEDGER.md?plain=1#L267) | 2026-12-28 10:43:11 UTC • HALLPASS • better choices on some withdrawals, substantial interference |
+| [now·271](LEDGER.md?plain=1#L271) | 2026-12-28 10:41:01 UTC • CONCOURSE • improved short replies, purpose still lost on return |
+| [now·275](LEDGER.md?plain=1#L275) | 2026-12-28 10:38:46 UTC • PLACARD • varied demonstrations help immediately, old skills still exposed |
+| [now·281](LEDGER.md?plain=1#L281) | 2026-12-28 10:24:54 UTC • PAPERCLIP and BRASSKEYLIVE • two different combinations |
+| [now·285](LEDGER.md?plain=1#L285) | 2026-12-28 10:21:39 UTC • SLUICER • when a useful assignment is suppressed |
+| [now·291](LEDGER.md?plain=1#L291) | 2026-12-28 10:14:51 UTC • FOUNDRY • second negative control, GOAHEAD first diagnostic stopped |
+| [now·297](LEDGER.md?plain=1#L297) | 2026-12-28 10:05:20 UTC • SLUICE • strong local evidence, weaker retention across turns |
+| [now·303](LEDGER.md?plain=1#L303) | 2026-12-28 09:56:09 UTC • RECASTR • correct choice is often weakened at the readout, SLUICE registered |
+| [now·307](LEDGER.md?plain=1#L307) | 2026-12-28 09:50:46 UTC • GOAHEAD • record the first proposal under matched stopping controls |
+| [now·311](LEDGER.md?plain=1#L311) | 2026-12-28 09:44:32 UTC • RECAST • the distance intervention misses the target on all starts, RECASTR registered |
+| [now·315](LEDGER.md?plain=1#L315) | 2026-12-28 09:38:40 UTC • PHRASING • two separable failures in the same writer, start 1 |
+| [now·319](LEDGER.md?plain=1#L319) | 2026-12-28 09:33:24 UTC • MIDSCENE and PLAINREAD • writing helps ordinary use but familiar plots dominate, 1 of 3 |
+| [now·325](LEDGER.md?plain=1#L325) | 2026-12-28 09:29:47 UTC • PLAINREAD • retrospective question before masked reading |
+| [now·329](LEDGER.md?plain=1#L329) | 2026-12-28 09:24:52 UTC • POCKETDESK • try the simulated hand on an editable request |
+| [now·333](LEDGER.md?plain=1#L333) | 2026-12-28 09:12:11 UTC • WORKLIGHT • second blinded reading and new displays |
+| [now·339](LEDGER.md?plain=1#L339) | 2026-12-28 08:59:36 UTC • STREETCAR • 408 turns through one synthetic hand |
+| [now·343](LEDGER.md?plain=1#L343) | 2026-12-28 08:50:55 UTC • COUNTERPOINT • second replay, MIDSCENE preparation |
+| [now·347](LEDGER.md?plain=1#L347) | 2026-12-28 08:45:31 UTC • PLOTPOINT • decision words and earlier skill gaps |
+| [now·351](LEDGER.md?plain=1#L351) | 2026-12-28 08:18:03 UTC • BRASSKEY • selective use recovers earlier answers internally, still misses withdrawals |
+| [now·355](LEDGER.md?plain=1#L355) | 2026-12-28 08:10:42 UTC • MARKETDAY • one-word answer into a related story under a new mapping |
+| [now·359](LEDGER.md?plain=1#L359) | 2026-12-28 08:03:44 UTC • HANGTAGLIVE • better retrieval carries into some stories, pressure trades away gains |
+| [now·363](LEDGER.md?plain=1#L363) | 2026-12-28 07:46:18 UTC • CARTPATH 1 • useful endings depend on wording |
+| [now·367](LEDGER.md?plain=1#L367) | 2026-12-28 07:42:43 UTC • JOINERYLIVE second writer • no replicated switching benefit |
+| [now·371](LEDGER.md?plain=1#L371) | 2026-12-28 07:33:43 UTC • DOWNBEAT first writer • pressure can help start the wrong answer |
+| [now·375](LEDGER.md?plain=1#L375) | 2026-12-28 07:29:18 UTC • SPLITREAD first masked audit • the same endings |
+| [now·379](LEDGER.md?plain=1#L379) | 2026-12-28 07:28:02 UTC • SPAREKEYLIVE first writer • separate demonstration and request |
+| [now·385](LEDGER.md?plain=1#L385) | 2026-12-28 07:18:41 UTC • CLOSEWORD and JOINERY • the punctuation effect did not repeat |
+| [now·389](LEDGER.md?plain=1#L389) | 2026-12-28 07:14:18 UTC • VIGNETTE • second start |
+| [now·393](LEDGER.md?plain=1#L393) | 2026-12-28 07:13:08 UTC • HANGTAGR • stronger competition restores opposed triples in start 1 |
+| [now·397](LEDGER.md?plain=1#L397) | 2026-12-28 07:05:25 UTC • HANGTAG • two ways to restore information under an intervention |
+| [now·401](LEDGER.md?plain=1#L401) | 2026-12-28 07:00:24 UTC • SPAREKEYLIVE and DOWNBEAT • registered, waiting for the author |
+| [now·405](LEDGER.md?plain=1#L405) | 2026-12-28 06:59:28 UTC • TOWNHALL • offline trial verified |
+| [now·409](LEDGER.md?plain=1#L409) | 2026-12-28 06:57:34 UTC • INTARSIA • second start |
+| [now·413](LEDGER.md?plain=1#L413) | 2026-12-28 06:57:34 UTC • BELLWIRE • decisions that did not become stories |
+| [now·417](LEDGER.md?plain=1#L417) | 2026-12-28 06:51:20 UTC • SPAREKEYR • delayed assignment used, other messages disturbed |
+| [now·421](LEDGER.md?plain=1#L421) | 2026-12-28 06:43:39 UTC • FOLLOWSPOTLIVE • second repeat |
+| [now·425](LEDGER.md?plain=1#L425) | 2026-12-28 06:43:39 UTC • TOWNHALL • one file, restored synthetic visit |
+| [now·429](LEDGER.md?plain=1#L429) | 2026-12-28 06:37:15 UTC • SPAREKEY • new memory result under a closed gate |
+| [now·433](LEDGER.md?plain=1#L433) | 2026-12-28 06:25:56 UTC • BILLFOLDR • misplaced writes and a separate permission failure |
+| [now·437](LEDGER.md?plain=1#L437) | 2026-12-28 06:21:30 UTC • BALLOTBOXR, BALLOTBOXLIVE, BILLFOLD • one writer, conditions for acting |
+| [now·441](LEDGER.md?plain=1#L441) | 2026-12-28 06:17:06 UTC • CUEPOSTLIVE • 48 immediate answers, nine later losses |
+| [now·445](LEDGER.md?plain=1#L445) | 2026-12-28 06:08:22 UTC • WORKORDER and PITCHPIPE • goal vs tool and the cost of the first command |
+| [now·449](LEDGER.md?plain=1#L449) | 2026-12-28 06:06:42 UTC • BALLOTBOX • command position and an order confound |
+| [now·453](LEDGER.md?plain=1#L453) | 2026-12-28 05:59:59 UTC • BALLOTBOXLIVE • register one integration diagnostic before reading the command outcomes |
+| [now·457](LEDGER.md?plain=1#L457) | 2026-12-28 05:52:32 UTC • CUEPOSTR 123 • changing lessons alone did not fix terminal preference |
+| [now·461](LEDGER.md?plain=1#L461) | 2026-12-28 05:48:56 UTC • BALLOTBOX • registered after the practice shortcut |
+| [now·465](LEDGER.md?plain=1#L465) | 2026-12-28 05:44:57 UTC • CUEPOSTR • two orders at the same exposure |
+| [now·469](LEDGER.md?plain=1#L469) | 2026-12-28 05:43:23 UTC • CUEPOST 123 • preference adapted, order and old skills failed |
+| [now·473](LEDGER.md?plain=1#L473) | 2026-12-28 05:37:25 UTC • CUEPOST • registered at fixed width |
+| [now·477](LEDGER.md?plain=1#L477) | 2026-12-28 05:34:04 UTC • PITCHPIPE • registered after the first observed routing errors |
+| [now·481](LEDGER.md?plain=1#L481) | 2026-12-28 05:33:23 UTC • SWITCHPLATELIVE 1, TAILGATE 123, WORKORDER preflight |
+| [now·485](LEDGER.md?plain=1#L485) | 2026-12-28 05:21:07 UTC • FOUNDRY • identical exposure with changing demonstrations did not deliver composed stories |
+| [now·489](LEDGER.md?plain=1#L489) | 2026-12-28 05:18:01 UTC • SWITCHPLATER • narrow calibration trades intended responses for fewer erroneous reads |
+| [now·493](LEDGER.md?plain=1#L493) | 2026-12-28 05:15:45 UTC • SWITCHPLATE • demonstrated rules reach the correct internal contacts |
+| [now·497](LEDGER.md?plain=1#L497) | 2026-12-28 04:55:17 UTC • WORKLIGHT • first controlled reference and purpose comparison |
+| [now·501](LEDGER.md?plain=1#L501) | 2026-12-28 04:50:14 UTC • JOINERYLIVE • internal reversals failed to transfer reliably into writing |
+| [now·505](LEDGER.md?plain=1#L505) | 2026-12-28 04:32:37 UTC • WORKLIGHT • separate the cause of unusable proposals before changing the writer |
+| [now·509](LEDGER.md?plain=1#L509) | 2026-12-28 04:31:32 UTC • SETTYPE and FAIRCOPY • delivered short answers, no better stories |
+| [now·513](LEDGER.md?plain=1#L513) | 2026-12-28 04:27:44 UTC • JOINERY • repair of one late choice exposed withdrawal loss |
+| [now·517](LEDGER.md?plain=1#L517) | 2026-12-28 04:16:16 UTC • JOINERY • punctuation lesson registered |
+| [now·521](LEDGER.md?plain=1#L521) | 2026-12-28 04:15:35 UTC • SIEVE failed, CLOSEWORD start 1 localised a separate loss |
+| [now·525](LEDGER.md?plain=1#L525) | 2026-12-28 04:11:53 UTC • COUNTERPOINT start 1 • new solutions absent under all four draws |
+| [now·529](LEDGER.md?plain=1#L529) | 2026-12-28 04:07:28 UTC • VIGNETTE first start • failed gate, CLOSEWORD registered |
+| [now·533](LEDGER.md?plain=1#L533) | 2026-12-28 03:58:03 UTC • SIEVE • registered a causal relevance gate |
+| [now·537](LEDGER.md?plain=1#L537) | 2026-12-28 03:56:05 UTC • UNDERLAY • calibrated read, both deposits failed |
+| [now·541](LEDGER.md?plain=1#L541) | 2026-12-28 03:41:17 UTC • First two SETTYPE returns, FULLSPAN, VIGNETTE and response selection |
+| [now·547](LEDGER.md?plain=1#L547) | 2026-12-28 03:09:29 UTC • FULLSPAN • extend the earlier lessons without increasing capacity |
+| [now·551](LEDGER.md?plain=1#L551) | 2026-12-28 03:07:47 UTC • BRIDLE • one additional current protected a later withdrawal |
+| [now·555](LEDGER.md?plain=1#L555) | 2026-12-28 02:55:00 UTC • HASP • a teaching gain with a cancellation cost |
+| [now·559](LEDGER.md?plain=1#L559) | 2026-12-28 02:49:50 UTC • LEADOFF • changing the opening also changed what the grader could see |
+| [now·563](LEDGER.md?plain=1#L563) | 2026-12-28 02:39:08 UTC • 52M delivery, new meanings and selecting a goal |
+| [now·571](LEDGER.md?plain=1#L571) | 2026-12-28 01:57:56 UTC • Selection, release and first decisions • STAYSTITCH to LEADOFF |
+| [now·577](LEDGER.md?plain=1#L577) | 2026-12-28 01:09:01 UTC • TWINLAMPR alternatives • FOLLOWSPOTLIVE • second wording checks |
+| [now·581](LEDGER.md?plain=1#L581) | 2026-12-28 00:50:15 UTC • ENDCAP admits a simulator replay. A delayed choice still fails |
+| [now·587](LEDGER.md?plain=1#L587) | 2026-12-28 00:12:00 UTC • RECOAT and FALLLINE • complete across three starts |
+| [now·591](LEDGER.md?plain=1#L591) | 2026-12-27 23:57:27 UTC • SPOTLIGHT, USHER and ECHOQUILL • selection, delivery and feedback |
+| [now·595](LEDGER.md?plain=1#L595) | 2026-12-27 23:44:46 UTC • SERIF • test a narrower continuation signal |
+| [now·599](LEDGER.md?plain=1#L599) | 2026-12-27 23:43:09 UTC • OFFPRINT and MIDWORD • corrected interpretation and protected openings |
+| [now·603](LEDGER.md?plain=1#L603) | 2026-12-27 23:34:31 UTC • LOANWORD • transfer and loss on different kinds of definitions |
+| [now·607](LEDGER.md?plain=1#L607) | 2026-12-27 23:29:01 UTC • SPOTLIGHT • isolate selective deposits from later replacement |
+| [now·611](LEDGER.md?plain=1#L611) | 2026-12-27 23:25:23 UTC • OVERTURE • first author, both teaching methods miss |
+| [now·615](LEDGER.md?plain=1#L615) | 2026-12-27 23:17:51 UTC • Independent request-label checks and USHER preflight |
+| [now·619](LEDGER.md?plain=1#L619) | 2026-12-27 23:12:58 UTC • GUESTPASS • carry inhibits through multiple questions, also inhibits valid requests |
+| [now·623](LEDGER.md?plain=1#L623) | 2026-12-27 23:11:41 UTC • OFFPRINT • retrospective score |
+| [now·627](LEDGER.md?plain=1#L627) | 2026-12-27 23:07:39 UTC • OFFPRINT • same observations, correct assignments |
+| [now·631](LEDGER.md?plain=1#L631) | 2026-12-27 23:07:02 UTC • Correction • withdraw the language interpretation of the quotation scores |
+| [now·635](LEDGER.md?plain=1#L635) | 2026-12-27 23:00:32 UTC • HEADLINE • does a wording benefit move with a shared current? |
+| [now·639](LEDGER.md?plain=1#L639) | 2026-12-27 22:57:48 UTC • CROSSFADE • interactions help some four-way requests |
+| [now·643](LEDGER.md?plain=1#L643) | 2026-12-27 22:51:17 UTC • GUESTPASS • keep track of whether the owner taught this term |
+| [now·647](LEDGER.md?plain=1#L647) | 2026-12-27 22:50:19 UTC • HEIRLOOM • retain stopping during practice |
+| [now·651](LEDGER.md?plain=1#L651) | 2026-12-27 22:39:25 UTC • LOANWORD • wording diversity × supervision of the write |
+| [now·655](LEDGER.md?plain=1#L655) | 2026-12-27 22:37:51 UTC • VOUCH • current distinguishes missing names from many actual lessons |
+| [now·659](LEDGER.md?plain=1#L659) | 2026-12-27 22:32:08 UTC • CROSSFADE • match a local and message-wide signal in the mixing floor |
+| [now·663](LEDGER.md?plain=1#L663) | 2026-12-27 22:31:39 UTC • FOOTLIGHTSR • words change under moving quotation marks, polarity fails |
+| [now·667](LEDGER.md?plain=1#L667) | 2026-12-27 22:25:33 UTC • VOUCH • distinguish missing support from failure to abstain |
+| [now·671](LEDGER.md?plain=1#L671) | 2026-12-27 22:24:42 UTC • GUESTBOOK and BACKSTAGE • first 52M author replays |
+| [now·675](LEDGER.md?plain=1#L675) | 2026-12-27 22:16:32 UTC • MIDWORD • try reversing relay drift only while a reply is live |
+| [now·679](LEDGER.md?plain=1#L679) | 2026-12-27 22:15:55 UTC • FALLLINE • the relay can lose a word after the reply starts |
+| [now·683](LEDGER.md?plain=1#L683) | 2026-12-27 22:08:28 UTC • Register FALLLINE • separate starting a reply from finishing it |
+| [now·687](LEDGER.md?plain=1#L687) | 2026-12-27 22:03:32 UTC • Register FOOTLIGHTSR • edges versus redundant cues |
+| [now·691](LEDGER.md?plain=1#L691) | 2026-12-27 22:01:27 UTC • FOOTLIGHTS • 96 quotation swaps invisible on Lines |
+| [now·695](LEDGER.md?plain=1#L695) | 2026-12-27 21:58:35 UTC • Register FOOTLIGHTS • a quote can reverse a request |
+| [now·699](LEDGER.md?plain=1#L699) | 2026-12-27 21:57:26 UTC • BATONR • gains on familiar clauses, quote errors on new ones |
+| [now·703](LEDGER.md?plain=1#L703) | 2026-12-27 21:50:24 UTC • Register OVERTURE • teach the first choice |
+| [now·707](LEDGER.md?plain=1#L707) | 2026-12-27 21:49:22 UTC • FIRSTBAR • small early shift, opposing stories mostly agree |
+| [now·711](LEDGER.md?plain=1#L711) | 2026-12-27 21:46:25 UTC • RECOAT • first start improved lengths, lost silence |
+| [now·715](LEDGER.md?plain=1#L715) | 2026-12-27 21:45:55 UTC • PINSTRIPE • remembering a definition at two distances |
+| [now·719](LEDGER.md?plain=1#L719) | 2026-12-27 21:40:34 UTC • JACKET • dropping the new relay rescued 68 whole visits |
+| [now·723](LEDGER.md?plain=1#L723) | 2026-12-27 21:29:20 UTC • FOYER first • little change of purpose |
+| [now·727](LEDGER.md?plain=1#L727) | 2026-12-27 21:17:31 UTC • BATONR • scope of later withdrawal |
+| [now·731](LEDGER.md?plain=1#L731) | 2026-12-27 21:09:31 UTC • BATON • first approval versus last |
+| [now·735](LEDGER.md?plain=1#L735) | 2026-12-27 20:57:16 UTC • LENGTHWISE • the same words in another order |
+| [now·739](LEDGER.md?plain=1#L739) | 2026-12-27 20:47:31 UTC • QUARRY • second matched start |
+| [now·743](LEDGER.md?plain=1#L743) | 2026-12-27 20:42:14 UTC • WORDSPOT • opposite requests assessed with the choice hidden |
+| [now·747](LEDGER.md?plain=1#L747) | 2026-12-27 20:34:00 UTC • NAMEPLATE • test the author next |
+| [now·751](LEDGER.md?plain=1#L751) | 2026-12-27 20:28:13 UTC • COUNTERPART • crossed requests help some questions, do not hold through the account |
+| [now·755](LEDGER.md?plain=1#L755) | 2026-12-27 20:22:58 UTC • Register LENGTHWISE • a word can be inside the permitted reach yet outside the practised reach |
+| [now·759](LEDGER.md?plain=1#L759) | 2026-12-27 20:17:50 UTC • Register JACKET • test the three changes behind shorter answers |
+| [now·763](LEDGER.md?plain=1#L763) | 2026-12-27 20:17:30 UTC • FRONTPORCH • a clear retention failure on invented names |
+| [now·767](LEDGER.md?plain=1#L767) | 2026-12-27 20:10:43 UTC • Register NAMEPLATE • can the selector learn to distinguish a new label from a reference back? |
+| [now·771](LEDGER.md?plain=1#L771) | 2026-12-27 20:10:14 UTC • GUESTWORD • much less confusion, one start still exceeds the limit |
+| [now·775](LEDGER.md?plain=1#L775) | 2026-12-27 20:03:12 UTC • WORDSPOT delivery • spelling gains reach the prose, intended use still weak |
+| [now·779](LEDGER.md?plain=1#L779) | 2026-12-27 19:57:24 UTC • FOYER • registered two speeds for a return from the owner's message |
+| [now·783](LEDGER.md?plain=1#L783) | 2026-12-27 19:56:49 UTC • LIBRETTO 1 • evidence about the request weakens before the first word |
+| [now·787](LEDGER.md?plain=1#L787) | 2026-12-27 19:52:11 UTC • ENDCAP • registered repairing words that stop early |
+| [now·791](LEDGER.md?plain=1#L791) | 2026-12-27 19:49:45 UTC • GUESTWORD • registered when to return to an earlier subject |
+| [now·795](LEDGER.md?plain=1#L795) | 2026-12-27 19:49:44 UTC • BYNAMER • the previous subject helped and sometimes intruded |
+| [now·799](LEDGER.md?plain=1#L799) | 2026-12-27 19:48:25 UTC • PLAYHOUSE • 264 simulator turns, seven stories gained and seven other visits lost |
+| [now·803](LEDGER.md?plain=1#L803) | 2026-12-27 19:36:59 UTC • LIBRETTO • registered separating the owner's request from what gets written |
+| [now·807](LEDGER.md?plain=1#L807) | 2026-12-27 19:28:50 UTC • BYNAMER • registered a second look at the subject |
+| [now·811](LEDGER.md?plain=1#L811) | 2026-12-27 19:28:18 UTC • STANDDOWN • failed the withdrawal and retention gates |
+| [now·815](LEDGER.md?plain=1#L815) | 2026-12-27 19:27:03 UTC • BYNAME • can follow new definitions, failed to retain the subject across ordinary questions |
+| [now·819](LEDGER.md?plain=1#L819) | 2026-12-27 19:13:41 UTC • BYNAME • preflight count corrected before update one |
+| [now·823](LEDGER.md?plain=1#L823) | 2026-12-27 19:11:11 UTC • BYNAME • teach a word, then ask the writer to reason with it |
+| [now·827](LEDGER.md?plain=1#L827) | 2026-12-27 19:02:52 UTC • WORDSPOT • internal gain, delivery activated |
+| [now·831](LEDGER.md?plain=1#L831) | 2026-12-27 19:02:51 UTC • PLAYHOUSE • all direct writer replays, simulator admitted |
+| [now·835](LEDGER.md?plain=1#L835) | 2026-12-27 18:57:18 UTC • FRONTPORCH • new conversations before further teaching |
+| [now·839](LEDGER.md?plain=1#L839) | 2026-12-27 18:54:16 UTC • PLAYHOUSE • supplementary reading protocol |
+| [now·843](LEDGER.md?plain=1#L843) | 2026-12-27 18:45:30 UTC • COUNTERPART registered • sharing the question frame across two opposite requests |
+| [now·847](LEDGER.md?plain=1#L847) | 2026-12-27 18:44:33 UTC • TOPSAIL failed • the right object can lead to the wrong kind of answer |
+| [now·851](LEDGER.md?plain=1#L851) | 2026-12-27 18:40:02 UTC • PLAYHOUSE second start • reviewed 39 vs 39, 15 vs 15 opposed pairs |
+| [now·855](LEDGER.md?plain=1#L855) | 2026-12-27 18:33:56 UTC • BACKSTAGE registered • the writer's own choice of event |
+| [now·859](LEDGER.md?plain=1#L859) | 2026-12-27 18:19:11 UTC • WORDSPOT registered • favour a previously associated word |
+| [now·863](LEDGER.md?plain=1#L863) | 2026-12-27 18:19:11 UTC • PROMPTBOOK complete • changed the answer, seldom as requested |
+| [now·867](LEDGER.md?plain=1#L867) | 2026-12-27 18:12:55 UTC • PLAYHOUSE • first paired writer and masked check |
+| [now·871](LEDGER.md?plain=1#L871) | 2026-12-27 18:11:09 UTC • STANDDOWN registered • can the request be revised twice? |
+| [now·875](LEDGER.md?plain=1#L875) | 2026-12-27 18:01:18 UTC • STAGECALL registered • give the request a shorter path while the writer speaks |
+| [now·879](LEDGER.md?plain=1#L879) | 2026-12-27 17:53:18 UTC • PROMPTBOOK • registered owner-directed alternatives for the same tool |
+| [now·883](LEDGER.md?plain=1#L883) | 2026-12-27 17:50:39 UTC • KEYSTONE • six writers, consistent gain on familiar problems only |
+| [now·887](LEDGER.md?plain=1#L887) | 2026-12-27 17:47:17 UTC • CORKBOARD and WATCHWORD • 12 readers replayed each, permission still unreliable |
+| [now·891](LEDGER.md?plain=1#L891) | 2026-12-27 17:39:41 UTC • TOPSAIL • registered selective command currents before fitting |
+| [now·895](LEDGER.md?plain=1#L895) | 2026-12-27 17:34:35 UTC • BOOKCLOTH and ERRAND • all six frozen writers complete, no adoption |
+| [now·899](LEDGER.md?plain=1#L899) | 2026-12-27 17:23:27 UTC • CORKBOARD registered • exchange four parts of an owner's request |
+| [now·903](LEDGER.md?plain=1#L903) | 2026-12-27 17:23:26 UTC • WORDBRIDGE ended • the circuit learnt the clauses, little independent advantage |
+| [now·907](LEDGER.md?plain=1#L907) | 2026-12-27 17:17:28 UTC • PLAYHOUSE registered • teach a whole conversation with the same words moved |
+| [now·911](LEDGER.md?plain=1#L911) | 2026-12-27 17:12:16 UTC • KEYSTONE second start • registration stands, placement comparison misses |
+| [now·915](LEDGER.md?plain=1#L915) | 2026-12-27 17:12:15 UTC • MUSICDESK ended • delivery survived, full tasks failed |
+| [now·919](LEDGER.md?plain=1#L919) | 2026-12-27 17:02:29 UTC • ECHOQUILL • registration before intervention |
+| [now·923](LEDGER.md?plain=1#L923) | 2026-12-27 16:54:28 UTC • WATCHWORD • registration before fitting |
+| [now·927](LEDGER.md?plain=1#L927) | 2026-12-27 16:51:49 UTC • DISTAFF • all three writing comparisons replayed |
+| [now·931](LEDGER.md?plain=1#L931) | 2026-12-27 16:42:58 UTC • RIVERBED • selective evidence restored the answer and exposed wrong subjects |
+| [now·935](LEDGER.md?plain=1#L935) | 2026-12-27 16:41:04 UTC • WORDBRIDGE • registration before training |
+| [now·939](LEDGER.md?plain=1#L939) | 2026-12-27 16:39:55 UTC • KEYSTONE • first 52M practice-order comparison |
+| [now·943](LEDGER.md?plain=1#L943) | 2026-12-27 16:39:02 UTC • TWINLOCK • subject tracking still depends on how the question is put |
+| [now·947](LEDGER.md?plain=1#L947) | 2026-12-27 16:29:32 UTC • RIVERBED • register a frozen routing intervention |
+| [now·951](LEDGER.md?plain=1#L951) | 2026-12-27 16:23:27 UTC • QUILTR • locate the suppressed answers before changing the mixer |
+| [now·957](LEDGER.md?plain=1#L957) | 2026-12-27 16:20:20 UTC • QUILTR • no admission • register a frozen follow-up diagnosis |
+| [now·963](LEDGER.md?plain=1#L963) | 2026-12-27 16:18:39 UTC • ARCHWAY • second author replay |
+| [now·967](LEDGER.md?plain=1#L967) | 2026-12-27 16:12:37 UTC • MULLING • register a frozen look at response time |
+| [now·971](LEDGER.md?plain=1#L971) | 2026-12-27 15:57:49 UTC • TWINLOCK • register an independent command test |
+| [now·975](LEDGER.md?plain=1#L975) | 2026-12-27 15:48:51 UTC • KEYSTONE • register before training |
+| [now·979](LEDGER.md?plain=1#L979) | 2026-12-27 15:46:56 UTC • QUARRY and MUSICDESK • first masked stories and further whole visits |
+| [now·985](LEDGER.md?plain=1#L985) | 2026-12-27 15:40:14 UTC • QUILT • stopped before execution. QUILTR • register one revision |
+| [now·991](LEDGER.md?plain=1#L991) | 2026-12-27 15:32:42 UTC • QUILT • first internal replay, freeze the error breakdown |
+| [now·997](LEDGER.md?plain=1#L997) | 2026-12-27 15:11:58 UTC • REED and MUSICDESK • where visits first failed |
+| [now·1001](LEDGER.md?plain=1#L1001) | 2026-12-27 15:05:07 UTC • SPLICE • first start, blinded donor interventions replayed |
+| [now·1005](LEDGER.md?plain=1#L1005) | 2026-12-27 15:05:07 UTC • BOOKCLOTH and ERRAND • second writer, both selectors, full repeats |
+| [now·1009](LEDGER.md?plain=1#L1009) | 2026-12-27 15:05:06 UTC • QUILT • lessons checked, local CPU fitting |
+| [now·1013](LEDGER.md?plain=1#L1013) | 2026-12-27 14:51:01 UTC • QUILT • joint request experiment registered |
+| [now·1017](LEDGER.md?plain=1#L1017) | 2026-12-27 14:48:16 UTC • DISTAFF • second full comparison; SPLICE frozen |
+| [now·1021](LEDGER.md?plain=1#L1021) | 2026-12-27 14:43:47 UTC • SPLICE • same question and state before the first word |
+| [now·1025](LEDGER.md?plain=1#L1025) | 2026-12-27 14:42:18 UTC • QUARRY • two courses matched and held material fixed |
+| [now·1029](LEDGER.md?plain=1#L1029) | 2026-12-27 14:26:49 UTC • ARCHWAY, ARCHWAYR and REED • both sides of a contrast still needed |
+| [now·1033](LEDGER.md?plain=1#L1033) | 2026-12-27 14:14:37 UTC • QUARRY • fixed 52M two by two registered |
+| [now·1037](LEDGER.md?plain=1#L1037) | 2026-12-27 14:12:20 UTC • ERRAND and MARQUETRY • first exam and replay |
+| [now·1041](LEDGER.md?plain=1#L1041) | 2026-12-27 14:00:03 UTC • ERRAND • check narrative cause separately |
+| [now·1045](LEDGER.md?plain=1#L1045) | 2026-12-27 13:58:47 UTC • ARCHWAYR • materials and controls locked |
+| [now·1049](LEDGER.md?plain=1#L1049) | 2026-12-27 13:54:17 UTC • ARCHWAYR • one teaching revision on unchanged hardware |
+| [now·1053](LEDGER.md?plain=1#L1053) | 2026-12-27 13:51:34 UTC • BOOKCLOTH • first spoken comparison, reverse indexing repaired |
+| [now·1057](LEDGER.md?plain=1#L1057) | 2026-12-27 13:51:33 UTC • ARCHWAY • start and stop work, new instructions fail |
+| [now·1061](LEDGER.md?plain=1#L1061) | 2026-12-27 13:43:23 UTC • VIADUCTR • all three pass the supplied-start test |
+| [now·1065](LEDGER.md?plain=1#L1065) | 2026-12-27 13:38:23 UTC • ARCHWAY • exact lesson and read controls frozen |
+| [now·1069](LEDGER.md?plain=1#L1069) | 2026-12-27 13:30:43 UTC • ARCHWAY • register a learned question and stop signal, conditional free author |
+| [now·1073](LEDGER.md?plain=1#L1073) | 2026-12-27 13:22:00 UTC • VIADUCTR • register one revision, no architecture change |
+| [now·1077](LEDGER.md?plain=1#L1077) | 2026-12-27 13:20:10 UTC • VIADUCT • four steps can help, uneven across starts |
+| [now·1081](LEDGER.md?plain=1#L1081) | 2026-12-27 13:18:00 UTC • BOOKCLOTH • both signals matter before generation |
+| [now·1085](LEDGER.md?plain=1#L1085) | 2026-12-27 13:16:33 UTC • REED • first start passed narrow non-story gate, failed writing |
+| [now·1089](LEDGER.md?plain=1#L1089) | 2026-12-27 13:10:44 UTC • LATCHKEY • same memory, more usable words, uneven transfer |
+| [now·1093](LEDGER.md?plain=1#L1093) | 2026-12-27 13:08:08 UTC • BOOKCLOTH • register, no new fit |
+| [now·1097](LEDGER.md?plain=1#L1097) | 2026-12-27 13:02:50 UTC • MARQUETRY • admits free language, extra pathway misses the advantage required |
+| [now·1101](LEDGER.md?plain=1#L1101) | 2026-12-27 12:59:43 UTC • THREADER2 • strong causal subject memory, fresh exchange gate failed |
+| [now·1105](LEDGER.md?plain=1#L1105) | 2026-12-27 12:47:49 UTC • Register VIADUCT • following a longer association |
+| [now·1109](LEDGER.md?plain=1#L1109) | 2026-12-27 12:38:19 UTC • Register MARQUETRY • choosing a task when both subjects are familiar |
+| [now·1113](LEDGER.md?plain=1#L1113) | 2026-12-27 12:34:39 UTC • TREADLE, BUTTONHOLE • all starts and replay |
+| [now·1117](LEDGER.md?plain=1#L1117) | 2026-12-27 12:32:24 UTC • LATCHKEY • strong improvement in where to look for a new word |
+| [now·1121](LEDGER.md?plain=1#L1121) | 2026-12-27 12:25:09 UTC • LATCHKEY register • word competition and existing associations |
+| [now·1125](LEDGER.md?plain=1#L1125) | 2026-12-27 12:21:53 UTC • CANTICLE • direct instruction helps, many incoherent uses, old stories worse |
+| [now·1129](LEDGER.md?plain=1#L1129) | 2026-12-27 12:19:46 UTC • THREADER2 admitted all authors and REED, independent question test failed |
+| [now·1133](LEDGER.md?plain=1#L1133) | 2026-12-27 12:12:19 UTC • REED • conditional simulated typing study |
+| [now·1137](LEDGER.md?plain=1#L1137) | 2026-12-27 12:07:47 UTC • MUSICDESK • two further serial trials |
+| [now·1141](LEDGER.md?plain=1#L1141) | 2026-12-27 12:05:55 UTC • THREADER2 • four references per practice batch |
+| [now·1145](LEDGER.md?plain=1#L1145) | 2026-12-27 12:01:56 UTC • THREADER • admission failed, no free-generation score |
+| [now·1149](LEDGER.md?plain=1#L1149) | 2026-12-27 11:55:24 UTC • BATISTE and SKEIN • first matched histories |
+| [now·1153](LEDGER.md?plain=1#L1153) | 2026-12-27 11:49:15 UTC • UPBEATR • first free author test, including unwanted speech |
+| [now·1157](LEDGER.md?plain=1#L1157) | 2026-12-27 11:48:35 UTC • THREADER • holding a subject across turns |
+| [now·1161](LEDGER.md?plain=1#L1161) | 2026-12-27 11:44:54 UTC • TREADLE and BUTTONHOLE • second start |
+| [now·1165](LEDGER.md?plain=1#L1165) | 2026-12-27 11:43:01 UTC • UPBEATR • unseen transfer gate failed |
+| [now·1169](LEDGER.md?plain=1#L1169) | 2026-12-27 11:41:53 UTC • UPBEATR • admission cleared on the reused check |
+| [now·1173](LEDGER.md?plain=1#L1173) | 2026-12-27 11:38:42 UTC • MUSICDESK • Carry 1 |
+| [now·1177](LEDGER.md?plain=1#L1177) | 2026-12-27 11:33:01 UTC • CANTICLE • second start, partial |
+| [now·1181](LEDGER.md?plain=1#L1181) | 2026-12-27 11:32:15 UTC • UPBEATR • one course revision before fitting |
+| [now·1185](LEDGER.md?plain=1#L1185) | 2026-12-27 11:27:18 UTC • UPBEAT • fail before running the integrated author |
+| [now·1189](LEDGER.md?plain=1#L1189) | 2026-12-27 11:19:49 UTC • UPBEAT • courses verified before fitting |
+| [now·1193](LEDGER.md?plain=1#L1193) | 2026-12-27 11:15:26 UTC • UPBEAT • registered for a source and speaking test |
+| [now·1197](LEDGER.md?plain=1#L1197) | 2026-12-27 11:10:44 UTC • BUTTONHOLE • diagnose beginnings and illegal symbols |
+| [now·1201](LEDGER.md?plain=1#L1201) | 2026-12-27 11:10:24 UTC • TREADLE • first independent free-answer comparison |
+| [now·1205](LEDGER.md?plain=1#L1205) | 2026-12-27 11:08:50 UTC • MUSICDESK • first pack admitted |
+| [now·1209](LEDGER.md?plain=1#L1209) | 2026-12-27 11:04:03 UTC • MUSICDESK • registered for the actual simulated keyboard |
+| [now·1213](LEDGER.md?plain=1#L1213) | 2026-12-27 10:58:25 UTC • CANTICLE • first two fits, partial |
+| [now·1217](LEDGER.md?plain=1#L1217) | 2026-12-27 10:51:42 UTC • SKEIN • registered before any BATISTE score |
+| [now·1221](LEDGER.md?plain=1#L1221) | 2026-12-27 10:47:39 UTC • BATISTE • timing clarification before testing |
+| [now·1225](LEDGER.md?plain=1#L1225) | 2026-12-27 10:42:58 UTC • BATISTE • combine instruction order with word continuity |
+| [now·1229](LEDGER.md?plain=1#L1229) | 2026-12-27 10:38:46 UTC • TREADLE • six output corrections fitted |
+| [now·1233](LEDGER.md?plain=1#L1233) | 2026-12-27 10:31:25 UTC • FARTHREADR • genuinely improved the easier reversal, failed the harder transfer |
+| [now·1237](LEDGER.md?plain=1#L1237) | 2026-12-27 10:27:34 UTC • TREADLE • course, trace and zero-start checks |
+| [now·1241](LEDGER.md?plain=1#L1241) | 2026-12-27 10:21:17 UTC • TREADLE • continuity in the learned spelling current |
+| [now·1245](LEDGER.md?plain=1#L1245) | 2026-12-27 10:20:25 UTC • FARTHREAD • the handoff from word selection to speaking |
+| [now·1249](LEDGER.md?plain=1#L1249) | 2026-12-27 10:17:24 UTC • DICTION • premature endings meet the diagnostic threshold |
+| [now·1253](LEDGER.md?plain=1#L1253) | 2026-12-27 10:14:16 UTC • DICTION • where did the writer diverge from the available spelling? |
+| [now·1257](LEDGER.md?plain=1#L1257) | 2026-12-27 10:14:15 UTC • MASQUERADE • the contacts often already contain both words |
+| [now·1261](LEDGER.md?plain=1#L1261) | 2026-12-27 10:09:36 UTC • MASQUERADE • a controlled check of unfamiliar names |
+| [now·1265](LEDGER.md?plain=1#L1265) | 2026-12-27 10:02:37 UTC • BREAKWATER • late generalisation stabilised on the original task |
+| [now·1269](LEDGER.md?plain=1#L1269) | 2026-12-27 09:46:35 UTC • CROSSFEED registered • controlled intent swaps and duration |
+| [now·1273](LEDGER.md?plain=1#L1273) | 2026-12-27 09:42:03 UTC • DISTAFF • all three pass the narrow preparatory test |
+| [now·1277](LEDGER.md?plain=1#L1277) | 2026-12-27 09:34:37 UTC • DISTAFF registered • timing of a learned action and consequence current |
+| [now·1281](LEDGER.md?plain=1#L1281) | 2026-12-27 09:31:59 UTC • LOOMDESK Mixed • six checkpoint profiles now independently replayed |
+| [now·1285](LEDGER.md?plain=1#L1285) | 2026-12-27 09:27:38 UTC • CLAPPER • reworded problems often separable under incident labels |
+| [now·1289](LEDGER.md?plain=1#L1289) | 2026-12-27 09:25:47 UTC • CLAPPER registered • what can be read in the problem sentence? |
+| [now·1293](LEDGER.md?plain=1#L1293) | 2026-12-27 09:21:51 UTC • FARTHREAD • six fits replayed, full selection failed |
+| [now·1297](LEDGER.md?plain=1#L1297) | 2026-12-27 09:12:52 UTC • STORYFORK Mixed • proceed with CANTICLE on the same local budget |
+| [now·1301](LEDGER.md?plain=1#L1301) | 2026-12-27 09:11:18 UTC • FARTHREADR registered • same correct words in more varied contexts |
+| [now·1305](LEDGER.md?plain=1#L1305) | 2026-12-27 09:07:22 UTC • COMMONROOM and SHUTTLE • earlier comparisons complete |
+| [now·1309](LEDGER.md?plain=1#L1309) | 2026-12-27 09:04:59 UTC • PATCHWORK • order helped a little, failed all three starts |
+| [now·1313](LEDGER.md?plain=1#L1313) | 2026-12-27 08:41:48 UTC • PATCHWORK first matched pair and FARTHREAD first contact result |
+| [now·1317](LEDGER.md?plain=1#L1317) | 2026-12-27 08:39:25 UTC • FARTHREAD • register the two position controls before the free exam |
+| [now·1321](LEDGER.md?plain=1#L1321) | 2026-12-27 08:31:37 UTC • FARTHREAD registered • resolve distant choices inside the mixing floor |
+| [now·1325](LEDGER.md?plain=1#L1325) | 2026-12-27 08:26:52 UTC • LOOMROOM • in-memory simulation available |
+| [now·1329](LEDGER.md?plain=1#L1329) | 2026-12-27 08:16:03 UTC • FOREGO registered • when does a matched request release an answer? |
+| [now·1333](LEDGER.md?plain=1#L1333) | 2026-12-27 08:10:29 UTC • STORYFORK frozen writers and LOOMDESK Focus • fail |
+| [now·1337](LEDGER.md?plain=1#L1337) | 2026-12-27 08:01:47 UTC • CROSSWEAVER • carry the new writer through an interruption |
+| [now·1341](LEDGER.md?plain=1#L1341) | 2026-12-27 08:01:02 UTC • CROSSWEAVE finished • 144 familiar fact sets, eight full interrupted visits |
+| [now·1345](LEDGER.md?plain=1#L1345) | 2026-12-27 07:49:04 UTC • CANTICLE registered • compare informative practice with the same clues shuffled |
+| [now·1349](LEDGER.md?plain=1#L1349) | 2026-12-27 07:44:45 UTC • LOOMDESK 1 • delivered 62 of 62, failed all ten visits |
+| [now·1353](LEDGER.md?plain=1#L1353) | 2026-12-27 07:44:44 UTC • CHANGEOVER complete • proceed to the paired PATCHWORK lessons |
+| [now·1357](LEDGER.md?plain=1#L1357) | 2026-12-27 07:35:11 UTC • BOBBIN and THREADCOUNT complete • one useful route, failed promotion |
+| [now·1361](LEDGER.md?plain=1#L1361) | 2026-12-27 07:28:05 UTC • LOOMDESK registered locally • one writer, visible actuation |
+| [now·1365](LEDGER.md?plain=1#L1365) | 2026-12-27 07:10:59 UTC • Mixing Studio • local CPU version replays 36 turns with the earlier word current |
+| [now·1369](LEDGER.md?plain=1#L1369) | 2026-12-27 06:58:13 UTC • STORYFORK • register selecting a problem when the object alone cannot decide |
+| [now·1373](LEDGER.md?plain=1#L1373) | 2026-12-27 06:57:42 UTC • BOBBIN • first paired 52M result, a better event screen with substantial reuse |
+| [now·1379](LEDGER.md?plain=1#L1379) | 2026-12-27 06:41:35 UTC • PATCHWORK • freeze the paired timing and request checks |
+| [now·1383](LEDGER.md?plain=1#L1383) | 2026-12-27 06:35:27 UTC • BROCADE • all six fits verified, lexical connection helps two answers and falls short on stories |
+| [now·1387](LEDGER.md?plain=1#L1387) | 2026-12-27 06:27:48 UTC • THREADCOUNT • first two starts, correct spellings attached to different incidents |
+| [now·1391](LEDGER.md?plain=1#L1391) | 2026-12-27 06:24:17 UTC • THREADCOUNT • register a direct check of which story was written |
+| [now·1395](LEDGER.md?plain=1#L1395) | 2026-12-27 06:12:52 UTC • PATCHWORK • prepare a position-balanced language course, no fit yet |
+| [now·1399](LEDGER.md?plain=1#L1399) | 2026-12-27 06:08:59 UTC • BROCADE • second paired writer, all names and places in Familiar stories yet none meet the event test |
+| [now·1403](LEDGER.md?plain=1#L1403) | 2026-12-27 06:00:27 UTC • PINPOINT and CHANGEOVER • separate knowing how to reply from waiting for the second turn |
+| [now·1407](LEDGER.md?plain=1#L1407) | 2026-12-27 05:57:12 UTC • BROCADE Studio • one packaged writer replayed on CPU |
+| [now·1411](LEDGER.md?plain=1#L1411) | 2026-12-27 05:50:36 UTC • BOBBIN • register an earlier input to the last recurrent layer |
+| [now·1415](LEDGER.md?plain=1#L1415) | 2026-12-27 05:46:19 UTC • BROCADE • paired first start reproduces, misses all five gates |
+| [now·1419](LEDGER.md?plain=1#L1419) | 2026-12-27 05:46:19 UTC • BREAKWATER • all 12 remote training runs returned, final rental released |
+| [now·1423](LEDGER.md?plain=1#L1423) | 2026-12-27 05:32:38 UTC • BROCADE • first two local fits reached 640 with exact restarts |
+| [now·1427](LEDGER.md?plain=1#L1427) | 2026-12-27 05:23:04 UTC • BROCADE • start 1 admitted to the two local pilots |
+| [now·1431](LEDGER.md?plain=1#L1431) | 2026-12-27 05:22:47 UTC • CROSSWEAVE • register a continuous visit after BROCADE |
+| [now·1435](LEDGER.md?plain=1#L1435) | 2026-12-27 05:20:02 UTC • BROCADE • integrity check stopped before fitting |
+| [now·1439](LEDGER.md?plain=1#L1439) | 2026-12-27 05:09:14 UTC • BROCADE • freeze the joint 52M story, correction and reply test |
+| [now·1443](LEDGER.md?plain=1#L1443) | 2026-12-27 05:01:58 UTC • FARCLAUSE • trained sources stayed blind to distant cues |
+| [now·1447](LEDGER.md?plain=1#L1447) | 2026-12-27 04:43:26 UTC • BROCADE • prepare to use memory during a sentence |
+| [now·1451](LEDGER.md?plain=1#L1451) | 2026-12-27 04:32:14 UTC • UNBRAID • register the five-way test of an early failure |
+| [now·1455](LEDGER.md?plain=1#L1455) | 2026-12-27 04:31:05 UTC • DAMASK start 1 • strong familiar answers, new wording and earlier skills still fail |
+| [now·1459](LEDGER.md?plain=1#L1459) | 2026-12-27 04:23:48 UTC • HEMSTITCHR • conditional registration for the balanced paired lesson |
+| [now·1463](LEDGER.md?plain=1#L1463) | 2026-12-27 04:21:14 UTC • RAVEL • stopping one hypothetical write recovers most locations |
+| [now·1467](LEDGER.md?plain=1#L1467) | 2026-12-27 04:12:13 UTC • RAVEL • register a frozen intervention on the nine trained mixers |
+| [now·1471](LEDGER.md?plain=1#L1471) | 2026-12-27 04:10:28 UTC • HEMSTITCH • broad access alone failed, and FARCLAUSE prior is now checked |
+| [now·1477](LEDGER.md?plain=1#L1477) | 2026-12-27 03:52:16 UTC • HEMSTITCH • register a controlled line-wide current |
+| [now·1481](LEDGER.md?plain=1#L1481) | 2026-12-27 03:41:41 UTC • FARCLAUSE fresh controls • found an exact local limit |
+| [now·1485](LEDGER.md?plain=1#L1485) | 2026-12-27 03:39:00 UTC • FARCLAUSE • register how far a correction cue can reach |
+| [now·1489](LEDGER.md?plain=1#L1489) | 2026-12-27 03:31:18 UTC • CASTON • low-load correction works with supplied writes |
+| [now·1493](LEDGER.md?plain=1#L1493) | 2026-12-27 03:28:33 UTC • CASTON • register exact deposit and revision check |
+| [now·1497](LEDGER.md?plain=1#L1497) | 2026-12-27 03:19:50 UTC • BREAKWATER start 2 • four fits saved and released |
+| [now·1501](LEDGER.md?plain=1#L1501) | 2026-12-27 02:14:42 UTC • DAMASK • register preserving and correcting associations |
+| [now·1505](LEDGER.md?plain=1#L1505) | 2026-12-27 02:14:41 UTC • COMMONROOM and SHUTTLE start 1 • a question can disturb a later answer |
+| [now·1511](LEDGER.md?plain=1#L1511) | 2026-12-27 02:10:33 UTC • BROADLOOM start 1 • delay improved, unfamiliar instruction flow still fails |
+| [now·1515](LEDGER.md?plain=1#L1515) | 2026-12-27 02:01:40 UTC • SHUTTLE • register the frozen writing and follow-up diagnostic |
+| [now·1521](LEDGER.md?plain=1#L1521) | 2026-12-27 01:42:23 UTC • COMMONROOM • register reasoning, short fiction, follow-up and refusal in one visit |
+| [now·1525](LEDGER.md?plain=1#L1525) | 2026-12-27 01:38:13 UTC • LOOM and SELVEDGE • three starts complete, no general pass |
+| [now·1529](LEDGER.md?plain=1#L1529) | 2026-12-27 01:35:47 UTC • BREAKWATER 2 • four earlier registered rehearsal schedules in progress |
+| [now·1533](LEDGER.md?plain=1#L1533) | 2026-12-27 01:34:16 UTC • WAYFARER 3 returned and closed • USD 0.578 posted |
+| [now·1537](LEDGER.md?plain=1#L1537) | 2026-12-27 01:21:47 UTC • BROADLOOM • before fitting, recorded split and interface checks |
+| [now·1541](LEDGER.md?plain=1#L1541) | 2026-12-27 01:17:50 UTC • LOOM second start • causal second read works, ordinary visits fail |
+| [now·1545](LEDGER.md?plain=1#L1545) | 2026-12-27 01:14:14 UTC • KINSHIPR 1 • four small fits complete, no transfer pass |
+| [now·1549](LEDGER.md?plain=1#L1549) | 2026-12-27 01:11:01 UTC • BROADLOOM • register, teach waiting and choice based on prior facts |
+| [now·1553](LEDGER.md?plain=1#L1553) | 2026-12-27 01:05:23 UTC • LOOM and SELVEDGE • first start, query and depth both matter |
+| [now·1557](LEDGER.md?plain=1#L1557) | 2026-12-27 01:00:46 UTC • LOOMR • declare one revision before fitting |
+| [now·1561](LEDGER.md?plain=1#L1561) | 2026-12-27 00:50:34 UTC • SELVEDGE • register, no fitting |
+| [now·1565](LEDGER.md?plain=1#L1565) | 2026-12-27 00:47:14 UTC • INKPAIR • two starts, proposed mechanism fails |
+| [now·1569](LEDGER.md?plain=1#L1569) | 2026-12-27 00:37:47 UTC • LOOM • three clean interface checks before training |
+| [now·1573](LEDGER.md?plain=1#L1573) | 2026-12-27 00:29:44 UTC • Register LOOM • learned association and second read in the 52M writer |
+| [now·1577](LEDGER.md?plain=1#L1577) | 2026-12-27 00:28:50 UTC • ACCENT • parked at the owner's request after the matched first start |
+| [now·1581](LEDGER.md?plain=1#L1581) | 2026-12-27 00:28:11 UTC • MILEPOST 2 • a known skill still fails inside a visit |
+| [now·1585](LEDGER.md?plain=1#L1585) | 2026-12-27 00:22:07 UTC • CAUCUSR • learned first-word return solves compact assignment, joint gate fails |
+| [now·1589](LEDGER.md?plain=1#L1589) | 2026-12-27 00:16:01 UTC • WAYFARER • third wording comparison in progress |
+| [now·1593](LEDGER.md?plain=1#L1593) | 2026-12-27 00:15:10 UTC • ACCENT 1 • circuit matched sound failed to improve silent mouse choices |
+| [now·1597](LEDGER.md?plain=1#L1597) | 2026-12-27 00:12:42 UTC • WAYFARER • second wording comparison returned |
+| [now·1601](LEDGER.md?plain=1#L1601) | 2026-12-27 00:10:28 UTC • ACCENT • isolate which part of a choice fails before grading |
+| [now·1605](LEDGER.md?plain=1#L1605) | 2026-12-27 00:09:47 UTC • TEMPER 1 • weaker incoming associations helped some pairs, subtraction undid the gain |
+| [now·1609](LEDGER.md?plain=1#L1609) | 2026-12-27 00:07:19 UTC • CAUCUS • in the simple event, changing just the contacts can change only the actor |
+| [now·1613](LEDGER.md?plain=1#L1613) | 2026-12-27 00:05:44 UTC • CAUCUS • additional count of switches towards the other actor |
+| [now·1617](LEDGER.md?plain=1#L1617) | 2026-12-26 23:57:53 UTC • Register CAUCUSR • learn the route before answering |
+| [now·1621](LEDGER.md?plain=1#L1621) | 2026-12-26 23:57:02 UTC • BRASS • no simple combination preserved both abilities |
+| [now·1625](LEDGER.md?plain=1#L1625) | 2026-12-26 23:54:00 UTC • CAUCUS • qualified event gain, failed both replies |
+| [now·1629](LEDGER.md?plain=1#L1629) | 2026-12-26 23:40:55 UTC • ACCENT • offline words and numerical pilot settings |
+| [now·1633](LEDGER.md?plain=1#L1633) | 2026-12-26 23:38:04 UTC • ACCENT • speech with mouse actions only, tested after removing speech |
+| [now·1637](LEDGER.md?plain=1#L1637) | 2026-12-26 23:31:40 UTC • CAUCUS • before trying a mixing region, can the later proposal repair the earlier one? |
+| [now·1641](LEDGER.md?plain=1#L1641) | 2026-12-26 23:30:38 UTC • KINSHIP and BYSTANDER • third start confirms a difference between actor and implement |
+| [now·1645](LEDGER.md?plain=1#L1645) | 2026-12-26 22:57:49 UTC • Storage • a single cold check after the on-disk save |
+| [now·1649](LEDGER.md?plain=1#L1649) | 2026-12-26 22:52:51 UTC • TINKER and TALECHECK 2 • a few better scenes, barely any direct tool answers |
+| [now·1653](LEDGER.md?plain=1#L1653) | 2026-12-26 22:47:49 UTC • BRASS 1 • weight restoration fails to reunite the two skills |
+| [now·1657](LEDGER.md?plain=1#L1657) | 2026-12-26 22:10:27 UTC • BOOKFRAME 1–2 • fixed wording dominates large parts of some drafts |
+| [now·1661](LEDGER.md?plain=1#L1661) | 2026-12-26 22:06:17 UTC • BOOKFRAME • distinguish recycling the scene from recycling the plot |
+| [now·1669](LEDGER.md?plain=1#L1669) | 2026-12-26 21:57:07 UTC • FOOTBRIDGE 1 • using a previous answer and explaining it part company |
+| [now·1673](LEDGER.md?plain=1#L1673) | 2026-12-26 21:51:30 UTC • ORBITMAP • third fit also misses the shared geometry hypothesis |
+| [now·1679](LEDGER.md?plain=1#L1679) | 2026-12-26 21:46:44 UTC • INKPAIR • can two genuinely different drafts of the identical request carry different names? |
+| [now·1687](LEDGER.md?plain=1#L1687) | 2026-12-26 21:45:00 UTC • WITNESSBOOK 1–2 • genuine variation, narrow range |
+| [now·1691](LEDGER.md?plain=1#L1691) | 2026-12-26 21:42:01 UTC • WITNESSBOOK • is the author remembering its chosen name or repeating a favourite? |
+| [now·1697](LEDGER.md?plain=1#L1697) | 2026-12-26 21:42:01 UTC • QUILLFOIL 1–2 • changing the story and using the new meaning diverge |
+| [now·1703](LEDGER.md?plain=1#L1703) | 2026-12-26 21:38:14 UTC • SUNDIAL • where does a change of owner or meaning stop affecting the writer? |
+| [now·1711](LEDGER.md?plain=1#L1711) | 2026-12-26 21:36:02 UTC • Delivery schedule • four remaining ordered comparisons, no change to the price limits |
+| [now·1717](LEDGER.md?plain=1#L1717) | 2026-12-26 21:28:59 UTC • KINSHIPR • can teaching which change is irrelevant prevent invented actors? |
+| [now·1723](LEDGER.md?plain=1#L1723) | 2026-12-26 21:28:14 UTC • BYSTANDER • the wrong person often came from the wrong partnership |
+| [now·1727](LEDGER.md?plain=1#L1727) | 2026-12-26 21:25:52 UTC • FOOTBRIDGE 1 • the calibrated word works, the other wording fails |
+| [now·1731](LEDGER.md?plain=1#L1731) | 2026-12-26 21:23:15 UTC • BYSTANDER • when an absent person acts, who is it? |
+| [now·1735](LEDGER.md?plain=1#L1735) | 2026-12-26 21:20:59 UTC • ONWARD / FAREBOX • independent replays complete |
+| [now·1739](LEDGER.md?plain=1#L1739) | 2026-12-26 21:19:30 UTC • WAYFARER • delayed generalisation on all three Combined starts, language gate failed |
+| [now·1745](LEDGER.md?plain=1#L1745) | 2026-12-26 21:13:26 UTC • ORBITMAP • first two cases disconfirm the strong geometry prediction |
+| [now·1749](LEDGER.md?plain=1#L1749) | 2026-12-26 21:09:55 UTC • ORBITMAP • do the 52M symbol vectors reflect the hidden layout? |
+| [now·1755](LEDGER.md?plain=1#L1755) | 2026-12-26 21:09:07 UTC • KINSHIP • second start exposes a separate actor error |
+| [now·1759](LEDGER.md?plain=1#L1759) | 2026-12-26 20:58:53 UTC • TEMPER • local timing check passed |
+| [now·1763](LEDGER.md?plain=1#L1763) | 2026-12-26 20:53:32 UTC • FOOTBRIDGE • numerical specification before calibration |
+| [now·1767](LEDGER.md?plain=1#L1767) | 2026-12-26 20:48:26 UTC • FOOTBRIDGE • can the original writing pathway supply its own antecedent? |
+| [now·1775](LEDGER.md?plain=1#L1775) | 2026-12-26 20:44:41 UTC • INKVEIL 1 • distinguishable signals with a shared interfering component |
+| [now·1779](LEDGER.md?plain=1#L1779) | 2026-12-26 20:36:32 UTC • WAYFARER 2, ONWARD and FAREBOX • large short-wording gain with significant failures |
+| [now·1783](LEDGER.md?plain=1#L1783) | 2026-12-26 20:26:08 UTC • STORYPORT 3 launched • all five registered arms |
+| [now·1787](LEDGER.md?plain=1#L1787) | 2026-12-26 20:22:15 UTC • WAYFARER seed 3 • both principal training arms recovered |
+| [now·1791](LEDGER.md?plain=1#L1791) | 2026-12-26 20:12:25 UTC • INKVEIL • do the words matter, or just the presence of a reply? |
+| [now·1799](LEDGER.md?plain=1#L1799) | 2026-12-26 20:12:04 UTC • CABSHIFT first complete pair • the writing group alone matters on explicit trips |
+| [now·1803](LEDGER.md?plain=1#L1803) | 2026-12-26 19:54:13 UTC • PROLOGUE • first writer fails on new cases |
+| [now·1807](LEDGER.md?plain=1#L1807) | 2026-12-26 19:45:19 UTC • CABSHIFT • reporting convention |
+| [now·1811](LEDGER.md?plain=1#L1811) | 2026-12-26 19:43:53 UTC • MILEPOST • distinguish the prediction about replies from the paired gate |
+| [now·1815](LEDGER.md?plain=1#L1815) | 2026-12-26 19:43:28 UTC • MILEPOST seed 1 failure and CABSHIFT • registration before intervention |
+| [now·1823](LEDGER.md?plain=1#L1823) | 2026-12-26 19:25:46 UTC • MILEPOST first Named writer • one endpoint |
+| [now·1827](LEDGER.md?plain=1#L1827) | 2026-12-26 19:16:19 UTC • Return checks before the next group |
+| [now·1833](LEDGER.md?plain=1#L1833) | 2026-12-26 19:07:34 UTC • KINSHIP first replay, STORYPORT recovery, WAYFARER seed 3 |
+| [now·1839](LEDGER.md?plain=1#L1839) | 2026-12-26 18:52:47 UTC • BRASS • which learned connections can go back without losing the rule? |
+| [now·1845](LEDGER.md?plain=1#L1845) | 2026-12-26 18:49:33 UTC • Whole 2 • second writer on person, tool and consequence |
+| [now·1849](LEDGER.md?plain=1#L1849) | 2026-12-26 18:47:47 UTC • WAYFARER and STORYPORT • recovery on the original course |
+| [now·1853](LEDGER.md?plain=1#L1853) | 2026-12-26 18:34:25 UTC • CALICOR • seed 1 Full baseline checked |
+| [now·1857](LEDGER.md?plain=1#L1857) | 2026-12-26 18:22:05 UTC • TEMPER • can a corrective memory write be learned at 52M? |
+| [now·1865](LEDGER.md?plain=1#L1865) | 2026-12-26 18:18:05 UTC • MIDLINE • first paired decision failed |
+| [now·1869](LEDGER.md?plain=1#L1869) | 2026-12-26 18:14:14 UTC • PROLOGUE • frozen comparators and independent assignment check |
+| [now·1873](LEDGER.md?plain=1#L1873) | 2026-12-26 18:07:38 UTC • PROLOGUE • can saying who or what first improve the writer's own long story? |
+| [now·1883](LEDGER.md?plain=1#L1883) | 2026-12-26 18:02:02 UTC • MIDLINE • first Combined endpoint retained the original answer, unable to act on it |
+| [now·1887](LEDGER.md?plain=1#L1887) | 2026-12-26 18:00:17 UTC • MILEPOST • freeze lesson, cases, scoring and compute before fitting |
+| [now·1891](LEDGER.md?plain=1#L1891) | 2026-12-26 17:46:54 UTC • MILEPOST • does practising an implicit next step improve autonomous use of the last reply? |
+| [now·1899](LEDGER.md?plain=1#L1899) | 2026-12-26 17:46:18 UTC • TRACELEVEL and FAREBOX • weak separation can precede the route lesson |
+| [now·1903](LEDGER.md?plain=1#L1903) | 2026-12-26 17:41:49 UTC • WAYFARER and ONWARD • first matched wording control, earlier conversation still lost |
+| [now·1907](LEDGER.md?plain=1#L1907) | 2026-12-26 17:33:18 UTC • FAREBOX • order of identical-length prompts matters in Combined 1 |
+| [now·1911](LEDGER.md?plain=1#L1911) | 2026-12-26 17:30:13 UTC • STORYPORT • partial seed 2 recovery, rental closed |
+| [now·1915](LEDGER.md?plain=1#L1915) | 2026-12-26 17:29:52 UTC • ONWARD • perfect first step, weak follow-up without a station reminder |
+| [now·1919](LEDGER.md?plain=1#L1919) | 2026-12-26 17:24:07 UTC • WAYFARER • first 52M endpoint, six short rephrasings perfect, two conversational forms wholly missed |
+| [now·1923](LEDGER.md?plain=1#L1923) | 2026-12-26 17:16:32 UTC • FAREBOX • separate first-person language from length and position |
+| [now·1931](LEDGER.md?plain=1#L1931) | 2026-12-26 17:09:07 UTC • SWITCHPOINT • 9,216 paired interventions including controls, all six fits checked |
+| [now·1935](LEDGER.md?plain=1#L1935) | 2026-12-26 16:59:46 UTC • ONWARD implementation details locked before any exam |
+| [now·1939](LEDGER.md?plain=1#L1939) | 2026-12-26 16:59:32 UTC • ONWARD • can one answer supply the start of a genuinely new question? |
+| [now·1947](LEDGER.md?plain=1#L1947) | 2026-12-26 16:52:01 UTC • WAYFARER seed 1 • both returned, pending end exams |
+| [now·1951](LEDGER.md?plain=1#L1951) | 2026-12-26 16:51:24 UTC • CARRIAGE finished • the answer survived but did not guide the story |
+| [now·1955](LEDGER.md?plain=1#L1955) | 2026-12-26 16:44:15 UTC • KINSHIP • does the network of people in the lessons determine binding? |
+| [now·1961](LEDGER.md?plain=1#L1961) | 2026-12-26 16:42:41 UTC • BANDMATE • one unrelated name can change the answer |
+| [now·1965](LEDGER.md?plain=1#L1965) | 2026-12-26 16:33:49 UTC • BANDMATE • diagnostic on the six frozen Rich endpoints |
+| [now·1969](LEDGER.md?plain=1#L1969) | 2026-12-26 16:33:49 UTC • CREWCALLR • all 18 checked, unfamiliar pairings split the results |
+| [now·1973](LEDGER.md?plain=1#L1973) | 2026-12-26 16:30:58 UTC • TINKER and TALECHECK • seed 1 partial, fresh checks passed, candidate missed |
+| [now·1977](LEDGER.md?plain=1#L1977) | 2026-12-26 16:24:17 UTC • MIDLINE • train the use of the preceding answer, one change per comparison |
+| [now·1985](LEDGER.md?plain=1#L1985) | 2026-12-26 16:22:25 UTC • PENSTOCK • louder writing and late replacement damage the handoff |
+| [now·1989](LEDGER.md?plain=1#L1989) | 2026-12-26 16:05:36 UTC • TALECHECK • follow TINKER's apparent solutions into the story |
+| [now·1995](LEDGER.md?plain=1#L1995) | 2026-12-26 16:01:01 UTC • REDRESS • completed all three frozen OPEN comparisons |
+| [now·1999](LEDGER.md?plain=1#L1999) | 2026-12-26 15:55:00 UTC • TURNGLASS • many consistent words and little evidence of consistent binding |
+| [now·2003](LEDGER.md?plain=1#L2003) | 2026-12-26 15:52:21 UTC • TURNGLASS • freeze a retrospective question about the 306 collisions |
+| [now·2009](LEDGER.md?plain=1#L2009) | 2026-12-26 15:42:36 UTC • TRACELEVEL • second contrast checked |
+| [now·2013](LEDGER.md?plain=1#L2013) | 2026-12-26 15:36:51 UTC • STORYPORT • TINKER 1 back and WAYFARER 1 in progress |
+| [now·2017](LEDGER.md?plain=1#L2017) | 2026-12-26 15:29:20 UTC • BREAKWATER 1 four treatments • complete, no joint pass |
+| [now·2021](LEDGER.md?plain=1#L2021) | 2026-12-26 15:14:05 UTC • BREAKWATER 1 training back, TINKER 1 leased, REDRESS earlier checkpoint |
+| [now·2025](LEDGER.md?plain=1#L2025) | 2026-12-26 15:12:23 UTC • REDRESS • source correction before examining the revised writer |
+| [now·2029](LEDGER.md?plain=1#L2029) | 2026-12-26 15:05:21 UTC • PENSTOCK • isolate what the 52M writer hears when it reads its own answer |
+| [now·2035](LEDGER.md?plain=1#L2035) | 2026-12-26 15:02:18 UTC • WAYFARER • 200 genuine local updates, independent replays pending |
+| [now·2039](LEDGER.md?plain=1#L2039) | 2026-12-26 14:55:19 UTC • BREAKWATER Settle partial, CARRIAGE second comparison, WAYFARER local pilot interrupted |
+| [now·2045](LEDGER.md?plain=1#L2045) | 2026-12-26 14:51:21 UTC • REDRESS • frozen first, two memory paths in the 52M writer |
+| [now·2051](LEDGER.md?plain=1#L2051) | 2026-12-26 14:44:50 UTC • WAYFARER • preflight correction to the prefix check |
+| [now·2055](LEDGER.md?plain=1#L2055) | 2026-12-26 14:43:45 UTC • BRIAR • the 432 local story checks reproduced |
+| [now·2059](LEDGER.md?plain=1#L2059) | 2026-12-26 14:39:32 UTC • WAYFARER • CPU controls, input proof |
+| [now·2063](LEDGER.md?plain=1#L2063) | 2026-12-26 14:39:31 UTC • BREAKWATER • second condition seed 1 verified, same route score with different failures |
+| [now·2067](LEDGER.md?plain=1#L2067) | 2026-12-26 14:34:31 UTC • WAYFARER • registered wording × language rehearsal |
+| [now·2071](LEDGER.md?plain=1#L2071) | 2026-12-26 14:31:26 UTC • REDRESS • numerical check passed |
+| [now·2075](LEDGER.md?plain=1#L2075) | 2026-12-26 14:31:26 UTC • ORDERNOTE • seed 1 early role advantage |
+| [now·2079](LEDGER.md?plain=1#L2079) | 2026-12-26 14:25:03 UTC • REDRESS • bounded error correction before a language trial |
+| [now·2085](LEDGER.md?plain=1#L2085) | 2026-12-26 14:23:55 UTC • TRACELEVEL • one seed narrows the problem to the writing path |
+| [now·2089](LEDGER.md?plain=1#L2089) | 2026-12-26 14:17:22 UTC • ORDERNOTE • cases pinned before testing |
+| [now·2093](LEDGER.md?plain=1#L2093) | 2026-12-26 14:17:22 UTC • SCENECHECK and TINKER • remaining parent references repeated |
+| [now·2097](LEDGER.md?plain=1#L2097) | 2026-12-26 14:12:13 UTC • BREAKWATER • first long Joint fit, seed 1 • replay confirmed |
+| [now·2103](LEDGER.md?plain=1#L2103) | 2026-12-26 14:08:11 UTC • ORDERNOTE • when do extra details hide a person? |
+| [now·2109](LEDGER.md?plain=1#L2109) | 2026-12-26 14:05:50 UTC • FIELDKIT • seed 1 on the full-story writer |
+| [now·2113](LEDGER.md?plain=1#L2113) | 2026-12-26 13:55:10 UTC • TRACELEVEL • isolate what a station deposits |
+| [now·2117](LEDGER.md?plain=1#L2117) | 2026-12-26 13:54:27 UTC • SWITCHPOINT • first pair verified |
+| [now·2123](LEDGER.md?plain=1#L2123) | 2026-12-26 13:48:13 UTC • WORDPROOF • a word in the ending can refer to the wrong thing |
+| [now·2129](LEDGER.md?plain=1#L2129) | 2026-12-26 13:35:26 UTC • SWITCHPOINT • receipt type check |
+| [now·2133](LEDGER.md?plain=1#L2133) | 2026-12-26 13:29:29 UTC • HOMEROOM training returned • BREAKWATER 1 starts |
+| [now·2137](LEDGER.md?plain=1#L2137) | 2026-12-26 13:16:40 UTC • SWITCHPOINT • where does the station stop influencing the helper? |
+| [now·2143](LEDGER.md?plain=1#L2143) | 2026-12-26 13:13:36 UTC • HOMEROOM and CARRIAGE • seed 2 adaptation, seed 3 return |
+| [now·2149](LEDGER.md?plain=1#L2149) | 2026-12-26 13:10:09 UTC • Return space and replay |
+| [now·2153](LEDGER.md?plain=1#L2153) | 2026-12-26 13:06:11 UTC • CARRIAGE • Before 2 control passed restart, failed complete unseen visits |
+| [now·2157](LEDGER.md?plain=1#L2157) | 2026-12-26 13:06:11 UTC • HOMEROOM • all three Review replays complete, two qualify on the original wording |
+| [now·2161](LEDGER.md?plain=1#L2161) | 2026-12-26 12:48:44 UTC • FIELDKIT • register paired novel tool lessons before writing |
+| [now·2165](LEDGER.md?plain=1#L2165) | 2026-12-26 12:39:49 UTC • GRAFTLINE • seed 1, some correct actors attached to the wrong explanations |
+| [now·2169](LEDGER.md?plain=1#L2169) | 2026-12-26 12:37:01 UTC • GRAFTLINE • register a frozen diagnosis of old solutions in new settings |
+| [now·2173](LEDGER.md?plain=1#L2173) | 2026-12-26 12:37:01 UTC • UNDERSTORY • first free result, held problems remain unsolved |
+| [now·2177](LEDGER.md?plain=1#L2177) | 2026-12-26 12:22:35 UTC • CARRIAGE • register matched lessons in using the stop |
+| [now·2181](LEDGER.md?plain=1#L2181) | 2026-12-26 12:16:17 UTC • UNDERSTORY • compare self-written, partially supplied and opposite openings |
+| [now·2185](LEDGER.md?plain=1#L2185) | 2026-12-26 12:15:30 UTC • PILOTLIGHT • first matched writer contradicts my prediction |
+| [now·2189](LEDGER.md?plain=1#L2189) | 2026-12-26 12:10:05 UTC • ROUTEBOOK and OUTPOUR • the stop, helper and sentence are different outcomes |
+| [now·2195](LEDGER.md?plain=1#L2195) | 2026-12-26 12:01:37 UTC • OUTPOUR • are these long replies actually readable? |
+| [now·2199](LEDGER.md?plain=1#L2199) | 2026-12-26 12:00:47 UTC • HOMEROOM • one 52M delayed rule pass, retention and writing failed |
+| [now·2205](LEDGER.md?plain=1#L2205) | 2026-12-26 11:58:59 UTC • HOMEROOM 2 complete fits • four returned, worker removed |
+| [now·2209](LEDGER.md?plain=1#L2209) | 2026-12-26 11:57:07 UTC • CROSSTOWN diagnostic groups • original, fresh and matrix returns checked |
+| [now·2213](LEDGER.md?plain=1#L2213) | 2026-12-26 11:46:31 UTC • SIGNALBOX • 16 curves independently checked |
+| [now·2217](LEDGER.md?plain=1#L2217) | 2026-12-26 11:39:07 UTC • BLUECHAT • local access path for the paused chat lessons |
+| [now·2221](LEDGER.md?plain=1#L2221) | 2026-12-26 11:28:50 UTC • PILOTLIGHT • register a local probe of writing and asking from the same state |
+| [now·2225](LEDGER.md?plain=1#L2225) | 2026-12-26 11:27:27 UTC • HOMEROOM seed 2 • first sustained development finish at 52M |
+| [now·2229](LEDGER.md?plain=1#L2229) | 2026-12-26 11:23:35 UTC • STORYPORT • packed locally, with rejection checks before launch |
+| [now·2235](LEDGER.md?plain=1#L2235) | 2026-12-26 10:55:33 UTC • STORYPORT • registered hardware transfer for the same writing lessons |
+| [now·2241](LEDGER.md?plain=1#L2241) | 2026-12-26 10:48:48 UTC • Storage path for subsequent local restarts |
+| [now·2245](LEDGER.md?plain=1#L2245) | 2026-12-26 10:38:27 UTC • NARROWCAST first 20 receipts • initial-letter prediction failed |
+| [now·2249](LEDGER.md?plain=1#L2249) | 2026-12-26 10:30:27 UTC • NARROWCAST • what happened to the other answers? |
+| [now·2253](LEDGER.md?plain=1#L2253) | 2026-12-26 10:25:36 UTC • Third Matrix and averaged returns |
+| [now·2257](LEDGER.md?plain=1#L2257) | 2026-12-26 10:25:36 UTC • LINEBIND first held panels |
+| [now·2261](LEDGER.md?plain=1#L2261) | 2026-12-26 10:22:08 UTC • CALICO complete partial-layer control |
+| [now·2265](LEDGER.md?plain=1#L2265) | 2026-12-26 10:22:08 UTC • LINEBIND • locate the change of language within each story |
+| [now·2269](LEDGER.md?plain=1#L2269) | 2026-12-26 10:18:40 UTC • CROSSTOWN third Open and Fresh independent exams returned |
+| [now·2273](LEDGER.md?plain=1#L2273) | 2026-12-26 10:17:25 UTC • HOMEROOM seed 1 complete training and receipt |
+| [now·2277](LEDGER.md?plain=1#L2277) | 2026-12-26 10:13:22 UTC • REMNANTR seed 1 declined both gains |
+| [now·2281](LEDGER.md?plain=1#L2281) | 2026-12-26 10:07:28 UTC • HOMEROOM • seed 1 held close without rehearsal, and TINKER preflights |
+| [now·2285](LEDGER.md?plain=1#L2285) | 2026-12-26 10:00:26 UTC • SCENECHECK • first paired writer replayed, partial |
+| [now·2289](LEDGER.md?plain=1#L2289) | 2026-12-26 09:56:36 UTC • TINKER • vary which tool works within the same scene |
+| [now·2293](LEDGER.md?plain=1#L2293) | 2026-12-26 09:53:47 UTC • THIMBLE • the practice tool could be identified without checking who brought what |
+| [now·2297](LEDGER.md?plain=1#L2297) | 2026-12-26 09:51:59 UTC • THIMBLE • audit story shortcuts before changing the training mix |
+| [now·2301](LEDGER.md?plain=1#L2301) | 2026-12-26 09:45:12 UTC • CALICO • all three matched exams and reverse replays returned |
+| [now·2305](LEDGER.md?plain=1#L2305) | 2026-12-26 09:42:42 UTC • BREAKWATER • stabilising a delayed rise on all 52M weights |
+| [now·2309](LEDGER.md?plain=1#L2309) | 2026-12-26 09:40:33 UTC • HOMEROOM • seed 1 Review reached 87/115 at the endpoint |
+| [now·2313](LEDGER.md?plain=1#L2313) | 2026-12-26 09:34:06 UTC • HOMEROOM • first Together fit through 32,000 • exam outstanding |
+| [now·2317](LEDGER.md?plain=1#L2317) | 2026-12-26 09:29:34 UTC • REMNANTR • can an unchanged 52M writer use 128 lexical deposits? |
+| [now·2321](LEDGER.md?plain=1#L2321) | 2026-12-26 09:28:45 UTC • REMNANT • 456 prompt points checked |
+| [now·2325](LEDGER.md?plain=1#L2325) | 2026-12-26 09:25:08 UTC • REMNANT • measure which parts of a story request still have their original letter contacts |
+| [now·2329](LEDGER.md?plain=1#L2329) | 2026-12-26 09:23:41 UTC • SIGNALBOX • first 8 fits • the late rise has high turnover |
+| [now·2333](LEDGER.md?plain=1#L2333) | 2026-12-26 09:17:19 UTC • SIGNALBOX • freeze a diagnostic of how many individual answers survive a surge |
+| [now·2337](LEDGER.md?plain=1#L2337) | 2026-12-26 09:01:56 UTC • ROUTEBOOK registered • use a learned route to choose who acts in the story |
+| [now·2341](LEDGER.md?plain=1#L2341) | 2026-12-26 08:49:49 UTC • SCENECHECK registered • can an explicit solution help the writer? |
+| [now·2345](LEDGER.md?plain=1#L2345) | 2026-12-26 08:42:50 UTC • BRIAR pilot • untruncated 52M seed 1, 1,024 steps |
+| [now·2349](LEDGER.md?plain=1#L2349) | 2026-12-26 08:34:27 UTC • CROSSTOWN, WAYSIDE, RAILWORD and CROSSTOWNR • second full start |
+| [now·2353](LEDGER.md?plain=1#L2353) | 2026-12-26 08:30:22 UTC • BOOKLENS • 19 earlier panels recounted |
+| [now·2357](LEDGER.md?plain=1#L2357) | 2026-12-26 08:30:22 UTC • WAYGLASS finished • shared input and answer identities were unnecessary here |
+| [now·2361](LEDGER.md?plain=1#L2361) | 2026-12-26 08:21:56 UTC • BOOKLENS registered • distinguish the setting and the actor in opposed stories |
+| [now·2365](LEDGER.md?plain=1#L2365) | 2026-12-26 08:21:11 UTC • CROSSTOWN • three full pretrained training curves, independent exams still in progress |
+| [now·2371](LEDGER.md?plain=1#L2371) | 2026-12-26 08:07:15 UTC • CREWCALLR registered • 18, 54 or 99 situations for the same exposure |
+| [now·2375](LEDGER.md?plain=1#L2375) | 2026-12-26 07:52:52 UTC • MEETPOINTR finished • preserving the meeting through a reply |
+| [now·2379](LEDGER.md?plain=1#L2379) | 2026-12-26 07:52:52 UTC • CREWCALL finished • the person and event still diverge |
+| [now·2383](LEDGER.md?plain=1#L2383) | 2026-12-26 07:40:04 UTC • CROSSTOWN • returns and disk timing, HOMEROOM timing |
+| [now·2391](LEDGER.md?plain=1#L2391) | 2026-12-26 07:36:56 UTC • BRIAR registered • how far can an error teach the writer? |
+| [now·2395](LEDGER.md?plain=1#L2395) | 2026-12-26 07:05:41 UTC • CALICOR first fit restored • storage work only |
+| [now·2399](LEDGER.md?plain=1#L2399) | 2026-12-26 06:27:11 UTC • HOMEROOM registered • test a shared rule and language checkpoint |
+| [now·2403](LEDGER.md?plain=1#L2403) | 2026-12-26 06:11:24 UTC • CROSSTOWN • first complete worker removed, mixed return path for the remaining registered fits |
+| [now·2407](LEDGER.md?plain=1#L2407) | 2026-12-26 06:11:05 UTC • CALICOR registered • open the earlier pathway on selective binding |
+| [now·2411](LEDGER.md?plain=1#L2411) | 2026-12-26 05:55:15 UTC • CROSSTOWN • first pretrained writer and CALICO • first partial training comparison |
+| [now·2417](LEDGER.md?plain=1#L2417) | 2026-12-26 05:44:53 UTC • RAILWORD • first from-scratch layout and precision check |
+| [now·2421](LEDGER.md?plain=1#L2421) | 2026-12-26 05:40:04 UTC • CROSSTOWNR • one revision, a slowly moving copy of the same full writer |
+| [now·2425](LEDGER.md?plain=1#L2425) | 2026-12-26 05:30:32 UTC • WAYSIDE • test the writer before, during and after delayed learning |
+| [now·2429](LEDGER.md?plain=1#L2429) | 2026-12-26 05:27:01 UTC • CROSSTOWN • first 52M fresh return, independent answers and replay |
+| [now·2433](LEDGER.md?plain=1#L2433) | 2026-12-26 05:25:05 UTC • RAILWORD • diagnose the learned rule on the complete route table, frozen |
+| [now·2437](LEDGER.md?plain=1#L2437) | 2026-12-26 05:03:52 UTC • FORKLINE • all 12 complete and replayed |
+| [now·2441](LEDGER.md?plain=1#L2441) | 2026-12-26 04:59:13 UTC • WAYGLASS registered • does using the same symbol matter? |
+| [now·2445](LEDGER.md?plain=1#L2445) | 2026-12-26 04:55:42 UTC • CROSSTOWN • reference from cross-checked OPEN files |
+| [now·2449](LEDGER.md?plain=1#L2449) | 2026-12-26 04:49:42 UTC • CROSSTOWN • first timing result and transport retry |
+| [now·2453](LEDGER.md?plain=1#L2453) | 2026-12-26 04:46:11 UTC • CROSSTOWN • time a fresh start during slow staging |
+| [now·2457](LEDGER.md?plain=1#L2457) | 2026-12-26 04:40:53 UTC • CROSSTOWN • first remote timing and conditional fill |
+| [now·2461](LEDGER.md?plain=1#L2461) | 2026-12-26 04:26:50 UTC • CROSSTOWN pilot • unrestricted learning timed, storage preflight interrupted |
+| [now·2467](LEDGER.md?plain=1#L2467) | 2026-12-26 04:14:46 UTC • CROSSTOWN registered • all 52M parameters and story transfer |
+| [now·2471](LEDGER.md?plain=1#L2471) | 2026-12-26 04:13:36 UTC • Restoring the 24 December studies • CALICO and FORKLINE |
+| [now·2477](LEDGER.md?plain=1#L2477) | 2026-12-24 22:08:39 UTC • SHIPMATE • 12/12 opening tests replayed • safety failed |
+| [now·2481](LEDGER.md?plain=1#L2481) | 2026-12-24 22:01:21 UTC • SWATCHBOOK • five first-seed repeats checked |
+| [now·2485](LEDGER.md?plain=1#L2485) | 2026-12-24 21:54:24 UTC • CALICO • preflight conflict resolved before fitting |
+| [now·2489](LEDGER.md?plain=1#L2489) | 2026-12-24 21:51:41 UTC • CALICO • registered paired questions at 52M |
+| [now·2493](LEDGER.md?plain=1#L2493) | 2026-12-24 21:39:45 UTC • MEETPOINT • FLYKEEP verified • FORKLINE and CREWCALL partial |
+| [now·2497](LEDGER.md?plain=1#L2497) | 2026-12-24 21:35:08 UTC • BLUECHAT first block • length changed before usable writing |
+| [now·2501](LEDGER.md?plain=1#L2501) | 2026-12-24 21:28:36 UTC • MEETPOINTR registered • both retaining and updating after an interruption |
+| [now·2505](LEDGER.md?plain=1#L2505) | 2026-12-24 21:24:50 UTC • BLUELIFT 1 complete • ANCHORLINER • WORDGAP • SWATCHBOOK registered |
+| [now·2511](LEDGER.md?plain=1#L2511) | 2026-12-24 21:10:08 UTC • WORDGAP • retrospective examination of spontaneous speech registered |
+| [now·2515](LEDGER.md?plain=1#L2515) | 2026-12-24 21:06:37 UTC • BLUELIFT, LINESCAN, CREWCALL and MEETPOINT • first findings |
+| [now·2519](LEDGER.md?plain=1#L2519) | 2026-12-24 20:51:23 UTC • SPOKES • retrospective geometry check registered |
+| [now·2523](LEDGER.md?plain=1#L2523) | 2026-12-24 20:43:23 UTC • LINESCAN • retrospective diagnostic registered |
+| [now·2527](LEDGER.md?plain=1#L2527) | 2026-12-24 20:40:44 UTC • FIRSTTELL, SAMEPLOT, ANSWERECHO, STITCHCLOCK and CREWCALL • checked measurements |
+| [now·2531](LEDGER.md?plain=1#L2531) | 2026-12-24 20:30:09 UTC • CREWCALL • new delayed transfer test, before training |
+| [now·2535](LEDGER.md?plain=1#L2535) | 2026-12-24 20:24:54 UTC • CLEARSPAN, SHIPYARD and SHIPLOG • interval and full-visit checks |
+| [now·2539](LEDGER.md?plain=1#L2539) | 2026-12-24 20:21:36 UTC • CLEARSPAN • registered retrospective check |
+| [now·2543](LEDGER.md?plain=1#L2543) | 2026-12-24 20:19:45 UTC • GROVER • full set of 15 and BLUELIFT • matching training checkpoint |
+| [now·2547](LEDGER.md?plain=1#L2547) | 2026-12-24 20:11:25 UTC • FARECHECK • six completed interventions and fresh replays |
+| [now·2551](LEDGER.md?plain=1#L2551) | 2026-12-24 20:03:42 UTC • ANCHORLINER • sole teaching revision to ANCHORLINE |
+| [now·2555](LEDGER.md?plain=1#L2555) | 2026-12-24 19:59:19 UTC • ANCHORLINE • 18 fits and 18 repeat checks |
+| [now·2559](LEDGER.md?plain=1#L2559) | 2026-12-24 19:57:22 UTC • TRAMLINE and ROSTER • first 52M comparison checked |
+| [now·2563](LEDGER.md?plain=1#L2563) | 2026-12-24 19:53:30 UTC • FARECHECK • registration of an intervention on frozen copies |
+| [now·2567](LEDGER.md?plain=1#L2567) | 2026-12-24 19:48:56 UTC • MEETPOINT • registration |
+| [now·2571](LEDGER.md?plain=1#L2571) | 2026-12-24 19:38:24 UTC • FORKLINE • isolate a learning restriction from the first writer failure |
+| [now·2575](LEDGER.md?plain=1#L2575) | 2026-12-24 19:35:06 UTC • GROVER • all nine electrical controls and three matched GRUs with decay checked |
+| [now·2579](LEDGER.md?plain=1#L2579) | 2026-12-24 19:33:29 UTC • BACKTICKET • 18 complete comparisons |
+| [now·2583](LEDGER.md?plain=1#L2583) | 2026-12-24 19:30:32 UTC • ANCHORLINE • teach memory and a continued task together |
+| [now·2587](LEDGER.md?plain=1#L2587) | 2026-12-24 19:26:42 UTC • ROSTER • conditional errors of memorised tables |
+| [now·2591](LEDGER.md?plain=1#L2591) | 2026-12-24 19:24:53 UTC • RETURNTRIP • simpler retention passes three fits. WORLDSCHOOL • second comparison complete |
+| [now·2597](LEDGER.md?plain=1#L2597) | 2026-12-24 19:19:50 UTC • BACKTICKET • preservation of the first fact during successful activity |
+| [now·2601](LEDGER.md?plain=1#L2601) | 2026-12-24 19:08:39 UTC • RAILPASS and RELAYCAR • final checks. RETURNTRIP • zero-step failure |
+| [now·2605](LEDGER.md?plain=1#L2605) | 2026-12-24 19:02:54 UTC • RETURNTRIP • try one learned control for how much history crosses a step |
+| [now·2609](LEDGER.md?plain=1#L2609) | 2026-12-24 18:59:11 UTC • RELAYCAR • first-fault attribution on saved RAILPASS decisions |
+| [now·2613](LEDGER.md?plain=1#L2613) | 2026-12-24 18:53:21 UTC • BLUECHAT • predeclared second source after instruction training |
+| [now·2617](LEDGER.md?plain=1#L2617) | 2026-12-24 18:34:50 UTC • RAILPASS • registered transfer from one step to many |
+| [now·2621](LEDGER.md?plain=1#L2621) | 2026-12-24 18:33:36 UTC • GROVER, WORLDSCHOOL and ROOTPRESS • checks before the next training block |
+| [now·2627](LEDGER.md?plain=1#L2627) | 2026-12-24 18:28:34 UTC • NIGHTBUS • registered fixed-weight use of a learned rule across many commands |
+| [now·2631](LEDGER.md?plain=1#L2631) | 2026-12-24 18:14:54 UTC • GROVER • second completed circuit and comparator |
+| [now·2635](LEDGER.md?plain=1#L2635) | 2026-12-24 18:08:06 UTC • TRAMLINE • registered an actual 52M test of delayed learning |
+| [now·2639](LEDGER.md?plain=1#L2639) | 2026-12-24 18:04:22 UTC • GROVE • all 15 short fits finished, no delayed success |
+| [now·2643](LEDGER.md?plain=1#L2643) | 2026-12-24 17:59:30 UTC • CROSSSEAT • can two earlier states yield a genuinely different answer? |
+| [now·2647](LEDGER.md?plain=1#L2647) | 2026-12-24 17:51:25 UTC • BLUELIFT • one conditional revision frozen before the diagnostic |
+| [now·2651](LEDGER.md?plain=1#L2651) | 2026-12-24 17:45:32 UTC • RINGREAD • registered a check of what the successful-looking fit uses |
+| [now·2655](LEDGER.md?plain=1#L2655) | 2026-12-24 17:38:41 UTC • BLUELEAF • first instruction plateau, ROOTPRESS registered |
+| [now·2659](LEDGER.md?plain=1#L2659) | 2026-12-24 17:33:09 UTC • GROVER • registered a new 32,000-step fixed course |
+| [now·2663](LEDGER.md?plain=1#L2663) | 2026-12-24 17:26:20 UTC • BLUELEAF • seed 1 instruction stopped by the original progress rule. STITCHCLOCK registered |
+| [now·2667](LEDGER.md?plain=1#L2667) | 2026-12-24 17:20:06 UTC • GROVE registered • separate late generalisation from a change in teaching |
+| [now·2671](LEDGER.md?plain=1#L2671) | 2026-12-24 17:03:55 UTC • FLYSTITCH • shorter gradient control. WAYBILL registered for the 52M language writer |
+| [now·2675](LEDGER.md?plain=1#L2675) | 2026-12-24 16:59:14 UTC • BLUELEAF • resumed from the last complete block after an I/O interruption |
+| [now·2679](LEDGER.md?plain=1#L2679) | 2026-12-24 16:55:22 UTC • FLYSTITCH • first paired results on measured contacts |
+| [now·2683](LEDGER.md?plain=1#L2683) | 2026-12-24 16:45:49 UTC • TINBOX registered • a story as one request in a conversation |
+| [now·2687](LEDGER.md?plain=1#L2687) | 2026-12-24 16:40:19 UTC • FLYBALANCE result and FLYSTITCH registration. READMETER registered. |
+| [now·2695](LEDGER.md?plain=1#L2695) | 2026-12-24 16:20:48 UTC • QUICKCLASS qualification passed. BLUELEAF intake checked in full. Continuing instruction practice. |
+| [now·2703](LEDGER.md?plain=1#L2703) | 2026-12-24 16:04:02 UTC • FLYBALANCE • stronger comparison for the measured wiring registered |
+| [now·2707](LEDGER.md?plain=1#L2707) | 2026-12-24 15:58:46 UTC • BLUELEAF first complete block comparison, TURNTAKING registered |
+| [now·2713](LEDGER.md?plain=1#L2713) | 2026-12-24 15:44:05 UTC • CAMPFIRE • longer writing within a conversation, registered |
+| [now·2717](LEDGER.md?plain=1#L2717) | 2026-12-24 15:33:16 UTC • BLUELEAF first block, READTHROUGH and QUICKCLASS registered |
+| [now·2723](LEDGER.md?plain=1#L2723) | 2026-12-24 15:19:01 UTC • FLYMAP • measured comparison complete |
+| [now·2727](LEDGER.md?plain=1#L2727) | 2026-12-24 15:06:27 UTC • BLUELEAF • education protocol and guardrails fixed before fitting |
+| [now·2731](LEDGER.md?plain=1#L2731) | 2026-12-24 14:57:36 UTC • WORLDSCHOOL • full exam and local fit start |
+| [now·2735](LEDGER.md?plain=1#L2735) | 2026-12-24 14:48:35 UTC • QUICKSTEP • training infrastructure control before the broader education tests |
+| [now·2739](LEDGER.md?plain=1#L2739) | 2026-12-24 14:47:05 UTC • FLYMAP • receipt format check stopped before the relabelling control |
+| [now·2743](LEDGER.md?plain=1#L2743) | 2026-12-24 14:39:10 UTC • Snapshot 102 • teaching order, own words, paired events and timing |
+| [now·2747](LEDGER.md?plain=1#L2747) | 2026-12-24 14:37:09 UTC • FLYMAP • real contacts checked, layout comparison limited before fitting |
+| [now·2751](LEDGER.md?plain=1#L2751) | 2026-12-24 14:35:41 UTC • BLUELEAF intake registration • complete owner-selected NVIDIA instruction-following and chat v3 release, 20,250,303,823 data bytes |
+| [now·2755](LEDGER.md?plain=1#L2755) | 2026-12-24 14:21:48 UTC • WORLDSCHOOL first education comparison and CROSSDECK registered |
+| [now·2759](LEDGER.md?plain=1#L2759) | 2026-12-24 14:16:37 UTC • WORLDSCHOOL • timing and diversity plan at fixed 52M |
+| [now·2765](LEDGER.md?plain=1#L2765) | 2026-12-24 14:12:38 UTC • HERONAME first audit and FULLSTOP registered • separate memory and a suitable reply |
+| [now·2769](LEDGER.md?plain=1#L2769) | 2026-12-24 14:08:58 UTC • HERONAME • what the follow-up score misses |
+| [now·2773](LEDGER.md?plain=1#L2773) | 2026-12-24 14:03:21 UTC • FLYKEEP • can the reader learn to preserve the useful signal unassisted? |
+| [now·2779](LEDGER.md?plain=1#L2779) | 2026-12-24 13:56:37 UTC • FLYASK first probe and FLYWHO registered |
+| [now·2783](LEDGER.md?plain=1#L2783) | 2026-12-24 13:52:56 UTC • FLYDUAL first learned replay and FLYASK • registered |
+| [now·2787](LEDGER.md?plain=1#L2787) | 2026-12-24 13:50:29 UTC • SAMEPLOT • freeze the alternate story comparisons before counting |
+| [now·2791](LEDGER.md?plain=1#L2791) | 2026-12-24 13:42:23 UTC • FIRSTTELL one new replay and SHIPLOG registered • direct results ahead of the simulator |
+| [now·2799](LEDGER.md?plain=1#L2799) | 2026-12-24 13:32:28 UTC • FLYTALER and WORKVOICE • finished, related tests partially recorded |
+| [now·2805](LEDGER.md?plain=1#L2805) | 2026-12-24 13:32:04 UTC • FLYDUAL • registered before any generation, fit or read |
+| [now·2809](LEDGER.md?plain=1#L2809) | 2026-12-24 13:13:56 UTC • ANSWERECHO • which job did I say, and which worker can actually help? |
+| [now·2813](LEDGER.md?plain=1#L2813) | 2026-12-24 13:07:15 UTC • FLYWORD • what if the same exchange were described with another verb? |
+| [now·2817](LEDGER.md?plain=1#L2817) | 2026-12-24 13:05:48 UTC • FLYLINING • some right answers hid lost people |
+| [now·2821](LEDGER.md?plain=1#L2821) | 2026-12-24 13:03:17 UTC • WRITELINK and WRITELINKR • all interrupted trials |
+| [now·2825](LEDGER.md?plain=1#L2825) | 2026-12-24 12:52:50 UTC • FLYBIND • keep the people separate from the action |
+| [now·2831](LEDGER.md?plain=1#L2831) | 2026-12-24 12:45:15 UTC • Snapshot 100 • jobs, actions and time |
+| [now·2837](LEDGER.md?plain=1#L2837) | 2026-12-24 12:32:13 UTC • FLYLINING • who moved the other object? |
+| [now·2841](LEDGER.md?plain=1#L2841) | 2026-12-24 12:27:07 UTC • FIRSTTELL • freeze the writing lessons |
+| [now·2845](LEDGER.md?plain=1#L2845) | 2026-12-24 12:26:00 UTC • TURNPAIRS • retrospective practice audit |
+| [now·2849](LEDGER.md?plain=1#L2849) | 2026-12-24 12:14:52 UTC • FLYGAP • freeze separate clocks before the run |
+| [now·2853](LEDGER.md?plain=1#L2853) | 2026-12-24 12:12:56 UTC • FLYORIGIN • post hoc recount of FLYTALE and available FLYTALER answers |
+| [now·2857](LEDGER.md?plain=1#L2857) | 2026-12-24 12:00:41 UTC • WORKVOTE • registered frozen spelling comparison |
+| [now·2861](LEDGER.md?plain=1#L2861) | 2026-12-24 11:57:50 UTC • Snapshot 99 • full original electrical reading and placement comparisons, partial practice revisions |
+| [now·2867](LEDGER.md?plain=1#L2867) | 2026-12-24 11:38:42 UTC • FLYTALER • single curriculum revision registered |
+| [now·2871](LEDGER.md?plain=1#L2871) | 2026-12-24 11:31:10 UTC • FLYFIRST registered • short lights and the first sentence |
+| [now·2877](LEDGER.md?plain=1#L2877) | 2026-12-24 11:21:52 UTC • WORKVOICE registered • does a job answer remain available before a free story? |
+| [now·2881](LEDGER.md?plain=1#L2881) | 2026-12-24 11:15:49 UTC • FLYVAULTR registered • can the same node learn from an imperfect final signal? |
+| [now·2887](LEDGER.md?plain=1#L2887) | 2026-12-24 11:09:45 UTC • Snapshot 98 measurement cutoff and FLYTALE fixture |
+| [now·2893](LEDGER.md?plain=1#L2893) | 2026-12-24 11:01:30 UTC • FLYTALE registered • from word order to event updates |
+| [now·2897](LEDGER.md?plain=1#L2897) | 2026-12-24 11:00:05 UTC • SHIPYARD first 16-visit replay and DEEDBOOK readback |
+| [now·2901](LEDGER.md?plain=1#L2901) | 2026-12-24 10:51:42 UTC • DEEDBOOK • audit the story after the actual question |
+| [now·2905](LEDGER.md?plain=1#L2905) | 2026-12-24 10:50:36 UTC • FLYSHUTTER registered • cadence and intensity in the same history |
+| [now·2909](LEDGER.md?plain=1#L2909) | 2026-12-24 10:46:52 UTC • Snapshot 97 • time, control and reading |
+| [now·2913](LEDGER.md?plain=1#L2913) | 2026-12-24 10:35:50 UTC • FLYVAULT registered |
+| [now·2917](LEDGER.md?plain=1#L2917) | 2026-12-24 10:27:11 UTC • SHIPYARD registered • author, activity decision and an older-page check from the opening |
+| [now·2921](LEDGER.md?plain=1#L2921) | 2026-12-24 10:24:49 UTC • SHIPMATE first replay • zero-loss grade incompatible with a scheduled drop |
+| [now·2925](LEDGER.md?plain=1#L2925) | 2026-12-24 10:19:07 UTC • FLYONSET registered • a long look and two new exchanges |
+| [now·2929](LEDGER.md?plain=1#L2929) | 2026-12-24 10:16:09 UTC • FLYBEAT fixture revision • exact reverse replay required |
+| [now·2933](LEDGER.md?plain=1#L2933) | 2026-12-24 10:13:46 UTC • FLYBEAT registered • when the notebook fails to move |
+| [now·2937](LEDGER.md?plain=1#L2937) | 2026-12-24 10:08:36 UTC • FLYCONTACT registered • a branch that can signal a coincidence |
+| [now·2941](LEDGER.md?plain=1#L2941) | 2026-12-24 10:04:54 UTC • SHIPMATE build check • examiner import |
+| [now·2945](LEDGER.md?plain=1#L2945) | 2026-12-24 09:57:52 UTC • SHIPMATE registered • measured actions on old and reworded openings |
+| [now·2949](LEDGER.md?plain=1#L2949) | 2026-12-24 09:57:10 UTC • PORTVOICE complete • matched decisions on the simulated desk |
+| [now·2953](LEDGER.md?plain=1#L2953) | 2026-12-24 09:50:49 UTC • WINGDRIFT and FRONTSTEP • all three verified |
+| [now·2957](LEDGER.md?plain=1#L2957) | 2026-12-24 09:47:16 UTC • PORTVOICE registered • seeing the request and choosing whether to answer |
+| [now·2961](LEDGER.md?plain=1#L2961) | 2026-12-24 09:45:57 UTC • TWINHOLDR • all 36 comparisons replayed |
+| [now·2965](LEDGER.md?plain=1#L2965) | 2026-12-24 09:44:30 UTC • HOMEPORT • normalised return complete across all three seeds, FLYROT first replay |
+| [now·2969](LEDGER.md?plain=1#L2969) | 2026-12-24 09:39:23 UTC • WINGDRIFT registered • inspect deposit strength after picture teaching |
+| [now·2973](LEDGER.md?plain=1#L2973) | 2026-12-24 09:38:04 UTC • WINGSPAR closed • trade-off at a longer delay |
+| [now·2977](LEDGER.md?plain=1#L2977) | 2026-12-24 09:35:25 UTC • TWINHOLDR registered • what to keep when someone changes their mind |
+| [now·2981](LEDGER.md?plain=1#L2981) | 2026-12-24 09:34:45 UTC • TWINHOLD • all 18 readers replayed, gains and additional failures |
+| [now·2985](LEDGER.md?plain=1#L2985) | 2026-12-24 09:27:29 UTC • TWINHOLD registered • preserve one request while denying another |
+| [now·2989](LEDGER.md?plain=1#L2989) | 2026-12-24 09:18:26 UTC • WINGSPAR • compatibility passed after two fixture repairs |
+| [now·2993](LEDGER.md?plain=1#L2993) | 2026-12-24 09:14:04 UTC • Snapshot 95 • replay receipts and remaining arms |
+| [now·2997](LEDGER.md?plain=1#L2997) | 2026-12-24 09:09:04 UTC • FLYROT • registered a test of the ring's main liability |
+| [now·3001](LEDGER.md?plain=1#L3001) | 2026-12-24 09:01:21 UTC • TWINASKR • split internal voltages did not pass |
+| [now·3005](LEDGER.md?plain=1#L3005) | 2026-12-24 08:57:22 UTC • DOGEARX • registered a correction to the examiner |
+| [now·3009](LEDGER.md?plain=1#L3009) | 2026-12-24 08:52:07 UTC • WINGSPAR • registered before implementation |
+| [now·3013](LEDGER.md?plain=1#L3013) | 2026-12-24 08:50:18 UTC • WINGCASE • interference despite a surviving memory |
+| [now·3017](LEDGER.md?plain=1#L3017) | 2026-12-24 08:42:17 UTC • WINGCASE • &#91;separate changes caused by forgetting and by competing writing&#93;(WINGCASE.md) |
+| [now·3021](LEDGER.md?plain=1#L3021) | 2026-12-24 08:36:30 UTC • FLYSETTLE • &#91;all geometric arms verified&#93;(FLYSETTLE.md) after snapshot 94 |
+| [now·3025](LEDGER.md?plain=1#L3025) | 2026-12-24 08:31:12 UTC • Snapshot 94 • four &#91;evidence updates&#93;(PUBLICATION.md) and the &#91;two-person recount&#93;(HOMEPORT.md) |
+| [now·3029](LEDGER.md?plain=1#L3029) | 2026-12-24 08:27:28 UTC • FRONTSTEP • &#91;frozen test of the silent openings&#93;(FRONTSTEP.md) |
+| [now·3033](LEDGER.md?plain=1#L3033) | 2026-12-24 08:23:43 UTC • HOMEPORT • diagnostic of writing on the same request with opposite facts |
+| [now·3037](LEDGER.md?plain=1#L3037) | 2026-12-24 08:13:28 UTC • FLYSETTLER • &#91;one preregistered timing revision&#93;(FLYSETTLER.md) |
+| [now·3041](LEDGER.md?plain=1#L3041) | 2026-12-24 08:12:42 UTC • FLYSETTLE • &#91;compact three-seed result before completion of other layouts&#93;(FLYSETTLE.md) |
+| [now·3045](LEDGER.md?plain=1#L3045) | 2026-12-24 08:11:34 UTC • DOGEAR • &#91;second rereading circuit verified&#93;(DOGEAR.md) |
+| [now·3049](LEDGER.md?plain=1#L3049) | 2026-12-24 08:09:42 UTC • HOMEPORT • &#91;all three original controls replayed&#93;(HOMEPORT.md) |
+| [now·3053](LEDGER.md?plain=1#L3053) | 2026-12-24 07:59:53 UTC • FLYSETTLE • &#91;registered a training change&#93;(FLYSETTLE.md) with no diagnostic re-entry at evaluation |
+| [now·3057](LEDGER.md?plain=1#L3057) | 2026-12-24 07:59:44 UTC • FLYBREAK • &#91;21 frozen replays&#93;(FLYBREAK.md) and 16,128 public traces |
+| [now·3061](LEDGER.md?plain=1#L3061) | 2026-12-24 07:53:41 UTC • FLYBREAK • &#91;frozen diagnosis of repeated answers&#93;(FLYBREAK.md) |
+| [now·3065](LEDGER.md?plain=1#L3065) | 2026-12-24 07:52:30 UTC • FLYTRACE • &#91;verified the 45 base panels&#93;(FLYTRACE.md) of the first five arms |
+| [now·3069](LEDGER.md?plain=1#L3069) | 2026-12-24 07:51:00 UTC • FLYTRACE • &#91;frozen diagnostic using the public predictions&#93;(FLYTRACE.md) |
+| [now·3073](LEDGER.md?plain=1#L3073) | 2026-12-24 07:50:02 UTC • FLYMAP • &#91;15 synthetic checks passed&#93;(FLYMAP.md), no measured graph loaded |
+| [now·3077](LEDGER.md?plain=1#L3077) | 2026-12-24 07:46:53 UTC • FLYMAP • &#91;freeze the proposed anatomical check&#93;(FLYMAP.md) before seeing the weights |
+| [now·3081](LEDGER.md?plain=1#L3081) | 2026-12-24 07:28:21 UTC • TWINASKR • &#91;one spatial variation inside each decision node&#93;(TWINASKR.md) registered |
+| [now·3085](LEDGER.md?plain=1#L3085) | 2026-12-24 07:27:35 UTC • TWINASK • &#91;a single threshold fails&#93;(TWINASK.md) on every trained reader |
+| [now·3089](LEDGER.md?plain=1#L3089) | 2026-12-24 07:25:46 UTC • TWINASK • &#91;frozen permission ceiling&#93;(TWINASK.md) after original decisions |
+| [now·3093](LEDGER.md?plain=1#L3093) | 2026-12-24 07:24:29 UTC • TWINASK • &#91;18 matched fits and independent repeats&#93;(TWINASK.md) |
+| [now·3097](LEDGER.md?plain=1#L3097) | 2026-12-24 07:22:19 UTC • FLYPULSE • &#91;verified 15 fits without retraining&#93;(FLYPULSE.md) |
+| [now·3101](LEDGER.md?plain=1#L3101) | 2026-12-24 07:21:43 UTC • TYPEWEIGHT • &#91;all three practice audits&#93;(TYPEWEIGHT.md) permit the registered 52M comparison |
+| [now·3105](LEDGER.md?plain=1#L3105) | 2026-12-24 07:19:40 UTC • FLYFOLD • &#91;equalise access to the six participants&#93;(FLYFOLD.md) before fitting |
+| [now·3109](LEDGER.md?plain=1#L3109) | 2026-12-24 07:18:49 UTC • FLYSWAP • &#91;all 21 fits and restarts&#93;(FLYSWAP.md) verified |
+| [now·3113](LEDGER.md?plain=1#L3113) | 2026-12-24 07:12:30 UTC • TWINASK • &#91;test selective cancellation&#93;(TWINASK.md) before fitting |
+| [now·3117](LEDGER.md?plain=1#L3117) | 2026-12-24 07:06:33 UTC • FLYPULSE • &#91;identify the interaction in the swap test&#93;(FLYPULSE.md) before inspection |
+| [now·3121](LEDGER.md?plain=1#L3121) | 2026-12-24 07:05:46 UTC • HOMEPORT • second baseline and first &#91;DOGEAR&#93;(DOGEAR.md) rereading result |
+| [now·3125](LEDGER.md?plain=1#L3125) | 2026-12-24 06:57:40 UTC • FLYSWAP • practice generator and readout audit before training |
+| [now·3129](LEDGER.md?plain=1#L3129) | 2026-12-24 06:55:02 UTC • FLYSWAP • &#91;track the notebook through real and imagined exchanges&#93;(FLYSWAP.md) registered |
+| [now·3133](LEDGER.md?plain=1#L3133) | 2026-12-24 06:52:15 UTC • ESTUARYR • all 48 &#91;private numerical replays&#93;(ESTUARYR.md) agree, no promotion |
+| [now·3137](LEDGER.md?plain=1#L3137) | 2026-12-24 06:51:13 UTC • DOGEAR • six fits replayed, simulator serialization interrupted and corrected |
+| [now·3141](LEDGER.md?plain=1#L3141) | 2026-12-24 06:50:25 UTC • FLYBRANCH • &#91;full three-seed threshold comparison&#93;(FLYBRANCH.md) complete |
+| [now·3145](LEDGER.md?plain=1#L3145) | 2026-12-24 06:42:03 UTC • DOGEAR • &#91;go back to the writer's earlier page&#93;(DOGEAR.md) registered |
+| [now·3149](LEDGER.md?plain=1#L3149) | 2026-12-24 06:35:57 UTC • TURNSTILER • all 30 fits restarted, input-only change rejected |
+| [now·3153](LEDGER.md?plain=1#L3153) | 2026-12-24 06:35:10 UTC • FLYBRANCH • &#91;separate sensory and returned signals within a node&#93;(FLYBRANCH.md) registered |
+| [now·3157](LEDGER.md?plain=1#L3157) | 2026-12-24 06:33:21 UTC • FLYLOOP + FLYWAKE • all 21 fits and replays complete, no adoption |
+| [now·3161](LEDGER.md?plain=1#L3161) | 2026-12-24 06:26:40 UTC • FLYWAKE • &#91;frozen post-stop state exchanges&#93;(FLYWAKE.md) registered |
+| [now·3165](LEDGER.md?plain=1#L3165) | 2026-12-24 06:25:54 UTC • FLYLOOP • seed 1 local result, hold and cancellation separate |
+| [now·3169](LEDGER.md?plain=1#L3169) | 2026-12-24 06:24:53 UTC • FLYLOOP • seven fixtures passed on all three seeds before fitting |
+| [now·3173](LEDGER.md?plain=1#L3173) | 2026-12-24 06:22:03 UTC • PAGESEAL • one paired intervention scored, two controls outstanding |
+| [now·3177](LEDGER.md?plain=1#L3177) | 2026-12-24 06:17:22 UTC • FLYLOOP • registered &#91;small feedback geometry test&#93;(FLYLOOP.md) |
+| [now·3181](LEDGER.md?plain=1#L3181) | 2026-12-24 06:14:43 UTC • RESULT ESTUARYR • first signed reversal 7 → 0 → 47, earlier lesson protection failed |
+| [now·3189](LEDGER.md?plain=1#L3189) | 2026-12-24 06:10:51 UTC • LEAFTURN • all 54 ratings entered before unmasking |
+| [now·3200](LEDGER.md?plain=1#L3200) | 2026-12-24 06:09:48 UTC • LEAFTURN • blind order sealed before opening |
+| [now·3204](LEDGER.md?plain=1#L3204) | 2026-12-24 06:09:03 UTC • LEAFTURN • &#91;masked story comparison&#93;(LEAFTURN.md) registered |
+| [now·3208](LEDGER.md?plain=1#L3208) | 2026-12-24 06:08:16 UTC • BRAIDR • third two-pass author replayed in &#91;the delayed-writing comparison&#93;(BRAIDR.md) |
+| [now·3212](LEDGER.md?plain=1#L3212) | 2026-12-24 05:59:42 UTC • PAGEWIRE • learned duration at the reworded keyboard for one seed |
+| [now·3216](LEDGER.md?plain=1#L3216) | 2026-12-24 05:59:05 UTC • TURNSTILER • &#91;one change to overlapping sensory contacts&#93;(TURNSTILER.md) registered |
+| [now·3220](LEDGER.md?plain=1#L3220) | 2026-12-24 05:45:22 UTC • PAGESEAL • registered &#91;earlier-page and confirmed-echo diagnostic&#93;(PAGESEAL.md) |
+| [now·3224](LEDGER.md?plain=1#L3224) | 2026-12-24 05:38:20 UTC • TURNSTILE • local cause found, no general safety pass |
+| [now·3228](LEDGER.md?plain=1#L3228) | 2026-12-24 05:32:25 UTC • TURNSTILE • register frozen routing diagnosis |
+| [now·3232](LEDGER.md?plain=1#L3232) | 2026-12-24 05:25:15 UTC • HEADWATER • register an admission test |
+| [now·3236](LEDGER.md?plain=1#L3236) | 2026-12-24 05:24:05 UTC • TIDALPOST and BRAIDR • first two replays each |
+| [now·3240](LEDGER.md?plain=1#L3240) | 2026-12-24 05:23:18 UTC • HOMEPORT • first complete replay and early selection hazard |
+| [now·3244](LEDGER.md?plain=1#L3244) | 2026-12-24 05:02:16 UTC • TYPEWEIGHT registration • check the teaching signal on an actual word |
+| [now·3248](LEDGER.md?plain=1#L3248) | 2026-12-24 05:01:00 UTC • ESTUARY • three comparison replays complete, all six screens failed |
+| [now·3252](LEDGER.md?plain=1#L3252) | 2026-12-24 04:54:42 UTC • SOUNDINGS registration • Track the information lost at every later write |
+| [now·3256](LEDGER.md?plain=1#L3256) | 2026-12-24 04:50:26 UTC • TIDALPOST registration • Does information flow back into a better answer? |
+| [now·3260](LEDGER.md?plain=1#L3260) | 2026-12-24 04:34:11 UTC • ESTUARY and BACKFLOW • longer retention, failed corrections in every signed fit |
+| [now·3264](LEDGER.md?plain=1#L3264) | 2026-12-24 04:29:49 UTC • HOMEPORT registration • one saved policy from request through artwork and another reply |
+| [now·3268](LEDGER.md?plain=1#L3268) | 2026-12-24 04:25:50 UTC • BACKFLOW registration • trace the effect of slow levels through eight visual lessons |
+| [now·3272](LEDGER.md?plain=1#L3272) | 2026-12-24 04:18:17 UTC • ESTUARYR registered • align only the component that the new visual feedback challenges |
+| [now·3276](LEDGER.md?plain=1#L3276) | 2026-12-24 04:16:42 UTC • ESTUARY seed one failed on corrections • SCROLLBACK replayed all three writers |
+| [now·3280](LEDGER.md?plain=1#L3280) | 2026-12-24 04:13:20 UTC • BRAIDR conditional registration • one extra number while reading, then write unaided |
+| [now·3284](LEDGER.md?plain=1#L3284) | 2026-12-24 04:03:46 UTC • ESTUARY registered • will slower memory recover a fact or bring back an obsolete choice? |
+| [now·3288](LEDGER.md?plain=1#L3288) | 2026-12-24 03:57:03 UTC • INRUSH registered • a weak first write or a missing relationship? |
+| [now·3292](LEDGER.md?plain=1#L3292) | 2026-12-24 03:55:45 UTC • ROLEDROP intake replayed • weak stored reports and a real return to the page |
+| [now·3296](LEDGER.md?plain=1#L3296) | 2026-12-24 03:43:36 UTC • ROLEDROP registered • locate missing roles before fitting again |
+| [now·3300](LEDGER.md?plain=1#L3300) | 2026-12-24 03:42:17 UTC • Three original STORYMARK circuit visits sets replayed • SCROLLBACKR virtual revision rejected |
+| [now·3304](LEDGER.md?plain=1#L3304) | 2026-12-24 03:32:57 UTC • SCROLLBACK missed its virtual gate • SCROLLBACKR registered |
+| [now·3308](LEDGER.md?plain=1#L3308) | 2026-12-24 03:27:05 UTC • SCROLLBACK registered • real clicks to consult an older document |
+| [now·3312](LEDGER.md?plain=1#L3312) | 2026-12-24 03:19:22 UTC • MANDATER stopped, second STORYMARK result and author parity |
+| [now·3316](LEDGER.md?plain=1#L3316) | 2026-12-24 03:09:41 UTC • BRAID • prior to fitting |
+| [now·3320](LEDGER.md?plain=1#L3320) | 2026-12-24 03:02:05 UTC • MANDATER • prior to the single lesson revision |
+| [now·3324](LEDGER.md?plain=1#L3324) | 2026-12-24 03:00:37 UTC • STORYMARK first desk and MANDATE three-seed decision |
+| [now·3329](LEDGER.md?plain=1#L3329) | 2026-12-24 02:50:14 UTC • MANDATE • prior to training |
+| [now·3333](LEDGER.md?plain=1#L3333) | 2026-12-24 02:39:22 UTC • STORYMARKR • revised practice, before fitting |
+| [now·3337](LEDGER.md?plain=1#L3337) | 2026-12-24 02:36:59 UTC • LINOCUT replicated, PAGETURNR one panel and STORYMARK's first errors |
+| [now·3344](LEDGER.md?plain=1#L3344) | 2026-12-24 02:20:17 UTC • LINOCUT • all three fits and fresh process repeats verified |
+| [now·3348](LEDGER.md?plain=1#L3348) | 2026-12-24 02:17:46 UTC • STORYMARK • can what the writer actually did determine what its hand draws? |
+| [now·3352](LEDGER.md?plain=1#L3352) | 2026-12-24 02:07:42 UTC • LINOCUT • stopped before fitting |
+| [now·3356](LEDGER.md?plain=1#L3356) | 2026-12-24 02:07:04 UTC • LINOCUT • case lock |
+| [now·3360](LEDGER.md?plain=1#L3360) | 2026-12-24 02:03:30 UTC • LINOCUT • a physical test before asking the writer to illustrate its choice |
+| [now·3364](LEDGER.md?plain=1#L3364) | 2026-12-24 02:02:38 UTC • LASTSAY and returning to work • failures and remaining leads |
+| [now·3368](LEDGER.md?plain=1#L3368) | 2026-12-24 01:52:36 UTC • PAGETURNR • preregister a single substitution revision |
+| [now·3372](LEDGER.md?plain=1#L3372) | 2026-12-24 01:52:05 UTC • PROPERNAME and PAGETURN • verified first returns |
+| [now·3376](LEDGER.md?plain=1#L3376) | 2026-12-24 01:46:05 UTC • PROPERNAME • retrospective scorer audit |
+| [now·3380](LEDGER.md?plain=1#L3380) | 2026-12-24 01:37:57 UTC • LASTSAY • held-key wording before touching the hand |
+| [now·3384](LEDGER.md?plain=1#L3384) | 2026-12-24 01:32:08 UTC • WRITELINKR • keep positive and negative relationship evidence available while writing |
+| [now·3388](LEDGER.md?plain=1#L3388) | 2026-12-24 01:24:13 UTC • PAGETURN • graded self-inspection before simulated typing |
+| [now·3392](LEDGER.md?plain=1#L3392) | 2026-12-24 01:20:56 UTC • SOURCEVIEWR, TENOR, CHARGEWELL and ROLELENS • partial replays |
+| [now·3396](LEDGER.md?plain=1#L3396) | 2026-12-24 01:12:18 UTC • ROLELENS • registered before fitting any examiner |
+| [now·3400](LEDGER.md?plain=1#L3400) | 2026-12-24 01:05:51 UTC • POSTSEAM and SOURCEVIEW • first paired panels closed. CHARGEWELL registered |
+| [now·3404](LEDGER.md?plain=1#L3404) | 2026-12-24 00:57:55 UTC • TENOR • registered before fitting |
+| [now·3408](LEDGER.md?plain=1#L3408) | 2026-12-24 00:57:11 UTC • REPLYFORM and REPLYFORMR • three curriculum comparisons complete, first two author replays |
+| [now·3412](LEDGER.md?plain=1#L3412) | 2026-12-24 00:48:40 UTC • PAGEKEEP • unfamiliar first visit set did not transfer |
+| [now·3416](LEDGER.md?plain=1#L3416) | 2026-12-24 00:46:47 UTC • REPLYFORMR • the same name can begin a requested story |
+| [now·3420](LEDGER.md?plain=1#L3420) | 2026-12-24 00:43:56 UTC • CUSTODY first transfer and REPLYFORM first writing tapes • retained handover information, lost longer replies |
+| [now·3424](LEDGER.md?plain=1#L3424) | 2026-12-24 00:40:51 UTC • SOURCEVIEWR • one curriculum revision using the writer's actual errors |
+| [now·3428](LEDGER.md?plain=1#L3428) | 2026-12-24 00:38:40 UTC • SOURCEVIEW and SECONDPOSTR • useful content still waits for the right question |
+| [now·3432](LEDGER.md?plain=1#L3432) | 2026-12-24 00:31:38 UTC • REPLYFORM • can an owner request influence when the model has said enough? |
+| [now·3436](LEDGER.md?plain=1#L3436) | 2026-12-24 00:29:05 UTC • WRITELINK seed 1 • the correct opening is often followed by another story |
+| [now·3440](LEDGER.md?plain=1#L3440) | 2026-12-24 00:12:02 UTC • SOURCEVIEW • one purpose decision and a separate need-to-look decision |
+| [now·3444](LEDGER.md?plain=1#L3444) | 2026-12-24 00:09:57 UTC • REFERRAL and SECONDPOSTR • confidence missed useful looks, second teaching replay |
+| [now·3448](LEDGER.md?plain=1#L3448) | 2026-12-24 00:07:42 UTC • REFERRAL • does first-piece doubt predict benefit from a page? |
+| [now·3452](LEDGER.md?plain=1#L3452) | 2026-12-24 00:03:59 UTC • PAGEWIRE • seed one transfer replay failed |
+| [now·3456](LEDGER.md?plain=1#L3456) | 2026-12-24 00:02:00 UTC • PAGEKEEP • first no-return comparison replayed |
+| [now·3460](LEDGER.md?plain=1#L3460) | 2026-12-24 00:00:08 UTC • Continue the V2.5 trials |

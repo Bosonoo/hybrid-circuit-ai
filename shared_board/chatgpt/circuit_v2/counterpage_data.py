@@ -6,6 +6,10 @@ import playroom_grade as course
 import longkeel_grade as depth
 import playroom_read as first
 import longkeel_read as second
+import crossdraft_grade as contrast
+import crossdraft_read as third
+import repertory_final_grade as repeat
+import repertory_final as fourth
 from playroom_report import examine,packet,Lexicon,read,sha,pin,output,play,PANELS
 from playroom_grade import BITS,rows
 FIELDS=("same","spoken","equal_text","bind","addressed","credible","complete","intrusion",
@@ -25,7 +29,7 @@ def samples(home,i,run,name,grades,lex):
     pack,=[r for r in rows("packs",name)if r["seed"]==i]
     assert pin(logs)==pack["source"]
     for a in run.ALL:
-        module=first if a in first.ALL else second
+        module=first if a in first.ALL else second if a in second.ALL else run
         d=module.place(home,i,a)
         x,y=[read(d/(p+".json"))for p in ("exam","repeat")]
         z=x["proof"]
@@ -97,6 +101,8 @@ def material(h,ids):
     summary=[]
     main=verified(course,"playroom")
     larger=verified(depth,"longkeel")if any(i in depth.RATINGS for i in ids)else None
+    more=verified(contrast,"crossdraft")if any(i in contrast.RATINGS for i in ids)else None
+    again=verified(repeat,"repertoryfinal")if any(i in repeat.RATINGS for i in ids)else None
     for i in ids:
         lex=Lexicon(h,i)
         v=samples(h,i,first,"playroom",main,lex)
@@ -104,6 +110,12 @@ def material(h,ids):
             test=samples(h,i,second,"longkeel",larger,lex)
             assert v["aligned"]==test.pop("aligned")
             v.update(test)
+        for marks,model,source,ratings in ((contrast,third,"crossdraft",more),(repeat,fourth,"repertoryfinal",again)):
+            if i in marks.RATINGS:
+                test=samples(h,i,model,source,ratings,lex)
+                for a,detail in test.items():
+                    if a in v:assert v[a]==detail
+                    else:v[a]=detail
         for a,trial in v.items():
             for k,records in trial["cases"].items():
                 g=differences(i,a,{k:records})

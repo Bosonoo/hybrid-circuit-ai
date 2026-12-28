@@ -3,3 +3,7 @@ seed,dataset,mode,total,automatic,fields,valid,practiced,verbatim,cross,review,c
 1,earlier,forward,4,4,4,4,4,4,0,4,4,0,0,0,2,2
 1,fresh,normal,12,8,8,12,7,6,0,5,2,3,0,0,2,0
 1,fresh,forward,12,8,8,12,7,6,0,5,5,3,0,0,2,2
+2,earlier,normal,4,3,3,4,4,4,0,3,2,0,0,0,1,1
+2,earlier,forward,4,3,3,4,4,4,0,3,3,0,0,0,1,1
+2,fresh,normal,12,8,8,12,9,7,0,6,3,2,0,0,1,0
+2,fresh,forward,12,8,8,12,9,7,0,6,6,2,0,0,1,1

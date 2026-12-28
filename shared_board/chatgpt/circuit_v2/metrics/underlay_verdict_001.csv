@@ -1,0 +1,7 @@
+seed,arm,baseline,matched,nominal,supported,improvement,over,decline,spoiled,repaired,row_spoils,relative,absolute,passed
+1,full_supported,48,48,14,44,-4,30,16,0,6,0,0,0,0
+1,store_supported,48,9,20,17,-31,-3,45,1,6,1,0,0,0
+2,full_supported,29,29,44,47,18,3,35,0,7,0,0,0,0
+2,store_supported,29,0,40,34,5,-6,41,21,32,21,0,0,0
+3,full_supported,93,93,70,60,-33,-10,12,5,12,5,0,0,0
+3,store_supported,93,17,2,12,-81,10,36,15,18,15,0,0,0

@@ -3,3 +3,7 @@ seed,arm,cue,fresh,complete_cue,complete_fresh,complete_change,opening,withdraw,
 1,slow,0,0,0,0,1,0,0,3,0,0,0
 1,fast_cut,0,0,0,0,1,0,0,2,0,0,0
 1,slow_cut,0,0,0,0,0,0,0,2,0,0,0
+2,fast,0,0,0,0,1,0,0,0,0,0,0
+2,slow,0,0,0,0,1,0,0,0,0,0,0
+2,fast_cut,0,0,0,0,0,0,0,0,0,0,0
+2,slow_cut,0,1,0,0,0,0,0,0,0,0,0

@@ -24,3 +24,17 @@ python -I -B fullspan_run.py HOME INPUT repeat 1 2 3
 python -I -B fullspan_report.py HOME
 python -I -B fullspan_counts.py
 ```
+
+## Results • the combined lesson failed
+
+All nine additional 1,440-update fits reproduced the next ten updates from the restart. All 74,304 requests across the 24 evaluated configurations reproduced in reverse batch order. Reusing the same cases does not give 74,304 independent tests. Full with Quick reproduced the previous BRIDLE receipts. The writer has not been refitted in this study.
+
+|Start|Full|Store|Choose|Together|Together minus Full|Delay|Revised|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|1|48|9|31|9|−39|45 → 0|30 → 38|
+|2|29|0|15|73|+44|35 → 0|44 → 34|
+|3|93|17|26|49|−44|18 → 0|33 → 12|
+
+First four columns count complete Early, Late, New and Recast groups out of 192. Native and Quick happened to have identical totals on these four columns. Delay and Revised are additional Quick checks out of 48. The apparent advantage of a more explicit course on start 2 reversed on the other starts. Store alone fell on every start. Earlier withdrawal on Together with Quick was 24/13/24 of 24. The corresponding Cancel and Ordinary scores were 46/41/37 and 48/45/47 of 48. No promotion. [Scores](metrics/fullspan_gate_001.csv) · [crossed effects](metrics/fullspan_effects_001.csv) · [repairs, spoils and gates](metrics/fullspan_compare_001.csv) · [runs](metrics/fullspan_runs_001.csv).
+
+Inspect [SPANGLASS](SPANGLASS.md) for the separate diagnostic of whether a different final read could rescue these particular stores.

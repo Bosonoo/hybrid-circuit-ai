@@ -2,6 +2,16 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 03:56:05 UTC • UNDERLAY • calibrated read, both deposits failed
+
+All twelve fits replayed training and exam. Full Quick → Supported 48→44, 29→47, 93→60 earlier groups of 192. Revised 30→18, 44→9, 33→25. The second start alone gained earlier groups and missed both the advantage over Order and preservation. [Report and corrections](UNDERLAY.md). No promotion. [VIGNETTE](VIGNETTE.md) first frozen author replay in progress. [COUNTERPOINT](COUNTERPOINT.md) alternative idea control, draw replay, selection, masked review and factual continuation implemented. CPU sampling, state carry and synthetic grade controls passed, awaits first generated set. Local only.
+
+## 2026-12-28 03:41:17 UTC • First two SETTYPE returns, FULLSPAN, VIGNETTE and response selection
+
+[SETTYPE](SETTYPE.md) replayed 352 ordinary turns per start and version with matching controls and restarts. On starts 1/2 complete recombined visits improved 22→40 and 20→35 of 48. Start 2 missed 13/16 earlier and 36/48 recombined. [FAIRCOPY](FAIRCOPY.md) masked review on those recombined visits remained 5→5 and 6→6 of twelve. More of those stories arrived in otherwise successful visits. This correction helps finish names, with no evidence yet of a better story. Start 3 pending. All are simulated.
+
+[FOYER](FOYER.md) and [FIRSTBAR](FIRSTBAR.md) replayed on start 2. No complete opposite pair transferred in the supplied-prefix control on either author. [FULLSPAN](FULLSPAN.md) missed on all three starts, losing all complete delayed choices. [SPANGLASS](SPANGLASS.md) tests the cause with the answers available to the examiner only. [UNDERLAY](UNDERLAY.md) tests a narrower learned read with the deposits fixed. [VIGNETTE](VIGNETTE.md) keeps the previous reader as planned and measures actual prose. See [research order](REASONING_28.md) for the separate questions of useful alternatives and predicting consequences. Local synthetic tests, unchanged 52M reference, no new rental or desktop access.
+
 ## 2026-12-28 03:09:29 UTC • FULLSPAN • extend the earlier lessons without increasing capacity
 
 [Plan](FULLSPAN.md). Keep the two memories, original lessons and learned Quick correction unchanged at use. Test teaching the circuit where to keep early subjects and which ones to use separately, then together. Include all 4096 former examples in this additional supervision, with matching exposure in all arms. Frozen evidence from BASCULE motivated the change. No rent.

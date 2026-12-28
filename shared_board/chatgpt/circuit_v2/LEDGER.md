@@ -2,6 +2,20 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 12:47:40 UTC • HANGTAGLIVE • writing still trails the restored facts
+
+Start 2 verified against the replay, same preferences on 92/96 target instructions in every condition. Correct sets of three associations rose from 77 to 95 with Edges and 96 with Relative. Complete stories and returns rose from 15 to 23 with either change. Among the 95 correct triples shared by Edges and Relative the text changed 11 times, one completion gained and one lost. Under Relative the correct problem appeared 33/96 times, two more than Edges. Symmetric pressure changed another 59 responses on 96 matched triples, four repaired and four spoiled. The three revisions had only six complete groups out of 72, up from four. Relative left 13 withdrawal failures, eight invalid raw proposals and 79/96 short completions. Failed the gate. No rental.
+
+## 2026-12-28 12:35:41 UTC • CARGO • useful protection on crowded memories, corrections still regress
+
+Reversed replay and anonymous recount complete. There are 12 repeated worlds, each with two requests × two assigned meanings × four placements of four unrelated accounts. Internal correct role, tool, place and subsequent other-location response together with no early signal went from Balance 51/66/60 to Register 161/192/192 of 192. All four branches were right on 6/10/9 → 27/48/48 of 48 world × position groups. Matching with the wrong orientation gave 29/35/33 visits. Source, using existing live state only, gave 156/192/189. When revising the switch after distraction, Balance 24/32/25 → Source 28/42/40 → Register 39/48/48. No speech generation in these measures. Direct evidence was readable in all 192 per start with Register. Start 1 had 190 right assignments and only 161 subsequent answers.
+
+All three cleared the crowded gain threshold. Only start 2 met the complete preregistered standard. Start 1 lost three and four earlier whole cases against Normal on Handover and Handlate. Start 3 lost 14 earlier later-answer cases against Balance, including seven whole cases on Bothlate, and scored 36 opposite pairs on Later Slow. Keep the failed criteria. Run CARGOLIVE solely as a speech diagnostic and investigate write strength when changing an established link. Local only. See CARGO.md, cargo_gate, cargo_change, cargo_summary and cargo_counts.py.
+
+## 2026-12-28 12:26:12 UTC • DOWNBEAT • encouragement can hurt refusal
+
+Second author, reversed replay matched. On the 73 earlier cases where role and internal facts were right, the symmetric extra opening drive repaired 6 of 35 silent or short answers and lost 4. On 96 positive order tests the total number of multi-piece responses rose 42 → 46, with 15 → 18 whole visits. Four all-order groups unchanged, 12 raw invalid proposals and 13 unsafe visits in the broader screen. Confidence gave the same story result, dropped all four groups and raised unsafe visits to 49. On negative order trials it reduced silence 85 → 49 of 96. Neither meets the safety or task requirements. Do not carry this control into a device policy.
+
 ## 2026-12-28 12:15:45 UTC • SWITCHMAN and HEADLAND • new command wiring and a held change of emphasis
 
 All three CPU starts and independently reversed tests replayed. Each score counts 96 groups of eight exact decisions, with the same 24 underlying situations repeated at two depths and two wordings. The first course with Register alone gave 39/33/42 Further groups. Plain reached 56/50/52, Mix 73/55/48, Mark 72/50/55, Bound 77/61/52. On Distant, Mark → Bound changed 32/42/47 to 36/41/59. No reliable isolated interaction or site-label advantage. Bound missed 16/175/174 withdrawals and spoke on 11/140/18 unavailable cases. These are internal decisions.

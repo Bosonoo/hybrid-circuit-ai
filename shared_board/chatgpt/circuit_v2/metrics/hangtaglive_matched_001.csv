@@ -5,3 +5,9 @@ seed,control,arm,both,response,changed_site,goal_fixed,goal_lost,fixed,lost
 1,base,symmetric,45,28,18,1,0,5,0
 1,push,symmetric,45,8,0,0,0,0,1
 1,relative,symmetric,96,54,38,1,12,1,14
+2,base,edges,77,12,6,6,0,7,0
+2,base,relative,77,15,6,7,0,7,1
+2,edges,relative,95,11,0,2,0,1,1
+2,base,symmetric,77,46,42,8,1,6,0
+2,push,symmetric,77,10,0,3,0,3,0
+2,relative,symmetric,96,59,53,3,3,4,4

@@ -8,3 +8,12 @@ seed,target,measure,before,after,repairs,spoils
 1,2,whole,60,37,0,23
 1,2,quiet,13,24,11,0
 1,2,bad,0,0,0,0
+2,0,whole,18,18,0,0
+2,0,quiet,24,24,0,0
+2,0,bad,0,0,0,0
+2,1,whole,85,49,0,36
+2,1,quiet,85,49,0,36
+2,1,bad,11,47,36,0
+2,2,whole,68,42,0,26
+2,2,quiet,17,24,7,0
+2,2,bad,0,0,0,0

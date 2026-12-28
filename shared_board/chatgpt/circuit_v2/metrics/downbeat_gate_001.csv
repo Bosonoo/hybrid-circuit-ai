@@ -1,3 +1,5 @@
 seed,arm,eligible,silent_short,fixed,lost,earlier_whole,prior_lost,stories,lift,groups,gain,raw,unsafe,first,story,preserve,safe,passed
 1,symmetric,36,18,1,0,24,0,8,6,10,0,5,0,0,0,0,0,0
 1,confidence,36,18,1,0,24,0,9,7,0,-10,5,34,0,0,0,0,0
+2,symmetric,73,35,6,4,24,0,18,3,4,0,12,13,0,0,0,0,0
+2,confidence,73,35,6,4,24,0,18,3,0,-4,12,49,0,0,0,0,0

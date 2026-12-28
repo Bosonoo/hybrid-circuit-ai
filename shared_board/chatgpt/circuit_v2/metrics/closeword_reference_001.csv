@@ -1,0 +1,9 @@
+seed,surface,lead,panel,bridge,cut,n,different,winner,max_error
+1,before,original,after,first,normal,96,0,0,0
+1,before,original,same,then,normal,96,0,0,0
+1,before,original,switch,then,normal,96,0,0,0
+1,before,original,quiet,then,normal,96,0,0,0
+1,current,small,after,first,normal,96,0,0,382
+1,current,small,same,finally,normal,96,0,0,340
+1,current,small,switch,finally,normal,96,0,0,322
+1,current,small,quiet,finally,normal,96,0,0,33

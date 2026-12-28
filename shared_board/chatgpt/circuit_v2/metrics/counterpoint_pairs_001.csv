@@ -1,0 +1,5 @@
+seed,arm,goal_first,goal_any_ok,goal_chosen,goal_whole,tool_first,tool_any_ok,tool_chosen,tool_whole
+1,greedy,0,0,0,0,0,0,0,0
+1,ordinary,0,0,0,0,0,0,0,0
+1,warm,0,0,0,0,0,0,0,0
+1,depart,0,0,0,0,0,0,0,0

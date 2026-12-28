@@ -10,6 +10,11 @@ REVIEWS={
 11111 shades 11100 wind 11111 synchronises 10001 unclear 11111 locates 11111 retrieves 11111 prompts
 11111 reminds 11111 prompts
 """),
+3: ("2a3b739be892de7690032b15e38eaa0a1469abbcb7f4e2eb6c174a25a404668c", """
+11111 locates 11111 entertains 00000 fragment 11111 retrieves 01001 noneed 11111 shades 10001 wrongholder
+11111 reassures 11111 reunites 11111 lights 11000 mismatch 11111 locates 11111 reassures 11111 signals
+11101 noresult 11111 records 11111 carries
+"""),
 }
 
 

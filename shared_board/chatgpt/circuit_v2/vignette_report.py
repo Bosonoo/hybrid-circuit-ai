@@ -36,7 +36,8 @@ def measurements(i,a,lex,proof):
             for p in PANELS:
                 task=batch["tasks"][p]
                 current,later=extract(task["output"]),extract(task["next"])
-                evidence=task["evidence"][n]
+                evidence=task["evidence"][n].copy()
+                evidence["first_write"]=evidence.pop("side")
                 line,_,_,wanted,rival=cases[p][side]
                 u=book.grade.judged(i,a,idx,p+str(side),roles,(line,wanted),opened,current,later)
                 u["first_problem"]=u.pop("first")

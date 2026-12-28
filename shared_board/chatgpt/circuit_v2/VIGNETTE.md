@@ -37,3 +37,16 @@ python -I -B vignette_counts.py
 ```
 
 The CPU checks exercise neutral read, direct and exchanged two-strength results, whole versus incremental operation, isolated resets and contact reconstruction with labels exchanged. The first preflight caught an incompatible number of return values. The pair of read and retention tensors is now available in one diagnostic field. The first test also expected a text-end marker to count as active text. The original speaker latch releases there. The test checks for release at that point and persistence across the actual answer. Neither change alters the gate. The returned cue is observable through a one-way measurement. With the examiner disabled, full replies and end state must be exactly equal on the control block.
+
+## First start • the earlier selection gain failed to carry through
+
+|Quick, 96 requests in each condition|Selected|Exact requested problem|Action|Effect|Whole visit|Whole pairs /48|
+|---|---:|---:|---:|---:|---:|---:|
+|First choice|93|28|9|6|4|0|
+|Alternative phrasing|74|26|11|11|11|3|
+|Confirmed|0|12|6|5|5|0|
+|Reversed|0|12|7|6|6|0|
+
+The 93 selected included 27 with the right problem, eight with the action and four whole visits. After reversal the internal score gave zero even for confirmation. The author sometimes produced the right problem without a correct internal measurement. All four versions had zero paired problems on reversal. Exchanging the final read hurt the first choice (28 → 11 individual problems, 4 → 3 visits), yet the registered causal test on reversals failed. The old PROMPTBOOK visits remained 61/216 under both Select and Quick. All 96 quiet tests passed the internal attenuation test, yet the actual author replied five times after withdrawal, against two under Select. A small measured signal alone cannot authorise speaking. Two invalid raw piece proposals on earlier cases remained. No connected device.
+
+The initial assembly exposed a duplicate name for candidate order and an aggregate of first-slot writes at grade time. Kept each original receipt intact and gave the latter its own field in the report. All exact replays matched. [CLOSEWORD](CLOSEWORD.md) will separate the inputs, introduction and transition phrase. See [summary](metrics/vignette_summary_001.csv) and [gates](metrics/vignette_gate_001.csv). No promotion.

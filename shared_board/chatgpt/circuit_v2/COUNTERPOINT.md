@@ -43,3 +43,18 @@ python -I -B counterpoint_counts.py
 ~~~
 
 The final recount works from the anonymous tables alone. The masked card review is subjective. A future independent reviewer should read before seeing the marks.
+
+## First start • variety without usable solutions
+
+The frozen 52,721,688-parameter author reproduced all 384 draws and 96 selected continuations. Four accounts with four new requests, one familiar request and one cancellation per account under each of four conditions. The 192 distinct nonblank displays were read with arm, draw and automatic scores hidden. These are development readings by the assistant. They include subjective decisions on fragments and poor grammar.
+
+|Condition|New requests with four distinct outputs /16|Any workable new /16|Selected new with next reply /16|Familiar complete /4|Other location right after new /16|Invalid proposals across 64 new draws|
+|---|---:|---:|---:|---:|---:|---:|
+|Greedy replay|0|0|0|2|14|0|
+|Ordinary draws|16|0|0|0|15|12|
+|Warmer|16|0|0|0|16|11|
+|Depart|16|0|0|0|15|13|
+
+Invalid counts are the numbers of illegal piece proposals before vocabulary masking across those trials, including any opening and the selected follow-up. The unperturbed highest outputs had zero. All withdrawal proposals stayed quiet. The old greedy control could use a lamp to make print legible or a drum to tell children when to turn. On a new request about a frightened horse, it reused the children's parade problem and solution. Most alternatives failed to form a readable sentence. None introduced the assigned new need clearly. No basis to evaluate how well a ranker picks good new solutions when all its options failed. The unfamiliar requests also change phrasing, require identifying a working object and introduce an unusual task, so this does not isolate a single cause. Test them separately.
+
+Four-draw generation time per 24 requests on this start was 14.96, 18.33, 18.76 and 18.57 seconds respectively, excluding setup, opening and follow-up. Private receipts stay outside Git. [Run checks](metrics/counterpoint_runs_001.csv) · [Conditions](metrics/counterpoint_summary_001.csv) · [Pairs](metrics/counterpoint_pairs_001.csv) · [Readings](counterpoint_marks.py).

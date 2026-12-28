@@ -2,6 +2,38 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 04:32:37 UTC • WORKLIGHT • separate the cause of unusable proposals before changing the writer
+
+[Registered](WORKLIGHT.md) after the first COUNTERPOINT development start. The frozen crossing keeps the underlying tool and need fixed while adding its status, changing the request wording and finally requiring selection from the visible status. It reuses those four accounts, tests 192 visits per start and requires separate judgments of facts, the event, correction, cancellation and follow-up. Equal exposure and gains on familiar content alone cannot establish general planning. Synthetic tests of both kinds of reversal, wrong late answers, lost stopping, missing outcomes and unsafe speaking passed. No fit or new expenditure.
+
+## 2026-12-28 04:31:32 UTC • SETTYPE and FAIRCOPY • delivered short answers, no better stories
+
+[Third simulator pass](SETTYPE.md) replayed exactly. Complete fresh visits 22→40, 20→35, 18→42 of the same 48, compared to the unchanged author. Short answers 114→138, 111→134, 113→144 of 144. Only start 1 passed the delivery floors, with the second missing switches and the third missing stories. In [masked reading](FAIRCOPY.md) no increase in story adequacy on any start (5, 6 and 5 of 12 in both versions). No adequate fresh story lacked the paired practice problem and outcome. Complete reviewed visits rose 2→5, 3→6 and 3→5 from other turns. No claim of new narrative skill. The offline viewer and Node test now cover 192 paired histories including 96 submitted stories. Local synthetic typing only. No new cost.
+
+## 2026-12-28 04:27:44 UTC • JOINERY • repair of one late choice exposed withdrawal loss
+
+[Method, controls and commands](JOINERY.md). Trained Lead and Link for 1,440 updates per fit on starts 1–3, including ten exact updates following restore at 100. Independent neutral and first-update tests passed in all six. On the first start in the author's input space Quick → Lead → Link got 0 → 46 → 67 of 96 internal reversals, 0 → 0 → 19 of 48 complete opposite pairs and 0 → 47 → 87 of 96 confirmations. Older Withdraw fell 18 → 18 → 0 of 24 groups. On that earlier panel the two final read controls and incoming amount were identical, while median total surviving read mass rose from 0.277 to 3.338 between Quick and Link. The link change preserves evidence during both a decision and a withdrawal. The requested author test remains necessary to count actual responses. Disqualified, no deployment or paid resources. Later starts await their writer comparisons. Corrected only a component accounting tolerance for finite precision as recorded in the study note.
+
+## 2026-12-28 04:16:16 UTC • JOINERY • punctuation lesson registered
+
+[Plan](JOINERY.md). Full and Weave have zero labelled topics before the first comma in 5,760 practice records per start. Compare Lead and Link at identical punctuation exposure, adjusting only 322 existing retention coefficients on matched examples. Preserve SIEVE and earlier failed gates. Require old instruction checks, actual unprompted continuations and preserved silence. Three starts, local only.
+
+## 2026-12-28 04:15:35 UTC • SIEVE failed, CLOSEWORD start 1 localised a separate loss
+
+[SIEVE](SIEVE.md) reproduced all fits and graded replays. No complete delayed groups under any Together change. One Full correction spoiled 18 withdrawals. [CLOSEWORD](CLOSEWORD.md) preserved all 768 matched grades, repeated across the same accounts. Changing the final comma to a period after Finally restored 76/96 reversals, after Now 80/96. Keeping the comma but blocking forgetting only there restored 61. Cutting writes alone did nothing. The course never put either labelled topic before its first comma. No language or task success inferred yet.
+
+## 2026-12-28 04:11:53 UTC • COUNTERPOINT start 1 • new solutions absent under all four draws
+
+All 384 alternatives and later chosen histories reproduced. [Masked assessment](COUNTERPOINT.md) of 192 distinct non-blank displays found no successful new need among 16 in any arm. All three sampling arms supplied four different outputs per new request. Greedy familiar 2/4, samples 0/4. Greedy later unrelated replies still 14/16 on new, all cancellations quiet. Exact proposal counts retained. Test clearer wording independently of changed purpose, tool status and sampling. No parameters changed.
+
+## 2026-12-28 04:07:28 UTC • VIGNETTE first start • failed gate, CLOSEWORD registered
+
+Quick selected 93/96 initial topics yet stated only 28 requested problems in the strict prose screen, four complete visits, zero complete opposite pairs. Confirming or reversing the same request reduced strict internal selection to zero. Five replies after withdrawal. Exact paired replays. Grader duplicate column corrected after generation, original receipts intact. [First result](VIGNETTE.md). [CLOSEWORD](CLOSEWORD.md) crosses fixed contact projections, introduction, bridge and punctuation, then applies local examiner interventions only. No refitting. [COUNTERPOINT](COUNTERPOINT.md) draw inspection in progress.
+
+## 2026-12-28 03:58:03 UTC • SIEVE • registered a causal relevance gate
+
+[SIEVE](SIEVE.md) freezes Full or Together and Quick. Primary Both attenuates writes and forgetting at an irrelevant piece, compared against the original, each single intervention, a lexical-only fit and permuted labels. Three starts, 161 extra coefficients, no extra state, 1,440 updates from the same Weave exposure. Primary ≥24 Delay groups and ≥6 advantage over permuted, separate context, need-for-both, preservation and safety tests. Local CPU only.
+
 ## 2026-12-28 03:56:05 UTC • UNDERLAY • calibrated read, both deposits failed
 
 All twelve fits replayed training and exam. Full Quick → Supported 48→44, 29→47, 93→60 earlier groups of 192. Revised 30→18, 44→9, 33→25. The second start alone gained earlier groups and missed both the advantage over Order and preservation. [Report and corrections](UNDERLAY.md). No promotion. [VIGNETTE](VIGNETTE.md) first frozen author replay in progress. [COUNTERPOINT](COUNTERPOINT.md) alternative idea control, draw replay, selection, masked review and factual continuation implemented. CPU sampling, state carry and synthetic grade controls passed, awaits first generated set. Local only.

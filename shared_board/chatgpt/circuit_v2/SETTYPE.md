@@ -25,3 +25,15 @@ The unchanged and forward arms each read all 352 regular turns correctly, preser
 This is one delivery pass on a fixed rendered keyboard and a calibrated script. [FAIRCOPY](FAIRCOPY.md) finds just five semantically adequate recombined stories in both conditions. [Visit changes](metrics/settype_changes_001.csv) · [pass criteria](metrics/settype_gate_001.csv) · [timings and proposal counts](metrics/settype_summary_001.csv).
 
 After reviewing completed starts, use `python -I -B settype_reader.py HOME 1` to build a local-only paired viewer. List subsequent start numbers after 1 once the reviews exist. Run `python -I -B test_settype_reader.py HOME FILENAME` with the generated file's leaf name and Node available. No raw replies leave local storage. The first viewer replayed 64 before/after comparisons, including 32 submitted story turns, through the script checks.
+
+## Final three-start delivery result
+
+All six forward and baseline packs agreed exactly with the separate author on all 352 delivered regular turns per pack and final state. All passed control and restoration checks. No earlier complete visit was lost and no new unsafe turn appeared. Same 16+48 histories, repeated across starts. The normal results give the baseline on those exact visits.
+
+| Start | Earlier /16 | Recombined /48 | Pairs /24 | Short answers /144 | Recombined ordinary, switch, aside, story after /12 each | Delivery gate |
+|---|---:|---:|---:|---:|---|---|
+| 1 |10→15|22→40|6→18|114→138|11, 9, 12, 8|pass|
+| 2 |9→12|20→35|3→14|111→134|10, 6, 11, 8|miss|
+| 3 |13→15|18→42|4→19|113→144|12, 12, 12, 6|miss|
+
+The second start missed the earlier, total recombined and switch floors. In the third start all short answers arrived correctly but only 6 story visits passed. The panel threshold is 8. Preserve both failures. Short text delivery improves substantially under the 24-unit change. The [masked reading](FAIRCOPY.md) gives no evidence of improved storytelling. The simulated result uses an already calibrated alphabet and fixed task family. The private viewer checks were exercised over all 192 paired visits and all 96 submitted story turns. See [summary](metrics/settype_summary_001.csv) and [decision](metrics/settype_gate_001.csv).

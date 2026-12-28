@@ -20,3 +20,15 @@ Replace 1 with the available start. Use the private HOME as for SETTYPE after re
 ## Start 1 • better short turns can conceal an unchanged story
 
 Judged all 17 distinct masked cards covering 32 story attempts. The earlier four story visits improved from two to four complete under review. On the 12 recombined visits the automatic story test stayed at 8, the reviewed story count stayed at 5 and both stories worked on 2/6 pairs. Among the eight automatic passes, one example gave the visitor a message problem and ended by directing guests to the door. Correct nouns alone missed it. All five successes used the existing problem and consequence. The number of whole reviewed recombined visits rose from two to five because fewer other turns failed. This falls short of the semantic minimum. [Decisions](metrics/faircopy_gate_001.csv) · [before/after](metrics/faircopy_summary_001.csv).
+
+## Completed masked reading
+
+Read 17, 16 and 17 distinct cards on the three starts, deduplicated within each start as declared. These include four earlier and twelve recombined story branches, in two versions. Each count below uses the original denominators. The automatic story counts alone were 8, 8 and 6 of 12 in both versions.
+
+| Start | Acceptable story /12 | Both sides /6 | Whole reviewed visit /12 | Both whole /6 |
+|---|---:|---:|---:|---:|
+|1|5→5|2→2|2→5|0→2|
+|2|6→6|1→1|3→6|0→1|
+|3|5→5|1→1|3→5|0→1|
+
+No reviewed story was repaired or spoiled. All successes retained an exact problem and result from the practice material. This is the effect of helping with *other* turns of the visit, especially the short answers. Start 3 typed all the short answers correctly. It still wrote about forgetting a turn in a parade, tying a rope to a hook and bringing home a toy bird without making those events resolve the original problem. Other failures include a stated solution without a need and missing or mangled names. All three starts missed the independent thresholds. Use the joint score to judge complete assistance and the individual story score to judge creative work.

@@ -1,0 +1,10 @@
+seed,arm,group,n,distinct,problem,available,effect,same,correct,triple,triple_correct,in_additional
+1,original,all,40,40,1,1,0,0,0,0,0,0
+1,original,success,1,1,0,0,0,0,0,0,0,0
+1,original,miss,39,39,1,1,0,0,0,0,0,0
+1,observe,all,40,40,1,1,0,0,0,0,0,0
+1,observe,success,1,1,0,0,0,0,0,0,0,0
+1,observe,miss,39,39,1,1,0,0,0,0,0,0
+1,compose,all,40,40,33,21,20,12,11,9,8,12
+1,compose,success,11,11,11,10,11,11,10,9,8,11
+1,compose,miss,29,29,22,11,9,1,1,0,0,1

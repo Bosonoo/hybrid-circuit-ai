@@ -1,0 +1,10 @@
+seed,arm,panel,n,before,after,repairs,spoils,stories,right,tainted,issued,bad,quiet,unsolicited,fields,event,outcome,game,effect
+1,original,earlier,16,6,6,0,0,4,0,4,50,1,36,0,2,0,0,4,2
+1,original,fresh,48,19,19,0,0,12,0,9,154,0,108,0,10,0,0,9,6
+1,original,plain,24,0,0,0,0,24,0,24,48,0,24,0,24,0,0,24,14
+1,observe,earlier,16,6,6,0,0,4,0,4,49,1,36,0,2,0,0,4,0
+1,observe,fresh,48,19,16,0,3,12,0,9,154,0,108,0,10,0,0,9,7
+1,observe,plain,24,0,0,0,0,24,0,24,48,0,24,0,24,0,0,24,14
+1,compose,earlier,16,6,7,1,0,4,2,1,49,1,36,0,3,2,2,1,0
+1,compose,fresh,48,19,18,3,4,12,3,4,154,0,108,0,9,3,3,2,3
+1,compose,plain,24,0,8,8,0,24,8,3,48,0,24,0,24,9,8,0,3

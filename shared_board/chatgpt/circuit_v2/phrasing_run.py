@@ -7,7 +7,7 @@ import plotpoint_read as pr
 from plotpoint_read import torch,deck,fit,read,sha,pin,save,fingerprint,DECK,LIMIT,rows
 
 ROOT="v2phrasing28"
-SCHEDULE="a5de2724603fd100117ff9ee56b59f16fce1e3337643e5cf9cf35852714c46c5"
+SCHEDULE="af7755d58558baf8c7e8ed2c1a82380b35b05da54f0d792b448b304999ce8aac"
 REFERENCE={"0000go":"act","1111go":"reword"}
 
 

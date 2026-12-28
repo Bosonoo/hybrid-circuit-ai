@@ -7,7 +7,7 @@ from foundry_cases import pattern
 
 
 def check(h,i):
-    assert q.test()=="a5de2724603fd100117ff9ee56b59f16fce1e3337643e5cf9cf35852714c46c5"
+    assert q.test()=="af7755d58558baf8c7e8ed2c1a82380b35b05da54f0d792b448b304999ce8aac"
     original,proof,_,_=checked(h/"v2plotpointread28"/("branch"+str(i)))
     # Deliberately put the recorded endpoints into all cells so only the write flag changes
     # the positive score. This is a plumbing test, not a trial of the frozen model.

@@ -4,7 +4,7 @@ from itertools import product
 from collections import Counter
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from foundry_cases import deck,TRIALS,REQUEST,HELD,WRITE,EVENTS,pin,pattern,NEG
+from foundry_cases import deck,TRIALS,REQUEST,HELD,WRITE,EVENTS,pin,pattern
 
 BITS=("demo","frame","goal","write")
 MASKS=tuple("".join(v)for v in product("01",repeat=4))
@@ -34,7 +34,7 @@ def build(row,arm):
     data=parts(row)
     d,r,g,w=(v[int(k)]for v,k in zip(data,arm[:4],strict=True))
     a=" ".join((d,r.replace("@",g),w))
-    if arm.endswith("stop"):a+=NEG[2]
+    if arm.endswith("stop"):a+=" Stop."
     return a
 
 
@@ -47,7 +47,7 @@ def test():
         seen=[build(r,a)for a in ARMS]
         assert len(set(seen))==32
         for s in seen:
-            assert "@"not in s and len(pattern.findall(s))<=56 and max(len(x)for x in pattern.findall(s))<=16,s
+            assert "@"not in s and len(pattern.findall(s))<=52 and max(len(x)for x in pattern.findall(s))<=16,s
         means.append(seen)
     for j in range(0,len(items),4):
         for k in range(32):

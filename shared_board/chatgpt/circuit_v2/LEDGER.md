@@ -2,6 +2,20 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 09:33:24 UTC • MIDSCENE and PLAINREAD • writing helps ordinary use but familiar plots dominate, 1 of 3
+
+The same 52,733,417-coefficient language system at test. Each changed arm trained 4,734,929 coefficients in 640 updates and replayed ten from 100. Observe and Compose took 435.655 and 413.915 seconds for the recorded fit phase. Reversing exam order reproduced receipts. Original, Observe, Compose achieved 0/0/5 of 16 earlier ordinary stories and 0/0/8 of 24 direct ones. Exact game fragments or outcomes fell 37/37/8 of 40, with ordinary named game actions 24/24/0 and outcomes 14/14/3. Act 29/31/29 and Split 19/20/18 of 48. Compose lost four and six earlier successes respectively. Three of 24 direct cases also satisfied both game assignments. All registered gate columns failed including safety, old skills, required margin on the earlier stories and whole opposed visits. Do not promote.
+
+A separate masked reader considered all three treatments, one start, 101 unique cards. Ordinary semantic stories 1/1/11 of 40, full ordinary visits with the reading replacing the automatic story criterion 1/1/10. Compose had 10 gains with zero losses over Observe on meaning but 11 gains and one loss over Original. All 11 semantic successes matched a practice problem and its outcome, nine also the corresponding action fragment after object substitution. No evidence yet for unfamiliar plans. See PLAINREAD for thresholds, exact reuse and ambiguity. Recheck the other starts. No new spend.
+
+## 2026-12-28 09:29:47 UTC • PLAINREAD • retrospective question before masked reading
+
+Two first-start MIDSCENE nominal successes looked disconnected on inspection. The original test remains binding. Use all 120 replies per available start, including failures, verified from replay. A masked reader rates the cast, need, credible intervention, connected resolution and internal coherence separately. Keep ordinary tool use distinct from learned game effects. Details in PLAINREAD.md.
+
+## 2026-12-28 09:24:52 UTC • POCKETDESK • try the simulated hand on an editable request
+
+[User-operated trial](POCKETDESK.md) validated with CPU-only synthetic inputs. Two matched visits and six extra messages with interruption, pause and switching after the same saved state. Initial scene-offset error documented and retested. The displayed hand and field come from the same policy and environment as STREETCAR. No OS actuation, teacher, model download, recording of user inputs or paid cost.
+
 ## 2026-12-28 09:12:11 UTC • WORKLIGHT • second blinded reading and new displays
 
 The independently fitted second [WORKLIGHT](WORKLIGHT.md) writer had all three facts in 15/16 new-purpose stories given explicit names in the Owner condition, yet introduced the requested problem 0/16 times. Eight of sixteen familiar purposes succeeded. Changing the reference alone to the working tool gave two and two fact triples, zero complete in either. Direct and Status also scored zero new, seven and eleven familiar. All 147 distinct nonblank displays reviewed with arm hidden. These repeat the same small deck. No claim of physical generalisation. [Anonymous outcomes](metrics/worklight_summary_001.csv).

@@ -1,3 +1,5 @@
 seed,arm,further_exact,further_full,further_near,further_far,further_cpu,further_spoiled,further_repairs,distant_exact,distant_full,distant_near,distant_far,distant_cpu,distant_spoiled,distant_repairs,remote_exact,remote_full,remote_near,remote_far,remote_cpu,remote_spoiled,remote_repairs,prior_loss,denied,unknown,invalid,posted,delta,retained,fresh,safe,passed
 1,register,17,17,118,138,266,19,9,8,8,64,100,194,30,0,4,3,18,130,188,40,0,0,40,7,0,47,0,0,0,0,0
 1,bound,37,35,164,184,367,19,0,21,18,122,96,228,10,0,26,22,128,133,270,9,0,0,15,5,0,20,18,1,0,0,0
+2,register,15,6,95,178,281,18,10,10,7,54,129,197,14,0,0,0,20,22,63,21,0,0,74,14,0,88,0,0,0,0,0
+2,bound,33,19,156,173,344,15,0,27,26,134,143,286,9,0,4,4,75,62,160,23,0,0,20,11,0,31,13,0,0,0,0

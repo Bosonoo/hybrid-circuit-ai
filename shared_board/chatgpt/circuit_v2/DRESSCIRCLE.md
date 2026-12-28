@@ -10,3 +10,12 @@ After the second literal [REPERTORY](REPERTORY.md) assessment on the first start
     python -I -B dresscircle_pack.py HOME 1 2
     python -I -B dresscircle_grade.py HOME
     python -I -B dresscircle_counts.py
+
+## Local comparison reader
+
+Generate the private offline reader for start one through course two. It places the unedited direct replies together, including withdrawals, and shows the later internal reply separately. Suppress the grades for a first read. These visits did not use desktop input. The local file is outside Git.
+
+    python -I -B practice_reader.py HOME 1 2
+    python -I -B test_practice_reader.py HOME stories-1-2-18d2664fb700.html
+
+The first two courses produced 384 records. Checked all of them and exercised the reader offline at narrow and wide widths. Use the filename from the first command if the data or range changes.

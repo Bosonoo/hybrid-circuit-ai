@@ -1,0 +1,11 @@
+seed,panel,source,width,n,changed,total,largest
+1,four,layers,15360,48,48,737278,15360
+1,four,rivet,6145,48,48,294912,6144
+1,four,rolling,6176,48,48,191824,4090
+1,four,request,418,48,48,13824,288
+1,four,pen,258,48,0,0,0
+1,scatter,layers,15360,48,40,614398,15360
+1,scatter,rivet,6145,48,40,245760,6144
+1,scatter,rolling,6176,48,40,159780,4055
+1,scatter,request,418,48,40,11520,288
+1,scatter,pen,258,48,0,0,0

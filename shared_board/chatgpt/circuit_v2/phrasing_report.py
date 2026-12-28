@@ -64,7 +64,8 @@ def summary(h):
         old,first,_,p=checked(h/"v2plotpointread28"/("branch"+str(i)))
         src,=[r for r in rows("runs","plotpoint")if r["arm"]=="branch"and r["seed"]==i]
         assert v["seed"]==old["seed"]==i and v["prior"]==first["stamp"]==src["exam"]
-        assert p==src["repeat"]and v["model"]==old["model"]and v["limit"]==128
+        # run.say inherits the saved PLOTPOINT limit. packet also checks every emitted tape.
+        assert p==src["repeat"]and v["model"]==old["model"]and old["limit"]==128
         script=Path(__file__).resolve().parent
         assert v["code"]["run"]==sha(script/"phrasing_run.py")and v["code"]["deck"]==sha(Path(q.__file__))
         assert v["code"]["prior"]==pin(old["code"])

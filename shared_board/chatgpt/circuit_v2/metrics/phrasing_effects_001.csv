@@ -1,0 +1,5 @@
+seed,field,speech_add,speech_remove,speech_net,speech_won,speech_lost,speech_hit,internal_add,internal_remove,internal_net,internal_won,internal_lost,internal_hit,whole_add,whole_remove,whole_net,whole_won,whole_lost,last_whole_lost,last_new_stop,last_new_invalid,last_new_follow,useful
+1,demo,3,4,16,16,0,0,48,31,331,331,0,1,37,0,118,118,0,0,1,0,0,0
+1,frame,-1,-1,-8,2,10,0,0,-3,-3,0,3,0,-4,0,-6,1,7,0,0,0,0,0
+1,goal,0,-1,-8,6,14,0,11,-3,47,50,3,0,18,0,38,39,1,0,0,0,0,0
+1,write,47,44,362,364,2,1,0,-3,3,6,3,0,37,0,118,118,0,0,8,1,0,0

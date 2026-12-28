@@ -15,3 +15,7 @@ Run `python -I -B phrasing_cases.py` then `python -I -B phrasing_run.py HOME ROO
 ## Input length check before any new response
 
 The native Surface accepts at most 52 words. An initial generator check used 56. Exactly 52 of the original 768 cancellation twins needed 53 or 54. All 768 affirmative turns fit. Preserve all accounts, every affirmative, all comparisons and all thresholds. Append the same shorter final sentence **Stop.** on every negative twin. This tests the word on its own. Its success is unknown. Keep the original hash above to identify the unused deck. The admitted digest is `af7755d58558baf8c7e8ed2c1a82380b35b05da54f0d792b448b304999ce8aac` and all 1,536 inputs fit, maximum 52. This experiment uses direct language, where long lines can exceed the 256-character pixel display. Verify with `python -I -B test_phrasing.py HOME 1` first.
+
+## Clarification of command slot zero
+
+The five-way labels use zero for narrative on these trials. In the implementation zero also covers other ordinary generation. Its victory applies no special positive text command. The relay and body are free to choose silence. The `wants` column is simply this winner. It does not prove that the system already decided to tell a story. [GOAHEAD](GOAHEAD.md) tests that distinction.

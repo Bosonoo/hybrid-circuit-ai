@@ -1,0 +1,6 @@
+seed,bundle,arm,n,before_gain,before_loss,after_gain,after_loss,both_gain,both_loss,passes_gain,passes_loss,review_gain,review_loss,full_gain,full_loss,absent_gain,absent_loss,raw_gain,raw_loss
+1,first,compose,24,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,first,mixed,24,1,3,0,2,0,0,0,1,0,1,0,0,0,0,0,0
+1,first,aligned,24,1,3,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+1,first,three,24,1,3,1,1,0,0,0,1,0,1,0,0,0,0,0,0
+1,first,twelve,24,0,6,0,12,0,6,0,5,0,5,0,4,0,0,0,0

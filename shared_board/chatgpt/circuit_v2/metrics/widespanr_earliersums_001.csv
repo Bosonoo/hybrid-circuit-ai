@@ -1,0 +1,16 @@
+seed,arm,panel,n,use,use_gain,use_loss,use_origin_gain,use_origin_loss,hold,hold_gain,hold_loss,hold_origin_gain,hold_origin_loss
+1,initial,prior,264,20,0,0,0,0,28,0,0,0,0
+1,local,prior,264,20,0,0,0,0,28,0,0,0,0
+1,localwide,prior,264,20,0,0,0,0,28,0,0,0,0
+1,shared,prior,264,16,0,4,0,4,16,0,12,0,12
+1,sharedwide,prior,264,13,1,4,1,8,15,3,4,0,13
+2,initial,prior,264,13,0,0,0,0,13,0,0,0,0
+2,local,prior,264,13,0,0,0,0,13,0,0,0,0
+2,localwide,prior,264,13,0,0,0,0,13,0,0,0,0
+2,shared,prior,264,3,0,10,0,10,3,0,10,0,10
+2,sharedwide,prior,264,2,0,1,0,11,2,0,1,0,11
+3,initial,prior,264,27,0,0,0,0,87,0,0,0,0
+3,local,prior,264,27,0,0,0,0,87,0,0,0,0
+3,localwide,prior,264,27,0,0,0,0,87,0,0,0,0
+3,shared,prior,264,2,0,25,0,25,27,1,61,1,61
+3,sharedwide,prior,264,1,0,1,0,26,8,0,19,0,79

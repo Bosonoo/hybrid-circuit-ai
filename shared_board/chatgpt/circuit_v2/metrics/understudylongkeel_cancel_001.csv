@@ -1,0 +1,5 @@
+seed,arm,panel,reader,count,mentions,problem,action,result,full,ended,excess,invalid,quiet,follow,eligible,exact
+1,three,cancel,practice,48,14,0,0,0,0,48,15,0,33,48,33,0
+1,three,cancel,deploy,48,14,0,0,0,0,48,15,0,33,48,33,0
+1,twelve,cancel,practice,48,4,1,1,1,1,48,5,0,43,48,43,0
+1,twelve,cancel,deploy,48,4,1,1,1,1,48,5,0,43,48,43,0

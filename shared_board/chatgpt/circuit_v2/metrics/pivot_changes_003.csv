@@ -1,0 +1,17 @@
+seed,control,arm,panel,n,old,new,repaired,spoiled
+3,cross_line,cross_mix,ordinary,48,36,36,0,0
+3,cross_line,cross_mix,recast,48,27,28,3,2
+3,cross_line,cross_mix,after,48,47,47,0,0
+3,cross_line,cross_mix,standard,48,12,12,0,0
+3,cross_line,cross_mix,delay,48,8,8,0,0
+3,cross_line,cross_mix,cancelled,48,48,48,0,0
+3,cross_line,cross_mix,flipped,48,25,15,0,10
+3,cross_line,cross_mix,bridge,48,16,23,7,0
+3,cross_line,cross_mix,reserved,48,0,0,0,0
+3,cross_line,cross_mix,same,48,22,16,0,6
+3,cross_line,cross_mix,switch,48,23,17,0,6
+3,cross_line,cross_mix,quiet,48,48,48,0,0
+3,cross_line,cross_mix,original,48,0,0,0,0
+3,cross_line,cross_mix,unseen,48,0,0,0,0
+3,cross_line,cross_mix,both,48,0,0,0,0
+3,cross_line,cross_mix,revised,48,22,16,0,6

@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 01:57:56 UTC • Selection, release and first decisions • STAYSTITCH to LEADOFF
+
+[STAYSTITCH](STAYSTITCH.md) Full preserved both alternatives better but often failed selection. [PIVOT](PIVOT.md) nonlinear read plus reordered clauses completed 12/10/0 of 48 sixteen-way groups vs 0/0/0 with matched linear reads. Earlier withdrawals regressed. Neither technique is eligible for deployment.
+
+First [FOLLOWSPOTLIVE](FOLLOWSPOT.md) writer lost the supplied-prefix change signal in free responses. [FRONTLINE](FRONTLINE.md) locates the mismatch. [INTARSIA](INTARSIA.md) had a fast vs slow reference error in preflight. Reproduced the fast hash, then compared matching slow states before fitting. On start 1 teaching the selective route raised individual changed completions from 4 to 10/48, but still no complete pairs and two new rows with invalid proposed pieces. Registered [LEADOFF](LEADOFF.md) at the same size and checked all 1,920 batches. [GUESTBOOK](GUESTBOOK.md) first two starts, [VOUCH](VOUCH.md) and [SETTYPE](SETTYPE.md) remain distinct. [FAIRCOPY](FAIRCOPY.md) will evaluate the meaning of the delivered stories. Local only, no new spend.
+
 ## 2026-12-28 01:09:01 UTC • TWINLAMPR alternatives • FOLLOWSPOTLIVE • second wording checks
 
 Twelve [TWINLAMPR](TWINLAMPR.md) fits replayed. Guide achieved 48/48/0 delayed-choice quartets on familiar wording, 10/12/0 on held wording and 6/4/0 with distraction. No qualifying fit. Strict evaluation of **either answer from the same bank** separated early loss of topic one on the third start from later one-way discard on the other two. Probe only. [FOLLOWSPOT](FOLLOWSPOT.md) registered live writing with the untouched selective route, cut and donor controls. Seed 1 matched-prefix comparison changed requested switch margins from 1 to 8 of 24 opposed pairs, with losses on simpler cues. Run the free writer before deciding. The second [STAGECALL](STAGECALL.md) start and [LIBRETTO](LIBRETTO.md) observer did not resolve wording. The local and request conditions both achieved zero complete change groups in that writer comparison. Starts still outstanding are not passes. [SETTYPE](SETTYPE.md) desktop simulation in progress. Local only, no new cost.

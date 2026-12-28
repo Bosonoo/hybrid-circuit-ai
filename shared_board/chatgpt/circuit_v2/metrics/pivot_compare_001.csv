@@ -1,0 +1,13 @@
+seed,control,arm,panel,n,old,new,repaired,spoiled,gain,passed
+1,old_line,cross_line,both,48,0,0,0,0,0,0
+1,old_mix,cross_mix,both,48,0,12,12,0,12,1
+1,old_line,old_mix,both,48,0,0,0,0,0,0
+1,cross_line,cross_mix,both,48,0,12,12,0,12,1
+2,old_line,cross_line,both,48,0,0,0,0,0,0
+2,old_mix,cross_mix,both,48,3,10,7,0,7,1
+2,old_line,old_mix,both,48,0,3,3,0,3,0
+2,cross_line,cross_mix,both,48,0,10,10,0,10,1
+3,old_line,cross_line,both,48,0,0,0,0,0,0
+3,old_mix,cross_mix,both,48,0,0,0,0,0,0
+3,old_line,old_mix,both,48,0,0,0,0,0,0
+3,cross_line,cross_mix,both,48,0,0,0,0,0,0

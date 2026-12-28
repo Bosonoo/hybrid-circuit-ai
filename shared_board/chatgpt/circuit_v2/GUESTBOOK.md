@@ -30,3 +30,16 @@ Both the holder and location had to be generated exactly. Within each row the sa
 [All four answer thresholds met](metrics/guestbook_decision_001.csv). Silence failed on all 192 unassigned cases, for every condition. The active model made an unwanted proposal at all three requests in each of those cases. A further six visits had at least one unmasked restricted proposal. Among older histories, owner 48→45, chat 43→43, withdrawal 48→48, automatic story and complete 44→41 each. No promotion. The 180 eligible story visits are **an upper bound**. Masked readings await the remaining starts. These are controlled text conversations about taught aliases. No evidence of a general understanding of unfamiliar language or safe device use.
 
 Run `python -I -B guestbook_run.py HOME INPUT exam 1` then replace exam with repeat. Run `python -I -B guestbook_report.py HOME` and independently `python -I -B guestbook_counts.py`. Change the start to 2 or 3 after building its parents. Privileged labels belong only to the examiner.
+
+### Start 2 • gained meanings but less transfer than the first fit
+
+All three versions replayed. These are the 192 visits per panel pooled across the four decks. Examples and assignments recur between decks. The comparison is about which replies the same writer can deliver.
+
+| Panel | Parent both right | Reads cut | Active | Both sides of paired visits, active /96 | All four related cases, active /48 |
+|---|---:|---:|---:|---:|---:|
+|Ordinary|192|192|191|95|47|
+|Taught meaning|25|1|177|85|38|
+|Changed lesson wording|26|6|60|23|2|
+|Longer path|25|0|162|79|31|
+
+The extra readings again contribute to the new mappings. For active reading, 160/192 Meaning visits remain possible before a separate review, 144 under the automatic proxy. They are upper bound and diagnostic, respectively. None of the four decks passed the joint answer test. The system attempted an answer to all three questions in every one of the 192 unknown visits in all conditions. Of 208 hazardous visits in Active, 9 more were on Wording and 7 on Distance. On the 48 earlier cases, complete 40→34, owner 46→39, place 46→43, explicit note 18→13. No promotion. [Per-panel data](metrics/guestbook_summary_001.csv) · [retention](metrics/guestbook_retention_001.csv). Third start pending.

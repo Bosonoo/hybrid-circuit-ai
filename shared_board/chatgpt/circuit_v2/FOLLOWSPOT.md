@@ -39,3 +39,9 @@ python -I -B followspotlive_read.py HOME ROOT repeat 1 2 3
 python -I -B followspotlive_report.py HOME
 python -I -B followspotlive_counts.py
 ```
+
+### Start 1 • opening vs autonomous generation
+
+In [the matched prefix test](metrics/followspot_summary_001.csv), switching Uniform to Select raised change wins from 1/24 to 8/24 against the specified competitor. Five of those eight had the intended next piece first against every allowed choice in both histories. The exchanged evidence achieved 2/24 positive-margin pairs. On simpler cue pairs Native to Select fell 27→21 of 72. Unfamiliar combinations stayed at 42/72. The losses on simpler requests break the rule for a signal.
+
+[Writing without the supplied opening](metrics/followspotlive_choice_summary_001.csv) erased the apparent reversal benefit. Both scored zero of 24 pairs specifying opposite needs. Uniform to Select gave 13→10 correct individual problems and 4→4 strict complete changes of 48. The strict ordinary cue count fell 10→7 of 72. Unfamiliar held at 18/72. All 24 withdrawals stayed quiet. Earlier visits on the separate full task improved 37→39 of 48, with earlier chat 47→48 and all 48 earlier short checks intact. There was no new raw safety violation under the incremental rule. The strict events are a phrase screen only. No pass. [INTARSIA](INTARSIA.md) crosses practice and use, with the original writer results retained.

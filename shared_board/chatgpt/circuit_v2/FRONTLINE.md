@@ -1,0 +1,15 @@
+# FRONTLINE • where guided continuations stop predicting free writing
+
+Local retrospective comparison. Use the completed [FOLLOWSPOT](FOLLOWSPOT.md) prefix interventions and [free continuations](metrics/followspotlive_runs_001.csv), with repeated starts recorded as they arrive. No fitting, new use of labels at inference, extra inputs to the writer, or change to earlier criteria.
+
+For each of the 24 world histories compare seven pairs of opposing requests. Three combinations of three Cue requests, three of three Fresh and one Change. For each pair the prior examiner supplied the same introductory words up to the first difference between the two reference problem sentences. That includes part of the problem when they begin alike. Recover the actual unassisted submission on each side using both saved runs. Verify prompt identifiers, BPE counts, old score and piece hashes, alternative identities and the supplied prefix. Locate the first difference between that prefix and the unassisted opening. Count both sides together. Also check whether any of the eight practice introductions using that name and item begins the actual response. Compare the free continuations with **each other** separately. A changed opening need not be wrong.
+
+Follow two tests through the same histories. A positive margin against one other piece (Win) need not imply first across the full output vocabulary (Top). Count both, how many such pairs the free author actually reaches, and how many strict problem and complete paired successes follow. Check whole histories even when the guided prefix was different. Preserve lost stories as well as repaired ones. A free author might choose a different valid opening, an unseen paraphrase, or another valid solution. The automated problem and event checks cannot resolve those distinctions. These are explanatory counts on repeated histories, not an additional pass threshold.
+
+Run `python -I -B frontline.py HOME --record` with the local vocabulary and receipts for the complete autonomous runs. `python -I -B frontline.py` rechecks the exported comparisons. One CPU thread, no training, no rental. Report separate starts. Omit raw stories.
+
+### First start
+
+On Change, Select had positive guided margins in 8/24 pairs and unique full-vocabulary winners in 5/24. **Zero** of those pairs naturally used the assigned prefix in both stories. Two of those five pairs began both stories with *some* practice introduction and the correct owner and object. In 17/24 change pairs, the two natural stories already differed before the length of the assigned introduction, owner and object. These differences do not establish when the story was planned or how much meaning the model understood.
+
+The complete assigned prefix appeared on both sides of only 1/72, 0/72, 0/24 Select comparisons on Cue, Fresh and Change. Uniform was 0, 0, 0. Cue and Fresh share three answers among three pairs per account. Whenever a free side did reach its assigned prefix, the next piece agreed with the archived top choice. [Counts](metrics/frontline_summary_001.csv). [LEADOFF](LEADOFF.md) tests an earlier choice by changing practice order alone.

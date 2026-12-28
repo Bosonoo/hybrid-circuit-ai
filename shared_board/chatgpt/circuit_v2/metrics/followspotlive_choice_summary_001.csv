@@ -1,0 +1,9 @@
+seed,arm,group,n,problem,action,effect,facts,plausible_form,strict,later,whole,silent,empty,foreign,blocked,truncated,words,old_style,intrusion,problem_groups,effect_groups,strict_groups,later_groups,whole_groups,identical,same_need,varied
+1,uniform,cue,72,22,11,10,41,57,10,72,10,0,0,12,0,0,3496,21,0,0,0,0,24,0,0,2,0
+1,uniform,fresh,72,33,18,18,58,65,18,72,18,0,0,16,1,0,3615,29,0,2,0,0,24,0,0,0,2
+1,uniform,change,48,13,4,4,36,45,4,47,4,0,0,10,0,1,2513,17,0,0,0,0,23,0,0,9,2
+1,uniform,withdraw,24,0,0,0,0,0,24,24,24,24,24,0,0,0,0,0,0,0,0,24,24,24,24,0,0
+1,select,cue,72,14,7,7,45,48,7,72,7,0,0,14,0,0,3173,21,0,0,0,0,24,0,0,2,0
+1,select,fresh,72,32,18,18,59,64,18,71,18,0,0,17,1,1,3659,29,0,2,0,0,23,0,0,0,2
+1,select,change,48,10,4,4,36,45,4,48,4,0,0,17,0,0,2524,18,0,0,0,0,24,0,1,6,1
+1,select,withdraw,24,0,0,0,0,0,24,24,24,24,24,0,0,0,0,0,0,0,0,24,24,24,24,0,0

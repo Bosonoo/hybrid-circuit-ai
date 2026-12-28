@@ -18,3 +18,11 @@ The first [LONGKEEL](LONGKEEL.md) Twelve fit improved some short directed storie
     python -I -B bandstand_run.py HOME repeat 1
     python -I -B bandstand_report.py HOME
     python -I -B bandstand_counts.py
+
+## Local trial on a verified study installation
+
+From this folder in PowerShell use `.\try_bandstand.ps1 -Layout` for the hidden widget test. Once the seed's signed-off package and both reproductions are present, `.\try_bandstand.ps1 -Check` exercises the first three turns, reads, strokes, abort and fresh start. Then `.\try_bandstand.ps1` opens the simulator manually. The optional Inputs, Python, TokenizerLibrary and Seed arguments select an existing private installation. There is no download step.
+
+Start with the first **Facts** button. It fills an editable line. Press **Show** to give that line to the circuit as rendered pixels. Wait for processing, then try the other buttons from left to right. Use **Next** to try the opposed request. The 288 example histories contain prompts only. Changing visit or pressing **New visit** clears the conversation and all live memory. **Stop visit** abandons an in-progress turn and clears this state too. Use fictional text of up to 256 printable ASCII characters with 1–52 words. The display distinguishes attempted activity and submitted messages. No submission can represent either intended quiet or a failed attempt.
+
+The original three device fault injections remain in the benchmark. An interactive session has one fixed rendering schedule for editable prompts, so editing or selecting a different visit is a demonstration. It cannot substitute for grading the paired runs. The underlying optical reader uses the existing artificial display and alphabet. No live desktop controls, account, network calls or chat storage.

@@ -15,7 +15,7 @@ import reed_run as bench
 from reed_run import np,torch,PLAN
 
 
-def window(home,seed,arm,layout_only=False):
+def window(home,seed,arm,layout_only=False,*,samples=None,run_worker=worker,validate=line):
     import tkinter as tk
     from tkinter import font as tkfont
     from tkinter.scrolledtext import ScrolledText
@@ -71,10 +71,10 @@ def window(home,seed,arm,layout_only=False):
     choices.pack(fill="x",pady=(8,0))
     tasks,notices,frames=Queue(),Queue(),Queue(1)
     stop,shutdown=Event(),Event()
-    cases=bench.worlds.plans(seed)[:16]
+    cases=bench.worlds.plans(seed)[:16]if samples is None else samples
     selected=0
     prompts=cases[0]["turns"]
-    labels=dict(account="Facts",pick="Choose",holder="Who",place="Where",aside="Interrupt",story="Story",stop="Withdraw")
+    labels=dict(demo="Example",request="Request",cancel="Withdraw",again="Resume",account="Facts",pick="Choose",holder="Who",place="Where",aside="Interrupt",story="Story",stop="Withdraw")
     # Display labels here are study directions to a human, never observations.
     pager=tk.Frame(page,bg=bg)
     pager.pack(fill="x",pady=(6,0))
@@ -101,6 +101,7 @@ def window(home,seed,arm,layout_only=False):
         busy=not ok
         for el in toggles:el.configure(state="normal"if ok else"disabled")
         halt.configure(state="normal"if allow_stop else"disabled")
+        if selector is not None:selector.configure(state="readonly"if ok else"disabled")
 
     def example(k):
         if busy:return
@@ -114,7 +115,7 @@ def window(home,seed,arm,layout_only=False):
     def start(event=None):
         nonlocal draft
         if busy:return
-        try:msg=line(entry.get().strip())
+        try:msg=validate(entry.get().strip())
         except ValueError as e:
             message(str(e),True)
             return
@@ -153,7 +154,9 @@ def window(home,seed,arm,layout_only=False):
         selected=j%len(cases)
         opt=cases[selected]
         prompts=opt["turns"]
-        title.configure(text=f"Visit {selected+1} / {len(cases)}     {opt['panel'].title()}   ·   {('A','B')[selected%2]}")
+        if selector is None:
+            title.configure(text=f"Visit {selected+1} / {len(cases)}     {opt['panel'].title()}   ·   {('A','B')[selected%2]}")
+        else:selector.current(selected)
         for k,btn in enumerate(quick):
             btn.pack_forget()
             if k<len(prompts):
@@ -170,8 +173,17 @@ def window(home,seed,arm,layout_only=False):
         toggles.append(control)
     previous=button(pager,"‹  Previous",lambda:change(selected-1))
     previous.pack(side="left")
-    title=label(pager,"Visit 1 / 16     Ordinary   ·   A",13,True,teal)
-    title.pack(side="left",padx=14)
+    selector=None
+    if samples is None:
+        title=label(pager,"Visit 1 / 16     Ordinary   ·   A",13,True,teal)
+        title.pack(side="left",padx=14)
+    else:
+        from tkinter import ttk
+        selector=ttk.Combobox(pager,values=[z["name"]for z in cases],width=30,height=13,
+                font=("Segoe UI",-14),state="readonly",exportselection=False)
+        selector.current(0)
+        selector.bind("<<ComboboxSelected>>",lambda e:change(selector.current()))
+        selector.pack(side="left",padx=12)
     onward=button(pager,"Next  ›",lambda:change(selected+1))
     onward.pack(side="left")
     toggles.extend((previous,onward))
@@ -250,10 +262,11 @@ def window(home,seed,arm,layout_only=False):
         assert not notes.get("1.0","end").strip()
         # Every direction, including the extra story and interruption turns,
         # must show the right prompt without sending it. Only reset is enqueued.
-        for j in range(16):
+        for j in range(len(cases)):
             assert selected==j
             root.update_idletasks()
-            assert len(prompts)in (5,6)
+            assert (3 if samples is not None else 5)<=len(prompts)<=6
+            if selector is not None:assert selector.current()==j
             for k,z in enumerate(prompts):
                 quick[k].invoke()
                 assert entry.get()==z[1]and tasks.empty()
@@ -264,16 +277,20 @@ def window(home,seed,arm,layout_only=False):
             assert not entry.get()
         assert selected==0
         previous.invoke()
-        assert tasks.get_nowait()==""and selected==15
+        assert tasks.get_nowait()==""and selected==len(cases)-1
         notices.put(("reset",None))
         pump()
-        print("REEDROOM hidden widget check",root.winfo_reqwidth(),root.winfo_reqheight(),"16 visits checked")
+        if selector is not None:
+            selector.current(2)
+            selector.event_generate("<<ComboboxSelected>>")
+            assert selected==2 and tasks.get_nowait()==""
+        print("REEDROOM hidden widget check",root.winfo_reqwidth(),root.winfo_reqheight(),len(cases),"visits checked")
         close()
         return
     root.update_idletasks()
     root.minsize(root.winfo_reqwidth(),root.winfo_reqheight())
     root.deiconify()
-    thread=Thread(target=worker,args=(home,seed,arm,tasks,notices,frames,stop,shutdown),daemon=False)
+    thread=Thread(target=run_worker,args=(home,seed,arm,tasks,notices,frames,stop,shutdown),daemon=False)
     thread.start()
     root.after(34,pump)
     root.mainloop()

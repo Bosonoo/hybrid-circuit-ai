@@ -1,0 +1,9 @@
+seed,mode,groups,whole,repaired,spoiled,groups_lost,earlier,late,bad,worst,advantage,absolute,preserve,advance,specific
+1,current,117,161,14,18,10,0,0,0,0,-29,0,0,0,0
+1,only,144,0,0,165,33,1643,802,0,48,-190,0,0,0,0
+1,words,144,165,0,0,0,4,20,0,6,-25,0,0,0,0
+1,gate,144,156,12,21,10,4,200,0,7,-34,0,0,0,0
+1,bank,144,189,24,0,0,4,2,0,4,-1,0,0,0,0
+1,register,144,192,27,0,0,4,0,0,4,2,0,0,0,0
+1,shifted,144,165,0,0,0,4,20,0,6,-25,0,0,0,0
+1,support,144,190,27,2,2,4,36,0,5,0,0,0,0,0

@@ -1,0 +1,5 @@
+seed,arm,deck,control,before,after,repairs,spoils,cmd,site,same,unchanged
+1,vary,seen,connected,11,48,37,0,48,48,48,45
+1,vary,seen,cut,38,48,10,0,48,48,48,45
+1,vary,fresh,connected,12,48,36,0,48,48,48,48
+1,vary,fresh,cut,39,48,9,0,48,48,48,48

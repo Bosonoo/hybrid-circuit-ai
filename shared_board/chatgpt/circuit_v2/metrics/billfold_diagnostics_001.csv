@@ -1,0 +1,7 @@
+seed,deck,actual_known,actual_known_tool,actual_self,actual_self_tool,both_links,guided_known,guided_known_tool,guided_self,guided_self_tool,wanted,mean_edge_ppm
+1,seen,35,48,27,48,48,48,48,48,48,48,966156
+1,fresh,23,46,22,47,48,48,48,48,48,48,960937
+2,seen,34,48,27,48,48,48,48,48,48,48,963325
+2,fresh,24,46,22,46,48,48,48,48,48,46,961895
+3,seen,31,48,23,48,48,48,48,48,48,48,962257
+3,fresh,25,46,24,48,48,48,48,48,48,48,962165

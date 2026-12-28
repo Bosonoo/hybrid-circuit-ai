@@ -1,6 +1,6 @@
 """WORKORDER. Reuse the weights and timed author training protocol of FOUNDRY."""
 from pathlib import Path
-import sys,time
+import sys,time,shutil
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import foundry_train as prior
 from foundry_train import (read,save,sha,accel,wire,fingerprint,store,restore,STEPS,PORT,

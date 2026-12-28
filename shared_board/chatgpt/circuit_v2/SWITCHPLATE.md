@@ -49,3 +49,25 @@ On the 48 fresh Act requests per start, Base and Hold recovered 0, 4 and 4 compl
 Guide Both corrected earlier requests on Switch in 10, 10 and 9 of twelve groups and scored 11 each on Aside. The reworded, implied and separated-turn requests got zero complete groups for every start. The word-matching and single-message biases remain severe. Guide erroneously activated its additional read on 96, 96 and 0 of 96 withdrawal cases. Additional ordinary contact changes on PROMPTBOOK occurred on 3, 0 and 0 of 264 messages. Only start 3 passed the narrow internal decision, so the three-start test fails. [SWITCHPLATER](SWITCHPLATER.md) preserves all of these failures and isolates the 195 route values. No cost beyond local hardware.
 
 For independent reproduction use the FOUNDRY home and inlet root. Use `python -I -B test_switchplate.py HOME OUT 1 2 3`, `python -I -B switchplate_fit.py HOME OUT PHASE 1 2 3` for pre and fit, then `python -I -B switchplate_run.py HOME OUT PHASE 1 2 3` for exam and repeat. With the same deterministic one-thread environment, run `python -I -B switchplate_report.py HOME` and `python -I -B switchplate_counts.py`. Repeat with switchplater replacing switchplate after the shared inputs and earlier receipts are ready, omitting the test file. For free delivery run `python -I -B switchplate_live.py HOME OUT PHASE I` for exam then repeat after the matching FOUNDRY grades. Finish with `python -I -B switchplate_live_report.py HOME` and `python -I -B switchplate_live_counts.py`.
+
+## Seed 1 • evidence reaches ordinary writing, goal and delivery still fail
+
+Both arms replayed exactly in reverse order in a new process. The same 48 held cases are reused in both, forming 12 four-way tests. Values compare the unmodified parent with the connected writer.
+
+|Outcome|Steady|Vary|
+|---|---:|---:|
+|Short request, exact delivered answer|7 → 11|4 → 12|
+|Story, holder and both other facts present|10 → 44|10 → 42|
+|Holder uses selected object|9 → 41|8 → 38|
+|Requested problem, strict fragment|17 → 13|14 → 14|
+|Effect fragment|31 → 31|30 → 35|
+|Full strict story|2 → 5|1 → 8|
+|Story followed by right unrelated answer, irrespective of story score|13 → 48|13 → 48|
+|Both assignments and both goals, complete Ask and Act|0 → 0|0 → 0|
+|Earlier complete, out of 216|23 → 23|23 → 23|
+
+The internal spelling of all three facts was correct in 48 Ask and 47 Act cases after connection. An initial count of the two *different* writers on the very same histories found exactly the same first-piece preferences. THREADER favoured holder 31 times, place three, silence five, ordinary eight and the tool once. Of these, 25 first branches were on holder and three on place. This comparison motivates a separate cut of those transitory currents. A confident final selector can disagree with a useful memory.
+
+All 12 held withdrawal groups completed with silence and a correct later answer despite the internal opening recorded earlier. No invalid or unwanted response under the full registered checks after connection in either arm. Neither solved even one complete reworded or separate-message story. The older 23 is a low starting value. There is no claim of fluent chat or an advance into desktop use. Automated fragments are screening measures. No joint candidate qualified for promotion or masked acceptance. Exam plus repeat took 302.45 and 305.49 s, peak allocated 375 MB or less, maximum reported temperature 79 C. Local only.
+
+To replay, use the FOUNDRY and SWITCHPLATE inputs, setting HOME and OUT as for FOUNDRY. Run `python -I -B switchplate_live.py HOME OUT exam 1`, repeat with `repeat` in place of `exam`, then `python -I -B switchplate_live_report.py HOME`. Use `python -I -B switchplate_live_counts.py` to verify the public arithmetic. Per-start tables are under metrics/switchplatelive_*.

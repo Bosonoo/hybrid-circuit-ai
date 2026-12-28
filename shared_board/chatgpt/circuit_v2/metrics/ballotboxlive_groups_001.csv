@@ -1,0 +1,5 @@
+seed,arm,phase,deck,ask,act,name,switch,quiet,reword,implicit,split,aside,joint
+1,need,before,seen,2,2,1,1,12,0,0,0,2,0
+1,need,before,fresh,1,3,0,0,12,0,0,0,1,0
+1,need,after,seen,12,2,1,1,12,0,0,0,1,2
+1,need,after,fresh,11,3,0,0,12,0,0,0,1,3

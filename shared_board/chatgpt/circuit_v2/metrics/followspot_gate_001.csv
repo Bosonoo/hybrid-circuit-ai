@@ -3,3 +3,7 @@ seed,level,method,change,gain,contrast,cue,fresh,screen
 1,final,label,8,7,7,-4,2,1
 1,raw,select,8,7,6,-6,0,0
 1,raw,label,8,7,7,-4,2,1
+2,final,select,6,2,3,8,7,0
+2,final,label,15,11,13,8,8,1
+2,raw,select,6,2,3,8,7,0
+2,raw,label,15,11,13,8,8,1

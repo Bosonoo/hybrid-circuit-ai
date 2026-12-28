@@ -2,6 +2,58 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 06:25:56 UTC • BILLFOLDR • misplaced writes and a separate permission failure
+
+All starts. [Controlled deposits](BILLFOLDR.md) on split demonstrations. Native soft 22 / 22 / 24 of 48 pre-gate triples. Increasing the correct edges to full strength without suppressing other locations gave exactly the same counts. Removing the other source sites while retaining the two learned strengths gave 48 / 48 / 48. These last two are examiner controls. Native margin 27 / 24 / 27, no read through the existing gate. Next isolate why the learned transfer deposits at other sources before altering capacity. FOLLOWSPOT 2 replayed 4→6/24 on the retracted instruction pair vs 15 with supplied focus, evaluated on a shared prefix.
+
+## 2026-12-28 06:21:30 UTC • BALLOTBOXR, BALLOTBOXLIVE, BILLFOLD • one writer, conditions for acting
+
+Balanced Guide teaching 21→154, 83→208 and 3→187/288 full command quartets. None passed all panels. [Unbalanced Focus with the Need writer](BALLOTBOX.md) start 1, 19→47/48 short answers, 28→30 stories, 0→3/12 joint groups. Retained 24/216 older completions. Two stop breaches in the order challenge, three invalid raw proposals in the ordinary suite. [Balanced Guide free evaluation](BALLOTBOXR.md) selected on internal results. [BILLFOLD](BILLFOLD.md) recovered 22/22/24 of 48 raw triples after separation, all 48 with exact examiner-only deposits, zero through the ordinary gate. [Registered deposit controls](BILLFOLDR.md). All direct text and local.
+
+## 2026-12-28 06:17:06 UTC • CUEPOSTLIVE • 48 immediate answers, nine later losses
+
+Start 1. The retaught 485 coefficients changed 12→48 exact responses vs 39 with no starting bias. Nine later failures leave 39/48, 7/12 Ask groups. All 48 withdrawn requests stayed silent, but eight earlier responses on the two-turn task were unwanted. Zero complete joint groups, no promotion. [Measurements](CUEPOST.md). [BILLFOLD](BILLFOLD.md) tests whether current local links can survive across those separate messages. A new [WORKORDER](WORKORDER.md) reader exposes all rated stories locally for inspection without putting text in the research tables.
+
+## 2026-12-28 06:08:22 UTC • WORKORDER and PITCHPIPE • goal vs tool and the cost of the first command
+
+Start 1 only. [WORKORDER](WORKORDER.md) Tool → Need 15→28/48 Act strict and 16→28 after masked reading (13 gains, one loss). All 28 Need wins used a familiar problem and its practice ending. Short replies 20→19, joint 0→0/12, four and three raw invalid pieces. No promotion. [PITCHPIPE](PITCHPIPE.md) removed one transient command bias in a different frozen writer, 12→39 exact short answers, 25/28 repaired among holder and place starts, strict stories 8→8. Earlier completions 23→24/216. Registered repeat verified, no claim of safe generalisation or usable integration.
+
+## 2026-12-28 06:06:42 UTC • BALLOTBOX • command position and an order confound
+
+All three starts, all four reads verified. Of 288 repeated opposing quartets, End and Mean each cleared 0/0/0, Focus 15/2/63, Guide 21/83/3. Forcing uniform weights wiped out the latter gains. All gates failed. See [the comparison](BALLOTBOX.md) including the collapse on reversed instruction types and [the registered reversal](BALLOTBOXR.md) at identical token content, exposure, schedule, labels and parameter count. Direct instruction scores only. The preselected first Focus writer is a separate check.
+
+## 2026-12-28 05:59:59 UTC • BALLOTBOXLIVE • register one integration diagnostic before reading the command outcomes
+
+Focus made 82/280/37 training errors, without labels on word positions. Attach this one proposal to [WORKORDER](WORKORDER.md) Need. Test the earlier complete histories and four orders per case under [fixed criteria](BALLOTBOX.md). Keep direct language separate from the simulated desktop. No changes to the running studies.
+
+## 2026-12-28 05:52:32 UTC • CUEPOSTR 123 • changing lessons alone did not fix terminal preference
+
+[CUEPOSTR](CUEPOSTR.md) solves zero four-way groups in every arm. Paired has 2,384 / 2,668 / 2,583 of 7,680 practice errors, mostly follows the last instruction. Replay matched. Corrected the displayed direct-stop column, recomputed all decisions and checked every other field identical. This does not show how much order information is present earlier inside the same message.
+
+## 2026-12-28 05:48:56 UTC • BALLOTBOX • registered after the practice shortcut
+
+[BALLOTBOX](BALLOTBOX.md) uses the same Paired episodes for End, Mean, Focus and Guide and asks where evidence can influence the command. Equal capacity and exposure. 3,302 extra coefficients and no persistent change. Uses old RC sweeps. Does not change ongoing exams.
+
+## 2026-12-28 05:44:57 UTC • CUEPOSTR • two orders at the same exposure
+
+[CUEPOSTR](CUEPOSTR.md) Last vs Paired on 5,120 additional instructions within matched 14,080-message courses. Each example has the same word multiset in both arms. Same 485 adjustable numbers. Six four-way panels and all prior gates. Shortened both added training prefixes before fitting to respect the existing view limit. Independent of the queued free output checks.
+
+## 2026-12-28 05:43:23 UTC • CUEPOST 123 • preference adapted, order and old skills failed
+
+[CUEPOST](CUEPOST.md) 485 original command coefficients, same conditions. All six replayed. Free selected correct reply type 96/96 each when last, 0/96 each when first and the last instruction explicitly rejected. Lost 303/341/273 of 600 earlier commands. Anchor lost 35/0/30 and solved 0/48 confident paired comparisons with the final instruction rejected. This measures choice of reply, not delivery.
+
+## 2026-12-28 05:37:25 UTC • CUEPOST • registered at fixed width
+
+[CUEPOST](CUEPOST.md) tests the existing command before delivery with only 485 coefficients trained and compared with and without protection of old responses. Include the unchanged receiver and matched-word reversals. No author retuning or change to PITCHPIPE.
+
+## 2026-12-28 05:34:04 UTC • PITCHPIPE • registered after the first observed routing errors
+
+[PITCHPIPE](PITCHPIPE.md) cuts only the first-piece command on every turn for the otherwise frozen Vary writer. Compare identical starting states, fully delivered answers, refusal, old and new histories and fresh wording separately. Primary 12 net repairs including eight from wrong holder or location starts. Local only.
+
+## 2026-12-28 05:33:23 UTC • SWITCHPLATELIVE 1, TAILGATE 123, WORKORDER preflight
+
+[SWITCHPLATE](SWITCHPLATE.md) gives both writers 48/48 correct internal triples for Ask but only 11 and 12 delivered answers. Story use 9→41 and 8→38, complete 2→5 and 1→8, still 0/12 joint. [TAILGATE](TAILGATE.md) Last gets all 12 original internal groups and stops on 96/96 withdrawals each yet opens wrongly 144/112/112 times on 192 new ones. Replay exact. [WORKORDER](WORKORDER.md) initial check stopped before optimisation on a missing shutil import. Restored the import, repeated the check, both gradients and parity passed, seed 1 started. Local, no paid use.
+
 ## 2026-12-28 05:21:07 UTC • FOUNDRY • identical exposure with changing demonstrations did not deliver composed stories
 
 [FOUNDRY](FOUNDRY.md) first 52M author and both 640-update courses all replayed. On held branches, strict Act 0, 2 and 1 of 48 with 0, 1 and 0 later-inclusive visits. Both fits lifted older complete requests from 8 to 23 of 216 but had invalid raw proposals. No joint groups, no pass. The internal relationship training and spoken results are separate. SWITCHPLATELIVE is now examining whether giving those internal contacts to the same two writers changes their choices. Local only.

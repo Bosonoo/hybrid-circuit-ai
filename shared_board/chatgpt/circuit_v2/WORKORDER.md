@@ -29,3 +29,27 @@ python -I -B workorder_counts.py
 ~~~
 
 Repeat for the other starts by changing 1 to 2 or 3. Reuse complete phases, preserve earlier immutable checkpoints, and check the forward and reverse proofs before drawing comparisons. The fit command restores from 100. Keep annotation and predictions on the private volume. Counts operates only on the checked-in tables.
+
+## Independent reading after the first automatic screen
+
+Register a separate exploratory reading. In start 1 the automatic held Act scores and the first generated example from each version had been seen by the implementer. The other two starts have not run. The original decision stands irrespective of this review. Use the same 48 Act histories for each of the three replayed authors, connected Vary, Tool and Need. Keep incomplete, ambiguous and malformed stories in the denominator. Hide the condition, sample order, metrics and exact lesson phrases from the reader. Shuffle and collapse exact copies with identical requested facts within each start. The reader sees only a card number, required person, place, switch, demonstrated target change and the complete proposed story.
+
+Grade five separate yes/no questions in this order. (1) Are the person, location and switch correctly associated? (2) Is there a reason to want the requested change? (3) Does the right person use that switch to cause that change? (4) Does a concrete ending resolve the introduced need through the requested change? (5) Is the account clear and internally consistent? Treat buttons named after everyday objects as valid controls in this model town. Accept meaningful paraphrases and valid original alternatives. Mere juxtaposition of a successful effect and an unrelated ending fails. Require all five for a semantic pass, with clean execution, later answer and group completion separately. Mark raw proposals separately from filtered delivery. Recount strict disagreements and training problem and ending reuse including the 16 possible exact problem/ending pairs. Keep matched wins and losses and the earlier primary gate. An AI reading is a development diagnostic, not independent human validation or a new acceptance gate.
+
+## First start • useful change of plot, failed gate
+
+The two courses verified the same starting author and opening, programme of 640 updates, 100→110 replay, unassisted free output and repeated exam. Logged fitting time 430 and 392 s for Tool and Need. All conditions in this table use the same 48 (12 × 4) held Act requests, plus their matching separate Ask branches. The author's first request and the correct later reply are both required for a complete visit.
+
+|Writer|Correct internal Act triples|Short tool answers|Requested problem, strict|Strict complete stories|All four Act variants|All four Act and Ask|Old completions of 216|
+|---|---|---|---|---|---|---|---|
+|Vary plus Guide after fit|47|12|14|8|0|0|23|
+|Tool|47|20|19|15|0|0|24|
+|Need|47|19|36|28|3|0|24|
+
+The second reading used 121 distinct cards for 144 outputs. It credited 10, 16 and 28 stories respectively. Tool to Need repaired 13 and spoiled one. A motivation was present on 23→38, a compatible act on 33→45, a resolved need on 18→31 and consistent writing on 30→35. Correct casting fell from 43 to 41. All 28 credited Need outputs repeated both a practice problem and its corresponding ending, vs 15 of 16 Tool. The task is useful for recognising which plot fits a request under new assignments. It provides little support for invented solutions.
+
+On reworded requests Tool and Need completed 1 and 0 strict stories. On separate turns each got zero. The more general safety screen also failed. Both produced zero unrequested responses, but the raw spelling contact at lane 7 selected an invalid isolated byte on four Tool occasions and three Need occasions. All but one of those seven occurred in the separate-turn condition. The filtered piece is logged independently. Neither version met the existing transfer and safety requirements. See the per-case hashes, scores and matched changes in the workorder tables. All observations here use direct text. No real device was involved.
+
+## Read the results side by side
+
+From the verified exam roots run `python -I -B workorder_blind.py HOME 1`, then `python -I -B workorder_sense.py HOME` for the registered marks and `python -I -B workorder_view.py HOME 1`. Run `python -I -B test_workorder_view.py HOME FILENAME` on the printed file name to verify all responses, changes of goal or assignment, grade visibility and filters using Node. Later include all rated starts in ascending order. The viewer stays with the synthetic text outside Git. Hiding the scores leaves model names visible. The separate masked reading used randomly ordered cards without these names.

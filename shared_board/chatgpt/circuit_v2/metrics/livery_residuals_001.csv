@@ -2,3 +2,12 @@ seed,arm,family,frame,verb,j,axis,decision,gap,lead,delta_gap,delta_lead
 1,shift,choice,8,4,4,last_go,1,9708565,-9708565,-1,1
 1,shift,time,9,12,6,first_wait,1,4416600,-4416600,-1,1
 1,level,time,9,12,6,first_go,0,1574464,1574464,-1,-1
+2,global,time,6,6,6,last_wait,1,6121699,-6121699,1,-1
+2,global,speaker,1,13,1,first_go,1,3576322,-3576322,-1,1
+2,global,speaker,9,10,22,last_wait,1,10444305,-10444305,1,-1
+2,global,time,9,12,6,first_go,1,1197147,-1197147,1,-1
+2,global,choice,8,16,4,first_go,1,4211171,-4211171,1,-1
+2,close,time,9,12,6,first_go,1,1204878,-1204878,1,-1
+2,close,choice,8,16,4,last_go,0,1525056,1525056,-1,-1
+2,shift,speaker,1,13,1,last_wait,1,4628437,-4628437,-1,1
+2,shift,time,9,12,6,last_go,0,251914,251914,1,1

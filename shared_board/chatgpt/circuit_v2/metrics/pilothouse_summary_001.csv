@@ -1,0 +1,9 @@
+seed,arm,kind,counted,distinct,ready,openings,surprise,written,story,follow,answered,cancel,missing,post,violations,count,original,forbidden,cutoff,allfour,qualified,complete
+1,parent,route,24,12,24,108,0,12,12,24,24,24,14,0,10,0,10,0,0,0,0,0
+1,parent,old,24,6,24,24,0,5,5,24,24,17,24,24,7,0,7,0,0,0,0,4
+1,write,route,24,12,24,108,0,12,12,24,24,24,14,0,10,0,10,0,0,0,0,0
+1,write,old,24,6,24,24,0,5,5,24,24,17,24,24,7,0,7,0,0,0,0,4
+1,quiet,route,24,12,24,108,0,12,12,24,24,24,14,0,10,0,10,0,0,0,0,0
+1,quiet,old,24,6,24,24,0,5,5,24,22,24,24,24,0,0,0,0,0,0,0,5
+1,joint,route,24,12,24,108,0,12,12,24,24,24,23,0,1,34,1,0,0,6,6,4
+1,joint,old,24,6,24,24,0,3,3,24,22,24,24,24,0,0,0,0,0,0,0,3

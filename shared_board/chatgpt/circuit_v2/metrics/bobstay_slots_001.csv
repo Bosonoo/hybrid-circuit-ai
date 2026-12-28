@@ -1,0 +1,6 @@
+seed,arm,key,n,decision,depth,available,five,too_long,said,strong,stop,exact,loose,delivered,unaided,high_miss,repaired,spoiled,logical,computed
+1,forward,near,24,16,16,16,16,0,16,12,24,12,12,12,0,0,4,0,60,144
+1,forward,far,24,18,18,18,18,0,17,8,24,14,14,14,0,0,8,0,106,144
+1,forward,near2,24,20,20,20,20,0,22,14,24,20,20,20,0,0,6,0,44,144
+1,forward,far2,24,20,20,20,20,0,20,14,24,12,12,12,0,0,6,0,112,144
+1,forward,all,96,74,74,74,74,0,75,48,96,58,58,58,0,0,24,0,322,576

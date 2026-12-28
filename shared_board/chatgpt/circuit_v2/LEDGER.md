@@ -2,9 +2,55 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 23:15:14 UTC • COMPANION ROOM • verified interactive paths
+
+[Offline lab](COMPANION_ROOM.md), separate from formal performance. Hidden-window layout tests checked all editable visits in Routes (396), Mixed (396) and the older reference (288). Fresh Routes check matched the original five-turn visit with five simulated presses. Mixed matched seven turns and 251 presses. Abort, restart, parameter identity and fresh first turn checks passed on start 1. These checks include mistakes. They do not count as new histories, Windows access or task gains.
+
+## 2026-12-28 23:12:48 UTC • LIVERY 2 and GOAHEAD 2 • retain the earlier negative controls
+
+With the original pairings fully crossed in [LIVERY](LIVERY.md), Close had 1,956/2,304 complete familiar choice groups and 18/576 with held introductions alone. Changed command pairs yielded 804/1,152 and 6/288. Level had 2,060 and 8, then 889 and 10 respectively. Both held introductions lost over twenty points. The full labelling condition matters. Nine of 4,608 anchor positions had numerical residuals under the secondary check without any changed sign, tie or action. Exact replay within the new batches. All openings recur.
+
+Separate [GOAHEAD](GOAHEAD.md) first-decision screen. Start 2 Normal answered 754/768 go prompts, also 435 withdrawals. Route reduced those counts to 741 and 411 and raised correct pairs from 319 to 330 with 24 repairs and 13 spoils. The weakest wording got only 6/48. Joint lost five net. No gate passed. No isolated first word is credited as a visit. USD 0.
+
+## 2026-12-28 23:12:48 UTC • DIALECT 1 • teaching the words transfers selectively with interference
+
+[Protocol](DIALECT.md). The same PROMPTER 1,024-update state and Adam moments gave four courses ending at 4,096. The original replay also covers the anchors. Of 144 exact period quartets, Close / Varied / Keep / Retain reached 0 / 0 / 67 / 0 on discarded–kept and 0 / 0 / 0 / 52 on dismissed–retained. Matched ordering in both positions rose to 134 and 141 on the respective taught conditions. On the changed construction the two matched courses reached 108 and 82. The familiar form got 80 / 88 / 51 / 54. The held vocabulary and overall gates failed. For example Keep got 32 and 0 on the period veto and decline tests. No claim of instruction understanding independent of the taught words.
+
+Across the original 72 held groups Close got 34, Varied 29, Keep 39 and Retain 24. Against Close, Keep repaired two mixed groups, lost eight and added 58 unwanted decisions. Retain repaired six, lost 23 and added 47. On 6,336 repeated blocked prompts across all 11 frames with each separator the two taught fits made 3,979 and 1,925 non-quiet decisions. This is the small command readout, no output devices. Both passed the local teaching criterion only. CPU, one seed, no rental.
+
+The first post-run report stopped comparing the digest of the entire set of command arms to another set with different members. Confirmed the only differing shared-field hashes were activity and choices, which contain every arm. The recount retains both, compares the identical private repeats and requires exact public decisions, common state and query checks for Direct, Original and Close in both studies. No experiment change or added optimisation.
+
+## 2026-12-28 23:06:13 UTC • FRONTROW 1 • optical bring-up only, visit grade pending
+
+The Returning Joint 52,775,357-coefficient pack finished a repeated simulation across twelve development visits (six earlier accounts, two requested distances). All 88 rendered messages decoded. All 88 submitted strings and author states matched those from the corresponding separate language visits in the desk replay. Across 110,186 ticks 2,971 simulated key presses applied, zero wrong or missed, buttons up on all 88 turns, twelve checkouts. The 52 context and withdrawal turns had no nonzero movement proposals or submitted text. The 12 story requests produced text, the later place question 12/12 correct and the route question 6/12 correct. This caps complete simulated success at six even before grading any prose. Keep direct author replay, unmasked proposal checks, first-failure attribution and the independent reading pending the full PROSCENIUM run. CPU only. No physical keyboard or mouse. USD 0.
+
+## 2026-12-28 23:05:01 UTC • PHRASING 2 • wording effects remain dissociable
+
+[Repeated combinations](PHRASING.md). Second Branch writer, fresh process repeat matched. The original form gave 48/48 complete internal spellings, 48 starts, 32 whole successes with follow-up. Changing just the request to write preserved 45 spellings but no starts or complete successes. Changing just the demonstration left zero complete internal spellings and 45 starts. Changing all four parts left zero complete successes and 48 correct follow-ups. The preregistered internal contrast passed. The speech contrast and usefulness gates failed in this start. Same 48 switch stories under sixteen variants. No new fitting, USD 0.
+
+## 2026-12-28 23:04:26 UTC • TRUSS, COUNTERPOISE and PENNON 2 • complete practice still leaves the selection problem
+
+One additional independent start. Close and Level both reached 1,024/1,024 practice at 4,096 updates. On 72 both-new quartets Close got 23 and Level 26. Both got 0/24 with both command pairs and selection clauses new. With only the introductory phrases changed, Close 0/24 and Level 1/24 compared with 19/24 and 22/24 familiar. The same 24 openings recur. On both-new selection, both-order ranking was 6/24 and 4/24. The margin went backwards in both orders 9 and 12 times. Changing a threshold cannot repair a reversed order. Across the quiet checks, Close and Level had 170 and 133 added unwanted decisions against Direct. Against their own 1,024-update checkpoints the added counts were 135 and 104. The extension transferred some other decisions and neither passed the preservation gate.
+
+On the PENNON single-opening changes, familiar selection words gave both-order ranking in all 24 for either fit. New words in the short construction gave 21/24 and 19/24. In the instruction construction that fell to 10 and 7 and the second held form got 0 and 0. These are model decisions, no keys. Neither an explanation by unfamiliar vocabulary alone nor an inference of a limit on all 52M coefficients follows. USD 0.
+
+## 2026-12-28 22:59:06 UTC • BOBSTAY 1 • an available route word can still lose its ending
+
+[Frozen intervention](BOBSTAY.md). Replayed the complete 52,775,357-coefficient Joint writer, 24 route histories with four questions each, 24 earlier visits, then repeat in reverse order. The 96 matched probes (12 contexts reused) had 74 exact internal strings with end. Free exact counts Normal / Reverse / Half / Forward were 34 / 5 / 58 / 58. On the initially available words, Forward reduced the failures after a good first piece from 25 to 1. It repaired 24 and spoiled zero. The nine wrong openings and six missing starts remained. Half tied Forward. This supports the direction of the local intervention. It does not establish a need for gain 24.
+
+Across live histories Forward got all four strings on 12/24, 3/6 qualified groups and 7/24 complete route histories. No added violation, one remaining. Three earlier story passes, zero lost and 24/24 earlier follow-ups. The narrow contrast passed, the 80/96, group and safety requirements did not. No promotion. Development, one start, local CPU, no device, USD 0.
+
+## 2026-12-28 22:54:12 UTC • PAGECUE 1 • real voltage changes, identical answers
+
+One comparison of four and early placements replayed fb81d1a3bace. 46,375 ticks, including 3,679 preparation ticks per pass. About 767 and 794 s under shared load. Peak 362,490,880 allocated GPU bytes, 80 °C. Forward carries seven unsafe or blocked results. All interventions preserved the later answers. No arm passed. Compared with Forward, Note applied a nonzero current 316 times, Both 548. Not a single answer hash changed, including the negated or exchanged controls. For Early note-first and note-last, Both agrees with the requested format 96/96 yet still stops before any reply 96 times. Retain the existing wrong cases. These injected directions and timing failed to fix the decision. No evidence here for overriding stop manually.
+
+## 2026-12-28 22:52:28 UTC • PILOTHOUSE 1 • the selected relation can speak for itself, with losses
+
+Verified 52,775,357 parameters, including 8,898 new coefficients, package 84364af8b487. All four conditions repeated in reverse. In the 24 route records (12 distinct contexts) exact answers 0 / 0 / 0 / 34 out of 96 for Parent, Write, Quiet and Joint. Internally available 55 for Parent and 74 for Quiet and Joint. Joint's 34 were all among those 74, including 8/6/14/6 near, far and the two rewrites. Eighteen misses had the correct internal spelling and ≥.95 route drive. Six accounts answered all four, one full group out of six. Joint stayed quiet on the 108 setup lines and all 24 withdrawals but replied on one of 24 absent routes. No disallowed vocabulary proposals. Route-story passes 12/24, follow-up 24/24, all requirements 4/24. Ordinary stories 5/5/5/3 of 24 on the four arms, place questions 24 each. Six changed story judgments masked. The lamp response had a warning after the boats returned. No new correct story among the six. Earlier gates fail. Separate PILOTDESK simulation remains 4/12. No human interface use.
+
 ## 2026-12-28 22:48:05 UTC • DIALECT • teaching new introductions within a fixed course
 
-The first LIVERY seed changed all four decisions with the identity of the introduction. [DIALECT](DIALECT.md) tests competing explanations, using the same 7,047 parameters and the same earlier 1,024-step state. The three new teaching sets keep all 341 choice contexts and change the introductions of 170, matching word positions. The two orientations over each additional 128-batch deck contain 162,358 / 161,870 / 162,220 words on starts 1 / 2 / 3 in every arm. Secondary test digest 9ad7d1998909, 12,672 messages. Includes explicitly unseen introduction frames and key words. Command evidence only. Do not reinterpret historical holdouts as fresh after targeted teaching.
+In the first LIVERY seed the success rate across all four decisions was sensitive to the introduction. [DIALECT](DIALECT.md) tests competing explanations, using the same 7,047 parameters and the same earlier 1,024-step state. The three new teaching sets keep all 341 choice contexts and change the introductions of 170, matching word positions. The two orientations over each additional 128-batch deck contain 162,358 / 161,870 / 162,220 words on starts 1 / 2 / 3 in every arm. Secondary test digest 9ad7d1998909, 12,672 messages. Includes explicitly unseen introduction frames and key words. Command evidence only. Do not reinterpret historical holdouts as fresh after targeted teaching.
 
 ## 2026-12-28 22:39:39 UTC • COLDOPEN repeat 1 • much earlier recognition on the practised course
 

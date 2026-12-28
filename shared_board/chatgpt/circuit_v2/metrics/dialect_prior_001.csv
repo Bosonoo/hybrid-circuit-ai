@@ -1,0 +1,7 @@
+seed,arm,worst,opening,follow,quiet,launch,raw,old,practice_before,practice_after,practice_gain,practice_lost,known_before,known_after,known_gain,known_lost,verbs_before,verbs_after,verbs_gain,verbs_lost,roles_before,roles_after,roles_gain,roles_lost,held_before,held_after,held_gain,held_lost,mixed_before,mixed_after,mixed_gain,mixed_lost,unwanted_before,unwanted_after,unwanted_gain,unwanted_lost
+1,direct,0,24,24,24,6,0,0,1003,3,0,1000,64,0,0,64,49,0,0,49,30,0,0,30,34,0,0,34,61,28,9,42,113,127,83,69
+1,original,0,24,24,24,22,74,0,1003,341,1,663,64,2,0,62,49,6,2,45,30,1,0,29,34,2,0,32,61,40,6,27,113,144,98,67
+1,close,1,24,24,24,18,69,0,1003,1003,0,0,64,64,0,0,49,49,0,0,30,30,0,0,34,34,0,0,61,61,0,0,113,113,0,0
+1,varied,0,24,24,24,11,94,0,1003,949,9,63,64,53,4,15,49,55,10,4,30,35,8,3,34,29,6,11,61,59,8,10,113,130,58,41
+1,keep,5,24,24,24,14,100,0,1003,933,12,82,64,62,6,8,49,46,7,10,30,47,22,5,34,39,12,7,61,55,2,8,113,145,58,26
+1,retain,0,24,24,24,18,79,0,1003,950,10,63,64,56,3,11,49,43,8,14,30,38,10,2,34,24,4,14,61,44,6,23,113,112,47,48

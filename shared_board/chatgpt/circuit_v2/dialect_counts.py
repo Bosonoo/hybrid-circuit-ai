@@ -83,7 +83,7 @@ def legacy(i,run,z):
 
 def total(t):
     result={};gates=[];curves=[]
-    old={k:buckets(rows(k,"truss"),"seed")for k in ("fits","gates","commands","items","turns","opposed")}
+    old={k:buckets(rows(k,"truss"),"seed")for k in ("fits","gates","commands","items","turns","opposed","queries")}
     data={k:buckets(t[k],"seed")for k in RAW[1:]}
     assert t["runs"]and len({r["seed"]for r in t["runs"]})==len(t["runs"])
     for run in t["runs"]:
@@ -91,12 +91,15 @@ def total(t):
         z={k:data[k][i,]for k in data}
         for key,v in z.items():assert pin(v)==run[key],key
         assert run["test"]==pin(manifest())
-        for k in ("commands","items","turns","opposed"):
+        for k in ("commands","items","turns","opposed","queries"):
             m="arm"if k=="commands"else"mode"
-            def ref(part):
-                # Observed decision hashes and per-mode visits must recur. choices also hashes other arms.
-                return [{a:b for a,b in v.items()if a!="choices"}for v in part if v[m]=="close"]
-            assert ref(z[k])==ref(old[k][i,]),k
+            # activity and choices each cover every arm in a particular course.
+            # All per-arm results and the common state digests still have to match.
+            cohort={"turns":"activity","opposed":"choices"}.get(k)
+            for arm in ("direct","original","close"):
+                def ref(part):
+                    return [{a:b for a,b in v.items()if a!=cohort}for v in part if v[m]==arm]
+                assert ref(z[k])and ref(z[k])==ref(old[k][i,]),(k,arm)
         baseline,=[r for r in old["fits"][i,]if r["arm"]=="close"]
         assert [v["arm"]for v in z["fits"]]==list(ARMS)
         ticks=buckets(z["steps"],"arm")

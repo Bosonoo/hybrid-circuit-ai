@@ -1,0 +1,17 @@
+seed,arm,baseline,kind,introduced,fixed,won_story,lost_story,won_cancel,lost_cancel,won_complete,lost_complete,won_follow,lost_follow,won_ready,lost_ready
+1,parent,parent,route,0,0,0,0,0,0,0,0,0,0,0,0
+1,parent,parent,old,0,0,0,0,0,0,0,0,0,0,0,0
+1,parent,quiet,route,0,0,0,0,0,0,0,0,0,0,0,0
+1,parent,quiet,old,7,0,0,0,0,7,0,1,0,0,0,0
+1,write,parent,route,0,0,0,0,0,0,0,0,0,0,0,0
+1,write,parent,old,0,0,0,0,0,0,0,0,0,0,0,0
+1,write,quiet,route,0,0,0,0,0,0,0,0,0,0,0,0
+1,write,quiet,old,7,0,0,0,0,7,0,1,0,0,0,0
+1,quiet,parent,route,0,0,0,0,0,0,0,0,0,0,0,0
+1,quiet,parent,old,0,7,0,0,7,0,1,0,0,0,0,0
+1,quiet,quiet,route,0,0,0,0,0,0,0,0,0,0,0,0
+1,quiet,quiet,old,0,0,0,0,0,0,0,0,0,0,0,0
+1,joint,parent,route,0,9,0,0,0,0,4,0,0,0,0,0
+1,joint,parent,old,0,7,0,2,7,0,1,2,0,0,0,0
+1,joint,quiet,route,0,9,0,0,0,0,4,0,0,0,0,0
+1,joint,quiet,old,0,0,0,2,0,0,0,2,0,0,0,0

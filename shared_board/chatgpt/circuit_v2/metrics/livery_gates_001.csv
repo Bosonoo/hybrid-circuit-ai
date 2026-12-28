@@ -3,3 +3,7 @@ seed,arm,individual,n,gap
 1,close,6,6,1
 1,shift,2,6,0
 1,level,6,6,1
+2,global,6,6,1
+2,close,6,6,1
+2,shift,6,6,1
+2,level,6,6,1

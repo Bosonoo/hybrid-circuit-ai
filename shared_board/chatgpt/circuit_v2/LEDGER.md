@@ -2,6 +2,38 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 17:44:46 UTC • WORDFRONTLIVE • separate effects of the example and the final instruction
+
+Twelve, start one, exam and reverse replay equal, 1,728 visits, 17,632 writer steps per traversal. With the usual example, goal and framing but only the closing request replaced by “Write about the person solving it there.” all 48 selected the story command and held all three facts internally. 46 went quiet, compared with one originally. Of the 46, 21 had a stop already atop the raw writer and 25 changed to stop in combination. No token allowance mask changed these decisions. Whole 38→0. Replacing only the example instead left 42 replies while internal facts went 48→0. Whole again zero. Across eight matched backgrounds the closing phrase lost a net 347 replies with three fewer internal triples, the example 25 replies with 331 fewer triples, each from 384 repeated contrasts.
+
+Adding “a story” to full Reword raised replies 3→42 but also led to 23/48 replies after Stop. Length-matched “a text” raised replies to 48 with zero replies after Stop. Neither recovered a single whole positive. The same later location stayed correct in these comparisons. The measured command does not uniquely control the actual decision. Keep withdrawals and paired facts, monitor both the raw and the combined logits. No rule forcing speech. [WORDFRONT](WORDFRONT.md). Remaining starts pending. Local cost $0.
+
+## 2026-12-28 17:43:24 UTC • GUYLINE • dropping words in practice rescued one fragile start but cost old skills
+
+Twelve CPU fits, 640 updates each, matched restart at 100, no extra parameters. Plain matched all three WIDESPANR controls. The joint demonstration and later question scored 46/0/0 internally out of 48 under Plain, 48/44/0 with Hide, 46/0/0 with Anchor, 48/19/0 together. Strong response in the second start when the local rule could not always depend on its neighbours. On four further forms the lowest exact internal scores with Hide were 21/0/0, no complete matched group in the weakest form in any start. The weakest earlier live or whole score changed by −48/−14/−24 with Hide. Adding rehearsal gave −16/0/−5 and did not fix the last start. No candidate met all gates. All 15 exams reproduced in reverse order. [Methods and tests](GUYLINE.md). Internal contact and spelling exercise only. Local cost $0.
+
+## 2026-12-28 17:43:23 UTC • DRESSCIRCLE • proof of improvement with practice, repeated failures of cancellation
+
+First start, second matched course. The masked AI reading of 141 synthetic cards gave no disagreements on 15 repeats. The original stricter REPERTORY score stands separately. Full rose 5→14/24 on Direct (10 repairs, one spoil), Last 0→9/24. Only 3 vs 0 of 12 opposing pairs both worked. Full went 17→9/24 quiet on the cancellation twins (eight lost, none repaired), Last 8→2. Only 8 vs 2 Direct requests also got silence when withdrawn. Both fail. This is first-start evidence for improving a practised task while damaging another one.
+
+Reword reached 3 vs 4/24. Other 6 vs 0/24, all six under previously taught purpose combinations, none on the other twelve. All fourteen accepted Full Direct stories used the corresponding taught outcome verbatim, nine reused all three pieces. The same clock could start a race or call time. Some stories repeat themselves even in the accepted set, including repetition of the dryness of the sand. No evidence of a new mechanism, reliable redirection or a general storyteller. See [DRESSCIRCLE](DRESSCIRCLE.md) for the blind method, retained failures and remaining starts.
+
+## 2026-12-28 17:36:26 UTC • BANDSTAND • pack 1 and first delivery controls
+
+One private artifact of 219,196,053 bytes, 52,766,459 parameters, SHA256 9f3851d40175d0f8bcf7d65fbf2f0e8060056041f721e6784e480fecf340f7d9. [Interface](BANDSTAND.md). Optical fixture 401/401. The first matched drum pair took 268 and 248 simulated key contacts plus eight each on the later question. The author chose both texts unaided. These are partial first passes. The first reporting test looked for the writer digest under the package’s exam key. That key contains the Last Apart reader’s exam digest. The source key matches the full writer exam. Corrected the checker to verify both recorded links separately. No change to this package. Hidden changes, stale and repeat checks, tampered status, state and substituted answer tests passed on the first case.
+
+## 2026-12-28 17:36:25 UTC • REPERTORY • second course, first start
+
+At 1,280 updates the Twelve literal Direct events with an eligible visit climbed 0→9/24 (one two-purpose tool). Last 0→2/24. Practice 2→18 and 0→3 of 48. On Twelve other combinations the directly practised side reached 6/12 and the new side 0/12, reworded 2/24. The earlier and later literal criteria are far from passing. Guided whole exacts 0→2/480 for Twelve, Last still zero. Both branches' first different piece correct rose 17→94 and 8→40 of 240 with gold prefixes. Correct quiet on the Direct withdrawals fell 17→9 and 8→2 of 24. Teacher information only for diagnostic probabilities. Restarted ten updates exactly and rechecked both compact tests. No promotion, no delayed-generalisation claim. [Curves](metrics/repertory_screen_001.csv).
+
+## 2026-12-28 17:28:56 UTC • BANDSTAND • put Twelve through the earlier mouse-and-keyboard visits
+
+[Frozen protocol](BANDSTAND.md), 291 simulator visits including all of CONCOURSE plus opposite purposes and withdrawals. Preserve this writer, without changing to a newer fit or to the later spelling method. Digest 1759845917ee0568c2cc56c7617f38efa5ea35b1bff9aa57af3d2e4b7549313e for each seed. No input to the host.
+
+## 2026-12-28 17:23:16 UTC • GUYLINE • protect prior self-restraint and vary local context
+
+[Protocol](GUYLINE.md) fixed after observing the spacing and shifted-demonstration failures, before these fits. Hide neighbours or anchor the old decision on previously correct practice messages, in a factorial comparison. The tiny parity case confirmed one-step equality for the unmodified Guide and different gradients under masking. Add four fresh introductions to test transfer. Development only, no added operating cost or parameters in the model.
+
 ## 2026-12-28 17:19:44 UTC • WIDESPANR • moves generalised but common wording still breaks the connection
 
 Twelve 640-update fits. All restored from 100 and repeated steps 101–110 exactly. All 15 resulting or unchanged circuits passed the order-reversed evaluation replay. Shared Span took both adverb variants to **46/48/46 of 48** and its worst result at distances 2–6 was 44/48/46. The held ‘using the … did this’ demonstration gave 46/0/0. Before the final read, both links were the strongest on 48/0/0, the desired repetition won the query on 48/0/48, the isolated read gave 46/22/43. A high isolated total can collapse when mixed. The distance-seven test was 1/0/0. Worst earlier net whole-or-live changes −6/−2/−5. No added opens on the 48 quiet cases. All three missed the joint gate. Local Span lost 20/14/21 original triples. The fixed open projection depends on trainable earlier features. Old routing changed even though its weights were unchanged. No new authority or story result. First report stopped after seeing CSV strings for a nonintegral learning rate. Normalised sampled float fields for comparison without changing any model, proof or gate. [Counts](metrics/widespanr_gates_001.csv), [recipe](WIDESPANR.md).

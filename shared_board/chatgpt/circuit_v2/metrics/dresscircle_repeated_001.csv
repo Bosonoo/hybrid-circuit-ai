@@ -1,0 +1,16 @@
+seed,cycle,arm,panel,j,previous,writer,group,idx,digest,changed,formerly,now
+1,2,last,direct,3,1,twelve,direct,3,3e756c9c151fe4455ff50885d483d623e9b9f5da480a58c8d19983b2c0acb61f,0,0,0
+1,2,last,direct,3,1,twelve,check,3,3e756c9c151fe4455ff50885d483d623e9b9f5da480a58c8d19983b2c0acb61f,0,0,0
+1,2,last,direct,7,1,aligned,direct,7,90361e2154516de6639d69ee000eefac211aed2e7272eece33769917aa8de5f2,0,0,0
+1,2,last,direct,7,1,aligned,check,7,90361e2154516de6639d69ee000eefac211aed2e7272eece33769917aa8de5f2,0,0,0
+1,2,last,direct,7,1,twelve,direct,7,90361e2154516de6639d69ee000eefac211aed2e7272eece33769917aa8de5f2,0,0,0
+1,2,last,direct,7,1,twelve,check,7,90361e2154516de6639d69ee000eefac211aed2e7272eece33769917aa8de5f2,0,0,0
+1,2,last,direct,15,1,twelve,direct,15,4fc83682fd1f030507e80aa2588d796e252a90efeeb5bb7e378db42725ae672b,0,1,1
+1,2,last,direct,15,1,twelve,check,15,4fc83682fd1f030507e80aa2588d796e252a90efeeb5bb7e378db42725ae672b,0,1,1
+1,2,last,reword,2,1,aligned,reword,2,b2c1f56d8388a35eefe2c93da9298dd38dc3a2569581f861c34b7e9ea8899644,0,0,0
+1,2,last,other,15,1,aligned,other,15,4dd18837280684d1e598b411855af2b9689fa4a595169b8e8479beff76db6587,0,0,0
+1,2,last,other,16,1,aligned,other,16,a23537123e759b7ee159f83b9b806c49344cb51f324241de13c0449dd81ff058,0,0,0
+1,2,full,direct,7,1,aligned,direct,7,90361e2154516de6639d69ee000eefac211aed2e7272eece33769917aa8de5f2,0,0,0
+1,2,full,direct,7,1,aligned,check,7,90361e2154516de6639d69ee000eefac211aed2e7272eece33769917aa8de5f2,0,0,0
+1,2,full,direct,7,1,twelve,direct,7,90361e2154516de6639d69ee000eefac211aed2e7272eece33769917aa8de5f2,0,0,0
+1,2,full,direct,7,1,twelve,check,7,90361e2154516de6639d69ee000eefac211aed2e7272eece33769917aa8de5f2,0,0,0

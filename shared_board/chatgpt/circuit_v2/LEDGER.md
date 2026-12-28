@@ -2,6 +2,34 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 14:09:38 UTC • SAYSO • tenfold recombination fails the controlled test
+
+All 12 small command fits restored for ten identical steps. All 18 internal comparisons replayed in a separate process. Examined 6,624 repeated messages per condition per start, including 384 new pairs of active requests and withdrawals. At identical phrase exposure, changing 16 introductory combinations to 160 changed complete new pairs from 265/146/162 to 274/165/138 under the original context. Paired repairs and spoils 35−26, 40−21, 20−44. With adjacent context, 271/210/217 to 275/148/196, repairs and spoils 24−20, 10−72, 23−44. All six controlled comparisons failed. The least number of missed withdrawals on these new pairs among all conditions was 86, 159, 160 by start.
+
+Even Fixed and Spread improved the new set over the earlier Cross in every start. Their new introductions were different from Cross. Safety and retention vary in both directions. Greater variety of pairings within this vocabulary cannot explain a consistent gain. No permission decision or device in service. [FARSHORE](FARSHORE.md) now fixes all the earlier scope lessons and changes one local mixing rule and an independent training-only rejection mark.
+
+## 2026-12-28 14:07:00 UTC • PLOTPOINT 2 • same story practice, uneven gain
+
+Both second-start 640-update fits finished and reproduced updates 101–110. 52,730,115 language weights during practice, 4,734,929 adjustable. Fit phase (after preflight) took 423.935 s for Offset and 391.982 for Branch. Reverse-order fresh-process free writing matched. Original / Offset / Branch, current demonstration 29/23/32, separated demonstration 30/26/29 of 48. Overall 59/49/61 versus 48/33/62 on the first start. Branch repaired 14 cases against Original and spoiled 12 on this start. Complete groups 3/2/5. Earlier answers retained, but 13 unwanted responses on all three, 2/3/5 invalid proposal counts. No pass. This is reuse of eight practised switch events, not a gain in long-form creativity. Both earlier alternatives remain visible including the weaker placement control.
+
+Regenerated the private comparison with `python -I -B plotpoint_view.py HOME 1 2`. `choices-12-9f9d9673aaab.html` verified with `test_plotpoint_view.py HOME FILE`, all 48 × 9 × 3 × 2 outcomes including failures. Checked at 390 and 1380 pixels offline. MIDSCENE second start now in progress after its neutral initialization, future swap and both gradient tests.
+
+## 2026-12-28 13:58:13 UTC • BALLAST • which instruction shaped the answer? TOWNHALL 2 CLI
+
+Retrospective after SEAFARER 1. Run `python -I -B ballast.py`. Match the registered receipts, question hashes, state checks and reader identities before recounting from the public tables. No new fit or selection of cases. The operation, site, read depth and spent reads agreed with the earlier internal study on all 3,840 answer trials across the two authors. The change repaired 445, spoiled 126 across 1,920 per arm. Across 1,728 questions beyond one link Bound answered 1,394, up from 1,083. First discrepancy among its 334 misses was operation 287, person 0, depth 0, spelling availability 0, first contact 20, later expression 27. The last two are observations of the author's routes and words. Order of checks matters and cannot prove an isolated cause. The output can also be right accidentally. Keep one-link ambiguity separate. On Distant and Remote, 270 of 289 misses began with an operation mismatch.
+
+Of 2,076 intended quiet branches 47 → 20 actually spoke. Revised arm had 30 withdrawals and six unknowns in which it tried to use a positive-depth lookup. They yielded 15 and five unwanted responses respectively. No spoken words on any other required silence. This includes openings, earlier explicit stops and the conditions where retrieval rightly found no route. Internal attempts and eventual replies differ. This is a direct-text trial with no live input.
+
+Across the full HEADLAND Bound internal panels of three starts and both distant and remote wordings, 1,591 of 4,608 scope questions selected a wrong lookup instead of the requested one. Of these 1,485 had their strongest word signal on the expressly rejected term. The location of that signal uses examiner-only positions. The clause order changes but accounts and frames repeat. These counts motivated a test of context boundaries and rejection with no extra information at use. TOWNHALL offline CLI second start also passed held tapes, no text in the saved visit, new/restore and bad input checks.
+
+## 2026-12-28 13:48:51 UTC • TOPMASTLIVE • check the words that survive a correction to internal recall
+
+Frozen [delivery test](TOPMASTLIVE.md). Keep the same larger write state in both readings. Judge whether each recalled location is actually delivered, and whether either change spoils the story, the next question or an earlier instruction. The current unmodified speaker has 166/192 correct later answers on the first start. Its primary location count differs from the internal 161/192. Matched identical inputs confirmed zero effect in both the HAWSER and TOPMASTLIVE reporting comparisons.
+
+## 2026-12-28 13:45:37 UTC • TOPMAST • combining question direction and write history recovered all 31 primary misses
+
+Replayed three starts, 1,680 internal tasks each. Register and Bank both reached 192/192 later locations on the first start from 161. With the earlier tool-person-place spellings also required, 161→190 and 27→46 complete groups of 48. Across the wider first-start test Register repaired 52 and spoiled one, Bank repaired 49 and spoiled three. Thus only Register met the preservation limit here. On starts 2 and 3 the comparison kept the two references, including 18 unresolved location misses on 3. Neither arm changed an earlier pass. Register did not beat Bank on primary recovery so the extra live state fails its preference test. Binding strength alone cost 531 later answers on start 3. The broader challenge is unaided expression within the same writer.
+
 ## 2026-12-28 13:37:38 UTC • PLAYROOM • pair the same tool with different requested outcomes
 
 Registered the [paired course](PLAYROOM.md) before fitting. The changed correspondence keeps both goals, responses and follow-ups in every batch. Keep existing switch and short-answer rehearsal. Check solving both purposes, the entire visit and actual use with a different tool. The three course audits match across aligned and mixed at 658798, 661273 and 659721 input pieces. Controlled education at the current size, no new planner.

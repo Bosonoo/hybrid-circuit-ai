@@ -1,0 +1,11 @@
+seed,deck,depth,n,repaired,spoiled,changed,switched
+1,distant,4,192,72,32,120,106
+1,distant,6,192,64,50,130,118
+1,further,4,192,54,4,58,61
+1,further,6,192,46,4,53,56
+1,past,1,192,8,0,8,18
+1,past,2,192,20,0,20,16
+1,past,4,192,20,0,20,20
+1,past,6,192,12,0,12,12
+1,remote,4,192,68,12,94,78
+1,remote,6,192,81,24,115,100

@@ -2,3 +2,6 @@ seed,left,right,gain,matching,quartets,repairs,spoils,act_lost,split_lost,hit
 1,original,offset,-15,-17,-3,2,17,11,6,0
 1,original,branch,14,12,2,24,10,5,5,0
 1,offset,branch,29,29,5,32,3,1,2,1
+2,original,offset,-10,-9,-1,1,11,6,5,0
+2,original,branch,2,5,2,14,12,5,7,0
+2,offset,branch,12,14,3,19,7,2,5,0

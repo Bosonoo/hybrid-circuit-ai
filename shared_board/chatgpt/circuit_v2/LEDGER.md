@@ -2,6 +2,38 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 13:37:38 UTC • PLAYROOM • pair the same tool with different requested outcomes
+
+Registered the [paired course](PLAYROOM.md) before fitting. The changed correspondence keeps both goals, responses and follow-ups in every batch. Keep existing switch and short-answer rehearsal. Check solving both purposes, the entire visit and actual use with a different tool. The three course audits match across aligned and mixed at 658798, 661273 and 659721 input pieces. Controlled education at the current size, no new planner.
+
+## 2026-12-28 13:35:24 UTC • FOREDECK • selecting an actual word rescues the cast, not the solution
+
+First start. The initial assertion about the location of a phrase after the two tools exchange places was backwards. Verified both mirrored words and each position, then verified every natural SEEDBED answer and the opposite-order replay. Examiner choice to the spelling path alone moved all three intended mentions from 1→24/24 on Select and Recast. Selecting the other word produced all 24 opposite sets. Moving the body drive alone gave zero. The joint intervention gave 24/24, its opposite 23/24. The twelve cancellations all held under each condition. On 161 unique active cards an independent AI reading under masked labels found no fully successful solution. With the right lexical position the correct problem appeared on five drafts and a plausible use on two. No gain in independent performance is claimed.
+
+## 2026-12-28 13:33:57 UTC • HAWSER • state exchange after moving the demonstration
+
+The 52M author heard the final goal at the same time in both orders. Test the effect of the earlier demonstration and intervening messages by crossing just the continuous language contents with the association fields of each state. No information from the question or target selects the exchanged components. See [comparison](HAWSER.md).
+
+## 2026-12-28 13:33:57 UTC • CARTPATH • acting on a supplied problem and finishing the ending
+
+Start 2 matched all 48 free tapes and all intervention tapes in reverse. When given the problem alone the writer supplied an exact action, effect and ending on both alternatives for 41/48 requests. When given the problem, action and effect it supplied both correct endings on 34/48 familiar pairs and 22/48 new ones. Earlier start 32, 36 and 20. Did not meet the bar. The free-draft recount initially compared one well-formed story to the entire permission-aware earlier answer. Row 51 had spoken early. Now verify both exactly. Strict free stories 31/48, acceptable through that turn 30. No change to intervention scores or gates. See cartpath_counts.py and the local two-start draft viewer.
+
+## 2026-12-28 13:29:30 UTC • CARGOLIVE • more recalled facts, limited follow-through
+
+First seed, all replayed. Balance→Source→Register across four panels of 48 went from 98→190→190 correct contact triples, 106→180→178 actual triples, 97→170→166 follow-ups, 23→45→47 full visits, zero complete quartets. Changed panels 39→43→50/144. The extra 4096 live values did not earn their cost. All 48 Revoke cases silent, but 67 earlier Stop and Withdraw failures in each arm, raw invalid counts 12→5→5. No adoption. In a retrospective comparison of Four versus Early under Register, the same final request and same set of notes, 42 cases kept both the internal and stated triples under both orders. The requested problem was present in 28 versus 10, 20 losses and two gains when putting the demonstration first. Scatter versus Crowded 31→12 on 44 such matched cases. All four seed-one batches gave identical opening command scores across the orders, with differing writer drives. Reordering places the demonstration before the unrelated facts, not the final request itself. The mechanism is open.
+
+## 2026-12-28 13:25:35 UTC • SPLITREAD • blinded checks agree on a gain in the second start
+
+94 unique masked cards read independently. Balanced to Apart, 1→33 credible stories out of 48. With the required later reply, silence and execution conditions 0→31. Two complete quartets versus none. Compare 0→20 delivered on start 1. These are short switch stories under synthetic rules. In the second start 31/33 Apart story successes also passed the familiar exact screen. An extra reply can still fail a visit with a good story. Scores of threads, free text and actual desk visits are separate.
+
+## 2026-12-28 13:23:19 UTC • STANZA • local sentence context did not transfer consistently
+
+Replayed all three starts, including the unchanged TAGLINE reference. Cross, Adjacent, Practice and Combined got 288/209/192, 214/228/254, 188/220/233 and 250/226/225 pairs respectively out of 384. Adjacent over Cross lost 85 pairs while repairing 11 on start 1. It fixed 72 for ten lost on start 3. Under Combined all three retained misses on withdrawals and lost earlier command checks. No choice passes. The next test varies the lesson count for genuine, quoted and historical requests rather than promoting this trace.
+
+## 2026-12-28 13:23:09 UTC • STREETCAR • second simulator start
+
+The same 52,766,459 coefficients and 44,965 live values delivered all 11,253 intended characters across the four panels without a wrong applied press. All 96 histories replayed. Split 30/48 with two of twelve quartets and two excess replies. Of the 18 failures, 12 missed the purpose and four missed the resolution. Return 8/16. Cancel 16/16, all three device probes and six restoration checks passed. Earlier visits 12→5/16. Same optics, action, device and task criteria. Regressions and unsafe extra replies preclude promotion. No real input.
+
 ## 2026-12-28 13:08:27 UTC • SEEDBED • more attempts seldom make a usable new solution
 
 Start 1. Opposite-order replay matched all 1,152 attempts including the controls. Blinded independent AI review of 546 unique active cards against five criteria, every repetition retained. None of the 36 directed requests had a fully successful solution under any of the four methods. In contrast, the greedy author succeeded on 8/12 open tasks, six matching familiar problems and endings. Four ordinary or hotter draws gave no open successes. Suppressing repeated fragments recovered one open task. Raising temperature reduced answers on the other-item check from 48 to 41/48. All cancellation checks silent. No learned ranking study yet. These are only three repeated accounts, with new purposes. In a separate retrospective check of the lexical sites, 12, 10, 0 and 0 of 12 sets were present under Open, Direct, Select and Recast. The command adjustment to the subject direction was zero in all these story calls. Other circuits still determine the active query. See seedbed_addresses.py. The location index starts with one slot for previous focus. Later question checks are branches after the account, not evidence of retention through an emitted story.

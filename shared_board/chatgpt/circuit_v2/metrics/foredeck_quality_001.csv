@@ -1,0 +1,8 @@
+seed,arm,n,association,goal,use,effect,coherent,finished,mentions,misled,echo,rating_changed,gained,lost,wording,goals,tools
+1,natural,24,1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,relay,24,24,5,2,0,0,0,24,0,0,0,0,0,0,0,0
+1,drive,24,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,together,24,24,3,3,0,0,0,24,0,0,0,0,0,0,0,0
+1,wrongrelay,24,0,4,0,0,0,0,0,24,0,0,0,0,0,0,0
+1,wrongdrive,24,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,wrongtogether,24,0,6,0,0,2,0,0,23,0,0,0,0,0,0,0

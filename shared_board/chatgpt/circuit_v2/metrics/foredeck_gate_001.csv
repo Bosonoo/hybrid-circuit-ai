@@ -1,0 +1,4 @@
+seed,arm,linked,bad,baseline,chosen,delta,gained,lost,opposite,both,same,clean,visible,movement
+1,relay,24,0,1,24,23,23,0,24,24,0,1,1,1
+1,drive,0,0,1,0,-1,0,1,0,0,0,1,0,0
+1,together,24,0,1,24,23,23,0,23,23,0,1,1,1

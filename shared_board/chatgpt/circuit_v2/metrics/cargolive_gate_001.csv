@@ -1,0 +1,4 @@
+seed,control,arm,gain,groups,revised,worst,earlier,lost,commands,clean,intact,transfer,passed
+1,balance,source,22,0,4,0,0,0,0,0,1,0,0
+1,balance,register,24,0,11,2,0,0,0,0,1,0,0
+1,source,register,2,0,7,-1,0,0,0,0,1,0,0

@@ -61,7 +61,11 @@ def total(runs,items):
                 old0=old[i,j]
                 if key=="free":
                     assert v["tape"]==old0["response"]and v["attempt"]==old0["attempt"]
-                    assert v["complete"]==old0["ok"]and v["done"]==old0["done"]and v["prefix"]==0
+                    # Free completion covers this draft. The older visit also requires
+                    # silence before the request. Preserve and verify both measures.
+                    assert v["done"]==old0["done"]and v["prefix"]==0
+                    assert v["complete"]==v["valid"]*old0["strict"]
+                    assert v["complete"]*old0["ready"]==old0["ok"]
                 elif key=="neutral":assert v["want"]==-1
                 else:assert v["want"]==int(key[-1])
                 assert v["attempted"]==v["prefix"]+v["released"]

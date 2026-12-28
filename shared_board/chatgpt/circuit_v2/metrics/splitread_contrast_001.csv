@@ -7,3 +7,11 @@ seed,left,right,measure,before,after,repairs,spoils
 1,balanced,apart,strict,0,19,19,0
 1,balanced,apart,passed,0,20,20,0
 1,balanced,apart,delivery,0,20,20,0
+2,balanced,apart,cast,1,48,47,0
+2,balanced,apart,motive,7,38,31,0
+2,balanced,apart,cause,1,44,43,0
+2,balanced,apart,solved,6,34,28,0
+2,balanced,apart,clear,13,39,27,1
+2,balanced,apart,strict,0,31,31,0
+2,balanced,apart,passed,1,33,32,0
+2,balanced,apart,delivery,0,31,31,0

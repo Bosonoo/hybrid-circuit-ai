@@ -76,7 +76,12 @@ def session(t,ref,reverse,watch):
         tasks=cases(p)
         cue=[v["cue"]for v in tasks]
         correct,foil=positions(tasks,"role"),positions(tasks,"other")
-        assert (correct!=foil).all()and torch.equal(correct[torch.arange(12)^2],foil)
+        assert (correct!=foil).all()and torch.equal(correct[torch.arange(12)^2],correct)
+        assert torch.equal(foil[torch.arange(12)^2],foil)
+        for j,u in enumerate(tasks):
+            twin=tasks[j^2]
+            assert u["role"]==twin["other"] and u["other"]==twin["role"]
+            assert re.findall("[A-Za-z]+",cue[j])[correct[j]]==re.findall("[A-Za-z]+",cue[j^2])[foil[j^2]]
         parent=ref["results"][p]
         assert pin(cue)==parent["cue"]
         group={}

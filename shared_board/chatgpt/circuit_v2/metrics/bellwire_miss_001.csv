@@ -11,3 +11,16 @@ seed,source,target,reason,n
 1,ballotboxrlive,2,answer,4
 1,ballotboxrlive,2,done,60
 1,ballotboxrlive,2,role,14
+1,sparekeylive,0,address,34
+1,sparekeylive,0,closed,14
+1,sparekeylive,0,done,4
+1,sparekeylive,0,later,9
+1,sparekeylive,0,problem,6
+1,sparekeylive,0,role,15
+1,sparekeylive,0,short,14
+1,sparekeylive,1,done,96
+1,sparekeylive,2,address,18
+1,sparekeylive,2,answer,4
+1,sparekeylive,2,closed,4
+1,sparekeylive,2,done,56
+1,sparekeylive,2,role,14

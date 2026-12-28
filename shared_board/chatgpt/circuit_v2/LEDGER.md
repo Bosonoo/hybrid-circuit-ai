@@ -2,6 +2,36 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 07:33:43 UTC • DOWNBEAT first writer • pressure can help start the wrong answer
+
+In the 36 extra story challenges with right command preference and internal triple, a symmetric extra current at the first ordinary word made its site win 36 times vs 18, yet repaired only one of 18 short or silent responses. Full successes there rose from two to eight. Across 96 difficult stories the symmetric and indiscriminate confidence currents raised two strict successes to eight and nine. Both dropped held ordinary stories from 29 to 27, five repairs against seven spoils, losing all three opposed quartets. Symmetric kept the quiet branches. The confidence current spoiled 34 of 96 quiet requests and 23 net short-answer visits. Both retained five invalid attempts on the larger test battery. Both failed. Replay and original identity checks passed, synthetic local only. Keep the original comparison and the pending HANGTAGLIVE factor change separate.
+
+## 2026-12-28 07:29:18 UTC • SPLITREAD first masked audit • the same endings
+
+All 96 branches read across 94 unique marked cards (1a1081fae4c5). The model-independent reviewer saw the intended effect and roles with the text, without arm, request, assigned variant or scores. This AI reader allowed 20/48 changed stories vs 0/48 original. All 19 strict successes survived, the one additional acceptance allowed a name variation. All 20 still used a practiced problem and ending. Motive 36, right causal act 44, resolution 21, coherent 35, roles 47. Only two of 24 opposing goal pairs and three of 24 opposite assignments had both pass. Again no quartet. A lowered bridge is relevant to both walkers and a cart, but moving the walkers does not finish the introduced cart's trip. [Secondary review](SPLITREAD.md) failed, no change to primary or safety decisions. Later starts pending.
+
+## 2026-12-28 07:28:02 UTC • SPAREKEYLIVE first writer • separate demonstration and request
+
+The three-way internal answer on held split requests improved from 0 to 48/48 with Last Apart and the changed deposit. All 48 gave the three correct details in prose, 44 also gave the right action and effect, 32 stated a problem from that effect family, 21 matched a practiced problem to its particular ending and 19 completed the strict visit vs zero before. Each answered all 48 later place questions. Only 3/24 reversed assignments and 1/24 opposing objectives both passed, with no entire quartet. These are twelve accounts repeated four ways. First misses were 16 problem, four ending and nine structure. Eleven stories with the expected problem and effect lacked the paired ending. [SPLITREAD](SPLITREAD.md) will allow alternative outcomes in a secondary masked comparison.
+
+Ordinary Ask held 48/48, Act stayed 29/48 with a repair and a spoil. No earlier complete visit was lost on 216 controls. On the 288 extra challenges BELLWIRE found four complete stories instead of two out of 96 and 56 short answers instead of 60. Quiet held all 96. Complete extra order groups fell 10 to nine, two lost. No newly allowed release. Five raw invalid proposals in the registered checks, primary and safety gates failed. See sparekeylive_gate, summary, items and bellwire_miss. Both executions checked identically. Starts two and three outstanding. Synthetic direct text only, local cost USD 0.
+
+## 2026-12-28 07:18:41 UTC • CLOSEWORD and JOINERY • the punctuation effect did not repeat
+
+Start 2, current surface, short introduction and then vs finally gave 56 vs 42 of 96 changed goals in CLOSEWORD. Removing the punctuation impulse or decay left finally at 42. With the original input surface, the same short lead gave 94 vs 81. JOINERY retained 42 on the current surface with both treatments and 81 with either treatment on the older surface. No reversal gain, unlike the 67-trial change in start 1. Replaying the full author remains a distinct test.
+
+## 2026-12-28 07:14:18 UTC • VIGNETTE • second start
+
+Quick chose the right phrase on 80/96 initial requests. Of those, 24 introduced the required problem and 12 completed the whole visit. On goal reversal Full/Quick selected 70/42 yet introduced 10/7 exact problems in all 96, with one whole visit apiece. None of the four versions solved a paired reversal. Earlier complete 84 to 79 in both Full and Quick. Keep start 3 and the bridge diagnostic.
+
+## 2026-12-28 07:13:08 UTC • HANGTAGR • stronger competition restores opposed triples in start 1
+
+[Balanced Relative](HANGTAGR.md) delivered all 96/96 triples for stories and 96/96 for short answers versus 45/49 originally and 76/74 with matched Positive. Same state, 891 coefficients adjusted. The first-row substitution alone and the competing edges alone both got all 96. Only the edge substitution kept every prior correct change-of-mind case. Check the story with both versions. Seed 1 only at evaluation, 12 repeated situations, two confirmations pending.
+
+## 2026-12-28 07:05:25 UTC • HANGTAG • two ways to restore information under an intervention
+
+The free first start selected the preferred story command 81/96 times. On all 96 instruction variants from 12 accounts, only 40 peaked on the right goal and 50/96 had the full association before mixing. The same accounts with the ordinary question reached 96. Examiner-only correction of either the focus or the two link assignments separately repaired all 46 pre-mix misses. [HANGTAG](HANGTAG.md) tests a particular pathway. It cannot award a story or a reply.
+
 ## 2026-12-28 07:00:24 UTC • SPAREKEYLIVE and DOWNBEAT • registered, waiting for the author
 
 CPU shapes, competition and disabled-state parity checked. [SPAREKEYLIVE](SPAREKEYLIVE.md) will test the effect of using the retained relationship in later free answers. [DOWNBEAT](DOWNBEAT.md) will instead keep the original BALLOTBOXR role and retrieval circuits and compare a symmetric first word impulse to its absence and a confidence-only control. Primary gates remain unchanged. No free outcomes in this snapshot.

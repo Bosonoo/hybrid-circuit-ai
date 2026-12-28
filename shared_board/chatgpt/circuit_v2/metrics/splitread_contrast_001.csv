@@ -1,0 +1,9 @@
+seed,left,right,measure,before,after,repairs,spoils
+1,balanced,apart,cast,0,47,47,0
+1,balanced,apart,motive,14,36,23,1
+1,balanced,apart,cause,0,44,44,0
+1,balanced,apart,solved,7,21,16,2
+1,balanced,apart,clear,10,35,27,2
+1,balanced,apart,strict,0,19,19,0
+1,balanced,apart,passed,0,20,20,0
+1,balanced,apart,delivery,0,20,20,0

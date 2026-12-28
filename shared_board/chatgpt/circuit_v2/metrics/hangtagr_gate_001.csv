@@ -1,0 +1,6 @@
+seed,arm,groups,gain,increment,before,after,repairs,spoils,answer,worst,passed,specific
+1,guide,4,0,-31,45,45,0,0,49,0,0,0
+1,positive,7,31,0,45,76,41,10,74,3,0,0
+1,relative,12,51,20,45,96,51,0,96,0,1,1
+1,start,12,51,20,45,96,51,0,96,0,1,0
+1,edges,12,51,20,45,96,51,0,96,0,1,0

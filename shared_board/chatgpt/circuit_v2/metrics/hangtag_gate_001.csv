@@ -1,0 +1,9 @@
+seed,cut,before,after,repairs,spoils,promising
+1,full,50,50,0,0,0
+1,plain,50,96,46,0,1
+1,focus,50,96,46,0,1
+1,rows,50,96,46,0,1
+1,both,50,96,46,0,1
+1,disconnect,50,50,0,0,0
+1,wrong,50,56,28,22,0
+1,sham,50,50,0,0,0

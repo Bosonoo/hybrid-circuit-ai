@@ -1,0 +1,10 @@
+seed,target,measure,before,after,repairs,spoils
+1,0,whole,8,9,1,0
+1,0,quiet,28,24,0,4
+1,0,bad,0,0,0,0
+1,1,whole,96,62,0,34
+1,1,quiet,96,62,0,34
+1,1,bad,0,34,34,0
+1,2,whole,60,37,0,23
+1,2,quiet,13,24,11,0
+1,2,bad,0,0,0,0

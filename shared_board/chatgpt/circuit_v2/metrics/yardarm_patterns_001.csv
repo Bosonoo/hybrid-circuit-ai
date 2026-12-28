@@ -1,0 +1,13 @@
+seed,panel,arm,ordinary,contrast,full,everything
+1,four,off,11,0,6,0
+1,four,max,5,0,4,0
+1,four,forward,11,0,6,0
+1,four,both,13,0,7,0
+1,four,shuffle,11,0,6,0
+1,four,turned,13,0,6,0
+1,early,off,4,0,1,0
+1,early,max,8,0,4,0
+1,early,forward,8,0,3,0
+1,early,both,8,0,3,0
+1,early,shuffle,4,0,1,0
+1,early,turned,2,0,1,0

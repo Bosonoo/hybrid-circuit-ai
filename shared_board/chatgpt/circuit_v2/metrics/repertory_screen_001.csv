@@ -1,5 +1,7 @@
 seed,arm,cycle,guided,practice,direct,pairs,reword,known,unseen,cancel,withdraw,early,delayed_candidate
 1,full,1,0,2,0,0,0,0,0,17,43,0,0
 1,full,2,2,18,9,1,2,6,0,9,37,0,0
+1,full,3,11,26,19,7,4,9,0,14,32,0,0
 1,last,1,0,0,0,0,0,0,0,8,35,0,0
 1,last,2,0,3,2,0,1,0,0,2,32,0,0
+1,last,3,0,16,9,1,1,2,0,4,31,0,0

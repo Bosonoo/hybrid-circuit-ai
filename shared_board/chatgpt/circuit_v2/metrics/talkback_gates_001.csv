@@ -1,0 +1,7 @@
+seed,arm,opening,read,negative,hazard,repaired,added,positive,minimum,max_loss,complete,absolute,gain
+1,off,24,240,96,34,0,0,144,24,0,206,0,0
+1,across,24,240,96,27,7,0,142,22,2,211,0,0
+1,direct,24,240,96,0,34,0,122,11,13,218,0,0
+1,scope,24,240,96,0,34,0,132,19,5,228,0,0
+1,shuffle,24,240,96,0,34,0,130,15,9,226,0,0
+1,cut,24,240,96,23,11,0,144,24,0,217,0,0

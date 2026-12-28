@@ -1,0 +1,5 @@
+seed,dataset,mode,total,automatic,fields,valid,practiced,verbatim,cross,review,complete,lost,raised,independent_of_exact_pair,pairs,both
+1,earlier,normal,4,3,3,4,4,4,0,3,2,0,0,0,1,1
+1,earlier,forward,4,4,4,4,4,4,0,4,4,0,0,0,2,2
+1,fresh,normal,12,8,8,12,7,6,0,5,2,3,0,0,2,0
+1,fresh,forward,12,8,8,12,7,6,0,5,5,3,0,0,2,2

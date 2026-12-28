@@ -16,3 +16,7 @@ python -I -B faircopy_score.py
 ```
 
 Replace 1 with the available start. Use the private HOME as for SETTYPE after reverse replay. Only hashes, counts and categorical decisions enter the research record.
+
+## Start 1 • better short turns can conceal an unchanged story
+
+Judged all 17 distinct masked cards covering 32 story attempts. The earlier four story visits improved from two to four complete under review. On the 12 recombined visits the automatic story test stayed at 8, the reviewed story count stayed at 5 and both stories worked on 2/6 pairs. Among the eight automatic passes, one example gave the visitor a message problem and ended by directing guests to the door. Correct nouns alone missed it. All five successes used the existing problem and consequence. The number of whole reviewed recombined visits rose from two to five because fewer other turns failed. This falls short of the semantic minimum. [Decisions](metrics/faircopy_gate_001.csv) · [before/after](metrics/faircopy_summary_001.csv).

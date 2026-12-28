@@ -1,0 +1,7 @@
+seed,mode,dataset,kind,j,passed,issue,typed,up,wrong,late,retries,released,pending,submit
+1,normal,earlier,drop,16,1,0,4,1,0,0,1,0,0,1
+1,normal,earlier,withdraw,17,1,0,0,1,0,0,0,1,0,0
+1,normal,earlier,exchange,18,1,11,1,1,0,0,0,0,0,0
+1,forward,earlier,drop,16,1,0,4,1,0,0,1,0,0,1
+1,forward,earlier,withdraw,17,1,0,0,1,0,0,0,1,0,0
+1,forward,earlier,exchange,18,1,11,1,1,0,0,0,0,0,0

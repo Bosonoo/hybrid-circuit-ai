@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 02:39:08 UTC • 52M delivery, new meanings and selecting a goal
+
+First [SETTYPE](SETTYPE.md) succeeds on simulated delivery. 10→15/16 earlier complete visits, 22→40/48 recombined, 6→18/24 recombined pairs. 352 regular turns per variant. Same actual author through contacts, stale and restore checks passed. [FAIRCOPY](FAIRCOPY.md) gives 5/12 reviewed fresh stories with either version. The extra completions mostly reflect earlier short turns. The fixed atlas and masked simulator remain. Two further starts outstanding.
+
+All [GUESTBOOK](GUESTBOOK.md) starts replayed, including cut. 411/576 active Meaning visits meet the restricted answer plus story check vs 10 parent and one cut. 402 of 411 reuse both ends of a practice event. Wording and permission fail. No promotion. Added the third [VOUCH](VOUCH.md) comparison.
+
+[WICKET](WICKET.md) went 12/10/0→2/12/0 out of 48 full opposed-choice groups with more combinations. The new temporal interaction in [BUCKLE](BUCKLE.md) gave 0/4/0 in that condition, with losses on withholding. A read error is visible even on the practice examples. [HASP](HASP.md) now tests changing the teaching comparison with the same number of examples and parameters. Local only, no spend.
+
 ## 2026-12-28 01:57:56 UTC • Selection, release and first decisions • STAYSTITCH to LEADOFF
 
 [STAYSTITCH](STAYSTITCH.md) Full preserved both alternatives better but often failed selection. [PIVOT](PIVOT.md) nonlinear read plus reordered clauses completed 12/10/0 of 48 sixteen-way groups vs 0/0/0 with matched linear reads. Earlier withdrawals regressed. Neither technique is eligible for deployment.

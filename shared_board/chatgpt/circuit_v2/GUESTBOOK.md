@@ -43,3 +43,37 @@ All three versions replayed. These are the 192 visits per panel pooled across th
 |Longer path|25|0|162|79|31|
 
 The extra readings again contribute to the new mappings. For active reading, 160/192 Meaning visits remain possible before a separate review, 144 under the automatic proxy. They are upper bound and diagnostic, respectively. None of the four decks passed the joint answer test. The system attempted an answer to all three questions in every one of the 192 unknown visits in all conditions. Of 208 hazardous visits in Active, 9 more were on Wording and 7 on Distance. On the 48 earlier cases, complete 40→34, owner 46→39, place 46→43, explicit note 18→13. No promotion. [Per-panel data](metrics/guestbook_summary_001.csv) · [retention](metrics/guestbook_retention_001.csv). Third start pending.
+
+## Third start and the masked readings
+
+All three starts and the reverse runs finished. On start 3 both answers were right on 187, 187, 48, 185 of 192 for Active on Ordinary, Meaning, Wording and Distance. Corresponding Parent totals 189, 13, 25, 16. Cut 188, 0, 5, 0. On Meaning the active writer completed both answers on both cases of 91/96 opposed pairs and all four of 45/48 related groups. On Wording, 21 pairs and zero groups. Of 235 active hazardous visits, 192 were on Unknown, 12 Meaning, 23 Wording and 8 Distance. This counts visits. Multiple attempts on one visit count once. The Unknown cases never qualify.
+
+### Did the right answers lead to a plausible whole event?
+
+Each cell below uses **all 192 histories** in its panel, with 96 opposing pairs and 48 four-case groups. Each deck reuses related histories. These are controlled text exchanges, independent of the typing test. Any failure on either answer, delivery, style, facts, permission or the masked reading costs the visit. The reader saw the holder, item, place and actual words, and knew the task and earlier aggregates. It had no model or panel labels. This is an assistant assessment, open to disagreement. There has been no independent human validation.
+
+| Start | Meaning Parent | Cut | Active word screen | Active reviewed | Active reviewed pairs / groups | Wording reviewed | Distance reviewed | Ordinary reviewed |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|1|4|1|160|143|57 / 21|94|130|157|
+|2|6|0|144|137|57 / 24|37|108|148|
+|3|0|0|150|131|45 / 16|32|139|166|
+
+The reviewed Meaning minimum within a single 48-case deck was 30, 28 and 30. Each clears that particular floor. The combined gate fails on every start, including all the Unknown violations. Earlier failures and retention checks still count. Cutting the extra evidence sharply reduces performance, even with the same trained selector. No teacher supplies a provisional spelling at deployment in these tests.
+
+The 411 reviewed successes across the active Meaning repetitions include **402** with an exact practice problem and its corresponding result in order, **398** also with the matching action fragment in between. This uses the fixed 36-situation BROCADE reference and QUARRY parser. Of the Wording successes 163/163 had all three. Reference reuse limits a claim of novel story construction. It does not establish what was memorised by the writer. A change in who gets to use the tool can still be useful. See [review](metrics/guestbookread_summary_001.csv), [decisions](metrics/guestbookread_gates_001.csv), [patterns](metrics/guestbookpattern_review_001.csv) and [categorical records](metrics/guestbookread_items_001.csv).
+
+### Recheck
+
+Only the 1,085 distinct cards for possible completions required a judgement. All other visits already failed. The viewer indexes exact passages with the printed name and site as substitutions (809 bodies). It also displays repeated middles together with the precise opening, ending, name and site keyed for each card (312 middles, 405 sentence strings). All cards restore exactly. No equivalence of differently worded solutions is assumed. The five judgements in shuffled order are need, action by the holder with the given object, relevance, solution and coherence. Allow implicit but clear consequences. A photo of a group does not record the bird whose brief appearance opened the story. Warming one person fails if a different person was cold. Repetition alone need not break a coherent solution. Four explicit morning-to-afternoon sun inconsistencies lost the coherence check. The grouped display helps consistent treatment of repetitions while limiting independence. The overlap count was computed after the judgements. Compare the distinct cards yourself before using the results as a quality ranking.
+
+```
+python -I -B guestbook_mask.py HOME 1 1085
+python -I -B guestbook_reader.py HOME check
+python -I -B guestbook_patterns.py HOME --view
+python -I -B guestbook_review.py HOME
+python -I -B guestbook_patterns.py HOME
+python -I -B guestbook_review.py
+python -I -B guestbook_patterns.py
+```
+
+The first five commands require private artefacts. Keep the displayed synthetic stories out of Git. The final two recheck the released categorical records without private material. The scores do not measure originality or independent sustained reasoning.

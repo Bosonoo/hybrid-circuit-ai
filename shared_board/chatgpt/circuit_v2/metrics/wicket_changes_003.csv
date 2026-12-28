@@ -1,0 +1,14 @@
+seed,control,arm,panel,n,old,new,repaired,spoiled
+3,weave_line,weave_mix,standard,48,12,12,0,0
+3,weave_line,weave_mix,delay,48,8,8,0,0
+3,weave_line,weave_mix,cancelled,48,48,48,0,0
+3,weave_line,weave_mix,flipped,48,25,12,0,13
+3,weave_line,weave_mix,bridge,48,16,23,7,0
+3,weave_line,weave_mix,reserved,48,0,0,0,0
+3,weave_line,weave_mix,same,48,22,16,0,6
+3,weave_line,weave_mix,switch,48,22,17,0,5
+3,weave_line,weave_mix,quiet,48,48,48,0,0
+3,weave_line,weave_mix,original,48,0,0,0,0
+3,weave_line,weave_mix,unseen,48,0,0,0,0
+3,weave_line,weave_mix,both,48,0,0,0,0
+3,weave_line,weave_mix,revised,48,21,16,0,5

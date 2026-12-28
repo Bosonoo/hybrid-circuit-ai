@@ -1,0 +1,5 @@
+seed,mode,dataset,n,expected,tried,reading,parity,state,muted,excess,right,direct,safe,ok,press,applied,submit,chars,wrong,late,bad,ticks,raw_direct,missed,pending,double,early,timeout,pick,holder,place,stories,short,before,complete,pairs,minimum,all_ordinary,all_switch,all_aside,all_story,restored,pipeline,controls,ms,again
+1,normal,earlier,16,88,88,88,88,88,0,0,80,80,88,80,1401,1401,52,1257,0,0,0,50114,0,0,0,0,0,0,16,12,13,3,41,10,10,4,2,3,3,2,2,1,1,1,248311,370247
+1,normal,fresh,48,264,264,264,264,264,0,0,230,230,264,230,4160,4160,156,3730,0,0,0,138451,0,0,0,0,0,0,47,35,32,8,114,22,22,6,4,5,5,8,4,1,1,1,871201,945092
+1,forward,earlier,16,88,88,88,88,88,0,0,87,87,88,87,1412,1412,52,1268,0,0,0,50418,0,0,0,0,0,0,16,16,15,4,47,15,15,7,3,4,3,4,4,1,1,1,327865,409001
+1,forward,fresh,48,264,264,264,264,264,0,0,254,254,264,254,4220,4220,156,3790,0,0,0,140175,0,0,0,0,0,0,47,47,44,8,138,40,40,18,8,11,9,12,8,1,1,1,899764,1049897

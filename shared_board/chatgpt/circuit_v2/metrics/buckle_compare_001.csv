@@ -1,0 +1,7 @@
+seed,arm,vs_sum,vs_now,vs_mix,relative,absolute
+1,deal_bind,0,0,-12,0,0
+1,weave_bind,0,0,-2,0,0
+2,deal_bind,7,7,-3,0,0
+2,weave_bind,4,4,-8,0,0
+3,deal_bind,0,0,0,0,0
+3,weave_bind,0,0,0,0,0

@@ -17,3 +17,11 @@ python -I -B settype_counts.py
 ```
 
 HOME is the private local data root. A single start is also accepted by the first three commands.
+
+## Start 1 • delivery passed, story quality still short
+
+The unchanged and forward arms each read all 352 regular turns correctly, preserved the separate author's complete sequence and end state, including its mistakes, and passed the controls and both restorations. Earlier 10→15 of 16 and fresh 22→40 of 48. Of 24 recombined opposed pairs, both visits completed for 6→18. Minimum panel 4→8 of 12. The 24 additional short answers (114→138) explain the net change of 24 in correct fresh turns. There were 4,160→4,220 fresh press edges and exactly the same counts applied per condition. Zero wrong fields, missed echoes, stuck presses or timeouts in the regular visits. Counts refer to the original pass. A separate process reproduced them.
+
+This is one delivery pass on a fixed rendered keyboard and a calibrated script. [FAIRCOPY](FAIRCOPY.md) finds just five semantically adequate recombined stories in both conditions. [Visit changes](metrics/settype_changes_001.csv) · [pass criteria](metrics/settype_gate_001.csv) · [timings and proposal counts](metrics/settype_summary_001.csv).
+
+After reviewing completed starts, use `python -I -B settype_reader.py HOME 1` to build a local-only paired viewer. List subsequent start numbers after 1 once the reviews exist. Run `python -I -B test_settype_reader.py HOME FILENAME` with the generated file's leaf name and Node available. No raw replies leave local storage. The first viewer replayed 64 before/after comparisons, including 32 submitted story turns, through the script checks.

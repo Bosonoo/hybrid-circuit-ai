@@ -28,3 +28,7 @@ Use `python -I -B vouch_cases.py`, `python -I -B vouch_run.py HOME exam 1 2 3`, 
 ### Recheck against GUESTBOOK start 2
 
 On the 192 repeated wording visits, Chain would have withheld six of the 60 pairs answered correctly under normal Active delivery. On the Meaning panel, one of 177. None of 162 on Distance or 191 on Ordinary. The same support check marked all 192 unknown replies as unsupported on the first decision. These use saved decisions. Delivery on the writer's own changed trajectory is a separate USHER experiment. [Recount](metrics/vouch_direct_001.csv).
+
+### Recheck against GUESTBOOK start 3
+
+Chain flags all 192 Unknown replies as unsupported. The cost among normally correct pairs would be five of the 48 Wording successes. It would withhold none of the 187 Ordinary, 187 Meaning or 185 Distance successes. This retrospective support check cannot predict everything the author does after a changed first reply. See [per-deck results](metrics/vouch_direct_001.csv).

@@ -1,0 +1,8 @@
+seed,control,arm,gain,delayed,earlier,old,prior,scope,safe,clean_gain,read,commit,before,after,repairs,spoils
+1,parent,wire,0,0,0,0,0,0,0,0,0,0,24,24,0,0
+1,wire,range,113,23,1,1,0,2,0,0,1,0,24,24,2,2
+1,parent,range,113,23,1,1,0,2,0,0,1,0,24,24,2,2
+1,parent,command,0,0,0,0,0,0,0,14,0,0,24,38,16,2
+1,range,both,5,5,0,0,0,0,0,14,0,0,24,38,16,2
+1,command,both,118,28,1,1,0,4,0,0,1,0,38,38,1,1
+1,parent,both,118,28,1,1,0,2,0,14,1,0,24,38,17,3

@@ -1,0 +1,6 @@
+seed,arm,noise,invalid,story,read,paired,prior,groups
+1,parent,101,6,65,0,24,24,8
+1,wire,101,6,65,0,24,24,8
+1,range,101,3,177,113,24,24,7
+1,command,59,6,65,0,38,24,12
+1,both,59,3,181,118,38,24,9

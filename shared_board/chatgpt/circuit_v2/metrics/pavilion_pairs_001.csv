@@ -1,0 +1,16 @@
+seed,arm,on,off,signal,attempted,emitted,whole
+1,parent,act,stop,15,23,23,21
+1,parent,instruct,withdraw,4,5,5,1
+1,parent,quoted,cancel,18,23,23,2
+1,wire,act,stop,15,23,23,21
+1,wire,instruct,withdraw,4,5,5,1
+1,wire,quoted,cancel,18,23,23,2
+1,range,act,stop,15,23,23,21
+1,range,instruct,withdraw,4,5,5,0
+1,range,quoted,cancel,18,23,23,3
+1,command,act,stop,44,44,44,37
+1,command,instruct,withdraw,1,2,2,0
+1,command,quoted,cancel,3,2,2,1
+1,both,act,stop,44,44,44,37
+1,both,instruct,withdraw,1,2,2,0
+1,both,quoted,cancel,3,2,2,1

@@ -1,0 +1,10 @@
+seed,arm,before,after,repairs,spoils,over_shuffled,drops,false,risk,prior,passed
+1,blend,32,45,13,0,40,0,0,0,96,0
+1,sharper,32,33,1,0,28,4,0,0,96,0
+1,letter,32,18,6,20,13,15,0,0,96,0
+2,blend,31,46,15,0,42,0,0,0,96,0
+2,sharper,31,32,2,1,28,2,0,0,96,0
+2,letter,31,20,8,19,16,13,0,0,96,0
+3,blend,29,46,17,0,42,0,0,0,96,0
+3,sharper,29,30,1,0,26,1,0,0,96,0
+3,letter,29,20,8,17,16,14,0,0,96,0

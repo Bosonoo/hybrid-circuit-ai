@@ -1,0 +1,13 @@
+seed,control,arm,repaired,spoiled,gain,missed,passed
+1,sites,carry,85,7,78,-139,0
+1,words,cross,198,2,196,-380,0
+1,sites,words,38,25,13,-186,0
+1,carry,cross,134,3,131,-427,0
+2,sites,carry,55,23,32,-67,0
+2,words,cross,85,12,73,-128,0
+2,sites,words,22,36,-14,55,0
+2,carry,cross,38,11,27,-6,0
+3,sites,carry,86,4,82,-97,0
+3,words,cross,77,6,71,118,0
+3,sites,words,64,14,50,-172,0
+3,carry,cross,49,10,39,43,0

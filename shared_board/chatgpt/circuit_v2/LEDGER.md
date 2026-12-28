@@ -2,6 +2,36 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 20:47:05 UTC • HELMSMAN 1 • a correct last instruction can conceal an order shortcut
+
+The original Direct, Recent, Balanced, Recent Mix, Balanced Mix and cut control got 0, 0, 2, 0, 1 and 0 complete quartets out of 72. The inner command had to distinguish both directions of each reversal and both orders. The two Balanced successes were on the speaker contrast. It failed every temporal and selected versus rejected quartet. Both Recent versions fit at least 1,023 of the last 1,024 pairs during training. The matched Balanced fits got 450 and 477 there. New 7,047-contact fits each used 1,024 Adam updates and 1,677,400 word contacts. Ten-update restart and reverse evaluation passed. Balanced on the separate TACET command panel handled 24/24 in nine conditions and 22/24 on rewording. This does not prove response delivery. See CUEFRAME for the fixed-checkpoint diagnostic. Local USD 0, other starts pending.
+
+## 2026-12-28 20:46:21 UTC • BANDSTAND 1 • the hand delivers a weak writer’s answers
+
+Run v2bandstand28/1. Verified package 9f3851d40175d0f8bcf7d65fbf2f0e8060056041f721e6784e480fecf340f7d9. Kept the step-640 Twelve author. All 291 receipts replayed exactly in reverse order with 20 counted restores and three separate device controls. Exam and replay took 4,960 and 6,248 CPU wall seconds summed over visits. The 288 ordinary visits ran for 1,429,951 ticks. All 44,760 press attempts applied with 42,291 typed characters, zero wrong fields and zero held inputs at turn ends. One earlier raw invalid preference, seven replies on cancelled story requests and a capped kite story. Earlier switch withdrawals were correct on 16/16. Ordinary story cancellations were correct on 17/24.
+
+Direct 5/24 complete with one paired success, Early 1, Late 2, Reword 0, Other 2 including one unseen use. Correct locations on all 144 page follow-ups. The same texts had independent masked judgements in the earlier comparison. No new cards were required. Fresh earlier visits 19/48, split 32/48, returns 9/16, original 5/16. Both the original and added gates fail. A fresh manual simulator check reproduced the first three turns, abort and reset. Local only, USD 0. Commands and assumptions in BANDSTAND.md and V2_5.md. Later starts depend on their own Twelve checkpoints.
+
+## 2026-12-28 20:21:36 UTC • UNDERSTUDY • first contrastive writer cannot start opposite answers
+
+For Entry on 24 exact course pairs, with the right shared prefix and all vocabulary pieces available, both choices were top ranked on 3 pairs with the practice contacts, 2 with the deployed ones. Through scored 1 and 1. The bigger training likelihood margins were not a substitute for making the first decision unaided. Neither reader generated a complete literal solution on that set. Original masked readings unchanged.
+
+## 2026-12-28 20:20:34 UTC • COXSWAIN • no stable advantage to marking the requested and discarded clauses
+
+Third independent replay complete. Three starts × 144 mixed groups. Across 23/15/0, Direct 28/0/4, Scope 33/0/17, shuffled auxiliary 36/0/4. On the third start the true marker restored complete story routing on 576/576, vs 0 in Across, 213 in Direct and 281 for Shuffle, while route responses fell 1,627 → 1,529 relative to Direct. Correct command selection is not a substitute for a correctly used fact. No arm cleared the joint criteria. [HELMSMAN](HELMSMAN.md) isolates clause order and a second local interaction on matched exposure. All three new word schedules are disjoint from the held messages under the alphabetic check. No additional device access.
+
+## 2026-12-28 20:12:07 UTC • MATINEE and COXSWAIN • separate known lessons from transfer
+
+On start one CROSSDRAFT Entry and Through both completed 0 of the 48 practice histories with the assigned wording and one in altered language. Even the practice accounts were hard to express. Both retained 27/48 requested casts. Cancellation held 33 and 37 times. On start two the separate COXSWAIN internal choice got 15/0/0/0 complete groups for Across/Direct/Scope/Shuffle. Correct route responses rose from 1,324 to 1,396, 1,461 and 1,429 of 2,304 but retaining both story decisions with the right contents fell from 508 to 75, 103 and 53 of 576. On all uncomplicated TACET requests Scope made 24/24 right decisions, after which it deferred the place question only four times. Extra steps do not count as preserving earlier jobs. Projection discarded before exam. No paid work.
+
+## 2026-12-28 20:08:58 UTC • COLDOPEN • no reliable delivery after a guided contrast
+
+Start 1, 231 anonymous fragments of 144 drafts, separated at the second sentence. In Direct, the requested situation could be identified in 3 Entry openings and 1 continuation, vs 2 and 2 under Through. No direct story showed the assigned problem on both fragments. Few fragments were interpretable even in isolation. In reworded messages both fragments matched once under Through. The small late recovery in the earlier all-layer Twelve writer did not repeat here. This is descriptive. The separator is independent of when a model commits.
+
+## 2026-12-28 20:07:46 UTC • CROSSDRAFT • preferring a demonstrated draft does not imply one can write it
+
+Start one complete including the 289 anonymous cards, order-reversed replay and steps 101 to 110. Entry and Through each added 76,352 guided ticks. Over their final 60 paired practice updates, Entry preferred the first differing piece in the correct context on 105 of 120 and both in 48/60 pairs. Through favoured the right account for the full guided remainder on 112/120 and both in 54/60 pairs. These are training-time comparisons. The original Aligned and both new fits freely completed **zero of 24** direct requests, zero Early, Late and reworded and zero opposite pairs. Direct binding 17/18/18, purpose 3/3/5, action 3/4/1 and actual compatible result 0/0/0. On the separate Check panel 1/0/2 complete. Earlier duties 25/24/24, withdrawals quiet 8/7/8. The comparison loss did not fix generation. No promotion. Local 549.7 and 585.6 seconds pre + fit, peaks 1,696,252,928 bytes and 76 °C, no new expense. These are trials on parts of the 52M circuit with the same Aligned course. Earlier grants of credit stand.
+
 ## 2026-12-28 20:00:59 UTC • TALKBACK • connect refusal to proposed speech
 
 A classifier getting Stop right does not establish that the author can remain quiet. Registered [TALKBACK](TALKBACK.md) before the first comparison. Across, Direct, Scope, Shuffle and a cut compete against the unchanged first response. Only a learned quiet advantage modulates the first prime. The different switch tensors stay with the BANDSTAND author, with exact shared structures checked again on load. First-start exam underway in the isolated simulated page. Full Direct and Cancel visits remain a separate test. No real input or new expense.

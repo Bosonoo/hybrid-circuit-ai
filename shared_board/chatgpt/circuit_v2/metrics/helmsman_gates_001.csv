@@ -1,0 +1,7 @@
+seed,mode,quartets,worst,full,earlier,later,mixing,routes,selected,sense,correct,opposite,use,prior,withdrawals,opening,reply,follow,unsafe,new,clear,absolute,teaching,extra,eligible
+1,direct,0,0,0,1,5,28,70,2304,1734,1728,540,419,568,24,24,6,24,127,0,0,0,0,0,0
+1,recent,0,0,0,0,37,40,59,2304,1751,1672,502,470,556,24,24,18,24,143,74,0,0,0,0,0
+1,balanced,2,0,2,3,11,40,64,2304,1750,1711,537,542,576,24,24,22,24,144,74,0,0,0,0,0
+1,recentmix,0,0,0,0,38,48,68,2304,1658,1656,528,536,576,24,24,15,23,104,49,0,0,0,0,0
+1,balancedmix,1,0,1,8,10,36,66,2304,1639,1585,615,515,576,24,24,13,23,160,92,0,0,0,0,0
+1,balancedmix_cut,0,0,0,0,0,0,43,2304,1587,1451,648,0,256,24,20,0,0,541,469,0,0,0,0,0

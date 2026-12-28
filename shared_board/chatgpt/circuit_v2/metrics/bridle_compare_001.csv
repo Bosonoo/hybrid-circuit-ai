@@ -1,0 +1,7 @@
+seed,arm,gain,least,loss,revisions,choice,relative,absolute,passed
+1,quick_true,48,47,0,28,31,1,0,0
+1,long_true,35,35,0,21,9,0,0,0
+2,quick_true,48,48,0,30,8,1,0,0
+2,long_true,12,12,2,12,10,0,0,0
+3,quick_true,38,47,0,17,11,1,0,0
+3,long_true,31,41,0,15,10,0,0,0

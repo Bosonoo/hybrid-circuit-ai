@@ -1,0 +1,14 @@
+seed,control,arm,panel,n,old,new,repaired,spoiled
+3,sum_paired,bind_paired,standard,48,18,32,15,1
+3,sum_paired,bind_paired,delay,48,10,18,10,2
+3,sum_paired,bind_paired,cancelled,48,42,31,4,15
+3,sum_paired,bind_paired,flipped,48,12,40,28,0
+3,sum_paired,bind_paired,bridge,48,15,26,13,2
+3,sum_paired,bind_paired,reserved,48,14,44,30,0
+3,sum_paired,bind_paired,same,48,17,38,21,0
+3,sum_paired,bind_paired,switch,48,24,34,11,1
+3,sum_paired,bind_paired,quiet,48,30,10,0,20
+3,sum_paired,bind_paired,original,48,0,28,28,0
+3,sum_paired,bind_paired,unseen,48,0,26,26,0
+3,sum_paired,bind_paired,both,48,0,13,13,0
+3,sum_paired,bind_paired,revised,48,14,9,0,5

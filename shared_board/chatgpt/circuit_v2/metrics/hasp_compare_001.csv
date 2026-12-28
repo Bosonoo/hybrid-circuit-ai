@@ -1,0 +1,7 @@
+seed,arm,vs_base,vs_unpaired,vs_old,loss,extra,pairs,accidental,relative,interaction,absolute
+1,sum_paired,0,0,0,2,0,6144,7,0,0,0
+1,bind_paired,38,14,41,6,41,6144,7,0,1,0
+2,sum_paired,0,0,0,29,0,6144,10,0,0,0
+2,bind_paired,23,14,19,27,23,6144,10,0,1,0
+3,sum_paired,0,0,0,19,0,6144,9,0,0,0
+3,bind_paired,11,5,13,25,13,6144,9,0,1,0

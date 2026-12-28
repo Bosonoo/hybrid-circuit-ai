@@ -2,6 +2,22 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 03:09:29 UTC • FULLSPAN • extend the earlier lessons without increasing capacity
+
+[Plan](FULLSPAN.md). Keep the two memories, original lessons and learned Quick correction unchanged at use. Test teaching the circuit where to keep early subjects and which ones to use separately, then together. Include all 4096 former examples in this additional supervision, with matching exposure in all arms. Frozen evidence from BASCULE motivated the change. No rent.
+
+## 2026-12-28 03:07:47 UTC • BRIDLE • one additional current protected a later withdrawal
+
+All 12 fits replayed. [Quick](BRIDLE.md) reduced the added read after withdrawal and recovered all 48 quiet groups on each start without losing the 41/23/13 opposed groups. Revised 0/0/9→30/44/33. Relative success only, earlier withdrawals 18/0/24 of 24. No writer or device claim. The [BASCULE](BASCULE.md) diagnostic freezes these reads to compare an address change with the limit of what remains available. [USHER](USHER.md) start 2 withheld 189/192 unassigned answers but lost ten earlier chat answers.
+
+## 2026-12-28 02:55:00 UTC • HASP • a teaching gain with a cancellation cost
+
+The opposed paired loss gives 41/23/13 vs 3/0/2 out of 48 complete groups. [HASP](HASP.md) fails retention. The next [BRIDLE](BRIDLE.md) step tests a single additional learned current on the frozen paired reader, with matched shuffled labels. No change to the writer or permissions.
+
+## 2026-12-28 02:49:50 UTC • LEADOFF • changing the opening also changed what the grader could see
+
+[First start and corrected measurement](LEADOFF.md). The original strict result is retained. The any-sentence place check changes 3 earlier visits to 30/48, still below 37. Correct changed purposes fall from 13 to 3/48 independently of location. No claim that bringing the decision forward improves the writer. Seeds 2 and 3 remain in the comparison.
+
 ## 2026-12-28 02:39:08 UTC • 52M delivery, new meanings and selecting a goal
 
 First [SETTYPE](SETTYPE.md) succeeds on simulated delivery. 10→15/16 earlier complete visits, 22→40/48 recombined, 6→18/24 recombined pairs. 352 regular turns per variant. Same actual author through contacts, stale and restore checks passed. [FAIRCOPY](FAIRCOPY.md) gives 5/12 reviewed fresh stories with either version. The extra completions mostly reflect earlier short turns. The fixed atlas and masked simulator remain. Two further starts outstanding.

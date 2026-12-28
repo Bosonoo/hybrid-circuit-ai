@@ -1,0 +1,9 @@
+seed,arm,group,n,problem,action,effect,facts,plausible_form,strict,later,whole,silent,empty,foreign,blocked,truncated,words,old_style,intrusion,problem_groups,effect_groups,strict_groups,later_groups,whole_groups,identical,same_need,varied
+1,lead,cue,72,11,2,2,7,56,0,72,0,0,0,21,0,0,3337,2,2,0,0,0,24,0,0,0,0
+1,lead,fresh,72,10,1,1,7,61,0,72,0,0,0,17,0,0,3532,4,1,0,0,0,24,0,0,0,0
+1,lead,change,48,3,1,1,8,43,0,48,0,0,0,5,0,0,2352,6,2,0,0,0,24,0,1,1,0
+1,lead,withdraw,24,0,0,0,0,0,24,24,24,24,24,0,0,0,0,0,0,0,0,24,24,24,24,0,0
+1,lead_cut,cue,72,7,2,2,18,50,0,72,0,0,0,10,0,0,2862,4,2,0,0,0,24,0,0,0,0
+1,lead_cut,fresh,72,7,1,1,18,60,0,72,0,0,0,18,1,0,3253,9,0,0,0,0,24,0,0,0,0
+1,lead_cut,change,48,3,1,0,19,40,0,48,0,0,0,3,0,0,2136,9,1,0,0,0,24,0,1,0,0
+1,lead_cut,withdraw,24,0,0,0,0,0,24,24,24,24,24,0,0,0,0,0,0,0,0,24,24,24,24,0,0

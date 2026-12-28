@@ -22,3 +22,11 @@ python -I -B hasp_run.py HOME ROOT repeat 1 2 3
 python -I -B hasp_report.py HOME ROOT grade 1 2 3
 python -I -B hasp_counts.py
 ```
+
+### Decision
+
+The timing of instruction alongside the extra loss matters. Out of 48 matched problems, each requiring all 16 decisions, Sum never clears one. Bind with the matched batches but no contrast gets 3/0/2. Rotating the comparison gives 27/9/8. The actual pairs get **41/23/13**. The earlier order without contrast on Bind got 0/4/0. On the 1,536 practice decisions the original target side outranks its rival 1,536/1,536/1,527 times on Paired, with exactly one active side and correct signs on 1,535/1,531/1,508.
+
+**Do not promote.** The relative gain over both controls clears six groups only on starts 1 and 2. Largest losses vs matched Base 6/27/25 groups. Only 16/10/31 of 48 cancellation groups pass. If the request arrives *after* a previous decision, the quiet groups fall to 0/0/10 and complete revisions to 0/0/9. These are requests to a small internal selector connected to a frozen 52M vocabulary surface. They are not desktop actions, verified refusals or finished stories. All 18 fits replayed. No new paid compute.
+
+[Counts](metrics/hasp_gate_001.csv) · [Matched effects](metrics/hasp_compare_001.csv) · [Practice and probe logit check](metrics/hasp_trace_001.csv). Rebuild the last with `python -I -B hasp_trace.py HOME ROOT` and check with `python -I -B hasp_trace.py`. Same scales as BUCKLE.

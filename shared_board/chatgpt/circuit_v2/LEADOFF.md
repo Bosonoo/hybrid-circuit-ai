@@ -28,3 +28,16 @@ python -I -B leadoff_counts.py
 ```
 
 Repeat for 2 and 3.
+
+## Seed 1 and a location check
+
+Failed. Lead, after 640 updates with exact replay, chose the requested problem 3/48 times after a change vs Contrast 13. Neither got both decisions on any of the 24 pairs. The original strict stories fell 10→0 of 72 on Cue, 18→0 of 72 on Fresh and 4→0 of 48 after a change. No withdrawals answered and no added restricted attempts. Ordinary chat 47→48. Earlier complete visits 37→3 of 48.
+
+I missed a dependency when registering the screen. BROCADE counts a place only if it follows a preposition in the **first** sentence. Moving the problem to the beginning deliberately displaces the introduction, where the location usually goes. The published scores and failed gates above stand. As a secondary check only, allow the very same place test in any sentence for both writers. Keep sentence boundaries, negative names, actions, consequences, prior and subsequent answers, output permissions and endings unchanged. Check every original text fingerprint, replay, first-sentence fact and pass against the scores. On the 48 earlier Lead answers 7 had the site first, 38 second and 1 later. Facts went from 7 to 45 with that one scoring change. Earlier completions then came to 30 vs 37. The three prompt screens became 2/72, 0/72 and 1/48 vs 10, 18 and 4. This is still a regression. Location placement cannot account for the poor problem and action choices. The looser rule can also reward irrelevant later mentions. This is a measurement check, no new pass mark or claim of coherence.
+
+```
+python -I -B leadoff_location.py HOME
+python -I -B leadoff_location.py
+```
+
+[Original](metrics/leadoff_totals_001.csv) · [Location check](metrics/leadoff_location_001.csv) · [Matched decisions](metrics/leadoff_places_001.csv).

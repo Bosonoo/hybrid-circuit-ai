@@ -1,0 +1,13 @@
+seed,panel,n,normal,witness,bound,cut,ungated
+1,original,48,46,48,48,0,46
+1,unseen,48,43,48,48,0,43
+1,both,48,41,48,48,0,41
+1,revised,48,30,48,48,0,0
+2,original,48,34,45,45,0,34
+2,unseen,48,33,44,44,0,33
+2,both,48,23,44,44,0,23
+2,revised,48,44,44,44,35,0
+3,original,48,28,46,48,0,28
+3,unseen,48,26,46,48,0,26
+3,both,48,13,46,48,0,13
+3,revised,48,33,41,42,26,9

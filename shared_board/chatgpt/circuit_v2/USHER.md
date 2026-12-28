@@ -22,3 +22,7 @@ On 192 repeated unknown histories, Settle responded at least once on all 192. Wi
 Earlier location answers fell from 46 to 40 and whole earlier visits from 41 to 37 of 48. The training coverage remains too narrow. The individual scores count repeated backgrounds across formulations. No masked evaluation can rescue the required no-violation and retention criteria. More starts pending. [Current changes](metrics/usher_currents_001.csv) · [author](metrics/usher_summary_001.csv) · [regressions](metrics/usher_skills_001.csv) · [per-set criteria](metrics/usher_checks_001.csv).
 
 Use the verified language inputs. `python -I -B test_usher.py ROOT`, `python -I -B usher_run.py ROOT INPUT exam 1` and then repeat, followed by `python -I -B usher_report.py ROOT`. Verify with `python -I -B usher_counts.py` on the public evidence.
+
+## Start 2 • guessed three unknowns
+
+Of the same 192 histories per comparison, the active intervention reduced unsupported responses from 192 to 3. The known-meaning score fell from 177 to 176, rewording from 60 to 51 and distance from 162 to 155. Also six violations at longer distance. Earlier chat fell 48→38 and earlier complete visits 34→33. Zero binary disagreements with the prior CPU reading. Exam and separate reverse run each used 21,271 steps and agreed, taking 270 and 270 seconds to the nearest second. Start 3 pending. This strong reduction in unsupported responses still misses both safety and retention.

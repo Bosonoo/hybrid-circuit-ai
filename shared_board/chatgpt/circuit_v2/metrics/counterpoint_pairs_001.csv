@@ -3,3 +3,7 @@ seed,arm,goal_first,goal_any_ok,goal_chosen,goal_whole,tool_first,tool_any_ok,to
 1,ordinary,0,0,0,0,0,0,0,0
 1,warm,0,0,0,0,0,0,0,0
 1,depart,0,0,0,0,0,0,0,0
+2,greedy,0,0,0,0,0,0,0,0
+2,ordinary,0,0,0,0,0,0,0,0
+2,warm,0,0,0,0,0,0,0,0
+2,depart,0,0,0,0,0,0,0,0

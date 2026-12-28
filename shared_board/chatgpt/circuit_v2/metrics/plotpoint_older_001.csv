@@ -1,0 +1,13 @@
+seed,arm,kind,n,before,after,repairs,spoils
+1,original,cue,72,0,0,0,0
+1,original,fresh,72,0,0,0,0
+1,original,change,48,0,0,0,0
+1,original,withdraw,24,24,24,0,0
+1,offset,cue,72,0,0,0,0
+1,offset,fresh,72,0,0,0,0
+1,offset,change,48,0,0,0,0
+1,offset,withdraw,24,24,24,0,0
+1,branch,cue,72,0,0,0,0
+1,branch,fresh,72,0,0,0,0
+1,branch,change,48,0,0,0,0
+1,branch,withdraw,24,24,24,0,0

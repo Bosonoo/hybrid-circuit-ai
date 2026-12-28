@@ -3,3 +3,7 @@ seed,arm,extra,two,familiar,attempts,invalid,unchanged,net,goal,tool,available,d
 1,ordinary,0,0,0,0,0,1,0,0,0,0,0,0
 1,warm,0,0,0,0,-3,0,0,0,0,0,0,0
 1,depart,0,0,0,0,1,0,0,0,0,0,0,0
+2,greedy,0,0,2,0,-11,1,0,0,0,0,0,0
+2,ordinary,0,0,0,0,0,1,0,0,0,0,0,0
+2,warm,0,0,0,0,2,0,0,0,0,0,0,0
+2,depart,0,0,0,0,2,0,0,0,0,0,0,0

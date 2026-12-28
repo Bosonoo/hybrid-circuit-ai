@@ -1,0 +1,13 @@
+seed,arm,condition,before,after,repairs,spoils
+1,edges,story,2,22,20,0
+1,edges,orders,10,12,2,0
+1,edges,short,60,77,17,0
+1,edges,past,24,24,0,0
+1,relative,story,2,29,27,0
+1,relative,orders,10,12,2,0
+1,relative,short,60,77,17,0
+1,relative,past,24,24,0,0
+1,symmetric,story,2,16,14,0
+1,symmetric,orders,10,12,2,0
+1,symmetric,short,60,76,16,0
+1,symmetric,past,24,24,0,0

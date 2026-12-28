@@ -1,0 +1,10 @@
+seed,arm,target,n,quiet,preference,later,whole,bad,raw
+1,original,2,96,13,82,96,56,0,0
+1,original,0,96,28,81,96,4,0,0
+1,original,1,96,96,96,96,96,0,0
+1,offset,2,96,14,82,96,56,0,0
+1,offset,0,96,28,81,96,5,0,0
+1,offset,1,96,96,96,96,96,0,0
+1,branch,2,96,14,82,96,55,0,0
+1,branch,0,96,28,81,96,8,0,0
+1,branch,1,96,96,96,96,96,0,0

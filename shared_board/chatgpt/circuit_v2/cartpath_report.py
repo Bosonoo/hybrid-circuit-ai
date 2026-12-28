@@ -9,7 +9,7 @@ from switchplate_live_report import Lexicon,output
 
 
 def extract(v,n,lex,z,k):
-    injected=lex.ids(prefix(z,k))
+    injected=list(lex.ids(prefix(z,k)))
     pre=len(injected)
     seq,raw,allowed=[v[name][n]for name in ("ids","attempt","decision")]
     issued=[x for x in seq if x>=0]

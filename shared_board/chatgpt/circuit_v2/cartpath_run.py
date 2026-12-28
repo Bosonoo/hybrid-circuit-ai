@@ -66,7 +66,7 @@ def finish(t,shared,drafts):
     last=torch.full_like(live,2,dtype=torch.long)
     trace=raw.new_zeros(len(body),15)
     assert len(drafts)==len(body)
-    force=[t.lex.ids(x)for x in drafts]
+    force=[list(t.lex.ids(x))for x in drafts]
     assert all(len(line)<LIMIT and t.lex.decode(line).strip()==message and
                all(x>=8 and t.lex.legal[x]for x in line)for line,message in zip(force,drafts,strict=True))
     fixed=torch.tensor([x+[-1]*(LIMIT-len(x))for x in force],dtype=torch.long,device=body.device)

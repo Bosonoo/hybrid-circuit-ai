@@ -2,8 +2,17 @@
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from switchman_counts import FIELDS,KEYS,rows,buckets,pairs,change,correct
+from switchman_counts import FIELDS,KEYS,rows,buckets,pairs,change as compare24,correct
 from farshore_cases import pin,ARMS,ALL,DEPTHS,STYLES,block,label,manifest,w,TERMS
+
+
+def change(a,b):
+    """The older helper checks exactly one 24-group comparison."""
+    assert len(a)==len(b)and len(a)>0 and len(a)%24==0
+    q=[compare24(a[k:k+24],b[k:k+24])for k in range(0,len(a),24)]
+    gain,loss=map(sum,zip(*q,strict=True))
+    assert gain-loss==sum(a)-sum(b)
+    return gain,loss
 
 
 def total(runs,steps,items,safety):
@@ -16,7 +25,8 @@ def total(runs,steps,items,safety):
     old=[buckets([q for q in rows(k,"headland")if q["arm"]in ("register","bound")],*KEYS)
          for k in ("items","safety")]
     assert len(runs)==len(meta)==21 and len(trace)==18
-    assert set(xs)==set(ys)and len(xs)==21*14
+    required={(i,a,p,d)for i in (1,2,3)for a in ALL for p,ds in DEPTHS.items()for d in ds}
+    assert set(xs)==set(ys)==required and len(required)==21*16
     out={k:[]for k in ("summary","groups","gates","cues","paired")}
     for i in (1,2,3):
         record={}

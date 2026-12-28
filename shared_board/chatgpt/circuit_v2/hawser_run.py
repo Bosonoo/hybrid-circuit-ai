@@ -65,7 +65,7 @@ def study(t,src,rev,watch):
                     assert star[here][0]==record
                     path=here
                 assert star[path][1]==old["initial"]==fingerprint(cache[path])
-                answers[panel]=(cache[path],steps[-1],tuple(sorted(path)))
+                answers[panel]=(cache[path],steps[-1],tuple(tuple(sorted(v))for v in zip(*path,strict=True)))
                 watch()
             assert answers[r][1:]==answers[p][1:]
             states=(answers[p][0],answers[r][0])

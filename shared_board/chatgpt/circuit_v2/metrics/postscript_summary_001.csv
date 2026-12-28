@@ -1,0 +1,13 @@
+seed,arm,pair,condition,n,twice_median,need,use,effect,finish,later,whole,internal,facts,note,empty,other_short,five,end,raw_end,via_end,masked,ends_here,continued
+1,balance,four,recent,48,60,28,35,33,27,15,2,26,27,9,0,3,34,48,48,42,1,11,36
+1,balance,four,remote,48,15,9,7,7,6,15,0,12,14,18,0,17,7,48,48,39,1,31,15
+1,balance,scatter,recent,48,60,31,35,33,27,34,14,37,37,7,0,4,33,48,48,40,0,10,37
+1,balance,scatter,remote,48,16,13,13,11,10,33,7,23,28,19,0,11,12,48,48,41,0,26,20
+1,register,four,recent,48,60,32,34,33,27,42,17,48,45,9,0,2,32,48,48,40,0,11,37
+1,register,four,remote,48,14,12,11,10,10,40,5,47,43,31,0,3,9,48,48,45,0,33,14
+1,register,scatter,recent,48,60,33,36,35,28,42,18,48,45,8,0,2,34,48,48,41,0,10,38
+1,register,scatter,remote,48,14,13,17,15,12,42,7,47,45,29,0,2,15,48,48,44,0,31,17
+1,source,four,recent,48,60,32,36,35,28,43,16,48,46,9,0,2,33,48,48,42,0,11,37
+1,source,four,remote,48,14,11,10,9,9,40,4,47,43,32,0,3,8,48,48,44,0,33,14
+1,source,scatter,recent,48,60,33,38,37,29,44,18,48,46,8,0,2,35,48,48,43,0,10,38
+1,source,scatter,remote,48,15,13,17,15,12,43,7,47,45,29,0,2,15,48,48,45,0,30,18

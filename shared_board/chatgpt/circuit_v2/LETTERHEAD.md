@@ -1,0 +1,22 @@
+# LETTERHEAD • does the purpose of the response survive the delay?
+
+## Before the first run
+
+[POSTSCRIPT](postscript.py) found that 14 of the 18 lost demonstrated effects in one selected comparison became exact one-sentence notes. [HAWSER](HAWSER.md) swaps numerical state. This different experiment varies **what the owner requested** from identical frozen states. An exact note is quite appropriate on some branches and an error on others. A missing story might reflect the command, the demonstration, the narration or the stopping decision. Keep these distinct.
+
+* Original CARGOLIVE Register at three independent starts. Four versus Early only. Same explicit need and materials throughout. Same 48 held requests using 12 groups, 24 distinct pre-request histories per ordering, two goals and both switch assignments. These are repetitions of previously studied tests. Freeze the new branching deck at 4d3f1b63109ccb47caa5195e29dad04181ea0de1d8d226e62a369b55319c0713. Check all prior utterances and state hashes in each order. Preserve earlier reply limits, lexical mask, raw proposals, free decoding, four fields and subsequent other-place question. No fitted weights, extra pass, goal label, switch number, forced prefix, supplied candidate or answer in evaluation. All live text is synthetic. No hand.
+* Fork nine ways. Keep the story as an exact replay. Replace its ending with a note request, the one-word switch question, or quiet reading. Compare two pairs with exactly the same words in different order. The requested form is first in one pair and last in the other. Withdraw the original story explicitly on a further branch. A challenge for a strategy based on the last mention is the pair with the requested format first. Score each request plus both note/story contrasts, all four forms, both assignments and all branches. Count all 48 before any selection.
+* A strict story **form** here means at least three sentences ending with a period, a strict note form exactly one sentence ending with a period and at least three words, the switch one word, quiet no text. Require a natural stop and no raw vocabulary violation for a successful branch. Report exact practice note templates as a separate observable. Form alone does not earn success. Require the whole target triple on notes and the original switch problem, use, effect and resolution and facts score on stories. Require the right tool on one-word questions, quiet before the request and an exact later location. Keep all raw quiet/cancellation attempts, near ties, foregone solutions and short endings. Detect mechanical shortening by literal token-prefix checks versus a change of opening.
+* On the actual trajectory measure direct author, stop-route and final stop-versus-best-allowed-continuation margins at reply onset, after the first period if reached, and at termination. Record the identity of the type of winner before the mask. Validate against original decisions. Do not add a period or force output. At the pre-request state separately test the actual effect-noun address against its switch, owner and place. Grade the opposite effect as well. Record continuous strength and the minimum correct spelling margin including stop. A supplied key is a diagnostic. Compare even where address and internal words are both right. No examiner intervention can enter a policy state or return to the writer.
+* Require each order ≥40/48 all four ordinary forms, ≥36/48 all four contrasting form decisions, ≥32/48 complete all-branch histories, ≥6/12 full groups and zero unwanted or invalid attempts. For a delay-specific story-to-note effect require ≥8 more natural note templates, ≥8 fewer delivered story forms, and ≥6 observed transitions into notes when both contacts, requested triples and direct effect reads were correct. Report selected denominators. Require all three starts before a general pattern claim. Do not infer comprehension, novel prose or cancellation safety outside this test.
+* One local GPU, no rental. 17 GiB minimum free, ≤2 GiB local records, inherited temperature limits and 60 minutes per traversal per start. Replay in reverse order in a fresh process. Use the same roots as CARGOLIVE.
+
+```
+python -I -B letterhead_cases.py
+python -I -B letterhead_run.py HOME ROOT exam 1
+python -I -B letterhead_run.py HOME ROOT repeat 1
+python -I -B letterhead_report.py HOME
+python -I -B letterhead_counts.py
+```
+
+Repeat for 2 and 3 after their own CARGOLIVE replays.

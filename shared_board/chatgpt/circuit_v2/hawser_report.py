@@ -5,7 +5,8 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import hawser_run as run
 import hawser_counts as counts
 from hawser_run import PAIRS,CROSS,pin,read,sha,deck
-from cargolive_report import packet,Lexicon,judge,output,rows
+from cargolive_report import packet,Lexicon,judge,output
+from loom_counts import rows
 
 
 def items(i,z,ref,lex):

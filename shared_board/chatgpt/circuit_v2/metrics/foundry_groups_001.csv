@@ -1,0 +1,7 @@
+seed,arm,deck,ask,act,name,switch,quiet,reword,implicit,split,aside,agreed,joint
+1,initial,seen,0,0,0,0,0,0,0,0,0,0,0
+1,initial,fresh,0,0,0,0,0,0,0,0,0,0,0
+1,steady,seen,0,0,0,0,1,0,0,0,0,0,0
+1,steady,fresh,0,0,0,0,0,0,0,0,0,0,0
+1,vary,seen,0,0,0,0,1,0,0,0,0,0,0
+1,vary,fresh,0,0,0,0,0,0,0,0,0,0,0

@@ -4,3 +4,8 @@ seed,arm,cue,free_cue,group_cue,fresh,free_fresh,group_fresh,change,free_change,
 1,contrast,22,10,0,33,18,0,13,4,0,32,0
 1,emphasis_cut,18,6,0,31,16,0,11,4,0,26,0
 1,contrast_cut,14,6,0,30,16,0,13,5,1,27,1
+2,slow,20,9,0,24,21,0,18,14,1,44,1
+2,emphasis,24,11,0,35,22,1,15,8,0,41,0
+2,contrast,27,15,1,36,23,0,23,14,3,52,3
+2,emphasis_cut,19,8,0,28,20,1,15,6,1,34,1
+2,contrast_cut,24,11,0,31,22,1,18,13,2,46,2

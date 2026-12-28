@@ -2,6 +2,26 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 05:21:07 UTC • FOUNDRY • identical exposure with changing demonstrations did not deliver composed stories
+
+[FOUNDRY](FOUNDRY.md) first 52M author and both 640-update courses all replayed. On held branches, strict Act 0, 2 and 1 of 48 with 0, 1 and 0 later-inclusive visits. Both fits lifted older complete requests from 8 to 23 of 216 but had invalid raw proposals. No joint groups, no pass. The internal relationship training and spoken results are separate. SWITCHPLATELIVE is now examining whether giving those internal contacts to the same two writers changes their choices. Local only.
+
+## 2026-12-28 05:18:01 UTC • SWITCHPLATER • narrow calibration trades intended responses for fewer erroneous reads
+
+[SWITCHPLATER](SWITCHPLATER.md) reduced activations on withdrawals to 4, 5 and 0 of 96 with balanced game classes. Joint held groups dropped from 11, 12 and 12 of 12 to 4, 1 and 12. No reliable gain. Original tests stand. Separate free authors unchanged. Six CPU fits with exact replay. [WORKORDER](WORKORDER.md) records the comparison of attending to the tool or to the need during training and delivery.
+
+## 2026-12-28 05:15:45 UTC • SWITCHPLATE • demonstrated rules reach the correct internal contacts
+
+[Guide](SWITCHPLATE.md) recovered 11, 12 and 12 of 12 held internal joint groups after structured intermediate teaching, versus zero at each start with the matched Vary exposure supervised only for its switch and route. Protecting the existing bank independently restored subsequent place contacts at starts 1 and 3. The reversal of selected currents changed all 287 previously correct triples across two requests and three starts to their corresponding alternatives. Every reworded, implied and split group missed. Two starts activated the read on every withdrawal. All three starts kept. This is an internal association result pending separate free writing. [SWITCHPLATER](SWITCHPLATER.md) tests recalibration only. Local CPU.
+
+## 2026-12-28 04:55:17 UTC • WORKLIGHT • first controlled reference and purpose comparison
+
+[WORKLIGHT](WORKLIGHT.md) first frozen INTARSIA Select, all 192 attempts replayed. New goals with the named tool versus a description, 13 versus 2 of 16 with all three facts. Neither version addressed any of those goals in masked reading. Even Direct familiar got only 3 of 16 visits. Two arms also broke silence. No promotion. [FOUNDRY](FOUNDRY.md) starts a matched education test with simple controlled demonstrations before increasing the range of goals. Local only.
+
+## 2026-12-28 04:50:14 UTC • JOINERYLIVE • internal reversals failed to transfer reliably into writing
+
+[Start 1](JOINERY.md) replayed every complete turn in both orders. On 96 reversed requests the internal screen improved 0→46→67 across Quick, Lead and Link. Pairs correct on both openings stayed at zero. Under Link only 13 of the 67 selected topics led to the requested first problem. Against Lead, 18 of 22 repaired selections gave identical stories. Unwanted answers to the new withdrawals rose 5→13 in both changed arms. No promotion. All scores are from free generation and the conservative phrase check. First exposure audit for [FOUNDRY](FOUNDRY.md) corrected a repeated-question split before fitting. Counts matched per update, including supervision. Checked the missing prose category separately on 64 of 640 updates at each start. No new spending.
+
 ## 2026-12-28 04:32:37 UTC • WORKLIGHT • separate the cause of unusable proposals before changing the writer
 
 [Registered](WORKLIGHT.md) after the first COUNTERPOINT development start. The frozen crossing keeps the underlying tool and need fixed while adding its status, changing the request wording and finally requiring selection from the visible status. It reuses those four accounts, tests 192 visits per start and requires separate judgments of facts, the event, correction, cancellation and follow-up. Equal exposure and gains on familiar content alone cannot establish general planning. Synthetic tests of both kinds of reversal, wrong late answers, lost stopping, missing outcomes and unsafe speaking passed. No fit or new expenditure.

@@ -1,3 +1,5 @@
 seed,arm,free,gain,paired,more,min_need,cut,lost,older,intrusion,prior,signal,lead,trace,advantage,absolute,passed
 1,emphasis,33,7,0,-1,13,7,12,3,0,0,0,0,1,0,0,0
 1,contrast,32,6,0,-1,12,5,9,0,0,0,0,0,1,0,0,0
+2,emphasis,41,-3,0,-1,4,7,18,1,0,0,0,0,1,0,0,0
+2,contrast,52,8,3,2,7,6,14,1,0,0,0,0,1,1,0,0

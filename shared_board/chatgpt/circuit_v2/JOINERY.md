@@ -35,3 +35,17 @@ All 480 reconstituted Quick selection decisions agreed with captured author deci
 ## Replay
 
 Use the same Python and private inputs as VIGNETTE. Set HOME to the data root and OUT to the matching inlet folder. Run `python -I -B test_joinery.py HOME OUT`, then `python -I -B joinery_fit.py HOME OUT PHASE 1 2 3` for check, pre and fit. For each finished VIGNETTE start run `python -I -B joinery_run.py HOME OUT PHASE I` for exam and repeat. Use `python -I -B joinery_report.py HOME` then `python -I -B joinery_counts.py`. With the matching CUDA build, use `python -I -B joinery_live.py HOME OUT PHASE I` for exam and repeat and `python -I -B joinery_live_report.py HOME`, `python -I -B joinery_live_counts.py`. Replays traverse batches and conditions in reverse order. Keep the loaded calibration on the original memory addresses inside the captured step. No answer contacts, labels or externally imposed silence enter generation.
+
+## First live writer • selection did not make both stories correct
+
+The unassisted 52M Quick author, Lead and Link were read from the same initial weights. The two changed arms differ only in the 322 calibrated coefficients. The 480 native selections agreed with each standalone reconstruction. All free outputs and later answers replayed exactly. For the same 96 changed requests over 24 repeated accounts the results were as follows.
+
+| Version | Internal choice | Both choices /48 | Right problem | Right problem after right choice | Action | Effect | Whole visit | Both visits /48 | Quiet replies /96 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|Quick|0|0|12|0|7|6|6|0|5|
+|Lead|46|0|18|10|8|7|7|0|13|
+|Link|67|19|18|13|8|7|7|0|13|
+
+Both changed versions made zero correct pairs of openings on Switch. Of 67 internal selections repaired against Quick, four gained a correct problem and one lost one. Against Lead, Link repaired 22 selections and spoiled one. In the 22 repaired rows, 18 reply hashes stayed the same, 21 first-problem identifiers stayed the same, and the strict specific problem score did not change in any of them. This is a retrospective subset, with no semantic claim from the phrase screen. A correct selected signal can coexist with failure to write the relevant problem. This suggests checking how the author learns to use the signal. It does not establish that the signal contains everything needed to tell a story. The opening and withdrawal results still disqualify the change.
+
+[Whole writer](metrics/joinerylive_summary_001.csv) · [safety](metrics/joinerylive_gate_001.csv) · [replay comparison](metrics/joinerylive_check_001.csv). For row-level checks run `python -I -B joinery_transfer.py`. The old independent author is VIGNETTE Quick. No fitted coefficients or personal inputs in the report.

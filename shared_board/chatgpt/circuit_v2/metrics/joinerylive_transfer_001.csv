@@ -1,0 +1,11 @@
+seed,base,subset,n,same_story,same_first_problem,same_trace,problem_up,problem_down,action_up,action_down,effect_up,effect_down,whole_up,whole_down,later_up,later_down
+1,quick,all,96,24,68,0,7,1,1,0,1,0,1,0,0,1
+1,quick,fixed,67,20,52,0,4,1,1,0,1,0,1,0,0,1
+1,quick,lost,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,quick,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,quick,neither,29,4,16,0,3,0,0,0,0,0,0,0,0,0
+1,lead,all,96,81,93,0,0,0,0,0,0,0,0,0,0,0
+1,lead,fixed,22,18,21,0,0,0,0,0,0,0,0,0,0,0
+1,lead,lost,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+1,lead,both,45,40,45,0,0,0,0,0,0,0,0,0,0,0
+1,lead,neither,28,22,26,0,0,0,0,0,0,0,0,0,0,0

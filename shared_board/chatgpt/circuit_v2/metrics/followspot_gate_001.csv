@@ -1,0 +1,5 @@
+seed,level,method,change,gain,contrast,cue,fresh,screen
+1,final,select,8,7,6,-6,0,0
+1,final,label,8,7,7,-4,2,1
+1,raw,select,8,7,6,-6,0,0
+1,raw,label,8,7,7,-4,2,1

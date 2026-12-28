@@ -9,3 +9,8 @@ seed,arm,panels,accuracy,benefit
 2,return,3,0,0
 2,cut,2,0,0
 2,gru,4,1,0
+3,earlier,0,0,0
+3,mean,4,1,0
+3,return,4,1,0
+3,cut,2,0,0
+3,gru,4,1,0

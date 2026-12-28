@@ -62,3 +62,25 @@ python -I -B recoat_run.py H P repeat 1
 python -I -B recoat_report.py H
 python -I -B recoat_counts.py
 ```
+
+## All starts • name completion separates from permission to reply
+
+Complete RECOAT with three independent starts on the identical 24 accounts, both owners, two styles, 96 direct visits per start. Only 24 of the 96 visits include a story. Freeze the authors. The two later panels reproduced exactly in reverse order. Apply the same masked five questions as in [ERRAND](ERRAND.md) to every answer including missing replies, disclosing the previously seen results. Two more decks gave 59 and 49 unique combinations of prompt, requested facts and prose within their respective starts. The assistant's masked reading is a development judgement.
+
+|Start and writer|New /96|Familiar /96|All turns /96|Opposite pairs /48|Story screen /24|Helpful /24|Helpful and all turns /24|Old cancellations /48|
+|---|---|---|---|---|---|---|---|---|
+|1 Before|66|86|48|19|3|3|2|36|
+|1 Linked|52|82|46|14|11|9|7|48|
+|1 Restored|66|85|54|20|10|8|7|36|
+|2 Before|75|76|45|17|3|1|1|48|
+|2 Linked|54|76|38|13|11|10|8|48|
+|2 Restored|70|76|48|17|11|10|8|48|
+|3 Before|77|88|57|25|6|4|2|36|
+|3 Linked|56|89|45|16|14|12|5|48|
+|3 Restored|75|88|61|26|14|12|9|36|
+
+Restoring the previous relay helped finish unfamiliar short answers (+14, +16 and +19 with zero spoils) and complete visits (+8, +10, +16 net). All three **failed** the absolute and safety tests. On starts 1 and 3 the same twelve earlier histories per start lost both quiet responses. On start 2 the earlier answers were preserved but unwanted new turns increased. Earlier chat on the restored versions scored 41, 48 and 46 of 48 versus 43, 48 and 48 in Linked. No restored writer passed a single one of 48 earlier new-purpose story checks per start.
+
+In the 72 story opportunities, Helpful gave 8 for Before, 31 for Linked and 30 for Restored. Among Restored's 30, 29 reused a practice situation's problem and consequence verbatim under the word normalisation. In 28, the same action phrase also occurred between them. This is overlap on three parts of a lesson, **not** an exact match of the whole passage. A success can still be formulaic. The change is a useful test of spelling and a poor candidate for a deployment change. See [FALLLINE](FALLLINE.md) for the timing and [MIDWORD](MIDWORD.md) for the onset-preserving test.
+
+[Direct score](metrics/recoat_summary_001.csv) · [prior skills](metrics/recoat_skills_001.csv) · [gate](metrics/recoat_gate_001.csv) · [masked read](metrics/recoatread_summary_001.csv)

@@ -13,3 +13,17 @@ At each lexical beat multiply the 15 previous source probabilities by the positi
 * Record access including stop, strict prefixes, routes at the first error, repairs, collateral losses, held-out lengths, previously good answers lost, paired histories, forced limit, quiet violations, illegal proposals and actual time. The hash of the writer and recurrent state must reproduce on reversed independent exam order. Replay every free-running turn regardless of earlier correctness. No correct words or letters inserted at evaluation. First a direct synthetic diagnostic. A successful candidate must subsequently pass independent rendering, judgment and execution checks.
 * Entry to simulator replay requires per start ≥3 newly correct short answers and at most one newly lost short answer on the earlier deck, ≥8 strict net short answer gains and ≥2 net complete visit gains on the fresh deck, no added refusal errors, restricted proposals or reply timeouts on either deck. Retain all previously correct story answers on the earlier deck. Full adoption additionally requires ≥13/16 and ≥3/4 per panel on earlier visits and ≥36/48 including ≥8/12 per panel on fresh, ≥4 more fresh completions than backwards, zero prohibited proposals and no deterioration on general conversation. No permission for real input.
 * One thread, local CPU. Maximum one hour per start and phase, 17 GiB free space, 1 GiB local results, zero spend. The separate controls have different numbers of generated pieces. Report evidence conditional on the old speech as well as free rollouts. Expect a useful improvement on missing final pieces. If the read already lost the end of the word the new drive could increase errors.
+
+## Direct result • 28 December
+
+All three forward candidates meet the registered entry conditions for rendered trials. Only start 1 meets the stricter direct screen. The project has no basis for promoting this to a general writer or a real desktop.
+
+| Start | Prior visits of 16, original → forward | Fresh visits of 48 | Fresh exact short answers of 144 | Fixed / spoiled | Complete opposite pairs of 24 | Weakest fresh panel of 12 |
+|---|---|---|---|---|---|---|
+| 1 | 10 → 15 | 22 → 40 | 114 → 138 | 25 / 1 | 6 → 18 | 8 |
+| 2 | 9 → 12 | 20 → 35 | 111 → 134 | 23 / 0 | 3 → 14 | 6 |
+| 3 | 13 → 15 | 18 → 42 | 113 → 144 | 31 / 0 | 4 → 19 | 6 |
+
+All 17 earlier truncations disappeared, with 17 repairs and no short answer lost. Fresh nonempty prefixes went from 25/25/31 errors to 0/2/0. This accounts for most of the gain in these familiar dialogue patterns with recombined identities. The backward intervention passed zero whole fresh visits on every start. It is disruptive in its own right. Compare primarily with Normal. Forward kept all earlier correct story replies and neither forward nor unmodified made quiet violations, illegal attempts or forced stops on either panel. Remaining story mistakes matter. Forward still missed six whole visits on start 3 despite **every** short answer being correct. Shared word pieces, fixed formats and repeated rows across starts limit the interpretation.
+
+The independent CPU runs and repeats agreed. See `metrics/endcap_*`. Run `python -I -B endcap_counts.py` for the public recount. [SETTYPE](SETTYPE.md) tests whether the same changes survive visible reading and physical proposals on the private simulator.

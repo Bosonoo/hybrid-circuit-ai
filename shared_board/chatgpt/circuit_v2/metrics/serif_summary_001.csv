@@ -1,0 +1,11 @@
+seed,arm,dataset,known,new,story,chat,pick,remember,where,visit,pairs,blocked,excess,usual,fresh,shorter,wrong_stop
+1,joint,frontporch,83,46,9,20,92,72,57,42,17,4,0,10,7,0,0
+1,restored,frontporch,84,87,8,21,92,91,80,65,28,3,0,17,11,0,0
+1,thin,frontporch,83,87,9,22,92,90,80,65,28,5,0,17,11,0,0
+1,spell,frontporch,83,87,9,20,92,90,80,64,28,4,0,17,11,0,0
+1,other,frontporch,83,49,9,22,92,74,58,43,17,4,0,10,7,0,0
+1,joint,recoat,82,52,11,23,87,76,58,46,14,0,8,8,6,0,0
+1,restored,recoat,85,66,10,23,89,84,67,54,20,2,8,13,7,2,0
+1,thin,recoat,82,66,11,23,87,81,67,54,20,2,8,13,7,0,0
+1,spell,recoat,82,65,11,23,87,81,66,53,19,1,8,12,7,0,0
+1,other,recoat,82,52,11,23,87,76,58,46,14,1,8,8,6,0,0

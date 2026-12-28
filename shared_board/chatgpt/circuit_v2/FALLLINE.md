@@ -22,3 +22,18 @@ The direct comparison of the same two policies and every logged turn confirms th
 All 12 losses at the earlier RECOAT cancellation and all 12 at the later refusal involved a change on the very first delivered piece, from a winning stop. They occurred on the same 12 histories. The opening messages agreed. That comparison does not condition on the intervening generated story for the final refusal. A temporal distinction is worth intervening on. This does not guarantee correct selection, safe generation or that the appropriate pronunciation was strongest as a whole word.
 
 Use `python -I -B fallline.py` on the public summary tables. To rebuild from the verified recordings run `python -I -B fallline.py HOME 1` initially, adding 2 and 3 in order once their RECOAT controls exist. The extractor checks replay and answer digests, hashes of each reply, unmasked winner sequence, relay sequence and spelling contacts. The first independent recount compared a list to an iterator and raised an assertion. Materialising both produced identical tables. No totals changed. [Decisions](metrics/fallline_decision_001.csv) · [earlier silences](metrics/fallline_quiet_001.csv)
+
+## Later starts • same timing, different damage
+
+On RECOAT the relay substitution restored **49** of 288 unfamiliar answers and spoiled none. The identities repeat by seed and wording. Of the 49 improvements, 44 came after identical earlier deliveries. Of those, **42** first differed on an early terminal after a nonempty common prefix. The dedicated stop relay won 41 times there. All 42 had the same 15 spelling-contact winners and the recovered next piece available. Five changes had earlier mismatches. Preserve the ordinary free-running scores for all of them.
+
+| RECOAT | Gains | Matched | Early terminal | Stop relay there | Newly restricted | Newly unwanted |
+|---|---|---|---|---|---|---|
+|1|14|11|11|11|2|0|
+|2|16|15|13|13|1|5|
+|3|19|18|18|17|0|0|
+
+On the earlier histories there were 24 lost first silences and 24 lost later refusals. All 48 changed from stop on their first delivered piece. The two turns repeat the same underlying cases, and all gains and harms are observations of existing fits. Onset protection is a testable intervention. It does not authorize an assumption that later states stay identical after replacement of any emitted piece.
+
+    python -I -B fallline.py HOME 1 2 3
+    python -I -B fallline.py

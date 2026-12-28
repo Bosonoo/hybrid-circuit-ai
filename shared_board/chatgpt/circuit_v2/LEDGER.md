@@ -2,6 +2,20 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 01:09:01 UTC • TWINLAMPR alternatives • FOLLOWSPOTLIVE • second wording checks
+
+Twelve [TWINLAMPR](TWINLAMPR.md) fits replayed. Guide achieved 48/48/0 delayed-choice quartets on familiar wording, 10/12/0 on held wording and 6/4/0 with distraction. No qualifying fit. Strict evaluation of **either answer from the same bank** separated early loss of topic one on the third start from later one-way discard on the other two. Probe only. [FOLLOWSPOT](FOLLOWSPOT.md) registered live writing with the untouched selective route, cut and donor controls. Seed 1 matched-prefix comparison changed requested switch margins from 1 to 8 of 24 opposed pairs, with losses on simpler cues. Run the free writer before deciding. The second [STAGECALL](STAGECALL.md) start and [LIBRETTO](LIBRETTO.md) observer did not resolve wording. The local and request conditions both achieved zero complete change groups in that writer comparison. Starts still outstanding are not passes. [SETTYPE](SETTYPE.md) desktop simulation in progress. Local only, no new cost.
+
+## 2026-12-28 00:50:15 UTC • ENDCAP admits a simulator replay. A delayed choice still fails
+
+* [ENDCAP](ENDCAP.md) finished all direct starts and repetitions. On 48 fresh visits the same frozen PLAYHOUSE packs rose 22→40, 20→35 and 18→42 with forward continuation. The new current repaired 79 short answers and spoiled one across three repetitions of the same case set. Two starts missed stricter targets. [SETTYPE](SETTYPE.md) began the paired pixel and motor comparison, carrying both controls and the earlier restart test.
+* [MARQUETRY](MARQUETRY.md) returned more useful short answers after practice but no qualifying mechanism. [SERIF](SERIF.md) still has a new restricted attempt on the first start. Preserve both negative results.
+* [SPOTLIGHTR](SPOTLIGHTR.md) crossed priority wording and training feedback. Exact recombination groups reached 48, 47 and 48 of 48 for Cross Share. Language transfer and choosing after both options failed. [TWINLAMP](TWINLAMP.md) allowed separate read and retention for two sums. Zero complete groups on every post-choice panel in all 12 fits. [TWINLAMPR](TWINLAMPR.md) retained identical inputs, state and 1,440-update exposure with temporary supervision of ordinal deposits and selection. The disabled path reproduced all first 110 Split updates. Fitting in progress. [FOLLOWSPOT](FOLLOWSPOT.md) registered the separate transfer of selective reading into the actual 52M author. Local simulator and synthetic evidence only, $0 added.
+
+## 2026-12-28 00:12:00 UTC • RECOAT and FALLLINE • complete across three starts
+
+[RECOAT](RECOAT.md) restored 49 short answers with none spoiled on the new account test. All three restored writers missed the absolute and safety gates. Of 30/72 helpful stories, 28 reused a practice problem, matching action phrase and consequence. In [FALLLINE](FALLLINE.md) 42/44 improvements on matched earlier deliveries began by continuing an unfinished reply. In contrast, the 48 lost quiet turns in the earlier set all changed the first output. [SPOTLIGHTR](SPOTLIGHTR.md) is testing mixed decision timing and selective evidence on all three earlier input surfaces. No new rental.
+
 ## 2026-12-27 23:57:27 UTC • SPOTLIGHT, USHER and ECHOQUILL • selection, delivery and feedback
 
 [SPOTLIGHT](SPOTLIGHT.md) all starts support learned retention on the late change, but no start clears transfer and safety. [USHER](USHER.md) start 1 withheld replies on 191/192 untaught nicknames. One violation and losses to earlier answers. [ECHOQUILL](ECHOQUILL.md) three starts. Changing feedback of an announced tool alters the following problem, but no net additional matching complete events. Local only. All automatic thresholds remain.

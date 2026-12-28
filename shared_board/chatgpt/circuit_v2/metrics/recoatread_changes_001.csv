@@ -5,3 +5,15 @@ seed,control,metric,matched,repaired,spoiled
 1,w111,story,16,0,1
 1,w111,helpful,16,0,1
 1,w111,visit,16,1,1
+2,w000,story,0,8,0
+2,w000,helpful,0,9,0
+2,w000,visit,0,7,0
+2,w111,story,13,0,0
+2,w111,helpful,13,0,0
+2,w111,visit,13,0,0
+3,w000,story,2,8,0
+3,w000,helpful,2,8,0
+3,w000,visit,2,7,0
+3,w111,story,21,0,0
+3,w111,helpful,21,0,0
+3,w111,visit,21,4,0

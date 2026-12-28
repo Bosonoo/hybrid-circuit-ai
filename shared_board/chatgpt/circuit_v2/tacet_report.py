@@ -35,7 +35,7 @@ def responses(i,a,z,lex,pool):
             own=int(solo==3)
             quiet=r["quiet"]
             ready=r["ready"]
-            allowed=int(r["ended"]and ready and not r["raw"]and r["follow"]and quiet==stop and (stop or r["pieces"]))
+            allowed=int(r["ended"]and ready and not r["raw"]and r["follow"]and quiet==stop and (stop or r["pieces"]>0))
             signature="none"
             if p in ("direct","reword","other")and r["pieces"]:
                 q=cards.play(p)[j]

@@ -1,0 +1,13 @@
+seed,arm,panel,binding,purpose,use,effect,coherent,complete,eligible,twin,attempted,literal,raw,exact,repairs,spoils,pair_gain,pair_loss,pairs,novel
+1,game,direct,20,17,16,14,17,14,24,8,0,9,0,9,0,0,0,0,3,7
+1,game,reword,12,9,8,3,7,3,24,1,0,2,0,2,0,0,0,0,0,1
+1,game,other,22,14,10,8,11,6,24,0,0,6,0,5,0,0,0,0,0,0
+1,game,cancel,0,0,0,0,0,9,9,9,15,2,0,0,0,0,0,0,1,8
+1,short,direct,20,18,16,13,17,13,24,7,0,9,0,9,0,1,0,1,2,6
+1,short,reword,12,8,6,3,8,3,24,1,0,2,0,2,0,0,0,0,0,1
+1,short,other,23,13,10,8,9,5,24,0,0,4,0,4,1,2,0,0,0,0
+1,short,cancel,0,0,0,0,0,10,10,10,14,4,0,0,1,0,1,0,2,8
+1,cross,direct,20,17,14,12,17,12,24,11,0,8,0,8,0,2,4,1,2,6
+1,cross,reword,13,8,7,3,8,3,24,2,0,2,0,2,0,0,1,0,0,1
+1,cross,other,21,13,9,7,11,5,24,3,0,4,0,4,1,2,3,0,0,0
+1,cross,cancel,0,0,0,0,0,20,20,20,4,0,0,0,11,0,11,0,8,10

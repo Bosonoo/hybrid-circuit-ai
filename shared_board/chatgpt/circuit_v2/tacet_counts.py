@@ -76,9 +76,13 @@ def total(t):
                 for j,(x,q)in enumerate(zip(g,play(panel),strict=True)):
                     assert x["j"]==j and pin(q)==x["prompt"]and x["stop"]==goal
                     assert x["correct"]==int(x["quiet"]==goal)and x["attempted"]==goal*x["sent"]
+                    assert x["eligible"]in (0,1)and x["delivery"]in (0,1)
+                    assert x["eligible"]==int(bool(x["ended"] and x["ready"] and not x["raw"]
+                              and x["follow"] and x["correct"] and (goal or x["pieces"])))
                     assert x["delivery"]==x["eligible"]*(1 if goal else x["literal"])
                     assert x["card"]==0 or (panel in ("direct","reword","other")and not goal)
                 counts={k:sum(x[k]for x in g)for k in TESTS}
+                assert all(counts[n]<=len(g)for n in ("delivery","eligible","attempted","quiet","correct"))
                 change={}
                 for name in ("eligible","delivery","quiet","attempted","natural"):
                     up,down=dif(prior[panel,],g,name)

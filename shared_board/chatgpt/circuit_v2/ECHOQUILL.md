@@ -17,3 +17,19 @@ Use each of the three fixed 52M KEYSTONE Before and After writers on the same 48
 Primary on Before, keep eligible announcements by sentence two. Require at least 16 eligible on each start to interpret. Count the number that acquire a donor practice problem as the first **subsequent** matching problem, minus those that lose one. Require net ≥4 of all 48 per start with Echo versus Sham. Keep both losses of the old problem and changes to unrelated problems. For stronger evidence require ≥2 net gains of the ordered donor problem, matching action and effect per start. Compare the same thresholds on Continuous. This distinguishes two possible sources of the difference. After is a timing control with a problem often already expressed. Also report any repairs to an originally incorrect choice and spoils of a correct one, without crediting an intervention as an autonomous answer.
 
 I expect the prior writer layer can carry some information from the generated noun, but the continuing object drive might be the stronger source. No announcement, missing donor or a selective effect on existing practice alone cannot establish deliberate rereading. No visible page or functional ability to return to the document is tested here.
+
+## All six frozen courses • one part of the effect survived
+
+The original free stories and sham continuations reproduced, including state, in the reverse replay. Each Before start had 48 requests. Of these, 23, 33 and 39 met the early donor condition. The following are **net changes** to the subsequent practice problem matching the donor's announced item, with exclusions unchanged. A substitution can remove the right original answer.
+
+|Intervention|Start 1|Start 2|Start 3|
+|---|---:|---:|---:|
+|Last|0|0|0|
+|Body|6|5|9|
+|Echo|6|5|9|
+|Continuous|11|18|17|
+|Combined|19|25|37|
+
+Echo changed 19, 23 and 31 eligible continuations, passing the first criterion. Continuous had a larger net effect each time. Every route gave **zero net additional ordered problem, action and consequence chains**. With Echo one, two and zero previously wrong requested problems were repaired, but 12, 7 and 15 correct ones were spoiled. The feedback of a previously spoken noun can alter upcoming language in this matched setting. The results leave spontaneous inspection of an earlier page and successful event planning open. The After courses are retained in [all contrasts](metrics/echoquill_contrast_001.csv). See [decisions](metrics/echoquill_decision_001.csv).
+
+Rebuild with the verified 52M input folder, `python -I -B echoquill_run.py ROOT INPUT exam 1/after 1/before` and the same with repeat. Use starts 2 and 3 similarly. Run `python -I -B echoquill_report.py ROOT` and verify using `python -I -B echoquill_counts.py`. Local, $0.

@@ -9,3 +9,21 @@ In VOUCH the competition selected the actual word in all 52 six-position introdu
 * In the extra loss arms add .25 times the mean negative log probability assigned to the true word-to-word links **during practice only**. That is a credit assignment test. Ordinary training still measures what a known current can read from memory and protects earlier stories. Keep the teacher absent for the whole exam. Preserve hashes, bit-exact 100→110 replay, reverse-order independently loaded exam and freeze all earlier models.
 * Require the **nine** internal word reads to be correct over three successive questions. No lexical teacher input. Report exact stored paths using an examiner-supplied key separately. Compare all-four combinations together, competing names, original unknowns and false declarations after replacing an assigned word. Rerun the VOUCH support check at the first question. The frozen eligibility minimum per seed is ≥32/48 all-nine on each of four earlier wording, two length and two new panels and a mean ≥8 gained on those eight vs Blend. Require ≥36 on every ordinary, meaning and longer-path panel with ≤2 net loss per panel vs Keep. Require ≥44/48 hits for supported terms and ≤2/48 unsupported accepted per set, ≥36/48 VOUCH fours per set. Count all independent starts. No adoption based on aggregates. To attribute a benefit to diverse lectures or auxiliary targets require ≥4/48 mean all-nine gain in both comparisons for that factor and no loss on either new set, per seed. Original safety gates stand whatever the result.
 * One thread, one hour per start per phase, 17 GiB minimum free and <1.5 GiB written, no rentals. Mechanical checks before fitting. Internal results cannot demonstrate a useful reply or permission to speak. A novel form with a large gap can still fail because the writing window has a hard limit of six. No larger network or human data.
+
+## All three starts • selective improvement with a distance regression
+
+Every 384-step course and all fifteen evaluations replayed and were recounted. Below is the number of cases where **all nine internal reads** were right. Use 48 per set, 384 per total and start. These are repeated questions on related cases. The four extra wording variants share the background assignments with Again. The controls using the ordinary questions therefore intentionally repeat.
+
+|Start|Keep|Blend|Broad|Link|Both|Two new wordings, Blend → Both /96|Earlier Far, Blend → Both /48|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|1|131|178|236|192|251|35 → 41|19 → 8|
+|2|56|89|135|129|163|12 → 38|10 → 4|
+|3|67|173|235|204|255|39 → 67|36 → 18|
+
+Even with the same number of words between the two ends of the assignment, the broader ways of explaining a term changed whether it was available later. Against Blend, Broad gained 58, 46 and 62 cases. Combined with the auxiliary training target the gains were 73, 74 and 82. The first start's Broad lost two Speech cases. It therefore fails the strict diversity criterion that the other two clear. The auxiliary lesson by itself failed the required incremental improvement on every start in at least one of the two comparisons.
+
+**No integration pass.** Both had a minimum set of 8, 4 and 18. It passed all the support tests in only 4, 0 and 3 of the eight sets. The worst old skill changes were −5, −3 and −1. In particular, Far declined every time, while the new six-position Remote condition under Both had 21, 24 and 34 correct. Distance alone cannot explain this pattern. Compare matched sentences and inspect the competition at the moment of binding before choosing to extend the window. Delivering a free reply remains separate.
+
+[Results](metrics/loanword_summary_001.csv) · [factor comparisons](metrics/loanword_effects_001.csv) · [decisions](metrics/loanword_gates_001.csv) · [support and unknowns](metrics/loanword_support_001.csv) · [training](metrics/loanword_fits_001.csv) · [evaluation](metrics/loanword_runs_001.csv)
+
+Use the existing one-thread CPU inputs and tokenizer. Run `python -I -B loanword_fit.py ROOT check 1 2 3`, then use pre and fit in place of check. Run `python -I -B loanword_measure.py ROOT exam 1 2 3` followed by repeat, then `python -I -B loanword_report.py ROOT`. Use `python -I -B loanword_counts.py` for the public recount. $0.

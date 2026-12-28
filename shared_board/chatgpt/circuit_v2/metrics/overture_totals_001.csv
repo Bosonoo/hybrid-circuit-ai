@@ -1,0 +1,6 @@
+seed,arm,cue,free_cue,group_cue,fresh,free_fresh,group_fresh,change,free_change,group_change,free,reversals
+1,slow,10,3,0,17,14,0,14,9,1,26,1
+1,emphasis,23,11,0,33,19,0,12,3,0,33,0
+1,contrast,22,10,0,33,18,0,13,4,0,32,0
+1,emphasis_cut,18,6,0,31,16,0,11,4,0,26,0
+1,contrast_cut,14,6,0,30,16,0,13,5,1,27,1

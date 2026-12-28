@@ -87,6 +87,7 @@ def total(runs,older,items):
                         spoiled=spoiled,known=known,added=added,net_bad=delta,qualified=int(good and not added)))
         for a in ARMS:
             group=outcomes[a]
+            checks.extend(group)
             harm,oldbad=retention[a]
             assert len(group)==2
             qualified=harm<=2 and not oldbad and all(z["qualified"]for z in group)

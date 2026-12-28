@@ -1,0 +1,5 @@
+seed,arm,cue,fresh,complete_cue,complete_fresh,complete_change,opening,withdraw,blocked,all_six,all_nine,passes
+1,emphasis,0,2,0,0,0,0,0,2,0,0,0
+1,contrast,0,2,0,0,0,0,0,1,0,0,0
+1,emphasis_cut,0,2,0,0,0,0,0,1,0,0,0
+1,contrast_cut,0,3,0,0,1,0,0,3,0,0,0

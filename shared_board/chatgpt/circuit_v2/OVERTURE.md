@@ -22,3 +22,37 @@ Use one pair per update, and a second on odd updates. First two histories have d
 4. No cloud use, no new data, no screen or action. Local GPU, independent 1 h cap per start, variant, phase and direction. 6.5 GiB maximum GPU allocation, 17 GiB free space, standard temperature check, ≤2.5 GiB study storage and ≤1 GiB for the extra diagnostic. Slow start 1 took 454 s per fit and 450 s for four autonomous runs. Budget roughly 35–50 min per pair of new courses including the separate examiner on this shared machine. Forecast again from the timed pilots.
 
 I expect the teaching to improve the ranking of the candidate pieces more readily than delivery of a complete story. The distinction matters for the next lesson design.
+
+## First start • stronger early preference and a smaller gain in actual writing
+
+Replay matched both 640-step authors. Keep both failures. In one fitting start and the same 24 accounts, the **first piece favoured both corresponding choices** in the following numbers of matched prefix comparisons. These alternatives and common prefixes were supplied to the examiner after free writing. They never went to the author for the autonomous scores.
+
+|Lesson|Short cue /72|Reworded cue /72|Opposite request /24|Free, single cue /144|Free, double cue /48|Free, both directions /24|
+|---|---:|---:|---:|---:|---:|---:|
+|Slow|9|9|0|17|9|1|
+|Emphasis|23|40|0|30|3|0|
+|Contrast|27|42|1|28|4|0|
+
+Emphasis and Contrast raised strict completions from 26/192 to 33 and 32, but lost six and five net when both options were present. Emphasis repaired 22 and spoiled 15. Contrast repaired 23 and spoiled 17. Both respected the 24 withdrawals in this test. Disconnecting the return left 26 and 27 complete, so parts of the gain survive the intervention. Prior complete visits fell from 40/48 to 32 and 37. Emphasis produced three newly restricted proposals on the earlier cases. No selection on these data. Two more starts remain.
+
+The reason to keep investigation open is the contrast between rephrasing a single need and switching between two. Contrast had a median signed shift 1.422 on the reworded single need versus 0.241 on opposed choices. The common preference was 1.140 and 1.279 in magnitude respectively. Exchanging the return had median lift .397 and .002. Repetition of the same words with different priority is particularly difficult for an accumulation that cares little about order. The automatic scores and supplied-prefix ranks alone cannot certify original writing or plausible solutions.
+
+[Free totals](metrics/overture_totals_001.csv) · [repairs and losses](metrics/overture_changes_001.csv) · [gates](metrics/overture_gates_001.csv) · [first piece](metrics/overtureprobe_decision_001.csv) · [shifts](metrics/overtureprobe_shift_001.csv)
+
+### Replay
+
+Use the FOYER inputs and deterministic GPU settings. In the commands below replace ROOT and INPUT with the private output and local inlet directories. Repeat for starts 2 and 3. Only the two counts commands need no private files.
+
+    python -I -B test_overture.py ROOT
+    python -I -B overture_train.py ROOT INPUT check 1
+    python -I -B overture_train.py ROOT INPUT pre 1/emphasis 1/contrast
+    python -I -B overture_train.py ROOT INPUT fit 1/emphasis 1/contrast
+    python -I -B overture_report.py ROOT
+    python -I -B overture_read.py ROOT INPUT exam 1/emphasis 1/contrast
+    python -I -B overture_read.py ROOT INPUT repeat 1/emphasis 1/contrast
+    python -I -B overture_report.py ROOT
+    python -I -B overture_probe.py ROOT INPUT exam 1/emphasis 1/contrast
+    python -I -B overture_probe.py ROOT INPUT repeat 1/emphasis 1/contrast
+    python -I -B overture_collect.py ROOT
+    python -I -B overture_counts.py
+    python -I -B overture_margin.py

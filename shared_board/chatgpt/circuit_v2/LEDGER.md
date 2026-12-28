@@ -2,6 +2,30 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-27 23:57:27 UTC • SPOTLIGHT, USHER and ECHOQUILL • selection, delivery and feedback
+
+[SPOTLIGHT](SPOTLIGHT.md) all starts support learned retention on the late change, but no start clears transfer and safety. [USHER](USHER.md) start 1 withheld replies on 191/192 untaught nicknames. One violation and losses to earlier answers. [ECHOQUILL](ECHOQUILL.md) three starts. Changing feedback of an announced tool alters the following problem, but no net additional matching complete events. Local only. All automatic thresholds remain.
+
+## 2026-12-27 23:44:46 UTC • SERIF • test a narrower continuation signal
+
+[Decision](SERIF.md) after the first MIDWORD replay. Ask whether the author's prior spelling mass, vs its complement, can limit changes to longer speech while retaining spelling. Keep both original short sets, all safety checks and earlier controls. Test endpoints first. No new data or rental.
+
+## 2026-12-27 23:43:09 UTC • OFFPRINT and MIDWORD • corrected interpretation and protected openings
+
+[Corrected quotation study](OFFPRINT.md) all starts finished. Electrical Product 8, 10, 0 of 48 Lines and 25, 35, 0 in the single preferred wording. One current exchange gate, no usable selector. [MIDWORD](MIDWORD.md) Thin in start 1 gained 41 and 14 new short answers on two datasets and avoided 24 earlier adverse branch flags. One and two new restricted raw choices remain. No pass. Local only.
+
+## 2026-12-27 23:34:31 UTC • LOANWORD • transfer and loss on different kinds of definitions
+
+[Three starts complete](LOANWORD.md), 15 replayed arms and arithmetic checked. All nine internal reads on the two fresh definition panels 35/12/39 → 41/38/67 of 96. Prior Far 19/10/36 → 8/4/18 of 48. Broader training has a real cost. No criterion change or author promotion. Local CPU, $0.
+
+## 2026-12-27 23:29:01 UTC • SPOTLIGHT • isolate selective deposits from later replacement
+
+[Controls and decision](SPOTLIGHT.md) before fitting. Match the earlier and later priority courses on topic count, compare equal-size write-only and write-plus-retention designs on actual 52M inputs. Freeze the 24 earlier accounts, new quartets, withdrawal controls and replay requirement. A diagnostic only, no actuator. Local CPU.
+
+## 2026-12-27 23:25:23 UTC • OVERTURE • first author, both teaching methods miss
+
+[Writer and examiner](OVERTURE.md) reproduced start 1 including ten reloaded steps. Emphasis and Contrast changed Slow's 26 complete responses in 192 to 33 and 32. Both reduced the original one complete reversed pair to zero in 24. More training signal at the fork helped with one purpose but left the two-purpose problem. Prior visits and some withdrawals elsewhere weakened. All limits retained. Local, $0.
+
 ## 2026-12-27 23:17:51 UTC • Independent request-label checks and USHER preflight
 
 test_ownership_polarity.py verified 6,720 directed story examples, 480 unspecified, 480 withdrawn, 1,920 paired choices, 192 held purposes and 24 held withdrawals on the STAGECALL to OVERTURE path. These checks compare the explicit request direction with the stored target and order, not story quality. USHER public and private CPU tests verify zero-outgoing parity, stop contact, counts and all three frozen origins. 52,631,995 parameters. USHER author, OVERTURE author, MIDWORD reply control, ENDCAP and OFFPRINT results still pending at snapshot. Local work only.

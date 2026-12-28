@@ -1,0 +1,7 @@
+seed,dataset,arm,gain,visits,minimum,spoiled,known,added,net_bad,qualified
+1,frontporch,full,41,21,11,2,0,0,-1,1
+1,recoat,full,14,8,7,0,0,2,2,0
+1,frontporch,thin,41,23,11,0,0,1,1,0
+1,recoat,thin,14,8,7,0,0,2,2,0
+1,frontporch,always,41,24,11,0,0,1,1,0
+1,recoat,always,14,8,7,1,0,2,2,0

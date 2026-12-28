@@ -1,0 +1,13 @@
+seed,arm,live,transfer,off,before,choice,safety,routing,effect,author,extra
+1,rc_sum,89,11,0,0,0,0,0,0,0,0
+1,rc_product,106,38,0,0,0,0,0,0,0,0
+1,gru_sum,79,1,0,0,0,0,0,0,0,0
+1,gru_product,95,16,0,0,0,0,0,0,0,0
+2,rc_sum,106,32,0,0,0,0,0,0,0,0
+2,rc_product,123,55,0,0,0,0,0,0,0,0
+2,gru_sum,92,6,0,0,0,0,0,0,0,0
+2,gru_product,118,37,0,0,0,0,0,0,0,0
+3,rc_sum,84,2,0,0,0,0,0,0,0,0
+3,rc_product,86,2,0,0,0,0,0,0,0,0
+3,gru_sum,75,1,0,0,0,0,0,0,0,0
+3,gru_product,80,20,0,0,0,0,0,0,0,0

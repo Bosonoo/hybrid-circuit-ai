@@ -27,3 +27,35 @@ Withdraw the original interpretation of [FOOTLIGHTS](FOOTLIGHTS.md), [FOOTLIGHTS
 CROSSFADE Electrical Product Lines was 11/11/0 complete under the old labels. The actual requests give **0/0/1** of 48. On HEADLINE form 1, 45/40/1 becomes **0/0/0**. Supplying its internal projections on form 2 had scored 44/41/0. That becomes **0/0/0** too. The original models can follow parts of a taught inverse convention while disregarding what the owner meant. These observations cannot establish how much the corrected training will help.
 
 Run `python -I -B offprint_semantics.py`, `python -I -B offprint_cases.py`, `python -I -B offprint_rescore.py`. Add `--record` to the last invocation to rebuild the historical table.
+
+## Refit and independent replay • all three starts
+
+Discard the old behavioural interpretation. From the same initial weights retrain all 12 courses with the corrected relation. All reverse-order checks and both public recounts agreed.
+
+|Electrical selector|Lines /48|Easy /48|New wording /48|Withdrawals /48|First choice correct /192 on Lines|Of these, redirected by a current swap|
+|---|---|---|---|---|---|---|
+|Sum|1, 7, 0|9, 1, 5|7, 0, 0|48, 45, 25|89, 106, 84|11, 32, 2|
+|Product|8, 10, 0|31, 21, 3|0, 5, 0|48, 41, 31|106, 123, 86|38, 55, 2|
+
+Lines, Easy and New wording each require the correct selection and majority over all four changes in wording and quoted line. The individual scores reuse the same quartet cases. GRU Product reached 0, 6, 1 Lines. None of the 12 learners pass. **No permission to speak follows.** [Grades](metrics/offprint_decision_001.csv) · [criteria](metrics/offprint_gates_001.csv).
+
+On all 48 identical backgrounds in each phrasing, electrical Product gave 25, 35, 0 quartets on “The plain line is my choice” vs “The quoted line is my choice”. On the other three phrasings it gave (0,0,0), (4,0,0), (0,0,0) respectively, by start. On start 2, substituting just the request-wide current of that preferred form for the other phrasings lifted them to 30, 36, 31. The corresponding values on start 1 were 8, 18, 3, and all zero on 3. Reversing the donor gave zero for each of these nine comparisons. Only start 2 meets the exchange test. The correction leaves some evidence that interpretation of the initial words can change which of two sentences is selected. It is highly sensitive to both wording and initialisation. A recovered sentence under a supplied current is an examiner intervention. [Matched forms](metrics/offprintwide_summary_001.csv) · [decisions](metrics/offprintwide_gates_001.csv).
+
+### Replay
+
+With the private CPU inputs and tokenizer, use one thread in the same environment as CROSSFADE. Preserve the historical runs.
+
+    python -I -B offprint_rescore.py --record
+    python -I -B offprint_fit.py ROOT check 1 2 3
+    python -I -B offprint_fit.py ROOT pre 1 2 3
+    python -I -B offprint_fit.py ROOT fit 1 2 3
+    python -I -B offprint_measure.py ROOT exam 1 2 3
+    python -I -B offprint_measure.py ROOT repeat 1 2 3
+    python -I -B offprint_measure.py ROOT grade 1 2 3
+    python -I -B offprintwide_run.py ROOT exam 1 2 3
+    python -I -B offprintwide_run.py ROOT repeat 1 2 3
+    python -I -B offprintwide_report.py ROOT
+    python -I -B offprint_counts.py
+    python -I -B offprintwide_counts.py
+
+The last two commands use the public evidence. The rescore command reads the old public records, omit the flag to verify. The fix changes which visible request means to select the quoted sentence, while preserving the originally chosen target and sentence pair.

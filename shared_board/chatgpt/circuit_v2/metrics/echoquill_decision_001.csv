@@ -9,3 +9,8 @@ seed,arm,mode,primary,n,support,enough,changed,need,chain,self_loss,other,wanted
 2,before,echo,1,48,33,1,23,5,0,7,3,2,7,1,0
 2,before,continuous,0,48,33,1,33,18,0,15,-2,0,14,1,0
 2,before,combined,0,48,33,1,33,25,0,20,-6,0,19,1,0
+3,before,body,0,48,39,1,31,9,0,15,4,0,15,1,0
+3,before,last,0,48,39,1,0,0,0,0,0,0,0,0,0
+3,before,echo,1,48,39,1,31,9,0,15,4,0,15,1,0
+3,before,continuous,0,48,39,1,39,17,0,29,9,0,29,1,0
+3,before,combined,0,48,39,1,39,37,0,39,1,0,39,1,0

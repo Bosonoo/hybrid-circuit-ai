@@ -13,7 +13,7 @@ def report(h):
         x,y=[read(d/(p+".json"))for p in ("exam","repeat")]
         z=x["proof"];cfg=z["cfg"]
         assert z==y["proof"]and x["stamp"]==y["stamp"]==pin(z)
-        assert cfg["seed"]==i and cfg["code"]["run"]==sha(Path(__file__).with_name("keelson_run.py"))
+        assert cfg["seed"]==i and cfg["code"]["run"]==sha(Path(__file__).resolve().with_name("keelson_run.py"))
         data=[dict(seed=i,**r)for r in z["data"]]
         t["items"].extend(data)
         t["runs"].append(dict(seed=i,model=cfg["model"],parent=cfg["reference"],scripts=pin(cfg["code"]),

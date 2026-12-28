@@ -16,6 +16,7 @@ def history(t,i,a,lex):
             entry=t[str(n)][str(j-b)]
             for pos,(line,state)in enumerate(zip(row[0]if d else (row[0],),entry["opens"],strict=True)):
                 mark,_=score(state,b,lex,"","open")
+                mark["reported_depth"]=mark.pop("depth")
                 yield dict(**tag,k=-1-pos,kind="open",**mark,option=0,rival=0,visible=0,
                     prompt=pin(line),history=entry["mark"])
             for p in range(6 if d else 1):
@@ -26,6 +27,7 @@ def history(t,i,a,lex):
                     want=row[2][-1 if p%2 else 1]if p<4 else ""
                 else:_,text,want,kind=row
                 mark,got=score(state,b,lex,want,kind)
+                mark["reported_depth"]=mark.pop("depth")
                 option=rival=visible=0
                 if d and p<4:
                     option=int(d>1 and short(got,row[2][1 if p%2 else -1]))

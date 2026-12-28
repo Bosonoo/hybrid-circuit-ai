@@ -1,0 +1,17 @@
+seed,arm,panel,n,first,clean,any,available,additional,variety,distinct,unsteady,spoiled,offered,matching,repeated,triple,association,purpose,use,effect,coherence
+1,ordinary,open,12,0,0,0,0,0,0,0,0,0,0,0,0,0,39,26,6,3,4
+1,ordinary,direct,12,0,0,0,0,0,0,0,0,0,0,0,0,0,32,2,3,0,2
+1,ordinary,select,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,ordinary,recast,12,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1
+1,hot,open,12,0,0,0,0,0,0,0,0,0,0,0,0,0,21,13,1,0,3
+1,hot,direct,12,0,0,0,0,0,0,0,0,0,0,0,0,0,15,1,1,0,1
+1,hot,select,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+1,hot,recast,12,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+1,contrast,open,12,0,0,1,1,1,1,0,0,0,1,0,1,1,36,25,6,2,5
+1,contrast,direct,12,0,0,0,0,0,0,0,0,0,0,0,0,0,30,1,3,0,4
+1,contrast,select,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,contrast,recast,12,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1
+1,held,open,12,8,8,8,8,0,8,0,0,0,32,6,24,16,48,44,32,32,32
+1,held,direct,12,0,0,0,0,0,0,0,0,0,0,0,0,0,36,8,8,0,12
+1,held,select,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0
+1,held,recast,12,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0

@@ -4,3 +4,8 @@ seed,arm,control,familiar,cross,groups,lift,lost,absolute,safe,keep,passed
 1,push,relative,1,3,0,0,0,0,0,0,0
 1,linked,relative,13,12,0,9,0,0,1,1,0
 1,both,push,12,12,0,9,1,0,1,1,0
+2,original,original,5,4,0,0,0,0,1,0,0
+2,relative,original,5,4,0,0,0,0,1,0,0
+2,push,relative,6,4,0,0,0,0,1,0,0
+2,linked,relative,19,22,2,18,1,0,1,1,0
+2,both,push,18,21,0,17,1,0,1,1,0

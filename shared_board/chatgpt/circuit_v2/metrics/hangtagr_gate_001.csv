@@ -4,3 +4,8 @@ seed,arm,groups,gain,increment,before,after,repairs,spoils,answer,worst,passed,s
 1,relative,12,51,20,45,96,51,0,96,0,1,1
 1,start,12,51,20,45,96,51,0,96,0,1,0
 1,edges,12,51,20,45,96,51,0,96,0,1,0
+2,guide,6,0,-17,77,77,0,0,80,0,0,0
+2,positive,11,17,0,77,94,17,0,94,0,1,0
+2,relative,12,19,2,77,96,19,0,96,0,1,0
+2,start,12,19,2,77,96,19,0,96,0,1,0
+2,edges,11,18,1,77,95,18,0,95,0,1,0

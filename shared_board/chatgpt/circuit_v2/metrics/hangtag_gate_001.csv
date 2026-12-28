@@ -7,3 +7,11 @@ seed,cut,before,after,repairs,spoils,promising
 1,disconnect,50,50,0,0,0
 1,wrong,50,56,28,22,0
 1,sham,50,50,0,0,0
+2,full,77,77,0,0,0
+2,plain,77,96,19,0,1
+2,focus,77,96,19,0,1
+2,rows,77,96,19,0,1
+2,both,77,96,19,0,1
+2,disconnect,77,77,0,0,0
+2,wrong,77,48,9,38,0
+2,sham,77,77,0,0,0

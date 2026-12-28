@@ -2,6 +2,20 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 12:15:45 UTC • SWITCHMAN and HEADLAND • new command wiring and a held change of emphasis
+
+All three CPU starts and independently reversed tests replayed. Each score counts 96 groups of eight exact decisions, with the same 24 underlying situations repeated at two depths and two wordings. The first course with Register alone gave 39/33/42 Further groups. Plain reached 56/50/52, Mix 73/55/48, Mark 72/50/55, Bound 77/61/52. On Distant, Mark → Bound changed 32/42/47 to 36/41/59. No reliable isolated interaction or site-label advantage. Bound missed 16/175/174 withdrawals and spoke on 11/140/18 unavailable cases. These are internal decisions.
+
+HEADLAND kept the same update count and four readouts, varying the statements and adding absent addresses to practice. Bound Further 85/76/61 and Distant 42/61/46 (gained 6/20/−13 net, lost 19/9/24 prior groups). Withdrawals missed 24/49/12, unavailable cases 9/20/21. Another unseen Remote set gave 55/14/33, only 19/1/7 passing both orders together. No variant passed. All three met the lower predeclared admission for a free speaking comparison. SEAFARER will test actual answers and silence separately, no live controls. See SWITCHMAN.md and HEADLAND.md, switchman_gate/test and headland_course/entry.
+
+## 2026-12-28 12:11:59 UTC • CAUSEWAY • every lost question now starts with the command
+
+Five storage variants on each frozen ARCHWAYR fit, three starts and both families, repeated in reverse. Advance exactly replays its parent. On 768 Further questions per RC, correct command, address and answer together went 526/525/539 → 528/533/542 under Register. The right-step spellings for all eight probes in a group rose 94→96/96 each. Yet complete groups rose only 39/32/42 → 39/33/42, no transfer pass. Source tied on RC. Matched GRU complete gains +4/+3/0. With Register all 240/235/226 RC misses failed the command before a failure of address, stopping or final spelling could determine the result. This is an examiner decomposition and these are short sparse accounts, very different from STOWAGE's crowded menus. Safety missed the threshold for both families. Ward against extrapolating from excellent prepared memory to usable conversation. See causeway_counts.py.
+
+## 2026-12-28 11:54:44 UTC • Speak or withhold • second start of PITCHPIPE, CUEPOSTLIVE and BALLOTBOXLIVE
+
+On the second reader, PITCHPIPE lost five of 48 fresh short answers overall (two repairs and seven spoils) and full Act visits went 4 to 3. CUEPOSTLIVE instead went 42 to 48 fresh short answers and 4 to 3 Act, but six unwanted and two invalids. BALLOTBOXLIVE went 46 to 48 short and 28 to 27 whole Act visits. The 29 strict events stayed 29. Four unwanted and eight invalids. These are different interventions with their own starting scores. Keep them separate from the six-link results and from actual mouse execution. Neither command change was safe. See the live gate and summary tables.
+
 ## 2026-12-28 11:42:21 UTC • TAGLINE • replayed words by context, promising on reversals, unsafe
 
 All twelve variants repeated in opposite order from the three frozen starts after 640 updates each. Sites / Words / Carry / Cross paired wins on the 384 extra contrasts were 79/150/71, 92/136/121, 157/182/153, 288/209/192. With the observed words present, adding the signed local interaction repaired 198/85/77 and spoiled 2/12/6. The earlier 768 contrasts reached 606/462/186 on Cross. Withdrawals missed across all 1,440 were 233/349/680, the last 118 worse than Words. Cross lost 24/52/7 on the worst earlier panels. No gate passed. The short interaction helps select which statement matters, but does not make the decision safe. Preserve the release controls and distinguish the changing objective from merely noticing a stop word. See TAGLINE.md and tagline_counts.py.

@@ -3,3 +3,7 @@ seed,arm,deck,control,before,after,repairs,spoils,cmd,site,same,unchanged
 1,vary,seen,cut,38,48,10,0,48,48,48,45
 1,vary,fresh,connected,12,48,36,0,48,48,48,48
 1,vary,fresh,cut,39,48,9,0,48,48,48,48
+2,vary,seen,connected,40,48,8,0,48,48,48,44
+2,vary,seen,cut,45,48,3,0,48,48,48,44
+2,vary,fresh,connected,42,48,6,0,48,48,36,43
+2,vary,fresh,cut,37,48,11,0,48,48,36,43

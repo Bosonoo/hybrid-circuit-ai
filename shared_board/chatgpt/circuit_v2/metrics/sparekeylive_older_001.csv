@@ -3,3 +3,7 @@ seed,group,n,before,after,repairs,spoils,invalid,failed
 1,fresh,72,0,0,0,0,1,0
 1,change,48,0,0,0,0,0,0
 1,withdraw,24,24,24,0,0,0,0
+2,cue,72,0,0,0,0,0,0
+2,fresh,72,0,0,0,0,0,0
+2,change,48,0,0,0,0,0,0
+2,withdraw,24,24,24,0,0,0,0

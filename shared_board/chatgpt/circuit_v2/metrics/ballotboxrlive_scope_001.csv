@@ -1,0 +1,13 @@
+seed,arm,phase,wording,test,preference,ok,whole,raw,bad,later,kept,lost,grouped,solved
+1,need,before,0,0,15,4,4,0,0,48,0,0,0,0
+1,need,before,0,1,25,13,13,0,12,48,12,12,0,0
+1,need,before,0,2,8,17,17,0,12,48,12,12,0,0
+1,need,before,1,0,15,2,2,0,0,48,0,0,0,0
+1,need,before,1,1,21,13,13,0,11,48,13,11,0,0
+1,need,before,1,2,11,15,15,0,10,48,14,10,0,0
+1,need,after,0,0,48,17,17,0,0,48,0,0,12,0
+1,need,after,0,1,42,25,25,0,0,48,24,0,6,0
+1,need,after,0,2,43,39,39,0,0,48,24,0,7,6
+1,need,after,1,0,45,16,16,0,0,48,0,0,10,0
+1,need,after,1,1,40,24,24,0,0,48,24,0,7,0
+1,need,after,1,2,41,37,37,0,0,48,24,0,6,4

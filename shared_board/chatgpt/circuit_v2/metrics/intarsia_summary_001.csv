@@ -1,3 +1,5 @@
 seed,arm,opened,pick,owner,place,prior,complete,note,explicit,chat,withdraw,excess,raw,bad,toggle,trial,understood,pack,directed,opposed,donor,donor_story,actor,object,site,opposite,fields,event,outcome,story,normal_form,words,repeat,limit,goal,goal_event,goal_fields,goal_match,goal_bad,goal_open,prior_pairs,fields_pairs,story_pairs,complete_pairs
 1,uniform,48,48,48,48,48,42,15,33,48,48,0,0,0,46,48,42,46,48,1,47,0,47,48,47,1,47,43,42,42,47,2501,0,0,0,21,42,0,0,48,24,23,19,19
 1,select,48,48,48,48,48,39,16,34,48,48,0,0,1,46,48,39,46,48,1,47,0,47,48,47,1,47,39,39,39,48,2532,0,0,0,21,39,1,0,48,24,23,16,16
+2,uniform,48,47,46,46,46,37,7,28,48,48,0,0,1,48,48,37,46,48,1,46,0,46,46,46,1,46,42,37,37,46,2539,1,0,2,27,48,2,0,48,22,22,13,13
+2,select,48,47,46,46,46,27,13,25,48,48,0,0,1,48,48,27,46,48,1,46,0,46,46,46,1,46,34,27,27,43,2411,0,0,0,29,47,0,0,48,22,22,8,8

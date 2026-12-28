@@ -2,6 +2,38 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 07:00:24 UTC • SPAREKEYLIVE and DOWNBEAT • registered, waiting for the author
+
+CPU shapes, competition and disabled-state parity checked. [SPAREKEYLIVE](SPAREKEYLIVE.md) will test the effect of using the retained relationship in later free answers. [DOWNBEAT](DOWNBEAT.md) will instead keep the original BALLOTBOXR role and retrieval circuits and compare a symmetric first word impulse to its absence and a confidence-only control. Primary gates remain unchanged. No free outcomes in this snapshot.
+
+## 2026-12-28 06:59:28 UTC • TOWNHALL • offline trial verified
+
+CPU synthetic input, raw and emitted replay, reset, rejection, numerical save and restore verified for start 1. [Usage and limits](TOWNHALL.md). A held switch account retained both the correct reply and the unrelated location after restart. The story conflicts internally, with a different issue introduced and left unresolved. This is a laboratory interface with no OS events.
+
+## 2026-12-28 06:57:34 UTC • INTARSIA • second start
+
+On the matched training and evaluation contrast the four combinations in UU, US, SU, SS order solved 3/1/0/2 groups. Fresh strict prose improved 23 to 30 for SS against UU yet the paired change test regressed. All arms miss the intended screen. Retain the registered final repeat.
+
+## 2026-12-28 06:57:34 UTC • BELLWIRE • decisions that did not become stories
+
+The first [order trace](BELLWIRE.md) found 81/96 right story command preferences. Of 36 also having the right spelling currents only 2 fully delivered, with five silent, 13 one-word replies. The dominant ordinary generation role supplies no corresponding impulse when it wins the THREADER competition. This is a specific intervention point. The other 45 lack a correct three-fact contact even with the preferred command.
+
+## 2026-12-28 06:51:20 UTC • SPAREKEYR • delayed assignment used, other messages disturbed
+
+[Last Apart](SPAREKEYR.md) recovered 48/48 genuinely applied internal triples per start from zero on Last Joint. Every donor exchange redirected the triple. Fail on the earlier 28/13/87 newly measured activations (control 3/0/0) and on unfamiliar withdrawal pairs. Keep internal read activation and unsolicited outward replies distinct. One free-speech experiment using preselected Last Apart follows.
+
+## 2026-12-28 06:43:39 UTC • FOLLOWSPOTLIVE • second repeat
+
+With selection in place of uniform weighting on start 2, strict event forms increase from 15 to 20 on the cue deck and 23 to 26 fresh. The opposed changes fall from 14 to 11 with joint groups 5 to 2. Zero of 24 safely withdrew under either treatment. No advancement. The FRONTLINE location recount now includes the second start. Keep the third repeat.
+
+## 2026-12-28 06:43:39 UTC • TOWNHALL • one file, restored synthetic visit
+
+[TOWNHALL](TOWNHALL.md) seed 1 packages the unbalanced Need + Focus language reference in one private file. 52,733,417 coefficients, 219,060,643 bytes, sha256 07c98ecee3c66a0d5d0c9d29cdea2c7ba8921e02c095eb061d5e81acfcbfac87. A saved synthetic opening of 41 updates uses 44,965 float32 values, 181,985 bytes on disk. An independent cold CPU load and restore exactly reproduced eight decision branches and their later continuations, including raw proposals and numerical state. GPU match over the original 96 held Ask and Act paths including later answers checked. All eight single CPU response tapes and their later answers, proposals and routes also agree with the recorded batch GPU versions. CPU reference 41.2 s, restart 35.4 s, GPU check 14.8 s including loading. These are identity checks, not an improvement in behaviour. Existing refusals and incorrect words stand. No contact with an operating system or change to any model. Two repeats outstanding.
+
+## 2026-12-28 06:37:15 UTC • SPAREKEY • new memory result under a closed gate
+
+[Selective inhibition](SPAREKEY.md) 22/22/24 → 48/48/48 exact pre-gate triples on 48 repeated held cases. Same mass uniformly distributed 41/40/39. All 48 later places retained and donor direction followed all 48 per start after exchanging only the bank. Repeated-article collisions appear in this synthetic grammar. A redundancy-only comparison tied the held result but fails agreeing repeats. Gate remains closed. [Rehearse turn divisions](SPAREKEYR.md). The [balanced Guide writer](BALLOTBOXR.md) passed 48/48 short and 29/48 strict stories on start 1 and three of twelve joint groups, but zero complete order quartets needing a story. [TOWNHALL](TOWNHALL.md) uses the earlier preselected Focus writer.
+
 ## 2026-12-28 06:25:56 UTC • BILLFOLDR • misplaced writes and a separate permission failure
 
 All starts. [Controlled deposits](BILLFOLDR.md) on split demonstrations. Native soft 22 / 22 / 24 of 48 pre-gate triples. Increasing the correct edges to full strength without suppressing other locations gave exactly the same counts. Removing the other source sites while retaining the two learned strengths gave 48 / 48 / 48. These last two are examiner controls. Native margin 27 / 24 / 27, no read through the existing gate. Next isolate why the learned transfer deposits at other sources before altering capacity. FOLLOWSPOT 2 replayed 4→6/24 on the retracted instruction pair vs 15 with supplied focus, evaluated on a shared prefix.

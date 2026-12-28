@@ -1,0 +1,7 @@
+seed,reference,metric,n,before,after,repairs,spoils,pass_both
+1,original,preference,72,0,48,48,0,0
+1,original,ok,72,0,10,10,0,0
+1,original,whole,72,0,10,10,0,0
+1,focus,preference,72,9,48,43,4,0
+1,focus,ok,72,2,10,9,1,0
+1,focus,whole,72,2,10,9,1,0

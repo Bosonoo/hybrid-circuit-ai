@@ -2,6 +2,16 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-28 09:12:11 UTC • WORKLIGHT • second blinded reading and new displays
+
+The independently fitted second [WORKLIGHT](WORKLIGHT.md) writer had all three facts in 15/16 new-purpose stories given explicit names in the Owner condition, yet introduced the requested problem 0/16 times. Eight of sixteen familiar purposes succeeded. Changing the reference alone to the working tool gave two and two fact triples, zero complete in either. Direct and Status also scored zero new, seven and eleven familiar. All 147 distinct nonblank displays reviewed with arm hidden. These repeat the same small deck. No claim of physical generalisation. [Anonymous outcomes](metrics/worklight_summary_001.csv).
+
+[STREETCAR replay](STREETCAR_REPLAY.md) passed on 25,199 frames. The offline [PLOTPOINT](PLOTPOINT.md) display checked 48 variations × nine instructions × three writers against both proofs and the original mechanical rubric on start one. Local comparisons only. The two pages use different authors. [PHRASING](PHRASING.md) freezes a factorial test of the 47 silent replies to the changed prompt with every cancellation twin. The two endpoints are already known. Local compute only.
+
+## 2026-12-28 08:59:36 UTC • STREETCAR • 408 turns through one synthetic hand
+
+[First author, optics and hand](STREETCAR.md) restored and replayed from one 52,766,459-parameter checkpoint. Delivery agreed with the direct author all 408 ordinary turns. Split 19/48, none of 12 full quartets, transfer 3/16, cancel 16/16, earlier 6/16 against 15. One invalid vocabulary proposal before the mask. Three stress trials and six restart checks passed. No promotion. Inspect short-answer retention with PAPERCLIP and BRASSKEYLIVE. Preserve the held variants and the failed outcomes in the replay. Local CPU, no paid cost.
+
 ## 2026-12-28 08:50:55 UTC • COUNTERPOINT • second replay, MIDSCENE preparation
 
 Second 52M INTARSIA start, frozen. 188 masked displays reviewed. Zero of 16 new requests had a workable alternative in any arm. Greedy 2/4 familiar, withdrawals quiet, no pass. [COUNTERPOINT](COUNTERPOINT.md). The three [MIDSCENE](MIDSCENE.md) courses contain 480 additional physical stories per start alongside 1,280 game stories, 314/317/307 with items used in both domains. Confirmed equal non-target gradients and checks on the new opposing named requests. These are preparations. No new desktop or external actions.

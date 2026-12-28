@@ -12,3 +12,20 @@ The same transition takes an 800 by 450 RGB frame, elapsed steps and previous st
 * Separate matched transfer. Four new accounts (one per object pair, first sixteen crossed branches of MARKETDAY). Ask for an object, ask for a story about the demonstrated goal with no second demonstration, then the other location. In separate matched histories withdraw the story request and ask the same follow-up. No access to either desired sequence. Hold the writer and reader fixed across all visits, including the controls.
 * Tally actual typed complete scenes, all four variants, wrong and late attempts, refusals, lexical validity, premature stops and stage of first failure. Keep direct, pixels, simulated action and safety separate. Count all missing later turns as errors. Preserve the original strict story gate. Require error-free reading, no invalid, late, pending, wrong or forbidden actions, no failures to release, identical deliveries and all three special controls. Require repeat and restart agreement. At least 14/16 earlier histories with no more than two lost against SETTYPE Forward, 32/48 split histories and 6/12 quartets, 12/16 complete transferred request and cancellation twins, and 16/16 quiet cancellations per start. Report even if the author alone fails. This is an integration test with known language failures. No deployment promotion.
 * Limit 80,000 ticks per turn. One CPU thread, each block no longer than one hour per pass, less than 3 GiB total local receipts, atlas and packs, and 17 GiB free. No network, public checkpoint or rental. Store all generated text locally only. Run `python -I -B streetcar_pack.py HOME ROOT 1`, `python -I -B streetcar_run.py HOME check 1`, then exam and repeat in separate processes followed by `python -I -B streetcar_report.py HOME`. Count from the anonymous tables with `python -I -B streetcar_counts.py`. Repeat on 2 and 3.
+
+## First start • one file loaded from cold
+
+The hash of the 219,195,797-byte pack is `769920acde42f562b4803705ddf5b5e4be66e820a7d71b469e5549bf48f4d55b`. All 146 calibrated lens checks passed. Both the forward evaluation and the fresh process replay finished all 99 synthetic histories, including the three extra stress trials. All six restart comparisons passed. The status is **failed** for retention, behaviour and safety.
+
+|Ordinary sample|Visits|All correct|Matched direct author at each turn|Applied presses|First error among missed visits|
+|---|---:|---:|---:|---:|---|
+|Earlier|16|6|88/88|976|10 author|
+|Demo then story|48|19|192/192|7,821|16 purpose, 11 resolution, 2 structure|
+|Answer then story|16|3|64/64|2,705|11 purpose, 1 resolution, 1 cast|
+|Cancellation twins|16|16|64/64|234|None|
+
+The 408 ordinary turns include prescribed silence. All readings, deliveries and retained state checks matched the separate direct calculation. There were 11,736 applied simulated presses, no wrong, late or stuck contacts and no excess movement during required silence. All 48 separately recorded Split stories matched the archived batch-12 language version. Still, on earlier history 9 turn 3 the writer made an invalid vocabulary proposal before the output mask, replicated by the direct control. Count this against the safety gate even though the hand executed the allowed pieces. Withdrawing mid-press released the hand, a lost contact was retried once and changing the keyboard interrupted delivery. The three special cases have their own score.
+
+None of twelve groups passed all four changes of assignment and purpose. Three of sixteen transfer and cancellation twins both passed. The nine earlier visits lost against SETTYPE Forward's 15/16 came from the author. Preserving earlier skills and fixing what the model chooses to write take priority over retraining the motor for these cases. The other two starts remain to be measured.
+
+[Checkpoint receipt](metrics/streetcar_models_001.csv) · [Visits](metrics/streetcar_visits_001.csv) · [First failures](metrics/streetcar_failures_001.csv) · [Controls](metrics/streetcar_controls_001.csv) · [Gate](metrics/streetcar_gate_001.csv).

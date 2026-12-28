@@ -152,7 +152,7 @@ def check(h,i,name):
     book=records(h,i)
     total=0
     for (p,j),q in zip(PLAY,data["visits"],strict=True):
-        live_data=original(h,i,p,j,book)
+        live_data=original(h,i,p,j,book[p,j])
         total+=screens(q)
         for k,(meta,u)in enumerate(zip(q["turns"],live_data["turns"],strict=True)):
             assert all(meta[f]==u[f]for f in meta.keys()&u.keys())

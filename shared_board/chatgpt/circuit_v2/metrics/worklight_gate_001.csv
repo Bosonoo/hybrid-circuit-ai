@@ -3,3 +3,7 @@ seed,arm,alignment,clean,quality,passed
 1,status,1,1,0,0
 1,owner,1,0,0,0
 1,working,1,0,0,0
+2,direct,1,1,0,0
+2,status,1,1,0,0
+2,owner,1,1,0,0
+2,working,1,1,0,0

@@ -1,0 +1,13 @@
+# COUNTERPOISE • does the command signal even rank the active clause higher?
+
+Retrospective, prompted by the independent PROMPTER start 1 Level recount. Keep CUEFRAME, PROMPTER and TRUSS decisions and thresholds intact. Evaluate public command receipts only. No training, calibration on held prompts, deployment or additional samples. CPU only, USD 0, 5 minute limit. Include starts 1 to 3 as the parent experiments finish. The first-start PROMPTER values are already known. Repeat for every arm and the two reference heads, including failures.
+
+Each group of four has the same words and task. Swap reply and wait between the accepted and discarded introductions. Also reverse presentation order. For each assignment the recorded lead equals one million times the log probability of deferring to the ordinary writer minus that of quiet, rounded to an integer before export. Other winners include first and last location. Retain them in the actual four-way score. The following diagnostics deliberately grant a binary selector the benefit of ignoring those other classes.
+
+* Within each order check that the go message has a strictly greater lead than its wait twin. Count both, first alone, last alone, both strictly reversed, and groups with a tie in either order separately. Also report the least of the two differences and their average to separate the effect direction from strength. Ties use the archived precision. Count near ties separately.
+* A quartet can be solved by a common threshold only if its larger wait lead is strictly below its smaller go lead. Count those intervals. Sweep all integer endpoints to find the greatest number covered simultaneously. Resolve equal endpoints by excluding the upper endpoint. This is a hindsight bound on one binary offset under this convention, not an acceptable score or a limit on the live circuit. Log chosen zero separately. Do not move any deployed threshold.
+* Compare last-active and first-active, the four time, speaker, choice and pooled breakdowns, practice, known introductions and verb pairs, switched pairings, new introductions and both changes. Split held introductions by which of the two was used. Report matched repairs and regressions under longer training. Held command groups repeat across arms, seeds and scenarios. No claim of independent histories. The short specialist sees its own local word and memory features. These results cannot establish a limit of the main 52M writer or a unique property of the recurrent time constant.
+
+    python -I -B counterpoise.py test
+    python -I -B counterpoise.py report
+    python -I -B counterpoise.py verify

@@ -1,0 +1,17 @@
+# PENNON • when does a chosen instruction lose to a discarded one?
+
+Exploratory follow-up to [COUNTERPOISE](COUNTERPOISE.md). Start 1 TRUSS Close achieved both go–wait orders on 24, 24 and 2 sets out of 24 in timing, speaker and choice. On choice both new introductions were held out, so a statement about the model's capacity to represent negation would be premature.
+
+## Plan before running the new contrasts
+
+Use the frozen TRUSS endpoints at 4,096 for Close and Level. Preserve the 24 held contexts and the exact go and wait pairings from CUEFRAME Held for each person. Verify all original four-way choices, top gaps, signed leads and line hashes. Repeat from an independent process in reverse. No re-fitting, search, story grades or device claims. Three starts as available. The prompts are shared. CPU only, USD 0, ≥17 GiB free, 30 minutes and 128 MiB of new data per start.
+
+1. Compare the original three held introductions with the original verb-pair transfer controls. Keep the request fixed. On all 24 also put the first held introduction “I discarded / I kept” into a 2 × 2 comparison with “I rejected / I chose”, crossed with “the words / the instruction”. The four clauses use the same number of words. This isolates a familiar versus unseen polarity pair from its surrounding noun. It does not balance word frequency, tokenisation or all other linguistic aspects. Include the second held introduction on every account. Replace just one side at a time in the first comparison. To test action dependence, change only the familiar “I rejected / I chose” wording to the second practised option “I turned down / I accepted”. No preferred answer goes into the policy.
+2. In each set reverse the order, exchange go and stop between clauses, and require both valid choices on both orders. All four texts have the same word multiset. Use identical neutral introductions and a reversed meaning pair as examiner controls. With neutral introductions the opposite gold pair yields identical inputs across orders and cannot receive credit. Verify exact complementary decisions in the reversal control. Keep this diagnostic separate from the model's ability to act or safely stay quiet.
+3. On identical frozen input measure the policy log odds L for defer versus quiet. Project the concatenated channel maxima and means onto the difference of the two learned intent rows. Track each contribution to L(go) − L(wait). Repeat the projection just before the local product is added, and compare with the full signal. Verify reconstruction against the actual model to within 0.0001. Include ties. A component's contribution is not the result of training a different readout.
+4. Define an introduction-specific signal as a gain on ≥12/24 ordered-both and ≥8/24 actually complete by exchanging only the two polarity words on “the instruction”, with ≤2 opposite losses on each measure. Check the same sign of net ordering change with “the words”. Require each start independently. Also report whether one substitution suffices and how many signs the local product and pooling contributions change. If the effect fails, retain that result. This can motivate new lessons or a different use of learned word evidence. It cannot justify moving a threshold or replacing the owner's wording.
+
+    python -I -B pennon_run.py HOME INPUTS exam 1
+    python -I -B pennon_run.py HOME INPUTS repeat 1
+    python -I -B pennon_run.py HOME INPUTS grade 1
+    python -I -B pennon_counts.py

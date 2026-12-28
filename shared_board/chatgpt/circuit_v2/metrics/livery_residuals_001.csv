@@ -1,0 +1,4 @@
+seed,arm,family,frame,verb,j,axis,decision,gap,lead,delta_gap,delta_lead
+1,shift,choice,8,4,4,last_go,1,9708565,-9708565,-1,1
+1,shift,time,9,12,6,first_wait,1,4416600,-4416600,-1,1
+1,level,time,9,12,6,first_go,0,1574464,1574464,-1,-1

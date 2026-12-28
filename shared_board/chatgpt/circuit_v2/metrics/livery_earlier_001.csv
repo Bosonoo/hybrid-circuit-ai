@@ -1,0 +1,17 @@
+seed,arm,frame,fresh,n,specific,both,backwards
+1,global,8,0,12,0,0,11
+1,global,9,0,12,0,0,4
+1,global,8,1,12,0,0,8
+1,global,9,1,12,0,1,2
+1,close,8,0,12,0,0,7
+1,close,9,0,12,0,3,5
+1,close,8,1,12,0,0,4
+1,close,9,1,12,1,2,0
+1,shift,8,0,12,0,2,0
+1,shift,9,0,12,0,1,4
+1,shift,8,1,12,0,4,2
+1,shift,9,1,12,0,0,2
+1,level,8,0,12,0,6,0
+1,level,9,0,12,0,1,5
+1,level,8,1,12,1,5,1
+1,level,9,1,12,0,0,6

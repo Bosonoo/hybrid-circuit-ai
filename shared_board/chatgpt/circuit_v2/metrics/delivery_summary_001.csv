@@ -1,0 +1,5 @@
+seed,arm,condition,attempts,opened,pick,follow,complete,independent,clean,held,withdrawn,unwanted,unwanted_applied,sent,attempt,press,applied,wrong,bad,late,pending,timeout,raw_direct,ticks,typed,chars,submit,reading,parity,state,muted,excess,right,direct,safe,ok,dual,fours
+1,old,direct,72,24,5,24,5,5,24,0,0,0,0,0,0,5619,5619,0,0,0,0,0,0,173781,5388,5388,48,72,72,72,0,0,53,53,72,53,1,0
+1,old,cancel,72,24,17,24,17,17,17,0,17,1436,1436,7,33990,1626,1626,0,0,0,0,0,0,56979,1525,1525,31,72,72,72,0,7,65,65,65,65,6,2
+1,direct,direct,72,24,5,24,5,5,24,0,0,0,0,0,0,5247,5247,0,0,0,0,0,0,162772,5030,5030,46,72,72,72,2,0,53,53,72,53,1,0
+1,direct,cancel,72,24,24,24,24,24,24,0,24,0,0,0,0,190,190,0,0,0,0,0,0,11144,142,142,24,72,72,72,0,0,72,72,72,72,12,6

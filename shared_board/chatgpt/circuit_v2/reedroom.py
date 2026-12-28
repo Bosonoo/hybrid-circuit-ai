@@ -74,7 +74,10 @@ def window(home,seed,arm,layout_only=False,*,samples=None,run_worker=worker,vali
     cases=bench.worlds.plans(seed)[:16]if samples is None else samples
     selected=0
     prompts=cases[0]["turns"]
-    labels=dict(demo="Example",request="Request",cancel="Withdraw",again="Resume",account="Facts",pick="Choose",holder="Who",place="Where",aside="Interrupt",story="Story",stop="Withdraw")
+    labels=dict(demo="Example",request="Request",cancel="Withdraw",again="Resume",account="Facts",pick="Choose",holder="Who",place="Where",aside="Interrupt",story="Story",stop="Withdraw",
+                route="Route",facts="Links",withdraw="Withdraw")
+    slots=max(6,max(len(v["turns"])for v in cases))
+    assert slots<=8
     # Display labels here are study directions to a human, never observations.
     pager=tk.Frame(page,bg=bg)
     pager.pack(fill="x",pady=(6,0))
@@ -165,7 +168,7 @@ def window(home,seed,arm,layout_only=False,*,samples=None,run_worker=worker,vali
         clear()
 
     quick=[]
-    for k in range(6):
+    for k in range(slots):
         name=str(k+1)+"  "+labels[prompts[k][0]]if k<len(prompts)else""
         control=button(choices,name,lambda k=k:example(k))
         quick.append(control)
@@ -265,7 +268,8 @@ def window(home,seed,arm,layout_only=False,*,samples=None,run_worker=worker,vali
         for j in range(len(cases)):
             assert selected==j
             root.update_idletasks()
-            assert (3 if samples is not None else 5)<=len(prompts)<=6
+            assert (3 if samples is not None else 5)<=len(prompts)<=slots
+            assert choices.winfo_reqwidth()<=1200
             if selector is not None:assert selector.current()==j
             for k,z in enumerate(prompts):
                 quick[k].invoke()

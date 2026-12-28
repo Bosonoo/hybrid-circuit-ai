@@ -82,10 +82,10 @@ def extract(h,i,a,lex,baseline=True):
         for k,rec in enumerate(g["turns"]):
             assert rec["cue"]==pin([v[j]["turns"][k][1]for j in ids])
             assert len(rec["copies"])==len(ids)-m
-            for lane,(j,t,sp,raw,via,pref,x,y,w,mx,my,mw)in enumerate(rec["copies"],m):
+            for lane,(j,t,sp,raw,via,pref,first,second,w,mx,my,mw)in enumerate(rec["copies"],m):
                 assert j==lane and t==lane%m and ids[lane]==ids[t]
                 duplicates.append(dict(seed=i,arm=a,panel=p,j=ids[t],k=k,lane=j,original=t,
-                       text=sp,attempt=raw,route=via,spell=pref,first=x,second=y,third=w,
+                       text=sp,attempt=raw,route=via,spell=pref,first=first,second=second,third=w,
                        max1=repr(mx),max2=repr(my),max3=repr(mw)))
         for n,j in enumerate(ids[:m]):
             old=serial(h,i,p,j,a)if baseline else None

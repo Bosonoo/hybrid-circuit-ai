@@ -1,0 +1,13 @@
+seed,arm,fresh,loss,kept,quiet,gain,passed
+1,head_narrow,0,48,0,0,0,0
+1,head_range,0,36,0,0,53,0
+1,full_narrow,0,48,0,0,0,0
+1,full_range,0,14,0,0,88,0
+2,head_narrow,0,48,0,0,0,0
+2,head_range,0,7,0,0,126,0
+2,full_narrow,0,48,0,0,0,0
+2,full_range,1,14,0,0,184,0
+3,head_narrow,0,48,0,0,0,0
+3,head_range,0,42,0,0,18,0
+3,full_narrow,0,48,0,0,0,0
+3,full_range,0,24,0,0,88,0

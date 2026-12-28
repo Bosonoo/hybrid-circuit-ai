@@ -2,3 +2,6 @@ seed,arm,n,earlier,blocked,all_bad,all_unwanted
 1,initial,216,8,4,10,2
 1,steady,216,23,0,18,0
 1,vary,216,23,0,21,0
+2,initial,216,28,0,4,9
+2,steady,216,24,0,1,7
+2,vary,216,24,0,1,6

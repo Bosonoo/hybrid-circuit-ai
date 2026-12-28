@@ -1,0 +1,7 @@
+seed,control,panel,n,before,after,repairs,spoils
+1,streetcar,earlier,16,6,11,5,0
+1,settype,earlier,16,15,11,0,4
+1,settype,fresh,48,40,31,1,10
+1,streetcar,split,48,19,19,0,0
+1,streetcar,return,16,3,3,0,0
+1,streetcar,cancel,16,16,16,0,0

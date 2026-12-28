@@ -94,12 +94,20 @@ class Instrument(pr.Talk):
         (raw,signals,unprimed),=self.outputs
         (prime,p),=self.inputs
         data,cmd=compare(self.net.relay,raw,signals,unprimed,prime,p,self.allowed)
+        # This trace is stored AFTER emission. Reconstruct it at the same horizon.
+        from bobbin_say import freeze
+        alive=torch.tensor([v[0]!=3 for v in result["tape"]["ids"]],device=raw.device)
+        trace=(unprimed+prime).softmax(1)[:,2:]*alive[:,None]
+        assert result["current"]==freeze(trace)
         return result,dict(data=data,command=cmd,receipt=pin(result),
                     currents=fingerprint((raw,signals,unprimed,prime,p)))
 
 
 def identical(current,old,trial):
-    for k in ("marker","drive","input","signals","bank","lexical","score","choice","prime","subject","current"):
+    # The final carry in a completed reply need not equal the carry at one piece.
+    if len(old["tape"]["ids"][0])==1:assert current==old
+    for k in ("marker","drive","input","signals","bank","lexical","score","choice","prime","subject",
+              "trace_word","location","force","mass","borrow","rowquery","rowsubject","read","hold"):
         assert current[k]==old[k],k
     assert current["tape"]["start"]==old["tape"]["start"]
     for k in ("attempt","routes","solo"):

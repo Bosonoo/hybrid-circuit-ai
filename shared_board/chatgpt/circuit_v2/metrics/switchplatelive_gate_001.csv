@@ -1,3 +1,5 @@
 seed,arm,solved,lift,before,after,repairs,spoils,unwanted,invalid,primary,transfer,preserve,safe,screen
 1,steady,0,0,23,23,0,0,0,0,0,0,1,1,0
 1,vary,0,0,23,23,0,0,0,0,0,0,1,1,0
+2,steady,0,0,24,24,0,0,7,0,0,0,1,0,0
+2,vary,0,0,24,24,0,0,6,0,0,0,1,0,0

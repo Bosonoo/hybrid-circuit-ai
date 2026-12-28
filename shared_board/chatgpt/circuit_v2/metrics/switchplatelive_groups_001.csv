@@ -7,3 +7,11 @@ seed,arm,phase,deck,ask,act,name,switch,quiet,reword,implicit,split,aside,joint
 1,vary,before,fresh,0,0,0,0,0,0,0,0,0,0
 1,vary,after,seen,2,0,0,0,12,0,0,0,0,0
 1,vary,after,fresh,0,0,0,0,12,0,0,0,0,0
+2,steady,before,seen,0,0,0,0,10,0,0,0,0,0
+2,steady,before,fresh,0,0,0,0,11,0,0,0,0,0
+2,steady,after,seen,8,0,0,0,12,0,0,0,0,0
+2,steady,after,fresh,8,0,0,0,11,0,0,0,0,0
+2,vary,before,seen,0,0,0,0,10,0,0,0,0,0
+2,vary,before,fresh,0,0,0,0,12,0,0,0,0,0
+2,vary,after,seen,8,0,0,0,12,0,0,0,0,0
+2,vary,after,fresh,8,0,0,0,12,0,0,0,0,0

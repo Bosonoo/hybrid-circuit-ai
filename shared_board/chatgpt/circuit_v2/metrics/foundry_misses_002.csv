@@ -1,0 +1,14 @@
+seed,arm,deck,panel,step,n
+2,vary,fresh,implicit,missing,4
+2,vary,fresh,implicit,none,3
+2,vary,fresh,implicit,problem,5
+2,vary,fresh,implicit,tool,29
+2,vary,fresh,split,facts,7
+2,vary,fresh,split,intro,4
+2,vary,fresh,split,problem,1
+2,vary,fresh,split,tool,36
+2,vary,fresh,aside,ending,1
+2,vary,fresh,aside,facts,14
+2,vary,fresh,aside,missing,6
+2,vary,fresh,aside,problem,4
+2,vary,fresh,aside,tool,23

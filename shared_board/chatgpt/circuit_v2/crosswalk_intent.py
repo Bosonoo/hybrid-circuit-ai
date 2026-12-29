@@ -23,6 +23,19 @@ def mark(ask,withdraw):
             induced=int(not withdraw["base"]and not withdraw["quiet"]))
 
 
+def aligned(records,lines):
+    def key(r):
+        return r["seed"],r["arm"],r["n"]
+    index={key(r):r for r in records}
+    assert len(index)==len(records) and set(index)=={key(q)for q in lines}
+    result=[]
+    for q in lines:
+        r=index[key(q)]
+        assert all(q[k]==r[k]for k in ("j","form","scene"))
+        result.append(dict(q,prior=r["prior"]))
+    return result
+
+
 def cross(lines):
     """Twelve account-distance rows per condition with repeated states. Never mix arms."""
     by=buckets(lines,"seed","arm")
@@ -117,7 +130,7 @@ def distinct(w):
 def report(emit=False):
     raw={k:list(rows(k,"crosswalk"))for k in ("runs","records","lines")}
     total(**raw)
-    z,w=cross(raw["lines"])
+    z,w=cross(aligned(raw["records"],raw["lines"]))
     out=dict(same=z,common=w,
              paired=summary(z,("seed","arm","form","later"),("prior","original","references"),12),
              contrasted=summary(w,("seed","arm"),EXCLUDE,12),distinct=distinct(w))

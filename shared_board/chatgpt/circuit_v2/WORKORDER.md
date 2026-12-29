@@ -53,3 +53,17 @@ On reworded requests Tool and Need completed 1 and 0 strict stories. On separate
 ## Read the results side by side
 
 From the verified exam roots run `python -I -B workorder_blind.py HOME 1`, then `python -I -B workorder_sense.py HOME` for the registered marks and `python -I -B workorder_view.py HOME 1`. Run `python -I -B test_workorder_view.py HOME FILENAME` on the printed file name to verify all responses, changes of goal or assignment, grade visibility and filters using Node. Later include all rated starts in ascending order. The viewer stays with the synthetic text outside Git. Hiding the scores leaves model names visible. The separate masked reading used randomly ordered cards without these names.
+
+### All three verified runs • 29 December UTC
+
+The numerical tests compare the same 52,730,115 coefficients with 4,734,929 fitted for 640 steps. The masked reader graded ordinary free text against the fictional switch-town rules. It saw a switch, name, place, intended effect and the text without knowing the model. This is a second judgement of these particular development requests. It cannot measure general writing ability.
+
+|Start|Attached /48|Tool /48|Need /48|Tool → Need repairs, losses|Need with clean delivery and later answer /48|All four related deliveries /12|
+|---|---:|---:|---:|---:|---:|---:|
+|1|10|16|28|13, 1|28|3|
+|2|5|14|30|17, 1|29|1|
+|3|8|25|36|11, 0|36|5|
+
+Need improves on Tool across all three starts. Across the repeated 48 requests, 93 of its 94 successful stories include both a practised problem and associated ending. Its strict Act successes are 28/29/36. Rewording gave zero strict successes of 48 on each start. Separating the account and request across turns also gave zero. The implicit form gave 2/3/2. The broader safety panels logged 0/7/10 unwanted responses and 3/8/8 invalid proposals. The combination and safety gates failed. A different phrasing and an actual follow-up must be part of the same learned behaviour before using this path. See [semantic readings](metrics/workorder_reading_001.csv), [paired changes](metrics/workorder_contrast_001.csv) and [gates](metrics/workorder_gate_001.csv).
+
+The first start-3 report stopped because the matching SWITCHPLATELIVE control did not yet exist. Both of its missing arms now have an exact independent replay and the complete recount passed unmodified. The new test readings used 114 distinct shuffled cards in that start, including the control. A fresh text viewer generated via `python -I -B workorder_view.py HOME 1 2 3` and checked by `python -I -B test_workorder_view.py HOME stories-123-da9034e91278.html` matches all 432 records. Keep it outside Git alongside the synthetic replies. No additional spending.

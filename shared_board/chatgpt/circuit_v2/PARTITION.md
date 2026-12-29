@@ -34,3 +34,17 @@ Use the SWIVEL study interpreter with its training and both decision receipts av
     python -I -B partition_counts.py
 
 In the signal table `whole`, `average`, `within` and `between` sum log-margin contributions multiplied by one million over each set. Positive means favouring the instructed decision, even for an instruction to wait. The `abs_` columns sum magnitudes. A third or fourth action can beat both ordinary answers, so compare the actual choices as well. Numerical error bounds in the runs table use units of 1e−10.
+
+### First start • independent reverse replay
+
+Each native score and the entire new comparison reproduced. The two numerical passes took 417.5 s and 450.1 s locally. On Scope the active speaker's instruction separated the eight margins on both sides in the following numbers of exchanges out of 96.
+
+|Reader|Native|Within|Shift boundaries|Between|All eight decisions correct with Between|
+|---|---:|---:|---:|---:|---:|
+|Choice|25|3|3|30|2|
+|Move|30|11|10|37|3|
+|Voice|2|7|7|16|3|
+
+Removing the between-span signal directly crossed the registered harm threshold for Choice and Move. For Voice the five additional separations are also obtained with wrong boundaries. No reader gained a complete Scope group with Within. The more favourable Between rankings still gave at most 3/96 complete exchanges and do not justify changing the circuit. The [TREBLE](TREBLE.md) training comparison keeps both terms and learns how to weight them.
+
+Run `python -I -B partition_counts.py` to verify. Four numerical and two scoring tests passed. All examples are internal synthetic comparisons. No deployment or additional charges.

@@ -11,3 +11,9 @@ seed,arm,deck,ask,act,name,switch,quiet,reword,implicit,split,aside,joint
 2,tool,fresh,10,0,0,0,11,0,0,0,0,0
 2,need,seen,10,2,4,1,12,0,0,0,2,2
 2,need,fresh,10,1,3,0,11,0,0,0,0,0
+3,attached,seen,11,0,0,0,12,0,0,0,0,0
+3,attached,fresh,6,0,0,0,12,0,0,0,0,0
+3,tool,seen,12,3,1,1,12,0,0,0,0,3
+3,tool,fresh,11,0,1,0,12,0,0,0,0,0
+3,need,seen,12,3,1,1,12,0,0,0,1,3
+3,need,fresh,11,5,4,1,12,0,0,0,2,5

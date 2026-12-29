@@ -6,6 +6,16 @@ from crosswalk_intent import distinct,thresholds,mark
 
 
 class Kept(unittest.TestCase):
+    def test_join(self):
+        from crosswalk_intent import aligned
+        q=dict(seed=1,arm="a",n=4,j=32,form="seen",scene="near")
+        r=dict(q,arm="b")
+        events=[dict(q,prior=6),dict(r,prior=7)]
+        self.assertEqual([x["prior"]for x in aligned(events,[r,q,r])],[7,6,7])
+        self.assertNotIn("prior",q)
+        with self.assertRaises(AssertionError):aligned(events+[events[1]],[q,r])
+        with self.assertRaises(AssertionError):aligned(events,[r,dict(q,scene="far")])
+
     def test_open(self):
         rows=[dict(low=x,high=y)for x,y in [(0,1),(1,2),(2,2),(1,0)]]
         self.assertEqual(thresholds(rows),1)  # touching at a tie is insufficient

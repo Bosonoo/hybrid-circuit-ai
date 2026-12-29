@@ -2,6 +2,18 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 10:43:45 UTC • CROSSWALK • direction replies repaired but silence and stories still fail
+
+First Returning start. Frozen, direct synthetic language only. 240 full runs repeated after restart. On twelve old visits Joint, Relay, Reader and Both completed 4, 8, 2 and 5. On 48 revised visits those counts fell to 0, 0, 0 and 1. Both got 38 internal and 24 delivered routes, 4 masked stories, 48 final places, 12 unwanted starts and no complete groups. Coupling repaired fourteen routes relative to Reader without a route loss. Against Relay it added twelve new unwanted starts. Do not promote. CROSSWALK.md and crosswalkintent_* separate the earlier binary choice, competing routes and actual output on repeated inputs. Four tests verify the paired analysis and the corrected turn join. Local CPU, no new rental.
+
+## 2026-12-29 10:39:06 UTC • WORKORDER and SWITCHPLATELIVE • complete, with stronger familiar stories and failed rewording
+
+[Three matched starts](WORKORDER.md) with 640 updates and restart checks. Need changed masked development passes from Tool's 16/14/25 to 28/30/36 of 48. Across the repeated requests, 41 repairs and two losses, with 93/94 accepted stories carrying both a practised problem and ending. Zero strict reworded or separate-turn stories per start. Reproduced both SWITCHPLATELIVE controls missing from the first attempt to assemble the third report. The independent offline viewer check covered all 432 stories. Local, no charges, no model promotion.
+
+## 2026-12-29 10:32:20 UTC • SEESAW 2 and PARTITION 1 • two role signals fail to transfer
+
+Covariance after layer six at 4,096 updates completed 68/72 held groups on start 1 and 42/72 on start 2 in [SEESAW](SEESAW.md). The selected/rejected subscore fell from 20 to 0 of 24, with 36 unwanted decisions on the whole second panel. Product tied 42 on start 2. Four additional fits each reproduced ten resumed steps. In the independent [PARTITION](PARTITION.md) experiment the frozen Choice and Move margins lost 22 and 19 of 96 exchanges when all communication through the between-span covariance was removed. Voice gained five but tied displaced marks. No promotion. [SEAMARK](SEAMARK.md) examines a different failure, selecting which end of the route to report.
+
 ## 2026-12-29 10:13:46 UTC • SWIVEL 1 • exchanging the sources did not teach which voice to follow
 
 [Fresh replays and counts](SWIVEL.md) on Scope gave 540/529/541 correct decisions of 768 for Choice/Move/Voice. The introductions-only swap cut missed valid answers to 116 from 165 but raised wrong releases on waits to 111 from 63. Only 2/96 exchanges separated the instructions on both sides vs 25/30. Zero complete groups. Separately a third decision overruled 8/8 correctly ordered immediate-answer controls in Voice. The longer messages had only one such lookup in 2,304 trials. [ANTIPHON](ANTIPHON.md) and [PARTITION](PARTITION.md) test these failures separately. No change to the deployed candidate, no paid work.

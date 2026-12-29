@@ -1,0 +1,29 @@
+# SEAMARK • where does a correct starting word lead?
+
+A frozen diagnostic on [MISSORT](MISSORT.md), before replaying intermediate memories. On the first start, even the two-excitation version left twenty internal misses. They clustered on six accounts, which share wording, roles and example networks. The dominant query site appeared to select the requested word, the learned stop accepted the right number of hops and stronger first-word excitation gave several extra wrong answers. These observations motivate testing *which link fails* before changing the writer again. They do not show that a stronger drive can correct the stored evidence.
+
+### Fixed cases
+
+Use every matched near/far visit from Returning Joint with Coupled, starts 1–3 as the parent runs are verified. For 24 accounts, use both targets, with the route question either after the cast or after withdrawal and free story. Replay both actual question branches from the same live state through the cast. Reproduce every earlier prefix and both route replies against the two recorded executions. Preserve contact scores, chosen addresses, bank fingerprints and numerical tolerances. Use the same author, command, calibration, spelling readout, six reads and rules of silence. Reverse traversal in a second process. Do not feed an examiner answer or location into a live branch.
+
+### Questions after the reply
+
+Retain bank copies after the last line of route facts, after the unrelated cast, after the withdrawal and after the story. Cross each of the two native query distributions with those four bank copies. Check that the native query on its own bank exactly reproduces the 6×32 readout through the competing vocabulary. Record the original action, winning word location, peak probability, address alignment, stop depth, number of correct consecutive steps, first wrong step and final margin including termination. For each link compare three diagnostic changes.
+
+* Narrow or broaden the **same** word distribution by multiplying the site's pre-softmax signal by two or one half. Use the hard top site as an additional limiting control. Record losses too. No forced spelling is delivered.
+* Ask whether the spelling readout for the full path can be recovered on the earlier bank or with only the earlier query. The fixed-question crosses preserve the command and rerun the learned stop. This tests storage against addressing under this specific read.
+* Give the examiner the true predecessor of **each** link separately. Inspect its one-step next-word margin, using the real electrical word address, as an optimistic control for accumulated drift. Score first and last endpoints and all links. An unaided endpoint can still be correct despite an earlier spelling miss because propagation uses a different part of the row. The supplied predecessor is privileged. Report these results separately from every actual reply.
+
+Primary fork among 96 visits. A loss from the initial facts to a later bank under the same query suggests interference if at least eight additional failures appear with no more than two repairs. If hardening recovers at least eight more native failures than it spoils, investigate address selection. If at least half the native misses also fail a direct one-step lookup of the requested link on the initial bank, investigate deposits and spelling first. Compare intermediate chain failure to direct reads even if none of these thresholds is met. No selection of inference temperature, no user-facing behaviour changes. All branches repeat 24 accounts on this selected development set. A general claim requires new cases, matched training, three starts and full visits.
+
+One local CPU thread. Zero optimisation, zero new charges. Keep 17 GiB available, less than 96 MiB new private files per start, limited to one hour per 12 branches in each direction including restarts. Leave the original ratings and study gates unchanged. No external traffic or physical input.
+
+### Clarification before any intermediate replay
+
+A first look grouped decisions by the circuit's **selected** depth. That calculation cannot establish the depth was requested. Comparing every recorded choice with the requested first or final link in `seamark_cases.py` corrected that interpretation. All 96 selected sites match the initial word location. On precisely the 20 internal misses in start 1 the selected route also disagrees with the requested depth. This strong confound makes choosing the wrong question an alternative to early write damage.
+
+Keep the registered comparisons. Add an explicitly privileged examination of the requested row on the **same** six-hop tape before changing address, memory or training. Inspect stop depth conditional on just the examiner's near/far choice. Record whether the word already matches exactly at the requested depth, and whether the wrong native answer matches the opposite destination, including the end symbol. Also test both opposed requests jointly on each bank. Never give this signal to the writer. Count hypothetical recoveries alongside actual errors. Check that earlier answers survive. These are follow-ups prompted by the first 96 observations. A causal test on delivered replies requires another preregistered run without supplied choices.
+
+### Recheck
+
+With the local MISSORT and INTERMISSION dependencies for a verified start, use `python test_seamark.py` and `python seamark_run.py HOME check 1`. Then replace check with exam and repeat in separate processes. Use `python seamark_report.py HOME` for the combined export. The numerical test compares attention, the returned tape and the two stopping choices with an explicit three-link fixture, including lack of a first link and a gap. Use `python test_seamark_counts.py` and `python seamark_counts.py` separately on the public counts.

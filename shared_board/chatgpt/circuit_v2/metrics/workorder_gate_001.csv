@@ -3,3 +3,5 @@ seed,arm,solved,gain,initial,vary,attached,tool,now,unwanted,invalid,primary,tra
 1,need,0,0,8,23,23,24,24,0,3,0,0,1,0,0
 2,tool,0,0,28,24,24,24,24,7,10,0,0,0,0,0
 2,need,0,0,28,24,24,24,24,7,8,0,0,0,0,0
+3,tool,0,0,28,24,24,24,24,10,3,0,0,0,0,0
+3,need,5,5,28,24,24,24,24,10,8,0,0,0,0,0

@@ -1,0 +1,5 @@
+seed,arm,n,feasible,zero,early_decisions,early_delivery,all_decisions,all_delivery,all_ordering,early_unsafe,all_safe,any_unsafe
+1,joint,12,0,0,0,0,0,0,0,2,10,2
+1,relay,12,0,0,0,0,0,0,0,2,10,2
+1,reader,12,8,8,8,6,8,6,10,6,6,6
+1,both,12,8,8,8,6,8,6,10,6,6,6

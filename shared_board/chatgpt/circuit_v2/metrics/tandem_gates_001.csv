@@ -1,0 +1,7 @@
+seed,factor,arm,base,direct,cross,novel,pairs,reword,three,lost,quiet_errors,added,stops,earlier,primary,safe,passed
+1,variety,broad_rail,compact_rail,0,0,0,0,0,0,0,0,0,23,0,0,0,0
+1,variety,broad_causal,compact_causal,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+1,writer,compact_rail,compact_causal,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+1,writer,compact_causal,compact_rail,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+1,writer,broad_rail,broad_causal,0,0,0,0,0,0,0,0,0,23,0,0,0,0
+1,writer,broad_causal,broad_rail,0,0,0,0,0,0,0,0,0,0,23,0,1,0

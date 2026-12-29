@@ -1,0 +1,11 @@
+seed,course,arm,isolated,live,gained,lost,low,go,wrong,new,vs_control,vs_sweepcov,vs_middle,eligible
+1,opening,control,34,34,0,0,1,100,33,0,0,23,5,0
+1,opening,sweep,24,24,0,0,0,85,23,0,-10,13,-5,0
+1,opening,sweepcov,11,11,0,0,0,81,85,0,-23,0,-18,0
+1,opening,middle,35,29,3,9,3,81,11,8,-5,18,0,0
+1,opening,middlecov,29,21,0,8,4,102,78,20,-13,10,-8,0
+1,returning,control,34,34,0,0,1,100,33,0,0,23,6,0
+1,returning,sweep,24,24,0,0,0,85,23,0,-10,13,-4,0
+1,returning,sweepcov,11,11,0,0,0,81,85,0,-23,0,-17,0
+1,returning,middle,35,28,1,8,3,77,13,9,-6,17,0,0
+1,returning,middlecov,32,14,0,18,0,102,93,38,-20,3,-14,0

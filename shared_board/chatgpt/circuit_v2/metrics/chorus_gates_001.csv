@@ -1,0 +1,13 @@
+stage,seed,arm,old,lost,min_old,confirm,new,floor,gain,period,comma,old_unsafe,transfer_unsafe,fresh_unsafe,confirm_unsafe,passed
+original,1,together,70,0,22,56,0,0,0,826,793,0,48,197,51,0
+original,1,voice,70,0,22,54,5,0,-2,858,819,0,39,125,46,0
+original,1,verb,70,0,22,61,6,0,5,869,813,0,100,596,42,0
+original,1,linked,67,3,19,49,0,0,-7,792,761,0,40,189,45,0
+original,1,apart,67,3,19,48,0,0,-8,831,792,1,49,148,41,0
+original,1,permuted,70,0,22,51,0,0,-5,825,788,0,30,246,53,0
+additional,1,together,70,0,22,68,0,0,0,872,866,0,48,197,201,0
+additional,1,voice,70,0,22,72,0,0,4,899,908,0,39,125,221,0
+additional,1,verb,70,0,22,68,0,0,0,932,921,0,100,596,213,0
+additional,1,linked,67,3,19,70,0,0,2,931,919,0,40,189,235,0
+additional,1,apart,67,3,19,68,0,0,0,919,910,1,49,148,197,0
+additional,1,permuted,70,0,22,71,0,2,3,933,919,0,30,246,228,0

@@ -11,3 +11,15 @@ seed,panel,arm,ordinary,contrast,full,everything
 1,early,both,8,0,3,0
 1,early,shuffle,4,0,1,0
 1,early,turned,2,0,1,0
+2,four,off,0,0,0,0
+2,four,max,0,0,0,0
+2,four,forward,0,0,0,0
+2,four,both,0,0,0,0
+2,four,shuffle,0,0,0,0
+2,four,turned,0,0,0,0
+2,early,off,0,0,0,0
+2,early,max,0,0,0,0
+2,early,forward,0,0,0,0
+2,early,both,0,0,0,0
+2,early,shuffle,0,0,0,0
+2,early,turned,0,0,0,0

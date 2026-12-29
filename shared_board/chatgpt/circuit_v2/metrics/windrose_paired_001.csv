@@ -1,0 +1,6 @@
+seed,factor,arm,base,before,after,repairs,spoils,gain,new_gain,transfer_gain,fresh_gain,lost_old,recovered_old,quiet_before,quiet_after,introduced,removed,supports
+1,signed,signed,crossed,41,14,0,27,-27,0,-30,-39,0,2,278,740,535,73,0
+1,signed,signed,positive,11,14,3,0,3,0,3,0,0,0,746,740,3,9,0
+1,turn,turn,crossed,41,48,11,4,7,0,4,-1,0,0,278,278,62,62,0
+1,turn,turn,positive,11,48,41,4,37,0,37,38,2,0,746,278,90,558,0
+1,turn,turn,clock,44,48,8,4,4,0,3,-1,0,0,273,278,63,58,0

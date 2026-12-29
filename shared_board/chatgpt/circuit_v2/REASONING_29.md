@@ -43,3 +43,11 @@ Before letting the new decision influence the author, check the original command
 For story learning, compare the same teacher sequences in an electrical and a causal Transformer control. Count differences in inherited practice, alphabet, compute and exposure. Keep the spelling, cancellation and selective rehearsal tests. Recover a pre-note control where possible, then test whether removing incidental note practice changes both requested notes and interrupted stories. Preserve [earlier planning and proposal controls](REASONING_28.md). An alternative idea matters only when the request survives, a workable action is proposed and the ending follows from that action.
 
 See the [running ledger](LEDGER.md) for per-start results, failures and pending checks. No change to device access or model scale.
+
+## What another 1,920 updates changed
+
+[BACKLOT](BACKLOT.md) on the first start raised earlier direct visits from 5 to 19 of 24 on the smaller course, from 0 to 13 on the larger one. The larger course went from zero to one new direct visit and from zero to zero on the new rewordings. At the later checkpoint 10/24 and 20/24 earlier cancellations passed, respectively, with 10/24 and 15/24 on new requests. These counts include the later question about the other place. Keep failed starts and whole visits. One plausible reading of a clock signal is weak evidence of learning a new way to solve a problem.
+
+[TANDEM](TANDEM.md) makes the comparison between two fresh writers on the same 640 batches, including every story pair and all the other tasks. It controls for prior weights, parameters, examples and vocabulary across the two architectures. The causal decoder's live history grows with the number of tokens. Its compute and memory must be reported separately. Compare it to the electrical Rail only in this fresh setting.
+
+In the first [WINDROSE](WINDROSE.md) comparison, rotating a pair of voltages with an adjustment conditioned on input gave 48/120 complete groups against 41 for Crossed. Both got 0/40 groups on fresh commands. Allowing a sign reversal did not elicit a negative coefficient on the measured words. Neither establishes that the original positive retention is the reason a finite instruction fails. Keep the simpler controls, and check whether better teaching transfers to real replies and safe silence before revising the core.

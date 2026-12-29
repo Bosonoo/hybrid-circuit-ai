@@ -2,6 +2,34 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 03:54:46 UTC • TANDEM • paired practice and scoring checks before fit
+
+The first local replay used the existing 52M alphabet for 640 updates on each course, matching 918,528 padded positions, 658,798 live, 151,294 answer labels and 168 substituted pairs. Small CPU tests checked gradients, masked causality, independent streams, continuation, voluntary stops, truncation, exact restart inputs and pass conditions including spoils. The CPU environment initially lacked the tokenizer. Retested with the existing tokenizer library. On both courses the first distinct practice piece exists on all 240 pairs after 12–19 common pieces. These are harness checks. The two new 51,788,800-coefficient writers will start fresh. No prior answer, guided prefix or alternative enters a free visit. Continued local work only, USD 0 incremental.
+
+## 2026-12-29 03:44:15 UTC • WINDROSE 1 • a small benefit of input-dependent turn, no signed reversals
+
+Resumed the independent reverse process, verified retained blocks, reproduced all receipts and ran the public recount. Confirmation groups (120) for Crossed, Positive, Signed, Clock and Turn were 41, 11, 14, 44, 48. New commands (40) zero in each. No signed-negative coefficient on 485,008 examined positions per variant across four panels, no rotating variant had a single-step cosine below zero. This does not rule out a larger accumulated turn or a benefit from learning a different operator.
+
+Turn versus Clock made eight repairs and spoiled four whole confirmation groups. Across all quiet decisions it introduced 63 errors and removed 58. Turn versus Crossed gained seven and traded 62 quiet errors each way. Cutting Turn's message-dependent rotation at test cost 65 originally correct confirmation commands and repaired 18. A test pause paid for four repairs with 21 spoils. In [VOICEPRINT](VOICEPRINT.md) Turn ranked both changes of source in 476 of 480 groups versus Clock 463. Neither passed. The extra rotation influences decisions, but these results do not justify using it. No change to the deployed loop or to safety gates. Local USD 0.
+
+[TANDEM](TANDEM.md) paired fresh-model control prepared. CPU fixture checks passed for both transitions, including output and gradient agreement, future masking, inactive rows and independent streams. First-start exposure proof on both courses matches the original 918,528 positions, 658,798 active and 151,294 supervised answer pieces. Training and evaluation still pending. Earlier work continues.
+
+## 2026-12-29 03:44:15 UTC • BACKLOT 1 • more practised stories, one disputed new visit
+
+Both 2,560-update authors reproduced identical histories in a second process. Compact 19,360 steps and 362/340 seconds forward/reverse, Broad 19,188 and 348/359 seconds. Both peaked at 80 °C. [BACKLOT](BACKLOT.md) used a frozen earlier comparison and one extended course. All 407 newly scored cards were read by an independent masked AI reviewer, 176 identical earlier ratings reused, zero conflicts. This is a judgement on synthetic tasks. These are repeated accounts and tests. See `backlot_grade.py`, [the private-results viewer](backlot_reader.py) and `test_backlot_reader.py`. Local rendering passed 2,688 displayed-history checks. No answer selection, retries, optical or device interventions contributed.
+
+|Family and request|Compact complete /24|Broad complete /24|Both goals /12 in Compact and Broad|
+|---|---:|---:|---:|
+|Earlier direct|19|13|7 and 5|
+|Earlier reword|3|3|0 and 0|
+|Earlier cancel|10|20|3 and 8|
+|New direct|0|1|0 and 0|
+|New reword|0|0|0 and 0|
+|New cancel|10|15|4 and 5|
+|Explicitly impossible|0|0|0 and 0|
+
+First-cycle Direct visits were 5 and 0 earlier, 0 and 0 new. All 19 earlier Compact passes still used the earlier situation wording under the overlap check. Four of 13 earlier Broad passes had no matching registered problem and effect pair. This is insufficient for a novelty claim. Broad on the 24 new direct requests kept 18 sets of names, tools and places, two purposes, one effect and all 24 later short answers. The single full success (item 16, card 192) involved a clock signalling a change. The transition from sleeping to going home is doubtful. Keep the primary judgement unchanged, and zero novel-goal and zero complete pair outcomes. No improvement qualification or promotion. Local USD 0.
+
 ## 2026-12-29 03:29:16 UTC • VOICEPRINT • the first writer signal followed changes to both quotes
 
 [VOICEPRINT](VOICEPRINT.md) applied to the five replay-verified FOURFOLD 1 readouts. Archived requests, no new fits. Each group of eight keeps both command wordings at their original positions. The source of authority changes independently of the two quote polarities. Count a group only if all eight decisions are right.

@@ -7,3 +7,5 @@ seed,arm,cycle,guided,practice,direct,pairs,reword,known,unseen,cancel,withdraw,
 1,last,2,0,3,2,0,1,0,0,2,32,0,0
 1,last,3,0,16,9,1,1,2,0,4,31,0,0
 1,last,4,11,25,18,7,0,7,0,4,30,0,0
+2,full,1,0,0,0,0,0,0,0,24,48,0,0
+2,last,1,0,0,0,0,0,0,0,24,48,0,0

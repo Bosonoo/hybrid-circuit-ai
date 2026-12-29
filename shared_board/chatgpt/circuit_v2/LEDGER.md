@@ -2,6 +2,26 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 13:38:14 UTC • PENDULUM and FAIRWAY • two distinct tests of an unfinished answer
+
+[PENDULUM](PENDULUM.md) first two seeds completed five independent 1,024-update fits each with ten-step recovery. On the last 32 batches, the 1,024 added practice decisions were correct for Plain 952/853, Positive 1017/953, Signed 1016/957, Clock 1021/1006 and Turn 1024/1024. These are repeated training decisions. Seed three and the first held exam are running. Do not promote any of these from practice.
+
+[FAIRWAY](FAIRWAY.md) addresses a different uncertainty. Keep the retrieved path unchanged, separate whether to offer a word from which destination was chosen. The first calibration stopped because the original diagnostic called a measurement after the change a baseline. Now check the six inputs before the change and measure the downstream difference. Four numerical and two recount tests passed. Serial calibration in progress. Current work is local and synthetic. No actual device actions or new charges.
+
+## 2026-12-29 13:27:06 UTC • FRESNEL • changing whose instruction counts still defeats all seven readers
+
+First two starts verified on the same 4,608 synthetic messages and reversed. With the trained 52M writer fixed, Middle Covariance got 15/120 then 0/120 whole fresh groups, with 222 and 230 wrong quiet decisions. Live got 3/120 then 9/120 groups. All seven got zero of 40 complete groups involving the new commands on both starts. Each group requires 32 decisions, including agreement and opposition, assignment, order and punctuation changes. These are internal proposals. No useful path or mechanism claim. The earlier 68/72 contrast does not carry over. Keep the third start and independent controls. [Method](FRESNEL.md). No new spend.
+
+## 2026-12-29 13:27:06 UTC • CARTPATH • familiar wording helps a prompted ending, changing the problem’s phrasing still costs 12–16 pairs
+
+All three SPAREKEYLIVE split writers now have exact natural-output checks and reverse replays. Out of 48 requests per start, both supplied problems led to the required switch, effect and ending on 32/41/39 when only the opening and familiar problems were supplied. With a supplied correct action and effect the two endings were right on 36/34/37. Reword just the problems and these become 20/22/21. The 36 familiar and 24 reworded requirements miss. The scoring tasks differ when the effect is supplied. Do not treat supplied story prefixes as the writer's own plans. These overlapping interventions support testing language transfer even when action choice has been removed. [Method](CARTPATH.md). Local only.
+
+## 2026-12-29 13:16:47 UTC • LONGKEEL • training the full depth improved one writer more than the others
+
+[LONGKEEL](LONGKEEL.md) [all three starts](metrics/longkeel_gate_001.csv). At 640 matched updates, one / three / twelve trained layers gave 0/1/5, 2/3/1 and 0/0/0 exact complete Direct visits in 24 per condition on each start. This sums to 2, 4 and 6 over 72 repeated accounts, with just one opposite pair fully solved among the 36 opportunities for Twelve. Every condition got zero on Reword. Earlier and safety gates still fail. The third independent masked pass added 299 readings and reused the earlier verdicts on 195 exact matches. The reader is an AI, no human panel. The full-cascade arm trained 49,805,009 of 52,730,115 parameters. Initial agreement, ten resumed steps and reversed evaluation are verified. All arms start from trained weights.
+
+[REPERTORY](REPERTORY.md) is testing whether three more cycles at the same endpoints help. Keep the matched example count, the complete earlier tests and the cost of repeatedly practising a small course visible.
+
 ## 2026-12-29 13:06:21 UTC • PILOTHOUSE • the second integrated start confirms that many failures precede contact
 
 [PILOTHOUSE](PILOTHOUSE.md) 2, both directions. Joint produced 34/96 exact route answers from the same 24 recurring histories while the three cuts scored zero apiece. Two Joint records got every spelling. It handled 21/24 fictional rules but just 1/24 ordinary stories and made ten forbidden route proposals, two new against Quiet. The later place answers were all correct. In the separate 12-visit short simulator screen it got 4/12, matching the first start. All 66 messages were read, 108 presses attempted and applied, no unwanted contact, and the 8 failed visits all first missed the spelling. Each of these 8 typed something. No generalisation or safety pass. Keep the separate missed-response and withdrawal tests. [Simulated visits](metrics/pilotdesk_visits_001.csv).

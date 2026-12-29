@@ -6,3 +6,10 @@ seed,arm,fresh,new,minimum,references,quiet_failed,period,comma,evidence,absolut
 1,middleboth,0,0,0,0,667,300,335,-1,0
 1,middlelive,3,0,0,2,276,543,540,0,0
 1,middlereverse,0,0,0,0,1821,466,476,-1,0
+2,sweepcov,0,0,0,0,757,697,719,-1,0
+2,middle,3,0,0,0,607,434,489,-1,0
+2,middleproduct,0,0,0,0,1185,499,670,-1,0
+2,middlecov,0,0,0,0,230,565,431,0,0
+2,middleboth,0,0,0,0,461,554,488,-1,0
+2,middlelive,9,0,0,0,357,597,584,0,0
+2,middlereverse,0,0,0,0,1656,503,498,-1,0

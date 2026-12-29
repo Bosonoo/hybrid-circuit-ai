@@ -5,3 +5,6 @@ seed,part,n,both,either,inverse,same,correct,either_missing,same_as_blank,change
 2,start,48,41,48,0,5,41,2,5,46
 2,close,48,34,48,0,6,34,5,5,42
 2,new,48,22,44,1,11,22,7,9,38
+3,start,48,39,47,0,6,39,3,4,43
+3,close,48,37,46,0,8,37,3,4,39
+3,new,48,21,47,0,19,21,8,13,29

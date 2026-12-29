@@ -7,3 +7,11 @@ seed,panel,arm,ordinary,contrast,full,everything
 1,early,carry,6,0,3,0
 1,early,turned,2,0,1,0
 1,early,immediate,8,0,4,0
+2,four,off,0,0,0,0
+2,four,carry,0,0,0,0
+2,four,turned,0,0,0,0
+2,four,immediate,0,0,0,0
+2,early,off,0,0,0,0
+2,early,carry,0,0,0,0
+2,early,turned,0,1,0,0
+2,early,immediate,0,0,0,0

@@ -1,0 +1,8 @@
+seed,arm,fresh,new,minimum,references,quiet_failed,period,comma,evidence,absolute
+1,sweepcov,0,0,0,0,751,470,443,-1,0
+1,middle,0,0,0,0,977,482,584,-1,0
+1,middleproduct,11,0,0,3,783,612,659,-1,0
+1,middlecov,15,0,0,12,222,651,630,0,0
+1,middleboth,0,0,0,0,667,300,335,-1,0
+1,middlelive,3,0,0,2,276,543,540,0,0
+1,middlereverse,0,0,0,0,1821,466,476,-1,0

@@ -70,3 +70,22 @@ From this directory, `python -I -B barter_partial.py` checks the numeric release
 The other three conditions passed the CPU smoke checks. Use `barter_train.py HOME 1 random pre` then `barter_train.py HOME 1 random fit` under the registered accelerator environment in separate processes, followed by the exam and repeat commands above using that arm. Repeat for Aux and Serial with lower-case arm names. Include all completed arms cumulatively in subsequent reports. Run `barter_exchange.py HOME 1 swap exam` and then `repeat` only after the ordinary unaided trials for that arm. No run bypasses a resource check.
 
 An [exploratory consistency check](metrics/barterpartial_consistency_001.csv) takes both transfer directions together, holding each voice and introduction fixed. On the matched subset of ten worlds with both question styles, Fork retrieved both quantities in both directions and both styles in 19/40 groups. The two roles survived that test in 1/40 groups. That same group was the only one with all four facts in both directions and both wordings. Even scoring just one specified participant, neither writer gave the correct amount under both directions in any of the 88 available pairs for either participant. This points to two distinct teaching problems. Who gained must survive a change of wording. The answer must also change appropriately when the parties change.
+
+## What the two training traces establish
+
+[Step-level recount](barter_bound.py) · [Summary](metrics/barterbound_summary_001.csv) · [Checks](test_barter_bound.py). Exploratory analysis after inspecting the first start. This uses the logged mixed vocabulary winners on the intact practice questions during optimisation. The extra branches used for intervention, a serial course with preceding replies, and the ordinary held exam are all excluded from this calculation.
+
+Each update presents two situations. In each, two otherwise identical accounts exchange the people who give and receive. Each of two independent role questions therefore has opposite answers across the two accounts. There are four such pairs. There are also four pairs asking for the resulting number for a given person. Initial and transferred quantities stay the same.
+
+For one question pair, consider the first **different** target piece, including the stop if one answer is the prefix of the other. Correct prefixes are identical until then. If the prediction at that point is unchanged between the two directions, the writer misses at least one target. A policy giving an identical prediction in each pair therefore makes at least four piece errors in the group per step, even with perfect operands, prefixes and stops. The reverse implication fails. A model can make very different predictions and still miss both. If there are E errors, at least max(0, 4 − E) pairs had both target sequences fully right under teacher prefixes, and at least max(0, 2 − E) entire situations did. For the detail group we charge all operand mistakes against this bound too.
+
+| Start 1, updates 561–640 | Correct pieces | Ceiling with unchanged predictions on the opposite pairs | Steps above their own ceiling | Minimum fully correct pairs out of 320 |
+|---|---:|---:|---:|---:|
+| Fork, roles and operands | 3,236/3,380 | 3,060 | 73/80 | 180 |
+| Swap, roles and operands | 3,235/3,380 | 3,060 | 72/80 | 179 |
+| Fork, final counts | 1,154/1,596 | 1,276 | 0/80 | 0 |
+| Swap, final counts | 1,156/1,596 | 1,276 | 0/80 | 0 |
+
+Across the full 640 updates Fork and Swap exceeded their respective per-step ceilings 458 and 459 times for detail, 6 and 8 times for the applied counts. The count group involved 12,614 supervised pieces in each run. It had 8,770 and 8,771 correct respectively. A model could learn order cues sufficient for the role questions and still pick a single number when asked about either person. The trace does not give exact free-answer rates, imply a complete absence of numerical skill, or settle the effect of Swap in a new situation. Bound checks use the same repeated situations as practice and the model changes between batches.
+
+Run `python -I -B barter_bound.py` for the public tally, or append HOME to verify the original course, branch logs and step-100 and step-640 file hashes. Parallel fits, frozen-basis controls and generalisation still need separate assessment.

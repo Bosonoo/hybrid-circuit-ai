@@ -22,6 +22,21 @@ python -I -B barter_partial.py
 
 A 29 December 2026 UTC check of a limited historical recovery inventory covered 805 files in 134 folders. Of these, 333 local recovery copies matched their expected sizes and SHA-256 digests. The checked recovery folder lacked 472 listed files, comprising 303 measurements, 45 states, 36 generated outputs, 25 weight files, 23 configurations, 20 receipts and 20 learning records. These are file counts. A missing copy can prevent exact restoration even when the public score can still be recounted. Earlier inventory statements describe their original collection dates.
 
+**Recovery update, 29 December 2026 at 18:12 UTC.** Reconstruction from fixed source tables recovered 22 CROSSORDER records and six AUTHORSHIP training logs. All 28 matched the original sizes and SHA-256 digests. The verified count rose to **361 of 805**. The 444 outstanding files include 25 weight files and 306 files previously indexed in the measurement tables. These categories can overlap. The recovered records do not establish that a complete model can be restored.
+
+### Refresh the archive
+
+1. Record the current GitHub tip of `codex/circuit-v2` and confirm it is an ancestor of the local branch. Check the entire index and working tree, including ignored and untracked files. Review each unpublished commit and the proposed changes for private material under the [shared board rules](../../README.md). Keep stopped trials, failed tests, pending controls and per-study cutoffs explicit.
+2. From this directory, run `python -I -B publication.py index`. Review the regenerated experiment and ledger indexes. Stage only the reviewed files in this directory. Run `python -I -B publication.py inventory` and stage the updated `PUBLIC_FILES.csv` and numbered `metrics/public_files_*.csv` lists. The inventory reads the staged tree. Repeat the inventory step if any other staged file changes.
+3. Check `git diff --cached --check`, the complete staged diff and the staged tree ID from `git write-tree`. After committing, verify the commit against that tree and run `python -I -B publication.py verify --ref HEAD`. For an authorised fast-forward publication, recheck the remote tip first and confirm the GitHub commit, tree and inventory hashes afterwards. Verify by commit ID if work has continued since the cutoff.
+
+For a smaller Git working set, the archive maintainer can apply the following options to a single Git command. They limit individual caches and the number of packing threads. Total memory use also depends on the repository and concurrent programs.
+
+```text
+-c pack.threads=1 -c pack.window=8 -c pack.windowMemory=8m -c pack.deltaCacheSize=4m
+-c core.packedGitLimit=16m -c core.packedGitWindowSize=4m -c core.deltaBaseCacheLimit=4m
+```
+
 ## How to read the results
 
 * [Registered tests](PROTOCOL.md), [early measurements](RESULTS.md), [reproduction commands](COMMANDS.md), [assumptions by checkpoint](BY_CHECKPOINT.md) and [model comparisons](COMPARE.md) cover the released 5M starting point, sensor and motor work, controls, negative results and changes of task. Use the numbered seeds and the denominators in the linked tables. Different seeds can see the same layouts.

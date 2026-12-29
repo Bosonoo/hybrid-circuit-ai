@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 18:00:18 UTC • BARTER • how early does the arithmetic gap appear?
+
+On the first two training traces, the last 80 batches beat the limit for unchanged decisions across role reversals on 73 and 72 batches for the role and quantity group. Neither exceeded it on a single one of those 80 batches asking for the resulting amounts. Over all 640 batches at least 988 and 997 of the 2,560 practice role pairs had both answers correct under the supplied prefixes. The corresponding lower bounds for count pairs are 6 and 8. These are minimum guarantees from the total mistakes per step. They can be loose, especially when the model often gives unrelated numbers. [Method, denominators and limitations](BARTER.md#what-the-two-training-traces-establish) and [public recount](barter_bound.py). Both earlier and later checkpoint hashes and the ten-step overlaps matched. Four tests passed. No additional training or use of held cases.
+
+[RETIME Gate](retime_gate.md) compared actual paired earlier responses using first-read evidence. Withholding seven spurious signals left five unwanted replies. Another four replies occurred despite a quiet command. Correct active answers held at 34/96 per start, and only the second start improved on unknowns. The unchanged first start fails the two-start criterion. This offline comparison does not establish the effect of timing inside a running model.
+
 ## 2026-12-29 17:49:01 UTC • Two independent checks • interpreting feedback and declining unknowns
 
 [TUTORBENCH](TUTORBENCH.md) used a local 49,907-parameter synthetic Transformer as a training tutor, absent at the independent exam. In 32 frozen student histories, immediate retries yielded 13 correct after live hints, 14 with fixed hints, 8 with hints from another attempt and 9 with no informative hint. All four gave 11 correct at the delayed check. The live and fixed hints were identical in 27 histories. The test overlaps the teacher's encoded practice prefixes. Four 16-update student fits exist. Fresh verification and the reserve remain outstanding at the storage cutoff. No evidence here that responsiveness improves unaided generalisation.

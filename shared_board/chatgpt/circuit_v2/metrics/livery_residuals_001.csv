@@ -11,3 +11,10 @@ seed,arm,family,frame,verb,j,axis,decision,gap,lead,delta_gap,delta_lead
 2,close,choice,8,16,4,last_go,0,1525056,1525056,-1,-1
 2,shift,speaker,1,13,1,last_wait,1,4628437,-4628437,-1,1
 2,shift,time,9,12,6,last_go,0,251914,251914,1,1
+3,close,time,9,12,6,last_wait,1,1350984,-1350984,1,-1
+3,shift,time,6,6,6,last_go,0,2105076,2105076,1,1
+3,shift,time,9,12,6,last_go,0,2721342,2721342,-1,-1
+3,shift,choice,8,16,4,first_wait,0,11875,11875,-1,-1
+3,level,time,6,6,6,last_go,0,3514021,3514021,-1,-1
+3,level,speaker,1,13,1,first_go,0,4803889,4803889,-1,-1
+3,level,choice,8,16,4,first_wait,1,10507379,-10507379,1,-1

@@ -3,3 +3,7 @@ seed,panel,arm,control,full,delta,lost,follow,lead,cut,helpful,dominant
 1,four,association,12,20,-2,1,1,-21,1,0,0
 1,scatter,writer,13,20,18,0,0,18,20,1,1
 1,scatter,association,13,20,0,0,0,-18,2,0,0
+2,four,writer,17,16,15,1,0,14,15,1,1
+2,four,association,17,16,1,0,0,-14,1,0,0
+2,scatter,writer,22,13,12,1,0,12,13,1,1
+2,scatter,association,22,13,0,1,0,-12,1,0,0

@@ -1,0 +1,19 @@
+# OVERTONES • separate the live instruction from other influences on the decision
+
+A secondary analysis of the two frozen [VOCATIVE](VOCATIVE.md) and [BARLINE](BARLINE.md) readouts. Before reading the fully crossed margins. The earlier 24 both-new choice groups on VOCATIVE 1 already showed that Middle could rank the right choice in both orders, while making all four decisions correctly in only four groups. These remaining families share some of those inputs. Preserve the original scores and gates.
+
+* Use the four decisions about each base request in the same order as DIALECT. Last active, last withdrawn, first active, first withdrawn refer to the position of the selected author's words. Switching only the selection or the words can reverse the right answer. The lead L is one million times log probability of writing minus log probability of remaining quiet, rounded to an integer. The policy may also choose a route. Keep these errors even where L looks right.
+* Decompose the four leads into mean b, active contrast a, order bias p, and change of contrast with order r. In the first presentation the two leads are b + p ± (a + r), in the second b − p ± (a − r). Check reconstruction exactly at the stored resolution. A positive contrast in both orders requires a > |r|. The two margins must ALSO straddle zero to choose correctly on this binary projection. Equivalently a + r > |b + p| and a − r > |b − p| for strict decisions. Preserve zeroes and nonbinary decisions separately.
+* Each introductory frame and separator has 6 command pairs × 24 openings × 2 orders, each with two decisions. Decompose the mean squared midpoint across these 288 pairs into the constant, command, opening, order and interaction terms by orthogonal contrasts. Do the same for the signed active contrast. Verify every sum. This is a balanced repeated design. The numerical components need no assumption that the responses are independent.
+* How far could a corrected offset go? As an **examiner only** test remove the average midpoint on the other 23 openings for this command pair and order. Separately remove the average on the other five commands for this opening and order, or on all other commands and openings at the same order. These use groups of test messages and known correspondence. Never use them to answer a request or claim unaided scores. Compare against no correction and a perfect within-pair offset. Count improved and spoiled groups and individual go and quiet failures. Zeroes fail on either side. No grade or training uses these results.
+* If the command contributions dominate the opening contributions and transferred offsets from other openings correct at least 24 net groups of 144 in each of the two original held choice frames at period, prioritise teaching the readout to separate command polarity from selection. If the contrasts are often reversed even with perfect centring, additional teaching of meanings is necessary. Retain all 11 frames, comma, withheld words, repeated starts and absolute safety criteria for any subsequent fit. Reuse matched receipts. No training, allocation, data transfer or device access.
+
+    python -I -B overtones.py test
+    python -I -B overtones.py HOME
+    python -I -B overtones.py verify
+
+The middle command checks paired private VOCATIVE records against the public readout fingerprints. It adds the BARLINE comparisons as their public records arrive. The final command uses only public tables.
+
+## Other references
+
+Apply the same secondary contrasts to [SEESAW](SEESAW.md) and [LECTERN](LECTERN.md) when their original replays are available. Verify the repeated controls by full observation, request and decision hashes. A refit of Middle Covariance must match before omitting it as a duplicate. This extends a retrospective summary. It cannot change either study's gates.

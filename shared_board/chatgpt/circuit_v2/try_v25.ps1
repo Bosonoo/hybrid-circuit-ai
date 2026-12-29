@@ -5,12 +5,12 @@ param(
     [string]$Python = (Join-Path $HOME '.venvs/hybrid-circuit-cpu/Scripts/python.exe'),
     [string]$TokenizerLibrary = (Join-Path $HOME '.venvs/hybrid-circuit-gpu/Lib/site-packages'),
     [ValidateRange(1,3)][int]$Seed = 1,
-    [ValidateSet('Routes','Mixed')][string]$Course='Routes',
+    [ValidateSet('Routes','Mixed','Forward')][string]$Course='Routes',
     [switch]$Check,
     [switch]$Layout
 )
 $ErrorActionPreference='Stop'
-$Course=if($Course -eq 'Routes'){'Routes'}else{'Mixed'}
+$Course=if($Course -eq 'Routes'){'Routes'}elseif($Course -eq 'Forward'){'Forward'}else{'Mixed'}
 $ScriptPath=Join-Path $PSScriptRoot 'companion_room.py'
 $Run=if($Course -eq 'Routes'){'v2pilothouse29'}else{'v2proscenium29'}
 $Private=Join-Path $Inputs "$Run/$Seed"
@@ -19,8 +19,11 @@ $Required=@($ScriptPath,$Python)
 if(!$Layout){
     $Checks=if($Course -eq 'Routes'){@('optical.json','visit0_exam.json','visit0_repeat.json')}else{@('front.json','front0_exam.json','front0_repeat.json')}
     $Required+=@('desk.pt','sealed.json')+$Checks | ForEach-Object {Join-Path $Private $_}
-    if($Course -eq 'Mixed'){
+    if($Course -ne 'Routes'){
         $Required+=@('desk.pt','sealed.json') | ForEach-Object {Join-Path $Inputs "v2pilothouse29/$Seed/$_"}
+    }
+    if($Course -eq 'Forward'){
+        $Required+=@('verified.json','neutral_0.json','exam_0.json','repeat_0.json') | ForEach-Object {Join-Path $Inputs "v2gangway29/$Seed/$_"}
     }
 }
 foreach($File in $Required){

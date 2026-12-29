@@ -11,8 +11,9 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from bandstand_room import line,ui,torch,pin
 import pilotdesk_run as pilot
 import frontrow_run as front
+import gangway_run as forward
 
-AVAILABLE={"Routes":pilot,"Mixed":front}
+AVAILABLE={"Routes":pilot,"Mixed":front,"Forward":forward}
 
 
 def episodes(i,study):
@@ -30,9 +31,9 @@ def episodes(i,study):
         title=labels[row["scene"]]+f"   /   {n:02}"
         if row["key"]:title="Mixed   /   "+title
         add(title,row["turns"])
-    if study is front:
+    if study in (front,forward):
         # First pick is the first mixed desk evaluation. The same visit bank
-        # is available on both checkpoints for voluntary comparisons.
+        # is available with every option for voluntary comparisons.
         records.insert(0,records.pop(12+front.cases.optical()[0]))
     assert len(records)==len({x["name"]for x in records})==108
     # Explicit scope challenges for the deployed course. These are prompts to
@@ -51,7 +52,7 @@ def episodes(i,study):
 
 def opening(i,study):
     if study is pilot:return pilot.cases.pictures()[0]
-    assert study is front
+    assert study in (front,forward)
     return front.pictures(i)[0]
 
 
@@ -64,6 +65,14 @@ def schedule(study,k):
 
 
 def receipt(h,i,study):
+    if study is forward:
+        parent,_=receipt(h,i,front)
+        # Only check records. None of the prompts or recorded replies initialise a live state.
+        assert (h/forward.ROOT/str(i)/"verified.json").is_file()
+        cfg,runs=forward.validated(h,i)
+        assert cfg["author"]==parent["model"]and cfg["pack"]==parent["package"]
+        assert cfg["reference"]==parent["reference"]and cfg["mode"]=="forward"
+        return parent,runs[0][0]["proof"]["turns"]
     doc=study.proof(h,i)
     d=study.folder(h,i)
     meta=study.read(d/("optical.json"if study is pilot else"front.json"))
@@ -86,12 +95,17 @@ def load(h,i,study):
     return actor,pixels,turns
 
 
+def context(study,actor):
+    if study is forward:return forward.branch(actor,"forward")
+    return study.sim.model.routed(actor.author.net,"slow")
+
+
 def worker(h,i,arm,tasks,notices,frames,stop,shutdown):
     study=AVAILABLE[arm]
     try:
         with torch.no_grad():
             actor,pixels,_=load(h,i,study)
-            with study.sim.model.routed(actor.author.net,"slow"):
+            with context(study,actor):
                 before=ui.room.load
                 try:
                     ui.room.load=lambda *_:(actor,pixels)
@@ -114,7 +128,7 @@ def check(h,i,study,choices):
     messages=choices[0]["turns"]
     assert [x[1]for x in messages]==[y[1]for y in rendering]
     start=study.identity(actor)
-    with study.sim.model.routed(actor.author.net,"slow"):
+    with context(study,actor):
         for j,((_,m),ref)in enumerate(zip(messages,turns,strict=True)):
             assert rendering[j][2]==schedule(study,j)==ui.room.settings(j)
             r=tester.turn(m,stop,show)
@@ -146,7 +160,7 @@ def main():
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
     torch.use_deterministic_algorithms(True)
-    assert ui.bench.Desk is ui.room.bench.Desk is study.Desk
+    assert ui.bench.Desk is ui.room.bench.Desk is (front if study is forward else study).Desk
     ui.room.bench=ui.bench
     ui.room.settings=lambda k:schedule(study,k)
     choices=episodes(i,study)

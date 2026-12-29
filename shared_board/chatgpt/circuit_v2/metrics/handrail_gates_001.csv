@@ -2,3 +2,6 @@ seed,arm,taught,gain,mixed,familiar,recovered,largest_loss,untaught,added,failed
 1,review,0,0,0,71,17,51,1,31,3003,0,0,0,0
 1,blend,5,5,15,54,0,0,2,37,1165,0,0,0,0
 1,anchor,1,1,2,84,30,23,1,32,2592,0,0,0,0
+2,review,0,0,0,118,31,53,0,51,2674,0,0,0,0
+2,blend,7,7,30,87,0,0,0,85,1055,0,0,0,0
+2,anchor,18,18,13,90,3,-3,0,51,1440,0,0,0,0

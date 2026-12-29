@@ -1,0 +1,13 @@
+seed,arm,left,right,n,same,exact_problems,mentions
+1,compact,direct,direct,12,0,0,7
+1,compact,early,early,12,0,0,2
+1,compact,late,late,12,0,0,0
+1,compact,early,late,24,0,2,1
+1,compact,reword,reword,12,1,0,5
+1,compact,other,other,12,0,0,10
+1,broad,direct,direct,12,0,0,6
+1,broad,early,early,12,0,0,3
+1,broad,late,late,12,1,0,0
+1,broad,early,late,24,0,0,1
+1,broad,reword,reword,12,1,0,3
+1,broad,other,other,12,0,0,11

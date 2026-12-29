@@ -12,3 +12,11 @@ Routes uses PILOTHOUSE Joint. Mixed uses the later PROSCENIUM Returning Joint pa
 **What to try.** The 396 editable visits include 12 short route questions, 96 ordinary, cancelled or mixed stories and 288 conflict examples. For Time, Speaker or Choice compare A/B, then C/D from the same number. The quoted instructions change which one is current without changing the bag of words. A and C ask for a reply. B and D require restraint. The model receives the rendered sentence alone and no selector label. Neither course includes the separate TRUSS experimental reader. Watch whether the correct final query also survives.
 
 **Verification.** The launcher checks study source receipts, package and parameter hashes, optics and independent replay of the first visit. `-Check` also compares every turn through this interactive path, excluding the benchmark snapshot metadata, and tests manual abort, reset, repeated first turn and unchanged parameter identity. Layout tests run on a withdrawn window and verify prompt entry, cancellation, reset, sample switching and no automatic sending. A single rendering schedule independent of the selector applies to every conversation in a course. Only the first schedule is required to reproduce its recorded visit. Use the study reports for the complete scored decks. A matching replay includes the model's mistakes.
+
+### Compare the Forward intervention
+
+    .\try_v25.ps1 -Course Forward -Seed 1 -Layout
+    .\try_v25.ps1 -Course Forward -Seed 1 -Check
+    .\try_v25.ps1 -Course Forward -Seed 1
+
+Forward is an experimental setting for the **same** Mixed weights. It changes the electrical excitation from one spelling contact to the next. [GANGWAY](GANGWAY.md) compares this against Mixed throughout 12 visits on a synthetic development desk. Even when a route answer improves, an otherwise correct story may change. The original settings stay available. The study records serve only to verify the build, its test inputs and the independent replay. During use the model has no access to those records. A layout check can run without the model. Keep the study package, the original Mixed controls and the GANGWAY replay receipts together outside Git.

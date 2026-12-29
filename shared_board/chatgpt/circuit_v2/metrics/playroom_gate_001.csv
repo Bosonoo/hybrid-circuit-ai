@@ -5,3 +5,6 @@ seed,arm,practice,direct,pairs,quads,early,late,common,opposite,paraphrase,known
 2,compose,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 2,mixed,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 2,aligned,0,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+3,compose,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,mixed,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,aligned,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0

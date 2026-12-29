@@ -38,3 +38,7 @@ Use HOME for the external study root. The isolated CPU environment needs the exi
     python -I -B carillon_counts.py
 
 The counts test exercises a perfect decision and a completely silent one before requiring the prior files. The main counts script uses public tables only after export. Per-frame scores are stored as one million times log probability. All competition is on the original unrounded values.
+
+### Reproducing the missing panel
+
+The original evaluator imported the panel names and generator from TREBLE. The first full report stopped on the missing CARILLON panel after both old-panel receipts agreed. Preserve the exact earlier passes. After the original two evaluation commands, run `python -I -B carillon_fresh.py HOME exam 1` and `python -I -B carillon_fresh.py HOME repeat 1`, then the report and counts. Substitute the appropriate seed for later starts. This covers the predeclared 2,304 exchanges of wording once per direction with unchanged checkpoints. It verifies identical observer, actor and weights, pins both component receipts and enforces the two-hour cutoff on their sum in each direction. No refitting, additional wordings, change of criteria or new spending.

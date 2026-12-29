@@ -2,7 +2,9 @@
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from carillon_run import fit,pin,setup,recall,folder,controls,cases,PANELS
+from carillon_run import fit,pin,setup,folder,controls,cases
+from carillon_fresh import recall
+from carillon_cases import PANELS
 from swivel_material import load
 from treble_fit import folder as previous
 from carillon_fit import ROOT
@@ -67,7 +69,8 @@ def collect(h,i):
     keys={p:proof["panels"][p]["features"]for p in PANELS}
     gaps=proof["direct"]
     charge=dict(seed=i,design=pin(cases.audit(i)),prior=pin(header["models"]["source"]),actor=info["actor"],package=info["file"],source=info["source"],
-                 count=52775357,exam=base["digest"],restored=again["digest"],code=pin(header["code"]),
+                 count=52775357,earlier=proof["previous"],fresh=proof["extra"],fresh_code=proof["fresh_code"],
+                 exam=base["digest"],restored=again["digest"],code=pin(header["code"]),
                  config=pin(header),inputs=pin(practice),words=practice["words"],
                  feature_ppm=round(1.e6*max(q["gap"]for q in gaps.values())),
                  maxlog_ppm=round(1.e6*max(q["logit"]for q in gaps.values())),charge=0,**keys,
@@ -81,7 +84,7 @@ def report(h):
     for i in (1,2,3):
         site=h/ROOT/str(i)
         assert site.resolve()==site
-        if (site/"repeat.json").is_file():
+        if (site/"fresh_repeat.json").is_file():
             for k,v in collect(h,i).items():out[k].extend(v)
     assert out["runs"]
     out.update(public.total(out))

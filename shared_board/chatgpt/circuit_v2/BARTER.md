@@ -89,3 +89,69 @@ For one question pair, consider the first **different** target piece, including 
 Across the full 640 updates Fork and Swap exceeded their respective per-step ceilings 458 and 459 times for detail, 6 and 8 times for the applied counts. The count group involved 12,614 supervised pieces in each run. It had 8,770 and 8,771 correct respectively. A model could learn order cues sufficient for the role questions and still pick a single number when asked about either person. The trace does not give exact free-answer rates, imply a complete absence of numerical skill, or settle the effect of Swap in a new situation. Bound checks use the same repeated situations as practice and the model changes between batches.
 
 Run `python -I -B barter_bound.py` for the public tally, or append HOME to verify the original course, branch logs and step-100 and step-640 file hashes. Parallel fits, frozen-basis controls and generalisation still need separate assessment.
+
+## Opposite questions on saved visits
+
+Secondary analysis fixed after seeing the aggregate interrupted scores, before tabulating the four-way patterns. No refitting or new exam. Use start 1 and the same first 176 visits per course as the interrupted comparison. This yields 48 familiar and 40 recast pairs, each repeated under several order and voice choices. Keep the three extra Fork visits and the remaining Balanced cases in the original tables only. Use the exact saved visit, model and case hashes. Treat every result here as provisional until independent replay.
+
+For a fixed presentation, compare two opposite accounts crossed with two questions from the saved state of each account. Read the four answers in the order A0, B0, A1, B1. For final amounts we ask about the two named people. Only a change in both the giver and the person being asked about should restore the same answer. The same pattern should hold for the two name questions (giver and receiver). The initial and moved quantities should each stay fixed when the giver changes.
+
+* Classify the four values into one repeated answer, dependence only on the question, dependence only on the account, equal opposite corners with distinct alternatives, or another pattern. Perform this on complete emitted answers and on first vocabulary winners before and after mixing, with no supplied answer prefix. A matching pattern can still contain incorrect values.
+* Score all four answers together. For counts, also measure how often neither feasible total appears, how often an unchanged operand is returned, and how often all role and operand questions were correct on both accounts. Compare repairs and losses between courses and across first output stages. Keep full denominators and both panels. Do not interpret a first-piece collision as a collision of full strings.
+* If the correct pattern is present before mixing and lost at delivery, examine the output path. If even the first choice shows little sensitivity to either factor, test a training loss on the joint change, with ordinary unassisted answers at evaluation. The latter finding would not establish that the internal state lacks the information.
+
+### Both factors have to matter
+
+The same 22 panel and item combinations each supply four order and voice choices. Ten items occur on both panels. All figures below use start 1 only. These are first-pass responses from the interrupted runs. The saved response hashes and public partial results matched. The second model pass is still outstanding.
+
+| Both accounts, both questions correct | Balanced familiar /48 | Fork familiar /48 | Balanced recast /40 | Fork recast /40 | Matched change /88 |
+|---|---:|---:|---:|---:|---:|
+| Giver and receiver | 1 | 9 | 3 | 3 | 4 → 12 |
+| Initial and moved amount | 16 | 46 | 4 | 19 | 20 → 65 |
+| Final amount for each person | 0 | 0 | 0 | 0 | 0 → 0 |
+
+Fork repaired 45 complete quantity groups without losing any. On names it repaired nine and lost one. The result improved more on familiar wording. In the 12 Fork groups with all eight name and input-quantity answers correct, only 10 of 48 final amounts were right, 19 belonged to either feasible total and seven groups emitted one identical answer to all four final questions. Those roles and quantities were tested independently. The model was never given its correct answers as hints for another question.
+
+| All 88 matched groups | Balanced | Fork |
+|---|---:|---:|
+| Identical first writer choice across four final amounts | 70 | 65 |
+| Identical full strings across those four | 59 | 55 |
+| Correct equality pattern on final strings, irrespective of values | 0 | 0 |
+| Different final strings after changing only the person asked about, /176 | 29 | 44 |
+| Different final strings after changing only who gave, /176 | 34 | 31 |
+| Correct final answers, /352 | 29 | 49 |
+| Other person's correct final amount, /352 | 33 | 52 |
+| Neither feasible total, /352 | 290 | 251 |
+| Repeated one input quantity, /352 | 59 | 102 |
+| All four answers within the two feasible totals | 12 | 14 |
+| All four answers outside both feasible totals | 67 | 47 |
+
+For example, with eight items each and three transferred, the four requested totals have to be 5, 11, 11, 5. Even 11, 5, 5, 11 has the required pattern but all four values would be assigned incorrectly. Neither course produced that pattern with any two distinct strings for the final amounts. Every repeated input quantity was outside the feasible totals on this deck. Repeating a number does not establish how it was produced.
+
+In each course mixing changed the first vocabulary winner in only **5/352** final-count replies. The output mask changed none. On the name questions mixing changed 88 and 74 respectively. For Fork it repaired the name pattern on four groups and spoiled it on one at the first piece. This locates a problem for counting before the final choice of output. Earlier perception, memory and later pieces can still matter. These winner comparisons do not measure hidden logits or show that the writer has no representation of the operation.
+
+[Recount](barter_square.py) with `python -I -B barter_square.py`. Add the original local data root as a positional argument to verify the frozen case, model, saved-state reference and visit hashes against the private original replies. This reads no checkpoint. The [patterns](metrics/bartersquare_patterns_001.csv) record equality only within each four-cell comparison, renaming the first new symbol a, the next b and so on. Bits 0–3 in correct, member, operand and altered record exact matches, membership of the two-answer set, input-quantity matches on final questions and changes during first-piece mixing. See the [summary](metrics/bartersquare_summary_001.csv) and [switch counts](metrics/bartersquare_switches_001.csv). The latter also reports the subgroup with all eight prerequisites correct. The final-string values repeated on each stage row are common outcomes. Do not sum stages, panels with their rollups, or subgroup rows with their parents.
+
+Five [tests](test_barter_square.py) cover the equality classes, wrong values in a right pattern, cutoff, visit identity and recomputation. A next comparison should separate learning the magnitude from telling the two people apart. The failure of these answers alone does not identify an architectural limit.
+
+### The first piece and the finished answer
+
+An additional check after the four-way recount. All **12/12** held number pairs need a different first vocabulary piece for the smaller and larger total. On the 87 practice pairs, 75 differ at the first piece and 12 first differ at the second, counting the stop. The model sees no correct prefix in these replies. Compare the proposal after output mixing, the same first token as the actual masked output in these 352 trials per course.
+
+| First incorrect piece in Balanced ↓ / Fork → | First | Later | Exact including stop |
+|---|---:|---:|---:|
+| First | 249 | 0 | 13 |
+| Later | 20 | 17 | 24 |
+| Exact including stop | 17 | 0 | 12 |
+
+Across 352 matched final answers, pre-mix first-piece matches fell **90→67** and post-mix fell **90→66**, while exact strings improved **29→49**. In both courses all accepted correct strings matched the complete target token sequence through stop. First matches fell on familiar (60→49/192) and recast (30→17/160) wording. Fork repaired 37 whole answers and lost 17. Of the 37 repairs, 24 already started right in Balanced and 13 had started wrong. All 17 lost answers failed immediately. This comparison locates errors. The two courses also differ in lessons and the scope of fitting. We cannot attribute the trade-off to any one change.
+
+[Public masks](metrics/bartersquare_first_001.csv) use the same four positions as the equality patterns. The eligible masks identify a first piece matching either candidate total. No numeric answers or vocabulary entries are supplied when generating the original responses. [Summaries](metrics/bartersquare_pieces_001.csv) are checked by `python -I -B barter_first.py`. Appending the original data root requires the registered tokenizer and rechecks the saved visits. Run `python -B -m unittest -q test_barter_square` for all seven tests including the first-difference and paired-transition checks.
+
+### Repeated answers and the size of the target
+
+Exploratory split suggested by the archive review and independently reproduced by `barter_first.py`. In each set of four, the receiver questions are positions 1 and 2, numbering from zero. The giver questions are 0 and 3. Of 176 receiver answers, first-piece accuracy went from 84 to 61 and exact answers from 27 to 44. Of 176 giver answers, the corresponding changes were 6→5 and 2→5.
+
+All 24 late repairs were for the receiver. Eleven had target 17, eleven target 18 and two target 21. In 18 of the 24, Fork gave the *same full answer in all four cells*. Across the entire sample, 24/29 exact Balanced answers and 28/49 exact Fork answers were in groups like this. On any such group a response can be correct half the time while ignoring both factors.
+
+The two tasks differ in result length. Of the 176 additions 160 have a two-digit target. Only 24 of 176 subtractions do. A positive answer on one side alone is weak evidence of computing the right operation. Match both digit and tokenizer length in a separate diagnostic and keep the original exams unchanged.

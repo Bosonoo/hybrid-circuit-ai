@@ -1,0 +1,7 @@
+arm,panel,n,writer_right,mix_right,writer_feasible,mix_feasible,repaired,spoiled,right_then_incorrect,incorrect_then_right,exact_ids,exact_answer
+balanced,familiar,192,60,60,120,121,0,0,36,0,24,24
+balanced,recast,160,30,30,63,63,0,0,25,0,5,5
+balanced,matched,352,90,90,183,184,0,0,61,0,29,29
+fork,familiar,192,50,49,97,96,0,1,11,0,38,38
+fork,recast,160,17,17,37,37,0,0,6,0,11,11
+fork,matched,352,67,66,134,133,0,1,17,0,49,49

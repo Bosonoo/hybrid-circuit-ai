@@ -2,6 +2,26 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 19:10:44 UTC • CROSSFOOT • position and gradient checks only
+
+Verified all 15,360 training decisions across three practice streams with the original alphabet. The first distinguishing piece can be a stop. Checked all three loss gradients on artificial CPU tensors and matched direct addition through the proposed training wrapper. Twelve unit tests passed. The free-space guard held before loading the writer. [Implementation, actual checks and remaining work](CROSSFOOT.md#implementation-check-before-any-fit). No fit, model gain, new spending or deployment.
+
+## 2026-12-29 19:01:25 UTC • CROSSFOOT • training loss comparison registered
+
+[Plan](CROSSFOOT.md). Fix the Fork lessons and parent, including all earlier controls and the original 17 GiB reserve. Compare extra weight at the first distinct answer piece with separate and joint comparisons against the opposite total. Only ordinary free responses can pass. No new input channel or fitted result. Development motivation comes from the interrupted BARTER start.
+
+## 2026-12-29 19:00:36 UTC • BARTER • when the extra correct answers first diverge
+
+On 352 matched final quantities, Fork completed 49, up from 29, despite 66 correct first pieces after mixing, down from 90. Each of the 12 held operand pairs requires distinct first pieces for the two answers. Of 37 newly correct strings, 24 had already started correctly in Balanced. All 17 newly spoiled strings went wrong at the first piece. [Paired table and reproduction](BARTER.md#the-first-piece-and-the-finished-answer). Same interrupted seed, no new run. Seven tests passed.
+
+## 2026-12-29 18:57:27 UTC • BARTER • correct input quantities still lead to repeated totals
+
+On the frozen interrupted start, Fork got both input quantities right on both accounts in 65/88 groups, up from 20. Roles improved 4→12. Neither course gave four correct final amounts in any group. In Fork, 251/352 final replies matched neither feasible total and 102 repeated an input number. The first writer choice was the same across all four questions in 65/88 groups. Mixing changed just 5/352 first count choices. [Tables, overlap and limitations](BARTER.md#both-factors-have-to-matter). Five tests and a fresh-process public recount passed. No new model replay or promotion.
+
+## 2026-12-29 18:53:08 UTC • BARTER • distinguish a role reversal from a change of question
+
+Registered an [exploratory check](BARTER.md#opposite-questions-on-saved-visits) on the saved interrupted answers. The original zero complete count pairs are already known. Before computing the comparison, fix the two panels, compatible output patterns, first-choice comparisons and the full matched denominators. No new fitting, deployment, cost or change to the acceptance tests.
+
 ## 2026-12-29 18:49:21 UTC • Finding studies across the public archive
 
 The Markdown directory now includes all 1,028 report and guide files in the Archive 184 checkout, including 60 previously unlinked documents. The [offline finder](PUBLICATION.md#find-and-verify-a-study) built a searchable snapshot of 40,683 public files plus 2,866 ledger entries. Checked the destinations constructed for all 43,549 links offline and tested searches for TUTORBENCH, RETIME, BARTER, WORKSHEET and OPENHOUSE. These checks verify generated routes and inventory membership. They do not request every page from GitHub. Fourteen tests passed across the directory, finder and historical record checks. No model changes.

@@ -131,14 +131,33 @@ def write_csv(path,head,rows):
     (HERE/path).write_bytes(f.getvalue().encode("utf8"))
 
 
+def other_reports(lines,headings):
+    """List unlinked documents once, preserving filename case and the ledger's IDs."""
+    linked=set(re.findall(r"\]\(([^()\n?#/]+\.md)(?:[?#][^()\n]*)?\)","\n".join(lines)))
+    missing=sorted(headings.keys()-linked,key=lambda p:(p.casefold(),p))
+    result=["","## Other reports and guides","",
+            f"These {len(missing)} files are listed by filename and document title. "
+            "Several files may cover the same study, including plans and unfinished work.",
+            "","| File | Document title |","|---|---|"]
+    for name in missing:
+        title=headings[name].replace("&","&amp;").replace("<","&lt;").replace("|","&#124;")
+        title=title.replace("[","&#91;").replace("]","&#93;")
+        result.append(f"| [{name}]({name}) | {title} |")
+    return result
+
+
 def index():
     ledgers=sections()
     files=defaultdict(list)
     appearances=defaultdict(list)
     titles=defaultdict(list)
     reports=[p for p in HERE.glob("*.md") if p.name not in {*LEDGERS,"EXPERIMENTS.md","PUBLICATION.md"}]
+    headings={}
     for p in reports:
-        for key in set(ID.findall(p.read_text(encoding="utf8"))):
+        text=p.read_text(encoding="utf8")
+        heading=re.search(r"^# +(.+)$",text,re.M)
+        headings[p.name]=heading[1].strip() if heading else ""
+        for key in set(ID.findall(text)):
             files[key].append(p.name)
     table=[]
     for name,start,end,title,keys,heads in ledgers:
@@ -164,7 +183,8 @@ def index():
            "",
            "Line links open the source view. Body references include other studies that discuss a result. "
            "The reports column uses literal mentions plus an exact filename match. "
-           "Use the main [topic guide](README.md) for work filed under other names.",
+           "See [other reports and guides](#other-reports-and-guides) for files absent from "
+           "the two report tables, or browse the [topic guide](README.md).",
            "","| Identifier | Heading lines | Other entries | Reports |","|---|---|---|---|"]
     def links(seq):
         return " ".join(f"[{p[7:9] if p!='LEDGER.md' else 'now'}·{n}]({p}?plain=1#L{n})" for p,n in seq)
@@ -188,6 +208,7 @@ def index():
         "","| Report | Heading lines |","|---|---|"])
     for t,where in sorted(short.items()):
         lines.append(f"| [{t}]({t}.md) | {links(where)} |")
+    lines.extend(other_reports(lines,headings))
     lines.extend(["","## Headings without a full identifier","",
         "Each of these entries is also included in the CSV, with first and last line, IDs and title.",
         "","| Ledger line | Entry |","|---|---|"])

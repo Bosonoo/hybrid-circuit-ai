@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 18:49:21 UTC • Finding studies across the public archive
+
+The Markdown directory now includes all 1,028 report and guide files in the Archive 184 checkout, including 60 previously unlinked documents. The [offline finder](PUBLICATION.md#find-and-verify-a-study) built a searchable snapshot of 40,683 public files plus 2,866 ledger entries. Checked the destinations constructed for all 43,549 links offline and tested searches for TUTORBENCH, RETIME, BARTER, WORKSHEET and OPENHOUSE. These checks verify generated routes and inventory membership. They do not request every page from GitHub. Fourteen tests passed across the directory, finder and historical record checks. No model changes.
+
 ## 2026-12-29 18:40:54 UTC • Archive recovery and reproducibility check
 
 Of 805 affected historical files, 398 now match the original bytes. All 122 settings are covered. Among the 407 still missing, the group previously counted as 25 checkpoint-like files contains 16 training saves and nine FOOTHOLD evaluation archives. Published hashes help identify missing files without restoring their contents. The [public audit](RECOVERY.md) recovered 22 CROSSORDER records and six AUTHORSHIP fit logs in memory using only published sources and tables. All six integrity tests passed. No training, promotion or paid compute.

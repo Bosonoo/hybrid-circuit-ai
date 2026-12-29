@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-FINDER_HASH'; base-uri 'none'; form-action 'none'">
+<title>Circuit V2.5 · Research finder</title>
+<style>
+:root{font:16px/1.48 system-ui,sans-serif;color:#183a32;background:#f6f8f4;--ink:#17362d;--dim:#4a6059;--line:#dae3dc;--link:#0a604c}
+*{box-sizing:border-box}
+body{max-width:1100px;margin:auto;padding:clamp(12px,4vw,48px)}
+header,.bar,nav,.filters,.page,.counts{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar,.page{justify-content:space-between}
+header{padding-bottom:16px;border-bottom:1px solid #cfdad3}
+header b{font-size:1.05rem}header span{border-radius:22px;background:#e3f1df;padding:4px 12px;font-size:.87rem}
+h1{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.05em;line-height:1.1;margin:30px 0 8px}
+p{color:var(--dim);margin:.25rem 0 .8rem}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+input,button{font:inherit;background:white;color:var(--ink);min-height:42px;padding:8px 13px;border:1px solid #bccfc5;border-radius:8px;max-width:100%}
+button{cursor:pointer;font-size:.91rem;font-weight:600}
+button:hover{border-color:var(--ink);background:#ebf5e7}
+button:disabled{opacity:.5;cursor:auto}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+button span{margin-left:6px;font-weight:400;opacity:.92}
+:focus-visible{outline:3px solid #1b8066;outline-offset:3px}
+form{margin-top:18px}
+label{display:block;font-weight:650;font-size:.92rem;margin-bottom:5px}
+input{flex:1;min-width:10rem;min-height:49px}
+nav{margin:14px 0 18px;gap:7px}
+.bar,.page,footer{font-size:.9rem;color:var(--dim)}
+.bar{margin-bottom:8px}
+#rows{overflow:hidden;border-radius:12px;border:1px solid var(--line);background:white}
+article{display:flex;gap:14px;align-items:baseline;padding:13px 17px}
+article+article{border-top:1px solid var(--line)}
+article:hover{background:#f7fcf6}
+article span{min-width:62px;text-transform:uppercase;letter-spacing:.06em;font-size:.7rem;font-weight:700;color:#466b5d}
+article div{flex:1;min-width:0;overflow-wrap:anywhere}
+article a{font-weight:600;text-decoration:none}
+article a:hover,article a:focus-visible{text-decoration:underline}
+small{display:block;font-size:.83rem;color:var(--dim);margin-top:3px;overflow-wrap:anywhere}
+article aside{font-size:.83rem;color:var(--dim);min-width:68px;text-align:right}
+.page{margin:16px 0 20px}.counts{gap:8px}
+#empty{padding:20px;border:1px dashed #b5c8be;border-radius:10px}
+footer{margin-top:26px;padding-top:14px;border-top:1px solid #cfdad3}
+footer small{font-family:ui-monospace,monospace}
+@media(max-width:620px){
+article{display:block;padding:12px} article aside{display:none}
+button{padding:7px 10px}.filters{gap:6px}nav{gap:5px}
+input{min-width:9rem}h1{margin-top:20px}
+}
+</style></head>
+<body>
+<header><b>Hybrid Circuit AI &nbsp;·&nbsp; V2.5</b><span>Offline search</span></header>
+<main>
+<h1>Research finder</h1>
+<p id="summary">Use the generated copy to search the archive.</p>
+<form id="controls" role="search">
+<label for="q">Search filenames, ledger headings, references and dates</label>
+<div class="filters"><input type="search" id="q" placeholder="Try BARTER, RETIME or 2026-12-29" autocomplete="off" spellcheck="false">
+<button type="reset">Clear</button></div></form>
+<nav id="types" aria-label="Filter results"></nav>
+<div class="bar"><strong id="status" role="status" aria-live="polite"></strong><span>Links open the published revision on GitHub ↗</span></div>
+<section id="rows" aria-label="Matches"></section>
+<p id="empty" hidden>Try a shorter study name or choose All. This index searches names and headings, not the full text.</p>
+<div class="page"><span id="number"></span><div class="counts">
+<button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></div></div>
+</main>
+<footer>
+<p>Each file appears once. A ledger entry can cite several studies. Check its report for the seed, test conditions and replay status. A listing alone says nothing about whether a model passed.</p>
+<p>Search runs locally. Only opening a result needs a connection. This page indexes public material and contains no model weights.</p>
+<small id="commit"></small><small id="proof"></small>
+</footer><noscript>Enable local JavaScript to use this index.</noscript>
+<script>/*FINDER*/</script>
+</body></html>

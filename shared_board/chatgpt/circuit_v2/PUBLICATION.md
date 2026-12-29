@@ -6,6 +6,16 @@ This branch follows the owner's December 19 request for the unpublished research
 
 Start with [V2.5](V2_5.md) for the current research questions or search [the experiment index](EXPERIMENTS.md) for a study name. Follow the ledger links to the registration, later results and corrections. Check the seed, comparison arm, denominator and replay status in the linked report. [The ledger table](metrics/research_entries.csv) also lists entries without full identifiers. For an exact citation, use the commit ID and the file path in [the inventory](PUBLIC_FILES.csv) or its numbered score lists.
 
+**Find a study with a short name.** The [additional reports and guides](EXPERIMENTS.md#other-reports-and-guides) include previously unlinked files such as TUTORBENCH and the RETIME notes. A document can have a different title from its filename. Searches are easier with the [offline finder](research_finder.py).
+
+In a local Git checkout, run the following command from `shared_board/chatgpt/circuit_v2`. It verifies the committed inventory and creates a new HTML file outside the checkout. Choose a new filename if the destination already exists.
+
+```powershell
+python -I -B research_finder.py "$HOME/Circuit-research.html" --ref HEAD
+```
+
+Open the file in a browser. Search by name, ledger heading or date and filter by report, ledger, data or code. For example, searching for `TUTORBENCH` also finds the ledger entry that links its report. Search works offline. Opening a result visits the corresponding file or line range at that exact GitHub commit. The finder does not read private run folders, load models, download anything or track later changes. To reproduce an earlier page, run the same generator revision and supply a full published commit ID in place of HEAD. Record the HTML hash and source commit printed by the command.
+
 **Recount public results.** In a checkout of the chosen commit, run these commands from `shared_board/chatgpt/circuit_v2`. The first checks the committed files against their inventory. The next two recompute comparisons from anonymous public scores. Leave off additional arguments.
 
 ```powershell

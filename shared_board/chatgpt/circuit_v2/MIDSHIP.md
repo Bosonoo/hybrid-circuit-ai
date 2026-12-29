@@ -24,3 +24,40 @@ Use the private CPU environment with the same tokenizer as MIDPOINT. Repeat for 
     python -I -B midship_mask.py HOME 1
     python -I -B midship_report.py HOME
     python -I -B midship_counts.py
+
+### Independent source for the same twelve controls on starts 2 and 3
+
+Start 1 already has its complete PROSCENIUM archive. The two later Opening Joint writers do not have the whole Returning course and 384-visit archive. The missing comparison only needs the **unmodified Opening Joint** writer. Before starting these two controls, freeze this method. Retain start 1's original archive and read it in the original way.
+
+Run the original PROSCENIUM Opening Joint session directly on the identical 12 control indices for each later start in new directories. Use the unmodified PROSCENIUM model loader, state transition, slow route, turn order, final restore and examiner. Reverse their order in a new process with saved states, requiring exact equality of all histories and checks. These controls are separate and receive no PROSCENIUM course or full-panel credit. Require MIDSHIP Joint to reproduce all twelve traces including internal state digests, figure-of-merit vectors and all outputs again. Check them at grade time against the separate anchor records. For each later start, blind every distinct nonempty card within that start and give a single grade to identical responses. Keep the old thresholds and all five conditions. No owner data, new lessons or external devices. Use at most one hour per six references and 32 MiB of the 384 MiB allocation for these twelve controls. Charge all direct controls as additional work.
+
+    python -I -B midship_opening.py HOME base 2
+    python -I -B midship_opening.py HOME reverse 2
+    python -I -B midship_opening.py HOME check 2
+    python -I -B midship_opening.py HOME exam 2
+    python -I -B midship_opening.py HOME repeat 2
+    python -I -B midship_opening.py HOME mask 2
+
+Repeat with 3. HOME is the original private study root. A partial archive cannot satisfy the comparison.
+
+## Local reproduction
+
+Use ROOT for the absolute study directory outside the checkout and a single CPU thread with the project dependencies, including the matching tokenizer. The private checkpoints and generated texts stay there. Start 1 uses the original PROSCENIUM Opening control. For starts 2 and 3, use the separate commands below to generate the same 12 controls twice without waiting for an unrelated Returning study. Verify the author state and packaged weights. Keep the control hashes under anchors and have all distinct stories read without arm information. This changes which earlier result supplies the reference. The scored cases, five arms and thresholds stay fixed.
+
+```
+python -I -B test_midship.py
+python -I -B test_midship_counts.py
+python -I -B midship_run.py ROOT check 1
+python -I -B midship_run.py ROOT exam 1
+python -I -B midship_run.py ROOT repeat 1
+python -I -B midship_mask.py ROOT 1
+
+python -I -B midship_opening.py ROOT base 2
+python -I -B midship_opening.py ROOT reverse 2
+python -I -B midship_opening.py ROOT check 2
+python -I -B midship_opening.py ROOT exam 2
+python -I -B midship_opening.py ROOT repeat 2
+python -I -B midship_opening.py ROOT mask 2
+```
+
+After the masked reading, verify the saved file digest against midship_marks.py. Run `python -I -B midship_report.py ROOT` and `python -I -B midship_counts.py`. The second command can independently recount the exported rows.

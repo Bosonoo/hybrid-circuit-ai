@@ -6,6 +6,7 @@ from midship_mask import gather, rows, pin, setup, ARMS, deck, BITS
 from midship_marks import RATINGS
 from pilothouse_report import utterance, ask
 from report import output
+import midship_opening as opening
 import midship_counts as public
 
 
@@ -51,13 +52,49 @@ def export(h, i):
     return dict(models=[model], records=records, lines=lines)
 
 
+def control_scores(h,i,data):
+    """Regrade the original PROSCENIUM traces independently, sharing only matched card marks."""
+    assert i in (2,3)
+    originals=opening.controls(h,i)
+    joint=[v for v in data["records"] if v["arm"]=="joint"]
+    for j,n in enumerate(public.CONTROL):
+        a,b=originals[n]
+        doc=a["proof"]
+        prior=doc["value"]
+        x=deck(i)[j]
+        assert x["key"] and prior["facts"]==pin(x)
+        tag=dict(seed=i,arm="joint",n=n,scene=x["scene"],j=x["j"])
+        group=[]
+        for k,((role,text),entry) in enumerate(zip(x["turns"],prior["history"],strict=True)):
+            target=x["endpoint"] if role=="route" else x["location"] if role=="place" else ""
+            strict,short=ask(target,entry)
+            gap=prior["checks"][0]["gap"]if role=="route"else []
+            group.append(dict(**tag,k=k,role=role,**utterance(entry),target=pin(target),exact=strict,short=short,
+                              internal=int(bool(gap)and min(gap)>1.e-6),width=len(gap),
+                              before_story=x["first"],flip=x["invert"]))
+        direct=[v for v in data["lines"] if v["arm"]=="joint" and v["n"]==j]
+        assert all(all(row[key]==val for key,val in g.items() if key!="n")
+                   for row,g in zip(direct,group,strict=True))
+        summary=dict(joint[j])
+        summary.update(n=n,logs=pin(group))
+        score=public.event(dict(seed=i,arm="joint"),x,summary,group)
+        yield dict(**score,package=doc["package"],actor=doc["actor"],origin=pin(doc["origin"]),
+                   study=prior["facts"],history=pin((prior["history"],prior["checks"])),reference=a["digest"],
+                   repeat=b["digest"],ms=round(a["seconds"]*1000),again=round(b["seconds"]*1000),
+                   card=joint[j]["signature"],replay=joint[j]["digest"])
+
+
 def report(h):
     data = {k:[] for k in public.RAW}
+    anchors=[]
     for i in (1,2,3):
         if (h / "v2midship29" / str(i) / "cards.jsonl").is_file():
-            for name, block in export(h,i).items(): data[name].extend(block)
+            with opening.use(i): shard=export(h,i)
+            if i!=1:anchors.extend(control_scores(h,i,shard))
+            for name, block in shard.items(): data[name].extend(block)
     assert data["models"]
-    data.update(public.total(**data))
+    data.update(public.total(**data,anchors=anchors))
+    if anchors:data["anchors"]=anchors
     for name, block in data.items():
         for j in range(0, len(block), 640):
             output(f"midship_{name}_{j//640+1:03d}.csv", block[j:j+640])

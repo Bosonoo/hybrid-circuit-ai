@@ -120,7 +120,25 @@ def compare(i,base,a,x,y,px,py,lines):
     return dict(**result,attempts=bad,unmasked=raw,delivered=pressed,invalid=invalid,timeout=limit,clear=clear)
 
 
-def total(models,records,lines):
+def anchors_for(i,model,records,anchors):
+    if i==1:
+        return {z["n"]:z for z in rows("visits","proscenium") if z["arm"]=="joint" and z["seed"]==i
+                and z["course"]=="opening" and z["n"] in CONTROL}
+    source=[z for z in anchors if z["seed"]==i]
+    assert [v["n"]for v in source]==list(CONTROL)
+    assert pin({j:r["history"] for j,r in enumerate(source)})==model["parent"]
+    joint=[v for v in records if v["arm"]=="joint"]
+    for j,r in enumerate(source):
+        assert r["reference"]==r["repeat"] and r["replay"]==joint[j]["digest"]
+        assert r["card"]==joint[j]["signature"] and r["study"]==pin(deck(i)[j])
+        assert (r["package"],r["actor"],r["arm"])==(model["package"],model["actor"],"joint")
+    return {v["n"]:v for v in source}
+
+
+def total(models,records,lines,anchors=None):
+    expected=len(CONTROL)*sum(v["seed"]!=1 for v in models)
+    if anchors is None:anchors=list(rows("anchors","midship")) if expected else []
+    assert len(anchors)==expected
     table=dict(visits=[],pairs=[],scores=[],changes=[],gates=[])
     items=buckets(lines,"seed","arm","n")
     assert len(items)==len(records)==len(models)*len(ARMS)*36
@@ -130,8 +148,7 @@ def total(models,records,lines):
         assert model["deck"]==audit(i) and model["n"]==52775357
         log=[r for r in records if r["seed"]==i]
         assert model["records"]==pin(log) and model["lines"]==pin([z for z in lines if z["seed"]==i])
-        known={z["n"]:z for z in rows("visits","proscenium") if z["arm"]=="joint" and z["seed"]==i
-               and z["course"]=="opening" and z["n"] in CONTROL}
+        known=anchors_for(i,model,log,anchors)
         assert len(known)==12
         m,=[r for r in rows("runs","midpoint") if r["seed"]==i]
         assert m["exam"]==model["midpoint"] and m["package"]==model["package"]

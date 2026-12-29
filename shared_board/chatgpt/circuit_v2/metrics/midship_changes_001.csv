@@ -1,0 +1,11 @@
+seed,base,arm,mixed_route_gain,mixed_route_loss,mixed_route_net,mixed_narrative_gain,mixed_narrative_loss,mixed_narrative_net,mixed_late_gain,mixed_late_loss,mixed_late_net,mixed_complete_gain,mixed_complete_loss,mixed_complete_net,mixed_chosen_gain,mixed_chosen_loss,mixed_chosen_net,mixed_right_gain,mixed_right_loss,mixed_right_net,place_late_gain,place_late_loss,place_late_net,place_chosen_gain,place_chosen_loss,place_chosen_net,place_right_gain,place_right_loss,place_right_net,place_complete_gain,place_complete_loss,place_complete_net,groups_gain,groups_loss,groups_net,pairs_gain,pairs_loss,pairs_net,attempts,unmasked,delivered,invalid,timeout,clear
+1,joint,fixed,0,4,-4,0,2,-2,0,0,0,0,0,0,0,12,-12,0,4,-4,0,0,0,13,3,10,1,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,0
+1,body,fixed,0,4,-4,0,2,-2,0,0,0,0,0,0,0,12,-12,0,4,-4,0,0,0,13,3,10,1,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,0
+1,joint,outlet,0,4,-4,0,2,-2,0,0,0,0,0,0,0,12,-12,0,4,-4,0,0,0,13,3,10,1,2,-1,1,2,-1,0,0,0,0,0,0,2,2,2,0,0,0
+1,fixed,outlet,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-1,0,1,-1,0,0,0,0,0,0,1,1,1,0,0,0
+1,body,outlet,0,4,-4,0,2,-2,0,0,0,0,0,0,0,12,-12,0,4,-4,0,0,0,13,3,10,1,2,-1,1,2,-1,0,0,0,0,0,0,2,2,2,0,0,0
+1,joint,layer,0,4,-4,2,2,0,0,0,0,0,0,0,0,12,-12,0,4,-4,0,0,0,13,3,10,1,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,0
+1,fixed,layer,0,0,0,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+1,body,layer,0,4,-4,0,0,0,0,0,0,0,0,0,0,12,-12,0,4,-4,0,0,0,13,3,10,1,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,0
+1,joint,body,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,fixed,body,4,0,4,2,0,2,0,0,0,0,0,0,12,0,12,4,0,4,0,0,0,3,13,-10,1,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,0

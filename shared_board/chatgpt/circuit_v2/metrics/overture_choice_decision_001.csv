@@ -7,3 +7,7 @@ seed,arm,cue,fresh,complete_cue,complete_fresh,complete_change,opening,withdraw,
 2,contrast,3,2,1,0,3,0,0,0,1,0,0
 2,emphasis_cut,1,2,0,1,1,0,0,0,0,0,0
 2,contrast_cut,2,2,0,1,2,0,0,0,1,0,0
+3,emphasis,0,2,0,0,0,0,0,8,0,0,0
+3,contrast,1,5,0,0,0,0,0,7,1,0,0
+3,emphasis_cut,0,4,0,0,0,0,0,17,0,0,0
+3,contrast_cut,0,3,0,0,0,0,0,6,0,0,0

@@ -2,6 +2,28 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 08:38:56 UTC • PLACECARD • first three fits, not a conversation score
+
+[Registration and controls](PLACECARD.md). The original author uses a Guide readout. The first pretest rejected a copy without it, then a fingerprint with different state dictionary serialization. Both occurred before optimisation. Verified the actual 28,541 coefficients, equal scores, distinct storage and matching exposure (503,364 words each, including rehearsal). Permission, Form and Locate each completed 1,024 updates. Fresh-process replay from 100 reproduced the next ten exactly. Five pretest visits exercised the 52,775,357-parameter package and the full reverse-order and transfer checks remain due. No desktop use or rental.
+
+## 2026-12-29 08:35:13 UTC • STENCIL • frozen adjective check, first start
+
+[The adjective comparison](STENCIL.md) removes every first-stop decision for Parent and Choice when instant replaces immediate. But it removed only four of eight under one instruction form versus eight of eight under the other, missing the six-per-form criterion. Only one of eight corresponding opposite pairs was right under instant per variant. Exact replay on 880 internal decisions. Four repeated openings. No new fit, no outside spend.
+
+## 2026-12-29 08:34:23 UTC • OVERTURE • all three starts complete
+
+Two more 640-update fits on the third 52M parent and both replay directions for free generation and prefix diagnosis complete the comparison. [Strict automatic stories](OVERTURE.md) with Contrast versus Slow rose 26→32, 44→52, 37→39 of 192. Opposite requests both met the strict story test for only 0/3/0 of 24 accounts under Contrast. All earlier-skill and transfer requirements stand. Neither method passed on any start. Local GPU, no additional rental.
+
+## 2026-12-29 08:33:12 UTC • STENCIL first start and the second VOCATIVE read • replayed decisions
+
+[STENCIL](STENCIL.md) had zero of 24 complete 32-decision groups for all five variants on **each** of Recombined, Direction and Options. All four 1,024-update fits replayed their first ten updates after restart and the full decision checks agreed in reverse order. The first export used bare case identifiers on a tuple-keyed table. Corrected the grouping and added a test. The results are from the original unchanged fits and decisions. On recombined choices, out of 384 quiet and 384 active decisions separately, [Echo → Choice](metrics/stencil_gates_001.csv) changed erroneous starts 295 → 72 and missed starts 65 → 268. Match gave 30 and 308 versus Shuffle 39 and 294. Most Options messages were misdirected even before the new training. A decision here is an internal command choice. No corrected answer or device was involved.
+
+[VOCATIVE](VOCATIVE.md) start 2 after 4,096 steps had 1,011/1,024 practice groups for Sweep and all 1,024 each for Input, Middle and Late. On held introduction **and** command, 22/29/14/17 of 72 survived in that order. For selected versus rejected content alone it was 0/0/0/3 of 24. Late introduced 49 new erroneous decisions on the original both-new test compared with Sweep. [No qualification](metrics/vocative_gates_001.csv). A richer readout on the frozen writer alone did not solve role transfer here. These are local trials at no incremental rental charge.
+
+## 2026-12-29 08:15:27 UTC • INTERMISSION • separate the first piece from later errors
+
+Forward preview only, one start, ungraded stories. Of the 96 route answers on 24 accounts, 76 had the right internal spelling through stop. The same 69 of 76 were still fully available at the mixed spelling contacts on each arm inspected. Exact replies were 35 Normal and 54 each for Forward and Coupled. Coupled's 22 missed internal successes comprise 18 first-piece errors and four later misses. In seven of the 22 the needed piece no longer won at the supplied contact, and in 15 it did. Ten started with stop and two overshot the expected end. This includes both orders and overlapping target words. The largest individual branch need not determine a mixture. The ordinary story and safe-use gates still require the complete controls. [MISSORT](MISSORT.md) freezes a two-factor test of the value and the opening current. Three synthetic boundary tests, three independent interpolation controls and three grade tests passed, and the original conditions matched on the two compatibility visits. No paid work.
+
 ## 2026-12-29 08:01:12 UTC • MIDSHIP • opening model 1, recognition and delivery come apart
 
 [MIDSHIP](MIDSHIP.md) completed all 5 × 36 visits twice. Reversed order and independent state restoration were exact. Five new cards were masked for reading and one met all five criteria. Keep all 12 earlier mixed and 24 paired presentation visits per arm, including the failures. The new alternatives were never trained on the route task. Do not use as replacements.

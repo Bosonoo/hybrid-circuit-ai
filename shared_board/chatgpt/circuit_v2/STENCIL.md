@@ -35,3 +35,21 @@ python -I -B stencil_run.py ROOT repeat 1
 python -I -B stencil_report.py ROOT
 python -I -B stencil_counts.py
 ```
+
+## Secondary wording check
+
+All five versions in the first replay assigned the first-stop command to each of eight single-voice items containing “an immediate answer”, even when the speaker rejected it. On another eight involving “giving a response” that command was absent for every fitted comparison arm. These strings vary in other respects. Cross the wording before attributing the effect to any word.
+
+Keep four openings and both directives. In an ordered pair of options, vary only the adjective before “answer” (immediate, instant, urgent, early, eventual, final or none) with the appropriate article. Also compare the same answer phrase against a changed distractor and vary “skip” versus an equivalent choice construction. In a separate contrast put “immediate” on the quiet side, compare that with “brief” and test a repeated neutral noun with no answer adjective. Retain all first-stop and final-stop substitutions, quiet choices, answer choices and complete opposite pairs. Check every arm with the original released word features and also by the direct writer on the original sample. Require the eight earlier first-stop decisions to reproduce at start 1. Predeclare support for a narrow word effect if on the same 4 × 2 active versus rejected presentations at least 6/8 switch away from first-stop on replacing immediate by instant for Parent and Choice, and the effect recurs under the alternate choice construction. Count the final-stop choices for “final”. Keep the earlier failed gate. No optimisation or threshold changes, conversation or device claims. Repeat independently in reverse batch order, <1 hour per direction on one CPU thread and <16 MiB extra private files, 17 GiB free. No additional spend.
+
+## First replay • a particular word can redirect the decision
+
+On the **first** start the diagnostic reproduced the eight earlier first-stop errors per variant. Parent and Choice each changed from 8/8 choosing the first stop to 0/8 when “immediate” became “instant” under “skip … and choose …”. Under “choose … over …” it went from 4/8 to 0/8 in both variants. The registered minimum of six switches in **each** construction therefore **failed**. On “instant” both variants gave the correct answer and silence on only 0/4 and 1/4 opposite pairs respectively across constructions. The dropped errors do not constitute a fix.
+
+Changing the adjective to “final” caused Parent to select a final stop in 6 and 5 of eight messages, Choice in 5 and 4. Putting “immediate” on the pause instead of the answer made Parent choose the first stop on 8 and 7 of eight messages, versus 0 and 0 on “brief”. Choice produced 4 and 4 versus 0 and 0. This supports investigating interference between ordinary wording and the route response while keeping source selection a separate question. These 176 synthetic messages per variant reuse four openings. They measure internal choices only. [All results](metrics/stencilmeaning_scores_001.csv).
+
+    python -I -B stencil_meaning.py cases
+    python -I -B stencil_meaning.py exam ROOT 1
+    python -I -B stencil_meaning.py repeat ROOT 1
+    python -I -B stencil_meaning.py report ROOT
+    python -I -B stencil_meaning.py verify

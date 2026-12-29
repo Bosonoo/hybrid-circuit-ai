@@ -56,3 +56,9 @@ Use the FOYER inputs and deterministic GPU settings. In the commands below repla
     python -I -B overture_collect.py ROOT
     python -I -B overture_counts.py
     python -I -B overture_margin.py
+
+## Three starts • a small gain in one comparison, little use of changed requests
+
+All six 640-update courses and the independent matched-prefix examination now have replays. The strict automatic story counts out of 192, in start order, are Slow 26/44/37, Emphasis 33/41/33, Contrast 32/52/39. Contrast gains six, eight and two. With the same facts and opposite instructions it completes **both** stories for 0/3/0 of 24 accounts. On the matched opening it favours both intended continuations in just 1/4/4 of 24, versus 42/50/42 of 72 on the reworded single-need comparisons. The opening comparison uses supplied prefixes and alternatives, unlike autonomous writing.
+
+The last start lost seven earlier successes with Contrast. No arm passed all requirements on any start. Reusing a familiar causal setting and increasing the margin of one piece is insufficient evidence of new planning or even reliable reversal. Preserve every baseline, including the gain on the second start. See the [full gates](metrics/overture_gates_001.csv) and [paired readings](metrics/overtureprobe_decision_001.csv).

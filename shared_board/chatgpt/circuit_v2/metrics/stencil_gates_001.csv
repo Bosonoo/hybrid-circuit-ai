@@ -1,0 +1,6 @@
+seed,arm,primary,tested,relative,absolute,candidate
+1,parent,0,0,0,0,0
+1,echo,0,0,0,0,0
+1,choice,1,1,0,0,0
+1,match,0,1,0,0,0
+1,shuffle,0,0,0,0,0

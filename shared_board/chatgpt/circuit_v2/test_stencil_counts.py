@@ -3,7 +3,7 @@ from pathlib import Path
 from unittest import TestCase,main
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from stencil_counts import verify_one,alone,summary,compare,PANELS,pin,block,solo
+from stencil_counts import by_arm,verify_one,alone,summary,compare,PANELS,pin,block,solo
 from midpoint_counts import masks
 
 
@@ -17,6 +17,11 @@ def packet(p,j,quiet=False):
 
 
 class Score(TestCase):
+    def test_buckets(self):
+        r=[{"arm":a,"step":j} for j in range(3) for a in ("echo","choice")]
+        self.assertEqual(by_arm(r),{"echo":r[::2],"choice":r[1::2]})
+        with self.assertRaises(KeyError):by_arm(r)["absent"]
+
     def test_all(self):
         data=[packet(p,j)for p in PANELS for j in range(24)]
         rows,totals,words,u,v=summary(1,"choice",data)

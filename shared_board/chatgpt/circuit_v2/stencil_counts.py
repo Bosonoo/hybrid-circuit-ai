@@ -118,8 +118,12 @@ def alone(i,a,trial):
     return out
 
 
+def by_arm(records):
+    return {a:group for (a,),group in buckets(records,"arm").items()}
+
+
 def practice(table):
-    steps=buckets(table["steps"],"arm")
+    steps=by_arm(table["steps"])
     fits=table["fits"]
     assert [q["arm"]for q in fits]==list(TRAIN)
     assert len(table["steps"])==4*1024
@@ -154,8 +158,8 @@ def total(table):
         assert [m["arm"]for m in data["models"]]==list(ARMS)
         practice(data)
         ratings,records,checks={},{},{}
-        tests=buckets(data["items"],"arm")
-        solo_cases=buckets(data["singles"],"arm")
+        tests=by_arm(data["items"])
+        solo_cases=by_arm(data["singles"])
         assert len(data["items"])==len(ARMS)*72 and len(data["singles"])==len(ARMS)*48
         for m in data["models"]:
             a=m["arm"]

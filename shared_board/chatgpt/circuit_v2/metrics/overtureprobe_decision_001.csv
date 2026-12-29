@@ -7,3 +7,7 @@ seed,arm,level,cue,fresh,change,swap,gain,oriented,returns
 2,emphasis,final,38,42,4,0,2,0,0
 2,contrast,raw,45,50,4,0,-1,0,0
 2,contrast,final,45,50,4,0,-1,0,0
+3,emphasis,raw,27,33,2,0,0,0,0
+3,emphasis,final,27,33,2,0,0,0,0
+3,contrast,raw,29,42,4,0,2,0,0
+3,contrast,final,29,42,4,0,3,0,0

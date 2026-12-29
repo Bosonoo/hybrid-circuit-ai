@@ -1,0 +1,6 @@
+seed,arm,old,lost,min_old,confirm,new,floor,gain,period,comma,old_unsafe,transfer_unsafe,fresh_unsafe,confirm_unsafe,passed
+1,crossed,70,0,22,41,0,0,0,776,754,0,51,154,73,0
+1,rotate,70,0,22,47,0,0,6,785,754,0,64,170,59,0
+1,together,70,0,22,56,0,0,15,826,793,0,48,197,51,0
+1,equal,72,0,24,78,11,0,37,873,863,0,24,186,34,0
+1,shift,69,1,21,62,0,0,21,833,817,0,49,245,45,0

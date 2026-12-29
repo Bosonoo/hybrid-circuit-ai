@@ -2,7 +2,8 @@
 from pathlib import Path
 import sys,json
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from proscenium_run import (ARMS,COURSES,cases,pin,sha,folder,proof,validated,path,ROOT,DECK,code,TOTAL,setup)
+from proscenium_run import (ARMS,COURSES,cases,pin,sha,folder,proof,path,ROOT,DECK,code,TOTAL,setup)
+from proscenium_batch import validated
 from bandstand_mask import card,BITS,rows
 
 

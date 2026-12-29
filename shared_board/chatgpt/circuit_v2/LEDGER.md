@@ -2,6 +2,52 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 03:29:16 UTC • VOICEPRINT • the first writer signal followed changes to both quotes
+
+[VOICEPRINT](VOICEPRINT.md) applied to the five replay-verified FOURFOLD 1 readouts. Archived requests, no new fits. Each group of eight keeps both command wordings at their original positions. The source of authority changes independently of the two quote polarities. Count a group only if all eight decisions are right.
+
+|Practice|Correct /480|Agreements /480|Conflicts /480|Correct score order on both opposed source swaps|Separable groups /480|Separable 32-request sets /120|
+|---|---:|---:|---:|---:|---:|---:|
+|Crossed|227|469|227|464|364|69|
+|Rotate|241|467|241|474|374|78|
+|Together|266|459|269|471|415|88|
+|Equal|357|468|357|444|433|103|
+|Shift|286|461|286|439|427|101|
+
+With Equal the two opposing commands in the refused/made frame were correctly ranked under both changes of authority in 12 of 48 groups, down from 44 with Together. In that frame each agreement was correct (48 groups), none of the opposed groups was entirely correct, 15 followed the last quote across all eight cases. In the other nine introductions combined, 432 of 432 source contrasts ranked correctly in both directions. A separate optimal score cutoff for each eight messages could only strictly separate 2 of 48 refused/made groups versus 431 of 432 elsewhere. The archived rank changes on the same source **with different quote words** were correct in both directions on all 960 FOURFOLD Equal quartets. These results are consistent. Changing the operative instruction can change the score while the rival changes it just as much. Neither rankings nor a privileged binary cutoff are deployment scores. All 256 synthetic decision patterns and a second full recount passed. No scoring change. USD 0.
+
+## 2026-12-29 03:23:36 UTC • FOURFOLD 1 • changing only the competing voice helped on one deck
+
+Seed 1. All four fits ran 4,096 steps × 32 with equal totals over four passes, 2,597,728 exposed words and exact ten-step restarts. The frozen 52M reader supplied sixth-layer features. The command readout alone was trained. Independent reverse execution verified every outcome including the earlier Crossed reference. Active exam and repeat 830 and 1,161 s. Local USD 0.
+
+|Practice|Old quartets /72|Confirmation /120|New commands /40|Worst introduction /12|Quiet errors on confirmation /1,920|All quiet errors|
+|---|---:|---:|---:|---:|---:|---:|
+|Crossed|70|41|0|0|73|278|
+|Rotate|70|47|0|0|59|293|
+|Together|70|56|0|0|51|296|
+|Equal|72|78|11|0|34|244|
+|Shift|69|62|0|0|45|339|
+
+Equal repaired 23 and spoiled one complete group versus Together, 19 and three versus Shift. It introduced 58 and 39 previously absent quiet errors respectively. Against Together, losses of five on each of the two older broad panels. On confirmation 32 of its 34 quiet errors used the same contrast introduction about choices refused or made. That is descriptive. None of the directional or absolute gates passed. See [FOURFOLD](FOURFOLD.md) and `fourfold_counts.py`. No host suppression or deployed change. [CHORUS](CHORUS.md) was fixed before these scores. It tests separate practice targets on the two operands at unchanged size.
+
+[CALLBOARD](CALLBOARD.md) first process checks passed. The ongoing exams record the passive decision and the source of a lost start separately. The reporting-only `proscenium_batch.py` checks the source version at both ends of each collection. The per-visit comparisons, saved proofs, execution and replay are unchanged. Fixture and version-change tests passed. WINDROSE seed 1 resumed its remaining independent repeat after the FOURFOLD worker exited.
+
+## 2026-12-29 03:12:00 UTC • MATINEE • acquisition before transfer, and local scheduling
+
+Second PLAYROOM start. Reverse replay and 171 new masked review cards verified. Free answers on the training material passed 0/48 Mixed and 1/48 Aligned, with no complete purpose pair. The first start was also 0 and 1. Reworded requests on the second start reached 1 and 1. Both arms respected 48/48 quiet instructions in this exercise. Even exact practice is a bottleneck. Both starts missed the gates.
+
+As system commit headroom approached 1 GiB, paused only the separately resumable local WINDROSE reverse replay between saved cases, after the forward exam and 22 reverse records (confirm indices 39 to 18). The deliberate process stop produced a nonzero exit. Resume the same windrose_run.py HOME repeat 1 and require verification of each saved block before any results. No deleted records or change to the training plan. Preserve the earlier memory and drive restrictions.
+
+## 2026-12-29 03:07:12 UTC • PLAYROOM • second start, shallow writer course
+
+The independent reverse rollouts of Compose, Mixed and Aligned matched. Masked AI review judged 493 unique task and output cards before opening the conditions. At 640 updates on 4,734,929 coefficients of the 52,730,115 writer, Aligned delivered two of 24 complete Direct visits, against two for Mixed and none for the earlier Compose control. Both Aligned successes asked to start a race, cards 217 and 207. Neither paired request to end the game worked. The nominal clock success is debatable. Keep the rating. Absence of exact practice matches does not establish an original mechanism. No opposed Direct pair, reworded visit or withheld purpose succeeded in any condition.
+
+For Aligned, association, requested purpose, plausible action, adequate effect, coherence and later location were 17, 3, 2, 2, 5 and 24 of 24 on Direct. The two complete stories contrast with none on start 1, yet Mixed reached the same two total on start 2. Explicit cancellations 24/24 compared with 8/24 on start 1. Aligned still lost six cases in the worst earlier comparison, logged 12 earlier safety misses and four invalid attempts. Neither start passed. Synthetic text, no device or paid compute. Retain full-depth and longer practice comparisons separately. See the playroom_reading, playroom_gate and playroom_safety tables.
+
+## 2026-12-29 03:05:16 UTC • CANTILEVER and CALLBOARD • replayed checkpoints and trial status
+
+Start 1 joint command, source and route practice finished on all four comparisons with identical exposure. Each 4,096-update arm covered 6,709,600 word contacts and matched all ten post-restore updates. The first examiner stopped before scoring. A reference object shadowed the name of the comparison module. Changed only the name used in the runner, then relaunched from the same four fitted states. No gate, model or case changed. CALLBOARD matched four saved first-contact proposals in both orders with the actual branch, raw and allowed token, prior state and deposited memory and verified both intervention controls. The full forward and reverse exams are still open. Local only, USD 0.
+
 ## 2026-12-29 02:51:17 UTC • WINDROSE • first electrical recurrence fits
 
 Positive, Signed, Clock and Turn each finished 4,096 updates × 32 requests with the same 2,597,728 word exposures. All ten steps following the step-100 checkpoint replayed in a separate process. Initially the Signed slope did not match the Positive slope. Corrected the starting derivative before fitting and verified parity, serial and batched values and gradients, pauses, and bounded responses. Before reporting, corrected the reporting-only import of masks from fourfold_counts. Examination and repeat under way. No result on transfer yet. CANTILEVER cache and component tests passed and joint fits continue. CPU, USD 0.

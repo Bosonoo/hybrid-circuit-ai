@@ -6,13 +6,13 @@ import sys,time
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import cantilever_fit as train
 import cantilever_material as sensor
-import prompter_run as ref
+import prompter_run as protocol
 from cantilever_fit import torch,read,save,sha,pin,place,guard,ARMS,MODES,fingerprint,DECK,EXTRA
 from prompter_run import (old,prior,SHAPE,ORDERS,sources,BASE,stories_and_pairs,replay,compare)
 
 
 def code():
-    return dict(prior=pin(ref.code()),fit=pin(train.code()),run=sha(Path(__file__)))
+    return dict(prior=pin(protocol.code()),fit=pin(train.code()),run=sha(Path(__file__)))
 
 
 @contextmanager
@@ -72,7 +72,7 @@ def run(h,out,i,phase):
     rev=phase=="repeat"
     original={(r["panel"],r["depth"],r["place"]):r for r in ref["blocks"]}
     data={}
-    with listening(h,i,floor),patch.object(old,"MODES",MODES),patch.object(prior,"MODES",MODES),patch.object(ref,"MODES",MODES):
+    with listening(h,i,floor),patch.object(old,"MODES",MODES),patch.object(prior,"MODES",MODES),patch.object(protocol,"MODES",MODES):
         if rev:stories,pairs=stories_and_pairs(floor,nets,rev,ref)
         for p,depth in old.order(SHAPE,rev):
             for order in old.order(ORDERS,rev):

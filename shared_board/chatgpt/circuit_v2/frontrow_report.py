@@ -3,7 +3,7 @@ from pathlib import Path
 import sys,numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from frontrow_run import proof,code,folder,sha,pin,setup,read,validated,cases,pictures
-from proscenium_run import validated as original
+from proscenium_batch import validated as original
 from proscenium_pack import ROOT
 from pilothouse_report import ask
 from reed_run import fingerprint_arrays

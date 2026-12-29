@@ -20,9 +20,13 @@ python -I -B barter_partial.py
 
 **Restore a saved run.** Exact continuation requires the matching private checkpoint, any optimizer and runtime state needed at that point, and the original inputs. Check their digests and compare the resumed steps with the recorded replay. The repository contains no private checkpoints.
 
-A 29 December 2026 UTC check of a limited historical recovery inventory covered 805 files in 134 folders. Of these, 333 local recovery copies matched their expected sizes and SHA-256 digests. The checked recovery folder lacked 472 listed files, comprising 303 measurements, 45 states, 36 generated outputs, 25 weight files, 23 configurations, 20 receipts and 20 learning records. These are file counts. A missing copy can prevent exact restoration even when the public score can still be recounted. Earlier inventory statements describe their original collection dates.
+### Private recovery status, 29 December 2026 UTC
 
-**Recovery update, 29 December 2026 at 18:12 UTC.** Reconstruction from fixed source tables recovered 22 CROSSORDER records and six AUTHORSHIP training logs. All 28 matched the original sizes and SHA-256 digests. The verified count rose to **361 of 805**. The 444 outstanding files include 25 weight files and 306 files previously indexed in the measurement tables. These categories can overlap. The recovered records do not establish that a complete model can be restored.
+**398 of 805 files verified.** This check covers a limited historical inventory of 134 folders. The first check verified 333 local copies. By 18:12 UTC, reconstruction of 22 CROSSORDER records and six AUTHORSHIP training logs brought the count to 361. Another 37 reconstructions brought it to 398, including all 122 listed configurations. Each verified file matched the recorded size and SHA-256 digest. See [the recovery report](RECOVERY.md) to reproduce the first 28 reconstructions from public tables.
+
+**407 files still missing.** Earlier reports grouped 25 files as weights by extension. The study code and matching digests identify 16 partial training saves ([12 AUTHORSHIP](metrics/authorship_runs_01.csv) and [four CROSSORDER](metrics/crossorder_updates_01.csv)) and [nine FOOTHOLD diagnostic array archives](metrics/foothold_receipts.csv). All 25 remain missing. The other gaps comprise 279 measurement files, 45 saved states, 36 generated outputs, 12 receipts and 10 learning logs.
+
+**Evidence for at least 382 of the 407 missing files.** The original measurement index covered 276. Separate public study tables contain the expected SHA-256 digests for another 106 file paths. Some paths share a digest. The remaining 25 paths in this check all concern PROOFWORD reading trials on seed 3. A digest can verify a future recovery. It cannot replace the file. A public score may still be recounted when exact private continuation is unavailable.
 
 ### Refresh the archive
 

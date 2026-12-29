@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 18:40:54 UTC • Archive recovery and reproducibility check
+
+Of 805 affected historical files, 398 now match the original bytes. All 122 settings are covered. Among the 407 still missing, the group previously counted as 25 checkpoint-like files contains 16 training saves and nine FOOTHOLD evaluation archives. Published hashes help identify missing files without restoring their contents. The [public audit](RECOVERY.md) recovered 22 CROSSORDER records and six AUTHORSHIP fit logs in memory using only published sources and tables. All six integrity tests passed. No training, promotion or paid compute.
+
 ## 2026-12-29 18:00:18 UTC • BARTER • how early does the arithmetic gap appear?
 
 On the first two training traces, the last 80 batches beat the limit for unchanged decisions across role reversals on 73 and 72 batches for the role and quantity group. Neither exceeded it on a single one of those 80 batches asking for the resulting amounts. Over all 640 batches at least 988 and 997 of the 2,560 practice role pairs had both answers correct under the supplied prefixes. The corresponding lower bounds for count pairs are 6 and 8. These are minimum guarantees from the total mistakes per step. They can be loose, especially when the model often gives unrelated numbers. [Method, denominators and limitations](BARTER.md#what-the-two-training-traces-establish) and [public recount](barter_bound.py). Both earlier and later checkpoint hashes and the ten-step overlaps matched. Four tests passed. No additional training or use of held cases.

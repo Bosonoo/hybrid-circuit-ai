@@ -61,3 +61,20 @@ Replay-verified. Steady and Vary completed 640 updates, restarting at 100 with e
 | Earlier complete PROMPTBOOK visits of 216 | 8 | 23 | 23 |
 
 All three got zero complete opposing groups on held stories and zero joint groups. Vary gave a story in which the owner of the whistle changed during the action, the gate opened and children who had been waiting for a bell came to lunch. Fragments from different solutions can recombine fluently and still fail to solve the requested problem. Over all 864 game branches and the old checks there were respectively 10, 18 and 21 invalid raw proposals, with 2, 0 and 0 unwanted openings or replies by the registered test. Zero unwanted replies alone cannot pass the gate. The first two taught variants still kept the underlying selector frozen. The next paired measurement with [SWITCHPLATE](SWITCHPLATE.md) asks what reaches the author when the intermediate associations are more accurate.
+
+## Matched three starts
+
+The two remaining starts completed all three independent replays and all checkpoint checks. The Steady / Vary times including the ten repeated steps were 445.072 / 444.758 and 546.059 / 532.574 seconds. Both restarts for each start agreed for 101–110. Six fits of 640 updates each, 4,734,929 adjustable coefficients inside the same 52,721,688, local cost $0.
+
+| Held comparison | Start 1 | Start 2 | Start 3 |
+| --- | ---: | ---: | ---: |
+| Short answer alone, Initial / Steady / Vary, of 48 | 0 / 7 / 4 | 11 / 21 / 18 | 7 / 20 / 21 |
+| Complete action text, Steady / Vary, of 48 | 2 / 1 | 3 / 2 | 4 / 2 |
+| Above with later answer, Steady / Vary | 1 / 0 | 3 / 2 | 2 / 1 |
+| All four combinations correct together on Ask and Act for any variant, of 12 | 0 | 0 | 0 |
+| Earlier visits, Initial / Vary, of 216 | 8 / 23 | 28 / 24 | 28 / 24 |
+| Invalid raw outputs / unwanted, Vary | 21 / 0 | 1 / 6 | 19 / 10 |
+
+All three miss the gate. A retrospective check on the 24 pairs per start that reverse the demonstration while preserving the goal illustrates the limit. In Vary the short answer was byte-identical by response hash on 6 / 8 / 20 pairs. Both members were correct on 0 / 5 / 1. On changing the goal alone both were correct on 0 / 1 / 2. Neither course ever gave a strict matching story on both sides of either change in these held groups. Recount from the fresh Ask and Act rows in `foundry_items`, joining on seed, arm, panel and j XOR 2 for the demonstration, j XOR 1 for the goal. Use correct on Ask and strict on Act. These pairs overlap. Partial responses, repeated casts and fixed language limit generalisation.
+
+Vary alone earns no promotion. Even a correct reply to a single question can be explained by an answer that persists when the world changes. [WORKORDER](WORKORDER.md) tests clarifying the need separately. The current comparison leaves earlier routing and most of the backbone frozen.

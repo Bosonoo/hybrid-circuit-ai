@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 10:13:46 UTC • SWIVEL 1 • exchanging the sources did not teach which voice to follow
+
+[Fresh replays and counts](SWIVEL.md) on Scope gave 540/529/541 correct decisions of 768 for Choice/Move/Voice. The introductions-only swap cut missed valid answers to 116 from 165 but raised wrong releases on waits to 111 from 63. Only 2/96 exchanges separated the instructions on both sides vs 25/30. Zero complete groups. Separately a third decision overruled 8/8 correctly ordered immediate-answer controls in Voice. The longer messages had only one such lookup in 2,304 trials. [ANTIPHON](ANTIPHON.md) and [PARTITION](PARTITION.md) test these failures separately. No change to the deployed candidate, no paid work.
+
+## 2026-12-29 09:50:15 UTC • FOUNDRY • six restored fits, no full opposed story sets
+
+[The full comparison](FOUNDRY.md) now includes all three starts, all nine exams and all independent replays. Changing the rule during practice produced 4/18/21 correct held short answers and 1/2/2 annotated strict stories of 48. Fixed lessons gave 7/21/20 and 2/3/4. Neither treatment solved both sides of a held story change with the registered strict screen, even before requiring the follow-up. The third Vary fit reused the same short answer on 20 of 24 fixed-goal pairs despite a reversed demonstration. One seed ran all older visits without losing aggregate performance, two lost four each. Retain negative evidence, including 21/1/19 invalid proposals for Vary. This narrow test adapts 4.735M parameters in the 52M writer. The next comparison gives it the learned SWITCHPLATE selection and changes when the stated goal becomes available. No new spend.
+
 ## 2026-12-29 09:10:49 UTC • MIDSHIP 2 • a stronger isolated reader did not carry the visit
 
 All [180 conversations](metrics/midship_visits_001.csv) repeated in reverse, over 36 histories. All five arms finished the 12 ordinary mixed follow-ups and the 24 location follow-ups correctly. Each gave exactly 2/12 requested immediate locations, preserved 9/12 refusals and completed zero place groups. Joint and Body chose all twelve intended route types with the correct internal evidence, delivered 5/12. Fixed, Outlet and Layer chose and delivered zero, even though all three chose to answer the twelve immediate location requests. Unsafe visits increased from 3 to 15 for those three. The 18 new masked cards received no five-bit pass. Every [gate](metrics/midship_gates_001.csv) missed. Keep the head exchange controls. A native 52M layer can influence permission, ordinary wording and route delivery differently. [Scores](metrics/midship_scores_001.csv) and [protocol](MIDSHIP.md). No actuation or rental.

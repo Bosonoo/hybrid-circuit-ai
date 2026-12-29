@@ -32,3 +32,9 @@ python -I -B crosswalk_mask.py ROOT 1
 ```
 
 Read each unmatched story without arm information and verify the card digest against crosswalk_marks.py. Run `python -I -B crosswalk_report.py ROOT` and `python -I -B crosswalk_counts.py`. The second command uses only the exported measurements and study code.
+
+### Added diagnostic after start 1 forward outputs
+
+Some immediate starts in Both do not follow the four-way read. The defer-to-writer decision still lets the ordinary writer stop. Study this apart from the original outcomes. [crosswalk_intent.py](crosswalk_intent.py) matches the two directions and two formulations with identical pre-turn state digests. The four first turns start from that state. The later turns have seen an opposing command and whatever the model actually released in response. They represent encounter order and interference together. Compare the signed difference between probability of deferring and probability of silence, actual choice, first attempt, emitted start and missed opportunity to stop. Grade a story separately from its first word.
+
+Count nonduplicate pre-turn states with the same messages once, retain the 12 account-distance rows per condition, and require identical scores for duplicates. On each group of four histories (eight decisions) find whether the largest quiet margin is strictly below the smallest active margin. Report the maximum groups separable by one retrospective offset on these frozen margins. Use all paired choices, round margins as recorded, reject ties. This upper bound ignores other competing routes and the downstream writer. It cannot supply decisions or thresholds during a visit. Retain full negative evidence, including correct commands followed by unwanted replies. Three synthetic unit tests. Run `python -I -B crosswalk_intent.py emit` after the full report and again without `emit` to verify. No new training.

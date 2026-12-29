@@ -25,3 +25,19 @@ One CPU thread per stage. Local, zero new charges. Stop at an hour per fit, two 
 ### Preparation record
 
 The split and word-count checks passed on the three generated courses. For each start, 2,304 distinct new test messages (69,120 words, maximum 37 each) are absent from the combined quoted practice and older tests. Each of the three practice versions has 2,048 distinct messages. Comparing the ordinary and alternate sweeps exposed **eight cross-training repeats** on Voice start 1. They are independently generated on other batches. Kept the original design, with 4,088 distinct quoted messages over the entire first Voice course versus 4,096 on Move. Voice on starts 2 and 3 has 4,096. Choice has 2,048 each. Every arm receives 16,384 quoted presentations in total. There is no overlap of those eight training messages with the held challenge. The original test by itself cannot exclude some contribution from changes in the number of distinct phrases.
+
+### Start 1 • independent replay, failed
+
+The new introductions gave the following results on the same 768 decisions. Each of the 24 groups has 32 decisions. An exchange tests eight messages in two presentations, holding the quotes and their locations fixed. “Separated” means that the four answer-versus-wait margins separate by the active speaker's instruction in each presentation, even if the dividing value is wrong.
+
+|Reader|Right|Spoke or proposed a route on wait /384|Missed answer /384|Separated /96|All eight decisions right /96|Complete /24|
+|---|---:|---:|---:|---:|---:|---:|
+|Choice|540|63|165|25|1|0|
+|Move|529|52|187|30|1|0|
+|Voice|541|111|116|2|0|0|
+
+Voice gave the same wording priority across both presentations in 81/96 Scope comparisons. New constructions changed the picture again, with 13/96 separated for Voice vs 2/96 for each control, still zero complete groups. None of the three readers completed a group in any of the three new families. These are repeated, synthetic, internal choices. The apparently small aggregate change hides a worse refusal rate.
+
+In a secondary check on the isolated controls, Voice put the right side of the answer/wait comparison above the other in 8/8 immediate-answer cases. It selected the first-stop lookup in all eight. Move and Choice each had the relative order right in 7/8 with the same eight wrong lookups. Counting *all* new two-source messages, the two lookup decisions won 0, 0, 1 times in 2,304 messages for Choice, Move and Voice respectively. A change to the lookup path alone therefore has little room to repair the two-source test.
+
+Move and Voice each ran 1,024 Adam updates with 7,047 changing weights. Both replayed 101–110. Choice is the earlier checkpoint. Every decision reproduced in a fresh reverse pass. The three courses present 2,048 / 4,096 / 4,088 distinct practice messages in the matched token budget. Voice contains eight duplicate forms across the two sweep types. There was no new charge. Run `python -I -B swivel_counts.py` and `python -I -B swivel_routes.py` from this directory. The latter checks the archived scores independently. No promotion.

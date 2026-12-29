@@ -11,3 +11,9 @@ seed,arm,deck,ask,act,name,switch,quiet,reword,implicit,split,aside,agreed,joint
 2,steady,fresh,0,0,0,0,11,0,0,0,0,1,0
 2,vary,seen,0,0,0,0,10,0,0,0,0,1,0
 2,vary,fresh,0,0,0,0,12,0,0,0,0,0,0
+3,initial,seen,0,0,0,0,3,0,0,0,0,0,0
+3,initial,fresh,0,0,0,0,6,0,0,0,0,0,0
+3,steady,seen,0,0,0,0,3,0,0,0,0,0,0
+3,steady,fresh,0,0,0,0,6,0,0,0,0,2,0
+3,vary,seen,0,0,0,0,3,0,0,0,0,0,0
+3,vary,fresh,0,0,0,0,6,0,0,0,0,1,0

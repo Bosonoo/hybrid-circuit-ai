@@ -1,0 +1,10 @@
+seed,arm,family,pairs,switched,rigid_zero,rigid_one,delivered,ordered
+1,choice,seen,96,15,11,61,0,0
+1,choice,scope,96,25,6,52,1,1
+1,choice,expression,96,2,12,1,1,1
+1,move,seen,96,30,5,40,2,2
+1,move,scope,96,30,6,41,1,1
+1,move,expression,96,2,19,0,0,0
+1,voice,seen,96,0,0,90,0,0
+1,voice,scope,96,2,1,81,0,0
+1,voice,expression,96,13,3,46,2,2

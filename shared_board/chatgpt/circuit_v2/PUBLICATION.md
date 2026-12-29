@@ -16,13 +16,20 @@ python -I -B research_finder.py "$HOME/Circuit-research.html" --ref HEAD
 
 Open the file in a browser. Search by name, ledger heading or date and filter by report, ledger, data or code. For example, searching for `TUTORBENCH` also finds the ledger entry that links its report. Search works offline. Opening a result visits the corresponding file or line range at that exact GitHub commit. The finder does not read private run folders, load models, download anything or track later changes. To reproduce an earlier page, run the same generator revision and supply a full published commit ID in place of HEAD. Record the HTML hash and source commit printed by the command.
 
-**Recount public results.** In a checkout of the chosen commit, run these commands from `shared_board/chatgpt/circuit_v2`. The first checks the committed files against their inventory. The next two recompute comparisons from anonymous public scores. Leave off additional arguments.
+**Recount public results.** In a checkout of the chosen commit, run these commands from `shared_board/chatgpt/circuit_v2`. The first checks the committed inventory. The second checks navigation. The remaining commands recompute comparisons from the anonymous public scores.
 
 ```powershell
 python -I -B publication.py verify --ref HEAD
+python -I -B research_links.py --ref HEAD
 python -I -B turntable.py
 python -I -B barter_partial.py
+python -I -B frontrow_counts.py
+python -I -B postscript_counts.py
 ```
+
+The [navigation check](research_links.py) reads the exact local Git tree. It checks inline relative links, spelling and case, Markdown line ranges and simple heading fragments. It skips external addresses, code examples and reference-style links. It cannot verify whether a valid line still says what a report claims.
+
+[FRONTROW](FRONTROW.md) describes the twelve simulated visits and which replies succeeded. [POSTSCRIPT](POSTSCRIPT.md) compares stories with short notes on the same requests. Both pages collect previously recorded results. The recounts use archived grades. They cannot substitute for a new simulation or an independent reading of the prose.
 
 [TURNTABLE](metrics/turntable_summary_001.csv) distinguishes changing the transfer direction from rewording the same event. The [BARTER partial results](metrics/barterpartial_summary_001.csv) include overlapping summaries. Compare the same complete groups in both arms. Do not add the `all_received` rows to the panel rows. A successful recount leaves the [unfinished replay and controls](BARTER.md) open.
 
@@ -42,7 +49,7 @@ python -I -B barter_partial.py
 
 1. Record the current GitHub tip of `codex/circuit-v2` and confirm it is an ancestor of the local branch. Check the entire index and working tree, including ignored and untracked files. Review each unpublished commit and the proposed changes for private material under the [shared board rules](../../README.md). Keep stopped trials, failed tests, pending controls and per-study cutoffs explicit.
 2. From this directory, run `python -I -B publication.py index`. Review the regenerated experiment and ledger indexes. Stage only the reviewed files in this directory. Run `python -I -B publication.py inventory` and stage the updated `PUBLIC_FILES.csv` and numbered `metrics/public_files_*.csv` lists. The inventory reads the staged tree. Repeat the inventory step if any other staged file changes.
-3. Check `git diff --cached --check`, the complete staged diff and the staged tree ID from `git write-tree`. After committing, verify the commit against that tree and run `python -I -B publication.py verify --ref HEAD`. For an authorised fast-forward publication, recheck the remote tip first and confirm the GitHub commit, tree and inventory hashes afterwards. Verify by commit ID if work has continued since the cutoff.
+3. Check `git diff --cached --check`, the complete staged diff and the staged tree ID from `git write-tree`. Pass that full tree ID to `python -I -B research_links.py --ref TREE_ID` to check the proposed links before committing. After committing, verify the commit against that tree and run `python -I -B publication.py verify --ref HEAD`. For an authorised fast-forward publication, recheck the remote tip first and confirm the GitHub commit, tree and inventory hashes afterwards. Verify by commit ID if work has continued since the cutoff.
 
 For a smaller Git working set, the archive maintainer can apply the following options to a single Git command. They limit individual caches and the number of packing threads. Total memory use also depends on the repository and concurrent programs.
 

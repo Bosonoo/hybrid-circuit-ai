@@ -1,0 +1,13 @@
+arm,panel,query,groups,role,inverted,first_in_transfer,second_in_transfer,same_person,form_only,other,outside,role_both_intros,intro_order_only,both_queries_all_views
+balanced,familiar,giver,24,4,0,0,0,4,0,2,14,1,2,0
+balanced,familiar,receiver,24,0,2,1,0,10,0,3,8,0,1,0
+balanced,recast,giver,20,1,2,0,0,1,0,5,11,0,0,0
+balanced,recast,receiver,20,2,0,1,0,2,0,1,14,1,0,0
+balanced,matched,giver,44,5,2,0,0,5,0,7,25,1,2,0
+balanced,matched,receiver,44,2,2,2,0,12,0,4,22,1,1,0
+fork,familiar,giver,24,5,2,1,0,4,0,3,9,1,0,0
+fork,familiar,receiver,24,8,0,1,0,2,0,3,10,2,0,0
+fork,recast,giver,20,3,2,2,0,2,0,4,7,0,0,0
+fork,recast,receiver,20,2,0,0,0,1,0,3,14,1,0,0
+fork,matched,giver,44,8,4,3,0,6,0,7,16,1,0,0
+fork,matched,receiver,44,10,0,1,0,3,0,6,24,3,0,0

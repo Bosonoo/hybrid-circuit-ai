@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 19:42:42 UTC • BARTER • the event changes but name order stays fixed
+
+For the same role question on opposite transfers, with all names in the same order, correct on both went 23→52/176. The improvements were mostly on familiar wording. One person's final amount on both transfers went 0→1/176. Fork got all eight prerequisite answers on 10/48 familiar groups and 0/40 recast. None of those ten supplied two correct totals for the same person. Neither course got both roles right across all views of any of the 22 panel and item combinations. Repeated cases, first interrupted start, no model replay, six tests and direct archive recount. [Results and controls](BARTER.md#reversing-the-event-while-keeping-the-names-in-place).
+
 ## 2026-12-29 19:10:44 UTC • CROSSFOOT • position and gradient checks only
 
 Verified all 15,360 training decisions across three practice streams with the original alphabet. The first distinguishing piece can be a stop. Checked all three loss gradients on artificial CPU tensors and matched direct addition through the proposed training wrapper. Twelve unit tests passed. The free-space guard held before loading the writer. [Implementation, actual checks and remaining work](CROSSFOOT.md#implementation-check-before-any-fit). No fit, model gain, new spending or deployment.

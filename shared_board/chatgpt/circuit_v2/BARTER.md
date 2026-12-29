@@ -155,3 +155,29 @@ Exploratory split suggested by the archive review and independently reproduced b
 All 24 late repairs were for the receiver. Eleven had target 17, eleven target 18 and two target 21. In 18 of the 24, Fork gave the *same full answer in all four cells*. Across the entire sample, 24/29 exact Balanced answers and 28/49 exact Fork answers were in groups like this. On any such group a response can be correct half the time while ignoring both factors.
 
 The two tasks differ in result length. Of the 176 additions 160 have a two-digit target. Only 24 of 176 subtractions do. A positive answer on one side alone is weak evidence of computing the right operation. Match both digit and tokenizer length in a separate diagnostic and keep the original exams unchanged.
+
+### Reversing the event while keeping the names in place
+
+Consider “Leo gave three items to Ivy” and “Leo received three items from Ivy.” The names occur in the same order. If we ask who gave the items, the answer must change. Asking how many Leo has now also requires a change. This example illustrates the comparison. The recount uses only the original generated histories.
+
+For each question, require two correct free answers, one on each opposite account. Each panel and item gives two introductory name orders, two possible name orders within the transfer and two questions per factor. This yields eight paired checks per factor. The 22 panel and item combinations repeat 12 underlying situations. There are 96 comparisons per factor on familiar wording and 80 on recast wording. No new lessons, hints or model pass. All results are exploratory and limited to the same interrupted start.
+
+| Same question on opposite events with name order fixed | Balanced | Fork | Repaired | Spoiled |
+|---|---:|---:|---:|---:|
+| Who gave or who received, familiar wording | 12/96 | 35/96 | 27 | 4 |
+| Who gave or who received, recast wording | 11/80 | 17/80 | 7 | 1 |
+| Either role, both panels | 23/176 | 52/176 | 34 | 5 |
+| Initial or transferred number, both panels | 81/176 | 148/176 | 71 | 4 |
+| One person's final number, both panels | 0/176 | 1/176 | 1 | 0 |
+
+Across the two role questions in Fork, 52 pairs followed the correct role on both accounts, 14 consistently chose the opposite role, 48 repeated one of the two names, and 62 contained at least one answer outside those names. In Balanced these counts were 23, 19, 63 and 71. Using only name order cannot explain the 52 successes. The wording of the transfer also changes. A familiar phrase could be enough to choose between two names.
+
+Now require **both role questions and both input quantities correct on both accounts**. Fork managed this in 10/48 familiar groups and 0/40 recast groups. Balanced got 1/48 and 0/40. Across Fork's ten eligible groups, 10/40 final amounts were right. No person had the right amount on both opposite accounts. The one successful final-amount pair in the table fell outside these ten groups.
+
+There is a second check on robustness. With the introduction and a single role question held fixed, require four right answers across both transfer formulations crossed with both directions. Fork got 8/44 giver groups and 10/44 receiver groups, compared with 5 and 2 for Balanced. Require both introductions too and Fork reached 1/22 and 3/22. Neither course answered *both* role questions correctly across all eight accounts for any of the 22 situations as presented. A future comparison should keep both tests. Naming a person under varied wording and calculating a consequence for that person can fail separately.
+
+**Recount.** Run `python -I -B barter_framing.py` and `python -B -m unittest -q test_barter_framing`. The [program](barter_framing.py) checks the actual order of names in the generated accounts and decodes the public [answer masks](metrics/bartersquare_patterns_001.csv). A separate direct comparison against the archived response strings agreed on all fixed-order paired success counts. It rechecked the case and response records without loading a checkpoint. Independent model replay remains open.
+
+* In the [paired comparisons](metrics/bartersquare_framing_001.csv), `fixed_order` reverses the giver while retaining name order. `reverse` changes the giver and name order within the transfer. `form` changes the transfer wording and name order while preserving the event. `intro` changes introductory order. `ask` changes the question within one account. `same_valid` and `switch_valid` consider only pairs where both answers belonged to the two possible values. `outside` counts all other pairs. No comparison assumes two outside answers are equal.
+* The [role patterns](metrics/bartersquare_strategies_001.csv) describe equality with one of the two names across four responses. Each row separately reports successes over both introductions. The last column is common to both questions. These are descriptions of outputs, with no claim that the circuit implemented a particular rule.
+* [Combined requirements](metrics/bartersquare_prerequisites_001.csv) group both questions per factor. `one_person` counts people for whom both final answers were right. `one_person_ready` and `exact_ready` count those people and individual correct totals within the groups that met all eight prerequisites. `complete` requires all twelve answers. The same visits recur across contrasts. Never add totals from overlapping comparisons.

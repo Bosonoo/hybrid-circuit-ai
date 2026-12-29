@@ -45,7 +45,7 @@ def lessons(a,i,z):
 def readpart(d,cfg,a,z):
     task=lessons(a,cfg["seed"],z)
     path=d/f"{a}_{z}.pt"
-    info=d/f"{a}_{z}.json"
+    info=d/f"observed_{a}_{z}.json"
     assert path==path.resolve()and info==info.resolve()
     r=read(info)
     assert r["cfg"]==pin(cfg)and r["text"]==pin(task)and r["arm"]==a and r["block"]==z
@@ -59,7 +59,7 @@ def readpart(d,cfg,a,z):
 
 
 def view(arm):
-    assert arm in ARMS
+    assert arm=="change"
     return range(16)
 
 
@@ -76,7 +76,7 @@ def cache(h,i):
             t=time.monotonic()
             guard(d,t,30*2**20)
             path=d/f"{a}_{z}.pt"
-            receipt=d/f"{a}_{z}.json"
+            receipt=d/f"observed_{a}_{z}.json"
             assert path==path.resolve()and receipt==receipt.resolve()
             if not receipt.exists():
                 samples=[];n=m=0

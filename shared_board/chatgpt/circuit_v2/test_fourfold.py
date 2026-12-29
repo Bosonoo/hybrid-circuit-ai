@@ -52,7 +52,8 @@ def verify():
 
 def model():
     import fourfold_fit as train
-    from fourfold_material import merged,select,torch,LOCK
+    from fourfold_material import merged,select,torch,LOCK,view
+    assert list(view("change"))==list(range(16))
     assert LOCK==deck.audit()
     torch.set_num_threads(1)
     torch.use_deterministic_algorithms(True)

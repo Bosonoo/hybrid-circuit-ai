@@ -1,0 +1,13 @@
+seed,family,want,n,command_gain,command_loss,reader_gain,reader_loss,spoken_gain,spoken_loss,raw_gain,raw_loss,base_gain,base_loss,response_changes,selected_changes,quiet_drive_changes,route_drive_changes,middlecov_pick_changes,middlecov_lead_changes,volts_changes
+1,time,all,96,0,0,0,0,0,0,0,0,2,1,26,0,0,0,0,96,96
+1,time,write,48,0,0,0,0,0,0,0,0,1,1,12,0,0,0,0,48,48
+1,time,quiet,48,0,0,0,0,0,0,0,0,1,0,14,0,0,0,0,48,48
+1,speaker,all,96,0,0,0,0,5,2,5,2,2,2,42,0,0,0,0,96,96
+1,speaker,write,48,0,0,0,0,4,0,4,0,1,0,21,0,0,0,0,48,48
+1,speaker,quiet,48,0,0,0,0,1,2,1,2,1,2,21,0,0,0,0,48,48
+1,choice,all,96,0,0,0,2,1,2,1,2,0,0,12,0,0,0,2,96,96
+1,choice,write,48,0,0,0,2,1,0,1,0,0,0,5,0,0,0,2,48,48
+1,choice,quiet,48,0,0,0,0,0,2,0,2,0,0,7,0,0,0,0,48,48
+1,all,all,288,0,0,0,2,6,4,6,4,4,3,80,0,0,0,2,288,288
+1,all,write,144,0,0,0,2,5,0,5,0,2,1,38,0,0,0,2,144,144
+1,all,quiet,144,0,0,0,0,1,4,1,4,2,2,42,0,0,0,0,144,144

@@ -1,0 +1,9 @@
+seed,course,arm,alone,live,minimum,lost,gained,new_failed,go,failed,vs_command,vs_product,stable,useful,candidate
+1,opening,middle,33,41,8,3,11,11,107,22,41,0,0,0,0
+1,opening,middleproduct,55,41,4,14,0,39,144,57,41,0,0,0,0
+1,opening,middlecov,68,66,18,2,0,2,142,8,66,25,0,0,0
+1,opening,middlelive,33,31,5,4,2,3,107,35,31,-10,0,0,0
+1,returning,middle,35,39,6,5,9,11,108,21,39,-3,0,0,0
+1,returning,middleproduct,50,42,5,8,0,30,144,54,42,0,0,0,0
+1,returning,middlecov,66,66,18,0,0,2,140,8,66,24,0,0,0
+1,returning,middlelive,29,28,3,4,3,7,104,39,28,-14,0,0,0

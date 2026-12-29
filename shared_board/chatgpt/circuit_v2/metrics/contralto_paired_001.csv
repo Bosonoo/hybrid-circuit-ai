@@ -1,0 +1,7 @@
+seed,factor,arm,base,before,after,repairs,spoils,gain,new_gain,lost_old,recovered_old,quiet_before,quiet_after,introduced,removed,supports
+1,independence,independent,opposed,43,53,15,5,10,0,1,1,470,602,383,251,0
+1,independence,crossed,varied,52,58,15,9,6,5,2,0,292,205,93,180,0
+1,variety,varied,opposed,43,52,12,3,9,0,0,3,470,292,72,250,0
+1,variety,crossed,independent,53,58,7,2,5,5,0,1,602,205,77,474,0
+1,both,crossed,original,52,58,12,6,6,5,2,4,456,205,118,369,0
+1,shuffle,opposed,original,52,43,0,9,-9,0,2,3,456,470,83,69,0

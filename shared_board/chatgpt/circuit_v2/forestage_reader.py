@@ -10,18 +10,22 @@ from foundry_grade import silent,short
 from plotpoint_view import packet
 
 
-def display(h,i):
+def display(h,i,*,series="forestage"):
     assert h.resolve()==h and i in (1,2,3)
-    for k,g in grade().items():assert g==list(rows(k,"forestage"))
+    assert series in ("forestage","backlot")
+    grader=grade
+    if series=="backlot":
+        from backlot_grade import grade as grader
+    for k,g in grader().items():assert g==list(rows(k,series))
     lex=Lexicon(h,i)
     data={}
-    raw={(v["arm"],v["family"],v["panel"],v["j"]):v for v in rows("stories","forestage")if v["seed"]==i}
-    rated={(v["arm"],v["family"],v["panel"],v["j"]):v for v in rows("judgments","forestage")if v["seed"]==i}
+    raw={(v["arm"],v["family"],v["panel"],v["j"]):v for v in rows("stories",series)if v["seed"]==i}
+    rated={(v["arm"],v["family"],v["panel"],v["j"]):v for v in rows("judgments",series)if v["seed"]==i}
     assert set(raw)==set(rated)and len(raw)==816
     world={f+"_"+p:generate(p)for f,panels,generate in (("new",NEW,tests),("study",PANELS,play))for p in panels}
     for a in ARMS:
-        cfg,=[r for r in rows("runs","forestage")if r["seed"]==i and r["arm"]==a]
-        d=h/"v2forestageread29"/(a+str(i))
+        cfg,=[r for r in rows("runs",series)if r["seed"]==i and r["arm"]==a]
+        d=h/f"v2{series}read29"/(a+str(i))
         assert d==d.resolve()
         x,y=[json.loads((d/(name+".json")).read_bytes())for name in ("exam","repeat")]
         proof=x["proof"]

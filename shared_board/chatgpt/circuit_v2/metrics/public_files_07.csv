@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/turnstiler_steps_004.csv,170767,924d4cb24f7c411f21b0ae00d43a8eda7cdba378
 metrics/turnstiler_trials_001.csv,278560,c2d40e1d26b7a3afa3f6e49b1ab556d220b08608
 metrics/turnstiler_trials_002.csv,271730,3d9a5cc4ac908cc587ce2668c10f9c2602486855
 metrics/turnstiler_trials_003.csv,259082,c15eb98e1856381ae08c7f2073fa3f7b197f39ce

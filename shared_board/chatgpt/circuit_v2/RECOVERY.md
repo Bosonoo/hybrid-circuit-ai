@@ -1,6 +1,6 @@
 # Historical record recovery
 
-Updated 29 December 2026 UTC for Archive 189. This is an inventory of one affected group of early experiments. The denominator is **805 files in 134 study folders**. It does not count models, seeds or all V2 experiments. The separate local catalogue includes the current training studies.
+Updated 29 December 2026 UTC for Archive 190. This is an inventory of one affected group of early experiments. The denominator is **805 files in 134 study folders**. It does not count models, seeds or all V2 experiments. The separate local catalogue includes the current training studies.
 
 **408 files match their original size and SHA-256.** The first pass verified 333. Later passes recovered 28, 37 and 10 more. The 75 reconstructions account for 2,370,934 bytes. In total, 300,992,011 of 1,081,167,419 bytes match. All 122 recorded settings files are accounted for. Of the 134 folders, 24 have every recorded file and 110 have some of them.
 
@@ -49,6 +49,32 @@ Of the missing paths, 266 have entries in the original measurement index. For at
 
 ## How does this overlap the measurement lists?
 
-The [original list](metrics/measurement_index.json) and [supplement](metrics/supplement_index.json) together name 193,888 distinct paths. During the first local audit 184,831 accessible files matched their sizes and full hashes. All ten additional restorations above occur in the original list. That brings coverage to 184,841 matching copies. There are 279 known missing paths here, comprising 266 in the original and 13 in the supplement. The latter 13 are already among the 106 supported by study tables. All 279 are in the 397 above. The other 8,768 paths in the two lists fell outside the screened local scan. Their availability remains unverified.
+The [original list](metrics/measurement_index.json) and [supplement](metrics/supplement_index.json) together name **193,888 paths with 191,133 distinct expected SHA-256 digests**. The local audit found matching bytes for 190,566 paths. This counts references. A single verified file can support several references. The [coverage table](metrics/source_coverage_01.csv) has one row per public source list. Its distinct digest counts apply within each row and can overlap across lists.
+
+| Private audit result | Original | Supplement | All |
+|---|---:|---:|---:|
+| Verified at the recorded location | 141,644 | 48,280 | 189,924 |
+| Earlier verified copy | 132 | 84 | 216 |
+| Exact reconstruction | 46 | 22 | 68 |
+| Identical content at another location | 342 | 16 | 358 |
+| Known missing | 266 | 13 | 279 |
+| File transfer receipt only | 2,382 | 185 | 2,567 |
+| Folder record only | 476 | 0 | 476 |
+| **Total** | **145,288** | **48,600** | **193,888** |
+
+The first audit checked 184,831 paths. All ten later recoveries in Archive 189 occurred in the original list. Archive 190 adds 5,367 files from previously excluded locations, including synthetic keyboard measurements, and 358 alternate matches. The follow-up required the exact published key and expected digest. It kept linked folders offline and compared ordinary local files by their full SHA-256 and recorded byte count where available. It neither changed model parameters nor repeated any training.
+
+Of the 358 alternate matches, 341 came from comparing expected digests across the two lists. Checking a further 32,199 local records against the unresolved digests yielded the remaining 17. The 358 matches refer to 291 local files. Different runs can share a settings file or fixture. An identical file does not establish the history, location or integrity of the rest of that run.
+
+All 279 known missing paths are already among the 397 above. The 13 in the supplement also occur among the 106 supported by study tables. The other 3,043 references have only earlier transfer or folder evidence. Their current availability remains unknown. These two inventories overlap and should never be added together.
+
+Run the [public recount](source_coverage.py) from this directory with Python 3.10 or newer.
+
+```sh
+python -I -B source_coverage.py
+python -B -m unittest test_source_coverage
+```
+
+It checks the 28 original source tables against their published digests, detects repeated names, counts distinct hashes and checks that the reported categories add up. Only a private byte check can establish whether the corresponding files are still accessible.
 
 Private records, model states, original paths and generated text stay outside the repository. The local catalogue distinguishes enumerated folders, individually checked files and missing records. Retain prior receipts and snapshots when adding matches. Verify a proposed copy in full against its original size and hash before marking it recovered. For the public archive and its inventory, see [Find and verify a study](PUBLICATION.md#find-and-verify-a-study).

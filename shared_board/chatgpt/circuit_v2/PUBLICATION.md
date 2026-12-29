@@ -26,6 +26,7 @@ python -I -B barter_partial.py
 python -I -B frontrow_counts.py
 python -I -B postscript_counts.py
 python -I -B recovery_audit.py
+python -I -B source_coverage.py
 ```
 
 The [navigation check](research_links.py) reads the exact local Git tree. It checks inline relative links, spelling and case, Markdown line ranges and simple heading fragments. It skips external addresses, code examples and reference-style links. It cannot verify whether a valid line still says what a report claims.
@@ -39,6 +40,8 @@ The [navigation check](research_links.py) reads the exact local Git tree. It che
 **Restore a saved run.** Exact continuation requires the matching private checkpoint, any optimizer and runtime state needed at that point, and the original inputs. Check their digests and compare the resumed steps with the recorded replay. The repository contains no private checkpoints.
 
 ### Private recovery status, 29 December 2026 UTC
+
+**Archive 190 covers 190,566 of the 193,888 listed measurement paths with verified local content.** This includes 358 references to identical content at other locations. Of the remainder, 279 occur in the historical gaps below and 3,043 are unverified. See the [breakdown by source table](metrics/source_coverage_01.csv) and the [limits of the public recount](RECOVERY.md#how-does-this-overlap-the-measurement-lists). The figures describe a dated check. There was no new training or spending for this update.
 
 **408 of 805 files verified.** This check covers a limited historical inventory of 134 folders, including all 122 listed configurations. Each verified file matched the recorded size and SHA-256 digest. Since Archive 188 we recovered six TURNKEY summaries and four retention and visit records. See [the recovery report](RECOVERY.md) to reproduce 34 of the 75 reconstructions from public tables and check [the overlap with the measurement lists](RECOVERY.md#how-does-this-overlap-the-measurement-lists).
 

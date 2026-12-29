@@ -46,7 +46,7 @@ class Checks(unittest.TestCase):
         self.assertEqual(p.audit(1),p.STAMP)
         self.assertEqual(len(p.ARMS),7)
         self.assertEqual(p.COUNT,11904)
-        self.assertEqual(p.cases.audit(1)["distinct"],4096)
+        for i in range(1,4):self.assertEqual(p.materials(i)["distinct"],4096)
 
     def test_conjunction(self):
         win,good=fake("perfect")

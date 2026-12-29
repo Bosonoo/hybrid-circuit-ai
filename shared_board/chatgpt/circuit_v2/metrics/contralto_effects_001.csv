@@ -1,3 +1,5 @@
 seed,factor,worst,new_worst,supports
 1,independence,6,0,0
 1,variety,5,0,0
+2,independence,34,0,0
+2,variety,-10,0,0

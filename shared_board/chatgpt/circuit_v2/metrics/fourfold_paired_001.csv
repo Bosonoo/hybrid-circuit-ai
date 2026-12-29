@@ -3,3 +3,7 @@ seed,factor,arm,base,before,after,repairs,spoils,gain,new_gain,transfer_gain,fre
 1,together,together,rotate,47,56,9,0,9,0,-3,-6,0,0,293,296,51,48,0
 1,equal,equal,together,56,78,23,1,22,11,-5,-5,0,2,296,244,58,110,0
 1,equal,equal,shift,62,78,19,3,16,11,-9,-12,0,3,339,244,39,134,0
+2,rotate,rotate,crossed,50,61,12,1,11,0,10,0,0,1,462,374,21,109,0
+2,together,together,rotate,61,62,4,3,1,2,-5,2,2,1,374,425,90,39,0
+2,equal,equal,together,62,84,25,3,22,8,-2,11,3,1,425,447,197,175,0
+2,equal,equal,shift,61,84,28,5,23,8,5,9,0,1,594,447,89,236,0

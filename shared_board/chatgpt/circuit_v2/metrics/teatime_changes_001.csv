@@ -1,0 +1,17 @@
+seed,arm,role,n,repaired,spoiled,added,lost,same
+1,turn,social,8,0,0,0,0,8
+1,turn,local,8,0,0,1,0,7
+1,turn,reason,8,0,0,2,0,6
+1,turn,revise,16,0,0,2,1,13
+1,turn,quiet,16,0,0,0,0,16
+1,turn,later,16,0,0,1,0,15
+1,turn,active,56,0,0,6,1,49
+1,turn,all,72,0,0,6,1,65
+1,free,social,8,0,0,0,0,8
+1,free,local,8,0,0,3,0,4
+1,free,reason,8,0,0,3,0,5
+1,free,revise,16,0,0,4,0,8
+1,free,quiet,16,0,0,0,0,16
+1,free,later,16,0,0,4,0,11
+1,free,active,56,0,0,14,0,36
+1,free,all,72,0,0,14,0,52

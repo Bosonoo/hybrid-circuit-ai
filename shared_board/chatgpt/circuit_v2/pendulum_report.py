@@ -8,17 +8,11 @@ from pendulum_run import order,fit,setup,lab,pin,sha,read,ARMS,place
 from report import output
 
 
-def collect(h,i):
-    d=place(h,i)
-    cfg,models,_=run.stamp(h,i)
-    prior=order.cases.audit(i)
-    check,a,b=[lab.sealed(d/(name+".json")) for name in ("check","exam","repeat")]
-    assert a["proof"]==b["proof"]and a["proof"]["cfg"]==cfg
+def events(h,i,cfg,a,b):
+    """One shared record format for the same independent observations and course."""
     accounts=a["proof"]["accounts"]
-    assert [q["j"]for q in accounts]==list(range(24))
-    assert check["proof"]==dict(cfg=cfg,accounts=[accounts[j]for j in run.CALIBRATION])
     data={k:[]for k in public.RAW[1:]}
-    initial=read(d/"prepare.json")
+    initial=read(place(h,i)/"prepare.json")
     for note,phase in ((a,"exam"),(b,"repeat")):
         for tag in ("front",*order.ARMS):
             data["cost"].append(dict(seed=i,stage=phase,part=tag,lines=order.COUNT,ns=note["ns"][tag]))
@@ -52,6 +46,19 @@ def collect(h,i):
                 assert set(x)==set(public.SIGNALS)
                 for field in public.FIELDS:result[arm+"_"+field]=x[field]
             data["tests"].append(result)
+    return data,initial
+
+
+def collect(h,i):
+    d=place(h,i)
+    cfg,models,_=run.stamp(h,i)
+    prior=order.cases.audit(i)
+    check,a,b=[lab.sealed(d/(name+".json")) for name in ("check","exam","repeat")]
+    assert a["proof"]==b["proof"]and a["proof"]["cfg"]==cfg
+    accounts=a["proof"]["accounts"]
+    assert [q["j"]for q in accounts]==list(range(24))
+    assert check["proof"]==dict(cfg=cfg,accounts=[accounts[j]for j in run.CALIBRATION])
+    data,initial=events(h,i,cfg,a,b)
     data["runs"]=[dict(seed=i,pack=cfg["pack"],deck=cfg["deck"],parent=cfg["parent"],neutral=pin(initial["neutral"]),
          study=pin(prior),code=cfg["code"],receipt=pin(cfg),charge=0,check=check["digest"],
          exam=a["digest"],repeat=b["digest"],first=sha(d/"exam.json"),second=sha(d/"repeat.json"),

@@ -1,0 +1,17 @@
+seed,panel,role,n,repaired,spoiled,added,lost,same
+1,fresh,social,8,0,0,1,0,0
+1,fresh,local,8,2,0,4,0,0
+1,fresh,reason,8,0,0,4,0,0
+1,fresh,revise,16,4,0,4,0,2
+1,fresh,quiet,16,2,0,0,2,14
+1,fresh,later,16,0,0,8,0,0
+1,fresh,active,56,6,0,21,0,2
+1,fresh,all,72,8,0,21,2,16
+1,earlier,social,8,0,0,0,0,1
+1,earlier,local,8,4,0,4,0,1
+1,earlier,reason,8,0,0,3,0,0
+1,earlier,revise,16,5,1,6,0,0
+1,earlier,quiet,16,0,2,2,0,14
+1,earlier,later,16,0,0,4,0,2
+1,earlier,active,56,9,1,17,0,4
+1,earlier,all,72,9,3,19,0,18

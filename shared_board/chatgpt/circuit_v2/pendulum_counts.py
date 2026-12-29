@@ -14,6 +14,29 @@ STD=TIMES[0]
 FIELDS=tuple(k for k in SIGNALS if k!="shift")
 
 
+PARENT=["1ba3914cd8fff0eb543ed8aa9421cb60d6aaf8767cfa2bed0367e72ccb7389c5",
+       "4c9d358e9316a2ddfe6ecf0f7c36aa80c5a0ac9390bd467554cead90347894a0",
+       "98fc7bfbfa1f20510f966bbac45b766c11bb141b8bec4104c1d7c440ea7bb307"]
+PRACTICE=["c390e070abe86795be1ab8e11a8b6e03a2c72b95650777ce0f85aeb3c9bd2436",
+       "95da420b17ab46a65d44d7af50b9662c1354491f51d6308bfd2f4e04e3f24dde",
+       "a4c3fe71c1bb09d448a5b9d992ab28339300c8d1a2c2549615b764cc32809f41"]
+
+
+def materials(i):
+    """Validate the quoted HANDOVER proof and rebuild all added material without the tokenizer."""
+    assert i in (1,2,3)
+    course=cases.training(i)
+    phrases={s for group in course for s,_,_ in group}
+    panels=[cases.block(i,j,p)for p in EXAMS for j in range(24)]
+    held=[s for group in panels for s,*_ in group]
+    assert len(held)==len(set(held))==1536 and phrases.isdisjoint(held)
+    result=dict(seed=i,previous=PARENT[i-1],curriculum=pin(course),distinct=len(phrases),
+                contacts=sum(len(cases.WORD.findall(t))for g in course for t,*_ in g),
+                held=pin(panels),timing=pin([cases.delays(36,26,m)for m in TIMES]))
+    assert pin(result)==PRACTICE[i-1]
+    return result
+
+
 def contrast(x,y):
     assert len(x)==len(y)>0
     out={}
@@ -180,7 +203,7 @@ def analyse(raw):
         assert all(pin(t)==r[k]for k,t in v.items())
         assert r["deck"]==audit(i)==STAMP and r["exam"]==r["repeat"] and r["charge"]==0
         assert 0<r["ms"]<7200000 and 0<r["again"]<7200000 and len(v["tests"])==COUNT
-        check=cases.audit(i)
+        check=materials(i)
         assert pin(check)==r["study"]
         fitcheck(i,v["fits"],v["steps"],check)
         assert len(v["cost"])==2*(len(ARMS)+1)

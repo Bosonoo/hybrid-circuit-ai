@@ -1,0 +1,13 @@
+# SAUCER • do later story lessons improve an everyday conversation?
+
+Frozen comparison motivated by the first ungraded TEATIME and TEACUP replies. Preserve all earlier gates. We have seen some of the later replies, including mismatched answers to the dog and dinner questions. This is a retrospective development diagnostic. No fitting, selection among replies or general fluency claim.
+
+Opening and Returning share the hand and the command reader. Opening uses the full-depth REPERTORY writer at 640 updates, Returning at 2,560, with the same course repeated. Match the Direct command path and Coupled spelling. Reuse the sealed later Direct result. Cross early and later with taking the writer's own vocabulary before the spelling control. Different from a one-turn intervention, these two branches must keep every one of their own previous replies and their effects. They never receive the expected answer, a version of their own reply or a word from the control. Keep the underlying association input and deposits intact. Count attempted answers during silence. Preserve any changed guesses, wrong answers and restarts.
+
+Run all 16 [TEATIME histories](TEATIME.md) in both directions, restore the whole live author state after the fifth exchange on the second process, require exact replay and the identical first three replies on both branches. Before the first generation recreate one archived PROSCENIUM Opening visit and the corresponding original INTERMISSION Coupled visit with the appropriate model. Check the loaded pack, frozen writer, command and model identity. Mask all new cards, reusing the same grades only for identical cards including previous exchanges. Use the identical assessments and score breakdown. Require the newer model to repair at least eight net useful and natural answers of 56, losing at most three, with no added unsolicited answers or fewer complete histories, before calling it a material conversational gain on this screen. Compare each raw writer separately, with no promotion possible for that diagnosis. Keep the new and old ordinal command decisions on all 72 distinct positions. Three seeds for a decision when available.
+
+    python -I -B saucer_run.py HOME exam 1
+    python -I -B saucer_run.py HOME repeat 1
+    python -I -B saucer_mask.py HOME 1
+
+Private, synthetic, direct text only. One thread per invocation. No spend. Keep 17 GiB free. Cap new outputs at 128 MiB per start and an hour per arm per direction. Earlier supervised experiences and greedy decoding are held fixed within a checkpoint. A small set of paired questions is an initial test of following the topic.

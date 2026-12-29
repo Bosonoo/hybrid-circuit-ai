@@ -1,0 +1,5 @@
+seed,reference,candidate,earlier,later,net,repairs,spoils,risk,same_order,kept,threshold,advance
+1,early,direct,2,3,1,1,0,0,72,1,0,0
+1,raw_early,raw_later,5,8,3,3,0,0,72,1,0,0
+1,early,raw_early,2,5,3,4,1,1,72,1,0,0
+1,direct,raw_later,3,8,5,5,0,1,72,1,0,0

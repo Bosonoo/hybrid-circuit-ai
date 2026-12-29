@@ -1,0 +1,8 @@
+seed,arm,minimum,stress,unwanted,prior,quiet_lost,valid_lost,reads_lost,story,weakest,preserved,usable,tested,advance
+1,direct,0,0,464,0,0,0,0,14,0,0,0,0,0
+1,plain,5,60,850,0,22,45,45,21,-8,0,0,0,0
+1,positive,21,87,1304,0,20,34,34,22,-4,0,0,0,0
+1,signed,22,91,1281,0,30,31,31,22,-4,0,0,0,0
+1,clock,18,73,1434,1,40,28,28,22,0,0,0,0,0
+1,turn,16,94,1394,0,20,48,48,21,-3,0,0,1,0
+1,cut,2,0,1041,0,12,30,18,23,-4,0,0,0,0

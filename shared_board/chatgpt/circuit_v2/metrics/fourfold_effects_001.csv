@@ -2,3 +2,6 @@ seed,factor,worst,new_worst,supports
 1,rotate,6,0,0
 1,together,9,0,0
 1,equal,16,11,0
+2,rotate,11,0,0
+2,together,1,2,0
+2,equal,22,8,0

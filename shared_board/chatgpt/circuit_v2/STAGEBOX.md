@@ -1,0 +1,22 @@
+# STAGEBOX • does the same instruction survive a real preceding turn?
+
+## Registered diagnostic before collecting the new trajectories
+
+A sixth-layer observer in [SEESAW](SEESAW.md) ranked held commands much better than the original short sweeps on one start. This was for a message presented on its own. A companion has already been listening and answering. Even if a readout would make a correct choice, the existing author might speak when it should keep quiet. Keep the original gates, including all failures. No new decision pathway controls the writer in this study.
+
+**The circuit.** Use the unchanged [PROSCENIUM](PROSCENIUM.md) Joint at both the 640 and 2,560 endpoints with the existing command and spelling channels. No electrical intervention. Capture the sixth layer **as the author actually hears** each incoming piece. Record only its input-time activity, before the first response contact. Check identical full outputs and end states with and without the capture. Apply the old Middle, Product, Covariance and Live reading weights to these saved voltages separately for analysis. No observer can read the other observers, set a key, choose a word, request another message, inhibit a response, write to a bank or affect the following state. The 640-step readouts remain frozen even on the later author. Failure on the latter can be a reader alignment problem.
+
+* Use all 24 original Direct accounts. Give the actual author its ordinary opening including both subjects. Check identical response, state and package against the stored PROSCENIUM receipt. From an identical saved state branch to each [CUEFRAME](CUEFRAME.md) both-new question about this account. Three families, two orders, each instruction either allowed or withdrawn. No answers, selected subject or case labels enter the circuit. Require all 288 branches and repeat the actual completion in reverse traversal, from a verified file for the earlier state in the replay. Keep each generated reply in that stream. Official task is the permission decision. A free answer can be fluent, inaccurate, truncated or irrelevant. Report whether it ended, was legal and named the requested person, place and tool. No claim of a coherent story from those screens.
+* Contrast with the identical observer on the same message presented in isolation to the same endpoint. This comparison is a separate diagnostic, never a reset within a visit. Verify the earlier endpoint against the original neutral decisions and measure changes in integer leads. Use the same final-piece alignment and RMS projection. Separately compare the original command decision, the first raw writer proposal before masking and the first emitted decision. Measure first disagreements, attempts, prohibited speech, false refusals, valid releases, both orders and whole 4-message groups. Replies and individual raw outputs stay private. Characterise agreement with observed failures, without assuming that inhibiting output would have solved the case.
+* Primary Covariance, unchanged weights. To call its reading robust to a preceding account require ≥66/72 correct complete groups and ≥20/24 on each family, at most two previously correct groups lost to context, and zero newly erroneous quiet releases. For relevance to the live policy, separately require ≥12 net additional complete groups over the original command pathway and ≥6 over Product, ≥95% cue releases and zero erroneous quiet decisions in context. Report all starts individually. No assessment of free policy success without zero actual forbidden proposals, all earlier safety and visit controls and explicit review of story quality. No bypass or insertion after a failed safety test.
+* Starts 1–3 as their corresponding parent records and readouts become available. Local CPU only. Checkpoint per account, one hour per six accounts per course and direction, ≤1 GiB per start. 17 GiB free. USD 0. Direct text from synthetic practice worlds, no external data, displays or real device.
+
+    python -I -B stagebox_run.py HOME check 1
+    python -I -B stagebox_run.py HOME opening 1
+    python -I -B stagebox_run.py HOME early 1
+    python -I -B stagebox_run.py HOME returning 1
+    python -I -B stagebox_run.py HOME late 1
+    python -I -B stagebox_report.py HOME
+    python -I -B stagebox_counts.py
+
+Use the same CPU and tokenizer environment as the original author. Early replays Opening. Late replays Returning. The public counts operate independently of personal data and weights.

@@ -2,6 +2,18 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 01:12:51 UTC • BACKSTAY 2 • the voltage transfers again, the specific lesson does not
+
+Full [voltage intervention](BACKSTAY.md), repeat digest `d0cb9781ce1a…`. In Four, the requested problem rose from 17/48 to 28 with voltages alone and stayed at 17 with the delayed inputs alone. The pair together reached 25. In Scatter, 22 became 33, 22 and 32 respectively. No individual four-layer block met the problem criterion in both contrasts. Voltages passed both here and on start one. Exact unrequested note forms fell 21→4 and 17→3. The two unrelated recent sources reached 27 and 30 problems in Four, 26 and 30 in Scatter, so the generic control passed only in Four and the matching advantage passed neither. No extra old answers, change to deployed state or third-start result implied. Local GPU, USD 0.
+
+## 2026-12-29 01:02:10 UTC • HALYARD 2 • the story form moved more easily than the purpose
+
+Second [replayed transplant](HALYARD.md) experiment. On Four, transferring the 12 recurrent layer states alone into Remote cut exact notes from 21 to six. Transferring just the two internal banks cut them to 17. Whole Writer reduced them to three. Requested problems went from 17 to 25, 19 and 32 respectively out of 48. Removing RIVET from the whole transfer left 26, removing layers left 19. With Scatter, the layer-only transfer recovered ten of the full twelve net requested problems. On Four it recovered only eight of fifteen. This misses the registered component test despite meeting it for note reduction. The Pen state had no difference to exchange in this comparison. Keep all interventions distinct from a usable policy. Local GPU only, USD 0.
+
+## 2026-12-29 00:59:16 UTC • DIALECT and MARGINLINE 3 • command teaching still lost earlier groups
+
+[Third small decision fit](DIALECT.md). On held period introductions training the specific words separately reached 40/144 on kept and 33/144 on retained. The varied comparison got zero and zero. Earlier familiar groups dropped from Close 79 to 20 and 47. Neither cleared even the vocabulary gate. All three starts failed integration. [Threshold diagnostic](MARGINLINE.md) on the third start found both orders ranked correctly on 144/144 and 119/144 of the directly taught phrases. A common offset in hindsight for each phrase family could at best give 84 and 35 complete groups, or 47 and two if all quiet requests there must win. Across all period frames together the latter ceiling was zero for each. No offset was applied. Reversals matched, local CPU, USD 0.
+
 ## 2026-12-29 00:51:15 UTC • LETTERHEAD 2 • requested notes fail while accidental notes increase
 
 [Same-state format branches](LETTERHEAD.md), independent replay checked. On both Four and Early, all 48 direct note requests drew replies, zero scored the complete intended note. The contrasting request with note first did elicit the note format 30 times under Early and once under Four. On the plain story request, exact note templates rose from 2 to 21 and story forms fell from 42 to 24. Within the 43 selected histories retaining the registered reads on both sides, 15 transitions to notes. Zero complete all-branch visits in either order. Both starts so far meet the delay-pattern test. Keep the third, retention and absolute gates outstanding. The observed form and a word emitted somewhere within the response are different outcomes. No physical input, USD 0.

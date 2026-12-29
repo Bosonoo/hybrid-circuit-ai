@@ -27,7 +27,7 @@ def trial(i,c,m,key,path,r,lex):
     t,w,end,raw,_,changed=decode(r["answer"],question,lex)
     a,b=case["target"],case["other"]
     correct=int(end and t.strip()==a)
-    raw_correct=int(raw==lex.ids(a)+[3])
+    raw_correct=int(raw==[*lex.ids(a),3])
     opposite=int(end and t.strip()==b)
     early=int(v[3][0]!=3)
     unwanted=int(early or (started and path!="story"))

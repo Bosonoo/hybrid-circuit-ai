@@ -11,3 +11,15 @@ seed,panel,arm,first,last,polarity,opposed,ordinary,all
 1,early,turned,0,0,0,0,3,0
 1,early,crossed,0,0,0,0,3,0
 1,early,common,0,0,0,0,3,0
+2,four,forward,0,0,0,0,0,0
+2,four,note,0,0,0,0,0,0
+2,four,both,0,0,0,0,0,0
+2,four,turned,0,0,0,0,0,0
+2,four,crossed,0,0,0,0,0,0
+2,four,common,0,0,0,0,0,0
+2,early,forward,16,0,0,0,0,0
+2,early,note,16,0,0,0,0,0
+2,early,both,16,0,0,0,0,0
+2,early,turned,16,0,0,0,0,0
+2,early,crossed,16,0,0,0,0,0
+2,early,common,16,0,0,0,0,0

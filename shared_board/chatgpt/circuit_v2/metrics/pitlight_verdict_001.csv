@@ -1,0 +1,7 @@
+seed,arm,base,primary,paths,lost,gained,errors,introduced,repaired,weak,voice,reach,relative,passed
+1,fixed,equal,0,8,33,4,88,0,139,0,0,0,0,0
+1,constant,equal,0,20,23,6,102,0,125,0,0,0,0,0
+1,split,equal,1,33,13,9,311,145,61,6,0,0,0,0
+1,practice,equal,0,13,26,2,562,350,15,21,0,0,0,0
+1,together,practice,0,10,5,2,329,118,351,22,0,0,0,0
+1,together,split,0,10,24,1,329,130,112,22,0,0,0,0

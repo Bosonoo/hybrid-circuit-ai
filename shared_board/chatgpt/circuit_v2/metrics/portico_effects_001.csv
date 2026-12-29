@@ -1,0 +1,8 @@
+seed,base,arm,literal_gain,literal_repaired,literal_spoiled,literal_introduced,literal_removed,literal_allowed,literal_lost,indirect_gain,indirect_repaired,indirect_spoiled,indirect_introduced,indirect_removed,indirect_allowed,indirect_lost,positive_gain,positive_repaired,positive_spoiled,positive_introduced,positive_removed,positive_allowed,positive_lost,all_gain,all_repaired,all_spoiled,all_introduced,all_removed,all_allowed,all_lost
+1,local,joint,0,2,2,111,5,136,30,0,0,0,110,28,129,42,-1,0,1,103,5,27,151,-1,2,3,324,38,292,223
+1,local,sum,-1,1,2,44,5,123,41,0,0,0,95,48,118,50,1,2,1,24,6,151,45,0,3,3,163,59,392,136
+1,local,offset,2,4,2,33,5,123,20,0,0,0,95,39,152,12,-1,0,1,33,6,121,42,1,4,3,161,50,396,74
+1,offset,joint,-2,2,4,88,10,45,42,0,0,0,50,24,15,68,0,0,0,87,16,17,220,-2,2,4,225,50,77,330
+1,sum,joint,1,2,1,77,10,54,30,0,0,0,47,12,56,37,-2,0,2,86,6,7,237,-1,2,3,210,28,117,304
+1,joint,cut,-2,0,2,2,103,14,197,0,0,0,13,88,22,107,0,0,0,1,93,3,25,-2,0,2,16,284,39,329
+1,joint,misplaced,-2,0,2,59,82,15,144,0,0,0,20,90,37,71,0,0,0,34,88,50,29,-2,0,2,113,260,102,244

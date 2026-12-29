@@ -1,0 +1,17 @@
+seed,course,arm,history,scope,n,unique,cards,typical10,maximum,distinct_ordered,distinct_action,accepted,complete,silent,ordered,original,own_full,own_cast,next_full,next_cast
+1,opening,parent,direct,all,24,24,24,450,51,0,0,5,5,0,0,0,0,0,0,0
+1,opening,parent,direct,accepted,5,5,5,470,51,0,0,5,5,0,0,0,0,0,0,0
+1,opening,parent,mixed,all,48,29,29,465,61,0,0,8,0,0,0,0,0,0,0,0
+1,opening,parent,mixed,accepted,8,5,5,480,50,0,0,8,0,0,0,0,0,0,0,0
+1,opening,joint,direct,all,24,23,24,450,56,1,0,3,3,2,1,0,0,0,0,0
+1,opening,joint,direct,accepted,3,3,3,450,51,0,0,3,3,0,0,0,0,0,0,0
+1,opening,joint,mixed,all,48,27,28,440,55,0,0,4,0,4,0,0,0,0,0,0
+1,opening,joint,mixed,accepted,4,3,3,480,50,0,0,4,0,0,0,0,0,0,0,0
+1,returning,parent,direct,all,24,24,24,465,57,19,19,19,19,0,19,19,0,3,0,0
+1,returning,parent,direct,accepted,19,19,19,470,57,19,19,19,19,0,19,19,0,3,0,0
+1,returning,parent,mixed,all,48,26,26,485,58,19,18,37,0,0,37,35,0,5,0,0
+1,returning,parent,mixed,accepted,37,19,19,490,58,17,17,37,0,0,33,33,0,5,0,0
+1,returning,joint,direct,all,24,24,24,465,56,20,19,18,18,0,20,19,0,3,0,0
+1,returning,joint,direct,accepted,18,18,18,480,56,18,18,18,18,0,18,18,0,3,0,0
+1,returning,joint,mixed,all,48,28,29,470,57,20,18,32,10,4,35,32,0,4,0,0
+1,returning,joint,mixed,accepted,32,17,17,505,57,17,16,32,10,0,32,30,0,4,0,0

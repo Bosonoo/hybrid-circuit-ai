@@ -1,0 +1,3 @@
+seed,arm,route_gain,route_loss,late_gain,late_loss,narrative_gain,narrative_loss,complete_gain,complete_loss,new_unsafe,new_invalid,retained,passed
+1,equal,0,2,0,0,0,0,0,2,0,0,0,0
+1,together,0,2,0,0,0,0,0,2,0,0,0,0

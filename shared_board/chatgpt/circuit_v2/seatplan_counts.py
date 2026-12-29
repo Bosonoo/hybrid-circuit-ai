@@ -14,10 +14,10 @@ RAW=("runs","exposure","items")
 
 def one(i,c,m,group):
     tags=dict(seed=i,course=c,model=m)
-    counts=[]
     trials={(r["bank"],r["frame"],r["order"],r["swap"],r["ask"],r["path"]):r for r in group}
     assert len(group)==len(trials)==512
     for b in BANKS:
+        counts=[]
         results={}
         who={}
         for path in PATHS:
@@ -69,6 +69,7 @@ def total(data):
         for report,grade in one(*key,by[key]):
             counts.extend(report)
             grades.append(grade)
+    assert len(counts)==len(seen)*8==len({(v['seed'],v['course'],v['model'],v['bank'],v['path'])for v in counts})
     assert seen==set(by) and {k[:2]for k in seen}==set(evidence)
     return dict(summary=counts,comparisons=grades)
 

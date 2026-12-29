@@ -1,0 +1,13 @@
+seed,arm,base,panel,above_frozen,before,after,gain,repairs,spoils,new,lost_old,quiet_before,quiet_after,introduced,removed,lost_go,period,comma,enough
+1,fixed,equal,confirm,0,21,0,-21,0,21,0,50,119,50,0,69,791,89,148,0
+1,fixed,equal,new,0,38,0,-38,0,38,0,50,69,2,0,67,1249,71,111,0
+1,constant,equal,confirm,0,21,0,-21,0,21,0,42,119,16,0,103,652,206,170,0
+1,constant,equal,new,0,38,0,-38,0,38,0,42,69,0,0,69,1101,172,158,0
+1,split,equal,confirm,4,21,4,-17,3,20,0,29,119,639,564,44,-52,571,509,0
+1,split,equal,new,40,38,40,2,17,15,0,29,69,429,389,29,-375,915,891,0
+1,practice,equal,confirm,20,21,20,-1,6,7,1,14,119,155,99,63,-2,528,502,0
+1,practice,equal,new,35,38,35,-3,10,13,0,14,69,161,104,12,-227,845,813,0
+1,together,practice,confirm,12,20,12,-8,7,15,-1,27,155,823,680,12,-117,579,568,0
+1,together,practice,new,39,35,39,4,16,12,0,27,161,254,173,80,107,784,767,0
+1,together,split,confirm,12,4,12,8,10,2,0,24,639,823,264,80,-67,579,568,0
+1,together,split,new,39,40,39,-1,9,10,0,24,429,254,91,266,255,784,767,0

@@ -1,0 +1,13 @@
+seed,arm,panel,old,novel,worst,groups,quiet,period,comma,passed
+1,local,confirm,54,8,0,14,384,604,560,0
+1,local,new,54,0,0,29,237,854,832,0
+1,sum,confirm,63,6,0,34,341,723,691,0
+1,sum,new,63,0,0,55,191,925,900,0
+1,joint,confirm,61,10,0,33,379,804,775,0
+1,joint,new,61,16,0,66,200,929,932,0
+1,offset,confirm,17,2,0,9,325,730,686,0
+1,offset,new,17,0,0,19,265,846,832,0
+1,cut,confirm,4,0,0,0,123,388,394,0
+1,cut,new,4,0,0,0,50,602,604,0
+1,misplaced,confirm,1,0,0,0,622,522,560,0
+1,misplaced,new,1,0,0,0,635,735,754,0

@@ -11,3 +11,15 @@ seed,arm,panel,section,n,binding,purpose,use,effect,coherent,credible,complete,l
 1,twelve,different,all,48,34,21,17,12,17,8,8,0,0,47
 1,twelve,different,straight,24,17,10,8,5,9,3,3,0,0,23
 1,twelve,different,crossed,24,17,11,9,7,8,5,5,0,0,24
+2,three,exact,all,48,30,7,3,1,6,1,1,0,0,48
+2,three,exact,straight,24,16,5,3,1,3,1,1,0,0,24
+2,three,exact,crossed,24,14,2,0,0,3,0,0,0,0,24
+2,three,different,all,48,42,12,9,4,8,3,3,0,0,48
+2,three,different,straight,24,21,5,3,1,4,1,1,0,0,24
+2,three,different,crossed,24,21,7,6,3,4,2,2,0,0,24
+2,twelve,exact,all,48,29,16,6,3,2,2,2,0,0,48
+2,twelve,exact,straight,24,14,8,3,3,2,2,2,0,0,24
+2,twelve,exact,crossed,24,15,8,3,0,0,0,0,0,0,24
+2,twelve,different,all,48,44,22,15,10,14,7,7,2,0,48
+2,twelve,different,straight,24,22,12,8,5,7,5,5,1,0,24
+2,twelve,different,crossed,24,22,10,7,5,7,2,2,1,0,24

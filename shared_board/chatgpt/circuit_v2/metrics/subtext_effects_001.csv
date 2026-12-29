@@ -1,0 +1,6 @@
+seed,base,arm,before,after,repaired,spoiled,kept,gain,loss,positive,quiet,wrong,removed,added,heard,missed,all_new,all_fixed,better
+1,many,indirect,1,3,3,1,0,0,0,0,246,264,9,27,28,27,38,28,0
+1,narrow,many,3,1,1,3,0,0,0,0,233,246,33,46,70,42,63,72,0
+1,equal,narrow,0,3,3,0,0,0,0,1,200,233,30,63,95,34,104,69,0
+1,equal,many,0,1,1,0,0,0,0,1,200,246,12,58,100,11,77,51,0
+1,equal,indirect,0,3,3,0,0,0,0,1,200,264,8,72,99,9,83,47,0

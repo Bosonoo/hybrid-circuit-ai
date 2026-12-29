@@ -1,0 +1,5 @@
+stage,seed,factor,arm,base,before,after,repairs,spoils,gain,new_gain,transfer_gain,fresh_gain,lost_old,recovered_old,quiet_before,quiet_after,introduced,removed,supports
+confirm,1,equal,equal,together,18,21,7,4,3,0,-12,4,9,2,817,677,226,366,0
+confirm,1,specific,equal,shifted,4,21,17,0,17,0,5,0,1,5,663,677,216,202,0
+new,1,equal,equal,together,28,38,19,9,10,0,-12,4,9,2,912,627,164,449,0
+new,1,specific,equal,shifted,36,38,11,9,2,0,5,0,1,5,542,627,209,124,0

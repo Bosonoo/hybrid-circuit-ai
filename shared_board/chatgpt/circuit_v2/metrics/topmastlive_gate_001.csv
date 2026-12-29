@@ -2,3 +2,6 @@ seed,control,arm,gain,visits,repairs,wrong,lost,prior,scope,maximum,maintained,e
 1,natural,bank,26,8,26,0,0,0,0,0,1,1,0
 1,natural,register,26,8,26,0,0,0,0,0,1,1,0
 1,bank,register,0,0,0,0,0,0,0,0,1,0,0
+2,natural,bank,0,0,0,0,0,0,0,0,1,1,0
+2,natural,register,0,0,0,0,0,0,0,0,1,1,0
+2,bank,register,0,0,0,0,0,0,0,0,1,1,0

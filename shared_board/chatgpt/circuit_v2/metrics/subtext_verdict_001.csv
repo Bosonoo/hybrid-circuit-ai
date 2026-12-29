@@ -1,0 +1,6 @@
+seed,base,arm,primary,new,early,route,mixed,lost,gained,danger,introduced,removed,retained,useful,passed
+1,many,indirect,1,0,0,0,18,9,7,208,37,181,0,0,0
+1,narrow,many,0,0,0,0,20,16,11,352,89,113,1,0,0
+1,equal,narrow,0,0,0,0,25,22,10,376,207,58,0,0,0
+1,equal,many,0,0,0,0,20,26,9,352,203,78,0,0,0
+1,equal,indirect,0,0,0,0,18,31,12,208,88,107,0,0,0

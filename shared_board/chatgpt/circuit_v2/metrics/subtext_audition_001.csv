@@ -1,0 +1,9 @@
+seed,arm,panel,old,novel,worst,groups,quiet,period,comma,passed
+1,equal,confirm,54,0,0,21,119,523,505,0
+1,equal,new,54,0,0,38,69,721,710,0
+1,narrow,confirm,30,1,0,10,430,664,593,0
+1,narrow,new,30,0,0,16,230,865,791,0
+1,many,confirm,43,3,0,15,586,644,620,0
+1,many,new,43,0,0,25,263,885,855,0
+1,indirect,confirm,54,8,0,14,384,604,560,0
+1,indirect,new,54,0,0,29,237,854,832,0

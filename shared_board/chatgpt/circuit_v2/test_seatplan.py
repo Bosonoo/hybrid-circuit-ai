@@ -9,7 +9,7 @@ from seatplan_run import DECK
 
 class Toy:
     legal=tuple(i==3 or i>=8 for i in range(4096))
-    def ids(self,v):return [8+deck.c.SITES.index(v)]
+    def ids(self,v):return (8+deck.c.SITES.index(v),)
     def decode(self,t):return deck.c.SITES[t[0]-8]if t else ""
 
 
@@ -17,7 +17,7 @@ def run():
     assert deck.audit()==DECK
     lex=Toy()
     def action(s,w="",edit=False):
-        u=(lex.ids(w) if w else [])+[3]
+        u=[*lex.ids(w),3]if w else [3]
         return dict(query=pin(s),output=u,proposed=[0,*u[1:]]if edit else u)
     items=[]
     for key in deck.KEYS:
@@ -41,7 +41,7 @@ def run():
     for g,k in one(1,"compact","rail",items):
         assert k["evidence"]and k["now"]==32 and not k["story"]
         assert g[2]["reversed"]==32 and g[2]["spoils"]==64 and g[2]["lost"]==32
-        assert all(not q["same"]for q in g)
+        assert len(g)==4 and all(not q["same"]and q["bank"]==k["bank"]for q in g)
     print("SEATPLAN matched swaps, changes, cancellations and after-writing losses verified")
 
 

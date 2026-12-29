@@ -2,3 +2,6 @@ seed,arm,practice,direct,pairs,quads,early,late,common,opposite,paraphrase,known
 1,aligned,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 1,three,1,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0
 1,twelve,5,5,1,0,1,2,0,0,0,1,1,1,0,0,0,0,0
+2,aligned,0,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+2,three,3,3,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+2,twelve,2,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0

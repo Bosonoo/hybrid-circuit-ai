@@ -42,3 +42,9 @@ Use the same HOME and ROOT as BANDSTAND. Start after the prior comparison for th
     python -I -B frontrow_counts.py
 
 Record the card hash and new independent readings between masking and reporting, using the five DRESSCIRCLE checks. Keep the same rating for the same role, task and text. The final optical test requires exactly the same output and state as its language control. Any different text is a transmission failure even when otherwise readable. All checkpoint and text paths stay outside the research tree. Repeat for the other two independent starts when available.
+
+### Optional reduction in repeated source checks
+
+The original first run uses `proscenium_run.py`. Future single-process workers can use `python -I -B scene_inventory.py HOME ROOT bench 1` as a timing and integrity check. Replace `bench` with one of the four execution phases and supply its seed for an ordinary traversal. The wrapper calls the same exam. It computes ten repeatedly used source subtrees once **within each call** to the inventory, discards them at return and verifies the ordinary source inventory before and after the traversal. All reads of state, proposals, snapshots, private records and earlier trials stay unchanged. Keep an independent unwrapped check when comparing. Run `python -I -B test_scene_inventory.py` for cache lifetime, source changes and exception tests.
+
+One local timing sample during other jobs took 17.9781 seconds for the first ordinary inventory and 0.8779 seconds for the first grouped inventory. Two grouped inventories took 1.9602 seconds total. Both matched the original and a final full check. This measures repeated source hashing only. The original costs and time caps still apply.

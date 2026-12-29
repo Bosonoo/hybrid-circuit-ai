@@ -1,0 +1,7 @@
+seed,arm,base,primary,frozen,prior,unsafe,repaired,introduced,support,absolute
+1,fixed,equal,0,1,746,339,407,0,0,0
+1,constant,equal,0,1,746,143,603,0,0,0
+1,split,equal,1,0,746,1785,261,1300,0,0
+1,practice,equal,0,0,746,810,337,401,0,0
+1,together,practice,0,0,810,2093,173,1456,0,0
+1,together,split,0,0,1785,2093,553,861,0,0

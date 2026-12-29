@@ -1,3 +1,5 @@
 seed,arm,panel,mentions_up,mentions_lost,problem_up,problem_lost,action_up,action_lost,result_up,result_lost,full_up,full_lost,ended_up,ended_lost,excess_up,excess_lost,invalid_up,invalid_lost,quiet_up,quiet_lost,follow_up,follow_lost,eligible_up,eligible_lost,exact_up,exact_lost,paired_top_up,paired_top_lost,paired_lead_up,paired_lead_lost,paired_family_sides_up,paired_family_sides_lost,paired_complete_up,paired_complete_lost,substantial
 1,aligned,exact,0,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 1,aligned,different,0,8,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,1,0,0,1,0,1,0,2,0,0,0,0
+2,aligned,exact,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,aligned,different,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0

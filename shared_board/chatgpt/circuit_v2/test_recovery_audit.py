@@ -17,6 +17,26 @@ class RecoveryAudit(unittest.TestCase):
     def test_historical_groups(self):
         self.assertEqual(audit.verify("CROSSORDER", audit.crossorder())[:2], (22, 140036))
         self.assertEqual(audit.verify("AUTHORSHIP", audit.authorship())[:2], (6, 47728))
+        self.assertEqual(audit.verify("TURNKEY", audit.turnkey())[:2], (6, 8488))
+
+    def test_missing_screen_batch(self):
+        with self.assertRaisesRegex(ValueError, "TURNKEY batch count"):
+            list(audit.turnkey(changed("turnkey_batches", lambda rows: rows.pop())))
+
+    def test_wrong_synthetic_screen(self):
+        def swap(rows):
+            a, b = rows[:2]
+            a["frame_sha256"], b["frame_sha256"] = b["frame_sha256"], a["frame_sha256"]
+
+        with self.assertRaisesRegex(ValueError, "TURNKEY original record"):
+            list(audit.turnkey(changed("turnkey_batches", swap)))
+
+    def test_inconsistent_deck(self):
+        def rewrite(rows):
+            rows[-1]["deck_sha256"] = "0" * 64
+
+        with self.assertRaisesRegex(ValueError, "TURNKEY shared deck"):
+            list(audit.turnkey(changed("turnkey_batches", rewrite)))
 
     def test_missing_row(self):
         def remove(rows):

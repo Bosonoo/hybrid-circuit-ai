@@ -1,4 +1,4 @@
-"""Verify 28 historical research records without model weights or private inputs.
+"""Verify 34 historical research records without model weights or private inputs.
 
 Run on the publication revision to pin the historical Python source bytes.
 All records are reconstructed in memory. No output files or network access.
@@ -14,6 +14,7 @@ WRITER = "onceballadlarge"
 EXPECTED = {
     "CROSSORDER": (22, "3e9a155f40e1e038c3c31f7f89cc2ae658dd8bbc9572ad5763630c3f5126a9e1"),
     "AUTHORSHIP": (6, "917aedf862f744e32d3f8d92004bf17c2894348304400fe13d57c2d0229171a0"),
+    "TURNKEY": (6, "dc4778dface4206e0dd874c5c5599aba2528ec12b7ceed3a4830547722267755"),
 }
 SOURCES = """
     authorship_cell autograph_cases autograph_course autograph_fit book_affix
@@ -183,6 +184,41 @@ def authorship(load=table):
             yield checked(b"".join(lines), run["steps"], "AUTHORSHIP log")
 
 
+def turnkey(read=table):
+    """Recreate six examiner receipts from the archived timing and synthetic hashes."""
+    chunks = read("turnkey_batches")
+    check(len(chunks) == 13, "TURNKEY batch count")
+    deck = chunks[0]["deck_sha256"]
+    frames = []
+    for j in range(13):
+        t = single(chunks, batch=str(j))
+        check(t["deck_sha256"] == deck and int(t["origin"]) == 24120847 + 997*j
+              and t["examples"] == "52", "TURNKEY shared deck")
+        frames.append(t["frame_sha256"])
+    public = ROOT / "metrics"
+    with (public / "turnkey.csv").open(encoding="utf-8-sig", newline="") as f:
+        runs = list(csv.DictReader(f))
+    check(len(runs) == 6, "TURNKEY runs")
+    # The original per-file digests precede this reconstruction. Use the exact
+    # public shard from this edition, including its published newline convention.
+    source = (public / "source_digests_20.json").read_bytes().replace(b"\r\n", b"\n")
+    entries = json.loads(checked(source,
+        "8cff94d8124a698c25c5ccc3e7d53bf2b630f2925e2d6d7a5ab6b408966f95e0",
+        "TURNKEY original index"))
+    for stage in ("greet", "relax"):
+        for seed in (1, 2, 3):
+            r = single(runs, stage=stage, seed=str(seed))
+            check(int(r["n"]) == 52 * len(frames), "TURNKEY population")
+            # 'matched' records common displays. It is independent of task success.
+            header = dict(seed=seed, checkpoint=f"v2{stage}{seed}/deploy.pt", sha256=r["sha256"],
+                          stage=stage, device="cuda", origin=24100837, start=24120847,
+                          batch=52, ticks=160, os_input=False, updates=0, usd=0.,
+                          matched=True, frames=frames, deck=deck, seconds=float(r["seconds"]))
+            raw = (json.dumps(header, indent=2, allow_nan=False) + "\n").replace("\n", "\r\n")
+            yield checked(raw.encode("ascii"), entries[f"v2turn{stage}{seed}/turnkey.json"],
+                          "TURNKEY original record")
+
+
 def verify(group, records):
     payloads = list(records)
     hashes = sorted(sha(b) for b in payloads)
@@ -192,6 +228,6 @@ def verify(group, records):
 
 
 if __name__ == "__main__":
-    for name, rebuild in (("CROSSORDER", crossorder), ("AUTHORSHIP", authorship)):
+    for name, rebuild in (("CROSSORDER", crossorder), ("AUTHORSHIP", authorship), ("TURNKEY", turnkey)):
         count, size, proof = verify(name, rebuild())
         print(name, count, "matched records,", size, "bytes,", proof)

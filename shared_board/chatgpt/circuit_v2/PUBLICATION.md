@@ -25,6 +25,7 @@ python -I -B turntable.py
 python -I -B barter_partial.py
 python -I -B frontrow_counts.py
 python -I -B postscript_counts.py
+python -I -B recovery_audit.py
 ```
 
 The [navigation check](research_links.py) reads the exact local Git tree. It checks inline relative links, spelling and case, Markdown line ranges and simple heading fragments. It skips external addresses, code examples and reference-style links. It cannot verify whether a valid line still says what a report claims.
@@ -39,11 +40,11 @@ The [navigation check](research_links.py) reads the exact local Git tree. It che
 
 ### Private recovery status, 29 December 2026 UTC
 
-**398 of 805 files verified.** This check covers a limited historical inventory of 134 folders. The first check verified 333 local copies. By 18:12 UTC, reconstruction of 22 CROSSORDER records and six AUTHORSHIP training logs brought the count to 361. Another 37 reconstructions brought it to 398, including all 122 listed configurations. Each verified file matched the recorded size and SHA-256 digest. See [the recovery report](RECOVERY.md) to reproduce the first 28 reconstructions from public tables.
+**408 of 805 files verified.** This check covers a limited historical inventory of 134 folders, including all 122 listed configurations. Each verified file matched the recorded size and SHA-256 digest. Since Archive 188 we recovered six TURNKEY summaries and four retention and visit records. See [the recovery report](RECOVERY.md) to reproduce 34 of the 75 reconstructions from public tables and check [the overlap with the measurement lists](RECOVERY.md#how-does-this-overlap-the-measurement-lists).
 
-**407 files still missing.** Earlier reports grouped 25 files as weights by extension. The study code and matching digests identify 16 partial training saves ([12 AUTHORSHIP](metrics/authorship_runs_01.csv) and [four CROSSORDER](metrics/crossorder_updates_01.csv)) and [nine FOOTHOLD diagnostic array archives](metrics/foothold_receipts.csv). All 25 remain missing. The other gaps comprise 279 measurement files, 45 saved states, 36 generated outputs, 12 receipts and 10 learning logs.
+**397 files still missing.** Earlier reports grouped 25 files as weights by extension. The study code and matching digests identify 16 partial training saves ([12 AUTHORSHIP](metrics/authorship_runs_01.csv) and [four CROSSORDER](metrics/crossorder_updates_01.csv)) and [nine FOOTHOLD diagnostic array archives](metrics/foothold_receipts.csv). All 25 remain missing. The other gaps comprise 269 measurement files, 45 saved states, 36 generated outputs, 12 receipts and 10 learning logs.
 
-**Evidence for at least 382 of the 407 missing files.** The original measurement index covered 276. Separate public study tables contain the expected SHA-256 digests for another 106 file paths. Some paths share a digest. The remaining 25 paths in this check all concern PROOFWORD reading trials on seed 3. A digest can verify a future recovery. It cannot replace the file. A public score may still be recounted when exact private continuation is unavailable.
+**Evidence for at least 372 of the 397 missing files.** The original measurement index covers 266. Separate public study tables contain the expected SHA-256 digests for another 106 file paths, 13 of which also appear in the supplemental list. The remaining 25 paths all concern PROOFWORD reading trials on seed 3. A digest can verify a future recovery. It cannot replace the file. A public score may still be recounted when exact private continuation is unavailable.
 
 ### Refresh the archive
 

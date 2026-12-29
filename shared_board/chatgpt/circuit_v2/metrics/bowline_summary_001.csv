@@ -1,0 +1,4 @@
+seed,arm,n,internal,exact,minimum,quiet,revived,gained,loss,attempted,worse,recovered,quartets,groups,negative,unwanted,new,removed,invalid,unfinished,same,follow,better,lost
+1,original,96,74,58,12,21,0,0,0,17,0,0,12,3,204,1,0,0,0,0,48,72,0,0
+1,family,96,74,61,12,4,3,3,0,31,14,0,12,3,204,1,0,0,0,0,46,72,0,0
+1,root,96,74,65,13,12,6,7,0,19,5,3,12,3,204,1,0,0,0,0,46,72,0,0

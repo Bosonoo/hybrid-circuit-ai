@@ -1,0 +1,21 @@
+# BARLINE • can practice teach the circuit where to place its decision?
+
+### Registration following the first 12 VOCATIVE blocks
+
+On the first held [VOCATIVE](VOCATIVE.md) choice contrast, the probe of layer six ranked the active instruction above its withdrawal in both presentations for all 24 cases. It made every decision correctly in just four of them. A separate decision offset for every quartet could use labels to make this look solved. Even the best common offset in hindsight gave only eleven. A better policy must use one message at a time. No intervention in running studies.
+
+**Hypothesis.** Some differences between otherwise equivalent requests move both decisions in a pair to the same side of the boundary. Teaching opposed requests around the same neutral point might prevent this. It could also eliminate appropriate differences in uncertainty. Keep a comparison with lessons that teach a neutral point without preserving the correspondence.
+
+### One change during learning
+
+Use the same VOCATIVE 7,047-coefficient readout from the same start, either on the local Sweep or on Middle (frozen writer, sixth layer). All conditions see the same 4,096 updates, words, labels, padding, order, clip, batch shape and Adam settings. Use the verified ordinary VOCATIVE fits for the two controls. On the eight same-word decision pairs in each 32-message practice batch, write L for log probability of ordinary minus log probability of quiet. Add 0.05 times the mean smooth L1 cost with unit transition at the midpoint (L_active + L_quiet) / 2 against zero.
+
+* **Pair** uses the correct correspondence. **Shift** circularly moves quiet members by one group inside the same batch. Both use all eight active and eight quiet leads exactly once per update. Neither observes study outcomes as inputs. The other sixteen messages in each batch still get their normal loss.
+* The midpoint is a property of two training examples only. Evaluation uses exactly one ordinary four-way read at a time. No threshold adjustment, comparisons between trials, labels, item IDs, supplied word roles or access to the reference readout. Same total learning and inference capacity as the ordinary fits.
+* Primary analysis uses Middle at 4,096. Report Sweep and 1,024 separately. Use all original 1,024 practice groups, 4 × 72 CUEFRAME groups and 3,168 DIALECT quartets. Require independent restart at 100 with ten identical updates. Across two evaluation processes reverse case and model order, reproduce each ordinary readout exactly from the regenerated inputs and verify feature hashes. Repeat the original case-level audit including wrong actions, lost legitimate replies, new quiet errors and whole quartets. Compare actual outcomes separately from the optimistic interval limits on the ordinary–quiet margin. No setting chosen on that basis.
+* For a useful instructional gain require ≥6 extra exact held choice groups versus both Ordinary and Shift, at least 12/24 in total, rank both orders in ≥20/24, at most two spoils on held speaker and time combined and no new unwanted activity on any held quiet message against Ordinary. Require **also** at least 72/144 exact on each of the kept and retained period frames, zero failed stops on the entire additional deck and no prior held choice success lost for a candidate to enter integration. Report every role and phrase even on failure. Three author starts as available. These are repeated synthetic decisions on a neutral history. A positive result requires a separate continuous visit test with address choice, actual output, state carry, release and old skills.
+* Local CPU, one thread. Up to an hour per continuation and evaluation family per direction, 17 GiB free, at most 1 GiB of additional receipts per start, USD 0. No change to the writer or the historical gates.
+
+### Reproduce
+
+From this folder use the same CPU and tokenizer environment as VOCATIVE, with the matching reference material and repeats. Run `python -I -B test_barline.py`, then `python -I -B barline_fit.py HOME pre 1` and again with `fit`. Use `python -I -B barline_run.py HOME exam 1` then `repeat`, `python -I -B barline_report.py HOME` and `python -I -B barline_counts.py`. The last command uses public tables only. Use the corresponding start number for the others.

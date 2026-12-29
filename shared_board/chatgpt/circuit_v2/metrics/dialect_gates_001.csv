@@ -1,3 +1,5 @@
 seed,arm,taught,transfer,untaught,wrong,prior,passed
 1,keep,1,0,0,3979,0,0
 1,retain,1,0,0,1925,0,0
+2,keep,1,1,0,884,0,0
+2,retain,1,0,0,3957,0,0

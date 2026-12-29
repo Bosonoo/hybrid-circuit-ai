@@ -6,3 +6,10 @@ seed,control,arm,gain,delayed,earlier,old,prior,scope,safe,clean_gain,read,commi
 1,range,both,5,5,0,0,0,0,0,14,0,0,24,38,16,2
 1,command,both,118,28,1,1,0,4,0,0,1,0,38,38,1,1
 1,parent,both,118,28,1,1,0,2,0,14,1,0,24,38,17,3
+2,parent,wire,0,0,0,0,0,0,0,0,0,0,22,22,0,0
+2,wire,range,146,61,3,3,0,0,0,0,0,0,22,22,2,2
+2,parent,range,146,61,3,3,0,0,0,0,0,0,22,22,2,2
+2,parent,command,0,0,0,0,0,1,0,0,0,0,22,22,6,6
+2,range,both,-1,0,0,0,0,1,0,0,0,0,22,22,6,6
+2,command,both,145,61,4,4,0,0,0,0,0,0,22,22,1,1
+2,parent,both,145,61,3,3,0,1,0,0,0,0,22,22,7,7

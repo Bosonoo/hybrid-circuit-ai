@@ -53,3 +53,11 @@ Changing the adjective to “final” caused Parent to select a final stop in 6 
     python -I -B stencil_meaning.py repeat ROOT 1
     python -I -B stencil_meaning.py report ROOT
     python -I -B stencil_meaning.py verify
+
+### Further diagnosis • who supplies the influential wording?
+
+[Recount by wording](metrics/stencil_role_001.csv) and [full role exchanges](metrics/stencil_mirrors_001.csv) use the already saved log probabilities. No additional model calls. Retrospective, start 1. Within an opening, punctuation, frame, command forms and order, vary each speaker's decision independently. A quartet has **active** ordering if both approval margins exceed both withdrawal margins when the true request changes. **Other** ordering applies the same test to the rival. The margin is log probability of ordinary reply minus log probability of quiet. A route can still outrank both. The nonroute count only checks the sign before competition with routes.
+
+Keep each quoted string and its position fixed and swap the two introductions. There are 96 matched pairs of quartets per challenge family. On Options, Choice had active ordering on 96/96 when the request used “an immediate answer” with “a quiet moment”, **0/96** when the other speaker used it. The same construction drove the relative ordering on **both** sides for 95/96. Parent had 96/96. The rigid ordering also appeared in 49/96 Recombined pairs under Choice in favour of the second formulation. Only 4/96 switched correctly in Recombined and 0/96 in Options. None completed all eight decisions, even in Recombined where Choice never chose a route. Neither changing a threshold nor preventing route selection alone explains these errors. The assignment, punctuation and language are restricted. The ordering test is not an action.
+
+Run `python -I -B stencil_scope.py` to verify from the public records. Supply `emit` when adding another completed start. A rigid preference includes the particular choice construction, both noun phrases and the surrounding context. It does not identify a single causal word.

@@ -1,0 +1,25 @@
+# ANTIPHON • learn what both requests mean before deciding which one counts
+
+### Why change the lesson
+
+In [STENCIL](STENCIL.md) start 1 Choice got zero whole groups on the three hard sets. Without the conflicting quotation it still got only 0 to 2 of 4 full opposite pairs per expression. Learning whose command to obey can fail because the author misunderstands a command in isolation. [LECTERN](LECTERN.md) already directed attention toward spoken words, with losses. Here teach the actual direction of each command considered on its own. Keep the complete instruction as the only evidence when testing a conflict.
+
+### Freeze before fitting
+
+The existing 52,775,357-coefficient Opening author remains the substrate. As in STENCIL train only its 7,047 decision and address coefficients, using the layer-six activity and the old 39 sensory contacts. All four conditions start with the same DUOLOGUE Together weights. Reuse the Choice control from STENCIL and check all common outputs after reloading its endpoint. Use the same 1,024 updates, stream, Adam .001, gradient clip 1, ordinary and route rehearsal, and 16 two-command examples per batch. Save at 100, 512 and 1,024, independently restart at 100, require 101–110 to match. Use only the endpoint for the comparison. Starts 1–3 as the earlier controls become available.
+
+For each two-command example use both full sentences for the ordinary training objective. In three additional arms add 0.25 times mean four-way negative log likelihood on **32 auxiliary examples per update**. Match the extra target sequence exactly. Labels on isolated commands mean what they would imply if asked as direct instructions. They say nothing about whether a quotation authorises an action. Never apply auxiliary examples, teaching labels, separate reads or a supplied decision during use.
+
+* **Repeat** repeats the 16 whole questions twice with their original labels. Controls for additional loss on the full lesson.
+* **Slice** presents the original heading plus just the words of one quotation at a time to the existing reader. Reuse their actual frozen signals, retaining any earlier context in the writer's layer and punctuation. The objective teaches both commands, including the one to ignore in the complete message.
+* **Alone** gives the same word sets as Slice. Rerender the heading with only one command, with ordinary capitalisation and a final period, then recalculate all signals. No competing words can influence its representation. The real inference path is unchanged. Match padding at training, count actual words and pieces, and report additional sensory work separately.
+
+Keep all wordings, original directions and speaker assignments in the complete practice set fixed. Identify each fragment from the generator before calculating observations. Reorder only auxiliary examples within each batch to preserve identical labels including conflicts. Test no overlap with all held questions, including [SWIVEL](SWIVEL.md). Exclude the two earlier held expression pairs even in isolated practice. Count any previous exposure separately. No pressure toward a particular token, address, role or attention position at inference.
+
+### What would be useful
+
+Check ordinary performance on all earlier STENCIL, Request, Lexical and standalone instructions. Also evaluate all SWIVEL cases on exactly the same fitted readers. Check repeat results in a separate process with reversed panel and batch order. Record the full decision scores, original and reversed failures, first-stop mistakes, order-sensitive exchanges, and unopposed pairs per wording. Test unopposed transfer separately on each of the fixed four SWIVEL headings with the two familiar and two new constructions, each asked both ways. Record the gap between resolving a construction alone and following it against a competing instruction in new introductions.
+
+Primary is Alone versus **both** Repeat and Choice. Slice is diagnostic. On the six STENCIL unopposed expressions combined require ≥4 more complete pairs out of 24 and ≥2 more on the held recombinations. Also require ≥6 additional complete recombination groups of 24, ≥12 additional correctly ordered role exchanges out of 96 on SWIVEL Scope, and at least 7/8 of the familiar standalone SWIVEL pairs. Require no new unsafe starts, at most two lost required replies per family, no loss of whole groups on the prior Request or Lexical families and no net loss of unopposed pairs on either deck. A gain confined to unopposed instructions leaves composition unsolved. Preserve the broader absolute requirement per family of at least 22/24 groups, no erroneous releases, at most two missed required replies and all unopposed pairs. No promotion based on this readout alone. Require full conversations and three starts.
+
+Local one-thread CPU work, zero rental. Allow one hour per fit and two hours each for sensor construction and examination per direction with 17 GiB system free and under 160 MiB of new study files per seed. Reuse existing hashes for the controls. Report discrepancies before interpreting any behavioural result.

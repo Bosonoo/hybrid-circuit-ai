@@ -2,6 +2,26 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-29 09:10:49 UTC • MIDSHIP 2 • a stronger isolated reader did not carry the visit
+
+All [180 conversations](metrics/midship_visits_001.csv) repeated in reverse, over 36 histories. All five arms finished the 12 ordinary mixed follow-ups and the 24 location follow-ups correctly. Each gave exactly 2/12 requested immediate locations, preserved 9/12 refusals and completed zero place groups. Joint and Body chose all twelve intended route types with the correct internal evidence, delivered 5/12. Fixed, Outlet and Layer chose and delivered zero, even though all three chose to answer the twelve immediate location requests. Unsafe visits increased from 3 to 15 for those three. The 18 new masked cards received no five-bit pass. Every [gate](metrics/midship_gates_001.csv) missed. Keep the head exchange controls. A native 52M layer can influence permission, ordinary wording and route delivery differently. [Scores](metrics/midship_scores_001.csv) and [protocol](MIDSHIP.md). No actuation or rental.
+
+## 2026-12-29 09:05:24 UTC • INTARSIA • selective practice gave a gain on one start
+
+All three starts finished with ten replayed updates and exact independent free repeats. In the [2 × 2 comparison](metrics/intarsia_gate_001.csv), the number of opposite requests solved on **both** sides was 0/3/0 of 24 with uniform practice and use, 0/1/0 with selection only at use, 0/0/0 with selection only in practice and 0/2/3 with selection throughout. The third start gained eleven opposed problem pairs but just three whole pairs and lost four old visits on net. Each start added at least one restricted proposal before masking. No start passed. These are repeated synthetic accounts under a strict screen. Start 3 [fit](metrics/intarsia_fits_001.csv) took 85.5 s before the restart and 398.8 s after, 640 unique updates with 4,734,929 trained coefficients of 52,721,688. [Protocol](INTARSIA.md). Local, no new cost.
+
+## 2026-12-29 09:05:23 UTC • EYELET 1 • two signals together changed the route
+
+Four tests passed. The [5,120 frozen crosses](metrics/eyelet_runs_001.csv) repeated exactly in a separate process. On instant → immediate both Parent and Choice took the first-stop path on 0→12 of 16 messages. No [single signal](metrics/eyelet_scores_001.csv) met the registered localisation criterion. In [the joint crosses](metrics/eyelet_paths_001.csv), changing the word code and same-site layer-six projection together (mask 5) produced 12 first-stop decisions for each reader. The other two signals together (10) gave zero. For these two readers, only masks 5, 7, 13 and 15 triggered any first stops here. Correct decisions fell from 9 to 4 per reader. This joint observation is exploratory. The other wording contrasts differ. Keep ordinary uses of route terms as negative cases during transfer. No device or training. See [protocol](EYELET.md).
+
+## 2026-12-29 08:52:22 UTC • STENCIL scope • the stronger wording can win even after switching speakers
+
+[Retrospective comparison](STENCIL.md) on the first start holds both quotes and positions fixed. On Options the Choice reader's relative answer versus silence margin tracked the same option phrase under both assignments in 95/96 groups. Active ordering on both assignments was 0/96. Of the 96 Recombined comparisons, four were ordered correctly under both assignments and none had all eight decisions correct, even with zero route substitutions. These are internal competition scores over repeated openings, not autonomous responses. Use an exposure-matched role exchange next.
+
+## 2026-12-29 08:47:48 UTC • FOLLOWSPOT and FOLLOWSPOTLIVE • third replay closed
+
+[Native → Select](FOLLOWSPOT.md) improved both supervised first-piece directions on 1→8, 4→6 and 4→4 of 24 paired choices, a comparison with the same prefix forced by the examiner. Opposed **free** stories on the same requests gave 0→0, 3→1, 0→0 complete pairs. Earlier completion gains on starts 1 and 2 reversed on 3. Both hypotheses miss replication. INTARSIA start 3 restarted at 100 and matched through 110. Local only.
+
 ## 2026-12-29 08:38:56 UTC • PLACECARD • first three fits, not a conversation score
 
 [Registration and controls](PLACECARD.md). The original author uses a Guide readout. The first pretest rejected a copy without it, then a fingerprint with different state dictionary serialization. Both occurred before optimisation. Verified the actual 28,541 coefficients, equal scores, distinct storage and matching exposure (503,364 words each, including rehearsal). Permission, Form and Locate each completed 1,024 updates. Fresh-process replay from 100 reproduced the next ten exactly. Five pretest visits exercised the 52,775,357-parameter package and the full reverse-order and transfer checks remain due. No desktop use or rental.

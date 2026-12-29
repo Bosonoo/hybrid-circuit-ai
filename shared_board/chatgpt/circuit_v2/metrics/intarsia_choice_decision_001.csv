@@ -3,3 +3,5 @@ seed,arm,cue,fresh,complete_cue,complete_fresh,complete_change,opening,withdraw,
 1,select,0,1,0,0,0,0,0,2,0,0,0
 2,uniform,1,0,0,0,0,0,0,0,0,0,0
 2,select,3,2,0,2,2,0,0,0,0,0,0
+3,uniform,0,3,0,0,0,0,0,10,0,0,0
+3,select,3,8,1,0,3,0,0,8,1,0,0

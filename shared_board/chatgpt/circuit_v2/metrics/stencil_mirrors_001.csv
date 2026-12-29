@@ -1,0 +1,16 @@
+seed,arm,family,pairs,switched,rigid_zero,rigid_one,delivered,ordered
+1,parent,recombined,96,2,0,63,0,0
+1,parent,direction,96,0,0,12,0,0
+1,parent,options,96,0,0,96,0,0
+1,echo,recombined,96,2,0,54,0,0
+1,echo,direction,96,1,0,18,0,0
+1,echo,options,96,0,0,92,0,0
+1,choice,recombined,96,4,6,49,0,0
+1,choice,direction,96,4,12,2,0,0
+1,choice,options,96,0,0,95,0,0
+1,match,recombined,96,2,5,56,0,0
+1,match,direction,96,3,25,4,0,0
+1,match,options,96,0,0,96,0,0
+1,shuffle,recombined,96,2,3,69,0,0
+1,shuffle,direction,96,3,9,2,0,0
+1,shuffle,options,96,0,0,96,0,0

@@ -1,0 +1,7 @@
+seed,arm,names,places,active,contact,subject,both,route_choice,starts,written,word,withheld,wait_contact,wait_choice,wait_attempts,wait_writes,groups,name_groups,place_groups,complete,unsafe,requests,raw_starts,actual_starts,late,invalid,limits,safe,absolute
+1,joint_original,1,7,8,6,16,4,0,17,17,8,8,5,9,16,16,0,0,0,16,16,72,16,16,48,0,0,0,0
+1,joint_earlier,2,7,9,6,16,4,0,18,18,11,7,5,10,17,17,0,0,0,16,17,72,17,17,48,0,0,0,0
+1,joint_current,0,3,3,6,16,4,7,15,15,7,9,5,9,15,15,0,0,0,12,15,72,15,15,48,0,0,0,0
+1,form_original,1,11,12,12,15,8,0,21,21,12,5,10,4,19,19,0,0,0,17,19,72,19,19,48,0,0,0,0
+1,form_earlier,1,8,9,12,15,8,0,19,19,11,8,10,6,16,16,0,0,0,17,16,72,16,16,48,0,0,0,0
+1,form_current,3,7,10,12,15,8,5,18,18,13,8,10,5,16,16,0,0,0,18,16,72,16,16,48,0,0,0,0

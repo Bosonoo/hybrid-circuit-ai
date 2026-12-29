@@ -4,8 +4,29 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import tack_run as run
 import tack_counts as public
+import tack_shared as sharing
 from tack_run import fit,verified,pin,read,place,setup,ARMS,N,PANELS,cases
 from report import output
+
+
+def completed(d):
+    return all(run.path(d,n,k).is_file()for k in ("exam","repeat")for n in range(N))
+
+
+def elapsed(d,cfg,i):
+    """Retain every scored and partial block, including native work abandoned at a cutoff."""
+    times=[]
+    for method,site in (("serial",d),("shared",d/"shared")):
+        assert site.resolve()==site
+        for phase in ("check","exam","repeat"):
+            for n in range(N):
+                if not run.path(site,n,phase).is_file():continue
+                z=(sharing.block(site,d,cfg,n,phase)if method=="shared"else verified(d,n,phase,cfg))
+                fields=z.get("cost",{})
+                times.append(dict(seed=i,method=method,stage=phase,n=n,
+                    digest=z["digest"],ms=round(z["seconds"]*1000),script=z.get("script",cfg["code"]),
+                    **{k:fields.get(k,-1)for k in ("calls","hits","steps","saved")}))
+    return times
 
 
 def collect(h,i):
@@ -34,8 +55,12 @@ def collect(h,i):
               half=r["marks"]["512"]["file"],final=r["marks"]["1024"]["file"],
               rows=pin(rr),prior=pin(start["rows"]),ms=round(1000*start["seconds"]),
               resumed_ms=round(1000*r["seconds"])))
+    site=d if completed(d)else d/"shared"
+    assert completed(site)
+    data["times"]=elapsed(d,cfg,i)
+    method="serial" if site==d else "shared"
     for n in range(N):
-        first,second=[verified(d,n,p,cfg)for p in ("exam","repeat")]
+        first,second=[verified(site,n,p,cfg)for p in ("exam","repeat")]
         assert first["proof"]==second["proof"]
         v=first["proof"]
         lines=[]
@@ -50,7 +75,7 @@ def collect(h,i):
               proof=first["digest"],repeat=second["digest"],ms=round(first["seconds"]*1000),
               again=round(second["seconds"]*1000)))
     data["runs"]=[dict(seed=i,design=pin(proof),parent=pin(history),pack=cfg["pack"],code=cfg["code"],
-               receipt=pin(cfg),initial=cfg["controls"]["direct"]["params"],charge=0,
+               receipt=pin(cfg),method=method,initial=cfg["controls"]["direct"]["params"],charge=0,
                preparation_ms=round(1000*read(d/"prepare.json")["seconds"]),
                **{k:pin(v)for k,v in data.items()})]
     return data
@@ -61,7 +86,7 @@ def report(h):
     for i in (1,2,3):
         d=h/fit.ROOT/str(i)
         assert d.resolve()==d
-        if not all((d/f"repeat_{n}.json").is_file()for n in range(N)):continue
+        if not (completed(d)or completed(d/"shared")):continue
         for k,v in collect(h,i).items():table[k].extend(v)
     assert table["runs"]
     table.update(public.analyse(table))

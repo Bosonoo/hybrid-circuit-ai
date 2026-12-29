@@ -1,0 +1,7 @@
+seed,base,arm,unsafe,lost
+1,voice,word,0,1
+1,voice,span,0,3
+1,voice,source,0,3
+1,word,span,3,3
+1,word,source,2,3
+1,span,source,0,1

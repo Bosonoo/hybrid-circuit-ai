@@ -17,3 +17,12 @@ seed,arm,group,n,distinct,problem,available,effect,same,correct,triple,triple_co
 2,compose,all,40,40,24,18,12,12,12,11,11,12
 2,compose,success,14,14,14,14,12,12,12,11,11,12
 2,compose,miss,26,26,10,4,0,0,0,0,0,0
+3,original,all,40,39,1,1,0,0,0,0,0,0
+3,original,success,0,0,0,0,0,0,0,0,0,0
+3,original,miss,40,39,1,1,0,0,0,0,0,0
+3,observe,all,40,40,1,1,0,0,0,0,0,0
+3,observe,success,0,0,0,0,0,0,0,0,0,0
+3,observe,miss,40,40,1,1,0,0,0,0,0,0
+3,compose,all,40,40,18,13,12,8,8,7,7,8
+3,compose,success,8,8,7,7,8,6,6,6,6,6
+3,compose,miss,32,32,11,6,4,2,2,1,1,2

@@ -41,6 +41,25 @@ class Outcomes(unittest.TestCase):
             d[1]["before"]="cast changed"
             study.group(1,"direct",0,"novel",d)
 
+    def test_cost_and_identity(self):
+        visits=[dict(proof=f"block{j}",ms=171,again=169)for j in range(24)]
+        record=dict(method="shared",code="original")
+        costs=[]
+        for method,script in (("shared","second"),("serial","original")):
+            for stage,ids in (("check",(1,12)),("exam",range(24 if method=="shared"else 17)),
+                              ("repeat",range(24)if method=="shared"else ())):
+                for j in ids:
+                    calls,hits,steps,saved=(85,60,420,280)if method=="shared"else (-1,)*4
+                    costs.append(dict(method=method,stage=stage,n=j,script=script,
+                                  ms=169 if stage=="repeat"else 171,digest=visits[j]["proof"],
+                                  calls=calls,hits=hits,steps=steps,saved=saved))
+        study.timings(record,visits,costs)
+        for k,v in (("digest","wrong"),("script","wrong"),("hits",57),("saved",421),("ms",3600000)):
+            with self.assertRaises(AssertionError):
+                study.timings(record,visits,[dict(costs[0],**{k:v}),*costs[1:]])
+        with self.assertRaises(AssertionError):
+            study.timings(record,visits,costs+[costs[-1]])
+
     def test_net(self):
         g=lambda b:dict(choice=b,full=b,free=b)
         z=study.transitions([g(0),g(1),g(1)],[g(1),g(0),g(1)])

@@ -6,7 +6,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from loom_counts import rows
 from tack_cases import ARMS,TRAIN,block,trace,pin,label,PANELS as PAIRED
 
-RAW=("runs","fits","steps","cases","lines")
+RAW=("runs","fits","steps","cases","lines","times")
 PANELS=("early","late",*PAIRED)
 GROUPS=("choice","full","free")
 SCORES=("total","active","correct","word","subject","inner","needed","other","valid","true",
@@ -110,6 +110,32 @@ def practice(i,record,fits,steps):
         assert len({pin([r[k]for r in combined[a]])for a in arms})==1
 
 
+def timings(record,visits,costs):
+    choose=record["method"]
+    assert choose in ("serial","shared")
+    times={}
+    for q in costs:
+        key=q["method"],q["stage"],q["n"]
+        assert key not in times and key[1]in ("check","exam","repeat")
+        assert 0<=key[2]<24 and 0<q["ms"]<3600000
+        assert q["digest"]==visits[key[2]]["proof"]
+        if key[0]=="shared":
+            assert q["hits"]==60 and 80<q["calls"]<100 and 0<q["saved"]<q["steps"]
+        else:
+            assert key[0]=="serial" and q["script"]==record["code"]
+            assert q["calls"]==q["hits"]==q["steps"]==q["saved"]==-1
+        times[key]=q
+    for method in ("serial","shared"):
+        used=[q for q in costs if q["method"]==method]
+        if not used:continue
+        assert {q["n"]for q in used if q["stage"]=="check"}=={1,12}
+        assert len({q["script"]for q in used})==1
+        assert sum(q["ms"]for q in used if q["stage"]=="check")<3600000
+    for j,v in enumerate(visits):
+        assert times[choose,"exam",j]["ms"]==v["ms"]
+        assert times[choose,"repeat",j]["ms"]==v["again"]
+
+
 def analyse(table):
     result={k:[]for k in ("groups","summary","changes","gates")}
     seen=set()
@@ -127,6 +153,7 @@ def analyse(table):
         visits=take["cases"]
         assert [r["n"]for r in visits]==list(range(24))
         assert sum(r["ms"]for r in visits)<3600000 and sum(r["again"]for r in visits)<3600000
+        timings(record,visits,take["times"])
         grouped=defaultdict(list)
         sets=defaultdict(list)
         checks=defaultdict(list)

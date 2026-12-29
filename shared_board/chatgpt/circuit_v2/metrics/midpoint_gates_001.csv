@@ -1,0 +1,7 @@
+seed,base,arm,test,earlier,protected,absolute,relative,qualified
+1,fixed,layer,0,0,0,0,0,0
+1,fixed,outlet,0,0,0,0,0,0
+1,outlet,layer,0,0,0,0,0,0
+2,fixed,layer,0,1,0,0,0,0
+2,fixed,outlet,0,1,0,0,0,0
+2,outlet,layer,0,0,0,0,0,0

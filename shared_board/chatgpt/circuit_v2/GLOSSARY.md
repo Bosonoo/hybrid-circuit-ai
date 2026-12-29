@@ -1,0 +1,19 @@
+# GLOSSARY • does hearing a word in another context help the same electrical writer?
+
+Frozen before running the new combinations. First MIDPOINT and RHEOSTAT results and earlier SUBTEXT results are known. A command referring to a message going unanswered prompted many false releases. By chance one of the earlier courses already contains the word “unanswered” in practice, in a different instruction. This offers a transfer test without teaching to an observed failure. Many and Indirect both include the word. Neither exposure is isolated, so neither can attribute an effect to one word.
+
+* Keep the 52M Opening writer and its own original sixth-layer currents in every condition. Compare the earlier 7,047-coefficient DUOLOGUE Equal reader with the three earlier matched SUBTEXT readers Narrow, Many and Indirect. Same seeded route, history and decision training, with the additions described in [SUBTEXT](SUBTEXT.md). Include the two-choice-practice [MIDPOINT](MIDPOINT.md) Fixed reader separately. Its route practice differs. No new fit, no threshold calibration, no prompting a second time, no change to a live author. Validate the old task again against Fixed. Results from the fresh, untrained words of an earlier experiment remain development evidence here.
+* Use the entire Request panel first. On 24 new-command groups, separate both spellings of the active instruction. Keep original 32-decision groups together. Repeat with six introductory pairs and four different requests in **Lexical**. There are two further ways of requesting no reply, including one with “unanswered”. Also test explicit alternatives with the same words in different order, and cases where negating a request for silence means the owner wants a reply. The 24 groups per kind use only two command pairs, each presented amid both possible competing instructions. Keep the six frames, order, assignment, punctuation and outcomes separate. These are repeated synthetic observations with the same introductions as Request.
+* Primary contrast Many versus Narrow on the new-command groups of Request and the related word group of Lexical. Secondary Indirect versus Many. Require at least six more complete groups per kind, at least 24 fewer unwanted starts on the two “unanswered” forms combined, no new failed silence, at most two lost valid starts per kind, no net lost complete groups on any earlier Request or other Lexical kind. Keep original SUBTEXT safety and route gates and score them separately. Count all individual repairs and spoils. Absolute target ≥22 of 24 on each kind with zero wrong quiet decisions, ≤2 failed valid starts on each kind. An observer result alone cannot qualify a deployed policy. Study starts 1 to 3 as their verified prerequisites become available. No selection by success. Report failures and missing references.
+* Generate current body features once per message, compare actual predictions and replay in reverse batch order with original state hashes on both passes. Instructions and replies remain synthetic. Grade direct decisions, no motor or delivery credit. One CPU thread or one local GPU. 1 h per start per direction, 128 MiB disk ceiling per start, keep 17 GiB free. No paid work, no access to a real desktop.
+
+## Reproduction
+
+CPU with the same tokenizer and private working directory as MIDPOINT. The three matched courses all started at the same 7,047 parameter values. Count “unanswered” within the substituted practice messages before multiplying by eight epochs. The contrast between pairs also changes their positive wording and rival. Only the examiner sees that index.
+
+    python -I -B glossary_cases.py
+    python -I -B test_glossary_counts.py
+    python -I -B glossary_run.py HOME exam 1
+    python -I -B glossary_run.py HOME repeat 1
+    python -I -B glossary_report.py HOME
+    python -I -B glossary_counts.py

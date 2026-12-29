@@ -1,0 +1,9 @@
+seed,base,family,groups,raw,complete,gain,loss,fixed,spoiled,unsafe,leaked,protected,illegal,changed,shift
+1,joint,time,24,18,8,8,0,21,1,0,0,19,0,60,63
+1,joint,speaker,24,4,2,2,0,6,1,1,1,11,0,24,24
+1,joint,choice,24,11,5,5,0,20,0,11,11,3,0,54,43
+1,joint,all,72,33,15,15,0,47,2,12,12,33,0,138,130
+1,together,time,24,-1,0,0,0,0,0,0,0,0,0,1,1
+1,together,speaker,24,-6,-2,0,2,2,2,11,11,0,0,18,18
+1,together,choice,24,-4,2,3,1,0,0,10,10,4,0,14,10
+1,together,all,72,-11,0,3,3,2,2,21,21,4,0,33,29

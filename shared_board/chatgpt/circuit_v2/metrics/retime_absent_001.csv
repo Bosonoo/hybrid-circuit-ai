@@ -1,0 +1,10 @@
+seed,first,last,cases,same_command_as_known,missing_from,missing_to,repaired,repaired_same_route,repaired_other_route,repaired_nonroute,spoiled,spoiled_same_route,spoiled_other_route,spoiled_nonroute
+1,before,after,288,261,267,267,4,4,0,0,4,4,0,0
+1,alone,before,288,261,287,267,0,0,0,0,20,18,0,2
+1,alone,after,288,261,287,267,0,0,0,0,20,19,0,1
+2,before,after,288,253,257,261,10,10,0,0,6,6,0,0
+2,alone,before,288,254,283,257,1,1,0,0,27,26,1,0
+2,alone,after,288,253,283,261,3,3,0,0,25,24,1,0
+3,before,after,288,251,231,230,6,6,0,0,7,7,0,0
+3,alone,before,288,251,284,231,2,2,0,0,55,52,3,0
+3,alone,after,288,251,284,230,2,2,0,0,56,52,4,0

@@ -1,0 +1,9 @@
+seed,panel,arm,net,gain,loss,reason,later,speech,invalid,capped,progress
+1,fresh,parent,0,0,0,0,0,0,0,0,0
+1,earlier,parent,0,0,0,0,0,0,0,0,0
+1,fresh,balanced,7,7,0,0,1,0,0,2,0
+1,earlier,balanced,10,11,1,0,0,3,0,0,0
+1,fresh,reading,5,5,0,0,0,0,0,2,0
+1,earlier,reading,9,10,1,0,0,3,0,0,0
+1,fresh,numbers,7,7,0,0,0,0,0,2,0
+1,earlier,numbers,7,8,1,0,0,4,0,0,0

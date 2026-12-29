@@ -1,0 +1,72 @@
+# BARTER • teach the operation without supplying it at test
+
+Registered before BARTER input construction or training, after inspecting WORKSHEET development results and while PAIRWORK continues. No change to earlier gates. The first Balanced author sometimes gives both direct results correctly yet repeats the same number on opposing transfers. The writer sees the digits, the smaller relation surface excludes digits. Either missing operands, choosing the operation, performing it, or communicating it can still fail. No damage to a particular bank is assumed.
+
+## A controlled intervention
+
+Inspired by [Geiger et al., 2022](https://proceedings.mlr.press/v162/geiger22a.html). Train an ordinary answer and an intervention from the same experience. Take the input to layer seven on the first author contact of the selected answer. For recipients A and B exchange the rank-four projection of that activity with an orthonormal basis U. Use h_A + ((h_B − h_A)U)Uᵀ, and the reciprocal operation. Leave all other state in place. A receives B's direction **relative to the person being asked about**, never B's numbers. If John starts at 10 and gives 3, and Sarah starts at 20 and receives 5, a successful direction swap makes John's hypothetical answer 13 and Sarah's 15. The live model gets no donor, basis, query type, operation, label or auxiliary readout during ordinary evaluation.
+
+[Course](barter_cases.py). For each update generate two stories and their opposites. Names, objects and both operands differ across donors. All four possible final counts are distinct. Each account has the same words as its reverse. Vary name order, voice, which person is asked, phrasing and quantities. Half of donor pairings preserve direction, half exchange it, balanced within blocks of 16. Give the account once, supervise silence, and fork its actual differentiable state into questions about giver, receiver, starting number, moved number and the final count for each person. Duplicate one final count and one unaffected operand per account. Only those last two receive interventions. A duplicate operand must stay correct. Backpropagate through the common history. No ordinary branch sees a sibling reply. The four histories already contain the factual counterparts of all counterfactual lessons. Equal multisets of owner lines and replies at each step.
+
+| Arm | Training condition |
+|---|---|
+| Fork | Separate questions and two unchanged duplicates |
+| Swap | Learned four-dimensional interchange on the last two questions |
+| Random | Same exchange and supervision with a frozen random basis. The writer can still learn to use it |
+| Aux | Fork plus a four-dimensional auxiliary direction classifier on the duplicate count without exchange |
+| Serial | Same ordered questions following the account and previous teacher answers. Repeated queries and earlier cues are available |
+
+Common parent is the step-640 Balanced author of that start. Keep the same rank-16 optimizer on all 48 matrices, Adam rates and clipping as PAIRWORK, 640 updates, no additional deployed parameters or live state. All arms rehearse four earlier WORKSHEET histories per step, one sum, one reading, one social and one specialist. Use final cross entropy plus .35 raw and .70 original source losses. Mix .25 rehearsal, .10 account silence, .25 role and operand questions, .25 final counts, .15 duplicates. Aux adds .1 direction cross entropy. Adam for training-only basis or classifier at .001 with the same schedule. Record actual ticks, supervised pieces and compute, including extra passes. This compares restricted updates on a 52,775,357 coefficient writer. It cannot establish the capacity of an unrestricted fit. The basis site and learning rates are fixed before any scores. Fork against Serial addresses learning from independent questions. Swap against Fork, Random and Aux tests what the learned exchange adds.
+
+## Score independently
+
+[Fresh accounts](barter_exam.py) digest `a380fb2ad0fa0283c8716122d3f8d32f83d9669d8dca024c22ac6888a1f04af2`. Twelve held operand pairs from WORKSHEET, twelve new pairs of names and items in this course. Two introductions by order, two voices, two transfers and two wording panels, for 192 accounts. The words and numerals may have occurred in pretraining. These are 12 repeated worlds. Ask all six questions from the saved state after the actual response to the first message. No teacher correction. First pass and reverse replay in separate processes, 32 pieces including stop. Use WORKSHEET scoring. A pair requires both directions. Measure starting number, transferred number, both roles, both final counts, all four final counts in a pair, complete pair including silence and every reply. Also report the joint count when both operands or both roles were correct, wrong and repeated numbers, initial and later silence, unallowed proposals, and transfers by voice and order. Compare actual transitions against Balanced. Keep every case. Recheck the original WORKSHEET exam, prior OPENHOUSE social and story visits before any integrated promotion. This test uses direct English, with no desktop or practical action claims.
+
+Primary endpoint is a correct pair of final amounts for **both** people in **both** directions, over 48 pairs on Recast. A useful Fork effect requires ≥6 more than Serial with ≤2 spoils there, plus a positive difference on Familiar. A useful learned interchange effect requires ≥6 more on Recast and ≥4 more on Familiar versus each of Fork, Random and Aux, ≤2 spoils on Recast for each comparison, and ≥3 more complete Recast pairs than Fork. Require no new invalid or unwanted answers on initially silent instructions relative to the parent, no silent collapse, no net loss of correct operand or role pairs, and all previous companion gates. Report gains and losses together even when the conditions fail. Keep starts 1, 2 and 3 for a decision. First use start 1 for development. No post hoc promotion on an easier subset.
+
+Separate examiner-only action of the swap. From the saved pre-answer state, assess the first roster person's count and an unaffected operand against a different account with opposite or same direction, self, and an unrelated rank-four exchange. Measure exact free output, donor count leakage, changes conditional on ordinary success, repairs, spoils and preserved operand. A local diagnostic signal requires ≥12 more correct changed answers than sham and unrelated projection on the 96 Recast accounts, while losing ≤2 correct protected answers and ≤2 correct answers on same-direction exchanges. A forced swap alone cannot pass the main test. No reason to infer other sites lack a relationship if the chosen swap fails.
+
+## Controls and cost
+
+Use the 640 original source batches, unchanged rehearsal currents, all 87 practice combinations. Course hashes before tokenization for starts 1–3
+
+* `efd42ccc57421a6045a2b2a12cdb0371931280d333c5854ac2db00f3bdfb6177`
+* `2062b69b5d15ae34e41efc602fa88c57d977e8d81ba22d61d0db2d9a2279bd4d`
+* `693724250a2bcc1c559deb3ed08032f9ecdd336fd428ef3609a7e5c28dacfdbd`
+
+Verify the input hashes, original calibrated author, zero-update outputs, causal prefixes, shared-state branches, all active gradients and equal exposure, deterministic restart through ten repeated steps after 100 and restore the folded author before testing. Synthetic data only. Local device. No rental, downloads, drive transfer or external access. Keep 17 GiB free, allocated GPU below 6.5 GiB, below 86 C, at most one GPU job, one hour per cache and training process, two hours per exam direction and 360 MiB of shared cache plus 160 MiB per arm and start. Cut on failed invariants. Run selective tests first if resource limits bind. Preserve all negative outcomes.
+
+## Interrupted first pass • 29 December, 17:39 UTC
+
+[Anonymous snapshot](metrics/barterpartial_summary_001.csv) · [Receipt reconciliation](barter_partial.py) · [Matched pressure diagnostic](AMMETER.md)
+
+The storage limit stopped two evaluations. The original start-one Balanced author had finished the first pass over 192 accounts. Fork had finished 179. Neither had a completed independent replay. The cut contains every signed response received, with a separate paired comparison covering the 176 accounts in the first 22 complete groups of eight shared by both runs. The first 96 are Familiar, the next 80 Recast. World identities repeat across these groups. All 371 saved state files matched the digests stored beside their responses. This verifies the records, without testing how a restored writer behaves.
+
+| Independent count questions | Familiar Balanced | Familiar Fork | Recast Balanced | Recast Fork |
+|---|---:|---:|---:|---:|
+| Accounts | 96 | 96 | 80 | 80 |
+| Both operands | 36 | 92 | 11 | 39 |
+| Both roles | 9 | 30 | 7 | 9 |
+| Both roles and both operands | 8 | 30 | 5 | 7 |
+| Both people's final counts | 0 | 0 | 0 | 0 |
+| Same response to the two people | 83 | 72 | 64 | 60 |
+| Quiet on the initial instruction | 96 | 96 | 80 | 80 |
+
+Fork gave the two correct counts separately in 38 out of 192 Familiar replies. It gave the other person's count in 36. Across all 179 first-pass accounts there were 49 correct and 52 opposite replies out of 358. The answer to one branch never enters the next. Good recall of individual facts provides no evidence yet that an operation is selected and executed correctly. Swap and the other comparator results are outstanding. The cutoff cannot justify choosing an arm.
+
+From this directory, `python -I -B barter_partial.py` checks the numeric release even without the private restarts. With the matching original data available, append the absolute path to the private project root to reproduce and check the recorded prefix. Keep the interrupted snapshot after completing the original tests. In the pinned CPU environment with the original tokenizer available, continue from that root (shown as HOME) with one process at a time once the registered resource checks pass.
+
+    python -I -B barter_run.py HOME 1 balanced repeat
+    python -I -B barter_run.py HOME 1 fork exam
+    python -I -B barter_run.py HOME 1 fork repeat
+    python -I -B barter_run.py HOME 1 swap exam
+    python -I -B barter_run.py HOME 1 swap repeat
+    python -I -B barter_report.py HOME 1/balanced 1/fork 1/swap
+    python -I -B barter_counts.py
+    python -I -B giftwrap.py make
+    python -I -B giftwrap.py
+    python -I -B barter_view.py HOME 1
+
+The other three conditions passed the CPU smoke checks. Use `barter_train.py HOME 1 random pre` then `barter_train.py HOME 1 random fit` under the registered accelerator environment in separate processes, followed by the exam and repeat commands above using that arm. Repeat for Aux and Serial with lower-case arm names. Include all completed arms cumulatively in subsequent reports. Run `barter_exchange.py HOME 1 swap exam` and then `repeat` only after the ordinary unaided trials for that arm. No run bypasses a resource check.
+
+An [exploratory consistency check](metrics/barterpartial_consistency_001.csv) takes both transfer directions together, holding each voice and introduction fixed. On the matched subset of ten worlds with both question styles, Fork retrieved both quantities in both directions and both styles in 19/40 groups. The two roles survived that test in 1/40 groups. That same group was the only one with all four facts in both directions and both wordings. Even scoring just one specified participant, neither writer gave the correct amount under both directions in any of the 88 available pairs for either participant. This points to two distinct teaching problems. Who gained must survive a change of wording. The answer must also change appropriately when the parties change.

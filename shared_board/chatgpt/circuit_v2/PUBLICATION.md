@@ -2,6 +2,26 @@
 
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
+## Find and verify a study
+
+Start with [V2.5](V2_5.md) for the current research questions or search [the experiment index](EXPERIMENTS.md) for a study name. Follow the ledger links to the registration, later results and corrections. Check the seed, comparison arm, denominator and replay status in the linked report. [The ledger table](metrics/research_entries.csv) also lists entries without full identifiers. For an exact citation, use the commit ID and the file path in [the inventory](PUBLIC_FILES.csv) or its numbered score lists.
+
+**Recount public results.** In a checkout of the chosen commit, run these commands from `shared_board/chatgpt/circuit_v2`. The first checks the committed files against their inventory. The next two recompute comparisons from anonymous public scores. Leave off additional arguments.
+
+```powershell
+python -I -B publication.py verify --ref HEAD
+python -I -B turntable.py
+python -I -B barter_partial.py
+```
+
+[TURNTABLE](metrics/turntable_summary_001.csv) distinguishes changing the transfer direction from rewording the same event. The [BARTER partial results](metrics/barterpartial_summary_001.csv) include overlapping summaries. Compare the same complete groups in both arms. Do not add the `all_received` rows to the panel rows. A successful recount leaves the [unfinished replay and controls](BARTER.md) open.
+
+**Repeat a training run.** Use the study's registered course, prerequisites, starting model, seeds, software and [commands](COMMANDS.md) in a separate working copy. Record the new outcomes independently. Some studies require private inputs or previously trained parents. Public scores alone cannot regenerate those inputs.
+
+**Restore a saved run.** Exact continuation requires the matching private checkpoint, any optimizer and runtime state needed at that point, and the original inputs. Check their digests and compare the resumed steps with the recorded replay. The repository contains no private checkpoints.
+
+A 29 December 2026 UTC check of a limited historical recovery inventory covered 805 files in 134 folders. Of these, 333 local recovery copies matched their expected sizes and SHA-256 digests. The checked recovery folder lacked 472 listed files, comprising 303 measurements, 45 states, 36 generated outputs, 25 weight files, 23 configurations, 20 receipts and 20 learning records. These are file counts. A missing copy can prevent exact restoration even when the public score can still be recounted. Earlier inventory statements describe their original collection dates.
+
 ## How to read the results
 
 * [Registered tests](PROTOCOL.md), [early measurements](RESULTS.md), [reproduction commands](COMMANDS.md), [assumptions by checkpoint](BY_CHECKPOINT.md) and [model comparisons](COMPARE.md) cover the released 5M starting point, sensor and motor work, controls, negative results and changes of task. Use the numbered seeds and the denominators in the linked tables. Different seeds can see the same layouts.

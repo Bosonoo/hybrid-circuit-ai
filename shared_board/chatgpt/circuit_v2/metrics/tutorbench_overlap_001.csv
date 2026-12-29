@@ -1,0 +1,4 @@
+group,examples,unique_text,unique_ids,conflicts,probes,probes_unique,seen_text,seen_ids,exact_seen,exact_unseen
+audit,28800,10156,658,0,160,148,20,160,160,0
+live,28800,10156,658,0,32,30,4,32,28,0
+yoked,28800,10156,658,0,32,30,4,32,32,0

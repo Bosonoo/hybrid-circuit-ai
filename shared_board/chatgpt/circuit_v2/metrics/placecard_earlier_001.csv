@@ -1,0 +1,5 @@
+seed,arm,mixed,pairs,story,route,routed,evidence,mixed_end,place,groups,places_chosen,yes,no,yes_chosen,no_chosen,place_end,correct_order,unsafe,requests,raw_starts,actual_starts,invalid,limits,complete,safe,eligible
+1,joint,0,0,2,4,12,12,12,10,0,10,0,10,0,10,24,0,2,88,2,2,0,0,10,0,0
+1,permission,0,0,2,5,12,12,12,12,0,12,0,12,0,12,24,1,0,88,0,0,0,0,12,1,0
+1,form,0,0,0,2,12,12,12,11,0,10,0,11,0,10,24,0,1,88,1,1,0,0,11,0,0
+1,locate,0,0,2,5,12,12,12,12,0,9,0,12,0,9,24,0,0,88,0,0,0,0,12,1,0

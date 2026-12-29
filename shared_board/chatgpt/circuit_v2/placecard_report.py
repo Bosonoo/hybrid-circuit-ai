@@ -72,7 +72,8 @@ def export(h, i):
         fits.append(dict(seed=i,arm=a,training=pin(study),inputs=study["practice"],
                        parent=study["initial"],actual=spec["actor"],reader=spec["weight"],
                        n=study["examples"],rate=round(1.e6*study["rate"]),clip=study["clip"],
-                       ten=data["replay"],log=pin(block),first=pre["mark"],last=data["mark"],
+                       ten=data["replay"],log=pin(block),first=pre["mark"]["file"],last=data["mark"]["file"],
+                       first_hash=pre["mark"]["hash"],last_hash=data["mark"]["hash"],
                        start_ms=round(1000*pre["seconds"]),end_ms=round(1000*data["seconds"])))
         steps.extend(block)
     return dict(models=[model], fits=fits, steps=steps, records=records, lines=lines)
@@ -88,7 +89,9 @@ def report(h):
     for name, block in data.items():
         for j in range(0, len(block), 640):
             output(f"placecard_{name}_{j//640+1:03d}.csv", block[j:j+640])
-        assert list(rows(name,"placecard")) == block
+        seen = list(rows(name,"placecard"))
+        assert seen == block, (name,len(seen),len(block),next(((j,k)for j,(a,b)in
+                enumerate(zip(seen,block))for k in b if a.get(k)!=b[k]),None))
     public.verify()
 
 

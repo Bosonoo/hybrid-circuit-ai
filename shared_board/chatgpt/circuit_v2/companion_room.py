@@ -13,7 +13,10 @@ import pilotdesk_run as pilot
 import frontrow_run as front
 import gangway_run as forward
 
-AVAILABLE={"Routes":pilot,"Mixed":front,"Forward":forward}
+import intermission_screen as coupled
+from contextlib import contextmanager
+
+AVAILABLE={"Routes":pilot,"Mixed":front,"Forward":forward,"Coupled":coupled}
 
 
 def episodes(i,study):
@@ -31,7 +34,7 @@ def episodes(i,study):
         title=labels[row["scene"]]+f"   /   {n:02}"
         if row["key"]:title="Mixed   /   "+title
         add(title,row["turns"])
-    if study in (front,forward):
+    if study in (front,forward,coupled):
         # First pick is the first mixed desk evaluation. The same visit bank
         # is available with every option for voluntary comparisons.
         records.insert(0,records.pop(12+front.cases.optical()[0]))
@@ -47,12 +50,20 @@ def episodes(i,study):
                     name=f"{f.title()}   /   {j+1:02} · {tag}"
                     add(name,(("account",base["start"]),("request",text),("place",base["later"])))
     assert len(records)==len({x["name"]for x in records})==396
+    # Reversed visits keep the same facts, withdrawal, story and final question.
+    # These editable choices exist only on the lab side of the rendered screen.
+    import intermission_cases as reverse
+    for n in reverse.SWAPPED:
+        row=reverse.deck(i)[n]
+        title=f"Reordered   /   {labels[row['scene']]}   /   {row['j']+1:02}"
+        add(title,row["turns"])
+    assert len(records)==len({x["name"]for x in records})==444
     return records
 
 
 def opening(i,study):
     if study is pilot:return pilot.cases.pictures()[0]
-    assert study in (front,forward)
+    assert study in (front,forward,coupled)
     return front.pictures(i)[0]
 
 
@@ -65,6 +76,17 @@ def schedule(study,k):
 
 
 def receipt(h,i,study):
+    if study is coupled:
+        meta,_=receipt(h,i,front)
+        d=coupled.folder(h,i)
+        if any(not (d/f"{stage}_{n}.json").is_file()
+               for n in range(12)for stage in ("desk","restore")):
+            raise RuntimeError("Coupled requires twelve completed simulator replays")
+        cfg,examples=coupled.restored(h,i)
+        assert len(examples)==12
+        assert (cfg["author"],cfg["reference"],cfg["pack"])==(
+                meta["model"],meta["reference"],meta["package"])
+        return meta,examples[0][0]["proof"]["turns"]
     if study is forward:
         parent,_=receipt(h,i,front)
         # Only check records. None of the prompts or recorded replies initialise a live state.
@@ -88,14 +110,23 @@ def receipt(h,i,study):
 def load(h,i,study):
     meta,turns=receipt(h,i,study)
     args=("joint",)if study is pilot else("returning","joint")
-    actor,doc=study.load(h,i,*args)
+    actor,doc=(front if study is coupled else study).load(h,i,*args)
+    if study is coupled:
+        actor=coupled.cell.Screen(actor.author,actor.hand,actor.port)
     pixels,ref=study.sim.atlas(h)
     assert meta["reference"]==ref and meta["model"]==study.identity(actor)
     assert meta["package"]==doc["sha"]
     return actor,pixels,turns
 
 
+@contextmanager
+def selected(actor):
+    with coupled.cell.linked(actor,"coupled"),coupled.sim.model.routed(actor.author.net,"slow"):
+        yield
+
+
 def context(study,actor):
+    if study is coupled:return selected(actor)
     if study is forward:return forward.branch(actor,"forward")
     return study.sim.model.routed(actor.author.net,"slow")
 
@@ -160,7 +191,7 @@ def main():
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
     torch.use_deterministic_algorithms(True)
-    assert ui.bench.Desk is ui.room.bench.Desk is (front if study is forward else study).Desk
+    assert ui.bench.Desk is ui.room.bench.Desk is (front if study in (forward,coupled) else study).Desk
     ui.room.bench=ui.bench
     ui.room.settings=lambda k:schedule(study,k)
     choices=episodes(i,study)

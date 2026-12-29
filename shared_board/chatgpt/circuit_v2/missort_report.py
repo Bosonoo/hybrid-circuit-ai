@@ -39,6 +39,10 @@ def export(h, i):
                     assert pin(t)==v["checks"][0]["code"]
                 alert=classify(t,z["signals"],z["ids"],z["raw"],z["routes"],z["base"])
                 detail.update(alert)
+                # The relay trace and the lexical signal trace are independent receipts.
+                pulse = dict(pulse)
+                pulse["relay_trace"] = pulse.pop("trace")
+                assert not detail.keys() & pulse.keys()
                 assert detail["request"] == pin(prompt)
                 group.append(dict(**tag, k=k, role=role, **detail, target=pin(target), exact=strict, short=loose,
                                   distance=x["depth"], before_story=x["first"], flip=x["invert"], **pulse,

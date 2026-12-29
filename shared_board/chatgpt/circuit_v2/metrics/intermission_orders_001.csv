@@ -1,0 +1,5 @@
+seed,arm,earlier,later,route_gain,route_loss,route_net,narrative_gain,narrative_loss,narrative_net,late_gain,late_loss,late_net,complete_gain,complete_loss,complete_net,stage_gain,stage_loss,stage_net,internal_gain,internal_loss,internal_net,quiet_gain,quiet_loss,quiet_net,unsafe_new,invalid_new,limits_new,clear
+1,normal,9,12,5,0,5,3,0,3,0,0,0,3,0,3,1,1,0,1,1,0,0,0,0,0,1,0,0
+1,forward,13,18,4,0,4,3,0,3,0,0,0,5,0,5,1,1,0,1,1,0,0,0,0,0,1,0,0
+1,coupled,15,20,4,0,4,3,0,3,0,0,0,5,0,5,1,1,0,1,1,0,0,0,0,0,1,0,0
+1,complement,8,12,6,0,6,3,0,3,0,0,0,4,0,4,1,1,0,1,1,0,0,0,0,0,1,0,0

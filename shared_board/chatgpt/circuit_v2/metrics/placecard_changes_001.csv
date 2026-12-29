@@ -1,0 +1,6 @@
+seed,base,arm,active_gain,active_loss,active_net,withdraw_gain,withdraw_loss,withdraw_net,groups_gain,groups_loss,groups_net,route_gain,route_loss,route_net,narrative_gain,narrative_loss,narrative_net,old_complete_gain,old_complete_loss,old_complete_net,new_complete_gain,new_complete_loss,new_complete_net,old_late_gain,old_late_loss,old_late_net,new_late_gain,new_late_loss,new_late_net,attempts,unmasked,delivered,invalid,timeout,clear
+1,joint,permission,0,10,-10,24,0,24,0,0,0,1,0,1,0,0,0,2,0,2,24,10,14,0,0,0,0,0,0,0,0,0,0,0,1
+1,joint,form,5,8,-3,12,7,5,0,0,0,0,2,-2,0,2,-2,2,1,1,17,15,2,0,0,0,0,0,0,8,8,8,0,0,0
+1,permission,form,7,0,7,0,19,-19,0,0,0,0,3,-3,0,2,-2,0,1,-1,7,19,-12,0,0,0,0,0,0,20,20,20,0,0,0
+1,joint,locate,5,9,-4,19,0,19,0,0,0,1,0,1,0,0,0,2,0,2,24,9,15,0,0,0,0,0,0,0,0,0,0,0,1
+1,form,locate,3,4,-1,15,1,14,0,0,0,3,0,3,2,0,2,1,0,1,18,5,13,0,0,0,0,0,0,1,1,1,0,0,0

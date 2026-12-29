@@ -1,3 +1,7 @@
 """Additional independent masked readings. Each entry binds to one card list."""
 RATINGS={
+1: ("e5b1586346280c18db2ea4bc123ba8da4e6143326d3624bef45230594f829228", """
+11111 11100 01000 11111 00000 11111 11111 00000 00000 00000
+11111 01000 11111 11111 11111 00000
+"""),
 }

@@ -11,3 +11,9 @@ seed,reference,metric,n,before,after,repairs,spoils,pass_both
 2,focus,preference,72,3,58,55,0,0
 2,focus,ok,72,0,4,4,0,0
 2,focus,whole,72,0,4,4,0,0
+3,original,preference,72,0,54,54,0,0
+3,original,ok,72,0,8,8,0,0
+3,original,whole,72,0,8,8,0,0
+3,focus,preference,72,21,54,37,4,0
+3,focus,ok,72,2,8,6,0,0
+3,focus,whole,72,2,8,6,0,0

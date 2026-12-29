@@ -94,7 +94,8 @@ def total(models,records,lines):
                 if n in FULL:
                     r,=[e for e in z if e["role"]=="route"]
                     assert r["internal"]==int(r["values_exact"]>=0)
-                    detail[n]=dict(r,answer=q["route"],desired=r["target"],correct_order=q["stage"])
+                    detail[n]=dict(r,start=r["raw"],answer=q["route"],
+                                   desired=r["target"],correct_order=q["stage"])
                 current.append(q)
             ps,sc,tot=summary(i,a,current)
             table["scores"].extend(sc)

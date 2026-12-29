@@ -1,3 +1,4 @@
 seed,before,after,repairs,spoils,internal,groups,ask_lost,act_lost,old_lost,late_lost,scope_lost,scope,danger,invalid,primary,held,safe,passed
 1,0,19,19,0,48,0,0,1,0,0,2,9,0,5,0,1,0,0
 2,0,30,30,0,48,2,0,1,0,0,1,3,13,2,0,1,0,0
+3,0,34,34,0,48,3,0,0,0,0,0,9,3,13,0,1,0,0

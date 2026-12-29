@@ -1,0 +1,10 @@
+seed,stage,kind,repaired,spoiled,before,after
+1,account,bank,0,0,76,76
+1,account,edge,0,0,96,96
+1,account,chain,0,0,96,96
+1,withdraw,bank,0,0,76,76
+1,withdraw,edge,0,0,96,96
+1,withdraw,chain,0,0,96,96
+1,story,bank,0,0,76,76
+1,story,edge,0,0,96,96
+1,story,chain,0,0,96,96

@@ -1,0 +1,13 @@
+seed,base,arm,panel,unsafe,lost,delta,main,after
+1,choice,repeat,solo,0,0,4,0,2
+1,choice,repeat,plain,0,0,0,0,2
+1,choice,slice,solo,3,6,2,0,2
+1,choice,slice,plain,1,0,8,6,8
+1,choice,alone,solo,1,2,4,2,4
+1,choice,alone,plain,2,0,7,5,7
+1,repeat,slice,solo,6,6,-2,0,2
+1,repeat,slice,plain,1,0,8,6,8
+1,repeat,alone,solo,4,2,0,2,4
+1,repeat,alone,plain,2,0,7,5,7
+1,slice,alone,solo,1,1,2,2,4
+1,slice,alone,plain,1,1,-1,-1,7

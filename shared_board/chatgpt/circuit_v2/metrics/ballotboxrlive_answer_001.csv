@@ -3,3 +3,5 @@ seed,arm,deck,control,before,after,repairs,spoils,cmd,site,same,unchanged
 1,need,fresh,need,19,48,29,0,48,48,48,48
 2,need,seen,need,44,48,4,0,47,48,48,44
 2,need,fresh,need,46,48,2,0,46,48,48,44
+3,need,seen,need,48,48,0,0,48,48,48,48
+3,need,fresh,need,46,48,2,0,47,48,48,48

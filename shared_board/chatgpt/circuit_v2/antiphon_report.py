@@ -49,6 +49,7 @@ def collect(h,i):
         out["items"].extend(obs)
         out["models"].append(dict(**tag,**model,trials=pin(obs),single=pin(individual),plain=pin(short)))
         _,r=fit.load(h,i,a,header["cfg"])
+        train=r["cfg"]
         site=(control.folder if a=="choice"else folder)(h,i,a)
         early=fit.read(site/"pre.json")
         z=[dict(**tag,**{k:t[k]for k in COLUMNS},base=t.get("native",t["total"]),

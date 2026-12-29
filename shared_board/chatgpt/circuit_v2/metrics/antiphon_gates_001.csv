@@ -1,0 +1,5 @@
+seed,arm,scope,tested,solo,plain,relative,absolute,candidate
+1,choice,25,0,6,4,0,0,0
+1,repeat,25,0,10,4,0,0,0
+1,slice,19,0,8,12,0,0,0
+1,alone,8,1,10,11,0,0,0

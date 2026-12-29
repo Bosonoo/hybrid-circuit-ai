@@ -10,3 +10,14 @@ seed,control,panel,n,before,after,repairs,spoils
 1,concourse,return,16,3,9,6,0
 1,streetcar,cancel,16,16,16,0,0
 1,concourse,cancel,16,16,16,0,0
+2,streetcar,earlier,16,5,5,0,0
+2,settype,earlier,16,12,5,0,7
+2,concourse,earlier,16,9,5,0,4
+2,settype,fresh,48,35,12,0,23
+2,concourse,fresh,48,28,12,0,16
+2,streetcar,split,48,30,44,14,0
+2,concourse,split,48,30,44,14,0
+2,streetcar,return,16,8,11,4,1
+2,concourse,return,16,9,11,3,1
+2,streetcar,cancel,16,16,16,0,0
+2,concourse,cancel,16,16,16,0,0

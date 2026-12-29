@@ -1,0 +1,7 @@
+seed,base,arm,unsafe,lost
+1,source,double,0,0
+1,source,lead,3,0
+1,source,both,2,0
+1,double,lead,4,1
+1,double,both,3,0
+1,lead,both,0,0

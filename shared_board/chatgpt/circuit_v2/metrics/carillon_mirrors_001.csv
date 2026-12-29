@@ -1,0 +1,13 @@
+seed,arm,family,pairs,switched,rigid_zero,rigid_one,delivered,ordered
+1,source,topic,96,49,0,44,31,31
+1,source,different_voices,96,9,0,73,1,1
+1,source,different_options,96,6,6,1,1,1
+1,double,topic,96,71,0,19,47,47
+1,double,different_voices,96,18,5,56,5,5
+1,double,different_options,96,6,18,0,0,0
+1,lead,topic,96,96,0,0,77,77
+1,lead,different_voices,96,34,3,57,8,8
+1,lead,different_options,96,7,65,0,0,0
+1,both,topic,96,96,0,0,80,80
+1,both,different_voices,96,36,1,58,7,7
+1,both,different_options,96,12,60,4,1,1

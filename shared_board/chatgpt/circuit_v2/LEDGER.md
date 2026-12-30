@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSTAIR • entropy at intermediate word counts
+
+The [new comparison](TILTSTAIR.md) asks when increasing the cap between powers of two buys no additional entropy. Proposed exact answer for caps linear in length at sufficiently large lengths, an explicit finite regime and a switch between two types of nearly maximizing laws. The earlier power-cap and dimension results are known. This marks the hypotheses and arithmetic checks before the new enumerations.
+
 ## 2026-12-30 UTC • PAPER MATERIALS • revision of the anonymous exchange bounds
 
 Set M extends set I at Archive 312. All nine [source sets](PAPER_STUDIES.md) matched their pinned objects and canonical manifests, 1,310 file memberships and 1,200 distinct blobs. For the revision the public source reproduces 33 tables, eight numerical figure series and two finite proof certificates. Original set I remains available. No manuscript or private weights included.

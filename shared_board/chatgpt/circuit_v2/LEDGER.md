@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 05:13:28 UTC • POLYWRITE • when does it help to choose the query later?
+
+[Results, proof and replication](POLYWRITE.md). Both uniform-rate thresholds passed. On the actual heterogeneous rates the predicted advantage for choosing a query after seeing the incoming content failed with 0 gains in 1,691. Controlled queries and ordinary model behaviour remain distinct. [Registration](https://github.com/Bosonoo/hybrid-circuit-ai/commit/8405df79ce874e0920a6f7b8ed737bd480a30e2b). An additional direct-game bracket check after grading passed on all 3,382. Earlier sparse-write findings stand. [Screening inventory](PAPER_SCOPE.md) covers the initial seven public snapshots. No additional cost. The larger FACTORTABLE cohort has yet to reach the test stage.
+
 ## 2026-12-30 05:04:49 UTC • HEAVYROWS and POLYWRITE • stronger row counts and a prospective test of worst content
 
 [HEAVYROWS results](HEAVYROWS.md#results) after [registration](https://github.com/Bosonoo/hybrid-circuit-ai/commit/facfcc8f5bb0d30d22367fee027c01c8f49eba89). Higher certified counts on 66 of 576 histories, 0 sparse overestimates. Four wins of six miss the ordering gate. [POLYWRITE plan](POLYWRITE.md) uses these same public fits to separate vocabulary restriction and query adaptation. No extra spend.

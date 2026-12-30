@@ -1,5 +1,7 @@
 # Research materials for independent review
 
+[Screening scope](PAPER_SCOPE.md) · [Sparse verification and stronger bounds](HEAVYROWS.md) · [Worst-content thresholds](POLYWRITE.md) · [New state-exchange design](FACTORTABLE.md)
+
 These are two analyses of [Archive 190](https://github.com/Bosonoo/hybrid-circuit-ai/tree/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2) and related experiments. The [initial secondary plans](https://github.com/Bosonoo/hybrid-circuit-ai/commit/ab54e71fc8c48dbe470302404a95c61ec6f6463a) were public before computing the new contrasts. The design correction, follow-ups and tests retain the original gates. Neither a submission nor peer review is implied. SHA-256 digests identify evidence. Public reconstruction of a table and training a fresh model are different operations.
 
 ## How much did the memory have to change?

@@ -1,0 +1,7 @@
+seed,stage,control,distinct,gain,delayed,opposing,protected,meets
+1,frozen,neutral,23,4,0,0,1,0
+1,frozen,fixed,23,-1,0,0,1,0
+1,frozen,yoked,23,5,0,0,1,0
+1,updated,neutral,23,0,0,0,0,0
+1,updated,fixed,23,0,0,0,0,0
+1,updated,yoked,23,0,0,0,0,0

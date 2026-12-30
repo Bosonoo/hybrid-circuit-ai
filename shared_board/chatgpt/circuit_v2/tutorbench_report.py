@@ -114,7 +114,7 @@ def lessons(records):
 
 
 def screen(records):
-    return [dict(seed=1, arm=arm, j=j, kind=k, **item("prior", r, score.prior_ok(k, target, r)))
+    return [dict(seed=1, arm=arm, j=j, kind=k, **item("prior", r, c.prior_ok(k, target, r)))
             for arm, row in records.items()
             for j, ((k, _, target), r) in enumerate(zip(c.PRIOR, row["prior"], strict=True))]
 

@@ -147,3 +147,16 @@ To continue from this private snapshot, use the same verified root and environme
     python -I -B tutorbench_report.py ROOT preview_all
     python -I -B tutorbench_report.py ROOT export
     python -I -B tutorbench_counts.py
+
+## Resumed checks • 30 December 2026 UTC
+
+The interrupted snapshot above records the first cutoff. All four start-1 fits now pass the [six-case replay](metrics/tutorbench_learned_001.csv) from the saved offsets. No additional updates. On the first fresh screen every arm kept **8/32** unaided, matching the parent. Each had 9/32 on the delayed question and only [3/32 complete](metrics/tutorbench_complete_001.csv) including the intervening hold. The separate [frozen and fitted decisions](metrics/tutorbench_decision_001.csv) all fail.
+
+Opened the original sealed second set after checking the first replays. The parent and all four fits each answered [10/32 correctly](metrics/tutorbench_reserve_summary_001.csv). Six successes were imagined exchanges, two corrections, one ordinary exchange and one role. No opposite pair, colour or clarification passed. The parent spoke on 27, every fit on 29. On this second screen all six pairwise contrasts among the four fits have [the same emitted and raw sequences on 32/32](metrics/tutorbench_pairs_001.csv), with different state hashes on all 32 in each comparison. Each fit's sequence agrees with the parent's on 30/32. The internal differences therefore do not suffice for a claim of behavioral transfer from contingent teaching here.
+
+All five [second traversals](metrics/tutorbench_reserve_001.csv) reproduced the six prespecified cases per model in reverse. These were checks on the saved fits and do not constitute independent learning trials. The timed primary second-screen traversals took 59.94 to 64.20 seconds apiece on the local CPU, excluding setup. See the separate [process receipts](metrics/tutorbench_receipts_001.csv) for cumulative elapsed times. No paid work. No starts 2 or 3 or promotion.
+
+Used the six continuation commands above after restoring disk and memory headroom. The initial full export stopped at the prior-skill table because the report referenced the scoring wrapper for an operation defined in the cases module. Changed that reference to match the original scorer, added a synthetic check against it and repeated the export. All existing tables matched byte for byte. No lesson, answer, criterion or exam was changed. Eight tests and the independent recount passed.
+
+    python -I -B test_tutorbench.py
+    python -I -B tutorbench_counts.py

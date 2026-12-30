@@ -124,6 +124,15 @@ class Study(unittest.TestCase):
         assert score.silent(dict(ids=[3], attempt=[3], ended=True))
         assert not score.silent(dict(ids=[3], attempt=[5], ended=True))
 
+    def test_prior_export(self):
+        import tutorbench_report as report
+        log = [dict(ended=True, bad=0, text="", ids=[3], attempt=[3],
+                    query="a"*64, after="b"*64) for _ in c.PRIOR]
+        out = report.screen({"parent":dict(prior=log)})
+        assert [r["prior_ok"] for r in out] == score.old(log)["bits"]
+        assert [r["prior_ok"] for r in out if r["kind"] == "quiet"] == [1, 1]
+        assert all("text" not in r and "ids" not in r for r in out)
+
     def test_secondary_holdout(self):
         import tutorbench_reserve as reserve
         assert len(reserve.seal()) == 64

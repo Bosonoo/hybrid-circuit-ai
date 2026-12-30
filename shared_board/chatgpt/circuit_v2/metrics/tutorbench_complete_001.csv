@@ -1,0 +1,9 @@
+seed,stage,arm,n,complete,opposed,imagined,roles,colour_and_clarify
+1,retry_hold_delayed_changed,neutral,32,0,0,0,0,0
+1,fresh_hold_delayed,neutral,32,3,0,0,0,0
+1,retry_hold_delayed_changed,fixed,32,0,0,0,0,0
+1,fresh_hold_delayed,fixed,32,3,0,0,0,0
+1,retry_hold_delayed_changed,yoked,32,0,0,0,0,0
+1,fresh_hold_delayed,yoked,32,3,0,0,0,0
+1,retry_hold_delayed_changed,live,32,0,0,0,0,0
+1,fresh_hold_delayed,live,32,3,0,0,0,0

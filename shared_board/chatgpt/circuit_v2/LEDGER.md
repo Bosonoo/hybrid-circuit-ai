@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TUTORBENCH • The recovered start gives the same answers across tutors on the second screen
+
+[First and second replays complete](TUTORBENCH.md) at the original cutoff fits. Each arm got 8/32 fresh, 9/32 delayed, three complete and 10/32 on the sealed second screen. On that screen all four fits agree on every raw and delivered sequence despite different state digests. A report import was corrected and tested. No additional fit, new start or external teacher. No promotion.
+
 ## 2026-12-30 UTC • BARTER • Opposite-direction state exchange fails the diagnostic
 
 The remaining start-1 [examiner comparison](BARTER.md) now has 3,072 matching rows in reverse. Both Fork and Swap get 4/96 Recast contrary amounts, exactly the same as unmodified and unrelated projections on that target. No originally correct count became the required changed one. This is a separate intervention on the saved synthetic visits. The original training and failed ordinary decision stand. No rental.

@@ -1,4 +1,7 @@
 path,bytes,git_blob
+metrics/truss_commands_003.csv,304584,a288ae8822979f0e555dd659a1578d46316c2ff2
+metrics/truss_commands_004.csv,304557,cfb50abb49b03ba833161b0ee2a2d671b325e5fa
+metrics/truss_commands_005.csv,304507,7f4b9a3cc5d05b22c5779981c9c538ca7568e880
 metrics/truss_commands_006.csv,304459,6a3f2730655bd9e67cf4b74fea2c7d6d7e64763d
 metrics/truss_commands_007.csv,304573,19117e0d701e899f7aac24db2deef0f41872949d
 metrics/truss_commands_008.csv,304786,f7b22d7822d8f257b66b9b960e6c4e6430a2a737

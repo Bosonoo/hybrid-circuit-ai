@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAIRWIRE intermediate radii
+
+[Exact noninteractive length](PAIRWIRE_LENGTH.md). Distinct identities cannot improve the one-broadcast threshold. At that threshold and R>1 exactly two broadcasts suffice with unlimited precision. For n≥100R, strictly between anonymous and addressed limits, a scalar iteration gives the alphabet size for an exact product-of-chains width calculation. It covers local recovery and terminal ranking after two unrestricted exchanges. Paired rational traversals check both thresholds, chain lengths, coefficients and the construction on 1,698,704 ordered address pairs. This is theory. No model or claim of a real hardware speedup.
+
 ## 2026-12-30 UTC • PAIRWIRE delayed rank
 
 [Terminal comparison](PAIRWIRE_TERMINAL.md). With one initial token and unique identifiers, one trade needs no communication to locate the winner by a score. For two trades near the robustness limit, the exact noninteractive count for the final winner equals the count for restoring local bits on one trade, even if the pairs are disjoint. The order improvement with feedback also holds for ranking on unrestricted two-trade histories, by adding a fixed last partner. Two traversals verified 719,615 scores, 80,256 comparisons in the reduction and two small obstructions. A mathematical channel result, with no additional learning or expenditure.

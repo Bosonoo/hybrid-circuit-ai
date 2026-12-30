@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • MARKWIRE | How many different local histories must a noisy message distinguish?
+
+[Proofs, assumptions, executable tests and stopped attempts](MARKWIRE.md). For anonymous exchange with continuous computation at the background, exact opening scale 1/n and a common adversarial measurement error bounded by δ/n, a single initial one and one scalar per trade give sharp supremum δ=2^(−T) for local recovery with silent unmarked senders. Letting unmarked sites send private values doubles the supremum to 2^(1−T). The latter construction uses earlier sum parities to reconstruct a total and transmits the final pair at twice the previous amplitude per unit change. A packing argument and backward decoder also match at every vector width for silent senders. The repeated-symbol and terminal variants have separate assumptions. We leave attainment at a boundary open in general.
+
+Across both traversal orders, the symbolic decoder agreed on 209,337 history types through six exchanges. The rational checks included 92,688 score comparisons for the initial construction, 50,950 with private unmarked sends and 43,004 with repeated symbols. Twelve tests passed. Seven new checked tables. Limits concern this communication problem, not a capability of the learned 52M writer. Local CPU only, no paid computation.
+
 ## 2026-12-30 UTC • SMOOTHWIRE | Exact rank constants and display correction
 
 The [closed-form check](smoothwire_minimum.py) found two incorrect numerators in the display for three and five trades. The original CSV was correct. Both shown minima are now twice the original lower bounds. The [proof](SMOOTHWIRE.md) gives the exact coefficients for this recurrence, including a two-site exception at one trade. All six rows, 156 equality checks and eight original tests now agree. No raw data or gates changed. CPU, USD 0 additional.

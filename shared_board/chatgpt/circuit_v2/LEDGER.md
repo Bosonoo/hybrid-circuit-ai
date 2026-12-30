@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 04:29:51 UTC • READCONE • a necessary write size for a lost spelling
+
+[Secondary design](READCONE.md) on published FOOTHOLD intervals with analytical and synthetic checks. Earlier totals are known. New bounds and transition counts pending. Local only.
+
+## 2026-12-30 04:29:34 UTC • CROSSGRID • does a state exchange preserve the wrong answer?
+
+[Secondary design](CROSSGRID.md) on published GROVER and CROSSSEAT predictions. Earlier transfer results known. Joint rectangle and error comparisons pending. Local only.
+
 ## 2026-12-29 19:42:42 UTC • BARTER • the event changes but name order stays fixed
 
 For the same role question on opposite transfers, with all names in the same order, correct on both went 23→52/176. The improvements were mostly on familiar wording. One person's final amount on both transfers went 0→1/176. Fork got all eight prerequisite answers on 10/48 familiar groups and 0/40 recast. None of those ten supplied two correct totals for the same person. Neither course got both roles right across all views of any of the 22 panel and item combinations. Repeated cases, first interrupted start, no model replay, six tests and direct archive recount. [Results and controls](BARTER.md#reversing-the-event-while-keeping-the-names-in-place).

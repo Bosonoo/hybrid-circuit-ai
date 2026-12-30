@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • WEIGHWIRE | freeze the paired weighting test
+
+Recounting the original MIDWIRE data at the first size with an error suggests a change of sign on Tied between uniform types and labeled histories with a move. Test that sign pair prospectively on 36 more matched starts, including every failure. Keep ordinary and fixed sizes, alternate timings, intermediate strengths and costs separate. [Plan](WEIGHWIRE.md). The 72 initial digests are distinct. No fits or scores collected yet on these starts.
+
 ## 2026-12-30 UTC • SECONDWIRE and SHOALWIRE | two admissible priorities and a population error bound
 
 [Corrected argument](SECONDWIRE.md) and [growing horizons](SHOALWIRE.md). Only the first two real exchanges can lead the singleton ranks at third order. Choosing between them changes 22 of the original 84 coefficient calculations. At execution chance 1/20, the second wins for 2 to 14 and 25 to 40 dates remaining. Separate rational programs verified the switches and an all-later bound. Earlier outputs remain the first-family control. The unrestricted calculation improved 985 of 19,530 nonidentical independent flag laws. The same population expansion has a uniform error at most 144 times T to the fourth over n to the fourth for n at least three times T squared. These are theoretical priorities and checks, separate from measured learner performance. No gate, fitting, access or spending change.

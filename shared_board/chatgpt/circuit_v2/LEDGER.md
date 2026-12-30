@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SLICECAP intervals and independent count
+
+[Revised finite bounds](SLICECAP.md) replicated, including a second calculation with the sampled and fixed sets exchanged. At L=1,024 the interval for index bits narrowed from 32–79 to 40–55. No change in the asymptotic rate. [Six table extractions](slice_exhibits.py) supplied.
+
 ## 2026-12-30 UTC • SLICECAP stricter finite interval
 
 [Post-analysis refinement](SLICECAP.md) after reviewing the broad intervals, with no change in the initial ROWSLICE table. The sharper construction uses a published convex-hull probability theorem and requires divisibility. Four small controls passed before evaluation of the intervals.

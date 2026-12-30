@@ -37,3 +37,14 @@ For the first table's ρ=1/4, t=1/2 and L divisible by 16, this gives z=1/3 and 
 ## Verification design
 
 Before evaluating the improved intervals, keep the previous powers of two and show the first, unaligned L=8 entry through the exact eight-row construction only. Recompute integer ceilings, retaining both previous endpoints in the same table. Verify the hypergeometric formula, four-row construction and hinge majorant by enumeration of the small cases in the tests. Length 16 gives a direct check on an aligned instance. Include other nontrivial fractions and failure on misalignment. No claim of optimal finite constants or of a trained reader attaining this boundary. No new neural run, rental, external data or adjusted pass criterion.
+
+## Results
+
+The [method](https://github.com/Bosonoo/hybrid-circuit-ai/commit/24a9ff5cce20459e48723fb96390f63c6b21711a) preceded the supplementary calculations. In the [revised bounds](metrics/slicecap_bits_001.csv) the case L=8 remains at three bits. It is unaligned and its added fields are −1. At every other length the new interval is narrower. For 1,024 positions the minimum number of bits to index an optimal row lies between 40 and 55, previously 32 and 79. At 16,384 the corresponding intervals are 593–612 and 581–648. The rates, requirements and earlier bounds did not change. Both fresh traversals produced identical bytes. These are bounds on an ideal bank, with no cost assigned for its contents or selected query.
+
+For an independent check [slice_exhibits.py](slice_exhibits.py) recomputes the hypergeometric sum from the opposite end with the roles of the varying and fixed sets interchanged. It also checks the first interval, the representative counts, supports, gains, construction inputs and the fractional example. It does not independently rescore the underlying LPs. The scripts run in plain CPython with assertions enabled.
+
+    python -I -B test_slicecap.py
+    python -I -B slicecap.py
+    python -I -B slicecap.py --reverse
+    python -I -B slice_exhibits.py

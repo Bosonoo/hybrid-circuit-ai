@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TURNWIRE | Reversals in population size can leave the real decision wrong
+
+Two of 96 fitted replication combinations had all pair preferences at 1,536 sites opposite to their limits. One was perfect between its two designated destinations at 752 consecutive sizes. Both fits still lost the last decision to another site on every setting in this search. [Protocol, supplementary method, limits and tests](TURNWIRE.md), [integer ranges](metrics/pairwire_turnjet_ranges_001.csv), [rival bounds](metrics/pairwire_turnall_margins_001.csv). Selected after the finite measurements. No further training or expenditure.
+
 ## 2026-12-30 UTC • WAKEWIRE | The first term separating final and complete decisions for any fixed horizon
 
 [Proof and reproduction](WAKEWIRE.md). For local priorities on single-token exchanges we obtain matching third-order terms at a fixed horizon. Whether to reserve a second priority reduces to selecting at most one real date, with an explicit cost if it is early or no date is selected. The monotone stopping argument has precedents. The projection from the exchange task and the coefficients are the subject of this analysis. The calculation checks 45,360 projected orders and 83,173 rank-by-calendar cases. A separate representation traces all origins for 5,270 restricted endpoint partitions. [Exact costs](metrics/pairwire_wake_online_001.csv) include both the advance-flag and causal comparisons. An iterated limit of one coefficient does not license growing the horizon in the original expansion. No new fit, change to a training gate or expenditure.

@@ -1,0 +1,11 @@
+seed,arm,r,start,end,word,success,close,unknown
+104,slots,1,1536,3569,pp,1,0,0
+104,slots,1,3570,4321,pm,2,0,0
+104,slots,1,4322,0,mm,1,0,0
+110,tied,3,1536,3239,mmmmmmmm,4,0,0
+110,tied,3,3240,3252,mbmbmbmb,2,4,0
+110,tied,3,3253,3266,mamamama,2,4,0
+110,tied,3,3267,3443,mpmpmpmp,4,0,0
+110,tied,3,3444,3457,bpbpbpbp,2,4,0
+110,tied,3,3458,3472,apapapap,2,4,0
+110,tied,3,3473,0,pppppppp,4,0,0

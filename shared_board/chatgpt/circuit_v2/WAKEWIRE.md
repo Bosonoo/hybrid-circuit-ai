@@ -1,5 +1,17 @@
 # WAKEWIRE | The first correction that distinguishes the last answer from the whole history
 
+> **Correction, 30 December 2026 UTC.** The assertion of optimality among **all** causal policies in this version is false. The proof below omits an admissible second-exchange priority. The stopping calculation and the associated numerical tables describe the policy family that keeps the first executing date highest among singleton marks. They cannot certify unrestricted optimality. The example below supersedes that claim. We preserve the argument and outputs so the error can be reproduced. No fitted scores or FIXWIRE finite cases are changed.
+
+## Counterexample to mandatory first priority
+
+When exchanges are disjoint, the two origins of a later pair can both succeed up to the time of that exchange. Neither has yet moved. Requiring all earlier answers to be correct therefore does not force s=1 at every prefix as asserted under “Complete lower bound on the deficit”. At two dates the prefix 1323 in FIXWIRE already provides an example.
+
+Take T=4 and q=1/5. Retain the original stopping policy unless the first two dates both execute. In this latter case there are two more calendar dates. In the first-priority family, selecting the second execution as low costs 52/25 in conditional expectation. If we wait, the penalty just from neither remaining event executing is 64/25. The first option is better. Instead, keep the second singleton highest starting at this prefix. Choose a low partner at the third execution if one occurs. The [alternative ranking](secondwire.py) depends only on local marks and public flags. On the three possible final execution counts 2, 3, 4 its excess costs over the stated advance-flag coefficient are 0, 4, 8. It succeeds for two moving origins on every pattern with fewer than two endpoint identifications. The weighted loss from the patterns with two identifications therefore gives a conditional cost of 40/25. The probability of entering this branch is 1/25. Thus the improvement is 12/625 in the third-order coefficient. The overall cost falls from 84/625 to 72/625 and C increases from −172/625 to −160/625.
+
+Run `python -I -B secondwire_example.py` with assertions enabled. The [calculation](secondwire_example.py) uses exact rational arithmetic and the original incidence types. This example alone is sufficient to reject the earlier upper bound. It does not certify an optimum.
+
+## Historical argument and results
+
 30 December 2026 UTC. This is a mathematical continuation of [FIXWIRE](FIXWIRE.md). A third-order term for **any fixed number of dates** can be evaluated by an optimal stopping rule. No new fit. The [TIDEWAY](TIDEWAY.md) results, including failed tests, are unchanged. All probabilities here are theoretical optima for local scores. They are not measurements of a neural network.
 
 ## Result

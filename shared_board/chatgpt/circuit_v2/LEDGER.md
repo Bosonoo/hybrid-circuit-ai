@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SECONDWIRE | counterexample to unrestricted optimality in WAKEWIRE
+
+The requirement to get earlier decisions right allows an untouched later opening. The asserted necessity of keeping the first singleton highest is false. At four dates and execution chance 1/5, a second priority improves the third-order coefficient by 12/625 over the earlier stopping policy. Exact [correction and counterexample](WAKEWIRE.md) in both orders. Preserve the earlier outputs as a restricted calculation. No changes to training, the fixed-size cases or measured decisions.
+
 ## 2026-12-30 UTC • TURNWIRE | Reversals in population size can leave the real decision wrong
 
 Two of 96 fitted replication combinations had all pair preferences at 1,536 sites opposite to their limits. One was perfect between its two designated destinations at 752 consecutive sizes. Both fits still lost the last decision to another site on every setting in this search. [Protocol, supplementary method, limits and tests](TURNWIRE.md), [integer ranges](metrics/pairwire_turnjet_ranges_001.csv), [rival bounds](metrics/pairwire_turnall_margins_001.csv). Selected after the finite measurements. No further training or expenditure.

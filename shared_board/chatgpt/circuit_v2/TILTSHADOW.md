@@ -20,3 +20,13 @@ The predicted constant should be approached on a cut admitting only one point, a
 4. Require exactly matching sorted outputs from two processes with reversed case order, CPython with assertions, CPU only, no rentals or training. Allow one hour combined for these checks. A failed certificate is a failure to be explained. Do not change the previous cut study or the registered language tests.
 
 The motivation is to settle the full cube constant. A more general upper bound without an example meeting it would leave the original size question open.
+
+## Implementation choices
+
+[Proof](TILTSHADOW_PROOF.md). [Verification](tiltshadow.py). [Corner cases](test_tiltshadow.py). Use CPython with assertions. The first invocation of the check on an empty measurements folder may add --write to create absent TILTSHADOW tables. The input TILTCUT score table is pinned by SHA-256 and always required.
+
+    python -I -B test_tiltshadow.py
+    python -I -B tiltshadow.py
+    python -I -B tiltshadow.py --reverse
+
+In addition to the uniform reference use element weights (2,7,1,3,2,5,11,13) truncated to the first d for each deletion comparison, extending the earlier test on six elements. Order the ground set by positions then letters for products and lexicographically by endpoint pairs for the graph. The fixed-size slice uses the smaller of rank and corank for its bound. Use maximum actual degree for K4. Tables use a prefix of tiltcut_shadow. The old grid measures a limit to the right at score j. If a dyadic root bracket straddles the exact constant in the new three-letter grid, test whether the score polynomial is an equally rescaled instance of the proof's extremum and check its derivative exactly in the rescaled variable. Do not truncate a certificate to the proposed bound without that check.

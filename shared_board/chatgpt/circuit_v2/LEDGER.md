@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSHADOW proof and exact controls
+
+[Proof](TILTSHADOW_PROOF.md) plus [audit code](tiltshadow.py) before measuring. The entropy bound uses a deletion projection. The product example uses a one-sided threshold. Six toy controls passed, including unequal alphabet sizes and ties.
+
 ## 2026-12-30 UTC • TILTSHADOW sharper constant
 
 [Extension after TILTCUT](TILTSHADOW.md) with a predicted sharp finite factor on the full cube and products of the same alphabet. The provisional argument combines entropy contraction under deletion with a specific exponential tilt. New discrete controls specified separately.

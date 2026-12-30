@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 05:21:43 UTC • COATTAIN • sharp reader timing factors and exact verification
+
+[Secondary mathematical protocol](COATTAIN.md). Earlier threshold intervals known. Test a dictionary and row dependent factor, an equality criterion and fraction-free validation on the same 1,691 admitted probes. Earlier gates unchanged. No new training, device or cost.
+
 ## 2026-12-30 05:15:11 UTC • BLOCKSWAP • does exchanging just the built-in command relay suffice?
 
 [Supplement on frozen 32,000-step states](BLOCKSWAP.md). The first delay structurally carries the second identity. Compare the two-block exchange with each single-block change and measure how sharply the other blocks separate factors. Registered during training after examining CROSSGRID. Wait for all 36 new fits and the original test before opening the new diagnostics. No change to any base decision or training.

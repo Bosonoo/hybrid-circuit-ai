@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • ODDSWIRE | Two windows, one window or none
+
+[ODDSWIRE](ODDSWIRE.md) classifies strict preference between the first and second pivots of [SECONDWIRE](SECONDWIRE.md) for every common execution probability and every remaining calendar length. Below q₀ in (0.08094197828257, 0.08094197828258) there are exactly two strict second-pivot intervals. From q₀ until 1−1/√2 there is one and thereafter none. The rare-execution limit has three positive crossings. A finite-difference argument, 1,026 exact intervals, separate probability-domain verification using 12,211 values per traversal, rational integral bounds, both traversal orders and nine unit tests support the calculation. This is a result about the optimal information rule, independent of the 52M companion and the separate WEIGHWIRE training. No paid work.
+
 ## 2026-12-30 UTC • KEELWIRE | Uniform priority bounds beyond disjoint schedules
 
 [Proof and reproduction](KEELWIRE.md). Follow-up to the corrected

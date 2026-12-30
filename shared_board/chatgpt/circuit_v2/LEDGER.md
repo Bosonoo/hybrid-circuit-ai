@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • FREEDONOR retrospective scope
+
+[Independent donor assignment test](FREEDONOR.md) relaxes the matching constraint on the same published predictions. Test all assignments by bounding the worst case and showing feasible witnesses. No model refits or change to TRANSVERSAL.
+
 ## 2026-12-30 UTC • FACTORTABLE and the three pre-inspection supplements
 
 [Results, limits and reconstruction](FACTORTABLE_RESULTS.md). All 36 fits completed and replayed. Recombination recovered shuffled taught labels under decay at all three draws, well above matched controls. All 10,039,823 shared monitor matchings met the joint threshold at step 8,000 for all three shuffled decayed starts on their respective tables. Eight of nine structured decayed fits passed the final two-answer transfer criterion. None maintained the stricter practice floor throughout. No companion claim.

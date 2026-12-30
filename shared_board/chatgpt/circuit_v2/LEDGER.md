@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTRANK: entropy under a cap on words reaching the mean
+
+[Proof and dependence examples](TILTRANK_PROOF.md) · [Procedures and checks](TILTRANK.md). On a product of q-letter sites the exact entropy supremum when at most q^(n−j) words reach the mean log probability is (n−j) log q+log B_q(j). The reverse likelihood inequality also accommodates nonidentical laws and zeros in the source. Checks on 14,884 word-source lists, 2,000 unequal-reference cases and 106 entropy caps agree in two traversals. Six dependent laws violate the product conclusion. These results concern finite product probabilities and do not assume text from a recurrent writer has this form.
+
 ## 2026-12-30 UTC • TILTRANK: a prediction for entropy and high-probability words
 
 [Proposed comparison and arithmetic tests](TILTRANK.md). Test a sharp entropy bound under a cap on the number of words reaching the geometric mean probability under a product source. Include zero-probability letters, reference laws that change the ordering, and a source without independence. The TILTSCALE result and an argument for the new claim are already known before these checks. There is no hypothesis of independent letters in an electrical writer.

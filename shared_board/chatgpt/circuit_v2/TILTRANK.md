@@ -19,3 +19,21 @@ More generally let µ have full support and let both P and µ be products on fin
 3. Check approaching sequences. Use Q from 3/2, 2, 5/2, 3, 4, 16, 256 and j from 1, 2, 3, 4, 6, 12, 100 and 1,000. The reference chance of the top letter is 1/Q. The source chance of a different letter is min(1−1/Q,1/j) times (1−δ) for δ=10^(−2),10^(−4),10^(−6). Other letters if present share their mass proportionally. Check that the qualifying probability has the claimed value and the relative entropy decreases towards the bound. Record actual gaps.
 4. On n=3,4,5,6,8,12 bits replace independence by giving one word twice the mass of each other word. Expect the product conclusion to fail at some lengths. Keep all controls.
 5. Count strict, exact, contradicted and unresolved comparisons, including incomplete cases. Reverse traversal with new processes and compare the sorted tables. Local CPU only, one hour per direction. Publish scripts, tests and counts alongside the two earlier finite checks. No extra data or paid service.
+
+## Results on 30 December 2026 UTC
+
+[Proof](TILTRANK_PROOF.md) · [Arithmetic program](tiltrank.py) · [Small tests](test_tiltrank.py) · [Display and witness verification](tiltrank_exhibits.py)
+
+The sharp entropy bound holds. With a limit of one word at or above the threshold for twelve independent bits, the entropy supremum is about 4.966 bits. A source with dependencies can have almost twelve bits of entropy and one such word. This result concerns an independent source of finite strings. It neither bounds arbitrary neural sequence models nor shows that entropy alone determines memory performance.
+
+* [Word counts](metrics/tiltcut_rank_001.csv). The nonincreasing lists of probabilities in eighths give 5, 10 and 15 site types. The three grids had 3,002, 8,007 and 3,875 source lists. Of these 14,884 lists, 13,298 had zero probabilities and 11,741 had noninteger d. There were 271 cases with ties at the threshold, including 145 in which only part of the positive support tied. Counting against exp(H) alone gave 126 equalities. At the reverse bound 14 full uniform laws gave equality and 14,870 inequalities were strict.
+* [Entropy under each cap](metrics/tiltcut_rank_caps_001.csv). Of 106 comparisons 92 were strict and 14 attained equality at j=0. Entropies use millionths of a nat. Decode sites by discarding the initial s and reading one hexadecimal digit per site. Index the lexicographically sorted list of nonincreasing tuples of q integers totaling eight, starting at zero. Ties in maximal entropy keep the first index tuple. The field exact_L is the product of w^w over positive local integer weights. Qualifying words have a product of weights whose eighth power is at least exact_L. The ceiling for exp(H) is cap_num divided by cap_den. All maximum witnesses were checked by direct word enumeration.
+* [Unequal references](metrics/tiltcut_rank_likelihood_001.csv). The first column is the reference weight out of eight on the first listed letter. The next three give length, numerator and denominator of Q. Of 2,000 comparisons, 1,996 were strict and four were equal, with 39 cases having threshold ties. Use the same eighth-power check with reference ratios. There were no unresolved comparisons or contradictions on either panel.
+* [Approach from above](metrics/tiltcut_rank_limit_001.csv). All 56 parameter choices gave strictly decreasing positive gaps at each refinement, 168 comparisons. Gaps and costs in the CSV are in units of 10^(−15) nats. [Dependent sources](metrics/tiltcut_rank_negative_001.csv) violated the product inequality at all six lengths, with entropies in millionths of a nat. A further unregistered example in the proof preserves all marginal laws on small subsets. Its seven-bit unit test directly enumerates the source.
+
+    python -I -B test_tiltrank.py
+    python -I -B tiltrank.py
+    python -I -B tiltrank.py --reverse
+    python -I -B tiltrank_exhibits.py
+
+Forward and reversed traversals in independent CPython 3.13 processes took 2.203 and 2.460 seconds. The five sorted outputs were byte-identical. The first invocation included --write. All nine unit tests passed. The exhibit program also uses [the binary](TILTSIZE.md) and [the finite-alphabet](TILTSCALE.md) comparisons. No training, personal content or paid work.

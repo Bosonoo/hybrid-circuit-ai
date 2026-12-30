@@ -70,3 +70,7 @@ At or above half the maximum contrast, a common midpoint can be enforced indefin
 ## 5. Boundaries of the argument
 
 Independent stochastic channel errors, an observed denominator, player identities available as public metadata, a feed-forward controller receiving all marks, a cost measured after summing errors over time and a decoder using global access to every site's final representation can change the problem. Terminal ranking in Section 2 is the particular exception proved there. A failure of a trained transition below a supremum is compatible with all the bounds. Noise-free random tests cannot certify a positive worst-case radius.
+
+## 6. Further results on the same channel
+
+The additional [two-trade proof](PAIRWIRE_RANK.md) gives the same adaptive optimum as in Section 4 even for a unique highest score, assuming anonymous sites. A separate [identity-dependent result](PAIRWIRE_ORDER.md) treats agents assigned different deterministic schedules, with an exact minimum length near the largest tolerable noise for noninteractive local recovery. These extensions were derived after Sections 1–5.

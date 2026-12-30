@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TIDEWAY | Sharp conditional bound and full size sweep protocol
+
+[Proof and planned certificates](TIDEWAY.md). Even final selection has a sharp asymptotic ceiling conditional on at least one move under continuous bounded-horizon averaging with a fixed positive score tolerance. With T independent pairs, each real with probability q, the ceiling is the chance of at least one real cue divided by Tq. Perfect limiting unconditioned accuracy can hide that failure. Test all 36 types and all integer widths, after six development fits and before the additional fits. PINWIRE and INKWIRE graders also ready. Eleven supplementary checks pass, including exact-zero and tie controls. An initial decimal test expecting successive rounded divisions to equal a single division in the last digit was corrected with an exact integer test and an explicit final digit bound. No trained decision gate changed. No rental.
+
 ## 2026-12-30 UTC • INKWIRE | Analytical control and prospective initial weights
 
 [Proof, exact checks and matched comparison](INKWIRE.md). A limiting five-unit parameter construction gives a nonzero alternating coefficient in the two actual analytic update families at every finite order, without training. Zero sets then prove generic nonvanishing over real parameters, even with eventual pairwise ranking failure. Linearized polynomial identity checked in both orders through r=8. New initial-versus-trained predictions fixed before the additional fits. [PINWIRE development coefficients](PINWIRE.md) agree in both orders, 768 terms, all 24 B and C comparisons resolved away from zero, one fit with all four coefficient signs wrong. Keep this exploratory result separate from replication. No rental, no model promotion.

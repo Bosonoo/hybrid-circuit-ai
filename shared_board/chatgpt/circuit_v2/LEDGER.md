@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TRANSVERSAL comparison fixed
+
+[TRANSVERSAL](TRANSVERSAL.md) will reuse monitor prefixes as a single shared set of 23 states across every target. The monitor graphs admit 10,039,823 matchings combined. The geometry is known from the unsupervised inputs. No outcomes on the ongoing 36 fits have been accessed. Score the entire distribution per fit against the practice and reserved panels, including the label permutations. Keep this supplement separate from the primary intervention results.
+
 ## 2026-12-30 UTC • ALLRIVAL proof correction
 
 Correct [Section 6](ALLRIVAL_PROOF.md) of the three-mark example. The projection weights are (t,t,1−2t) but the read on the rows is ((1−t)/2,(1−t)/2,t). At t=2/5 using the projection on both sides fails. The code computed the two prices with linear programs and never used that sentence to calculate them. All result tables and eligibility stay fixed. Added exact checks on both sides of the matrix for 11 levels. Nine tests now pass.

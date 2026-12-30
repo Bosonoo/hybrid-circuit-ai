@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • BARTER: finish the interrupted free exams and check GIFTWRAP
+
+[Restored answers](BARTER.md). All 371 previously published visits matched the corresponding records in the completed 576. Three independent reverse replays agreed. On the same twelve repeated worlds the first Fork and Swap fits each improved Recast operand pairs from 4 to 25 of 48 but got zero pairs of final results on both panels, as did Balanced. Nine of 1,344 normalized answer hashes differed between Fork and Swap, with one repair. [Across both voices and directions](GIFTWRAP.md), neither fit answered both role questions consistently in any of the 24 Recast groups. No further learning, no promotion, other controls and full retention pending. Forced interventions are separate. Local CPU, no charge.
+
 ## 2026-12-30 UTC • MIDWIRE: fix a timing criterion before fresh training
 
 [Test](MIDWIRE.md). Train 12 new pairs of the same two small learners. Count all fits. Test the whole progression of a width failure and its two opposite one-tick interventions. Keep the same choices at the other eleven ticks as timing controls. No new research question is decided by the discovery sample.

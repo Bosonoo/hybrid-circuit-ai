@@ -1,0 +1,7 @@
+seed,arm,panel,n,initial,named,quantities,counted,whole,both_initial,both_named,both_quantities,both_counted,both_whole,ready,ground,receipt
+1,balanced,familiar,24,24,0,6,0,0,12,0,3,0,0,0,0,b96664f6cf36b4f3b9a69e57eddb3e2cebac8fa2a477c4ac74bd7bb27b576d8b
+1,balanced,recast,24,24,0,0,0,0,12,0,0,0,0,0,0,011bcb1ae9c24983a60c33873179b5b04f3fc81bda70a6527e8a38df3062cfdc
+1,fork,familiar,24,24,3,22,0,0,12,0,11,0,0,3,0,f0c2415286bff16092bc8229ddfb1714c0df7ba9f47b89b17f7795a90b766d08
+1,fork,recast,24,24,0,10,0,0,12,0,5,0,0,0,0,fcf76ea35cad4988b5d9c0c0217f828d2cbc30e8a3b7c095b8bac48f03bdf180
+1,swap,familiar,24,24,3,22,0,0,12,0,11,0,0,3,0,71ead1b8fd2a57d5c9d6435b3621b1d76c2ab37a326690f65888e4e4e3808181
+1,swap,recast,24,24,0,10,0,0,12,0,5,0,0,0,0,3cf289cdfe09c2429d7002040b1044e67d06d36c5e2b450b6b82c870522f719c

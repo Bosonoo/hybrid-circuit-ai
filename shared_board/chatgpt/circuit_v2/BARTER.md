@@ -181,3 +181,31 @@ There is a second check on robustness. With the introduction and a single role q
 * In the [paired comparisons](metrics/bartersquare_framing_001.csv), `fixed_order` reverses the giver while retaining name order. `reverse` changes the giver and name order within the transfer. `form` changes the transfer wording and name order while preserving the event. `intro` changes introductory order. `ask` changes the question within one account. `same_valid` and `switch_valid` consider only pairs where both answers belonged to the two possible values. `outside` counts all other pairs. No comparison assumes two outside answers are equal.
 * The [role patterns](metrics/bartersquare_strategies_001.csv) describe equality with one of the two names across four responses. Each row separately reports successes over both introductions. The last column is common to both questions. These are descriptions of outputs, with no claim that the circuit implemented a particular rule.
 * [Combined requirements](metrics/bartersquare_prerequisites_001.csv) group both questions per factor. `one_person` counts people for whom both final answers were right. `one_person_ready` and `exact_ready` count those people and individual correct totals within the groups that met all eight prerequisites. `complete` requires all twelve answers. The same visits recur across contrasts. Never add totals from overlapping comparisons.
+
+## Restored free exams • 30 December UTC
+
+The interruption record above is retained as of its original cutoff. Finished the remaining thirteen Fork accounts, the Swap exam and all three reverse replays from the original files. No change to training, held cases or scoring. [Origins](metrics/barter_origin_001.csv) and [visit digests](metrics/barter_visits_001.csv) agree across first and second passes in every condition. [Reconciliation](barter_reconcile.py) joins the original 192 + 179 records to their completed counterparts, including the local recorded time, model, state and answer digests. Wall measurements reported by the evaluation jobs in seconds for original / reverse were Balanced 1337.870 / 966.428, Fork 1293.145 / 1019.500 and Swap 974.950 / 1018.237. These were local jobs, with differing loads. No compute charge.
+
+**Free answers, development start 1 only.** Familiar and Recast each reuse the same twelve situations eight ways. The 96-account columns require the indicated combination on the same account. Single final answers count two people per account. The last three columns require success on both opposed accounts of each matched pair.
+
+| Model | Panel | Both operands /96 | Both roles /96 | Both sets /96 | Single final /192 | Both finals /96 | Operand pairs /48 | Role pairs /48 | All four finals /48 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Balanced | Familiar | 36 | 9 | 8 | 24 | 0 | 16 | 1 | 0 |
+| Fork | Familiar | 92 | 30 | 30 | 38 | 0 | 46 | 9 | 0 |
+| Swap | Familiar | 92 | 30 | 30 | 38 | 0 | 46 | 9 | 0 |
+| Balanced | Recast | 11 | 7 | 5 | 6 | 0 | 4 | 3 | 0 |
+| Fork | Recast | 53 | 9 | 7 | 15 | 0 | 25 | 3 | 0 |
+| Swap | Recast | 53 | 9 | 7 | 16 | 0 | 25 | 3 | 0 |
+
+See [panels](metrics/barter_panels_001.csv) with first and voice equal to −1, [pairs](metrics/barter_pairs_001.csv), [changes](metrics/barter_changes_001.csv) and [GIFTWRAP](GIFTWRAP.md). Relative to Balanced each additional fit repaired 30 Familiar and 21 Recast operand pairs with no losses. For roles the corresponding repairs / losses were 9 / 1 and 0 / 0. All 576 starts were silent, all 3,456 questions got a response, and no invalid proposals or truncations were scored. There were zero complete pairs in every cell.
+
+Only nine of 1,344 aligned normalized response digests differed between Fork and Swap. One first-person count became correct. Five other such counts, two second-person counts and one receiver response changed between wrong answers. This is agreement on the sampled free answers. It cannot establish equal internal activity or output distributions. [Decisions](metrics/barter_decision_001.csv) retain −1 for contrasts lacking arms. The registered learned projection cannot clear its required gain over Fork and the Fork arm cannot gain six pairs over any Serial baseline. The study stops short of Random, Aux, Serial, further starts and the full prior-skill gate. Additional exposure is common to both adaptations. No causal advantage for the schedule or the swap is established. No promotion.
+
+The recovery commands in the interrupted section produced this record, including the private reader, whose hash is `a13e91371a68b52b57b428131b9e56e63fe45c558d4cc78f5427c2a5b69a1fec`. Recount the public release without model access from this directory.
+
+    python -I -B barter_reconcile.py
+    python -I -B barter_counts.py
+    python -I -B giftwrap.py
+    python -B -m unittest -q test_barter test_barter_counts test_giftwrap
+
+The public record contains hashes and scores. Running the neural model itself requires the corresponding local weights and vocabulary. Examiner-only swaps are a separate question.

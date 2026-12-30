@@ -1,0 +1,3 @@
+seed,arm,net,lost,silent_loss,bad,quiet_lost,valid,retained,fork,swap,signal
+1,fork,0,0,0,0,0,1,1,-1,-1,0
+1,swap,0,0,0,0,0,1,1,-1,-1,0

@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SEVENWIRE | Twenty compatible maps at the seven-level endpoint
+
+[Proof and verification](SEVENWIRE.md). In the one-token calibrated model with P = 6, 5k ≤ 14m suffices for the closed limit and the lower margin in both idle conventions. This is exact for the five specified multipliers. It covers all 103 integer cases through 30 channels, 1,096 of 1,123 through 100. First outside this proof is (k,m) = (87,31). The 37,519-entry [witness](metrics/pairwire_seven_maps_001.csv) passes a separate checker with 74,041 high-side restrictions. Regenerated identically in both directions. Nine unit checks and 776 finite runs with 80,280 exact score comparisons. The criterion is sufficient, with no claim of necessity for general protocols.
+
+## 2026-12-30 UTC • SPURWIRE | Saving the last coordinate at the first unequal history
+
+[Proof and verification](SPURWIRE.md). The site holding the token after the third exchange is a permanent marker for shorter records. For m ≥ 2 and k = m+1 both sharp error coefficients are attained, with the stated locally Lipschitz margin. Checked 100 opening, 1,393 intervening and 150 final signed gaps, seven tests and 761,912 local scores in 23,154 simulations. Both traversal orders agree. These two extensions are mathematical constructions for fixed horizons, without fitted models. [Exhibits](spurwire_exhibits.py) update the original table of open cases. The two orders of the main simulation checks took 56.560 and 60.112 seconds here, 37.323 and 39.618 for SEVENWIRE. Local CPU, no billed spend.
+
 ## 2026-12-30 UTC • RULEPATCH | Freeze paired scoring before training
 
 [Measurement instructions](RULEPATCH_CHECKS.md) and both source enumerations. Five tests passed on artificial outcomes, including literal enumeration for sizes three to seven, the full 187,235 assignment graph on a perfect symbolic fixture and an example where successes are disjoint. A parameter-free selector passed both prediction orders. No trained results in these checks.

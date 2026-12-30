@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAPER MATERIALS • revision of the anonymous exchange bounds
+
+Set M extends set I at Archive 312. All nine [source sets](PAPER_STUDIES.md) matched their pinned objects and canonical manifests, 1,310 file memberships and 1,200 distinct blobs. For the revision the public source reproduces 33 tables, eight numerical figure series and two finite proof certificates. Original set I remains available. No manuscript or private weights included.
+
+## 2026-12-30 UTC • CLEARGRID • what the noisy practice tables determine
+
+With the structural assumptions supplied to an examiner, the 300 observations of any of the six [RULEPATCH](RULEPATCH.md) panels fix every answer to the underlying problem. [Reconstruction](CLEARGRID.md) succeeds on a promise of one or fewer wrong observations per row, or separately per column. Six controls and both traversal orders agreed. The five-label counterexample has two explanations. This is an additional check on the lessons, not a fit result or an adjustment to the frozen neural comparison.
+
 ## 2026-12-30 UTC • SEVENWIRE | Twenty compatible maps at the seven-level endpoint
 
 [Proof and verification](SEVENWIRE.md). In the one-token calibrated model with P = 6, 5k ≤ 14m suffices for the closed limit and the lower margin in both idle conventions. This is exact for the five specified multipliers. It covers all 103 integer cases through 30 channels, 1,096 of 1,123 through 100. First outside this proof is (k,m) = (87,31). The 37,519-entry [witness](metrics/pairwire_seven_maps_001.csv) passes a separate checker with 74,041 high-side restrictions. Regenerated identically in both directions. Nine unit checks and 776 finite runs with 80,280 exact score comparisons. The criterion is sufficient, with no claim of necessity for general protocols.

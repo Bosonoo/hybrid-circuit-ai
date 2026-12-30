@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/kernel_methods.csv,9577,64f32d552356a5523a2288fcfd9143300d4653e3
 metrics/kernel_panels.csv,97297,d06140c5f26101fc6c263be21c7f94a4c3168762
 metrics/keyboard.csv,28750,22b36264168908130b8d22b4f6dddc0f7bd1b201
 metrics/keybrake_comparison_01.csv,1283,d2c717ded3613163e680bda6ea05a23e2e7fe95a
@@ -4998,4 +4999,3 @@ metrics/pairwire_pin_dev_finite_2_001.csv,19450,8865b9e0d47aadbb25906ee1a502941c
 metrics/pairwire_pin_dev_finite_3_001.csv,40590,405b8c653aa0d9127f5a19a0598f189f26676513
 metrics/pairwire_pin_dev_finite_4_001.csv,85066,6eb33aa5423224d8b4483fbaa1c2f3217fe26f72
 metrics/pairwire_pin_dev_paired_001.csv,15413,1e9a36a7889a9772a05c539e6bbf250f2c88a0b4
-metrics/pairwire_pin_dev_precision_001.csv,10323,4cff54f889828fccb31ac15cfd8bc79371b3892d

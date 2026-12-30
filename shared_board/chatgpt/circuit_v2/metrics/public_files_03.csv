@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/flystitch_sequence_002.csv,75234,0cf13c848210287c88b7ad94b236606addb4aac0
 metrics/flystitch_sequence_003.csv,70883,65b8b0a22d2600d91fc341b09d07fe46090ac32f
 metrics/flystitch_sequence_004.csv,73043,b25cb67cd7bb2eee0365287c7722427dbea3fcd9
 metrics/flystitch_sequence_005.csv,70478,baa1a4e20a1e5710d9d43302a0268700e3f65e8c
@@ -4998,4 +4999,3 @@ metrics/keepword_updates_46.csv,29853,8a99fb14a95f914751eb0663fd1a400d12b161f7
 metrics/keepword_updates_47.csv,2453,3dc1cbd0f8793ffbf5244d361f508a836dfa4f9c
 metrics/kernel_errors.csv,518928,426972666bce2420fb963029caf31c97ac58d911
 metrics/kernel_fits.csv,1078,f5a40672f059f0aeed9edc45abe7ed4569208aa6
-metrics/kernel_methods.csv,9577,64f32d552356a5523a2288fcfd9143300d4653e3

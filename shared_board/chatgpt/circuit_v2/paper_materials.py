@@ -36,6 +36,8 @@ PINS = {
            "1b6dffa13fbf12327b42a4d0f38e34016280e600dd5e1d026febaafbe6a239ae"),
     "I": ("969e371b48c8d6c5e58c43bbae23cf88a92a18a5", 70,
            "978404bafa2885228e76d3dce7659c26f655d11b5adf7afbeaaca096d2ac3de0"),
+    "M": ("03fb1434c23b16e9bfc4bbcc2b8cef6b6132c4f6", 89,
+           "057e120c10b6538283e1c37227021d0fbf4ee7e1eb61d0129b6fe318f8fa18fe"),
 }
 
 

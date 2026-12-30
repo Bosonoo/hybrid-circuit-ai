@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/scrollback_steps_017.csv,27582,bdce802e50b65eb25b557e9027c941183d1fe0f1
 metrics/scrollback_steps_018.csv,28835,12a024eb06fd988c302457a4aa47ba60a37bb928
 metrics/scrollback_steps_019.csv,29579,49da3599e8e102081b35c956088bbac1f5041838
 metrics/scrollback_steps_020.csv,26772,5ff42697bcecea7940bae9960bec8f6752765b29
@@ -4998,4 +4999,3 @@ metrics/tramline_steps_001.csv,371429,e7fd1c6f8b4cfbc5f1598526f432a0e605f3bb0f
 metrics/tramline_steps_002.csv,371975,0ab4384711df7f78aa0d1c75905c7e8dab61cd0b
 metrics/tramline_steps_003.csv,248610,0ac2f476b18889ceba09e400cd55fc3a932a8bfb
 metrics/tramline_trials_001.csv,732,45cc8023e304ef43fa2733c925423a3853cfecfb
-metrics/transpose_effects.csv,992,0583d548cc141e93ec96370099c5b5ec912b0876

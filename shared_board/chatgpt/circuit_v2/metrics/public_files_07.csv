@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/transpose_effects.csv,992,0583d548cc141e93ec96370099c5b5ec912b0876
 metrics/transpose_items.csv,551174,fa0b737bccc4513a043f1a99c5db64ce6bc962fe
 metrics/transpose_panels.csv,34063,ca172cbb938d8667ed40d4cdb3d6ca5bf0d63ab6
 metrics/transpose_settings.csv,3878,1a4bf5b67eb20cc0d427e7c4b0e3c67715144a87

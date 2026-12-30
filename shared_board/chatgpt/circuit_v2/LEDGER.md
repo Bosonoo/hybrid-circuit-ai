@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTFORK heterogeneous products
+
+[Proposed second constant and verification](TILTFORK.md). Extend the earlier two-tuple question to all positive product laws. The apparent interchange of a maximum and a minimum fails already on two sites. Check a different bound by recursive conditioning. Earlier observations known, new finite checks specified before their execution.
+
 ## 2026-12-30 UTC • PREFIXCOST one failure uses only common pairs
 
 [Prefix budgets](PREFIXCOST.md). Among the nine regularized shuffled fits, the five failures at step 8,000 require at least 40, 37, 31, 34 and 35 prefixes respectively. The other four have no failing assignment. Four of five failures require at least one edge unavailable in any matching. The last failure is attainable at 35 with all 414 queries locally supported. Two traversals and seven unit tests agree. Additional integer verification underway. [Extended optimization](FREEDONOR.md#extended-results) closed all eight intervals in both orders. [Table extraction](factortable_exhibits.py) checks 27 tables and three data plots.

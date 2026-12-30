@@ -24,3 +24,9 @@ Repeat the definition for every other tick as a timing control. Threshold for a 
 ## Costs and stops
 
 One CPU training job in one thread at a time. Two hours per training direction, an hour per evaluation direction, 128 MiB of scratch in addition to PAIRWIRE and a 17 GiB free-space minimum. No GPU, private inputs, downloads, rental or physical events. Do not weaken the tests on a resource stop. Stop at the first digest, finiteness, numerical carry or replay disagreement. Do not inspect fresh outcomes for course or threshold changes. Keep the less successful learner and do not combine initial and replication fits as prospective evidence.
+
+## Scoring implementation before new training
+
+[Training](midwire_fit.py), [evaluation](midwire_stress.py), [independent recount](midwire_grade.py), [tests](test_midwire.py). The stand-alone recount rebuilds the targets for all 1,536 six-site histories by applying the real trades to the six opening records. It checks the case ordering and multiplicities of the two-trade histories against PAIRWIRE. Before any of the new fits, the evaluation functions reproduced all six old 96-event endpoint comparisons and their choices and tape hashes. All nineteen old widths per fit matched the public MASSWIRE scan decisions. All tests of the single-tick edits and complements at width 12 matched under reverse traversal. These are checks against the discovery data.
+
+Run `python -I -B test_midwire.py` for seven checks using public data. For training, prepare the earlier six [reproduced models](PAIRWIRE.md) first. Use the same trusted local directory WORK. New receipts have their own subdirectory. Scoring consumes the completed original and reverse fits. It cannot proceed on a subset. The controls use zero-based tick indices 0–11 and direct bit significance, so tick 5 alone corresponds to mask 32 and all but that tick to 4063. The present release contains the predeclared test code only.

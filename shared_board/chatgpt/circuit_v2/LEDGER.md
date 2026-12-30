@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PLANEWIRE | A single square at the scalar noise boundary
+
+[Analysis and certificate](PLANEWIRE.md). Under silence a finite piecewise affine score fails at the sharp scalar endpoint at every horizon of at least two, even with continuous sends. One squared calibration suffices. Private idle emissions still fail at two dates but supply the needed quadratic shift at three. All 68 inequalities checked at both ends of the scale interval, 35,910 exact signed scores and six unit checks. Two implementation counterexamples retained. These are constructive limits, independent of fitting.
+
 ## 2026-12-30 UTC • CRESTWIRE and CROWNWIRE | Recovering a digit from an earlier intersection
 
 [Constructions and verification](CRESTWIRE.md). At the closed noise limit, P=3 now uses a past intersection and one parity bit. At P=5 a frozen alphabet reveals an absent letter on each activation. Both extend the sharp Lipschitz margin rate. Respectively 595,324 and 487,804 signed scores matched chronological exchange in exact arithmetic, with 14 unit checks and both traversal orders. These are constructive results and repeated fixtures. The [two-date span proof](TWOWIRE.md) now explicitly bounds an extra chain term when both distinguished points lie beyond all the others. No change to its conclusions, data or certificate.

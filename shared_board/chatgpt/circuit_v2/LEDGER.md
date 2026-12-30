@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • ALLRIVAL comparison fixed
+
+[ALLRIVAL](ALLRIVAL.md) removes every incoming word that helps a target position. We predict a sharp gain for the unrestricted old bank and test whether a packing by distinct positions attains it on 100 or more of the 138 nonempty subsets from WORDCOVER. Earlier lengths, counts and six empty sets are known. A two-position boundary and finite checks are specified separately. No new outcome yet.
+
 ## 2026-12-30 UTC • LOSSPACK result and GAPCURVE proof
 
 [LOSSPACK](LOSSPACK.md) certified 139/144 and 144/144 continuous optima at the two old margin floors, both above 72. At one quarter it proved just one gain beyond the two earlier adaptive levels. Even if all five open cases improved, the prediction of at least twelve failed. Reverse replay reproduced both tables. No training or external cost.

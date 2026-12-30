@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSIZE: effective dimension and a bias control. TILTSCALE predictions
+
+The [binary proof](TILTSIZE_PROOF.md) gives an event-dependent bound at every tilt and a sharp count restriction at each integer codimension. The estimate concerns halfspaces of a product law. It makes no claim about the accuracy of a particular model. The [score checks](TILTSIZE.md) cover 162,712 optimized and 650,848 fixed-tilt comparisons and a separate scalar grid. Reversing the bias on two bits invalidates this binary bound. The [next prediction](TILTSCALE.md) replaces two by a parameter from the ordered reference law and uses a different argument for the conditional logarithms.
+
 ## 2026-12-30 UTC • TILTSIZE: calibrate the comparison by the probability of the cut
 
 [Forecast and checks](TILTSIZE.md). The earlier unrestricted comparison for fair bits used the number of bits. Test replacing that integer by the negative binary logarithm of event mass, at each tilt and at the optimum. Include the direction of bias and an adverse control. The argument and exploratory calculations precede the exhaustive checks. No training or change to previous results.

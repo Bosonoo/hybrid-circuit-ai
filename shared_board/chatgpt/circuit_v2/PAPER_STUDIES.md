@@ -4,6 +4,26 @@
 
 These are two analyses of [Archive 190](https://github.com/Bosonoo/hybrid-circuit-ai/tree/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2) and related experiments. The [initial secondary plans](https://github.com/Bosonoo/hybrid-circuit-ai/commit/ab54e71fc8c48dbe470302404a95c61ec6f6463a) were public before computing the new contrasts. The design correction, follow-ups and tests retain the original gates. Neither a submission nor peer review is implied. SHA-256 digests identify evidence. Public reconstruction of a table and training a fresh model are different operations.
 
+## What does the timing of a memory read buy?
+
+For the latest reader mathematics, begin with [COATTAIN](COATTAIN.md) for the sharp ratio at a fixed row count, the explicit construction, exact equality test and rational results. [POLYWRITE](POLYWRITE.md) derives the reduction to a common incoming word and the directed audit. [WORDCOVER](WORDCOVER.md) classifies finite dictionaries with unused rivals. The sharp ratio over arbitrary categorical banks can be infinite even for the studied words. The largest measured ratio on the six open readers was only 1.4092. The [exact table](metrics/coattain_summary_001.csv) confirms 1,638 equalities and 53 strict gains among 1,691 admitted decisions. Two gains reached .01, both on one generated spelling.
+
+Additional tests use the same environments. To replay from the public records only, in this directory run
+
+```text
+python -I -B test_polywrite.py
+python -I -B polywrite_grade.py
+python -I -B test_coattain.py
+python -I -B coattain_grade.py
+python -I -B test_wordcover.py
+python -I -B wordcover.py
+python -I -B test_heavyrows.py
+python -I -B heavyrows.py
+python -I -B heavyrows_sparse.py
+```
+
+For a full check of the weights perform the reader rebuild below and follow the reproduction sections in the four method reports, including [HEAVYROWS](HEAVYROWS.md). In all timing comparisons a recovered string here means mathematical feasibility under an unrestricted convex read. The learned network may still choose the wrong read or action. Independent cells, model inputs and intermediate checkpoint files are outside this distribution.
+
 ## How much did the memory have to change?
 
 [READCONE](READCONE.md) regrades [FOOTHOLD](FOOTHOLD.md) from its per-probe margin intervals, answer flags and cross-reads. The three large fits share 96 histories and 288 answer probes. 181, 274 and 285 went from strictly accessible after the account to strictly excluded after one distractor. Of the 245, 156 and 201 wrong answers after rephrasing, 229, 135 and 190 remained accessible. Delayed misses were accessible in 66/264, 13/285 and 2/288 cases. The small circuit's third start missed the rephrasing majority prediction. A query can recover only what this particular spelling reader permits. The original bank tensors and pretrained bodies remain private. Recounting public scores cannot recover those witnesses.

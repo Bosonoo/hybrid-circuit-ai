@@ -19,3 +19,18 @@ If k is only an upper bound this remains true. When k exceeds N, cap k/N at one 
 Use the [outward integer operations](masswire_bound.py) at 160 fractional bits. Search N=2^e, e=4,...,128. Require the upper bound on 1/n at N, verify both the first successful exponent and its predecessor when in range, and retain failures at the ceiling. Nested enclosures justify binary search. Check both traversal orders. Recompute incoming means from exact fractions in tests. Compare signs with the previously checked zero-frequency enclosures and all covered finite reference scores. Keep all 240 reported rows. Count sufficient exponents only, including the lower and upper search boundaries and distinguish unresolved ones. This is a computational corollary, not a held experiment. A formal proof checker of the underlying runtime is not supplied.
 
 Use at most one hour per traversal and group, 16 MiB new tables, with the same 17 GiB minimum storage reserve. Local CPU, no paid computation, no new data or devices.
+
+## Verified thresholds
+
+30 December 2026 UTC. [Development](metrics/pairwire_fade_dev_summary_001.csv) resolved 48 of 48 and [replication](metrics/pairwire_fade_rep_summary_001.csv) resolved 192 of 192, counting the two learning stages, orders and learners. The respective exponent ranges were 9–33 and 8–26, with 8–23 on the 24 fitted replication networks. The zero-frequency check always agreed and so did all finite reference decisions covered by the thresholds, 20 and 204. The calculation gives a sufficient bound. A decision can settle much earlier or cross the tolerance several times before settling.
+
+The bound uses [integer interval operations](fadewire_bound.py). [Driver](fadewire.py), [regrade](fadewire_grade.py), [tests](test_fadewire.py). With the same WORK and group as PINWIRE run
+
+```
+python -I -B fadewire.py WORK rep
+python -I -B fadewire.py WORK rep --reverse
+python -I -B fadewire_grade.py rep
+python -I -B test_fadewire.py
+```
+
+Replace rep with dev for the original six. Both directions reproduced the exact integer rows. Times were 48.819 and 54.323 s for dev, 176.163 and 197.584 s for rep. Six unit tests and the two public regrades passed. No new fitting, cloud charges or devices.

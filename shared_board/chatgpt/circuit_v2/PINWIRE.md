@@ -50,3 +50,13 @@ python -I -B pinwire_finite.py WORK dev --reverse
 python -I -B pinwire_grade.py dev
 python -I -B test_pinwire.py
 ```
+
+## New starts, both orders checked
+
+30 December 2026 UTC. Seeds 101–112 in each family, 24 original MIDWIRE fits in all, using the same trajectories and weights. The [per-fit checks](metrics/pairwire_pin_rep_students_001.csv), [paired measurements](metrics/pairwire_pin_rep_paired_001.csv) and [summary](metrics/pairwire_pin_rep_summary_001.csv) include every start. All four orders exclude zero for both the leading coefficient and the limit in every fit. The leading coefficient points in the desired direction at all four orders in ten of twelve fits in each family. Both nine-of-twelve gates passed. They concern sensitivity and a large-population failure. They do not require accurate action.
+
+At the smallest matched sizes 6, 6, 8 and 10 for orders one through four, Slots completed 37/48 orders, Tied 35/48. The respective numbers of unbroken histories were 244/360 and 229/360. Only Slots 109 and Tied 107 completed all four. At size twelve those two fits made identical choices to one another on all sixteen fourth-order histories. Both failed every one of the sixteen. At 1,536 sites each trained model at every order preferred the same one of the two designated destinations across the binary settings. This gives half the pair comparisons, with no guarantee on any earlier choice or on other competing sites.
+
+Coefficients required 545.064 and 567.136 s in the two orders. The finite comparison took 2,278.154 and 2,286.117 s to the last model progress line. All 6,528 finite rows and 888 width summaries reproduced. The [precision report](metrics/pairwire_pin_rep_precision_001.csv) includes the initialized controls. Among the 888 fitted alternating means the double-precision result differed by at least the magnitude of the independent reference in nine and had strictly opposite sign in four. None of these changed a single strict individual decision against the millionth tolerance. Do not infer a sign of the leading coefficient from such cancellations.
+
+Run the same commands as for development with rep in place of dev, using a scratch folder reconstructed by MIDWIRE. Also see the [initialized control](INKWIRE.md), [sufficient tail thresholds](FADEWIRE.md) and [post hoc exception search](TURNWIRE.md).

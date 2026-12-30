@@ -75,3 +75,9 @@ python -I -B inkwire.py WORK dev finite --reverse
 ```
 
 Run the matched regrade in PINWIRE after both initial and fitted computations. WORK is the scratch parent containing the original replay material. The public regrade needs only the released CSVs.
+
+## Completed paired starts
+
+[PINWIRE](PINWIRE.md) includes the shared regrade. For seeds 101–112 both families started with all four bias and coefficient pairs resolved in all twelve cases. The initialized all-positive count was three per family. After fitting it was ten in each. All twelve improved on the number of completely solved orders in each family. No initial model had an unbroken lane history at the first matched sizes, even though each already had a nonzero highest-order response in each test. The coefficient and improvement conditions both passed. They cannot identify an operation from a derivative. Look at individual outcomes as well as sign and magnitude.
+
+In the independent group, initialized coefficients reached the last fit at 532.001 and 555.841 s. Finite evaluations reached it at 709.075 and 711.552 s. Opposite orders produced identical rows. The original [per-fit signs and decision counts](metrics/pairwire_pin_rep_students_001.csv) remain paired within start and family. There is no additional training in this comparison.

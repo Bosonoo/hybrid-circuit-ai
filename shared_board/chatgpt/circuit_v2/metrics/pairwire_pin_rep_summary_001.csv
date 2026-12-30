@@ -1,0 +1,3 @@
+arm,count,cold_both,cold_plus,cold_complete,cold_histories,trained_both,trained_plus,trained_complete,trained_histories,improve,loss,trained_both_gate,trained_plus_gate,cold_both_gate,improve_gate
+slots,12,12,3,0,0,12,10,37,244,12,0,1,1,1,1
+tied,12,12,3,0,0,12,10,35,229,12,0,1,1,1,1

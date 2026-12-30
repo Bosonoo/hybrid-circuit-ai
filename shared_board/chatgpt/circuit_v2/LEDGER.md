@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • MARKWIRE | Recomputing the noisy exchange comparisons
+
+[markwire_exhibits.py](markwire_exhibits.py) reduces the 25 public CSVs and elementary formulas behind the noisy exchange work through PLANEWIRE to 22 tables and five numerical series for independent manuscript checks. Run `python -I -B markwire_exhibits.py` from here. Use `--check file.json` with the figure specification to compare. The script checks the integer capacity denominators without floating point, the 384 paired margins by exact fractions, the assignment counts, the nine affine schedules, and the exceptional alphabet charges. It sums repeated checks, including adverse and interior perturbations. The separate proof-tree and protocol verifiers still do the substantive verification. These reductions and examples make no new fit, inference about learning, universal endpoint claim at nondivisible P=2,4,6, or change to the earlier gates. Local only, no spend.
+
 ## 2026-12-30 UTC • PLANEWIRE | A single square at the scalar noise boundary
 
 [Analysis and certificate](PLANEWIRE.md). Under silence a finite piecewise affine score fails at the sharp scalar endpoint at every horizon of at least two, even with continuous sends. One squared calibration suffices. Private idle emissions still fail at two dates but supply the needed quadratic shift at three. All 68 inequalities checked at both ends of the scale interval, 35,910 exact signed scores and six unit checks. Two implementation counterexamples retained. These are constructive limits, independent of fitting.

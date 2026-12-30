@@ -1,0 +1,17 @@
+seed,arm,panel,signal,baseline,n,signed_gain,signed_loss,all_four_gain,all_four_loss,complete_gain,complete_loss
+1,balanced,familiar,raw,fork,48,4,8,0,0,0,0
+1,balanced,familiar,mixed,fork,48,4,5,0,0,0,0
+1,balanced,recast,raw,fork,48,8,6,0,0,0,0
+1,balanced,recast,mixed,fork,48,9,9,0,0,0,0
+1,fork,familiar,raw,balanced,48,8,4,0,0,0,0
+1,fork,familiar,mixed,balanced,48,5,4,0,0,0,0
+1,fork,recast,raw,balanced,48,6,8,0,0,0,0
+1,fork,recast,mixed,balanced,48,9,9,0,0,0,0
+1,swap,familiar,raw,balanced,48,8,4,0,0,0,0
+1,swap,familiar,raw,fork,48,0,0,0,0,0,0
+1,swap,familiar,mixed,balanced,48,5,4,0,0,0,0
+1,swap,familiar,mixed,fork,48,0,0,0,0,0,0
+1,swap,recast,raw,balanced,48,6,8,0,0,0,0
+1,swap,recast,raw,fork,48,0,0,0,0,0,0
+1,swap,recast,mixed,balanced,48,9,9,0,0,0,0
+1,swap,recast,mixed,fork,48,0,0,0,0,0,0

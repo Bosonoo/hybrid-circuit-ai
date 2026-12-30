@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TELLER | Earlier lexical parameters recovered seven lost answers. The reciprocal test missed.
+
+Four fixed-weight replays, each reversed. Giving the OPENHOUSE Pupil the parent's relay repaired all seven known route losses. The converse induced three, below the four required. A separate Reading comparison spared every adapted answer and lost one parent answer. Earlier spelling checks and the unmixed first writer were unchanged within each comparison. [Design and caveats](TELLER.md), [exact counts](metrics/teller_scores_001.csv) and [public audit](teller_audit.py). Start one only. Turn interventions give no tested policy for a new conversation.
+
+## 2026-12-30 UTC • AMMETER | The transfer direction did not consistently control the answer
+
+Balanced, Fork and Swap all reproduced their start-one BARTER errors. No fit ordered the correct piece over its opposite on all four members of even one quartet on Familiar or Recast. Several improvements in individual answers coexist with this failure. [Paired pressures, layer observations and commands](AMMETER.md). No additional training or charges. The complete frozen replay needs local states. The numerical regrades use published data.
+
 ## 2026-12-30 UTC • PINWIRE, INKWIRE, FADEWIRE | High-order signal and decisions
 
 [Replication](PINWIRE.md) and [initial comparison](INKWIRE.md). All twelve additional fits per family met the joint nonzero condition, ten per family at all four positive signs. Only one per family got every matched history right. Even the initialized comparison had a high-order response on every start and order with no unbroken histories on the reference grid at the first matched sizes. [Tail verification](FADEWIRE.md) resolves all 240 sufficient power-of-two thresholds over both sets and learning stages. Matched replays in both directions, signed means and precision disagreements retained. No further training or paid resources.

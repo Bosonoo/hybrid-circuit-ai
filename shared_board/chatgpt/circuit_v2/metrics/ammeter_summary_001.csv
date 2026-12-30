@@ -1,0 +1,13 @@
+seed,arm,panel,signal,n,preferred,tie,third,won,opposite,all_four,first,exact,complete,switch,signed,twice,reversed,split,zero,perfect
+1,balanced,familiar,raw,192,97,0,72,60,60,0,60,24,0,18,17,1,8,15,0,0
+1,balanced,familiar,mixed,192,93,0,71,60,61,0,60,24,0,18,19,1,6,17,0,0
+1,balanced,recast,raw,192,97,0,113,38,41,0,38,6,0,8,21,1,4,19,0,0
+1,balanced,recast,mixed,192,97,0,113,38,41,0,38,6,0,8,19,1,6,17,0,0
+1,fork,familiar,raw,192,92,0,95,50,47,0,49,38,0,19,21,2,5,17,0,0
+1,fork,familiar,mixed,192,91,0,96,49,47,0,49,38,0,19,20,1,5,18,0,0
+1,fork,recast,raw,192,94,0,139,25,28,0,25,15,0,5,19,2,7,15,0,0
+1,fork,recast,mixed,192,94,0,139,25,28,0,25,15,0,5,19,2,7,15,0,0
+1,swap,familiar,raw,192,91,0,94,50,48,0,49,38,0,20,21,2,5,17,0,0
+1,swap,familiar,mixed,192,90,0,95,49,48,0,49,38,0,20,20,1,5,18,0,0
+1,swap,recast,raw,192,94,0,138,26,28,0,26,16,0,7,19,2,7,15,0,0
+1,swap,recast,mixed,192,94,0,138,26,28,0,26,16,0,7,19,2,7,15,0,0

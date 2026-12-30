@@ -1,0 +1,11 @@
+seed,arm,mode,n,induced,recovered,shared,signal
+1,pupil,native,7,0,0,0,0
+1,pupil,same,7,0,0,0,0
+1,pupil,relay,7,3,7,3,0
+1,pupil,advance,7,0,0,0,0
+1,pupil,both,7,3,7,3,0
+1,reading,native,0,0,0,0,0
+1,reading,same,0,0,0,0,0
+1,reading,relay,0,0,0,0,0
+1,reading,advance,0,0,0,0,0
+1,reading,both,0,0,0,0,0

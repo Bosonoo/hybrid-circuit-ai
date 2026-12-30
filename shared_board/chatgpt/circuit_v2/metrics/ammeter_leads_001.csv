@@ -1,0 +1,7 @@
+seed,arm,signal,familiar,recast,fork,observed,specific
+1,balanced,raw,1,1,2,0,0
+1,balanced,mixed,1,1,2,0,0
+1,fork,raw,2,2,2,0,0
+1,fork,mixed,1,2,2,0,0
+1,swap,raw,2,2,2,0,0
+1,swap,mixed,1,2,2,0,0

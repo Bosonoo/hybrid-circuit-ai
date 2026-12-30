@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSIZE: calibrate the comparison by the probability of the cut
+
+[Forecast and checks](TILTSIZE.md). The earlier unrestricted comparison for fair bits used the number of bits. Test replacing that integer by the negative binary logarithm of event mass, at each tilt and at the optimum. Include the direction of bias and an adverse control. The argument and exploratory calculations precede the exhaustive checks. No training or change to previous results.
+
 ## 2026-12-30 UTC • TILTSUM: sharp uniform fixed-size constant, conditional deletion and a gap beyond one winner
 
 [Proof](TILTSUM_PROOF.md), [verification and limits](TILTSUM.md), [score table](metrics/tiltcut_uniform_001.csv). The original one-vertex witness gives the optimal constant in every uniform slice, also for the pointwise comparison with depth. For multiple passing sets we obtain upper bounds with a strict gap at each fixed size. Both traversals agreed across 189,661 grid cuts, 15,176 direct tilt checks and an independent polynomial sign certificate. The bound on arbitrary weighted families is a different question. No learning was involved.

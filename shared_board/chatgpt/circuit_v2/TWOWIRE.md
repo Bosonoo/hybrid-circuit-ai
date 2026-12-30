@@ -144,6 +144,8 @@ Distinct restricted sums, distance rulers and edge-sum distinguishing graph labe
 
 The graph sum-labeling literature includes [Bollobás and Pikhurko (2005)](https://doi.org/10.1016/j.ejc.2004.04.008), [Bok and Jedličková (2021)](https://doi.org/10.14712/1213-7243.2021.010) and [Axenovich, Caro and Yuster (2023)](https://doi.org/10.1016/j.ejc.2023.103712). For a different counting question on rulers and orientations see [Beck, Bogart and Pham (2012)](https://doi.org/10.37236/2741). These comparisons do not establish priority.
 
+A closely related real-variable comparison is [Notik, Golomb rulers with real marks (2026 preprint)](https://arxiv.org/abs/2611.22656). That work treats separation of all positive differences from one another and from zero, with exact certificates through ten marks. Our ordinary comparisons protect only particular sums, but also compare each of them with the remaining sums, which can coincide among themselves. We do not infer that optimizing over integral points suffices. The floor-of-gaps test is a one-way relaxation.
+
 ## Reproduction and checks
 
 Run in this directory with Python 3.13, standard library only. Keep assertions enabled.

@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/scrollback_steps_026.csv,28299,7a0a98465ef83535fa5840eeb99706bbfd7eb4d3
 metrics/scrollback_steps_027.csv,28253,6efc7207f526e8b6791ced43921c7750f6752b2e
 metrics/scrollback_steps_028.csv,29244,bf107144aed04e32d949007a9d994229176a44a5
 metrics/scrollback_steps_029.csv,23680,994bbae717451a6b9c714c08313cd9a63951c304
@@ -4998,4 +4999,3 @@ metrics/treadle_answers_002.csv,61237,887a362f75f8b73225e277d2243ad8fc6c8d15d5
 metrics/treadle_answers_003.csv,61717,c86df26e12b20d4b742075fb1219cd29f42b9adb
 metrics/treadle_answers_004.csv,60397,7dab27a625d107671baac4d423f69537765c3ec0
 metrics/treadle_answers_005.csv,61237,f282a970b5bb454d88f18c04e11844d32161b227
-metrics/treadle_answers_006.csv,61717,7ccddb753397e23136ebd551aedb5f09b69cce86

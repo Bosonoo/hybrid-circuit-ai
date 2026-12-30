@@ -6,7 +6,7 @@ The work began with two analyses of [Archive 190](https://github.com/Bosonoo/hyb
 
 ## Which evidence goes with which question?
 
-The initial pair of studies has grown into five related projects. The following links pin the evidence used for each. The archive contains source, proofs, public measurements and the record of unsuccessful tests. The manuscripts are drafts for author review. These are specific claims open to challenge. There is no assertion of universal priority.
+The initial pair of studies has grown into nine related questions. The following links pin the evidence used for each. The archive contains source, proofs, public measurements and the record of unsuccessful tests. The manuscripts are drafts for author review. These are specific claims open to challenge. There is no assertion of universal priority.
 
 | Question | Where to begin | Evidence snapshot |
 |---|---|---|
@@ -15,14 +15,54 @@ The initial pair of studies has grown into five related projects. The following 
 | C. How many rows buy the sharp advantage for a fixed dictionary? | [Row lower bound and construction](ROWSLICE_PROOF.md), [finite counts](SLICECAP.md), [rounding](SLICESHIFT_PROOF.md) | [230](https://github.com/Bosonoo/hybrid-circuit-ai/commit/c5e2cf43307a12c39803d9ff3d91f4c8137af0af) |
 | D. What is the sharp worst-case factor between an optimized exponential bound and the actual tail? | [Nonidentical products](TILTMASS_PROOF.md), [second constant](TILTFORK_PROOF.md), [without replacement](TILTSUM_PROOF.md) | [249](https://github.com/Bosonoo/hybrid-circuit-ai/commit/dc6f4e31276a9b7417cf08ee71bcedbcf9dee547) |
 | E. How many words attain at least their source's geometric mean probability? | [Binary case](TILTSIZE_PROOF.md), [event mass](TILTSCALE_PROOF.md), [entropy result](TILTRANK_PROOF.md) | [254](https://github.com/Bosonoo/hybrid-circuit-ai/commit/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8) |
+| F. When can a second batch of transmissions shorten an addressed exchange? | [Weighted means](PAIRWIRE_PROOF.md), [length](PAIRWIRE_LENGTH.md), [adaptive messages](PAIRWIRE_FEEDBACK.md), [fixed budgets](PAIRWIRE_TAIL.md) | [269](https://github.com/Bosonoo/hybrid-circuit-ai/commit/5f9a351f397b8694f5a8541ad49893a4595fe794) |
+| G. How well can a local ranking follow random exchanges? | [Two permissible pivots](SECONDWIRE.md), [growing horizon](KEELWIRE.md), [correction](WAKEWIRE.md), [measured failures](WEIGHWIRE_RESULTS.md) | [304](https://github.com/Bosonoo/hybrid-circuit-ai/commit/e7041329dcfe31821fed4504decfef5d9c4ad007) |
+| H. What determines the power of the margin as the population grows? | [Smooth models](SMOOTHWIRE.md), [rectifiers](REEDWIRE.md), [prior to training](INKWIRE.md), [reversals](TURNWIRE.md) | [304](https://github.com/Bosonoo/hybrid-circuit-ai/commit/e7041329dcfe31821fed4504decfef5d9c4ad007) |
+| I. How much additive noise permits anonymous tracking without passing previous decisions back? | [Packing](MARKWIRE.md), [private idle values](GRIDWIRE.md), [margins](VERGEWIRE.md), [limits on rectifiers](PLANEWIRE.md), [many symbols](TWOWIRE.md) | [308](https://github.com/Bosonoo/hybrid-circuit-ai/commit/969e371b48c8d6c5e58c43bbae23cf88a92a18a5) |
 
 A and C analyze the same idealized decision rule. C takes the extremal boundary from A as a starting point and asks for its cost with a restricted write dictionary. The question about finite-size errors in C led to D. E asks for a factor that adapts to event probability even when the number of sites is arbitrarily large. The independence assumptions in D and E do **not** describe natural texts from the recurrent writer. B has a separate training design. None of these results establishes general reasoning by the companion.
+
+### Four related exchange problems
+
+F–I share the idea of passing one token between two marked sites. They use different communication and decision rules. The distinctions matter more than the observation that they all use a mean.
+
+* **F.** A bounded weight ratio, a hidden denominator and bounded noise. The sender can use a discrete observation to choose a later input. The [alphabet](PAIRWIRE_ALPHABET.md), [terminal ranking](PAIRWIRE_TERMINAL.md) and [additional batch](PAIRWIRE_CASCADE.md) have their own assumptions. The length change with feedback occurs in a shrinking interval between two thresholds.
+* **G.** Sites know their private participation and see execution flags. They compete by score. The best terminal ranking and best ranking through every date need not coincide. Use [SECONDWIRE](SECONDWIRE.md) and [SHOALWIRE](SHOALWIRE.md) to correct the earlier restriction to the first pivot. [ODDSWIRE](ODDSWIRE.md) and [PIVOTGAIN](PIVOTGAIN.md) give the windows and effect of permitting a second pivot. In the learned comparison, the direction reversal found by changing probability weights in an earlier sample failed to repeat at the registered sizes on 36 new pairs. Keep the favorable fixed-size comparison separate. [GAPWIRE](GAPWIRE.md) checks numerical decisions. [TIDEWAY](TIDEWAY.md) and [its supplement](TIDEWAY_SUPPLEMENT.md) retain unfinished partition walks as well as the combined coverage.
+* **H.** The continuous map uses exact real observations and the worst score gap can shrink with population. Ranking and private signs have different sharp exponents. [RAYWIRE](RAYWIRE.md) treats loss of an initial scale. [PINWIRE](PINWIRE.md) and [INKWIRE](INKWIRE.md) separate a nonzero response from a correct decision. G and H reuse the same cells. They do not supply independent learned replications of one another.
+* **I.** Earlier common averages have adversarial additive errors. Their values may influence continuous sends, without amplifying a comparison into an internal bit. [Unequal blocks](RIDGEWIRE.md), [four and six levels](CRESTWIRE.md) and [the scalar obstruction](PLANEWIRE.md) approach the limiting error from different directions. Some nondivisible endpoints at two, four and six **gaps** remain unresolved in this snapshot. [TWOWIRE](TWOWIRE.md) includes a correction for both protected labels at one end and a separately verifiable finite certificate.
+
+The common task, code reuse, differing assumptions and earlier public disclosures should accompany any publication decision. In particular the trained cells say nothing about whether the mathematical protocols will emerge during training. A paper identifier below labels a question and its evidence. It does not recommend nine independent submissions.
+
+### Retrieve an exact public evidence subset
+
+[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
+
+In a full clone with the eight revisions above, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for the eight sets. Use original Git bytes, including LF endings.
+
+```text
+python -I -B paper_materials.py all
+python -I -B paper_materials.py I --export NEW
+```
+
+Each chosen set gets a study folder and a source_manifest.json. A missing historical blob, a digest discrepancy or an existing destination is an error. An interrupted export is incomplete. No model is fetched or executed by this step. From NEW/I/study, check the exact small-alphabet proof and the three-date construction, for example with
+
+```text
+python -I -B twowire_confirm.py
+python -I -B planewire_check.py
+python -I -B planewire_check.py --reverse
+```
+
+The first command reconstructs constraints for 202 roots, 12,224 nodes and 8,639 contradictory leaves. It does not import the branch-search code. The other two commands independently run the same ordered histories under different orders of enumeration. For a full reproduction, follow each set's linked protocols. The [noise exhibit reducer](markwire_exhibits.py) rebuilds the 22 data tables and five numerical series. The [ranking reducer](wakewire_exhibits.py) and [smooth reducer](smoothwire_exhibits.py) distinguish averages, worst cases and a finite tolerance for a neural winner. The study documentation also describes stopping rules and checks that reproduce earlier errors. Public files can support an aggregate recount even where a private starting state is unavailable.
+
+### The companion results remain separate
+
+The 52M studies that overlapped these analyses did not supply new gates passed by an integrated companion. The start-one [BARTER](BARTER.md) free tests, [GIFTWRAP](GIFTWRAP.md) wording contrasts, [AMMETER](AMMETER.md) first-piece scores and [TELLER](TELLER.md) relay substitutions localize different failures. The [tutor comparison](TUTORBENCH.md) retained the original 8/32 and 10/32 totals under its restricted learning budget. [Selective memory timing](retime_probe.md) failed both phases on both available starts. Their public tables permit independent recounts. These experiments should not be confused with the smaller, synthetic and reproducible networks in B, G and H.
 
 ### Reproduction and scope
 
 From this directory use LF line endings, a compatible interpreter, single-threaded numerical libraries and assertions enabled. Each study page records controls, exact inputs and commands. To check the sharp bounds first run `python -I -B tiltsum.py` and `python -I -B tiltrank.py`, then repeat in separate processes with `--reverse`. For the earlier parts see [TILTCUT](TILTCUT.md), [deletion and matroid bases](TILTSHADOW.md), [projection defect](TILTSPLIT.md), [the uniform two-word case](TILTPAIR.md) and [the transition on pairs](TILTEDGE.md). The proof of the worst-case result for uniform subsets uses conditional deletion in two directions. A triangle's advantage concerns the additional restriction that at least two outcomes qualify. The first finite checks do not prove a general inequality. Keep the dependent-law examples in [TILTRANK](TILTRANK.md) and the failed simplified inequality in [TILTSCALE](TILTSCALE.md).
 
-Public replays with isolated copies of the inputs confirmed all 19 numerical tables for A, eight for C, 19 for D and nine for E. A also reproduced six freshly trained readers. The 15 historical fits used in B were refitted on CPU and checked at 255 saved points. Their public test invokes the same deterministic program, so exact recovery is a reproducibility check. It does not provide 15 additional independent seeds. The separate 36-fit design, its ten-update checkpoint checks and two assessment orders are recorded in [FACTORTABLE](FACTORTABLE_RESULTS.md). Its further end-to-end reproduction is tracked separately.
+Public replays with isolated copies of the inputs confirmed all 19 numerical tables for A, eight for C, 19 for D and nine for E. A also reproduced six freshly trained readers. The 15 historical fits used in B were refitted on CPU and checked at 255 saved points. Their public test invokes the same deterministic program, so exact recovery is a reproducibility check. It does not provide 15 additional independent seeds. The separate 36-fit design, its ten-update checkpoint checks and two assessment orders are recorded in [FACTORTABLE](FACTORTABLE_RESULTS.md). The 36 fits were retrained in a separate directory using the Archive 240 study code, then their audits were repeated with Archive 244. The extra optimization controls have separate reconstructions. Exact reproduction on the reference stack does not guarantee identical floating-point results elsewhere.
 
 ## What does the timing of a memory read buy?
 

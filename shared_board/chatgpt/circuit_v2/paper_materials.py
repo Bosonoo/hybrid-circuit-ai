@@ -1,0 +1,133 @@
+"""Verify or export the public source subsets used in the paper studies.
+
+Requires a complete local clone, Python 3.13 and Git. The table identifies
+historical blobs, so the working tree never supplies a measurement. All
+paths in each subset are relative to study/, including the root license.
+Run from this directory. Output, if requested, must be a new directory.
+"""
+import argparse
+import csv
+from hashlib import sha1, sha256
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+
+
+ROOT = Path(__file__).resolve().parent
+PREFIX = "shared_board/chatgpt/circuit_v2/"
+LIST = ROOT / "metrics" / "paper_materials_001.csv"
+# Revision, number of paths, SHA-256 of canonical manifest including revision.
+PINS = {
+    "A": ("b890419cf339771677f0e8a76f9efda459922555", 278,
+           "141fc641a5e49c2fd04ea55d5808251b233d4966a4022e49732881620506ec96"),
+    "B": ("81813b65bca16b6866edeaa35fd45d8be09e0617", 353,
+           "3e968477cf44f20480f44d38657dd9631d439d1add393900c576fed775fdef58"),
+    "C": ("c5e2cf43307a12c39803d9ff3d91f4c8137af0af", 33,
+           "dc642e76800123d0229e55f0e34d25f0fc571c899580aef732cd1b6772736656"),
+    "D": ("dc6f4e31276a9b7417cf08ee71bcedbcf9dee547", 60,
+           "7f3d34cc90a0cfbf2ee479d9ca43c49fe89bc0e9fc42f8ceb2ac8d84e14cf6f8"),
+    "E": ("dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8", 34,
+           "e3da06652d4655a8e4073e1a25b3924f80e3a0851aa7aff963a086408e83b9c8"),
+    "F": ("5f9a351f397b8694f5a8541ad49893a4595fe794", 68,
+           "0c9042e1ba043a04e4cd1621de86a96ef42c6fbd115c5f8287fda0c615d2411d"),
+    "GH": ("e7041329dcfe31821fed4504decfef5d9c4ad007", 325,
+           "1b6dffa13fbf12327b42a4d0f38e34016280e600dd5e1d026febaafbe6a239ae"),
+    "I": ("969e371b48c8d6c5e58c43bbae23cf88a92a18a5", 70,
+           "978404bafa2885228e76d3dce7659c26f655d11b5adf7afbeaaca096d2ac3de0"),
+}
+
+
+def require(ok, label):
+    if not ok:
+        raise ValueError(label)
+
+
+def encode(tag, sources):
+    obj = dict(project=PREFIX, repo="Bosonoo/hybrid-circuit-ai",
+               revision=PINS[tag][0], source=sources)
+    return (json.dumps(obj, sort_keys=True, indent=2) + "\n").encode("ascii")
+
+
+def listing():
+    grouped = {k:{} for k in PINS}
+    with LIST.open(encoding="ascii", newline="") as f:
+        rows = csv.reader(f)
+        require(next(rows) == ["set","path","bytes","git_blob","sha256"], "headings")
+        for tag, name, size, blob, digest in rows:
+            require(tag in PINS, "unknown set")
+            require(re.fullmatch(r"(?:metrics/)?[a-zA-Z0-9_]+\.(?:csv|py|md)|LICENSE", name),
+                    "unexpected path " + name)
+            require(name not in grouped[tag], "repeated path")
+            require(0 <= int(size) < 1_000_000, name)
+            require(re.fullmatch("[0-9a-f]{40}", blob) and re.fullmatch("[0-9a-f]{64}", digest), name)
+            grouped[tag][name] = dict(bytes=int(size), git_blob=blob, sha256=digest)
+    for k, src in grouped.items():
+        _, count, manifest = PINS[k]
+        require(len(src) == count and len({p.casefold() for p in src}) == count, "file count " + k)
+        require(sha256(encode(k, src)).hexdigest() == manifest, "manifest " + k)
+    return grouped
+
+
+def read_blobs(tag, src, destination):
+    rev = PINS[tag][0]
+    # Missing objects are errors. Disable lazy fetching in partial clones.
+    env = {**os.environ, "GIT_NO_LAZY_FETCH":"1", "GIT_NO_REPLACE_OBJECTS":"1"}
+    with subprocess.Popen(["git","cat-file","--batch"], cwd=ROOT, env=env,
+                          stdin=subprocess.PIPE, stdout=subprocess.PIPE) as git:
+        try:
+            for name, row in sorted(src.items()):
+                path = name if name == "LICENSE" else PREFIX + name
+                git.stdin.write((rev + ":" + path + "\n").encode("ascii"))
+                git.stdin.flush()
+                meta = git.stdout.readline().split()
+                n = row["bytes"]
+                require(meta == [row["git_blob"].encode(), b"blob", str(n).encode()],
+                        "missing or mismatched Git object at " + rev + " " + path)
+                data = git.stdout.read(n)
+                require(len(data) == n and git.stdout.read(1) == b"\n", "short blob")
+                header = b"blob " + str(n).encode() + b"\0"
+                require(sha1(header + data).hexdigest() == row["git_blob"], name)
+                require(sha256(data).hexdigest() == row["sha256"], name)
+                if destination:
+                    p = destination / name
+                    p.parent.mkdir(exist_ok=True)
+                    with p.open("xb") as out:
+                        out.write(data)
+                    require(sha256(p.read_bytes()).hexdigest() == row["sha256"], name)
+        except BaseException:
+            git.kill()
+            raise
+        git.stdin.close()
+        require(git.wait() == 0, "Git process failed")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("set", choices=[*PINS,"all"], default="all", nargs="?")
+    ap.add_argument("--export", type=Path, metavar="NEW")
+    args = ap.parse_args()
+    rows = listing()
+    root = args.export
+    if root:
+        require(root.parent.is_dir(), "missing output parent")
+        require(not root.resolve().is_relative_to(ROOT.parents[2]),
+                "choose a new destination outside the repository")
+        root.mkdir(exist_ok=False)
+    for tag in PINS if args.set == "all" else (args.set,):
+        src = rows[tag]
+        study = None
+        if root:
+            study = root / tag / "study"
+            study.mkdir(parents=True, exist_ok=False)
+        read_blobs(tag, src, study)
+        if study:
+            with (study.parent / "source_manifest.json").open("xb") as out:
+                out.write(encode(tag, src))
+        print(tag, PINS[tag][0], len(src), sum(r["bytes"] for r in src.values()), PINS[tag][2])
+    print("All selected sets verified")
+
+
+if __name__ == "__main__":
+    main()

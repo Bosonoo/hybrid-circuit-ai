@@ -40,3 +40,14 @@ See [the proof](TILTMASS_PROOF.md), [independent score and optimum brackets](til
     python -I -B tiltmass.py --reverse
 
 The score calculation brackets the derivative in exp(b). The comparison polynomial brackets its minimum in exp(−b). In the penalty term take the upper endpoint of z for certification. Ties are handled exactly by checking the rescaled spectrum. The projection and fiber controls inspect every labeled assignment on its original coordinates. At k=1 use the elementary probability bound.
+
+## Finite results
+
+The [predictions](https://github.com/Bosonoo/hybrid-circuit-ai/commit/9842640db983763b8c5037ae17e9523a496a7d31) and [proof and implementation](https://github.com/Bosonoo/hybrid-circuit-ai/commit/7cdf871df83a25691f1c07d253c566de44ad85a1) preceded this follow-up. The forward and reverse [weighted checks](metrics/tiltcut_mass_001.csv) gave the same sorted bytes, in 24.130 and 24.896 computation seconds respectively on local CPython 3.13.14, excluding startup and final file checks.
+
+* 16,578 labeled score assignments across eight reference choices, 75,240 nontrivial one-sided cuts. Counting weighted score polynomials once per product gives 2,736 polynomials including constants, 12,101 distinct cuts. No interval violated the comparison or remained unresolved. All 21,196 projection equalities at the fixed test tilt are counted separately from optimal tail ratios.
+* 84 one-sided ratios met the product optimum, counting assignment multiplicity. Two were on the one-site control. All 82 remaining ties isolated a least-probability word and gave all one-site deviations the same score on the excluded level. There were 70,716 cuts with at least two qualifying words. None attained the full factor.
+* On H, the unequal four-site product, the maximum ratio lies in [22.005742,22.005743]. The upper bound restricted to at least two tuples lies in [21.608867,21.608868]. The maximum observed in this subset on the grid lies in [17.549007,17.549008]. The restricted upper bound is not certified sharp. With dependent fair bits of joint masses 1,15,15,1 in units of 1/32 the limiting ratio 32 exceeds the product factor 4, as intended in the negative control.
+* No learner or paid machine. The proof concerns independent reference choices. Fluency, reasoning ability and generalization do not follow from these bounds.
+
+[Exhibits](tiltcut_exhibits.py) reconstruct nine tables across the three studies. Run with CPython, assertions enabled and the eight public CSVs under metrics. Pass --check followed by the article figures.json to compare all nine.

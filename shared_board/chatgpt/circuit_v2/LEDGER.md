@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTMASS weighted comparisons replayed
+
+[Two evaluations](TILTMASS.md) of 75,240 labeled cuts on eight independent product laws agreed. Only least-mass single words reached the sharp one-sided factor. None of the 70,716 multiword events attained it. [Public table reconstruction](tiltcut_exhibits.py) checks these and the preceding finite results.
+
 ## 2026-12-30 UTC • TILTMASS proof and controls
 
 [Unequal product bound and strict loss](TILTMASS_PROOF.md). The slack argument uses dual total correlation and the probability of leaving the event after resampling just one site. Six controls passed before the [weighted grid](tiltmass.py), including dependent bits with exactly matched marginals.

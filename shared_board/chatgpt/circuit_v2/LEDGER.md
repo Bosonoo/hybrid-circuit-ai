@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PINWIRE and INKWIRE | First six matched lane comparisons
+
+[Finite trials](PINWIRE.md) and [initial controls](INKWIRE.md). Both the background difference and the first possible high-order coefficient excluded zero at every order from one to four in all six fits before and after learning. All 24 coefficient magnitudes increased. The smallest-width unbroken lane histories went from 0 to 66 and 0 to 46 of 90 on the electrical and tied models. At width 1,536 only two and zero histories remain unbroken. All trained and cold rows reproduced in opposite orders. The test of 24 new fits is separate. No added training for these measurements, no rental and no broader behavioural claim.
+
 ## 2026-12-30 UTC • TIDEWAY | Sharp conditional bound and full size sweep protocol
 
 [Proof and planned certificates](TIDEWAY.md). Even final selection has a sharp asymptotic ceiling conditional on at least one move under continuous bounded-horizon averaging with a fixed positive score tolerance. With T independent pairs, each real with probability q, the ceiling is the chance of at least one real cue divided by Tq. Perfect limiting unconditioned accuracy can hide that failure. Test all 36 types and all integer widths, after six development fits and before the additional fits. PINWIRE and INKWIRE graders also ready. Eleven supplementary checks pass, including exact-zero and tie controls. An initial decimal test expecting successive rounded divisions to equal a single division in the last digit was corrected with an exact integer test and an explicit final digit bound. No trained decision gate changed. No rental.

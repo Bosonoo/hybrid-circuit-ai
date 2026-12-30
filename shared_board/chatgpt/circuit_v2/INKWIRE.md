@@ -60,3 +60,18 @@ Use at most four hours per coefficient traversal and one hour per finite travers
 python -I -B inkwire_exact.py
 python -I -B inkwire_exact.py --reverse
 ```
+
+## Development outcomes • 30 December UTC
+
+Each of the six initializations resolved nonzero B and C on every order. At initialization 2/3 slots and 1/3 tied had all four C positive. After fitting, 2/3 and 3/3 did. Of 24 matched coefficients six changed sign and every absolute value increased. On the narrow settings the number of unbroken full orders improved for every learner, from 0 to 9 of 12 in aggregate on slots and 0 to 7 on tied. Individual unbroken histories rose from 0 to 66 and 0 to 46 of 90. This gain coexists with nearly total failure at width 1,536. See the [paired records](metrics/pairwire_pin_dev_paired_001.csv) and [PINWIRE](PINWIRE.md). Each coefficient repeats in three width rows. Count it once.
+
+The [precision comparison](metrics/pairwire_pin_dev_precision_001.csv) includes 72 averages over the untrained lane sets. In 31 cases the discrepancy between binary64 and the decimal calculation was as large as the decimal signal or larger. Eleven had opposite strict signs. This is a warning about estimating an alternating sum by direct subtraction near cancellation. It does not alter the enclosures on the local series coefficients. The pre-fit coefficients took 130.804 and 136.764 s in opposing traversals and the finite scores took 175.434 and 176.526 s. All rows reproduced. No original or later stopping criterion changed.
+
+```
+python -I -B inkwire.py WORK dev coefficients
+python -I -B inkwire.py WORK dev coefficients --reverse
+python -I -B inkwire.py WORK dev finite
+python -I -B inkwire.py WORK dev finite --reverse
+```
+
+Run the matched regrade in PINWIRE after both initial and fitted computations. WORK is the scratch parent containing the original replay material. The public regrade needs only the released CSVs.

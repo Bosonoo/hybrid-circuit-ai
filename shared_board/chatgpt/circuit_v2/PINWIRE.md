@@ -37,3 +37,16 @@ python -I -B pinwire_certify.py WORK dev --reverse
 ```
 
 WORK is the same trusted scratch parent used by the original PAIRWIRE refits. Use the recorded CPU environment. The development series are in metrics/pairwire_pin_dev_terms_001.csv and metrics/pairwire_pin_dev_contrast_001.csv. k means ordinary power coefficient, except that k=−1 in the contrast file records B_r. Decimal numbers are rounded for display after checking. low and high are integer numerators over the common dyadic denominator.
+
+## Development outcomes • 30 December UTC
+
+Read the [six matched starts](metrics/pairwire_pin_dev_students_001.csv) and [width scores](metrics/pairwire_pin_dev_width_001.csv) separately from prospective replication. At the first width at least six in each order (6, 6, 8, 10), slots and tied respectively made 76 and 72 correct destination comparisons out of 90, 74 and 50 correct final selections and 66 and 46 unbroken selections. At twelve, these three counts were 53 and 51, 53 and 20, and 23 and 10. At 1,536 they were 45 and 45, 45 and 30, and 2 and 0. The 90 are 30 lane histories on each of three fits with recurring training and evaluation data. The denominator is not a number of independent random worlds. The stricter scores count the background as a competitor and earlier trades as decisions.
+
+Of 222 fitted averages over the lanes, seven have a binary64 discrepancy at least 1% of the reference magnitude and three at least the size of the signal. None have opposite strict signs. The twelvefold logit comparisons with tolerance one in a million agree with the independent decimal calculation on all 1,632 fitted histories. The fitted finite traversals took 536.881 and 540.184 s. Both reproduce the published rows. See [INKWIRE](INKWIRE.md) for the initialization control.
+
+```
+python -I -B pinwire_finite.py WORK dev
+python -I -B pinwire_finite.py WORK dev --reverse
+python -I -B pinwire_grade.py dev
+python -I -B test_pinwire.py
+```

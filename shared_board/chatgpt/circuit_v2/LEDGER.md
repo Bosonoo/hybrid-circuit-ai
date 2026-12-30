@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SMOOTHWIRE | Exact construction checks and exploratory search
+
+[Construction, proof and commands](SMOOTHWIRE.md). Two enumeration orders, 198,091 six-exchange histograms, 7,950,169,528,574 labelled cases represented at fourteen sites. Positive integer certificates of terminal rank up to five exchanges, failed lower-degree searches kept. Both realizations verified with direct rational arithmetic on 2,619 histories and padding choices. All eight tests pass. This is the noiseless margin calculation. No learned outcomes, owner inputs or spend.
+
 ## 2026-12-30 UTC • SMOOTHWIRE and PINWIRE • A population exponent for repeated exchanges
 
 [SMOOTHWIRE](SMOOTHWIRE.md) derives matching smooth score exponents for a terminal comparison and for every site's local sign. The argument uses two-lane histories for the obstruction and a bounded two-exchange recursion for attainment. A direct rectified construction gives a different dependence. [PINWIRE](PINWIRE.md) fixes the coefficient and action checks on the 24 independent starts and six development fits before the new measurements. No additional training, change to MIDWIRE or rental.

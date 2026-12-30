@@ -1,0 +1,11 @@
+k,deck,types,tests,realizations,per_linear,per_polynomial
+1,all,2,6,12,2,2
+2,all,9,27,54,4,3
+3,all,66,198,396,7,4
+4,all,712,2136,4272,11,5
+5,lanes,4,12,24,16,6
+6,lanes,8,24,48,22,7
+7,lanes,8,24,48,29,8
+8,lanes,16,48,96,37,9
+9,lanes,16,48,96,46,10
+10,lanes,32,96,192,56,11

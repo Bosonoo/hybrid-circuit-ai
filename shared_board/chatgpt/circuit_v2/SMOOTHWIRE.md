@@ -91,3 +91,32 @@ For motivation and contrasting models see [Hahn, 2020](https://aclanthology.org/
 ## Development record
 
 The first attempt at an argument followed a single path backwards one exchange at a time. To check whether this was wasteful, we ran an exploratory integer perceptron feasibility search over complete histories modulo site labels at horizons through five. It found polynomial score systems using lower degrees than the one-step expansion. Failure to find coefficients is inconclusive. The alternating histories and the constructive two-event recurrence provide the proofs independently. Numerical checks subsequent to these observations will be recorded separately.
+
+## Exact finite checks
+
+The proof is uniform in the finite environment size. The following checks are finite.
+
+| Trades | Histograms | Active words with multiplicity | n in count | Labelled histories | Smallest sign coefficient | Smallest rank gap coefficient |
+|---|---:|---:|---:|---:|---:|---:|
+|1|2|5|4|24|1|1/2|
+|2|9|31|6|1,350|1/8|2/8|
+|3|66|283|8|175,616|1/8|1/128|
+|4|712|3,601|10|41,006,250|1/512|2/512|
+|5|10,457|60,456|12|15,027,990,912|1/512|1/524,288|
+|6|198,091|1,282,323|14|7,950,169,528,574|1/2,097,152|2/2,097,152|
+
+These are coefficients after dividing out x^ceil(T/2) and x^floor(T/2), respectively. They concern the specified construction. Histograms omit the all-zero word, including only active sites. Scores are checked with one spare inactive site and without it. The reported minima include that spare site. The largest number of distinct active sites is 1+2T. Labelled counts recover n times binomial(n,2)^T by the orbit multiplicities for each size from 2 to 2T+3. No loop over trillions of label assignments is required. A second holder computation agrees for T through five. A direct fraction implementation with sends in [0,1] agrees in 2,619 tests including every histogram through T=4 and selected lane families through T=10, with zero, one and seven additional empty sites. The piecewise linear construction passes those same tests. Short, even and long lane checks through r=12 cover 24,570 histories. The verifier also counts completions of every proper monomial support.
+
+The exploratory search is reproduced separately. Each candidate uses one polynomial per active word, in the binomial basis of histogram counts. Perceptron updates occur on each nonpositive row in canonical order with an 80-pass cap. All histories have a margin of at least one in the resulting integer score units at degrees 0,1,1,2,2 for T=1,...,5. The two attempts at degrees 0 and 1 for T=2 and 4 left 5 and 9 unsatisfied comparisons. Negative search outcomes by themselves prove nothing. A constant sufficiently low score works for the background on this finite domain. This search can inspect the entire input and serves only to find polynomials. The online construction needs no such lookup.
+
+Eight additional tests cover independent direct enumeration on four sites, label permutations, identical pairs through twelve exchanges, rational scaling, alternating signs, monomial cancellation, the binomial basis and recomputation of certificates. Both directions of the table checks passed. The two exact construction enumerations took 33.78 and 33.69 seconds on the local CPU. No fitting, private inputs or rental.
+
+```
+python -I -B test_smoothwire.py
+python -I -B smoothwire.py
+python -I -B smoothwire.py --reverse
+python -I -B smoothwire_search.py
+python -I -B smoothwire_search.py --reverse
+```
+
+Run from this directory with assertions enabled. Standard library only. Files in metrics start with pairwire_smooth_. Reading an archive never needs --write. The search reverses job order only, leaving the order of perceptron updates fixed. No measurements on fitted circuits are included here. [PINWIRE](PINWIRE.md) is a separate registered study.

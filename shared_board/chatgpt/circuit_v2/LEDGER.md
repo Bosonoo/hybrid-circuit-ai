@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTEDGE: a change of extremal cut at twenty vertices
+
+[Plan and results](TILTEDGE.md) and [proof](TILTEDGE_PROOF.md). For uniform unordered pairs the best exponential Markov factor conditional on at least two qualifying pairs first favors a triangle over two edges at n = 20. A separate weighted boundary argument using two elements at a time improves the general slice degree estimate. Both traversals agree across 88,032 cuts, 121,332 family and weight checks and 14 comparisons of bounds. The higher-rank sharp constant remains open here. Also add the independent proof check in [PREFIXCOST](PREFIXCOST.md).
+
 ## 2026-12-30 UTC • TILTEDGE threshold graphs and slice probabilities
 
 [Secondary predictions](TILTEDGE.md). Check an exact change in the worst comparison at two versus three qualifying edges and a proposed improvement by conditioning on all but two elements. The earlier spectra are known. The edge calculation, threshold and candidate proof precede the new finite checks.

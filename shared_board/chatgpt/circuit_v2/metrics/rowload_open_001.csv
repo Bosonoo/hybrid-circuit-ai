@@ -1,0 +1,7 @@
+mode,seed,initial,gap,losses,position_rescue,position_excluded,position_unclear,two_rows,three_rows,actual_two,actual_med,lower_med,near,passed,old_hit,faded_hit,gap_hit,plain_hit,ask_hit,delay_hit,delay_faded_hit,delay_without_gap_hit,ask_with_plain_hit
+both,1,288,84,204,2,202,0,62,34,96,31.5,2.0,0,1,288,286,48,288,62,48,237,288,141
+local,1,288,176,112,1,111,0,47,0,96,31.0,1.0,0,1,287,271,168,287,108,168,255,287,277
+both,2,251,2,249,0,249,0,48,15,96,32.0,1.5,1,1,222,218,0,222,45,0,166,222,106
+local,2,288,127,161,0,161,0,47,20,96,32.0,1.0,48,1,285,199,92,285,52,92,188,285,177
+both,3,288,46,242,1,241,0,79,43,96,32.0,2.0,0,1,287,279,0,287,63,0,187,287,138
+local,3,288,117,171,2,169,0,71,0,96,31.0,2.0,0,1,288,214,94,288,76,94,193,288,225

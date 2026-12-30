@@ -1,0 +1,55 @@
+# Research materials for independent review
+
+These are two analyses of [Archive 190](https://github.com/Bosonoo/hybrid-circuit-ai/tree/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2) and related experiments. The [initial secondary plans](https://github.com/Bosonoo/hybrid-circuit-ai/commit/ab54e71fc8c48dbe470302404a95c61ec6f6463a) were public before computing the new contrasts. The design correction, follow-ups and tests retain the original gates. Neither a submission nor peer review is implied. SHA-256 digests identify evidence. Public reconstruction of a table and training a fresh model are different operations.
+
+## How much did the memory have to change?
+
+[READCONE](READCONE.md) regrades [FOOTHOLD](FOOTHOLD.md) from its per-probe margin intervals, answer flags and cross-reads. The three large fits share 96 histories and 288 answer probes. 181, 274 and 285 went from strictly accessible after the account to strictly excluded after one distractor. Of the 245, 156 and 201 wrong answers after rephrasing, 229, 135 and 190 remained accessible. Delayed misses were accessible in 66/264, 13/285 and 2/288 cases. The small circuit's third start missed the rephrasing majority prediction. A query can recover only what this particular spelling reader permits. The original bank tensors and pretrained bodies remain private. Recounting public scores cannot recover those witnesses.
+
+[ROWLOAD](ROWLOAD.md) asks what even a different query could recover, and how many rows must have taken a substantial write. For the three large fits, [the bound](metrics/rowload_bounds_001.csv) forces at least two row replacements above 25% in 53, 92 and 96 histories out of 96. This is a conditional lower bound. The [six new reader fits](metrics/rowload_open_001.csv) need no private inputs. The [measured row counts](metrics/rowload_calibration_001.csv) show how conservative this bound can be. It certified two or more in 354 of 576 repeated histories, though all 576 met that condition directly. Allowing a separate read per required letter and stop restored only 6 of 1,139 strict losses. On simultaneous fits all mechanistic thresholds held, contrary to the prediction that one or more would fall short. No fit passed a single delayed six-answer group jointly with the action criterion. These are isolated synthetic readers. They receive alphabetic word boundaries and symbol indicators and lack the learned visual and language parents.
+
+## Can a memory exchange recover an arbitrary lookup?
+
+[CROSSGRID](CROSSGRID.md) regrades [CROSSSEAT](CROSSSEAT.md) and supplies the exact donor complement for the two-layer split. The older ABBA test held the first layer fixed. All 27 new frozen checks verified the original state and the old symbolic choices. On randomly permuted training labels with weight decay, exchanging states recovered 94.36%, 85.42% and 84.20% of the practised labels even though the held rule scored only 3.92%, 4.56% and 6.25%. Mean agreement on the ordinarily wrong held cells was 56.38%, 52.35% and 52.39%. All three missed the 60% criterion. The overall negative-control prediction therefore failed. Correct results on both held corners of an unordered rectangle were 7,931, 7,961 and 7,727 of 7,969 for the three regularised true-rule fits. Rectangles reuse the same 529 cells. These counts do not represent independent training draws. See [checks](metrics/crossgrid_checks_001.csv), [controls](metrics/crossgrid_chance_001.csv) and the [new four-arm design](FACTORTABLE.md).
+
+## Public recount
+
+Use an unmodified checkout with LF line endings, in this directory, with assertions enabled. Original public-only checks for the swap study require Python. The new checks also use NumPy. Tested on CPython 3.13.14, NumPy 2.5.5. The original FOOTHOLD test uses an import from the working directory.
+
+```text
+python -I -B readcone.py
+python -I -B rowload.py
+python -I -B rowload_grade.py
+python -I -B test_grover_public.py
+python -I -B test_crossseat_public.py
+python -I -B crossgrid.py
+python -B -m unittest test_foothold test_readcone test_rowload test_crossgrid
+```
+
+[Inputs and checks](readcone.py) verify the public source files, receipts, stage joins and all archived summary intervals. The [row count](rowload.py) uses rational arithmetic, the [independent verifier](rowload_proof.py) directed integer rounding. Blank cells are never treated as victories. In READCONE `p`, `u`, `n` mean positive, unresolved, negative. A pair such as `pn` means a transition from positive to negative. Fractions with suffix `ppm` are scaled by one million. A missing denominator is -1. In ROWLOAD the public trial endpoints are integer units of 1e-8 logits, after gain 12. In CROSSGRID `U` is always a held cell. `Vtrain` is its practised opposite, `Vheld` its held opposite. The exploratory and confirmatory training draws are separate.
+
+## End-to-end public reader training
+
+Use a trusted, empty scratch directory outside any Git checkout with at least 17 GiB free. Replace WORK by that same absolute path in each command. This separate process uses PyTorch on the CPU. The tested study used PyTorch 2.14.1+cu130 with CUDA disabled and tokenizers 0.23.3, the latter imported by a legacy dependency. No tokenizer model or corpus is loaded. Source, software and numerical differences across machines can change hashes. Compare the new per-start scores separately in that event. Training checksums include the source bytes. Use LF endings. The original environment without tokenizers stopped at import before any update.
+
+```text
+python -I -B readcone.py --deck
+python -I -B rowload_fit.py WORK
+python -I -B rowload_exam.py WORK
+python -I -B rowload_exam.py WORK --reverse
+python -I -B rowload_grade.py --from-run WORK
+```
+
+A fresh run uses 2,048 updates per fit with a 10-update restart from step 100. The trainer stores weights and optimizer state locally. The comparison excludes wall times. The reverse examination recomputes each per-probe certificate in reverse order. Public rows contain symbolic or numeric outcomes and hashes only.
+
+## Recreating the missing opposite state
+
+The original public [GROVER protocol](GROVER.md) generates every input and specifies the 15 old fits. Practice state and timing are private. To recreate the complement, the nine electrical arms suffice. Run from this directory with a separate trusted scratch directory WORK, Python 3.13.14 and PyTorch 2.14.1+cpu. Substitute 1, 2 and 3 for I and rc, raw and shuffled for ARM, crossing both. Use forward slashes for I/ARM. Training is substantial. For a public score-only reconstruction just run the recount above.
+
+```text
+python -I -B grover_run.py WORK fit I/ARM
+python -I -B grover_run.py WORK check I/ARM
+python -I -B crossgrid_replay.py WORK --refit
+```
+
+The reference replay checked the original serialized files as well as the model, optimizer, complete sampled trajectory and configuration digests. The `--refit` switch ignores serialization bytes that include timing, still requiring exact semantic hashes. It cannot establish bit-for-bit equivalence on unrelated platforms. A new fit differing from the original is a replication attempt and should be retained separately.

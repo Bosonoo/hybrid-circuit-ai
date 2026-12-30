@@ -2,6 +2,10 @@
 
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
+## Archive 191 • 30 December UTC
+
+[Reproducibility materials for independent review](PAPER_STUDIES.md) add two analyses, six fresh reader fits, reverse examinations and a corrected complement alongside the historical test. The [prospective comparison](FACTORTABLE.md) has no results in this cutoff. The archive and coverage checks for earlier work retain their original dates. Private model files remain outside Git. No external submission.
+
 ## Find and verify a study
 
 Start with [V2.5](V2_5.md) for the current research questions or search [the experiment index](EXPERIMENTS.md) for a study name. Follow the ledger links to the registration, later results and corrections. Check the seed, comparison arm, denominator and replay status in the linked report. [The ledger table](metrics/research_entries.csv) also lists entries without full identifiers. For an exact citation, use the commit ID and the file path in [the inventory](PUBLIC_FILES.csv) or its numbered score lists.

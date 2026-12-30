@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • FIXWIRE | Terminal and whole-history optima diverge after three trades
+
+[Exact record comparison](FIXWIRE.md) following TIDEWAY. Four two-date prefixes suffice, one terminal and four prefix-conditioned searches, 25,200 orders per traversal. Cross-check by independent labelled enumeration and forward differences, plus 179,160 direct policy checks and nine tests. For three real exchanges at n=8, local priorities attain 19/28 terminal and 2073/3136 complete. The earlier preferred order changes at q=n(n−1)/(2(n−2)(n−3)) for the full task. The reduction from a fixed continuous mean policy with a positive comparison tolerance is eventual and model-specific. No 52M or fitted-network scores here. No new training or costs.
+
 ## 2026-12-30 UTC • TIDEWAY | Conditional success across all larger sizes
 
 [Completed replication](TIDEWAY.md) replays all 24 additional fits at every integer size from six. Two of twelve per family met the proposed contrast between overall and movement-conditioned limits, below nine. All 864 type-by-fit partitions reproduced and 16,416 earlier comparisons agreed. [Development exception](TIDEWAY_SUPPLEMENT.md) records the opposed cuts and a separate centered confirmation. The seventh unknown forward leaf and the fifteenth reverse leaf are preserved along with the others. No new fitting, paid work or deployment.

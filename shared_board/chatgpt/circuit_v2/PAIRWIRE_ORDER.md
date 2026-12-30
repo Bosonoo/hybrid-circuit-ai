@@ -71,3 +71,7 @@ This proves the count for all n ≥ 4. No claim is made here about the least num
     python -I -B pairwire_order.py --reverse
 
 Standard library, no model or downloads. Both orders agreed. Elapsed local computation was 22.3375 and 21.1158 seconds, respectively.
+
+## Follow-up on common feedback
+
+[Adaptive use of earlier means](PAIRWIRE_FEEDBACK.md) gives a different order of communication cost in a specified band near the channel limit. The matching bound concerns local restoration with fixed R greater than one and site identifiers. The result above still gives the exact noninteractive count there.

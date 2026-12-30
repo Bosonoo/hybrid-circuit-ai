@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAIRWIRE: how common feedback changes the near-limit cost
+
+[Proof and checks](PAIRWIRE_FEEDBACK.md). For fixed R greater than one, site-specific rules and exact local recovery in a shrinking band, the necessary and sufficient order becomes log n / log log n with shared feedback versus log n without it. At 256 sites and R=2 the noninteractive minimum is 11, versus an adaptive upper bound of seven in that band. The construction passed 199,601 one-letter branches and 432,507 transitions on smaller full histories. Ten boundary tests. Theory under a fixed channel, no new training or external expense.
+
 ## 2026-12-30 UTC • PAIRWIRE: extend the adaptive bound and test distinct schedules
 
 [Anonymous score ranking](PAIRWIRE_RANK.md) has the same sharp radius as local restoration under the original conditions. Checked 18,290,532 integer weight assignments. [Allowing site identities](PAIRWIRE_ORDER.md) strictly increases the radius for R greater than one. A reduction to completely separating systems gives an exact noninteractive length near the limit for local recovery. Checked 1,059,695 assignments and all shorter reduced covers at four and five sites. Nine [boundary tests](test_pairwire_rank.py) passed. Proofs and finite checks, no changed training conditions. Local CPU only.

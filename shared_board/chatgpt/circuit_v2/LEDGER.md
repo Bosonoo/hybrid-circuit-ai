@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTCUT derivation and audit design
+
+[Cut arguments](TILTCUT_PROOF.md) and [integer audit](tiltcut_check.py) now precede the finite comparison. Ten toy checks passed including the negative support and the indicator-function gap bound on every subset of 16 trees at one weighting. No change in the planned grids.
+
 ## 2026-12-30 UTC • TILTCUT entropy and tail comparison
 
 [Proof targets and finite checks](TILTCUT.md) for the next question in ROWSLICE. Can one remove the arithmetic restriction on composition and work with all permutations of a vector, even with many unequal coordinates? The plan also tests the possible cost of an exponential tail bound under a fixed-size constraint.

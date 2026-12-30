@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAIRWIRE one feedback round
+
+[Leading length across the open gap](PAIRWIRE_PRECISION.md). One opportunity to respond between two batches suffices for the leading term when the number of uses grows. The lower bound permits full interaction. The proof treats arbitrarily small excesses above the anonymous limit, with explicit precision restrictions on interpretation. 6,390,457 first-batch cases with their input placements, 57,344 static column configurations and 359,360 common-class checks. Twelve classes exceeded J but stayed within the stated positive allowance. Reversed traversals agreed. Arithmetic evidence only, no costs or deployed gains.
+
 ## 2026-12-30 UTC • PAIRWIRE intermediate radii
 
 [Exact noninteractive length](PAIRWIRE_LENGTH.md). Distinct identities cannot improve the one-broadcast threshold. At that threshold and R>1 exactly two broadcasts suffice with unlimited precision. For n≥100R, strictly between anonymous and addressed limits, a scalar iteration gives the alphabet size for an exact product-of-chains width calculation. It covers local recovery and terminal ranking after two unrestricted exchanges. Paired rational traversals check both thresholds, chain lengths, coefficients and the construction on 1,698,704 ordered address pairs. This is theory. No model or claim of a real hardware speedup.

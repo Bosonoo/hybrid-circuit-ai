@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 05:15:11 UTC • BLOCKSWAP • does exchanging just the built-in command relay suffice?
+
+[Supplement on frozen 32,000-step states](BLOCKSWAP.md). The first delay structurally carries the second identity. Compare the two-block exchange with each single-block change and measure how sharply the other blocks separate factors. Registered during training after examining CROSSGRID. Wait for all 36 new fits and the original test before opening the new diagnostics. No change to any base decision or training.
+
 ## 2026-12-30 05:13:28 UTC • POLYWRITE • when does it help to choose the query later?
 
 [Results, proof and replication](POLYWRITE.md). Both uniform-rate thresholds passed. On the actual heterogeneous rates the predicted advantage for choosing a query after seeing the incoming content failed with 0 gains in 1,691. Controlled queries and ordinary model behaviour remain distinct. [Registration](https://github.com/Bosonoo/hybrid-circuit-ai/commit/8405df79ce874e0920a6f7b8ed737bd480a30e2b). An additional direct-game bracket check after grading passed on all 3,382. Earlier sparse-write findings stand. [Screening inventory](PAPER_SCOPE.md) covers the initial seven public snapshots. No additional cost. The larger FACTORTABLE cohort has yet to reach the test stage.

@@ -15,3 +15,24 @@ Six public reader fits, unchanged. Use both histories of pairs 0, 6, 12, 18, 24,
 
 * Predict more strict losses at four rows in the ranked condition than random in at least five of the six fits. Report orientation, all budgets and ties. Report overestimation counts separately for actual counts 0, 1, 2 and at least 3. An empirical sensitivity comparison cannot prove a theorem. Selectivity of the ordering combines write size and examiner query weight, so any advantage does not isolate one cause.
 * One local evaluation thread, ≤45 elapsed minutes in aggregate, 150 MiB additional local files, 17 GiB free-space floor, zero incremental spend. Skip rather than loosen verification after an interruption and preserve failures.
+
+## Results
+
+The 25% lower count [increased](metrics/heavyrows_main_001.csv) for 66 of 576 reader histories (2 from one to two, 64 from two to three) and 94 of 864 historical histories (1 and 93). The prediction of at least 29 on the open fits held. 356 of 576 open histories now require at least two affected rows. Direct measurement finds all 576. The interval argument adds information without making the count tight. The 600 synthetic constructions and exact boundary examples passed the [proof checks](test_heavyrows.py).
+
+At four permitted rows, 35 versus 3 strict losses across the 288 query instances in each order. Each of the six fits has 16 histories of three. Splitting the aggregate by fit gives [15/0/15 versus 0/0/3](metrics/heavyrows_contrasts_001.csv) on simultaneous fits and 0/2/3 versus 0/0/0 on sequential fits. Four wins and two ties **miss the prediction** of at least five wins. The ranking contains both actual write size and future query information. The 1,536 masks include intentionally repeated initial and final conditions. The 25% cutoff produced [0 overstatements](metrics/heavyrows_accuracy_001.csv) on 235, 221, 244 and 836 histories with 0, 1, 2 or ≥3 rows over the cutoff. Exact counts in 235, 24, 0 and 0 respectively. Runs with three possible losses can never certify more than three rows. All fits matched in a [fresh reversed examination](metrics/heavyrows_replay_001.csv). Total measurement time inside per-fit loops 19.26 seconds, excluding imports, reporting and tests. No extra cost.
+
+## Reproduction
+
+Start in the V2 folder. [Obtain the six readers](PAPER_STUDIES.md#end-to-end-public-reader-training) first for a full replay, using the same WORK and environment. The first three commands need only the public results, Python and NumPy. The final command checks the local receipts and the forward and reverse digests against the public record.
+
+```text
+python -I -B test_heavyrows.py
+python -I -B heavyrows.py
+python -I -B heavyrows_sparse.py
+python -I -B heavyrows_exam.py WORK
+python -I -B heavyrows_exam.py WORK --reverse
+python -I -B heavyrows_sparse.py --local WORK
+```
+
+Rows of [the sparse record](metrics/heavyrows_sparse_001.csv) contain three margin enclosures in integer units of 1e−8, plus signature digests of witness vectors. The mask starts with m, followed by y or n for rows 0 through 31. Reconstruct all four limits from the unchanged old endpoints and the new upper endpoints. The [panel sums](metrics/heavyrows_overview_001.csv) distinguish exact counts, old and restricted lower bounds, lost answers, ambiguous new endpoints and measured counts. All 16 histories for each mode and seed use the very same stimuli. In the public recount, the examiner is absent.

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 05:04:49 UTC • HEAVYROWS and POLYWRITE • stronger row counts and a prospective test of worst content
+
+[HEAVYROWS results](HEAVYROWS.md#results) after [registration](https://github.com/Bosonoo/hybrid-circuit-ai/commit/facfcc8f5bb0d30d22367fee027c01c8f49eba89). Higher certified counts on 66 of 576 histories, 0 sparse overestimates. Four wins of six miss the ordering gate. [POLYWRITE plan](POLYWRITE.md) uses these same public fits to separate vocabulary restriction and query adaptation. No extra spend.
+
 ## 2026-12-30 04:55:48 UTC • HEAVYROWS • can the old witnesses fit together on so few rows?
 
 [Plan and thresholds](HEAVYROWS.md). Extend ROWLOAD by restricting old queries to the heavily changed rows. Test on the earlier evidence and with sparse interventions on exactly the six open readers. No new fitting or spending. FACTORTABLE is fitting in parallel, with its new tests unopened. See its [definitions and startup log](FACTORTABLE.md).

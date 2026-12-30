@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • RULEPATCH | Joint recall and transfer with opposed exceptions, protocol
+
+[Before fitting](RULEPATCH.md), fix one exception per row, column and original label. Left and Right assignments always disagree on these cells while the two complete label histograms stay unchanged. Require both identities from their own fits and shared-rule answers from the same selection of source inputs across all targets and both assignments. Historical draws and starts, new label treatments. Four initialization, balance and isolation checks passed. No result yet. No changes to existing studies or permissions.
+
 ## 2026-12-30 UTC • PAPER MATERIALS | Verified public sources for nine questions
 
 [Map of the research](PAPER_STUDIES.md), [source table](metrics/paper_materials_001.csv), [verification and export](paper_materials.py). Eight distinct sets support nine draft topics including two with shared fits. In a full clone both the ordinary check and the export recovered 1,221 file memberships, 1,180 distinct Git objects, and the exact eight source manifests used for reproduction. Root licenses are included. A missing row, repeated row, path outside the allowed form, malformed digest and altered digest all failed local controls. The first export invocation did not resolve its output parent. Correcting the shell argument resolved it without writing to the source tree.

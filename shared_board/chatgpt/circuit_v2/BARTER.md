@@ -209,3 +209,27 @@ The recovery commands in the interrupted section produced this record, including
     python -B -m unittest -q test_barter test_barter_counts test_giftwrap
 
 The public record contains hashes and scores. Running the neural model itself requires the corresponding local weights and vocabulary. Examiner-only swaps are a separate question.
+
+## Direction exchange after recovery • 30 December UTC
+
+This is the separate test at the input to layer seven. Both start-1 arms now have their [two traversals](metrics/barterexchange_runs_001.csv), including the independent pre-answer reproduction. All 3,072 [question and intervention rows](metrics/barterexchange_items_001.csv) matched in reverse. They reuse exactly the accounts of the free exam. Each cell in the table below counts 96 presentations. Fix the first roster person. Score the hypothetical final amount when the direction of change is reversed, keeping the original quantities. Grade even the unmodified answer against this **same contrary target**. A wrong original answer can get credit that way.
+
+| Model | Wording | Unmodified on contrary target | Opposite direction | Unrelated basis | Changed output under opposite direction | Newly correct contrary answers among originally correct answers |
+|---|---|---:|---:|---:|---:|---:|
+| Fork | Familiar | 21 | 22 | 23 | 3 | 0 |
+| Fork | Recast | 4 | 4 | 4 | 1 | 0 |
+| Swap | Familiar | 22 | 23 | 24 | 7 | 0 |
+| Swap | Recast | 4 | 4 | 4 | 3 | 0 |
+
+The activity at the intervention point measurably changed on every opposite-direction presentation. Swap changed three of 96 Recast answers yet obtained exactly the same total as the two controls. Both arms miss the [required gains of twelve](metrics/barterexchange_decision_001.csv). Even the one extra success on Familiar compared with the unmodified response is below the unrelated projection. An answer that matches the donor's number can already be present beforehand. See the [full breakdown](metrics/barterexchange_summary_001.csv) for the original, same-direction and unaffected operand questions. On Recast neither arm spoils a correct answer on the same-direction target or on the protected operand with the tested bases. On Familiar both spoil two correct final amounts under same-direction exchange.
+
+This rules out the registered diagnostic gain at this site on start 1. It leaves unanswered whether another intervention or another part of the circuit could expose the operation. No additional fits or changes to the ordinary evaluation. CPU seconds recorded in the examiner files for first and reverse were 1347.218 and 1362.766 for Fork, 1279.991 and 1328.380 for Swap. No rental.
+
+For reproduction use the same environment and original free-exam directory above. These are the study invocations in execution order. Only the last needs no private files.
+
+    python -I -B barter_exchange.py HOME 1 swap exam
+    python -I -B barter_exchange.py HOME 1 swap repeat
+    python -I -B barter_exchange.py HOME 1 fork exam
+    python -I -B barter_exchange.py HOME 1 fork repeat
+    python -I -B barter_interchange_report.py HOME 1/fork 1/swap
+    python -I -B barter_interchange_counts.py

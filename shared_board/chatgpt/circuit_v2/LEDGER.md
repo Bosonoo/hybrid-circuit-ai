@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 05:27:54 UTC • COATTAIN result • WORDCOVER secondary analysis
+
+[Exact arithmetic](COATTAIN.md#exact-check) verified every interval. Of 1,691 probes, 1,638 exactly tied and 53 strictly improved with adjustment. Only two cleared one percentage point. The selected compressed proof fails to certify four real equalities but the exhaustive check recovers them. [Study the dictionaries](WORDCOVER.md) as a separate potential-over-old-banks question. All earlier endpoints and tests preserved. No fitting or paid work.
+
 ## 2026-12-30 05:21:43 UTC • COATTAIN • sharp reader timing factors and exact verification
 
 [Secondary mathematical protocol](COATTAIN.md). Earlier threshold intervals known. Test a dictionary and row dependent factor, an equality criterion and fraction-free validation on the same 1,691 admitted probes. Earlier gates unchanged. No new training, device or cost.

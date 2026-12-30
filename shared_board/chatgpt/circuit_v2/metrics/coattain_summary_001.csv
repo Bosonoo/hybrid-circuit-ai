@@ -1,0 +1,8 @@
+mode,seed,n,games,max_pivots,support_one,support_max,shared,tied,fixed_over_base,adapt_over_fixed,adapt_over_base,fixed_material,extra_material,total_material
+both,1,288,669,7,278,2,279,279,151,9,152,61,0,61
+local,1,288,657,8,280,2,280,280,145,8,146,38,0,38
+both,2,251,616,12,226,2,240,242,146,9,149,80,2,80
+local,2,288,729,9,270,2,273,274,163,14,163,45,0,45
+both,3,288,662,6,279,2,280,281,149,7,151,40,0,41
+local,3,288,637,7,280,2,282,282,166,6,166,45,0,45
+all,0,1691,3970,12,1613,2,1634,1638,920,53,927,309,2,310

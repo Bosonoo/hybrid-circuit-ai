@@ -2,6 +2,18 @@
 
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
+## Archives 217–255 • 30 December UTC
+
+Use the [study guide](PAPER_STUDIES.md) to find the five questions, their pinned evidence and the boundary between the companion experiments and the mathematical models. The [initial scope](PAPER_SCOPE.md) predates this work. All dated entries, including successful and unsuccessful controls, remain available in [the ledger index](metrics/research_entries.csv).
+
+* 217–230. [Dictionary cost](ROWSLICE.md), [finite checks](SLICECAP.md) and [unaligned levels](SLICESHIFT.md). The [first entropy extension](TILTCUT.md) and [projection comparison](TILTSHADOW.md) have separate test families.
+* 231–239. [Nonuniform masses](TILTMASS.md), [two qualifying words](TILTPAIR.md) and [a loss from recombination](TILTSPLIT.md). Both the cut identities and their failure cases matter for the subsequent sharp results.
+* 240–244. [All 36 new fits](FACTORTABLE_RESULTS.md), paired and partial swaps, a hindsight decoder and a common donor pool. Permuting the taught labels leaves strong transplant recovery with decay. The [relaxed assignment](FREEDONOR.md) breaks a claimed guarantee in five fits. [Minimizing the number of distinct prefixes](PREFIXCOST.md) separates local availability and global consistency. The 15 earlier fits have also been reproduced from scratch in an isolated directory.
+* 245–249. [Unequal masses](TILTFORK.md), [pairs](TILTEDGE.md) and [sharp bounds at every uniform subset size](TILTSUM.md). The triangle test concerns pairs. The general unrestricted constant has a different argument.
+* 250–254. [Binary products](TILTSIZE.md), [other finite products](TILTSCALE.md) and [high-probability words](TILTRANK.md). Both test orders and the rejected simplification are retained. The proof requires independence.
+
+At this cutoff the older BARTER first-start examination is being recovered in the original private folders. Earlier interrupted results remain labeled as such. No conclusion about those incomplete comparisons follows from the new mathematical work. No paid resources or private file uploads were used in these additions.
+
 ## Archives 207–216 • 30 December UTC
 
 [Manuscript studies](PAPER_STUDIES.md) now cover [continuous protection](LOSSPACK.md), [case certificates](GAPCURVE.md), [all-symbol changes](ALLRIVAL.md), [the corrected proof](ALLRIVAL_PROOF.md) and [matching margins](SAMEFLOOR.md). The article contains 19 numerical tables for this analysis. [Their reconstruction](reader_exhibits.py) has been tested in isolated Python after fixing a local import. The 36 prospective fits are still under way. [TRANSVERSAL](TRANSVERSAL.md) will reuse a common set of prefixes through all questions. This archive contains the instructions, enumerator and pretests. Its two complete assignment counts use only known input geometry. No fit outcomes have been read yet.

@@ -2,7 +2,27 @@
 
 [Screening scope](PAPER_SCOPE.md) · [Sparse verification and stronger bounds](HEAVYROWS.md) · [Worst-content thresholds](POLYWRITE.md) · [New state-exchange design](FACTORTABLE.md)
 
-These are two analyses of [Archive 190](https://github.com/Bosonoo/hybrid-circuit-ai/tree/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2) and related experiments. The [initial secondary plans](https://github.com/Bosonoo/hybrid-circuit-ai/commit/ab54e71fc8c48dbe470302404a95c61ec6f6463a) were public before computing the new contrasts. The design correction, follow-ups and tests retain the original gates. Neither a submission nor peer review is implied. SHA-256 digests identify evidence. Public reconstruction of a table and training a fresh model are different operations.
+The work began with two analyses of [Archive 190](https://github.com/Bosonoo/hybrid-circuit-ai/tree/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2) and related experiments. The [initial secondary plans](https://github.com/Bosonoo/hybrid-circuit-ai/commit/ab54e71fc8c48dbe470302404a95c61ec6f6463a) were public before computing the new contrasts. The design correction, follow-ups and tests retain the original gates. Neither a submission nor peer review is implied. SHA-256 digests identify evidence. Public reconstruction of a table and training a fresh model are different operations.
+
+## Which evidence goes with which question?
+
+The initial pair of studies has grown into five related projects. The following links pin the evidence used for each. The archive contains source, proofs, public measurements and the record of unsuccessful tests. The manuscripts are drafts for author review. These are specific claims open to challenge. There is no assertion of universal priority.
+
+| Question | Where to begin | Evidence snapshot |
+|---|---|---|
+| A. Can waiting to see an interfering write improve a reader's guaranteed spelling margin? | [Main comparison](POLYWRITE.md), [full-symbol variant](ALLRIVAL_PROOF.md), [matched margin](SAMEFLOOR.md) | [216](https://github.com/Bosonoo/hybrid-circuit-ai/commit/b890419cf339771677f0e8a76f9efda459922555) |
+| B. Can a successful recurrent state transplant retrieve a memorized answer even when a rule fails? | [Training results](FACTORTABLE_RESULTS.md), [all assignments](FREEDONOR.md), [source budget](PREFIXCOST.md) | [244](https://github.com/Bosonoo/hybrid-circuit-ai/commit/81813b65bca16b6866edeaa35fd45d8be09e0617) |
+| C. How many rows buy the sharp advantage for a fixed dictionary? | [Row lower bound and construction](ROWSLICE_PROOF.md), [finite counts](SLICECAP.md), [rounding](SLICESHIFT_PROOF.md) | [230](https://github.com/Bosonoo/hybrid-circuit-ai/commit/c5e2cf43307a12c39803d9ff3d91f4c8137af0af) |
+| D. What is the sharp worst-case factor between an optimized exponential bound and the actual tail? | [Nonidentical products](TILTMASS_PROOF.md), [second constant](TILTFORK_PROOF.md), [without replacement](TILTSUM_PROOF.md) | [249](https://github.com/Bosonoo/hybrid-circuit-ai/commit/dc6f4e31276a9b7417cf08ee71bcedbcf9dee547) |
+| E. How many words attain at least their source's geometric mean probability? | [Binary case](TILTSIZE_PROOF.md), [event mass](TILTSCALE_PROOF.md), [entropy result](TILTRANK_PROOF.md) | [254](https://github.com/Bosonoo/hybrid-circuit-ai/commit/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8) |
+
+A and C analyze the same idealized decision rule. C takes the extremal boundary from A as a starting point and asks for its cost with a restricted write dictionary. The question about finite-size errors in C led to D. E asks for a factor that adapts to event probability even when the number of sites is arbitrarily large. The independence assumptions in D and E do **not** describe natural texts from the recurrent writer. B has a separate training design. None of these results establishes general reasoning by the companion.
+
+### Reproduction and scope
+
+From this directory use LF line endings, a compatible interpreter, single-threaded numerical libraries and assertions enabled. Each study page records controls, exact inputs and commands. To check the sharp bounds first run `python -I -B tiltsum.py` and `python -I -B tiltrank.py`, then repeat in separate processes with `--reverse`. For the earlier parts see [TILTCUT](TILTCUT.md), [deletion and matroid bases](TILTSHADOW.md), [projection defect](TILTSPLIT.md), [the uniform two-word case](TILTPAIR.md) and [the transition on pairs](TILTEDGE.md). The proof of the worst-case result for uniform subsets uses conditional deletion in two directions. A triangle's advantage concerns the additional restriction that at least two outcomes qualify. The first finite checks do not prove a general inequality. Keep the dependent-law examples in [TILTRANK](TILTRANK.md) and the failed simplified inequality in [TILTSCALE](TILTSCALE.md).
+
+Public replays with isolated copies of the inputs confirmed all 19 numerical tables for A, eight for C, 19 for D and nine for E. A also reproduced six freshly trained readers. The 15 historical fits used in B were refitted on CPU and checked at 255 saved points. Their public test invokes the same deterministic program, so exact recovery is a reproducibility check. It does not provide 15 additional independent seeds. The separate 36-fit design, its ten-update checkpoint checks and two assessment orders are recorded in [FACTORTABLE](FACTORTABLE_RESULTS.md). Its further end-to-end reproduction is tracked separately.
 
 ## What does the timing of a memory read buy?
 

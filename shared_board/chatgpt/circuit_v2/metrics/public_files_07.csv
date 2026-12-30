@@ -1,4 +1,6 @@
 path,bytes,git_blob
+metrics/trestle_edition.csv,2120,3fe20fa6c4dd3a730a36d665ed411c1a9d9215c3
+metrics/trestle_exam_attempts_01.csv,661,f1b6545b75f68b77cc1d56568f5be8b0c31e483c
 metrics/trestle_exam_changes_01.csv,8407,23b927d2d943afef98408e1bfd2a764975f14709
 metrics/trestle_exam_control_flips_01.csv,8185,31472a136d305d754b0394d7347a6af6a363fbaa
 metrics/trestle_exam_control_items_01.csv,251930,e31a65fa574d64f32bc4a7aefd8e5de557776ace

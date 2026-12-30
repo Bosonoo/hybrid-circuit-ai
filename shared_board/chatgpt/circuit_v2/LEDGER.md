@@ -2,6 +2,19 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • WEIGHWIRE | Evaluation and counting code before the new scores
+
+[First plan](WEIGHWIRE.md) and fits at ff486ef4. This adds the evaluator, grader,
+seven tests, and a recomputation on **earlier** MIDWIRE fits. No scores from the
+new starts. Over the twelve earlier Tied starts at their respective first
+affected sizes, changing tick five gives +1/108 with equal types, −41281/1336608
+with equally likely labeled trials conditional on movement. Four starts
+repaired type 19 and spoiled 7 and 15. This exploratory sign contrast does
+not hold at fixed size twelve. Count all new starts including baseline misses
+under the original rule. Reproduce the old rows with
+`python -I -B weighwire_grade.py --earlier` and
+`python -I -B test_weighwire.py`. Local synthetic work, zero rental cost.
+
 ## 2026-12-30 UTC • WEIGHWIRE | freeze the paired weighting test
 
 Recounting the original MIDWIRE data at the first size with an error suggests a change of sign on Tied between uniform types and labeled histories with a move. Test that sign pair prospectively on 36 more matched starts, including every failure. Keep ordinary and fixed sizes, alternate timings, intermediate strengths and costs separate. [Plan](WEIGHWIRE.md). The 72 initial digests are distinct. No fits or scores collected yet on these starts.

@@ -30,3 +30,13 @@ The same best global constant should hold for the pointwise comparison of the ex
 2. At each site take every score vector in {0,1,2} with minimum zero, including the constant vector. Combine all labeled choices and examine every nontrivial cut immediately above a distinct score value as in [TILTCUT](TILTCUT.md). Include weighted ties, count distinct score polynomials separately, and preserve assignments and multiplicities. Check the new bound with rational brackets. For k≥2 check every tie with the predicted supremum against the actual score assignments, including unequal frequencies. Handle nonrational minimizers by checking equality algebraically when a common score rescaling yields the extremal profile. Retain any unresolved or failing cases.
 3. Independently bracket the optimum over z and compare with the score polynomial on the least-mass example. Validate the one-step projection inequalities directly on the full grids at a fixed rational exponential tilt of 2. Use a second implementation to check the multiplicity and fiber-mass inequalities in the proof. One-site, dependent-support and zero-score cases serve as controls. Report the effect of having at least two words even when the predicted deficit is modest. Do not use one-direction measurements as proof of the all-direction depth claim.
 4. CPython standard library with assertions. Run in two fresh processes with opposite traversal order and require identical sorted tables. Local CPU, two hours combined cutoff, no new model training, data or rented resources. This follow-up does not change the original product scores or the ongoing learning experiments.
+
+## Implementation
+
+See [the proof](TILTMASS_PROOF.md), [independent score and optimum brackets](tiltmass.py), and [controls](test_tiltmass.py). Use CPython with assertions. The final two commands compare to public tables without writing. Add --write to the initial forward command only if generating a new table in an empty metrics folder.
+
+    python -I -B test_tiltmass.py
+    python -I -B tiltmass.py
+    python -I -B tiltmass.py --reverse
+
+The score calculation brackets the derivative in exp(b). The comparison polynomial brackets its minimum in exp(−b). In the penalty term take the upper endpoint of z for certification. Ties are handled exactly by checking the rescaled spectrum. The projection and fiber controls inspect every labeled assignment on its original coordinates. At k=1 use the elementary probability bound.

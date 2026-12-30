@@ -35,3 +35,25 @@ Exercise one-letter and binary controls. Verify the claims on explicit banks for
 The first traversal stopped on zero-based case 5 (account 1, role 2) with two words, five positions and two marks. The implementation put the residual on a single rival even at an unmarked position. In position 3, rival 1 then tied the target in every row. The bank failed the stipulated **initial** margin. No file of measurements had been written. The marks were (0,5) and (1,5). The failing construction is retained as a regression check.
 
 Keep all earlier inputs and gates. At every unmarked position make all comparisons equal to t by assigning target mass t and sharing the residual uniformly over all letters including the target. Keep the earlier rule on marked positions for at least two marks. For a single mark use the same uniform allocation at all positions, because the intended gain and the upper bound for a singleton are zero. Report singleton controls separately. Recheck both the initial and protected margins from the probabilities.
+
+## Results
+
+[Analytical proof](ALLRIVAL_PROOF.md) · [Construction](allrival.py) · [Study](allrival_study.py) · [Finite comparison](allrival_limits.py) · [Tests](test_allrival.py)
+
+After the implementation correction, all **138 of 138** nonempty restricted dictionaries matched the maximum for their size and length. This clears 100. Fifteen singleton controls had zero gain. Every one of the 123 others had a positive maximum. Of those, 39 had certified difference 2/15, 32 had 4/21, 46 had 2/9 and six had 8/33. The six empty sets are outside the optimization. [All 144](metrics/allrival_packing_001.csv) are reported in order. Codes p0r1.1r4 select rival 1 at position 0 and rival 4 at position 1. The new measurements are calculations on public letter codes. Neither the maximizing memory nor the read weights are learned.
+
+The small [finite comparison](metrics/allrival_limits_001.csv) checked 511 dictionaries at ten rational levels and row budgets 1, 2, 3, 4 and 9. For each dictionary order its observed rivals in all possible ways within each position. At fixed t, assign the shortfall budget at a position to the largest permissible projection weights first, skipping the incoming rival. This minimizes all ordered prefix projections simultaneously. Under each ordering let the examiner optimize weights as convex combinations of uniform prefixes, with total support restricted to the smaller of the row count and dictionary size. Solve the resulting finite game. An optimal static multiplier induces one such projection, so this procedure gives a **lower** bound on u. It need not realize the projected optimum on a bank of that row count.
+
+All 25,550 bounds passed the interval-specific tests. Where a positive floor applied, extra comparisons at 1/25, 4/25, 1/4 and 1/2 also passed. The sampled near-peak point 173/500 is only a finite comparison. The analytical argument locates the three-row optimum at about 0.3460143392, giving a maximum difference of about 0.1501415530 at small floors. The script hashes the ordered 511 rational bounds for every level and row budget. Reuse across orderings and repeated constraints reduces the number of distinct games to 5,360.
+
+### Replay
+
+```text
+python -I -B test_allrival.py
+python -I -B allrival_study.py
+python -I -B allrival_study.py --reverse
+python -I -B allrival_limits.py
+python -I -B allrival_limits.py --reverse
+```
+
+All eight controls passed. On the local CPU the corrected packing checks took 9.927 and 9.960 seconds. The two dictionary sweeps took 5.640 and 5.687 seconds. The three tables were identical between orders. These times include other running work and no paid computation.

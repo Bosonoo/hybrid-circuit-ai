@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • ALLRIVAL results and SAMEFLOOR prediction
+
+[ALLRIVAL](ALLRIVAL.md) attained the class maximum on all 138 nonempty dictionaries at margin floor 1/16. Fifteen were zero by singleton control. There were 123 positive gains, at most 8/33. Independent reversed runs matched. The [proof](ALLRIVAL_PROOF.md) bounds the advantage without helpful letters, including exceptional two- and three-position cases. All 511 two-position subsets passed the finite inequalities at ten rational levels and five row budgets.
+
+Freeze a [SAMEFLOOR](SAMEFLOOR.md) comparison on the six CPU fits, explicitly retaining earlier SPELLRANGE limits on possible subsets. A large attainable difference on a constructed bank need not be present on a learned one. No new regimens or training.
+
 ## 2026-12-30 UTC • ALLRIVAL witness correction
 
 The [first traversal](ALLRIVAL.md) stopped on index 5. The implementation created a tie in a supposedly safe position. No table had been written. Keep the failed bank in [test_allrival.py](test_allrival.py), fix residual allocation on unmarked positions and handle the singleton control explicitly. All eight initial construction tests pass. Original predictions unchanged. No complete outcome yet.

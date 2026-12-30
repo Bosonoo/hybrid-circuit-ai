@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SMOOTHWIRE | Exact rank constants and display correction
+
+The [closed-form check](smoothwire_minimum.py) found two incorrect numerators in the display for three and five trades. The original CSV was correct. Both shown minima are now twice the original lower bounds. The [proof](SMOOTHWIRE.md) gives the exact coefficients for this recurrence, including a two-site exception at one trade. All six rows, 156 equality checks and eight original tests now agree. No raw data or gates changed. CPU, USD 0 additional.
+
 ## 2026-12-30 UTC • RETIME B | A selective return fails the conflict and retention tests
 
 [Results](retime_probe.md). After storage recovery, 52M frozen Joint starts 1 and 2, 92 development histories for contact, eight for speech. Selective versus original restored 19/15 internal positives and spoiled 46/51, with no paired listed-item success left. Correct spoken replies 20→22 and 28→24 of 28. Whole histories unchanged 2 and 4 of eight. Neither start passes either stage. Anonymous public verifier, 2,478 counts, six matching digest pairs. The 12 low-priority CPU invocations total 3,649.940 s. USD 0 additional. No retraining or device use, private model reconstruction remains separate.

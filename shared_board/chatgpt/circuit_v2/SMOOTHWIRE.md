@@ -100,9 +100,9 @@ The proof is uniform in the finite environment size. The following checks are fi
 |---|---:|---:|---:|---:|---:|---:|
 |1|2|5|4|24|1|1/2|
 |2|9|31|6|1,350|1/8|2/8|
-|3|66|283|8|175,616|1/8|1/128|
+|3|66|283|8|175,616|1/8|2/128|
 |4|712|3,601|10|41,006,250|1/512|2/512|
-|5|10,457|60,456|12|15,027,990,912|1/512|1/524,288|
+|5|10,457|60,456|12|15,027,990,912|1/512|2/524,288|
 |6|198,091|1,282,323|14|7,950,169,528,574|1/2,097,152|2/2,097,152|
 
 These are coefficients after dividing out x^ceil(T/2) and x^floor(T/2), respectively. They concern the specified construction. Histograms omit the all-zero word, including only active sites. Scores are checked with one spare inactive site and without it. The reported minima include that spare site. The largest number of distinct active sites is 1+2T. Labelled counts recover n times binomial(n,2)^T by the orbit multiplicities for each size from 2 to 2T+3. No loop over trillions of label assignments is required. A second holder computation agrees for T through five. A direct fraction implementation with sends in [0,1] agrees in 2,619 tests including every histogram through T=4 and selected lane families through T=10, with zero, one and seven additional empty sites. The piecewise linear construction passes those same tests. Short, even and long lane checks through r=12 cover 24,570 histories. The verifier also counts completions of every proper monomial support.
@@ -124,3 +124,11 @@ Run from this directory with assertions enabled. Standard library only. Files in
 See [REEDWIRE](REEDWIRE.md) for the single-scalar rectified construction and the interpolation argument for a fixed smooth activation.
 
 See [RAYWIRE](RAYWIRE.md) for the normalized degree when no linear reference for the counts is available. Even two types admit an unbounded gap between raw and normalized degrees.
+
+### Exact coefficients of the constructed protocol
+
+Write r=floor(T/2) and p=8^(1−2^r). Its scaled minimum local sign margin is p. For T=2r the scaled minimum lead over the strongest competitor is 2p. For T=2r+1 with r positive, it is p². For a single trade the minimum lead is 1/2 if n≥3 and 1 if n=2. These are sharp for this realization. We make no claim that they are the largest coefficients among all protocols of a specified size.
+
+Indeed, at the end of r blocks, every score has magnitude between p x^r and x^r. The marked part of the next ranking is the negative of the old score times p/2. If the old holder was marked, both the new winner and every runner-up have magnitude at least (p²/2)x^r and have opposite signs. This gives p² x^r for the gap. If the old holder was unmarked, the lead is at least (p/2)x^r. For r positive, p≤1/8. To attain the lower endpoints, keep trading the opening holder with the same other site. At every block boundary both sites have magnitude exactly p x^r by the overlap formula. After one more trade the two leading scores are opposite and of magnitude (p²/2)x^r. Unmarked scores are negative with greater absolute value. The first-trade exception follows by choosing two empty sites if possible. In all cases the sign score in the odd step is x times a pre-block value.
+
+**Correction, 30 December UTC.** An earlier version of the table used numerator 1 in the final column for three and five trades. The [original integer data](metrics/pairwire_smooth_scale_001.csv) have numerator 2 in both rows. The earlier values were valid one-sided lower bounds, not the measured minima. The CSV, algorithm, exponents, and all fitted-model results are unchanged. The new independent [check](smoothwire_minimum.py) exposed both transcription errors. Its first run found exactly those two discrepancies. After correcting the display it checked all entries and 156 equality cases at six different sizes through 25 trades. Run `python -I -B smoothwire_minimum.py`.

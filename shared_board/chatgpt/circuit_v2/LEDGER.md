@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSCALE: mass-dependent reverse comparison on finite product alphabets
+
+[Proof](TILTSCALE_PROOF.md) and [checks](TILTSCALE.md). Conditioning on the highest remaining letter and retaining some logarithmic concavity slack gives a bound in terms of event mass and the ordered symbol probabilities. Integer codimensions on uniform alphabets attain it. A simpler scalar step failed on 2,227 of 97,200 formal tuples. The revised expression passed throughout. Separate arithmetic checks at 62,068 optimized cuts and 248,272 prescribed tilts had no open signs. An explicit family of pairwise independent fair bits violates the independent bound. No training, extra spend or change to the older programs.
+
 ## 2026-12-30 UTC • TILTSIZE: effective dimension and a bias control. TILTSCALE predictions
 
 The [binary proof](TILTSIZE_PROOF.md) gives an event-dependent bound at every tilt and a sharp count restriction at each integer codimension. The estimate concerns halfspaces of a product law. It makes no claim about the accuracy of a particular model. The [score checks](TILTSIZE.md) cover 162,712 optimized and 650,848 fixed-tilt comparisons and a separate scalar grid. Reversing the bias on two bits invalidates this binary bound. The [next prediction](TILTSCALE.md) replaces two by a parameter from the ordered reference law and uses a different argument for the conditional logarithms.

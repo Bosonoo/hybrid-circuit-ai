@@ -1,0 +1,3 @@
+kind,k,dimension,assumed,actual_lo,actual_hi,false_lo,false_hi
+bias,2,8,2,59999999,60000000,20371997,20371998
+dependent,15,4,2,16000000,16000000,9481481,9481482

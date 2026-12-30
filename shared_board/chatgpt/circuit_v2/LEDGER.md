@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSUM: sharp uniform fixed-size constant, conditional deletion and a gap beyond one winner
+
+[Proof](TILTSUM_PROOF.md), [verification and limits](TILTSUM.md), [score table](metrics/tiltcut_uniform_001.csv). The original one-vertex witness gives the optimal constant in every uniform slice, also for the pointwise comparison with depth. For multiple passing sets we obtain upper bounds with a strict gap at each fixed size. Both traversals agreed across 189,661 grid cuts, 15,176 direct tilt checks and an independent polynomial sign certificate. The bound on arbitrary weighted families is a different question. No learning was involved.
+
 ## 2026-12-30 UTC • TILTSUM: test the one-vertex constant for all uniform slices
 
 [Predictions and plan](TILTSUM.md). Seek an exact comparison in arbitrary rank by retaining the conditional divergences at deletion in both orientations. The conjectured constant is the earlier one-vertex lower bound. The proposed multi-vertex caps are upper estimates. The full boundary inequality on arbitrary weighted families is separate. The design records prior examples, exploratory work and the closed and one-sided checks before the new panels.

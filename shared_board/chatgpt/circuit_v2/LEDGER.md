@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TIDEWAY | One censored walk and a separate enclosure plan
+
+Initial [interval study](TIDEWAY.md), first traversal on six starts. 215 of 216 type-by-fit calculations closed completely. Tied 2 with the same real pair twice stopped at 16,000 probes with seven intervals unknown from 8,003. The other five include only one learner whose ordinary success tends to one. Public recount checked prior decisions and nine tests. Opposite traversal pending. [Follow-up](TIDEWAY_SUPPLEMENT.md) specifies a separate calculation with a common variable. Keep the censored result and all original criteria. Additional spending USD 0, local CPU.
+
 ## 2026-12-30 UTC • MIDWIRE | Selective timing replicated in both families
 
 The [prospective 24-fit test](MIDWIRE.md) passed at tick 5 alone in 12/12 electrical and 7/12 shared GRU fits. No other single tick passed in any fit. Count all starts. Four additional GRUs repaired the selected case but broke two other histories each. A fifth first failed elsewhere. Long-panel perfect 11 and 10. Reverse refits, carry, replay and seven tests agree. Two determinate local CPU training orders and evaluations. USD 0 added, no device events. Separate development and replication results.

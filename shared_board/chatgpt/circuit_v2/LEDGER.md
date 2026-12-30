@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTRANK: a prediction for entropy and high-probability words
+
+[Proposed comparison and arithmetic tests](TILTRANK.md). Test a sharp entropy bound under a cap on the number of words reaching the geometric mean probability under a product source. Include zero-probability letters, reference laws that change the ordering, and a source without independence. The TILTSCALE result and an argument for the new claim are already known before these checks. There is no hypothesis of independent letters in an electrical writer.
+
 ## 2026-12-30 UTC • TILTSCALE: mass-dependent reverse comparison on finite product alphabets
 
 [Proof](TILTSCALE_PROOF.md) and [checks](TILTSCALE.md). Conditioning on the highest remaining letter and retaining some logarithmic concavity slack gives a bound in terms of event mass and the ordered symbol probabilities. Integer codimensions on uniform alphabets attain it. A simpler scalar step failed on 2,227 of 97,200 formal tuples. The revised expression passed throughout. Separate arithmetic checks at 62,068 optimized cuts and 248,272 prescribed tilts had no open signs. An explicit family of pairwise independent fair bits violates the independent bound. No training, extra spend or change to the older programs.

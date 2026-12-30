@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • REEDWIRE | What smooth and rectified networks can realize
+
+[Constructions and proof](REEDWIRE.md). Matching derivatives at the padded background allows fixed smooth nonpolynomial activations to achieve the two-trade margin powers at any fixed horizon. A different construction achieves reciprocal population margin in rectified networks using one common scalar per exchange, one at opening and growing local work. Exact checks passed on 13,965 prefixes and 11,715 separate tests of scaled digit recovery in each traversal. Six additional tests pass. These are existence results in ideal arithmetic. No learner used a constructed rule, and no tolerance to aggregate noise follows. No cost.
+
 ## 2026-12-30 UTC • PINWIRE and INKWIRE | First six matched lane comparisons
 
 [Finite trials](PINWIRE.md) and [initial controls](INKWIRE.md). Both the background difference and the first possible high-order coefficient excluded zero at every order from one to four in all six fits before and after learning. All 24 coefficient magnitudes increased. The smallest-width unbroken lane histories went from 0 to 66 and 0 to 46 of 90 on the electrical and tied models. At width 1,536 only two and zero histories remain unbroken. All trained and cold rows reproduced in opposite orders. The test of 24 new fits is separate. No added training for these measurements, no rental and no broader behavioural claim.

@@ -19,3 +19,33 @@ Why this objective? Divide a static optimal multiplier by the adaptive price in 
 ## Checks and limits
 
 Use rational arithmetic. Include exact tests on exhaustively enumerated small dictionaries against an independent vertex calculation and the full Cartesian product of vertex choices. For finite answers, verify optimality by exact primal and dual certificates at the covering search leaves. On infinite answers require a checked nonnegative ray. Verify constructively that finite approaching examples or increasingly large ratios can be obtained, without requiring representability by a specific fitted reader. Repeat with inverted traversal in a fresh process. Keep the identity of all censored inputs. No new fit, external materials, physical devices or costs. One low-priority CPU thread. Allow up to two hours combined for the two data traversals, 200 MiB of new files, 17 GiB free locally. No approximating an unfinished supremum by a maximum found so far.
+
+## Sharp bound for a prescribed old vocabulary
+
+Write C for the matrix whose columns are the old target-minus-rival word vectors. One column is all ones since the answer occurs in the first line. Write the finite set of incoming **rival-minus-target** harms as W, and H for their coordinatewise maximum. At least one entry of H is positive. A query belongs to the simplex and is the same through the first stop. The old bank D is now restricted to independently chosen columns in conv(0,C), with an initially feasible strict read. The [two prices](COATTAIN.md) are
+
+```text
+F = max { H'x  : x ≥ 0, D'x ≤ 1 }
+A = max over h in W of max { h'x  : x ≥ 0, D'x ≤ 1 }.
+```
+
+The ratio of critical fractions is (1+F)/(1+A). Form the pointed polyhedron P(h) = {a ≥ 0, Ca ≥ h}, choose one vertex a(h) per h, and write d(h) = Ca(h). Then with at least |W|+1 rows the **supremum** of that ratio over D equals
+
+```text
+M = max over vertex choices of sup { H'x : x ≥ 0, d(h)'x ≤ 1 for every h }.
+```
+
+For fewer rows this remains an upper bound. The result is about freely chosen old mixtures from that account. A neural network may realize a much smaller set.
+
+**Upper bound.** At the maximizing x for F let z = x/A. By LP duality each h can be covered by a combination Dy ≥ h with y ≥ 0 and sum(y) ≤ A. Thus Dy = Ca for some a in P(h) and z'Ca ≤ 1. Minimizing this cost on P(h) gives a vertex since z ≥ 0 ensures a lower bound of z'h, the target column ensures feasibility, and the polyhedron contains no lines. The choices for all h admit z, hence M ≥ F/A ≥ (1+F)/(1+A).
+
+**Sharpness.** For any finite feasible point z and its chosen vertices, take columns ρd(h) and ρb times the target column with b positive, at most one and small enough that b sum(z) ≤ 1. Take ρ small enough to put all columns in the old hull and duplicate columns if needed. The target row guarantees a strictly positive old margin. Now z/ρ certifies F ≥ H'z/ρ. Each h has a single covering column at cost 1/ρ, so A ≤ 1/ρ. The resulting ratio is at least (ρ+H'z)/(ρ+1). Send ρ to zero, using a fresh b for each finite point on any unbounded ray.
+
+**Example.** Use target AA with two binary slots and incoming AB and BA. With only AA in the first line M = 1. If AA, AB and BA are all present, the old advantage of AB equals the incoming harm of BA and vice versa. Using these as the two covering vectors permits arbitrary equal positive weights on the two constraints. M is infinite. Finite cases other than one also occur. At a single ternary slot with all three old symbols and the two alternatives incoming, M = 2.
+
+## Exact procedure
+
+* Merge only coordinates identical on **both** messages. Enumerate vertices via homogeneous double description on nonnegative (a,t) with Ca ≥ th. Use the exact adjacency test on the common active constraints. See [Fukuda and Prodon, 1996, pp. 91–111](https://doi.org/10.1007/3-540-61576-8_77). Normalize rays with positive t. Of the vectors d(h) omit duplicates and dominated choices. A smaller vector can only weaken its inequality.
+* Include the coordinatewise minima of each choice set as relaxed columns. At each search node solve one exact LP with these and the already selected obligations. Verify the upper bound with integer primal and dual witnesses, or a nonnegative improving ray. Prune at the incumbent. Otherwise close the node if the optimizer satisfies at least one choice in every group. For a ray, require nonpositive slope in one choice per group. If any group fails that test, branch over **every** choice of one such group. All groups must eventually pass or be exhausted.
+* Use scales ρ = 1/(L max(1,max sum(a))) with L = 32 and 2,048. For an unbounded objective choose z on the ray so that H'z = L. Otherwise use an exact maximizing point. Set b = min(1,1/sum(z)). Verify the old weights directly. Recompute the actual prices of both constructed banks. Each finite approximation must reach at least L/(L+1) of M. In the unbounded case the two ratios must exceed L−1.
+* [Small tests](test_sourcehull.py) use independent enumeration of active equations and exact Gaussian elimination. Check every combination of vertices on all 24 one-slot ternary and 112 two-slot binary pairs with the target in the first line and a mismatch in the second. Additional tests cover 100 systems of signed coefficients, missing targets, insufficient rows, ties, duplicates, rays and finite cases. The full-product comparison shares the LP price solver. It checks the enumeration and the search.

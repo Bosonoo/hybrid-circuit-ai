@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 06:20 UTC • COUNTERNAMES outcomes • SOURCEHULL mathematics
+
+[Results of the two fresh traversals](COUNTERNAMES.md#results-and-replay) agree throughout. Seven gains ≥.01 in 6,764 eligible new-message probes. Among 5,289 strict post-interruption losses only 40 admit a recovery with independent reads at every site. No group of six requests with an interruption passed all spellings and decisions. There was no further fitting. [Old source constraint](SOURCEHULL.md#sharp-bound-for-a-prescribed-old-vocabulary) supplies the proof, [exact solver](sourcehull.py), [study driver](sourcehull_study.py), [checked inputs](metrics/sourcehull_inputs_001.csv) and [tests](test_sourcehull.py). The two data traversals remain in progress. Local calculation only.
+
 ## 2026-12-30 06:10 UTC • COUNTERNAMES methods • SOURCEHULL protocol
 
 The [crossed examination](COUNTERNAMES.md) is underway on the public reconstruction with [new input code](counternames_cases.py), [two traversals](counternames_exam.py), [a public verifier](counternames_grade.py) and [four local tests](test_counternames.py). The [next mathematical study](SOURCEHULL.md) fixes both sets of messages while varying the admissible old memory. The predicted finite count and calculation protocol precede any such measurement. No change to fitting, earlier outcomes or costs.

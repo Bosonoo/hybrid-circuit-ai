@@ -10,6 +10,8 @@ For the latest reader mathematics, begin with [COATTAIN](COATTAIN.md) for the sh
 
 [SPELLRANGE](SPELLRANGE.md) reverses the problem, maximizing the gain over all incoming spelling dictionaries with each trained bank fixed. A positive difference is impossible for 1,211 of 1,691 eligible targets. [COUNTERNAMES](COUNTERNAMES.md) tests held names crossed with other interruptions. Keep that follow-up separate from the original assignment.
 
+On four additional interruptions, [COUNTERNAMES](COUNTERNAMES.md#results-and-replay) found seven threshold gains of at least .01 among 6,764 eligible repeated branches. With independent reads at each site, 5,249 of 5,289 strict losses were still excluded. The two fresh traversals agreed. [SOURCEHULL](SOURCEHULL.md) holds both messages fixed, allowing just the old storage weights to vary. It asks how much of the gap is already explained by the word sets.
+
 Additional tests use the same environments. To replay from the public records only, in this directory run
 
 ```text

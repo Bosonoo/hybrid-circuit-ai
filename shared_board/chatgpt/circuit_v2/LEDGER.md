@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PIVOTGAIN | Size of the first-pivot restriction, with an endpoint erratum for ODDSWIRE
+
+[PIVOTGAIN](PIVOTGAIN.md) bounds the difference between the two optimal flag costs uniformly over all horizons as the execution probability q tends to zero. The limiting maximum is between 0.12838173655 and 0.12838173656 in coefficient units. It occurs for qT approaching 2.2442957494. Exact finite maxima for 35 probabilities, 17 interval checks, seven tests and two traversal orders. The claim concerns the tracking expansion. [ODDSWIRE](ODDSWIRE.md) had one incorrect sentence about q=1. Knowing the last date leaves the fixed cost of four for pivot 2 if a third trade occurs. Both Bellman and conditional sums now test this endpoint through 19 remaining dates. No changes to thresholds, minima or score tables. Local computation, zero billed.
+
 ## 2026-12-30 UTC • ODDSWIRE | Two windows, one window or none
 
 [ODDSWIRE](ODDSWIRE.md) classifies strict preference between the first and second pivots of [SECONDWIRE](SECONDWIRE.md) for every common execution probability and every remaining calendar length. Below q₀ in (0.08094197828257, 0.08094197828258) there are exactly two strict second-pivot intervals. From q₀ until 1−1/√2 there is one and thereafter none. The rare-execution limit has three positive crossings. A finite-difference argument, 1,026 exact intervals, separate probability-domain verification using 12,211 values per traversal, rational integral bounds, both traversal orders and nine unit tests support the calculation. This is a result about the optimal information rule, independent of the 52M companion and the separate WEIGHWIRE training. No paid work.

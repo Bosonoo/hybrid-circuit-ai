@@ -27,7 +27,8 @@ half-line. A particular finite experiment sees only 0≤m≤T−2.
 The number q₀ lies strictly between 0.08094197828257 and 0.08094197828258.
 Its odds are the unique root in [0.088,0.089] of the degree-20
 [polynomial](metrics/pairwire_odds_coeff_001.csv) below. There is a tie at m=20
-for q=q₀. For q=1 both branches can plan exactly and tie. With q=0 the
+for q=q₀. For q=1, J1 is zero and J2 is four when m≥1 because the
+third execution incurs a fixed cost. At m=0 both are zero. With q=0 the
 decision never arises. For example at q=1/20 the two blocks are 2–14
 and 25–40. The three changes after the initial ties are 2→1→2→1.
 Within either branch the later low choice still has the monotone rule
@@ -223,6 +224,14 @@ the exponential bound above for every comparison, taking 67 bisections
 for each ramp endpoint before checking strict signs of F at the printed
 rational bounds. Printed bounds suffice for verification. No floating
 point is needed to locate these crossings.
+
+## Endpoint correction
+
+The first version of this note incorrectly said that both branches tie at
+q=1 for every m. Knowing the final exchange eliminates the stopping loss
+but does not eliminate the second pivot's fixed four for m≥1. The corrected
+endpoint agrees with both the conditional sums and the Bellman recursion.
+It changes no interval, table, optimum, or result for 0<q<1.
 
 ## Replay
 

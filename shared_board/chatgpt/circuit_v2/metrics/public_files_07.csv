@@ -1,4 +1,7 @@
 path,bytes,git_blob
+metrics/treble_role_001.csv,1316,a3552b0d03fbebfe8e10053cd926a44dda77d57c
+metrics/treble_runs_001.csv,1625,d87dfa432cae3e463eec6ed4384f4cd8e4e3bc95
+metrics/treble_single_changes_001.csv,131,117d55cd4e69e6a9dde1c6bde147cbd6db02f80c
 metrics/treble_singles_001.csv,24742,0fe2c10fa8d56df5b74677e10396e6c3d8f7922c
 metrics/treble_solo_001.csv,760,2167f64d1044c87071a8c534fd26371aa610bb91
 metrics/treble_steps_001.csv,162321,40c6547397ffb3c9ee3f62944f05e16290aa0db9

@@ -21,6 +21,11 @@ def slope(m,w):
 
 class TestWindows(unittest.TestCase):
     def test_bellman(self):
+        _,certain=s.dynamic(F(1))
+        for m in range(20):
+            expected=(0,4 if m else 0)
+            self.assertEqual(certain(m),expected)
+            self.assertEqual(tuple(s.date_sum(e,m,F(1)) for e in (1,2)),expected)
         for q in (F(1,20),F(3,7),F(17,30),F(9,10)):
             _,both=s.dynamic(q)
             for m in range(9):

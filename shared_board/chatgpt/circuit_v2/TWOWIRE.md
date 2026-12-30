@@ -75,7 +75,13 @@ Next place all 2h+1 protected sums and the following 2h−3 unprotected sums on 
 
     x1+x2, ..., x1+xh, x2+xh, ..., x(h−1)+xh.
 
-This is a chain of 4h−2 mutually separated points after sorting. Each consecutive difference consumes at least one. The total unused length, including the two outside intervals, is 2D−(4h−3)<7. When r>0 one has x1=0 and exactly r−1 sums in this chain below A+x1. Also A≥2r−2. Indeed the r points below A and their reflections about A/2 lie in [0,A]. By the condition on A+x1 a pair can conflict only when a point and its **own** reflection are less than one apart. This accounts for at most one deletion. At least 2r−1 separated values remain, proving the bound. So the unused length up through A+x1 is at least r−1. The reflected argument gives at least z−1 at the high end if z>0. These intervals are disjoint, since A+x1<B+xh. If one group is empty we can still use its trivial lower bound −1. Hence h−w−2<7 and h≤w+8. Together these estimates give h≤11. Thus D≥2h+2 whenever q≥14.
+This is a chain of 4h−2 mutually separated points after sorting. Each consecutive difference consumes at least one. The total unused length, including the two outside intervals, is 2D−(4h−3)<7. When r>0 one has x1=0 and A≥2r−2. Indeed the r points below A and their reflections about A/2 lie in [0,A]. By the condition on A+x1 a pair can conflict only when a point and its **own** reflection are less than one apart. This accounts for at most one deletion. At least 2r−1 separated values remain, proving the bound.
+
+If 0<r<h, exactly r−1 sums in this chain fall below A+x1. These are the terms x1+xi with i from 2 to r. In particular xh>A ensures that no terms from the other end of the chain are counted. The unused length up through A+x1 is therefore at least r−1. The reflected argument gives at least z−1 at the high end if z>0. These intervals are disjoint, since A+x1<B+xh. If one group is empty we can still use its trivial lower bound −1. Hence h−w−2<7 and h≤w+8. Together these estimates give h≤11 in this case.
+
+If r=h, then xh<A and we must allow extra sums below A+x1. The 2h separated sums A+xi and B+xi lie in [A,B+xh]. Consequently A−xh≤B−(2h−1)<3. Any extra term xi+xh below A must obey xi≤A−xh−1<2, since A+x1 is protected. At most x2 qualifies among i≥2. Thus at most h sums lie below A, so the unused length up to A is at least A−h≥h−2. It is less than seven, forcing h≤8. Reflection includes the case z=h. In all cases D≥2h+2 whenever q≥14.
+
+Proof history. This final paragraph accounts explicitly for the case in which the two protected points lie on the same side of all the other points. The first archive of this note counted only r−1 terms below A+x1 even in that case. The bound, computer certificate and codebooks are unchanged.
 
 ### Finite part
 

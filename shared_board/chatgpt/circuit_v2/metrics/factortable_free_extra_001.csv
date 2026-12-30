@@ -1,0 +1,9 @@
+table,seed,arm,step,split,panel,side,early_low,early_high,low,high,gap,rows,cols,prefixes,w_p,w_r,buckets,relax,limit,proof
+193051,72011,permute,32000,random,p,max,128,140,128,128,0,snsklbjfnqvspbrg.rbuunkr,ifkheswcknnefbfm.mqdnsmp,40,128,10,82,804,9100,ab9a07c750b0860ae1622838367a1db8848bece36740c2abdd2711522d380bfa
+193051,72011,rule,8000,random,p,max,101,114,101,101,0,drctddjfnnisvngd.rfuuplq,tnkfehwchgvekihm.sdmmske,41,101,5,167,2116,9100,d60f59269b770c94ba2ab5ad4f7e56c08c76830adc535bd11b63050565c6bccf
+193051,82013,permute,32000,random,p,max,122,133,122,122,0,dlarnaritqmsntpd.ruuuuwg,pncuooothgrekiro.pkcnnku,42,122,6,81,1134,9100,ef892b2515e25dc2dd188c1546e531528c17b026b28798b94a9941c2397b24ef
+507667,72011,rule,8000,random,p,max,105,114,105,105,0,slpifasnhgoqvrin.orstnbw,ojophbsvgrlarvkm.lqsviro,43,105,5,52,551,9100,1ef989c2107517b325e2dd4f600a2d3e7e088152fc55b6b3e88e9cf6dd164ac0
+507667,82013,rule,32000,random,p,max,131,145,131,131,0,nfnifminshfkfrin.mmangvg,fhhqvnpjorlbfave.hqsgcda,41,131,26,7,599,9100,1d4d06e3185aa05ca3ff7dffd61bfc9bea39fa454897ea6b105171df4e2c37f3
+507667,92033,rule,32000,random,p,max,113,131,114,114,0,aluhatmehgoqptug.nvgcuhw,sskqhknvhrlbbpsm.lqivvjw,40,114,22,465,6249,9100,1b8af743fed5515499c7f1590b662a6dfeea9844ce417844a4b9d96d01a18a2f
+820993,72011,rule,32000,random,p,max,155,169,155,155,0,mcdpffupdtlruooe.pqmvdva,wafcdflckrrkrlkk.rlojgam,38,155,35,48,2369,9100,26a8fe295fcb5d7085309c0f8f2b1dba36be433cab7e02ee171e8c852c3a1905
+820993,92033,rule,32000,random,p,max,113,129,113,113,0,ikdjduonjtltwwsb.npmsaiu,waradeutarhtrlgq.ulclwhl,42,113,15,40,1485,9100,699a9153563f9c41b5039abf4c2622cc37e501a0a65b815f2fcf01b5633181a1

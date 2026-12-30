@@ -60,3 +60,14 @@ python -I -B -c "import os,sys,unittest;sys.path.insert(0,os.getcwd());unittest.
 ### Further search on the eight incomplete intervals
 
 After recording these initial intervals, keep all decisions and refine just the eight unresolved maxima. Reuse the same implementation, sweeps and order. Raise the node cap to 9,100 for these cases only. Intersect bounds with the earlier intervals, retain the original table, and run the extended checks in both job orders within the same cost ceiling. The script is [freedonor_refine.py](freedonor_refine.py). No model is retrained or queried.
+
+### Extended results
+
+The [eight additional searches](metrics/factortable_free_extra_001.csv) closed all eight initial intervals. All **576** extrema are now certified, with the initial partial answers retained. In seven cases the original lower witness for a maximum was tight. For table 507667, start 92033, cyclic training with decay, random split, 32,000 steps, the original interval 113–131 closed at 114. That search needed 6,714 of 9,100 allowed nodes. This changed no primary decision. The extended forward run took 541 seconds and the reverse run 564 seconds. They agreed. Run the following after the first searches. Use separate processes.
+
+```text
+python -I -B freedonor_refine.py
+python -I -B freedonor_refine.py --reverse
+```
+
+The [source budget analysis](PREFIXCOST.md) asks why relaxing the global constraint matters. Unavailable edges are necessary for four failures but not the fifth.

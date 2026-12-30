@@ -457,6 +457,93 @@ def singles():
     return data
 
 
+def progress():
+    saved=index("free_extrema","table seed arm step split panel side")
+    labels={"rule":"Cyclic", "permute":"Permuted"}
+    data=[]
+    for q in grid.load("free_extra"):
+        t,s,h=int(q["table"]),int(q["seed"]),int(q["step"])
+        z=saved[t,s,q["arm"],h,"random","p","max"]
+        assert z["low"]==q["early_low"] and z["high"]==q["early_high"]
+        assert q["low"]==q["high"]==q["w_p"]
+        budget=int(q["buckets"])+int(q["relax"])
+        assert budget<=int(q["limit"])
+        data.append([label(t,s),labels[q["arm"]],f"{h:,}",q["early_low"],
+                     q["early_high"],q["low"],q["w_r"],f"{budget:,}"])
+    assert len(data)==8
+    return data
+
+
+def prefixgraph():
+    z=index("prefix_graph","table")
+    assert len(z)==3
+    rows=[]
+    for j,t in enumerate(fc.TABLES,1):
+        w=z[t,]
+        k=[int(w[a]) for a in ["edges","allowed","possible","allowed_choices","coextend"]]
+        n,c,r,i,b=k
+        assert i<=r and b<=i and c<=n
+        rows.append([f"T{j}",str(c),str(n-c),f"{r:,}",f"{i:,}",f"{b:,}",f"{i-b:,}"])
+    return rows
+
+
+def prefixcosts():
+    z=index("prefix_budget","table seed mode")
+    v=index("free_cells","table seed arm step split")
+    b=index("trans_scores","table seed arm step split")
+    assert len(z)==23
+    out=[]
+    for t,s,name in combinations():
+        k=t,s,"permute",8000,"physical"
+        d=z.get((t,s,"budget"))
+        edge=z[t,s,"edge"]
+        pair=z[t,s,"pair"]
+        levels=[int(v[k]["p_min"]),int(edge["w_p"]),int(pair["w_p"]),int(b[k]["p_min"])]
+        assert levels==sorted(levels)
+        assert edge["high"]==edge["low"]==edge["w_p"]
+        assert pair["high"]==pair["low"]==pair["w_p"]
+        assert int(pair["unseen_pairs"])==0
+        assert (d is not None)==(levels[0]<225)
+        if d:
+            assert d["high"]==d["low"]==d["prefixes"] and int(d["w_p"])<225
+            suffix=multi(d,"prefixes w_p w_r nodes")
+        else:
+            suffix=["–"]*4
+        out.append([name,*map(str,levels),*suffix])
+    return out
+
+
+def supportmap():
+    """One exact 35-prefix witness after changing two row choices.
+
+    A/B/C/D = unused source, row only, column only, both.
+    E/F/G/H = taught success/error and reserved success/error.
+    """
+    import freedonor_verify as readout
+    import prefixcost_support as support
+    from collections import Counter
+    h=("820993","72011","permute","8000","physical")
+    z=next(r for k,r in readout.grids() if k==h)
+    p,r,idx,x,y=readout.inputs(h)
+    m=list(idx)
+    cols=grid.decode("jqvgjknvdeoiuwos.nkmsdnr",23)
+    rows=grid.decode("qlbipfldverasgkd.bwplmtn",23)
+    u=[idx[i,j] for i,j in enumerate(cols)]
+    v=[idx[i,j] for j,i in enumerate(rows)]
+    allow=support.support(23,m)
+    assert all((u[i],v[j]) in allow for i,j,_ in p+r)
+    a = [[""]*23 for i in range(23)]
+    for k,(i,j) in enumerate(m):
+        a[i][j]="ABCD"[(k in u)+2*(k in v)]
+    for panel,letters in ((p,"EF"),(r,"GH")):
+        for i,j,label in panel:
+            assert not a[i][j]
+            a[i][j]=letters[int(z[u[i]][v[j]]!=label)]
+    result=["".join(w) for w in a]
+    assert Counter("".join(result))==dict(zip("ABCDEFGH",(80,12,12,11,224,76,6,108)))
+    return result
+
+
 def exhibit(extended=True):
     out=dict(arms=inputs(),params=parameter_table(),legacy=legacy(),geometry=geometry(),
              singles=singles(),primary=main_scores(8000),sensitivity=panelcheck(),
@@ -467,13 +554,14 @@ def exhibit(extended=True):
              rulepanels=traces(),matchbars=matchbars())
     if extended:
         out.update(freeranges=freeranges(),freecontrols=freecontrols(),
-                   freecheck=freecheck(),freegaps=freegaps())
+                   freecheck=freecheck(),freegaps=freegaps(),progress=progress(),
+                   prefixgraph=prefixgraph(),prefixcosts=prefixcosts(),supportmap=supportmap())
     return out
 
 
 def compare(obj, path):
     doc=json.loads(path.read_bytes())
-    fields={"rulepanels":"traces","matchbars":"ranges"}
+    fields={"rulepanels":"traces","matchbars":"ranges","supportmap":"gridcode"}
     assert set(doc)-set(obj)=={"rectstates","bankmatch"}
     for label,values in obj.items():
         expected=doc[label][fields.get(label,"data")]

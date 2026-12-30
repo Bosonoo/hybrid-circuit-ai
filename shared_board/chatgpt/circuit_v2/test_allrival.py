@@ -80,6 +80,26 @@ class TestMark(unittest.TestCase):
             self.assertEqual(u,(7*t-2)/6)
             ar.certify(w,3,p,t,u)
 
+    def test_read_and_projection(self):
+        for j in range(20,31):
+            t = F(j,60)
+            _,rows,u = ar.special((2,1),t,F(1,16),3)
+            hit = tuple(tuple(c[i] for i in (0,1,3)) for c in rows)
+            v = (3*t-1)/2
+            self.assertEqual(hit,((t,0,0),(0,t,0),(v,v,t)))
+            read = ((1-t)/2,(1-t)/2,t)
+            projection = (t,t,1-2*t)
+            dot = lambda a,b:sum(r*s for r,s in zip(a,b))
+            self.assertEqual(u,t*t)
+            self.assertTrue(all(dot(read,col)==u for col in zip(*hit)))
+            self.assertTrue(all(dot(projection,row)==u for row in hit))
+            self.assertTrue(all(dot(read,col)>=u for col in zip(*rows)))
+            if t>F(1,3):
+                self.assertLess(dot(projection,list(zip(*hit))[-1]),u)
+            if t==F(2,5):
+                self.assertEqual(dot(projection,list(zip(*hit))[-1]),F(2,25))
+                self.assertEqual(u,F(4,25))
+
     def test_invalid(self):
         for w in ((),((0,1),),((1,1),(1,1)),((1,1),(1,))):
             with self.assertRaises(AssertionError):

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • ALLRIVAL proof correction
+
+Correct [Section 6](ALLRIVAL_PROOF.md) of the three-mark example. The projection weights are (t,t,1−2t) but the read on the rows is ((1−t)/2,(1−t)/2,t). At t=2/5 using the projection on both sides fails. The code computed the two prices with linear programs and never used that sentence to calculate them. All result tables and eligibility stay fixed. Added exact checks on both sides of the matrix for 11 levels. Nine tests now pass.
+
 ## 2026-12-30 UTC • SAMEFLOOR result on all six fits
 
 [SAMEFLOOR](SAMEFLOOR.md) verified the 1,691 prior decisions and found 24 positive gains on the 1,443 cases with a positive matched ceiling. Five reached one tenth of it. No gain reached one percentage point. Removing words increased eight raw differences and decreased 39. The small-share prediction held on all six fits. Three decisions required a categorical adjustment to stored probabilities. Reversed replay and a separate regrade agreed. All five tests passed. [Research index](PAPER_STUDIES.md) updated. The [exhibit checker](reader_exhibits.py) reproduces 19 tables and 53 positive values.

@@ -102,7 +102,9 @@ We specify rows by local target mass t and rival masses totaling at most 1−t. 
     (0,         t,          0)
     ((3t−1)/2,  (3t−1)/2,  t).
 
-For both a read and a projection use weights (t,t,1−2t). Multiplication on either side yields t² on the three marked coordinates or rows. Thus the boundary and the small irrational maximizer follow from an explicit bank.
+Use the read weights ((1−t)/2,(1−t)/2,t) on rows and the projection weights (t,t,1−2t) on marks. The read gives t(1−t)/2+t(3t−1)/2=t² at each of the first two marks and t² at the last. The projection gives t² for each of the first two rows and t(3t−1)+t(1−2t)=t² for the third. Thus the boundary and the small irrational maximizer follow from an explicit bank.
+
+**Proof correction.** The first version of this paragraph assigned the projection weights to the read as well. They coincide only at t=1/3. At t=2/5 that choice gives 2/25 on the last mark instead of 4/25. The old probabilities, prices and maximizing argument are unchanged. The calculation of the prices used independent linear programs for the two directions. The revised [unit checks](test_allrival.py) multiply the displayed array on each side.
 
 ## 7. A sufficient test for a given dictionary
 

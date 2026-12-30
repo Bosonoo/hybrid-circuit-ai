@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • INKWIRE | Analytical control and prospective initial weights
+
+[Proof, exact checks and matched comparison](INKWIRE.md). A limiting five-unit parameter construction gives a nonzero alternating coefficient in the two actual analytic update families at every finite order, without training. Zero sets then prove generic nonvanishing over real parameters, even with eventual pairwise ranking failure. Linearized polynomial identity checked in both orders through r=8. New initial-versus-trained predictions fixed before the additional fits. [PINWIRE development coefficients](PINWIRE.md) agree in both orders, 768 terms, all 24 B and C comparisons resolved away from zero, one fit with all four coefficient signs wrong. Keep this exploratory result separate from replication. No rental, no model promotion.
+
 ## 2026-12-30 UTC • SMOOTHWIRE | Exact construction checks and exploratory search
 
 [Construction, proof and commands](SMOOTHWIRE.md). Two enumeration orders, 198,091 six-exchange histograms, 7,950,169,528,574 labelled cases represented at fourteen sites. Positive integer certificates of terminal rank up to five exchanges, failed lower-degree searches kept. Both realizations verified with direct rational arithmetic on 2,619 histories and padding choices. All eight tests pass. This is the noiseless margin calculation. No learned outcomes, owner inputs or spend.

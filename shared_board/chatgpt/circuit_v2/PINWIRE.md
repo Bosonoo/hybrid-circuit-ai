@@ -24,3 +24,16 @@ Let D be 12 times the final state at site 2r minus 12 times that at site 2r+1. P
 ## Resources and reporting
 
 One local CPU job in one thread per calculation, at most four hours per traversal for coefficients and one hour per traversal for finite scores. At most 128 MiB new scratch. Preserve the 17 GiB free-space floor. Run in both orders. No rental or device interaction. Keep model tensors and temporary states local. Release aggregates, per-history decisions, source and verification material sufficient to regenerate all model parameters from the original public synthetic training generator. Do not reinterpret a failure to meet a gate as evidence that the other gate passed.
+
+## First coefficient checks
+
+The development calculations for the six original networks agree in fresh processes in both orders (124.790 and 126.771 seconds). All 768 individual coefficients were inside their interval enclosures in a separate calculation at 88 decimal digits using exponential series followed by long division. The interval proof uses dyadic lower and upper numerators at scale 2^160 and coefficient recurrences from the derivatives of the two nonlinearities. Reversing the order of the history sum can change the final digits of a vanishing decimal contrast. All lower-order intervals contained zero and the independent magnitudes were below 10^(−58). All 24 background gaps and order-r coefficients exclude zero. Five of the six initial study networks have positive contrast at each leading order. Slots seed 1 has a negative leading coefficient at all four orders. These refer to fitted models at update 512. See [INKWIRE](INKWIRE.md) for why even the complete nonzero check can be possible without learning.
+
+An early finite-width cross-check with different SIMD row positions produced final binary64 digits that depended on the batch permutation. For slots seed 1, r=3, n=12, the two mean estimates were 0.0259171269640759 and 0.0259171269640757. No decision changed. The released code evaluates histories one at a time in both orders and checks every destination difference against the separate decimal calculation. The old multiple-row exploratory implementation is excluded from reported gates. The finite runs and new-seed trials are separate.
+
+```
+python -I -B pinwire_certify.py WORK dev
+python -I -B pinwire_certify.py WORK dev --reverse
+```
+
+WORK is the same trusted scratch parent used by the original PAIRWIRE refits. Use the recorded CPU environment. The development series are in metrics/pairwire_pin_dev_terms_001.csv and metrics/pairwire_pin_dev_contrast_001.csv. k means ordinary power coefficient, except that k=−1 in the contrast file records B_r. Decimal numbers are rounded for display after checking. low and high are integer numerators over the common dyadic denominator.

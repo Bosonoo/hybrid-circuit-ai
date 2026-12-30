@@ -8,6 +8,8 @@ These are two analyses of [Archive 190](https://github.com/Bosonoo/hybrid-circui
 
 For the latest reader mathematics, begin with [COATTAIN](COATTAIN.md) for the sharp ratio at a fixed row count, the explicit construction, exact equality test and rational results. [POLYWRITE](POLYWRITE.md) derives the reduction to a common incoming word and the directed audit. [WORDCOVER](WORDCOVER.md) classifies finite dictionaries with unused rivals. The sharp ratio over arbitrary categorical banks can be infinite even for the studied words. The largest measured ratio on the six open readers was only 1.4092. The [exact table](metrics/coattain_summary_001.csv) confirms 1,638 equalities and 53 strict gains among 1,691 admitted decisions. Two gains reached .01, both on one generated spelling.
 
+[SPELLRANGE](SPELLRANGE.md) reverses the problem, maximizing the gain over all incoming spelling dictionaries with each trained bank fixed. A positive difference is impossible for 1,211 of 1,691 eligible targets. [COUNTERNAMES](COUNTERNAMES.md) tests held names crossed with other interruptions. Keep that follow-up separate from the original assignment.
+
 Additional tests use the same environments. To replay from the public records only, in this directory run
 
 ```text

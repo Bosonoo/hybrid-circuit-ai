@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 06:01 UTC • SPELLRANGE result • COUNTERNAMES fixed follow-up
+
+[Exact search over short-string dictionaries](SPELLRANGE.md#results-and-reproduction) gives 480 strictly positive maxima of 1,691 and 223 of at least .01. Both traversals match. This maximizes a threshold gain over possible inputs, with each old bank held fixed. [Fresh transfer test](COUNTERNAMES.md) specifies a new set of names crossed with four existing and four additional interruptions. No new fitting or cost.
+
 ## 2026-12-30 05:46:17 UTC • SPELLRANGE secondary protocol • reverse the extremum
 
 At a fixed trained bank, [optimize over possible dictionaries](SPELLRANGE.md) as an examiner. Check the proposed reduction on synthetic cases before computing new results. Preserve all previous eligibility rules, findings and failures. No new training or spend.

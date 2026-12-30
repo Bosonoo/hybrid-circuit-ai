@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSHADOW exact product limits
+
+[Checks](TILTSHADOW.md) matched the proposed constant on 28 equal-alphabet products and the ternary grid. The one-sided qualification is essential. All four tables reproduced in a second process.
+
 ## 2026-12-30 UTC • TILTSHADOW proof and exact controls
 
 [Proof](TILTSHADOW_PROOF.md) plus [audit code](tiltshadow.py) before measuring. The entropy bound uses a deletion projection. The product example uses a one-sided threshold. Six toy controls passed, including unequal alphabet sizes and ties.

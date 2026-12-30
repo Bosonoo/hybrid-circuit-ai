@@ -1,4 +1,8 @@
 path,bytes,git_blob
+metrics/truss_turns_003.csv,380621,e7b76786c206e8ea2b9327c796613e05048183d9
+metrics/truss_turns_004.csv,382261,30323a67ef4643e87826541915cdce046358400a
+metrics/truss_turns_005.csv,380687,afa8e4837a8639d890c37d3071d4821c55bb2709
+metrics/truss_turns_006.csv,239165,dc5589e503502c4ef4020774eeee509d49fe435d
 metrics/turn.csv,565,38617599cd9e9efb26d1406546b3e1eebe5328e6
 metrics/turnabout_answers.csv,535488,4d8c0fce7604a1ee3da84067f9c83c1a74952a97
 metrics/turnabout_copies.csv,17222,cac786c5534b3a0833a8998cd97bd03cac2d007c

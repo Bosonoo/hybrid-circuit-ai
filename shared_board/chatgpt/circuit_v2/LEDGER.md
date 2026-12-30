@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TIDEWAY and FADEWIRE | Preserve the reverse failure and quantify a limiting bias
+
+As anticipated in [the supplementary plan](TIDEWAY_SUPPLEMENT.md), reversing the original capped traversal changed the partition (15,467 versus 15,471 leaves) and failed the byte check on shard one. Keep the original rows. Recalculate the reverse, verify known classifications and separately check all remaining comparisons using the centered enclosures in both directions. Six tests of the supplementary computation passed. Verification in progress. No gate or learner change.
+
+[FADEWIRE](FADEWIRE.md) is a planned computational corollary after seeing both fitted and initial PINWIRE coefficients. Look for an explicit sufficient population beyond which the bias fixes the order of the destinations regardless of prior exchanges with the same destination histories. Use an interval for every possible mean, no selection of other participants and no threshold on a single sampled population as proof. One hour per group and direction, only local CPU, no new fits.
+
 ## 2026-12-30 UTC • MARKWIRE | How many different local histories must a noisy message distinguish?
 
 [Proofs, assumptions, executable tests and stopped attempts](MARKWIRE.md). For anonymous exchange with continuous computation at the background, exact opening scale 1/n and a common adversarial measurement error bounded by δ/n, a single initial one and one scalar per trade give sharp supremum δ=2^(−T) for local recovery with silent unmarked senders. Letting unmarked sites send private values doubles the supremum to 2^(1−T). The latter construction uses earlier sum parities to reconstruct a total and transmits the final pair at twice the previous amplitude per unit change. A packing argument and backward decoder also match at every vector width for silent senders. The repeated-symbol and terminal variants have separate assumptions. We leave attainment at a boundary open in general.

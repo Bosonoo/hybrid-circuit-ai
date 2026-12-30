@@ -11,3 +11,13 @@ Before seeing the 24 new width certificates we fix a separate supplementary calc
 At a trial interval center c keep, for every intermediate scalar f, an interval for f(c), one for its range, and one for the secant (f(x)−f(c))/(x−c). Linear maps push all three through, omitting the bias on the last. For products write the difference as the sum of each change times the other factor's endpoint average. For the sigmoid use its derivative on the input segment. Intersect the direct enclosure with the center plus (x−c) times the slope enclosure. Dependence on the common x can cancel within a linear combination of slopes. All three calculations use integer rounding outwards on the same grid. Overlap with sampled 78-digit real calculations is an error check. It does not prove a sign.
 
 The separate verifier will preserve uncertainty wherever the budget or these methods do not decide a comparison. It will reject even a single incompatible classification. The input order, count formula, thresholds and reference cases remain fixed. We will report the first negative result even if this method closes all the remaining intervals.
+
+## Traversal log
+
+30 December 2026 UTC. The unmodified development traversal in increasing order finished 30,711 probes on 216 histories by model, keeping 15,467 leaves at 2,131.67 s. The decreasing traversal of the unmodified code had 15,471 leaves at its last model progress record (2,363.163 s) and failed its exact table comparison on the first shard. The discrepancy is retained. We do not certify the first protocol as reproducible in both orders. The four additional leaves were all reported in the seed 2 Tied block by the model progress counts. The source below checks at the level of the individual leaves.
+
+* [Mirror](tideway_mirror.py) uses the original method with reversed traversal. It verifies every complete case and saves every censored case in full.
+* [Secant enclosure](tideway_slope.py) preserves common changes in 1/n and requires the saved signs to agree wherever determined.
+* [Join and report](tideway_cover.py) checks domains and creates a separate supplementary table. [Tests](test_tideway_slope.py) include incompatible observations and positive and negative secant factors.
+
+The first centered forward walk decided the previously censored case on 3,589 leaves using 7,177 probes. Neither this walk nor a single-order mirror is sufficient on its own. Both checks and the reverse centered pass remain required before accepting it.

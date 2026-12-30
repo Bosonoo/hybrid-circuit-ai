@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • FACTORTABLE and the three pre-inspection supplements
+
+[Results, limits and reconstruction](FACTORTABLE_RESULTS.md). All 36 fits completed and replayed. Recombination recovered shuffled taught labels under decay at all three draws, well above matched controls. All 10,039,823 shared monitor matchings met the joint threshold at step 8,000 for all three shuffled decayed starts on their respective tables. Eight of nine structured decayed fits passed the final two-answer transfer criterion. None maintained the stricter practice floor throughout. No companion claim.
+
 ## 2026-12-30 UTC • TILTSPLIT bounds checked through all seventeen products
 
 [Recombination gap](TILTSPLIT.md). Larger blocks strictly improved the one-site certificate on 4,321 of 16,154 fresh cuts and 16,501 of 101,107 retrospective cuts. All 24,415 direct small-case checks agreed. Sorted measurements matched in reverse. The counts are dependent tests of a mathematical result.

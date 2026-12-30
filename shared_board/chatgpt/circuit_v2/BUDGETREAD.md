@@ -37,3 +37,29 @@ At b=1 an incoming mismatch can only be dominated by unit mass of old words matc
 ## A binary check
 
 For a length-L binary target take all old words within k flips, and incoming words with exactly j flips (1 ≤ j ≤ L). Put r = min(k,L−j). At b=1 the largest static price is 1/max(μ,(j−r)/(j+r)). To see this, normalize any nonzero multiplier to a probability vector p. For a fixed set of j incoming flips the least projection of a permitted old word is one minus twice the sum of the largest r weights outside that set. The hardest incoming set removes the j highest weights. In sorted order the sum of weights j+1 through j+r cannot exceed r/(j+r). Equality holds for uniform mass on j+r sites. Maximize the multiplier's scale subject to this worst projection and the positive margin constraint. All component maxima are one. This proves the formula including r=0.
+
+## Results and replay
+
+Both fresh traversals reproduced every [bound and construction digest](metrics/budgetread_bounds_001.csv) and [summary](metrics/budgetread_summary_001.csv). Forward 148.050 seconds. Reverse 132.512 seconds. No paid work. The predeclared zero and positive count tests at μ = 1/4 both hold.
+
+| Initial floor | Required adaptive fraction | Positive separations | At least .10 | Largest separation |
+| --- | --- | ---: | ---: | ---: |
+| 1/4 | 1/2 | 0 | 0 | 0 |
+| 1/4 | 1/3 | 143 | 140 | 2/15 |
+| 1/2 | 1/2 | 0 | 0 | 0 |
+| 1/2 | 1/3 | 0 | 0 | 0 |
+
+Each row represents the same 144 pairs. In the second row, 140 cases have minimum precommitted threshold 1/5 while preserving an adaptive threshold of at least 1/3. All 140 constructed banks attain the initial margin floor exactly. For pairs and original roles (11,1), (11,2), (35,2) and (47,0) the separations are 1/21, zero, 1/12 and 2/33. In the control with floor 1/2 and adaptive requirement 1/3, all comparisons give the predicted zero. The constructed adaptive price meets its imposed ceiling in every row. In general it may fall below it. The follow-up [ROWBUDGET](ROWBUDGET.md) determines how many rows the strongest 140 results actually require.
+
+With a clean LF checkout, run the following in this directory. No old model files or external libraries are needed. To display a particular witness use the example flag and input number 3 × zero-based pair + original role, without the write flag. Lifts are integer numerators followed by a common denominator, in the ordering printed by the command. The row for a given incoming atom uses those coefficients divided by b.
+
+```text
+python -I -B test_budgetread.py
+python -I -B budgetread_study.py
+python -I -B budgetread_study.py --reverse
+python -I -B budgetread_study.py --example 51
+```
+
+## Extending to all levels
+
+For a fixed floor, let f(θ) be the minimum precommitted threshold for banks meeting adaptive level θ, for θ from μ/(1+μ) to 1/2. Over the same banks with the margin constraint alone, the maximum possible absolute difference equals the maximum of θ−f(θ). Every bank supplies its own adaptive threshold as a candidate θ. Conversely, each θ is met or exceeded at a bank attaining f. Compactness and the positive margin give existence. On a grid containing both endpoints with largest spacing δ, the largest grid separation is at most δ below the true maximum. Round any optimum down to the grid. The first term decreases by at most δ and the weaker constraint cannot increase f. The data above use just the two stated levels. They are not a dense grid evaluation.

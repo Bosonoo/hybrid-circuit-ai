@@ -157,6 +157,34 @@ def restriction():
     return {"sourcecost":out}
 
 
+def positive_margin():
+    records = read("budgetread_bounds")
+    data = []
+    for r in read("budgetread_summary"):
+        c = [v for v in records if (v["mu"],v["b"])==(r["mu"],r["b"])]
+        gaps = sorted(F(v["gap"]) for v in c)
+        assert len(gaps) == 144
+        high = 1/(1+F(r["b"]))
+        floor = F(r["mu"])
+        assert all(F(v["theta"])==high and F(v["low"])==high-F(v["gap"]) for v in c)
+        maximum = high-floor/(1+floor)
+        counts = [gaps.count(0),sum(v>0 for v in gaps),sum(v>=F(1,10) for v in gaps),
+                  gaps.count(maximum)]
+        assert counts==pick(r,"zeros positive tenth full")
+        data.append([r["mu"],r["theta"],*counts,str(max(gaps))])
+    markers = read("rowbudget_counts")
+    outs = read("rowbudget_obstructions")
+    s = []
+    for r in markers:
+        if r["min_rows"]=="3":
+            m = [q for q in outs if (q["pair"],q["role"])==(r["pair"],r["role"])]
+            cap = max(F(v["midpoint"]) for v in m)
+            n,k = pick(r,"supports survive")
+            assert k == len(m)
+            s.append([r["pair"]+" / "+r["role"],n,n-k,k,str(cap)])
+    return {"floor":data, "lines":s}
+
+
 def normalized(table):
     def cell(x):
         x = str(x).replace("−","-").replace(",","")
@@ -174,7 +202,7 @@ def main():
     p.add_argument("--check",type=Path,help="manuscript figures.json file to compare")
     p.add_argument("--show",action="store_true",help="display machine-readable exhibit rows after summary")
     opts = p.parse_args()
-    tables = {**examples(),**trained(),**followups(),**inverse(),**restriction()}
+    tables = {**examples(),**trained(),**followups(),**inverse(),**restriction(),**positive_margin()}
     points = timing()
     assert sum(int(r[1]) for r in tables["sourcecost"]) == 144
     assert sum(int(r[2]) for r in tables["sourcecost"]) == 1691

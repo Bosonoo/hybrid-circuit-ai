@@ -1,4 +1,6 @@
 path,bytes,git_blob
+metrics/lacquer_contacts_034.csv,75633,fe5733604561c0f2eb1d0fb304d0500b208e5df6
+metrics/lacquer_contacts_035.csv,75394,eac3baa00756eb5a20b1a8a2b12f176f1abba327
 metrics/lacquer_contacts_036.csv,75669,dca55b6fb8acdce2a6adb987b18c128f83950231
 metrics/lacquer_contacts_037.csv,73754,048b8e4bb2828a9adda00b2ebe96eef5569cbbc1
 metrics/lacquer_contacts_038.csv,73200,ade259603da3f66ea892775bbc104a81da397670
@@ -4997,5 +4999,3 @@ metrics/parlance_changes.csv,10880,53ce35994b9ef8474d272d8cedaf873a82c4d717
 metrics/parlance_diagnosis.csv,614,8c4169fe8a69953bfe43b67855cda1a6881330a1
 metrics/parlance_gates.csv,361,f7d242e9a11207095539a699f95523908334e7bd
 metrics/parlance_panels.csv,30790,d98c7234dce785dd79ece2cfd21fa870447f0ba7
-metrics/parlance_receipts.csv,36570,10063dce67efd4015576f666df8fa25106239b87
-metrics/parlance_rows_1.csv,131988,1af168458ae7d4c8c3f6e52664e8bb950b50c1fc

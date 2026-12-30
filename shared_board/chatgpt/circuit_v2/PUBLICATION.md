@@ -2,6 +2,10 @@
 
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
+## Archives 204–206 • 30 December UTC
+
+[Positive initial margins](BUDGETREAD.md) and [a short verification of the smallest bank sizes](ROWBUDGET.md) use public word codes. The [independent arithmetic checker](rowbudget_proof.py) has no model dependency. See also the [planned control](LABELDOOR.md) and [tests of the control](test_labeldoor.py) for the state exchange study. Its cohort remains in training.
+
 ## Archives 192–203 • 30 December UTC
 
 [Reader analysis and controls](PAPER_STUDIES.md) extend the open reconstruction to independent questions, exact change bounds and source restrictions. All six reader fits have reverse checks. The new [factor exchange study](FACTORTABLE.md) is fitting, with [single-block](BLOCKSWAP.md) and [discrete-answer](LABELDOOR.md) controls planned. None of its prospective results are in this cutoff. Scope is the recorded project research and public reproduction files. The earlier inventory of unavailable private sources still applies. No external submission.

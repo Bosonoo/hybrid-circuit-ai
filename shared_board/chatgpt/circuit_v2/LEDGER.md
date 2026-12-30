@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 06:49 UTC • BUDGETREAD and ROWBUDGET • LABELDOOR methods
+
+Both [positive-margin runs](BUDGETREAD.md#results-and-replay) agree on 576 comparisons. A retrospective [minimum-row analysis](ROWBUDGET.md) uses the same sources. Verified [1,667 two-row inequalities](metrics/rowbudget_duals_001.csv) and [220 other exclusions](metrics/rowbudget_impossible_001.csv) independently. The [arithmetic checker](rowbudget_proof.py) and [six tests](test_rowbudget.py) pass. Retained both early failed assertions and explanations in the study note. [Discrete donor comparison](labeldoor.py) has [five passing tests](test_labeldoor.py) on toys including exhaustive lookup rules. No scores opened from the new training cohort. All local.
+
 ## 2026-12-30 06:33 UTC • BUDGETREAD methods and endpoint clarification
 
 [Exact frontier and proof](BUDGETREAD.md#exact-frontier-at-a-specified-adaptive-level). The μ = 1/2 control compares a requirement with an optimized guarantee. A particular bank can exceed the requirement, as shown by a two-site example in the [clarification](BUDGETREAD.md#clarification-of-the-endpoint). [Solver](budgetread.py), [replay](budgetread_study.py) and [four tests](test_budgetread.py) cover 544 exhaustive small cases and 280 binary comparisons. No result on the 144 original pairs has yet been computed.

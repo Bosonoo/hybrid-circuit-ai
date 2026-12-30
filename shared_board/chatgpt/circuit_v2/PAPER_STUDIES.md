@@ -12,6 +12,8 @@ For the latest reader mathematics, begin with [COATTAIN](COATTAIN.md) for the sh
 
 On four additional interruptions, [COUNTERNAMES](COUNTERNAMES.md#results-and-replay) found seven threshold gains of at least .01 among 6,764 eligible repeated branches. With independent reads at each site, 5,249 of 5,289 strict losses were still excluded. The two fresh traversals agreed. [SOURCEHULL](SOURCEHULL.md#results-and-replay) fixes both texts. Of 144 input pairs, 116 impose a finite ratio and 28 allow arbitrarily large ratios. The six actual readers attained at most 1.02564 on the latter inputs. See [all article tables and plot values](reader_exhibits.py).
 
+[BUDGETREAD](BUDGETREAD.md#results-and-replay) adds a floor on initial readability. With margin at least 1/4, 140 of 144 word-set pairs admit simultaneous thresholds 1/5 precommitted and 1/3 adaptive. [ROWBUDGET](ROWBUDGET.md) gives a solver-free verification of which pairs can attain this separation. Two rows suffice for 137 and three are necessary on three more. The target and both word sets are known when constructing these examples. They do not measure trained performance.
+
 Additional tests use the same environments. To replay from the public records only, in this directory run
 
 ```text
@@ -24,9 +26,15 @@ python -I -B wordcover.py
 python -I -B test_heavyrows.py
 python -I -B heavyrows.py
 python -I -B heavyrows_sparse.py
+python -I -B spellrange_grade.py
+python -I -B counternames_grade.py
+python -I -B sourcehull_study.py
+python -I -B budgetread_study.py
+python -I -B rowbudget_proof.py
+python -I -B reader_exhibits.py
 ```
 
-For a full check of the weights perform the reader rebuild below and follow the reproduction sections in the four method reports, including [HEAVYROWS](HEAVYROWS.md). In all timing comparisons a recovered string here means mathematical feasibility under an unrestricted convex read. The learned network may still choose the wrong read or action. Independent cells, model inputs and intermediate checkpoint files are outside this distribution.
+For a full check of the weights perform the reader rebuild below and follow the reproduction sections in the individual method reports, including [HEAVYROWS](HEAVYROWS.md). In all timing comparisons a recovered string here means mathematical feasibility under an unrestricted convex read. The learned network may still choose the wrong read or action. Independent cells, model inputs and intermediate checkpoint files are outside this distribution.
 
 ## How much did the memory have to change?
 

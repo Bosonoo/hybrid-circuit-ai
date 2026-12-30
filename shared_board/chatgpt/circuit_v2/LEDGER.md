@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAIRWIRE | When the last two uses cannot benefit from feedback
+
+[Two-use criterion and local version](PAIRWIRE_TAIL.md) and [fixed-budget asymptotic constants](PAIRWIRE_FRONTIER.md). At n≥100R two scalar uses are possible exactly when the earlier scalar count reaches n, even adaptively. A calibrated repeated-address construction matches a finer converse at fixed d. At n=256, R=2 and δ=2^(−40), exactly four uses without adaptation and three with it. Exact interactive lengths on 94 of 128 settings, remaining bounds reported. First checks corrected an omitted edge in the expected graph. Strict geometric spacing is needed in the converse check. Earlier example at L=G−1/65,536 now has bounds three to six. Both enumeration orders reproduced the evidence. Zero training, rental, data acquisition or hardware claims.
+
 ## 2026-12-30 UTC • PAIRWIRE | Reapplying the digit test on classes
 
 [Construction and independent checks](PAIRWIRE_CASCADE.md). At k+1 ≤ q, k+3 scalar uses suffice in three batches. The overhead bound holds throughout the open gap at large n for fixed R. At n=256 and the same noise, eleven necessary without feedback, seven sufficient with one feedback step and six with two. The last two are upper bounds. 13,325,966 enumerated paths including repeated cutoff vectors on 52 settings. Nine more settings check only the class transitions. Same evidence in both traversal orders in 36.6485 and 37.1695 CPU wall seconds. A third batch is more expensive on 10 of the 61 settings. No new fitting or spend.

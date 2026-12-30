@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • RIDGEWIRE | Sharp closed error bands for P at least seven
+
+The exchange theorem now covers all k,m with P=floor(2^(k/m))≥7, including examples outside the even division in GRIDWIRE. Two erasures established from just three earlier dates give space to separate touching intervals. Variable idle sends need a public total. See [proof, assumptions, commands and exclusions](RIDGEWIRE.md). On 3,632 finite evaluations with repeated controls, all 142,080 scores agreed with actual swaps under exact rational perturbations. Both traversals matched all four tables. Nine unit tests passed. P=1 fails. The earlier divisible cases stand. No claim of a general solution at smaller P, no trained model change, no rental.
+
 ## 2026-12-30 UTC • WEIGHWIRE and TILTWIRE | The first-size change of sign fails to repeat
 
 [Protocol](WEIGHWIRE.md) · [Results, reproducibility and precision differences](WEIGHWIRE_RESULTS.md) · [Execution law](TILTWIRE.md). Both fitting directions matched on all 72 new learners. Both scoring directions matched. The independent count recovered all 216 size comparisons and 2,376 intervention points. For the 36 new Tied fits the registered changes are both positive, +1.929 points on complete types and +3.074 among movers at first failure. This holds in sign for every positive common execution probability. At fixed fourteen the signs are opposite, a secondary result only. The original twelve Tied starts keep their adverse conditional result. All precision disagreements are retained. One original six-site single-precision decision differed from the double-precision result. Neither was correct. A full and a grouped binary32 follow-up found seven and eight ordinary letter differences respectively across 19 sizes, with no change of first loss or primary contrasts. [Separate numerical audit](GAPWIRE.md) in progress. Local CPU only, no paid work.

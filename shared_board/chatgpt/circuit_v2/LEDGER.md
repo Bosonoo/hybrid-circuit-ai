@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 05:46:17 UTC • SPELLRANGE secondary protocol • reverse the extremum
+
+At a fixed trained bank, [optimize over possible dictionaries](SPELLRANGE.md) as an examiner. Check the proposed reduction on synthetic cases before computing new results. Preserve all previous eligibility rules, findings and failures. No new training or spend.
+
 ## 2026-12-30 05:30:23 UTC • WORDCOVER result • dictionary bound contrasted with observed deposits
 
 [All 144 synthetic targets](WORDCOVER.md#results-and-reproduction) admit unbounded ratios with two constructed rows. The largest measured ratio on open fits was about 1.409, only one spelling cleared the practical threshold. Verified signed programs, 764 small dictionaries, code reconstruction and joins. No additional model or charge.

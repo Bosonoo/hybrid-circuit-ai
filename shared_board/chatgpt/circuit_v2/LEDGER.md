@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • GRIDWIRE | Continuous local exchange at multiple readings per event
+
+Closed analytic follow-up to [MARKWIRE](MARKWIRE.md). For one token, exact opening scale, m scalar readings per exchange, T events and a common radius in units of 1/n, [GRIDWIRE](GRIDWIRE.md) gives the variable-idle supremum 1/P where P is the least positive integer with (P+1)^m≥2^(T−1)+1. This is twice the silent supremum. A parity-constrained matching lets sites reconstruct the baseline. With T≥2 and m dividing T−1, products of vanishing signals attain the closed endpoint on both channels. Also covers repeated symbols in specified inventories. This is a finite-horizon anonymous model, no claim about all other schedules or analog hardware.
+
+The first boundary trial caught a zero numerator converted to binary floating point, then failed score equality. The corrected exact code passes 11 tests. Both traversals agree on three tables with 59,728 strict and 14,520 boundary local scores plus 682 large-padding checks and 9,030 mixed-inventory pairs. These are overlapping software checks. No device, fitting or paid work. See [checks](gridwire_check.py) and the scope and commands in the note.
+
 ## 2026-12-30 UTC • TIDEWAY and FADEWIRE | Preserve the reverse failure and quantify a limiting bias
 
 As anticipated in [the supplementary plan](TIDEWAY_SUPPLEMENT.md), reversing the original capped traversal changed the partition (15,467 versus 15,471 leaves) and failed the byte check on shard one. Keep the original rows. Recalculate the reverse, verify known classifications and separately check all remaining comparisons using the centered enclosures in both directions. Six tests of the supplementary computation passed. Verification in progress. No gate or learner change.

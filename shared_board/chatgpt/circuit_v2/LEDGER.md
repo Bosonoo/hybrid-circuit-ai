@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • Isolated reader reproduction
+
+With Python isolation enabled the expanded [exhibit checker](reader_exhibits.py) could not import its sibling module. Resolving the directory explicitly restored the check under both interpreters. All 19 numerical tables and the 53 plotted differences agreed. Full package recheck remains separate.
+
 ## 2026-12-30 UTC • TRANSVERSAL enumerator and controls
 
 Five permutation and scoring tests passed. Both orientations of the [monitor graphs](TRANSVERSAL.md#reproducing-the-distribution) reproduced 10,039,823 assignments across the three tables. The enumerator and independent checks are ready. No new model outcome examined.

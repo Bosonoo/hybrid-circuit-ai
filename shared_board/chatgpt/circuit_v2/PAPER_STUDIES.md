@@ -44,7 +44,7 @@ For a full check of the weights perform the reader rebuild below and follow the 
 
 [ALLRIVAL](ALLRIVAL.md) removes every interfering word that preserves even one target symbol. Its [upper bound and construction](ALLRIVAL_PROOF.md) give exact maxima on all 138 nonempty restricted dictionaries when the old bank is allowed to vary. [SAMEFLOOR](SAMEFLOOR.md) compares the six open fits at their own initial margins. Even though 1,443 decisions had positive ceilings, the actual banks had a positive difference in 24, reaching a tenth of the limit in five. This is a comparison of optimal reads allowed by their banks. It gives no credit for an autonomous answer.
 
-The [exhibit checker](reader_exhibits.py) regenerates the numerical tables from public files. The high-precision constructions, replay details and failures are in the separate protocols linked above.
+The [exhibit checker](reader_exhibits.py) regenerates the numerical tables from public files. The first isolated package check after adding SAMEFLOOR stopped at a missing local module on the search path. The script now resolves siblings from its own directory under isolated Python. Both local interpreters matched every table cell and 53 observations in the plot. No score changed. The high-precision constructions, replay details and failures are in the separate protocols linked above.
 
 ## How much did the memory have to change?
 

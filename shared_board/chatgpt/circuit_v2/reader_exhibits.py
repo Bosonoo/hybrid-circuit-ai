@@ -10,8 +10,11 @@ from statistics import median
 import argparse
 import csv
 import json
+import sys
 
 HERE = Path(__file__).resolve().parent
+# Register only this script directory, including with python -I.
+sys.path.insert(0, str(HERE))
 MODES = ("both","local")
 NAMES = ("Simultaneous","Sequential")
 RUNS = [(m,str(i)) for m in MODES for i in (1,2,3)]

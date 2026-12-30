@@ -2,6 +2,10 @@
 
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
+## Archives 207–216 • 30 December UTC
+
+[Manuscript studies](PAPER_STUDIES.md) now cover [continuous protection](LOSSPACK.md), [case certificates](GAPCURVE.md), [all-symbol changes](ALLRIVAL.md), [the corrected proof](ALLRIVAL_PROOF.md) and [matching margins](SAMEFLOOR.md). The article contains 19 numerical tables for this analysis. [Their reconstruction](reader_exhibits.py) has been tested in isolated Python after fixing a local import. The 36 prospective fits are still under way. [TRANSVERSAL](TRANSVERSAL.md) will reuse a common set of prefixes through all questions. This archive contains the instructions, enumerator and pretests. Its two complete assignment counts use only known input geometry. No fit outcomes have been read yet.
+
 ## Archives 204–206 • 30 December UTC
 
 [Positive initial margins](BUDGETREAD.md) and [a short verification of the smallest bank sizes](ROWBUDGET.md) use public word codes. The [independent arithmetic checker](rowbudget_proof.py) has no model dependency. See also the [planned control](LABELDOOR.md) and [tests of the control](test_labeldoor.py) for the state exchange study. Its cohort remains in training.

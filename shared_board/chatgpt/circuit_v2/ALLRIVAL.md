@@ -29,3 +29,9 @@ Predict the size test and matching construction certify the proposed maximum on 
 ## Independent checks and limits
 
 Exercise one-letter and binary controls. Verify the claims on explicit banks for multiple row and position counts. Include all 511 nonempty subsets of the 3×3 two-position all-change dictionary, using exact arithmetic at sampled rational requirements. Test the small special case beyond merely evaluating one maximizing example. Include demand for a positive floor. Allow at most two local CPU hours for the new experiments and at most 100 MiB of new files. No training, private or sealed items, rentals, or changes to previous outcomes. Stop and report any failed inequality before proceeding.
+
+### Initial construction failure and correction, before a complete table
+
+The first traversal stopped on zero-based case 5 (account 1, role 2) with two words, five positions and two marks. The implementation put the residual on a single rival even at an unmarked position. In position 3, rival 1 then tied the target in every row. The bank failed the stipulated **initial** margin. No file of measurements had been written. The marks were (0,5) and (1,5). The failing construction is retained as a regression check.
+
+Keep all earlier inputs and gates. At every unmarked position make all comparisons equal to t by assigning target mass t and sharing the residual uniformly over all letters including the target. Keep the earlier rule on marked positions for at least two marks. For a single mark use the same uniform allocation at all positions, because the intended gain and the upper bound for a singleton are zero. Report singleton controls separately. Recheck both the initial and protected margins from the probabilities.

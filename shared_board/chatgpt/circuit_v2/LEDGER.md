@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SLICESHIFT proof and independent controls
+
+[Two rounded overlaps](SLICESHIFT_PROOF.md) with a shared affine correction and a denominator-independent fourth-moment estimate. The [audit](sliceshift.py) preserves both inapplicable and usable finite cases. Three toy checks passed.
+
 ## 2026-12-30 UTC • SLICESHIFT rounding question
 
 [Post-analysis plan](SLICESHIFT.md) to retain the sharper logarithmic factors in the two-level result even when the overlap counts are nonintegers. Includes full small grids, reverse traversals and the cases where rounding should fail.

@@ -16,3 +16,13 @@ The entropy must be evaluated at the actual finite parameters. One should not su
 2. Test every two-level pair a,b in {1/8,…,7/8} with a<b at lengths 3 through 20 and all r between 1 and L−1. Record every inapplicable case where rounding takes an overlap to an endpoint or reverses the ordering. Retain such rows in the denominator. Test whether the affine map of the constructed means is exact, and verify all extreme-coordinate values are inside the cube. For lower rounding verify the overlap count by a second exact expression. Require lower ≤ upper whenever the method applies. Retain elementary bounds.
 3. Use lengths 33,65,129,257,513,1,025,2,049,4,097,8,193 and 16,385 with r=floor(L/4), a=1/4, b=1/2. Deliberately avoid divisibility by 16 here. Compare bit intervals with the original tagged-permutation bounds. No requirement to improve those intervals in every finite case. Report the scope of any exceptions. No change to earlier sizes or findings.
 4. Use two independent CPython processes with assertions, opposite order of cases, no rentals and a maximum of two CPU hours combined. Require identical sorted bytes. Preserve failed attempts, definitions and controls. No new model training or change in the ongoing language study.
+
+## Code and conventions
+
+[Proof](SLICESHIFT_PROOF.md), [calculations](sliceshift.py) and [toy controls](test_sliceshift.py). From this directory with CPython and assertions enabled run
+
+    python -I -B test_sliceshift.py
+    python -I -B sliceshift.py
+    python -I -B sliceshift.py --reverse
+
+Only --write creates missing measured tables. The lower and upper block comparisons require strict interior frequencies in increasing order. Report −1 for either inapplicable side and allow the other to stand. These −1 values never represent a negative bit length. Keep the dimension bound and the elementary constructions. Compare to the prior general tagged argument at each of the ten larger odd lengths. Use powers and ceiling operations on integers for bit endpoints. The real-valued limits do not depend on the finite grid.

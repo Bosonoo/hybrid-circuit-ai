@@ -1,0 +1,20 @@
+# TILTPAIR | What if at least two words must qualify?
+
+Secondary study after [TILTMASS](TILTMASS.md). All eight earlier products are known, including the gaps between the observed and restricted columns. In particular on the two uniform bits and on the three uniform ternary sites, cuts isolating two tied best completions at one site suggested a sharper question. Keep the earlier test and its outcomes. No changes to learning experiments.
+
+## Predictions
+
+Use the additive scores, product reference μ, alphabet minimum probabilities rᵢ, event F of probability p>0 and optimal exponential bound C from [TILTMASS](TILTMASS_PROOF.md). Set Qᵢ equal to the **reference** mass of the projection deleting site i. Define
+
+    B(u) = min ∏(1+uᵢv)/v over 0<v≤1.
+
+For fixed F predict C/p≤B(u) with uᵢ=Qᵢ/p−1. For every rectangular F, i.e. an arbitrary product of nonempty subsets, the factor should be best possible for this event, using equal gaps on deviations. Thus the relevant number of available completions may vary by site.
+
+For k≥2 let j be an index with largest rⱼ. Put wᵢ=1/rᵢ−1 as before and replace just wⱼ by 1/(2rⱼ)−1 to get w'. If F contains at least two words predict C/p≤B(w'). There should be strict slack for three or more qualifying tuples. If the alphabet at j has two symbols of probability rⱼ, the new factor should be sharp under this restriction. This includes arbitrary uniform products, even with unequal alphabet sizes. On k fair bits this predicts exactly the unrestricted factor on k−1 bits. For unequal probabilities without a minimum tie no general sharpness is predicted for this last bound. Keep the one-site case separate.
+
+## Verification
+
+1. Reconstruct the full TILTMASS assignments A–H. Cross-check their multiplicity counts, weighted polynomials and previous multiword maximum intervals. For each one-sided cut test the projection bound using the actual reference probabilities and test the new event-count restriction for k≥2. Record box versus other cases and count saturation separately. Keep any unresolved certificates.
+2. New cases. Use uniform draws on I (2,3), J (2,3,4), K (3,4,4), L (2,2,2,2,2), M (3,3,3,3), N (2,2,2,2,2,2,2). At each site take all nondecreasing score lists on {0,1,2} with minimum zero, including all ties. Do not sort sites. Examine every one-sided nontrivial cut. Compare to the proposed bound B(w') and require a witness reaching it in every such product. Classify F independently of its probability. Check whether any extremal multiword event is outside the two-tuple class. Report the highest measured ratio among cuts with at least three qualifying tuples, without interpreting it as a proven optimum.
+3. Rational bracketing. Use the earlier score-polynomial method and a distinct monotone optimization of B. Handle equality algebraically by inspecting rectangular scores or the optimizer at v=1. Include a two-letter spectator, nonbinary sites with ties, heterogeneous weights and a full event. These are finite controls for an analytic claim.
+4. No model training. Two hours combined CPU on the local machine for the two complete checks. Assertions on, processes fresh, second traversal reversed and sorted output identical. Save results and any deviations. Earlier grids are descriptive checks in this follow-up, even when a particular derived statistic is new.

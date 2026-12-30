@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 06:31 UTC • BUDGETREAD protocol
+
+[Can a substantial initial margin rule out a large advantage?](BUDGETREAD.md) This adds a constrained extremum on the original word sets, after the unrestricted SOURCEHULL study. It locks four settings, two predictions, independent small-case checks and cost limits before calculating these results. No new learning or spending. The [state exchange experiment](FACTORTABLE.md) continues independently.
+
 ## 2026-12-30 06:28 UTC • SOURCEHULL results • LABELDOOR protocol
 
 [Both exact runs](SOURCEHULL.md#results-and-replay) agree on all 144 word-set pairs, 116 finite and 28 unbounded. No trained observation exceeds its bound. [Numeric exhibit builder](reader_exhibits.py) reconstructs the reader tables and plotting data. New [discrete-answer controls](LABELDOOR.md) are locked before inspecting the new cohort's predictions. No new fitting or charges.

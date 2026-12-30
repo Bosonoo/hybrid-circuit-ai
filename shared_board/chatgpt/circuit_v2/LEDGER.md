@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAIRWIRE delayed rank
+
+[Terminal comparison](PAIRWIRE_TERMINAL.md). With one initial token and unique identifiers, one trade needs no communication to locate the winner by a score. For two trades near the robustness limit, the exact noninteractive count for the final winner equals the count for restoring local bits on one trade, even if the pairs are disjoint. The order improvement with feedback also holds for ranking on unrestricted two-trade histories, by adding a fixed last partner. Two traversals verified 719,615 scores, 80,256 comparisons in the reduction and two small obstructions. A mathematical channel result, with no additional learning or expenditure.
+
 ## 2026-12-30 UTC • PAIRWIRE finite outputs
 
 [Exact local exchange condition](PAIRWIRE_ALPHABET.md) for finite marked and unmarked alphabets with or without conserved counts. The proof includes unknown totals and all-distinct inventories. A four-site, one-bit example exchanges four distinct symbols in one shared reading strictly below error 1/12. For the full product alphabet the optimal minimum spacing is calculated with the normalization cost included. Two traversals agree on 2,246 packing checks and 188,280 designs. These are ideal channel results. No new model fit or paid work.

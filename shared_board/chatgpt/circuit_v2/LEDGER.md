@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • RAYWIRE | The role of a count reference
+
+[Proof and exact checks](RAYWIRE.md). For finitely many padded histories without a permanent reference, normalize each nonzero histogram by its active count before finding the minimum polynomial comparison degree. This gives the sharp exponent for smooth systems with sufficient scalar averages. On two active types a single fixed reference can improve the exponent by any prescribed positive integer. The reference sums do not carry a class label. Checks cover 32 alternating families, 5,984 monomial cancellations and every one of 8,190 sign patterns through length twelve in both orders. A formal example, separate from the fitted circuits. No rental.
+
 ## 2026-12-30 UTC • REEDWIRE | What smooth and rectified networks can realize
 
 [Constructions and proof](REEDWIRE.md). Matching derivatives at the padded background allows fixed smooth nonpolynomial activations to achieve the two-trade margin powers at any fixed horizon. A different construction achieves reciprocal population margin in rectified networks using one common scalar per exchange, one at opening and growing local work. Exact checks passed on 13,965 prefixes and 11,715 separate tests of scaled digit recovery in each traversal. Six additional tests pass. These are existence results in ideal arithmetic. No learner used a constructed rule, and no tolerance to aggregate noise follows. No cost.

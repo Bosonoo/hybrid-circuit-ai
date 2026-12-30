@@ -122,3 +122,5 @@ python -I -B smoothwire_search.py --reverse
 Run from this directory with assertions enabled. Standard library only. Files in metrics start with pairwire_smooth_. Reading an archive never needs --write. The search reverses job order only, leaving the order of perceptron updates fixed. No measurements on fitted circuits are included here. [PINWIRE](PINWIRE.md) is a separate registered study.
 
 See [REEDWIRE](REEDWIRE.md) for the single-scalar rectified construction and the interpolation argument for a fixed smooth activation.
+
+See [RAYWIRE](RAYWIRE.md) for the normalized degree when no linear reference for the counts is available. Even two types admit an unbounded gap between raw and normalized degrees.

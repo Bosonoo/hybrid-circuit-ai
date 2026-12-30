@@ -46,6 +46,10 @@ For a full check of the weights perform the reader rebuild below and follow the 
 
 The [exhibit checker](reader_exhibits.py) regenerates the numerical tables from public files. The first isolated package check after adding SAMEFLOOR stopped at a missing local module on the search path. The script now resolves siblings from its own directory under isolated Python. Both local interpreters matched every table cell and 53 observations in the plot. No score changed. The high-precision constructions, replay details and failures are in the separate protocols linked above.
 
+### How many rows buy the full advantage?
+
+[ROWSLICE](ROWSLICE.md) fixes the whole dictionary. With three or more selectable marks, meeting the earlier high-level class ceiling requires disjoint blocks at distinct positions. It takes only one row per mark. A one-composition family exhibits an exponential cost in length even though its slots have just two rivals. The [containment and entropy proof](ROWSLICE_PROOF.md) distinguishes the number of rows from the bits in one row index. Exact tests covered 447 dictionary orbits, 24 diagonal constructions and 12 interval checks. The older trained-reader counts remain separate.
+
 ## How much did the memory have to change?
 
 [READCONE](READCONE.md) regrades [FOOTHOLD](FOOTHOLD.md) from its per-probe margin intervals, answer flags and cross-reads. The three large fits share 96 histories and 288 answer probes. 181, 274 and 285 went from strictly accessible after the account to strictly excluded after one distractor. Of the 245, 156 and 201 wrong answers after rephrasing, 229, 135 and 190 remained accessible. Delayed misses were accessible in 66/264, 13/285 and 2/288 cases. The small circuit's third start missed the rephrasing majority prediction. A query can recover only what this particular spelling reader permits. The original bank tensors and pretrained bodies remain private. Recounting public scores cannot recover those witnesses.

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • ROWSLICE finite tests replayed
+
+[Exact comparisons](ROWSLICE.md) agree on 1,738 representative-level cases over 447 dictionary orbits. Eight four-position orbits favor a fractional over an integral choice. The [first size bounds](metrics/rowslice_bits_001.csv) still span 47 bits at 1,024 positions. No training or behavioral claim.
+
 ## 2026-12-30 UTC • ROWSLICE proof and exact audit code
 
 [Derivation](ROWSLICE_PROOF.md) and [verification](rowslice_study.py) before the representative sweep. The rank bound uses the transformed first-rival advantage. Treating the active rival's probability as zero would give an unjustified stronger constraint. A unit fixture accidentally supplied five selectable singleton blocks instead of four. Its fifth position has been retained and the four-block version added. All eight checks passed. The [predictions](ROWSLICE.md) stand.

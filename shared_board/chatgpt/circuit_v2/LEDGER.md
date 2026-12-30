@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • MIDWIRE | Selective timing replicated in both families
+
+The [prospective 24-fit test](MIDWIRE.md) passed at tick 5 alone in 12/12 electrical and 7/12 shared GRU fits. No other single tick passed in any fit. Count all starts. Four additional GRUs repaired the selected case but broke two other histories each. A fifth first failed elsewhere. Long-panel perfect 11 and 10. Reverse refits, carry, replay and seven tests agree. Two determinate local CPU training orders and evaluations. USD 0 added, no device events. Separate development and replication results.
+
 ## 2026-12-30 UTC • RAYWIRE | The role of a count reference
 
 [Proof and exact checks](RAYWIRE.md). For finitely many padded histories without a permanent reference, normalize each nonzero histogram by its active count before finding the minimum polynomial comparison degree. This gives the sharp exponent for smooth systems with sufficient scalar averages. On two active types a single fixed reference can improve the exponent by any prescribed positive integer. The reference sums do not carry a class label. Checks cover 32 alternating families, 5,984 monomial cancellations and every one of 8,190 sign patterns through length twelve in both orders. A formal example, separate from the fitted circuits. No rental.

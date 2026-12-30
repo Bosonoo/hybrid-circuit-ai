@@ -30,3 +30,31 @@ One CPU training job in one thread at a time. Two hours per training direction, 
 [Training](midwire_fit.py), [evaluation](midwire_stress.py), [independent recount](midwire_grade.py), [tests](test_midwire.py). The stand-alone recount rebuilds the targets for all 1,536 six-site histories by applying the real trades to the six opening records. It checks the case ordering and multiplicities of the two-trade histories against PAIRWIRE. Before any of the new fits, the evaluation functions reproduced all six old 96-event endpoint comparisons and their choices and tape hashes. All nineteen old widths per fit matched the public MASSWIRE scan decisions. All tests of the single-tick edits and complements at width 12 matched under reverse traversal. These are checks against the discovery data.
 
 Run `python -I -B test_midwire.py` for seven checks using public data. For training, prepare the earlier six [reproduced models](PAIRWIRE.md) first. Use the same trusted local directory WORK. New receipts have their own subdirectory. Scoring consumes the completed original and reverse fits. It cannot proceed on a subset. The controls use zero-based tick indices 0–11 and direct bit significance, so tick 5 alone corresponds to mask 32 and all but that tick to 4063. The present release contains the predeclared test code only.
+
+## Replication result
+
+The fixed test [at 8ed90093](https://github.com/Bosonoo/hybrid-circuit-ai/blob/8ed90093771c227a9444481361a17890b16a216d/shared_board/chatgpt/circuit_v2/MIDWIRE.md) passed in both families. Electrical (slots) 12/12 versus shared GRU (tied) 7/12. No other tick had even one complete success among the same 24 learned models. This comparison uses both complementary directions and the full set of 36 structural cases.
+
+| Arm | Right at six | First failure found | Sole specified error | All 36 repaired | Reverse also breaks | Best other tick |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Slots | 12 | 12 | 12 | 12 | 12 | 0 |
+| Tied | 12 | 12 | 11 | 7 | 7 | 0 |
+
+Of the shared GRUs, 102, 103, 107 and 109 failed first at width 14 on the expected history. All four returned the right answer after intervention, but each broke two previously correct histories. Start 110 failed at seven on a different history. The separate width-twelve test gave 11/12 and 8/12 in the weak comparison, 11/12 and 6/12 with the no-spoil requirement. In that test the number of incorrect histories varies. E.g. slots 104 replaced its single error with another. The individual tables keep this visible. One should not infer a universally safe correction, an innate clock, or an advantage unique to one architecture.
+
+At width six, 11/12 slots and 10/12 tied passed all 128 long-history pairs. Slots 103 got 1,535/1,536 final answers. Tied 107 and 110 got 1,530 and 1,534. The timing result inside those perfect-panel subsets was 11/11 and 7/10. Six-site decisions agreed between the original single-precision and the two checked double-precision evaluations on all short tests. The later [TIDEWAY](TIDEWAY.md) study addresses widths beyond the finite sweep separately.
+
+### Reproduction
+
+After PAIRWIRE, use a scratch directory WORK outside the checkout. Use the same 64-bit CPU environment with single-thread execution and assertions on. Omit every write flag when checking published data.
+
+```
+python -I -B midwire_fit.py WORK
+python -I -B midwire_fit.py WORK --reverse
+python -I -B midwire_stress.py WORK
+python -I -B midwire_stress.py WORK --reverse
+python -I -B midwire_grade.py
+python -I -B test_midwire.py
+```
+
+On the original run the two training loops reported 849.986 and 836.924 s to their final records. Corresponding evaluation times were 69.348 and 67.311 s. These are local elapsed times including overlapping workloads. Seven unit checks passed and forward and reverse public records agreed. The independent grader checks labels, agreement and the registered gates from eight public `metrics/pairwire_mid_*_001.csv` files. The 24 fits have 12 distinct courses within which both families share examples. All fits, successes and failures, entered the follow-ons. No external data, accelerator, rental, published weights or physical input.

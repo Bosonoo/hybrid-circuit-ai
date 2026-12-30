@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TIDEWAY | Conditional success across all larger sizes
+
+[Completed replication](TIDEWAY.md) replays all 24 additional fits at every integer size from six. Two of twelve per family met the proposed contrast between overall and movement-conditioned limits, below nine. All 864 type-by-fit partitions reproduced and 16,416 earlier comparisons agreed. [Development exception](TIDEWAY_SUPPLEMENT.md) records the opposed cuts and a separate centered confirmation. The seventh unknown forward leaf and the fifteenth reverse leaf are preserved along with the others. No new fitting, paid work or deployment.
+
 ## 2026-12-30 UTC • GRIDWIRE | Continuous local exchange at multiple readings per event
 
 Closed analytic follow-up to [MARKWIRE](MARKWIRE.md). For one token, exact opening scale, m scalar readings per exchange, T events and a common radius in units of 1/n, [GRIDWIRE](GRIDWIRE.md) gives the variable-idle supremum 1/P where P is the least positive integer with (P+1)^m≥2^(T−1)+1. This is twice the silent supremum. A parity-constrained matching lets sites reconstruct the baseline. With T≥2 and m dividing T−1, products of vanishing signals attain the closed endpoint on both channels. Also covers repeated symbols in specified inventories. This is a finite-horizon anonymous model, no claim about all other schedules or analog hardware.

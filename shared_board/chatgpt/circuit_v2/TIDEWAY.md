@@ -33,3 +33,22 @@ A matching online rule on disjoint histories keeps the initial holder above all 
 For the original six fits and the separate 24 new fits take T=2, q=1/2. Use all 36 types. Certify whether each prefix selects its correct site at all integer n≥6, by outward-rounded arithmetic on intervals in 1/n. Keep the tolerance at one millionth on the 12-fold scores. Classify a negative result as proved if the largest possible correct margin is at most the tolerance. Numerical ambiguity is a separate outcome. Use dyadic endpoints at scale 2^160, real nonlinearities, stored weights as exact binary32 data, and h'=(h+9m)/10. Partition the full range into points and intervals, with an explicit infinite end. At most 16,000 subdivisions or reciprocal denominator 2^65 per fit and type. Keep unresolved ranges. Recheck all earlier available ordinary two-trade decisions at the tested widths after converting picked identity into correctness. Independent high-precision point checks at width six, at a larger width and at the zero-frequency limit. Keep both traversal orders and include difficult fits.
 
 Weight by the exact number of ordered labelled pair histories per type, also retaining the unweighted scores. Report widths with 36/36 correct, any recovery after failure, and limiting probabilities of all-time success unconditionally, conditional on a move, and conditional on a move with both trades real. Record the first-order unconditioned error coefficient when its constant term vanishes. For the new fits separately check whether at least nine of twelve in each family have unconditional success tending to one and conditional success strictly below one for the **same** model. This descriptive frequency is not required by the theorem. There is no change to earlier gates, and no learner receives population compensation, event labels as targets at inference, extra training or a changed scoring tolerance. One CPU worker per calculation, at most four hours per traversal per sample and 128 MiB extra scratch with the same storage floor. No rentals or external devices.
+
+## Results and reproducibility
+
+30 December 2026 UTC. The [original six summaries](metrics/pairwire_tide_dev_students_001.csv) have one incompletely evaluated learner. The original opposite traversal disagreed at its stopping point. The separate [log and follow-up](TIDEWAY_SUPPLEMENT.md) retains both failures and checks an alternative interval extension. No uncertain leaf is treated as a success.
+
+The new [24 summaries](metrics/pairwire_tide_rep_students_001.csv) use starts 101 through 112 in each family. For the 864 fit by type combinations the two orders fully agreed, with 25,098 probes and 12,981 leaves, zero unknowns. First walk 2,384.165 s. Mirror 2,465.144 s. All 16,416 earlier three-decision comparisons agreed. Both families missed the nine-of-twelve criterion. Exactly two of twelve in each have full-history success tending to one with conditional success below one. Slots 104 and 110 have conditional limits of zero and 3/4. Tied 104 and 111 each have 3/4. The other twenty do not have limiting unconditional success of one. All 24 were perfect on the 36 types at size six. Every fit first lost perfection by size fourteen. Individual types sometimes recover. Six such returns were observed for Slots and three for Tied.
+
+Check the exact weights, disjointness flags and 15 finite sizes per learner with [the grader](tideway_grade.py). To rerun training, use [PAIRWIRE](PAIRWIRE.md) for the original group and [MIDWIRE](MIDWIRE.md) for the independent group. Use the [development supplement](TIDEWAY_SUPPLEMENT.md) for the incomplete original. Within the project directory the following commands use the existing tables and the reconstructed models in WORK.
+
+```
+python -I -B tideway.py WORK rep
+python -I -B tideway_mirror.py WORK rep
+python -I -B tideway_grade.py dev
+python -I -B tideway_grade.py rep
+python -I -B tideway_cover.py rep
+python -I -B test_tideway.py
+```
+
+No additional fitting or paid resources. Each decision is an internal score comparison of a synthetic holder with its competitors. These limits should not be interpreted as prevalence on another task, or as accuracy of a deployed policy.

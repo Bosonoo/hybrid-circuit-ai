@@ -21,3 +21,20 @@ The separate verifier will preserve uncertainty wherever the budget or these met
 * [Join and report](tideway_cover.py) checks domains and creates a separate supplementary table. [Tests](test_tideway_slope.py) include incompatible observations and positive and negative secant factors.
 
 The first centered forward walk decided the previously censored case on 3,589 leaves using 7,177 probes. Neither this walk nor a single-order mirror is sufficient on its own. Both checks and the reverse centered pass remain required before accepting it.
+
+## Two completed checks, separately recorded
+
+30 December UTC. The mirror under the original ceiling agreed on the 215 complete cases. For Tied 2 type 3 it left 15 unknown leaves from 6 through 14,583 inclusive, with 8,008 leaves in total on 16,000 probes. This 2,317.131 s run kept the reverse results even though the original byte-comparison assertion failed. The two partial covers leave a joint gap from 8,003 through 14,583. Neither run decides any width inside this gap.
+
+The centered calculation repeated with byte-identical tables, 7,177 probes and 3,589 leaves, zero unknown, 1,275.871 and 1,267.690 s. The join agreed with every determined answer of each earlier traversal on their respective domains. Type 3 has truth A, B, A. The three correctness bits are 110 at six sites, 100 at seven and eight, and 101 at every size from nine onward. A zero reports failure of the strict criterion, including a draw. The [supplementary result](metrics/pairwire_tide_dev_additional_001.csv) for Tied 2 is a limiting probability of one for ordinary histories but zero given a move. The first unconditioned error term is 2/n. Keep this separate from the −1 placeholders in the original summary. No change to the principal replication criterion.
+
+From the archive directory after reconstructing the six models in WORK, run the following. The corresponding replication mirror has no stopped cases and needs no slope rows. The programs verify the existing files without --write.
+
+```
+python -I -B tideway.py WORK dev
+python -I -B tideway_mirror.py WORK dev
+python -I -B tideway_slope.py WORK dev
+python -I -B tideway_slope.py WORK dev --reverse
+python -I -B tideway_cover.py dev
+python -I -B test_tideway_slope.py
+```

@@ -188,6 +188,10 @@ def positive_margin():
 def normalized(table):
     def cell(x):
         x = str(x).replace("−","-").replace(",","")
+        # Spaced slashes in account / role labels are not fractions.
+        # Keep even "0 / 0" and "1 / 0" as labels during the comparison.
+        if " / " in x:
+            return x
         try:
             return F(x)
         except ValueError:

@@ -51,6 +51,43 @@ class ArithmeticProof(unittest.TestCase):
         with self.assertRaises(AssertionError):
             rp.impossible(old,new,work)
 
+
+    def test_two_columns(self):
+        # Account 17. Same words as the limiting construction, margin 1/4.
+        old,new = rp.words(self.deck[51])
+        a,b = "hdhhba","kakcfe"
+        c = rp.records("rowbudget_counts")[51]
+        self.assertEqual([old[int(c[k])] for k in ("old_left","old_right")],[a,b])
+        self.assertEqual([int(c[k]) for k in ("site_k","rival_k","site_l","rival_l")],[4,1,3,2])
+        def safe(x,y):
+            return all(v!=w or v=="a" for v,w in zip(x,y,strict=True))
+        self.assertTrue(safe(a,b))
+        for v,covered in [(a,[3,7,8]),(b,[1,2,4,5,6,7,9])]:
+            self.assertEqual([i for i,t in enumerate(new,1) if safe(t,v)],covered)
+
+    def test_midpoint_example(self):
+        old,new = rp.words(self.deck[3])
+        self.assertEqual(old,"aaaaa bbbba bijda ichha jhiia kibjb kijba ljkja milcd".split())
+        def coordinates(w):
+            return [int(w[j]=="a")-int(w[j]==v) for j,v in [(3,"b"),(3,"c"),(0,"b"),(1,"i")]]
+        for u in old:
+            i,j,s,t = coordinates(u)
+            self.assertGreaterEqual(i+j,s+t)
+        self.assertEqual(new[:2],["bbbba","bcbcb"])
+        self.assertEqual([coordinates(u)[:3] for u in new[:2]],[[-1,0,-1],[0,-1,-1]])
+
+    def test_one_harm(self):
+        old,new = rp.words(self.deck[35])
+        self.assertEqual(new[4],"eaeeba")
+        cols,harms = rp.arrays(old,new)
+        active = [i for i,x in enumerate(zip(*harms)) if max(x)==1]
+        self.assertEqual(len(active),30)
+        def adv(v,j,b):
+            return int(v[j]=="a")-int(v[j]==b)
+        for i in active:
+            self.assertTrue(any(all(adv(v,j,b)<=c[i] for v,c in zip(old,cols,strict=True))
+                                for j,b in ((0,"e"),(2,"e"),(4,"b"))))
+
     def test_seven(self):
         # Direct check of the printed lower certificate for account 17.
         old,new = rp.words(self.deck[51])

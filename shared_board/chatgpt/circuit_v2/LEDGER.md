@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • LOSSPACK continuous bound locked and table checks
+
+Fix the [LOSSPACK](LOSSPACK.md) test after the two levels in BUDGETREAD. The question is the largest absolute gain across the entire interval on the same 144 word pairs at each old margin. Keep this mathematical follow-up distinct from learned behavior and all earlier predictions. No outcome computed yet.
+
+Preparing the paper revealed a display rounding error on one maximum and a label parser issue. The stored sequential seed 3 SPELLRANGE ratio is about 1.1463449958, which rounds to 1.14634 at five places. Underlying measurements unchanged. The optional comparison in [reader_exhibits.py](reader_exhibits.py) now treats spaced account and role pairs as labels, including 0 / 0. All 14 tables and 53 plotted values matched the prepared data. [Three additional tests](test_rowbudget.py) check the printed two-column, midpoint and single-harm cases. Nine arithmetic tests passed.
+
 ## 2026-12-30 06:49 UTC • BUDGETREAD and ROWBUDGET • LABELDOOR methods
 
 Both [positive-margin runs](BUDGETREAD.md#results-and-replay) agree on 576 comparisons. A retrospective [minimum-row analysis](ROWBUDGET.md) uses the same sources. Verified [1,667 two-row inequalities](metrics/rowbudget_duals_001.csv) and [220 other exclusions](metrics/rowbudget_impossible_001.csv) independently. The [arithmetic checker](rowbudget_proof.py) and [six tests](test_rowbudget.py) pass. Retained both early failed assertions and explanations in the study note. [Discrete donor comparison](labeldoor.py) has [five passing tests](test_labeldoor.py) on toys including exhaustive lookup rules. No scores opened from the new training cohort. All local.

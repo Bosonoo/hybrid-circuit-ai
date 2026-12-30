@@ -19,3 +19,34 @@ For nonzero ceilings report how often the adjusted gain reaches at least a tenth
 ## Checks and cost
 
 Use a fresh reversed traversal. Recreate all records from public scripts and ordinary generator inputs. Save signed integers, rates and verification hashes only in the public summaries. Keep checkpoints and transient tensors offline. Set a two hour cap for both CPU passes, 100 MiB of output at most. No payments, accounts or new training. Stop on any prior-trace mismatch, violated bound or ambiguity about eligibility.
+
+## Results and interpretation
+
+All 1,691 COATTAIN prices and proof identifiers matched on six newly regenerated CPU readers. Of the 1,619 decisions with a nonempty restricted vocabulary, 176 had one word. The other 1,443 had a positive matched ceiling. In this last group the median calibrated margin was 0.871522 and the median ceiling 0.013879. In 968 cases a gain of at least 0.01 was possible at the same margin.
+
+| Rule and seed | Positive ceiling | Strictly positive gain | At least one tenth | Larger raw gain | Smaller raw gain |
+|---|---:|---:|---:|---:|---:|
+| Simultaneous 1 | 246 | 4 | 0 | 1 | 7 |
+| Simultaneous 2 | 213 | 5 | 1 | 1 | 6 |
+| Simultaneous 3 | 246 | 1 | 1 | 1 | 6 |
+| Sequential 1 | 246 | 4 | 1 | 2 | 6 |
+| Sequential 2 | 246 | 8 | 2 | 3 | 10 |
+| Sequential 3 | 246 | 2 | 0 | 0 | 4 |
+| All | 1,443 | 24 | 5 | 8 | 39 |
+
+Both predictions held. The last two columns compare the raw difference upon removing words, across all nonempty sets. Each critical fraction was nondecreasing. Their difference could move either way. The 1,443 observations span 123 names. Gains were strictly positive for 11 names and reached a tenth of the ceiling for three. No case gained a full percentage point in the restricted comparison, either raw or calibrated. In the earlier full comparison two did.
+
+Scaling was necessary on three decisions using the same Sequential 2 bank. The largest c was about 1.000000004891. The largest gain was about 0.008721, but the largest ceiling fraction (about 39.285%) occurred elsewhere, Sequential 2, account 44, side 1, role 0. These are identified by exact arithmetic before rounding. High expected or learned performance is not implied. Large differences can indicate a weak precommitted guarantee.
+
+### Verification
+
+[Driver](samefloor.py) · [Unit checks](test_samefloor.py) · [Full-precision summaries](metrics/samefloor_summary_001.csv)
+
+```text
+python -I -B test_samefloor.py
+python -I -B samefloor.py
+python -I -B samefloor.py --work WORK
+python -I -B samefloor.py --work WORK --reverse
+```
+
+The first two commands use the supplied tables and standard library. WORK is the parent of the six open ROWLOAD fits. First create those fits using [ROWLOAD](ROWLOAD.md). The final two commands took 51.087 and 54.558 seconds. Fresh-process reverse traversal reproduced every file. All five tests passed. No new charge. Each trial file records the raw prices as critical fractions, a scale, and two arithmetic proof hashes. Recompute the adjusted fraction at raw radius r as r/[r+c(1−r)]. The adjustment can also be checked by recomputing prices on the scaled bank.

@@ -219,6 +219,40 @@ def continuous():
     return {"packing":summary,"roots":data}
 
 
+def all_changed():
+    import samefloor as match
+    from allrival import score
+    raw = read("allrival_packing")
+    c = Counter((a["words"],a["cap"],a["t"],a["u"],a["lower"]) for a in raw)
+    counts = []
+    for (k,s,t,u,g),total in sorted(c.items()):
+        if int(k):
+            assert score(F(t),F(u))==F(g)
+            assert F(t)==F(1,2) and F(u)==F(1,2*int(s))
+        counts.append([k,s,total,t if int(k) else "–",u if int(k) else "–",g if int(k) else "–"])
+    assert sum(p[2] for p in counts)==144
+    assert all(r["closed"]=="1" for r in raw if r["words"]!="0")
+
+    regraded,decisions = match.grade([match.readback(j) for j in range(1,7)],*match.load())
+    saved = read("samefloor_summary")
+    assert [{k:str(v) for k,v in z.items()} for z in regraded]==saved
+    study = []
+    for r in [*RUNS,BOTH]:
+        v = get(saved,r)
+        study.append([lab(r),*pick(v,"nonempty single eligible strict tenth above below")])
+    items = [x for x in decisions if x.get("ceiling")]
+    peak = []
+    for q in items:
+        m,s,p,a,j = q["key"]
+        if q["fraction"]>=F(1,10):
+            digits = [format(q[k],".6f").lstrip("0") for k in ("mu","gain","ceiling","fraction")]
+            peak.append([lab((m,str(s))),str(p),a,j,*digits])
+    assert len(peak)==int(study[-1][5])
+    print("Matching",len(items),sum(z["ceiling"]>=F(1,100) for z in items),
+          "medians",float(median(z["mu"]for z in items)),float(median(z["ceiling"]for z in items)))
+    return {"maxmarks":counts,"floorfits":study,"largest":peak}
+
+
 def normalized(table):
     def cell(x):
         x = str(x).replace("−","-").replace(",","")
@@ -241,7 +275,7 @@ def main():
     p.add_argument("--show",action="store_true",help="display machine-readable exhibit rows after summary")
     opts = p.parse_args()
     tables = {**examples(),**trained(),**followups(),**inverse(),**restriction(),**positive_margin(),
-              **continuous()}
+              **continuous(),**all_changed()}
     points = timing()
     assert sum(int(r[1]) for r in tables["sourcecost"]) == 144
     assert sum(int(r[2]) for r in tables["sourcecost"]) == 1691

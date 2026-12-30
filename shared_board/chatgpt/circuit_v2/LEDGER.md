@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SAMEFLOOR result on all six fits
+
+[SAMEFLOOR](SAMEFLOOR.md) verified the 1,691 prior decisions and found 24 positive gains on the 1,443 cases with a positive matched ceiling. Five reached one tenth of it. No gain reached one percentage point. Removing words increased eight raw differences and decreased 39. The small-share prediction held on all six fits. Three decisions required a categorical adjustment to stored probabilities. Reversed replay and a separate regrade agreed. All five tests passed. [Research index](PAPER_STUDIES.md) updated. The [exhibit checker](reader_exhibits.py) reproduces 19 tables and 53 positive values.
+
 ## 2026-12-30 UTC • ALLRIVAL results and SAMEFLOOR prediction
 
 [ALLRIVAL](ALLRIVAL.md) attained the class maximum on all 138 nonempty dictionaries at margin floor 1/16. Fifteen were zero by singleton control. There were 123 positive gains, at most 8/33. Independent reversed runs matched. The [proof](ALLRIVAL_PROOF.md) bounds the advantage without helpful letters, including exceptional two- and three-position cases. All 511 two-position subsets passed the finite inequalities at ten rational levels and five row budgets.

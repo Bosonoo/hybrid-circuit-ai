@@ -36,6 +36,16 @@ python -I -B reader_exhibits.py
 
 For a full check of the weights perform the reader rebuild below and follow the reproduction sections in the individual method reports, including [HEAVYROWS](HEAVYROWS.md). In all timing comparisons a recovered string here means mathematical feasibility under an unrestricted convex read. The learned network may still choose the wrong read or action. Independent cells, model inputs and intermediate checkpoint files are outside this distribution.
 
+### Can intermediate thresholds do better?
+
+[LOSSPACK](LOSSPACK.md) solves 139 of 144 continuous maxima at margin floor 1/4, and all 144 at floor 1/2. [GAPCURVE](GAPCURVE.md) resolves the five remaining cases with exact interval certificates. Only five at the lower floor improve beyond both old levels. The prediction of at least twelve failed. The sharp one-position advantage under a categorical read is 3/20. With two linked positions, a gain arbitrarily close to one half is possible.
+
+### Could the advantage survive without helpful letters?
+
+[ALLRIVAL](ALLRIVAL.md) removes every interfering word that preserves even one target symbol. Its [upper bound and construction](ALLRIVAL_PROOF.md) give exact maxima on all 138 nonempty restricted dictionaries when the old bank is allowed to vary. [SAMEFLOOR](SAMEFLOOR.md) compares the six open fits at their own initial margins. Even though 1,443 decisions had positive ceilings, the actual banks had a positive difference in 24, reaching a tenth of the limit in five. This is a comparison of optimal reads allowed by their banks. It gives no credit for an autonomous answer.
+
+The [exhibit checker](reader_exhibits.py) regenerates the numerical tables from public files. The high-precision constructions, replay details and failures are in the separate protocols linked above.
+
 ## How much did the memory have to change?
 
 [READCONE](READCONE.md) regrades [FOOTHOLD](FOOTHOLD.md) from its per-probe margin intervals, answer flags and cross-reads. The three large fits share 96 histories and 288 answer probes. 181, 274 and 285 went from strictly accessible after the account to strictly excluded after one distractor. Of the 245, 156 and 201 wrong answers after rephrasing, 229, 135 and 190 remained accessible. Delayed misses were accessible in 66/264, 13/285 and 2/288 cases. The small circuit's third start missed the rephrasing majority prediction. A query can recover only what this particular spelling reader permits. The original bank tensors and pretrained bodies remain private. Recounting public scores cannot recover those witnesses.

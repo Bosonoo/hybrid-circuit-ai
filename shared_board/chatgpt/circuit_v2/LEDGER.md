@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • ROWSLICE proof and exact audit code
+
+[Derivation](ROWSLICE_PROOF.md) and [verification](rowslice_study.py) before the representative sweep. The rank bound uses the transformed first-rival advantage. Treating the active rival's probability as zero would give an unjustified stronger constraint. A unit fixture accidentally supplied five selectable singleton blocks instead of four. Its fifth position has been retained and the four-block version added. All eight checks passed. The [predictions](ROWSLICE.md) stand.
+
 ## 2026-12-30 UTC • ROWSLICE fixed-dictionary and row-count predictions
 
 [Proof targets and finite tests](ROWSLICE.md) specified after the earlier all-change study. Includes a proposed exponential cost at fixed composition, along with cases where two rows suffice. No new measurements or neural performance claim here.

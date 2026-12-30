@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSPLIT proof and controls
+
+[Projection gap from a rejected exchange](TILTSPLIT_PROOF.md) and [two traversal check](tiltsplit.py). The gap holds uniformly for a fixed nonrectangular cut and vanishes for boxes. Seven small controls passed before the planned comparisons, including split margins checked by literal exchanges and a rational logarithm envelope. The grids have not run yet.
+
 ## 2026-12-30 UTC • TILTSPLIT conditional recombination test
 
 [Predictions and checks](TILTSPLIT.md) after TILTPAIR. Can the probability of a rejected recombination certify a gap for every score giving a fixed nonrectangular cut? Separate the existing A–N cases from three further products and compare one-site to arbitrary block exchanges. No model fitting.

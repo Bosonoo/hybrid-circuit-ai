@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAIRWIRE: a noise limit for exchanges through a common current
+
+[Plan](PAIRWIRE.md). Ask how reliable a transposition can be using one global mean and local memory. Include weaker and stronger readouts, known and unknown record totals, and marker and content weighting. The analytic predictions and older [results](FLYSTITCH.md) are known. Freeze checks and a new two-trade stress test on all linked six-slot and tied GRU starts before empirical work. Public synthetic inputs only.
+
 ## 2026-12-30 UTC • PAPER: verification and evidence map
 
 [Five study paths](PAPER_STUDIES.md) identify the exact evidence snapshots. Separate replays of the six earlier readers and fifteen historical recurrent fits passed. The dictionary study and two product probability studies matched the public measurements in both traversal orders in isolated source directories. Repeated student fits use the same seeds. Training results and mathematical statements have distinct assumptions. Further replication of the 36 new fits and recovery of the original interrupted BARTER examinations remain in progress. No added compute charges.

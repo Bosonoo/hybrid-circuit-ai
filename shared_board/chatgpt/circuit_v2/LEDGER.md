@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PREFIXCOST budgets and compatible donor pairs
+
+[Retrospective questions before optimization](PREFIXCOST.md). Measure the minimum number of distinct prefixes needed to cross the original recovery cutoff. Test separately whether requiring every scored pair to be individually available in some perfect matching removes the failures. No model calls, new label choices or revised gates.
+
 ## 2026-12-30 UTC • FREEDONOR independent choices break the stronger guarantee
 
 [Results](FREEDONOR.md). With separate donor assignments, five of nine decayed shuffled fits have a choice recovering fewer than 225/300 learned answers at step 8,000. All nine top out at 16 or fewer correct reserved answers of 114. Reverse job replay matched. Independent code reproduced all 18 principal extrema and scored all 576 witnesses. The initial search closed 568 problems. Keep the eight intervals while raising only their node cap. [All 24 paper tables and two data plots](factortable_exhibits.py) rebuilt from public records.

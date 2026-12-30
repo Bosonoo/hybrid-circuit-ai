@@ -18,3 +18,13 @@ For k≥2 let j be an index with largest rⱼ. Put wᵢ=1/rᵢ−1 as before and
 2. New cases. Use uniform draws on I (2,3), J (2,3,4), K (3,4,4), L (2,2,2,2,2), M (3,3,3,3), N (2,2,2,2,2,2,2). At each site take all nondecreasing score lists on {0,1,2} with minimum zero, including all ties. Do not sort sites. Examine every one-sided nontrivial cut. Compare to the proposed bound B(w') and require a witness reaching it in every such product. Classify F independently of its probability. Check whether any extremal multiword event is outside the two-tuple class. Report the highest measured ratio among cuts with at least three qualifying tuples, without interpreting it as a proven optimum.
 3. Rational bracketing. Use the earlier score-polynomial method and a distinct monotone optimization of B. Handle equality algebraically by inspecting rectangular scores or the optimizer at v=1. Include a two-letter spectator, nonbinary sites with ties, heterogeneous weights and a full event. These are finite controls for an analytic claim.
 4. No model training. Two hours combined CPU on the local machine for the two complete checks. Assertions on, processes fresh, second traversal reversed and sorted output identical. Save results and any deviations. Earlier grids are descriptive checks in this follow-up, even when a particular derived statistic is new.
+
+## Calculation
+
+[Proof](TILTPAIR_PROOF.md), [audit](tiltpair.py), [six controls](test_tiltpair.py). Run CPython with assertions. Begin from the archived TILTMASS input whose digest the program checks. The study script compares to archived results by default. Use --write only if creating the first output.
+
+    python -I -B test_tiltpair.py
+    python -I -B tiltpair.py
+    python -I -B tiltpair.py --reverse
+
+For the symmetric grids the alphabet symmetries sort letters within each site. The code retains permutations of sites as separate inputs. The new table counts every trial cut at an occupied level except the maximum. Values in millionths bracket each extremum. A zero pair of endpoints under three signifies no event with three qualifying tuples. The sentinel −1 is reserved for the exempt one-site bound. Count equalities by exact rescaling of a rectangular witness, or an exact rational endpoint certificate.

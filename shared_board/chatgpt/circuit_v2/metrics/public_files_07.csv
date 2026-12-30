@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/truepoint_panels.csv,184776,e664707ba546d3f04e444cf32fedac0c8de3c5a9
 metrics/truepoint_settings.csv,2486,d1180a3bd7a305becd9cd695a962de63410635a9
 metrics/truss_blocks_001.csv,15014,af05ae40e52a37524eff2cfdff09dc63b4a1a3da
 metrics/truss_cells_001.csv,12226,887dc67ee511d963b05513e1668403a588894ccc

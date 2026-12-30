@@ -59,3 +59,15 @@ The --write switch is for initial creation of absent public tables only.
 ## Original 24 fits
 
 Both traversals of the earlier cases completed with byte-identical tables. All 171,072 decisions over 1,584 programs agree with the earlier records, with 2,042 ties under the tolerance rule. No unknowns. The smallest lower bound on the distance from the winner threshold was 204,824,372 times 10^-15 score units. Forward through the last fit 211.523 seconds, reverse 202.871 seconds, on the original audit machine. See [programs](metrics/pairwire_gap_early_programs_001.csv) and [summaries](metrics/pairwire_gap_early_summary_001.csv). The earlier grader is available as `python -I -B gapwire_grade.py --earlier`. The 72 new fits stay separate.
+
+## The 72 additional fits
+
+All three blocks completed in both orders. Exact interval checks verified every short-history decision in the 8,823 program rows. There were 952,884 certified decisions across all 72 networks, including 26,622 ties, with zero unresolved decisions and zero disagreements. Every program contains the same 36 types at three decision times. Many different programs, cases and networks reuse material. These are checks of a finite calculation, not independently sampled events.
+
+| Starts | Programs | Ties | Smallest slack bound in units of 10^-15 | Forward s | Reverse s |
+|---|---:|---:|---:|---:|---:|
+| 201–212 | 2,941 | 5,312 | 3,288,294 | 389.01 | 372.08 |
+| 213–224 | 2,906 | 8,632 | 693,414,343 | 387.941 | 369.307 |
+| 225–236 | 2,976 | 12,678 | 2,144,294 | 386.296 | 383.781 |
+
+Time through last fit, before the final CSV comparison. The maximum bound on the widths of site-score intervals at comparisons was one unit of 10^-21. See [all aggregates](metrics/pairwire_gap_totals_001.csv) and program files [one](metrics/pairwire_gap_1_programs_001.csv), [two](metrics/pairwire_gap_2_programs_001.csv) and [three](metrics/pairwire_gap_3_programs_001.csv). The static recount checks seals and the verdict assigned at each position against the frozen records. Combining the two cohorts of 96 networks in total gives 1,123,956 decisions per traversal. The article tables and plotted values can be regenerated with `python -I -B wakewire_exhibits.py`. The study leaves the primary WEIGHWIRE outcome negative. Exact real arithmetic for these fixed binary parameters does not predict all single-precision decisions.

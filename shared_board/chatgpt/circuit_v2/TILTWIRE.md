@@ -37,3 +37,19 @@ With no model or additional data, run these from the project directory.
     python -I -B tiltwire.py --earlier --reverse
 
 The seven tests include two roots near zero, repeated roots, endpoint factors, a positive polynomial with changing coefficient signs, direct enumeration at seven sites and replication of the original observation. Twelve old curves, including the separate fixed-width diagnostic, have their signs on the open interval decided without interior zeros. [Values and signs](metrics/pairwire_tilt_previous_signs_001.csv) and [coefficients](metrics/pairwire_tilt_previous_polynomials_001.csv). After the new tables are released omit --earlier to include them as well.
+
+## Results after scoring
+
+30 December 2026 UTC. [Signs](metrics/pairwire_tilt_signs_001.csv) · [Polynomials](metrics/pairwire_tilt_polynomials_001.csv) · [Interior zeros](metrics/pairwire_tilt_roots_001.csv) · [Original observations and methods](WEIGHWIRE_RESULTS.md).
+
+**The change of sign at the first affected size did not reproduce.** The three changes for the new 36 Tied fits are strictly positive for every 0 < q <= 1. This holds in each of the three consecutive blocks too. The same conclusions hold for Slots. The earlier Tied comparison really did have a positive change by configurations and a negative one by movers throughout that interval. Equal odds were not the source of the difference between these two samples.
+
+At fixed fourteen, the two signs of interest in Tied are opposite for every 0 < q <= 1. This is a secondary result. The exact changes as fractions of complete histories, averaging over 36 starts, are
+
+    configurations     q(28−21q)/324
+    labeled            q(2934−3395q)/(637·36)
+    movers             −131q/[13·36(14−q)].
+
+The first stays positive and the last negative. The middle crosses zero at 2934/3395. At that same size in Slots, the configuration change switches at 6/19, the labeled change at 1001/1854, and the movers change is always negative. At twelve sites the overall Tied configuration and labeled changes start negative near zero and switch to positive near 0.085992 and 0.044651 respectively. These checks concern fixed histories with altered probability weights. They do not predict training on a different distribution.
+
+Eighty-four curves including the earlier twelve. Twelve isolated roots in the open interval across all groups and laws. For an exact rational midpoint root the bracket has zero width and the two recorded endpoint signs are zero. The one such bracket here is at one half for configurations in the first Slots block at fixed fourteen. Other brackets have width at most 2^−45. Both traversals gave identical signs, coefficients and intervals. Run `python -I -B tiltwire.py` and repeat with `--reverse` to compare both phases with the archive.

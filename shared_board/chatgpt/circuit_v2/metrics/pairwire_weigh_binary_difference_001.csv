@@ -1,0 +1,16 @@
+seed,arm,method,n,tick,j,decision,truth,original,observed,gap,was_right,now_right
+205,tied,group,22,-1,17,2,b,x,c,1430511475,0,0
+205,tied,site,22,-1,17,2,b,x,c,1430511475,0,0
+229,tied,group,20,-1,7,2,b,a,x,953674316,0,0
+229,tied,group,21,-1,7,2,b,c,x,953674316,0,0
+229,tied,group,22,-1,9,2,a,b,x,953674316,0,0
+229,tied,site,20,-1,7,2,b,a,x,0,0,0
+229,tied,site,21,-1,7,2,b,c,x,953674316,0,0
+234,tied,group,16,-1,35,2,a,a,x,953674316,1,0
+234,tied,group,17,-1,35,2,a,a,x,953674316,1,0
+234,tied,group,24,-1,15,2,b,a,x,0,0,0
+234,tied,site,6,-1,3,2,a,x,b,1907348633,0,0
+234,tied,site,16,-1,35,2,a,a,x,953674316,1,0
+234,tied,site,24,-1,15,2,b,a,x,0,0,0
+235,tied,group,15,-1,34,2,a,a,x,0,1,0
+235,tied,site,15,-1,34,2,a,a,x,0,1,0

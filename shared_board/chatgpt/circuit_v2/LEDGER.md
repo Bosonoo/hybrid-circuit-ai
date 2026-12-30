@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • WEIGHWIRE and TILTWIRE | The first-size change of sign fails to repeat
+
+[Protocol](WEIGHWIRE.md) · [Results, reproducibility and precision differences](WEIGHWIRE_RESULTS.md) · [Execution law](TILTWIRE.md). Both fitting directions matched on all 72 new learners. Both scoring directions matched. The independent count recovered all 216 size comparisons and 2,376 intervention points. For the 36 new Tied fits the registered changes are both positive, +1.929 points on complete types and +3.074 among movers at first failure. This holds in sign for every positive common execution probability. At fixed fourteen the signs are opposite, a secondary result only. The original twelve Tied starts keep their adverse conditional result. All precision disagreements are retained. One original six-site single-precision decision differed from the double-precision result. Neither was correct. A full and a grouped binary32 follow-up found seven and eight ordinary letter differences respectively across 19 sizes, with no change of first loss or primary contrasts. [Separate numerical audit](GAPWIRE.md) in progress. Local CPU only, no paid work.
+
 ## 2026-12-30 UTC • TILTWIRE | Sensitivity to execution probabilities and the earlier GAPWIRE result
 
 Earlier Tied grouping at first affected sizes. Equal pair configurations improve while the moved-trial rate falls at every independent execution probability in (0,1]. Fixed secondary test before opening the new results. [TILTWIRE](TILTWIRE.md) gives seven checks including known roots and rational roster enumeration. The separate [GAPWIRE](GAPWIRE.md) check on the earlier 24 fits verified all 171,072 decisions including 2,042 ties in both orders under the exact nonlinear map with stored coefficients. No new fit or spending. New group still unscored.

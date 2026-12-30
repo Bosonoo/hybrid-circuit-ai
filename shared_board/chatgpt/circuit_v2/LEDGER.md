@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • LOSSPACK result and GAPCURVE proof
+
+[LOSSPACK](LOSSPACK.md) certified 139/144 and 144/144 continuous optima at the two old margin floors, both above 72. At one quarter it proved just one gain beyond the two earlier adaptive levels. Even if all five open cases improved, the prediction of at least twelve failed. Reverse replay reproduced both tables. No training or external cost.
+
+[GAPCURVE](GAPCURVE.md) is the subsequent analysis. A single categorical position permits at most 15 percentage points from deciding the query after an overwrite. The bound is sharp. Two linked positions already admit an irrational optimum. An independent exact checker covered all five remaining cases in 14 intervals with 85 terminal proofs. Four of these cases improve, for five total at the first floor. The original failed prediction remains. [Reader exhibits](reader_exhibits.py) reconstruct 16 tables and 53 positive differences. All nine new proof tests and four packing tests passed. Synthetic memory geometry alone confers no language score.
+
 ## 2026-12-30 UTC • LOSSPACK continuous bound locked and table checks
 
 Fix the [LOSSPACK](LOSSPACK.md) test after the two levels in BUDGETREAD. The question is the largest absolute gain across the entire interval on the same 144 word pairs at each old margin. Keep this mathematical follow-up distinct from learned behavior and all earlier predictions. No outcome computed yet.

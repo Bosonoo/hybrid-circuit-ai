@@ -1,0 +1,3 @@
+mu,pairs,bounded,vertices,alternatives,search,tangent_nodes,sharp,attainable,equal,closed,improved,over_witness,minimum,median,maximum,max_upper,exact_gate,improvement_gate
+1/4,144,1474,19134,11300,1426,1777,143,140,139,139,1,1,0,2/15,24/155,3/10,1,0
+1/2,144,1474,19134,11300,1426,1777,144,144,144,144,143,143,0,1/15,1/12,1/12,1,na

@@ -23,3 +23,27 @@ First optimize a(p) on the coordinates H=1 and call its maximum c. Then take k =
 Attempt equality at δ=(1−μ)/c. The maximizing p is a witness if each harm including those omitted admits nonnegative old coefficients of mass at most one with losses at most 1−(1−δ)h and p-weighted loss ≥1−μ. Include a spare column μ times the correct word. Check the resulting bank against all harms, the static bound and the margin. If a construction fails, retain the old bounds or any additional rigorously feasible witness. Any refinements after seeing these results will be described separately.
 
 The controls include the solved ternary example, old target alone, small direct enumerations and comparisons with the two previous adaptive levels. Use a single CPU process with at most three hours for two passes, ≤100 MiB new files, no rentals, no access to held FACTORTABLE predictions or private artifacts. Stop on an inconsistency.
+
+## Results
+
+The preregistered [bounds](metrics/losspack_bounds_001.csv) and [summary](metrics/losspack_summary_001.csv) met the first prediction at both floors. The second prediction **failed**. The study did not establish twelve improvements. Even counting all five open cases, at most six were then possible.
+
+| μ | Exact by packing and construction | Strict gains proved | Median lower bound | Largest lower bound | Largest upper bound |
+|---|---:|---:|---:|---:|---:|
+| 1/4 | 139/144 | 1 | 2/15 | 24/155 | 3/10 |
+| 1/2 | 144/144 | 143 | 1/15 | 1/12 | 1/12 |
+
+A strict gain means the optimal difference exceeds both previously examined fixed-level separations at the same margin. At μ=1/4 the single proved improvement was account 28, role 0, c=5/3. Its adaptive price 20/11 gives critical fraction 11/31. The static critical fraction is 1/5, leaving 24/155. For 138 of 144 inputs c=3/2. At μ=1/2 both earlier fixed-level separations were zero at opposite endpoints. The much larger number of gains at this floor reflects that design. These are differences between optimal margins of safety in a mathematical read problem. They do not measure trained recall.
+
+### Reproduction
+
+Run from this directory with Python 3.13, standard library only, assertions enabled.
+
+```text
+python -I -B test_losspack.py
+python -I -B losspack_study.py
+python -I -B losspack_study.py --reverse
+python -I -B losspack_study.py --example 84
+```
+
+Four tests passed. A tiny direct enumeration exercised 136 inputs, 20 without a bounded packing and 116 with one. All 464 comparisons with earlier levels respected the bounds. The original table calculation took 98.714 seconds and reversed replay took 81.340 seconds. Both file digests agreed. For the five unclosed entries see [GAPCURVE](GAPCURVE.md), a subsequent proof using a different approach. The original table and thresholds here remain unchanged.

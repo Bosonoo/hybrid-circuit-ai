@@ -185,6 +185,40 @@ def positive_margin():
     return {"floor":data, "lines":s}
 
 
+def continuous():
+    records = read("losspack_bounds")
+    summary = []
+    for r in read("losspack_summary"):
+        c = [v for v in records if v["mu"]==r["mu"]]
+        assert len(c)==int(r["pairs"])==144
+        lower = [F(v["lower"]) for v in c]
+        upper = [F(v["high"]) for v in c]
+        assert all(l<=u for l,u in zip(lower,upper))
+        exact = sum(int(v["equal"]) for v in c)
+        improved = sum(l>F(v["prior"]) for l,v in zip(lower,c))
+        assert exact==int(r["equal"]) and improved==int(r["improved"])
+        stats = [median(lower),max(lower),max(upper)]
+        assert stats==[F(r[key]) for key in ("median","maximum","max_upper")]
+        summary.append([r["mu"],exact,improved,*map(str,stats)])
+    data = []
+    gained = 0
+    for v in read("gapcurve_extrema"):
+        n,person,role = pick(v,"idx pair role")
+        assert n==3*person+role
+        a,b,c = pick(v,"a b c")
+        lo,hi = pick(v,"lower_ppt upper_ppt")
+        result = "0" if not hi else format(F(lo,10**12),".9f").lstrip("0")
+        if hi:
+            assert hi==lo+1 and format(F(hi,10**12),".9f").lstrip("0")==result
+        q, = [r for r in records if r["mu"]=="1/4" and pick(r,"pair role")==[person,role]]
+        assert q["closed"]=="0"
+        assert F(q["lower"])<=F(lo,10**12)<=F(hi,10**12)<=F(q["high"])
+        gained += int(F(lo,10**12)>F(q["prior"]))
+        data.append([str(n),a,b,c,v["begin"],*pick(v,"spans leaves"),result])
+    assert len(data)==5 and gained==4
+    return {"packing":summary,"roots":data}
+
+
 def normalized(table):
     def cell(x):
         x = str(x).replace("−","-").replace(",","")
@@ -206,7 +240,8 @@ def main():
     p.add_argument("--check",type=Path,help="manuscript figures.json file to compare")
     p.add_argument("--show",action="store_true",help="display machine-readable exhibit rows after summary")
     opts = p.parse_args()
-    tables = {**examples(),**trained(),**followups(),**inverse(),**restriction(),**positive_margin()}
+    tables = {**examples(),**trained(),**followups(),**inverse(),**restriction(),**positive_margin(),
+              **continuous()}
     points = timing()
     assert sum(int(r[1]) for r in tables["sourcecost"]) == 144
     assert sum(int(r[2]) for r in tables["sourcecost"]) == 1691

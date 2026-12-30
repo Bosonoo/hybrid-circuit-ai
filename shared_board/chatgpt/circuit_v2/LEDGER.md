@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTSUM: test the one-vertex constant for all uniform slices
+
+[Predictions and plan](TILTSUM.md). Seek an exact comparison in arbitrary rank by retaining the conditional divergences at deletion in both orientations. The conjectured constant is the earlier one-vertex lower bound. The proposed multi-vertex caps are upper estimates. The full boundary inequality on arbitrary weighted families is separate. The design records prior examples, exploratory work and the closed and one-sided checks before the new panels.
+
 ## 2026-12-30 UTC • TILTEDGE: a change of extremal cut at twenty vertices
 
 [Plan and results](TILTEDGE.md) and [proof](TILTEDGE_PROOF.md). For uniform unordered pairs the best exponential Markov factor conditional on at least two qualifying pairs first favors a triangle over two edges at n = 20. A separate weighted boundary argument using two elements at a time improves the general slice degree estimate. Both traversals agree across 88,032 cuts, 121,332 family and weight checks and 14 comparisons of bounds. The higher-rank sharp constant remains open here. Also add the independent proof check in [PREFIXCOST](PREFIXCOST.md).

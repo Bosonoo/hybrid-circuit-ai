@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAIRWIRE finite outputs
+
+[Exact local exchange condition](PAIRWIRE_ALPHABET.md) for finite marked and unmarked alphabets with or without conserved counts. The proof includes unknown totals and all-distinct inventories. A four-site, one-bit example exchanges four distinct symbols in one shared reading strictly below error 1/12. For the full product alphabet the optimal minimum spacing is calculated with the normalization cost included. Two traversals agree on 2,246 packing checks and 188,280 designs. These are ideal channel results. No new model fit or paid work.
+
 ## 2026-12-30 UTC • PAIRWIRE: how common feedback changes the near-limit cost
 
 [Proof and checks](PAIRWIRE_FEEDBACK.md). For fixed R greater than one, site-specific rules and exact local recovery in a shrinking band, the necessary and sufficient order becomes log n / log log n with shared feedback versus log n without it. At 256 sites and R=2 the noninteractive minimum is 11, versus an adaptive upper bound of seven in that band. The construction passed 199,601 one-letter branches and 432,507 transitions on smaller full histories. Ten boundary tests. Theory under a fixed channel, no new training or external expense.

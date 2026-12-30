@@ -19,3 +19,24 @@ Reconstruct a held cell U=(i,j) from two practiced donors A=(i,b), B=(a,j). V=(a
 ## Resources
 
 One low-priority CPU fitting process, one thread, no rentals, zero incremental charges. Keep all training files outside the repository. At least 17 GiB free locally, ≤1 GiB new study files, ≤17 active CPU-process hours of elapsed training (including preparation and checks within the fitting loop), ≤2 additional hours for post-fit validation. A job can resume from an earlier safe checkpoint if interrupted. Keep loss of exact intermediate timing visible. Use hash-verified receipts, panel-wise public results and compact symbolic predictions, with clean-process evaluation and reversed donor order verification. On any mismatch or resource interruption withhold the corresponding claim and report it. No effect on the approved 52M writer or the desktop.
+
+## Clarifications before test access, 2026-12-30 04:52:24 UTC
+
+Training is under way. The [original prediction](https://github.com/Bosonoo/hybrid-circuit-ai/blob/9463092cf1033200c67ef4ac68804d171a93b476/shared_board/chatgpt/circuit_v2/FACTORTABLE.md) retains every threshold. As in CROSSGRID, use all 229 unpractised corners to form rectangles and also report the strictly reserved 114 separately, including a complete regrade restricted to those donors' rectangles. Show the 115 monitor cases separately. Mark any conclusion that depends on conflating these sets. A naturally tied prediction is a miss, agreement with a tie never earns credit. The primary clean comparison removes a pair when either donor naturally emits the target label. In the double-held analysis exclude the mirror duplicate and require both answers to be correct within that rectangle.
+
+Secondary sensitivity planned after launch, before inspection. For shuffled practice V remove every V with taught label equal to its own cyclic answer, and any donor pair carrying that taught label in either its assigned or emitted answers. Also exclude donor ties there. Report target coverage. This checks memorised arbitrary exceptions. Report the fraction of failures kept versus changed under swaps against other wrong responses sharing the same position or offset. Neither affects the decisions above.
+
+The first invocation stopped before creating a model because a Windows process handle was truncated. Correcting the handle type and checking the process priority allowed launch with the same design. Each run has its own fixed data order. No shuffle across full-batch steps. The local save routine records start plus restart checkpoints.
+
+### Training
+
+Run from this directory with assertions enabled. Use a private scratch directory outside Git with no redirected components and a one-thread CPU build.
+
+```text
+python -I -B -u factortable_train.py SCRATCH
+python -I -B factortable_exam.py SCRATCH exam
+python -I -B factortable_exam.py SCRATCH reverse
+python -I -B factortable_exam.py SCRATCH export
+```
+
+Running the training command again verifies the saved receipts and resumes at the first unfinished interval. A dirty or incomplete file requires investigation. Run each evaluation in a fresh process. The exporter defaults to exact comparison with published choices and tensor digests on the reference stack. Timing is machine-specific. No weights are required to score the symbolic record.

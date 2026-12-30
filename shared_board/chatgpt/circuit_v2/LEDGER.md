@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 04:55:48 UTC • HEAVYROWS • can the old witnesses fit together on so few rows?
+
+[Plan and thresholds](HEAVYROWS.md). Extend ROWLOAD by restricting old queries to the heavily changed rows. Test on the earlier evidence and with sparse interventions on exactly the six open readers. No new fitting or spending. FACTORTABLE is fitting in parallel, with its new tests unopened. See its [definitions and startup log](FACTORTABLE.md).
+
 ## 2026-12-30 04:46:26 UTC • READCONE, ROWLOAD and CROSSGRID • two secondary analyses and a public reader
 
 [All results, code and independent reconstruction](PAPER_STUDIES.md). [Original gates](metrics/readcone_checks_001.csv) held on the three large fits. [Open reader outcomes](metrics/rowload_open_001.csv) include 6 repairs in 1,139 strict losses with an oracle for each position. 12,288 planned CPU updates, 6 restart checks, 273.07 aggregate fit seconds. CROSSGRID's 60% error agreement prediction failed on every shuffled fit. The full donor reversal required a missing mask. 27 frozen replay checks passed. The [changes](CROSSGRID.md) preserve the earlier results. All local, zero added fees. Initial missing tokenizers dependency fixed by selecting the existing environment. Unit checks caught a boundary test using the excluded threshold 1, and the original FOOTHOLD test needs its documented local imports. 21 tests pass.

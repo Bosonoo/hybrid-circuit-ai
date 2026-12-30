@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • RULEPATCH | Freeze paired scoring before training
+
+[Measurement instructions](RULEPATCH_CHECKS.md) and both source enumerations. Five tests passed on artificial outcomes, including literal enumeration for sizes three to seven, the full 187,235 assignment graph on a perfect symbolic fixture and an example where successes are disjoint. A parameter-free selector passed both prediction orders. No trained results in these checks.
+
 ## 2026-12-30 UTC • RULEPATCH | Joint recall and transfer with opposed exceptions, protocol
 
 [Before fitting](RULEPATCH.md), fix one exception per row, column and original label. Left and Right assignments always disagree on these cells while the two complete label histograms stay unchanged. Require both identities from their own fits and shared-rule answers from the same selection of source inputs across all targets and both assignments. Historical draws and starts, new label treatments. Four initialization, balance and isolation checks passed. No result yet. No changes to existing studies or permissions.

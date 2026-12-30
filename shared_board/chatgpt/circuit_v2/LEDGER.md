@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • RETIME B | A selective return fails the conflict and retention tests
+
+[Results](retime_probe.md). After storage recovery, 52M frozen Joint starts 1 and 2, 92 development histories for contact, eight for speech. Selective versus original restored 19/15 internal positives and spoiled 46/51, with no paired listed-item success left. Correct spoken replies 20→22 and 28→24 of 28. Whole histories unchanged 2 and 4 of eight. Neither start passes either stage. Anonymous public verifier, 2,478 counts, six matching digest pairs. The 12 low-priority CPU invocations total 3,649.940 s. USD 0 additional. No retraining or device use, private model reconstruction remains separate.
+
 ## 2026-12-30 UTC • TIDEWAY | One censored walk and a separate enclosure plan
 
 Initial [interval study](TIDEWAY.md), first traversal on six starts. 215 of 216 type-by-fit calculations closed completely. Tied 2 with the same real pair twice stopped at 16,000 probes with seven intervals unknown from 8,003. The other five include only one learner whose ordinary success tends to one. Public recount checked prior decisions and nine tests. Opposite traversal pending. [Follow-up](TIDEWAY_SUPPLEMENT.md) specifies a separate calculation with a common variable. Keep the censored result and all original criteria. Additional spending USD 0, local CPU.

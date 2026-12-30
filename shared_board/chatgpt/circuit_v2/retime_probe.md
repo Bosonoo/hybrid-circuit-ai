@@ -70,3 +70,27 @@ Verification replays all lines of the chosen earlier route visit with the origin
 The **unrun** label above records the original cutoff. Available storage has recovered above the required floor. The first new model verification launch stopped during deterministic setup, before reading the pilot weights. In this CPU build the general deterministic switch imports compiler components that try to create a temporary file. The existing audit hook prevented that. The runner now sets one computation and one inter-operation thread directly and uses the eager CPU deterministic error switch with explicit checks for enabled and error mode. The write restriction remains. No compiled kernels are used.
 
 The first start-1 archive and sham verification then completed. This is a readiness check only. The fresh results still require their own matching traversals. For Windows replication set the process priority below normal before model loading.
+
+## Observations after recovery • 30 December UTC
+
+Two starts completed verify, contact and speech twice. The six result digests matched. All 2,478 anonymous counts agree and the original gates failed in both stages on both starts. Each cell with two numbers below gives the first and second start respectively. The seven arms in the data include the sham, which matched Normal. These are repeated synthetic comparisons. The contact and speech decks differ in size. Compare arms within each deck.
+
+| Arm | Internal positives /680 | Conflict errors /40 | Opposing listed items /20 | All post-account /92 | Spoken positives /28 | Negative starts /24 | Whole spoken /8 |
+|---|---|---|---|---|---|---|---|
+| Normal | 365, 400 | 24, 24 | 6, 12 | 20, 12 | 20, 28 | 4, 4 | 2, 4 |
+| Cut | 304, 322 | 12, 6 | 0, 0 | 20, 10 | 19, 24 | 2, 0 | 2, 4 |
+| Feature | 261, 285 | 6, 6 | 0, 0 | 20, 10 | 16, 16 | 2, 0 | 2, 2 |
+| Site | 352, 389 | 24, 24 | 6, 12 | 20, 12 | 21, 28 | 4, 4 | 2, 4 |
+| Selective | 338, 364 | 24, 12 | 0, 0 | 20, 12 | 22, 24 | 4, 2 | 2, 4 |
+| Amount | 340, 364 | 24, 12 | 0, 0 | 20, 12 | 21, 24 | 4, 2 | 2, 4 |
+
+Selective restored 19 and 15 internal answers while losing 46 and 51. On the small spoken subset it restored two and spoiled none for start 1, restored none and spoiled four for start 2. On the four spoken conflicts it failed four and two, the same as Amount. It never increased the number of whole spoken histories. On the full internal panel, both Selective and Amount lost every paired listed-item success. Thus the apparent reduction in some unwanted attempts comes with lost access to context that really matters. Keep the reference rule. This pilot does not establish fluency, a safe companion, a general claim about delayed processing or a causal advantage over matching total strength.
+
+The six forward and six reverse invocations totaled 3,649.940 elapsed seconds with largest observed process peak 725,258,240 bytes. No additional project charges. The pilot used the existing local checkpoints with no optimizer steps. The [public verifier](retime_tables.py) recomputes the screen separately, reconstructs the anonymous proof objects, and checks both digest columns against the three runner source files and every disclosed aggregate. It requires no weights. To compare new outputs collect just the last JSON object from each of the twelve live invocations into an array in a local file, in any order. Costs may differ. Digest agreement covers the records represented by hashes. Public verification of an aggregate is weaker than executing the private checkpoint.
+
+```
+python -I -B retime_tables.py
+python -I -B retime_tables.py --compare CAPTURE
+```
+
+Published evidence includes [totals](metrics/retime_b_counts_001.csv), [gate checks](metrics/retime_b_checks_001.csv), [proofs](metrics/retime_b_proof_001.csv), [cost](metrics/retime_b_cost_001.csv) and [branch timings](metrics/retime_b_arms_001.csv). No raw turns, personal profiles, learned weights or device actions are included.

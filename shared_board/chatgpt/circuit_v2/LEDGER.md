@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • WAKEWIRE | The first term separating final and complete decisions for any fixed horizon
+
+[Proof and reproduction](WAKEWIRE.md). For local priorities on single-token exchanges we obtain matching third-order terms at a fixed horizon. Whether to reserve a second priority reduces to selecting at most one real date, with an explicit cost if it is early or no date is selected. The monotone stopping argument has precedents. The projection from the exchange task and the coefficients are the subject of this analysis. The calculation checks 45,360 projected orders and 83,173 rank-by-calendar cases. A separate representation traces all origins for 5,270 restricted endpoint partitions. [Exact costs](metrics/pairwire_wake_online_001.csv) include both the advance-flag and causal comparisons. An iterated limit of one coefficient does not license growing the horizon in the original expansion. No new fit, change to a training gate or expenditure.
+
 ## 2026-12-30 UTC • TELLER | Earlier lexical parameters recovered seven lost answers. The reciprocal test missed.
 
 Four fixed-weight replays, each reversed. Giving the OPENHOUSE Pupil the parent's relay repaired all seven known route losses. The converse induced three, below the four required. A separate Reading comparison spared every adapted answer and lost one parent answer. Earlier spelling checks and the unmixed first writer were unchanged within each comparison. [Design and caveats](TELLER.md), [exact counts](metrics/teller_scores_001.csv) and [public audit](teller_audit.py). Start one only. Turn interventions give no tested policy for a new conversation.

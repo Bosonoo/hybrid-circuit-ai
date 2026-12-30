@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • MASSWIRE: separate background dilution by time of exposure
+
+[Prospective computational checks](MASSWIRE.md). One previously unidentified history was the first failed type at a wider sampled size in all five perfect PAIRWIRE fits. Test every intervening integer, perturb each subset of twelve times and seek rigorous intervals for the long tail of roster size. Keep all six previously specified starts.
+
+## 2026-12-30 UTC • PAIRWIRE: sharp common-current bound and six matched refits
+
+[Argument](PAIRWIRE_PROOF.md) and [verification](PAIRWIRE.md). For a single holder among n sites with only a uniform mean, the supremal common adversarial error for guaranteed tracking is 1/n. Known inventories and adaptive weighting yield separate results. All 30 archived panels and six training trajectories were recovered in two refit orders. All five linked fits with perfect original long groups lost at least one two-event type by twelve sites. Three broke below half the optimal amplitude at six. This is a direct-contact experiment.
+
 ## 2026-12-30 UTC • PAIRWIRE: a noise limit for exchanges through a common current
 
 [Plan](PAIRWIRE.md). Ask how reliable a transposition can be using one global mean and local memory. Include weaker and stronger readouts, known and unknown record totals, and marker and content weighting. The analytic predictions and older [results](FLYSTITCH.md) are known. Freeze checks and a new two-trade stress test on all linked six-slot and tied GRU starts before empirical work. Public synthetic inputs only.

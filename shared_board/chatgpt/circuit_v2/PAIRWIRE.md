@@ -24,3 +24,49 @@ Use all three linked starts for both seven-state layouts (slots and tied) in FLY
 * Primary descriptive predictions. At least one fit perfect on all 96-event cases will fail on an unperturbed two-event example at a wider size. At least one fit perfect on the clean six-site cases will fail below half the optimal radius there. At least one electrical and one GRU fit will produce different robustness outcomes across seeds. The coupled midpoint must defeat the conjunction of two final decisions on every fit. If it does not, inspect the numerical implementation, common currents, thresholds and timing. Standards for engineering promotion from the earlier study stand unchanged. No family preference test.
 
 All comparisons are by original start with complete history counts and individual decision counts. Report regressions even when the mean rises. Keep the evidence public as source code, hashes and measurements. Any raw model files and optimizer states stay outside Git. First verification on CPU in one thread, at most two hours per direction, 128 MiB of new scratch, preserve 17 GiB free, zero rental, no new data or device input. Stop and report mismatched hashes. A subsequent study of training with a noisy current or rigorous intervals for fitted weights would need separate controls. The group symmetry and explicit contacts here make the task easier than reading an English description.
+
+## Results • 30 December UTC
+
+[Proofs, a coding construction and restrictions](PAIRWIRE_PROOF.md). For one notebook and equal weights, error below 1/n is achievable at population size n. Error of 1/n can defeat any policy of this form in two real exchanges. This is the radius of the *best possible* scheme in the stated class. The trained cells have their own limitations. The construction uses exact local initialization and a specified exchange rule. The learned cells below use no such rule.
+
+### Exact comparisons
+
+* [One holder](metrics/pairwire_bit_001.csv). All 56 settings passed the 5,684 signed checks below equality and the 1,792 endpoint comparisons bounding separation. At equality the midpoint was ambiguous in each.
+* [Known and unknown inventories](metrics/pairwire_symbols_001.csv). The complementary and participant-only digit constructions passed 140,640 received-digit checks over 17,580 symbol pairs in 612 settings. Each setting has a pair meeting at the boundary. [Message grids](metrics/pairwire_packing_001.csv) include 10,122 nonempty signal subsets over 18 configurations. In three settings the discrete grid at equality allows fewer messages than a continuous channel at the same error. The limits in the proof describe real-valued sends.
+* [Adaptive content weights](metrics/pairwire_attention_001.csv). Checked 1,760,590 integer weight settings, with a separate 254,800 message-pattern comparisons on the smaller grid. Of 348 cases, 117 chose the lower endpoint (including 29 degenerate intervals), 125 the upper and 106 an interior optimum. At n=12, R=4 the gap is 0.350065617814 to 12 decimal places by truncation, versus 0.349845201238 at the best integer weights and 5/18 with fixed mark weighting. Divide these gaps by two for radii. Integer and square-root calculations are checked independently against rational bisection. With R=3 the preferred endpoint reverses between n=4 and n=12. The formula does not give the optimum when the normalized denominator is separately observable.
+
+### Performance of the actual cells
+
+[New width results](metrics/pairwire_width_001.csv) · [Perturbations](metrics/pairwire_noise_001.csv) · [Two-history control](metrics/pairwire_midpoint_001.csv) · [Outcomes](metrics/pairwire_decision_001.csv)
+
+Six sets of weights were reconstructed from the public training code, with matching initial and final tensors by digest, practice schedules, resumes and 30 original tests including the tapes. All scores below use these same starts. The old measurements are from [the original note](FLYSTITCH.md). The new ones are CPU binary64 runs, with operands sorted before taking each mean to remove summation order effects. A check against the original binary32 readout on all short cases at six sites gave no changed decisions. The tied GRU is a shared local GRU with a common mean and slow scalar.
+
+| Model and start | Original whole groups at 96 of 128 | All decisions at six of 36 | First wider size with a miss | First disturbance with a new miss | Worst absolute shift in midpoint test |
+|---|---:|---:|---:|---:|---:|
+| Electrical 1 | 128 | 36 | 12 | 40% | .143308055 |
+| Electrical 2 | 128 | 36 | 8 | 40% | .140382468 |
+| Electrical 3 | 128 | 36 | 12 | 80% | .142553986 |
+| Tied 1 | 128 | 36 | 8 | 40% | .149144930 |
+| Tied 2 | 0 | 33 | 7 | 5% | .079063920 |
+| Tied 3 | 128 | 36 | 12 | 80% | .145317797 |
+
+Each width or noise value here is the **first sampled** one satisfying the test, without any monotonicity claim. The percentages denote fractions of 1/6. Each nonzero level tests all 256 sign patterns on the eight ticks of the two trades after the clean opening. There are 36 history types at six sites. Every corner must be right to count a history as robust on this test. Correct endpoints alone can conceal earlier errors. At 40% electrical starts 1 and 2 lost 24 and 42 of 9,216 type and sign combinations respectively. Tied 1 lost eight. Electrical 3 and Tied 3 lost none at 40% and 736 and 466 at 80%. Tied 2 already had clean failures. At 80% this model repaired 176 and spoiled 1,306. Fixed-size nominal success, invariance to roster size and tolerance of channel noise are distinct.
+
+All six runs passed both endpoint decisions in the two clean disjoint-trade controls. Each lost exactly one of those two endings when the shared currents were coupled. All first trades still scored correctly. Giving both worlds the same perturbation sign each tick instead left both endings correct in five fits for the positive sign and two fits for the negative sign. A sign control can itself be damaging. Midpoint coupling forces equality in the untouched sites and conflicts at the readout.
+
+All three qualitative width, robustness and seed-variation forecasts were met. The 96-event successes and the new history types repeatedly probe six fitted models. They are not independent replications. On each previously perfect fit the first wider failure followed the same pattern. A holds the notebook. B and C trade, then A and B trade. The model chooses C. This last observation is exploratory and motivates [MASSWIRE](MASSWIRE.md).
+
+### Recount
+
+From this directory in an unmodified checkout run the following. WORK means the same trusted scratch parent outside Git. The refits require PyTorch 2.14.1+cpu and NumPy 2.5.5 for the reference environment, CPython 3.13.14. All other commands except `pairwire_stress.py` need only standard Python. Set OMP, MKL and OpenBLAS threads to one. Preserve LF line endings. Do not disable assertions.
+
+    python -I -B pairwire.py
+    python -I -B pairwire.py --reverse
+    python -I -B pairwire_grade.py
+    python -I -B test_pairwire.py
+    python -I -B pairwire_refit.py WORK
+    python -I -B pairwire_refit.py WORK --reverse
+    python -I -B pairwire_stress.py WORK
+    python -I -B pairwire_stress.py WORK --reverse
+
+The two six-model refits and original panel checks took 219.358 and 219.647 seconds. All 512-step trajectories agreed between runs. The first stress checks used the six completed forward refits while the second suite of refits was still under way. Stress runs took 21.439 and 22.247 seconds. They agreed in both orders. The two arithmetic runs took 9.9204 and 9.3049 seconds. These timings exclude process startup. The public checks include 14 unit tests. Public verification compares all records. Raw outputs in [history](metrics/pairwire_history_001.csv) use zero-based sites and −1 for a tie. The `original` column counts differences from the earlier numeric implementation at six slots. Other sizes have −1 in this field. Multiplicity holds the opening owner fixed. The summary includes all n opening owners. [Corner masks](metrics/pairwire_corners_001.csv) store success bits for each position, hexadecimal after the x, least significant bit for all-negative noise. Bit j in the sign index chooses positive noise at tick j after opening. [The two-world traces](metrics/pairwire_coupled_001.csv) contain means, heard values, target scores relative to the best other site and C minus F contrasts scaled by 1,000,000,000. F is the fourth site in the proof, index 3. Ticks outside event boundaries have −2 for ungraded choice and −20 in unscaled gap units. In the adaptive comparisons, fixed, integer and optimal store gaps multiplied by 10^12 and rounded down. The exact optimum is (u−2√v)/w. Fields in [bit trials](metrics/pairwire_bit_001.csv) include the gap numerator r+1 and the truncated radius in the same 10^12 units. A separate exploration initially passed the string-valued optimum label to an integer-only field reader. The reader now preserves this label. The stored rows and tests were unchanged.

@@ -1,0 +1,7 @@
+seed,arm,control_first,control_last,control_joint,paired_first,paired_last,paired_joint,plus_first,plus_last,plus_joint,minus_first,minus_last,minus_joint,peak
+1,slots,2,2,2,2,1,1,2,2,2,2,1,1,143308055
+1,tied,2,2,2,2,1,1,2,2,2,2,1,1,149144930
+2,slots,2,2,2,2,1,1,2,2,2,2,1,1,140382468
+2,tied,2,2,2,2,1,1,2,1,1,1,0,0,79063920
+3,slots,2,2,2,2,1,1,2,2,2,2,2,2,142553986
+3,tied,2,2,2,2,1,1,2,2,2,2,2,2,145317797

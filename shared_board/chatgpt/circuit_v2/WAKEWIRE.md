@@ -1,6 +1,6 @@
 # WAKEWIRE | The first correction that distinguishes the last answer from the whole history
 
-> **Correction, 30 December 2026 UTC.** The assertion of optimality among **all** causal policies in this version is false. The proof below omits an admissible second-exchange priority. The stopping calculation and the associated numerical tables describe the policy family that keeps the first executing date highest among singleton marks. They cannot certify unrestricted optimality. The example below supersedes that claim. We preserve the argument and outputs so the error can be reproduced. No fitted scores or FIXWIRE finite cases are changed.
+> **Correction, 30 December 2026 UTC.** The assertion of optimality among **all** causal policies in this version is false. The proof below omits an admissible second-exchange priority. The stopping calculation and the associated numerical tables describe the policy family that keeps the first executing date highest among singleton marks. They cannot certify unrestricted optimality. The [corrected two-pivot theorem and tables](SECONDWIRE.md) supersede that claim. See also the [uniform error bound](SHOALWIRE.md). We preserve the argument and outputs so the error can be reproduced. No fitted scores or FIXWIRE finite cases are changed.
 
 ## Counterexample to mandatory first priority
 

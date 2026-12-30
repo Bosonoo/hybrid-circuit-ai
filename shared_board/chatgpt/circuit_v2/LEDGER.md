@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SECONDWIRE and SHOALWIRE | two admissible priorities and a population error bound
+
+[Corrected argument](SECONDWIRE.md) and [growing horizons](SHOALWIRE.md). Only the first two real exchanges can lead the singleton ranks at third order. Choosing between them changes 22 of the original 84 coefficient calculations. At execution chance 1/20, the second wins for 2 to 14 and 25 to 40 dates remaining. Separate rational programs verified the switches and an all-later bound. Earlier outputs remain the first-family control. The unrestricted calculation improved 985 of 19,530 nonidentical independent flag laws. The same population expansion has a uniform error at most 144 times T to the fourth over n to the fourth for n at least three times T squared. These are theoretical priorities and checks, separate from measured learner performance. No gate, fitting, access or spending change.
+
 ## 2026-12-30 UTC • SECONDWIRE | counterexample to unrestricted optimality in WAKEWIRE
 
 The requirement to get earlier decisions right allows an untouched later opening. The asserted necessity of keeping the first singleton highest is false. At four dates and execution chance 1/5, a second priority improves the third-order coefficient by 12/625 over the earlier stopping policy. Exact [correction and counterexample](WAKEWIRE.md) in both orders. Preserve the earlier outputs as a restricted calculation. No changes to training, the fixed-size cases or measured decisions.

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • PAIRWIRE | Verify the new comparisons with the original exhibits
+
+[Exhibit builder](pairwire_exhibits.py) now reads all three [fixed-budget and repeated-address comparisons](PAIRWIRE_FRONTIER.md) alongside the original tables. It checks 17 tables and three quantitative figure series on the same public inputs. Run without arguments for JSON. No change to any proof, input table or reported setting.
+
 ## 2026-12-30 UTC • PAIRWIRE | When the last two uses cannot benefit from feedback
 
 [Two-use criterion and local version](PAIRWIRE_TAIL.md) and [fixed-budget asymptotic constants](PAIRWIRE_FRONTIER.md). At n≥100R two scalar uses are possible exactly when the earlier scalar count reaches n, even adaptively. A calibrated repeated-address construction matches a finer converse at fixed d. At n=256, R=2 and δ=2^(−40), exactly four uses without adaptation and three with it. Exact interactive lengths on 94 of 128 settings, remaining bounds reported. First checks corrected an omitted edge in the expected graph. Strict geometric spacing is needed in the converse check. Earlier example at L=G−1/65,536 now has bounds three to six. Both enumeration orders reproduced the evidence. Zero training, rental, data acquisition or hardware claims.

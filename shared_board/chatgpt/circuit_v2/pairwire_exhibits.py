@@ -202,6 +202,37 @@ def ledger():
             for label,name,k,unit in keys]
 
 
+def endgame():
+    lengths=rows("frontier_map")
+    three=rows("frontier_three")
+    extra=rows("cascade")
+    sinks=rows("tail_sinks")
+    budgets=[x for x in rows("precision_rate")if x["log2n"]<=128]
+    assert len(three)==6 and len(lengths)==128 and len(extra)==61
+    assert sum(x["lower"]==x["upper"] for x in lengths)==94
+    assert sum(x["fixed"]>x["upper"]for x in lengths)==61
+    assert sum(x["fixed"]>x["upper"]and x["sharp"] for x in lengths)==28
+    assert sum(x["paths"]for x in extra)==13325966
+    assert sum(x["tested"]for x in sinks)==201600
+    assert all(x["hidden"]==x["collapsed"]and x["sinks"]==2 for x in sinks)
+    assert sum(x["queries"]for x in three)==7054682
+    front=[[f(s[k])for k in ("p","b","q","fixed","lower","upper")]
+           for s in lengths if s["n"]==256 and s["p"]in
+           (0,8,16,24,32,36,40,64,80,96,128,512,1400,1440,1450)]
+    foldq=[[f(s[k])for k in
+            ("n","p","copies","b","fixed","active","passive","queries")]
+           for s in three]
+    third=[]
+    for s in budgets:
+        n=1<<s["log2n"]
+        v=next(x for x in extra if x["n"]==n and x["r"]==2)
+        assert v["two"]==s["new"] and v["three"]==s["first"]+3
+        assert v["q"]==s["q"]>=s["first"]+1
+        third.append([f(s[k])for k in ("log2n","first","second","nonadaptive","new")]
+                      +[f(v["three"])])
+    return dict(front=front, foldq=foldq, third=third)
+
+
 def collect():
     with localcontext() as ctx:
         ctx.prec=78
@@ -210,6 +241,7 @@ def collect():
         data.update(z)
         data.update(examples())
         data["audit"]=ledger()
+        data.update(endgame())
         return data,dict(preference=a,prices=b,terrace=c)
 
 

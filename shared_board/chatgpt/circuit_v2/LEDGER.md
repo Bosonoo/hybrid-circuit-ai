@@ -2,6 +2,20 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • KEELWIRE | Uniform priority bounds beyond disjoint schedules
+
+[Proof and reproduction](KEELWIRE.md). Follow-up to the corrected
+SECONDWIRE and SHOALWIRE arguments. Keep exterior encounters in place
+while varying a block of at most five marked dates. For the optimal
+local probabilities the error around the corrected third-order law is
+bounded by 4096 T³/n⁴ for n≥512T. The difference between terminal and
+whole-history scoring has the stated leading term for T=o(n). Requiring a
+specified later singleton to lead introduces a separate cost. Includes
+403,200 projected orders, 494,472 combinations of calendar type and rule,
+610 polynomial checks, 90 long-horizon enclosures and ten tests.
+Recorded both traversals. These are mathematical controls, with no new
+fit or change to neural study gates. Local computation, no rental.
+
 ## 2026-12-30 UTC • WEIGHWIRE | Evaluation and counting code before the new scores
 
 [First plan](WEIGHWIRE.md) and fits at ff486ef4. This adds the evaluator, grader,

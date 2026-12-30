@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • VERGEWIRE | How readout stability changes at the communication limit
+
+For a fixed Lipschitz system, any simultaneous local signs under worst-case errors have margin at most order 1/n² at the critical constant. Below it one power of n returns. In the cases with an attained positive-horizon construction, one decoder gives both orders and a shrinking allowance for excess error without being told the actual error. P=1 fails exactly at the limit. [The statement](VERGEWIRE.md) specifies the covered widths and constants. All 204,732 rational score checks and 384 paired comparisons passed and matched the reverse traversal, with eight unit tests. No fitted networks or paid resources.
+
 ## 2026-12-30 UTC • RIDGEWIRE | Sharp closed error bands for P at least seven
 
 The exchange theorem now covers all k,m with P=floor(2^(k/m))≥7, including examples outside the even division in GRIDWIRE. Two erasures established from just three earlier dates give space to separate touching intervals. Variable idle sends need a public total. See [proof, assumptions, commands and exclusions](RIDGEWIRE.md). On 3,632 finite evaluations with repeated controls, all 142,080 scores agreed with actual swaps under exact rational perturbations. Both traversals matched all four tables. Nine unit tests passed. P=1 fails. The earlier divisible cases stand. No claim of a general solution at smaller P, no trained model change, no rental.

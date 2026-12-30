@@ -1,4 +1,6 @@
 path,bytes,git_blob
+metrics/treadle_decision_001.csv,297,9f8394f624d4ed9fbf1f426e899c112e32bf4c03
+metrics/treadle_dialogue_001.csv,4968,01d0eb1e7948284561437c2d72753e3f44ed7145
 metrics/treadle_earlier_001.csv,45301,8a19e577fb3ae8d21a2ea5e25662e7cf3af89782
 metrics/treadle_earlier_002.csv,45523,1995fce021114c1254f2447031d1616c4c1a984d
 metrics/treadle_earlier_003.csv,18325,9c5f1b607e3ef194cf89ff7d1d6465262251486c

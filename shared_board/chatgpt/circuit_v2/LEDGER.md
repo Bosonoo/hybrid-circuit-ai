@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTEDGE threshold graphs and slice probabilities
+
+[Secondary predictions](TILTEDGE.md). Check an exact change in the worst comparison at two versus three qualifying edges and a proposed improvement by conditioning on all but two elements. The earlier spectra are known. The edge calculation, threshold and candidate proof precede the new finite checks.
+
+## 2026-12-30 UTC • TILTFORK a sharp second comparison without equal probabilities
+
+[Derivation](TILTFORK_PROOF.md) and [reproduction](TILTFORK.md). Conditioning on letters gives a sharp comparison for two or more tuples on arbitrary finite products. Direct exchange of minimum and maximum fails. On seven additional products, 28 of 84,168 multiword cuts met the second constant, all on two words. Certificates were strict on all 36,486 distinct qualifying families with three or more members. Repeated in reverse order. These are probability results, independent of learned model performance.
+
 ## 2026-12-30 UTC • TILTFORK heterogeneous products
 
 [Proposed second constant and verification](TILTFORK.md). Extend the earlier two-tuple question to all positive product laws. The apparent interchange of a maximum and a minimum fails already on two sites. Check a different bound by recursive conditioning. Earlier observations known, new finite checks specified before their execution.

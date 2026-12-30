@@ -30,3 +30,28 @@ Require strict loss for three or more tuples, including one-sided limits, and sh
 * Enclose score ratios and candidate optima by rational arithmetic. Identify exact cases algebraically and preserve unresolved comparisons. Reconstruct R's two orders of optimization. In T separately test a disjunction of rare letters at two sites together with the third rare letter. The bound using projections may be loose there even if the sharp restricted constant holds. No prediction on the overall number of loose bounds.
 
 No learning or external compute. Allow three hours of local elapsed time per traversal, including slower verification, with a fresh reverse traversal and sorted byte comparison. Keep the earlier published results even on a failed prediction here.
+
+## Calculation
+
+See [proof](TILTFORK_PROOF.md), [finite verification](tiltfork.py), [measurements](metrics/tiltcut_fork_001.csv), [display checks](tiltfork_exhibits.py) and [unit cases](test_tiltfork.py). Run locally from this folder with the standard library and assertions enabled.
+
+```text
+python -I -B test_tiltfork.py
+python -I -B tiltfork.py
+python -I -B tiltfork.py --reverse
+python -I -B tiltfork_exhibits.py
+```
+
+For each score law build the exact rational odds for all candidates. Enclose the minimum by monotone root signs or evaluate at one. On two sites test for rational square roots directly. For the candidate at site i an independent calculation scores membership in the corresponding rectangle, convolves the integer weights and uses the score-polynomial route. Count equality using a recognized common loss or an exact endpoint, never equality of displayed numbers.
+
+For each of the new families with at least three members, enumerate every path at the least available site probability as in the proof. Use v₀ = 1/(4U), U the upper endpoint for the new constant. This leaves room for the multiplicative discount at binary roots. Clear denominators and powers when comparing paths. At any rational argument take the largest active derivative on ties, giving a right derivative. Bisection on a grid of denominator 2⁶⁴ seeks a point below the lower endpoint of the proposed constant. Scoring all paths at that rational point is sufficient to verify the strict inequality. No claim of an exact optimum over paths is needed. At exp(b) = 2 independently check the finite tilted value against the envelope. Omit the root discount when v falls below v₀.
+
+## Findings
+
+* The 24,354 earlier score assignments contained 117,261 cuts including 111,373 with multiple qualifying words. There were 250 sharp multiword cases across all earlier grids. The 18,849 additional assignments had 89,384 cuts, including 84,168 with multiple words. There were 28 ties, all with two passing words. All 24 product laws admitted witnesses and no comparison remained unresolved.
+* Of the 23 products with multiple sites, 11 had a strict improvement over the earlier bound. The four earlier improvements were on C, E, H and P. All seven fresh products improved. Grid A is a single site and has no earlier multisite bound.
+* On 11 of the 84,168 new multiword cuts the original projection bound exceeded the sharp second constant. For example T's rare disjunction has projection odds 9801/199, 9801/199 and 99. Its projection bound exceeds 435.27355, whereas the sharp second constant is 396. These are bounds on different classes. The disjunction does not attain the sharp factor.
+* The 76,266 new cuts with three or more winners gave 36,486 distinct (law, event) combinations. Across 493,962 paths, every family had a rational certificate and all 76,266 finite tilt checks agreed. The largest path count for any one family was 31. The rounded upward ratio in millionths can equal one million even on a strict certificate, as in grid T. Strictness is compared before rounding.
+* Eight unit checks include the two-site crossing, a binary root with a necessary discount, inactive sites, scale invariance, and every monotone family on four bits having at least three members on one particular weighted product. The latter tests only the path computation. The monotone families include cuts not producible by any single additive score.
+
+The two traversals took 188.990 and 194.690 seconds on a shared local CPU. The sorted measurements agreed exactly. These finite comparisons are consistency checks on the calculations. The general claim rests on the elimination and crossing proof. No fit, device interaction, additional paid service or use of private evidence is involved.

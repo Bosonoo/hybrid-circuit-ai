@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/truss_queries_027.csv,64964,9c94354d33b8904d0dc9d67fe79cfa49c2c1a1d1
 metrics/truss_queries_028.csv,67436,ac22d91838e644a3bc9dbdab74d569c981123187
 metrics/truss_queries_029.csv,69501,6f1a80a996096f342c34498b1467bdc5e4c86593
 metrics/truss_queries_030.csv,69179,b4073ce6cf840b0c596648eb83e95eb671dbfd4c

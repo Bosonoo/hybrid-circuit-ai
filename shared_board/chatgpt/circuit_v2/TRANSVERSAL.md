@@ -19,3 +19,22 @@ Repeat at 32,000 and for both structured arms as secondary checks. Report also t
 ## Checks and limits
 
 After FACTORTABLE is complete, freeze the 115 × 115 ordered donor predictions on each arm, both checkpoints and both splits. Verify by fresh-process reversed order and publish symbolic outcomes with hashes. Check the counting program against permutations and direct scoring on small artificial inputs. Recompute all score distributions by an independent traversal starting at the opposite axis. Cross-check the sum of scores and the cut counts from marginal matching frequencies. Halt on a mismatch. Allow at most two additional local CPU hours, 17 GiB free, under 250 MiB new disk data, in-memory streaming where needed, no fee, no private data and no transfers. No effect on any other gate.
+
+## Reproducing the distribution
+
+The graph generator in [transversal_cover.py](transversal_cover.py) counts completions of each remaining set of opposite-axis vertices. It then materializes these assignments in chunks. In one pass rows are assigned to columns. The other starts from columns and reverses the ordering within degree classes and within lists. Each block has one bitmap per edge, with one bit per assignment. A nonedge (i,j) can use an ordered pair of incident edges (e,f) on the intersection of the two membership masks. These intersections partition the assignments. Summing the masks for correct pairs within each question gives a success indicator. Binary addition in parallel across assignments gives both scores for every matching. Joint counts and the two marginal sums are verified. The latter can also be calculated from edge-pair multiplicities alone.
+
+The pretest counted 242,448, 187,235 and 9,610,140 on **both** orientations. This graph-only traversal took 91 seconds. [Five tests](test_transversal.py) included direct scoring of small permutations, sparse and empty graphs, alternate chunk sizes, exact thresholds and the within-fit differences. No outcome on the 36 trained networks was used.
+
+Run after the FACTORTABLE primary evaluation and scores. Replace SCRATCH with its external working directory. The default mode compares against the archived symbols and counts. Use separate processes.
+
+```text
+python -I -B test_transversal.py
+python -I -B transversal_run.py SCRATCH exam
+python -I -B transversal_run.py SCRATCH reverse
+python -I -B transversal_run.py SCRATCH export
+python -I -B transversal_grade.py
+python -I -B transversal_grade.py --reverse
+```
+
+The last two commands are independent of PyTorch and the training files. The grade's optional elapsed parameter carries forward prior evaluation seconds for a local cutoff. The summary contains fractions before rounding. With an even number of matches use the lower integer median count, the least value whose cumulative mass reaches one half. The gate compares the median of three within-table **fractions**, unaffected by this quantile convention.

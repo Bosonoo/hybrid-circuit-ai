@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TRANSVERSAL enumerator and controls
+
+Five permutation and scoring tests passed. Both orientations of the [monitor graphs](TRANSVERSAL.md#reproducing-the-distribution) reproduced 10,039,823 assignments across the three tables. The enumerator and independent checks are ready. No new model outcome examined.
+
 ## 2026-12-30 UTC • TRANSVERSAL comparison fixed
 
 [TRANSVERSAL](TRANSVERSAL.md) will reuse monitor prefixes as a single shared set of 23 states across every target. The monitor graphs admit 10,039,823 matchings combined. The geometry is known from the unsupervised inputs. No outcomes on the ongoing 36 fits have been accessed. Score the entire distribution per fit against the practice and reserved panels, including the label permutations. Keep this supplement separate from the primary intervention results.

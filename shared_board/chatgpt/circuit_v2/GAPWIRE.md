@@ -55,3 +55,7 @@ Use only trusted refits made from the archived synthetic course and keep them ou
     python -I -B gapwire_grade.py
 
 The --write switch is for initial creation of absent public tables only.
+
+## Original 24 fits
+
+Both traversals of the earlier cases completed with byte-identical tables. All 171,072 decisions over 1,584 programs agree with the earlier records, with 2,042 ties under the tolerance rule. No unknowns. The smallest lower bound on the distance from the winner threshold was 204,824,372 times 10^-15 score units. Forward through the last fit 211.523 seconds, reverse 202.871 seconds, on the original audit machine. See [programs](metrics/pairwire_gap_early_programs_001.csv) and [summaries](metrics/pairwire_gap_early_summary_001.csv). The earlier grader is available as `python -I -B gapwire_grade.py --earlier`. The 72 new fits stay separate.

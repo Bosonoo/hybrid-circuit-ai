@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTWIRE | Sensitivity to execution probabilities and the earlier GAPWIRE result
+
+Earlier Tied grouping at first affected sizes. Equal pair configurations improve while the moved-trial rate falls at every independent execution probability in (0,1]. Fixed secondary test before opening the new results. [TILTWIRE](TILTWIRE.md) gives seven checks including known roots and rational roster enumeration. The separate [GAPWIRE](GAPWIRE.md) check on the earlier 24 fits verified all 171,072 decisions including 2,042 ties in both orders under the exact nonlinear map with stored coefficients. No new fit or spending. New group still unscored.
+
 ## 2026-12-30 UTC • GAPWIRE | Independent calculation of actual winners in both timing studies
 
 [Specification](GAPWIRE.md) and code before scoring WEIGHWIRE. Freeze the new method on its existing programs, using the older measured 24 as a separate check. Prove wins and ties by integer bounds on the exact real maps, including a separate logistic calculation using products over 21 octets. The first older fit matched on 7,236 decisions. Eight tests pass after correcting a unit test's expected background count at six sites from three to one when five sites are explicitly tracked. No model result was changed. The two-order calculation on all earlier fits is in progress. No paid resources.

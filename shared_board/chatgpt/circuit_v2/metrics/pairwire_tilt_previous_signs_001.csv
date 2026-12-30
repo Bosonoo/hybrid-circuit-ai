@@ -1,0 +1,13 @@
+study,size,arm,block,law,count,degree,order_zero,order_one,left,right,roots,shape,positive,negative,zero,half,one,both
+earlier,first,slots,0,types,12,2,2,0,1,1,0,plus,1,0,0,1/36,1/9,0
+earlier,first,slots,0,label,12,2,2,0,1,1,0,plus,1,0,0,113809/9979200,113809/2494800,0
+earlier,first,slots,0,moved,12,4,1,0,1,1,0,plus,1,0,0,129811601/2471182560,41278189/368831232,0
+earlier,first,tied,0,types,12,2,2,0,1,1,0,plus,1,0,0,1/108,1/27,1
+earlier,first,tied,0,label,12,2,2,0,-1,-1,0,minus,0,1,0,-6721159/3995671680,-6721159/998917920,1
+earlier,first,tied,0,moved,12,5,1,0,-1,-1,0,minus,0,1,0,-41281/1336608,-89301299/1430956800,1
+earlier,twelve,slots,0,types,12,2,2,0,1,1,0,plus,1,0,0,7/216,7/54,0
+earlier,twelve,slots,0,label,12,2,2,0,1,1,0,plus,1,0,0,245/19008,245/4752,0
+earlier,twelve,slots,0,moved,12,1,1,0,1,1,0,plus,1,0,0,245/3036,245/1452,0
+earlier,twelve,tied,0,types,12,2,1,0,1,1,0,plus,1,0,0,7/144,11/108,0
+earlier,twelve,tied,0,label,12,2,1,0,1,1,0,plus,1,0,0,287/6336,67/1584,0
+earlier,twelve,tied,0,moved,12,1,1,0,1,1,0,plus,1,0,0,49/759,49/363,0

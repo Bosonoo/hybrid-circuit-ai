@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTMASS unequal symbol probabilities
+
+[Predictions](TILTMASS.md) for the sharp tail comparison on nonuniform products and a possible strict penalty for events containing more than one word. Earlier product measurements are known. No changes to the active learning study.
+
 ## 2026-12-30 UTC • SLICESHIFT unaligned verification
 
 [Finite limitations and improvements](SLICESHIFT.md) retained. Both rounded bounds applied in 933 of 3,969 small cases. They applied at all ten larger odd lengths, narrowing nine intervals. All three files reproduced.

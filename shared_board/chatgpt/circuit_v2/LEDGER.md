@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TILTPAIR six fresh products verified
+
+[All six uniform products](TILTPAIR.md) witnessed the sharp restricted factor. None of 24,623 fresh cuts with at least three words met it. The eight earlier products were replayed separately. The [display audit](tiltpair_exhibits.py) now reads the older support-size field by its original name.
+
 ## 2026-12-30 UTC • TILTPAIR proof and verification code
 
 [Projection polynomial](TILTPAIR_PROOF.md) from the smallest symbol probabilities and the two ways to cover a qualifying pair. Six controls passed including unrestricted and weighted sites, ties and a nonrectangular event. [New sweep](tiltpair.py) has no fitted parameters.

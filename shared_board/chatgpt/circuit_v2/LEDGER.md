@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • SMOOTHWIRE and PINWIRE • A population exponent for repeated exchanges
+
+[SMOOTHWIRE](SMOOTHWIRE.md) derives matching smooth score exponents for a terminal comparison and for every site's local sign. The argument uses two-lane histories for the obstruction and a bounded two-exchange recursion for attainment. A direct rectified construction gives a different dependence. [PINWIRE](PINWIRE.md) fixes the coefficient and action checks on the 24 independent starts and six development fits before the new measurements. No additional training, change to MIDWIRE or rental.
+
+Separately [RETIME B](retime_probe.md) resumed archive verification using the deterministic eager CPU switch after a temporary-file probe failed at setup. The no-write guard remains in force.
+
 ## 2026-12-30 UTC • TUTORBENCH • The recovered start gives the same answers across tutors on the second screen
 
 [First and second replays complete](TUTORBENCH.md) at the original cutoff fits. Each arm got 8/32 fresh, 9/32 delayed, three complete and 10/32 on the sealed second screen. On that screen all four fits agree on every raw and delivered sequence despite different state digests. A report import was corrected and tested. No additional fit, new start or external teacher. No promotion.

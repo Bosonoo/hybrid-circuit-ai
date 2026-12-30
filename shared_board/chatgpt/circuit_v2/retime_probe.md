@@ -64,3 +64,9 @@ After storage recovery, replace HOME with the existing local synthetic study hom
     python -I -B retime_live.py speech --home HOME --seed 1 --tokenizer-site SITE --reverse SPEECH_DIGEST
 
 Verification replays all lines of the chosen earlier route visit with the original and sham writer, using start 1 record 19 and start 2 record 8. These two known failures are parity checks. The contact phase additionally checks all 24 archived route histories against the recorded internal decisions. The speech phase repeats the predeclared full-writer parity check before fresh material. Reversing traverses independent cases, arms and forks in the opposite order while preserving real causal dependencies. The free and internal phases are reported separately.
+
+### Recovery • 30 December UTC
+
+The **unrun** label above records the original cutoff. Available storage has recovered above the required floor. The first new model verification launch stopped during deterministic setup, before reading the pilot weights. In this CPU build the general deterministic switch imports compiler components that try to create a temporary file. The existing audit hook prevented that. The runner now sets one computation and one inter-operation thread directly and uses the eager CPU deterministic error switch with explicit checks for enabled and error mode. The write restriction remains. No compiled kernels are used.
+
+The first start-1 archive and sham verification then completed. This is a readiness check only. The fresh results still require their own matching traversals. For Windows replication set the process priority below normal before model loading.

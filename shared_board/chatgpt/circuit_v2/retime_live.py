@@ -76,7 +76,14 @@ def load(home, seed, tokenizer_site, watch):
     import pilothouse_pack as pack
     import pilothouse_run as runner
     from bookcloth_cell import empty
-    pack.setup()
+    # Eager CPU only. In this release use_deterministic_algorithms also
+    # initializes a compiler cache, which tries to write a temporary file.
+    # Use the equivalent deterministic error mode for eager kernels.
+    torch.set_num_threads(1)
+    torch.set_num_interop_threads(1)
+    torch.set_deterministic_debug_mode("error")
+    assert torch.are_deterministic_algorithms_enabled()
+    assert not torch.is_deterministic_algorithms_warn_only_enabled()
     assert str(torch.__version__) == ENGINE and torch.version.cuda is None
     assert pack.c.speech.FEATURE == probe.FEATURE + 1
     assert torch.get_num_threads() == torch.get_num_interop_threads() == 1

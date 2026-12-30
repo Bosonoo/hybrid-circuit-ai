@@ -1,0 +1,18 @@
+# SLICESHIFT | Two levels without alignment
+
+Post-analysis question after [SLICECAP](SLICECAP.md) and the more general [TILTCUT entropy result](TILTCUT_PROOF.md). Can the sharper two-level bounds with square-root factors apply to every interior sequence, even when neither block sum is an integer? As before, N counts generating points of coordinate sum Lc whose hull contains every permutation of r entries a and L−r entries b. Put ρ=r/L, c=ρa+(1−ρ)b and J=h(c)−ρh(a)−(1−ρ)h(b), with binary entropy in bits.
+
+## Proposed statement
+
+For ρ and a,b in a compact interior range bounded away from 0 and 1 with b−a bounded below by a positive constant, predict
+
+    L J + (1/2) log₂ L − O(1) ≤ log₂ N ≤ L J + (3/2) log₂ L + O(1).
+
+The entropy must be evaluated at the actual finite parameters. One should not substitute limiting parameters without controlling their convergence. No optimal logarithmic coefficient claimed. Use an integer overlap rounded in opposite directions for the two estimates. In the upper construction correct both level and spread with one common affine map. In the lower bound use the monotonicity of the shifted overlap majorant. To avoid a large denominator in the sampling step, test a fourth-moment estimate for signs of fixed-size subset sums. Moment arguments also occur in the literature on nonnegative subset sums, including [a recent preprint](https://arxiv.org/abs/2612.12625).
+
+## Finite risk checks before evaluation
+
+1. Enumerate all zero-centered versions of nonconstant multisets of 2 through 9 numbers from {0,1,2,3,4} normalized with minimum zero, and every nontrivial subset size. Verify second and fourth moments exactly by counting all subsets, and the proposed lower sign bound. Include a zero column, an independent two-block product and products with duplicated scores as toy tests. This checks the identity and its implementation. It cannot establish the asymptotic result.
+2. Test every two-level pair a,b in {1/8,…,7/8} with a<b at lengths 3 through 20 and all r between 1 and L−1. Record every inapplicable case where rounding takes an overlap to an endpoint or reverses the ordering. Retain such rows in the denominator. Test whether the affine map of the constructed means is exact, and verify all extreme-coordinate values are inside the cube. For lower rounding verify the overlap count by a second exact expression. Require lower ≤ upper whenever the method applies. Retain elementary bounds.
+3. Use lengths 33,65,129,257,513,1,025,2,049,4,097,8,193 and 16,385 with r=floor(L/4), a=1/4, b=1/2. Deliberately avoid divisibility by 16 here. Compare bit intervals with the original tagged-permutation bounds. No requirement to improve those intervals in every finite case. Report the scope of any exceptions. No change to earlier sizes or findings.
+4. Use two independent CPython processes with assertions, opposite order of cases, no rentals and a maximum of two CPU hours combined. Require identical sorted bytes. Preserve failed attempts, definitions and controls. No new model training or change in the ongoing language study.

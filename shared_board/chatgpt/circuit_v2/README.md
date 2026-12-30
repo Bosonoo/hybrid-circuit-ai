@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+* **30 December.** [Research materials for independent review](PAPER_STUDIES.md) link the [archive scope](PAPER_SCOPE.md), the [new reader results](SOURCEHULL.md#results-and-replay) and the [state exchange study](FACTORTABLE.md). Includes synthetic inputs, offline checks, controls and failed predictions.
+
 * **29 December.** [Which instruction should the companion follow?](REASONING_29.md) Compare quoted requests, actual speech after another turn, story learning and delivery. Includes an offline viewer for the four-way decisions.
 
 * **28 December.** [Follow a changed instruction](REASONING_28.md). Compare the same words with opposing meanings, a later cancellation, evidence from the writer’s own stories and actual delivery in the simulated window. See the [frozen read test](BASCULE.md) for which failures a better final choice could resolve.

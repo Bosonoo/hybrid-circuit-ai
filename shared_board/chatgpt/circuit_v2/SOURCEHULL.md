@@ -49,3 +49,24 @@ For fewer rows this remains an upper bound. The result is about freely chosen ol
 * Include the coordinatewise minima of each choice set as relaxed columns. At each search node solve one exact LP with these and the already selected obligations. Verify the upper bound with integer primal and dual witnesses, or a nonnegative improving ray. Prune at the incumbent. Otherwise close the node if the optimizer satisfies at least one choice in every group. For a ray, require nonpositive slope in one choice per group. If any group fails that test, branch over **every** choice of one such group. All groups must eventually pass or be exhausted.
 * Use scales ρ = 1/(L max(1,max sum(a))) with L = 32 and 2,048. For an unbounded objective choose z on the ray so that H'z = L. Otherwise use an exact maximizing point. Set b = min(1,1/sum(z)). Verify the old weights directly. Recompute the actual prices of both constructed banks. Each finite approximation must reach at least L/(L+1) of M. In the unbounded case the two ratios must exceed L−1.
 * [Small tests](test_sourcehull.py) use independent enumeration of active equations and exact Gaussian elimination. Check every combination of vertices on all 24 one-slot ternary and 112 two-slot binary pairs with the target in the first line and a mismatch in the second. Additional tests cover 100 systems of signed coefficients, missing targets, insufficient rows, ties, duplicates, rays and finite cases. The full-product comparison shares the LP price solver. It checks the enumeration and the search.
+
+## Results and replay
+
+The two traversals agreed on every [input](metrics/sourcehull_inputs_001.csv), [detailed record](metrics/sourcehull_costs_001.csv) and [count](metrics/sourcehull_summary_001.csv). 116 of 144 word-set pairs impose a finite factor when the old vocabulary is respected, 28 leave the ratio unbounded. One finite case has factor one. Both predictions hold. Factors and frequencies in increasing order are
+
+| Factor | 1 | 2 | 5/2 | 3 | 7/2 | 11/3 | 4 | 14/3 | 5 | 7 | ∞ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Word-set pairs | 1 | 23 | 1 | 41 | 3 | 1 | 36 | 1 | 8 | 1 | 28 |
+
+Pair 17 role 0 admits a factor approaching seven. Its second constructive check gives 90795/12971, about 6.99985. On the same words all 12 trained ratios were exactly one. The highest trained ratio, 1.40917 on pair 47 role 1, is below the factor three there. None of the 1,691 observed ratios exceeded the corresponding bound. Of the 331 measured on inputs without a finite ceiling, seven exceeded one and their maximum was 1.02564. A large or infinite ratio does not imply a large **absolute** improvement in tolerated replacement. Small denominators matter.
+
+The search visited 92,089 nodes across all 144 inputs and 75,655 on the most expensive input alone. The first run included generation and took 397.616 s. The reverse check from stored codes took 380.680 s. Both stayed within the time limit. CPU only. No paid compute. With CPython 3.13.14, assertions enabled and LF sources, use the following in this directory.
+
+```text
+python -I -B test_sourcehull.py
+python -I -B sourcehull_study.py
+python -I -B sourcehull_study.py --reverse
+python -I -B reader_exhibits.py --show
+```
+
+To regenerate the inputs replace the first forward study command with `python -I -B sourcehull_study.py --generator` in the open training environment specified in [the study index](PAPER_STUDIES.md#end-to-end-public-reader-training). The generator rechecks word and glyph encodings before the exact calculation. The solver alone needs the standard library. No weight file is required. [Exhibit reconstruction](reader_exhibits.py) checks the article tables and plot inputs against the public measurements.

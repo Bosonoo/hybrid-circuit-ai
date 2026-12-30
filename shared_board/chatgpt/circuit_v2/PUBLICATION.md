@@ -2,6 +2,10 @@
 
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
+## Archives 192–203 • 30 December UTC
+
+[Reader analysis and controls](PAPER_STUDIES.md) extend the open reconstruction to independent questions, exact change bounds and source restrictions. All six reader fits have reverse checks. The new [factor exchange study](FACTORTABLE.md) is fitting, with [single-block](BLOCKSWAP.md) and [discrete-answer](LABELDOOR.md) controls planned. None of its prospective results are in this cutoff. Scope is the recorded project research and public reproduction files. The earlier inventory of unavailable private sources still applies. No external submission.
+
 ## Archive 191 • 30 December UTC
 
 [Reproducibility materials for independent review](PAPER_STUDIES.md) add two analyses, six fresh reader fits, reverse examinations and a corrected complement alongside the historical test. The [prospective comparison](FACTORTABLE.md) has no results in this cutoff. The archive and coverage checks for earlier work retain their original dates. Private model files remain outside Git. No external submission.

@@ -10,7 +10,7 @@ For the latest reader mathematics, begin with [COATTAIN](COATTAIN.md) for the sh
 
 [SPELLRANGE](SPELLRANGE.md) reverses the problem, maximizing the gain over all incoming spelling dictionaries with each trained bank fixed. A positive difference is impossible for 1,211 of 1,691 eligible targets. [COUNTERNAMES](COUNTERNAMES.md) tests held names crossed with other interruptions. Keep that follow-up separate from the original assignment.
 
-On four additional interruptions, [COUNTERNAMES](COUNTERNAMES.md#results-and-replay) found seven threshold gains of at least .01 among 6,764 eligible repeated branches. With independent reads at each site, 5,249 of 5,289 strict losses were still excluded. The two fresh traversals agreed. [SOURCEHULL](SOURCEHULL.md) holds both messages fixed, allowing just the old storage weights to vary. It asks how much of the gap is already explained by the word sets.
+On four additional interruptions, [COUNTERNAMES](COUNTERNAMES.md#results-and-replay) found seven threshold gains of at least .01 among 6,764 eligible repeated branches. With independent reads at each site, 5,249 of 5,289 strict losses were still excluded. The two fresh traversals agreed. [SOURCEHULL](SOURCEHULL.md#results-and-replay) fixes both texts. Of 144 input pairs, 116 impose a finite ratio and 28 allow arbitrarily large ratios. The six actual readers attained at most 1.02564 on the latter inputs. See [all article tables and plot values](reader_exhibits.py).
 
 Additional tests use the same environments. To replay from the public records only, in this directory run
 
@@ -37,6 +37,8 @@ For a full check of the weights perform the reader rebuild below and follow the 
 ## Can a memory exchange recover an arbitrary lookup?
 
 [CROSSGRID](CROSSGRID.md) regrades [CROSSSEAT](CROSSSEAT.md) and supplies the exact donor complement for the two-layer split. The older ABBA test held the first layer fixed. All 27 new frozen checks verified the original state and the old symbolic choices. On randomly permuted training labels with weight decay, exchanging states recovered 94.36%, 85.42% and 84.20% of the practised labels even though the held rule scored only 3.92%, 4.56% and 6.25%. Mean agreement on the ordinarily wrong held cells was 56.38%, 52.35% and 52.39%. All three missed the 60% criterion. The overall negative-control prediction therefore failed. Correct results on both held corners of an unordered rectangle were 7,931, 7,961 and 7,727 of 7,969 for the three regularised true-rule fits. Rectangles reuse the same 529 cells. These counts do not represent independent training draws. See [checks](metrics/crossgrid_checks_001.csv), [controls](metrics/crossgrid_chance_001.csv) and the [new four-arm design](FACTORTABLE.md).
+
+[BLOCKSWAP](BLOCKSWAP.md) compares each individual state block against the two-block exchange. [LABELDOOR](LABELDOOR.md) asks if even a hindsight lookup table can recover the same answers given the two natural decisions and one donor identity. The new training cohort is still running at this cutoff.
 
 ## Public recount
 

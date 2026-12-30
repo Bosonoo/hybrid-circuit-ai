@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 06:28 UTC • SOURCEHULL results • LABELDOOR protocol
+
+[Both exact runs](SOURCEHULL.md#results-and-replay) agree on all 144 word-set pairs, 116 finite and 28 unbounded. No trained observation exceeds its bound. [Numeric exhibit builder](reader_exhibits.py) reconstructs the reader tables and plotting data. New [discrete-answer controls](LABELDOOR.md) are locked before inspecting the new cohort's predictions. No new fitting or charges.
+
 ## 2026-12-30 06:20 UTC • COUNTERNAMES outcomes • SOURCEHULL mathematics
 
 [Results of the two fresh traversals](COUNTERNAMES.md#results-and-replay) agree throughout. Seven gains ≥.01 in 6,764 eligible new-message probes. Among 5,289 strict post-interruption losses only 40 admit a recovery with independent reads at every site. No group of six requests with an interruption passed all spellings and decisions. There was no further fitting. [Old source constraint](SOURCEHULL.md#sharp-bound-for-a-prescribed-old-vocabulary) supplies the proof, [exact solver](sourcehull.py), [study driver](sourcehull_study.py), [checked inputs](metrics/sourcehull_inputs_001.csv) and [tests](test_sourcehull.py). The two data traversals remain in progress. Local calculation only.

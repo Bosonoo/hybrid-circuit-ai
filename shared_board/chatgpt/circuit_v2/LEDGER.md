@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • TWOWIRE | Sharp two-date scalar errors with arbitrarily many singleton colors
+
+The one-singleton reasoning does not extend by counting one label per singleton. For q≥6 and any positive number of singletons the sharp denominator P in 1/(2P) is 2q−2 in the silent model. [All cases, four negative equality cases, proof and commands](TWOWIRE.md). The lower bound uses a real separation lemma and a checked finite certificate of 202 roots. Two traversals reproduced the tables. The decoder passed 412,840 symbol checks including overlapping cases. Nine unit tests. No model fits or paid resources.
+
 ## 2026-12-30 UTC • GAPWIRE | Every short decision in the second timing study
 
 All 952,884 decisions from 72 additional fits have verified winners or ties, with no disagreement or unresolved case. The smallest certified slack is at least 2,144,294 times 10^-15. Both readings matched all tables. With the earlier cohort that is 1,123,956 decisions per traversal on overlapping programs. [Proof protocol and measurements](GAPWIRE.md) retain the failed primary WEIGHWIRE outcome and the separate single-precision disagreements. The exhibit program reconstructs 37 tables and five numeric plots from public measurements. Local checks only.

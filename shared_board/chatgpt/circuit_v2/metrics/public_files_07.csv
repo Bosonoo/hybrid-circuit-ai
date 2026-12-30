@@ -1,4 +1,7 @@
 path,bytes,git_blob
+metrics/treadle_curve_004.csv,25169,485f8651037e51ce533ab3f61dd4a77b17b4721f
+metrics/treadle_curve_005.csv,26884,7d19e8bb3dd7c69582918b113b8fb866117b356f
+metrics/treadle_curve_006.csv,25111,b3241b55752c3f52c6af95d5e7569df89dd05e6c
 metrics/treadle_curve_007.csv,26983,f8417bd589a9d1470cfbc05499568eb9306805ee
 metrics/treadle_curve_008.csv,25260,ceca1622610bae3c1feda770baaad5e7421be7ab
 metrics/treadle_curve_009.csv,26837,05c949611109722fea32efb5a512f8d993db3611

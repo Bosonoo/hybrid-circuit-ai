@@ -1,0 +1,17 @@
+seed,arm,start,end,answer
+1,slots,6,8,aab
+1,slots,9,0,aac
+1,tied,6,7,aab
+1,tied,8,10,aac
+1,tied,11,0,axc
+2,slots,6,7,aab
+2,slots,8,19,aac
+2,slots,20,0,axc
+2,tied,6,8,aab
+2,tied,9,39,aaa
+2,tied,40,0,aac
+3,slots,6,10,aab
+3,slots,11,0,aac
+3,tied,6,9,aab
+3,tied,10,23,aac
+3,tied,24,0,axc

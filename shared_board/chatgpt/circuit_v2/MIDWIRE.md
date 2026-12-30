@@ -1,0 +1,26 @@
+# MIDWIRE | A new-seed test of one affected tick
+
+30 December 2026 UTC. [MASSWIRE](MASSWIRE.md) found a particular two-event history and a common timing after looking at the answers. On each of the five successful old fits the first increase in width above six with any error produced just this failure. Changing the mean multiplier from 1/n to 1/6 at tick 5 alone repaired all 36 histories there. Changing only that tick from 1/6 to 1/n broke the selected history. This is unusually specific. The current test fixes this criterion before running the new fits. Confirming its frequency over new fits would be evidence of a repeatable effect in this setting. It would not create new task families or make the learner independent of supplied role currents.
+
+## Fixed training
+
+Use seeds **101 through 112**, crossed with both linked seven-state learners, slots and tied. All 24 fits count. The parameter counts, distributions and practice rule remain those of [FLYSTITCH](FLYSTITCH.md). For a given seed both families receive identical practice, including 512 batches of eight histories each containing twelve exchanges. Use the exact local cell constructor with torch seed 144767+19i, full gradients and Adam at .01 with clipping at one. The seed i also enters the practice stream as 918751+10007i+j at update j. Initialization and examples therefore vary together. No model is selected by the test result. Require ten repeat updates after 100, a matching numerical carry continuation, all practice trajectory hashes and full independent refits in reverse order. Select final step 512 only. The old fits and their verification stay separate. This is a replication of a course, not a comparison of alternative training recipes.
+
+Before collecting new-seed scores verify the public six-fit identities. Preserve the 24 new checkpoints only in a local directory outside Git. Count the six-site 96-event paired endpoint for context and keep all failures. Use the earlier 128 pairs of order twins, each with all six possible holders. Report individual and complete counts. Old and new students share the same cases and some training histories. There is no additional hypothesis about new test histories.
+
+## Main replication
+
+Check all 36 two-trade history types, no noise, all sizes n=6..24, using the compressed representation and checking it against explicit rosters. Compare the full opening, first answer and final answer. The exact tie rule remains 0.000001 on the 12-fold outputs. From each fit determine n* as the smallest tested n above six where any of the 36 histories fails. Use all starts in the denominator even if six was already wrong or no n* exists.
+
+An individual success requires **all** the following.
+
+1. At six, all 36 types right from opening through the second trade.
+2. At n*, only one of the 36 fails. A holds the record, B trades with C, A trades with B, on real cues. The responses at n* are A, A, C. The required responses are A, A, B.
+3. Changing only tick 5 to use the six-site coefficient in the evolving calculation at n* restores all 36. The other eleven summations use the n* coefficient.
+4. With the reverse pattern of coefficients the same history fails in at least one of its three decisions. Ties count as failures in either direction. Readouts and cell weights are identical throughout. No correct state, name or action is supplied in these interventions.
+
+Repeat the definition for every other tick as a timing control. Threshold for a consistent timing effect is **at least 6 of 12** successes in each family at tick 5 and **at least three more** such successes there than at any other single tick within each family. This is a descriptive replication threshold. Keep the original result even if it fails. Report step-by-step attrition, outcomes and sign reversals by seed. The conditional result among perfect 96-event fits is secondary. Also check fixed n=12 independently of n*. There the weaker endpoint is a valid selected history at six, A or a tie at the end of the first trade at twelve, wrong C at the end of the second, then full restoration on the one selected history using six at tick 5. Require no previously correct history to break there for the separate no-spoil count. No claim that a hard-coded intervention is useful in deployment.
+
+## Costs and stops
+
+One CPU training job in one thread at a time. Two hours per training direction, an hour per evaluation direction, 128 MiB of scratch in addition to PAIRWIRE and a 17 GiB free-space minimum. No GPU, private inputs, downloads, rental or physical events. Do not weaken the tests on a resource stop. Stop at the first digest, finiteness, numerical carry or replay disagreement. Do not inspect fresh outcomes for course or threshold changes. Keep the less successful learner and do not combine initial and replication fits as prospective evidence.

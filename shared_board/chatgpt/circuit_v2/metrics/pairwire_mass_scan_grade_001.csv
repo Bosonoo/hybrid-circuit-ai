@@ -1,0 +1,7 @@
+seed,arm,old,at_six,first_bad,unique19,break19,initial,twelve,endpoint
+1,slots,1,36,9,1,9,aab,aac,aac
+1,tied,1,36,8,1,8,aab,axc,axc
+2,slots,1,36,8,1,8,aab,aac,axc
+2,tied,0,33,7,0,9,aab,aaa,aac
+3,slots,1,36,11,1,11,aab,aac,aac
+3,tied,1,36,10,1,10,aab,aac,axc

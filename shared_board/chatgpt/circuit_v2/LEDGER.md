@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-30 UTC • MIDWIRE: fix a timing criterion before fresh training
+
+[Test](MIDWIRE.md). Train 12 new pairs of the same two small learners. Count all fits. Test the whole progression of a width failure and its two opposite one-tick interventions. Keep the same choices at the other eleven ticks as timing controls. No new research question is decided by the discovery sample.
+
+## 2026-12-30 UTC • MASSWIRE: one particular transition breaks in the five earlier successes
+
+[Results](MASSWIRE.md). On the same two-trade history, the five earlier successes failed at 9, 8, 11, 8 and 10 sites. With the archived parameters, in real arithmetic, the same wrong C wins at every larger integer. The sixth fit stays separate. The time of the intervention was discovered in these data. Changing only tick 5 of 12 restored each of those five histories at the first failing size. The full 4,096 settings and both traversal orders are retained.
+
 ## 2026-12-30 UTC • MASSWIRE: separate background dilution by time of exposure
 
 [Prospective computational checks](MASSWIRE.md). One previously unidentified history was the first failed type at a wider sampled size in all five perfect PAIRWIRE fits. Test every intervening integer, perturb each subset of twelve times and seek rigorous intervals for the long tail of roster size. Keep all six previously specified starts.

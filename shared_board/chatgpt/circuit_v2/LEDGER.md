@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • PIVOTFRAME • A secondary check of both source identities
+
+[Hypotheses and decision rules](PIVOTFRAME.md). A row alone can identify a trained exception. Test the same exception with three stable unchanged neighbours in both fitted versions under every source assignment. Separately ask which of these four-address comparisons survive every initialization. Specified after recording the limited geometry of BICOLOR and before inspection of the new model outputs. No changes to other gates and no new training.
+
 ## 2026-12-31 UTC • Portable verification • Exact public sources and display checks
 
 [Offline package exporter and completed checks](PAPER_REBUILDS.md). The first clean export of the 15 sets matched all 2,537 source, manifest, driver and display files of the assembled studies. Tested all source checks and three integrity tests. GH reproduced both the computations and the negative final comparison after 33,180.41 seconds. The research snapshot contains no trained weights, raw private materials or manuscript submissions. No paid resources.

@@ -1,0 +1,17 @@
+seed,arm,kind,bits,total,correct,first,joint,pairs,repairs,spoils,invalid,stop,tie,unchanged,opponent,pair_transfer
+2,implied,there,59,270,4,267,4,1,4,1,0,0,0,29,4,
+2,implied,there,60,270,7,267,7,0,7,1,0,0,0,40,7,
+2,implied,there,61,270,5,267,5,0,5,1,0,0,0,42,6,
+2,implied,there,62,270,5,267,5,0,5,1,0,0,0,40,6,
+2,implied,there,63,270,5,267,5,0,5,1,0,0,0,40,5,
+2,implied,swap,0,270,1,267,1,0,0,0,0,0,0,270,1,0
+2,implied,swap,1,270,1,267,1,0,0,0,0,0,0,267,1,0
+2,implied,swap,2,270,0,267,0,0,0,1,0,0,0,258,1,0
+2,implied,swap,4,270,1,267,1,0,1,1,0,0,0,146,0,0
+2,implied,swap,8,270,1,267,1,0,0,0,0,0,0,221,1,0
+2,implied,swap,16,270,1,267,1,0,0,0,0,0,0,268,1,0
+2,implied,swap,32,270,1,267,1,0,0,0,0,0,0,240,1,0
+2,implied,swap,3,270,0,267,0,0,0,1,0,0,0,259,1,0
+2,implied,swap,12,270,1,267,1,0,1,1,0,0,0,127,0,0
+2,implied,swap,48,270,1,267,1,0,0,0,0,0,0,243,1,0
+2,implied,swap,63,270,1,267,1,0,1,1,0,0,0,126,1,0

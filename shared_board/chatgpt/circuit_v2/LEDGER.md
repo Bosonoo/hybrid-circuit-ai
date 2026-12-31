@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • INKVEIL • The loss repeats, the stronger criterion fails
+
+Replayed both lessons of start two. The earlier four [MILEPOST endpoints](MILEPOST.md) and the new [CABSHIFT](CABSHIFT.md) and [INKVEIL](INKVEIL.md) records passed public reconstruction. All 1,440 older rows in the latter two studies were retained. Reversing the exams reproduced both proof pairs exactly. From one local GPU, 34,493 clock calls per CABSHIFT traversal and 10,151 per INKVEIL traversal. No rental. A partial scratch recount initially omitted the MILEPOST reference tables and stopped. Repeating in a full evidence directory and rechecking in the archive both worked. An earlier environment setup attempt stopped before any exam.
+
+* Implied explicit second answers scored 270/270 separately and 0/270 in the conversation. Resetting the writing group restored 226 with no spoils. Keeping that group alone left zero. This met the [six-group criterion](metrics/cabshift_decisions_001.csv). Named had 267, 254, 259 and 256 respectively.
+* Removing just 128 values from Implied gave 226. The remaining 130 reset alone gave zero, supplying the mean alone gave one. Halving the trace gave 50 and halving the centred trace gave 225. All 23 vectors were distinct, and all 270 valid first replies had exactly the corresponding isolated trace. The [common-component test](metrics/inkveil_decisions_001.csv) **failed**, since 226 is below 243. Even a perfect third start cannot change this overall failure. One answer out of 270 succeeded in the ordinary “there” follow-up. Neither lesson met the access test.
+* [Outcomes](metrics/inkveil_effects_001.csv) are stopped answers. The four records use two starts on the same journeys. Third start pending. No alphabet sweeps counted.
+
 ## 2026-12-31 UTC • REPLYSEAL • Independent checks of both kinds of upper bound
 
 [Twelve tests and eight corruption controls](REPLYSEAL_CHECKS.md) passed on synthetic tables before the full-alphabet evaluation. The [independent verifier](replyseal_audit.py) imports no project code and solves no matching problems. It checks feasibility and equality of the witnesses against the original coded rows. This verifies calculations on synthetic examples only. Performance of the frozen 52M models is still pending. No paid work.

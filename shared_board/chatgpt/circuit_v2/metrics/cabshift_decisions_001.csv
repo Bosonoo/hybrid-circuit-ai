@@ -11,3 +11,15 @@ seed,arm,state,recovered,lost,reproduced_loss,explicit_deficit,candidate,switche
 1,implied,rolling,2,3,8,260,0,0,0
 1,implied,goal,-1,2,0,260,0,0,0
 1,implied,pen,245,1,254,260,1,0,0
+2,named,bottom,-4,4,0,13,0,0,0
+2,named,upper,2,0,0,13,0,0,0
+2,named,rivet,1,7,3,13,0,0,0
+2,named,rolling,-4,9,-1,13,0,0,0
+2,named,goal,0,0,0,13,0,0,0
+2,named,pen,5,9,11,13,0,0,0
+2,implied,bottom,0,0,0,270,0,0,0
+2,implied,upper,2,0,0,270,0,0,0
+2,implied,rivet,2,0,17,270,0,0,0
+2,implied,rolling,0,0,4,270,0,0,0
+2,implied,goal,0,0,0,270,0,0,0
+2,implied,pen,226,0,270,270,1,0,0

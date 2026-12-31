@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • ONEANCHOR • Make the unchanged scores agree across replacements
+
+[Registration](ONEANCHOR.md) after the conditional winner count on TWOINKS. An exploratory bounded fit with equal losing-class intercepts was inconclusive. Try exact certificates for 15,660 groups rather than inferring a contradiction from a failed numerical fit. An integer pivot routine has been tried on illustrative words. No across-donor group has been tested with it. No new fits or changed gates.
+
 ## 2026-12-31 UTC • CUBELABEL • Verify five obstructions and the eight-point limit
 
 [Proof and commands](CUBELABEL_PROOF.md). All 4,140 partitions checked with integer witnesses. The five minimal forbidden types characterize realizability. Distance counts 2,674 / 1,388 / 77 / 1 at 0 / 1 / 2 / 3 changes. Pairwise tests alone miss 126 infeasible partitions. Successive deletion of affinely separable classes is exact on up to eight arbitrary binary points. A nine-point example fails. The [independent checker](cubelabel_verify.py) covers all 12,870 eight-point supports on four bits, all 490 relevant three-colour partitions per support, with 3,013 integer certificates for the surviving cases at orbit representatives. Seven tests passed. No optimizer, rentals, external data or device input.

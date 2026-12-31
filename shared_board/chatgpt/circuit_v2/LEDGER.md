@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • CUBELABEL • Reproducible evidence selection
+
+[Set T](PAPER_STUDIES.md) pins 88 Git files at Archive 351 for the local and common-intercept theorems, the four-switch obstruction and empirical checks. Checked all 1,540 set memberships (1,339 distinct blobs) against their exact revisions using python -I -B paper_materials.py all. In an independent directory starting from the T subset, the mathematical checks, 23 tests, display counts, reverse and forward reconstructions, empirical applications and certificate checks completed in 249.8 seconds with standard-library Python 3.13.14. This is a same-data reproducibility test. It reuses recorded choices, without retraining. Local author-review drafts and typesetting files remain separate.
+
 ## 2026-12-31 UTC • CUBELABEL • Additional reproducibility checks on the finite results
 
 [Public aggregation script](cube_report.py). Recounted all retained sign tests and all 280 one-vertex deletions of the minimal restrictions. Fixed alphabet counts obtained by restoring class names, including 104 complete labelings at two labels and 76,518,043,097 at 23. The independent certificates and original orders are unchanged. On TWOINKS 187,878 of the 360,180 cubes are constant, 91,016 change along just one switch, 69,379 along two and 11,907 along all three. On SPLITINK the corresponding counts are 13,683, 6,971, 4,196 and 584. These additional descriptive measurements concern the same rows and include repeated cases. A switch counts if at least one edge in its direction changes winner. No search, training, new adoption threshold or additional data.

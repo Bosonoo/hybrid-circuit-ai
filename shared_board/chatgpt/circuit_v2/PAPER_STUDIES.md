@@ -41,11 +41,23 @@ F–I share the idea of passing one token between two marked sites. They use dif
 
 The common task, code reuse, differing assumptions and earlier public disclosures should accompany any publication decision. In particular the trained cells say nothing about whether the mathematical protocols will emerge during training. A paper identifier below labels a question and its evidence. It does not recommend nine independent submissions.
 
+[Set T at Archive 351](https://github.com/Bosonoo/hybrid-circuit-ai/commit/6cdb1735518ae23e21c7f922c18aa87f1e4665c1) asks which winning answers rule out one affine score per answer under three binary interventions. [CUBELABEL](CUBELABEL_PROOF.md) gives five minimal obstructions and a characterization on at most eight binary points. [ONEANCHOR](ONEANCHOR_PROOF.md) treats a shared initial score vector. [FOURANCHOR](FOURANCHOR_PROOF.md) gives a four-switch counterexample. [INKRULER](INKRULER_CHECKS.md) tests actual score differences. The data on the same switches can tell very different stories depending on whether scores or only labels are recorded. The study includes the public observations from TWOINKS and SPLITINK. The smaller set T is for verifying proofs and analyses, separate from retraining the underlying models.
+
+From NEW/T/study, the following run with Python 3.13 using only its standard library. Each of the first three checks covers a different result. The last two reconstruct the margin calculations from saved data and supporting counts.
+
+```text
+python -I -B cubelabel_verify.py
+python -I -B oneanchor_verify.py
+python -I -B fouranchor.py
+python -I -B inkruler_verify.py
+python -I -B cube_report.py
+```
+
 ### Retrieve an exact public evidence subset
 
-[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
+[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
 
-In a full clone with the ten revisions above, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all ten sets. Use original Git bytes, including LF endings.
+In a full clone with the revisions listed in the manifest, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all sets. Use original Git bytes, including LF endings.
 
 ```text
 python -I -B paper_materials.py all

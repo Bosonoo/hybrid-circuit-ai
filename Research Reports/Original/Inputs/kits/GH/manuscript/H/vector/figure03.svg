@@ -1,0 +1,44 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 189" width="960" height="383">
+<title>Figure 3</title><desc>Example with b = (0,1,1). The token crosses twice and ends in lane zero. Filled circles show its location after each level. Numbers give the order of the six trades. The incoming mark of a receiving site stays fixed as the source switches.</desc>
+<text x="3" y="69" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Lane 0</text>
+<text x="3" y="147" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Lane 1</text>
+<text x="77" y="14" font-size="10.1" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Opening</text>
+<text x="196.4252" y="14" font-size="10.1" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Level 1</text>
+<text x="136.7126" y="32" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif" font-style="italic">straight</text>
+<text x="315.8504" y="14" font-size="10.1" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Level 2</text>
+<text x="256.1378" y="32" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif" font-style="italic">crossed</text>
+<text x="435.2756" y="14" font-size="10.1" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Level 3</text>
+<text x="375.563" y="32" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif" font-style="italic">crossed</text>
+<line x1="77" y1="143" x2="196.4252" y2="143" stroke-dasharray="3 2" fill="none" stroke="#465D68" stroke-width="0.9"/>
+<text x="170.1517" y="155" font-size="9.7" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<line x1="196.4252" y1="143" x2="315.8504" y2="65" stroke-dasharray="3 2" fill="none" stroke="#465D68" stroke-width="0.9"/>
+<text x="289.5769" y="76.16" font-size="9.7" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<line x1="315.8504" y1="65" x2="435.2756" y2="143" stroke-dasharray="3 2" fill="none" stroke="#465D68" stroke-width="0.9"/>
+<text x="409.002" y="137.84" font-size="9.7" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">6</text>
+<line x1="77" y1="65" x2="196.4252" y2="65" fill="none" stroke="#50447D" stroke-width="2.4"/>
+<text x="170.1517" y="59" font-size="9.7" text-anchor="middle" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="196.4252" y1="65" x2="315.8504" y2="143" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<line x1="196.4252" y1="65" x2="315.8504" y2="143" fill="none" stroke="#50447D" stroke-width="2.4"/>
+<text x="289.5769" y="137.84" font-size="9.7" text-anchor="middle" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">4</text>
+<line x1="315.8504" y1="143" x2="435.2756" y2="65" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<line x1="315.8504" y1="143" x2="435.2756" y2="65" fill="none" stroke="#50447D" stroke-width="2.4"/>
+<text x="409.002" y="76.16" font-size="9.7" text-anchor="middle" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">5</text>
+<circle cx="77" cy="65" r="9.1" fill="#50447D" stroke="#50447D" stroke-width="1.1"/>
+<text x="77" y="68.4" font-size="10" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<circle cx="77" cy="143" r="9.1" fill="#FFFFFF" stroke="#465D68" stroke-width="1.1"/>
+<text x="77" y="146.4" font-size="10" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="196.4252" cy="65" r="9.1" fill="#50447D" stroke="#50447D" stroke-width="1.1"/>
+<text x="196.4252" y="68.4" font-size="10" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<circle cx="196.4252" cy="143" r="9.1" fill="#FFFFFF" stroke="#465D68" stroke-width="1.1"/>
+<text x="196.4252" y="146.4" font-size="10" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="315.8504" cy="65" r="9.1" fill="#FFFFFF" stroke="#465D68" stroke-width="1.1"/>
+<text x="315.8504" y="68.4" font-size="10" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="315.8504" cy="143" r="9.1" fill="#50447D" stroke="#50447D" stroke-width="1.1"/>
+<text x="315.8504" y="146.4" font-size="10" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<circle cx="435.2756" cy="65" r="9.1" fill="#50447D" stroke="#50447D" stroke-width="1.1"/>
+<text x="435.2756" y="68.4" font-size="10" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<circle cx="435.2756" cy="143" r="9.1" fill="#FFFFFF" stroke="#465D68" stroke-width="1.1"/>
+<text x="435.2756" y="146.4" font-size="10" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="0" y1="168" x2="468.2756" y2="168" fill="none" stroke="#B5C7CC" stroke-width="0.65"/>
+<text x="234.1378" y="182" font-size="9.2" text-anchor="middle" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">Opening in lane 0     +     two crosses     =     even parity</text>
+</svg>

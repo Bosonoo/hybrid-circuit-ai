@@ -1,0 +1,77 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 177" width="960" height="358">
+<title>Figure 2</title><desc>Score given by the sum of the two labels. Blue cells have score at least five. An occupied fiber contains at least one blue cell. Its other cells enter the projection estimate. Orange bars mark the retained positions in each projection.</desc>
+<text x="7" y="12" font-size="10.48" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">A    Vary the column</text>
+<text x="48" y="32" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="97" y="32" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="146" y="32" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="15" y="53" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="25" y="37.9" width="46.7" height="22.1" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="48" y="53" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="74" y="37.9" width="46.7" height="22.1" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="97" y="53" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">5</text>
+<rect x="123" y="37.9" width="46.7" height="22.1" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="146" y="53" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">6</text>
+<line x1="176" y1="58" x2="176" y2="40" fill="none" stroke="#A04622" stroke-width="2"/>
+<text x="15" y="77" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="25" y="61.9" width="46.7" height="22.1" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="48" y="77" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="74" y="61.9" width="46.7" height="22.1" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="97" y="77" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="123" y="61.9" width="46.7" height="22.1" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="146" y="77" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="176" y1="82" x2="176" y2="64" fill="none" stroke="#A04622" stroke-width="2"/>
+<text x="15" y="101" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<rect x="25" y="85.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="48" y="101" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<rect x="74" y="85.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="97" y="101" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="123" y="85.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="146" y="101" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="15" y="125" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="25" y="109.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="48" y="125" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="74" y="109.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="97" y="125" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="123" y="109.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="146" y="125" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="241.1378" y="12" font-size="10.48" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">B    Vary the row</text>
+<text x="282.1378" y="32" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="331.1378" y="32" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="380.1378" y="32" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="249.1378" y="53" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="259.1378" y="37.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="282.1378" y="53" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="308.1378" y="37.9" width="46.7" height="22.1" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="331.1378" y="53" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">5</text>
+<rect x="357.1378" y="37.9" width="46.7" height="22.1" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="380.1378" y="53" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">6</text>
+<text x="249.1378" y="77" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="259.1378" y="61.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="282.1378" y="77" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="308.1378" y="61.9" width="46.7" height="22.1" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="331.1378" y="77" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="357.1378" y="61.9" width="46.7" height="22.1" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="380.1378" y="77" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">5</text>
+<text x="249.1378" y="101" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<rect x="259.1378" y="85.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="282.1378" y="101" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<rect x="308.1378" y="85.9" width="46.7" height="22.1" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="331.1378" y="101" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="357.1378" y="85.9" width="46.7" height="22.1" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="380.1378" y="101" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="249.1378" y="125" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="259.1378" y="109.9" width="46.7" height="22.1" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="282.1378" y="125" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="308.1378" y="109.9" width="46.7" height="22.1" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="331.1378" y="125" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="357.1378" y="109.9" width="46.7" height="22.1" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="380.1378" y="125" font-size="9.9" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">2</text>
+<line x1="308.1378" y1="138" x2="353.1378" y2="138" fill="none" stroke="#A04622" stroke-width="2"/>
+<line x1="357.1378" y1="138" x2="402.1378" y2="138" fill="none" stroke="#A04622" stroke-width="2"/>
+<rect x="2" y="162" width="10" height="10" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="17" y="170" font-size="9.15" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Qualifies</text>
+<rect x="105" y="162" width="10" height="10" fill="#F8DECC" stroke="none" stroke-width="1"/>
+<text x="120" y="170" font-size="9.15" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Outside, in occupied fiber</text>
+<rect x="303" y="162" width="10" height="10" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="318" y="170" font-size="9.15" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">No qualifying completion</text>
+</svg>

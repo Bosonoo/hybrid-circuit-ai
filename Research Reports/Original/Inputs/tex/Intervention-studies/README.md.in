@@ -1,0 +1,15 @@
+# Four intervention studies
+
+Open main.tex at the root to read P in a TeX editor. The first command
+selects the article. Replace the name in the braces with exactly one
+of the other three names listed below that line, then compile again.
+The master file and each self-contained article compiled successfully
+on 31 December 2026 UTC. An independent project starts in each subfolder.
+
+P studies the 52M writer. Q and its supplement S concern a different,
+smaller model and share the underlying trials. O follows the study of
+state recombination in B. This bundle collects editable copies of
+existing articles and must not be counted as additional results.
+The peer-review, author and rights checks described in each README
+remain outstanding. For scientific reproduction use the full source
+packages in the Follow-up directory alongside the reading map.

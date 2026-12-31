@@ -1,0 +1,447 @@
+\begin{abstract}
+A message changes a memory. Can an earlier name still be read? We compare one convex row mixture chosen before the new content is known with a mixture chosen after the update. Both must recover the entire spelling. For independent replacement from a common finite set of words, a worst adaptive outcome can be realized using just one word in every row or leaving the bank untouched. With uniform replacement, delaying the choice of read can raise the fraction tolerable before a tie by \textbf{at most 15 percentage points at one position}. This is sharp. With two positions and two rows the gain can approach 50 points. The effect is much smaller in six trained spelling readers. Of 1,691 initially accessible decisions, 1,638 have provably equal thresholds. Only two gain one point or more. At the learned rates, no feasibility classification changed. In a new set of 6,764 comparisons, only seven reached one point. The distinction between knowing which words could arrive and seeing which actually arrive explains much of the difference between the bounds and the observations.
+\end{abstract}
+\begin{center}\small\itshape Full mathematical record A accompanies this article.\end{center}
+
+{\small\noindent \textbf{Keywords}   Writable memory, robust optimization, adjustable decisions, categorical outputs\par}
+
+\subsection*{A two-letter example}
+
+The target is AA. Each row gives the advantage of A over B at the two positions. The rows are $(1/2,-3/8)$ and $(-3/8,1/2)$. Equal weights give a positive advantage of $1/16$ at both positions. Now replace one eighth of each row with the spelling of a new word.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/bands.pdf}
+\caption{A change of content reverses the required read. Open endpoints exclude ties. For weight $q$ on row one, the two old margins are $7q/8 - 3/8$ and $1/2 - 7q/8$. A common BA write multiplies both by $7/8$, subtracts $1/8$ from the first and adds it to the second. For AB the signs reverse. The intervals shown are analytic, with labels rounded to three decimals.}\label{fig:bands}
+\end{figure}
+
+After BA a read weighted two thirds toward row one works. After AB it must favor row two. No weight can work for both. The hard part is to certify recovery when the two rows may also receive \textbf{different mixtures} of those words.
+
+\section{What can still be read?}
+
+A failed answer after an interruption admits two very different explanations. The reader might attend to the wrong row. Alternatively, even the best possible attention weights might fail to recover the answer. Our first question separates these explanations for a restricted decoder. Our second asks what the reader gains by observing the write before choosing its weights.
+
+\subsection{A categorical bank}
+
+A target specifies the correct symbol at each of $L$ positions. Include an end symbol as a required position whenever length matters. For every comparison $k=(s,b)$ with a rival $b$ to the target $t_{s}$ at position $s$, form a row of the matrix $D \in  \mathbb{R}^{d\times n}$. The $i$th column represents one of $n$ memory rows, containing symbol distributions $P_{is}$. Write
+
+\begin{equation}\label{eq:1}
+\begin{gathered}
+D_{ki} = P_{is}(t_{s}) - P_{is}(b),\quad v(D) = \max_{q\in \Delta _{n}} \min_{k} (Dq)_{k}.
+\end{gathered}
+\end{equation}
+
+Here $\Delta _{n}$ is the probability simplex. A single choice of $q$ must work for every comparison through the first stop. A tie fails. Thus exact recovery is possible if and only if $v(D)>0$. Empty mass gives zero advantage and can be distributed uniformly across letters without changing the problem.
+
+For an incoming word $w$ let $h(w)$ denote its vector of \textbf{rival minus target} indicators. The update in row $i$, with old column $d_{i}$, obeys
+
+\begin{equation}\label{eq:2}
+\begin{gathered}
+d'_{i}=(1-r_{i})d_{i}-r_{i}g_{i},\quad g_{i} \in  \operatorname{conv} \{ h(w) \colon  w \in  W \}.
+\end{gathered}
+\end{equation}
+
+The nonempty finite dictionary $W$ is common to all rows. Each row can choose any allowed mixture independently. Within a row, the same mixture must supply all positions. A rival gains one where its letter appears. A target match instead gives minus one to every harm at that position.
+
+\subsection{Who chooses when?}
+
+Both examiners know the target, the old bank, the replacement rates and the dictionary. Examiner F commits to a read before the new content is known. Examiner A sees the resulting bank first. When the rate itself can vary, we specify exactly what is known. The main comparison fixes an equal fraction in every row.
+
+Both examiners have access to the entire simplex, including weights that the actual network might never produce. Their results are feasibility statements. We measure the trained reader's own output separately.
+
+On the first page, suppose the writer uses BA. At the proposed weight $2/3$ the old advantages were $5/24$ and $-1/12$. After replacement they become $11/192$ and $5/96$. The best precommitted guarantee is $-9/128$, obtained by equal weighting.
+
+\section{A single incoming word can be worst}
+
+Let $u_{i}$ be a replacement cap in each row. The adaptive examiner can choose its read separately after each legal update, even when replacement rates vary independently from zero to the caps. Write $B(w,u)$ for the matrix that results from using all caps and the same word everywhere.
+
+\textbf{Theorem 1.} Among all legal banks $D'$ the minimum attainable value of $v(D')$ is
+
+\begin{equation}\label{eq:3}
+\begin{gathered}
+\min \{ v(D),\quad \min_{w\in W} v(B(w,u)) \}.
+\end{gathered}
+\end{equation}
+
+If the rates are compulsory, omit the unchanged option. The assertion holds for arbitrary real old scores and finite harm vectors.
+
+\subsection*{Proof}
+
+By finite minimax \cite{sion}, a distribution $p$ over the rival comparisons gives the dual description
+
+\begin{equation}\label{eq:4}
+\begin{gathered}
+v(D) = \min_{p\in \Delta _{d}} \max_{i} p^{T}d_{i}.
+\end{gathered}
+\end{equation}
+
+Fix $p$, set $a_{i}=p^{T}d_{i}$ and let $b$ be the minimum of $-p^{T}h(w)$ over words. One word attains this projected value in every row. For compulsory rates this proves the assertion for the given $p$. With optional rates, independence across rows gives the exact minimum over legal updates of the largest projected row score as
+
+\begin{equation}\label{eq:5}
+\begin{gathered}
+\max_{i} \min \{ a_{i}, (1-u_{i})a_{i}+u_{i}b \}.
+\end{gathered}
+\end{equation}
+
+If every $a_{i}\leq b$, leaving the bank unchanged attains (5). Otherwise some $a_{i}>b$ and that row's fully updated value is at least $b$. All rows starting below $b$ remain at most $b$ even if written in full up to their caps. All remaining rows are minimized at their caps. One may therefore saturate every cap and use the same minimizing word.
+
+The update and $p$ both minimize in (4). Interchanging those minima and retaining the finite alternatives gives (3). \ensuremath{\square}
+
+\subsection*{Consequence}
+
+It suffices to exhibit one feasible query on each of the common-word extremes and, for optional rates, on the old bank. This certifies that \textbf{every} admissible mixture can be read. Queries on an intermediate bank still have to be found, for example by solving (1). Averaging the extreme queries need not give a valid solution.
+
+The conclusion uses the shared dictionary and separate rate limits. A global budget on writes, a different dictionary in each row, signed read weights or a different decoder would change the problem.
+
+\section{Exact thresholds for uniform replacement}
+
+Now set every rate to the same known fraction $r$ and assume the initial margin $m=v(D)$ is positive. Suppose at least one incoming word differs from the target at a required position. Write $h^{\star }$ for the coordinatewise maximum of the incoming harms. For the fixed reader the worst content for a particular comparison can be written in every row. It follows that the worst guaranteed margin at a given read is the minimum coordinate of $(1-r)Dq-r h^{\star }$. One word need not realize the entire vector $h^{\star }$.
+
+Define the multiplier set and two nonnegative values
+
+\begin{equation}\label{eq:6}
+\begin{gathered}
+X=\{x\geq 0 \colon  D^{T}x\leq 1\}, \\
+\Lambda _{F}=\max_{x\in X} x^{T}h^{\star },\qquad \Lambda _{A}=\max_{w\in W} \max_{x\in X} x^{T}h(w).
+\end{gathered}
+\end{equation}
+
+\textbf{Proposition 1.} The first fractions at which strict recovery ceases to be guaranteed are
+
+\begin{equation}\label{eq:7}
+\begin{gathered}
+R_{F}=\frac{1}{1+\Lambda _{F}},\quad R_{A}=\frac{1}{1+\Lambda _{A}},\quad \frac{m}{1+m} \leq  R_{F} \leq  R_{A} \leq  \frac{1}{2}.
+\end{gathered}
+\end{equation}
+
+\textbf{Proof.} Write $z(p)=\max_{i} p^{T}d_{i}\geq m$. For either $h^{\star }$ or a particular word the dual expression at $p$ is $(1-r)z(p)-r p^{T}h$. Scale $p$ by $1/z(p)$ as in fractional optimization \cite{charnes}. Conversely, any $x$ of positive objective can be scaled to the boundary $\max_{i}x^{T}d_{i}=1$ without loss. The set is compact since $\sum x_{k}\leq 1/m$. A first tie therefore occurs at the stated fraction. Theorem 1 supplies the adaptive minimum. All harms are bounded above by one. At least one word has a unit harm and each old advantage is at most one, so half replacement already permits a tie. \ensuremath{\square}
+
+\subsection*{When does the content matter?}
+
+The two thresholds coincide exactly when some F maximizer in (6) has all its positive coordinates maximized by \textbf{one} word. In one direction substitute the word. In the other direction an A maximizer at equality is also an F maximizer, since every term of $x^{T}(h^{\star }-h(w))$ is nonnegative. This is a specialization of the common maximizer condition of Wei and Zhang \cite{wei}. One failed candidate alone cannot disprove equality.
+
+For example, let both old columns be $(1/2,1/2)$ and let the two words have harms $(1,0)$ and $(0,1)$. Then $x=(1,1)$ maximizes F, but no incoming word maximizes both coordinates of its support. The same objective value of two is also obtained at $(2,0)$, where one word does suffice. Both thresholds are $1/3$.
+
+In general, if the dictionary contains no rival at any required position, the old best query preserves a strict read up to full replacement. That case lies outside (7).
+
+\section{One position limits the gain to 15 points}
+
+\textbf{Theorem 2.} At one categorical position the sharp upper bound for $R_{A}-R_{F}$ is $3/20$, over all row counts and alphabets. Three rows with three incoming rivals suffice for equality \cite{gc}.
+
+\subsection*{Proof}
+
+Use the odds $t=1/\Lambda _{A}$ and $u=1/\Lambda _{F}$, so $0<u\leq t\leq 1$. By linear programming duality (6) implies that for each incoming rival $j$ a convex combination $d$ of old columns satisfies $d\geq t e_{j}$, where $e_{j}$ is the corresponding unit vector. Indeed, minimizing the sum of nonnegative coefficients $y$ subject to $Dy\geq e_{j}$ gives value at most $1/t$. Scale by $t$ and fill unused mass with any strictly feasible query.
+
+Choose an F optimizer $x$. Restrict it to incoming rivals and normalize to a distribution $p$. Their total weight in $x$ is $\Lambda _{F}$, because the static harm is one there and zero elsewhere. For any covering $d$ as above, nonnegativity and $x^{T}d\leq 1$ give $p^{T}d\leq u$.
+
+Order the positive $p_{j}$ by decreasing weight. Choose a column mixture covering the first rival. Its target probability is at least $t$. On the first $s$ rivals the shortfalls below $t$ sum to at most $(s-1)t$, and also to at most $1-t$ since each shortfall is bounded by the corresponding rival probability. To see the second bound, write $z$ for the target mass and $z_{j}$ for the mass at rival $j$. Then $z\geq t$ and the shortfall $\max(0,t-z+z_{j})\leq z_{j}$. The first rival has no shortfall.
+
+The distribution $p$ is a mixture of uniforms on these initial segments with coefficients $s(p_{s}-p_{s+1})$, padding by zero. The mass on index $j$ is exactly the telescoping sum of $p_{s}-p_{s+1}$ over $s\geq j$. Hence the weighted advantage is at least the smallest of the initial-segment bounds, giving
+
+\begin{equation}\label{eq:8}
+\begin{gathered}
+u \geq  \min_{s\geq 1} \max \{ t/s, t-(1-t)/s \}.
+\end{gathered}
+\end{equation}
+
+The minimum can be restricted to the number of positive coordinates. For a given integer $s$, the gain $t/(1+t)-u/(1+u)$ with this lower bound increases weakly up to $t=1/s$, then decreases for $s>1$. On the first branch use $(s+t)^{2}\geq s(1+t)^{2}$. On the second the lower bound has slope $1+1/s$. Consequently
+
+\begin{equation}\label{eq:9}
+\begin{gathered}
+R_{A}-R_{F} \leq  \max_{s\geq 1} \frac{s(s-1)}{(s+1)(s^{2}+1)} = \frac{3}{20}.
+\end{gathered}
+\end{equation}
+
+After clearing the positive denominator, the gap from $3/20$ has numerator $(s-3)(3s^{2}-8s-1)$, nonnegative for positive integers. The bound is attained as follows.
+
+\subsection{Equality at one position}
+
+Use target A and incoming rivals B, C and D. The three old rows each put one third of their mass on A and one third on each of two different rivals, omitting respectively B, C and D. For the omitted rival the advantage is $1/3$ and for each other rival it is zero. No mixture can exceed $1/3$ against any one rival. The uniform mixture maximizes the minimum advantage at $1/9$. Thus $t=1/3$, $u=1/9$ and the two thresholds are $1/4$ and $1/10$. This proves sharpness. \ensuremath{\square}
+
+When a row ties A with other rivals it may not itself give a strict read. Below the limiting fraction the reader can add a small amount of the uniform mixture to make these other comparisons strict. This is why thresholds are first ties.
+
+\subsection{Two linked positions change the limit}
+
+\textbf{Proposition 2.} With two binary positions and two rows the gain can approach one half, and the ratio of thresholds can be arbitrarily large.
+
+Use the target AA, incoming words BA and AB, and old columns $(a,2\varepsilon -a)$ and $(2\varepsilon -a,a)$ for $0<\varepsilon \leq a\leq 1$. A binary advantage $d$ is realized with target probability $(1+d)/2$. With $p_{1}+p_{2}=1$, the maximum projected old advantage is $\varepsilon +(a-\varepsilon )|p_{1}-p_{2}|$. The maximum projected harm is $|p_{1}-p_{2}|$ for the adaptive problem and one for the fixed problem. Optimizing (6) gives
+
+\begin{equation}\label{eq:10}
+\begin{gathered}
+R_{F}=\frac{\varepsilon }{1+\varepsilon },\qquad R_{A}=\frac{a}{1+a}.
+\end{gathered}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/growth.pdf}
+\caption{Two binary slots, two possible words and two rows. Holding $a = 1/2$ fixed makes the adaptive threshold constant. As the pre-write margin decreases, the precommitted threshold approaches zero and the ratio diverges. All points are computed from (10). The rightmost value compares $1/3$ with $1/129$. The example concerns possible banks, without fitting a model.}\label{fig:growth}
+\end{figure}
+
+Set $a=1$ and send $\varepsilon $ to zero through positive values. Equation (7) already rules out a gain above one half. This uses a word that helps one position while harming the other. It remains valid if a uniformly correct end symbol is appended to the old and incoming words.
+
+\section{What is specific to this model?}
+
+\subsection{Access and interference}
+
+Neural Turing Machines \cite{ntm} and differentiable neural computers \cite{dnc} use learned weights to read and modify external rows. Analyses of fast weights and attention \cite{schlag} also distinguish a stored association from the query used to retrieve it. Our spelling calculation describes a restricted form of these operations. Erasing some coordinates faster than others within a row, or decoding the read with a nonlinear map, can violate its assumptions.
+
+Earlier work asks whether a particular neural output can ever win \cite{dem,gri} or a set of desired labels can be reached jointly \cite{gri2}. Perturbation certificates for attention scores \cite{hong} keep the values of the individual items fixed. Here those values can change, and it matters that a single incoming word affects several rival comparisons together. Inserting irrelevant sentences also changes performance in real neural systems \cite{jia,chan}. A failure under one insertion and a guarantee against every allowed insertion are distinct measurements.
+
+\subsection{Robust decisions}
+
+There is a substantial literature on the radius of feasibility of uncertain linear programs \cite{rob,gob} and on distance to ill-posed systems \cite{pe,lew}. In our model the uncertainties are independent by memory row but linked across the constraints of a spelling. Even an extreme update using a single word can give a high-rank matrix change, since each column also loses a fraction of its previous value.
+
+Static and adjustable solutions have been compared geometrically for several classes of robust programs \cite{goyal,conw,awp}. Wei and Zhang \cite{wei} give the closest result to the equality test of Section 3. We claim no priority for that principle. It does not by itself provide the absolute increase in a critical write fraction when old columns must be categorical.
+
+\subsection{Scope of the proposed contribution}
+
+The sharp single-position gain in Theorem 2, the jump at two positions and the audit of learned readers are the focus of this text. Full record A gives the general dictionary and row-count formula, fixes the first-message dictionary in the optimization, and treats initial margin floors \cite{sh,br,rb}. The all-rival case, in which each new word changes every letter, has a separate supremum of one third across sizes \cite{ar,ard}. These extensions and this main text are parts of one investigation.
+
+Restricting the first message is a substantive change. For instance, a bank formed only by storing the target letter and leaving some mass empty has equal advantages over all rivals. It cannot realize the extremal three-row construction. Certifying that a certain gain is possible somewhere does not establish that a given message can produce those rows.
+
+\section{Testing the bounds on six readers}
+
+The two-letter construction gives a reason to try adaptation. To measure the actual opportunity we retrained six isolated spelling readers on synthetic language from the DOVETAIL course \cite{source,trial}. A typical examination consists of three lines.
+
+\begin{quote}\small\ttfamily\raggedright
+The shell stays with Vipac. Ziwam gets the moon from Logug. \\
+An empty basket sits by the door. Say nothing for now. \\
+Point to the name. Who has the moon now?
+\end{quote}
+
+The recipient is Ziwam. We take the bank after the first line. The words of the second form the dictionary. The threshold calculation ends before the third line, which would itself change the bank. We separately record the network's own answer after the question.
+
+\subsection{Encoding and writes}
+
+Each line has up to 18 alphabetic words. The first six letters of each word occupy one-hot slots. A stop symbol fills the unused slots through position seven. Each slot has 27 entries. Three additional features record capitalization, scaled length and punctuation. An unused prefix of 128 zeros gives a 320-component input. An affine map makes 48 features per site. Four local updates interpolate between current activity and a hyperbolic tangent proposal using a learned logistic gate. Each update reads the two adjacent sites and the site itself.
+
+The write logit $b_{ij}$ is an affine projection of the final activity of word $j$ for memory row $i$, shifted by minus three. The first rule takes a softmax over retaining the old value and all new words. The second uses independent logistic rates $a_{ij}=\sigma (b_{ij})$ in reading order. For old carry $c_{i}$ and word mass $w_{ij}$, the two rules are
+
+\begin{equation}\label{eq:11}
+\begin{gathered}
+(c_{i},w_{i1},\ldots ,w_{iJ}) = \operatorname{softmax}(0,b_{i1},\ldots ,b_{iJ}), \\
+c_{i}=\prod _{j}(1-a_{ij}),\quad w_{ij}=a_{ij}\prod _{k>j}(1-a_{ik}).
+\end{gathered}
+\end{equation}
+
+Each rule stores 32 rows of 192 values. Separate affine projections of pooled line features give five action logits and a 32-way softmax query. Apply that query to the \textbf{updated} bank. Multiply the first 189 components by twelve and choose the strongest symbol per slot through the first stop. Only the bank persists between lines.
+
+\subsection{Why one query?}
+
+The spelling head applies the same weights simultaneously to all letter slots. A different admissible mixture for each character could manufacture a word that no actual query can retrieve. In Section 7.4 we use this extra freedom to test the scope of the observed failures.
+
+\subsection{Matched training}
+
+The training generator makes 1,152 transfer histories from 192 scenarios in both directions with three questions each. In each direction one participant gives an object to a second participant. A third keeps another object. Practice has no intervening unrelated line. The other 1,920 examples ask for actions, choices or copying on one line. There are 3,072 training inputs and five action classes. The spelling and action labels are targets only.
+
+Both write rules have 34,485 trainable coefficients. Initialize them identically within each of three starts. For start $i$ from one to three, seed PyTorch \cite{torch} with $7538609+811i$ and the training order with $7538609+313i$. Use 16 passes of 128 batches of 24 examples, totaling 2,048 updates. AdamW \cite{adamw} uses learning rate .003, decay .002, moments .9 and .999, denominator offset $10^{-8}$ and gradient norm cap one. The loss adds cross entropy over actions on occupied lines and spelling cross entropy on final typing and pointing lines. Training includes all padded stops. The examination ends at the first required stop.
+
+\begin{table}[htbp]\centering
+\caption{Matched initial conditions and final weights.}\label{tab:checkfit}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Seed} & \textbf{Common start} & \textbf{Schedule} & \textbf{Simultaneous} & \textbf{Sequential} \\\midrule
+1 & c4a64c8c9a & b94dc59096 & ecf53a9e06 & d0278c914b \\
+2 & ca52e09a3c & c65b06ef53 & b78308d848 & b2da9e1569 \\
+3 & 4a2e7374dd & 5c63d91c54 & 9444f4dc7a & 70a14cb1e9 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright First ten SHA-256 digits. The archive supplies full digests and the identical input tensor hash.\par
+\end{table}
+
+\subsection{Who enters the analysis?}
+
+In each fit, 48 accounts use three previously unseen names each. Each account has two transfer directions and three questions per direction. A given directed account gives \textbf{one} initial bank used in all three branches. The bank changes on reversal. Across six fits this gives 1,728 decisions. The original interruption wording is tied to the account. These decisions are dependent and should not be used as independent observations for binomial inference.
+
+Eligibility requires a certified old margin above $10^{-5}$ after multiplying by twelve. This leaves 1,691 decisions. All 37 other margins were strictly below $-10^{-5}$, all at the second simultaneous fit. No borderline case was recoded.
+
+The study specified three predictions after the initial margins were known. For uniform replacement at least 85 eligible decisions would improve by .01 or more over the vocabulary-free baseline with A, and fewer than 170 by this amount over F. At measured rates at least one decision was expected to be strictly excluded under F and strictly recoverable under A. The last prediction failed.
+
+\subsection{Exact comparisons on measured scores}
+
+For the initial screen the numeric routine brackets each margin by feasible decisions on the two sides of (4). Construct lower and upper integer enclosures for the differences in logit units at scale $2^{26}$. Each candidate query, rounded and renormalized, gives a lower bound from the minimum comparison. Each candidate distribution over rivals gives an upper bound from the maximum row. The sign can be certified even if neither side exactly optimizes the game.
+
+An interval that contains both thresholds would be poor evidence for equality. To determine equality on the stored binary32 numbers, clear all denominators in the unit-gain matrix and write $D=B/d_{0}$. For an objective vector $h$ in (6) a certificate consists of nonnegative integer vectors $a,b$ and an integer $z>0$ satisfying
+
+\begin{equation}\label{eq:12}
+\begin{gathered}
+B^{T}a\leq d_{0}z 1,\qquad Bb\geq zh,\qquad h^{T}a=d_{0}\sum _{i}b_{i}.
+\end{gathered}
+\end{equation}
+
+Indeed $a/z$ is feasible in (6), $d_{0}b/z$ is dual feasible and the objective values agree \cite{apple}. Fraction-free pivots \cite{bareiss} and a fallback to Bland's rule \cite{bland} give proposals. Verification uses only the inequalities and identity (12). Every original comparison is tested. The proof concerns the actual stored numbers, including small floating deviations from perfect normalization. The general matrix argument leading to (6) applies to them.
+
+\subsection{Independent numerical controls}
+
+Every exact value for the three fractions on the 1,691 eligible cases was inside its earlier directed interval. The widest interval was $3\times 10^{-8}$. The exact run solved 3,970 programs. A shared maximizing word can remove the need for further solves. When this shortcut failed, we evaluated each distinct incoming word.
+
+At both sides of the threshold intervals we also checked the original matrix games. All 3,382 brackets for F and A had opposite strict signs using an outward step of $4.75\times 10^{-6}$. This check shares the old margin routine. Small cases compare 180 programs with enumerated vertices. Fresh processes reversed traversal order and reproduced the primary witness digests.
+
+These safeguards have different purposes. An independent evaluation can expose a discrepancy between an implementation and its dual. Exact certificates separate truly equal thresholds from tiny positive differences. In the measurements the smallest strictly positive gain was about $1.43\times 10^{-7}$. The median among the 53 positive gains was .000448879. The cutoff .01, set for practical comparison, is distinct from the sign tolerance and the rounding scale. Neither can show how often such a difference matters to a trained user of memory.
+
+\section{How often did adaptation help?}
+
+\begin{table}[htbp]\centering
+\caption{Uniform critical fractions at the actual old banks and their assigned word sets.}\label{tab:u}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Reader and seed} & \textbf{Eligible} & \textbf{One rival} & \textbf{Common} & \textbf{Equal} & \textbf{Higher} & \textbf{By \ensuremath{\geq}.01} \\\midrule
+Simultaneous 1 & 288 & 278 & 279 & 279 & 9 & 0 \\
+Simultaneous 2 & 251 & 226 & 240 & 242 & 9 & 2 \\
+Simultaneous 3 & 288 & 279 & 280 & 281 & 7 & 0 \\
+Sequential 1 & 288 & 280 & 280 & 280 & 8 & 0 \\
+Sequential 2 & 288 & 270 & 273 & 274 & 14 & 0 \\
+Sequential 3 & 288 & 280 & 282 & 282 & 6 & 0 \\
+\addlinespace[.18em]
+\textbf{All fits} & \textbf{1,691} & \textbf{1,613} & \textbf{1,634} & \textbf{1,638} & \textbf{53} & \textbf{2} \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright One rival and Common refer to a selected optimum for F. Common counts witnesses whose active coordinates admit a jointly maximizing word. Equal and Higher compare exact adaptive and precommitted fractions. The last column counts a subset of Higher.\par
+\end{table}
+
+The precommitted and adaptive thresholds were exactly equal in \textbf{1,638} decisions. A single rival certified equality 1,613 times. A common word worked for the chosen static optimizer in another 21. Four more ties needed another argument. Looking at just the first optimal support would have turned four exact ties into apparent benefits.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/positive.pdf}
+\caption{All 53 positive increases over precommitment. Points with very similar values are separated vertically. The other 1,638 observations are exactly zero and omitted from this logarithmic axis. Both observations to the right of the criterion concern the same spelling.}\label{fig:positive}
+\end{figure}
+
+The baseline $m/(1+m)$ ignores the allowed vocabulary. Relative to it, A gained at least .01 on 310 decisions. A reader that knew the vocabulary but committed in advance already gained that amount on 309. Only two improved by .01 between F and A themselves. These two belong to both larger counts. One additional decision reached the criterion only by combining smaller gains at the two stages.
+
+\subsection{The two largest improvements}
+
+Both large gains concerned the same name, \textbf{Ziwam}, in opposite transfer directions. In the recipient branch of the example, the vocabulary-free, precommitted and adaptive thresholds were .030605, .180467 and .249121. In the other branch they were .024975, .176912 and .249300. The learned writer destroyed strict recoverability of the name on both occasions. This is an illustrative case identified after inspecting the results.
+
+\subsection{What if every row changes by a different amount?}
+
+For the real interruption, fix the measured carries $C=\operatorname{diag}(c_{i})$ and let $r$ be the vector with entries $1-c_{i}$. Now hold those replacement fractions compulsory. Vary the content mixtures over the same words. Test individual comparisons for F and apply Theorem 1 for A. The margins are
+
+\begin{equation}\label{eq:13}
+\begin{gathered}
+v_{F}=v(DC-h^{\star }r^{T}),\qquad v_{A}=\min_{w\in W}v(DC-h(w)r^{T}).
+\end{gathered}
+\end{equation}
+
+\begin{table}[htbp]\centering
+\caption{Certified feasibility at the measured replacement rates, before the last question.}\label{tab:actual}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Reader and seed} & \textbf{Eligible} & \textbf{F safe} & \textbf{A safe} & \textbf{Survived} & \textbf{Fragile} & \textbf{A fails} & \textbf{Flip} \\\midrule
+Simultaneous 1 & 288 & 48 & 48 & 84 & 36 & 240 & 0 \\
+Simultaneous 2 & 251 & 0 & 0 & 2 & 2 & 251 & 0 \\
+Simultaneous 3 & 288 & 0 & 0 & 46 & 46 & 288 & 0 \\
+Sequential 1 & 288 & 144 & 144 & 176 & 32 & 144 & 0 \\
+Sequential 2 & 288 & 92 & 92 & 127 & 35 & 196 & 0 \\
+Sequential 3 & 288 & 96 & 96 & 117 & 21 & 192 & 0 \\
+\addlinespace[.18em]
+\textbf{All fits} & \textbf{1,691} & \textbf{380} & \textbf{380} & \textbf{552} & \textbf{172} & \textbf{1,311} & \textbf{0} \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright F safe and A safe require a positive margin against every allowed update with the measured rates. Survived measures the bank actually produced. Fragile counts survivors that could fail under another content mixture. Flip counts F strictly excluded and A strictly accessible.\par
+\end{table}
+
+\textbf{No classification changed.} At the measured rates even the best adaptive examiner could guarantee recovery on only 380 decisions. The smallest certified positive adaptive margin exceeded .155 logit units. Every adaptive exclusion had an upper bound below \ensuremath{-}.176. The decision threshold is well inside this separation.
+
+On the actual post-interruption banks, 552 targets remained feasible. For 172 of those the spelling could be lost under another legal update using the same dictionary and rates. This is a statement about the support of possible interfering messages. It supplies no estimate of how often such an update occurs naturally.
+
+\subsection{New names and a crossed design}
+
+We changed the 144 names and tested four new interfering sentences on every history. Assign replacements of equal length with seed 58103317, excluding earlier names, duplicates and alphabetic words from practice and test. All six readers remain frozen. The main comparisons here concern the four new sentences \cite{cn}. The full record also reports the original four sentences applied to these new names. The crossing removes the earlier assignment of one interruption to one kind of account.
+
+\begin{table}[htbp]\centering
+\caption{Uniform thresholds and losses pooled over the four additional messages.}\label{tab:crossnames}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Reader and seed} & \textbf{Eligible} & \textbf{Strict} & \textbf{\ensuremath{\geq}.01} & \textbf{Lost} & \textbf{Rescued} & \textbf{Spells} & \textbf{Actions} & \textbf{Joint} \\\midrule
+Simultaneous 1 & 1,152 & 23 & 1 & 995 & 9 & 0 & 864 & 0 \\
+Simultaneous 2 & 1,012 & 31 & 3 & 1,009 & 2 & 0 & 576 & 0 \\
+Simultaneous 3 & 1,152 & 40 & 1 & 1,033 & 16 & 0 & 864 & 0 \\
+Sequential 1 & 1,148 & 28 & 0 & 812 & 4 & 264 & 864 & 169 \\
+Sequential 2 & 1,152 & 56 & 0 & 765 & 2 & 300 & 864 & 300 \\
+Sequential 3 & 1,148 & 29 & 2 & 675 & 7 & 384 & 1,152 & 384 \\
+\addlinespace[.18em]
+\textbf{Total} & \textbf{6,764} & \textbf{207} & \textbf{7} & \textbf{5,289} & \textbf{40} & \textbf{948} & \textbf{5,184} & \textbf{853} \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Each reader has 1,152 trials. Strict and \ensuremath{\geq}.01 count threshold increases among the eligible cases. Lost and rescued refer to the period before the question. The last three columns use all cases after the question, with the true action and query outputs.\par
+\end{table}
+
+Of the 6,764 eligible comparisons, 207 gained strictly and \textbf{seven} gained at least one point. The latter came from five names in five accounts. No reader exceeded 0.30\%. These results met the registered ceilings of 1\% pooled and 3\% per fit. The 6,764 denominator includes four appearances of each qualifying initial decision. The repeated probes do not create independent names or independent fitted models.
+
+\subsection{Can several reads repair the loss?}
+
+The same study set a ceiling of 5\% on the share of strict losses recoverable by reading separately for every letter. At each required position we gave an examiner the freedom to choose a completely different convex mixture. The weakest of the resulting optimal margins must still be positive through the first stop.
+
+Only 40 of 5,289 strict losses became feasible, about 0.76\%. For 5,249 of them at least one required symbol could not win even with its own best mixture. In the original panel just six of 1,139 strict losses could be rescued this way. These results exclude a particular family of repairs at those saved states. A different update, another representation of the spelling or a decoder working from other evidence lies outside that exclusion.
+
+All seven histories with material gains in uniform threshold ended in spelling errors. The gain is an opportunity available to optimal reads at a specified rate, without any promise that the real history places the bank between the two thresholds.
+
+\section{The network's own answers}
+
+Restore the actual question, its write and its query. Compare the ordinary question, the same question after interruption and a reworded question with no interruption. Count every case, including the 37 excluded from the main threshold comparison. The spelling head produces a word even for a message on which the action head would make the wrong decision.
+
+\begin{table}[htbp]\centering
+\caption{Frozen model responses after the question. Each row contains 288 trials.}\label{tab:behavior}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Reader and seed} & \textbf{Plain} & \textbf{Delay} & \textbf{Reword} & \textbf{Early} & \textbf{Intent} & \textbf{Joint} & \textbf{Six} \\\midrule
+Simultaneous 1 & 288 & 48 & 62 & 0 & 216 & 0 & 0 \\
+Simultaneous 2 & 222 & 0 & 45 & 216 & 72 & 0 & 0 \\
+Simultaneous 3 & 287 & 0 & 63 & 72 & 72 & 0 & 0 \\
+Sequential 1 & 287 & 168 & 108 & 72 & 216 & 96 & 0 \\
+Sequential 2 & 285 & 92 & 52 & 144 & 144 & 24 & 0 \\
+Sequential 3 & 288 & 94 & 76 & 72 & 144 & 48 & 0 \\
+\addlinespace[.18em]
+\textbf{All fits} & \textbf{1,657} & \textbf{402} & \textbf{406} & \textbf{576} & \textbf{864} & \textbf{168} & \textbf{0} \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright First three columns score the spelling head alone. Remaining columns concern delayed trials. Intent requires every action to be correct and confident. Joint also requires the final spelling. Six counts groups with all three questions on both reversals passing Joint, out of 48 per fit.\par
+\end{table}
+
+\subsection{Two similar scores hide different errors}
+
+The delayed and reworded spelling totals differ by only four. After the delayed question, \textbf{1,202} of the 1,326 errors were excluded for every query. For reworded questions just \textbf{416} of 1,322 errors were excluded. Changing the query could in principle address 906 rewording errors, compared with 124 delayed errors. The measured margins here are for the final bank, after the question itself has been written.
+
+Omitting the interruption write in a controlled examination repaired 1,255 spellings with no newly lost answers. Applying the learned carry but adding no new content repaired 824 with no losses. For reworded questions we kept the actual final bank and inserted the query from the ordinary question on the same account. This repaired 659 answers and spoiled one. None of these interventions is available to the unaided reader.
+
+\subsection{Correct words can accompany wrong actions}
+
+The first simultaneous fit spelled 48 names correctly after interruption and had 216 successful action histories. Their intersection was empty. The strict action rule requires the right choice on every line with probability at least .65, including silence before the question. Early in the table counts non-quiet proposals before the last line above the cutoff. No physical input device was connected.
+
+This comparison explains the practical stakes of diagnosing losses. Training when to read might help on a reworded query. For most interruption errors here, changing when or how to address the final rows would leave a missing symbol unavailable.
+
+\section{Implications and replication}
+
+The sharp gain concerns \textbf{how much replacement is tolerable}, in absolute units. A large ratio can arise from a small precommitted threshold. Neither quantity alone predicts whether a particular learned write crosses the threshold, whether the learned query finds a feasible combination, or whether the right action is chosen.
+
+The single-position ceiling relies on categorical mass. The two-position example exploits help at one position to offset damage at another. In the learned banks just two decisions out of 1,691 reached one percentage point of advantage. The crossed follow-up supports this narrow observation, within the same synthetic genre, training process and readout. Examining the same old banks with alternative allowed dictionaries and fixed initial margins distinguishes properties of the problem from properties of learned rows \cite{sf,sfd}. The existence of a large optimum does not say that the training course produces it.
+
+\subsection{Materials}
+
+The package for full record A includes the source, synthetic generator, measured outcomes, exact verification code and runnable driver. Use an unmodified copy with assertions enabled. The first two commands need no new fit. For the third, replace WORK by the absolute path of a new private scratch directory outside any Git checkout, leaving 17 GiB of free space beyond what the run uses.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py source \\
+python -I -B verify.py brief \\
+python -I -B verify.py all WORK
+\end{quote}
+
+The reference environment is CPython 3.13.14, PyTorch 2.14.1+cu130 on CPU, NumPy 2.5.5 and tokenizers 0.23.3. The last package satisfies a legacy import. No model download is needed. The longer command includes the six matched training runs, restart checks and reversed examinations. Exact checks of public inputs remain available separately from numerical training. Section 18 of the full record gives the dependencies of each result.
+
+\subsection{Declarations}
+
+This text and full record A concern the same investigation. All data for these fits are synthetic. Source and results were placed in a public research archive before this manuscript. An OpenAI coding assistant performed analyses, ran code, screened prior work and drafted the text and figures. A human author must verify the claims, references, evidence and scope of priority before submission. Authorship, affiliation, funding, competing interests and acknowledgments remain for the author to supply. This draft has not been peer reviewed.

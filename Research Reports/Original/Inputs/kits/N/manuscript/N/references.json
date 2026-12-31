@@ -1,0 +1,574 @@
+{
+  "shan": {
+    "authors": [
+      "C. E. Shannon"
+    ],
+    "year": 1948,
+    "title": "A Mathematical Theory of Communication",
+    "pub": "Bell System Technical Journal 27(3), 379–423",
+    "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+    "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+    "bib": {
+      "kind": "article",
+      "author": "Shannon, C. E.",
+      "journal": "Bell System Technical Journal",
+      "volume": "27",
+      "number": "3",
+      "pages": "379--423"
+    }
+  },
+  "cover": {
+    "authors": [
+      "T. M. Cover",
+      "J. A. Thomas"
+    ],
+    "year": 2006,
+    "title": "Elements of Information Theory",
+    "pub": "2nd ed., Wiley-Interscience",
+    "url": "https://doi.org/10.1002/047174882X",
+    "doi": "10.1002/047174882X",
+    "bib": {
+      "kind": "book",
+      "author": "Cover, Thomas M. and Thomas, Joy A.",
+      "edition": "2nd",
+      "publisher": "Wiley-Interscience"
+    }
+  },
+  "kv": {
+    "authors": [
+      "I. Kontoyiannis",
+      "S. Verdú"
+    ],
+    "year": 2014,
+    "title": "Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics",
+    "pub": "IEEE Transactions on Information Theory 60(2), 777–795",
+    "url": "https://doi.org/10.1109/tit.2013.2291007",
+    "doi": "10.1109/tit.2013.2291007",
+    "bib": {
+      "kind": "article",
+      "author": "Kontoyiannis, Ioannis and Verdú, Sergio",
+      "journal": "IEEE Transactions on Information Theory",
+      "volume": "60",
+      "number": "2",
+      "pages": "777--795"
+    }
+  },
+  "bti": {
+    "authors": [
+      "A. Beirami",
+      "R. Calderbank",
+      "M. M. Christiansen",
+      "K. R. Duffy",
+      "M. Médard"
+    ],
+    "year": 2019,
+    "title": "A Characterization of Guesswork on Swiftly Tilting Curves",
+    "pub": "IEEE Transactions on Information Theory 65(5), 2850–2871",
+    "url": "https://doi.org/10.1109/tit.2018.2879477",
+    "doi": "10.1109/tit.2018.2879477",
+    "bib": {
+      "kind": "article",
+      "author": "Beirami, Ahmad and Calderbank, Robert and Christiansen, Mark M. and Duffy, Ken R. and Médard, Muriel",
+      "journal": "IEEE Transactions on Information Theory",
+      "volume": "65",
+      "number": "5",
+      "pages": "2850--2871"
+    }
+  },
+  "kl": {
+    "authors": [
+      "S. Kullback",
+      "R. A. Leibler"
+    ],
+    "year": 1951,
+    "title": "On Information and Sufficiency",
+    "pub": "The Annals of Mathematical Statistics 22(1), 79–86",
+    "url": "https://doi.org/10.1214/aoms/1177729694",
+    "doi": "10.1214/aoms/1177729694",
+    "bib": {
+      "kind": "article",
+      "author": "Kullback, S. and Leibler, R. A.",
+      "journal": "The Annals of Mathematical Statistics",
+      "volume": "22",
+      "number": "1",
+      "pages": "79--86"
+    }
+  },
+  "cher": {
+    "authors": [
+      "H. Chernoff"
+    ],
+    "year": 1952,
+    "title": "A Measure of Asymptotic Efficiency for Tests of a Hypothesis Based on the sum of Observations",
+    "pub": "The Annals of Mathematical Statistics 23(4), 493–507",
+    "url": "https://doi.org/10.1214/aoms/1177729330",
+    "doi": "10.1214/aoms/1177729330",
+    "bib": {
+      "kind": "article",
+      "author": "Chernoff, Herman",
+      "journal": "The Annals of Mathematical Statistics",
+      "volume": "23",
+      "number": "4",
+      "pages": "493--507"
+    }
+  },
+  "dfm": {
+    "authors": [
+      "M. E. Dyer",
+      "Z. Füredi",
+      "C. McDiarmid"
+    ],
+    "year": 1992,
+    "title": "Volumes Spanned by Random Points in the Hypercube",
+    "pub": "Random Structures & Algorithms 3(1), 91–106",
+    "url": "https://doi.org/10.1002/rsa.3240030107",
+    "doi": "10.1002/rsa.3240030107",
+    "bib": {
+      "kind": "article",
+      "author": "Dyer, M. E. and Füredi, Z. and McDiarmid, C.",
+      "journal": "Random Structures & Algorithms",
+      "volume": "3",
+      "number": "1",
+      "pages": "91--106"
+    }
+  },
+  "ggm": {
+    "authors": [
+      "D. Gatzouras",
+      "A. Giannopoulos",
+      "N. Markoulakis"
+    ],
+    "year": 2005,
+    "title": "Lower Bound for the Maximal Number of Facets of a 0/1 Polytope",
+    "pub": "Discrete & Computational Geometry 34(2), 331–349",
+    "url": "https://doi.org/10.1007/s00454-005-1159-1",
+    "doi": "10.1007/s00454-005-1159-1",
+    "bib": {
+      "kind": "article",
+      "author": "Gatzouras, Dimitris and Giannopoulos, Apostolos and Markoulakis, Nikolaos",
+      "journal": "Discrete & Computational Geometry",
+      "volume": "34",
+      "number": "2",
+      "pages": "331--349"
+    }
+  },
+  "atom": {
+    "title": "Discrete log-concavity and threshold phenomena for atomic measures",
+    "authors": [
+      "Silouanos Brazitikos",
+      "Minas Pafis"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2601.15444v1 (preprint)",
+    "url": "https://arxiv.org/abs/2601.15444v1",
+    "short": "arxiv.org/abs/2601.15444v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Brazitikos, Silouanos and Pafis, Minas",
+      "archivePrefix": "arXiv",
+      "eprint": "2601.15444v1"
+    }
+  },
+  "disc": {
+    "title": "Discrete log-concavity: Integrability, half-space depth, and random polytopes",
+    "authors": [
+      "Minas Pafis"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2612.09896v1 (preprint)",
+    "url": "https://arxiv.org/abs/2612.09896v1",
+    "short": "arxiv.org/abs/2612.09896v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Pafis, Minas",
+      "archivePrefix": "arXiv",
+      "eprint": "2612.09896v1"
+    }
+  },
+  "bfacets": {
+    "title": "Many Facets in Random Polytopes from Product and Log-Concave Measures",
+    "authors": [
+      "Silouanos Brazitikos",
+      "Minas Pafis"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2608.26692v1 (preprint)",
+    "url": "https://arxiv.org/abs/2608.26692v1",
+    "short": "arxiv.org/abs/2608.26692v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Brazitikos, Silouanos and Pafis, Minas",
+      "archivePrefix": "arXiv",
+      "eprint": "2608.26692v1"
+    }
+  },
+  "kk": {
+    "authors": [
+      "N. Keller",
+      "O. Klein"
+    ],
+    "year": 2019,
+    "title": "Biased Halfspaces, Noise Sensitivity, and Local Chernoff Inequalities",
+    "pub": "Discrete Analysis 2019:13, 50 pp.",
+    "doi": "10.19086/da.10234",
+    "url": "https://doi.org/10.19086/da.10234",
+    "bib": {
+      "kind": "article",
+      "author": "Keller, Nathan and Klein, Ohad",
+      "journal": "Discrete Analysis",
+      "volume": "2019",
+      "number": "13"
+    }
+  },
+  "zz": {
+    "authors": [
+      "A. R. Zhang",
+      "Y. Zhou"
+    ],
+    "year": 2020,
+    "title": "On the non-asymptotic and sharp lower tail bounds of random variables",
+    "pub": "Stat 9(1), e314",
+    "url": "https://doi.org/10.1002/sta4.314",
+    "doi": "10.1002/sta4.314",
+    "bib": {
+      "kind": "article",
+      "author": "Zhang, Anru R. and Zhou, Yuchen",
+      "journal": "Stat",
+      "volume": "9",
+      "number": "1",
+      "pages": "e314"
+    }
+  },
+  "hlo": {
+    "authors": [
+      "S. Hayakawa",
+      "T. Lyons",
+      "H. Oberhauser"
+    ],
+    "year": 2023,
+    "title": "Estimating the probability that a given vector is in the convex hull of a random sample",
+    "pub": "Probability Theory and Related Fields 185(3–4), 705–746",
+    "url": "https://doi.org/10.1007/s00440-022-01186-1",
+    "doi": "10.1007/s00440-022-01186-1",
+    "bib": {
+      "kind": "article",
+      "author": "Hayakawa, Satoshi and Lyons, Terry and Oberhauser, Harald",
+      "journal": "Probability Theory and Related Fields",
+      "volume": "185",
+      "number": "3-4",
+      "pages": "705--746"
+    }
+  },
+  "rankpr": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTRANK. A sharp limit on the entropy of a product source",
+    "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision dbd1852ce24e",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8/shared_board/chatgpt/circuit_v2/TILTRANK_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTRANK_PROOF.md  ·  dbd1852ce2",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof, commit dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8"
+    }
+  },
+  "sizepr": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTSIZE. A reverse Chernoff inequality in terms of the event probability",
+    "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision 62933d50a3e8",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/62933d50a3e85b0e603136432f3ab913b05fb983/shared_board/chatgpt/circuit_v2/TILTSIZE_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSIZE_PROOF.md  ·  62933d50a3",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof, commit 62933d50a3e85b0e603136432f3ab913b05fb983"
+    }
+  },
+  "scalepr": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTSCALE. Event mass controls the reverse comparison on finite products",
+    "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision bd54a1afaba8",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd54a1afaba872363d03b024706e223714d80889/shared_board/chatgpt/circuit_v2/TILTSCALE_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSCALE_PROOF.md  ·  bd54a1afab",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof, commit bd54a1afaba872363d03b024706e223714d80889"
+    }
+  },
+  "durr": {
+    "authors": [
+      "R. Durrett"
+    ],
+    "year": 2019,
+    "title": "Probability: Theory and Examples",
+    "pub": "5th ed., Cambridge University Press",
+    "doi": "10.1017/9781108591034",
+    "url": "https://doi.org/10.1017/9781108591034",
+    "bib": {
+      "kind": "book",
+      "author": "Durrett, Rick",
+      "edition": "5th",
+      "publisher": "Cambridge University Press"
+    }
+  },
+  "bobkov": {
+    "authors": [
+      "S. G. Bobkov"
+    ],
+    "year": 2023,
+    "title": "Refinements of Berry–Esseen Inequalities in Terms of Lyapunov Coefficients",
+    "pub": "Journal of Fourier Analysis and Applications 29, 72",
+    "doi": "10.1007/s00041-023-10054-y",
+    "url": "https://doi.org/10.1007/s00041-023-10054-y",
+    "bib": {
+      "kind": "article",
+      "author": "Bobkov, Sergey G.",
+      "journal": "Journal of Fourier Analysis and Applications",
+      "volume": "29",
+      "pages": "72"
+    }
+  },
+  "nt": {
+    "authors": [
+      "G. L. Nemhauser",
+      "L. E. Trotter Jr."
+    ],
+    "year": 1975,
+    "title": "Vertex packings: Structural properties and algorithms",
+    "pub": "Mathematical Programming 8, 232–248",
+    "doi": "10.1007/BF01580444",
+    "url": "https://doi.org/10.1007/BF01580444",
+    "bib": {
+      "kind": "article",
+      "author": "Nemhauser, G. L. and Trotter Jr., L. E.",
+      "journal": "Mathematical Programming",
+      "volume": "8",
+      "pages": "232--248"
+    }
+  },
+  "bh": {
+    "authors": [
+      "A. Barvinok",
+      "J. A. Hartigan"
+    ],
+    "year": 2010,
+    "title": "Maximum entropy Gaussian approximations for the number of integer points and volumes of polytopes",
+    "pub": "Advances in Applied Mathematics 45(2), 252–289",
+    "doi": "10.1016/j.aam.2010.01.004",
+    "url": "https://doi.org/10.1016/j.aam.2010.01.004",
+    "bib": {
+      "kind": "article",
+      "author": "Barvinok, Alexander and Hartigan, J. A.",
+      "journal": "Advances in Applied Mathematics",
+      "volume": "45",
+      "number": "2",
+      "pages": "252--289"
+    }
+  },
+  "logfree": {
+    "title": "A Log-Free Lower Bound for the Number of Facets of 0/1-Polytopes",
+    "authors": [
+      "O. Friedland"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2608.17127v2 (preprint)",
+    "url": "https://arxiv.org/abs/2608.17127v2",
+    "short": "arxiv.org/abs/2608.17127v2",
+    "bib": {
+      "kind": "misc",
+      "author": "Friedland, Omer",
+      "archivePrefix": "arXiv",
+      "eprint": "2608.17127v2"
+    }
+  },
+  "liu": {
+    "title": "A sharp bound for weighted Bernoulli sums at their means",
+    "authors": [
+      "S. Liu"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2612.17934v1 (preprint)",
+    "url": "https://arxiv.org/abs/2612.17934v1",
+    "short": "arxiv.org/abs/2612.17934v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Liu, Shiao",
+      "archivePrefix": "arXiv",
+      "eprint": "2612.17934v1"
+    }
+  },
+  "stairplan": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTSTAIR. Where a binary entropy ceiling is flat",
+    "pub": "Design, Bosonoo/hybrid-circuit-ai, revision 5b9f882fc6a8",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5b9f882fc6a876a9eb8f95e8c7ac23672d6a5ced/shared_board/chatgpt/circuit_v2/TILTSTAIR.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSTAIR.md  ·  5b9f882fc6",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Design, commit 5b9f882fc6a876a9eb8f95e8c7ac23672d6a5ced"
+    }
+  },
+  "stair": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTSTAIR. The binary staircase and its first competing shapes",
+    "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision 9731f26c27fd",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9731f26c27fd9308ea8c3f5ce41dc95889dc9ff6/shared_board/chatgpt/circuit_v2/TILTSTAIR_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSTAIR_PROOF.md  ·  9731f26c27",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof, commit 9731f26c27fd9308ea8c3f5ce41dc95889dc9ff6"
+    }
+  },
+  "stairs": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTSTAIR. Finite checks and two misleading shortcuts",
+    "pub": "Results, Bosonoo/hybrid-circuit-ai, revision 9731f26c27fd",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9731f26c27fd9308ea8c3f5ce41dc95889dc9ff6/shared_board/chatgpt/circuit_v2/TILTSTAIR_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSTAIR_RESULTS.md  ·  9731f26c27",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Results, commit 9731f26c27fd9308ea8c3f5ce41dc95889dc9ff6"
+    }
+  },
+  "trip": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTTHREE. Does allowing every count produce just one more shape?",
+    "pub": "Design, Bosonoo/hybrid-circuit-ai, revision a67429c8a8dd",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a67429c8a8ddf4e2442f3672a287f05a069ae356/shared_board/chatgpt/circuit_v2/TILTTHREE.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTTHREE.md  ·  a67429c8a8",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Design, commit a67429c8a8ddf4e2442f3672a287f05a069ae356"
+    }
+  },
+  "binary": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTTHREE. A three-family law for binary product entropy",
+    "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision f0a7d639e0df",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/f0a7d639e0df661f65dbd06a9d61fe0779a60fd9/shared_board/chatgpt/circuit_v2/TILTTHREE_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTTHREE_PROOF.md  ·  f0a7d639e0",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof, commit f0a7d639e0df661f65dbd06a9d61fe0779a60fd9"
+    }
+  },
+  "pplan": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTPRISM. Do products with three or more letters need a staircase?",
+    "pub": "Design, Bosonoo/hybrid-circuit-ai, revision f0a7d639e0df",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/f0a7d639e0df661f65dbd06a9d61fe0779a60fd9/shared_board/chatgpt/circuit_v2/TILTPRISM.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTPRISM.md  ·  f0a7d639e0",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Design, commit f0a7d639e0df661f65dbd06a9d61fe0779a60fd9"
+    }
+  },
+  "phase": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTTHREE. Where is a third choice optimal?",
+    "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision 3121b4f627fe",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/3121b4f627fe3fc83fd4e04ce8add83de3b98ff3/shared_board/chatgpt/circuit_v2/TILTTHREE_PHASE.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTTHREE_PHASE.md  ·  3121b4f627",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof, commit 3121b4f627fe3fc83fd4e04ce8add83de3b98ff3"
+    }
+  },
+  "tresults": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTTHREE. A third shape can be necessary",
+    "pub": "Results, Bosonoo/hybrid-circuit-ai, revision 3121b4f627fe",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/3121b4f627fe3fc83fd4e04ce8add83de3b98ff3/shared_board/chatgpt/circuit_v2/TILTTHREE_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTTHREE_RESULTS.md  ·  3121b4f627",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Results, commit 3121b4f627fe3fc83fd4e04ce8add83de3b98ff3"
+    }
+  },
+  "pproof": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTPRISM. The exact eventual optimum for alphabets of fixed size at least three",
+    "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision 3121b4f627fe",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/3121b4f627fe3fc83fd4e04ce8add83de3b98ff3/shared_board/chatgpt/circuit_v2/TILTPRISM_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTPRISM_PROOF.md  ·  3121b4f627",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof, commit 3121b4f627fe3fc83fd4e04ce8add83de3b98ff3"
+    }
+  },
+  "presults": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTPRISM. Box selection with three, four and five letters",
+    "pub": "Results, Bosonoo/hybrid-circuit-ai, revision 3121b4f627fe",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/3121b4f627fe3fc83fd4e04ce8add83de3b98ff3/shared_board/chatgpt/circuit_v2/TILTPRISM_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTPRISM_RESULTS.md  ·  3121b4f627",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Results, commit 3121b4f627fe3fc83fd4e04ce8add83de3b98ff3"
+    }
+  },
+  "ncheck": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "TILTCHECK. Recounting the between-powers calculations",
+    "pub": "Code and documentation, Bosonoo/hybrid-circuit-ai, revision 43687b351a68",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/43687b351a688697b05ef247e360a4ba9969b616/shared_board/chatgpt/circuit_v2/TILTCHECK.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTCHECK.md  ·  43687b351a",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Code and documentation, commit 43687b351a688697b05ef247e360a4ba9969b616"
+    }
+  }
+}

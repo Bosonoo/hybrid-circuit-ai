@@ -1,0 +1,822 @@
+\begin{abstract}
+Two sources of information can jointly produce an answer that no linear combination of their separate responses can produce. That leaves a question of scale. Would a very small additional component have worked just as well? We revisit 179 such decisions of a recurrent predictor. We fix the final vector length and minimize the squared fraction orthogonal to the span of three observed responses. We ask for a strict win, a win by at least the observed minimum lead, or preservation of all 22 observed leads over individual rivals. Among 94 decisions in the primary group, the median rises from 0.165\% to 32.707\% to 74.819\%. The observed median is 84.562\%. The first comparison uses a prior calculation. For the two additional comparisons we enclose all 358 optima using a search in three dimensions and a separate check of the lower bounds. Keeping just the smallest lead requires more than half the observed fraction on 33 of 94 decisions. Keeping each lead requires that much on all 94. These are bounds on possible vectors at a fixed reader. They separate matching a class from matching the evidence for that class at the output. They do not measure the cost of implementing a smaller change in a recurrent network.
+\end{abstract}
+\begin{center}\small\itshape Supplement to Joint feedback   \textperiodcentered{}   Authorship pending   \textperiodcentered{}   Exact arithmetic included.\end{center}
+
+{\small\noindent \textbf{Keywords}   Feedback, decision margin, recurrent computation, projection, constrained optimization\par}
+
+\subsection*{Scope}
+
+This is a sensitivity analysis of previously selected decisions. It accompanies the paper on joint feedback and uses the same runs.
+
+\section{A win by a hair}
+
+A passenger asks for the next stop from the place just reached. The system has two ways of using its own last answer. An investigator changes both to indicate a different place. Suppose the next prediction follows the change. Suppose further that no linear combination of the original response and the two separate changes produces the new winner. How much room outside those three responses did the network need?
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/sfour.pdf}
+\caption{Four summaries of the same 94 decisions in the main Vary panel. Each bar is the median of a squared fraction, displayed as a percent of the terminal squared length. The observed point is an upper bound on all three minima.}\label{fig:sfour}
+\end{figure}
+
+For the questions in Figure 1, nearly all of the observed out-of-span component could, in principle, be avoided at the median if a vanishing lead were acceptable. A small positive lead is enough to win in exact arithmetic. An answer that barely wins may be a poor substitute for one that beat its nearest rival decisively. When we require the latter behaviour, the minimum rises by more than thirty percentage points. Requiring all the individual advantages changes the answer again.
+
+The bars are separate medians on the same questions. The first three optimize independently for every question. They allow access to the correct destination and do not require a common set of coefficients. They give the alternative the strongest possible advantage within the declared space. A gap is meaningful under these freedoms. A small minimum does not produce a working replacement.
+
+\subsection*{Timing of this analysis}
+
+We had already measured the first and last bars. We specified the two middle comparisons, population, reporting rules and precision target before computing them \cite{fplan}. The question was motivated by the large difference between the known bars.
+
+\subsection{What the network did}
+
+The accompanying experiment uses three scrambled cyclic addition tables \cite{stable,split,sirep}. A service maps any of 23 stations bijectively to another station, possibly itself. Every trial uses two services. Two paths start from the same place, reach different intermediate stations and then use the same second service. The second answer therefore depends on which path the traveller took.
+
+\textbf{Network.} Two recurrent layers of width 32 carry voltages and prior drives. A shared embedding identifies 23 stations, 23 services, an answer request and a reference. A trained 32-value field stores the feedback from the first answer. The fixed single-leg predictor has 22,144 parameters. Another 5,248 are fitted for the feedback task. Three starts on each table yield nine matched comparisons.
+
+\textbf{Lessons.} In Agree, whenever the second question names a station, that name agrees with the previous answer. In Vary, one quarter of all examples exchange the explicit questions with their answers between the two paths. This changes the relationship to the first leg while preserving the two marginal sets of lessons. Each model sees both explicit requests and references.
+
+\textbf{Choice.} After a first response the evaluator tries three continuations from the same history. One refers to the place just reached. Two explicitly name the actual intermediate station or its partner. Ordinary credit requires both first answers and all six later answers. On the main panel, Vary passed 776 of 1,044 pairs and Agree passed 472. Each count sums nine evaluations. Paths within and across tests share table cells and training histories. The starts do not generate 1,044 independent worlds.
+
+The decisions here have one symbol each. The apparatus fixes the time of the answer. There is no opportunity to refuse, emit an explanation or change the routing rule.
+
+\subsection{Which answers enter this analysis?}
+
+For each ordinary success, replace the feedback station by its partner in two places. Change the direct embedding on the feedback tick, denoted E, and the held feedback field used during the next three question ticks, denoted L. Leave a third, modulated contribution on the feedback tick at its original value. This is a diagnostic intervention. Its inputs can disagree.
+
+A successful exchange must move the answer to a reference in both directions while leaving all four explicit answers correct. Under the joint intervention EL, 754 of the main Vary pairs qualify. The accompanying paper reports the other conditions, the pairs lost and the failure of a prespecified interaction size criterion in two of the nine fits \cite{audit}.
+
+For each of the two references in a qualifying pair, collect the final vector before normalization under the original calculation, E alone, L alone and EL. We include a reference if the first three vectors span no strict win for the required answer but the fourth wins strictly. The earlier analysis tested this twice, on recorded output scores and on the exact linear contrasts of the stored terminal values \cite{cone,conecheck,hull,hucheck}.
+
+\subsection*{Denominators}
+
+The primary group contains 94 of 1,508 qualifying main Vary references. Together those 94 prevent success on 84 pairs. A pair can fail through either or both of its references. The comparison groups have 49 main Agree references, 27 additional Vary references and 9 additional Agree references. The zero-return control contributes none. In total 179 decisions meet the condition among 3,822 reference answers across all six groups.
+
+Selection uses the answer and the result of the earlier analysis. The primary group is deliberately difficult for linear mixing. We cannot estimate the prevalence of large interaction effects in new networks from its median.
+
+\subsection{Which part of the claim is new?}
+
+\textbf{Interventions.} A response to replacing an activation tests a causal effect of that replacement \cite{theory,patch}. Makelov and colleagues show how a subspace intervention can produce the right behaviour through a different route \cite{illusion}. Separate contributions to retrieval have been identified in language models \cite{mix,combine}. In visual question answering, the extent of redundant information can depend on the direction of an intervention \cite{red}. We take the full responses to specified interventions as data. Our optimization does not identify the internal algorithm that combined them.
+
+\textbf{Preserving scores.} Shi and colleagues analyse margin preservation under random projection \cite{margin}. Recent work also uses the output vocabulary to guide targeted steering \cite{locus}. Our span is determined by responses on a particular question. We keep the entire original readout and ask how little distance outside that span is compatible with a vector of lower bounds. We permit a different solution for every decision. No random projection or learned steering vector is needed.
+
+\textbf{Geometry.} Earlier work studies separation of cones, critical angles and their computation \cite{grass,angles,special,deol}. Our prior strict-win calculation uses those ideas \cite{four,fourcheck,all,allcheck}. Positive lower bounds on the contrasts break scale invariance unless we specify a length. This leads to optimization on part of a sphere. We use established support functions and techniques from constrained optimization \cite{boyd}. Related approaches maximize a convex function over a convex domain \cite{btroos}. Our equality on the length makes the domain nonconvex. A supporting inequality valid on the whole section will be sufficient for our certificate.
+
+The contribution here is the matched comparison of three decision standards on recorded joint and separate responses, with verifiable bounds on individual optima. We make no priority claim for angles, a margin loss, or the use of a subdivision algorithm. Our search for closely matching evaluations may have missed relevant work.
+
+\section{Three standards for the same decision}
+
+Fix one reference. The three vectors in $H$ come from the original calculation, E alone and L alone. The fourth vector $h$ uses both changes. All four are in 32 dimensions and precede the final scalar normalization. Write
+
+\begin{equation}\label{eq:1}
+\fitmath{\begin{gathered}
+H=[H_{0},H_{1},H_{4}],\quad h=H_{5},\quad S=\operatorname{col}(H),\quad N=h^{T}h.
+\end{gathered}}
+\end{equation}
+
+Use $P$ for orthogonal projection onto $S$. Define the squared fraction outside the span for a nonzero vector $y$ as
+
+\begin{equation}\label{eq:2}
+\fitmath{\begin{gathered}
+D(y)=\Vert (I-P)y\Vert ^{2} / \Vert y\Vert ^{2}.
+\end{gathered}}
+\end{equation}
+
+Let $B$ be the 22 by 32 matrix whose rows subtract the readout vector for each rival from that of the required station. We use \textbf{one common scale} for all the contrasts. Rescaling the rows separately could change which rival has the smallest lead. Define
+
+\begin{equation}\label{eq:3}
+\fitmath{\begin{gathered}
+a=Bh,\qquad \mu =\min _{i} a_{i}>0.
+\end{gathered}}
+\end{equation}
+
+A vector with squared norm $N$ has the same final scalar denominator as $h$. To compare the actual and candidate leads we can omit that denominator. This cancellation works even with a positive offset inside the normalizing square root. In this reader the factor before the common readout is proportional to
+
+\begin{equation}\label{eq:4}
+\fitmath{\begin{gathered}
+(N/32+10^{-5})^{-1/2}.
+\end{gathered}}
+\end{equation}
+
+For the original strict test the magnitude of the output does not affect which class wins. Any nonzero strict winner can be rescaled positively onto this same sphere without changing its squared fraction. Fixing length therefore retains direct comparability with the earlier result.
+
+\subsection*{Choice of coordinates}
+
+The metric is Euclidean on the recorded final representation. A common orthogonal transformation leaves every result unchanged. An arbitrary change of feature coordinates, even one compensated by the reader, can change the metric. The conclusions depend on this representation.
+
+\subsection{What we minimize}
+
+For any vector of required leads $m$, define the feasible set and its optimum by
+
+\begin{equation}\label{eq:5}
+\fitmath{\begin{gathered}
+Y(m)=\{y : y^{T}y=N, By\geq m\},\quad \tau (m)=\min _{y\in Y(m)} D(y).
+\end{gathered}}
+\end{equation}
+
+Each inequality is coordinatewise. The joint response $h$ is feasible in both uses of (5), so the minimum exists by compactness. We use $1$ in a vector expression to denote the vector of 22 ones.
+
+\begin{equation}\label{eq:6}
+\fitmath{\begin{gathered}
+\tau _{\operatorname{win}}=\inf  \{D(y) : y^{T}y=N, By>0\}.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:7}
+\fitmath{\begin{gathered}
+\tau _{\min }=\tau (\mu 1),\qquad \tau _{\operatorname{profile}}=\tau (a).
+\end{gathered}}
+\end{equation}
+
+A strict winner may approach a tie in the limit. We therefore use the infimum in (6). If a vector on the sphere satisfies the closed inequalities $By\geq 0$, adding a small positive multiple of $h$ makes all inequalities strict. Normalizing back to the sphere gives a sequence of strict winners converging to the original vector. The minimum on that closed set is thus exactly the infimum in (6).
+
+\subsection*{A check on the computation}
+
+The constraints for Profile imply every constraint for Min. Each Min alternative wins strictly. The actual vector belongs to both sets. Hence
+
+\begin{equation}\label{eq:8}
+\fitmath{\begin{gathered}
+0\leq \tau _{\operatorname{win}}\leq \tau _{\min }\leq \tau _{\operatorname{profile}}\leq D(h)\leq 1.
+\end{gathered}}
+\end{equation}
+
+These weak inequalities require no assumptions about the model beyond the specified reader. The strict separation of all four quantities on \textbf{every} selected question is an empirical result. We establish it with disjoint outer intervals. The calculation permits arbitrary activity in the complement of $S$. It does not assume this activity can be reached by changing only the earlier feedback.
+
+\subsection{A case that can be solved by hand}
+
+Use the horizontal axis as $S$. Let the joint response be $h=(0,1)$ and consider points $(x,y)$ of unit length. Two contrasts give leads $2y-x$ and $x+y$. The observed leads are two and one. The objective is $y^{2}$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/ssphere.pdf}
+\caption{Worked example on the unit circle. The thick arc shows the points that keep a lead of at least one against both competitors. The hollow marker is a limiting strict winner. The vertical axis measures distance from the horizontal span. The objective squares that distance.}\label{fig:ssphere}
+\end{figure}
+
+\textbf{Win.} For positive $x$ the limiting condition is $2y=x$, which gives $y^{2}=1/5$. For negative $x$ the limiting condition is $y=-x$, giving $1/2$. The infimum is $1/5$. The hollow point at the right marks this limit. The one at the left has larger squared distance.
+
+\textbf{Min.} The condition $x+y\geq 1$ forces $x\geq 0$. From $2y-x\geq 1$ we have $y\geq (1+x)/2$. Substitution in the circle gives $5x^{2}+2x-3\leq 0$, so $x\leq 3/5$. The point $(3/5,4/5)$ is feasible. The minimum is $16/25$.
+
+\textbf{Profile.} Now $2y-x\geq 2$ while $x\geq 0$. Only the joint point works. The minimum is one. Here the last two entries of (8) coincide. Strict separation is not a mathematical necessity.
+
+\subsection{A winning class and its probability}
+
+The gap to the nearest rival has a limited interpretation in a multiclass problem. Write $g_{i}$ for a target-minus-rival difference in the actual normalized logits. For temperature one, the probability of the target is
+
+\begin{equation}\label{eq:9}
+\fitmath{\begin{gathered}
+p=1/(1+\sum _{i} \exp (-g_{i})).
+\end{gathered}}
+\end{equation}
+
+If the minimum gap is $c$, then
+
+\begin{equation}\label{eq:10}
+\fitmath{\begin{gathered}
+1/(1+22 \exp (-c)) \leq  p \leq  1/(1+\exp (-c)).
+\end{gathered}}
+\end{equation}
+
+The upper inequality uses a rival attaining that minimum. Under Min, the actual minimum may increase. Only the lower bound in (10) is guaranteed for an alternative when $c$ is the original minimum. For example, with a minimum gap of two, the lower bound is about 0.251 and the upper bound about 0.881. Two distributions satisfying that minimum can therefore assign very different mass to the winner.
+
+Under Profile, \textbf{every} actual rival gap is preserved or increased. Equation (9) implies that the target probability cannot decrease, also at any other common positive temperature. The converse fails because (9) constrains a sum. One gap can shrink while another increases. In particular, a lower bound for the distance under Profile is not a lower bound under a requirement to match the winning probability alone.
+
+\subsection*{Three distinctions}
+
+The comparisons concern the logits of this reader. No calibration test is performed. The representation distance is measured relative to the span, not relative to the particular observed vector. Finally, lowering the required distance says nothing about the number of feedback ticks needed to realize a replacement. These distinctions rule out interpreting the gap between the bars in Figure 1 as a measured cost in energy, time or learned parameters.
+
+\section{Auditing without the original coordinates}
+
+The public records give the products needed for the proof \cite{hucheck,allcheck}. There is no need to estimate coordinates by factorizing a rounded matrix. For a single question form
+
+\begin{equation}\label{eq:11}
+\fitmath{\begin{gathered}
+G=H^{T}H,\quad A=BH,\quad M=BB^{T},\quad N=h^{T}h,\quad a=Bh.
+\end{gathered}}
+\end{equation}
+
+The matrices are 3 by 3, 22 by 3 and 22 by 22. The archive includes products with $h$ as a fourth column. For two competitors $i,j$ and target $d$, denote the squared distance of two readout rows by $\delta $. Polarization gives
+
+\begin{equation}\label{eq:12}
+\fitmath{\begin{gathered}
+M_{ij}=(\delta (d,i)+\delta (d,j)-\delta (i,j))/2.
+\end{gathered}}
+\end{equation}
+
+Thus the 253 distances between pairs of stations suffice for every target within a fixed reader. A check of the joint Gram matrix precedes optimization. The restriction of $G$ to the three columns is positive definite on the selected problems. Using $v=H^{T}h$, the actual response fraction is
+
+\begin{equation}\label{eq:13}
+\fitmath{\begin{gathered}
+D(h)=1-v^{T}G^{-1}v/N.
+\end{gathered}}
+\end{equation}
+
+\textbf{Scaling.} The original finite single-precision values are dyadic rationals. Clearing powers of two allows integer arithmetic. Each column of $H$ may be multiplied by its own positive factor. This reparametrizes $S$. The archived common scale of the readout must apply to all its rows. The candidate and joint vectors always have the same scale. Scaling both by a positive constant rescales the inequalities and the equality in (5) consistently.
+
+\textbf{Limit of reconstruction.} Exact contractions describe the particular stored single-precision states. They do not remove rounding in their production. A rerun under a different arithmetic may generate different histories, values or winners. The saved products are the numerical inputs to the result reported here.
+
+\subsection{From 32 coordinates to three}
+
+Write $Y=Y(m)$ for one of the two compact feasible sets. For a direction $c$ in three dimensions, define a linear objective on the original 32 coordinates and take its support,
+
+\begin{equation}\label{eq:14}
+\fitmath{\begin{gathered}
+x=Hc,\qquad s(c)=\max _{y\in Y} x^{T}y,\qquad s_{+}(c)=\max (0,s(c)).
+\end{gathered}}
+\end{equation}
+
+\textbf{Proposition 1.} Under the rank and feasibility conditions above,
+
+\begin{equation}\label{eq:15}
+\fitmath{\begin{gathered}
+\tau (m)=1-\max _{c\ne 0} s_{+}(c)^{2}/(N c^{T}Gc).
+\end{gathered}}
+\end{equation}
+
+\textbf{Proof.} Fix a feasible $y$. The largest inner product of $y$ with a unit vector of $S$ is $\Vert Py\Vert $. If $Py$ vanishes, every such product is zero. Otherwise the unit vector $Py/\Vert Py\Vert $ attains this value by Cauchy–Schwarz. The unit vectors in $S$ are exactly
+
+\begin{equation}\label{eq:16}
+\fitmath{\begin{gathered}
+Hc / \sqrt{c^{T}Gc},\quad c\ne 0.
+\end{gathered}}
+\end{equation}
+
+Maximize the inner product over feasible $y$ and unit directions in $S$. The same maximum results in either order, since the sets are compact and independent. It is nonnegative because both signs of a direction occur. Replacing a negative support by zero preserves the maximum. Squaring now gives the largest possible squared projection. Subtract its fraction of $N$ from one to obtain (15).
+
+\subsection*{Why the positive part matters}
+
+For a single direction the support can be negative. Squaring it without taking the positive part would credit a direction for pointing away from the feasible set. In particular a bound meant to cover one sector could then silently require a fact about its opposite sector. We use the positive part before forming every squared quotient. The argument needs no convexity of $Y$.
+
+\subsection{A certificate for one direction}
+
+A maximizer for a fixed direction is more useful than a locally stationary point. We need a bound that holds for every feasible vector. Let $x=Hc$. Suppose we have constructed a vector $y$ satisfying
+
+\begin{equation}\label{eq:17}
+\fitmath{\begin{gathered}
+y=\alpha x+B^{T}q,\qquad \alpha >0,\qquad q\geq 0,
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:18}
+\fitmath{\begin{gathered}
+y^{T}y=N,\qquad By\geq m,\qquad q^{T}(By-m)=0.
+\end{gathered}}
+\end{equation}
+
+\textbf{Proposition 2.} Such a vector uniquely maximizes $x^{T}y$ on $Y$. For any $z\in Y$,
+
+\begin{equation}\label{eq:19}
+\fitmath{\begin{gathered}
+\alpha x^{T}(z-y)=y^{T}(z-y)-q^{T}B(z-y).
+\end{gathered}}
+\end{equation}
+
+Since $q$ is nonnegative and complementary to the slack at $y$, the subtracted term on the right is $q^{T}(Bz-m)\geq 0$. Equal lengths give
+
+\begin{equation}\label{eq:20}
+\fitmath{\begin{gathered}
+y^{T}(z-y)=-\Vert z-y\Vert ^{2}/2.
+\end{gathered}}
+\end{equation}
+
+It follows that
+
+\begin{equation}\label{eq:21}
+\fitmath{\begin{gathered}
+x^{T}y-x^{T}z \geq  \Vert z-y\Vert ^{2}/(2\alpha ).
+\end{gathered}}
+\end{equation}
+
+Every different feasible point gives a strictly lower objective. This is a direct global test. A proposal failing any sign, equality or norm check is unusable. The existence of a representation (17) for every possible problem is unnecessary. We need only certify the vertices actually used by the covering argument.
+
+\subsection*{What an upper and a lower bound mean}
+
+A verified positive support gives a feasible direction for the maximum in (15). Its contribution produces an \textbf{upper} bound on the minimum departure. To prove that no better direction was missed, we need a \textbf{lower} bound on that minimum. Section 4 derives such a bound from three neighboring support values at once.
+
+\subsection{Solving on a proposed set of tight rows}
+
+Let $I$ contain the rows proposed to bind. Set all other entries of $q_{0}$ and $q_{1}$ to zero. Solve the two systems on that index set,
+
+\begin{equation}\label{eq:22}
+\fitmath{\begin{gathered}
+M_{II}(q_{0})_{I}=m_{I},\qquad M_{II}(q_{1})_{I}=-(Ac)_{I}.
+\end{gathered}}
+\end{equation}
+
+For an empty set there is no system and both vectors vanish. Define
+
+\begin{equation}\label{eq:23}
+\fitmath{\begin{gathered}
+y_{0}=B^{T}q_{0},\qquad u=x+B^{T}q_{1}.
+\end{gathered}}
+\end{equation}
+
+Then $B_{I}y_{0}=m_{I}$ and $B_{I}u=0$. In particular $u$ is orthogonal to $y_{0}$. The squared length available along $u$ and its own squared length satisfy
+
+\begin{equation}\label{eq:24}
+\fitmath{\begin{gathered}
+f=N-m^{T}q_{0},\qquad e=c^{T}Gc+(Ac)^{T}q_{1}.
+\end{gathered}}
+\end{equation}
+
+Indeed $\Vert y_{0}\Vert ^{2}=m^{T}q_{0}$ and $\Vert u\Vert ^{2}=x^{T}u=e$. When $f$ and $e$ are both positive, the following gives the desired length and respects the selected equalities,
+
+\begin{equation}\label{eq:25}
+\fitmath{\begin{gathered}
+\alpha =\sqrt{f/e},\qquad y=y_{0}+\alpha u,\qquad q=q_{0}+\alpha q_{1}.
+\end{gathered}}
+\end{equation}
+
+Every rival is then checked, including the omitted rows. The conditions $q\geq 0$ and $By\geq m$ are essential. If both hold, (17) and (18) are satisfied. The scalar support simplifies to
+
+\begin{equation}\label{eq:26}
+\fitmath{\begin{gathered}
+s(c)=(Ac)^{T}q_{0}+\sqrt{fe}.
+\end{gathered}}
+\end{equation}
+
+The remaining irrationality is just one square root. The program verifies signs using the two rational parts of each expression. No comparison of nearly equal floating values determines whether a vector qualifies \cite{fmath,fcode}.
+
+For example, if no row binds, the formula gives $q=0$ and $\alpha =\sqrt{N/(c^{T}Gc)}$. This is the ordinary support of the sphere. It can only be used if the resulting point passes all the positive margin tests.
+
+\subsection{Finding a certificate without assuming convergence}
+
+For a candidate active set, the multipliers and rival slacks in (25) give proposed changes. We try groups of changes first. A nearby vertex often provides a starting set. A repeated set or unusable proposal triggers a different search. These are variants of common active-set and block-pivot strategies \cite{ls,block}.
+
+\subsection*{A fallback based on projection}
+
+For a positive number $b$, project $bx$ onto the polyhedron $Bz\geq m$. On the active set of that projection, the candidate point is $y_{0}+bu$. Its squared length is
+
+\begin{equation}\label{eq:27}
+\fitmath{\begin{gathered}
+N-f+b^{2}e.
+\end{gathered}}
+\end{equation}
+
+When this length is below $N$, the projection has not yet reached the requested sphere. Increase the scale, then bisect once the upper scale is available. The norm of the projection is nondecreasing with $b$. To see this, let $z_{1},z_{2}$ solve the problems at $0<b_{1}<b_{2}$. Comparing their squared objectives in both directions gives, with $d=x^{T}(z_{2}-z_{1})$,
+
+\begin{equation}\label{eq:28}
+\fitmath{\begin{gathered}
+2b_{1}d \leq  \Vert z_{2}\Vert ^{2}-\Vert z_{1}\Vert ^{2} \leq  2b_{2}d.
+\end{gathered}}
+\end{equation}
+
+Consequently $d\geq 0$ and the squared length cannot decrease. The search uses the resulting active set, then checks (25) directly.
+
+\subsection*{Stopping rules}
+
+After at most 24 first-pass proposals, allow at most 180 scales. At each scale allow 36 block iterations followed when necessary by at most 4,096 coordinate iterations. Singular solves, unusable directions and exhausted limits can be reported as unresolved. The result is conditional on checking the actual certificates. It needs no rate guarantee for this heuristic.
+
+\subsection{Rounding without changing a decision}
+
+Store the solutions of (22) over a common positive denominator. A sign test in (25) reduces to the sign of
+
+\begin{equation}\label{eq:29}
+\fitmath{\begin{gathered}
+t+u\sqrt{f/e},\qquad f>0,\qquad e>0,
+\end{gathered}}
+\end{equation}
+
+where $t,u$ are rational scalars here. If the terms agree in sign, the decision is immediate. If they disagree, compare $t^{2}e$ with $u^{2}f$ and keep the sign of the larger magnitude. Equality gives zero exactly. Sign checks for complementarity and all rival inequalities use this rule.
+
+After clearing denominators in (26), write the support as
+
+\begin{equation}\label{eq:30}
+\fitmath{\begin{gathered}
+s=(k+\sqrt{F E})/d,\quad d>0.
+\end{gathered}}
+\end{equation}
+
+Here $k,F,E,d$ are integers, with $F,E>0$. Put $U=2^{80}$ and compute $r$ as the integer square root of $F E U^{2}$. Set $r'=r$ if the square is exact and $r'=r+1$ otherwise. Then
+
+\begin{equation}\label{eq:31}
+\fitmath{\begin{gathered}
+l=\max (0,\lfloor (kU+r)/d\rfloor ),\quad b=\max (0,\lceil (kU+r')/d\rceil ).
+\end{gathered}}
+\end{equation}
+
+Division by $U$ encloses the positive support between $l/U$ and $b/U$. The two integers differ by at most one. To check this last statement, the numerator brackets either coincide or are consecutive integers. No integer multiple of $d$ lies strictly between such endpoints.
+
+The lower support replaces $s_{+}$ at this one ray in (15) to give a valid upper bound for $\tau $. The upper support is used for a different purpose. It contributes a linear inequality valid on a full sector of directions. A support known to be negative is recorded as zero for this purpose. This is conservative even on a sector containing directions of both signs. This separation of the rounding directions is part of the certificate.
+
+\section{Three rays control a sector}
+
+A sector is the set of nonnegative combinations of three independent columns of a matrix $V$. For each column $v_{i}$ take a verified upper bound $b_{i}$ on $s_{+}(v_{i})$. In this section $b$ includes division by $U$. For $c=Vw$ with $w\geq 0$, each feasible $y$ satisfies
+
+\begin{equation}\label{eq:32}
+\fitmath{\begin{gathered}
+(Hc)^{T}y=\sum _{i} w_{i}(Hv_{i})^{T}y \leq  b^{T}w.
+\end{gathered}}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/ssector.pdf}
+\caption{A direction in the triangle is a nonnegative combination of its vertex rays. Left, the first three supports bound an entire family of rays. Right, bisecting all three edges yields four triangles. Each vertex evaluates a new linear objective on the same feasible set.}\label{fig:ssector}
+\end{figure}
+
+For the original eight sectors we take the eight choices of signs of the three coordinate axes. We balance their lengths using powers of two. The columns are thereafter rational rays represented by integer vectors. The two-dimensional triangles in Figure 3 are sections of these three-dimensional cones.
+
+With $R=V^{T}GV$, positive definite because $V$ is invertible, a lower bound on the minimum for this sector is
+
+\begin{equation}\label{eq:33}
+\fitmath{\begin{gathered}
+1-(1/N) \max _{w\geq 0, w\ne 0} (b^{T}w)^{2}/(w^{T}Rw).
+\end{gathered}}
+\end{equation}
+
+Independent positive changes to the lengths of the three rays and the matching entries of $b$ leave the maximum unchanged. The bound allows each vertex the most favorable feasible response. A single vector need not attain all three vertex bounds at once. This relaxation explains why a coarse cover can be loose.
+
+\subsection{Evaluating the sector bound}
+
+There are seven nonempty subsets of the three coordinate positions. For each such subset $J$, solve
+
+\begin{equation}\label{eq:34}
+\fitmath{\begin{gathered}
+z_{J}=R_{JJ}^{-1}b_{J}.
+\end{gathered}}
+\end{equation}
+
+Retain the candidate when $z_{J}$ is nonnegative and nonzero. Compare the values $b_{J}^{T}z_{J}$ and zero. Their maximum gives the quotient in (33).
+
+\textbf{Proof.} Normalize $w$ by $w^{T}Rw=1$ and take the maximum of $b^{T}w$. This linear objective is nonnegative on the sector. If the maximum vanishes, the squared quotient is zero. Otherwise a maximizer has some nonempty positive support $J$. Within this face it is an interior point relative to the positive coordinates, so differentiation along the ellipsoid gives
+
+\begin{equation}\label{eq:35}
+\fitmath{\begin{gathered}
+b_{J}=\lambda R_{JJ}w_{J},\qquad \lambda =b^{T}w>0.
+\end{gathered}}
+\end{equation}
+
+Thus (34) is proportional to the maximizing point on its positive support. Conversely each retained candidate gives a feasible direction after padding with zeros. Its squared quotient equals $b_{J}^{T}z_{J}$. Testing lower-dimensional faces includes stationary points where a weight is zero. Positive definiteness of $R$ ensures the systems have positive determinants.
+
+\subsection*{Search order}
+
+Keep a priority queue sorted by lower bound and a deterministic integer sector identifier. The global upper bound uses the best verified single ray so far. The global lower bound is the least of the active sector bounds, clipped below at zero. Bisect all three edges of a sector attaining that lower bound. The four child triangles cover the parent, including edges. Equal bounds can change which sector is visited first. The identifier fixes the tie rule in both traversals.
+
+\subsection{A second way to check the guarantee}
+
+To verify a reported global lower endpoint $t$, consider a sector with its three bounds. It suffices that, for every nonnegative $w$,
+
+\begin{equation}\label{eq:36}
+\fitmath{\begin{gathered}
+w^{T}[(1-t)N R-bb^{T}]w\geq 0.
+\end{gathered}}
+\end{equation}
+
+Indeed (36) forces the squared quotient in (33) to be at most $(1-t)N$. The matrix in brackets must be copositive. Subdivision is an established tool for such tests \cite{copo}. Our verifier tests a three-dimensional form on a triangle without using the seven-face maximum \cite{fver}.
+
+\textbf{Boundary.} Scale $w$ to have coordinate sum one. Check the three vertices. On an edge between coordinates $i$ and $j$, a negative cross entry $C_{ij}$ is admissible exactly when
+
+\begin{equation}\label{eq:37}
+\fitmath{\begin{gathered}
+C_{ij}^{2}\leq C_{ii}C_{jj}.
+\end{gathered}}
+\end{equation}
+
+For a nonnegative cross entry, the nonnegative diagonal entries suffice. These tests follow by writing the edge as a nonnegative pair and completing the square, including the zero-diagonal cases.
+
+\textbf{Interior.} Substitute $w=(x,y,1-x-y)$. If the quadratic is negative somewhere inside and nonnegative on the boundary, it attains a negative interior minimum. The tangent Hessian there must be positive semidefinite. A flat direction through a stationary point would reach the boundary at constant value. Thus a negative interior minimum undetected by the edges requires a positive definite tangent Hessian. Solve for its only stationary point. Reject the sector if this point is interior and the value is negative.
+
+A rejected sector can be subdivided. The verifier starts from the eight initial sectors and visits children depth first. It must prove the endpoint without exceeding the number of subdivisions recorded by the search. A zero lower endpoint already follows from (2).
+
+\subsection{How the two computations differ}
+
+The full calculation records the integer coefficients of one direction giving the reported upper endpoint. The checker tests the same direction against the original products, the claimed lower bracket for its support, and the inequality corresponding to (15). A vanishing lower support would justify only the trivial endpoint one.
+
+\subsection*{Arithmetic inside the checker}
+
+For a ray $c$ let $g=c^{T}Gc$. Store the proposed $q_{0},q_{1}$ as integer numerators $t,z$ with common denominator $d$. To avoid relying on the simplifications in (24), the checker forms
+
+\begin{equation}\label{eq:38}
+\fitmath{\begin{gathered}
+d^{2}e=d^{2}g+2d(Ac)^{T}z+z^{T}Mz.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:39}
+\fitmath{\begin{gathered}
+d^{2}f=d^{2}N-t^{T}Mt.
+\end{gathered}}
+\end{equation}
+
+It verifies $t^{T}(dAc+Mz)=0$. Every claimed tight row must satisfy $(Mt)_{i}=dm_{i}$ and $(dAc+Mz)_{i}=0$. On other rows the two multiplier numerators must vanish. The signs of the remaining multiplier and slack expressions follow from comparisons of rational squares. Finally, the checker encloses the unreduced inner product in the saved support bounds.
+
+\subsection*{Shared assumptions}
+
+The two implementations share the recorded input, the proposed active sets, construction of their linear systems and some arithmetic utilities. The verifier has its own sign tests, recomputes the norm and checks the full cover with (36). It does not independently acquire the terminal vectors. The reversed run changes traversal order and recomputes the search. Neither exercise supplies additional biological, behavioural or statistical replication.
+
+The proof is numerical in the sense that it applies to a finite set of given numbers. The inequalities use integer and rational comparisons with explicitly directed rounding. The printed decimals are summaries of those comparisons.
+
+\subsection{An additional bound from four rivals}
+
+From the preceding strict-win analysis take four contrasts $C$ and nonnegative weights $q$ with $H^{T}C^{T}q=0$. Set $v=C^{T}q$. The witness is nonzero since $v^{T}h>0$. Every Profile alternative has
+
+\begin{equation}\label{eq:40}
+\fitmath{\begin{gathered}
+v^{T}y\geq v^{T}h>0,\qquad v^{T}Py=0.
+\end{gathered}}
+\end{equation}
+
+Consequently Cauchy–Schwarz on the orthogonal complement gives
+
+\begin{equation}\label{eq:41}
+\fitmath{\begin{gathered}
+D(y)\geq (v^{T}h)^{2}/(N\Vert v\Vert ^{2}).
+\end{gathered}}
+\end{equation}
+
+This is available immediately from the earlier four rows. We intersect the search bounds with (41), the earlier strict lower bound, the observed upper bound and the ordering in (8). The program stores both the raw and intersected intervals. In these measurements the additional lower bounds never raise the computed lower endpoint. Equation (41) still checks that the use of the same scale across rivals is consistent.
+
+\subsection*{Resolution and missing cases}
+
+The grid step for the squared fraction is $10^{-10}$. For each decision and criterion, stop at a width of at most 500 grid steps or after 2,048 subdivisions. Retain unresolved and wider cases in the denominators. The declared target for reporting is width at most $10^{-6}$. The stricter working tolerance permits subsequent ratios without needlessly coarse output. All 358 runs met the stricter criterion. The largest width is $5\times 10^{-8}$.
+
+The proof of a strict comparison uses disjoint intervals. Medians are enclosed by sorting all lower endpoints and all upper endpoints separately. The median is monotone in every input, including when it averages the middle pair. A different question may occupy the middle position in each sorting.
+
+\section{One reference from beginning to end}
+
+The preselected illustration is table A, start 1, Vary, main, index 11. Its partner has index 10. Both histories start at station 1. Services 20 and 21 lead to 18 and 20. Service 6 sends those stations onward to 0 and 2. After the investigator changes the indicated origin from 18 to 20, the correct answer to the reference becomes 2.
+
+With the original information the predictor chooses 0. It still chooses 0 under E alone. It chooses 9 under L alone. The joint answer is 2. The earlier proof exhibited four rivals, 0, 6, 9 and 13, that suffice to rule out a strict win by any vector in $S$.
+
+\begin{table}[htbp]\centering
+\caption{The first selected reference on table A, start 1.}\label{tab:sexample}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Criterion} & \textbf{Low (\%)} & \textbf{High (\%)} & \textbf{Splits} & \textbf{Vertices} \\\midrule
+Win & 0.13783534 & 0.13783536 & — & — \\
+Min & 2.21903727 & 2.21904032 & 194 & 381 \\
+Profile & 51.70904307 & 51.70904602 & 91 & 196 \\
+Observed & 65.84704832 & 65.84704833 & — & — \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Endpoints round outwards at eight decimal places in percent. The first and last rows use published comparisons. The last interval encloses one rational number.\par
+\end{table}
+
+\subsection*{A reproducible direction}
+
+In the integer scaling of the released contractions the recorded rays $(a,b,c)$ for Min and Profile are
+
+\begin{equation}\label{eq:42}
+\fitmath{\begin{gathered}
+(-159328,5159,5068),\qquad (-17284,444,2095).
+\end{gathered}}
+\end{equation}
+
+These triples describe \textbf{support directions inside the span}. A reader who uses them as mixing coefficients and asks for a win inside the span should fail. To obtain the alternative outside the span, solve for the active set and construct the maximizing vector in (25). The released upper bound uses its projection onto the specified ray. The entire cover is needed to rule out better alternatives.
+
+In this example preserving the smallest lead requires only about 2.22\% of squared length outside the span. Preserving every lead requires more than 51\%. Which rival matters is central to the result.
+
+\subsection{How common is the difference?}
+
+\begin{table}[htbp]\centering
+\caption{Medians on four groups of decisions, in percent.}\label{tab:scurve}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+\textbf{Lesson} & \textbf{Panel} & \textbf{n} & \textbf{Win} & \textbf{Min} & \textbf{Profile} & \textbf{Observed} \\\midrule
+Vary & Main & 94 & 0.165 & 32.707 & 74.819 & 84.562 \\
+Vary & Other & 27 & 0.271 & 21.264 & 62.824 & 72.558 \\
+Agree & Main & 49 & 0.136 & 52.455 & 80.367 & 83.774 \\
+Agree & Other & 9 & 0.082 & 56.612 & 77.122 & 83.127 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Win is the earlier strict-win infimum. Min preserves at least the smallest observed lead. Profile preserves at least every individual lead. Observed uses the joint vector. Values round from lower endpoints.\par
+\end{table}
+
+All four groups show a large difference between preserving the winner and preserving the observed leads \cite{fmain}. The comparison across courses is descriptive. Different decisions enter the two selected populations. Their medians do not estimate a causal training effect.
+
+\begin{table}[htbp]\centering
+\caption{Median brackets in units of ten to the power \ensuremath{-}11.}\label{tab:sbounds}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lllrr@{}}\toprule
+\textbf{Lesson} & \textbf{Panel} & \textbf{Floor} & \textbf{Low} & \textbf{High} \\\midrule
+Vary & Main & Min & 32707276710 & 32707280895 \\
+Vary & Main & Profile & 74818735715 & 74818739620 \\
+Vary & Other & Min & 21263765680 & 21263770650 \\
+Vary & Other & Profile & 62823752260 & 62823756880 \\
+Agree & Main & Min & 52454935700 & 52454938950 \\
+Agree & Main & Profile & 80366699400 & 80366702480 \\
+Agree & Other & Min & 56612375450 & 56612378690 \\
+Agree & Other & Profile & 77122436930 & 77122441750 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Multiply integer entries by 0.00000000001 to get a squared fraction. Bounds use the median of lower and upper endpoints separately and round outwards. An even sample uses the mean of its two middle entries.\par
+\end{table}
+
+On all 179 questions the upper endpoint of Win is less than the lower endpoint of Min. The upper endpoint of Min is less than the lower endpoint of Profile, which in turn ends below the measured fraction. These are 179 within-question statements. They do not follow from the separate medians. The reproduction program checks them before producing the tables \cite{ftab}.
+
+\subsection{The main comparison hides considerable variation}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/sdist.pdf}
+\caption{All 179 selected references, grouped by course and question. Each curve counts the share at or below each horizontal threshold. For each case the four intervals are disjoint. The full solver intervals are far narrower than a line on the plot. Markers use interval midpoints.}\label{fig:sdist}
+\end{figure}
+
+Both axes are in percent. The horizontal axis measures squared length outside the span. The vertical axis is the fraction of selected questions up to that value. The smallest fractions are hard to distinguish on this linear axis. The earlier study gives a logarithmic display for the strict criterion.
+
+The curves cannot cross in the wrong order for any fixed group. By (8) every threshold reached by the observed value is also reached by the three minima. The reverse implication need not hold. In main Vary almost all Win infima are at or below the first few percent. Min ranges from near the left edge into the upper half. Profile lies much closer to the observed curve.
+
+These steps describe selected responses, including the two members of a pair where both qualify. The lower right plot has only nine observations. Neither an extra step on a curve nor a second fit on the same history provides an independent draw from an unspecified task population.
+
+\subsection{How much of the measured departure is required?}
+
+\begin{table}[htbp]\centering
+\caption{How many decisions need more than a specified fraction?}\label{tab:slevel}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llrlrrrr@{}}\toprule
+\textbf{Lesson} & \textbf{Panel} & \textbf{n} & \textbf{Floor} & \textbf{1\%} & \textbf{10\%} & \textbf{50\%} & \textbf{Half D} \\\midrule
+Vary & Main & 94 & Min & 93 & 79 & 20 & 33 \\
+Vary & Main & 94 & Profile & 94 & 94 & 72 & 94 \\
+Vary & Other & 27 & Min & 26 & 22 & 3 & 6 \\
+Vary & Other & 27 & Profile & 27 & 26 & 22 & 27 \\
+Agree & Main & 49 & Min & 46 & 41 & 26 & 32 \\
+Agree & Main & 49 & Profile & 49 & 49 & 37 & 46 \\
+Agree & Other & 9 & Min & 9 & 8 & 5 & 7 \\
+Agree & Other & 9 & Profile & 9 & 9 & 8 & 9 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Percentages in the header are thresholds for the squared fraction. Half D uses half the measured fraction outside the span on that decision. None of the counts depends on rounding. All columns use strict inequality.\par
+\end{table}
+
+For the 94 main Vary questions the earlier calculation required more than one percent for a strict win only 11 times. The largest such infimum was below 2.433\%. Imposing Min raises the first count to 93 and gives 20 cases over half the total squared length. Under Profile, 72 exceed half.
+
+\subsection*{Comparing like with like}
+
+The last column asks a different question. Let $D_{i}$ be the fraction in the particular observed response. The criterion is
+
+\begin{equation}\label{eq:43}
+\fitmath{\begin{gathered}
+\tau _{i} > D_{i}/2.
+\end{gathered}}
+\end{equation}
+
+In main Vary, Min crosses this threshold on 33 of 94 questions. Profile crosses it on all 94. In main Agree it crosses on 46 of 49. Thus the stronger constraint can consume most of the measured departure, but the universal statement does not extend even to the other course on the same tables.
+
+The program compares each lower endpoint with its threshold and checks the upper endpoint for the complementary outcome. A straddling interval would contribute to neither count and would be flagged as unresolved. No straddling intervals occurred. Numbers in Table 4 should be read directly as counts, without selecting questions by the size of their observed departure.
+
+\subsection{Retained fraction and absolute increase}
+
+\begin{table}[htbp]\centering
+\caption{Comparison with the actual joint response.}\label{tab:sratio}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lllrrrr@{}}\toprule
+\textbf{Lesson} & \textbf{Panel} & \textbf{Floor} & \textbf{Least} & \textbf{Median} & \textbf{Most} & \textbf{Gain} \\\midrule
+Vary & Main & Min & 2.321 & 38.229 & 86.991 & 32.458 \\
+Vary & Main & Profile & 58.889 & 89.664 & 99.760 & 74.362 \\
+Vary & Other & Min & 3.042 & 34.058 & 72.826 & 21.264 \\
+Vary & Other & Profile & 55.690 & 83.827 & 97.841 & 61.521 \\
+Agree & Main & Min & 0.637 & 60.632 & 81.115 & 52.319 \\
+Agree & Main & Profile & 34.652 & 94.377 & 99.700 & 79.053 \\
+Agree & Other & Min & 27.210 & 66.094 & 82.850 & 56.547 \\
+Agree & Other & Profile & 76.114 & 96.262 & 99.360 & 76.897 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Least, median and most give the minimum, median and maximum of the within-question ratio to the observed value D, in percent. Gain is the median increase over the strict-win infimum in percentage points. Shown rounded from lower endpoints.\par
+\end{table}
+
+The median increase and the change in medians answer different questions. On main Vary, Min adds 32.458 percentage points to the typical question when we take a difference for each question first. Subtracting the two medians in Table 2 gives 32.542 points. Both are reported so that the reader can distinguish the paired result.
+
+Let $l,u$ be endpoints for one of the positive-margin problems, and $l_{0},u_{0}$ those for the earlier strict problem. The intervals used for Gain and the within-question ratio are respectively
+
+\begin{equation}\label{eq:44}
+\fitmath{\begin{gathered}
+[\max (0,l-u_{0}), u-l_{0}],\qquad [l/D(h),u/D(h)].
+\end{gathered}}
+\end{equation}
+
+The denominator is positive in every selected case. We use the exact recorded fraction for it. A high ratio means that little of the observed \textbf{squared} departure can be avoided while satisfying that standard. It does not mean the optimizer recovered the same direction. Two vectors can have the same squared projection and use different orthogonal coordinates.
+
+Among Vary's main cases the smallest Profile ratio exceeds 58\%, yet the smallest Min ratio is about 2.3\%. This is why preserving just the winner's lead over the runner-up and preserving its lead over each rival deserve separate treatments.
+
+\subsection{The nine fits do not contribute equally}
+
+\begin{table}[htbp]\centering
+\caption{All starts on the main panel, including empty groups.}\label{tab:sfit}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+\textbf{Start} & \textbf{Lesson} & \textbf{n} & \textbf{Win} & \textbf{Min} & \textbf{Profile} & \textbf{Observed} \\\midrule
+A1 & Vary & 11 & 0.025 & 36.702 & 80.257 & 86.251 \\
+A2 & Vary & 7 & 0.265 & 25.856 & 73.151 & 83.779 \\
+A3 & Vary & 0 & — & — & — & — \\
+B1 & Vary & 27 & 0.329 & 47.696 & 79.167 & 86.292 \\
+B2 & Vary & 20 & 0.114 & 26.755 & 71.617 & 90.444 \\
+B3 & Vary & 13 & 0.343 & 5.951 & 41.180 & 51.852 \\
+C1 & Vary & 5 & 0.270 & 29.969 & 76.337 & 84.825 \\
+C2 & Vary & 2 & 0.382 & 41.706 & 75.304 & 87.475 \\
+C3 & Vary & 9 & 0.218 & 14.975 & 69.287 & 82.323 \\
+A1 & Agree & 4 & 0.393 & 57.290 & 84.312 & 86.247 \\
+A2 & Agree & 6 & 0.072 & 55.919 & 85.620 & 86.963 \\
+A3 & Agree & 0 & — & — & — & — \\
+B1 & Agree & 9 & 0.758 & 50.756 & 80.651 & 84.460 \\
+B2 & Agree & 13 & 0.173 & 4.711 & 30.680 & 50.002 \\
+B3 & Agree & 0 & — & — & — & — \\
+C1 & Agree & 4 & 0.024 & 35.019 & 58.423 & 61.986 \\
+C2 & Agree & 0 & — & — & — & — \\
+C3 & Agree & 13 & 0.269 & 59.025 & 88.031 & 93.120 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Start combines the table letter with the fit number. Values are case medians in percent, rounded from lower bounds. A dash means that no question met the selection criterion for that fit.\par
+\end{table}
+
+A, B and C denote tables 193051, 507667 and 820993. Within each table the starts 1, 2 and 3 use 72011, 82013 and 92033. Table B supplies 60 of the 94 main Vary references. Its third fit has a much smaller Min median than the first two. In the Agree course, B2 contributes 13 references with a median of just 4.711\%. C3 contributes another 13 with a median of 59.025\%.
+
+An empty cell indicates that the preceding screens left no qualifying question. It cannot be filled with a zero or treated as a success. Pooling gives equal weight to qualifying responses. A median across fits would use different weights and would require a convention for empty sets. The release retains all fit and panel combinations.
+
+\section{What the calculation cost}
+
+\begin{table}[htbp]\centering
+\caption{Search effort by course and question.}\label{tab:scost}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lllrrr@{}}\toprule
+\textbf{Lesson} & \textbf{Panel} & \textbf{Floor} & \textbf{Splits} & \textbf{Rays} & \textbf{Max splits} \\\midrule
+Vary & Main & Min & 13,623 & 27,006 & 1,409 \\
+Vary & Main & Profile & 6,662 & 14,517 & 250 \\
+Vary & Other & Min & 5,122 & 9,885 & 585 \\
+Vary & Other & Profile & 2,772 & 5,743 & 292 \\
+Agree & Main & Min & 6,924 & 13,783 & 529 \\
+Agree & Main & Profile & 2,918 & 6,518 & 246 \\
+Agree & Other & Min & 916 & 1,884 & 266 \\
+Agree & Other & Profile & 408 & 952 & 88 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Splits count subdivisions. Rays count distinct evaluated vertex directions within problems, summed over decisions. The maximum is per decision. The independent cover can finish earlier.\par
+\end{table}
+
+The forward search made 39,345 subdivisions and evaluated 80,288 distinct rays after reuse within problems. Its largest single subdivision count was 1,409 of the 2,048 permitted. The separate checker needed 39,332 subdivisions to certify all the lower endpoints. It could stop earlier when the entered endpoint was already justified. The counts are work measures for the specified search and ordering.
+
+The protocol limited the historical computation to four hours on a single local CPU worker and 120 MiB of new records, with a 17 GiB free-space floor. The forward run, reverse run and verification together took 938.588 seconds under the elapsed-time accounting, including rounding and setup allowance between invocations. No hardware was rented and no additional training was performed. Earlier model construction and the earlier geometric study are outside this time.
+
+\subsection*{Checks of the implementation}
+
+Twelve targeted tests include exactly solvable and irrational cases, active and slack rivals, a negative support, changes of basis, a singular case, a forced work limit and deliberate corruption of certificates. A synthetic problem has all 22 rivals in 32 dimensions. Tests compare the seven-face method with a copositivity decision on constructed forms. These tests complement the two traversals on the measured problems.
+
+\section{A claim that survives three different standards}
+
+The simple claim is about the space of acceptable answers. In the main group, an investigator allowed to choose a terminal response independently for each problem can often get the correct label with little squared length outside the three-response span. That freedom becomes much less useful under the stronger standards.
+
+\subsection*{What would weaken the interpretation?}
+
+A network might implement a different normalization or use moving class boundaries. Recomputing the contrasts under that reader could reduce the distances. A learned nonlinear map from the three responses could produce vectors outside their span. It would be a different competitor. Allowing a bias vector shared across many cases creates a different feasibility problem again. The analysis gives no bound on these alternatives.
+
+The same caveat applies to selecting the comparison vectors. We used the original, E and L responses because they arise from the two named interventions. Including an additional response, a neighboring time step or the third modulated contribution could enlarge the span. The conclusions concern these columns only.
+
+\subsection*{A useful next test}
+
+Select new tasks and hold them aside before identifying a difficult subset. On each, report the full rate of ordinary success, the rate of selective exchange and the distribution of required departures, including zero minima when available. To ask whether the calculation matters for behaviour, fit a constrained readout on practice cases and measure its held accuracy and lead distribution under the same resources. Compare any apparent benefit with a matched unconstrained readout.
+
+The present evidence changes the interpretation of a small angular lower bound. A small departure can suffice to change a class without sufficing to match how strongly this reader prefers it.
+
+\FloatBarrier\appendix
+\section{Reconstructing the results}
+
+Unpack the supplement into a new directory and run from its root with CPython 3.13.14. The supplied driver uses isolated child processes, the standard library and enabled assertions. The source mode checks the 207 pinned files and their Git and SHA-256 digests. Brief also reconstructs the display data. Check adds the twelve tests.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py source
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py brief
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py check
+\end{quote}
+
+The following command also recomputes all 358 intervals, repeats in reverse order and runs the copositive verification. It compares the results against the issued records without replacing them. Allow four hours and keep more than 17 GiB of disk space free. A shorter run was typical here. The lower-level invocations and constants appear in the archived proof \cite{fmath}.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -u verify.py all
+\end{quote}
+
+\subsection*{One check by hand}
+
+In the study directory use the three scorefloor individual files. Select table 193051, seed index 1, arm vary, panel onward, index 11. For the weakest lead, the raw limits are 221903727 and 221904032 in units of $10^{-10}$. The two Profile limits are 5170904307 and 5170904602. Multiply the resulting fractions by one hundred to compare with Table 1. The fields a, b and c give the coefficients in (42).
+
+The driver begins with the public products. Rebuilding the models, making the original substitutions, deriving those products and proving the strict-win numbers belong to the full companion package. Running this supplement alone makes no claim about those prior stages.
+
+\section{Record of decisions and limitations}
+
+\textbf{Sequence.} The earlier collective result, the full list of selected references and the strict comparison were known before this analysis. The design for the positive margins was committed in Archive 367. Archive 368 fixed the proof, work limits and implementation. Archive 369 records the outcomes. Archive 371 links the earlier rows, computes the additional within-question comparisons and constructs the display data. The disjointness check across all four standards was added at that last stage. It is a retrospective description.
+
+\textbf{Reuse.} The supporting material contains all 195 study files from the joint feedback package together with the twelve additional files for this analysis. Both reports describe part of the same study. This supplement is intended to accompany the main article. The same fits, questions and successes must not be pooled as independent evidence. No owner input, private checkpoint, human judgement or externally obtained recording enters the added calculation.
+
+\textbf{Limits of priority.} The comparisons reflect searches of publicly discoverable literature on intervention, representation, margin preservation, cone angles, convex maximization and certification. The absence of an exact comparator in that search is evidence of a gap to investigate. Other terms, recent work or unpublished results could narrow it.
+
+\textbf{Authorship and review.} OpenAI Codex assisted with the design, calculations, software, literature checks, graphics and prose. This document is an author-review draft. Human authors must verify the calculations, priority, references and interpretation, identify their own contributions and affiliations, disclose funding and conflicts, and apply the receiving venue's requirements for disclosure and supplemental material.

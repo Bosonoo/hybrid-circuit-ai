@@ -1,0 +1,571 @@
+{
+ "cover": {
+  "authors": [
+   "T. M. Cover",
+   "J. A. Thomas"
+  ],
+  "year": 2006,
+  "title": "Elements of Information Theory",
+  "pub": "2nd ed., Wiley-Interscience",
+  "url": "https://doi.org/10.1002/047174882X",
+  "doi": "10.1002/047174882X",
+  "bib": {
+   "kind": "book",
+   "author": "Cover, Thomas M. and Thomas, Joy A.",
+   "edition": "2nd",
+   "publisher": "Wiley-Interscience"
+  }
+ },
+ "csis": {
+  "authors": [
+   "I. Csiszár"
+  ],
+  "year": 1998,
+  "title": "The Method of Types",
+  "pub": "IEEE Transactions on Information Theory 44(6), 2505–2523",
+  "url": "https://doi.org/10.1109/18.720546",
+  "doi": "10.1109/18.720546",
+  "bib": {
+   "kind": "article",
+   "author": "Csiszár, Imre",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "44",
+   "number": "6",
+   "pages": "2505--2523"
+  }
+ },
+ "mt": {
+  "authors": [
+   "M. Madiman",
+   "P. Tetali"
+  ],
+  "year": 2010,
+  "title": "Information Inequalities for Joint Distributions, With Interpretations and Applications",
+  "pub": "IEEE Transactions on Information Theory 56(6), 2699–2713",
+  "url": "https://doi.org/10.1109/tit.2010.2046253",
+  "doi": "10.1109/tit.2010.2046253",
+  "bib": {
+   "kind": "article",
+   "author": "Madiman, Mokshay and Tetali, Prasad",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "56",
+   "number": "6",
+   "pages": "2699--2713"
+  }
+ },
+ "cher": {
+  "authors": [
+   "H. Chernoff"
+  ],
+  "year": 1952,
+  "title": "A Measure of Asymptotic Efficiency for Tests of a Hypothesis Based on the sum of Observations",
+  "pub": "The Annals of Mathematical Statistics 23(4), 493–507",
+  "url": "https://doi.org/10.1214/aoms/1177729330",
+  "doi": "10.1214/aoms/1177729330",
+  "bib": {
+   "kind": "article",
+   "author": "Chernoff, Herman",
+   "journal": "The Annals of Mathematical Statistics",
+   "volume": "23",
+   "number": "4",
+   "pages": "493--507"
+  }
+ },
+ "zz": {
+  "authors": [
+   "A. R. Zhang",
+   "Y. Zhou"
+  ],
+  "year": 2020,
+  "title": "On the non-asymptotic and sharp lower tail bounds of random variables",
+  "pub": "Stat 9(1), e314",
+  "url": "https://doi.org/10.1002/sta4.314",
+  "doi": "10.1002/sta4.314",
+  "bib": {
+   "kind": "article",
+   "author": "Zhang, Anru R. and Zhou, Yuchen",
+   "journal": "Stat",
+   "volume": "9",
+   "number": "1",
+   "pages": "e314"
+  }
+ },
+ "kk": {
+  "authors": [
+   "N. Keller",
+   "O. Klein"
+  ],
+  "year": 2019,
+  "title": "Biased Halfspaces, Noise Sensitivity, and Local Chernoff Inequalities",
+  "pub": "Discrete Analysis 2019:13, 50 pp.",
+  "doi": "10.19086/da.10234",
+  "url": "https://doi.org/10.19086/da.10234",
+  "bib": {
+   "kind": "article",
+   "author": "Keller, Nathan and Klein, Ohad",
+   "journal": "Discrete Analysis",
+   "volume": "2019",
+   "number": "13"
+  }
+ },
+ "hlo": {
+  "authors": [
+   "S. Hayakawa",
+   "T. Lyons",
+   "H. Oberhauser"
+  ],
+  "year": 2023,
+  "title": "Estimating the probability that a given vector is in the convex hull of a random sample",
+  "pub": "Probability Theory and Related Fields 185(3–4), 705–746",
+  "url": "https://doi.org/10.1007/s00440-022-01186-1",
+  "doi": "10.1007/s00440-022-01186-1",
+  "bib": {
+   "kind": "article",
+   "author": "Hayakawa, Satoshi and Lyons, Terry and Oberhauser, Harald",
+   "journal": "Probability Theory and Related Fields",
+   "volume": "185",
+   "number": "3-4",
+   "pages": "705--746"
+  }
+ },
+ "kai": {
+  "title": "Low-Dimensional Faces of Random 0/1-Polytopes",
+  "authors": [
+   "Volker Kaibel"
+  ],
+  "year": 2004,
+  "pub": "arXiv math/0311393v2 (preprint)",
+  "url": "https://arxiv.org/abs/math/0311393v2",
+  "short": "arxiv.org/abs/math/0311393v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Kaibel, Volker",
+   "archivePrefix": "arXiv",
+   "eprint": "math/0311393v2"
+  }
+ },
+ "dfm": {
+  "authors": [
+   "M. E. Dyer",
+   "Z. Füredi",
+   "C. McDiarmid"
+  ],
+  "year": 1992,
+  "title": "Volumes Spanned by Random Points in the Hypercube",
+  "pub": "Random Structures & Algorithms 3(1), 91–106",
+  "url": "https://doi.org/10.1002/rsa.3240030107",
+  "doi": "10.1002/rsa.3240030107",
+  "bib": {
+   "kind": "article",
+   "author": "Dyer, M. E. and Füredi, Z. and McDiarmid, C.",
+   "journal": "Random Structures & Algorithms",
+   "volume": "3",
+   "number": "1",
+   "pages": "91--106"
+  }
+ },
+ "ggm": {
+  "authors": [
+   "D. Gatzouras",
+   "A. Giannopoulos",
+   "N. Markoulakis"
+  ],
+  "year": 2005,
+  "title": "Lower Bound for the Maximal Number of Facets of a 0/1 Polytope",
+  "pub": "Discrete & Computational Geometry 34(2), 331–349",
+  "url": "https://doi.org/10.1007/s00454-005-1159-1",
+  "doi": "10.1007/s00454-005-1159-1",
+  "bib": {
+   "kind": "article",
+   "author": "Gatzouras, Dimitris and Giannopoulos, Apostolos and Markoulakis, Nikolaos",
+   "journal": "Discrete & Computational Geometry",
+   "volume": "34",
+   "number": "2",
+   "pages": "331--349"
+  }
+ },
+ "atom": {
+  "title": "Discrete log-concavity and threshold phenomena for atomic measures",
+  "authors": [
+   "Silouanos Brazitikos",
+   "Minas Pafis"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2601.15444v1 (preprint)",
+  "url": "https://arxiv.org/abs/2601.15444v1",
+  "short": "arxiv.org/abs/2601.15444v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Brazitikos, Silouanos and Pafis, Minas",
+   "archivePrefix": "arXiv",
+   "eprint": "2601.15444v1"
+  }
+ },
+ "conv": {
+  "title": "Cramér transform, half-space depth and threshold phenomena for convex bodies",
+  "authors": [
+   "Minas Pafis"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2608.29972v1 (preprint)",
+  "url": "https://arxiv.org/abs/2608.29972v1",
+  "short": "arxiv.org/abs/2608.29972v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Pafis, Minas",
+   "archivePrefix": "arXiv",
+   "eprint": "2608.29972v1"
+  }
+ },
+ "disc": {
+  "title": "Discrete log-concavity: Integrability, half-space depth, and random polytopes",
+  "authors": [
+   "Minas Pafis"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2612.09896v1 (preprint)",
+  "url": "https://arxiv.org/abs/2612.09896v1",
+  "short": "arxiv.org/abs/2612.09896v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Pafis, Minas",
+   "archivePrefix": "arXiv",
+   "eprint": "2612.09896v1"
+  }
+ },
+ "tmpr": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTMASS. Nonuniform products and stability at the extreme",
+  "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision 7cdf871df83a",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7cdf871df83a25691f1c07d253c566de44ad85a1/shared_board/chatgpt/circuit_v2/TILTMASS_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTMASS_PROOF.md  ·  7cdf871df8",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Proof, commit 7cdf871df83a25691f1c07d253c566de44ad85a1"
+  }
+ },
+ "forkpr": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTFORK. Sharp factor under the count constraint for arbitrary product laws",
+  "pub": "Derivation, Bosonoo/hybrid-circuit-ai, revision 53660d76f5e3",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/53660d76f5e34bdaac088e59b7fa9407ee2cc070/shared_board/chatgpt/circuit_v2/TILTFORK_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTFORK_PROOF.md  ·  53660d76f5",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Derivation, commit 53660d76f5e34bdaac088e59b7fa9407ee2cc070"
+  }
+ },
+ "shan": {
+  "authors": [
+   "C. E. Shannon"
+  ],
+  "year": 1948,
+  "title": "A Mathematical Theory of Communication",
+  "pub": "Bell System Technical Journal 27(3), 379–423",
+  "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+  "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+  "bib": {
+   "kind": "article",
+   "author": "Shannon, C. E.",
+   "journal": "Bell System Technical Journal",
+   "volume": "27",
+   "number": "3",
+   "pages": "379--423"
+  }
+ },
+ "kl": {
+  "authors": [
+   "S. Kullback",
+   "R. A. Leibler"
+  ],
+  "year": 1951,
+  "title": "On Information and Sufficiency",
+  "pub": "The Annals of Mathematical Statistics 22(1), 79–86",
+  "url": "https://doi.org/10.1214/aoms/1177729694",
+  "doi": "10.1214/aoms/1177729694",
+  "bib": {
+   "kind": "article",
+   "author": "Kullback, S. and Leibler, R. A.",
+   "journal": "The Annals of Mathematical Statistics",
+   "volume": "22",
+   "number": "1",
+   "pages": "79--86"
+  }
+ },
+ "wat": {
+  "authors": [
+   "S. Watanabe"
+  ],
+  "year": 1960,
+  "title": "Information Theoretical Analysis of Multivariate Correlation",
+  "pub": "IBM Journal of Research and Development 4(1), 66–82",
+  "url": "https://doi.org/10.1147/rd.41.0066",
+  "doi": "10.1147/rd.41.0066",
+  "bib": {
+   "kind": "article",
+   "author": "Watanabe, Satosi",
+   "journal": "IBM Journal of Research and Development",
+   "volume": "4",
+   "number": "1",
+   "pages": "66--82"
+  }
+ },
+ "bti": {
+  "authors": [
+   "A. Beirami",
+   "R. Calderbank",
+   "M. M. Christiansen",
+   "K. R. Duffy",
+   "M. Médard"
+  ],
+  "year": 2019,
+  "title": "A Characterization of Guesswork on Swiftly Tilting Curves",
+  "pub": "IEEE Transactions on Information Theory 65(5), 2850–2871",
+  "url": "https://doi.org/10.1109/tit.2018.2879477",
+  "doi": "10.1109/tit.2018.2879477",
+  "bib": {
+   "kind": "article",
+   "author": "Beirami, Ahmad and Calderbank, Robert and Christiansen, Mark M. and Duffy, Ken R. and Médard, Muriel",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "65",
+   "number": "5",
+   "pages": "2850--2871"
+  }
+ },
+ "kv": {
+  "authors": [
+   "I. Kontoyiannis",
+   "S. Verdú"
+  ],
+  "year": 2014,
+  "title": "Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics",
+  "pub": "IEEE Transactions on Information Theory 60(2), 777–795",
+  "url": "https://doi.org/10.1109/tit.2013.2291007",
+  "doi": "10.1109/tit.2013.2291007",
+  "bib": {
+   "kind": "article",
+   "author": "Kontoyiannis, Ioannis and Verdú, Sergio",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "60",
+   "number": "2",
+   "pages": "777--795"
+  }
+ },
+ "ggp": {
+  "authors": [
+   "D. Gatzouras",
+   "A. Giannopoulos"
+  ],
+  "year": 2009,
+  "title": "Threshold for the volume spanned by random points with independent coordinates",
+  "pub": "Israel Journal of Mathematics 169(1), 125–153",
+  "url": "https://doi.org/10.1007/s11856-009-0007-z",
+  "doi": "10.1007/s11856-009-0007-z",
+  "bib": {
+   "kind": "article",
+   "author": "Gatzouras, D. and Giannopoulos, A.",
+   "journal": "Israel Journal of Mathematics",
+   "volume": "169",
+   "number": "1",
+   "pages": "125--153"
+  }
+ },
+ "bc25": {
+  "authors": [
+   "S. Brazitikos",
+   "G. Chasapis"
+  ],
+  "year": 2025,
+  "title": "Sharp estimates for the Cramér transform of log-concave measures and geometric applications",
+  "pub": "Advances in Mathematics 478, 110407",
+  "url": "https://doi.org/10.1016/j.aim.2025.110407",
+  "doi": "10.1016/j.aim.2025.110407",
+  "bib": {
+   "kind": "article",
+   "author": "Brazitikos, Silouanos and Chasapis, Giorgos",
+   "journal": "Advances in Mathematics",
+   "volume": "478",
+   "pages": "110407"
+  }
+ },
+ "bgp": {
+  "authors": [
+   "S. Brazitikos",
+   "A. Giannopoulos",
+   "M. Pafis"
+  ],
+  "year": 2024,
+  "title": "Half-space depth of log-concave probability measures",
+  "pub": "Probability Theory and Related Fields 188(1–2), 309–336",
+  "url": "https://doi.org/10.1007/s00440-023-01236-2",
+  "doi": "10.1007/s00440-023-01236-2",
+  "bib": {
+   "kind": "article",
+   "author": "Brazitikos, Silouanos and Giannopoulos, Apostolos and Pafis, Minas",
+   "journal": "Probability Theory and Related Fields",
+   "volume": "188",
+   "number": "1-2",
+   "pages": "309--336"
+  }
+ },
+ "bfacets": {
+  "title": "Many Facets in Random Polytopes from Product and Log-Concave Measures",
+  "authors": [
+   "Silouanos Brazitikos",
+   "Minas Pafis"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2608.26692v1 (preprint)",
+  "url": "https://arxiv.org/abs/2608.26692v1",
+  "short": "arxiv.org/abs/2608.26692v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Brazitikos, Silouanos and Pafis, Minas",
+   "archivePrefix": "arXiv",
+   "eprint": "2608.26692v1"
+  }
+ },
+ "sizeplan": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTSIZE. A depth bound with no ambient dimension",
+  "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision 83900dcb730b",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/83900dcb730bd1cb5d74c6aecce69f79943c9a8d/shared_board/chatgpt/circuit_v2/TILTSIZE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSIZE.md  ·  83900dcb73",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, commit 83900dcb730bd1cb5d74c6aecce69f79943c9a8d"
+  }
+ },
+ "sizepr": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTSIZE. A reverse Chernoff inequality in terms of the event probability",
+  "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision 62933d50a3e8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/62933d50a3e85b0e603136432f3ab913b05fb983/shared_board/chatgpt/circuit_v2/TILTSIZE_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSIZE_PROOF.md  ·  62933d50a3",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Proof, commit 62933d50a3e85b0e603136432f3ab913b05fb983"
+  }
+ },
+ "size": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTSIZE. Binary comparisons",
+  "pub": "Measurements, Bosonoo/hybrid-circuit-ai, revision 62933d50a3e8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/62933d50a3e85b0e603136432f3ab913b05fb983/shared_board/chatgpt/circuit_v2/TILTSIZE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSIZE.md  ·  62933d50a3",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Measurements, commit 62933d50a3e85b0e603136432f3ab913b05fb983"
+  }
+ },
+ "scaleplan": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTSCALE. A mass-dependent comparison on arbitrary finite products",
+  "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision 62933d50a3e8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/62933d50a3e85b0e603136432f3ab913b05fb983/shared_board/chatgpt/circuit_v2/TILTSCALE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSCALE.md  ·  62933d50a3",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, commit 62933d50a3e85b0e603136432f3ab913b05fb983"
+  }
+ },
+ "scalepr": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTSCALE. Event mass controls the reverse comparison on finite products",
+  "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision bd54a1afaba8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd54a1afaba872363d03b024706e223714d80889/shared_board/chatgpt/circuit_v2/TILTSCALE_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSCALE_PROOF.md  ·  bd54a1afab",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Proof, commit bd54a1afaba872363d03b024706e223714d80889"
+  }
+ },
+ "scale": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTSCALE. Finite-alphabet comparisons",
+  "pub": "Measurements, Bosonoo/hybrid-circuit-ai, revision bd54a1afaba8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd54a1afaba872363d03b024706e223714d80889/shared_board/chatgpt/circuit_v2/TILTSCALE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTSCALE.md  ·  bd54a1afab",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Measurements, commit bd54a1afaba872363d03b024706e223714d80889"
+  }
+ },
+ "rankplan": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTRANK. How many words have probability at least exp(−H)?",
+  "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision 7506f839c0e3",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7506f839c0e3d1d36797ec2fcc8474f3c0f0f730/shared_board/chatgpt/circuit_v2/TILTRANK.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTRANK.md  ·  7506f839c0",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, commit 7506f839c0e3d1d36797ec2fcc8474f3c0f0f730"
+  }
+ },
+ "rankpr": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTRANK. A sharp limit on the entropy of a product source",
+  "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision dbd1852ce24e",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8/shared_board/chatgpt/circuit_v2/TILTRANK_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTRANK_PROOF.md  ·  dbd1852ce2",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Proof, commit dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8"
+  }
+ },
+ "rank": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTRANK. Word counts, limits and source comparisons",
+  "pub": "Measurements, Bosonoo/hybrid-circuit-ai, revision dbd1852ce24e",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8/shared_board/chatgpt/circuit_v2/TILTRANK.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTRANK.md  ·  dbd1852ce2",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Measurements, commit dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8"
+  }
+ }
+}

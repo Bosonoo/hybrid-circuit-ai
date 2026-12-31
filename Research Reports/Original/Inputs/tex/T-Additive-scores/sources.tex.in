@@ -1,0 +1,77 @@
+\begingroup\small\raggedright
+
+\begin{thebibliography}{99}
+
+\bibitem{cram} Koby Crammer, Yoram Singer (2001). On the Algorithmic Implementation of Multiclass Kernel-based Vector Machines. \emph{Journal of Machine Learning Research 2(Dec), 265–292}. \href{https://www.jmlr.org/papers/v2/crammer01a.html}{Source}.
+
+\bibitem{benn} Kristin P. Bennett, O.L. Mangasarian (1994). Multicategory discrimination via linear programming. \emph{Optimization Methods and Software 3(1–3), 27–39}. \href{https://doi.org/10.1080/10556789408805554}{doi\enspace 10.1080/10556789408805554}.
+
+\bibitem{hp} Sariel Har-Peled, Dan Roth, Dav Zimak (2002). Constraint Classification: A New Approach to Multiclass Classification. \emph{Algorithmic Learning Theory, LNCS 2533, 365–379}. \href{https://doi.org/10.1007/3-540-36169-3_29}{doi\enspace 10.1007/3-540-36169-3\_29}.
+
+\bibitem{band} Alina Beygelzimer, David Pal, Balazs Szorenyi, Devanathan Thiruvenkatachari, Chen-Yu Wei, Chicheng Zhang (2019). Bandit Multiclass Linear Classification: Efficient Algorithms for the Separable Case. \emph{Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 624–633}. \href{https://proceedings.mlr.press/v97/beygelzimer19a.html}{Source}.
+
+\bibitem{alon} Noga Alon, Shmuel Onn (1999). Separable partitions. \emph{Discrete Applied Mathematics 91(1–3), 39–51}. \href{https://doi.org/10.1016/s0166-218x(98)00142-5}{doi\enspace 10.1016/s0166-218x(98)00142-5}.
+
+\bibitem{power} Steffen Borgwardt, Rafael M. Frongillo (2019). Power Diagram Detection with Applications to Information Elicitation. \emph{Journal of Optimization Theory and Applications 181(1), 184–196}. \href{https://doi.org/10.1007/s10957-018-1442-y}{doi\enspace 10.1007/s10957-018-1442-y}.
+
+\bibitem{shape} Frank K. Hwang, Shmuel Onn, Uriel G. Rothblum (1998). Representations and characterizations of vertices of bounded-shape partition polytopes. \emph{Linear Algebra and its Applications 278(1–3), 263–284}. \href{https://doi.org/10.1016/s0024-3795(97)10092-1}{doi\enspace 10.1016/s0024-3795(97)10092-1}.
+
+\bibitem{frey} Josep Freixas, Marc Freixas, Sascha Kurz (2017). On the characterization of weighted simple games. \emph{Theory and Decision 83(4), 469–498}. \href{https://doi.org/10.1007/s11238-017-9606-z}{doi\enspace 10.1007/s11238-017-9606-z}.
+
+\bibitem{freyth} Josep Freixas, Marc Freixas, Sascha Kurz (2017). Characterization of threshold functions: state of the art, some new contributions and open problems. \emph{arXiv 1603.00329v2 (preprint)}. \href{https://arxiv.org/abs/1603.00329v2}{arXiv 1603.00329v2}.
+
+\bibitem{liu} Dong Liu, Shuicheng Yan, Yadong Mu, Xian-Sheng Hua, Shih-Fu Chang, Hong-Jiang Zhang (2011). Towards Optimal Discriminating Order for Multiclass Classification. \emph{2011 IEEE 11th International Conference on Data Mining, 388–397}. \href{https://doi.org/10.1109/icdm.2011.147}{doi\enspace 10.1109/icdm.2011.147}.
+
+\bibitem{chen} Thomas Chen, Patrícia Muñoz Ewald (2025). Interpretable Global Minima of Deep ReLU Neural Networks on Sequentially Separable Data. \emph{Journal of Machine Learning Research 26(173), 1–31}. \href{https://www.jmlr.org/papers/v26/24-1516.html}{Source}.
+
+\bibitem{boyd} Stephen Boyd, Lieven Vandenberghe (2004). Convex Optimization. \emph{Cambridge University Press}. \href{https://doi.org/10.1017/cbo9780511804441}{doi\enspace 10.1017/cbo9780511804441}.
+
+\bibitem{law} Francisco Santos, Bernd Sturmfels (2003). Higher Lawrence configurations. \emph{Journal of Combinatorial Theory, Series A 103(1), 151–164}. \href{https://doi.org/10.1016/s0097-3165(03)00092-x}{doi\enspace 10.1016/s0097-3165(03)00092-x}.
+
+\bibitem{cud} Hybrid Circuit AI Research Archive (2026). Additive scores from the winners of three interventions. \emph{Design and discovery record, Bosonoo/hybrid-circuit-ai, revision d0ff56665e6d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/d0ff56665e6d5c43b08208c7b90f55d662a1b274/shared_board/chatgpt/circuit_v2/CUBELABEL.md}{Archived source}.
+
+\bibitem{cua} Hybrid Circuit AI Research Archive (2026). Three switches and the small binary sample bound. \emph{Proof and public checks, Bosonoo/hybrid-circuit-ai, revision 11c41747da23}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/11c41747da23bdb81b1ff82088350fcbb5cd43bc/shared_board/chatgpt/circuit_v2/CUBELABEL_PROOF.md}{Archived source}.
+
+\bibitem{onep} Hybrid Circuit AI Research Archive (2026). A common intercept across treatments. \emph{Secondary analysis plan, Bosonoo/hybrid-circuit-ai, revision 7b88e95ea861}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7b88e95ea861e3b5e0f44417ee86294caa85cf9b/shared_board/chatgpt/circuit_v2/ONEANCHOR.md}{Archived source}.
+
+\bibitem{onea} Hybrid Circuit AI Research Archive (2026). Score projections and rooted comparisons. \emph{Certificate record, Bosonoo/hybrid-circuit-ai, revision 461ca16d5f6d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/461ca16d5f6d54b3c7caf608b44b2a068731c2df/shared_board/chatgpt/circuit_v2/ONEANCHOR_PROOF.md}{Archived source}.
+
+\bibitem{fourp} Hybrid Circuit AI Research Archive (2026). Extending the common ranking test to four switches. \emph{Research question, Bosonoo/hybrid-circuit-ai, revision 0464a7e7eb69}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/0464a7e7eb69a6c7a9b9278eaf62f9d57808bf8a/shared_board/chatgpt/circuit_v2/FOURANCHOR.md}{Archived source}.
+
+\bibitem{foura} Hybrid Circuit AI Research Archive (2026). Two opposing gap constraints and the finite family bound. \emph{Proof and verification record, Bosonoo/hybrid-circuit-ai, revision bc19098cb441}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/bc19098cb441b207db59a04edb177591a9c63d47/shared_board/chatgpt/circuit_v2/FOURANCHOR_PROOF.md}{Archived source}.
+
+\bibitem{helly} Jiří Matoušek (2002). Lectures on Discrete Geometry. \emph{Graduate Texts in Mathematics 212, Springer}. \href{https://doi.org/10.1007/978-1-4613-0039-7}{doi\enspace 10.1007/978-1-4613-0039-7}.
+
+\bibitem{patch} Stefan Heimersheim, Neel Nanda (2024). How to use and interpret activation patching. \emph{arXiv 2404.15255v1 (preprint)}. \href{https://arxiv.org/abs/2404.15255v1}{arXiv 2404.15255v1}.
+
+\bibitem{theory} Atticus Geiger, Duligur Ibeling, Amir Zur, Maheep Chaudhary, Sonakshi Chauhan, Jing Huang, Aryaman Arora, Zhengxuan Wu, Noah Goodman, Christopher Potts, Thomas Icard (2025). Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability. \emph{Journal of Machine Learning Research 26(83), 1–64}. \href{https://www.jmlr.org/papers/v26/23-0058.html}{Source}.
+
+\bibitem{interact} Sankaran Vaidyanathan, David Arbour, Aaron Mueller, Scott Niekum, David Jensen (2026). The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching. \emph{arXiv 2606.27510v2 (manuscript)}. \href{https://arxiv.org/abs/2606.27510v2}{arXiv 2606.27510v2}.
+
+\bibitem{wag} Eric-Jan Wagenmakers, Angelos-Miltiadis Krypotos, Amy H. Criss, Geoff Iverson (2012). On the interpretation of removable interactions: A survey of the field 33 years after Loftus. \emph{Memory \& Cognition 40(2), 145–160}. \href{https://doi.org/10.3758/s13421-011-0158-0}{doi\enspace 10.3758/s13421-011-0158-0}.
+
+\bibitem{twin} Hybrid Circuit AI Research Archive (2026). The feedback tick and the retained value in a controlled routing task. \emph{Prospective protocol, Bosonoo/hybrid-circuit-ai, revision 4b1293150c8e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/4b1293150c8ec719403d027286b4c1e3910d7a78/shared_board/chatgpt/circuit_v2/TWOINKS.md}{Archived source}.
+
+\bibitem{split} Hybrid Circuit AI Research Archive (2026). Independent feedback interventions on three cyclic tables. \emph{Prospective protocol, Bosonoo/hybrid-circuit-ai, revision e03e00d3b872}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/e03e00d3b8723a16a48d4089a934b5d9c4d17811/shared_board/chatgpt/circuit_v2/SPLITINK.md}{Archived source}.
+
+\bibitem{igg} Hybrid Circuit AI Research Archive (2026). Stored intervention choices and margins, first of six shards. \emph{Research data, Bosonoo/hybrid-circuit-ai, revision d622024ddbe5}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/d622024ddbe53b2c2e0bf3384dce19b9ec346b98/shared_board/chatgpt/circuit_v2/metrics/splitink_items_001.csv}{Archived source}.
+
+\bibitem{igu} Hybrid Circuit AI Research Archive (2026). The uniform distance question after observing the choices. \emph{Secondary analysis plan, Bosonoo/hybrid-circuit-ai, revision 35785cd8fe0d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/35785cd8fe0d090fd2cbd3d999a73bee5dbc707a/shared_board/chatgpt/circuit_v2/INKRULER.md}{Archived source}.
+
+\bibitem{iga} Hybrid Circuit AI Research Archive (2026). Best uniform errors for the recorded contrasts. \emph{Proof and public checks, Bosonoo/hybrid-circuit-ai, revision 9822a4548c77}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/9822a4548c7749d820b040c6d88f82e070f776d6/shared_board/chatgpt/circuit_v2/INKRULER_CHECKS.md}{Archived source}.
+
+\bibitem{matr} Anders Björner, Michel Las Vergnas, Bernd Sturmfels, Neil White, Günter M. Ziegler (1999). Oriented Matroids. \emph{2nd ed., Cambridge University Press}. \href{https://doi.org/10.1017/cbo9780511586507}{doi\enspace 10.1017/cbo9780511586507}.
+
+\bibitem{rivs} T. J. Rivlin, H. S. Shapiro (1961). A Unified Approach to Certain Problems of Approximation and Minimization. \emph{Journal of the Society for Industrial and Applied Mathematics 9(4), 670–699}. \href{https://doi.org/10.1137/0109056}{doi\enspace 10.1137/0109056}.
+
+\bibitem{ism} Vugar E. Ismailov (2009). On the theorem of M Golomb. \emph{Proceedings - Mathematical Sciences 119(1), 45–52}. \href{https://doi.org/10.1007/s12044-009-0005-4}{doi\enspace 10.1007/s12044-009-0005-4}.
+
+\bibitem{aliev} Rashid A. Aliev, Vugar A. Guliyev, Amil F. Jabiyev (2025). Best approximation of a three-variable function by sum of one-variable coordinate functions. \emph{arXiv 2507.04747v2 (preprint)}. \href{https://arxiv.org/abs/2507.04747v2}{arXiv 2507.04747v2}.
+
+\bibitem{mull} Stefan Müller, Georg Regensburger (2016). Elementary Vectors and Conformal Sums in Polyhedral Geometry and their Relevance for Metabolic Pathway Analysis. \emph{Frontiers in Genetics 7, article 90}. \href{https://doi.org/10.3389/fgene.2016.00090}{doi\enspace 10.3389/fgene.2016.00090}.
+
+\bibitem{pivot} Robert G. Bland (1977). New Finite Pivoting Rules for the Simplex Method. \emph{Mathematics of Operations Research 2(2), 103–107}. \href{https://doi.org/10.1287/moor.2.2.103}{doi\enspace 10.1287/moor.2.2.103}.
+
+\end{thebibliography}
+
+\endgroup

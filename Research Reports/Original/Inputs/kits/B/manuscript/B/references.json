@@ -1,0 +1,901 @@
+{
+ "power": {
+  "title": "Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets",
+  "authors": [
+   "Alethea Power",
+   "Yuri Burda",
+   "Harri Edwards",
+   "Igor Babuschkin",
+   "Vedant Misra"
+  ],
+  "year": 2022,
+  "pub": "arXiv 2201.02177v1 (preprint)",
+  "url": "https://arxiv.org/abs/2201.02177v1",
+  "short": "arxiv.org/abs/2201.02177v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Power, Alethea and Burda, Yuri and Edwards, Harri and Babuschkin, Igor and Misra, Vedant",
+   "archivePrefix": "arXiv",
+   "eprint": "2201.02177v1"
+  }
+ },
+ "nanda": {
+  "title": "Progress measures for grokking via mechanistic interpretability",
+  "authors": [
+   "Neel Nanda",
+   "Lawrence Chan",
+   "Tom Lieberum",
+   "Jess Smith",
+   "Jacob Steinhardt"
+  ],
+  "year": 2023,
+  "pub": "arXiv 2301.05217v3 (preprint)",
+  "url": "https://arxiv.org/abs/2301.05217v3",
+  "short": "arxiv.org/abs/2301.05217v3",
+  "bib": {
+   "kind": "misc",
+   "author": "Nanda, Neel and Chan, Lawrence and Lieberum, Tom and Smith, Jess and Steinhardt, Jacob",
+   "archivePrefix": "arXiv",
+   "eprint": "2301.05217v3"
+  }
+ },
+ "liska": {
+  "title": "Memorize or generalize? Searching for a compositional RNN in a haystack",
+  "authors": [
+   "Adam Liška",
+   "Germán Kruszewski",
+   "Marco Baroni"
+  ],
+  "year": 2018,
+  "pub": "arXiv 1802.06467v2 (preprint)",
+  "url": "https://arxiv.org/abs/1802.06467v2",
+  "short": "arxiv.org/abs/1802.06467v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Liška, Adam and Kruszewski, Germán and Baroni, Marco",
+   "archivePrefix": "arXiv",
+   "eprint": "1802.06467v2"
+  }
+ },
+ "divg": {
+  "title": "Right Answer, Wrong Mechanism: Detecting Pernicious Divergence in Causal Interventions",
+  "authors": [
+   "Beiming Liu",
+   "Minjie Chen"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2609.39243v2 (preprint)",
+  "url": "https://arxiv.org/abs/2609.39243v2",
+  "short": "arxiv.org/abs/2609.39243v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Liu, Beiming and Chen, Minjie",
+   "archivePrefix": "arXiv",
+   "eprint": "2609.39243v2"
+  }
+ },
+ "abst": {
+  "title": "Grokking as Relational Abstraction Learning in Modular Arithmetic Transformers",
+  "authors": [
+   "Junjie Zhang",
+   "Zhen Shen",
+   "Gang Xiong",
+   "Xisong Dong"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2603.29262v2 (preprint)",
+  "url": "https://arxiv.org/abs/2603.29262v2",
+  "short": "arxiv.org/abs/2603.29262v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Zhang, Junjie and Shen, Zhen and Xiong, Gang and Dong, Xisong",
+   "archivePrefix": "arXiv",
+   "eprint": "2603.29262v2"
+  }
+ },
+ "latent": {
+  "title": "Latent Algorithmic Structure Precedes Grokking: A Mechanistic Study of ReLU MLPs on Modular Arithmetic",
+  "authors": [
+   "Anand Swaroop"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2603.23784v2 (preprint)",
+  "url": "https://arxiv.org/abs/2603.23784v2",
+  "short": "arxiv.org/abs/2603.23784v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Swaroop, Anand",
+   "archivePrefix": "arXiv",
+   "eprint": "2603.23784v2"
+  }
+ },
+ "bucket": {
+  "title": "Bucketing the Good Apples: A Method for Diagnosing and Improving Causal Abstraction",
+  "authors": [
+   "Li Puyin",
+   "Jiyuan Tan",
+   "Ahmad Jabbar",
+   "Thomas Icard",
+   "Atticus Geiger"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2605.02234v1 (preprint)",
+  "url": "https://arxiv.org/abs/2605.02234v1",
+  "short": "arxiv.org/abs/2605.02234v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Puyin, Li and Tan, Jiyuan and Jabbar, Ahmad and Icard, Thomas and Geiger, Atticus",
+   "archivePrefix": "arXiv",
+   "eprint": "2605.02234v1"
+  }
+ },
+ "das": {
+  "title": "Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations",
+  "authors": [
+   "Atticus Geiger",
+   "Zhengxuan Wu",
+   "Christopher Potts",
+   "Thomas Icard",
+   "Noah Goodman"
+  ],
+  "year": 2024,
+  "pub": "Proceedings of the Third Conference on Causal Learning and Reasoning, PMLR 236, 160–187",
+  "url": "https://proceedings.mlr.press/v236/geiger24a.html",
+  "short": "proceedings.mlr.press/v236/geiger24a.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Geiger, Atticus and Wu, Zhengxuan and Potts, Christopher and Icard, Thomas and Goodman, Noah",
+   "booktitle": "Proceedings of the Third Conference on Causal Learning and Reasoning",
+   "pages": "160--187",
+   "volume": "236",
+   "series": "Proceedings of Machine Learning Research",
+   "publisher": "PMLR"
+  }
+ },
+ "ica": {
+  "title": "Inducing Causal Structure for Interpretable Neural Networks",
+  "authors": [
+   "Atticus Geiger",
+   "Zhengxuan Wu",
+   "Hanson Lu",
+   "Josh Rozner",
+   "Elisa Kreiss",
+   "Thomas Icard",
+   "Noah Goodman",
+   "Christopher Potts"
+  ],
+  "year": 2022,
+  "pub": "Proceedings of the 39th International Conference on Machine Learning, PMLR 162, 7324–7338",
+  "url": "https://proceedings.mlr.press/v162/geiger22a.html",
+  "short": "proceedings.mlr.press/v162/geiger22a.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Geiger, Atticus and Wu, Zhengxuan and Lu, Hanson and Rozner, Josh and Kreiss, Elisa and Icard, Thomas and Goodman, Noah and Potts, Christopher",
+   "booktitle": "Proceedings of the 39th International Conference on Machine Learning",
+   "pages": "7324--7338",
+   "volume": "162",
+   "series": "Proceedings of Machine Learning Research",
+   "publisher": "PMLR"
+  }
+ },
+ "fed": {
+  "title": "Compositional Generalization via Forced Rendering of Disentangled Latents",
+  "authors": [
+   "Qiyao Liang",
+   "Daoyuan Qian",
+   "Liu Ziyin",
+   "Ila R Fiete"
+  ],
+  "year": 2025,
+  "pub": "Proceedings of the 42nd International Conference on Machine Learning, PMLR 267, 37370–37395",
+  "url": "https://proceedings.mlr.press/v267/liang25n.html",
+  "short": "proceedings.mlr.press/v267/liang25n.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Liang, Qiyao and Qian, Daoyuan and Ziyin, Liu and Fiete, Ila R",
+   "booktitle": "Proceedings of the 42nd International Conference on Machine Learning",
+   "pages": "37370--37395",
+   "volume": "267",
+   "series": "Proceedings of Machine Learning Research",
+   "publisher": "PMLR"
+  }
+ },
+ "geo": {
+  "title": "Causal Abstractions of Neural Networks",
+  "authors": [
+   "Atticus Geiger",
+   "Hanson Lu",
+   "Thomas Icard",
+   "Christopher Potts"
+  ],
+  "year": 2021,
+  "pub": "Advances in Neural Information Processing Systems 34",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html",
+  "short": "proceedings.neurips.cc  ·  2021, 4f5c422f4",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Atticus Geiger and Hanson Lu and Thomas Icard and Christopher Potts",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "34"
+  }
+ },
+ "analogy": {
+  "title": "Compositional generalization through abstract representations in human and artificial neural networks",
+  "authors": [
+   "Takuya Ito",
+   "Tim Klinger",
+   "Doug Schultz",
+   "John Murray",
+   "Michael Cole",
+   "Mattia Rigotti"
+  ],
+  "year": 2022,
+  "pub": "Advances in Neural Information Processing Systems 35",
+  "url": "https://papers.neurips.cc/paper_files/paper/2022/hash/d0241a0fb1fc9be477bdfde5e0da276a-Abstract-Conference.html",
+  "short": "papers.neurips.cc  ·  2022, d0241a0fb",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Takuya Ito and Tim Klinger and Doug Schultz and John Murray and Michael Cole and Mattia Rigotti",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "35"
+  }
+ },
+ "teg": {
+  "title": "Towards Understanding Grokking: An Effective Theory of Representation Learning",
+  "authors": [
+   "Ziming Liu",
+   "Ouail Kitouni",
+   "Niklas S Nolte",
+   "Eric Michaud",
+   "Max Tegmark",
+   "Mike Williams"
+  ],
+  "year": 2022,
+  "pub": "Advances in Neural Information Processing Systems 35",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/dfc310e81992d2e4cedc09ac47eff13e-Abstract-Conference.html",
+  "short": "proceedings.neurips.cc  ·  2022, dfc310e81",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Ziming Liu and Ouail Kitouni and Niklas S Nolte and Eric Michaud and Max Tegmark and Mike Williams",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "35"
+  }
+ },
+ "illusion": {
+  "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
+  "authors": [
+   "Aleksandar Makelov",
+   "Georg Lange",
+   "Atticus Geiger",
+   "Neel Nanda"
+  ],
+  "year": 2024,
+  "pub": "International Conference on Learning Representations 2024",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/70b8505ac79e3e131756f793cd80eb8d-Abstract-Conference.html",
+  "short": "proceedings.iclr.cc  ·  2024, 70b8505ac",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Aleksandar Makelov and Georg Lange and Atticus Geiger and Neel Nanda",
+   "booktitle": "International Conference on Learning Representations 2024"
+  }
+ },
+ "ker": {
+  "title": "When does compositional structure yield compositional generalization? A kernel theory",
+  "authors": [
+   "Samuel Lippl",
+   "Kimberly Stachenfeld"
+  ],
+  "year": 2025,
+  "pub": "International Conference on Learning Representations 2025",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/572a6f16ec44f794fb3e0f8a310acbc6-Abstract-Conference.html",
+  "short": "proceedings.iclr.cc  ·  2025, 572a6f16e",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Samuel Lippl and Kimberly Stachenfeld",
+   "booktitle": "International Conference on Learning Representations 2025"
+  }
+ },
+ "doshi": {
+  "title": "To Grok or not to Grok: Disentangling Generalization and Memorization on Corrupted Algorithmic Datasets",
+  "authors": [
+   "Darshil Doshi",
+   "Aritra Das",
+   "Tianyu He",
+   "Andrey Gromov"
+  ],
+  "year": 2024,
+  "pub": "International Conference on Learning Representations 2024",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/105fdc31cc9eb927cc5a0110f4031287-Abstract-Conference.html",
+  "short": "proceedings.iclr.cc  ·  2024, 105fdc31c",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Darshil Doshi and Aritra Das and Tianyu He and Andrey Gromov",
+   "booktitle": "International Conference on Learning Representations 2024"
+  }
+ },
+ "adamw": {
+  "title": "Decoupled Weight Decay Regularization",
+  "authors": [
+   "Ilya Loshchilov",
+   "Frank Hutter"
+  ],
+  "year": 2019,
+  "pub": "arXiv 1711.05101v3 (preprint)",
+  "url": "https://arxiv.org/abs/1711.05101v3",
+  "short": "arxiv.org/abs/1711.05101v3",
+  "bib": {
+   "kind": "misc",
+   "author": "Loshchilov, Ilya and Hutter, Frank",
+   "archivePrefix": "arXiv",
+   "eprint": "1711.05101v3"
+  }
+ },
+ "torch": {
+  "authors": [
+   "A. Paszke",
+   "S. Gross",
+   "F. Massa",
+   "A. Lerer",
+   "J. Bradbury",
+   "G. Chanan",
+   "T. Killeen",
+   "Z. Lin",
+   "N. Gimelshein",
+   "L. Antiga",
+   "A. Desmaison",
+   "A. Kopf",
+   "E. Yang",
+   "Z. DeVito",
+   "M. Raison",
+   "A. Tejani",
+   "S. Chilamkurthy",
+   "B. Steiner",
+   "L. Fang",
+   "J. Bai",
+   "S. Chintala"
+  ],
+  "year": 2019,
+  "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+  "pub": "Advances in Neural Information Processing Systems 32",
+  "url": "https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html",
+  "short": "proceedings.neurips.cc  ·  NeurIPS 2019, bdbca288",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Adam Paszke and Sam Gross and Francisco Massa and Adam Lerer and James Bradbury and Gregory Chanan and Trevor Killeen and Zeming Lin and Natalia Gimelshein and Luca Antiga and Alban Desmaison and Andreas Kopf and Edward Yang and Zachary DeVito and Martin Raison and Alykhan Tejani and Sasank Chilamkurthy and Benoit Steiner and Lu Fang and Junjie Bai and Soumith Chintala",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "32"
+  }
+ },
+ "varma": {
+  "title": "Explaining grokking through circuit efficiency",
+  "authors": [
+   "Vikrant Varma",
+   "Rohin Shah",
+   "Zachary Kenton",
+   "János Kramár",
+   "Ramana Kumar"
+  ],
+  "year": 2023,
+  "pub": "arXiv 2309.02390v1 (preprint)",
+  "url": "https://arxiv.org/abs/2309.02390v1",
+  "short": "arxiv.org/abs/2309.02390v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Varma, Vikrant and Shah, Rohin and Kenton, Zachary and Kramár, János and Kumar, Ramana",
+   "archivePrefix": "arXiv",
+   "eprint": "2309.02390v1"
+  }
+ },
+ "zhang": {
+  "title": "Understanding deep learning requires rethinking generalization",
+  "authors": [
+   "Chiyuan Zhang",
+   "Samy Bengio",
+   "Moritz Hardt",
+   "Benjamin Recht",
+   "Oriol Vinyals"
+  ],
+  "year": 2017,
+  "pub": "arXiv 1611.03530v2 (preprint)",
+  "url": "https://arxiv.org/abs/1611.03530v2",
+  "short": "arxiv.org/abs/1611.03530v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Zhang, Chiyuan and Bengio, Samy and Hardt, Moritz and Recht, Benjamin and Vinyals, Oriol",
+   "archivePrefix": "arXiv",
+   "eprint": "1611.03530v2"
+  }
+ },
+ "maennel": {
+  "title": "What Do Neural Networks Learn When Trained With Random Labels?",
+  "authors": [
+   "Hartmut Maennel",
+   "Ibrahim M Alabdulmohsin",
+   "Ilya O Tolstikhin",
+   "Robert Baldock",
+   "Olivier Bousquet",
+   "Sylvain Gelly",
+   "Daniel Keysers"
+  ],
+  "year": 2020,
+  "pub": "Advances in Neural Information Processing Systems 33",
+  "url": "https://proceedings.neurips.cc/paper/2020/hash/e4191d610537305de1d294adb121b513-Abstract.html",
+  "short": "proceedings.neurips.cc  ·  2020, e4191d610",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Hartmut Maennel and Ibrahim M Alabdulmohsin and Ilya O Tolstikhin and Robert Baldock and Olivier Bousquet and Sylvain Gelly and Daniel Keysers",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "33"
+  }
+ },
+ "wiedemer": {
+  "title": "Compositional Generalization from First Principles",
+  "authors": [
+   "Thaddäus Wiedemer",
+   "Prasanna Mayilvahanan",
+   "Matthias Bethge",
+   "Wieland Brendel"
+  ],
+  "year": 2023,
+  "pub": "Advances in Neural Information Processing Systems 36",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/15f6a10899f557ce53fe39939af6f930-Abstract-Conference.html",
+  "short": "proceedings.neurips.cc  ·  2023, 15f6a1089",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Thaddäus Wiedemer and Prasanna Mayilvahanan and Matthias Bethge and Wieland Brendel",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "36"
+  }
+ },
+ "baan": {
+  "title": "On the Realization of Compositionality in Neural Networks",
+  "authors": [
+   "Joris Baan",
+   "Jana Leible",
+   "Mitja Nikolaus",
+   "David Rau",
+   "Dennis Ulmer",
+   "Tim Baumgärtner",
+   "Dieuwke Hupkes",
+   "Elia Bruni"
+  ],
+  "year": 2019,
+  "pub": "Proceedings of the 2019 ACL Workshop BlackboxNLP, 127–137",
+  "url": "https://aclanthology.org/W19-4814/",
+  "doi": "10.18653/v1/W19-4814",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Joris Baan and Jana Leible and Mitja Nikolaus and David Rau and Dennis Ulmer and Tim Baumgärtner and Dieuwke Hupkes and Elia Bruni",
+   "booktitle": "Proceedings of the 2019 ACL Workshop BlackboxNLP: Analyzing and Interpreting Neural Networks for NLP",
+   "pages": "127--137"
+  }
+ },
+ "benign": {
+  "title": "The Curious Case of Benign Memorization",
+  "authors": [
+   "Sotiris Anagnostidis",
+   "Gregor Bachmann",
+   "Lorenzo Noci",
+   "Thomas Hofmann"
+  ],
+  "year": 2023,
+  "pub": "arXiv 2210.14019v3 (preprint)",
+  "url": "https://arxiv.org/abs/2210.14019v3",
+  "short": "arxiv.org/abs/2210.14019v3",
+  "bib": {
+   "kind": "misc",
+   "author": "Anagnostidis, Sotiris and Bachmann, Gregor and Noci, Lorenzo and Hofmann, Thomas",
+   "archivePrefix": "arXiv",
+   "eprint": "2210.14019v3"
+  }
+ },
+ "singhal": {
+  "title": "How Models Memorize vs. Generalize: Intervening via Features and Labels",
+  "authors": [
+   "Rishi Singhal",
+   "Jung-Eun Kim"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2612.38506v1 (preprint)",
+  "url": "https://arxiv.org/abs/2612.38506v1",
+  "short": "arxiv.org/abs/2612.38506v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Singhal, Rishi and Kim, Jung-Eun",
+   "archivePrefix": "arXiv",
+   "eprint": "2612.38506v1"
+  }
+ },
+ "song": {
+  "title": "How Large Must a Model Be to Grok? A competition between memorisation and generalisation timescales",
+  "authors": [
+   "Yiding Song",
+   "Hanming Ye"
+  ],
+  "year": 2026,
+  "pub": "NeurIPS 2026, author version arXiv 2605.09724v3",
+  "url": "https://arxiv.org/abs/2605.09724v3",
+  "short": "arxiv.org/abs/2605.09724v3",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Song, Yiding and Ye, Hanming",
+   "archivePrefix": "arXiv",
+   "eprint": "2605.09724v3",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "39"
+  }
+ },
+ "grover": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "GROVER. Recurrence on a cyclic table",
+  "pub": "Original experiment, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/GROVER.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  GROVER.md  ·  492a6f1653",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Original experiment, commit 492a6f1653cbeab7e9f7a8db465e4c29f07122b9"
+  }
+ },
+ "ring": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "RINGREAD. Reading out the two inputs",
+  "pub": "Diagnostic study, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/RINGREAD.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  RINGREAD.md  ·  492a6f1653",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Diagnostic study, commit 492a6f1653cbeab7e9f7a8db465e4c29f07122b9"
+  }
+ },
+ "seat": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "CROSSSEAT. State transplants in the circular task",
+  "pub": "Original intervention, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/CROSSSEAT.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  CROSSSEAT.md  ·  492a6f1653",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Original intervention, commit 492a6f1653cbeab7e9f7a8db465e4c29f07122b9"
+  }
+ },
+ "grid": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "CROSSGRID. Preserving errors and reconstructing a complement",
+  "pub": "Secondary protocol, Bosonoo/hybrid-circuit-ai, revision 497893702739",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/4978937027395f2e1b2738e93dc4fbf956c6145d/shared_board/chatgpt/circuit_v2/CROSSGRID.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  CROSSGRID.md  ·  4978937027",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Secondary protocol, commit 4978937027395f2e1b2738e93dc4fbf956c6145d"
+  }
+ },
+ "ftplan": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "FACTORTABLE. Factorial protocol for fresh tables and starts",
+  "pub": "Study plan, Bosonoo/hybrid-circuit-ai, revision 9463092cf103",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9463092cf1033200c67ef4ac68804d171a93b476/shared_board/chatgpt/circuit_v2/FACTORTABLE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FACTORTABLE.md  ·  9463092cf1",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Study plan, commit 9463092cf1033200c67ef4ac68804d171a93b476"
+  }
+ },
+ "bproto": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "BLOCKSWAP. Testing a single delay as an alternative explanation",
+  "pub": "Supplement protocol, Bosonoo/hybrid-circuit-ai, revision 499eabff87b4",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/499eabff87b4a23aea0c55981e31f58d98893a63/shared_board/chatgpt/circuit_v2/BLOCKSWAP.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  BLOCKSWAP.md  ·  499eabff87",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Supplement protocol, commit 499eabff87b4a23aea0c55981e31f58d98893a63"
+  }
+ },
+ "ldproto": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "LABELDOOR. Bounds on prediction given one donor identity",
+  "pub": "Supplement protocol, Bosonoo/hybrid-circuit-ai, revision ee8261d09e60",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/ee8261d09e609407f18f2480f0c5d08f12c6b8c6/shared_board/chatgpt/circuit_v2/LABELDOOR.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  LABELDOOR.md  ·  ee8261d09e",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Supplement protocol, commit ee8261d09e609407f18f2480f0c5d08f12c6b8c6"
+  }
+ },
+ "trproto": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TRANSVERSAL. One set of unseen donors for an entire table",
+  "pub": "Supplement protocol, Bosonoo/hybrid-circuit-ai, revision e0ae023baa1d",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e0ae023baa1d1f7f157cf63fb6895de1d06ac803/shared_board/chatgpt/circuit_v2/TRANSVERSAL.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TRANSVERSAL.md  ·  e0ae023baa",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Supplement protocol, commit e0ae023baa1d1f7f157cf63fb6895de1d06ac803"
+  }
+ },
+ "goldstein": {
+  "authors": [
+   "R. F. Goldstein"
+  ],
+  "year": 1994,
+  "title": "Efficient rotamer elimination applied to protein side-chains and related spin glasses",
+  "pub": "Biophysical Journal 66(5), 1335–1340",
+  "url": "https://doi.org/10.1016/s0006-3495(94)80923-3",
+  "doi": "10.1016/s0006-3495(94)80923-3",
+  "bib": {
+   "kind": "article",
+   "author": "Goldstein, R.F.",
+   "journal": "Biophysical Journal",
+   "volume": "66",
+   "number": "5",
+   "pages": "1335--1340"
+  }
+ },
+ "dechter": {
+  "authors": [
+   "R. Dechter"
+  ],
+  "year": 1999,
+  "title": "Bucket elimination: A unifying framework for reasoning",
+  "pub": "Artificial Intelligence 113(1–2), 41–85",
+  "url": "https://doi.org/10.1016/s0004-3702(99)00059-4",
+  "doi": "10.1016/s0004-3702(99)00059-4",
+  "bib": {
+   "kind": "article",
+   "author": "Dechter, Rina",
+   "journal": "Artificial Intelligence",
+   "volume": "113",
+   "number": "1-2",
+   "pages": "41--85"
+  }
+ },
+ "werner": {
+  "authors": [
+   "T. Werner"
+  ],
+  "year": 2007,
+  "title": "A Linear Programming Approach to Max-Sum Problem: A Review",
+  "pub": "IEEE Transactions on Pattern Analysis and Machine Intelligence 29(7), 1165–1179",
+  "url": "https://doi.org/10.1109/tpami.2007.1036",
+  "doi": "10.1109/tpami.2007.1036",
+  "bib": {
+   "kind": "article",
+   "author": "Werner, Tomas",
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "volume": "29",
+   "number": "7",
+   "pages": "1165--1179"
+  }
+ },
+ "twos": {
+  "title": "Two Speeds of Learning: A Representation-Readout Decomposition of Grokking and Double Descent",
+  "authors": [
+   "Chi-Ning Chou",
+   "Oscar Uzdelewicz",
+   "Neng-Chun Chiu",
+   "Yao-Yuan Yang",
+   "SueYeon Chung"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2605.27078v2 (preprint)",
+  "url": "https://arxiv.org/abs/2605.27078v2",
+  "short": "arxiv.org/abs/2605.27078v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Chou, Chi-Ning and Uzdelewicz, Oscar and Chiu, Neng-Chun and Yang, Yao-Yuan and Chung, SueYeon",
+   "archivePrefix": "arXiv",
+   "eprint": "2605.27078v2"
+  }
+ },
+ "theory": {
+  "authors": [
+   "Atticus Geiger",
+   "Duligur Ibeling",
+   "Amir Zur",
+   "Maheep Chaudhary",
+   "Sonakshi Chauhan",
+   "Jing Huang",
+   "Aryaman Arora",
+   "Zhengxuan Wu",
+   "Noah Goodman",
+   "Christopher Potts",
+   "Thomas Icard"
+  ],
+  "title": "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability",
+  "year": 2025,
+  "url": "https://www.jmlr.org/papers/v26/23-0058.html",
+  "short": "jmlr.org/papers/v26/23-0058.html",
+  "pub": "Journal of Machine Learning Research 26(83), 1–64",
+  "bib": {
+   "kind": "article",
+   "journal": "Journal of Machine Learning Research",
+   "volume": "26",
+   "number": "83",
+   "pages": "1--64",
+   "author": "Atticus Geiger and Duligur Ibeling and Amir Zur and Maheep Chaudhary and Sonakshi Chauhan and Jing Huang and Aryaman Arora and Zhengxuan Wu and Noah Goodman and Christopher Potts and Thomas Icard"
+  }
+ },
+ "ftout": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "FACTORTABLE. Access to memorized answers and transfer of a rule",
+  "pub": "First release of the outcomes, Bosonoo/hybrid-circuit-ai, revision 0a350a04a0bd",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/0a350a04a0bdcf6509501b5a8397d64853c0d129/shared_board/chatgpt/circuit_v2/FACTORTABLE_RESULTS.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FACTORTABLE_RESULTS.md  ·  0a350a04a0",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "First release of the outcomes, commit 0a350a04a0bdcf6509501b5a8397d64853c0d129"
+  }
+ },
+ "fdproto": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "FREEDONOR. Worst-case reuse after relaxing one-to-one assignments",
+  "pub": "Exploratory scope, Bosonoo/hybrid-circuit-ai, revision 30aa6673ba3d",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/30aa6673ba3deed89f75c4d11bec83109f92c393/shared_board/chatgpt/circuit_v2/FREEDONOR.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FREEDONOR.md  ·  30aa6673ba",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Exploratory scope, commit 30aa6673ba3deed89f75c4d11bec83109f92c393"
+  }
+ },
+ "tassa": {
+  "authors": [
+   "T. Tassa"
+  ],
+  "year": 2012,
+  "title": "Finding all maximally-matchable edges in a bipartite graph",
+  "pub": "Theoretical Computer Science 423, 50–58",
+  "url": "https://doi.org/10.1016/j.tcs.2011.12.071",
+  "doi": "10.1016/j.tcs.2011.12.071",
+  "bib": {
+   "kind": "article",
+   "author": "Tassa, Tamir",
+   "journal": "Theoretical Computer Science",
+   "volume": "423",
+   "pages": "50--58"
+  }
+ },
+ "fisherlr": {
+  "authors": [
+   "M. L. Fisher"
+  ],
+  "year": 1981,
+  "title": "The Lagrangian Relaxation Method for Solving Integer Programming Problems",
+  "pub": "Management Science 27(1), 1–18",
+  "url": "https://doi.org/10.1287/mnsc.27.1.1",
+  "doi": "10.1287/mnsc.27.1.1",
+  "bib": {
+   "kind": "article",
+   "author": "Fisher, Marshall L.",
+   "journal": "Management Science",
+   "volume": "27",
+   "number": "1",
+   "pages": "1--18"
+  }
+ },
+ "wanglr": {
+  "title": "Grokking of Implicit Reasoning in Transformers: A Mechanistic Journey to the Edge of Generalization",
+  "authors": [
+   "Boshi Wang",
+   "Xiang Yue",
+   "Yu Su",
+   "Huan Sun"
+  ],
+  "year": 2024,
+  "pub": "Advances in Neural Information Processing Systems 37, 95238–95265",
+  "doi": "10.52202/079017-3017",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ad217e0c7fecc71bdf48660ad6714b07-Abstract-Conference.html",
+  "short": "proceedings.neurips.cc  ·  2024, ad217e0c7",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Boshi Wang and Xiang Yue and Yu Su and Huan Sun",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "37",
+   "pages": "95238--95265"
+  }
+ },
+ "zhangcomp": {
+  "title": "Initialization is Critical to Whether Transformers Fit Composite Functions by Reasoning or Memorizing",
+  "authors": [
+   "Zhongwang Zhang",
+   "Pengxiao Lin",
+   "Zhiwei Wang",
+   "Yaoyu Zhang",
+   "Zhi-Qin John Xu"
+  ],
+  "year": 2024,
+  "pub": "Advances in Neural Information Processing Systems 37, 14093–14126",
+  "doi": "10.52202/079017-0451",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/19c145aaad40927c51f4d10eaa339c20-Abstract-Conference.html",
+  "short": "proceedings.neurips.cc  ·  2024, 19c145aaa",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zhongwang Zhang and Pengxiao Lin and Zhiwei Wang and Yaoyu Zhang and Zhi-Qin John Xu",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "37",
+   "pages": "14093--14126"
+  }
+ },
+ "yepatch": {
+  "title": "How do Transformers Learn Implicit Reasoning?",
+  "authors": [
+   "Jiaran Ye",
+   "Zijun Yao",
+   "Zhidian Huang",
+   "Liangming Pan",
+   "Jinxin Liu",
+   "Yushi Bai",
+   "Amy Xin",
+   "Liu Weichuan",
+   "Xiaoyin Che",
+   "Lei Hou",
+   "Juanzi Li"
+  ],
+  "year": 2025,
+  "pub": "Advances in Neural Information Processing Systems 38, 73341–73369",
+  "doi": "10.52202/085713-2208",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5f1cb1d23261b19cbd45f90f7b4f251f-Abstract-Conference.html",
+  "short": "proceedings.neurips.cc  ·  2025, 5f1cb1d23",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Jiaran Ye and Zijun Yao and Zhidian Huang and Liangming Pan and Jinxin Liu and Yushi Bai and Amy Xin and Liu Weichuan and Xiaoyin Che and Lei Hou and Juanzi Li",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "38",
+   "pages": "73341--73369"
+  }
+ },
+ "prefixcost": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PREFIXCOST. Counting reusable prefixes and checking local support",
+  "pub": "Retrospective analysis plan, Bosonoo/hybrid-circuit-ai, revision e17a1e628f12",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e17a1e628f12c42365b11a2ee5af3492e3101986/shared_board/chatgpt/circuit_v2/PREFIXCOST.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PREFIXCOST.md  ·  e17a1e628f",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Analysis plan, commit e17a1e628f12c42365b11a2ee5af3492e3101986"
+  }
+ }
+}

@@ -1,0 +1,149 @@
+"""Minimal vector backend for the manuscript's analytic figures. Standard library."""
+from html import escape
+from pathlib import Path
+import json
+import os
+import sys
+
+HOME = Path(__file__).resolve().parent
+sys.path.insert(0, str(HOME))
+import figures
+WIDTH = 468.27559055118115
+INK, DARK, MUTED, RULE, WASH = ("#1C252A", "#112834", "#465D68", "#B5C7CC", "#F1F5F5")
+ORANGE, BLUE, white = "#A04622", "#245A8A", "#ffffff"
+
+
+def col(s):
+    return s
+
+
+def num(v):
+    return f"{v:.4f}".rstrip("0").rstrip(".")
+
+
+class Curve:
+    def __init__(self, h):
+        self.h = h
+        self.cmd = []
+
+    def moveTo(self, x, y):
+        self.cmd.append("M"+num(x)+" "+num(self.h-y))
+
+    def lineTo(self, x, y):
+        self.cmd.append("L"+num(x)+" "+num(self.h-y))
+
+    def curveTo(self, x1, y1, x2, y2, x3, y3):
+        self.cmd.append("C"+" ".join(map(num, (x1,self.h-y1,x2,self.h-y2,x3,self.h-y3))))
+
+    def close(self):
+        self.cmd.append("Z")
+
+
+class Canvas:
+    def __init__(self, w, h):
+        self.w, self.h = w, h
+        self.objs = []
+        self.stack = []
+        self.state = dict(stroke=INK, fill=INK, width=1, dash=[])
+
+    def setStrokeColor(self, s):
+        self.state["stroke"] = s
+
+    def setFillColor(self, s):
+        self.state["fill"] = s
+
+    def setLineWidth(self, x):
+        self.state["width"] = x
+
+    def setDash(self, seq):
+        self.state["dash"] = list(seq)
+
+    def saveState(self):
+        self.stack.append(self.state.copy())
+
+    def restoreState(self):
+        self.state = self.stack.pop()
+
+    def beginPath(self):
+        return Curve(self.h)
+
+    def show(self, spec, stroke, fill):
+        color = self.state["stroke"] if stroke else "none"
+        inner = self.state["fill"] if fill else "none"
+        dash = " ".join(map(num, self.state["dash"]))
+        if dash and stroke:
+            spec += f' stroke-dasharray="{dash}"'
+        self.objs.append(f'<{spec} fill="{inner}" stroke="{color}" '
+                         f'stroke-width="{num(self.state["width"])}"/>')
+
+    def circle(self, x, y, r, stroke=1, fill=0):
+        self.show(f'circle cx="{num(x)}" cy="{num(self.h-y)}" r="{num(r)}"',stroke,fill)
+
+    def rect(self,x,y,w,h,stroke=1,fill=0):
+        self.show(f'rect x="{num(x)}" y="{num(self.h-y-h)}" width="{num(w)}" height="{num(h)}"',stroke,fill)
+
+    def drawPath(self, path, stroke=1, fill=0):
+        self.show('path d="'+" ".join(path.cmd)+'"',stroke,fill)
+
+
+def label(c, x, y, s, size=9, face="Sans", colour=INK, align="left", spacing=0, max_w=None):
+    anchor = {"left":"start", "center":"middle","right":"end"}[align]
+    style = ("bold" if face.endswith(("b","z")) else "normal")
+    family = "Calibri, Arial, sans-serif" if face.startswith("Sans") else "Cambria, Georgia, serif"
+    scale = 1
+    if face.startswith("Mono"):
+        family = "Consolas, monospace"
+    extra = f' letter-spacing="{num(spacing)}"' if spacing else ""
+    if face.endswith(("i","z")):
+        extra += ' font-style="italic"'
+    c.objs.append(f'<text x="{num(x)}" y="{num(c.h-y)}" font-size="{num(size*scale)}"'
+                  f' text-anchor="{anchor}" font-weight="{style}" fill="{colour}"'
+                  f' font-family="{family}"{extra}>{escape(str(s))}</text>')
+
+
+def line(c, x, y, x2, y2, color=RULE, thickness=.55, dash=None):
+    c.saveState()
+    c.setStrokeColor(color)
+    c.setLineWidth(thickness)
+    if dash:
+        c.setDash(dash)
+    c.show(f'line x1="{num(x)}" y1="{num(c.h-y)}" x2="{num(x2)}" y2="{num(c.h-y2)}"',1,0)
+    c.restoreState()
+
+
+def rect(c, x, y, w, h, color=None):
+    c.saveState()
+    c.setFillColor(color or PALE)
+    c.rect(x,y,w,h,stroke=0,fill=1)
+    c.restoreState()
+
+
+def draw(name, cfg, meta):
+    global ACC, PALE
+    ACC, PALE = meta["accent"], meta["pale"]
+    h = cfg["height"]
+    c = Canvas(WIDTH, h)
+    figures.draw(c, name, WIDTH, h, sys.modules[__name__], cfg)
+    assert not c.stack
+    desc = escape(cfg.get("alt", cfg["caption"].replace("$", "")))
+    return ('<svg role="img" xmlns="http://www.w3.org/2000/svg" '
+            f'viewBox="-3 -2 {num(WIDTH+6)} {num(h+4)}" width="960" '
+            f'height="{round(960*(h+4)/(WIDTH+6))}">\n'
+            f'<title>Figure {cfg["number"]}</title><desc>{desc}</desc>\n' +
+            "\n".join(c.objs)+"\n</svg>")
+
+
+def main(folder):
+    meta = json.loads((folder/"paper.json").read_bytes())
+    cfg = json.loads((folder/"figures.json").read_bytes())
+    out = folder/"vector"
+    out.mkdir(exist_ok=True)
+    for name, v in cfg.items():
+        if "height" in v:
+            s = draw(name, v, meta)
+            (out/("figure%02d.svg"%v["number"])).write_text(s+"\n", "utf8", newline="\n")
+            print(name, len(s))
+
+
+if __name__ == "__main__":
+    main(HOME/sys.argv[1])

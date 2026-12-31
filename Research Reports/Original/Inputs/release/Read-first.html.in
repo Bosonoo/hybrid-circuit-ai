@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Circuit research | Reading room</title><meta name="description" content="A guide to the nine research records, concise main texts, references and offline software.">
+<style>
+:root{--ink:#132a37;--txt:#314955;--dim:#506775;--edge:#c6d4d8;--teal:#006157;--purple:#674183;--back:#f3f6f5;--white:#fff;--link:#075c82;--serif:Cambria,Georgia,serif;--sans:Calibri,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box} body{color:var(--ink);background:var(--back);font:18px/1.48 var(--sans);margin:0}
+main,nav,footer{width:min(1180px,92%);margin:auto}nav,nav div,.links,header,.spine,.shelf{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--edge);font-size:16px}nav strong{font-size:18px}nav div{gap:24px}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:focus-visible{outline:3px solid #b86a00;outline-offset:4px}a:hover{color:#053b54;background:#dceeee}
+header{padding:56px 0 40px;gap:32px}header>div{flex:1 1 600px}h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.12;letter-spacing:-.018em;margin:0}
+h1{font-size:clamp(42px,6vw,68px);max-width:20ch}h2{font-size:32px;margin-bottom:12px}h3{font-size:28px}
+header p{font-size:21px;max-width:65ch;margin:18px 0 0;color:var(--txt)}
+header aside{flex:1 1 285px;background:#e1edeb;border-left:4px solid var(--teal);padding:23px 28px}aside h2{font-size:22px}aside p{font-size:17px;margin-top:8px;max-width:44ch}
+.eyebrow,.shelf strong,.letter{font-weight:700;text-transform:uppercase;letter-spacing:.105em;font-size:13.5px}.eyebrow{color:var(--teal);margin:0 0 14px}
+section{scroll-margin:20px;margin:0 0 40px} .spread{display:grid;gap:24px;grid-template-columns:repeat(2,minmax(0,1fr))}
+article{background:white;border:1px solid var(--edge);border-top:4px solid var(--ink);padding:28px 30px}
+article>p{color:var(--txt);margin:12px 0}article p.lead{font-family:var(--serif);font-size:21px;line-height:1.32;margin-top:16px}
+.mainbox{display:flex;flex-direction:column}.mainbox h3{font-size:32px}.mainbox .links{margin-top:18px}
+.mainbox .foot{margin-top:auto;padding-top:8px}.foot{border-top:1px solid var(--edge);font-size:16px;color:var(--dim);padding-top:14px}.links{gap:12px 18px;font-size:16px}
+.cta{background:var(--teal);color:#fff;padding:8px 14px;text-decoration:none;font-weight:600;border:1px solid transparent}.cta:hover{background:#004638;color:white}
+.purple .cta{background:var(--purple)}.purple .cta:hover{background:#4c2866}
+h2+p{margin-top:6px;color:var(--txt);max-width:83ch}
+figure{margin:9px 0 15px}svg{display:block;width:100%;height:auto}figcaption{font-size:15px;color:var(--dim);line-height:1.32;margin-top:9px}.spine{font-size:15px;color:var(--dim);margin-bottom:18px}
+.letter{letter-spacing:0;background:var(--ink);color:white;width:30px;height:30px;display:grid;place-items:center;font-size:18px;font-weight:600}
+.spine span:last-child{margin-left:auto}
+.shelf{margin:0 0 16px 0;column-gap:24px}
+.list{display:grid;gap:14px}.entry{display:grid;grid-template-columns:1fr 1.26fr;gap:36px;border-top:1px solid var(--edge);border-left:4px solid var(--ink)}
+.entry>div>p{margin:12px 0 0;color:var(--txt)}.entry .foot{margin:16px 0}
+.entry .links{margin-bottom:8px}.entry .spine{margin-bottom:12px}.entry .foot strong{color:var(--ink)}.small{font-size:16px;color:var(--dim)}
+.tools{background:#fff;border:1px solid var(--edge);padding:26px}.tools p{color:var(--txt)}.tools li{margin-bottom:6px}.tools h3{font-size:24px}ul{padding-left:21px}footer{padding:0 0 32px;color:var(--dim);font-size:15px}
+@media(max-width:840px){.spread,.entry{grid-template-columns:1fr}.entry{gap:8px}article,.tools{padding:20px}header{padding:34px 0}nav div{gap:14px}}
+@media(min-width:841px){.mainbox p.lead{min-height:3.96em}.mainbox figure{display:flex;flex-direction:column;justify-content:flex-end;min-height:164px}.mainbox figure svg{margin:auto 0}.mainbox figure figcaption{min-height:2.64em}.mainbox .foot{display:flex;flex-direction:column;justify-content:space-between;min-height:175px}}
+@media(max-width:840px){.mainbox{min-width:0}figure{overflow:auto;min-width:0}figure svg{min-width:468px}figcaption{max-width:100%}}
+@media print{body{background:#fff;font-size:11pt}nav{display:none}header{padding-top:0}h1{font-size:27px}article,.tools{padding:12px;break-inside:avoid}h3{font-size:19px}.entry{gap:10px}.links a{font-size:10pt}.cta,.letter{color:#000!important;background:transparent!important}.spread{gap:.5cm}section{margin-bottom:1cm}}
+</style></head><body>
+<nav id="top" aria-label="Contents"><strong>Circuit research &nbsp; / &nbsp; Author edition</strong>
+<div><a href="#first">Start reading</a><a href="#records">Research records</a><a href="#verify">Reproduction</a><a href="#scope">Scope</a></div></nav>
+<main>
+<header><div><p class="eyebrow">Hybrid Circuit AI &nbsp; • &nbsp; December 2026</p>
+<h1>Memory, reasoning and shared signals</h1>
+<p>Start with two short articles. Each asks what a successful test can tell us about a learned circuit. The full research records include the proofs, the failures and the experiments behind the claims.</p></div>
+<aside><h2>For author review</h2><p>Nine related investigations, including two concise main texts. The short and long versions use the same evidence. G and H also share experiments.</p>
+<p>The theory and small circuits here do not demonstrate general reasoning or fluent conversation in the 52M companion.</p></aside></header>
+<section id="first"><div class="shelf"><strong>01 &nbsp; Start here</strong><a href="Reproduction/Main-texts.zip">Both editable short texts and comparison code</a></div>
+<div class="spread"><article class="mainbox purple" style="border-color:#674183 #c6d4d8 #c6d4d8">
+    <div class="spine"><span class="letter" style="background:#674183">B</span><strong style="color:#674183">Learning and reasoning</strong><span>71-page record</span></div><h3>What does a successful state swap prove?</h3><p class="lead">A recurrent network can assemble an answer from two separate examples. It may still be recalling something it was taught.</p>
+    <div class="links"><a class="cta" href="Main-text/B-Main-text.pdf">Open the 18-page paper</a><a href="Main-text/B-Main-text.html">Browser edition</a></div>
+    <figure><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 101" width="960" height="204">
+<title>Figure 1</title><desc>Median and range across nine fits per comparison with permuted labels after 8,000 updates. Each line gives the minimum to maximum accuracy. The open circle marks the median. The random split uses decay.</desc>
+<line x1="160" y1="82" x2="160" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="160" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="214.0689" y1="82" x2="214.0689" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="214.0689" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">25</text>
+<line x1="268.1378" y1="82" x2="268.1378" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="268.1378" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">50</text>
+<line x1="322.2067" y1="82" x2="322.2067" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="322.2067" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">75</text>
+<line x1="376.2756" y1="82" x2="376.2756" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="376.2756" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">100</text>
+<text x="1" y="17" font-size="9.85" text-anchor="start" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">Taught   /   weight decay</text>
+<line x1="160" y1="14" x2="376.2756" y2="14" fill="none" stroke="#B5C7CC" stroke-width="0.35"/>
+<line x1="342.1257" y1="14" x2="364.4669" y2="14" fill="none" stroke="#674183" stroke-width="2.25"/>
+<line x1="342.1257" y1="17.4" x2="342.1257" y2="10.6" fill="none" stroke="#674183" stroke-width="1.2"/>
+<line x1="364.4669" y1="17.4" x2="364.4669" y2="10.6" fill="none" stroke="#674183" stroke-width="1.2"/>
+<circle cx="350.993" cy="14" r="2.65" fill="#FFFFFF" stroke="#674183" stroke-width="1"/>
+<text x="466.2756" y="17" font-size="9.8" text-anchor="end" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">84.21–94.54%</text>
+<text x="1" y="36.6667" font-size="9.85" text-anchor="start" font-weight="normal" fill="#245A8A" font-family="Calibri, Arial, sans-serif">Taught   /   zero decay</text>
+<line x1="160" y1="33.6667" x2="376.2756" y2="33.6667" fill="none" stroke="#B5C7CC" stroke-width="0.35"/>
+<line x1="178.9457" y1="33.6667" x2="192.2251" y2="33.6667" fill="none" stroke="#245A8A" stroke-width="2.25"/>
+<line x1="178.9457" y1="37.0667" x2="178.9457" y2="30.2667" fill="none" stroke="#245A8A" stroke-width="1.2"/>
+<line x1="192.2251" y1="37.0667" x2="192.2251" y2="30.2667" fill="none" stroke="#245A8A" stroke-width="1.2"/>
+<circle cx="185.8882" cy="33.6667" r="2.65" fill="#FFFFFF" stroke="#245A8A" stroke-width="1"/>
+<text x="466.2756" y="36.6667" font-size="9.8" text-anchor="end" font-weight="bold" fill="#245A8A" font-family="Calibri, Arial, sans-serif">8.76–14.90%</text>
+<text x="1" y="56.3333" font-size="9.85" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Taught   /   random split</text>
+<line x1="160" y1="53.3333" x2="376.2756" y2="53.3333" fill="none" stroke="#B5C7CC" stroke-width="0.35"/>
+<line x1="182.7306" y1="53.3333" x2="190.5165" y2="53.3333" fill="none" stroke="#465D68" stroke-width="2.25"/>
+<line x1="182.7306" y1="56.7333" x2="182.7306" y2="49.9333" fill="none" stroke="#465D68" stroke-width="1.2"/>
+<line x1="190.5165" y1="56.7333" x2="190.5165" y2="49.9333" fill="none" stroke="#465D68" stroke-width="1.2"/>
+<circle cx="189.0026" cy="53.3333" r="2.65" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<text x="466.2756" y="56.3333" font-size="9.8" text-anchor="end" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">10.51–14.11%</text>
+<text x="1" y="76" font-size="9.85" text-anchor="start" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">Untaught   /   weight decay</text>
+<line x1="160" y1="73" x2="376.2756" y2="73" fill="none" stroke="#B5C7CC" stroke-width="0.35"/>
+<line x1="164.6283" y1="73" x2="170.5759" y2="73" fill="none" stroke="#A04622" stroke-width="2.25"/>
+<line x1="164.6283" y1="76.4" x2="164.6283" y2="69.6" fill="none" stroke="#A04622" stroke-width="1.2"/>
+<line x1="170.5759" y1="76.4" x2="170.5759" y2="69.6" fill="none" stroke="#A04622" stroke-width="1.2"/>
+<circle cx="168.7592" cy="73" r="2.65" fill="#FFFFFF" stroke="#A04622" stroke-width="1"/>
+<text x="466.2756" y="76" font-size="9.8" text-anchor="end" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">2.14–4.89%</text>
+</svg>
+<figcaption>Circles show medians. Lines show ranges across nine fits after 8,000 updates.</figcaption></figure><p>When the training labels were scrambled, exchanging state components recovered 84.21–94.54% of those labels with weight decay. The complementary exchange got just 2.14–4.89% of untaught rule answers. The comparison held up even when just 23 inputs had to supply states for 414 questions.</p><p class="small">36 networks with 22,144 parameters each. Direct donor copies were excluded from the first comparison. The full-matching analysis includes every target.</p>
+    <div class="foot"><p>Start with the first page. See §5 of the short version for why the choice of source matters.</p><div class="links"><a href="Manuscripts/B-State-recombination.pdf">Full PDF</a><a href="Web/B-State-recombination.html">Read in browser</a><a href="Reproduction/B-State-recombination.zip">Source and data</a> <a href="Citations/B-State-recombination.bib">BibTeX</a> <a href="Citations/B-State-recombination.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/81813b65bca16b6866edeaa35fd45d8be09e0617/shared_board/chatgpt/circuit_v2/">GitHub at 81813b65</a></div></div></article><article class="mainbox" style="border-color:#006257 #c6d4d8 #c6d4d8">
+    <div class="spine"><span class="letter" style="background:#006257">A</span><strong style="color:#006257">Memory and interference</strong><span>71-page record</span></div><h3>Would waiting to read rescue a name?</h3><p class="lead">The best opportunity to change a read can be large in theory. It was rare in six trained readers.</p>
+    <div class="links"><a class="cta" href="Main-text/A-Main-text.pdf">Open the 18-page paper</a><a href="Main-text/A-Main-text.html">Browser edition</a></div>
+    <figure><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 139" width="960" height="281">
+<title>Figure 1</title><desc>A change of content reverses the required read. Open endpoints exclude ties. For weight q on row one, the two old margins are 7q/8 − 3/8 and 1/2 − 7q/8. A common BA write multiplies both by 7/8, subtracts 1/8 from the first and adds it to the second. For AB the signs reverse. The intervals shown are analytic, with labels rounded to three decimals.</desc>
+<text x="1" y="10" font-size="9.95" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Write into both rows</text>
+<text x="261.1378" y="10" font-size="9.95" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Weight on row one</text>
+<text x="467.2756" y="10" font-size="9.95" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Open interval</text>
+<line x1="122" y1="112" x2="122" y2="23" fill="none" stroke="#B5C7CC" stroke-width="0.46"/>
+<text x="122" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="191.5689" y1="112" x2="191.5689" y2="23" fill="none" stroke="#B5C7CC" stroke-width="0.46"/>
+<text x="191.5689" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.25</text>
+<line x1="261.1378" y1="112" x2="261.1378" y2="23" stroke-dasharray="1.6 2.2" fill="none" stroke="#465D68" stroke-width="0.46"/>
+<text x="261.1378" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.5</text>
+<line x1="330.7067" y1="112" x2="330.7067" y2="23" fill="none" stroke="#B5C7CC" stroke-width="0.46"/>
+<text x="330.7067" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.75</text>
+<line x1="400.2756" y1="112" x2="400.2756" y2="23" fill="none" stroke="#B5C7CC" stroke-width="0.46"/>
+<text x="400.2756" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="1" y="39.2" font-size="10.2" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Before replacement</text>
+<text x="467.2756" y="38.95" font-size="9" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.429–0.571</text>
+<line x1="122" y1="36" x2="400.2756" y2="36" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="241.261" y1="36" x2="281.0146" y2="36" fill="none" stroke="#465D68" stroke-width="4.55"/>
+<circle cx="241.261" cy="36" r="3.53" fill="#ffffff" stroke="#465D68" stroke-width="1.28"/>
+<circle cx="281.0146" cy="36" r="3.53" fill="#ffffff" stroke="#465D68" stroke-width="1.28"/>
+<text x="1" y="71.7" font-size="10.2" text-anchor="start" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">BA at rate 1/8</text>
+<text x="467.2756" y="71.45" font-size="9" text-anchor="end" font-weight="normal" fill="#006257" font-family="Calibri, Arial, sans-serif">0.592–0.735</text>
+<line x1="122" y1="68.5" x2="400.2756" y2="68.5" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="286.6937" y1="68.5" x2="326.4474" y2="68.5" fill="none" stroke="#006257" stroke-width="4.55"/>
+<circle cx="286.6937" cy="68.5" r="3.53" fill="#ffffff" stroke="#006257" stroke-width="1.28"/>
+<circle cx="326.4474" cy="68.5" r="3.53" fill="#ffffff" stroke="#006257" stroke-width="1.28"/>
+<text x="1" y="104.2" font-size="10.2" text-anchor="start" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">AB at rate 1/8</text>
+<text x="467.2756" y="103.95" font-size="9" text-anchor="end" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">0.265–0.408</text>
+<line x1="122" y1="101" x2="400.2756" y2="101" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="195.8282" y1="101" x2="235.5819" y2="101" fill="none" stroke="#A04622" stroke-width="4.55"/>
+<circle cx="195.8282" cy="101" r="3.53" fill="#ffffff" stroke="#A04622" stroke-width="1.28"/>
+<circle cx="235.5819" cy="101" r="3.53" fill="#ffffff" stroke="#A04622" stroke-width="1.28"/>
+</svg>
+<figcaption>In a two-letter example the weights that work after BA and AB do not overlap.</figcaption></figure><p>One letter allows at most a 15 percentage point gain in the replacement fraction that can be tolerated. Two linked letters can approach 50 points. Of 1,691 initially readable cases, 1,638 had exactly equal thresholds and only two gained a full point. Both concerned one name.</p><p class="small">An examiner knew the target and searched over every allowable read. After real interruptions even one read per letter failed to recover 5,249 of 5,289 strict losses on the follow-up.</p>
+    <div class="foot"><p>The first-page example needs two letters. See §8 for two similar error totals with very different causes.</p><div class="links"><a href="Manuscripts/A-Memory-after-interference.pdf">Full PDF</a><a href="Web/A-Memory-after-interference.html">Read in browser</a><a href="Reproduction/A-Memory-after-interference.zip">Source and data</a> <a href="Citations/A-Memory-after-interference.bib">BibTeX</a> <a href="Citations/A-Memory-after-interference.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/b890419cf339771677f0e8a76f9efda459922555/shared_board/chatgpt/circuit_v2/">GitHub at b890419c</a></div></div></article></div></section>
+<section id="records"><p class="eyebrow">02 &nbsp; Further reading</p><h2>From a memory limit to a probability bound</h2>
+<p>These questions arose while testing whether a short list of memory rows can give an exact guarantee for a long word. D and E develop the underlying probability problem further.</p>
+<div class="list"><article class="entry" style="border-left-color:#484593"><div><div class="spine"><span class="letter" style="background:#484593">C</span><strong style="color:#484593">Memory capacity</strong><span>36-page record</span></div>
+    <h3>How many rows does the best guarantee cost?</h3><p>A small alphabet can require an exponentially large bank.</p><p class="small">An entropy law for the size of a categorical memory. Sharp recovery under constant-composition interference</p></div>
+    <div><div>For a dictionary with a fixed proportion of two rival letters, the sharp boundary reduces to containing a particular polytope in a set built from the memory rows. At fixed interior protection levels the exponential rate is a binary mutual information.</div><p class="small">This counts rows needed for a mathematical guarantee over all words. It does not estimate useful context length in the companion.</p><p class="foot"><strong>Read after A. The report fixes a dictionary and asks what resources its ideal behavior requires.</strong></p><div class="links"><a href="Manuscripts/C-Categorical-memory-size.pdf">Full PDF</a><a href="Web/C-Categorical-memory-size.html">Read in browser</a><a href="Reproduction/C-Categorical-memory-size.zip">Source and data</a> <a href="Citations/C-Categorical-memory-size.bib">BibTeX</a> <a href="Citations/C-Categorical-memory-size.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/c5e2cf43307a12c39803d9ff3d91f4c8137af0af/shared_board/chatgpt/circuit_v2/">GitHub at c5e2cf43</a></div></div></article><article class="entry" style="border-left-color:#115C83"><div><div class="spine"><span class="letter" style="background:#115C83">D</span><strong style="color:#115C83">Probability</strong><span>83-page record</span></div>
+    <h3>How loose can an optimized tail bound be?</h3><p>Even the best exponential estimate can exceed a rare event’s probability. The worst factor can be found exactly here.</p><p class="small">Sharp reverse Chernoff bounds on products and slices. From one-site projections to depth and entropy</p></div>
+    <div><div>The paper gives sharp constants for additive scores on independent finite coordinates and for uniform sampling without replacement. The second problem requires a separate argument. Excluding single-outcome events changes the extremal examples.</div><p class="small">Assumptions about the sampling law are essential. The result places no tail bound on the output of a conversational model without such assumptions.</p><p class="foot"><strong>Start with the example on page 2, then the product theorem. E uses related ideas at fixed event probability.</strong></p><div class="links"><a href="Manuscripts/D-Reverse-Chernoff-bounds.pdf">Full PDF</a><a href="Web/D-Reverse-Chernoff-bounds.html">Read in browser</a><a href="Reproduction/D-Reverse-Chernoff-bounds.zip">Source and data</a> <a href="Citations/D-Reverse-Chernoff-bounds.bib">BibTeX</a> <a href="Citations/D-Reverse-Chernoff-bounds.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/dc6f4e31276a9b7417cf08ee71bcedbcf9dee547/shared_board/chatgpt/circuit_v2/">GitHub at dc6f4e31</a></div></div></article><article class="entry" style="border-left-color:#135E5D"><div><div class="spine"><span class="letter" style="background:#135E5D">E</span><strong style="color:#135E5D">Information theory</strong><span>35-page record</span></div>
+    <h3>How many words are as likely as the geometric mean?</h3><p>A cap on the number of relatively likely words imposes a sharp entropy bound.</p><p class="small">How many words reach the mean information threshold? Sharp entropy bounds for finite product sources</p></div>
+    <div><div>For independent finite letters the exact supremum has a transition for caps equal to integer powers of the alphabet size. With just one word at or above the threshold, the effective alphabet of a binary product source grows at most on the scale of e times the word length.</div><p class="small">A particular product-source result. A dependent source can violate it by a large factor even with many uniform marginals.</p><p class="foot"><strong>Read alongside D. Check the independence examples before applying it to another system.</strong></p><div class="links"><a href="Manuscripts/E-Mean-information-threshold.pdf">Full PDF</a><a href="Web/E-Mean-information-threshold.html">Read in browser</a><a href="Reproduction/E-Mean-information-threshold.zip">Source and data</a> <a href="Citations/E-Mean-information-threshold.bib">BibTeX</a> <a href="Citations/E-Mean-information-threshold.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8/shared_board/chatgpt/circuit_v2/">GitHub at dbd1852c</a></div></div></article></div></section><section>
+<h2>What can pass through a common signal?</h2>
+<p>Two sites in a group trade a token. What the sites know, how they communicate and which answers qualify differ across these four studies. Read the assumptions before comparing the numbers.</p>
+<div class="list"><article class="entry" style="border-left-color:#154B7A"><div><div class="spine"><span class="letter" style="background:#154B7A">F</span><strong style="color:#154B7A">Communication</strong><span>69-page record</span></div>
+    <h3>Can feedback save transmissions?</h3><p>Two marked sites have to trade their bits. Their only shared observation is an inaccurate weighted average.</p><p class="small">Who holds the token? Zero-error exchange through a noisy weighted mean</p></div>
+    <div><div>In a specific noise window with addressed sites, the leading minimum length changes from log₂ n without feedback to log n divided by log log n with feedback. One adaptive choice between two batches attains that leading length.</div><p class="small">The window shrinks with population. The theorem permits discrete feedback and the denominator is hidden. These choices differ from I.</p><p class="foot"><strong>Check the model and noise units first. The paper also explains why a two-use budget behaves differently.</strong></p><div class="links"><a href="Manuscripts/F-Exchange-with-feedback.pdf">Full PDF</a><a href="Web/F-Exchange-with-feedback.html">Read in browser</a><a href="Reproduction/F-Exchange-with-feedback.zip">Source and data</a> <a href="Citations/F-Exchange-with-feedback.bib">BibTeX</a> <a href="Citations/F-Exchange-with-feedback.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/5f9a351f397b8694f5a8541ad49893a4595fe794/shared_board/chatgpt/circuit_v2/">GitHub at 5f9a351f</a></div></div></article><article class="entry" style="border-left-color:#005964"><div><div class="spine"><span class="letter" style="background:#005964">G</span><strong style="color:#005964">Sequential decisions</strong><span>97-page record</span></div>
+    <h3>Who can follow a moving token?</h3><p>The aggregate success rate looks high if a token usually stays put. Conditioning on movement reveals the cost of local information.</p><p class="small">Who can follow a hidden token? Optimal local rankings under random exchanges</p></div>
+    <div><div>The best terminal ranking and the best ranking maintained through every date separate at order n⁻³ for fixed horizon in the nontrivial regime. Of 24 additional small recurrent networks perfect at six sites on the two-date test, every one lost perfection by fourteen.</div><p class="small">An earlier proposed optimum needed correction. A separate prediction about reversing the comparison between models also failed on the new paired fits.</p><p class="foot"><strong>Check the terminal and throughout criteria separately. The learned systems also appear in H.</strong></p><div class="links"><a href="Manuscripts/G-Hidden-token-ranking.pdf">Full PDF</a><a href="Web/G-Hidden-token-ranking.html">Read in browser</a><a href="Reproduction/GH-Hidden-token-ranking-and-margins.zip">Source and data (G + H)</a> <a href="Citations/G-Hidden-token-ranking.bib">BibTeX</a> <a href="Citations/G-Hidden-token-ranking.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/e7041329dcfe31821fed4504decfef5d9c4ad007/shared_board/chatgpt/circuit_v2/">GitHub at e7041329</a></div></div></article><article class="entry" style="border-left-color:#50447D"><div><div class="spine"><span class="letter" style="background:#50447D">H</span><strong style="color:#50447D">Smooth recurrent models</strong><span>88-page record</span></div>
+    <h3>How quickly must the winning margin shrink?</h3><p>A real-valued difference can remain nonzero while the decision becomes very fragile.</p><p class="small">How fast must a decision margin vanish? Sharp exponents for exchange through a shared mean</p></div>
+    <div><div>The optimal margin exponents for smooth computation are floor(T/2) for a ranking and ceiling(T/2) for individual signs. A shared scalar mean per exchange following calibration attains both. Rectified circuits can behave differently.</div><p class="small">The exponent is a worst-case statement in a specified class. The two model families can show a measurable interaction while still making wrong choices.</p><p class="foot"><strong>Shares a reproduction package with G. Their empirical results should never be counted twice.</strong></p><div class="links"><a href="Manuscripts/H-Decision-margins.pdf">Full PDF</a><a href="Web/H-Decision-margins.html">Read in browser</a><a href="Reproduction/GH-Hidden-token-ranking-and-margins.zip">Source and data (G + H)</a> <a href="Citations/H-Decision-margins.bib">BibTeX</a> <a href="Citations/H-Decision-margins.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/e7041329dcfe31821fed4504decfef5d9c4ad007/shared_board/chatgpt/circuit_v2/">GitHub at e7041329</a></div></div></article><article class="entry" style="border-left-color:#175E75"><div><div class="spine"><span class="letter" style="background:#175E75">I</span><strong style="color:#175E75">Robust communication</strong><span>74-page record</span></div>
+    <h3>How much noise can the sites tolerate?</h3><p>At the limiting noise level, a correct local answer can become much harder to separate from a tie.</p><p class="small">How much noise can a shared average tolerate? Sharp error limits for tracking exchanges among anonymous sites</p></div>
+    <div><div>With exact calibration and a fixed horizon, the sharp supremum error scales as the reciprocal of population. Allowing unmarked sites to send private information can double the coefficient. The best worst margin drops by an additional power of population at several closed endpoints.</div><p class="small">A supremum need not be attainable. Several nondivisible cases with two, four and six gaps remain unresolved in this version.</p><p class="foot"><strong>Compare the permitted information at each date with F. Review the endpoint table before generalizing the construction.</strong></p><div class="links"><a href="Manuscripts/I-Noisy-anonymous-exchange.pdf">Full PDF</a><a href="Web/I-Noisy-anonymous-exchange.html">Read in browser</a><a href="Reproduction/I-Noisy-anonymous-exchange.zip">Source and data</a> <a href="Citations/I-Noisy-anonymous-exchange.bib">BibTeX</a> <a href="Citations/I-Noisy-anonymous-exchange.csl.json">CSL JSON</a><a href="https://github.com/Bosonoo/hybrid-circuit-ai/tree/969e371b48c8d6c5e58c43bbae23cf88a92a18a5/shared_board/chatgpt/circuit_v2/">GitHub at 969e371b</a></div></div></article></div></section><section id="verify"><p class="eyebrow">03 &nbsp; Check the work</p>
+<div class="spread">
+<div class="tools"><h3>Reproduce a result</h3>
+<p>Open a record’s source package. Extract into a short, clean path, keep the original intact and read its README. A full retraining run can take hours. Source verification and table checks are separate options.</p>
+<ul><li>Run <code>python -I -B check_package.py</code> in the extracted folder.</li>
+<li>Run <code>python -I -B verify.py source</code> for an evidence package. See its instructions for full commands.</li>
+<li>The short-text package compares its exhibits with the A and B archives directly, using <code>compare.py</code>.</li></ul>
+<p><a href="https://github.com/Bosonoo/hybrid-circuit-ai/blob/b4a51674da1bd0b545afcd2f7376f7f6292b1127/shared_board/chatgpt/circuit_v2/PAPER_STUDIES.md">Research map on GitHub</a></p>
+</div>
+<div class="tools"><h3>Trace a claim</h3>
+<p>The archive index opens offline. Its file links go to a fixed public revision on GitHub. The citation table covers all 449 entries in the nine full records, including repeated and internal references.</p>
+<ul><li><a href="Audit/Circuit-archive-309.html">Search 41,642 files and 3,000 ledger headings</a></li>
+<li><a href="Audit/Reference-audit.csv">Reference and provenance checks</a></li>
+<li><a href="Audit/Search-queries.csv">Literature search phrases</a></li>
+<li><a href="Audit/Manuscript-checks.csv">Article, table and link counts</a></li></ul>
+<p class="small">This is the archive at revision b4a51674, as used for the nine records. Counts exclude later follow-ups. A literature search can miss related results, especially under other terminology.</p>
+</div></div></section>
+<section id="scope"><p class="eyebrow">04 &nbsp; Before submission</p>
+<h2>Where the claims stop</h2>
+<p>Read each main text with its full record. Compare A with C, D with E, and the four communication papers together before deciding on submissions. Identify any common evidence and disclose earlier public versions. These reports are candidates for human review.</p>
+<p>Measurements on fresh fits, checks on existing public measurements and proofs have different status. Replaying the same seeds checks computational reproducibility. It supplies no additional independent replication. Several tests failed. The archive preserves them.</p>
+<p>An OpenAI coding assistant helped with analysis, programming, writing and verification. A human author needs to check the proofs, experiments, sources, authorship and publication terms. These materials have no assigned byline and have not been submitted or peer reviewed.</p></section>
+</main><footer><a href="#top">Back to top</a> &nbsp;·&nbsp; The PDF, HTML, citation and source files open locally. External sources and the pinned GitHub records require a connection.</footer></body></html>

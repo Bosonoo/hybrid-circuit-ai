@@ -1,0 +1,477 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 481,
+   "remaining": 40.0
+  },
+  {
+   "page": 2,
+   "section": "1   Motivation",
+   "words": 375,
+   "remaining": 36.6
+  },
+  {
+   "page": 3,
+   "section": "2   Research context",
+   "words": 519,
+   "remaining": 20.1
+  },
+  {
+   "page": 4,
+   "section": "2   Boundaries of the contribution",
+   "words": 530,
+   "remaining": 26.3
+  },
+  {
+   "page": 5,
+   "section": "3   Model and information",
+   "words": 503,
+   "remaining": 33.4
+  },
+  {
+   "page": 6,
+   "section": "4   Worst writes",
+   "words": 512,
+   "remaining": 15.5
+  },
+  {
+   "page": 7,
+   "section": "5   Critical fractions",
+   "words": 500,
+   "remaining": 39.2
+  },
+  {
+   "page": 8,
+   "section": "6   Sharp row bound",
+   "words": 476,
+   "remaining": 45.8
+  },
+  {
+   "page": 9,
+   "section": "6   Proof of sharpness",
+   "words": 425,
+   "remaining": 14.7
+  },
+  {
+   "page": 10,
+   "section": "7   Concrete dictionaries",
+   "words": 267,
+   "remaining": 74.9
+  },
+  {
+   "page": 11,
+   "section": "7   Substitutions and coverage",
+   "words": 403,
+   "remaining": 27.9
+  },
+  {
+   "page": 12,
+   "section": "8   The categorical case",
+   "words": 589,
+   "remaining": 25.7
+  },
+  {
+   "page": 13,
+   "section": "9   Measurement model",
+   "words": 497,
+   "remaining": 40.3
+  },
+  {
+   "page": 14,
+   "section": "9   Learning and exposure",
+   "words": 462,
+   "remaining": 20.2
+  },
+  {
+   "page": 15,
+   "section": "9   Units and endpoints",
+   "words": 468,
+   "remaining": 62.4
+  },
+  {
+   "page": 16,
+   "section": "10   Certificates",
+   "words": 530,
+   "remaining": 24.3
+  },
+  {
+   "page": 17,
+   "section": "11   Uniform rates",
+   "words": 351,
+   "remaining": 21.1
+  },
+  {
+   "page": 18,
+   "section": "11   Magnitude and coverage",
+   "words": 294,
+   "remaining": 60.5
+  },
+  {
+   "page": 19,
+   "section": "11   Actual rates",
+   "words": 364,
+   "remaining": 21.9
+  },
+  {
+   "page": 20,
+   "section": "11   Behavior and feasibility",
+   "words": 392,
+   "remaining": 19.9
+  },
+  {
+   "page": 21,
+   "section": "12   Reverse extremum",
+   "words": 542,
+   "remaining": 43.2
+  },
+  {
+   "page": 22,
+   "section": "12   Categorical search",
+   "words": 560,
+   "remaining": 22.6
+  },
+  {
+   "page": 23,
+   "section": "12   Dictionary search results",
+   "words": 346,
+   "remaining": 49.3
+  },
+  {
+   "page": 24,
+   "section": "13   Crossed follow-up",
+   "words": 487,
+   "remaining": 36.9
+  },
+  {
+   "page": 25,
+   "section": "13   Results across starts",
+   "words": 394,
+   "remaining": 27.2
+  },
+  {
+   "page": 26,
+   "section": "13   Results across messages",
+   "words": 366,
+   "remaining": 11.7
+  },
+  {
+   "page": 27,
+   "section": "14   Old writes constrained by the input",
+   "words": 402,
+   "remaining": 7.9
+  },
+  {
+   "page": 28,
+   "section": "14   Proof of the hull result",
+   "words": 514,
+   "remaining": 26.7
+  },
+  {
+   "page": 29,
+   "section": "14   Computation and guarantees",
+   "words": 584,
+   "remaining": 15.6
+  },
+  {
+   "page": 30,
+   "section": "14   Source restriction, results",
+   "words": 287,
+   "remaining": 64.8
+  },
+  {
+   "page": 31,
+   "section": "14   A reproducible witness",
+   "words": 454,
+   "remaining": 34.0
+  },
+  {
+   "page": 32,
+   "section": "15   A positive initial margin",
+   "words": 407,
+   "remaining": 101.8
+  },
+  {
+   "page": 33,
+   "section": "15   Proof and interpretation",
+   "words": 422,
+   "remaining": 92.4
+  },
+  {
+   "page": 34,
+   "section": "15   Optimizing the absolute gain",
+   "words": 400,
+   "remaining": 36.9
+  },
+  {
+   "page": 35,
+   "section": "15   Full protection at one half",
+   "words": 528,
+   "remaining": 31.6
+  },
+  {
+   "page": 36,
+   "section": "15   Results under the margin constraint",
+   "words": 367,
+   "remaining": 106.1
+  },
+  {
+   "page": 37,
+   "section": "16   Minimum sufficient number of rows",
+   "words": 435,
+   "remaining": 18.2
+  },
+  {
+   "page": 38,
+   "section": "16   Necessity of the third row",
+   "words": 395,
+   "remaining": 82.1
+  },
+  {
+   "page": 39,
+   "section": "16   Verifying the exclusions",
+   "words": 439,
+   "remaining": 73.5
+  },
+  {
+   "page": 40,
+   "section": "17   Discussion",
+   "words": 473,
+   "remaining": 104.3
+  },
+  {
+   "page": 41,
+   "section": "17   Limits of the evidence",
+   "words": 562,
+   "remaining": 13.3
+  },
+  {
+   "page": 42,
+   "section": "18   Reproducing the study",
+   "words": 403,
+   "remaining": 76.6
+  },
+  {
+   "page": 43,
+   "section": "18   Evidence and declarations",
+   "words": 447,
+   "remaining": 51.2
+  },
+  {
+   "page": 44,
+   "section": "Appendix A   Inverse bounds",
+   "words": 445,
+   "remaining": 90.9
+  },
+  {
+   "page": 45,
+   "section": "Appendix A   Separation",
+   "words": 330,
+   "remaining": 82.0
+  },
+  {
+   "page": 46,
+   "section": "Appendix A   Validation",
+   "words": 404,
+   "remaining": 79.3
+  },
+  {
+   "page": 47,
+   "section": "Appendix B   Continuous bound",
+   "words": 403,
+   "remaining": 88.0
+  },
+  {
+   "page": 48,
+   "section": "Appendix B   Proof of the upper bound",
+   "words": 324,
+   "remaining": 99.3
+  },
+  {
+   "page": 49,
+   "section": "Appendix B   Attainment and validation",
+   "words": 426,
+   "remaining": 86.0
+  },
+  {
+   "page": 50,
+   "section": "Appendix B   Results across the interval",
+   "words": 366,
+   "remaining": 64.4
+  },
+  {
+   "page": 51,
+   "section": "Appendix C   One position",
+   "words": 451,
+   "remaining": 64.6
+  },
+  {
+   "page": 52,
+   "section": "Appendix C   Proof and sharpness",
+   "words": 425,
+   "remaining": 65.1
+  },
+  {
+   "page": 53,
+   "section": "Appendix C   Linking two positions",
+   "words": 524,
+   "remaining": 31.0
+  },
+  {
+   "page": 54,
+   "section": "Appendix C   Attaining the curve",
+   "words": 262,
+   "remaining": 64.8
+  },
+  {
+   "page": 55,
+   "section": "Appendix C   Numerical checks and unresolved inputs",
+   "words": 283,
+   "remaining": 64.4
+  },
+  {
+   "page": 56,
+   "section": "Appendix C   Proving the optimum",
+   "words": 383,
+   "remaining": 82.4
+  },
+  {
+   "page": 57,
+   "section": "Appendix C   Covering a full interval",
+   "words": 458,
+   "remaining": 65.2
+  },
+  {
+   "page": 58,
+   "section": "Appendix D   Removing all helpful letters",
+   "words": 469,
+   "remaining": 64.6
+  },
+  {
+   "page": 59,
+   "section": "Appendix D   A sparse projection",
+   "words": 445,
+   "remaining": 87.6
+  },
+  {
+   "page": 60,
+   "section": "Appendix D   The exceptional lengths",
+   "words": 473,
+   "remaining": 68.0
+  },
+  {
+   "page": 61,
+   "section": "Appendix D   Excluding lower levels",
+   "words": 367,
+   "remaining": 69.7
+  },
+  {
+   "page": 62,
+   "section": "Appendix D   Two constructions on the middle interval",
+   "words": 379,
+   "remaining": 68.2
+  },
+  {
+   "page": 63,
+   "section": "Appendix D   Tests on finite dictionaries",
+   "words": 509,
+   "remaining": 64.7
+  },
+  {
+   "page": 64,
+   "section": "Appendix D   Fixed dictionaries",
+   "words": 292,
+   "remaining": 64.8
+  },
+  {
+   "page": 65,
+   "section": "Appendix D   Matching the initial margin",
+   "words": 385,
+   "remaining": 90.5
+  },
+  {
+   "page": 66,
+   "section": "Appendix D   Six trained readers",
+   "words": 278,
+   "remaining": 65.3
+  },
+  {
+   "page": 67,
+   "section": "Appendix D   Interpreting a relative gain",
+   "words": 304,
+   "remaining": 65.5
+  },
+  {
+   "page": 68,
+   "section": "References    1–10",
+   "words": 4,
+   "remaining": 95.8
+  },
+  {
+   "page": 69,
+   "section": "References    11–20",
+   "words": 5,
+   "remaining": 98.0
+  },
+  {
+   "page": 70,
+   "section": "References    21–30",
+   "words": 5,
+   "remaining": 98.7
+  },
+  {
+   "page": 71,
+   "section": "References    31–41",
+   "words": 5,
+   "remaining": 94.7
+  }
+ ],
+ "references": {
+  "ntm": 1,
+  "dnc": 2,
+  "schlag": 3,
+  "source": 4,
+  "dem": 5,
+  "gri": 6,
+  "gri2": 7,
+  "hong": 8,
+  "rob": 9,
+  "gob": 10,
+  "pe": 11,
+  "lew": 12,
+  "goyal": 13,
+  "conw": 14,
+  "jia": 15,
+  "chan": 16,
+  "wei": 17,
+  "trial": 18,
+  "sion": 19,
+  "charnes": 20,
+  "lovasz": 21,
+  "torch": 22,
+  "adamw": 23,
+  "apple": 24,
+  "bareiss": 25,
+  "bland": 26,
+  "sr": 27,
+  "cn": 28,
+  "sh": 29,
+  "dd": 30,
+  "br": 31,
+  "rb": 32,
+  "loss": 33,
+  "awp": 34,
+  "invp": 35,
+  "gc": 36,
+  "ar": 37,
+  "ard": 38,
+  "rsl": 39,
+  "sf": 40,
+  "sfd": 41
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

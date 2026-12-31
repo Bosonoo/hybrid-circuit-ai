@@ -1,0 +1,36 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 136" width="960" height="275">
+<title>Figure 4</title><desc>Possible old columns for AA on two binary sites. The axes are signed advantages between −1 and 1. A segment becomes a triangle when both alternative words are available. See Section 14.4.</desc>
+<text x="117.0689" y="10" font-size="10.65" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">A    Only AA</text>
+<line x1="55.9899" y1="77" x2="161.2899" y2="77" fill="none" stroke="#465D68" stroke-width="0.65"/>
+<line x1="108.6399" y1="126.5" x2="108.6399" y2="25.25" fill="none" stroke="#465D68" stroke-width="0.65"/>
+<line x1="63.6399" y1="74.075" x2="63.6399" y2="79.925" fill="none" stroke="#465D68" stroke-width="0.6"/>
+<line x1="105.7149" y1="122" x2="111.5649" y2="122" fill="none" stroke="#465D68" stroke-width="0.6"/>
+<line x1="153.6399" y1="74.075" x2="153.6399" y2="79.925" fill="none" stroke="#465D68" stroke-width="0.6"/>
+<line x1="105.7149" y1="32" x2="111.5649" y2="32" fill="none" stroke="#465D68" stroke-width="0.6"/>
+<text x="163.6399" y="80" font-size="8.9" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">First</text>
+<text x="108.6399" y="25" font-size="8.9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Second</text>
+<line x1="108.6399" y1="77" x2="153.6399" y2="32" fill="none" stroke="#006257" stroke-width="2.6"/>
+<circle cx="108.6399" cy="77" r="2.7" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="103.6399" y="88" font-size="9.4" text-anchor="end" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="153.6399" cy="32" r="2.7" fill="#006257" stroke="none" stroke-width="1"/>
+<text x="159.6399" y="35" font-size="9.2" text-anchor="start" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">AA</text>
+<text x="351.2067" y="10" font-size="10.65" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">B    AA, BA and AB</text>
+<path d="M387.7777 32 L297.7777 32 L387.7777 122 Z" fill="#E5F2EF" stroke="#006257" stroke-width="0.9"/>
+<line x1="290.1277" y1="77" x2="395.4277" y2="77" fill="none" stroke="#465D68" stroke-width="0.65"/>
+<line x1="342.7777" y1="126.5" x2="342.7777" y2="25.25" fill="none" stroke="#465D68" stroke-width="0.65"/>
+<line x1="297.7777" y1="74.075" x2="297.7777" y2="79.925" fill="none" stroke="#465D68" stroke-width="0.6"/>
+<line x1="339.8527" y1="122" x2="345.7027" y2="122" fill="none" stroke="#465D68" stroke-width="0.6"/>
+<line x1="387.7777" y1="74.075" x2="387.7777" y2="79.925" fill="none" stroke="#465D68" stroke-width="0.6"/>
+<line x1="339.8527" y1="32" x2="345.7027" y2="32" fill="none" stroke="#465D68" stroke-width="0.6"/>
+<text x="397.7777" y="80" font-size="8.9" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">First</text>
+<text x="342.7777" y="25" font-size="8.9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Second</text>
+<circle cx="342.7777" cy="77" r="2.7" fill="#A04622" stroke="none" stroke-width="0.9"/>
+<text x="337.7777" y="88" font-size="9.4" text-anchor="end" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="387.7777" cy="32" r="2.7" fill="#006257" stroke="none" stroke-width="0.9"/>
+<text x="393.7777" y="35" font-size="9.2" text-anchor="start" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">AA</text>
+<circle cx="297.7777" cy="32" r="2.7" fill="#006257" stroke="none" stroke-width="0.9"/>
+<text x="291.7777" y="35" font-size="9.2" text-anchor="end" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">BA</text>
+<circle cx="387.7777" cy="122" r="2.7" fill="#006257" stroke="none" stroke-width="0.9"/>
+<text x="393.7777" y="125" font-size="9.2" text-anchor="start" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">AB</text>
+<line x1="234.1378" y1="128" x2="234.1378" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+</svg>

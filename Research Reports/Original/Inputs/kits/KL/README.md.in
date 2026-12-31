@@ -1,0 +1,26 @@
+# Main texts for A and B
+
+Each manuscript is a shorter account of an investigation in the full records. The short and long forms describe the same data and are intended for use together. They do not constitute separate studies. Retain the full record when shortening the paper.
+
+| Companion archive | Code used by the typesetter | Purpose |
+| --- | --- | --- |
+| A-Memory-after-interference.zip | L | When is it worthwhile to wait before choosing a memory read? |
+| B-State-recombination.zip | K | What do successful interventions on a trained recurrent state establish? |
+
+Extract this archive into its own directory. Keep the two accompanying zip files named as in the table. Check the received files before editing. Supply the directory containing those two zip files for PARENT_DIRECTORY. The comparison reads the two zip files directly. It checks the published revisions, numerical inputs of all exhibits and common citation metadata. The lead chart in K reuses the data of table primary. The new Liu and Lu citation in K was checked directly at https://arxiv.org/abs/2605.18022v1. The full research packages give the numerical tests, mathematical proofs, fitting process, dependencies, limitations and study-specific replication commands.
+
+~~~text
+python -I -B check_package.py
+python -I -B compare.py PARENT_DIRECTORY
+~~~
+
+Edit body.md inside each corresponding manuscript directory. References and exhibits reside in the adjacent JSON files. Each article.html is self-contained and uses native MathML and vector illustrations. The bibliography is exported to BibTeX and CSL JSON. For an offline rebuild on a working copy use Python 3.12.14 with ReportLab 4.4.9, pypdf 6.21.4 and locally licensed Cambria, Calibri and Consolas fonts in all four styles. The default is C:/Windows/Fonts. Set PAPER_FONTS for a different folder. PDF recreation depends on the actual font versions. For an HTML build on its own, standard Python is sufficient.
+
+~~~text
+python -I -B -X utf8 manuscript/build.py K
+python -I -B -X utf8 manuscript/bibliography.py K
+python -I -B -X utf8 manuscript/article.py K
+python -I -B -X utf8 manuscript/validate.py K
+~~~
+
+Repeat with L. Production checks reject layout overflow. Page markers in the source permit changes to local spacing. An unedited copy was separately rebuilt to verify reproducibility in the reference environment. Please retain the research disclosures, check the work and supply responsible authorship before submission.

@@ -1,0 +1,65 @@
+# Paper Q  ·  Author review and reproduction
+
+* Q. [Joint feedback can reach answers outside the span of separate responses](manuscript/Q/manuscript.pdf)  ·  [Web edition](manuscript/Q/article.html)
+
+Open the PDF or the self-contained HTML file locally. The HTML includes searchable text, MathML and inline vector drawings. A connection is needed only to follow external source links. Use a recent browser with a math font. The PDF fixes the page layout and serves as the reference version.
+
+## Provenance
+
+The research files in study/ are unchanged Git objects from [the evidence revision](https://github.com/Bosonoo/hybrid-circuit-ai/tree/f613b5bb98754614f545a1719a4a1f8d2b150b64/shared_board/chatgpt/circuit_v2/). They include the repository license from the root. The articles, author tools and driver are additional review materials. No training weights, experiment state, private observations or third-party corpus is distributed. Earlier publication of the code and results must be disclosed to an editor.
+
+* Revision f613b5bb98754614f545a1719a4a1f8d2b150b64
+* 195 research files, 35,124,097 bytes
+* SHA-256 of source_manifest.json  
+  e677d5ccf12373abbe351083fcd8bfd8ee6bf22c8b1e304d9b19ba8402722929
+* [Independent digest record](https://github.com/Bosonoo/hybrid-circuit-ai/blob/db105c4c55aa89391462dc9c3efb6256de7e626b/shared_board/chatgpt/circuit_v2/paper_materials.py)  ·  [Scope and disclosure history](https://github.com/Bosonoo/hybrid-circuit-ai/blob/db105c4c55aa89391462dc9c3efb6256de7e626b/shared_board/chatgpt/circuit_v2/PAPER_STUDIES.md)
+
+Checksums shipped with a file detect accidental damage. To verify provenance independently, compare the manifest digest with the published one. In a full clone at db105c4c55aa89391462dc9c3efb6256de7e626b, from shared_board/chatgpt/circuit_v2/, the command below checks the pinned inputs from the local Git object database. It does not fetch missing history.
+
+~~~text
+python -I -B paper_materials.py Q
+~~~
+
+## Offline verification
+
+Unpack into a new folder. From its root run commands in a shell using the stated Python environment. Keep assertions enabled. Reference environment on 64-bit Windows, CPython 3.13.14 with standard library for computations on the released evidence. A fresh model rebuild uses PyTorch 2.14.1+cpu and NumPy 2.5.5. No numerical package is needed just for the first two checks. No installer or network requests are part of the tests.
+
+~~~text
+python -I -B check_package.py
+python -I -B verify.py source
+python -I -B verify.py brief
+python -I -B verify.py check
+~~~
+
+The first command checks the package contents. The second verifies the original evidence files against SHA-256 and Git blob IDs. The next two are independent entry points and may repeat work. Each child uses one numerical thread per library, with CUDA disabled. Checkpoint reconstruction is machine and version sensitive. Record the first disagreement. Similar summary scores are insufficient for exact replay.
+
+The brief pass regrades the matched lessons and path exchanges. Check adds tests of the public data, four-competitor bounds, a separate all-class cover and a reconstitution of every numeric display. For maximality and a rerun of the full all-class solver also run python -I -B verify.py cones. These are finite data checks. They use no fitted weights. Original design notes and their limits are in [WRITEBACK](study/WRITEBACK.md), [TWOINKS](study/TWOINKS.md) and [SPLITINK](study/SPLITINK.md). The public checks for the geometry begin with [SCORECONE](study/SCORECONE_CHECKS.md) and continue with [SCOREHULL](study/SCOREHULL_CHECKS.md), [SCOREANGLE](study/SCOREANGLE_PROOF.md) and [SCOREFIELD](study/SCOREFIELD_PROOF.md).
+
+For a full reconstruction replace WORK with the absolute path of a new empty local directory outside Git and outside this package. Keep 17 GiB free in addition to the scratch space. Do not load external models. Only trust files from your own run. Depending on the CPU, the calculation can take several hours. It recreates 12 underlying predictors and fits 30 learned paths, checks restart behavior, then verifies the decision and geometry files against the original runs. The checkpoints remain in WORK. Individual modes are available with --help. Never mix outputs from different runs.
+
+~~~text
+python -I -B -u verify.py all WORK
+~~~
+
+The driver specifies every child command. It stops on failure and reports elapsed seconds on success. A repeated run of the same seeds assesses reproducibility. It does not increase the number of independent fits.
+
+## Editing and typesetting
+
+Use a working copy. The editing commands regenerate files and will change their checksums if the sources or environment change. Keep the original package for comparison.
+
+The main source is body.md, a UTF-8 Markdown subset with explicit page breaks and display directives. Use @keys in square brackets for references. In figures.json the keys identify tables and drawings. The public exhibit programs check the numeric data in that file. Drawing logic lives in figures.py. The references.json file supplies full citation metadata. The BibTeX and CSL JSON exports follow citation order. The vector folder contains individual scalable figures.
+
+For the PDF use Python 3.12.14, ReportLab 4.4.9 and the local Cambria, Calibri and Consolas font families in all four styles. The font files are not included. The default directory is C:/Windows/Fonts. PAPER_FONTS may point to another directory containing those licensed fonts. Layout is sensitive to fonts. The HTML and SVG builder needs only standard Python. The final structural check uses pypdf 6.21.4. The verified research environment and this separate typesetting environment are independent.
+
+~~~text
+python -I -B -X utf8 manuscript/build.py Q
+python -I -B -X utf8 manuscript/bibliography.py Q
+python -I -B -X utf8 manuscript/article.py Q
+python -I -B -X utf8 manuscript/validate.py Q
+~~~
+
+The bibliography and validation commands use the layout.json written by the PDF builder. With no font installation, start from the existing page map for bibliographic export or build the web edition directly. Use bibliography.py with --check for a read-only comparison.
+
+## Status
+
+This is an author-review copy. The claims are scoped to the hypotheses of each result. Results for synthetic tasks cannot establish the reasoning ability of the 52M writer. The drafts disclose assistance in analysis and drafting. Human authorship, funding and conflicts await verification. No external submission or peer review is implied.

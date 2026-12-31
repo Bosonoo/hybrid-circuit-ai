@@ -1,0 +1,43 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 148" width="960" height="300">
+<title>Figure 10</title><desc>A sample chain of unprotected sums from ordered positions. Moving right along the first row and then down the last column increases the sum by at least one per step. Each protected sum must also be clear of the entire chain.</desc>
+<text x="61" y="40" font-size="9.4" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="84" y="15" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<circle cx="84" cy="37" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="108" y="15" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<line x1="84" y1="37" x2="108" y2="37" fill="none" stroke="#175E75" stroke-width="1.68"/>
+<circle cx="108" cy="37" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="132" y="15" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<line x1="108" y1="37" x2="132" y2="37" fill="none" stroke="#175E75" stroke-width="1.68"/>
+<circle cx="132" cy="37" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="156" y="15" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="132" y1="37" x2="156" y2="37" fill="none" stroke="#175E75" stroke-width="1.68"/>
+<circle cx="156" cy="37" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="180" y="15" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">6</text>
+<line x1="156" y1="37" x2="180" y2="37" fill="none" stroke="#175E75" stroke-width="1.68"/>
+<circle cx="180" cy="37" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="61" y="60" font-size="9.4" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<circle cx="108" cy="57" r="2.7" fill="#B5C7CC" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="132" cy="57" r="2.7" fill="#B5C7CC" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="156" cy="57" r="2.7" fill="#B5C7CC" stroke="#B5C7CC" stroke-width="1"/>
+<line x1="180" y1="37" x2="180" y2="57" fill="none" stroke="#175E75" stroke-width="1.68"/>
+<circle cx="180" cy="57" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="61" y="80" font-size="9.4" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<circle cx="132" cy="77" r="2.7" fill="#B5C7CC" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="156" cy="77" r="2.7" fill="#B5C7CC" stroke="#B5C7CC" stroke-width="1"/>
+<line x1="180" y1="57" x2="180" y2="77" fill="none" stroke="#175E75" stroke-width="1.68"/>
+<circle cx="180" cy="77" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="61" y="100" font-size="9.4" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<circle cx="156" cy="97" r="2.7" fill="#B5C7CC" stroke="#B5C7CC" stroke-width="1"/>
+<line x1="180" y1="77" x2="180" y2="97" fill="none" stroke="#175E75" stroke-width="1.68"/>
+<circle cx="180" cy="97" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="61" y="120" font-size="9.4" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="180" y1="97" x2="180" y2="117" fill="none" stroke="#175E75" stroke-width="1.68"/>
+<circle cx="180" cy="117" r="4.5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="59" y="15" font-size="9.5" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">i / j</text>
+<line x1="225" y1="132" x2="225" y2="12" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="253" y="20" font-size="10.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Six unprotected points</text>
+<text x="253" y="48" font-size="10.35" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">5 sums in the top row</text>
+<text x="253" y="70" font-size="10.35" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">4 more in the last column</text>
+<text x="253" y="92" font-size="10.35" text-anchor="start" font-weight="bold" fill="#175E75" font-family="Calibri, Arial, sans-serif">9 selected sums</text>
+<text x="253" y="114" font-size="10.35" text-anchor="start" font-weight="bold" fill="#175E75" font-family="Calibri, Arial, sans-serif">13 protected sums</text>
+</svg>

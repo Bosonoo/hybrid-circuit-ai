@@ -1,0 +1,632 @@
+{
+  "cram": {
+    "authors": [
+      "Koby Crammer",
+      "Yoram Singer"
+    ],
+    "title": "On the Algorithmic Implementation of Multiclass Kernel-based Vector Machines",
+    "year": 2001,
+    "url": "https://www.jmlr.org/papers/v2/crammer01a.html",
+    "short": "jmlr.org/papers/v2/crammer01a.html",
+    "pub": "Journal of Machine Learning Research 2(Dec), 265–292",
+    "bib": {
+      "kind": "article",
+      "author": "Koby Crammer and Yoram Singer",
+      "volume": "2",
+      "number": "Dec",
+      "pages": "265--292",
+      "journal": "Journal of Machine Learning Research"
+    }
+  },
+  "band": {
+    "authors": [
+      "Alina Beygelzimer",
+      "David Pal",
+      "Balazs Szorenyi",
+      "Devanathan Thiruvenkatachari",
+      "Chen-Yu Wei",
+      "Chicheng Zhang"
+    ],
+    "title": "Bandit Multiclass Linear Classification: Efficient Algorithms for the Separable Case",
+    "year": 2019,
+    "url": "https://proceedings.mlr.press/v97/beygelzimer19a.html",
+    "short": "proceedings.mlr.press/v97/beygelzimer19a.html",
+    "pub": "Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 624–633",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Beygelzimer, Alina and Pal, David and Szorenyi, Balazs and Thiruvenkatachari, Devanathan and Wei, Chen-Yu and Zhang, Chicheng",
+      "booktitle": "Proceedings of the 36th International Conference on Machine Learning",
+      "series": "Proceedings of Machine Learning Research",
+      "volume": "97",
+      "pages": "624--633"
+    }
+  },
+  "chen": {
+    "authors": [
+      "Thomas Chen",
+      "Patrícia Muñoz Ewald"
+    ],
+    "title": "Interpretable Global Minima of Deep ReLU Neural Networks on Sequentially Separable Data",
+    "year": 2025,
+    "url": "https://www.jmlr.org/papers/v26/24-1516.html",
+    "short": "jmlr.org/papers/v26/24-1516.html",
+    "pub": "Journal of Machine Learning Research 26(173), 1–31",
+    "bib": {
+      "kind": "article",
+      "author": "Chen, Thomas and Muñoz Ewald, Patrícia",
+      "volume": "26",
+      "number": "173",
+      "pages": "1--31",
+      "journal": "Journal of Machine Learning Research"
+    }
+  },
+  "boyd": {
+    "authors": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "year": 2004,
+    "title": "Convex Optimization",
+    "pub": "Cambridge University Press",
+    "doi": "10.1017/cbo9780511804441",
+    "url": "https://doi.org/10.1017/cbo9780511804441",
+    "bib": {
+      "kind": "book",
+      "author": "Boyd, Stephen and Vandenberghe, Lieven",
+      "publisher": "Cambridge University Press"
+    }
+  },
+  "matr": {
+    "authors": [
+      "Anders Björner",
+      "Michel Las Vergnas",
+      "Bernd Sturmfels",
+      "Neil White",
+      "Günter M. Ziegler"
+    ],
+    "year": 1999,
+    "title": "Oriented Matroids",
+    "pub": "2nd ed., Cambridge University Press",
+    "doi": "10.1017/cbo9780511586507",
+    "url": "https://doi.org/10.1017/cbo9780511586507",
+    "bib": {
+      "kind": "book",
+      "author": "Björner, Anders and Las Vergnas, Michel and Sturmfels, Bernd and White, Neil and Ziegler, Günter M.",
+      "publisher": "Cambridge University Press",
+      "edition": "2nd"
+    }
+  },
+  "frey": {
+    "authors": [
+      "Josep Freixas",
+      "Marc Freixas",
+      "Sascha Kurz"
+    ],
+    "year": 2017,
+    "title": "On the characterization of weighted simple games",
+    "pub": "Theory and Decision 83(4), 469–498",
+    "doi": "10.1007/s11238-017-9606-z",
+    "url": "https://doi.org/10.1007/s11238-017-9606-z",
+    "bib": {
+      "kind": "article",
+      "author": "Freixas, Josep and Freixas, Marc and Kurz, Sascha",
+      "journal": "Theory and Decision",
+      "volume": "83",
+      "number": "4",
+      "pages": "469--498"
+    }
+  },
+  "freyth": {
+    "authors": [
+      "Josep Freixas",
+      "Marc Freixas",
+      "Sascha Kurz"
+    ],
+    "title": "Characterization of threshold functions: state of the art, some new contributions and open problems",
+    "year": 2017,
+    "url": "https://arxiv.org/abs/1603.00329v2",
+    "short": "arxiv.org/abs/1603.00329v2",
+    "pub": "arXiv 1603.00329v2 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Josep Freixas and Marc Freixas and Sascha Kurz",
+      "archivePrefix": "arXiv",
+      "eprint": "1603.00329v2"
+    }
+  },
+  "shape": {
+    "authors": [
+      "Frank K. Hwang",
+      "Shmuel Onn",
+      "Uriel G. Rothblum"
+    ],
+    "year": 1998,
+    "title": "Representations and characterizations of vertices of bounded-shape partition polytopes",
+    "pub": "Linear Algebra and its Applications 278(1–3), 263–284",
+    "doi": "10.1016/s0024-3795(97)10092-1",
+    "url": "https://doi.org/10.1016/s0024-3795%2897%2910092-1",
+    "bib": {
+      "kind": "article",
+      "author": "Hwang, Frank K. and Onn, Shmuel and Rothblum, Uriel G.",
+      "journal": "Linear Algebra and its Applications",
+      "volume": "278",
+      "number": "1-3",
+      "pages": "263--284"
+    }
+  },
+  "pivot": {
+    "authors": [
+      "Robert G. Bland"
+    ],
+    "year": 1977,
+    "title": "New Finite Pivoting Rules for the Simplex Method",
+    "pub": "Mathematics of Operations Research 2(2), 103–107",
+    "doi": "10.1287/moor.2.2.103",
+    "url": "https://doi.org/10.1287/moor.2.2.103",
+    "bib": {
+      "kind": "article",
+      "author": "Bland, Robert G.",
+      "journal": "Mathematics of Operations Research",
+      "volume": "2",
+      "number": "2",
+      "pages": "103--107"
+    }
+  },
+  "mull": {
+    "authors": [
+      "Stefan Müller",
+      "Georg Regensburger"
+    ],
+    "year": 2016,
+    "title": "Elementary Vectors and Conformal Sums in Polyhedral Geometry and their Relevance for Metabolic Pathway Analysis",
+    "pub": "Frontiers in Genetics 7, article 90",
+    "doi": "10.3389/fgene.2016.00090",
+    "url": "https://doi.org/10.3389/fgene.2016.00090",
+    "bib": {
+      "kind": "article",
+      "author": "Müller, Stefan and Regensburger, Georg",
+      "journal": "Frontiers in Genetics",
+      "volume": "7"
+    }
+  },
+  "rivs": {
+    "authors": [
+      "T. J. Rivlin",
+      "H. S. Shapiro"
+    ],
+    "year": 1961,
+    "title": "A Unified Approach to Certain Problems of Approximation and Minimization",
+    "pub": "Journal of the Society for Industrial and Applied Mathematics 9(4), 670–699",
+    "doi": "10.1137/0109056",
+    "url": "https://doi.org/10.1137/0109056",
+    "bib": {
+      "kind": "article",
+      "author": "Rivlin, T. J. and Shapiro, H. S.",
+      "journal": "Journal of the Society for Industrial and Applied Mathematics",
+      "volume": "9",
+      "number": "4",
+      "pages": "670--699"
+    }
+  },
+  "ism": {
+    "authors": [
+      "Vugar E. Ismailov"
+    ],
+    "year": 2009,
+    "title": "On the theorem of M Golomb",
+    "pub": "Proceedings - Mathematical Sciences 119(1), 45–52",
+    "doi": "10.1007/s12044-009-0005-4",
+    "url": "https://doi.org/10.1007/s12044-009-0005-4",
+    "bib": {
+      "kind": "article",
+      "author": "Ismailov, Vugar E.",
+      "journal": "Proceedings - Mathematical Sciences",
+      "volume": "119",
+      "number": "1",
+      "pages": "45--52"
+    }
+  },
+  "aliev": {
+    "authors": [
+      "Rashid A. Aliev",
+      "Vugar A. Guliyev",
+      "Amil F. Jabiyev"
+    ],
+    "title": "Best approximation of a three-variable function by sum of one-variable coordinate functions",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2507.04747v2",
+    "short": "arxiv.org/abs/2507.04747v2",
+    "pub": "arXiv 2507.04747v2 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Rashid A. Aliev and Vugar A. Guliyev and Amil F. Jabiyev",
+      "archivePrefix": "arXiv",
+      "eprint": "2507.04747v2"
+    }
+  },
+  "patch": {
+    "authors": [
+      "Stefan Heimersheim",
+      "Neel Nanda"
+    ],
+    "title": "How to use and interpret activation patching",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2404.15255v1",
+    "short": "arxiv.org/abs/2404.15255v1",
+    "pub": "arXiv 2404.15255v1 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Stefan Heimersheim and Neel Nanda",
+      "archivePrefix": "arXiv",
+      "eprint": "2404.15255v1"
+    }
+  },
+  "interact": {
+    "authors": [
+      "Sankaran Vaidyanathan",
+      "David Arbour",
+      "Aaron Mueller",
+      "Scott Niekum",
+      "David Jensen"
+    ],
+    "title": "The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.27510v2",
+    "short": "arxiv.org/abs/2606.27510v2",
+    "pub": "arXiv 2606.27510v2 (manuscript)",
+    "bib": {
+      "kind": "misc",
+      "author": "Vaidyanathan, Sankaran and Arbour, David and Mueller, Aaron and Niekum, Scott and Jensen, David",
+      "archivePrefix": "arXiv",
+      "eprint": "2606.27510v2"
+    }
+  },
+  "wag": {
+    "authors": [
+      "Eric-Jan Wagenmakers",
+      "Angelos-Miltiadis Krypotos",
+      "Amy H. Criss",
+      "Geoff Iverson"
+    ],
+    "year": 2012,
+    "title": "On the interpretation of removable interactions: A survey of the field 33 years after Loftus",
+    "pub": "Memory & Cognition 40(2), 145–160",
+    "doi": "10.3758/s13421-011-0158-0",
+    "url": "https://doi.org/10.3758/s13421-011-0158-0",
+    "bib": {
+      "kind": "article",
+      "author": "Wagenmakers, Eric-Jan and Krypotos, Angelos-Miltiadis and Criss, Amy H. and Iverson, Geoff",
+      "journal": "Memory & Cognition",
+      "volume": "40",
+      "number": "2",
+      "pages": "145--160"
+    }
+  },
+  "power": {
+    "authors": [
+      "Steffen Borgwardt",
+      "Rafael M. Frongillo"
+    ],
+    "year": 2019,
+    "title": "Power Diagram Detection with Applications to Information Elicitation",
+    "pub": "Journal of Optimization Theory and Applications 181(1), 184–196",
+    "doi": "10.1007/s10957-018-1442-y",
+    "url": "https://doi.org/10.1007/s10957-018-1442-y",
+    "bib": {
+      "kind": "article",
+      "author": "Borgwardt, Steffen and Frongillo, Rafael M.",
+      "journal": "Journal of Optimization Theory and Applications",
+      "volume": "181",
+      "number": "1",
+      "pages": "184--196"
+    }
+  },
+  "alon": {
+    "authors": [
+      "Noga Alon",
+      "Shmuel Onn"
+    ],
+    "year": 1999,
+    "title": "Separable partitions",
+    "pub": "Discrete Applied Mathematics 91(1–3), 39–51",
+    "doi": "10.1016/s0166-218x(98)00142-5",
+    "url": "https://doi.org/10.1016/s0166-218x%2898%2900142-5",
+    "bib": {
+      "kind": "article",
+      "author": "Alon, Noga and Onn, Shmuel",
+      "journal": "Discrete Applied Mathematics",
+      "volume": "91",
+      "number": "1-3",
+      "pages": "39--51"
+    }
+  },
+  "law": {
+    "authors": [
+      "Francisco Santos",
+      "Bernd Sturmfels"
+    ],
+    "year": 2003,
+    "title": "Higher Lawrence configurations",
+    "pub": "Journal of Combinatorial Theory, Series A 103(1), 151–164",
+    "doi": "10.1016/s0097-3165(03)00092-x",
+    "url": "https://doi.org/10.1016/s0097-3165%2803%2900092-x",
+    "bib": {
+      "kind": "article",
+      "author": "Santos, Francisco and Sturmfels, Bernd",
+      "journal": "Journal of Combinatorial Theory, Series A",
+      "volume": "103",
+      "number": "1",
+      "pages": "151--164"
+    }
+  },
+  "benn": {
+    "authors": [
+      "Kristin P. Bennett",
+      "O.L. Mangasarian"
+    ],
+    "year": 1994,
+    "title": "Multicategory discrimination via linear programming",
+    "pub": "Optimization Methods and Software 3(1–3), 27–39",
+    "doi": "10.1080/10556789408805554",
+    "url": "https://doi.org/10.1080/10556789408805554",
+    "bib": {
+      "kind": "article",
+      "author": "Bennett, Kristin P. and Mangasarian, O.L.",
+      "journal": "Optimization Methods and Software",
+      "volume": "3",
+      "number": "1-3",
+      "pages": "27--39"
+    }
+  },
+  "liu": {
+    "authors": [
+      "Dong Liu",
+      "Shuicheng Yan",
+      "Yadong Mu",
+      "Xian-Sheng Hua",
+      "Shih-Fu Chang",
+      "Hong-Jiang Zhang"
+    ],
+    "year": 2011,
+    "title": "Towards Optimal Discriminating Order for Multiclass Classification",
+    "pub": "2011 IEEE 11th International Conference on Data Mining, 388–397",
+    "doi": "10.1109/icdm.2011.147",
+    "url": "https://doi.org/10.1109/icdm.2011.147",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Liu, Dong and Yan, Shuicheng and Mu, Yadong and Hua, Xian-Sheng and Chang, Shih-Fu and Zhang, Hong-Jiang",
+      "booktitle": "2011 IEEE 11th International Conference on Data Mining",
+      "pages": "388--397"
+    }
+  },
+  "hp": {
+    "authors": [
+      "Sariel Har-Peled",
+      "Dan Roth",
+      "Dav Zimak"
+    ],
+    "year": 2002,
+    "title": "Constraint Classification: A New Approach to Multiclass Classification",
+    "pub": "Algorithmic Learning Theory, LNCS 2533, 365–379",
+    "doi": "10.1007/3-540-36169-3_29",
+    "url": "https://doi.org/10.1007/3-540-36169-3_29",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Har-Peled, Sariel and Roth, Dan and Zimak, Dav",
+      "booktitle": "Algorithmic Learning Theory",
+      "pages": "365--379",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "2533"
+    }
+  },
+  "theory": {
+    "authors": [
+      "Atticus Geiger",
+      "Duligur Ibeling",
+      "Amir Zur",
+      "Maheep Chaudhary",
+      "Sonakshi Chauhan",
+      "Jing Huang",
+      "Aryaman Arora",
+      "Zhengxuan Wu",
+      "Noah Goodman",
+      "Christopher Potts",
+      "Thomas Icard"
+    ],
+    "title": "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability",
+    "year": 2025,
+    "url": "https://www.jmlr.org/papers/v26/23-0058.html",
+    "short": "jmlr.org/papers/v26/23-0058.html",
+    "pub": "Journal of Machine Learning Research 26(83), 1–64",
+    "bib": {
+      "kind": "article",
+      "journal": "Journal of Machine Learning Research",
+      "volume": "26",
+      "number": "83",
+      "pages": "1--64",
+      "author": "Atticus Geiger and Duligur Ibeling and Amir Zur and Maheep Chaudhary and Sonakshi Chauhan and Jing Huang and Aryaman Arora and Zhengxuan Wu and Noah Goodman and Christopher Potts and Thomas Icard"
+    }
+  },
+  "twin": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "The feedback tick and the retained value in a controlled routing task",
+    "pub": "Prospective protocol, Bosonoo/hybrid-circuit-ai, revision 4b1293150c8e",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/4b1293150c8ec719403d027286b4c1e3910d7a78/shared_board/chatgpt/circuit_v2/TWOINKS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TWOINKS.md  ·  4b1293150c",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Prospective protocol, commit 4b1293150c8ec719403d027286b4c1e3910d7a78"
+    }
+  },
+  "split": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Independent feedback interventions on three cyclic tables",
+    "pub": "Prospective protocol, Bosonoo/hybrid-circuit-ai, revision e03e00d3b872",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e03e00d3b8723a16a48d4089a934b5d9c4d17811/shared_board/chatgpt/circuit_v2/SPLITINK.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SPLITINK.md  ·  e03e00d3b8",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Prospective protocol, commit e03e00d3b8723a16a48d4089a934b5d9c4d17811"
+    }
+  },
+  "cud": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Additive scores from the winners of three interventions",
+    "pub": "Design and discovery record, Bosonoo/hybrid-circuit-ai, revision d0ff56665e6d",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/d0ff56665e6d5c43b08208c7b90f55d662a1b274/shared_board/chatgpt/circuit_v2/CUBELABEL.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  CUBELABEL.md  ·  d0ff56665e",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Design and discovery record, commit d0ff56665e6d5c43b08208c7b90f55d662a1b274"
+    }
+  },
+  "cua": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Three switches and the small binary sample bound",
+    "pub": "Proof and public checks, Bosonoo/hybrid-circuit-ai, revision 11c41747da23",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/11c41747da23bdb81b1ff82088350fcbb5cd43bc/shared_board/chatgpt/circuit_v2/CUBELABEL_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  CUBELABEL_PROOF.md  ·  11c41747da",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof and public checks, commit 11c41747da23bdb81b1ff82088350fcbb5cd43bc"
+    }
+  },
+  "onep": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "A common intercept across treatments",
+    "pub": "Secondary analysis plan, Bosonoo/hybrid-circuit-ai, revision 7b88e95ea861",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7b88e95ea861e3b5e0f44417ee86294caa85cf9b/shared_board/chatgpt/circuit_v2/ONEANCHOR.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ONEANCHOR.md  ·  7b88e95ea8",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary analysis plan, commit 7b88e95ea861e3b5e0f44417ee86294caa85cf9b"
+    }
+  },
+  "onea": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Score projections and rooted comparisons",
+    "pub": "Certificate record, Bosonoo/hybrid-circuit-ai, revision 461ca16d5f6d",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/461ca16d5f6d54b3c7caf608b44b2a068731c2df/shared_board/chatgpt/circuit_v2/ONEANCHOR_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ONEANCHOR_PROOF.md  ·  461ca16d5f",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Certificate record, commit 461ca16d5f6d54b3c7caf608b44b2a068731c2df"
+    }
+  },
+  "igg": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Stored intervention choices and margins, first of six shards",
+    "pub": "Research data, Bosonoo/hybrid-circuit-ai, revision d622024ddbe5",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/d622024ddbe53b2c2e0bf3384dce19b9ec346b98/shared_board/chatgpt/circuit_v2/metrics/splitink_items_001.csv",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  splitink_items_001.csv  ·  d622024ddb",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research data, commit d622024ddbe53b2c2e0bf3384dce19b9ec346b98"
+    }
+  },
+  "igu": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "The uniform distance question after observing the choices",
+    "pub": "Secondary analysis plan, Bosonoo/hybrid-circuit-ai, revision 35785cd8fe0d",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/35785cd8fe0d090fd2cbd3d999a73bee5dbc707a/shared_board/chatgpt/circuit_v2/INKRULER.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  INKRULER.md  ·  35785cd8fe",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary analysis plan, commit 35785cd8fe0d090fd2cbd3d999a73bee5dbc707a"
+    }
+  },
+  "iga": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Best uniform errors for the recorded contrasts",
+    "pub": "Proof and public checks, Bosonoo/hybrid-circuit-ai, revision 9822a4548c77",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9822a4548c7749d820b040c6d88f82e070f776d6/shared_board/chatgpt/circuit_v2/INKRULER_CHECKS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  INKRULER_CHECKS.md  ·  9822a4548c",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof and public checks, commit 9822a4548c7749d820b040c6d88f82e070f776d6"
+    }
+  },
+  "helly": {
+    "authors": [
+      "Jiří Matoušek"
+    ],
+    "year": 2002,
+    "title": "Lectures on Discrete Geometry",
+    "pub": "Graduate Texts in Mathematics 212, Springer",
+    "doi": "10.1007/978-1-4613-0039-7",
+    "url": "https://doi.org/10.1007/978-1-4613-0039-7",
+    "bib": {
+      "kind": "book",
+      "author": "Matoušek, Jiří",
+      "publisher": "Springer",
+      "series": "Graduate Texts in Mathematics",
+      "volume": "212"
+    }
+  },
+  "fourp": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Extending the common ranking test to four switches",
+    "pub": "Research question, Bosonoo/hybrid-circuit-ai, revision 0464a7e7eb69",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/0464a7e7eb69a6c7a9b9278eaf62f9d57808bf8a/shared_board/chatgpt/circuit_v2/FOURANCHOR.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURANCHOR.md  ·  0464a7e7eb",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research question, commit 0464a7e7eb69a6c7a9b9278eaf62f9d57808bf8a"
+    }
+  },
+  "foura": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Two opposing gap constraints and the finite family bound",
+    "pub": "Proof and verification record, Bosonoo/hybrid-circuit-ai, revision bc19098cb441",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/bc19098cb441b207db59a04edb177591a9c63d47/shared_board/chatgpt/circuit_v2/FOURANCHOR_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURANCHOR_PROOF.md  ·  bc19098cb4",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof and verification record, commit bc19098cb441b207db59a04edb177591a9c63d47"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "K": {
+    "record": "B",
+    "archive": "B-State-recombination.zip",
+    "sha256": "14d017eb1a3f40381bf6e58c7992b8a18c73d13ec9cf8f3f9449d8b3a2750a38"
+  },
+  "L": {
+    "record": "A",
+    "archive": "A-Memory-after-interference.zip",
+    "sha256": "3d76334718e3de500c5904fb8d1af1429273685a8092debdc6b78523a2da2a65"
+  }
+}

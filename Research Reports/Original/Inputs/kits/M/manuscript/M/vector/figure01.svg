@@ -1,0 +1,57 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 172" width="960" height="348">
+<title>Figure 1</title><desc>The sender codes are attached to histories. At date 3 a marked site can recover its partner’s previous local record from a sum and the site’s own contribution. The observer of the diagram knows the site names. The protocol does not.</desc>
+<text x="5" y="42" font-size="10.5" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">A</text>
+<line x1="23" y1="39" x2="337.2756" y2="39" fill="none" stroke="#B5C7CC" stroke-width="0.7"/>
+<text x="5" y="68" font-size="10.5" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">B</text>
+<line x1="23" y1="65" x2="337.2756" y2="65" fill="none" stroke="#B5C7CC" stroke-width="0.7"/>
+<text x="5" y="94" font-size="10.5" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">C</text>
+<line x1="23" y1="91" x2="337.2756" y2="91" fill="none" stroke="#B5C7CC" stroke-width="0.7"/>
+<text x="5" y="120" font-size="10.5" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<line x1="23" y1="117" x2="337.2756" y2="117" fill="none" stroke="#B5C7CC" stroke-width="0.7"/>
+<text x="51" y="13" font-size="10.1" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Opening</text>
+<text x="139.7585" y="13" font-size="10.1" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">1   A × B</text>
+<line x1="139.7585" y1="39" x2="139.7585" y2="65" fill="none" stroke="#465D68" stroke-width="1.75"/>
+<line x1="51" y1="39" x2="139.7585" y2="65" fill="none" stroke="#175E75" stroke-width="2.2"/>
+<text x="228.5171" y="13" font-size="10.1" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">2   C × D</text>
+<line x1="228.5171" y1="91" x2="228.5171" y2="117" fill="none" stroke="#465D68" stroke-width="1.75"/>
+<line x1="139.7585" y1="65" x2="228.5171" y2="65" fill="none" stroke="#175E75" stroke-width="2.2"/>
+<text x="317.2756" y="13" font-size="10.1" text-anchor="middle" font-weight="bold" fill="#175E75" font-family="Calibri, Arial, sans-serif">3   B × D</text>
+<line x1="317.2756" y1="65" x2="317.2756" y2="117" fill="none" stroke="#465D68" stroke-width="1.75"/>
+<line x1="228.5171" y1="65" x2="317.2756" y2="117" fill="none" stroke="#175E75" stroke-width="2.2"/>
+<circle cx="51" cy="39" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="51" y="42.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<circle cx="51" cy="65" r="4" fill="#FFFFFF" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="51" cy="91" r="4" fill="#FFFFFF" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="51" cy="117" r="4" fill="#FFFFFF" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="139.7585" cy="39" r="8" fill="#FFFFFF" stroke="#112834" stroke-width="1"/>
+<text x="139.7585" y="42.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="139.7585" cy="65" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="139.7585" y="68.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<circle cx="139.7585" cy="91" r="4" fill="#FFFFFF" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="139.7585" cy="117" r="4" fill="#FFFFFF" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="228.5171" cy="39" r="4" fill="#FFFFFF" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="228.5171" cy="65" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="228.5171" y="68.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<circle cx="228.5171" cy="91" r="8" fill="#FFFFFF" stroke="#112834" stroke-width="1"/>
+<text x="228.5171" y="94.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="228.5171" cy="117" r="8" fill="#FFFFFF" stroke="#112834" stroke-width="1"/>
+<text x="228.5171" y="120.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="317.2756" cy="39" r="4" fill="#FFFFFF" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="317.2756" cy="65" r="8" fill="#FFFFFF" stroke="#112834" stroke-width="1"/>
+<text x="317.2756" y="68.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<circle cx="317.2756" cy="91" r="4" fill="#FFFFFF" stroke="#B5C7CC" stroke-width="1"/>
+<circle cx="317.2756" cy="117" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="317.2756" y="120.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="369.2756" y="1" width="98" height="130" fill="#E2F0F5" stroke="none" stroke-width="1"/>
+<text x="379.2756" y="16" font-size="10.2" text-anchor="start" font-weight="bold" fill="#175E75" font-family="Calibri, Arial, sans-serif">At site D</text>
+<text x="379.2756" y="40" font-size="9.6" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Prior word   01</text>
+<text x="379.2756" y="59" font-size="9.6" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Pair sum      3</text>
+<text x="379.2756" y="78" font-size="9.6" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Own value    2</text>
+<text x="379.2756" y="97" font-size="9.6" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Other value  1</text>
+<circle cx="38" cy="155" r="5" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="50" y="158.5" font-size="9.45" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Holder</text>
+<circle cx="133" cy="155" r="5" fill="#FFFFFF" stroke="#112834" stroke-width="1"/>
+<text x="145" y="158.5" font-size="9.45" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Marked and empty</text>
+<line x1="277" y1="155" x2="292" y2="155" fill="none" stroke="#175E75" stroke-width="2.2"/>
+<text x="298" y="158.5" font-size="9.45" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Token path</text>
+</svg>

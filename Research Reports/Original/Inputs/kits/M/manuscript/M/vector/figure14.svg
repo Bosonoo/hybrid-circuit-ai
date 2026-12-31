@@ -1,0 +1,83 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 138" width="960" height="279">
+<title>Figure 14</title><desc>Adjusted positions at a displacement of one fourteenth. Digits label their own points. Each cross denotes the nominal omitted level. The allowed levels on opposite sides of an interior omission move toward it.</desc>
+<text x="75" y="12" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="75" y1="19" x2="75" y2="126" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="137.7126" y="12" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="137.7126" y1="19" x2="137.7126" y2="126" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="200.4252" y="12" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<line x1="200.4252" y1="19" x2="200.4252" y2="126" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="263.1378" y="12" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<line x1="263.1378" y1="19" x2="263.1378" y2="126" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="325.8504" y="12" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<line x1="325.8504" y1="19" x2="325.8504" y2="126" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="388.563" y="12" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="388.563" y1="19" x2="388.563" y2="126" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="451.2756" y="12" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">6</text>
+<line x1="451.2756" y1="19" x2="451.2756" y2="126" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="1" y="39.4" font-size="10.05" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Omit  4</text>
+<line x1="75" y1="36" x2="451.2756" y2="36" fill="none" stroke="#B5C7CC" stroke-width="0.56"/>
+<line x1="75" y1="36" x2="75" y2="36" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="75" cy="36" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="75" y="39.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="137.7126" y1="36" x2="142.1921" y2="36" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="142.1921" cy="36" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="142.1921" y="39.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="200.4252" y1="36" x2="209.3841" y2="36" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="209.3841" cy="36" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="209.3841" y="39.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">2</text>
+<line x1="263.1378" y1="36" x2="276.5762" y2="36" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="276.5762" cy="36" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="276.5762" y="39.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">3</text>
+<line x1="388.563" y1="36" x2="370.6451" y2="36" fill="none" stroke="#245A8A" stroke-width="2.28"/>
+<circle cx="370.6451" cy="36" r="8" fill="#245A8A" stroke="#245A8A" stroke-width="1"/>
+<text x="370.6451" y="39.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="451.2756" y1="36" x2="437.8372" y2="36" fill="none" stroke="#245A8A" stroke-width="2.28"/>
+<circle cx="437.8372" cy="36" r="8" fill="#245A8A" stroke="#245A8A" stroke-width="1"/>
+<text x="437.8372" y="39.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">6</text>
+<line x1="322.8504" y1="33" x2="328.8504" y2="39" fill="none" stroke="#A04622" stroke-width="1.5"/>
+<line x1="322.8504" y1="39" x2="328.8504" y2="33" fill="none" stroke="#A04622" stroke-width="1.5"/>
+<text x="1" y="79.4" font-size="10.05" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Omit  5</text>
+<line x1="75" y1="76" x2="451.2756" y2="76" fill="none" stroke="#B5C7CC" stroke-width="0.56"/>
+<line x1="75" y1="76" x2="75" y2="76" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="75" cy="76" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="75" y="79.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="137.7126" y1="76" x2="142.1921" y2="76" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="142.1921" cy="76" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="142.1921" y="79.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="200.4252" y1="76" x2="209.3841" y2="76" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="209.3841" cy="76" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="209.3841" y="79.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">2</text>
+<line x1="263.1378" y1="76" x2="276.5762" y2="76" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="276.5762" cy="76" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="276.5762" y="79.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">3</text>
+<line x1="325.8504" y1="76" x2="343.7683" y2="76" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="343.7683" cy="76" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="343.7683" y="79.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">4</text>
+<line x1="451.2756" y1="76" x2="437.8372" y2="76" fill="none" stroke="#245A8A" stroke-width="2.28"/>
+<circle cx="437.8372" cy="76" r="8" fill="#245A8A" stroke="#245A8A" stroke-width="1"/>
+<text x="437.8372" y="79.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">6</text>
+<line x1="385.563" y1="73" x2="391.563" y2="79" fill="none" stroke="#A04622" stroke-width="1.5"/>
+<line x1="385.563" y1="79" x2="391.563" y2="73" fill="none" stroke="#A04622" stroke-width="1.5"/>
+<text x="1" y="119.4" font-size="10.05" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Omit  6</text>
+<line x1="75" y1="116" x2="451.2756" y2="116" fill="none" stroke="#B5C7CC" stroke-width="0.56"/>
+<line x1="75" y1="116" x2="75" y2="116" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="75" cy="116" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="75" y="119.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="137.7126" y1="116" x2="142.1921" y2="116" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="142.1921" cy="116" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="142.1921" y="119.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="200.4252" y1="116" x2="209.3841" y2="116" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="209.3841" cy="116" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="209.3841" y="119.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">2</text>
+<line x1="263.1378" y1="116" x2="276.5762" y2="116" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="276.5762" cy="116" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="276.5762" y="119.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">3</text>
+<line x1="325.8504" y1="116" x2="343.7683" y2="116" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="343.7683" cy="116" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="343.7683" y="119.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">4</text>
+<line x1="388.563" y1="116" x2="410.9603" y2="116" fill="none" stroke="#175E75" stroke-width="2.28"/>
+<circle cx="410.9603" cy="116" r="8" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<text x="410.9603" y="119.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="448.2756" y1="113" x2="454.2756" y2="119" fill="none" stroke="#A04622" stroke-width="1.5"/>
+<line x1="448.2756" y1="119" x2="454.2756" y2="113" fill="none" stroke="#A04622" stroke-width="1.5"/>
+</svg>

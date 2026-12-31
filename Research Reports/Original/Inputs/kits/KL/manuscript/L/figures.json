@@ -1,0 +1,916 @@
+{
+ "bands": {
+  "number": 1,
+  "height": 135,
+  "caption": "A change of content reverses the required read. Open endpoints exclude ties. For weight $q$ on row one, the two old margins are $7q/8 − 3/8$ and $1/2 − 7q/8$. A common BA write multiplies both by $7/8$, subtracts $1/8$ from the first and adds it to the second. For AB the signs reverse. The intervals shown are analytic, with labels rounded to three decimals."
+ },
+ "growth": {
+  "number": 2,
+  "height": 177,
+  "caption": "Two binary slots, two possible words and two rows. Holding $a = 1/2$ fixed makes the adaptive threshold constant. As the pre-write margin decreases, the precommitted threshold approaches zero and the ratio diverges. All points are computed from (10). The rightmost value compares $1/3$ with $1/129$. The example concerns possible banks, without fitting a model."
+ },
+ "positive": {
+  "number": 3,
+  "height": 212,
+  "caption": "All 53 positive increases over precommitment. Points with very similar values are separated vertically. The other 1,638 observations are exactly zero and omitted from this logarithmic axis. Both observations to the right of the criterion concern the same spelling.",
+  "observations": [
+   [
+    "both",
+    1,
+    8,
+    0,
+    0,
+    3.198286884304267e-06
+   ],
+   [
+    "both",
+    1,
+    10,
+    0,
+    0,
+    1.434883091837378e-07
+   ],
+   [
+    "both",
+    1,
+    10,
+    1,
+    0,
+    0.00038278404113760466
+   ],
+   [
+    "both",
+    1,
+    20,
+    1,
+    2,
+    0.0047666825788230584
+   ],
+   [
+    "both",
+    1,
+    31,
+    0,
+    1,
+    0.0018593761890763332
+   ],
+   [
+    "both",
+    1,
+    31,
+    1,
+    1,
+    0.0020578626202028645
+   ],
+   [
+    "both",
+    1,
+    41,
+    0,
+    1,
+    1.2044475109250763e-05
+   ],
+   [
+    "both",
+    1,
+    41,
+    1,
+    1,
+    0.0005301600197510738
+   ],
+   [
+    "both",
+    1,
+    43,
+    0,
+    0,
+    9.680659321718643e-05
+   ],
+   [
+    "local",
+    1,
+    8,
+    0,
+    0,
+    8.516674649532346e-05
+   ],
+   [
+    "local",
+    1,
+    8,
+    1,
+    1,
+    3.452037852997167e-05
+   ],
+   [
+    "local",
+    1,
+    20,
+    0,
+    2,
+    0.0012541053339589128
+   ],
+   [
+    "local",
+    1,
+    31,
+    0,
+    0,
+    0.0014110302048523143
+   ],
+   [
+    "local",
+    1,
+    31,
+    1,
+    0,
+    0.001330784571747525
+   ],
+   [
+    "local",
+    1,
+    39,
+    1,
+    1,
+    0.0006314647970772543
+   ],
+   [
+    "local",
+    1,
+    41,
+    0,
+    0,
+    0.0002316799753311127
+   ],
+   [
+    "local",
+    1,
+    41,
+    1,
+    0,
+    9.004395844651957e-05
+   ],
+   [
+    "both",
+    2,
+    4,
+    1,
+    0,
+    1.1473307732626594e-05
+   ],
+   [
+    "both",
+    2,
+    8,
+    0,
+    0,
+    5.3791442815853894e-06
+   ],
+   [
+    "both",
+    2,
+    8,
+    1,
+    1,
+    1.7017888347897068e-05
+   ],
+   [
+    "both",
+    2,
+    30,
+    1,
+    0,
+    1.2067577524883739e-06
+   ],
+   [
+    "both",
+    2,
+    41,
+    1,
+    0,
+    0.00012967637921146806
+   ],
+   [
+    "both",
+    2,
+    44,
+    1,
+    0,
+    0.0004488788575376584
+   ],
+   [
+    "both",
+    2,
+    44,
+    1,
+    1,
+    7.727933187417103e-06
+   ],
+   [
+    "both",
+    2,
+    47,
+    0,
+    1,
+    0.0686532930225474
+   ],
+   [
+    "both",
+    2,
+    47,
+    1,
+    0,
+    0.0723876072264278
+   ],
+   [
+    "local",
+    2,
+    0,
+    0,
+    1,
+    0.004996407284141301
+   ],
+   [
+    "local",
+    2,
+    1,
+    1,
+    0,
+    2.193125626516328e-05
+   ],
+   [
+    "local",
+    2,
+    8,
+    0,
+    0,
+    6.608672535400085e-05
+   ],
+   [
+    "local",
+    2,
+    10,
+    0,
+    1,
+    0.00012386352713408675
+   ],
+   [
+    "local",
+    2,
+    10,
+    1,
+    1,
+    8.970033595174605e-05
+   ],
+   [
+    "local",
+    2,
+    17,
+    1,
+    0,
+    0.0012765895061115716
+   ],
+   [
+    "local",
+    2,
+    20,
+    0,
+    2,
+    0.00206318539243244
+   ],
+   [
+    "local",
+    2,
+    31,
+    0,
+    1,
+    0.0005856307050224766
+   ],
+   [
+    "local",
+    2,
+    31,
+    1,
+    1,
+    0.0007365593105188693
+   ],
+   [
+    "local",
+    2,
+    41,
+    0,
+    0,
+    0.0038039443991433946
+   ],
+   [
+    "local",
+    2,
+    41,
+    1,
+    0,
+    0.000732707448409242
+   ],
+   [
+    "local",
+    2,
+    43,
+    0,
+    0,
+    0.002432702343423714
+   ],
+   [
+    "local",
+    2,
+    44,
+    1,
+    0,
+    0.007877029002167383
+   ],
+   [
+    "local",
+    2,
+    47,
+    0,
+    1,
+    0.0013314574304187092
+   ],
+   [
+    "both",
+    3,
+    8,
+    0,
+    0,
+    2.2338825313794354e-06
+   ],
+   [
+    "both",
+    3,
+    8,
+    1,
+    1,
+    5.118851143946563e-06
+   ],
+   [
+    "both",
+    3,
+    19,
+    0,
+    2,
+    0.0004582466107599044
+   ],
+   [
+    "both",
+    3,
+    19,
+    1,
+    2,
+    0.000453251769325462
+   ],
+   [
+    "both",
+    3,
+    31,
+    0,
+    0,
+    0.004885851972885622
+   ],
+   [
+    "both",
+    3,
+    31,
+    1,
+    0,
+    0.0033266996858019645
+   ],
+   [
+    "both",
+    3,
+    47,
+    0,
+    1,
+    0.00037533281607390163
+   ],
+   [
+    "local",
+    3,
+    8,
+    0,
+    0,
+    2.5389199247146404e-05
+   ],
+   [
+    "local",
+    3,
+    8,
+    1,
+    1,
+    1.1387104570324704e-05
+   ],
+   [
+    "local",
+    3,
+    20,
+    0,
+    2,
+    0.0021449199615550386
+   ],
+   [
+    "local",
+    3,
+    36,
+    0,
+    1,
+    8.621405374134553e-05
+   ],
+   [
+    "local",
+    3,
+    36,
+    1,
+    1,
+    0.0008878884016443881
+   ],
+   [
+    "local",
+    3,
+    47,
+    0,
+    1,
+    8.927056694747739e-05
+   ]
+  ]
+ },
+ "checkfit": {
+  "number": 1,
+  "title": "Matched initial conditions and final weights.",
+  "cols": [
+   0.6,
+   1.2,
+   1.2,
+   1.24,
+   1.24
+  ],
+  "heads": [
+   "Seed",
+   "Common start",
+   "Schedule",
+   "Simultaneous",
+   "Sequential"
+  ],
+  "data": [
+   [
+    "1",
+    "c4a64c8c9a",
+    "b94dc59096",
+    "ecf53a9e06",
+    "d0278c914b"
+   ],
+   [
+    "2",
+    "ca52e09a3c",
+    "c65b06ef53",
+    "b78308d848",
+    "b2da9e1569"
+   ],
+   [
+    "3",
+    "4a2e7374dd",
+    "5c63d91c54",
+    "9444f4dc7a",
+    "70a14cb1e9"
+   ]
+  ],
+  "note": "First ten SHA-256 digits. The archive supplies full digests and the identical input tensor hash."
+ },
+ "u": {
+  "number": 2,
+  "title": "Uniform critical fractions at the actual old banks and their assigned word sets.",
+  "cols": [
+   2.16,
+   0.92,
+   1.12,
+   1.12,
+   1.02,
+   1,
+   1.03
+  ],
+  "heads": [
+   "Reader and seed",
+   "Eligible",
+   "One rival",
+   "Common",
+   "Equal",
+   "Higher",
+   "By ≥.01"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    "288",
+    "278",
+    "279",
+    "279",
+    "9",
+    "0"
+   ],
+   [
+    "Simultaneous 2",
+    "251",
+    "226",
+    "240",
+    "242",
+    "9",
+    "2"
+   ],
+   [
+    "Simultaneous 3",
+    "288",
+    "279",
+    "280",
+    "281",
+    "7",
+    "0"
+   ],
+   [
+    "Sequential 1",
+    "288",
+    "280",
+    "280",
+    "280",
+    "8",
+    "0"
+   ],
+   [
+    "Sequential 2",
+    "288",
+    "270",
+    "273",
+    "274",
+    "14",
+    "0"
+   ],
+   [
+    "Sequential 3",
+    "288",
+    "280",
+    "282",
+    "282",
+    "6",
+    "0"
+   ],
+   [
+    "All fits",
+    "1,691",
+    "1,613",
+    "1,634",
+    "1,638",
+    "53",
+    "2"
+   ]
+  ],
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "note": "One rival and Common refer to a selected optimum for F. Common counts witnesses whose active coordinates admit a jointly maximizing word. Equal and Higher compare exact adaptive and precommitted fractions. The last column counts a subset of Higher."
+ },
+ "actual": {
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "size": 9.8,
+  "number": 3,
+  "title": "Certified feasibility at the measured replacement rates, before the last question.",
+  "cols": [
+   2.1,
+   1,
+   0.94,
+   0.91,
+   1.12,
+   0.88,
+   1.14,
+   0.79
+  ],
+  "heads": [
+   "Reader and seed",
+   "Eligible",
+   "F safe",
+   "A safe",
+   "Survived",
+   "Fragile",
+   "A fails",
+   "Flip"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    "288",
+    "48",
+    "48",
+    "84",
+    "36",
+    "240",
+    "0"
+   ],
+   [
+    "Simultaneous 2",
+    "251",
+    "0",
+    "0",
+    "2",
+    "2",
+    "251",
+    "0"
+   ],
+   [
+    "Simultaneous 3",
+    "288",
+    "0",
+    "0",
+    "46",
+    "46",
+    "288",
+    "0"
+   ],
+   [
+    "Sequential 1",
+    "288",
+    "144",
+    "144",
+    "176",
+    "32",
+    "144",
+    "0"
+   ],
+   [
+    "Sequential 2",
+    "288",
+    "92",
+    "92",
+    "127",
+    "35",
+    "196",
+    "0"
+   ],
+   [
+    "Sequential 3",
+    "288",
+    "96",
+    "96",
+    "117",
+    "21",
+    "192",
+    "0"
+   ],
+   [
+    "All fits",
+    "1,691",
+    "380",
+    "380",
+    "552",
+    "172",
+    "1,311",
+    "0"
+   ]
+  ],
+  "note": "F safe and A safe require a positive margin against every allowed update with the measured rates. Survived measures the bank actually produced. Fragile counts survivors that could fail under another content mixture. Flip counts F strictly excluded and A strictly accessible."
+ },
+ "crossnames": {
+  "number": 4,
+  "title": "Uniform thresholds and losses pooled over the four additional messages.",
+  "cols": [
+   2.1,
+   1,
+   0.95,
+   0.9,
+   1,
+   1.15,
+   1,
+   1.09,
+   0.92
+  ],
+  "heads": [
+   "Reader and seed",
+   "Eligible",
+   "Strict",
+   "≥.01",
+   "Lost",
+   "Rescued",
+   "Spells",
+   "Actions",
+   "Joint"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    "1,152",
+    "23",
+    "1",
+    "995",
+    "9",
+    "0",
+    "864",
+    "0"
+   ],
+   [
+    "Simultaneous 2",
+    "1,012",
+    "31",
+    "3",
+    "1,009",
+    "2",
+    "0",
+    "576",
+    "0"
+   ],
+   [
+    "Simultaneous 3",
+    "1,152",
+    "40",
+    "1",
+    "1,033",
+    "16",
+    "0",
+    "864",
+    "0"
+   ],
+   [
+    "Sequential 1",
+    "1,148",
+    "28",
+    "0",
+    "812",
+    "4",
+    "264",
+    "864",
+    "169"
+   ],
+   [
+    "Sequential 2",
+    "1,152",
+    "56",
+    "0",
+    "765",
+    "2",
+    "300",
+    "864",
+    "300"
+   ],
+   [
+    "Sequential 3",
+    "1,148",
+    "29",
+    "2",
+    "675",
+    "7",
+    "384",
+    "1,152",
+    "384"
+   ],
+   [
+    "Total",
+    "6,764",
+    "207",
+    "7",
+    "5,289",
+    "40",
+    "948",
+    "5,184",
+    "853"
+   ]
+  ],
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "size": 9.4,
+  "note": "Each reader has 1,152 trials. Strict and ≥.01 count threshold increases among the eligible cases. Lost and rescued refer to the period before the question. The last three columns use all cases after the question, with the true action and query outputs."
+ },
+ "behavior": {
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "size": 9.8,
+  "number": 5,
+  "title": "Frozen model responses after the question. Each row contains 288 trials.",
+  "cols": [
+   2.1,
+   0.94,
+   0.95,
+   1.13,
+   1,
+   1,
+   1,
+   0.9
+  ],
+  "heads": [
+   "Reader and seed",
+   "Plain",
+   "Delay",
+   "Reword",
+   "Early",
+   "Intent",
+   "Joint",
+   "Six"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    "288",
+    "48",
+    "62",
+    "0",
+    "216",
+    "0",
+    "0"
+   ],
+   [
+    "Simultaneous 2",
+    "222",
+    "0",
+    "45",
+    "216",
+    "72",
+    "0",
+    "0"
+   ],
+   [
+    "Simultaneous 3",
+    "287",
+    "0",
+    "63",
+    "72",
+    "72",
+    "0",
+    "0"
+   ],
+   [
+    "Sequential 1",
+    "287",
+    "168",
+    "108",
+    "72",
+    "216",
+    "96",
+    "0"
+   ],
+   [
+    "Sequential 2",
+    "285",
+    "92",
+    "52",
+    "144",
+    "144",
+    "24",
+    "0"
+   ],
+   [
+    "Sequential 3",
+    "288",
+    "94",
+    "76",
+    "72",
+    "144",
+    "48",
+    "0"
+   ],
+   [
+    "All fits",
+    "1,657",
+    "402",
+    "406",
+    "576",
+    "864",
+    "168",
+    "0"
+   ]
+  ],
+  "note": "First three columns score the spelling head alone. Remaining columns concern delayed trials. Intent requires every action to be correct and confident. Joint also requires the final spelling. Six counts groups with all three questions on both reversals passing Joint, out of 48 per fit."
+ }
+}

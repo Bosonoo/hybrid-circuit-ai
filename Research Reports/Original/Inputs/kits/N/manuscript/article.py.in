@@ -1,0 +1,363 @@
+"""Build an offline, text-editable HTML article, with MathML and inline SVG."""
+from html import escape
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import sys
+
+HOME = Path(__file__).resolve().parent
+sys.path.insert(0, str(HOME))
+import vector
+
+RULES = """
+:root{color-scheme:light;--text:#1a252d;--muted:#465967;--hair:#bcc9cf;--accent:ACC;--pale:PALE}
+body{margin:0;background:#fff;color:var(--text);font:19px/1.56 Cambria,Constantia,"Times New Roman",serif;
+     -webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums tabular-nums}
+a{color:var(--accent);text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover,a:focus{background:var(--pale);color:var(--text)}
+h1,h2,h3,h4,h5,figcaption,caption,.note,pre{break-after:avoid}
+h1,h2,h3,h4{color:#101d25;font-weight:650;line-height:1.22}
+h1{font-size:2.17em;letter-spacing:-.028em;margin:.62em 0 .18em}
+h2{font-size:1.5em;letter-spacing:-.016em;margin:1.55em 0 .76em}
+h3{font-size:1.15em;margin:1.17em 0 .52em;color:var(--accent)}
+h4{font-size:1em;margin:1.1em 0 .24em}
+h1+h2,h2+h3,h3+h4{margin-top:.7em}
+p{margin:0 0 .86em;orphans:3;widows:3}
+small,.meta,table,.note,nav,.label,.index,footer,.side,strong.num,.pagejump{font-family:Calibri,Arial,sans-serif}
+header,footer{font-family:Calibri,Arial,sans-serif;display:flex;gap:1em;justify-content:space-between;
+    flex-wrap:wrap;font-size:.88em;font-weight:600;color:var(--accent);line-height:1.2}
+header{padding:0 0 .9em;border-bottom:2px solid var(--accent)}
+footer{padding-top:1.2em;border-top:1px solid var(--hair);margin:2em 0 3em}
+header span{font-weight:400;color:var(--muted)}
+main{max-width:770px;min-width:0;margin:0 auto;padding:38px 32px 22px}
+section{min-width:0;display:flow-root;scroll-margin-top:1.9rem}
+.subtitle{font-size:1.28em;line-height:1.36;color:var(--accent);margin-bottom:.68em}
+.abstract{font-size:.99em;padding-left:1.2em;border-left:2px solid var(--accent)}
+.meta,.note{font-size:.89em;line-height:1.4;color:var(--muted)}
+.note{margin:.33em 0 .82em}
+a.cite{font-size:.94em;text-decoration:none}
+pre{font: .85em/1.5 Consolas,monospace;color:#192f3c;background:#f1f5f6;padding:.8em;overflow:auto}
+code{font: .895em/1.4 Consolas,monospace}
+hr{border:0;border-top:1px solid var(--hair);margin:1.22em 0}
+.pagejump{margin:1.5em 0 .8em;font-size:.8em;color:var(--muted);font-weight:400}
+.pagejump a{color:var(--muted);text-decoration:none}
+.pagejump a:hover{text-decoration:underline}
+.pagejump span{margin-left:.6em}
+.pagejump+h2,.pagejump+h3{margin-top:.5em}
+math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1em}
+.math{white-space:nowrap;display:inline;max-width:100%}
+.eq{font-size:1.1em;display:flex;min-height:2.1em;gap:1em;align-items:center;
+    line-height:1.35;overflow:auto;margin:.92em .12em 1.1em;padding:.28em .12em;break-inside:avoid}
+.eq>span{font-size:.88em;color:var(--muted);white-space:nowrap}
+.eq>div{margin:auto;min-width:max-content}
+.eq:has(.row) {font-variant-numeric:normal}
+.eq.long{font-size:.985em}
+.eq .row{display:block;text-align:center;margin:.23em 0}
+.eq math{math-style:normal}
+figure{margin:1.28em 0 1.48em;break-inside:avoid}
+svg{width:100%;height:auto;overflow:visible;display:block;margin:0 auto .66em;min-width:530px}
+figcaption,caption{font-size:.95em;line-height:1.42;color:#192934;text-align:left;margin:.82em 0 .35em}
+caption{font-size:1.07em;font-family:Cambria,Constantia,serif;caption-side:top;margin-bottom:.64em}
+.frame{overflow-x:auto;max-width:100%;padding-right:1px}
+table{border-collapse:collapse;font-size:.863em;width:100%;line-height:1.3}
+th,td{padding:.45em .54em;border-bottom:1px solid #ced9dc;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--accent);color:white;font-weight:600;border-bottom:1.6px solid var(--accent)}
+tbody th{font-weight:400}
+tbody tr:nth-child(even){background:#f5f8f9}
+tbody tr.bold{background:var(--pale)}
+tr.bold td,tr.bold th{font-weight:700}
+tbody tr:hover{background:var(--pale)}
+td+td,th+td{border-left:1px solid #d9e0e3}
+.table{break-inside:avoid;margin:1.3em 0}
+.num{font-weight:700;display:inline-block;width:1.66em;color:var(--accent);margin-left:-1.66em}
+.item{padding-left:1.66em}
+.ref{display:grid;grid-template-columns:2.5em 1fr;font-size:.937em;margin:.65em 0 1.13em;
+     line-height:1.42;break-inside:avoid;scroll-margin-top:2.3em}
+.ref:target{background:var(--pale)}
+.ref .index{color:var(--accent);font-weight:600}
+.ref .jump{font-family:Calibri,Arial,sans-serif;font-size:.953em;margin-top:.1em;display:inline-block;overflow-wrap:anywhere}
+.ref i{color:var(--muted)}
+nav details{display:none}
+nav{display:block;border-bottom:1px solid var(--hair);font-size:.9em;line-height:1.4;padding:.84em 0}
+summary{cursor:pointer;font-weight:bold;color:var(--accent)}
+nav a{display:block;padding:.16em 0;line-height:1.22;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav div{margin:.65em 0 0 .35em}
+@media(min-width:1220px){body{max-width:1400px;margin:auto;display:grid;grid-template-columns:246px minmax(0,1fr) 7vw}
+nav{position:sticky;top:0;margin:0;padding:35px 0 14px 25px;max-height:90vh;overflow:auto;border-bottom:0;
+font-size:.81em;line-height:1.28}
+nav a{padding:.25em 0} main{width:auto;margin-left:2vw}}
+@media(max-width:1219px){nav details{display:block}nav .wide{display:none}nav{max-width:770px;margin:auto;padding:1.15em 32px .85em}
+nav div{max-height:30vh;overflow:auto}main{padding-top:26px}}
+@media(max-width:570px){body{font-size:17.2px}main,nav{padding-left:18px;padding-right:18px}
+main{max-width:calc(100% - 36px)}h1{font-size:1.85em}.subtitle{font-size:1.19em}
+header{font-size:.85em}.pagejump{margin-top:.4em}.abstract{padding-left:.77em}
+p{overflow-wrap:anywhere}.math{display:inline-block;vertical-align:middle;overflow-x:auto;overflow-y:hidden;padding:.17em 0}
+figcaption{margin-top:.4em}.eq{font-size:1em}.ref{grid-template-columns:2em minmax(0,1fr)}}
+@media print{body{display:block;font-size:11pt;color:#000} main{width:100%;max-width:none;padding:0;margin:0}
+nav,.pagejump,footer{display:none}pre{white-space:pre-wrap} .eq,.frame{overflow:visible}svg{min-width:0}
+table{font-size:9pt}thead th{color:black;background:#eee}figure,.table,.eq,.ref{break-inside:avoid}
+h1{font-size:22pt}h2{font-size:16pt}a{color:#233d46;text-decoration:none}@page{margin:20mm}}
+"""
+
+
+def scripts(s, display=False):
+    """Parse the restricted inline math syntax used in this distribution."""
+    def elem(source):
+        nodes = []
+        cursor = 0
+        while cursor < len(source):
+            if source[cursor:cursor+2] == "||":
+                end = source.index("||", cursor+2)
+                top, base = source[cursor+2:end].split("::")
+                nodes.append(f"<mfrac>{elem(top)}{elem(base)}</mfrac>")
+                cursor = end+2
+                continue
+            c = source[cursor]
+            cursor += 1
+            if c in "^_" and source[cursor] == "{":
+                close, depth = cursor, 1
+                while depth:
+                    close += 1
+                    depth += (source[close] == "{") - (source[close] == "}")
+                suffix = elem(source[cursor+1:close])
+                tag = "msub" if c == "_" else "msup"
+                left = nodes.pop()
+                if tag == "msup" and left.startswith("<msub>"):
+                    nodes.append("<msubsup>"+left[6:-7]+suffix+"</msubsup>")
+                else:
+                    nodes.append(f"<{tag}>{left}{suffix}</{tag}>")
+                cursor = close+1
+                continue
+            if c == " ":
+                z = cursor
+                while cursor < len(source) and source[cursor] == " ":
+                    cursor += 1
+                if cursor > z:
+                    nodes.append(f'<mspace width="{min(2.5,(cursor-z+1)*.21):.2f}em"/>')
+                elif z>1 and cursor<len(source) and source[z-2] not in "−+-<>=,≠∼≈≤≥×·/" and source[cursor] not in "−+-<>=,≠∼≈≤≥×·/":
+                    nodes.append('<mspace width="0.14em"/>')
+                continue
+            v = re.match(r"(?:max|min|inf|sup|binom|cosh|argmax|log|conv|tanh|sgn|med|mod|lim|Var|feedback|fix|down|out|exp|supp|vert|sqrt|cos|sin|gcd|rank|softplus|norm|ln|ReLU|SiLU|softmax)(?![a-zA-Z])", source[cursor-1:])
+            if v:
+                nodes.append(f'<mi mathvariant="normal">{v[0]}</mi>')
+                cursor += len(v[0])-1
+                continue
+            t = re.match(r'(?:Simultaneous|Sequential|for|where|every|if|index|indices|subject|to|otherwise|case|and|with|row|one|two|by|all|or|at|least|on|points|given|in|else|only|when|place|command|first|second|rule|control|margin|true|other|step|both|odds|inverse|regular|mean|label|state|end|any|no|ties|arm|noise|joint|threshold|target|table|rate|correct|trained|start|loss|fixed|query|decoder|matches|preserve|wrong|each|some|dominates|whenever|selections|more|the|three|choose|covering|point|chosen|family|number|orbits|outside|site|sufficiently|large)(?![a-zA-Z])', source[cursor-1:])
+            if t:
+                nodes.append("<mtext> "+t[0]+" </mtext>")
+                cursor += len(t[0])-1
+                continue
+            if c.isdigit() and c.isascii() or c == "." and source[cursor:cursor+1].isdecimal():
+                number = re.match(r"(?:[0-9]*[.])?[0-9]+",source[cursor-1:])[0]
+                nodes.append("<mn>"+number+"</mn>")
+                cursor += len(number)-1
+            elif c.isalpha() or c in "ℝℕ∞∅ₙ":
+                nodes.append("<mi>"+c+"</mi>")
+            elif c in "′″⋆" and nodes and c != "⋆":
+                nodes.append("<mrow>"+nodes.pop()+"<mo form=\"postfix\">"+c+"</mo></mrow>")
+            elif c == "√":
+                match = re.match(r"[0-9]+|\([^()]*\)",source[cursor:])
+                if match:
+                    nodes.append("<msqrt>"+elem(match[0])+"</msqrt>")
+                    cursor += len(match[0])
+                elif cursor < len(source) and source[cursor].isalpha():
+                    nodes.append("<msqrt><mi>"+source[cursor]+"</mi></msqrt>")
+                    cursor += 1
+                else:
+                    nodes.append("<mo>√</mo>")
+            elif c == "−":
+                nodes.append("<mo>−</mo>")
+            elif c == "∑":
+                nodes.append('<mo largeop="false">∑</mo>')
+            else:
+                nodes.append("<mo>"+escape(c)+"</mo>")
+        return "<mrow>"+"".join(nodes)+"</mrow>"
+    token = "block" if display else "inline"
+    return f'<math xmlns="http://www.w3.org/1998/Math/MathML" display="{token}">{elem(s)}</math>'
+
+class Report:
+    def __init__(self, folder):
+        self.folder = folder
+        def get(file):
+            return json.loads((folder/(file+".json")).read_bytes())
+        self.meta, self.refs, self.figures = map(get, ("paper","references","figures"))
+        self.numbers = {}
+        self.used = []
+        self.toc = []
+
+    def rich(self, raw):
+        atoms = {}
+        def add(x):
+            token = "¤"+str(len(atoms))+"¤"
+            atoms[token] = x
+            return token
+
+        def cit(m):
+            out = []
+            for k in m[1].replace("@","").replace(" ","").split(","):
+                i = self.numbers.setdefault(k,len(self.numbers)+1)
+                out.append(f'<a class="cite" title="{escape(self.refs[k]["title"])}" href="#ref-{k}">{i}</a>')
+            return add("["+", ".join(out)+"]")
+
+        def ref(m):
+            url = m[2]
+            title = escape(m[1])
+            dest = url if url != "#home" else "#p1"
+            return add(f'<a href="{escape(dest)}">{title}</a>')
+        s = re.sub(r"\[(@[\w\-, @]+)\]", cit, str(raw))
+        s = re.sub(r"\[([^\]]+)\]\(((?:https://|#)[^\s)]+)\)", ref, s)
+        s = re.sub(r"\$([^$]+)\$", lambda m:add('<span class="math">'+scripts(m[1])+"</span>"),s)
+        s = re.sub(r"\x60([^\x60]+)\x60",lambda m:add("<code>"+escape(m[1])+"</code>"),s)
+        s = re.sub(r"\*\*([^*]+)\*\*",r"<strong>\1</strong>",escape(s))
+        for k,v in atoms.items():
+            s = s.replace(k,v)
+        return s
+
+    def table(self, key):
+        table = self.figures[key]
+        num = table["number"]
+        header = "".join(f'<th scope="col">{self.rich(h)}</th>'for h in table["heads"])
+        body = []
+        for j, row in enumerate(table["data"],1):
+            css = ' class="bold"' if j in table.get("bold",[]) else ""
+            assert len(row) == len(table["heads"])
+            body.append(f'<tr{css}><th scope="row">{self.rich(row[0])}</th>'+
+                        "".join(f"<td>{self.rich(t)}</td>" for t in row[1:])+"</tr>")
+        note = self.rich(table.get("note",""))
+        title = self.rich(table["title"])
+        return (f'<div id="tab{num}" class="table"><div class="frame"><table><caption>'
+                f'<b>Table {num}.</b> {title}</caption><thead><tr>{header}</tr></thead>'
+                '<tbody>'+"".join(body)+f'</tbody></table></div><p class="note">{note}</p></div>')
+
+    def illustration(self,name):
+        cfg = self.figures[name]
+        num = cfg["number"]
+        xml = vector.draw(name,cfg,self.meta)
+        caption = self.rich(cfg["caption"])
+        return (f'<figure id="fig{num}"><div class="frame">{xml}</div>'
+                f'<figcaption><b>Figure {num}.</b> {caption}</figcaption></figure>')
+
+    def reference(self, key):
+        data = self.refs[key]
+        i = self.numbers[key]
+        self.used.append(key)
+        names = escape(", ".join(data["authors"]))
+        if not names.endswith("."):
+            names += "."
+        title, pub, url = [escape(data[k]) for k in ("title","pub","url")]
+        if not title.endswith(("!","?", ".")):
+            title += "."
+        brief = data.get("short",data["url"].removeprefix("https://"))
+        return (f'<div class="ref" id="ref-{key}"><span class="index">[{i}]</span>'
+                f'<div>{names} ({data["year"]}). {title} <i>{pub}.</i><br>'
+                f'<a class="jump" href="{url}">{escape(brief)}</a></div></div>')
+
+    def unit(self, t, page):
+        if t == "---":
+            return "<hr>"
+        if t.startswith("#"):
+            a, b = t.split(" ",1)
+            if len(a) == 2 and "continued" not in b:
+                self.toc.append((page, b))
+            title = self.rich(b).replace(" | ","<br>")
+            return f"<h{len(a)}>{title}</h{len(a)}>"
+        if t.startswith("::"):
+            label, value = t.split(" ",1)
+            if label == "::tab":
+                return self.table(value)
+            if label == "::fig":
+                return self.illustration(value)
+            if label == "::code":
+                return "<pre>"+"\n".join(map(escape,value.split(" / ")))+"</pre>"
+            if label == "::enumerate":
+                tag, body = value.split(" ",1)
+                return f'<p class="item"><strong class="num">{tag}</strong>{self.rich(body)}</p>'
+            if label == "::refs":
+                a,b = value.split("-")
+                return "\n".join(self.reference(k) for k in list(self.numbers)[int(a)-1:int(b)])
+            if label == "::spacing":
+                return ""
+            if label == "::eq":
+                tag, body = value.split(" ",1)
+                rows = "".join('<div class="row">'+scripts(row, True)+"</div>" for row in body.split(" // "))
+                anchor, number = ("", "") if tag == "-" else (f' id="eq{tag}"',f"<span>({tag})</span>")
+                style = "eq long" if max(len(s) for s in body.split(" // ")) >= 80 else "eq"
+                return f'<div{anchor} class="{style}"><div>{rows}</div>{number}</div>'
+            kind = {"::abstract":"abstract", "::author":"meta","::subtitle":"subtitle","::small":"meta"}[label]
+            return f'<p class="{kind}">{self.rich(value)}</p>'
+        return "<p>"+self.rich(t)+"</p>"
+
+    def compile(self):
+        entries = (self.folder/"body.md").read_text("utf8").strip().split("<!-- page ")
+        assert entries[0] == ""
+        out = []
+        for i, content in enumerate(entries[1:],1):
+            top,text = content.split("-->",1)
+            title = top.split(" | ")[0].strip()
+            blocks = re.split(r"\n\s*\n",text.strip())
+            jump = (f'<div class="pagejump"><a href="#contents">↑ Contents</a>'
+                    f'<span>PDF p. {i}</span></div>') if i > 1 else ""
+            out.append(f'<section id="p{i}" aria-label="{escape(title)}">{jump}')
+            for b in blocks:
+                out.append(self.unit(" ".join(s.strip() for s in b.splitlines()),i))
+            out.append("</section>")
+        assert set(self.refs) == set(self.numbers) and list(self.numbers) == self.used
+        if (self.folder/"layout.json").exists():
+            assert self.numbers == json.loads((self.folder/"layout.json").read_bytes())["references"]
+        m = self.meta
+        toc = '<a href="#p1">Abstract</a>'+"".join(f'<a href="#p{n}">{escape(t)}</a>' for n,t in self.toc)
+        note = escape(m["base"]+m["commit"]+m["project"])
+        css = RULES.replace("ACC",m["accent"]).replace("PALE",m["pale"])
+        return (f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'
+                '<meta name="viewport" content="width=device-width,initial-scale=1">'
+                '<meta name="referrer" content="no-referrer">'
+                '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'; base-uri \'none\'">'
+                f'<title>{escape(m["title"])}</title><style>{css}</style></head><body>\n'
+                f'<nav id="contents"><div class="wide"><strong>Contents</strong>{toc}</div><details><summary>Contents</summary><div>{toc}</div></details></nav>'
+                f'<main><header>{escape(m["series"])}<span>{escape(m["date"])}</span></header>\n'
+                +"\n".join(out)+f'\n<footer><a href="#p1">Back to the abstract</a>'
+                f'<a href="{note}">Evidence at {m["commit"][:12]}</a>'
+                '<span>Manuscript for author review</span></footer></main></body></html>\n')
+
+
+class Audit(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.targets = set()
+        self.ids = set()
+        self.external = set()
+        self.tags = []
+    def handle_starttag(self, tag, attrs):
+        assert tag not in {"script","iframe","img","form","object","embed"}
+        a = dict(attrs)
+        assert not any(k.startswith("on") for k in a)
+        if "id" in a:
+            assert a["id"] not in self.ids, a["id"]
+            self.ids.add(a["id"])
+        if tag == "a":
+            if a["href"].startswith("#"):
+                self.targets.add(a["href"][1:])
+            else:
+                assert a["href"].startswith("https://")
+                self.external.add(a["href"])
+        if tag not in ("hr","meta","br"):
+            self.tags.append(tag)
+    def handle_endtag(self,tag):
+        assert self.tags.pop() == tag, tag
+
+
+def main(folder):
+    vector.main(folder)
+    text = Report(folder).compile()
+    check = Audit()
+    check.feed(text)
+    assert not check.tags and check.targets <= check.ids, check.targets-check.ids
+    print("Unique anchors", len(check.ids), "targets",len(check.targets),"external",len(check.external))
+    (folder/"article.html").write_text(text,"utf8",newline="\n")
+
+
+if __name__ == "__main__":
+    main(HOME/sys.argv[1])

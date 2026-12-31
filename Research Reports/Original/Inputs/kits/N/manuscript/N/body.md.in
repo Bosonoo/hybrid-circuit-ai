@@ -1,0 +1,939 @@
+<!-- page Abstract | 1.55 | 1.09 -->
+
+# Sharp entropy ceilings between | powers of the alphabet
+
+::subtitle Product measures, probability ranks and shallow halfspaces
+
+::author Author and affiliation pending   ·   Research manuscript with proofs and a verification package
+
+### Abstract
+
+::abstract Let $n$ independent letters have arbitrary laws on $q$ symbols. At most $M$ words may have probability at least the source-weighted geometric mean. How large can the entropy be? For each fixed $q$ we give an **exact finite list of extremal values** valid for all sufficiently large $d=n−⌊log_{q} M⌋$, with no restriction on the growth of $M$. For $q≥3$ it suffices to give each site a set of preferred symbols and use one common penalty for leaving it. For bits three families are needed. Their positive costs can be taken from the sets {1}, {1/2, 1} and {1/3, 2/3, 1}. For $M≥d^{2}$ the sharp binary lower limit of the entropy exponential divided by $e d M$ is $e/864^{1/4}$, compared with a limit of one after normalization by $e(q−1)d M$ for larger alphabets. The same extremum describes entropy at a given upper bound on halfspace depth in a product of simplices. We prove the result by tilting to give half the probability to the selected words. A gap near the cutoff forces a Poisson limit. A separate integer argument resolves perturbations smaller than the leading approximation.
+
+::small **Keywords**   Probability ranks, Shannon entropy, exponential tilting, halfspace depth, product measures, Poisson approximation
+
+---
+
+### A distinction at the cutoff
+
+If four independent bits each have probability 0.249 of being one, just one word is as probable as the source-weighted geometric mean. At 0.250, five words qualify. Entropy varies continuously through this jump. A sharp bound under a count constraint therefore concerns a supremum, and attaining it is a separate issue.
+
+The result below allows different probabilities at every site. Its large-parameter condition concerns the number of powers of the alphabet separating the cap from all words. We do not know the first value of this parameter for which the formulas are valid. Every finite computation is reported separately from that eventual guarantee.
+
+::small [Main results](#p2)   ·   [Halfspace formulation](#p7)   ·   [Proof strategy](#p9)   ·   [Bibliography](#ref-shan)
+
+<!-- page 1   The counting problem -->
+
+## 1   Counting words above a probability level
+
+Let $P=∏_{i=1}^{n} P_{i}$ be a product probability on $n$ letters. Each letter has the same alphabet size $q≥2$. The laws may differ, vanish at some symbols or be deterministic. We use natural logarithms in entropy [@shan, @cover] and set $0 log 0=0$. Define
+
+::eq 1 H(P)=−∑_{x} P(x) log P(x),       m(P)=|{x : P(x)≥exp(−H(P))}|.
+
+Each word counts once and every tie counts. Equivalently we take the words whose self-information is at most its expectation. For $1≤M<q^{n}$ define
+
+::eq 2 U_{q}(n,M)=sup_{P : m(P)≤M} exp H(P),       r=⌊log_{q} M⌋,       d=n−r.
+
+We take $M$ integer. All limits below are at fixed $q$ with $d$ tending to infinity. The ambient dimension $n$ can grow arbitrarily quickly relative to $d$. The entropy ceiling in nats is the logarithm of (2).
+
+### 1.1   A useful way to specify a distribution
+
+Assign nonnegative costs $x_{ij}$ to the symbols $j$ at site $i$, with at least one zero at each site. A word costs the sum of its letters’ costs. For example, a pair of positive costs of 1/2 exactly reaches the threshold one. In the following auxiliary count such a pair **fails**. Write
+
+::eq 3 c(w)=∑_{i} x_{i,w_{i}},       F={w : c(w)<1},       Z(t)=∏_{i} ∑_{j} exp(−t x_{ij}), // V(x)=inf_{t≥0} exp(t) Z(t).
+
+Our lists give particular arrays $x$ with $|F|≤M$. The optimizing values are $V(x)$, which require only a one-dimensional minimization per array. At a positive finite optimizer the tilted mean cost is one. Raising the tilt slightly lowers that mean. This is how a strict auxiliary count can yield a law satisfying the inclusive condition in (1). Section 3 proves equality of the two optimization problems, even at a zero minimizing tilt.
+
+::fig tietwo
+
+### 1.2   The elementary bound goes the other way
+
+Summing the probabilities of the selected words gives $m(P)≤exp H(P)$. We ask for an upper bound on $exp H$ given an upper bound on $m$. Without product structure one can let a single word have probability just above uniform and all the other words have the same remaining probability. Only the first word qualifies while the entropy approaches $n log q$.
+
+<!-- page 1   The three binary constructions | 1.37 | 1.06 -->
+
+### 1.3   The binary result
+
+At a binary site one symbol is free. We give the cost of choosing the other one. Take $b$ sites with both symbols free and put
+
+::eq 4 h=n−b,       Q=⌊M/2^{b}⌋,       L_{2}(a)=1+a+a(a−1)/2.
+
+For each $0≤b≤r$ consider the following arrays on the remaining $h$ sites. The notation $L_{2}$ counts subsets of size at most two.
+
+::tab families
+
+Write $B(k,b)$ for (3) on row $k$ of the table. In row 1 every strictly passing subset of the remaining sites is empty. In row 2 the only extra passes are isolated sites of cost 1/2. Row 3 admits isolated sites of cost 1/3 or 2/3 and pairs of costs 1/3, 1/3. Equality at 1/3 plus 2/3 is deliberately excluded.
+
+**Theorem 1.** There exists an absolute integer $d_{2}$ such that for $d≥d_{2}$,
+
+::eq 5 U_{2}(n,M)=max {B(1,r), max_{0≤b≤r} B(2,b), max_{0≤b≤r} B(3,b)}.
+
+It suffices to take $b=r$ in row 1 since making an extra bit free can only increase $V$. The first value is explicit for $d>2$,
+
+::eq 6 B(1,r)=2^{r} d (d/(d−1))^{d−1}.
+
+In the other rows put $y=exp(−t/k)$. The quantities to minimize over $0<y≤1$ are, respectively,
+
+::eq 7 2^{b} y^{−2}(1+y)^{a}(1+y^{2})^{h−a}, // 2^{b} y^{−3}(1+y)^{a}(1+y^{2})^{z}(1+y^{3})^{h−a−z}.
+
+The third construction can be the strict winner, even as $d$ grows. Dropping the $z$ costs of 2/3 can give the right leading term and the wrong answer. We give an infinite sequence with an explicit asymptotic loss in Section 8. These assertions concern required **values**, without claiming uniqueness of the optimizing arrays.
+
+<!-- page 1   Larger alphabets | 1.96 | 1.14 -->
+
+### 1.4   More than two letters
+
+At each site select any $b_{i}$ symbols to cost zero and let the rest cost one. The strictly passing words form a Cartesian product of the selected symbols, called a box. Put $B=∏_{i} b_{i}$ and
+
+::eq 8 A(b)=inf_{0<y≤1} y^{−1} ∏_{i} [b_{i}+(q−b_{i})y].
+
+**Theorem 2.** For every fixed integer $q≥3$ there exists $d_{q}$ such that whenever $d≥d_{q}$,
+
+::eq 9 U_{q}(n,M)=max_{b : B≤M} A(b),       b_{i}∈{1,...,q}.
+
+Let $P_{q}(M)$ be the largest integer no greater than $M$ obtainable as a product of integers from 1 through $q$, with no restriction on their number. Uniformly as $d$ grows,
+
+::eq 10 U_{q}(n,M)=(1+o(1)) e (q−1) d P_{q}(M).
+
+If $M$ also tends to infinity then $P_{q}(M)/M$ tends to one. The use of $P_{q}$ in (10) does not justify restricting the finite maximum (9) to that volume. With three letters a smaller box can beat **every** box of volume $M$ by a ratio bounded away from one, even if $M$ itself is an available volume and $d$ tends to infinity.
+
+### 1.5   What changes with a third letter?
+
+For bits, a site contributing no penalty has either one or two free choices. Products of such numbers round an intermediate count down to a power of two. This can discard nearly half the budget. Allowing one or two exceptional site choices in a passing word can then be worth more than filling a smaller product.
+
+For $q≥3$ we can use $q$ and $q−1$ free letters on different sites. Their logarithms have irrational ratio. A relatively small number of intermediate sites makes the product approach a large prescribed cap from below. The improvement available to a multiple-exception construction is then too small to justify the loss it incurs elsewhere.
+
+Both theorems allow $M$ bounded. The constants $d_{q}$ are existence statements. No proof here treats arbitrary growth in $q$, and none of the numerical tables is used to fix a threshold for the theorems.
+
+<!-- page 2   Related work and earlier records | 1.92 | 1.14 -->
+
+## 2   The point of comparison
+
+### 2.1   Probability ranks and lattice counts
+
+Information-spectrum techniques in fixed-to-variable compression relate a code length to the rank of a word by probability [@kv]. Beirami and coauthors [@bti] use tilted families to characterize guesswork for independent and identically distributed characters. A tilt of a single source by a positive power preserves its ordering. The cutoff in (1) instead depends on the source, and the optimization includes heterogeneous sites. We ask how large the entropy can be if the entire initial segment down to that cutoff, ties included, is short.
+
+Barvinok and Hartigan [@bh] use maximum entropy to count points by constructing laws constant on the specified intersection of a polyhedron with a discrete set. Here the set is a halfspace in an encoded product. The exponential identity below weights the accepted words according to their distances from the boundary. We vary the halfspace itself subject to a cardinality constraint.
+
+### 2.2   Halfspaces and depth
+
+The relation between additive large deviations and halfspaces on the cube is classical. Dyer, Füredi and McDiarmid [@dfm] use random cube vertices to study a volume threshold. In Theorem 3.9, Gatzouras, Giannopoulos and Markoulakis [@ggm] compare entropy and depth regions on a truncated cube, with a logarithmic correction to the exponent under their size hypotheses. Such a correction suffices in many high-dimensional estimates but need not distinguish two count caps differing by a factor of two. Our extremal question is sensitive to precisely that factor.
+
+Friedland’s preprint [@logfree] uses a bounded separation of two rate levels and controls discrete caps visible from a patch of the outer surface in a lower bound for the number of facets. Brazitikos and Pafis [@atom, @bfacets] analyze discrete threshold arguments, including issues at the boundary and estimates for random facets. Pafis [@disc] bounds the probability mass of a small-depth region for discrete log-concave measures. Our optimization concerns the largest entropy of an individual point in such a region for the uniform measure on product vertices. Section 3 establishes that formulation directly, including faces with coordinates at zero.
+
+::small **Reading guide.** We prove the categorical probability estimates once, then use them for both alphabets. Only Section 7 needs the binary structure of a background sum. Section 8 treats the logarithmic phases of the binary answer. The numerical sections distinguish checks of the formula from bounds on its domain of validity.
+
+<!-- page 2   Earlier bounds and this extension | 1.96 | 1.14 -->
+
+### 2.3   What an exponential estimate leaves open
+
+Classical exponential bounds use the moment generating function [@cher]. Techniques for nonasymptotic lower tail estimates include those of Zhang and Zhou [@zz]. Keller and Klein [@kk] study local Chernoff inequalities, influence and Fourier weights for biased halfspaces. A separate problem for weighted sums of independent Bernoulli variables with **common** parameter $p$ asks for the probability of reaching the mean. Liu’s preprint [@liu] gives the lower bound $p$ for $0≤p≤1/3$. In (1) we count words, each with unit weight, while the self-information threshold uses their source probabilities. Neither statistic determines the other for heterogeneous laws.
+
+### 2.4   Earlier steps in this investigation
+
+The research archive contains a reverse exponential estimate for products [@sizepr, @scalepr] and an exact result at powers of the alphabet [@rankpr]. With $d>q/(q−1)$, the latter gives
+
+::eq 11 U_{q}(n,q^{n−d})=q^{n−d} (q−1)d (d/(d−1))^{d−1}.
+
+It applies at every such integer $d$. Its proof differs from the one here. The associated continuous comparison bounds $U$ at other caps without identifying an optimizing product. The case between powers already matters for bits. At $M=255$ two constructions can reverse their order when the length grows by one, as illustrated in Section 9.
+
+An intermediate analysis [@stairplan, @stair, @stairs] settles the binary problem for $M$ at most a fixed multiple of $n$, eventually in $n$, and gives an explicit range where the face (6) suffices. It selects between the first two rows of Table 1. At caps of order $n^{2}$ the third can be necessary. The uniform argument here uses a different choice of tilt to handle a deficit $d$ that is small relative to $n$.
+
+### 2.5   Scope of the contribution
+
+The results offered for review are the eventual finite lists in Theorems 1 and 2, the concentration argument behind them, and the phase and loss formulas. Exponential tilting, the information interpretation of the cube and the half-integrality of the vertex constraint used later are established ingredients. We give specific comparisons with close results rather than inferring priority from terminology or absence of a title match. The dated research records include the binary prediction [@trip], its proof [@binary] and the categorical question [@pplan].
+
+<!-- page 3   Three equivalent problems | 1.96 | 1.14 -->
+
+## 3   Entropy, halfspaces and exponential sums
+
+Represent a word by a tuple of $n$ unit coordinate vectors in $q$ dimensions. Their convex hull is a product of simplices. Write $p$ for a point of this product, with coordinate probabilities $p_{ij}$. Define
+
+::eq 12 h(p)=−∑_{i,j} p_{ij} log p_{ij},       D(p)=min_{J : p∈J} |J∩Ω|,
+
+where $Ω$ is the vertex set and $J$ ranges over closed affine halfspaces. Thus $D(p)/q^{n}$ is the halfspace depth under the uniform vertex law. Let $V^{*}$ denote the supremum of $V$ in (3) subject to $|F|≤M$.
+
+**Proposition 3.** At every size and proper positive cap,
+
+::eq 13 U_{q}(n,M) = sup_{p : D(p)≤M} exp h(p) = V^{*}.
+
+**Proof.** For the first inequality take $p$ to be the marginals of the product in (1). Assign each positive symbol its information cost, and use a finite number greater than $H(P)$ for every impossible symbol. Cost is affine on the product, equals $H(P)$ at $p$ and is at most $H(P)$ on exactly the qualifying vertices. Hence $D(p)≤m(P)$.
+
+Conversely, choose a witnessing halfspace through or containing $p$, oriented so that cost is smaller inside. Subtract the site minima. The resulting sum has nonnegative site costs with zeros and has mean at $p$ no greater than the threshold. Move the cutoff slightly upward without admitting a new vertex and divide the costs by this positive cutoff. This represents the same accepted vertices by $c<1$. Under the product with marginals $p$ the mean cost is now strictly less than one. Nonnegativity of relative entropy [@kl] against the product proportional to $exp(−tc)$ gives
+
+::eq 14 h(p) ≤ log Z(t)+t E_{p} c ≤ log Z(t)+t.
+
+Take the infimum to prove the second inequality. For the reverse inequality note that $t+log Z(t)$ grows to infinity and its derivative is one minus the current mean cost. Costs cannot be constant under a proper cap. At a minimizer $t_{*}≥0$ the mean is at most one. For $t>t_{*}$ it is strictly less than one since the derivative of that mean is minus the cost variance. The product with these tilted probabilities has information at most its mean only on words with cost strictly below one. Its entropy tends to $log V$ as $t$ decreases to $t_{*}$, including when $t_{*}=0$. This proves (13).
+
+<!-- page 3   Consequences and lower bounds | 1.96 | 1.14 -->
+
+### 3.1   Supremum and attainment
+
+For every proper cap the supremum in (13) is unattained by an actual source. At a feasible point the selected closed halfspace above admits exactly the same vertices if its threshold is raised slightly. In particular one can move $p$ a short distance toward the uniform point and still have $D≤M$. This strictly increases $h$ unless $p$ is uniform. In the source argument the uniform point cannot represent a feasible uniform source, as it qualifies every word. This proves nonattainment for sources, even in cases in which the depth problem itself admits the uniform point.
+
+The connection to a finite memory is through sampling. A point in the product of simplices represents a list of marginal symbol frequencies. One convex read of a collection of categorical rows can realize those frequencies exactly if their point lies in the convex hull of the rows. For independent uniform rows Hayakawa, Lyons and Oberhauser [@hlo] bound the sample size needed for enclosure with probability at least one half in terms of depth. With dimension $n(q−1)$ the product of that sample size and the depth lies between 1/2 and $3n(q−1)+1$. Equation (13) bounds the entropy of the marginal descriptions that can occur at a given small depth. Trained rows need not be independent or uniform.
+
+For example, if $exp h(p)$ exceeds the ceiling at $M$, every halfspace through $p$ contains at least $M+1$ vertices. In that uniform model the median enclosure sample size is then at most $(3n(q−1)+1)q^{n}/(M+1)$. This use requires an upper bound on the true ceiling. A finite grid of attainable values gives the opposite direction.
+
+### 3.2   Box estimates
+
+Set $a_{i}=(q−b_{i})/b_{i}$ and $S=∑_{i} a_{i}$. For admissible boxes $S≥d/(q−1)$. Differentiating (8) at its interior minimum gives
+
+::eq 15 ∑_{i} ||a_{i} y::1+a_{i} y|| = 1,          1/S ≤ y ≤ 1/(S−q+1).
+
+The expression is valid for $d$ sufficiently large. Expanding the sum of the logarithms gives $∑ log(1+a_{i} y)=1+O_{q}(1/S)$, and therefore
+
+::eq 16 A(b)=(1+O_{q}(1/S)) e S B.
+
+Using $r$ full sites and $d$ singleton sites gives $B=q^{r}$ and $S=(q−1)d$. In particular a competing value must be at least a constant times $Md$. A sharper lower comparison will cut down the possible arrays when $q≥3$.
+
+<!-- page 3   Strategy and the role of the alphabet | 1.96 | 1.14 -->
+
+### 3.3   Approaching the cap from below
+
+Suppose $q≥3$. For bounded $M$ we can realize the largest product $P_{q}(M)$ with a bounded number of nonsingleton sites. This gives $S=(q−1)d+O_{q,M}(1)$. For $M$ tending to infinity put $α=log_{q}(q−1)$, irrational by coprimality. The largest circular spacing among the fractional parts of $jα$, for $0≤j≤J$, tends to zero with $J$. Indeed, the pigeonhole principle gives a positive multiple with arbitrarily small nonzero distance to an integer. Successive multiples of this step, moving cyclically in one direction, give a finite mesh of at most that spacing.
+
+Choose $J=⌊min(√r,√d)⌋$. Some $0≤j≤J$ makes the fractional part of $log_{q} M−jα$ tend to zero from above or equal zero. Use $j$ sites with $q−1$ free letters and $⌊log_{q} M−jα⌋$ sites with $q$ free letters. Pad the rest with singletons. These numbers fit as $j≤d$ eventually. Then $B/M→1$ from below and $S/d→q−1$. This proves the lower estimate in (10) and the assertion about $P_{q}$. No rate for the circular spacings is needed.
+
+### 3.4   Plan of proof
+
+::enumerate 1. **Locate a gap.** Work with a nearly optimal array and choose a new tilt, generally different from the optimizing tilt. At this new tilt half of the probability must pass. Little probability can lie just below the threshold, or the word count would exceed the cap. We first control variance in terms of $d$ alone.
+
+::enumerate 2. **Identify the jumps.** On the scale $log d$ the gap forces a translated Poisson law. On the original scale a pivotal-letter argument controls the costs of the rare symbols. This produces a nearly flat product of ordinary choices and a positive integer $k$, the number of large deviations needed to reach the boundary.
+
+::enumerate 3. **Identify competitors.** Estimate the value after moving the tilt again. If $q≥3$ the comparison with the boxes above forces $k=1$. On bits we get $k≤3$. Equality forces concentration of the ordinary costs more tightly than the initial limit alone does.
+
+::enumerate 4. **Recover an exact inequality.** Integer feasibility and perturbation estimates exclude any strict improvement, even if the improvement divided by the leading value tends to zero. At $k=3$ a convex optimization over pair inequalities is the final step.
+
+<!-- page 4   A central gap | 1.96 | 1.14 -->
+
+## 4   Locating the probability gap
+
+We call a sequence **competitive** if $d→∞$, $|F|≤M$ and $V$ is at least $1−o(1)$ times the largest of the constructions in the relevant theorem. To prove eventual exactness by contradiction one would start with strict violations at every index. Further subsequences can be taken throughout. All constants under an order symbol may depend on the fixed $q$, and bounds derived along a subsequence are uniform over sites of each array in it.
+
+### 4.1   A tilt selected by probability
+
+At zero tilt $F$ has probability at most $q^{1−d}$. Its probability increases continuously and strictly to one since costs in $F$ are strictly below those outside and zero is achievable. Choose $t$ so this probability is one half. Write
+
+::eq 17 w_{ij}=t x_{ij},       Z_{i}=∑_{j} exp(−w_{ij}),       p_{ij}=exp(−w_{ij})/Z_{i}, // Π=exp(t)∏_{i} Z_{i},       Y=∑_{i} Y_{i},       L=log d.
+
+Here the $Y_{i}$ are independent, taking the cost $w_{ij}$ on selection of letter $j$ with probability $p_{ij}$. Let $m=|F|$. We have $F={Y<t}$ and $Π≥V≥c_{0} Md$ with $c_{0}>0$ by (16). Thus
+
+::eq 18 E[exp(Y−t) 1_{F}]=m/Π≤1/(c_{0}d).
+
+This single identity has two useful consequences. First, for any $ε>0$,
+
+::eq 19 Pr(t−(1−ε)L≤Y<t)≤d^{−ε}/c_{0}.
+
+Second, fix a site and a letter $j$. Suppose a word selects this letter and fails, but changing it to a specified cheaper letter at that site would make the word pass. The probability of this event is at most $m/Π$. The change is injective on these words and sends them into $F$. Every failing word has tilted mass at most $1/Π$. Different pivotal events can overlap. The bound is for each specified change.
+
+The interval in (19) occupies nearly one unit just below zero after dividing $Y−t$ by $L$. To extract a limit with a gap we must show that the scaled distributions stay tight, even when the ambient dimension grows much faster than any function of $d$.
+
+<!-- page 4   Bounding the variance | 1.96 | 1.14 -->
+
+### 4.2   A first bound using entropy
+
+Write $μ=E Y$, $σ^{2}=Var(Y)$ and $D=n log q−H_{t}$, the entropy deficit under the half-probability tilt. At a single site use probabilities proportional to $exp(−s w_{ij})$ as $s$ varies from zero to one. Differentiating its deficit gives $s Var_{s}(Y_{i})$. Each probability along this interval is at least $p_{ij}/q$, since the numerator is at least the final numerator and the denominator is at most $q$. Minimizing the expected square about a constant therefore gives $Var_{s}(Y_{i})≥Var(Y_{i})/q$. Integrate and sum to obtain
+
+::eq 20 σ^{2}≤2qD,       D≤d log q+|t−μ|+O(1),       |t−μ|≤√2 σ.
+
+The middle estimate uses $log Π=H_{t}+t−μ$ and the lower bound on $Π$. The last uses half the probability on either side of $t$. Solving the resulting quadratic gives $σ=O(√d)$. In this step it matters that $log Π≥log M+log d+O(1)$. Replacing $log M$ by the weaker zero would leave the bound on the scale $√n$ and would not justify the next argument when $d$ grows slowly.
+
+At a site with at least one $w_{ij}≥1$ the least probability is at most $e^{−1}$ times the largest. These probability vectors form a closed set separated from the uniform law and therefore have deficit bounded below. There are at most $O(d)$ such sites.
+
+### 4.3   A central limit estimate for the small sites
+
+Let $σ_{0}$ be the standard deviation of the sum over sites all of whose weights are below one. If $σ$ diverges then $σ_{0}=o(σ)$. To prove this suppose instead $σ_{0}≥cσ$ for some fixed $c>0$ along a subsequence. Condition on a realization of the other terms within $2σ$ of their mean, an event of probability at least $3/4$. By (20) the remaining threshold lies within $(2+√2)/c$ standard deviations of the small sum’s mean.
+
+For these independent summands the sum of the third absolute centered moments is at most $σ_{0}^{2}$, since the centered terms are bounded in magnitude by one. By the independent-summand Berry–Esseen inequality, as stated for instance in equation (1.2) of Bobkov [@bobkov], the standardized normal approximation has uniform error at most $C/σ_{0}$, including for left limits. The normal density on the indicated fixed interval enlarged by one has a positive minimum $c_{1}$. For a fixed $J$ sufficiently large and then $σ_{0}≥J$, the conditional probability in $[t−J,t)$ is at least $(Jc_{1}−2C)/σ_{0}$. Its contribution to (18) is at least a positive constant times $exp(−J)/√d$ after removing the conditioning. This contradicts (18).
+
+<!-- page 4   The logarithmic scale | 1.96 | 1.14 -->
+
+### 4.4   Pivotal changes and the other sites
+
+For any remaining site $i$, expand the covariance by using two independent draws at this site, sharing the other sites. With $Y_{−i}=Y−Y_{i}$,
+
+::eq 21 −Cov(Y_{i},1_{F})=∑_{w_{ij}>w_{il}} (w_{ij}−w_{il}) p_{ij} p_{il} // × Pr(t−w_{ij}≤Y_{−i}<t−w_{il}).
+
+The probability multiplied by $p_{ij}$ is the pivotal event of Section 4.1. Each summand is at most
+
+::eq 22 w_{ij} min(m/Π,exp(−w_{ij}))=O(L/d).
+
+Split at $w_{ij}=L$ to obtain the last bound. By Section 4.2 the number of summands across these sites is $O(d)$. The other sites together contribute at most $σ_{0}/2$ in absolute value by Cauchy–Schwarz. Since $F$ has probability one half,
+
+::eq 23 E|Y−t|=−2 Cov(Y,1_{F})=O(L)+O(σ_{0}).
+
+If $σ/L$ were unbounded, (23) and Section 4.3 would yield $E|Y−μ|=o(σ)$ along a subsequence. Truncate the realized costs above $2L$ to zero, then center the truncated site variables. The discarded centered terms have total variance $O(L^{2}/d)$ since there are $O(d)$ relevant letters and $w^{2} exp(−w)$ decreases beyond $2L$. Independence between the retained and discarded parts of a site is unnecessary. By the triangle inequality in mean square the remaining sum $Z$ has standard deviation $s$ with $s/σ→1$.
+
+The centered retained terms have absolute value at most $2L$. Expansion of the fourth power and independence across sites give $E Z^{4}≤3s^{4}+4L^{2}s^{2}$. Interpolating the first and fourth moments yields
+
+::eq 24 E|Z| ≥ ||s^{3}::√(E Z^{4})|| ≥ ||s::√(3+4L^{2}/s^{2})||.
+
+The discarded part has first absolute moment at most its standard deviation. This contradicts $E|Y−μ|=o(σ)$. We have proved **$σ=O(L)$**, so $(Y−t)/L$ is tight by (20).
+
+<!-- page 4   Only unit jumps survive | 1.87 | 1.14 -->
+
+### 4.5   A gap in every limit
+
+Take a weak limit of $(Y−t)/L$. By (19) it has no mass in $(−1,0)$. Its distribution function anywhere in this interval is exactly 1/2. Thus half its mass lies at or below $−1$ and half at or above zero. The endpoints can carry atoms.
+
+For fixed $0<ε<1/2$ the total probability summed over letters with $w_{ij}≥εL$ is bounded. Indeed the pair identity for the variance includes pairs with a specified zero letter of probability at least $1/q$. Thus
+
+::eq 25 Var(Y_{i}) ≥ q^{−1}∑_{j} p_{ij} w_{ij}^{2}.
+
+The maximum probability of selecting any such letter at one site tends to zero. We claim
+
+::eq 26 ∑_{εL≤w_{ij}≤(1−ε)L} p_{ij}=o(1).
+
+### 4.6   The independent remainder
+
+Choose the range in (26). At every site mark a letter in this range with its original probability, or leave the site unmarked with the remaining probability. Independently draw a cost at each site from the conditional law avoiding the range. Adding all the conditional costs to the marked ones counts a conditional cost too many at each marked site. Subtract these costs to obtain the true sum. Their total is bounded in probability, since the expected number of marks is bounded and each conditional mean is at most $q/e$ using the zero letter. The correction vanishes after division by $L$.
+
+If (26) fails, take a subsequence on which the finite measures assigning mass $p_{ij}$ at $w_{ij}/L$ in that interval converge to a nonzero measure $ν_{0}$. The scaled contribution of marked letters tends to a compound Poisson sum. Indeed its log characteristic function at real $s$ tends to
+
+::eq 27 ∫ (exp(i s u)−1) dν_{0}(u).
+
+The error from replacing $log(1+z)$ by $z$ is bounded by a constant times the sum of squared site marking probabilities, which tends to zero. The independent translated remainder is tight and has a subsequential limit. The total limit is the convolution of the two limits. Here and below we use the continuity theorem for characteristic functions and the usual weak convergence results for probability measures on the real line [@durr].
+
+<!-- page 4   The Poisson boundary -->
+
+### 4.7   The jump count
+
+Because the compound Poisson term is nonnegative and the total limit has negative mass, the independent remainder has a negative support point $x$. Any jump size $v$ in the support of $ν_{0}$ puts each $x+jv$ in the support of the convolution for $j=0,1,...$. One can realize exactly $j$ jumps in arbitrarily small neighborhoods of $v$ with positive probability. But $0<v<1$, so some such point lies strictly between $−1$ and zero. This contradiction proves (26).
+
+Above $(1+ε)L$ both the total probability and the scaled second moments tend to zero by the $O(d)$ count and the exponential tail. Call letters with $w_{ij}≥L/2$ **large**. Let $N$ count the sites choosing a large letter. The total probability of large letters is bounded. On a subsequence it tends to $λ≥0$, so
+
+::eq 28 N⇒Poisson(λ),       ||∑_{large} w_{ij} 1_{ij}::L|| − N → 0    in probability.
+
+Here $1_{ij}$ indicates the letter actually selected. The second claim follows using (26), the upper tail estimate and then sending $ε$ down to zero.
+
+### 4.8   An integer displacement
+
+Let $Y_{0}$ be the sum of the independent conditional costs avoiding the large letters, as in Section 4.6. Its variance is $O(L^{2})$ by (25), since the conditioning probabilities tend uniformly to one. In fact $Var(Y_{0})/L^{2}→0$. Otherwise take a positive subsequential limit. The centered conditional terms divided by $L$ satisfy the Lindeberg condition by (26) and their uniformly bounded unscaled individual means. The Lindeberg–Feller theorem [@durr] would yield an independent nondegenerate normal term in the limit, contradicting the gap. The translations $(E Y_{0}−t)/L$ are bounded by tightness of the total and of the other terms.
+
+Pass to a further subsequence with $(t−E Y_{0})/L→k$. The limiting law is Poisson$(λ)−k$. Both halves require $λ>0$ and $k>0$. A noninteger $k$ would put an atom in the open gap. Thus $k$ is an integer. Moreover
+
+::eq 29 Pr(F △ {N<k})→0.
+
+Indeed $(Y−t)/L−(N−k)$ tends to zero in probability, which suffices away from $N=k$. At equality the actual event may be just below the cutoff, but (19) excludes appreciable probability there. The triangle denotes symmetric difference.
+
+::fig plaw
+
+<!-- page 5   Resolving the large letters | 1.96 | 1.14 -->
+
+## 5   From the jump law to a product
+
+The limit in (28) cannot on its own distinguish weights $L$ and $L+1$. A shift of one unit in the cost can change an exponential by a fixed factor. We need tightness before dividing by $L$.
+
+### 5.1   The offsets of the chosen letters
+
+For each large letter put $u_{ij}=w_{ij}−L$ and let $ν_{d}$ assign mass $p_{ij}$ to its offset. The mass above $J>0$ is $O(exp(−J))$ by the count of sites and the exponential tail. Below $−J$ every such probability is at least $exp(J)/(qd)$. Since the total is bounded there are at most $O(d exp(−J))$ letters in that tail. We need to control their mass as well as their number.
+
+Call this latter set $I$. Let $E_{ij}$ be the event that the word selects this letter and fails but clearing it to the fixed zero letter would pass. Uniformly for the large letters,
+
+::eq 30 Pr(N=k, 1_{ij}=1) ≥ c p_{ij}
+
+for some $c>0$. Deleting the site changes the law of $N$ by at most its vanishing marking probability. The limiting probability at $k−1$ is positive. To be counted on the left of (30) but outside $E_{ij}$, the word must pass, or fail even after clearing the letter. Summing over $I$ bounds these two errors together by
+
+::eq 31 k Pr(F,N=k) + (∑_{I} exp(−w_{ij})) Pr(F^{c},N=k−1).
+
+Indeed the latter changed word selects a zero-cost letter at the indicated site, has $N=k−1$ and has mass larger by the factor $exp(w_{ij})$. Equation (31) tends to zero by (29) and $∑_{I} exp(−w_{ij})≤q E N$. Each $Pr(E_{ij})$ is at most $m/Π$ by Section 4.1. Thus the lower tail mass has upper limit $O(exp(−J))$.
+
+Pass to a weak limit $ν$ of mass $λ$. Conditional on $N=j$ fixed, the selected offsets in random order tend jointly to $j$ independent draws from $ν/λ$. To check this, sample letters independently with masses proportional to $p_{il}$ divided by the probability that site $i$ avoids a large letter. Condition on using distinct sites. The conditioning gives exactly the desired law. Repeats have probability tending to zero, and the denominators tend uniformly to one.
+
+<!-- page 5   A tight remainder | 1.58 | 1.1 -->
+
+### 5.2   Centering the remaining sites
+
+The variable
+
+::eq 32 W_{d}=Y_{0}−(t−kL)
+
+is independent of the large-letter choices and tight. To prove tightness let $J$ be the sum of the selected offsets and $R$ the total of the conditional costs removed at marked sites. Both are tight given $N=k$ or $N=k−1$, as each conditioning event has positive limiting probability. On $N=k$ the actual excess is $W_{d}+J−R$. By (29) it is nonnegative with probability tending to one. This controls the lower tail of $W_{d}$. On $N=k−1$ the excess is smaller by $L$, so
+
+::eq 33 E[exp(W_{d}+J−R) 1_{F} | N=k−1] = O(1)
+
+by (18). Apply Markov’s inequality and use $Pr(F^{c}|N=k−1)→0$ to bound the upper tail. Independence ensures that the unconditional law of $W_{d}$ is the same as in either conditional argument.
+
+Take a subsequential limit $W$. Conditional on $N=k$ we can drop the nonnegative $R$ in the inequality $W_{d}+J−R≥0$. Independence and the convergence of the offsets give
+
+::eq 34 W + U_{1} + ... + U_{k} ≥ 0    almost surely,
+
+with independent $U_{i}$ of law $ν/λ$, also independent of $W$. In particular
+
+::eq 35 θ=inf supp ν > −∞,       W≥−kθ    almost surely.
+
+If the support had no lower bound, there would be positive probability of a bounded $W$ with all offsets arbitrarily negative. For finite $θ$, independence allows all $k$ offsets to be arbitrarily near $θ$ with positive probability.
+
+### 5.3   Why bounded total variance is not automatic
+
+Tight random variables may still have rare very large values. We first count the letters that can cause such values. Denote the site probabilities conditioned on avoiding large letters by $p'_{ij}$. The squared modulus of each conditional characteristic function is
+
+::eq 36 1−2∑_{j<l} p'_{ij} p'_{il}(1−cos(s(w_{ij}−w_{il}))).
+
+The product of these squared moduli is the squared modulus for $W_{d}$ since the translation has modulus one.
+
+<!-- page 5   Controlling the background | 1.96 | 1.14 -->
+
+### 5.4   Only finitely many intermediate letters
+
+By tightness the characteristic functions of $W_{d}$ are uniformly bounded away from zero near zero. First confine all but a small probability to a common bounded interval. On that interval the integrand is uniformly close to one for small enough frequencies. Take negative logarithms of (36) and integrate from 0 to a fixed small $c>0$. Use $−log(1−z)≥z$ and retain pairs with a fixed zero letter of conditional probability at least $1/q$. The average factor $1−sin(cw)/(cw)$ is at least a positive constant times $min(w^{2},1)$, with value zero at $w=0$ by continuity. It follows that
+
+::eq 37 ∑_{w_{ij}<1} w_{ij}^{2}=O(1),       ∑_{1≤w_{ij}<L/2} p'_{ij}=O(1).
+
+Call the second range medium. The conditional probability of avoiding all medium letters is bounded below. Every site avoids them with probability at least $1/q$ and the sum of the complementary probabilities is bounded. The sum conditioned on using only letters of cost less than one therefore has mean within $O(1)$ of $t−kL$, by tightness of $W_{d}$ and bounded variance from the first part of (37).
+
+Fix one medium letter. Require that letter at its site, exactly $k−1$ large letters elsewhere with offsets in a fixed bounded continuity interval of positive limiting mass, and all other costs below one. Uniformly over the specified letter, this event has probability at least $c_{1} p_{ij}$ for a constant $c_{1}>0$. Indeed omitting one site has vanishing effect on the large-letter law, the prescribed large-letter event has a positive limiting probability by Section 5.1, and conditional avoidance on the remaining sites has the preceding product bound.
+
+With conditional probability bounded below, the remaining sum is within a fixed constant of $t−kL$. At most $k$ contributions of magnitude less than one were removed from the product used to estimate its mean, and the variance is bounded. Thus on that part of the event
+
+::eq 38 Y−t=−L+w_{ij}+O(1)<0.
+
+Its contribution to $d$ times (18) is at least a fixed positive constant because $p_{ij} exp(w_{ij})≥1/q$. These events are disjoint as the specified medium letter varies. Hence the **number** of medium letters is bounded. This reasoning also applies when $k=1$, with no large choices required.
+
+<!-- page 5   The active fraction | 1.96 | 1.14 -->
+
+### 5.5   Extracting ordinary letters
+
+Pass to a subsequence so that each of the bounded number of medium weights, ordered by size, is bounded or tends to infinity. Call the divergent ones exceptions. At site $i$ let $G_{i}$ consist of the bounded medium letters and those below one. Each $G_{i}$ contains a zero. Write
+
+::eq 39 b_{i}=|G_{i}|,       B=∏_{i} b_{i},       g_{i}=∑_{j∈G_{i}} exp(−w_{ij}), // τ_{i}=b_{i}^{−1}∑_{j∈G_{i}} w_{ij},       T=∑_{i} τ_{i}.
+
+Let $Y_{G}$ be the sum drawn from the tilted law restricted to these letters, independently across sites. In contrast, $T$ is the **uniform** mean on their product. Then
+
+::eq 40 ∑_{i,j∈G_{i}} w_{ij}^{2}=O(1),       t−kL−T=O(1),       W_{G}=Y_{G}−(t−kL)⇒W.
+
+Indeed exceptions disappear in probability. The mean of $Y_{G}$ differs from $T$ by at most the sum of squared ranges, since each site mean changes at a rate bounded by its squared range. This sum is bounded by (37) and the finite number of additions. Bounded variance and tightness give the middle claim. All fixed exponential moments of $W_{G}$ converge. The log moment generating function of a centered site term starts at zero with zero derivative, and its second derivative is bounded by its squared range. Integrating twice bounds each fixed exponential moment uniformly, hence gives uniform integrability by doubling the exponent.
+
+### 5.6   The available number of alternatives
+
+We have $log Π=log M+O(L)$. The lower bound follows from (16). For the upper bound, (28)–(29) give positive probability of $F$ with $Y−t≥−2L$ at $N=k−1$. Apply (18). Also $∑ log(Z_{i}/g_{i})=O(1)$ by bounded total large-letter probability and the vanishing exceptional probabilities. Integration of the means on $G_{i}$ gives $∑ log g_{i}=log B−T+O(1)$. Therefore
+
+::eq 41 log B=log M+O(L),          ∑_{i} log_{q}(q/b_{i})=d+O(L).
+
+Only $O(d)$ sites lack some letters in $G_{i}$. With $S$ as in (15), convexity on $[0,1]$ gives $q^{x}−1≤(q−1)x$ there, so $S≤(q−1)(d+O(L))$.
+
+<!-- page 5   Translating mass into counts | 1.83 | 1.14 -->
+
+### 5.7   Weighting a rare choice
+
+For a large letter,
+
+::eq 42 p_{ij} exp(u_{ij})=1/(d Z_{i}).
+
+Replacing $Z_{i}$ by $b_{i}$ in the sum of the right sides has total error $o(1)$. Indeed, on the $O(d)$ relevant sites $∑ |b_{i}−g_{i}|=O(√d)$ by (40) and Cauchy–Schwarz. Also $∑(Z_{i}−g_{i})=O(1)$. All denominators are at least one, and each site has at most $q$ letters. Thus
+
+::eq 43 0<ρ=∫ exp(u) dν(u) ≤ liminf S/d ≤ q−1.
+
+Here we used truncation of the integral to bounded continuity intervals. On any such interval of offsets the sum of $1/(d b_{i})$ over its large letters tends to the integral on that interval. The inequality allows mass of this weighted count to escape to large positive offsets.
+
+Choose $k−1$ large letters with offsets in that interval on distinct sites. In counting relative to $B$, each specified letter contributes a factor $1/b_{i}$ because its site would otherwise have $b_{i}$ choices. Of the remaining uniform background words a fraction $1−o(1)$ passes, uniformly over these selections. Their expected slack is $L+O(1)$ and the variance is bounded. When $k≥2$ the ordered choices repeating a site have total weight $O(d^{k−2})$ by the fixed alphabet size. Divide the distinct-site count by $(k−1)!$, let $d$ increase and then expand the interval. This gives
+
+::eq 44 liminf ||(k−1)! M::B d^{k−1}|| ≥ ρ^{k−1}.
+
+For $k=1$ this count alone need not imply $B≤M$. Even if almost all ordinary words pass, losing one word may leave an important integer boundary undecided.
+
+### 5.8   Exact feasibility at one jump
+
+For $k=1$ take $p$ to be the least common multiple of 1 through $q$ and order each $G_{i}$ cyclically. Shift every letter of any failing ordinary word simultaneously by $0,1,...,p−1$ within its own set. These $p$ words have mean cost $T$. The word at shift zero costs at least $t$. Thus some other shift gives a word of cost at most
+
+::eq 45 T−(t−T)/(p−1).
+
+<!-- page 5   Returning to the optimizing tilt | 1.27 | 1.05 -->
+
+Choose one large letter of weight $L+O(1)$ on each of at least a constant times $d$ distinct sites, possible by (42)–(43) on a fixed bounded interval of positive mass. Replacing a letter at any one of these sites in the shifted word gives a passing word since the expression in (45) plus $L+O(1)$ is less than $t$ by (40). For a fixed site and shift, at most $q$ originals give the same replacement. Different replacement sites produce disjoint words with exactly one letter outside the ordinary sets. We have therefore counted at least as many extra words as failed background words once $d$ is large. This proves $B≤m≤M$, even for a vanishingly small fraction of failures.
+
+### 5.9   A second choice of tilt
+
+From (39) the identity
+
+::eq 46 E exp(W_{G}) = exp(−t+kL) ||B::∏_{i} g_{i}||
+
+holds at the half-probability tilt. The ratio $∏_{i}(Z_{i}/g_{i})$ tends to $exp(λ)$, by the bounded total and vanishing maximal site probabilities of large letters, with negligible exceptions. Thus
+
+::eq 47 ||Π::B d^{k}|| → ||exp(λ)::E exp(W)||.
+
+For any fixed real $s$ use $t'=t(1+s/L)$ instead. Then
+
+::eq 48 ||exp(t')Z(t')::Π|| → exp(sk+λ(exp(−s)−1)).
+
+For the background, including the prefactor, the ratio is $exp(sk) E exp(−s W_{G}/L)$, which tends to $exp(sk)$ by (40) and the exponential moment bound. Under the new tilt each $g_{i}$ has ratio $1+O_{s}(1/L)$ to its old value, uniformly because the background costs are bounded. The summed ratios of large-letter contributions to those background factors tend to $λ exp(−s)$. This follows from (26), concentration on the unit scale and the tail bound $O_{q,s}(d exp(−2L(1−|s|/L)))$ for weights above $2L$. Their individual site maxima vanish. Taking logarithms instead of summing these ratios therefore introduces $o(1)$ error. Exceptions contribute $o(1)$ at either tilt.
+
+Taking $s=log(λ/k)$, (35) and (47)–(48) give
+
+::eq 49 limsup ||V::B d^{k}|| ≤ ||(eλ/k)^{k}::E exp(W)|| ≤ (eλ exp(θ)/k)^{k} ≤ (eρ/k)^{k}.
+
+The last inequality uses $ρ≥λ exp(θ)$. Equality throughout forces $W=−kθ$ almost surely and $ν$ concentrated at $θ$.
+
+<!-- page 6   Which jumps can compete? | 1.96 | 1.14 -->
+
+## 6   When a box suffices
+
+Combine (44) and (49). Write
+
+::eq 50 C_{k}=||(k−1)! e^{k−1}::k^{k}||,       v=lim ||(k−1)! M::B d^{k−1}||.
+
+The limit is taken on a subsequence. It is positive by (44), and it is finite since the normalized lower bound is positive while (49) is finite. Thus
+
+::eq 51 limsup ||V::e(q−1)d M|| ≤ ||C_{k} ρ^{k}::(q−1)v|| ≤ ||C_{k} ρ::q−1|| ≤ C_{k}.
+
+We have $C_{1}=1$ and $C_{k+1}/C_{k}=e(k/(k+1))^{k+1}<1$.
+
+### 6.1   The case of at least three letters
+
+Suppose $q≥3$. If $M$ grows, the comparison in Section 3.3 forces $k=1$, $ρ=q−1$, $B/M→1$ and equality throughout (49). If $M$ is fixed, (44) first forces $k=1$. By Section 5.8 we have $B≤M$, hence $B≤P_{q}(M)$. The lower comparison and (49) now force $B=P_{q}(M)$ eventually and $ρ=q−1$, again with equality in (49). These alternatives cover arbitrary sequences by taking further subsequences. Taking competitors arbitrarily close to the supremum proves (10). In both cases $S/d→q−1$ by (43).
+
+Equality implies that the tilted ordinary sum in (40) has variance tending to zero by convergence of moments. Its site probabilities on $G_{i}$ are bounded below uniformly along this subsequence. Comparing the mean squared deviations about an arbitrary constant and then minimizing shows that the variance under the uniform product also tends to zero. Let $s$ denote its standard deviation and $H_{0}=t−T=L+O(1)$. We still need a bound at the smaller scale $s$.
+
+### 6.2   A uniform lower deviation
+
+Let $X$ be the uniform ordinary sum minus $T$, and $s_{i}^{2}$ its individual site variances. A centered site term has squared magnitude at most $q s_{i}^{2}$. Expansion gives $E X^{4}≤(q+3)s^{4}$. If $s>0$ this implies $E|X|≥s/√(q+3)$ by the moment interpolation in (24).
+
+<!-- page 6   Exactness for larger alphabets | 1.96 | 1.14 -->
+
+Since $X$ has mean zero, the expectation of its negative part is at least $s/(2√(q+3))$. Removing values smaller than $s/(4√(q+3))$ from that part and using Cauchy–Schwarz shows that for some $c>0$ depending only on $q$,
+
+::eq 52 Pr(X<−c s)≥c,          s>0.
+
+### 6.3   Bounding the cost of leaving the box
+
+Replace the chosen ordinary letter at a site by a specified outside letter costing at most $H_{0}+c s$. Every ordinary word in (52) now passes because the removed cost is nonnegative. Each outside letter gives at least $cB/q$ distinct passing words. These words for different specified letters are disjoint and each has exactly one outside choice.
+
+For $M→∞$ this is impossible eventually. A fraction $1−o(1)$ of the ordinary box passes, since its variance is bounded and $H_{0}$ grows, and $B/M→1$. If $s=0$ the same argument excludes costs strictly below $H_{0}$ by applying the replacement to the entire box.
+
+For bounded $M$ at most $O_{M}(1)$ outside letters can have these small costs. There are at most $O_{M}(1)$ sites with more than one ordinary choice. Thus every ordinary word costs within $C_{M}s$ of $T$, for a fixed constant $C_{M}$. All pass eventually. If an outside letter at site $i$ cost strictly less than $H_{0}−C_{M}s$, then adjoining it to $G_{i}$ would make the whole enlarged product pass. But this gives a feasible product $B(1+1/b_{i})>P_{q}(M)$. This proves the same bound with no exceptions when $s=0$ and a lower bound of $H_{0}−C_{M}s$ for all exceptional letters otherwise.
+
+### 6.4   Comparison at the box minimizer
+
+If $s=0$, every ordinary cost is zero and every outside cost is at least $H_{0}=t$. The result follows by monotonicity. For $s>0$ let $y$ minimize (8) for this box and put $β=(−log y)/H_{0}$. By (15), $β→1$ and $y$ is of order $1/d$. Evaluate (3) at $βt$. Jensen’s inequality and the integrated variance estimate give
+
+::eq 53 b_{i} exp(−β τ_{i}) ≤ ∑_{j∈G_{i}} exp(−β w_{ij}) // ≤ b_{i} exp(−β τ_{i}+O_{q}(s_{i}^{2})).
+
+The maximum squared range here is at most $4q s_{i}^{2}$ because we are comparing to a uniform site law.
+
+<!-- page 6   Smaller feasible products | 1.96 | 1.14 -->
+
+The prefactor and the ordinary products contribute at most $−log y+log B+O_{q}(s^{2})$ to the log of the bound. Using the lower denominators in (53), the remaining log terms are at most
+
+::eq 54 ∑_{i} log(1+a_{i} y exp(β(τ_{i}−c s))) + O_{q,M}(y s),
+
+where the last term is omitted when $M$ grows. For fixed $M$ it covers the bounded number of outside letters short of $H_{0}+c s$ by $O_{M}(s)$. A zero letter in every $G_{i}$ gives $τ_{i}≤√q s_{i}$. On the $O(d)$ sites with $b_{i}<q$, increasing the exponents from $−βc s$ by $β τ_{i}$ costs in total at most $O_{q}(y∑ τ_{i})=O_{q}(s/√d)$, with the sum restricted to those sites.
+
+By contrast, decreasing the exponents from zero to $−βc s$ saves at least a positive constant times $s$. Indeed the derivative in a common exponent is one at zero by (15) and is at least $exp(−βc s)$ throughout this interval. Every other error is $o(s)$. Hence $log V≤log A(b)$ eventually. This contradicts any sequence of strict violations and proves Theorem 2.
+
+### 6.5   Why the largest product can lose
+
+For equal products, spreading two factors farther apart helps. At any common $0<y<1$,
+
+::eq 55 [qy+(1−y)b_{i}][qy+(1−y)b_{j}] // = q^{2}y^{2}+qy(1−y)(b_{i}+b_{j})+(1−y)^{2}b_{i} b_{j}.
+
+This strictly favors replacing $(2,2)$ by $(1,4)$ if $q≥4$ and the new minimizer is interior. But increasing the product need not improve the value.
+
+To see a loss at arbitrarily large sizes, let $α=log_{q}(q−1)$ and choose integers $u→∞$ whose fractional parts of $uα$ tend to zero. Put $v=⌊uα⌋$, $M=(q−1)^{u}$, $n=u+v$. The box of volume $q^{v}$ with only full and singleton sites has $S=(q−1)u$ and $q^{v}/M→1$. No representation of $M$ uses a factor $q$, by coprimality. At least $u$ factors are in $[2,q−1]$. For each the convex chord inequality in Section 5.6 has a strictly positive slack, bounded below over this finite list by some $δ_{q}>0$. Thus $S≤(q−1−δ_{q})u$ for exact volume $M$. By (16) the ratio to the smaller box stays below one by a fixed amount. At $q=3$ this ratio tends to $log_{3} 2+1/4$, about 0.881.
+
+<!-- page 7   The binary comparison | 1.77 | 1.13 -->
+
+## 7   Exactness on bits
+
+For $q=2$ the lower bound in (6) implies a lower limit of at least 1/2 in (51). Since $C_{4}=6e^{3}/256<1/2$ and the constants decrease, $k≤3$. Now $b$ denotes the number of sites with both letters ordinary, so $B=2^{b}$. All other sites have just one ordinary letter, necessarily the zero letter. The remaining $h=n−b$ weights belong one to a site and are written $w_{i}$. By (41), $h=d+O(L)$.
+
+### 7.1   The leading comparison
+
+For $k=2,3$ and an integer $b≥0$ let
+
+::eq 56 v_{k,b}=||(k−1)! M::2^{b} d^{k−1}||,        A_{k}(v)=C_{k} min(1/v,v^{1/(k−1)}).
+
+**Theorem 4.** Uniformly as $d$ tends to infinity,
+
+::eq 57 ||U_{2}(n,M)::e d M|| = max { 2^{r}/M,  max_{k=2,3, b≥0} A_{k}(v_{k,b}) } + o(1).
+
+**Proof.** For $v_{k,b}$ in a fixed compact subinterval of $(0,∞)$, $b≤r$ eventually, $h=d+O(L)$ and the relevant choice of $a$ in Table 1 satisfies
+
+::eq 58 a/d=min(1,v_{k,b}^{1/(k−1)})+o(1).
+
+At the minimum in (7) the mean of the integer costs $k x_{ij}$ is $k$. The $a$ unit terms contribute $a y/(1+y)$, so $y≤k/(a−k)$. The others contribute $O(h y^{2})$. Thus $y=(k+o(1))/a$, whence
+
+::eq 59 B(k,b)=(1+o(1))2^{b}(e a/k)^{k}.
+
+This yields the lower estimates since $A_{k}$ tends to zero at both ends and the face has a normalized lower limit of at least 1/2.
+
+For upper bounds on a competitive sequence, $k=1$ implies $b≤r$ by Section 5.8. Equations (6) and (49) force $b=r$ eventually and $ρ=1$. For $k=2,3$ take the particular $b$ just extracted from the ordinary sites. Equation (44) gives $ρ≤min(1,v^{1/(k−1)})$ for the finite positive limit $v$ in (50). Thus (59) at this very $b$ matches the upper bound (49).
+
+<!-- page 7   From concentration to a count | 1.72 | 1.12 -->
+
+Taking competitors arbitrarily close to the supremum proves (57) by the subsequence criterion. It also proves that $a/d→ρ$ and that equality holds throughout (49) for each competitive subsequence, using $a=d$ if $k=1$. In particular $ν$ is the point mass of weight $λ$ at $θ$ and $W=−kθ$ almost surely.
+
+### 7.2   Concentration of the ordinary assignments
+
+Put $H_{0}=(t−T)/k$ and let $s^{2}$ be the variance of the ordinary cost under uniform letters. Here $T$ is half the total of the $b$ freely varying weights. As in Section 6.1, convergence of exponential moments gives $s→0$. Thus the uniform and tilted means differ by $o(1)$, so
+
+::eq 60 H_{0}=L+θ+o(1),       s^{2}=||1::4|| ∑_{i : b_{i}=2} w_{i,1}^{2}.
+
+In (60) the two letters have costs zero and $w_{i,1}$. By (42)–(43), for any fixed $ε>0$ there are $(ρ+o(1))d$ outside weights within $ε$ of $H_{0}$ and $o(d)$ below $H_{0}−ε$. For the latter assertion first count in bounded offset intervals and then use $exp(u)≤exp(−J)$ below offset $−J$. The bounded number of exceptions has no effect on these counts. The upper tail need not be similarly small.
+
+We also have $M/2^{b}=O(d^{k−1})$. For $k=2,3$ there is useful strict slack. With $C(a,j)$ denoting a binomial coefficient, (51) gives
+
+::eq 61 lim ||M::2^{b} C(a,k−1)|| = ||v::ρ^{k−1}|| ≤ 2 C_{k} ρ ≤ 2 C_{k}.
+
+For $k=3$ we additionally have $ρ≥1/(2 C_{3})>0.91$.
+
+### 7.3   A count with no rounding error
+
+Let $X$ be the uniform ordinary cost minus $T$, a symmetric variable with variance $s^{2}$ and fourth moment at most $3s^{4}$ by expansion. An outside subset with weight $w$ passes for the fraction $Pr(X<kH_{0}−w)$ of the ordinary assignments. Sort the $h$ outside weights increasingly, put $A=⌈0.99 a⌉$ and let
+
+::eq 62 ℓ=max(0,w_{(A)}−H_{0}),       χ=Pr(X<−kℓ).
+
+By the preceding concentration estimate $ℓ→0$. All $k$-subsets of the first $A$ weights pass on this tail. Thus $χ C(A,k)≤M/2^{b}$ and $χ=O(1/d)$.
+
+<!-- page 7   Discarding the background safely | 1.96 | 1.14 -->
+
+If $s>0$, Cauchy–Schwarz applied to $X^{2}$ on $|X|>s/2$ gives probability at least $3/16$ for this event. By symmetry we must eventually have $kℓ>s/2$ whenever $s>0$. Put $J$ equal to the number of outside subsets with weight **strictly below** $kH_{0}−kℓ$. Each passes for at least $1−χ$ of the ordinary assignments, by symmetry including any atom at $kℓ$. At least $C(A,k)−J$ of the preceding $k$-subsets are additional, each passing for at least $χ$. Hence
+
+::eq 63 M/2^{b} ≥ (1−χ)J+χ(C(A,k)−J).
+
+The first contribution shows $J=O(d^{k−1})$. Eventually $C(A,k)>2J$, so (63) gives the exact integer bound $J≤Q$. This step excludes a gain concealed in an arbitrarily small tail. An estimate of the form $J≤(1+o(1)) M/2^{b}$ would not justify taking this floor.
+
+### 7.4   Cheap outside choices
+
+For $k=1$ the empty subset already exhausts $Q=1$. Thus each outside weight is at least $H_{0}−ℓ$. For $k=2,3$ each weight is eventually at least $H_{0}−(k−1)ℓ$. Otherwise the offending coordinate, among the first $A$, together with any $k−1$ of the other first $A$ weights would pass for at least half of the ordinary assignments, by symmetry and a strict positive margin. Those $k−1$ weights alone pass for a fraction $1−o(1)$ uniformly since their slack grows without bound. This would give
+
+::eq 64 M/2^{b} ≥ (3/2−o(1)) C(A−1,k−1),
+
+contradicting (61) because $(3/2)(0.99)^{k−1}>2 C_{k}$. For all $k$ the number of weights strictly below $H_{0}$ is $o(d)$. Any $k$ of them pass for at least half the ordinary assignments, so the number of coordinates in question is $O(d^{(k−1)/k})$.
+
+### 7.5   Comparing the objective at one tilt
+
+Write $t_{*}$ for the minimizing parameter in the candidate $(k,b)$ and set
+
+::eq 65 β=t_{*}/(kH_{0}),       y=exp(−βH_{0}),       f(w)=log(1+exp(−βw)).
+
+By Section 7.1, $y=(k+o(1))/a$, or exactly $1/(d−1)$ for $k=1$. Hence $β→1$.
+
+<!-- page 7   An exact one-sided comparison | 1.96 | 1.14 -->
+
+Evaluate the actual array at tilt $βt$. Combining the ordinary factors with the prefactor and using the identity $1+exp(−x)=2 exp(−x/2) cosh(x/2)$ gives
+
+::eq 66 log V ≤ b log 2 + kβH_{0} + ∑_{outside} f(w_{i}) // + ∑_{ordinary} log cosh(β w_{i,1}/2).
+
+The last sum is $O(s^{2})=O(ℓ^{2})$ by $log cosh x≤x^{2}/2$. For each outside site put $u_{i}=max(H_{0},w_{i}−ℓ)$, now using $u$ for modified weights. For some $c_{2}>0$ along this subsequence,
+
+::eq 67 ∑_{outside} f(w_{i}) + ∑_{ordinary} log cosh(β w_{i,1}/2) // ≤ ∑_{outside} f(u_{i}) − c_{2} ℓ.
+
+For $ℓ>0$ there are at least $a−A−o(a)$ weights between $H_{0}+ℓ$ and $H_{0}+1$, by the definition of the order statistic and Section 7.2. Decreasing each by $ℓ$ increases $f$ by at least a constant times $ℓ/a$ since $−f'(w)=β/(1+exp(βw))$. The only adverse changes come from raising weights below $H_{0}$. There are $o(d)$ such weights and by Section 7.4 each rises by at most $kℓ$. Their entire contribution is $o(ℓ)$. The ordinary penalty is also $o(ℓ)$ along $ℓ>0$. For $ℓ=0$, $s=0$ and there are no weights below $H_{0}$, so (67) holds with equality.
+
+### 7.6   One or two jumps
+
+The prefactor $b log 2+kβH_{0}$ in (66) is exactly the candidate prefactor. It remains to bound the modified sum by the candidate sum plus at most $ε_{d}ℓ$ for some $ε_{d}→0$. In particular the error must be zero when $ℓ=0$.
+
+For $k=1$ this follows immediately since all modified weights are at least $H_{0}$. For $k=2$ at most $a$ of them are strictly below $2H_{0}−3ℓ$. Indeed $w_{i}≤u_{i}+ℓ$, so such singletons are counted along with the empty set in $J≤Q$. Thus the bound is
+
+::eq 68 a f(H_{0})+(h−a) f(2H_{0}−3ℓ).
+
+Replacing the last argument by $2H_{0}$ costs $O(h y^{2} ℓ)$, as required since $a$ is of order $d$.
+
+<!-- page 7   A convex problem on pairs -->
+
+### 7.7   Three jumps
+
+Set $K=3H_{0}−5ℓ$. Truncate the modified costs above $K$ down to $K$, which cannot lower the sum of $f$. Eventually $K>2H_{0}$. The empty set, singletons and pairs with modified sum strictly below $K$ number at most $Q$. Indeed truncation cannot create a strict pass. The original sums increase from the modified sums by at most $2ℓ$ on these subsets, so are strictly below $3H_{0}−3ℓ$ and were counted in $J$. No triple passes.
+
+In the box $[H_{0},K]^{h}$ impose a lower bound of $K$ on every singleton or pair sum that failed the last strict test. The resulting polytope contains the modified vector. Throughout the polytope all failed subsets still fail. The objective $∑ f$ is convex, so its maximum occurs at some vertex. Each vertex coordinate must be one of
+
+::eq 69 H_{0},       K/2,       K−H_{0},       K.
+
+This is a half-integrality argument of the type familiar from vertex packing [@nt]. For completeness, join coordinates for which a pair sum equals $K$. In a connected component meeting a bound, alternation determines all coordinates, and a $K$ coordinate has no tight neighbor. In a component without a bound, an odd cycle forces equality at $K/2$ throughout. A bipartite component with no bound permits small opposite perturbations of its two sides in either direction. The finitely many slack inequalities remain satisfied, contradicting extremality. This includes isolated unfixed coordinates.
+
+Write $l,c,z'$ for the numbers at the first three values in (69). All three admit singletons. Only pairs of two $H_{0}$ costs or one $H_{0}$ and one $K/2$ pass. Consequently the exact count of passing subsets there is
+
+::eq 70 L_{2}(l)+(l+1)c+z' ≤ Q.
+
+::fig costtypes
+
+It follows that $l≤a$. When $l=a$ either $a=h$ or the remaining budget is less than $a+1$. Therefore $c=0$ and $z'≤z$. The sum is bounded above by
+
+::eq 71 a f(H_{0}) + z f(K−H_{0}) + (h−a−z) f(K).
+
+Replacing $K$ by $3H_{0}$ changes this bound by at most $O(h y^{2} ℓ)$.
+
+<!-- page 7   The last comparison | 1.96 | 1.14 -->
+
+### 7.8   A missing low-cost coordinate
+
+If $l<a$, let $D'=a−l$. Then $c=O(D')$ uniformly. For $l<a/2$ use $h=O(a)$. For $l≥a/2$ and $a<h$ use $Q<L_{2}(a+1)$ in (70), subtract $L_{2}(l)$ and divide by $l+1$. If $a=h$ then $c≤D'$ directly. Thus the $c$ coordinates at $K/2$ contribute $O(D' y^{3/2})=o(D'y)$. All the coordinates at $K−H_{0}$ or above contribute together at most
+
+::eq 72 (h−a+D')(1+o(1)) y^{2}.
+
+Indeed $exp(−β(K−H_{0}))=y^{2}exp(5βℓ)$ and $ℓ→0$. Dividing (72) by $D'y$ gives at most
+
+::eq 73 ||3(1−ρ)::ρ|| + o(1) < 1,
+
+since $D'≥1$, $y∼3/a$, $h/d→1$, $a/d→ρ$ and $ρ>0.91$. The loss of $D'$ of the lowest coordinates costs $D'f(H_{0})=(1+o(1))D'y$. Therefore a vertex with $l<a$ is eventually worse than the contribution from the $a$ lowest coordinates alone.
+
+For $ℓ>0$ the negative term of (67) absorbs the vanishing error coefficients in the two- and three-jump estimates. For $ℓ=0$ the error terms vanish identically. In every case $log V≤log B(k,b)$ eventually. A sequence of strict violations is impossible, completing the proof of Theorem 1.
+
+### 7.9   Why the last step is needed
+
+The argument used the number of failing pairs, a comparison of their **actual weights** at a single tilt, and the quantitative lower bound on $ρ$. The integer inequality (70) alone never asserts that one should spend the available budget on the smallest costs first. For instance take nine outside coordinates with budget five. The third construction gives two costs of 1/3, one of 2/3 and six of one. Four costs of 1/2 and five of one have the same count and give a larger value. Both can be evaluated by (7).
+
+This example is a failure of a proposed simplification of the vertex step. It cannot contradict (5) because the alternative is itself among the other constructions. We test this distinction explicitly in the numerical checks.
+
+<!-- page 8   Which construction wins? | 1.96 | 1.14 -->
+
+## 8   The phases of the binary answer
+
+### 8.1   Parameters near the edges
+
+Formula (59) holds when $v_{k,b}$ remains on a compact subinterval of $(0,∞)$. For claims about the individual winners, we also need to bound candidates near the edges. Write $q_{0}=M/2^{b}$. For $v_{k,b}→∞$ the all-$1/k$ bound is $O(2^{b} h^{k})$. Since $h=d+O(log d+log v_{k,b})$, this vanishes after division by $e d M$.
+
+If $v_{2,b}→0$ then $q_{0}=o(d)$, $a≤q_{0}$ and $h=d+O(log d)$. In (7) take $y=min(1/q_{0},1/√d)$. When $q_{0}→∞$, the normalized upper bound is $O(max(q_{0}^{2},d)/(d q_{0}))=o(1)$. For bounded $q_{0}$ take $y=1/√d$ to get at most $(1+o(1))/q_{0}≤2^{r}/M+o(1)$.
+
+Similarly $v_{3,b}→0$ gives $q_{0}=o(d^{2})$, $h=d+O(log d)$ and $a,z=O(√q_{0})$ by maximality of $a$. For $q_{0}→∞$ take $y=min(1/√q_{0},d^{−1/3})$ to get a normalized bound $O(max(q_{0}^{3/2},d)/(d q_{0}))=o(1)$. For bounded $q_{0}$ the choice $y=d^{−1/3}$ again gives at most the face to leading order.
+
+The face therefore cannot be dismissed when an argument in (57) tends to zero. Both later rows include that very construction at $b=r$.
+
+### 8.2   Examples separating the families
+
+The face gives the exact value at powers by (11). Take $M=2^{j}−1$, $d=M$ and let $j$ tend to infinity. The second family with $b=0$ gives a normalized value tending to $C_{2}=e/4$, exceeding the face limit of 1/2. The third family cannot improve on the face to leading order in this example.
+
+For $M=2^{2j}−1$ and $d$ nearest to $√2 · 2^{j}$, $v_{3,0}→1$. The best second-family normalized limit is at most $max(1/2,C_{2}/√2)$. Here $C_{3}=2 e^{2}/27$ exceeds both, giving a strict advantage to the third family.
+
+The numerical separation is small. At this last sequence the face gives 0.5000 after normalization in the limit. The peak of the third comparison is about 0.5473. The second comparison has a higher unconstrained peak of about 0.6796, but its two best available arguments approach $1/√2$ and $√2$. Either incurs a factor $1/√2$. The free-site count is an integer and cannot put this peak at one. A continuous relaxation of that count would miss the phenomenon.
+
+<!-- page 8   A necessary cost and a phase law | 1.79 | 1.13 -->
+
+### 8.3   A term lost by the leading formula
+
+Even the smaller group of $z$ costs at 2/3 in (7) can matter. For a growing integer $j$ put
+
+::eq 74 a=⌊√2 · 2^{j}⌋−2,       z=⌊a/32⌋,       M=L_{2}(a)+z, // d=nearest integer to (21/20) √2 · 2^{j}.
+
+Now $M/4^{j}→1$ from below, so $r=2j−1$ eventually. Indeed subtracting at least two in $a$ from its reference value more than offsets the linear correction in $L_{2}(a)+z$. As $d−a∼a/20$, row 3 at $b=0$ uses exactly these $a,z$. The normalized limit from this row is $C_{3} · 20/21$. The face gives 1/2. The two values of $v_{2,b}$ bracketing one occur at $b=j,j−1$, giving at best $C_{2} · (21/20)/√2$. Both competitors are strictly worse, as are choices $b≥1$ in row 3, which halve its already subunit argument or more.
+
+Replacing the $z$ costs by one loses strictly, and improves none of the other choices. At common $y$ the log difference of objectives is $z log((1+y^{2})/(1+y^{3}))$. Both minimizers satisfy $y∼3/a$ by the argument for (59). Evaluating the difference at the two minimizers brackets the difference of the minima. Both endpoints are asymptotic to $9/(32a)$. Thus the change in log optimum is asymptotic to that quantity. The leading formula cannot show it.
+
+### 8.4   Two logarithmic phases
+
+Suppose $M≥d^{2}$. Write $t$ and $u$ for fractional parts of $log_{2} M$ and $log_{2}(M/d)$, reusing the letters locally. Let $fr(x)=x−⌊x⌋$ and set
+
+::eq 75 A=log_{2}(4/e),       B=log_{2}(27/(2e^{2})),       S=B−A, // D(z)=min(fr(z),(1−fr(z))/2).
+
+Then (57) is equivalent to
+
+::eq 76 −log_{2} (U_{2}/(e d M)) = f(t,u)+o(1), // f(t,u)=min(t, A+min(u,1−u), B+D(2u−t)).
+
+Indeed $log_{2} v_{2,b}$ has fractional part $u$, and $log_{2} v_{3,b}$ has fractional part $fr(2u−t)$. The two bracketing integer shifts are feasible in (57). In the third term the negative side costs half as much owing to the square root. All these terms are bounded, and the face keeps the normalized value away from zero.
+
+<!-- page 8   The third region | 1.47 | 1.08 -->
+
+### 8.5   The strict third region
+
+The third term in (76) is strictly the smallest precisely in the region
+
+::eq 77 t>B,       max(B−t/2, S/2+t/4) < u < min(t−B/2, (1+t−S)/3).
+
+Indeed strict preference implies $t>B$ and $S<u<1−S$. In this range $−0.38<z=2u−t<0.51$. At a win $D(z)<1−B<0.131$, which excludes $z≥1/3$. Thus $D(z)=max(z,−z/2)$ there. Requiring both linear terms to be smaller than each of $t−B$, $u−S$ and $1−u−S$ gives (77). Of the six inequalities, $z<u−S$ reduces to $u<t−S$, implied by $u<t−B/2$ since $S<B/2$. The bound $−z/2<1−u−S$ holds since $t/2<1−S$.
+
+Conversely (77) gives all six strict inequalities. At any $z$, aiming for the integer zero gives the upper bound $D(z)≤max(z,−z/2)$, so these inequalities suffice.
+
+::fig phaseplot
+
+Set $X=2(A+B)/3$ and $Y=(2+2A+B)/4$. The lower endpoint changes formula at $X$ and the upper at $Y$, with $B<X<Y<1$. On $B≤t≤1$ the length of the vertical section is
+
+::eq 78 3(t−B)/2 − 3(t−X)_{+}/4 − 2(t−Y)_{+}/3,
+
+where the subscript denotes positive part. All three successive slopes are positive. In particular a narrow part of the region lies beyond the last crossing. A grid with coarse spacing can miss that crossing.
+
+<!-- page 8   A sharp lower limit | 1.96 | 1.14 -->
+
+Integrating (78) gives the area of strict third-family preference,
+
+::eq 79 3(1−B)^{2}/4 − 3(1−X)^{2}/8 − (1−Y)^{2}/3 = 0.0118749485089994... .
+
+This is an area in a phase square. A frequency of winning on a prescribed set of integer cases depends on how those cases are chosen. A strict advantage persists in the finite comparison on compact subsets of the interior, because the error in (76) tends uniformly to zero. A boundary can require terms beyond the leading approximation.
+
+### 8.6   The worst phase
+
+**Corollary 5.** Under $M≥d^{2}$ the sharp uniform lower limit is
+
+::eq 80 lim inf_{d→∞, M≥d^{2}} ||U_{2}(n,M)::e d M|| = 2^{−Y}=||e::864^{1/4}||=0.5013788920342594... .
+
+Indeed if $f(t,u)>Y$ then $t>Y$ and $Y−A<u<1+A−Y$. Consequently
+
+::eq 81 z<2+2A−3Y=Y−B,       −z/2<1/2+A−Y<Y−B.
+
+As $D(z)≤max(z,−z/2)$, the third term would be strictly below $Y$. At $t=Y$, $u=1+A−Y$ all three terms equal $Y$. This proves the continuous optimization. Substitution into $2^{−Y}$ gives the stated constant.
+
+For the integer realization take $d$ nearest to $2^{j+B/2}$, $M$ nearest to $2^{3j+Y}$ and $n=d+⌊log_{2} M⌋$. Then $t→Y$ and $u→Y−B/2=1+A−Y$. This also explains why both logarithmic coordinates matter. Any interior point can be approached by replacing $B/2$ by the fractional part of the desired $t−u$ and $Y$ by the desired $t$. Use one-sided rounding where necessary at an integer.
+
+For contrast, if $M=2^{j}−1$ and $d=2^{2j}$ the normalized value tends to 1/2. Neither $v_{2,b}$ nor $v_{3,b}$ can stay bounded away from zero in this case. The phase assumption in the corollary cannot simply be removed.
+
+<!-- page 9   Length near the last switch | 1.96 | 1.14 -->
+
+## 9   A sharp correction at linear lengths
+
+### 9.1   Two remaining choices
+
+This section obtains the real crossing and a uniform integer consequence. It recovers the late-switch expansion of the preliminary comparison [@stair] from Theorem 1. It also explains the size of a finite rounding effect. Here $M≥24$, $n≥M−1$, $R=2^{r}$ and $D=d−1$.
+
+At all sufficiently large such integer lengths only $F=B(1,r)$ and $P=B(2,0)$ are needed. For a proof by contradiction use a subsequence on which another row strictly beats both. The duplicates at $b=r$ can be ignored. As $M=O(d)$ the arguments $v_{3,b}$ all tend to zero. In row 2 with $b≥1$ the arguments have upper limit at most 1/2. Any positive limit in this range gives by (59) a coefficient at most $e/8<1/2$, below the face. For either row with argument tending to zero we can use Section 8.1. If $q_{0}$ is unbounded take a subsequence tending to infinity, which gives a vanishing coefficient. For bounded $q_{0}$ the bound $1/q_{0}+o(1)$ is at most half the face coefficient plus a vanishing term since $b<r$.
+
+### 9.2   Monotonicity without asymptotics
+
+Allow real $n≥M−1$ in (6) and the first line of (7) with $a=M−1$ and $b=0$. At $P$ the unique stationary point solves
+
+::eq 82 ||(M−1)y::1+y|| + ||2(n−M+1)y^{2}::1+y^{2}|| = 2.
+
+This point lies in $(0,1)$ by monotonicity and the endpoint values. Differentiating the log minima with respect to $n$ gives $log(1+y^{2})$ and $log(1+1/D)$ for $P$ and $F$. The derivative in $y$ vanishes. At $y=1/√D$ the left side exceeds two since
+
+::eq 83 (M−1)(D+1)>2(1+√D)(M−1−r).
+
+Indeed $D≥6$ implies $D+1>2(1+√D)$. Thus $y<1/√D$ at the minimum and $P/F$ is strictly decreasing. At fixed $M$ the trial $y=1/√D$ gives an upper bound tending to $1/R$ for this ratio. Hence if $P$ starts above $F$, there is exactly one crossing.
+
+<!-- page 9   A logarithmic correction | 1.96 | 1.14 -->
+
+### 9.3   Locating the crossing
+
+Put $c=e M/(4R)$ and $n=c M+r+z$ for bounded real $z$ with $n≥M−1$. Uniformly over this range as $M→∞$, (82) gives $y=2/M+O(1/M^{2})$. Substituting $2/M$ in the log objective costs $O(1/M^{2})$ since the first derivative vanishes at its minimum and the second is $O(M^{2})$ on the segment. Expansion gives
+
+::eq 84 log P=2 log(M/2)+2+(4n/M−8)/M+O(1/M^{2}), // log F=log R+log d+1−1/(2d)+O(1/d^{2}).
+
+It follows that $M log(P/F)=4c−8−(z−1/2)/c+O((log M)/M)$. When $c$ exceeds one by at least a fixed positive constant, evaluating on opposite sides of the zero of this affine expression brackets the unique real crossing $n_{*}$,
+
+::eq 85 n_{*}=c M+r+1/2+4c^{2}−8c+O((log M)/M).
+
+**Corollary 6.** Set $C=1/2+e^{2}−9e/2$. For any fixed $ε>0$ and all sufficiently large caps, $U_{2}=F$ at every integer length at least $(e/2)M+r+C+ε$. Along $M=2R−1$ one has $U_{2}>F$ at all integer lengths between $M−1$ and $(e/2)M+r+C−ε$ inclusive, eventually.
+
+Indeed subtracting $(e/2)M+r$ from (85) gives
+
+::eq 86 −(e/4)(M/R)(2R−M)+1/2+4c^{2}−8c+o(1).
+
+As $c→e/2$ this tends to minus infinity if $2R−M$ grows unboundedly, and has its largest limit at fixed distance one. If $c$ stays away from $e/2$, (84) evaluated directly at $n=(e/2)M+r+O(1)$ gives a ratio bounded strictly below one. The expansions there follow by the same substitution, since only $n/M$ bounded and $n≥M−1$ were needed for (84). Section 9.2 now gives both uniform statements.
+
+Thus the coefficient $e/2$ alone misses a growing correction. Rounding the truncated expression in (85) need not give the first integer length. The exact comparison is needed near an integer.
+
+For instance, take $M=31$. The approximation $(e/2)M+r+C$ gives about 41.79, with ceiling 42. The first integer length where the face beats the no-free-site half construction is 43. Here the neglected term includes the finite difference between $c$ and $e/2$. Figure 5 shows both the small-size error and the eventual scale of the correction.
+
+<!-- page 10   Switches at integer lengths | 1.44 | 1.07 -->
+
+## 10   Finite tests and counterexamples
+
+### 10.1   Rounding the cap
+
+The first investigation [@stairplan, @stairs] compared rows 1 and 2 only. For $M=255$ row 2 at $b=0$ has 254 costs of 1/2. As $n$ increases from 349 to 350, the order of the two displayed choices reverses. Even a strict win at 350 supplies no proof of optimality among all arrays at that length.
+
+::tab switchcase
+
+For each of the 32 caps $3 · 2^{i}$ and $2^{i+2}−1$, $3≤i≤18$, a search located the first length from $M−1$ onwards at which the face beats or ties row 2 at $b=0$. Integer comparisons on both sides were strict. At $M=1,048,575$ this length is 1,425,176. Figure 5 shows the 16 cases immediately below powers of two. The correction in (85) was derived after the design.
+
+::fig switchplot
+
+Over a separate set of 4,991 distinct pairs with $1≤M≤512$, the face won 3,760 times. All 1,024 cases with $d−1≥8M$ gave the face, as required by the explicit sufficient bound in [@stair]. At 3,559 pairs with $M≤n+1$ the two end choices sufficed. In contrast at $n=8$, $M=15$, the choice $b=1$ exceeds 109.17 while both end choices are below 97.66.
+
+<!-- page 10   Testing the binary construction | 1.8 | 1.13 -->
+
+### 10.2   The leading term can select the wrong row
+
+The leading comparison on the preceding grid used $n$ in place of $d$ in the linear-cap formula, with no third row. It selected the finite winner 4,856 times. Of the 135 errors, 134 selected the face. At $n=12$, $M=96$ it selected $b=3$ but the face won. These are errors within the specified list of 40,498 evaluations. No general finite formula follows from such a selection.
+
+In a second test of the same two rows, enumerate multiplicities of costs on the mesh $j/D$ between zero and one, with $D=4$ at lengths 5 to 17 and $D=8$ at length 8. Of the 39,078 vectors, 12,017 had actual count $m≤4n$ and $d≥5$ at $M=m$. Of those, 11,901 were strictly below the proposed value and 116 were the winning histogram. None exceeded the estimate or remained unresolved by the intervals.
+
+### 10.3   All three binary rows
+
+A larger range of caps [@trip, @tresults] tested 3,175 pairs. Within each pair the three labels at $b=r$ represent the same histogram. The 136,471 labels gave 130,121 different histograms, counting separately across pairs. The face won 2,027 times, halves 990 times and thirds 158 times. In 90 cases dropping the 2/3 costs in favor of one hurt even after reoptimizing. At $n=11$, $M=60$, ten thirds and one two-thirds give more than 522.41, compared with less than 498.11 after this restriction.
+
+On the last sequence in Section 8.2 halves won for $3≤j≤6$, thirds for $7≤j≤17$. Both ranges repeated on multiplying $M$ by $2^{24}$ and increasing $n$ by 24. For the phase comparison [@phase], a separate rational check found 773 strict third-region midpoints in a $256$ by $256$ grid. This secondary calculation checks the region against the three separate penalties.
+
+For a direct challenge we then included all multiplicities on the sixths mesh at lengths 9 to 16. The count before filtering was 238,722. Retain those with $d≥5$ at their actual strict count. Table 3 also reports a second evaluation of each array after adding 100 free sites and multiplying its count by $2^{100}$. The array has the same normalized value. The set of available competitors can change.
+
+::tab grids
+
+<!-- page 10   A shortcut that fails | 1.96 | 1.14 -->
+
+Across 4,802 original $(n,M)$ pairs the enlargement raised the normalized candidate ceiling in 26. The two lost identities occurred at $(9,28)$ and $(16,14)$. In the first the best choice changed from family 2 with $b=2$ to family 3 with $b=99$. In the second it changed from family 2 with $b=0$ to family 3 with $b=96$. The 100 added coordinates do not have to be the 100 free coordinates of an optimizer.
+
+### 10.4   Could the vertex argument hold without its hypotheses?
+
+At the ratio $K/H_{0}=3$ take all histograms on $1/3,1/2,2/3,1$ with $h$ sites, $1≤h≤18$. No triple passes. For each integer $1≤Q≤L_{2}(h)$ compare every histogram with count at most $Q$ to the row 3 construction at this $h,Q$. The histogram list covers the vertex types. Its members need not be vertices.
+
+In the first comparison use each histogram’s own minimizing tilt. In the second use the minimizing tilt for the row 3 choice on both sides. A strict advantage at the latter tilt can vanish on minimizing again. The rows of Table 4 record both comparisons.
+
+::tab vertices
+
+Consequently a proof that simply discards all half costs at every budget cannot work. At $h=9$, $Q=5$, four halves and five ones beat a histogram with two costs of 1/3, one of 2/3 and six ones. This winning alternative is included in row 2 of the full list. Among the 100,128 comparisons with $a/h≥0.91$ neither test gave a strict excess, though some small cases were ties. In this grid the largest $a/h$ admitting an excess was 0.80.
+
+This is a test of one step in the proof, with a fixed set of four costs. It does not test the deductions from the probability gap that bring a competing sequence to that step. The eventual claim uses that reduction and the large-$h$ estimates of Section 7. An absence of counterexamples on a coarse mesh would establish neither.
+
+<!-- page 10   Beyond two letters -->
+
+### 10.5   Boxes with three to five letters
+
+In the extension [@pproof, @presults] we compared box shapes, then separately challenged the best box by more general costs. At each $q=3,4,5$ and $3≤n≤34$ use every attainable product of the $b_{i}$ as a cap $M$, with $d≥3$. At each exact volume take the largest value over all histograms. Then take a running maximum in increasing order of volume. The two operations answer different questions.
+
+::tab sizes
+
+Across these 158,143 cases a smaller box won 129,115 times. The grid is weighted heavily toward $q=5$. With $q=3$, $n=6$, $M=32$, take three full and three singleton sites. The resulting volume 27 gives 364.5. The only volume-32 histogram has five doubletons and one singleton and gives less than 343.12. All 528 tested powers per alphabet favored the exact size. In an additional comparison at 595 ternary settings a box strictly beat the product using just full and singleton sites with $r$ full sites in 530 cases. The other 65 had that very product as winner.
+
+For the cost mesh $0,1/D,...,1$ sort the $q$ costs within each site and require one zero. Distributing the other $q−1$ costs among $D+1$ choices gives $J=C(q−1+D,D)$ site types, and their multisets of size $n$ number $C(n+J−1,n)$, where $C$ is the binomial coefficient. Use $M$ equal to the **actual** strict count of each, retaining $d≥3$.
+
+::tab prism
+
+No eligible array among the 280,636 exceeded the permitted box score. All 420 agreements were identities with the maximizing histogram. The pool already contained 893 boxes, so the remaining 473 boxes lost too. There were no unresolved overlaps of distinct candidates in these comparisons.
+
+The enumerations use multiplicities. Treating each row of a table as a sample from a random population would require an additional probability model. No such interpretation enters the proofs.
+
+<!-- page 11   Reproducing the calculations | 1.94 | 1.14 -->
+
+## 11   Verification and limits
+
+### 11.1   Bracketing a minimum
+
+On a mesh with denominator $D$, write $y=exp(−t/D)$, $P_{i}(y)=∑_{j} y^{D x_{ij}}$. The objective is $y^{−D} ∏ P_{i}(y)$. Its log derivative in $log y$ vanishes when
+
+::eq 87 ∑_{i} ||y P'_{i}(y)::P_{i}(y)|| = D.
+
+The left side is a sum of tilted expectations of integer costs. Its derivative in $log y$ is a sum of variances. If the total at one is at most $D$, use one. Otherwise there is a unique interior root, since the left side tends to zero as $y$ tends to zero and at least one site is nonconstant. Use the signs after clearing all positive denominators to bracket the root.
+
+For $0<l≤y≤u$ the objective is between $u^{−D} ∏ P_{i}(l)$ and $l^{−D} ∏ P_{i}(u)$. This encloses the optimum when the bracket contains its minimizer. Binary programs use dyadic arithmetic with denominator $2^{112}$ and outward rounding, including at multiplications for large powers. The categorical comparison uses brackets on the $2^{−72}$ lattice. Identical histograms can be checked directly. Intervals that touch for unequal shapes require an additional argument, an exact tie such as at $y=1$, or an unresolved flag.
+
+For a second check on counts, multiply the site polynomials, discarding terms of degree $D$ and above at every step. Sum the surviving coefficients. The result equals the count of words strictly below one. The test programs compare counting methods, including enumeration of words on small examples, and use rational arithmetic to check enclosures. Published decimal endpoints can be less discriminating than the calculations.
+
+### 11.2   Cost of checking
+
+The principal reconstructions in both orders took 21.54 and 21.49 seconds for the initial binary comparison, 545.26 and 571.12 seconds for the three families, and 489.49 and 462.48 seconds for the categorical calculation. Each used one local CPU worker. The order checks on the initial binary comparison were strengthened after a first run that did not reverse every vector. The strengthened tests produced the same bytes.
+
+<!-- page 11   Reproduction and open problems | 1.6 | 1.1 -->
+
+### 11.3   Files and commands
+
+The accompanying code is standard-library Python, tested under CPython 3.13.14. Run these commands at the root of the bundled study, with assertions enabled. The first checks the source inventory against its revision, the second also reconstructs the numerical displays and runs the 25 unit tests, and the last repeats both traversals of all three new comparisons.
+
+::code python -I -B verify.py source / python -I -B verify.py check / python -I -B verify.py all
+
+The full run can also be split into modes `binary` and `boxes`. Each invocation starts the comparison programs in clean processes. The two traversals use distinct enumeration orders but share interval kernels. Reproducibility within one implementation gives no guarantee against a shared mistake. The ten numerical displays are reconstructed from the formulas and records in [@ncheck]. All ten intentional substitutions of an incorrect display were detected, changing one array at a time.
+
+### 11.4   Limits and open problems
+
+The results concern a cap on a count, not exact equality to that count, and a supremum, not an assertion that every limiting construction attains it. Theorems 1 and 2 do not give a numerical threshold for their validity. An effective onset, the possible failures at smaller deficits and near-equality stability of the optimizing arrays remain open here. The fixed alphabet condition is used both in controlling the gap and in comparing the finite list of possible ordinary site sizes. Growth of the alphabet could alter both reductions.
+
+This investigation arose from comparing local constraints on probability and memory. The extremal problem has a precise independence assumption. Word probabilities in a recurrent writer are ordinarily conditional on earlier words. Applying a ceiling here to such a writer would require additional hypotheses and evidence.
+
+### 11.5   Disclosure
+
+This manuscript builds on the same project’s power-size calculation and reverse exponential bounds. We identify that overlap in Section 2. The new computations use synthetic inputs and no private records. An OpenAI coding assistant contributed to the research questions, proofs, literature search, computer checks, drafting and typesetting. Human verification, authorship, affiliation, funding, competing interests and the selected venue’s disclosure requirements remain to be addressed before submission.
+
+<!-- page References    1–11 | 1.64 | 1 -->
+
+## References
+
+::refs 1-11
+
+<!-- page References    12–23 | 1.16 | 1 -->
+
+## References, continued
+
+::refs 12-23
+
+<!-- page References    24–34 | 1.77 | 1 -->
+
+## References, continued
+
+::refs 24-34

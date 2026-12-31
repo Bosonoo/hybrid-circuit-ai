@@ -1,0 +1,145 @@
+"""Regenerate the BibTeX and CSL JSON files in first-citation order (stdlib).
+
+Run after build.py, which checks the in-text reference keys and lays out the
+bibliography. The rich source records in references.json are authoritative.
+The PDF and HTML render shortened contributor lists for some long bylines.
+The machine-readable exports keep the full bylines. No network required.
+"""
+from pathlib import Path
+import argparse
+import json
+import re
+import sys
+
+HOME = Path(__file__).resolve().parent
+
+
+def ensure(test, msg):
+    if not test:
+        raise ValueError(msg)
+
+
+def unique(fields):
+    out = {}
+    for k,v in fields:
+        ensure(k not in out, 'duplicate key ' + k)
+        out[k]=v
+    return out
+
+
+def read_json(path):
+    return json.loads(path.read_text('utf-8'), object_pairs_hook=unique)
+
+
+def parse_authors(s):
+    for name in s.split(' and '):
+        if name.startswith('{') and name.endswith('}'):
+            yield {'literal':name[1:-1]}
+        else:
+            if ', ' in name:
+                family,given = name.split(', ',1)
+            else:
+                given,family = name.rsplit(' ',1)
+            yield {'family':family, 'given':given}
+
+
+def tex(text):
+    return re.sub(r'(?<!\\)([&%#_$])', r'\\\1', str(text))
+
+
+def bibtex(key,entry):
+    fields = dict(entry['bib'])
+    kind = fields.pop('kind')
+    fields['title'] = '{'+entry['title']+'}'
+    fields['year'] = entry['year']
+    if entry.get('doi'):
+        fields['doi'] = entry['doi']
+    fields['url'] = entry['url']
+    lines = []
+    for k,v in fields.items():
+        val = str(v) if k in {'url','doi','eprint'} else tex(v)
+        ensure('\n' not in val and val.count('{')==val.count('}'),key)
+        lines.append('  '+k+' = {'+val+'}')
+    return '@'+kind+'{'+key+',\n'+',\n'.join(lines)+'\n}'
+
+
+def csl(key,entry):
+    fields = dict(entry['bib'])
+    kind = fields.pop('kind')
+    typ = dict(article='article-journal', inproceedings='paper-conference',
+               book='book', incollection='chapter', misc='document')[kind]
+    out={'id':key, 'type':typ, 'title':entry['title'],
+         'author':list(parse_authors(fields.pop('author'))), 'URL':entry['url']}
+    ensure(len(out['author']) == len(entry['authors']), (key, 'byline'))
+    year = str(entry['year'])
+    if year.isdecimal():
+        out['issued'] = {'date-parts':[[int(year)]]}
+    elif year != 'n.d.':
+        out['issued'] = {'literal':year}
+    if entry.get('doi'):
+        out['DOI'] = entry['doi']
+    for old,new in [('volume','volume'),('booktitle','container-title'),
+                    ('number','issue'),('journal','container-title'),
+                    ('edition','edition'),('series','collection-title'),
+                    ('publisher','publisher'),('address','publisher-place'),
+                    ('note','note'),('eid','number')]:
+        if old in fields:
+            out[new]=str(fields.pop(old))
+    if 'pages' in fields:
+        out['page']=fields.pop('pages').replace('--','-')
+    if 'eprint' in fields:
+        out['archive']=fields.pop('archivePrefix')
+        out['archive_location']=fields.pop('eprint')
+        out['genre']='Preprint'
+        out['publisher']=out['archive']
+        out['number']=out['archive_location']
+    if 'howpublished' in fields:
+        medium=fields.pop('howpublished')
+        out['medium']=medium
+        if 'github.com/' in entry['url']:
+            out['publisher']='Bosonoo/hybrid-circuit-ai'
+            out['version']=entry['url'].split('/blob/')[-1].split('/')[0]
+            out['genre']='Research record'
+        else:
+            out['genre']=medium
+    ensure(not fields, (key,fields))
+    return out
+
+
+def exports(folder):
+    refs = read_json(folder/'references.json')
+    layout = read_json(folder/'layout.json')
+    body = (folder/'body.md').read_text('utf-8')
+    cited = list(dict.fromkeys(re.findall(r'@([A-Za-z0-9._:-]+)',body)))
+    keys = sorted(layout['references'],key=layout['references'].get)
+    ensure(cited == keys,(folder,set(cited)^set(keys),'citation order differs'))
+    ensure(set(refs)==set(keys) and not any(layout[k] for k in ('missing','unused','notyet')),folder)
+    ensure([layout['references'][k] for k in keys] == list(range(1,len(keys)+1)),folder)
+    bib = '\n\n'.join(bibtex(key,refs[key]) for key in keys)+'\n'
+    ensure(re.findall(r'^@[a-z]+\{([^,]+),',bib,re.M)==keys,folder)
+    items=[csl(key,refs[key]) for key in keys]
+    ensure(all(item['URL'].startswith('https://') for item in items),folder)
+    return {'references.bib':bib,
+            'references.csl.json':json.dumps(items,indent=2,ensure_ascii=False)+'\n'}
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('paper',nargs='+',help='one or more directory labels')
+    parser.add_argument('--check',action='store_true',help='check without changing files')
+    args=parser.parse_args()
+    for label in args.paper:
+        folder=HOME/label
+        ensure(len(label)==1 and label.isupper() and label.isalpha(),label)
+        data=exports(folder)
+        for name,src in data.items():
+            fn=folder/name
+            if args.check:
+                ensure(fn.read_text('utf-8')==src,'out of date: '+str(fn))
+            else:
+                fn.write_bytes(src.encode('utf-8'))
+        print(label,len(json.loads(data['references.csl.json'])),'cited records')
+
+
+if __name__ == '__main__':
+    main()

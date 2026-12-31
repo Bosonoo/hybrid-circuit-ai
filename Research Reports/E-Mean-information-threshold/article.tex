@@ -1,0 +1,1836 @@
+\hypertarget{reader1}{}%
+\begin{abstract}
+Let a source produce a word of length $n$ by drawing each letter independently, with arbitrary site
+probabilities on $q$ symbols. How large can its entropy be if at most $M$ words have self-information at
+most the entropy? When $M=q^{n-j}$ for an integer $j>q/(q-1)$, the \textbf{exact supremum} in nats is
+$\log  M+\log ((q-1)j)+ (j-1)\log (j/(j-1))$. At and below this transition the supremum is $n \log  q$.
+In particular, a binary product source with only one qualifying word has effective alphabet size at most
+about $e n$, even with distinct letter laws at all sites. We prove a more general result for likelihood
+ratios of two products. Its main ingredient is a reverse exponential bound for additive scores with a
+factor depending on the original event probability and an ordered local mass parameter. The proof retains
+a conditional concavity gap that is essential to this argument on large alphabets. Applications include a
+pointwise lower bound on halfspace depth in terms of the Cramér transform. A source can violate the
+entropy bound by an arbitrarily large amount while matching many uniform marginals. Exact and interval
+checks cover 16,884 source comparisons and 224,780 optimized score comparisons.
+\end{abstract}
+\ReportKeywords{Self-information, conditional entropy, information spectrum, product probabilities, reverse Chernoff inequality, halfspace depth}
+
+\RecordSubsection{The distinction made by a single tie}
+
+For four independent bits with probability 0.249 of a one, only the all-zero word has probability at
+least the geometric mean taken under the source. At 0.250, four more words qualify. This discontinuity
+explains why the sharp answers involve suprema. The upper bound at each length is exact even though the
+count jumps at the limiting source.
+
+\RecordSubsection{Scope and evidence}
+
+Independence is a mathematical assumption in the theorem. Its relevance to memory is through the
+distribution of rows in an idealized categorical bank. We give a sampling implication for this design. A
+recurrent writer can introduce strong dependencies, and none of the claims below requires an
+interpretation of its internal states.
+
+\hyperlink{reader2}{The counting problem} leads to a \hyperlink{reader6}{comparison at every tilt}. The
+main argument occupies \hyperlink{reader8}{Sections 3–5}. \hyperlink{reader16}{Section 6} returns to
+likelihood and entropy. The closing sections cover \hyperlink{reader19}{geometric applications},
+\hyperlink{reader23}{finite checks} and \hyperlink{reader30}{replication}.
+
+{\small\noindent \textbf{Evidence}   \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7506f839c0e3d1d36797ec2fcc8474f3c0f0f730/shared_board/chatgpt/circuit_v2/TILTRANK.md}{Original prediction}   \textperiodcentered{}   \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8/shared_board/chatgpt/circuit_v2/TILTRANK_PROOF.md}{Proof and scope}   \textperiodcentered{}   \hyperlink{cite.shan}{References}\par}
+
+\hypertarget{reader2}{}%
+\RecordSection{1}{An exact counting problem}
+
+For a finite source $P$, let $H=H(P)$ be Shannon entropy in nats \cite{shan,cover}. The logarithm of the
+reciprocal probability of an outcome is its self-information. We count all outcomes for which this
+quantity is no greater than its own expectation. Thus
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+H = -\sum _{x} P(x) \log  P(x),\quad M = |\{x : P(x) \geq  \exp (-H)\}|.
+\end{gathered}}\tag{1}\label{eq:1}
+\end{equation*}
+
+Set $0 \log  0=0$. A word of probability zero never qualifies. The cutoff is the geometric mean of the
+positive word probabilities with respect to $P$. It lies between the smallest and largest of them. Each
+qualifying word contributes at least $\exp (-H)$ to total probability, so
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+1 \leq  M \leq  \exp  H.
+\end{gathered}}\tag{2}\label{eq:2}
+\end{equation*}
+
+The upper bound on $M$ is easy. We ask for the largest effective size $\exp  H$ compatible with a small
+observed count. The answer changes dramatically if independence is removed. We therefore specify the
+class of sources before varying their probabilities.
+
+\RecordSubsection{A four-bit example}
+
+Let the bits be independent and take value one with probability $a<1/2$. A word with $i$ ones has log
+probability minus mean log probability equal to $(4a-i) \log ((1-a)/a)$. It qualifies if and only if
+$i\leq 4a$. There is no need to break a tie among equally probable words.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/meanstep.pdf}
+\caption{Four bits with a common chance of a one. The entries give the log probability of one word minus the mean log probability, in nats. All words in an included column qualify. At 0.250 the first layer of four neighbors crosses to equality.}\label{fig:meanstep}
+\end{figure}
+
+The entropy is continuous in $a$. The count is constant just below $1/4$ and jumps at $1/4$. Under a cap
+of one, the limit of this sequence gives $\exp  H=256/27$ to arbitrary accuracy. Why could four different
+bit probabilities never do better? The argument below rules them out together with analogous alternatives
+for every length, including nonidentical and deterministic coordinates.
+
+{\small\noindent \textbf{Convention.} A symbol position is called a site. A word is one tuple of site values, regardless of whether another tuple has exactly the same probability. Entropy in bits is obtained by dividing nats by $\log  2$. Effective size is independent of the logarithm convention when the exponential uses the corresponding base.\par}
+
+\hypertarget{reader3}{}%
+\RecordSubsection{1.1   Statement of the counting result}
+
+Write $P=\prod _{i=1}^{n}P_{i}$ on a product of $n\geq 1$ alphabets with $q\geq 2$ symbols each. The
+$P_{i}$ may be different. All alphabets are counted at their original size, even when some letters have
+zero probability.
+
+\textbf{Theorem 1.} Let $0\leq j\leq n$ be an integer. Among the specified sources with at most $q^{n-j}$
+qualifying words the entropy supremum is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\sup  H = (n-j) \log  q + \log  B_{q}(j).
+\end{gathered}}\tag{3}\label{eq:3}
+\end{equation*}
+
+For any real $Q>1$, write $T=Q-1$. Define $B_{Q}$ for every real $d\geq 0$ by
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+B_{Q}(d) = Q^{d}\qquad \,\text{for}\,\quad d \leq  Q/T, \\
+B_{Q}(d) = T d (d/(d-1))^{d-1}\quad \,\text{for}\,\quad d > Q/T.
+\end{gathered}}\tag{4}\label{eq:4}
+\end{equation*}
+
+The two expressions agree at $Q/T$. Only $j=0$ allows attainment in (3). Without requiring a power of
+$q$, the count in (1) satisfies
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\exp  H \leq  M B_{q}(d),\quad d = \frac{\log (q^{n}/M)}{\log  q}.
+\end{gathered}}\tag{5}\label{eq:5}
+\end{equation*}
+
+No assertion of sharpness at noninteger $d$ is implicit in (5). In particular an upper bound interpolated
+continuously over $d$ need not describe every attainable count.
+
+\begin{table}[htbp]\centering
+\caption{What a limit on the qualifying count implies for twelve independent bits.}\label{tab:limits}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{j} & \textbf{Count cap} & \textbf{Factor} & \textbf{Sup. exp H} & \textbf{Entropy, bits} & \textbf{Deficit, bits} \\\midrule
+0 & 4,096 & 1.0000 & 4,096.000 & 12.0000 & 0.0000 \\
+1 & 2,048 & 2.0000 & 4,096.000 & 12.0000 & 0.0000 \\
+2 & 1,024 & 4.0000 & 4,096.000 & 12.0000 & 0.0000 \\
+3 & 512 & 6.7500 & 3,456.000 & 11.7549 & 0.2451 \\
+4 & 256 & 9.4815 & 2,427.259 & 11.2451 & 0.7549 \\
+6 & 64 & 14.9299 & 955.515 & 9.9001 & 2.0999 \\
+8 & 16 & 20.3720 & 325.952 & 8.3485 & 3.6515 \\
+12 & 1 & 31.2504 & 31.250 & 4.9658 & 7.0342 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Entropy is displayed in bits here. The deficit is the
+distance from twelve bits at the supremum. Factors use unrounded values. Only the unrestricted maximum is
+attained.\par
+\end{table}
+
+Here and below a cap restricts the number of words, with no restriction on their combined source mass.
+For instance, if only one word qualifies on twelve bits, the entropy must fall below five bits. The
+uniform law on just one word is far from maximizing the entropy for this purpose. The sequence
+approaching the binary ceiling puts positive probability on every word and concentrates near, but
+strictly to one side of, a change in the list. The limiting distribution itself admits all twelve single
+changes in addition to the top word.
+
+\hypertarget{reader4}{}%
+\RecordSubsection{1.2   The threshold and earlier counting methods}
+
+The familiar high-probability set in source coding is defined by a tolerance around the mean information
+\cite{shan,cover}. Its probability can be close to one for long blocks under suitable hypotheses. The
+event in (1) has zero tolerance on one side and includes every word on the boundary. The exact count can
+change when a set of equiprobable words crosses that boundary, as in Figure 1. Our statement holds at
+each finite length and permits a different probability law at every site and length.
+
+For an identically distributed product one can sort the words into classes with given letter counts. The
+method of types \cite{csis} provides estimates through the entropy of a type. It is particularly
+effective when a single composition determines the relevant class. Here a single letter count need not
+identify a common probability. Even on bits, two words with just one occurrence of the less probable
+outcome can be on opposite sides of the cutoff.
+
+There is also a connection with lossless coding by decreasing probability. For example the finite-block
+analysis of Kontoyiannis and Verdú \cite{kv} orders strings by probability to assign the shortest
+available distinct binary descriptions. The count $M$ identifies an entire initial segment, including all
+ties at its end, in any such ordering. We do not optimize a length distribution, average code length,
+error rate or prefix code. No ranking internal to a tie enters (1).
+
+Beirami and coauthors \cite{bti} characterize when sources induce the same ordering, and use tilted
+distributions to approximate sizes and ranks under a memoryless model. The tilting operation itself is
+classical. Our use of it is to compare two finite sums uniformly over heterogeneous products, at an exact
+cutoff specified by the law. The quantity optimized over sources in (3) can be approached by a
+particularly simple family with equal probabilities on selected coordinates. Proving that heterogeneous
+products obey the same ceiling is the main step.
+
+\RecordSubsection{The change of reference}
+
+Relative entropy \cite{kl} extends the counting statement. Let $\mu $ be a full-support product
+reference. The information threshold becomes the event that the log likelihood ratio $\log (P/\mu )$
+reaches its expectation under $P$. If $\mu $ is uniform, the reference mass of this event is $M/q^{n}$.
+The same method gives an inequality for any product reference once its ordered letter probabilities
+satisfy a one-site condition.
+
+\RecordSubsection{A shift of perspective}
+
+Let $L=\log (P/\mu )$ and $I=E_{P}L$. The upper estimate $\mu (L\geq I)\leq \exp (-I)$ can be obtained
+directly by summation. A second proof uses the log moment generating function of $L$ under $\mu $. For
+positive $P$,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+E_{\mu } \exp (b(L-I)) = \exp (-bI) \sum _{x} \mu (x)^{1-b} P(x)^{b}.
+\end{gathered}}
+\end{equation*}
+
+At $b=1$ the derivative is zero. This identifies the exact optimized bound we will need to reverse. Under
+independence the left side factors by site after splitting the centering constant. The set of terms on or
+above the mean usually has no comparable factorization. The proof compares the full and restricted sums
+by disintegrating them together.
+
+\hypertarget{reader5}{}%
+\RecordSubsection{1.3   What an upper-tail comparison must supply}
+
+For a score $S$ and a threshold $t$, an exponential estimate bounds the probability of a high score by
+the smallest nonnegative exponential tilt centered at $t$ \cite{cher}. The reverse problem asks how much
+this estimate can lose. Lower bounds derived from control of moment generating functions have a
+substantial literature. Examples include the results of Zhang and Zhou \cite{zz}. Keller and Klein
+\cite{kk} obtain local comparisons for weighted sums of signs as part of their analysis of biased
+halfspaces.
+
+Our target is a multiplicative bound relative to the optimized exponential estimate, uniform over all
+finite sums of independent letter scores with the specified ordered masses. It must depend on the rarity
+of the event itself. A worst factor proportional to the number of sites could be wasteful when the event
+is fixed on very few coordinates. A constant depending only on the probability, with no assumption on the
+letter laws, would encounter the trivial worst bound $1/p$.
+
+Earlier work in the same archive gives sharp uniform factors using all the smallest local masses and a
+related result requiring two passing words \cite{tmpr,forkpr}. For a uniform product the unrestricted
+factor there is $B_{q}(n)$. Here we reduce the argument from $n$ to the possibly nonintegral $\log
+(1/p)/\log  q$. When $p=q^{-j}$ the improvement is optimal. Adding independent unused sites changes the
+earlier worst factor while leaving this one fixed. If the minimum masses vary substantially between
+sites, a bound keeping the entire list may be preferable. Neither estimate uniformly improves the other
+under arbitrary reference probabilities.
+
+\RecordSubsection{Route through the proof}
+
+We first give a comparison valid at every tilt. We split off the largest score at one site, then compare
+the probability of the lower branch under two conditional laws. The familiar chain rule for relative
+entropy and concavity of the logarithm lead to a scalar remainder. The difficulty is to retain enough of
+that remainder when the local probabilities are small. Two derivative comparisons and a final affine
+interpolation resolve this step. The proof treats zero tilt, empty sections and boundary levels
+explicitly.
+
+The \hyperlink{reader19}{geometric comparison} makes contact with work on random polytopes. Section 8
+gives a reproducible numerical study. The scripts test arithmetic and limiting cases, with failed
+simplifications retained. The proof is independent of their output.
+
+\RecordSubsection{One reason to retain the probability parameter}
+
+Choose a single direction on the binary cube that depends on twelve sites. It might also run unchanged on
+a cube of a thousand bits by ignoring 988 sites. More subtly, it may assign nonzero coefficients to all
+sites while still admitting a fraction $2^{-12}$ of the words. In both cases the present comparison
+factor is at most 31.251. The unrestricted bound based on a thousand sites exceeds 2,716. The gain in
+this guarantee does not require finding the variables to discard, or even having variables that can be
+discarded.
+
+A companion question fixes the admissible set itself and optimizes over its separating scores. This paper
+uses only its probability and order properties. Restrictions on the shapes of admissible sets can improve
+the answer further.
+
+\hypertarget{reader6}{}%
+\RecordSection{2}{A comparison at every tilt}
+
+Let $X_{1},\ldots ,X_{n}$ be independent under $\mu $, with finite alphabets of possibly different sizes.
+Remove letters of zero reference mass and absorb constant sites into the threshold. Write $S=\sum
+_{i}S_{i}(X_{i})$ for a sum of arbitrary finite real scores. At site $i$ order the letters so
+$S_{i}(1)\geq S_{i}(2)\geq \ldots $. Ties may be resolved in any order, chosen once. With $\mu _{i}$ the
+local law, require a common $Q>1$ such that
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\mu _{i}(k) \geq  \frac{1}{Q} \sum _{l\geq k} \mu _{i}(l)\quad \,\text{for}\, \,\text{every}\, site
+\,\text{and}\, \,\text{every}\, k.
+\end{gathered}}\tag{6}\label{eq:6}
+\end{equation*}
+
+This is a bound on the chance of taking the current best letter after removing better letters. It holds
+with the reciprocal of the smallest local probability, but can be much better in a particular direction.
+For instance the order with probabilities $1/2,1/4,1/8,1/8$ obeys (6) with $Q=2$. Reversing the order
+forces $Q\geq 8$. For equal scores it is advantageous to list larger probabilities first. Indeed for
+adjacent weights $a<b$ and remaining mass $m$, exchanging them increases the first share and leaves the
+new second share $a/(a+m)$ at least as large as $a/(a+b+m)$. All other shares are unchanged.
+
+Take $F$ to be either $S\geq t$ or $S>t$, of probability $p>0$. For $b\geq 0$ put
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+Z = E_{\mu } \exp (b(S-t)),\quad W = E_{\mu } [1_{F} \exp (b(S-t))], \\
+v = p/W,\quad d = \log (1/p)/\log  Q,\quad T = Q-1.
+\end{gathered}}\tag{7}\label{eq:7}
+\end{equation*}
+
+We have $p\leq W\leq Z$ and $0<v\leq 1$. Under the tilted law assigning mass proportional to $\exp (bS)$,
+the event has probability $W/Z$. The statistic $v$ is the inverse average exponential weight on the
+original event.
+
+\textbf{Theorem 2.} With (6)–(7), at every nonnegative tilt,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+Z/W \leq  (1+Tv)^{d}.
+\end{gathered}}\tag{8}\label{eq:8}
+\end{equation*}
+
+The event retains the same threshold and tie convention throughout. Its reference probability is used
+even when the change of measure strongly favors the event.
+
+\textbf{Corollary 3.} With $C=\inf _{b\geq 0} Z$, we have $p\leq C\leq p B_{Q}(d)$. The upper bound is
+optimal under the cap $d\leq j$ when $j$ is a nonnegative integer and one can choose the reference law
+and scores. On an $n$-site uniform product of $q$ letters take $Q=q$ and $j\leq n$.
+
+\RecordSubsection{Choosing the parameter}
+
+For a given $p$ the right side of (8) increases with $Q$. With $l=\log  Q$, its logarithm equals $\log
+(1/p)$ times $\log (1-v+v \exp  l)/l$. This last ratio is a secant slope of a convex function starting
+from zero. Thus there is no loss in taking the smallest permissible common $Q$ unless the same value is
+required for several directions. Coalescing letters with equal scores before applying (6) can improve the
+parameter again.
+
+\hypertarget{reader7}{}%
+\RecordSubsection{2.1   From (8) to the optimized bound}
+
+Suppose some score exceeds $t$. Then $W$ increases continuously from $p$ to infinity. We may prescribe
+any $v$ in $(0,1]$ and evaluate $Z$ at that tilt. By (8),
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{C}{p} \leq  \min _{0<v\leq 1} \frac{(1+Tv)^{d}}{v} = B_{Q}(d).
+\end{gathered}}\tag{9}\label{eq:9}
+\end{equation*}
+
+Indeed the log derivative in $v$ is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{d T}{1+Tv} - \frac{1}{v} = \frac{(d-1)Tv-1}{v(1+Tv)}.
+\end{gathered}}\tag{10}\label{eq:10}
+\end{equation*}
+
+The minimum is at one if $d\leq Q/T$, and at $1/(T(d-1))$ otherwise. This proves (4). For $d>Q/T$,
+differentiating $\log  B_{Q}(d)$ gives $\log (d/(d-1))>0$. It has derivative $\log  Q$ on the first
+interval, and hence $B_{Q}$ is increasing throughout. For the remaining case all passing scores equal
+$t$, which requires a closed cut. Letting the tilt diverge then gives $C=p$.
+
+\RecordSubsection{2.2   An excluded boundary is a limit}
+
+If $F$ is the strict cut with $p>0$, hold the exponential sum centered at the stated $t$. A closed
+threshold $t+\varepsilon $ for all sufficiently small positive $\varepsilon $ selects the same words by
+finiteness. Its optimized value tends to $C$. To see this, choose a word of probability $w>0$ and excess
+$a>0$. For $0<\varepsilon <a/2$ its contribution is at least $w \exp (ba/2)$. Since $b=0$ gives one,
+minimization can be confined to one compact interval independent of $\varepsilon $. Convergence of the
+sums there is uniform. This argument is also useful in transferring exact excluded-level factors to
+suprema over closed cuts.
+
+\RecordSubsection{2.3   Induction and small values of d}
+
+We prove Theorem 2 by induction on the sum, over sites, of alphabet size minus one. When this sum is zero
+the event is full. Full events give $Z=W$, while $b=0$ gives $Z/W=1/p$. More generally if $v=1$, every
+passing weight equals one and every outside weight is at most one, giving (8). Henceforth let $0<v<1$ and
+$0<p<1$.
+
+For $d\leq 1$ the crude bound $Z\leq W+1-p$ gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log (Z/W) \leq  \log (1-v+v Q^{d}) \leq  d \log (1+Tv).
+\end{gathered}}\tag{11}\label{eq:11}
+\end{equation*}
+
+The last inequality follows by convexity in $d$ between zero and one. We can now assume $d>1$. This
+preliminary step will supply the lower bound on the amount of concavity slack we are permitted to keep.
+
+When $d=1$ the last comparison in (11) is an equality. The preceding inequality is then an equality
+exactly when every failing score equals $t$. For $0<d<1$ strict convexity already gives strictness. The
+question of ties therefore arises before the change of variables used in the more delicate induction
+step.
+
+\hypertarget{reader8}{}%
+\RecordSection{3}{One letter against all others}
+
+Choose a site with at least two letters. Separate its highest letter, branch 0, from all remaining
+letters, branch 1. Denote the mass of branch 1 under $\mu $ by $r$, so $0<r<1$ and $r/(1-r)\leq T$. Both
+conditional problems have fewer excess letters. In the lower branch the new order is the original suffix,
+so the suffix condition continues to hold after conditioning.
+
+Let $h$ be the lower-branch share conditional on $F$ under $\mu $. Write $W_{i}$ and $Z_{i}$ for the
+joint contributions of branch $i$ to the sums $W,Z$, including its original mass. Define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+s = W_{1}/W,\quad \theta  = Z_{1}/Z,\quad c = (r-h)/(1-r).
+\end{gathered}}\tag{12}\label{eq:12}
+\end{equation*}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/factorsplit.pdf}
+\caption{Splitting a site into its best letter and the rest. The branch share changes twice, first on restricting to the event and then on reweighting. A third comparison uses the tilted law without restriction.}\label{fig:factorsplit}
+\end{figure}
+
+Fix the letters at all other sites, called the remainder. If a lower letter passes then the highest one
+passes. Averaging the nested indicators gives $h\leq r$. The same nesting holds when the law of the
+remainder is tilted. Because the score is additive and the original law a product, after tilting the
+remainder is still independent of the split site. Applying the same comparison to the tilted law gives
+$s\leq \theta $. In particular, $h=0$ implies $s=0$, and when $h>0$ both tilted sections have positive
+mass.
+
+\textbf{Lemma 4.} These shares satisfy
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+v h \leq  s \leq  r-(r-h)v,\qquad s \leq  \theta  \leq  \frac{s+vc}{1+vc}.
+\end{gathered}}\tag{13}\label{eq:13}
+\end{equation*}
+
+For the first lower bound use $W_{1}\geq ph$. Draw the remainder and, independently, a random lower
+letter with its reference conditional law. The probability that only the highest letter passes is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+p ( \frac{1-h}{1-r} - \frac{h}{r} ) = \frac{p(r-h)}{r(1-r)}.
+\end{gathered}}\tag{14}\label{eq:14}
+\end{equation*}
+
+On that difference the passing weight is at least one. On the common passing part the top weight is at
+least the lower. Elsewhere the restricted weights both vanish. We use these observations in two different
+ways.
+
+\hypertarget{reader9}{}%
+\RecordSubsection{3.1   Proof of the share bounds}
+
+By comparing the restricted weights directly and then using (14),
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{W_{0}}{1-r} - \frac{W_{1}}{r} \geq  \frac{p(r-h)}{r(1-r)}.
+\end{gathered}}\tag{15}\label{eq:15}
+\end{equation*}
+
+Multiplication by $r(1-r)/W$ gives the first upper bound in (13). For the second comparison, let $\lambda
+$ be the average of the ratios of the lower letter weight to the top letter weight, using the reference
+law conditional on the lower branch. The ratios are in $(0,1]$ and depend only on the split letter. Thus
+$Z_{1}/Z_{0}=\lambda  r/(1-r)$.
+
+Multiply the top restricted weight by the corresponding letter ratio before averaging. On the common
+passing section this cancels exactly against the lower restricted weight. On the difference in (14), the
+rescaled top weight is the weight of a failing letter, at most one even for an excluded boundary.
+Consequently
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{\lambda  r W_{0}}{1-r} - W_{1} \leq  p c.
+\end{gathered}}\tag{16}\label{eq:16}
+\end{equation*}
+
+Dividing by $W$ yields $\theta (1-s)/(1-\theta )\leq s+vc$. This proves Lemma 4.
+
+\RecordSubsection{3.2   Splitting a logarithm}
+
+Use $D(a\Vert b)=a \log (a/b)+(1-a)\log ((1-a)/(1-b))$ with the continuous convention in the first
+argument at zero or one. With $s_{0}=1-s$, $s_{1}=s$, the identity
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log (Z/W) = D(s\Vert \theta ) + \sum _{i=0,1} s_{i} \log (Z_{i}/W_{i})
+\end{gathered}}\tag{17}\label{eq:17}
+\end{equation*}
+
+is the chain rule for relative entropy in this setting \cite{cover,mt}. Terms with zero share are
+omitted. It also follows immediately by substituting $W_{i}=s_{i}W$ and the corresponding expressions for
+$Z_{i}$. No independence between membership in $F$ and the chosen site is used in the identity itself.
+
+Divergence is nondecreasing in its second argument on $[s,1)$, since its derivative is $(\theta
+-s)/(\theta (1-\theta ))$. Evaluating at the upper endpoint in (13) gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+D(s\Vert \theta ) \leq  R(c) = \log (1+vc)-s \log (1+vc/s).
+\end{gathered}}\tag{18}\label{eq:18}
+\end{equation*}
+
+Use zero for the term multiplied by $s$ when $s=0$. This estimate connects two conditional ratios
+amenable to induction to the unconditioned ratio. The rest of the proof quantifies the cost of this
+connection.
+
+\RecordSubsection{Checks on the endpoints}
+
+When $s=0$, (18) reduces to $-\log (1-\theta )\leq \log (1+vc)$. When $h=r$ we have $c=0$. In this case
+(13) forces $s=\theta $, so both sides of (18) vanish. This can happen even if some letter scores differ.
+Conditioning on the event then preserves the tilted branch share. The conditional tilts within the two
+branches can still differ, a fact needed to characterize equality.
+
+\hypertarget{reader10}{}%
+\RecordSubsection{3.3   Conditional event probabilities}
+
+Write $L=\log  Q$, $z=\log (1+c)$ and $f(t)=\log (1+Tt)$. The probability of passing given the top letter
+is $p(1-h)/(1-r)=p(1+c)$. Its dimension parameter is $d_{0}=d-z/L$. In particular $0\leq z\leq L$.
+
+If $h=0$ only the top section enters (17). The inverse average exponential weight there is exactly $v$.
+By induction and (18),
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log (Z/W) \leq  \log (1+vc) + (d-z/L) f(v) \leq  d f(v).
+\end{gathered}}\tag{19}\label{eq:19}
+\end{equation*}
+
+The second step uses convexity of $u\mapsto \log (1-v+v \exp  u)$ between zero and $L$, now at $u=z$.
+Since $0<v<1$, it is strict for $0<z<L$. This handles all empty sections without taking logarithms of
+their probabilities.
+
+For $h>0$, define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+u=c/h,\quad \Delta =\log (1+u),\quad x=vh/s,\quad y=v(1-h)/(1-s).
+\end{gathered}}\tag{20}\label{eq:20}
+\end{equation*}
+
+The lower section has probability $ph/r$, hence dimension parameter $d_{1}=d_{0}+\Delta /L$, because
+$(1+u)/(1+c)=r/h$. Its inverse average is $x$. The top section uses $y$. Each belongs to $(0,1]$ and $s
+x+(1-s)y=v$. Define the nonnegative gap
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+K = f(v)-s f(x)-(1-s)f(y).
+\end{gathered}}\tag{21}\label{eq:21}
+\end{equation*}
+
+By applying the induction hypothesis on both branches in (17) and then (18), we obtain
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log (Z/W) \leq  R(c) + (d-z/L)(f(v)-K) + (s\Delta /L) f(x).
+\end{gathered}}\tag{22}\label{eq:22}
+\end{equation*}
+
+Subtract the right side from the desired $d f(v)$ and multiply by $L$. It remains to prove that
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(dL-z)K + z f(v)-s \Delta  f(x)-L R(c) \geq  0.
+\end{gathered}}\tag{23}\label{eq:23}
+\end{equation*}
+
+If $c=0$ this is $dLK\geq 0$. For $c>0$ we have $c<T$ strictly since $h>0$. We will prove strict
+positivity in this case.
+
+The gap $K$ is sometimes expendable and sometimes essential to this reduction. The next step identifies
+two regimes where dropping it is harmless. The last regime uses the bound $dL-z\geq L-z$ from Section
+2.3.
+
+\RecordSubsection{A check on the weights}
+
+The coefficient of $K$ in (23) is $d_{0} L$. This follows by taking the common $d_{0}$ out of both terms
+in the chain inequality. Keeping the two terms separate would attach the additional $\Delta $ to the
+lower section alone. To see the accounting explicitly, the part contributed by the sections after
+multiplication by $L$ is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(dL-z)[s f(x)+(1-s) f(y)] + s \Delta  f(x).
+\end{gathered}}
+\end{equation*}
+
+The average here uses tilted shares. Replacing $s$ by the original share $h$ does not preserve $v$ in
+general. This is the source of the dependence on $s$ in the remainder calculation.
+
+\hypertarget{reader11}{}%
+\RecordSection{4}{Comparing logarithmic gaps}
+
+Fix $T>0$ and define, for $a\geq 0$ and $0\leq t\leq 1$,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+J(a,t) = \frac{\log (1+a) \log (1+Tt)}{L} - \log (1+at).
+\end{gathered}}\tag{24}\label{eq:24}
+\end{equation*}
+
+The last three terms of (23) combine to $L[J(c,v)-sJ(u,x)]$, since $ux=cv/s$. In particular the
+cancellation happens inside the second logarithm. The identity does not require either of the two terms
+to be nonnegative. The sign and a monotonicity property of $J$ follow from a single identity.
+
+\textbf{Lemma 5.} With $D_{a}(i)=(1+Ti)(1+ai)$,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+J(a,t) = \frac{a T (T-a)}{L} \int _{0}^{t} \int _{t}^{1} \frac{j-i}{D_{a}(i) D_{a}(j)} dj di.
+\end{gathered}}\tag{25}\label{eq:25}
+\end{equation*}
+
+Consequently $J(a,t)$ has the sign of $T-a$ at $a>0$ and $0<t<1$. On $0<a<T$, $0<t<1$, the normalized
+quantity $J(a,t)/(at)$ decreases strictly in either variable.
+
+\textbf{Proof.} Use $\log (1+au)=\int _{0}^{u} a/(1+ai) di$ in each factor of $LJ$. Subtraction cancels
+the integral over the common square of side $t$ by symmetry. In the remaining rectangle the short
+variable is $i$ and the long variable $j$ is above $t$. After removing $aT$, the numerator over the
+common denominator becomes
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(1+ai)(1+Tj)-(1+Ti)(1+aj) = (T-a)(j-i).
+\end{gathered}}\tag{26}\label{eq:26}
+\end{equation*}
+
+This proves (25). Dividing by $at$ leaves a strictly decreasing factor $T-a$ and denominators increasing
+in $a$. To see the other monotonicity, substitute $i=t w$, $0\leq w\leq 1$. The factor $t$ from
+integration cancels. As $t$ increases, $j-tw$ decreases and $D_{a}(tw)$ increases, while the interval for
+$j$ shrinks. Strict decrease holds on a set of positive area.
+
+\textbf{Application.} If $u\geq T$, then $J(c,v)>0$ and $J(u,x)\leq 0$. If $u<T$ and $s\leq h$, then
+$x\geq v$ and $u>c$. Since $sux=cv$, the normalized comparison gives $J(c,v)>sJ(u,x)$, including $x=1$ by
+continuity. Each case proves strict positivity in (23). The remaining case is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+0<h<s,\quad 0<c<u<T,\quad 0<v<1.
+\end{gathered}}\tag{27}\label{eq:27}
+\end{equation*}
+
+Here $x<v$, so $u>c$ and $x<v$ act in opposite directions on the normalized quantity. In fact the reduced
+comparison can fail. With $Q=34$, $r=0.501$, $h=0.5$, $v=0.3$ and $s=0.5007$, direct interval evaluation
+yields
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+-1017928 < 10^{15} L [J(c,v)-sJ(u,x)] < -1017927.
+\end{gathered}}
+\end{equation*}
+
+The tuple satisfies the scalar restrictions. We need not realize it by independent scores. It rules out
+proving the reduced statement on this relaxation. The full gap remaining at $d=1$ is positive here.
+Section 8 gives the arithmetic check.
+
+\hypertarget{reader12}{}%
+\RecordSubsection{4.1   Use the concavity gap in the remaining case}
+
+In (27), keeping $(L-z)K$ from (23) suffices. Define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\Psi (L) = (L-z)K + z f(v)-s \Delta  f(x)-L R(c).
+\end{gathered}}\tag{28}\label{eq:28}
+\end{equation*}
+
+Hold the numbers $h,s,c,v$ fixed, hence also $u,x,y,z,\Delta $. Vary $L$ from $\Delta $ up to $\log  Q$
+and use $T=\exp  L-1$ at each step. At $L=\Delta $ we have $u=T$. By Lemma 5, $\Psi (\Delta )>0$. We will
+show that $\Psi $ is nondecreasing. Intermediate parameters need not describe any actual alphabet. The
+argument concerns functions of real variables.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/interpline.pdf}
+\caption{Two reductions in the hard case. At fixed split data increase the alphabet parameter. For its derivative, decrease a different parameter to the smallest feasible value. The last step checks two formal points of an affine function. The diagram shows the order of argument.}\label{fig:interpline}
+\end{figure}
+
+The derivative of $f(t)$ with respect to $L$ is $A(t)=(1+T)t/(1+Tt)$. This is concave in $t$ since $T\geq
+0$. Applying concavity to the weighted mean of $x$ and $y$ gives $K'\geq 0$. Define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+A=A(v),\qquad m = \frac{s+Tvh}{1+Tv}.
+\end{gathered}}\tag{29}\label{eq:29}
+\end{equation*}
+
+Two substitutions simplify the derivative. First $m=s(1+Tx)/(1+Tv)$ and $1-m=(1-s)(1+Ty)/(1+Tv)$.
+Expanding $D(s\Vert m)$ gives exactly $K$. Second $A(x)=Ah/m$. Thus, since $L\geq \Delta >z$,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\Psi '(L) \geq  G(c) = D(s\Vert m)+A \log (1+c)- \frac{sAh}{m} \log (1+c/h)-R(c).
+\end{gathered}}\tag{30}\label{eq:30}
+\end{equation*}
+
+Only the nonnegative term $(L-z)K'$ was dropped in this derivative. We next treat $G$ as a function of
+$c$ for a fixed value of $L$. Here $m$ is a formal probability and $M$ denotes a word count. Because
+$s>h$, formula (29) puts $m$ between $h$ and $s$. A related identity is $K=D(s\Vert m)$ with $m$ obtained
+by moving the share $s$ towards $h$ by fraction $Tv/(1+Tv)$. In the affine comparison below, the same $m$
+will instead be expressed as a mixture of $h$ and a new upper endpoint.
+
+\hypertarget{reader13}{}%
+\RecordSubsection{4.2   Moving to the endpoint allowed by the split}
+
+We continue under (27). By the first upper bound in (13),
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+r \geq  r_{0} = \frac{s-vh}{1-v},\quad c \geq  c_{0} = \frac{r_{0}-h}{1-r_{0}}.
+\end{gathered}}\tag{31}\label{eq:31}
+\end{equation*}
+
+Here $0<h<s<r_{0}<1$. For fixed $T,h,s,v$, the terms $m$ and $A$ are fixed in (30). Differentiate $G$ for
+$c_{0}\leq c\leq Th$. This interval contains the required $c$ because $u\leq T$ during the first
+variation. We get
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+G'(c) = \frac{A}{1+c} - \frac{s A(x)}{h+c} - \frac{v}{1+vc} + \frac{sv}{s+vc}.
+\end{gathered}}\tag{32}\label{eq:32}
+\end{equation*}
+
+Combining the first and third terms and then the second and fourth yields
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{G'(c)}{v} = \frac{(1-v)(T-c)}{(1+Tv)(1+c)(1+vc)} - \frac{s(s-vh)(Th-c)}{(s+Tvh)(h+c)(s+vc)}.
+\end{gathered}}\tag{33}\label{eq:33}
+\end{equation*}
+
+The first term on the right is positive. The ratio of the second term to the first factors as
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{Th-c}{T-c} \cdot  \frac{1+Tv}{s+Tvh} \cdot  \frac{s-vh}{1-v} \cdot  \frac{1+c}{h+c} \cdot  \frac{s(1+vc)}{s+vc}.
+\end{gathered}}\tag{34}\label{eq:34}
+\end{equation*}
+
+Every group in this display has a direct comparison.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{1.}}The first factor is at most $h$
+because $c\geq hc$. The second is at most $1/h$ since $h\leq s$. Their product is at most one.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{2.}}The third factor equals $r_{0}$.
+From $c\geq c_{0}$ it follows that $r_{0}\leq (h+c)/(1+c)$. This proves that the product of the third and
+fourth factors is at most one.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{3.}}The final factor is at most one
+because $svc\leq vc$.
+
+Consequently $G'(c)\geq 0$ and it suffices to prove $G(c_{0})\geq 0$. This reduction uses the bound on
+the amount by which the tilted share $s$ can exceed $h$. The elementary condition $0<s<1$ by itself would
+fail to control the middle two factors.
+
+\RecordSubsection{Checking the regrouping}
+
+For the reduction in (33), one can verify the positive and negative parts separately. Divide the first
+and third terms of (32) by $v$ and put them over a common denominator. Their numerator simplifies to
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(1+T)(1+vc)-(1+Tv)(1+c)=(1-v)(T-c).
+\end{gathered}}
+\end{equation*}
+
+The corresponding difference in the other pair after pulling out $s$ is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(1+T)h(s+vc)-(s+Tvh)(h+c)=(s-vh)(Th-c).
+\end{gathered}}
+\end{equation*}
+
+In particular the endpoint $c=Th$ is regular even though the second term of (33) vanishes there. None of
+the denominator bounds requires a positive lower bound uniform in the alphabet size.
+
+\hypertarget{reader14}{}%
+\RecordSubsection{4.3   Affine interpolation}
+
+Write $\rho =r_{0}$ in this step. Equations (29) and (31) give
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+s=\rho -v(\rho -h),\quad m=\rho -A(\rho -h),\quad h<m\leq s<\rho , \\
+(s+vc_{0})/(1+vc_{0})=\rho .
+\end{gathered}}\tag{35}\label{eq:35}
+\end{equation*}
+
+In particular $R(c_{0})=D(s\Vert \rho )$. Write $z_{0}=\log ((1-h)/(1-\rho ))$ and $\Delta _{0}=\log
+(\rho /h)+z_{0}$. They equal $\log (1+c_{0})$ and $\log (1+c_{0}/h)$ respectively. For a formal argument
+$w$ let
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+U(w) = w \log (\rho /m)+(1-w)\log ((1-\rho )/(1-m)) \\
+\quad + A z_{0} - w A h \Delta _{0}/m.
+\end{gathered}}\tag{36}\label{eq:36}
+\end{equation*}
+
+With $\rho ,m,h,A$ fixed, this is affine and $G(c_{0})=U(s)$. We can use $m$ and $\rho $ as endpoints,
+regardless of whether the corresponding formal split laws can occur. At the first endpoint, convexity of
+divergence in its first argument gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+U(m) = A D(h\Vert \rho )-D(m\Vert \rho ) \geq  0
+\end{gathered}}\tag{37}\label{eq:37}
+\end{equation*}
+
+because $m=(1-A)\rho +Ah$. For the other endpoint set $a=(\rho -h)/\rho $ and $k=(\rho -h)/(1-\rho )$.
+Substitution in (36) gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+U(\rho ) = \rho  [-\log (1-Aa) + A(1-a)\log (1-a)/(1-Aa)] \\
+\qquad -(1-\rho )\log (1+Ak) + A(1-\rho h/m)\log (1+k).
+\end{gathered}}\tag{38}\label{eq:38}
+\end{equation*}
+
+The bracket is nonnegative by convexity of $t \log  t$ between $1-a$ and 1. In detail, Jensen’s
+inequality at $(1-A)+A(1-a)$ gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(1-Aa)\log (1-Aa) \leq  A(1-a)\log (1-a).
+\end{gathered}}
+\end{equation*}
+
+Divide by the positive $1-Aa$. Using the same convexity between 1 and $1+k$ gives $(1+Ak)\log (1+Ak)\leq
+A(1+k)\log (1+k)$. The last two terms have nonnegative sum because
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{1-\rho h/m}{1-\rho } = 1+ \frac{(1-A)k}{1-Aa} \geq  1+(1-A)k \geq  \frac{1+k}{1+Ak}.
+\end{gathered}}\tag{39}\label{eq:39}
+\end{equation*}
+
+The last inequality follows by multiplication by $1+Ak$. Thus $U(s)\geq 0$, showing successively that
+$G(c_{0})\geq 0$, $G(c)\geq 0$ and $\Psi '(L)\geq 0$. Since $\Psi (\Delta )>0$, (28) stays positive. This
+proves strict positivity in (23) for (27), finishes the induction and proves Theorem 2.
+
+\RecordSubsection{Roles of the three parameters}
+
+The increase of $L$ kept $u=c/h$ fixed, starting where Lemma 5 applies. The decrease of $c$ in (31)–(34)
+occurred within a derivative estimate at fixed $L$. It is a different comparison. Finally $w$ in (36)
+varied only the explicit affine coefficients. Varying $s$ throughout (30) would change $m$ and the
+endpoint $\rho $ at the same time and would not justify the interpolation.
+
+\hypertarget{reader15}{}%
+\RecordSection{5}{Sharp products and equality}
+
+Fix $j\geq 1$ sites. At each give one letter probability $1/Q$ and score zero. Give the rest total
+probability $T/Q$ and score $-1$. For real $Q>1$ one further letter suffices. For the uniform alphabet
+take $Q=q$ and use all $q-1$ alternatives. Ignore any remaining sites. At the excluded threshold $-1$,
+the passing event fixes the $j$ distinguished letters. With $v=\exp (-b)$,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+p=Q^{-j},\quad \frac{Z}{p} = \frac{(1+Tv)^{j}}{v}.
+\end{gathered}}\tag{40}\label{eq:40}
+\end{equation*}
+
+Equation (9) is exact, including when the optimum has $v=1$. When $j=0$ take the full event. This proves
+the sharpness assertion of Corollary 3. By Section 2.2 closed thresholds approach the same factor.
+
+\textbf{Theorem 6.} Suppose $d>Q/T$. Equality in the upper bound of Corollary 3 holds precisely for an
+excluded level with the following properties. The event fixes one letter of probability $1/Q$ at each of
+some sites. All remaining sites have constant scores. Every word differing from a passing word at exactly
+one fixed site has score equal to the excluded level.
+
+\textbf{Proof.} If no score exceeds $t$ then $C=p$, excluding equality. Otherwise prescribe
+$v=1/(T(d-1))<1$. Equality requires equality in (8) at this tilt. Any site can be split first. If at
+least two letters occur among the passing words, $h>0$. If in addition any two sections differ, nesting
+forces $h<r$. Strictness in (23) excludes this case.
+
+Consequently at each site either a single letter occurs or changing the letter preserves membership
+everywhere. These properties imply the asserted product shape by successive changes of free sites. On a
+free site $c=0$. Equation (23) then has slack $dLK$. If any lower score is smaller than the highest one,
+the conditional average weight is strictly smaller in the lower branch. This gives $x\ne y$, hence $K>0$
+by strict concavity. Thus free sites have constant scores.
+
+At a fixed site $h=0$. Strictness in (19) forces $z=L$, so its selected letter has probability $1/Q$. The
+number of fixed sites is therefore $d$. It remains to check the outside scores.
+
+\RecordSubsection{Why a partially occupied site costs slack}
+
+For clarity, suppose three different letters are available at the chosen site and exactly two occur in
+the event. Even if these two have identical sections, the third section is empty. There is positive
+conditional mass on the second letter, so $h>0$. The third makes the average passing probability below
+the top strictly smaller than the probability on the top branch, so $h<r$. Hence this configuration is
+excluded by (23). In a face attaining the bound, a site with more than one occupied letter must have all
+letters occupied.
+
+This characterization uses positivity of the probability of every remaining finite tuple. With a
+continuous law, nested sections that differ only on a null set would require an almost-everywhere
+formulation. Even a single-letter split of the form used in Lemma 4 may be impossible for a nonatomic
+law.
+
+\hypertarget{reader16}{}%
+\RecordSubsection{5.1   Finish the equality proof}
+
+Drop the constant sites. Let $a>0$ be the excess of the sole passing tuple. Every single change reduces
+the score by at least $a$. At the prescribed tilt $b>0$ with $v=\exp (-ba)$, a site contributes at most
+$1+Tv$ to $Z/W$ after division by its passing contribution. The inequality is strict if any of its losses
+exceeds $a$, since all reference masses are positive. Hence equality requires all these losses to equal
+$a$. Their neighbors are outside, so the boundary must be excluded. Conversely these conditions give (40)
+by independence. This proves Theorem 6 for arbitrary ordered laws.
+
+\RecordSection{6}{A reverse likelihood comparison}
+
+Let $P$ and $\mu $ be products on the same finite alphabets, with all reference masses positive. Order
+each alphabet by decreasing local likelihood ratio $P_{i}(k)/\mu _{i}(k)$ and impose (6) on $\mu $.
+Define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+I=D(P\Vert \mu ),\quad p=\mu \{\log (P/\mu )\geq I\},\quad d=\log (1/p)/\log  Q.
+\end{gathered}}\tag{41}\label{eq:41}
+\end{equation*}
+
+The set is nonempty since $I$ is the average of the log likelihood under $P$. Write $g(d)=d \log  Q-\log  B_{Q}(d)$.
+
+\textbf{Theorem 7.} These quantities satisfy
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+p \leq  \exp (-I) \leq  p B_{Q}(d),\quad g(d) \leq  I \leq  d \log  Q.
+\end{gathered}}\tag{42}\label{eq:42}
+\end{equation*}
+
+The first upper comparison, $\exp (-I)\leq p B_{Q}(d)$, is strict when $p<1$.
+
+\textbf{Proof.} Summing the pointwise likelihood inequality over the event gives $p \exp  I\leq 1$. For
+positive $P$, use $S=\log (P/\mu )$ and $t=I$ in Section 2. The score is additive. At $b=1$ the
+exponential sum has value $\exp (-I)$ and its derivative is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\exp (-I) \sum _{x} P(x)(\log (P(x)/\mu (x))-I) = 0.
+\end{gathered}}\tag{43}\label{eq:43}
+\end{equation*}
+
+By convexity the sum is minimal there. Corollary 3 proves the bound. For $d>Q/T$ the event is closed, so
+Theorem 6 gives strictness. For $0<d\leq Q/T$ the right side of the upper comparison is one, and $I>0$
+since $P=\mu $ would imply $p=1$.
+
+\RecordSubsection{Interpretation of the two inequalities}
+
+The left equality $p=\exp (-I)$ holds exactly when $P$ is the reference law conditioned on this event.
+Indeed the likelihood ratio must be constant there since the sum of pointwise lower bounds reaches one.
+It must vanish on the complement. Conversely a conditioning on any event of positive probability has log
+likelihood equal to its mean there and minus infinity elsewhere. For a uniform reference this is the
+familiar equality for a distribution uniform on its positive support.
+
+Sharpness on the other side comes from positive sources approaching a change in the set of qualifying
+words. Even a single qualifying word need not carry the whole distribution. A source with that property
+may have a large gap between its maximum log probability and its average. The two extremes optimize
+different constraints.
+
+\hypertarget{reader17}{}%
+\RecordSubsection{6.1   Zero probabilities}
+
+At every local zero of $P$ replace the log likelihood contribution by the same sufficiently negative
+finite number. There are finitely many words. The replacement preserves local order and makes every word
+outside the positive support fall strictly below $I$. The remaining likelihood contributions and the
+event do not change. The sum restricted to the positive support alone has derivative zero at one by (43),
+and minimum $\exp (-I)$. At each tilt the full sum is at least the restricted one. Its infimum is
+therefore at least $\exp (-I)$. Apply Corollary 3 and, for strictness, the same two cases as above to
+this finite score. This proves Theorem 7 without a regularity assumption on the source.
+
+\RecordSubsection{6.2   Minimizing the cost at a prescribed cap}
+
+The function $g$ vanishes on $[0,Q/T]$. Beyond this interval its derivative is $\log (Q(d-1)/d)>0$.
+Therefore $p\leq Q^{-j}$ implies $I\geq g(j)$. For integer $j\geq 1$, this is the exact infimum when both
+laws can be chosen. Take $j$ independent binary sites with reference probability $r=1-1/Q$ for the second
+letter and source probability $a$ for it, with
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+0<a<\min (r,1/j).
+\end{gathered}}\tag{44}\label{eq:44}
+\end{equation*}
+
+The log likelihood decreases strictly with the count of second letters. Its mean under the source is its
+affine value at count $ja$ in $(0,1)$. Thus only the word of all first letters reaches the mean, giving
+$p=Q^{-j}$. The cost is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+I=j[(1-a)\log ((1-a)/(1-r))+a \log (a/r)].
+\end{gathered}}\tag{45}\label{eq:45}
+\end{equation*}
+
+Its derivative is $j \log (a(1-r)/(r(1-a)))<0$. As $a$ increases to its endpoint, the cost tends to zero
+when $jr\leq 1$ and otherwise to
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+j \log  Q-\log  T-j \log  j+(j-1)\log (j-1) = g(j).
+\end{gathered}}\tag{46}\label{eq:46}
+\end{equation*}
+
+For integer $Q=q$ split the second letter into $q-1$ alternatives equally under both laws. Extra sites
+can be uniform. Now $I=n \log  q-H(P)$ and $p=M/q^{n}$. Thus (42) yields (5) and the cap gives (3), with
+strictness for $j>0$. At $j=0$ use the uniform law. This proves Theorem 1.
+
+\RecordSubsection{Between two consecutive integer caps}
+
+Let a count cap $m$ satisfy $q^{n-j-1}<m<q^{n-j}$. The following two-sided bracket follows without
+constructing a fractional number of sites. Put $d_{m}=\log (q^{n}/m)/\log  q$ and let $H_{m}$ be the
+entropy supremum under this cap. Then
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+n \log  q-g(j+1) \leq  H_{m} \leq  n \log  q-g(d_{m}).
+\end{gathered}}
+\end{equation*}
+
+The smaller power cap gives a feasible sequence and the upper bound uses monotonicity of $g$. The width
+is at most $(j+1-d_{m}) \log  q$ because $g'\leq \log  q$. This bracket is sometimes loose, but controls
+the interpolation error for every $q$ and length. Here $g$ is evaluated with $Q=q$. At the power caps the
+two exact statements above apply directly.
+
+\hypertarget{reader18}{}%
+\RecordSubsection{6.3   Why approximate independence can fail}
+
+For binary products with $M=1$ and $n>2$, Theorem 1 yields
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\exp  H < n(n/(n-1))^{n-1} < e n.
+\end{gathered}}\tag{47}\label{eq:47}
+\end{equation*}
+
+The factor $e$ is optimal in the limit. Compare an arbitrary law on $N=2^{n}$ words that assigns weight
+two to one word and weight one to all the others before normalizing. The mean log probability lies
+strictly between the two levels. Hence $M=1$, while
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+H=\log (N+1)-2 \log (2)/(N+1).
+\end{gathered}}\tag{48}\label{eq:48}
+\end{equation*}
+
+This tends to $\log  N$ in absolute difference. Even total correlation \cite{wat} tends to zero, since
+the divergence from the product of the true marginals is no greater than the divergence from the uniform
+law. Indeed for any full-support product $\nu =\prod _{i}\nu _{i}$,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+D(P\Vert \nu )=D(P\Vert \prod _{i}P_{i})+\sum _{i} D(P_{i}\Vert \nu _{i}).
+\end{gathered}}\tag{49}\label{eq:49}
+\end{equation*}
+
+Expand the log ratio to verify this identity. Thus total correlation approaching zero is consistent with
+an exponentially large violation of (47) on the effective-size scale.
+
+\RecordSubsection{6.4   Exact agreement of many marginals also fails}
+
+Take $j\geq 3$ and $n=s(2^{j}-1)$, for an integer $s\geq 1$. Label the bits by $s$ copies of each nonzero
+binary vector of length $j$. Let $J$ consist of words whose labels on the one bits sum to zero modulo
+two. The basis labels imply $|J|=2^{n-j}$. After fixing fewer than $s 2^{j-1}$ bits, the remaining labels
+still span. Otherwise a nonzero linear functional vanishes on them, but each such functional is nonzero
+on $s2^{j-1}$ labels. Uniform completion therefore has conditional chance $2^{-j}$ of reaching $J$ under
+every such fixing.
+
+Give words in $J$ weight $1+\varepsilon $ and all others weight one. After normalization all these
+marginals remain exactly uniform. Only $J$ qualifies, and as $\varepsilon $ decreases to zero the entropy
+tends to $n \log  2$. This violates (3) for small positive $\varepsilon $, by an amount approaching
+$g(j)>0$. Increasing $j$ makes the gap arbitrarily large while preserving all marginals on up to the
+integer part of half the coordinates. This example concerns the word law itself. The ordered local
+assumption on a reference measure alone cannot replace independence of the source in Theorem 7.
+
+\RecordSubsection{A seven-bit certificate}
+
+With $s=1$, $j=3$ and $\varepsilon =1$, there are sixteen words of weight two and 112 words of weight
+one. All eight outcomes on every specified triple of bits have mass $1/8$. The effective size per
+qualifying word is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{\exp  H}{M} = \frac{9}{2^{2/9}} > \frac{27}{4} = B_{2}(3).
+\end{gathered}}
+\end{equation*}
+
+To check the strict sign, raise to the ninth power and compare $9^{9}$ with $4(27/4)^{9}$. This
+construction is separate from doubling just one word, where even a single marginal can change. It shows
+why looking only at small sets of coordinates can miss enough dependence to invalidate the bound.
+
+\hypertarget{reader19}{}%
+\RecordSection{7}{What a random bank can enclose}
+
+Represent each letter by its coordinate unit vector within a separate block. Let $X$ denote the
+concatenation under the product reference $\mu $. Its convex hull is the product of the site simplices. A
+point $y=(y_{1},\ldots ,y_{n})$ in this hull is a list of probability vectors. For an arbitrary finite
+sample of rows, asking whether one common mixture of the rows gives all the vectors $y_{i}$ at once is a
+convex hull question. The directions available to separate a failed target are precisely additive scores.
+
+Write the closed halfspace depth and Cramér transform in this embedding as
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\alpha (y)=\min _{u} P(u\cdot (X-y)\geq 0), \\
+I(y)=\sup _{\theta } [\theta \cdot y-\log  E \exp (\theta \cdot X)].
+\end{gathered}}\tag{50}\label{eq:50}
+\end{equation*}
+
+The minimum exists because the support has finitely many subsets. Each halfspace through $y$ contains
+some support point, so $\alpha (y)>0$. By product factorization,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+I(y)=\sum _{i=1}^{n} D(y_{i}\Vert \mu _{i}).
+\end{gathered}}\tag{51}\label{eq:51}
+\end{equation*}
+
+Indeed at each site the expression in the supremum equals the divergence on the right minus the
+divergence to the law proportional to $\mu _{i}(k)\exp (\theta _{ik})$. This second divergence has
+infimum zero. At positive coordinates choose the local log likelihood ratio, and at zero coordinates send
+the parameter to minus infinity.
+
+\textbf{Corollary 8.} Choose $Q$ valid for all directions, for instance the reciprocal of the least
+positive letter mass. If some site is nontrivial this is at least two. Let $d_{\alpha }=\log (1/\alpha
+(y))/\log  Q$. Then
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\alpha (y) \leq  \exp (-I(y)) \leq  \alpha (y) B_{Q}(d_{\alpha }).
+\end{gathered}}\tag{52}\label{eq:52}
+\end{equation*}
+
+For the first inequality apply the ordinary exponential bound in every direction and then take the
+infimum. For the second choose a direction attaining $\alpha (y)$, apply Corollary 3 and use that the
+global infimum over vectors is at most this directional value. Even when a support point lies exactly on
+the boundary, the event in (50) is closed. If all sites are trivial the point is certain and (52) reduces
+to equality with any $Q>1$.
+
+\RecordSubsection{Why Theorem 7 alone is insufficient}
+
+At a positive point $y$, there is a natural candidate for a small halfspace. Use the log likelihood of
+$\prod _{i} y_{i}$ relative to the reference. Its boundary is exactly at the cost $I(y)$ and the mean of
+each indicator equals the corresponding coordinate of $y$. Theorem 7 controls this particular halfspace.
+A halfspace realizing depth is allowed to use different coefficients. A lower bound on the mass in the
+likelihood direction alone therefore need not lower bound depth.
+
+Theorem 2 is uniform in the coefficients, so we can use the actual minimizing direction in (52). The
+exponential optimum in that direction is bounded below by the optimum over all directions. Section 7.2
+gives points where both choices can be made simultaneously.
+
+\hypertarget{reader20}{}%
+\RecordSubsection{7.1   Relative entropy as the known input}
+
+Often $I(y)$ is easy to evaluate by (51), while $\alpha (y)$ is the unknown. Let $d_{*}(I)$ be the unique
+solution in $[Q/T,\infty )$ of $g(d)=I$. In particular take $d_{*}(0)=Q/T$. By the increasing branch of
+$g$ and (52), $d_{\alpha }\leq d_{*}(I(y))$. Thus
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\alpha (y) \geq  \frac{\exp (-I(y))}{B_{Q}(d_{*}(I(y)))}.
+\end{gathered}}\tag{53}\label{eq:53}
+\end{equation*}
+
+As $I$ grows, $B_{Q}(d)\sim eTd$ and $g(d)\sim d \log  Q$, so the denominator is asymptotic to $eTI/\log
+Q$ for fixed $Q$. Formula (53) has no ambient dimension parameter. It can be combined with the
+unconditional product bound when the number of sites is small.
+
+\begin{table}[htbp]\centering
+\caption{Loss factors and relative entropy at the sharp binary limits.}\label{tab:cost}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{j} & \textbf{Factor} & \textbf{Cost} & \textbf{Ratio at 1,000} & \textbf{Factor per nat} \\\midrule
+2 & 4.000 & 0.0000 & 679.23 & — \\
+3 & 6.750 & 0.1699 & 402.51 & 39.7295 \\
+4 & 9.481 & 0.5232 & 286.55 & 18.1204 \\
+6 & 14.930 & 1.4555 & 181.98 & 10.2575 \\
+8 & 20.372 & 2.5310 & 133.37 & 8.0489 \\
+12 & 31.250 & 4.8757 & 86.94 & 6.4094 \\
+20 & 53.001 & 9.8926 & 51.26 & 5.3576 \\
+50 & 134.553 & 29.7554 & 20.19 & 4.5220 \\
+100 & 270.468 & 63.7146 & 10.05 & 4.2450 \\
+1,000 & 2,716.923 & 685.2399 & 1.00 & 3.9649 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Cost is the infimum in nats. The fourth column divides the
+unrestricted factor for 1,000 bits by the second column. A dash marks division by zero.\par
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/ratios.pdf}
+\caption{The reduction relative to a bound using all 1,000 bits, with factors calculated at the same probability cap. Each point is the fourth column of Table 2. Both scales are logarithmic.}\label{fig:ratios}
+\end{figure}
+
+\hypertarget{reader21}{}%
+\RecordSubsection{7.2   Why the leading coefficient cannot improve}
+
+Fix $Q\geq 2$. On $j$ sites take the two-letter reference from Section 6.2. Its smallest atom per site
+has mass $1/Q$, so the chosen $Q$ works in all directions. At the point $y$ of site marginals from the
+construction in (44), the log likelihood halfspace through $y$ contains only the word of all first
+letters. Its probability $Q^{-j}$ is the smallest atom mass. No closed halfspace through $y$ can have
+smaller positive mass. Consequently $\alpha (y)=Q^{-j}$, and by (51) the cost is exactly (45).
+
+For each $j>Q/T$, increasing $a$ to $1/j$ from below gives $I(y)\to g(j)$ and $\exp (-I(y))/\alpha (y)\to
+B_{Q}(j)$. Taking $j$ large makes their ratio, loss factor divided by cost, approach $eT/\log  Q$. For
+integer $Q=q$ the same example uses a uniform alphabet with one preferred letter and a uniform split of
+its alternatives. The point approaches a boundary of the range of depths as the threshold gains its first
+outside layer. It remains inside the product of simplices before the limit.
+
+\RecordSubsection{7.3   From probability to a shared mixture}
+
+Let the sample consist of $m$ independent rows drawn according to the reference product, and let $k=\sum
+_{i}(q_{i}-1)\geq 1$ be the dimension of its affine hull for the full law. In affine coordinates on that
+hull, Theorem 14 of Hayakawa, Lyons and Oberhauser \cite{hlo}, applied after translating by $y$, gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+m \geq  3k B_{Q}(d_{*}(I(y))) \exp (I(y)) \\
+\Rightarrow \quad P(y \in  \operatorname{conv}\{X^{(1)},\ldots ,X^{(m)}\}) > 1-2^{-k}.
+\end{gathered}}\tag{54}\label{eq:54}
+\end{equation*}
+
+Indeed the quantity on the right of the first inequality is at least $3k/\alpha (y)$. Conversely at least
+one sampled row must hit a minimum-mass halfspace through $y$. By the union bound, success probability of
+at least one half requires $m\geq 1/(2\alpha (y))$. Here $X^{(i)}$ labels row $i$. The two estimates need
+not meet. At the sharp examples the necessary halfspace has one word and the chance of hitting it is
+exactly $1-(1-Q^{-j})^{m}$.
+
+This application concerns exact convex representation of one prescribed target. A learned memory might
+select a mixture poorly even if one exists. A mixture that merely gives the intended symbol at every
+position need not reproduce the target vector.
+
+\RecordSubsection{Example at a known interior point}
+
+Take twelve fair reference bits and a target that assigns chance $0.08$ to a one at each position. In the
+halfspace of words with at most the target’s sum of coordinates, this sum must be at most $0.96$. Only
+the all-zero word qualifies. Its mass $1/4096$ is the least possible depth. A necessary condition for a
+half chance of success is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+m \geq  \frac{\log  2}{-\log (1-1/4096)}.
+\end{gathered}}
+\end{equation*}
+
+The right side rounds up to 2,839 rows. The cited sufficient bound using the exact depth is $3\cdot
+12\cdot 4096$, or 147,456 rows, with failure below $2^{-12}$. The probability of seeing the zero word
+gives only a necessary test. One also needs enough other rows in appropriate directions to represent the
+positive coordinates.
+
+\hypertarget{reader22}{}%
+\RecordSubsection{7.4   Earlier estimates and the pointwise claim}
+
+There are several relevant precedents. Dyer, Füredi and McDiarmid \cite{dfm} connect the distribution of
+vertices in cube halfspaces to the volume captured by random hulls. Kaibel \cite{kai} and Gatzouras,
+Giannopoulos and Markoulakis \cite{ggm} give quantitative versions for random polytopes. In particular
+Lemma 2 of the \href{https://arxiv.org/abs/math/0311393}{Kaibel preprint} compares average binary entropy
+with a depth threshold at fixed per-site slack. The reverse inclusion in (2.8) of the
+\href{https://arxiv.org/abs/math/0406125}{three-author preprint} controls a smaller central cube in a
+specified range of levels. Improvements on such a restricted region can be stronger than a uniform
+estimate, since our sharp examples approach vertices.
+
+A larger class of coordinate laws is treated in the volume threshold study of Gatzouras and Giannopoulos
+\cite{ggp}. Brazitikos and Pafis discuss threshold results for atomic measures \cite{atom}. In their
+later work on facets \cite{bfacets}, control at selected central Cramér levels is one ingredient of the
+argument. Our comparison holds at a given point with arbitrary finite local laws. It requires explicit
+control of local masses. For example, changing the order of the symbols can change the applicable $Q$
+even though it leaves convex membership and the reference unchanged.
+
+For continuous log-concave measures, halfspace depth and its expectation are studied in \cite{bgp}.
+Theorem 1.1 of Brazitikos and Chasapis \cite{bc25} is particularly close in form. Optimizing their
+estimate gives a logarithmic correction in the inverse depth on that class. For depths below $1/(2e)$,
+the optimized form immediately following their theorem gives $\exp (-I)\leq 2e\alpha  \log (1/(2\alpha
+))$. This already establishes the importance of a dimension-independent logarithmic correction in that
+setting. It avoids a finite-alphabet parameter by using hypotheses on one-dimensional marginals. Theorem
+1.1 of Pafis \cite{conv} gives a factor of order the square root of the dimension for volume on convex
+bodies. Probability supported on the vertices of a cube is generally outside these continuous hypotheses.
+In the discrete setting, Theorem 1.2 of \cite{disc} controls the probability of the set of points of
+small depth, a different quantity from the depth of one prescribed point.
+
+The literature already contains entropy methods, probability tilting and depth estimates. The proposed
+contribution here is the explicit finite-product comparison (8), its sharp loss at each integer
+probability level, and the resulting extremum of source entropy. The search and these distinctions are
+limited to identified works. An earlier equivalent formulation could change the assessment of priority.
+
+\RecordSubsection{Relation to the companion product analysis}
+
+A product of independent fair bits can have a factor arbitrarily close to $B_{2}(n)$. A result proving
+just that unrestricted envelope would give at most $\exp  H\leq M B_{2}(n)$. Consider instead $n$
+increasing with the fraction $M/2^{n}$ fixed at one eighth. The new optimal factor is exactly 6.75,
+independent of the increasing length. Conversely an unrestricted theorem that uses all local masses may
+be useful when a single low-probability symbol would force an overly large common $Q$. The proofs address
+different constraints. We have supplied the full induction here so the event-dependent result can be
+checked directly.
+
+\hypertarget{reader23}{}%
+\RecordSection{8}{Falsification attempts and finite verification}
+
+\RecordSubsection{8.1   Scope and chronology}
+
+Our tests are arithmetic comparisons on finite grids. A list is a multiset of site types. A cut is a
+specified list and a supported level below its maximum. A list contributes many cuts. Different lists can
+give identical scores and probabilities. Counts of comparisons therefore have no interpretation as sample
+sizes in a significance test.
+
+The binary prediction \cite{sizeplan} preceded the binary grids. It already drew on a proof outline,
+prior score grids, exploratory numerical examples and an investigation of the split step. We retain the
+earlier binary proof \cite{sizepr} and calculations \cite{size}. The finite-alphabet extension
+\cite{scaleplan} followed knowledge of the main binary findings and a separate exploratory analysis of
+the scalar inequality. The proof and arithmetic results are archived separately \cite{scalepr,scale}. The
+source-count prediction \cite{rankplan} then used the finite-product theorem. The proof with additional
+dependence examples and its tests are in \cite{rankpr,rank}. These are successive mathematical checks.
+There was no prospective statistical trial or blind discovery of a law by fitting these grids.
+
+\RecordSubsection{8.2   Binary and larger alphabets}
+
+For fair bits use all multisets of $n$ losses in $0,\ldots ,4$ with some positive loss, for $n=2,\ldots
+,12$. The score is minus the sum of losses on the selected bits. In the mixed panel, take multisets of
+$n=2,\ldots ,6$ pairs of loss and probability. The nine types combine losses $1,2,3$ with loss
+probabilities $1/2,1/3,1/5$. The higher score is always at least as probable as the lower one, so $Q=2$
+is valid.
+
+At $q=3,4$ use all nondecreasing lists of $q$ losses in $0,1,2$ starting at zero, with uniform letter
+probabilities. Use $n=2,\ldots ,7$ for three letters and $n=2,\ldots ,5$ for four. For
+$q=5,8,16,33,34,100,1000$, use $n=2,\ldots ,5$ and a smaller set of site types. Use a constant site and a
+binary loss with $1,2,\lfloor q/2\rfloor $ or $q-1$ best letters, dropping duplicates. Include a site
+with a unique best, one intermediate and $q-2$ worst letters at losses zero, one and two. Take multisets
+of types, excluding the constant product.
+
+\RecordSubsection{Accounting for the lists}
+
+With $k$ distinct site types and $n$ sites the multiset count is $C(n+k-1,k-1)$, where $C$ denotes a
+binomial coefficient. Subtract one for the all-constant list where present. For instance the binary fair
+panel contains
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\sum _{n=2}^{12} [ C(n+4,4)-1 ] = 6171
+\end{gathered}}
+\end{equation*}
+
+lists. To reconstruct the score distribution give each site a polynomial with one coefficient at each
+loss, weighted by its probability after clearing a common denominator. The product has integer
+coefficients $a_{i}$ at total loss $i$. The reference mass above score $-t$ is the sum of coefficients
+for $i<t$ divided by the sum of all coefficients. Keeping the coefficient at $t$ instead adds the
+corresponding ties.
+
+A count cap in the source problem restricts how many words can pass. The sharpness checks on the score
+lists use the opposite inequality. They ask for the greatest loss factor when \textbf{at least} a
+specified fraction of all words passes. Equations (9) and (42) explain why the two statements share the
+same function.
+
+\hypertarget{reader24}{}%
+\RecordSubsection{8.3   Reference laws in the last panel}
+
+For $Q=3/2,2,7/2,16,34,1000$ take triples of reference masses of the form
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(1/R, (R-1)/R^{2}, (R-1)^{2}/R^{2}),\quad R \in  \{Q,(Q+1)/2\}.
+\end{gathered}}\tag{55}\label{eq:55}
+\end{equation*}
+
+The first and, conditionally, second letters have chance $1/R$, so the suffix condition holds. Use losses
+$(0,1,2)$, $(0,1,1)$ and $(0,0,1)$ in that order. For each $Q$ take all site multisets for $n=2,\ldots
+,5$. Test every cut by excluding the chosen level. The first two rows of the tables are the binary
+panels. The third aggregates the larger uniform alphabets. The fourth is (55).
+
+\begin{table}[htbp]\centering
+\caption{Excluding each supported level in turn, from the lowest through the penultimate.}\label{tab:grids}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Panel} & \textbf{Lists} & \textbf{Cuts} & \textbf{Other d} & \textbf{At zero} & \textbf{Interior} & \textbf{Strict} \\\midrule
+Bit, fair & 6,171 & 112,410 & 97,425 & 60,658 & 220 & 51,532 \\
+Bit, mixed & 4,995 & 50,302 & 49,817 & 35,812 & 12 & 14,478 \\
+Uniform & 7,639 & 46,276 & 44,288 & 25,399 & 132 & 20,745 \\
+Unequal & 2,730 & 15,792 & 15,632 & 7,437 & 21 & 8,334 \\
+\addlinespace[.18em]
+\textbf{All} & \textbf{21,535} & \textbf{224,780} & \textbf{207,162} & \textbf{129,306} & \textbf{385} & \textbf{95,089} \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Other d counts nonintegers. The last three columns
+partition the cuts into equality with the zero-tilt bound, equality above the transition, and strict
+inequality. Repeated supports are included.\par
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Checks before optimizing over the tilt.}\label{tab:fixtable}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Panel} & \textbf{Checks} & \textbf{Full} & \textbf{Other ties} & \textbf{Strict} \\\midrule
+Bit, fair & 449,640 & 12,342 & 616 & 436,682 \\
+Bit, mixed & 201,208 & 9,990 & 30 & 191,188 \\
+Uniform & 185,104 & 15,278 & 360 & 169,466 \\
+Unequal & 63,168 & 5,460 & 48 & 57,660 \\
+\addlinespace[.18em]
+\textbf{All} & \textbf{899,120} & \textbf{43,070} & \textbf{1,054} & \textbf{854,996} \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Every optimized cut in Table 3 contributes four fixed-tilt
+comparisons. Full means every word passes. The inclusive test at the lowest level is always full.\par
+\end{table}
+
+For prescribed tilts take $\exp  b=5/4,2$ and each of open and closed cuts at the same level. We found no
+reversed or unresolved sign in either test. All 88 binary and 177 larger uniform count restrictions
+reached the predicted sharp values. They include unrestricted counts, with the full event added
+separately. The 385 interior equalities were checked against the complete score spectra. We make no
+frequency prediction for random scores outside these grids.
+
+A direct negative control changes the bias while pretending $Q=2$ still works. Give the better letter
+probability $1/16$ at each of two sites. Exclude loss one so only the top word passes. With $z=\exp  b$,
+the loss factor to minimize is $z+30+225/z$. The minimum is 60 at $z=15$, exceeding $B_{2}(8)<21$.
+Condition (6) requires $Q\geq 16$ here. The correct bound is exactly 60.
+
+\hypertarget{reader25}{}%
+\RecordSubsection{8.4   Information lost by dropping the concavity term}
+
+The formal split grid holds $Q$ fixed in each row. Set $r=(1-1/Q)j/4$ with $1\leq j\leq 4$, $h=ri/16$ and
+$v=t/16$ with $1\leq i,t\leq 15$. Take nine equally spaced values of $s$ in the closed interval in (13).
+Compare the sign of $\Psi (L)$ from (28) with that of the reduced expression $L[J(c,v)-sJ(u,x)]$. This
+grid concerns the relaxed variables and includes tuples which need not be realized by a score list.
+
+\begin{table}[htbp]\centering
+\caption{Split tests. Each line contains 8,100 formal tuples.}\label{tab:slack}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Q} & \textbf{Fail R} & \textbf{Fail H} & \textbf{Deriv.} & \textbf{Min R, low} & \textbf{Min R, high} \\\midrule
+3/2 & 0 & 0 & 375 & 3,670 & 3,671 \\
+2 & 0 & 0 & 735 & 8,684 & 8,685 \\
+3 & 0 & 0 & 1,170 & 16,178 & 16,179 \\
+4 & 0 & 0 & 1,545 & 20,885 & 20,886 \\
+8 & 0 & 0 & 2,145 & 28,878 & 28,879 \\
+16 & 0 & 0 & 2,655 & 32,703 & 32,704 \\
+33 & 0 & 0 & 3,000 & 14,693 & 14,694 \\
+34 & 0 & 0 & 3,000 & 8,330 & 8,331 \\
+64 & 129 & 0 & 3,120 & -4,976,299 & -4,976,298 \\
+100 & 245 & 0 & 3,120 & -25,075,823 & -25,075,822 \\
+1000 & 729 & 0 & 3,120 & -684,593,513 & -684,593,512 \\
+1000000 & 1,124 & 0 & 3,120 & -9,470,627,852 & -9,470,627,851 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright R is the reduced expression without the concavity term and
+H retains part of the Jensen gap. Deriv. counts applications of the derivative test. The minimum of R is
+bracketed in billionths.\par
+\end{table}
+
+All 97,200 retained expressions were strictly positive. All 27,105 derivative checks passed. Omitting the
+term gave 2,227 negative cases. The first negatives on this grid occur at 64. The more targeted test at
+the end of Section 4 gives a negative already at 34, whereas replacing 34 by 33 in that calculation gives
+a positive value between $1.9403197\cdot 10^{-8}$ and $1.9403198\cdot 10^{-8}$. Both retained values
+exceed $2.8\cdot 10^{-6}$. These numbers describe a limitation of one proof strategy. No critical
+alphabet size for the reduced inequality has been established.
+
+The earlier binary calculation checked another scalar formulation at $r=1/8,1/4,3/8,1/2$, $h=rj/24$ for
+$1\leq j\leq 23$, $v=i/32$ for $1\leq i\leq 31$ and 17 equally spaced shares between the two endpoints.
+All 48,484 yielded strict slack. Its alternative argument uses the special binary change of variables
+\cite{sizepr}. The proof in Sections 3–4 does not use this computational finding.
+
+For the targeted tuple the stored integers are outward endpoints in units of $10^{-15}$. The separate
+display program reevaluates both signs from decimal rational inputs and checks its results against those
+intervals. For the grid derivative checks the program compares (32) with (33) by exact fractions,
+verifies (35), then checks both affine endpoints using logarithm intervals.
+
+\hypertarget{reader26}{}%
+\RecordSubsection{8.5   Counting the qualifying words exactly}
+
+List every nonincreasing tuple of $q$ nonnegative integers summing to eight, with $q=2,3,4$. There are
+five, ten and fifteen possible site types. Divide their entries by eight to get the local probabilities.
+Use all multisets from length one through ten, six and four respectively. This gives an exhaustive test
+at the specified grid resolution after quotienting by permutations. For uniform reference probabilities,
+permuting sites or independently relabeling symbols within any site leaves the statistics unchanged.
+
+Let $w_{ik}$ be a local integer weight. Define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+L_{P} = \prod _{i,k : w_{ik}>0} w_{ik}^{w_{ik}},\quad V(x)=\prod _{i} w_{i,x_{i}}.
+\end{gathered}}\tag{56}\label{eq:56}
+\end{equation*}
+
+Then $H=n \log  8-(\log  L_{P})/8$. Multiplying the probabilities of word $x$ gives $P(x)=V(x)/8^{n}$. Therefore
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+P(x) \geq  \exp (-H)\quad \Leftrightarrow \quad V(x)^{8} \geq  L_{P}.
+\end{gathered}}\tag{57}\label{eq:57}
+\end{equation*}
+
+The program starts with a count of one at product one. At each site it multiplies each current product by
+each positive weight and accumulates the new counts. We can omit zero products because no null word
+qualifies. Both the event and its boundary are determined using integers. The upper estimate in (2) can
+also be checked exactly as $M^{8}L_{P}\leq 8^{8n}$.
+
+\begin{table}[htbp]\centering
+\caption{Products with local probabilities in eighths.}\label{tab:ranked}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Alphabet} & \textbf{Lists} & \textbf{Zeroes} & \textbf{Tied} & \textbf{Other d} & \textbf{Equal} & \textbf{Strict} \\\midrule
+q = 2 & 3,002 & 2,002 & 111 & 1,490 & 10 & 2,992 \\
+q = 3 & 8,007 & 7,546 & 100 & 7,288 & 0 & 8,007 \\
+q = 4 & 3,875 & 3,750 & 60 & 2,963 & 4 & 3,871 \\
+Ref. 1 & 1,000 & 875 & 16 & 878 & 0 & 1,000 \\
+Ref. 5 & 1,000 & 875 & 23 & 923 & 4 & 996 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Zeroes and Tied count lists with at least one null symbol
+and with at least one word exactly on the boundary. Equal and Strict partition the comparisons at the
+upper bound. Ref. 1 and Ref. 5 use the indicated first weight of the three-letter reference in
+eighths.\par
+\end{table}
+
+For the last two rows use the ten source triples on lengths one to four with reference weights $(1,2,5)$
+or $(5,2,1)$. Preserve this pairing of labels with the nonincreasing source tuples. Replace $w$ by the
+ratio of source to reference weight in both products in (56), retaining the source weight as the
+exponent. This gives $\exp (8I)$ in the first product. Count and sum reference weights by exact rational
+comparisons on the second. For the bound sort by decreasing ratio with larger reference weight first
+among ties, then use the smallest common $Q$ allowed by (6).
+
+For the uniform-reference panels, equality in (2) occurred on 126 lists, exactly those uniform on their
+positive support. Of 271 lists having words at the threshold, 145 also had positive words off it. All
+fourteen equalities at the reverse bound had full uniform support. In the unequal-reference panels
+equality occurred only at $P=\mu $ for four lengths with the descending reference.
+
+\hypertarget{reader27}{}%
+\RecordSubsection{8.6   Extremizers on the finite grids}
+
+For fixed $q,n,j$ scan all source lists satisfying $M\leq q^{n-j}$. The highest entropy is obtained by
+minimizing $L_{P}$ in (56). Break ties by retaining the lexicographically first sorted tuple of site
+indices. To verify the upper bound without logarithmic rounding, put $V=q^{n-j}B_{q}(j)$ and compare
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+8^{8n} \leq  L_{P} V^{8}.
+\end{gathered}}\tag{58}\label{eq:58}
+\end{equation*}
+
+All terms are rational. Across 106 caps, the check gave 92 strict inequalities and fourteen equalities at
+$j=0$. A second program expands every winning list one word at a time to verify the count and all
+threshold ties independently of the histogram.
+
+\begin{table}[htbp]\centering
+\caption{Highest entropy among the tested probability lists under selected count caps.}\label{tab:caps}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{q} & \textbf{n} & \textbf{j} & \textbf{Cap} & \textbf{M} & \textbf{Best H} & \textbf{Limit} & \textbf{Sites} \\\midrule
+2 & 10 & 1 & 512 & 512 & 6.89989 & 6.93147 & s0000000001 \\
+2 & 10 & 2 & 256 & 256 & 6.86830 & 6.93147 & s0000000011 \\
+2 & 10 & 3 & 128 & 128 & 6.53904 & 6.76157 & s0000000222 \\
+2 & 10 & 10 & 1 & 1 & 2.63739 & 3.25083 & s3333333444 \\
+3 & 6 & 1 & 243 & 224 & 6.38529 & 6.59167 & s000002 \\
+3 & 6 & 2 & 81 & 78 & 5.80341 & 6.47389 & s011117 \\
+3 & 6 & 3 & 27 & 27 & 5.45345 & 5.89853 & s000666 \\
+3 & 6 & 6 & 1 & 1 & 2.61947 & 3.39651 & s688888 \\
+4 & 4 & 1 & 64 & 64 & 5.47977 & 5.54518 & s0001 \\
+4 & 4 & 2 & 16 & 16 & 4.91967 & 5.25750 & s0088 \\
+4 & 4 & 3 & 4 & 4 & 3.93108 & 4.39445 & s08bb \\
+4 & 4 & 4 & 1 & 1 & 2.58364 & 3.34795 & sbbbd \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Entropies are in nats. Limit is the analytic supremum with
+arbitrary letter probabilities. The final column identifies one maximizer on the finite grid, with its
+sites in sorted order.\par
+\end{table}
+
+Decode a witness by discarding the initial letter s. Each remaining hexadecimal digit is the zero-based
+index of a single site. The ordered palette is the lexicographically increasing list of all nonincreasing
+weight tuples summing to eight. For two symbols it begins with $(4,4)$, $(5,3)$, $(6,2)$ and ends with
+$(7,1)$, $(8,0)$. Thus the ten-bit witness with one qualifying word uses seven copies of $(7,1)$ and
+three deterministic sites.
+
+In that example the expected number of less likely letters among the seven variable sites is $7/8$, so
+only zero such letters can qualify. Replacing the three deterministic sites by the same biased law would
+raise the mean to $10/8$. The first layer would enter the event. A restricted numerical grid can
+therefore favor a different configuration from an approaching sequence with ten equal biases.
+
+This finite-grid calculation involves no random search. For example the four-letter grid of length four
+contains $C(18,4)=3060$ multisets before the cap is imposed. The table reports the best value within the
+grid, with no extrapolation from its best member.
+
+\hypertarget{reader28}{}%
+\RecordSubsection{8.7   Approaching the infimum}
+
+For $Q=3/2,2,5/2,3,4,16,256$ and $j=1,2,3,4,6,12,100,1000$ use the construction in (44) with $a=(1-\delta
+)\min (r,1/j)$. We checked three positive $\delta $ values on all 56 pairs. At each of the 168
+evaluations, the likelihood of an all-first-letter word exceeded the mean on the log scale, and changing
+any one letter reduced it below the mean. This checks the exact event probability $Q^{-j}$ without
+enumerating the entire product. Every gap above $g(j)$ was strictly positive and shrank on refinement.
+
+\begin{table}[htbp]\centering
+\caption{Convergence of the divergence in the sharpness construction.}\label{tab:approach}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Q} & \textbf{j} & \textbf{Infimum} & \textbf{\ensuremath{\delta} = 0.01} & \textbf{\ensuremath{\delta} = 0.0001} & \textbf{\ensuremath{\delta} = 0.000001} \\\midrule
+3/2 & 3 & 0.0000 & 7.51e\ensuremath{-}5 & 7.50e\ensuremath{-}9 & 7.50e\ensuremath{-}13 \\
+3/2 & 4 & 0.0657 & 4.12e\ensuremath{-}3 & 4.06e\ensuremath{-}5 & 4.05e\ensuremath{-}7 \\
+2 & 2 & 0.0000 & 1.00e\ensuremath{-}4 & 1.00e\ensuremath{-}8 & 1.00e\ensuremath{-}12 \\
+2 & 3 & 0.1699 & 7.01e\ensuremath{-}3 & 6.93e\ensuremath{-}5 & 6.93e\ensuremath{-}7 \\
+5/2 & 4 & 1.0104 & 1.51e\ensuremath{-}2 & 1.50e\ensuremath{-}4 & 1.50e\ensuremath{-}6 \\
+3 & 12 & 9.0482 & 3.10e\ensuremath{-}2 & 3.09e\ensuremath{-}4 & 3.09e\ensuremath{-}6 \\
+4 & 100 & 131.9307 & 5.70e\ensuremath{-}2 & 5.69e\ensuremath{-}4 & 5.69e\ensuremath{-}6 \\
+16 & 12 & 27.1210 & 5.11e\ensuremath{-}2 & 5.11e\ensuremath{-}4 & 5.11e\ensuremath{-}6 \\
+256 & 1,000 & 5,531.7289 & 1.25e\ensuremath{-}1 & 1.24e\ensuremath{-}3 & 1.24e\ensuremath{-}5 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The last three columns show the excess relative entropy in
+nats above the infimum. A display of the form 7.51e\ensuremath{-}5 means 7.51 times ten to the power
+minus five. All signs were checked before rounding.\par
+\end{table}
+
+The different convergence rates follow from (45). When $jr\leq 1$ the limiting parameter is $a=r$ and the
+first derivative vanishes there. Taylor expansion at the positive reference law gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+I-g(j) = \frac{j r}{2(1-r)} \delta ^{2} + O(\delta ^{3}).
+\end{gathered}}\tag{59}\label{eq:59}
+\end{equation*}
+
+If $jr>1$, the derivative at $a=1/j$ is strictly negative. The first-order change for a displacement
+$-\delta /j$ is instead
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+I-g(j) = \delta  \log ((j-1)T) + O(\delta ^{2}).
+\end{gathered}}\tag{60}\label{eq:60}
+\end{equation*}
+
+For example $Q=2$, $j=3$ gives coefficient $\log  2$ in (60), matching the last digits shown within
+rounding. These expansions are checks on the approach with $Q,j$ fixed. The error estimates are not
+asserted uniformly over growing alphabets or lengths. None of the approaching examples attains the upper
+factor in (42).
+
+The two regimes reflect the condition that the mean number of second letters must stay below one. If the
+reference itself has mean below one, positive biases may approach zero. Otherwise a nonzero change of
+distribution is required before the count of accepted words falls to the desired level.
+
+\hypertarget{reader29}{}%
+\RecordSubsection{8.8   Two kinds of dependence}
+
+The first control changes the source law in the entropy problem while retaining all words. It gives one
+word twice the weight of every other word as in (48). We compare its effective size with the false binary
+product bound by raising to power $2^{n}+1$ and comparing integers after clearing denominators. All six
+lengths violate the product prediction.
+
+\begin{table}[htbp]\centering
+\caption{Doubling one word in a uniform binary law.}\label{tab:disprove}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Bits} & \textbf{Entropy} & \textbf{Product limit} & \textbf{Violation} & \textbf{To uniform} \\\midrule
+3 & 2.04319 & 1.90954 & 0.13365 & 0.0362497 \\
+4 & 2.75167 & 2.24934 & 0.50233 & 0.0209221 \\
+5 & 3.45450 & 2.50201 & 0.95249 & 0.0112373 \\
+6 & 4.15306 & 2.70337 & 1.44969 & 0.0058234 \\
+8 & 5.54368 & 3.01416 & 2.52952 & 0.0014955 \\
+12 & 8.31767 & 3.44203 & 4.87564 & 0.0000943 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright In every row exactly one word qualifies. Violation is
+entropy minus the product ceiling in nats. To uniform is relative entropy from this source to the uniform
+law.\par
+\end{table}
+
+A second control changes the reference law in the score problem. Take four independent fair bits. Form
+their fifteen nonzero linear combinations modulo two. Each resulting bit is fair, and any two are
+independent because the corresponding linear forms are distinct and linearly independent. The sum of the
+fifteen bits is zero at the zero input and eight at every other input. Indeed a nonzero functional takes
+the value one on eight of the sixteen possible coefficient vectors.
+
+Use the negative sum as score and exclude level $-8$. The probability is $1/16$, and with nonnegative
+tilt the ratio to minimize is $\exp (8b)+15$, giving 16. Pretending the fifteen bits were independent
+would yield $B_{2}(4)=256/27$. This is a direct violation of (9) without product structure. It is a
+different obstruction from reversing the two local biases in Section 8.3.
+
+\RecordSubsection{8.9   What counts as a tie}
+
+An overlap of numerical intervals never earns equality. At zero tilt the comparison uses the exact sign
+of the derivative at one in the variable $\exp  b$. For an interior equality the check verifies an
+integer power for the event mass and the complete normalized spectrum of the one-letter construction. For
+a prescribed tilt with rational $Q$ and integer $d$ the equality in (8) is tested by cross
+multiplication. All remaining interval overlaps are reported as unresolved. No such case occurred in the
+completed grids.
+
+A useful distinction is between null letters in Section 8.5 and the dependent reference above. The former
+delete one or more local letters while preserving factorization in the remaining choices. The latter
+makes almost every nominal binary tuple impossible by imposing dependencies across sites. Treating
+separately fair projections as sufficient information would erase this distinction.
+
+\hypertarget{reader30}{}%
+\RecordSection{9}{Reproducing the comparisons}
+
+The accompanying source package fixes the public study files at
+\href{https://github.com/Bosonoo/hybrid-circuit-ai/commit/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8}{commit
+dbd1852ce24e}. The driver checks a SHA-256 digest and the Git identifier of every included source file
+before running tests. Use an unmodified copy and CPython 3.13 with assertions enabled. All calculations
+use the standard library and run offline. The short path runs 31 tests, computes the source tables in
+both orders, checks the reported witnesses, and compares all nine printed tables and the two numerical
+figures. The complete path additionally repeats both score grids in separate processes and opposite
+orders.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py brief \\
+python -I -B verify.py all
+\end{quote}
+
+\RecordSubsection{9.1   Stationary and endpoint tests}
+
+Let $a_{i}$ be the integer multiplicities at losses $i$ and let $t$ now denote an integer loss threshold.
+With $z=\exp  b$, minimize $\sum _{i} a_{i} z^{t-i}$ for $z\geq 1$, dividing the result by the
+multiplicity of the passing words. A common positive divisor of the losses and threshold can be removed
+by changing the tilt scale. Test the derivative with respect to $b$ at $z=1$ by the sign of $\sum
+_{i}(t-i)a_{i}$. A nonnegative sign selects the endpoint.
+
+Otherwise double a rational right endpoint until the derivative changes sign or vanishes. The derivative
+in $b$ increases by convexity. Bisect in $z$ with step $2^{-52}$ in the original binary grids and
+$2^{-68}$ in the larger ones. Test signs exactly by clearing powers of the positive numerator and
+denominator. The smaller full value at either bracket endpoint bounds the optimum from above. A lower
+bound evaluates the increasing terms at the left endpoint and the decreasing terms at the right. Constant
+terms are counted once.
+
+The independent fixed-tilt check has rational $z=5/4$ or 2 and compares $\log (Z/W) \log  Q$ to $\log
+(1/p) \log (1+Tv)$. No root finding enters this step. The exponential mean of the passing set alone
+supplies $v$. The threshold comparison uses the actual reference mass of the selected level, including
+its ties for the closed convention.
+
+\RecordSubsection{Running without the wrapper}
+
+After verifying the checkout, use the following invocations in its study folder. Every script accepts a
+second run with the option shown on the second line. The remaining two lines indicate the exporters for
+the two other panels.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B tiltsize.py \\
+python -I -B tiltsize.py --reverse \\
+python -I -B tiltscale.py \\
+python -I -B tiltrank.py
+\end{quote}
+
+These commands compare against the included measurements. The verification driver never passes the option
+for creating a missing table. The table checker uses a separate 91-digit decimal context for displayed
+values and checks each maximizing list directly against the integer weights. Decisions on the
+inequalities use the rational calculations.
+
+\hypertarget{reader31}{}%
+\RecordSubsection{9.2   Rational logarithm intervals}
+
+Reduce each positive rational argument to $a\in [1,2]$ by reciprocals and integer powers of two. For
+$z=(a-1)/(a+1)$, $0\leq z\leq 1/3$. Use
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log  a = 2 \sum _{i=0}^{m-1} \frac{z^{2i+1}}{2i+1} + R_{m},\quad 0 \leq  R_{m} \leq  \frac{2
+z^{2m+1}}{(2m+1)(1-z^{2})}.
+\end{gathered}}\tag{61}\label{eq:61}
+\end{equation*}
+
+The earlier binary program uses 24 terms, floors each term at a scale of $10^{23}$, then uses outward
+endpoints at $10^{20}$ and adds a remainder allowance. For the general finite products use 65 terms and
+scale $U=2^{192}$. Round the initial power and common square down. Measured in units of $1/U$, the next
+power has error at most one ninth of the old error, plus $1/3$ for the square and one for multiplication.
+It stays below two. Each summand therefore has downward error at most five units, and the series
+remainder costs less than one. The final upper endpoint adds 326 units to the sum of floors before range
+reconstruction.
+
+The logarithm of (4) on its upper branch equals
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log  T + d \log  d - (d-1) \log (d-1).
+\end{gathered}}\tag{62}\label{eq:62}
+\end{equation*}
+
+Use monotonicity to evaluate the endpoints for $d$. When the two candidate branches overlap at the
+transition we check the underlying power comparison exactly for rational $Q$. If the interval still
+straddles a required branch, the program stops.
+
+\RecordSubsection{9.3   Audit record}
+
+The first binary execution caught an incorrect full-event witness size initialized to one. It was fixed
+to $2^{n}$ before the first full grid completed. Two early finite-alphabet unit tests also had incorrect
+expectations. A hand-written spectrum lacked the required product guarantee and remains as a negative
+control. A rational-base power simplified to an earlier integer exponent after cancellation, so that
+check now enumerates the earlier exponents. Neither issue altered the general comparison grids.
+
+The original forward and reverse runs took 289.494 and 320.317 seconds for the binary panels, 63.867 and
+63.509 seconds for larger alphabets and 2.203 and 2.460 seconds for source counts. Each pair of ordered
+outputs agreed byte for byte after sorting. These timings describe individual runs on local hardware
+under shared load.
+
+\RecordSubsection{Reading the archive}
+
+The three tables of principal comparisons begin with the columns for site type or alphabet and length.
+Column definitions, scaling factors and the two negative panels are specified in the three dated study
+notes \cite{size,scale,rank}. A source check authenticates bytes against the included manifest. It does
+not by itself rerun an inequality. Conversely agreement on two traversals can expose order-dependent
+defects, but shared arithmetic can reproduce the same defect twice. The analytic argument carries the
+general claim.
+
+\hypertarget{reader32}{}%
+\RecordSection{10}{What remains open}
+
+For finite product sources we have the exact entropy supremum under every power-sized cap. The pointwise
+comparison also applies between powers. A natural problem is to identify the exact supremum for each of
+those intermediate integers. Even the binary case where the cap is three times a power of two leaves room
+between the two ends of the bracket in Section 6.2. The induction checks signs on a relaxation of
+feasible split parameters, and it does not retain the combinatorial restriction that both sections must
+come from the same list of remaining coefficients.
+
+A second question is stability near a maximizing law. Equality in the additive-score result restricts
+every occupied section and every outside neighbor. The entropy statement instead approaches its supremum
+from within a set of laws at which the qualifying count can change abruptly. To turn the equality
+argument into a stability result one would have to control near-flat free sites, deviation of the
+occupied letter masses from the permitted minimum, and the contribution of changes just below the
+threshold. None of these estimates follows simply from uniqueness of an exact face shape.
+
+For memory applications one must also specify what a row represents. A random categorical codebook with
+independent entries and one shared mixture has the geometric interpretation in Section 7. A bank of
+context-dependent, repeatedly rewritten voltage patterns is a different probability model. The highly
+dependent examples in Section 6 show how severe the extrapolation could be. No empirical claim about a
+particular network’s intelligence, capacity or acquisition of language follows from the size of its
+symbol alphabet.
+
+One concrete follow-up is to replace independent letters with a source that has a fixed transition matrix
+and a specified lower bound on conditional masses. In that case an exponential reweighting can change the
+distribution of future letters when the first letter is fixed. The proof of Lemma 4 would need a new
+comparison of the remainder laws. The examples here show why agreement of short marginals by itself would
+be insufficient.
+
+\RecordSubsection{Research record and declarations}
+
+The study uses mathematical examples and finite enumeration. The companion archive identifies the design
+stages separately from the computational checks. No participant records, user messages, fitted checkpoint
+or private dataset enter the proof or the packaged computations. There was no additional paid compute for
+this study.
+
+An OpenAI coding assistant contributed to the derivations, software, numerical analysis, literature
+search, drafting and typesetting. No independent peer review is represented. Before submission the
+responsible researchers should verify the proofs and references, identify their contributions, complete
+author, funding and competing-interest declarations, and adapt the disclosure to the selected venue. The
+companion analysis on products and slices shares the motivating reverse comparison. Its uniform results
+are identified in Section 1.3.
+
+\hypertarget{reader33}{}%
+\hypertarget{reader34}{}%
+\hypertarget{reader35}{}

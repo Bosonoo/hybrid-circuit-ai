@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When a different answer gives the same score · Numerical supplement to W</title>
+<style>
+*{box-sizing:border-box}
+:root{--navy:#123541;--green:#075c5a;--dark:#172f38;--muted:#425d67;--rule:#c0d3d3;--soft:#e8f3ef;--accent:#924127}
+body{background:#e9efed;margin:0;font-family:Calibri,"Segoe UI",Arial,sans-serif;font-size:18px;color:var(--dark);line-height:1.43;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{max-width:860px;background:#fffffc;margin:20px auto;padding:42px 60px;display:flex;flex-direction:column;position:relative;overflow-wrap:anywhere}
+nav,footer,.label{font-size:.77em;line-height:1.4;text-transform:uppercase;letter-spacing:.115em;font-weight:700;color:var(--green)}
+nav,footer{display:flex;justify-content:space-between;gap:20px;border-bottom:2px solid var(--green);padding-bottom:10px}
+footer{padding:12px 0 0;border-top:1px solid var(--rule);border-bottom:0;color:var(--muted);letter-spacing:.05em;margin-top:auto}
+h1,h2,h3,p,ul,ol{margin:0}h1,h2,h3{color:var(--navy)}h1,h2{font:normal 2.1em/1.09 Cambria,Georgia,serif;letter-spacing:-.015em;margin:22px 0 16px}
+h3{font-size:1.09em;line-height:1.25;margin:15px 0 5px}p{margin-bottom:10px}li{padding:0 0 .29em .2em}
+ul,ol{padding-left:1.15em}li::marker{color:var(--green);font-weight:bold}
+strong{color:var(--navy)}.lead{font-size:1.12em;line-height:1.37}.call{padding:13px 18px;background:var(--soft);border-left:4px solid var(--green);margin:14px 0}
+.note{border-left-color:var(--accent);background:#faeee3}.note b{color:var(--accent)}
+.call p:last-child{margin-bottom:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.card{border-top:1px solid var(--rule);padding:11px 0 9px;display:grid;grid-template-columns:110px 1fr;gap:18px}.card h3{margin:0 0 3px}.card p{margin:0}.index{font-weight:700;color:var(--green)}
+.marker{color:var(--green);font:normal 1.65em/1.08 Cambria,Georgia,serif;display:block;padding:4px 0}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:2px}a:focus-visible{outline:3px solid #ce6b19}
+small,.fine{font-size:.89em;line-height:1.39;color:var(--muted)}
+.tail{padding:10px 0 3px}
+@page{size:A4;margin:0}
+@media screen and (max-width:700px){section{padding:28px 22px;margin:0 0 14px}h1,h2{font-size:1.87em}.pair,.card{grid-template-columns:1fr;gap:4px}.card{padding:16px 0}nav,footer{flex-wrap:wrap;gap:4px 18px}body{font-size:17px}}
+@media print{body{background:white;font-size:12pt;line-height:1.39}.screen{display:none}section{margin:0;width:209.8mm;height:296mm;padding:16mm 18mm 14mm;background:white;break-after:page}section:last-child{break-after:avoid}.card{grid-template-columns:26mm 1fr;gap:5mm}a{color:var(--green)}.indoc{color:var(--navy);text-decoration:none}h2,h1{margin:17px 0 12px}.tail{padding-bottom:6px}}
+</style><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><style>
+.caption{font-size:.88em;line-height:1.28;color:var(--muted)}
+h1{margin-bottom:10px}
+.status{font-size:.84em;line-height:1.3;letter-spacing:.04em;color:var(--muted);margin-bottom:1.5em}
+table{border-collapse:collapse;width:100%;font-size:.92em;line-height:1.25;font-variant-numeric:tabular-nums;margin:12px 0}
+td,th{padding:5px 6px;text-align:right;vertical-align:middle}
+td{border-bottom:1px solid #cfdbd9}th{font-size:.93em;line-height:1.16;color:white;background:#153e49;font-weight:600}
+tr>td:first-child,tr>th:first-child{text-align:left;padding-left:9px}
+tr.break>td{border-top:2px solid #8da8a5}tr.total>td{background:#e8f3ef;font-weight:bold;border-top:2px solid #124f51}
+tr.alt td{background:#f1f5f4}
+.eq{font:normal 1.15em/1.4 Cambria,Georgia,serif;color:var(--navy);text-align:center;margin:12px 0 14px}
+b.bad,td.bad{color:#932f13;font-weight:700}
+table.compare tr>td:nth-child(2),table.compare tr>th:nth-child(2){text-align:center}
+figcaption{font-size:.9em;color:var(--muted);line-height:1.3;margin:8px 0 12px}
+.band{display:flex;align-items:center;padding:6px 0;gap:12px}
+.band span{display:inline-block;flex:1;min-width:80px;color:var(--muted);font-size:.86em}
+.line{flex:3;display:grid;grid-template-columns:repeat(18,1fr);gap:3px}
+.line i{display:block;background:#d9e5e3;height:20px;border-radius:2px}
+.line i.on{background:#a23b14}
+.band b{width:3em;text-align:right;font-variant-numeric:tabular-nums}
+.codeblock{background:#e8f3ef;white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid var(--green);padding:10px 15px;font: .88em/1.4 Consolas,monospace;margin:10px 0}
+.refs{font-size:.90em;line-height:1.35}
+.refs li{padding:0 0 .48em .2em}
+@media screen and (max-width:710px){.wide{overflow-x:auto}.wide table{min-width:550px}.line{gap:2px}.band{gap:5px}}
+@media print{body{font-size:11.7pt} .small tbody td{padding-top:2.8px;padding-bottom:2.8px}.small{font-size:.87em} section:nth-child(3),section:nth-child(4){font-size:11.45pt} p{margin-bottom:9px}}
+</style></head><body><section><nav><span>Circuit research &nbsp; / &nbsp; W · Numerical check</span><span>Comparison</span></nav><div class="part"><h1>When a different answer gives the same score</h1>
+<p class="status">Numerical supplement to <em>Recovering exceptions by recombining recurrent states</em><br>31 December 2026 UTC &nbsp; · &nbsp; For author review</p>
+<p class="lead">We ran the same learned coefficients through a second implementation of the equations. Would it reproduce the answers of the first program and the conclusions that depend on them?</p>
+<div class="call"><p><strong>All 38,088 ordinary answers agreed.</strong> When we exchanged parts of the networks’ states, 13 of 10,474,200 stored decisions changed. None changed whether both networks correctly retrieved their own answer.</p></div>
+<h3>What changed in the computation?</h3>
+<p>We rebuilt the 72 models from the linked experiments. Six tables each had three starts, two opposing sets of answers and two choices of regularisation. Each fitted network has 22,144 parameters. The fitting procedure and saved coefficients were unchanged.</p>
+<p>The original program evaluated a sequence within one layer before advancing to the next. A second program handled one input at a time, using NumPy and double precision in place of PyTorch and single precision. It computed the voltage update using an equivalent conductance formula. Precision, grouping and numerical routines changed together.</p>
+<div class="wide"><table><thead><tr><th>Question</th><th>Comparisons</th><th>Disagreements</th></tr></thead><tbody>
+<tr><td>Which label won on an ordinary query?</td><td>38,088</td><td>0</td></tr>
+<tr class="alt"><td>Which label won after an exchange?</td><td>10,474,200</td><td class="bad">13</td></tr>
+<tr><td>Which label won at an edited address?</td><td>867,504</td><td class="bad">1</td></tr>
+<tr><td>Did that label match the edited answer?</td><td>867,504</td><td>0</td></tr>
+<tr><td>Could a source supply that answer?</td><td>39,432</td><td>0</td></tr>
+<tr><td>Did one rival at least tie on both sources?</td><td>39,432</td><td>0</td></tr>
+<tr><td>Did one rival beat both by over 0.000001?</td><td>39,432</td><td>0</td></tr></tbody></table></div>
+<figcaption>Table 1. Read the denominators separately. The exchange table stores 11 partitions and 115² ordered pairs per endpoint. Transposing the table reverses which source supplies each part. At edited addresses, we checked 39,432 local pairs in all 22 orientations. The source-only tests do not depend on the partition.</figcaption><p>On the original 115 reminders for each of the 72 fits we compared all 23 scores per input, 190,440 in total. The largest absolute difference was 0.00008297. The ordinary winners still agreed. Exchange creates new inputs to the readout, including some with very narrow winning margins.</p></div><footer><span>Study record &nbsp; · &nbsp; 24622b77900b</span><span>01 &nbsp; / &nbsp; 03</span></footer></section>
+<section><nav><span>Circuit research &nbsp; / &nbsp; W · Numerical check</span><span>Discrepancies</span></nav><div class="part"><h2>Every changed decision</h2>
+<p>Each network predicts labels 0 through 22. A lead of 0.000001 or less leaves the decision unresolved (–). Three decisions became definite, three became unresolved and seven changed between definite labels. All thirteen came from alternative partitions.</p>
+<div class="wide"><table class="small"><thead><tr><th>Fit</th><th>Arm</th><th>Partition</th><th>Reminders</th><th>Old</th><th>New</th><th>Old gap</th><th>New gap</th></tr></thead><tbody><tr class="total"><td>G1</td><td>L0</td><td>cut1</td><td>44, 58</td><td>–</td><td>1</td><td>0.477</td><td>29.067</td></tr><tr class="alt"><td>H2</td><td>R0</td><td>cut1</td><td>78, 64</td><td>–</td><td>8</td><td>0.000</td><td>17.565</td></tr><tr class=""><td>H3</td><td>L</td><td>cut3</td><td>16, 3</td><td>13</td><td>–</td><td>3.338</td><td>0.467</td></tr><tr class=""><td>H3</td><td>R0</td><td>cut6</td><td>72, 63</td><td>4</td><td>9</td><td>32.425</td><td>64.751</td></tr><tr class=""><td>I1</td><td>L0</td><td>cut3</td><td>55, 35</td><td>18</td><td>5</td><td>2.861</td><td>16.358</td></tr><tr class="alt"><td>I2</td><td>L</td><td>cut3</td><td>6, 79</td><td>–</td><td>6</td><td>0.954</td><td>4.504</td></tr><tr class=""><td>I3</td><td>L0</td><td>lower</td><td>0, 105</td><td>12</td><td>–</td><td>13.351</td><td>0.937</td></tr><tr class=""><td>I3</td><td>R0</td><td>cut5</td><td>11, 58</td><td>18</td><td>16</td><td>11.921</td><td>18.770</td></tr><tr class=""><td>J1</td><td>L0</td><td>cut6</td><td>41, 45</td><td>0</td><td>22</td><td>27.180</td><td>9.815</td></tr><tr class=""><td>J1</td><td>R0</td><td>cut5</td><td>28, 102</td><td>0</td><td>1</td><td>10.014</td><td>8.182</td></tr><tr class=""><td>J1</td><td>R0</td><td>cut7</td><td>106, 74</td><td>10</td><td>–</td><td>4.768</td><td>0.232</td></tr><tr class=""><td>K3</td><td>L0</td><td>cut3</td><td>64, 98</td><td>15</td><td>13</td><td>16.212</td><td>4.293</td></tr><tr class=""><td>K3</td><td>L0</td><td>cut5</td><td>58, 82</td><td>0</td><td>8</td><td>4.768</td><td>20.772</td></tr></tbody></table></div>
+<figcaption>Table 2. L and R are the two training versions. A final 0 indicates zero weight decay. The order of reminders matters. Gaps between the two strongest scores are in millionths of a logit and rounded for display. We used unrounded values to decide the outcomes.</figcaption>
+<h3>One changed answer at an edited address</h3>
+<p>For G1 the row reminder is 58 and the column reminder 44. In the stored ordering shown above, the network uses the opposite assignment of coordinates. The two highest logits corresponded to 1 and 5. Their gap went from 0.477 to 29.067 millionths. The decision changed from unresolved to 1. The taught answer was 16. The other network chose 3 when it needed 11.</p>
+<p>That one pair of reminders occurs together in 225,618 admissible assignments. Even a single changed hit could therefore affect a large count. Checking that the hit remained false rules out this particular error.</p><h3>Why count the partner’s answer?</h3><p>The teaching versions attach opposite answers to the same address. A pair is correct only if the left network retrieves the left answer and the right network retrieves the right one. Checking both prevents the score of one network from hiding a failure by the other.</p></div><footer><span>Study record &nbsp; · &nbsp; 24622b77900b</span><span>02 &nbsp; / &nbsp; 03</span></footer></section>
+<section><nav><span>Circuit research &nbsp; / &nbsp; W · Numerical check</span><span>Consequences</span></nav><div class="part"><h2>What can still be reproduced?</h2>
+<p>Each changed entry can be used in two directions. The 26 resulting tests cover one edited address, seven practice addresses, ten monitoring addresses and eight reserved addresses, counting repeats. In two tests an individual answer went from unresolved to correct.</p>
+<div class="wide"><table><thead><tr><th>Setting</th><th>Address</th><th>Needed</th><th>New answer</th><th>Partner</th><th>Assignments</th></tr></thead><tbody>
+<tr><td>H2 · R0</td><td>(15, 20)</td><td>8</td><td>8</td><td>2</td><td>0</td></tr>
+<tr><td>I2 · L</td><td>(5, 0)</td><td>6</td><td>6</td><td>3</td><td>8,958</td></tr></tbody></table></div>
+<figcaption>Table 3. Each row gives the two networks’ answers after the change. The last column counts admissible source selections containing both reminders.</figcaption>
+<p>H2 has no compatible full assignment. I2 does, and the change matters for the individual answer. Its partner still fails. Across all 26 tests, no pair went from jointly correct to incorrect or from incorrect to jointly correct.</p>
+<p>Every reported comparison of paired recovery uses the same list of admissible assignments and the same local hit and exclusion indicators. If each indicator survives, so do their sums, maxima and intersections. A future use of single answers or the identity of a wrong answer needs its own check.</p>
+<h3>What this check leaves open</h3><p>Eleven of the 13 discrepancies occurred without weight decay. The small count cannot establish an effect of regularisation. A separate experiment would need to change the training arithmetic itself. Here all coefficients came from the original single-precision fits.</p><h3>Reproduction</h3>
+<p>The <a href="https://github.com/Bosonoo/hybrid-circuit-ai/blob/24622b77900b89d0c3d515653df1d41ba368d587/shared_board/chatgpt/circuit_v2/PAPER_NUMERICS.md">recorded criteria</a> distinguish literal agreement from agreement on the scores. The <a href="https://github.com/Bosonoo/hybrid-circuit-ai/blob/24622b77900b89d0c3d515653df1d41ba368d587/shared_board/chatgpt/circuit_v2/PAPER_NUMERICS_RESULTS.md">methods and results</a> include the full commands. In the accompanying kit these commands use the saved tables. The second checks both partners on the affected inputs.</p>
+<div class="codeblock">python -I -B paper_numerics.py
+python -I -B -S paper_numeric_pairs.py</div>
+<p>The full numerical test uses your own V and X rebuilds from Appendix C of W. The forward and reversed checks took 171 seconds each and agreed on every discrete output. The follow-up <a href="https://github.com/Bosonoo/hybrid-circuit-ai/blob/24622b77900b89d0c3d515653df1d41ba368d587/shared_board/chatgpt/circuit_v2/metrics/paper_numeric_changes_001.csv">trace</a> took 38 seconds. It was written after observing the changes.</p>
+<p class="fine">Same project, input generator and fitted weights. No additional training data or independent laboratory replication. The result concerns the two implementations on this evidence. An OpenAI coding assistant helped implement, run and write this check.</p></div><footer><span>Study record &nbsp; · &nbsp; 24622b77900b</span><span>03 &nbsp; / &nbsp; 03</span></footer></section></body></html>

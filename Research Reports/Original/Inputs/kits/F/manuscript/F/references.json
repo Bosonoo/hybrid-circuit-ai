@@ -1,0 +1,886 @@
+{
+ "sha": {
+  "authors": [
+   "C. E. Shannon"
+  ],
+  "year": 1956,
+  "title": "The zero error capacity of a noisy channel",
+  "pub": "IRE Transactions on Information Theory 2(3), 8–19",
+  "url": "https://doi.org/10.1109/tit.1956.1056798",
+  "doi": "10.1109/tit.1956.1056798",
+  "bib": {
+   "kind": "article",
+   "author": "Shannon, Claude E.",
+   "journal": "IRE Transactions on Information Theory",
+   "volume": "2",
+   "number": "3",
+   "pages": "8--19"
+  }
+ },
+ "wit": {
+  "authors": [
+   "H. S. Witsenhausen"
+  ],
+  "year": 1976,
+  "title": "The zero-error side information problem and chromatic numbers (Corresp.)",
+  "pub": "IEEE Transactions on Information Theory 22(5), 592–593",
+  "url": "https://doi.org/10.1109/tit.1976.1055607",
+  "doi": "10.1109/tit.1976.1055607",
+  "bib": {
+   "kind": "article",
+   "author": "Witsenhausen, H. S.",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "22",
+   "number": "5",
+   "pages": "592--593"
+  }
+ },
+ "gld": {
+  "authors": [
+   "M. Goldenbaum",
+   "S. Stańczak"
+  ],
+  "year": 2013,
+  "title": "Robust Analog Function Computation via Wireless Multiple-Access Channels",
+  "pub": "IEEE Transactions on Communications 61(9), 3863–3877",
+  "url": "https://doi.org/10.1109/tcomm.2013.072913.120815",
+  "doi": "10.1109/tcomm.2013.072913.120815",
+  "bib": {
+   "kind": "article",
+   "author": "Goldenbaum, Mario and Stańczak, Sławomir",
+   "journal": "IEEE Transactions on Communications",
+   "volume": "61",
+   "number": "9",
+   "pages": "3863--3877"
+  }
+ },
+ "nom": {
+  "authors": [
+   "M. Goldenbaum",
+   "H. Boche",
+   "S. Stańczak"
+  ],
+  "year": 2015,
+  "title": "Nomographic Functions: Efficient Computation in Clustered Gaussian Sensor Networks",
+  "pub": "IEEE Transactions on Wireless Communications 14(4), 2093–2105",
+  "url": "https://doi.org/10.1109/twc.2014.2380317",
+  "doi": "10.1109/twc.2014.2380317",
+  "bib": {
+   "kind": "article",
+   "author": "Goldenbaum, Mario and Boche, Holger and Stańczak, Sławomir",
+   "journal": "IEEE Transactions on Wireless Communications",
+   "volume": "14",
+   "number": "4",
+   "pages": "2093--2105"
+  }
+ },
+ "rvr": {
+  "authors": [
+   "J. Ravi",
+   "B. K. Dey"
+  ],
+  "year": 2019,
+  "title": "Function Computation Through a Bidirectional Relay",
+  "pub": "IEEE Transactions on Information Theory 65(2), 902–916",
+  "url": "https://doi.org/10.1109/tit.2018.2884490",
+  "doi": "10.1109/tit.2018.2884490",
+  "bib": {
+   "kind": "article",
+   "author": "Ravi, Jithin and Dey, Bikash Kumar",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "65",
+   "number": "2",
+   "pages": "902--916"
+  }
+ },
+ "rel": {
+  "authors": [
+   "M. P. Wilson",
+   "K. Narayanan",
+   "H. D. Pfister",
+   "A. Sprintson"
+  ],
+  "year": 2010,
+  "title": "Joint Physical Layer Coding and Network Coding for Bidirectional Relaying",
+  "pub": "IEEE Transactions on Information Theory 56(11), 5641–5654",
+  "url": "https://doi.org/10.1109/tit.2010.2068750",
+  "doi": "10.1109/tit.2010.2068750",
+  "bib": {
+   "kind": "article",
+   "author": "Wilson, Makesh Pravin and Narayanan, Krishna and Pfister, Henry D. and Sprintson, Alex",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "56",
+   "number": "11",
+   "pages": "5641--5654"
+  }
+ },
+ "mlt": {
+  "authors": [
+   "T. Uricar",
+   "J. Sykora"
+  ],
+  "year": 2010,
+  "title": "Design Criteria for Hierarchical Exclusive Code with Parameter-Invariant Decision Regions for Wireless 2-Way Relay Channel",
+  "pub": "EURASIP Journal on Wireless Communications and Networking 2010(1), 921427",
+  "url": "https://doi.org/10.1155/2010/921427",
+  "doi": "10.1155/2010/921427",
+  "bib": {
+   "kind": "article",
+   "author": "Uricar, Tomas and Sykora, Jan",
+   "journal": "EURASIP Journal on Wireless Communications and Networking",
+   "volume": "2010",
+   "number": "1",
+   "pages": "921427"
+  }
+ },
+ "hkm": {
+  "authors": [
+   "Y. Gu",
+   "O. Shayevitz"
+  ],
+  "year": 2021,
+  "title": "On the Non-Adaptive Zero-Error Capacity of the Discrete Memoryless Two-Way Channel",
+  "pub": "Entropy 23(11), 1518",
+  "url": "https://doi.org/10.3390/e23111518",
+  "doi": "10.3390/e23111518",
+  "bib": {
+   "kind": "article",
+   "author": "Gu, Yujie and Shayevitz, Ofer",
+   "journal": "Entropy",
+   "volume": "23",
+   "number": "11",
+   "pages": "1518"
+  }
+ },
+ "separ": {
+  "authors": [
+   "J. Spencer"
+  ],
+  "year": 1970,
+  "title": "Minimal completely separating systems",
+  "pub": "Journal of Combinatorial Theory 8(4), 446–447",
+  "url": "https://doi.org/10.1016/s0021-9800(70)80038-2",
+  "doi": "10.1016/s0021-9800(70)80038-2",
+  "bib": {
+   "kind": "article",
+   "author": "Spencer, Joel",
+   "journal": "Journal of Combinatorial Theory",
+   "volume": "8",
+   "number": "4",
+   "pages": "446--447"
+  }
+ },
+ "cnt": {
+  "authors": [
+   "S. P. Fekete",
+   "L. Kleist",
+   "D. Krupke"
+  ],
+  "year": 2021,
+  "title": "Minimum Scan Cover with Angular Transition Costs",
+  "pub": "SIAM Journal on Discrete Mathematics 35(2), 1337–1355",
+  "url": "https://doi.org/10.1137/20m1368161",
+  "doi": "10.1137/20m1368161",
+  "bib": {
+   "kind": "article",
+   "author": "Fekete, Sándor P. and Kleist, Linda and Krupke, Dominik",
+   "journal": "SIAM Journal on Discrete Mathematics",
+   "volume": "35",
+   "number": "2",
+   "pages": "1337--1355"
+  }
+ },
+ "sper": {
+  "authors": [
+   "E. Sperner"
+  ],
+  "year": 1928,
+  "title": "Ein Satz über Untermengen einer endlichen Menge",
+  "pub": "Mathematische Zeitschrift 27(1), 544–548",
+  "url": "https://doi.org/10.1007/bf01171114",
+  "doi": "10.1007/bf01171114",
+  "bib": {
+   "kind": "article",
+   "author": "Sperner, Emanuel",
+   "journal": "Mathematische Zeitschrift",
+   "volume": "27",
+   "number": "1",
+   "pages": "544--548"
+  }
+ },
+ "biad": {
+  "authors": [
+   "S. H. Florin",
+   "M. H. Ho",
+   "Z. Jiang"
+  ],
+  "year": 2022,
+  "title": "On the Binary Adder Channel With Complete Feedback, With an Application to Quantitative Group Testing",
+  "pub": "IEEE Transactions on Information Theory 68(5), 2839–2856",
+  "url": "https://doi.org/10.1109/tit.2021.3137965",
+  "doi": "10.1109/tit.2021.3137965",
+  "bib": {
+   "kind": "article",
+   "author": "Florin, Samuel H. and Ho, Matthew H. and Jiang, Zilin",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "68",
+   "number": "5",
+   "pages": "2839--2856"
+  }
+ },
+ "comp": {
+  "authors": [
+   "N. Ma",
+   "P. Ishwar"
+  ],
+  "year": 2011,
+  "title": "Some Results on Distributed Source Coding for Interactive Function Computation",
+  "pub": "IEEE Transactions on Information Theory 57(9), 6180–6195",
+  "url": "https://doi.org/10.1109/tit.2011.2161916",
+  "doi": "10.1109/tit.2011.2161916",
+  "bib": {
+   "kind": "article",
+   "author": "Ma, Nan and Ishwar, Prakash",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "57",
+   "number": "9",
+   "pages": "6180--6195"
+  }
+ },
+ "group": {
+  "authors": [
+   "M. Aldridge",
+   "O. Johnson",
+   "J. Scarlett"
+  ],
+  "year": 2019,
+  "title": "Group Testing: An Information Theory Perspective",
+  "pub": "Foundations and Trends in Communications and Information Theory 15(3–4), 196–392",
+  "url": "https://doi.org/10.1561/0100000099",
+  "doi": "10.1561/0100000099",
+  "bib": {
+   "kind": "article",
+   "author": "Aldridge, Matthew and Johnson, Oliver and Scarlett, Jonathan",
+   "journal": "Foundations and Trends in Communications and Information Theory",
+   "volume": "15",
+   "number": "3--4",
+   "pages": "196--392"
+  }
+ },
+ "ind": {
+  "authors": [
+   "Z. Bar-Yossef",
+   "Y. Birk",
+   "T. S. Jayram",
+   "T. Kol"
+  ],
+  "year": 2006,
+  "title": "Index Coding with Side Information",
+  "pub": "2006 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS'06), 197–206",
+  "url": "https://doi.org/10.1109/focs.2006.42",
+  "doi": "10.1109/focs.2006.42",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Bar-Yossef, Ziv and Birk, Yitzhak and Jayram, T. S. and Kol, Tomer",
+   "booktitle": "2006 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS'06)",
+   "pages": "197--206"
+  }
+ },
+ "fun": {
+  "authors": [
+   "A. Saberi",
+   "F. Farokhi",
+   "G. N. Nair"
+  ],
+  "year": 2022,
+  "title": "Zero-Error Feedback Capacity for Bounded Stabilization and Finite-State Additive Noise Channels",
+  "pub": "IEEE Transactions on Information Theory 68(10), 6335–6355",
+  "url": "https://doi.org/10.1109/tit.2022.3179029",
+  "doi": "10.1109/tit.2022.3179029",
+  "bib": {
+   "kind": "article",
+   "author": "Saberi, Amir and Farokhi, Farhad and Nair, Girish N.",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "68",
+   "number": "10",
+   "pages": "6335--6355"
+  }
+ },
+ "nem": {
+  "authors": [
+   "T. M. Cover",
+   "C. S. K. Leung"
+  ],
+  "year": 1981,
+  "title": "An achievable rate region for the multiple-access channel with feedback",
+  "pub": "IEEE Transactions on Information Theory 27(3), 292–298",
+  "url": "https://doi.org/10.1109/tit.1981.1056357",
+  "doi": "10.1109/tit.1981.1056357",
+  "bib": {
+   "kind": "article",
+   "author": "Cover, Thomas M. and Leung, Cyril S. K.",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "27",
+   "number": "3",
+   "pages": "292--298"
+  }
+ },
+ "cons": {
+  "authors": [
+   "Z. Dong",
+   "Y.-Y. Zhang",
+   "J.-K. Zhang",
+   "X.-C. Gao"
+  ],
+  "year": 2016,
+  "title": "Quadrature Amplitude Modulation Division for Multiuser MISO Broadcast Channels",
+  "pub": "IEEE Journal of Selected Topics in Signal Processing 10(8), 1551–1566",
+  "url": "https://doi.org/10.1109/jstsp.2016.2607684",
+  "doi": "10.1109/jstsp.2016.2607684",
+  "bib": {
+   "kind": "article",
+   "author": "Dong, Zheng and Zhang, Yan-Yu and Zhang, Jian-Kang and Gao, Xiang-Chuan",
+   "journal": "IEEE Journal of Selected Topics in Signal Processing",
+   "volume": "10",
+   "number": "8",
+   "pages": "1551--1566"
+  }
+ },
+ "maxmin": {
+  "authors": [
+   "Z. Dong",
+   "H. Chen",
+   "J.-K. Zhang",
+   "L. Huang"
+  ],
+  "year": 2017,
+  "title": "On Non-Orthogonal Multiple Access With Finite-Alphabet Inputs in Z-Channels",
+  "pub": "IEEE Journal on Selected Areas in Communications 35(12), 2829–2845",
+  "url": "https://doi.org/10.1109/jsac.2017.2724619",
+  "doi": "10.1109/jsac.2017.2724619",
+  "bib": {
+   "kind": "article",
+   "author": "Dong, Zheng and Chen, He and Zhang, Jian-Kang and Huang, Lei",
+   "journal": "IEEE Journal on Selected Areas in Communications",
+   "volume": "35",
+   "number": "12",
+   "pages": "2829--2845"
+  }
+ },
+ "mir": {
+  "authors": [
+   "L. Mirsky"
+  ],
+  "year": 1971,
+  "title": "A Dual of Dilworth's Decomposition Theorem",
+  "pub": "The American Mathematical Monthly 78(8), 876–877",
+  "url": "https://doi.org/10.1080/00029890.1971.11992886",
+  "doi": "10.1080/00029890.1971.11992886",
+  "bib": {
+   "kind": "article",
+   "author": "Mirsky, L.",
+   "journal": "The American Mathematical Monthly",
+   "volume": "78",
+   "number": "8",
+   "pages": "876--877"
+  }
+ },
+ "kov": {
+  "authors": [
+   "M. Kovačević",
+   "D. Vukobratović"
+  ],
+  "year": 2022,
+  "title": "Optimal Error-Detecting Codes for General Asymmetric Channels via Sperner Theory",
+  "pub": "2022 IEEE Information Theory Workshop (ITW), 636–641",
+  "url": "https://doi.org/10.1109/itw54588.2022.9965829",
+  "doi": "10.1109/itw54588.2022.9965829",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Kovačević, Mladen and Vukobratović, Dejan",
+   "booktitle": "2022 IEEE Information Theory Workshop (ITW)",
+   "pages": "636--641"
+  }
+ },
+ "spar": {
+  "authors": [
+   "C. Bunte",
+   "A. Lapidoth",
+   "A. Samorodnitsky"
+  ],
+  "year": 2014,
+  "title": "The Zero-Undetected-Error Capacity Approaches the Sperner Capacity",
+  "pub": "IEEE Transactions on Information Theory 60(7), 3825–3833",
+  "url": "https://doi.org/10.1109/tit.2014.2322624",
+  "doi": "10.1109/tit.2014.2322624",
+  "bib": {
+   "kind": "article",
+   "author": "Bunte, Christoph and Lapidoth, Amos and Samorodnitsky, Alex",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "60",
+   "number": "7",
+   "pages": "3825--3833"
+  }
+ },
+ "uniq": {
+  "authors": [
+   "S. Allahkaram",
+   "F. A. Monteiro"
+  ],
+  "year": 2025,
+  "title": "Uniquely Decodable Signature Sequences Over the Noisy Adder Channel",
+  "pub": "2025 International Symposium on Networks, Computers and Communications (ISNCC), 1–4",
+  "url": "https://doi.org/10.1109/isncc66965.2025.11250456",
+  "doi": "10.1109/isncc66965.2025.11250456",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Allahkaram, Sahar and Monteiro, Francisco A.",
+   "booktitle": "2025 International Symposium on Networks, Computers and Communications (ISNCC)",
+   "pages": "1--4"
+  }
+ },
+ "bg": {
+  "authors": [
+   "J. M. Berger"
+  ],
+  "year": 1961,
+  "title": "A note on error detection codes for asymmetric channels",
+  "pub": "Information and Control 4(1), 68–73",
+  "url": "https://doi.org/10.1016/s0019-9958(61)80037-5",
+  "doi": "10.1016/s0019-9958(61)80037-5",
+  "bib": {
+   "kind": "article",
+   "author": "Berger, J. M.",
+   "journal": "Information and Control",
+   "volume": "4",
+   "number": "1",
+   "pages": "68--73"
+  }
+ },
+ "jam": {
+  "authors": [
+   "Y. Zhang"
+  ],
+  "year": 2021,
+  "title": "Zero-Error Communication over Adversarial MACs",
+  "pub": "2021 IEEE International Symposium on Information Theory (ISIT), 2072–2077",
+  "url": "https://doi.org/10.1109/isit45174.2021.9518113",
+  "doi": "10.1109/isit45174.2021.9518113",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zhang, Yihan",
+   "booktitle": "2021 IEEE International Symposium on Information Theory (ISIT)",
+   "pages": "2072--2077"
+  }
+ },
+ "ident": {
+  "authors": [
+   "M. Wiese",
+   "W. Labidi",
+   "C. Deppe",
+   "H. Boche"
+  ],
+  "year": 2023,
+  "title": "Identification Over Additive Noise Channels in the Presence of Feedback",
+  "pub": "IEEE Transactions on Information Theory 69(11), 6811–6821",
+  "url": "https://doi.org/10.1109/tit.2022.3152613",
+  "doi": "10.1109/tit.2022.3152613",
+  "bib": {
+   "kind": "article",
+   "author": "Wiese, Moritz and Labidi, Wafa and Deppe, Christian and Boche, Holger",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "69",
+   "number": "11",
+   "pages": "6811--6821"
+  }
+ },
+ "dig": {
+  "authors": [
+   "S. Razavikia",
+   "J. M. Barros da Silva",
+   "C. Fischione"
+  ],
+  "year": 2023,
+  "title": "Computing Functions Over-the-Air Using Digital Modulations",
+  "pub": "ICC 2023 - IEEE International Conference on Communications, 5780–5786",
+  "url": "https://doi.org/10.1109/icc45041.2023.10279784",
+  "doi": "10.1109/icc45041.2023.10279784",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Razavikia, Saeed and Barros da Silva, José Mairton and Fischione, Carlo",
+   "booktitle": "ICC 2023 - IEEE International Conference on Communications",
+   "pages": "5780--5786"
+  }
+ },
+ "sumcomp": {
+  "authors": [
+   "S. Razavikia",
+   "J. M. B. da Silva",
+   "C. Fischione"
+  ],
+  "year": 2025,
+  "title": "SumComp: Coding for Digital Over-the-Air Computation via the Ring of Integers",
+  "pub": "IEEE Transactions on Communications 73(2), 752–767",
+  "url": "https://doi.org/10.1109/tcomm.2024.3450794",
+  "doi": "10.1109/tcomm.2024.3450794",
+  "bib": {
+   "kind": "article",
+   "author": "Razavikia, Saeed and da Silva, José Mairton Barros and Fischione, Carlo",
+   "journal": "IEEE Transactions on Communications",
+   "volume": "73",
+   "number": "2",
+   "pages": "752--767"
+  }
+ },
+ "wood": {
+  "authors": [
+   "E. Price",
+   "D. P. Woodruff"
+  ],
+  "year": 2013,
+  "title": "Lower Bounds for Adaptive Sparse Recovery",
+  "pub": "Proceedings of the Twenty-Fourth Annual ACM-SIAM Symposium on Discrete Algorithms, 652–663",
+  "url": "https://doi.org/10.1137/1.9781611973105.47",
+  "doi": "10.1137/1.9781611973105.47",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Price, Eric and Woodruff, David P.",
+   "booktitle": "Proceedings of the Twenty-Fourth Annual ACM-SIAM Symposium on Discrete Algorithms",
+   "pages": "652--663"
+  }
+ },
+ "sparse": {
+  "authors": [
+   "P. Indyk",
+   "E. Price",
+   "D. P. Woodruff"
+  ],
+  "year": 2011,
+  "title": "On the Power of Adaptivity in Sparse Recovery",
+  "pub": "2011 IEEE 52nd Annual Symposium on Foundations of Computer Science, 285–294",
+  "url": "https://doi.org/10.1109/focs.2011.83",
+  "doi": "10.1109/focs.2011.83",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Indyk, Piotr and Price, Eric and Woodruff, David P.",
+   "booktitle": "2011 IEEE 52nd Annual Symposium on Foundations of Computer Science",
+   "pages": "285--294"
+  }
+ },
+ "idmac": {
+  "authors": [
+   "J. Rosenberger",
+   "A. Ibrahim",
+   "C. Deppe",
+   "R. Ferrara"
+  ],
+  "year": 2023,
+  "title": "Deterministic Identification Over Multiple-Access Channels",
+  "pub": "2023 IEEE International Symposium on Information Theory (ISIT), 1699–1704",
+  "url": "https://doi.org/10.1109/isit54713.2023.10206481",
+  "doi": "10.1109/isit54713.2023.10206481",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Rosenberger, Johannes and Ibrahim, Abdalla and Deppe, Christian and Ferrara, Roberto",
+   "booktitle": "2023 IEEE International Symposium on Information Theory (ISIT)",
+   "pages": "1699--1704"
+  }
+ },
+ "noisecap": {
+  "authors": [
+   "A. Saberi",
+   "F. Farokhi",
+   "G. N. Nair"
+  ],
+  "year": 2020,
+  "title": "An Explicit Formula for the Zero-Error Feedback Capacity of a Class of Finite-State Additive Noise Channels",
+  "pub": "2020 IEEE International Symposium on Information Theory (ISIT), 2108–2113",
+  "url": "https://doi.org/10.1109/isit44484.2020.9174382",
+  "doi": "10.1109/isit44484.2020.9174382",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Saberi, Amir and Farokhi, Farhad and Nair, Girish N.",
+   "booktitle": "2020 IEEE International Symposium on Information Theory (ISIT)",
+   "pages": "2108--2113"
+  }
+ },
+ "chan": {
+  "authors": [
+   "C. L. Chan",
+   "S. Jaggi",
+   "V. Saligrama",
+   "S. Agnihotri"
+  ],
+  "year": 2012,
+  "title": "Non-adaptive group testing: Explicit bounds and novel algorithms",
+  "pub": "2012 IEEE International Symposium on Information Theory Proceedings, 1837–1841",
+  "url": "https://doi.org/10.1109/isit.2012.6283597",
+  "doi": "10.1109/isit.2012.6283597",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Chan, Chun Lam and Jaggi, Sidharth and Saligrama, Venkatesh and Agnihotri, Samar",
+   "booktitle": "2012 IEEE International Symposium on Information Theory Proceedings",
+   "pages": "1837--1841"
+  }
+ },
+ "hahn": {
+  "authors": [
+   "M. Hahn"
+  ],
+  "year": 2020,
+  "title": "Theoretical Limitations of Self-Attention in Neural Sequence Models",
+  "pub": "Transactions of the Association for Computational Linguistics 8, 156–171",
+  "url": "https://doi.org/10.1162/tacl_a_00306",
+  "doi": "10.1162/tacl_a_00306",
+  "bib": {
+   "kind": "article",
+   "author": "Hahn, Michael",
+   "journal": "Transactions of the Association for Computational Linguistics",
+   "volume": "8",
+   "pages": "156--171"
+  }
+ },
+ "card": {
+  "authors": [
+   "S. Zhang",
+   "L. Xie"
+  ],
+  "year": 2020,
+  "title": "Improving Attention Mechanism in Graph Neural Networks via Cardinality Preservation",
+  "pub": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence, 1395–1402",
+  "url": "https://doi.org/10.24963/ijcai.2020/194",
+  "doi": "10.24963/ijcai.2020/194",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zhang, Shuo and Xie, Lei",
+   "booktitle": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence",
+   "pages": "1395--1402"
+  }
+ },
+ "feat": {
+  "authors": [
+   "E. Rosenbluth",
+   "J. Tönshoff",
+   "M. Grohe"
+  ],
+  "year": 2023,
+  "title": "Some Might Say All You Need Is Sum",
+  "pub": "Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence, 4172–4179",
+  "url": "https://doi.org/10.24963/ijcai.2023/464",
+  "doi": "10.24963/ijcai.2023/464",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Rosenbluth, Eran and Tönshoff, Jan and Grohe, Martin",
+   "booktitle": "Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence",
+   "pages": "4172--4179"
+  }
+ },
+ "bro": {
+  "authors": [
+   "A. R. Calderbank",
+   "P. Frankl",
+   "R. L. Graham",
+   "W.-C. W. Li",
+   "L. A. Shepp"
+  ],
+  "year": 1993,
+  "title": "The Sperner Capacity of Linear and Nonlinear Codes for the Cyclic Triangle",
+  "pub": "Journal of Algebraic Combinatorics 2(1), 31–48",
+  "url": "https://doi.org/10.1023/a:1022424630332",
+  "doi": "10.1023/a:1022424630332",
+  "bib": {
+   "kind": "article",
+   "author": "Calderbank, A.R. and Frankl, P. and Graham, R.L. and Li, W.-C. W. and Shepp, L.A.",
+   "journal": "Journal of Algebraic Combinatorics",
+   "volume": "2",
+   "number": "1",
+   "pages": "31--48"
+  }
+ },
+ "order": {
+  "authors": [
+   "J. Komlós",
+   "A. Greenberg"
+  ],
+  "year": 1985,
+  "title": "An asymptotically fast nonadaptive algorithm for conflict resolution in multiple-access channels",
+  "pub": "IEEE Transactions on Information Theory 31(2), 302–306",
+  "url": "https://doi.org/10.1109/tit.1985.1057020",
+  "doi": "10.1109/tit.1985.1057020",
+  "bib": {
+   "kind": "article",
+   "author": "Komlós, J. and Greenberg, A.",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "31",
+   "number": "2",
+   "pages": "302--306"
+  }
+ },
+ "chain": {
+  "authors": [
+   "N. G. de Bruijn",
+   "C. van Ebbenhorst Tengbergen",
+   "D. Kruyswijk"
+  ],
+  "year": 1951,
+  "title": "On the set of divisors of a number",
+  "pub": "Nieuw Archief voor Wiskunde, series 2, 23, 191–193",
+  "url": "https://research.tue.nl/en/publications/on-the-set-of-divisors-of-a-number/",
+  "bib": {
+   "kind": "article",
+   "author": "de Bruijn, N. G. and van Ebbenhorst Tengbergen, C. and Kruyswijk, D.",
+   "journal": "Nieuw Archief voor Wiskunde",
+   "series": 2,
+   "volume": 23,
+   "pages": "191--193"
+  }
+ },
+ "shan2": {
+  "authors": [
+   "C. E. Shannon"
+  ],
+  "year": 1961,
+  "title": "Two-Way Communication Channels",
+  "pub": "Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability 1, 611–644",
+  "url": "https://digicoll.lib.berkeley.edu/record/112910/files/math_s4_v1_article-31.pdf",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Shannon, Claude E.",
+   "booktitle": "Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability",
+   "volume": 1,
+   "pages": "611--644"
+  }
+ },
+ "deep": {
+  "authors": [
+   "M. Zaheer",
+   "S. Kottur",
+   "S. Ravanbakhsh",
+   "B. Póczos",
+   "R. Salakhutdinov",
+   "A. J. Smola"
+  ],
+  "year": 2017,
+  "title": "Deep Sets",
+  "pub": "Advances in Neural Information Processing Systems 30",
+  "url": "https://papers.neurips.cc/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html",
+  "short": "papers.neurips.cc  ·  2017  ·  Deep Sets",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zaheer, Manzil and Kottur, Satwik and Ravanbakhsh, Siamak and Póczos, Barnabás and Salakhutdinov, Ruslan and Smola, Alexander J.",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": 30
+  }
+ },
+ "sets": {
+  "authors": [
+   "E. Wagstaff",
+   "F. Fuchs",
+   "M. Engelcke",
+   "I. Posner",
+   "M. A. Osborne"
+  ],
+  "year": 2019,
+  "title": "On the Limitations of Representing Functions on Sets",
+  "pub": "Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 6487–6494",
+  "url": "https://proceedings.mlr.press/v97/wagstaff19a.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Wagstaff, Edward and Fuchs, Fabian and Engelcke, Martin and Posner, Ingmar and Osborne, Michael A.",
+   "booktitle": "Proceedings of the 36th International Conference on Machine Learning",
+   "volume": 97,
+   "series": "PMLR",
+   "pages": "6487--6494"
+  }
+ },
+ "basis": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "FLYSTITCH. Local state exchange experiments",
+  "pub": "Experimental context, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/FLYSTITCH.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FLYSTITCH.md  ·  492a6f1653",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Experimental context, commit 492a6f1653cbeab7e9f7a8db465e4c29f07122b9"
+  }
+ },
+ "pair": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. Exchange model and initial study design",
+  "pub": "Original study plan, Bosonoo/hybrid-circuit-ai, revision 6624d91322a8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/6624d91322a8327abc3e0cfb218775cfd19c6d10/shared_board/chatgpt/circuit_v2/PAIRWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE.md  ·  6624d91322",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Original study plan, commit 6624d91322a8327abc3e0cfb218775cfd19c6d10"
+  }
+ },
+ "proof": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. Proof development, numerical checks and two-batch protocols",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision ead1687f73d5",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/ead1687f73d56bd1f5d806a25954467246bd7da4/shared_board/chatgpt/circuit_v2/PAIRWIRE_PRECISION.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE_PRECISION.md  ·  ead1687f73",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit ead1687f73d56bd1f5d806a25954467246bd7da4"
+  }
+ },
+ "thirdproof": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. A second use of feedback reduces the cleanup cost",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 6851e8f10288",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/6851e8f102882c5eab6dd96312f6e629bb9fc466/shared_board/chatgpt/circuit_v2/PAIRWIRE_CASCADE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE_CASCADE.md  ·  6851e8f102",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 6851e8f102882c5eab6dd96312f6e629bb9fc466"
+  }
+ },
+ "reachproof": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. Sharp asymptotics at any fixed transmission budget",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision e8369c48ca1f",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e8369c48ca1f25f7904f76697e74e700cce41545/shared_board/chatgpt/circuit_v2/PAIRWIRE_FRONTIER.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE_FRONTIER.md  ·  e8369c48ca",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit e8369c48ca1f25f7904f76697e74e700cce41545"
+  }
+ },
+ "suffix": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. Feedback does not help with two remaining scalar uses",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision e8369c48ca1f",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e8369c48ca1f25f7904f76697e74e700cce41545/shared_board/chatgpt/circuit_v2/PAIRWIRE_TAIL.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE_TAIL.md  ·  e8369c48ca",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit e8369c48ca1f25f7904f76697e74e700cce41545"
+  }
+ }
+}

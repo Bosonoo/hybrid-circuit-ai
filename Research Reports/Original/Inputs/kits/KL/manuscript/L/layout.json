@@ -1,0 +1,153 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 329,
+   "remaining": 33.1
+  },
+  {
+   "page": 2,
+   "section": "1   Information and timing",
+   "words": 405,
+   "remaining": 80.6
+  },
+  {
+   "page": 3,
+   "section": "2   An extreme write",
+   "words": 354,
+   "remaining": 81.1
+  },
+  {
+   "page": 4,
+   "section": "3   Critical fractions",
+   "words": 387,
+   "remaining": 88.9
+  },
+  {
+   "page": 5,
+   "section": "4   A single position",
+   "words": 368,
+   "remaining": 123.2
+  },
+  {
+   "page": 6,
+   "section": "4   Attainment and a second position",
+   "words": 279,
+   "remaining": 84.2
+  },
+  {
+   "page": 7,
+   "section": "5   Prior work",
+   "words": 439,
+   "remaining": 79.6
+  },
+  {
+   "page": 8,
+   "section": "6   Measurement",
+   "words": 388,
+   "remaining": 83.2
+  },
+  {
+   "page": 9,
+   "section": "6   Training and evaluation",
+   "words": 350,
+   "remaining": 82.6
+  },
+  {
+   "page": 10,
+   "section": "6   Exact checks",
+   "words": 394,
+   "remaining": 112.2
+  },
+  {
+   "page": 11,
+   "section": "7   Uniform rates",
+   "words": 129,
+   "remaining": 51.3
+  },
+  {
+   "page": 12,
+   "section": "7   Measured writes",
+   "words": 228,
+   "remaining": 81.6
+  },
+  {
+   "page": 13,
+   "section": "7   Changed names",
+   "words": 325,
+   "remaining": 73.6
+  },
+  {
+   "page": 14,
+   "section": "8   Delivered answers",
+   "words": 314,
+   "remaining": 53.2
+  },
+  {
+   "page": 15,
+   "section": "9   Discussion and replication",
+   "words": 381,
+   "remaining": 83.8
+  },
+  {
+   "page": 16,
+   "section": "References    1–12",
+   "words": 4,
+   "remaining": 32.4
+  },
+  {
+   "page": 17,
+   "section": "References    13–24",
+   "words": 5,
+   "remaining": 32.4
+  },
+  {
+   "page": 18,
+   "section": "References    25–35",
+   "words": 5,
+   "remaining": 92.9
+  }
+ ],
+ "references": {
+  "sion": 1,
+  "charnes": 2,
+  "wei": 3,
+  "gc": 4,
+  "ntm": 5,
+  "dnc": 6,
+  "schlag": 7,
+  "dem": 8,
+  "gri": 9,
+  "gri2": 10,
+  "hong": 11,
+  "jia": 12,
+  "chan": 13,
+  "rob": 14,
+  "gob": 15,
+  "pe": 16,
+  "lew": 17,
+  "goyal": 18,
+  "conw": 19,
+  "awp": 20,
+  "sh": 21,
+  "br": 22,
+  "rb": 23,
+  "ar": 24,
+  "ard": 25,
+  "source": 26,
+  "trial": 27,
+  "torch": 28,
+  "adamw": 29,
+  "apple": 30,
+  "bareiss": 31,
+  "bland": 32,
+  "cn": 33,
+  "sf": 34,
+  "sfd": 35
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

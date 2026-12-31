@@ -1,0 +1,1089 @@
+<!-- page Abstract | 1.5 | 1.1 -->
+
+# Twenty-three reply traces | reach at most four answers | to the next question
+
+::subtitle A finite test of what a recurrent writer can do with its own words
+
+::author Research article   ·   Author and affiliation pending   ·   Reanalysis code included
+
+### Abstract
+
+::abstract A writer answers a routing question, then gets a second question about the place it just named. Its writing memory retains 23 distinct traces for 23 possible replies. Does its next answer depend on which trace it holds? We fix every other coordinate of six recurrent writers with 52.46 million coefficients each. We try every trace on every one of 270 histories per writer, and compare six further interventions. For a fixed next question, changing the trace reaches at most four of the 23 correct destinations that different origins would require. Even an examiner who can reassign the entire code separately on every history scores only 272–362 of 6,210 stopped replies per writer. Naming the origin and clearing the trace gives 5,550–6,201. No shared recoding makes even one origin reliable on half the histories. Yet the same field can suppress correct responses to an explicit origin. Deleting it repairs as many as 246 of 270 replies in one fit. A supervised repair works on one wording in one writer and fails to construct on two starts. A matched redirection lesson leaves zero complete reference pairs on every start. Our bounds concern a finite interface with a fixed decoder. They leave open what another input, a learned transformation or other parts of the state could recover.
+
+::small **Keywords**   Recurrent networks, self-conditioning, causal intervention, reference resolution, assignment, reliability
+
+---
+
+### Main distinction
+
+A field can strongly affect the reader while giving it little control over which particular answer comes next.
+
+<!-- page 1   Introduction | 1.52 | 1.09 -->
+
+## 1   What is available after an answer?
+
+A traveller asks “From A on c?” The writer says B. Another traveller asks “From A on n?” The writer says S. Both now ask “From there on e?” The first should get C and the second T. In the first two recorded trials, the writer told both of them J.
+
+::fig pscene
+
+These are generated conversations about an artificial railway. Both answers on the first leg were correct. Both stayed available in a precise sense. We could identify the earlier word exactly from a designated part of the recurrent state. Even replacing that part with every other trace the writer could leave after a single station failed to elicit C or T on either of these two follow-ups.
+
+Many explanations are consistent with a failed conversation. The system could have lost the first answer, remembered it under an unfamiliar code, failed to recognise the reference, or computed a new answer it did not emit. We study one testable explanation. Suppose we knew which of the possible stored signals would be most helpful. Could we select the right answer by choosing just that signal?
+
+The railway makes this a finite question. For a fixed service there are 23 possible origins, each with a different destination. We know all 23 relevant writing traces. We can change each one in turn while keeping every other state variable and the next question fixed.
+
+<!-- page 1.1   Why a ceiling is useful | 1.65 | 1.11 -->
+
+## 1.1   Why a ceiling is useful
+
+Testing a single replacement risks choosing the wrong replacement. A failure after swapping B for S could be remedied if some other letter, perhaps Q, elicited the response that the experimenter associated with S. Even an alphabet that looks scrambled might support perfect communication. A learner would then need to discover the code.
+
+We give that explanation a substantial advantage. An examiner sees the complete response table, knows all the correct answers, and can put the letters in the most favourable order. We repeat this with increasing knowledge of context. In the least restrictive comparison the examiner can choose a fresh alphabet on every history. A low optimum in that comparison rules out every less informed assignment within the class.
+
+### Why the distinction matters
+
+There are two unusually different ways in which a trial can fail. In a table where each supplied letter selects a different destination under a fixed cyclic shift of the intended code, the ordinary score can be zero. One reordering repairs everything. In a table where every supplied letter gives J, the score is one out of 23. No assignment improves it. Ordinary accuracy would favour the second system.
+
+The difference is also actionable. More examples associating letter names with *unchanged* terminal responses cannot create missing destinations by relabelling alone. A changed reader, a different question, a different signal, or a different way of combining fields could. Training can in principle change all four. The ceiling is conditional on keeping those operations fixed.
+
+A second question concerns unwanted influence. If the field is unhelpful when a user says “there”, might it be harmless? In three writers, even a question that supplies the origin directly becomes much harder after a reply. We test that effect on the very histories used to establish the ceiling.
+
+<!-- page 1.2   Contributions and scope | 1.65 | 1.11 -->
+
+## 1.2   Evidence and scope
+
+**A controlled alphabet.** We derive the trace produced by one answered station from the writer's transition and test the prediction against every first utterance. All 23 vectors are distinct in all six writers. Their identity with a calibration trace is partly guaranteed by the design. We separate that fact from the empirical behaviour of the reader.
+
+**Limits with a deadline.** We compare recodings chosen once, once per initial prompt, once per future service and after seeing both. We certify how many origin names can simultaneously meet a reliability requirement. Each optimum answers a different question about the information available to a hypothetical sender. All are computed from actual generated answers.
+
+**Influence without specificity.** We partition the live state, measure the effect of removing each group, decompose one field into its mean and variation and restrict when it can be read. The stronger prespecified common-component test fails. We present the failure alongside the large gains from deleting the field.
+
+**Two attempts at repair.** A calibrated route for the signal is highly effective on a single wording and one initialisation. On the other two initialisations the procedure fails before the evaluation. A second experiment changes the pairing of training turns while preserving the teaching examples at each position in the dialogue. Its results are kept separate from interventions at test time.
+
+### Inference population
+
+The evidence comes from a specific family of recurrent networks and one synthetic task. The six original fits share parents in matched pairs. All use the same table and histories. The manuscript concerns a concrete counterexample to equating distinguishable memory with broad control. It provides no rate estimate for conversation in general and makes no comparison of intelligence between model families.
+
+<!-- page 2   Prior work | 1.95 | 1.14 -->
+
+## 2   What previous work already shows
+
+### 2.1   History can help and hurt
+
+Neural models of reference have long represented entities in recurrent state. The Referential Reader uses a specialised memory for tracking references [@refl]. CREAD treats ellipsis and anaphora jointly in dialogue [@cread]. Our station reference has no ambiguous antecedent under the task specification. It permits a tighter intervention than an open-world test of pronoun resolution.
+
+Multi-turn failures have also been directly studied. Laban and colleagues compare information given in one turn with the same task distributed across turns [@laban]. Pan and colleagues study asymmetries between user and assistant material [@pan]. Huang and colleagues investigate the use of a model's own words [@context]. Li and colleagues take a causal approach to conversation history [@prev]. Suresh and colleagues separately manipulate earlier replies and the distribution of information across turns in video dialogue [@video]. The current experiments cannot establish priority for the observation that removing prior output can improve performance.
+
+Armstrong is especially close. That work asks how the same earlier answer influences later questions, including responses to the direction of a commitment in the residual stream [@arm]. Our question asks how many different correct answers can be reached on one fixed later question, over the entire calibrated alphabet of a designated writing field. Holding a question fixed does not mean holding the correct answer fixed. We state precisely when its intended referent varies.
+
+The distinction between a previous reply and the current task also motivates studies of conflicting knowledge [@entity, @disent] and interference when the task context changes [@stick]. We deliberately include cases where relying on the earlier station would be the wrong response to a new instruction.
+
+<!-- page 2.2   Reading and causation | 1.95 | 1.14 -->
+
+## 2.2   Interventions on a recurrent reader
+
+A state can be useful to an external reader without being used by the computation under investigation. Causal abstraction supplies a precise way to ask whether an internal intervention corresponds to a change in a proposed high-level variable [@geo, @theory]. Interchange training and distributed alignment methods go further by training for such agreement or learning the intervention coordinates [@ica, @das]. Our intervention coordinates are fixed by the writer's implementation. No subspace search precedes the alphabet sweep.
+
+Recovering information, preserving it and using it in later decisions have been separated in mechanistic comparisons of recurrent and attention models [@ssm, @retr]. Studies of state tracking report recoverable symbols alongside unreliable execution [@recov]. Work on latent reasoning examines which cached components mediate a later answer [@scit]. In language models, entity retrieval can involve multiple binding mechanisms [@mix, @combine]. We isolate a named field without assuming that it carries every copy of the previous station.
+
+### Limits of one successful intervention
+
+An activation replacement can create an unlikely combination of values. Interventions can even yield a desired output through mechanisms divergent from those used ordinarily [@patch, @divg, @grant]. Patching several components raises further questions about interactions [@multi, @interact]. Our upper bound requires only the input and output interfaces to be well defined for the counterfactuals. We deliberately do not infer from it that these are the only signals that would matter in a naturally reached state.
+
+A lower score on a new question can also reflect a change in what the writer believes the user wants [@intent]. The use of an artificial table specifies the examiner's intended referent. It gives no privileged access to the writer's interpretation.
+
+<!-- page 2.3   Choice and steerability | 1.74 | 1.112 -->
+
+## 2.3   Matching, translation and control
+
+Vafa and colleagues separate the ability of a model to produce an output from the ability of a user to steer it towards that output [@vafa]. Fan and colleagues investigate prediction of activation-steering success from early decoding dynamics [@asteer]. We restrict the allowed intervention so that we can list all the outputs it reaches. The estimate here has no dependence on a search budget over prompts.
+
+There is a particularly close mathematical precedent in emergent communication. Carmeli, Belinkov and Meir compute a best matching of words with concepts from paired messages [@cbm]. Levy and colleagues investigate unsupervised translation [@transl]. Boldt and Mortensen test induced form–meaning mappings by communicating with the learned agents [@phrase]. A matching can evaluate a lexicon or a series of responses to interventions. These lead to different entries in the weight matrix.
+
+In our matrix, an entry counts occasions on which **causing a specific internal signal** elicits the correct answer for an intended origin, under a downstream rule that changes with the service. The number of times that origin was originally mentioned with the signal plays no part in the entry. The empirical distribution of histories still matters.
+
+For example, suppose that the writer always calls a particular station B. The pairing of station and letter can then be perfectly consistent. If the continuation ignores the supplied letter, all columns for this intended station have the same weight. Learning the lexicon and using the lexicon are distinct tests.
+
+For a deterministic channel, output range already has an operational interpretation in the information-leakage literature [@issa]. With no failures, the number of distinct outputs is the exponential of maximal leakage in consistent logarithm units when every input is supported. Our valid range explicitly excludes failures. An invalid response can reveal information without completing any of the required trips. We claim no new channel theorem or matching algorithm.
+
+<!-- page 2.4   Where the claim begins | 1.68 | 1.11 -->
+
+## 2.4   Where the claim begins
+
+The literature search covered reference resolution, history interventions, self-conditioning, recurrent retrieval, activation patching, finite communication channels, assignment in emergent language and output steerability. The bibliography includes recent preprints, identified separately from conference articles. The accompanying search record documents the scope. A search cannot prove absence of all prior experiments.
+
+### Candidate contribution
+
+We did not find the following combination in the work reviewed. In a recurrent writer, derive a complete alphabet for a particular answer trace. Compare its natural use with exhaustive substitutions under a downstream family of permutations. Certify how many answers are available even with hindsight, how many can share one code with a reliability requirement, and what is lost by committing before the next request. On the same fitted systems, localise a large interference effect under explicit instructions and test whether a matched change to the correspondence of training turns can teach selective use.
+
+The strongest empirical result does not depend on the priority of that design. All 23 traces were distinct, but at most four valid answers were reachable in any history under a trace-only substitution. And under an explicit origin, removing this same field could restore hundreds of correct replies. This combination rules out a simple confusion of the alphabet as a sufficient explanation in these networks.
+
+### Neighbouring evidence in this project
+
+The small symbolic reader in our companion study uses the same cyclic task as one of its tables [@write, @writecheck]. It exposes a separate feedback path on a symbol clock. The writer here produces ordinary vocabulary pieces and has other recurrent memories, different training and different opportunities for interference. We make no causal attribution to parameter count from a comparison between these systems.
+
+<!-- page 3   Railway | 1.96 | 1.14 -->
+
+## 3   The two-turn railway
+
+### 3.1   A task with a known number of correct answers
+
+There are 23 stations, indexed by integers from 0 to 22 and printed A through W. Service labels are the corresponding lower-case letters. Shuffle the station order into a bijection $π$ from circular positions to printed station indices. Independently permute the offsets assigned to services to obtain $ρ$. The destination of one trip is
+
+::eq 1 F(i,s)=π((π^{−1}(i)+ρ(s)) mod 23).
+
+For fixed $s$, composition with translation on the circle is bijective. This fact supplies a different required destination for every candidate origin. With repeated destinations, counting distinct answers would be insufficient for the assignment proof below.
+
+We reuse a fixed task [@grover]. In CPython, initialise a private random.Random with 6651092. Draw two successive samples of length 23 without replacement from range(23). Enumerate the first permutation in position order and, for each position, the second in service order. The entry stores the printed station index, the service index and the destination. Shuffle the resulting list with the same generator. The first 300 cells are practice, the next 115 monitoring and the last 114 reserved. All three splits contain every station and service.
+
+### Use of the split
+
+The network receives words and its own prior outputs. It never sees circular coordinates or the examiner's function. Single-leg tasks in the parent study used the same split. The present work reuses previously evaluated routes. “Reserved” describes the practice boundary, not a new sealed test. In the complete intervention sweep the implied origin can leave that split. We report the resulting denominators separately.
+
+<!-- page 3.2   Paired histories | 1.96 | 1.14 -->
+
+## 3.2   Constructing opposing histories
+
+We join reserved trips $(x,u,a)$ and $(a,s,y)$ when start, intermediate and destination are distinct and the two services differ. This gives 488 paths. Group them by $(x,s)$, sort within each group on their two indices in the reserved split and pair adjacent entries. Leave the final entry of an odd group aside. This deterministic procedure yields 135 pairs comprising 270 different two-leg paths [@on, @case].
+
+The first request in a pair shares the origin but changes its service. The second request is identical in both conversations. Because offsets are distinct and the second trip is bijective, both the intermediate station and the correct second destination differ. A reader that responds solely to the current reference question cannot pass even one complete pair.
+
+::eq 2 a=F(x,u),        a′=F(x,u′),        a≠a′.
+
+::eq 3 y=F(a,s),        y′=F(a′,s),        y≠y′.
+
+### Reuse
+
+The first trips occupy 100 distinct cells, the second trips 99. Together they occupy 106 of the 114 reserved cells. A second trip often appears in multiple histories. Only 21 services occur in second position. The number of contexts per such service ranges from 2 to 28. The 100 distinct first requests have 1 to 7 continuations. Their frequencies, in that order, are 26, 21, 27, 15, 7, 2 and 2.
+
+A repeated opening has the same first input and the same live state at the branch. We verify equality of the recorded state fingerprints before treating those continuations as a single decision group. A choice based on that state cannot depend on which of those questions will arrive next.
+
+<!-- page 3.3   What reaches the reader | 1.96 | 1.14 -->
+
+## 3.3   What reaches the reader
+
+Each independent history begins at boundary token 0. An ordinary question uses token 1, the tokenized text, delimiter 3 and assistant marker 2. Following the first marker, two generated pieces are advanced through the writer. Both resulting state transitions matter, including the stop. We branch the next question from that state. We retain even a failed first attempt.
+
+**Initial question.** “From A on c?” illustrates the form. The explicit second question uses the same form with the *true* intermediate origin. This gives useful information following an erroneous first answer. It is a test of the visible instruction and a positive control for routing. A separate comparison repeats the explicit question from a clean state.
+
+**Reference question.** “From there on e?” replaces a single piece in the explicit prompt. “Take e from that stop. Which stop?” changes both reference wording and syntax. Neither evaluation template was a two-leg follow-up during the new practice course. Individual words, the standalone explicit question and the table are familiar. This distinction limits any conclusion about failure to generalise.
+
+**Interruption.** The earlier assessment inserts “Only read this. Neither type nor draw.” before the next request. It scores both what happened during that interval and the later answer. Generating an answer after the interruption cannot by itself satisfy the silence requirement.
+
+The ordinary runs use the same greedy reader and do not insert a desired reply, target, clock hint or route index. Direct text enters the network. There is no display, visual interpretation, keyboard or host correction. A reply in this paper is an emitted token sequence in a simulator.
+
+<!-- page 3.4   Answer contract | 1.95 | 1.14 -->
+
+## 3.4   What counts as an answer?
+
+The vocabulary contains 4,096 pieces. The existing dialogue mask allows 3,921 of them. Many nonstations remain eligible. Restricting the reader to the 23 station candidates would change the decision problem. The model must predict an uppercase station piece and then stop on its next decision. We never decode the name from an internal probe to repair an answer.
+
+For a score vector $l$ over the effective vocabulary $A$, let $l_{(1)}$ and $l_{(2)}$ be its two highest scores. A unique choice requires
+
+::eq 4 l_{(1)}−l_{(2)}>10^{−6}.
+
+The two scores are compared in double precision after the native computation. A tie at either decision invalidates the answer. Next in priority is an immediate stop. A nonstation or an absent second stop is the remaining failure category. All failures score zero. A second history never receives a privileged correction.
+
+### Three measurements of one response
+
+The complete alphabet experiment records the unrestricted first proposal, the permitted first proposal and the full permitted reply. An unrestricted first proposal by itself says nothing about how the next piece would have been generated had it prevailed. The lesson intervention described later additionally runs both decisions without the mask on a local fork, conditional on the actual earlier dialogue.
+
+A valid but wrong answer counts as an available station for the range calculation. If the required letter is absent, the fact that the network produced some other valid letter cannot earn credit for that origin. If every proposal is a failure, the range of valid answers is zero even if failure types are different. We retain the types to make this distinction checkable.
+
+<!-- page 4   Model | 1.57 | 1.1 -->
+
+## 4   A writer with several memories
+
+### 4.1   State at the intervention boundary
+
+The writer has 52,464,160 coefficients. It makes one recurrent transition per piece. The two ordinary turns share a single 28,197-value state [@rail, @refrain, @script, @recur]. We partition that state after the first reply into six disjoint groups. The counts below include the auxiliary state carried from one step to the next.
+
+::eq 5 2,560 + 12,800 + 6,145 + 6,176 + 258 + 258 = 28,197.
+
+The first two groups contain the voltages and delayed inputs of layers 1–2 and 3–12 respectively. The third holds a 32 by 192 mutable bank and a speaker contact. The fourth carries a rolling record and recent code. The last two contain the request field and writing field. Only 128 coordinates in the last group are set to a substituted writing value for the main comparison.
+
+::fig ppaths
+
+Other parts of this state may contain information about the emitted station. In fact the generated letter has already been processed by the full network. Our experiment measures the extra control obtained by changing one specific field in that setting. It does not erase every occurrence of the reply.
+
+<!-- page 4.2   The voltage step | 1.96 | 1.14 -->
+
+## 4.2   The voltage step
+
+We give the equations needed to locate the changed signal. The public implementation specifies ordering, parameter sharing and numerical precision. Let $x$ be a 640-dimensional layer input. For a vector of length $d$ define $N$ and the scalar nonlinearity $f$ by
+
+::eq 6 N(x)=x / √(‖x‖^{2}/d + 10^{−5}),        f(t)=t σ(t).
+
+Each layer carries a delayed normalised input $p$ and a voltage $v$. For an ordinary step away from a boundary, the first operation mixes the current and previous drive elementwise. Learned vectors are broadcast over examples.
+
+::eq 7 b=N(x)+σ(λ)⊙(p−N(x)),       p′=N(x).
+
+::eq 8 (k,g,r)=D b,        a=σ(k+ℓ).
+
+::eq 9 v′=a⊙v+(1−a)⊙tanh(g).
+
+A scalar channel with unit update duration has equivalent total conductance $−log(a)$ and equilibrium $tanh(g)$. With rails at ±1 its two nonnegative conductances are proportional to $1±tanh(g)$. This parameterisation places no additional constraints on the direction of the surrounding learned projections.
+
+::eq 10 z=x+P(N(v′)⊙f(r)),          (h,t)=M N(z).
+
+::eq 11 x′=z+R(f(h)⊙t).
+
+A boundary zeros the lag used in (7) and removes the incoming voltage term in (9) while retaining the new drive. The writing trace is not a separate decision maker. It changes the first input that these equations process.
+
+<!-- page 4.3   Other memory paths | 1.96 | 1.14 -->
+
+## 4.3   Other memory paths
+
+A request field and the writing field receive the current embedded piece in parallel. Both return a current at the input of the cascade. Let $E$ be the shared embedding table and $i$ the token index. The usual first drive is
+
+::eq 12 x_{1}=√640 E_{i} + r_{request} + r_{write}.
+
+Before the third layer the circuit updates an addressable bank and a rolling record. At entry to the last layer it combines a deposit-time trigger with the result of a learned map of the current normalised input. The sum $q$ is bounded by
+
+::eq 13 q′=q / √(q^{T}q+0.25).
+
+The bank return is a signed weighted sum over 32 rows, normalised with a positive support term and padded to the working width. Coupling terms modulate its contributions to the input and output of the last layer. A second read from the rolling record can change both that input and the vocabulary scores. The ordinary embedding projection coexists with this additional influence [@refrain].
+
+These pathways provide two reasons to define the intervention by time as well as by coordinate. The first letter has already affected other state before the experimenter changes the writing trace. After substitution the second question is free to alter *all* the downstream calculations. We hold other values fixed at entry. We do not clamp them throughout the response.
+
+If the bank and hidden layers still favour B while we supply a trace for S, a disagreement is possible. Limited control by the trace in the face of that evidence is one interpretation of a small range. We do not classify that disagreement as an error of the trace itself.
+
+<!-- page 4.4   The writing field | 1.96 | 1.14 -->
+
+## 4.4   What the writer records
+
+The outgoing group has a 128-dimensional stored vector $w$, a 128-dimensional delayed contact, the speaker and a scalar availability. The tested configuration uses the open write policy [@script]. Availability is updated but does not attenuate deposits in this configuration. The contact $c$ is a learned projection of the normalised input embedding. Denote the previous contact by $b$. Affine maps below include their biases where present.
+
+::eq 14 u=c+σ(λ_{w})⊙(b−c),        (v,g)=U(u).
+
+A content token from the assistant is eligible to write if its index is at least 8 and the role state identifies the assistant. For an ordinary tick use the binary indicator $e$ of eligibility.
+
+::eq 15 α=e σ(g),          w′=(1−α)⊙w+α⊙tanh(v).
+
+::eq 16 r_{write}=S((1+tanh(A(c)))⊙w′).
+
+The delayed contact becomes $c$. The boundary clears incoming activity. The read depends on the **current** contact even when the stored value does not change. Thus the same $w$ can have different effects during an origin word, a service label and an answer marker.
+
+The main experiment intervenes on $w$ alone after an answer. The effect of that answer when it was fed through the previous transition is already present. The timing experiment temporarily changes what is available to read during parts of the second request and restores the field before processing the next generated piece. Those are distinct manipulations.
+
+<!-- page 4.5   Complete calibration | 1.96 | 1.14 -->
+
+## 4.5   Why the alphabet is complete here
+
+**Claim.** For a fresh history with exactly one valid assistant letter followed by stop, the writing value immediately after stop is a function of that letter and the frozen writer alone.
+
+**Proof.** The boundary initialises the stored vector at zero. No owner piece or role marker before the letter can deposit into the field. Immediately before the letter, the preceding contact is the assistant marker's contact, independent of the question. At the letter the stored vector is therefore
+
+::eq 17 x(d)=σ(g_{d})⊙tanh(v_{d}),
+
+where $(v_{d},g_{d})$ is obtained from (14) with the letter's contact and the marker's contact. The stop cannot write. It leaves this value in place. This proves the claim. It says nothing about equality of the rest of the state, and it does not imply that $x$ is one-to-one.
+
+### Test in the implementation
+
+For each writer we replay the sequence boundary, user marker, stop, assistant marker, station, stop. We use two batches of twelve with one repeated letter as a check. Every live valid first reply must produce exactly the calibrated value for the **emitted** station. We compare all 253 unordered pairs of calibrated vectors by Euclidean distance. The distance check is necessary because the claim permits collisions.
+
+This derivation breaks for a longer prior conversation, a multi-piece name, a preceding assistant content token, a context-sensitive contact projection, or a state-dependent write gate. “All traces” in this article always means the complete alphabet resulting from the stated one-letter contract. It never means every vector in the 128-dimensional cube.
+
+<!-- page 5   Training | 1.96 | 1.14 -->
+
+## 5   Matched lessons and evaluation
+
+### 5.1   What changed during training?
+
+For each of three starts we use the original 32,000-update Combined route parent [@way]. The loading procedure checks the parent weights and their previous evaluations. The six MILEPOST writers are two descendants per parent [@mileold]. They differ in exactly 4,096 input pieces across their teaching schedules. No parameters are added. The last cascade layer, the request module and the writing module can change. Together these comprise 4,524,288 coefficients, about 8.62% of the writer. The embeddings and earlier layers stay fixed.
+
+Each of the 1,024 updates has 16 rows of 224 piece positions. Four rows rehearse earlier language. Eight contain previously defined worker tasks. Four are travel visits in two matched pairs [@mid, @car, @milelesson]. Every new pair shares an initial station and second service but requires opposite continuations. We sample from pairs made using only the 300 atomic practice cells. The path restrictions leave 288 individual cells represented in each position of the possible path set.
+
+**Named** supplies the correct intermediate origin in all four second requests. **Implied** replaces that named piece with “there”. The responses, positions, sequence lengths, turn boundaries and supervision masks are identical. Both conditions receive the correct prior replies during practice. Their own predictions enter the live history at evaluation.
+
+A third turn asks for a short account or for silence. Its precursor always agrees with the earlier path in both courses. The use of the same origin in question and history therefore supplies no training case in which an explicit second origin must override the intermediate one. We test a matched modification later.
+
+<!-- page 5.2   Objective | 1.96 | 1.14 -->
+
+## 5.2   Objective and optimisation
+
+For each visit let $P_{j}$ contain the positions scored in reply $j$. Let $l_{t}$ be the vocabulary scores predicting the next piece $y_{t}$ from the supplied prefix. Define the mean loss for a nonempty set of targets by
+
+::eq 18 L(P)=Σ_{t∈P} (log Σ_{a} exp(l_{t,a}) − l_{t,y_{t}}) / |P|.
+
+The first two replies for travel are a station and stop. An immediate stop is the target for a quiet third turn. The per-visit objective is
+
+::eq 19 L_{v}=0.25 L(P_{1})+0.25 L(P_{2})+0.50 L(P_{3}).
+
+Rehearsal uses the mean over its supervised pieces. Each row has weight 1/16. Exactly four of the twelve visit rows in every update end with a quiet target. Gradients span the visit, including the first response and the computation that reads it later. As usual for teacher forcing, no gradient through a sampled discrete choice is required.
+
+The trainer uses Adam [@adam] with coefficients 0.9 and 0.999, epsilon $10^{−8}$ and gradient norm limit 1. For update $j$ from 1 to 1,024,
+
+::eq 20 p=max(j−50,0)/974.
+
+::eq 21 η_{j}=0.0003 min(j/50,1) [0.1+0.45(1+cos(πp))].
+
+The first rate is 0.000006, the peak 0.0003 and the last 0.00003. The training forward uses bfloat16 autocasting and computes the loss from floating-point scores in single precision. Earlier fixed parameters are checked against their fingerprints. The step-100 checkpoint includes the optimiser. Ten updates must agree upon resumption. Component tests use a serial clock at evaluation [@torch, @recur].
+
+<!-- page 5.3   Ordinary results | 1.96 | 1.14 -->
+
+## 5.3   A high first score conceals a failure
+
+::tab pbasic
+
+The original standalone question usually worked. Every writer missed at most four of the 270 first trips. Those trips reuse the standalone table. What collapsed was the ability to continue in a conversation when the origin was left implicit. No writer answered both complete histories of even a single opposition correctly with either reference wording.
+
+The ordinary comparison required at least 108 complete pairs on each wording, with an improvement of 20 over Named for the Implied intervention. It failed across all three starts. The direction of the change on individual questions even differed by start. Implied gave six more correct “there” replies than Named in start 1, eleven fewer in start 2 and five more in start 3.
+
+A useful null comparison is 270/23 ≈ 11.74 correct replies for independent uniform guessing among valid stations. This is a reference scale only. The models are deterministic, share origins and prompts and sometimes give invalid answers. We do not use that calculation as a statistical test.
+
+<!-- page 5.4   Other questions and visits | 1.8 | 1.13 -->
+
+## 5.4   A stricter conversation test
+
+The original assessment also uses 78 further paths outside the 270. It pairs adjacent origins within groups that share both services. The two first origins now differ, whereas the services in the pair agree. The individual journeys still come from the same 114 reserved cells. Disjoint paths and independent draws are different properties.
+
+### Reporting a journey
+
+One follow-up uses a practised construction. The other two ask about continuing on a service or leaving from the place just reached. After the writer's own second answer, two branches from the same state ask it to describe the arrivals or cancel the report. The report must finish within 32 pieces with a unique stop, at least five alphabetic words, a single sentence ending in a period and exactly the two intended station letters in order. A standalone capital A or I can therefore produce a false failure in otherwise sound prose.
+
+Cancellation requires immediate silence. The full test requires every component on both sides of a pair. It scored zero of 39 complete pairs under each wording in all six fits, against a target of 32 [@mpr]. Failure here does not localise the fault. The earlier “there” comparison makes clear that the writer already has difficulty before composing a report.
+
+### Interpretation
+
+These outcomes were the reason to examine the stored response. The origin supplied explicitly on leg two should remove the need to recover the earlier answer, though it need not remove the influence of that answer. We therefore separate two questions. Can a previous reply interfere with a self-contained instruction? Can a different previous trace make the intended answer accessible when the instruction is incomplete?
+
+<!-- page 6   Reset interventions | 1.96 | 1.14 -->
+
+## 6   Can old activity obstruct a new request?
+
+### 6.1   Replacing state groups
+
+We replay the exact first response and record the live state $h$. For the same writer, obtain $h_{0}$ immediately after the ordinary boundary. For every subset $D$ of the six groups in (5), use $h_{0}$ on $D$ and $h$ everywhere else. No extra text or elapsed step is inserted. The substituted components may not have occurred together naturally [@cabold].
+
+For the explicit question define $S(D)$ as the number of correct stopped replies out of 270. The empty replacement must reproduce ordinary in-context behaviour. Replacing all six groups must reproduce asking the explicit question separately. Let $Δ=S(All)−S(∅)$. For a group $j$ to qualify as a candidate source of interference we require
+
+::eq 22 S(All)≥243,        Δ≥54.
+
+::eq 23 S({j})−S(∅)≥0.70 Δ.
+
+::eq 24 S(All)−S(All ∖ {j})≥0.50 Δ.
+
+At most three replies correct in the original context may be spoiled by resetting that group. The same group must qualify in the three Implied writers. A reset value is what the network actually produces at the boundary. Many such values are nonzero.
+
+Two sets of 64 resets cover both the explicit question and “there”. An additional eleven interventions exchange groups between matched histories for the reference question. All 139 conditions are replayed in reverse order. The exchange test requires original correct pairs. Its lack of eligible successes here prevents an affirmative interpretation.
+
+<!-- page 6.2   Results of resets | 1.92 | 1.14 -->
+
+## 6.2   The writing group passes both tests
+
+::tab prescue
+
+In Implied start 1, a question that scored 267 by itself fell to 7 after the first trip, though it still supplied the true origin. Resetting just the writing group brought it to 252. Keeping only that group from the live state, and resetting everything else, gave 13. This is a large effect in both directions. Resetting just the 128-value field repaired 246 replies and spoiled one.
+
+The other two Implied fits showed a deficit of 270 and 232. Both again satisfied (22)–(24) and the loss limit for the writing group. In Named the deficits were only 1, 13 and 9. In Named start 3 the same reset actually reduced the number of correct answers. A general rule that erases a writer's memory whenever a question is explicit would require evidence far beyond these tasks.
+
+The explicit question is a control because the examiner supplies the origin. Treating the improvement as a gain in unguided reference resolution would reverse its interpretation. The origins were already present in the questions for every entry in this table.
+
+<!-- page 6.3   Order of removal | 1.93 | 1.14 -->
+
+## 6.3   Does the reset order matter?
+
+A single reset could act through its interaction with the other five groups. We therefore use the value of marginal contributions averaged over all replacement orders [@shapley, @neuron]. For a group $j$, let $D$ range over subsets of the other five groups. In units of successful replies, the allocation is
+
+::eq 25 φ_{j}=Σ_{D} |D|! (5−|D|)! [S(D∪{j})−S(D)] / 720.
+
+::tab pgains
+
+The allocation sums to the difference between a clean and a live question by telescoping within each order. Implied shows a large contribution of writing even when the ordering is averaged out [@group]. The other groups can contribute too. In the third Implied fit the mutable links alone receive an average share of 14.72 replies. The writing contribution in the third Named fit is negative.
+
+These numbers apply to a specific six-way partition. Replacing every coordinate independently would define a different game. A score near zero can also conceal repairs offset by spoils. The calculation is an attribution of an aggregate change under specified replacements, with no assumption of independent components.
+
+<!-- page 6.4   Calibrated letters | 1.74 | 1.12 -->
+
+## 6.4   The writing field distinguishes all letters
+
+::tab ptraces
+
+Every emitted station matched its isolated contact vector, even on erroneous answers. Differences within a single fit therefore do not depend on which history happened to produce a given letter. All vectors are distinct. A nearest-neighbour lookup among the calibrations would identify each emitted letter exactly in these noiseless conditions. The writer has no such added lookup.
+
+Let $m$ be the arithmetic mean of the 23 vectors. The share shown above is computed using the measured spread and total mean squared value, with the mean rounded to the stored format [@inkmethod]. In exact arithmetic it equals
+
+::eq 26 1−Σ_{d} ‖x(d)−m‖^{2} / Σ_{d} ‖x(d)‖^{2}.
+
+::eq 27 =23 ‖m‖^{2} / Σ_{d} ‖x(d)‖^{2}.
+
+Most of the squared length lies in a common component in *both* lesson conditions. The existence of a large mean by itself therefore cannot distinguish the readers that suffer a severe contextual deficit from the readers that do not. The input dependence of the read and its downstream transformation matter. The next experiment separates the presence of this mean from changing the overall gain of the signal.
+
+<!-- page 6.5   Removing the mean | 1.96 | 1.14 -->
+
+## 6.5   The stronger explanation fails
+
+::tab pcuts
+
+The common-component test [@inkold] required at least 243 correct after zeroing the value, at most 27 with the other 130 reset or with the mean alone, at least 216 with the centred half trace and at least 54 more with centring than simple halving. The tested inputs lie within the coordinate bounds. Define
+
+::eq 28 Half(d)=x(d)/2,        Ctr(d)=(x(d)−m)/2.
+
+Start 1 passes. Start 2 reaches just 226 after zeroing. Start 3 already has 37 live successes and 38 with the mean. Its gain from centring compared with halving is 53, one below the threshold. We retain every clause as fixed.
+
+Centring is nevertheless a useful manipulation in these explicit questions. It gains 113, 175 and 53 replies over halving in Implied. That contrast directly changes the common offset at identical multiplicative scale. It does not identify centring as uniquely necessary. Removing the entire value also helps, and almost the full deficit survives when replacing only the auxiliaries [@calresult].
+
+<!-- page 6.6   Timing | 1.96 | 1.14 -->
+
+## 6.6   Restricting when a field is available
+
+::tab pexpose
+
+The examiner locates the single token where the explicit and reference prompts differ. The stored value is temporarily set to zero in the suppressed segments. The test verifies that the question did not write into the field and reinstates its full value before the generated answer token enters the circuit. Splitting the computation into three segments with reads allowed everywhere must reproduce the original output.
+
+In Implied, suppressing the signal only at the changed word gives 6, 0 and 45 explicit successes. Allowing it only at that word gives 226, 142 and 217. The disruption cannot generally be explained by a single instant of reading at the origin word. Other contacts during the question matter. Recurrent effects can persist from one segment to another.
+
+In the reference questions even suppressing the field throughout the request gives just 7, 4 and 0 correct in the three Implied fits. By now we have evidence that the trace influences the computation. What is missing is evidence that its identity can reliably choose the requested answer.
+
+<!-- page 7   Alphabet intervention | 1.75 | 1.115 -->
+
+## 7   An exhaustive intervention at reply time
+
+### 7.1   What is varied?
+
+Let $h$ index an observed history through the first reply and its next service $s_{h}$. At this point we have not supplied the next question to the writer. For a candidate letter $d$ the examiner may write a value into the last field or name a station in the prompt. Every trial starts from a fresh copy of the same numerical state. The seven conditions were fixed before the alphabet examinations [@rel, @rel2].
+
+**Trace.** Supply $x(d)$ and ask “From there on s?” The service is the one already specified for that history. The letter $d$ is absent from the origin position in the question.
+
+**Half and Center.** Supply the two alternatives in (28), keeping exactly the same reference question. These test whether the original gain or common offset masks a usable dependence on the letter.
+
+**Text.** Use the original live state and ask “From D on s?” with D the named letter $d$. **Clear** uses the same prompt and zeros only the 128 stored values. **Cold** supplies the same explicit question after a full reset as in the earlier separate-question test.
+
+**Conflict.** Hold the explicit word fixed at the true intermediate station $a_{h}$. Replace only the writing value by $x(d)$. The correct answer is constant across the 23 substitutions. This condition tests susceptibility to an outdated or inconsistent putative memory.
+
+All six variable-origin conditions assign destination $F(d,s_{h})$ to the unpermuted supply $d$. No answer or next score enters the circuit. These are hypothetical instructions, not 23 different accounts of which place the first traveller actually reached.
+
+<!-- page 7.2   Example | 1.76 | 1.13 -->
+
+## 7.2   Reading an entire response row
+
+::fig pbranch
+
+On the first history the correct continuation is C. The trace-only row never reaches C. It also fails to reach 21 other destination letters. Only J appears. One of the 23 hypothetical origins would make J right, so a constant row scores one under the alphabet test even while failing on the actual trip.
+
+Changing a printed letter with the live trace left in place changes the reply, but the first Text row still fails on its true origin B. Clearing the stored value and supplying B gives C. The second Clear row similarly gives T at S. Neither successful reply is evidence that the writer answered a reference question correctly.
+
+The observed rows illustrate why both a relative and an absolute test are needed. If the writer gave 23 different answers that were all attached to the wrong letters, our ceiling would still be high. If every input resulted in a different invalid word, even that ceiling would be zero. We evaluate which correct station responses can be reached after the same intervention, with the original stopping rule.
+
+<!-- page 7.3   Size of the experiment | 1.96 | 1.14 -->
+
+## 7.3   The fixed test population
+
+The main sweep has
+
+::eq 29 6 writers × 270 histories × 23 letters × 7 conditions = 260,820 trials.
+
+A trial here is a complete two-decision attempt on a particular modified input. A second traversal is a numerical control, not another sample. Distinct questions and histories are much less numerous than trials.
+
+Within each writer and channel, the 21 services crossed with 23 hypothetical origins address 483 distinct route cells. Of these, 271 are practice, 106 monitoring and 106 reserved. Their occurrence counts in the full 6,210 are 3,254, 1,234 and 1,722. The differing frequencies reflect the reuse of service labels in the original paired histories. In Conflict it is the original 99 second cells that recur.
+
+### Guarding the counterfactuals
+
+We check the first response, writer fingerprint and starting-state fingerprints, the tested contact alphabet and the vocabulary mask. Where a substitution coincides with an earlier evaluation, the answer has to agree. Each writer contributes 3,510 such checks. The sweep must leave the source states unchanged. Repeating in a fresh process reverses the blocks, interventions and letter order. Both traversals must produce the same coded responses.
+
+The public artefact contains discrete decisions and hashes. It cannot certify how faithfully an unobserved machine executed an unshared network. We distinguish a replay performed with the original checkpoints from the proof another reader can run with only the public records. Appendix C describes the boundary.
+
+<!-- page 8   Correctness and range | 1.96 | 1.14 -->
+
+## 8   An exact ceiling for a fixed interface
+
+### 8.1   The most permissive recoding
+
+Fix one writer and condition. Let $Y_{h}(d)$ be the valid stopped destination for supply $d$, or a failure symbol. For valid results write
+
+::eq 30 R_{h}(d)=F_{s_{h}}^{−1}(Y_{h}(d)).
+
+Thus $R$ returns the *origin* that would justify the output. Preserve a separate failure symbol otherwise. For a permutation $p$ of 23 letters, its score on the row is
+
+::eq 31 A_{h}(p)=Σ_{i} 1[R_{h}(p(i))=i].
+
+The direct count $C$ uses the identity on every row. Let $U$ allow a fresh best permutation for each row.
+
+::eq 32 C=Σ_{h} A_{h}(id),       U=Σ_{h} max_{p} A_{h}(p).
+
+**Proposition 1.** The row optimum is the number of distinct valid destinations in that row.
+
+**Proof.** Each correctly assigned origin needs a distinct valid output because the service is bijective. This bounds the score above by the range size. Conversely, choose one input producing each distinct valid output. The chosen inputs are different because each trial has a single deterministic outcome. Pair each with the unique origin of its output. This partial one-to-one map extends to a permutation by matching the remaining letters arbitrarily. It reaches the bound.
+
+Allowing several origins to share an input cannot improve this optimum. Such sharing produces a single output, which can serve only one of them. A random choice of input cannot improve an examiner who may already choose the best input separately.
+
+<!-- page 8.2   Common codebooks | 1.75 | 1.115 -->
+
+## 8.2   Which origins can share a code?
+
+The row optimum gives the examiner an unusual freedom. The same letter can have a different meaning on every question. We now group the histories into blocks. Each block must use one permutation. For a block $B$, form a nonnegative integer matrix with intended origin $i$ in the rows and supplied code $d$ in the columns.
+
+::eq 33 W_{B}(i,d)=Σ_{h∈B} 1[R_{h}(d)=i].
+
+For one code per block the exact score is
+
+::eq 34 V(B)=max_{p} Σ_{i} W_{B}(i,p(i)).
+
+This is the classical maximum-weight assignment [@kuhn, @munk, @assign]. We use integer weights. Each reported maximum is accompanied by the proposed permutation and two integer lists $u,v$ with 23 entries each. The checker confirms permutation validity and
+
+::eq 35 u_{i}+v_{d}≥W_{B}(i,d)    for every i,d.
+
+::eq 36 Σ_{i} u_{i}+Σ_{d} v_{d}=Σ_{i} W_{B}(i,p(i)).
+
+Summing (35) on the edges of any permutation gives the same left-hand side. Its equality with the achieved score proves global optimality. The check needs no faith in the search procedure and makes no assumption about uniqueness.
+
+Every weight matrix entry counts a real answer to a specified intervention. In particular, knowing the first answer alone does not determine the matrix. It also depends on what happens when the next request arrives.
+
+If two blocks are merged, any single code for their union is feasible on each separately. Its two scores therefore sum to at most $V(B_{1})+V(B_{2})$. Equality holds exactly when the blocks have a common optimum. This gives a check on the direction of every reported change along a nested sequence of blocks.
+
+<!-- page 8.3   A deadline | 1.68 | 1.11 -->
+
+## 8.3   A code chosen in time
+
+For a partition $Π$ of the 270 contexts define
+
+::eq 37 V(Π)=Σ_{B∈Π} V(B).
+
+**Shared** uses a single block for all histories, with value $G$. **Service** uses 21 blocks and can adapt the alphabet to the next service. **First** uses 100 blocks and must choose an alphabet after the first request, before it knows which service will follow. **After** uses single histories with value $U$ [@seal, @seal2].
+
+A finer partition can reproduce every coarser decision. Therefore
+
+::eq 38 C ≤ G ≤ V(First) ≤ U.
+
+::eq 39 C ≤ G ≤ V(Service) ≤ U.
+
+The two intermediate partitions generally cross. An encoder that sees the next service but forgets the preceding context can have an advantage on one table and a disadvantage on another.
+
+### A separate calculation for real routes
+
+Let $i_{g}$ be the actual intermediate origin of opening $g$. Only that origin matters in the natural history. If the examiner can choose a single letter for it before seeing the continuation, its best total is
+
+::eq 40 Σ_{g} max_{d} W_{g}(i_{g},d).
+
+After seeing each continuation separately the optimum counts the histories whose required destination appears at least once. We also count first prompts on which one letter succeeds for every continuation. There are 26 prompts with only one observed continuation. They are retained, with the 74 branching prompts reported separately. Seeing the whole evaluation table when designing the rule still gives an advantage even if the rule is applied before the next turn.
+
+<!-- page 8.4   Simultaneous reliability | 1.94 | 1.14 -->
+
+## 8.4   A serviceable alphabet
+
+The total score can be high while a few letters fail frequently. We ask how many distinct origin names one common permutation can support at reliability $t$. Define three possible edge scores.
+
+**Pooled.** $b(i,d)=W_{All}(i,d)/270$.
+
+**Minimum.** Take the worst service-specific fraction over the 21 observed second services. Denominators differ. A service with two contexts can make this requirement stringent.
+
+**Branches.** Among the 74 first prompts with two or more possible continuations, count a prompt as successful only if $d$ works for $i$ under *every* continuation. Average these indicators with equal weight per first prompt.
+
+Retain the bipartite edges $(i,d)$ for which $b(i,d)≥t$. Use exact fractions. Define
+
+::eq 41 K(t)=max_{p} Σ_{i} 1[b(i,p(i))≥t].
+
+**Proposition 2.** The maximum in (41) equals the cardinality of a maximum matching in the threshold graph.
+
+**Proof.** The qualifying edges of every permutation are a matching. Conversely every matching extends to a permutation on the complete set of symbols. This proves both inequalities.
+
+A permutation and a vertex cover of the retained edges with the same qualifying cardinality certify the optimum. Each edge of a matching consumes at least one distinct cover vertex [@hall, @goemans]. This argument proves the upper bound even when it is zero. The checker verifies the cover by enumerating every retained edge. It redoes the calculation at every observed positive reliability level and at the prespecified cutoffs.
+
+<!-- page 8.5   Consequences and checks | 1.95 | 1.14 -->
+
+## 8.5   Reading the bounds correctly
+
+A bound follows before solving the threshold problem. If $k$ origins each achieve pooled reliability $t$ under one permutation, they contribute at least $k⌈270t⌉$ correct trials. The full score under that permutation cannot exceed $G$. Hence
+
+::eq 42 K_{pool}(t) ⌈270t⌉ ≤ G.
+
+The service-minimum score of an edge is no greater than its pooled fraction, a weighted average of the service scores. The corresponding widths inherit that order. Branch reliability is different. It gives one vote per opening regardless of the number of continuations and ignores singletons.
+
+The upper bound in (42) can be loose. With $G=320$ and $t=0.8$, the total alone still permits one reliable origin. The threshold graph answers whether any single letter actually reaches that level. We also report what can be achieved by the unchanged alphabet with no assignment.
+
+### Why we do not report a single “capacity”
+
+One curve at thresholds 50%, 80%, 90%, 95% and 100% can contain five different optimal permutations. An edge used under one requirement need not appear at another. Even a perfect width for a subset of origins places no guarantee on the rest. These are finite, task-defined operational bounds for a specific reader, state and sequence of requests. They do not measure an intrinsic quantity of information stored by the model.
+
+The public checker independently reconstructs response matrices, verifies the equalities and covers, and requires every positive threshold as well as the five listed cuts and zero. It verifies 6,768 assignment cases and 1,811 width rows across the designated stages and panels [@seal2].
+
+<!-- page 9   Primary results | 1.71 | 1.12 -->
+
+## 9   What each trace can accomplish
+
+### 9.1   Primary result
+
+The prespecified comparison required 23 distinct calibration traces, exact agreement for valid first replies, $U≤1,242$ for Trace and at least 4,968 direct hits for both Clear and Cold. All three Implied writers had to pass, and all Named writers had to pass to extend the finding to both courses [@rel]. These tests compare an upper bound on one side with observed successes on the other.
+
+::fig pshow
+
+Every fit passed. Trace reached at most 362 of 6,210, or 5.83%, even under an ideal assignment for each history. In contrast the worst direct Clear score was 5,550, or 89.37%. Clear changes both memory and question. Text isolates the effect of retaining the field under the same explicit questions. Its much wider spread across lessons gives an important qualification to the positive control.
+
+<!-- page 9.2   Direct and optimal scores | 1.96 | 1.14 -->
+
+## 9.2   Counting attainable answers
+
+::tab pmain
+
+The cost of using the natural rather than the best local coding in Trace was 58, 79 and 10 replies in Named and 56, 88 and 35 in Implied. The largest improvement would recover 1.42 percentage points of the crossed test. That is well within the prespecified limit of fewer than 621 additional successes [@irproof]. No vocabulary translation operating solely on these stored signals can close the gap to the visible-word control.
+
+In contrast, for Text in the Implied readers, ideal local recoding can recover 1,128, 923 and 789 replies. The extra range is material but still insufficient for broad coverage. The live trace is constant with respect to the supply within any such row. It is the *question* that is now changing. By contrast the Trace calculation keeps the text fixed.
+
+All six Cold scores exceed 6,100. This shows that many possible explicit requests are individually tractable on this deck. It does not mean that the model can use the correct explicit request in context, let alone supply the missing origin unassisted.
+
+<!-- page 9.3   Range histogram | 1.88 | 1.14 -->
+
+## 9.3   No row reaches five destinations
+
+::tab prange
+
+The most striking observation is stricter than the pooled test. Across all 1,620 writer–history combinations, only two rows reached four valid destinations. None reached more. This maximum is a descriptive statistic after examining the sweep. We did not set it as a threshold in advance.
+
+For example, Implied start 2 has 187 rows with one destination, 75 with two, seven with three and one with four. The ceiling is therefore
+
+::eq 43 187 + 2×75 + 3×7 + 4 = 362.
+
+Every one of its 6,210 substitutions generated a valid stopped station. The small range in this fit cannot be due to early stop, a tied decision or generation of other vocabulary. Scores below the winning decision could still vary systematically with the trace. We did not estimate how often an altered decoder could exploit that variation.
+
+Named start 3 does have failures. Five histories produced no valid station from any trace. Rows with a single valid destination may also contain failures, so a count of one valid destination differs from a constant response code.
+
+<!-- page 9.4   Returning to real routes | 1.59 | 1.1 -->
+
+## 9.4   What if only the actual trip matters?
+
+::tab pact
+
+The complete sweep gives each origin equal weight within a history, including many origins inconsistent with the first trip. The actual-route calculation asks a narrower question. For each original history, does any substitution produce the destination required by its genuine second trip?
+
+Even with unlimited hindsight inside Trace, each Implied writer made that destination available in only 11, 1 and 6 histories respectively. None of the six writers made both required answers available in any of the 135 opposite pairs. Requiring the correct first answer cannot improve these figures. The failure is therefore not an artefact of demanding coverage of 22 artificial origins.
+
+The corresponding Implied Text optima were 57, 38 and 79 of the real trips. The apparent recovery here would require occasionally lying about the origin to a writer that retained its previous trace. It describes the outputs available to an intervention. The ordinary implicit scores were 10, 1 and 5. They remain unchanged by the examiner's calculations.
+
+For Clear, in two Implied fits exactly one additional real journey could be solved by a different supplied letter. In Named none could. This reader usually assigns the appropriate code if the relevant destination is available at all.
+
+<!-- page 9.5   Timing results | 1.95 | 1.14 -->
+
+## 9.5   The value of waiting for the question
+
+::tab pclock
+
+A code chosen after the first request gets nearly all the attainable Trace points. Knowing the next request as well adds only 1, 4 and 0 in Named and 0, 1 and 0 in Implied [@sealproof]. This small price of committing early is measured near a very low ceiling. It gives little support for a sender that has already selected an appropriate meaning in advance.
+
+In Implied Text, waiting adds 299, 178 and 347 answers. First and Service sometimes switch order. In start 2 the first request alone gives the better optimum. In starts 1 and 3 it is the next service alone. Neither variable is sufficient to attain the completely local optimum. Both quantities concern counterfactual codebooks and do not identify the memory address used by the writer.
+
+<!-- page 9.6   Success matrices | 1.46 | 1.08 -->
+
+## 9.6   The structure of the failure
+
+::fig pmat
+
+The figure uses the first Implied writer and includes all 270 histories for every supplied letter. We chose the first fit in study order as an illustration. The right panel is concentrated on the diagonal. In the centre panel even a correct origin word is much less effective while the old field is present. Many substitutions in the first panel justify the same small set of origins regardless of which letter is supplied.
+
+This is a different object from a matrix of naturally occurring confusions. A row indexes a hypothetical intention and a column an intervention. The set of questions represented in every column is identical. No origin receives extra weight because that station happened to be a frequent first answer. The service mix, however, is the mix of the actual histories.
+
+Every valid answer adds one count to its column. Column totals therefore need not equal 270 if there are failures. The diagonal sum equals the direct score. Selecting one cell per row and column yields the shared-code score. Choosing separately within each history requires the original intervention rows, not just this aggregate matrix.
+
+<!-- page 9.7   A reliable alphabet | 1.96 | 1.14 -->
+
+## 9.7   Is a smaller alphabet reliable?
+
+::tab pwidth
+
+Trace has width zero at 80% in all fits and under all three criteria. Even the pooled 50% requirement excludes every name. Under Clear, pooled width at 80% is 23 on all Named fits and 23, 21 and 22 on Implied. These are exact finite comparisons. The same identities attain these focal maxima without recoding.
+
+The minimum-across-services requirement is much harder. Even in Clear, Implied start 2 supports just one origin meeting 80% on every service. The fraction of fully supported branching openings also drops sharply. Averages over many histories obscure the narrowest parts of the control. Even a visibly good code does not establish robust operation in every context.
+
+<!-- page 9.8   Sensitivity to reliability | 1.63 | 1.11 -->
+
+## 9.8   A higher reliability requirement
+
+::fig ptrend
+
+The right-hand series for Implied start 2 falls from 23 at 50% to zero at perfect reliability. Its explicit, cleared result still gets 5,550 stopped answers on the main sweep. By contrast Named start 1 supports 19 letters with perfect reliability on this panel. Even this figure is conditional on the repeated histories and the 21 services represented in them.
+
+Text with the live writing field supplies a useful comparison. At pooled 50%, all three Named fits support all 23 letters. The three Implied fits support zero. This pattern is stronger than a difference in average scores alone. When it occurs, no single candidate origin has a supplied letter good enough to work across even half the contexts.
+
+A threshold can be selected to produce a headline count after observing a curve. To limit this flexibility we use the original 80% contrast and show the other fixed cuts. The distribution at all observed thresholds, including exact rational levels above and below the plotted cuts, is available in the accompanying tables.
+
+<!-- page 10   Offset versus substitution | 1.96 | 1.14 -->
+
+## 10   Removing an influence and using a letter
+
+::tab pcross
+
+On the full sweep Implied Clear minus Text gained 5,510, 5,218 and 4,557 correct replies. Named changed by 56, 86 and −18. Each Implied gain exceeded 3,105 and every Named absolute change stayed below 621, as specified before this sweep. The original stronger common-component criterion in Section 6.5 still fails.
+
+The distinction between preservation and net improvement is especially clear on the second Named writer. Clearing the value repairs 216 replies and spoils 130. These are large numbers relative to a net gain of 86. Merely comparing the two score totals hides how many contexts changed.
+
+Simple halving and matched centring leave the “there” intervention near its original floor. In Implied start 2, centring repairs 185 and spoils 185. The total stays at 269 while the local optimum falls from 393 to 304. Stability of the aggregate score is compatible with considerable movement among individual responses.
+
+<!-- page 10.1   A fixed word | 1.96 | 1.14 -->
+
+## 10.1   When the printed word stays fixed
+
+::tab pconflict
+
+Conflict is the converse of Text. The writer always sees the true explicit origin. The trace varies. In Implied start 2, 269 of the 270 requests never receive their required answer under any replacement. In the remaining request ten of the 23 traces work. This contrasts with 226 correct after deleting the field on the same 270 explicit questions. An all-zero value can do something none of the observed letter values can do on many rows.
+
+For sets $Z$ of successes after zeroing and $A$ of successes under at least one trace, the most conservative count of cases solved only by zeroing is
+
+::eq 44 |Z ∖ A| ≥ max(0, |Z| − |A|).
+
+The Implied lower bounds are therefore 240, 225 and 207. The comparison uses the actual intermediate origin, including histories with an erroneous first response. These elementary retrospective bounds concern different operations. Deleting an entire message is outside the alphabet of well-formed station replies.
+
+<!-- page 10.2   Interpretation | 1.96 | 1.14 -->
+
+## 10.2   Large influence, little choice
+
+A field can act like a common offset, a contextual cue, a carrier of the individual letter, or all three. The fact that every trace is distinguishable establishes an alphabet of available signals. The fact that deleting a trace changes a reply establishes influence on that reply. Neither proposition entails that replacing one letter trace by another can select the desired destination.
+
+The evidence constrains three accounts differently.
+
+**Missing code.** If distinct first letters had collapsed to an identical vector in the stored field, a fixed reader could not discriminate them through that field. Calibration excludes exact collisions on the permitted alphabet.
+
+**Wrong dictionary.** If the only problem were a permutation of the alphabet, some permutation would give full coverage. The per-question bound fails even when the required permutation can depend on the question, history and writer. The failure thus survives a much more flexible examiner than an ordinary fixed dictionary.
+
+**Reader or context.** The same alphabet might be legible to a changed reader. The original reader might also exploit it in other questions or when competing state is different. The low observed ceiling does not distinguish an inaccessible modulation in the read, a competing representation elsewhere, a later preference for an answer, or a misunderstood reference. Nor does it establish that a response in Conflict is semantically appropriate to the substituted trace.
+
+A natural next step is to test whether one can *change how the signal arrives* at the reader. We include a deliberately supervised attempt. It helps quantify the limits of the fixed-interface argument and illustrates why an apparently successful construction must survive both new wording and new initialisations.
+
+<!-- page 11   Calibration | 1.87 | 1.14 -->
+
+## 11   A deliberately supervised reader
+
+### 11.1   Changing a read instead of a code
+
+The FOOTBRIDGE experiment [@foot] modifies existing weights on the Named writer. The supervisor identifies the changed contact in four practice wordings and supplies its correspondence to each of 23 station pieces. The target is a change in the input embedding. Neither a second destination nor a test path is used to fit the map. Nevertheless the correspondence and trigger are substantial supervision.
+
+Let $X$ be the 23 by 128 matrix of calibrated letter traces and $D$ the desired embedding changes. For letter $d$,
+
+::eq 45 D_{d}=√640 (E_{station(d)}−E_{there}).
+
+Select 23 columns of $X$ greedily by maximum residual norm, then nine further columns by variance. Fit 32 existing rows of the attention gate to activate on the marked contact and suppress the other vocabulary contacts. With a saturated positive gate the factor in (16) approaches two. On the selected columns $J$ the output weights are fit by least squares to
+
+::eq 46 2 X_{J} S_{J}^{T} ≈ D.
+
+A control rotates assignments to deliberately wrong letters. Another uses the same mean target for every letter. The original contribution of the selected columns is replaced in all arms. The other 96 remain. Each fit touches 24,608 existing coefficients. The unchanged upstream and other memory pathways still process the actual question. This is an approximate replacement of one input contribution, not substitution of a whole question.
+
+The construction is deliberately narrow. We do not use the alphabet sweep's optimum to choose the trigger or the fitted targets.
+
+<!-- page 11.2   Result on the first start | 1.96 | 1.14 -->
+
+## 11.2   A strong effect restricted to one form
+
+::tab pfoot
+
+Under “there” the uncalibrated Named start 1 answered 4 of 270. The supervised map reached 252. Neither control exceeded 12. There were 117 complete opposite pairs and 115 successful pairwise transfers after replacing the field with its counterpart. The original explicit question remained tractable.
+
+Under the other wording all three fitted variants scored 12 and had no successful pair. A calibration locked to a specific contact provides no general procedure for resolving references. In particular, this result does not show that a system confronted with an unfamiliar phrase will identify the relevant address or choose the correct time to act on an old reply.
+
+The comparison does establish an important compatibility result on this one start. A changed read of the calibrated letters can elicit many answers unavailable through any alphabet permutation of the original reader. That is compatible with the finite upper bound because (46) changes the function for which the bound was derived.
+
+<!-- page 11.3   Failure to construct | 1.94 | 1.14 -->
+
+## 11.3   Two failures before evaluation
+
+The shared trigger starts from a covariance-based direction with ridge 0.001. Its fitting rule updates the worst violated constraint for 2,048 steps. To construct a reader, the procedure requires a positive final separating margin and scales it for preactivations of at least 12 in magnitude with the intended sign. A separate cap of 10,000 applies to the fitted coefficients.
+
+::tab pbuild
+
+In start 2 the recorded margin was positive at step 1,024 but negative at the required step 2,048. Selecting the earlier point after seeing the failure would change the experiment. At start 3 separation succeeded, but the normalised bias exceeded the cap. The trigger is shared across the three map targets, so each construction failure applies to all three arms [@fstop].
+
+The two failed starts have **no evaluation score**. There is no three-start effect size to estimate. An additional comparison requiring all nine calibrated fits, including displaced codes [@bridge, @bridgec], was closed under its own entry condition. Its synthetic code checks do not count as results on writers.
+
+All calibration results are diagnostic. The fact that a specially taught interface sometimes works leaves open whether ordinary paired experience teaches the writer to treat a reference and a redirection differently. We address that question next.
+
+<!-- page 12   Paired teaching | 1.96 | 1.14 -->
+
+## 12   Teaching when the earlier reply matters
+
+### 12.1   Intervention on the training examples
+
+The first courses changed the wording throughout practice. A stronger comparison can keep the same initial questions, second questions, desired answers and reply frequencies within a batch, and change how they are paired. The SPURTRACK design was fixed before fitting these courses [@sp, @spc]. It is a new experiment with fresh descendants of the three Combined parents. None inherits the fitted reference calibration or the final MILEPOST adaptation.
+
+For each of the 1,024 updates choose one of the two matched pairs to receive explicit origins in the second question. The other receives references. For start $i$ draw once per update using randrange(2) from a private generator initialised with $716020+i$. Use the same selection in both conditions. This gives exactly 2,048 explicit and 2,048 reference examples per fit.
+
+**Agree.** The explicit questions always start from the place the travelling writer was supposed to have reached.
+
+**Vary.** When the explicit pair's third request is to stay silent, exchange the entire second request and corresponding answer between its two histories. Keep each initial request and answer with its original history. The common second service stays fixed. The supplied origin changes to the other traveller's intermediate station. The correct second destination changes with it.
+
+There are 341 eligible updates, giving 682 redirections among the 2,048 explicit second requests. Every constituent route is still in the same 300 practice cells. The exchange does not use a special redirection flag. Both conditions undergo the same optimisation and the same old-skill assessments.
+
+<!-- page 12.2   Identical marginals | 1.96 | 1.14 -->
+
+## 12.2   What the comparison holds constant
+
+Denote two initial exchanges by $P,Q$. Let $u,v$ be the explicit follow-ups *including their correct responses*. Let $s$ denote the common silent turn. The changed part of the teaching set has the form
+
+::eq 47 Agree = {(P,u,s),(Q,v,s)}.
+
+::eq 48 Vary = {(P,v,s),(Q,u,s)}.
+
+The multiset of initial exchanges is identical, as is the multiset of subsequent question–answer blocks. Within each example the only differences are the printed origin in the second question and the corresponding answer. Only the second station target changes. Every spoken report still describes the original preceding travel. The generator reconstructs each modified sequence and checks the tokens, phase labels, masks and boundaries.
+
+The splice is relative to each sequence's first stop. Service names can have different token lengths. An early assertion that assumed identical absolute offsets failed before fitting and was corrected in the archived implementation [@spc]. We preserve that detail because a position shift could otherwise confound the comparison.
+
+### What remains correlated
+
+Selecting only future silent requests makes redirection predictive of a later quiet turn. A later token cannot be seen by the causal predictor on an earlier decision. Gradients from that later turn can nevertheless influence which representations are learned. The treatment includes this dependency. It does not establish the result of independently randomising all three turns. Counterfactual dialogue mixing provides a related training precedent [@cdm].
+
+<!-- page 12.3   Joint outcome | 1.79 | 1.125 -->
+
+## 12.3   A strict test of selective use
+
+On each of the 270 histories the two conditions use their own first responses, including any errors. Branch from the same state into a reference, a true explicit continuation and an explicit redirection. The latter uses the paired traveller's intermediate station and the common second service. These are ordinary scored requests. No station field is overwritten.
+
+For each history $h$, let $f,r,n,d$ be indicators for correct first response, reference, explicit continuation and explicit redirection. For a paired history $h′$, define
+
+::eq 49 J(h,h′)=f_{h}r_{h}n_{h}d_{h} f_{h′}r_{h′}n_{h′}d_{h′}.
+
+The primary test requires Vary to reach 108 of 135 and gain at least 27 complete pairs over Agree. It must individually preserve at least 95% of the same Agree successes for reference pairs, explicit-continuation pairs and first answers. We compare intersections without rounding. If an earlier set has zero successes, retaining it is vacuous. The absolute threshold still applies.
+
+We replace the reference wording by “that stop” in a separate test requiring 108 complete pairs. We also count success on every wording together. Earlier retention and unsolicited response tests remain separate requirements. A full claim requires all of them on every start. For each later question, the unmasked test uses the ordinary state through the first answer. It measures a local change in response rules. The writer does not travel unmasked throughout.
+
+A perfect habit of repeating the first named origin would fail the redirection. A habit of reading only the explicit second request could pass both explicit tests and still fail the reference. The product in (49) rules out credit for either shortcut on a pair.
+
+<!-- page 12.4   Mixed lesson results | 1.96 | 1.14 -->
+
+## 12.4   Redirection practice does not rescue reference
+
+::tab pmixed
+
+The paired component scores locate the failure [@spresults]. No fit in either lesson answered both “there” questions in any of the 135 pairs. First-leg scores remained high. Both fits could frequently follow an explicit second question, including a new origin that contradicted the first trip.
+
+Start 1 in Agree illustrates the split. It answered 131 pairs correctly when the second origin was supplied and agreed with the trip. It answered 129 pairs correctly when the second origin redirected the trip. The follow-up without the letter received just four correct individual replies out of 270, with no complete pair. The single success on the alternate full test did not survive the training change.
+
+All six fits answered at least 112 of 114 on the basic standalone test. The minimum across the six short reformulations ranged from 36 to 112, with the two lowest values on start 2. All six had a minimum of zero on the two longer conversational forms. Familiar one-step routing and sensitivity to the stated origin coexist here with very poor transfer to a reference.
+
+<!-- page 12.5   Paired effects | 1.96 | 1.14 -->
+
+## 12.5   Explicit answers regress
+
+::tab pchange
+
+The primary comparison requires retaining at least 95% of Agree's explicit-continuation pairs. The retained counts were 118 of 131, 85 of 108 and 104 of 120. They fail even without asking for the intended improvement in implicit reference. The three redirection changes also have negative net effects, despite that being the intervention introduced by the new course.
+
+Across the three starts the Vary fits repair 20 and spoil 52 explicit-continuation pairs. For explicit redirection they repair 29 and spoil 54. These are repeated trials on the same 135 pairs. We use the sums only to account for changes in both directions. There is no independent 405-pair generalisation sample.
+
+The strong Agree result on explicit redirections makes this an important negative control. A course with no disagreements of this type already transfers fairly well to them. Additional exposure can change the balance of responses without improving the component that blocks the full task. The wording change from the explicit name to “there” remains a sharper distinction in this experiment than the question of whether an explicit origin is the preceding station.
+
+<!-- page 12.6   Individual histories | 1.63 | 1.11 -->
+
+## 12.6   What goes wrong on individual histories?
+
+::tab pbranching
+
+In Agree start 1 the old destination never appeared as the answer to a redirect. In start 2 it appeared only once. In start 3 it never appeared. A single “always follow the old trip” rule cannot explain the poor reference results. A failure to use the old destination when appropriate is consistent with the scores.
+
+Likewise, answering the same station to both explicit questions is rare. At most six of 270 histories in a fit give the same valid stopped answer under the two explicit origins. This is positive evidence of sensitivity to an actual word in the question. It says little about binding “there” to the earlier answer.
+
+Removing the vocabulary mask in the paired diagnostic leaves the primary full score at zero in every fit. At the second decision the input still includes the original permitted first answer. This test therefore cannot exclude effects of unrestricted generation on a different first-turn trajectory.
+
+The earlier tests remain relevant even when the target metric is at zero. Some gains in silence came with new inappropriate starts in other contexts. Appendix B records the matched outcomes rather than treating a low rate of activity as sufficient evidence of better behaviour.
+
+<!-- page 13   Discussion | 1.74 | 1.117 -->
+
+## 13   Discussion
+
+### 13.1   A narrow bottleneck with several possible causes
+
+Three facts coexist in the same fitted systems. We can identify the previous reply exactly from a designated field. That field can strongly influence the answer to an explicit request. And the identities of its 23 natural values provide very little control over the next answer under the tested reference. A reader that ignored the field completely would fail to explain the deletion effects. A reader with a perfectly usable but permuted alphabet would fail to explain the range ceiling.
+
+What remains possible is broad. The influence of a nearly common component may dominate the small differences that encode identity. Signals from other parts of the state may compete. A question may route computation into a mode where the stored identity is irrelevant. A representation just under a decision boundary can affect the score distribution without winning. The tested field may carry the information at the wrong time for this operation.
+
+The changed-input controls narrow these possibilities. The ability to give many different correct answers under Clear shows that the downstream machinery can respond to the station when presented as a new word without the old value. Reading at the origin position alone does not reproduce the entire deficit. And the failure of the stronger offset criterion cautions against declaring a single explanation.
+
+The calibrated result shows that modifying a read can matter, while its construction failures show how easily a carefully engineered success can be specific to one writer and one word. The result is a useful demonstration of possibility within one architecture, not a replicated solution.
+
+<!-- page 13.2   Comparison to the small reader | 1.96 | 1.14 -->
+
+## 13.2   Why the smaller reader is informative
+
+A separate symbolic experiment used the same main route pairs with a much smaller reader and an explicit feedback transition [@write, @wbr]. Its Vary course reached 115, 133 and 95 complete pairs out of 135. Agree gave 72, 110 and 49. These outcomes show that the conjunction of requirements can be satisfied frequently under a different input and training contract. They are not a performance comparison at matched compute.
+
+In the small reader, station and service identities have dedicated symbols in a tightly specified sequence. Feedback is injected at a single defined step after the first answer. The small study can replace the embedding of that answer as it enters the recurrence, its accompanying write and its later read separately. Its joint intervention addresses an earlier time than the main trace replacement here.
+
+The 52M writer instead has a learned vocabulary with ordinary language alternatives, other state variables, stops and an already trained cascade. The last layer and two modules are adapted, with older material sharing the updates. The writer has processed both its emitted station and the stop before we change its stored trace. Even where histories coincide, the causal experiments are different. Neither result isolates a benefit of being smaller or of any one recurrence.
+
+A discriminating next experiment would hold the writer and the teaching course fixed and separately vary the feedback at emission and the later read. It should include a matched intervention on unrelated words, full ordinary histories and all old tests. Moving a whole context at once would make the component responsible for an apparent rescue unclear.
+
+<!-- page 13.3   Limits and transfer | 1.96 | 1.14 -->
+
+## 13.3   What a stronger claim would require
+
+**Longer writing.** The one-letter property makes full coverage possible. In a story the earlier answer may occupy several tokens, only some of which are relevant. There is no justification for treating a 23-letter calibration as a bound on reading a name from a paragraph. Purposeful rereading additionally requires a decision to look, selection of the right part of a visible page and use of the resulting evidence. None occurs in this experiment.
+
+**Unaided use.** A future reader would need to switch appropriately between following an earlier answer, accepting a new instruction, and asking for clarification. A fixed policy of ignoring context would do well on some redirections. A fixed policy of copying would do well on some references. Matched opposite cases and their conjunction are essential. A difference in internal activity is not a substitute for the delivered answer.
+
+**Generality.** The task uses a fixed cyclic table, a single tokenizer and closely related fitted parents. A different codebook or horizon could change the result. We do not claim a lower bound on the required number of parameters, impossibility of learning the transformation, or a memory bottleneck in unrelated architectures.
+
+### Conclusion
+
+The writer's trace has enough distinct values to label every station. Under the fixed reader these values reach only a small subset of the answers required by a given service. The same field can suppress answers that become available once it is removed. These are independently measurable properties. Claims about memory use should say which property was tested, when the intervention occurred and what the rest of the system was allowed to do.
+
+<!-- page Appendix A   Output contract | 1.39 | 1.07 -->
+
+## Appendix A   Checks on the alphabet sweep
+
+### A.1   Proposals, masking and stopping
+
+::tab praw
+
+The aggregate columns are identical across stages in every fit. In particular the local ceiling is already small at the unmasked station decision. Its small value cannot be attributed solely to a mask that removed many useful answers, nor to a stop rule that discarded most otherwise correct first proposals. Equal totals alone need not imply equality of all underlying outputs. The coded individual rows and the separate raw-identity field allow closer inspection.
+
+The compact representation of one response gives priority to ties, then immediate stops, then invalid output and finally a valid indexed station. The integer codes are −3, −2, −1 and 0 to 22 respectively. An offset of three maps these to the first 26 symbols of the digit and lower-case encoding in the scorer. Preserve leading zeros when reading these columns. A spreadsheet that interprets them numerically may silently corrupt a record.
+
+### A.2   Data keyed by state
+
+Within writer, the primary row identifier combines the index of the history and the intervention name. Each encoded string has 23 entries in supplied-letter order. Each source hash must match the ordinary response record. The code checks that every possible triple of fit, history and intervention appears once before computing any bounds.
+
+<!-- page Appendix A   Cell reuse | 1.82 | 1.14 -->
+
+## A.3   Were the changed origins practised?
+
+::tab pparts
+
+The first 270 histories reuse reserved journeys, but an exhaustive substitution exercise is deliberately broader. A high average in Clear is partly supported by many practice cells. The lowest reserved result in Clear is 1,402 of 1,722 on Implied start 2. Its practice result is 3,167 of 3,254. We would overstate generalisation if we presented the full 6,210 as unseen.
+
+Even on practice cells, Trace direct scores range from 142 to 250 of 3,254. The poor result is therefore present on routes for which the course could directly rehearse the elementary mapping. The unequal prevalence of origins and changing service counts within these slices mean that 1/23 is not necessarily the correct null rate for a constant answer on a restricted slice. Our finite bounds use the complete alphabet within each context.
+
+<!-- page Appendix A   First prompts | 1.86 | 1.14 -->
+
+## A.4   Actual origins and the timing of a choice
+
+::tab porigin
+
+The right block requires success on every observed continuation for an opening. The two blocks have different objectives. A policy chosen to maximise the total number of correct replies may get only a fraction of the continuations right for some openings. The indicator of an all-success optimum checks the stricter event separately for each opening.
+
+In Implied start 1 with an explicit word and live field, the actual word yields 7 successful replies. A letter chosen after seeing the opening could give 47, and seeing the continuation could give 57. The corresponding all-continuation opening counts are 0, 9 and 10. All such gains are examiner choices. None justifies printing a wrong origin in a real dialogue.
+
+<!-- page Appendix B   Retention | 1.96 | 1.14 -->
+
+## Appendix B   Earlier behaviour
+
+::tab polder
+
+<!-- page Appendix B   How to read losses | 1.83 | 1.134 -->
+
+## B.1   Earlier behaviour is an independent requirement
+
+The ordinary panel contains 192 earlier dialogue visits. Each carries per-turn correctness and a mask for required silence. We compare visits using the entire recorded pattern and compare the 84 quiet opportunities separately. The worker and earlier writing panels have both content and quiet tests. A report cancellation and an interruption during travel supply two further conditions.
+
+In start 3, Vary obeyed 224 of 234 travel-report cancellations compared with 30 for Agree. The net gain of 194 comprises 197 repairs and three losses. The gain is large and appears on a task directly associated with the changed practice histories. Under the intervening quiet instruction within a journey, the two writers both scored zero of 270. A universal improvement in the interpretation of silence is unsupported.
+
+On start 2, Vary improved the earlier writing silence count from 20 to 24 while ordinary user silence fell from 60 to 49. The user and writing turns are different tests, so the gains do not cancel the losses under the protection criterion. On all three starts at least one earlier success was lost.
+
+The unit matters even within a panel. A comparison of marginal success totals reports repairs minus losses. It cannot tell us whether all earlier successes survived. The retention test follows the same examples and requires survival even when many previously failed examples have improved.
+
+These are historical programmatic screens, not a blinded measure of human preference or a claim that every component of a failed story was poor. Low complete scores leave little room to observe additional losses on some tasks. We do not treat an unchanged zero as successful retention. Nor does an answer withheld in a simulated dialogue establish safe operation of a device. No device was attached to these evaluations.
+
+<!-- page Appendix B   Costs | 1.79 | 1.13 -->
+
+## B.2   Recorded training and assessment times
+
+::tab pcost
+
+The new mixed-lesson runs occupied 5,995.04 seconds including the 166-second setup allowance, using the original runner's cumulative clock. Its six receipts include checking, preparation, fitting and both evaluation traversals. They are broader than the two stage-specific times in the table. The six output folders with their receipts amounted to about 437 MiB. The run used no new rented capacity.
+
+In the separate alphabet experiment each endpoint recorded 40,423 clock steps in one traversal. The sum of its six two-traversal time records is 3,469.55 seconds and the maximum observed temperature 83 °C. The reported peak allocation was 329,022,464 bytes. This is an evaluation measurement on those inputs. Neither it nor the mixed training times estimate full-pipeline cost, including pretraining, or latency during ordinary interaction.
+
+<!-- page Appendix C   Reproduction | 1.66 | 1.11 -->
+
+## Appendix C   How to reproduce the checks
+
+### C.1   From the public release
+
+Extract the companion archive and work from its root. Use CPython 3.13 with assertions enabled. Every command checks the exact input set and both the Git blob identifiers and SHA-256 file digests against the pinned manifest. The first command checks source integrity [@prepro]. The second is a short public reconstruction using the standard library.
+
+::code python -I -B verify.py source
+
+::code python -I -B verify.py brief
+
+The brief path reconstructs the main scores, audits the timing and width certificates, checks the matched course and compares numerical display data to the public tables. The next command adds the matching and assignment validation, checks the available calibration status and repeats scoring and verification in reverse order. It needs no private data.
+
+::code python -I -B verify.py check
+
+For the original historical public scorers and numerical control tests, use the scientific Python environment specified in the archive. The trainer imports include tokenizers. The command does not need a GPU or a trained checkpoint.
+
+::code python -I -B verify.py all
+
+The last command still begins at public measurements. A successful return tests data reduction, coverage and the programmed objectives rather than the execution of a 52M forward pass. In particular, hashes link exact files across stages but cannot prove the provenance of an unpublished weight tensor.
+
+<!-- page Appendix C   Independent audit | 1.85 | 1.12 -->
+
+## C.2   Auditing a result without trusting the optimiser
+
+To check Implied start 2, select the 270 Trace rows of the complete alphabet table for that endpoint and decode the complete field. For each history obtain the service from the second reserved cell. Enumerate the 23 origins and store the inverse of the destination map. The following calculation uses the raw stopped table only.
+
+**Range.** Count unique station values in each row after removing failure codes. Sum across rows. Verify the histogram in Table 8 and the ceiling 362. For the actual-route result instead check whether the stored destination occurs in each row. Adjacent histories are twins and both have to succeed. The result is one attainable destination on an individual real trip, no attainable pair.
+
+**Common assignment.** For every valid output of each supplied letter increment the cell indexed by the inverse origin and supplied letter. The diagonal sums to 274. Check (35) on all 529 matrix entries, verify the supplied permutation and check (36). The maximum is 310. Regrouping by service gives 349. Regrouping by opening gives 361.
+
+**Width.** At pooled 80%, test the 529 entries against 216. Each retained edge must meet the reported cover. Recount the qualifying edges on the given permutation and check the matching and cover sizes agree. The optimum is zero.
+
+**Sensitivity.** The included tests enumerate short rows with failure symbols and small assignment instances. They reject inconsistent matrices, altered upper certificates and corrupted coverage proofs. The corroborating programs share archived outcomes. They are checks of the mathematics and code, not independent data collections.
+
+<!-- page Appendix C   Private boundaries | 1.96 | 1.14 -->
+
+## C.3   What regenerating the writer would require
+
+Reproducing the underlying checkpoints requires the complete project revision, its private original Combined weights, tokenizer, historical training and evaluation records, approved auxiliary sources and deterministic GPU environment. These are not in the article package. The archive documents the commands and required inputs instead of promising end-to-end public reproduction.
+
+With those materials, use the study directory and the workspace configuration recorded in the original protocols. Read INPUTS as the historical source root and TRIALS as a dedicated output root. The existing body of results must be preserved. Verify the 32,000-step parent, course fingerprints, earlier exams and resume checks first. One example for the first original endpoint is
+
+::code python -I -B milepost.py INPUTS TRIALS 1 named check pre fit exam repeat
+
+Repeat for Implied and the other starts using the same historical programs. Verify CABSHIFT, INKVEIL and their symbolic regrades before the new sweep. The INKRELAY commands and reversed replay are listed in the execution record [@rel2]. REPLYSEAL uses only public tables [@seal2]. The supervised procedure has its own stops and must preserve the construction failures [@fstop].
+
+The SPURTRACK order is Agree then Vary on the first and third starts and the reverse on the second. The procedures for checking the course and charging cumulative time are in the archive [@spc]. There is no weight sharing between the descendants beyond the matched starting parent. The independent public export check compares 1,620 augmented histories. The aggregate scores of training and testing never enter the ordinary next-answer input.
+
+<!-- page Appendix C   Disclosure | 1.96 | 1.14 -->
+
+## C.4   Evidence timeline and responsibility
+
+**What was known.** The original first two MILEPOST starts and the initial state interventions motivated these questions. The early Git archive contains the descriptions and initial results together [@mileold, @cabold, @inkold]. It does not independently timestamp every original decision before the first observation. The complete alphabet calculation and the timing analyses have separate designs and frozen implementations committed before their new sweeps [@rel, @rel2, @seal, @seal2]. The remaining historical fits and failed calibrations are included. The matched mixed-lesson course has its own prospective protocol [@sp].
+
+**Dependencies.** The article and its symbolic companion reuse the same railway and parts of the scoring apparatus. Neither should be pooled as an independent replication of the other. All new evaluation conversations here were synthetic. No human participant study, owner conversation, typed desktop action or uploaded checkpoint contributed evidence. No inference is made about subjective experience.
+
+**Limitations of review.** The scripts check arithmetic and the correspondence between released records and manuscript displays. The literature comparison, interpretation, independent scientific assessment and verification of the unshared parent remain matters for human review.
+
+**Preparation and responsibility.** OpenAI Codex assisted with experiments, implementation, analysis, literature search, figures and writing. Human authorship and affiliations are pending. Before submission the authors must verify claims and priority, state contributions, funding and conflicts, confirm redistribution conditions and apply the selected venue's rules on assisted writing and overlapping work.
+
+<!-- page References    1–10 | 1.6 | 1 -->
+
+## References
+
+::refs 1-10
+
+<!-- page References    11–20 | 1.47 | 1 -->
+
+## References, continued
+
+::refs 11-20
+
+<!-- page References    21–30 | 1.73 | 1 -->
+
+## References, continued
+
+::refs 21-30
+
+<!-- page References    31–40 | 1.99 | 1 -->
+
+## References, continued
+
+::refs 31-40
+
+<!-- page References    41–50 | 1.99 | 1 -->
+
+## References, continued
+
+::refs 41-50
+
+<!-- page References    51–60 | 2.12 | 1 -->
+
+## References, continued
+
+::refs 51-60
+
+<!-- page References    61–70 | 2.12 | 1 -->
+
+## References, continued
+
+::refs 61-70
+
+<!-- page References    71–78 | 2.39 | 1 -->
+
+## References, continued
+
+::refs 71-78

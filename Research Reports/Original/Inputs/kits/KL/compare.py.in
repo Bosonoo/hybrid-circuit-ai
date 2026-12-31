@@ -1,0 +1,37 @@
+"""Compare every short-paper exhibit with the full parent editions offline."""
+from pathlib import Path
+from hashlib import sha256
+from zipfile import ZipFile
+import json,sys
+base=Path(__file__).resolve().parent
+root=Path(sys.argv[1]) if len(sys.argv)>1 else base.parent
+if not __debug__:raise SystemExit("Use normal Python with assertions")
+parents=json.loads((base/'parents.json').read_bytes())
+for short,entry in parents.items():
+    letter=entry['record']
+    common=base/'manuscript'/short
+    source=root/entry['archive']
+    assert sha256(source.read_bytes()).hexdigest()==entry['sha256']
+    with ZipFile(source)as z:
+        raw=lambda key:z.read(source.stem+'/manuscript/'+letter+'/'+key+'.json')
+        originals=json.loads(raw('figures'))
+        cites=json.loads(raw('references'))
+        assert json.loads(raw('paper'))['commit']==json.loads((common/'paper.json').read_bytes())['commit']
+        view=json.loads((common/'figures.json').read_bytes())
+        refs=json.loads((common/'references.json').read_bytes())
+        for k,row in view.items():
+            if short=='K' and k=='recoveryband':
+                assert row['series']==originals['primary']['data']
+                continue
+            old=originals[k]
+            assert set(row)==set(old)
+            for name,v in row.items():
+                if name=='number' or (short=='K' and k=='primary' and name=='note'):continue
+                if short=='L' and k=='growth' and name=='caption':v=v.replace('(10)','(11)')
+                assert old[name]==v,(k,name)
+        for k,v in refs.items():
+            if short=='K' and k=='liuco':
+                assert v['url']=='https://arxiv.org/abs/2605.18022v1'
+            else:
+                assert cites[k]==v,(short,k)
+        print(letter,len(view),'exhibits checked,',len(refs),'references cross-indexed')

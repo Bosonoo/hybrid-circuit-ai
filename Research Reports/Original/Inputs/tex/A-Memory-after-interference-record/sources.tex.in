@@ -1,0 +1,89 @@
+\begingroup\small\raggedright
+
+\begin{thebibliography}{99}
+
+\bibitem{ntm} Alex Graves, Greg Wayne, Ivo Danihelka (2014). Neural Turing Machines. \emph{arXiv 1410.5401v2 (preprint)}. \href{https://arxiv.org/abs/1410.5401v2}{arXiv 1410.5401v2}.
+
+\bibitem{dnc} A. Graves, G. Wayne, M. Reynolds, T. Harley, I. Danihelka, A. Grabska-Barwińska, S. G. Colmenarejo, E. Grefenstette, T. Ramalho, J. Agapiou, A. P. Badia, K. M. Hermann, Y. Zwols, G. Ostrovski, A. Cain, H. King, C. Summerfield, P. Blunsom, K. Kavukcuoglu, D. Hassabis (2016). Hybrid computing using a neural network with dynamic external memory. \emph{Nature 538(7626), 471–476}. \href{https://doi.org/10.1038/nature20101}{doi\enspace 10.1038/nature20101}.
+
+\bibitem{schlag} I. Schlag, K. Irie, J. Schmidhuber (2021). Linear Transformers Are Secretly Fast Weight Programmers. \emph{Proceedings of the 38th International Conference on Machine Learning, PMLR 139, 9355–9366}. \href{https://proceedings.mlr.press/v139/schlag21a.html}{Source}.
+
+\bibitem{source} Hybrid Circuit AI Research Archive (2026). DOVETAIL and FOOTHOLD. Architecture, spelling feasibility and bank exchanges. \emph{Historical study, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/FOOTHOLD.md}{Archived source}.
+
+\bibitem{dem} D. Demeter, G. Kimmel, D. Downey (2020). Stolen Probability: A Structural Weakness of Neural Language Models. \emph{Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, 2191–2197}. \href{https://doi.org/10.18653/v1/2020.acl-main.198}{doi\enspace 10.18653/v1/2020.acl-main.198}.
+
+\bibitem{gri} A. Grivas, N. Bogoychev, A. Lopez (2022). Low-Rank Softmax Can Have Unargmaxable Classes in Theory but Rarely in Practice. \emph{Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics, Vol. 1, 6738–6758}. \href{https://doi.org/10.18653/v1/2022.acl-long.465}{doi\enspace 10.18653/v1/2022.acl-long.465}.
+
+\bibitem{gri2} A. Grivas, A. Vergari, A. Lopez (2024). Taming the Sigmoid Bottleneck: Provably Argmaxable Sparse Multi-Label Classification. \emph{Proceedings of the AAAI Conference on Artificial Intelligence 38(11), 12208–12216}. \href{https://doi.org/10.1609/aaai.v38i11.29110}{doi\enspace 10.1609/aaai.v38i11.29110}.
+
+\bibitem{hong} Mingi Hong (2026). Certifying Multiple Instance Learning under Sparse Attention Score Perturbations. \emph{arXiv 2612.40613v2 (preprint)}. \href{https://arxiv.org/abs/2612.40613v2}{arXiv 2612.40613v2}.
+
+\bibitem{rob} T. D. Chuong, V. Jeyakumar (2017). An Exact Formula for Radius of Robust Feasibility of Uncertain Linear Programs. \emph{Journal of Optimization Theory and Applications 173(1), 203–226}. \href{https://doi.org/10.1007/s10957-017-1067-6}{doi\enspace 10.1007/s10957-017-1067-6}.
+
+\bibitem{gob} M. A. Goberna, V. Jeyakumar, G. Li, J. Vicente-Pérez (2022). The radius of robust feasibility of uncertain mathematical programs: A Survey and recent developments. \emph{European Journal of Operational Research 296(3), 749–763}. \href{https://doi.org/10.1016/j.ejor.2021.04.035}{doi\enspace 10.1016/j.ejor.2021.04.035}.
+
+\bibitem{pe} J. Peña (2000). Understanding the Geometry of Infeasible Perturbations of a Conic Linear System. \emph{SIAM Journal on Optimization 10(2), 534–550}. \href{https://doi.org/10.1137/s1052623497323674}{doi\enspace 10.1137/s1052623497323674}.
+
+\bibitem{lew} A. S. Lewis (2004). The Structured Distance to Ill-Posedness for Conic Systems. \emph{Mathematics of Operations Research 29(4), 776–785}. \href{https://doi.org/10.1287/moor.1040.0104}{doi\enspace 10.1287/moor.1040.0104}.
+
+\bibitem{goyal} D. Bertsimas, V. Goyal, B. Y. Lu (2015). A tight characterization of the performance of static solutions in two-stage adjustable robust linear optimization. \emph{Mathematical Programming 150(2), 281–319}. \href{https://doi.org/10.1007/s10107-014-0768-y}{doi\enspace 10.1007/s10107-014-0768-y}.
+
+\bibitem{conw} A. Marandi, D. den Hertog (2018). When are static and adjustable robust optimization problems with constraint-wise uncertainty equivalent? \emph{Mathematical Programming 170(2), 555–568}. \href{https://doi.org/10.1007/s10107-017-1166-z}{doi\enspace 10.1007/s10107-017-1166-z}.
+
+\bibitem{jia} R. Jia, P. Liang (2017). Adversarial Examples for Evaluating Reading Comprehension Systems. \emph{Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, 2021–2031}. \href{https://doi.org/10.18653/v1/d17-1215}{doi\enspace 10.18653/v1/d17-1215}.
+
+\bibitem{chan} Alvin Chan, Lei Ma, Felix Juefei-Xu, Xiaofei Xie, Yang Liu, Yew Soon Ong (2018). Metamorphic Relation Based Adversarial Attacks on Differentiable Neural Computer. \emph{arXiv 1809.02444v1 (preprint)}. \href{https://arxiv.org/abs/1809.02444v1}{arXiv 1809.02444v1}.
+
+\bibitem{wei} N. Wei, P. Zhang (2024). Adjustability in robust linear optimization. \emph{Mathematical Programming 208(1–2), 581–628}. \href{https://doi.org/10.1007/s10107-023-02049-w}{doi\enspace 10.1007/s10107-023-02049-w}.
+
+\bibitem{trial} Hybrid Circuit AI Research Archive (2026). Timing of memory reads. Study index and computational experiments. \emph{Source and measurements, Bosonoo/hybrid-circuit-ai, revision b890419cf339}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/b890419cf339771677f0e8a76f9efda459922555/shared_board/chatgpt/circuit_v2/PAPER_STUDIES.md}{Archived source}.
+
+\bibitem{sion} M. Sion (1958). On general minimax theorems. \emph{Pacific Journal of Mathematics 8(1), 171–176}. \href{https://doi.org/10.2140/pjm.1958.8.171}{doi\enspace 10.2140/pjm.1958.8.171}.
+
+\bibitem{charnes} A. Charnes, W. W. Cooper (1962). Programming with linear fractional functionals. \emph{Naval Research Logistics Quarterly 9(3–4), 181–186}. \href{https://doi.org/10.1002/nav.3800090303}{doi\enspace 10.1002/nav.3800090303}.
+
+\bibitem{lovasz} L. Lovász (1975). On the ratio of optimal integral and fractional covers. \emph{Discrete Mathematics 13(4), 383–390}. \href{https://doi.org/10.1016/0012-365x(75)90058-8}{doi\enspace 10.1016/0012-365x(75)90058-8}.
+
+\bibitem{torch} A. Paszke, S. Gross, F. Massa, A. Lerer, J. Bradbury, G. Chanan, T. Killeen, Z. Lin, N. Gimelshein, L. Antiga, A. Desmaison, A. Kopf, E. Yang, Z. DeVito, M. Raison, A. Tejani, S. Chilamkurthy, B. Steiner, L. Fang, J. Bai, S. Chintala (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. \emph{Advances in Neural Information Processing Systems 32}. \href{https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html}{Source}.
+
+\bibitem{adamw} Ilya Loshchilov, Frank Hutter (2019). Decoupled Weight Decay Regularization. \emph{arXiv 1711.05101v3 (preprint)}. \href{https://arxiv.org/abs/1711.05101v3}{arXiv 1711.05101v3}.
+
+\bibitem{apple} D. L. Applegate, W. Cook, S. Dash, D. G. Espinoza (2007). Exact solutions to linear programming problems. \emph{Operations Research Letters 35(6), 693–699}. \href{https://doi.org/10.1016/j.orl.2006.12.010}{doi\enspace 10.1016/j.orl.2006.12.010}.
+
+\bibitem{bareiss} E. H. Bareiss (1968). Sylvester’s identity and multistep integer-preserving Gaussian elimination. \emph{Mathematics of Computation 22(103), 565–578}. \href{https://doi.org/10.1090/s0025-5718-1968-0226829-0}{doi\enspace 10.1090/s0025-5718-1968-0226829-0}.
+
+\bibitem{bland} R. G. Bland (1977). New Finite Pivoting Rules for the Simplex Method. \emph{Mathematics of Operations Research 2(2), 103–107}. \href{https://doi.org/10.1287/moor.2.2.103}{doi\enspace 10.1287/moor.2.2.103}.
+
+\bibitem{sr} Hybrid Circuit AI Research Archive (2026). SPELLRANGE. Search over dictionaries and exact extremal witnesses. \emph{Source and measurements, Bosonoo/hybrid-circuit-ai, revision df76ee56a87e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/df76ee56a87e2c4618b118c2cc4f50adf4ee3f1e/shared_board/chatgpt/circuit_v2/SPELLRANGE.md}{Archived source}.
+
+\bibitem{cn} Hybrid Circuit AI Research Archive (2026). COUNTERNAMES. Crossed interruptions and held name substitutions. \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision df76ee56a87e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/df76ee56a87e2c4618b118c2cc4f50adf4ee3f1e/shared_board/chatgpt/circuit_v2/COUNTERNAMES.md}{Archived source}.
+
+\bibitem{sh} Hybrid Circuit AI Research Archive (2026). SOURCEHULL. Restrictions imposed by the first message. \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision a74b84279cc0}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/a74b84279cc0f43a84982ca028a6ccf202072856/shared_board/chatgpt/circuit_v2/SOURCEHULL.md}{Archived source}.
+
+\bibitem{dd} K. Fukuda, A. Prodon (1996). Double description method revisited. \emph{Combinatorics and Computer Science, LNCS 1120, 91–111. Springer}. \href{https://doi.org/10.1007/3-540-61576-8_77}{doi\enspace 10.1007/3-540-61576-8\_77}.
+
+\bibitem{br} Hybrid Circuit AI Research Archive (2026). BUDGETREAD. Sharp positive-margin frontier and control at the boundary. \emph{Protocol, clarification and solver, Bosonoo/hybrid-circuit-ai, revision 997f2e569d7f}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/997f2e569d7f00b5926fb683c9f67defbc28cbc1/shared_board/chatgpt/circuit_v2/BUDGETREAD.md}{Archived source}.
+
+\bibitem{rb} Hybrid Circuit AI Research Archive (2026). ROWBUDGET. Minimum row counts and rational certificates under a margin constraint. \emph{Study and proof checker, Bosonoo/hybrid-circuit-ai, revision 14572812fdd0}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/14572812fdd0021a9449c0d1d61a6973d8bd8e6b/shared_board/chatgpt/circuit_v2/ROWBUDGET.md}{Archived source}.
+
+\bibitem{loss} Hybrid Circuit AI Research Archive (2026). LOSSPACK. Prediction and packing bound for continuous optimization. \emph{Prospective follow-up, Bosonoo/hybrid-circuit-ai, revision 5cca24536e6e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/5cca24536e6ee97911fa686d2df5479a3dc1ef40/shared_board/chatgpt/circuit_v2/LOSSPACK.md}{Archived source}.
+
+\bibitem{awp} P. Awasthi, V. Goyal, B. Y. Lu (2019). On the adaptivity gap in two-stage robust linear optimization under uncertain packing constraints. \emph{Mathematical Programming 173(1–2), 313–352}. \href{https://doi.org/10.1007/s10107-017-1222-8}{doi\enspace 10.1007/s10107-017-1222-8}.
+
+\bibitem{invp} H. Berthold, T. Heller, T. Seidel (2024). A unified approach to inverse robust optimization problems. \emph{Mathematical Methods of Operations Research 99(1–2), 115–139}. \href{https://doi.org/10.1007/s00186-023-00844-x}{doi\enspace 10.1007/s00186-023-00844-x}.
+
+\bibitem{gc} Hybrid Circuit AI Research Archive (2026). GAPCURVE. Single-position limit and certificates for the remaining cases. \emph{Retrospective analysis and verifier, Bosonoo/hybrid-circuit-ai, revision c45b2ffb1f79}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/c45b2ffb1f798758114cc9f080000d0f12195a87/shared_board/chatgpt/circuit_v2/GAPCURVE.md}{Archived source}.
+
+\bibitem{ar} Hybrid Circuit AI Research Archive (2026). ALLRIVAL. When every interfering word changes every symbol. \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision 8113ff51df7d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/8113ff51df7da659c9f93f2c1b9a53ead530b724/shared_board/chatgpt/circuit_v2/ALLRIVAL.md}{Archived source}.
+
+\bibitem{ard} Hybrid Circuit AI Research Archive (2026). Sharp upper bounds when every position changes. \emph{Proof and executable checks, Bosonoo/hybrid-circuit-ai, revision 5ab0a6203917}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/5ab0a6203917470cfac200e1e42903f79e3b0ba7/shared_board/chatgpt/circuit_v2/ALLRIVAL_PROOF.md}{Archived source}.
+
+\bibitem{rsl} Hybrid Circuit AI Research Archive (2026). ROWSLICE. A matching criterion and row complexity for a fixed alphabet. \emph{Companion proof, Bosonoo/hybrid-circuit-ai, revision cd8ed818ed5d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cd8ed818ed5db649802d44ef4433d044612947b7/shared_board/chatgpt/circuit_v2/ROWSLICE_PROOF.md}{Archived source}.
+
+\bibitem{sf} Hybrid Circuit AI Research Archive (2026). SAMEFLOOR. Fixed inputs, measured margins. \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision dd5067439174}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/dd5067439174b082a18fd0074479a6f95fc39e9d/shared_board/chatgpt/circuit_v2/SAMEFLOOR.md}{Archived source}.
+
+\bibitem{sfd} Hybrid Circuit AI Research Archive (2026). SAMEFLOOR. Matched bounds on trained banks. \emph{Replication and measurements, Bosonoo/hybrid-circuit-ai, revision 985f0a60159d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/985f0a60159d0b33076aff0a5222036f2f3bd4a9/shared_board/chatgpt/circuit_v2/SAMEFLOOR.md}{Archived source}.
+
+\end{thebibliography}
+
+\endgroup

@@ -1,0 +1,141 @@
+{\noindent\fontsize{11.7}{15.5}\selectfont Start with \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/W-Recombining-states/W-Recombining-states.pdf}{W, on recovering exceptions}. The experiment tests whether successful recall demonstrates that the model can apply a rule. A recurrent network can return the particular wrong answer it was taught when we combine parts of two unfamiliar states. The same network can be poor at answering new questions governed by the rule.\par}
+
+\par\medskip\noindent\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{accent!6}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\small\raggedright
+\textbf{Editorial recommendation}\par\smallskip
+Prepare W as one experimental submission. Ask a discrete geometer to review \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/T-Additive-scores/T-Additive-scores.pdf}{T, on winners of three interventions}, independently. Keep \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/Q-Joint-feedback/Q-Joint-feedback.pdf}{Q} and \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/S-Decision-margins/S-Decision-margins.pdf}{S} together for a possible later submission. The strongest claim in each case concerns a precise test or bound.\par\smallskip
+\end{minipage}}\par\endgroup\medskip
+
+The experimental networks each have 22,144 parameters. See page 4 for the separate results on the large writer.
+
+\subsection*{How the evidence changes the claim}
+
+\par\smallskip\noindent{\sffamily\bfseries\color{accent}8–13\enspace of 23}\quad In each of nine comparisons across three fresh training tables, the paired networks recovered a fixed subset of conflicting answers under \textbf{every permitted source assignment}. All nine beat the best result attainable by any of 35 controls. Each pair jointly solved at most two of 114 new questions. Removing opportunities to copy eliminated the fixed-set advantage.
+
+\par\smallskip\noindent{\sffamily\bfseries\color{accent}6 of 9\enspace earlier test}\quad With edited labels arranged in groups of four, the stronger prediction required a full group to succeed on every assignment in every fit. Three fits broke that prediction. Counting the best assignment alone would hide the failure.
+
+\par\smallskip\noindent{\sffamily\bfseries\color{accent}9 of 9\enspace later test}\quad The later test compared the \textbf{fraction} of assignments that worked. On three new tables and three starts each, the main split beat 43 alternatives even with an additional exclusion for all eight decisions. This finding answers a different question. It leaves the earlier failure intact.
+
+{\small\noindent\color{secondary} The set contains 21 texts, including shorter versions, supporting studies and a superseded draft. The same examples, models and ideas recur. A reader should count independent training tables and distinct mathematical statements, never the number of files.\par}
+
+\href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/README.md}{Open the collection} \textperiodcentered{} \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/Original/Lead-paper/W-Explore.html}{Inspect worked examples} \textperiodcentered{} \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/Publication-review/Publication-review.pdf}{Print edition}
+
+\clearpage\section{What would make W original?}
+
+{\noindent\fontsize{11.7}{15.5}\selectfont Two accounts can agree on the answer and disagree about how it arose. The proposed contribution is a way to rule out particular explanations while keeping failed predictions in view.\par}
+
+\subsection*{What other researchers have already shown}
+
+\href{https://proceedings.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html}{Geiger et al.} tested causal explanations by swapping internal representations. \href{https://arxiv.org/abs/2608.15809v1}{Shan} transferred input-specific differences between operations in finite domains. \href{https://doi.org/10.18653/v1/2025.emnlp-main.437}{Du et al.} showed that retrieving noisy labels can depend on the same computations used for reasoning. Recovering a memorised answer by intervening is therefore too broad a claim of originality.
+
+\subsection*{What to put before a reviewer}
+
+\begin{enumerate}
+  \item \textbf{Two conflicting training histories.} The paired networks study the same questions and disagree on selected answers. One test changes four answers together so every two-way count stays the same. A correct unedited calculation fails on the edited locations. Each network has to produce the exception from its own version.
+  \item \textbf{One assignment shared throughout.} Fix a legal matching of sources before counting success. Compare the intersection across matchings, the worst count, the best count and the proportion that complete a whole rectangle. Different questions can fail on different matchings. Testing only a favourable matching changes the conclusion.
+  \item \textbf{One rival can rule out a large class of explanations.} At each of eight decisions, some rival equals or beats the taught answer on both intact sources. Applying the same nondecreasing function to every label cannot make that answer win outright. The rival may differ between decisions. The underlying dominance principle is established in \href{https://doi.org/10.1145/3406113}{earlier work on monotone rankings}.
+\end{enumerate}
+
+\par\medskip\noindent\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{accent!6}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\small\raggedright
+\textbf{The narrow finding}\par\smallskip
+Even under the eight exclusions, 2.84\% to 51.88\% of the permitted assignments recovered at least one full rectangle in the fresh tests. These percentages describe finite sets of matchings. The study does not estimate how often a writer chooses a useful reminder on its own.\par\smallskip
+\end{minipage}}\par\endgroup\medskip
+
+{\small\noindent\color{secondary} The closest challenge would be a prior experiment combining contradictory histories, simultaneous constraints on the sources and this test against each intact pair. An equivalent test with other terminology also counts. Off-distribution recombinations remain an alternative interpretation. See \href{https://arxiv.org/abs/2511.04638v5}{Grant et al.} and \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/W-Recombining-states/W-Recombining-states.pdf}{W \S{}\S{}10–12}.\par}
+
+\clearpage\section{Two mathematical claims to challenge}
+
+{\noindent\fontsize{11.7}{15.5}\selectfont Ask for a counterexample or an earlier theorem that implies the precise result. Distinguish an exact bound from a computational confirmation in selected sizes.\par}
+
+\subsection*{How many assignments expose an inconsistency?}
+
+In the observed tests, we removed complete patterns before asking whether a fixed ordering could explain the remaining successes. Of 9,504 records, 124 contained a cycle. All 124 had witnesses using just two assignments. The records include repeated uses of the same fitted networks.
+
+That short explanation need not exist in general. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/W-Recombining-states/W-Recombining-states.pdf}{Appendix D of W} treats a related design with \emph{n} labels per role, all unequal opposite pairs allowed and arbitrary local success tables. Whenever a witness exists, at most \textbf{2\emph{n} whole assignments} suffice. There are tables requiring that many. The extremal example is synthetic. The bound has different hypotheses from the empirical study.
+
+{\small\noindent\color{secondary} Compare \href{https://doi.org/10.1006/jmps.1999.1285}{Fishburn} on cancellation lengths, \href{https://www.petercaradonna.com/files/rank.pdf}{Caradonna} on forced cycles and \href{https://doi.org/10.1137/1.9781611977554.ch83}{Fomin et al.} on costs attached to cycles. Check whether an earlier reduction also counts entire assignments after the specified deletion. The \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7354736f4d064e11e5c99bdec8a692cb3d2ab9/shared_board/chatgpt/circuit_v2/TWOMATCH_LIMIT.md}{argument and small-case checks} should be reviewed separately.\par}
+
+\subsection*{Which winner patterns require interactions?}
+
+\href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/T-Additive-scores/T-Additive-scores.pdf}{T} asks whether one affine score for each label could produce observed winners. Of the 4,140 partitions of the eight settings of three binary switches, 2,674 work. Five minimal forbidden patterns also cover incomplete observations. For at most eight distinct binary points, feasibility is equivalent to successively separating one entire label class from the rest with a hyperplane. Nine points suffice to break the equivalence.
+
+\href{https://www.jmlr.org/papers/v26/24-1516.html}{Chen and Muñoz Ewald} use sequential separability to construct networks. The test for priority is the small binary equivalence, the obstruction list and the sharp point cutoff. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7354736f4d064e11e5c99bdec8a692cb3d2ab9/shared_board/chatgpt/circuit_v2/CUBELABEL_PROOF.md}{Review the finite reduction} before relying on the enumeration.
+
+\par\medskip\noindent\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{accent!6}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\small\raggedright
+\textbf{Limit on interpretation}\par\smallskip
+Success provides a possible affine explanation of the winners. The actual numerical scores can still have interactions. The same caution applies to the example drawn from the feedback study.\par\smallskip
+\end{minipage}}\par\endgroup\medskip
+
+\clearpage\section{What changes in the larger writer?}
+
+{\noindent\fontsize{11.7}{15.5}\selectfont The most directly relevant result for the 52-million-parameter companion is a limitation. A field with 23 distinguishable stored replies can have much less influence on what the writer says next.\par}
+
+\subsection*{Six writer endpoints, one restricted change}
+
+In \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/P-Reply-traces/P-Reply-traces.pdf}{P} we hold the rest of the state fixed, exchange the earlier reply trace and require the answer to the next question to end correctly. Across 270 histories per endpoint, one history reaches at most four of 23 required destinations. Even granting a fresh code assignment for each history yields only 272–362 of 6,210 answers per endpoint. Giving the origin explicitly and clearing the field yields 5,550–6,201.
+
+The limited result is useful for engineering. Test how the response uses a memory before adding capacity. The ceiling holds for the recorded alternatives and decoder. The six endpoints reuse histories. The public kit verifies the saved measurements. The original large trained states stay private.
+
+\subsection*{Paired pathways on a smaller model}
+
+\href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/Q-Joint-feedback/Q-Joint-feedback.pdf}{Q} separates two opportunities for an answer to matter. It enters the circuit as the model emits it and can be read again later. Of 1,044 pairs, 776 first passed all ordinary checks. Changing both pathways succeeded in 754 of these pairs. Changing only the delayed trace succeeded in 173. Two fits missed the registered interaction target.
+
+In 84 of those 754 successful pairs, at least one required decision is impossible using \emph{any} linear combination of the three measured response vectors, even choosing the coefficients knowing the correct answer. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/S-Decision-margins/S-Decision-margins.pdf}{S} measures how far outside that span one must go. For 94 primary decisions the median required fraction of squared length rises from 0.165\% for a win to 32.707\% for the observed minimum lead and 74.819\% for all the measured leads.
+
+\par\medskip\noindent\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{accent!6}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\small\raggedright
+\textbf{What could warrant a second experimental paper}\par\smallskip
+\href{https://arxiv.org/abs/2606.27510v2}{Vaidyanathan et al.} already study interacting intervention paths. \href{https://aclanthology.org/2022.acl-long.465/}{Grivas et al.} study outputs a class can never win. Our proposed distinction is a question-specific restriction with a working full readout, plus the margin cost of leaving it. Review Q and S as one analysis.\par\smallskip
+\end{minipage}}\par\endgroup\medskip
+
+\clearpage\section{How to use the other reports}
+
+{\noindent\fontsize{11.7}{15.5}\selectfont Several engineering questions led to mathematical problems. Keep the assumptions with each bound. A theorem for a simplified reader or channel carries no guarantee for the full companion.\par}
+
+\subsection*{One experimental line}
+\noindent{\small\sffamily\bfseries\color{accent}B \textperiodcentered{} K \textperiodcentered{} O\quad U \textperiodcentered{} V \textperiodcentered{} W}\par\nopagebreak
+\noindent \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/K-State-recombination-short/K-State-recombination-short.pdf}{K} condenses \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/B-State-recombination/B-State-recombination.pdf}{B}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/O-Opposed-exceptions/O-Opposed-exceptions.pdf}{O} and \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/U-Exception-recovery/U-Exception-recovery.pdf}{U} continue the question about conflicting training labels. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/V-Matched-counts/V-Matched-counts.pdf}{V} contains the earlier test with equal two-way counts. Cite these as supporting material for W. Disclose that the strongest later tests were chosen in light of prior results.
+
+\subsection*{When delaying a read could help}
+\noindent{\small\sffamily\bfseries\color{accent}A \textperiodcentered{} L \textperiodcentered{} C}\par\nopagebreak
+\noindent \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/L-Memory-read-short/L-Memory-read-short.pdf}{L} summarises \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/A-Memory-after-interference/A-Memory-after-interference.pdf}{A}. One convex mixture must read a whole spelling. Delaying the choice can raise the tolerable replacement fraction by up to 15 percentage points at a single position. Only two of 1,691 initially accessible decisions in six trained readers gained a point or more. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/C-Categorical-memory-size/C-Categorical-memory-size.pdf}{C} asks how many memory rows approach a boundary under restricted dictionaries.
+
+\subsection*{Extremal probability questions}
+\noindent{\small\sffamily\bfseries\color{accent}D \textperiodcentered{} E \textperiodcentered{} N}\par\nopagebreak
+\noindent \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/D-Reverse-Chernoff-bounds/D-Reverse-Chernoff-bounds.pdf}{D} examines the largest ratio between an optimised exponential bound and an actual tail. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/E-Mean-information-threshold/E-Mean-information-threshold.pdf}{E} and \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/N-Between-powers/N-Between-powers.pdf}{N} ask how much entropy a product source can have given a cap on the number of words at or above its probability threshold. Keep the independence, equality and finite-size conditions explicit. Seek a specialist comparison to earlier extremal results.
+
+\subsection*{Tracking and communication}
+\noindent{\small\sffamily\bfseries\color{accent}F \textperiodcentered{} G \textperiodcentered{} H\quad I \ensuremath{\to} M}\par\nopagebreak
+\noindent \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/F-Exchange-with-feedback/F-Exchange-with-feedback.pdf}{F} compares transmission with and without feedback through a noisy weighted mean. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/G-Hidden-token-ranking/G-Hidden-token-ranking.pdf}{G} and \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/H-Decision-margins/H-Decision-margins.pdf}{H} distinguish correct decisions from the lead over a rival while a token moves. They share some learned systems. Use \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research\%20Reports/M-Anonymous-exchange-revised/M-Anonymous-exchange-revised.pdf}{M} for anonymous sites. Draft I remains for revision history only.
+
+{\small\noindent\color{secondary} A theory review should start with the exact quantifiers. Check whether constants apply to a fixed computation or an optimised family, whether an endpoint is attained, and whether the lower bound obeys the same information and noise assumptions as the construction.\par}
+
+\clearpage\section{What to check before submitting}
+
+{\noindent\fontsize{11.7}{15.5}\selectfont The work has a public evidence trail. Authorship, priority, scientific interpretation and the final choice of claims still require human review.\par}
+
+\subsection*{1 Try to remove the novelty claim}
+
+Give the proposed distinction to a reader who studies the closest method. Ask them to supply an equivalent test, a theorem implying the result or a counterexample. Include preprints and adjacent terminology. The \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7354736f4d064e11e5c99bdec8a692cb3d2ab9/shared_board/chatgpt/circuit_v2/PAPER_CLAIMS.md}{claim review} records near matches. The search log records the phrases used to look for precedents. No search can rule out every earlier result. Update the search at submission.
+
+\subsection*{2 Rebuild the strongest example}
+
+Start with the example in W where each target has a rival that equals or beats it on both intact sources. Read the unrounded scores and compare them label by label. Next enumerate a full case, including failed assignments. Compare the fitted-state rebuild and the saved-output check. They address different sources of error. Use the \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7354736f4d064e11e5c99bdec8a692cb3d2ab9/shared_board/chatgpt/circuit_v2/PAPER_REBUILDS.md}{public rebuild record} to determine which steps have actually been repeated.
+
+\subsection*{3 Protect the experimental denominator}
+
+Report each training table, starting state and control, the cutoff used, any predictions written after a prior failure and every exception to a gate. Do not treat assignments from one fixed system as independent samples of newly fitted networks. Before making population claims, reserve additional table families and compare another model under matched conditions.
+
+\subsection*{4 Prepare a single submission}
+
+Choose one main text and identify its companion analyses and prior public releases. Retain the original failures and any corrections. Resolve author names, contributions, competing interests, funding, permissions and venue-specific length or anonymity requirements. Verify every reference against the cited version. Rebuild after editing figures, equations or citations.
+
+\par\medskip\noindent\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{accent!6}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\small\raggedright
+\textbf{Provenance}\par\smallskip
+An OpenAI coding assistant helped design and run experiments, analyse results, research earlier work and draft the texts. Retain an accurate disclosure. No submission is recorded in this collection. It contains no private checkpoints, owner transcripts, third-party training sets or live desktop captures.\par\smallskip
+\end{minipage}}\par\endgroup\medskip
+
+{\small\noindent\color{secondary} Evidence revision \href{https://github.com/Bosonoo/hybrid-circuit-ai/commit/cb7354736f4d064e11e5c99bdec8a692cb3d2ab9}{cb7354736f4d} \textperiodcentered{} \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7354736f4d064e11e5c99bdec8a692cb3d2ab9/shared_board/chatgpt/circuit_v2/PAPER_TRAIL.md}{Version audit} \textperiodcentered{} \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7354736f4d064e11e5c99bdec8a692cb3d2ab9/shared_board/chatgpt/circuit_v2/PAPER_SCOPE.md}{Review scope} \textperiodcentered{} \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7354736f4d064e11e5c99bdec8a692cb3d2ab9/shared_board/chatgpt/circuit_v2/PAPER_RECOMBINATION.md}{W reproduction}\par}

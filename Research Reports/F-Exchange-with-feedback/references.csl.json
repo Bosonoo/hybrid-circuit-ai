@@ -1,0 +1,1386 @@
+[
+  {
+    "id": "basis",
+    "type": "document",
+    "title": "FLYSTITCH. Local state exchange experiments",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/FLYSTITCH.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Experimental context, commit 492a6f1653cbeab7e9f7a8db465e4c29f07122b9",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "492a6f1653cbeab7e9f7a8db465e4c29f07122b9",
+    "genre": "Research record"
+  },
+  {
+    "id": "sha",
+    "type": "article-journal",
+    "title": "The zero error capacity of a noisy channel",
+    "author": [
+      {
+        "family": "Shannon",
+        "given": "Claude E."
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.1956.1056798",
+    "issued": {
+      "date-parts": [
+        [
+          1956
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.1956.1056798",
+    "volume": "2",
+    "issue": "3",
+    "container-title": "IRE Transactions on Information Theory",
+    "page": "8-19"
+  },
+  {
+    "id": "jam",
+    "type": "paper-conference",
+    "title": "Zero-Error Communication over Adversarial MACs",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yihan"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/isit45174.2021.9518113",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1109/isit45174.2021.9518113",
+    "container-title": "2021 IEEE International Symposium on Information Theory (ISIT)",
+    "page": "2072-2077"
+  },
+  {
+    "id": "wit",
+    "type": "article-journal",
+    "title": "The zero-error side information problem and chromatic numbers (Corresp.)",
+    "author": [
+      {
+        "family": "Witsenhausen",
+        "given": "H. S."
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.1976.1055607",
+    "issued": {
+      "date-parts": [
+        [
+          1976
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.1976.1055607",
+    "volume": "22",
+    "issue": "5",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "592-593"
+  },
+  {
+    "id": "ind",
+    "type": "paper-conference",
+    "title": "Index Coding with Side Information",
+    "author": [
+      {
+        "family": "Bar-Yossef",
+        "given": "Ziv"
+      },
+      {
+        "family": "Birk",
+        "given": "Yitzhak"
+      },
+      {
+        "family": "Jayram",
+        "given": "T. S."
+      },
+      {
+        "family": "Kol",
+        "given": "Tomer"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/focs.2006.42",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.1109/focs.2006.42",
+    "container-title": "2006 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS'06)",
+    "page": "197-206"
+  },
+  {
+    "id": "shan2",
+    "type": "paper-conference",
+    "title": "Two-Way Communication Channels",
+    "author": [
+      {
+        "family": "Shannon",
+        "given": "Claude E."
+      }
+    ],
+    "URL": "https://digicoll.lib.berkeley.edu/record/112910/files/math_s4_v1_article-31.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1961
+        ]
+      ]
+    },
+    "volume": "1",
+    "container-title": "Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability",
+    "page": "611-644"
+  },
+  {
+    "id": "hkm",
+    "type": "article-journal",
+    "title": "On the Non-Adaptive Zero-Error Capacity of the Discrete Memoryless Two-Way Channel",
+    "author": [
+      {
+        "family": "Gu",
+        "given": "Yujie"
+      },
+      {
+        "family": "Shayevitz",
+        "given": "Ofer"
+      }
+    ],
+    "URL": "https://doi.org/10.3390/e23111518",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.3390/e23111518",
+    "volume": "23",
+    "issue": "11",
+    "container-title": "Entropy",
+    "page": "1518"
+  },
+  {
+    "id": "comp",
+    "type": "article-journal",
+    "title": "Some Results on Distributed Source Coding for Interactive Function Computation",
+    "author": [
+      {
+        "family": "Ma",
+        "given": "Nan"
+      },
+      {
+        "family": "Ishwar",
+        "given": "Prakash"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.2011.2161916",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.2011.2161916",
+    "volume": "57",
+    "issue": "9",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "6180-6195"
+  },
+  {
+    "id": "rvr",
+    "type": "article-journal",
+    "title": "Function Computation Through a Bidirectional Relay",
+    "author": [
+      {
+        "family": "Ravi",
+        "given": "Jithin"
+      },
+      {
+        "family": "Dey",
+        "given": "Bikash Kumar"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.2018.2884490",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.2018.2884490",
+    "volume": "65",
+    "issue": "2",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "902-916"
+  },
+  {
+    "id": "rel",
+    "type": "article-journal",
+    "title": "Joint Physical Layer Coding and Network Coding for Bidirectional Relaying",
+    "author": [
+      {
+        "family": "Wilson",
+        "given": "Makesh Pravin"
+      },
+      {
+        "family": "Narayanan",
+        "given": "Krishna"
+      },
+      {
+        "family": "Pfister",
+        "given": "Henry D."
+      },
+      {
+        "family": "Sprintson",
+        "given": "Alex"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.2010.2068750",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.2010.2068750",
+    "volume": "56",
+    "issue": "11",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "5641-5654"
+  },
+  {
+    "id": "mlt",
+    "type": "article-journal",
+    "title": "Design Criteria for Hierarchical Exclusive Code with Parameter-Invariant Decision Regions for Wireless 2-Way Relay Channel",
+    "author": [
+      {
+        "family": "Uricar",
+        "given": "Tomas"
+      },
+      {
+        "family": "Sykora",
+        "given": "Jan"
+      }
+    ],
+    "URL": "https://doi.org/10.1155/2010/921427",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1155/2010/921427",
+    "volume": "2010",
+    "issue": "1",
+    "container-title": "EURASIP Journal on Wireless Communications and Networking",
+    "page": "921427"
+  },
+  {
+    "id": "gld",
+    "type": "article-journal",
+    "title": "Robust Analog Function Computation via Wireless Multiple-Access Channels",
+    "author": [
+      {
+        "family": "Goldenbaum",
+        "given": "Mario"
+      },
+      {
+        "family": "Stańczak",
+        "given": "Sławomir"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tcomm.2013.072913.120815",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.1109/tcomm.2013.072913.120815",
+    "volume": "61",
+    "issue": "9",
+    "container-title": "IEEE Transactions on Communications",
+    "page": "3863-3877"
+  },
+  {
+    "id": "nom",
+    "type": "article-journal",
+    "title": "Nomographic Functions: Efficient Computation in Clustered Gaussian Sensor Networks",
+    "author": [
+      {
+        "family": "Goldenbaum",
+        "given": "Mario"
+      },
+      {
+        "family": "Boche",
+        "given": "Holger"
+      },
+      {
+        "family": "Stańczak",
+        "given": "Sławomir"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/twc.2014.2380317",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1109/twc.2014.2380317",
+    "volume": "14",
+    "issue": "4",
+    "container-title": "IEEE Transactions on Wireless Communications",
+    "page": "2093-2105"
+  },
+  {
+    "id": "dig",
+    "type": "paper-conference",
+    "title": "Computing Functions Over-the-Air Using Digital Modulations",
+    "author": [
+      {
+        "family": "Razavikia",
+        "given": "Saeed"
+      },
+      {
+        "family": "Barros da Silva",
+        "given": "José Mairton"
+      },
+      {
+        "family": "Fischione",
+        "given": "Carlo"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/icc45041.2023.10279784",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1109/icc45041.2023.10279784",
+    "container-title": "ICC 2023 - IEEE International Conference on Communications",
+    "page": "5780-5786"
+  },
+  {
+    "id": "sumcomp",
+    "type": "article-journal",
+    "title": "SumComp: Coding for Digital Over-the-Air Computation via the Ring of Integers",
+    "author": [
+      {
+        "family": "Razavikia",
+        "given": "Saeed"
+      },
+      {
+        "family": "da Silva",
+        "given": "José Mairton Barros"
+      },
+      {
+        "family": "Fischione",
+        "given": "Carlo"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tcomm.2024.3450794",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1109/tcomm.2024.3450794",
+    "volume": "73",
+    "issue": "2",
+    "container-title": "IEEE Transactions on Communications",
+    "page": "752-767"
+  },
+  {
+    "id": "cons",
+    "type": "article-journal",
+    "title": "Quadrature Amplitude Modulation Division for Multiuser MISO Broadcast Channels",
+    "author": [
+      {
+        "family": "Dong",
+        "given": "Zheng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yan-Yu"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jian-Kang"
+      },
+      {
+        "family": "Gao",
+        "given": "Xiang-Chuan"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/jstsp.2016.2607684",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1109/jstsp.2016.2607684",
+    "volume": "10",
+    "issue": "8",
+    "container-title": "IEEE Journal of Selected Topics in Signal Processing",
+    "page": "1551-1566"
+  },
+  {
+    "id": "maxmin",
+    "type": "article-journal",
+    "title": "On Non-Orthogonal Multiple Access With Finite-Alphabet Inputs in Z-Channels",
+    "author": [
+      {
+        "family": "Dong",
+        "given": "Zheng"
+      },
+      {
+        "family": "Chen",
+        "given": "He"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jian-Kang"
+      },
+      {
+        "family": "Huang",
+        "given": "Lei"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/jsac.2017.2724619",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1109/jsac.2017.2724619",
+    "volume": "35",
+    "issue": "12",
+    "container-title": "IEEE Journal on Selected Areas in Communications",
+    "page": "2829-2845"
+  },
+  {
+    "id": "uniq",
+    "type": "paper-conference",
+    "title": "Uniquely Decodable Signature Sequences Over the Noisy Adder Channel",
+    "author": [
+      {
+        "family": "Allahkaram",
+        "given": "Sahar"
+      },
+      {
+        "family": "Monteiro",
+        "given": "Francisco A."
+      }
+    ],
+    "URL": "https://doi.org/10.1109/isncc66965.2025.11250456",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1109/isncc66965.2025.11250456",
+    "container-title": "2025 International Symposium on Networks, Computers and Communications (ISNCC)",
+    "page": "1-4"
+  },
+  {
+    "id": "idmac",
+    "type": "paper-conference",
+    "title": "Deterministic Identification Over Multiple-Access Channels",
+    "author": [
+      {
+        "family": "Rosenberger",
+        "given": "Johannes"
+      },
+      {
+        "family": "Ibrahim",
+        "given": "Abdalla"
+      },
+      {
+        "family": "Deppe",
+        "given": "Christian"
+      },
+      {
+        "family": "Ferrara",
+        "given": "Roberto"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/isit54713.2023.10206481",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1109/isit54713.2023.10206481",
+    "container-title": "2023 IEEE International Symposium on Information Theory (ISIT)",
+    "page": "1699-1704"
+  },
+  {
+    "id": "ident",
+    "type": "article-journal",
+    "title": "Identification Over Additive Noise Channels in the Presence of Feedback",
+    "author": [
+      {
+        "family": "Wiese",
+        "given": "Moritz"
+      },
+      {
+        "family": "Labidi",
+        "given": "Wafa"
+      },
+      {
+        "family": "Deppe",
+        "given": "Christian"
+      },
+      {
+        "family": "Boche",
+        "given": "Holger"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.2022.3152613",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.2022.3152613",
+    "volume": "69",
+    "issue": "11",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "6811-6821"
+  },
+  {
+    "id": "nem",
+    "type": "article-journal",
+    "title": "An achievable rate region for the multiple-access channel with feedback",
+    "author": [
+      {
+        "family": "Cover",
+        "given": "Thomas M."
+      },
+      {
+        "family": "Leung",
+        "given": "Cyril S. K."
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.1981.1056357",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.1981.1056357",
+    "volume": "27",
+    "issue": "3",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "292-298"
+  },
+  {
+    "id": "biad",
+    "type": "article-journal",
+    "title": "On the Binary Adder Channel With Complete Feedback, With an Application to Quantitative Group Testing",
+    "author": [
+      {
+        "family": "Florin",
+        "given": "Samuel H."
+      },
+      {
+        "family": "Ho",
+        "given": "Matthew H."
+      },
+      {
+        "family": "Jiang",
+        "given": "Zilin"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.2021.3137965",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.2021.3137965",
+    "volume": "68",
+    "issue": "5",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "2839-2856"
+  },
+  {
+    "id": "noisecap",
+    "type": "paper-conference",
+    "title": "An Explicit Formula for the Zero-Error Feedback Capacity of a Class of Finite-State Additive Noise Channels",
+    "author": [
+      {
+        "family": "Saberi",
+        "given": "Amir"
+      },
+      {
+        "family": "Farokhi",
+        "given": "Farhad"
+      },
+      {
+        "family": "Nair",
+        "given": "Girish N."
+      }
+    ],
+    "URL": "https://doi.org/10.1109/isit44484.2020.9174382",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1109/isit44484.2020.9174382",
+    "container-title": "2020 IEEE International Symposium on Information Theory (ISIT)",
+    "page": "2108-2113"
+  },
+  {
+    "id": "fun",
+    "type": "article-journal",
+    "title": "Zero-Error Feedback Capacity for Bounded Stabilization and Finite-State Additive Noise Channels",
+    "author": [
+      {
+        "family": "Saberi",
+        "given": "Amir"
+      },
+      {
+        "family": "Farokhi",
+        "given": "Farhad"
+      },
+      {
+        "family": "Nair",
+        "given": "Girish N."
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.2022.3179029",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.2022.3179029",
+    "volume": "68",
+    "issue": "10",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "6335-6355"
+  },
+  {
+    "id": "sper",
+    "type": "article-journal",
+    "title": "Ein Satz über Untermengen einer endlichen Menge",
+    "author": [
+      {
+        "family": "Sperner",
+        "given": "Emanuel"
+      }
+    ],
+    "URL": "https://doi.org/10.1007/bf01171114",
+    "issued": {
+      "date-parts": [
+        [
+          1928
+        ]
+      ]
+    },
+    "DOI": "10.1007/bf01171114",
+    "volume": "27",
+    "issue": "1",
+    "container-title": "Mathematische Zeitschrift",
+    "page": "544-548"
+  },
+  {
+    "id": "separ",
+    "type": "article-journal",
+    "title": "Minimal completely separating systems",
+    "author": [
+      {
+        "family": "Spencer",
+        "given": "Joel"
+      }
+    ],
+    "URL": "https://doi.org/10.1016/s0021-9800(70)80038-2",
+    "issued": {
+      "date-parts": [
+        [
+          1970
+        ]
+      ]
+    },
+    "DOI": "10.1016/s0021-9800(70)80038-2",
+    "volume": "8",
+    "issue": "4",
+    "container-title": "Journal of Combinatorial Theory",
+    "page": "446-447"
+  },
+  {
+    "id": "cnt",
+    "type": "article-journal",
+    "title": "Minimum Scan Cover with Angular Transition Costs",
+    "author": [
+      {
+        "family": "Fekete",
+        "given": "Sándor P."
+      },
+      {
+        "family": "Kleist",
+        "given": "Linda"
+      },
+      {
+        "family": "Krupke",
+        "given": "Dominik"
+      }
+    ],
+    "URL": "https://doi.org/10.1137/20m1368161",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1137/20m1368161",
+    "volume": "35",
+    "issue": "2",
+    "container-title": "SIAM Journal on Discrete Mathematics",
+    "page": "1337-1355"
+  },
+  {
+    "id": "chain",
+    "type": "article-journal",
+    "title": "On the set of divisors of a number",
+    "author": [
+      {
+        "family": "de Bruijn",
+        "given": "N. G."
+      },
+      {
+        "family": "van Ebbenhorst Tengbergen",
+        "given": "C."
+      },
+      {
+        "family": "Kruyswijk",
+        "given": "D."
+      }
+    ],
+    "URL": "https://research.tue.nl/en/publications/on-the-set-of-divisors-of-a-number/",
+    "issued": {
+      "date-parts": [
+        [
+          1951
+        ]
+      ]
+    },
+    "volume": "23",
+    "container-title": "Nieuw Archief voor Wiskunde",
+    "collection-title": "2",
+    "page": "191-193"
+  },
+  {
+    "id": "mir",
+    "type": "article-journal",
+    "title": "A Dual of Dilworth's Decomposition Theorem",
+    "author": [
+      {
+        "family": "Mirsky",
+        "given": "L."
+      }
+    ],
+    "URL": "https://doi.org/10.1080/00029890.1971.11992886",
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "DOI": "10.1080/00029890.1971.11992886",
+    "volume": "78",
+    "issue": "8",
+    "container-title": "The American Mathematical Monthly",
+    "page": "876-877"
+  },
+  {
+    "id": "bg",
+    "type": "article-journal",
+    "title": "A note on error detection codes for asymmetric channels",
+    "author": [
+      {
+        "family": "Berger",
+        "given": "J. M."
+      }
+    ],
+    "URL": "https://doi.org/10.1016/s0019-9958(61)80037-5",
+    "issued": {
+      "date-parts": [
+        [
+          1961
+        ]
+      ]
+    },
+    "DOI": "10.1016/s0019-9958(61)80037-5",
+    "volume": "4",
+    "issue": "1",
+    "container-title": "Information and Control",
+    "page": "68-73"
+  },
+  {
+    "id": "kov",
+    "type": "paper-conference",
+    "title": "Optimal Error-Detecting Codes for General Asymmetric Channels via Sperner Theory",
+    "author": [
+      {
+        "family": "Kovačević",
+        "given": "Mladen"
+      },
+      {
+        "family": "Vukobratović",
+        "given": "Dejan"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/itw54588.2022.9965829",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1109/itw54588.2022.9965829",
+    "container-title": "2022 IEEE Information Theory Workshop (ITW)",
+    "page": "636-641"
+  },
+  {
+    "id": "bro",
+    "type": "article-journal",
+    "title": "The Sperner Capacity of Linear and Nonlinear Codes for the Cyclic Triangle",
+    "author": [
+      {
+        "family": "Calderbank",
+        "given": "A.R."
+      },
+      {
+        "family": "Frankl",
+        "given": "P."
+      },
+      {
+        "family": "Graham",
+        "given": "R.L."
+      },
+      {
+        "family": "Li",
+        "given": "W.-C. W."
+      },
+      {
+        "family": "Shepp",
+        "given": "L.A."
+      }
+    ],
+    "URL": "https://doi.org/10.1023/a:1022424630332",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "DOI": "10.1023/a:1022424630332",
+    "volume": "2",
+    "issue": "1",
+    "container-title": "Journal of Algebraic Combinatorics",
+    "page": "31-48"
+  },
+  {
+    "id": "spar",
+    "type": "article-journal",
+    "title": "The Zero-Undetected-Error Capacity Approaches the Sperner Capacity",
+    "author": [
+      {
+        "family": "Bunte",
+        "given": "Christoph"
+      },
+      {
+        "family": "Lapidoth",
+        "given": "Amos"
+      },
+      {
+        "family": "Samorodnitsky",
+        "given": "Alex"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.2014.2322624",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.2014.2322624",
+    "volume": "60",
+    "issue": "7",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "3825-3833"
+  },
+  {
+    "id": "group",
+    "type": "article-journal",
+    "title": "Group Testing: An Information Theory Perspective",
+    "author": [
+      {
+        "family": "Aldridge",
+        "given": "Matthew"
+      },
+      {
+        "family": "Johnson",
+        "given": "Oliver"
+      },
+      {
+        "family": "Scarlett",
+        "given": "Jonathan"
+      }
+    ],
+    "URL": "https://doi.org/10.1561/0100000099",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.1561/0100000099",
+    "volume": "15",
+    "issue": "3--4",
+    "container-title": "Foundations and Trends in Communications and Information Theory",
+    "page": "196-392"
+  },
+  {
+    "id": "chan",
+    "type": "paper-conference",
+    "title": "Non-adaptive group testing: Explicit bounds and novel algorithms",
+    "author": [
+      {
+        "family": "Chan",
+        "given": "Chun Lam"
+      },
+      {
+        "family": "Jaggi",
+        "given": "Sidharth"
+      },
+      {
+        "family": "Saligrama",
+        "given": "Venkatesh"
+      },
+      {
+        "family": "Agnihotri",
+        "given": "Samar"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/isit.2012.6283597",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1109/isit.2012.6283597",
+    "container-title": "2012 IEEE International Symposium on Information Theory Proceedings",
+    "page": "1837-1841"
+  },
+  {
+    "id": "order",
+    "type": "article-journal",
+    "title": "An asymptotically fast nonadaptive algorithm for conflict resolution in multiple-access channels",
+    "author": [
+      {
+        "family": "Komlós",
+        "given": "J."
+      },
+      {
+        "family": "Greenberg",
+        "given": "A."
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.1985.1057020",
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.1985.1057020",
+    "volume": "31",
+    "issue": "2",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "302-306"
+  },
+  {
+    "id": "sparse",
+    "type": "paper-conference",
+    "title": "On the Power of Adaptivity in Sparse Recovery",
+    "author": [
+      {
+        "family": "Indyk",
+        "given": "Piotr"
+      },
+      {
+        "family": "Price",
+        "given": "Eric"
+      },
+      {
+        "family": "Woodruff",
+        "given": "David P."
+      }
+    ],
+    "URL": "https://doi.org/10.1109/focs.2011.83",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.1109/focs.2011.83",
+    "container-title": "2011 IEEE 52nd Annual Symposium on Foundations of Computer Science",
+    "page": "285-294"
+  },
+  {
+    "id": "wood",
+    "type": "paper-conference",
+    "title": "Lower Bounds for Adaptive Sparse Recovery",
+    "author": [
+      {
+        "family": "Price",
+        "given": "Eric"
+      },
+      {
+        "family": "Woodruff",
+        "given": "David P."
+      }
+    ],
+    "URL": "https://doi.org/10.1137/1.9781611973105.47",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.1137/1.9781611973105.47",
+    "container-title": "Proceedings of the Twenty-Fourth Annual ACM-SIAM Symposium on Discrete Algorithms",
+    "page": "652-663"
+  },
+  {
+    "id": "deep",
+    "type": "paper-conference",
+    "title": "Deep Sets",
+    "author": [
+      {
+        "family": "Zaheer",
+        "given": "Manzil"
+      },
+      {
+        "family": "Kottur",
+        "given": "Satwik"
+      },
+      {
+        "family": "Ravanbakhsh",
+        "given": "Siamak"
+      },
+      {
+        "family": "Póczos",
+        "given": "Barnabás"
+      },
+      {
+        "family": "Salakhutdinov",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Smola",
+        "given": "Alexander J."
+      }
+    ],
+    "URL": "https://papers.neurips.cc/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "30",
+    "container-title": "Advances in Neural Information Processing Systems"
+  },
+  {
+    "id": "sets",
+    "type": "paper-conference",
+    "title": "On the Limitations of Representing Functions on Sets",
+    "author": [
+      {
+        "family": "Wagstaff",
+        "given": "Edward"
+      },
+      {
+        "family": "Fuchs",
+        "given": "Fabian"
+      },
+      {
+        "family": "Engelcke",
+        "given": "Martin"
+      },
+      {
+        "family": "Posner",
+        "given": "Ingmar"
+      },
+      {
+        "family": "Osborne",
+        "given": "Michael A."
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v97/wagstaff19a.html",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "97",
+    "container-title": "Proceedings of the 36th International Conference on Machine Learning",
+    "collection-title": "PMLR",
+    "page": "6487-6494"
+  },
+  {
+    "id": "card",
+    "type": "paper-conference",
+    "title": "Improving Attention Mechanism in Graph Neural Networks via Cardinality Preservation",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Shuo"
+      },
+      {
+        "family": "Xie",
+        "given": "Lei"
+      }
+    ],
+    "URL": "https://doi.org/10.24963/ijcai.2020/194",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.24963/ijcai.2020/194",
+    "container-title": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence",
+    "page": "1395-1402"
+  },
+  {
+    "id": "feat",
+    "type": "paper-conference",
+    "title": "Some Might Say All You Need Is Sum",
+    "author": [
+      {
+        "family": "Rosenbluth",
+        "given": "Eran"
+      },
+      {
+        "family": "Tönshoff",
+        "given": "Jan"
+      },
+      {
+        "family": "Grohe",
+        "given": "Martin"
+      }
+    ],
+    "URL": "https://doi.org/10.24963/ijcai.2023/464",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.24963/ijcai.2023/464",
+    "container-title": "Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence",
+    "page": "4172-4179"
+  },
+  {
+    "id": "hahn",
+    "type": "article-journal",
+    "title": "Theoretical Limitations of Self-Attention in Neural Sequence Models",
+    "author": [
+      {
+        "family": "Hahn",
+        "given": "Michael"
+      }
+    ],
+    "URL": "https://doi.org/10.1162/tacl_a_00306",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1162/tacl_a_00306",
+    "volume": "8",
+    "container-title": "Transactions of the Association for Computational Linguistics",
+    "page": "156-171"
+  },
+  {
+    "id": "pair",
+    "type": "document",
+    "title": "PAIRWIRE. Exchange model and initial study design",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/6624d91322a8327abc3e0cfb218775cfd19c6d10/shared_board/chatgpt/circuit_v2/PAIRWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Original study plan, commit 6624d91322a8327abc3e0cfb218775cfd19c6d10",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "6624d91322a8327abc3e0cfb218775cfd19c6d10",
+    "genre": "Research record"
+  },
+  {
+    "id": "proof",
+    "type": "document",
+    "title": "PAIRWIRE. Proof development, numerical checks and two-batch protocols",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/ead1687f73d56bd1f5d806a25954467246bd7da4/shared_board/chatgpt/circuit_v2/PAIRWIRE_PRECISION.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit ead1687f73d56bd1f5d806a25954467246bd7da4",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "ead1687f73d56bd1f5d806a25954467246bd7da4",
+    "genre": "Research record"
+  },
+  {
+    "id": "thirdproof",
+    "type": "document",
+    "title": "PAIRWIRE. A second use of feedback reduces the cleanup cost",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/6851e8f102882c5eab6dd96312f6e629bb9fc466/shared_board/chatgpt/circuit_v2/PAIRWIRE_CASCADE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 6851e8f102882c5eab6dd96312f6e629bb9fc466",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "6851e8f102882c5eab6dd96312f6e629bb9fc466",
+    "genre": "Research record"
+  },
+  {
+    "id": "suffix",
+    "type": "document",
+    "title": "PAIRWIRE. Feedback does not help with two remaining scalar uses",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e8369c48ca1f25f7904f76697e74e700cce41545/shared_board/chatgpt/circuit_v2/PAIRWIRE_TAIL.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit e8369c48ca1f25f7904f76697e74e700cce41545",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "e8369c48ca1f25f7904f76697e74e700cce41545",
+    "genre": "Research record"
+  },
+  {
+    "id": "reachproof",
+    "type": "document",
+    "title": "PAIRWIRE. Sharp asymptotics at any fixed transmission budget",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e8369c48ca1f25f7904f76697e74e700cce41545/shared_board/chatgpt/circuit_v2/PAIRWIRE_FRONTIER.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit e8369c48ca1f25f7904f76697e74e700cce41545",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "e8369c48ca1f25f7904f76697e74e700cce41545",
+    "genre": "Research record"
+  }
+]

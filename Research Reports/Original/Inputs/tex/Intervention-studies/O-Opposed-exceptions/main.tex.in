@@ -1,0 +1,65 @@
+% Editable manuscript. The companion numerical package is separate.
+% Compile main.tex with pdfLaTeX, XeLaTeX or LuaLaTeX at least twice.
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[margin=27mm,headheight=15pt,headsep=16pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor}
+\usepackage{fancyhdr}
+\usepackage[section]{placeins}
+\usepackage{caption}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{14675A}
+\definecolor{hair}{HTML}{ABB3B9}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,citecolor=ink,
+  pdftitle={Recombining arbitrary exceptions to a learned rule},pdfauthor={},bookmarksnumbered=true}
+\setlength{\emergencystretch}{2.5em}
+\setlength{\parskip}{.25em}
+\setlength{\parindent}{1.1em}
+\linespread{1.06}
+\frenchspacing
+\clubpenalty=6000
+\widowpenalty=6000
+\displaywidowpenalty=5000
+\captionsetup{font=small,labelfont={bf,sf,color=ink},labelsep=period,
+  justification=raggedright,singlelinecheck=false}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily Recombining arbitrary exceptions}
+\fancyhead[R]{\small\sffamily\color{ink} Author review}
+\fancyfoot[C]{\sffamily\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\renewcommand{\topfraction}{.89}
+\renewcommand{\textfraction}{.10}
+\renewcommand{\floatpagefraction}{.78}
+\setcounter{topnumber}{3}
+\setcounter{secnumdepth}{2}
+\setcounter{totalnumber}{5}
+\newsavebox{\resultbox}
+\newcommand{\fitresult}{\ifdim\wd\resultbox>\linewidth
+    \resizebox{\linewidth}{!}{\usebox{\resultbox}}\else\usebox{\resultbox}\fi}
+% Supply author information, affiliation and declarations before submission.
+\title{\bfseries Recombining arbitrary exceptions to a learned rule\\[.45em]\normalfont\large A paired experiment on recurrent state, memory and generalization}
+\author{Author and affiliation pending}
+\date{\small 31 December 2026 \enspace\textperiodcentered\enspace Draft for review}
+\newsavebox{\mathlinebox}
+\newcommand{\fitmath}[1]{%
+  \sbox{\mathlinebox}{$\displaystyle #1$}%
+  \ifdim\wd\mathlinebox>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox{\mathlinebox}}\else\usebox{\mathlinebox}\fi}
+\providecommand{\studypath}{}
+\edef\imagefolders{{\studypath}}
+\expandafter\graphicspath\expandafter{\imagefolders}
+\begin{document}
+\maketitle
+\input{\studypath article.tex}
+\FloatBarrier
+% The manual bibliography preserves article numbering and permanent links.
+% To use a journal BibTeX style, replace this input with the journal commands.
+\input{\studypath sources.tex}
+\end{document}

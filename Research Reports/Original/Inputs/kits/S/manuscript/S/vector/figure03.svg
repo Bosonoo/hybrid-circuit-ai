@@ -1,0 +1,36 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 173" width="960" height="350">
+<title>Figure 3</title><desc>A direction in the triangle is a nonnegative combination of its vertex rays. Left, the first three supports bound an entire family of rays. Right, bisecting all three edges yields four triangles. Each vertex evaluates a new linear objective on the same feasible set.</desc>
+<path d="M112.3861 23 L24.3861 139 L200.3861 139 Z" fill="#E4F1EF" stroke="none" stroke-width="1"/>
+<line x1="112.3861" y1="23" x2="126.3861" y2="93" stroke-dasharray="3 2" fill="none" stroke="#00685E" stroke-width="0.9"/>
+<line x1="24.3861" y1="139" x2="126.3861" y2="93" stroke-dasharray="3 2" fill="none" stroke="#00685E" stroke-width="0.9"/>
+<line x1="200.3861" y1="139" x2="126.3861" y2="93" stroke-dasharray="3 2" fill="none" stroke="#00685E" stroke-width="0.9"/>
+<circle cx="126.3861" cy="93" r="3.4" fill="#944717" stroke="#944717" stroke-width="1"/>
+<text x="137.3861" y="95" font-size="10" text-anchor="start" font-weight="bold" fill="#944717" font-family="Calibri, Arial, sans-serif">c</text>
+<line x1="112.3861" y1="23" x2="24.3861" y2="139" fill="none" stroke="#465D68" stroke-width="0.96"/>
+<line x1="24.3861" y1="139" x2="200.3861" y2="139" fill="none" stroke="#465D68" stroke-width="0.96"/>
+<line x1="200.3861" y1="139" x2="112.3861" y2="23" fill="none" stroke="#465D68" stroke-width="0.96"/>
+<circle cx="112.3861" cy="23" r="3.2" fill="#112834" stroke="#112834" stroke-width="1"/>
+<circle cx="24.3861" cy="139" r="3.2" fill="#112834" stroke="#112834" stroke-width="1"/>
+<circle cx="200.3861" cy="139" r="3.2" fill="#112834" stroke="#112834" stroke-width="1"/>
+<text x="112.3861" y="14" font-size="9.5" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="16.3861" y="131" font-size="9.5" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="208.3861" y="131" font-size="9.5" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<text x="112.3861" y="162" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">One sector</text>
+<path d="M355.8894 23 L267.8894 139 L443.8894 139 Z" fill="#F2F5F6" stroke="none" stroke-width="1"/>
+<path d="M311.8894 81 L399.8894 81 L355.8894 139 Z" fill="#E4F1EF" stroke="none" stroke-width="1"/>
+<line x1="311.8894" y1="81" x2="399.8894" y2="81" fill="none" stroke="#00685E" stroke-width="1.15"/>
+<line x1="355.8894" y1="139" x2="399.8894" y2="81" fill="none" stroke="#00685E" stroke-width="1.15"/>
+<line x1="311.8894" y1="81" x2="355.8894" y2="139" fill="none" stroke="#00685E" stroke-width="1.15"/>
+<line x1="355.8894" y1="23" x2="267.8894" y2="139" fill="none" stroke="#465D68" stroke-width="0.96"/>
+<line x1="267.8894" y1="139" x2="443.8894" y2="139" fill="none" stroke="#465D68" stroke-width="0.96"/>
+<line x1="443.8894" y1="139" x2="355.8894" y2="23" fill="none" stroke="#465D68" stroke-width="0.96"/>
+<circle cx="355.8894" cy="23" r="3.2" fill="#112834" stroke="#112834" stroke-width="1"/>
+<circle cx="267.8894" cy="139" r="3.2" fill="#112834" stroke="#112834" stroke-width="1"/>
+<circle cx="443.8894" cy="139" r="3.2" fill="#112834" stroke="#112834" stroke-width="1"/>
+<circle cx="311.8894" cy="81" r="3.2" fill="#00685E" stroke="#00685E" stroke-width="1"/>
+<circle cx="399.8894" cy="81" r="3.2" fill="#00685E" stroke="#00685E" stroke-width="1"/>
+<circle cx="355.8894" cy="139" r="3.2" fill="#00685E" stroke="#00685E" stroke-width="1"/>
+<text x="355.8894" y="162" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">After one subdivision</text>
+<line x1="223.1378" y1="86" x2="242.1378" y2="86" fill="none" stroke="#465D68" stroke-width="1.12"/>
+<path d="M245.1378 86 L240.1378 88.6 L240.1378 83.4 Z" fill="#465D68" stroke="none" stroke-width="1"/>
+</svg>

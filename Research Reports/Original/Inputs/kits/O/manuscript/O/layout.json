@@ -1,0 +1,402 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 278,
+   "remaining": 178.6
+  },
+  {
+   "page": 2,
+   "section": "1   What a pair can reveal",
+   "words": 228,
+   "remaining": 113.9
+  },
+  {
+   "page": 3,
+   "section": "1.1   What was at stake",
+   "words": 285,
+   "remaining": 202.6
+  },
+  {
+   "page": 4,
+   "section": "2   Prior experiments",
+   "words": 290,
+   "remaining": 134.1
+  },
+  {
+   "page": 5,
+   "section": "2.1   A test of a representation",
+   "words": 288,
+   "remaining": 147.7
+  },
+  {
+   "page": 6,
+   "section": "2.2   Why exhaustive exchange",
+   "words": 278,
+   "remaining": 168.6
+  },
+  {
+   "page": 7,
+   "section": "3   Generating the table",
+   "words": 232,
+   "remaining": 87.3
+  },
+  {
+   "page": 8,
+   "section": "3.2   Choosing the exceptions",
+   "words": 277,
+   "remaining": 144.9
+  },
+  {
+   "page": 9,
+   "section": "3.3   What is held constant",
+   "words": 275,
+   "remaining": 158.9
+  },
+  {
+   "page": 10,
+   "section": "3.4   The recurrent model",
+   "words": 191,
+   "remaining": 215.0
+  },
+  {
+   "page": 11,
+   "section": "3.5   The physical interpretation",
+   "words": 243,
+   "remaining": 178.2
+  },
+  {
+   "page": 12,
+   "section": "3.6   Training",
+   "words": 258,
+   "remaining": 184.8
+  },
+  {
+   "page": 13,
+   "section": "3.7   Reproducible training",
+   "words": 260,
+   "remaining": 147.7
+  },
+  {
+   "page": 14,
+   "section": "4   Assigning sources",
+   "words": 158,
+   "remaining": 170.2
+  },
+  {
+   "page": 15,
+   "section": "4.1   Constructing the score",
+   "words": 230,
+   "remaining": 226.6
+  },
+  {
+   "page": 16,
+   "section": "4.2   Decision rule",
+   "words": 245,
+   "remaining": 170.8
+  },
+  {
+   "page": 17,
+   "section": "4.3   Computing the full distribution",
+   "words": 303,
+   "remaining": 137.4
+  },
+  {
+   "page": 18,
+   "section": "4.4   Multiplicities",
+   "words": 235,
+   "remaining": 203.4
+  },
+  {
+   "page": 19,
+   "section": "5   The registered outcome",
+   "words": 94,
+   "remaining": 73.4
+  },
+  {
+   "page": 20,
+   "section": "5.1   Treatment contrasts",
+   "words": 175,
+   "remaining": 84.9
+  },
+  {
+   "page": 21,
+   "section": "5.2   The intact rule reference",
+   "words": 89,
+   "remaining": 75.1
+  },
+  {
+   "page": 22,
+   "section": "6   Stable exceptions",
+   "words": 166,
+   "remaining": 115.9
+  },
+  {
+   "page": 23,
+   "section": "6.1   Every fit",
+   "words": 103,
+   "remaining": 76.6
+  },
+  {
+   "page": 24,
+   "section": "6.2   Tradeoff across matchings",
+   "words": 84,
+   "remaining": 76.4
+  },
+  {
+   "page": 25,
+   "section": "6.3   Relaxing the graph",
+   "words": 259,
+   "remaining": 155.1
+  },
+  {
+   "page": 26,
+   "section": "6.4   Numerical ceilings",
+   "words": 92,
+   "remaining": 76.3
+  },
+  {
+   "page": 27,
+   "section": "6.5   What a ceiling certifies",
+   "words": 206,
+   "remaining": 121.6
+  },
+  {
+   "page": 28,
+   "section": "7   Time and transfer",
+   "words": 198,
+   "remaining": 135.9
+  },
+  {
+   "page": 29,
+   "section": "7.1   Repairs and losses",
+   "words": 121,
+   "remaining": 149.2
+  },
+  {
+   "page": 30,
+   "section": "7.2   A complete distribution",
+   "words": 178,
+   "remaining": 150.0
+  },
+  {
+   "page": 31,
+   "section": "7.3   A worked weighting example",
+   "words": 240,
+   "remaining": 197.2
+  },
+  {
+   "page": 32,
+   "section": "8   Excluding answer copying",
+   "words": 224,
+   "remaining": 169.6
+  },
+  {
+   "page": 33,
+   "section": "8.1   Conditional performance",
+   "words": 78,
+   "remaining": 76.3
+  },
+  {
+   "page": 34,
+   "section": "8.2   Sensitivity of the guarantee",
+   "words": 272,
+   "remaining": 163.5
+  },
+  {
+   "page": 35,
+   "section": "8.4   Error identities",
+   "words": 95,
+   "remaining": 75.1
+  },
+  {
+   "page": 36,
+   "section": "8.5   Per-version results",
+   "words": 102,
+   "remaining": 75.1
+  },
+  {
+   "page": 37,
+   "section": "9   Is the teaching set ambiguous?",
+   "words": 275,
+   "remaining": 124.4
+  },
+  {
+   "page": 38,
+   "section": "9.1   Proof of recovery",
+   "words": 285,
+   "remaining": 192.4
+  },
+  {
+   "page": 39,
+   "section": "9.3   A uniqueness certificate",
+   "words": 264,
+   "remaining": 167.3
+  },
+  {
+   "page": 40,
+   "section": "9.4   Structural control results",
+   "words": 137,
+   "remaining": 78.6
+  },
+  {
+   "page": 41,
+   "section": "10   Audit of the calculation",
+   "words": 229,
+   "remaining": 193.0
+  },
+  {
+   "page": 42,
+   "section": "10.2   Testing extension",
+   "words": 267,
+   "remaining": 178.2
+  },
+  {
+   "page": 43,
+   "section": "10.3   A second search",
+   "words": 287,
+   "remaining": 174.2
+  },
+  {
+   "page": 44,
+   "section": "10.4   Verification record",
+   "words": 281,
+   "remaining": 168.6
+  },
+  {
+   "page": 45,
+   "section": "11   Interpretation",
+   "words": 275,
+   "remaining": 120.5
+  },
+  {
+   "page": 46,
+   "section": "11.3   Scope of generalization",
+   "words": 273,
+   "remaining": 189.5
+  },
+  {
+   "page": 47,
+   "section": "11.4   What would disprove the interpretation?",
+   "words": 268,
+   "remaining": 147.3
+  },
+  {
+   "page": 48,
+   "section": "Appendix A   The altered answers",
+   "words": 56,
+   "remaining": 76.5
+  },
+  {
+   "page": 49,
+   "section": "Appendix B   Reproduction",
+   "words": 218,
+   "remaining": 74.0
+  },
+  {
+   "page": 50,
+   "section": "Appendix B   Execution and cost",
+   "words": 275,
+   "remaining": 71.8
+  },
+  {
+   "page": 51,
+   "section": "Appendix C   Evidence map",
+   "words": 264,
+   "remaining": 139.7
+  },
+  {
+   "page": 52,
+   "section": "Appendix D   Disclosure",
+   "words": 263,
+   "remaining": 134.1
+  },
+  {
+   "page": 53,
+   "section": "References    1–10",
+   "words": 4,
+   "remaining": 98.7
+  },
+  {
+   "page": 54,
+   "section": "References    11–20",
+   "words": 5,
+   "remaining": 97.2
+  },
+  {
+   "page": 55,
+   "section": "References    21–30",
+   "words": 5,
+   "remaining": 95.8
+  },
+  {
+   "page": 56,
+   "section": "References    31–40",
+   "words": 5,
+   "remaining": 99.1
+  },
+  {
+   "page": 57,
+   "section": "References    41–50",
+   "words": 5,
+   "remaining": 98.7
+  }
+ ],
+ "references": {
+  "ftplan": 1,
+  "ftout": 2,
+  "trproto": 3,
+  "rp": 4,
+  "rpcheck": 5,
+  "zhang": 6,
+  "maennel": 7,
+  "benign": 8,
+  "power": 9,
+  "nanda": 10,
+  "varma": 11,
+  "doshi": 12,
+  "latent": 13,
+  "liuco": 14,
+  "except": 15,
+  "liska": 16,
+  "baan": 17,
+  "ker": 18,
+  "wiedemer": 19,
+  "fed": 20,
+  "intr": 21,
+  "beyond": 22,
+  "speeds": 23,
+  "geo": 24,
+  "ica": 25,
+  "theory": 26,
+  "illusion": 27,
+  "meds": 28,
+  "bucket": 29,
+  "mel": 30,
+  "shan": 31,
+  "scit": 32,
+  "anytime": 33,
+  "knuth": 34,
+  "grover": 35,
+  "seat": 36,
+  "grid": 37,
+  "bproto": 38,
+  "adamw": 39,
+  "torch": 40,
+  "rps": 41,
+  "auditop": 42,
+  "opcase": 43,
+  "ldproto": 44,
+  "clear": 45,
+  "learn": 46,
+  "quad": 47,
+  "lawler": 48,
+  "berge": 49,
+  "opset": 50
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

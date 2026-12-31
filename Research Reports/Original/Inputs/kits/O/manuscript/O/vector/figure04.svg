@@ -1,0 +1,34 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 167" width="960" height="338">
+<title>Figure 4</title><desc>Holding the models fixed, increasingly permissive choices of sources still fall short of the target on both versions together. Each bar at 32,000 gives a maximum over the nine fit pairs. The last two rows remove the requirement to succeed in both versions.</desc>
+<line x1="144" y1="143" x2="144" y2="5" fill="none" stroke="#B5C7CC" stroke-width="0.8"/>
+<text x="144" y="158" font-size="8.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="207.2183" y1="143" x2="207.2183" y2="5" fill="none" stroke="#B5C7CC" stroke-width="0.8"/>
+<text x="207.2183" y="158" font-size="8.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">25</text>
+<line x1="270.4367" y1="143" x2="270.4367" y2="5" fill="none" stroke="#B5C7CC" stroke-width="0.8"/>
+<text x="270.4367" y="158" font-size="8.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">50</text>
+<line x1="333.655" y1="143" x2="333.655" y2="5" fill="none" stroke="#B5C7CC" stroke-width="0.8"/>
+<text x="333.655" y="158" font-size="8.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">75</text>
+<line x1="404.4595" y1="143" x2="404.4595" y2="5" fill="none" stroke="#A04622" stroke-width="0.8"/>
+<text x="404.4595" y="158" font-size="8.6" text-anchor="middle" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">103</text>
+<line x1="432.2756" y1="143" x2="432.2756" y2="5" fill="none" stroke="#B5C7CC" stroke-width="0.8"/>
+<text x="432.2756" y="158" font-size="8.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">114</text>
+<text x="2" y="19" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">One matching</text>
+<line x1="144" y1="16" x2="331.1263" y2="16" fill="none" stroke="#14675A" stroke-width="9.6"/>
+<text x="467.2756" y="19" font-size="9.8" text-anchor="end" font-weight="bold" fill="#14675A" font-family="Calibri, Arial, sans-serif">74</text>
+<text x="2" y="40.1" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">One per held target</text>
+<line x1="144" y1="37.1" x2="356.4136" y2="37.1" fill="none" stroke="#14675A" stroke-width="9.6"/>
+<text x="467.2756" y="40.1" font-size="9.8" text-anchor="end" font-weight="bold" fill="#14675A" font-family="Calibri, Arial, sans-serif">84</text>
+<text x="2" y="61.2" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Any local pair</text>
+<line x1="144" y1="58.2" x2="358.9423" y2="58.2" fill="none" stroke="#14675A" stroke-width="9.6"/>
+<text x="467.2756" y="61.2" font-size="9.8" text-anchor="end" font-weight="bold" fill="#14675A" font-family="Calibri, Arial, sans-serif">85</text>
+<text x="2" y="82.3" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Different local pairs</text>
+<line x1="144" y1="79.3" x2="369.0573" y2="79.3" fill="none" stroke="#14675A" stroke-width="9.6"/>
+<text x="467.2756" y="82.3" font-size="9.8" text-anchor="end" font-weight="bold" fill="#14675A" font-family="Calibri, Arial, sans-serif">89</text>
+<text x="2" y="115.4" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Left only</text>
+<line x1="144" y1="112.4" x2="401.9308" y2="112.4" fill="none" stroke="#55697D" stroke-width="9.6"/>
+<text x="467.2756" y="115.4" font-size="9.8" text-anchor="end" font-weight="bold" fill="#55697D" font-family="Calibri, Arial, sans-serif">102</text>
+<text x="2" y="136.5" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Right only</text>
+<line x1="144" y1="133.5" x2="417.1032" y2="133.5" fill="none" stroke="#55697D" stroke-width="9.6"/>
+<text x="467.2756" y="136.5" font-size="9.8" text-anchor="end" font-weight="bold" fill="#55697D" font-family="Calibri, Arial, sans-serif">108</text>
+<line x1="2" y1="96" x2="133" y2="96" fill="none" stroke="#B5C7CC" stroke-width="0.65"/>
+</svg>

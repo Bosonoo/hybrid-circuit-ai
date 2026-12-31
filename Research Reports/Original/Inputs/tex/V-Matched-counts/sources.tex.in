@@ -1,0 +1,163 @@
+\begingroup\small\raggedright
+
+\begin{thebibliography}{99}
+
+\bibitem{ftplan} Hybrid Circuit AI Research Archive (2026). FACTORTABLE. Factorial protocol for fresh tables and starts. \emph{Study plan, Bosonoo/hybrid-circuit-ai, revision 9463092cf103}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/9463092cf1033200c67ef4ac68804d171a93b476/shared_board/chatgpt/circuit_v2/FACTORTABLE.md}{Archived source}.
+
+\bibitem{ftout} Hybrid Circuit AI Research Archive (2026). FACTORTABLE. Access to memorized answers and transfer of a rule. \emph{First release of the outcomes, Bosonoo/hybrid-circuit-ai, revision 0a350a04a0bd}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/0a350a04a0bdcf6509501b5a8397d64853c0d129/shared_board/chatgpt/circuit_v2/FACTORTABLE_RESULTS.md}{Archived source}.
+
+\bibitem{rp} Hybrid Circuit AI Research Archive (2026). Balanced exceptions and the joint access criterion. \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision 00c22fe96099}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/00c22fe9609932b30ddba1ed834f3f7a9f09b1ff/shared_board/chatgpt/circuit_v2/RULEPATCH.md}{Archived source}.
+
+\bibitem{cycle} Hybrid Circuit AI Research Archive (2026). Do separate donor scores suffice? \emph{Secondary protocol, Bosonoo/hybrid-circuit-ai, revision e5b05c6ec95a}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/e5b05c6ec95a56aa0c79a448702350029e2f51b3/shared_board/chatgpt/circuit_v2/BICOLOR.md}{Archived source}.
+
+\bibitem{cyout} Hybrid Circuit AI Research Archive (2026). Alternating-cycle measurements on changed labels. \emph{Secondary findings, Bosonoo/hybrid-circuit-ai, revision 71aa8310ab2c}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/71aa8310ab2c4c1e6b5637f001de645310ad3b49/shared_board/chatgpt/circuit_v2/BICOLOR_RESULTS.md}{Archived source}.
+
+\bibitem{pivout} Hybrid Circuit AI Research Archive (2026). Local tests across initializations. \emph{Secondary findings, Bosonoo/hybrid-circuit-ai, revision 71aa8310ab2c}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/71aa8310ab2c4c1e6b5637f001de645310ad3b49/shared_board/chatgpt/circuit_v2/PIVOTFRAME_RESULTS.md}{Archived source}.
+
+\bibitem{newplan} Hybrid Circuit AI Research Archive (2026). A held replication of paired exception retrieval. \emph{Decision rule, Bosonoo/hybrid-circuit-ai, revision 61546063393e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/61546063393e72783f8fde42420c2628a18ccbbe/shared_board/chatgpt/circuit_v2/RULEPATCHR.md}{Archived source}.
+
+\bibitem{results} Hybrid Circuit AI Research Archive (2026). Held test of retrieval under every source assignment. \emph{Complete replication, Bosonoo/hybrid-circuit-ai, revision 71aa8310ab2c}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/71aa8310ab2c4c1e6b5637f001de645310ad3b49/shared_board/chatgpt/circuit_v2/RULEPATCHR_RESULTS.md}{Archived source}.
+
+\bibitem{more} Hybrid Circuit AI Research Archive (2026). Holding all two-way frequencies fixed while changing answers. \emph{Separate study design, Bosonoo/hybrid-circuit-ai, revision 7a306c06a1b9}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7a306c06a1b93eb8169c01dec5f8d575005879b4/shared_board/chatgpt/circuit_v2/FOURCORNERS.md}{Archived source}.
+
+\bibitem{vdraw} Hybrid Circuit AI Research Archive (2026). Selected rectangles, labels and initialization keys. \emph{Fixed inputs, Bosonoo/hybrid-circuit-ai, revision db563ed32043}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/db563ed3204321e0dd0ae23968262edb5e0cb458/shared_board/chatgpt/circuit_v2/FOURCORNERS_DRAWS.md}{Archived source}.
+
+\bibitem{vcheck} Hybrid Circuit AI Research Archive (2026). Checks of enumeration and decisions. \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision 55208a7e4663}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/55208a7e46634cedc7f8898aa17c63927cf00eb9/shared_board/chatgpt/circuit_v2/FOURCORNERS_CHECKS.md}{Archived source}.
+
+\bibitem{vmarg} Hybrid Circuit AI Research Archive (2026). Sensitivity of complete rectangles. \emph{Secondary design, Bosonoo/hybrid-circuit-ai, revision 55208a7e4663}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/55208a7e46634cedc7f8898aa17c63927cf00eb9/shared_board/chatgpt/circuit_v2/FOURCORNERS_MARGINS.md}{Archived source}.
+
+\bibitem{vexact} Hybrid Circuit AI Research Archive (2026). Numerical representation of output contrasts. \emph{Verification, Bosonoo/hybrid-circuit-ai, revision 4eabf8389dc9}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/4eabf8389dc9fbcc65bda52f205875aab47a372b/shared_board/chatgpt/circuit_v2/FOURCORNERS_ARITHMETIC.md}{Archived source}.
+
+\bibitem{vdesign} Hybrid Circuit AI Research Archive (2026). Holding an additive explanation fixed across choices of sources. \emph{Secondary design, Bosonoo/hybrid-circuit-ai, revision 7ae03a68671b}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7ae03a68671b0792a64b94675b992b46e6d02a55/shared_board/chatgpt/circuit_v2/SAMEORDER.md}{Archived source}.
+
+\bibitem{vproof} Hybrid Circuit AI Research Archive (2026). Optimal shared and independent additive explanations. \emph{Proof and examples, Bosonoo/hybrid-circuit-ai, revision 707230f6c9cc}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/707230f6c9cc8f04a130909c97c9957723b0e4ec/shared_board/chatgpt/circuit_v2/SAMEORDER_PROOF.md}{Archived source}.
+
+\bibitem{vdens} Hybrid Circuit AI Research Archive (2026). Special case of a common matrix of successes. \emph{Proof and checks, Bosonoo/hybrid-circuit-ai, revision 4bf0dda1bf0f}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/4bf0dda1bf0f871b17323b6634e84111a6f71915/shared_board/chatgpt/circuit_v2/SAMEORDER_DENSITY.md}{Archived source}.
+
+\bibitem{power} Alethea Power, Yuri Burda, Harri Edwards, Igor Babuschkin, Vedant Misra (2022). Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets. \emph{arXiv 2201.02177v1 (preprint)}. \href{https://arxiv.org/abs/2201.02177v1}{arXiv 2201.02177v1}.
+
+\bibitem{nanda} Neel Nanda, Lawrence Chan, Tom Lieberum, Jess Smith, Jacob Steinhardt (2023). Progress measures for grokking via mechanistic interpretability. \emph{arXiv 2301.05217v3 (preprint)}. \href{https://arxiv.org/abs/2301.05217v3}{arXiv 2301.05217v3}.
+
+\bibitem{varma} Vikrant Varma, Rohin Shah, Zachary Kenton, János Kramár, Ramana Kumar (2023). Explaining grokking through circuit efficiency. \emph{arXiv 2309.02390v1 (preprint)}. \href{https://arxiv.org/abs/2309.02390v1}{arXiv 2309.02390v1}.
+
+\bibitem{latent} Anand Swaroop (2026). Latent Algorithmic Structure Precedes Grokking: A Mechanistic Study of ReLU MLPs on Modular Arithmetic. \emph{arXiv 2603.23784v2 (preprint)}. \href{https://arxiv.org/abs/2603.23784v2}{arXiv 2603.23784v2}.
+
+\bibitem{gulat} Zihan Gu, Lulu Zhao, Tianyi Ma, Hua Zhang, Wenbo Su, Yanan Cao, Yue Hu (2026). Mapping the Solution-Set Structure of Grokking on Latin Squares. \emph{arXiv 2610.35036v1 (preprint)}. \href{https://arxiv.org/abs/2610.35036v1}{arXiv 2610.35036v1}.
+
+\bibitem{doshi} Darshil Doshi, Aritra Das, Tianyu He, Andrey Gromov (2024). To Grok or not to Grok: Disentangling Generalization and Memorization on Corrupted Algorithmic Datasets. \emph{International Conference on Learning Representations 2024}. \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/105fdc31cc9eb927cc5a0110f4031287-Abstract-Conference.html}{Source}.
+
+\bibitem{du} Yupei Du, Philipp Mondorf, Silvia Casola, Yuekun Yao, Robert Litschko, Barbara Plank (2025). Reason to Rote: Rethinking Memorization in Reasoning. \emph{Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, 8659–8679}. \href{https://doi.org/10.18653/v1/2025.emnlp-main.437}{doi\enspace 10.18653/v1/2025.emnlp-main.437}.
+
+\bibitem{raf} Gabriele Farné, Fabrizio Boncoraglio, Lenka Zdeborová (2026). The Rules-and-Facts Model for Simultaneous Generalization and Memorization in Neural Networks. \emph{arXiv 2603.25579v2 (preprint)}. \href{https://arxiv.org/abs/2603.25579v2}{arXiv 2603.25579v2}.
+
+\bibitem{atomic} Gengze Xu, Anxin Guo, Yifei Hu, Xiangyu Wu, Yong Liu, Ziqiao Wang (2026). Learning Rules, Memorizing Facts: An Information-Theoretic View of Hallucination. \emph{arXiv 2610.16233v1 (preprint)}. \href{https://arxiv.org/abs/2610.16233v1}{arXiv 2610.16233v1}.
+
+\bibitem{liuco} Linyu Liu, Pinyan Lu (2026). Unveiling Memorization-Generalization Coexistence: A Case Study on Arithmetic Tasks with Label Noise. \emph{arXiv 2605.18022v1 (preprint)}. \href{https://arxiv.org/abs/2605.18022v1}{arXiv 2605.18022v1}.
+
+\bibitem{except} Luke Cheng, Samuel Lippl (2026). A mathematical theory of balancing relational generalization and memorization. \emph{arXiv 2605.22972v2 (preprint)}. \href{https://arxiv.org/abs/2605.22972v2}{arXiv 2605.22972v2}.
+
+\bibitem{liska} Adam Liška, Germán Kruszewski, Marco Baroni (2018). Memorize or generalize? Searching for a compositional RNN in a haystack. \emph{arXiv 1802.06467v2 (preprint)}. \href{https://arxiv.org/abs/1802.06467v2}{arXiv 1802.06467v2}.
+
+\bibitem{hupkes} Dieuwke Hupkes, Verna Dankers, Mathijs Mul, Elia Bruni (2020). Compositionality Decomposed: How do Neural Networks Generalise? \emph{Journal of Artificial Intelligence Research 67, 757–795}. \href{https://doi.org/10.1613/jair.1.11674}{doi\enspace 10.1613/jair.1.11674}.
+
+\bibitem{lippl} Samuel Lippl, Kimberly Stachenfeld (2025). When does compositional structure yield compositional generalization? A kernel theory. \emph{International Conference on Learning Representations 2025}. \href{https://proceedings.iclr.cc/paper_files/paper/2025/hash/572a6f16ec44f794fb3e0f8a310acbc6-Abstract-Conference.html}{Source}.
+
+\bibitem{geo} Atticus Geiger, Hanson Lu, Thomas Icard, Christopher Potts (2021). Causal Abstractions of Neural Networks. \emph{Advances in Neural Information Processing Systems 34}. \href{https://proceedings.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html}{Source}.
+
+\bibitem{theory} Atticus Geiger, Duligur Ibeling, Amir Zur, Maheep Chaudhary, Sonakshi Chauhan, Jing Huang, Aryaman Arora, Zhengxuan Wu, Noah Goodman, Christopher Potts, Thomas Icard (2025). Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability. \emph{Journal of Machine Learning Research 26(83), 1–64}. \href{https://www.jmlr.org/papers/v26/23-0058.html}{Source}.
+
+\bibitem{ica} Atticus Geiger, Zhengxuan Wu, Hanson Lu, Josh Rozner, Elisa Kreiss, Thomas Icard, Noah Goodman, Christopher Potts (2022). Inducing Causal Structure for Interpretable Neural Networks. \emph{Proceedings of the 39th International Conference on Machine Learning, PMLR 162, 7324–7338}. \href{https://proceedings.mlr.press/v162/geiger22a.html}{Source}.
+
+\bibitem{bucket} Li Puyin, Jiyuan Tan, Ahmad Jabbar, Thomas Icard, Atticus Geiger (2026). Bucketing the Good Apples: A Method for Diagnosing and Improving Causal Abstraction. \emph{arXiv 2605.02234v1 (preprint)}. \href{https://arxiv.org/abs/2605.02234v1}{arXiv 2605.02234v1}.
+
+\bibitem{bestpatch} Fred Zhang, Neel Nanda (2024). Towards Best Practices of Activation Patching in Language Models: Metrics and Methods. \emph{International Conference on Learning Representations 2024}. \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/06a52a54c8ee03cd86771136bc91eb1f-Abstract-Conference.html}{Source}.
+
+\bibitem{illusion} Aleksandar Makelov, Georg Lange, Atticus Geiger, Neel Nanda (2024). Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching. \emph{International Conference on Learning Representations 2024}. \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/70b8505ac79e3e131756f793cd80eb8d-Abstract-Conference.html}{Source}.
+
+\bibitem{meds} Sankaran Vaidyanathan, David Arbour, Aaron Mueller, Scott Niekum, David Jensen (2026). The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching. \emph{arXiv 2606.27510v2 (preprint)}. \href{https://arxiv.org/abs/2606.27510v2}{arXiv 2606.27510v2}.
+
+\bibitem{joshi} Shruti Joshi, Aaron Mueller, David Klindt, Wieland Brendel, Patrik Reizinger, Dhanya Sridhar (2026). Position: Causality Is Key for Interpretability Claims to Generalise. \emph{Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 170741–170779}. \href{https://proceedings.mlr.press/v306/joshi26a.html}{Source}.
+
+\bibitem{agresti} Alan Agresti (1992). A Survey of Exact Inference for Contingency Tables. \emph{Statistical Science 7(1), 131–153}. \href{https://doi.org/10.1214/ss/1177011454}{doi\enspace 10.1214/ss/1177011454}.
+
+\bibitem{diaconis} Persi Diaconis, Bernd Sturmfels (1998). Algebraic algorithms for sampling from conditional distributions. \emph{The Annals of Statistics 26(1), 363–397}. \href{https://doi.org/10.1214/aos/1030563990}{doi\enspace 10.1214/aos/1030563990}.
+
+\bibitem{hara} Akimichi Takemura, Hisayuki Hara (2007). Conditions for swappability of records in a microdata set when some marginals are fixed. \emph{Computational Statistics 22(1), 173–185}. \href{https://doi.org/10.1007/s00180-007-0024-5}{doi\enspace 10.1007/s00180-007-0024-5}.
+
+\bibitem{psig} Yunji Wang, Junjie Yao, Linyu Liu, Pinyan Lu, Zhi-Qin John Xu (2026). Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks. \emph{arXiv 2610.11833v1 (preprint)}. \href{https://arxiv.org/abs/2610.11833v1}{arXiv 2610.11833v1}.
+
+\bibitem{rigotti} Mattia Rigotti, Daniel Ben Dayan Rubin, Xiao-Jing Wang, Stefano Fusi (2010). Internal representation of task rules by recurrent dynamics: the importance of the diversity of neural responses. \emph{Frontiers in Computational Neuroscience 4, article 24}. \href{https://doi.org/10.3389/fncom.2010.00024}{doi\enspace 10.3389/fncom.2010.00024}.
+
+\bibitem{barak} Omri Barak, Mattia Rigotti, Stefano Fusi (2013). The Sparseness of Mixed Selectivity Neurons Controls the Generalization–Discrimination Trade-Off. \emph{The Journal of Neuroscience 33(9), 3844–3856}. \href{https://doi.org/10.1523/jneurosci.2753-12.2013}{doi\enspace 10.1523/jneurosci.2753-12.2013}.
+
+\bibitem{zadd} Xuezhou Zhang, Sarah Tan, Paul Koch, Yin Lou, Urszula Chajewska, Rich Caruana (2019). Axiomatic Interpretability for Multiclass Additive Models. \emph{Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery \& Data Mining, 226–234}. \href{https://doi.org/10.1145/3292500.3330898}{doi\enspace 10.1145/3292500.3330898}.
+
+\bibitem{scott} Dana Scott (1964). Measurement structures and linear inequalities. \emph{Journal of Mathematical Psychology 1(2), 233–247}. \href{https://doi.org/10.1016/0022-2496(64)90002-1}{doi\enspace 10.1016/0022-2496(64)90002-1}.
+
+\bibitem{harrison} Matthew Harrison-Trainor, Wesley H. Holliday, Thomas F. Icard III (2016). A note on cancellation axioms for comparative probability. \emph{Theory and Decision 80(1), 159–166}. \href{https://doi.org/10.1007/s11238-015-9491-2}{doi\enspace 10.1007/s11238-015-9491-2}.
+
+\bibitem{strauss} Stephen P. L. Diliberto, Ernst Gabor Straus (1951). On the approximation of a function of several variables by the sum of functions of fewer variables. \emph{Pacific Journal of Mathematics 1(2), 195–210}. \href{https://doi.org/10.2140/pjm.1951.1.195}{doi\enspace 10.2140/pjm.1951.1.195}.
+
+\bibitem{booth} Joseph Singleton, Richard Booth (2021). Rankings for Bipartite Tournaments via Chain Editing. \emph{Proceedings of the 20th International Conference on Autonomous Agents and MultiAgent Systems, 1236–1244}. \href{https://archive.illc.uva.nl/AAMAS-2021/pdfs/p1236.pdf}{Source}.
+
+\bibitem{baharev} Ali Baharev, Hermann Schichl, Arnold Neumaier, Tobias Achterberg (2021). An Exact Method for the Minimum Feedback Arc Set Problem. \emph{ACM Journal of Experimental Algorithmics 26(1), Article 1.4}. \href{https://doi.org/10.1145/3446429}{doi\enspace 10.1145/3446429}.
+
+\bibitem{charon} Irène Charon, Olivier Hudry (2006). A branch-and-bound algorithm to solve the linear ordering problem for weighted tournaments. \emph{Discrete Applied Mathematics 154(15), 2097–2116}. \href{https://doi.org/10.1016/j.dam.2005.04.020}{doi\enspace 10.1016/j.dam.2005.04.020}.
+
+\bibitem{learn} Yang-Hui He, Minhyong Kim (2019). Learning Algebraic Structures: Preliminary Investigations. \emph{arXiv 1905.02263v1 (preprint)}. \href{https://arxiv.org/abs/1905.02263v1}{arXiv 1905.02263v1}.
+
+\bibitem{grover} Hybrid Circuit AI Research Archive (2026). GROVER. Recurrence on a cyclic table. \emph{Original experiment, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/GROVER.md}{Archived source}.
+
+\bibitem{vtrain} Hybrid Circuit AI Research Archive (2026). Full-batch learning and checkpoint controls. \emph{Source code, Bosonoo/hybrid-circuit-ai, revision db563ed32043}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/db563ed3204321e0dd0ae23968262edb5e0cb458/shared_board/chatgpt/circuit_v2/fourcorners_train.py}{Archived source}.
+
+\bibitem{newdraw} Hybrid Circuit AI Research Archive (2026). Fresh tables, cuts and starting weights. \emph{Design commitments, Bosonoo/hybrid-circuit-ai, revision db63c8be00db}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/db63c8be00dbdd324f01e5fc705ce29166b0647b/shared_board/chatgpt/circuit_v2/RULEPATCHR_DRAWS.md}{Archived source}.
+
+\bibitem{adamw} Ilya Loshchilov, Frank Hutter (2019). Decoupled Weight Decay Regularization. \emph{arXiv 1711.05101v3 (preprint)}. \href{https://arxiv.org/abs/1711.05101v3}{arXiv 1711.05101v3}.
+
+\bibitem{torch} A. Paszke, S. Gross, F. Massa, A. Lerer, J. Bradbury, G. Chanan, T. Killeen, Z. Lin, N. Gimelshein, L. Antiga, A. Desmaison, A. Kopf, E. Yang, Z. DeVito, M. Raison, A. Tejani, S. Chilamkurthy, B. Steiner, L. Fang, J. Bai, S. Chintala (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. \emph{Advances in Neural Information Processing Systems 32}. \href{https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html}{Source}.
+
+\bibitem{birge} John R. Birge, François Louveaux (2011). Introduction to Stochastic Programming. \emph{Springer, New York, second edition}. \href{https://doi.org/10.1007/978-1-4614-0237-4}{doi\enspace 10.1007/978-1-4614-0237-4}.
+
+\bibitem{vpart} Hybrid Circuit AI Research Archive (2026). Prediction on incomplete assignments. \emph{Additional diagnostic, Bosonoo/hybrid-circuit-ai, revision ae839e9d4e17}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/ae839e9d4e17d4e8c444148d232ffa4b93d7415e/shared_board/chatgpt/circuit_v2/SAMEORDER_PARTIAL.md}{Archived source}.
+
+\bibitem{vres} Hybrid Circuit AI Research Archive (2026). Paired outcomes and numerical robustness in the first linked design. \emph{Research record, Bosonoo/hybrid-circuit-ai, revision 89ffdcf22ebb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/89ffdcf22ebbb0898173d612f57b2c2c6f59fc77/shared_board/chatgpt/circuit_v2/FOURCORNERS_RESULTS.md}{Archived source}.
+
+\bibitem{confirm} Hybrid Circuit AI Research Archive (2026). A prospective test excluding all intact source choices. \emph{Research protocol, Bosonoo/hybrid-circuit-ai, revision 07903ada1e8e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/07903ada1e8efa3d700633a24a03d90415742a1f/shared_board/chatgpt/circuit_v2/FOURCORNERSR.md}{Archived source}.
+
+\bibitem{odres} Hybrid Circuit AI Research Archive (2026). Losses under shared and separate explanations. \emph{Research record, Bosonoo/hybrid-circuit-ai, revision a41675cdb0bb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/a41675cdb0bb3b4b2cf633807e39e25c37425195/shared_board/chatgpt/circuit_v2/SAMEORDER_RESULTS.md}{Archived source}.
+
+\bibitem{ypool} Hybrid Circuit AI Research Archive (2026). Can any monotone combination of the two intact answers explain a success? \emph{Research record, Bosonoo/hybrid-circuit-ai, revision b97804f7efc9}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/b97804f7efc99b7165334aaa5918daee0c6d2d5e/shared_board/chatgpt/circuit_v2/SCOREPOOL.md}{Archived source}.
+
+\bibitem{vchk} Hybrid Circuit AI Research Archive (2026). Enumeration of the binary order problem. \emph{Source code, Bosonoo/hybrid-circuit-ai, revision 707230f6c9cc}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/707230f6c9cc8f04a130909c97c9957723b0e4ec/shared_board/chatgpt/circuit_v2/sameorder_bound.py}{Archived source}.
+
+\bibitem{nagy} Zoltán Lóránt Nagy (2019). Supersaturation of C4: From Zarankiewicz towards Erdős–Simonovits–Sidorenko. \emph{European Journal of Combinatorics 75, 19–31}. \href{https://doi.org/10.1016/j.ejc.2018.07.015}{doi\enspace 10.1016/j.ejc.2018.07.015}.
+
+\bibitem{vdcode} Hybrid Circuit AI Research Archive (2026). Verify the common-matrix calculation. \emph{Source code, Bosonoo/hybrid-circuit-ai, revision 4bf0dda1bf0f}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/4bf0dda1bf0f871b17323b6634e84111a6f71915/shared_board/chatgpt/circuit_v2/sameorder_density.py}{Archived source}.
+
+\bibitem{vpartcheck} Hybrid Circuit AI Research Archive (2026). Verification of losses on incomplete assignments. \emph{Proof and checks, Bosonoo/hybrid-circuit-ai, revision a4426d8faa45}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/a4426d8faa453c381faa2e63b6e96d93ec17ad43/shared_board/chatgpt/circuit_v2/SAMEORDER_PARTIAL_CHECKS.md}{Archived source}.
+
+\bibitem{repairV} Hybrid Circuit AI Research Archive (2026). An infeasible donor configuration in the first score pass. \emph{Correction and reproducing test, Bosonoo/hybrid-circuit-ai, revision 07903ada1e8e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/07903ada1e8efa3d700633a24a03d90415742a1f/shared_board/chatgpt/circuit_v2/FOURCORNERS_REPAIR.md}{Archived source}.
+
+\bibitem{vcount} Hybrid Circuit AI Research Archive (2026). Two independent counts of joint source use. \emph{Source code, Bosonoo/hybrid-circuit-ai, revision 707230f6c9cc}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/707230f6c9cc8f04a130909c97c9957723b0e4ec/shared_board/chatgpt/circuit_v2/sameorder_count.py}{Archived source}.
+
+\bibitem{vpartprog} Hybrid Circuit AI Research Archive (2026). Costs after removing all complete rectangles. \emph{Source code, Bosonoo/hybrid-circuit-ai, revision a4426d8faa45}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/a4426d8faa453c381faa2e63b6e96d93ec17ad43/shared_board/chatgpt/circuit_v2/sameorder_partial.py}{Archived source}.
+
+\bibitem{guo} Jiong Guo, Falk Hüffner, Hannes Moser (2007). Feedback arc set in bipartite tournaments is NP-complete. \emph{Information Processing Letters 102(2–3), 62–65}. \href{https://doi.org/10.1016/j.ipl.2006.11.016}{doi\enspace 10.1016/j.ipl.2006.11.016}.
+
+\bibitem{vsolver} Hybrid Circuit AI Research Archive (2026). Order search and optimality verification. \emph{Source code, Bosonoo/hybrid-circuit-ai, revision 707230f6c9cc}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/707230f6c9cc8f04a130909c97c9957723b0e4ec/shared_board/chatgpt/circuit_v2/sameorder_exact.py}{Archived source}.
+
+\bibitem{pfplan} Hybrid Circuit AI Research Archive (2026). Reproduction by insertion profiles. \emph{Research record, Bosonoo/hybrid-circuit-ai, revision 6e808adf2422}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/6e808adf242241b7faa38da9f8116e001986f692/shared_board/chatgpt/circuit_v2/SAMEORDER_PROFILES.md}{Archived source}.
+
+\bibitem{origstop} Hybrid Circuit AI Research Archive (2026). The first proof search, timing limit and remaining intervals. \emph{Research record, Bosonoo/hybrid-circuit-ai, revision 785901e174e8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/785901e174e8908a0cc8b3479c0cf99e1cfb7a08/shared_board/chatgpt/circuit_v2/SAMEORDER_ATTEMPT.md}{Archived source}.
+
+\bibitem{pfcode} Hybrid Circuit AI Research Archive (2026). Insertion profiles, independent check and small graph tests. \emph{Research record, Bosonoo/hybrid-circuit-ai, revision 0d1ba282d0af}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/0d1ba282d0af43851e549747c118453a3dc79150/shared_board/chatgpt/circuit_v2/SAMEORDER_PROFILE_CHECKS.md}{Archived source}.
+
+\bibitem{vpublic} Hybrid Circuit AI Research Archive (2026). Reconstructing and verifying the public packages. \emph{Research record, Bosonoo/hybrid-circuit-ai, revision a981e1f2137d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/a981e1f2137dc549db2f7a02b3590749db2ff13c/shared_board/chatgpt/circuit_v2/PAPER_REBUILDS.md}{Archived source}.
+
+\bibitem{vdisplay} Hybrid Circuit AI Research Archive (2026). Recompute the displayed quantities from the archived decisions. \emph{Source code, Bosonoo/hybrid-circuit-ai, revision 023e06c398c6}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/023e06c398c6696e3aa3ea0110f82ccce1c526cb/shared_board/chatgpt/circuit_v2/fourcorners_tables.py}{Archived source}.
+
+\bibitem{profiletables} Hybrid Circuit AI Research Archive (2026). Display reconstruction with the independent optimization records. \emph{Source code, Bosonoo/hybrid-circuit-ai, revision a41675cdb0bb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/a41675cdb0bb3b4b2cf633807e39e25c37425195/shared_board/chatgpt/circuit_v2/profile_tables.py}{Archived source}.
+
+\end{thebibliography}
+
+\endgroup

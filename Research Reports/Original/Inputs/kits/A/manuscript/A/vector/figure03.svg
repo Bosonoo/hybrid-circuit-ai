@@ -1,0 +1,88 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 216" width="960" height="437">
+<title>Figure 3</title><desc>All 53 positive increases over precommitment. Points with very similar values are separated vertically. The other 1,638 observations are exactly zero and omitted from this logarithmic axis. Both observations to the right of the criterion concern the same spelling.</desc>
+<text x="0" y="10" font-size="9.9" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Reader</text>
+<text x="468.2756" y="10" font-size="9.55" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Count</text>
+<text x="373.8963" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">.01 criterion</text>
+<line x1="97" y1="178" x2="97" y2="16" fill="none" stroke="#B5C7CC" stroke-width="0.44"/>
+<text x="97" y="191" font-size="8.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.0000001</text>
+<line x1="152.3793" y1="178" x2="152.3793" y2="16" fill="none" stroke="#B5C7CC" stroke-width="0.44"/>
+<text x="152.3793" y="191" font-size="8.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">.000001</text>
+<line x1="207.7585" y1="178" x2="207.7585" y2="16" fill="none" stroke="#B5C7CC" stroke-width="0.44"/>
+<text x="207.7585" y="191" font-size="8.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">.00001</text>
+<line x1="263.1378" y1="178" x2="263.1378" y2="16" fill="none" stroke="#B5C7CC" stroke-width="0.44"/>
+<text x="263.1378" y="191" font-size="8.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">.0001</text>
+<line x1="318.5171" y1="178" x2="318.5171" y2="16" fill="none" stroke="#B5C7CC" stroke-width="0.44"/>
+<text x="318.5171" y="191" font-size="8.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">.001</text>
+<line x1="373.8963" y1="178" x2="373.8963" y2="16" fill="none" stroke="#A04622" stroke-width="1"/>
+<text x="373.8963" y="191" font-size="8.5" text-anchor="middle" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">.01</text>
+<line x1="429.2756" y1="178" x2="429.2756" y2="16" fill="none" stroke="#B5C7CC" stroke-width="0.44"/>
+<text x="429.2756" y="191" font-size="8.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">.1</text>
+<line x1="97" y1="178" x2="429.2756" y2="178" fill="none" stroke="#465D68" stroke-width="0.54"/>
+<text x="263.1378" y="211.2" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">Absolute gain in critical fraction (logarithmic scale)</text>
+<text x="0" y="34.3333" font-size="9.6" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Simultaneous 1</text>
+<text x="468.2756" y="34.3333" font-size="9.6" text-anchor="end" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">9</text>
+<circle cx="105.6844" cy="31.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="180.3412" cy="31.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="212.2325" cy="31.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="262.3572" cy="31.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="295.4213" cy="31.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="303.2549" cy="31.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="333.4344" cy="31.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="335.8738" cy="36.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="356.0762" cy="31.3333" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<text x="0" y="61" font-size="9.6" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Simultaneous 2</text>
+<text x="468.2756" y="61" font-size="9.6" text-anchor="end" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">9</text>
+<circle cx="156.8993" cy="58" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="192.8456" cy="58" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="201.5596" cy="58" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="211.064" cy="58" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="220.5459" cy="58" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="269.3879" cy="58" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="299.2522" cy="58" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="420.23" cy="58" r="2.18" fill="#A04622" stroke="none" stroke-width="1"/>
+<circle cx="421.5039" cy="63" r="2.18" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="0" y="87.6667" font-size="9.6" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Simultaneous 3</text>
+<text x="468.2756" y="87.6667" font-size="9.6" text-anchor="end" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">7</text>
+<circle cx="171.71" cy="84.6667" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="191.6527" cy="84.6667" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="294.9486" cy="84.6667" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="299.4854" cy="89.6667" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="299.749" cy="79.6667" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="347.4258" cy="84.6667" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<circle cx="356.6701" cy="84.6667" r="2.18" fill="#006257" stroke="none" stroke-width="1"/>
+<text x="0" y="114.3333" font-size="9.6" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Sequential 1</text>
+<text x="468.2756" y="114.3333" font-size="9.6" text-anchor="end" font-weight="bold" fill="#245A8A" font-family="Calibri, Arial, sans-serif">8</text>
+<line x1="0" y1="98" x2="468.2756" y2="98" fill="none" stroke="#B5C7CC" stroke-width="0.52"/>
+<circle cx="237.5568" cy="111.3333" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="259.2762" cy="111.3333" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="260.6155" cy="116.3333" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="283.3451" cy="111.3333" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="307.4605" cy="111.3333" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="323.9627" cy="111.3333" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="325.3901" cy="116.3333" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="326.7983" cy="106.3333" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<text x="0" y="141" font-size="9.6" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Sequential 2</text>
+<text x="468.2756" y="141" font-size="9.6" text-anchor="end" font-weight="bold" fill="#245A8A" font-family="Calibri, Arial, sans-serif">14</text>
+<circle cx="226.6464" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="253.1759" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="260.5236" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="268.2849" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="305.6482" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="311.037" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="311.1631" cy="143" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="324.3901" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="325.4022" cy="143" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="335.936" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="339.8984" cy="143" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="350.65" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="357.2082" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="368.157" cy="138" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<text x="0" y="167.6667" font-size="9.6" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Sequential 3</text>
+<text x="468.2756" y="167.6667" font-size="9.6" text-anchor="end" font-weight="bold" fill="#245A8A" font-family="Calibri, Arial, sans-serif">6</text>
+<circle cx="210.8827" cy="164.6667" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="230.1677" cy="164.6667" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="259.5702" cy="164.6667" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="260.4081" cy="169.6667" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="315.6572" cy="164.6667" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+<circle cx="336.8704" cy="164.6667" r="2.18" fill="#245A8A" stroke="none" stroke-width="1"/>
+</svg>

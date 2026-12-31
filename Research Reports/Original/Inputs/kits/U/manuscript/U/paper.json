@@ -1,0 +1,18 @@
+{
+  "title": "When does a state exchange recover an exception to a rule?",
+  "short": "Recurrent states and exceptions",
+  "subject": "Recovery of conflicting labels from exchanged recurrent states under every common source assignment",
+  "keywords": "Memorization, noisy labels, compositionality, recurrent networks, interchange interventions, perfect matchings, cycle certificates",
+  "series": "Research article    /    Recurrent computation",
+  "commit": "71aa8310ab2c4c1e6b5637f001de645310ad3b49",
+  "date": "31 December 2026",
+  "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+  "project": "/shared_board/chatgpt/circuit_v2/",
+  "accent": "#135F64",
+  "pale": "#E8F4F1",
+  "math_spacing": true,
+  "reader_type": [
+    12.35,
+    17.6
+  ]
+}

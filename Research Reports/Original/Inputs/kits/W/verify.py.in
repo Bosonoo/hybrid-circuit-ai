@@ -1,0 +1,90 @@
+"""Reconstruct the article from five verified evidence directories.
+
+Requires CPython 3.13 in the recorded environment, with assertions enabled.
+The check mode uses NumPy. This driver does not perform training. See README.md
+for the three separate cold starts, the two follow-up checks and their limits.
+"""
+from hashlib import sha256
+from pathlib import Path
+import argparse
+import json
+import os
+import subprocess
+import sys
+import time
+
+ROOT=Path(__file__).resolve().parent
+COHORTS="UVXYZ"
+
+
+def fail(ok,detail):
+    if not ok:
+        raise ValueError(detail)
+
+
+def check_package():
+    inventory=ROOT/"CHECKSUMS.sha256"
+    fail(inventory.resolve(strict=True)==inventory,"redirected inventory")
+    names=set()
+    for line in inventory.read_text("utf8").splitlines():
+        h,entry=line.split("  ",1)
+        path=ROOT/entry
+        fail(path.is_relative_to(ROOT) and path.resolve(strict=True)==path and
+             path.relative_to(ROOT).as_posix()==entry and entry.casefold() not in names,entry)
+        names.add(entry.casefold())
+        fail(sha256(path.read_bytes()).hexdigest()==h,entry)
+    print("Verified package",len(names),"checksums",flush=True)
+
+
+def run(base,*options):
+    flags=["-I","-B","-X","utf8"]
+    if sys.flags.no_site:
+        flags.append("-S")
+    cmd=[sys.executable,*flags,*map(str,options)]
+    print(base.name,*options,flush=True)
+    subprocess.run(cmd,cwd=base,env={**os.environ,"OPENBLAS_NUM_THREADS":"1",
+                   "MKL_NUM_THREADS":"1","OMP_NUM_THREADS":"1","CUDA_VISIBLE_DEVICES":""},
+                   check=True)
+
+
+def main():
+    if not (__debug__ and sys.flags.isolated):
+        raise RuntimeError("Use -I -B without disabling assertions")
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("action",nargs="?",default="tables",
+                        choices=("contents","tables","brief","check","viewer"))
+    action=parser.parse_args().action
+    if action=="check" and sys.flags.no_site:
+        parser.error("Remove -S for the numerical check")
+    start=time.monotonic()
+    check_package()
+    if action=="contents":
+        return
+    flags=[]
+    pins=json.loads((ROOT/"cohorts.json").read_bytes())
+    fail(set(pins)==set(COHORTS),"cohort keys")
+    for k in COHORTS:
+        base=ROOT/k
+        recorded=pins[k]
+        raw=(base/"source_manifest.json").read_bytes()
+        fail(sha256(raw).hexdigest()==recorded["hash"],k)
+        manifest=json.loads(raw)
+        fail(manifest["revision"]==recorded["revision"] and
+             len(manifest["source"])==recorded["count"] and
+             sum(r["bytes"]for r in manifest["source"].values())==recorded["bytes"],k)
+        run(base,"verify.py",action if action in ("brief","check") else "source")
+        flags.extend(["--"+k.lower(),k])
+    ref=ROOT/"manuscript"/"W"/"figures.json"
+    fail(ref.read_bytes()==(ROOT/"figures.json").read_bytes(),"same display data")
+    run(ROOT,"paper_joint.py",*flags,"--check","figures.json")
+    if action in ("brief","check"):
+        run(ROOT,"twomatch_limit.py")
+    if action=="check":
+        run(ROOT,"twomatch_limit.py","--reverse")
+    if action=="viewer":
+        run(ROOT,"explore.py",*flags,"--out","Explore.html")
+    print("Verified",action,"seconds",round(time.monotonic()-start,2),flush=True)
+
+
+if __name__=="__main__":
+    main()

@@ -1,0 +1,106 @@
+"""Check a local manuscript's structure, link targets and reference exports.
+
+Usage: python -I -B manuscript/validate.py A  (substitute the paper letter).
+Requires pypdf. No network, downloads, HTML scripting or training.
+"""
+from argparse import ArgumentParser
+from html.parser import HTMLParser
+from pathlib import Path
+import json
+import re
+import sys
+from xml.etree import ElementTree as ET
+
+from pypdf import PdfReader
+
+BASE=Path(__file__).resolve().parent
+sys.path.insert(0, str(BASE))
+from bibliography import ensure, read_json, exports
+
+
+class Document(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.destinations=set()
+        self.links=[]
+        self.counts={}
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        self.counts[tag]=self.counts.get(tag,0)+1
+        ensure(tag not in {'script','iframe','form','link','base','embed','object'},tag)
+        ensure(not any(k.startswith('on') for k in attrs),tag)
+        if 'id' in attrs:
+            key=attrs['id']
+            ensure(key not in self.destinations,key)
+            self.destinations.add(key)
+        if 'href' in attrs:
+            self.links.append(attrs['href'])
+        if 'src' in attrs:
+            ensure(attrs['src'].startswith('data:'),tag)
+
+
+def validate(label):
+    ensure(len(label)==1 and label.isupper() and label.isalpha(),label)
+    folder=BASE/label
+    layout=read_json(folder/'layout.json')
+    refs=read_json(folder/'references.json')
+    src=(folder/'body.md').read_text('utf-8')
+    exhibits=read_json(folder/'figures.json')
+    urls={r['url'] for r in refs.values()}
+    for name,s in exports(folder).items():
+        ensure((folder/name).read_text('utf-8')==s,name)
+    figs=re.findall(r'^::fig (\S+)',src,re.M)
+    tabs=re.findall(r'^::tab (\S+)',src,re.M)
+    ensure(len(set(figs+tabs))==len(figs)+len(tabs),label)
+    ensure(set(figs+tabs)==set(exhibits),(label,'exhibits',set(exhibits)-set(figs+tabs)))
+    for keys in (figs,tabs):
+        ensure([exhibits[k]['number'] for k in keys]==list(range(1,len(keys)+1)),keys)
+    for fig in figs:
+        f=folder/'vector'/('figure%02d.svg'%exhibits[fig]['number'])
+        ensure(ET.parse(f).getroot().tag.endswith('svg'),fig)
+    doc=Document((folder/'article.html').read_text('utf-8'))
+    for link in doc.links:
+        if link.startswith('#'):
+            ensure(link[1:] in doc.destinations,(label,link))
+        else:
+            ensure(link.startswith('https://'),link)
+    ensure(urls<=set(doc.links),(label,'web',urls-set(doc.links)))
+    ensure(doc.counts.get('svg')==len(figs),(label,doc.counts.get('svg')))
+    ensure(doc.counts.get('table')==len(tabs),(label,doc.counts.get('table')))
+    pdf=PdfReader(folder/'manuscript.pdf',strict=True)
+    ensure(len(pdf.pages)==len(layout['pages'])==src.count('<!-- page '),label)
+    ensure(all(pg['remaining']>=0 for pg in layout['pages']),label)
+    pages={pg.indirect_reference.idnum for pg in pdf.pages}
+    internal=0
+    external=set()
+    for i,page in enumerate(pdf.pages,1):
+        w,h=map(float,(page.mediabox.width,page.mediabox.height))
+        for item in page.get('/Annots',[]):
+            link=item.get_object()
+            ensure(str(link['/Subtype'])=='/Link',link)
+            x0,y0,x1,y1=map(float,link['/Rect'])
+            ensure(0<=x0<=x1<=w and 0<=y0<=y1<=h,(i,link))
+            if '/Dest' in link:
+                target=link['/Dest']
+                ensure(target[0].idnum in pages,(i,target))
+                internal+=1
+            else:
+                op=link['/A']
+                ensure(str(op['/S'])=='/URI' and str(op['/URI']).startswith('https://'),(i,link))
+                external.add(str(op['/URI']))
+    ensure(urls<=external,(label,'PDF',urls-external))
+    return dict(paper=label,pages=len(pdf.pages),source_words=sum(pg['words'] for pg in layout['pages']),
+                numbered_equations=len(re.findall(r'^::eq ',src,re.M)),tables=len(tabs),
+                figures=len(figs),references=len(refs),internal_pdf_links=internal,
+                distinct_pdf_urls=len(external),internal_web_links=sum(u.startswith('#') for u in doc.links),
+                web_equations=doc.counts.get('math',0))
+
+
+if __name__=='__main__':
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument('labels',nargs='+')
+    for label in parser.parse_args().labels:
+        print(json.dumps(validate(label),sort_keys=True))

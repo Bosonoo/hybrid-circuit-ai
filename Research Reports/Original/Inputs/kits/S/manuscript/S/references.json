@@ -1,0 +1,601 @@
+{
+  "fplan": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Fixed-norm comparison after the strict-win calculation",
+    "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision 55a5bea41e67",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/55a5bea41e67ab6da1aa0a47186ba8258074b487/shared_board/chatgpt/circuit_v2/SCOREFLOOR.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREFLOOR.md  ·  55a5bea41e",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Protocol, commit 55a5bea41e67ab6da1aa0a47186ba8258074b487"
+    }
+  },
+  "stable": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Single-leg confirmation protocol and histories",
+    "pub": "Prior experiment, Bosonoo/hybrid-circuit-ai, revision f613b5bb9875",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/f613b5bb98754614f545a1719a4a1f8d2b150b64/shared_board/chatgpt/circuit_v2/FACTORTABLE.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FACTORTABLE.md  ·  f613b5bb98",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Prior experiment, commit f613b5bb98754614f545a1719a4a1f8d2b150b64"
+    }
+  },
+  "split": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Independent feedback interventions on three cyclic tables",
+    "pub": "Prospective protocol, Bosonoo/hybrid-circuit-ai, revision e03e00d3b872",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e03e00d3b8723a16a48d4089a934b5d9c4d17811/shared_board/chatgpt/circuit_v2/SPLITINK.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SPLITINK.md  ·  e03e00d3b8",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Prospective protocol, commit e03e00d3b8723a16a48d4089a934b5d9c4d17811"
+    }
+  },
+  "sirep": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Two-path replication and scoring contract",
+    "pub": "Reproduction guide, Bosonoo/hybrid-circuit-ai, revision d622024ddbe5",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/d622024ddbe53b2c2e0bf3384dce19b9ec346b98/shared_board/chatgpt/circuit_v2/SPLITINK_CHECKS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SPLITINK_CHECKS.md  ·  d622024ddb",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Reproduction guide, commit d622024ddbe53b2c2e0bf3384dce19b9ec346b98"
+    }
+  },
+  "audit": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Joint feedback study. Tables and figure data",
+    "pub": "Software and study archive, Bosonoo/hybrid-circuit-ai, revision f613b5bb9875",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/f613b5bb98754614f545a1719a4a1f8d2b150b64/shared_board/chatgpt/circuit_v2/feedback_tables.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  feedback_tables.py  ·  f613b5bb98",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Software and study archive, commit f613b5bb98754614f545a1719a4a1f8d2b150b64"
+    }
+  },
+  "cone": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Shared and local mixtures on previously observed decisions",
+    "pub": "Secondary analysis plan, Bosonoo/hybrid-circuit-ai, revision da9aa1d9d9b7",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/da9aa1d9d9b7e7ce94c6b0ca21ae72d664197e9a/shared_board/chatgpt/circuit_v2/SCORECONE.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCORECONE.md  ·  da9aa1d9d9",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary analysis plan, commit da9aa1d9d9b7e7ce94c6b0ca21ae72d664197e9a"
+    }
+  },
+  "conecheck": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Strict reachability and maximum counts for score mixtures",
+    "pub": "Certificate guide, Bosonoo/hybrid-circuit-ai, revision a004927869f9",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a004927869f9856bf5a5cc4ca8ef94d11bc370a7/shared_board/chatgpt/circuit_v2/SCORECONE_CHECKS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCORECONE_CHECKS.md  ·  a004927869",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Certificate guide, commit a004927869f9856bf5a5cc4ca8ef94d11bc370a7"
+    }
+  },
+  "hull": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "A check before the last normalization",
+    "pub": "Secondary analysis plan, Bosonoo/hybrid-circuit-ai, revision 728ee57d846b",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/728ee57d846bf6fa8687f377bb87d0ca54f3ece2/shared_board/chatgpt/circuit_v2/SCOREHULL.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREHULL.md  ·  728ee57d84",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary analysis plan, commit 728ee57d846bf6fa8687f377bb87d0ca54f3ece2"
+    }
+  },
+  "hucheck": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Exact terminal contractions and projections",
+    "pub": "Certificate guide, Bosonoo/hybrid-circuit-ai, revision 9fe83b47f181",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9fe83b47f1811a82b196c0d49d94f74525dcbcdd/shared_board/chatgpt/circuit_v2/SCOREHULL_CHECKS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREHULL_CHECKS.md  ·  9fe83b47f1",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Certificate guide, commit 9fe83b47f1811a82b196c0d49d94f74525dcbcdd"
+    }
+  },
+  "theory": {
+    "authors": [
+      "Atticus Geiger",
+      "Duligur Ibeling",
+      "Amir Zur",
+      "Maheep Chaudhary",
+      "Sonakshi Chauhan",
+      "Jing Huang",
+      "Aryaman Arora",
+      "Zhengxuan Wu",
+      "Noah Goodman",
+      "Christopher Potts",
+      "Thomas Icard"
+    ],
+    "title": "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability",
+    "year": 2025,
+    "url": "https://www.jmlr.org/papers/v26/23-0058.html",
+    "short": "jmlr.org/papers/v26/23-0058.html",
+    "pub": "Journal of Machine Learning Research 26(83), 1–64",
+    "bib": {
+      "kind": "article",
+      "journal": "Journal of Machine Learning Research",
+      "volume": "26",
+      "number": "83",
+      "pages": "1--64",
+      "author": "Atticus Geiger and Duligur Ibeling and Amir Zur and Maheep Chaudhary and Sonakshi Chauhan and Jing Huang and Aryaman Arora and Zhengxuan Wu and Noah Goodman and Christopher Potts and Thomas Icard"
+    }
+  },
+  "patch": {
+    "authors": [
+      "Stefan Heimersheim",
+      "Neel Nanda"
+    ],
+    "title": "How to use and interpret activation patching",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2404.15255v1",
+    "short": "arxiv.org/abs/2404.15255v1",
+    "pub": "arXiv 2404.15255v1 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Stefan Heimersheim and Neel Nanda",
+      "archivePrefix": "arXiv",
+      "eprint": "2404.15255v1"
+    }
+  },
+  "illusion": {
+    "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
+    "authors": [
+      "Aleksandar Makelov",
+      "Georg Lange",
+      "Atticus Geiger",
+      "Neel Nanda"
+    ],
+    "year": 2024,
+    "pub": "International Conference on Learning Representations 2024",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/70b8505ac79e3e131756f793cd80eb8d-Abstract-Conference.html",
+    "short": "proceedings.iclr.cc  ·  2024, 70b8505ac",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Aleksandar Makelov and Georg Lange and Atticus Geiger and Neel Nanda",
+      "booktitle": "International Conference on Learning Representations 2024"
+    }
+  },
+  "mix": {
+    "authors": [
+      "Yoav Gur-Arieh",
+      "Mor Geva",
+      "Atticus Geiger"
+    ],
+    "title": "Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2510.06182v2",
+    "short": "arxiv.org/abs/2510.06182v2",
+    "pub": "ICLR 2026, arXiv 2510.06182v2",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Gur-Arieh, Yoav and Geva, Mor and Geiger, Atticus",
+      "booktitle": "International Conference on Learning Representations",
+      "archivePrefix": "arXiv",
+      "eprint": "2510.06182v2"
+    }
+  },
+  "combine": {
+    "authors": [
+      "Melissa Wessel",
+      "Sebastian Hönig"
+    ],
+    "title": "How Language Models Combine Multiple Binding Mechanisms",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.33725v1",
+    "short": "arxiv.org/abs/2612.33725v1",
+    "pub": "arXiv 2612.33725v1 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Wessel, Melissa and Hönig, Sebastian",
+      "archivePrefix": "arXiv",
+      "eprint": "2612.33725v1"
+    }
+  },
+  "red": {
+    "authors": [
+      "Yuanao Wang",
+      "Isabel Papadimitriou"
+    ],
+    "title": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.08358v1",
+    "short": "arxiv.org/abs/2612.08358v1",
+    "pub": "arXiv 2612.08358v1 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Wang, Yuanao and Papadimitriou, Isabel",
+      "archivePrefix": "arXiv",
+      "eprint": "2612.08358v1"
+    }
+  },
+  "margin": {
+    "authors": [
+      "Qinfeng Shi",
+      "Chunhua Shen",
+      "Rhys Hill",
+      "Anton van den Hengel"
+    ],
+    "title": "Is margin preserved after random projection?",
+    "year": 2012,
+    "url": "https://arxiv.org/abs/1206.4651v1",
+    "short": "arxiv.org/abs/1206.4651v1",
+    "pub": "ICML 2012, arXiv 1206.4651v1",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Shi, Qinfeng and Shen, Chunhua and Hill, Rhys and van den Hengel, Anton",
+      "archivePrefix": "arXiv",
+      "eprint": "1206.4651v1",
+      "booktitle": "Proceedings of the 29th International Conference on Machine Learning"
+    }
+  },
+  "locus": {
+    "authors": [
+      "Irene Tallini",
+      "Lorenzo Basile",
+      "Valentino Maiorca",
+      "Francesco Locatello",
+      "Alberto Cazzaniga"
+    ],
+    "title": "LocUS: Head Selection and Subspace Projection for Targeted Activation Steering",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.31122v2",
+    "short": "arxiv.org/abs/2609.31122v2",
+    "pub": "arXiv 2609.31122v2 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Tallini, Irene and Basile, Lorenzo and Maiorca, Valentino and Locatello, Francesco and Cazzaniga, Alberto",
+      "archivePrefix": "arXiv",
+      "eprint": "2609.31122v2"
+    }
+  },
+  "grass": {
+    "authors": [
+      "Dennis Amelunxen",
+      "Peter Bürgisser"
+    ],
+    "title": "A Coordinate-Free Condition Number for Convex Programming",
+    "year": 2012,
+    "url": "https://doi.org/10.1137/110835177",
+    "doi": "10.1137/110835177",
+    "short": "doi.org/10.1137/110835177",
+    "pub": "SIAM Journal on Optimization 22(3), 1029–1041",
+    "bib": {
+      "kind": "article",
+      "author": "Amelunxen, Dennis and Bürgisser, Peter",
+      "journal": "SIAM Journal on Optimization",
+      "volume": "22",
+      "number": "3",
+      "pages": "1029--1041"
+    }
+  },
+  "angles": {
+    "authors": [
+      "Alberto Seeger",
+      "David Sossa"
+    ],
+    "title": "Critical angles between two convex cones I. General theory",
+    "year": 2016,
+    "url": "https://doi.org/10.1007/s11750-015-0375-y",
+    "doi": "10.1007/s11750-015-0375-y",
+    "short": "doi.org/10.1007/s11750-015-0375-y",
+    "pub": "TOP 24(1), 44–65",
+    "bib": {
+      "kind": "article",
+      "author": "Seeger, Alberto and Sossa, David",
+      "journal": "TOP",
+      "volume": "24",
+      "number": "1",
+      "pages": "44--65"
+    }
+  },
+  "special": {
+    "authors": [
+      "Alberto Seeger",
+      "David Sossa"
+    ],
+    "title": "Critical angles between two convex cones II. Special cases",
+    "year": 2016,
+    "url": "https://doi.org/10.1007/s11750-015-0382-z",
+    "doi": "10.1007/s11750-015-0382-z",
+    "short": "doi.org/10.1007/s11750-015-0382-z",
+    "pub": "TOP 24(1), 66–87",
+    "bib": {
+      "kind": "article",
+      "author": "Seeger, Alberto and Sossa, David",
+      "journal": "TOP",
+      "volume": "24",
+      "number": "1",
+      "pages": "66--87"
+    }
+  },
+  "deol": {
+    "authors": [
+      "Welington de Oliveira",
+      "Valentina Sessa",
+      "David Sossa"
+    ],
+    "title": "Computing Critical Angles Between Two Convex Cones",
+    "year": 2024,
+    "url": "https://doi.org/10.1007/s10957-024-02424-3",
+    "doi": "10.1007/s10957-024-02424-3",
+    "short": "doi.org/10.1007/s10957-024-02424-3",
+    "pub": "Journal of Optimization Theory and Applications 201(2), 866–898",
+    "bib": {
+      "kind": "article",
+      "author": "de Oliveira, Welington and Sessa, Valentina and Sossa, David",
+      "journal": "Journal of Optimization Theory and Applications",
+      "volume": "201",
+      "number": "2",
+      "pages": "866--898"
+    }
+  },
+  "four": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Nearest direction against the recorded competitors",
+    "pub": "Supplementary plan, Bosonoo/hybrid-circuit-ai, revision 0f9a235c3b0f",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/0f9a235c3b0fb217112a155846ff2f02639c529c/shared_board/chatgpt/circuit_v2/SCOREANGLE.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREANGLE.md  ·  0f9a235c3b",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Supplementary plan, commit 0f9a235c3b0fb217112a155846ff2f02639c529c"
+    }
+  },
+  "fourcheck": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Four-row relaxation and transposed matrix check",
+    "pub": "Proof and records, Bosonoo/hybrid-circuit-ai, revision 09f6bd3e800f",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/09f6bd3e800fcb139d9bf1f448d98bed4a5770bb/shared_board/chatgpt/circuit_v2/SCOREANGLE_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREANGLE_PROOF.md  ·  09f6bd3e80",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof and records, commit 09f6bd3e800fcb139d9bf1f448d98bed4a5770bb"
+    }
+  },
+  "all": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "All-class distance on the same cases",
+    "pub": "Supplementary plan, Bosonoo/hybrid-circuit-ai, revision 6f58aa8668e5",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/6f58aa8668e5e1ccf5148f96e3134496a955ed74/shared_board/chatgpt/circuit_v2/SCOREFIELD.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREFIELD.md  ·  6f58aa8668",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Supplementary plan, commit 6f58aa8668e5e1ccf5148f96e3134496a955ed74"
+    }
+  },
+  "allcheck": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Full winning cone, primal ray and dual cover",
+    "pub": "Proof and records, Bosonoo/hybrid-circuit-ai, revision f613b5bb9875",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/f613b5bb98754614f545a1719a4a1f8d2b150b64/shared_board/chatgpt/circuit_v2/SCOREFIELD_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREFIELD_PROOF.md  ·  f613b5bb98",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof and records, commit f613b5bb98754614f545a1719a4a1f8d2b150b64"
+    }
+  },
+  "boyd": {
+    "authors": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "year": 2004,
+    "title": "Convex Optimization",
+    "pub": "Cambridge University Press",
+    "doi": "10.1017/cbo9780511804441",
+    "url": "https://doi.org/10.1017/cbo9780511804441",
+    "bib": {
+      "kind": "book",
+      "author": "Boyd, Stephen and Vandenberghe, Lieven",
+      "publisher": "Cambridge University Press"
+    }
+  },
+  "btroos": {
+    "title": "Beyond local optimality conditions: the case of maximizing a convex function",
+    "authors": [
+      "Aharon Ben-Tal",
+      "Ernst Roos"
+    ],
+    "year": 2021,
+    "pub": "Optimization Online, manuscript dated February 25",
+    "url": "https://optimization-online.org/wp-content/uploads/2021/02/8270.pdf",
+    "short": "optimization-online.org, record 8270",
+    "bib": {
+      "kind": "misc",
+      "author": "Ben-Tal, Aharon and Roos, Ernst",
+      "howpublished": "Optimization Online, February 25, 2021"
+    }
+  },
+  "fmath": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Support on spherical sections with positive competitor margins",
+    "pub": "Derivation and validation, Bosonoo/hybrid-circuit-ai, revision 5edd2d76712d",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5edd2d76712da6d9b6786f2c932bfd389fdb7a67/shared_board/chatgpt/circuit_v2/SCOREFLOOR_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREFLOOR_PROOF.md  ·  5edd2d7671",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Derivation and validation, commit 5edd2d76712da6d9b6786f2c932bfd389fdb7a67"
+    }
+  },
+  "fcode": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Exact ray bounds for a prescribed system of leads",
+    "pub": "Solver, Bosonoo/hybrid-circuit-ai, revision 5edd2d76712d",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5edd2d76712da6d9b6786f2c932bfd389fdb7a67/shared_board/chatgpt/circuit_v2/scorefloor_math.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  scorefloor_math.py  ·  5edd2d7671",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Solver, commit 5edd2d76712da6d9b6786f2c932bfd389fdb7a67"
+    }
+  },
+  "ls": {
+    "title": "Solving Least Squares Problems",
+    "authors": [
+      "Charles L. Lawson",
+      "Richard J. Hanson"
+    ],
+    "year": 1995,
+    "pub": "Classics in Applied Mathematics 15, SIAM, 1995 reprint",
+    "url": "https://doi.org/10.1137/1.9781611971217",
+    "doi": "10.1137/1.9781611971217",
+    "short": "doi.org/10.1137/1.9781611971217",
+    "bib": {
+      "kind": "book",
+      "author": "Lawson, Charles L. and Hanson, Richard J.",
+      "publisher": "Society for Industrial and Applied Mathematics",
+      "volume": "15",
+      "series": "Classics in Applied Mathematics"
+    }
+  },
+  "block": {
+    "authors": [
+      "L. F. Portugal",
+      "J. J. Júdice",
+      "L. N. Vicente"
+    ],
+    "title": "A comparison of block pivoting and interior-point algorithms for linear least squares problems with nonnegative variables",
+    "year": 1994,
+    "url": "https://doi.org/10.1090/S0025-5718-1994-1250776-4",
+    "doi": "10.1090/S0025-5718-1994-1250776-4",
+    "short": "doi.org/10.1090/S0025-5718-1994-1250776-4",
+    "pub": "Mathematics of Computation 63(208), 625–643",
+    "bib": {
+      "kind": "article",
+      "author": "Portugal, L. F. and Júdice, J. J. and Vicente, L. N.",
+      "journal": "Mathematics of Computation",
+      "volume": "63",
+      "number": "208",
+      "pages": "625--643"
+    }
+  },
+  "copo": {
+    "authors": [
+      "Stefan Bundfuss",
+      "Mirjam Dür"
+    ],
+    "title": "Algorithmic copositivity detection by simplicial partition",
+    "year": 2008,
+    "url": "https://doi.org/10.1016/j.laa.2007.09.035",
+    "doi": "10.1016/j.laa.2007.09.035",
+    "short": "doi.org/10.1016/j.laa.2007.09.035",
+    "pub": "Linear Algebra and its Applications 428(7), 1511–1523",
+    "bib": {
+      "kind": "article",
+      "author": "Bundfuss, Stefan and Dür, Mirjam",
+      "journal": "Linear Algebra and its Applications",
+      "volume": "428",
+      "number": "7",
+      "pages": "1511--1523"
+    }
+  },
+  "fver": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Copositive check on the subdivision tree",
+    "pub": "Verification code, Bosonoo/hybrid-circuit-ai, revision 5edd2d76712d",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5edd2d76712da6d9b6786f2c932bfd389fdb7a67/shared_board/chatgpt/circuit_v2/scorefloor_verify.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  scorefloor_verify.py  ·  5edd2d7671",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Verification code, commit 5edd2d76712da6d9b6786f2c932bfd389fdb7a67"
+    }
+  },
+  "fmain": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Positive-margin intervals and aggregate results",
+    "pub": "Public measurements, Bosonoo/hybrid-circuit-ai, revision c460611edca6",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/c460611edca62b20e2004f9bfe0a6155bc0b5d36/shared_board/chatgpt/circuit_v2/metrics/scorefloor_summary_001.csv",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  scorefloor_summary_001.csv  ·  c460611edc",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Public measurements, commit c460611edca62b20e2004f9bfe0a6155bc0b5d36"
+    }
+  },
+  "ftab": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Display data for the fixed-norm analysis",
+    "pub": "Reconstruction program, Bosonoo/hybrid-circuit-ai, revision 2516b93f60ba",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/2516b93f60ba55a3b7e9e5e4033fd595cbf4b088/shared_board/chatgpt/circuit_v2/margin_tables.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  margin_tables.py  ·  2516b93f60",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Reconstruction program, commit 2516b93f60ba55a3b7e9e5e4033fd595cbf4b088"
+    }
+  }
+}

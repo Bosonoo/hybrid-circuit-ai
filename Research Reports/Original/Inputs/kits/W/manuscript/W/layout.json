@@ -1,0 +1,392 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 200,
+   "remaining": 123.7
+  },
+  {
+   "page": 2,
+   "section": "1   Research question",
+   "words": 329,
+   "remaining": 41.2
+  },
+  {
+   "page": 3,
+   "section": "2   Previous work",
+   "words": 320,
+   "remaining": 53.8
+  },
+  {
+   "page": 4,
+   "section": "2.1   What a patch can establish",
+   "words": 298,
+   "remaining": 135.1
+  },
+  {
+   "page": 5,
+   "section": "3   Design",
+   "words": 384,
+   "remaining": 37.3
+  },
+  {
+   "page": 6,
+   "section": "3.2   Intervention",
+   "words": 234,
+   "remaining": 37.4
+  },
+  {
+   "page": 7,
+   "section": "3.3   Sources and controls",
+   "words": 209,
+   "remaining": 79.4
+  },
+  {
+   "page": 8,
+   "section": "4   Measures",
+   "words": 307,
+   "remaining": 88.3
+  },
+  {
+   "page": 9,
+   "section": "5   How the question changed",
+   "words": 186,
+   "remaining": 40.0
+  },
+  {
+   "page": 10,
+   "section": "6   Replication",
+   "words": 179,
+   "remaining": 60.5
+  },
+  {
+   "page": 11,
+   "section": "6.1   Which answers persist?",
+   "words": 146,
+   "remaining": 90.6
+  },
+  {
+   "page": 12,
+   "section": "6.2   Excluding copy opportunities",
+   "words": 202,
+   "remaining": 73.3
+  },
+  {
+   "page": 13,
+   "section": "7   Linked exceptions",
+   "words": 322,
+   "remaining": 79.8
+  },
+  {
+   "page": 14,
+   "section": "7.2   Results on linked exceptions",
+   "words": 166,
+   "remaining": 93.3
+  },
+  {
+   "page": 15,
+   "section": "7.3   Rare failures",
+   "words": 148,
+   "remaining": 140.5
+  },
+  {
+   "page": 16,
+   "section": "8   One explanation",
+   "words": 189,
+   "remaining": 82.6
+  },
+  {
+   "page": 17,
+   "section": "8.1   Derivation",
+   "words": 323,
+   "remaining": 69.8
+  },
+  {
+   "page": 18,
+   "section": "8.3   Evidence from incomplete rectangles",
+   "words": 290,
+   "remaining": 181.2
+  },
+  {
+   "page": 19,
+   "section": "8.4   Measured losses",
+   "words": 179,
+   "remaining": 51.8
+  },
+  {
+   "page": 20,
+   "section": "8.5   Two reminders",
+   "words": 333,
+   "remaining": 148.8
+  },
+  {
+   "page": 21,
+   "section": "9   New targets for replication",
+   "words": 311,
+   "remaining": 143.0
+  },
+  {
+   "page": 22,
+   "section": "9.2   Excluding both intact winners",
+   "words": 75,
+   "remaining": 136.8
+  },
+  {
+   "page": 23,
+   "section": "9.3   The older prediction",
+   "words": 228,
+   "remaining": 38.1
+  },
+  {
+   "page": 24,
+   "section": "10   Can two second choices win?",
+   "words": 286,
+   "remaining": 184.1
+  },
+  {
+   "page": 25,
+   "section": "10.2   All eight choices",
+   "words": 103,
+   "remaining": 61.2
+  },
+  {
+   "page": 26,
+   "section": "10.3   Individual exclusions",
+   "words": 139,
+   "remaining": 37.8
+  },
+  {
+   "page": 27,
+   "section": "11   The first counterexample",
+   "words": 105,
+   "remaining": 43.3
+  },
+  {
+   "page": 28,
+   "section": "11.1   A reversal",
+   "words": 471,
+   "remaining": 37.3
+  },
+  {
+   "page": 29,
+   "section": "11.3   Earlier obstruction measures",
+   "words": 298,
+   "remaining": 162.1
+  },
+  {
+   "page": 30,
+   "section": "12   Interpretation",
+   "words": 308,
+   "remaining": 122.4
+  },
+  {
+   "page": 31,
+   "section": "12.2   Scope",
+   "words": 315,
+   "remaining": 169.3
+  },
+  {
+   "page": 32,
+   "section": "12.3   Next tests",
+   "words": 290,
+   "remaining": 196.9
+  },
+  {
+   "page": 33,
+   "section": "Appendix A   Transition",
+   "words": 198,
+   "remaining": 188.7
+  },
+  {
+   "page": 34,
+   "section": "Appendix A   Training details",
+   "words": 283,
+   "remaining": 135.1
+  },
+  {
+   "page": 35,
+   "section": "Appendix B   Proof and computation",
+   "words": 363,
+   "remaining": 54.3
+  },
+  {
+   "page": 36,
+   "section": "Appendix C   Replication",
+   "words": 274,
+   "remaining": 37.4
+  },
+  {
+   "page": 37,
+   "section": "Appendix C   Worked example",
+   "words": 253,
+   "remaining": 105.4
+  },
+  {
+   "page": 38,
+   "section": "Appendix C   Eight decisions",
+   "words": 271,
+   "remaining": 37.6
+  },
+  {
+   "page": 39,
+   "section": "Appendix C   Two assignments",
+   "words": 314,
+   "remaining": 37.6
+  },
+  {
+   "page": 40,
+   "section": "Appendix D   Short witnesses",
+   "words": 298,
+   "remaining": 37.0
+  },
+  {
+   "page": 41,
+   "section": "Appendix D   Shortest cycle",
+   "words": 387,
+   "remaining": 37.7
+  },
+  {
+   "page": 42,
+   "section": "Appendix D   Covering the arcs",
+   "words": 417,
+   "remaining": 37.0
+  },
+  {
+   "page": 43,
+   "section": "Appendix D   The eight-cycle",
+   "words": 400,
+   "remaining": 37.3
+  },
+  {
+   "page": 44,
+   "section": "Appendix D   Independent checks",
+   "words": 253,
+   "remaining": 216.2
+  },
+  {
+   "page": 45,
+   "section": "Declarations",
+   "words": 306,
+   "remaining": 53.8
+  },
+  {
+   "page": 46,
+   "section": "References    1–10",
+   "words": 4,
+   "remaining": 103.5
+  },
+  {
+   "page": 47,
+   "section": "References    11–20",
+   "words": 5,
+   "remaining": 77.2
+  },
+  {
+   "page": 48,
+   "section": "References    21–30",
+   "words": 5,
+   "remaining": 129.8
+  },
+  {
+   "page": 49,
+   "section": "References    31–40",
+   "words": 5,
+   "remaining": 142.9
+  },
+  {
+   "page": 50,
+   "section": "References    41–50",
+   "words": 5,
+   "remaining": 156.1
+  },
+  {
+   "page": 51,
+   "section": "References    51–60",
+   "words": 5,
+   "remaining": 169.2
+  },
+  {
+   "page": 52,
+   "section": "References    61–70",
+   "words": 5,
+   "remaining": 129.8
+  }
+ ],
+ "references": {
+  "power": 1,
+  "nanda": 2,
+  "doshi": 3,
+  "liuco": 4,
+  "du": 5,
+  "except": 6,
+  "hupkes": 7,
+  "lippl": 8,
+  "geo": 9,
+  "theory": 10,
+  "bucket": 11,
+  "ica": 12,
+  "shan": 13,
+  "bestpatch": 14,
+  "illusion": 15,
+  "meds": 16,
+  "boundmix": 17,
+  "cifest": 18,
+  "diverge": 19,
+  "learn": 20,
+  "diaconis": 21,
+  "hara": 22,
+  "psig": 23,
+  "adamw": 24,
+  "rp": 25,
+  "rpcheck": 26,
+  "rps": 27,
+  "auditop": 28,
+  "newplan": 29,
+  "newdraw": 30,
+  "results": 31,
+  "scott": 32,
+  "strauss": 33,
+  "more": 34,
+  "vdraw": 35,
+  "repairV": 36,
+  "vres": 37,
+  "vdesign": 38,
+  "vpart": 39,
+  "baharev": 40,
+  "odres": 41,
+  "tmproof": 42,
+  "mantel": 43,
+  "confirm": 44,
+  "xdraw": 45,
+  "xtest": 46,
+  "xres": 47,
+  "ypool": 48,
+  "combining": 49,
+  "sky": 50,
+  "ytest": 51,
+  "yres": 52,
+  "ydev": 53,
+  "tmplan": 54,
+  "zres": 55,
+  "longcheck": 56,
+  "limit": 57,
+  "limitcheck": 58,
+  "fish": 59,
+  "carad": 60,
+  "fomin": 61,
+  "torch": 62,
+  "vproof": 63,
+  "pfcode": 64,
+  "vsolver": 65,
+  "origstop": 66,
+  "viewer": 67,
+  "tmdev": 68,
+  "hall": 69,
+  "vpublic": 70
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

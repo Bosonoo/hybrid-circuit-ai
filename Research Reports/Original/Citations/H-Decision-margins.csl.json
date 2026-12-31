@@ -1,0 +1,1567 @@
+[
+  {
+    "id": "li",
+    "type": "paper-conference",
+    "title": "(How) Do Language Models Track State?",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Belinda Z."
+      },
+      {
+        "family": "Guo",
+        "given": "Zifan Carl"
+      },
+      {
+        "family": "Andreas",
+        "given": "Jacob"
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v267/li25r.html",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "267",
+    "container-title": "Proceedings of the 42nd International Conference on Machine Learning",
+    "collection-title": "PMLR",
+    "page": "34429-34452"
+  },
+  {
+    "id": "comm",
+    "type": "paper-conference",
+    "title": "Learning Multiagent Communication with Backpropagation",
+    "author": [
+      {
+        "family": "Sukhbaatar",
+        "given": "Sainbayar"
+      },
+      {
+        "family": "Szlam",
+        "given": "Arthur"
+      },
+      {
+        "family": "Fergus",
+        "given": "Rob"
+      }
+    ],
+    "URL": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/55b1927fdafef39c48e5b73b5d61ea60-Abstract.html",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "29",
+    "container-title": "Advances in Neural Information Processing Systems"
+  },
+  {
+    "id": "yeh",
+    "type": "paper-conference",
+    "title": "From Local Structures to Size Generalization in Graph Neural Networks",
+    "author": [
+      {
+        "family": "Yehudai",
+        "given": "Gilad"
+      },
+      {
+        "family": "Fetaya",
+        "given": "Ethan"
+      },
+      {
+        "family": "Meirom",
+        "given": "Eli"
+      },
+      {
+        "family": "Chechik",
+        "given": "Gal"
+      },
+      {
+        "family": "Maron",
+        "given": "Haggai"
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v139/yehudai21a.html",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "139",
+    "container-title": "Proceedings of the 38th International Conference on Machine Learning",
+    "collection-title": "PMLR",
+    "page": "11975-11986"
+  },
+  {
+    "id": "scan",
+    "type": "document",
+    "title": "Length-Independent State Tracking Under a Parallel Scan",
+    "author": [
+      {
+        "family": "Brandoit",
+        "given": "Julien"
+      },
+      {
+        "family": "Fyon",
+        "given": "Arthur"
+      },
+      {
+        "family": "Braipson",
+        "given": "Thomas"
+      },
+      {
+        "family": "Clara",
+        "given": "Tom"
+      },
+      {
+        "family": "De Geeter",
+        "given": "Florent"
+      },
+      {
+        "family": "Sacré",
+        "given": "Pierre"
+      },
+      {
+        "family": "Ernst",
+        "given": "Damien"
+      },
+      {
+        "family": "Drion",
+        "given": "Guillaume"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.32447v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2609.32447v1",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2609.32447v1"
+  },
+  {
+    "id": "deep",
+    "type": "paper-conference",
+    "title": "Deep Sets",
+    "author": [
+      {
+        "family": "Zaheer",
+        "given": "Manzil"
+      },
+      {
+        "family": "Kottur",
+        "given": "Satwik"
+      },
+      {
+        "family": "Ravanbakhsh",
+        "given": "Siamak"
+      },
+      {
+        "family": "Póczos",
+        "given": "Barnabás"
+      },
+      {
+        "family": "Salakhutdinov",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Smola",
+        "given": "Alexander J."
+      }
+    ],
+    "URL": "https://papers.neurips.cc/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "30",
+    "container-title": "Advances in Neural Information Processing Systems"
+  },
+  {
+    "id": "wag",
+    "type": "paper-conference",
+    "title": "On the Limitations of Representing Functions on Sets",
+    "author": [
+      {
+        "family": "Wagstaff",
+        "given": "Edward"
+      },
+      {
+        "family": "Fuchs",
+        "given": "Fabian"
+      },
+      {
+        "family": "Engelcke",
+        "given": "Martin"
+      },
+      {
+        "family": "Posner",
+        "given": "Ingmar"
+      },
+      {
+        "family": "Osborne",
+        "given": "Michael A."
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v97/wagstaff19a.html",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "97",
+    "container-title": "Proceedings of the 36th International Conference on Machine Learning",
+    "collection-title": "PMLR",
+    "page": "6487-6494"
+  },
+  {
+    "id": "wags",
+    "type": "article-journal",
+    "title": "Universal Approximation of Functions on Sets",
+    "author": [
+      {
+        "family": "Wagstaff",
+        "given": "Edward"
+      },
+      {
+        "family": "Fuchs",
+        "given": "Fabian B."
+      },
+      {
+        "family": "Engelcke",
+        "given": "Martin"
+      },
+      {
+        "family": "Osborne",
+        "given": "Michael A."
+      },
+      {
+        "family": "Posner",
+        "given": "Ingmar"
+      }
+    ],
+    "URL": "https://www.jmlr.org/papers/v23/21-0730.html",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "issue": "151",
+    "container-title": "Journal of Machine Learning Research",
+    "page": "1-56"
+  },
+  {
+    "id": "xu",
+    "type": "paper-conference",
+    "title": "How Powerful are Graph Neural Networks?",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "Keyulu"
+      },
+      {
+        "family": "Hu",
+        "given": "Weihua"
+      },
+      {
+        "family": "Leskovec",
+        "given": "Jure"
+      },
+      {
+        "family": "Jegelka",
+        "given": "Stefanie"
+      }
+    ],
+    "URL": "https://openreview.net/pdf?id=ryGs6iA5Km",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "International Conference on Learning Representations"
+  },
+  {
+    "id": "cardinal",
+    "type": "paper-conference",
+    "title": "Improving Attention Mechanism in Graph Neural Networks via Cardinality Preservation",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Shuo"
+      },
+      {
+        "family": "Xie",
+        "given": "Lei"
+      }
+    ],
+    "URL": "https://doi.org/10.24963/ijcai.2020/194",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.24963/ijcai.2020/194",
+    "container-title": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence",
+    "page": "1395-1402"
+  },
+  {
+    "id": "amir",
+    "type": "paper-conference",
+    "title": "Neural Injective Functions for Multisets, Measures and Graphs via a Finite Witness Theorem",
+    "author": [
+      {
+        "family": "Amir",
+        "given": "Tal"
+      },
+      {
+        "family": "Gortler",
+        "given": "Steven J."
+      },
+      {
+        "family": "Avni",
+        "given": "Ilai"
+      },
+      {
+        "family": "Ravina",
+        "given": "Ravina"
+      },
+      {
+        "family": "Dym",
+        "given": "Nadav"
+      }
+    ],
+    "URL": "https://doi.org/10.52202/075280-1845",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.52202/075280-1845",
+    "container-title": "Advances in Neural Information Processing Systems 36",
+    "page": "42516-42551"
+  },
+  {
+    "id": "dym",
+    "type": "paper-conference",
+    "title": "On the Hölder Stability of Multiset and Graph Neural Networks",
+    "author": [
+      {
+        "family": "Davidson",
+        "given": "Yair"
+      },
+      {
+        "family": "Dym",
+        "given": "Nadav"
+      }
+    ],
+    "URL": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/89d0d5c2f720921df93bbb8fef514571-Abstract-Conference.html",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "International Conference on Learning Representations"
+  },
+  {
+    "id": "hahn",
+    "type": "article-journal",
+    "title": "Theoretical Limitations of Self-Attention in Neural Sequence Models",
+    "author": [
+      {
+        "family": "Hahn",
+        "given": "Michael"
+      }
+    ],
+    "URL": "https://doi.org/10.1162/tacl_a_00306",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1162/tacl_a_00306",
+    "volume": "8",
+    "container-title": "Transactions of the Association for Computational Linguistics",
+    "page": "156-171"
+  },
+  {
+    "id": "chia",
+    "type": "paper-conference",
+    "title": "Overcoming a Theoretical Limitation of Self-Attention",
+    "author": [
+      {
+        "family": "Chiang",
+        "given": "David"
+      },
+      {
+        "family": "Cholak",
+        "given": "Peter"
+      }
+    ],
+    "URL": "https://doi.org/10.18653/v1/2022.acl-long.527",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.18653/v1/2022.acl-long.527",
+    "container-title": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "page": "7654-7664"
+  },
+  {
+    "id": "attention",
+    "type": "paper-conference",
+    "title": "How Smooth Is Attention?",
+    "author": [
+      {
+        "family": "Castin",
+        "given": "Valérie"
+      },
+      {
+        "family": "Ablin",
+        "given": "Pierre"
+      },
+      {
+        "family": "Peyré",
+        "given": "Gabriel"
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v235/castin24a.html",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "235",
+    "container-title": "Proceedings of the 41st International Conference on Machine Learning",
+    "collection-title": "PMLR",
+    "page": "5817-5840"
+  },
+  {
+    "id": "hahn2",
+    "type": "paper-conference",
+    "title": "Why are Sensitive Functions Hard for Transformers?",
+    "author": [
+      {
+        "family": "Hahn",
+        "given": "Michael"
+      },
+      {
+        "family": "Rofin",
+        "given": "Mark"
+      }
+    ],
+    "URL": "https://doi.org/10.18653/v1/2024.acl-long.800",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.18653/v1/2024.acl-long.800",
+    "container-title": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "page": "14973-15008"
+  },
+  {
+    "id": "kover",
+    "type": "document",
+    "title": "Understanding the Parameter Space Geometry of Transformers Encoding Boolean Functions",
+    "author": [
+      {
+        "family": "Köver",
+        "given": "Blanka"
+      },
+      {
+        "family": "Butoi",
+        "given": "Alexandra"
+      },
+      {
+        "family": "Svete",
+        "given": "Anej"
+      },
+      {
+        "family": "Hahn",
+        "given": "Michael"
+      },
+      {
+        "family": "Cotterell",
+        "given": "Ryan"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2606.08768v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2606.08768v1",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2606.08768v1"
+  },
+  {
+    "id": "book",
+    "type": "book",
+    "title": "Analysis of Boolean Functions",
+    "author": [
+      {
+        "family": "O'Donnell",
+        "given": "Ryan"
+      }
+    ],
+    "URL": "https://doi.org/10.1017/cbo9781139814782",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.1017/cbo9781139814782",
+    "publisher": "Cambridge University Press"
+  },
+  {
+    "id": "bruck",
+    "type": "article-journal",
+    "title": "Harmonic Analysis of Polynomial Threshold Functions",
+    "author": [
+      {
+        "family": "Bruck",
+        "given": "Jehoshua"
+      }
+    ],
+    "URL": "https://doi.org/10.1137/0403015",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "DOI": "10.1137/0403015",
+    "volume": "3",
+    "issue": "2",
+    "container-title": "SIAM Journal on Discrete Mathematics",
+    "page": "168-177"
+  },
+  {
+    "id": "hsu",
+    "type": "document",
+    "title": "Lower bounds for one-layer transformers that compute parity",
+    "author": [
+      {
+        "family": "Hsu",
+        "given": "Daniel"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2605.12171v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2605.12171v1",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2605.12171v1"
+  },
+  {
+    "id": "raj",
+    "type": "document",
+    "title": "The Head Complexity of Boolean Functions in Single-Layer Attention",
+    "author": [
+      {
+        "family": "Rajaraman",
+        "given": "Rajmohan"
+      },
+      {
+        "family": "Sundaram",
+        "given": "Ravi"
+      },
+      {
+        "family": "Tesfaye",
+        "given": "Amanuel"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.04046v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2609.04046v1",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2609.04046v1"
+  },
+  {
+    "id": "viz",
+    "type": "document",
+    "title": "Formally Verified Autoresearch for Analyzing the Expressivity of Multi-Head Attention",
+    "author": [
+      {
+        "family": "Viswanathan",
+        "given": "Karthik"
+      },
+      {
+        "family": "Dimitrov",
+        "given": "Plamen"
+      },
+      {
+        "family": "Rocca",
+        "given": "Stefano"
+      },
+      {
+        "family": "Sirikonda",
+        "given": "Sarayu"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2610.25341v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2610.25341v1",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2610.25341v1"
+  },
+  {
+    "id": "tay",
+    "type": "paper-conference",
+    "title": "The Shapley Taylor Interaction Index",
+    "author": [
+      {
+        "family": "Sundararajan",
+        "given": "Mukund"
+      },
+      {
+        "family": "Dhamdhere",
+        "given": "Kedar"
+      },
+      {
+        "family": "Agarwal",
+        "given": "Ashish"
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v119/sundararajan20a.html",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "119",
+    "container-title": "Proceedings of the 37th International Conference on Machine Learning",
+    "collection-title": "PMLR",
+    "page": "9259-9268"
+  },
+  {
+    "id": "fly",
+    "type": "document",
+    "title": "FLYSTITCH. Training and interventions on shared local cells",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/57aeec13e6ddacb2cc23d639d92f2e395c5e4a0f/shared_board/chatgpt/circuit_v2/FLYSTITCH.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 57aeec13e6ddacb2cc23d639d92f2e395c5e4a0f",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "57aeec13e6ddacb2cc23d639d92f2e395c5e4a0f",
+    "genre": "Research record"
+  },
+  {
+    "id": "mass",
+    "type": "document",
+    "title": "MASSWIRE. Finite and unbounded-population certificates",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/8ed90093771c227a9444481361a17890b16a216d/shared_board/chatgpt/circuit_v2/MASSWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 8ed90093771c227a9444481361a17890b16a216d",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "8ed90093771c227a9444481361a17890b16a216d",
+    "genre": "Research record"
+  },
+  {
+    "id": "smooth",
+    "type": "document",
+    "title": "SMOOTHWIRE. Score exponents and exact enumeration",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7533a169605164fdac9a7b3f9020645523396952/shared_board/chatgpt/circuit_v2/SMOOTHWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 7533a169605164fdac9a7b3f9020645523396952",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "7533a169605164fdac9a7b3f9020645523396952",
+    "genre": "Research record"
+  },
+  {
+    "id": "pin",
+    "type": "document",
+    "title": "PINWIRE. Registered score and interaction tests",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e7be5d8f313a53507a8dc89665ca1848e515e195/shared_board/chatgpt/circuit_v2/PINWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit e7be5d8f313a53507a8dc89665ca1848e515e195",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "e7be5d8f313a53507a8dc89665ca1848e515e195",
+    "genre": "Research record"
+  },
+  {
+    "id": "ink",
+    "type": "document",
+    "title": "INKWIRE. Analytic control and protocol on initial parameters",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/dc00cbb4660dff98e94d09ced5f5645d0695311f/shared_board/chatgpt/circuit_v2/INKWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit dc00cbb4660dff98e94d09ced5f5645d0695311f",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "dc00cbb4660dff98e94d09ced5f5645d0695311f",
+    "genre": "Research record"
+  },
+  {
+    "id": "noise",
+    "type": "document",
+    "title": "PAIRWIRE. Noisy mixture exchange, local decisions and global ranking",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5f9a351f397b8694f5a8541ad49893a4595fe794/shared_board/chatgpt/circuit_v2/PAIRWIRE_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 5f9a351f397b8694f5a8541ad49893a4595fe794",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "5f9a351f397b8694f5a8541ad49893a4595fe794",
+    "genre": "Research record"
+  },
+  {
+    "id": "mid",
+    "type": "document",
+    "title": "MIDWIRE. Intervention protocol for the new starts",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/8ed90093771c227a9444481361a17890b16a216d/shared_board/chatgpt/circuit_v2/MIDWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 8ed90093771c227a9444481361a17890b16a216d",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "8ed90093771c227a9444481361a17890b16a216d",
+    "genre": "Research record"
+  },
+  {
+    "id": "ray",
+    "type": "document",
+    "title": "RAYWIRE. Sharp normalized order without a reference count",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/61ac680083181e2482b946acdf0ac4cc5ea84ab4/shared_board/chatgpt/circuit_v2/RAYWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 61ac680083181e2482b946acdf0ac4cc5ea84ab4",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "61ac680083181e2482b946acdf0ac4cc5ea84ab4",
+    "genre": "Research record"
+  },
+  {
+    "id": "reed",
+    "type": "document",
+    "title": "REEDWIRE. Smooth interpolation and rectified exchange",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/41f14f6d73c244260e314548e771506f7f38e006/shared_board/chatgpt/circuit_v2/REEDWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 41f14f6d73c244260e314548e771506f7f38e006",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "41f14f6d73c244260e314548e771506f7f38e006",
+    "genre": "Research record"
+  },
+  {
+    "id": "minimum",
+    "type": "document",
+    "title": "SMOOTHWIRE. Exact coefficients and erratum",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/ba63d92b3f9c2cf50d8bc664f880703ee6dfd3c2/shared_board/chatgpt/circuit_v2/SMOOTHWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit ba63d92b3f9c2cf50d8bc664f880703ee6dfd3c2",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "ba63d92b3f9c2cf50d8bc664f880703ee6dfd3c2",
+    "genre": "Research record"
+  },
+  {
+    "id": "hornD",
+    "type": "article-journal",
+    "title": "Universal approximation of an unknown mapping and its derivatives using multilayer feedforward networks",
+    "author": [
+      {
+        "family": "Hornik",
+        "given": "Kurt"
+      },
+      {
+        "family": "Stinchcombe",
+        "given": "Maxwell"
+      },
+      {
+        "family": "White",
+        "given": "Halbert"
+      }
+    ],
+    "URL": "https://doi.org/10.1016/0893-6080(90)90005-6",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "DOI": "10.1016/0893-6080(90)90005-6",
+    "volume": "3",
+    "issue": "5",
+    "container-title": "Neural Networks",
+    "page": "551-560"
+  },
+  {
+    "id": "hork",
+    "type": "article-journal",
+    "title": "Approximation capabilities of multilayer feedforward networks",
+    "author": [
+      {
+        "family": "Hornik",
+        "given": "Kurt"
+      }
+    ],
+    "URL": "https://doi.org/10.1016/0893-6080(91)90009-t",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "DOI": "10.1016/0893-6080(91)90009-t",
+    "volume": "4",
+    "issue": "2",
+    "container-title": "Neural Networks",
+    "page": "251-257"
+  },
+  {
+    "id": "ridge",
+    "type": "article-journal",
+    "title": "Approximation theory of the MLP model in neural networks",
+    "author": [
+      {
+        "family": "Pinkus",
+        "given": "Allan"
+      }
+    ],
+    "URL": "https://doi.org/10.1017/s0962492900002919",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "DOI": "10.1017/s0962492900002919",
+    "volume": "8",
+    "container-title": "Acta Numerica",
+    "page": "143-195"
+  },
+  {
+    "id": "deut",
+    "type": "article-journal",
+    "title": "Simultaneous Interpolation and Approximation in Topological Linear Spaces",
+    "author": [
+      {
+        "family": "Deutsch",
+        "given": "Frank"
+      }
+    ],
+    "URL": "https://doi.org/10.1137/0114095",
+    "issued": {
+      "date-parts": [
+        [
+          1966
+        ]
+      ]
+    },
+    "DOI": "10.1137/0114095",
+    "volume": "14",
+    "issue": "5",
+    "container-title": "SIAM Journal on Applied Mathematics",
+    "page": "1180-1190"
+  },
+  {
+    "id": "herm",
+    "type": "article-journal",
+    "title": "Hermite interpolation by neural networks",
+    "author": [
+      {
+        "family": "Llanas",
+        "given": "B."
+      },
+      {
+        "family": "Lantarón",
+        "given": "S."
+      }
+    ],
+    "URL": "https://doi.org/10.1016/j.amc.2007.02.107",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.amc.2007.02.107",
+    "volume": "191",
+    "issue": "2",
+    "container-title": "Applied Mathematics and Computation",
+    "page": "429-439"
+  },
+  {
+    "id": "cho",
+    "type": "paper-conference",
+    "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+    "author": [
+      {
+        "family": "Cho",
+        "given": "Kyunghyun"
+      },
+      {
+        "family": "van Merrienboer",
+        "given": "Bart"
+      },
+      {
+        "family": "Gulcehre",
+        "given": "Caglar"
+      },
+      {
+        "family": "Bahdanau",
+        "given": "Dzmitry"
+      },
+      {
+        "family": "Bougares",
+        "given": "Fethi"
+      },
+      {
+        "family": "Schwenk",
+        "given": "Holger"
+      },
+      {
+        "family": "Bengio",
+        "given": "Yoshua"
+      }
+    ],
+    "URL": "https://doi.org/10.3115/v1/d14-1179",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.3115/v1/d14-1179",
+    "container-title": "Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "page": "1724-1734"
+  },
+  {
+    "id": "torch",
+    "type": "paper-conference",
+    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+    "author": [
+      {
+        "family": "Paszke",
+        "given": "Adam"
+      },
+      {
+        "family": "Gross",
+        "given": "Sam"
+      },
+      {
+        "family": "Massa",
+        "given": "Francisco"
+      },
+      {
+        "family": "Lerer",
+        "given": "Adam"
+      },
+      {
+        "family": "Bradbury",
+        "given": "James"
+      },
+      {
+        "family": "Chanan",
+        "given": "Gregory"
+      },
+      {
+        "family": "Killeen",
+        "given": "Trevor"
+      },
+      {
+        "family": "Lin",
+        "given": "Zeming"
+      },
+      {
+        "family": "Gimelshein",
+        "given": "Natalia"
+      },
+      {
+        "family": "Antiga",
+        "given": "Luca"
+      },
+      {
+        "family": "Desmaison",
+        "given": "Alban"
+      },
+      {
+        "family": "Kopf",
+        "given": "Andreas"
+      },
+      {
+        "family": "Yang",
+        "given": "Edward"
+      },
+      {
+        "family": "DeVito",
+        "given": "Zachary"
+      },
+      {
+        "family": "Raison",
+        "given": "Martin"
+      },
+      {
+        "family": "Tejani",
+        "given": "Alykhan"
+      },
+      {
+        "family": "Chilamkurthy",
+        "given": "Sasank"
+      },
+      {
+        "family": "Steiner",
+        "given": "Benoit"
+      },
+      {
+        "family": "Fang",
+        "given": "Lu"
+      },
+      {
+        "family": "Bai",
+        "given": "Junjie"
+      },
+      {
+        "family": "Chintala",
+        "given": "Soumith"
+      }
+    ],
+    "URL": "https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "32",
+    "container-title": "Advances in Neural Information Processing Systems"
+  },
+  {
+    "id": "mit",
+    "type": "article-journal",
+    "title": "The Zero Set of a Real Analytic Function",
+    "author": [
+      {
+        "family": "Mityagin",
+        "given": "B. S."
+      }
+    ],
+    "URL": "https://doi.org/10.1134/s0001434620030189",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1134/s0001434620030189",
+    "volume": "107",
+    "issue": "3--4",
+    "container-title": "Mathematical Notes",
+    "page": "529-530"
+  },
+  {
+    "id": "first",
+    "type": "document",
+    "title": "PINWIRE. Paired measurements on six development starts",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/640d2d718169d3a46e19eb81bf265e1887a8aa23/shared_board/chatgpt/circuit_v2/PINWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 640d2d718169d3a46e19eb81bf265e1887a8aa23",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "640d2d718169d3a46e19eb81bf265e1887a8aa23",
+    "genre": "Research record"
+  },
+  {
+    "id": "adam",
+    "type": "paper-conference",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "author": [
+      {
+        "family": "Kingma",
+        "given": "Diederik P."
+      },
+      {
+        "family": "Ba",
+        "given": "Jimmy"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/1412.6980",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "International Conference on Learning Representations"
+  },
+  {
+    "id": "ad",
+    "type": "book",
+    "title": "Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation",
+    "author": [
+      {
+        "family": "Griewank",
+        "given": "Andreas"
+      },
+      {
+        "family": "Walther",
+        "given": "Andrea"
+      }
+    ],
+    "URL": "https://doi.org/10.1137/1.9780898717761",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1137/1.9780898717761",
+    "edition": "2",
+    "publisher": "Society for Industrial and Applied Mathematics"
+  },
+  {
+    "id": "tuck",
+    "type": "book",
+    "title": "Validated Numerics: A Short Introduction to Rigorous Computations",
+    "author": [
+      {
+        "family": "Tucker",
+        "given": "Warwick"
+      }
+    ],
+    "URL": "https://doi.org/10.1515/9781400838974",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.1515/9781400838974",
+    "publisher": "Princeton University Press"
+  },
+  {
+    "id": "fade",
+    "type": "document",
+    "title": "FADEWIRE. Sufficient-size calculation and boundary assumptions",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e3ac7ce23a4628743cde042f622af35b10b53ee1/shared_board/chatgpt/circuit_v2/FADEWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit e3ac7ce23a4628743cde042f622af35b10b53ee1",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "e3ac7ce23a4628743cde042f622af35b10b53ee1",
+    "genre": "Research record"
+  },
+  {
+    "id": "turn",
+    "type": "document",
+    "title": "TURNWIRE. Can a constant 50 percent hide a reversal?",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5b9777a65e66609e9db191761ffc6ec47ea1fcf0/shared_board/chatgpt/circuit_v2/TURNWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Exploratory protocol, commit 5b9777a65e66609e9db191761ffc6ec47ea1fcf0",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "5b9777a65e66609e9db191761ffc6ec47ea1fcf0",
+    "genre": "Research record"
+  },
+  {
+    "id": "mtm",
+    "type": "article-journal",
+    "title": "Taylor models and other validated functional inclusion methods",
+    "author": [
+      {
+        "family": "Makino",
+        "given": "Kyoko"
+      },
+      {
+        "family": "Berz",
+        "given": "Martin"
+      }
+    ],
+    "URL": "https://www.ijpam.eu/contents/2003-6-3/1/1.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "3",
+    "container-title": "International Journal of Pure and Applied Mathematics",
+    "page": "239-312"
+  },
+  {
+    "id": "rump",
+    "type": "article-journal",
+    "title": "Verification methods: Rigorous results using floating-point arithmetic",
+    "author": [
+      {
+        "family": "Rump",
+        "given": "Siegfried M."
+      }
+    ],
+    "URL": "https://doi.org/10.1017/s096249291000005x",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1017/s096249291000005x",
+    "volume": "19",
+    "container-title": "Acta Numerica",
+    "page": "287-449"
+  },
+  {
+    "id": "veri",
+    "type": "paper-conference",
+    "title": "Verisig 2.0: Verification of Neural Network Controllers Using Taylor Model Preconditioning",
+    "author": [
+      {
+        "family": "Ivanov",
+        "given": "Radoslav"
+      },
+      {
+        "family": "Carpenter",
+        "given": "Taylor"
+      },
+      {
+        "family": "Weimer",
+        "given": "James"
+      },
+      {
+        "family": "Alur",
+        "given": "Rajeev"
+      },
+      {
+        "family": "Pappas",
+        "given": "George"
+      },
+      {
+        "family": "Lee",
+        "given": "Insup"
+      }
+    ],
+    "URL": "https://doi.org/10.1007/978-3-030-81685-8_11",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1007/978-3-030-81685-8_11",
+    "container-title": "Computer Aided Verification",
+    "page": "249-262"
+  },
+  {
+    "id": "mark",
+    "type": "document",
+    "title": "MARKWIRE. Noise on the measured mean and variable unmarked sends",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/160194a5eec80f43b5ba7a2d9042c32c719b5071/shared_board/chatgpt/circuit_v2/MARKWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 160194a5eec80f43b5ba7a2d9042c32c719b5071",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "160194a5eec80f43b5ba7a2d9042c32c719b5071",
+    "genre": "Research record"
+  },
+  {
+    "id": "rare",
+    "type": "document",
+    "title": "TIDEWAY. Success conditional on actual movement",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/2dcba7d8484071131698c0719c493cb746bfa5b5/shared_board/chatgpt/circuit_v2/TIDEWAY.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 2dcba7d8484071131698c0719c493cb746bfa5b5",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "2dcba7d8484071131698c0719c493cb746bfa5b5",
+    "genre": "Research record"
+  },
+  {
+    "id": "priorities",
+    "type": "document",
+    "title": "FIXWIRE. The cost of also getting the earlier decisions right",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/57aac86e17b85205cc26be5cd074c9c1205ace2c/shared_board/chatgpt/circuit_v2/FIXWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 57aac86e17b85205cc26be5cd074c9c1205ace2c",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "57aac86e17b85205cc26be5cd074c9c1205ace2c",
+    "genre": "Research record"
+  },
+  {
+    "id": "repeated",
+    "type": "document",
+    "title": "PINWIRE. Paired measurements on 24 additional networks",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/8d55bbccc8851a5efd2f0ed20a94566a0d6efdae/shared_board/chatgpt/circuit_v2/PINWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 8d55bbccc8851a5efd2f0ed20a94566a0d6efdae",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "8d55bbccc8851a5efd2f0ed20a94566a0d6efdae",
+    "genre": "Research record"
+  },
+  {
+    "id": "turnfinal",
+    "type": "document",
+    "title": "TURNWIRE. Original cutoff and supplementary interval results",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/40df351bb5028690a9a7195993db97a65675616c/shared_board/chatgpt/circuit_v2/TURNWIRE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Source and verification, commit 40df351bb5028690a9a7195993db97a65675616c",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "40df351bb5028690a9a7195993db97a65675616c",
+    "genre": "Research record"
+  }
+]

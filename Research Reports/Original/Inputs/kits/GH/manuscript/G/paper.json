@@ -1,0 +1,14 @@
+{
+ "title": "Who can follow a hidden token? Optimal local rankings under random exchanges",
+ "short": "Local rankings under random exchanges",
+ "subject": "Sharp probability laws for tracking a token with private records and public execution flags",
+ "keywords": "decentralized decision, random transposition, partial information, optimal stopping, sparse limits, mean aggregation, recurrent networks",
+ "series": "Research article    /    Probability and learning",
+ "commit": "e7041329dcfe31821fed4504decfef5d9c4ad007",
+ "date": "30 December 2026",
+ "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+ "project": "/shared_board/chatgpt/circuit_v2/",
+ "accent": "#005964",
+ "pale": "#E7F4F4",
+ "math_spacing": true
+}

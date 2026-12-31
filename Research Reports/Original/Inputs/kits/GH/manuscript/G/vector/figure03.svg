@@ -1,0 +1,39 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 132" width="960" height="267">
+<title>Figure 3</title><desc>For an earlier exchange joined to the principal one, opening at X requires the first step to succeed. A different earlier singleton above X’s date at that prefix would block this win.</desc>
+<text x="5" y="12" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Two exchanges</text>
+<text x="5" y="27" font-size="9.5" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">i before s</text>
+<line x1="28" y1="72" x2="169" y2="72" fill="none" stroke="#005964" stroke-width="1.3"/>
+<circle cx="28" cy="72" r="11" fill="#FFFFFF" stroke="#005964" stroke-width="1"/>
+<text x="28" y="75.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">X</text>
+<text x="28" y="105" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">i</text>
+<circle cx="99" cy="72" r="11" fill="#005964" stroke="#005964" stroke-width="1"/>
+<text x="99" y="75.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">H</text>
+<text x="99" y="105" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">i, s</text>
+<circle cx="169" cy="72" r="11" fill="#FFFFFF" stroke="#005964" stroke-width="1"/>
+<text x="169" y="75.3" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Y</text>
+<text x="169" y="105" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">s</text>
+<text x="64" y="60" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">First</text>
+<text x="134" y="60" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Second</text>
+<line x1="200" y1="121" x2="200" y2="7" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="245" y="18" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Opener</text>
+<text x="330" y="18" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">After i</text>
+<text x="415" y="18" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">After s</text>
+<rect x="215" y="27" width="250.2756" height="23" fill="#E7F4F4" stroke="none" stroke-width="1"/>
+<text x="245" y="43" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">X</text>
+<text x="330" y="43" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">H</text>
+<text x="415" y="43" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Y</text>
+<text x="286" y="42.4" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">→</text>
+<text x="372" y="42.4" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">→</text>
+<rect x="215" y="57" width="250.2756" height="23" fill="#E7F4F4" stroke="none" stroke-width="1"/>
+<text x="245" y="73" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Y</text>
+<text x="330" y="73" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Y</text>
+<text x="415" y="73" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">H</text>
+<text x="286" y="72.4" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">→</text>
+<text x="372" y="72.4" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">→</text>
+<rect x="215" y="87" width="250.2756" height="23" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="245" y="103" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">H</text>
+<text x="330" y="103" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">X</text>
+<text x="415" y="103" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">X</text>
+<text x="286" y="102.4" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">→</text>
+<text x="372" y="102.4" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">→</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 165" width="960" height="334">
+<title>Figure 3</title><desc>An example with four rows and four columns. The eight monitoring cells permit exactly two perfect matchings. Selected cells A and B supply the target T at (1,3). S indicates the other selected cells, m the unused monitoring cells. Pale cells and T are all targets for the same assignment.</desc>
+<text x="2" y="11" font-size="10.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Matching 1</text>
+<text x="211" y="11" font-size="9.8" text-anchor="end" font-weight="normal" fill="#674183" font-family="Calibri, Arial, sans-serif">Use (1,1) and (3,3)</text>
+<text x="42.5" y="27" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="73.5" y="27" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="104.5" y="27" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<text x="135.5" y="27" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="17" y="51" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="27" y="31.3" width="29.7" height="29.7" fill="#674183" stroke="none" stroke-width="1"/>
+<text x="42" y="51" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">A</text>
+<rect x="58" y="31.3" width="29.7" height="29.7" fill="#DEE3EB" stroke="none" stroke-width="1"/>
+<text x="73" y="51" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<rect x="89" y="31.3" width="29.7" height="29.7" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="104" y="51" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">T</text>
+<rect x="120" y="31.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<text x="17" y="82" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<rect x="27" y="62.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="58" y="62.3" width="29.7" height="29.7" fill="#674183" stroke="none" stroke-width="1"/>
+<text x="73" y="82" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">S</text>
+<rect x="89" y="62.3" width="29.7" height="29.7" fill="#DEE3EB" stroke="none" stroke-width="1"/>
+<text x="104" y="82" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<rect x="120" y="62.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<text x="17" y="113" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="27" y="93.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="58" y="93.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="89" y="93.3" width="29.7" height="29.7" fill="#674183" stroke="none" stroke-width="1"/>
+<text x="104" y="113" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">B</text>
+<rect x="120" y="93.3" width="29.7" height="29.7" fill="#DEE3EB" stroke="none" stroke-width="1"/>
+<text x="135" y="113" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<text x="17" y="144" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="27" y="124.3" width="29.7" height="29.7" fill="#DEE3EB" stroke="none" stroke-width="1"/>
+<text x="42" y="144" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<rect x="58" y="124.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="89" y="124.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="120" y="124.3" width="29.7" height="29.7" fill="#674183" stroke="none" stroke-width="1"/>
+<text x="135" y="144" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">S</text>
+<text x="166" y="46" font-size="9.6" text-anchor="start" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">A</text>
+<text x="180" y="46" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">row</text>
+<text x="166" y="69" font-size="9.6" text-anchor="start" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">B</text>
+<text x="180" y="69" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">column</text>
+<text x="166" y="92" font-size="9.6" text-anchor="start" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">S</text>
+<text x="180" y="92" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">other</text>
+<text x="166" y="115" font-size="9.6" text-anchor="start" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<text x="180" y="115" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">unused</text>
+<text x="166" y="138" font-size="9.6" text-anchor="start" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">T</text>
+<text x="180" y="138" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">target</text>
+<text x="243.1378" y="11" font-size="10.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Matching 2</text>
+<text x="452.1378" y="11" font-size="9.8" text-anchor="end" font-weight="normal" fill="#674183" font-family="Calibri, Arial, sans-serif">Use (1,2) and (2,3)</text>
+<text x="283.6378" y="27" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="314.6378" y="27" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="345.6378" y="27" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<text x="376.6378" y="27" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="258.1378" y="51" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="268.1378" y="31.3" width="29.7" height="29.7" fill="#DEE3EB" stroke="none" stroke-width="1"/>
+<text x="283.1378" y="51" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<rect x="299.1378" y="31.3" width="29.7" height="29.7" fill="#674183" stroke="none" stroke-width="1"/>
+<text x="314.1378" y="51" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">A</text>
+<rect x="330.1378" y="31.3" width="29.7" height="29.7" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="345.1378" y="51" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">T</text>
+<rect x="361.1378" y="31.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<text x="258.1378" y="82" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<rect x="268.1378" y="62.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="299.1378" y="62.3" width="29.7" height="29.7" fill="#DEE3EB" stroke="none" stroke-width="1"/>
+<text x="314.1378" y="82" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<rect x="330.1378" y="62.3" width="29.7" height="29.7" fill="#674183" stroke="none" stroke-width="1"/>
+<text x="345.1378" y="82" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">B</text>
+<rect x="361.1378" y="62.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<text x="258.1378" y="113" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="268.1378" y="93.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="299.1378" y="93.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="330.1378" y="93.3" width="29.7" height="29.7" fill="#DEE3EB" stroke="none" stroke-width="1"/>
+<text x="345.1378" y="113" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<rect x="361.1378" y="93.3" width="29.7" height="29.7" fill="#674183" stroke="none" stroke-width="1"/>
+<text x="376.1378" y="113" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">S</text>
+<text x="258.1378" y="144" font-size="9.2" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="268.1378" y="124.3" width="29.7" height="29.7" fill="#674183" stroke="none" stroke-width="1"/>
+<text x="283.1378" y="144" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">S</text>
+<rect x="299.1378" y="124.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="330.1378" y="124.3" width="29.7" height="29.7" fill="#F5F6F9" stroke="none" stroke-width="1"/>
+<rect x="361.1378" y="124.3" width="29.7" height="29.7" fill="#DEE3EB" stroke="none" stroke-width="1"/>
+<text x="376.1378" y="144" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<text x="407.1378" y="46" font-size="9.6" text-anchor="start" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">A</text>
+<text x="421.1378" y="46" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">row</text>
+<text x="407.1378" y="69" font-size="9.6" text-anchor="start" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">B</text>
+<text x="421.1378" y="69" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">column</text>
+<text x="407.1378" y="92" font-size="9.6" text-anchor="start" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">S</text>
+<text x="421.1378" y="92" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">other</text>
+<text x="407.1378" y="115" font-size="9.6" text-anchor="start" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">m</text>
+<text x="421.1378" y="115" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">unused</text>
+<text x="407.1378" y="138" font-size="9.6" text-anchor="start" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">T</text>
+<text x="421.1378" y="138" font-size="9.5" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">target</text>
+<line x1="228.1378" y1="156" x2="228.1378" y2="5" fill="none" stroke="#B5C7CC" stroke-width="0.7"/>
+</svg>

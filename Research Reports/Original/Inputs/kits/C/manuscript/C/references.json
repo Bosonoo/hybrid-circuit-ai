@@ -1,0 +1,677 @@
+{
+ "bssmf": {
+  "authors": [
+   "O. Vu Thanh",
+   "N. Gillis",
+   "F. Lecron"
+  ],
+  "year": 2023,
+  "title": "Bounded Simplex-Structured Matrix Factorization: Algorithms, Identifiability and Applications",
+  "pub": "IEEE Transactions on Signal Processing 71, 2434–2447",
+  "url": "https://doi.org/10.1109/tsp.2023.3289704",
+  "doi": "10.1109/tsp.2023.3289704",
+  "bib": {
+   "kind": "article",
+   "author": "Vu Thanh, Olivier and Gillis, Nicolas and Lecron, Fabian",
+   "journal": "IEEE Transactions on Signal Processing",
+   "volume": "71",
+   "pages": "2434--2447"
+  }
+ },
+ "hypers": {
+  "authors": [
+   "F. Grande",
+   "A. Padrol",
+   "R. Sanyal"
+  ],
+  "year": 2018,
+  "title": "Extension Complexity and Realization Spaces of Hypersimplices",
+  "pub": "Discrete & Computational Geometry 59(3), 621–642",
+  "url": "https://doi.org/10.1007/s00454-017-9925-4",
+  "doi": "10.1007/s00454-017-9925-4",
+  "bib": {
+   "kind": "article",
+   "author": "Grande, Francesco and Padrol, Arnau and Sanyal, Raman",
+   "journal": "Discrete & Computational Geometry",
+   "volume": "59",
+   "number": "3",
+   "pages": "621--642"
+  }
+ },
+ "rainbow": {
+  "authors": [
+   "R. Aharoni",
+   "R. Holzman",
+   "Z. Jiang"
+  ],
+  "year": 2019,
+  "title": "Rainbow Fractional Matchings",
+  "pub": "Combinatorica 39(6), 1191–1202",
+  "url": "https://doi.org/10.1007/s00493-019-4019-y",
+  "doi": "10.1007/s00493-019-4019-y",
+  "bib": {
+   "kind": "article",
+   "author": "Aharoni, Ron and Holzman, Ron and Jiang, Zilin",
+   "journal": "Combinatorica",
+   "volume": "39",
+   "number": "6",
+   "pages": "1191--1202"
+  }
+ },
+ "lipton": {
+  "authors": [
+   "R. J. Lipton",
+   "N. E. Young"
+  ],
+  "year": 1994,
+  "title": "Simple strategies for large zero-sum games with applications to complexity theory",
+  "pub": "Proceedings of the 26th Annual ACM Symposium on Theory of Computing, 734–740",
+  "url": "https://doi.org/10.1145/195058.195447",
+  "doi": "10.1145/195058.195447",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Lipton, Richard J. and Young, Neal E.",
+   "pages": "734--740",
+   "booktitle": "Proceedings of the 26th Annual ACM Symposium on Theory of Computing"
+  }
+ },
+ "epsnet": {
+  "authors": [
+   "D. Haussler",
+   "E. Welzl"
+  ],
+  "year": 1987,
+  "title": "ε-Nets and Simplex Range Queries",
+  "pub": "Discrete & Computational Geometry 2(2), 127–151",
+  "url": "https://doi.org/10.1007/bf02187876",
+  "doi": "10.1007/bf02187876",
+  "bib": {
+   "kind": "article",
+   "author": "Haussler, David and Welzl, Emo",
+   "journal": "Discrete & Computational Geometry",
+   "volume": "2",
+   "number": "2",
+   "pages": "127--151"
+  }
+ },
+ "cuff": {
+  "authors": [
+   "P. W. Cuff",
+   "H. H. Permuter",
+   "T. M. Cover"
+  ],
+  "year": 2010,
+  "title": "Coordination Capacity",
+  "pub": "IEEE Transactions on Information Theory 56(9), 4181–4206",
+  "url": "https://doi.org/10.1109/tit.2010.2054651",
+  "doi": "10.1109/tit.2010.2054651",
+  "bib": {
+   "kind": "article",
+   "author": "Cuff, Paul Warner and Permuter, Haim H. and Cover, Thomas M.",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "56",
+   "number": "9",
+   "pages": "4181--4206"
+  }
+ },
+ "csis": {
+  "authors": [
+   "I. Csiszár"
+  ],
+  "year": 1998,
+  "title": "The Method of Types",
+  "pub": "IEEE Transactions on Information Theory 44(6), 2505–2523",
+  "url": "https://doi.org/10.1109/18.720546",
+  "doi": "10.1109/18.720546",
+  "bib": {
+   "kind": "article",
+   "author": "Csiszár, Imre",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "44",
+   "number": "6",
+   "pages": "2505--2523"
+  }
+ },
+ "hurl": {
+  "authors": [
+   "P. Hurley",
+   "M. Waldvogel"
+  ],
+  "year": 2007,
+  "title": "Bloom Filters: One Size Fits All?",
+  "pub": "32nd IEEE Conference on Local Computer Networks (LCN 2007), 183–190",
+  "url": "https://doi.org/10.1109/lcn.2007.17",
+  "doi": "10.1109/lcn.2007.17",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Hurley, Paul and Waldvogel, Marcel",
+   "pages": "183--190",
+   "booktitle": "32nd IEEE Conference on Local Computer Networks (LCN 2007)"
+  }
+ },
+ "sauer": {
+  "authors": [
+   "N. Sauer"
+  ],
+  "year": 1972,
+  "title": "On the density of families of sets",
+  "pub": "Journal of Combinatorial Theory, Series A 13(1), 145–147",
+  "url": "https://doi.org/10.1016/0097-3165(72)90019-2",
+  "doi": "10.1016/0097-3165(72)90019-2",
+  "bib": {
+   "kind": "article",
+   "author": "Sauer, N",
+   "journal": "Journal of Combinatorial Theory, Series A",
+   "volume": "13",
+   "number": "1",
+   "pages": "145--147"
+  }
+ },
+ "yann": {
+  "authors": [
+   "M. Yannakakis"
+  ],
+  "year": 1991,
+  "title": "Expressing combinatorial optimization problems by Linear Programs",
+  "pub": "Journal of Computer and System Sciences 43(3), 441–466",
+  "url": "https://doi.org/10.1016/0022-0000(91)90024-y",
+  "doi": "10.1016/0022-0000(91)90024-y",
+  "bib": {
+   "kind": "article",
+   "author": "Yannakakis, Mihalis",
+   "journal": "Journal of Computer and System Sciences",
+   "volume": "43",
+   "number": "3",
+   "pages": "441--466"
+  }
+ },
+ "hoef": {
+  "authors": [
+   "W. Hoeffding"
+  ],
+  "year": 1963,
+  "title": "Probability Inequalities for Sums of Bounded Random Variables",
+  "pub": "Journal of the American Statistical Association 58(301), 13–30",
+  "url": "https://doi.org/10.1080/01621459.1963.10500830",
+  "doi": "10.1080/01621459.1963.10500830",
+  "bib": {
+   "kind": "article",
+   "author": "Hoeffding, Wassily",
+   "journal": "Journal of the American Statistical Association",
+   "volume": "58",
+   "number": "301",
+   "pages": "13--30"
+  }
+ },
+ "hlo": {
+  "authors": [
+   "S. Hayakawa",
+   "T. Lyons",
+   "H. Oberhauser"
+  ],
+  "year": 2023,
+  "title": "Estimating the probability that a given vector is in the convex hull of a random sample",
+  "pub": "Probability Theory and Related Fields 185(3–4), 705–746",
+  "url": "https://doi.org/10.1007/s00440-022-01186-1",
+  "doi": "10.1007/s00440-022-01186-1",
+  "bib": {
+   "kind": "article",
+   "author": "Hayakawa, Satoshi and Lyons, Terry and Oberhauser, Harald",
+   "journal": "Probability Theory and Related Fields",
+   "volume": "185",
+   "number": "3-4",
+   "pages": "705--746"
+  }
+ },
+ "green": {
+  "authors": [
+   "E. Greene",
+   "J. A. Wellner"
+  ],
+  "year": 2017,
+  "title": "Exponential bounds for the hypergeometric distribution",
+  "pub": "Bernoulli 23(3), 1911–1950",
+  "url": "https://doi.org/10.3150/15-bej800",
+  "doi": "10.3150/15-bej800",
+  "bib": {
+   "kind": "article",
+   "author": "Greene, Evan and Wellner, Jon A.",
+   "journal": "Bernoulli",
+   "volume": "23",
+   "number": "3",
+   "pages": "1911--1950"
+  }
+ },
+ "alt": {
+  "authors": [
+   "I. Althöfer"
+  ],
+  "year": 1994,
+  "title": "On sparse approximations to randomized strategies and convex combinations",
+  "pub": "Linear Algebra and its Applications 199, 339–355",
+  "url": "https://doi.org/10.1016/0024-3795(94)90357-3",
+  "doi": "10.1016/0024-3795(94)90357-3",
+  "bib": {
+   "kind": "article",
+   "author": "Althöfer, Ingo",
+   "journal": "Linear Algebra and its Applications",
+   "volume": "199",
+   "pages": "339--355"
+  }
+ },
+ "rac": {
+  "authors": [
+   "A. Ambainis",
+   "A. Nayak",
+   "A. Ta-Shma",
+   "U. Vazirani"
+  ],
+  "year": 2002,
+  "title": "Dense quantum coding and quantum finite automata",
+  "pub": "Journal of the ACM 49(4), 496–511",
+  "url": "https://doi.org/10.1145/581771.581773",
+  "doi": "10.1145/581771.581773",
+  "bib": {
+   "kind": "article",
+   "author": "Ambainis, Andris and Nayak, Ashwin and Ta-Shma, Amnon and Vazirani, Umesh",
+   "journal": "Journal of the ACM",
+   "volume": "49",
+   "number": "4",
+   "pages": "496--511"
+  }
+ },
+ "guoli": {
+  "authors": [
+   "A. Guo",
+   "J. Li"
+  ],
+  "year": 2026,
+  "title": "Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing",
+  "pub": "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 38012–38051",
+  "url": "https://proceedings.mlr.press/v306/guo26j.html",
+  "short": "proceedings.mlr.press/v306/guo26j",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Guo, Anxin and Li, Jingwei",
+   "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+   "series": "Proceedings of Machine Learning Research",
+   "volume": "306",
+   "pages": "38012--38051",
+   "publisher": "PMLR"
+  }
+ },
+ "cover": {
+  "authors": [
+   "T. M. Cover",
+   "J. A. Thomas"
+  ],
+  "year": 2006,
+  "title": "Elements of Information Theory",
+  "pub": "2nd ed., Wiley-Interscience",
+  "url": "https://doi.org/10.1002/047174882X",
+  "doi": "10.1002/047174882X",
+  "bib": {
+   "kind": "book",
+   "author": "Cover, Thomas M. and Thomas, Joy A.",
+   "edition": "2nd",
+   "publisher": "Wiley-Interscience"
+  }
+ },
+ "kai": {
+  "title": "Low-Dimensional Faces of Random 0/1-Polytopes",
+  "authors": [
+   "Volker Kaibel"
+  ],
+  "year": 2004,
+  "pub": "arXiv math/0311393v2 (preprint)",
+  "url": "https://arxiv.org/abs/math/0311393v2",
+  "short": "arxiv.org/abs/math/0311393v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Kaibel, Volker",
+   "archivePrefix": "arXiv",
+   "eprint": "math/0311393v2"
+  }
+ },
+ "sion": {
+  "authors": [
+   "M. Sion"
+  ],
+  "year": 1958,
+  "title": "On general minimax theorems",
+  "pub": "Pacific Journal of Mathematics 8(1), 171–176",
+  "url": "https://doi.org/10.2140/pjm.1958.8.171",
+  "doi": "10.2140/pjm.1958.8.171",
+  "bib": {
+   "kind": "article",
+   "author": "Sion, Maurice",
+   "journal": "Pacific Journal of Mathematics",
+   "volume": "8",
+   "number": "1",
+   "pages": "171--176"
+  }
+ },
+ "ntm": {
+  "title": "Neural Turing Machines",
+  "authors": [
+   "Alex Graves",
+   "Greg Wayne",
+   "Ivo Danihelka"
+  ],
+  "year": 2014,
+  "pub": "arXiv 1410.5401v2 (preprint)",
+  "url": "https://arxiv.org/abs/1410.5401v2",
+  "short": "arxiv.org/abs/1410.5401v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Graves, Alex and Wayne, Greg and Danihelka, Ivo",
+   "archivePrefix": "arXiv",
+   "eprint": "1410.5401v2"
+  }
+ },
+ "wei": {
+  "authors": [
+   "N. Wei",
+   "P. Zhang"
+  ],
+  "year": 2024,
+  "title": "Adjustability in robust linear optimization",
+  "pub": "Mathematical Programming 208(1–2), 581–628",
+  "url": "https://doi.org/10.1007/s10107-023-02049-w",
+  "doi": "10.1007/s10107-023-02049-w",
+  "bib": {
+   "kind": "article",
+   "author": "Wei, Ningji and Zhang, Peter",
+   "journal": "Mathematical Programming",
+   "volume": "208",
+   "number": "1-2",
+   "pages": "581--628"
+  }
+ },
+ "goyal": {
+  "authors": [
+   "D. Bertsimas",
+   "V. Goyal",
+   "B. Y. Lu"
+  ],
+  "year": 2015,
+  "title": "A tight characterization of the performance of static solutions in two-stage adjustable robust linear optimization",
+  "pub": "Mathematical Programming 150(2), 281–319",
+  "url": "https://doi.org/10.1007/s10107-014-0768-y",
+  "doi": "10.1007/s10107-014-0768-y",
+  "bib": {
+   "kind": "article",
+   "author": "Bertsimas, Dimitris and Goyal, Vineet and Lu, Brian Y.",
+   "journal": "Mathematical Programming",
+   "volume": "150",
+   "number": "2",
+   "pages": "281--319"
+  }
+ },
+ "lovasz": {
+  "authors": [
+   "L. Lovász"
+  ],
+  "year": 1975,
+  "title": "On the ratio of optimal integral and fractional covers",
+  "pub": "Discrete Mathematics 13(4), 383–390",
+  "url": "https://doi.org/10.1016/0012-365x(75)90058-8",
+  "doi": "10.1016/0012-365x(75)90058-8",
+  "bib": {
+   "kind": "article",
+   "author": "Lovász, L.",
+   "journal": "Discrete Mathematics",
+   "volume": "13",
+   "number": "4",
+   "pages": "383--390"
+  }
+ },
+ "bland": {
+  "authors": [
+   "R. G. Bland"
+  ],
+  "year": 1977,
+  "title": "New Finite Pivoting Rules for the Simplex Method",
+  "pub": "Mathematics of Operations Research 2(2), 103–107",
+  "url": "https://doi.org/10.1287/moor.2.2.103",
+  "doi": "10.1287/moor.2.2.103",
+  "bib": {
+   "kind": "article",
+   "author": "Bland, Robert G.",
+   "journal": "Mathematics of Operations Research",
+   "volume": "2",
+   "number": "2",
+   "pages": "103--107"
+  }
+ },
+ "apple": {
+  "authors": [
+   "D. L. Applegate",
+   "W. Cook",
+   "S. Dash",
+   "D. G. Espinoza"
+  ],
+  "year": 2007,
+  "title": "Exact solutions to linear programming problems",
+  "pub": "Operations Research Letters 35(6), 693–699",
+  "url": "https://doi.org/10.1016/j.orl.2006.12.010",
+  "doi": "10.1016/j.orl.2006.12.010",
+  "bib": {
+   "kind": "article",
+   "author": "Applegate, David L. and Cook, William and Dash, Sanjeeb and Espinoza, Daniel G.",
+   "journal": "Operations Research Letters",
+   "volume": "35",
+   "number": "6",
+   "pages": "693--699"
+  }
+ },
+ "cr": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "ALLRIVAL. Class bounds on critical fractions when every position changes",
+  "pub": "Earlier proof, Bosonoo/hybrid-circuit-ai, revision b890419cf339",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/b890419cf339771677f0e8a76f9efda459922555/shared_board/chatgpt/circuit_v2/ALLRIVAL_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ALLRIVAL_PROOF.md  ·  b890419cf3",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Earlier proof, commit b890419cf339771677f0e8a76f9efda459922555"
+  }
+ },
+ "tr": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SAMEFLOOR. Fixed dictionaries at measured margins",
+  "pub": "Earlier experiment, Bosonoo/hybrid-circuit-ai, revision b890419cf339",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/b890419cf339771677f0e8a76f9efda459922555/shared_board/chatgpt/circuit_v2/SAMEFLOOR.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEFLOOR.md  ·  b890419cf3",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Earlier experiment, commit b890419cf339771677f0e8a76f9efda459922555"
+  }
+ },
+ "plan": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "ROWSLICE. Finite tests and predictions",
+  "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision 81886fa75dac",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/81886fa75dac761a25f1df799b4bf5756f782896/shared_board/chatgpt/circuit_v2/ROWSLICE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ROWSLICE.md  ·  81886fa75d",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, commit 81886fa75dac761a25f1df799b4bf5756f782896"
+  }
+ },
+ "newproof": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "ROWSLICE. Fixed alphabets, composition and the cost of reading late",
+  "pub": "Proof, Bosonoo/hybrid-circuit-ai, revision cd8ed818ed5d",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/cd8ed818ed5db649802d44ef4433d044612947b7/shared_board/chatgpt/circuit_v2/ROWSLICE_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ROWSLICE_PROOF.md  ·  cd8ed818ed",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Proof, commit cd8ed818ed5db649802d44ef4433d044612947b7"
+  }
+ },
+ "rsl": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "ROWSLICE. Exact measurements and first finite intervals",
+  "pub": "Report, Bosonoo/hybrid-circuit-ai, revision 33255b6cddb7",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/33255b6cddb762c440576c6e6f27a5c7713a1e81/shared_board/chatgpt/circuit_v2/ROWSLICE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ROWSLICE.md  ·  33255b6cdd",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Report, commit 33255b6cddb762c440576c6e6f27a5c7713a1e81"
+  }
+ },
+ "cap": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SLICECAP. Tighter finite bounds at integral counts",
+  "pub": "Proof and results, Bosonoo/hybrid-circuit-ai, revision cb7616e9e8dd",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7616e9e8dd9f66d99a087dfd5ae0b728919897/shared_board/chatgpt/circuit_v2/SLICECAP.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SLICECAP.md  ·  cb7616e9e8",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Proof and results, commit cb7616e9e8dd9f66d99a087dfd5ae0b728919897"
+  }
+ },
+ "dfm": {
+  "authors": [
+   "M. E. Dyer",
+   "Z. Füredi",
+   "C. McDiarmid"
+  ],
+  "year": 1992,
+  "title": "Volumes Spanned by Random Points in the Hypercube",
+  "pub": "Random Structures & Algorithms 3(1), 91–106",
+  "url": "https://doi.org/10.1002/rsa.3240030107",
+  "doi": "10.1002/rsa.3240030107",
+  "bib": {
+   "kind": "article",
+   "author": "Dyer, M. E. and Füredi, Z. and McDiarmid, C.",
+   "journal": "Random Structures & Algorithms",
+   "volume": "3",
+   "number": "1",
+   "pages": "91--106"
+  }
+ },
+ "ggm": {
+  "authors": [
+   "D. Gatzouras",
+   "A. Giannopoulos",
+   "N. Markoulakis"
+  ],
+  "year": 2005,
+  "title": "Lower Bound for the Maximal Number of Facets of a 0/1 Polytope",
+  "pub": "Discrete & Computational Geometry 34(2), 331–349",
+  "url": "https://doi.org/10.1007/s00454-005-1159-1",
+  "doi": "10.1007/s00454-005-1159-1",
+  "bib": {
+   "kind": "article",
+   "author": "Gatzouras, Dimitris and Giannopoulos, Apostolos and Markoulakis, Nikolaos",
+   "journal": "Discrete & Computational Geometry",
+   "volume": "34",
+   "number": "2",
+   "pages": "331--349"
+  }
+ },
+ "atom": {
+  "title": "Discrete log-concavity and threshold phenomena for atomic measures",
+  "authors": [
+   "Silouanos Brazitikos",
+   "Minas Pafis"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2601.15444v1 (preprint)",
+  "url": "https://arxiv.org/abs/2601.15444v1",
+  "short": "arxiv.org/abs/2601.15444v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Brazitikos, Silouanos and Pafis, Minas",
+   "archivePrefix": "arXiv",
+   "eprint": "2601.15444v1"
+  }
+ },
+ "wen": {
+  "title": "Counting nonnegative k-sums: The Manickam–Miklós–Singhi conjecture and beyond",
+  "authors": [
+   "Jie Wen",
+   "Benjian Lv"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2612.12625v2 (preprint)",
+  "url": "https://arxiv.org/abs/2612.12625v2",
+  "short": "arxiv.org/abs/2612.12625v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Wen, Jie and Lv, Benjian",
+   "archivePrefix": "arXiv",
+   "eprint": "2612.12625v2"
+  }
+ },
+ "odd": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SLICESHIFT. Two levels without alignment",
+  "pub": "Follow-up plan, Bosonoo/hybrid-circuit-ai, revision e9b7dcc8aa6b",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e9b7dcc8aa6ba491833dfac35ebc14ba5e333cc1/shared_board/chatgpt/circuit_v2/SLICESHIFT.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SLICESHIFT.md  ·  e9b7dcc8aa",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Follow-up plan, commit e9b7dcc8aa6ba491833dfac35ebc14ba5e333cc1"
+  }
+ },
+ "shift": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SLICESHIFT. Rounded overlaps, proofs and checks",
+  "pub": "Proof and data, Bosonoo/hybrid-circuit-ai, revision c5e2cf43307a",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/c5e2cf43307a12c39803d9ff3d91f4c8137af0af/shared_board/chatgpt/circuit_v2/SLICESHIFT_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SLICESHIFT_PROOF.md  ·  c5e2cf4330",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Proof and data, commit c5e2cf43307a12c39803d9ff3d91f4c8137af0af"
+  }
+ },
+ "tilt": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTCUT. Generating high entropy regions of a cube section",
+  "pub": "Related proof, Bosonoo/hybrid-circuit-ai, revision bd8c2ded0fca",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd8c2ded0fca37ba2cf8729c1664b3256c158c31/shared_board/chatgpt/circuit_v2/TILTCUT_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTCUT_PROOF.md  ·  bd8c2ded0f",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Related proof, commit bd8c2ded0fca37ba2cf8729c1664b3256c158c31"
+  }
+ }
+}

@@ -1,0 +1,99 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 147" width="960" height="298">
+<title>Figure 1</title><desc>Two equally weighted rows cover a word with first rivals at positions 2 and 6. The colored cells in the last two rows identify the required comparisons. Each has advantage 1/2. A given row uses the same weight for all sixteen comparisons.</desc>
+<text x="0" y="10" font-size="10" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Position</text>
+<text x="134.2672" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="178.8017" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="223.3361" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<text x="267.8706" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="312.405" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">5</text>
+<text x="356.9395" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">6</text>
+<text x="401.4739" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">7</text>
+<text x="446.0084" y="10" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">8</text>
+<line x1="0" y1="15" x2="468.2756" y2="15" fill="none" stroke="#B5C7CC" stroke-width="0.72"/>
+<text x="0.3" y="30" font-size="9.9" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Incoming rival</text>
+<rect x="113" y="19" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="134.2672" y="30.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">second</text>
+<rect x="157.5344" y="19" width="42.5344" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="178.8017" y="30.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">first</text>
+<rect x="202.0689" y="19" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="223.3361" y="30.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">second</text>
+<rect x="246.6033" y="19" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="267.8706" y="30.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">second</text>
+<rect x="291.1378" y="19" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="312.405" y="30.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">second</text>
+<rect x="335.6722" y="19" width="42.5344" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="356.9395" y="30.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">first</text>
+<rect x="380.2067" y="19" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="401.4739" y="30.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">second</text>
+<rect x="424.7411" y="19" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="446.0084" y="30.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">second</text>
+<text x="0.3" y="56" font-size="9.9" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Row 2 vs. first</text>
+<rect x="113" y="45" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="134.2672" y="56.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="157.5344" y="45" width="42.5344" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="178.8017" y="56.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="202.0689" y="45" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="223.3361" y="56.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="246.6033" y="45" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="267.8706" y="56.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="291.1378" y="45" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="312.405" y="56.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="335.6722" y="45" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="356.9395" y="56.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="380.2067" y="45" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="401.4739" y="56.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="424.7411" y="45" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="446.0084" y="56.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="0.3" y="76" font-size="9.9" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Row 6 vs. first</text>
+<rect x="113" y="65" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="134.2672" y="76.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="157.5344" y="65" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="178.8017" y="76.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="202.0689" y="65" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="223.3361" y="76.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="246.6033" y="65" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="267.8706" y="76.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="291.1378" y="65" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="312.405" y="76.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="335.6722" y="65" width="42.5344" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="356.9395" y="76.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="380.2067" y="65" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="401.4739" y="76.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="424.7411" y="65" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="446.0084" y="76.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="0.3" y="103" font-size="9.9" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Mixture vs. first</text>
+<rect x="113" y="92" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="134.2672" y="103.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="157.5344" y="92" width="42.5344" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="178.8017" y="103.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1/2</text>
+<rect x="202.0689" y="92" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="223.3361" y="103.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="246.6033" y="92" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="267.8706" y="103.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="291.1378" y="92" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="312.405" y="103.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="335.6722" y="92" width="42.5344" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="356.9395" y="103.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1/2</text>
+<rect x="380.2067" y="92" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="401.4739" y="103.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="424.7411" y="92" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="446.0084" y="103.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="0.3" y="123" font-size="9.9" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Mixture vs. second</text>
+<rect x="113" y="112" width="42.5344" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="134.2672" y="123.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1/2</text>
+<rect x="157.5344" y="112" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="178.8017" y="123.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">3/4</text>
+<rect x="202.0689" y="112" width="42.5344" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="223.3361" y="123.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1/2</text>
+<rect x="246.6033" y="112" width="42.5344" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="267.8706" y="123.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1/2</text>
+<rect x="291.1378" y="112" width="42.5344" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="312.405" y="123.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1/2</text>
+<rect x="335.6722" y="112" width="42.5344" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="356.9395" y="123.2" font-size="9.55" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">3/4</text>
+<rect x="380.2067" y="112" width="42.5344" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="401.4739" y="123.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1/2</text>
+<rect x="424.7411" y="112" width="42.5344" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="446.0084" y="123.2" font-size="9.55" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1/2</text>
+<line x1="0" y1="94" x2="468.2756" y2="94" fill="none" stroke="#B5C7CC" stroke-width="0.5"/>
+</svg>

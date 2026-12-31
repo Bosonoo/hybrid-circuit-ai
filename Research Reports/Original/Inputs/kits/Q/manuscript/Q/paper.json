@@ -1,0 +1,18 @@
+{
+  "title": "Joint feedback can reach answers outside the span of separate responses",
+  "short": "Joint feedback and the winning cone",
+  "subject": "Matched lessons, source interventions and exact angular bounds for two-leg prediction with recurrent feedback",
+  "keywords": "Recurrent network, intervention, compositionality, neural feedback, mediation, polyhedral cone, projection, multiclass prediction",
+  "series": "Research article    /    Recurrent models and decision geometry",
+  "commit": "f613b5bb98754614f545a1719a4a1f8d2b150b64",
+  "date": "31 December 2026",
+  "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+  "project": "/shared_board/chatgpt/circuit_v2/",
+  "accent": "#075E68",
+  "pale": "#E4F2F2",
+  "math_spacing": true,
+  "reader_type": [
+    12.6,
+    18.3
+  ]
+}

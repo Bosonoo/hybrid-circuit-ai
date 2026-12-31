@@ -2,6 +2,10 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • Research reports. Typeset the full collection and retain the original editions
+
+The [root collection](https://github.com/Bosonoo/hybrid-circuit-ai/tree/codex/circuit-v2/Research%20Reports) contains 24 standalone LaTeX projects with compiled PDFs. They comprise 21 manuscript versions, the review and two supplements. Two local builds reproduced all 24 PDFs byte for byte. The reference audit uses the preserved earlier pagination. The [restoration guide](https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research%20Reports/REPRODUCTION.md) covers all study kits. Restoration reproduced the 204,348,911-byte original distribution. Rechecking W reproduced its tables and viewer. The source-choice audit checked 288 summaries and 451 examples. The [history audit](PAPER_TRAIL.md) now checks the separate report inventory. Through Archive 423 its historical digest is unchanged. Publication adds no training, independent observations, paid work or peer review.
+
 ## 2026-12-31 UTC • Publication guide. Trace the research evidence through Archive 422
 
 The [guide](PUBLICATION.md) links the principal results, limitations and 20 reconstruction sets. [The history audit](PAPER_TRAIL.md) now covers all 496 V2 commits through the review collection. The 25 newly checked inventories match. The two earlier intermediate omissions remain documented with their original Git objects. No measured result or manuscript revision changed.

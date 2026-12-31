@@ -1,0 +1,449 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 297,
+   "remaining": 119.5
+  },
+  {
+   "page": 2,
+   "section": "1   What is the evidence?",
+   "words": 313,
+   "remaining": 147.3
+  },
+  {
+   "page": 3,
+   "section": "1.1   Questions and answers",
+   "words": 317,
+   "remaining": 102.9
+  },
+  {
+   "page": 4,
+   "section": "1.2   Context and contribution",
+   "words": 311,
+   "remaining": 103.8
+  },
+  {
+   "page": 5,
+   "section": "1.3   Literature boundary",
+   "words": 304,
+   "remaining": 109.6
+  },
+  {
+   "page": 6,
+   "section": "2   The two-leg task",
+   "words": 160,
+   "remaining": 169.3
+  },
+  {
+   "page": 7,
+   "section": "2.1   What the model receives",
+   "words": 302,
+   "remaining": 101.2
+  },
+  {
+   "page": 8,
+   "section": "2.2   The recurrent computation",
+   "words": 277,
+   "remaining": 118.9
+  },
+  {
+   "page": 9,
+   "section": "2.3   Storing a reply",
+   "words": 164,
+   "remaining": 107.2
+  },
+  {
+   "page": 10,
+   "section": "2.4   Fitting and exposure",
+   "words": 288,
+   "remaining": 152.1
+  },
+  {
+   "page": 11,
+   "section": "2.5   Rearranging lessons",
+   "words": 284,
+   "remaining": 129.1
+  },
+  {
+   "page": 12,
+   "section": "2.6   Pair construction",
+   "words": 251,
+   "remaining": 85.2
+  },
+  {
+   "page": 13,
+   "section": "3   Behavioral test",
+   "words": 145,
+   "remaining": 83.5
+  },
+  {
+   "page": 14,
+   "section": "3.1   Matched change",
+   "words": 142,
+   "remaining": 119.5
+  },
+  {
+   "page": 15,
+   "section": "3.2   Defining a path",
+   "words": 263,
+   "remaining": 128.4
+  },
+  {
+   "page": 16,
+   "section": "3.3   A selective intervention",
+   "words": 175,
+   "remaining": 130.7
+  },
+  {
+   "page": 17,
+   "section": "3.4   Which terms matter?",
+   "words": 176,
+   "remaining": 142.7
+  },
+  {
+   "page": 18,
+   "section": "3.5   Exhausting the alphabet",
+   "words": 220,
+   "remaining": 117.3
+  },
+  {
+   "page": 19,
+   "section": "4   New tables",
+   "words": 176,
+   "remaining": 88.4
+  },
+  {
+   "page": 20,
+   "section": "4.1   Replication thresholds",
+   "words": 155,
+   "remaining": 128.5
+  },
+  {
+   "page": 21,
+   "section": "4.2   Opportunity and ceilings",
+   "words": 180,
+   "remaining": 84.2
+  },
+  {
+   "page": 22,
+   "section": "4.3   Altering the match",
+   "words": 218,
+   "remaining": 93.3
+  },
+  {
+   "page": 23,
+   "section": "5   Interactions in scores",
+   "words": 285,
+   "remaining": 108.9
+  },
+  {
+   "page": 24,
+   "section": "5.1   Two extrapolations",
+   "words": 154,
+   "remaining": 83.1
+  },
+  {
+   "page": 25,
+   "section": "5.2   The sign of the error",
+   "words": 142,
+   "remaining": 93.4
+  },
+  {
+   "page": 26,
+   "section": "6   Can a gain repair it?",
+   "words": 264,
+   "remaining": 129.4
+  },
+  {
+   "page": 27,
+   "section": "6.1   Exact inequalities",
+   "words": 282,
+   "remaining": 124.0
+  },
+  {
+   "page": 28,
+   "section": "6.2   Maximum coverage",
+   "words": 276,
+   "remaining": 136.8
+  },
+  {
+   "page": 29,
+   "section": "6.3   Sweep and verification",
+   "words": 310,
+   "remaining": 116.6
+  },
+  {
+   "page": 30,
+   "section": "6.4   Limits of linear reconstruction",
+   "words": 192,
+   "remaining": 82.1
+  },
+  {
+   "page": 31,
+   "section": "6.5   The remaining failures",
+   "words": 216,
+   "remaining": 91.6
+  },
+  {
+   "page": 32,
+   "section": "7   Before normalization",
+   "words": 259,
+   "remaining": 119.4
+  },
+  {
+   "page": 33,
+   "section": "7.1   An example",
+   "words": 179,
+   "remaining": 83.3
+  },
+  {
+   "page": 34,
+   "section": "7.2   A small witness",
+   "words": 216,
+   "remaining": 109.0
+  },
+  {
+   "page": 35,
+   "section": "7.3   A direction on the joint state",
+   "words": 223,
+   "remaining": 117.2
+  },
+  {
+   "page": 36,
+   "section": "8   The nearest winning direction",
+   "words": 171,
+   "remaining": 154.9
+  },
+  {
+   "page": 37,
+   "section": "8.1   A four-row reduction",
+   "words": 313,
+   "remaining": 101.2
+  },
+  {
+   "page": 38,
+   "section": "8.2   Positive dependence",
+   "words": 235,
+   "remaining": 156.1
+  },
+  {
+   "page": 39,
+   "section": "8.3   Generalized eigenvalues",
+   "words": 285,
+   "remaining": 124.0
+  },
+  {
+   "page": 40,
+   "section": "8.4   Four faces per query",
+   "words": 257,
+   "remaining": 108.9
+  },
+  {
+   "page": 41,
+   "section": "9   All competitors",
+   "words": 305,
+   "remaining": 107.6
+  },
+  {
+   "page": 42,
+   "section": "9.1   Data for projection",
+   "words": 267,
+   "remaining": 106.5
+  },
+  {
+   "page": 43,
+   "section": "9.2   A lower certificate",
+   "words": 273,
+   "remaining": 113.4
+  },
+  {
+   "page": 44,
+   "section": "9.3   Global enclosure",
+   "words": 289,
+   "remaining": 124.0
+  },
+  {
+   "page": 45,
+   "section": "9.4   A separate cover",
+   "words": 273,
+   "remaining": 152.1
+  },
+  {
+   "page": 46,
+   "section": "10   Observed versus required",
+   "words": 168,
+   "remaining": 94.8
+  },
+  {
+   "page": 47,
+   "section": "10.1   Individual cases",
+   "words": 138,
+   "remaining": 140.4
+  },
+  {
+   "page": 48,
+   "section": "10.2   Across conditions",
+   "words": 173,
+   "remaining": 76.4
+  },
+  {
+   "page": 49,
+   "section": "10.3   Comparison conditions",
+   "words": 160,
+   "remaining": 81.7
+  },
+  {
+   "page": 50,
+   "section": "11   Interpretation",
+   "words": 302,
+   "remaining": 110.7
+  },
+  {
+   "page": 51,
+   "section": "11.1   What is causal?",
+   "words": 308,
+   "remaining": 103.8
+  },
+  {
+   "page": 52,
+   "section": "11.2   Limitations and conclusions",
+   "words": 300,
+   "remaining": 103.8
+  },
+  {
+   "page": 53,
+   "section": "Appendix A   Replication details",
+   "words": 292,
+   "remaining": 134.1
+  },
+  {
+   "page": 54,
+   "section": "Appendix A   Numerical details",
+   "words": 319,
+   "remaining": 102.9
+  },
+  {
+   "page": 55,
+   "section": "Appendix B   Verify a case",
+   "words": 331,
+   "remaining": 109.2
+  },
+  {
+   "page": 56,
+   "section": "Appendix B   Bounds and records",
+   "words": 309,
+   "remaining": 134.1
+  },
+  {
+   "page": 57,
+   "section": "Appendix C   Offline reproduction",
+   "words": 284,
+   "remaining": 60.0
+  },
+  {
+   "page": 58,
+   "section": "Appendix C   Chronology and costs",
+   "words": 303,
+   "remaining": 116.6
+  },
+  {
+   "page": 59,
+   "section": "Appendix C   Data and attribution",
+   "words": 269,
+   "remaining": 109.6
+  },
+  {
+   "page": 60,
+   "section": "References    1–11",
+   "words": 4,
+   "remaining": 94.7
+  },
+  {
+   "page": 61,
+   "section": "References    12–22",
+   "words": 5,
+   "remaining": 93.8
+  },
+  {
+   "page": 62,
+   "section": "References    23–33",
+   "words": 5,
+   "remaining": 91.2
+  },
+  {
+   "page": 63,
+   "section": "References    34–44",
+   "words": 5,
+   "remaining": 91.2
+  },
+  {
+   "page": 64,
+   "section": "References    45–55",
+   "words": 5,
+   "remaining": 92.1
+  }
+ ],
+ "references": {
+  "vig": 1,
+  "paths": 2,
+  "geo": 3,
+  "theory": 4,
+  "multi": 5,
+  "interact": 6,
+  "best": 7,
+  "patch": 8,
+  "grant": 9,
+  "divg": 10,
+  "scit": 11,
+  "onion": 12,
+  "ssm": 13,
+  "comp": 14,
+  "loop": 15,
+  "arg": 16,
+  "angles": 17,
+  "special": 18,
+  "deol": 19,
+  "grass": 20,
+  "copo": 21,
+  "grover": 22,
+  "stable": 23,
+  "adamw": 24,
+  "adam": 25,
+  "write": 26,
+  "writecheck": 27,
+  "wbr": 28,
+  "twin": 29,
+  "twinc": 30,
+  "split": 31,
+  "sirep": 32,
+  "cud": 33,
+  "cua": 34,
+  "cone": 35,
+  "conecheck": 36,
+  "helly": 37,
+  "depth": 38,
+  "hull": 39,
+  "hucheck": 40,
+  "four": 41,
+  "fourcheck": 42,
+  "proj": 43,
+  "all": 44,
+  "allcheck": 45,
+  "boyd": 46,
+  "ls": 47,
+  "block": 48,
+  "mix": 49,
+  "arm": 50,
+  "prev": 51,
+  "audit": 52,
+  "igu": 53,
+  "iga": 54,
+  "torch": 55
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

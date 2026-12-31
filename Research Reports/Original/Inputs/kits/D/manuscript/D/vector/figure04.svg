@@ -1,0 +1,54 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 158" width="960" height="320">
+<title>Figure 4</title><desc>Two ways to fix the middle coordinate at 0.3 when the sum is 2.3. At left, 0.2 moves from score 2 to score 3. At right, 0.3 moves from score 3 to score 5 and 0.1 from score 3 to score 4. The scalar score increases by 0.2 and 0.7 respectively.</desc>
+<text x="4" y="11" font-size="10.34" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">A    Gain from a lower score</text>
+<line x1="24" y1="116" x2="218.1378" y2="116" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="20" y="119" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Cambria, Georgia, serif">0</text>
+<line x1="24" y1="90.2" x2="218.1378" y2="90.2" stroke-dasharray="2 2" fill="none" stroke="#465D68" stroke-width="0.55"/>
+<text x="20" y="93.2" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Cambria, Georgia, serif">.3</text>
+<line x1="24" y1="30" x2="218.1378" y2="30" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="20" y="33" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Cambria, Georgia, serif">1</text>
+<rect x="105.5689" y="30" width="28" height="86" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<rect x="33.2138" y="64.4" width="8.7" height="51.6" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="44.1138" y="64.4" width="8.7" height="51.6" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="43.1138" y="128" font-size="9.7" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">5</text>
+<rect x="71.4413" y="42.9" width="8.7" height="73.1" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="82.3413" y="42.9" width="8.7" height="73.1" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="81.3413" y="128" font-size="9.7" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="109.6689" y="107.4" width="8.7" height="8.6" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="120.5689" y="90.2" width="8.7" height="25.8" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="119.5689" y="128" font-size="9.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="147.8965" y="68.7" width="8.7" height="47.3" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="158.7965" y="85.9" width="8.7" height="30.1" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="157.7965" y="128" font-size="9.7" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<rect x="186.124" y="98.8" width="8.7" height="17.2" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="197.024" y="98.8" width="8.7" height="17.2" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="196.024" y="128" font-size="9.7" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="238.1378" y="11" font-size="10.34" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">B    Give to a higher score</text>
+<line x1="258.1378" y1="116" x2="452.2756" y2="116" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="254.1378" y="119" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Cambria, Georgia, serif">0</text>
+<line x1="258.1378" y1="90.2" x2="452.2756" y2="90.2" stroke-dasharray="2 2" fill="none" stroke="#465D68" stroke-width="0.55"/>
+<text x="254.1378" y="93.2" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Cambria, Georgia, serif">.3</text>
+<line x1="258.1378" y1="30" x2="452.2756" y2="30" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="254.1378" y="33" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Cambria, Georgia, serif">1</text>
+<rect x="339.7067" y="30" width="28" height="86" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<rect x="267.3516" y="64.4" width="8.7" height="51.6" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="278.2516" y="38.6" width="8.7" height="77.4" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="277.2516" y="128" font-size="9.7" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">5</text>
+<rect x="305.5791" y="60.1" width="8.7" height="55.9" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="316.4791" y="51.5" width="8.7" height="64.5" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="315.4791" y="128" font-size="9.7" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<rect x="343.8067" y="55.8" width="8.7" height="60.2" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="354.7067" y="90.2" width="8.7" height="25.8" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="353.7067" y="128" font-size="9.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<rect x="382.0343" y="94.5" width="8.7" height="21.5" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="392.9343" y="94.5" width="8.7" height="21.5" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="391.9343" y="128" font-size="9.7" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<rect x="420.2618" y="107.4" width="8.7" height="8.6" fill="#A04622" stroke="none" stroke-width="1"/>
+<rect x="431.1618" y="107.4" width="8.7" height="8.6" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="430.1618" y="128" font-size="9.7" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="8" y="144" width="9" height="9" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="22" y="152" font-size="9.45" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Initial value</text>
+<rect x="117" y="144" width="9" height="9" fill="#115C83" stroke="none" stroke-width="1"/>
+<text x="131" y="152" font-size="9.45" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">After transfer</text>
+<text x="466.2756" y="152" font-size="9.56" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Horizontal labels are scores, highest first.</text>
+</svg>

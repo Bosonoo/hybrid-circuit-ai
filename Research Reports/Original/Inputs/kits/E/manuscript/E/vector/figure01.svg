@@ -1,0 +1,44 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 159" width="960" height="322">
+<title>Figure 1</title><desc>Four bits with a common chance of a one. The entries give the log probability of one word minus the mean log probability, in nats. All words in an included column qualify. At 0.250 the first layer of four neighbors crosses to equality.</desc>
+<text x="0" y="12" font-size="9.8" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Ones</text>
+<text x="86" y="12" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="86" y="29" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="150" y="12" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="150" y="29" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="214" y="12" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="214" y="29" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">6</text>
+<text x="278" y="12" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<text x="278" y="29" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="342" y="12" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="342" y="29" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="465.2756" y="12" font-size="9.8" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Total</text>
+<text x="0" y="29" font-size="9.25" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Words</text>
+<text x="0" y="58.5" font-size="9.8" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">a = .249</text>
+<rect x="56" y="40" width="60" height="30" fill="#135E5D" stroke="none" stroke-width="1"/>
+<text x="86" y="58.3" font-size="9.42" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1.099537</text>
+<rect x="120" y="40" width="60" height="30" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="150" y="58.3" font-size="9.42" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">−0.004416</text>
+<rect x="184" y="40" width="60" height="30" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="214" y="58.3" font-size="9.42" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">−1.108369</text>
+<rect x="248" y="40" width="60" height="30" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="278" y="58.3" font-size="9.42" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">−2.212321</text>
+<rect x="312" y="40" width="60" height="30" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="342" y="58.3" font-size="9.42" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">−3.316274</text>
+<text x="454.2756" y="59" font-size="11.8" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="0" y="95.5" font-size="9.8" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">a = .250</text>
+<rect x="56" y="77" width="60" height="30" fill="#135E5D" stroke="none" stroke-width="1"/>
+<text x="86" y="95.3" font-size="9.42" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1.098612</text>
+<rect x="120" y="77" width="60" height="30" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="150" y="95.3" font-size="9.42" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">0.000000</text>
+<rect x="184" y="77" width="60" height="30" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="214" y="95.3" font-size="9.42" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">−1.098612</text>
+<rect x="248" y="77" width="60" height="30" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="278" y="95.3" font-size="9.42" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">−2.197225</text>
+<rect x="312" y="77" width="60" height="30" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="342" y="95.3" font-size="9.42" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">−3.295837</text>
+<text x="454.2756" y="96" font-size="11.8" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="150" y1="108" x2="150" y2="128" fill="none" stroke="#A04622" stroke-width="1.05"/>
+<line x1="150" y1="128" x2="1" y2="128" fill="none" stroke="#A04622" stroke-width="1.05"/>
+<text x="0" y="144" font-size="10.3" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Four new words qualify at the tie.</text>
+<text x="466.2756" y="144" font-size="9.65" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Expected ones   0.996 to 1</text>
+</svg>

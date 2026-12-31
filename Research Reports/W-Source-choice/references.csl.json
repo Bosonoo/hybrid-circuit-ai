@@ -1,0 +1,121 @@
+[
+  {
+    "id": "geo",
+    "type": "paper-conference",
+    "title": "Causal Abstractions of Neural Networks",
+    "author": [
+      {
+        "family": "Geiger",
+        "given": "Atticus"
+      },
+      {
+        "family": "Lu",
+        "given": "Hanson"
+      },
+      {
+        "family": "Icard",
+        "given": "Thomas"
+      },
+      {
+        "family": "Potts",
+        "given": "Christopher"
+      }
+    ],
+    "URL": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "34",
+    "container-title": "Advances in Neural Information Processing Systems",
+    "page": "9574-9586"
+  },
+  {
+    "id": "cifest",
+    "type": "paper-conference",
+    "title": "Certified Interventional Fidelity: Anytime-Valid, Adaptive Evaluation of Causal Claims in Mechanistic Interpretability",
+    "author": [
+      {
+        "family": "Asiaee",
+        "given": "Amir"
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v337/asiaee26d.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "337",
+    "container-title": "Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence",
+    "collection-title": "Proceedings of Machine Learning Research",
+    "publisher": "PMLR",
+    "page": "210-227"
+  },
+  {
+    "id": "dembczynski10",
+    "type": "paper-conference",
+    "title": "Bayes Optimal Multilabel Classification via Probabilistic Classifier Chains",
+    "author": [
+      {
+        "family": "Dembczyński",
+        "given": "Krzysztof"
+      },
+      {
+        "family": "Cheng",
+        "given": "Weiwei"
+      },
+      {
+        "family": "Hüllermeier",
+        "given": "Eyke"
+      }
+    ],
+    "URL": "https://icml.cc/Conferences/2010/papers/589.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 27th International Conference on Machine Learning",
+    "page": "279-286"
+  },
+  {
+    "id": "gasse15",
+    "type": "paper-conference",
+    "title": "On the Optimality of Multi-Label Classification under Subset Zero-One Loss for Distributions Satisfying the Composition Property",
+    "author": [
+      {
+        "family": "Gasse",
+        "given": "Maxime"
+      },
+      {
+        "family": "Aussem",
+        "given": "Alexandre"
+      },
+      {
+        "family": "Elghazel",
+        "given": "Haytham"
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v37/gasse15.html",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 32nd International Conference on Machine Learning",
+    "page": "2531-2539",
+    "volume": "37",
+    "publisher": "PMLR",
+    "collection-title": "Proceedings of Machine Learning Research"
+  }
+]

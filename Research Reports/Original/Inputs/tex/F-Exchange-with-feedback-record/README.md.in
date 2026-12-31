@@ -1,0 +1,34 @@
+# Who holds the token? Zero-error exchange through a noisy weighted mean
+
+Open main.tex inside the extracted folder. Compile twice or use an editor that
+runs the passes automatically. This project compiled with the desktop editor
+on 31 December 2026 UTC. A current full TeX distribution should also work.
+Use this as an editable alternative to the accompanying technical report.
+Pagination and typography change. The editable and fixed editions
+describe the same work. Please do not submit them as separate papers.
+
+* Modify the title and author in main.tex. Edit article.tex for the abstract,
+  methods, equations, result tables and disclosures. The figure PDFs in
+  figures/ contain vector artwork. Their source and numeric inputs travel with
+  the corresponding numerical kit in the author edition.
+* sources.tex preserves the exact numeric order and hyperlinks in the PDF.
+  For a venue with its own style, replace the sources input in main.tex with
+  the appropriate bibliography commands and use references.bib. For other
+  reference managers use references.csl.json. Cross-check after changing style.
+* Check the numbers in full record F and its numerical package, including
+  controls, unresolved points and any follow-up before adapting these claims.
+  Check internal references if renumbering sections or equations.
+* A human author must confirm originality boundaries and author contributions,
+  supply affiliations, disclosures, acknowledgements and contact details,
+  check AI-use and submission policies, and approve any public release.
+  The materials include a disclosure of AI assistance. No journal is implied.
+
+## Conversion checks
+
+The editable source was checked against the article and its figure inputs.
+2494 number strings agree in sequence after removing structural labels
+and formatting. The source contains 956 table entries, 98 displayed
+equations, 7 vector figures and 48 cited records. Every citation key, its
+position in the citation sequence and the bibliography URLs agree after normalizing parentheses in links. Automated
+checks cover geometric containment of the figures. No part of this file
+certifies the scientific interpretation or the correctness of a submission.

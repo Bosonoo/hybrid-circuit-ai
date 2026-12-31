@@ -1,0 +1,2127 @@
+\hypertarget{reader1}{}
+
+\begin{abstract}
+Exactly two of $n$ sites receive a private mark. They must exchange their bits while all other sites keep theirs. There is one bit equal to one. The only communication is a common weighted mean of numbers in $[0,1]$, with local weights in $[1,R]$ and an unknown additive error bounded by $e$ on each use. The denominator is hidden. We determine the sharp error limits for anonymous and individually addressed sites. For $n\geq 100R$, a scalar iteration gives the exact noninteractive length through the width of a product of chains. Fix $R>1$ and take $2e$ a fixed fraction of the way between the anonymous and addressed limits. The two limits differ by order $n^{-2}$. The minimum length falls from asymptotic $\log _{2} n$ without feedback to $\log  n / \log  \log  n$ with feedback. \textbf{One opportunity to adapt between two batches attains the latter leading term.} The converse allows arbitrary adaptation. We also prove that no such gain is possible with only two transmissions and give sharp asymptotics at every fixed transmission budget. These results also hold when only the final winner must rank first after two exchanges, although one exchange requires no communication under this scoring rule. Additional results give exact symbol capacities when the inventory is known or unknown.
+\end{abstract}
+\begin{center}\small\itshape Author and affiliation pending   \textperiodcentered{}   Research article with proofs and verification software.\end{center}
+
+{\small\noindent \textbf{Keywords}   Zero-error computation, noisy aggregation, anonymous protocols, antichains, feedback, side information\par}
+
+\subsection*{Example}
+
+With 256 sites and $R=2$, set $2e=4/258-1/65,536$. Eleven transmissions are necessary and sufficient without feedback. A first batch of three followed by four transmissions suffices with feedback. The first readings identify classes of possible participants. The second batch separates these classes. Repartitioning into three batches permits six transmissions, with a lower bound of three. At a smaller error we can determine both optima, four and three respectively.
+
+\subsection*{Why one feedback step suffices}
+
+In a first reading the two possible recipients cannot both have a digit below a threshold derived from that reading. This constraint holds at every position of an address. Grouping the sites by the first position below threshold leaves at most one possible recipient in each group when both participants started empty. A second batch can now use short incomparable words. In the reverse direction we center all candidate messages at the same hypothetical background and construct histories that remain indistinguishable even when every reading is used immediately.
+
+{\small\noindent The results concern deterministic protocols with exact local arithmetic. Verification includes all admissible first-batch error regions in the example. No model weights, radio equipment or external data are required.\par}
+
+\hypertarget{reader2}{}
+
+\FloatBarrier\section*{1   A local decision from a global statistic}
+
+Imagine a population of storage sites. A single site holds a record. On each exchange two sites learn that they are involved. Neither is told the identity of the other. Each site can influence a single number visible to everyone. The question at an empty participant is particularly simple. Will I receive the record?
+
+The statistics in this paper resemble a normalized aggregate in a recurrent circuit. In the motivating experiment, shared local transitions communicate through a population mean \cite{basis}. The local output is a score, and a comparison outside the circuit locates a putative holder. Reading the winner back into the circuit would supply an additional communication channel. Here the comparison is used only to grade the result. The rules of a sender may otherwise be far more general than those of a fitted network.
+
+\subsection*{A difference between locating and knowing}
+
+If only the winner matters after a single trade, use a score of three at an unmarked holder, one at a marked empty site and zero elsewhere. The correct site wins without hearing anything. If the original holder was marked, only its partner scores one. Otherwise the original holder still wins. The argument does not tell the empty participant whether it won. The next exchange exposes this distinction.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/tokenpass.pdf}
+\caption{Two histories with the same visible trades. At the close, C and F must reverse their score order across histories. Neither has a different private input. If they hear identical broadcasts they cannot make this reversal.}\label{fig:tokenpass}
+\end{figure}
+
+In the first history the token passes from A to C and stays there. In the second, it stays at B and then passes to F. The two possible holders C and F both started empty and each saw precisely the same marks in the two histories. Making the two transcripts coincide forces their two scores to agree across histories. The contradiction needs neither exact decoding nor a particular numerical scale of the scores.
+
+The question is how far the sites can keep these histories apart in the presence of a common disturbance. For the stronger task each site must know its own new bit, so correctness can be iterated for an arbitrary number of trades.
+
+\hypertarget{reader3}{}
+
+\FloatBarrier\section*{1.1   The communication contract}
+
+Let $n\geq 4$. Initially $b_{i}\in \{0,1\}$ and $\sum _{i} b_{i}=1$. At a trade the marks $a_{i}\in \{0,1\}$ satisfy $\sum _{i} a_{i}=2$. They identify the two sites whose records are transposed. Marks are local. Any pair is possible and successive pairs may overlap. No preparatory message depends on the opening assignment. Public constants include the population size, the weight bound, the noise bound and the predetermined use schedule.
+
+In a single use site $i$ chooses a value $v_{i}$ and weight $w_{i}$. The observed scalar is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+Y = \mu  + \xi ,\quad \mu  = \frac{\sum _{i=1}^{n} w_{i} v_{i}}{\sum _{i=1}^{n} w_{i}},\quad 0 \leq  v_{i} \leq  1,\quad 1 \leq  w_{i} \leq  R,\quad |\xi | \leq  e.
+\end{gathered}}\tag{1}\label{eq:1}
+\end{equation*}
+
+Every site observes the same $Y$. Only that number is shared. The individual messages, marks, weights, their total and the identity of any winner remain private. Each use has a separate error bound. The adversary can see the current sends as well as all earlier quantities. There is no independence, distributional or energy assumption on the perturbations. Values outside the unit interval after corruption are allowed.
+
+A \textbf{protocol} specifies deterministic local rules. A site can keep arbitrary local state, including its own initial bit, mark history and the entire revealed transcript. The initial state at a given site cannot change across worlds with identical local inputs. Identical rules at all sites and identical initialization for equal inputs define the \textbf{anonymous} case. An \textbf{addressed} protocol may give each site a different rule, equivalently a distinct fixed identifier and a common procedure. The identifier does not tell the site its partner.
+
+A \textbf{batch} is a collection of uses whose sends are fixed before any readings in the batch are used. Noninteractive protocols may use received values for decoding alone. Full interaction allows every reading to affect subsequent sends. When two trades are scored together, noninteraction applies across both. A site learns its second mark at the second trade and may condition later sends on it. No information can be passed by varying duration, stopping time or the number of uses.
+
+\subsection*{Accounting for information}
+
+Two observations are especially easy to give away. If the exact denominator were visible and $R>1$, only the marked holder, if any, could increase its weight from one. The total would report without error whether the bit must move, regardless of the noise on the value. Likewise, if all marks were public, a nonparticipant could compute functions of the two identities that are unavailable under local marking. The converse arguments below use the fact that a site with the same local inputs in two different worlds makes the same send after any common transcript.
+
+All success conditions are uniform over admissible initial assignments, marked pairs and error sequences, including their endpoints. We count scalar uses, with no charge for arithmetic, memory or distributing the common reading. These conventions are consequential.
+
+\hypertarget{reader4}{}
+
+\FloatBarrier\section*{1.2   What the sites can tolerate}
+
+Call an exchange locally correct if all sites recover their own new bits. For the terminal task take two real exchanges and require only that the final holder have strictly largest score. Ties fail. Count all uses across both exchanges in this task. The following separations concern both tasks. Throughout the paper write $L=2e$. A separation must \textbf{strictly exceed} $L$ to distinguish two clean readings, since both errors may reach the common midpoint.
+
+\textbf{Theorem 1 (thresholds).} Give the two marked sites fixed weight $r\geq 1$ and all other sites weight one. The exact condition is $L<(r+1)/(2r+n-2)$, even with addresses and feedback. Allow instead any local weights as in (1). Define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+f(x) = \frac{R+2x}{R+2x+n-3} - \frac{x}{R+x+n-2},\quad J = \max _{1\leq x\leq R} f(x),\quad G = \frac{2R}{2R+n-2}.
+\end{gathered}}\tag{2}\label{eq:2}
+\end{equation*}
+
+For anonymous sites the exact condition is $L<J$. For addressed sites it is $L<G$. In the latter case one use suffices exactly for $L<J$. When $R>1$ one has $J<G$, and precisely two uses suffice at $L=J$. Neither interaction nor extra uses make the endpoint $G$ attainable.
+
+\begin{table}[htbp]\centering
+\caption{Clean separations for a single token, with multiplier cap four.}\label{tab:gaps}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Sites} & \textbf{Uniform} & \textbf{Fixed} & \textbf{Best x} & \textbf{Anonymous} & \textbf{Addressed} \\\midrule
+4 & 0.500000 & 0.500000 & 1.0000 & 0.714286 & 0.800000 \\
+6 & 0.333333 & 0.416667 & 1.0000 & 0.555556 & 0.666667 \\
+8 & 0.250000 & 0.357143 & 1.0000 & 0.454545 & 0.571429 \\
+9 & 0.222222 & 0.333333 & 1.5584 & 0.418479 & 0.533333 \\
+12 & 0.166667 & 0.277778 & 3.3189 & 0.350066 & 0.444444 \\
+16 & 0.125000 & 0.227273 & 4.0000 & 0.298182 & 0.363636 \\
+24 & 0.083333 & 0.166667 & 4.0000 & 0.230303 & 0.266667 \\
+32 & 0.062500 & 0.131579 & 4.0000 & 0.187420 & 0.210526 \\
+64 & 0.031250 & 0.071429 & 4.0000 & 0.107241 & 0.114286 \\
+128 & 0.015625 & 0.037313 & 4.0000 & 0.057740 & 0.059701 \\
+256 & 0.007812 & 0.019084 & 4.0000 & 0.030016 & 0.030534 \\
+4,096 & 0.000488 & 0.001219 & 4.0000 & 0.001948 & 0.001950 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Uniform uses equal weights. Fixed gives weight four to the two participants. Best x is the anonymous weight at a participating empty site. Divide the separations by two to obtain error suprema.\par
+\end{table}
+
+Here $x$ is the weight of a marked empty site in the best anonymous construction. Both possible holders use weight $R$. The weight of an unmarked empty site is one. Formula (2) follows from an optimization over two histories, even though the histories need only be scored at their ends.
+
+\hypertarget{reader5}{}
+
+\FloatBarrier\section*{1.3   The cost of recovering the token}
+
+For the rest of the main comparison let $R>1$ and $n\geq 100R$. Put $c=R-1$, $A=n+2c$ and $B=n+3c$. In this range
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+J = \frac{3R}{B} - \frac{R}{A},\qquad G = \frac{2R}{A},\qquad G-J = \frac{3Rc}{AB}.
+\end{gathered}}\tag{3}\label{eq:3}
+\end{equation*}
+
+\textbf{Theorem 2 (noninteractive length).} For $J<L<G$, iterate the scalar map in \hyperlink{reader20}{Section 6} from $R$. The number $b$ of positive terms, counting the initial one, gives the exact minimum. It is the least $d$ for which the middle coefficient of $(1+z+\cdots +z^{b-1})^{d}$ reaches $n$. This reduction places no discrete alphabet restriction on the original protocol.
+
+\textbf{Theorem 3 (feedback).} Fix $R>1$. Set $L=J+\rho (G-J)$ with any fixed $0<\rho <1$. With natural logarithms unless indicated otherwise, the two minimum lengths satisfy
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+d_{\,\text{fixed}\,} \sim  \log _{2} n,\qquad d_{\,\text{feedback}\,} \sim  \frac{\log  n}{\log  \log  n}.
+\end{gathered}}\tag{4}\label{eq:4}
+\end{equation*}
+
+Two batches attain the leading term in the second expression. The lower bound applies even with feedback after every use. \hyperlink{reader36}{Section 9} treats approaches to $J$ at other rates. \hyperlink{reader45}{Section 11} gives the corresponding law for each fixed number of transmissions. Both statements above apply separately to local recovery after one trade and terminal ranking after two unrestricted trades.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/prices.pdf}
+\caption{Scalar transmissions required or bounded at $R=2$ and $L=G-Rc/(2n^{2})$. The black line is exact without feedback. Blue is a two-batch construction. The lower series allows unrestricted interaction. Both axes use logarithmic spacing, with the horizontal labels giving exponents of two.}\label{fig:prices}
+\end{figure}
+
+If $L$ is instead a fixed fraction of $G$ strictly below one, eventually it lies below $J$ and a single use suffices. A fixed positive error independent of $n$ eventually prevents even addressed recovery. The range in (4) is where neither simplification is appropriate.
+
+\hypertarget{reader6}{}
+
+\FloatBarrier\section*{2   Relation to prior work}
+
+\textbf{Zero error.} The elementary obstruction here is confusability under a channel law \cite{sha}. Two clean values at distance at most $2e$ can lead to the same observation. For a fixed schedule without feedback, two clean vectors are confusable exactly when their closed error boxes intersect. With feedback the vectors themselves depend on the common prefix. Intersecting the boxes of two noiseless rollouts would give an invalid converse. We instead choose a common reading before computing the next sends. This is close in spirit to adversarial multiple-access coding \cite{jam}. Here every site can both transmit and receive, and a valid output may discard almost all of the senders' information.
+
+\textbf{Side information.} A receiver's own record and its private marks determine which worlds need to be distinguished. Source coding with side information already relates zero-error decoding to graph coloring \cite{wit}. Index coding asks for a broadcast that lets different receivers recover demanded messages using known ones \cite{ind}. In those settings a central encoder may assemble the broadcast. In (1) each site's contribution must be defined before it knows the partner or the aggregate. A single broadcast must factor through local sends. This restriction drives both the exact alphabet calculation and the converse for noninteractive schedules.
+
+\textbf{Interaction.} Shannon's two-way channel permits each sender to use earlier outputs \cite{shan2}. Zero-error transmission of independent messages without adaptation is a substantial problem in its own right \cite{hkm}. Work on interactive function computation asks how the number of messages affects the source coding rate \cite{comp}. Our population can grow while the requested output at each site remains one bit. The evolving resource is the number of shared scalar uses under a worst-case perturbation. A local input is a bit, a participation flag and possibly an address. An absence of independent private messages of growing entropy does not make the communication cost bounded.
+
+\textbf{Relay computation.} In a two-way relay, each side can use its own information to recover the other side from an intermediate function \cite{rvr,rel}. The exclusive-law condition in physical-layer network coding expresses a corresponding distinguishability requirement \cite{mlt}. This is a particularly close precedent for the symbol exchange considered in Appendix A. We use the same principle of conditioning on the receiver's own symbol. The additional question here is how the unknown pair of participants, the other senders and the normalizing denominator limit what can be computed.
+
+\textbf{Over-the-air computation.} The value of direct function computation through superposition is well established. Local preprocessing, the shared sum and receiver-side postprocessing occur in analog function computation and nomographic representations \cite{gld,nom}. Digital modulation and integer constructions also support function computation on multiple-access channels \cite{dig,sumcomp}. The difference of a marked contribution and a bystander's contribution in Appendix A is a form of local preprocessing. Uniquely decomposable constellations and minimum-distance designs for finite alphabets are close precedents for our regular-grid examples \cite{cons,maxmin}. We make no claim to have introduced amplitude division, mixed-radix numbering or the principle of optimizing a minimum distance.
+
+\hypertarget{reader7}{}
+
+\FloatBarrier\section*{2.1   Aggregation, identification and feedback}
+
+\textbf{Signatures and active users.} Recovering the transmitting users from a sum of signatures has been studied with explicit noise models \cite{uniq}. Deterministic identification over multiple-access channels and identification with feedback use different success criteria from recovering an entire message \cite{idmac,ident}. Our sites need not recover the active identities. Even in the addressed construction, a participant can learn whether it receives the token without ever learning the address of the other participant. Under terminal scoring a site need not know whether it wins. A code identifying all active sites can therefore overpay for the requested behavior.
+
+\textbf{Feedback gains.} The feedback capacity of a stochastic multiple-access channel, the zero-error feedback rate in a binary adder problem and zero-error feedback over additive channels provide several distinct benchmarks \cite{nem,biad,noisecap,fun}. For the binary adder, the relation to identifying two defective items is especially relevant. Our perturbation can depend on every current message. The bound holds separately on each scalar. The senders all observe the same corrupted result, and the normalization itself is selected by distributed, state-dependent choices. A feedback theorem for a point-to-point additive channel does not immediately give the rate of this task.
+
+Our first batch obtains partial information about two possible recipients. It produces a family of classes in which at most one recipient per class can appear. This intermediate objective makes the comparison with group testing useful. The comparison is limited. Here the sites themselves must realize the measurement under (1). They do not receive an externally assembled family of test outcomes as a separate input.
+
+For example, an external noiseless test could ask whether a chosen subset of sites contains both active participants. The sites in (1) may encode membership in their transmissions. Whether the resulting real number implements that test at error radius $e$ must first be proved. We obtain a weaker but useful constraint after the first batch. Once two empty participants are present, they cannot lie in a specified common class. That constraint is sufficient for the next batch.
+
+\subsection*{Orders and extremal sets}
+
+The size of the largest collection of incomparable subsets of a $d$-element set is its largest binomial coefficient \cite{sper}. Requiring every ordered pair of sites to be separated by a set containing the first and excluding the second gives a completely separating system \cite{separ}. The related directed-cut formulation arises even in scheduling problems with a geometric objective \cite{cnt}. Once the required separation for the token problem has been proved, the binary counting argument is classical.
+
+The corresponding theorem for products of chains follows from symmetric chain decomposition \cite{chain}. Coloring a partially ordered set by the length of a longest chain ending at each element is the usual height argument underlying the dual of Dilworth's theorem \cite{mir}. Antichain constructions also have a long history in coding for channels with asymmetric errors \cite{bg}. Kovačević and Vukobratović give a general treatment of asymmetric error detection by means of an order induced by the channel \cite{kov}. Sperner capacity and zero-undetected-error capacity concern related directed distinguishability problems \cite{bro,spar}.
+
+\hypertarget{reader8}{}
+
+\FloatBarrier\section*{2.2   Where the channel enters}
+
+These precedents matter for interpreting Theorem 2. We do not assume a partially ordered input alphabet with one-way errors. Arbitrary real messages are corrupted in both directions, and the same terminal can contribute to both means being compared. What must be proved is that, for each use, there is a \textbf{single orientation} and a scalar order valid across the requisite ordered receiver pairs. We then show that this order is sufficient with exactly the same height. Applying the known width result to that order gives the length.
+
+\textbf{Stages of sampling.} The number of queries and the number of stages have been separated in group testing \cite{group,chan}, conflict resolution \cite{order} and sparse recovery. In stable sparse recovery, adaptive linear measurements can improve the dependence on dimension, with corresponding lower bounds \cite{sparse,wood}. The result here does not give a general bound for sparse recovery. Even the clean normalization may change between worlds in our proof. The unknown consists of a holder and two marks, and the goal is to change the local state or determine the winner. Theorem 3 should be compared at that level of specification.
+
+\subsection*{Relation to recurrent circuits}
+
+Set functions represented through sums of learned features provide an important general framework \cite{deep}. Continuity and representation dimension impose constraints on implementing arbitrary set functions \cite{sets}. In graph neural networks the distinction between counting occurrences and assigning normalized attention is consequential \cite{card,feat}. Limitations caused by dilution of individual inputs in self-attention are also known \cite{hahn}. In particular the decrease of a single contribution with population size is not on its own a new observation.
+
+The motivation for (1) was a concrete local recurrence. Its sites saw private activation and trade signals, retained their own evolving activities and received the mean of a bounded site output. The score at each site was evaluated by an external maximum. Neither a partner address nor the winning site was returned as an observation \cite{basis,pair}. The uniform channel is thus a useful idealization of a restricted part of the state update. If the output is initially prepared before the current mark arrives, not every transmission in our construction is immediately available. In an implementation one must count only the readings after the necessary inputs are present.
+
+There is a simple way to check the scale. If a block emits numbers in $[-1,1]$, shifting and dividing by two puts the signal in the units of (1), with an absolute perturbation also divided by two. Replacing a sum by a mean instead divides a fixed change by $n$. Permitting an unrestricted population-dependent output magnitude would remove that restriction, so the bounded message range belongs in the statement of the problem.
+
+The distinction also runs in the other direction. A learned transition may be successful on a finite sampling of histories without realizing a worst-case code. Our constructions require prearranged rules. The feedback construction in particular may require real thresholds at scales a learned policy has never encountered. A large value of $R$ in the idealization must be implemented, and an actual system may pay for routing, precision and synchronization as well as the number of scalars.
+
+\hypertarget{reader9}{}
+
+\FloatBarrier\section*{2.3   Scope of the contribution}
+
+The results developed here concern a combination of local participation, one conserved token, an unreported denominator and common bounded errors. The main claims are the exact separations under the two observation contracts, the reduction of arbitrary noninteractive columns to a single ordered set of optimal levels, the leading interactive length attained in two batches, and the sharp fixed-budget laws. The most closely related coding results above supply tools and contrasting models. We have not identified an earlier result giving these quantities under this contract. This is a bounded literature assessment, and it leaves open equivalences under a different formulation.
+
+The original study design described a narrower question \cite{pair}. The length, two-use and feedback results were developed subsequently. The sequence of arguments and finite checks is retained in the public research record \cite{proof}. A retrospective numerical check helps detect errors. Its design draws on the result itself.
+
+The protocol results are independent of the origin of the problem. From Section 3 onward, no proof uses a learned parameter, an assumed distribution of events, a limit on the dimension of the local state or a special form of an electrical update. An upper bound gives an existence result in this communication model. To use it in a particular learned system one would have to implement the requisite rules and verify their numerical margins.
+
+\subsection*{Notation and reading guide}
+
+The distinction between an error radius and a separation accounts for a factor of two throughout. We work mainly with $L=2e$. Given clean means $u$ and $v$, either they differ by at most $L$ and the common value $(u+v)/2$ is possible, or their allowed intervals are disjoint. An error bound is closed. An achievable condition on $L$ can therefore be open even when an underlying extremum is attained.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{I.}}\textbf{Weights.} A lower-case $r$ always gives the fixed advantage of marked sites. Upper-case $R$ caps independently chosen weights. The constant $c=R-1$ measures the extra weight available. In the large-population argument, $A=n+2c$ and $B=n+3c$ are the totals when two or three selected sites respectively use weight $R$ and the rest use one.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{II.}}\textbf{Addresses.} The number $n$ counts sites. An address labels a site, independently of its record. A column is one use of the common channel. The integer $d$ counts uses. We use $d_{0}(m)$ for the minimum number of binary columns that admit $m$ incomparable addresses. The alphabet for the sharp general reduction has size $b$, obtained from a scalar order on possible sends.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{III.}}\textbf{Histories.} In a converse a world consists of an opening assignment, the event marks and a sequence of admissible errors. When several worlds remain possible, a sender with the same local inputs and transcript must continue in the same way in all of them. A reference configuration used to center a calculation need not itself be an admissible world.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{IV.}}\textbf{Counts.} $W(b,d)$ denotes the largest number of incomparable strings on $d$ ordered digits of radix $b$. In the feedback proof an unadorned $W$ instead denotes a reference sum of weights. Appendix A uses $q$ for a source alphabet and a separate one-dimensional packing count. The computational appendix identifies the public tables and exact verification commands.
+
+\hypertarget{reader10}{}
+
+\FloatBarrier\section*{3   A common transcript and fixed weights}
+
+\textbf{Lemma 1 (common-prefix principle).} Suppose a set of worlds can be given identical readings through use $k-1$. If their clean outputs at use $k$ have diameter at most $L$, the common prefix can be extended through use $k$. This remains true after restricting to any subset of these worlds before extending the prefix.
+
+\textbf{Proof.} Conditional on the prefix the clean outputs are fixed. Let $u$ be the infimum and $v$ the supremum. Give every world the common value $(u+v)/2$. Its distance from every clean output is at most $(v-u)/2\leq e$. Induction uses only the local observation rule. In particular the errors need not agree in the different hypothetical worlds. Within any one world every receiver hears precisely the same value. The argument constructs admissible error sequences for the given protocol. \ensuremath{\square}
+
+\subsection*{The disjoint trades}
+
+Name four distinct sites A, B, C and F as in \hyperref[fig:tokenpass]{Figure 1}. Trade A with C, then B with F. In world I the original token is at A. In world II it is at B. Conditional on a common prefix, all sites except A and B have identical complete local inputs across worlds. This includes C in world I even after the first trade has made it the true holder. Requiring a correct final ranking does not entitle C to an observation of that fact.
+
+At every use with fixed marker weights, A and B have weights $r$ and one in some order. Their respective messages can differ across worlds by at most one each. Writing $D=2r+n-2$ gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+|\mu _{I}-\mu _{II}| \leq  \frac{r+1}{D}.
+\end{gathered}}\tag{5}\label{eq:5}
+\end{equation*}
+
+If $L\geq (r+1)/D$, Lemma 1 gives a common transcript through the last use. The score at C is identical across worlds, as is the score at F. They cannot satisfy both strict orderings. This argument allows distinct site rules, arbitrary local memories and interactive transmissions.
+
+The same impossibility applies to exact local recovery on one trade. If a local protocol existed, apply it to the first trade and use the communication-free scoring rule on the second. This would contradict the terminal result. The reduction is useful because the terminal requirement alone does not require C to decode its new bit after the first trade.
+
+\subsection*{Error boxes in the absence of interaction}
+
+When no send depends on a reading, each history has a fixed vector of clean means $\mu \in [0,1]^{d}$. Its possible receipts are the closed box $\mu +[-e,e]^{d}$. Two such boxes are disjoint precisely when the absolute difference exceeds $L$ in at least one coordinate. This converts the converse to a condition on columns of a matrix whose rows are histories. With feedback the second clean mean can instead change with the first corruption. Applying a distance test to the clean, zero-noise trajectories alone would then miss a possible common transcript. Lemma 1 supplies a prefix-by-prefix replacement.
+
+\hypertarget{reader11}{}
+
+\FloatBarrier\section*{3.1   A one-use code and its scaling}
+
+Each site sends the exclusive-or of its initial bit and its mark. The code uses only values zero and one. A marked holder sends zero, a marked empty site sends one, an unmarked holder sends one and all other sites send zero. There are exactly two possible clean means.
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\mu _{\,\text{in}\,} = \frac{r}{2r+n-2},\qquad \mu _{out} = \frac{2r+1}{2r+n-2}.
+\end{gathered}}\tag{6}\label{eq:6}
+\end{equation*}
+
+In the first case the holder was marked. Exactly one marked empty site contributes. In the second case both marked sites are empty and the holder contributes from outside. When $L<(r+1)/D$, compare $DY$ with $(3r+1)/2$. Below that value flip the bits of the two participants. Above it leave all bits unchanged. Equality is impossible. Thus one use restores every local bit. Together with (5) this proves the fixed-weight assertion of Theorem 1.
+
+A trade with a public instruction not to carry out the exchange can simply preserve all bits. This extra instruction is shared and does not identify any participant. Under the fixed schedule the corresponding readings can be ignored. To guarantee correctness on all histories that include such instructions it is enough to include the ordinary real exchanges in the lower bound.
+
+\subsection*{Scaling the weights}
+
+For uniform aggregation the error supremum is $1/n$. At a fixed positive radius $e$ the exact fixed-marker condition is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(1-4e)r > 2e(n-2)-1.
+\end{gathered}}\tag{7}\label{eq:7}
+\end{equation*}
+
+For $0<e<1/4$ and growing population this requires a weight of order at least $n$. Taking a sufficiently large constant times $n$ suffices. At $e\geq 1/4$ it is impossible for $n\geq 4$. At $n=4$ in particular, changing $r$ leaves the fixed-marker separation exactly one half. The two marked sites cost as much aggregate weight as the numerator can exploit at that population.
+
+If the weights arise by applying a softmax to two levels of local logits, the difference of the marked and unmarked logits is $\log  r$. A sufficiently large weight ratio can therefore be expressed by a logarithmic difference in those logits. This parameterization does not itself allow a site to learn a good transmission. It also does not create an extra output conveying the normalizer. The comparison concerns the normalized value alone.
+
+\subsection*{Example with eight sites}
+
+At $n=8$ and $r=4$ the two means are $4/14$ and $9/14$. The local test flips the participants below $13/28$. For $e=1/6$ the largest possible receipt in the first case is $19/42$, while the smallest in the second is $20/42$. At $e=5/28$ the two can both produce $13/28$. Repeating the reading in this last case does not average away the ambiguity. Each error may again be at its allowed endpoint, with the choice made separately in each of the two histories.
+
+\hypertarget{reader12}{}
+
+\FloatBarrier\section*{4   The sharp anonymous limit}
+
+Consider the same two histories as in Lemma 1. Now allow each weight to lie in $[1,R]$. Under anonymity, the original bit and complete pattern of private marks determine each site's response after a common prefix. We may distinguish five classes of histories. The split by future marks is a relaxation during the first trade. It can only enlarge the maximum clean separation.
+
+\begin{table}[htbp]\centering
+\caption{A five-class relaxation on two histories.}\label{tab:laws}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lcccc@{}}\toprule
+\textbf{Class} & \textbf{Left} & \textbf{Right} & \textbf{Weight} & \textbf{Send} \\\midrule
+Original first holder & 1 & 0 & R & 1 \\
+Original second holder & 0 & 1 & R & 0 \\
+First empty class & 1 & 2 & x & 0 \\
+Second empty class & 2 & 1 & y & 1 \\
+Remaining sites & n \ensuremath{-} 4 & n \ensuremath{-} 4 & 1 & 1 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The last two columns show an optimizing assignment with $x \geq  y$. The final weight is shown after optimization. When $n=4$ the last class has no sites.\par
+\end{table}
+
+For fixed weights write $p$ and $q$ for the two class probability laws obtained by multiplying each multiplicity by its weight and dividing by the column total. If $u$ gives the common messages in the classes, the difference is $(p-q)\cdot u$. Its largest possible value on the unit cube is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\max _{0\leq u\leq 1} (p-q)\cdot u = \sum _{j} \max (p_{j}-q_{j},0) = \frac{1}{2} \sum _{j} |p_{j}-q_{j}|.
+\end{gathered}}\tag{8}\label{eq:8}
+\end{equation*}
+
+This is total variation distance. The two directions have the same optimum by complementing all sends. For left minus right the first holder can send one and the second zero. Each occurs in only one of the two means. Increasing both their weights to $R$ can only increase the signed difference. No assumption about the actual holder after the first exchange enters this argument.
+
+Let $x,y$ be the weights of the empty classes associated with the first and second pairs. Let $h$ be the total weight of all other sites. We may assume $x\geq y$ by interchanging the two abstract class laws, relabeling the first two pairs of rows and complementing the messages. The relaxed optimization allows all five message choices, even at times when two of them would coincide. We are not reversing the order of real events in a protocol.
+
+\subsection*{Why five classes suffice even with local state}
+
+A site that started empty and participated in the first trade may have accumulated a complicated estimate of its new bit. Two sites with this initial status, the same two marks and the common transcript have made exactly the same transitions, even in different worlds. The estimate therefore needs no additional class. For example, the two empties in the first pair on the right must behave like the sole first-pair empty on the left, regardless of when a score is computed. Allowing those two sites to behave differently on the basis of a new bit would already reveal who moved. The same reasoning groups all $n-4$ spectators together, including their contributions to the denominator.
+
+\hypertarget{reader13}{}
+
+\FloatBarrier\section*{4.1   A five-class problem in one variable}
+
+With $1\leq y\leq x\leq R$ the two denominators are
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+C=R+x+2y+h,\qquad D=R+2x+y+h.
+\end{gathered}}\tag{9}\label{eq:9}
+\end{equation*}
+
+Here $1\leq D/C<3/2$. Indeed $D/C=1+(x-y)/C$ and $C>2(x-y)$ because $R\geq x$ and $y>0$. In (8) the first empty class has less probability on the left, the second has more, and the remaining sites have at least as much probability on the left. Taking the positive terms, or the equal negative mass, yields
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+H(x,y,h) = \frac{R+2x}{D} - \frac{x}{C}.
+\end{gathered}}\tag{10}\label{eq:10}
+\end{equation*}
+
+The derivative in $h$ is negative. The comparison reduces to $(R+2x)C^{2}>xD^{2}$, which holds since $(R+2x)/x\geq 3$. Hence $h=n-4$ is optimal, including the case with no remaining sites. We next show that $y=1$ at a maximum. Differentiating with $h$ fixed gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+H_{y}=\frac{2x}{C^{2}} - \frac{R+2x}{D^{2}},\quad H_{x}=\frac{2(y+h)}{D^{2}} - \frac{R+2y+h}{C^{2}}.
+\end{gathered}}\tag{11}\label{eq:11}
+\end{equation*}
+
+Suppose $y>1$. If $H_{y}<0$, decreasing $y$ a little is feasible and improves the objective. In the other case we have
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(D/C)^{2} \geq  (R+2x)/(2x) \geq  3/2.
+\end{gathered}}\tag{12}\label{eq:12}
+\end{equation*}
+
+This forces $x>y$. It also forces $h<3R$. Otherwise $D/C\leq 1+R/(2R+h)\leq 6/5$, contradicting (12). The first bound follows by maximizing $(x-y)/(R+x+2y+h)$ at $x=R$ and extending the range down to $y=0$. Now $h<3R$ implies $2(y+h)/(R+2y+h)<3/2$. By (11) and (12), $H_{x}<0$. Decreasing $x$ slightly is feasible because the two weights differ strictly. In either case a point with $y>1$ cannot be a maximum.
+
+Setting $y=1$ and $h=n-4$ leaves exactly $f(x)$ in (2). By Lemma 1, if $L\geq J$ the two histories can share every reading. The terminal contradiction and the local recovery reduction apply again. In particular, extra communications cannot raise this threshold under anonymous initialization.
+
+One can check the signs in (10) without choosing the optimal messages in advance. The first empty class has probability $x/C$ versus $2x/D$, so the excess on the right is $2x/D-x/C$. The only other excess on the right is the holder term $R/D$. They sum to (10). This observation also shows why treating the two empty classes as one would lose a degree of freedom in the upper bound.
+
+\hypertarget{reader14}{}
+
+\FloatBarrier\section*{4.2   The maximizing weight}
+
+Put $k=R+n-2$, $t=n-3$ and $v=\sqrt{2t/k}$. One has $v<2$. Rewrite the objective and its derivative as
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+f(x)=\frac{k}{k+x} - \frac{t}{k-1+2x},\quad f'(x)=\frac{2t}{(k-1+2x)^{2}} - \frac{k}{(k+x)^{2}}.
+\end{gathered}}\tag{13}\label{eq:13}
+\end{equation*}
+
+The sign of the derivative is the sign of $v(k+x)-(k-1+2x)$, a strictly decreasing affine function. The maximizer is therefore
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+x_{*} = \min (R, \max (1, \frac{1+k(v-1)}{2-v} )).
+\end{gathered}}\tag{14}\label{eq:14}
+\end{equation*}
+
+At an interior maximum $k+x_{*}=(k+1)/(2-v)$ and $k-1+2x_{*}=v(k+x_{*})$. Thus $J=(2k+t-2\sqrt{2kt})/(k+1)$. The endpoint formulas are rational for rational $R$. The lower endpoint is optimal when $R\geq n-4$. At $n\geq 100R$ the derivative at $R$ is positive. To see this, $k\leq 1.01n$, $t\geq .97n$, $k+R\geq n$ and $k-1+2R\leq 1.03n$ give $2t(k+R)^{2}>k(k-1+2R)^{2}$. This proves (3).
+
+\begin{table}[htbp]\centering
+\caption{Optimization over a real weight and a complete search on integer grids.}\label{tab:root}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{n} & \textbf{R} & \textbf{Best x} & \textbf{f(1)} & \textbf{f(R)} & \textbf{Integer} & \textbf{J} \\\midrule
+6 & 4 & 1.00000 & 0.5555556 & 0.4666667 & 5/9 & 0.5555556 \\
+8 & 4 & 1.00000 & 0.4545455 & 0.4201681 & 5/11 & 0.4545455 \\
+9 & 4 & 1.55842 & 0.4166667 & 0.4000000 & 38/91 & 0.4184791 \\
+10 & 4 & 2.13233 & 0.3846154 & 0.3815789 & 41/105 & 0.3905413 \\
+12 & 4 & 3.31888 & 0.3333333 & 0.3492063 & 113/323 & 0.3500656 \\
+16 & 4 & 4.00000 & 0.2631579 & 0.2981818 & 82/275 & 0.2981818 \\
+24 & 4 & 4.00000 & 0.1851852 & 0.2303030 & 38/165 & 0.2303030 \\
+32 & 4 & 4.00000 & 0.1428571 & 0.1874198 & 146/779 & 0.1874198 \\
+32 & 12 & 10.13001 & 0.3023256 & 0.3316239 & 527/1586 & 0.3322860 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Each fraction comes from an independent enumeration of five integer weights. The real optimum need not be attained at an integer. J is the maximum separation, twice the limiting error.\par
+\end{table}
+
+The enumeration includes class weights that are unobservable when the corresponding count is zero. Multiple assignments can therefore yield exactly the same gap. At $n=12$ and $R=4$, restricting the four relevant local weights or the five relaxed class weights to integers misses the true maximum. Agreement between those two grid optimizations alone would not resolve the continuous problem.
+
+\hypertarget{reader15}{}
+
+\FloatBarrier\section*{4.3   An anonymous protocol attains the bound}
+
+Use weight $R$ at a holder, $x_{*}$ at a marked empty site and one at any other empty site. Send one precisely at an unmarked holder or a marked empty site. As in (6), these binary values are the exclusive-or of the bit and mark. The two clean means are
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\mu _{\,\text{in}\,}=\frac{x_{*}}{R+x_{*}+n-2},\quad \mu _{out}=\frac{R+2x_{*}}{R+2x_{*}+n-3}.
+\end{gathered}}\tag{15}\label{eq:15}
+\end{equation*}
+
+Their difference equals $J$. This assignment is the complement of the optimizing send convention in Table 2, with the same absolute gap. A comparison at the midpoint determines whether to flip both marked bits. Exact local recovery follows for $L<J$. Each exchange finishes with precisely the state assumed at the start, so a sequence of arbitrary finite length introduces no accumulation of prior errors.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/preference.pdf}
+\caption{The optimal weight of an anonymous marked empty site (left) and the resulting communication margin (right) for $R=4$. Points are computed at integer populations. The dashed curve uses a fixed marked weight of four. Connecting segments serve only as a guide.}\label{fig:preference}
+\end{figure}
+
+For $R=1$ the construction reduces to the uniform code. At any $R>1$, evaluating the anonymous function at $R$ already improves the gap over the rule with permanently upweighted marks. In fact
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+f(R) - \frac{R+1}{2R+n-2} = \frac{(R-1)(n-3)}{(3R+n-3)(2R+n-2)}.
+\end{gathered}}\tag{16}\label{eq:16}
+\end{equation*}
+
+This improvement uses the original holder's local bit in choosing the weights. In the converse the original bit was only a label for the common-prefix argument. In the attaining protocol it is a recovered state that can be relied on at the next event. The converse therefore requires no inductive assumption about the quality of any candidate protocol's internal state.
+
+\hypertarget{reader16}{}
+
+\FloatBarrier\section*{4.4   Identities cannot raise the one-use limit}
+
+\textbf{Lemma 2 (two exceptional positions).} Suppose in two worlds all but two sites have identical sends and weights at a given use. Let the common sites have weight $h$ and mean $m$, and let the exceptional positions together have weights $a,b$ and means $u,v$, respectively. Then
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+|\mu _{1}-\mu _{2}| \leq  \max ( \frac{a}{a+h}, \frac{b}{b+h} ) \leq  G.
+\end{gathered}}\tag{17}\label{eq:17}
+\end{equation*}
+
+For the first inequality maximize the first mean minus the second. Put $u=1,v=0$. The expression is affine in $m$, giving the two stated bounds at its endpoints. Reverse the worlds to obtain the absolute value. Now $h\geq n-2$ and $a,b\leq 2R$. \ensuremath{\square}
+
+In the two disjoint trades of Section 3, only the original alternative holders can differ after a common prefix. Thus $L\geq G$ prevents any finite interactive protocol. Moreover $J<G$ for $R>1$. In (15), fixing a marked empty receiver and varying the holder, the common weight is $x_{*}+n-3$ and the largest exceptional weight is $R+x_{*}$. Either the former exceeds $n-2$ or the latter is less than $2R$.
+
+\subsection*{Removing the address in one column}
+
+Fix disjoint trades and consider all four placements of the holder on their four sites. For each choice in the first pair and each choice in the second pair, the two sites opposite these choices must reverse their terminal score order. Their original bits and marks agree across the two histories. Each of the four cross differences in clean means must therefore have magnitude greater than $L$.
+
+Suppose $L\geq J$. No mean on one side can lie between the two on the other. That would give a spread greater than $2J$, whereas all distances are bounded by (17) and $2J\geq 2(R+1)/(R+n-1)>G$. So the two groups are ordered. On each side take the average of the two means with weights equal to their respective denominators. The averaged means are still more than $J$ apart.
+
+Averaging numerators and denominators separately produces exactly the two multiplicities in Table 2. In each pair use the average of the two possible holder weights together with the corresponding weighted average message. Do the same for empties. One empty contributes its average in the holder's pair. Both contribute in the other pair, twice that same average. The other sites agree across all histories and can be grouped identically. Every grouped send is admissible. Section 4.1 bounds the separation by $J$, a contradiction. This also covers a single use before the second marks are known.
+
+For clarity, if a pair's two possible empty sends are $(w_{1},u_{1})$ and $(w_{2},u_{2})$, its grouped weight and message are
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+w = \frac{w_{1}+w_{2}}{2},\qquad u = \frac{w_{1}u_{1}+w_{2}u_{2}}{w_{1}+w_{2}}.
+\end{gathered}}
+\end{equation*}
+
+The product $wu$ is the required average numerator. Averaging clean readings with equal weights would generally give a different expression and would not justify eliminating the addresses.
+
+\hypertarget{reader17}{}
+
+\FloatBarrier\section*{4.5   Two uses at equality}
+
+Assume $R>1$ and $L=J$. In two columns assign distinct indices $0,\ldots ,n-1$ to the sites in opposite orders. Every ordered pair $i,p$ has a column where $i$ comes first. Start with the anonymous rule of Section 4.3. Change only what the marked empty sites do. Let $M_{i}$ be the mean if $i$ is the only marked empty site, and $N_{ip}$ the mean if both are empty. Both types of holders still use the same rule at every site of their type.
+
+Site $i$ stays empty if some observation exceeds that column's $M_{i}+e$, otherwise it takes the token. Thus it suffices to obtain $N_{ip}-M_{i}>J$ whenever $i$ comes first. The receiver can compute its own $M_{i}$ from its address without learning the address of $p$.
+
+\textbf{Case 1.} Write $x=x_{*}>1$, $A_{x}=R+x+n-2$ and $B_{x}=R+2x+n-3$. Keep the weight $x$. At index $j$ send $1-t$ where $t=\rho ^{j}$ and $\rho =(x-1)/(2A_{x})$. Substitution gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+N_{ip}-M_{i} = J + \frac{x}{B_{x}} ( \frac{x-1}{A_{x}} t_{i} - t_{p} ) > J.
+\end{gathered}}\tag{18}\label{eq:18}
+\end{equation*}
+
+Indeed $t_{p}\leq \rho t_{i}$ for the order under consideration. The improvement arises because reducing the common numerator has a larger effect in the smaller denominator.
+
+\textbf{Case 2.} At $x_{*}=1$ this mechanism is absent. Keep the message one and vary the weight to $1+t$. Write $M=R+n-1$ and use
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+Q=1+ \frac{(M-1)(M+2(R-1))}{(n-3)M},\quad t=(R-1)Q^{j-n+1}.
+\end{gathered}}\tag{19}\label{eq:19}
+\end{equation*}
+
+Here $t_{p}\geq Qt_{i}>0$. Since the total increase in weight is at most $2(R-1)$, direct comparison gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+N_{ip}-M_{i}-J = \frac{(n-3)(t_{i}+t_{p})}{M(M+t_{i}+t_{p})} - \frac{(M-1)t_{i}}{M(M+t_{i})} > 0.
+\end{gathered}}\tag{20}\label{eq:20}
+\end{equation*}
+
+Both constructions have a positive minimum slack over the finitely many ordered pairs. Two uses therefore also suffice in some right neighborhood of $J$ for each fixed system. That neighborhood may shrink very quickly. Distinguishing the levels in (18) or (19) can require a precision that a practical device would lack. This is an exact arithmetic statement about a continuous alphabet.
+
+\subsection*{Exponential precision in the construction}
+
+For $x>1$ take the last two positions $n-2,n-1$ in a column. Their gain over $J$ in (18) is exactly $x\rho ^{n-1}/B_{x}$, since $(x-1)/A_{x}=2\rho $. It can therefore be smaller than the spacing of realizable receiver thresholds even though all sends are feasible in the mathematical model. This estimate describes a particular code. It supplies no lower bound on the precision needed by other codes. Section 6 will instead keep $L$ strictly above $J$ and count the levels that remain useful.
+
+\hypertarget{reader18}{}
+
+\FloatBarrier\section*{5   Addressing by incomparable supports}
+
+Let $d_{0}(m)$ be the smallest $d$ for which the central binomial coefficient of order $d$ is at least $m$. For $d=d_{0}(n)$ give site $i$ a distinct support $S_{i}$ of size $\lfloor d/2\rfloor $ in the columns $1,\ldots ,d$. This familiar separating system \cite{sper,separ} has a column selecting $p$ but omitting $i$ for each ordered pair $i,p$.
+
+An unmarked holder always sends one with weight $R$. A marked empty site sends one with weight $R$ in its support. All other sends are zero with weight one. A marked holder becomes empty, and an unmarked site keeps its bit. A marked empty site $i$ examines only columns outside its support.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{1.}}If the holder was its partner, every examined mean is zero.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{2.}}Otherwise there is a column selecting the other marked empty site but omitting $i$. Its mean is $2R/(2R+n-2)=G$.
+
+Hence if any examined reading exceeds $G/2$, site $i$ stays empty, and otherwise it takes the token. Correctness holds for every $L<G$. Together with Lemma 2 and the preceding one- and two-use arguments, this proves Theorem 1. For terminal ranking, store the first inputs for these $d$ uses and apply the no-message second-trade score after decoding. Any prescribed division of the $d$ uses between the two trades works, including putting all of them in the second trade.
+
+\subsection*{A matching converse at all population sizes}
+
+\textbf{Proposition 1.} Fix $R>1$ and $1<\lambda <R$. Set
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+T = \max ( \frac{R+\lambda }{R+\lambda +n-2}, \frac{2R}{2R+n-3+\lambda } ) < G.
+\end{gathered}}\tag{21}\label{eq:21}
+\end{equation*}
+
+For $T\leq L<G$, a noninteractive protocol for either task needs $d_{0}(n)$ uses. The terminal result already holds with the extra promise that the trades are disjoint.
+
+Call a weight greater than $\lambda $ heavy. In any column separating two worlds with only two exceptional sites by more than $L$, every common site must be light. Otherwise the common weight exceeds $n-3+\lambda $. Moreover on at least one side \textbf{both} exceptional sites must be heavy. Otherwise their weight is at most $R+\lambda $ in each world. In either forbidden case (17) would bound the separation by $T$. These implications hold without discretizing the original sends.
+
+As a numerical illustration, take $n=6$, $R=4$ and $\lambda =2$. Then $T=\max (6/10,8/13)=8/13$, with $G=2/3$. In that range four uses are necessary and sufficient without feedback. Assign the six possible two-element supports in four columns. For a receiver with support $\{1,2\}$ and an empty partner with support $\{2,3\}$, column 3 is decisive. It would be impossible to distinguish all partners by this single yes-or-no check. Identifying them does not enter the task.
+
+\hypertarget{reader19}{}
+
+\FloatBarrier\section*{5.1   A proof using disjoint trades alone}
+
+For the lower bound let $S_{i},U_{i}$ be the heavy columns of an initially empty site $i$ marked only in the first or only in the second trade. These sets are now arbitrary. They are fixed because sends may not depend on earlier readings. We can even relax the constraint that future marks are unknown in early columns.
+
+\begin{table}[htbp]\centering
+\caption{The two pairs of terminal inputs used in the short-length obstruction.}\label{tab:witness}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lcccc@{}}\toprule
+\textbf{History} & \textbf{Holder} & \textbf{First trade} & \textbf{Second trade} & \textbf{Winner} \\\midrule
+L & p & i, p & z, f & i \\
+M & z & i, z & p, f & i \\
+N & z & i, p & z, f & f \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The participants are four different sites. Histories L and M must each be distinguished from N by at least one column.\par
+\end{table}
+
+Compare L to N and M to N. Sites $i,f$ must reverse their strict ordering. Each comparison thus needs a separating column, with only $p,z$ exceptional. By Section 5, $i,f$ must be light and both exceptional sites heavy on some one side. In the first comparison one of the two heavy sites is initially empty, and in the second $p$ is empty on both sides. We need, for every ordered quadruple,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(S_{p} \cup  U_{z}) \setminus  (S_{i} \cup  U_{f}) \ne  \varnothing ,\qquad (S_{p} \cup  U_{p}) \setminus  (S_{i} \cup  U_{f}) \ne  \varnothing .
+\end{gathered}}\tag{22}\label{eq:22}
+\end{equation*}
+
+Assume $d<d_{0}(n)$. By Sperner's theorem \cite{sper} there are distinct $p,i$ with $S_{p}\subseteq S_{i}$. The first condition makes the $n-2$ sets $U_{z}$ outside $S_{i}$, for $z$ outside $\{i,p\}$, mutually incomparable. Hence $d-|S_{i}|\geq d_{0}(n-2)$. For $n\geq 5$ the central coefficients increase by at least two from the step from three to four onward. Thus $d_{0}(n-2)\geq d_{0}(n)-1$ and $S_{i}$ is empty.
+
+At $n=4$ pad to three columns. A containing $S_{i}$ has size at most one. If it has size one, $U_{z},U_{f}$ occupy opposite singletons outside it. The second condition forces $U_{p}$ to occupy both singletons by interchanging $z,f$. Now $S_{i}\cup U_{p}$ covers all columns, impossible in the first condition on the tuple $i,z,f,p$. So the containing set must again be empty.
+
+Every nonempty set would now contain an empty set at another site, which is impossible by the same reasoning. With all $S$ empty, the first condition makes all $n$ sets $U$ mutually incomparable, contradicting Sperner's bound. The local lower bound follows from the terminal reduction. \ensuremath{\square}
+
+\subsection*{The two comparisons serve different purposes}
+
+For L versus N the empty exceptional site is $z$ in L and $p$ in N. In M versus N it is $p$ in both, marked in the second trade in M and the first in N. The second comparison supplies an additional constraint at the four-site boundary. Treating the final task as full local recovery from the outset would overlook this distinction. When $n=4$, $d_{0}(4)=4$ even though the proof has only a single choice of the unordered set of four sites. All orderings of those four sites remain available.
+
+\hypertarget{reader20}{}
+
+\FloatBarrier\section*{6   A scalar iteration for the entire open gap}
+
+Assume throughout this section $R>1$, $n\geq 100R$ and $J<L<G$. Keep the notation of (3). For $0\leq s\leq R$ define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+a(s) = \min (s,c),\qquad m(s)= \frac{R-s}{A-a(s)}, \\
+P(s) = \frac{2R-c m(s)-L(B-a(s))}{1-m(s)-L}.
+\end{gathered}}\tag{23}\label{eq:23}
+\end{equation*}
+
+Start at $s_{0}=R$. As long as $s_{j}>0$, form $s_{j+1}=P(s_{j})$. Stop at the first nonpositive term. Let $b$ be the number of strictly positive terms. Thus the initial $R$ counts once and a terminal zero does not count. Define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+W(b,d) = [z^{\lfloor d(b-1)/2\rfloor }] (1+z+\cdots +z^{b-1})^{d}.
+\end{gathered}}\tag{24}\label{eq:24}
+\end{equation*}
+
+\textbf{Theorem 2, explicit form.} The iteration terminates with $b\geq 2$. The minimum noninteractive number of scalar uses, for either task, is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+d_{\,\text{fixed}\,} = \min  \{d\geq 1\quad |\quad W(b,d) \geq  n\}.
+\end{gathered}}\tag{25}\label{eq:25}
+\end{equation*}
+
+One may stop the computation as soon as $b$ reaches $n$, for then $W(b,2)=b\geq n$ and $W(b,1)=1$. Formula (25) is a finite calculation. Some of its exact rational intermediate values may have very large denominators.
+
+\subsection*{The two directions of the proof}
+
+First we use $s$ as a sending level. A one-sided separation test on two levels will give a strict ordering condition. The iteration measures how long a chain satisfying that condition can be. A family of incomparable addresses then suffices to separate every ordered pair of participants.
+
+The harder direction begins with arbitrary real encoders. Their full clean outputs can depend on the positions of the holder and all other senders. There is no reason at the outset for them to compare two levels. We choose one background site for a pair of histories across all columns. This will allow us to orient each useful column \textbf{independently of the receiver} and to deduce a separation in terms of just the marked-empty sends. Assigning a height to each such send produces an incomparable family in the same grid as the construction.
+
+A consequence is that discretization becomes part of the theorem. A protocol is still free to transmit any real value in the allowed range. The integer $b$ limits how many distinct ranks a single column needs to be given in an upper bound on the number of distinguishable sites.
+
+\hypertarget{reader21}{}
+
+\FloatBarrier\section*{6.1   What a level separates}
+
+At a marked empty site prescribe the weighted numerator $R-s$ and the smallest weight able to supply it. This is $R-a(s)=\max (1,R-s)$. Up to $s=c$ the message is one and the weight decreases. After $s=c$ the weight stays at one and the message decreases. The marked holder sends zero with weight $R$, an unmarked holder one with weight $R$, and the unmarked empties zero with weight one.
+
+For an empty participant at level $s$, the mean with a marked holder is $m(s)$. With another empty participant at level $t$ the increase over this mean is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+D(s,t)= \frac{3R-s-t}{B-a(s)-a(t)} - m(s).
+\end{gathered}}\tag{26}\label{eq:26}
+\end{equation*}
+
+Subtract $L$ and multiply by the positive denominator, using $(A-a(s))m(s)=R-s$. The condition $D(s,t)>L$ becomes
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+t - (m(s)+L)a(t) < 2R-c m(s)-L(B-a(s)).
+\end{gathered}}\tag{27}\label{eq:27}
+\end{equation*}
+
+The left side increases strictly in $t$ since $1-m(s)-L\geq .97$. At $t=c$, left minus right is $L(B-a(s)-c)-(R+1)$, positive because $B-a(s)-c\geq n+c$ and $L>J\geq f(1)=(R+1)/(n+c)$. Therefore $P(s)<c$ for every $s$. On $t<c$ we can divide by $1-m(s)-L$ in (27). This proves the equivalence
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+D(s,t)>L\quad \Leftrightarrow \quad t<P(s).
+\end{gathered}}\tag{28}\label{eq:28}
+\end{equation*}
+
+The map is continuous. On either side of $c$ the function $m$ decreases strictly and
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+P'(s) = \frac{L a'(s)+(P(s)-c)m'(s)}{1-m(s)-L} > 0.
+\end{gathered}}\tag{29}\label{eq:29}
+\end{equation*}
+
+Thus $P$ increases strictly even across the join. We have $P(0)<0$ since (26) at zero levels equals $J<L$. Also $P(R)>0$ since at $(R,0)$ the gap is $G>L$. In particular two levels are possible.
+
+Finally $P(s)<s$ throughout. For $s\geq c$ this follows from $P(s)<c$. For $s<c$ the choice $t=s$ is an anonymous rule of gap at most $J$, strictly less than $L$. Strict increase of the left side in (27) gives the strict inequality even in this case. There is also a useful sign check on this argument. Since $P(s)<c$, a site used as the lower level of a strict comparison must send the high message one in the construction. The last level at the opposite end of the chain need not obey this condition. A restriction to unit messages at all marked empties would exclude some possible upper levels, including $s=R$.
+
+A sequence of positive iterates continuing forever would decrease to a nonnegative fixed point by continuity. There is none.
+
+\hypertarget{reader22}{}
+
+\FloatBarrier\section*{6.2   Turning a chain into a code}
+
+The maximum length of a sequence $u_{0},\ldots ,u_{h-1}$ of admissible levels with $u_{j+1}<P(u_{j})$ is $b$. Indeed $u_{0}\leq R$ and each later term is strictly below the corresponding iterate by monotonicity. At the first nonpositive iterate there can be no next admissible level, even zero. Conversely start at $R$ and subtract a small positive constant from the image of each successive term. At constant zero the first $b$ terms are strictly positive. By continuity and finiteness they remain positive simultaneously for a sufficiently small constant. This yields a strict chain. For an explicit perturbation one can try a dyadic grid. After a current level $s$ take the greatest grid point strictly below $P(s)$. If a point below zero is needed before constructing all $b$ levels, try a finer grid. For fixed $b$ the strict chain argument implies eventual termination. This gives a rational construction for rational parameters even if the initial exact iterates have large denominators. For irrational parameters the same density argument gives interior levels. The top level can also be perturbed when it is not a grid point.
+
+Reverse this chain to index its levels in increasing order by the digits $0,\ldots ,b-1$. For any two different digits, the smaller level is strictly below $P$ of the larger. The assertion is true for consecutive digits and hence for all pairs. Select addresses of length $d$ whose digits all sum to $\lfloor d(b-1)/2\rfloor $. There are $W(b,d)$ such words. Distinct words are incomparable in the coordinatewise order. If $i$ and $p$ are both marked empty, some digit of $i$ exceeds the corresponding one of $p$. Equation (28) gives an increase greater than $L$ there. Comparing each receipt with its own $m(s)+e$, as in Section 4.5, proves the upper bound.
+
+\subsection*{The width of the grid}
+
+We recall the symmetric chain argument of de Bruijn, van Ebbenhorst Tengbergen and Kruyswijk \cite{chain}. Partition a single digit into one chain. Suppose a grid is already partitioned into chains increasing one unit of rank per step, each with endpoint ranks summing to the maximum rank. Multiply each chain by the next digit. In local coordinates the resulting rectangle runs from $(0,0)$ to $(h,k)$. Its bottom row followed by its right column gives a chain joining these corners. The remainder, if any, runs from $(0,1)$ to $(h-1,k)$. Repeating gives chains with endpoint ranks summing to $h+k$ in the rectangle.
+
+Restoring the starting rank of each original chain gives the required symmetry for the enlarged grid. Every chain crosses the middle floor rank once. An antichain, meaning a set of pairwise incomparable elements, meets each chain at most once. This proves that its greatest possible size is (24). The width theorem and its binary special case are classical \cite{chain,sper}. We next prove why this particular grid constrains arbitrary protocols in (1).
+
+\hypertarget{reader23}{}
+
+\FloatBarrier\section*{6.3   Selecting a common background site}
+
+Suppose there is a successful noninteractive protocol of length $d$. It suffices to treat $d<d_{0}(n)$, since $b\geq 2$. The central binomial coefficient of order $d$ is at least $2^{d}/(d+1)$. In particular $d_{0}(n)\leq \lceil 2 \log _{2} n\rceil $ in our range, and $n-3>4d$.
+
+For each column and site, call the local status \textbf{E} if the site is initially empty and never marked, and \textbf{M} if it is initially empty and marked only in the first trade. These two statuses give well-defined messages and weights even in columns sent before any second mark is known. At a given column complement every message, if necessary, so that the unweighted mean of the $n$ possible E messages is at most $1/2$. Break a tie by any fixed convention. This concerns clean means only and preserves absolute distances.
+
+\subsection*{Constructing the comparison}
+
+Take an ordered pair of different sites $i,p$. Fix a third site $f$. In the local problem the first pair is $i,p$. The opening holder is either $p$ or a fourth site $z$. In the terminal problem keep the same choices and mark the opening holder and $f$ in the second trade. The two final winners are $i$ and $f$, respectively. The local inputs at $i$ and at $f$ are each identical across the two histories. Thus in both problems there must be a column whose clean means differ by more than $L$. Only $p$ and $z$ can differ there.
+
+We have yet to choose $z$. In each column sum the E weight excesses over one at sites other than $i,p,f$. At most four can strictly exceed a fifth of this sum. Excluding at most $4d$ sites leaves at least one $z$ acceptable in every column. Fix one for this comparison. Write $y$ for its E weight in a given column and $H$ for the common weight outside $i,p,z$. In either task,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+H=n-3+\sigma ,\qquad \sigma  \geq  4(y-1).
+\end{gathered}}\tag{30}\label{eq:30}
+\end{equation*}
+
+Indeed all the excesses in the sum except $z$'s contribute to $\sigma $. Any additional weight at $f$ only increases $\sigma $. This step uses noninteraction. With feedback, a different common receipt can change which sites are heavy at the next step. The witnesses need not then be the same across columns.
+
+For example at 256 sites the binary length $d_{0}$ is eleven. An attempted improvement could use at most ten columns. Even if disjoint collections of four witnesses were excluded at each step, at most 40 of the 253 possible choices of $z$ would be removed. There is no requirement that the same $z$ work for two different ordered pairs. Only the conversion of an M send to a scalar level will have to be independent of both the pair and $z$.
+
+The sites in a real protocol are never supplied with the identities chosen for this proof. The existence of a successful protocol for all inputs guarantees success on these particular inputs.
+
+\hypertarget{reader24}{}
+
+\FloatBarrier\section*{6.4   Which world has the larger mean?}
+
+Choose a column separating the two histories in Section 6.3. Temporarily orient its messages so that the mean when $z$ holds the token is the larger. Let $(t,w)$ and $(x,v)$ be the M weight and message of $i$ and $p$ in this orientation. Let $h$ be the common weighted numerator outside $i,p,z$. The total weight of these common sites is $H$. Increase the high holder's message to one and decrease the low holder's to zero. Increase both holder weights to $R$ and set the low world's E message at $z$ to zero. Each change can only increase the signed difference. With $\Delta $ denoting the original positive difference,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+J < L < \Delta  \leq  \frac{h+tw+R+xv}{D_{2}} - \frac{h+tw}{D_{1}}, \\
+D_{2}=H+t+R+x,\qquad D_{1}=H+t+R+y.
+\end{gathered}}\tag{31}\label{eq:31}
+\end{equation*}
+
+Lemma 2 also gives $\Delta \leq 2R/(A+\sigma )$, since the common sites include $i$ with weight at least one. Substituting $J=R(2n+3c)/(AB)$ yields
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\sigma  < \frac{3cA}{2n+3c} < 2c,\qquad y < 1+c/2.
+\end{gathered}}\tag{32}\label{eq:32}
+\end{equation*}
+
+Applying the same lemma with exceptional weight at most $R+\max (x,y)$ gives $\Delta \leq (R+\max (x,y))/n$. To see the needed slack, subtract (3) from $2R/n$ to get $(7n+12c)Rc/(nAB)\leq 7Rc/n^{2}$. Since $R/n\leq .01$, we conclude
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+x > R-.07c,\qquad x-y > .43c,\quad n \leq  D_{1},D_{2} \leq  1.05n.
+\end{gathered}}\tag{33}\label{eq:33}
+\end{equation*}
+
+In particular the first denominator in (31) is strictly larger. Dropping the resulting negative term in $tw$ and bounding $(R+xv)/D_{2}$ by $2R/n$ gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\Delta  \leq  \frac{2R}{n} - \frac{h(x-y)}{D_{1}D_{2}}.
+\end{gathered}}\tag{34}\label{eq:34}
+\end{equation*}
+
+If the temporary orientation had average E message at least one half, dropping the four named sites would still give $h\geq n/2-4\geq .46n$ because all weights are at least one. The last subtracted term would exceed $.46\cdot .43c/(1.05^{2}n)>.07c/n\geq 7Rc/n^{2}$, contradicting $\Delta >J$. Thus it is precisely the fixed orientation of Section 6.3. A tie in the original convention cannot occur on a separating column. This is where the common orientation is obtained. Had we oriented each comparison independently, the same site's low and high sends could have been assigned opposite orders for different partners. Coloring by a single scalar per column would then have no justification.
+
+\hypertarget{reader25}{}
+
+\FloatBarrier\section*{6.5   Elimination of nuisance parameters}
+
+We show that the right side of (31) can only increase under a particular replacement of the column. The replacement is a local upper bound for the required comparison. Different pairs can use different columns. Its final form must nevertheless be determined by the same two scalar rules at each site, independently of the chosen background.
+
+\textbf{Step 1.} Because $x>y$, set $h=0$ for an upper bound. Then lower $H$ to $n-3$ and $y$ to one. This increases the first fraction by at least $(R+tw)\sigma /(1.05n)^{2}$. The subtracted fraction increases by at most $tw(\sigma +y-1)/n^{2}$. In detail, the increments before taking their difference are
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{(R+tw+xv)\sigma }{D_{2}(D_{2}-\sigma )},\qquad \frac{tw(\sigma +y-1)}{D_{1}(D_{1}-\sigma -y+1)}.
+\end{gathered}}\tag{35}\label{eq:35}
+\end{equation*}
+
+Equation (30) bounds $\sigma +y-1$ by $1.25\sigma $. The first increment covers the second because $R\geq tw$ and $2/1.05^{2}>1.25$. This step explains why choosing $z$ with small weight excess in every column was useful. Simply assuming $z$ to be light would not justify both replacements.
+
+\textbf{Step 2.} Fix the oriented numerators $u=tw$ and $v'=xv$. Reducing $x$ to $\max (1,v')$ leaves the second fraction unchanged and increases or preserves the first. Reducing $t$ to $\max (1,u)$ can only increase their difference. Indeed, along this interval the derivative with respect to $t$ at fixed numerators is at most
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+- \frac{R+u}{(1.05n)^{2}} + \frac{u}{n^{2}} < 0.
+\end{gathered}}\tag{36}\label{eq:36}
+\end{equation*}
+
+The denominators remain between $n$ and $1.05n$ throughout. The resulting expression is exactly $D(R-u,R-v')$ from (26).
+
+\subsection*{A necessary inequality attached to the two sites}
+
+In each column $j$ assign every site $i$ the level $s_{ij}=R$ minus its M weighted numerator in the fixed orientation. The same assignment works for every comparison. We have proved that for every ordered pair $i,p$ of distinct sites, some column $j$ satisfies
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+s_{pj}<P(s_{ij}).
+\end{gathered}}\tag{37}\label{eq:37}
+\end{equation*}
+
+These levels were computed from the actual local rules. No hypothesis was made about the intended message alphabet or about the decoder recovering the partner's identity.
+
+\hypertarget{reader26}{}
+
+\FloatBarrier\section*{6.6   A necessary antichain}
+
+In one column order levels by the relation $t\prec s$ if $t<P(s)$. It is irreflexive since $P(s)<s$. It is transitive since $t\prec s$ implies $t<s$. Color $s$ by the largest number of steps in a chain ending at $s$. One can restrict the calculation to the finitely many site levels in the column. As in a height proof of Mirsky's theorem \cite{mir}, appending $s$ to any chain ending at $t\prec s$ shows that its color strictly exceeds that of $t$.
+
+Section 6.2 bounds the number of levels in a chain by $b$. The available colors are $0,\ldots ,b-1$. By (37), for each ordered pair $i,p$ a column has the color of $i$ greater than that of $p$. Reversing the pair gives a column with the opposite ordering. Thus the color strings of the $n$ sites are pairwise incomparable, and the width theorem gives $W(b,d)\geq n$. Together with the construction this completes the proof of Theorem 2. \ensuremath{\square}
+
+\subsection*{Why the directed condition matters}
+
+Knowing that two sites have different colors somewhere would only yield $b^{d}\geq n$. At $b=2$ and $d=3$ that condition would allow eight sites. Incomparability allows only three. For example a site with word $100$ can use the first column against a site with word $010$, while the second site uses column two in reverse. Against a site with word $110$ the first site has no strictly larger digit. An order independent of which participant asks the question is essential to the converse.
+
+For a slightly larger example take levels numbered $0,1,2$. With two columns the three equal-sum words are $02,11,20$. With three columns the seven central words are $012,021,102,120,201,210,111$. Thus two sites in the same column can have numerically different messages that lead to the same color. The missing strict separation somewhere else must then be supplied by a different column. The use of real numbers at the outset has not increased this extremal count.
+
+A product of chains also occurs in coding against asymmetric errors \cite{kov}. The error on the mean here is two-sided and the real sends need not be ordered ahead of time. The asymmetry in (37) comes from comparing two different roles for a receiver and its putative partner. Reversing the ordered pair asks a new local question with its own pair of possible histories.
+
+\subsection*{Limits on the terminal conclusion}
+
+In Section 6.3 the second marks were constructed from the opening holder and a fixed site. For one of the histories the opening holder is a participant in both trades. Consequently the proof of (25) uses the unrestricted two-trade problem. Section 5.1 gives a disjoint-pair lower bound in a narrower interval. Extending the full length formula to disjoint pairs alone would require another argument. Neither proof asserts the cost of ranked output at every intermediate event of a long stream.
+
+\hypertarget{reader27}{}
+
+\FloatBarrier\section*{6.7   How quickly the width changes}
+
+For $n=256$ and $R=2$ the two gaps are $J=6/259-2/258$ and $G=4/258$. The range between them is only $6/(258\cdot 259)$. Inside it the number of transmissions can change substantially.
+
+\begin{table}[htbp]\centering
+\caption{How the effective alphabet affects the exact minimum length at 256 sites.}\label{tab:shape}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{p} & \textbf{b} & \textbf{W at d\ensuremath{-}1} & \textbf{W at d} & \textbf{Min. d} & \textbf{Dyadic} & \textbf{Pairs} \\\midrule
+0 & 2 & 252 & 462 & 11 & 8 & 65,280 \\
+1 & 2 & 252 & 462 & 11 & 8 & 65,280 \\
+2 & 3 & 141 & 393 & 7 & 8 & 65,280 \\
+3 & 4 & 155 & 580 & 6 & 16 & 65,280 \\
+5 & 5 & 85 & 381 & 5 & 24 & 65,280 \\
+7 & 6 & 146 & 780 & 5 & 24 & 65,280 \\
+9 & 7 & 231 & 1,451 & 5 & 32 & 65,280 \\
+10 & 8 & 48 & 344 & 4 & 40 & 65,280 \\
+12 & 9 & 61 & 489 & 4 & 40 & 65,280 \\
+16 & 11 & 91 & 891 & 4 & 56 & 65,280 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Here $R=2$ and $L=J+10^{-p}Rc/n^{2}$. Dyadic gives a tested construction's precision exponent for the selected levels. Pairs counts ordered tests using these addresses. Receiver precision is separate.\par
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/terrace.pdf}
+\caption{A small change in the margin above the anonymous limit changes the longest chain of usable scalar levels. The horizontal axis gives $p$ in Table 5. The pairs are evaluated samples. No unsampled breakpoint is inferred.}\label{fig:terrace}
+\end{figure}
+
+For example at $p=2$, $P(R)$ and $P(P(R))$ are positive and the next term is negative. There are three effective digits. Six columns support only 141 sites, whereas seven give 393. At $p=3$ a fourth digit is available and six columns suffice. All statements compare the actual threshold with exact arithmetic. Substitution of a rounded decimal for $J$ can change a sign at larger $p$.
+
+\hypertarget{reader28}{}
+
+\FloatBarrier\section*{6.8   A family of exact asymptotic plateaus}
+
+Write $L=J+\lambda Rc/n^{2}$ with $0<\lambda <3n^{2}/(AB)$. In this section $R>1$ is fixed and $n$ tends to infinity. Two useful identities follow directly from (23),
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+P(R)= \frac{3Rc/B - \lambda RcA/n^{2}}{1-L}, \\
+P(s)= \frac{(L+c(1-R/A)/(A-s))s - \lambda RcB/n^{2}}{1-m(s)-L}\quad (0\leq s\leq c).
+\end{gathered}}\tag{38}\label{eq:38}
+\end{equation*}
+
+For the second, use $R/A-m(s)=s(1-R/A)/(A-s)$ and $2R-cR/A-JB=0$. The coefficient of $s$ after division by the denominator is $(3R-1+o(1))/n$, uniformly on $[0,c]$. The subtracted term is $(1+o(1))\lambda Rc/n$.
+
+\textbf{Corollary 1.} For any fixed positive $\lambda $ remaining in the open gap, eventually $b=2$. For $\lambda =n^{-\tau }$ with fixed noninteger $\tau >0$,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+b = \lfloor \tau \rfloor +2\qquad \,\text{for}\, \,\text{all}\, sufficiently large n.
+\end{gathered}}\tag{39}\label{eq:39}
+\end{equation*}
+
+\textbf{Proof.} In the first case $P(R)=O(1/n)$ is positive and the next term is negative, since the subtracted term has order $1/n$. In the second case $P(R)\sim 3Rc/n$. As long as the subtracted term is of smaller order, the $j$th image for $j\geq 1$ is asymptotic to $3Rc(3R-1)^{j-1}/n^{j}$. For $j\leq \lfloor \tau \rfloor +1$ this positive leading term dominates $n^{-1-\tau }$. The next application is negative because the inequality of orders reverses. Counting the initial $R$ proves the formula. \ensuremath{\square}
+
+At integer powers a constant multiplying $n^{-\tau }$ can affect the number of positive terms. For instance at $\lambda =a/n$ the second image is $(3(3R-1)-a+o(1))Rc/n^{2}$. The transition at equality may require another term of expansion. The sign rule in (23) covers these cases without a convention for rounding.
+
+\subsection*{A particular consequence}
+
+For $\lambda $ fixed strictly inside the limiting interval $(0,3)$, or at a fixed fractional position between $J$ and $G$, the exact minimum is eventually $d_{0}(n)$. Since $2^{d}/(d+1)\leq W(2,d)\leq 2^{d}$, this is asymptotic to $\log _{2} n$. The next sections change only the timing of access to the readings.
+
+\hypertarget{reader29}{}
+
+\FloatBarrier\section*{7   Restricting who could still be a recipient}
+
+In this section assume $J<L<G$ and keep $n\geq 100R$. Let $g=R/A$, so $G=2g$. Call a marked holder \textbf{case A}, and an unmarked holder \textbf{case B}. Only a marked empty site needs information. It should take the token in A and stay empty in B. We construct a protocol in two batches. Every site hears the entire first batch before sending anything in the second.
+
+The construction uses neither the digits nor the successor map of Section 6. In a single batch, high precision can be used to give many \textbf{possible} address digits, even if they cannot all be separated in one another's presence. Feedback is used to decide which separations are still necessary.
+
+\subsection*{First-batch addresses}
+
+Put
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\beta = \frac{L-J}{g},\quad q=1+\lfloor \log _{2}(1+ \frac{1}{1.01\beta } )\rfloor ,\quad k=\lceil  \frac{\log  n}{\log  q} \rceil .
+\end{gathered}}\tag{40}\label{eq:40}
+\end{equation*}
+
+We have $0<\beta <3c/B$ by (3), so $q\geq 2$. Give every site a distinct word of $k$ digits in base $q$. At digit $a$ use the real level
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+u(a)=1.01\beta (2^{a}-1),\qquad 0\leq a<q.
+\end{gathered}}\tag{41}\label{eq:41}
+\end{equation*}
+
+Thus $0\leq u(a)\leq 1$, and consecutive levels satisfy
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+u(a+1)=1.01\beta +2u(a) > \beta +2(A/B)u(a).
+\end{gathered}}\tag{42}\label{eq:42}
+\end{equation*}
+
+The factor $1.01$ is a convenient strict slack. All first-batch sends can be made simultaneously. One use transmits one coordinate. Both participants have weight $R$, as does an unmarked holder. Every other site has weight one. A marked empty site sends one minus its digit level, an unmarked holder sends one, and other sites send zero. For marked empty sites $i$ in A or $i,p$ in B, writing $u_{i},u_{p}$ for their levels in this coordinate, the clean outputs are
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\mu _{A}=g(1-u_{i}),\qquad \mu _{B}= \frac{R}{B} (3-u_{i}-u_{p}).
+\end{gathered}}\tag{43}\label{eq:43}
+\end{equation*}
+
+The denominators differ because the holder in B also carries high weight. Confusing the two denominators changes the ordering test. It would be an error to treat the three contributors in B as a sum at the same gain as A. Every cutoff below can be computed from the received scalar and public constants alone.
+
+\hypertarget{reader30}{}
+
+\FloatBarrier\section*{7.1   A restriction on pairs of digits}
+
+From each reading $Y$ compute $t=(g+e-Y)/g$. At that coordinate case A implies $t\geq u_{i}$. Case B gives an upper bound by taking the smallest possible reading in (43),
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+t \leq  1+ \frac{L}{g} - \frac{A}{B} (3-u_{i}-u_{p}) = \beta + \frac{A}{B} (u_{i}+u_{p}).
+\end{gathered}}\tag{44}\label{eq:44}
+\end{equation*}
+
+Let $m$ be the largest digit whose level is at most $t$. If none exists write $m=-1$. A threshold above the last level gives $m=q-1$. At equality the corresponding digit is included.
+
+\textbf{Lemma 3 (cutoff).} In case A the sole marked empty site's digit is at most $m$. In case B the two marked empty digits cannot both be strictly below $m$.
+
+\textbf{Proof.} The first assertion follows from the lower bound on $t$ in A. For the second, if $m\geq 1$ and both digits are at most $m-1$, (44) and (42) give $t<u(m)$, a contradiction. For $m\leq 0$ there is no digit below $m$. \ensuremath{\square}
+
+\begin{table}[htbp]\centering
+\caption{Seven levels suffice in each coordinate of a 256-site address.}\label{tab:letters}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Digit} & \textbf{Level} & \textbf{Clean A} & \textbf{B cutoff} & \textbf{Clearance} \\\midrule
+0 & 0.0000000 & 0.00775194 & 0.0096146 & 0.0000961 \\
+1 & 0.0097108 & 0.00767666 & 0.0289612 & 0.0001711 \\
+2 & 0.0291323 & 0.00752611 & 0.0676543 & 0.0003211 \\
+3 & 0.0679754 & 0.00722500 & 0.1450406 & 0.0006211 \\
+4 & 0.1456616 & 0.00662278 & 0.2998130 & 0.0012209 \\
+5 & 0.3010340 & 0.00541834 & 0.6093580 & 0.0024207 \\
+6 & 0.6117788 & 0.00300947 & 1.2284480 & 0.0048203 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Clean A assumes this is the sole participating empty site. B cutoff is the largest threshold value when both empty participants have at most this level. Clearance uses the next level, with one unused sentinel beyond level six.\par
+\end{table}
+
+A large threshold may leave every digit eligible. Even then, if the holder is outside, two marked empty sites cannot both have low levels. This residual information about pairs is the useful part of the first reading. The bounds on $t$ are also why truncating the noisy observation to a fixed number of digits without revisiting the inequalities would require a separate analysis.
+
+For example at the second listed level the greatest possible $t$ in B with both digits at most one is about $.0289612$. The next sent level is about $.0291323$. If $t$ reaches that next level, one of the two digits must be at least two, even when the smaller digit is zero. The protocol never needs to know which one.
+
+\hypertarget{reader31}{}
+
+\FloatBarrier\section*{7.2   One class for each first strict digit}
+
+Call an address eligible if all its digits are at most the respective cutoffs. Assign it the class of its \textbf{first strictly smaller digit}, or one final class if every digit equals its cutoff. There are at most $k+1$ classes. In case A the sole marked empty site is eligible. In case B two eligible marked empty sites must be in different classes. A common first strict digit would contradict Lemma 3. Two distinct words cannot both equal the entire cutoff word.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/batchcut.pdf}
+\caption{Example with three digits. The black numbers are public cutoffs. Among eligible addresses the first strict coordinate gives a class. The two participating empties cannot fall in the same class. The last four columns give the second-batch code. The ineligible row is active throughout.}\label{fig:batchcut}
+\end{figure}
+
+Use the binary code of Section 5 on the $k+1$ classes. Give every ineligible site the full support. An unmarked holder always sends one with weight $R$. At a marked empty site use the assigned support, even when ineligible. All remaining transmissions are zero with weight one. An ineligible marked empty site can already decide to stay empty.
+
+For an eligible marked empty site, columns outside its own support are all zero in case A. In case B at least one such column selects the partner, by incomparability if the partner is eligible, and automatically if it is ineligible. The unmarked holder also contributes, giving mean $G$. The threshold $g$ therefore completes every local decision.
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+d_{\,\text{feedback}\,} \leq  k + d_{0}(k+1).
+\end{gathered}}\tag{45}\label{eq:45}
+\end{equation*}
+
+At 256 sites in Table 6 one has $q=7$, $k=3$ and $d_{0}(4)=4$. The seven uses in (45) compare with exactly eleven without feedback. The saving is strict and requires only one common checkpoint for adapting the sends. A prescribed split across two trades is handled by buffering first-trade inputs as in Section 5.
+
+\hypertarget{reader32}{}
+
+\FloatBarrier\section*{8   A converse with one scale per site}
+
+We now allow every use to depend on every earlier reading. Write
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\lambda = \frac{(L-J)n^{2}}{Rc},\quad \delta =\min (1,\lambda ),\quad \eta = \frac{\delta Rc}{100n}, \\
+C=200(1+\lceil \log _{1.01}(R/\eta )\rceil ).
+\end{gathered}}\tag{46}\label{eq:46}
+\end{equation*}
+
+\textbf{Proposition 2.} Put $N=n$ for the local task and $N=n-1$ for terminal ranking. Every successful protocol satisfies
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+d \geq  \frac{\log (N/4)}{\log  C}.
+\end{gathered}}\tag{47}\label{eq:47}
+\end{equation*}
+
+The main issue is the exponent of the logarithm in the number of classes. Binning several small differences at independent geometric resolutions produces a power of $\log  n$ in the class count. That suffices for an order bound, but the power changes the leading constant in (47). We use one geometric scale and a fixed number of proportions within it.
+
+\subsection*{The set retained at a prefix}
+
+Choose a set $V$ of sites. Keep all worlds with the first participants and opening holder in $V$, at a common corrupted prefix. For terminal ranking reserve an additional site $f$ outside the starting set. In the second trade mark the opening holder and $f$. Among sites of $V$ only the original holder then sees an additional mark, which it can determine from its own input. Site $f$ has the same local inputs in every world.
+
+Outside $V$ all sends are fixed at the current prefix. Put every site in $V$ into its never-marked, initially empty status E for a reference calculation. Write $W,m$ for the weight total and the mean in this hypothetical configuration, and $X=W-n$. We do not ask the protocol to solve the problem without a holder. The reference merely adds up local sends, each defined on an ordinary input at a single site.
+
+Inside $V$ let $(w_{i},v_{i})$ and $(t_{i},u_{i})$ be site $i$'s weight and message in statuses E and M as defined in Section 6.3. All quantities can depend on the common prefix. The centered numerator for one site of weight $w$ sending $v$ is $w(v-m)$. The reference sum of centered numerators is zero. Every actual mean is therefore $m$ plus a sum of at most three changes divided by its actual weight total. This separates the contribution from the common background without revealing even its total to the sites.
+
+\hypertarget{reader33}{}
+
+\FloatBarrier\section*{8.1   Grouping comparable deficits}
+
+For a candidate site define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+a_{i}=R(1-m)-t_{i}(u_{i}-m),\quad b_{i}=Rm+w_{i}(v_{i}-m), \\
+s_{i}=a_{i}+b_{i}.
+\end{gathered}}\tag{48}\label{eq:48}
+\end{equation*}
+
+Each of $a_{i},b_{i}$ lies in $[0,R]$. Replacing E by M changes the centered numerator by $R-s_{i}$. For a holder at site $h$ with actual send $(w,v)$ write $d_{h}=R(1-m)-w(v-m)\in [0,R]$. Its change is $R-d_{h}-b_{h}$. No binning of holder behavior is necessary.
+
+Complementing all messages everywhere, including outside $V$, changes the reference mean to $1-m$ and replaces $a_{i},b_{i},s_{i}$ by $R-a_{i},R-b_{i},2R-s_{i}$. First discard any candidate meeting one of the following strict tests,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+w_{i}-1 > X/8,\qquad w_{i}v_{i} > Wm/32,\qquad w_{i}(1-v_{i}) > W(1-m)/32.
+\end{gathered}}\tag{49}\label{eq:49}
+\end{equation*}
+
+Summing the nonnegative quantities on the left over all reference sites gives $X,Wm,W(1-m)$ respectively. Hence the lists have at most 7, 31 and 31 members, including when any total is zero. The discarded union is invariant under complementation. There are at most 69 discarded sites.
+
+\subsection*{A class label}
+
+For each remaining site record the orientation of its messages giving the smaller $s_{i}$, breaking a tie by a fixed convention. In that orientation bin $s_{i}\in [0,R]$ in $[0,\eta ]$ and then successive intervals of endpoint ratio at most $1.01$, closed on the right. Record also which of 100 equal subintervals contains $b_{i}/s_{i}$, using zero at $s_{i}=0$ and including one in the last interval. This uses at most $C$ labels.
+
+For any member of a class take its $s,b$ as references. For every other member, in either common orientation,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+|s_{i}-s| \leq  .01s+\eta ,\qquad |b_{i}-b| \leq  .02s+\eta .
+\end{gathered}}\tag{50}\label{eq:50}
+\end{equation*}
+
+A positive bin gives the first bound by its ratio. The proportion error adds at most $.01s$ to the second by expanding $b_{i}-b$ at the new proportion. The lowest bin gives absolute errors at most $\eta $. Complementation preserves both absolute differences while moving the smaller $s$ to a weakly larger value.
+
+\hypertarget{reader34}{}
+
+\FloatBarrier\section*{8.2   What can vary inside one class?}
+
+Keep all worlds whose special positions lie in one class. At the current use their excesses above $m$ are the following numerators divided by their actual weight totals,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+A\quad 2R-d_{h}-b_{h}-s_{i}, \\
+B\quad 3R-d_{h}-b_{h}-s_{i}-s_{p}.
+\end{gathered}}\tag{51}\label{eq:51}
+\end{equation*}
+
+These are the marked-holder and unmarked-holder cases of Section 7. Denominators lie in $[W-3c,W+3c]\subseteq [.97W,1.03W]$. In one type the absolute numerator is at most $3R$ and the difference between two numerators at most $1.10R$. Indeed allow $R$ for the holder, $.04R+\eta $ for its $b$ and at most $.02R+\eta $ for each of two $s$ differences by (50). Here $\eta \leq R/10,000$. The means of two worlds of the same type therefore differ by at most
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+( \frac{1.10}{.97} + \frac{18c}{.97^{2}W} ) \frac{R}{W} < 1.34 R/n < J.
+\end{gathered}}\tag{52}\label{eq:52}
+\end{equation*}
+
+\subsection*{The cross comparison}
+
+Take B minus A, complementing all messages first if needed. To bound this signed difference from above, let the B holder send one with weight $R$ and the A holder zero with weight $R$. This leaves the E reference untouched. Let $i,p,h$ name the two empty participants and holder in B, and $j,l$ the empty participant and holder in A. Denote the modified denominators by $D_{B},D_{A}$. The enlarged difference equals
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{3R}{D_{B}} - \frac{R}{D_{A}} + \frac{s_{j}+b_{l}}{D_{A}} - \frac{s_{i}+s_{p}+b_{h}}{D_{B}}.
+\end{gathered}}\tag{53}\label{eq:53}
+\end{equation*}
+
+We have $D_{A}\leq W+2c$. With $r_{i}=R-t_{i}$ and $r_{p}=R-t_{p}$, set
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+D'=D_{B}+r_{i}+r_{p}=W+3c-(w_{i}+w_{p}+w_{h}-3).
+\end{gathered}}\tag{54}\label{eq:54}
+\end{equation*}
+
+Then $D'\geq W$ and $D'\geq n+3c+5X/8$ by (49). Thus
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{3R}{D'} - \frac{R}{D_{A}} \leq  \frac{3R}{n+3c+5X/8} - \frac{R}{n+2c+X} \leq  J.
+\end{gathered}}\tag{55}\label{eq:55}
+\end{equation*}
+
+The last expression decreases for $X\geq 0$. Its first denominator divided by its second is at most $1.03$, whose square is smaller than $15/8$. Evaluating at $X=0$ gives (3).
+
+\hypertarget{reader35}{}
+
+\FloatBarrier\section*{8.3   Paying for the changed denominator}
+
+Replacing $3R/D'$ by $3R/D_{B}$ costs at most $.18(s_{i}+s_{p})/W$. Indeed $D'\geq W$ and $D_{B}\geq .97W$, so for each involved marked empty site it suffices to verify
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{3R r_{i}}{.97W} \leq  .18s_{i}.
+\end{gathered}}\tag{56}\label{eq:56}
+\end{equation*}
+
+If $W(1-m)\geq 18R$, use $s_{i}\geq a_{i}\geq (1-m)r_{i}$. Otherwise $m>.82$ and (49) gives $b_{i}\geq Rm-w_{i}(1-v_{i})>(.82-18/32)R$. In this case the left side is at most $3Rc/(.97n)$, strictly below $.18b_{i}$. This also covers a reference mean at the top of the interval.
+
+Combine (53) through (56) with the denominator bounds. After subtracting $J$ and multiplying by $W$, the remaining excess is at most
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+1.04(s_{j}+b_{l})-.79(s_{i}+s_{p})-.97 b_{h} \leq  -.40s+5\eta .
+\end{gathered}}\tag{57}\label{eq:57}
+\end{equation*}
+
+To verify the final inequality, the terms at the class reference give $-.54s+.07b\leq -.47s$. By (50) the coefficient lost on $s$ is at most $1.04\cdot .03+.79\cdot .02+.97\cdot .02=.0664$. The coefficient on $\eta $ is at most $2\cdot 1.04+2\cdot .79+.97=4.63$. Reversing the comparison is allowed since the bounds hold in either orientation. The full diameter, including (52), is therefore at most $J+5\eta /W<L$.
+
+\subsection*{Iteration of the adversary}
+
+Give all retained worlds the same reading by Lemma 1. At each next use form a new reference, discard at most 69 candidates and keep a largest class. If the starting number is $N$, after $d$ uses the number retained is bounded below by
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{N}{C^{d}} - \frac{69}{C-1}.
+\end{gathered}}\tag{58}\label{eq:58}
+\end{equation*}
+
+This follows by iterating the lower bound $(|V|-69)/C$, and holds at every earlier step with the corresponding exponent. If $N>4C^{d}$, at least three candidates remain throughout. Use any two as the first pair and the third as the outside holder in one world, moving the opening token to one participant in the other. Its initially empty partner has identical observations but needs opposite bits. For terminal ranking its score and that of the reserved $f$ must reverse order. This proves (47). \ensuremath{\square}
+
+\hypertarget{reader36}{}
+
+\FloatBarrier\section*{9   What changing the schedule buys}
+
+Let $Z=\log (1/\delta )$ where $\delta $ is defined in (46). For fixed $R>1$ and $n$ tending to infinity we allow $L$ to vary arbitrarily within the open gap. Uniformly in this choice we obtain
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+d_{\,\text{fixed}\,} = \Theta ( \max (2, \frac{\log  n}{\log (2+Z/\log  n)} ) ), \\
+d_{\,\text{feedback}\,} = \Theta ( \max (2, \frac{\log  n}{\log (\log  n+Z)} ) ).
+\end{gathered}}\tag{59}\label{eq:59}
+\end{equation*}
+
+More precisely, if $H=\log  n/\log (\log  n+Z)$ tends to infinity then $d_{\,\text{feedback}\,}\sim H$. We first treat feedback.
+
+\subsection*{The upper and lower constants agree in the leading term}
+
+Since $G-J=3Rc/(AB)$, $0<\lambda <3n^{2}/(AB)<3$. Also $\beta =\lambda cA/n^{2}$, and $R/\eta =100n/(\delta c)$. In (40) and (46) the two alphabet counts consequently satisfy
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+q=\Theta (\log  n+Z),\qquad C=\Theta (\log  n+Z).
+\end{gathered}}\tag{60}\label{eq:60}
+\end{equation*}
+
+In particular $\log  q$ and $\log  C$ differ from $\log (\log  n+Z)$ by bounded amounts depending at most on $R$. Proposition 2 has numerator $\log (N/4)=\log  n+O(1)$. The one-use obstruction gives the independent bound two. For the upper bound the first batch uses $k=\lceil \log  n/\log  q\rceil $. The binary supports in the second batch cost $d_{0}(k+1)=O(\log (k+1))$ by the middle-coefficient estimate. Thus if $H$ grows the first batch alone uses $(1+o(1))H$ transmissions, the rest is $o(H)$ and the converse has the same leading equivalent. When $H$ stays bounded, (45) is bounded as well.
+
+At a fixed fractional position in the gap, $\lambda $ tends to a strictly positive constant and $Z$ is bounded. This proves the feedback assertion of Theorem 3. It applies even when a terminal protocol can change its transmissions after \textbf{every} receipt and after seeing its second marks. Only the achievability argument commits to using the public readings together after a batch.
+
+If $Z$ itself has order $n^{a}$ for fixed $a>0$, $H$ has constant order. The leading equivalent is then inapplicable. The finite lower bound can be much smaller than the construction even at populations where the feedback saving over the best fixed schedule is already conclusive.
+
+\hypertarget{reader37}{}
+
+\FloatBarrier\section*{9.1   Counting levels uniformly}
+
+We supply the remaining estimate for (59). When $0<\lambda \leq 1$ one has $\delta =\lambda $. Substituting into (38) gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{Rc}{n} \leq  P(R) \leq  \frac{4Rc}{n}, \\
+\frac{R}{n} s - \frac{2\delta Rc}{n} \leq  P(s) \leq  \frac{4R}{n} s - \frac{\delta Rc}{n}\qquad (0\leq s\leq c).
+\end{gathered}}\tag{61}\label{eq:61}
+\end{equation*}
+
+Indeed $n\leq A\leq 1.02n$, $n\leq B\leq 1.03n$ and the denominators in (38) lie between $.97$ and one. The first numerator is at least $(3/1.03-1.02)Rc/n$. In the second expression, $R/n<L<2R/n$ and $0\leq c(1-R/A)/(A-s)\leq R/n$. In particular the coefficient of $s$ after division lies between $R/n$ and $4R/n$, and the subtracted term lies in the claimed interval.
+
+While $s\geq 4\delta c$, the next iterate is at least $Rs/(2n)$. Once $s\leq \delta c/4$ the next is nonpositive. Even above that lower stopping level each positive successor is at most $(4R/n)s$. For example an upper count after the initial $R$ is obtained by multiplying the first positive image by $4R/n$ until the product reaches $\delta c/4$, and then allowing one final step. A lower count is obtained by multiplying $Rc/n$ by $R/(2n)$ until below $4\delta c$. The ratios of logarithms in these counts have denominators $\log (n/(4R))$ and $\log (2n/R)$, respectively. Using $b\geq 2$ at short lengths yields
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+b=\Theta (2+Z/\log  n).
+\end{gathered}}\tag{62}\label{eq:62}
+\end{equation*}
+
+For $\lambda \geq 1$ take $\lambda =1$ first. The next image after $P(R)$ is nonpositive by (61) and $4R/n\leq .04$. Increasing $L$ can only remove strict level comparisons in (28), so $b=2$ throughout this part of the interval.
+
+A length-$d$ grid has at most $b^{d}$ words. For an upper code length take $n$ distinct words on $\lceil \log  n/\log  b\rceil $ digits and append the digitwise complements of each word, replacing $j$ by $b-1-j$. The sums are all equal and the doubled words form an antichain. These estimates, (62) and $d\geq 2$ prove the first assertion of (59). In particular the fixed-fraction case in Section 6.8 and the feedback result in Section 9 together prove Theorem 3. \ensuremath{\square}
+
+For example, if $Z=(\log  n)^{2}$, (62) gives $b=\Theta (\log  n)$. The fixed length is then asymptotic to $\log  n/\log  \log  n$ by $b^{d}/(1+d(b-1))\leq W(b,d)\leq b^{d}$. The feedback length is asymptotic to half that value. Thus lowering the noise until the two lengths have the same order need not close the ratio gap.
+
+\hypertarget{reader38}{}
+
+\FloatBarrier\section*{9.2   The size of the remaining gap}
+
+The leading result compares schedules in the limit. In small systems the lower bound on the feedback length can come entirely from the impossibility of using one column. Even in that regime it is possible to prove a strict saving by comparing the two-batch upper bound with the exact fixed length.
+
+\begin{table}[htbp]\centering
+\caption{A single feedback step compared with arbitrary feedback and no feedback.}\label{tab:rates}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{log\textsubscript{2} n} & \textbf{Fixed d} & \textbf{q} & \textbf{Batch 1} & \textbf{Batch 2} & \textbf{Total} & \textbf{Lower} \\\midrule
+8 & 11 & 7 & 3 & 4 & 7 & 2 \\
+10 & 13 & 9 & 4 & 4 & 8 & 2 \\
+12 & 15 & 11 & 4 & 4 & 8 & 2 \\
+16 & 19 & 15 & 5 & 4 & 9 & 2 \\
+24 & 27 & 23 & 6 & 5 & 11 & 2 \\
+32 & 35 & 31 & 7 & 5 & 12 & 2 \\
+48 & 52 & 47 & 9 & 5 & 14 & 3 \\
+64 & 68 & 63 & 11 & 6 & 17 & 4 \\
+96 & 100 & 95 & 15 & 6 & 21 & 5 \\
+128 & 132 & 127 & 19 & 6 & 25 & 7 \\
+256 & 261 & 255 & 33 & 7 & 40 & 12 \\
+512 & 517 & 511 & 57 & 8 & 65 & 23 \\
+1,024 & 1,030 & 1,023 & 103 & 9 & 112 & 43 \\
+2,048 & 2,054 & 2,047 & 187 & 10 & 197 & 83 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Parameters as in Figure 2. Fixed d is the minimum without feedback. Lower uses only Proposition 2 and the one-use obstruction for local recovery. Section 10 strengthens it. The two middle columns count the two batches. Large populations are arithmetic examples.\par
+\end{table}
+
+At $n=2^{24}$, for instance, six uses choose a class among at most seven possibilities. Four binary uses can separate only six classes, so the second batch in this construction uses five. A total of eleven is enough, whereas even arbitrary real-valued noninteractive messages require twenty-seven. A converse of two is far too small to certify optimality of eleven.
+
+The last row describes the cost of a code on paper. It neither simulates $2^{2048}$ sites nor stores their addresses. Evaluating (40) and the central binomial coefficient only requires integer sizes comparable to those of the parameters. Verifying every input at a population of that order would be a very different computation.
+
+\hypertarget{reader39}{}
+
+\FloatBarrier\section*{9.3   A second opportunity to adapt}
+
+The assignment in Section 7 reduces the problem to $k+1$ classes. Once $k+1\leq q$, these classes fit into one more digit of the very same alphabet \cite{thirdproof}. This condition holds eventually throughout the open gap for fixed $R$. Indeed $q$ is at least of order $\log  n$, whereas $k=O(\log  n/\log  \log  n)$.
+
+Keep the original population and all original roles. In the next use an eligible marked empty site takes its class index from zero through $k$ as digit. An already excluded site uses digit zero if it is a marked empty site. Its exclusion remains in force. Other sites use their ordinary first-batch rule. In particular the denominator still includes every site.
+
+Apply Lemma 3 again. A surviving participant now has a digit strictly below the new cutoff or equal to it. If both empty participants survive, they cannot both be below the cutoff and cannot both be equal to it. Their incoming classes were different. Assign these two final classes the supports $10$ and $01$ and give excluded sites $11$. The last two uses of Section 7.2 finish the exchange. Thus
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+d_{\,\text{feedback}\,} \leq  k+\min (3,d_{0}(k+1))\qquad if k+1\leq q.
+\end{gathered}}\tag{63}\label{eq:63}
+\end{equation*}
+
+\begin{table}[htbp]\centering
+\caption{Cost of an extra feedback step with the same first observations.}\label{tab:third}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{log\textsubscript{2} n} & \textbf{First} & \textbf{Cleanup} & \textbf{Fixed} & \textbf{Two batches} & \textbf{Three batches} \\\midrule
+8 & 3 & 4 & 11 & 7 & 6 \\
+10 & 4 & 4 & 13 & 8 & 7 \\
+12 & 4 & 4 & 15 & 8 & 7 \\
+16 & 5 & 4 & 19 & 9 & 8 \\
+24 & 6 & 5 & 27 & 11 & 9 \\
+32 & 7 & 5 & 35 & 12 & 10 \\
+48 & 9 & 5 & 52 & 14 & 12 \\
+64 & 11 & 6 & 68 & 17 & 14 \\
+96 & 15 & 6 & 100 & 21 & 18 \\
+128 & 19 & 6 & 132 & 25 & 22 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Same instances as Table 7. Cleanup gives the original second batch length. The alternative uses one additional digit then two singleton supports. The right columns are achievable lengths, with the exact fixed optimum in the preceding column.\par
+\end{table}
+
+For the running example this reduces seven uses to six. It does not prove six necessary. When the first batch is short, the extra round can increase cost. In the numerical grid the three-batch code uses fewer transmissions on 14 of 61 settings, ties on 37 and uses one more on 10. The choice between codes uses only public parameters.
+
+\hypertarget{reader40}{}
+
+\FloatBarrier\section*{10   A boundary where feedback cannot help}
+
+A comparison by orders of growth leaves open the possibility that a single receipt might permit two adaptive uses to succeed where no two fixed columns can. The distinction matters near $J$, where successive levels in (23) become meaningful. The next result excludes that possibility and supplies a stronger ending for the feedback adversary \cite{suffix}.
+
+\textbf{Theorem 4 (two uses).} Under the assumptions of Section 6 the two tasks are each possible in two uses, allowing arbitrary feedback, exactly when $b\geq n$. More generally, let $N\geq 16$ sites remain as candidates at a common prefix. If every choice of opening holder and first pair among them is still admissible, the local task needs $N\leq b$ to finish in two further uses. For terminal ranking this last implication holds with a fixed additional spectator $f$ marked in the second trade together with the opening holder, as in Section 8. All weight totals are still over the original $n$ sites.
+
+The sufficient direction for the full problem follows from $W(b,2)=b$. We give a common proof of necessity for the full and conditional versions. In the full terminal problem use every possible spectator $f$ distinct from both first participants and from any outside holder. In the conditional version use its fixed spectator. For local recovery simply designate an unused site $f$ and leave it empty. Other sites outside a candidate set have fixed behavior conditional on each prefix. Their contribution remains part of every mean.
+
+\subsection*{The first comparison}
+
+Use the same first pair $i,p$ throughout. Write $A_{i}$ for the world with original holder $p$, $A_{p}$ for the world with original holder $i$, and $B_{z}$ for the world with an outside holder $z$. All subscripts name physical sites. At the terminal step use the opening holder with the spectator as above. The change from $A_{i}$ to $B_{z}$ must be detected at $i$ or by a reversal of the relative scores of $i,f$.
+
+Use E and M as in Section 6.3. Let H mean the initial holder participating in the first trade, marked again in the terminal problem. The behaviors E, M and H for a given candidate are independent of the choice of spectator when that candidate is not the spectator. A first sender can ignore any future mark that is still unknown. Its local rule remains a valid function of the complete status.
+
+For the purposes of orientation in a fixed column put fixed outside sends in the E list. Use the same orientation for all choices of $f$ when the spectator can vary. Only the site $f$ itself has a special spectator send. It can be treated as a fourth named exception in Section 6.4.
+
+\hypertarget{reader41}{}
+
+\FloatBarrier\section*{10.1   Drawing a directed comparison}
+
+In the first available column call $z$ permissible for $i,p,f$ if its E weight excess above one is no more than one fifth of the sum of E excesses outside $i,p,f$. At most four choices are forbidden. Draw an arrow $p\to i$ when for some permitted $f$ and some permissible $z$ the clean means of $A_{i}$ and $B_{z}$ differ by more than $L$.
+
+Equation (37) applies to this particular column. Its orientation is fixed by the E list. With $s_{i}$ denoting $R$ minus the M weighted numerator, $p\to i$ requires $s_{p}<P(s_{i})<s_{i}$. Moreover the larger oriented mean is the one in $B_{z}$. There is useful quantitative slack in the proof.
+
+Fix the witnessing $f$. Write $T$ for the sum of E weighted numerators in this orientation, using the actual spectator send at $f$. Write $N_{i},N_{p}$ for the E numerators at $i,p$. Then
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+s_{p} < P(s_{i}) - .38 \frac{c}{n} (T-N_{i}-N_{p}).
+\end{gathered}}\tag{64}\label{eq:64}
+\end{equation*}
+
+To see this, retain the notation of (31). Dropping $N_{z}$ from the low case, after replacing the two holder sends by their extremes, gains $N_{z}/D_{1}$. Dropping the common numerator $h$ gains $h(x-y)/(D_{1}D_{2})$. Here $h+N_{z}=T-N_{i}-N_{p}$. By (33) and the fact that the other replacements never decrease the gap,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+D(s_{i},s_{p})-L > \frac{.38c}{n^{2}} (h+N_{z}).
+\end{gathered}}\tag{65}\label{eq:65}
+\end{equation*}
+
+Multiply by $B-a(s_{i})-a(s_{p})\geq n$. Since $s_{p}<c$, (27) gives the left side after multiplication as $(1-m(s_{i})-L)(P(s_{i})-s_{p})$. The first factor is at most one. This proves (64).
+
+\subsection*{Two useful size bounds}
+
+From $P(R)=A(G-L)/(1-L)$ and $P(0)=-(L-J)B/(1-R/A-L)$ both endpoint magnitudes are less than $4Rc/n$. The derivative in (29) has $|m'|\leq 1/n$, $1-m-L\geq .97$ and $c-P(s)\leq c+4Rc/n$. Consequently
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+P(R)<4Rc/n,\qquad 0<P'(s)\leq 4R/n\leq .04.
+\end{gathered}}\tag{66}\label{eq:66}
+\end{equation*}
+
+The derivative estimate holds on both smooth pieces. Continuity gives the same Lipschitz bound on the whole interval.
+
+\hypertarget{reader42}{}
+
+\FloatBarrier\section*{10.2   A common reading for seven worlds}
+
+Suppose for a particular $i,p,f$ the first column gives no arrow in either direction with that $f$. We claim that any successful two-use protocol must then have
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+|\mu (A_{i})-\mu (A_{p})|>L.
+\end{gathered}}\tag{67}\label{eq:67}
+\end{equation*}
+
+There are at least $N-7\geq 9$ permissible values of $z$, allowing three named sites and four exclusions. The means of these $B_{z}$ worlds have diameter at most $G$ by Lemma 2. Only the two alternative outside holders can differ between any two of them. Since $G<2J$, splitting their range into halves leaves at least five such means in one interval of length $L$.
+
+Both $A$ means are within $L$ of each of these five. If (67) fails, all seven means can therefore be given one common reading. Compute the second sends at that reading. At least one of the five outside choices remains permissible in the second column, regardless of the new weights. For that $z$ the second column must distinguish \textbf{both} $A$ worlds from $B_{z}$ by strictly more than $L$. Otherwise a common final reading defeats the corresponding receiver or its comparison with $f$.
+
+The two necessary second-column inequalities would require $s'_{p}<P(s'_{i})<s'_{i}$ and $s'_{i}<P(s'_{p})<s'_{p}$ in the same orientation. This proves (67). Any unneeded local response at the chosen prefix can be defined arbitrarily in range to complete the reference list. Only the seven actual worlds must have been possible at that prefix.
+
+\subsection*{One scale for comparing the marked-holder worlds}
+
+Return to the first column. Compute a reference mean $m_{0}$ on the E list before any variable choice of spectator. For a weight and message pair define $F=w(v-m_{0})$ and
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\alpha _{i}=F_{i}(M)-F_{i}(H) \in  [-R,R].
+\end{gathered}}\tag{68}\label{eq:68}
+\end{equation*}
+
+The centered numerators in $A_{i},A_{p}$ differ by $\alpha _{i}-\alpha _{p}$. Each has absolute value at most $3R$, allowing the spectator change. The denominators differ by at most $2c$ and are at least $n$. Multiplying the difference of means by the first denominator therefore gives $\alpha _{i}-\alpha _{p}$ up to an error of at most $6Rc/n$. Equation (67) implies
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+|\alpha _{i}-\alpha _{p}| > nJ-6Rc/n \geq  1.87R,
+\end{gathered}}\tag{69}\label{eq:69}
+\end{equation*}
+
+and the sign agrees with that of the clean difference. This estimate is independent of which permissible spectator exposed the missing arrow.
+
+\hypertarget{reader43}{}
+
+\FloatBarrier\section*{10.3   Ordering all but one candidate}
+
+Call a candidate with no outgoing arrow a \textbf{sink}. Every other candidate has $s_{p}<P(R)<.04R$ by (66). Its M centered numerator is at least $R(1-m_{0})-s_{p}$. Therefore $\alpha _{p}>-.04R$. Two such sites cannot satisfy (69). They must have an arrow between them for each allowed $f$ other than themselves. By (64) every arrow points toward a strictly larger $s$. Hence all sites with outgoing arrows form a chain when sorted by $s$.
+
+At least one sink exists. There are at most two because three numbers in $[-R,R]$ cannot be pairwise more than $1.87R$ apart. With one sink, the last site in the chain must have an arrow to it. This gives $N$ sites in a chain and proves $b\geq N$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/lastpair.pdf}
+\caption{A two-sink comparison. Each point is a site. Solid arrows show successive necessary comparisons for the chain. The lower sink has no outgoing arrow and need not be joined to the upper one. The dashed line indicates that their marked-holder means must already be separated. The drawing omits other comparisons.}\label{fig:lastpair}
+\end{figure}
+
+\subsection*{When two sinks remain}
+
+Let $i,p$ be the sinks, with $\alpha _{i}>\alpha _{p}$. Then $\alpha _{i}>.87R$, so (69) cannot hold between $i$ and any site having an outgoing arrow. Every such site must have an arrow to $i$, for each allowed $f$. This gives a chain of length $N-1$ ending at $i$.
+
+Fix any allowed $f$ different from $i,p$ and use its $T$ in (64). Put $U=Tc/n$. The common sites outside $i,p$ in $A_{i},A_{p}$ have weight $H\geq n-2$ and numerator $h\leq T$. Write $t_{i},t_{p}$ for the M weights. Replacing the holders in that order by $(R,1),(R,0)$ and dropping the subtracted M numerator at $p$ gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+L < \mu (A_{i})-\mu (A_{p}) \leq  \frac{2R-s_{i}}{H+R+t_{i}} + \frac{h(t_{p}-t_{i})}{(H+R+t_{i})(H+R+t_{p})} \\
+\leq  \frac{2R-s_{i}}{A-a(s_{i})} + \frac{U}{n} .
+\end{gathered}}\tag{70}\label{eq:70}
+\end{equation*}
+
+\hypertarget{reader44}{}
+
+\FloatBarrier\section*{10.4   Why the missing level counts}
+
+Use $a(s)\leq s$, $A\leq 1.02n$, $1-L\geq .98$ and $P(R)=(2R-AL)/(1-L)$ in (70). It follows that
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+s_{i} < P(R) + 1.05U.
+\end{gathered}}\tag{71}\label{eq:71}
+\end{equation*}
+
+There is a real obstacle here. The bound allows $s_{i}$ to exceed the first image of $R$. One cannot simply place $R$ above the $N-1$ levels already ordered and declare a chain of length $N$. The numerical tests in Appendix B exhibit this excess.
+
+Write the chain from its high end as $x_{1}=s_{i}>x_{2}>\cdots >x_{N-1}\geq 0$. By (64) one has $x_{l+1}<P(x_{l})$ throughout. Choose two disjoint pairs of consecutive chain sites avoiding $f$. This is possible since the chain has at least 15 sites and at most one is to be avoided. For each pair the arrow holds with this very choice of spectator, by Section 10.3. At least one pair has E numerator sum at most $T/2$ since the sums use disjoint sites. Call its step $j$. Equation (64) gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+x_{j+1} < P(x_{j})-.19U.
+\end{gathered}}\tag{72}\label{eq:72}
+\end{equation*}
+
+For $U=0$ the claim follows directly from (71) and strict increase of $P$. Otherwise $P(0)<0$ and (66) imply $x_{j}>.19U/.04=4.75U$. Hence $x_{l}>4.75U$ for every $l\leq j$. By (71), monotonicity and the Lipschitz bound,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+P^{l}(R)>x_{l}-1.05U>0\qquad (1\leq l\leq j).
+\end{gathered}}\tag{73}\label{eq:73}
+\end{equation*}
+
+Indeed the first inequality holds at $l=1$ and the possible shortfall on the next step is at most $.04\cdot 1.05U$. At step $j$ this loss is strictly smaller than $.19U$, so (72) implies $P^{j+1}(R)>x_{j+1}$. Every remaining iterate through $N-1$ strictly exceeds its corresponding chain value. Including the initial $R$ proves $b\geq N$ and completes Theorem 4. \ensuremath{\square}
+
+\subsection*{Why the numerical slack is retained}
+
+The inequality $x_{1}\leq P(R)$ need not hold. To illustrate, use an empty participant of weight $R-x_{1}$ sending one opposite a site with M weight $R$ sending zero. Let the two possible marked holders supply their respective extreme contributions and keep all other weights at one. With background numerator $T$ the signed difference in (70) can equal
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{2R-x_{1}}{A-x_{1}} + \frac{T x_{1}}{A(A-x_{1})} .
+\end{gathered}}
+\end{equation*}
+
+At $x_{1}=P(R)$ the first term already equals $L$. With $T>0$ the second is positive. By continuity some $x_{1}>P(R)$ remain possible for that comparison. The earlier step with reduced slack overcomes this surplus. Testing only zero background columns would not expose the issue.
+
+For fixed $R$ and large populations this result makes the first possible strict improvement with feedback particularly concrete. In the next section we give finite settings where three adaptive uses succeed and three fixed uses fail. Two uses are impossible either way by Theorem 4.
+
+\hypertarget{reader45}{}
+
+\FloatBarrier\section*{11   A second limit for the cost of feedback}
+
+We can now fix a budget of $d\geq 2$ scalar uses and ask how far above the anonymous gap this reaches. Retain $R>1$ fixed and take $n$ to infinity. For $Z\geq 0$ define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+L(Z)=J+\exp (-Z) \frac{Rc}{n^{2}}.
+\end{gathered}}\tag{74}\label{eq:74}
+\end{equation*}
+
+Larger $Z$ means less noise. This parameter measures the logarithm of an inverse distance from $J$ in units $Rc/n^{2}$. For each model write $Z_{\,\text{fixed}\,}$ or $Z_{\,\text{feedback}\,}$ for the infimum of $Z$ making $d$ uses sufficient. The infima distinguish a location of a transition from its attainment.
+
+\textbf{Theorem 5 (fixed budgets).} Put
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\kappa _{d} = \frac{1}{(d-1)!} \sum _{j=0}^{\lfloor d/2\rfloor } (-1)^{j} \operatorname{binom}(d,j) (d/2-j)^{d-1} .
+\end{gathered}}\tag{75}\label{eq:75}
+\end{equation*}
+
+For either local recovery or terminal ranking after two trades,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+Z_{\,\text{feedback}\,} \sim  ( n \log  n (\log  2)^{d-2} )^{1/(d-1)}, \\
+Z_{\,\text{fixed}\,} \sim  (n/\kappa _{d})^{1/(d-1)} \log  n.
+\end{gathered}}\tag{76}\label{eq:76}
+\end{equation*}
+
+A single opportunity for feedback suffices for its equivalent. At $d=2$ the two admissibility sets themselves agree by Theorem 4. At every fixed $d\geq 3$ the ratio of the second expression to the first grows without bound \cite{reachproof}.
+
+\subsection*{The fixed schedule}
+
+Both expressions in (76) grow faster than $\log  n$. In this range the bounds leading to (62) sharpen to $b\sim Z/\log  n$. In fact the counts lie between $(Z-O_{R}(\log  n))/\log (2n/R)$ and $(Z+O_{R}(\log  n))/\log (n/(4R))$ up to bounded additive terms.
+
+For fixed $d$ use inclusion-exclusion on the digit sum $h=\lfloor d(b-1)/2\rfloor $,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+W(b,d)=\sum _{j=0}^{d} (-1)^{j} \operatorname{binom}(d,j) \operatorname{binom}(h-jb+d-1,d-1).
+\end{gathered}}\tag{77}\label{eq:77}
+\end{equation*}
+
+The last binomial is zero when its top argument is below the lower one. There are finitely many terms, giving $W(b,d)\sim \kappa _{d}b^{d-1}$. Positivity follows from $W(b,d)\geq b^{d}/(d(b-1)+1)$. Taking $Z$ at $1\pm \varepsilon $ times the second expression in (76), for fixed $0<\varepsilon <1$, now brackets the required width $n$. This proves the fixed-schedule assertion.
+
+\hypertarget{reader46}{}
+
+\FloatBarrier\section*{11.1   Repeated addresses can be useful}
+
+Give the first $t=d-2$ uses to the cutoff calculation of Section 7. This time allow \textbf{repeated} words. Assign the $n$ sites to the $q^{t}$ first addresses with at most $h=\lceil n/q^{t}\rceil $ sites per word. Within each word assign a different index from one through $h$. Only the first address appears in the first batch.
+
+An eligible marked empty site with any strict digit uses the coordinate of its first strict digit as class. For an eligible site whose entire word equals the cutoff word, use the within-word index instead, from a disjoint collection of $h$ additional classes. Lemma 3 excludes two eligible empty participants with the same first strict position. If both match the entire cutoff word their indices must differ. If one has a strict position and one has none they belong to disjoint groups.
+
+\subsection*{Two remaining uses}
+
+The following suffices for a successful protocol,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+t + \lceil n/q^{t}\rceil  \leq  b.
+\end{gathered}}\tag{78}\label{eq:78}
+\end{equation*}
+
+Use the two-level-coordinate construction of Section 6 on the classes. Give the classes distinct pairs $(l,b-1-l)$ taken from the increasing digit order of the strict chain. Give an ineligible empty participant the lowest level in both coordinates. Every eligible pair exceeds the ineligible pair somewhere, since $b\geq 2$. The holder and unmarked sites use the ordinary rules of Section 6.1.
+
+In case A the single empty participant remains eligible. In B each eligible empty participant has a coordinate with its own level strictly larger than the other's, even when the other participant has been excluded. By (28) a receipt there exceeds its own reference by more than $e$. The remaining two sends are fixed given the first receipts. This proves (78), including the convention $t=0$ with one empty word.
+
+For $Z/\log  n$ tending to infinity, $q\sim Z/\log  2$ by (40). Set $Z$ equal to $1+\varepsilon $ times the proposed feedback equivalent. We obtain
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{b q^{d-2}}{n} \to  (1+\varepsilon )^{d-1} > 1.
+\end{gathered}}\tag{79}\label{eq:79}
+\end{equation*}
+
+As $b$ grows and $t$ is fixed, (78) holds eventually. This supplies the achievable direction of (76). The use of two final columns here is essential to the matching converse. Each first address digit costs a different logarithmic factor from that of the final two-column code. Requiring unique first addresses would miss the $b$ factor in (79).
+
+\hypertarget{reader47}{}
+
+\FloatBarrier\section*{11.2   The coefficient of the logarithm}
+
+To prove the converse, refine the class labels from Section 8 in the regime $Z/\log  n\to \infty $. The goal is to spend essentially one binary size category per factor of two in a long interval of small deficits. In the coarser argument each bin instead had ratio $1.01$, an extra orientation label and a proportion index. They inflate the constant in front of $Z$.
+
+Keep the same E reference, $W,m,X$ and the same discards in (49). Let $s_{i},b_{i}$ be the quantities in (48). The per-site deficit $b_{i}$ is distinct from the chain length $b$. We show that it suffices to use an integer label count bounded by
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+C_{*} = \frac{Z}{\log (2-40R/n)} + O_{R}(\log  n),
+\end{gathered}}\tag{80}\label{eq:80}
+\end{equation*}
+
+with uniform constants over candidate sets and prior readings. In particular we can take $C_{*}\sim Z/\log  2$. All worlds whose special positions lie in a single class will admit one common receipt.
+
+\subsection*{If the reference carries large weight}
+
+When $X\geq 4c$, use the entire partition of Section 8.1 with $\eta $ replaced by $Rc/(100n)$ regardless of $Z$. There are only $O_{R}(\log  n)$ labels. In (55) the common term is now at most $J-2Rc/n^{2}$. To verify this, the magnitude of the derivative with respect to $X$ over $[0,4c]$ is bounded below by
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+( \frac{15/8}{1.055^{2}} - 1 ) \frac{R}{n^{2}} > \frac{.5R}{n^{2}}.
+\end{gathered}}\tag{81}\label{eq:81}
+\end{equation*}
+
+The expression continues to decrease beyond that interval. The excess bound $5\eta /W$ is at most $.05Rc/n^{2}$ even with this enlarged $\eta $. Thus both orientations work for all cross comparisons. Equation (52) for same-type comparisons still applies since $\eta \leq R/10,000$.
+
+\subsection*{If the reference is light}
+
+Suppose $X<4c$. Complement all messages if needed so that $m\leq 1/2$. For every surviving site (49) gives $w_{i}\leq 1+c/2$. It follows that
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+b_{i}\geq cm/2,\qquad R-b_{i}\geq c(1-m)/2\geq c/4,\qquad b_{i}\leq 2nm.
+\end{gathered}}\tag{82}\label{eq:82}
+\end{equation*}
+
+Indeed $b_{i}=(R-w_{i})m+w_{i}v_{i}$, and $w_{i}v_{i}\leq Wm$. For the upper bound use $R+W\leq 2n$. The second inequality is the first applied after complementation.
+
+\hypertarget{reader48}{}
+
+\FloatBarrier\section*{11.3   Where a factor of two comes from}
+
+If $s_{i}\geq R/100$, the smaller of $s_{i}$ and $2R-s_{i}$ is bounded below by $\min (R/100,c/4)$ by (82). Use the original orientation, bins and proportions starting at that positive lower limit. This costs $O_{R}(1)$ labels. Divide the remaining range $s_{i}<R/100$ as follows, giving each part separate labels.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{1.}}Take the original low interval $s_{i}\leq \eta $ with $\eta =\exp (-Z)Rc/(100n)$ and its proportion labels.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{2.}}When $s_{i}>\eta $ and $s_{i}\leq n^{2}m$, use the original bins and proportions from $\max (\eta ,cm/2)$. The endpoint ratio is at most $2n^{2}/c$, giving $O_{R}(\log  n)$ labels. This part is empty at $m=0$.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{3.}}On the remaining part use geometric bins of ratio $\rho =2-40R/n$, with no proportion index. The number is at most $1+\lceil \log ((R/100)/\eta )/\log  \rho \rceil $. This is the only term of order $Z$.
+
+For the third part put $\tau =R/n\leq .01$. By (82) we have $b_{i}\leq 2s_{i}/n$. Also $r_{i}=R-t_{i}\leq 2s_{i}$ since $a_{i}\geq (1-m)r_{i}$. Same-type comparisons satisfy (52) because the centered numerators vary by at most $R+.03R$. In the opposite orientation the new $s$ is at least $1.99R$ and differences of $s$ and $b$ are at most $R/100$. Thus (50) suffices in that orientation.
+
+It remains to bound B minus A in the original orientation. In the notation of (53) the cost for the positive denominator, after multiplication by $W$, is at most $7\tau (s_{i}+s_{p})$ since $3Rr_{i}/(.97W)\leq 7\tau s_{i}$. Use $W/D_{A}\leq 1+3\tau $, $W/D_{B}\geq 1-3\tau $ and drop the nonpositive term from $b_{h}$. The remaining excess over $J$, multiplied by $W$, is at most
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+(1+3\tau )(s_{j}+b_{l}) - (1-10\tau )(s_{i}+s_{p}).
+\end{gathered}}\tag{83}\label{eq:83}
+\end{equation*}
+
+In a bin from $u$ to $\rho u$ this is bounded by
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+[(1+6\tau )(2-40\tau )-2(1-10\tau )]u = (-8\tau -240\tau ^{2})u < 0.
+\end{gathered}}\tag{84}\label{eq:84}
+\end{equation*}
+
+Here $(1+3\tau )(1+2/n)\leq 1+6\tau $. This proves (80). The small correction to the number two cannot simply be omitted from this argument. For example, with a zero E reference and full M weights, take one A empty-site deficit $2s$ opposite two B deficits $s$ and the extreme holders. The clean B minus A difference is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{3R-2s}{B} - \frac{R-2s}{A} = J + ( \frac{2}{A} - \frac{2}{B} ) s .
+\end{gathered}}
+\end{equation*}
+
+The additional term is strictly positive. Taking $L$ close enough to $J$ can make the two means distinguishable even though the deficits differ by exactly a factor of two. The revised ratio in (84) gives a margin in the other direction. Appendix B reports tests of both statements.
+
+\hypertarget{reader49}{}
+
+\FloatBarrier\section*{11.4   Saving the last two uses for the converse}
+
+Allow all the feedback the protocol can use. At each of the first $t=d-2$ transmissions keep a largest remaining class from (80). Give its worlds the same reading by Lemma 1. The class can change on the next step. The candidate count after the $t$ uses is at least
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{N}{C_{*}^{t}} - \frac{69}{C_{*}-1},
+\end{gathered}}\tag{85}\label{eq:85}
+\end{equation*}
+
+starting with $N=n$ for the local task or $N=n-1$ for terminal ranking. In the latter case the same spectator $f$ remains reserved throughout. Every opening holder and first pair inside the surviving set still give admissible worlds. The spectator and the other excluded sites have responses determined by the prefix and their fixed local inputs.
+
+Take $Z$ equal to $1-\varepsilon $ times the first proposed equivalent in (76). We have $C_{*}\sim Z/\log  2$ and $b\sim Z/\log  n$. Consequently
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{N}{b C_{*}^{t}} \to  (1-\varepsilon )^{1-d} > 1.
+\end{gathered}}\tag{86}\label{eq:86}
+\end{equation*}
+
+Both $b$ and the retained size tend to infinity. Thus eventually there are more than $b$ candidates and at least 16 of them with only two uses left. This contradicts the localized version of Theorem 4. Combined with (79) and monotonicity in $Z$ it proves the adaptive equivalent. \ensuremath{\square}
+
+\subsection*{An interpretation of the two exponents}
+
+For $d=3$, $\kappa _{3}=3/4$. The logarithmic distances are asymptotic to $\sqrt{n \log  n \log  2}$ with feedback and $\sqrt{4n/3} \log  n$ without it. The clean gaps in either case tend to $J$ in relative terms. A large ratio between these two logarithmic distances does not indicate a large ratio between absolute tolerable errors. Even an equivalent for $Z$ need not be a multiplicative equivalent for $\exp (-Z)$.
+
+For example put $Z=n^{\alpha }$ for fixed $\alpha >0$. In both systems the eventual minimum length is $\lfloor 1/\alpha \rfloor +2$. The logarithmic factors decide the integer boundary. Now take a fixed integer $l\geq 2$ and let $Z=n^{1/l}(\log  n)^{\gamma }$ with $1/l<\gamma <1$. Comparing (76) at the neighboring integer budgets gives an eventual minimum of $l+1$ with feedback and $l+2$ without it. When applying this comparison at two uses, the one-column obstruction supplies the lower neighbor.
+
+\hypertarget{reader50}{}
+
+\FloatBarrier\section*{11.5   Where three columns beat four}
+
+The proofs also give finite instances with both lengths determined. In this section put $\delta =2^{-p}$ in (46), equivalently $Z=p \log  2$. No asymptotic cut is used to decide whether a candidate level is positive.
+
+\begin{table}[htbp]\centering
+\caption{Exact fixed lengths and proved feedback intervals at 256 sites.}\label{tab:front}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{p} & \textbf{Levels b} & \textbf{Letters q} & \textbf{Fixed} & \textbf{Lower} & \textbf{Upper} \\\midrule
+0 & 2 & 8 & 11 & 3 & 6 \\
+8 & 3 & 16 & 7 & 3 & 4 \\
+16 & 5 & 24 & 5 & 3 & 4 \\
+24 & 6 & 32 & 5 & 3 & 4 \\
+32 & 7 & 40 & 5 & 3 & 4 \\
+36 & 8 & 44 & 4 & 3 & 3 \\
+40 & 9 & 48 & 4 & 3 & 3 \\
+64 & 13 & 72 & 4 & 3 & 3 \\
+80 & 16 & 88 & 4 & 3 & 3 \\
+96 & 19 & 104 & 3 & 3 & 3 \\
+128 & 24 & 136 & 3 & 3 & 3 \\
+512 & 92 & 520 & 3 & 3 & 3 \\
+1,400 & 249 & 1,408 & 3 & 3 & 3 \\
+1,440 & 256 & 1,448 & 2 & 2 & 2 \\
+1,450 & 258 & 1,458 & 2 & 2 & 2 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Use $R=2$ and $L=J+2^{-p}Rc/n^{2}$. Here $p$ is a binary exponent, unlike Table 5. The last two columns bound the fully interactive minimum. Equality certifies the count. No transition between sampled values is inferred.\par
+\end{table}
+
+At $p=40$ there are nine levels and 48 letters. A single initial address digit needs at most six copies of any letter to cover the 256 sites. It therefore leaves at most seven classes. Assign class $j$ the reverse pair $(j,8-j)$ for $j=0,\ldots ,6$. An excluded empty participant uses $(0,0)$. Two final simultaneous uses suffice, and Theorem 4 rules out two uses in total. In contrast, the width of the three-coordinate grid is only 61. Four coordinates give 489. The pair of exact minima is therefore four and three.
+
+At $p=1,440$ the extra gap above $J$ has a factor smaller than the least positive binary64 number. A floating-point calculation rounding $L$ before applying the iteration can reduce an interior point to the endpoint, or round on the wrong side of it. The reported computation keeps $L$ rational throughout. The input and intermediate precision can dominate the physical cost of realizing such a short protocol.
+
+\hypertarget{reader51}{}
+
+\FloatBarrier\section*{11.6   An adversary with continuous errors}
+
+An adaptive protocol has a continuum of possible first readings. Testing just the two extreme readings is insufficient when the sender changes behavior at interior cutoffs. Here the code changes only at finitely many first thresholds, which allows an exhaustive check.
+
+For each possible input, compute the clean mean $\mu $ and hence the full threshold interval
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+1-\mu /g \leq  t \leq  1-\mu /g+L/g.
+\end{gathered}}\tag{87}\label{eq:87}
+\end{equation*}
+
+The cutoff $j$ occurs precisely on $[u(j),u(j+1))$ at an interior letter. The bottom and top intervals are unbounded on their missing sides. An interval with a single feasible endpoint still counts. For every intersection, determine the participant's retained class directly. For each possible eligible class against a different class or an excluded partner, verify (28) in each of the two final columns by evaluating the actual means. It suffices that one ordered coordinate exceed $L$.
+
+\begin{table}[htbp]\centering
+\caption{Exact checks for a one-digit first batch followed by two uses.}\label{tab:foldq}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{n} & \textbf{p} & \textbf{h} & \textbf{b} & \textbf{Fixed} & \textbf{A cells} & \textbf{B cells} & \textbf{Checks} \\\midrule
+128 & 40 & 3 & 9 & 4 & 3,572 & 256,985 & 138,558 \\
+200 & 40 & 5 & 9 & 4 & 5,060 & 640,372 & 337,484 \\
+256 & 40 & 6 & 9 & 4 & 6,528 & 1,042,252 & 550,424 \\
+256 & 64 & 4 & 13 & 4 & 9,984 & 1,503,364 & 787,208 \\
+256 & 128 & 2 & 24 & 3 & 18,496 & 2,824,280 & 1,421,680 \\
+512 & 80 & 6 & 16 & 4 & 23,360 & 7,583,808 & 3,819,328 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Parameters as in Table 9, with $R$ equal to 9/8, 2, 2, 2, 2 and 4 in row order. All six interactive minima are three. The first digit groups multiple sites. Checks counts eligible case B receiver instances after that digit.\par
+\end{table}
+
+For the six settings in Table 10 the first-use enumeration includes 67,000 case A and 13,851,061 case B cutoff instances. In B either, both or neither empty site can have been excluded. The surviving 7,054,682 receiver instances reduce to 184 ordered class pairs when counts are summed over the six settings. Each of those pairs passes. The code checks all possible pairs including any that would be unused.
+
+\subsection*{What is being counted}
+
+For A the identity of the participating holder is immaterial once the receiving empty site is fixed. For B the same is true of the unmarked holder when the two participants are fixed. This makes the enumeration smaller than the number of labeled inputs. The checks include repeated cutoff strings. These are decisions certified over intervals, with no associated independent-sampling interpretation.
+
+The grid in Table 9 is a selection from 128 length calculations. Lower and upper feedback bounds coincide on 94, with 30 at two transmissions and 64 at three. A strict saving over the exact fixed length is certified on 61 settings, including 28 with matching feedback bounds. The remaining 34 settings have different lower and upper bounds. The effect of selecting the settings is immaterial to the proofs. The fractions on this grid are not general population rates.
+
+\hypertarget{reader52}{}
+
+\FloatBarrier\section*{12   What the channel results establish}
+
+The main obstacle in this model is local ambiguity about participation. The number carrying the signal is shared, but what a particular receiver must infer depends on its own state. That is why two sites with the same view across two worlds can give an impossibility result even if another site can distinguish those worlds.
+
+Three features of the answer depend on this arrangement. First, a single score comparison can be enough to name a winner even when no participant can identify it. The second trade exposes that missing information. Second, a fixed schedule at a sufficiently high disturbance forces an order on the sends even though they can be arbitrary real numbers. Finally, a common noisy observation can be useful as a restriction on pairs of possible inputs before it is useful as a decoded answer. A new code for the still possible comparisons is what reduces the length.
+
+\subsection*{Questions left by the proofs}
+
+The interactive length is open on parts of the finite grid. In particular the 256-site example at $L=4/258-1/65,536$ is bounded by three and six. The signature count was designed to preserve the leading constant, and its finite additive terms are large. The order proof also uses the sufficient size condition $n\geq 100R$. We do not know its best replacement. The disjoint terminal problem, the requirement of a fresh score after every event, and feedback under a measured precision budget each impose distinct constraints.
+
+The exact meaning of a scalar use matters. An analogue receiver that first reports the total weight turns the basic problem into a different one. A network that averages independent perturbations does not face the worst-case transcript used here. A trained shared cell with no address and a fixed attention rule can also be much less powerful than a protocol in which sites have different functions and exact arithmetic at no cost.
+
+\subsection*{Relevance to the motivating circuit}
+
+The computation motivates a controlled question for a learned transition. When a wider population causes a failure, does it occur at the common reading, in the local response to that reading, or only at the final score comparison? One can intervene on the normalization of a particular reading and check the complete subsequent trajectory. Such an intervention changes the system, and a successful repair need not be a learned solution. None of the proofs here infers a measured noise budget, an algorithm discovered in training or a general advantage of one recurrent architecture over another.
+
+\hypertarget{reader53}{}
+
+\FloatBarrier\section*{Appendix A   Conserved and unknown inventories}
+
+We change the task and return to fixed weights. Each site now starts with a symbol from an alphabet of size $q$. The two participants exchange symbols. Every site must recover its own new symbol, and correct recovery can be iterated. As before, marks are private. Use $d\geq 1$ transmissions, each with weights $r\geq 1$ for participants and one for other sites, with denominator $D=2r+n-2$.
+
+In the \textbf{known inventory} setting, the multiplicity of every symbol is a given positive integer and all placements are allowed. Thus $q\leq n$. Initial states and protocols are identical for sites with identical local information. In the \textbf{unknown inventory} setting, every assignment of the $q$ symbols is allowed, including repetitions. The starting information at a site cannot reveal other symbols. The unknown-inventory converse permits individual site rules.
+
+\subsection*{Effective contribution of one label}
+
+Let $P$ and $U$ now denote the available message alphabets for marked and unmarked sites, respectively. These are either two nonempty finite subsets of $[0,1]$ or both the entire unit interval. For a label $x$ let $p_{x},u_{x}$ be a possible pair of sends according to whether a site holding $x$ is marked. In the known setting form the effective alphabet
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+V=\{rp-u\quad |\quad p\in P, u\in U\}.
+\end{gathered}}\tag{88}\label{eq:88}
+\end{equation*}
+
+If $m_{x}$ is the known multiplicity and $a,b$ are the two participating labels, the clean numerator is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+T+(rp_{a}-u_{a})+(rp_{b}-u_{b}),\quad T=\sum _{x} m_{x}u_{x}.
+\end{gathered}}\tag{89}\label{eq:89}
+\end{equation*}
+
+At a common prefix the message functions may depend on all previous readings, and the same decomposition still holds. An unobserved role can be assigned a value in the available alphabet arbitrarily. The term cancels whenever it is irrelevant. This decomposition is why empty bystanders can carry useful information. Changing the identity of the participating symbol also changes which contribution is missing from the background.
+
+Without an inventory the construction has all nonparticipants send a fixed element of $U$ and takes $V=\{rp | p\in P\}$. The receiver knows the constant contribution of the $n-2$ nonparticipants under this rule. For the upper bound one can instead hold the other symbols fixed while varying a single partner, so no more effective points become available by allowing symbol-dependent background sends.
+
+\hypertarget{reader54}{}
+
+\FloatBarrier\section*{A.1   A packing formula with feedback allowed}
+
+Let $K$ be the maximum number of points in $V$ separated pairwise by \textbf{strictly more} than $2De$. Use $K=\infty $ for a real interval at zero error. For a finite alphabet, take the least remaining point $z$, remove every remaining point in $[z,z+2De]$ and repeat. This produces both a separated set and a partition into sets of diameter at most $2De$. Every separated set meets each part at most once, so the selected cardinality is $K$.
+
+For a closed interval of length $\ell >0$ and $e>0$, the same packing number is $\lceil \ell /(2De)\rceil $. A partition into that many equal intervals with consistent endpoint conventions gives the upper bound. If $K\geq 2$ use $K$ equally spaced points including both endpoints. Their spacing is $\ell /(K-1)>2De$. For $K=1$ any one point suffices.
+
+\textbf{Theorem 6.} With the respective inventory assumptions, recovery is possible exactly when
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+q \leq  K^{d}.
+\end{gathered}}\tag{90}\label{eq:90}
+\end{equation*}
+
+There is no gain from using earlier common readings to adjust transmissions in this problem. The fixed-inventory converse uses anonymity.
+
+\subsection*{Attainment}
+
+Assign a distinct word of $d$ base-$K$ digits to each label. For infinite $K$ take any sufficient finite subset. In each column choose one representing send pair for each selected point of $V$ in (88). If marked send the first entry of the pair, otherwise the second. Multiply the common receipt by $D$. The known inventory gives $T$ in (89), and a receiver can subtract it and its own effective digit. All remaining possible partner digits are separated by more than twice the maximum error $De$. The receiver can therefore use nearest-point decoding in each column.
+
+For unknown counts, send a marked value representing the selected digit and the agreed constant at all other sites. Subtract the background and the receiver's current digit. The same spacing argument works. No decoding of the individual nonparticipants is required. If $K=1$, the criterion only permits a one-symbol assignment.
+
+\subsection*{The continuous case}
+
+The interval lengths are $r+1$ for known counts and $r$ for unknown counts. In the former setting an explicit realization uses marked sends equal to the chosen scaled digit in $[0,1]$ and unmarked sends equal to one minus that digit. The resulting effective value is $(r+1)x-1$. The improvement of the numerator range by one is due entirely to the missing unmarked contribution.
+
+\hypertarget{reader55}{}
+
+\FloatBarrier\section*{A.2   The converse and the missing diagonal}
+
+In the unknown-inventory problem fix two participating sites and all symbols except the partner's. Conditional on a common prefix, the possible clean numerators differ only in the partner's contribution. Partition them into $K$ groups of diameter at most $2De$. A largest group retains at least a fraction $1/K$ of the candidates. It admits a common received value. Continuing through $d$ transmissions leaves multiple impossible-to-distinguish partners if $q>K^{d}$.
+
+When a symbol repeats in a known inventory, choose it for the receiver. All $q$ symbols are possible at the partner. At a common prefix the current unmarked total and the receiver's effective digit in (89) are common to all those placements. The same partition argument applies.
+
+\subsection*{Every symbol occurs once}
+
+There are only $q-1$ possible partners for a fixed receiver. For $K=1$ this already suffices for a contradiction, since $q=n\geq 4$. For $K\geq 2$ suppose $q>K^{d}$. Before choosing the receiver, partition the first effective contributions of the $q$ symbols. At least $K^{d-1}+1$ symbols occur together in a group. Select exactly that many. A receiver exists outside the selection, since $K^{d}+1\geq K^{d-1}+2$. The selected partners admit a common first receipt and the remaining $d-1$ uses cannot separate all of them. This proves Theorem 6. \ensuremath{\square}
+
+\begin{table}[htbp]\centering
+\caption{Sharp error suprema for restoring local symbols with real messages.}\label{tab:reals}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{n} & \textbf{r} & \textbf{Symbols} & \textbf{Uses} & \textbf{Base} & \textbf{Unknown} & \textbf{Known} \\\midrule
+4 & 1 & 4 & 1 & 4 & 1/24 & 1/12 \\
+4 & 2 & 4 & 1 & 4 & 1/18 & 1/12 \\
+6 & 2 & 6 & 1 & 6 & 1/40 & 3/80 \\
+6 & 2 & 6 & 2 & 3 & 1/16 & 3/32 \\
+6 & 2 & 6 & 3 & 2 & 1/8 & 3/16 \\
+16 & 4 & 12 & 2 & 4 & 1/33 & 5/132 \\
+24 & 4 & 17 & 4 & 3 & 1/30 & 1/24 \\
+256 & 2 & 256 & 1 & 256 & 1/65790 & 1/43860 \\
+256 & 2 & 256 & 4 & 4 & 1/774 & 1/516 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The base is the least integer whose power at the given length accommodates all symbols. Known and Unknown refer to the symbol inventory. Neither supremum is attainable for these examples.\par
+\end{table}
+
+For a nontrivial source of size $q$, let $B$ denote the smallest integer with $B^{d}\geq q$. At the real-alphabet error limit, $2De=\ell /(B-1)$. Then $K=B-1$, which is insufficient by the definition of $B$. This explains the strict endpoint in each table entry. Announcing the receiver to the partner before it sends would invalidate the first partition in the all-distinct proof.
+
+\hypertarget{reader56}{}
+
+\FloatBarrier\section*{A.3   An example with one bit at each sender}
+
+Suppose the two message alphabets are both $\{0,1\}$. With known counts, the effective alphabet consists of $-1,0,r-1,r$ after removing any coincidences. At $r=2$ it has four equally spaced values. A marked site sends one bit. The observer gets a scalar with enough precision to separate more than two possibilities.
+
+\begin{table}[htbp]\centering
+\caption{A four-symbol exchange using binary senders.}\label{tab:binary}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lccccccc@{}}\toprule
+\textbf{Label} & \textbf{Marked} & \textbf{Other} & \textbf{Digit} & \textbf{A} & \textbf{B} & \textbf{C} & \textbf{D} \\\midrule
+A & 0 & 1 & \ensuremath{-}1 & — & 1 & 2 & 3 \\
+B & 0 & 0 & 0 & 1 & — & 3 & 4 \\
+C & 1 & 1 & 1 & 2 & 3 & — & 5 \\
+D & 1 & 0 & 2 & 3 & 4 & 5 & — \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Columns A through D give the clean numerator, conditional on the row label at the receiver and column label at the partner. Each symbol occurs once. A diagonal combination is impossible.\par
+\end{table}
+
+For instance a site initially holding B that reads a clean numerator of three deduces C at the partner. The same reading at a site initially holding A gives D. In general the receiver subtracts the background two and its own digit in (89). With four sites the denominator is six. A disturbance of magnitude strictly below $1/12$ on the received mean preserves the answer in each possible row. At equality the packing size is two. Without the inventory the effective alphabet has only two points even at zero error.
+
+\subsection*{Combining two grids}
+
+Use the $m$ equally spaced levels of the whole unit interval for each send alphabet and take $r=m$, $m\geq 2$. Multiplying the effective values by $m-1$ gives the integers
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+mi-j,\qquad 0\leq i,j<m.
+\end{gathered}}\tag{91}\label{eq:91}
+\end{equation*}
+
+For each $i$ these are $m$ consecutive integers. The end of a block is followed immediately by the first integer of the next. There are $m^{2}$ distinct values from $-(m-1)$ through $m(m-1)$. Put
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+s=\lfloor 2De(m-1)\rfloor +1,\qquad K=1+\lfloor  \frac{m^{2}-1}{s} \rfloor .
+\end{gathered}}\tag{92}\label{eq:92}
+\end{equation*}
+
+This is the exact result of the one-dimensional scan. The grid can use all $m^{2}$ digits at $2De<1/(m-1)$. Actually observing that many distinct labels in a known inventory also requires $n\geq m^{2}$.
+
+This example uses the existing mixed-radix idea of putting short amplitude blocks next to one another \cite{cons,maxmin}. The extra digits cost resolution at the common receiver. The $q$ in (90) describes an alphabet of possible records at one site. It is not the number of distinct simultaneous messages recoverable individually throughout the population.
+
+\hypertarget{reader57}{}
+
+\FloatBarrier\section*{A.4   Full use of two finite alphabets}
+
+\textbf{Theorem 7.} Fix sizes $a=|P|\geq 2$ and $b=|U|\geq 2$. Require all $ab$ effective digits in (88) to be distinct. Among all real choices of the two grids and of $r\geq 1$, the largest possible minimum separation in received units is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\Delta _{*} = \frac{1}{2b(a-1)+(n-2)(b-1)},\quad r_{*}= \frac{b(a-1)}{b-1} .
+\end{gathered}}\tag{93}\label{eq:93}
+\end{equation*}
+
+Here $r_{*}$ is an attaining weight. Both grids can be taken uniformly spaced including their endpoints. When $n>4$ these choices are unique as ordered sets and weight. The noise supremum for all digits is half the separation. To realize all $ab$ symbols in one inventory also take $n\geq ab$.
+
+All $ab$ contributions lie in an interval of length $r+1$. For any single marked value the $b$ unmarked contributions lie in an interval of length at most one. Averaging consecutive spacings in these two lists gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\Delta  \leq  \frac{1}{2r+n-2} \min ( \frac{r+1}{ab-1}, \frac{1}{b-1} ).
+\end{gathered}}\tag{94}\label{eq:94}
+\end{equation*}
+
+The first expression including the denominator is nondecreasing in $r$, strictly increasing if $n>4$. The second is strictly decreasing. Their intersection gives (93). Use uniform grids and the intersecting ratio. In units of $1/(b-1)$ the digits have the form $bi-j$, with $0\leq i<a$ and $0\leq j<b$. The blocks are disjoint and consecutive. Both inequalities hold with equality.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/digitfill.pdf}
+\caption{For three marked levels and four unmarked levels, weight ratio $8/3$ fills twelve consecutive positions in units of one third. Increasing the ratio opens larger gaps between blocks but divides every received distance by a larger denominator.}\label{fig:digitfill}
+\end{figure}
+
+For $n>4$ the intersection is the unique maximizing weight. Equality in the second spacing bound forces $U$ to be uniform including zero and one. Equality in the first forces every possible effective value to occupy one position of the full equally spaced grid on $[-1,r]$. For each marked send the $b$ values are now consecutive positions. Their blocks cannot overlap or leave a hole. The starting indices must differ by exactly $b$ steps, forcing $P$ to be uniform with both endpoints as well. \ensuremath{\square}
+
+\hypertarget{reader58}{}
+
+\FloatBarrier\section*{A.5   How the grid calculation was tested}
+
+The finite-alphabet check enumerates 200 choices of send alphabets, marker weight and inventory convention. For each, compute all distinct effective points using fractions. The transitions of the scan occur at pair distances. The program tests zero, each positive change value and a value below it on a finer grid. Independently enumerate every nonempty subset and compare its best attainable spacing with the scan.
+
+There are 2,246 threshold cases and 3,960,762 nonempty subset checks in all. The code also tries 46,480 extremal received values in the separated-point constructions. Each decodes to the original point. The endpoint comparisons are important. Including equality as an allowed distance would, for instance, retain four digits at the binary error limit in Table 12.
+
+\begin{table}[htbp]\centering
+\caption{Full-product designs with two finite alphabets.}\label{tab:grids}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{n} & \textbf{a} & \textbf{b} & \textbf{Ratio} & \textbf{Distance} & \textbf{Below} & \textbf{At} & \textbf{Designs} \\\midrule
+5 & 2 & 2 & 2 & 1/7 & 4 & 2 & 9,702 \\
+6 & 2 & 3 & 3/2 & 1/14 & 6 & 3 & 16,905 \\
+8 & 2 & 4 & 4/3 & 1/26 & 8 & 4 & 16,170 \\
+14 & 2 & 7 & 7/6 & 1/86 & 14 & 7 & 483 \\
+6 & 3 & 2 & 4 & 1/12 & 6 & 3 & 16,170 \\
+9 & 3 & 3 & 3 & 1/26 & 9 & 5 & 26,950 \\
+12 & 3 & 4 & 8/3 & 1/46 & 12 & 6 & 26,950 \\
+21 & 3 & 7 & 7/3 & 1/142 & 21 & 11 & 770 \\
+14 & 7 & 2 & 12 & 1/36 & 14 & 7 & 483 \\
+21 & 7 & 3 & 9 & 1/74 & 21 & 11 & 805 \\
+28 & 7 & 4 & 8 & 1/126 & 28 & 14 & 770 \\
+49 & 7 & 7 & 7 & 1/366 & 49 & 25 & 22 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Below and At count usable digits immediately below and at half the displayed distance. Designs counts exhaustive trials on a seven-level grid with a finite list of ratios. The optimization theorem allows arbitrary real grids.\par
+\end{table}
+
+A second program path uses the grid $0,1/6,\ldots ,1$ for the two alphabets. It tries all subsets of the requested sizes and marker weights $1,4/3,\ldots ,8$, together with the predicted optimum if missing. The full table covers all 16 ordered choices of sizes from $\{2,3,4,7\}$ and $n=\max (5,ab)$. There are 188,280 tested designs, and one attains the continuous bound in each shape. Rational agreement with this finite calculation does not rule out other real optima. The argument establishing uniqueness is the simultaneous equality in (94).
+
+\hypertarget{reader59}{}
+
+\FloatBarrier\section*{Appendix B   Computational checks}
+
+\subsection*{B.1   What can be checked by enumeration?}
+
+The proofs optimize over real message spaces, and in the converse for feedback the dependence on a transcript can be arbitrary. Finite enumeration serves three different purposes here. It checks calculations that can be evaluated exactly on rational instances, exhausts finite regions in \textbf{particular} protocols, and looks for failures of necessary conditions on sometimes much larger sets than the attainable cases. The conclusions of these procedures have different scopes.
+
+\begin{table}[htbp]\centering
+\caption{Coverage of selected numerical checks, each counted once.}\label{tab:audit}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrl@{}}\toprule
+\textbf{Calculation} & \textbf{Rows} & \textbf{Count} & \textbf{Unit} \\\midrule
+Fixed bit & 56 & 5,684 & role cases \\
+Anonymous local & 348 & 1,760,590 & weights \\
+Anonymous rank & 348 & 18,290,532 & weights \\
+Anonymous rank & 348 & 2,733,024 & binary patterns \\
+Addressed local & 85 & 1,059,695 & placements \\
+Terminal ranks & 13 & 719,615 & histories \\
+Scalar reductions & 7 & 57,344 & columns \\
+Product widths & 98 & 1,698,704 & ordered pairs \\
+First feedback code & 30 & 432,507 & transitions \\
+Two batches, A & 85 & 54,424 & cutoff strings \\
+Two batches, B & 85 & 6,336,033 & cutoff strings \\
+Known or unknown & 612 & 140,640 & decodings \\
+Finite messages & 200 & 3,960,762 & subsets \\
+Alphabet design & 16 & 188,280 & grid choices \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Counts refer to different operations. No sum across the rows has an experimental interpretation. Reversing the enumeration did not add cases to the reported counts.\par
+\end{table}
+
+For example, for anonymous rankings at $n=4,\ldots ,32$ with $R=1,\ldots ,12$, optimize over the five integer weights $1,\ldots ,R$. At each tuple the signs of the five differences of normalized class weights select the maximizing messages. For $n\leq 10$ and $R\leq 6$ a second calculation tries every binary pattern. A class of size zero is still counted. In all 348 settings the best gap agrees with the one-variable rule with an integer choice of $x$. In 242 it also agrees with the real optimum, leaving 106 with a strict loss due to the restriction.
+
+The derivative calculation compares 310,023 ordered points. At 15,238 a step decreasing just one variable is inconclusive. Comparisons with square roots use sign tests followed where necessary by squaring quantities of known sign. These checks would have different error properties if they instead compared floating-point values near the optimizing weight.
+
+\hypertarget{reader60}{}
+
+\FloatBarrier\section*{B.2   A finite relaxation of the converse}
+
+Consider the band in Proposition 1. For each ordered triple $i,p,z$ of distinct sites take a marked empty site $i$ with partner $p$. In one world $p$ holds the token. In the other $z$ holds it. At a separating column $i$ must be light, as must every unmarked empty site outside the triple. Either $p$ as marked empty or $z$ as unmarked empty must be heavy. Keep the same triple and compare a different pair of worlds. Let $z$ hold the token in both, and change the partner of $i$ from $z$ to $p$. The same common sites must be light. Site $p$ must be heavy as an unmarked or a marked empty.
+
+These tests keep only two Boolean indicators per site. The terminal calculation uses the two indicators in (22) instead, and tests ordered quadruples. Enumerate all $4^{n}$ assignments to one column. Record each as the subset of tests it satisfies. Discard empty subsets, duplicates, and any set contained in another. A cover lost by the last operation could be replaced with one of at most the same size by using a superset instead.
+
+\begin{table}[htbp]\centering
+\caption{Independent necessary-condition tests at four and five sites.}\label{tab:cover}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Task} & \textbf{n} & \textbf{Tests} & \textbf{Masks} & \textbf{Distinct} & \textbf{Maximal} & \textbf{Shorter sets} \\\midrule
+Local & 4 & 48 & 256 & 164 & 114 & 247,019 \\
+Local & 5 & 120 & 1,024 & 510 & 380 & 9,145,650 \\
+Rank & 4 & 48 & 256 & 164 & 114 & 247,019 \\
+Rank & 5 & 240 & 1,024 & 805 & 665 & 49,013,825 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Masks assigns the two binary indicators at every site. Maximal counts inclusion-maximal nonempty coverage sets. Shorter sets counts all nonempty choices of at most three such sets. No choice covered every requirement.\par
+\end{table}
+
+For example, for the five-site rank case there are $2\cdot 5\cdot 4\cdot 3\cdot 2=240$ requirements. Number the requirements and accumulate their indicators as bits of an integer. A choice of up to three sets succeeds if its bitwise union equals $2^{240}-1$. There are $665$ sets after pruning, with
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+665 + \frac{665\cdot 664}{2} + \frac{665\cdot 664\cdot 663}{6} = 49,013,825
+\end{gathered}}\tag{95}\label{eq:95}
+\end{equation*}
+
+nonempty choices. Every one fails. Four sets from the construction cover all tests. Requiring only these indicators makes the finite problem easier than choosing real columns that work together. Infeasibility therefore rules out a shorter schedule in the original problem.
+
+A different check evaluates realized schedules directly. Up to ten sites the code makes 75,180 pairwise comparisons between inputs at a common receiver that needs opposite bits. Each pair attains maximum coordinate separation $G$. For terminal ranking the 719,615 histories in Table 14 include 519,792 with disjoint trades. Both observations check that the constructed protocol satisfies stronger properties than first-place accuracy on a selection of sampled inputs.
+
+\hypertarget{reader61}{}
+
+\FloatBarrier\section*{B.3   Testing the first batch and reusing it}
+
+Apply the cutoff procedure of Section 11.6 to the earlier two-batch construction. For a word of length $k$ each coordinate has its own feasible interval. The Cartesian product of the finite lists of possible cutoffs is exact since there is no joint constraint on the errors. Compare intersection against a search for the possible endpoint indices, with repeated digits and empty bins allowed. For the last batch a receiving site uses a coordinate with fixed clean separation $G$. There is no need to sample a noisy reading.
+
+\begin{table}[htbp]\centering
+\caption{Complete first-batch region checks with $R=2$.}\label{tab:checks}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Sites} & \textbf{q} & \textbf{First} & \textbf{Last} & \textbf{A cells} & \textbf{B cells} & \textbf{B checks} \\\midrule
+4 & 2 & 2 & 3 & 9 & 48 & 21 \\
+6 & 3 & 2 & 3 & 30 & 145 & 59 \\
+8 & 3 & 2 & 3 & 35 & 312 & 117 \\
+12 & 3 & 3 & 4 & 144 & 1,783 & 326 \\
+16 & 3 & 3 & 4 & 174 & 3,631 & 612 \\
+24 & 4 & 3 & 4 & 610 & 10,886 & 1,692 \\
+32 & 4 & 3 & 4 & 700 & 23,468 & 3,348 \\
+256 & 7 & 3 & 4 & 20,256 & 5,987,093 & 540,436 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Below 256 sites take 99\% of the way from $f(R)$ to G. At 256 use the parameters of Figure 2. Each B check verifies a separating second-batch column at one eligible receiver.\par
+\end{table}
+
+In the 256-site row $q=7$ and three digits suffice for the first address. The two parts of the table together account for 6,007,349 first-batch decisions in this example. A B check is needed only when a receiver remains under consideration. One occurrence of a cutoff can leave two such receivers. A cell is counted separately each time it occurs for a different input.
+
+The full file has 85 settings. Two ways of finding the possible classes agree in 28,021 digit calculations. Across the 6,390,457 assignments of an input and its cutoff string, every branch gives the required local bits. Some small settings use the stated interpolation from $f(R)$ even when $f(R)<J$. They check validity of the algorithm in a regime where it may be far from optimal.
+
+\subsection*{A second opportunity to adapt}
+
+In the extension of Section 9.3 the next reading subdivides a first cell. Of 61 settings, 52 include an exhaustive first-cell traversal. Among those, 6,281,357 first cells yield 13,325,966 paths. In 40,769 both possible recipients survive the new reading. The 256-site instance contributes 12,543,693 paths and 32,640 with both still possible. The final two binary columns distinguish them as required. At the other nine settings the initial exhaustive enumeration is omitted. Counts of zero in the corresponding fields mean that no such calculation was attempted.
+
+\hypertarget{reader62}{}
+
+\FloatBarrier\section*{B.4   Stress cases for the converse}
+
+Testing a proposed bound means deliberately approaching its boundary. For the separating-column argument generate two realizable worlds, evaluate their gap in the chosen orientation, and test the conclusion only when its hypothesis holds. In the seven settings in Table 17 there are 8,192 columns apiece. Across these settings 1,427 have sufficient separation. The reduction never decreases the required gap on those columns. In 143 it leads to the full addressed gap $G$.
+
+\begin{table}[htbp]\centering
+\caption{Do the reductions hold on realized profiles?}\label{tab:stress}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{n} & \textbf{R} & \textbf{Useful} & \textbf{Groups} & \textbf{Worlds} & \textbf{At J} & \textbf{Over J} \\\midrule
+128 & 17/16 & 126 & 88 & 51,680 & 4 & 2 \\
+200 & 2 & 250 & 88 & 51,680 & 4 & 2 \\
+256 & 2 & 211 & 88 & 51,680 & 4 & 2 \\
+400 & 4 & 271 & 88 & 51,680 & 4 & 2 \\
+512 & 4 & 255 & 88 & 51,680 & 4 & 2 \\
+10,000 & 100 & 275 & 88 & 51,680 & 4 & 2 \\
+1,000,000,000 & 2 & 39 & 84 & 49,280 & 4 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Useful counts the static columns to which the separating-column argument applies. The remaining columns concern a separate check of the feedback proof. Twelve classes exceeded J, all within the proved allowance.\par
+\end{table}
+
+The test for Section 8 starts with a profile of weights and messages. Construct the reference, perform the specified discards, and form the classes. For a class of at least three eligible sites evaluate possible A and B worlds at the different placements. Vary holder behavior across a finite set of choices. Take the maximum minus minimum rather than a comparison to just one nominated world. Evaluate the analytical allowance $J+5\eta /W$ using the same reference.
+
+Among the resulting 612 classes the program makes 359,360 world evaluations. The maximum observed within-class difference equals $J$ in 28 classes and \textbf{exceeds} $J$ in twelve. The allowance in Section 8 covers all twelve. Omitting that small positive term would give an incorrect assertion even on this finite test. No lower bound on the sharp necessary coefficient of $\eta /W$ follows.
+
+\subsection*{Comparison with the length calculation}
+
+An independent subgrid check uses 61,419 nonempty subsets to test the height calculation, with another 1,592 checks at equality. The 98 general length settings have 400 positive successor equations and 3,236 direct strict digit comparisons. The program generates the actual addresses through 256 sites. It checks all 1,698,704 ordered address pairs there. A separate 52-setting table checks the two-column construction at the anonymous boundary on 34,896 ordered pairs with rational endpoint optima. The interior real optimum follows from Section 4.
+
+\hypertarget{reader63}{}
+
+\FloatBarrier\section*{B.5   Three ways a finite test can mislead}
+
+\subsection*{1   The last positive successor}
+
+Iterating a rational function by carrying every rational digit becomes expensive long before the number of levels is large. The fixed-budget table uses a strict lower chain and a dyadic upper bound on each iterate. Monotonicity of $P$ preserves the enclosure. A new level counts only with a strict witness below. Termination requires a nonpositive image even at the upper end. Repeat on a grid with 89 additional bits and compare with unrounded calculations on short chains. The numerical procedure can stop without a certificate if an interval straddles zero. Every reported case has a certificate.
+
+The dyadic exponent reports the precision used by the verification. A receiver could need different precision. In particular correctly counting $b$ does not certify that finite-precision senders reproduce all pairwise strict gaps.
+
+\subsection*{2   Two sinks}
+
+Construct 30 cases on sixteen eligible sites and 30 controls obtained by giving two sources a common level. The upper end of the chain exceeds $P(R)$ in all 60. Evaluate all 201,600 comparisons. These yield 99,540 witnesses for 7,110 arrows. Each unperturbed case has two sinks and no forbidden missing comparison of the type tested in Section 10. Each control has such a missing comparison. These are tests of the conditions at a common prefix. They cannot certify a complete adaptive code.
+
+In the first implementation, the expected graph left out arrows to the low-message sink from each of fourteen sources. The computation found them. Direct substitution gives $2R/B-J=R/A-R/B>0$ in this parameter range. The expected edges were corrected. The inputs, definition of a witness and proof conditions stayed fixed \cite{suffix}.
+
+\subsection*{3   Rounding the geometric ratio to two}
+
+The finer partition in Section 11 uses a factor slightly below two. To see why, take a zero reference, full marked-empty weights, an A deficit $2s$ and two B deficits $s$ apiece. With extreme holders the diameter exceeds $J$ by $(2/A-2/B)s>0$. In the six tested settings, $s=R/n^{3}$ and $\delta =2^{-120}$ suffice to expose the problem at ratio two. Using the prescribed factor $2-40R/n$ gives strict margin below $J$ on that example. The table covers 3,888 profiles. It checks a sensitivity that would disappear if the two denominators were replaced by their common leading term $n$.
+
+\hypertarget{reader64}{}
+
+\FloatBarrier\section*{B.6   Reproducing the computational evidence}
+
+The companion package contains a byte-preserving selection of public research files and a separate reporting directory. The source manifest gives the full Git revision, paths, Git object identifiers and SHA-256 checksums. The verification driver checks that the files in its study directory are exactly the listed ones and that both digests agree on each. It needs no network, model file or nonstandard Python package.
+
+From the extracted root use an interpreter with assertions enabled. The first invocation checks only the sources. The short mode adds the exhibit checks, tests and original channel calculations. The full mode includes the short mode.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py source \\
+python -I -B verify.py brief \\
+python -I -B verify.py all
+\end{quote}
+
+\subsection*{Finding the supporting calculations}
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{1.}}\textbf{Thresholds and ranking.} The base file is \textbf{pairwire.py}. The modules with suffixes \textbf{rank}, \textbf{order} and \textbf{terminal} cover the locally chosen weights, fixed supports and score-only tests. The suffix \textbf{alphabet} covers Appendix A. Grade the initial tables with \textbf{pairwire\_grade.py}.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{2.}}\textbf{Length.} The \textbf{length} and \textbf{columns} scripts check the scalar reductions and class diameters. \textbf{feedback} retains the earlier construction. \textbf{precision} and \textbf{cascade} check the two- and three-batch protocols. \textbf{frontier} and \textbf{tail} contain the fixed-budget and last-two-use checks. The public notes describe the version of the bound in force at each stage.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{3.}}\textbf{Exhibits.} The driver checks the numerical displays against \textbf{manuscript/F/figures.json} using \textbf{pairwire\_exhibits.py}. The full command runs the main enumerations in both traversal orders against the distributed tables. A repeated traversal checks determinism and consistency of the implementation. An independent implementation would be stronger. On a local CPU with Python 3.13.14 the 68-file package passed 33 tests and all checks in 657.18 seconds. Timings include subprocess startup.
+
+\subsection*{Research record and declarations}
+
+All cases are mathematical constructions. No person, private input, learned model or paid resource is needed for the calculations. The companion study of trained local updates uses different methods. Its findings do not enter any proof here.
+
+An OpenAI coding assistant contributed to the mathematics, implementation, literature review, writing and typesetting. There has been no independent peer review. Before submission the responsible researchers should verify the proofs including strict inequalities, review the search and attributions, complete the author, funding and competing-interest declarations, and check the selected venue's disclosure requirements.
+
+\hypertarget{reader65}{}
+
+\hypertarget{reader66}{}
+
+\hypertarget{reader67}{}
+
+\hypertarget{reader68}{}
+
+\hypertarget{reader69}{}

@@ -1,0 +1,125 @@
+\begingroup\small\raggedright
+
+\begin{thebibliography}{99}
+
+\bibitem{cher} H. Chernoff (1952). A Measure of Asymptotic Efficiency for Tests of a Hypothesis Based on the sum of Observations. \emph{The Annals of Mathematical Statistics 23(4), 493–507}. \href{https://doi.org/10.1214/aoms/1177729330}{doi\enspace 10.1214/aoms/1177729330}.
+
+\bibitem{newproof} Hybrid Circuit AI Research Archive (2026). ROWSLICE. Fixed alphabets, composition and the cost of reading late. \emph{Proof, Bosonoo/hybrid-circuit-ai, revision cd8ed818ed5d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cd8ed818ed5db649802d44ef4433d044612947b7/shared_board/chatgpt/circuit_v2/ROWSLICE_PROOF.md}{Archived source}.
+
+\bibitem{aust} T. Austin (2020). Multi-variate correlation and mixtures of product measures. \emph{Kybernetika 56(3), 459–499}. \href{https://doi.org/10.14736/kyb-2020-3-0459}{doi\enspace 10.14736/kyb-2020-3-0459}.
+
+\bibitem{cover} T. M. Cover, J. A. Thomas (2006). Elements of Information Theory. \emph{2nd ed., Wiley-Interscience}. \href{https://doi.org/10.1002/047174882X}{doi\enspace 10.1002/047174882X}.
+
+\bibitem{loom} L. H. Loomis, H. Whitney (1949). An inequality related to the isoperimetric inequality. \emph{Bulletin of the American Mathematical Society 55(10), 961–962}. \href{https://doi.org/10.1090/s0002-9904-1949-09320-5}{doi\enspace 10.1090/s0002-9904-1949-09320-5}.
+
+\bibitem{chung} F. R. K. Chung, R. L. Graham, P. Frankl, J. B. Shearer (1986). Some intersection theorems for ordered sets and graphs. \emph{Journal of Combinatorial Theory, Series A 43(1), 23–37}. \href{https://doi.org/10.1016/0097-3165(86)90019-1}{doi\enspace 10.1016/0097-3165(86)90019-1}.
+
+\bibitem{mt} M. Madiman, P. Tetali (2010). Information Inequalities for Joint Distributions, With Interpretations and Applications. \emph{IEEE Transactions on Information Theory 56(6), 2699–2713}. \href{https://doi.org/10.1109/tit.2010.2046253}{doi\enspace 10.1109/tit.2010.2046253}.
+
+\bibitem{ekfy} D. Ellis, G. Kindler, E. Friedgut, A. Yehudayoff (2016). Geometric stability via information theory. \emph{Discrete Analysis 2016:10, 28 pp}. \href{https://doi.org/10.19086/da.784}{doi\enspace 10.19086/da.784}.
+
+\bibitem{cgmart} M. Cryan, H. Guo, G. Mousa (2021). Modified log-Sobolev inequalities for strongly log-concave distributions. \emph{The Annals of Probability 49(1), 506–525}. \href{https://doi.org/10.1214/20-aop1453}{doi\enspace 10.1214/20-aop1453}.
+
+\bibitem{indep} N. Anari, V. Jain, F. Koehler, H. T. Pham, T. Vuong (2022). Entropic independence: optimal mixing of down-up random walks. \emph{Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing, 1418–1430}. \href{https://doi.org/10.1145/3519935.3520048}{doi\enspace 10.1145/3519935.3520048}.
+
+\bibitem{logan} N. Anari, S. Oveis Gharan, C. Vinzant (2018). Log-Concave Polynomials, Entropy, and a Deterministic Approximation Algorithm for Counting Bases of Matroids. \emph{2018 IEEE 59th Annual Symposium on Foundations of Computer Science (FOCS), 35–46}. \href{https://doi.org/10.1109/focs.2018.00013}{doi\enspace 10.1109/focs.2018.00013}.
+
+\bibitem{alov} N. Anari, K. Liu, S. Oveis Gharan, C. Vinzant (2024). Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid. \emph{Annals of Mathematics 199(1), 259–299}. \href{https://doi.org/10.4007/annals.2024.199.1.4}{doi\enspace 10.4007/annals.2024.199.1.4}.
+
+\bibitem{bhu} P. Brändén, J. Huh (2020). Lorentzian polynomials. \emph{Annals of Mathematics 192(3), 821–891}. \href{https://doi.org/10.4007/annals.2020.192.3.4}{doi\enspace 10.4007/annals.2020.192.3.4}.
+
+\bibitem{cutplan} Hybrid Circuit AI Research Archive (2026). TILTCUT. Predictions for balanced tilts and sections. \emph{Study design, Bosonoo/hybrid-circuit-ai, revision a88fa8a2a4c5}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/a88fa8a2a4c5807f2c04ae5467f2532a1486028e/shared_board/chatgpt/circuit_v2/TILTCUT.md}{Archived source}.
+
+\bibitem{cutpr} Hybrid Circuit AI Research Archive (2026). TILTCUT. A reverse exponential tail bound from a cut at half mass. \emph{Proof, Bosonoo/hybrid-circuit-ai, revision ac6886be2807}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/ac6886be28076ebb9918c366254dd342f6c20a0b/shared_board/chatgpt/circuit_v2/TILTCUT_PROOF.md}{Archived source}.
+
+\bibitem{hlo} S. Hayakawa, T. Lyons, H. Oberhauser (2023). Estimating the probability that a given vector is in the convex hull of a random sample. \emph{Probability Theory and Related Fields 185(3–4), 705–746}. \href{https://doi.org/10.1007/s00440-022-01186-1}{doi\enspace 10.1007/s00440-022-01186-1}.
+
+\bibitem{hfinite} W. Hoeffding (1956). On the Distribution of the Number of Successes in Independent Trials. \emph{The Annals of Mathematical Statistics 27(3), 713–721}. \href{https://doi.org/10.1214/aoms/1177728178}{doi\enspace 10.1214/aoms/1177728178}.
+
+\bibitem{csis} I. Csiszár (1998). The Method of Types. \emph{IEEE Transactions on Information Theory 44(6), 2505–2523}. \href{https://doi.org/10.1109/18.720546}{doi\enspace 10.1109/18.720546}.
+
+\bibitem{sauer} N. Sauer (1972). On the density of families of sets. \emph{Journal of Combinatorial Theory, Series A 13(1), 145–147}. \href{https://doi.org/10.1016/0097-3165(72)90019-2}{doi\enspace 10.1016/0097-3165(72)90019-2}.
+
+\bibitem{epsnet} D. Haussler, E. Welzl (1987). \ensuremath{\varepsilon}-Nets and Simplex Range Queries. \emph{Discrete \& Computational Geometry 2(2), 127–151}. \href{https://doi.org/10.1007/bf02187876}{doi\enspace 10.1007/bf02187876}.
+
+\bibitem{shad} Hybrid Circuit AI Research Archive (2026). TILTSHADOW. Sharp constants from deleting one element. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision bd8c2ded0fca}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd8c2ded0fca37ba2cf8729c1664b3256c158c31/shared_board/chatgpt/circuit_v2/TILTSHADOW.md}{Archived source}.
+
+\bibitem{cut} Hybrid Circuit AI Research Archive (2026). TILTCUT. Finite comparison and entropy checks. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision 0165bd91944f}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/0165bd91944f9742dd827d60790badf0bff0761e/shared_board/chatgpt/circuit_v2/TILTCUT.md}{Archived source}.
+
+\bibitem{shadplan} Hybrid Circuit AI Research Archive (2026). TILTSHADOW. Follow-up after the one-vertex examples. \emph{Study design, Bosonoo/hybrid-circuit-ai, revision 7bf88f0dca7d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7bf88f0dca7dc6062ee0c70ef171e694c85883bb/shared_board/chatgpt/circuit_v2/TILTSHADOW.md}{Archived source}.
+
+\bibitem{tmplan} Hybrid Circuit AI Research Archive (2026). TILTMASS. Sharp product factors at arbitrary symbol frequencies. \emph{Study design, Bosonoo/hybrid-circuit-ai, revision 9842640db983}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/9842640db983763b8c5037ae17e9523a496a7d31/shared_board/chatgpt/circuit_v2/TILTMASS.md}{Archived source}.
+
+\bibitem{tmpr} Hybrid Circuit AI Research Archive (2026). TILTMASS. Nonuniform products and stability at the extreme. \emph{Proof, Bosonoo/hybrid-circuit-ai, revision 7cdf871df83a}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7cdf871df83a25691f1c07d253c566de44ad85a1/shared_board/chatgpt/circuit_v2/TILTMASS_PROOF.md}{Archived source}.
+
+\bibitem{tmm} Hybrid Circuit AI Research Archive (2026). TILTMASS. Checks under eight different reference laws. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision 1377fc62adcb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/1377fc62adcbb5a9ab3679da0331be89a9b106a8/shared_board/chatgpt/circuit_v2/TILTMASS.md}{Archived source}.
+
+\bibitem{pairplan} Hybrid Circuit AI Research Archive (2026). TILTPAIR. Predictions after seeing the earlier grids. \emph{Study plan, Bosonoo/hybrid-circuit-ai, revision 67f08de56192}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/67f08de56192ef20db54f5888a47f9f11805d95a/shared_board/chatgpt/circuit_v2/TILTPAIR.md}{Archived source}.
+
+\bibitem{pairpr} Hybrid Circuit AI Research Archive (2026). TILTPAIR. A sharp second constant on uniform products. \emph{Derivation, Bosonoo/hybrid-circuit-ai, revision bd4c8467a2cd}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd4c8467a2cd9698e39786d2d36662e33dbec2cc/shared_board/chatgpt/circuit_v2/TILTPAIR_PROOF.md}{Archived source}.
+
+\bibitem{pairans} Hybrid Circuit AI Research Archive (2026). TILTPAIR. Earlier and fresh product checks. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision fe5540384305}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/fe5540384305dd9b130563606c3c6d3e3c412086/shared_board/chatgpt/circuit_v2/TILTPAIR.md}{Archived source}.
+
+\bibitem{splits} Hybrid Circuit AI Research Archive (2026). TILTSPLIT. Fixed-event predictions and recombination protocol. \emph{Study plan, Bosonoo/hybrid-circuit-ai, revision 380d7476f17b}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/380d7476f17bdecbd9c8ff2760b6f27df74f6939/shared_board/chatgpt/circuit_v2/TILTSPLIT.md}{Archived source}.
+
+\bibitem{splitpr} Hybrid Circuit AI Research Archive (2026). TILTSPLIT. A bound on projection sharpness from block exchange. \emph{Derivation, Bosonoo/hybrid-circuit-ai, revision 2c8cb208cdac}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/2c8cb208cdacb82f7aee3cc133447b48fd5586d9/shared_board/chatgpt/circuit_v2/TILTSPLIT_PROOF.md}{Archived source}.
+
+\bibitem{splitans} Hybrid Circuit AI Research Archive (2026). TILTSPLIT. Checks of the recombination bound. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision 497893702739}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/4978937027395f2e1b2738e93dc4fbf956c6145d/shared_board/chatgpt/circuit_v2/TILTSPLIT.md}{Archived source}.
+
+\bibitem{dfm} M. E. Dyer, Z. Füredi, C. McDiarmid (1992). Volumes Spanned by Random Points in the Hypercube. \emph{Random Structures \& Algorithms 3(1), 91–106}. \href{https://doi.org/10.1002/rsa.3240030107}{doi\enspace 10.1002/rsa.3240030107}.
+
+\bibitem{kai} Volker Kaibel (2004). Low-Dimensional Faces of Random 0/1-Polytopes. \emph{arXiv math/0311393v2 (preprint)}. \href{https://arxiv.org/abs/math/0311393v2}{arXiv 0311393v2}.
+
+\bibitem{ggm} D. Gatzouras, A. Giannopoulos, N. Markoulakis (2005). Lower Bound for the Maximal Number of Facets of a 0/1 Polytope. \emph{Discrete \& Computational Geometry 34(2), 331–349}. \href{https://doi.org/10.1007/s00454-005-1159-1}{doi\enspace 10.1007/s00454-005-1159-1}.
+
+\bibitem{om} Omer Friedland (2026). A Log-Free Lower Bound for the Number of Facets of 0/1-Polytopes. \emph{arXiv 2608.17127v2 (preprint)}. \href{https://arxiv.org/abs/2608.17127v2}{arXiv 2608.17127v2}.
+
+\bibitem{atom} Silouanos Brazitikos, Minas Pafis (2026). Discrete log-concavity and threshold phenomena for atomic measures. \emph{arXiv 2601.15444v1 (preprint)}. \href{https://arxiv.org/abs/2601.15444v1}{arXiv 2601.15444v1}.
+
+\bibitem{conv} Minas Pafis (2026). Cramér transform, half-space depth and threshold phenomena for convex bodies. \emph{arXiv 2608.29972v1 (preprint)}. \href{https://arxiv.org/abs/2608.29972v1}{arXiv 2608.29972v1}.
+
+\bibitem{disc} Minas Pafis (2026). Discrete log-concavity: Integrability, half-space depth, and random polytopes. \emph{arXiv 2612.09896v1 (preprint)}. \href{https://arxiv.org/abs/2612.09896v1}{arXiv 2612.09896v1}.
+
+\bibitem{zz} A. R. Zhang, Y. Zhou (2020). On the non-asymptotic and sharp lower tail bounds of random variables. \emph{Stat 9(1), e314}. \href{https://doi.org/10.1002/sta4.314}{doi\enspace 10.1002/sta4.314}.
+
+\bibitem{kk} N. Keller, O. Klein (2019). Biased Halfspaces, Noise Sensitivity, and Local Chernoff Inequalities. \emph{Discrete Analysis 2019:13, 50 pp}. \href{https://doi.org/10.19086/da.10234}{doi\enspace 10.19086/da.10234}.
+
+\bibitem{shift} Hybrid Circuit AI Research Archive (2026). SLICESHIFT. Rounded overlaps, proofs and checks. \emph{Proof and data, Bosonoo/hybrid-circuit-ai, revision c5e2cf43307a}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/c5e2cf43307a12c39803d9ff3d91f4c8137af0af/shared_board/chatgpt/circuit_v2/SLICESHIFT_PROOF.md}{Archived source}.
+
+\bibitem{forkplan} Hybrid Circuit AI Research Archive (2026). TILTFORK. Protocol for two or more passing tuples under unequal laws. \emph{Study plan, Bosonoo/hybrid-circuit-ai, revision 8f78f387febc}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/8f78f387febc52f1f6e6b2d8221572a3e20bc0b5/shared_board/chatgpt/circuit_v2/TILTFORK.md}{Archived source}.
+
+\bibitem{forkpr} Hybrid Circuit AI Research Archive (2026). TILTFORK. Sharp factor under the count constraint for arbitrary product laws. \emph{Derivation, Bosonoo/hybrid-circuit-ai, revision 53660d76f5e3}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/53660d76f5e34bdaac088e59b7fa9407ee2cc070/shared_board/chatgpt/circuit_v2/TILTFORK_PROOF.md}{Archived source}.
+
+\bibitem{forkans} Hybrid Circuit AI Research Archive (2026). TILTFORK. Score, elimination and crossing comparisons. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision 53660d76f5e3}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/53660d76f5e34bdaac088e59b7fa9407ee2cc070/shared_board/chatgpt/circuit_v2/TILTFORK.md}{Archived source}.
+
+\bibitem{edgeplan} Hybrid Circuit AI Research Archive (2026). TILTEDGE. Edge transition and two-element link predictions. \emph{Study plan, Bosonoo/hybrid-circuit-ai, revision 53660d76f5e3}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/53660d76f5e34bdaac088e59b7fa9407ee2cc070/shared_board/chatgpt/circuit_v2/TILTEDGE.md}{Archived source}.
+
+\bibitem{edgepr} Hybrid Circuit AI Research Archive (2026). TILTEDGE. Exact constants on pairs and a two-element calculation in higher rank. \emph{Derivation, Bosonoo/hybrid-circuit-ai, revision 1bad7070a7db}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/1bad7070a7db7357cd3ae0f604ebb263ca6e3a19/shared_board/chatgpt/circuit_v2/TILTEDGE_PROOF.md}{Archived source}.
+
+\bibitem{edgeans} Hybrid Circuit AI Research Archive (2026). TILTEDGE. Finite edge tests and link calculations. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision 1bad7070a7db}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/1bad7070a7db7357cd3ae0f604ebb263ca6e3a19/shared_board/chatgpt/circuit_v2/TILTEDGE.md}{Archived source}.
+
+\bibitem{sliceplan} Hybrid Circuit AI Research Archive (2026). TILTSUM. One-vertex prediction and the deletion charges. \emph{Study plan, Bosonoo/hybrid-circuit-ai, revision 9316a0673687}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/9316a0673687790653f11532f67fbc3fc6cbd456/shared_board/chatgpt/circuit_v2/TILTSUM.md}{Archived source}.
+
+\bibitem{sliceproof} Hybrid Circuit AI Research Archive (2026). TILTSUM. Sharp reverse comparison for uniform subsets of any size. \emph{Derivation, Bosonoo/hybrid-circuit-ai, revision dc6f4e31276a}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/dc6f4e31276a9b7417cf08ee71bcedbcf9dee547/shared_board/chatgpt/circuit_v2/TILTSUM_PROOF.md}{Archived source}.
+
+\bibitem{slicecheck} Hybrid Circuit AI Research Archive (2026). TILTSUM. Counts, local charges and algebraic certificate. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision dc6f4e31276a}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/dc6f4e31276a9b7417cf08ee71bcedbcf9dee547/shared_board/chatgpt/circuit_v2/TILTSUM.md}{Archived source}.
+
+\bibitem{digraph} P. Diaconis, S. Holmes, S. Janson (2008). Threshold Graph Limits and Random Threshold Graphs. \emph{Internet Mathematics 5(3), 267–320}. \href{https://doi.org/10.1080/15427951.2008.10129166}{doi\enspace 10.1080/15427951.2008.10129166}.
+
+\bibitem{mmgs} N. Alon, H. Huang, B. Sudakov (2012). Nonnegative k-sums, fractional covers, and probability of small deviations. \emph{Journal of Combinatorial Theory, Series B 102(3), 784–796}. \href{https://doi.org/10.1016/j.jctb.2011.12.002}{doi\enspace 10.1016/j.jctb.2011.12.002}.
+
+\bibitem{wenlev} J. Wen, B. Lv (2026). Counting nonnegative k-sums: The Manickam–Miklós–Singhi conjecture and beyond. \emph{arXiv 2612.12625v2 (preprint)}. \href{https://arxiv.org/abs/2612.12625v2}{arXiv 2612.12625v2}.
+
+\bibitem{gwhy} E. Greene, J. A. Wellner (2017). Exponential bounds for the hypergeometric distribution. \emph{Bernoulli 23(3), 1911–1950}. \href{https://doi.org/10.3150/15-bej800}{doi\enspace 10.3150/15-bej800}.
+
+\bibitem{serf} R. Bardenet, O.-A. Maillard (2015). Concentration inequalities for sampling without replacement. \emph{Bernoulli 21(3), 1361–1385}. \href{https://doi.org/10.3150/14-bej605}{doi\enspace 10.3150/14-bej605}.
+
+\bibitem{hpois} P. Bertail, S. Clémençon (2019). Bernstein-type exponential inequalities in survey sampling: Conditional Poisson sampling schemes. \emph{Bernoulli 25(4B), 3527–3554}. \href{https://doi.org/10.3150/18-bej1101}{doi\enspace 10.3150/18-bej1101}.
+
+\bibitem{iso} D. Christofides, D. Ellis, P. Keevash (2013). An Approximate Vertex-Isoperimetric Inequality for r-sets. \emph{The Electronic Journal of Combinatorics 20(4), P15}. \href{https://doi.org/10.37236/2458}{doi\enspace 10.37236/2458}.
+
+\bibitem{shapo} V. Diego, O. Serra, L. Vena (2018). On a Problem by Shapozenko on Johnson Graphs. \emph{Graphs and Combinatorics 34(5), 947–964}. \href{https://doi.org/10.1007/s00373-018-1923-7}{doi\enspace 10.1007/s00373-018-1923-7}.
+
+\end{thebibliography}
+
+\endgroup

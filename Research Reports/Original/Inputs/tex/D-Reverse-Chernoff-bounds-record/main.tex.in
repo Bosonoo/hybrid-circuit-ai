@@ -1,0 +1,62 @@
+% Editable manuscript. The companion numerical package is separate.
+% Compile main.tex with pdfLaTeX, XeLaTeX or LuaLaTeX at least twice.
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[margin=27mm,headheight=15pt,headsep=16pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor}
+\usepackage{fancyhdr}
+\usepackage[section]{placeins}
+\usepackage{caption}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{115C83}
+\definecolor{hair}{HTML}{ABB3B9}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,citecolor=ink,
+  pdftitle={Sharp reverse Chernoff bounds on products and slices},pdfauthor={},bookmarksnumbered=true}
+\setlength{\emergencystretch}{2.5em}
+\setlength{\parskip}{.25em}
+\setlength{\parindent}{1.1em}
+\linespread{1.06}
+\frenchspacing
+\clubpenalty=6000
+\widowpenalty=6000
+\displaywidowpenalty=5000
+\captionsetup{font=small,labelfont={bf,sf,color=ink},labelsep=period,
+  justification=raggedright,singlelinecheck=false}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily Sharp reverse Chernoff bounds on products and slices}
+\fancyhead[R]{\small\sffamily\color{ink} Author review}
+\fancyfoot[C]{\sffamily\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\renewcommand{\topfraction}{.89}
+\renewcommand{\textfraction}{.10}
+\renewcommand{\floatpagefraction}{.78}
+\setcounter{topnumber}{3}
+\setcounter{secnumdepth}{2}
+\setcounter{totalnumber}{5}
+\newsavebox{\resultbox}
+\newcommand{\fitresult}{\ifdim\wd\resultbox>\linewidth
+    \resizebox{\linewidth}{!}{\usebox{\resultbox}}\else\usebox{\resultbox}\fi}
+% Supply author information, affiliation and declarations before submission.
+\title{\bfseries Sharp reverse Chernoff bounds on products and slices\\[.45em]\normalfont\large From one-site projections to depth and entropy}
+\author{Author and affiliation pending}
+\date{\small 30 December 2026 \enspace\textperiodcentered\enspace Draft for review}
+\newsavebox{\mathlinebox}
+\newcommand{\fitmath}[1]{%
+  \sbox{\mathlinebox}{$\displaystyle #1$}%
+  \ifdim\wd\mathlinebox>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox{\mathlinebox}}\else\usebox{\mathlinebox}\fi}
+\begin{document}
+\maketitle
+\input{article}
+\FloatBarrier
+% The manual bibliography preserves article numbering and permanent links.
+% To use a journal BibTeX style, replace this input with the journal commands.
+\input{sources}
+\end{document}

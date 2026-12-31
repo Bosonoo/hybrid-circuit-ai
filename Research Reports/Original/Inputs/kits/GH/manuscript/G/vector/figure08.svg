@@ -1,0 +1,46 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 137" width="960" height="277">
+<title>Figure 8</title><desc>Two projections of reserved dates onto fresh sites. The same unrelated pairs are present on the right. Comparisons involving an unchanged record apply in either projection, with no assumption about the exterior overlaps.</desc>
+<text x="0" y="11" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Reserved contacts</text>
+<text x="298" y="11" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Unchanged exterior</text>
+<line x1="270" y1="128" x2="270" y2="5" fill="none" stroke="#B5C7CC" stroke-width="0.6"/>
+<text x="1" y="47" font-size="10.1" text-anchor="start" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">Separate</text>
+<line x1="78" y1="44" x2="128" y2="44" fill="none" stroke="#005964" stroke-width="2"/>
+<line x1="170" y1="44" x2="220" y2="44" fill="none" stroke="#A04622" stroke-width="2"/>
+<circle cx="78" cy="44" r="5.2" fill="#005964" stroke="#005964" stroke-width="1"/>
+<circle cx="128" cy="44" r="5.2" fill="#005964" stroke="#005964" stroke-width="1"/>
+<circle cx="170" cy="44" r="5.2" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<circle cx="220" cy="44" r="5.2" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<text x="103" y="33" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#005964" font-family="Calibri, Arial, sans-serif">s</text>
+<text x="195" y="33" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">i</text>
+<line x1="306" y1="50" x2="334" y2="31" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<line x1="334" y1="31" x2="353" y2="56" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<line x1="334" y1="31" x2="387" y2="40" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<line x1="353" y1="56" x2="387" y2="40" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<line x1="448" y1="53" x2="428" y2="31" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<circle cx="306" cy="50" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="334" cy="31" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="353" cy="56" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="387" cy="40" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="448" cy="53" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="428" cy="31" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<text x="1" y="105" font-size="10.1" text-anchor="start" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">Joined</text>
+<line x1="78" y1="102" x2="148" y2="102" fill="none" stroke="#005964" stroke-width="2"/>
+<line x1="148" y1="102" x2="220" y2="102" fill="none" stroke="#A04622" stroke-width="2"/>
+<circle cx="78" cy="102" r="5.2" fill="#005964" stroke="#005964" stroke-width="1"/>
+<circle cx="148" cy="102" r="5.2" fill="#005964" stroke="#005964" stroke-width="1"/>
+<circle cx="220" cy="102" r="5.2" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<text x="113" y="91" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#005964" font-family="Calibri, Arial, sans-serif">s</text>
+<text x="184" y="91" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">i</text>
+<line x1="306" y1="108" x2="334" y2="89" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<line x1="334" y1="89" x2="353" y2="114" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<line x1="334" y1="89" x2="387" y2="98" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<line x1="353" y1="114" x2="387" y2="98" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<line x1="448" y1="111" x2="428" y2="89" fill="none" stroke="#465D68" stroke-width="1.4"/>
+<circle cx="306" cy="108" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="334" cy="89" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="353" cy="114" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="387" cy="98" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="448" cy="111" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<circle cx="428" cy="89" r="4.5" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<line x1="0" y1="73" x2="468.2756" y2="73" fill="none" stroke="#B5C7CC" stroke-width="0.6"/>
+</svg>

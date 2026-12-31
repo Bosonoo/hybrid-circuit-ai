@@ -1,0 +1,253 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 402,
+   "remaining": 72.1
+  },
+  {
+   "page": 2,
+   "section": "1   The size of a probability level set",
+   "words": 324,
+   "remaining": 71.0
+  },
+  {
+   "page": 3,
+   "section": "1   The entropy ceiling",
+   "words": 257,
+   "remaining": 71.3
+  },
+  {
+   "page": 4,
+   "section": "1   Context in information theory",
+   "words": 492,
+   "remaining": 69.7
+  },
+  {
+   "page": 5,
+   "section": "1   Probability comparisons",
+   "words": 519,
+   "remaining": 68.1
+  },
+  {
+   "page": 6,
+   "section": "2   A reverse inequality",
+   "words": 406,
+   "remaining": 81.7
+  },
+  {
+   "page": 7,
+   "section": "2   Optimizing and handling boundaries",
+   "words": 387,
+   "remaining": 81.5
+  },
+  {
+   "page": 8,
+   "section": "3   Cutting the alphabet",
+   "words": 291,
+   "remaining": 46.8
+  },
+  {
+   "page": 9,
+   "section": "3   The entropy identity",
+   "words": 357,
+   "remaining": 59.9
+  },
+  {
+   "page": 10,
+   "section": "3   The gap to preserve",
+   "words": 353,
+   "remaining": 53.5
+  },
+  {
+   "page": 11,
+   "section": "4   Two easy signs",
+   "words": 339,
+   "remaining": 65.2
+  },
+  {
+   "page": 12,
+   "section": "4   Varying the alphabet parameter",
+   "words": 237,
+   "remaining": 95.9
+  },
+  {
+   "page": 13,
+   "section": "4   A monotone derivative comparison",
+   "words": 327,
+   "remaining": 20.5
+  },
+  {
+   "page": 14,
+   "section": "4   Two formal endpoints",
+   "words": 291,
+   "remaining": 73.5
+  },
+  {
+   "page": 15,
+   "section": "5   When the loss is sharp",
+   "words": 470,
+   "remaining": 66.9
+  },
+  {
+   "page": 16,
+   "section": "6   Likelihood and entropy",
+   "words": 418,
+   "remaining": 78.0
+  },
+  {
+   "page": 17,
+   "section": "6   Sharpness and null symbols",
+   "words": 414,
+   "remaining": 74.5
+  },
+  {
+   "page": 18,
+   "section": "6   Discontinuous counts and dependence",
+   "words": 433,
+   "remaining": 59.5
+  },
+  {
+   "page": 19,
+   "section": "7   Depth and categorical rows",
+   "words": 431,
+   "remaining": 88.9
+  },
+  {
+   "page": 20,
+   "section": "7   Inverting the bound",
+   "words": 96,
+   "remaining": 69.9
+  },
+  {
+   "page": 21,
+   "section": "7   Sharpness and sample size",
+   "words": 470,
+   "remaining": 60.2
+  },
+  {
+   "page": 22,
+   "section": "7   Relation to geometric probability",
+   "words": 495,
+   "remaining": 106.1
+  },
+  {
+   "page": 23,
+   "section": "8   The finite score checks",
+   "words": 502,
+   "remaining": 37.1
+  },
+  {
+   "page": 24,
+   "section": "8   Optimized and prescribed tilts",
+   "words": 226,
+   "remaining": 88.0
+  },
+  {
+   "page": 25,
+   "section": "8   The scalar comparison",
+   "words": 268,
+   "remaining": 102.3
+  },
+  {
+   "page": 26,
+   "section": "8   Independent source counts",
+   "words": 340,
+   "remaining": 77.6
+  },
+  {
+   "page": 27,
+   "section": "8   Maximizing sources",
+   "words": 272,
+   "remaining": 61.3
+  },
+  {
+   "page": 28,
+   "section": "8   Approaching sequences",
+   "words": 242,
+   "remaining": 67.8
+  },
+  {
+   "page": 29,
+   "section": "8   Adverse controls and numerical signs",
+   "words": 350,
+   "remaining": 100.0
+  },
+  {
+   "page": 30,
+   "section": "9   Computation and replication",
+   "words": 438,
+   "remaining": 23.4
+  },
+  {
+   "page": 31,
+   "section": "9   Rounding and research record",
+   "words": 418,
+   "remaining": 79.5
+  },
+  {
+   "page": 32,
+   "section": "10   Scope and disclosure",
+   "words": 461,
+   "remaining": 77.1
+  },
+  {
+   "page": 33,
+   "section": "References   1–11",
+   "words": 4,
+   "remaining": 160.2
+  },
+  {
+   "page": 34,
+   "section": "References   12–22",
+   "words": 5,
+   "remaining": 160.2
+  },
+  {
+   "page": 35,
+   "section": "References   23–33",
+   "words": 5,
+   "remaining": 160.2
+  }
+ ],
+ "references": {
+  "shan": 1,
+  "cover": 2,
+  "csis": 3,
+  "kv": 4,
+  "bti": 5,
+  "kl": 6,
+  "cher": 7,
+  "zz": 8,
+  "kk": 9,
+  "tmpr": 10,
+  "forkpr": 11,
+  "mt": 12,
+  "wat": 13,
+  "hlo": 14,
+  "dfm": 15,
+  "kai": 16,
+  "ggm": 17,
+  "ggp": 18,
+  "atom": 19,
+  "bfacets": 20,
+  "bgp": 21,
+  "bc25": 22,
+  "conv": 23,
+  "disc": 24,
+  "sizeplan": 25,
+  "sizepr": 26,
+  "size": 27,
+  "scaleplan": 28,
+  "scalepr": 29,
+  "scale": 30,
+  "rankplan": 31,
+  "rankpr": 32,
+  "rank": 33
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

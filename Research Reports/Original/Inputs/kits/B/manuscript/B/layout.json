@@ -1,0 +1,483 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 411,
+   "remaining": 86.5
+  },
+  {
+   "page": 2,
+   "section": "1   The question",
+   "words": 426,
+   "remaining": 97.3
+  },
+  {
+   "page": 3,
+   "section": "1   Two transplants",
+   "words": 320,
+   "remaining": 87.3
+  },
+  {
+   "page": 4,
+   "section": "1   A logical counterexample",
+   "words": 455,
+   "remaining": 92.1
+  },
+  {
+   "page": 5,
+   "section": "2   Task and experimental units",
+   "words": 410,
+   "remaining": 111.6
+  },
+  {
+   "page": 6,
+   "section": "2   The paired design",
+   "words": 412,
+   "remaining": 59.7
+  },
+  {
+   "page": 7,
+   "section": "3   The recurrent transition",
+   "words": 333,
+   "remaining": 72.5
+  },
+  {
+   "page": 8,
+   "section": "3   A shortcut built into the model",
+   "words": 291,
+   "remaining": 105.4
+  },
+  {
+   "page": 9,
+   "section": "3   Fitting and assessment",
+   "words": 407,
+   "remaining": 96.5
+  },
+  {
+   "page": 10,
+   "section": "3   What counts as delayed transfer",
+   "words": 479,
+   "remaining": 76.7
+  },
+  {
+   "page": 11,
+   "section": "4   Earlier exploratory cohort",
+   "words": 468,
+   "remaining": 104.5
+  },
+  {
+   "page": 12,
+   "section": "4   The corrected retrospective analysis",
+   "words": 291,
+   "remaining": 74.0
+  },
+  {
+   "page": 13,
+   "section": "5   The prospective interventions",
+   "words": 379,
+   "remaining": 84.1
+  },
+  {
+   "page": 14,
+   "section": "5   Exhaustive donor assignment",
+   "words": 291,
+   "remaining": 80.4
+  },
+  {
+   "page": 15,
+   "section": "5   Weighting and exclusions",
+   "words": 430,
+   "remaining": 89.8
+  },
+  {
+   "page": 16,
+   "section": "5   Natural errors as targets",
+   "words": 435,
+   "remaining": 81.9
+  },
+  {
+   "page": 17,
+   "section": "5   Conditions for the primary finding",
+   "words": 361,
+   "remaining": 101.8
+  },
+  {
+   "page": 18,
+   "section": "6   A built-in command channel",
+   "words": 334,
+   "remaining": 91.2
+  },
+  {
+   "page": 19,
+   "section": "6   Separating the inputs in state space",
+   "words": 331,
+   "remaining": 109.3
+  },
+  {
+   "page": 20,
+   "section": "6   A ceiling given two decisions",
+   "words": 490,
+   "remaining": 85.2
+  },
+  {
+   "page": 21,
+   "section": "6   Selective disclosure and disagreement",
+   "words": 457,
+   "remaining": 84.1
+  },
+  {
+   "page": 22,
+   "section": "6   One donor set for all recipients",
+   "words": 311,
+   "remaining": 112.4
+  },
+  {
+   "page": 23,
+   "section": "6   Counting all common sets",
+   "words": 468,
+   "remaining": 42.8
+  },
+  {
+   "page": 24,
+   "section": "6   Shared-set endpoints and scope",
+   "words": 445,
+   "remaining": 77.5
+  },
+  {
+   "page": 25,
+   "section": "7   Primary result",
+   "words": 252,
+   "remaining": 76.1
+  },
+  {
+   "page": 26,
+   "section": "7   Sensitivity to eligible pairs",
+   "words": 333,
+   "remaining": 80.9
+  },
+  {
+   "page": 27,
+   "section": "7   Persistence and exceptions",
+   "words": 247,
+   "remaining": 106.2
+  },
+  {
+   "page": 28,
+   "section": "8   The cyclic task",
+   "words": 270,
+   "remaining": 79.2
+  },
+  {
+   "page": 29,
+   "section": "8   Learning curves",
+   "words": 125,
+   "remaining": 85.6
+  },
+  {
+   "page": 30,
+   "section": "8   Delays and failures",
+   "words": 290,
+   "remaining": 74.0
+  },
+  {
+   "page": 31,
+   "section": "8   Agreement without rule generalization",
+   "words": 243,
+   "remaining": 87.3
+  },
+  {
+   "page": 32,
+   "section": "8   Errors reproduced and repaired",
+   "words": 278,
+   "remaining": 80.7
+  },
+  {
+   "page": 33,
+   "section": "9   How much does one block explain?",
+   "words": 261,
+   "remaining": 83.1
+  },
+  {
+   "page": 34,
+   "section": "9   A counterexample from structured fits",
+   "words": 275,
+   "remaining": 94.6
+  },
+  {
+   "page": 35,
+   "section": "9   How well the factors separate",
+   "words": 197,
+   "remaining": 85.2
+  },
+  {
+   "page": 36,
+   "section": "9   What remains after a donor is revealed",
+   "words": 268,
+   "remaining": 80.4
+  },
+  {
+   "page": 37,
+   "section": "9   Direct witnesses of incompatible labels",
+   "words": 302,
+   "remaining": 70.9
+  },
+  {
+   "page": 38,
+   "section": "10   Reusing the same prefixes",
+   "words": 288,
+   "remaining": 98.5
+  },
+  {
+   "page": 39,
+   "section": "10   What varies with the common assignment",
+   "words": 263,
+   "remaining": 89.8
+  },
+  {
+   "page": 40,
+   "section": "10   How the panels separate over time",
+   "words": 167,
+   "remaining": 76.4
+  },
+  {
+   "page": 41,
+   "section": "10   The later shared-set test",
+   "words": 247,
+   "remaining": 110.7
+  },
+  {
+   "page": 42,
+   "section": "11   Removing the matching requirement",
+   "words": 465,
+   "remaining": 57.3
+  },
+  {
+   "page": 43,
+   "section": "11   Certifying the assignment extrema",
+   "words": 454,
+   "remaining": 78.3
+  },
+  {
+   "page": 44,
+   "section": "11   Bounds for larger subproblems",
+   "words": 462,
+   "remaining": 52.8
+  },
+  {
+   "page": 45,
+   "section": "11   Reproduction without the optimizer",
+   "words": 500,
+   "remaining": 92.1
+  },
+  {
+   "page": 46,
+   "section": "11   Worst-case results",
+   "words": 279,
+   "remaining": 71.2
+  },
+  {
+   "page": 47,
+   "section": "11   Worst case against best case",
+   "words": 290,
+   "remaining": 80.4
+  },
+  {
+   "page": 48,
+   "section": "11   Are the guarantees stable?",
+   "words": 266,
+   "remaining": 93.9
+  },
+  {
+   "page": 49,
+   "section": "11   Audit of exactness",
+   "words": 271,
+   "remaining": 96.9
+  },
+  {
+   "page": 50,
+   "section": "11   Further search",
+   "words": 308,
+   "remaining": 83.4
+  },
+  {
+   "page": 51,
+   "section": "11   Local support and shared use",
+   "words": 346,
+   "remaining": 107.9
+  },
+  {
+   "page": 52,
+   "section": "11   Source size as a constraint",
+   "words": 490,
+   "remaining": 64.7
+  },
+  {
+   "page": 53,
+   "section": "11   A lower bound on necessary sources",
+   "words": 532,
+   "remaining": 45.8
+  },
+  {
+   "page": 54,
+   "section": "11   What support explains",
+   "words": 252,
+   "remaining": 100.6
+  },
+  {
+   "page": 55,
+   "section": "11   A locally supported counterexample",
+   "words": 198,
+   "remaining": 50.2
+  },
+  {
+   "page": 56,
+   "section": "12   Compositionality and memorization",
+   "words": 442,
+   "remaining": 72.0
+  },
+  {
+   "page": 57,
+   "section": "12   Learning with corrupted or permuted answers",
+   "words": 453,
+   "remaining": 100.6
+  },
+  {
+   "page": 58,
+   "section": "12   Measuring delayed generalization",
+   "words": 467,
+   "remaining": 98.3
+  },
+  {
+   "page": 59,
+   "section": "12   Interchange interventions",
+   "words": 478,
+   "remaining": 89.4
+  },
+  {
+   "page": 60,
+   "section": "12   What the evidence adds",
+   "words": 431,
+   "remaining": 107.8
+  },
+  {
+   "page": 61,
+   "section": "13   What can transfer",
+   "words": 460,
+   "remaining": 96.6
+  },
+  {
+   "page": 62,
+   "section": "13   What the comparisons do not resolve",
+   "words": 386,
+   "remaining": 157.8
+  },
+  {
+   "page": 63,
+   "section": "13   Replications that could change the conclusion",
+   "words": 433,
+   "remaining": 98.3
+  },
+  {
+   "page": 64,
+   "section": "14   Reproducibility ",
+   "words": 360,
+   "remaining": 83.2
+  },
+  {
+   "page": 65,
+   "section": "14   Rebuilding neural decisions",
+   "words": 452,
+   "remaining": 50.1
+  },
+  {
+   "page": 66,
+   "section": "14   Numerical audit and costs",
+   "words": 507,
+   "remaining": 24.2
+  },
+  {
+   "page": 67,
+   "section": "14   Evidence map and declarations",
+   "words": 384,
+   "remaining": 82.7
+  },
+  {
+   "page": 68,
+   "section": "References    1–12",
+   "words": 4,
+   "remaining": 58.7
+  },
+  {
+   "page": 69,
+   "section": "References    13–24",
+   "words": 5,
+   "remaining": 98.1
+  },
+  {
+   "page": 70,
+   "section": "References    25–36",
+   "words": 5,
+   "remaining": 32.4
+  },
+  {
+   "page": 71,
+   "section": "References    37–47",
+   "words": 5,
+   "remaining": 55.0
+  }
+ ],
+ "references": {
+  "power": 1,
+  "nanda": 2,
+  "varma": 3,
+  "ker": 4,
+  "wiedemer": 5,
+  "fed": 6,
+  "grid": 7,
+  "ftplan": 8,
+  "adamw": 9,
+  "torch": 10,
+  "grover": 11,
+  "ring": 12,
+  "seat": 13,
+  "bproto": 14,
+  "ldproto": 15,
+  "trproto": 16,
+  "ftout": 17,
+  "fdproto": 18,
+  "goldstein": 19,
+  "dechter": 20,
+  "werner": 21,
+  "prefixcost": 22,
+  "tassa": 23,
+  "fisherlr": 24,
+  "liska": 25,
+  "baan": 26,
+  "analogy": 27,
+  "zhang": 28,
+  "maennel": 29,
+  "benign": 30,
+  "singhal": 31,
+  "doshi": 32,
+  "latent": 33,
+  "teg": 34,
+  "song": 35,
+  "wanglr": 36,
+  "zhangcomp": 37,
+  "abst": 38,
+  "twos": 39,
+  "geo": 40,
+  "theory": 41,
+  "ica": 42,
+  "das": 43,
+  "bucket": 44,
+  "yepatch": 45,
+  "illusion": 46,
+  "divg": 47
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

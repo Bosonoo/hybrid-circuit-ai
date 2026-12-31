@@ -1,0 +1,65 @@
+# Paper S  ·  Author review and reproduction
+
+* S. [How far outside the span must a winner go to keep its lead?](manuscript/S/manuscript.pdf)  ·  [Web edition](manuscript/S/article.html)
+
+Open the PDF or the self-contained HTML file locally. The HTML includes searchable text, MathML and inline vector drawings. A connection is needed only to follow external source links. Use a recent browser with a math font. The PDF fixes the page layout and serves as the reference version.
+
+## Provenance
+
+The research files in study/ are unchanged Git objects from [the evidence revision](https://github.com/Bosonoo/hybrid-circuit-ai/tree/2516b93f60ba55a3b7e9e5e4033fd595cbf4b088/shared_board/chatgpt/circuit_v2/). They include the repository license from the root. The articles, author tools and driver are additional review materials. No training weights, experiment state, private observations or third-party corpus is distributed. Earlier publication of the code and results must be disclosed to an editor.
+
+* Revision 2516b93f60ba55a3b7e9e5e4033fd595cbf4b088
+* 207 research files, 35,485,619 bytes
+* SHA-256 of source_manifest.json  
+  5ecd8d3b408e8ba55fc2bb9bcb93a3179827cbc33a647685220496731b7e0898
+* [Independent digest record](https://github.com/Bosonoo/hybrid-circuit-ai/blob/bce065f5221384abaef696ec98b9ef9ee2b02d24/shared_board/chatgpt/circuit_v2/paper_materials.py)  ·  [Scope and disclosure history](https://github.com/Bosonoo/hybrid-circuit-ai/blob/bce065f5221384abaef696ec98b9ef9ee2b02d24/shared_board/chatgpt/circuit_v2/PAPER_STUDIES.md)
+
+Checksums shipped with a file detect accidental damage. To verify provenance independently, compare the manifest digest with the published one. In a full clone at bce065f5221384abaef696ec98b9ef9ee2b02d24, from shared_board/chatgpt/circuit_v2/, the command below checks the pinned inputs from the local Git object database. It does not fetch missing history.
+
+~~~text
+python -I -B paper_materials.py S
+~~~
+
+## Offline verification
+
+Unpack into a new folder. From its root run commands in a shell using the stated Python environment. Keep assertions enabled. Reference environment on 64-bit Windows, Standard-library CPython 3.13.14. No GPU or third-party numerical library was used by verify.py. No numerical package is needed just for the first two checks. No installer or network requests are part of the tests.
+
+~~~text
+python -I -B check_package.py
+python -I -B verify.py source
+python -I -B verify.py brief
+python -I -B verify.py check
+~~~
+
+The first command checks the package contents. The second verifies the original evidence files against SHA-256 and Git blob IDs. The next two are independent entry points and may repeat work. Children use the standard library with isolated imports. No checkpoints are read.
+
+Brief rebuilds the eight display arrays and checks all 179 chains of separated bounds. Check adds twelve tests. This is a supplement to Q. It reuses all 195 source files in that selection. In particular the contractions and strict-win bounds are inputs here. The [recorded comparison](study/SCOREFLOOR.md) and [proof](study/SCOREFLOOR_PROOF.md) describe the two new requirements. See the Q archive for the computations that led to choosing this population.
+
+Use the following to obtain all 358 intervals from the saved contractions in both orders, followed by the distinct verification of each upper ray and lower cover. It includes all preceding checks. This took 544.27 seconds in a separate extracted copy on a local CPU. Allow 4 hours for the numerical part and keep more than 17 GiB of free space. These calculations involve no new fitted models.
+
+~~~text
+python -I -B -u verify.py all
+~~~
+
+The driver specifies every child command. It stops on failure and reports elapsed seconds on success. Repeated calculations check the implementation and create no independent observations.
+
+## Editing and typesetting
+
+Use a working copy. The editing commands regenerate files and will change their checksums if the sources or environment change. Keep the original package for comparison.
+
+The main source is body.md, a UTF-8 Markdown subset with explicit page breaks and display directives. Use @keys in square brackets for references. In figures.json the keys identify tables and drawings. The public exhibit programs check the numeric data in that file. Drawing logic lives in figures.py. The references.json file supplies full citation metadata. The BibTeX and CSL JSON exports follow citation order. The vector folder contains individual scalable figures.
+
+For the PDF use Python 3.12.14, ReportLab 4.4.9 and the local Cambria, Calibri and Consolas font families in all four styles. The font files are not included. The default directory is C:/Windows/Fonts. PAPER_FONTS may point to another directory containing those licensed fonts. Layout is sensitive to fonts. The HTML and SVG builder needs only standard Python. The final structural check uses pypdf 6.21.4. The verified research environment and this separate typesetting environment are independent.
+
+~~~text
+python -I -B -X utf8 manuscript/build.py S
+python -I -B -X utf8 manuscript/bibliography.py S
+python -I -B -X utf8 manuscript/article.py S
+python -I -B -X utf8 manuscript/validate.py S
+~~~
+
+The bibliography and validation commands use the layout.json written by the PDF builder. With no font installation, start from the existing page map for bibliographic export or build the web edition directly. Use bibliography.py with --check for a read-only comparison.
+
+## Status
+
+This is an author-review copy. The claims are scoped to the hypotheses of each result. Results for synthetic tasks cannot establish the reasoning ability of the 52M writer. The drafts disclose assistance in analysis and drafting. Human authorship, funding and conflicts await verification. No external submission or peer review is implied.

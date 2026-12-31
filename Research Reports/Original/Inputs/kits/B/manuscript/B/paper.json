@@ -1,0 +1,13 @@
+{
+ "title": "State recombination and rule generalization in recurrent circuits. Paired transplants, memorized answers and common source sets",
+ "short": "State recombination and rule generalization",
+ "subject": "A paired experiment separating access to memorized labels from correct rule predictions under state exchange",
+ "keywords": "interchange intervention, algorithmic generalization, random labels, recurrent networks, grokking, representation analysis",
+ "series": "Research article    /    Learning and causal interventions",
+ "commit": "81813b65bca16b6866edeaa35fd45d8be09e0617",
+ "date": "30 December 2026",
+ "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+ "project": "/shared_board/chatgpt/circuit_v2/",
+ "accent": "#674183",
+ "pale": "#F3ECF8"
+}

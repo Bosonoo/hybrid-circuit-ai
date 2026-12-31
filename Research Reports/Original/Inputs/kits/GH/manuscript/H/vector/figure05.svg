@@ -1,0 +1,43 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 156" width="960" height="316">
+<title>Figure 5</title><desc>Single-digit decoding. Shaded spans begin at each integer and end at that integer plus 4/7. Between consecutive spans a linear rise fits in the last third of the unit interval. The plotted ratios express a change of units for the reader. The network uses R and x directly.</desc>
+<text x="1" y="10" font-size="9.3" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Decoded value in units of the opening mean</text>
+<rect x="306.2756" y="3" width="11" height="7" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<text x="321.2756" y="10" font-size="9" text-anchor="start" font-weight="normal" fill="#50447D" font-family="Calibri, Arial, sans-serif">allowed inputs</text>
+<line x1="401.2756" y1="7" x2="414.2756" y2="7" fill="none" stroke="#A04622" stroke-width="1.6"/>
+<text x="418.2756" y="10" font-size="9" text-anchor="start" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">ramp</text>
+<rect x="38" y="28" width="50.0031" height="100" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<rect x="125.5054" y="28" width="50.0031" height="100" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<rect x="213.0109" y="28" width="50.0031" height="100" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<rect x="300.5163" y="28" width="50.0031" height="100" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<rect x="388.0218" y="28" width="50.0031" height="100" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<line x1="38" y1="128" x2="444.9003" y2="128" fill="none" stroke="#B5C7CC" stroke-width="0.47"/>
+<text x="26" y="131" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="38" y="143" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="38" y1="128" x2="96.337" y2="128" fill="none" stroke="#50447D" stroke-width="1.65"/>
+<line x1="96.337" y1="128" x2="125.5054" y2="104.1905" fill="none" stroke="#A04622" stroke-width="1.72"/>
+<circle cx="38" cy="128" r="2.1" fill="#50447D" stroke="none" stroke-width="1"/>
+<line x1="38" y1="104.1905" x2="444.9003" y2="104.1905" fill="none" stroke="#B5C7CC" stroke-width="0.47"/>
+<text x="26" y="107.1905" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="125.5054" y="143" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="125.5054" y1="104.1905" x2="183.8424" y2="104.1905" fill="none" stroke="#50447D" stroke-width="1.65"/>
+<line x1="183.8424" y1="104.1905" x2="213.0109" y2="80.381" fill="none" stroke="#A04622" stroke-width="1.72"/>
+<circle cx="125.5054" cy="104.1905" r="2.1" fill="#50447D" stroke="none" stroke-width="1"/>
+<line x1="38" y1="80.381" x2="444.9003" y2="80.381" fill="none" stroke="#B5C7CC" stroke-width="0.47"/>
+<text x="26" y="83.381" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="213.0109" y="143" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">2</text>
+<line x1="213.0109" y1="80.381" x2="271.3479" y2="80.381" fill="none" stroke="#50447D" stroke-width="1.65"/>
+<line x1="271.3479" y1="80.381" x2="300.5163" y2="56.5714" fill="none" stroke="#A04622" stroke-width="1.72"/>
+<circle cx="213.0109" cy="80.381" r="2.1" fill="#50447D" stroke="none" stroke-width="1"/>
+<line x1="38" y1="56.5714" x2="444.9003" y2="56.5714" fill="none" stroke="#B5C7CC" stroke-width="0.47"/>
+<text x="26" y="59.5714" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<text x="300.5163" y="143" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">3</text>
+<line x1="300.5163" y1="56.5714" x2="358.8533" y2="56.5714" fill="none" stroke="#50447D" stroke-width="1.65"/>
+<line x1="358.8533" y1="56.5714" x2="388.0218" y2="32.7619" fill="none" stroke="#A04622" stroke-width="1.72"/>
+<circle cx="300.5163" cy="56.5714" r="2.1" fill="#50447D" stroke="none" stroke-width="1"/>
+<line x1="38" y1="32.7619" x2="444.9003" y2="32.7619" fill="none" stroke="#B5C7CC" stroke-width="0.47"/>
+<text x="26" y="35.7619" font-size="9.4" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="388.0218" y="143" font-size="9.4" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">4</text>
+<line x1="388.0218" y1="32.7619" x2="445.7754" y2="32.7619" fill="none" stroke="#50447D" stroke-width="1.65"/>
+<circle cx="388.0218" cy="32.7619" r="2.1" fill="#50447D" stroke="none" stroke-width="1"/>
+<text x="466.2756" y="143" font-size="9.2" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif" font-style="italic">R / x</text>
+</svg>

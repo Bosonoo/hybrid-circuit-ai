@@ -1,0 +1,25 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 138" width="960" height="279">
+<title>Figure 1</title><desc>Four summaries of the same 94 decisions in the main Vary panel. Each bar is the median of a squared fraction, displayed as a percent of the terminal squared length. The observed point is an upper bound on all three minima.</desc>
+<line x1="145" y1="113" x2="145" y2="1" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="145" y="127" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0%</text>
+<line x1="210.8189" y1="113" x2="210.8189" y2="1" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="210.8189" y="127" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">25%</text>
+<line x1="276.6378" y1="113" x2="276.6378" y2="1" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="276.6378" y="127" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">50%</text>
+<line x1="342.4567" y1="113" x2="342.4567" y2="1" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="342.4567" y="127" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">75%</text>
+<line x1="408.2756" y1="113" x2="408.2756" y2="1" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="408.2756" y="127" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">100%</text>
+<text x="0" y="17" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Win by any amount</text>
+<line x1="145" y1="14" x2="145.4344" y2="14" fill="none" stroke="#445876" stroke-width="9.3"/>
+<text x="465.2756" y="17" font-size="9.6" text-anchor="end" font-weight="bold" fill="#445876" font-family="Calibri, Arial, sans-serif">0.165%</text>
+<text x="0" y="43.5" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Keep the smallest lead</text>
+<line x1="145" y1="40.5" x2="231.1095" y2="40.5" fill="none" stroke="#00685E" stroke-width="9.3"/>
+<text x="465.2756" y="43.5" font-size="9.6" text-anchor="end" font-weight="bold" fill="#00685E" font-family="Calibri, Arial, sans-serif">32.707%</text>
+<text x="0" y="70" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Keep each lead</text>
+<line x1="145" y1="67" x2="341.9802" y2="67" fill="none" stroke="#944717" stroke-width="9.3"/>
+<text x="465.2756" y="70" font-size="9.6" text-anchor="end" font-weight="bold" fill="#944717" font-family="Calibri, Arial, sans-serif">74.819%</text>
+<text x="0" y="96.5" font-size="9.6" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Observed response</text>
+<line x1="145" y1="93.5" x2="367.6311" y2="93.5" fill="none" stroke="#753D73" stroke-width="9.3"/>
+<text x="465.2756" y="96.5" font-size="9.6" text-anchor="end" font-weight="bold" fill="#753D73" font-family="Calibri, Arial, sans-serif">84.562%</text>
+</svg>

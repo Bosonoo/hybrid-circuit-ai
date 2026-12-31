@@ -1,0 +1,652 @@
+{
+ "sion": {
+  "authors": [
+   "M. Sion"
+  ],
+  "year": 1958,
+  "title": "On general minimax theorems",
+  "pub": "Pacific Journal of Mathematics 8(1), 171–176",
+  "url": "https://doi.org/10.2140/pjm.1958.8.171",
+  "doi": "10.2140/pjm.1958.8.171",
+  "bib": {
+   "kind": "article",
+   "author": "Sion, Maurice",
+   "journal": "Pacific Journal of Mathematics",
+   "volume": "8",
+   "number": "1",
+   "pages": "171--176"
+  }
+ },
+ "charnes": {
+  "authors": [
+   "A. Charnes",
+   "W. W. Cooper"
+  ],
+  "year": 1962,
+  "title": "Programming with linear fractional functionals",
+  "pub": "Naval Research Logistics Quarterly 9(3–4), 181–186",
+  "url": "https://doi.org/10.1002/nav.3800090303",
+  "doi": "10.1002/nav.3800090303",
+  "bib": {
+   "kind": "article",
+   "author": "Charnes, A. and Cooper, W. W.",
+   "journal": "Naval Research Logistics Quarterly",
+   "volume": "9",
+   "number": "3-4",
+   "pages": "181--186"
+  }
+ },
+ "wei": {
+  "authors": [
+   "N. Wei",
+   "P. Zhang"
+  ],
+  "year": 2024,
+  "title": "Adjustability in robust linear optimization",
+  "pub": "Mathematical Programming 208(1–2), 581–628",
+  "url": "https://doi.org/10.1007/s10107-023-02049-w",
+  "doi": "10.1007/s10107-023-02049-w",
+  "bib": {
+   "kind": "article",
+   "author": "Wei, Ningji and Zhang, Peter",
+   "journal": "Mathematical Programming",
+   "volume": "208",
+   "number": "1-2",
+   "pages": "581--628"
+  }
+ },
+ "gc": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "GAPCURVE. Single-position limit and certificates for the remaining cases",
+  "pub": "Retrospective analysis and verifier, Bosonoo/hybrid-circuit-ai, revision c45b2ffb1f79",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/c45b2ffb1f798758114cc9f080000d0f12195a87/shared_board/chatgpt/circuit_v2/GAPCURVE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  GAPCURVE.md  ·  c45b2ffb1f",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Retrospective analysis and verifier, commit c45b2ffb1f798758114cc9f080000d0f12195a87"
+  }
+ },
+ "ntm": {
+  "title": "Neural Turing Machines",
+  "authors": [
+   "Alex Graves",
+   "Greg Wayne",
+   "Ivo Danihelka"
+  ],
+  "year": 2014,
+  "pub": "arXiv 1410.5401v2 (preprint)",
+  "url": "https://arxiv.org/abs/1410.5401v2",
+  "short": "arxiv.org/abs/1410.5401v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Graves, Alex and Wayne, Greg and Danihelka, Ivo",
+   "archivePrefix": "arXiv",
+   "eprint": "1410.5401v2"
+  }
+ },
+ "dnc": {
+  "authors": [
+   "A. Graves",
+   "G. Wayne",
+   "M. Reynolds",
+   "T. Harley",
+   "I. Danihelka",
+   "A. Grabska-Barwińska",
+   "S. G. Colmenarejo",
+   "E. Grefenstette",
+   "T. Ramalho",
+   "J. Agapiou",
+   "A. P. Badia",
+   "K. M. Hermann",
+   "Y. Zwols",
+   "G. Ostrovski",
+   "A. Cain",
+   "H. King",
+   "C. Summerfield",
+   "P. Blunsom",
+   "K. Kavukcuoglu",
+   "D. Hassabis"
+  ],
+  "year": 2016,
+  "title": "Hybrid computing using a neural network with dynamic external memory",
+  "pub": "Nature 538(7626), 471–476",
+  "url": "https://doi.org/10.1038/nature20101",
+  "doi": "10.1038/nature20101",
+  "bib": {
+   "kind": "article",
+   "author": "Graves, Alex and Wayne, Greg and Reynolds, Malcolm and Harley, Tim and Danihelka, Ivo and Grabska-Barwińska, Agnieszka and Colmenarejo, Sergio Gómez and Grefenstette, Edward and Ramalho, Tiago and Agapiou, John and Badia, Adrià Puigdomènech and Hermann, Karl Moritz and Zwols, Yori and Ostrovski, Georg and Cain, Adam and King, Helen and Summerfield, Christopher and Blunsom, Phil and Kavukcuoglu, Koray and Hassabis, Demis",
+   "journal": "Nature",
+   "volume": "538",
+   "number": "7626",
+   "pages": "471--476"
+  }
+ },
+ "schlag": {
+  "title": "Linear Transformers Are Secretly Fast Weight Programmers",
+  "authors": [
+   "I. Schlag",
+   "K. Irie",
+   "J. Schmidhuber"
+  ],
+  "year": 2021,
+  "pub": "Proceedings of the 38th International Conference on Machine Learning, PMLR 139, 9355–9366",
+  "url": "https://proceedings.mlr.press/v139/schlag21a.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Schlag, Imanol and Irie, Kazuki and Schmidhuber, Jürgen",
+   "booktitle": "Proceedings of the 38th International Conference on Machine Learning",
+   "series": "Proceedings of Machine Learning Research",
+   "volume": 139,
+   "pages": "9355--9366"
+  }
+ },
+ "dem": {
+  "authors": [
+   "D. Demeter",
+   "G. Kimmel",
+   "D. Downey"
+  ],
+  "year": 2020,
+  "title": "Stolen Probability: A Structural Weakness of Neural Language Models",
+  "pub": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, 2191–2197",
+  "url": "https://doi.org/10.18653/v1/2020.acl-main.198",
+  "doi": "10.18653/v1/2020.acl-main.198",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Demeter, David and Kimmel, Gregory and Downey, Doug",
+   "booktitle": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+   "pages": "2191--2197"
+  }
+ },
+ "gri": {
+  "authors": [
+   "A. Grivas",
+   "N. Bogoychev",
+   "A. Lopez"
+  ],
+  "year": 2022,
+  "title": "Low-Rank Softmax Can Have Unargmaxable Classes in Theory but Rarely in Practice",
+  "pub": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics, Vol. 1, 6738–6758",
+  "url": "https://doi.org/10.18653/v1/2022.acl-long.465",
+  "doi": "10.18653/v1/2022.acl-long.465",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Grivas, Andreas and Bogoychev, Nikolay and Lopez, Adam",
+   "booktitle": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics, Vol. 1",
+   "pages": "6738--6758"
+  }
+ },
+ "gri2": {
+  "authors": [
+   "A. Grivas",
+   "A. Vergari",
+   "A. Lopez"
+  ],
+  "year": 2024,
+  "title": "Taming the Sigmoid Bottleneck: Provably Argmaxable Sparse Multi-Label Classification",
+  "pub": "Proceedings of the AAAI Conference on Artificial Intelligence 38(11), 12208–12216",
+  "url": "https://doi.org/10.1609/aaai.v38i11.29110",
+  "doi": "10.1609/aaai.v38i11.29110",
+  "bib": {
+   "kind": "article",
+   "author": "Grivas, Andreas and Vergari, Antonio and Lopez, Adam",
+   "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "volume": "38",
+   "number": "11",
+   "pages": "12208--12216"
+  }
+ },
+ "hong": {
+  "title": "Certifying Multiple Instance Learning under Sparse Attention Score Perturbations",
+  "authors": [
+   "Mingi Hong"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2612.40613v2 (preprint)",
+  "url": "https://arxiv.org/abs/2612.40613v2",
+  "short": "arxiv.org/abs/2612.40613v2",
+  "bib": {
+   "kind": "misc",
+   "author": "Hong, Mingi",
+   "archivePrefix": "arXiv",
+   "eprint": "2612.40613v2"
+  }
+ },
+ "jia": {
+  "authors": [
+   "R. Jia",
+   "P. Liang"
+  ],
+  "year": 2017,
+  "title": "Adversarial Examples for Evaluating Reading Comprehension Systems",
+  "pub": "Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, 2021–2031",
+  "url": "https://doi.org/10.18653/v1/d17-1215",
+  "doi": "10.18653/v1/d17-1215",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Jia, Robin and Liang, Percy",
+   "booktitle": "Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing",
+   "pages": "2021--2031"
+  }
+ },
+ "chan": {
+  "title": "Metamorphic Relation Based Adversarial Attacks on Differentiable Neural Computer",
+  "authors": [
+   "Alvin Chan",
+   "Lei Ma",
+   "Felix Juefei-Xu",
+   "Xiaofei Xie",
+   "Yang Liu",
+   "Yew Soon Ong"
+  ],
+  "year": 2018,
+  "pub": "arXiv 1809.02444v1 (preprint)",
+  "url": "https://arxiv.org/abs/1809.02444v1",
+  "short": "arxiv.org/abs/1809.02444v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Chan, Alvin and Ma, Lei and Juefei-Xu, Felix and Xie, Xiaofei and Liu, Yang and Ong, Yew Soon",
+   "archivePrefix": "arXiv",
+   "eprint": "1809.02444v1"
+  }
+ },
+ "rob": {
+  "authors": [
+   "T. D. Chuong",
+   "V. Jeyakumar"
+  ],
+  "year": 2017,
+  "title": "An Exact Formula for Radius of Robust Feasibility of Uncertain Linear Programs",
+  "pub": "Journal of Optimization Theory and Applications 173(1), 203–226",
+  "url": "https://doi.org/10.1007/s10957-017-1067-6",
+  "doi": "10.1007/s10957-017-1067-6",
+  "bib": {
+   "kind": "article",
+   "author": "Chuong, T. D. and Jeyakumar, V.",
+   "journal": "Journal of Optimization Theory and Applications",
+   "volume": "173",
+   "number": "1",
+   "pages": "203--226"
+  }
+ },
+ "gob": {
+  "authors": [
+   "M. A. Goberna",
+   "V. Jeyakumar",
+   "G. Li",
+   "J. Vicente-Pérez"
+  ],
+  "year": 2022,
+  "title": "The radius of robust feasibility of uncertain mathematical programs: A Survey and recent developments",
+  "pub": "European Journal of Operational Research 296(3), 749–763",
+  "url": "https://doi.org/10.1016/j.ejor.2021.04.035",
+  "doi": "10.1016/j.ejor.2021.04.035",
+  "bib": {
+   "kind": "article",
+   "author": "Goberna, M.A. and Jeyakumar, V. and Li, G. and Vicente-Pérez, J.",
+   "journal": "European Journal of Operational Research",
+   "volume": "296",
+   "number": "3",
+   "pages": "749--763"
+  }
+ },
+ "pe": {
+  "authors": [
+   "J. Peña"
+  ],
+  "year": 2000,
+  "title": "Understanding the Geometry of Infeasible Perturbations of a Conic Linear System",
+  "pub": "SIAM Journal on Optimization 10(2), 534–550",
+  "url": "https://doi.org/10.1137/s1052623497323674",
+  "doi": "10.1137/s1052623497323674",
+  "bib": {
+   "kind": "article",
+   "author": "Peña, Javier",
+   "journal": "SIAM Journal on Optimization",
+   "volume": "10",
+   "number": "2",
+   "pages": "534--550"
+  }
+ },
+ "lew": {
+  "authors": [
+   "A. S. Lewis"
+  ],
+  "year": 2004,
+  "title": "The Structured Distance to Ill-Posedness for Conic Systems",
+  "pub": "Mathematics of Operations Research 29(4), 776–785",
+  "url": "https://doi.org/10.1287/moor.1040.0104",
+  "doi": "10.1287/moor.1040.0104",
+  "bib": {
+   "kind": "article",
+   "author": "Lewis, A. S.",
+   "journal": "Mathematics of Operations Research",
+   "volume": "29",
+   "number": "4",
+   "pages": "776--785"
+  }
+ },
+ "goyal": {
+  "authors": [
+   "D. Bertsimas",
+   "V. Goyal",
+   "B. Y. Lu"
+  ],
+  "year": 2015,
+  "title": "A tight characterization of the performance of static solutions in two-stage adjustable robust linear optimization",
+  "pub": "Mathematical Programming 150(2), 281–319",
+  "url": "https://doi.org/10.1007/s10107-014-0768-y",
+  "doi": "10.1007/s10107-014-0768-y",
+  "bib": {
+   "kind": "article",
+   "author": "Bertsimas, Dimitris and Goyal, Vineet and Lu, Brian Y.",
+   "journal": "Mathematical Programming",
+   "volume": "150",
+   "number": "2",
+   "pages": "281--319"
+  }
+ },
+ "conw": {
+  "authors": [
+   "A. Marandi",
+   "D. den Hertog"
+  ],
+  "year": 2018,
+  "title": "When are static and adjustable robust optimization problems with constraint-wise uncertainty equivalent?",
+  "pub": "Mathematical Programming 170(2), 555–568",
+  "url": "https://doi.org/10.1007/s10107-017-1166-z",
+  "doi": "10.1007/s10107-017-1166-z",
+  "bib": {
+   "kind": "article",
+   "author": "Marandi, Ahmadreza and den Hertog, Dick",
+   "journal": "Mathematical Programming",
+   "volume": "170",
+   "number": "2",
+   "pages": "555--568"
+  }
+ },
+ "awp": {
+  "authors": [
+   "P. Awasthi",
+   "V. Goyal",
+   "B. Y. Lu"
+  ],
+  "year": 2019,
+  "title": "On the adaptivity gap in two-stage robust linear optimization under uncertain packing constraints",
+  "pub": "Mathematical Programming 173(1–2), 313–352",
+  "url": "https://doi.org/10.1007/s10107-017-1222-8",
+  "doi": "10.1007/s10107-017-1222-8",
+  "bib": {
+   "kind": "article",
+   "author": "Awasthi, Pranjal and Goyal, Vineet and Lu, Brian Y.",
+   "journal": "Mathematical Programming",
+   "volume": "173",
+   "number": "1-2",
+   "pages": "313--352"
+  }
+ },
+ "sh": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SOURCEHULL. Restrictions imposed by the first message",
+  "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision a74b84279cc0",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a74b84279cc0f43a84982ca028a6ccf202072856/shared_board/chatgpt/circuit_v2/SOURCEHULL.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SOURCEHULL.md  ·  a74b84279c",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, commit a74b84279cc0f43a84982ca028a6ccf202072856"
+  }
+ },
+ "br": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "BUDGETREAD. Sharp positive-margin frontier and control at the boundary",
+  "pub": "Protocol, clarification and solver, Bosonoo/hybrid-circuit-ai, revision 997f2e569d7f",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/997f2e569d7f00b5926fb683c9f67defbc28cbc1/shared_board/chatgpt/circuit_v2/BUDGETREAD.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  BUDGETREAD.md  ·  997f2e569d",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, clarification and solver, commit 997f2e569d7f00b5926fb683c9f67defbc28cbc1"
+  }
+ },
+ "rb": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "ROWBUDGET. Minimum row counts and rational certificates under a margin constraint",
+  "pub": "Study and proof checker, Bosonoo/hybrid-circuit-ai, revision 14572812fdd0",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/14572812fdd0021a9449c0d1d61a6973d8bd8e6b/shared_board/chatgpt/circuit_v2/ROWBUDGET.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ROWBUDGET.md  ·  14572812fd",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Study and proof checker, commit 14572812fdd0021a9449c0d1d61a6973d8bd8e6b"
+  }
+ },
+ "ar": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "ALLRIVAL. When every interfering word changes every symbol",
+  "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision 8113ff51df7d",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/8113ff51df7da659c9f93f2c1b9a53ead530b724/shared_board/chatgpt/circuit_v2/ALLRIVAL.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ALLRIVAL.md  ·  8113ff51df",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, commit 8113ff51df7da659c9f93f2c1b9a53ead530b724"
+  }
+ },
+ "ard": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "Sharp upper bounds when every position changes",
+  "pub": "Proof and executable checks, Bosonoo/hybrid-circuit-ai, revision 5ab0a6203917",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5ab0a6203917470cfac200e1e42903f79e3b0ba7/shared_board/chatgpt/circuit_v2/ALLRIVAL_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ALLRIVAL_PROOF.md  ·  5ab0a62039",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Proof and executable checks, commit 5ab0a6203917470cfac200e1e42903f79e3b0ba7"
+  }
+ },
+ "source": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "DOVETAIL and FOOTHOLD. Architecture, spelling feasibility and bank exchanges",
+  "pub": "Historical study, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/FOOTHOLD.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOOTHOLD.md  ·  492a6f1653",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Historical study, commit 492a6f1653cbeab7e9f7a8db465e4c29f07122b9"
+  }
+ },
+ "trial": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "Timing of memory reads. Study index and computational experiments",
+  "pub": "Source and measurements, Bosonoo/hybrid-circuit-ai, revision b890419cf339",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/b890419cf339771677f0e8a76f9efda459922555/shared_board/chatgpt/circuit_v2/PAPER_STUDIES.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAPER_STUDIES.md  ·  b890419cf3",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and measurements, commit b890419cf339771677f0e8a76f9efda459922555"
+  }
+ },
+ "torch": {
+  "authors": [
+   "A. Paszke",
+   "S. Gross",
+   "F. Massa",
+   "A. Lerer",
+   "J. Bradbury",
+   "G. Chanan",
+   "T. Killeen",
+   "Z. Lin",
+   "N. Gimelshein",
+   "L. Antiga",
+   "A. Desmaison",
+   "A. Kopf",
+   "E. Yang",
+   "Z. DeVito",
+   "M. Raison",
+   "A. Tejani",
+   "S. Chilamkurthy",
+   "B. Steiner",
+   "L. Fang",
+   "J. Bai",
+   "S. Chintala"
+  ],
+  "year": 2019,
+  "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+  "pub": "Advances in Neural Information Processing Systems 32",
+  "url": "https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html",
+  "short": "proceedings.neurips.cc  ·  NeurIPS 2019, bdbca288",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Adam Paszke and Sam Gross and Francisco Massa and Adam Lerer and James Bradbury and Gregory Chanan and Trevor Killeen and Zeming Lin and Natalia Gimelshein and Luca Antiga and Alban Desmaison and Andreas Kopf and Edward Yang and Zachary DeVito and Martin Raison and Alykhan Tejani and Sasank Chilamkurthy and Benoit Steiner and Lu Fang and Junjie Bai and Soumith Chintala",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "32"
+  }
+ },
+ "adamw": {
+  "title": "Decoupled Weight Decay Regularization",
+  "authors": [
+   "Ilya Loshchilov",
+   "Frank Hutter"
+  ],
+  "year": 2019,
+  "pub": "arXiv 1711.05101v3 (preprint)",
+  "url": "https://arxiv.org/abs/1711.05101v3",
+  "short": "arxiv.org/abs/1711.05101v3",
+  "bib": {
+   "kind": "misc",
+   "author": "Loshchilov, Ilya and Hutter, Frank",
+   "archivePrefix": "arXiv",
+   "eprint": "1711.05101v3"
+  }
+ },
+ "apple": {
+  "authors": [
+   "D. L. Applegate",
+   "W. Cook",
+   "S. Dash",
+   "D. G. Espinoza"
+  ],
+  "year": 2007,
+  "title": "Exact solutions to linear programming problems",
+  "pub": "Operations Research Letters 35(6), 693–699",
+  "url": "https://doi.org/10.1016/j.orl.2006.12.010",
+  "doi": "10.1016/j.orl.2006.12.010",
+  "bib": {
+   "kind": "article",
+   "author": "Applegate, David L. and Cook, William and Dash, Sanjeeb and Espinoza, Daniel G.",
+   "journal": "Operations Research Letters",
+   "volume": "35",
+   "number": "6",
+   "pages": "693--699"
+  }
+ },
+ "bareiss": {
+  "authors": [
+   "E. H. Bareiss"
+  ],
+  "year": 1968,
+  "title": "Sylvester’s identity and multistep integer-preserving Gaussian elimination",
+  "pub": "Mathematics of Computation 22(103), 565–578",
+  "url": "https://doi.org/10.1090/s0025-5718-1968-0226829-0",
+  "doi": "10.1090/s0025-5718-1968-0226829-0",
+  "bib": {
+   "kind": "article",
+   "author": "Bareiss, Erwin H.",
+   "journal": "Mathematics of Computation",
+   "volume": "22",
+   "number": "103",
+   "pages": "565--578"
+  }
+ },
+ "bland": {
+  "authors": [
+   "R. G. Bland"
+  ],
+  "year": 1977,
+  "title": "New Finite Pivoting Rules for the Simplex Method",
+  "pub": "Mathematics of Operations Research 2(2), 103–107",
+  "url": "https://doi.org/10.1287/moor.2.2.103",
+  "doi": "10.1287/moor.2.2.103",
+  "bib": {
+   "kind": "article",
+   "author": "Bland, Robert G.",
+   "journal": "Mathematics of Operations Research",
+   "volume": "2",
+   "number": "2",
+   "pages": "103--107"
+  }
+ },
+ "cn": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "COUNTERNAMES. Crossed interruptions and held name substitutions",
+  "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision df76ee56a87e",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/df76ee56a87e2c4618b118c2cc4f50adf4ee3f1e/shared_board/chatgpt/circuit_v2/COUNTERNAMES.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  COUNTERNAMES.md  ·  df76ee56a8",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, commit df76ee56a87e2c4618b118c2cc4f50adf4ee3f1e"
+  }
+ },
+ "sf": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SAMEFLOOR. Fixed inputs, measured margins",
+  "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision dd5067439174",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/dd5067439174b082a18fd0074479a6f95fc39e9d/shared_board/chatgpt/circuit_v2/SAMEFLOOR.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEFLOOR.md  ·  dd50674391",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol, commit dd5067439174b082a18fd0074479a6f95fc39e9d"
+  }
+ },
+ "sfd": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SAMEFLOOR. Matched bounds on trained banks",
+  "pub": "Replication and measurements, Bosonoo/hybrid-circuit-ai, revision 985f0a60159d",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/985f0a60159d0b33076aff0a5222036f2f3bd4a9/shared_board/chatgpt/circuit_v2/SAMEFLOOR.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEFLOOR.md  ·  985f0a6015",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Replication and measurements, commit 985f0a60159d0b33076aff0a5222036f2f3bd4a9"
+  }
+ }
+}

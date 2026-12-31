@@ -1,0 +1,1125 @@
+{
+ "trans": {
+  "authors": [
+   "P. Diaconis",
+   "M. Shahshahani"
+  ],
+  "year": 1981,
+  "title": "Generating a random permutation with random transpositions",
+  "pub": "Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete 57(2), 159–179",
+  "url": "https://doi.org/10.1007/bf00535487",
+  "doi": "10.1007/bf00535487",
+  "bib": {
+   "kind": "article",
+   "author": "Diaconis, Persi and Shahshahani, Mehrdad",
+   "journal": "Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete",
+   "volume": "57",
+   "number": "2",
+   "pages": "159--179"
+  }
+ },
+ "mix": {
+  "title": "Markov Chains and Mixing Times",
+  "authors": [
+   "D. A. Levin",
+   "Y. Peres"
+  ],
+  "year": 2017,
+  "pub": "American Mathematical Society, 2nd ed., with contributions by E. L. Wilmer",
+  "url": "https://doi.org/10.1090/mbk/107",
+  "doi": "10.1090/mbk/107",
+  "bib": {
+   "kind": "book",
+   "author": "Levin, David A. and Peres, Yuval",
+   "edition": "2",
+   "publisher": "American Mathematical Society",
+   "note": "With contributions by Elizabeth L. Wilmer"
+  }
+ },
+ "phase": {
+  "authors": [
+   "N. Berestycki",
+   "R. Durrett"
+  ],
+  "year": 2006,
+  "title": "A phase transition in the random transposition random walk",
+  "pub": "Probability Theory and Related Fields 136(2), 203–233",
+  "url": "https://doi.org/10.1007/s00440-005-0479-7",
+  "doi": "10.1007/s00440-005-0479-7",
+  "bib": {
+   "kind": "article",
+   "author": "Berestycki, Nathanaël and Durrett, Rick",
+   "journal": "Probability Theory and Related Fields",
+   "volume": "136",
+   "number": "2",
+   "pages": "203--233"
+  }
+ },
+ "team": {
+  "authors": [
+   "A. Nayyar",
+   "A. Mahajan",
+   "D. Teneketzis"
+  ],
+  "year": 2013,
+  "title": "Decentralized Stochastic Control with Partial History Sharing: A Common Information Approach",
+  "pub": "IEEE Transactions on Automatic Control 58(7), 1644–1658",
+  "url": "https://doi.org/10.1109/tac.2013.2239000",
+  "doi": "10.1109/tac.2013.2239000",
+  "bib": {
+   "kind": "article",
+   "author": "Nayyar, Ashutosh and Mahajan, Aditya and Teneketzis, Demosthenis",
+   "journal": "IEEE Transactions on Automatic Control",
+   "volume": "58",
+   "number": "7",
+   "pages": "1644--1658"
+  }
+ },
+ "bruss": {
+  "authors": [
+   "F. T. Bruss"
+  ],
+  "year": 2000,
+  "title": "Sum the odds to one and stop",
+  "pub": "The Annals of Probability 28(3), 1384–1391",
+  "url": "https://doi.org/10.1214/aop/1019160340",
+  "doi": "10.1214/aop/1019160340",
+  "bib": {
+   "kind": "article",
+   "author": "Bruss, F. Thomas",
+   "journal": "The Annals of Probability",
+   "volume": "28",
+   "number": "3",
+   "pages": "1384--1391"
+  }
+ },
+ "tamaki": {
+  "authors": [
+   "M. Tamaki"
+  ],
+  "year": 2010,
+  "title": "Sum the Multiplicative Odds to One and Stop",
+  "pub": "Journal of Applied Probability 47(03), 761–777",
+  "url": "https://doi.org/10.1017/s0021900200007051",
+  "doi": "10.1017/s0021900200007051",
+  "bib": {
+   "kind": "article",
+   "author": "Tamaki, Mitsushi",
+   "journal": "Journal of Applied Probability",
+   "volume": "47",
+   "number": "03",
+   "pages": "761--777"
+  }
+ },
+ "grau": {
+  "authors": [
+   "J. M. Grau Ribas"
+  ],
+  "year": 2020,
+  "title": "An extension of the Last-Success-Problem",
+  "pub": "Statistics & Probability Letters 156, 108591",
+  "url": "https://doi.org/10.1016/j.spl.2019.108591",
+  "doi": "10.1016/j.spl.2019.108591",
+  "bib": {
+   "kind": "article",
+   "author": "Grau Ribas, J. M.",
+   "journal": "Statistics & Probability Letters",
+   "volume": "156",
+   "pages": "108591"
+  }
+ },
+ "yosh": {
+  "title": "The Last Success Problem with Samples",
+  "authors": [
+   "T. Yoshinaga",
+   "Y. Kawase"
+  ],
+  "year": 2024,
+  "pub": "32nd Annual European Symposium on Algorithms, LIPIcs 308, 105:1–105:15",
+  "doi": "10.4230/LIPIcs.ESA.2024.105",
+  "url": "https://doi.org/10.4230/LIPIcs.ESA.2024.105",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Yoshinaga, Toru and Kawase, Yasushi",
+   "booktitle": "32nd Annual European Symposium on Algorithms",
+   "series": "LIPIcs",
+   "volume": "308",
+   "pages": "105:1--105:15"
+  }
+ },
+ "ferg": {
+  "title": "Optimal Stopping and Applications. Chapter 5. Monotone stopping rule problems",
+  "authors": [
+   "T. S. Ferguson"
+  ],
+  "year": "n.d.",
+  "pub": "University of California, Los Angeles, lecture notes, §5.2",
+  "url": "https://www.math.ucla.edu/~tom/Stopping/sr5.pdf",
+  "bib": {
+   "kind": "misc",
+   "author": "Ferguson, Thomas S.",
+   "howpublished": "University of California, Los Angeles, lecture notes, chapter 5"
+  }
+ },
+ "small": {
+  "authors": [
+   "B. Hammer",
+   "P. Tiňo"
+  ],
+  "year": 2003,
+  "title": "Recurrent Neural Networks with Small Weights Implement Definite Memory Machines",
+  "pub": "Neural Computation 15(8), 1897–1929",
+  "url": "https://doi.org/10.1162/08997660360675080",
+  "doi": "10.1162/08997660360675080",
+  "bib": {
+   "kind": "article",
+   "author": "Hammer, Barbara and Tiňo, Peter",
+   "journal": "Neural Computation",
+   "volume": "15",
+   "number": "8",
+   "pages": "1897--1929"
+  }
+ },
+ "stable": {
+  "title": "Stable Recurrent Models",
+  "year": 2019,
+  "pub": "International Conference on Learning Representations",
+  "url": "https://openreview.net/forum?id=Hygxb2CqKm",
+  "authors": [
+   "J. Miller",
+   "M. Hardt"
+  ],
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Miller, John and Hardt, Moritz",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ },
+ "comm": {
+  "authors": [
+   "S. Sukhbaatar",
+   "A. Szlam",
+   "R. Fergus"
+  ],
+  "year": 2016,
+  "title": "Learning Multiagent Communication with Backpropagation",
+  "pub": "Advances in Neural Information Processing Systems 29",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/55b1927fdafef39c48e5b73b5d61ea60-Abstract.html",
+  "short": "proceedings.neurips.cc  ·  NeurIPS 2016, 55b1927f",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Sukhbaatar, Sainbayar and Szlam, Arthur and Fergus, Rob",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "29"
+  }
+ },
+ "swarm": {
+  "authors": [
+   "M. Hüttenrauch",
+   "A. Šošić",
+   "G. Neumann"
+  ],
+  "year": 2019,
+  "title": "Deep Reinforcement Learning for Swarm Systems",
+  "pub": "Journal of Machine Learning Research 20(54), 1–31",
+  "url": "https://jmlr.org/papers/v20/18-476.html",
+  "bib": {
+   "kind": "article",
+   "author": "Hüttenrauch, Maximilian and Šošić, Adrian and Neumann, Gerhard",
+   "journal": "Journal of Machine Learning Research",
+   "volume": "20",
+   "number": "54",
+   "pages": "1--31"
+  }
+ },
+ "cardinal": {
+  "authors": [
+   "S. Zhang",
+   "L. Xie"
+  ],
+  "year": 2020,
+  "title": "Improving Attention Mechanism in Graph Neural Networks via Cardinality Preservation",
+  "pub": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence, 1395–1402",
+  "url": "https://doi.org/10.24963/ijcai.2020/194",
+  "doi": "10.24963/ijcai.2020/194",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zhang, Shuo and Xie, Lei",
+   "booktitle": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence",
+   "pages": "1395--1402"
+  }
+ },
+ "deep": {
+  "authors": [
+   "M. Zaheer",
+   "S. Kottur",
+   "S. Ravanbakhsh",
+   "B. Póczos",
+   "R. Salakhutdinov",
+   "A. J. Smola"
+  ],
+  "year": 2017,
+  "title": "Deep Sets",
+  "pub": "Advances in Neural Information Processing Systems 30",
+  "url": "https://papers.neurips.cc/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html",
+  "short": "papers.neurips.cc  ·  2017  ·  Deep Sets",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zaheer, Manzil and Kottur, Satwik and Ravanbakhsh, Siamak and Póczos, Barnabás and Salakhutdinov, Ruslan and Smola, Alexander J.",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": 30
+  }
+ },
+ "xu": {
+  "authors": [
+   "K. Xu",
+   "W. Hu",
+   "J. Leskovec",
+   "S. Jegelka"
+  ],
+  "year": 2019,
+  "title": "How Powerful are Graph Neural Networks?",
+  "pub": "International Conference on Learning Representations",
+  "url": "https://openreview.net/pdf?id=ryGs6iA5Km",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Xu, Keyulu and Hu, Weihua and Leskovec, Jure and Jegelka, Stefanie",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ },
+ "yeh": {
+  "authors": [
+   "G. Yehudai",
+   "E. Fetaya",
+   "E. Meirom",
+   "G. Chechik",
+   "H. Maron"
+  ],
+  "year": 2021,
+  "title": "From Local Structures to Size Generalization in Graph Neural Networks",
+  "pub": "Proceedings of the 38th International Conference on Machine Learning, PMLR 139, 11975–11986",
+  "url": "https://proceedings.mlr.press/v139/yehudai21a.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Yehudai, Gilad and Fetaya, Ethan and Meirom, Eli and Chechik, Gal and Maron, Haggai",
+   "booktitle": "Proceedings of the 38th International Conference on Machine Learning",
+   "volume": "139",
+   "series": "PMLR",
+   "pages": "11975--11986"
+  }
+ },
+ "hahn": {
+  "authors": [
+   "M. Hahn"
+  ],
+  "year": 2020,
+  "title": "Theoretical Limitations of Self-Attention in Neural Sequence Models",
+  "pub": "Transactions of the Association for Computational Linguistics 8, 156–171",
+  "url": "https://doi.org/10.1162/tacl_a_00306",
+  "doi": "10.1162/tacl_a_00306",
+  "bib": {
+   "kind": "article",
+   "author": "Hahn, Michael",
+   "journal": "Transactions of the Association for Computational Linguistics",
+   "volume": "8",
+   "pages": "156--171"
+  }
+ },
+ "dym": {
+  "authors": [
+   "Y. Davidson",
+   "N. Dym"
+  ],
+  "year": 2025,
+  "title": "On the Hölder Stability of Multiset and Graph Neural Networks",
+  "pub": "International Conference on Learning Representations",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/89d0d5c2f720921df93bbb8fef514571-Abstract-Conference.html",
+  "short": "proceedings.iclr.cc  ·  ICLR 2025, 89d0d5c2",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Davidson, Yair and Dym, Nadav",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ },
+ "kim": {
+  "authors": [
+   "N. Kim",
+   "S. Schuster"
+  ],
+  "year": 2023,
+  "title": "Entity Tracking in Language Models",
+  "pub": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 3835–3855",
+  "url": "https://doi.org/10.18653/v1/2023.acl-long.213",
+  "doi": "10.18653/v1/2023.acl-long.213",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Kim, Najoung and Schuster, Sebastian",
+   "booktitle": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "pages": "3835--3855"
+  }
+ },
+ "scan": {
+  "title": "Length-Independent State Tracking Under a Parallel Scan",
+  "authors": [
+   "Julien Brandoit",
+   "Arthur Fyon",
+   "Thomas Braipson",
+   "Tom Clara",
+   "Florent De Geeter",
+   "Pierre Sacré",
+   "Damien Ernst",
+   "Guillaume Drion"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2609.32447v1 (preprint)",
+  "url": "https://arxiv.org/abs/2609.32447v1",
+  "short": "arxiv.org/abs/2609.32447v1",
+  "bib": {
+   "kind": "misc",
+   "author": "Brandoit, Julien and Fyon, Arthur and Braipson, Thomas and Clara, Tom and De Geeter, Florent and Sacré, Pierre and Ernst, Damien and Drion, Guillaume",
+   "archivePrefix": "arXiv",
+   "eprint": "2609.32447v1"
+  }
+ },
+ "li": {
+  "authors": [
+   "B. Z. Li",
+   "Z. C. Guo",
+   "J. Andreas"
+  ],
+  "year": 2025,
+  "title": "(How) Do Language Models Track State?",
+  "pub": "Proceedings of the 42nd International Conference on Machine Learning, PMLR 267, 34429–34452",
+  "url": "https://proceedings.mlr.press/v267/li25r.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Li, Belinda Z. and Guo, Zifan Carl and Andreas, Jacob",
+   "booktitle": "Proceedings of the 42nd International Conference on Machine Learning",
+   "volume": "267",
+   "series": "PMLR",
+   "pages": "34429--34452"
+  }
+ },
+ "bal": {
+  "authors": [
+   "K. H. Brodersen",
+   "C. S. Ong",
+   "K. E. Stephan",
+   "J. M. Buhmann"
+  ],
+  "year": 2010,
+  "title": "The Balanced Accuracy and Its Posterior Distribution",
+  "pub": "2010 20th International Conference on Pattern Recognition, 3121–3124",
+  "url": "https://doi.org/10.1109/icpr.2010.764",
+  "doi": "10.1109/icpr.2010.764",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Brodersen, Kay Henning and Ong, Cheng Soon and Stephan, Klaas Enno and Buhmann, Joachim M.",
+   "booktitle": "2010 20th International Conference on Pattern Recognition",
+   "pages": "3121--3124"
+  }
+ },
+ "patch": {
+  "title": "How to use and interpret activation patching",
+  "authors": [
+   "Stefan Heimersheim",
+   "Neel Nanda"
+  ],
+  "year": 2024,
+  "pub": "arXiv 2404.15255 (preprint)",
+  "url": "https://arxiv.org/abs/2404.15255",
+  "short": "arxiv.org/abs/2404.15255",
+  "bib": {
+   "kind": "misc",
+   "author": "Heimersheim, Stefan and Nanda, Neel",
+   "archivePrefix": "arXiv",
+   "eprint": "2404.15255"
+  }
+ },
+ "zhang": {
+  "title": "Towards Best Practices of Activation Patching in Language Models: Metrics and Methods",
+  "authors": [
+   "Fred Zhang",
+   "Neel Nanda"
+  ],
+  "year": 2023,
+  "pub": "arXiv 2309.16042 (preprint)",
+  "url": "https://arxiv.org/abs/2309.16042",
+  "short": "arxiv.org/abs/2309.16042",
+  "bib": {
+   "kind": "misc",
+   "author": "Zhang, Fred and Nanda, Neel",
+   "archivePrefix": "arXiv",
+   "eprint": "2309.16042"
+  }
+ },
+ "geiger": {
+  "title": "Inducing Causal Structure for Interpretable Neural Networks",
+  "authors": [
+   "Atticus Geiger",
+   "Zhengxuan Wu",
+   "Hanson Lu",
+   "Josh Rozner",
+   "Elisa Kreiss",
+   "Thomas Icard",
+   "Noah Goodman",
+   "Christopher Potts"
+  ],
+  "year": 2022,
+  "pub": "Proceedings of the 39th International Conference on Machine Learning, PMLR 162, 7324–7338",
+  "url": "https://proceedings.mlr.press/v162/geiger22a.html",
+  "short": "proceedings.mlr.press/v162/geiger22a.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Geiger, Atticus and Wu, Zhengxuan and Lu, Hanson and Rozner, Josh and Kreiss, Elisa and Icard, Thomas and Goodman, Noah and Potts, Christopher",
+   "booktitle": "Proceedings of the 39th International Conference on Machine Learning",
+   "pages": "7324--7338",
+   "volume": "162",
+   "series": "Proceedings of Machine Learning Research",
+   "publisher": "PMLR"
+  }
+ },
+ "rump": {
+  "authors": [
+   "S. M. Rump"
+  ],
+  "year": 2010,
+  "title": "Verification methods: Rigorous results using floating-point arithmetic",
+  "pub": "Acta Numerica 19, 287–449",
+  "url": "https://doi.org/10.1017/s096249291000005x",
+  "doi": "10.1017/s096249291000005x",
+  "bib": {
+   "kind": "article",
+   "author": "Rump, Siegfried M.",
+   "journal": "Acta Numerica",
+   "volume": "19",
+   "pages": "287--449"
+  }
+ },
+ "tuck": {
+  "authors": [
+   "W. Tucker"
+  ],
+  "year": 2011,
+  "title": "Validated Numerics: A Short Introduction to Rigorous Computations",
+  "pub": "Princeton University Press",
+  "url": "https://doi.org/10.1515/9781400838974",
+  "doi": "10.1515/9781400838974",
+  "bib": {
+   "kind": "book",
+   "author": "Tucker, Warwick",
+   "publisher": "Princeton University Press"
+  }
+ },
+ "mtm": {
+  "authors": [
+   "K. Makino",
+   "M. Berz"
+  ],
+  "year": 2003,
+  "title": "Taylor models and other validated functional inclusion methods",
+  "pub": "International Journal of Pure and Applied Mathematics 6(3), 239–312",
+  "url": "https://www.ijpam.eu/contents/2003-6-3/1/1.pdf",
+  "bib": {
+   "kind": "article",
+   "author": "Makino, Kyoko and Berz, Martin",
+   "journal": "International Journal of Pure and Applied Mathematics",
+   "volume": "6",
+   "number": "3",
+   "pages": "239--312"
+  }
+ },
+ "torch": {
+  "authors": [
+   "A. Paszke",
+   "S. Gross",
+   "F. Massa",
+   "A. Lerer",
+   "J. Bradbury",
+   "G. Chanan",
+   "T. Killeen",
+   "Z. Lin",
+   "N. Gimelshein",
+   "L. Antiga",
+   "A. Desmaison",
+   "A. Kopf",
+   "E. Yang",
+   "Z. DeVito",
+   "M. Raison",
+   "A. Tejani",
+   "S. Chilamkurthy",
+   "B. Steiner",
+   "L. Fang",
+   "J. Bai",
+   "S. Chintala"
+  ],
+  "year": 2019,
+  "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+  "pub": "Advances in Neural Information Processing Systems 32",
+  "url": "https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html",
+  "short": "proceedings.neurips.cc  ·  NeurIPS 2019, bdbca288",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Adam Paszke and Sam Gross and Francisco Massa and Adam Lerer and James Bradbury and Gregory Chanan and Trevor Killeen and Zeming Lin and Natalia Gimelshein and Luca Antiga and Alban Desmaison and Andreas Kopf and Edward Yang and Zachary DeVito and Martin Raison and Alykhan Tejani and Sasank Chilamkurthy and Benoit Steiner and Lu Fang and Junjie Bai and Soumith Chintala",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "32"
+  }
+ },
+ "adam": {
+  "authors": [
+   "D. P. Kingma",
+   "J. Ba"
+  ],
+  "year": 2015,
+  "title": "Adam: A Method for Stochastic Optimization",
+  "pub": "International Conference on Learning Representations",
+  "url": "https://arxiv.org/abs/1412.6980",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Kingma, Diederik P. and Ba, Jimmy",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ },
+ "cho": {
+  "authors": [
+   "K. Cho",
+   "B. van Merrienboer",
+   "C. Gulcehre",
+   "D. Bahdanau",
+   "F. Bougares",
+   "H. Schwenk",
+   "Y. Bengio"
+  ],
+  "year": 2014,
+  "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+  "pub": "Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), 1724–1734",
+  "url": "https://doi.org/10.3115/v1/d14-1179",
+  "doi": "10.3115/v1/d14-1179",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Cho, Kyunghyun and van Merrienboer, Bart and Gulcehre, Caglar and Bahdanau, Dzmitry and Bougares, Fethi and Schwenk, Holger and Bengio, Yoshua",
+   "booktitle": "Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "pages": "1724--1734"
+  }
+ },
+ "swap": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. Registration of the exchange and size studies",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 6624d91322a8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/6624d91322a8327abc3e0cfb218775cfd19c6d10/shared_board/chatgpt/circuit_v2/PAIRWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE.md  ·  6624d91322",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 6624d91322a8327abc3e0cfb218775cfd19c6d10"
+  }
+ },
+ "fly": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "FLYSTITCH. Training and interventions on shared local cells",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 57aeec13e6dd",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/57aeec13e6ddacb2cc23d639d92f2e395c5e4a0f/shared_board/chatgpt/circuit_v2/FLYSTITCH.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FLYSTITCH.md  ·  57aeec13e6",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 57aeec13e6ddacb2cc23d639d92f2e395c5e4a0f"
+  }
+ },
+ "mass": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "MASSWIRE. Finite and unbounded-population certificates",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 8ed90093771c",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/8ed90093771c227a9444481361a17890b16a216d/shared_board/chatgpt/circuit_v2/MASSWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  MASSWIRE.md  ·  8ed9009377",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 8ed90093771c227a9444481361a17890b16a216d"
+  }
+ },
+ "mid": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "MIDWIRE. Intervention protocol for the new starts",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 8ed90093771c",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/8ed90093771c227a9444481361a17890b16a216d/shared_board/chatgpt/circuit_v2/MIDWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  MIDWIRE.md  ·  8ed9009377",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 8ed90093771c227a9444481361a17890b16a216d"
+  }
+ },
+ "midRep": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "MIDWIRE. Replication on twelve additional paired starts",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 736ccb034131",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/736ccb0341314c780e50b1deb858f020fa556759/shared_board/chatgpt/circuit_v2/MIDWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  MIDWIRE.md  ·  736ccb0341",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 736ccb0341314c780e50b1deb858f020fa556759"
+  }
+ },
+ "tide": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TIDEWAY. Rare movement and specification for a full population sweep",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 97d5d3b45c7c",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/97d5d3b45c7cb17386c0fe4ea79a2bcea0c4e3d2/shared_board/chatgpt/circuit_v2/TIDEWAY.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TIDEWAY.md  ·  97d5d3b45c",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 97d5d3b45c7cb17386c0fe4ea79a2bcea0c4e3d2"
+  }
+ },
+ "rare": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TIDEWAY. Success conditional on actual movement",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 2dcba7d84840",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/2dcba7d8484071131698c0719c493cb746bfa5b5/shared_board/chatgpt/circuit_v2/TIDEWAY.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TIDEWAY.md  ·  2dcba7d848",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 2dcba7d8484071131698c0719c493cb746bfa5b5"
+  }
+ },
+ "slope": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TIDEWAY. Supplement and the stopped searches",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 2dcba7d84840",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/2dcba7d8484071131698c0719c493cb746bfa5b5/shared_board/chatgpt/circuit_v2/TIDEWAY_SUPPLEMENT.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TIDEWAY_SUPPLEMENT.md  ·  2dcba7d848",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 2dcba7d8484071131698c0719c493cb746bfa5b5"
+  }
+ },
+ "fix": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "FIXWIRE. The cost of also getting the earlier decisions right",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 57aac86e17b8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/57aac86e17b85205cc26be5cd074c9c1205ace2c/shared_board/chatgpt/circuit_v2/FIXWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FIXWIRE.md  ·  57aac86e17",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 57aac86e17b85205cc26be5cd074c9c1205ace2c"
+  }
+ },
+ "wake": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "WAKEWIRE. The first correction that distinguishes the last answer from the whole history",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 161e644748ac",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/161e644748ac85d2d5d45bd2c5e85560fdcf715a/shared_board/chatgpt/circuit_v2/WAKEWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  WAKEWIRE.md  ·  161e644748",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 161e644748ac85d2d5d45bd2c5e85560fdcf715a"
+  }
+ },
+ "corr": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "WAKEWIRE. Counterexample to mandatory first priority",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision c517756abfaf",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/c517756abfafc0fd6c2e7096dcac8c6a27c0debd/shared_board/chatgpt/circuit_v2/WAKEWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  WAKEWIRE.md  ·  c517756abf",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit c517756abfafc0fd6c2e7096dcac8c6a27c0debd"
+  }
+ },
+ "second": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SECONDWIRE. Choosing the first or second exchange in a causal priority problem",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 1849d5373bb6",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/1849d5373bb6335aa80dd9142fdc3b6490571acd/shared_board/chatgpt/circuit_v2/SECONDWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SECONDWIRE.md  ·  1849d5373b",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 1849d5373bb6335aa80dd9142fdc3b6490571acd"
+  }
+ },
+ "shoal": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SHOALWIRE. A uniform error bound and growing horizons",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 1849d5373bb6",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/1849d5373bb6335aa80dd9142fdc3b6490571acd/shared_board/chatgpt/circuit_v2/SHOALWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SHOALWIRE.md  ·  1849d5373b",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 1849d5373bb6335aa80dd9142fdc3b6490571acd"
+  }
+ },
+ "noise": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. Noisy mixture exchange, local decisions and global ranking",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 5f9a351f397b",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5f9a351f397b8694f5a8541ad49893a4595fe794/shared_board/chatgpt/circuit_v2/PAIRWIRE_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE_PROOF.md  ·  5f9a351f39",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 5f9a351f397b8694f5a8541ad49893a4595fe794"
+  }
+ },
+ "smooth": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SMOOTHWIRE. Score exponents and exact enumeration",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 7533a1696051",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7533a169605164fdac9a7b3f9020645523396952/shared_board/chatgpt/circuit_v2/SMOOTHWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SMOOTHWIRE.md  ·  7533a16960",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 7533a169605164fdac9a7b3f9020645523396952"
+  }
+ },
+ "dove": {
+  "authors": [
+   "M. Ciucu"
+  ],
+  "year": 1998,
+  "title": "No-feedback card guessing for dovetail shuffles",
+  "pub": "The Annals of Applied Probability 8(4), 1251–1269",
+  "url": "https://doi.org/10.1214/aoap/1028903379",
+  "doi": "10.1214/aoap/1028903379",
+  "bib": {
+   "kind": "article",
+   "author": "Ciucu, Mihai",
+   "journal": "The Annals of Applied Probability",
+   "volume": "8",
+   "number": "4",
+   "pages": "1251--1269"
+  }
+ },
+ "people": {
+  "title": "No Feedback Card Guessing for Top to Random Shuffles",
+  "authors": [
+   "L. Pehlivan"
+  ],
+  "year": 2010,
+  "pub": "arXiv 1006.1321 (preprint)",
+  "url": "https://arxiv.org/abs/1006.1321",
+  "bib": {
+   "kind": "misc",
+   "author": "Pehlivan, Lerna",
+   "archivePrefix": "arXiv",
+   "eprint": "1006.1321"
+  }
+ },
+ "ill": {
+  "authors": [
+   "A. Makelov",
+   "G. Lange",
+   "A. Geiger",
+   "N. Nanda"
+  ],
+  "year": 2024,
+  "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
+  "pub": "International Conference on Learning Representations",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/70b8505ac79e3e131756f793cd80eb8d-Abstract-Conference.html",
+  "short": "proceedings.iclr.cc  ·  ICLR 2024, 70b8505a",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Makelov, Aleksandar and Lange, Georg and Geiger, Atticus and Nanda, Neel",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ },
+ "rank": {
+  "authors": [
+   "P. Colombo",
+   "N. Noiry",
+   "E. Irurozki",
+   "S. Clémençon"
+  ],
+  "year": 2022,
+  "title": "What Are the Best Systems? New Perspectives on NLP Benchmarking",
+  "pub": "Advances in Neural Information Processing Systems 35, 26915–26932",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ac4920f4085b5662133dd751493946a6-Abstract-Conference.html",
+  "doi": "10.52202/068431-1951",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Colombo, Pierre and Noiry, Nathan and Irurozki, Ekhine and Clémençon, Stephan",
+   "booktitle": "Advances in Neural Information Processing Systems 35",
+   "pages": "26915--26932"
+  },
+  "short": "proceedings.neurips.cc  ·  NeurIPS 2022, ac4920f4"
+ },
+ "keel": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "KEELWIRE. The sparse limit after disjointness fails",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 18c7bed36332",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/18c7bed36332202eb86fac68951858b7953f3107/shared_board/chatgpt/circuit_v2/KEELWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  KEELWIRE.md  ·  18c7bed363",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 18c7bed36332202eb86fac68951858b7953f3107"
+  }
+ },
+ "weigh": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "WEIGHWIRE. Who benefits when one communication tick is changed?",
+  "pub": "Protocol and training program, Bosonoo/hybrid-circuit-ai, revision ff486ef4ece9",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/ff486ef4ece95fc571f906ebc6f17b3ae9867a61/shared_board/chatgpt/circuit_v2/WEIGHWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  WEIGHWIRE.md  ·  ff486ef4ec",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Protocol and training program, commit ff486ef4ece95fc571f906ebc6f17b3ae9867a61"
+  }
+ },
+ "weighgrade": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "WEIGHWIRE. Scoring and the earlier contrasts",
+  "pub": "Evaluation program before scoring, Bosonoo/hybrid-circuit-ai, revision 4ed0478caef2",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/4ed0478caef2223910b78f66bf6ede7eafb01d90/shared_board/chatgpt/circuit_v2/weighwire_grade.py",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  weighwire_grade.py  ·  4ed0478cae",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Evaluation program before scoring, commit 4ed0478caef2223910b78f66bf6ede7eafb01d90"
+  }
+ },
+ "seq": {
+  "authors": [
+   "F. T. Bruss",
+   "D. Paindaveine"
+  ],
+  "year": 2000,
+  "title": "Selecting a sequence of last successes in independent trials",
+  "pub": "Journal of Applied Probability 37(2), 389–399",
+  "url": "https://doi.org/10.1239/jap/1014842544",
+  "doi": "10.1239/jap/1014842544",
+  "bib": {
+   "kind": "article",
+   "author": "Bruss, F. Thomas and Paindaveine, Davy",
+   "journal": "Journal of Applied Probability",
+   "volume": "37",
+   "number": "2",
+   "pages": "389--399"
+  }
+ },
+ "bay": {
+  "authors": [
+   "L. Bayón",
+   "P. Fortuny Ayuso",
+   "J. M. Grau",
+   "A. M. Oller-Marcén",
+   "M. M. Ruiz"
+  ],
+  "year": 2023,
+  "title": "A New Method for Computing Asymptotic Results in Optimal Stopping Problems",
+  "pub": "Bulletin of the Malaysian Mathematical Sciences Society 46(1), article 46",
+  "url": "https://doi.org/10.1007/s40840-022-01436-4",
+  "doi": "10.1007/s40840-022-01436-4",
+  "bib": {
+   "kind": "article",
+   "author": "Bayón, L. and Fortuny Ayuso, P. and Grau, J. M. and Oller-Marcén, A. M. and Ruiz, M. M.",
+   "journal": "Bulletin of the Malaysian Mathematical Sciences Society",
+   "volume": "46",
+   "number": "1",
+   "eid": "46"
+  }
+ },
+ "odds": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "ODDSWIRE. Exactly when does the second pivot have two windows?",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 69af892fc491",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/69af892fc49101b0efb4ba65578eafaacd965246/shared_board/chatgpt/circuit_v2/ODDSWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  ODDSWIRE.md  ·  69af892fc4",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 69af892fc49101b0efb4ba65578eafaacd965246"
+  }
+ },
+ "gain": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PIVOTGAIN. How much does keeping both pivots matter?",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 69af892fc491",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/69af892fc49101b0efb4ba65578eafaacd965246/shared_board/chatgpt/circuit_v2/PIVOTGAIN.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PIVOTGAIN.md  ·  69af892fc4",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 69af892fc49101b0efb4ba65578eafaacd965246"
+  }
+ },
+ "tilt": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTWIRE. Varying the execution probability",
+  "pub": "Secondary protocol and earlier contrasts, Bosonoo/hybrid-circuit-ai, revision 9dff40a06c3b",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9dff40a06c3b825a8648718e74a9884dde81f00a/shared_board/chatgpt/circuit_v2/TILTWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTWIRE.md  ·  9dff40a06c",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Secondary protocol and earlier contrasts, commit 9dff40a06c3b825a8648718e74a9884dde81f00a"
+  }
+ },
+ "gap": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "GAPWIRE. Numerical verification of the timing comparisons",
+  "pub": "Verification protocol and software, Bosonoo/hybrid-circuit-ai, revision 02ec6282799a",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/02ec6282799a4d34099919eecb4265dd29d63108/shared_board/chatgpt/circuit_v2/GAPWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  GAPWIRE.md  ·  02ec628279",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Verification protocol and software, commit 02ec6282799a4d34099919eecb4265dd29d63108"
+  }
+ },
+ "sturm": {
+  "authors": [
+   "C. Sturm"
+  ],
+  "year": 2009,
+  "title": "Mémoire sur la résolution des équations numériques",
+  "pub": "Collected Works of Charles François Sturm, Birkhäuser, 345–390. Reprint of the 1835 memoir",
+  "url": "https://doi.org/10.1007/978-3-7643-7990-2_29",
+  "doi": "10.1007/978-3-7643-7990-2_29",
+  "bib": {
+   "kind": "incollection",
+   "author": "Sturm, Charles François",
+   "booktitle": "Collected Works of Charles François Sturm",
+   "pages": "345--390",
+   "publisher": "Birkhäuser",
+   "note": "Reprint of the 1835 memoir"
+  }
+ },
+ "rng": {
+  "authors": [
+   "PyTorch contributors"
+  ],
+  "year": 2026,
+  "title": "Reproducibility",
+  "pub": "PyTorch 2.14 documentation, 14 May",
+  "url": "https://docs.pytorch.org/docs/2.14/notes/randomness.html",
+  "bib": {
+   "kind": "misc",
+   "author": "{PyTorch contributors}",
+   "howpublished": "PyTorch 2.14 documentation",
+   "note": "14 May 2026"
+  }
+ },
+ "wgfinal": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "WEIGHWIRE. Results and independent reconstruction",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision b49c6efe6911",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/b49c6efe6911c50b3d0e537f705c714718225e3e/shared_board/chatgpt/circuit_v2/WEIGHWIRE_RESULTS.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  WEIGHWIRE_RESULTS.md  ·  b49c6efe69",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit b49c6efe6911c50b3d0e537f705c714718225e3e"
+  }
+ },
+ "tiltfinal": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TILTWIRE. Sensitivity of the new and earlier fits",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision b49c6efe6911",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/b49c6efe6911c50b3d0e537f705c714718225e3e/shared_board/chatgpt/circuit_v2/TILTWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TILTWIRE.md  ·  b49c6efe69",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit b49c6efe6911c50b3d0e537f705c714718225e3e"
+  }
+ },
+ "gapfinal": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "GAPWIRE. Verification of the complete timing record",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision e7041329dcfe",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e7041329dcfe31821fed4504decfef5d9c4ad007/shared_board/chatgpt/circuit_v2/GAPWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  GAPWIRE.md  ·  e7041329dc",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit e7041329dcfe31821fed4504decfef5d9c4ad007"
+  }
+ }
+}

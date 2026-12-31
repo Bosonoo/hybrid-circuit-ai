@@ -1,0 +1,13 @@
+{
+ "title": "The value of delaying a memory read. Sharp bounds for dictionary-constrained writes to a finite bank",
+ "short": "The value of delaying a memory read",
+ "subject": "Robust retrieval, signed categorical constraints, optimal read timing and exact audits of writable neural memory",
+ "keywords": "robust optimization, neural memory, adjustability, fractional covering, exact linear programming",
+ "series": "Research article    /    Memory and robust optimization",
+ "commit": "b890419cf339771677f0e8a76f9efda459922555",
+ "date": "30 December 2026",
+ "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+ "project": "/shared_board/chatgpt/circuit_v2/",
+ "accent": "#006257",
+ "pale": "#E5F2EF"
+}

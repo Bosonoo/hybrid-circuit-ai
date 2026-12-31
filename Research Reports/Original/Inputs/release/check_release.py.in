@@ -1,0 +1,118 @@
+"""Run after extracting this release to verify the files, with Python 3.10+.
+
+Compares the copies of the articles to the PDFs, web versions and citation
+files inside each study kit. Never extracts code or executes any other file.
+A checksum list detects damage. Check the independently supplied outer ZIP
+digest before running scripts from third parties.
+"""
+import csv
+import hashlib
+from pathlib import Path, PurePosixPath
+import sys
+import zipfile
+
+ROOT=Path(__file__).resolve().parent
+
+
+def require(ok, detail):
+    if not ok:
+        raise ValueError(detail)
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def legal(path):
+    p=PurePosixPath(path)
+    return (not p.is_absolute() and ".." not in p.parts and ":" not in path
+            and chr(92) not in path and path == p.as_posix())
+
+
+def checks(raw):
+    out={}
+    for item in raw.decode("utf8").splitlines():
+        reference, name=item.split("  ",1)
+        require(len(reference)==64 and set(reference)<=set("0123456789abcdef")
+                and legal(name) and name not in out, item[:90])
+        out[name]=reference
+    return out
+
+
+def members(z):
+    names=set(z.namelist())
+    require(len(names)==len(z.namelist())==len({p.lower() for p in names}), "duplicate path")
+    for name in names:
+        require(legal(name), name)
+    root=[s for s in names if s.endswith("CHECKSUMS.sha256") or s=="SHA256SUMS"]
+    require(len(root)==1,root)
+    suffix=root[0].split("/")[-1]
+    top=root[0][:-len(suffix)]
+    records=checks(z.read(root[0]))
+    require({top+name for name in records}==names-set(root), "membership")
+    for name, reference in records.items():
+        require(digest(z.read(top+name))==reference, name)
+    return top, len(records)
+
+
+def main():
+    records=checks((ROOT/"SHA256SUMS").read_bytes())
+    verified=memberships=0
+    for name, expected in records.items():
+        p=ROOT/name
+        require(p.resolve(strict=True)==p and p.is_file(), name)
+        require(digest(p.read_bytes())==expected, name)
+        if name.endswith(".zip"):
+            with zipfile.ZipFile(p) as z:
+                _, count=members(z)
+            memberships+=count
+            verified+=1
+    print(len(records), "files,", verified, "nested archives,", memberships,
+          "nested entries excluding their top checksum files")
+    with (ROOT/"Index"/"Article-locations.csv").open(encoding="utf-8-sig") as handle:
+        rows=list(csv.DictReader(handle))
+    require(len({r["record"] for r in rows})==len(rows), "duplicate identifier")
+    require(len(rows)==21 and "W" in {r['record'] for r in rows},"article count")
+    with (ROOT/"Index"/"All-checks.csv").open(encoding="utf-8-sig") as f:
+        audits={r['paper']:r for r in csv.DictReader(f)}
+    require(set(audits)=={r["record"]for r in rows}, "article list")
+    for item in rows:
+        audit=audits[item["record"]]
+        require(all(audit[key]==item[key]for key in ("pages","references")),item["record"])
+        require(all(path in records for path in [item["package"],item["PDF"],item["BibTeX"],
+                                                  item["CSL"],item["HTML"],item["TeX"] or item["PDF"]]),item["record"])
+        k=item["record"]
+        archive=ROOT/item["package"]
+        with zipfile.ZipFile(archive) as z:
+            top=archive.stem+"/manuscript/"+k+"/"
+            for field, fn in (("PDF","manuscript.pdf"),("HTML","article.html"),
+                              ("BibTeX","references.bib"),("CSL","references.csl.json")):
+                name=item[field]
+                require(name in records and z.read(top+fn)==(ROOT/name).read_bytes(),(k,field))
+            if k=="W":
+                require(z.read(archive.stem+"/Explore.html")==(ROOT/"Lead-paper"/"W-Explore.html").read_bytes(),"viewer")
+    with (ROOT/"Index"/"All-references.csv").open(encoding="utf-8-sig") as f:
+        require(sum(1 for r in csv.DictReader(f))==sum(int(r["references"]) for r in rows),"citations")
+    base="Lead-paper/W-Source-choice"
+    with zipfile.ZipFile(ROOT/(base+".zip")) as z:
+        for ext in [".pdf", ".html"]:
+            require(z.read("W-Source-choice/article"+ext)==(ROOT/(base+ext)).read_bytes(), base+ext)
+    import json
+    supp=json.loads((ROOT/(base+".csl.json")).read_bytes())
+    bib=(ROOT/(base+".bib")).read_text(encoding="utf8")
+    page=(ROOT/(base+".html")).read_text(encoding="utf8")
+    require(len(supp)==4 and bib.count("@inproceedings{")==4, base+" citation count")
+    for rec in supp:
+        for k in ["URL","title"]:
+            require(rec[k] in page and rec[k] in bib,rec["id"])
+    base="Lead-paper/W-Numerical-check"
+    with zipfile.ZipFile(ROOT/(base+".zip")) as z:
+        for ext in [".pdf", ".html"]:
+            require(z.read("W-Numerical-check/numerical-check"+ext)==(ROOT/(base+ext)).read_bytes(), base+ext)
+    print("Supplement, its four reference records and numerical report checked")
+    print(len(rows),"article versions matched their own study kits")
+    print("Integrity checks passed. For numerical replication see each study README.")
+
+
+if __name__=="__main__":
+    main()

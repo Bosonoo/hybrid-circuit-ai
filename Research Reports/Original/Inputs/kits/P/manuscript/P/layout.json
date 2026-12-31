@@ -1,0 +1,544 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 293,
+   "remaining": 185.6
+  },
+  {
+   "page": 2,
+   "section": "1   Introduction",
+   "words": 238,
+   "remaining": 107.7
+  },
+  {
+   "page": 3,
+   "section": "1.1   Why a ceiling is useful",
+   "words": 305,
+   "remaining": 97.9
+  },
+  {
+   "page": 4,
+   "section": "1.2   Contributions and scope",
+   "words": 288,
+   "remaining": 97.9
+  },
+  {
+   "page": 5,
+   "section": "2   Prior work",
+   "words": 279,
+   "remaining": 126.8
+  },
+  {
+   "page": 6,
+   "section": "2.2   Reading and causation",
+   "words": 280,
+   "remaining": 126.8
+  },
+  {
+   "page": 7,
+   "section": "2.3   Choice and steerability",
+   "words": 314,
+   "remaining": 119.9
+  },
+  {
+   "page": 8,
+   "section": "2.4   Where the claim begins",
+   "words": 287,
+   "remaining": 103.1
+  },
+  {
+   "page": 9,
+   "section": "3   Railway",
+   "words": 264,
+   "remaining": 152.0
+  },
+  {
+   "page": 10,
+   "section": "3.2   Paired histories",
+   "words": 259,
+   "remaining": 151.3
+  },
+  {
+   "page": 11,
+   "section": "3.3   What reaches the reader",
+   "words": 269,
+   "remaining": 139.7
+  },
+  {
+   "page": 12,
+   "section": "3.4   Answer contract",
+   "words": 272,
+   "remaining": 124.0
+  },
+  {
+   "page": 13,
+   "section": "4   Model",
+   "words": 197,
+   "remaining": 117.7
+  },
+  {
+   "page": 14,
+   "section": "4.2   The voltage step",
+   "words": 191,
+   "remaining": 167.0
+  },
+  {
+   "page": 15,
+   "section": "4.3   Other memory paths",
+   "words": 275,
+   "remaining": 143.7
+  },
+  {
+   "page": 16,
+   "section": "4.4   The writing field",
+   "words": 218,
+   "remaining": 171.4
+  },
+  {
+   "page": 17,
+   "section": "4.5   Complete calibration",
+   "words": 257,
+   "remaining": 144.4
+  },
+  {
+   "page": 18,
+   "section": "5   Training",
+   "words": 270,
+   "remaining": 147.3
+  },
+  {
+   "page": 19,
+   "section": "5.2   Objective",
+   "words": 232,
+   "remaining": 168.5
+  },
+  {
+   "page": 20,
+   "section": "5.3   Ordinary results",
+   "words": 176,
+   "remaining": 114.8
+  },
+  {
+   "page": 21,
+   "section": "5.4   Other questions and visits",
+   "words": 281,
+   "remaining": 109.4
+  },
+  {
+   "page": 22,
+   "section": "6   Reset interventions",
+   "words": 231,
+   "remaining": 184.5
+  },
+  {
+   "page": 23,
+   "section": "6.2   Results of resets",
+   "words": 185,
+   "remaining": 108.5
+  },
+  {
+   "page": 24,
+   "section": "6.3   Order of removal",
+   "words": 178,
+   "remaining": 111.6
+  },
+  {
+   "page": 25,
+   "section": "6.4   Calibrated letters",
+   "words": 187,
+   "remaining": 102.5
+  },
+  {
+   "page": 26,
+   "section": "6.5   Removing the mean",
+   "words": 164,
+   "remaining": 130.0
+  },
+  {
+   "page": 27,
+   "section": "6.6   Timing",
+   "words": 182,
+   "remaining": 138.4
+  },
+  {
+   "page": 28,
+   "section": "7   Alphabet intervention",
+   "words": 269,
+   "remaining": 199.6
+  },
+  {
+   "page": 29,
+   "section": "7.2   Example",
+   "words": 188,
+   "remaining": 135.5
+  },
+  {
+   "page": 30,
+   "section": "7.3   Size of the experiment",
+   "words": 239,
+   "remaining": 165.3
+  },
+  {
+   "page": 31,
+   "section": "8   Correctness and range",
+   "words": 230,
+   "remaining": 133.1
+  },
+  {
+   "page": 32,
+   "section": "8.2   Common codebooks",
+   "words": 255,
+   "remaining": 130.1
+  },
+  {
+   "page": 33,
+   "section": "8.3   A deadline",
+   "words": 250,
+   "remaining": 108.3
+  },
+  {
+   "page": 34,
+   "section": "8.4   Simultaneous reliability",
+   "words": 227,
+   "remaining": 107.6
+  },
+  {
+   "page": 35,
+   "section": "8.5   Consequences and checks",
+   "words": 260,
+   "remaining": 124.0
+  },
+  {
+   "page": 36,
+   "section": "9   Primary results",
+   "words": 142,
+   "remaining": 139.6
+  },
+  {
+   "page": 37,
+   "section": "9.2   Direct and optimal scores",
+   "words": 180,
+   "remaining": 166.1
+  },
+  {
+   "page": 38,
+   "section": "9.3   Range histogram",
+   "words": 184,
+   "remaining": 101.0
+  },
+  {
+   "page": 39,
+   "section": "9.4   Returning to real routes",
+   "words": 209,
+   "remaining": 85.2
+  },
+  {
+   "page": 40,
+   "section": "9.5   Timing results",
+   "words": 140,
+   "remaining": 107.3
+  },
+  {
+   "page": 41,
+   "section": "9.6   Success matrices",
+   "words": 194,
+   "remaining": 111.7
+  },
+  {
+   "page": 42,
+   "section": "9.7   A reliable alphabet",
+   "words": 119,
+   "remaining": 122.1
+  },
+  {
+   "page": 43,
+   "section": "9.8   Sensitivity to reliability",
+   "words": 178,
+   "remaining": 125.2
+  },
+  {
+   "page": 44,
+   "section": "10   Offset versus substitution",
+   "words": 157,
+   "remaining": 159.3
+  },
+  {
+   "page": 45,
+   "section": "10.1   A fixed word",
+   "words": 166,
+   "remaining": 130.0
+  },
+  {
+   "page": 46,
+   "section": "10.2   Interpretation",
+   "words": 277,
+   "remaining": 124.4
+  },
+  {
+   "page": 47,
+   "section": "11   Calibration",
+   "words": 257,
+   "remaining": 119.4
+  },
+  {
+   "page": 48,
+   "section": "11.2   Result on the first start",
+   "words": 166,
+   "remaining": 138.4
+  },
+  {
+   "page": 49,
+   "section": "11.3   Failure to construct",
+   "words": 211,
+   "remaining": 112.6
+  },
+  {
+   "page": 50,
+   "section": "12   Paired teaching",
+   "words": 260,
+   "remaining": 132.0
+  },
+  {
+   "page": 51,
+   "section": "12.2   Identical marginals",
+   "words": 230,
+   "remaining": 151.3
+  },
+  {
+   "page": 52,
+   "section": "12.3   Joint outcome",
+   "words": 270,
+   "remaining": 164.9
+  },
+  {
+   "page": 53,
+   "section": "12.4   Mixed lesson results",
+   "words": 187,
+   "remaining": 117.5
+  },
+  {
+   "page": 54,
+   "section": "12.5   Paired effects",
+   "words": 187,
+   "remaining": 168.2
+  },
+  {
+   "page": 55,
+   "section": "12.6   Individual histories",
+   "words": 210,
+   "remaining": 86.5
+  },
+  {
+   "page": 56,
+   "section": "13   Discussion",
+   "words": 270,
+   "remaining": 185.7
+  },
+  {
+   "page": 57,
+   "section": "13.2   Comparison to the small reader",
+   "words": 271,
+   "remaining": 196.7
+  },
+  {
+   "page": 58,
+   "section": "13.3   Limits and transfer",
+   "words": 272,
+   "remaining": 168.1
+  },
+  {
+   "page": 59,
+   "section": "Appendix A   Output contract",
+   "words": 219,
+   "remaining": 84.2
+  },
+  {
+   "page": 60,
+   "section": "Appendix A   Cell reuse",
+   "words": 141,
+   "remaining": 96.4
+  },
+  {
+   "page": 61,
+   "section": "Appendix A   First prompts",
+   "words": 128,
+   "remaining": 101.1
+  },
+  {
+   "page": 62,
+   "section": "Appendix B   Retention",
+   "words": 7,
+   "remaining": 107.5
+  },
+  {
+   "page": 63,
+   "section": "Appendix B   How to read losses",
+   "words": 300,
+   "remaining": 147.6
+  },
+  {
+   "page": 64,
+   "section": "Appendix B   Costs",
+   "words": 132,
+   "remaining": 94.3
+  },
+  {
+   "page": 65,
+   "section": "Appendix C   Reproduction",
+   "words": 226,
+   "remaining": 58.1
+  },
+  {
+   "page": 66,
+   "section": "Appendix C   Independent audit",
+   "words": 261,
+   "remaining": 214.1
+  },
+  {
+   "page": 67,
+   "section": "Appendix C   Private boundaries",
+   "words": 253,
+   "remaining": 136.1
+  },
+  {
+   "page": 68,
+   "section": "Appendix C   Disclosure",
+   "words": 231,
+   "remaining": 175.9
+  },
+  {
+   "page": 69,
+   "section": "References    1–10",
+   "words": 4,
+   "remaining": 97.6
+  },
+  {
+   "page": 70,
+   "section": "References    11–20",
+   "words": 5,
+   "remaining": 97.2
+  },
+  {
+   "page": 71,
+   "section": "References    21–30",
+   "words": 5,
+   "remaining": 98.0
+  },
+  {
+   "page": 72,
+   "section": "References    31–40",
+   "words": 5,
+   "remaining": 98.7
+  },
+  {
+   "page": 73,
+   "section": "References    41–50",
+   "words": 5,
+   "remaining": 98.7
+  },
+  {
+   "page": 74,
+   "section": "References    51–60",
+   "words": 5,
+   "remaining": 99.1
+  },
+  {
+   "page": 75,
+   "section": "References    61–70",
+   "words": 5,
+   "remaining": 99.1
+  },
+  {
+   "page": 76,
+   "section": "References    71–78",
+   "words": 5,
+   "remaining": 197.1
+  }
+ ],
+ "references": {
+  "refl": 1,
+  "cread": 2,
+  "laban": 3,
+  "pan": 4,
+  "context": 5,
+  "prev": 6,
+  "video": 7,
+  "arm": 8,
+  "entity": 9,
+  "disent": 10,
+  "stick": 11,
+  "geo": 12,
+  "theory": 13,
+  "ica": 14,
+  "das": 15,
+  "ssm": 16,
+  "retr": 17,
+  "recov": 18,
+  "scit": 19,
+  "mix": 20,
+  "combine": 21,
+  "patch": 22,
+  "divg": 23,
+  "grant": 24,
+  "multi": 25,
+  "interact": 26,
+  "intent": 27,
+  "vafa": 28,
+  "asteer": 29,
+  "cbm": 30,
+  "transl": 31,
+  "phrase": 32,
+  "issa": 33,
+  "write": 34,
+  "writecheck": 35,
+  "grover": 36,
+  "on": 37,
+  "case": 38,
+  "rail": 39,
+  "refrain": 40,
+  "script": 41,
+  "recur": 42,
+  "way": 43,
+  "mileold": 44,
+  "mid": 45,
+  "car": 46,
+  "milelesson": 47,
+  "adam": 48,
+  "torch": 49,
+  "mpr": 50,
+  "cabold": 51,
+  "shapley": 52,
+  "neuron": 53,
+  "group": 54,
+  "inkmethod": 55,
+  "inkold": 56,
+  "calresult": 57,
+  "rel": 58,
+  "rel2": 59,
+  "kuhn": 60,
+  "munk": 61,
+  "assign": 62,
+  "seal": 63,
+  "seal2": 64,
+  "hall": 65,
+  "goemans": 66,
+  "irproof": 67,
+  "sealproof": 68,
+  "foot": 69,
+  "fstop": 70,
+  "bridge": 71,
+  "bridgec": 72,
+  "sp": 73,
+  "spc": 74,
+  "cdm": 75,
+  "spresults": 76,
+  "wbr": 77,
+  "prepro": 78
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

@@ -1,0 +1,14 @@
+{
+ "title": "Who holds the token? Zero-error exchange through a noisy weighted mean",
+ "short": "Zero-error exchange through a shared mean",
+ "subject": "Sharp error thresholds, exact noninteractive lengths and the leading cost of one feedback round",
+ "keywords": "zero-error communication, adversarial noise, interactive computation, normalized aggregation, antichains, partial feedback",
+ "series": "Research article    /    Information theory and combinatorics",
+ "commit": "5f9a351f397b8694f5a8541ad49893a4595fe794",
+ "date": "30 December 2026",
+ "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+ "project": "/shared_board/chatgpt/circuit_v2/",
+ "accent": "#154B7A",
+ "pale": "#E8F1F9",
+ "math_spacing": true
+}

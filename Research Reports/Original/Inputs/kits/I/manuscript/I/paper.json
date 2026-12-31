@@ -1,0 +1,14 @@
+{
+ "title": "How much noise can a shared average tolerate? Sharp error limits for tracking exchanges among anonymous sites",
+ "short": "Error limits for anonymous exchange",
+ "subject": "Zero-error exchange, margin scaling, piecewise affine decisions and the cost of singleton symbols",
+ "keywords": "zero-error communication, permutation equivariance, anonymous processes, bounded errors, restricted sumsets, piecewise affine circuits",
+ "series": "Research article    /    Information theory and computing",
+ "commit": "969e371b48c8d6c5e58c43bbae23cf88a92a18a5",
+ "date": "30 December 2026",
+ "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+ "project": "/shared_board/chatgpt/circuit_v2/",
+ "accent": "#175E75",
+ "pale": "#E2F0F5",
+ "math_spacing": true
+}

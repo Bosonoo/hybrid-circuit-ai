@@ -1,0 +1,41 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 101" width="960" height="204">
+<title>Figure 1</title><desc>Median and range across nine fits per comparison with permuted labels after 8,000 updates. Each line gives the minimum to maximum accuracy. The open circle marks the median. The random split uses decay.</desc>
+<line x1="160" y1="82" x2="160" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="160" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="214.0689" y1="82" x2="214.0689" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="214.0689" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">25</text>
+<line x1="268.1378" y1="82" x2="268.1378" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="268.1378" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">50</text>
+<line x1="322.2067" y1="82" x2="322.2067" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="322.2067" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">75</text>
+<line x1="376.2756" y1="82" x2="376.2756" y2="6" fill="none" stroke="#B5C7CC" stroke-width="0.48"/>
+<text x="376.2756" y="95" font-size="9" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">100</text>
+<text x="1" y="17" font-size="9.85" text-anchor="start" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">Taught   /   weight decay</text>
+<line x1="160" y1="14" x2="376.2756" y2="14" fill="none" stroke="#B5C7CC" stroke-width="0.35"/>
+<line x1="342.1257" y1="14" x2="364.4669" y2="14" fill="none" stroke="#674183" stroke-width="2.25"/>
+<line x1="342.1257" y1="17.4" x2="342.1257" y2="10.6" fill="none" stroke="#674183" stroke-width="1.2"/>
+<line x1="364.4669" y1="17.4" x2="364.4669" y2="10.6" fill="none" stroke="#674183" stroke-width="1.2"/>
+<circle cx="350.993" cy="14" r="2.65" fill="#FFFFFF" stroke="#674183" stroke-width="1"/>
+<text x="466.2756" y="17" font-size="9.8" text-anchor="end" font-weight="bold" fill="#674183" font-family="Calibri, Arial, sans-serif">84.21–94.54%</text>
+<text x="1" y="36.6667" font-size="9.85" text-anchor="start" font-weight="normal" fill="#245A8A" font-family="Calibri, Arial, sans-serif">Taught   /   zero decay</text>
+<line x1="160" y1="33.6667" x2="376.2756" y2="33.6667" fill="none" stroke="#B5C7CC" stroke-width="0.35"/>
+<line x1="178.9457" y1="33.6667" x2="192.2251" y2="33.6667" fill="none" stroke="#245A8A" stroke-width="2.25"/>
+<line x1="178.9457" y1="37.0667" x2="178.9457" y2="30.2667" fill="none" stroke="#245A8A" stroke-width="1.2"/>
+<line x1="192.2251" y1="37.0667" x2="192.2251" y2="30.2667" fill="none" stroke="#245A8A" stroke-width="1.2"/>
+<circle cx="185.8882" cy="33.6667" r="2.65" fill="#FFFFFF" stroke="#245A8A" stroke-width="1"/>
+<text x="466.2756" y="36.6667" font-size="9.8" text-anchor="end" font-weight="bold" fill="#245A8A" font-family="Calibri, Arial, sans-serif">8.76–14.90%</text>
+<text x="1" y="56.3333" font-size="9.85" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Taught   /   random split</text>
+<line x1="160" y1="53.3333" x2="376.2756" y2="53.3333" fill="none" stroke="#B5C7CC" stroke-width="0.35"/>
+<line x1="182.7306" y1="53.3333" x2="190.5165" y2="53.3333" fill="none" stroke="#465D68" stroke-width="2.25"/>
+<line x1="182.7306" y1="56.7333" x2="182.7306" y2="49.9333" fill="none" stroke="#465D68" stroke-width="1.2"/>
+<line x1="190.5165" y1="56.7333" x2="190.5165" y2="49.9333" fill="none" stroke="#465D68" stroke-width="1.2"/>
+<circle cx="189.0026" cy="53.3333" r="2.65" fill="#FFFFFF" stroke="#465D68" stroke-width="1"/>
+<text x="466.2756" y="56.3333" font-size="9.8" text-anchor="end" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">10.51–14.11%</text>
+<text x="1" y="76" font-size="9.85" text-anchor="start" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">Untaught   /   weight decay</text>
+<line x1="160" y1="73" x2="376.2756" y2="73" fill="none" stroke="#B5C7CC" stroke-width="0.35"/>
+<line x1="164.6283" y1="73" x2="170.5759" y2="73" fill="none" stroke="#A04622" stroke-width="2.25"/>
+<line x1="164.6283" y1="76.4" x2="164.6283" y2="69.6" fill="none" stroke="#A04622" stroke-width="1.2"/>
+<line x1="170.5759" y1="76.4" x2="170.5759" y2="69.6" fill="none" stroke="#A04622" stroke-width="1.2"/>
+<circle cx="168.7592" cy="73" r="2.65" fill="#FFFFFF" stroke="#A04622" stroke-width="1"/>
+<text x="466.2756" y="76" font-size="9.8" text-anchor="end" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">2.14–4.89%</text>
+</svg>

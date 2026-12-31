@@ -1,0 +1,94 @@
+# Recovering exceptions by recombining recurrent states
+
+[Article](manuscript/W/manuscript.pdf) · [Web version](manuscript/W/article.html) · [Explore the observations](Explore.html)
+
+This is an author-review draft. U and V provide longer accounts of some of the same experiments. X, Y and Z identify other evidence within this article. The article and its supplements should be disclosed together. The original program and numerical evidence appeared in a public research repository. See the disclosure and limitations in the manuscript.
+
+## Scope
+
+All records in this package concern controlled synthetic tests in small networks. The examiner supplies the fragments. Each network was originally trained on the target exceptions. The article distinguishes retrieval of those answers from generalization to untaught combinations. Recovery does not imply that the network would seek these states by itself. This package contains no weights, screenshots, private transcripts or third-party training examples.
+
+## Verify the distributions and individual decisions
+
+Before running code, compare the downloaded archive digest with an independent source. An internal digest list detects accidental change but does not authenticate its own origin. Use a fresh, short path and keep an unchanged copy for reference. Keep assertions enabled. Run these commands from the root of the extracted archive in a shell. The reference environment is 64-bit Windows and CPython 3.13.14. For the first four commands only the standard library is needed. Each command includes the files check. No command downloads data.
+
+~~~text
+python -I -B -S verify.py contents
+python -I -B -S verify.py tables
+python -I -B -S verify.py viewer
+python -I -B -S verify.py brief
+python -I -B -u verify.py check
+~~~
+
+* **contents** verifies all files listed in CHECKSUMS.sha256. The checksum file is excluded from its own list.
+* **tables** checks five Git source inventories, recomputes the display values, re-derives the worked examples and checks them against the numerical lists used to typeset the article. This includes the assignment illustrating eight simultaneous exclusions on the first rectangle of G1 and two incomplete assignments on the second rectangle.
+* **viewer** repeats those steps and tests the exact bytes of Explore.html by reconstructing the file. Open it locally with JavaScript enabled. The source is in explore.py, explore_core.js and explore_template.html. No network access is needed. For an additional test with Node.js 24, run the two commands below. Pick a new filename outside this directory for the JSON.
+* **brief** first runs each study's standalone evidence checker. Each directory is independently readable. No fitted parameters are required.
+* **check** adds NumPy 2.5.5. It repeats the computations on the saved decisions including enumeration, constrained optimization and reverse checks. This is much slower. It does not establish that a new training trajectory will emit the original decisions.
+
+~~~text
+python -I -B -S explore.py --u U --v V --x X --y Y --z Z --out ../example.json
+node explore_test.js ../example.json
+~~~
+
+## Check the sharp assignment bound
+
+The [proof](https://github.com/Bosonoo/hybrid-circuit-ai/blob/84daea79c3ffa3372b082bb5b7f60093b16f3461/shared_board/chatgpt/circuit_v2/TWOMATCH_LIMIT.md) and Appendix D use a separate family of graphs. From this package root run the independent finite checks with
+
+~~~text
+python -I -B -S twomatch_limit.py
+python -I -B -S twomatch_limit.py --reverse
+~~~
+
+These commands neither retrain a model nor read the network data. Both include all 65,536 raw tables with two labels per role. The reversed calculations change the direction of the three-label traversal and the series of construction sizes. The proof for unbounded n does not depend on exhaustive search.
+
+## Train again
+
+For a full test add PyTorch 2.14.1, using the CPU and a single numerical thread. The reference build uses the cu130 wheel with CUDA disabled. Exact values and digests can depend on library and machine details. Do not substitute a close success fraction for a failed equality test. Save the first error and environment. Use fresh absolute paths for WORK_U, WORK_V and WORK_X under existing trusted directories outside Git and outside these materials. Leave at least 17 GiB of free space beyond all scratch files. Only load a checkpoint produced locally by a verified program. Do not publish run directories.
+
+In **each** of U, V and X, run the following, replacing WORK with its own path. Each trains 36 networks at 8,000 updates, evaluates them, verifies the decisions and repeats the registered calculations. U uses a different design from V and X. The V driver uses the completed bipartite computation for shared order costs. The first proof search reached its time limit and is reported separately.
+
+~~~text
+python -I -B -u verify.py all WORK
+~~~
+
+After an interruption replace all with resume and use the same work directory. For a completed training directory use audit to measure again. These checks use the original seeds.
+
+From **Y**, use the two complete linked runs from V and X. Keep the order shown.
+
+~~~text
+python -I -B -u verify.py all WORK_V WORK_X
+~~~
+
+From **Z**, run the following. It checks the exact partial-conflict counts and witnesses twice using the saved decisions. The decisions match those from the cold rebuild if the preceding identities have passed.
+
+~~~text
+python -I -B -u verify.py check
+~~~
+
+For the older development results on tables A, B and C use the separate O package. The present U directory carries the necessary earlier comparison totals. No reading of O is necessary for the above commands.
+
+## Version identities
+
+* U · [71aa8310ab2c4c1e6b5637f001de645310ad3b49](https://github.com/Bosonoo/hybrid-circuit-ai/commit/71aa8310ab2c4c1e6b5637f001de645310ad3b49) · 126 source files
+* V · [a41675cdb0bb3b4b2cf633807e39e25c37425195](https://github.com/Bosonoo/hybrid-circuit-ai/commit/a41675cdb0bb3b4b2cf633807e39e25c37425195) · 123 source files
+* X · [444b147e6ca8d9b3bbe594444204e1be7f0a22b6](https://github.com/Bosonoo/hybrid-circuit-ai/commit/444b147e6ca8d9b3bbe594444204e1be7f0a22b6) · 79 source files
+* Y · [687e18eea2773c1edf41751ba115eeaff5b0af75](https://github.com/Bosonoo/hybrid-circuit-ai/commit/687e18eea2773c1edf41751ba115eeaff5b0af75) · 97 source files
+* Z · [2faa283c62bc639b18ac4bf09b2fe47720042d3e](https://github.com/Bosonoo/hybrid-circuit-ai/commit/2faa283c62bc639b18ac4bf09b2fe47720042d3e) · 107 source files
+
+The [public guide](https://github.com/Bosonoo/hybrid-circuit-ai/blob/84daea79c3ffa3372b082bb5b7f60093b16f3461/shared_board/chatgpt/circuit_v2/PAPER_RECOMBINATION.md) explains how to create the viewer in a clone, including its expected digest. The [source exporter](https://github.com/Bosonoo/hybrid-circuit-ai/blob/84daea79c3ffa3372b082bb5b7f60093b16f3461/shared_board/chatgpt/circuit_v2/paper_rebuild.py) gives an alternative to the packaged U, V, X, Y and Z folders. The initial full attempt on Z stopped on an absent import in its tests. The pinned edition includes the needed dependency. The recorded metrics did not change.
+
+The earlier repository releases include related work, failed claims, later disclosures and instructions for direct execution. The named Git versions identify the inputs to these tests. Each study's source_manifest.json pins the individual source and metric files. The top-level cohorts.json records the SHA-256, source count, total source bytes and revision for each manifest. The supporting files under manuscript are review documents. The member study folders contain code and numerical displays.
+
+## Typesetting a working copy
+
+On an expendable copy only, the commands below regenerate the reader versions and bibliography, then check the internal destinations, diagrams and citations. Keep the initial version for comparison. The build uses CPython 3.12.14, ReportLab 4.4.9, Pillow 13 and pypdf 6.21.4. It uses Windows Cambria, Calibri and Consolas in regular, bold, italic and bold italic. Set PAPER_FONTS for an alternate location of these same installed fonts. Font files are not distributed.
+
+~~~text
+python -I -B -X utf8 manuscript/build.py W
+python -I -B -X utf8 manuscript/article.py W
+python -I -B -X utf8 manuscript/bibliography.py W
+python -I -B -X utf8 manuscript/validate.py W
+~~~
+
+The source text uses Markdown with numerical display directives and page markers. The reference version is the fixed-layout PDF. The editable LaTeX version travels separately with the same figures and citation data. No publication venue is implied. Human authors must review originality, accuracy, disclosures, contributions and submission terms.

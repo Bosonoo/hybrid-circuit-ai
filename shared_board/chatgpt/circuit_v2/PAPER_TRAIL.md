@@ -1,12 +1,18 @@
 # Audit of the V2 research history
 
+## Root report collection
+
+The [research reports](https://github.com/Bosonoo/hybrid-circuit-ai/tree/codex/circuit-v2/Research%20Reports) now have their own inventory. This publication adds a second permitted directory to the history check. The original V2 counts below apply to the experiment directory. For commits touching the collection, the history script reports its file count separately, verifies each path, Git blob and size against the report manifest and checks the final Git tree. Other top-level changes still fail. To check SHA-256 values and agreement between the article sources and catalogue, run `python -I -B -S verify.py` in the report collection.
+
+The last snapshot before the addition was [Archive 423](https://github.com/Bosonoo/hybrid-circuit-ai/commit/781a86da4719fe17ea7290fc2903519a46100592). Replaying `paper_trail.py --ref 781a86da4719fe17ea7290fc2903519a46100592` under isolated Python reproduced its 497 historical records, with series SHA-256 `2e84f5370c534bd6d6ec24ee1e4915edbf7a9a9d4ead25d7d4cf4f725585faa3`. This includes 70 pre-inventory revisions, 425 complete inventories and the two earlier differences.
+
 [Original seven snapshots](PAPER_SCOPE.md) · [Publication notes](PUBLICATION.md) · [Rebuild the papers' evidence](PAPER_REBUILDS.md) · [Verification script](paper_trail.py)
 
 ## Where to find an earlier result
 
 For a result cited in a study use the stated commit. The [ledger directory](EXPERIMENTS.md) also covers experiments with no accepted result. The current file alone may incorporate later tests or changes in the examiner. In particular, the original versions in the table below remain in Git even when later corrected.
 
-The historical check here is pinned to [Archive 397](https://github.com/Bosonoo/hybrid-circuit-ai/tree/a4426d8faa453c381faa2e63b6e96d93ec17ad43/shared_board/chatgpt/circuit_v2/) on the V2 branch, starting immediately after the [hand branch](https://github.com/Bosonoo/hybrid-circuit-ai/tree/874ce12ea421e9ce18e30a4e34d29fb76ba64bd0). The command accepts HEAD or a full commit and can be rerun at later V2 milestones. The paper drafts and private files are outside the public archive.
+The historical check here is pinned to [Archive 397](https://github.com/Bosonoo/hybrid-circuit-ai/tree/a4426d8faa453c381faa2e63b6e96d93ec17ad43/shared_board/chatgpt/circuit_v2/) on the V2 branch, starting immediately after the [hand branch](https://github.com/Bosonoo/hybrid-circuit-ai/tree/874ce12ea421e9ce18e30a4e34d29fb76ba64bd0). The command accepts HEAD or a full commit and can be rerun at later V2 milestones. At that point the paper drafts were outside the public archive. Private files remain excluded.
 
 ## Extension through the review collection
 

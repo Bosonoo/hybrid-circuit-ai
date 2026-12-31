@@ -1,0 +1,58 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 144" width="960" height="291">
+<title>Figure 7</title><desc>For three marked levels and four unmarked levels, weight ratio 8/3 fills twelve consecutive positions in units of one third. Increasing the ratio opens larger gaps between blocks but divides every received distance by a larger denominator.</desc>
+<text x="87.8558" y="14" font-size="9.85" text-anchor="middle" font-weight="bold" fill="#154B7A" font-family="Calibri, Arial, sans-serif">Marked  0</text>
+<line x1="33" y1="24" x2="142.7115" y2="24" fill="none" stroke="#154B7A" stroke-width="1"/>
+<text x="33" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#154B7A" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="33" y1="52" x2="33" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="33" cy="89" r="3.25" fill="#154B7A" stroke="none" stroke-width="1"/>
+<text x="33" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#154B7A" font-family="Calibri, Arial, sans-serif">−3</text>
+<text x="69.5705" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#154B7A" font-family="Calibri, Arial, sans-serif">2/3</text>
+<line x1="69.5705" y1="52" x2="69.5705" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="69.5705" cy="89" r="3.25" fill="#154B7A" stroke="none" stroke-width="1"/>
+<text x="69.5705" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#154B7A" font-family="Calibri, Arial, sans-serif">−2</text>
+<text x="106.141" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#154B7A" font-family="Calibri, Arial, sans-serif">1/3</text>
+<line x1="106.141" y1="52" x2="106.141" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="106.141" cy="89" r="3.25" fill="#154B7A" stroke="none" stroke-width="1"/>
+<text x="106.141" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#154B7A" font-family="Calibri, Arial, sans-serif">−1</text>
+<text x="142.7115" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#154B7A" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="142.7115" y1="52" x2="142.7115" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="142.7115" cy="89" r="3.25" fill="#154B7A" stroke="none" stroke-width="1"/>
+<text x="142.7115" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#154B7A" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="234.1378" y="14" font-size="9.85" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">Marked  1/2</text>
+<line x1="179.282" y1="24" x2="288.9936" y2="24" fill="none" stroke="#A04622" stroke-width="1"/>
+<text x="179.282" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="179.282" y1="52" x2="179.282" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="179.282" cy="89" r="3.25" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="179.282" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="215.8525" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">2/3</text>
+<line x1="215.8525" y1="52" x2="215.8525" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="215.8525" cy="89" r="3.25" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="215.8525" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="252.423" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/3</text>
+<line x1="252.423" y1="52" x2="252.423" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="252.423" cy="89" r="3.25" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="252.423" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">3</text>
+<text x="288.9936" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="288.9936" y1="52" x2="288.9936" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="288.9936" cy="89" r="3.25" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="288.9936" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="380.4198" y="14" font-size="9.85" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Marked  1</text>
+<line x1="325.5641" y1="24" x2="435.2756" y2="24" fill="none" stroke="#112834" stroke-width="1"/>
+<text x="325.5641" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="325.5641" y1="52" x2="325.5641" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="325.5641" cy="89" r="3.25" fill="#112834" stroke="none" stroke-width="1"/>
+<text x="325.5641" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">5</text>
+<text x="362.1346" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">2/3</text>
+<line x1="362.1346" y1="52" x2="362.1346" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="362.1346" cy="89" r="3.25" fill="#112834" stroke="none" stroke-width="1"/>
+<text x="362.1346" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">6</text>
+<text x="398.7051" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">1/3</text>
+<line x1="398.7051" y1="52" x2="398.7051" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="398.7051" cy="89" r="3.25" fill="#112834" stroke="none" stroke-width="1"/>
+<text x="398.7051" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">7</text>
+<text x="435.2756" y="42" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="435.2756" y1="52" x2="435.2756" y2="89" fill="none" stroke="#B5C7CC" stroke-width="0.75"/>
+<circle cx="435.2756" cy="89" r="3.25" fill="#112834" stroke="none" stroke-width="1"/>
+<text x="435.2756" y="110" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">8</text>
+<text x="234.1378" y="137" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Upper numbers give unmarked sends. Lower numbers give three times the digit.</text>
+</svg>

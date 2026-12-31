@@ -1,0 +1,699 @@
+\begin{abstract}
+Can a successful state transplant distinguish following a rule from recalling a rehearsed answer? We test
+both possibilities using the opposite corners of a table. One corner has an arbitrary label taught during
+fitting. The other has a label determined by a cyclic rule and was never taught. We crossed three tables
+and three initializations with label permutation and weight decay, training 36 recurrent networks of
+22,144 parameters each. At 8,000 updates every fit answered all 300 training questions correctly. Under
+permuted supervision, recombining integrated and delayed states recovered \textbf{84.21–94.54\%} of
+taught answers with decay, compared with \textbf{8.76–14.90\%} without. Neither source could directly
+supply the target by copying its prediction. With decay the complementary recombination scored only
+\textbf{2.14–4.89\%} on untaught rule targets. The dissociation persisted when the same 23 inputs
+withheld from training had to supply states for 414 questions. Requiring each selected input to supply
+both a row and a column hid failures under a weaker constraint. In one network the guarantee failed even
+using only source pairs that occurred in the original test. With correct training labels and decay, eight
+of nine networks later exceeded 90\% joint accuracy on two untaught corners. We conclude that successful
+interventions can demonstrate reusable access to previously taught answers. Establishing rule transfer
+requires a target whose correctness was never specified during training.
+\end{abstract}
+\ReportKeywords{Interchange intervention, label permutation, grokking, generalization, recurrent state}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/recoveryband.pdf}
+\caption{Median and range across nine fits per comparison with permuted labels after 8,000 updates. Each line gives the minimum to maximum accuracy. The open circle marks the median. The random split uses decay.}\label{fig:recoveryband}
+\end{figure}
+
+\RecordSubsection{An example}
+
+Suppose a student learns a table by heart. We can ask whether the student's row for \textbf{two} works
+with the column for \textbf{four}, even when each is taken from a different example. If the teacher
+placed a deliberate mistake in that cell, a particularly informative test is whether the student
+reconstructs the mistake. In the experiment the teacher rearranges the answers throughout the table,
+while preserving the exact frequencies of the taught labels.
+
+\section{What does a state exchange demonstrate?}
+
+A model receives a place, a command and a query. Two ordinary inputs give two states just before the
+common query. We take the integrated part of one and the delayed part of the other and ask the network
+for an answer. We then repeat with the two sources reversed. The weights and query never change between
+the two tests.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/rectstates.pdf}
+\caption{One ordered pair of donors, two complementary state exchanges. The query input is identical in both cases. In the primary comparison U is untaught and V is taught. Only the supervised donors’ numerical states supply the two transplants in this test.}\label{fig:rectstates}
+\end{figure}
+
+In the example let the underlying task be addition modulo 23. From $(2,3)$ and $(7,4)$ the rule would
+give $5$ and $11$. The two remaining cells $(2,4)$ and $(7,3)$ have rule answers $6$ and $10$. Suppose
+the first of those was withheld, while the second was assigned the answer $17$, different from both
+source responses. Reconstructing $17$ is an achievement in addressing. Predicting $6$ is a test of the
+unobserved rule.
+
+This distinction exists even for a perfectly factored state. For any table $L$, let the state of $(i,j)$
+be a pair of unit vectors $(e_{i},e_{j})$. A decoder can return the class $c$ where
+
+\begin{equation}\label{eq:1}
+\begin{gathered}
+e_{i}^{T} M_{c} e_{j}=1,\quad (M_{c})_{ij}=1[L(i,j)=c].
+\end{gathered}
+\end{equation}
+
+The parts recombine with perfect fidelity. Nothing constrains the untaught entries of $L$. The empirical
+question is whether ordinary optimization actually produces a comparable separation. We use the same
+model and practice frequencies for all comparisons. No exchange is rewarded during training.
+
+The distinction matters when interpreting evidence of composition \cite{ker,wiedemer} or a delayed
+improvement after fitting \cite{power,nanda}. The model can first learn to compose \emph{addresses}. Only
+independent test labels can show whether it subsequently learned a relation among their contents.
+
+\section{Paired training on three circular tables}
+
+For each table draw two permutations $\pi ,\sigma $ of the residues modulo $23$. A place $i$ and an
+opaque command $j$ determine the place
+
+\begin{equation}\label{eq:2}
+\begin{gathered}
+f(i,j)=\pi ((\pi ^{-1}(i)+\sigma (j)) \bmod 23).
+\end{gathered}
+\end{equation}
+
+Coordinates have no visible ordering. Each row and column contains all 23 labels. Shuffle the 529 cells.
+Use 300 for practice, 115 for monitoring and 114 for a reserved test. Training on permuted labels
+redistributes the 300 practice answers among the same 300 cells with a fresh shuffle seeded by the table
+seed plus 32. All 229 untaught answers retain their cyclic meaning. This test asks whether the original
+rule is recovered. The permutation supplies no unique answer off the practice set.
+
+\begin{table}[htbp]\centering
+\caption{Prospective training conditions at each table and initialization.}\label{tab:arms}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrl@{}}\toprule
+\textbf{Training labels} & \textbf{AdamW decay} & \textbf{Jobs} & \textbf{File label} \\\midrule
+Cyclic & 0.2 & 9 & rule \\
+Permuted & 0.2 & 9 & permute \\
+Cyclic & 0 & 9 & rule0 \\
+Permuted & 0 & 9 & permute0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Table seeds 193051, 507667 and 820993. PyTorch
+initializations 72011, 82013 and 92033. The shortened designations T1 to T3 and S1 to S3 follow these
+orders. Each training example is seen once per step.\par
+\end{table}
+
+For each initialization the two label assignments and two decay settings share the exact starting
+tensors. Every update uses all 300 practice cases in a fixed order. We train all jobs for 8,000 steps,
+then continue each to 32,000. No step is chosen from a validation curve. The monitor series is recorded
+every 25 updates. The numerical inputs for the final 114 predictions are excluded from training and their
+responses opened after the full cohort is complete. Anyone with the generator can derive these labels.
+The holdout is procedural.
+
+The table seeds determine which places are seen, the rule, label permutation and graph of possible
+interventions. An initialization is reused across tables. This gives nine crossed table–start
+combinations, with matching across conditions. Individual interventions share these fits and frequently
+share both their source and target cells. We report each combination, with no standard errors treating
+those observations as independent.
+
+An earlier project comparison \cite{grover,seat} motivated the question. Its nominal reverse transplant
+exchanged a different subset of blocks. The corrected reanalysis failed its joint criterion for
+preserving ordinary errors \cite{grid}. We registered the new design in the public project record
+\cite{ftplan} before the 36 fits. Its results are separate from the earlier 15 fits. The record is a
+timestamped design history, without external registration.
+
+\subsection{Which quantities are available to exchange?}
+
+The network reads IDs $i+1,j+24,47$ in sequence, starting from zero state. The input is a learned
+32-dimensional embedding multiplied by $\sqrt{32}$. Each of two residual layers has a 32-dimensional
+integrated state $V$ and a 32-dimensional delayed input $D$. Define
+$N(x)=x/\sqrt{\operatorname{mean}(x^{2})+10^{-5}}$ and $\phi (x)=x \sigma (x)$, with $\sigma $ here
+denoting the logistic function. Each layer computes
+
+\begin{equation}\label{eq:3}
+\begin{gathered}
+D'=N(x),\qquad (k,d,r)=W[D'+\sigma (l)\odot (D-D')], \\
+a=\sigma (k+g),\qquad V'=a\odot V+(1-a)\odot \tanh(d), \\
+y=x+P(N(V')\odot \phi (r)),\quad (h,p)=M N(y),\quad x'=y+Q(\phi (h)\odot p).
+\end{gathered}
+\end{equation}
+
+The upper layer receives the lower layer output on the same tick. The two layers have distinct
+parameters. Only $V,D$ are carried forward. In particular, $D_{1}$ after the second token is a normalized
+embedding of the command alone. This is a structural shortcut. We separately test how much one block can
+explain. On the last tick the normalized upper output is scored against the 23 tied place embeddings.
+
+\begin{table}[htbp]\centering
+\caption{Learned parameters in the two-layer network.}\label{tab:params}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrr@{}}\toprule
+\textbf{Source} & \textbf{Matrix size} & \textbf{Copies} & \textbf{Total} \\\midrule
+Input and tied readout & 48 \ensuremath{\times} 32 & 1 & 1,536 \\
+Drive $W$ & 96 \ensuremath{\times} 32 & 2 & 6,144 \\
+Output $P$ & 32 \ensuremath{\times} 32 & 2 & 2,048 \\
+Mix $M$ & 128 \ensuremath{\times} 32 & 2 & 8,192 \\
+Return $Q$ & 32 \ensuremath{\times} 64 & 2 & 4,096 \\
+Gate vectors $l,g$ & 32 & 4 & 128 \\
+All learned values &  &  & 22,144 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Matrix dimensions are output by input for linear layers.
+The full embedding is counted, including unused ID zero. The separate live state has 128 numbers per
+prefix.\par
+\end{table}
+
+\subsection{Fitting}
+
+All 22,144 parameters receive gradients through all three ticks of each trial. AdamW \cite{adamw} uses a
+learning rate of 0.003, moments 0.9 and 0.999, and $\varepsilon =10^{-8}$. Cross entropy is averaged over
+practice cases. The gradient norm is clipped at one. Decay of 0.2 multiplies parameters by 0.9994 at each
+update before the gradient term. All parameters use one group.
+
+Training uses 32-bit floating point on CPU. A top-two logit gap no larger than $10^{-6}$ counts as a tie.
+It receives no credit. At step 100 the next ten updates are checked against a restart with the same
+model, optimizer and random state. This adds 360 verification steps beyond the 1,152,000 retained
+updates. The public archive includes the initialization order, tensor digests and scores \cite{ftout}.
+The initialization details appear in Section 3 of the full record.
+
+\section{Two scores from each pair of prefixes}
+
+Let $A=(i,b)$ and $B=(a,j)$ be taught cells. Let $h$ be the state in block order
+$(V_{1},D_{1},V_{2},D_{2})$ after two tokens and $D$ the final query and classification. For a binary
+mask $s$ selecting the two integrated blocks, compute
+
+\begin{equation}\label{eq:4}
+\begin{gathered}
+u=D(s\odot h(A)+(1-s)\odot h(B)), \\
+v=D(s\odot h(B)+(1-s)\odot h(A)).
+\end{gathered}
+\end{equation}
+
+Use every ordered pair with $U=(i,j)$ untaught. Compare $u$ with $f(U)$. When $V=(a,b)$ is a practice
+cell, compare $v$ with the assigned label $y(V)$. This second test uses fewer pairs.
+
+\begin{table}[htbp]\centering
+\caption{Geometry of the three prospective draws before any outcome filtering.}\label{tab:geometry}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+\textbf{Draw} & \textbf{U panel} & \textbf{Ordered} & \textbf{V taught} & \textbf{Two} & \textbf{Cross} & \textbf{Targets} & \textbf{Fixed} \\\midrule
+T1 & All & 36,160 & 20,184 & 7,988 & 0 & 300 & 10 \\
+T1 & Monitor & 18,080 & 10,073 & 1,972 & 4,063 & 300 & 10 \\
+T1 & Reserved & 18,080 & 10,111 & 1,953 & 4,063 & 300 & 10 \\
+T2 & All & 35,537 & 20,255 & 7,641 & 0 & 300 & 12 \\
+T2 & Monitor & 17,794 & 10,105 & 1,907 & 3,875 & 300 & 12 \\
+T2 & Reserved & 17,743 & 10,150 & 1,859 & 3,875 & 300 & 12 \\
+T3 & All & 35,783 & 20,091 & 7,846 & 0 & 300 & 7 \\
+T3 & Monitor & 18,250 & 10,303 & 2,043 & 3,861 & 300 & 7 \\
+T3 & Reserved & 17,533 & 9,788 & 1,942 & 3,861 & 300 & 7 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Two counts distinct rectangles with both U and V in the
+indicated panel. Cross counts the other untaught V outside that panel. Targets counts distinct taught V
+reached. Fixed is the number of unchanged labels among all 300 after permutation. On the All lines each
+cross-panel rectangle is included once in Two.\par
+\end{table}
+
+\subsection{Excluding direct copies}
+
+For the primary recovery rate omit any pair where $D(h(A))$ or $D(h(B))$ equals $y(V)$. With $I_{t}$ the
+eligible pairs for target $t$ and $S$ the targets with nonempty $I_{t}$, let $N$ and $n_{t}$ denote the
+sizes of $S$ and $I_{t}$. Score a binary event $c$ by
+
+\begin{equation}\label{eq:5}
+\begin{gathered}
+R(c)=\frac{1}{N} \sum _{t\in S} \frac{1}{n_{t}} \sum _{e\in I_{t}} c(e).
+\end{gathered}
+\end{equation}
+
+Each target gets the same weight. For forward accuracy use all $U$ without excluding copies. At 8,000
+steps the perfect practice scores give identical eligible sets across decay conditions. A stricter test
+also omits unchanged targets and tied sources.
+
+\subsection{Test of a rule}
+
+When both $U$ and $V$ are untaught, count the rectangle once. The joint rate weights all such rectangles
+equally. Success requires both correct rule answers.
+
+\subsection{A control with the same number of coordinates}
+
+A fixed random partition uses 64 of 128 coordinates selected by a Python Random permutation with seed
+840163. We keep this partition constant over fits, interventions and checkpoints. This is one preselected
+comparison. It cannot establish that no other partition, learned or chosen after inspection, would work.
+
+As a second comparison, estimate the variation in each state coordinate explained by the place and by the
+command. On the 300 taught cells subtract the grand mean, compute each group mean and weight its square
+by the group size. Divide the resulting sum by total centered sum of squares with a floor of $10^{-24}$.
+Assign to the first source the 64 coordinates with the greatest place effect minus command effect, using
+the lower index first on ties. This partition requires input identities but no output labels.
+
+We also compare the joint swap with changing only one component. In the table, the code ABAB takes the
+first and third components from A. The second and fourth come from B.
+
+\begin{table}[htbp]\centering
+\caption{Sources of the four state blocks in single-block controls.}\label{tab:singles}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lllll@{}}\toprule
+\textbf{Assignment} & \textbf{Base for U} & \textbf{U} & \textbf{Base for V} & \textbf{V} \\\midrule
+Integrated and delay & Two of each & ABAB & Two of each & BABA \\
+Replace $V_{1}$ & B & ABBB & A & BAAA \\
+Replace $D_{1}$ & A & ABAA & B & BABB \\
+Replace $V_{2}$ & B & BBAB & A & AABA \\
+Replace $D_{2}$ & A & AAAB & B & BBBA \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright A base is the donor supplying all unchanged blocks. Column
+order in each string is the integrated state followed by the delay, first for layer 1 and then for layer
+2. V on the right denotes the recipient cell, distinct from a block subscripted by layer.\par
+\end{table}
+
+\subsection{Criteria fixed before fitting}
+
+Within each table take the median over the three starts. At 8,000 steps the permuted networks with decay
+must recover at least 75\% of taught labels after the copying exclusion. The median paired gain over zero
+decay must reach 40 percentage points. Median forward accuracy on untaught rule targets must remain at or
+below 15\%. We also require at least 270 retained targets and 297 natural practice successes in
+\textbf{each} permuted fit. The entire comparison fails if any table misses any requirement
+\cite{ftplan}.
+
+The partition comparison separately requires a median paired advantage of 30 points over the fixed random
+half within every table. For correctly labeled training with decay, a second prediction requires eight of
+the nine networks to exceed 90\% joint rule accuracy at step 32,000. Different learning times within the
+same run are inspected without selecting a winner.
+
+These requirements measure practical separation. They are not statistical significance cutoffs. We take
+paired differences before aggregation. All pass decisions use unrounded integer counts or rationals. The
+common-source tests were specified separately. We distinguish an earlier failed interpretation from those
+later tests in Section 6.
+
+\section{Taught labels are accessible after permutation}
+
+The 36 fits all answered 300 of 300 training questions correctly at 8,000 updates. Yet the effect of the
+state exchange depended strongly on how the networks had been optimized.
+
+\begin{table}[htbp]\centering
+\caption{Permuted practice answers at the primary endpoint of 8,000 updates.}\label{tab:primary}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Decay} & \textbf{Zero} & \textbf{Gain} & \textbf{Random} & \textbf{Lead} & \textbf{Forward} & \textbf{Repeat} \\\midrule
+T1 S1 & 88.74 & 8.76 & 79.98 & 10.87 & 77.86 & 4.05 & 49.65 \\
+T1 S2 & 88.31 & 14.90 & 73.41 & 13.54 & 74.76 & 4.08 & 49.05 \\
+T1 S3 & 85.92 & 13.00 & 72.92 & 13.41 & 72.52 & 3.15 & 45.03 \\
+T2 S1 & 84.21 & 9.55 & 74.66 & 10.78 & 73.43 & 2.14 & 47.78 \\
+T2 S2 & 86.68 & 11.97 & 74.72 & 13.54 & 73.15 & 3.15 & 49.51 \\
+T2 S3 & 88.85 & 11.56 & 77.29 & 12.93 & 75.93 & 2.25 & 50.45 \\
+T3 S1 & 88.17 & 10.99 & 77.17 & 10.51 & 77.66 & 4.29 & 52.48 \\
+T3 S2 & 88.90 & 14.24 & 74.67 & 13.97 & 74.93 & 4.89 & 53.54 \\
+T3 S3 & 94.54 & 13.50 & 81.03 & 14.11 & 80.43 & 4.08 & 47.66 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Recovery on taught labels after excluding direct copies,
+with and without decay, in percent. Gain is the paired difference in points. Random is the fixed random
+mask with decay. Lead compares the designated mask with Random in points. Forward scores untaught rule
+answers. Repeat measures agreement on the identities of ordinary wrong answers as in Section 6.2.\par
+\end{table}
+
+Table 5 reports percentages with one vote per target. All nine comparisons satisfy the table-level
+inequalities even if the thresholds are applied individually. With decay, trained-label recovery spans
+84.21–94.54\%. Without decay it spans 8.76–14.90\%. The median paired advantages within the three tables
+are 73.41, 74.72 and 77.17 percentage points. The minimum individual advantage is 72.92 points. The same
+split with decay gives 2.14–4.89\% forward accuracy. A uniform draw from 23 possibilities would average
+4.35\%.
+
+All 300 taught targets are represented in each comparison, with 18,586, 18,692 and 18,205 eligible pairs
+respectively. An additional exclusion of unchanged labels retains 290, 288 and 293 cells, with median
+recovery 88.61\%, 86.69\% and 88.91\%. Recombination can recover a supervised answer \textbf{even where
+the correct cyclic answer is known to differ}.
+
+The fixed random partition returns 10.51–14.11\%. The medians of the paired advantages of the
+architectural mask over this control are 74.76, 73.43 and 77.66 points. By 8,000 steps, the
+practice-variance mask agrees on all 128 coordinates with the architectural mask in every one of the 18
+decayed fits, including those with permuted targets. No zero-decay fit shows exact agreement. A partition
+associated with the operands is compatible with fitting an arbitrary table.
+
+\subsection{Which information in the sources matters?}
+
+The direct-copy exclusion still allows the destination to be predicted from a complicated relabeling of
+the two source decisions. We bound this explanation by letting an examiner see every target label,
+including the labels it will be scored on \cite{ldproto}. Its observation on a pair is initially just the
+ordered code $x$ of the two ordinary predicted classes. After seeing $x$ it may request the full input
+identity of either $A$ or $B$. It must pick a side before seeing the identity.
+
+For identity $a$ of the first source and candidate answer $c$, write $m_{A}(x,a,c)$ for their joint mass
+with $x$ under (5). Define $g_{A}(x)$ below, with $g_{B}$ given by the analogous formula.
+
+\begin{equation}\label{eq:6}
+\begin{gathered}
+g_{A}(x)=\sum _{a} \max_{c} m_{A}(x,a,c),\quad K=\sum _{x} \max(g_{A}(x),g_{B}(x)).
+\end{gathered}
+\end{equation}
+
+The largest mass in each group is attainable by choosing its most frequent answer. For each $x$, a
+randomized decision about which side to inspect yields a convex combination of the two gains. Thus $K$ is
+the exact ceiling in this observation model.
+
+\begin{table}[htbp]\centering
+\caption{What an examiner can achieve from donor answers and one identity.}\label{tab:ceilings}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Swap} & \textbf{Pair} & \textbf{A} & \textbf{B} & \textbf{Ask} & \textbf{Gain} & \textbf{Extra} & \textbf{Match} \\\midrule
+T1 S1 & 88.74 & 15.71 & 50.72 & 51.03 & 54.18 & 37.70 & 34.55 & 54.00 \\
+T1 S2 & 88.31 & 15.71 & 50.72 & 51.03 & 54.18 & 37.28 & 34.13 & 54.05 \\
+T1 S3 & 85.92 & 15.71 & 50.72 & 51.03 & 54.18 & 34.89 & 31.74 & 53.44 \\
+T2 S1 & 84.21 & 15.86 & 51.36 & 51.92 & 55.16 & 32.29 & 29.05 & 54.76 \\
+T2 S2 & 86.68 & 15.86 & 51.36 & 51.92 & 55.16 & 34.76 & 31.52 & 54.87 \\
+T2 S3 & 88.85 & 15.86 & 51.36 & 51.92 & 55.16 & 36.93 & 33.69 & 54.86 \\
+T3 S1 & 88.17 & 16.94 & 52.41 & 52.79 & 56.57 & 35.38 & 31.60 & 56.04 \\
+T3 S2 & 88.90 & 16.94 & 52.41 & 52.79 & 56.57 & 36.11 & 32.33 & 55.87 \\
+T3 S3 & 94.54 & 16.94 & 52.41 & 52.79 & 56.57 & 41.74 & 37.96 & 56.07 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Clean permuted recovery at 8,000 with decay. Pair, A, B
+and Ask are the ceilings for both decisions, one fixed identity, or one adaptively chosen identity. Gain
+and Extra give percentage points over the stronger fixed and adaptive ceilings, respectively. Match is
+the adaptive ceiling for reproducing the actual swap response. Other entries are percentages.\par
+\end{table}
+
+The smallest lead above the adaptive ceiling is 29.05 points. Even hindsight cannot explain the effect
+with those observables. Revealing the full logits, both identities or an arbitrary statistic of the
+states is outside this test.
+
+\subsection{Do individual blocks suffice?}
+
+At 32,000 steps we also replaced just one of four blocks, choosing the most successful fixed block in
+hindsight in each fit \cite{bproto}. On permuted labels with decay the joint advantage spans 33.74–55.24
+points. A correctly labeled fit is an instructive exception to any general claim. On T1 S1, replacing the
+second integrated block alone recovered all 20,184 eligible reverse cases.
+
+\section{Can the same 23 source states serve every target?}
+
+So far, changing the question changes which examples supply the numerical states. A separate experiment
+requires the learner's readout to answer the whole table from a single selection of prefixes
+\cite{trproto}. Now the sources are \textbf{monitoring} cells. Their answers were never supervised.
+Neither practice nor reserved questions can supply a source.
+
+Construct a bipartite graph between rows and columns with the 115 monitoring cells as edges. Pick a
+perfect matching. A selected edge supplies its integrated block to its row and its delayed block to its
+column. Thus the same 23 states serve all 300 practice questions and 114 reserved questions. The choice
+is repeated for every possible perfect matching. No entry decision uses matching accuracy.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/bankmatch.pdf}
+\caption{An example with four rows and four columns. The eight monitoring cells permit exactly two perfect matchings. Selected cells A and B supply the target T at (1,3). S indicates the other selected cells, m the unused monitoring cells. Pale cells and T are all targets for the same assignment.}\label{fig:bankmatch}
+\end{figure}
+
+\subsection{Exact counting}
+
+Order rows by increasing degree, breaking ties by index. Let $J$ be the set of unused columns and $i$ the
+next row. With $N(i)$ the allowed neighbors of $i$, count completions by
+
+\begin{equation}\label{eq:7}
+\begin{gathered}
+B(\varnothing )=1,\qquad B(J)=\sum _{j\in J\cap N(i)} B(J\setminus \{j\}).
+\end{gathered}
+\end{equation}
+
+Every completion has a unique first choice. This yields 242,448, 187,235 and 9,610,140 matchings. Their
+numbers were known from the input graphs at design time. To score them, evaluate the 115 by 115 possible
+combinations of prefix blocks once per model and checkpoint. For each source edge, encode as a bit vector
+the matchings that select it. A given target draws on the intersection of two such vectors. The nonempty
+intersections for that target are disjoint and exhaust the matchings. Thus scoring millions of
+assignments requires only 13,225 network queries. These assignments do not constitute independent
+replications.
+
+\subsection{Every matching separates the two scores at 8,000}
+
+For each assignment compare the taught count with 225 of 300 and the reserved count with 17 of 114.
+Before scoring, we required at least half the matchings to reach the first threshold and stay at or below
+the second, taking the median fraction within each table. Mean taught accuracy over matchings also had to
+exceed zero decay by 40 points and the random partition by 30, using median paired differences on each
+table.
+
+\begin{table}[htbp]\centering
+\caption{Every monitoring matching on the permuted arm at 8,000 updates.}\label{tab:trmain}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{P min} & \textbf{P med} & \textbf{P max} & \textbf{R min} & \textbf{R med} & \textbf{R max} & \textbf{T +} & \textbf{T 0} & \textbf{T rnd} \\\midrule
+T1 S1 & 262 & 274 & 286 & 1 & 6 & 11 & 91.44 & 12.98 & 19.04 \\
+T1 S2 & 261 & 275 & 285 & 1 & 5 & 10 & 91.61 & 17.12 & 21.95 \\
+T1 S3 & 250 & 268 & 280 & 1 & 5 & 7 & 89.23 & 12.92 & 19.65 \\
+T2 S1 & 247 & 266 & 282 & 1 & 2 & 7 & 88.56 & 10.64 & 18.55 \\
+T2 S2 & 255 & 271 & 285 & 0 & 3 & 8 & 90.39 & 13.81 & 18.05 \\
+T2 S3 & 255 & 272 & 286 & 1 & 3 & 8 & 90.74 & 12.75 & 18.74 \\
+T3 S1 & 249 & 269 & 289 & 1 & 6 & 13 & 89.65 & 12.34 & 16.61 \\
+T3 S2 & 257 & 277 & 294 & 1 & 5 & 10 & 92.29 & 16.07 & 20.16 \\
+T3 S3 & 273 & 286 & 297 & 1 & 7 & 13 & 95.40 & 15.65 & 18.04 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright P and R are numbers of correct responses among 300 taught
+and 114 reserved inputs. The first six numeric columns use the physical split and decay. The last three
+columns give mean taught recovery in percent with decay, without decay, and using the random partition
+with decay.\par
+\end{table}
+
+With decay and permutation \textbf{every} assignment on \textbf{every} start clears the joint
+requirement. The worst taught count is 247. The best reserved count is 13. Corresponding maxima on the
+taught set for zero decay and the fixed random mask are just 75 and 91. Every median advantage exceeded
+its threshold. The full result over all matchings is stronger than the original median requirement. These
+target counts use all 414 questions without the earlier copying exclusion. In a sensitivity analysis
+excluding direct copies and unchanged targets, recovery ranges from 87.77\% to 95.40\% over eligible
+target–matching pairs.
+
+Uniformly high totals still allow disagreement on individual answers. On T3 S1, only 167 taught cells
+succeed with \emph{every} matching, although every matching gives at least 249 correct. Different
+assignments cause different mistakes.
+
+Time also matters. At 32,000 steps, 8,619 assignments fail the joint condition for T1 S2 and eleven fail
+for T3 S3. Both failures are on previously taught answers. Treating the 8,000-step result as a permanent
+property would miss those exceptions.
+
+\subsection{What did the matching constraint hide?}
+
+We performed an exploratory stress test \cite{fdproto,prefixcost}. Choose one source $x_{i}$ at each row
+and one $y_{j}$ at each column. Retain those choices for all 414 targets, but permit the two choices to
+disagree about an incident edge. The number of distinct prefixes can grow from 23 to 46. For each taught
+target let $c_{ij}$ indicate a correct answer from those two choices. The worst-case question asks for
+
+\begin{equation}\label{eq:8}
+\begin{gathered}
+\min_{x,y} \sum _{(i,j)\in \operatorname{practice}} c_{ij}(x_{i},y_{j}).
+\end{gathered}
+\end{equation}
+
+This is a finite optimization of pairwise costs \cite{dechter,werner}. An upper bound follows from an
+explicit assignment. Lower bounds redistribute costs between single-variable and pair tables while
+leaving the total unchanged, then sum the individual minima. Branching and exact enumeration close
+residual gaps. Section 11 of the full record gives the certificates, separate check and budget
+calculation.
+
+\begin{table}[htbp]\centering
+\caption{Taught minima under four restrictions and the smallest failing source sets.}\label{tab:prefixcosts}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Free} & \textbf{Edge} & \textbf{Pair} & \textbf{Match} & \textbf{Size} & \textbf{P} & \textbf{R} & \textbf{Nodes} \\\midrule
+T1 S1 & 237 & 242 & 245 & 262 & – & – & – & – \\
+T1 S2 & 224 & 228 & 231 & 261 & 40 & 224 & 5 & 1 \\
+T1 S3 & 223 & 225 & 230 & 250 & 37 & 224 & 6 & 31 \\
+T2 S1 & 216 & 227 & 227 & 247 & 31 & 223 & 3 & 156 \\
+T2 S2 & 222 & 237 & 239 & 255 & 34 & 224 & 3 & 2 \\
+T2 S3 & 226 & 234 & 236 & 255 & – & – & – & – \\
+T3 S1 & 221 & 221 & 221 & 249 & 35 & 224 & 6 & 22 \\
+T3 S2 & 238 & 238 & 238 & 257 & – & – & – & – \\
+T3 S3 & 257 & 257 & 257 & 273 & – & – & – & – \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Permuted labels, weight decay, architectural split at
+8,000. The first four numbers minimize the taught score over progressively smaller sets of assignments.
+Size minimizes distinct prefixes subject to P \ensuremath{\leq} 224 in the free condition. P and R are
+the scores of one such witness. Nodes count search calls for the size minimum. A dash means no such
+assignment exists.\par
+\end{table}
+
+Five of nine fits now admit an assignment that scores below 225. In four, a source edge absent from every
+matching is necessary. On T3 S1 the score can fall to 221 even when each pair at each of the 414 scored
+questions occurs in some matching. The selection can look familiar on every individual question yet fall
+outside the guarantee on the whole collection.
+
+There is a simple reason a budget of 23 leaves no such freedom. The 23 column choices are distinct. If
+each row selects one of those same prefixes, all rows and columns are covered with a single matching.
+Every unmatched row adds one distinct source. Counting those additions gives the minimum failing budgets
+reported above. More permissible sources can lower a \textbf{worst-case} score. No change to storage
+occurred in the fitted networks.
+
+\section{Extending a relation after early fitting}
+
+Could this architecture ever recombine states to get \emph{untaught} answers right? With correct
+supervision and decay it did so after a long delay.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/rulepanels.pdf}
+\caption{All nine structured fits with decay. Each panel traces all 1,281 observations at 25-update intervals. Darker vertical grid lines indicate step 8,000, when all natural practice scores were perfect. Some brief disruptions are close to the width of a pixel at page size. The practice dips and the loss of monitor accuracy in T3 S2 are retained.}\label{fig:rulepanels}
+\end{figure}
+
+Mastery means at least 297 correct on practice at three successive observations, dated to the first.
+Arrival adds a requirement of at least 104 of 115 on monitoring at the same three points. All nine
+structured fits with decay first reach mastery at update 50 or 75. At those first samples at most three
+monitor answers are correct. The earliest arrival is at 9,050. One curve first meets the criterion at
+25,225 and then relapses. A criterion based on first crossing alone would count it as a success.
+
+\subsection{An exception visible at the last checkpoint}
+
+The rule test uses both ordinary predictions and simultaneous success at two untaught corners. Both
+intervention decisions must be correct on the same rectangle. No cyclic fit with decay exceeded 90\%
+joint correctness at 8,000 steps. At 32,000, eight of nine exceeded this threshold on the full panel and
+eight did so on the subset where both targets were reserved.
+
+\begin{table}[htbp]\centering
+\caption{Delayed generalization with cyclic supervision and decay.}\label{tab:dynamics}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Start} & \textbf{Arrival} & \textbf{Rise} & \textbf{Mon.} & \textbf{Res.} & \textbf{Dual} & \textbf{Dips} & \textbf{Min.} & \textbf{Pre} \\\midrule
+T1 S1 & 75 & 9,050 & 225 & 115 & 114 & 99.89 & 9 & 118 & 26 \\
+T1 S2 & 50 & 15,275 & 2,775 & 114 & 114 & 99.72 & 10 & 57 & 12 \\
+T1 S3 & 75 & 12,225 & 2,800 & 114 & 112 & 96.43 & 11 & 11 & 11 \\
+T2 S1 & 75 & 15,050 & 3,675 & 115 & 114 & 97.53 & 9 & 62 & 10 \\
+T2 S2 & 50 & 14,125 & 625 & 110 & 110 & 93.64 & 6 & 66 & 10 \\
+T2 S3 & 75 & 13,875 & 3,650 & 115 & 114 & 99.70 & 6 & 41 & 25 \\
+T3 S1 & 75 & 15,875 & 2,200 & 112 & 112 & 96.53 & 10 & 24 & 17 \\
+T3 S2 & 75 & 25,225 & 3,825 & 90 & 88 & 50.59 & 14 & 15 & 13 \\
+T3 S3 & 75 & 12,550 & 3,250 & 115 & 114 & 99.82 & 9 & 148 & 18 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Start denotes mastery. Rise is the number of updates since
+the last low sample before arrival. Mon. and Res. are the final ordinary counts of 115 and 114. Dual is
+the percentage on double-untaught rectangles. Dips counts 25-step samples after mastery below 297
+practice answers out of 300. Min. gives the minimum practice count on that grid and Pre the minimum on
+all intervening pre-update passes.\par
+\end{table}
+
+T3 S2 ended at 88 of 114 on the ordinary reserved test and only 50.59\% joint intervention accuracy. This
+case was also the sole failure to achieve 90\% on both practice and reserved targets in the common-source
+experiment with intact labels. It reached that criterion under \textbf{no} matching, whereas the other
+eight reached it under \textbf{every} matching. In the structured condition without decay the ordinary
+reserved scores at the end range from zero to three of 114.
+
+\subsection{What if the network normally gets the answer wrong?}
+
+For each ordinary error on an untaught cell, we counted how often the transplant gave that particular
+wrong answer again. Under permuted labels and decay at 8,000, this happened 45.03–53.54\% of the time,
+with equal weight per erroneous cell. Matching to a different error in the same row gave at most 8.34\%,
+and matching within a column gave at most 10.89\%. The interventions frequently reproduced something
+specific to the recipient.
+
+They did not reliably reproduce \emph{all} its behavior. Just one permuted fit with decay at 32,000
+reached the earlier two-part test of at least 60\% error repetition and a lead of 20 points over the
+random mask. The intervention sometimes changed an error into a correct decision and sometimes replaced a
+correct decision with an error. Agreement with a model and agreement with the rule have different
+consequences.
+
+\section{Relation to prior work}
+
+Liška and colleagues \cite{liska} studied composition of lookup tables in recurrent networks. Baan and
+colleagues \cite{baan} included component swaps in tests of compositionality. Work on generalization from
+structured input \cite{wiedemer,ker,fed} gives good reasons to expect that factored representations alone
+cannot ensure the right answer on a new input.
+
+\subsection{Intervention and generalization}
+
+Interchange interventions have been studied as tests of causal abstraction \cite{geo,theory} and as
+training interventions \cite{ica}. Ye and colleagues \cite{yepatch} patched a proposed intermediate
+representation into a different query, testing whether a source entity combines with a target relation.
+Our procedure changes two complementary components at one recurrent boundary and scores the results
+against separately specified standards. The alignment is chosen in advance and never taught.
+
+Makelov and colleagues \cite{illusion} show that a chosen subspace may affect the answer through a path
+that is normally inactive. The numerical contrast here tests a fixed partition and a fixed computation
+under intervention. An answer from that computation need not arise in the same way as a natural answer.
+
+A matching here is defined by which inputs were held out of training. Prior causal work has also studied
+graphs of successful interventions \cite{geo,bucket}. Applying a success-dependent filter would change
+our question. Our graph admits or rejects a source assignment without reference to its answers. A
+successful aggregate does not imply every question is stable across those assignments.
+
+\subsection{Scrambled teaching and delayed learning}
+
+Random-label training can preserve or reveal input structure \cite{zhang,maennel,benign}. Doshi and
+colleagues \cite{doshi} examined competing outcomes under corruption. Swaroop \cite{latent} and Liu and
+Lu \cite{liuco} recover arithmetic structure in noisy models by frequency analysis. We leave the learned
+weights untouched and ask which assigned labels the recombined states actually produce. Modular tasks
+have long provided examples of delayed transfer \cite{power,nanda,varma}. Song and Ye \cite{song} compare
+memorization and generalization timescales on random-label and modular tasks. These findings limit what
+can reasonably be claimed from a delayed rise or a recognizable operand representation.
+
+Wang and colleagues \cite{wanglr} track changes in how hidden activity affects a Transformer's answers as
+it learns relational composition. Zhang and colleagues \cite{zhangcomp} vary initialization to separate
+inferential and memory-based solutions. We hold initial tensors fixed inside each matched comparison. Our
+intervention can succeed on the untaught combination of two sources even when the combination addresses a
+deliberately incorrect label.
+
+The contribution tested here is narrower. Under perfect practice accuracy and matched exposure, we
+measure how decay changes the recovery of arbitrary taught answers \textbf{through complementary state
+exchanges}. We bound what the two source decisions could supply, require one selection of states across
+hundreds of targets and then relax that requirement to identify a failure of the apparent guarantee. No
+general priority claim is needed for the underlying diagnostic tools.
+
+\section{Interpretation and reproduction}
+
+The permutation deliberately removes reliable supervision for the cyclic rule. Widespread failure to
+reconstruct that rule is therefore expected. What needs explaining is the sharp separation in access to
+arbitrary taught answers among models that agree perfectly on all 300 natural training questions.
+Recombining components can be successful even when the intended relation is absent from the supervised
+examples.
+
+The integrated and delayed partition benefits from a built-in command channel. Our controls bound a class
+of simpler competitors without ruling out all shortcuts. The opposite-corner scores use distinct
+recipient sets, so subtracting them would mix a change in supervision with a change in the population
+being scored. The experiment does not identify a unique internal algorithm. It does not establish a
+universal benefit of decay, superiority over another architecture, or that a conversational system can
+reason following the same procedure.
+
+A direct follow-up would train with mostly correct labels and a small, balanced set of exceptions. It
+would ask whether one checkpoint both retrieves the exceptions under recombination and extends the rule
+on the unaltered remainder. Our two label treatments cannot settle that within-model question.
+
+\subsection{Replication materials}
+
+The accompanying full record B and its package contain the three table draws, programs, controls, output
+codes, run histories and a manifest of the public source revision. Use Python 3.13.14, PyTorch 2.14.1+cpu
+\cite{torch} and NumPy 2.5.5. From the uncompressed package run
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py check \\
+python -I -B verify.py all WORK \\
+python -I -B verify.py extrema \\
+python -I -B verify.py support
+\end{quote}
+
+Replace WORK with a fresh absolute path outside the package. Retain 17 GiB free in addition to scratch
+space. The first command checks the published scores. The second includes that check, 36 fresh fits,
+ten-step restart checks and both evaluation orders. The last two reproduce the extra source-assignment
+analyses. The full record gives separate instructions for the historical controls.
+
+\RecordSubsection{Declarations}
+
+Only synthetic tasks were used. The code and measured outputs were publicly recorded before this
+manuscript. The full record and this main text report the same investigation. An OpenAI coding assistant
+developed the analyses, executed computations and drafted the text and figures. A responsible human
+author must check the results, citations and scope of priority before submission, and supply authorship,
+affiliation, funding and competing-interest disclosures. This draft has not been peer reviewed.

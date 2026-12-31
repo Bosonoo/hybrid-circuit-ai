@@ -1,0 +1,567 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 399,
+   "remaining": 84.9
+  },
+  {
+   "page": 2,
+   "section": "1   Why ties determine the answer",
+   "words": 281,
+   "remaining": 50.4
+  },
+  {
+   "page": 3,
+   "section": "2   The sharp product theorem",
+   "words": 371,
+   "remaining": 54.6
+  },
+  {
+   "page": 4,
+   "section": "2   An event and its projections",
+   "words": 291,
+   "remaining": 86.0
+  },
+  {
+   "page": 5,
+   "section": "2   A sharp upper bound",
+   "words": 426,
+   "remaining": 58.6
+  },
+  {
+   "page": 6,
+   "section": "3   The cost of multiple letters",
+   "words": 325,
+   "remaining": 44.3
+  },
+  {
+   "page": 7,
+   "section": "3   Turning slack into a probability penalty",
+   "words": 390,
+   "remaining": 70.5
+  },
+  {
+   "page": 8,
+   "section": "4   Extremizers and the one-sided convention",
+   "words": 484,
+   "remaining": 81.5
+  },
+  {
+   "page": 9,
+   "section": "4   Uniform products and scale",
+   "words": 268,
+   "remaining": 61.4
+  },
+  {
+   "page": 10,
+   "section": "4   Examples and exclusions",
+   "words": 483,
+   "remaining": 93.4
+  },
+  {
+   "page": 11,
+   "section": "5   Depth at a specified point",
+   "words": 432,
+   "remaining": 64.6
+  },
+  {
+   "page": 12,
+   "section": "6   A bound by exchanges",
+   "words": 468,
+   "remaining": 60.7
+  },
+  {
+   "page": 13,
+   "section": "6   Entropy contraction under deletion",
+   "words": 445,
+   "remaining": 95.0
+  },
+  {
+   "page": 14,
+   "section": "6   From a deletion to a tail inequality",
+   "words": 422,
+   "remaining": 61.8
+  },
+  {
+   "page": 15,
+   "section": "7   The original balancing method",
+   "words": 432,
+   "remaining": 77.0
+  },
+  {
+   "page": 16,
+   "section": "7   Paths on the cube and the slice",
+   "words": 489,
+   "remaining": 75.8
+  },
+  {
+   "page": 17,
+   "section": "8   Measuring the order of loss",
+   "words": 172,
+   "remaining": 56.9
+  },
+  {
+   "page": 18,
+   "section": "8   The first few shells",
+   "words": 453,
+   "remaining": 41.4
+  },
+  {
+   "page": 19,
+   "section": "8   Sampling to enclose a prescribed point",
+   "words": 424,
+   "remaining": 82.3
+  },
+  {
+   "page": 20,
+   "section": "9   Entropy in a cube section",
+   "words": 409,
+   "remaining": 71.2
+  },
+  {
+   "page": 21,
+   "section": "9   The mass at an integer mean",
+   "words": 398,
+   "remaining": 89.4
+  },
+  {
+   "page": 22,
+   "section": "9   Fixing the fractional coordinate",
+   "words": 335,
+   "remaining": 102.2
+  },
+  {
+   "page": 23,
+   "section": "9   The loss from transferring at most a unit",
+   "words": 364,
+   "remaining": 88.0
+  },
+  {
+   "page": 24,
+   "section": "9   An upper estimate on arbitrary permutation orbits",
+   "words": 445,
+   "remaining": 82.7
+  },
+  {
+   "page": 25,
+   "section": "10   One hull for a continuum of targets",
+   "words": 393,
+   "remaining": 82.3
+  },
+  {
+   "page": 26,
+   "section": "10   A finite set of obstructions",
+   "words": 426,
+   "remaining": 83.8
+  },
+  {
+   "page": 27,
+   "section": "11   Computation and falsification",
+   "words": 361,
+   "remaining": 59.6
+  },
+  {
+   "page": 28,
+   "section": "11   Integer scores and inverse tilts",
+   "words": 432,
+   "remaining": 94.7
+  },
+  {
+   "page": 29,
+   "section": "11   Uniform grids",
+   "words": 253,
+   "remaining": 79.3
+  },
+  {
+   "page": 30,
+   "section": "11   Weighted products",
+   "words": 184,
+   "remaining": 62.5
+  },
+  {
+   "page": 31,
+   "section": "11   The mass penalty in practice",
+   "words": 306,
+   "remaining": 78.5
+  },
+  {
+   "page": 32,
+   "section": "11   Entropy and containment checks",
+   "words": 278,
+   "remaining": 94.3
+  },
+  {
+   "page": 33,
+   "section": "12   Fixing the qualifying tuples",
+   "words": 384,
+   "remaining": 101.7
+  },
+  {
+   "page": 34,
+   "section": "12   Sharpness on boxes",
+   "words": 430,
+   "remaining": 84.5
+  },
+  {
+   "page": 35,
+   "section": "12   A gap detected by exchanging blocks",
+   "words": 391,
+   "remaining": 68.0
+  },
+  {
+   "page": 36,
+   "section": "12   A worked exchange",
+   "words": 230,
+   "remaining": 95.0
+  },
+  {
+   "page": 37,
+   "section": "13   A second optimal constant",
+   "words": 370,
+   "remaining": 95.7
+  },
+  {
+   "page": 38,
+   "section": "13   Measuring the loss by projections",
+   "words": 330,
+   "remaining": 92.0
+  },
+  {
+   "page": 39,
+   "section": "13   Why the two-word optimum is sharp",
+   "words": 487,
+   "remaining": 92.8
+  },
+  {
+   "page": 40,
+   "section": "13   The restricted bounds on earlier cuts",
+   "words": 323,
+   "remaining": 92.4
+  },
+  {
+   "page": 41,
+   "section": "13   New comparisons on uniform products",
+   "words": 295,
+   "remaining": 83.1
+  },
+  {
+   "page": 42,
+   "section": "13   Checking the loss from an exchanged block",
+   "words": 362,
+   "remaining": 88.6
+  },
+  {
+   "page": 43,
+   "section": "13   Exchange results",
+   "words": 235,
+   "remaining": 37.3
+  },
+  {
+   "page": 44,
+   "section": "14   Earlier results on depth and entropy",
+   "words": 416,
+   "remaining": 90.7
+  },
+  {
+   "page": 45,
+   "section": "14   Boundaries and product hypotheses",
+   "words": 466,
+   "remaining": 91.8
+  },
+  {
+   "page": 46,
+   "section": "14   Method, scope and questions left open",
+   "words": 523,
+   "remaining": 31.2
+  },
+  {
+   "page": 47,
+   "section": "15   Reproducibility",
+   "words": 359,
+   "remaining": 52.4
+  },
+  {
+   "page": 48,
+   "section": "15   Chronology and declarations",
+   "words": 519,
+   "remaining": 44.3
+  },
+  {
+   "page": 49,
+   "section": "A   Two outcomes on nonuniform alphabets",
+   "words": 224,
+   "remaining": 99.6
+  },
+  {
+   "page": 50,
+   "section": "A   Conditioning without committing to a letter",
+   "words": 421,
+   "remaining": 94.7
+  },
+  {
+   "page": 51,
+   "section": "A   A finite family of path products",
+   "words": 499,
+   "remaining": 49.7
+  },
+  {
+   "page": 52,
+   "section": "A   The condition imposed by a crossing",
+   "words": 446,
+   "remaining": 79.0
+  },
+  {
+   "page": 53,
+   "section": "A   The order at the maximizing paths",
+   "words": 203,
+   "remaining": 104.8
+  },
+  {
+   "page": 54,
+   "section": "A   The contradiction at a shared site",
+   "words": 396,
+   "remaining": 84.6
+  },
+  {
+   "page": 55,
+   "section": "A   Optimal words and numerical design",
+   "words": 459,
+   "remaining": 84.4
+  },
+  {
+   "page": 56,
+   "section": "A   Verification on twenty-four products",
+   "words": 140,
+   "remaining": 16.8
+  },
+  {
+   "page": 57,
+   "section": "A   Independent certificates on new events",
+   "words": 276,
+   "remaining": 82.0
+  },
+  {
+   "page": 58,
+   "section": "B   Sampling distinct pairs",
+   "words": 258,
+   "remaining": 99.5
+  },
+  {
+   "page": 59,
+   "section": "B   One and two passing pairs",
+   "words": 447,
+   "remaining": 42.7
+  },
+  {
+   "page": 60,
+   "section": "B   The star bound",
+   "words": 422,
+   "remaining": 73.5
+  },
+  {
+   "page": 61,
+   "section": "B   Why the triangle wins",
+   "words": 421,
+   "remaining": 86.0
+  },
+  {
+   "page": 62,
+   "section": "B   Tests of the transition",
+   "words": 190,
+   "remaining": 25.9
+  },
+  {
+   "page": 63,
+   "section": "B   The weighted boundary for two elements",
+   "words": 331,
+   "remaining": 94.5
+  },
+  {
+   "page": 64,
+   "section": "B   Leaving two elements unexposed",
+   "words": 400,
+   "remaining": 58.1
+  },
+  {
+   "page": 65,
+   "section": "B   From boundary mass to a tilt",
+   "words": 393,
+   "remaining": 97.3
+  },
+  {
+   "page": 66,
+   "section": "B   Higher-rank checks",
+   "words": 240,
+   "remaining": 54.9
+  },
+  {
+   "page": 67,
+   "section": "C   A sharp result for every sample size",
+   "words": 403,
+   "remaining": 92.2
+  },
+  {
+   "page": 68,
+   "section": "C   Singletons and equality",
+   "words": 543,
+   "remaining": 25.7
+  },
+  {
+   "page": 69,
+   "section": "C   Conditional deletion in two directions",
+   "words": 396,
+   "remaining": 22.1
+  },
+  {
+   "page": 70,
+   "section": "C   Projection weights along a grid",
+   "words": 301,
+   "remaining": 24.8
+  },
+  {
+   "page": 71,
+   "section": "C   The two ordinary cases",
+   "words": 472,
+   "remaining": 71.0
+  },
+  {
+   "page": 72,
+   "section": "C   The exceptional pair and tilt",
+   "words": 487,
+   "remaining": 64.1
+  },
+  {
+   "page": 73,
+   "section": "C   Strict separation for all ranks",
+   "words": 275,
+   "remaining": 88.5
+  },
+  {
+   "page": 74,
+   "section": "C   Exact check and a rejected alternative",
+   "words": 392,
+   "remaining": 85.8
+  },
+  {
+   "page": 75,
+   "section": "C   Comparing the score suprema",
+   "words": 187,
+   "remaining": 29.0
+  },
+  {
+   "page": 76,
+   "section": "C   Direct checks of conditional estimates",
+   "words": 232,
+   "remaining": 74.5
+  },
+  {
+   "page": 77,
+   "section": "C   Scale of the sharp comparison",
+   "words": 207,
+   "remaining": 74.7
+  },
+  {
+   "page": 78,
+   "section": "C   Relation to sampling theory",
+   "words": 514,
+   "remaining": 106.1
+  },
+  {
+   "page": 79,
+   "section": "References    1–12",
+   "words": 4,
+   "remaining": 85.0
+  },
+  {
+   "page": 80,
+   "section": "References    13–24",
+   "words": 5,
+   "remaining": 90.4
+  },
+  {
+   "page": 81,
+   "section": "References    25–36",
+   "words": 5,
+   "remaining": 92.5
+  },
+  {
+   "page": 82,
+   "section": "References    37–48",
+   "words": 5,
+   "remaining": 98.1
+  },
+  {
+   "page": 83,
+   "section": "References    49–59",
+   "words": 5,
+   "remaining": 91.2
+  }
+ ],
+ "references": {
+  "cher": 1,
+  "newproof": 2,
+  "aust": 3,
+  "cover": 4,
+  "loom": 5,
+  "chung": 6,
+  "mt": 7,
+  "ekfy": 8,
+  "cgmart": 9,
+  "indep": 10,
+  "logan": 11,
+  "alov": 12,
+  "bhu": 13,
+  "cutplan": 14,
+  "cutpr": 15,
+  "hlo": 16,
+  "hfinite": 17,
+  "csis": 18,
+  "sauer": 19,
+  "epsnet": 20,
+  "shad": 21,
+  "cut": 22,
+  "shadplan": 23,
+  "tmplan": 24,
+  "tmpr": 25,
+  "tmm": 26,
+  "pairplan": 27,
+  "pairpr": 28,
+  "pairans": 29,
+  "splits": 30,
+  "splitpr": 31,
+  "splitans": 32,
+  "dfm": 33,
+  "kai": 34,
+  "ggm": 35,
+  "om": 36,
+  "atom": 37,
+  "conv": 38,
+  "disc": 39,
+  "zz": 40,
+  "kk": 41,
+  "shift": 42,
+  "forkplan": 43,
+  "forkpr": 44,
+  "forkans": 45,
+  "edgeplan": 46,
+  "edgepr": 47,
+  "edgeans": 48,
+  "sliceplan": 49,
+  "sliceproof": 50,
+  "slicecheck": 51,
+  "digraph": 52,
+  "mmgs": 53,
+  "wenlev": 54,
+  "gwhy": 55,
+  "serf": 56,
+  "hpois": 57,
+  "iso": 58,
+  "shapo": 59
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

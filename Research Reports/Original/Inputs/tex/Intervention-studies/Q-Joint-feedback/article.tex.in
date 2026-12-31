@@ -1,0 +1,1377 @@
+\begin{abstract}
+A recurrent predictor can use its last answer in two ways. The answer enters its state when emitted, and a stored copy can be read later. We replace these inputs separately or together. On 1,044 pairs of journeys across nine fits, 776 pairs passed every ordinary test. Exchanging both the embedded answer and its later trace switched the appropriate answers and preserved explicit instructions in 754 pairs. Exchanging the late trace alone succeeded in 173. A prespecified interaction threshold nevertheless failed in two fits. Adding the two measured changes in output scores retained 400 of the 754 successes. Even arbitrary linear combinations of the original and two separate score vectors, chosen afresh for every question with knowledge of the target, cannot retain 84 pairs. We certify 94 individual obstructions against the full readout. How far outside the span must the circuit go? The median fraction of squared terminal length actually outside was 84.56\%. The median necessary fraction for a strict win over all 22 competitors was only 0.165\%. Thus a direction absent from all linear mixtures can be indispensable while the size of the observed departure is largely unexplained by the decision itself.
+\end{abstract}
+\begin{center}\small\itshape Research article   \textperiodcentered{}   Author and affiliation pending   \textperiodcentered{}   Code and data included.\end{center}
+
+{\small\noindent \textbf{Keywords}   Recurrent networks, activation patching, reference resolution, counterfactuals, linear readout, conic geometry\par}
+
+\subsection*{The distinction}
+
+A missed prediction after exchanging one trace need not show that the trace is unused. Conversely, a correct prediction after exchanging two inputs need not require a nonlinear combination. We present a finite test for the stronger claim and measure its size when it holds.
+
+\section{What is the evidence?}
+
+Imagine giving directions for a two-leg trip. You answer “Station 18” for the first leg. A passenger asks where another service goes \textbf{from there}. At this point, you can rely on the origin you just supplied. Now the passenger specifies \textbf{from station 20}. That explicit origin must take precedence. The transition from one question to the next calls for selective use of the same information.
+
+A minimal model can retain a trace of its last answer. Suppose we replace the trace for 18 by the trace for 20 after the model has said 18. A tempting prediction is that the answer to “from there” will now follow 20. But the first answer already passed through the recurrent computation. The rest of the state may still favor 18. The exchange has created a conflict the original task never presented.
+
+We follow a particular case through the computations. The correct destinations are 0 from 18 and 2 from 20. Replacing only the embedding of the previous answer leaves the reference response at 0. Replacing only the later trace changes it to \textbf{9}. Replacing both produces \textbf{2} while preserving the answers to the two explicit questions. The surprising fact about this case is stronger than a failed prediction from adding changes. There is no way to mix the three separately observed response vectors linearly to make 2 win, even with arbitrary negative weights and full access to the label.
+
+\subsection*{Two levels of evidence}
+
+Our main result concerns a finite set of such decisions in trained networks. A separate question concerns the training intervention that brought many of the decisions within reach. For that intervention the evidence is mixed. We show where a curriculum that breaks agreement between two information sources helps, where it falls short, and why the geometric result survives a more cautious reading of the behavioral gains.
+
+\subsection{Four progressively stronger tests}
+
+\textbf{Does the trained predictor use the appropriate source?} On a first cyclic table we matched inputs and answers within every training batch. One course sometimes changed a named request so that the origin differed from the last answer. All three starts improved on a joint behavioral test. None met every practical criterion. Tests on three more tables include a particularly weak fit. We retain all of them.
+
+\textbf{Does exchanging a later trace suffice?} In the main replication, 173 of 776 ordinarily successful pairs passed the late exchange. Changing the embedded answer as well raised this count to 754. We required both references to change to their respective partner destinations. Both histories had to preserve both explicit choices. Strictly fewer conditions would have made this test easier.
+
+\textbf{Are the changes additive?} A test that thresholds several answers and takes their conjunction can produce apparent interaction on its own. We therefore examine the actual 23 output scores. We compare two fixed extrapolations and then give a hypothetical examiner progressively more freedom. Even fitting three real coefficients separately for each individual decision leaves 94 of 1,508 eligible references impossible. We reproduce the cases before the final normalization to check that rounding in the output layer did not create them.
+
+\textbf{How much new direction is necessary?} We compare a subspace built from the three old responses with the cone of directions that make the desired class win. A geometric impossibility can accompany a small angular separation. We resolve the minimum squared fraction to absolute interval width at most one part in ten billion for each of 179 cases, including the comparison course and second panel.
+
+These tests use different denominators. The ordinary test includes every pair. The question about explaining a successful joint change conditions on that success. The angular question then conditions on an obstruction. The three restrictions are explicit in the tables below.
+
+\subsection{What is already known}
+
+Causal mediation and path interventions can localize components involved in a model response \cite{vig,paths}. Exchanging an activation between histories also permits a direct comparison with a hypothesized abstract operation \cite{geo,theory}. We use a simple prediction about the affected answer, together with explicit constraints on which other answers should stay fixed. We specify a site by its role in the transition. We do not search for hidden units with a preferred pattern.
+
+Simultaneous intervention on several components has direct precedent. Yan et al. seek influential sets using a flexible optimization procedure \cite{multi}. Vaidyanathan et al. analyze how effects attributed to a component can depend on other mediators \cite{interact}. In our experiment the three contributions are few enough to enumerate. We have no need for a sparse approximation or an attribution convention to choose the relevant subset. We can score both neighbors of every edge and ask whether the measured changes at the output could account for the joint decision.
+
+Several studies show why intervention content, scoring and the validity of transplanted states matter \cite{best,patch,grant,divg}. We use a partner's actual emitted symbol, preserve recipient questions and compute downstream dynamics again. Even a coherent replacement can conflict with the recipient's preceding response. An exact proof about the resulting scores describes that intervention only. It cannot establish the independence of an internal variable in unmodified computation.
+
+\subsection*{A closer comparison}
+
+Ding et al. test cache carriers in latent reasoning by crossing portions of the cache and components within them, including suffix and decoded controls \cite{scit}. Their separation of a decodable symbol from a transferable computation is particularly pertinent. We separate a symbol at entry, its concurrent added current and its subsequent use. We then ask a further question about the entire family of linear combinations of the separately observed responses to \textbf{the same question}.
+
+\subsection{Which contribution is new?}
+
+Recurrent sequence models can retain information in nonlinear form \cite{onion}. Mechanistic studies of associative recall compare storage and retrieval across architectures \cite{ssm}. Counterfactual contrast can improve compositional quantitative reasoning \cite{comp}. Work on looped models examines whether a correct intermediate answer is usable in another computation \cite{loop}. These themes motivate our experiment. We use a deliberately small system in which the timing and meaning of a replaced answer are specified exactly.
+
+There is also an established geometry of labels that cannot win. Grivas, Bogoychev and Lopez examine classes that cannot achieve an argmax through a low-rank output layer \cite{arg}. Here the original readout demonstrably emits the desired class. The restriction is local. For each question we allow every direction in the span of responses measured under three interventions on the same model. Its dimension is at most three in a 32-dimensional terminal representation. A different question generally produces a different span.
+
+Angles between cones, distances to ill-posed feasibility problems and subdivision tests for quadratic positivity are established mathematical topics \cite{angles,special,deol,grass,copo}. The distance in this paper has a direct interpretation as a fraction of squared state length. We use a primal witness and a separate finite cover to certify both ends of an interval.
+
+\textbf{Scope of the originality claim.} The contribution we can defend is the combination of matched feedback lessons, full path exchanges, exact coverage bounds on observed successes and casewise angular certificates in this recurrent task. In particular, the gap between the distance the trained circuit travels and the distance the decision requires is a measured result. We found no matching report in the literature searched. We claim no priority for feedback, multi-site patching, linear feasibility or cone angles themselves. The audit records the closest comparisons and the steps needed to challenge this assessment.
+
+\section{The two-leg task}
+
+A station and a service determine a new station. Let $\pi $ and $\rho $ be permutations of the integers 0 through 22. For station $x$ and service $s$ set
+
+\begin{equation}\label{eq:1}
+\fitmath{\begin{gathered}
+F(x,s) = \pi ((\pi ^{-1}(x) + \rho (s)) \bmod  23).
+\end{gathered}}
+\end{equation}
+
+A trip is $x \to  m \to  y$ with $m=F(x,s)$ and $y=F(m,t)$. We require three different stations and two different services. A paired trip has a different intermediate station $m'$ but the same second service $t$. Since every service is bijective, $y'\ne y$. This makes the direction of a correct behavioral change unambiguous.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/qscene.pdf}
+\caption{Two histories in the first table. Both start at station 0. A reference follows the station just reached. An explicit alternative overrides it. Rows use station numbers. The service numbers are labels for the rules.}\label{fig:qscene}
+\end{figure}
+
+After each first answer, branch into the same three questions. The reference carries no station name. Its target is $y$ for the upper history and $y'$ for the lower. A continuation names the correct intermediate station. A redirection names the other intermediate station. Both explicit answers must follow the origin actually named. The English glosses describe the symbols. The predictor never sees these sentences.
+
+\subsection{A trial in seven ticks}
+
+Let $B$ be a 48-by-32 embedding matrix. Token $1+x$ is station $x$, token $24+s$ is service $s$, token 47 requests an answer and token 0 denotes the reference. All station scores are read through the corresponding rows of $B$. The input to the first layer before the additional current is $e(i)=\sqrt{32} B_{i}$. The first three ticks are
+
+\begin{equation}\label{eq:2}
+\fitmath{\begin{gathered}
+1+x,\qquad 24+s,\qquad 47.
+\end{gathered}}
+\end{equation}
+
+A deterministic readout chooses among 23 stations. Let $a$ denote the answer actually emitted. The four remaining ticks are
+
+\begin{equation}\label{eq:3}
+\fitmath{\begin{gathered}
+1+a,\qquad q,\qquad 24+t,\qquad 47.
+\end{gathered}}
+\end{equation}
+
+For the reference $q=0$. For the explicit requests $q$ is $1+m$ or $1+m'$. Even after a first-leg error, the visible origin of the explicit continuation is the correct journey origin. This is exactly the test of a stated origin. A pair that has a first error cannot pass the complete task. The hidden state starts at zero and is never reset between these questions and the preceding first leg. Each of the three alternatives begins from the same recipient history.
+
+\textbf{Timing and supplied structure.} The clock identifies when an answer is read, fed back and stored. Each response occupies one symbol. There is no choice about whether to speak, no trained end marker, no sentence generation and no display. On the first task, index zero had no use as a content word. Here it is a frozen input with the reset function explicitly disabled. A mistaken reset would remove the very path under investigation.
+
+\subsection*{Why use this restriction?}
+
+It lets us ask whether the same network can exploit its previous answer while accepting a contrary explicit origin under a matched two-leg computation. That is a prerequisite for a much richer language experiment. The syntax here supplies much of the information a language system would need to infer.
+
+\subsection{A two-layer recurrent predictor}
+
+The fixed core is the small model used in the single-leg studies \cite{grover,stable}. It has two successive layers of width $d=32$. Each keeps a voltage $v$ and a delayed normalized drive $u_{-}$. The total recurrent core state is 128 real numbers. Write $\odot $ for coordinatewise multiplication, $\sigma $ for the logistic function and $f(z)=z\odot \sigma (z)$. Define
+
+\begin{equation}\label{eq:4}
+\fitmath{\begin{gathered}
+N(x)=x / \sqrt{\Vert x\Vert ^{2}/d + 10^{-5}}.
+\end{gathered}}
+\end{equation}
+
+At one layer and tick let $x$ be the incoming residual. Each matrix below is specific to the layer. The first calculation shifts part of the input back one tick.
+
+\begin{equation}\label{eq:5}
+\fitmath{\begin{gathered}
+u=N(x),\quad b=u+\sigma (\lambda )\odot (u_{-}-u),\quad (k,g,r)=D b.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:6}
+\fitmath{\begin{gathered}
+a=\sigma (k+\ell ),\quad v'=a\odot v + (1-a)\odot \tanh (g).
+\end{gathered}}
+\end{equation}
+
+The local symbol $a$ in (6) is a retention vector. Conditional on the input it describes a leaky integrator with total conductance $-\log (a)$ over a unit interval. The layer uses this voltage in a gated residual block.
+
+\begin{equation}\label{eq:7}
+\fitmath{\begin{gathered}
+y=x+P(N(v')\odot f(r)),\quad (h,p)=M N(y).
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:8}
+\fitmath{\begin{gathered}
+x'=y+R(f(h)\odot p).
+\end{gathered}}
+\end{equation}
+
+The state returned by the layer is $(v',u)$. Supply $x'$ to the next layer at the same tick. Call the last residual $H$. The logits are $z_{j}=B_{1+j}\cdot N(H)$ for $0\leq j\leq 22$. The output has no independent bias. This fact matters for the geometry in Section 7. The four maps $D,P,M,R$ have output widths $3d,d,4d,d$ respectively. The last map takes $2d$ inputs. Lag and leakage each contribute $d$ trainable values in the original fit.
+
+The pointwise integrator in (6) need not produce a pointwise answer. The port mixes channels within the same tick, the next layer receives those mixed features, and both retain their delayed drives. An independently replaced field can therefore affect the dynamics even on a step that supplies no new station name.
+
+\subsection{A field written once per trial}
+
+The extension has 32 stored values. It writes them from the actual feedback station and the preceding request marker. Define a contact $c(i)=C N(e(i))$. Let $i=1+a$ be the feedback token, and form
+
+\begin{equation}\label{eq:9}
+\fitmath{\begin{gathered}
+b=c(i)+\sigma (\eta )\odot (c(47)-c(i)),\qquad (p,r)=U b+u.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:10}
+\fitmath{\begin{gathered}
+V(i)=\sigma (r)\odot \tanh (p).
+\end{gathered}}
+\end{equation}
+
+For a token $j$ and stored field $V$, the added drive is
+
+\begin{equation}\label{eq:11}
+\fitmath{\begin{gathered}
+T(j,V)=S((1+\tanh (A c(j)+b_{A}))\odot V).
+\end{gathered}}
+\end{equation}
+
+At tick four the input is $e(i)+T(i,V(i))$. At ticks five through seven it is $e(j)+T(j,V(i))$ with $j$ supplied by the corresponding question token. The storage field never changes during those three steps. The model can change its use of the field at each token.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/qpath.pdf}
+\caption{One recurrent circuit. The feedback tick receives a scaled answer embedding E and a modulated return W. The same stored vector also contributes L during the three later ticks. Shaded sources can be replaced independently for diagnosis.}\label{fig:qpath}
+\end{figure}
+
+The fixed marker permits an isolated construction of the exact stored value for a specified answer. This has a useful methodological consequence. A failed late substitution cannot be blamed on having to estimate a donor vector from an unrelated prompt. Both the intact and substituted values have a defined source in the same network.
+
+\subsection{What the two learning stages change}
+
+\textbf{The single-leg parent.} All 48 embedding rows, two layers and their tied output use $48d+2(10d^{2}+2d)=22,144$ parameters. Each parent learns a single table using all 300 practice cells in every update for 32,000 steps. The decayed condition uses AdamW with step size 0.003 and weight decay 0.2 \cite{adamw}. These are the endpoints of a prior experiment that also tested other conditions. We chose the rule-trained decayed family in advance for the two-leg study. Its final endpoints are frozen, including weak ones.
+
+\textbf{The extension.} The additional maps $C,U,A,S$, their specified biases and $\eta $ have
+
+\begin{equation}\label{eq:12}
+\fitmath{\begin{gathered}
+d^{2} + (2d^{2}+2d) + (d^{2}+d) + d^{2} + d = 5,248
+\end{gathered}}
+\end{equation}
+
+coefficients. The full predictor has 27,392. Only the new coefficients change during two-leg training. Set $S$ to zero at the start so every added current vanishes. The other projections have nonzero random weights. The first step can change $S$. Later steps can change the write as well. We check these gradients against a zero-current control.
+
+\textbf{Training target.} Provide the true station only on the feedback tick in training. Minimize mean cross-entropy on the second destination, with no loss on a path swap. The three first-leg ticks are unaffected by the extension. Cache their states only after comparing with direct computation. The loss can differentiate through all four remaining ticks. The teacher disappears for evaluation. A wrong first response remains in the live history.
+
+Use Adam \cite{adam} at 0.003, moment rates 0.9 and 0.999, denominator offset $10^{-8}$ and zero weight decay. Clip the global gradient norm to one. Thirty-two passes over the 2,048 pairs, with 16 pairs per update, give 4,096 updates and 131,072 supervised second answers per fit. Score the fixed endpoint without checkpoint selection.
+
+\subsection{Keeping the marginal lessons identical}
+
+Index the two trips in a pair by $r=0,1$. Write $P_{r}$ for its first question and correct feedback, $N_{r}$ for the explicit second question with its correct answer, and $I_{r}$ for the reference with its correct answer. In a batch of 16 pairs use slot $(j+e)$ modulo four, with pair position $j$ and epoch $e$ starting at zero. Every batch has four pairs per slot.
+
+\textbf{Agree.} In slots 0 and 2 use $(P_{r},I_{r})$. In slots 1 and 3 use $(P_{r},N_{r})$. Thus the previous station and any explicitly named origin agree.
+
+\textbf{Vary.} Change only slot 3. For each of its four pairs use
+
+\begin{equation}\label{eq:13}
+\fitmath{\begin{gathered}
+(P_{0},N_{1}),\qquad (P_{1},N_{0}).
+\end{gathered}}
+\end{equation}
+
+The new explicit origin changes the correct second answer, since both histories share a service and that service is bijective. No flag signals that an exchange has occurred. The model must use the current question to distinguish reference from redirection.
+
+\subsection*{What is controlled?}
+
+Eight of the 32 examples change their mapping within each update. The entire list of first inputs and feedback tokens is identical. The multiset of second questions \textbf{together with their answers} is also identical. This is checked in every update. The alternative cannot gain extra practice with a particular destination, an easier second service or a previously missing word. The joint distribution of the two parts is deliberately different. The resulting gradient paths and optimization difficulty may differ.
+
+We include an initial control with zero sending weights, called Null. On the first table we also train Named, which always specifies the true origin, and Implied, which always uses the reference. They separate two types of practice. They do not share the exact marginals of the mixed courses.
+
+\subsection{Seen cells and held compositions}
+
+For each table, shuffle the 529 cells and separate 300 for training, 115 for monitoring and 114 for reserved journeys. Training pairs use only training cells. For testing, both legs must come from the reserved cells. These cells already appeared in evaluations of the parents. Calling them reserved describes their separation from fitting. We had access to earlier grades when designing these studies.
+
+Form all connected trips in a split. Group by initial station and second service. For training, choose from all unordered pairs within groups. For evaluation, take consecutive trips two at a time in each sorted group. Regroup leftovers by their ordered pair of services. A second matching by the same procedure gives the Other panel. It has identical services on the two histories but different starting stations. No trip is repeated across the panels of one table.
+
+\begin{table}[htbp]\centering
+\caption{Pairing and reuse of reserved cells.}\label{tab:qtrips}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Table} & \textbf{Main} & \textbf{First} & \textbf{Last} & \textbf{Union} & \textbf{Other} & \textbf{First} & \textbf{Last} & \textbf{Union} \\\midrule
+First & 135 & 100 & 99 & 106 & 39 & 52 & 55 & 81 \\
+A & 105 & 91 & 93 & 106 & 42 & 57 & 60 & 85 \\
+B & 128 & 97 & 101 & 110 & 40 & 56 & 63 & 84 \\
+C & 115 & 95 & 99 & 109 & 41 & 46 & 66 & 90 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Main and Other give pairs. First and Last count different cells used for each leg. Union counts cells used in either leg. A cell can occur in both panels. All tables reserve 114 cells.\par
+\end{table}
+
+The numbers of possible practice pairs are 9,938, 10,176, 9,632 and 10,234, respectively. There are 488, 447, 471 and 462 eligible reserved trips before matching. Each seed draws its training pairs without replacement. The two courses matched to that seed receive exactly those pairs.
+
+A first leg or a second leg can appear in many trips. Table 1 shows how small the support is. On table A the main test contains 210 trips made from only 106 cells. Repeating the panel on another start measures optimization variation. Treating those 420 history evaluations as independent trials of generalization would give misleading uncertainty estimates.
+
+\section{What improves without intervention?}
+
+A top score must exceed its nearest competitor by more than $10^{-6}$. An unresolved top choice earns no credit. The actual argmax still enters the model as feedback. Let $O$ denote the set of pairs for which both first answers and all six second answers pass. We also use $O$ for its size when writing a count.
+
+\begin{table}[htbp]\centering
+\caption{Unmodified circuit, both histories correct.}\label{tab:qordinary}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}clrrrrrr@{}}\toprule
+\textbf{Start} & \textbf{Lesson} & \textbf{First} & \textbf{Ref.} & \textbf{Same} & \textbf{Other} & \textbf{Full} & \textbf{Extra} \\\midrule
+1 & Null & 135 & 33 & 135 & 76 & 13 & 4 \\
+1 & Named & 135 & 37 & 135 & 100 & 25 & 8 \\
+1 & Implied & 135 & 135 & 135 & 67 & 67 & 21 \\
+1 & Agree & 135 & 135 & 135 & 72 & 72 & 23 \\
+1 & Vary & 135 & 123 & 135 & 122 & 115 & 37 \\
+2 & Null & 135 & 120 & 135 & 127 & 115 & 30 \\
+2 & Named & 135 & 128 & 135 & 117 & 110 & 28 \\
+2 & Implied & 135 & 135 & 135 & 102 & 102 & 29 \\
+2 & Agree & 135 & 135 & 135 & 110 & 110 & 28 \\
+2 & Vary & 135 & 135 & 135 & 133 & 133 & 38 \\
+3 & Null & 125 & 56 & 128 & 57 & 31 & 7 \\
+3 & Named & 125 & 39 & 133 & 77 & 23 & 6 \\
+3 & Implied & 125 & 125 & 128 & 53 & 47 & 11 \\
+3 & Agree & 125 & 125 & 131 & 54 & 49 & 12 \\
+3 & Vary & 125 & 104 & 128 & 115 & 95 & 27 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright First, reference, explicit continuation and explicit redirection are separate checks out of 135 pairs. Full requires all four. Extra applies the full requirement to the other 39 pairs.\par
+\end{table}
+
+The first three numbers in the Full column within each start illustrate why the joint metric matters. Named can improve a redirection without making a reference work. Implied can yield nearly perfect ordinary references yet miss many redirections. The initial response is frozen across lessons. Its 125/135 on start 3 limits all joint scores there.
+
+The first-table protocol and frozen implementation \cite{write,writecheck} concern this operational task and a later trace replacement. They precede the broader family of exchanges below.
+
+\subsection{A consistent gain with real costs}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/qchange.pdf}
+\caption{Agree and Vary across starts. Each segment joins two courses using the same parent and minibatches. Counts describe tests passed under ordinary operation, before any intervention.}\label{fig:qchange}
+\end{figure}
+
+\begin{table}[htbp]\centering
+\caption{Moving from Agree to Vary on the first 135 pairs.}\label{tab:qcross}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Start} & \textbf{Gained} & \textbf{Lost} & \textbf{Net} & \textbf{Ref. kept} & \textbf{Same kept} & \textbf{Pass} & \textbf{Late} \\\midrule
+1 & 48 & 5 & 43 & 123/135 & 135/135 & 0 & 0 \\
+2 & 23 & 0 & 23 & 135/135 & 135/135 & 0 & 0 \\
+3 & 51 & 5 & 46 & 104/125 & 124/131 & 0 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Kept fractions condition on Agree being right. Pass encodes the full training criterion, Late the separate 100-pair criterion for exchanging the held value alone.\par
+\end{table}
+
+The primary requirement was at least 108 complete pairs, a gain of at least 27 and preservation of at least 95\% of formerly correct reference pairs and formerly correct explicit continuations separately. First responses had to remain unchanged. In start 1 the mixed course with redirection lost 12 formerly correct references. Start 2 gained only 23 pairs. Start 3 missed both the overall score and reference retention. The original hypothesis fails on \textbf{each} start \cite{wbr}.
+
+The smaller test required at least 32 complete pairs and a gain of eight out of 39. The respective changes were 23 to 37, 28 to 38 and 12 to 27. Only the first two pass. We retain that failure alongside the directional improvement. Pooling gains would hide the different reasons for missing the criteria.
+
+\subsection{An early effect and a later read}
+
+To diagnose the first-table results, we wrote a further protocol after observing them \cite{twin,twinc}. For each history hold the first three ticks and the actual choice fixed. Call its feedback token $i$. Construct an alternative token $j$, usually from the partner's actual first answer. Choose independently which token supplies each of three contributions.
+
+\textbf{E, bit 1.} The scaled input embedding on the feedback tick. Write $i_{E}=j$ when the bit is set and $i_{E}=i$ otherwise. Use analogous definitions for $i_{W}$ and $i_{L}$.
+
+\textbf{W, bit 2.} The additional projection on that same tick. Its gate and stored value take their input from the same selected source. The complete drive entering the recurrent core on tick four becomes
+
+\begin{equation}\label{eq:14}
+\fitmath{\begin{gathered}
+x_{4}=e(i_{E}) + T(i_{W},V(i_{W})).
+\end{gathered}}
+\end{equation}
+
+\textbf{L, bit 4.} The held field used on all later ticks. For the recipient question tokens $q_{k}$ the drives are
+
+\begin{equation}\label{eq:15}
+\fitmath{\begin{gathered}
+x_{k}=e(q_{k})+T(q_{k},V(i_{L})),\qquad k=5,6,7.
+\end{gathered}}
+\end{equation}
+
+Every recurrent update after the changed input is recomputed. No state in a later layer is clamped to the original trajectory. The sum of selected bits is the mask number. Thus 4 changes only the later read. Mask 5 changes the embedding and later field while retaining the original concurrent projection. Mask 7 supplies one coherent alternative for all three paths.
+
+Only the zero mask measures unassisted behavior. Even 7 changes the feedback from what the model actually emitted. Masks such as 5 can present mutually inconsistent drives. Their use is to isolate controlled differences in the numerical program, with no assumption that such states occur during ordinary use.
+
+\subsection{Which choices should move?}
+
+For a pair in $O$, substitute each partner's answer into the other history. Require the reference to follow the substituted origin. Require each explicitly named origin to retain its own destination. Call the resulting set $J_{S}$ under mask $S$. For a history with original destination $y$ and partner destination $y'$ the desired responses in order are
+
+\begin{equation}\label{eq:16}
+\fitmath{\begin{gathered}
+\operatorname{ordinary}\quad (y,y,y'),\qquad \operatorname{exchanged}\quad (y',y,y').
+\end{gathered}}
+\end{equation}
+
+On the other side the roles reverse. Thus $J_{S}\subseteq O$ by construction. Because the first and partner destinations differ, $J_{0}$ is empty. This is an important floor effect. It is a property of the score. It is not evidence for a dynamical mechanism.
+
+\begin{table}[htbp]\centering
+\caption{Complete pairs after each path exchange in Vary.}\label{tab:qswaps}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+\textbf{Panel} & \textbf{Fit} & \textbf{O} & \textbf{0} & \textbf{E} & \textbf{W} & \textbf{EW} & \textbf{L} & \textbf{EL} & \textbf{WL} & \textbf{All} \\\midrule
+Main & 1 & 115 & 0 & 3 & 0 & 3 & 12 & 114 & 16 & 114 \\
+Main & 2 & 133 & 0 & 29 & 0 & 29 & 14 & 133 & 14 & 133 \\
+Main & 3 & 95 & 0 & 0 & 0 & 0 & 58 & 94 & 59 & 92 \\
+Other & 1 & 37 & 0 & 1 & 0 & 1 & 5 & 37 & 5 & 36 \\
+Other & 2 & 38 & 0 & 10 & 0 & 10 & 5 & 36 & 5 & 36 \\
+Other & 3 & 27 & 0 & 0 & 0 & 0 & 14 & 26 & 14 & 26 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Main uses 135 pairs and Other 39. O is the ordinary ceiling. Column 0 keeps all sources. All exchanges all three. Correct ordinary behavior and preservation of both explicit requests on both sides are mandatory.\par
+\end{table}
+
+The original requirement of 100 complete pairs after exchanging only the later trace is missed by a wide margin. The coherent exchange repairs 102, 119 and 36 previously failing pairs relative to L, spoiling 0, 0 and 2. It still cannot attain 100 in start 3, whose ordinary score is already only 95. That ceiling was known before the coherent exchange study began.
+
+\subsection{What did the held trace miss?}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/qpaths.pdf}
+\caption{All eight choices of source on the main panel. The direct embedding and the later value together come close to the coherent intervention. The combination of the two write-related terms W and L does not.}\label{fig:qpaths}
+\end{figure}
+
+The prospective recovery question was whether the coherent exchange could close half the gap between L and the ordinary ceiling on each start, net of new errors. In count notation we required $O>J_{4}$ and
+
+\begin{equation}\label{eq:17}
+\fitmath{\begin{gathered}
+2(J_{7}-J_{4}) \geq  O-J_{4}.
+\end{gathered}}
+\end{equation}
+
+The recovered fractions are 102/103, 119/119 and 34/37. The same criterion passes on the additional 39 pairs in each start. Substituting W in addition to L gives only 16, 14 and 59 main successes. This control fails. In contrast, combining E with L comes close to the coherent substitution on both panels.
+
+The contrast for EL, subtracting both single interventions and adding back the empty control, is 99, 90 and 36 on the main panel. This was an exploratory finding on the first table. The next study tests whether it survives on other tables. The result so far does not tell us how the underlying scores combine. Indeed, neither a physical synergy nor even a score interaction is logically necessary for a positive interaction on this test.
+
+\subsection{Is the replacement code simply mislabeled?}
+
+Each of 270 histories on the main panel permits 23 replacements. For each replacement we can derive the expected destination of the reference from the service. Across the 23 origins these destinations are all different. A reordering of the replacement labels can match at most the number of distinct valid outputs in this history. The bound is attained by keeping one occurrence of each output, assigning it the matching label and completing the remaining bijection arbitrarily.
+
+\begin{table}[htbp]\centering
+\caption{Sweep over every station as replacement, main Vary.}\label{tab:qfull}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{L} & \textbf{Perm.} & \textbf{EL ref.} & \textbf{Three} & \textbf{All} & \textbf{EWL ref.} & \textbf{Three} & \textbf{All} \\\midrule
+1 & 3,072 & 3,203 & 6,038 & 5,572 & 110 & 6,047 & 5,556 & 107 \\
+2 & 2,040 & 2,319 & 6,210 & 6,063 & 208 & 6,210 & 6,064 & 208 \\
+3 & 4,958 & 4,981 & 6,052 & 5,237 & 107 & 6,049 & 5,195 & 109 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright L and both reference columns are out of 6,210. Perm. gives L the best relabeling separately for each history. Three requires all three responses. All counts histories that handle all 23 replacements out of 270. These are examiner substitutions.\par
+\end{table}
+
+Perm. allows this maximally favorable reordering separately within each history. There is little room to repair the late exchange. In start 2 a perfect examiner adds 279 successes to 2,040. EL already gives 6,210 correct references without reordering. Correct reference choices alone overstate robustness. In this start, only 208 of the 270 histories pass all three branches for \textbf{every} supplied station under EL.
+
+The underlying enumeration crosses 15 endpoints, 348 histories, 23 possible answers, eight masks and three questions, giving 2,881,440 choices. The original answer is among the replacements. Self exchanges are checked on every mask. The zero-return condition checks that W and L cannot affect answers in the absence of a learned projection. These are tests of an observable interface to the model. No general bound on information in its full state follows.
+
+\section{Does the result repeat?}
+
+The replication \cite{split,sirep} starts with nine historical single-leg predictors. Letters A, B and C denote table seeds 193051, 507667 and 820993. Suffixes 1, 2 and 3 denote initial seeds 72011, 82013 and 92033. Each receives matched Agree and Vary lessons. We retain a zero-return control for every parent. The held journeys change with the table. The rule family and task are the same.
+
+\begin{table}[htbp]\centering
+\caption{Replication on the main panels.}\label{tab:qrep}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Pairs} & \textbf{Agree} & \textbf{Vary} & \textbf{E} & \textbf{L} & \textbf{EL} & \textbf{EWL} & \textbf{Diff.} \\\midrule
+A1 & 105 & 44 & 96 & 0 & 47 & 96 & 96 & 49 \\
+A2 & 105 & 56 & 84 & 0 & 23 & 83 & 83 & 60 \\
+A3 & 105 & 45 & 90 & 0 & 58 & 88 & 86 & 30 \\
+B1 & 128 & 75 & 124 & 11 & 19 & 122 & 122 & 92 \\
+B2 & 128 & 55 & 75 & 6 & 11 & 73 & 74 & 56 \\
+B3 & 128 & 53 & 108 & 22 & 3 & 107 & 107 & 82 \\
+C1 & 115 & 55 & 71 & 45 & 0 & 64 & 64 & 19 \\
+C2 & 115 & 8 & 19 & 0 & 10 & 15 & 15 & 5 \\
+C3 & 115 & 81 & 109 & 52 & 2 & 106 & 105 & 52 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Agree and Vary show ordinary completion. Remaining columns show complete interventions on Vary. Diff. is EL \ensuremath{-} E \ensuremath{-} L, since the unaltered control scores zero here. Shading marks failed size criteria.\par
+\end{table}
+
+Across the nine comparisons, Vary completes 776 of 1,044 pairs. Agree completes 472. Vary improves the count in each fit. Its worst case, C2, rises from 8 to 19 of 115. That change is small in absolute terms. Only 15 pairs in C2 also meet the EL criterion. The earlier all-start target therefore has no automatic extension to this panel.
+
+The prospective replication concerns the \textbf{difference of counts} in the last column and the remaining gap to ordinary success, both measured on Vary. EWL provides a coherence control. The primary intervention is EL because it distinguished the two paths in the first exploratory result.
+
+\subsection{A predeclared size that did not hold}
+
+Define the interaction on the all-or-nothing test for a fit with $n$ pairs by
+
+\begin{equation}\label{eq:18}
+\fitmath{\begin{gathered}
+I=(J_{5}-J_{1}-J_{4}+J_{0})/n.
+\end{gathered}}
+\end{equation}
+
+We required $I\geq 0.20$ in every fit. This is below the weakest exploratory result of 36/135. We further required recovery of at least half the room left above L, using (17) with 5 in place of 7.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/qcontrasts.pdf}
+\caption{Interaction as a share of all pairs within each fit. Two fits miss the 20\% requirement. The threshold, drawn here as a vertical line, is common across the three tables.}\label{fig:qcontrasts}
+\end{figure}
+
+All nine fits pass the half-gap criterion. C1 and C2 miss the size test. The primary replication is therefore negative. The weakest contrast is 5/115. The strongest is 92/128. Both remain in the record.
+
+The weaker results admit different explanations. C2 has few ordinary opportunities and cannot reach the required contrast of 23 even with a perfect switch on each one. C1 has 71 ordinary opportunities but 45 successes under E alone. The room to show a large difference after subtracting the separate effects is smaller than ordinary accuracy might suggest.
+
+\subsection{Inspecting the ordinary ceiling}
+
+\begin{table}[htbp]\centering
+\caption{Ordinary opportunities and the two intervention criteria.}\label{tab:qbreak}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Pairs} & \textbf{First} & \textbf{Ref.} & \textbf{Same} & \textbf{Other} & \textbf{O} & \textbf{Size} & \textbf{Half} \\\midrule
+A1 & 105 & 105 & 102 & 105 & 97 & 96 & 1 & 1 \\
+A2 & 105 & 105 & 98 & 101 & 88 & 84 & 1 & 1 \\
+A3 & 105 & 99 & 97 & 101 & 98 & 90 & 1 & 1 \\
+B1 & 128 & 128 & 128 & 128 & 124 & 124 & 1 & 1 \\
+B2 & 128 & 120 & 88 & 116 & 101 & 75 & 1 & 1 \\
+B3 & 128 & 128 & 113 & 127 & 116 & 108 & 1 & 1 \\
+C1 & 115 & 111 & 84 & 107 & 88 & 71 & 0 & 1 \\
+C2 & 115 & 68 & 36 & 53 & 46 & 19 & 0 & 1 \\
+C3 & 115 & 115 & 112 & 113 & 112 & 109 & 1 & 1 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Reference here requires both first answers as well. Same and Other are the explicit checks. O requires everything. Size and Half are binary outcomes for the count contrast and the fraction recovered.\par
+\end{table}
+
+For C2 the 68 successful first pairs and 36 first-plus-reference pairs reveal a problem that precedes any exchange. Its two named columns are also weak. A projection that recovers every attainable switch could leave this predictor unsuitable for use. Conversely, C3 scores 109 ordinarily and 106 under EL. It responds strongly to E in isolation, with 52 successes, but to L alone in only two.
+
+\subsection*{A caution about conditioning}
+
+Judging the intervention only where all ordinary questions succeeded makes the causal question coherent. On such a pair we know the intended recipient and donor symbols were produced correctly and all explicit answers are available. This is also a selection on behavior. Changing the lesson changes membership in $O$. Comparing fractions of $O$ across courses would change the case mix.
+
+Our operational totals always keep the denominator of all pairs. We use conditional fractions to describe the additional requirements inside a fixed set of opportunities. At no point do we count a switch as a repair to an ordinary wrong first answer.
+
+\subsection{A different partner rule}
+
+On the main panel both histories begin at the same station. On the Other panel they begin at different stations and take the same first service, so the second history is no longer a plausible continuation from the same initial location. Both panels require the service on the second leg to agree.
+
+\begin{table}[htbp]\centering
+\caption{Second panel formed from the remaining trips.}\label{tab:qsecond}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Pairs} & \textbf{Agree} & \textbf{Vary} & \textbf{E} & \textbf{L} & \textbf{EL} & \textbf{EWL} & \textbf{Diff.} \\\midrule
+A1 & 42 & 14 & 40 & 0 & 19 & 37 & 38 & 18 \\
+A2 & 42 & 21 & 31 & 0 & 16 & 29 & 29 & 13 \\
+A3 & 42 & 14 & 36 & 0 & 25 & 35 & 34 & 10 \\
+B1 & 40 & 23 & 36 & 1 & 9 & 36 & 36 & 26 \\
+B2 & 40 & 22 & 25 & 2 & 5 & 24 & 24 & 17 \\
+B3 & 40 & 14 & 34 & 6 & 2 & 33 & 32 & 25 \\
+C1 & 41 & 23 & 27 & 15 & 0 & 24 & 24 & 9 \\
+C2 & 41 & 1 & 6 & 0 & 1 & 3 & 3 & 2 \\
+C3 & 41 & 32 & 40 & 21 & 1 & 40 & 40 & 18 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright All columns have the same meanings as in the main replication. C2 misses both requirements. The other eight satisfy both.\par
+\end{table}
+
+The two replication requirements pass in eight of nine cases on this second panel. C2 has only six ordinary successes, giving EL three successful pairs against one for L. This recovers two of the five available improvements. The contrast is two pairs. Both tests fail.
+
+\subsection*{What the replication adds}
+
+The pairs now differ in how identities can be carried through the sequence. A mechanism tied entirely to a changed first service cannot explain successful switches when the first service is common. The panels are still assembled from the same reserved cells and share model parameters. The second panel is a further behavioral condition within an experiment. It does not supply another set of trained predictors.
+
+The large heterogeneity in the table scores is itself a reason to look at the vectors underlying the switches. A single pooled interaction would conflate an absence of correct initial decisions, a strong effect of one input alone and genuine joint dependence.
+
+\section{What can a nonlinear success metric create?}
+
+Suppose two switches $e,l\in \{0,1\}$ change the relative score of a desired class against a rival according to
+
+\begin{equation}\label{eq:19}
+\fitmath{\begin{gathered}
+m(e,l)=2e+2l-3.
+\end{gathered}}
+\end{equation}
+
+The effect of either switch is two at both settings of the other. Yet the class wins only when both switches are on. The contrast of the four binary wins is one, its largest possible value under a zero baseline with nonnegative single scores. Repeating this decision across several questions and taking a conjunction does nothing to resolve the ambiguity.
+
+A related analysis treats the winners at the eight masks as a labeling of a binary cube. It asks whether \textbf{some} affine score system could have produced these winners \cite{cud,cua}. All 25,434 partner cubes in this replication admit such a description individually. In the first-table sweep only two of 360,180 fail that test. The linear explanations in that calculation are allowed to choose entirely new scores for every case. Even the base score need not equal the measured one.
+
+\subsection*{Keep the measured responses}
+
+The question here concerns whether a prediction made from the \textbf{observed} base, E-only and L-only responses could have produced the EL decision. This ties the comparison to what the predictor actually computed. At a fixed question let $H_{s}$ and $z_{s}$ be the terminal residual and output vector at mask $s$. Capital $H$ always refers to a vector before the final normalization.
+
+Define the tied readout matrix $B_{*}$ as the 23 station rows of $B$ in order. We use all 23 logits, including rivals irrelevant to a binary comparison between the two journey destinations. The interventions are unassisted by those rivals or the correct label. Only subsequent diagnostic fits see the answers.
+
+\subsection{Add the changes at two different sites}
+
+The additive prediction in output space is
+
+\begin{equation}\label{eq:20}
+\fitmath{\begin{gathered}
+A=z_{1}+z_{4}-z_{0}.
+\end{gathered}}
+\end{equation}
+
+The analogous prediction immediately before the final normalization is
+
+\begin{equation}\label{eq:21}
+\fitmath{\begin{gathered}
+B_{\operatorname{pred}}=B_{*} N(H_{1}+H_{4}-H_{0}).
+\end{gathered}}
+\end{equation}
+
+We compute the first sum in double precision from the original single-precision logits. For (21) we sum in double precision, cast to the original precision and run the original readout. Neither calculation uses the observed response at 5. Both retain the ordinary top-gap test.
+
+\begin{table}[htbp]\centering
+\caption{Approximating the joint exchange by addition.}\label{tab:qadd}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{EL} & \textbf{A} & \textbf{Fix} & \textbf{Lost} & \textbf{Top} & \textbf{B} & \textbf{Fix} & \textbf{Lost} & \textbf{Top} & \textbf{Total} \\\midrule
+A1 & 96 & 54 & 0 & 42 & 562 & 53 & 0 & 43 & 564 & 630 \\
+A2 & 83 & 38 & 0 & 45 & 556 & 48 & 0 & 35 & 564 & 630 \\
+A3 & 88 & 65 & 0 & 23 & 584 & 66 & 0 & 22 & 591 & 630 \\
+B1 & 122 & 51 & 0 & 71 & 672 & 60 & 0 & 62 & 684 & 768 \\
+B2 & 73 & 23 & 0 & 50 & 643 & 24 & 0 & 49 & 640 & 768 \\
+B3 & 107 & 48 & 0 & 59 & 676 & 54 & 0 & 53 & 691 & 768 \\
+C1 & 64 & 46 & 0 & 18 & 624 & 46 & 0 & 18 & 627 & 690 \\
+C2 & 15 & 9 & 0 & 6 & 570 & 9 & 0 & 6 & 570 & 690 \\
+C3 & 106 & 66 & 0 & 40 & 632 & 67 & 0 & 39 & 630 & 690 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright A adds score changes. B adds residual changes and reads out again. Fix and Lost concern the full pair decisions relative to EL. Each Top counts individual agreements with EL out of Total. Ties earn no agreement.\par
+\end{table}
+
+For each approximation the decision criterion required at least 95\% agreement on complete-pair status, absolute change in the number of passes no larger than 5\% of all pairs, and at least 95\% identical individual choices across six follow-ups per pair. Neither approximation meets the joint requirements on \textbf{any} fit. A loses 354 and repairs none. The residual approximation loses 327 and repairs none. The denominator for the individual Top columns includes the failures excluded by $O$.
+
+\subsection{What the score magnitudes say}
+
+Let $y'$ be the partner destination and $y$ the recipient destination under the journey table, irrespective of whether the first prediction was right. Define the reference margin $m(z)=z_{y'}-z_{y}$ and the error for approximation $C$ by $r=m(z_{5})-m(C)$. The relative quantity in Table 10 is
+
+\begin{equation}\label{eq:22}
+\fitmath{\begin{gathered}
+R=\sum  |r| / \sum  |m(z_{5})-m(z_{0})|.
+\end{gathered}}
+\end{equation}
+
+We sum over all main histories of a fit, without the restriction to successful pairs. The compact margin records round to millionths. All contrast geometry below uses the original unrounded binary scores.
+
+\begin{table}[htbp]\centering
+\caption{Reference margin residuals on the main panels.}\label{tab:qerrors}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{A signed} & \textbf{A abs.} & \textbf{B signed} & \textbf{B abs.} & \textbf{A rel.} & \textbf{B rel.} \\\midrule
+A1 & 0.204 & 4.562 & 0.711 & 2.422 & 0.205 & 0.109 \\
+A2 & 0.431 & 5.600 & 1.169 & 2.959 & 0.268 & 0.142 \\
+A3 & 0.258 & 2.652 & 1.039 & 2.070 & 0.124 & 0.097 \\
+B1 & 1.221 & 6.261 & 1.569 & 3.443 & 0.293 & 0.161 \\
+B2 & 0.245 & 4.985 & 1.147 & 3.001 & 0.246 & 0.148 \\
+B3 & 0.171 & 5.805 & 1.227 & 2.561 & 0.286 & 0.126 \\
+C1 & 0.405 & 3.398 & 0.882 & 2.636 & 0.172 & 0.133 \\
+C2 & 0.098 & 2.771 & 1.122 & 2.319 & 0.211 & 0.177 \\
+C3 & 0.153 & 4.906 & 1.098 & 3.037 & 0.221 & 0.137 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Signed and absolute errors are means in logit units. Relative errors divide the sum of absolute residuals by the sum of absolute EL effects. Each history receives equal weight within its fit.\par
+\end{table}
+
+Mean signed residuals can be modest while mean absolute errors are large. For C2 the first two entries are 0.098 and 2.771. The normalization in (22) can also make the second approximation look persuasive. Yet an improvement on the selected two-class margin can leave the desired answer behind another station entirely.
+
+\section{Can we repair a failed extrapolation?}
+
+The simplest objection to the last result is that the same information might already be present under E and L if we only adjusted the relative gains. We therefore specified a second analysis after those outcomes were known \cite{cone,conecheck}. It is an upper-bound calculation. The hypothetical examiner can choose coefficients using the outcomes themselves.
+
+For the main comparison restrict to pairs in $J_{5}$. There are six decisions per pair. Consider these three families of candidate logit vectors in order.
+
+\begin{equation}\label{eq:23}
+\fitmath{\begin{gathered}
+z_{0}+t(z_{1}+z_{4}-2z_{0}),\qquad t\geq 0.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:24}
+\fitmath{\begin{gathered}
+z_{0}+u(z_{1}-z_{0})+v(z_{4}-z_{0}),\qquad u,v\geq 0.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:25}
+\fitmath{\begin{gathered}
+a z_{0}+b z_{1}+c z_{4},\qquad (a,b,c)\in \mathbb{R}^{3}.
+\end{gathered}}
+\end{equation}
+
+The first shares a nonnegative gain across both differences. The second optimizes the two gains independently. The last allows all real combinations, including pure sign reversals. Coefficients multiply whole score vectors. The examiner cannot inject a different bias for each answer or use score vectors measured on a different question.
+
+\subsection*{How much sharing?}
+
+We first require the same coefficients for all six decisions of all covered pairs in a fit. Next we allow one set per pair, then one set per individual question. The last is a strong relaxation. It gives an upper bound even for rules that choose coefficients from the identity of the case. We still require all six desired winners for a covered pair.
+
+For feasibility in real arithmetic a tie is always wrong. There is no minimum positive margin. We drop the experimental gap threshold to give a linear explanation more room. If a strict win is impossible, rescaling cannot bring it over any positive gap.
+
+\subsection{A decision is a list of 22 inequalities}
+
+For a question with target $d$ define the row indexed by rival $r\ne d$ as
+
+\begin{equation}\label{eq:26}
+\fitmath{\begin{gathered}
+g_{r}=(z_{0d}-z_{0r}, z_{1d}-z_{1r}, z_{4d}-z_{4r}).
+\end{gathered}}
+\end{equation}
+
+A coefficient vector $w$ makes $d$ win strictly exactly when $g_{r}\cdot w>0$ for every rival. The single-question test has 22 rows. A pair with shared coefficients has 132. The complete calculation uses 559,548 rows across all fitted endpoints, panels and questions.
+
+The stored floats are dyadic rationals. Multiply a row by a positive common denominator and divide by a positive greatest common divisor. This preserves all strict signs. It does \textbf{not} preserve scale across rows. We never use these rescaled rows to estimate typical raw margins.
+
+\subsection*{A compact impossibility certificate}
+
+If some nonnegative weights sum to one and $\sum  \lambda _{r} g_{r}=0$, a strict solution would give a positive scalar product against the zero vector. Conversely, if zero lies outside the convex hull of the rows, its nearest point in the hull gives a strict direction. To see this, project zero onto the hull at $p$. For each row $g$, the directional derivative toward $g$ is nonnegative, so $p\cdot g\geq \Vert p\Vert ^{2}>0$.
+
+By the finite-dimensional convex hull theorem \cite{helly}, four rows suffice in three dimensions. An elementary proof eliminates coefficients along a nonzero affine dependence until at most four positive terms remain. Our public records give integer directions for possible cases and positive integer dependencies for impossible cases. No optimization package or tolerance is needed to verify either sign test. A separate solver identifies an impossible subfamily during incremental feasibility checks. Each recursion restricts the earlier conditions to one more boundary. This reduces dimension and provides the coefficients for lifting the conflict back to the original rows.
+
+\subsection{Counting how many pairs can share a rule}
+
+Each pair defines an open region of coefficients. We want a point contained in as many such regions as possible. This is a static maximum-depth question, closely related to the broader computational geometry problem studied in \cite{depth}. We describe the particular low-dimensional reduction to clarify how boundary cases enter.
+
+For (23), put $s=t/(1+t)$. Up to positive scaling the coefficients are $(1-3s,s,s)$. The admissible region of a pair is an open interval in $1>s>0$. Strict success at zero persists under a small perturbation. Sort and sweep the interval endpoints while giving no extra credit for a contact of zero length.
+
+For (24), divide by $1+u+v$. In coordinates $x=u/(1+u+v)$ and $y=v/(1+u+v)$ the coefficients become
+
+\begin{equation}\label{eq:27}
+\fitmath{\begin{gathered}
+(1-2x-2y,x,y),\quad x>0,\quad y>0,\quad 1>x+y.
+\end{gathered}}
+\end{equation}
+
+Again a solution on either included zero boundary can be moved inside without spoiling a strict win. No point on the excluded infinite-gain boundary is required.
+
+For (25), scale by the largest absolute coefficient. One of the three coordinates is now 1 or \ensuremath{-}1. Each choice gives a square with the other coordinates strictly between \ensuremath{-}1 and 1. Ties in the largest absolute value can be perturbed away since the list of desired strict inequalities is finite. Thus six open squares suffice.
+
+In either two-dimensional reduction start with the closed chart polygon. Clip against the inequalities of the pair using rationals. Reject an inequality unless a current vertex is strictly positive. A linear function reaches its maximum on a vertex. If one is positive, nearby interior points meet the new test strictly while preserving the old ones. At each stage the interior represents exactly the feasible open region.
+
+\subsection{Why an edge sweep suffices}
+
+For each chart, orient the edges of every surviving polygon. On each edge imagine a test point displaced a sufficiently small amount \textbf{inward}. Intersect the edge parameter with the constraints of every other polygon. Where a supporting line coincides with the edge, the sign after displacement is the sign at an interior point of the first polygon. A line that crosses the edge cuts the interval in the usual way. Ignore a point contact and process coincident endpoints as one event. Maximize the number of polygons covering a positive-length open interval on the inward side.
+
+\textbf{Completeness.} Take a largest family having a point in common. Its intersection contains an open disk and is bounded in the chart. The closure has an edge of positive length. A subinterval of this edge belongs to an edge of a member of the family, possibly inherited from the chart boundary. There are only finitely many isolated intersections to avoid. On a remaining open subinterval an inward displacement puts the point inside every member. The sweep will count this much coverage. Conversely a counted interval admits a displacement that satisfies every counted polygon. Thus closed boundary coincidences alone cannot inflate the optimum.
+
+\textbf{Verification.} For an attaining set, intersect its polygons again, obtain a strict interior point and recount on the original integer rows. This verifies attainability. The upper bound relies on the complete sweep. Reversing input order exercises the same algorithm. In small tests a separate method enumerates subsets and checks feasibility directly. Cases include nested regions, ties, duplicate regions, conflicts, thin intersections and opposite-facing coincident lines.
+
+The data package distinguishes a short witness check from the full maximization. An attaining solution by itself cannot rule out a larger answer. The coordinate choices, target labels, eligibility bits and order of the 132 comparisons are specified in Appendix B.
+
+\subsection{How many successes are recoverable?}
+
+\begin{table}[htbp]\centering
+\caption{Maximum coverage of successful EL pairs within each fit.}\label{tab:qmax}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{EL} & \textbf{Fixed} & \textbf{One} & \textbf{Two} & \textbf{Free} & \textbf{Pair} & \textbf{Each} \\\midrule
+A1 & 96 & 54 & 59 & 61 & 61 & 70 & 85 \\
+A2 & 83 & 38 & 46 & 47 & 47 & 64 & 77 \\
+A3 & 88 & 65 & 69 & 69 & 69 & 77 & 88 \\
+B1 & 122 & 51 & 56 & 63 & 63 & 80 & 99 \\
+B2 & 73 & 23 & 28 & 28 & 28 & 39 & 56 \\
+B3 & 107 & 48 & 59 & 60 & 60 & 72 & 94 \\
+C1 & 64 & 46 & 47 & 47 & 47 & 57 & 59 \\
+C2 & 15 & 9 & 9 & 10 & 10 & 10 & 13 \\
+C3 & 106 & 66 & 72 & 72 & 72 & 86 & 99 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Fixed adds the two changes at unit gain. One and Two optimize one or two nonnegative gains. Free permits all real coefficients. Pair and Each let the coefficients change across pairs or individual questions.\par
+\end{table}
+
+The shared maximum from (25) is 457 of 754, identical in each fit to the result for (24). The common gain reaches 445 and the original unit-gain addition 400. In this sample, lifting the sign constraints and normalization together buys no further shared successes beyond the separate nonnegative gains. The equality is empirical. The feasible directions can differ even when their maximum counts agree.
+
+Permitting a separate solution for each pair raises the upper bound to 555. There is another increase to 670 when each question can use its own solution. The gains of 98 and 115 have distinct meanings. The former reflect incompatibilities among pairs. The latter show that, for some pairs, all decisions can be attained individually while no one combination works for all six.
+
+These counts optimize \textbf{how many} of the observed EL successes to retain. A direction maximizing coverage in a larger family need not retain the particular cases covered by the optimum in a smaller one. We did not train a network to predict the maximizing coefficients. All these optima depend on knowledge unavailable to an unassisted predictor.
+
+\subsection{What survives a separate oracle per question?}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/qceiling.pdf}
+\caption{Which observed EL successes can be retained? The denominator is 754 in each row. Each shared optimum is fitted separately in each of nine groups. The attaining subsets need not be nested.}\label{fig:qceiling}
+\end{figure}
+
+Of the 84 pairs that remain impossible, 74 have one individually impossible reference and 10 have two. Thus 94 of 1,508 selected reference questions cannot be explained even by an examiner choosing all three coefficients afresh. The explicit questions never impose such an individual obstruction here. This last asymmetry follows directly from the selection procedure. On $O$ each explicit decision is correct already at mask zero. The base score is an allowed coefficient choice. There is no corresponding guarantee for a switched reference.
+
+The 94 cases appear in eight fits. Fit A3 has none, although unit-gain addition loses 23 of its 88 EL pairs. This illustrates how much stronger the individual impossibility claim is than failure of an extrapolation. In fit B1, only 99 of 122 successes survive the most generous ceiling.
+
+\subsection*{The next ambiguity}
+
+So far we have used stored logits. In this network the final normalization multiplies each unnormalized residual by a positive scalar before projection. In exact arithmetic an arbitrary coefficient on each response can absorb those scalars. The machine, however, rounds both the normalization and the subsequent linear transformation. A near tie could make an obstruction in the scores disappear in the underlying state. Section 7 tests this possibility directly.
+
+\section{Testing the state before the last readout}
+
+Work with the exact real numbers represented by the stored single-precision residuals and embeddings. Write
+
+\begin{equation}\label{eq:28}
+\fitmath{\begin{gathered}
+H=[H_{0},H_{1},H_{4}],\quad h=H_{5},\quad S=\operatorname{col}(H).
+\end{gathered}}
+\end{equation}
+
+For each target $d$, let $B$ now denote the matrix of \textbf{contrasts}. Its 22 rows are $B_{*d}-B_{*r}$ in increasing order of rival $r$, skipping $d$. The readout is fixed. A pre-normalization vector $y$ makes the target win strictly if and only if $By>0$ in every component, since the normalization in (4) multiplies the vector by one positive number.
+
+For each reference in a pair that passed EL, test the following two properties separately \cite{hull,hucheck}.
+
+\begin{equation}\label{eq:29}
+\fitmath{\begin{gathered}
+\,\text{There}\, \,\text{exists}\, w \,\text{with}\, B H w > 0.\qquad B h > 0.
+\end{gathered}}
+\end{equation}
+
+The first asks whether an arbitrary linear combination can win. The second asks whether the actual joint response still wins. We need both answers to interpret an obstruction. Compute $BH$ and $Bh$ by clearing powers of two from the original vectors before multiplication. No rounding occurs in the resulting comparison. Independent positive scalings of the columns of $H$ merely change the coordinates of possible coefficients.
+
+\subsection*{What changed?}
+
+All 3,822 selected reference answers retain strict joint wins. No individual feasibility result changes. The 179 impossibilities across both courses and both panels survive. For each, even the four rivals previously used to certify infeasibility at the recorded logits still suffice. This checks a particular last-layer rounding explanation. Earlier numerical errors can influence which terminal vectors were observed. We make no claim to have recomputed the entire recurrent trajectory in exact arithmetic.
+
+\subsection{A reference that changes to a third answer}
+
+The first individually impossible reference in the specified main Vary ordering is table A, start 1, zero-based history 11. Its partner is history 10. Service 20 takes the recipient from station 1 to station 18. Service 21 takes the partner from 1 to 20. The shared second service 6 sends 18 to 0 and 20 to 2. The network makes both first predictions correctly.
+
+\begin{table}[htbp]\centering
+\caption{First impossible reference in canonical main Vary order.}\label{tab:qdecision}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Setting} & \textbf{Ref.} & \textbf{Same} & \textbf{Other} & \textbf{Margin} \\\midrule
+0 & 0 & 0 & 2 & \ensuremath{-}11.675 \\
+1 & 0 & 0 & 2 & \ensuremath{-}8.973 \\
+2 & 0 & 0 & 2 & \ensuremath{-}11.725 \\
+3 & 0 & 0 & 2 & \ensuremath{-}8.280 \\
+4 & 9 & 0 & 2 & \ensuremath{-}4.859 \\
+5 & 2 & 0 & 2 & 9.222 \\
+6 & 9 & 0 & 2 & \ensuremath{-}4.571 \\
+7 & 2 & 0 & 2 & 9.843 \\
+A & 9 & 0 & 2 & \ensuremath{-}2.157 \\
+B & 9 & 0 & 2 & 7.087 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Table A, start 1, history 11. The reference should change to 2, and the explicit responses should stay at 0 and 2. Margin is the reference score of 2 minus that of 0. Appendices give the source indices.\par
+\end{table}
+
+The base chooses 0. The direct embedding replacement alone still chooses 0. The late replacement chooses 9. Combining them yields 2. Neither fixed extrapolation predicts this. The most instructive error is the last line. The residual extrapolation gives 2 a lead of 7.087 over the original choice 0, yet still returns 9. A two-answer margin test would have approved that direction.
+
+The columns Same and Other illustrate why the two explicit checks are separate from the switch. All ten rows answer both of those questions correctly. In this example the entire difference lies in what the model does when the origin is omitted.
+
+\subsection{Four signed rows can exclude an entire span}
+
+For the same question select rivals 0, 6, 9 and 13. Let $C$ be their four rows of $B$. Form $A=CH$ using the exact contractions, where here $A$ is a matrix, unrelated to the earlier extrapolation. Its rows are triples. Table 13 scales each row to unit absolute sum, with compensating weights, purely for display.
+
+\begin{table}[htbp]\centering
+\caption{Four competitors suffice in the worked example.}\label{tab:qfour}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Rival} & \textbf{Base} & \textbf{E} & \textbf{L} & \textbf{Weight} & \textbf{EL} \\\midrule
+0 & \ensuremath{-}0.05302 & \ensuremath{-}0.87925 & \ensuremath{-}0.06773 & 0.07906 & + \\
+6 & 0.03486 & 0.85477 & 0.11037 & 0.48119 & + \\
+9 & \ensuremath{-}0.02367 & 0.14692 & \ensuremath{-}0.82941 & 0.06818 & + \\
+13 & \ensuremath{-}0.02952 & \ensuremath{-}0.94682 & 0.02366 & 0.37157 & + \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Each row gives the target-minus-rival contrasts scaled to unit absolute sum. The positive weights sum to one. EL reports the sign for the joint vector. Shown values are rounded. The arithmetic check uses integers.\par
+\end{table}
+
+The positive weighted average of the four triples is exactly zero before decimal rounding. The signs in the final column say that all four corresponding contrasts on the joint state are positive. If some $w$ gave a strict win inside the span, all four products with $w$ would be positive and their positive weighted sum would have to be positive. It is zero.
+
+The actual certificate uses the three-by-three minors of $A$. Delete row $i$ and alternate signs on the four resulting determinants, choosing the common orientation to obtain a vector $q>0$. Expansion with a repeated column gives $A^{T}q=0$. The integer calculation checks every sign and sum.
+
+In this way a statement about every possible real mixture is testable by a short witness. The rounded entries printed here are inadequate for the equality test. The matrix file and the four row indices in the archive supply the exact data.
+
+\subsection{How far did the responses actually move?}
+
+Let $P$ be orthogonal projection onto $S$. For any nonzero $y$ define its squared fraction outside the span by
+
+\begin{equation}\label{eq:30}
+\fitmath{\begin{gathered}
+D(y)=\Vert (I-P)y\Vert ^{2}/\Vert y\Vert ^{2}.
+\end{gathered}}
+\end{equation}
+
+For the four rows in a certificate, let $v=C^{T}q$. Then $H^{T}v=0$ and $v\cdot h=q^{T}Ch>0$. The projection onto this one contrast direction gives another statistic,
+
+\begin{equation}\label{eq:31}
+\fitmath{\begin{gathered}
+L(h)=(v\cdot h)^{2}/(\Vert v\Vert ^{2} \Vert h\Vert ^{2}),\quad 0<L(h)\leq D(h)\leq 1.
+\end{gathered}}
+\end{equation}
+
+The function $L(h)$ here denotes a squared fraction, distinct from path L. For full-rank $H$, a block determinant gives
+
+\begin{equation}\label{eq:32}
+\fitmath{\begin{gathered}
+D(h)=\det (\operatorname{Gram}[H,h]) / (\det (H^{T}H) \Vert h\Vert ^{2}).
+\end{gathered}}
+\end{equation}
+
+The records preserve both fractions as exact rational numbers. In the 94 individually impossible references of main Vary the medians of $D$, $L$ and $L/D$ are 0.84562, 0.51079 and 0.65140. In the other 1,414 eligible references, median $D$ is 0.14553. One of those cases reaches 0.99068. A large measured departure is therefore insufficient to establish impossibility.
+
+The ordinary rank-three formula is undefined on the 596 selected Null references because columns coincide. We leave those entries undefined. The direct feasibility test still applies.
+
+\subsection*{An important correction to interpretation}
+
+Equation (31) is a lower bound on \textbf{the observed state's} departure. It is not a lower bound on every successful state's departure. A vector can cross a decision boundary by an arbitrarily small positive margin. To discuss necessity we must optimize over the entire winning region, with its class identity fixed.
+
+\section{What is the least departure consistent with a win?}
+
+Hold the readout and target fixed. Define the closed cone $K$ of vectors favoring the target weakly and the infimum over strict wins by
+
+\begin{equation}\label{eq:33}
+\fitmath{\begin{gathered}
+K=\{y : By\geq 0\},\qquad \tau =\inf  \{ D(y) : By>0 \}.
+\end{gathered}}
+\end{equation}
+
+Because $Bh>0$, every nonzero $y$ in $K$ is a limit of strict wins $y+\varepsilon h$ as positive $\varepsilon $ tends to zero. By continuity and compactness the infimum equals the minimum over unit vectors in $K$. This equality permits a tie to determine the boundary of the optimization. A tie never earns prediction credit.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/qsection.pdf}
+\caption{A two-dimensional section of the angular search. The cone opens to the right. The closest winning direction can lie near the span even when the actual joint vector points far from it. This is a schematic, without fitted angles.}\label{fig:qsection}
+\end{figure}
+
+The statistic is the squared sine of a smallest angle between a subspace and a cone. Such angles have a substantial literature \cite{angles,special,deol}. We derive the needed identities to make clear which normalization and rank conditions apply here. In particular, we first prove strict positivity for a four-rival relaxation. Strict infeasibility alone would leave open a nonzero weakly winning vector in the span and thus an infimum of zero.
+
+\subsection{A sharp relaxation with four competitors}
+
+The earlier score obstruction supplies four rows before we look at angles \cite{four,fourcheck}. Their special structure yields a small calculation. We state the reduction in any finite dimension.
+
+\textbf{Proposition 1.} Let $H$ have $d$ independent columns, and let $C$ have $d+1$ rows in the same ambient coordinates. Assume $A=CH$ has rank $d$, that $A^{T}q=0$ for some strictly positive $q$, and that a vector $h$ satisfies $Ch>0$. Use $C_{i}$ and $A_{i}$ for the matrices after deleting the same row $i$. Put $G=H^{T}H$. Then
+
+\begin{equation}\label{eq:34}
+\fitmath{\begin{gathered}
+\inf  \{ D(y) : Cy>0 \} = \min _{i} \min  \{ D(y) : C_{i}y=0, \Vert y\Vert =1 \}.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:35}
+\fitmath{\begin{gathered}
+\,\text{The}\, \,\text{common}\, \,\text{value}\, \,\text{is}\, \min _{i} \lambda _{\min }( A_{i} G^{-1} A_{i}^{T}, C_{i} C_{i}^{T} ) > 0.
+\end{gathered}}
+\end{equation}
+
+The notation $\lambda _{\min }(F,M)$ denotes the least generalized eigenvalue of a real symmetric pair with positive definite $M$. Write $\tau _{4}$ for the common value when $d=3$. Adding competitors can only raise the infimum. Hence $\tau \geq \tau _{4}$.
+
+\textbf{Ranks and one inequality.} Every $A_{i}$ is invertible. A singular deletion would give another row dependence with a zero coefficient, contradicting the one-dimensional nullspace generated by $q$. The range of $C$ contains the range of $A$ and the vector $Ch$ outside it, so $C$ has rank $d+1$. For any nonzero vector in the kernel of $C_{i}$ choose its sign so that the omitted comparison is nonnegative. Neither sign changes $D$. Add $\varepsilon h$ to approach it by strict wins. This proves that the infimum in (34) is no larger than each kernel minimum.
+
+\subsection*{Why positivity matters}
+
+If some coefficient of the dependence vanished, one could have weakly positive comparisons in the span with a strictly positive value in an unused row. No single sign choice need then give the kernel formula. The rank and support checks are thus substantive conditions on the measurements. We retain the identities of all four original rivals throughout the calculation.
+
+\subsection{Proof by a simplex of fixed displacements}
+
+\textbf{Reverse inequality in (34).} Take any $y$ with $Cy>0$. Write $y=Hc+t$ where $t$ is orthogonal to $S$. Since $q^{T}Cy=q^{T}Ct>0$, the vector $t$ is nonzero. Keep $t$ fixed and vary $c$. In contrast coordinates the map is
+
+\begin{equation}\label{eq:36}
+\fitmath{\begin{gathered}
+c \mapsto  A c + C t.
+\end{gathered}}
+\end{equation}
+
+Its range is the affine hyperplane $q^{T}z=q^{T}Ct$. Indeed, the columns of $A$ are independent and span the orthogonal complement of $q$. This map is one-to-one onto that hyperplane. The intersection with the nonnegative orthant is a simplex because every $q_{i}$ is strictly positive. Its vertices are
+
+\begin{equation}\label{eq:37}
+\fitmath{\begin{gathered}
+z_{i}=(q^{T}Ct / q_{i}) e_{i}.
+\end{gathered}}
+\end{equation}
+
+Let $y_{i}$ be the corresponding vectors $Hc_{i}+t$. Each satisfies $C_{i}y_{i}=0$ and shares the same displacement $t$. The original $y$ is a convex combination of the $y_{i}$ with coefficients $q_{i}(Cy)_{i}/(q^{T}Ct)$. The norm of a convex combination cannot exceed the largest norm of its vertices. Hence
+
+\begin{equation}\label{eq:38}
+\fitmath{\begin{gathered}
+D(y)=\Vert t\Vert ^{2}/\Vert y\Vert ^{2} \geq  \min _{i} \Vert t\Vert ^{2}/\Vert y_{i}\Vert ^{2}.
+\end{gathered}}
+\end{equation}
+
+The final expression is at least the smallest kernel minimum. This completes the first equality.
+
+The proof requires no absence of lines in the cone. It uses a simplex in contrast coordinates for each fixed orthogonal displacement. In particular, optimizing over the \textbf{whole} kernel of a deleted matrix is justified by the single remaining sign. With more unused inequalities the sign choice could conflict with a different omitted row. We therefore use a different calculation for all 22 competitors.
+
+\subsection{From the kernels to matrix pencils}
+
+\textbf{Proof of (35).} Fix one deletion. The largest inner product of a unit vector in $S$ and a unit vector in the kernel of $C_{i}$ is unchanged by exchanging the order of the two maximizations. On the kernel side it is the largest projected length onto $S$. On the $S$ side it is the largest projected length onto the kernel. Subtracting its square from one gives both the minimum $D$ on the kernel and the minimum squared projection from $S$ onto the row space of $C_{i}$.
+
+For vectors $Hc$ the second quantity is the least generalized eigenvalue of
+
+\begin{equation}\label{eq:39}
+\fitmath{\begin{gathered}
+A_{i}^{T}(C_{i} C_{i}^{T})^{-1} A_{i}\quad \,\text{against}\,\quad G.
+\end{gathered}}
+\end{equation}
+
+Applying the same statement about singular values to a square matrix and its transpose gives (35). Explicitly, the matrix is $(C_{i}C_{i}^{T})^{-1/2} A_{i} G^{-1/2}$. Its singular values are positive because $A_{i}$ is invertible. This derivation uses the geometry of orthogonal projections \cite{proj}. The numerical tests require no floating-point square root.
+
+\subsection*{A check by hand}
+
+Let $S$ be the first three coordinates of $(x,t)\in \mathbb{R}^{4}$. Require $x_{j}+t>0$ for all three coordinates and $t-\sum x_{j}>0$. Their sum gives $4t>0$. Scale to $t=1$. The closed section has vertices $x=(-1,-1,-1)$ and the three permutations of $(3,-1,-1)$. The largest squared length in $S$ is 11. Hence the required fraction is $1/12$. The successful point with $x=0$ has fraction one. Even an exact obstruction can be a poor guide to the size of a particular response.
+
+The example also explains why the distance here is squared. A unit winning direction with a perpendicular component of length one half has a squared fraction of one quarter. An ordinary Euclidean displacement, a logit difference and a squared sine are three different scales.
+
+\subsection{Verifying the four-row calculation}
+
+For each deleted row, a rational candidate $t$ is at most the least generalized eigenvalue if and only if
+
+\begin{equation}\label{eq:40}
+\fitmath{\begin{gathered}
+A_{i} G^{-1} A_{i}^{T} - t C_{i} C_{i}^{T}
+\end{gathered}}
+\end{equation}
+
+is positive semidefinite. The first implementation uses the integer adjugate and a positive determinant to clear denominators. It tests every principal minor and distinguishes singularity. Endpoints of the resulting interval are recorded in units of $2^{-96}$.
+
+The second implementation uses rational elimination in the transposed form (39). For a real symmetric matrix $M$, all coefficients of $\det (\lambda I+M)$ are nonnegative precisely when $M$ has no negative eigenvalue. A negative eigenvalue would supply a positive root, impossible for nonnegative coefficients and a positive leading term. Conversely the product over nonnegative eigenvalues has nonnegative coefficients. This test verifies the two endpoints without repeating the search.
+
+All 179 certificates meet the hypotheses and give 716 tested faces. Both calculations agree. At this precision there is a unique minimizing deletion in each archived case. This is a property of these observations. No simplicity assumption is built into the proposition.
+
+\subsection*{Why we cannot stop here}
+
+On main Vary, the median four-rival minimum is approximately 0.000060945. Only three of 94 exceed 0.001. None exceeds 0.01. A comparison with (31) might suggest that little is geometrically required. But this number is a \textbf{lower} bound on the all-class requirement. The other 18 rows can forbid every direction close to the four-rival optimum. We need both a lower and an upper certificate on the full problem before concluding that small changes suffice.
+
+\section{The nearest decision with all rivals present}
+
+The final calculation uses the original 22 contrasts on the same 179 questions \cite{all,allcheck}. It provides an enclosure of the true infimum over the full readout. The cone lies in 32 coordinates. A smaller search is possible because $S$ has only three dimensions.
+
+\textbf{Proposition 2.} With the definitions in (28) through (33) and $G=H^{T}H$ positive definite,
+
+\begin{equation}\label{eq:41}
+\fitmath{\begin{gathered}
+\tau =\min _{c\ne 0} \operatorname{dist}(Hc,K)^{2} / (c^{T}G c).
+\end{gathered}}
+\end{equation}
+
+\textbf{Proof.} Fix a unit vector $x$ in $S$ and a unit vector $y$ in $K$. A point on the ray through $y$ has the form $b y$ with $b\geq 0$. Minimizing the squared distance to $x$ over $b$ gives
+
+\begin{equation}\label{eq:42}
+\fitmath{\begin{gathered}
+1-\max (0, x\cdot y)^{2}.
+\end{gathered}}
+\end{equation}
+
+Optimizing $x$ first replaces the squared term with $\Vert Py\Vert ^{2}$, since $S$ is a subspace and both signs are possible. Minimizing over unit $y$ now gives (33) by the closure argument. Optimizing over the ray directions and lengths first gives the squared distance from $x$ to $K$. Every unit $x$ in $S$ is a positive rescaling of some $Hc$. Homogeneity of distance to a cone gives (41).
+
+This identity makes the next step practical. We can give a global certificate by covering directions of $c$, while solving a convex projection problem at each selected direction. The upper witness and lower cover are checked separately. A small value found on a dense grid by itself would certify only one side of the result.
+
+\subsection*{Scope of the optimization}
+
+If a subspace already contains a nonzero weak winner, the value in (41) is zero. If every nonzero cone direction is orthogonal to the subspace, it is one. In between, the minimizing projection may fall on a face where several rivals tie. It is then the limit of nearby strict wins, even if the unconstrained model would never produce that projection as a state.
+
+\subsection{The input consists of Gram matrices}
+
+Let $A=BH$ for \textbf{all} rows and $M=BB^{T}$. We know $G$ and $A$ from the calculation preceding (29). To recover $M$ for a target $d$, let $p_{j}$ denote the embedding row of class $j$ and let $\delta (i,j)=\Vert p_{i}-p_{j}\Vert ^{2}$. Apply polarization.
+
+\begin{equation}\label{eq:43}
+\fitmath{\begin{gathered}
+M_{ij} = (\delta (d,i)+\delta (d,j)-\delta (i,j))/2.
+\end{gathered}}
+\end{equation}
+
+There are 253 distinct pairs of station rows per parent, including all possible targets. The public tables use a common dyadic scaling of the output rows. They need no individual embedding coordinates. We check every four-rival submatrix against the earlier contractions. The combined Gram matrix of the state columns and contrast rows is checked for positive semidefiniteness using exact pivots.
+
+\subsection*{Reducing a projection to a witness}
+
+For a direction $c$, take any vector $q\geq 0$ of rival weights. For every $y\in K$, the inequality $q^{T}By\geq 0$ and completion of the square imply
+
+\begin{equation}\label{eq:44}
+\fitmath{\begin{gathered}
+\operatorname{dist}(Hc,K)^{2} \geq  -2q^{T}Ac - q^{T}M q.
+\end{gathered}}
+\end{equation}
+
+Indeed, subtract $2q^{T}By$ from $\Vert y-Hc\Vert ^{2}$ and minimize over unrestricted $y$. The minimizing point is $Hc+B^{T}q$. If
+
+\begin{equation}\label{eq:45}
+\fitmath{\begin{gathered}
+s=Mq+Ac \geq 0,\qquad q\geq 0,\qquad q^{T}s=0,
+\end{gathered}}
+\end{equation}
+
+then this point belongs to the cone and attains the bound. Its squared displacement is $q^{T}M q$. The ratio to $c^{T}G c$ gives an upper bound on the global minimum. This projection uses familiar ideas from convex duality and nonnegative least squares \cite{boyd,ls,block}.
+
+If feasible, computing a single favorable $q$ with the correct support therefore supplies both sides at one direction. For a different $c$, feasibility of (45) is unnecessary to obtain a lower bound. The condition $q\geq 0$ alone already gives (44). This asymmetry is the basis for checking the continuum of unsampled directions.
+
+\subsection{Extending the witness across a sector}
+
+A finite set of exact projection witnesses can also imply a lower bound everywhere between their rays. Consider a sector generated by three independent directions $v_{1},v_{2},v_{3}$ of coefficient space. At direction $v_{i}$ let $q_{i}$ satisfy (45). Write any point of the sector and a candidate dual vector as
+
+\begin{equation}\label{eq:46}
+\fitmath{\begin{gathered}
+c=\sum _{i} w_{i}v_{i},\quad q=\sum _{i} w_{i}q_{i},\quad w_{i}\geq 0.
+\end{gathered}}
+\end{equation}
+
+The interpolated $q$ may not solve the projection, but it is nonnegative. This is the only requirement for (44). To certify a threshold $t$, form the three-by-three symmetric matrix
+
+\begin{equation}\label{eq:47}
+\fitmath{\begin{gathered}
+F_{ij}=-q_{i}^{T} A v_{j}-q_{j}^{T} A v_{i}-q_{i}^{T} M q_{j}-t v_{i}^{T} G v_{j}.
+\end{gathered}}
+\end{equation}
+
+Substitution in (44) shows that $w^{T}Fw$ is the proposed lower bound on squared distance minus $t$ times the squared length of $Hc$. Thus if $F$ is copositive, meaning $w^{T}Fw\geq 0$ for every nonnegative $w$, then $t$ is a valid lower bound throughout this sector. Scaling one vertex together with its witness by a positive constant preserves this test by a positive diagonal congruence.
+
+The construction first uses the stronger sufficient test of entrywise nonnegativity. It is inexpensive and uses integer arithmetic after clearing denominators. A separate verifier uses exact copositivity of the three-by-three matrix, allowing it to certify sectors that the first calculation subdivided. Simplicial tests for copositivity are well established \cite{copo}. Here the matrix changes with the sector because the dual interpolation changes.
+
+A triangle in coefficient space covers directions under all its positive rescalings. It need not be aligned to a face of the winning cone in terminal coordinates. As a result, even if the active rival set changes within the sector, the interpolated dual bound remains valid.
+
+\subsection{From sectors to a verified interval}
+
+Begin with all eight closed octants, each generated by three signed axes. Positive powers-of-two rescalings based on $G$ provide comparable lengths. Cut each selected triangle at the midpoints of its three edges, yielding four children. The union of the children's positive hulls is the parent. Preserve the boundaries. Scaling all new vertices together by two avoids fractional coordinates.
+
+For each vertex, we search for a support $I$ of positive entries of $q$ and solve
+
+\begin{equation}\label{eq:48}
+\fitmath{\begin{gathered}
+M_{II} q_{I} = - A_{I} c,\qquad q_{j}=0\quad \,\text{for}\, j \,\text{outside}\, I.
+\end{gathered}}
+\end{equation}
+
+The proposal uses block support changes and fraction-free linear solves. Repeated supports or 48 unsuccessful steps invoke a one-coordinate procedure capped at 4,096 iterations. We accept a result only after checking every condition in (45). The proof does not assume the heuristic finds the correct support. A failure to do so would stop the evaluation. Full row rank held on this sample.
+
+\subsection*{Refinement and stopping}
+
+At a sector choose a sufficient lower threshold on a grid of spacing $10^{-13}$. Use zero from the definition of squared length when needed. The minimum over leaves is a global lower bound. The best projected vertex gives an upper bound rounded upward. Refine the sector with the weakest lower bound, using its address to break ties. The cap is 2,048 subdivisions per question. The target width is 999 grid units. Intersect the resulting interval with the interval from $\tau _{4}$ and the observed $D(h)$.
+
+The original reporting rule retained intervals wider than $10^{-6}$ with a flag. There are no such cases. The largest final width is at most $9.97 \times  10^{-11}$. This statement concerns absolute error in \textbf{squared fractions}, without an assumption about relative precision close to zero.
+
+\subsection{A second test for the lower endpoint}
+
+The verifier starts again at the eight octants. It takes the claimed global lower threshold and performs a depth-first search. For each sector it obtains vertex proposals, checks (45) by direct contraction and tests (47) for copositivity on the whole sector. The search does not follow the original priority queue. Reducing $t$ adds a positive semidefinite Gram term to $F$. Thus a leaf certified by entrywise nonnegativity at a higher threshold still passes the copositivity test at the global lower threshold.
+
+\textbf{Three-coordinate test.} Restrict $w^{T}Fw$ to the unit simplex $w\geq 0$, $\sum w_{i}=1$. Homogeneity justifies this restriction. Check the three vertices. On edge $i,j$, given nonnegative diagonal terms, the necessary and sufficient condition is
+
+\begin{equation}\label{eq:49}
+\fitmath{\begin{gathered}
+F_{ij}\geq 0\quad \,\text{or}\,\quad F_{ii}F_{jj}\geq F_{ij}^{2}.
+\end{gathered}}
+\end{equation}
+
+For a negative minimum missed by the edges to occur inside the simplex, the tangential Hessian must be positive definite. A descending direction would contradict minimality. A flat direction through an interior stationary point reaches the boundary with the same value. With a definite Hessian solve the two stationarity equations by determinants and test the value if the solution is inside. This exhausts the possibilities.
+
+\textbf{Outcome.} The original search used 31,003 subdivisions across all 179 questions. The verification covered them in 9,512. All upper rays passed. Reversing traversal also reproduced the calculation. The verifier shares projection proposals and checks with the construction. Its separate stopping test is evidence against one kind of implementation error, with no claim of independence of software or authors.
+
+The resulting bounds refer to the recorded real-valued readout. The search receives the target identity. None of its answers are returned to the circuit.
+
+\section{A necessary direction can be very small}
+
+\begin{table}[htbp]\centering
+\caption{The geometry of the individual reference failures.}\label{tab:qgeometry}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Eligible} & \textbf{Outside} & \textbf{\textgreater{}1\%} & \textbf{D} & \textbf{Minimum} & \textbf{Ratio} \\\midrule
+A1 & 192 & 11 & 0 & 0.86251 & 0.00025 & 0.00030 \\
+A2 & 166 & 7 & 0 & 0.83779 & 0.00265 & 0.00332 \\
+A3 & 176 & 0 & 0 & — & — & — \\
+B1 & 244 & 27 & 3 & 0.86292 & 0.00329 & 0.00426 \\
+B2 & 146 & 20 & 3 & 0.90444 & 0.00114 & 0.00131 \\
+B3 & 214 & 13 & 4 & 0.51852 & 0.00343 & 0.01168 \\
+C1 & 128 & 5 & 1 & 0.84825 & 0.00270 & 0.00318 \\
+C2 & 30 & 2 & 0 & 0.87475 & 0.00382 & 0.00433 \\
+C3 & 212 & 9 & 0 & 0.82323 & 0.00218 & 0.00237 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Outside counts individually impossible references. The next column counts minimum squared fractions above 0.01. Remaining columns are medians on those cases. Ratio takes the minimum divided by D before aggregation.\par
+\end{table}
+
+In main Vary, median $D(h)$ on the 94 obstructed references is 0.84562. The median required squared fraction $\tau $ is between 0.001650644 and 0.001650645. The median of the individual ratios $\tau /D(h)$ is approximately 0.002354. We calculate ratios \textbf{before} summarizing. The ratio of the two marginal medians is a different number.
+
+The largest required fraction among these 94 cases is below 0.024329. Eleven require more than 0.01. The medians vary across fits. For example B3 has four cases above 0.01 in 13, while B1 has three in 27. Fit C2 contributes only two observations. The dash in A3 is an empty selected set, not a measured zero.
+
+The observed fractions describe terminal state geometry. They do not count elapsed ticks, input perturbation energy, voltage dissipation or a percentage of neurons. The denominator of each is the squared norm of its own terminal vector. An angular fraction of 0.00165 does not mean changing 0.165\% of the coefficients in a model.
+
+\subsection{Each impossible reference separately}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/qangle.pdf}
+\caption{Observed squared fractions D and the required infima against all 22 competitors, shown on logarithmic horizontal scales. Each segment represents one impossible reference. Cases are ordered by required fraction. Values within a pair remain dependent.}\label{fig:qangle}
+\end{figure}
+
+The two endpoints describe different optimizations. The larger value is a direct observation under the specified simultaneous exchange. For the smaller we may choose a different vector \textbf{anywhere} in the 32-dimensional state space, subject only to the same target winning under the fixed readout. There is no requirement to match the correct response's margin or reproduce the three other trajectories.
+
+For the worked example in Tables 12 and 13 the observed squared fraction is about 0.65847. The projection onto the four-row witness direction alone accounts for about 0.32198. The relaxed four-rival bound is about 0.00051949. Against all 22 rivals the true infimum lies between 0.0013783534238 and 0.001378353513. The successive numbers are different quantities. The last two are limiting minima. The first two characterize the particular response the network actually made.
+
+\subsection{Does the smaller calculation suffice?}
+
+\begin{table}[htbp]\centering
+\caption{Median fractions for all certified references.}\label{tab:qspread}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+\textbf{Panel} & \textbf{Arm} & \textbf{n} & \textbf{D} & \textbf{Four} & \textbf{Full low} & \textbf{Full high} & \textbf{Ratio} \\\midrule
+Main & Agree & 49 & 0.83774 & 0.0000181 & 0.001357325 & 0.001357326 & 0.00160 \\
+Main & Vary & 94 & 0.84562 & 0.0000609 & 0.001650644 & 0.001650645 & 0.00235 \\
+Other & Agree & 9 & 0.83127 & 0.0000841 & 0.000822702 & 0.000822703 & 0.00109 \\
+Other & Vary & 27 & 0.72558 & 0.0000514 & 0.002709774 & 0.002709775 & 0.00553 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Full low and Full high round interval endpoints outwards. Four is the relaxed problem using the historical rivals. Ratio is the median of the casewise full infimum divided by D. These are squared units.\par
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{How often does the all-class infimum exceed each threshold?}\label{tab:qcases}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+\textbf{Panel} & \textbf{Arm} & \textbf{n} & \textbf{0.0001} & \textbf{0.001} & \textbf{0.01} & \textbf{0.1} & \textbf{0.5} \\\midrule
+Main & Agree & 49 & 41 & 28 & 3 & 0 & 0 \\
+Main & Vary & 94 & 85 & 60 & 11 & 0 & 0 \\
+Other & Agree & 9 & 8 & 4 & 0 & 0 & 0 \\
+Other & Vary & 27 & 25 & 21 & 3 & 0 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The thresholds are fractions. No interval straddles any of the five thresholds. Null has no individually impossible references.\par
+\end{table}
+
+The four-rival relaxation is useful for proving positivity. As an estimate of the amount required it can be quite loose. In the main Vary sample the median ratio of the full infimum to its four-rival counterpart is about 19.08. The extra comparisons matter. Yet after adding them, all individual requirements remain well below the typical observed displacement in this group.
+
+The summaries use the ordinary median, averaging the middle two observations for even counts. Apply the same increasing statistic to the list of lower endpoints and to the list of upper endpoints to enclose it rigorously. Threshold comparisons use the individual brackets. Counts refer to questions, with no assumption of independent sampling.
+
+The Agree conditions show that the obstruction can arise even when the lessons never contain redirection. They also differ in which cases survive the behavioral selection. The contrast in the number of impossible references between courses cannot establish a treatment effect on the geometry of an identical set of cases.
+
+\subsection{Real gains, losses and adverse controls}
+
+\begin{table}[htbp]\centering
+\caption{Ordinary-arm controls and ceilings pooled within panel.}\label{tab:qcontrol}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llrrrrrrrrr@{}}\toprule
+\textbf{Panel} & \textbf{Arm} & \textbf{N} & \textbf{L} & \textbf{Fix} & \textbf{Lost} & \textbf{EL} & \textbf{A} & \textbf{Free} & \textbf{Pair} & \textbf{Each} \\\midrule
+Main & Null & 1,044 & 0 & 221 & 0 & 221 & 221 & 221 & 221 & 221 \\
+Main & Agree & 1,044 & 155 & 304 & 5 & 454 & 297 & 324 & 359 & 407 \\
+Main & Vary & 1,044 & 173 & 583 & 2 & 754 & 400 & 457 & 555 & 670 \\
+Other & Null & 369 & 0 & 77 & 0 & 77 & 77 & 77 & 77 & 77 \\
+Other & Agree & 369 & 65 & 87 & 8 & 144 & 94 & 110 & 120 & 135 \\
+Other & Vary & 369 & 78 & 184 & 1 & 261 & 162 & 187 & 211 & 238 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Fix and Lost compare EL with L. The last four columns restrict to EL successes. Free sums nine fit-specific maxima. The two panels draw on the same tables.\par
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Restoring the additional feedback current W.}\label{tab:qextra}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+\textbf{Panel} & \textbf{Arm} & \textbf{N} & \textbf{EL} & \textbf{EWL} & \textbf{Fix} & \textbf{Lost} \\\midrule
+Main & Null & 1,044 & 221 & 221 & 0 & 0 \\
+Main & Agree & 1,044 & 454 & 444 & 0 & 10 \\
+Main & Vary & 1,044 & 754 & 752 & 2 & 4 \\
+Other & Null & 369 & 77 & 77 & 0 & 0 \\
+Other & Agree & 369 & 144 & 141 & 0 & 3 \\
+Other & Vary & 369 & 261 & 260 & 1 & 2 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright These are paired transitions from EL to EWL. Correct first answers and every ordinary response remain required.\par
+\end{table}
+
+In Null, W and L have no outgoing effect. The EL intervention is then identical to E and is trivially linear in the three recorded responses. All 221 main and 77 other joint successes are retained by every tested family. This check would be violated by several mistakes in pairing or interpreting donor labels.
+
+In main Vary, EL gains 583 and loses two relative to L. Restoring the concurrently projected write too gains two and loses four relative to EL. Thus there are 752 EWL successes compared with 754 EL successes. The difference between the two \textbf{totals} is smaller than the number of affected cases. Adding a path need not increase performance monotonically. The comparable change on Agree loses ten with no repairs.
+
+These comparisons are diagnostic. The zero-return successes occur without a learned held-value contribution. A switched response alone cannot identify which path the unperturbed model used.
+
+\section{What joint feedback establishes}
+
+The main result is an existential one with a size estimate. There are questions on which the joint intervention induces the required prediction, yet all linear combinations of three directly measured terminal responses fail. This remains true before final normalization. The target is globally possible. It is locally excluded by the span for that question. Four competitors certify the exclusion. The all-class calculation shows that the separation in direction can be small even when the actual joint response has much of its squared norm outside the span.
+
+\subsection*{Why the sizes may differ}
+
+The circuit is trained to minimize cross-entropy on many questions with one parameter setting. It is never asked to stay close to the span of responses under interventions it has not seen. It may increase the correct margin, affect other scores, carry information about other aspects of the trial, or simply follow a state trajectory poorly aligned with the span. Our optimization imposes none of those objectives. It only asks for the desired winner and allows an arbitrarily small positive margin.
+
+An additional geometric freedom is the nullspace of the contrast map. A displacement invisible to every class comparison can still change an angular fraction. This is appropriate when asking about the terminal vector. It would be inappropriate to interpret the whole orthogonal component as evidence devoted to the answer. The 22 inequalities do not fully identify a 32-coordinate state.
+
+The span exclusion is preserved by an invertible reparameterization of terminal space with the corresponding inverse change to the readout. The Euclidean distances are preserved by orthogonal changes and a common scale. More general coordinate changes can alter them. The reported sizes use the coordinates of the deployed calculation in this synthetic experiment. They do not define an invariant scale of cognitive effort.
+
+\subsection{What is and is not localized}
+
+We changed the origin of specified drive terms in a known deterministic computation. Keeping the rest of the inputs fixed gives a controlled effect of changing those terms under that program. A more ambitious mediation claim would require assumptions about allowable counterfactual states, the decomposition into parts and which computation normally uses those parts. Some interventions present the model with two inconsistent codes for a single previous answer. Such a conflict may induce behavior outside the training support.
+
+This distinction is especially important when different mechanisms can support the same answer \cite{mix,divg}. Comparing 5 with 7 varies the source of the concurrent projection while the other two sources agree. Its small net effect on pair counts does not establish that the projection is small, that it is dispensable for all questions or that the same result would hold after removal and retraining. The identities of the gains and losses matter.
+
+\subsection*{What the additive tests exclude}
+
+A is a particular extrapolation of final scores. The fitted family in (25) contains all real linear combinations of exactly three vectors on the same question. It allows the coefficients to depend on the target in the most generous test. It does not allow a different gain for every class, a new readout or any extra input. A method that mixes intermediate states before passing through the rest of the nonlinear network is a different hypothesis.
+
+Nor does the angular result furnish a smaller learned current one can install in the model. The nearest vector is selected by a diagnostic with access to the desired class and the entire readout. It could be unreachable under every permitted input. A stronger experiment could measure whether a single trainable change achieves comparable behavior across held questions, under constraints on its available information and earlier skills.
+
+\subsection{External validity and conclusions}
+
+The four tables are relabelings of one cyclic operation of order 23. All learners see single-leg practice and two-leg practice from that operation. Training has a correct feedback token. Testing retains the learner's own mistakes, but the task fixes the schedule, answer length and meaning of the second-turn marker. It treats the two explicit origins as unambiguous. It has no linguistic uncertainty, corrections in prose or voluntary inspection of a page.
+
+A natural extension is to keep the two-alternative structure while varying pronouns, corrections and the intervening time independently. The way a language model's own words affect subsequent predictions already has direct empirical study \cite{arm,prev}. A fair comparison would measure both successful use of a preceding answer and willingness to follow an explicit replacement. Accuracy under agreement alone cannot distinguish them. The present small fitted modules give no estimate of performance in conversation.
+
+\subsection*{Conclusion}
+
+The practical lesson failed its original acceptance criteria. The separate path contrast also missed its across-fit size requirement. Within these limits, the simultaneous exchange did something the later exchange alone usually failed to do. We could reproduce much of the effect by giving a linear examiner considerable latitude. For the remaining cases, the impossibility is exact for the recorded readout and vectors. Both the existence of that obstruction and its modest minimum size are part of the finding.
+
+For a researcher interpreting intervention results, three comparisons answer different questions. A single exchange measures dependence under a specified conflict. A complete set of exchanges reveals dependence on the other sources. A geometric bound then tests how far simpler responses could go toward the same decision. The third comparison is what prevents a large change in observed activity from being mistaken for evidence that an equally large change was necessary.
+
+\FloatBarrier\appendix
+\section{Design details}
+
+\subsection{Seeds, parameters and exact histories}
+
+Use independent instances of Python's seeded generator. For each of the four table seeds 6651092, 193051, 507667 and 820993, draw a permutation of station labels by sampling all 23 indices, then sample the service offsets. Traverse the station permutation as the outer loop and service indices in ascending order as the inner loop. Compute (1). Shuffle the resulting list once in place. Take the three consecutive split sizes 300, 115, 114.
+
+The first-table parents use PyTorch seeds $328274+i$ for start $i=1,2,3$. The other three tables share the three initialization seeds in Section 4. All fitted parents are checked against earlier final parameter fingerprints. The first-table single-leg reserved counts were 114, 114 and 110 of 114 for these three parents. Even a perfectly solved cell can be misused on the second leg when the previous state remains present.
+
+\textbf{Choice of lessons.} Enumerate the training cells in split order twice, keeping the conditions in Section 2. Append each eligible ordered trip to the group for its first origin and last service. Traverse groups in sorted key order and concatenate their two-element combinations. From that list draw 2,048 without replacement using seed $2084242+i$. Shuffle the historical list of 2,048 unused style and timing settings before drawing one reversal coin per pair. These unused draws preserve the order of a prior experiment. Their values never enter training inputs.
+
+\textbf{Order and updates.} The pair shuffling stream starts at $616310+i$. Each fit uses the same sequence as its matched counterpart. The added field is initialized using $616410+i$. Keep the exact constructor order in the supplied code, because default linear initializations also consume random draws. Restart checks at update 100 compare the following ten updates, including optimizer values, with an uninterrupted fit.
+
+\subsection{Initial values and scoring}
+
+The embedding standard deviation is 0.025. For the core, lag logits start linearly spaced between \ensuremath{-}5 and 1. Let $\tau _{j}$ span 0.3 to 128 geometrically. Set $\ell _{j}=-\log (\exp (1/\tau _{j})-1)$. Then at zero input to the retention projection, $\sigma (\ell _{j})=\exp (-1/\tau _{j})$. The drive and mixing maps start with normal entries of standard deviation $0.72/\sqrt{d}$. For the port and return maps the standard deviation is one over the square root of twice their input width. The implementation uses the serial scan.
+
+For the extension, draw $C$ and $U$ with standard deviation $1/\sqrt{d}$ and $A$ with $0.5/\sqrt{d}$. The lag values run from \ensuremath{-}2 to 2. The proposal and attention biases start at zero and the write-rate bias ranges from \ensuremath{-}4 to \ensuremath{-}0.5. The bias-free final sending map is zero. At evaluation the network uses single precision. The top two scores are compared after conversion to double precision.
+
+\textbf{Reversal checks.} Repeat the symbolic evaluations in a separate process with reversed traversal. Compare answers at the canonical history indices. The first-table enumeration checks the unmodified computation, the held-value-only exchange and the coherent donor against unsplit implementations. The replication also checks no-change substitutions and Null. The geometric reconstructions verify the archived score fingerprints before deriving new comparisons. Reversal tests reproducibility of the calculation, without supplying another statistical observation.
+
+\textbf{Model size.} The compact 32-value field persists through three further ticks. Computing a new write can retain the previous projected marker in 32 additional entries. Neither the embedding nor the fixed schedule is counted as a learned recurrent memory. The frozen parent and the timing of the write are supplied resources in this experiment.
+
+\textbf{Timing of state exchange.} A pair index selects the donor only after both first decisions have been made. The unmodified first scores, the two states entering feedback and the three question token rows are reused unchanged across all eight choices of source. The donor's recurrent state never crosses into the recipient.
+
+\section{Additional checks}
+
+\subsection{A case-by-case audit}
+
+The released directory contains a manifest, a source tree and verification program. All tables and numerical figure inputs are generated from the public observations by the display audit \cite{audit}. In the source tree, use the following sequence for the worked example.
+
+\textbf{1. Find the trip.} In the SPLITINK generator use table 193051, seed index 1, course vary and panel onward. Select history 11 and its partner 10. The paired questions are in journey order. Check that the five fields of the recipient trip are 1, 20, 18, 6 and 0. The other trip reads 1, 21, 20, 6 and 2.
+
+\textbf{2. Verify the decision.} Select that row of the SPLITINK items and decode the choices in order 0 through 7, then A and B. Each supplies the three answers in reference, explicit continuation and redirection order. Check Table 12. The second leg has target 2 after substitution. Exclude 2 from the list of competitor indices 0 through 22. This leaves 22 rivals in canonical order. A stored index into this shorter list is not necessarily the station label itself.
+
+\textbf{3. Check the proof.} In the SCORECONE records the proof slot is 3 for the odd member's reference, 0 for the even member's. Slots 6 and 7 refer to the two references together and the full six-question pair respectively. For a feasible claim check all strict integer dot products. For an impossible claim check the nonnegative dependence. In the SCOREHULL matrix row use the four recorded rival indices and the triple of contractions at masks 0, 1 and 4 to compute the alternating minors. The last column, mask 5, must be strictly positive on those rows.
+
+\textbf{4. Verify all explicit decisions too.} The two rows for the other named questions must match their unmodified destinations. Check both members of the pair. If just one explicit answer fails, an individual reference obstruction can still make mathematical sense but the pair does not enter this paper's selected angular sample.
+
+\subsection{Verify a numerical interval}
+
+For the same case recover $G$ and the joint Gram matrix from the upper triangle fields of the SCOREHULL matrix. Use a consistent order of columns 0, 1, 4, 5. Compute the two fractions (31) and (32). The published integers can be scaled differently in different state columns. This changes coefficients in the spanning basis, so a supplied direction must use the corresponding coordinates. The Gram ratios themselves are invariant under these positive column scalings.
+
+\textbf{Lower endpoint.} Check the four generalized eigenvalue brackets in SCOREANGLE and their minimum. For the full problem obtain all 253 squared distances from the SCOREFIELD edges for this parent. Compute (43), compare the four old rival contractions and check the Gram matrix. Reproduce the sector cover at the reported lower threshold. This is what certifies that the true infimum cannot fall below the reported lower endpoint. Merely comparing the summary row with the four-rival relaxation is inadequate.
+
+\textbf{Upper endpoint.} The individual record supplies three signed coefficients for an attaining test ray. They refer to $c$ in (41). Solve and check (45), divide by the Gram length and verify the stated upper bound. Use the tighter of that upper bound and the actual $D(h)$. The upper ray is a witness for the optimization. It need not itself encode a strict prediction in the original coordinate system. The closure argument in Section 8 gives strict approximations to a nonzero weak winner.
+
+\textbf{Auditing the aggregate.} The 94 main cases each appear in a pair counted in the 754 successful interventions. The 49 main Agree and the 9 and 27 Other cases appear only in their own strata. For comparisons to an earlier analysis of an entire cube of scores see \cite{igu,iga}. A uniform linear approximation error for a scalar margin is different from distance to a particular label's decision cone.
+
+\section{Reproduction and disclosures}
+
+\subsection{Verification without training}
+
+Run in the supplied reproduction directory with Python assertions enabled. The driver checks the list of files, their content digests and their Git blob identities. The following commands use the Python standard library. In increasing order of work they check the source, public evaluation records, main proofs and then the full geometric sweep.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py source
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py brief
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py check
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py cones
+\end{quote}
+
+The short checks recover ordinary decisions, lesson comparisons and exchanges. The main checks add the worked display reconstruction, witness checks and geometric arithmetic. The cones mode includes the two maximum computations, exact pre-normalization checks and both full angular constructions. Use check as well as cones for the four-row eigenvalue verification.
+
+\textbf{Dependencies for a fresh model reconstruction.} The original platform was Windows x64, CPython 3.13.14, PyTorch 2.14.1 CPU and NumPy 2.5.5 \cite{torch}. The reference run uses a single numerical thread, deterministic algorithms, no graphics processor and no network service. On another platform the same arithmetic over released integers is expected, but regenerated floating-point states can differ. A changed parent hash requires investigation before claiming an exact replay.
+
+With the dependencies installed, replace WORK with a new empty local directory outside Git and outside the reproduction package. Retain 17 GiB free under the study's disk checks. Run
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -u verify.py all WORK
+\end{quote}
+
+The full command starts from synthetic cells, reconstructs the 12 historical parent networks and fits the 30 additional fields. It checks the outputs against the public data, including the inputs to the geometric tests. It deliberately leaves generated checkpoints in the specified work directory. No checkpoint download is necessary.
+
+\subsection{What was known when}
+
+\textbf{First table.} The original mixed-course objective and late exchange criterion preceded the 12 fits. The three single-leg parent results and experience with a larger language model were known. The follow-up using eight masks was designed after the first-table outcomes. Its half-gap tests were prospective. The particular emphasis on mask 5 followed inspection of those results.
+
+\textbf{Three further tables.} The two numerical criteria on the interaction, both fixed extrapolation tests and the replication controls were recorded before fitting the 18 new fields. The earlier parent performance was known. A first launch stopped before update one because a restart check had left gradients on a frozen parent. Clearing those buffers restored the required invariant. A regression test and fresh directory preceded the completed run. The interrupted attempt is in the record.
+
+\textbf{Geometric analysis.} The unit-gain failures were known before the free coefficient questions. The free logit results were known before the pre-normalization analysis. The four-rival question arose before the full angular calculation. Each had a separate public design record before its own computation. These are successive analyses of the same observations. The initial scoring extraction also stopped before its first case because the surrounding gradient setting prevented a restart test. The corrected loader permits gradients on the check copy only. No earlier negative result was discarded.
+
+\textbf{Costs.} First-table adaptation and verification took about 838 seconds. Both examination traversals took under 45 seconds on the study clock. The three-table fits and checks took about 1,299 seconds and evaluation about 100 seconds. Subsequent mixed-score, state, four-rival and all-rival calculations recorded about 420, 194, 121 and 297 seconds respectively. These timers include specified checks or allowances and exclude reconstructing historical parents. No rental or additional data purchase was used. A fresh complete run also bears the parent cost and is much longer.
+
+\subsection{Data, overlap and disclosure}
+
+\textbf{Record of the study.} The package draws 195 source files from the version of the repository identified on the title record and in its manifest. The executable records give the precise original study names, command arguments, training checksums, stopping conditions, outcomes and definitions of each table field. The Git references in the bibliography identify protocols and artifacts of this work. They are neither external validation nor separate published studies.
+
+\textbf{Shared observations.} A companion study of response recombination examines the historical single-leg predictions and fitted states. A separate mathematical paper on binary interventions uses the first-table winner arrays and the three-table partner observations as applications. Here we use those observations to study the learned feedback paths and geometry of the actual output vectors. The overlaps are substantial. Combining the empirical sample sizes of these articles as if they came from independent trials would be incorrect.
+
+\textbf{Data availability.} The evidence is synthetic. There are no human participants, actual conversations, desktop records, externally supplied model outputs or personal memory traces in the experiment. The initial code and public compact evidence permit a reconstruction from scratch. Learned checkpoints and private working folders are outside the public repository. Publication of aggregate geometry does not establish privacy guarantees for unrelated models.
+
+\textbf{Preparation and responsibility.} OpenAI Codex assisted with experimental development, computation, derivations, literature review, writing and figure preparation. This draft awaits human author review. Independent arithmetic procedures share source data and some software. The authors must verify mathematical claims and originality, confirm contributions, funding and conflicts of interest, and check the chosen venue's authorship and disclosure policies before submission.

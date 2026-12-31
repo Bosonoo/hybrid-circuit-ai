@@ -1,0 +1,81 @@
+\begingroup\small\raggedright
+
+\begin{thebibliography}{99}
+
+\bibitem{ker} Samuel Lippl, Kimberly Stachenfeld (2025). When does compositional structure yield compositional generalization? A kernel theory. \emph{International Conference on Learning Representations 2025}. \href{https://proceedings.iclr.cc/paper_files/paper/2025/hash/572a6f16ec44f794fb3e0f8a310acbc6-Abstract-Conference.html}{Source}.
+
+\bibitem{wiedemer} Thaddäus Wiedemer, Prasanna Mayilvahanan, Matthias Bethge, Wieland Brendel (2023). Compositional Generalization from First Principles. \emph{Advances in Neural Information Processing Systems 36}. \href{https://proceedings.neurips.cc/paper_files/paper/2023/hash/15f6a10899f557ce53fe39939af6f930-Abstract-Conference.html}{Source}.
+
+\bibitem{power} Alethea Power, Yuri Burda, Harri Edwards, Igor Babuschkin, Vedant Misra (2022). Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets. \emph{arXiv 2201.02177v1 (preprint)}. \href{https://arxiv.org/abs/2201.02177v1}{arXiv 2201.02177v1}.
+
+\bibitem{nanda} Neel Nanda, Lawrence Chan, Tom Lieberum, Jess Smith, Jacob Steinhardt (2023). Progress measures for grokking via mechanistic interpretability. \emph{arXiv 2301.05217v3 (preprint)}. \href{https://arxiv.org/abs/2301.05217v3}{arXiv 2301.05217v3}.
+
+\bibitem{grover} Hybrid Circuit AI Research Archive (2026). GROVER. Recurrence on a cyclic table. \emph{Original experiment, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/GROVER.md}{Archived source}.
+
+\bibitem{seat} Hybrid Circuit AI Research Archive (2026). CROSSSEAT. State transplants in the circular task. \emph{Original intervention, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/CROSSSEAT.md}{Archived source}.
+
+\bibitem{grid} Hybrid Circuit AI Research Archive (2026). CROSSGRID. Preserving errors and reconstructing a complement. \emph{Secondary protocol, Bosonoo/hybrid-circuit-ai, revision 497893702739}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/4978937027395f2e1b2738e93dc4fbf956c6145d/shared_board/chatgpt/circuit_v2/CROSSGRID.md}{Archived source}.
+
+\bibitem{ftplan} Hybrid Circuit AI Research Archive (2026). FACTORTABLE. Factorial protocol for fresh tables and starts. \emph{Study plan, Bosonoo/hybrid-circuit-ai, revision 9463092cf103}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/9463092cf1033200c67ef4ac68804d171a93b476/shared_board/chatgpt/circuit_v2/FACTORTABLE.md}{Archived source}.
+
+\bibitem{adamw} Ilya Loshchilov, Frank Hutter (2019). Decoupled Weight Decay Regularization. \emph{arXiv 1711.05101v3 (preprint)}. \href{https://arxiv.org/abs/1711.05101v3}{arXiv 1711.05101v3}.
+
+\bibitem{ftout} Hybrid Circuit AI Research Archive (2026). FACTORTABLE. Access to memorized answers and transfer of a rule. \emph{First release of the outcomes, Bosonoo/hybrid-circuit-ai, revision 0a350a04a0bd}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/0a350a04a0bdcf6509501b5a8397d64853c0d129/shared_board/chatgpt/circuit_v2/FACTORTABLE_RESULTS.md}{Archived source}.
+
+\bibitem{ldproto} Hybrid Circuit AI Research Archive (2026). LABELDOOR. Bounds on prediction given one donor identity. \emph{Supplement protocol, Bosonoo/hybrid-circuit-ai, revision ee8261d09e60}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/ee8261d09e609407f18f2480f0c5d08f12c6b8c6/shared_board/chatgpt/circuit_v2/LABELDOOR.md}{Archived source}.
+
+\bibitem{bproto} Hybrid Circuit AI Research Archive (2026). BLOCKSWAP. Testing a single delay as an alternative explanation. \emph{Supplement protocol, Bosonoo/hybrid-circuit-ai, revision 499eabff87b4}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/499eabff87b4a23aea0c55981e31f58d98893a63/shared_board/chatgpt/circuit_v2/BLOCKSWAP.md}{Archived source}.
+
+\bibitem{trproto} Hybrid Circuit AI Research Archive (2026). TRANSVERSAL. One set of unseen donors for an entire table. \emph{Supplement protocol, Bosonoo/hybrid-circuit-ai, revision e0ae023baa1d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/e0ae023baa1d1f7f157cf63fb6895de1d06ac803/shared_board/chatgpt/circuit_v2/TRANSVERSAL.md}{Archived source}.
+
+\bibitem{fdproto} Hybrid Circuit AI Research Archive (2026). FREEDONOR. Worst-case reuse after relaxing one-to-one assignments. \emph{Exploratory scope, Bosonoo/hybrid-circuit-ai, revision 30aa6673ba3d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/30aa6673ba3deed89f75c4d11bec83109f92c393/shared_board/chatgpt/circuit_v2/FREEDONOR.md}{Archived source}.
+
+\bibitem{prefixcost} Hybrid Circuit AI Research Archive (2026). PREFIXCOST. Counting reusable prefixes and checking local support. \emph{Retrospective analysis plan, Bosonoo/hybrid-circuit-ai, revision e17a1e628f12}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/e17a1e628f12c42365b11a2ee5af3492e3101986/shared_board/chatgpt/circuit_v2/PREFIXCOST.md}{Archived source}.
+
+\bibitem{dechter} R. Dechter (1999). Bucket elimination: A unifying framework for reasoning. \emph{Artificial Intelligence 113(1–2), 41–85}. \href{https://doi.org/10.1016/s0004-3702(99)00059-4}{doi\enspace 10.1016/s0004-3702(99)00059-4}.
+
+\bibitem{werner} T. Werner (2007). A Linear Programming Approach to Max-Sum Problem: A Review. \emph{IEEE Transactions on Pattern Analysis and Machine Intelligence 29(7), 1165–1179}. \href{https://doi.org/10.1109/tpami.2007.1036}{doi\enspace 10.1109/tpami.2007.1036}.
+
+\bibitem{liska} Adam Liška, Germán Kruszewski, Marco Baroni (2018). Memorize or generalize? Searching for a compositional RNN in a haystack. \emph{arXiv 1802.06467v2 (preprint)}. \href{https://arxiv.org/abs/1802.06467v2}{arXiv 1802.06467v2}.
+
+\bibitem{baan} Joris Baan, Jana Leible, Mitja Nikolaus, David Rau, Dennis Ulmer, Tim Baumgärtner, Dieuwke Hupkes, Elia Bruni (2019). On the Realization of Compositionality in Neural Networks. \emph{Proceedings of the 2019 ACL Workshop BlackboxNLP, 127–137}. \href{https://aclanthology.org/W19-4814/}{doi\enspace 10.18653/v1/W19-4814}.
+
+\bibitem{fed} Qiyao Liang, Daoyuan Qian, Liu Ziyin, Ila R Fiete (2025). Compositional Generalization via Forced Rendering of Disentangled Latents. \emph{Proceedings of the 42nd International Conference on Machine Learning, PMLR 267, 37370–37395}. \href{https://proceedings.mlr.press/v267/liang25n.html}{Source}.
+
+\bibitem{geo} Atticus Geiger, Hanson Lu, Thomas Icard, Christopher Potts (2021). Causal Abstractions of Neural Networks. \emph{Advances in Neural Information Processing Systems 34}. \href{https://proceedings.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html}{Source}.
+
+\bibitem{theory} Atticus Geiger, Duligur Ibeling, Amir Zur, Maheep Chaudhary, Sonakshi Chauhan, Jing Huang, Aryaman Arora, Zhengxuan Wu, Noah Goodman, Christopher Potts, Thomas Icard (2025). Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability. \emph{Journal of Machine Learning Research 26(83), 1–64}. \href{https://www.jmlr.org/papers/v26/23-0058.html}{Source}.
+
+\bibitem{ica} Atticus Geiger, Zhengxuan Wu, Hanson Lu, Josh Rozner, Elisa Kreiss, Thomas Icard, Noah Goodman, Christopher Potts (2022). Inducing Causal Structure for Interpretable Neural Networks. \emph{Proceedings of the 39th International Conference on Machine Learning, PMLR 162, 7324–7338}. \href{https://proceedings.mlr.press/v162/geiger22a.html}{Source}.
+
+\bibitem{yepatch} Jiaran Ye, Zijun Yao, Zhidian Huang, Liangming Pan, Jinxin Liu, Yushi Bai, Amy Xin, Liu Weichuan, Xiaoyin Che, Lei Hou, Juanzi Li (2025). How do Transformers Learn Implicit Reasoning? \emph{Advances in Neural Information Processing Systems 38, 73341–73369}. \href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/5f1cb1d23261b19cbd45f90f7b4f251f-Abstract-Conference.html}{doi\enspace 10.52202/085713-2208}.
+
+\bibitem{illusion} Aleksandar Makelov, Georg Lange, Atticus Geiger, Neel Nanda (2024). Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching. \emph{International Conference on Learning Representations 2024}. \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/70b8505ac79e3e131756f793cd80eb8d-Abstract-Conference.html}{Source}.
+
+\bibitem{bucket} Li Puyin, Jiyuan Tan, Ahmad Jabbar, Thomas Icard, Atticus Geiger (2026). Bucketing the Good Apples: A Method for Diagnosing and Improving Causal Abstraction. \emph{arXiv 2605.02234v1 (preprint)}. \href{https://arxiv.org/abs/2605.02234v1}{arXiv 2605.02234v1}.
+
+\bibitem{zhang} Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, Oriol Vinyals (2017). Understanding deep learning requires rethinking generalization. \emph{arXiv 1611.03530v2 (preprint)}. \href{https://arxiv.org/abs/1611.03530v2}{arXiv 1611.03530v2}.
+
+\bibitem{maennel} Hartmut Maennel, Ibrahim M Alabdulmohsin, Ilya O Tolstikhin, Robert Baldock, Olivier Bousquet, Sylvain Gelly, Daniel Keysers (2020). What Do Neural Networks Learn When Trained With Random Labels? \emph{Advances in Neural Information Processing Systems 33}. \href{https://proceedings.neurips.cc/paper/2020/hash/e4191d610537305de1d294adb121b513-Abstract.html}{Source}.
+
+\bibitem{benign} Sotiris Anagnostidis, Gregor Bachmann, Lorenzo Noci, Thomas Hofmann (2023). The Curious Case of Benign Memorization. \emph{arXiv 2210.14019v3 (preprint)}. \href{https://arxiv.org/abs/2210.14019v3}{arXiv 2210.14019v3}.
+
+\bibitem{doshi} Darshil Doshi, Aritra Das, Tianyu He, Andrey Gromov (2024). To Grok or not to Grok: Disentangling Generalization and Memorization on Corrupted Algorithmic Datasets. \emph{International Conference on Learning Representations 2024}. \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/105fdc31cc9eb927cc5a0110f4031287-Abstract-Conference.html}{Source}.
+
+\bibitem{latent} Anand Swaroop (2026). Latent Algorithmic Structure Precedes Grokking: A Mechanistic Study of ReLU MLPs on Modular Arithmetic. \emph{arXiv 2603.23784v2 (preprint)}. \href{https://arxiv.org/abs/2603.23784v2}{arXiv 2603.23784v2}.
+
+\bibitem{liuco} Linyu Liu, Pinyan Lu (2026). Unveiling Memorization-Generalization Coexistence: A Case Study on Arithmetic Tasks with Label Noise. \emph{arXiv 2605.18022v1 (preprint)}. \href{https://arxiv.org/abs/2605.18022v1}{arXiv 2605.18022v1}.
+
+\bibitem{varma} Vikrant Varma, Rohin Shah, Zachary Kenton, János Kramár, Ramana Kumar (2023). Explaining grokking through circuit efficiency. \emph{arXiv 2309.02390v1 (preprint)}. \href{https://arxiv.org/abs/2309.02390v1}{arXiv 2309.02390v1}.
+
+\bibitem{song} Yiding Song, Hanming Ye (2026). How Large Must a Model Be to Grok? A competition between memorisation and generalisation timescales. \emph{NeurIPS 2026, author version arXiv 2605.09724v3}. \href{https://arxiv.org/abs/2605.09724v3}{arXiv 2605.09724v3}.
+
+\bibitem{wanglr} Boshi Wang, Xiang Yue, Yu Su, Huan Sun (2024). Grokking of Implicit Reasoning in Transformers: A Mechanistic Journey to the Edge of Generalization. \emph{Advances in Neural Information Processing Systems 37, 95238–95265}. \href{https://proceedings.neurips.cc/paper_files/paper/2024/hash/ad217e0c7fecc71bdf48660ad6714b07-Abstract-Conference.html}{doi\enspace 10.52202/079017-3017}.
+
+\bibitem{zhangcomp} Zhongwang Zhang, Pengxiao Lin, Zhiwei Wang, Yaoyu Zhang, Zhi-Qin John Xu (2024). Initialization is Critical to Whether Transformers Fit Composite Functions by Reasoning or Memorizing. \emph{Advances in Neural Information Processing Systems 37, 14093–14126}. \href{https://proceedings.neurips.cc/paper_files/paper/2024/hash/19c145aaad40927c51f4d10eaa339c20-Abstract-Conference.html}{doi\enspace 10.52202/079017-0451}.
+
+\bibitem{torch} A. Paszke, S. Gross, F. Massa, A. Lerer, J. Bradbury, G. Chanan, T. Killeen, Z. Lin, N. Gimelshein, L. Antiga, A. Desmaison, A. Kopf, E. Yang, Z. DeVito, M. Raison, A. Tejani, S. Chilamkurthy, B. Steiner, L. Fang, J. Bai, S. Chintala (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. \emph{Advances in Neural Information Processing Systems 32}. \href{https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html}{Source}.
+
+\end{thebibliography}
+
+\endgroup

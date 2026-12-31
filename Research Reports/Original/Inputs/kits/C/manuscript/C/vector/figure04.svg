@@ -1,0 +1,173 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 145" width="960" height="294">
+<title>Figure 4</title><desc>A set of four good points at length 16. A common permutation within each block preserves the average. Under two independent uniform permutations, one per block, each row is uniform among all binary rows with the specified block counts.</desc>
+<text x="77.3524" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="102.0571" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="126.7618" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">3</text>
+<text x="151.4665" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">4</text>
+<text x="176.1713" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">5</text>
+<text x="200.876" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">6</text>
+<text x="225.5807" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">7</text>
+<text x="250.2854" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">8</text>
+<text x="274.9902" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">9</text>
+<text x="299.6949" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">10</text>
+<text x="324.3996" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">11</text>
+<text x="349.1043" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">12</text>
+<text x="373.8091" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">13</text>
+<text x="398.5138" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">14</text>
+<text x="423.2185" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">15</text>
+<text x="447.9232" y="28" font-size="8.7" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">16</text>
+<text x="114.4094" y="11" font-size="9.5" text-anchor="middle" font-weight="bold" fill="#484593" font-family="Calibri, Arial, sans-serif">Four sites in A</text>
+<text x="312.0472" y="11" font-size="9.5" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">Twelve sites outside A</text>
+<line x1="67" y1="16" x2="161.8189" y2="16" fill="none" stroke="#484593" stroke-width="0.7"/>
+<line x1="165.8189" y1="16" x2="458.2756" y2="16" fill="none" stroke="#A04622" stroke-width="0.7"/>
+<text x="0.5" y="45" font-size="9.5" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Point 1</text>
+<rect x="66" y="34" width="22.7047" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="77.3524" y="45.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="90.7047" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="102.0571" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="115.4094" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="126.7618" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="140.1142" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="151.4665" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="164.8189" y="34" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="176.1713" y="45.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="189.5236" y="34" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="200.876" y="45.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="214.2283" y="34" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="225.5807" y="45.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="238.9331" y="34" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="250.2854" y="45.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="263.6378" y="34" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="274.9902" y="45.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="288.3425" y="34" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="299.6949" y="45.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="313.0472" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="324.3996" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="337.752" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="349.1043" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="362.4567" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="373.8091" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="387.1614" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="398.5138" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="411.8661" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="423.2185" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="436.5709" y="34" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="447.9232" y="45.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="0.5" y="65" font-size="9.5" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Point 2</text>
+<rect x="66" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="77.3524" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="90.7047" y="54" width="22.7047" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="102.0571" y="65.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="115.4094" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="126.7618" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="140.1142" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="151.4665" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="164.8189" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="176.1713" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="189.5236" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="200.876" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="214.2283" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="225.5807" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="238.9331" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="250.2854" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="263.6378" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="274.9902" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="288.3425" y="54" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="299.6949" y="65.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="313.0472" y="54" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="324.3996" y="65.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="337.752" y="54" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="349.1043" y="65.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="362.4567" y="54" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="373.8091" y="65.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="387.1614" y="54" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="398.5138" y="65.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="411.8661" y="54" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="423.2185" y="65.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="436.5709" y="54" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="447.9232" y="65.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="0.5" y="85" font-size="9.5" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Point 3</text>
+<rect x="66" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="77.3524" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="90.7047" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="102.0571" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="115.4094" y="74" width="22.7047" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="126.7618" y="85.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="140.1142" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="151.4665" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="164.8189" y="74" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="176.1713" y="85.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="189.5236" y="74" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="200.876" y="85.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="214.2283" y="74" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="225.5807" y="85.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="238.9331" y="74" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="250.2854" y="85.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="263.6378" y="74" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="274.9902" y="85.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="288.3425" y="74" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="299.6949" y="85.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="313.0472" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="324.3996" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="337.752" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="349.1043" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="362.4567" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="373.8091" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="387.1614" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="398.5138" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="411.8661" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="423.2185" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="436.5709" y="74" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="447.9232" y="85.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="0.5" y="105" font-size="9.5" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Point 4</text>
+<rect x="66" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="77.3524" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="90.7047" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="102.0571" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="115.4094" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="126.7618" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="140.1142" y="94" width="22.7047" height="16" fill="#484593" stroke="none" stroke-width="1"/>
+<text x="151.4665" y="105.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="164.8189" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="176.1713" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="189.5236" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="200.876" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="214.2283" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="225.5807" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="238.9331" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="250.2854" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="263.6378" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="274.9902" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="288.3425" y="94" width="22.7047" height="16" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="299.6949" y="105.2" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<rect x="313.0472" y="94" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="324.3996" y="105.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="337.752" y="94" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="349.1043" y="105.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="362.4567" y="94" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="373.8091" y="105.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="387.1614" y="94" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="398.5138" y="105.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="411.8661" y="94" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="423.2185" y="105.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<rect x="436.5709" y="94" width="22.7047" height="16" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="447.9232" y="105.2" font-size="9.3" text-anchor="middle" font-weight="bold" fill="#ffffff" font-family="Calibri, Arial, sans-serif">1</text>
+<line x1="0" y1="118" x2="463.2756" y2="118" fill="none" stroke="#B5C7CC" stroke-width="0.6"/>
+<text x="0.5" y="133" font-size="9.85" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Mean</text>
+<text x="77.3524" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#484593" font-family="Calibri, Arial, sans-serif">1/4</text>
+<text x="102.0571" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#484593" font-family="Calibri, Arial, sans-serif">1/4</text>
+<text x="126.7618" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#484593" font-family="Calibri, Arial, sans-serif">1/4</text>
+<text x="151.4665" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#484593" font-family="Calibri, Arial, sans-serif">1/4</text>
+<text x="176.1713" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="200.876" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="225.5807" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="250.2854" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="274.9902" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="299.6949" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="324.3996" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="349.1043" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="373.8091" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="398.5138" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="423.2185" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+<text x="447.9232" y="133" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">1/2</text>
+</svg>

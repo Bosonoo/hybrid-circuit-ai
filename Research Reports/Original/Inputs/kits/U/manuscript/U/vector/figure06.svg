@@ -1,0 +1,89 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 259" width="960" height="524">
+<title>Figure 6</title><desc>The 25 possible local combinations for D1, case 59. Each entry counts extensions to a full matching and gives the two answers when feasible. Correct answers are 3 and 14 in that order. Donor indices count from zero within the monitoring set. Infeasible combinations have zero extensions.</desc>
+<text x="64" y="13" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Column donor   /   source index</text>
+<text x="54" y="36" font-size="10.2" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Row</text>
+<text x="104.4276" y="36" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">45</text>
+<text x="185.2827" y="36" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">56</text>
+<text x="266.1378" y="36" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">83</text>
+<text x="346.9929" y="36" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">102</text>
+<text x="427.848" y="36" font-size="10.3" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">107</text>
+<text x="54" y="64" font-size="10.3" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">50</text>
+<text x="54" y="103" font-size="10.3" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">55</text>
+<text x="54" y="142" font-size="10.3" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">58</text>
+<text x="54" y="181" font-size="10.3" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">66</text>
+<text x="54" y="220" font-size="10.3" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">79</text>
+<rect x="65" y="44" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="104.4276" y="59" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">3,036</text>
+<text x="104.4276" y="74" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="145.8551" y="44" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="185.2827" y="59" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">7,472</text>
+<text x="185.2827" y="74" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="226.7102" y="44" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="266.1378" y="59" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">2,202</text>
+<text x="266.1378" y="74" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="307.5654" y="44" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="346.9929" y="59" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">32,608</text>
+<text x="346.9929" y="74" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="388.4205" y="44" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="427.848" y="59" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">8,298</text>
+<text x="427.848" y="74" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="65" y="83" width="78.8551" height="37" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="104.4276" y="105" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Infeasible</text>
+<rect x="145.8551" y="83" width="78.8551" height="37" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="185.2827" y="105" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Infeasible</text>
+<rect x="226.7102" y="83" width="78.8551" height="37" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="266.1378" y="105" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Infeasible</text>
+<rect x="307.5654" y="83" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="346.9929" y="98" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">69,061</text>
+<text x="346.9929" y="113" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14  *</text>
+<rect x="388.4205" y="83" width="78.8551" height="37" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="427.848" y="105" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Infeasible</text>
+<rect x="65" y="122" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="104.4276" y="137" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">10,108</text>
+<text x="104.4276" y="152" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="145.8551" y="122" width="78.8551" height="37" fill="#FFEBD9" stroke="none" stroke-width="1"/>
+<text x="185.2827" y="137" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#833A14" font-family="Calibri, Arial, sans-serif">24,777</text>
+<text x="185.2827" y="152" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#833A14" font-family="Calibri, Arial, sans-serif">3  /  21</text>
+<rect x="226.7102" y="122" width="78.8551" height="37" fill="#FFEBD9" stroke="none" stroke-width="1"/>
+<text x="266.1378" y="137" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#833A14" font-family="Calibri, Arial, sans-serif">6,969</text>
+<text x="266.1378" y="152" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#833A14" font-family="Calibri, Arial, sans-serif">3  /  21</text>
+<rect x="307.5654" y="122" width="78.8551" height="37" fill="#FFEBD9" stroke="none" stroke-width="1"/>
+<text x="346.9929" y="137" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#833A14" font-family="Calibri, Arial, sans-serif">113,034</text>
+<text x="346.9929" y="152" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#833A14" font-family="Calibri, Arial, sans-serif">3  /  21</text>
+<rect x="388.4205" y="122" width="78.8551" height="37" fill="#FFEBD9" stroke="none" stroke-width="1"/>
+<text x="427.848" y="137" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#833A14" font-family="Calibri, Arial, sans-serif">25,626</text>
+<text x="427.848" y="152" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#833A14" font-family="Calibri, Arial, sans-serif">3  /  21</text>
+<rect x="65" y="161" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="104.4276" y="176" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">24,376</text>
+<text x="104.4276" y="191" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="145.8551" y="161" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="185.2827" y="176" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">55,556</text>
+<text x="185.2827" y="191" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="226.7102" y="161" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="266.1378" y="176" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">16,020</text>
+<text x="266.1378" y="191" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="307.5654" y="161" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="346.9929" y="176" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">277,691</text>
+<text x="346.9929" y="191" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="388.4205" y="161" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="427.848" y="176" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">57,498</text>
+<text x="427.848" y="191" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="65" y="200" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="104.4276" y="215" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">5,658</text>
+<text x="104.4276" y="230" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="145.8551" y="200" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="185.2827" y="215" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">28,770</text>
+<text x="185.2827" y="230" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="226.7102" y="200" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="266.1378" y="215" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">3,845</text>
+<text x="266.1378" y="230" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="307.5654" y="200" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="346.9929" y="215" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">61,980</text>
+<text x="346.9929" y="230" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<rect x="388.4205" y="200" width="78.8551" height="37" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="427.848" y="215" font-size="10.4" text-anchor="middle" font-weight="bold" fill="#234143" font-family="Calibri, Arial, sans-serif">28,188</text>
+<text x="427.848" y="230" font-size="9.25" text-anchor="middle" font-weight="normal" fill="#234143" font-family="Calibri, Arial, sans-serif">3  /  14</text>
+<text x="1" y="255" font-size="9.6" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Top   /   assignments</text>
+<text x="144" y="255" font-size="9.6" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Bottom   /   Left and Right answers</text>
+<text x="468.2756" y="255" font-size="9.6" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">*   Copy possible</text>
+</svg>

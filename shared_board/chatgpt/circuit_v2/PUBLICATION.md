@@ -1,5 +1,11 @@
 # Public research snapshot
 
+## Research reports and LaTeX sources
+
+Open [Research Reports](https://github.com/Bosonoo/hybrid-circuit-ai/tree/codex/circuit-v2/Research%20Reports) at the root of this branch. The [reader guide](https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research%20Reports/Publication-review/Publication-review.pdf) describes the overlaps between reports. The [reproduction guide](https://github.com/Bosonoo/hybrid-circuit-ai/blob/codex/circuit-v2/Research%20Reports/REPRODUCTION.md) covers independent typesetting, individual research kits and restoration of the original distribution. The original references use the earlier reader pagination.
+
+The 21 manuscript versions, two supplements and editorial review contain overlapping studies and one superseded draft. Author responsibilities, provenance, priority and suitability for submission still need human review. No journal submission or independent replication follows from this repository update.
+
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
 ## Archives 385–422 · 31 December 2026 UTC

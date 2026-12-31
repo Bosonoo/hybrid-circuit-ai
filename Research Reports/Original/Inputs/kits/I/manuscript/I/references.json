@@ -1,0 +1,1139 @@
+{
+ "mass97": {
+  "authors": [
+   "W. Maass",
+   "E. D. Sontag"
+  ],
+  "year": 1999,
+  "title": "Analog Neural Nets with Gaussian or Other Common Noise Distributions Cannot Recognize Arbitrary Regular Languages",
+  "pub": "Neural Computation 11(3), 771–782",
+  "url": "https://doi.org/10.1162/089976699300016656",
+  "doi": "10.1162/089976699300016656",
+  "bib": {
+   "kind": "article",
+   "author": "Maass, Wolfgang and Sontag, Eduardo D.",
+   "journal": "Neural Computation",
+   "volume": "11",
+   "number": "3",
+   "pages": "771--782"
+  }
+ },
+ "anon22": {
+  "authors": [
+   "G. A. Di Luna",
+   "G. Viglietta"
+  ],
+  "year": 2026,
+  "title": "Optimal Computation in Anonymous Dynamic Networks",
+  "pub": "Journal of the ACM 73(5), 1–50",
+  "url": "https://doi.org/10.1145/3837064",
+  "doi": "10.1145/3837064",
+  "bib": {
+   "kind": "article",
+   "author": "Di Luna, Giuseppe Antonio and Viglietta, Giovanni",
+   "journal": "Journal of the ACM",
+   "volume": "73",
+   "number": "5",
+   "pages": "1--50"
+  }
+ },
+ "partView": {
+  "authors": [
+   "G. Viglietta"
+  ],
+  "year": 2024,
+  "title": "History Trees and Their Applications",
+  "pub": "Structural Information and Communication Complexity, 3–23",
+  "url": "https://doi.org/10.1007/978-3-031-60603-8_1",
+  "doi": "10.1007/978-3-031-60603-8_1",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Viglietta, Giovanni",
+   "booktitle": "Structural Information and Communication Complexity",
+   "pages": "3--23"
+  }
+ },
+ "pncv": {
+  "authors": [
+   "S. Zhang",
+   "S. C. Liew",
+   "P. P. Lam"
+  ],
+  "year": 2006,
+  "title": "Hot Topic: Physical-Layer Network Coding",
+  "pub": "Proceedings of the 12th Annual International Conference on Mobile Computing and Networking, 358–365",
+  "url": "https://doi.org/10.1145/1161089.1161129",
+  "doi": "10.1145/1161089.1161129",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zhang, Shengli and Liew, Soung Chang and Lam, Patrick P.",
+   "booktitle": "Proceedings of the 12th Annual International Conference on Mobile Computing and Networking",
+   "pages": "358--365"
+  }
+ },
+ "tgn": {
+  "authors": [
+   "A. H. Souza",
+   "D. Mesquita",
+   "S. Kaski",
+   "V. Garg"
+  ],
+  "year": 2022,
+  "title": "Provably Expressive Temporal Graph Networks",
+  "pub": "Advances in Neural Information Processing Systems 35, 32257–32269",
+  "url": "https://doi.org/10.52202/068431-2337",
+  "doi": "10.52202/068431-2337",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Souza, Amauri H. and Mesquita, Diego and Kaski, Samuel and Garg, Vikas",
+   "booktitle": "Advances in Neural Information Processing Systems 35",
+   "pages": "32257--32269"
+  }
+ },
+ "tgdefs": {
+  "authors": [
+   "O. Michail"
+  ],
+  "year": 2016,
+  "title": "An Introduction to Temporal Graphs: An Algorithmic Perspective",
+  "pub": "Internet Mathematics 12(4), 239–280",
+  "url": "https://doi.org/10.1080/15427951.2016.1177801",
+  "doi": "10.1080/15427951.2016.1177801",
+  "bib": {
+   "kind": "article",
+   "author": "Michail, Othon",
+   "journal": "Internet Mathematics",
+   "volume": "12",
+   "number": "4",
+   "pages": "239--280"
+  }
+ },
+ "shseq": {
+  "authors": [
+   "W. Maass",
+   "P. Orponen"
+  ],
+  "year": 1998,
+  "title": "On the Effect of Analog Noise in Discrete-Time Analog Computations",
+  "pub": "Neural Computation 10(5), 1071–1095",
+  "url": "https://doi.org/10.1162/089976698300017359",
+  "doi": "10.1162/089976698300017359",
+  "bib": {
+   "kind": "article",
+   "author": "Maass, Wolfgang and Orponen, Pekka",
+   "journal": "Neural Computation",
+   "volume": "10",
+   "number": "5",
+   "pages": "1071--1095"
+  }
+ },
+ "casey": {
+  "authors": [
+   "M. Casey"
+  ],
+  "year": 1996,
+  "title": "The Dynamics of Discrete-Time Computation, with Application to Recurrent Neural Networks and Finite State Machine Extraction",
+  "pub": "Neural Computation 8(6), 1135–1178",
+  "url": "https://doi.org/10.1162/neco.1996.8.6.1135",
+  "doi": "10.1162/neco.1996.8.6.1135",
+  "bib": {
+   "kind": "article",
+   "author": "Casey, Mike",
+   "journal": "Neural Computation",
+   "volume": "8",
+   "number": "6",
+   "pages": "1135--1178"
+  }
+ },
+ "rabinI": {
+  "authors": [
+   "M. O. Rabin"
+  ],
+  "year": 1963,
+  "title": "Probabilistic automata",
+  "pub": "Information and Control 6(3), 230–245",
+  "url": "https://doi.org/10.1016/s0019-9958(63)90290-0",
+  "doi": "10.1016/s0019-9958(63)90290-0",
+  "bib": {
+   "kind": "article",
+   "author": "Rabin, Michael O.",
+   "journal": "Information and Control",
+   "volume": "6",
+   "number": "3",
+   "pages": "230--245"
+  }
+ },
+ "izs": {
+  "authors": [
+   "J. Nayak",
+   "E. Tuncel",
+   "K. Rose"
+  ],
+  "year": 2003,
+  "title": "Zero-error source-channel coding with source side information at the decoder",
+  "pub": "IEEE International Symposium on Information Theory, 141",
+  "url": "https://doi.org/10.1109/isit.2003.1228155",
+  "doi": "10.1109/isit.2003.1228155",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Nayak, J. and Tuncel, E. and Rose, K.",
+   "booktitle": "IEEE International Symposium on Information Theory",
+   "pages": "141"
+  }
+ },
+ "iaz": {
+  "authors": [
+   "D. Angluin",
+   "J. Aspnes",
+   "D. Eisenstat",
+   "E. Ruppert"
+  ],
+  "year": 2006,
+  "title": "On the Power of Anonymous One-Way Communication",
+  "pub": "Principles of Distributed Systems, 396–411",
+  "url": "https://doi.org/10.1007/11795490_30",
+  "doi": "10.1007/11795490_30",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Angluin, Dana and Aspnes, James and Eisenstat, David and Ruppert, Eric",
+   "booktitle": "Principles of Distributed Systems",
+   "pages": "396--411"
+  }
+ },
+ "ipam": {
+  "authors": [
+   "L. Shi",
+   "S. C. Liew",
+   "L. Lu"
+  ],
+  "year": 2016,
+  "title": "On the Subtleties of q-PAM Linear Physical-Layer Network Coding",
+  "pub": "IEEE Transactions on Information Theory 62(5), 2520–2544",
+  "url": "https://doi.org/10.1109/tit.2016.2549027",
+  "doi": "10.1109/tit.2016.2549027",
+  "bib": {
+   "kind": "article",
+   "author": "Shi, Long and Liew, Soung Chang and Lu, Lu",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "62",
+   "number": "5",
+   "pages": "2520--2544"
+  }
+ },
+ "ipair": {
+  "authors": [
+   "N. Charpenay",
+   "M. Le Treust",
+   "A. Roumy"
+  ],
+  "year": 2023,
+  "title": "Optimal Zero-Error Coding for Computing under Pairwise Shared Side Information",
+  "pub": "2023 IEEE Information Theory Workshop (ITW), 97–101",
+  "url": "https://doi.org/10.1109/itw55543.2023.10161637",
+  "doi": "10.1109/itw55543.2023.10161637",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Charpenay, Nicolas and Le Treust, Maël and Roumy, Aline",
+   "booktitle": "2023 IEEE Information Theory Workshop (ITW)",
+   "pages": "97--101"
+  }
+ },
+ "ijd": {
+  "authors": [
+   "N. Charpenay",
+   "M. Le Treust",
+   "A. Roumy"
+  ],
+  "year": 2024,
+  "title": "Side Information Design in Zero-Error Coding for Computing",
+  "pub": "Entropy 26(4), 338",
+  "url": "https://doi.org/10.3390/e26040338",
+  "doi": "10.3390/e26040338",
+  "bib": {
+   "kind": "article",
+   "author": "Charpenay, Nicolas and Le Treust, Maël and Roumy, Aline",
+   "journal": "Entropy",
+   "volume": "26",
+   "number": "4",
+   "pages": "338"
+  }
+ },
+ "ve1": {
+  "authors": [
+   "H. Terelius",
+   "D. Varagnolo",
+   "C. Baquero",
+   "K. H. Johansson"
+  ],
+  "year": 2013,
+  "title": "Fast distributed estimation of empirical mass functions over anonymous networks",
+  "pub": "52nd IEEE Conference on Decision and Control, 6771–6777",
+  "url": "https://doi.org/10.1109/cdc.2013.6760962",
+  "doi": "10.1109/cdc.2013.6760962",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Terelius, Håkan and Varagnolo, Damiano and Baquero, Carlos and Johansson, Karl Henrik",
+   "booktitle": "52nd IEEE Conference on Decision and Control",
+   "pages": "6771--6777"
+  }
+ },
+ "ve4": {
+  "authors": [
+   "M. Schönherr",
+   "C. Lutz"
+  ],
+  "year": 2026,
+  "title": "Logical Characterizations of GNNs with Mean Aggregation",
+  "pub": "Proceedings of the AAAI Conference on Artificial Intelligence 40(30), 25218–25225",
+  "url": "https://doi.org/10.1609/aaai.v40i30.39713",
+  "doi": "10.1609/aaai.v40i30.39713",
+  "bib": {
+   "kind": "article",
+   "author": "Schönherr, Moritz and Lutz, Carsten",
+   "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "volume": "40",
+   "number": "30",
+   "pages": "25218--25225"
+  }
+ },
+ "labelB": {
+  "authors": [
+   "B. Bollobás",
+   "O. Pikhurko"
+  ],
+  "year": 2005,
+  "title": "Integer sets with prescribed pairwise differences being distinct",
+  "pub": "European Journal of Combinatorics 26(5), 607–616",
+  "url": "https://doi.org/10.1016/j.ejc.2004.04.008",
+  "doi": "10.1016/j.ejc.2004.04.008",
+  "bib": {
+   "kind": "article",
+   "author": "Bollobás, Béla and Pikhurko, Oleg",
+   "journal": "European Journal of Combinatorics",
+   "volume": "26",
+   "number": "5",
+   "pages": "607--616"
+  }
+ },
+ "labelJ": {
+  "authors": [
+   "J. Bok",
+   "N. Jedličková"
+  ],
+  "year": 2021,
+  "title": "Edge-sum distinguishing labeling",
+  "pub": "Commentationes Mathematicae Universitatis Carolinae 62(2), 135–149",
+  "url": "https://doi.org/10.14712/1213-7243.2021.010",
+  "doi": "10.14712/1213-7243.2021.010",
+  "bib": {
+   "kind": "article",
+   "author": "Bok, Jan and Jedličková, Nikola",
+   "journal": "Commentationes Mathematicae Universitatis Carolinae",
+   "volume": "62",
+   "number": "2",
+   "pages": "135--149"
+  }
+ },
+ "labelS": {
+  "authors": [
+   "M. Axenovich",
+   "Y. Caro",
+   "R. Yuster"
+  ],
+  "year": 2023,
+  "title": "Sum-distinguishing number of sparse hypergraphs",
+  "pub": "European Journal of Combinatorics 112, 103712",
+  "url": "https://doi.org/10.1016/j.ejc.2023.103712",
+  "doi": "10.1016/j.ejc.2023.103712",
+  "bib": {
+   "kind": "article",
+   "author": "Axenovich, Maria and Caro, Yair and Yuster, Raphael",
+   "journal": "European Journal of Combinatorics",
+   "volume": "112",
+   "pages": "103712"
+  }
+ },
+ "labelG": {
+  "authors": [
+   "M. Beck",
+   "T. Bogart",
+   "T. Pham"
+  ],
+  "year": 2012,
+  "title": "Enumeration of Golomb Rulers and Acyclic Orientations of Mixed Graphs",
+  "pub": "The Electronic Journal of Combinatorics 19(3), P42",
+  "url": "https://doi.org/10.37236/2741",
+  "doi": "10.37236/2741",
+  "bib": {
+   "kind": "article",
+   "author": "Beck, Matthias and Bogart, Tristram and Pham, Tu",
+   "journal": "The Electronic Journal of Combinatorics",
+   "volume": "19",
+   "number": "3",
+   "pages": "P42"
+  }
+ },
+ "labelH": {
+  "authors": [
+   "R. L. Graham",
+   "N.J.A. Sloane"
+  ],
+  "year": 1980,
+  "title": "On Additive Bases and Harmonious Graphs",
+  "pub": "SIAM Journal on Algebraic Discrete Methods 1(4), 382–404",
+  "url": "https://doi.org/10.1137/0601045",
+  "doi": "10.1137/0601045",
+  "bib": {
+   "kind": "article",
+   "author": "Graham, R. L. and Sloane, N.J.A.",
+   "journal": "SIAM Journal on Algebraic Discrete Methods",
+   "volume": "1",
+   "number": "4",
+   "pages": "382--404"
+  }
+ },
+ "hall": {
+  "authors": [
+   "P. Hall"
+  ],
+  "year": 1935,
+  "title": "On Representatives of Subsets",
+  "pub": "Journal of the London Mathematical Society s1-10(1), 26–30",
+  "url": "https://doi.org/10.1112/jlms/s1-10.37.26",
+  "doi": "10.1112/jlms/s1-10.37.26",
+  "bib": {
+   "kind": "article",
+   "author": "Hall, P.",
+   "journal": "Journal of the London Mathematical Society",
+   "volume": "s1-10",
+   "number": "1",
+   "pages": "26--30"
+  }
+ },
+ "nowik": {
+  "authors": [
+   "A. Nowik"
+  ],
+  "year": 2025,
+  "title": "On the Sidon Ideal",
+  "pub": "Integers 25, A91",
+  "url": "https://doi.org/10.5281/zenodo.17535172",
+  "doi": "10.5281/zenodo.17535172",
+  "bib": {
+   "kind": "article",
+   "author": "Nowik, Andrzej",
+   "journal": "Integers",
+   "volume": "25",
+   "pages": "A91"
+  }
+ },
+ "sha": {
+  "authors": [
+   "C. E. Shannon"
+  ],
+  "year": 1956,
+  "title": "The zero error capacity of a noisy channel",
+  "pub": "IRE Transactions on Information Theory 2(3), 8–19",
+  "url": "https://doi.org/10.1109/tit.1956.1056798",
+  "doi": "10.1109/tit.1956.1056798",
+  "bib": {
+   "kind": "article",
+   "author": "Shannon, Claude E.",
+   "journal": "IRE Transactions on Information Theory",
+   "volume": "2",
+   "number": "3",
+   "pages": "8--19"
+  }
+ },
+ "wit": {
+  "authors": [
+   "H. S. Witsenhausen"
+  ],
+  "year": 1976,
+  "title": "The zero-error side information problem and chromatic numbers (Corresp.)",
+  "pub": "IEEE Transactions on Information Theory 22(5), 592–593",
+  "url": "https://doi.org/10.1109/tit.1976.1055607",
+  "doi": "10.1109/tit.1976.1055607",
+  "bib": {
+   "kind": "article",
+   "author": "Witsenhausen, H. S.",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "22",
+   "number": "5",
+   "pages": "592--593"
+  }
+ },
+ "gld": {
+  "authors": [
+   "M. Goldenbaum",
+   "S. Stańczak"
+  ],
+  "year": 2013,
+  "title": "Robust Analog Function Computation via Wireless Multiple-Access Channels",
+  "pub": "IEEE Transactions on Communications 61(9), 3863–3877",
+  "url": "https://doi.org/10.1109/tcomm.2013.072913.120815",
+  "doi": "10.1109/tcomm.2013.072913.120815",
+  "bib": {
+   "kind": "article",
+   "author": "Goldenbaum, Mario and Stańczak, Sławomir",
+   "journal": "IEEE Transactions on Communications",
+   "volume": "61",
+   "number": "9",
+   "pages": "3863--3877"
+  }
+ },
+ "nom": {
+  "authors": [
+   "M. Goldenbaum",
+   "H. Boche",
+   "S. Stańczak"
+  ],
+  "year": 2015,
+  "title": "Nomographic Functions: Efficient Computation in Clustered Gaussian Sensor Networks",
+  "pub": "IEEE Transactions on Wireless Communications 14(4), 2093–2105",
+  "url": "https://doi.org/10.1109/twc.2014.2380317",
+  "doi": "10.1109/twc.2014.2380317",
+  "bib": {
+   "kind": "article",
+   "author": "Goldenbaum, Mario and Boche, Holger and Stańczak, Sławomir",
+   "journal": "IEEE Transactions on Wireless Communications",
+   "volume": "14",
+   "number": "4",
+   "pages": "2093--2105"
+  }
+ },
+ "rvr": {
+  "authors": [
+   "J. Ravi",
+   "B. K. Dey"
+  ],
+  "year": 2019,
+  "title": "Function Computation Through a Bidirectional Relay",
+  "pub": "IEEE Transactions on Information Theory 65(2), 902–916",
+  "url": "https://doi.org/10.1109/tit.2018.2884490",
+  "doi": "10.1109/tit.2018.2884490",
+  "bib": {
+   "kind": "article",
+   "author": "Ravi, Jithin and Dey, Bikash Kumar",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "65",
+   "number": "2",
+   "pages": "902--916"
+  }
+ },
+ "rel": {
+  "authors": [
+   "M. P. Wilson",
+   "K. Narayanan",
+   "H. D. Pfister",
+   "A. Sprintson"
+  ],
+  "year": 2010,
+  "title": "Joint Physical Layer Coding and Network Coding for Bidirectional Relaying",
+  "pub": "IEEE Transactions on Information Theory 56(11), 5641–5654",
+  "url": "https://doi.org/10.1109/tit.2010.2068750",
+  "doi": "10.1109/tit.2010.2068750",
+  "bib": {
+   "kind": "article",
+   "author": "Wilson, Makesh Pravin and Narayanan, Krishna and Pfister, Henry D. and Sprintson, Alex",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "56",
+   "number": "11",
+   "pages": "5641--5654"
+  }
+ },
+ "mlt": {
+  "authors": [
+   "T. Uricar",
+   "J. Sykora"
+  ],
+  "year": 2010,
+  "title": "Design Criteria for Hierarchical Exclusive Code with Parameter-Invariant Decision Regions for Wireless 2-Way Relay Channel",
+  "pub": "EURASIP Journal on Wireless Communications and Networking 2010(1), 921427",
+  "url": "https://doi.org/10.1155/2010/921427",
+  "doi": "10.1155/2010/921427",
+  "bib": {
+   "kind": "article",
+   "author": "Uricar, Tomas and Sykora, Jan",
+   "journal": "EURASIP Journal on Wireless Communications and Networking",
+   "volume": "2010",
+   "number": "1",
+   "pages": "921427"
+  }
+ },
+ "jam": {
+  "authors": [
+   "Y. Zhang"
+  ],
+  "year": 2021,
+  "title": "Zero-Error Communication over Adversarial MACs",
+  "pub": "2021 IEEE International Symposium on Information Theory (ISIT), 2072–2077",
+  "url": "https://doi.org/10.1109/isit45174.2021.9518113",
+  "doi": "10.1109/isit45174.2021.9518113",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zhang, Yihan",
+   "booktitle": "2021 IEEE International Symposium on Information Theory (ISIT)",
+   "pages": "2072--2077"
+  }
+ },
+ "comp": {
+  "authors": [
+   "N. Ma",
+   "P. Ishwar"
+  ],
+  "year": 2011,
+  "title": "Some Results on Distributed Source Coding for Interactive Function Computation",
+  "pub": "IEEE Transactions on Information Theory 57(9), 6180–6195",
+  "url": "https://doi.org/10.1109/tit.2011.2161916",
+  "doi": "10.1109/tit.2011.2161916",
+  "bib": {
+   "kind": "article",
+   "author": "Ma, Nan and Ishwar, Prakash",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "57",
+   "number": "9",
+   "pages": "6180--6195"
+  }
+ },
+ "biad": {
+  "authors": [
+   "S. H. Florin",
+   "M. H. Ho",
+   "Z. Jiang"
+  ],
+  "year": 2022,
+  "title": "On the Binary Adder Channel With Complete Feedback, With an Application to Quantitative Group Testing",
+  "pub": "IEEE Transactions on Information Theory 68(5), 2839–2856",
+  "url": "https://doi.org/10.1109/tit.2021.3137965",
+  "doi": "10.1109/tit.2021.3137965",
+  "bib": {
+   "kind": "article",
+   "author": "Florin, Samuel H. and Ho, Matthew H. and Jiang, Zilin",
+   "journal": "IEEE Transactions on Information Theory",
+   "volume": "68",
+   "number": "5",
+   "pages": "2839--2856"
+  }
+ },
+ "shan2": {
+  "authors": [
+   "C. E. Shannon"
+  ],
+  "year": 1961,
+  "title": "Two-Way Communication Channels",
+  "pub": "Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability 1, 611–644",
+  "url": "https://digicoll.lib.berkeley.edu/record/112910/files/math_s4_v1_article-31.pdf",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Shannon, Claude E.",
+   "booktitle": "Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability",
+   "volume": 1,
+   "pages": "611--644"
+  }
+ },
+ "dig": {
+  "authors": [
+   "S. Razavikia",
+   "J. M. Barros da Silva",
+   "C. Fischione"
+  ],
+  "year": 2023,
+  "title": "Computing Functions Over-the-Air Using Digital Modulations",
+  "pub": "ICC 2023 - IEEE International Conference on Communications, 5780–5786",
+  "url": "https://doi.org/10.1109/icc45041.2023.10279784",
+  "doi": "10.1109/icc45041.2023.10279784",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Razavikia, Saeed and Barros da Silva, José Mairton and Fischione, Carlo",
+   "booktitle": "ICC 2023 - IEEE International Conference on Communications",
+   "pages": "5780--5786"
+  }
+ },
+ "uniq": {
+  "authors": [
+   "S. Allahkaram",
+   "F. A. Monteiro"
+  ],
+  "year": 2025,
+  "title": "Uniquely Decodable Signature Sequences Over the Noisy Adder Channel",
+  "pub": "2025 International Symposium on Networks, Computers and Communications (ISNCC), 1–4",
+  "url": "https://doi.org/10.1109/isncc66965.2025.11250456",
+  "doi": "10.1109/isncc66965.2025.11250456",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Allahkaram, Sahar and Monteiro, Francisco A.",
+   "booktitle": "2025 International Symposium on Networks, Computers and Communications (ISNCC)",
+   "pages": "1--4"
+  }
+ },
+ "ind": {
+  "authors": [
+   "Z. Bar-Yossef",
+   "Y. Birk",
+   "T. S. Jayram",
+   "T. Kol"
+  ],
+  "year": 2006,
+  "title": "Index Coding with Side Information",
+  "pub": "2006 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS'06), 197–206",
+  "url": "https://doi.org/10.1109/focs.2006.42",
+  "doi": "10.1109/focs.2006.42",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Bar-Yossef, Ziv and Birk, Yitzhak and Jayram, T. S. and Kol, Tomer",
+   "booktitle": "2006 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS'06)",
+   "pages": "197--206"
+  }
+ },
+ "pair": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. Exchange model and initial study design",
+  "pub": "Original study plan, Bosonoo/hybrid-circuit-ai, revision 6624d91322a8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/6624d91322a8327abc3e0cfb218775cfd19c6d10/shared_board/chatgpt/circuit_v2/PAIRWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE.md  ·  6624d91322",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Original study plan, commit 6624d91322a8327abc3e0cfb218775cfd19c6d10"
+  }
+ },
+ "comm": {
+  "authors": [
+   "S. Sukhbaatar",
+   "A. Szlam",
+   "R. Fergus"
+  ],
+  "year": 2016,
+  "title": "Learning Multiagent Communication with Backpropagation",
+  "pub": "Advances in Neural Information Processing Systems 29",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/55b1927fdafef39c48e5b73b5d61ea60-Abstract.html",
+  "short": "proceedings.neurips.cc  ·  NeurIPS 2016, 55b1927f",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Sukhbaatar, Sainbayar and Szlam, Arthur and Fergus, Rob",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": "29"
+  }
+ },
+ "deep": {
+  "authors": [
+   "M. Zaheer",
+   "S. Kottur",
+   "S. Ravanbakhsh",
+   "B. Póczos",
+   "R. Salakhutdinov",
+   "A. J. Smola"
+  ],
+  "year": 2017,
+  "title": "Deep Sets",
+  "pub": "Advances in Neural Information Processing Systems 30",
+  "url": "https://papers.neurips.cc/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html",
+  "short": "papers.neurips.cc  ·  2017  ·  Deep Sets",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zaheer, Manzil and Kottur, Satwik and Ravanbakhsh, Siamak and Póczos, Barnabás and Salakhutdinov, Ruslan and Smola, Alexander J.",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "volume": 30
+  }
+ },
+ "xu": {
+  "authors": [
+   "K. Xu",
+   "W. Hu",
+   "J. Leskovec",
+   "S. Jegelka"
+  ],
+  "year": 2019,
+  "title": "How Powerful are Graph Neural Networks?",
+  "pub": "International Conference on Learning Representations",
+  "url": "https://openreview.net/pdf?id=ryGs6iA5Km",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Xu, Keyulu and Hu, Weihua and Leskovec, Jure and Jegelka, Stefanie",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ },
+ "cardinal": {
+  "authors": [
+   "S. Zhang",
+   "L. Xie"
+  ],
+  "year": 2020,
+  "title": "Improving Attention Mechanism in Graph Neural Networks via Cardinality Preservation",
+  "pub": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence, 1395–1402",
+  "url": "https://doi.org/10.24963/ijcai.2020/194",
+  "doi": "10.24963/ijcai.2020/194",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Zhang, Shuo and Xie, Lei",
+   "booktitle": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence",
+   "pages": "1395--1402"
+  }
+ },
+ "wag": {
+  "authors": [
+   "E. Wagstaff",
+   "F. Fuchs",
+   "M. Engelcke",
+   "I. Posner",
+   "M. A. Osborne"
+  ],
+  "year": 2019,
+  "title": "On the Limitations of Representing Functions on Sets",
+  "pub": "Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 6487–6494",
+  "url": "https://proceedings.mlr.press/v97/wagstaff19a.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Wagstaff, Edward and Fuchs, Fabian and Engelcke, Martin and Posner, Ingmar and Osborne, Michael A.",
+   "booktitle": "Proceedings of the 36th International Conference on Machine Learning",
+   "volume": 97,
+   "series": "PMLR",
+   "pages": "6487--6494"
+  }
+ },
+ "amir": {
+  "authors": [
+   "T. Amir",
+   "S. J. Gortler",
+   "I. Avni",
+   "R. Ravina",
+   "N. Dym"
+  ],
+  "year": 2023,
+  "title": "Neural Injective Functions for Multisets, Measures and Graphs via a Finite Witness Theorem",
+  "pub": "Advances in Neural Information Processing Systems 36, 42516–42551",
+  "url": "https://doi.org/10.52202/075280-1845",
+  "doi": "10.52202/075280-1845",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Amir, Tal and Gortler, Steven J. and Avni, Ilai and Ravina, Ravina and Dym, Nadav",
+   "booktitle": "Advances in Neural Information Processing Systems 36",
+   "pages": "42516--42551"
+  },
+  "short": "doi.org/10.52202/075280-1845"
+ },
+ "dym": {
+  "authors": [
+   "Y. Davidson",
+   "N. Dym"
+  ],
+  "year": 2025,
+  "title": "On the Hölder Stability of Multiset and Graph Neural Networks",
+  "pub": "International Conference on Learning Representations",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/89d0d5c2f720921df93bbb8fef514571-Abstract-Conference.html",
+  "short": "proceedings.iclr.cc  ·  ICLR 2025, 89d0d5c2",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Davidson, Yair and Dym, Nadav",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ },
+ "hahn": {
+  "authors": [
+   "M. Hahn"
+  ],
+  "year": 2020,
+  "title": "Theoretical Limitations of Self-Attention in Neural Sequence Models",
+  "pub": "Transactions of the Association for Computational Linguistics 8, 156–171",
+  "url": "https://doi.org/10.1162/tacl_a_00306",
+  "doi": "10.1162/tacl_a_00306",
+  "bib": {
+   "kind": "article",
+   "author": "Hahn, Michael",
+   "journal": "Transactions of the Association for Computational Linguistics",
+   "volume": "8",
+   "pages": "156--171"
+  }
+ },
+ "li": {
+  "authors": [
+   "B. Z. Li",
+   "Z. C. Guo",
+   "J. Andreas"
+  ],
+  "year": 2025,
+  "title": "(How) Do Language Models Track State?",
+  "pub": "Proceedings of the 42nd International Conference on Machine Learning, PMLR 267, 34429–34452",
+  "url": "https://proceedings.mlr.press/v267/li25r.html",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Li, Belinda Z. and Guo, Zifan Carl and Andreas, Jacob",
+   "booktitle": "Proceedings of the 42nd International Conference on Machine Learning",
+   "volume": "267",
+   "series": "PMLR",
+   "pages": "34429--34452"
+  }
+ },
+ "noise": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PAIRWIRE. Noisy mixture exchange, local decisions and global ranking",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 5f9a351f397b",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5f9a351f397b8694f5a8541ad49893a4595fe794/shared_board/chatgpt/circuit_v2/PAIRWIRE_PROOF.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAIRWIRE_PROOF.md  ·  5f9a351f39",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 5f9a351f397b8694f5a8541ad49893a4595fe794"
+  }
+ },
+ "smooth": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "SMOOTHWIRE. Score exponents and exact enumeration",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 7533a1696051",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7533a169605164fdac9a7b3f9020645523396952/shared_board/chatgpt/circuit_v2/SMOOTHWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SMOOTHWIRE.md  ·  7533a16960",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 7533a169605164fdac9a7b3f9020645523396952"
+  }
+ },
+ "reed": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "REEDWIRE. Smooth interpolation and rectified exchange",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 41f14f6d73c2",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/41f14f6d73c244260e314548e771506f7f38e006/shared_board/chatgpt/circuit_v2/REEDWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  REEDWIRE.md  ·  41f14f6d73",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 41f14f6d73c244260e314548e771506f7f38e006"
+  }
+ },
+ "mark": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "MARKWIRE. Noise on the measured mean and variable unmarked sends",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 160194a5eec8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/160194a5eec80f43b5ba7a2d9042c32c719b5071/shared_board/chatgpt/circuit_v2/MARKWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  MARKWIRE.md  ·  160194a5ee",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 160194a5eec80f43b5ba7a2d9042c32c719b5071"
+  }
+ },
+ "blank": {
+  "title": "Computing in Anonymous Dynamic Networks with One-Bit Communications",
+  "authors": [
+   "T. Blanc",
+   "G. A. Di Luna",
+   "G. Viglietta"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2607.08358 (preprint)",
+  "url": "https://arxiv.org/abs/2607.08358",
+  "short": "arxiv.org/abs/2607.08358",
+  "bib": {
+   "kind": "misc",
+   "author": "Blanc, Thibaut and Di Luna, Giuseppe Antonio and Viglietta, Giovanni",
+   "archivePrefix": "arXiv",
+   "eprint": "2607.08358"
+  }
+ },
+ "sym": {
+  "title": "The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks",
+  "authors": [
+   "Dashiell Bhattacharyya"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2612.30403 (preprint)",
+  "url": "https://arxiv.org/abs/2612.30403",
+  "short": "arxiv.org/abs/2612.30403",
+  "bib": {
+   "kind": "misc",
+   "author": "Bhattacharyya, Dashiell",
+   "archivePrefix": "arXiv",
+   "eprint": "2612.30403"
+  }
+ },
+ "mpl": {
+  "title": "A Logical View of GNN-Style Computation and the Role of Activation Functions",
+  "authors": [
+   "P. Barceló",
+   "F. Geerts",
+   "M. Lanzinger",
+   "K. Pakhomenko",
+   "J. Van den Bussche"
+  ],
+  "year": 2025,
+  "pub": "arXiv 2512.19332 (preprint)",
+  "url": "https://arxiv.org/abs/2512.19332",
+  "short": "arxiv.org/abs/2512.19332",
+  "bib": {
+   "kind": "misc",
+   "author": "Barceló, Pablo and Geerts, Floris and Lanzinger, Matthias and Pakhomenko, Klara and Van den Bussche, Jan",
+   "archivePrefix": "arXiv",
+   "eprint": "2512.19332"
+  }
+ },
+ "grid": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "GRIDWIRE. Robust transmission with private idle signals",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 5b9777a65e66",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5b9777a65e66609e9db191761ffc6ec47ea1fcf0/shared_board/chatgpt/circuit_v2/GRIDWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  GRIDWIRE.md  ·  5b9777a65e",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 5b9777a65e66609e9db191761ffc6ec47ea1fcf0"
+  }
+ },
+ "triple": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "RIDGEWIRE. Unequal allocation of contact histories",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 45094c614a26",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/45094c614a26334161323bc6efa32b5b7f4d976d/shared_board/chatgpt/circuit_v2/RIDGEWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  RIDGEWIRE.md  ·  45094c614a",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 45094c614a26334161323bc6efa32b5b7f4d976d"
+  }
+ },
+ "verge": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "VERGEWIRE. Margins near the critical coefficient",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 5997bb3b5539",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/5997bb3b5539a7341063321bed9b42f2c15e90ee/shared_board/chatgpt/circuit_v2/VERGEWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  VERGEWIRE.md  ·  5997bb3b55",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 5997bb3b5539a7341063321bed9b42f2c15e90ee"
+  }
+ },
+ "crest": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "CRESTWIRE and CROWNWIRE. Constructions for four and six levels",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 1485da969119",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/1485da96911992d629f11c6ef58bf7eadec114cb/shared_board/chatgpt/circuit_v2/CRESTWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  CRESTWIRE.md  ·  1485da9691",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 1485da96911992d629f11c6ef58bf7eadec114cb"
+  }
+ },
+ "plane": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "PLANEWIRE. Affine decisions and squared calibration",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 2dbc3fc466fe",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/2dbc3fc466fe7466340e2cbb6f0a30b98fbd09e8/shared_board/chatgpt/circuit_v2/PLANEWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PLANEWIRE.md  ·  2dbc3fc466",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 2dbc3fc466fe7466340e2cbb6f0a30b98fbd09e8"
+  }
+ },
+ "two": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "TWOWIRE. Exchange with more than one singleton",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 1485da969119",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/1485da96911992d629f11c6ef58bf7eadec114cb/shared_board/chatgpt/circuit_v2/TWOWIRE.md",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  TWOWIRE.md  ·  1485da9691",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 1485da96911992d629f11c6ef58bf7eadec114cb"
+  }
+ },
+ "exhibit": {
+  "authors": [
+   "Hybrid Circuit AI Research Archive"
+  ],
+  "year": 2026,
+  "title": "Noisy exchange. Table reconstruction and numerical plot data",
+  "pub": "Source and verification, Bosonoo/hybrid-circuit-ai, revision 969e371b48c8",
+  "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/969e371b48c8d6c5e58c43bbae23cf88a92a18a5/shared_board/chatgpt/circuit_v2/markwire_exhibits.py",
+  "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  markwire_exhibits.py  ·  969e371b48",
+  "bib": {
+   "kind": "misc",
+   "author": "{Hybrid Circuit AI Research Archive}",
+   "howpublished": "Source and verification, commit 969e371b48c8d6c5e58c43bbae23cf88a92a18a5"
+  }
+ },
+ "notik": {
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks",
+  "authors": [
+   "Esther Notik"
+  ],
+  "year": 2026,
+  "pub": "arXiv 2611.22656 (preprint)",
+  "url": "https://arxiv.org/abs/2611.22656",
+  "short": "arxiv.org/abs/2611.22656",
+  "bib": {
+   "kind": "misc",
+   "author": "Notik, Esther",
+   "archivePrefix": "arXiv",
+   "eprint": "2611.22656"
+  }
+ },
+ "lou": {
+  "authors": [
+   "A. Loukas"
+  ],
+  "year": 2020,
+  "title": "What graph neural networks cannot learn: depth vs width",
+  "pub": "International Conference on Learning Representations",
+  "url": "https://openreview.net/forum?id=B1l2bp4YwS",
+  "short": "openreview.net  ·  ICLR 2020, B1l2bp4YwS",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Loukas, Andreas",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ },
+ "arora": {
+  "authors": [
+   "R. Arora",
+   "A. Basu",
+   "P. Mianjy",
+   "A. Mukherjee"
+  ],
+  "year": 2018,
+  "title": "Understanding Deep Neural Networks with Rectified Linear Units",
+  "pub": "International Conference on Learning Representations",
+  "url": "https://arxiv.org/abs/1611.01491v6",
+  "short": "arxiv.org/abs/1611.01491v6  ·  conference version",
+  "bib": {
+   "kind": "inproceedings",
+   "author": "Arora, Raman and Basu, Amitabh and Mianjy, Poorya and Mukherjee, Anirbit",
+   "booktitle": "International Conference on Learning Representations"
+  }
+ }
+}

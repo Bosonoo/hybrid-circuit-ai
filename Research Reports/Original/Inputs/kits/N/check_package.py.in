@@ -1,0 +1,23 @@
+"""Verify byte identity of the supplied review package without loading models."""
+from pathlib import Path
+import hashlib
+import re
+import sys
+
+base=Path(__file__).resolve().parent
+lines=(base/'CHECKSUMS.sha256').read_text('utf8').splitlines()
+checked=set()
+for line in lines:
+    digest,rel=line.split('  ',1)
+    p=base/rel
+    if (not re.fullmatch('[0-9a-f]{64}',digest) or rel in checked or p.resolve()!=p or
+        not p.resolve().is_relative_to(base) or p.relative_to(base).as_posix()!=rel or
+        hashlib.sha256(p.read_bytes()).hexdigest()!=digest):
+        raise SystemExit('Checksum or path mismatch: '+rel)
+    checked.add(rel)
+extra=sorted(p.relative_to(base).as_posix() for p in base.rglob('*')
+             if p.is_file() and p.name!='CHECKSUMS.sha256' and
+             p.relative_to(base).as_posix() not in checked and '__pycache__' not in p.parts)
+if extra:
+    raise SystemExit('Additional files: '+', '.join(extra[:5]))
+print('Package OK',len(checked),'files excluding this checksum list')

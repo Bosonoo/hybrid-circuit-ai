@@ -1,0 +1,1729 @@
+\hypertarget{reader1}{}%
+\begin{abstract}
+A reader chooses a single convex combination of memory rows to recover an entire word. A write replaces
+the same fraction of each row by distributions on a specified dictionary. How many rows are required to
+make the difference between reading before and after the write as large as possible? We fix two rival
+symbols per position and allow every incoming word with exactly $r$ occurrences of the first rival among
+$L$ positions. We reduce the minimum row count at the sharp boundary to containing a two-level
+permutation polytope inside a section of the unit cube. If $r/L$ tends to a constant between zero and one
+half, the exact minimum is \textbf{exponential in length} at each fixed interior level of protection. Its
+rate is an explicit binary mutual information. The lower exponent still holds when the boundary is
+approached with vanishing error. The upper bound gives simultaneous exact containment for all words,
+including at irrational levels. For interior parameters the upper and lower row bounds differ by a factor
+of order at most $L$, without requiring integer block totals. With a subexponential budget of at least
+two rows and no additional margin requirement, the largest gain tends to $2/15$ in replacement fraction.
+We also characterize the boundary for more general dictionaries using rainbow fractional matchings.
+Rational calculations verify the predictions on 66,301 small dictionaries, counting labeled copies.
+\end{abstract}
+\ReportKeywords{Convex containment, categorical memory, hypersimplex, adjustable decisions, mutual information, rainbow fractional matching}
+
+\RecordSubsection{The size being counted}
+
+The unit of memory here is a \textbf{row} of probability vectors. Each position in the word uses the same
+row weights. A bank can have very many possible reads even with few rows. The question is how many
+generating rows suffice to guarantee a specified family of reads. We assume the best feasible weights can
+be chosen. The cost of finding them is outside the count.
+
+The argument starts with a decision under uncertainty, passes through a finite-dimensional geometric
+problem and ends with a coding problem. \hyperlink{reader6}{Section 4} gives the exact reduction,
+\hyperlink{reader10}{Section 6} the rate theorem and \hyperlink{reader15}{Section 7} its finite
+refinement. \hyperlink{reader20}{Section 8} treats dictionaries whose words have different compositions.
+\hyperlink{reader23}{Sections 9–11} describe enumeration, prior work and reproduction.
+\hyperlink{reader29}{Appendix A} removes the divisibility conditions of Section 7. No training data or
+performance of an individual trained reader is needed for the proofs.
+
+{\small\noindent \textbf{Source}   \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/81886fa75dac761a25f1df799b4bf5756f782896/shared_board/chatgpt/circuit_v2/ROWSLICE.md}{Original plan}   \textperiodcentered{}   \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cd8ed818ed5db649802d44ef4433d044612947b7/shared_board/chatgpt/circuit_v2/ROWSLICE_PROOF.md}{Proof and code}   \textperiodcentered{}   \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7616e9e8dd9f66d99a087dfd5ae0b728919897/shared_board/chatgpt/circuit_v2/SLICECAP.md}{Tighter finite intervals}   \textperiodcentered{}   \hyperlink{cite.bssmf}{References}\par}
+
+\hypertarget{reader2}{}%
+\RecordSection{1}{How much is a later decision worth?}
+
+Consider a word of eight symbols. At each position there is a target and there are two rivals. An
+incoming word must choose the first rival exactly twice and the second at all six remaining positions. A
+write replaces the same fraction of each memory row with this new word. To recover the old target we need
+it to beat \textbf{both} rivals at each position.
+
+Store eight rows. Row $i$ gives the target probability one at position $i$. Elsewhere it divides its
+probability equally between the target and the first rival. Before a write, a uniform read therefore
+beats the first rival by $1/8$ everywhere. Any other read has at least one position with advantage at
+most $1/8$. A writer who sees those weights can put a first rival there. At a replacement fraction of
+$1/9$ the loss at that position cancels the old advantage, since $(8/9)(1/8)=1/9$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/slicegrid.pdf}
+\caption{Two equally weighted rows cover a word with first rivals at positions 2 and 6. The colored cells in the last two rows identify the required comparisons. Each has advantage $1/2$. A given row uses the same weight for all sixteen comparisons.}\label{fig:slicegrid}
+\end{figure}
+
+Now let the reader see the write before choosing. Half the weight on each of the two corresponding rows
+gives advantage $1/2$ at every hit before replacement. Elsewhere the first rival ties the target. This
+last tie matters. A boundary witness need only be nonnegative everywhere. For strictly smaller
+replacement fractions one can give a little weight to every remaining row. The untouched margin then
+becomes positive. The first rival cannot be covered at more than $1/2$ on both marked sites, since the
+weights sum to one.
+
+The new critical fraction is $1/3$, the solution of $(1-x)/2=x$. The gain is $2/9$. The bank needs eight
+rows despite the 28 distinct incoming words. Fewer than eight cannot produce this pair of critical
+fractions. What happens if the length doubles and we again mark a quarter of the positions? The
+elementary construction above no longer works. Giving equal weight to four rows only gives advantage
+$1/4$ at the four hits.
+
+This example is one instance of a question about adjustable decisions \cite{wei,goyal}. The read weights
+play the role of a decision made either before or after uncertainty resolves. We fix the family of
+possible writes and vary the geometry of the available decisions. This leads to a different size question
+from bounding the value of adjustment on a given bank.
+
+\hypertarget{reader3}{}%
+\RecordSection{2}{A convex reader and a finite experiment}
+
+At each of $L\geq 2$ positions, a row gives a probability distribution on a target and a finite set of
+other symbols. For row $i$ subtract each rival probability from that of the target. Concatenate the
+resulting numbers into a vector $d_{i}$. Its coordinates are comparisons $(j,v)$ of target against rival
+$v$ at position $j$. For a probability vector on $n$ rows, the vector of read advantages belongs to
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+D = \operatorname{conv}\{d_{1}, \ldots , d_{n}\},\quad m = \max _{d \in  D} \min _{j,v} d_{j,v} > 0.
+\end{gathered}}\tag{1}\label{eq:1}
+\end{equation*}
+
+A coordinate on a mixed point will always carry two indices. We require some initially successful read,
+as expressed by the last inequality. Weighted reads of stored vectors are common in differentiable memory
+\cite{ntm}. Here we impose a specific categorical interpretation and one choice of weights across
+positions.
+
+Let $W$ have $K$ distinct words, each choosing a rival at every position. Write $H(w)$ for the indicator
+of its $L$ hits, and $H$ for their coordinatewise maximum over words. At replacement fraction $x$ choose
+any $y_{i} \in  \operatorname{conv}\{H(w) \colon  w \in  W\}$ independently for each row. The new row is
+$(1-x)d_{i}-x y_{i}$. Use odds $x/(1-x)$ to remove a common factor. Define two critical odds by
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+u = \max \{s \colon  \,\text{some}\, d \in  D \,\text{dominates}\, sH\}, \\
+t = \max \{s \colon  \,\text{for}\, \,\text{every}\, w \,\text{some}\, d(w) \in  D \,\text{dominates}\, sH(w)\}.
+\end{gathered}}\tag{2}\label{eq:2}
+\end{equation*}
+
+Dominance is coordinatewise, including unhit coordinates. For a fixed read each hit can be attacked in
+every row, giving the first line. For a read after replacement the second line is necessary by
+considering common words. It is also sufficient. By finite minimax \cite{sion} the best minimum advantage
+after scaling is the minimum over comparison distributions $p$ of
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\max _{i} p\cdot (d_{i} - s y_{i}) \geq  \max _{i} p\cdot d_{i} - s \max _{w} p\cdot H(w).
+\end{gathered}}\tag{3}\label{eq:3}
+\end{equation*}
+
+For $s\leq t$ the right side is nonnegative by testing the covering point for a maximizing word. This
+also proves the reduction for independently mixed incoming rows. A small admixture of the initial
+successful read gives strict success at every smaller level in (2). Conversely the maxima are first ties
+by compactness and continuity. Thus $m\leq u\leq t\leq 1$. The gain in critical fraction is $F(t)-F(u)$
+where $F(s)=s/(1+s)$.
+
+\RecordSubsection{Why the minimum is over comparisons}
+
+If a read fails, different positions can fail for different choices of weights. Looking for a single
+letter that loses for every read would miss such a failure. To see the role of $p$, write the minimum
+entry of a vector as its smallest scalar product with a probability vector. The reader maximizes this
+minimum by mixing rows. Exchanging the order of optimization gives the left side of (3), minimized over
+$p$. This adversary can use a price on several positions at once. All the sets in this exchange are
+finite simplices and each payoff is bilinear.
+
+When $s<t$, mix a covering point at $t$ with the initial successful point using weight $s/t$ on the
+former. This gives an excess of at least $(1-s/t)m$ in every required inequality. In particular the unhit
+comparisons, which may have tied at $t$, now have slack. The analogous argument uses $u$ for
+precommitment. These elementary reductions also appear in the earlier class analysis \cite{cr}.
+
+\hypertarget{reader4}{}%
+\RecordSection{3}{The cost of a constant composition}
+
+Now take two rivals and all words indexed by subsets $A$ of size $r$ in $[L]=\{1,\ldots ,L\}$. The first
+rival is chosen on $A$, the second elsewhere. Write $\rho =r/L$, with $0<\rho <1/2$, and suppose $0<t<1$.
+Put
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\ell  = \max (0,2t-1),\quad \lambda =t-\ell ,\quad U(t) = \ell  + \lambda \rho .
+\end{gathered}}\tag{4}\label{eq:4}
+\end{equation*}
+
+\textbf{Theorem 1.} Every such bank satisfies $u\geq U(t)$. Equality is possible with sufficiently many
+rows. Under a minimum permissible starting margin $m\geq \mu $ with $0<\mu <1$, the maximum gain over all
+bank sizes is $F(t^{\star })-F(U(t^{\star }))$, where
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+t^{\star } = \max (1/2, \frac{\mu  + 1 - \rho }{2 - \rho }).
+\end{gathered}}\tag{5}\label{eq:5}
+\end{equation*}
+
+Here and below extra rows may duplicate old ones. We optimize the difference between two guarantees. A
+small value of $u$ given $t$ corresponds to a particularly costly advance commitment. It would be
+undesirable if both kinds of reader had to work equally well.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/sliceplot.pdf}
+\caption{Best boundaries for a quarter of positions selecting the first rival. The solid curves permit as many rows as necessary. The dashed ones use two rows. These curves assume an inactive margin floor. The odds $t$ and $u$ become fractions by the map $x \mapsto  x/(1+x)$.}\label{fig:sliceplot}
+\end{figure}
+
+At $\rho =1/4$, and for $\mu \leq 1/8$, even a reader with unrestricted storage cannot gain more than the
+eight-row example did. But reproducing that gain at a large length changes the size requirement
+dramatically. The corresponding two-row comparison is given in Sections 5 and 8.
+
+The assumption about composition matters even if every rival appears at every position somewhere in the
+dictionary. With all $2^{L}$ possible words a write always exists that hits a given selection of the more
+highly weighted rival at each position. With the restriction above, no word can hit a first rival in more
+than $r$ places. A reader exploiting this asymmetry can distribute protection over many positions.
+
+\hypertarget{reader5}{}%
+\RecordSubsection{A supporting distribution on comparisons}
+
+Call $d(A)$ any point of $D$ covering word $A$ at level $t$ in (2). The target probability there is at
+least $t$ at every position. The mass left for all other symbols is at most $1-t$. Every comparison is
+nonnegative and at least $2t-1$, so
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+d_{j,1}(A) \geq  \ell  + \lambda  1_{j \in  A},\quad d_{j,2}(A) \geq  \ell  + \lambda  1_{j \notin  A}.
+\end{gathered}}\tag{6}\label{eq:6}
+\end{equation*}
+
+As every comparison occurs, $u=m$. Apply minimax to (1). There is a distribution $p$ with first-rival
+weights $f_{j}$ and second-rival weights $g_{j}$ such that $p\cdot d_{i}\leq u$ on every row, hence on
+every read. Average over uniform $A$ and set $B=\sum _{j}g_{j}$. Then
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+u \geq  E[p\cdot d(A)] \geq  \ell  + \lambda [\rho  + (1-2\rho )B] \geq  U(t).
+\end{gathered}}\tag{7}\label{eq:7}
+\end{equation*}
+
+\textbf{Equality forces a uniform price on the first rivals and zero price elsewhere.} Indeed, $B=0$
+since $\rho <1/2$. Every $A$ has $\sum _{j \in  A} f_{j}\leq \rho $ with mean $\rho $, forcing equality
+for each set. Exchange one site in a set with another outside. The weights must coincide and each is
+$1/L$. It follows that (6) is an equality on every first rival of every covering point. Moreover, any row
+that receives positive weight in any of these reads has $p\cdot d_{i}=u$. A strictly smaller projection
+would make equality impossible.
+
+\RecordSubsection{Maximizing the gain}
+
+Section 4 constructs equality for every interior $t$, with $m=U(t)$. To verify (5) first bound the gain by
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+F(t) - F(\max (\mu ,U(t))).
+\end{gathered}}\tag{8}\label{eq:8}
+\end{equation*}
+
+This expression increases strictly while $U(t)\leq \mu $. When $U(t)>\mu $ and $t\leq 1/2$, the
+derivative has the sign of $(1+\rho t)^{2}-\rho (1+t)^{2}=(1-\rho )(1-\rho t^{2})>0$. Beyond $1/2$, $U$
+has slope $2-\rho >1$ and $U(t)\leq t$, giving a negative derivative once the margin ceases to bind. The
+unique maximizing level is (5). The endpoint $t=1$ forces target probability one at every position in a
+covering point and gives no gain. This proves the upper bound and uniqueness.
+
+\RecordSubsection{Why the rarer symbol matters}
+
+With no composition condition, an adversary who selects one symbol per position can exploit any preferred
+symbol at every site. The calculation in (7) instead gives the reader a reason to spread its limited
+protection over the first rivals. In an optimal bank the adversary is forced to price that entire family
+uniformly. This is a consequence of equality, even for an asymmetric bank. Averaging the bank over
+permutations would itself increase the available number of rows and would be invalid as a proof of the
+storage cost.
+
+At $\rho =1/2$ the coefficient of $B$ vanishes. The same inequality gives $u\geq (t+\ell )/2$, and two
+rows suffice by the construction of Section 8. Thus the row-count conclusion below should not be extended
+to the endpoint by continuity in $\rho $. At $\rho >1/2$ exchanging rival names reduces the question to
+the regime studied here. If $r=0$ or $r=L$, only one word is possible, precommitment is free and (7)
+alone is loose.
+
+For a fixed $\rho $ and margin, uniqueness also constrains sequences of banks approaching the optimal
+gain. Their $t$ must tend to $t^{\star }$ by compactness and (8), even if no row in the sequence has a
+limit. Section 6 uses this observation with a stability estimate.
+
+\hypertarget{reader6}{}%
+\RecordSection{4}{Exact reduction to a cube section}
+
+For the rest of the constant-composition problem write
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+a = (1-t)/2,\quad b = (1-\ell )/2,\quad c = \rho a + (1-\rho )b.
+\end{gathered}}\tag{9}\label{eq:9}
+\end{equation*}
+
+Let $z(A)$ have coordinates $a$ on $A$ and $b$ elsewhere. Write $P$ for the intersection of the unit cube
+in $L$ dimensions with the plane $\sum _{j}z_{j}=Lc$. Let $N(L,r,t)$ be the fewest rows with critical
+odds $t$ and $u=U(t)$.
+
+\textbf{Theorem 2.} $N(L,r,t)$ equals the fewest points of $P$ whose convex hull contains every $z(A)$.
+In particular $L\leq N(L,r,t)\leq C(L,r)$ where $C$ denotes the binomial coefficient. Equality with the
+lower bound holds if $r=2$ or $Lc\leq 1$.
+
+\RecordSubsection{Necessity}
+
+Discard rows unused by a chosen family of covering mixtures, one per $A$. For each remaining row use its
+first-rival advantage to set
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+z_{j}(i) = \frac{1 - d_{j,1}(i)}{2}.
+\end{gathered}}\tag{10}\label{eq:10}
+\end{equation*}
+
+These coordinates lie in $[0,1]$ because an advantage is a difference of probabilities. By Section 3 the
+mean first-rival advantage on the row is $U(t)$. Consequently the new coordinates sum to
+$L(1-U(t))/2=Lc$. The map is affine, so the same mixture that covers $A$ now gives $z(A)$ exactly. The
+first-rival margin of a read need not determine the probabilities of the target and first rival
+individually. Formula (10) avoids that inference.
+
+\RecordSubsection{Sufficiency and attainment of Theorem 1}
+
+For any points as in the theorem, use the three probabilities $(1-z_{j},z_{j},0)$ in the order target,
+first rival, second rival. The mixture giving $z(A)$ has first advantages $t$ and $\ell $ on and off $A$.
+Its second advantages are $1-a$ on $A$ and $1-b\geq t$ off $A$. It covers the word.
+
+The uniform price on the first rivals puts an upper bound $U(t)$ on $u$. Averaging these mixtures over
+all $A$ attains it, since $1-c\geq 1-2c$. By (7) and strict increase of $U$ the adaptive odds cannot
+exceed $t$. In particular, taking the required points themselves as rows proves attainment without a size
+restriction. This completes Theorem 1.
+
+\RecordSubsection{A factorization with a constraint on the generators}
+
+In matrix terms the columns $z(A)$ form a matrix $Z$. The problem is to write $Z=VQ$ using few columns of
+$V$, with every column of $V$ in $P$ and every column of $Q$ a probability vector. A separate weighting
+for each position would give a different and much easier problem. For example, using one generator equal
+to zero and one equal to one in every coordinate would allow any coordinatewise choice if the common
+weights and sum restriction were both removed.
+
+The requirement on the sum is a conclusion about rows used in an optimal reader. We need not impose it on
+the original categorical bank. Section 6 also treats banks that fall short of the boundary, where
+individual sums can vary substantially.
+
+\hypertarget{reader7}{}%
+\RecordSubsection{Which boundaries can be reached with just L rows?}
+
+Two subsets related by a single exchange have required vectors differing by a nonzero multiple of
+$e_{i}-e_{j}$, where the $e$ are coordinate unit vectors. Any two sites admit such an exchange because
+$0<r<L$. The differences span the $(L-1)$-dimensional space with zero coordinate sum. The convex hull of
+fewer than $L$ points cannot have this affine dimension. This lower bound already rules out a fixed
+two-row solution for every admissible composition.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/cubesection.pdf}
+\caption{One section of the three-dimensional unit cube. The bank is allowed anywhere in the hexagon. The convex hull of its points must contain the smaller triangle. All displayed coordinates are probabilities from the affine transformation in (10).}\label{fig:cubesection}
+\end{figure}
+
+\RecordSubsection{Two ways to achieve the dimension bound}
+
+Put $\delta =b-a>0$. When $b-r\delta \geq 0$, form one row for each position $j$. Its value at position
+$j$ is $b-r\delta $ and its other values are $b$. All entries lie in the unit interval and each sum is
+$Lb-r\delta =Lc$. For a given $A$, averaging the $r$ indicated rows gives $z(A)$. At $r=2$ the condition
+always holds, since
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+b-2\delta  = 2a-b = (1-2t+\ell )/2 \geq  0.
+\end{gathered}}\tag{11}\label{eq:11}
+\end{equation*}
+
+A separate construction applies whenever $Lc\leq 1$. Use points $Lc e_{j}$ for all $j$. Their convex hull
+contains the entire section $P$, because the weights $z_{j}/(Lc)$ sum to one for every point of $P$. This
+completes Theorem 2. \ensuremath{\square}
+
+Figure 3 uses $L=3$, $r=1$ and $t=1/2$. One can take the three required vectors themselves. The picture
+shows another feasible choice. To get $(1/4,1/2,1/2)$, give weight $3/5$ to the row with zero first
+coordinate and $1/5$ to each of the others. The generating points need not be vertices of the cube
+section, even at the minimum size.
+
+A scale limit of the second construction is worth making explicit. For $t\geq 1/2$ one has
+$Lc=(L-r/2)(1-t)$. Choosing $t$ close enough to one thus permits exactly $L$ rows even at positive
+density. In that regime the absolute gain tends to zero. This is one reason for specifying an interior
+limiting level in the rate theorem.
+
+\hypertarget{reader8}{}%
+\RecordSubsection{Checking the construction without assuming the reduction}
+
+The independent test uses the advantages of each probability row in the original read problem. For each
+of 24 instances we construct $L$ rows by the first method above. We then solve one program with all
+required comparisons and one program for each incoming word. Both rivals at every position are retained,
+even when only one has a positive right side. The minimum across words gives the recovered $t$. The
+common program gives $u$.
+
+\begin{table}[htbp]\centering
+\caption{Sharp precommitted odds when exactly two positions select the first rival.}\label{tab:finite}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Length} & \textbf{Words} & \textbf{Rows} & \textbf{t = 1/4} & \textbf{t = 1/2} & \textbf{t = 2/3} & \textbf{t = 9/10} \\\midrule
+5 & 10 & 5 & 1/10 & 1/5 & 7/15 & 21/25 \\
+6 & 15 & 6 & 1/12 & 1/6 & 4/9 & 5/6 \\
+7 & 21 & 7 & 1/14 & 1/7 & 3/7 & 29/35 \\
+8 & 28 & 8 & 1/16 & 1/8 & 5/12 & 33/40 \\
+9 & 36 & 9 & 1/18 & 1/9 & 11/27 & 37/45 \\
+10 & 45 & 10 & 1/20 & 1/10 & 2/5 & 41/50 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright For each length, the same count of rows suffices at all
+four levels. Entries are $u$ from the original rational inequalities on both rivals. The probabilities in
+a row can change with $t$.\par
+\end{table}
+
+Each calculation returns the specified $t$ and the predicted value of $u$. In the first two columns of
+odds, the formula simplifies to $2t/L$. At $t=2/3$ it becomes $1/3+2/(3L)$. At $t=9/10$ it is
+$4/5+1/(5L)$. The bank with $L=8$ and $t=1/2$ is exactly the opening example. Its rivals carry
+probability $1/2$ and zero away from the row’s indicated position. Thus the assumption of categorical
+rows is material even in this small case.
+
+\RecordSubsection{A distinction between two large-length questions}
+
+At fixed $r=2$ the number of rows is exactly $L$ even when the input family grows quadratically. The
+optimal gain under an inactive margin floor, namely $1/3-1/(L+1)$ at $t=1/2$, then approaches a third.
+Indeed, the odds at precommitment are $1/L$ so the critical fraction is exactly $1/(L+1)$. The initial
+margin in these examples tends to zero. These statements do not address a positive \textbf{density} of
+first rivals with increasing length.
+
+At fixed $\rho =1/4$ and $t=1/2$, the quantity $b-r\delta =1/2-r/4$ becomes negative at $r=3$, preventing
+this diagonal construction. Its failure by itself gives no lower bound on the size of a different
+construction. One must rule out rows of all possible shapes, including rows with fractional entries and
+reads shared among many different words. The next two sections do so, first for any subexponential size
+sequence and then for the sharp exponential rate at the optimum.
+
+The converse results allow arbitrary real-valued probabilities. A lower bound proved only for
+deterministic rows could have missed much smaller banks. The upper bounds specify when the construction
+needs fractional entries and when binary coordinates suffice for the transformed points.
+
+{\small\noindent \textbf{Verification}   Rational probabilities and programs. The counts in Table 1 are cases specified in advance \cite{plan}. The table is drawn from \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/cb7616e9e8dd9f66d99a087dfd5ae0b728919897/shared_board/chatgpt/circuit_v2/metrics/rowslice_constant_001.csv}{the public finite checks}.\par}
+
+\hypertarget{reader9}{}%
+\RecordSection{5}{What if only a few rows are available?}
+
+Suppose that for every set of at most $r$ positions, every assignment of the two rivals on that set
+occurs in some word of the dictionary. Our constant-composition family has this property. After assigning
+the rivals on $k\leq r$ sites there are $L-k\geq r$ sites left, enough to complete the required count.
+
+\textbf{Theorem 3.} Under this coverage assumption, every $n$-row bank obeys
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+u \geq  s - \sqrt{2 ln(n)/r},\quad s = (t+\ell )/2.
+\end{gathered}}\tag{12}\label{eq:12}
+\end{equation*}
+
+Consequently the gain is at most $2/15+\sqrt{2 ln(n)/r}$. At fixed $0<\rho <1/2$ and $0<\mu \leq \rho
+/2$, the largest gain tends to $2/15$ along constant-composition problems with $2\leq n$ and
+$ln(n)=o(L)$.
+
+\RecordSubsection{Proof by sampling the comparison distribution}
+
+The following adapts the small-support game argument of Lipton and Young and the related approximation
+result of Althöfer \cite{lipton,alt}. All comparisons occur. Draw $r$ independent comparisons from the
+distribution $p$ bounding every original row in Section 3. At each sampled position choose the more
+frequently sampled rival, resolving ties arbitrarily. At most $r$ positions have been assigned. There is
+a word agreeing with every choice.
+
+At least half the sampled comparisons, counted with multiplicity, are hits of this word. Its covering
+point therefore has sample average at least $s$ by (6). Some original row has sample average at least $s$
+as well, for every possible sample. Yet the mean of each fixed row under $p$ is at most $u$. Its sampled
+entries are in $[-1,1]$. If $s>u$, Hoeffding’s inequality \cite{hoef} and the union bound give
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+1 \leq  n \exp (-r(s-u)^{2}/2).
+\end{gathered}}\tag{13}\label{eq:13}
+\end{equation*}
+
+Taking logs yields (12). When $s\leq u$ the bound is immediate. The function $F$ has derivative at most
+one for nonnegative inputs. Hence the gain exceeds $F(t)-F(s)$ by at most the square-root term. As in
+Section 3, this latter difference peaks at $t=1/2$, with $s=1/4$ and value $2/15$. Under the growth
+condition the error vanishes. The two-row example of Section 8 has those odds and margin $1/4$ for every
+length and supplies the other inequality. \ensuremath{\square}
+
+This is a uniform estimate over $t$. It leaves a gap at exponential sizes. It also does not give a
+transition point for the best gain at finite $L$.
+
+\RecordSubsection{Size of this first obstruction}
+
+Suppose we demand $t=1/2$, $u=1/8$ at density $1/4$. In (13) we have $r=L/4$ and $s-u=1/8$. The
+elementary estimate forces $ln(n)\geq L/512$, about $0.002818$ bits per position after dividing by
+$ln(2)$. The exact limit below is about $0.035880$ bits per position. Both are positive despite every
+target being a point in just $L$ dimensions. They differ by over an order of magnitude.
+
+The proof also shows where the exponent is lost. We retain only the majority rival at each sampled site
+and use a range bound on the row values. This works for far more dictionaries than complete composition
+classes. For the complete class the equality calculation in (7) tells us every first-rival advantage of
+every covering point. That additional information makes it possible to formulate a binary channel with a
+specified law at each site.
+
+\hypertarget{reader10}{}%
+\RecordSection{6}{The exponential rate is a mutual information}
+
+Write $h(p)=-p \log _{2}p-(1-p) \log _{2}(1-p)$ for binary entropy with $0 \log _{2}0=0$. The following
+expression uses the parameters of (9). In a limit, a subscript zero denotes the value at the limiting
+density and adaptive odds.
+
+\textbf{Theorem 4.} Let $L$ tend to infinity with $r/L \to  \rho _{0} \in  (0,1/2)$ and $t \to  t_{0} \in
+(0,1)$. Then
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+J = h(c) - \rho  h(a) - (1-\rho ) h(b),\quad \frac{\log _{2} N(L,r,t)}{L} \to  J_{0}.
+\end{gathered}}\tag{14}\label{eq:14}
+\end{equation*}
+
+More generally, take any sequence of categorical banks, with $n$ possibly varying. If the same conditions
+hold and $u-U(t) \to  0$, then $\lim  \inf  (\log _{2}n)/L \geq  J_{0}$. For fixed $\mu <1$ with $\mu
+>0$, obtaining a gain within a vanishing additive error of the optimum in Theorem 1 requires at least the
+exponent (14) at its unique optimizing level. Exact optimal banks achieve that exponent.
+
+The result concerns a family of minimization problems indexed by length. The bank must work for every
+word at that length and may change when the length changes. The formulas apply even if the two target
+probabilities or their products with the block lengths are irrational. There is no common-denominator
+assumption in this theorem.
+
+\RecordSubsection{How an information quantity arises}
+
+Indicate a first-rival position by a bit $X$. The required point on that position has value $a$ if $X=1$
+and $b$ otherwise. Draw a binary outcome $Y$ whose probability of one is that value. Then $P(Y=1)=c$ and
+$I(X;Y)$ equals $J$ when $P(X=1)=\rho $. The channel reverses the direction of the bias, since $a<b$.
+Strict concavity of entropy gives $J>0$ for all these interior choices.
+
+One might hope to encode the whole input using the ordinary coding theorem for that one-site channel.
+Here a single fixed set of generating rows must allow \textbf{exact individual probabilities at every
+site for every input}. An average distortion criterion can miss a rare subset of inputs, or fail
+systematically at a few positions on every input. Conversely, requiring exact simulation of the full
+joint distribution of the output vector would impose unnecessary dependence conditions. The proof works
+directly with the individual probabilities and the common mixture constraint.
+
+The next argument proves a finite lower bound. \hyperlink{reader12}{Reader page 12} extends it to near
+equality. \hyperlink{reader13}{Reader pages 13–14} construct one simultaneous containing polytope by a
+sampling argument.
+
+\RecordSubsection{A concrete pair of scales}
+
+At $\rho =1/4$ and $t=1/2$ we have $a=1/4$, $b=1/2$, $c=7/16$. It costs $h(1/4)$ bits per position in the
+limit to specify the subset itself. The index rate is $h(7/16)-h(1/4)/4-3/4$, much smaller. This
+difference is consistent with a decoder that can occasionally give either answer at a site. Its
+\textbf{conditional probabilities} must nevertheless be exact. A single sampled row need not resemble the
+desired word closely enough to read it directly. The averaged read is what guarantees all the original
+inequalities in (2).
+
+\hypertarget{reader11}{}%
+\RecordSubsection{6.1   The converse at equality}
+
+Let $A$ be uniform on the $C(L,r)$ subsets. Let $X_{j}$ indicate membership of $j$ in $A$. For each $A$,
+draw one index $I$ according to any mixture representing $z(A)$ in Theorem 2. This is an auxiliary
+experiment used to analyze the existence of a mixture. The actual read takes a weighted sum.
+
+Given $I=i$, produce a bit $Y_{j}$ with probability $z_{j}(i)$ of one, using randomness independent of
+$A$ conditional on $I$. The bits may be drawn independently given $I$. Averaging over the index ensures
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+P(Y_{j}=1 | X_{j}=1)=a,\quad P(Y_{j}=1 | X_{j}=0)=b.
+\end{gathered}}\tag{15}\label{eq:15}
+\end{equation*}
+
+In fact these probabilities hold even conditional on the exact subset with the specified membership. Let
+$H$ and $I(\cdot ;\cdot )$ denote entropy and mutual information, distinguished from the hit vectors and
+the index by their arguments. Use bits throughout. By the chain rule, conditioning and data processing
+\cite{cover},
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log _{2} n \geq  H(I) \geq  I(A;I) = \log _{2} C(L,r) - H(A|I), \\
+H(A|I) \leq  \sum _{j} H(X_{j}|I) \leq  \sum _{j} H(X_{j}|Y_{j}) = L[h(\rho )-J].
+\end{gathered}}\tag{16}\label{eq:16}
+\end{equation*}
+
+Indeed $X_{j}$, then $I$, then $Y_{j}$ form a Markov chain. Knowing the index therefore leaves at most as
+much uncertainty about $X_{j}$ as knowing the output bit. The first inequality on the second line uses
+subadditivity \textbf{conditional on the same index}. The input bits have fixed total count and are
+dependent. Replacing their joint entropy by the sum of their entropies in the first line would give an
+unjustified stronger result.
+
+This yields the finite converse
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log _{2} N \geq  LJ + \log _{2} C(L,r) - Lh(\rho ) \geq  LJ - \log _{2}(L+1).
+\end{gathered}}\tag{17}\label{eq:17}
+\end{equation*}
+
+For the last step take a binomial variable with $L$ trials and success probability $\rho =r/L$. Its mass
+at $r$ is maximal by the consecutive mass ratio, hence between $1/(L+1)$ and one. This mass is
+$C(L,r)2^{-Lh(\rho )}$. Taking logarithms yields both the correction in (17) and the observation that it
+is nonpositive.
+
+\RecordSubsection{What is paid for by an index?}
+
+The proof permits an arbitrary probability distribution on the rows for each subset. No randomness shared
+between an encoder and a decoder is needed. The coordinate rule is allowed to be different at every site,
+but it only sees the sampled index and the fixed bank. That restriction is what makes the one-site
+data-processing argument valid.
+
+As a check, a direct storage scheme with a unique row per $A$ has $I(A;I)=\log _{2}C(L,r)$. The gap
+between this value and the bound in (16) includes the uncertainty left when the decoder sees only one
+Bernoulli draw. Equality of rates ultimately requires a method for sharing rows. An entropy count alone
+supplies no such method.
+
+The converse through (17) would remain true even without the common-sum requirement on the points. The
+stronger finite inequality in Section 7 will use that constraint essentially.
+
+\hypertarget{reader12}{}%
+\RecordSubsection{6.2   Why approaching the boundary still costs the exponent}
+
+At near equality the rows need not lie on a common section. We show instead that a comparison
+distribution bounding all original rows must approach the uniform first-rival distribution. Let $f,g,B$
+be as in Section 3. Define $\delta =(u-U(t))/\lambda \geq 0$. Every $A$ has
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+B + \sum _{j \in  A} (f_{j}-g_{j}) \leq  \rho +\delta ,\quad (1-2\rho )B \leq  \delta .
+\end{gathered}}\tag{18}\label{eq:18}
+\end{equation*}
+
+The first inequality follows by projecting (6), the second by averaging. Subtract the mean $(1-2B)/L$
+from each entry of $f-g$ to get a zero-sum list $v$. Its $r$ largest entries sum to at most $\delta
+-(1-2\rho )B\leq \delta $. They also sum to at least $\rho $ times the sum of all positive entries. If at
+least $r$ entries are positive, average the largest $r$ among the positive ones. Otherwise take the $L-r$
+smallest entries. Their combined negative mass is at least the fraction $1-\rho \geq \rho $ of the total
+negative mass, which equals the total positive mass. Hence $\sum _{j}|v_{j}|\leq 2\delta /\rho $. By the
+triangle inequality,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\sum _{j}|f_{j}-1/L| + \sum _{j}g_{j} \leq  2\delta /\rho  + 4B = \varepsilon .
+\end{gathered}}\tag{19}\label{eq:19}
+\end{equation*}
+
+For any covering point the average of its first advantages lies between $U(t)$ and $u+\varepsilon $. This
+uses (6), the upper price bound and the fact that each score has absolute value at most one. Every first
+advantage is at least its specified minimum. The mean absolute error in its transform (10), compared with
+$z(A)$, is therefore at most $(u+\varepsilon -U(t))/2$, uniformly in $A$.
+
+Use the transformed scores on all original rows as probabilities, and choose $I$ from the actual covering
+mixture. For a uniform independent site $F$, the second sum of conditional entropies in (16), divided by
+$L$, becomes $H(X_{F}|Y_{F},F)\leq H(X_{F}|Y_{F})$. The joint law on this last pair of bits is within
+$(u+\varepsilon -U(t))/2$ in total variation of the intended channel law. This follows by averaging the
+conditional Bernoulli distances and retaining the site’s membership bit.
+
+As $\rho _{0}$ and $t_{0}$ are interior, both $\varepsilon $ and the error tend to zero under the
+hypothesis of the theorem. Continuity on a finite alphabet gives the same lower exponent. For a gain
+approaching the optimum, uniqueness in (8) forces $t\to t^{\star }_{0}$ and $u-U(t)\to 0$. No convergence
+of the mixture coefficients was used.
+
+\RecordSubsection{An explicit finite version}
+
+Write $\eta =\min (1/2,(u+\varepsilon -U(t))/2)$. At a uniform site, couple the actual output bit and a
+bit from the ideal channel by using the same uniform draw against their Bernoulli probabilities. Their
+mismatch probability is at most the untruncated quantity in this definition. For mismatch probability
+$e$, each bit is determined by the other and the mismatch indicator. Their entropy difference in absolute
+value is at most $h(e)$, and the same is true after conditioning on the membership bit. Replacing $h(e)$
+by $h(\eta )$ is valid since one bounds it by one when the error budget exceeds a half.
+
+The input distribution is unchanged. Expressing mutual information as output entropy minus conditional
+output entropy, we lose at most $2h(\eta )$. Inserting this into (16) gives the concrete finite converse
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\log _{2} n \geq  L[J-2h(\eta )] - \log _{2}(L+1).
+\end{gathered}}\tag{19a}\label{eq:19a}
+\end{equation*}
+
+This bound is useful only at small errors. No empirical performance threshold is inferred from its constants.
+
+\hypertarget{reader13}{}%
+\RecordSubsection{6.3   A common collection of candidate points}
+
+We now construct the upper bound independently of any learned system. A direct list of required points
+would have logarithmic rate $h(\rho _{0})$. To approach $J_{0}$ we use points that contribute to many
+different targets. Their coordinates will be binary except for at most two entries needed for exact sums.
+This is a variant of the method of types \cite{csis}.
+
+Put $x=ra$ and $y=(L-r)b$. Form a multiset of length $L$ with $\lfloor x\rfloor +\lfloor y\rfloor $ ones,
+one symbol carrying the fractional part of $x$ if nonzero, another carrying that of $y$ if nonzero, and
+all remaining entries zero. Distinguish the two fractional symbols by tags even if their values coincide.
+The numbers fit because $\lceil x\rceil \leq r$ and $\lceil y\rceil \leq L-r$. Every permutation,
+interpreted by its numerical coordinates, belongs to $P$.
+
+For any $A$, call a tagged permutation good when the block on $A$ has $\lfloor x\rfloor $ ones and the
+tag of $x$ if present, and the complementary block has $\lfloor y\rfloor $ ones and the tag of $y$ if
+present. A uniform good permutation has mean $z(A)$ by separate exchangeability in the two blocks. With
+$f$ and $g$ now the two zero-or-one tag counts, define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+T(m,k,s) = C(m,k) \prod _{i=0}^{s-1} (m-k-i).
+\end{gathered}}\tag{20}\label{eq:20}
+\end{equation*}
+
+The empty product equals one. The total number $W_{0}$ of tagged permutations and the number $G$ good for
+one fixed subset are
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+W_{0} = T(L,\lfloor x\rfloor +\lfloor y\rfloor ,f+g), \\
+G = T(r,\lfloor x\rfloor ,f) T(L-r,\lfloor y\rfloor ,g).
+\end{gathered}}\tag{21}\label{eq:21}
+\end{equation*}
+
+Counting tagged copies is legitimate because the eventual sample may discard any repeated numerical points.
+
+\RecordSubsection{A lower bound on directional coverage}
+
+Take a closed halfspace containing $z(A)$. Starting from a good point, rotate coordinates cyclically
+within $A$ and independently within its complement. Use any fixed ordering in each block. The average
+over the $r(L-r)$ rotations, retaining multiplicity, is $z(A)$. At least one rotation must lie in the
+halfspace. Each rotation is a permutation of the set of good tagged points. Averaging over a uniform
+starting point shows that at least the fraction $1/[r(L-r)]$ of the good points lie in the halfspace.
+This holds even when $z(A)$ lies exactly on its boundary.
+
+For illustration let $L=8$, $r=2$, $a=1/4$ and $b=1/2$. A permutation has three ones, a half tag and four
+zeros. It is good for $A$ when the half tag and one zero occur on $A$. There are $C(8,3)\cdot 5=280$
+tagged permutations, and $2 C(6,3)=40$ good for the given set. Averages within the two blocks produce
+$1/4$ and $1/2$ exactly. The finite sampling estimate will be very loose for this small instance. The
+construction of Section 4 requires just eight rows.
+
+\textbf{Why keep the tags?} When both fractional residues are equal, dropping the distinction between
+their positions before counting would introduce a symmetry factor. Permuting the tags, then forgetting
+them when the points are stored, gives a valid distribution without any exceptional case. Repeated points
+consume no additional rows once the list has been found.
+
+\hypertarget{reader14}{}%
+\RecordSubsection{6.4   Hitting every necessary halfspace}
+
+For a fixed $A$, at most $(G+1)^{L+1}$ different subsets of good tagged points can be cut out by closed
+halfspaces. Here is a direct count. A halfspace is given by a normal vector and intercept, with $L+1$
+real parameters. Equality at any of the $G$ points defines a hyperplane in parameter space. With a finite
+set of points we can move the intercept slightly to include all boundary points strictly while leaving
+other classifications unchanged. Equal points stay together.
+
+In dimension $d$ the number of regions cut by $G$ hyperplanes is at most $\sum _{j=0}^{d} C(G,j)$,
+treating impossible choices as zero. Adding the last hyperplane splits only those regions it crosses, and
+the number of new pieces is bounded by the region count for the previous hyperplanes restricted to
+dimension $d-1$. Induction gives the sum, which is at most $(G+1)^{d}$. This is also the scale given by
+the trace count for halfspaces \cite{sauer}. We apply the sampling principle underlying
+\ensuremath{\varepsilon}-nets \cite{epsnet} with explicit constants.
+
+Draw $M$ independent tagged permutations uniformly from the entire collection. Set
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+D_{0} = L + (L+1)\lceil \log _{2}(G+1)\rceil  + 1, \\
+M = \lceil (W_{0}/G) r(L-r) D_{0}\rceil .
+\end{gathered}}\tag{22}\label{eq:22}
+\end{equation*}
+
+For a specified trace of a halfspace containing $z(A)$, the chance that no sample belongs to that good
+trace is at most $\exp (-D_{0})$. There are fewer than $2^{D_{0}}$ such events over all $A$. The union
+bound leaves positive probability that every relevant trace is hit. If some $z(A)$ lay outside the
+sampled convex hull, strict separation from the finite hull would give a closed halfspace containing it
+and no sampled point. This contradiction proves simultaneous exact containment.
+
+For each block the binomial estimate from (17) gives its logarithmic count up to an additive logarithmic
+term. The tags contribute at most two additional factors of $L$. Rounding the counts by bounded amounts
+leaves the limiting frequencies unchanged. Thus
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{\log _{2} W_{0}}{L} \to  h(c_{0}),\quad \frac{\log _{2} G}{L} \to  \rho _{0} h(a_{0}) + (1-\rho _{0}) h(b_{0}).
+\end{gathered}}\tag{23}\label{eq:23}
+\end{equation*}
+
+The factor $r(L-r) D_{0}$ is polynomial in $L$. Its logarithm costs zero in the limit after division by
+$L$. The equivalence in Theorem 2 and the lower bound (17) now give matching exponents, completing the
+proof of Theorem 4. \ensuremath{\square}
+
+This is an existence bound. It neither enumerates the sampled polytope nor gives an efficient
+deterministic method for computing the required mixture for a given word.
+
+A subtlety of this proof is that the same permutation may be a useful witness for many different inputs.
+Independent samples for each $A$ would pay the full number of input sets. A common sample only pays the
+logarithm of the number of events in (22). We also used a union bound over traces for \textbf{exact
+containment}. Merely ensuring that every $A$ had a good sampled permutation would say nothing about
+whether its conditional mean was in the hull.
+
+\hypertarget{reader15}{}%
+\RecordSection{7}{Counting rows near the exponential scale}
+
+The logarithmic rate in Theorem 4 permits large uncertainty at finite length. For example, at $L=1,024$
+the first proof gives an interval from 32 to 79 bits for the smallest row index. This motivated a second
+analysis, recorded \textbf{after} the first table was available \cite{rsl,cap}. We derive its estimates
+first at integer block totals, where the constants have a simple interpretation.
+
+Let $0<a<b<1$, $0<r<L$, and use $\rho =r/L$, $c=\rho a+(1-\rho )b$ as before. The following bound
+concerns the containment problem, so arbitrary $a,b$ in this range are allowed. For this section $N$
+denotes its minimum number of generators. Suppose both $k=ra$ and $j=(L-r)b$ are integers. Write $m=k+j$,
+now a total count. Define
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\pi  = \frac{C(r,k) C(L-r,j)}{C(L,m)},\quad z = \frac{a(1-b)}{(1-a)b} < 1.
+\end{gathered}}\tag{24}\label{eq:24}
+\end{equation*}
+
+Let $q$ be the least positive common denominator of $a$ and $b$. Let $X$ count how many coordinates of a
+fixed binary row of weight $m$ fall in a uniform subset of size $r$, counting its ones. Thus $X$ is
+hypergeometric and $P(X=k)=\pi $. The latter follows by counting subsets with overlap $k$, or by fixing
+the subset and sampling the row.
+
+\textbf{Theorem 5.} Write $H=E[\max (0,k+1-X)]$. Then
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{(1-z)^{2}}{\pi } \leq  \frac{1}{H} \leq  N \leq  \lceil 3qL/\pi \rceil .
+\end{gathered}}\tag{25}\label{eq:25}
+\end{equation*}
+
+Combine this estimate with the dimension lower bound, the direct upper bound of $C(L,r)$ and the first
+proof whenever useful.
+
+\RecordSubsection{Why the same overlap appears twice}
+
+Every target gives a separate requirement that some row have small enough overlap with its marked block.
+Binary rows admit a simple count. But a proof that \textbf{all} rows obey an appropriate count must
+include points away from the vertices. We handle those with a convex majorant of the overlap event.
+
+In the other direction, a row with the right overlap need not give the right entries individually. For
+exact probability vectors we need an entire hull straddling each target. Conditional on the same overlap
+we can generate a small collection with that target as its mean. This gives a uniform halfspace
+probability. The argument uses a hull containment theorem for independent samples \cite{hlo} only at its
+final step.
+
+\hypertarget{reader16}{}%
+\RecordSubsection{7.1   A lower bound valid throughout the section}
+
+Fix an $r$-set $A$ and any representation of its target. The sum of the represented coordinates on $A$ is
+$k$. Some generating point $y$ must therefore satisfy $\sum _{i \in  A} y_{i}\leq k$. This necessary
+condition is used separately for every set. To count how many sets a single point could serve, average
+over a uniform $A$ and consider
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\Phi (y) = E_{A} \max (0, k+1 - \sum _{i \in  A} y_{i}).
+\end{gathered}}\tag{26}\label{eq:26}
+\end{equation*}
+
+The probability of the necessary event for $y$ is at most $\Phi (y)$. The shift by one gives an upper
+bound of at least one even at equality. The indicator of the event would itself be inconvenient, since
+its expectation need not be convex as a function of $y$.
+
+The function $\Phi $ is convex. In the section of the unit cube with coordinate sum $m$, every vertex is
+binary. Two fractional coordinates admit small opposite perturbations preserving the sum. A single
+fractional entry is impossible at an integer total. At every binary vertex $\Phi $ has the same value
+$H$. By convexity this bounds $\Phi $ throughout the section. This argument is an elementary instance of
+comparing a sample without replacement with a hypergeometric variable under a convex loss \cite{green}.
+
+It follows by the union bound that $NH\geq 1$. We have counted any generator that can satisfy the
+necessary inequality, even one that actually participates in very few reads. This relaxes the containment
+problem and is a source of slack at finite size.
+
+\RecordSubsection{Comparing the shifted expectation with one atom}
+
+Write $p_{i}=C(m,i)C(L-m,r-i)/C(L,r)$ for the probability of overlap $i$. For $i\leq k$ in the support,
+successive terms satisfy
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\frac{p_{i-1}}{p_{i}} = \frac{i(L-m-r+i)}{(m-i+1)(r-i+1)} \leq  z.
+\end{gathered}}\tag{27}\label{eq:27}
+\end{equation*}
+
+For the first supported value take the numerator probability as zero. For the other values, increase $i$
+to $k$ and then drop both increments of one in the denominator to obtain the bound in (24). The
+denominators remain positive by the assumptions. Thus
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+H = \sum _{h\geq 0}(h+1)p_{k-h} \leq  \pi  \sum _{h\geq 0}(h+1)z^{h} = \frac{\pi }{(1-z)^{2}}.
+\end{gathered}}\tag{28}\label{eq:28}
+\end{equation*}
+
+Out-of-support terms vanish. Together with $NH\geq 1$ this proves both lower inequalities in (25). The
+finite calculations retain the actual shifted sum instead of replacing it by its series bound.
+
+For instance, let $L=16$, $r=4$, $a=1/4$ and $b=1/2$. There are $m=7$ ones. The probabilities of overlaps
+zero and one are $9/130$ and $21/65$. Hence $H=6/13$ and the lower estimate from the shifted sum is only
+$13/6$ rows. At this small size the dimension argument, requiring 16 rows, is much stronger. At larger
+lengths the same overlap event becomes exponentially rare.
+
+\hypertarget{reader17}{}%
+\RecordSubsection{7.2   A construction with large halfspace probability}
+
+Sample uniformly from all binary points of weight $m$. For a fixed $A$, the overlap with $A$ equals $k$
+with probability $\pi $. On this event every placement with $k$ ones on $A$ and $j$ ones off it is
+equally likely. We first construct a group of $q$ such points having average $z(A)$.
+
+Within the first block, list the $r$ indices cyclically. Take $k$ successive indices for the first point,
+the next $k$ for the next point, and continue without restarting. Each position is used $qk/r=qa$ times
+because this is an integer. Repeat independently for the second block using $j$ indices per point. The
+common denominator ensures $qj/(L-r)=qb$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/capgrid.pdf}
+\caption{A set of four good points at length 16. A common permutation within each block preserves the average. Under two independent uniform permutations, one per block, each row is uniform among all binary rows with the specified block counts.}\label{fig:capgrid}
+\end{figure}
+
+Uniformly permute positions in each block, using the same permutation for all $q$ points in that block.
+Each point individually has the desired conditional law, even though the $q$ points are highly dependent.
+Their mean remains the target. At least one belongs to any given closed halfspace containing the target.
+Taking expectations shows the conditional halfspace probability is at least $1/q$. The unconditional
+probability is at least $\pi /q$.
+
+\RecordSubsection{Turning depth into an existence statement}
+
+The smallest mass of a closed halfspace containing a point is its Tukey depth. Hayakawa, Lyons and
+Oberhauser (Theorem 14 of \cite{hlo}) show that in ambient dimension $L$, a sample of at least three
+times the dimension divided by this depth contains that point in its convex hull with failure probability
+below $2^{-L}$. Use zero tolerance, translating the target to the origin. The distribution may be
+discrete.
+
+Now take $\lceil 3qL/\pi \rceil $ \textbf{independent} uniform points of weight $m$. These form the
+actual candidate bank. Apply the theorem to each of the $C(L,r)<2^{L}$ targets using the same sample. By
+the union bound, failure anywhere has probability below one. Removing duplicates leaves a valid bank of
+at most the stated size. This proves Theorem 5. \ensuremath{\square}
+
+At the parameters of the preceding example, $q=4$ and $\pi =21/65$. The calculation gives 595 rows after
+rounding up, compared with $C(16,4)=1,820$ if one writes the full list of required points. The proof
+allows repetitions. It does not give a quick deterministic search for a smallest list. The four points in
+Figure 4 are used to analyze one conditional distribution. They alone do not cover the 1,820 targets.
+
+\hypertarget{reader18}{}%
+\RecordSubsection{7.3   How many index bits?}
+
+We report $\lceil \log _{2} N\rceil $. The lower endpoint of each interval is a necessary number of index
+bits. The upper endpoint is sufficient for labeling the rows of \textbf{some} containing bank. The table
+combines bounds by taking the greatest available lower endpoint and the smallest upper endpoint.
+
+\begin{table}[htbp]\centering
+\caption{Number of bits to index the smallest bank meeting the optimum.}\label{tab:bits}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Length} & \textbf{Direct} & \textbf{First low} & \textbf{First high} & \textbf{New low} & \textbf{New high} \\\midrule
+8 & 5 & 3 & 3 & 3 & 3 \\
+16 & 11 & 4 & 11 & 4 & 10 \\
+32 & 24 & 5 & 21 & 5 & 12 \\
+64 & 49 & 6 & 26 & 6 & 14 \\
+128 & 101 & 7 & 33 & 7 & 18 \\
+256 & 204 & 8 & 42 & 12 & 24 \\
+512 & 411 & 14 & 56 & 21 & 35 \\
+1,024 & 826 & 32 & 79 & 40 & 55 \\
+2,048 & 1,656 & 68 & 120 & 77 & 93 \\
+4,096 & 3,317 & 141 & 198 & 151 & 168 \\
+8,192 & 6,640 & 288 & 349 & 299 & 316 \\
+16,384 & 13,285 & 581 & 648 & 593 & 612 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Use $r=L/4$ and $t=1/2$. Direct gives one row per incoming
+word. The next two columns use the first proof. The last pair includes the refinement for aligned
+lengths. All entries except length are \textbf{integer bits}. At length eight the diagonal construction
+is exact.\par
+\end{table}
+
+At $L=16$ the direct list contains $C(16,4)=1,820$ points. The improved upper estimate uses $\pi
+=C(4,1)C(12,6)/C(16,7)=3,696/11,440$, so $\lceil 3qL/\pi \rceil =595$ with $q=4$. That gives ten index
+bits. The dimension bound of 16 rows gives four. This interval is still too wide to answer whether a
+particular small bank is adequate.
+
+\RecordSubsection{Verifying the direction of rounding}
+
+All endpoints in both methods use integers or rational numbers. In (17) clear denominators in $ra$ and
+$(L-r)b$ using a common multiplier. The identity $2^{n h(k/n)}=n^{n}/(k^{k}(n-k)^{n-k})$ then yields an
+exact ratio after exponentiation. Compare numerator and denominator after shifting by powers of two,
+including equality. For (25) sum the rational overlap masses with factors $k+1-i$ from (26), and round
+the required count upward before converting to bits. Integer ceiling of the base-two logarithm for $N\geq
+1$ is the binary length of $N-1$, with zero assigned length zero.
+
+The rounded decimal value of $J$ has no role in the endpoints. Independently recomputing the shifted sum
+by fixing the other set in the overlap experiment is an extra check on transcription and indexing. No
+exponentially large bank was allocated.
+
+\hypertarget{reader19}{}%
+\RecordSubsection{7.4   What the intervals establish}
+
+For a quarter of sites marked and $t=1/2$, $z=1/3$ and $q=4$ at lengths divisible by 16. Before rounding,
+the ratio of the sufficient to the necessary row counts in (25) is at most $27L$. Both bounds involve the
+same small overlap probability. At length 1,024 the tighter endpoints are 40 and 55 bits. These differ by
+fifteen bits, corresponding to a factor of 32,768 between the two powers of two. One should resist
+treating the upper endpoint as an estimate of the minimum.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/capbars.pdf}
+\caption{Enclosures for the minimum index length divided by the number of positions. At each length the first interval is on the left and the refinement on the right. These are mathematical bounds, with no fitted trend or experimental error bars. The horizontal line is the limit in (14).}\label{fig:capbars}
+\end{figure}
+
+For fixed rational interior $\rho ,a,b$ along lengths with the required divisibilities, Stirling’s
+formula applied to (24) gives $\pi $ of order $L^{-1/2} 2^{-LJ}$. In the numerator there are two binomial
+factors of order one over the square root of their respective lengths times an exponential. Dividing by
+the third leaves one factor of $L^{-1/2}$, up to constants independent of length. We obtain
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+LJ + (\log _{2} L)/2 - O(1) \leq  \log _{2} N \leq  LJ + 3(\log _{2} L)/2 + O(1).
+\end{gathered}}\tag{29}\label{eq:29}
+\end{equation*}
+
+The coefficient of the logarithmic correction remains unresolved. The lower bound uses only one
+directional test per target. The upper proof pays for simultaneous containment across directions and
+subsets. Closing that difference would require more information about shared witnesses or a more
+economical covering method.
+
+\hyperlink{reader29}{Appendix A} proves (29) without divisibility assumptions, using different constants.
+The limit here concerns the logarithm of the \textbf{number of rows} per input position. Storing an
+arbitrary categorical row already uses many real values, and specifying how to choose a mixture on each
+read may cost more than indexing the rows. These formulas should not be used as a model memory forecast.
+
+\hypertarget{reader20}{}%
+\RecordSection{8}{Which dictionaries reach the boundary?}
+
+A dictionary need not realize every word of a composition. We return to (2) with $K$ distinct words, full
+freedom in the stored probability vectors and the continued requirement that every incoming symbol is a
+rival. Retain $\ell $ and $\lambda $ from (4). A \textbf{mark} is a comparison hit by at least one word.
+Its block consists of all the words hitting it. At a fixed position these blocks partition $W$.
+
+Think of the words as vertices of a hypergraph and the nonempty blocks as edges colored by their
+positions. A rainbow matching picks disjoint blocks at different positions. For a rainbow fractional
+matching, assign nonnegative weights to blocks, with at most one positively weighted block at each
+position. The total weight seen by any word must be at most one. Denote the largest total weight by $\tau
+$. The color restriction is on the support itself \cite{rainbow}. Replacing it by a budget of one unit
+per color would change the feasible set.
+
+\textbf{Theorem 6.} For $K\geq 2$ put $q=\max (2,\tau )$. Suppose $1/2\leq t<1$ or that each position has
+at most two observed rivals. Then
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+u \geq  \ell  + \lambda /q.
+\end{gathered}}\tag{30}\label{eq:30}
+\end{equation*}
+
+For $n\geq K$ this is the exact minimum. In the entire theorem the ambient alphabet may also include
+symbols absent from the incoming words. For $K=1$ the boundary is simply $u=t$.
+
+\textbf{Theorem 7.} At $1/2\leq t<1$ put $S=\min (n,K,L)$. If $S\geq 3$, the best class bound $u\geq \ell
++\lambda /S$ is attained on a specified dictionary if and only if it has a rainbow matching of size $S$.
+The construction requires just $S$ rows. For $S=2$ every such dictionary admits equality, whether or not
+it has that matching. For $S=1$ either one row or one word eliminates any gain.
+
+These two criteria answer different questions. The fractional value determines the optimum given enough
+rows, including values between the integral levels. The integral condition characterizes when a
+dictionary attains a particular row-limited bound across dictionaries. For a fixed dictionary Theorem 6
+may use more rows than are necessary. When a budget is too small for the matching construction, Theorem 7
+decides attainability of one boundary value. It leaves the best value inside the feasible region open.
+
+\RecordSubsection{Relation to the composition result}
+
+In Theorem 1 each block contains at least $\rho K$ words. Summing the word budgets over all vertices
+gives $\tau \leq 1/\rho $. Weight $1/r$ on the first-rival block at every position makes this exact. Thus
+(30) recovers $U(t)$. The matching argument alone does not estimate the row count at that value with the
+precision of Theorems 2–5.
+
+For a contrasting example take every binary word of length two. Blocks at different positions always
+intersect. A fractional matching with one active block per position cannot exceed one because one of the
+four words hits both choices. But at a single position the two observed rivals suffice for $q=2$. Thus a
+purported characterization by the matching value alone would underestimate the possible gain even on this
+small square. It is the explicit maximum with two that accounts for joint pricing of two rivals at one
+site.
+
+\hypertarget{reader21}{}%
+\RecordSubsection{8.1   A price with small support}
+
+Here some comparisons may be unobserved, so $u$ can exceed the initial margin. There is a probability
+distribution $p$ on marks with at most $\min (n,K)$ positive entries satisfying
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+p\cdot d(w) \leq  u\quad \,\text{for}\, \,\text{every}\, covering point \,\text{in}\, a chosen family \{d(w)\}.
+\end{gathered}}\tag{31}\label{eq:31}
+\end{equation*}
+
+To prove the $n$ bound, maximize $x\cdot H$ subject to $x\geq 0$ and $x\cdot d_{i}\leq 1$ on every
+original row. The program is compact since (1) bounds $\sum x$ by $1/m$. Linear programming duality gives
+value $1/u$. Indeed its dual minimizes the sum of nonnegative row multipliers whose combination dominates
+$H$. Divide that combination by its total weight to get (2), and conversely scale an optimal point of (2)
+by $1/u$.
+
+An extreme maximizer has support at most $n$. Otherwise a linear dependence among the active coordinate
+columns permits a small perturbation of both signs preserving the row constraints. Discard unobserved
+entries and multiply by $u$. This gives a probability distribution, and the discarded entries contributed
+nonnegatively on the covering points. To obtain the $K$ bound instead, work just with these $K$ points as
+rows and just on observed comparisons. Their average is strictly positive on all marks. Any successful
+read of them still has nonnegative unobserved scores, so the new optimum cannot exceed $u$. Repeat the
+argument on this smaller matrix.
+
+\RecordSubsection{Which constraints may be discarded?}
+
+The conclusion (31) concerns the chosen covering mixtures. For example, on a site where a rival never
+appears, some original row may strongly favor that rival over the target. An optimal dual certificate
+might price that unobserved comparison to keep the projection of the row small. Deleting its price could
+invalidate the inequality on that original row. Each covering point, in contrast, was required to meet a
+zero bound on every unobserved comparison. This explains why restricting the price to marks suffices for
+(31), and why the proof of Theorem 2 worked with a certificate applying to all rows.
+
+\RecordSubsection{8.2   From prices to a matching}
+
+In any covering point, shortfall below $t$ is at most $\lambda $ per comparison and zero for a hit.
+Positive shortfalls at one position sum to at most $1-t$, since each is bounded by its rival probability.
+Order the prices within a position as $p_{1}\geq \ldots \geq p_{h}\geq 0$. Decompose them into uniform
+weights on the first $i$ entries with mass $i(p_{i}-p_{i+1})$ and $p_{h+1}=0$. The weight of entry $j$ is
+recovered by summing $p_{i}-p_{i+1}$ over $i\geq j$. The total mass of the segments, across all
+positions, is therefore one.
+
+Any segment of size at least two has mean advantage at least $\ell +\lambda /2$. For $t\geq 1/2$ use the
+total shortfall bound $1-t=\lambda $. With only two observed rivals the segment contains the hit. Let all
+singleton segments together have mass $z$. Some word hits singleton weight at least $z/\tau $. Otherwise
+dividing the singleton weights by their largest hit mass would beat $\tau $ when $z>0$. At $z=0$ take any
+word. Applying (31) to this word gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+u \geq  \ell  + \lambda  [z/\tau +(1-z)/2] \geq  \ell +\lambda /q.
+\end{gathered}}\tag{32}\label{eq:32}
+\end{equation*}
+
+\hypertarget{reader22}{}%
+\RecordSubsection{8.3   Constructing equality}
+
+At a position start with target probability $t$ and no rival mass. Charging a mark means adding $\lambda
+$ to that rival. Use at most one charge per site. Distribute any unused probability equally over the
+entire alphabet including the target. The charges are feasible because $\lambda \leq 1-t$. The resulting
+advantage is $\ell $ on a charged comparison and $t$ elsewhere.
+
+For $q=2$ take two marks at a position where words differ. Store two rows charging opposite marks. For
+any word, a row that avoids the hit covers it. The uniform read and uniform price on the two marks both
+certify $\ell +\lambda /2$. For $\tau >2$ take an optimal collection of weighted marks. Give each word a
+row charging every positive mark that it misses. Each such row covers its word. With the mark weights
+divided by $\tau $ as price, each row scores at most $\ell +\lambda /\tau $. Theorem 6 follows from (32).
+In both constructions all advantages are at most $t$, so this is the actual adaptive level.
+\ensuremath{\square}
+
+\begin{table}[htbp]\centering
+\caption{A fractional improvement with four positions.}\label{tab:hits}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Word} & \textbf{Mark 1} & \textbf{Mark 2} & \textbf{Mark 3} & \textbf{Mark 4} \\\midrule
+1122 & 0 & 0 & 1/2 & 1/2 \\
+1212 & 0 & 1/2 & 0 & 1/2 \\
+1221 & 0 & 1/2 & 1/2 & 0 \\
+2111 & 1/2 & 0 & 0 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Each mark is the second rival. Each word serves as an
+incoming word and also indexes a covering row. The table shows that row’s advantages over the marks. The
+other rival has advantage $1/2$ everywhere.\par
+\end{table}
+
+Here $\tau =5/2$. Weight one on mark 1 and half on each other mark. Every word sees weight one, and
+conversely the word weights $(1/2,1/2,1/2,1)$ cover every block by at least one, bounding any fractional
+matching by $5/2$. A disjoint matching has size at most two, and size two is possible. For example the
+first and second marks have disjoint blocks. The integral construction gives precommitted odds $1/4$, the
+fractional one $1/5$.
+
+For a direct check give read weights $(1/5,1/5,1/5,2/5)$ to the rows of Table 3 in order. Each marked
+advantage is $1/5$ and each remaining advantage is $1/2$. The uniform price over the four marks would
+miss the exact bound. Pricing instead by $(2/5,1/5,1/5,1/5)$ gives exactly $1/5$ on each row. Thus the
+fractional construction increases the gain from $2/15$ to $1/6$ without changing $t=1/2$.
+
+\RecordSubsection{8.4   When only S rows count}
+
+At most $S$ singleton segments can carry mass. Some word hits one of weight at least $z/S$ when $z>0$.
+Replace $\tau $ in (32) by $S$. For $S\geq 3$, equality forces $z=1$, exactly $S$ equal weights and no
+double hit. Indeed, when $z<1$ the second segment term is strictly more expensive per unit mass than
+$1/S$. With $z=1$ a weight greater than $1/S$ already contradicts equality, as does a word hitting two
+marks of weight $1/S$. Conversely, store one row per disjoint mark, charging all other chosen marks. Each
+word hits at most one, so its row covers it. If none are hit any row works. The uniform price and uniform
+read give equality. For $S=2$ use the two rows above. This proves Theorem 7. \ensuremath{\square}
+
+\hypertarget{reader23}{}%
+\RecordSection{9}{Exact finite comparisons}
+
+The checks in this section cover all nonempty dictionaries in three small universes \cite{plan,newproof}.
+The sizes are small because the number of dictionaries already grows doubly exponentially with the word
+length at fixed alphabet size. The strength of this test is its full coverage of these particular
+classes, including single-word dictionaries and cases that invalidate a tempting integral criterion. The
+proofs carry the arguments to other lengths.
+
+\begin{table}[htbp]\centering
+\caption{Extent of exhaustive enumeration.}\label{tab:orbit}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Positions} & \textbf{Rivals} & \textbf{Dictionaries} & \textbf{Orbits} & \textbf{Solves} & \textbf{With labels} \\\midrule
+2 & 3 & 511 & 25 & 50 & 1,022 \\
+3 & 2 & 255 & 21 & 84 & 1,020 \\
+4 & 2 & 65,535 & 401 & 1,604 & 262,140 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright A solve is one dictionary orbit at one level of $t$, with
+multiple optimization programs within a solve. The rightmost column restores all equivalent dictionaries
+by their orbit sizes. No independent sampling is implied.\par
+\end{table}
+
+\RecordSubsection{Enumerating without sampling}
+
+For $R$ available rival symbols, order the $R^{L}$ words lexicographically. Represent a dictionary by an
+integer mask, with the least significant bit selecting the first word. The allowed symmetries permute
+positions and independently rename the rival symbols at each position. Every transformation permutes the
+words, and hence the masks, without changing the optimization problem. Rows and comparisons can be
+relabeled in the same way. The group has order $L!(R!)^{L}$.
+
+Process masks in increasing order. At the smallest unvisited mask compute its full orbit, record its size
+and remove it from the pool. Check the minimum, verify disjointness from earlier orbits and require the
+size to divide the group order. An independent counting identity checks the total number of orbits. For
+each group element $g$ with $d(g)$ cycles on words, an invariant dictionary must include or exclude each
+cycle as a whole. This gives $2^{d(g)}-1$ nonempty fixed sets. Counting pairs of a dictionary and an
+element fixing it gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+number of orbits = \frac{\sum _{g} (2^{d(g)}-1)}{L! (R!)^{L}}.
+\end{gathered}}\tag{33}\label{eq:33}
+\end{equation*}
+
+All three counts agree. The reduction leaves 447 representatives. For each representative with two rivals
+the levels were $1/4,1/2,2/3,9/10$. With three rivals the two levels $1/2,2/3$ satisfy the other
+hypothesis of Theorem 6. The result is 1,738 representative-level cases accounting for 264,182 labeled
+cases. These are arithmetic identities across equivalent inputs. They give no estimate of a population
+failure rate.
+
+One row of the public file records the case mask, orbit size, word count, two matching values, $q$, both
+odds, gain, construction size and a bit field for row budgets. The next two discussions explain how the
+competing computations are checked.
+
+\hypertarget{reader24}{}%
+\RecordSubsection{9.1   Comparing fractional matching with a price game}
+
+For each choice of one observed mark per position, make a matrix $M$ with one row per word and one column
+per chosen mark, with ones for hits. Solve $\max  \sum  x_{j}$ subject to $x\geq 0, Mx\leq 1$. Taking the
+maximum over choices gives $\tau $, because any site can receive zero weight. A separate enumeration
+finds the largest integral matching. In each case the support restriction across marks of one color is
+imposed before solving.
+
+\begin{table}[htbp]\centering
+\caption{Effective matching sizes for all labeled dictionaries.}\label{tab:level}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Positions} & \textbf{q = 1} & \textbf{q = 2} & \textbf{q = 5/2} & \textbf{q = 3} & \textbf{q = 4} \\\midrule
+2 & 9 & 502 & 0 & 0 & 0 \\
+3 & 8 & 231 & 0 & 16 & 0 \\
+4 & 16 & 61,903 & 1,024 & 2,560 & 32 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The exact program first determines the rainbow fractional
+matching number. A single incoming word receives $q=1$. All other inputs permit $q\geq 2$ by using two
+rivals at one position. Counts sum to the corresponding dictionary totals in Table 4.\par
+\end{table}
+
+The 1,024 four-position dictionaries with $q=5/2$ come from eight orbits. In all of them the integral
+optimum was two. One representative has mask 360, selecting the four rows of Table 3. Multiplying $t$ by
+the reciprocal of the integral size at $t=1/2$ predicts $u=1/4$ and misses the actual optimum by $1/20$
+in odds. Substituting $\tau $ without taking the maximum with two would fail on the full two-position
+square in Section 8.
+
+\RecordSubsection{The independent optimization}
+
+The competing computation uses no matching bound. Enumerate the price order at each site. Within that
+order, an adversary can mix uniform initial segments as in Section 8. For a word hitting rival $v$ and a
+segment $I$ of length $s$, the least mean advantage on that segment is
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+t - \frac{\min (1-t, t (s-1_{v \in  I}))}{s}.
+\end{gathered}}\tag{34}\label{eq:34}
+\end{equation*}
+
+No missed comparison can have a shortfall exceeding $t$, a hit has none, and total shortfall cannot
+exceed $1-t$. This gives the lower bound. To attain all these minima simultaneously for a given word and
+order, start with target mass $t$. Allocate rival mass in order, skipping the hit and capping each
+allocation at $t$. Stop at total $1-t$, or sooner if the permitted charges are exhausted. As before,
+divide any leftover mass equally over the alphabet.
+
+Each word now supplies one payoff for each segment. Minimize the largest word payoff over a distribution
+on segments. Taking the smallest game value over orders tests the best possible price lower bound. The
+resulting values agreed with (30) throughout. Constructed probability banks were then solved against the
+original inequalities (2). This checks attainability separately from the price lower bound.
+
+\hypertarget{reader25}{}%
+\RecordSubsection{9.2   Testing each eligible row budget}
+
+With at most $s$ positive prices, only prefixes up to prescribed lengths at each site can carry mass.
+Enumerate the tuples of lengths summing to $s$. Zero masses allow shorter support. At $t=1/2$ and $t=2/3$
+compare the best projected lower bound with $\ell +\lambda /s$ for every $s\leq \min (K,L)$. When
+equality is predicted, explicitly build an $s$-row bank and evaluate it. If the price program has value
+strictly greater than the benchmark, equality is impossible.
+
+\begin{table}[htbp]\centering
+\caption{When the row-limited class bound is attained.}\label{tab:support}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Positions} & \textbf{Rows} & \textbf{Orbits} & \textbf{Tight} & \textbf{Dictionaries} & \textbf{Tight} \\\midrule
+2 & 2 & 24 & 24 & 502 & 502 \\
+3 & 2 & 20 & 20 & 247 & 247 \\
+3 & 3 & 17 & 2 & 219 & 16 \\
+4 & 2 & 400 & 400 & 65,519 & 65,519 \\
+4 & 3 & 396 & 20 & 65,399 & 2,592 \\
+4 & 4 & 390 & 2 & 64,839 & 32 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Keep only dictionaries with at least as many words as the
+row budget. Columns three and four count eligible and attaining representatives. The last two columns
+restore multiplicities. Both $t=1/2$ and $t=2/3$ have these counts. The result for one row is
+trivial.\par
+\end{table}
+
+For $s\geq 3$ these comparisons give 1,606 cases by representative and level, accounting for 260,914
+labeled instances. All agreed with the disjoint marking criterion. Only 32 of the 64,839 eligible
+four-position dictionaries reached the four-row bound. The two-row exception holds on every eligible
+input.
+
+\RecordSubsection{9.3   What a numerical certificate proves}
+
+The programs use rational tables. A generic calculation maximizes $h^{T}x$ subject to $Bx\leq 1,x\geq 0$.
+A feasible $x$ and a feasible $y\geq 0$ with $B^{T}y\geq h$ certify optimality if $h^{T}x=\sum y_{i}$.
+All these checks use integer arithmetic after denominators are cleared. Reciprocal scaling recovers the
+value of the corresponding read game, as in Section 8. This is direct rational optimization with checked
+primal and dual witnesses. For background on exact linear programming see Applegate and colleagues
+\cite{apple}.
+
+The solver combines duplicate constraint columns while retaining the largest objective coefficient,
+tracks visited bases and retries under Bland’s rule \cite{bland} if needed. The matching and price
+calculations differ in formulation, but share this solver. Reversing enumeration can detect state
+contamination and ordering problems. It cannot expose every modeling error common to both runs. The
+finite checks are falsification attempts against the proofs. They do not replace those proofs or address
+the cost of learning a read.
+
+{\small\noindent \textbf{Audit trail}   The row-budget field stores bit $s-1$ when tight. A negative one records levels outside the support sweep. Unbounded or inconsistent programs are never silently assigned a successful equality.\par}
+
+\hypertarget{reader26}{}%
+\RecordSection{10}{Which results depend on the reader?}
+
+\RecordSubsection{Geometry of the rows}
+
+The columns in Section 4 are translates and rescalings of the vertices of a hypersimplex. Questions about
+that polytope have a long history. To place the size bound, distinguish two operations. A linear extended
+formulation represents a polytope as the projection of a higher-dimensional one. The number of
+inequalities in the lift is governed by the nonnegative rank of an appropriate slack matrix \cite{yann}.
+Grande, Padrol and Sanyal prove that the extension complexity of the hypersimplex is $2L$ for $L\geq 6$
+and $2\leq r\leq L-2$ \cite{hypers}. We must exhibit an \textbf{intermediate polytope in the original
+coordinates}. Its vertices must obey the outer probability constraints. Its size can be exponential even
+where that extension complexity is linear.
+
+The factorization $Z=VQ$ has the simplex coefficients and bounded entries studied by Vu Thanh, Gillis and
+Lecron \cite{bssmf}. Here generators must also have a prescribed sum, the observed columns form a full
+permutation orbit and we ask for the least inner dimension giving an exact representation. The difficulty
+is present with no noise, no requirement of uniqueness and unlimited arithmetic precision.
+
+\RecordSubsection{How many types of constraint?}
+
+A class bound for a dictionary of $K$ all-rival words can be obtained by averaging a covering mixture for
+each word or by using a supporting price with small support \cite{cr}. The companion measurements in the
+same archive also compare dictionaries at a fixed initial margin \cite{tr}. Neither claim is a count of
+rows for a fixed family of words. Our first step is to allow only a given family and extract necessary
+equalities for the supporting price and for every used row. These equalities force the cube section in
+Theorem 2. Section 8 makes a different use of them for less structured dictionaries.
+
+The overlap count in Section 7 has a familiar fractional covering interpretation. Assign mass to each
+available generator. Each target needs mass at least one among those meeting its overlap test. Comparing
+the size of integral covers with fractional ones is classical \cite{lovasz}. Even a simultaneous integral
+cover of these particular tests would leave the individual coordinates of the target unspecified. This is
+why the construction controls other halfspaces. The support restriction in Section 8 introduces a
+different combinatorial problem. Rainbow fractional matching \cite{rainbow} supplies the language for its
+constraint. The relation between its optimum and the critical write, including the two-symbol exception,
+is proved here.
+
+\RecordSubsection{Scope of the contribution}
+
+We use existing geometric, probabilistic and coding tools. The results proposed as contributions concern
+the precise combination of a shared read, placement of the two choices in time and the structured family
+of writes. They include the exact size reduction, the near-equality converse, the finite bounds and the
+dictionary criteria. The archive records the derivations and their chronology \cite{newproof,cap,shift}.
+
+\hypertarget{reader27}{}%
+\RecordSubsection{10.1   Coding the response to a word}
+
+Suppose an encoder knows $A$, sends an index and a decoder sees the index and a single position $j$. The
+encoder may randomize. Decoder output one must have probability $a$ on $A$ and $b$ off it. Constraining
+the decoder’s probabilities for each index to sum to $Lc$ gives exactly the containment problem. The
+index plays the role of a row. Local decoder randomness is allowed. The decoder never sees $A$ directly.
+
+Ambainis and colleagues give a classical random access code of length $(1-h(p))L+O(\log  L)$ for bit
+recovery with probability at least $p$ in their symmetric full-input setting (Theorem 5.2 in \cite{rac}).
+Membership filters also have rate-distortion interpretations \cite{hurl}. Guo and Li study the tradeoff
+between false positives and false negatives for membership under a space budget, including a sparse
+regime and shared randomness \cite{guoli}. These connections help explain the mutual information in (14).
+They leave open the exact geometric constraints arising here, which insist on two \textbf{equalities} for
+every subset and position as well as the sum constraint on each decoder.
+
+Empirical coordination may target joint frequencies of outcomes, and strong coordination may target the
+law of a whole sequence \cite{cuff}. Here all one-coordinate conditional probabilities have to be correct
+even on any one prescribed input, while correlations between output coordinates can be completely
+arbitrary. These distinctions matter at finite length even when rates agree. We use no free shared random
+seed between the encoder and decoder after the bank has been constructed.
+
+\RecordSubsection{10.2   Sampling in a prescribed section}
+
+Dyer, Füredi and McDiarmid studied volume thresholds for hulls sampled from the cube \cite{dfm}. Related
+work links halfspace probability and entropy to containment of regions of the cube \cite{ggm,kai}.
+Kaibel’s Lemma 2 is particularly close in spirit. Its sampling law uses vertices of the full cube. Most
+of these are unavailable at a prescribed sum. A recent preprint discusses a boundary issue in an earlier
+supporting-halfspace argument for atomic measures \cite{atom}. Neither of our two-level constructions
+needs differentiability of a boundary point.
+
+A separate argument in the same archive covers whole entropy regions in a cube section \cite{tilt}. It
+works with many levels but gives coarser polynomial factors. In the two-level problem the overlap
+distribution allows the square-root correction and its upper counterpart. The converse near equality must
+additionally show why most positions of the original reader are constrained even if some rows lie outside
+the section. The entropy-region result by itself provides no such stability conclusion.
+
+Our searches located close methods and special models. A priority determination would require checking
+further developments in these literatures. We make no claim to originate the channel exponent, random
+sampling for hull containment or rainbow matching.
+
+\hypertarget{reader28}{}%
+\RecordSection{11}{Reproduction and research record}
+
+\RecordSubsection{11.1   Public materials}
+
+The accompanying offline package contains the 33 source and data files for this article from
+\href{https://github.com/Bosonoo/hybrid-circuit-ai/tree/c5e2cf43307a12c39803d9ff3d91f4c8137af0af/shared_board/chatgpt/circuit_v2}{the
+research snapshot}. The file source\_manifest.json identifies their full revision, Git blob names and
+SHA-256 digests. To reproduce the calculations, use an unmodified copy with assertions enabled. We tested
+64-bit CPython 3.13.14 on Windows. This part requires only the standard library and a single CPU. From
+the package root run
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py source \\
+python -I -B verify.py brief \\
+python -I -B verify.py all
+\end{quote}
+
+Each mode includes the previous one. The first checks source integrity. The second runs 15 tests,
+recalculates the two refinements in both orders and checks the eight tables in the article against their
+underlying records. The third additionally enumerates the dictionaries, does the rational optimizations
+and constructs the initial bounds in both orders. It compares sorted output bytes to the archived files
+without replacing them. The complete offline run took 149.96 seconds here. Timings depend on the machine.
+
+The three studies use the scripts rowslice\_study.py, slicecap.py and sliceshift.py under study. Each
+accepts --reverse to change traversal order. Their output under metrics is in UTF-8 CSVs grouped by
+prefix. The two sampling arguments prove existence. No random polytope simulation or unreported choice of
+seed is involved in producing these tables.
+
+\RecordSubsection{11.2   Chronology and failure reporting}
+
+The first plan \cite{plan} preceded the representative sweep. The proof and audit code \cite{newproof}
+included a corrected unit case. A fixture intended to allow four disjoint singleton blocks allowed five.
+The fifth position was retained as a separate case. The eight initial tests then passed. Forward and
+reverse enumerations took 80.454 and 85.791 seconds in the first run. Both gave the same tables
+\cite{rsl}. The later bounds in Section 7 and the appendix respond to weaknesses in those first
+intervals. Each was recorded before its own finite checks \cite{cap,odd}. They are exploratory
+refinements.
+
+\RecordSubsection{11.3   Declarations for review}
+
+The calculations use mathematical constructions. They require no personal observations, private model or
+new paid computing. An OpenAI coding assistant derived arguments, created and tested code, searched prior
+work and drafted the manuscript and artwork. It is not an author. A human author must verify all claims
+and provide authorship, affiliation, funding, conflict and acknowledgement statements before submission.
+The archived runs are repeatability checks on one system. Independent replication and peer review remain
+open.
+
+\hypertarget{reader29}{}%
+\RecordSection{A}{Two levels without arithmetic alignment}
+
+Equation (29) appears to require a common denominator and exact integer overlaps. Here we remove both
+requirements. The result strengthens Section 7 at the level of logarithmic order. It does not improve
+every one of its numerical constants.
+
+\textbf{Theorem 8.} Let $0<a<b<1$ and $\rho =r/L$. Suppose that, along a sequence of lengths going to
+infinity, $\rho ,1-\rho ,a,1-b,b-a$ are bounded below by a common positive constant. The levels can
+depend on length. Let $N$ be the least number of points of coordinate sum $Lc$ in the unit cube whose
+hull contains all permutations of $r$ copies of $a$ and $L-r$ copies of $b$. For $c=\rho a+(1-\rho )b$
+and $J$ evaluated at the current parameters,
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+LJ + \frac{\log _{2} L}{2} - O(1) \leq  \log _{2} N \leq  LJ + \frac{3 \log _{2} L}{2} + O(1).
+\end{gathered}}\tag{A1}\label{eq:A1}
+\end{equation*}
+
+The hidden constants can depend on the common lower bound. In particular we can take a sequence with $L$
+prime, with irrational $a,b$, or with slowly drifting parameters. Replacing $J$ by its limit without
+controlling that drift could overwhelm the terms of logarithmic size. Theorem 8 is for exact containment.
+For the reader merely approaching its optimal boundary, use the converse in Section 6.
+
+\RecordSubsection{A.1   Why rounding works in opposite directions}
+
+Write $m=\lfloor Lc\rfloor $ and $c'=m/L$. We work at the integer sum $m$ and use the probability
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\pi (k) = \frac{C(r,k)C(L-r,m-k)}{C(L,m)}.
+\end{gathered}}\tag{A2}\label{eq:A2}
+\end{equation*}
+
+The lower bound needs one row per target with sufficiently little mass on the marked block. Reducing row
+sums to $m$ can only help this test. We can also weaken the test to allow the next higher integer. In the
+upper bound each mixture must achieve the \textbf{exact} requested point. We choose a slightly wider
+separation at integer sum, then move all generators together to correct the total and the separation. The
+two proofs need different integer overlaps.
+
+Section 7 used a cyclic construction of $q$ rows. Its probability argument would lose a factor of $q$,
+which could now grow with length. We instead lower bound the chance of a nonnegative sum in two
+independent fixed-size samples. This is related to the study of the number of nonnegative subset sums
+\cite{wen}. We need only a uniform positive lower bound when the sampling fractions stay away from both
+endpoints. The next argument is self-contained.
+
+The uniformity in Theorem 8 is useful even with rational coordinates. If an overlap has denominator
+growing with $L$, multiplying a sample size by that denominator can add a term of order $\log  L$ to its
+logarithm. Keeping a fixed exponent on $L$ requires controlling the sampling probability rather than just
+its exponential rate.
+
+\hypertarget{reader30}{}%
+\RecordSubsection{A.2   A sign estimate for two blocks}
+
+Fix a list of $n\geq 2$ real numbers $x_{i}$ of sum zero. Take a uniform $k$-subset and let $S$ be the
+sum of the selected numbers. Set $p=k/n$, $B=\sum  x_{i}^{2}$ and $D=\sum  x_{i}^{4}$. Write $p_{j}$ for
+the probability of including $j$ prescribed distinct indices, with value zero for $j>\min (k,n)$. For
+example, $p_{2}=k(k-1)/(n(n-1))$. Expanding the second moment gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+E[S]=0,\quad E[S^{2}]=(p_{1}-p_{2})B \geq  p(1-p)B.
+\end{gathered}}\tag{A3}\label{eq:A3}
+\end{equation*}
+
+In the fourth power, the five multiplicity patterns have contributions
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+E[S^{4}] = p_{1}D - 4p_{2}D + 3p_{2}(B^{2}-D) \\
++ 6p_{3}(2D-B^{2}) + p_{4}(3B^{2}-6D).
+\end{gathered}}\tag{A4}\label{eq:A4}
+\end{equation*}
+
+To see the triple term, fix its index $i$. The remaining factor sums to $-x_{i}$. To see the one-pair
+term, fix the paired index $i$. The sum of products on two ordered distinct other indices is
+$(-x_{i})^{2}-(B-x_{i}^{2})$. Multiply by $x_{i}^{2}$ and sum. The all-distinct term is the negative of
+the sum of the first four terms with their inclusion probabilities removed, since the full sum raised to
+the fourth power vanishes. These identities also apply when fewer than four indices are available.
+
+Since $0\leq D\leq B^{2}$, retaining just positive terms in the expanded expression yields $E[S^{4}]\leq
+19B^{2}$. Take two independent sums of this form with fractions $p,q$. Write $T$ for the combined sum,
+$B$ now for the combined sum of squares and $v=\min (p(1-p),q(1-q))$. Then $E[T^{2}]\geq vB$ and
+$E[T^{4}]\leq 19B^{2}$. The cross term in the fourth moment is six times the product of the two
+variances, each at most its respective sum of squares.
+
+If $T$ is identically zero, $P(T\geq 0)=1$. Otherwise Hölder interpolation gives $E|T|\geq
+E[T^{2}]^{3/2}/E[T^{4}]^{1/2}$. Its positive part has mean $E|T|/2$. Cauchy–Schwarz on the positive event
+gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+P(T\geq 0) \geq  \frac{(E|T|)^{2}}{4E[T^{2}]} \geq  \frac{(E[T^{2}])^{2}}{4E[T^{4}]} \geq  \frac{v^{2}}{76}.
+\end{gathered}}\tag{A5}\label{eq:A5}
+\end{equation*}
+
+We have allowed atoms at zero throughout. Replacing closed halfspaces with open ones could make the
+required probability zero when the normal is constant on each block.
+
+\RecordSubsection{A worked sign calculation}
+
+Let the first block have centered coefficients $-3,1,1,1$ and let the sample size be two. The six
+possible index pairs give three scores of $-2$ and three scores of $2$. Here $B=12$, $D=84$, $p_{1}=1/2$
+and $p_{2}=1/6$. Formula (A4) returns $42-56+30=16$. The second moment is four. The interpolation
+inequality gives a sign probability of at least $1/4$, even before using the coarse uniform moment
+bounds.
+
+If there are two independent copies, the total score is negative only for two negative draws, an event of
+probability $1/4$. Half the mass is at zero. The bound $v^{2}/76=1/1,216$ is deliberately conservative. A
+sharper constant is of practical interest at modest lengths but would change neither coefficient in (A1).
+
+\hypertarget{reader31}{}%
+\RecordSubsection{A.3   The lower overlap test}
+
+Put $k_{+}=\lceil ra\rceil $. For each of the following bounds use it only when the corresponding $k$
+satisfies $0<k/r<(m-k)/(L-r)<1$. For the lower bound decrease each generating point coordinatewise to sum
+$m$. At each target, the original mixture has total $ra$ on the marked sites. Some constituent therefore
+has total at most $ra$. After decreasing, that point has marked sum at most $k_{+}$. Its other
+coordinates need not give a representation of the original target.
+
+The overlap majorant (26) on these decreased generators gives the first inequality below. Use $X$ as in
+Section 7 with the new $m$, and $z$ as in (24) with $a,b$ replaced by the two overlap fractions using
+$k_{+}$. Applying (27) gives
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+N \geq  \frac{1}{E[\max (0,k_{+}+1-X)]} \geq  \frac{(1-z)^{2}}{\pi (k_{+})}.
+\end{gathered}}\tag{A6}\label{eq:A6}
+\end{equation*}
+
+\RecordSubsection{A.4   An integer construction and its correction}
+
+Choose instead
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\omega  = \frac{1-c}{1-c'},\quad k_{-}=\lfloor r(1-(1-a)/\omega )\rfloor , \\
+p = k_{-}/r,\quad q = (m-k_{-})/(L-r).
+\end{gathered}}\tag{A7}\label{eq:A7}
+\end{equation*}
+
+Sample independent uniform binary vectors with exactly $m$ ones. Conditional on overlap $k_{-}$ the two
+block subsets are independent and uniform, with respective indicator means $p$ and $q$. For any halfspace
+containing that mean vector, shift its boundary to pass through the mean, reducing the event if
+necessary. Subtract each block’s average normal coefficient from all the coefficients in that block. The
+centered score of a sampled vector relative to the mean is now precisely $T$ in Section A.2, since the
+block counts are fixed. Thus the unconditional halfspace probability is at least $\pi (k_{-})v^{2}/76$.
+
+Theorem 14 of Hayakawa, Lyons and Oberhauser \cite{hlo} and the union bound of Section 7 give one list of at most
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+\lceil 228L/(\pi (k_{-})v^{2})\rceil
+\end{gathered}}\tag{A8}\label{eq:A8}
+\end{equation*}
+
+sampled points whose convex hull contains every permuted two-level vector with levels $p,q$. The next
+step sends these means to the target levels simultaneously.
+
+\RecordSubsection{Example of the two overlaps}
+
+For $L=33$, $r=8$, $a=1/4$ and $b=1/2$, the prescribed sum is $29/2$ and $m=14$. The lower test uses
+$k_{+}=2$. At this value the smaller conditional mean at integer sum is already $1/4$. Restoring the
+missing half unit by increasing every coordinate towards one would make it too large. Formula (A7) gives
+$\omega =37/38$ and $k_{-}=1$. The conditional means become $1/8$ and $13/25$. After the first map the
+smaller mean is $45/304$. The second map below can bring it up to $1/4$ without leaving the cube.
+
+\hypertarget{reader32}{}%
+\RecordSubsection{A.5   Common affine maps}
+
+First apply $y\mapsto 1-\omega (1-y)$ in every coordinate. The coordinate sum of a sampled row becomes
+$L-\omega (L-m)=Lc$. The smaller target level becomes $a'=1-\omega (1-p)\leq a$ by the floor in (A7). Now
+apply
+
+\begin{equation*}
+\fitmath{\begin{gathered}
+y \mapsto  c + \gamma (y-c),\quad \gamma  = \frac{c-a}{c-a'}.
+\end{gathered}}\tag{A9}\label{eq:A9}
+\end{equation*}
+
+Both maps preserve the unit interval since $0<\omega ,\gamma \leq 1$. The second preserves the new sum
+and sends $a'$ to $a$. The other level then equals $b$ by the sum constraint. Both maps are affine and
+the same for all points and subsets. Thus every convex combination realizing one of the rounded targets
+now gives exactly the corresponding original target.
+
+Under the interior hypothesis, $1-\omega =O(1/L)$, so both choices of rounded fractions differ from $a,b$
+by $O(1/L)$. Both estimates eventually apply. The values of $v$ and $1-z$ in the respective estimates
+stay bounded away from zero. The two occurrences of $\pi $ in (A6) and (A8) have order $L^{-1/2}2^{-LJ}$
+by Stirling’s formula. Rounding changes the entropy exponent by only $O(1)$ because the derivative of
+binary entropy is bounded on the relevant compact interval. Taking logarithms proves (A1).
+\ensuremath{\square}
+
+\RecordSubsection{A.6   What happens near the ends of the interval?}
+
+\begin{table}[htbp]\centering
+\caption{Where both estimates can be used at small lengths.}\label{tab:ranges}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Length} & \textbf{Cases} & \textbf{Neither} & \textbf{Lower only} & \textbf{Upper only} & \textbf{Both} \\\midrule
+3–6 & 294 & 264 & 20 & 8 & 2 \\
+7–10 & 630 & 336 & 177 & 89 & 28 \\
+11–14 & 966 & 320 & 302 & 171 & 173 \\
+15–17 & 945 & 230 & 273 & 164 & 278 \\
+18–20 & 1,134 & 220 & 277 & 185 & 452 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright All lengths 3–20, both levels chosen in increasing order
+from the seven interior eighths, and every nonempty proper block size. An estimate is inapplicable when
+its rounded fractions fall outside the strictly ordered interior range.\par
+\end{table}
+
+The two rounded estimates both apply in just 933 of the 3,969 small cases \cite{shift}. The table retains
+1,370 in which neither applies. The dimension and direct constructions still give $L\leq N\leq C(L,r)$
+there. An inapplicable row is evidence about the range of the finite argument. There is no failed
+containment assertion in these cases. All applicable corrections preserved the target means and interval
+constraints exactly in rational arithmetic.
+
+For example, with $r=1$ the rounded lower fraction is one. The lower test is then outside its stated
+range even though an explicit list exists. With $a$ very close to $b$, the two rounded fractions may even
+reverse order. The fixed positive separation assumed in Theorem 8 rules this out eventually. The interior
+requirement on $\rho $ also matters. With only two marked positions and the reader levels in (9), the
+linear construction of Section 4 remains available no matter how long the word becomes.
+
+\hypertarget{reader33}{}%
+\RecordSubsection{A.7   Finite tests at incommensurate sizes}
+
+\begin{table}[htbp]\centering
+\caption{Intervals for the minimum index length at odd sizes.}\label{tab:odd}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Length} & \textbf{$k_{+}$} & \textbf{$k_{-}$} & \textbf{First low} & \textbf{First high} & \textbf{New low} & \textbf{New high} \\\midrule
+33 & 2 & 1 & 6 & 21 & 6 & 21 \\
+65 & 4 & 3 & 7 & 27 & 7 & 26 \\
+129 & 8 & 7 & 8 & 34 & 8 & 29 \\
+257 & 16 & 15 & 9 & 43 & 11 & 35 \\
+513 & 32 & 31 & 14 & 56 & 21 & 45 \\
+1,025 & 64 & 63 & 32 & 79 & 40 & 65 \\
+2,049 & 128 & 127 & 68 & 120 & 77 & 104 \\
+4,097 & 256 & 255 & 141 & 198 & 151 & 178 \\
+8,193 & 512 & 511 & 288 & 350 & 299 & 327 \\
+16,385 & 1,024 & 1,023 & 581 & 648 & 593 & 622 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Here $a=1/4$, $b=1/2$ and $r=\lfloor L/4\rfloor $. The
+last four columns show index bits. Each pair gives lower and upper endpoints at the same length. The
+refined interval retains the better original endpoint if the new argument is weaker.\par
+\end{table}
+
+We use lengths $2^{s}+1$ for $5\leq s\leq 14$ to prevent exact alignment. In each comparison the coarse
+and refined bounds refer to the same problem. Both rounded arguments applied at every length in the
+table. At 33 they left the original interval unchanged. At the other nine lengths at least one endpoint
+improved. For 16,385 sites the difference between the endpoints fell from 67 bits to 29. Comparing these
+endpoints to the aligned table at length 16,384 would change the object being bounded.
+
+\RecordSubsection{A.8   Independent checks on the ingredients}
+
+For the sign calculation the audit enumerates nonconstant multisets of lengths two through nine on the
+integers zero to four, with minimum zero. It subtracts the exact mean and tries every nonempty proper
+sample size. This gives 8,544 multiset and size combinations and 372,228 actual subset sums. The
+enumerated second and fourth moments agreed with (A3) and (A4). The sign probability met the stated lower
+bound in all cases. Toy checks include a vanishing block, independent samples and duplicated scores.
+
+For the geometry the audit computes the two corrected means and both endpoints of each coordinate map.
+For the lower count it checks the hypergeometric probability in two ways by exchanging the fixed and
+random sets. The table extraction adds a summation in increasing overlap order and verifies the index
+rounding. Both independent traversals gave the same sorted bytes, with 3.083 and 3.141 seconds of
+computation in the original check \cite{shift}. None of these counts resolves the optimal coefficient
+between the two sides of (A1).
+
+\RecordSubsection{A.9   Further question}
+
+Does a list achieving the low-overlap probability scale already suffice to place each target inside the
+hull, or does enclosing it require substantially more incident rows? A positive answer to the first
+question would have to coordinate the mixtures used for different targets. A converse increasing the
+lower exponent of $L$ must control more than a single overlap test.
+
+\hypertarget{reader34}{}%
+\hypertarget{reader35}{}%
+\hypertarget{reader36}{}

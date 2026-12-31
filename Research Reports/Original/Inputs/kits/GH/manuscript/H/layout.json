@@ -1,0 +1,592 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 407,
+   "remaining": 101.4
+  },
+  {
+   "page": 2,
+   "section": "1   Local decisions",
+   "words": 389,
+   "remaining": 53.1
+  },
+  {
+   "page": 3,
+   "section": "1.1   Main results",
+   "words": 366,
+   "remaining": 86.9
+  },
+  {
+   "page": 4,
+   "section": "1.2   Proof strategy",
+   "words": 500,
+   "remaining": 74.5
+  },
+  {
+   "page": 5,
+   "section": "2   Related work",
+   "words": 477,
+   "remaining": 81.2
+  },
+  {
+   "page": 6,
+   "section": "2.2   Separation of multisets",
+   "words": 464,
+   "remaining": 82.9
+  },
+  {
+   "page": 7,
+   "section": "2.3   Sensitivity and parity",
+   "words": 463,
+   "remaining": 83.4
+  },
+  {
+   "page": 8,
+   "section": "2.4   Attribution and boundaries",
+   "words": 466,
+   "remaining": 100.8
+  },
+  {
+   "page": 9,
+   "section": "3   Protocol",
+   "words": 433,
+   "remaining": 87.1
+  },
+  {
+   "page": 10,
+   "section": "3.3   The padded limit",
+   "words": 465,
+   "remaining": 85.2
+  },
+  {
+   "page": 11,
+   "section": "3.4   Decision criteria",
+   "words": 436,
+   "remaining": 88.0
+  },
+  {
+   "page": 12,
+   "section": "3.5   Records",
+   "words": 393,
+   "remaining": 61.3
+  },
+  {
+   "page": 13,
+   "section": "3.6   Reduction to frequencies",
+   "words": 446,
+   "remaining": 85.0
+  },
+  {
+   "page": 14,
+   "section": "4   A general power law",
+   "words": 448,
+   "remaining": 98.2
+  },
+  {
+   "page": 15,
+   "section": "4.2   Threshold degree",
+   "words": 452,
+   "remaining": 91.0
+  },
+  {
+   "page": 16,
+   "section": "4.3   Attainability",
+   "words": 434,
+   "remaining": 86.7
+  },
+  {
+   "page": 17,
+   "section": "4.4   A finite alternative",
+   "words": 444,
+   "remaining": 86.1
+  },
+  {
+   "page": 18,
+   "section": "4.5   The cost of an absent reference",
+   "words": 241,
+   "remaining": 98.5
+  },
+  {
+   "page": 19,
+   "section": "4.6   Degree checks",
+   "words": 283,
+   "remaining": 84.8
+  },
+  {
+   "page": 20,
+   "section": "4.7   Empty records",
+   "words": 479,
+   "remaining": 99.0
+  },
+  {
+   "page": 21,
+   "section": "4.8   Smoothness classes",
+   "words": 461,
+   "remaining": 84.3
+  },
+  {
+   "page": 22,
+   "section": "4.9   The Lipschitz case",
+   "words": 513,
+   "remaining": 62.1
+  },
+  {
+   "page": 23,
+   "section": "5   Two exchange exponents",
+   "words": 455,
+   "remaining": 90.4
+  },
+  {
+   "page": 24,
+   "section": "5.2   Alternating exchanges",
+   "words": 296,
+   "remaining": 95.9
+  },
+  {
+   "page": 25,
+   "section": "5.3   The role of the records",
+   "words": 390,
+   "remaining": 84.0
+  },
+  {
+   "page": 26,
+   "section": "5.4   Cancellation",
+   "words": 446,
+   "remaining": 101.4
+  },
+  {
+   "page": 27,
+   "section": "5.5   A complete four-trade example",
+   "words": 471,
+   "remaining": 82.3
+  },
+  {
+   "page": 28,
+   "section": "6   Two trades per power",
+   "words": 469,
+   "remaining": 83.8
+  },
+  {
+   "page": 29,
+   "section": "6.2   The second exchange",
+   "words": 250,
+   "remaining": 84.0
+  },
+  {
+   "page": 30,
+   "section": "6.3   Invariant proof",
+   "words": 455,
+   "remaining": 84.9
+  },
+  {
+   "page": 31,
+   "section": "6.4   Examples of two trades",
+   "words": 402,
+   "remaining": 79.7
+  },
+  {
+   "page": 32,
+   "section": "6.5   Exact constants",
+   "words": 361,
+   "remaining": 66.6
+  },
+  {
+   "page": 33,
+   "section": "6.6   Counting all histories",
+   "words": 322,
+   "remaining": 79.0
+  },
+  {
+   "page": 34,
+   "section": "6.7   What the finite tests can detect",
+   "words": 511,
+   "remaining": 81.9
+  },
+  {
+   "page": 35,
+   "section": "7   Fixed activations",
+   "words": 493,
+   "remaining": 78.2
+  },
+  {
+   "page": 36,
+   "section": "7.2   Exact derivatives",
+   "words": 465,
+   "remaining": 87.2
+  },
+  {
+   "page": 37,
+   "section": "7.3   Composition",
+   "words": 481,
+   "remaining": 82.4
+  },
+  {
+   "page": 38,
+   "section": "7.4   A piecewise linear protocol",
+   "words": 377,
+   "remaining": 95.7
+  },
+  {
+   "page": 39,
+   "section": "7.5   Reading a scaled digit",
+   "words": 280,
+   "remaining": 90.7
+  },
+  {
+   "page": 40,
+   "section": "7.6   Completing the update",
+   "words": 470,
+   "remaining": 82.8
+  },
+  {
+   "page": 41,
+   "section": "8   A neural comparison",
+   "words": 388,
+   "remaining": 95.2
+  },
+  {
+   "page": 42,
+   "section": "8.2   Tied gates",
+   "words": 399,
+   "remaining": 95.5
+  },
+  {
+   "page": 43,
+   "section": "8.3   A generic effect",
+   "words": 471,
+   "remaining": 79.4
+  },
+  {
+   "page": 44,
+   "section": "8.4   Constructing witnesses",
+   "words": 404,
+   "remaining": 95.5
+  },
+  {
+   "page": 45,
+   "section": "8.5   A derivative experiment",
+   "words": 441,
+   "remaining": 94.8
+  },
+  {
+   "page": 46,
+   "section": "8.6   Cancelling in sequence",
+   "words": 397,
+   "remaining": 94.2
+  },
+  {
+   "page": 47,
+   "section": "8.7   A finite witness",
+   "words": 472,
+   "remaining": 89.5
+  },
+  {
+   "page": 48,
+   "section": "8.8   An exact check",
+   "words": 294,
+   "remaining": 74.9
+  },
+  {
+   "page": 49,
+   "section": "9   Experimental design",
+   "words": 458,
+   "remaining": 88.1
+  },
+  {
+   "page": 50,
+   "section": "9.2   Training",
+   "words": 530,
+   "remaining": 76.4
+  },
+  {
+   "page": 51,
+   "section": "9.3   Matched histories",
+   "words": 478,
+   "remaining": 82.4
+  },
+  {
+   "page": 52,
+   "section": "9.4   Extracting coefficients",
+   "words": 403,
+   "remaining": 102.7
+  },
+  {
+   "page": 53,
+   "section": "9.5   Validated arithmetic",
+   "words": 474,
+   "remaining": 81.9
+  },
+  {
+   "page": 54,
+   "section": "9.6   Numerical controls",
+   "words": 425,
+   "remaining": 86.8
+  },
+  {
+   "page": 55,
+   "section": "9.7   Finite simulation",
+   "words": 459,
+   "remaining": 89.5
+  },
+  {
+   "page": 56,
+   "section": "9.8   Beyond a finite grid",
+   "words": 467,
+   "remaining": 82.8
+  },
+  {
+   "page": 57,
+   "section": "9.9   An enclosure test",
+   "words": 504,
+   "remaining": 82.0
+  },
+  {
+   "page": 58,
+   "section": "10   Development results",
+   "words": 362,
+   "remaining": 89.8
+  },
+  {
+   "page": 59,
+   "section": "10.2   New starts",
+   "words": 150,
+   "remaining": 78.1
+  },
+  {
+   "page": 60,
+   "section": "10.3   Coefficient sizes",
+   "words": 346,
+   "remaining": 76.2
+  },
+  {
+   "page": 61,
+   "section": "10.3   Individual comparisons",
+   "words": 219,
+   "remaining": 95.4
+  },
+  {
+   "page": 62,
+   "section": "10.4   Decisions",
+   "words": 287,
+   "remaining": 79.3
+  },
+  {
+   "page": 63,
+   "section": "10.4   Opposite signs",
+   "words": 356,
+   "remaining": 79.2
+  },
+  {
+   "page": 64,
+   "section": "10.5   Changing population",
+   "words": 224,
+   "remaining": 78.4
+  },
+  {
+   "page": 65,
+   "section": "10.5   The two successful fits",
+   "words": 207,
+   "remaining": 95.7
+  },
+  {
+   "page": 66,
+   "section": "10.6   Uniform bounds",
+   "words": 329,
+   "remaining": 76.3
+  },
+  {
+   "page": 67,
+   "section": "10.7   A direction hidden by accuracy",
+   "words": 381,
+   "remaining": 85.4
+  },
+  {
+   "page": 68,
+   "section": "10.7   Integer verification",
+   "words": 498,
+   "remaining": 60.9
+  },
+  {
+   "page": 69,
+   "section": "10.7   A second enclosure",
+   "words": 509,
+   "remaining": 85.2
+  },
+  {
+   "page": 70,
+   "section": "10.7   Nonlinearities and refinement",
+   "words": 448,
+   "remaining": 87.2
+  },
+  {
+   "page": 71,
+   "section": "10.7   Two reversals",
+   "words": 300,
+   "remaining": 105.7
+  },
+  {
+   "page": 72,
+   "section": "10.7   Evidence for the integer bands",
+   "words": 364,
+   "remaining": 44.2
+  },
+  {
+   "page": 73,
+   "section": "10.8   Finite precision",
+   "words": 302,
+   "remaining": 93.2
+  },
+  {
+   "page": 74,
+   "section": "10.8   Numerical audits",
+   "words": 484,
+   "remaining": 87.9
+  },
+  {
+   "page": 75,
+   "section": "11   What the exponent measures",
+   "words": 478,
+   "remaining": 103.6
+  },
+  {
+   "page": 76,
+   "section": "11.2   Measurement error",
+   "words": 478,
+   "remaining": 82.0
+  },
+  {
+   "page": 77,
+   "section": "11.4   Generality and limits",
+   "words": 456,
+   "remaining": 91.4
+  },
+  {
+   "page": 78,
+   "section": "12   Conclusions",
+   "words": 453,
+   "remaining": 81.1
+  },
+  {
+   "page": 79,
+   "section": "13   Data and code",
+   "words": 420,
+   "remaining": 91.2
+  },
+  {
+   "page": 80,
+   "section": "13.2   Rebuilding the networks",
+   "words": 431,
+   "remaining": 81.8
+  },
+  {
+   "page": 81,
+   "section": "13.3   An unrestricted rival",
+   "words": 470,
+   "remaining": 89.0
+  },
+  {
+   "page": 82,
+   "section": "13.4   Resource use",
+   "words": 469,
+   "remaining": 87.9
+  },
+  {
+   "page": 83,
+   "section": "13.5   Reporting limits",
+   "words": 393,
+   "remaining": 94.5
+  },
+  {
+   "page": 84,
+   "section": "References   1–11",
+   "words": 4,
+   "remaining": 94.7
+  },
+  {
+   "page": 85,
+   "section": "References   12–22",
+   "words": 5,
+   "remaining": 93.8
+  },
+  {
+   "page": 86,
+   "section": "References   23–33",
+   "words": 5,
+   "remaining": 91.2
+  },
+  {
+   "page": 87,
+   "section": "References   34–44",
+   "words": 5,
+   "remaining": 93.8
+  },
+  {
+   "page": 88,
+   "section": "References   45–54",
+   "words": 5,
+   "remaining": 98.3
+  }
+ ],
+ "references": {
+  "li": 1,
+  "comm": 2,
+  "yeh": 3,
+  "scan": 4,
+  "deep": 5,
+  "wag": 6,
+  "wags": 7,
+  "xu": 8,
+  "cardinal": 9,
+  "amir": 10,
+  "dym": 11,
+  "hahn": 12,
+  "chia": 13,
+  "attention": 14,
+  "hahn2": 15,
+  "kover": 16,
+  "book": 17,
+  "bruck": 18,
+  "hsu": 19,
+  "raj": 20,
+  "viz": 21,
+  "tay": 22,
+  "fly": 23,
+  "mass": 24,
+  "smooth": 25,
+  "pin": 26,
+  "ink": 27,
+  "noise": 28,
+  "mid": 29,
+  "ray": 30,
+  "reed": 31,
+  "minimum": 32,
+  "hornD": 33,
+  "hork": 34,
+  "ridge": 35,
+  "deut": 36,
+  "herm": 37,
+  "cho": 38,
+  "torch": 39,
+  "mit": 40,
+  "first": 41,
+  "adam": 42,
+  "ad": 43,
+  "tuck": 44,
+  "fade": 45,
+  "turn": 46,
+  "mtm": 47,
+  "rump": 48,
+  "veri": 49,
+  "mark": 50,
+  "rare": 51,
+  "priorities": 52,
+  "repeated": 53,
+  "turnfinal": 54
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

@@ -1,0 +1,80 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 112" width="960" height="227">
+<title>Figure 2</title><desc>Limiting mass at each integer displacement N−k for three values of k. Each panel has half its mass to the left of zero. Only the central range is shown.</desc>
+<text x="1" y="11" font-size="10.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">k = 1</text>
+<text x="143" y="11" font-size="9.15" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">mean  0.693</text>
+<rect x="42.1" y="23" width="12.8" height="66" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<line x1="1" y1="89" x2="143" y2="89" fill="none" stroke="#465D68" stroke-width="0.7"/>
+<line x1="40.6" y1="89" x2="40.6" y2="26.3" fill="none" stroke="#135E5D" stroke-width="1.35"/>
+<circle cx="40.6" cy="26.3" r="2.35" fill="#135E5D" stroke="#135E5D" stroke-width="1"/>
+<line x1="56.4" y1="89" x2="56.4" y2="45.5397" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="56.4" cy="45.5397" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="72.2" y1="89" x2="72.2" y2="73.9378" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="72.2" cy="73.9378" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="88" y1="89" x2="88" y2="85.5199" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="88" cy="85.5199" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="103.8" y1="89" x2="103.8" y2="88.3969" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="103.8" cy="88.3969" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="119.6" y1="89" x2="119.6" y2="88.9164" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="119.6" cy="88.9164" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="135.4" y1="89" x2="135.4" y2="88.9903" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="135.4" cy="88.9903" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<text x="9" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">−3</text>
+<text x="40.6" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">−1</text>
+<text x="56.4" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="88" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="135.4" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="150" y1="102" x2="150" y2="7" fill="none" stroke="#B5C7CC" stroke-width="0.6"/>
+<text x="158" y="11" font-size="10.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">k = 2</text>
+<text x="300" y="11" font-size="9.15" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">mean  1.678</text>
+<rect x="199.1" y="23" width="12.8" height="66" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<line x1="158" y1="89" x2="300" y2="89" fill="none" stroke="#465D68" stroke-width="0.7"/>
+<line x1="181.8" y1="89" x2="181.8" y2="65.59" fill="none" stroke="#135E5D" stroke-width="1.35"/>
+<circle cx="181.8" cy="65.59" r="2.35" fill="#135E5D" stroke="#135E5D" stroke-width="1"/>
+<line x1="197.6" y1="89" x2="197.6" y2="49.71" fill="none" stroke="#135E5D" stroke-width="1.35"/>
+<circle cx="197.6" cy="49.71" r="2.35" fill="#135E5D" stroke="#135E5D" stroke-width="1"/>
+<line x1="213.4" y1="89" x2="213.4" y2="56.0288" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="213.4" cy="56.0288" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="229.2" y1="89" x2="229.2" y2="70.5543" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="229.2" cy="70.5543" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="245" y1="89" x2="245" y2="81.2604" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="245" cy="81.2604" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="260.8" y1="89" x2="260.8" y2="86.4021" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="260.8" cy="86.4021" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="276.6" y1="89" x2="276.6" y2="88.2733" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="276.6" cy="88.2733" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="292.4" y1="89" x2="292.4" y2="88.8258" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="292.4" cy="88.8258" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<text x="166" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">−3</text>
+<text x="197.6" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">−1</text>
+<text x="213.4" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="245" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="292.4" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">5</text>
+<line x1="307" y1="102" x2="307" y2="7" fill="none" stroke="#B5C7CC" stroke-width="0.6"/>
+<text x="315" y="11" font-size="10.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">k = 3</text>
+<text x="457" y="11" font-size="9.15" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">mean  2.674</text>
+<rect x="356.1" y="23" width="12.8" height="66" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<line x1="315" y1="89" x2="457" y2="89" fill="none" stroke="#465D68" stroke-width="0.7"/>
+<line x1="323" y1="89" x2="323" y2="80.351" fill="none" stroke="#135E5D" stroke-width="1.35"/>
+<circle cx="323" cy="80.351" r="2.35" fill="#135E5D" stroke="#135E5D" stroke-width="1"/>
+<line x1="338.8" y1="89" x2="338.8" y2="65.8719" fill="none" stroke="#135E5D" stroke-width="1.35"/>
+<circle cx="338.8" cy="65.8719" r="2.35" fill="#135E5D" stroke="#135E5D" stroke-width="1"/>
+<line x1="354.6" y1="89" x2="354.6" y2="58.0771" fill="none" stroke="#135E5D" stroke-width="1.35"/>
+<circle cx="354.6" cy="58.0771" r="2.35" fill="#135E5D" stroke="#135E5D" stroke-width="1"/>
+<line x1="370.4" y1="89" x2="370.4" y2="61.4368" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="370.4" cy="61.4368" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="386.2" y1="89" x2="386.2" y2="70.5736" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="386.2" cy="70.5736" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="402" y1="89" x2="402" y2="79.1453" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="402" cy="79.1453" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="417.8" y1="89" x2="417.8" y2="84.608" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="417.8" cy="84.608" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="433.6" y1="89" x2="433.6" y2="87.3222" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="433.6" cy="87.3222" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="449.4" y1="89" x2="449.4" y2="88.4392" fill="none" stroke="#A04622" stroke-width="1.35"/>
+<circle cx="449.4" cy="88.4392" r="2.35" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<text x="323" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">−3</text>
+<text x="354.6" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">−1</text>
+<text x="370.4" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="402" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">2</text>
+<text x="449.4" y="102" font-size="8.8" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">5</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 170" width="960" height="344">
+<title>Figure 3</title><desc>Two reductions in the hard case. At fixed split data increase the alphabet parameter. For its derivative, decrease a different parameter to the smallest feasible value. The last step checks two formal points of an affine function. The diagram shows the order of argument.</desc>
+<rect x="0" y="5" width="33" height="36" fill="#135E5D" stroke="none" stroke-width="1"/>
+<text x="16.5" y="26.3" font-size="10.35" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">01</text>
+<line x1="16.5" y1="41" x2="16.5" y2="58" fill="none" stroke="#465D68" stroke-width="0.9"/>
+<text x="46" y="26.5" font-size="10.7" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Change L</text>
+<text x="142" y="19" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">From Δ up to log Q</text>
+<text x="142" y="35" font-size="10.3" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Bound the derivative below.</text>
+<line x1="41" y1="49" x2="465.2756" y2="49" fill="none" stroke="#B5C7CC" stroke-width="0.65"/>
+<rect x="0" y="58" width="33" height="36" fill="#135E5D" stroke="none" stroke-width="1"/>
+<text x="16.5" y="79.3" font-size="10.35" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">02</text>
+<line x1="16.5" y1="94" x2="16.5" y2="111" fill="none" stroke="#465D68" stroke-width="0.9"/>
+<text x="46" y="79.5" font-size="10.7" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Change c</text>
+<text x="142" y="72" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Back to the endpoint</text>
+<text x="142" y="88" font-size="10.3" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Reduce to the smallest c.</text>
+<line x1="41" y1="102" x2="465.2756" y2="102" fill="none" stroke="#B5C7CC" stroke-width="0.65"/>
+<rect x="0" y="111" width="33" height="36" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="16.5" y="132.3" font-size="10.35" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">03</text>
+<text x="46" y="132.5" font-size="10.7" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Change w</text>
+<text x="142" y="125" font-size="10.4" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Two affine endpoints</text>
+<text x="142" y="141" font-size="10.3" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Interpolate to w = s.</text>
+<line x1="382.2756" y1="23" x2="458.2756" y2="23" fill="none" stroke="#112834" stroke-width="1.1"/>
+<circle cx="382.2756" cy="23" r="3.3" fill="#135E5D" stroke="none" stroke-width="1"/>
+<circle cx="458.2756" cy="23" r="3.3" fill="#135E5D" stroke="none" stroke-width="1"/>
+<line x1="424.2756" y1="23" x2="416.2756" y2="27" fill="none" stroke="#112834" stroke-width="1.25"/>
+<line x1="424.2756" y1="23" x2="416.2756" y2="19" fill="none" stroke="#112834" stroke-width="1.25"/>
+<line x1="382.2756" y1="76" x2="458.2756" y2="76" fill="none" stroke="#112834" stroke-width="1.1"/>
+<circle cx="382.2756" cy="76" r="3.3" fill="#135E5D" stroke="none" stroke-width="1"/>
+<circle cx="458.2756" cy="76" r="3.3" fill="#135E5D" stroke="none" stroke-width="1"/>
+<line x1="416.2756" y1="76" x2="424.2756" y2="80" fill="none" stroke="#112834" stroke-width="1.25"/>
+<line x1="416.2756" y1="76" x2="424.2756" y2="72" fill="none" stroke="#112834" stroke-width="1.25"/>
+<line x1="382.2756" y1="129" x2="458.2756" y2="129" fill="none" stroke="#112834" stroke-width="1.1"/>
+<circle cx="382.2756" cy="129" r="3.3" fill="#135E5D" stroke="none" stroke-width="1"/>
+<circle cx="458.2756" cy="129" r="3.3" fill="#135E5D" stroke="none" stroke-width="1"/>
+<circle cx="420.2756" cy="129" r="3.3" fill="#A04622" stroke="none" stroke-width="1"/>
+<text x="382.2756" y="145" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">m</text>
+<text x="420.2756" y="145" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">s</text>
+<text x="458.2756" y="145" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">r₀</text>
+</svg>

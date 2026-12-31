@@ -1,0 +1,264 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 437,
+   "remaining": 88.7
+  },
+  {
+   "page": 2,
+   "section": "1   A word with two marked positions",
+   "words": 377,
+   "remaining": 87.5
+  },
+  {
+   "page": 3,
+   "section": "2   The read and the write",
+   "words": 536,
+   "remaining": 34.9
+  },
+  {
+   "page": 4,
+   "section": "3   Sharp boundaries",
+   "words": 254,
+   "remaining": 61.8
+  },
+  {
+   "page": 5,
+   "section": "3   The equality constraint",
+   "words": 508,
+   "remaining": 18.8
+  },
+  {
+   "page": 6,
+   "section": "4   The row-count problem",
+   "words": 447,
+   "remaining": 46.8
+  },
+  {
+   "page": 7,
+   "section": "4   A sharp linear construction",
+   "words": 302,
+   "remaining": 63.3
+  },
+  {
+   "page": 8,
+   "section": "4   Exact small banks",
+   "words": 375,
+   "remaining": 50.4
+  },
+  {
+   "page": 9,
+   "section": "5   A bound for small banks",
+   "words": 500,
+   "remaining": 45.5
+  },
+  {
+   "page": 10,
+   "section": "6   Exact row exponent",
+   "words": 465,
+   "remaining": 75.4
+  },
+  {
+   "page": 11,
+   "section": "6   Information lower bound",
+   "words": 455,
+   "remaining": 60.4
+  },
+  {
+   "page": 12,
+   "section": "6   A stable converse",
+   "words": 510,
+   "remaining": 21.5
+  },
+  {
+   "page": 13,
+   "section": "6   Constructing an exact cover",
+   "words": 476,
+   "remaining": 51.2
+  },
+  {
+   "page": 14,
+   "section": "6   One list for every subset",
+   "words": 471,
+   "remaining": 81.8
+  },
+  {
+   "page": 15,
+   "section": "7   Sharper bounds at finite lengths",
+   "words": 350,
+   "remaining": 146.3
+  },
+  {
+   "page": 16,
+   "section": "7   A count for fractional rows",
+   "words": 420,
+   "remaining": 73.0
+  },
+  {
+   "page": 17,
+   "section": "7   Simultaneous coverage",
+   "words": 381,
+   "remaining": 38.6
+  },
+  {
+   "page": 18,
+   "section": "7   Index lengths",
+   "words": 232,
+   "remaining": 92.6
+  },
+  {
+   "page": 19,
+   "section": "7   Reading the finite bounds",
+   "words": 277,
+   "remaining": 116.4
+  },
+  {
+   "page": 20,
+   "section": "8   Arbitrary dictionaries",
+   "words": 509,
+   "remaining": 58.7
+  },
+  {
+   "page": 21,
+   "section": "8   Supporting comparisons",
+   "words": 494,
+   "remaining": 94.6
+  },
+  {
+   "page": 22,
+   "section": "8   Attainment and the row budget",
+   "words": 434,
+   "remaining": 90.6
+  },
+  {
+   "page": 23,
+   "section": "9   Exhaustion of small dictionaries",
+   "words": 347,
+   "remaining": 77.8
+  },
+  {
+   "page": 24,
+   "section": "9   Independent formulations",
+   "words": 354,
+   "remaining": 103.5
+  },
+  {
+   "page": 25,
+   "section": "9   Row limits and certificates",
+   "words": 311,
+   "remaining": 92.3
+  },
+  {
+   "page": 26,
+   "section": "10   Comparison with prior work",
+   "words": 469,
+   "remaining": 82.0
+  },
+  {
+   "page": 27,
+   "section": "10   Related coding and sampling models",
+   "words": 452,
+   "remaining": 129.2
+  },
+  {
+   "page": 28,
+   "section": "11   Reproduction and disclosures",
+   "words": 401,
+   "remaining": 91.8
+  },
+  {
+   "page": 29,
+   "section": "Appendix   No divisibility assumption",
+   "words": 434,
+   "remaining": 84.5
+  },
+  {
+   "page": 30,
+   "section": "Appendix   A uniform halfspace estimate",
+   "words": 420,
+   "remaining": 61.0
+  },
+  {
+   "page": 31,
+   "section": "Appendix   Proof of the rounded bounds",
+   "words": 380,
+   "remaining": 70.0
+  },
+  {
+   "page": 32,
+   "section": "Appendix   Restoring the exact mean",
+   "words": 340,
+   "remaining": 81.9
+  },
+  {
+   "page": 33,
+   "section": "Appendix   Checking the extension",
+   "words": 325,
+   "remaining": 26.8
+  },
+  {
+   "page": 34,
+   "section": "References    1–13",
+   "words": 4,
+   "remaining": 62.4
+  },
+  {
+   "page": 35,
+   "section": "References    14–26",
+   "words": 5,
+   "remaining": 49.2
+  },
+  {
+   "page": 36,
+   "section": "References    27–38",
+   "words": 5,
+   "remaining": 98.1
+  }
+ ],
+ "references": {
+  "wei": 1,
+  "goyal": 2,
+  "ntm": 3,
+  "sion": 4,
+  "cr": 5,
+  "plan": 6,
+  "lipton": 7,
+  "alt": 8,
+  "hoef": 9,
+  "cover": 10,
+  "csis": 11,
+  "sauer": 12,
+  "epsnet": 13,
+  "rsl": 14,
+  "cap": 15,
+  "hlo": 16,
+  "green": 17,
+  "rainbow": 18,
+  "newproof": 19,
+  "apple": 20,
+  "bland": 21,
+  "yann": 22,
+  "hypers": 23,
+  "bssmf": 24,
+  "tr": 25,
+  "lovasz": 26,
+  "shift": 27,
+  "rac": 28,
+  "hurl": 29,
+  "guoli": 30,
+  "cuff": 31,
+  "dfm": 32,
+  "ggm": 33,
+  "kai": 34,
+  "atom": 35,
+  "tilt": 36,
+  "odd": 37,
+  "wen": 38
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

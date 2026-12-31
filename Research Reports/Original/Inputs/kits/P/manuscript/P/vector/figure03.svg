@@ -1,0 +1,311 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 188" width="960" height="381">
+<title>Figure 3</title><desc>Actual stopped replies for the two histories in Figure 1. Each row measures 23 independent restarts from the same post-answer state. A column always supplies the same station identity. Highlighting indicates the true origin of the second trip.</desc>
+<text x="0" y="11" font-size="9" text-anchor="start" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">Supplied</text>
+<text x="89.419" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">A</text>
+<text x="106.2571" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">B</text>
+<text x="123.0952" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">C</text>
+<text x="139.9332" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">D</text>
+<text x="156.7713" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">E</text>
+<text x="173.6094" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">F</text>
+<text x="190.4474" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">G</text>
+<text x="207.2855" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">H</text>
+<text x="224.1236" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">I</text>
+<text x="240.9617" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">J</text>
+<text x="257.7997" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">K</text>
+<text x="274.6378" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">L</text>
+<text x="291.4759" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">M</text>
+<text x="308.3139" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">N</text>
+<text x="325.152" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">O</text>
+<text x="341.9901" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">P</text>
+<text x="358.8281" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">Q</text>
+<text x="375.6662" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">R</text>
+<text x="392.5043" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">S</text>
+<text x="409.3423" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">T</text>
+<text x="426.1804" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">U</text>
+<text x="443.0185" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">V</text>
+<text x="459.8566" y="11" font-size="9" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">W</text>
+<line x1="0" y1="19" x2="468.2756" y2="19" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="0" y="36" font-size="9.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Trace 1</text>
+<rect x="81.2" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="89.419" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="98.0381" y="24" width="16.3681" height="18" fill="#095D78" stroke="none" stroke-width="1"/>
+<text x="106.2571" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="114.8761" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="123.0952" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="131.7142" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="139.9332" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="148.5523" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="156.7713" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="165.3903" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="173.6094" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="182.2284" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="190.4474" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="199.0665" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="207.2855" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="215.9046" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="224.1236" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="232.7426" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="240.9617" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="249.5807" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="257.7997" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="266.4188" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="274.6378" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="283.2568" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="291.4759" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="300.0949" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="308.3139" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="316.933" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="325.152" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="333.771" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="341.9901" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="350.6091" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="358.8281" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="367.4472" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="375.6662" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="384.2852" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="392.5043" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="401.1233" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="409.3423" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="417.9614" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="426.1804" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="434.7995" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="443.0185" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="451.6375" y="24" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="459.8566" y="36.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<text x="0" y="55" font-size="9.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Trace 2</text>
+<rect x="81.2" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="89.419" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="98.0381" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="106.2571" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="114.8761" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="123.0952" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="131.7142" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="139.9332" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="148.5523" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="156.7713" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="165.3903" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="173.6094" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="182.2284" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="190.4474" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="199.0665" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="207.2855" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="215.9046" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="224.1236" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="232.7426" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="240.9617" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="249.5807" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="257.7997" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="266.4188" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="274.6378" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="283.2568" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="291.4759" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="300.0949" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="308.3139" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="316.933" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="325.152" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="333.771" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="341.9901" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="350.6091" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="358.8281" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="367.4472" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="375.6662" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="384.2852" y="43" width="16.3681" height="18" fill="#095D78" stroke="none" stroke-width="1"/>
+<text x="392.5043" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="401.1233" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="409.3423" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="417.9614" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="426.1804" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="434.7995" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="443.0185" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="451.6375" y="43" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="459.8566" y="55.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<text x="0" y="83" font-size="9.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Text 1</text>
+<rect x="81.2" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="89.419" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="98.0381" y="71" width="16.3681" height="18" fill="#095D78" stroke="none" stroke-width="1"/>
+<text x="106.2571" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="114.8761" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="123.0952" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="131.7142" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="139.9332" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="148.5523" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="156.7713" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="165.3903" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="173.6094" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="182.2284" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="190.4474" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="199.0665" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="207.2855" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="215.9046" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="224.1236" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="232.7426" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="240.9617" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="249.5807" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="257.7997" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="266.4188" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="274.6378" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="283.2568" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="291.4759" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="300.0949" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="308.3139" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Q</text>
+<rect x="316.933" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="325.152" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="333.771" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="341.9901" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="350.6091" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="358.8281" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="367.4472" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="375.6662" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="384.2852" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="392.5043" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="401.1233" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="409.3423" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="417.9614" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="426.1804" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="434.7995" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="443.0185" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="451.6375" y="71" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="459.8566" y="83.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<text x="0" y="102" font-size="9.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Text 2</text>
+<rect x="81.2" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="89.419" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="98.0381" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="106.2571" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="114.8761" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="123.0952" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="131.7142" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="139.9332" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="148.5523" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="156.7713" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="165.3903" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="173.6094" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="182.2284" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="190.4474" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="199.0665" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="207.2855" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">G</text>
+<rect x="215.9046" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="224.1236" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="232.7426" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="240.9617" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="249.5807" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="257.7997" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="266.4188" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="274.6378" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="283.2568" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="291.4759" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="300.0949" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="308.3139" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Q</text>
+<rect x="316.933" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="325.152" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="333.771" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="341.9901" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="350.6091" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="358.8281" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="367.4472" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="375.6662" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="384.2852" y="90" width="16.3681" height="18" fill="#095D78" stroke="none" stroke-width="1"/>
+<text x="392.5043" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="401.1233" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="409.3423" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="417.9614" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="426.1804" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Q</text>
+<rect x="434.7995" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="443.0185" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="451.6375" y="90" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="459.8566" y="102.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<text x="0" y="130" font-size="9.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Clear 1</text>
+<rect x="81.2" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="89.419" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">G</text>
+<rect x="98.0381" y="118" width="16.3681" height="18" fill="#095D78" stroke="none" stroke-width="1"/>
+<text x="106.2571" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">C</text>
+<rect x="114.8761" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="123.0952" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">L</text>
+<rect x="131.7142" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="139.9332" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">R</text>
+<rect x="148.5523" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="156.7713" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">U</text>
+<rect x="165.3903" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="173.6094" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="182.2284" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="190.4474" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Q</text>
+<rect x="199.0665" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="207.2855" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">N</text>
+<rect x="215.9046" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="224.1236" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">F</text>
+<rect x="232.7426" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="240.9617" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">M</text>
+<rect x="249.5807" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="257.7997" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">E</text>
+<rect x="266.4188" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="274.6378" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">G</text>
+<rect x="283.2568" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="291.4759" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">O</text>
+<rect x="300.0949" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="308.3139" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">I</text>
+<rect x="316.933" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="325.152" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">E</text>
+<rect x="333.771" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="341.9901" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">W</text>
+<rect x="350.6091" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="358.8281" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">B</text>
+<rect x="367.4472" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="375.6662" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="384.2852" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="392.5043" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">T</text>
+<rect x="401.1233" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="409.3423" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">H</text>
+<rect x="417.9614" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="426.1804" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">S</text>
+<rect x="434.7995" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="443.0185" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">M</text>
+<rect x="451.6375" y="118" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="459.8566" y="130.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">V</text>
+<text x="0" y="149" font-size="9.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Clear 2</text>
+<rect x="81.2" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="89.419" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">G</text>
+<rect x="98.0381" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="106.2571" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">C</text>
+<rect x="114.8761" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="123.0952" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">L</text>
+<rect x="131.7142" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="139.9332" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">R</text>
+<rect x="148.5523" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="156.7713" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">U</text>
+<rect x="165.3903" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="173.6094" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D</text>
+<rect x="182.2284" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="190.4474" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Q</text>
+<rect x="199.0665" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="207.2855" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">N</text>
+<rect x="215.9046" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="224.1236" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">F</text>
+<rect x="232.7426" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="240.9617" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">M</text>
+<rect x="249.5807" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="257.7997" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">E</text>
+<rect x="266.4188" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="274.6378" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">G</text>
+<rect x="283.2568" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="291.4759" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">O</text>
+<rect x="300.0949" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="308.3139" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">I</text>
+<rect x="316.933" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="325.152" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">E</text>
+<rect x="333.771" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="341.9901" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">W</text>
+<rect x="350.6091" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="358.8281" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">B</text>
+<rect x="367.4472" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="375.6662" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">J</text>
+<rect x="384.2852" y="137" width="16.3681" height="18" fill="#095D78" stroke="none" stroke-width="1"/>
+<text x="392.5043" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">T</text>
+<rect x="401.1233" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="409.3423" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">H</text>
+<rect x="417.9614" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="426.1804" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">S</text>
+<rect x="434.7995" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="443.0185" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">M</text>
+<rect x="451.6375" y="137" width="16.3681" height="18" fill="#F0F3F5" stroke="none" stroke-width="1"/>
+<text x="459.8566" y="149.3" font-size="9.75" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">V</text>
+<text x="81" y="180" font-size="9.2" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Shaded cell in each row gives the actual intermediate station.</text>
+</svg>

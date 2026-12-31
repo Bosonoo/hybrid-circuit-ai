@@ -1,0 +1,2044 @@
+\begin{abstract}
+Two recurrent networks learn opposite answers in six rectangles of an addition table. Their training sets
+have identical two-way counts. At a query step we supply each network with complementary parts of two
+states from outside training. We enumerate every permitted common assignment of sources. Six of nine
+fitted pairs recovered all eight taught answers on at least one rectangle under every assignment. The
+prediction required all nine. A single additive score for the two sources cannot recover a complete
+rectangle. We derive the minimum number of successful pairs any such explanation must lose, using a
+weighted order problem. Across all nine fits a common explanation lost more successes than one allowed to
+change between assignments. The conflict survived removal of all complete occurrences. These are exact
+results on familiar questions under imposed interventions. Paired accuracy on new questions from the
+underlying rule remained poor.
+\end{abstract}
+\ReportKeywords{Interchange interventions, memorization, additive models, feedback arc sets}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/vswitch.pdf}
+\caption{One actual rectangle on table G. The two teaching versions assign opposite answers at all four locations. Neither teaching answer is the original rule output. Within either version the two taught symbols occur once each in both selected rows and both selected columns.}\label{fig:vswitch}
+\end{figure}
+
+\section{What would rule out a one-source explanation?}
+
+Consider two students who study the same set of questions. On the question at the top left of Figure 1
+one learns to answer 14, the other 8. Their instructors disagree on three other questions in just the
+right way that \textbf{any count made after discarding one of the three fields is identical}. Someone who
+retained only the counts of symbols for each row or each column could never tell the courses apart.
+
+Now remove the question. Give each student two fragments of their own internal state, taken from other
+questions that were never taught. One fragment comes from a question with the right row. The other comes
+from a question with the right column. If each student answers as originally taught, it is tempting to
+conclude that the fragments were combined to recover the association. One question cannot support that
+conclusion. A row-specific preference can explain the answer regardless of what came from the column.
+
+\subsection{The decisive observation}
+
+Ask all four questions with \textbf{the same sources reused} wherever a row or column recurs. Suppose the
+two students produce all eight taught answers. For the first, call the score of 14 minus that of 8 the
+preference. Its sign must be positive in the two diagonal positions and negative in the other positions.
+For the second student all signs reverse.
+
+If each preference were the sum of a term for its row fragment and a term for its column fragment,
+summing either diagonal would give exactly the same number. This rules out arbitrary separate additive
+scores, including schemes using only one of the fragments. A nonlinear two-key lookup remains possible.
+The test cannot tell whether the network stores such a table or evaluates an expression.
+
+We study small deterministic recurrent networks. A reader interested in the behavioral claim should start
+with the complete rectangles. A reader interested in the mathematics should also consider whether
+\textbf{one} additive account can cover many different sets of sources even if each set can be explained
+perfectly well on its own.
+
+\subsection{Why the earlier experiment could not settle the question}
+
+In previous work we permuted the entire list of taught labels, then changed only a small subset against
+an otherwise systematic background \cite{ftplan,ftout,rp}. In the latter test each version received
+exceptions at the same 23 locations. The two lists of exceptions agreed on how often each symbol was
+used. However, there was just one exceptional location in every row and every column.
+
+A rule that returned a fixed symbol whenever it saw the row source could therefore answer all 23
+exceptions correctly. It would do very poorly on the ordinary questions. The earlier analysis rightly
+included those questions, using the context around an exception to test separate scores
+\cite{cycle,cyout,pivout}. It could only ask that question on locations that happened to have the
+requisite neighbors.
+
+A separate replication \cite{newplan,results} recovered 8 to 13 of the 23 exceptions, in both versions,
+under \textbf{every} common source assignment. That range describes nine crossed comparisons. No fit or
+prediction from that study enters the measurements here. The result provides a reason to ask a more
+specific question, but does not answer it.
+
+\subsection{Timing of the claims}
+
+The new four-corner design and primary prediction were deposited in the public repository before the new
+tables were drawn, during that replication and before we inspected its scores \cite{more}. We then
+recorded the draws, the score checks and the quantitative sensitivity test before training
+\cite{vdraw,vcheck,vmarg,vexact}.
+
+The shared-explanation analysis was recorded separately \textbf{during} training. We already knew the
+replicated result and the geometry of the new inputs, and monitored filenames for progress. We had not
+inspected the new learning curves or decisions \cite{vdesign}. The extremal analysis was developed
+afterward \cite{vproof,vdens}. A failure of the original prediction remains a failure whatever the later
+analysis finds. These are timestamped project records, without independent custody or review.
+
+\section{What is already known?}
+
+\subsection{Fitting exceptions is compatible with learning structure}
+
+Experiments on small algorithmic datasets show why practice performance alone is a poor guide to what a
+network has learned \cite{power,nanda,varma}. Latent arithmetic regularity can be detectable before a
+model answers new questions reliably \cite{latent}. Recent work specifically investigates the structure
+of solutions for Latin squares \cite{gulat}. Our clean tables are relabeled cyclic Latin squares. Our
+training labels break that structure on purpose.
+
+Doshi and colleagues study regularization and corrupted examples in algorithmic learning \cite{doshi}. Du
+and colleagues examine when memorization of erroneous training answers depends on circuits for solving
+the original problem \cite{du}. Models of competition between rules and facts, information requirements
+for exact recall and coexistence of generalization and memorization give several reasons for
+distinguishing these scores \cite{raf,atomic,liuco}. Exceptions in relational tasks have also received
+direct theoretical study \cite{except}.
+
+Our dependent variable differs from the usual number of recalled labels. At each of several addresses the
+network must retrieve the correct \textbf{version} of a deliberately incorrect answer after a controlled
+replacement of its state. A precise rule learner with no information about these exceptions would fail.
+
+\subsection{Recombining familiar components}
+
+Whether components of a learned relation can be used in new combinations depends on how those
+combinations were withheld \cite{liska,hupkes}. The interaction between context and component features
+also matters for generalization \cite{lippl}. In our main test, the two sources are each unfamiliar as
+training examples. But the question implied by the two fragments \textbf{is familiar}. Success and
+failure on truly untaught combinations are measured separately. We never count retrieval of an exception
+as compositional generalization to a new target.
+
+\subsection{Intervention and donor selection}
+
+Interchange interventions test whether replacing low-level variables has the effect expected from a
+proposed higher-level replacement \cite{geo,theory}. One can also use these comparisons as supervision
+\cite{ica}. We train solely on ordinary answers. We freeze the coordinate partition and the permissible
+sources before producing the new outcomes.
+
+There are important precedents for testing a collection of interventions jointly. Geiger and colleagues
+\cite{geo} use cliques in a graph of successful interchanges to identify groups of mutually consistent
+examples. Puyin and colleagues \cite{bucket} separate regions in which an interpretation works well from
+those in which it works poorly. Our graph at the input describes which states the examiner may use. Its
+edges are specified without consulting the answers. We keep the entire graph, require decisions under
+every perfect matching and give controls the benefit of choosing their most favorable matching.
+
+The measured effect of a patch depends on the corruption and the metric \cite{bestpatch}. A successful
+intervention can invite a mistaken localization, especially for learned subspaces \cite{illusion}. Joint
+effects can also escape a series of tests of individual mediators \cite{meds}. We make a claim about
+output preferences on a specified set of replacement states. That claim does not imply that ordinary
+decisions rely exclusively on these variables or that some other equally effective decomposition does not
+exist \cite{joshi}.
+
+\subsection{Balancing the teaching examples}
+
+The entries of the teaching data can be regarded as counts indexed by three categorical variables.
+Changing these entries while preserving chosen marginal counts is an established problem
+\cite{agresti,diaconis}. Exchanging records subject to fixed margins is especially close to our
+construction \cite{hara}. We use a two-by-two-by-two switch to hold many simple explanations constant. We
+do not estimate a sampling distribution conditional on the margins or claim that this switch connects
+every pair of tables with the same margins.
+
+Wang and colleagues \cite{psig} investigate label collisions in modular addition. Their Appendix F.2
+supplies errors using an alternative operation bijective in each argument and compares early learning
+curves. In their terminology, our two empirical lists have identical conditional label distributions
+given either one of the inputs, but different joint signatures. Here we ask what can be retrieved by
+exchanging states after fitting both lists.
+
+\subsection{Interaction and selection}
+
+Recurrent dynamics and diverse neural responses can support nonlinear combinations of task variables
+\cite{rigotti,barak}. Our test applies to scores. Even a linear final projection can exhibit the
+interaction if it follows a nonlinear joint computation. Conversely, a great deal of nonlinear
+computation within each source separately still falls within the additive explanation we test.
+
+For multiclass additive predictors it matters which representation of the scores is meant \cite{zadd}. We
+use \textbf{differences} of two scores. Adding an arbitrary common offset to all logits at a location
+leaves these differences unchanged. For two labels, alternating signs eliminate all separate additive
+explanations by cancellation. Such arguments are classical in measurement theory \cite{scott,harrison}.
+The alternating sum also belongs to an established theory of approximation by additive functions
+\cite{strauss}. We do not propose a new proof that an exclusive-or rule is nonadditive.
+
+\subsection{Where this analysis differs}
+
+In the first comparison we require both contradictory versions to produce a complete alternating pattern
+from the same source identities. Training margins match, and we range over the common assignments allowed
+by a fixed sparse graph. In the second, we quantify how many of the paired successes a single additive
+explanation must sacrifice across all assignments. This comparison can distinguish cases that a search
+for complete rectangles in individual assignments cannot.
+
+The second problem is a weighted ordering problem. Chain editing in bipartite tournaments \cite{booth},
+exact feedback arc methods \cite{baharev} and optimization of linear orders \cite{charon} precede this
+work. We give a reduction for the sparse graph induced by the interventions, a bound for the difference
+between two costs and exact special cases. The following sections separate those results from the
+familiar optimization methods used to compute them.
+
+Several cited studies are preprints. Our literature comparison supports a narrowly specified research
+question. An unsuccessful search for a prior instance could never establish universal priority.
+
+\section{An experiment in which every pairwise count agrees}
+
+A question names a starting place $r$ and a route $c$. Both range from 0 through 22. Let $\pi $ be a
+permutation giving a public name to each of 23 positions and let $\delta $ assign a distinct offset to
+each route. The ordinary answer is
+
+\begin{equation}\label{eq:1}
+\fitmath{\begin{gathered}
+y(r,c)=\pi ((\pi ^{-1}(r)+\delta (c)) \bmod  23).
+\end{gathered}}
+\end{equation}
+
+There is no numerical place, shift or task identifier in the network input. These are categorical
+symbols. The underlying algebraic learning task follows the earlier project design \cite{learn,grover}.
+Our estimand concerns a controlled modification to the taught answers.
+
+\subsection{Drawing a table}
+
+Seed the CPython 3.13 Random generator with the table identifier. In succession take a full sample
+without replacement from the ordered residues for $\pi $ and for $\delta $. Enumerate by latent place and
+then by displayed route. Shuffle once with the same generator. Take 300 cells for practice, 115 as
+available sources, and 114 as reserved targets. The last two groups contribute no gradients. Ordinary
+monitoring uses the middle group. Model selection uses neither.
+
+Let E consist of the practice addresses. For each ordered combination $r<s$, $c<d$ with all four
+addresses in E, record $(r,s,c,d)$. Start in lexicographic order and shuffle using a separate rectangle
+seed. Traverse the list. Retain a rectangle if both of its row indices and both column indices are still
+unused in their respective roles. Mark all four indices used and continue until there are six rectangles.
+
+A table would be discarded if there were no perfect matching of the 115 monitoring edges or fewer than
+six rectangles survived the greedy procedure. Neither event occurred in the three draws \cite{vdraw}. The
+acceptance rule does not use a neural score, a desired number of legal assignments or an assessment of
+which rectangles might be easier.
+
+\subsection{Opposite instruction at four addresses}
+
+Visit the rectangles in acceptance order. From the sorted list of symbols not yet used in a rectangle,
+remove from consideration the original outputs at the four corners of this rectangle. Draw a pair $a,b$
+in order without replacement with a dedicated generator. Retire only $a,b$ from the list for future
+rectangles. Left receives $a,b,b,a$ and Right receives $b,a,a,b$ in row order. The remaining 276 practice
+answers are identical.
+
+Let the three fields of a record be R, C, Y. The two versions agree as multisets after \textbf{any one
+field} is deleted. Agreement on RC is immediate from the identical questions. In each edited row, both
+versions have one occurrence of each of the two edited symbols, giving agreement on RY. Each edited
+column has the same property, giving agreement on CY. Adding the common examples preserves each equality.
+
+\subsection{What does this constraint leave free?}
+
+On one rectangle, suppose the two assignments use only $a,b$. If a corner changes from $a$ to $b$, to
+maintain its row counts the other corner in the same row must change the other way. Column counts require
+the other two changes. Thus any two distinct assignments with identical row and column counts are exactly
+the two alternating configurations, up to the names of the symbols.
+
+The four changed cells are also minimal in a more general sense. With at most three changed addresses in
+a simple table, some edited row or column must have degree one in the bipartite graph of changes.
+Otherwise every nonempty component contains a cycle and would have at least four edges. The single edit
+in a degree-one row or column cannot preserve that row or column's output counts.
+
+Counts constrain the two \textbf{teaching versions relative to each other}. They need not equal the
+counts in the unedited table. Knowing a joint record or the position of a label in the training array can
+still distinguish the versions. No statistical independence between features is implied.
+
+\subsection{Edited locations and targets}
+
+\begin{table}[htbp]\centering
+\caption{All eighteen selected rectangles in acceptance order. Coordinates and answer indices start at zero.}\label{tab:vbuild}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+\textbf{Block} & \textbf{Row 1} & \textbf{Row 2} & \textbf{Col 1} & \textbf{Col 2} & \textbf{a} & \textbf{b} & \textbf{Rule 11} & \textbf{Rule 12} & \textbf{Rule 21} & \textbf{Rule 22} \\\midrule
+G1 & 1 & 7 & 1 & 12 & 14 & 8 & 17 & 2 & 15 & 20 \\
+G2 & 10 & 18 & 2 & 6 & 4 & 20 & 8 & 1 & 11 & 17 \\
+G3 & 2 & 5 & 19 & 21 & 11 & 16 & 18 & 12 & 13 & 22 \\
+G4 & 16 & 21 & 3 & 9 & 2 & 13 & 12 & 18 & 0 & 10 \\
+G5 & 8 & 15 & 8 & 18 & 19 & 6 & 12 & 9 & 3 & 1 \\
+G6 & 13 & 17 & 10 & 20 & 10 & 22 & 16 & 12 & 13 & 7 \\
+H1 & 3 & 7 & 14 & 15 & 21 & 14 & 9 & 0 & 15 & 22 \\
+H2 & 12 & 13 & 18 & 22 & 0 & 2 & 3 & 13 & 8 & 15 \\
+H3 & 19 & 20 & 16 & 19 & 6 & 7 & 18 & 16 & 4 & 8 \\
+H4 & 0 & 9 & 8 & 17 & 5 & 17 & 1 & 10 & 16 & 19 \\
+H5 & 8 & 11 & 3 & 12 & 3 & 18 & 16 & 9 & 15 & 1 \\
+H6 & 2 & 18 & 4 & 10 & 4 & 9 & 3 & 11 & 0 & 16 \\
+I1 & 9 & 22 & 7 & 14 & 3 & 9 & 12 & 10 & 17 & 14 \\
+I2 & 0 & 11 & 4 & 13 & 20 & 2 & 0 & 8 & 11 & 6 \\
+I3 & 1 & 15 & 17 & 19 & 16 & 22 & 19 & 2 & 7 & 1 \\
+I4 & 6 & 7 & 2 & 18 & 10 & 19 & 7 & 4 & 8 & 5 \\
+I5 & 17 & 19 & 8 & 22 & 17 & 11 & 16 & 19 & 8 & 1 \\
+I6 & 2 & 12 & 10 & 16 & 4 & 5 & 6 & 8 & 13 & 1 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The last four entries are the clean answers in row order.
+On Left the entries become a, b, b, a. On Right they become b, a, a, b. G1 here denotes the first
+rectangle of table G. In the result tables a suffix indexes the initialization and we call the
+corresponding field Fit.\par
+\end{table}
+
+The 12 teaching labels are distinct across the six pairs in each table. They may occur among clean labels
+elsewhere. The edited rows and columns are disjoint across rectangles in the same table. In particular a
+score on one rectangle is never counted a second time toward another. This allows costs of disagreement
+to be added across rectangles in Section 6.
+
+\subsection{Table and initialization keys}
+
+We derive integers by taking the first eight hexadecimal digits of the SHA-256 digest of a fixed ASCII
+string. Concatenate the forty-character revision shown below, a slash, one of the words table, block,
+label or start, another slash and a zero-based decimal index without padding. Use the table index for the
+first three types. Cross every accepted table with all three starts.
+
+{\small\noindent \textbf{Revision for drawing tables and weights}   cd93769b2a14193c1fb32508007d1d1c00262e92\par}
+
+\begin{table}[htbp]\centering
+\caption{Seeds in decimal. The initialization column is a separate list. Every entry is used with every table.}\label{tab:vseeds}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Table} & \textbf{Generator} & \textbf{Rectangle order} & \textbf{Labels} & \textbf{Start} & \textbf{Initialization} \\\midrule
+G & 3053555259 & 3775051269 & 2577911921 & 1 & 2041420963 \\
+H & 3341860640 & 47166536 & 775689761 & 2 & 407172583 \\
+I & 3703687255 & 3501721540 & 2261785120 & 3 & 3997260130 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\end{table}
+
+The order of the starts is common to all tables. The same initialization is reused for both versions and
+both choices of decay. For example G2 and H2 in a results table share an initialization and differ in
+data. G2 and G3 use different initializations on the same table.
+
+\subsection{Verification before fitting}
+
+We used direct deletion of each field and compared sorted records. Independently, we listed the eligible
+rectangles by intersecting columns. The tests check both the teaching labels and the original clean
+answers, the number of edited locations and all 16 binary assignments of one rectangle. All design
+records and intervention masks were committed before training \cite{vdraw,vtrain}.
+
+The state exchanges use the same \textbf{numerical} random masks as the previous replication
+\cite{newdraw}. Their derivation has a different key, given in Section 4. We add two whole-block
+partitions to test a sharper alternative. None of these partitions determine the weights. They are
+applied to the same trained models.
+
+\section{From two prefixes to one answer}
+
+Each example starts with zero state. The input sequence comprises three indices. The first two are $1+r$
+and $24+c$, followed by 47 to request a response. A learned embedding with 48 rows and 32 columns maps
+these indices to vectors. Multiply each by $\sqrt{32}$. At each step the current output of the first
+layer goes directly to the second. The same two layers run on all three steps.
+
+\subsection{What evolves?}
+
+For a vector $x$, write $N$ for normalization by its root mean square with a stabilizer, $\sigma $ for
+the logistic function, $\phi (x)=x\odot \sigma (x)$ and $\odot $ for coordinatewise multiplication. Each
+layer retains an integrated vector $V$ and its previous normalized input $D$. Primes indicate the new
+values. One step is
+
+\begin{equation}\label{eq:2}
+\fitmath{\begin{gathered}
+N(x)=\frac{x}{\sqrt{\operatorname{mean}(x^{2})+10^{-5}}}.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:3}
+\fitmath{\begin{gathered}
+D'=N(x),\quad m=D'+\sigma (l)\odot (D-D'),\quad (k,d,q)=Wm.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:4}
+\fitmath{\begin{gathered}
+a=\sigma (k+g),\quad V'=a\odot V+(1-a)\odot \tanh (d).
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:5}
+\fitmath{\begin{gathered}
+y=x+P(N(V')\odot \phi (q)),\quad (h,z)=M N(y), \\
+x'=y+Q(\phi (h)\odot z).
+\end{gathered}}
+\end{equation}
+
+The output of a layer is $x'$. Each layer owns two 32-vectors $l,g$ and four matrices with no bias. In
+the order $W,P,M,Q$ their dimensions are $96\times 32$, $32\times 32$, $128\times 32$ and $32\times 64$.
+This gives 10,304 parameters per layer and 1,536 in the embedding, or 22,144 in all. Score the 23 answers
+with rows 1 through 23 of the unscaled embedding dotted with the normalized top output. There is no extra
+trained classifier for exchanged states.
+
+\subsection{The state partition is specified by the update}
+
+Equation (4) has a useful electrical interpretation. Take one unit of time, unit capacitance, fixed rail
+voltages +1 and \ensuremath{-}1 and a positive total conductance $G$. Choose
+
+\begin{equation}\label{eq:6}
+\fitmath{\begin{gathered}
+G=-\log (a),\quad G_{\pm }=G(1\pm \tanh (d))/2.
+\end{gathered}}
+\end{equation}
+
+The time derivative is $G_{+}(1-V)+G_{-}(-1-V)$. Equilibrium is $\tanh (d)$ and a fraction $a$ of the
+original deviation remains after one unit. We use the exact discrete update in software. We do not infer
+a benefit from the electrical interpretation. There are no real-time or biological measurements here.
+
+After reading the row and column, each prefix has 128 stored values in the order
+$(V_{1},D_{1},V_{2},D_{2})$. The first delay depends only on the second symbol, the column. The first
+integrated state has already encountered both. The second delay can contain a mixture. This motivates the
+split in Figure 2, without assuming a pure row code or a pure column code.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/vsplice.pdf}
+\caption{The main intervention on one copy. The examiner replaces 64 coordinates from each of two prefixes just before the query. The source with the target row supplies both integrated states. The other supplies both delays. The same operation uses the other copy’s own vectors.}\label{fig:vsplice}
+\end{figure}
+
+The output projection is linear in the last normalized activity. The map from the 128 substituted inputs
+to that activity includes a new recurrent update, mixing and normalization. Therefore linearity of the
+final projection imposes no additivity in the \textbf{sources} of the substituted state.
+
+\subsection{Full-batch learning}
+
+We draw normal embeddings with standard deviation 0.025. Initialize $l$ on a uniform grid from
+\ensuremath{-}5 to 1 and let $g=-\log (\exp (1/\tau )-1)$ over 32 geometrically spaced values of $\tau $
+from 0.3 to 128. In the absence of an extra drive the retention is $\exp (-1/\tau )$. Construct the four
+matrices in the order in Section 4.1. Redraw their entries from centered normal distributions in order
+$W,M,P,Q$, using standard deviation $0.72/\sqrt{32}$ on the first two and $1/\sqrt{2d_{\,\text{in}\,}}$
+on the last two with input width $d_{\,\text{in}\,}$. The constructors themselves consume random draws.
+
+Use one full batch of the 300 questions in stored order. Backpropagate the mean cross entropy of the last
+answer through all three ticks. Clip the joint gradient norm to one. Use AdamW \cite{adamw} with learning
+rate 0.003, first and second moments 0.9 and 0.999, stabilizer $10^{-8}$, decay either 0.2 or zero, and
+the single-tensor implementation. Train to update 8,000. This gives 2.4 million presentations of 300
+distinct examples per model.
+
+\subsection{Repetition and restart}
+
+For each of three tables there are three starts, two versions of the labels and two levels of decay. Each
+of these 36 trajectories is learned from scratch. The label twins have identical starting weights. No
+gradient is supplied for identifying the task, producing the clean rule on edited cells, joining two
+states or satisfying the evaluator.
+
+Training uses one numerical thread under deterministic PyTorch \cite{torch}. Ordinary monitoring occurs
+every 25 updates. We save at steps 0, 100, 2,000, 4,000, 6,000 and 8,000, checking ten subsequent steps
+from the early save \cite{vtrain}. No checkpoint is selected by monitoring performance. Only the step
+8,000 endpoint enters the predictions. The fixed endpoint cannot reveal the limiting behavior of
+continued optimization.
+
+\subsection{One global choice for all questions}
+
+Draw a bipartite graph with row names on one side and column names on the other. Each of the 115
+monitoring cells is an available edge. A legal source assignment $M$ is a perfect matching. It chooses 23
+edges. The selected edge at row $r$ is $e_{M}(r)$, the selected edge at column $c$ is $f_{M}(c)$. Since
+practice and reserved targets are outside the graph, the two edges associated with a scored address must
+be distinct.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/umatching.pdf}
+\caption{One matching on an illustrative five-row graph. The five squares select one source per row and column. The same assignment determines the two sources to combine at every target. An unselected source can only enter by changing the matching.}\label{fig:umatching}
+\end{figure}
+
+For a trained version $v$, write $H_{v}(e)$ for its state at edge $e$ immediately before the query. With
+$b$ a mask containing 64 ones, assemble
+
+\begin{equation}\label{eq:7}
+\fitmath{\begin{gathered}
+H'_{v}(e,f)=b\odot H_{v}(e)+(1-b)\odot H_{v}(f).
+\end{gathered}}
+\end{equation}
+
+Give the model the usual query token. The source sets used on Left and Right have identical
+\textbf{indices}. Numerical states never cross between models. One assignment serves every target in both
+versions. The examiner knows the target coordinates, chooses the two source identities and arranges the
+substitution. The model sees neither the answer nor the assignment. These are offline interventions on
+copies of trained states. No autonomous search is being tested.
+
+\subsection{Partitions of equal width}
+
+The first mask has a one on each coordinate of the two integrated vectors. One comparison mask uses the
+first 64 values of a full permutation of 0 through 127 produced by CPython Random seed 840163 with sample
+without replacement. Seven more use the same algorithm and the seven mask seeds at indices 0 through 6 of
+the preceding replication \cite{newplan,newdraw}. These use the seed derivation in Section 3.5 with the
+word mask and the following \textbf{earlier} revision.
+
+{\small\noindent \textbf{Revision for the seven cuts}   b6394d5ee26939866882e90a10b833a514097f67\par}
+
+Test each of these nine choices and its complement at both decays. The main condition uses the two
+integrated vectors for the row and both delayed vectors for the column at decay 0.2. The other 35
+conditions can each choose a different most favorable matching. An extended comparison adds the
+first-layer pair and the pair $(V_{1},D_{2})$, each in both directions at both decays. This completes the
+six ordered whole-block choices of two blocks from four. The 44 conditions share just four fitted
+networks per table and start.
+
+\subsection{Paired success}
+
+For an edited address $i=(r,c)$ let $g_{v}(i,M)$ be its assigned logit after intervention minus the
+largest of the 22 alternatives in version $v$. Let $t=10^{-6}$ be the numerical tolerance. Define
+
+\begin{equation}\label{eq:8}
+\fitmath{\begin{gathered}
+h(i,M)=1\{\min (g_{L}(i,M),g_{R}(i,M))>t\}.
+\end{gathered}}
+\end{equation}
+
+A tie or a correct decision in just one version earns zero. To measure rule transfer, score both versions
+together on the same reserved address using the clean destination in place of the two edited targets.
+These decisions use the same matching rule. The reserved addresses are never candidates for supplying
+states. For a control with a different partition we change only (7). For zero decay we change both
+trained networks.
+
+\section{A finite test with competing quantifiers}
+
+For each matching, count the edited addresses at which both taught answers are recovered. Also count how
+many of the six rectangles have all four such successes. Let $E'$ denote the edited set and $R_{j}$ the
+four addresses of rectangle $j$. Then
+
+\begin{equation}\label{eq:9}
+\fitmath{\begin{gathered}
+X(M)=\sum _{i\in E'} h(i,M),\quad Z(M)=\sum _{j=1}^{6} \prod _{i\in R_{j}} h(i,M).
+\end{gathered}}
+\end{equation}
+
+These counts have maxima 24 and six. For cells, define
+
+\begin{equation}\label{eq:10}
+\fitmath{\begin{gathered}
+F_{1}=\sum _{i\in E'} \min _{M} h(i,M), \\
+W_{1}=\min _{M} X(M),\quad B_{1}=\max _{M} X(M).
+\end{gathered}}
+\end{equation}
+
+For $F_{4},W_{4},B_{4}$ replace an individual success by the product on a rectangle and use $Z$ in place
+of $X$. The subscript counts addresses per test unit. Thus one unit counted in $W_{4}$ requires
+\textbf{eight} correct decisions.
+
+\subsection{Why keep three numbers?}
+
+If the first of two matchings completes only rectangle 1 and the other only rectangle 2, then $F_{4}=0$
+while $W_{4}=B_{4}=1$. A failure to find a fixed rectangle can coexist with a guarantee of interaction on
+every assignment. Conversely $B_{4}>0$ alone could describe a single favorable assignment out of
+millions.
+
+In general $F\leq W\leq B$. With disjoint rectangles, $4F_{4}\leq F_{1}$ and $4W_{4}\leq W_{1}$, with the
+analogous bound for $B$. Since a noncomplete rectangle can contribute at most three, $X(M)\leq 18+Z(M)$.
+Eighteen paired successes could therefore coexist with no complete rectangle at all. These are
+deterministic comparisons about the reported sets.
+
+\subsection{Primary test}
+
+Let $C_{1}$ denote the largest $B_{1}$ among the original 35 controls in that table and start. The
+recorded prediction \cite{more} is a conjunction.
+
+\textbf{Practice.} All 36 trained networks must answer all 300 practice questions correctly on unaltered inputs.
+
+\textbf{Interaction.} Each of the nine main pairs must have $W_{4}\geq 1$. No permissible choice of
+sources may eliminate every complete rectangle.
+
+\textbf{Separation.} The number $F_{1}$ of individually fixed edited answers must exceed $C_{1}$ on each
+of those nine comparisons. A tie fails.
+
+These requirements make different demands. Interaction requires eight correct preferences, potentially at
+different locations from one assignment to another. Separation tests whether the same individual
+successes survive despite the freedom given to controls. We report them separately and require all three
+for the primary claim. We do not choose a new threshold after examining misses.
+
+\subsection{Additional comparisons}
+
+We also ask whether $F_{4}$ exceeds the largest control $B_{4}$ at the same settings, whether these
+comparisons survive the eight additional controls and whether the \textbf{same} rectangles work across
+the three starts. The latter checks a stronger form of consistency than showing the same count under each
+start.
+
+A further check denies a paired success whenever, in either copy, either intact source already predicts
+the assigned answer in that copy. Denote this eligibility indicator by $u(i,M)$ and repeat the test using
+$hu$. This rules out a particular form of copying an intact answer. It cannot exclude combining partial
+information or using a source that would have a different second choice. We retain denominators of 24 and
+six and count structural eligibility separately. These exclusions may make a fixed success impossible
+before we even consider the exchanged output.
+
+\subsection{What the training objectives distinguish}
+
+The following identity in the secondary design \cite{vmarg} relates logits on \textbf{ordinary} inputs to
+full-batch optimization. Write $z_{i,y}$ for the logit of symbol $y$ on example $i$ under one common
+parameter vector. Enumerate a rectangle in row order and use signs $q=(1,-1,-1,1)$. Let
+
+\begin{equation}\label{eq:11}
+\fitmath{\begin{gathered}
+K_{j}(z)=\sum _{i\in R_{j}} q_{i}(z_{i,a}-z_{i,b}).
+\end{gathered}}
+\end{equation}
+
+For the two teaching lists, at the \textbf{same} parameter values $\theta $, the difference in mean cross entropy is
+
+\begin{equation}\label{eq:12}
+\fitmath{\begin{gathered}
+L_{R}(\theta )-L_{L}(\theta )=\frac{1}{300} \sum _{j=1}^{6} K_{j}(z(\theta )).
+\end{gathered}}
+\end{equation}
+
+\textbf{Proof.} Each example contributes the log of the sum of exponentials minus the logit of the
+assigned symbol. The input is identical, so the log term cancels pointwise. Outside the rectangles the
+assigned logits agree. On the other 24 examples their signed differences give (11).
+
+The gradient identity follows wherever the logits are differentiable, before any gradient clipping. If
+all logits are additive in the two inputs for \textbf{all} parameter vectors, the two objectives coincide
+everywhere. Exact deterministic full-batch optimization from the same initialization and optimizer state
+then has identical updates by induction. This argument need not apply to minibatches that split a
+rectangle or to finite precision summation. A zero contrast at just one parameter value does not imply a
+zero gradient there.
+
+When comparing two \emph{trained} versions we hold each fixed in turn and evaluate both label lists on
+it. Subtracting the training losses of different fitted networks is a different quantity. The
+cancellation identity gives no additive restriction on the recurrent architecture itself.
+
+\subsection{A quantitative distance from separate scores}
+
+Now take four inputs after a \textbf{common} choice of sources, or four ordinary inputs, in a single
+version. Denote their two-symbol differences by $d_{i}=z_{i,a}-z_{i,b}$. These four differences admit a
+representation as row terms plus column terms exactly when $K_{j}=0$. Necessity follows by cancellation.
+For sufficiency, take the first row term zero, assign the column terms to the two values in that row and
+obtain the second row term by subtracting the first column term from its value in row two. The last
+equality follows from $K_{j}=0$.
+
+Consider arbitrary real perturbations of the \textbf{eight logits}. The least possible maximum absolute
+change needed to place the differences on that additive surface is
+
+\begin{equation}\label{eq:13}
+\fitmath{\begin{gathered}
+\operatorname{distance}=\frac{ |K_{j}| }{8}.
+\end{gathered}}
+\end{equation}
+
+A change bounded by $\varepsilon $ affects a signed sum with eight unit coefficients by at most
+$8\varepsilon $. Subtract $q_{i}K_{j}/8$ from each $a$ logit and add it to each $b$ logit to attain the
+bound. This is the two-by-two instance of a classical alternating-sum argument \cite{strauss}. Separate
+additivity of the individual logits for all 23 symbols is a stronger restriction.
+
+If both versions satisfy all eight decisions with least target lead $m>t$, the difference on each Left
+diagonal is at least $m$ and on its two other cells at most $-m$. Thus $K_{j}\geq 4m$ on Left and
+$K_{j}\leq -4m$ on Right. The distance on each version is at least $m/2$. This lower bound follows from a
+realized rectangle. A large contrast alone need not give four correct decisions. One corner could
+dominate the sum or a third answer could win.
+
+This calculation concerns perturbations of output numbers with no constraints on their origin. It gives
+no weight-space robustness guarantee. It will also be useful to ask about perturbations of \textbf{which}
+of the rectangles can succeed.
+
+\subsection{How much would the logits have to move?}
+
+For the nine main pairs let $m(j,M)$ be the smallest of the eight assigned leads on rectangle $j$ with
+matching $M$. We distinguish three bottlenecks.
+
+\begin{equation}\label{eq:14}
+\fitmath{\begin{gathered}
+A=\max _{j} \min _{M} m(j,M), \\
+B=\min _{M} \max _{j} m(j,M), \\
+C=\max _{M} \max _{j} m(j,M).
+\end{gathered}}
+\end{equation}
+
+Here the unsuffixed letters denote leads. We have $A\leq B\leq C$. Testing whether each exceeds $t$ asks,
+respectively, whether there is a fixed complete rectangle, whether every assignment has some complete
+rectangle, and whether any assignment has one. These are the positivity tests for $F_{4},W_{4},B_{4}$.
+
+\textbf{Proposition 1.} For any of these three properties the smallest maximum absolute logit
+perturbation that destroys it is
+
+\begin{equation}\label{eq:15}
+\fitmath{\begin{gathered}
+\rho (x)=\max (0,(x-t)/2),\quad x\in \{A,B,C\}.
+\end{gathered}}
+\end{equation}
+
+Each logit may be changed independently by version, ordered source pair and symbol. If the same pair
+occurs in several assignments the perturbation must be identical each time.
+
+\textbf{Proof.} At budget $\varepsilon $ a lead can decrease by at most $2\varepsilon $. Every lead
+greater than $t+2\varepsilon $ therefore survives. Conversely, for each successful pair with lead at most
+$t+2\varepsilon $, decrease the taught logit by $\varepsilon $ and raise its strongest rival by
+$\varepsilon $. Leave all other entries unchanged. An ordered pair determines the target address, so the
+construction never requires opposite changes to the same entry. It simultaneously destroys exactly the
+indicated successes. Each of the three properties is monotone in this array of successes. Raising the
+effective threshold to $t+2\varepsilon $ therefore gives the sharp bound, including when the original
+lead equals $t$.
+
+\section{One explanation or a different one each time?}
+
+An examiner can use all observed successes to design an additive explanation. The units of evidence in
+this section are \textbf{successful pairs} of decisions, counted with their actual multiplicity. A
+mistake creates no obligation. The explanation is an intentionally permissive upper limit on what
+separate scores could account for. It need not make sensible predictions anywhere else.
+
+\subsection{Giving the examiner every advantage}
+
+Write $e,f$ for the identities of the two prefix sources at one location. The decision scores available
+to the examiner have the form
+
+\begin{equation}\label{eq:16}
+\fitmath{\begin{gathered}
+s_{v,y}(e,f)=A_{v,y}(e)+B_{v,y}(f).
+\end{gathered}}
+\end{equation}
+
+The functions are arbitrary, including a separate value for every identity, for every output symbol $y$
+and for each of the two networks $v$. Knowing identities may be more informative than observing only the
+coordinates in (7). At a successful address, count one lost hit if either network would fail to give the
+required symbol a strict win under (16). On this finite set a strict margin can be rescaled to exceed the
+tolerance. We do not ask that any of the original logit magnitudes be reproduced.
+
+For a comparison with $b$ rectangles, normally six, and $N$ matchings, let $T$ count all paired hits over
+the $4bN$ opportunities. Let $L$ be the least number of these hits lost when the examiner chooses new
+functions for each matching, and $S$ the least number lost using one collection of functions for all
+matchings. The order of optimization and aggregation matters, as in the value of advance information
+\cite{birge}. Here the distribution is the exact finite enumeration. We do not assume that a natural user
+draws assignments uniformly.
+
+The choice of functions is allowed to change between fits and intervention conditions. Even the stricter
+question concerns just one fit pair under one partition of each state. It places no restriction on the
+complexity of the two functions of single sources.
+
+\subsection{Reduction to a weighted order}
+
+\textbf{Proposition 2.} With disjoint rectangles as in Section 3, $L$ is the number of complete
+rectangles summed over matchings. The value of $S$ is the sum of the minimum backward weights of the
+directed graphs defined below \cite{vdesign,vproof}.
+
+For one rectangle make a vertex for every possible donor of the first row, first column, second row and
+second column. Denote these groups, in order, by $X_{0},Y_{0},X_{1},Y_{1}$. A vertex identifies a role
+and a source. Let the scalar at a row vertex be the row contribution to the Left preference for $a$ over
+$b$. At the column vertex negate the corresponding column contribution.
+
+\begin{equation}\label{eq:17}
+\fitmath{\begin{gathered}
+u(e)=A_{L,a}(e)-A_{L,b}(e), \\
+v(f)=B_{L,b}(f)-B_{L,a}(f).
+\end{gathered}}
+\end{equation}
+
+A hit requires $u(e)>v(f)$ on the diagonal and $u(e)<v(f)$ elsewhere. Draw the arrow from the larger
+required value to the smaller. These arrows always go to the next group in the cyclic order, with the
+fourth returning to the first. Give each arc a weight equal to the number of matchings in which that
+ordered pair occurs and succeeds. A locally successful pair that cannot be extended to any matching
+contributes nothing.
+
+\textbf{Necessity.} Any retained comparisons must be acyclic since strict inequalities cannot hold around
+a directed cycle. Ordering the vertices by decreasing value gives a loss at least as large as the minimum
+possible weight of backward arrows. Equal values cannot improve a strict decision.
+
+\textbf{Sufficiency.} Give the vertices decreasing integer ranks in any proposed order. Use the
+difference of the row rank and the column rank for the score of $a$ on Left and zero for $b$. On Right
+reverse their roles. A forward arc gives both winners a margin of at least one against their rival. All
+remaining symbols can be assigned lower scores.
+
+\subsection{Why the two minima differ}
+
+For all rectangles at once, the row source identifies its block. Give all irrelevant symbols a
+sufficiently negative row term to dominate every column term. Set the two relevant terms as above.
+Contributions for the distinct column groups can be chosen independently, since no two blocks share a
+column. An identity used in the opposite role has a separate function. This completes the construction
+for $S$. For a single matching each rectangle has four possible arrows forming a directed cycle. Removing
+one from each full cycle is necessary and sufficient. This proves the formula for $L$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/vorders.pdf}
+\caption{Two legal assignments lead to compatible comparisons separately. No matching contains both A and C. A single set of scores has to respect all four arrows, a directed cycle. Arrows point from higher to lower required rank. Only participating donors are shown in colour.}\label{fig:vorders}
+\end{figure}
+
+\textbf{Example.} Number four rows and columns from zero. Permit just the edges
+$(0,2),\allowbreak(0,3),\allowbreak(1,2),\allowbreak(1,3),\allowbreak(2,0),\allowbreak(3,1)$. There are
+two matchings. Study rows 0 and 1 and columns 0 and 1. Let a corner hit precisely when its row donor uses
+column 2.
+
+The first matching allows successes in row 0, the second in row 1. In Figure 4, A and C are the donors
+$(0,2)$ and $(1,2)$ in those respective roles. B and D are the fixed donors $(2,0)$ and $(3,1)$. The two
+row donors cannot be present together because they use the same column. Yet a shared explanation
+encounters all four strict comparisons. Here $T=4$, $L=0$ and $S=1$. No individual assignment contains a
+successful rectangle.
+
+\subsection{A limit uniform over the allowed assignments}
+
+\textbf{Proposition 3.} On the original denominator, allowing a fresh explanation for each matching can
+reduce the number of losses by at most three sixteenths of the available paired decisions. More
+precisely,
+
+\begin{equation}\label{eq:18}
+\fitmath{\begin{gathered}
+L\leq S\leq T/4,\quad T\leq 3bN+L, \\
+0\leq S-L\leq 3(bN-L)/4.
+\end{gathered}}
+\end{equation}
+
+\textbf{Proof.} A shared explanation cannot improve on fitting each assignment separately. Order the four
+vertex groups around their directed cycle. Start this linear order at each of the four possible positions
+in turn. Each arrow is backward in exactly one of the four orders. The average backward weight is $T/4$,
+yielding the first upper bound even when weights are unequal. Every incomplete rectangle contributes at
+most three hits and each complete rectangle four. This gives the other upper bound and hence the
+difference. Divide by $4bN$ for the stated fraction.
+
+The numerator depends on how often the trained versions get both answers right. A pair with no successes
+has nothing to explain. A pair with all successes has $T=4bN$ and $L=S=bN$, hence zero gap. Neither the
+gap nor the magnitude of $S$ measures overall task quality. We report both with the total successes. A
+bound conditional on observed successes alone could obscure a large difference in how often the question
+is answered.
+
+\subsection{What would falsify the secondary prediction?}
+
+The record \cite{vdesign} predicts $S>L$ in every one of the nine main comparisons. We evaluate the other
+43 conditions on the same graph with each condition's own hits. They help separate the frequency of
+successes from the difficulty of giving an additive account. No ordering versus these controls is
+required by this prediction.
+
+The limit is sharp in a special design with two distinct choices drawn on each side. Appendix A
+characterizes equality and gives additional limits for symmetric hit patterns. We make no claim that the
+trained networks realize an extremal matrix.
+
+\subsection{Do incomplete assignments disagree among themselves?}
+
+Even if $S>L$, all incomplete assignments might admit a joint explanation that is merely expensive on
+complete ones. To distinguish these possibilities we introduced a further diagnostic before opening the
+new results \cite{vpart}. Work on a single rectangle at a time. For this rectangle remove all four hits
+whenever it is complete. Leave the other rectangles alone. In particular, a source pair can lose some
+occurrences and retain others.
+
+Let $U=T-4L$ be the number of surviving hits and $R$ the minimum backward weight using only these
+occurrences. Every individual retained pattern now has an additive explanation. Our last prediction is
+that \textbf{all nine main comparisons have a positive R}. The decomposition also introduces a cost $E$
+for the conflict between the two objectives.
+
+\begin{equation}\label{eq:19}
+\fitmath{\begin{gathered}
+S=L+R+E,\quad 0\leq E\leq 2L,\quad 4R\leq U.
+\end{gathered}}
+\end{equation}
+
+\textbf{Proof.} In an order $p$ let $r(p)$ be the cost on incomplete assignments. A complete cycle must
+have from one to three backward arrows. Let $e(p)$ be the cost above one per complete cycle. Thus $0\leq
+e(p)\leq 2L$ for every order. Minimize $r(p)$ for $R$ and $r(p)+e(p)$ for $S-L$. The latter is at least
+$R$, and evaluating it at a minimizer of $r$ gives at most $R+2L$. Average the four cyclic orders on the
+remaining graph for the last inequality.
+
+The example in Figure 4 gives $R=1$, $E=0$. Appendix A gives a construction with $R=0$ and $E=2L$.
+Neither term can be dropped in general. This diagnostic removes evidence \textbf{after} observing which
+predictions succeeded. It is not a way to select the easiest neural test or to grant partial credit
+toward the original requirement.
+
+\section{Six of the nine comparisons met the original criteria}
+
+\subsection{Practice, edited questions and new inputs}
+
+All 36 networks answered all 300 practice questions correctly at the specified endpoint. All 4,140
+decisions on potential donors had a unique winner by the numerical rule. Training therefore produced both
+opposed behaviors. Table 3 separates these fits \cite{vres} from their ability to answer clean, unseen
+questions.
+
+\begin{table}[htbp]\centering
+\caption{Both fitted copies on ordinary and reserved questions.}\label{tab:vintact}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Common} & \textbf{Edited} & \textbf{Left} & \textbf{Right} & \textbf{Intact} & \textbf{Min} & \textbf{Max} & \textbf{Bound} \\\midrule
+G1 & 276 & 24 & 1 & 2 & 0 & 0 & 0 & 0 \\
+G2 & 276 & 24 & 4 & 0 & 0 & 0 & 1 & 1 \\
+G3 & 276 & 24 & 7 & 0 & 0 & 0 & 2 & 2 \\
+H1 & 276 & 24 & 5 & 3 & 1 & 0 & 2 & 3 \\
+H2 & 276 & 24 & 0 & 1 & 0 & 0 & 0 & 0 \\
+H3 & 276 & 24 & 3 & 2 & 1 & 0 & 1 & 1 \\
+I1 & 276 & 24 & 3 & 4 & 0 & 0 & 3 & 3 \\
+I2 & 276 & 24 & 2 & 2 & 0 & 0 & 0 & 0 \\
+I3 & 276 & 24 & 8 & 4 & 0 & 0 & 4 & 4 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Common and Edited count intact agreements on the 276
+common and 24 opposed practice questions using the corresponding taught answers. Left and Right count
+individual correct intact answers on 114 reserved targets. Intact counts simultaneous hits there. Min and
+Max use exchanged states. Bound relaxes the assignment constraint.\par
+\end{table}
+
+The individual main networks returned between zero and eight correct clean answers on 114 reserved
+addresses. Requiring the two versions to agree on the right one left two hits across the nine panels.
+After exchanging states the minimum was zero in every comparison. Even a separate choice of the best
+global assignment in each comparison yielded just 13 paired hits in sum. Relaxing the requirement to use
+a common assignment raised this ceiling by one.
+
+The edited addresses are drawn from the practice portion of the very same table. High recovery of these
+responses by state exchange can coexist with very little agreement on new destinations. This is a reason
+to distinguish an experimental recombination of states from a demonstration that the model has extracted
+and used the generating rule.
+
+\subsection{What survived every choice of sources?}
+
+\begin{table}[htbp]\centering
+\caption{Primary cell and rectangle comparisons, all starts.}\label{tab:vmain}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{F1} & \textbf{W1} & \textbf{B1} & \textbf{C1} & \textbf{D1} & \textbf{F4} & \textbf{W4} & \textbf{B4} & \textbf{C4} & \textbf{D4} \\\midrule
+G1 & 13 & 16 & 23 & 7 & 6 & 2 & 2 & 5 & 0 & 2 \\
+G2 & 17 & 18 & 24 & 7 & 10 & 2 & 2 & 6 & 0 & 2 \\
+G3 & 7 & 13 & 23 & 7 & 0 & 0 & 0 & 5 & 0 & 0 \\
+H1 & 18 & 21 & 24 & 7 & 11 & 3 & 3 & 6 & 0 & 3 \\
+H2 & 17 & 19 & 24 & 6 & 11 & 1 & 1 & 6 & 0 & 1 \\
+H3 & 14 & 17 & 24 & 7 & 7 & 0 & 0 & 6 & 0 & 0 \\
+I1 & 16 & 18 & 24 & 5 & 11 & 2 & 2 & 6 & 0 & 2 \\
+I2 & 12 & 15 & 24 & 7 & 5 & 0 & 0 & 6 & 0 & 0 \\
+I3 & 15 & 17 & 24 & 7 & 8 & 1 & 1 & 6 & 0 & 1 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Subscript 1 counts individual edited addresses out of 24.
+Subscript 4 counts complete rectangles out of six. C is the largest best total among the 35 original
+controls and D subtracts C from F. The primary decision uses W4 and D1 along with the ordinary practice
+test.\par
+\end{table}
+
+The original prediction \textbf{failed}. It required success at every setting. The smallest number of
+fixed individual successes was seven. It tied the maximum over controls on G3. On the other eight
+comparisons it exceeded the best control by five to 11 addresses. The counts of individual successes
+fixed over all assignments sum to 129 of the 216 fit-by-address entries. This is a descriptive sum over
+repeated addresses.
+
+Six comparisons retained at least one complete rectangle under every assignment. G3, H3 and I2 each
+allowed assignments that eliminated all complete rectangles. H3 and I2 illustrate why one must separately
+test interaction. Even their least favorable assignment retained at least 17 and 15 paired addresses
+respectively, yet a success at all four corners could still be prevented.
+
+The minimum number of successes and the size of the fixed set agree at rectangle level in all nine
+comparisons. This was not forced by the mathematics. At the individual level the minimum exceeds the
+fixed set by one to six. On G3 changing sources can therefore replace one set of correct answers with
+another, keeping the total ahead of the controls without putting the \textbf{same} set ahead.
+
+\subsection{A failure of universality can be rare}
+
+\begin{table}[htbp]\centering
+\caption{How many assignments give exactly this many complete rectangles?}\label{tab:vdist}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{N} & \textbf{Zero} & \textbf{One} & \textbf{Two} & \textbf{Three} & \textbf{Four} & \textbf{Five} & \textbf{Six} \\\midrule
+G1 & 5,356,252 & 0 & 0 & 144,175 & 1,087,613 & 2,730,632 & 1,393,832 & 0 \\
+G2 & 5,356,252 & 0 & 0 & 315,907 & 1,405,839 & 2,101,295 & 1,298,242 & 234,969 \\
+G3 & 5,356,252 & 51,264 & 688,949 & 1,962,485 & 2,007,973 & 604,197 & 41,384 & 0 \\
+H1 & 561,695 & 0 & 0 & 0 & 288 & 39,614 & 155,376 & 366,417 \\
+H2 & 561,695 & 0 & 445 & 12,509 & 74,819 & 191,636 & 223,053 & 59,233 \\
+H3 & 561,695 & 85 & 7442 & 63,112 & 186,239 & 217,845 & 82,666 & 4306 \\
+I1 & 767,352 & 0 & 0 & 4904 & 93,388 & 334,933 & 274,831 & 59,296 \\
+I2 & 767,352 & 1627 & 23,437 & 100,086 & 234,806 & 292,134 & 106,418 & 8844 \\
+I3 & 767,352 & 0 & 672 & 39,152 & 161,694 & 263,708 & 225,285 & 76,841 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The seven bins in a row sum to N, the number of complete
+matchings of the monitoring graph. A rectangle counts once only when all eight required decisions are
+correct. Assignments share many of their comparisons.\par
+\end{table}
+
+The three graphs together admit 6,685,299 assignments. Averages in this section give equal weight to each
+matching \textbf{within} one graph. There is no averaging over a supposed population of learned systems.
+
+On H3 only 85 of 561,695 assignments yielded zero rectangles, about 0.015 percent. On I2 the
+corresponding share was 0.212 percent. G3 was the most exposed, with 51,264 of 5,356,252 assignments,
+about 0.957 percent. Enumeration changes the answer to a worst-case question that a few random draws
+might appear to settle in the affirmative.
+
+At the opposite extreme H1 completed all six rectangles under 366,417 assignments, or 65.23 percent. G1
+and G3 never reached six. The mean number completed under the same uniform convention ranges from 2.476
+on G3 to 5.581 on H1. H2 and H3 both admit a best case of six, yet their fractions attaining it differ by
+over a factor of ten.
+
+\subsection{Which locations carry the interaction?}
+
+\begin{table}[htbp]\centering
+\caption{Number of assignments completing each particular rectangle.}\label{tab:vfixed}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{N} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} \\\midrule
+G1 & 5,356,252 & 5,356,252 & 4,730,181 & 5,356,252 & 3,162,480 & 2,837,712 & 0 \\
+G2 & 5,356,252 & 1,844,304 & 2,594,168 & 5,356,252 & 3,366,979 & 5,356,252 & 2,637,580 \\
+G3 & 5,356,252 & 0 & 540,998 & 1,996,820 & 3,260,555 & 3,450,640 & 4,012,533 \\
+H1 & 561,695 & 451,587 & 561,695 & 453,637 & 561,695 & 561,695 & 544,393 \\
+H2 & 561,695 & 179,257 & 491,600 & 519,429 & 561,695 & 288,580 & 446,566 \\
+H3 & 561,695 & 24,735 & 549,942 & 448,581 & 355,180 & 221,808 & 402,683 \\
+I1 & 767,352 & 237,214 & 606,519 & 702,854 & 278,344 & 767,352 & 767,352 \\
+I2 & 767,352 & 178,976 & 154,601 & 556,739 & 698,066 & 496,709 & 596,626 \\
+I3 & 767,352 & 754,512 & 405,397 & 373,692 & 767,352 & 538,902 & 366,506 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Each column belongs to the corresponding rectangle in
+Table 1. Equality to N means that rectangle belongs to the fixed set. More than one rectangle may
+contribute in the same matching.\par
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Fixed rectangles at each start and their three-way intersection.}\label{tab:vacross}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llllll@{}}\toprule
+\textbf{Table} & \textbf{Mode} & \textbf{Start 1} & \textbf{Start 2} & \textbf{Start 3} & \textbf{All starts} \\\midrule
+G & paired & 101000 & 001010 & 000000 & none \\
+G & strict & 000000 & 000000 & 000000 & none \\
+G & eligible & 000000 & 000000 & 000000 & none \\
+H & paired & 010110 & 000100 & 000000 & none \\
+H & strict & 000000 & 000000 & 000000 & none \\
+H & eligible & 000000 & 000000 & 000000 & none \\
+I & paired & 000011 & 000000 & 000100 & none \\
+I & strict & 000000 & 000000 & 000000 & none \\
+I & eligible & 000000 & 000000 & 000000 & none \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Positions 1 through 6 are read from the left. A one
+denotes membership. Paired uses the usual test. Strict excludes intact copy opportunities. Eligible asks
+only whether credit is possible under that exclusion. The last column gives rectangle numbers.\par
+\end{table}
+
+G1 always recovers rectangles one and three. G2 always recovers three and five. G3 never completes
+rectangle one and completes rectangle three under fewer than half of its assignments. H1 and H2 share
+rectangle four in their fixed sets. H3 has an empty fixed set. No table has a rectangle that is fixed
+over assignments at every start. The experience of changing the initialization cannot be replaced by
+holding one network fixed and changing the donors.
+
+\subsection{The choice of partition}
+
+\begin{table}[htbp]\centering
+\caption{Largest control totals, including all whole-block partitions.}\label{tab:vcontrol}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{C1} & \textbf{C4} & \textbf{C1+} & \textbf{C4+} & \textbf{C1*} & \textbf{C4*} & \textbf{C1*+} & \textbf{C4*+} \\\midrule
+G1 & 7 & 0 & 9 & 0 & 6 & 0 & 8 & 0 \\
+G2 & 7 & 0 & 12 & 0 & 6 & 0 & 9 & 0 \\
+G3 & 7 & 0 & 9 & 0 & 4 & 0 & 6 & 0 \\
+H1 & 7 & 0 & 9 & 0 & 6 & 0 & 6 & 0 \\
+H2 & 6 & 0 & 6 & 1 & 4 & 0 & 4 & 0 \\
+H3 & 7 & 0 & 9 & 0 & 5 & 0 & 9 & 0 \\
+I1 & 5 & 0 & 7 & 0 & 5 & 0 & 7 & 0 \\
+I2 & 7 & 0 & 9 & 0 & 6 & 0 & 8 & 0 \\
+I3 & 7 & 0 & 9 & 1 & 5 & 0 & 7 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright A plus sign enlarges the set from 35 to 43 controls. A
+star applies the exclusion for intact source answers. Every total uses the best matching for that
+condition, with maxima taken separately by column.\par
+\end{table}
+
+Among the original 35 alternatives no assignment completed even one rectangle anywhere. Adding eight
+conditions closes part of the gap. At H2 and I3 an additional condition recovers one complete rectangle.
+The fixed main count there is also one. Under the enlarged comparison the main fixed rectangle total
+therefore exceeds the alternative maximum on four of nine comparisons.
+
+The fixed individual total remains above the enlarged control maximum on eight comparisons. The exception
+is again G3, where seven fixed answers face nine simultaneous ones. Figures 5 and 6 show every condition,
+including unsuccessful candidates, under the same favorable choice of an assignment for each condition.
+
+The comparison holds the number of transmitted coordinates from each donor fixed. The controls share
+trained networks and can share many coordinates. They are examples of alternative partitions. They do not
+exhaust possible linear changes of basis, nonlinear transformations or the set of all balanced binary
+masks.
+
+\subsection{Maximum simultaneous recoveries by condition}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/vallcells.pdf}
+\caption{Best total of paired exceptional cells, out of 24. Every entry uses its own best assignment. The highlighted column reports B1, which can exceed F1. The two additional partitions are to the right of the vertical line.}\label{fig:vallcells}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/vallquads.pdf}
+\caption{Best total of complete rectangles, out of six. Every entry uses its own best assignment. The highlighted column reports B4, which can exceed W4. The two additional partitions are to the right of the vertical line.}\label{fig:vallquads}
+\end{figure}
+
+\subsection{What if the intact states cannot give the right answers?}
+
+\begin{table}[htbp]\centering
+\caption{Repeating the test after removing every opportunity to copy.}\label{tab:vstrict}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{No} & \textbf{Some} & \textbf{All} & \textbf{EF} & \textbf{EW} & \textbf{EB} & \textbf{F1} & \textbf{W1} & \textbf{C1} & \textbf{F4} & \textbf{W4} & \textbf{C4} \\\midrule
+G1 & 7 & 17 & 0 & 0 & 0 & 5 & 2 & 9 & 6 & 0 & 0 & 0 \\
+G2 & 1 & 23 & 0 & 0 & 0 & 4 & 1 & 6 & 6 & 0 & 0 & 0 \\
+G3 & 2 & 22 & 0 & 0 & 0 & 5 & 0 & 5 & 4 & 0 & 0 & 0 \\
+H1 & 4 & 19 & 1 & 0 & 0 & 3 & 3 & 8 & 6 & 0 & 0 & 0 \\
+H2 & 3 & 20 & 1 & 0 & 0 & 4 & 1 & 7 & 4 & 0 & 0 & 0 \\
+H3 & 8 & 16 & 0 & 0 & 0 & 5 & 5 & 8 & 5 & 0 & 0 & 0 \\
+I1 & 6 & 17 & 1 & 0 & 0 & 5 & 3 & 6 & 5 & 0 & 0 & 0 \\
+I2 & 6 & 18 & 0 & 0 & 0 & 4 & 3 & 10 & 6 & 0 & 0 & 0 \\
+I3 & 4 & 18 & 2 & 0 & 0 & 4 & 3 & 8 & 5 & 0 & 0 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright No, Some and All split 24 addresses by opportunity. EF, EW
+and EB count rectangles eligible for credit under all, the least favorable and the most favorable
+assignment, ignoring performance. The last six entries require the correct decisions too. C uses the
+original control set.\par
+\end{table}
+
+Every pair of main fits admits an assignment under which \textbf{no rectangle is even eligible}. The
+corresponding strict minimum must be zero regardless of the network. The number of individually fixed
+successes exceeds the original strict control ceiling on none of the nine comparisons. We consequently
+cannot attribute the fixed-set advantage to answers unavailable at the top of the intact responses.
+
+There is a different, existential question. The largest number of simultaneously successful strict
+rectangles ranged from three to five for the main partition and was zero under all 43 alternatives. This
+observation was selected for attention after inspection. It did not satisfy the fixed or minimum
+criterion and was used to design a new test \cite{confirm}.
+
+For any complete rectangle a participating row donor appears twice with different correct symbols. The
+same is true of each column donor. In each network, to be eligible at every corner, every one of the four
+intact winners must therefore fall outside the pair of edited symbols. This condition is also sufficient
+for eligibility. Thus a strict completion recovers eight answers when \textbf{neither} symbol is the top
+answer on any of the eight intact evaluations. Both symbols can still be represented below the maximum.
+
+\subsection{A small positive margin and a rare miss measure different things}
+
+\begin{table}[htbp]\centering
+\caption{Exact order statistics of prediction leads, shown to five decimals.}\label{tab:vgap}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{A} & \textbf{B} & \textbf{C} & \textbf{Rad A} & \textbf{Rad B} & \textbf{Rad C} \\\midrule
+G1 & 3.44614 & 3.44614 & 9.19843 & 1.72307 & 1.72307 & 4.59921 \\
+G2 & 2.32785 & 2.32785 & 8.99232 & 1.16393 & 1.16393 & 4.49616 \\
+G3 & -0.34151 & -0.34151 & 8.14188 & 0.00000 & 0.00000 & 4.07094 \\
+H1 & 2.84935 & 2.87672 & 9.66388 & 1.42468 & 1.43836 & 4.83194 \\
+H2 & 0.39890 & 0.39890 & 9.25506 & 0.19945 & 0.19945 & 4.62753 \\
+H3 & -0.07646 & -0.07646 & 10.25143 & 0.00000 & 0.00000 & 5.12572 \\
+I1 & 3.89421 & 3.99022 & 8.68970 & 1.94710 & 1.99511 & 4.34485 \\
+I2 & -1.38205 & -1.38205 & 9.11875 & 0.00000 & 0.00000 & 4.55938 \\
+I3 & 0.17537 & 0.17537 & 9.86035 & 0.08768 & 0.08768 & 4.93017 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The first three values are logits in the units of (14).
+Corresponding radii in (15) are computed before rounding. A, B and C concern one fixed rectangle, one per
+assignment and one anywhere. The original integer records are retained in the display file.\par
+\end{table}
+
+H3 illustrates the difference. There were only 85 failures, but a worst assignment yielded a largest
+available minimum lead below zero. I3 never failed. Its fixed-rectangle radius approaches 0.08768 in
+logit units, much smaller than the 1.94710 on I1. The entries are rounded. The guarantee applies to
+changes strictly smaller than the exact radius.
+
+Allowing the successful rectangle to vary raises the guaranteed lead on H1 and I1. The identity of the
+count columns in Table 4 therefore conceals a measurable effect of reversing the order of choice in (14).
+In all nine comparisons the most favorable rectangle and assignment allow a minimum lead above eight.
+That statement is about the best opportunity to exhibit interaction and says little about the least
+favorable one.
+
+\subsection{Direct evaluation of the training contrast}
+
+\begin{table}[htbp]\centering
+\caption{Alternating contrasts on the six intact training rectangles.}\label{tab:vcontrast}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{Gap} \\\midrule
+G1L & 45.45 & 44.58 & 43.45 & 46.36 & 46.92 & 46.75 & 0.91173 \\
+G1R & -46.69 & -47.81 & -46.20 & -45.37 & -47.65 & -46.29 & -0.93338 \\
+G2L & 45.82 & 46.10 & 47.60 & 47.75 & 47.57 & 46.67 & 0.93837 \\
+G2R & -44.93 & -42.52 & -45.14 & -47.09 & -49.46 & -44.00 & -0.91050 \\
+G3L & 44.77 & 52.05 & 49.96 & 41.01 & 49.12 & 45.94 & 0.94286 \\
+G3R & -46.76 & -45.34 & -45.07 & -45.69 & -45.49 & -46.03 & -0.91455 \\
+H1L & 44.94 & 47.60 & 45.16 & 45.73 & 46.64 & 47.09 & 0.92383 \\
+H1R & -46.25 & -46.31 & -47.66 & -43.23 & -46.44 & -46.95 & -0.92281 \\
+H2L & 50.03 & 45.41 & 47.83 & 45.42 & 45.78 & 48.01 & 0.94161 \\
+H2R & -47.80 & -46.76 & -45.96 & -46.63 & -43.78 & -44.97 & -0.91960 \\
+H3L & 45.71 & 46.43 & 49.62 & 45.98 & 48.24 & 47.00 & 0.94333 \\
+H3R & -46.42 & -44.56 & -44.86 & -46.82 & -45.85 & -46.01 & -0.91507 \\
+I1L & 49.86 & 49.67 & 49.35 & 51.88 & 50.82 & 47.75 & 0.99780 \\
+I1R & -48.81 & -46.38 & -48.02 & -47.55 & -46.87 & -45.81 & -0.94477 \\
+I2L & 47.25 & 47.26 & 46.08 & 49.45 & 44.97 & 46.58 & 0.93863 \\
+I2R & -46.22 & -43.47 & -44.16 & -44.67 & -44.28 & -41.36 & -0.88052 \\
+I3L & 47.06 & 44.43 & 48.24 & 48.57 & 46.74 & 49.04 & 0.94692 \\
+I3R & -45.54 & -43.13 & -48.34 & -50.12 & -47.54 & -50.75 & -0.95139 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright L and R denote the copy used to compute all logits. Gap is
+the mean loss under Right labels minus that under Left labels at the same parameters, as in (12). It is
+negative when the parameters favor Right.\par
+\end{table}
+
+Across 108 intact contrasts the minimum absolute value was 41.01 to the displayed precision. Each has the
+direction favored by its training version. By (13) the least distance to separate additivity of the
+two-label difference exceeds five in the stated units. The loss differences were independently recomputed
+from both labelings. These are intact logits on fitted inputs. They are distinct from the exchanged
+logits measured above.
+
+\section{How much does sharing the explanation cost?}
+
+The first secondary prediction asks whether $S>L$ on all nine main fit pairs. The answer in the separate
+computation is \textbf{yes} \cite{odres}. This comparison deliberately gives the alternative model access
+to all successful decisions before it chooses its scores. It is a limit on what those scores could
+preserve.
+
+\begin{table}[htbp]\centering
+\caption{Best additive explanations. Original paired successes.}\label{tab:vorder}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{N} & \textbf{T} & \textbf{L} & \textbf{S} & \textbf{S\ensuremath{-}L} & \textbf{Other} & \textbf{Ties} & \textbf{Z} & \textbf{D} \\\midrule
+G1 & 5,356,252 & 115,139,617 & 21,442,877 & 22,378,437 & 935,560 & 0 & 43 & 0 & 3 \\
+G2 & 5,356,252 & 116,189,086 & 21,155,535 & 22,019,136 & 863,601 & 0 & 43 & 0 & 2 \\
+G3 & 5,356,252 & 101,009,465 & 13,261,546 & 14,779,675 & 1,518,129 & 0 & 43 & 0 & 3 \\
+H1 & 561,695 & 13,239,368 & 3,134,702 & 3,149,652 & 14,950 & 0 & 43 & 0 & 2 \\
+H2 & 561,695 & 12,546,711 & 2,487,127 & 2,498,645 & 11,518 & 2500 & 1 & 0 & 1 \\
+H3 & 561,695 & 12,061,092 & 2,002,929 & 2,064,199 & 61,270 & 0 & 43 & 0 & 2 \\
+I1 & 767,352 & 17,003,266 & 3,359,635 & 3,427,576 & 67,941 & 0 & 43 & 0 & 1 \\
+I2 & 767,352 & 16,118,648 & 2,681,717 & 2,753,473 & 71,756 & 0 & 43 & 0 & 3 \\
+I3 & 767,352 & 16,950,159 & 3,206,361 & 3,270,882 & 64,521 & 14,374 & 1 & 0 & 2 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright N counts assignments and T paired hits. L and S give the
+least losses under separate and shared explanations. Other is the largest S among 43 controls. Ties
+counts controls reaching that maximum. Z counts rectangles with zero L and positive S. D counts
+rectangles with positive S minus L.\par
+\end{table}
+
+For example, among the 115,139,617 paired successes counted on G1 with their assignment multiplicities,
+the examiner must sacrifice at least 21,442,877 even with separate explanations. Requiring the same
+functions across assignments raises this minimum to 22,378,437. The difference of 935,560 is the price of
+enforcing consistency across contexts. These are counts over 5,356,252 assignments sharing many sources.
+
+An alternative partition need not make many correct predictions. Its successes then impose fewer
+inequalities. A cost of zero says only that these particular inequalities can be satisfied. It is
+possible to earn zero by never succeeding. We give the direct comparisons of successful answers in
+Section 7.
+
+\subsection{Relative size and assignment support}
+
+\begin{table}[htbp]\centering
+\caption{Counts per assignment and proportions. Original paired successes.}\label{tab:vaverage}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{T/N} & \textbf{L/N} & \textbf{S/N} & \textbf{Gain} & \textbf{\% T} & \textbf{\% L} & \textbf{\% S} & \textbf{\% Gain} & \textbf{\% Hit} \\\midrule
+G1 & 21.4963 & 4.0033 & 4.1780 & 0.1747 & 89.5679 & 16.6806 & 17.4083 & 0.7278 & 19.4359 \\
+G2 & 21.6922 & 3.9497 & 4.1109 & 0.1612 & 90.3843 & 16.4570 & 17.1288 & 0.6718 & 18.9511 \\
+G3 & 18.8582 & 2.4759 & 2.7593 & 0.2834 & 78.5760 & 10.3163 & 11.4972 & 1.1810 & 14.6320 \\
+H1 & 23.5704 & 5.5808 & 5.6074 & 0.0266 & 98.2099 & 23.2533 & 23.3642 & 0.1109 & 23.7900 \\
+H2 & 22.3372 & 4.4279 & 4.4484 & 0.0205 & 93.0718 & 18.4496 & 18.5350 & 0.0854 & 19.9147 \\
+H3 & 21.4727 & 3.5659 & 3.6749 & 0.1091 & 89.4695 & 14.8578 & 15.3123 & 0.4545 & 17.1145 \\
+I1 & 22.1584 & 4.3782 & 4.4668 & 0.0885 & 92.3265 & 18.2426 & 18.6115 & 0.3689 & 20.1583 \\
+I2 & 21.0055 & 3.4948 & 3.5883 & 0.0935 & 87.5231 & 14.5615 & 14.9512 & 0.3896 & 17.0825 \\
+I3 & 22.0892 & 4.1785 & 4.2626 & 0.0841 & 92.0382 & 17.4103 & 17.7607 & 0.3503 & 19.2971 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Gain is the decrease in loss from fitting separate
+explanations, divided by N. The first four percentages use 24 times N as denominator. The last gives
+shared losses as a percentage of hits. All values are rounded for display only.\par
+\end{table}
+
+Sharing adds between 0.0854 and 1.1810 percentage points of all opportunities to the loss. Thus a large
+absolute count need not imply a large rate. The cost of explaining all successes under one set of scores,
+including conflicts already present within assignments, ranges from 14.63 to 23.79 percent of those
+successes. The sharp upper bound on that fraction is 25 percent by (18).
+
+\begin{table}[htbp]\centering
+\caption{Feasible source pairs on 24 edited addresses.}\label{tab:vgeometry}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Table} & \textbf{Assignments} & \textbf{Local pairs} & \textbf{Admitted} & \textbf{Excluded} \\\midrule
+G & 5,356,252 & 629 & 605 & 24 \\
+H & 561,695 & 641 & 600 & 41 \\
+I & 767,352 & 470 & 436 & 34 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Local pairs are all choices with the right source row and
+column, including pairs that conflict or cannot be extended. Admitted pairs occur in at least one perfect
+matching.\par
+\end{table}
+
+All costs use extendible pairs with their actual multiplicities. Even two legal donor edges may fail to
+extend together. A method that used all local pairs would place extra constraints on the examiner. A
+method that counted every feasible pair only once would answer another question about frequency.
+
+\subsection{Does the difference survive removing every complete occurrence?}
+
+\begin{table}[htbp]\centering
+\caption{Costs on incomplete patterns. Original paired successes.}\label{tab:vpartial}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{T} & \textbf{L} & \textbf{S} & \textbf{U} & \textbf{R} & \textbf{E} & \textbf{Pos} & \textbf{Mix} & \textbf{\% R} \\\midrule
+G1 & 115,139,617 & 21,442,877 & 22,378,437 & 29,368,109 & 876,141 & 59,419 & 3 & 1 & 0.6816 \\
+G2 & 116,189,086 & 21,155,535 & 22,019,136 & 31,566,946 & 863,601 & 0 & 2 & 0 & 0.6718 \\
+G3 & 101,009,465 & 13,261,546 & 14,779,675 & 47,963,281 & 1,453,193 & 64,936 & 3 & 1 & 1.1304 \\
+H1 & 13,239,368 & 3,134,702 & 3,149,652 & 700,560 & 12,488 & 2462 & 2 & 1 & 0.0926 \\
+H2 & 12,546,711 & 2,487,127 & 2,498,645 & 2,598,203 & 7453 & 4065 & 1 & 1 & 0.0553 \\
+H3 & 12,061,092 & 2,002,929 & 2,064,199 & 4,049,376 & 57,907 & 3363 & 2 & 1 & 0.4296 \\
+I1 & 17,003,266 & 3,359,635 & 3,427,576 & 3,564,726 & 52,893 & 15,048 & 1 & 1 & 0.2872 \\
+I2 & 16,118,648 & 2,681,717 & 2,753,473 & 5,391,780 & 71,756 & 0 & 3 & 0 & 0.3896 \\
+I3 & 16,950,159 & 3,206,361 & 3,270,882 & 4,124,715 & 64,521 & 0 & 2 & 0 & 0.3503 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright U counts hits after removing complete patterns. R gives
+the minimum losses on what remains. E gives additional losses from requiring the same order to cover
+complete and incomplete instances. Pos and Mix count rectangles with R and E positive, respectively. The
+last column divides R by 24 times N and gives the percentage.\par
+\end{table}
+
+\textbf{Yes, on every fitted pair.} There is residual conflict in 19 of 54 individual rectangles. The
+residual cost ranges from 0.0553 to 1.1304 percent of all original opportunities. Removing complete
+instances is a local operation. The same assignment might still contain hits on five other rectangles. We
+do not require a matching to have failed everywhere.
+
+The difference is not always exhausted by residual conflict. In six of 54 rectangles, $E>0$. Consider the
+second rectangle of G1. It contributes 20,781,173 hits and 4,730,181 complete occurrences. Subtracting
+four times that last count leaves 1,860,449 hits. Even ignoring the complete occurrences, at least
+164,263 of the remaining hits must be lost. Summing the separate minima would predict 4,894,444 losses.
+The exact minimum on the original graph is 4,953,863. The extra 59,419 measures incompatibility between
+optimal solutions to the two parts.
+
+The two checks use all 4,752 graphs for full costs, including both rules and all 44 conditions. They then
+verify the 108 reduced graphs for the main intervention. Appendix B gives the cost and optimality checks.
+The supplied digital tables include the full 54-row decomposition under each scoring rule.
+
+\subsection{Requiring that neither intact input gives the taught answer}
+
+\begin{table}[htbp]\centering
+\caption{Best additive explanations. With copy exclusion.}\label{tab:vordersx}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{N} & \textbf{T} & \textbf{L} & \textbf{S} & \textbf{S\ensuremath{-}L} & \textbf{Other} & \textbf{Ties} & \textbf{Z} & \textbf{D} \\\midrule
+G1 & 5,356,252 & 85,200,454 & 5,235,525 & 7,200,507 & 1,964,982 & 0 & 43 & 0 & 5 \\
+G2 & 5,356,252 & 72,646,408 & 4,137,180 & 7,125,606 & 2,988,426 & 0 & 43 & 0 & 6 \\
+G3 & 5,356,252 & 70,893,409 & 2,121,838 & 4,159,202 & 2,037,364 & 0 & 43 & 0 & 5 \\
+H1 & 561,695 & 8,432,009 & 308,049 & 371,544 & 63,495 & 0 & 43 & 0 & 4 \\
+H2 & 561,695 & 8,376,079 & 399,037 & 651,644 & 252,607 & 0 & 43 & 0 & 5 \\
+H3 & 561,695 & 8,273,130 & 705,474 & 821,081 & 115,607 & 0 & 43 & 0 & 4 \\
+I1 & 767,352 & 11,417,044 & 566,901 & 740,336 & 173,435 & 0 & 43 & 0 & 5 \\
+I2 & 767,352 & 11,947,857 & 715,286 & 872,647 & 157,361 & 0 & 43 & 0 & 3 \\
+I3 & 767,352 & 11,201,749 & 485,738 & 895,244 & 409,506 & 0 & 43 & 0 & 4 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright N counts assignments and T paired hits. L and S give the
+least losses under separate and shared explanations. Other is the largest S among 43 controls. Ties
+counts controls reaching that maximum. Z counts rectangles with zero L and positive S. D counts
+rectangles with positive S minus L.\par
+\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Counts per assignment and proportions. With copy exclusion.}\label{tab:vaverages}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{T/N} & \textbf{L/N} & \textbf{S/N} & \textbf{Gain} & \textbf{\% T} & \textbf{\% L} & \textbf{\% S} & \textbf{\% Gain} & \textbf{\% Hit} \\\midrule
+G1 & 15.9067 & 0.9775 & 1.3443 & 0.3669 & 66.2780 & 4.0728 & 5.6013 & 1.5286 & 8.4513 \\
+G2 & 13.5629 & 0.7724 & 1.3303 & 0.5579 & 56.5122 & 3.2183 & 5.5431 & 2.3247 & 9.8086 \\
+G3 & 13.2356 & 0.3961 & 0.7765 & 0.3804 & 55.1485 & 1.6506 & 3.2355 & 1.5849 & 5.8668 \\
+H1 & 15.0117 & 0.5484 & 0.6615 & 0.1130 & 62.5488 & 2.2851 & 2.7561 & 0.4710 & 4.4064 \\
+H2 & 14.9121 & 0.7104 & 1.1601 & 0.4497 & 62.1340 & 2.9601 & 4.8339 & 1.8738 & 7.7798 \\
+H3 & 14.7289 & 1.2560 & 1.4618 & 0.2058 & 61.3703 & 5.2332 & 6.0908 & 0.8576 & 9.9247 \\
+I1 & 14.8785 & 0.7388 & 0.9648 & 0.2260 & 61.9937 & 3.0782 & 4.0200 & 0.9417 & 6.4845 \\
+I2 & 15.5702 & 0.9321 & 1.1372 & 0.2051 & 64.8760 & 3.8840 & 4.7384 & 0.8545 & 7.3038 \\
+I3 & 14.5979 & 0.6330 & 1.1667 & 0.5337 & 60.8247 & 2.6375 & 4.8611 & 2.2236 & 7.9920 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Gain is the decrease in loss from fitting separate
+explanations, divided by N. The first four percentages use 24 times N as denominator. The last gives
+shared losses as a percentage of hits. All values are rounded for display only.\par
+\end{table}
+
+Here the absolute shared loss falls on every fit pair. The additional cost of sharing, $S-L$,
+\textbf{rises} on every pair. For G2 it grows from 863,601 to 2,988,426. Subsetting hits can only lower
+or preserve each minimum separately. There is no such monotonicity for the difference of the two minima.
+
+\subsection{Which conflicts survive the exclusion?}
+
+\begin{table}[htbp]\centering
+\caption{Costs on incomplete patterns. With copy exclusion.}\label{tab:vpartials}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{T} & \textbf{L} & \textbf{S} & \textbf{U} & \textbf{R} & \textbf{E} & \textbf{Pos} & \textbf{Mix} & \textbf{\% R} \\\midrule
+G1 & 85,200,454 & 5,235,525 & 7,200,507 & 64,258,354 & 1,964,982 & 0 & 5 & 0 & 1.5286 \\
+G2 & 72,646,408 & 4,137,180 & 7,125,606 & 56,097,688 & 2,988,426 & 0 & 6 & 0 & 2.3247 \\
+G3 & 70,893,409 & 2,121,838 & 4,159,202 & 62,406,057 & 2,037,364 & 0 & 5 & 0 & 1.5849 \\
+H1 & 8,432,009 & 308,049 & 371,544 & 7,199,813 & 63,495 & 0 & 4 & 0 & 0.4710 \\
+H2 & 8,376,079 & 399,037 & 651,644 & 6,779,931 & 252,607 & 0 & 5 & 0 & 1.8738 \\
+H3 & 8,273,130 & 705,474 & 821,081 & 5,451,234 & 115,607 & 0 & 4 & 0 & 0.8576 \\
+I1 & 11,417,044 & 566,901 & 740,336 & 9,149,440 & 173,435 & 0 & 5 & 0 & 0.9417 \\
+I2 & 11,947,857 & 715,286 & 872,647 & 9,086,713 & 157,361 & 0 & 3 & 0 & 0.8545 \\
+I3 & 11,201,749 & 485,738 & 895,244 & 9,258,797 & 409,506 & 0 & 4 & 0 & 2.2236 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright U counts hits after removing complete patterns. R gives
+the minimum losses on what remains. E gives additional losses from requiring the same order to cover
+complete and incomplete instances. Pos and Mix count rectangles with R and E positive, respectively. The
+last column divides R by 24 times N and gives the percentage.\par
+\end{table}
+
+In this comparison 41 of 54 rectangles now have $R>0$. Each has $E=0$, as do the remaining thirteen. A
+compatible optimizer for complete and incomplete instances therefore exists in each of these graphs. The
+shared penalty above $L$ comes entirely from the residual patterns.
+
+The two deletion operations need to be ordered. We first define whether each original hit remains
+eligible after excluding possible copies. We then declare rectangles complete using those remaining hits,
+and only then remove all their hits. For example, if a previously complete rectangle loses exactly one
+hit in the first step, its three other hits now contribute to the residual graph. Starting by deleting
+the original complete rectangles would have discarded all three.
+
+The zeros in column Z do not contradict this result. They indicate that no \textbf{entire rectangle
+across all assignments} had zero complete instances and a positive shared loss before removing those
+instances. The partial analysis applies a different question to every rectangle, regardless of whether
+some other assignment succeeded at all four corners.
+
+\section{What follows from the intervention?}
+
+\subsection{A recoverable exception is different from a correct inference}
+
+The examiner did not supply the taught symbols. The two teaching versions assign opposite symbols at
+every edited address, and neither assigned answer equals the clean one. No algorithm applying the
+underlying rule alone could succeed there. Even knowing every pairwise training count could not tell an
+observer which version to implement. The answer has to depend on information specific to the assignment
+of labels.
+
+The examiner did supply something consequential. Each reminder was selected with knowledge of a row or a
+column of the target. The assignment also allowed no conflicts elsewhere in the test. The step following
+this substitution is ordinary network computation, but the substituted state need never occur in ordinary
+use. The results concern a way of accessing trained associations. They do not show that the networks can
+construct that access path on their own.
+
+\subsection{What can explain a successful rectangle?}
+
+A simple countermodel has a table of arbitrary pairs of row and column codes. It extracts a row code from
+the first donor and a column code from the second and applies a nonlinear table lookup. This would
+explain every taught rectangle and perform arbitrarily on unseen addresses. Nothing about the alternating
+test forbids that mechanism.
+
+A different countermodel has neither a pure row representation nor a pure column representation. Each
+donor contains a joint representation of its own two inputs. A later transformation can recover the
+desired row from one, the desired column from the other and map them to the taught answer. This could
+give the same measurements. The state split has a reproducible effect on the readout without identifying
+which functions the coordinates perform on natural inputs.
+
+\subsection{Distinguishing sourcing, scoring and storage}
+
+Changing the assignment can have three effects. It changes which fragments reach the query. It can change
+whether an intact source already answers correctly. It may also change which obstruction to a shared
+explanation is visible. An unchanged number of correct decisions across two runs is silent about all
+three.
+
+For example, suppressing credit for every opportunity to copy removes some genuine successes of a
+mechanism that could have recombined fragments. Conversely, keeping a rectangle with no such opportunity
+leaves open the possibility that both intact networks rank the taught answer second on their source
+questions. A choice rule might combine those two preferences. This prompted the additional intact-score
+analysis specified later \cite{ypool}. That analysis uses a different examiner and its own criteria.
+
+\subsection{A stronger standard of evidence}
+
+A useful replication would modify both the structure of the inputs and the initial weights. It could
+separate training exceptions by distance along a sequence, reassign the unaltered destinations or use a
+different state decomposition. Source choices and any new claims should be recorded before the
+corresponding measurements. A matched architecture comparison would be necessary to attribute an
+advantage to these recurrent dynamics.
+
+For the present experiment the appropriate conclusion is limited. Complete rectangles can sometimes be
+guaranteed after an imposed exchange despite a lack of reliable rule use. The all-panel prediction
+failed, and no single rectangle survived both changing the assignment and changing the initialization on
+any table. The unit of that claim is a specified finite intervention on a fitted network.
+
+\FloatBarrier\appendix
+\section{Extremal examples for the order comparison}
+
+The empirical source graph is sparse. In this appendix we isolate which differences in cost are possible
+under explicit, simpler assumptions on assignments. The binary hit indicators in the proofs encode
+whether \textbf{both} taught answers were recovered. In particular, a one in a matrix never means a fixed
+choice of the same answer on all four corners.
+
+\subsection{Two choices without replacement}
+
+Consider one rectangle. Draw two distinct values $x_{0},x_{1}$ in order from a set of size $d$, and
+separately two distinct $y_{0},y_{1}$ from a set of size $e$, with $d,e\geq 2$. Use every such draw once.
+Index the four questions by $i,j\in \{0,1\}$. At each question fix an arbitrary binary hit function of
+$(x_{i},y_{j})$. It may be different at the four questions. A choice at one corner occurs $h=(d-1)(e-1)$
+times among $N=deh$ assignments.
+
+\textbf{Proposition 4.} Equality in the stronger bound $S-L\leq 3(N-L)/4$ holds just when every pair hits
+at every corner, or when one pair misses at all four corners and there is no other miss. In the latter
+case
+
+\begin{equation}\label{eq:20}
+\fitmath{\begin{gathered}
+T=4(de-1)h,\quad L=(de-4)h,\quad S=(de-1)h.
+\end{gathered}}
+\end{equation}
+
+Equality in the absolute bound $(S-L)/(4N)\leq 3/16$ holds exactly in the second case with $d=e=2$.
+
+\textbf{Proof, necessity.} Equality in (18) requires $T=3N+L$ and $S=T/4$. Hence no assignment has two
+misses. All four cyclic cuts attain the minimum, since the least equals their mean. Within any of those
+orders, every permutation inside a group has the same cost.
+
+Choose any vertex, place it last in a cyclic order ending in its group and move it to the front. Its
+outgoing arcs cease to be backward. Its incoming arcs become backward. Optimality of the starting order
+forces incoming weight to be at least outgoing weight. Summing over vertices gives equality at every
+vertex. The graph including every possible pair has balanced weights too. Subtraction shows that the
+missing arcs balance at every vertex.
+
+At one row vertex with value $x$, the adjacent corners have equally many missing pairs because all
+weights are $h$. If both sets are nonempty, every $y$ involved at one corner must equal every $y$
+involved at the other. Otherwise the two different values of $y$ could be placed together in a legal
+assignment with two misses. Thus both sets are empty or both consist of the same single value.
+
+At a column vertex the same argument applies to $x$. Consequently all four missing-pair sets coincide and
+constitute a partial matching of the two value sets. Two different members could appear at diagonally
+opposite corners in the same assignment. Hence there is at most one missing pair in the common set.
+
+\textbf{Sufficiency.} One missing pair can be used at only one corner of any legal assignment. Each
+corner loses $h$ occurrences, giving the first two counts in (20). For every other pair $(x,y)$ the two
+row vertices bearing $x$ and the two column vertices bearing $y$ support a directed four-cycle, each of
+its arcs of weight $h$. The cycles for different pairs share no arcs. Every order must lose at least $h$
+per cycle, giving $S\geq (de-1)h$. The cyclic cut attains it. With no missing pair the argument gives
+$S=L=N$.
+
+The stronger bound can meet the absolute one only if $L=0$. Equation (20) then requires $de=4$. This
+proves the characterization \cite{vproof}. Notice that using the same $x$ in both row groups and the same
+$y$ in both column groups is illegal in an individual assignment. The resulting cycles are valid
+restrictions on \textbf{one shared explanation}.
+
+\subsection{Exhausting the smallest design}
+
+For $d=e=2$, there are eight vertices and 16 possible arcs. The four assignments are the Cartesian
+product of the two possible permutations in each role. Every potential arc has weight one. We specify a
+graph by a 16-bit integer. For corner $i,j$ and choices $x,y$ the bit index is $8i+4j+2x+y$.
+
+One calculation marks the forward-arc set of each of the 40,320 orders, then all their subsets. The
+number of edges that must be removed to reach a marked subset gives the optimum. Another calculation
+never enumerates orders. It chooses a directed cycle when one exists. Some arc of that cycle must
+disappear, so minimize over which one is removed and recurse. The indecomposable step of this method is
+finding a cycle. The two procedures agree for all 65,536 graphs in both traversal checks \cite{vchk}.
+
+\begin{table}[htbp]\centering
+\caption{Additional losses when one explanation must serve all four assignments.}\label{tab:vbincount}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{S minus L} & \textbf{0} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{Total} \\\midrule
+Graphs & 45,302 & 19,036 & 1,194 & 4 & 65,536 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\end{table}
+
+The four maximizing masks in decimal are 30583, 48059, 56797 and 61166. These four and the full mask
+65535 are the only ones attaining the stronger bound in Proposition 4. The finite check can detect errors
+in signs, masks and denominators. It contributes no neural evidence.
+
+\subsection{Interpreting the maximum}
+
+A gap of three on this design means that fitting one function instead of separate functions costs three
+additional successes across the 16 opportunities. It is neither the number of incorrect answers in the
+original neural model nor a rate conditioned on the occasions when it gave a right answer. The latter
+denominator can differ between designs and between models.
+
+\subsection{Reduction to counts of all-one rectangles}
+
+Suppose the four corners have the \textbf{same} hit matrix $H$ of size $d\times e$. Let $m$ count its
+ones and $Q$ count all-one two-by-two submatrices with unordered rows and unordered columns. Then
+
+\begin{equation}\label{eq:21}
+\fitmath{\begin{gathered}
+S=mh,\quad L=4Q,\quad S-L=mh-4Q.
+\end{gathered}}
+\end{equation}
+
+\textbf{Proof.} Each one supports its own four-cycle in the joint constraint graph as in Proposition 4.
+These cycles share no arcs. Every order pays at least $h$ per one, and ordering entire groups cyclically
+attains this lower bound. An all-one submatrix produces exactly four ordered assignments with four hits.
+All complete assignments arise this way.
+
+In this case $R=S-L$ and $E=0$ in (19). For a fixed one in the matrix, whichever corner of the cycle we
+select, the number of its occurrences removed by deleting complete assignments equals the number of
+all-one submatrices containing that one. Once the corner is specified, the other row and column of a
+submatrix determine the rest of the assignment. The residual weights on the four arcs remain equal. Apply
+the disjoint-cycle lower bound and cyclic cut again.
+
+\subsection{Relation to established extremal problems}
+
+At fixed $m$, maximizing (21) amounts to minimizing the number of four-cycles in a bipartite graph with
+$m$ edges. Common-neighbor counts, degree balancing, Jensen's inequality and four-cycle supersaturation
+are established methods. Nagy \cite{nagy} treats the balanced bipartite setting in particular. We give
+the short calculations to make explicit what they imply for \textbf{this normalization and cost
+difference}. The new role of the matrix is to indicate where a pair of neural decisions succeeds, while
+the required signs still alternate. The argument applies only to the idealized distribution of sources in
+this appendix.
+
+\subsection{A bound with a fixed number of rows}
+
+Let $D(d,e)$ be the maximum of $(S-L)/(4N)$ over common matrices of size $d\times e$. Put $k=\lfloor
+\alpha \rfloor $ for $0\leq \alpha \leq d$. Interpolate the probability of including a specified pair of
+rows in a column of average weight $\alpha $ by
+
+\begin{equation}\label{eq:22}
+\fitmath{\begin{gathered}
+b(\alpha )=\frac{k(k-1)+2k(\alpha -k)}{d(d-1)}.
+\end{gathered}}
+\end{equation}
+
+Define the following constant and finite-size bound \cite{vdens}.
+
+\begin{equation}\label{eq:23}
+\fitmath{\begin{gathered}
+J(d)=\frac{1}{4} \max _{0\leq \alpha \leq d} (\alpha /d-b(\alpha )^{2}), \\
+J(d)\leq D(d,e)\leq J(d)+\frac{1}{16(e-1)}.
+\end{gathered}}
+\end{equation}
+
+\textbf{Upper bound.} Set $\alpha =m/e$. For each unordered pair of distinct rows let $r$ be the number
+of columns containing a one in both and put $p=r/e$. A column of weight $t$ contributes $t(t-1)/2$ to the
+sum of $r$. At fixed total weight this sum is least when column weights differ by at most one. Moving one
+unit from a weight to another at least two smaller reduces the sum. It follows that the average $p$ over
+row pairs is at least $b(\alpha )$.
+
+Conditional on the row pair, the chance of two hits in both columns is $r(r-1)/(e(e-1))$. Thus
+
+\begin{equation}\label{eq:24}
+\fitmath{\begin{gathered}
+L/N=\operatorname{mean}(p^{2}-p(1-p)/(e-1)) \\
+\geq b(\alpha )^{2}-\frac{1}{4(e-1)}.
+\end{gathered}}
+\end{equation}
+
+We used nonnegative variance and $p(1-p)\leq 1/4$. Since $S/N=\alpha /d$, (24) gives the upper bound.
+
+\textbf{Lower bound.} Independently choose the weight of each column as $k$ or $k+1$ with probabilities
+$1-(\alpha -k)$ and $\alpha -k$. At $\alpha =d$ choose $d$. Within each column use a uniformly random
+subset of the specified size. Each row is included with probability $\alpha /d$ and each fixed pair with
+probability $b(\alpha )$. Different columns are independent, so the expected values of $S/N$ and $L/N$
+are $\alpha /d$ and $b(\alpha )^{2}$. Some deterministic matrix attains at least their expected
+difference. Maximize over $\alpha $ to conclude (23).
+
+On $[0,1]$ the objective increases. On each interval $[k,k+1]$ with $k\geq 1$ it is a concave quadratic
+and is maximized at $b(\alpha )=(d-1)/(4k)$ if this lies in the range, otherwise at the nearer endpoint
+of that range. The resulting bound becomes exact as $e$ tends to infinity with $d$ fixed.
+
+\begin{table}[htbp]\centering
+\caption{Five exact fixed-row limits from (23).}\label{tab:vlimits}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrr@{}}\toprule
+\textbf{Rows} & \textbf{Mean column weight} & \textbf{Pair inclusion} & \textbf{Limiting gap} \\\midrule
+2 & 5/4 & 1/4 & 9/64 \\
+3 & 2 & 1/3 & 5/36 \\
+4 & 21/8 & 3/8 & 33/256 \\
+5 & 28/9 & 1/3 & 23/180 \\
+6 & 4 & 2/5 & 19/150 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\end{table}
+
+\subsection{Exact finite result for two rows}
+
+Any empty column could gain a single one without increasing $Q$. A maximizing matrix therefore has one or
+two ones per column. Let $t$ columns have two. Then $m=e+t$ and $Q=t(t-1)/2$. Maximize
+$(e+t)(e-1)-2t(t-1)$ over integers. All nearest integers to $(e+1)/4$ attain it. For each such $t$,
+choose those columns freely and choose one of two occupied rows independently in each remaining column.
+This gives the exact number of maximizers, including when there are two choices of $t$.
+
+\subsection{The limit when both sides grow}
+
+Now put $p=m/(de)$. Temporarily sample two rows and two columns independently \textbf{with} replacement.
+For fixed rows, let $z$ be the fraction of columns occupied in both rows. The probability that all four
+entries hit is the mean of $z^{2}$, at least the squared mean of $z$. The mean of $z$ is itself the mean
+squared column density, at least $p^{2}$. Hence the probability of four hits is at least $p^{4}$.
+
+The probability of at least one collision is $\rho =1-(1-1/d)(1-1/e)$. Conditional on no collision the
+four-hit probability is $L/N$. Thus $L/N\geq p^{4}-\rho $. Conversely for independent random entries at
+probability $p$, legal assignments use four distinct entries. The expected gap divided by $4N$ is
+$(p-p^{4})/4$. Maximize this at $p=4^{-1/3}$ to obtain
+
+\begin{equation}\label{eq:25}
+\fitmath{\begin{gathered}
+\frac{3}{16\times 4^{1/3}} \leq  D(d,e) \leq  \frac{3}{16\times 4^{1/3}} + \rho /4.
+\end{gathered}}
+\end{equation}
+
+The limit is approximately 0.11812 of the available paired decisions. This is a different statement from
+the fixed-row limit or the absolute upper bound for arbitrary local hit patterns. The following maxima
+use every binary matrix of the stated dimensions \cite{vdcode}.
+
+\begin{table}[htbp]\centering
+\caption{Maxima in the common-matrix design, 2 to 4 rows and columns.}\label{tab:vdense}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Size} & \textbf{Assignments} & \textbf{Matrices} & \textbf{Max. gap} & \textbf{Maximizers} & \textbf{Fraction} \\\midrule
+2 \ensuremath{\times} 2 & 4 & 16 & 3 & 4 & 3/16 \\
+2 \ensuremath{\times} 3 & 12 & 64 & 8 & 12 & 1/6 \\
+2 \ensuremath{\times} 4 & 24 & 256 & 15 & 32 & 5/32 \\
+3 \ensuremath{\times} 3 & 36 & 512 & 24 & 6 & 1/6 \\
+3 \ensuremath{\times} 4 & 72 & 4,096 & 44 & 36 & 11/72 \\
+4 \ensuremath{\times} 4 & 144 & 65,536 & 84 & 24 & 7/48 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\end{table}
+
+\subsection{An example attaining the upper limit for E}
+
+Take four vertices A, B, C and D, one in each cyclic group. Include one complete assignment with directed
+cycle A to B to C to D to A. Add three paths, each of length three. They go from B to A, C to B and D to
+C. Use two fresh intermediate vertices on every path. Every step goes forward one group, including the
+wrap from the last group to the first.
+
+Give every path edge weight three. To do this add three assignments that include that edge and two unique
+filler vertices for the unused groups. Declare that edge the sole hit on those assignments. Every pair
+with a filler misses. There is thus a consistent local hit function on 28 distinct assignments, with ten
+nonisolated vertices.
+
+Upon removing the complete assignment, the paths form a chain from D through C and B to A. So $R=0$. An
+order respecting the chain reverses three of the four arcs of the original cycle. An order violating the
+chain pays at least three on the paths alone. Hence $S=3$, $L=1$ and $E=2=2L$.
+
+This is an example for \textbf{general allowed assignment families} \cite{vpart}. We do not assume that
+its choices are the perfect matchings of a monitoring graph. In particular, it would be unjustified to
+transfer sharpness automatically to the trained networks.
+
+\subsection{Verification of the construction}
+
+An independent calculation traverses all 3,628,800 orders of the ten active vertices. Further tests
+compare against direct permutations on 36 small graphs, exhaust 656 common binary matrices in four sizes
+and reject malformed inputs \cite{vpartcheck}. An early test of a deliberately missing arc initially
+failed because the implementation raised a missing-key error. The verifier now checks containment
+explicitly. This change preceded the measurement and does not alter the objective on any legal graph.
+
+\section{Recomputing the estimands}
+
+\subsection{Recover the installed system}
+
+Read the input and initialization commitments. Recreate the ordinary model and load the immutable
+endpoint in an isolated working directory. Verify its configuration, parameter count, input and label
+digests, checkpoints, saved step sequence and curve. Compare both versions and both decays for common
+starting weights within each start.
+
+Evaluate the model on the untouched practice, monitoring and reserved sets. Separately, stop all 115
+monitoring questions after the second input. Concatenate the four 32-dimensional blocks. Check that
+running the ordinary last step on these stored states recovers exactly the original monitoring decisions.
+
+For every one of the eleven base masks, assemble all $115^{2}$ ordered source pairs, including equal
+indices. Evaluate the complement as well. Interchanging the two source indices and complementing every
+bit gives the same numerical input to the query. Require equality of the transposed decision tables and
+agreement on the diagonal with the original 115 predictions. Use one table plus its transpose for the
+archive. A separate process reverses the order of evaluating networks, partitions and sources.
+
+\subsection{Do not combine incompatible sources}
+
+A local pair at a target determines two forced edges in a common matching. Reject a pair with conflicting
+edges. Even two disjoint edges might leave too few columns for the remaining rows. Require a completion
+before counting the pair as possible. To check this, remove the two incident rows and columns and run an
+augmenting-path matching test on the remaining graph.
+
+A pair found anywhere says little about the number of addresses that can be solved \textbf{together}. The
+next checks deal directly with simultaneous events. The stored support table, optimum witnesses and
+exhaustive output distributions provide three different ways to detect contradictions among the
+measurements.
+
+\subsection{Forcing edges}
+
+For an ordinary paired success at one cell, force its row source and column source. A complete rectangle
+requires two such pairs on the diagonal. Those four forced edges also determine both off-diagonal pairs.
+Require successes there too and a matching extending the forced set. A single pair giving a miss at any
+of the four corners suffices to force a failure of that rectangle.
+
+The first search branches over compatible sets that force a desired outcome and a branch that omits the
+current test. It can prune infeasible prefixes and bounds that cannot improve the current count
+\cite{vcheck}. A failure has several possible certificates. Each rectangle is removed from further
+branching after it has been settled, so a rectangle with three bad corners cannot earn three failures.
+Maximize failures to minimize successes. Replay the optimum with a complete matching. For a fixed address
+or rectangle it suffices to check that a failure has no feasible certificate.
+
+The first production attempt failed in this step \cite{repairV}. It looked up an outcome for a pair that
+could not occur in a matching. Earlier dense fixtures stored a value even for an impossible pair. The
+sparse production lookup did not. We kept the same networks and predictions, added a failing sparse test
+and checked simultaneous completion before reading an outcome. A missing feasible prediction still fails.
+The time debit includes this interruption.
+
+\subsection{Enumerating complete matchings instead}
+
+Assign rows in fixed order. For remaining column set $J$, the next row $r$ is determined by how many
+columns have been used. Let $N(r)$ be its neighbor set. The number of continuations obeys
+
+\begin{equation}\label{eq:26}
+\fitmath{\begin{gathered}
+C(\varnothing )=1,\quad C(J)=\sum _{j\in J\cap N(r)} C(J\setminus \{j\}).
+\end{gathered}}
+\end{equation}
+
+Store the count at each visited set. This recurrence yields an enumeration grouped into blocks without
+using the witnesses of the first search. Assign one bit per matching and form membership bitmaps for each
+candidate donor edge. For every source pair at a corner, intersect the two membership bitmaps. Take the
+union over successful pairs, then the intersection of all four corners. The six resulting indicators at
+any bit are its pattern of complete rectangles. There are 64 possible patterns. Record their frequencies.
+The all-match intersection gives the individually fixed rectangles. The least and greatest observed
+numbers of set bits in a pattern give the extrema.
+
+\subsection{Two calculations of a multiplicity}
+
+Let $n(e,f)$ count matchings containing both source edges. One calculation uses the bitmap intersection.
+A second fixes $e$ and deletes its two incident vertices. On the remaining graph it counts ways of
+reaching each set $J$ of available columns and counts possible completions. When edge $f$ is available at
+the next row, multiply the prefix count by the number of ways to finish after taking $f$. Sum over those
+sets. The reverse run transposes the graph and fixes the other edge \cite{vcount}.
+
+Project each cell onto its pairs. Their weights must sum to the number of matchings. For any one
+comparison the sum of weights of all successful pairs must equal the first moment of the paired-success
+histogram. Dropping complete rectangles removes exactly $L$ occurrences at each corresponding corner,
+counting $L$ separately on its own block. In the second verification of the surviving hits, count
+successful pairs in all contexts and subtract those occurring with three other simultaneous successes
+\cite{vpartprog}.
+
+\subsection{Numerical boundary}
+
+For each network with decay 0.2 and each eligible source pair under the main mask we record the assigned
+logit, the rival teaching symbol's logit evaluated in \textbf{that same network}, the best of the 22
+nonassigned logits and the winner. Unaltered examples are identified separately \cite{vexact}. The neural
+calculation uses binary32 numbers. The output records permit exact subtraction in units of $2^{-149}$ and
+represent the threshold by the exact binary64 value used for testing. The radius unit is $2^{-150}$.
+
+A constrained search over the sorted unique lead values finds (14). A separate traversal of all matchings
+verifies them. The pointwise identity (12) is also checked using directly evaluated mean losses at each
+of the two sets of trained parameters. Agreement on these quantities concerns the archived numerical
+outputs. We do not claim exact real arithmetic during neural optimization.
+
+\subsection{First algorithm for the order problem}
+
+Use the order formulation of Section 6.2. The graphs are directed, bipartite, weighted, and generally
+incomplete. Results on bipartite tournaments \cite{guo} concern a related class. They do not classify the
+computational complexity of the particular graphs generated by our assignments. We use small exact
+searches. Neither a general solver advance nor a complexity classification is claimed.
+
+The first algorithm proceeds as follows. Place one vertex first and pay for all remaining incoming arcs.
+Recurse on the smaller graph. Keep the cheapest prefix reaching each remainder. A source or sink can be
+put at its favorable end without cost. Feasible orders give upper bounds. Pack directed four-cycles for a
+lower bound on the cost yet to pay. Each cycle contributes at least the least available edge weight on
+it. Subtract this quantity around the cycle before using the residual capacities again. Stop exploring a
+branch only when it cannot improve the incumbent \cite{vsolver}.
+
+\subsection{Checking the first algorithm}
+
+The verifier first checks the permutation and adds the weight of every backward arc. It then works from
+the \textbf{last} vertex. A lower bound is proved by checking all possible last vertices after paying
+their outgoing cost, unless an available sink can be taken last without loss or the bound has already
+been certified. In the absence of a sink, following edges finds a directed cycle. The verifier uses cycle
+capacities without requiring that all cycles have length four.
+
+Each method may give a loose lower bound partway through the search. Neither equates a greedy packing to
+an optimum. Requiring an actual order and an independent lower certificate also applies to the graph
+remaining after deleting complete contexts. We check costs against direct permutations at small sizes.
+The applied computation and its limits are described below.
+
+The original histogram and order procedures have separate contributions to reproducibility. An ordering
+certificate uses the \textbf{weights} of the local comparisons. Verifying which answers earned those
+weights requires the source decisions and matching counts as well.
+
+\subsection{Sorting only one side}
+
+The first calculation was still running after twenty minutes with no completed table. We deposited a
+separate computational plan \cite{pfplan} before using a second algorithm on the experimental graphs. The
+paired counts were already known. We retained the previous objective, inputs, predictions and limits for
+the earlier attempt. The first search eventually reached its 3,600 s cutoff. It had passed the in-memory
+checks on G and stopped inside the last-vertex proof on H. No results table was saved. Neither the
+original reverse check nor the original dependent calculation ran \cite{origstop}.
+
+The second calculation exploits the bipartite structure \cite{pfcode}. We describe it here to make the
+verification practical.
+
+Remove sources and sinks repeatedly, as in B.7. Write $A$ and $B$ for the remaining vertex classes. For
+an order of $A$, each $y\in B$ can choose a gap independently of every other member of $B$. There are no
+arcs among them. For a gap after prefix set $P$ the price is
+
+\begin{equation}\label{eq:27}
+\fitmath{\begin{gathered}
+c_{y}(P)=\sum _{x\in P} w(y,x)+\sum _{x\in A\setminus P} w(x,y).
+\end{gathered}}
+\end{equation}
+
+Both the empty and full prefix are allowed. Every total order induces an order on $A$ with a choice of
+gaps. Conversely any such solution extends to a total order. We may minimize the sum of the best
+individual prices over orders of one side alone.
+
+Maintain the least price seen for each $y$ along the current path. A future gap will still have to pay at
+least the first sum in (27). For each $y$ take the lesser of this sum and the best price seen. Adding the
+results gives a lower bound on this branch. At a common prefix set with identical permitted
+continuations, prefer a vector of least prices that is no larger in any entry. All future gaps will have
+the same prices for a common continuation.
+
+\subsection{Omitting redundant orders}
+
+Adding $x$ changes the price for $y$ by $w(y,x)-w(x,y)$. Suppose two adjacent increments never have
+opposite signs in any coordinate. Neither order of these increments can make their intermediate price
+strictly better than both outside prices in any coordinate. The outside prices are unaffected. An
+adjacent inversion of this kind can be removed at no cost. Repeated removal strictly decreases the
+inversion count. Thus some optimum has no such inversion. Compatibility need not be transitive.
+
+\subsection{A bound in the other direction}
+
+Reverse every arrow. Reversing a total order also preserves its cost under this transformation. We again
+trim sources and sinks, independently choose a smaller vertex class per component to order, and allow
+every permutation of that class. The restrictions in B.10 do not enter this check.
+
+Measure gains relative to inserting each free vertex $y$ before all the ordered vertices. In the reversed
+graph crossing $x$ in the order earns $w(y,x)-w(x,y)$ using the original weights. For a given
+permutation, the highest partial sum, including the empty sum, is the best saving for $y$. The maximum
+possible gain for a continuation is bounded above by the larger of two values.
+
+\par\noindent\hangindent=1.3em\hangafter=1\makebox[1.3em][l]{\textbullet}The best saving already attained.
+
+\par\noindent\hangindent=1.3em\hangafter=1\makebox[1.3em][l]{\textbullet}The current saving plus the
+positive part of each remaining increment, summed without the negative increments.
+
+An improvement on the claimed order would need the sum of these bounds to exceed the candidate saving. At
+the same remaining set, current savings agree. A previously completed check with at least as large a best
+saving in every coordinate also covers the new prefix. We validate the candidate permutation and its
+total weight directly before testing this upper bound on gain.
+
+The implementation offsets each coordinate by total edge weight and uses exact integer digits with guard
+bits. The sum of even the upper bounds including offsets is below the radix minus one. This permits exact
+summation by reduction modulo the radix minus one. Among the small checks were 96 weighted instances with
+up to eight vertices, all 729 absence or direction patterns on two by three vertices at fixed weights and
+deliberately suboptimal orders. Testing both implementations on enumerated small instances guards against
+a common sign mistake. It cannot exclude all implementation errors.
+
+\section{Reproduction and provenance}
+
+\subsection{Portable directory}
+
+Use the V directory of the supplied source package or recreate it using the pinned repository
+instructions \cite{vpublic}. The private model directories are not inputs. The package includes the
+necessary program files, source versions, configuration, commitment hashes, score tables and display
+inputs. The first mode below verifies every pinned source against its Git object and SHA-256 digest. The
+second reconstructs the designs, finite examples and display data from the public tables
+\cite{vdisplay,profiletables}.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -S verify.py source \\
+python -I -B -S verify.py brief
+\end{quote}
+
+Both commands run without third-party packages under CPython 3.13.14. The letter after the last hyphen is
+an uppercase S. Keep assertions enabled. The driver also rejects unlisted source files. If running the
+code from a source-only distribution, add the supplied figures file for the display comparison.
+
+\subsection{Recalculate from the archived decisions}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -u verify.py check
+\end{quote}
+
+This adds NumPy 2.5.5. It requires no fitted weights or PyTorch. The program independently calculates the
+support of pairs, optima, assignment frequencies, numerical radii and shared orders. All three scripts
+for conditional comparisons are evaluated in both traversal directions. The aggregate evidence alone can
+verify calculations conditional on the saved predictions. It does not establish that the model produced
+them.
+
+The study design \cite{more}, frozen inputs \cite{vdraw}, counting methods \cite{vcheck}, numerical
+representation \cite{vexact} and order checks \cite{vsolver,vpartcheck,pfcode} give direct invocations
+and field definitions. The display program also accepts a double hyphen followed by json to return the
+underlying quantities for independent plotting. It requires only the standard library.
+
+\subsection{Verify the entire experiment}
+
+Install the reference environment outside the study directory. For full training add PyTorch 2.14.1. Our
+reference uses a CPU, a single numerical thread, deterministic operations and no GPU. For the first
+command choose a new plain directory outside Git in place of WORK. Trust only checkpoints created locally
+from the verified sources.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -u verify.py all WORK \\
+python -I -B -u verify.py resume WORK \\
+python -I -B -u verify.py audit WORK
+\end{quote}
+
+These are alternatives. The first starts with no weights. The second checks and continues existing saves.
+The third measures completed trajectories. Replay requires the same discrete predictions and the recorded
+numerical identities, excluding timing. Different numerical libraries or processors can change a long
+trajectory. A failure to reproduce a digest should be recorded rather than remedied by choosing an easier
+start.
+
+Maintain at least 17 GiB of free space beyond the working files. The protocol limits fitting to 10,800
+seconds and 220 MiB. It reserves 7,200 seconds and 250 MiB for the first measurements and 3,600 seconds
+for the margin checks. The original order analyses allow 3,600 and 1,800 seconds. The supplied driver
+uses B.9–11 with separate 2,400 and 1,200 second caps and 52 MiB for added records. Each measurement
+allowance includes forward and reverse. These are ceilings in the tested environment, not a
+hardware-independent runtime forecast.
+
+\begin{table}[htbp]\centering
+\caption{Elapsed seconds accumulated over all 36 trajectories.}\label{tab:vtime}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrr@{}}\toprule
+\textbf{Study} & \textbf{Fit} & \textbf{First read} & \textbf{Reverse read} \\\midrule
+Four corners & 4315.37 & 82.01 & 79.41 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The readings measure network evaluation. The separate
+assignment and order computations are excluded here.\par
+\end{table}
+
+Elapsed fitting time was 4,349.892 s for 288,000 updates including checkpoint and run overhead. Including
+the failed lookup attempt, the primary measurements were charged 567.655 s. The numerical checks took
+370.336 s and the additional exclusion counts 56.978 s. The separate order calculation took 200.765 s for
+the full graphs and 91.267 s after removing complete patterns. The reported orders and costs come
+exclusively from this completed procedure.
+
+\subsection{Interpretive and reproducibility limits}
+
+The study tests nine crossed combinations of three tables and three initializations. The same table
+recurs three times and the same initialization recurs on each table. The paired training versions share
+their inputs, and all controls use a small set of trained copies. We report exact counts for these finite
+comparisons. Reusing a source pair in a million matchings does not make it a million independently
+sampled neural observations.
+
+The comparison conditional on success deliberately helps an additive examiner. Failure to rule out that
+examiner is inconclusive about the network's implementation. Ruling it out does not establish a
+particular algorithm or validate a neural localization. A short-range two-input lookup, a distributed
+interaction and an algorithm with an exception store may make the same decisions here.
+
+\subsection{Data, authorship and disclosure}
+
+Every example is synthetic. There are no personal conversations, recorded desktops, human responses,
+neural recordings or externally trained checkpoints in this experiment. The fits are confined to software
+and have no device output. No paid compute was used for this experiment.
+
+An OpenAI coding assistant helped design and implement the studies, ran the computations and checks,
+searched the literature, developed the arguments and drafted the prose and figures. Responsible human
+authors must verify the evidence, priority and applicable journal requirements before submission. Author
+names, affiliations, funding and competing interests await confirmation.
+
+The parent report covers different experiments. The shorter synthesis uses the same observations as this
+supplement. These texts form one research record and should be disclosed together when presenting the
+work. Replication of the same program on the same machine is a check on reproducibility of a calculation,
+not an independent experimental sample.

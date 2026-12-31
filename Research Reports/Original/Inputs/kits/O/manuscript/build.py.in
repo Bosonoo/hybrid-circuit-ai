@@ -1,0 +1,444 @@
+"""Standalone reader edition. Markdown body, metadata, BibTeX and vector figures.
+Requires Python 3.12+ with ReportLab 4.4 and a local Windows font set.
+Run from any directory with python -B build.py A  (or B for the second paper).
+"""
+from pathlib import Path
+from html import escape
+import json, os, re, sys
+from collections import OrderedDict
+from io import BytesIO
+
+from reportlab.lib.colors import HexColor as col, white
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.lib.enums import TA_LEFT, TA_RIGHT, TA_CENTER, TA_JUSTIFY
+from reportlab.pdfgen.canvas import Canvas
+from reportlab.pdfbase import pdfmetrics as pm
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.platypus import Paragraph
+
+# Pin the draft date for a reproducible PDF, permitting an explicit override.
+os.environ.setdefault("SOURCE_DATE_EPOCH", "1798588800")
+HOME = Path(__file__).resolve().parent
+sys.path.insert(0, str(HOME))
+FOLDER = Path(os.environ.get("PAPER_FONTS", "C:/Windows/Fonts"))
+for family, name, ext in (("Text", "cambria", ".ttc"), ("Sans", "calibri", ".ttf"), ("Mono", "consola", ".ttf")):
+    for tag in ("", "i", "b", "z"):
+        p = FOLDER/(name+tag+(".ttf" if tag else ext))
+        if not p.exists() and tag == "" and (FOLDER/(name+".ttf")).exists():
+            p = FOLDER/(name+".ttf")
+        pm.registerFont(TTFont(family+tag, str(p), subfontIndex=0))
+    pm.registerFontFamily(family, normal=family, italic=family+"i", bold=family+"b", boldItalic=family+"z")
+W, H = A4
+M = 63.5
+WIDTH = W-2*M
+YMAX, YMIN = H-61.5, 57.5
+INK, DARK, MUTED, RULE, WASH = ("#1C252A", "#112834", "#465D68", "#B5C7CC", "#F1F5F5")
+ORANGE, BLUE = "#A04622", "#245A8A"
+ACC = "#00665E"
+PALE = "#E5F2EF"
+refs, meta, drawings = None, None, None
+used = OrderedDict()
+check = set()
+targets = set()
+missing = set()
+stat = {}
+
+
+def sw(s, font, size):
+    return pm.stringWidth(s, font, size)
+
+
+def checkfont(s, font):
+    face = pm.getFont(font).face
+    for ch in s:
+        if ord(ch) >= 128 and ord(ch) not in face.charToGlyph:
+            missing.add((font, ch, ord(ch)))
+
+
+def label(c, x, y, s, size=9, face="Sans", colour=INK, align="left", spacing=0, max_w=None):
+    s = str(s)
+    checkfont(s, face)
+    w = sw(s, face, size)+max(0,len(s)-1)*spacing
+    if max_w is not None and w > max_w + .15:
+        raise ValueError(("label too long", s, round(w,1), max_w))
+    if align == "right": x -= w
+    if align == "center": x -= w/2
+    t = c.beginText(x, y)
+    t.setFont(face, size)
+    t.setCharSpace(spacing)
+    t.setFillColor(col(colour))
+    t.textOut(s)
+    t.setCharSpace(0)
+    c.drawText(t)
+    return w
+
+
+def line(c, x, y, x2, y2, color=RULE, thickness=.55, dash=None):
+    c.saveState()
+    c.setStrokeColor(col(color))
+    c.setLineWidth(thickness)
+    if dash: c.setDash(dash)
+    c.line(x, y, x2, y2)
+    c.restoreState()
+
+
+def rect(c, x, y, w, h, color=PALE):
+    c.setFillColor(col(color))
+    c.rect(x, y, w, h, stroke=0, fill=1)
+
+
+def link(c, url, area):
+    if url.startswith("#"):
+        targets.add(url[1:])
+        c.linkRect("", url[1:], area, relative=0, thickness=0)
+    else:
+        c.linkURL(url, area, relative=0, thickness=0)
+
+
+def clean(s):
+    return escape(str(s), quote=False)
+
+
+def math_inline(s):
+    # Use upright operators and numbers, italic Roman letters, upright Greek.
+    # Pad infix mathematical operators without introducing a break point.
+    if meta and meta.get("math_spacing"):
+        s = re.sub(r"(?<=[A-Za-z0-9)}\]α-ωΑ-Ω⌋⌉])([=<>≤≥≠≔±∼≺⊆→+−∪∩∈])(?=[^\s])",
+                   lambda z: "\u202f"+z.group(1)+"\u202f", s)
+        s = s.replace("\u202f", "§space§")
+    s = clean(s).replace("§space§", "&#160;")
+    names = {}
+    def subs(m):
+        sign, expr = m.groups()
+        tag = "sub" if sign == "_" else "super"
+        code = "§"+str(len(names))+"§"
+        rise="21%" if tag=="sub" else "39%"
+        names[code] = f'<{tag} size="74%" rise="{rise}">'+expr+"</"+tag+">"
+        return code
+    for level in range(5):
+        s, edits = re.subn(r"([_^])\{([^{}]+)\}", subs, s)
+        if not edits:
+            break
+    if "^{" in s or "_{" in s:
+        raise ValueError("malformed script expression "+s)
+    # Use nonbreaking space entities. Unicode spaces otherwise collapse in Paragraph.
+    s = re.sub(r" {2,}", lambda m: "&#160;" * min(5,len(m.group())), s)
+    s = re.sub(r"(?<![A-Za-z])([A-Za-z])(?![A-Za-z])", r"<i>\1</i>", s)
+    for k,v in reversed(list(names.items())): s = s.replace(k,v)
+    return '<font name="Text">'+s+'</font>'
+
+
+def rich(s):
+    atoms = {}
+    def add(x):
+        k = "¤"+str(len(atoms))+"¤"
+        atoms[k] = x
+        return k
+    def cite(m):
+        kk = [v.strip().lstrip("@") for v in m.group(1).split(",")]
+        tags = []
+        for k in kk:
+            if k not in refs: raise KeyError(k)
+            used.setdefault(k, len(used)+1)
+            targets.add("ref-"+k)
+            tags.append(f'<link href="#ref-{k}" color="{ACC}">{used[k]}</link>')
+        return add("["+", ".join(tags)+"]")
+    def url(m):
+        name, dest = m.groups()
+        if dest.startswith("#"):
+            targets.add(dest[1:])
+        elif not dest.startswith("https://"):
+            raise ValueError(dest)
+        return add(f'<link href="{clean(dest)}" color="{ACC}">{clean(name)}</link>')
+    s = re.sub(r"\[(@[\w\-, @]+)\]", cite, s)
+    s = re.sub(r"\[([^\]]+)\]\(((?:https://|#)[^\s)]+)\)", url, s)
+    s = re.sub(r"\$([^$]+)\$", lambda m: add(math_inline(m[1])), s)
+    s = re.sub(r"`([^`]+)`", lambda m: add('<font name="Mono" size="9.1">'+clean(m[1])+'</font>'),s)
+    s = clean(s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"\*([^*]+)\*", r"<i>\1</i>", s)
+    for k,v in reversed(list(atoms.items())): s=s.replace(k,v)
+    return s
+
+
+def para(c, x, y, w, s, size=11.25, lead=15.05, font="Text", colour=INK,
+         align=TA_LEFT, raw=False, measure=False, check_overflow=False):
+    style=ParagraphStyle("edition",fontName=font,fontSize=size,textColor=col(colour),
+                         leading=lead,alignment=align,splitLongWords=1,
+                         allowWidows=0,allowOrphans=0,spaceBefore=0,spaceAfter=0,
+                         justifyBreaks=0)
+    text = s if raw else rich(s)
+    p = Paragraph(text, style)
+    for z in p.frags:
+        if hasattr(z, "text"):checkfont(z.text, z.fontName)
+    _, h = p.wrap(w, 2000)
+    if check_overflow and h > lead+1:
+        raise ValueError(f"wrapped element in {w}: {s}")
+    if not measure:
+        p.drawOn(c, x, y-h)
+    return h
+
+
+def mark(c, name, y):
+    if name in check: raise ValueError("duplicate "+name)
+    check.add(name)
+    c.bookmarkHorizontalAbsolute(name, y+7)
+
+
+def equation(c, x, y, w, tag, s):
+    rows = s.split(" // ")
+    k = y-3
+    for row in rows:
+        if "||" in row:
+            # Each datum between paired pipes is a centered fraction.
+            fields = row.split("||")
+            parts = []
+            for j,u in enumerate(fields):
+                if not u: continue
+                if j % 2:
+                    aa, bb = u.split("::")
+                    length = max(mathwidth(aa,11.6),mathwidth(bb,11.6))+8
+                    parts.append((length, aa, bb))
+                else: parts.append((mathwidth(u,12.35)+4,u,None))
+            ww = sum(p[0] for p in parts)
+            if ww > w-34: raise ValueError("too wide "+row)
+            z=x+(w-ww)/2
+            for width,a,b in parts:
+                if b is None:
+                    para(c,z,k-10.5,width,math_inline(a),12.35,16.9,align=TA_CENTER,raw=True,check_overflow=True)
+                else:
+                    para(c,z,k,width,math_inline(a),11.6,15.4,align=TA_CENTER,raw=True,check_overflow=True)
+                    line(c,z+1,k-18.8,z+width-1,k-18.8,INK,.59)
+                    para(c,z,k-21,width,math_inline(b),11.6,15.4,align=TA_CENTER,raw=True,check_overflow=True)
+                z+=width
+            k-=42
+        else:
+            k-=para(c,x+18,k,w-36,math_inline(row),12.1,19.3,align=TA_CENTER,raw=True,check_overflow=True)
+    if tag != "-":
+        label(c,x+w-1,(k+y)/2-2,"("+tag+")",10.1,"Text",MUTED,"right")
+        mark(c,"eq"+tag,y)
+    return k-7
+
+
+def mathwidth(s,size):
+    st=ParagraphStyle("calc", fontName="Text", fontSize=size)
+    p=Paragraph(math_inline(s), st)
+    return sum(sw(v.text, v.fontName, v.fontSize) for v in p.frags if hasattr(v,"text"))+1.2
+
+def table(c,x,y,w,item,kern=1.0):
+    cfg = drawings[item]
+    number = cfg["number"]
+    mark(c, "tab"+str(number), y)
+    cols = cfg["cols"]
+    widths = [w*i/sum(cols) for i in cols]
+    align = cfg.get("align", "l"+"r"*(len(cols)-1))
+    fs = cfg.get("size", 9.95)
+    k=y-1
+    k-=para(c,x,k,w,f'**Table {number}.** '+cfg["title"],10.9,13.45)
+    k-=6
+    for i,entry in enumerate([cfg["heads"]]+cfg["data"]):
+        assert len(widths)==len(entry),(item,entry)
+        if i and entry[0].startswith("!"): entry=[entry[0][1:]]+entry[1:]
+        f="Sansb" if i==0 or i in cfg.get("bold",[]) else "Sans"
+        txt=DARK if i==0 else INK
+        kw=dict(font=f,size=fs-.23 if i==0 else fs,lead=fs+1.55,colour=txt)
+        pad=cfg.get("pad",3.5)*kern
+        hs=[]
+        for j,u in enumerate(entry):
+            hs.append(para(None,0,0,widths[j]-10,str(u),measure=True,**kw))
+        dy=max(hs)+2*pad
+        if i==0: rect(c,x,k-dy,w,dy,WASH)
+        elif i in cfg.get("fill",[]):rect(c,x,k-dy,w,dy,PALE)
+        if i==0: line(c,x,k,x+w,k,DARK,.95)
+        elif i==1 or i in cfg.get("rules",[]):line(c,x,k,x+w,k,MUTED,.47)
+        elif cfg.get("grid",False):line(c,x,k,x+w,k,RULE,.32)
+        z=x
+        for j,u in enumerate(entry):
+            h=hs[j]
+            a={"r":TA_RIGHT,"l":TA_LEFT,"c":TA_CENTER}[align[j]]
+            para(c,z+5,k-((dy-h)/2)+.72,widths[j]-10,str(u),align=a,**kw)
+            z+=widths[j]
+        k-=dy
+    line(c,x,k,x+w,k,DARK,.8)
+    if cfg.get("note"):
+        k-=5
+        k-=para(c,x,k,w,cfg["note"],9.55,12.3,"Sans",MUTED)
+    return k-12*kern
+
+
+def fig(c,x,y,w,key,kern=1.):
+    import figures
+    cfg=drawings[key]
+    number=cfg["number"]
+    mark(c,"fig"+str(number),y)
+    hh=cfg["height"]
+    c.saveState()
+    c.translate(x,y-hh)
+    figures.draw(c,key,w,hh,sys.modules[__name__],cfg)
+    c.restoreState()
+    k=y-hh-6
+    k-=para(c,x,k,w,f'**Figure {number}.** '+cfg["caption"],10.15,13.25,"Text",DARK)
+    return k-12*kern
+
+
+def ref(c,x,y,w,key,kern):
+    data = refs[key]
+    mark(c, "ref-"+key, y)
+    n = used[key]
+    label(c,x,y-9.8,"["+str(n)+"]",9.8,"Sansb",ACC)
+    names = data["authors"]
+    who = ", ".join(names[:6]) if len(names)>7 else ", ".join(names)
+    if len(names)>7: who += ", et al."
+    if not who.endswith("."): who+="."
+    t=data["title"]
+    u=data["url"]
+    if t[-1] not in ".?!": t+="."
+    dest=data.get("short") or ("doi.org/"+data["doi"] if "doi" in data else u[8:])
+    where=data["pub"]
+    if not where.endswith("."): where+="."
+    main=f'{clean(who)} ({data["year"]}). {clean(t)} <i>{clean(where)}</i>'
+    k=y-para(c,x+27,y,w-27,main,10.65,13.15,raw=True)
+    k-=1
+    k-=para(c,x+27,k,w-27,'<link href="'+clean(u)+'" color="'+ACC+'">'+clean(dest)+'</link>',
+            9.95,12,"Sans",raw=True)
+    return k-9.6*kern
+
+
+def block(c,x,y,w,t,kern=1.,lead=1.):
+    info=meta
+    if t.startswith("# "):
+        mark(c,"home",y)
+        c.addOutlineEntry("Title and abstract","home",0)
+        y-=para(c,x,y,w,t[2:].replace(" | ","<br/>"),26.45,30.2,"Textb",DARK,raw=True)
+        return y-10
+    if t.startswith("::subtitle "):
+        return y-para(c,x,y,w,t[11:],14.5,17.8,"Text",ACC)-12
+    if t.startswith("::author "):
+        return y-para(c,x,y,w,t[9:],10.4,13.2,"Sans",MUTED)-14
+    if t.startswith("## "):
+        return y-para(c,x,y,w,t[3:],18.65,22.6,"Textb",DARK)-10*kern
+    if t.startswith("### "):
+        y-=2*kern
+        return y-para(c,x,y,w,t[4:],12.65,15.95,"Textb",ACC)-4.45*kern
+    if t.startswith("#### "):
+        y-=1
+        return y-para(c,x,y,w,t[5:],10.7,13.6,"Sansb",ACC)-4*kern
+    if t.startswith("::abstract "):
+        y-=4
+        k=y-para(c,x+15,y,w-15,t[11:],11.0,14.5*lead,"Text",INK)
+        line(c,x,y-2,x,k+1,ACC,1.5)
+        return k-12*kern
+    if t.startswith("::eq "):
+        _,tag,body=t.split(" ",2)
+        return equation(c,x,y,w,tag,body)
+    if t.startswith("::fig "):return fig(c,x,y,w,t[6:],kern)
+    if t.startswith("::tab "):return table(c,x,y,w,t[6:],kern)
+    if t.startswith("::small "):
+        return y-para(c,x,y,w,t[8:],10.15,13.05*lead,"Sans",MUTED)-8*kern
+    if t.startswith("::code "):
+        top=y-1
+        lines=t[7:].split(" / ")
+        rect(c,x,top-14.5*len(lines)-12,w,14.5*len(lines)+12,WASH)
+        for i,l in enumerate(lines):
+            label(c,x+10,top-15.8-i*14.5,l,9.2,"Mono",DARK,max_w=w-20)
+        return top-14.5*len(lines)-23*kern
+    if t.startswith("::enumerate "):
+        _,tag,body=t.split(" ",2)
+        label(c,x,y-11,tag,10.4,"Sansb",ACC)
+        return y-para(c,x+20,y,w-20,body,11.2,14.89*lead)-7.45*kern
+    if t.startswith("::spacing "):return y-float(t[10:])
+    if t.startswith("::refs "):
+        start,end=t[7:].split("-")
+        names=list(used)[int(start)-1:(len(used) if end=="end" else int(end))]
+        for name in names: y=ref(c,x,y,w,name,kern)
+        return y
+    if t=="---":
+        line(c,x,y-2,x+w,y-2,RULE,.6)
+        return y-11*kern
+    if t.startswith("::"):raise ValueError("Unrecognized block "+t[:70])
+    base,lines=info.get("reader_type",(11.22,15.45))
+    return y-para(c,x,y,w,t,base,lines*lead,align=TA_JUSTIFY)-7.8*kern
+
+
+def frame(c,page,n,title):
+    top=H-34.8
+    left=meta["series"] if page==1 else meta["short"]
+    end=meta["date"] if page==1 else title
+    label(c,M,top,left,9.7,"Sansb",ACC,spacing=.09,max_w=285)
+    label(c,W-M,top,end,9.5,"Sans",MUTED,"right",max_w=225)
+    if sw(left,"Sansb",9.7)+sw(end,"Sans",9.5)>WIDTH-14:raise ValueError("titles collide")
+    line(c,M,top-8,W-M,top-8,ACC if page==1 else RULE,1.12 if page==1 else .64)
+    base=28.0
+    line(c,M,base+14,W-M,base+14,RULE,.55)
+    label(c,M,base,"Manuscript for author review",9.2,"Sans",MUTED)
+    xpos=M+135
+    line(c,xpos-6,base-1,xpos-6,base+6,RULE,.62)
+    a=label(c,xpos,base,"Evidence  "+meta["commit"][:10],9.2,"Sans",ACC)
+    link(c,meta["base"]+meta["commit"]+meta["project"],(xpos-1,base-3,xpos+a+1,base+8))
+    num=str(page)
+    label(c,W-M,base,num+"   /   "+str(n),9.7,"Sansb",DARK,"right")
+    if page!=1:
+        link(c,"#home",(M,top-4,M+sw(left,"Sansb",9.7)+2,top+10))
+
+
+def create(key,preview):
+    global refs, meta, drawings, ACC, PALE
+    folder=HOME/key
+    meta=json.loads((folder/"paper.json").read_bytes())
+    refs=json.loads((folder/"references.json").read_bytes())
+    drawings=json.loads((folder/"figures.json").read_bytes())
+    ACC,PALE=meta["accent"],meta["pale"]
+    pages=(folder/"body.md").read_text(encoding="utf8").strip().split("<!-- page ")
+    assert pages[0]==""
+    del pages[0]
+    dest=folder/"manuscript.pdf"
+    c=Canvas(str(dest),pagesize=A4,pageCompression=1,invariant=1, lang="en")
+    c.setTitle(meta["title"])
+    c.setAuthor("Author details pending")
+    c.setSubject(meta["subject"])
+    c.setKeywords(meta["keywords"])
+    c.setCreator("Python / ReportLab")
+    c.setViewerPreference("DisplayDocTitle","true")
+    ledger=[]
+    for j,pp in enumerate(pages,1):
+        opts,data=pp.split("-->",1)
+        section,*args=opts.strip().split(" | ")
+        kern,lead=([float(v) for v in args]+[1.,1.])[:2]
+        frame(c,j,len(pages),section)
+        if j>1:
+            mark(c,"p"+str(j),YMAX+5)
+            c.addOutlineEntry(section,"p"+str(j),0)
+        y=YMAX
+        for t in re.split(r"\n\s*\n",data.strip()):
+            t=" ".join(k.strip() for k in t.splitlines())
+            try:y=block(c,M,y,WIDTH,t,kern,lead)
+            except Exception:
+                print(j,section,t[:120])
+                raise
+        y+=7.8*kern
+        c.showPage()
+        ledger.append(dict(page=j,section=section,words=len(data.split()),remaining=round(y-YMIN,1)))
+    missingkeys=set(used)-{t[4:] for t in check if t.startswith("ref-")}
+    notcited=set(refs)-set(used)
+    absent=targets-check
+    if preview:
+        if missingkeys or absent:
+            for name in sorted(absent):
+                c.bookmarkPage(name)
+            c.showPage()
+    else:
+        assert not (missingkeys or notcited or absent),(missingkeys,notcited,absent)
+        assert not missing, sorted(missing)
+        assert min(x["remaining"] for x in ledger)>=0,ledger
+    c.save()
+    audit={"pages":ledger,"references":used,"missing":sorted(missing),"unused":sorted(notcited),
+           "notyet":sorted(missingkeys),"targets":sorted(absent)}
+    (folder/"layout.json").write_text(json.dumps(audit,ensure_ascii=False,indent=1)+"\n","utf8",newline="\n")
+    print(key, len(ledger),"pages",sum(t["words"]for t in ledger),"source words",len(used),"references",
+          "remaining:",[v["remaining"] for v in ledger])
+    if missing:print("Missing glyphs", sorted(missing))
+
+
+if __name__=="__main__":
+    create(sys.argv[1],"--preview" in sys.argv)

@@ -1,0 +1,327 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 322,
+   "remaining": 130.0
+  },
+  {
+   "page": 2,
+   "section": "1   Setup and results",
+   "words": 355,
+   "remaining": 87.0
+  },
+  {
+   "page": 3,
+   "section": "1   Setup and results",
+   "words": 369,
+   "remaining": 89.4
+  },
+  {
+   "page": 4,
+   "section": "2   Related work",
+   "words": 294,
+   "remaining": 110.1
+  },
+  {
+   "page": 5,
+   "section": "2   Related work",
+   "words": 363,
+   "remaining": 89.7
+  },
+  {
+   "page": 6,
+   "section": "3   Local obstructions",
+   "words": 179,
+   "remaining": 90.9
+  },
+  {
+   "page": 7,
+   "section": "3   Local obstructions",
+   "words": 308,
+   "remaining": 112.7
+  },
+  {
+   "page": 8,
+   "section": "3   Local obstructions",
+   "words": 310,
+   "remaining": 102.4
+  },
+  {
+   "page": 9,
+   "section": "3   Local obstructions",
+   "words": 360,
+   "remaining": 91.4
+  },
+  {
+   "page": 10,
+   "section": "3   Local obstructions",
+   "words": 232,
+   "remaining": 96.8
+  },
+  {
+   "page": 11,
+   "section": "4   Small binary samples",
+   "words": 300,
+   "remaining": 112.3
+  },
+  {
+   "page": 12,
+   "section": "4   Small binary samples",
+   "words": 347,
+   "remaining": 88.4
+  },
+  {
+   "page": 13,
+   "section": "4   Small binary samples",
+   "words": 335,
+   "remaining": 100.0
+  },
+  {
+   "page": 14,
+   "section": "4   Small binary samples",
+   "words": 168,
+   "remaining": 85.7
+  },
+  {
+   "page": 15,
+   "section": "5   Separating representatives",
+   "words": 366,
+   "remaining": 81.9
+  },
+  {
+   "page": 16,
+   "section": "6   A shared starting point",
+   "words": 278,
+   "remaining": 136.9
+  },
+  {
+   "page": 17,
+   "section": "6   A shared starting point",
+   "words": 230,
+   "remaining": 72.0
+  },
+  {
+   "page": 18,
+   "section": "6   A shared starting point",
+   "words": 247,
+   "remaining": 79.6
+  },
+  {
+   "page": 19,
+   "section": "6   A shared starting point",
+   "words": 202,
+   "remaining": 117.3
+  },
+  {
+   "page": 20,
+   "section": "6   A shared starting point",
+   "words": 325,
+   "remaining": 92.8
+  },
+  {
+   "page": 21,
+   "section": "6   A shared starting point",
+   "words": 291,
+   "remaining": 110.7
+  },
+  {
+   "page": 22,
+   "section": "6   A shared starting point",
+   "words": 290,
+   "remaining": 93.2
+  },
+  {
+   "page": 23,
+   "section": "7   The change at four switches",
+   "words": 226,
+   "remaining": 57.5
+  },
+  {
+   "page": 24,
+   "section": "7   The change at four switches",
+   "words": 273,
+   "remaining": 99.9
+  },
+  {
+   "page": 25,
+   "section": "7   The change at four switches",
+   "words": 299,
+   "remaining": 91.5
+  },
+  {
+   "page": 26,
+   "section": "7   The change at four switches",
+   "words": 264,
+   "remaining": 115.7
+  },
+  {
+   "page": 27,
+   "section": "8   From scores to observations",
+   "words": 334,
+   "remaining": 82.8
+  },
+  {
+   "page": 28,
+   "section": "8   From scores to observations",
+   "words": 331,
+   "remaining": 146.1
+  },
+  {
+   "page": 29,
+   "section": "9   Intervention data",
+   "words": 366,
+   "remaining": 89.7
+  },
+  {
+   "page": 30,
+   "section": "9   Intervention data",
+   "words": 343,
+   "remaining": 104.7
+  },
+  {
+   "page": 31,
+   "section": "9   Intervention data",
+   "words": 268,
+   "remaining": 88.7
+  },
+  {
+   "page": 32,
+   "section": "9   Intervention data",
+   "words": 283,
+   "remaining": 103.0
+  },
+  {
+   "page": 33,
+   "section": "9   Intervention data",
+   "words": 222,
+   "remaining": 77.9
+  },
+  {
+   "page": 34,
+   "section": "10   When actual margins are known",
+   "words": 317,
+   "remaining": 98.0
+  },
+  {
+   "page": 35,
+   "section": "10   When actual margins are known",
+   "words": 343,
+   "remaining": 101.4
+  },
+  {
+   "page": 36,
+   "section": "10   When actual margins are known",
+   "words": 231,
+   "remaining": 102.1
+  },
+  {
+   "page": 37,
+   "section": "10   When actual margins are known",
+   "words": 317,
+   "remaining": 78.2
+  },
+  {
+   "page": 38,
+   "section": "11   Conclusions",
+   "words": 376,
+   "remaining": 96.0
+  },
+  {
+   "page": 39,
+   "section": "Appendix A   Finite verification",
+   "words": 358,
+   "remaining": 136.4
+  },
+  {
+   "page": 40,
+   "section": "Appendix A   Finite verification",
+   "words": 372,
+   "remaining": 87.0
+  },
+  {
+   "page": 41,
+   "section": "Appendix A   Finite verification",
+   "words": 377,
+   "remaining": 87.3
+  },
+  {
+   "page": 42,
+   "section": "Appendix B   Numerical verification",
+   "words": 331,
+   "remaining": 144.6
+  },
+  {
+   "page": 43,
+   "section": "Appendix C   Reproducibility",
+   "words": 328,
+   "remaining": 57.7
+  },
+  {
+   "page": 44,
+   "section": "Appendix C   Reproducibility",
+   "words": 339,
+   "remaining": 95.9
+  },
+  {
+   "page": 45,
+   "section": "References    1–11",
+   "words": 4,
+   "remaining": 94.7
+  },
+  {
+   "page": 46,
+   "section": "References    12–23",
+   "words": 5,
+   "remaining": 98.1
+  },
+  {
+   "page": 47,
+   "section": "References    24–35",
+   "words": 5,
+   "remaining": 85.0
+  }
+ ],
+ "references": {
+  "cram": 1,
+  "benn": 2,
+  "hp": 3,
+  "band": 4,
+  "alon": 5,
+  "power": 6,
+  "shape": 7,
+  "frey": 8,
+  "freyth": 9,
+  "liu": 10,
+  "chen": 11,
+  "boyd": 12,
+  "law": 13,
+  "cud": 14,
+  "cua": 15,
+  "onep": 16,
+  "onea": 17,
+  "fourp": 18,
+  "foura": 19,
+  "helly": 20,
+  "patch": 21,
+  "theory": 22,
+  "interact": 23,
+  "wag": 24,
+  "twin": 25,
+  "split": 26,
+  "igg": 27,
+  "igu": 28,
+  "iga": 29,
+  "matr": 30,
+  "rivs": 31,
+  "ism": 32,
+  "aliev": 33,
+  "mull": 34,
+  "pivot": 35
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

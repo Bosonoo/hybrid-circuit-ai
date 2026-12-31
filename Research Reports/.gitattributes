@@ -1,0 +1,7 @@
+# Keep portable, reproducible sources and binary figures.
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+# Frozen original inputs have publisher-specific line endings and trailing
+# spaces covered by their historical checksums. Do not clean or convert them.
+Original/** -text whitespace=-trailing-space

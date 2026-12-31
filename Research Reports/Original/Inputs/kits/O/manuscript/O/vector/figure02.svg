@@ -1,0 +1,46 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 192" width="960" height="389">
+<title>Figure 2</title><desc>Illustrative matching on five rows. One square supplies the state associated with the row, another supplies the state associated with the column. The target at their intersection was absent from both source inputs. The actual graphs have 23 rows and 23 columns.</desc>
+<rect x="34" y="28" width="145" height="145" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<rect x="34" y="57" width="145" height="29" fill="#E2F0EC" stroke="none" stroke-width="1"/>
+<rect x="121" y="28" width="29" height="145" fill="#E2E9F4" stroke="none" stroke-width="1"/>
+<line x1="34" y1="173" x2="179" y2="173" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="34" y1="173" x2="34" y2="28" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="48.5" y="20" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">c0</text>
+<text x="24" y="45.5" font-size="9.1" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">r0</text>
+<line x1="34" y1="144" x2="179" y2="144" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="63" y1="173" x2="63" y2="28" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="77.5" y="20" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">c1</text>
+<text x="24" y="74.5" font-size="9.1" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">r1</text>
+<line x1="34" y1="115" x2="179" y2="115" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="92" y1="173" x2="92" y2="28" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="106.5" y="20" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">c2</text>
+<text x="24" y="103.5" font-size="9.1" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">r2</text>
+<line x1="34" y1="86" x2="179" y2="86" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="121" y1="173" x2="121" y2="28" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="135.5" y="20" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">c3</text>
+<text x="24" y="132.5" font-size="9.1" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">r3</text>
+<line x1="34" y1="57" x2="179" y2="57" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="150" y1="173" x2="150" y2="28" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<text x="164.5" y="20" font-size="9.1" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">c4</text>
+<text x="24" y="161.5" font-size="9.1" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">r4</text>
+<line x1="34" y1="28" x2="179" y2="28" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="179" y1="173" x2="179" y2="28" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="48.5" y1="71.5" x2="135.5" y2="71.5" fill="none" stroke="#14675A" stroke-width="1.5"/>
+<line x1="135.5" y1="71.5" x2="135.5" y2="158.5" fill="none" stroke="#325695" stroke-width="1.5"/>
+<rect x="71.5" y="36.5" width="12" height="12" fill="#576369" stroke="none" stroke-width="1"/>
+<rect x="42.5" y="65.5" width="12" height="12" fill="#14675A" stroke="none" stroke-width="1"/>
+<rect x="158.5" y="94.5" width="12" height="12" fill="#576369" stroke="none" stroke-width="1"/>
+<rect x="100.5" y="123.5" width="12" height="12" fill="#576369" stroke="none" stroke-width="1"/>
+<rect x="129.5" y="152.5" width="12" height="12" fill="#325695" stroke="none" stroke-width="1"/>
+<circle cx="135.5" cy="71.5" r="8" fill="#803722" stroke="#803722" stroke-width="1"/>
+<text x="135.5" y="74.8" font-size="9.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">?</text>
+<line x1="212" y1="32" x2="212" y2="62" fill="none" stroke="#14675A" stroke-width="2.5"/>
+<text x="225" y="42" font-size="10.7" text-anchor="start" font-weight="bold" fill="#14675A" font-family="Calibri, Arial, sans-serif">Row source   (r1, c0)</text>
+<text x="225" y="59" font-size="10.3" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Take 64 integrated values.</text>
+<line x1="212" y1="82" x2="212" y2="112" fill="none" stroke="#325695" stroke-width="2.5"/>
+<text x="225" y="92" font-size="10.7" text-anchor="start" font-weight="bold" fill="#325695" font-family="Calibri, Arial, sans-serif">Column source   (r4, c3)</text>
+<text x="225" y="109" font-size="10.3" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Take 64 delayed values.</text>
+<line x1="212" y1="132" x2="212" y2="162" fill="none" stroke="#803722" stroke-width="2.5"/>
+<text x="225" y="142" font-size="10.7" text-anchor="start" font-weight="bold" fill="#803722" font-family="Calibri, Arial, sans-serif">Target   (r1, c3)</text>
+<text x="225" y="159" font-size="10.3" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Advance once and score.</text>
+</svg>

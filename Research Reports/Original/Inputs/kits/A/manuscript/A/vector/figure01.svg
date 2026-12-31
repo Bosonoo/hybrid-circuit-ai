@@ -1,0 +1,34 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 139" width="960" height="281">
+<title>Figure 1</title><desc>A change of content reverses the required read. Open endpoints exclude ties. For weight q on row one, the two old margins are 7q/8 − 3/8 and 1/2 − 7q/8. A common BA write multiplies both by 7/8, subtracts 1/8 from the first and adds it to the second. For AB the signs reverse. The intervals shown are analytic, with labels rounded to three decimals.</desc>
+<text x="1" y="10" font-size="9.95" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Write into both rows</text>
+<text x="261.1378" y="10" font-size="9.95" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Weight on row one</text>
+<text x="467.2756" y="10" font-size="9.95" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Open interval</text>
+<line x1="122" y1="112" x2="122" y2="23" fill="none" stroke="#B5C7CC" stroke-width="0.46"/>
+<text x="122" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<line x1="191.5689" y1="112" x2="191.5689" y2="23" fill="none" stroke="#B5C7CC" stroke-width="0.46"/>
+<text x="191.5689" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.25</text>
+<line x1="261.1378" y1="112" x2="261.1378" y2="23" stroke-dasharray="1.6 2.2" fill="none" stroke="#465D68" stroke-width="0.46"/>
+<text x="261.1378" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.5</text>
+<line x1="330.7067" y1="112" x2="330.7067" y2="23" fill="none" stroke="#B5C7CC" stroke-width="0.46"/>
+<text x="330.7067" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.75</text>
+<line x1="400.2756" y1="112" x2="400.2756" y2="23" fill="none" stroke="#B5C7CC" stroke-width="0.46"/>
+<text x="400.2756" y="126.5" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="1" y="39.2" font-size="10.2" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Before replacement</text>
+<text x="467.2756" y="38.95" font-size="9" text-anchor="end" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0.429–0.571</text>
+<line x1="122" y1="36" x2="400.2756" y2="36" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="241.261" y1="36" x2="281.0146" y2="36" fill="none" stroke="#465D68" stroke-width="4.55"/>
+<circle cx="241.261" cy="36" r="3.53" fill="#ffffff" stroke="#465D68" stroke-width="1.28"/>
+<circle cx="281.0146" cy="36" r="3.53" fill="#ffffff" stroke="#465D68" stroke-width="1.28"/>
+<text x="1" y="71.7" font-size="10.2" text-anchor="start" font-weight="bold" fill="#006257" font-family="Calibri, Arial, sans-serif">BA at rate 1/8</text>
+<text x="467.2756" y="71.45" font-size="9" text-anchor="end" font-weight="normal" fill="#006257" font-family="Calibri, Arial, sans-serif">0.592–0.735</text>
+<line x1="122" y1="68.5" x2="400.2756" y2="68.5" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="286.6937" y1="68.5" x2="326.4474" y2="68.5" fill="none" stroke="#006257" stroke-width="4.55"/>
+<circle cx="286.6937" cy="68.5" r="3.53" fill="#ffffff" stroke="#006257" stroke-width="1.28"/>
+<circle cx="326.4474" cy="68.5" r="3.53" fill="#ffffff" stroke="#006257" stroke-width="1.28"/>
+<text x="1" y="104.2" font-size="10.2" text-anchor="start" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">AB at rate 1/8</text>
+<text x="467.2756" y="103.95" font-size="9" text-anchor="end" font-weight="normal" fill="#A04622" font-family="Calibri, Arial, sans-serif">0.265–0.408</text>
+<line x1="122" y1="101" x2="400.2756" y2="101" fill="none" stroke="#B5C7CC" stroke-width="0.62"/>
+<line x1="195.8282" y1="101" x2="235.5819" y2="101" fill="none" stroke="#A04622" stroke-width="4.55"/>
+<circle cx="195.8282" cy="101" r="3.53" fill="#ffffff" stroke="#A04622" stroke-width="1.28"/>
+<circle cx="235.5819" cy="101" r="3.53" fill="#ffffff" stroke="#A04622" stroke-width="1.28"/>
+</svg>

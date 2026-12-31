@@ -1,0 +1,1384 @@
+{
+  "ftplan": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "FACTORTABLE. Factorial protocol for fresh tables and starts",
+    "pub": "Study plan, Bosonoo/hybrid-circuit-ai, revision 9463092cf103",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9463092cf1033200c67ef4ac68804d171a93b476/shared_board/chatgpt/circuit_v2/FACTORTABLE.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FACTORTABLE.md  ·  9463092cf1",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Study plan, commit 9463092cf1033200c67ef4ac68804d171a93b476"
+    }
+  },
+  "ftout": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "FACTORTABLE. Access to memorized answers and transfer of a rule",
+    "pub": "First release of the outcomes, Bosonoo/hybrid-circuit-ai, revision 0a350a04a0bd",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/0a350a04a0bdcf6509501b5a8397d64853c0d129/shared_board/chatgpt/circuit_v2/FACTORTABLE_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FACTORTABLE_RESULTS.md  ·  0a350a04a0",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "First release of the outcomes, commit 0a350a04a0bdcf6509501b5a8397d64853c0d129"
+    }
+  },
+  "rp": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Balanced exceptions and the joint access criterion",
+    "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision 00c22fe96099",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/00c22fe9609932b30ddba1ed834f3f7a9f09b1ff/shared_board/chatgpt/circuit_v2/RULEPATCH.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  RULEPATCH.md  ·  00c22fe960",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Protocol, commit 00c22fe9609932b30ddba1ed834f3f7a9f09b1ff"
+    }
+  },
+  "cycle": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Do separate donor scores suffice?",
+    "pub": "Secondary protocol, Bosonoo/hybrid-circuit-ai, revision e5b05c6ec95a",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/e5b05c6ec95a56aa0c79a448702350029e2f51b3/shared_board/chatgpt/circuit_v2/BICOLOR.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  BICOLOR.md  ·  e5b05c6ec9",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary protocol, commit e5b05c6ec95a56aa0c79a448702350029e2f51b3"
+    }
+  },
+  "cyout": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Alternating-cycle measurements on changed labels",
+    "pub": "Secondary findings, Bosonoo/hybrid-circuit-ai, revision 71aa8310ab2c",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/71aa8310ab2c4c1e6b5637f001de645310ad3b49/shared_board/chatgpt/circuit_v2/BICOLOR_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  BICOLOR_RESULTS.md  ·  71aa8310ab",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary findings, commit 71aa8310ab2c4c1e6b5637f001de645310ad3b49"
+    }
+  },
+  "pivout": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Local tests across initializations",
+    "pub": "Secondary findings, Bosonoo/hybrid-circuit-ai, revision 71aa8310ab2c",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/71aa8310ab2c4c1e6b5637f001de645310ad3b49/shared_board/chatgpt/circuit_v2/PIVOTFRAME_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PIVOTFRAME_RESULTS.md  ·  71aa8310ab",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary findings, commit 71aa8310ab2c4c1e6b5637f001de645310ad3b49"
+    }
+  },
+  "newplan": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "A held replication of paired exception retrieval",
+    "pub": "Decision rule, Bosonoo/hybrid-circuit-ai, revision 61546063393e",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/61546063393e72783f8fde42420c2628a18ccbbe/shared_board/chatgpt/circuit_v2/RULEPATCHR.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  RULEPATCHR.md  ·  6154606339",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Decision rule, commit 61546063393e72783f8fde42420c2628a18ccbbe"
+    }
+  },
+  "results": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Held test of retrieval under every source assignment",
+    "pub": "Complete replication, Bosonoo/hybrid-circuit-ai, revision 71aa8310ab2c",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/71aa8310ab2c4c1e6b5637f001de645310ad3b49/shared_board/chatgpt/circuit_v2/RULEPATCHR_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  RULEPATCHR_RESULTS.md  ·  71aa8310ab",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Complete replication, commit 71aa8310ab2c4c1e6b5637f001de645310ad3b49"
+    }
+  },
+  "more": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Holding all two-way frequencies fixed while changing answers",
+    "pub": "Separate study design, Bosonoo/hybrid-circuit-ai, revision 7a306c06a1b9",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7a306c06a1b93eb8169c01dec5f8d575005879b4/shared_board/chatgpt/circuit_v2/FOURCORNERS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURCORNERS.md  ·  7a306c06a1",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Separate study design, commit 7a306c06a1b93eb8169c01dec5f8d575005879b4"
+    }
+  },
+  "vdraw": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Selected rectangles, labels and initialization keys",
+    "pub": "Fixed inputs, Bosonoo/hybrid-circuit-ai, revision db563ed32043",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/db563ed3204321e0dd0ae23968262edb5e0cb458/shared_board/chatgpt/circuit_v2/FOURCORNERS_DRAWS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURCORNERS_DRAWS.md  ·  db563ed320",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Fixed inputs, commit db563ed3204321e0dd0ae23968262edb5e0cb458"
+    }
+  },
+  "vcheck": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Checks of enumeration and decisions",
+    "pub": "Protocol, Bosonoo/hybrid-circuit-ai, revision 55208a7e4663",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/55208a7e46634cedc7f8898aa17c63927cf00eb9/shared_board/chatgpt/circuit_v2/FOURCORNERS_CHECKS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURCORNERS_CHECKS.md  ·  55208a7e46",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Protocol, commit 55208a7e46634cedc7f8898aa17c63927cf00eb9"
+    }
+  },
+  "vmarg": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Sensitivity of complete rectangles",
+    "pub": "Secondary design, Bosonoo/hybrid-circuit-ai, revision 55208a7e4663",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/55208a7e46634cedc7f8898aa17c63927cf00eb9/shared_board/chatgpt/circuit_v2/FOURCORNERS_MARGINS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURCORNERS_MARGINS.md  ·  55208a7e46",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary design, commit 55208a7e46634cedc7f8898aa17c63927cf00eb9"
+    }
+  },
+  "vexact": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Numerical representation of output contrasts",
+    "pub": "Verification, Bosonoo/hybrid-circuit-ai, revision 4eabf8389dc9",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/4eabf8389dc9fbcc65bda52f205875aab47a372b/shared_board/chatgpt/circuit_v2/FOURCORNERS_ARITHMETIC.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURCORNERS_ARITHMETIC.md  ·  4eabf8389d",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Verification, commit 4eabf8389dc9fbcc65bda52f205875aab47a372b"
+    }
+  },
+  "vdesign": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Holding an additive explanation fixed across choices of sources",
+    "pub": "Secondary design, Bosonoo/hybrid-circuit-ai, revision 7ae03a68671b",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7ae03a68671b0792a64b94675b992b46e6d02a55/shared_board/chatgpt/circuit_v2/SAMEORDER.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER.md  ·  7ae03a6867",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Secondary design, commit 7ae03a68671b0792a64b94675b992b46e6d02a55"
+    }
+  },
+  "vproof": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Optimal shared and independent additive explanations",
+    "pub": "Proof and examples, Bosonoo/hybrid-circuit-ai, revision 707230f6c9cc",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/707230f6c9cc8f04a130909c97c9957723b0e4ec/shared_board/chatgpt/circuit_v2/SAMEORDER_PROOF.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER_PROOF.md  ·  707230f6c9",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof and examples, commit 707230f6c9cc8f04a130909c97c9957723b0e4ec"
+    }
+  },
+  "vdens": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Special case of a common matrix of successes",
+    "pub": "Proof and checks, Bosonoo/hybrid-circuit-ai, revision 4bf0dda1bf0f",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/4bf0dda1bf0f871b17323b6634e84111a6f71915/shared_board/chatgpt/circuit_v2/SAMEORDER_DENSITY.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER_DENSITY.md  ·  4bf0dda1bf",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof and checks, commit 4bf0dda1bf0f871b17323b6634e84111a6f71915"
+    }
+  },
+  "power": {
+    "title": "Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets",
+    "authors": [
+      "Alethea Power",
+      "Yuri Burda",
+      "Harri Edwards",
+      "Igor Babuschkin",
+      "Vedant Misra"
+    ],
+    "year": 2022,
+    "pub": "arXiv 2201.02177v1 (preprint)",
+    "url": "https://arxiv.org/abs/2201.02177v1",
+    "short": "arxiv.org/abs/2201.02177v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Power, Alethea and Burda, Yuri and Edwards, Harri and Babuschkin, Igor and Misra, Vedant",
+      "archivePrefix": "arXiv",
+      "eprint": "2201.02177v1"
+    }
+  },
+  "nanda": {
+    "title": "Progress measures for grokking via mechanistic interpretability",
+    "authors": [
+      "Neel Nanda",
+      "Lawrence Chan",
+      "Tom Lieberum",
+      "Jess Smith",
+      "Jacob Steinhardt"
+    ],
+    "year": 2023,
+    "pub": "arXiv 2301.05217v3 (preprint)",
+    "url": "https://arxiv.org/abs/2301.05217v3",
+    "short": "arxiv.org/abs/2301.05217v3",
+    "bib": {
+      "kind": "misc",
+      "author": "Nanda, Neel and Chan, Lawrence and Lieberum, Tom and Smith, Jess and Steinhardt, Jacob",
+      "archivePrefix": "arXiv",
+      "eprint": "2301.05217v3"
+    }
+  },
+  "varma": {
+    "title": "Explaining grokking through circuit efficiency",
+    "authors": [
+      "Vikrant Varma",
+      "Rohin Shah",
+      "Zachary Kenton",
+      "János Kramár",
+      "Ramana Kumar"
+    ],
+    "year": 2023,
+    "pub": "arXiv 2309.02390v1 (preprint)",
+    "url": "https://arxiv.org/abs/2309.02390v1",
+    "short": "arxiv.org/abs/2309.02390v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Varma, Vikrant and Shah, Rohin and Kenton, Zachary and Kramár, János and Kumar, Ramana",
+      "archivePrefix": "arXiv",
+      "eprint": "2309.02390v1"
+    }
+  },
+  "latent": {
+    "title": "Latent Algorithmic Structure Precedes Grokking: A Mechanistic Study of ReLU MLPs on Modular Arithmetic",
+    "authors": [
+      "Anand Swaroop"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2603.23784v2 (preprint)",
+    "url": "https://arxiv.org/abs/2603.23784v2",
+    "short": "arxiv.org/abs/2603.23784v2",
+    "bib": {
+      "kind": "misc",
+      "author": "Swaroop, Anand",
+      "archivePrefix": "arXiv",
+      "eprint": "2603.23784v2"
+    }
+  },
+  "gulat": {
+    "title": "Mapping the Solution-Set Structure of Grokking on Latin Squares",
+    "authors": [
+      "Zihan Gu",
+      "Lulu Zhao",
+      "Tianyi Ma",
+      "Hua Zhang",
+      "Wenbo Su",
+      "Yanan Cao",
+      "Yue Hu"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2610.35036v1 (preprint)",
+    "url": "https://arxiv.org/abs/2610.35036v1",
+    "short": "arxiv.org/abs/2610.35036v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Gu, Zihan and Zhao, Lulu and Ma, Tianyi and Zhang, Hua and Su, Wenbo and Cao, Yanan and Hu, Yue",
+      "archivePrefix": "arXiv",
+      "eprint": "2610.35036v1"
+    }
+  },
+  "doshi": {
+    "title": "To Grok or not to Grok: Disentangling Generalization and Memorization on Corrupted Algorithmic Datasets",
+    "authors": [
+      "Darshil Doshi",
+      "Aritra Das",
+      "Tianyu He",
+      "Andrey Gromov"
+    ],
+    "year": 2024,
+    "pub": "International Conference on Learning Representations 2024",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/105fdc31cc9eb927cc5a0110f4031287-Abstract-Conference.html",
+    "short": "proceedings.iclr.cc  ·  2024, 105fdc31c",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Darshil Doshi and Aritra Das and Tianyu He and Andrey Gromov",
+      "booktitle": "International Conference on Learning Representations 2024"
+    }
+  },
+  "du": {
+    "authors": [
+      "Yupei Du",
+      "Philipp Mondorf",
+      "Silvia Casola",
+      "Yuekun Yao",
+      "Robert Litschko",
+      "Barbara Plank"
+    ],
+    "title": "Reason to Rote: Rethinking Memorization in Reasoning",
+    "year": 2025,
+    "pub": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, 8659–8679",
+    "url": "https://doi.org/10.18653/v1/2025.emnlp-main.437",
+    "doi": "10.18653/v1/2025.emnlp-main.437",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Du, Yupei and Mondorf, Philipp and Casola, Silvia and Yao, Yuekun and Litschko, Robert and Plank, Barbara",
+      "booktitle": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+      "pages": "8659--8679"
+    }
+  },
+  "raf": {
+    "authors": [
+      "Gabriele Farné",
+      "Fabrizio Boncoraglio",
+      "Lenka Zdeborová"
+    ],
+    "year": 2026,
+    "title": "The Rules-and-Facts Model for Simultaneous Generalization and Memorization in Neural Networks",
+    "url": "https://arxiv.org/abs/2603.25579v2",
+    "short": "arxiv.org/abs/2603.25579v2",
+    "pub": "arXiv 2603.25579v2 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Farné, Gabriele and Boncoraglio, Fabrizio and Zdeborová, Lenka",
+      "archivePrefix": "arXiv",
+      "eprint": "2603.25579v2"
+    }
+  },
+  "atomic": {
+    "authors": [
+      "Gengze Xu",
+      "Anxin Guo",
+      "Yifei Hu",
+      "Xiangyu Wu",
+      "Yong Liu",
+      "Ziqiao Wang"
+    ],
+    "year": 2026,
+    "title": "Learning Rules, Memorizing Facts: An Information-Theoretic View of Hallucination",
+    "url": "https://arxiv.org/abs/2610.16233v1",
+    "short": "arxiv.org/abs/2610.16233v1",
+    "pub": "arXiv 2610.16233v1 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Xu, Gengze and Guo, Anxin and Hu, Yifei and Wu, Xiangyu and Liu, Yong and Wang, Ziqiao",
+      "archivePrefix": "arXiv",
+      "eprint": "2610.16233v1"
+    }
+  },
+  "liuco": {
+    "title": "Unveiling Memorization-Generalization Coexistence: A Case Study on Arithmetic Tasks with Label Noise",
+    "authors": [
+      "Linyu Liu",
+      "Pinyan Lu"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2605.18022v1 (preprint)",
+    "url": "https://arxiv.org/abs/2605.18022v1",
+    "short": "arxiv.org/abs/2605.18022v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Liu, Linyu and Lu, Pinyan",
+      "archivePrefix": "arXiv",
+      "eprint": "2605.18022v1"
+    }
+  },
+  "except": {
+    "authors": [
+      "Luke Cheng",
+      "Samuel Lippl"
+    ],
+    "title": "A mathematical theory of balancing relational generalization and memorization",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.22972v2",
+    "short": "arxiv.org/abs/2605.22972v2",
+    "pub": "arXiv 2605.22972v2 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Cheng, Luke and Lippl, Samuel",
+      "archivePrefix": "arXiv",
+      "eprint": "2605.22972v2"
+    }
+  },
+  "liska": {
+    "title": "Memorize or generalize? Searching for a compositional RNN in a haystack",
+    "authors": [
+      "Adam Liška",
+      "Germán Kruszewski",
+      "Marco Baroni"
+    ],
+    "year": 2018,
+    "pub": "arXiv 1802.06467v2 (preprint)",
+    "url": "https://arxiv.org/abs/1802.06467v2",
+    "short": "arxiv.org/abs/1802.06467v2",
+    "bib": {
+      "kind": "misc",
+      "author": "Liška, Adam and Kruszewski, Germán and Baroni, Marco",
+      "archivePrefix": "arXiv",
+      "eprint": "1802.06467v2"
+    }
+  },
+  "hupkes": {
+    "authors": [
+      "Dieuwke Hupkes",
+      "Verna Dankers",
+      "Mathijs Mul",
+      "Elia Bruni"
+    ],
+    "bib": {
+      "kind": "article",
+      "author": "Hupkes, Dieuwke and Dankers, Verna and Mul, Mathijs and Bruni, Elia",
+      "journal": "Journal of Artificial Intelligence Research",
+      "volume": "67",
+      "pages": "757--795"
+    },
+    "year": 2020,
+    "title": "Compositionality Decomposed: How do Neural Networks Generalise?",
+    "url": "https://doi.org/10.1613/jair.1.11674",
+    "doi": "10.1613/jair.1.11674",
+    "pub": "Journal of Artificial Intelligence Research 67, 757–795"
+  },
+  "lippl": {
+    "authors": [
+      "Samuel Lippl",
+      "Kimberly Stachenfeld"
+    ],
+    "title": "When does compositional structure yield compositional generalization? A kernel theory.",
+    "year": 2025,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/572a6f16ec44f794fb3e0f8a310acbc6-Abstract-Conference.html",
+    "short": "proceedings.iclr.cc  ·  2025, 572a6f16e",
+    "pub": "International Conference on Learning Representations 2025",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Lippl, Samuel and Stachenfeld, Kimberly",
+      "booktitle": "International Conference on Learning Representations 2025"
+    }
+  },
+  "geo": {
+    "title": "Causal Abstractions of Neural Networks",
+    "authors": [
+      "Atticus Geiger",
+      "Hanson Lu",
+      "Thomas Icard",
+      "Christopher Potts"
+    ],
+    "year": 2021,
+    "pub": "Advances in Neural Information Processing Systems 34",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html",
+    "short": "proceedings.neurips.cc  ·  2021, 4f5c422f4",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Atticus Geiger and Hanson Lu and Thomas Icard and Christopher Potts",
+      "booktitle": "Advances in Neural Information Processing Systems",
+      "volume": "34"
+    }
+  },
+  "theory": {
+    "authors": [
+      "Atticus Geiger",
+      "Duligur Ibeling",
+      "Amir Zur",
+      "Maheep Chaudhary",
+      "Sonakshi Chauhan",
+      "Jing Huang",
+      "Aryaman Arora",
+      "Zhengxuan Wu",
+      "Noah Goodman",
+      "Christopher Potts",
+      "Thomas Icard"
+    ],
+    "title": "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability",
+    "year": 2025,
+    "url": "https://www.jmlr.org/papers/v26/23-0058.html",
+    "short": "jmlr.org/papers/v26/23-0058.html",
+    "pub": "Journal of Machine Learning Research 26(83), 1–64",
+    "bib": {
+      "kind": "article",
+      "journal": "Journal of Machine Learning Research",
+      "volume": "26",
+      "number": "83",
+      "pages": "1--64",
+      "author": "Atticus Geiger and Duligur Ibeling and Amir Zur and Maheep Chaudhary and Sonakshi Chauhan and Jing Huang and Aryaman Arora and Zhengxuan Wu and Noah Goodman and Christopher Potts and Thomas Icard"
+    }
+  },
+  "ica": {
+    "title": "Inducing Causal Structure for Interpretable Neural Networks",
+    "authors": [
+      "Atticus Geiger",
+      "Zhengxuan Wu",
+      "Hanson Lu",
+      "Josh Rozner",
+      "Elisa Kreiss",
+      "Thomas Icard",
+      "Noah Goodman",
+      "Christopher Potts"
+    ],
+    "year": 2022,
+    "pub": "Proceedings of the 39th International Conference on Machine Learning, PMLR 162, 7324–7338",
+    "url": "https://proceedings.mlr.press/v162/geiger22a.html",
+    "short": "proceedings.mlr.press/v162/geiger22a.html",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Geiger, Atticus and Wu, Zhengxuan and Lu, Hanson and Rozner, Josh and Kreiss, Elisa and Icard, Thomas and Goodman, Noah and Potts, Christopher",
+      "booktitle": "Proceedings of the 39th International Conference on Machine Learning",
+      "pages": "7324--7338",
+      "volume": "162",
+      "series": "Proceedings of Machine Learning Research",
+      "publisher": "PMLR"
+    }
+  },
+  "bucket": {
+    "title": "Bucketing the Good Apples: A Method for Diagnosing and Improving Causal Abstraction",
+    "authors": [
+      "Li Puyin",
+      "Jiyuan Tan",
+      "Ahmad Jabbar",
+      "Thomas Icard",
+      "Atticus Geiger"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2605.02234v1 (preprint)",
+    "url": "https://arxiv.org/abs/2605.02234v1",
+    "short": "arxiv.org/abs/2605.02234v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Puyin, Li and Tan, Jiyuan and Jabbar, Ahmad and Icard, Thomas and Geiger, Atticus",
+      "archivePrefix": "arXiv",
+      "eprint": "2605.02234v1"
+    }
+  },
+  "bestpatch": {
+    "title": "Towards Best Practices of Activation Patching in Language Models: Metrics and Methods",
+    "authors": [
+      "Fred Zhang",
+      "Neel Nanda"
+    ],
+    "year": 2024,
+    "pub": "International Conference on Learning Representations 2024",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/06a52a54c8ee03cd86771136bc91eb1f-Abstract-Conference.html",
+    "short": "proceedings.iclr.cc  ·  2024, 06a52a54c",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Zhang, Fred and Nanda, Neel",
+      "booktitle": "International Conference on Learning Representations 2024"
+    }
+  },
+  "illusion": {
+    "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
+    "authors": [
+      "Aleksandar Makelov",
+      "Georg Lange",
+      "Atticus Geiger",
+      "Neel Nanda"
+    ],
+    "year": 2024,
+    "pub": "International Conference on Learning Representations 2024",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/70b8505ac79e3e131756f793cd80eb8d-Abstract-Conference.html",
+    "short": "proceedings.iclr.cc  ·  2024, 70b8505ac",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Aleksandar Makelov and Georg Lange and Atticus Geiger and Neel Nanda",
+      "booktitle": "International Conference on Learning Representations 2024"
+    }
+  },
+  "meds": {
+    "authors": [
+      "Sankaran Vaidyanathan",
+      "David Arbour",
+      "Aaron Mueller",
+      "Scott Niekum",
+      "David Jensen"
+    ],
+    "title": "The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.27510v2",
+    "short": "arxiv.org/abs/2606.27510v2",
+    "pub": "arXiv 2606.27510v2 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "Vaidyanathan, Sankaran and Arbour, David and Mueller, Aaron and Niekum, Scott and Jensen, David",
+      "archivePrefix": "arXiv",
+      "eprint": "2606.27510v2"
+    }
+  },
+  "joshi": {
+    "authors": [
+      "Shruti Joshi",
+      "Aaron Mueller",
+      "David Klindt",
+      "Wieland Brendel",
+      "Patrik Reizinger",
+      "Dhanya Sridhar"
+    ],
+    "title": "Position: Causality Is Key for Interpretability Claims to Generalise",
+    "year": 2026,
+    "url": "https://proceedings.mlr.press/v306/joshi26a.html",
+    "short": "proceedings.mlr.press/v306/joshi26a.html",
+    "pub": "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 170741–170779",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Joshi, Shruti and Mueller, Aaron and Klindt, David and Brendel, Wieland and Reizinger, Patrik and Sridhar, Dhanya",
+      "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+      "volume": "306",
+      "series": "Proceedings of Machine Learning Research",
+      "publisher": "PMLR",
+      "pages": "170741--170779"
+    }
+  },
+  "agresti": {
+    "authors": [
+      "Alan Agresti"
+    ],
+    "title": "A Survey of Exact Inference for Contingency Tables",
+    "year": 1992,
+    "pub": "Statistical Science 7(1), 131–153",
+    "url": "https://doi.org/10.1214/ss/1177011454",
+    "doi": "10.1214/ss/1177011454",
+    "short": "doi.org/10.1214/ss/1177011454",
+    "bib": {
+      "kind": "article",
+      "author": "Agresti, Alan",
+      "journal": "Statistical Science",
+      "volume": "7",
+      "number": "1",
+      "pages": "131--153"
+    }
+  },
+  "diaconis": {
+    "authors": [
+      "Persi Diaconis",
+      "Bernd Sturmfels"
+    ],
+    "title": "Algebraic algorithms for sampling from conditional distributions",
+    "year": 1998,
+    "pub": "The Annals of Statistics 26(1), 363–397",
+    "url": "https://doi.org/10.1214/aos/1030563990",
+    "doi": "10.1214/aos/1030563990",
+    "short": "doi.org/10.1214/aos/1030563990",
+    "bib": {
+      "kind": "article",
+      "author": "Diaconis, Persi and Sturmfels, Bernd",
+      "journal": "The Annals of Statistics",
+      "volume": "26",
+      "number": "1",
+      "pages": "363--397"
+    }
+  },
+  "hara": {
+    "authors": [
+      "Akimichi Takemura",
+      "Hisayuki Hara"
+    ],
+    "title": "Conditions for swappability of records in a microdata set when some marginals are fixed",
+    "year": 2007,
+    "pub": "Computational Statistics 22(1), 173–185",
+    "url": "https://doi.org/10.1007/s00180-007-0024-5",
+    "doi": "10.1007/s00180-007-0024-5",
+    "short": "doi.org/10.1007/s00180-007-0024-5",
+    "bib": {
+      "kind": "article",
+      "author": "Takemura, Akimichi and Hara, Hisayuki",
+      "journal": "Computational Statistics",
+      "volume": "22",
+      "number": "1",
+      "pages": "173--185"
+    }
+  },
+  "psig": {
+    "title": "Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks",
+    "authors": [
+      "Yunji Wang",
+      "Junjie Yao",
+      "Linyu Liu",
+      "Pinyan Lu",
+      "Zhi-Qin John Xu"
+    ],
+    "year": 2026,
+    "pub": "arXiv 2610.11833v1 (preprint)",
+    "url": "https://arxiv.org/abs/2610.11833v1",
+    "short": "arxiv.org/abs/2610.11833v1",
+    "bib": {
+      "kind": "misc",
+      "author": "Wang, Yunji and Yao, Junjie and Liu, Linyu and Lu, Pinyan and Xu, Zhi-Qin John",
+      "archivePrefix": "arXiv",
+      "eprint": "2610.11833v1"
+    }
+  },
+  "rigotti": {
+    "authors": [
+      "Mattia Rigotti",
+      "Daniel Ben Dayan Rubin",
+      "Xiao-Jing Wang",
+      "Stefano Fusi"
+    ],
+    "title": "Internal representation of task rules by recurrent dynamics: the importance of the diversity of neural responses",
+    "year": 2010,
+    "pub": "Frontiers in Computational Neuroscience 4, article 24",
+    "url": "https://doi.org/10.3389/fncom.2010.00024",
+    "doi": "10.3389/fncom.2010.00024",
+    "short": "doi.org/10.3389/fncom.2010.00024",
+    "bib": {
+      "kind": "article",
+      "author": "Rigotti, Mattia and Ben Dayan Rubin, Daniel and Wang, Xiao-Jing and Fusi, Stefano",
+      "journal": "Frontiers in Computational Neuroscience",
+      "volume": "4",
+      "pages": "24"
+    }
+  },
+  "barak": {
+    "authors": [
+      "Omri Barak",
+      "Mattia Rigotti",
+      "Stefano Fusi"
+    ],
+    "title": "The Sparseness of Mixed Selectivity Neurons Controls the Generalization–Discrimination Trade-Off",
+    "year": 2013,
+    "pub": "The Journal of Neuroscience 33(9), 3844–3856",
+    "url": "https://doi.org/10.1523/jneurosci.2753-12.2013",
+    "doi": "10.1523/jneurosci.2753-12.2013",
+    "short": "doi.org/10.1523/jneurosci.2753-12.2013",
+    "bib": {
+      "kind": "article",
+      "author": "Barak, Omri and Rigotti, Mattia and Fusi, Stefano",
+      "journal": "The Journal of Neuroscience",
+      "volume": "33",
+      "number": "9",
+      "pages": "3844--3856"
+    }
+  },
+  "zadd": {
+    "authors": [
+      "Xuezhou Zhang",
+      "Sarah Tan",
+      "Paul Koch",
+      "Yin Lou",
+      "Urszula Chajewska",
+      "Rich Caruana"
+    ],
+    "year": 2019,
+    "title": "Axiomatic Interpretability for Multiclass Additive Models",
+    "url": "https://doi.org/10.1145/3292500.3330898",
+    "short": "doi.org/10.1145/3292500.3330898",
+    "doi": "10.1145/3292500.3330898",
+    "pub": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining, 226–234",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Zhang, Xuezhou and Tan, Sarah and Koch, Paul and Lou, Yin and Chajewska, Urszula and Caruana, Rich",
+      "booktitle": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+      "pages": "226--234"
+    }
+  },
+  "scott": {
+    "authors": [
+      "Dana Scott"
+    ],
+    "year": 1964,
+    "title": "Measurement structures and linear inequalities",
+    "url": "https://doi.org/10.1016/0022-2496(64)90002-1",
+    "short": "doi.org/10.1016/0022-2496(64)90002-1",
+    "doi": "10.1016/0022-2496(64)90002-1",
+    "pub": "Journal of Mathematical Psychology 1(2), 233–247",
+    "bib": {
+      "kind": "article",
+      "author": "Scott, Dana",
+      "journal": "Journal of Mathematical Psychology",
+      "volume": "1",
+      "number": "2",
+      "pages": "233--247"
+    }
+  },
+  "harrison": {
+    "authors": [
+      "Matthew Harrison-Trainor",
+      "Wesley H. Holliday",
+      "Thomas F. Icard III"
+    ],
+    "year": 2016,
+    "title": "A note on cancellation axioms for comparative probability",
+    "url": "https://doi.org/10.1007/s11238-015-9491-2",
+    "short": "doi.org/10.1007/s11238-015-9491-2",
+    "doi": "10.1007/s11238-015-9491-2",
+    "pub": "Theory and Decision 80(1), 159–166",
+    "bib": {
+      "kind": "article",
+      "author": "Harrison-Trainor, Matthew and Holliday, Wesley H. and Icard, III, Thomas F.",
+      "journal": "Theory and Decision",
+      "volume": "80",
+      "number": "1",
+      "pages": "159--166"
+    }
+  },
+  "strauss": {
+    "authors": [
+      "Stephen P. L. Diliberto",
+      "Ernst Gabor Straus"
+    ],
+    "year": 1951,
+    "title": "On the approximation of a function of several variables by the sum of functions of fewer variables",
+    "doi": "10.2140/pjm.1951.1.195",
+    "url": "https://doi.org/10.2140/pjm.1951.1.195",
+    "short": "doi.org/10.2140/pjm.1951.1.195",
+    "pub": "Pacific Journal of Mathematics 1(2), 195–210",
+    "bib": {
+      "kind": "article",
+      "author": "Diliberto, Stephen P. L. and Straus, Ernst Gabor",
+      "journal": "Pacific Journal of Mathematics",
+      "volume": "1",
+      "number": "2",
+      "pages": "195--210"
+    }
+  },
+  "booth": {
+    "title": "Rankings for Bipartite Tournaments via Chain Editing",
+    "authors": [
+      "Joseph Singleton",
+      "Richard Booth"
+    ],
+    "year": 2021,
+    "pub": "Proceedings of the 20th International Conference on Autonomous Agents and MultiAgent Systems, 1236–1244",
+    "url": "https://archive.illc.uva.nl/AAMAS-2021/pdfs/p1236.pdf",
+    "short": "archive.illc.uva.nl  ·  AAMAS 2021, 1236",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Singleton, Joseph and Booth, Richard",
+      "booktitle": "Proceedings of the 20th International Conference on Autonomous Agents and MultiAgent Systems",
+      "pages": "1236--1244",
+      "publisher": "IFAAMAS"
+    }
+  },
+  "baharev": {
+    "title": "An Exact Method for the Minimum Feedback Arc Set Problem",
+    "authors": [
+      "Ali Baharev",
+      "Hermann Schichl",
+      "Arnold Neumaier",
+      "Tobias Achterberg"
+    ],
+    "year": 2021,
+    "url": "https://doi.org/10.1145/3446429",
+    "doi": "10.1145/3446429",
+    "pub": "ACM Journal of Experimental Algorithmics 26(1), Article 1.4",
+    "short": "doi.org/10.1145/3446429",
+    "bib": {
+      "kind": "article",
+      "author": "Baharev, Ali and Schichl, Hermann and Neumaier, Arnold and Achterberg, Tobias",
+      "journal": "ACM Journal of Experimental Algorithmics",
+      "volume": "26",
+      "pages": "1--28",
+      "number": "1",
+      "note": "Article 1.4"
+    }
+  },
+  "charon": {
+    "title": "A branch-and-bound algorithm to solve the linear ordering problem for weighted tournaments",
+    "authors": [
+      "Irène Charon",
+      "Olivier Hudry"
+    ],
+    "year": 2006,
+    "url": "https://doi.org/10.1016/j.dam.2005.04.020",
+    "doi": "10.1016/j.dam.2005.04.020",
+    "pub": "Discrete Applied Mathematics 154(15), 2097–2116",
+    "short": "doi.org/10.1016/j.dam.2005.04.020",
+    "bib": {
+      "kind": "article",
+      "author": "Charon, Irène and Hudry, Olivier",
+      "journal": "Discrete Applied Mathematics",
+      "volume": "154",
+      "pages": "2097--2116",
+      "number": "15"
+    }
+  },
+  "learn": {
+    "authors": [
+      "Yang-Hui He",
+      "Minhyong Kim"
+    ],
+    "title": "Learning Algebraic Structures: Preliminary Investigations",
+    "year": 2019,
+    "url": "https://arxiv.org/abs/1905.02263v1",
+    "short": "arxiv.org/abs/1905.02263v1",
+    "pub": "arXiv 1905.02263v1 (preprint)",
+    "bib": {
+      "kind": "misc",
+      "author": "He, Yang-Hui and Kim, Minhyong",
+      "archivePrefix": "arXiv",
+      "eprint": "1905.02263v1"
+    }
+  },
+  "grover": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "GROVER. Recurrence on a cyclic table",
+    "pub": "Original experiment, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/GROVER.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  GROVER.md  ·  492a6f1653",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Original experiment, commit 492a6f1653cbeab7e9f7a8db465e4c29f07122b9"
+    }
+  },
+  "vtrain": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Full-batch learning and checkpoint controls",
+    "pub": "Source code, Bosonoo/hybrid-circuit-ai, revision db563ed32043",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/db563ed3204321e0dd0ae23968262edb5e0cb458/shared_board/chatgpt/circuit_v2/fourcorners_train.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  fourcorners_train.py  ·  db563ed320",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Source code, commit db563ed3204321e0dd0ae23968262edb5e0cb458"
+    }
+  },
+  "newdraw": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Fresh tables, cuts and starting weights",
+    "pub": "Design commitments, Bosonoo/hybrid-circuit-ai, revision db63c8be00db",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/db63c8be00dbdd324f01e5fc705ce29166b0647b/shared_board/chatgpt/circuit_v2/RULEPATCHR_DRAWS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  RULEPATCHR_DRAWS.md  ·  db63c8be00",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Design commitments, commit db63c8be00dbdd324f01e5fc705ce29166b0647b"
+    }
+  },
+  "adamw": {
+    "title": "Decoupled Weight Decay Regularization",
+    "authors": [
+      "Ilya Loshchilov",
+      "Frank Hutter"
+    ],
+    "year": 2019,
+    "pub": "arXiv 1711.05101v3 (preprint)",
+    "url": "https://arxiv.org/abs/1711.05101v3",
+    "short": "arxiv.org/abs/1711.05101v3",
+    "bib": {
+      "kind": "misc",
+      "author": "Loshchilov, Ilya and Hutter, Frank",
+      "archivePrefix": "arXiv",
+      "eprint": "1711.05101v3"
+    }
+  },
+  "torch": {
+    "authors": [
+      "A. Paszke",
+      "S. Gross",
+      "F. Massa",
+      "A. Lerer",
+      "J. Bradbury",
+      "G. Chanan",
+      "T. Killeen",
+      "Z. Lin",
+      "N. Gimelshein",
+      "L. Antiga",
+      "A. Desmaison",
+      "A. Kopf",
+      "E. Yang",
+      "Z. DeVito",
+      "M. Raison",
+      "A. Tejani",
+      "S. Chilamkurthy",
+      "B. Steiner",
+      "L. Fang",
+      "J. Bai",
+      "S. Chintala"
+    ],
+    "year": 2019,
+    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+    "pub": "Advances in Neural Information Processing Systems 32",
+    "url": "https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html",
+    "short": "proceedings.neurips.cc  ·  NeurIPS 2019, bdbca288",
+    "bib": {
+      "kind": "inproceedings",
+      "author": "Adam Paszke and Sam Gross and Francisco Massa and Adam Lerer and James Bradbury and Gregory Chanan and Trevor Killeen and Zeming Lin and Natalia Gimelshein and Luca Antiga and Alban Desmaison and Andreas Kopf and Edward Yang and Zachary DeVito and Martin Raison and Alykhan Tejani and Sasank Chilamkurthy and Benoit Steiner and Lu Fang and Junjie Bai and Soumith Chintala",
+      "booktitle": "Advances in Neural Information Processing Systems",
+      "volume": "32"
+    }
+  },
+  "birge": {
+    "title": "Introduction to Stochastic Programming",
+    "authors": [
+      "John R. Birge",
+      "François Louveaux"
+    ],
+    "year": 2011,
+    "url": "https://doi.org/10.1007/978-1-4614-0237-4",
+    "doi": "10.1007/978-1-4614-0237-4",
+    "pub": "Springer, New York, second edition",
+    "short": "doi.org/10.1007/978-1-4614-0237-4",
+    "bib": {
+      "kind": "book",
+      "author": "Birge, John R. and Louveaux, François",
+      "publisher": "Springer",
+      "address": "New York",
+      "edition": "2"
+    }
+  },
+  "vpart": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Prediction on incomplete assignments",
+    "pub": "Additional diagnostic, Bosonoo/hybrid-circuit-ai, revision ae839e9d4e17",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/ae839e9d4e17d4e8c444148d232ffa4b93d7415e/shared_board/chatgpt/circuit_v2/SAMEORDER_PARTIAL.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER_PARTIAL.md  ·  ae839e9d4e",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Additional diagnostic, commit ae839e9d4e17d4e8c444148d232ffa4b93d7415e"
+    }
+  },
+  "vres": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Paired outcomes and numerical robustness in the first linked design",
+    "pub": "Research record, Bosonoo/hybrid-circuit-ai, revision 89ffdcf22ebb",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/89ffdcf22ebbb0898173d612f57b2c2c6f59fc77/shared_board/chatgpt/circuit_v2/FOURCORNERS_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURCORNERS_RESULTS.md  ·  89ffdcf22e",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research record, commit 89ffdcf22ebbb0898173d612f57b2c2c6f59fc77"
+    }
+  },
+  "confirm": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "A prospective test excluding all intact source choices",
+    "pub": "Research protocol, Bosonoo/hybrid-circuit-ai, revision 07903ada1e8e",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/07903ada1e8efa3d700633a24a03d90415742a1f/shared_board/chatgpt/circuit_v2/FOURCORNERSR.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURCORNERSR.md  ·  07903ada1e",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research protocol, commit 07903ada1e8efa3d700633a24a03d90415742a1f"
+    }
+  },
+  "odres": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Losses under shared and separate explanations",
+    "pub": "Research record, Bosonoo/hybrid-circuit-ai, revision a41675cdb0bb",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a41675cdb0bb3b4b2cf633807e39e25c37425195/shared_board/chatgpt/circuit_v2/SAMEORDER_RESULTS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER_RESULTS.md  ·  a41675cdb0",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research record, commit a41675cdb0bb3b4b2cf633807e39e25c37425195"
+    }
+  },
+  "ypool": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Can any monotone combination of the two intact answers explain a success?",
+    "pub": "Research record, Bosonoo/hybrid-circuit-ai, revision b97804f7efc9",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/b97804f7efc99b7165334aaa5918daee0c6d2d5e/shared_board/chatgpt/circuit_v2/SCOREPOOL.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SCOREPOOL.md  ·  b97804f7ef",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research record, commit b97804f7efc99b7165334aaa5918daee0c6d2d5e"
+    }
+  },
+  "vchk": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Enumeration of the binary order problem",
+    "pub": "Source code, Bosonoo/hybrid-circuit-ai, revision 707230f6c9cc",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/707230f6c9cc8f04a130909c97c9957723b0e4ec/shared_board/chatgpt/circuit_v2/sameorder_bound.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  sameorder_bound.py  ·  707230f6c9",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Source code, commit 707230f6c9cc8f04a130909c97c9957723b0e4ec"
+    }
+  },
+  "nagy": {
+    "title": "Supersaturation of C4: From Zarankiewicz towards Erdős–Simonovits–Sidorenko",
+    "authors": [
+      "Zoltán Lóránt Nagy"
+    ],
+    "year": 2019,
+    "url": "https://doi.org/10.1016/j.ejc.2018.07.015",
+    "doi": "10.1016/j.ejc.2018.07.015",
+    "pub": "European Journal of Combinatorics 75, 19–31",
+    "short": "doi.org/10.1016/j.ejc.2018.07.015",
+    "bib": {
+      "kind": "article",
+      "author": "Nagy, Zoltán Lóránt",
+      "journal": "European Journal of Combinatorics",
+      "volume": "75",
+      "pages": "19--31"
+    }
+  },
+  "vdcode": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Verify the common-matrix calculation",
+    "pub": "Source code, Bosonoo/hybrid-circuit-ai, revision 4bf0dda1bf0f",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/4bf0dda1bf0f871b17323b6634e84111a6f71915/shared_board/chatgpt/circuit_v2/sameorder_density.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  sameorder_density.py  ·  4bf0dda1bf",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Source code, commit 4bf0dda1bf0f871b17323b6634e84111a6f71915"
+    }
+  },
+  "vpartcheck": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Verification of losses on incomplete assignments",
+    "pub": "Proof and checks, Bosonoo/hybrid-circuit-ai, revision a4426d8faa45",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a4426d8faa453c381faa2e63b6e96d93ec17ad43/shared_board/chatgpt/circuit_v2/SAMEORDER_PARTIAL_CHECKS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER_PARTIAL_CHECKS.md  ·  a4426d8faa",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Proof and checks, commit a4426d8faa453c381faa2e63b6e96d93ec17ad43"
+    }
+  },
+  "repairV": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "An infeasible donor configuration in the first score pass",
+    "pub": "Correction and reproducing test, Bosonoo/hybrid-circuit-ai, revision 07903ada1e8e",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/07903ada1e8efa3d700633a24a03d90415742a1f/shared_board/chatgpt/circuit_v2/FOURCORNERS_REPAIR.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  FOURCORNERS_REPAIR.md  ·  07903ada1e",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Correction and reproducing test, commit 07903ada1e8efa3d700633a24a03d90415742a1f"
+    }
+  },
+  "vcount": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Two independent counts of joint source use",
+    "pub": "Source code, Bosonoo/hybrid-circuit-ai, revision 707230f6c9cc",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/707230f6c9cc8f04a130909c97c9957723b0e4ec/shared_board/chatgpt/circuit_v2/sameorder_count.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  sameorder_count.py  ·  707230f6c9",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Source code, commit 707230f6c9cc8f04a130909c97c9957723b0e4ec"
+    }
+  },
+  "vpartprog": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Costs after removing all complete rectangles",
+    "pub": "Source code, Bosonoo/hybrid-circuit-ai, revision a4426d8faa45",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a4426d8faa453c381faa2e63b6e96d93ec17ad43/shared_board/chatgpt/circuit_v2/sameorder_partial.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  sameorder_partial.py  ·  a4426d8faa",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Source code, commit a4426d8faa453c381faa2e63b6e96d93ec17ad43"
+    }
+  },
+  "guo": {
+    "title": "Feedback arc set in bipartite tournaments is NP-complete",
+    "authors": [
+      "Jiong Guo",
+      "Falk Hüffner",
+      "Hannes Moser"
+    ],
+    "year": 2007,
+    "url": "https://doi.org/10.1016/j.ipl.2006.11.016",
+    "doi": "10.1016/j.ipl.2006.11.016",
+    "pub": "Information Processing Letters 102(2–3), 62–65",
+    "short": "doi.org/10.1016/j.ipl.2006.11.016",
+    "bib": {
+      "kind": "article",
+      "author": "Guo, Jiong and Hüffner, Falk and Moser, Hannes",
+      "journal": "Information Processing Letters",
+      "volume": "102",
+      "pages": "62--65",
+      "number": "2--3"
+    }
+  },
+  "vsolver": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Order search and optimality verification",
+    "pub": "Source code, Bosonoo/hybrid-circuit-ai, revision 707230f6c9cc",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/707230f6c9cc8f04a130909c97c9957723b0e4ec/shared_board/chatgpt/circuit_v2/sameorder_exact.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  sameorder_exact.py  ·  707230f6c9",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Source code, commit 707230f6c9cc8f04a130909c97c9957723b0e4ec"
+    }
+  },
+  "pfplan": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Reproduction by insertion profiles",
+    "pub": "Research record, Bosonoo/hybrid-circuit-ai, revision 6e808adf2422",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/6e808adf242241b7faa38da9f8116e001986f692/shared_board/chatgpt/circuit_v2/SAMEORDER_PROFILES.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER_PROFILES.md  ·  6e808adf24",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research record, commit 6e808adf242241b7faa38da9f8116e001986f692"
+    }
+  },
+  "origstop": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "The first proof search, timing limit and remaining intervals",
+    "pub": "Research record, Bosonoo/hybrid-circuit-ai, revision 785901e174e8",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/785901e174e8908a0cc8b3479c0cf99e1cfb7a08/shared_board/chatgpt/circuit_v2/SAMEORDER_ATTEMPT.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER_ATTEMPT.md  ·  785901e174",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research record, commit 785901e174e8908a0cc8b3479c0cf99e1cfb7a08"
+    }
+  },
+  "pfcode": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Insertion profiles, independent check and small graph tests",
+    "pub": "Research record, Bosonoo/hybrid-circuit-ai, revision 0d1ba282d0af",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/0d1ba282d0af43851e549747c118453a3dc79150/shared_board/chatgpt/circuit_v2/SAMEORDER_PROFILE_CHECKS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  SAMEORDER_PROFILE_CHECKS.md  ·  0d1ba282d0",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research record, commit 0d1ba282d0af43851e549747c118453a3dc79150"
+    }
+  },
+  "vpublic": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Reconstructing and verifying the public packages",
+    "pub": "Research record, Bosonoo/hybrid-circuit-ai, revision a981e1f2137d",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a981e1f2137dc549db2f7a02b3590749db2ff13c/shared_board/chatgpt/circuit_v2/PAPER_REBUILDS.md",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  PAPER_REBUILDS.md  ·  a981e1f213",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Research record, commit a981e1f2137dc549db2f7a02b3590749db2ff13c"
+    }
+  },
+  "vdisplay": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Recompute the displayed quantities from the archived decisions",
+    "pub": "Source code, Bosonoo/hybrid-circuit-ai, revision 023e06c398c6",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/023e06c398c6696e3aa3ea0110f82ccce1c526cb/shared_board/chatgpt/circuit_v2/fourcorners_tables.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  fourcorners_tables.py  ·  023e06c398",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Source code, commit 023e06c398c6696e3aa3ea0110f82ccce1c526cb"
+    }
+  },
+  "profiletables": {
+    "authors": [
+      "Hybrid Circuit AI Research Archive"
+    ],
+    "year": 2026,
+    "title": "Display reconstruction with the independent optimization records",
+    "pub": "Source code, Bosonoo/hybrid-circuit-ai, revision a41675cdb0bb",
+    "url": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a41675cdb0bb3b4b2cf633807e39e25c37425195/shared_board/chatgpt/circuit_v2/profile_tables.py",
+    "short": "github.com/Bosonoo/hybrid-circuit-ai  ·  profile_tables.py  ·  a41675cdb0",
+    "bib": {
+      "kind": "misc",
+      "author": "{Hybrid Circuit AI Research Archive}",
+      "howpublished": "Source code, commit a41675cdb0bb3b4b2cf633807e39e25c37425195"
+    }
+  }
+}

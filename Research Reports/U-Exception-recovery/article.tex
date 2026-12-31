@@ -1,0 +1,1474 @@
+\begin{abstract}
+Can parts of recurrent states from questions outside training retrieve the very answers that contradict a
+rule? We trained paired networks on a relabeled addition table. They learned different wrong answers at
+the same 23 locations. A single set of source questions supplies an entire table in both networks. We
+counted which exceptions remained recoverable at every admissible choice of that set. In a prespecified
+test with three new tables and three initializations, exchanging the integrated and delayed components
+recovered 8–13 fixed exceptions per comparison. Each count exceeded the best total achievable by any of
+35 controls for the same fit pair. The advantage failed when we excluded every opportunity to reuse a
+source's prediction. On new rule questions the two networks together answered at most 2 of 114 correctly
+even with optimal source selection. State exchange can provide robust access to exceptional training
+answers while revealing little evidence of rule transfer.
+\end{abstract}
+\ReportKeywords{Memory, compositional generalization, causal interventions, recurrent networks, noisy labels}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/uintro.pdf}
+\caption{The two networks see identical questions. At this address, Left and Right are taught different answers, both inconsistent with the rule. The test asks for the assigned pair after replacing the numerical state of each model with parts of states from other questions.}\label{fig:uintro}
+\end{figure}
+
+\section{What would count as remembering?}
+
+Imagine two students who learned the same timetable. Two copies of the book disagree about one
+destination. Ask the students to combine the departure point from one journey with the route from
+another. If both produce the correct destination for a journey they never studied, they may have learned
+how the timetable works. If each names the mistake printed in their own book, the result calls for a
+different explanation.
+
+The experiment uses small recurrent networks. We control the training labels, the order in which the
+network receives the two inputs and which state coordinates we exchange. A question identifies a place
+and a route. The clean answer advances the place around a circle by the amount associated with that
+route. Neither the order of the places nor the route lengths are given to the model. We train two
+versions that disagree on 23 destinations. Both answers assigned to a particular exception differ from
+the clean answer.
+
+\subsection{Three decisions that a mean can obscure}
+
+\textbf{Which answer?} The score for retrieving the assigned destination credits an answer that would be
+wrong under the clean rule. We give separate scores for applying the rule on ordinary examples outside
+training.
+
+\textbf{Which source?} An experimenter who has seen the answers might select the prefixes that give a
+preferred result. We require a single set of 23 prefixes to supply both inputs to the entire panel in
+both versions. We then vary that set over every permissible choice.
+
+\textbf{Which exceptions?} A model might always retrieve ten exceptions yet change which ten it retrieves
+with every choice of prefixes. We identify the individual exceptions that survive all choices. We compare
+their number to what each of 35 controls can do under its own most favorable choice.
+
+The scope of the result is correspondingly precise. We test an intervention on recorded states of trained
+systems. An experimenter specifies the relevant row, column and partition. The ordinary model receives no
+intervention, and deciding when to retrieve something is a separate problem.
+
+\subsection{How the claim changed during the research}
+
+The distinction between tests planned in advance and findings that motivated new tests is central here.
+The earliest measurements used during development are described in the public record
+\cite{grover,seat,grid}. Our analysis uses three subsequent cohorts. Each has 36 fits. Two cohorts share
+table layouts and initialization seeds. The third uses new draws and a larger set of controls.
+
+\begin{table}[htbp]\centering
+\caption{How each cohort informed the next question.}\label{tab:udesign}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llll@{}}\toprule
+\textbf{Cohort} & \textbf{Labels and fits} & \textbf{Endpoint} & \textbf{Status of the claim} \\\midrule
+I & Clean or permuted, 36 fits & 8k, 32k & Recovery and rule tests specified before training. \\
+II & Left or Right, 36 fits & 8k, 32k & Joint criterion specified in advance. Fixed subset examined later. \\
+III & New Left or Right, 36 fits & 8k & Fixed subset prediction before draws. Cycle test before predictions. \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Every group crosses three tables and three starts. k
+denotes 1,000 optimizer steps. Repeated measurements and additional source partitions use the same
+weights.\par
+\end{table}
+
+The original question for cohort II was ambitious. Could the same pair of networks recover most trained
+exceptions and generalize the cyclic rule almost perfectly, with access to both abilities under the same
+intervention? Every condition fell short. Examining those failures suggested a different question. Even
+if rule use remains poor, is there an identifiable set of exceptional answers that a change of sources
+\textbf{cannot dislodge}?
+
+We measured that set on cohort II after seeing its primary results. We then fixed a new decision rule
+before generating cohort III. We included masks in the opposite orientation and seven additional random
+partitions. Two further checks were specified during training. One tests an additive explanation. The
+other examines the stability of neighbouring decisions. Both use the same fitted networks. We report why
+part of that secondary test could never pass on the drawn tables.
+
+\subsection{Reading the evidence}
+
+Sections 2–4 describe the problem, training and interventions. Section 5 reports the discovery sequence,
+including the failure. Section 6 evaluates the fresh prediction. Section 7 asks what explanatory
+shortcuts remain. The proofs and the commands for checking the reported values are included. Each section
+distinguishes counts of examples, fitted networks and choices made by the examiner.
+
+\section{Learning a rule and its exceptions}
+
+Nosofsky and colleagues proposed a model of human classification that combines a rule with a record of
+exceptions \cite{rulex}. In our task the generator distinguishes the two types of examples. The network
+receives no such distinction.
+
+Networks can fit randomized labels \cite{zhang,maennel}. Performance on new examples may continue to
+change long after a fit is achieved \cite{power,nanda,varma}. Farné and colleagues study how learning a
+rule competes with remembering random labels in the Rules-and-Facts model \cite{raf}. Xu and colleagues
+bound the competing information requirements of rules and atomic facts \cite{atomic}. We condition the
+new prediction on both networks fitting their entire training sets. We then vary how we construct their
+input to the last step.
+
+\subsection{The closest comparisons}
+
+Doshi and colleagues studied corrupted algorithmic problems, varying regularization and intervening on
+learned units \cite{doshi}. Du and colleagues studied noisy examples of four-digit addition and two-hop
+relations \cite{du}. In their experiments, disrupting reasoning computations could also damage recall of
+incorrect training answers. These results caution against assuming that different behaviors arise from
+disjoint sets of units.
+
+Cheng and Lippl study exceptions to relational order and the tradeoff between generalization and
+memorization \cite{except}. Liu and Lu analyze the coexistence of both using structure in frequency space
+\cite{liuco}. Swaroop recovers modular structure from noisy networks by replacing weights using
+frequencies and phases estimated from the models \cite{latent}. Poor overt generalization leaves open
+other ways of reading a regularity from a network.
+
+Our comparison asks for each network's own prediction when the source states come from \textbf{outside
+practice}. We require two different learned answers at exactly the same address. We keep the final
+computation intact and ask which individual exceptions survive the full set of source assignments. The
+general phenomenon of remembering corrupted answers has clear precedents.
+
+\subsection{What can a successful exchange establish?}
+
+A compositionality test depends on what is held out and what must be preserved \cite{liska,hupkes}.
+Consider an internal representation that carries an address into a fitted associative table. Parts of the
+address could be perfectly reusable while the entries themselves remain arbitrary. The resulting answers
+can be systematic under changes of input form and unpredictable at a new address.
+
+Interchange interventions give a framework for testing a proposed correspondence between high-level
+variables and physical coordinates \cite{geo,theory}. They can also be used in training \cite{ica}. Here
+every intervention is performed \textbf{after training}, and we choose the principal coordinates from the
+architecture. No alignment is optimized against any intervention target. An effect of replacement alone
+can be misleading about the original computation \cite{illusion}. Joint interventions can have effects
+that individual experiments miss \cite{meds}. An objective that selects a subspace for a large downstream
+effect can also produce unusually large effects through cancellation \cite{whose}. These concerns
+motivate restricted controls and explicit limits on the interpretation \cite{joshi}.
+
+Layer rewinding and retraining can address where individual examples are stored in a network
+\cite{mainiloc}. In our experiment the two copies learn independently. We never isolate a set of weights
+responsible for one altered answer. We ask how a learned mapping can be reached from the states of other
+examples.
+
+Two recent preprints are particularly relevant. Shan compares operation transfer between finite symbolic
+domains using input-specific differences in activation \cite{shan}. Desai and Pendharkar study how
+alignment between the operations performed by donor and recipient circuits affects transfer across cyclic
+tasks \cite{desai}. We ask a different within-network question. Across two separately trained versions we
+use the same \textbf{indices} for choosing sources. No state crosses from one version to the other.
+
+\subsection{Scope of the comparison with prior work}
+
+We searched work on noisy labels, grokking, recurrent composition, causal abstraction, activation
+patching, balanced comparisons and cyclic Latin squares. The closest work already covers each broad
+theme. We found no earlier report combining opposed arbitrary labels at balanced addresses, a complete
+enumeration of shared sources and a fixed-set comparison with the best alternative assignment. That is a
+bounded search finding. An equivalent formulation elsewhere would change the assessment of originality.
+Appendix C states the evidence and search limits.
+
+\section{A balanced intervention on the teaching labels}
+
+There are 23 place names and 23 route names. Index each from 0 through 22. Let $\pi $ permute place names
+and let $\delta $ be a permutation assigning shifts to routes. The clean destination for row $r$ and
+column $c$ is
+
+\begin{equation}\label{eq:1}
+\fitmath{\begin{gathered}
+f(r,c)=\pi ((\pi ^{-1}(r)+\delta (c)) \bmod  23).
+\end{gathered}}
+\end{equation}
+
+Each row and each column contains every symbol once. The place alphabet also supplies the output names.
+The structure is a relabeled cyclic addition table, a small instance of learning algebraic operations
+\cite{learn}. The network never receives a numerical offset, a latent place index or a list of permitted
+answers for a specific question.
+
+\subsection{Three disjoint sets within a table}
+
+To reproduce a table, seed a CPython Random generator with its table identifier. Draw $\pi $, then
+$\delta $, using a full sample without replacement from the ordered list of residues. List the cells by
+latent place and then by displayed route. Shuffle once with the same generator. Use the first 300
+questions for training, the next 115 for monitoring, and the last 114 for reserved assessment.
+
+The monitoring labels contribute to the learning curves. They contribute no gradient. The inputs to these
+115 questions later supply the states for the common assignment experiment. The final 114 questions
+supply \textbf{targets only} in that experiment. All 529 input pairs are distinct. The 23 exceptional
+answers are included in the 300, leaving 277 ordinary practice answers.
+
+\subsection{Label treatments}
+
+Cohort I uses the clean answers in one condition. In another it permutes all 300 practice labels as a
+group, keeping their frequency counts. Some answers can remain unchanged. The two later cohorts instead
+change one practice cell per row and column. This choice permits a balanced two-version test but makes
+the row alone a unique identifier of the exception. Section 7 addresses that limitation directly.
+
+\subsection{Selecting and changing the 23 locations}
+
+A set of 23 altered cells must cover each row, column and clean destination exactly once. We treat the 69
+requirements as an exact cover. Select an unmet requirement with the fewest available cells. Break ties
+by type in row, column and symbol order and then by numerical identity. Branch in practice order,
+removing conflicts after each choice. Take the first complete solution. This is a deterministic use of
+the minimum-choice heuristic \cite{knuth}. It gives no guarantee that locations are sampled uniformly.
+
+Sort selected cells by their indices in practice order. Starting with a fresh generator seeded by the
+table identifier plus 146100, draw an ordered pair of independent permutations of the 23 symbols. Reject
+the whole pair unless, at every selected cell, the two assigned symbols and the clean symbol are all
+distinct. Accept the first qualifying pair in at most 10,000 attempts. These are Left and Right. Each
+removes and restores one instance of every symbol. Thus the output histogram over all 300 examples agrees
+exactly across versions. Within a given row or column, the histogram can change.
+
+\begin{table}[htbp]\centering
+\caption{First two cohorts. How many assignments are possible?}\label{tab:ugridold}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrr@{}}\toprule
+\textbf{Table} & \textbf{Identifier} & \textbf{Attempts} & \textbf{Matchings} \\\midrule
+A & 193051 & 21 & 242,448 \\
+B & 507667 & 30 & 187,235 \\
+C & 820993 & 21 & 9,610,140 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Attempts counts permutation pairs through acceptance in
+cohort II. Matchings counts complete assignments in the monitoring graph, common to both cohorts.\par
+\end{table}
+
+The first table illustrates the design. At practice index 3, row 7 and column 21 ordinarily give 21. Left
+is trained to give 9. Right is trained to give 12. The input sequence and initialization are identical
+across versions. A paired hit has to reproduce the ordered answer pair. Mere disagreement earns zero. The
+treatment changes 23 answers together. It cannot identify the effect of changing index 3 alone.
+
+In cohort III we also require a perfect matching of the monitoring cells. The first three new tables
+qualified on both geometric conditions. Section 6 gives the deterministic draw and the new assignments.
+
+\subsection{Model}
+
+A recurrent network with 22,144 trainable coefficients starts each example at zero. An embedding table
+with 48 rows of width 32 supplies three inputs in sequence. For row $r$ and column $c$ they are the
+embeddings of $1+r$, $24+c$ and the query token 47. Each embedding is multiplied by $\sqrt{32}$. Two
+layers process each input. The lower layer's current output feeds the upper one, without a delay between
+layers.
+
+Use $\sigma $ for the logistic function, $\odot $ for elementwise multiplication and $\phi (x)=x\odot
+\sigma (x)$. We use a normalization without trainable scales,
+
+\begin{equation}\label{eq:2}
+\fitmath{\begin{gathered}
+N(x)=\frac{x}{\sqrt{\operatorname{mean}(x^{2})+10^{-5}}}.
+\end{gathered}}
+\end{equation}
+
+Each layer stores an integrated state $V$ and the most recent normalized input $D$. Given $x$, a layer computes
+
+\begin{equation}\label{eq:3}
+\fitmath{\begin{gathered}
+D'=N(x),\quad m=D'+\sigma (l)\odot (D-D'),\quad (k,d,q)=Wm.
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:4}
+\fitmath{\begin{gathered}
+a=\sigma (k+g),\qquad V'=a\odot V+(1-a)\odot \tanh (d).
+\end{gathered}}
+\end{equation}
+
+\begin{equation}\label{eq:5}
+\fitmath{\begin{gathered}
+y=x+P(N(V')\odot \phi (q)),\quad (h,z)=M N(y), \\
+x'=y+Q(\phi (h)\odot z).
+\end{gathered}}
+\end{equation}
+
+The two layers have independent weights. Each contains 32 values in each of $l$ and $g$ and four
+bias-free matrices $W,P,M,Q$ of sizes $96\times 32$, $32\times 32$, $128\times 32$, $32\times 64$. Each
+layer has 10,304 parameters. The embedding adds 1,536. Score the 23 answers by taking the dot product of
+each unscaled embedding row 1 through 23 with the normalized final output. An answer requires a unique
+lead larger than $10^{-6}$. There is no additional decoder trained to recognize a successful
+substitution.
+
+\subsection{Why compare the integrated state with the delayed input?}
+
+Equation (4) can be realized as the exact evolution of a unit capacitor for one unit of time. With
+constant drives on that step choose
+
+\begin{equation}\label{eq:6}
+\fitmath{\begin{gathered}
+G=-\log (a),\quad G_{\pm }=G(1\pm \tanh (d))/2.
+\end{gathered}}
+\end{equation}
+
+The derivative of the voltage is $G_{+}(1-V)+G_{-}(-1-V)$. The equilibrium voltage is $\tanh (d)$ and the
+fraction of the initial displacement left after the step is $a$. This description gives a reason to group
+the integrated coordinates. We evaluate (4) directly in software. Elapsed physical time is never an input
+to this experiment.
+
+After two ticks the recorded vector is
+
+\begin{equation}\label{eq:7}
+\fitmath{\begin{gathered}
+H=(V_{1},D_{1},V_{2},D_{2}) \in  R^{128}.
+\end{gathered}}
+\end{equation}
+
+At this point $D_{1}$ depends exactly on the column and is identical for all rows in that column. The
+first integrated state has already seen both tokens. Its persistence makes it a plausible carrier of the
+row. The second layer receives a lower output that can depend on both tokens, so even its delay can carry
+mixed information.
+
+The proposed split assigns both integrated states to the row and both delays to the column. Its
+complement tests the reverse proposal. The split can work even if neither part carries information
+exclusively about a single variable. In particular, the direct availability of the column is a feature
+built into the task and the update.
+
+Earlier analyses exchanged blocks individually and tried alternative sources \cite{bproto,ldproto}. Here
+the question concerns the robustness of the specified operation to choosing different source
+\textbf{examples}. Those experiments used different weights. We cannot infer from them which coordinates
+the new networks need.
+
+One way to read the result is to regard the prefixes as producing two addresses. An intact readout could
+combine those addresses to consult an irregular function. The same readout could also implement an
+arithmetic operation. A test that requires only recovery of trained labels would not distinguish these
+possibilities.
+
+\subsection{Optimization and checkpoints}
+
+For each table we cross three initializations, two label versions and two weight decays. Table
+identifiers for the first two cohorts appear in Table 2. The three initialization seeds, in start order
+within each table, are 72011, 82013 and 92033. A1 and A2 thus share a table. A1 and B1 share
+initialization. The third cohort uses fresh seeds for both factors.
+
+Start with normal embeddings of standard deviation 0.025. For $l$ use a linear grid from \ensuremath{-}5
+to 1. For $g$ take 32 geometrically spaced $\tau $ from 0.3 to 128 and set $g=-\log (\exp (1/\tau )-1)$.
+The initial retention with zero drive is $\exp (-1/\tau )$. Construct the four matrices in the order in
+Section 3.4, then redraw them in order $W,M,P,Q$. The independent normal replacements have standard
+deviation $0.72/\sqrt{32}$ for the first two and $1/\sqrt{2d_{\,\text{in}\,}}$ for the last two, where
+$d_{\,\text{in}\,}$ is input width. The initial draws consumed by the constructors affect exact
+reproduction.
+
+Run full-batch AdamW \cite{adamw} with step size 0.003, moments 0.9 and 0.999 and stabilizer $10^{-8}$.
+Clip the joint gradient norm at one. Use decay 0.2 or zero. Different versions start from the same
+parameters and optimize their own mean cross entropy over the 300 answers. Gradients span three ticks.
+There is no loss on exchanged states, joint decisions or any monitoring or reserved target.
+
+For each network, initialization determines the full trajectory in the deterministic implementation. The
+optimizer sees the same 900 input positions per update. At 8,000 steps this gives 2.4 million
+presentations of trained questions, but still just 300 distinct examples. The task gives the network
+ample opportunity to fit arbitrary associations.
+
+We measure the ordinary predictions every 25 steps on training and monitoring cells. The primary
+measurements reported here use endpoints 8,000 and, in the first two cohorts, 32,000 of the same
+trajectories. The monitoring scores never select an endpoint. We use deterministic single-threaded
+PyTorch \cite{torch} on CPU. Forward computation uses 32-bit floating point. We compare the leading
+logits in double precision.
+
+\section{Source assignments}
+
+Let $H_{m}(r,c)$ be the stored prefix for model $m$ and let $Q_{m}$ run the remaining query step and
+classification from such a state. A source is an entire two-token prefix. Take a binary mask $b$ with 64
+ones. For sources $e=(r,j)$ and $f=(i,c)$, the prediction for $(r,c)$ is
+
+\begin{equation}\label{eq:8}
+\fitmath{\begin{gathered}
+d_{m}(e,f)=Q_{m}(b\odot H_{m}(e)+(1-b)\odot H_{m}(f)).
+\end{gathered}}
+\end{equation}
+
+The main mask uses four blocks of 32 equal bits. Their values in the order of (7) are 1, 0, 1 and 0. In
+all cohorts a fixed random comparison uses the first 64 coordinates of a permutation of the indices 0
+through 127 sampled with Python Random seed 840163.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/umatching.pdf}
+\caption{One matching on an illustrative five-row graph. The five squares select one source per row and column. The same assignment determines the two sources to combine at every target. An unselected source can only enter by changing the matching.}\label{fig:umatching}
+\end{figure}
+
+The monitoring graph contains the 115 prefix cells as edges between rows and columns. A perfect matching
+$M$ selects one edge incident to each row and one to each column. In (8) use the selected edges
+$e_{M}(r)$ and $f_{M}(c)$. Neither can be the target. They must be distinct because every scored target
+is outside the graph. The same 23 states serve the entire panel. For a comparison of two models, the
+\textbf{edge identities} are shared. Each version supplies its own vectors and weights.
+
+\subsection{Counting exceptional memories}
+
+Let $E$ index the 23 altered practice cells. In version $m$ the answer assigned at $i$ is $t_{m}(i)$. For
+$i=(r,c)$ write
+
+\begin{equation}\label{eq:9}
+\fitmath{\begin{gathered}
+h(i,M)=\prod _{m=L,R} 1\{d_{m}(e_{M}(r),f_{M}(c))=t_{m}(i)\}.
+\end{gathered}}
+\end{equation}
+
+Ties miss even if they occur in both models. We use three summaries over all perfect matchings of the same graph,
+
+\begin{equation}\label{eq:10}
+\fitmath{\begin{gathered}
+F=\sum _{i\in E} \min _{M} h(i,M),\quad W=\min _{M} \sum _{i\in E} h(i,M), \\
+B=\max _{M} \sum _{i\in E} h(i,M).
+\end{gathered}}
+\end{equation}
+
+\textbf{Fixed exceptions, F.} Count each cell only if its answer is correct in both versions under every
+assignment. \textbf{Worst total, W.} Choose a single common assignment to minimize the total.
+\textbf{Best total, B.} Choose one to maximize it. Every hit counted by $F$ is present in every total, so
+$0\leq F\leq W\leq B\leq 23$.
+
+A small example shows why the distinction matters. Suppose three assignments succeed respectively on sets
+\{1,2\}, \{1,3\} and \{1,2,3\}. All three assignments retrieve at least two answers. Only the first
+answer never fails. Here $F=1$, $W=2$ and $B=3$. It would be misleading to describe the two worst-case
+successes as two reliable memories.
+
+For the main comparison, choose the fixed set separately in each table and start. Give each alternative
+condition its best complete assignment. We call the difference $D$.
+
+\begin{equation}\label{eq:11}
+\fitmath{\begin{gathered}
+D=F_{main}-\max _{j\in controls} B_{j}.
+\end{gathered}}
+\end{equation}
+
+This comparison gives the control a choice denied to the main condition. The fixed cells need not be the
+same across training starts. Appendix A describes how the extrema were checked.
+
+\subsection{A strict score that denies opportunities to copy}
+
+Even when a source has a different address from the target, it can yield the very label the examiner is
+looking for. We run the ordinary query on each intact source and set $c(i,M)$ to one if either donor in
+either version would already give \textbf{its own version's} assigned answer to cell $i$. Then
+
+\begin{equation}\label{eq:12}
+\fitmath{\begin{gathered}
+h^{*}(i,M)=h(i,M)(1-c(i,M)).
+\end{gathered}}
+\end{equation}
+
+Define $F^{*},W^{*},B^{*}$ using (10) with (12). Retain all 23 targets in the denominator. A single
+opportunity, even if the model made no use of it, can disqualify an otherwise fixed cell. The operation
+cannot show that the network copied. It asks what survives an especially demanding exclusion.
+
+The test also has a clear limit. The two source vectors may contain information about the requested class
+that is invisible in their top decisions. A lookup based entirely on a row index could pass the
+exclusion. Section 7 tests a broader explanation using the model's behavior on ordinary cells.
+
+\subsection{Rule use is scored independently}
+
+For the 114 reserved cells $T$, both versions should give the clean answer. Write $Y(M)$ for their
+simultaneous hit count and $Y_{0}$ for the corresponding count on intact inputs. Use $X(M)$ for the total
+of (9) and $X_{0}$ for its intact counterpart. To bound rule success we can relax the requirement that
+one assignment serve all targets,
+
+\begin{equation}\label{eq:13}
+\fitmath{\begin{gathered}
+\max _{M} Y(M) \leq  \sum _{i\in T} \max _{M} h(i,M),
+\end{gathered}}
+\end{equation}
+
+where the two answers in (9) now both equal $f(i)$. If the right side is below 103, no single matching
+can reach 103. If the bound reaches 103, its separate source choices may still conflict. This is an upper
+bound on the procedure, with no implication for a different decoder.
+
+\section{How the prediction arose}
+
+\subsection{Cohort I. Permuting all 300 answers}
+
+Our first contrast used clean training and a permutation of the practice answers, seeded by the table
+identifier plus 32 \cite{ftplan,ftout}. The original exchange used two \textbf{practice} prefixes. Take
+every ordered pair $e=(r,j)$, $f=(i,c)$ for which $(r,c)$ is untaught. Score (8) against that clean
+answer. If the other corner $(i,j)$ was taught, exchange the donors and score the result against its
+assigned practice answer. For this recovery score exclude pairs for which an intact donor already returns
+that answer. Average within target and then across targets with at least one retained pair. Each
+calculation has its own denominator.
+
+\begin{table}[htbp]\centering
+\caption{Cohort I. Retrieval, rule transfer and a second source population.}\label{tab:uperm}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Native} & \textbf{Zero} & \textbf{Cut} & \textbf{Forward} & \textbf{Low} & \textbf{High} & \textbf{Dual} \\\midrule
+A1 & 88.74 & 8.76 & 10.87 & 4.05 & 262 & 11 & 99.89 \\
+A2 & 88.31 & 14.90 & 13.54 & 4.08 & 261 & 10 & 99.72 \\
+A3 & 85.92 & 13.00 & 13.41 & 3.15 & 250 & 7 & 96.43 \\
+B1 & 84.21 & 9.55 & 10.78 & 2.14 & 247 & 7 & 97.53 \\
+B2 & 86.68 & 11.97 & 13.54 & 3.15 & 255 & 8 & 93.64 \\
+B3 & 88.85 & 11.56 & 12.93 & 2.25 & 255 & 8 & 99.70 \\
+C1 & 88.17 & 10.99 & 10.51 & 4.29 & 249 & 13 & 96.53 \\
+C2 & 88.90 & 14.24 & 13.97 & 4.89 & 257 & 10 & 50.59 \\
+C3 & 94.54 & 13.50 & 14.11 & 4.08 & 273 & 13 & 99.82 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Native, Zero and Cut give recovery percentages for
+permuted supervision at 8,000 steps, with the primary split and decay, removal of decay or a random
+split. Forward gives the untaught rule percentage with decay. Low and High are counts from the later
+matching test with decay, the minimum practice score of 300 and maximum reserved score of 114. Dual is
+the joint rectangle percentage for clean supervision with decay after 32,000 steps.\par
+\end{table}
+
+Each of the 36 fits answered all 300 practice questions correctly after 8,000 updates. Exchanging
+integrated and delayed coordinates in a network trained with decay on permuted answers recovered
+84.21–94.54\% of taught labels. Accuracy at the untaught corner was only 2.14–4.89\%. The same exchange
+recovered far fewer assigned answers without weight decay, despite perfect ordinary practice performance.
+
+\subsection{What changes when the law is taught correctly?}
+
+For the clean fits we also scored rectangles where \textbf{both} new corners were untaught. We counted
+each rectangle once and required both predictions to agree with the rule. With decay, eight of nine fits
+exceeded 90\% joint accuracy at 32,000 steps. C2 reached only 50.59\%. This is a separate test of whether
+the model can exhibit rule use with different supervision. It cannot establish a rule hidden inside the
+permuted fits.
+
+A later test \cite{trproto} used the monitoring matchings in Section 4. Exchange with decay on permuted
+labels gave at least 247 of 300 practice answers and at most 13 of 114 reserved answers. These
+inequalities held for \textbf{every} matching in all nine fits at 8,000 (Table 3). No copy opportunities
+were excluded from these two counts. The monitor and reserved labels retain the original cyclic meaning
+even though the practice mapping supplies no unique extension of that meaning.
+
+\subsection{Cohort II. Retaining most of the rule}
+
+In the second experiment \cite{rp,rpcheck}, 277 answers still obeyed the rule. The question became
+whether two copies of the network could use exchanged prefixes to recover their different versions of the
+exceptions \textbf{and} to answer new questions. We initially asked for $X\geq 18$ and $Y\geq 103$ on a
+common matching and on intact decisions. The primary endpoint was 32,000.
+
+For each fit pair compute the fraction of matchings satisfying both exchange inequalities. Set the
+fraction to zero if the intact requirement fails. Require a median of at least one half on each table.
+Before the intact adjustment, the paired advantage in fraction over each of two controls had to reach a
+median of 0.30 in every table. The controls used random coordinates with decay or the original
+coordinates without decay. A fourth condition changed both. All conditions were required. We also
+repeated the comparison at the earlier checkpoint.
+
+\subsection{A failure that selecting better sources cannot repair}
+
+\begin{table}[htbp]\centering
+\caption{Cohort II. Main exception counts, control maxima and rule use.}\label{tab:ubefore}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{k} & \textbf{F} & \textbf{W} & \textbf{B} & \textbf{C} & \textbf{W*} & \textbf{C*} & \textbf{Intact} & \textbf{Best} & \textbf{Bound} \\\midrule
+A1 & 8 & 13 & 17 & 23 & 6 & 9 & 4 & 0 & 0 & 3 \\
+A2 & 8 & 12 & 15 & 23 & 6 & 7 & 5 & 0 & 1 & 2 \\
+A3 & 8 & 9 & 16 & 23 & 4 & 5 & 3 & 0 & 2 & 2 \\
+B1 & 8 & 11 & 14 & 23 & 3 & 5 & 2 & 0 & 1 & 3 \\
+B2 & 8 & 19 & 19 & 23 & 4 & 11 & 3 & 0 & 1 & 1 \\
+B3 & 8 & 15 & 17 & 23 & 4 & 6 & 2 & 0 & 0 & 0 \\
+C1 & 8 & 15 & 16 & 23 & 7 & 4 & 5 & 0 & 2 & 3 \\
+C2 & 8 & 10 & 13 & 23 & 5 & 6 & 4 & 0 & 1 & 2 \\
+C3 & 8 & 13 & 15 & 23 & 6 & 6 & 5 & 0 & 0 & 2 \\
+A1 & 32 & 10 & 12 & 22 & 8 & 3 & 4 & 14 & 20 & 47 \\
+A2 & 32 & 15 & 18 & 23 & 3 & 11 & 3 & 55 & 74 & 89 \\
+A3 & 32 & 17 & 17 & 23 & 5 & 8 & 2 & 41 & 47 & 72 \\
+B1 & 32 & 9 & 13 & 23 & 5 & 7 & 3 & 3 & 16 & 34 \\
+B2 & 32 & 19 & 19 & 22 & 5 & 10 & 4 & 31 & 44 & 62 \\
+B3 & 32 & 17 & 19 & 23 & 7 & 13 & 6 & 20 & 35 & 56 \\
+C1 & 32 & 9 & 11 & 21 & 5 & 3 & 3 & 28 & 45 & 59 \\
+C2 & 32 & 14 & 15 & 23 & 6 & 5 & 4 & 29 & 46 & 71 \\
+C3 & 32 & 16 & 17 & 23 & 7 & 9 & 6 & 60 & 66 & 84 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright F, W and B are defined by (10). C is the greatest B over
+the three alternative conditions. Stars indicate the copy exclusion (12). Intact, Best and Bound give the
+intact rule count, best joint rule count under any assignment and targetwise upper bound for the main
+condition. The first six numeric answer columns count exceptions out of 23, the last three count reserved
+cells out of 114. k denotes thousands of updates.\par
+\end{table}
+
+No matching gave a joint pass \cite{rps}. The highest $Y$ at 32,000 in the main intervention was 74 of
+114. Even the relaxed upper bound (13) never exceeded 89. Thus arbitrary, separate best choices of
+legitimate sources for each target could not meet the rule criterion. The source assignment cannot
+explain the failure by itself.
+
+\subsection{The contrast that survived}
+
+Inspecting Table 4 after the initial failure revealed a different regularity \cite{auditop}. At 8,000 the
+least favorable count of individually fixed exceptions was nine, and the largest total for any of the
+three controls was seven. At 32,000 the analogous numbers were nine and eight. Every main count in column
+$F$ exceeds every control total in column C, even when we compare different tables and different times.
+
+That pattern was not implied by good ordinary performance. At A3 after 8,000 updates, the best common
+matching recovers 23 exceptions, the worst recovers 16, and only nine are fixed. An account of the result
+as perfect recall would overstate it. At B2, the fixed and worst scores both reach 19. Appendix A
+explains why it matters whether we count feasible donor pairs or the complete assignments containing
+them.
+
+There were two reasons to qualify a new prediction. First, stricter scoring already reversed some
+comparisons. Even replacing $F^{*}$ by the more favorable $W^{*}$ gave only 15 strict advantages out of
+18, with losses at C1 early and A1 late and a tie at C1 late. Second, the 18 rows consist of two
+measurements of nine training comparisons. Both cohorts to this point shared the same three tables.
+Chance features of those tables and of a single random mask remained possible.
+
+\subsection{What if the teaching examples do not determine a rule?}
+
+For the six label sets used in cohort II, a separate reconstruction takes each corrupted practice panel
+alone, imposes the cyclic family and the error restrictions and determines all 529 clean answers
+\cite{clear}. It supplies a check on ambiguity under those assumptions. Neither the family nor a bound on
+the number of errors was provided to the networks. We make no claim that a network optimized for the
+observed labels should prefer that reconstruction.
+
+\section{A prediction on new inputs and weights}
+
+Before drawing any new table we fixed the criterion $D\geq 1$ in \textbf{each} of nine comparisons,
+together with 300 correct practice decisions in every one of the 36 fits \cite{newplan}. One tie,
+reversal or practice failure rejects the prediction. The endpoint is 8,000 updates. We kept the earlier
+three controls, added seven random cuts and reversed all nine masks. With and without decay this gives 36
+conditions on each pair of table and initialization, including the main one. The 35 alternatives reuse
+the relevant decay or no-decay fits.
+
+The seed procedure uses the public identifier from an earlier revision \cite{opcase}. For each index
+starting at zero, hash the ASCII text comprising that full revision identifier, a slash, the word table,
+start or mask, a slash and the decimal index. Interpret the first eight hexadecimal digits of SHA-256 as
+an integer. Take the first three table draws with both forms of exact cover in Sections 3 and 4. None was
+skipped. Take the first three starts, 64775104, 4132075078 and 451814485, crossed with the three tables.
+The table order and masks were committed before fitting \cite{newdraw}.
+
+\begin{table}[htbp]\centering
+\caption{Cohort III. Draw order, matching counts and possible cycles.}\label{tab:udraw}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Table} & \textbf{Identifier} & \textbf{Attempts} & \textbf{Matchings} & \textbf{Left} & \textbf{Right} & \textbf{Both} \\\midrule
+D & 3768262094 & 68 & 862,773 & 3 & 3 & 0 \\
+E & 2294641753 & 20 & 370,916 & 7 & 9 & 2 \\
+F & 3658201976 & 21 & 884,281 & 6 & 3 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Attempts counts draws of the paired labels. Left, Right
+and Both count exceptional locations that could support the test in Section 7 before predictions, out of
+23. Both is the intersection.\par
+\end{table}
+
+The control set can distinguish an advantage over a few chosen partitions from an advantage that survives
+a larger challenge. It cannot bound the best of all ways of choosing 64 coordinates from 128. The new
+draws test reproducibility with this generator and implementation. They do not create independent
+evidence about other network families.
+
+\subsection{The comparison fixed before drawing the tables}
+
+All 36 networks reached 300/300 on ordinary practice. The integrated and delayed split with weight decay
+recovered a fixed set of \textbf{8 to 13 of 23} exceptions in the two versions of each fit pair
+\cite{results}. For every one of the nine comparisons this number exceeded the largest best-case total
+among the 35 alternatives. The narrowest advantage was one address, at F3. The largest was eight, at D3.
+
+\begin{table}[htbp]\centering
+\caption{Do the same exceptional answers survive every change of sources?}\label{tab:ufresh}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{F} & \textbf{W} & \textbf{B} & \textbf{Max C} & \textbf{D} & \textbf{Old} & \textbf{Ties} & \textbf{Leader} \\\midrule
+D1 & 11 & 15 & 23 & 5 & 6 & 5 & 3 & D0f \\
+D2 & 11 & 13 & 23 & 6 & 5 & 5 & 1 & D2r \\
+D3 & 13 & 14 & 23 & 5 & 8 & 4 & 2 & D2r \\
+E1 & 11 & 16 & 23 & 7 & 4 & 3 & 1 & D0r \\
+E2 & 9 & 13 & 23 & 7 & 2 & 5 & 1 & D4r \\
+E3 & 8 & 15 & 23 & 6 & 2 & 5 & 2 & D6f \\
+F1 & 11 & 15 & 23 & 8 & 3 & 6 & 1 & D1r \\
+F2 & 11 & 15 & 23 & 5 & 6 & 3 & 3 & D2r \\
+F3 & 10 & 12 & 23 & 9 & 1 & 6 & 1 & D5f \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright All three main scores count paired hits out of 23. Max C
+is the largest B across 35 controls, Old uses the original three. D equals F minus Max C. Ties is the
+number of controls attaining Max C. Leader gives the lexicographically first such control, with codes
+defined below.\par
+\end{table}
+
+In the last column D denotes decay and Z zero decay, N the native split, 0 the original random cut and 1
+through 7 the new cuts. The suffix f means the specified orientation and r its complement. Where several
+conditions tie we show the first code in alphabetical order.
+
+A stronger claim failed. E3 had only eight fixed locations, whereas a control at F3 recovered nine under
+its best assignment. The global difference was \ensuremath{-}1. Even though the within-fit comparison
+succeeded throughout, no single threshold separates every main fixed count from every best control count.
+
+\subsection{A complete score can conceal many losses}
+
+Every fit pair had at least one source assignment that recovered \textbf{all 23} opposed answers. Every
+fit pair also had an assignment giving at most 16. In E3, for example, the best recovered 23, the worst
+recovered 15, and just eight specific locations survived every change of sources. In F3 the corresponding
+counts were 23, 12 and ten.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/upattern.pdf}
+\caption{Within each table the 23 altered addresses are numbered by increasing practice index, beginning at one here. Compare vertically within a group of three. Between tables the same display column denotes a new address. A dark cell belongs to both the original and strict fixed sets.}\label{fig:upattern}
+\end{figure}
+
+The fixed answers differ across starts. Of the 23 possible locations per table, five were fixed on all
+three starts on D, one on E and four on F. In total 56 of 69 locations were fixed at least once. No
+location passed the strict fixed criterion on all three starts. These cross-start intersections are
+descriptive.
+
+The rows in Figure 3 represent crossed comparisons. Only three distinct sets of exception locations
+contributed to this panel. The same initialized weights occur once on each table. Neither the 207 address
+occurrences nor the 2,117,970 matchings are independent replications.
+
+\subsection{Which alternative comes closest?}
+
+\begin{table}[htbp]\centering
+\caption{Best totals for selected control sets.}\label{tab:ucomparison}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Reversed} & \textbf{Random} & \textbf{No decay} & \textbf{Old three} & \textbf{All 35} \\\midrule
+D1 & 1 & 5 & 3 & 5 & 5 \\
+D2 & 0 & 6 & 4 & 5 & 6 \\
+D3 & 1 & 5 & 2 & 4 & 5 \\
+E1 & 0 & 7 & 3 & 3 & 7 \\
+E2 & 0 & 7 & 4 & 5 & 7 \\
+E3 & 0 & 6 & 4 & 5 & 6 \\
+F1 & 0 & 8 & 4 & 6 & 8 \\
+F2 & 0 & 5 & 3 & 3 & 5 \\
+F3 & 0 & 9 & 4 & 6 & 9 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Reversed exchanges the two roles of the integrated and
+delayed blocks with decay. Random takes the best of 16 orientations with decay. No decay retains the
+native direction alone. Old three includes the fixed random cut without reversal at both decays and the
+native direction without decay. Columns can overlap.\par
+\end{table}
+
+The highest control value in each comparison was attained by a random cut with decay in one of its two
+orientations. The best random total ranged from five to nine. Reversing the native partition by itself
+gave at most one. Using the native partition without decay gave two to four. The winning random cut can
+change across fits. Figure 4 displays all of them.
+
+The original three controls alone gave a maximum of six across the fresh panel. They would have preserved
+the earlier \textbf{global} separation, with room for two addresses. It took the larger comparison to
+detect the overlap. These are related tests on a finite set of alternatives. Their differences should not
+be read as a probability of finding a better partition by further search.
+
+The roles of the two controls are different. Changing a mask changes the state handed to the query at
+test time. Removing weight decay changes every update and therefore the model on which the exchange is
+attempted. This comparison concerns the finished procedure and does not identify a particular trained
+parameter that makes it work.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/ucuts.pdf}
+\caption{Best paired count B for each of the 36 combinations, out of 23. The main condition is highlighted. Letters f and r distinguish the original orientation of the cut from its complement. These are favorable total counts, including in the highlighted column. The main comparison uses the more demanding F from Table 6 for that column.}\label{fig:ucuts}
+\end{figure}
+
+There is a large difference between being able to find an answer somewhere and always receiving that
+answer. Among the 315 alternative conditions the largest count fixed under every assignment was one. Cut
+5 in its original direction with decay at F3 had this single fixed location. It was also the control that
+could reach nine under a favorable assignment. All 314 other rows had a fixed count of zero. Their small
+best totals do not arise from the same fixed subset.
+
+\subsection{The advantage does not survive the strict test}
+
+\begin{table}[htbp]\centering
+\caption{Copy opportunities and the strict comparison.}\label{tab:ustrict}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{None} & \textbf{Some} & \textbf{All} & \textbf{Ever} & \textbf{F*} & \textbf{W*} & \textbf{B*} & \textbf{C*} & \textbf{D*} & \textbf{H*} \\\midrule
+D1 & 6 & 17 & 0 & 23 & 2 & 5 & 22 & 3 & -1 & 2 \\
+D2 & 1 & 21 & 1 & 22 & 0 & 5 & 19 & 4 & -4 & 1 \\
+D3 & 3 & 20 & 0 & 23 & 3 & 7 & 20 & 4 & -1 & 3 \\
+E1 & 8 & 15 & 0 & 23 & 3 & 8 & 22 & 4 & -1 & 4 \\
+E2 & 7 & 16 & 0 & 23 & 3 & 7 & 22 & 5 & -2 & 2 \\
+E3 & 5 & 18 & 0 & 23 & 3 & 8 & 20 & 4 & -1 & 4 \\
+F1 & 4 & 17 & 2 & 21 & 2 & 7 & 21 & 5 & -3 & 2 \\
+F2 & 5 & 17 & 1 & 22 & 4 & 8 & 21 & 4 & 0 & 4 \\
+F3 & 6 & 16 & 1 & 22 & 2 & 4 & 18 & 7 & -5 & -3 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright None, Some and All partition 23 exceptions by availability
+of a direct copy across assignments. Ever counts cells with any strict paired success. C\emph{ is the
+largest strict best score across the controls. D} equals F\emph{ minus C}. H\emph{ equals W} minus C*.
+Both must be interpreted on their original denominator of 23.\par
+\end{table}
+
+With every copy opportunity counted as a failure, the main fixed counts were zero to four. In eight
+comparisons the control maximum was greater. In F2 it was equal. \textbf{No comparison} retained a
+positive difference under this test.
+
+Giving the main procedure its worst total instead of its fixed count changes the outcome. The stricter
+worst total beat the best strict control in eight of nine comparisons. In F3 it was four against seven.
+The requirement was nine of nine, so this second test also failed.
+
+One reason for the different outcomes can be read directly from D2. Only one of its 23 exceptional
+addresses was free of copy opportunities at all possible source choices. A strict fixed set of two was
+already impossible. Other addresses could still succeed on many assignments. Section 7.8 separates the
+effect of these opportunities from an explanation in which the network merely selects the more useful of
+the two intact predictions.
+
+\subsection{Access to trained answers without reliable rule use}
+
+\begin{table}[htbp]\centering
+\caption{Ordinary responses and the limit on joint rule predictions.}\label{tab:uordinary}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{XL} & \textbf{XR} & \textbf{X0} & \textbf{YL} & \textbf{YR} & \textbf{Y0} & \textbf{Best Y} & \textbf{Bound} & \textbf{Joint} \\\midrule
+D1 & 23 & 23 & 23 & 2 & 2 & 0 & 0 & 0 & 0 \\
+D2 & 23 & 23 & 23 & 5 & 1 & 0 & 0 & 0 & 0 \\
+D3 & 23 & 23 & 23 & 7 & 4 & 0 & 2 & 2 & 0 \\
+E1 & 23 & 23 & 23 & 8 & 2 & 0 & 1 & 1 & 0 \\
+E2 & 23 & 23 & 23 & 1 & 4 & 0 & 1 & 1 & 0 \\
+E3 & 23 & 23 & 23 & 1 & 2 & 0 & 0 & 0 & 0 \\
+F1 & 23 & 23 & 23 & 0 & 1 & 0 & 0 & 0 & 0 \\
+F2 & 23 & 23 & 23 & 1 & 2 & 0 & 2 & 2 & 0 \\
+F3 & 23 & 23 & 23 & 2 & 1 & 0 & 1 & 1 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright XL, XR, X0 count intact exceptions for Left, Right and the
+pair, of 23. YL, YR, Y0 count intact rule successes, of 114. Best Y maximizes the joint rule count over
+complete assignments. Bound is equation (13). Joint counts assignments reaching 18 paired exceptions and
+103 paired rule answers without the intact requirement.\par
+\end{table}
+
+The paired intact score on the rule was zero in all nine comparisons. A few of the individual networks
+still gave correct answers. In E1, Left alone solved eight and Right alone solved two. They were never
+correct on the same reserved address.
+
+The best common assignment reached two jointly correct answers in D3 and F2, one in three comparisons and
+zero in four. Even allowing a different source selection at each individual question gave exactly the
+same upper limits. The old target of 103 cannot be achieved by improving the selection of sources within
+this family of interventions.
+
+This contrast concerns the 8,000-update measurement. The trajectories stop there by design. It cannot
+establish what happens under longer training. Section 5 reports a separate 32,000-update experiment on
+other tables and starts. A late improvement in that cohort cannot be assigned to these networks.
+
+\section{Could one source explain the result?}
+
+Every exceptional cell has a different row. For any version and matching, one could store a dictionary
+containing just 23 row-to-answer entries. The exception score would be perfect even if the column had no
+effect. Attributing the result to a combination of useful information from two states requires an
+additional check.
+
+We specified that check \cite{cycle} after the table draws, while the fresh networks were training and
+before opening their predictions. Consider arbitrary real scores for each label $y$,
+
+\begin{equation}\label{eq:14}
+\fitmath{\begin{gathered}
+S_{y}(r,c)=A_{y}(e_{M}(r))+B_{y}(f_{M}(c)).
+\end{gathered}}
+\end{equation}
+
+Either summand can include a bias. Each may be an arbitrary nonlinear function of its entire source. We
+even permit a different choice of score functions for every complete matching, version and trained
+network. This family includes lookup by row or column alone and a linear readout after two separate
+feature maps. It does not cover a computation that lets the two source representations interact before
+the scores are formed \cite{zadd}.
+
+\subsection{A four-cell witness}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/udemo.pdf}
+\caption{A geometric candidate on D, Left version. Cell 59 changes from 20 to 3. The other three labels are unaltered. The strict winner comparisons would be inconsistent with separate additive scores for the two sources if all four were realized. Availability alone does not imply success.}\label{fig:udemo}
+\end{figure}
+
+Suppose all four decisions in Figure 5 are strict wins. Subtract the score for 7 from that for 3. On the
+diagonal the two differences sum to a positive number. Off the diagonal the two differences sum to a
+negative number. Under (14) each sum uses the same two row contributions and the same two column
+contributions. The two sums must be equal. This contradiction excludes every score of form (14) for those
+decisions.
+
+\subsection{What the obstruction establishes}
+
+For a paired fixed exception, call its location the pivot. In one fitted version seek a simple cycle on
+the row and column vertices, with these requirements.
+
+\textbf{Pivotal comparison.} The cycle uses the pivot once, with its assigned label $a$. No other changed
+cell is eligible.
+
+\textbf{Surrounding decisions.} All remaining edges must be ordinary practice cells with their clean
+answers in this version under every legal matching. We exclude reserved targets even if correctly
+answered.
+
+\textbf{Alternation.} Along the cycle the labels alternate between $a$ and one other label $b$. The same
+cycle must work for all the matchings. Only the pivot needs to be correct across both versions.
+
+On each of the two alternating edge sets the sum of the differences $S_{a}-S_{b}$ contains exactly one
+contribution from every row vertex and every column vertex in the cycle. The two sums must have opposite
+signs. This extends Figure 5 to every even length. It is an application of cancellation in systems of
+strict inequalities \cite{scott,harrison}. The alternating sum also underlies uniform approximation by
+sums of functions on separate axes \cite{strauss}.
+
+For a fixed pair of labels, orient an edge toward the column for a win by $a$ and toward the row for a
+win by $b$. Write $u_{r}=A_{a}-A_{b}$ and $v_{c}=B_{b}-B_{a}$. Strict winners require a decrease of these
+vertex values along each arrow. Conversely, for an acyclic graph assign each vertex the length of a
+longest directed path starting there. This gives all required decreases. Thus a directed cycle is exactly
+the obstruction for the comparisons of these \textbf{two} scores.
+
+Removing the pivot from the displayed cycle leaves a feasible path. Other cells may still contradict
+additivity. In a multiclass problem the absence of these cycles is insufficient for compatibility. The
+differences across label pairs must be consistent with a single set of class scores.
+
+\subsection{One changed answer in a prime cyclic table}
+
+Here is a way to find all eligible alternating cycles without fitting any scores. Use the latent row and
+column coordinates of (1). All label arithmetic in this example uses the \textbf{inverse} permutation of
+the displayed names. Write $p=23$, let $u$ be the original sum at the pivot and $a\ne u$ its new value.
+Consider a simple cycle of length $2s$.
+
+\textbf{Proposition.} If the only altered edge on such a cycle is the pivot, its other label $b$ must satisfy
+
+\begin{equation}\label{eq:15}
+\fitmath{\begin{gathered}
+s(b-a)=u-a\quad (\bmod  p).
+\end{gathered}}
+\end{equation}
+
+For every $s$ from 2 to $p-1$, exactly one candidate cycle of that length occurs in the full table with
+that single alteration. None has length $2p$. These counts are before the practice and correctness
+restrictions.
+
+\textbf{Proof.} The clean sums over alternate edges agree since both include each vertex once. The $s$
+occurrences of $b$ are ordinary. The other set has $s-1$ clean occurrences of $a$ and the pivot with
+original value $u$. Subtracting $sa$ gives (15). At $s=p$ its left side vanishes while its right side
+does not. Otherwise $s$ has an inverse in the prime field, so $b$ is unique and distinct from $a$.
+
+Starting at the pivot row $r_{0}$ take the unique ordinary $b$ edge to column $b-r_{0}$, then the unique
+$a$ edge in that column to row $r_{0}+a-b$. Repeat. The row increment has order $p$. The columns also
+cannot repeat early. The $s$th $b$ edge reaches column $b-r_{0}-(s-1)(a-b)=u-r_{0}$ by (15). This is the
+pivot column. Closing there with the changed edge gives the required simple cycle. Every step was forced.
+
+This calculation uses the cyclic structure underlying familiar Latin-square factorizations \cite{allsop}.
+In the actual problem we discard a candidate if any other edge was withheld, altered or failed the
+stability check. We verify the remaining set by a second search on the displayed labels.
+
+\subsection{An impossible comparison identified before scoring}
+
+Table 5 gives the available cycles. For each version of these tables a different pivot supports each
+available cycle. In table D the Left and Right versions each admit three cycles, but their pivot sets are
+disjoint. The same problem occurs in F. On E only practice indices 26 and 95 could possibly support
+witnesses in both versions. The recorded inventory \cite{cycleopp} precedes our inspection of the trained
+networks.
+
+The secondary prediction requires at least one qualifying pivot in \textbf{each version} in each of the
+nine fit pairs. The two pivots can differ. The stronger condition asks that the two versions share at
+least one qualifying pivot in every fit pair. Its failure is dictated by the design. Even a perfect
+learner could meet it on at most three of nine comparisons. We kept it in the report because a stronger
+and initially plausible claim would have confused the absence of suitable cases with an inability of the
+model on six panels.
+
+\RecordSubsection{A worked rectangle}
+
+Take Figure 5. In table D, displayed row 16 has latent index 20 and displayed column 3 adds 6. Their
+clean sum is 3 modulo 23. The permutation maps this residue to displayed answer 20. Left instead learns
+displayed answer 3 at this position, so in the notation of the proof $u=3$ and $a=13$. Interpreting the
+displayed numbers as residues would give the wrong cycle.
+
+For a rectangle, $s=2$. Equation (15) gives $2(b-13)=3-13$ modulo 23, so $b=8$. This is displayed answer
+7. From the pivot row the first step requires a shift of $8-20=11$ modulo 23. That is column 1. The next
+row must have latent index $13-11=2$, displayed as 12. Adding 6 there indeed gives 8. The four labels are
+therefore 3, 7, 3, 7 in cycle order. The other three cells all belong to ordinary practice.
+
+The construction puts a limit on what a failed search means. Among all possible rectangles containing the
+pivot there is only one to check in this version. If one of its three neighbours falls outside practice,
+no choice of weights could supply the missing comparison. Longer cycles may still qualify. The new
+controlled design \cite{more} assigns all four corners deliberately and tests a different question.
+
+\RecordSubsection{Decisive comparisons at individual addresses}
+
+\begin{table}[htbp]\centering
+\caption{Paired fixed exceptions with an alternating cycle.}\label{tab:ualternative}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{F} & \textbf{CL} & \textbf{CR} & \textbf{L} & \textbf{R} & \textbf{Either} & \textbf{Both} & \textbf{Min L} & \textbf{Min R} \\\midrule
+D1 & 11 & 216 & 196 & 0 & 1 & 1 & 0 & 0 & 4 \\
+D2 & 11 & 226 & 234 & 2 & 1 & 3 & 0 & 4 & 4 \\
+D3 & 13 & 161 & 240 & 0 & 2 & 2 & 0 & 0 & 4 \\
+E1 & 11 & 181 & 210 & 2 & 3 & 4 & 1 & 4 & 4 \\
+E2 & 9 & 191 & 201 & 0 & 0 & 0 & 0 & 0 & 0 \\
+E3 & 8 & 172 & 215 & 2 & 1 & 3 & 0 & 4 & 4 \\
+F1 & 11 & 181 & 193 & 2 & 0 & 2 & 0 & 4 & 0 \\
+F2 & 11 & 226 & 207 & 1 & 1 & 2 & 0 & 4 & 6 \\
+F3 & 10 & 174 & 203 & 3 & 1 & 4 & 0 & 4 & 4 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright CL and CR count unchanged cells, out of 277, correct
+across all assignments in the given version. L and R count fixed pivots with a witness, out of 23. Either
+is the union and Both the intersection. The last two columns give shortest cycle lengths, with zero
+signifying no such cycle.\par
+\end{table}
+
+The secondary prediction failed \cite{cyout}. Both versions had a witness in D2, E1, E3, F2 and F3. Left
+alone had one or more in F1. Right alone did so in D1 and D3. E2 had none. Of 93 possible cycle
+occurrences across starts, 22 succeeded. Twenty were rectangles and two had length six. No cycle
+qualified on any of the 315 alternative rows.
+
+The candidate in Figure 5 qualified on D2 only. At that start the two versions both returned their taught
+answers at practice index 59 for every choice of sources. In Left, each of the three unaltered corners
+was also stable. In D1 the paired pivot itself failed on some assignments. Appendix A.7 gives the
+complete calculation.
+
+Only E1 produced a common pivot. At index 26 the taught pair was 8 in Left and 3 in Right. Left
+alternated 8 and 7 on indices 26, 230, 213, 175. Right alternated 3 and 6 on 26, 291, 60, 299. Thus both
+versions reject (14) at the same changed address. They do so with different comparisons.
+
+\subsection{Can the same two donors single out an address?}
+
+The limited cycle geometry motivated a different, separately timed check \cite{frame}. Again consider a
+single paired fixed success $(r,c)$. Ask for a second row $s$ and column $d$. On \textbf{both versions}
+require the ordinary practice addresses $(r,d)$ and $(s,c)$ to retain their correct labels over all
+assignments. Require their two labels and the two altered labels to be four different symbols. Count
+eligible pivots once each in $H$.
+
+For $J$ also require $(s,d)$ to be a fixed ordinary practice hit in both copies with a distinct fifth
+symbol. Call this set of four addresses a frame. We have $J\leq H\leq F$. The prediction was $J=F>0$ in
+every comparison, including pivots for which no frame was possible geometrically.
+
+\subsection{A further intersection over starts}
+
+A pivot could have many fixed neighbours with one initialization and a completely different set with
+another. For this reason a second prediction called for at least one common frame on \textbf{each table}.
+Intersect the fixed exceptional and fixed ordinary addresses separately over the three starts. Then rerun
+the same frame test on the intersections. This requires the same four addresses to work throughout. We
+cross-check the result by constructing frames first and intersecting quadruples last \cite{framecheck}.
+
+Within a single matching, $(r,c)$ and $(r,d)$ have exactly the same row donor and different required
+answers. Likewise, $(r,c)$ and $(s,c)$ share a column donor. No decision that simply ignores either
+source can reproduce the whole frame. A more complicated lookup could use the other source only to decide
+whether the current address is exceptional. Distinct additive class scores can also fit this kind of
+frame. Assign each of four different winners one point for its own row and one for its own column. At the
+corresponding address it wins two points to at most one. Section 7.2 tests a stronger restriction.
+
+\subsection{Which addresses retain the surrounding decisions?}
+
+\begin{table}[htbp]\centering
+\caption{A stricter test of address specificity at four addresses.}\label{tab:uframes}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Possible} & \textbf{C} & \textbf{F} & \textbf{H} & \textbf{J} & \textbf{Frames} \\\midrule
+D1 & 23 & 155 & 11 & 11 & 11 & 113 \\
+D2 & 23 & 192 & 11 & 10 & 10 & 240 \\
+D3 & 23 & 139 & 13 & 13 & 13 & 111 \\
+D all & 23 & 63 & 5 & 5 & 4 & 16 \\
+E1 & 23 & 137 & 11 & 11 & 11 & 95 \\
+E2 & 23 & 148 & 9 & 8 & 8 & 118 \\
+E3 & 23 & 130 & 8 & 8 & 8 & 73 \\
+E all & 23 & 43 & 1 & 1 & 1 & 2 \\
+F1 & 23 & 133 & 11 & 11 & 10 & 88 \\
+F2 & 23 & 173 & 11 & 11 & 11 & 168 \\
+F3 & 23 & 128 & 10 & 10 & 10 & 90 \\
+F all & 23 & 41 & 4 & 2 & 2 & 5 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Possible counts pivots with a possible frame in the
+teaching geometry. C and F count stable ordinary and exception addresses across both versions. H requires
+both adjacent corners. J adds the opposite corner. Frames counts all qualifying choices, including
+several for one pivot. The all rows require the same addresses at all three starts.\par
+\end{table}
+
+The first prediction failed in three of nine comparisons \cite{pivout}. D2 case 42 and E2 case 40 lacked
+a suitable pair of adjacent answers. F1 case 28 had eleven such pairs, none with a qualifying opposite
+corner. All 23 pivots had a frame available in the geometric test on every table. Across individual
+starts we count 92 successes among 95 fixed occurrences.
+
+The second prediction passed on all three tables. Four pivots on D, one on E and two on F retained an
+identical frame across all three starts. For instance, in E, pivot 27 retained practice indices 12 in the
+same row, 153 in the same column and 169 opposite. All four decisions on both versions hold on each of
+the 370,916 choices, separately on every start. These many checks refer to one common frame, not to
+hundreds of thousands of replications.
+
+\subsection{Does the strict failure show copying?}
+
+After opening the primary and strict results we asked a narrower question. In a \textbf{fixed} exception
+every possible pair leads to both correct answers. Could supplying an answer already predicted from an
+intact source explain all those successes? Table 12 counts addresses with no copy opportunity, a mixture,
+or a copy opportunity at every feasible pair. Only the first category qualifies for the strict fixed
+count.
+
+\begin{table}[htbp]\centering
+\caption{Retrospective check within the fixed set.}\label{tab:uaudit}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{F} & \textbf{Never} & \textbf{Sometimes} & \textbf{Always} & \textbf{Any free} & \textbf{Free pairs} & \textbf{All pairs} \\\midrule
+D1 & 11 & 2 & 9 & 0 & 11 & 174 & 269 \\
+D2 & 11 & 0 & 10 & 1 & 10 & 194 & 304 \\
+D3 & 13 & 3 & 10 & 0 & 13 & 203 & 300 \\
+E1 & 11 & 3 & 8 & 0 & 11 & 170 & 274 \\
+E2 & 9 & 3 & 6 & 0 & 9 & 103 & 152 \\
+E3 & 8 & 3 & 5 & 0 & 8 & 93 & 133 \\
+F1 & 11 & 2 & 7 & 2 & 9 & 64 & 121 \\
+F2 & 11 & 4 & 6 & 1 & 10 & 130 & 169 \\
+F3 & 10 & 2 & 7 & 1 & 9 & 60 & 116 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The three categories count fixed addresses by whether
+either donor in either version predicts its target unaided. Any free counts fixed addresses with one or
+more choices free of this opportunity. Each feasible local pair counts once at its own address in the
+last two columns.\par
+\end{table}
+
+Among the 95 fixed occurrences, 22 had no opportunity, 68 had a mixture and five had an opportunity
+everywhere. Hence at 90 of 95 there was at least one feasible combination where \textbf{neither} assigned
+answer could be selected from its version's two intact predictions. A policy choosing between the two
+source winners cannot reproduce those responses. This argument says nothing about information in the
+activations or in lower-ranked logits.
+
+D2 is instructive. Across its eleven fixed addresses, 194 of 304 feasible local choices had no
+opportunity to copy. Yet \textbf{every} fixed address had at least one pair at which copying was
+possible. The strict fixed count is zero. The same weighting across fits gives 1,191 of 1,838 local pairs
+free of copy opportunities. These are incidence counts, not a rate under uniform selection of complete
+assignments. They do not rescue the failed strict comparison in Section 6.4.
+
+\section{What survives changing the evidence?}
+
+\subsection{Access and inference}
+
+The same networks that supported a fixed set of 8–13 opposed exceptions showed almost no paired transfer
+of the clean rule. In E3 every source assignment gave at least 15 paired exceptions and \textbf{none}
+could produce even one paired held answer. This is a statement about the same readout under two criteria.
+It remains true when the person choosing source states is allowed to inspect every possible result.
+
+A source prefix is outside the practice split, but both of its component symbols were seen in practice.
+Their roles are indicated by order and by two disjoint input alphabets. An examiner supplies the two
+sources, directs the exchange and asks the same final question each time. The test gives the network no
+reason to decide which input should be relevant. It assesses the last computation conditional on this
+choice.
+
+Consider a model that encodes its row and column independently, then reads a stored array of all 300
+training answers. At the 229 remaining addresses let it give a single default answer. It can pass the
+fixed exception test perfectly, fail the clean rule criterion and show a different answer at the same
+address after the training labels are changed. Additive score tests could also reject a simple
+explanation of its responses. The example separates three questions.
+
+\textbf{Is the address reusable?} A successful exchange says that part of one state and part of another
+jointly suffice to make the final computation return a particular output. It need not reproduce the
+natural state.
+
+\textbf{Does the mapping have a rule?} Predicting the answers at addresses omitted from training provides
+separate evidence. The choice of exception labels makes this distinction observable rather than a matter
+of how to interpret a correct answer.
+
+\textbf{How is the mapping implemented?} The addressable array in this example is one possible
+implementation. Our experiment does not find a stored row in the model for any particular journey.
+
+\subsection{What the controls leave open}
+
+The cell-level comparison in (11) gives two advantages to the alternatives. An alternative may change
+which cells it retrieves when the sources change, and we score its best complete assignment. Passing that
+comparison is a claim about robustness to source choice. Even the largest family of controls here has far
+fewer members than all balanced partitions of 128 coordinates.
+
+An important asymmetry is present before training. The first delayed input receives exactly the column.
+Every random cut splits that direct signal, while the architectural partition leaves it whole. The second
+layer's delay is also intact in the architectural split. A random mask therefore tests both the proposed
+interpretation of the state \textbf{and} the cost of disrupting groups of coordinates trained together.
+The reversed partition preserves groups but changes which source supplies the column. No comparison among
+these choices identifies the part played by either layer alone.
+
+Weight decay also changes the whole learning trajectory. A change in state compatibility might be
+mediated by changes in the input embeddings, the response to the query, the intervening dynamics or
+several of them. A comparison with zero decay cannot by itself show that a simpler algorithm has been
+selected. A threshold crossing in held accuracy would need a separate analysis of its timing and
+stability \cite{power,varma}.
+
+It also matters which combinations an additive model can represent. In the kernel analysis of Lippl and
+Stachenfeld, a contribution can depend on a \textbf{conjunction} of several observed components
+\cite{lippl}. Such a term could distinguish the two diagonals in Section 7. Equation (14) excludes this
+possibility by requiring each term to see a single source.
+
+There is no equivalently trained comparison against a different recurrent architecture in the fresh
+experiment. The voltage interpretation of (4) gives an exact realization of that update. It does not show
+an advantage for electrical modeling. The same test of a fixed set against the best assignment could be
+applied to other systems where there is a defensible choice of source states and a hypothesis about how
+to combine them.
+
+\subsection{How the interpretation could change}
+
+One can make the marginal-frequency shortcut impossible at the level of the \textbf{two training sets}.
+At four taught locations forming a rectangle, assign one symbol to the main diagonal and another to the
+opposite diagonal. Reverse the assignments in the other copy. For both rows and both columns each answer
+still occurs exactly once on the rectangle. The two copies now have identical row-by-answer and
+column-by-answer counts. Only which joint address receives which symbol changes.
+
+An exchange that reconstructs all eight decisions gives an obstruction of the kind in Section 7 without
+using a single ordinary answer. A separate study design \cite{more} uses this comparison and tests all
+equally sized splits that preserve each of the four whole blocks. Its results are outside this article.
+It addresses an ambiguity that a further increase in the number of random masks would leave unresolved.
+
+A second experiment could reverse the order in which the initial tokens are presented. The proposed
+exchange should then be specified twice, once by the identities of the variables and once by their places
+in the sequence. A result that reverses with order would favor an account based on recency. A result that
+follows variable identity across orders would require a more specific explanation. Both tests should
+include cells that were never taught.
+
+\subsection{Conclusion}
+
+Changing the source questions could change the total from 23 to 12. Yet even the subset invariant to
+every change exceeded the verified maximum of each alternative in its own paired comparison. This
+positive result coexists with a failed copy exclusion and a failed test of clean rule use. The
+transferable behavior we can demonstrate here is access to particular learned answers from new
+combinations of states. The rule that made those answers exceptional remains a separate test.
+
+\FloatBarrier\appendix
+\section{Computing the guarantees}
+
+\subsection{Which source pairs are admissible?}
+
+Let $G$ be the bipartite graph of the 115 monitoring questions. For a target $(r,c)$, list all edges
+incident to row $r$ and all edges incident to column $c$. A pair from these two lists is feasible only if
+no row or column is used twice and the remaining graph admits a perfect matching. Necessity follows by
+restricting a full matching. For sufficiency, adjoin the chosen edges to a perfect matching of the
+remaining graph.
+
+To check the residual graph, start with an empty matching. For each still unassigned row search for a
+free column, allowing an occupied column to pass its current row to another column. A successful
+alternating path increases the matched size by one. If no augmenting path exists, the current matching
+has maximum size \cite{berge}. A forced pair without a full extension contributes to no score.
+
+For each exceptional cell $i$ form two lists $P_{i}^{+}$ and $P_{i}^{-}$ of its feasible pairs. Put a
+pair in the first if both networks answer correctly, in the second otherwise. The pointwise minimum in
+(10) is one exactly when the second list is empty. For (12) move a pair from the first to the second
+whenever it admits a copy opportunity. Fixed membership is a universal test on local pairs with an
+extension. There is no need to assume that all feasible pairs have the same number of extensions.
+
+\subsection{Why maximizing the total is different}
+
+Write $z_{e}$ for the indicator that edge $e$ belongs to a candidate perfect matching. Then
+
+\begin{equation}\label{eq:16}
+\fitmath{\begin{gathered}
+X(z)=\sum _{i\in E} \sum _{(e,f)\in P_{i}^{+}} z_{e} z_{f}.
+\end{gathered}}
+\end{equation}
+
+There is exactly one selected source pair at each target. This is a constrained quadratic assignment
+\cite{lawler}. Maximizing 23 independent lists could require incompatible decisions about which edges to
+select.
+
+\subsection{Exact search with forced edges}
+
+For the best total remove fixed hits and unavoidable misses, adding the fixed hits to the answer. For a
+remaining target branch over the pairs in its success list, forcing each in turn and discarding any
+branch without an extension. Also branch on dropping the requirement for that target. Each forced branch
+certifies one more hit. The count already secured plus the number of still achievable requirements bounds
+the number a branch can certify. Start the same search on the failure lists. Subtract the resulting
+maximum failures from 23 for the worst total.
+
+To see why dropping targets is safe, take an assignment realizing the optimum. For each success it
+selects one of the available pairs. Force those pairs along a branch and drop the other targets. That
+branch exists because the optimal assignment itself extends every prefix of its choices. Conversely the
+certified count on a feasible branch cannot exceed its value on any full extension. A dropped target can
+become a hit accidentally, but the branch certifying that additional hit also exists. A search limit
+terminates the calculation without a verdict.
+
+\subsection{Counting every assignment independently}
+
+For a second implementation, order the rows by degree. Given the set of unused columns $J$ let $r$ be the
+next row. Write $N(r)$ for its allowed columns. The number of completions from that point satisfies
+
+\begin{equation}\label{eq:17}
+\fitmath{\begin{gathered}
+C(\varnothing )=1,\quad C(J)=\sum _{j\in J\cap N(r)} C(J\setminus \{j\}).
+\end{gathered}}
+\end{equation}
+
+The next row is determined by the number of used columns. Every completion has one first edge and
+contributes to exactly one summand. This recurrence yields the sizes in Tables 2 and 5. In complete
+enumeration we index the resulting matchings in blocks. Give each edge a bit vector marking the
+assignments containing it. Intersect the two vectors for a source pair. For any fixed target the nonempty
+intersections are disjoint and cover every matching once. We can score an entire block by integer
+operations on its bit vectors \cite{newcount}.
+
+\subsection{Two averages that should not be interchanged}
+
+For target $i$ and possible pair $(e,f)$ let $n(e,f)$ be the number of full extensions. We have
+
+\begin{equation}\label{eq:18}
+\fitmath{\begin{gathered}
+\sum _{e,f} n(e,f)=C(J_{0}),\quad \sum _{M} X(M)=\sum _{i\in E} \sum _{(e,f)\in P_{i}^{+}} n(e,f),
+\end{gathered}}
+\end{equation}
+
+where the first sum uses the pairs for a \textbf{single} target and $J_{0}$ is the full set of columns.
+The extension counts can also be found by removing both edges' endpoints and counting completions of the
+residual graph. The set of pairs with a positive count must agree with the forced-edge test.
+
+Suppose a target has two possible pairs, admitting one and nine assignments respectively. Successful
+recovery on the first pair alone gives a rate of one half under uniform selection of a local pair, but
+only one tenth under uniform selection of complete matchings. It gives zero for the corresponding fixed
+bit under either description. This example is illustrative. A worked calculation on recorded predictions
+is included in the earlier archive \cite{opcase}.
+
+\subsection{Tests against different failure modes}
+
+Small generated problems of orders three through seven were checked against direct permutation
+enumeration. A separate analytic two-vector classifier was used to check all $18\times 115\times
+115=238,050$ oriented queries including ties. For the actual models the program uses reverse traversal in
+a new process, verifies that a complementary mask transposes the source matrix and checks its diagonal
+against intact answers. Thus one $115\times 115$ matrix per mask before reversal is sufficient. No
+positive count on the diagonal can supply an exception hit.
+
+For the cycle search we compare modular construction with a search following alternating edges on the
+displayed labels. The same procedure is tested on small tables independently of neural decisions. We
+count each successful pivot once per version even if multiple cycles use it. Tests and plan documents
+remain available \cite{newcount,cycleopp}.
+
+\subsection{Why four donor pairs are impossible}
+
+Use the first new table and the first new start. The address chosen for the earlier geometry illustration
+was training case 59 \cite{cycleopp}. It has five monitoring edges in its row and five in its column. We
+can count the completions of each of the 25 choices directly by deleting the two chosen rows and columns
+and applying (17) to the remaining 21. The sum is 862,773.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/uwalk.pdf}
+\caption{The 25 possible local combinations for D1, case 59. Each entry counts extensions to a full matching and gives the two answers when feasible. Correct answers are 3 and 14 in that order. Donor indices count from zero within the monitoring set. Infeasible combinations have zero extensions.}\label{fig:uwalk}
+\end{figure}
+
+Choosing edge 55 uses up column 16. Row 1 has access only to columns 16 and 3. It must then take column 3
+via edge 102. This rules out four pairs without consulting any prediction. At the other extreme, edges 66
+and 102 appear together in 277,691 complete assignments, over 32\% of the total. Equal weighting of the
+21 feasible pairs would give this choice less than 5\%.
+
+The two copies returned 3 and 14 on 17 of the 21 extendable pairs \cite{directex}. Four failures shared
+edge 58 and gave 21 in Right. Summing the completion counts on the successful pairs gives 692,367 of
+862,773, or 80.25\%. Removing the successful pair with edge 55 leaves 623,306 of 862,773, or 72.24\%.
+Neither rule gives a fixed hit at this address.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -S study/rulepatchr\_walk.py
+\end{quote}
+
+The optional flag --geometry computes the counts alone. The full command also decodes the decisions and
+compares local totals to the main scoring program. The case illustrates the denominator. It does not
+determine any threshold.
+
+
+
+\section{Reproducing the measurements}
+
+A portable study directory contains a verification driver, a manifest of Git blobs and SHA-256 digests,
+the original sources and the evidence tables. Study U contains the fresh experiment and the comparison
+tables for cohorts I and II. Study sets B and O contain the longer procedures for the respective earlier
+cohorts. The earlier export method \cite{publickit} requires a full clone. Use the supplied U bundle for
+the fresh reproduction. Its source manifest pins the revision with the new measurements \cite{results}.
+All three exported directories run offline.
+
+\subsection{From the archived decisions}
+
+Run in the U directory with Python 3.13 and assertions enabled. These commands use isolated imports and
+disable writing bytecode.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -S verify.py source
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -S verify.py brief
+\end{quote}
+
+The first checks the integrity of all pinned sources. The second checks the table generator and available
+cycles and derives the displayed summaries from public files. It does not run the networks. For a
+stronger test install NumPy 2.5.5 in a clean local environment and run
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py check
+\end{quote}
+
+This computes feasible pairs and fixed memberships, solves the constrained extrema, enumerates the full
+distribution, verifies the cycle counts and runs the corresponding reverse traversals. Sets B and O
+independently verify the earlier decisions.
+
+\subsection{Reading the underlying data}
+
+Under study/metrics the new main files use the prefix factortable\_rulepatchr\_. Read numerical shards in
+index order. In the letter records join stripes in order and discard separating dots. Characters a
+through w denote indices 0 through 22 and x a tie. The row source is the outer index, the column source
+the inner index. The paired scores are integers. The histogram omits bins of count zero. A missing fit or
+missing shard is a failure of reproduction.
+
+\subsection{From initialization to every prediction}
+
+For the neural computation we used CPU PyTorch 2.14.1, NumPy 2.5.5 and CPython 3.13.14. Use a fresh
+trusted local directory WORK outside version control. The driver fixes the worker and linear algebra
+thread counts and disables GPU selection. Replace WORK by a new absolute path for the first command.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -u verify.py all WORK
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -u verify.py resume WORK
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B -u verify.py audit WORK
+\end{quote}
+
+These are alternatives. The second continues verified training saves. The third starts at measurement on
+completed training. A damaged partial save is grounds to stop. For a new run reserve at least 17 GiB of
+free space in addition to the working files. The fresh protocol limits training to three hours,
+measurement to two hours and the secondary cycle examination to one hour. A cutoff is incomplete. The
+separate frame check has its own one-hour limit.
+
+\begin{table}[htbp]\centering
+\caption{Time in seconds, summed across 36 fits per cohort.}\label{tab:utime}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrr@{}}\toprule
+\textbf{Cohort} & \textbf{Training} & \textbf{Evaluation} & \textbf{Reverse} \\\midrule
+Permuted & 18787.1 & 188.7 & 182.7 \\
+First & 21062.8 & 35.9 & 37.4 \\
+Fresh & 4498.3 & 75.5 & 76.9 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Permuted includes the clean reference. First and Fresh
+denote the two studies of 23 exceptions. Recorded training segments include restart checks. Model
+evaluation and its reversed traversal exclude subsequent combinatorial analysis. Elapsed times depend on
+machine load.\par
+\end{table}
+
+Each fresh fit saves six states at steps 0, 100, 2,000, 4,000, 6,000 and 8,000. Restart at step 100 must
+reproduce ten subsequent updates including optimizer state. Each fit contributes 321 curve positions.
+This gives 216 checkpoints, 11,556 curve positions and 288,000 primary optimizer updates. Across all
+three cohorts there are 2,592,000 primary updates. Verification, replay and synthetic unit tests do not
+increase the number of fitted networks.
+
+\section{Evidence, priority and declarations}
+
+\subsection{What the search can establish}
+
+We compared the experimental predictions with work on noisy algorithms, delayed generalization,
+exceptions, interchange interventions, generalization of a learned alignment, worst-case source selection
+and alternating cycles. We used publisher and proceedings records, arXiv and searches by title, exact
+phrase and concept through 31 December 2026. A search log in the review materials relates the main
+alternatives to the proposed claim. This was a targeted search. It was not a registered systematic
+review, and the recorded queries are neither independent nor counts of papers.
+
+The proposed contribution is an empirical comparison with explicit quantifiers. It is limited to the
+measured task family. We do not claim the first case of memorization in a reasoning system, the first
+state exchange, a new matching algorithm, a new proof of linear infeasibility in general or evidence that
+a bioelectrical explanation is necessary. Earlier versions of the hypothesis, experiments and analysis in
+this project's own public archive predate this draft.
+
+\subsection{Provenance and overlapping reports}
+
+Cohorts I and II are also reported in technical records B and O. Those reports and the short version of B
+are overlapping accounts. This article combines them with the later test. The 108 fitted networks include
+each training trajectory once. No personal observations, human judgments, screen images or real transport
+records enter the experiment. All tasks are synthetic. Model checkpoints stay outside the repository. The
+disclosed inputs and code allow retraining without private material.
+
+\subsection{Authorship and review}
+
+An OpenAI coding assistant helped design the experiments, implemented the checks, executed the analyses,
+searched the literature and drafted the text and figures. A responsible human author must verify the
+interpretations, priority, reference details and applicability of the intended venue's policies. Author
+names, affiliations, funding and competing interests await confirmation. This is a research draft for
+review.

@@ -1,0 +1,14 @@
+{
+  "title": "How fast must a decision margin vanish? Sharp exponents for exchange through a shared mean",
+  "short": "Decision margins under normalized exchange",
+  "subject": "Local record counts, polynomial threshold degree and causal recurrence with one scalar broadcast",
+  "keywords": "permutation equivariance, smooth aggregation, threshold degree, state tracking, parity, exact arithmetic, recurrent neural networks",
+  "series": "Research article    /    Learning theory and distributed computation",
+  "commit": "e7041329dcfe31821fed4504decfef5d9c4ad007",
+  "date": "30 December 2026",
+  "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+  "project": "/shared_board/chatgpt/circuit_v2/",
+  "accent": "#50447D",
+  "pale": "#F0EDF8",
+  "math_spacing": true
+}

@@ -1,0 +1,109 @@
+{\noindent\fontsize{11.7}{15.5}\selectfont We ran the same learned coefficients through a second implementation of the equations. Would it reproduce the answers of the first program and the conclusions that depend on them?\par}
+
+\par\medskip\noindent\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{accent!6}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\small\raggedright
+\textbf{All 38,088 ordinary answers agreed.} When we exchanged parts of the networks’ states, 13 of 10,474,200 stored decisions changed. None changed whether both networks correctly retrieved their own answer.\par\smallskip
+\end{minipage}}\par\endgroup\medskip
+
+\subsection*{What changed in the computation?}
+
+We rebuilt the 72 models from the linked experiments. Six tables each had three starts, two opposing sets of answers and two choices of regularisation. Each fitted network has 22,144 parameters. The fitting procedure and saved coefficients were unchanged.
+
+The original program evaluated a sequence within one layer before advancing to the next. A second program handled one input at a time, using NumPy and double precision in place of PyTorch and single precision. It computed the voltage update using an equivalent conductance formula. Precision, grouping and numerical routines changed together.
+
+\begin{table}[!htbp]\centering
+\caption{Read the denominators separately. The exchange table stores 11 partitions and 115\textsuperscript{2} ordered pairs per endpoint. Transposing the table reverses which source supplies each part. At edited addresses, we checked 39,432 local pairs in all 22 orientations. The source-only tests do not depend on the partition.}
+\small\sffamily\setlength{\tabcolsep}{4.4pt}
+\renewcommand{\arraystretch}{1.22}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrr@{}}\toprule
+\textbf{Question} & \textbf{Comparisons} & \textbf{Disagreements} \\\midrule
+Which label won on an ordinary query? & 38,088 & 0 \\
+Which label won after an exchange? & 10,474,200 & 13 \\
+Which label won at an edited address? & 867,504 & 1 \\
+Did that label match the edited answer? & 867,504 & 0 \\
+Could a source supply that answer? & 39,432 & 0 \\
+Did one rival at least tie on both sources? & 39,432 & 0 \\
+Did one rival beat both by over 0.000001? & 39,432 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}\fitresult
+\end{table}
+
+On the original 115 reminders for each of the 72 fits we compared all 23 scores per input, 190,440 in total. The largest absolute difference was 0.00008297. The ordinary winners still agreed. Exchange creates new inputs to the readout, including some with very narrow winning margins.
+
+\clearpage\section{Every changed decision}
+
+Each network predicts labels 0 through 22. A lead of 0.000001 or less leaves the decision unresolved (–). Three decisions became definite, three became unresolved and seven changed between definite labels. All thirteen came from alternative partitions.
+
+\begin{table}[!htbp]\centering
+\caption{L and R are the two training versions. A final 0 indicates zero weight decay. The order of reminders matters. Gaps between the two strongest scores are in millionths of a logit and rounded for display. We used unrounded values to decide the outcomes.}
+\small\sffamily\setlength{\tabcolsep}{4.4pt}
+\renewcommand{\arraystretch}{1.22}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Fit} & \textbf{Arm} & \textbf{Partition} & \textbf{Reminders} & \textbf{Old} & \textbf{New} & \textbf{Old gap} & \textbf{New gap} \\\midrule
+\midrule
+\textbf{G1} & \textbf{L0} & \textbf{cut1} & \textbf{44, 58} & \textbf{–} & \textbf{1} & \textbf{0.477} & \textbf{29.067} \\
+H2 & R0 & cut1 & 78, 64 & – & 8 & 0.000 & 17.565 \\
+H3 & L & cut3 & 16, 3 & 13 & – & 3.338 & 0.467 \\
+H3 & R0 & cut6 & 72, 63 & 4 & 9 & 32.425 & 64.751 \\
+I1 & L0 & cut3 & 55, 35 & 18 & 5 & 2.861 & 16.358 \\
+I2 & L & cut3 & 6, 79 & – & 6 & 0.954 & 4.504 \\
+I3 & L0 & lower & 0, 105 & 12 & – & 13.351 & 0.937 \\
+I3 & R0 & cut5 & 11, 58 & 18 & 16 & 11.921 & 18.770 \\
+J1 & L0 & cut6 & 41, 45 & 0 & 22 & 27.180 & 9.815 \\
+J1 & R0 & cut5 & 28, 102 & 0 & 1 & 10.014 & 8.182 \\
+J1 & R0 & cut7 & 106, 74 & 10 & – & 4.768 & 0.232 \\
+K3 & L0 & cut3 & 64, 98 & 15 & 13 & 16.212 & 4.293 \\
+K3 & L0 & cut5 & 58, 82 & 0 & 8 & 4.768 & 20.772 \\
+\bottomrule\end{tabular}
+\end{lrbox}\fitresult
+\end{table}
+
+\subsection*{One changed answer at an edited address}
+
+For G1 the row reminder is 58 and the column reminder 44. In the stored ordering shown above, the network uses the opposite assignment of coordinates. The two highest logits corresponded to 1 and 5. Their gap went from 0.477 to 29.067 millionths. The decision changed from unresolved to 1. The taught answer was 16. The other network chose 3 when it needed 11.
+
+That one pair of reminders occurs together in 225,618 admissible assignments. Even a single changed hit could therefore affect a large count. Checking that the hit remained false rules out this particular error.
+
+\subsection*{Why count the partner’s answer?}
+
+The teaching versions attach opposite answers to the same address. A pair is correct only if the left network retrieves the left answer and the right network retrieves the right one. Checking both prevents the score of one network from hiding a failure by the other.
+
+\clearpage\section{What can still be reproduced?}
+
+Each changed entry can be used in two directions. The 26 resulting tests cover one edited address, seven practice addresses, ten monitoring addresses and eight reserved addresses, counting repeats. In two tests an individual answer went from unresolved to correct.
+
+\begin{table}[!htbp]\centering
+\caption{Each row gives the two networks’ answers after the change. The last column counts admissible source selections containing both reminders.}
+\small\sffamily\setlength{\tabcolsep}{4.4pt}
+\renewcommand{\arraystretch}{1.22}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Setting} & \textbf{Address} & \textbf{Needed} & \textbf{New answer} & \textbf{Partner} & \textbf{Assignments} \\\midrule
+H2 \textperiodcentered{} R0 & (15, 20) & 8 & 8 & 2 & 0 \\
+I2 \textperiodcentered{} L & (5, 0) & 6 & 6 & 3 & 8,958 \\
+\bottomrule\end{tabular}
+\end{lrbox}\fitresult
+\end{table}
+
+H2 has no compatible full assignment. I2 does, and the change matters for the individual answer. Its partner still fails. Across all 26 tests, no pair went from jointly correct to incorrect or from incorrect to jointly correct.
+
+Every reported comparison of paired recovery uses the same list of admissible assignments and the same local hit and exclusion indicators. If each indicator survives, so do their sums, maxima and intersections. A future use of single answers or the identity of a wrong answer needs its own check.
+
+\subsection*{What this check leaves open}
+
+Eleven of the 13 discrepancies occurred without weight decay. The small count cannot establish an effect of regularisation. A separate experiment would need to change the training arithmetic itself. Here all coefficients came from the original single-precision fits.
+
+\subsection*{Reproduction}
+
+The \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/24622b77900b89d0c3d515653df1d41ba368d587/shared_board/chatgpt/circuit_v2/PAPER_NUMERICS.md}{recorded criteria} distinguish literal agreement from agreement on the scores. The \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/24622b77900b89d0c3d515653df1d41ba368d587/shared_board/chatgpt/circuit_v2/PAPER_NUMERICS_RESULTS.md}{methods and results} include the full commands. In the accompanying kit these commands use the saved tables. The second checks both partners on the affected inputs.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B paper\_numerics.py \\
+python -I -B -S paper\_numeric\_pairs.py
+\end{quote}
+
+The full numerical test uses your own V and X rebuilds from Appendix C of W. The forward and reversed checks took 171 seconds each and agreed on every discrete output. The follow-up \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/24622b77900b89d0c3d515653df1d41ba368d587/shared_board/chatgpt/circuit_v2/metrics/paper_numeric_changes_001.csv}{trace} took 38 seconds. It was written after observing the changes.
+
+{\small\noindent\color{secondary} Same project, input generator and fitted weights. No additional training data or independent laboratory replication. The result concerns the two implementations on this evidence. An OpenAI coding assistant helped implement, run and write this check.\par}

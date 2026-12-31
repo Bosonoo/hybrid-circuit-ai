@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "cher",
+    "type": "article-journal",
+    "title": "A Measure of Asymptotic Efficiency for Tests of a Hypothesis Based on the sum of Observations",
+    "author": [
+      {
+        "family": "Chernoff",
+        "given": "Herman"
+      }
+    ],
+    "URL": "https://doi.org/10.1214/aoms/1177729330",
+    "issued": {
+      "date-parts": [
+        [
+          1952
+        ]
+      ]
+    },
+    "DOI": "10.1214/aoms/1177729330",
+    "volume": "23",
+    "issue": "4",
+    "container-title": "The Annals of Mathematical Statistics",
+    "page": "493-507"
+  },
+  {
+    "id": "newproof",
+    "type": "document",
+    "title": "ROWSLICE. Fixed alphabets, composition and the cost of reading late",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/cd8ed818ed5db649802d44ef4433d044612947b7/shared_board/chatgpt/circuit_v2/ROWSLICE_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Proof, commit cd8ed818ed5db649802d44ef4433d044612947b7",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "cd8ed818ed5db649802d44ef4433d044612947b7",
+    "genre": "Research record"
+  },
+  {
+    "id": "aust",
+    "type": "article-journal",
+    "title": "Multi-variate correlation and mixtures of product measures",
+    "author": [
+      {
+        "family": "Austin",
+        "given": "Tim"
+      }
+    ],
+    "URL": "https://doi.org/10.14736/kyb-2020-3-0459",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.14736/kyb-2020-3-0459",
+    "volume": "56",
+    "issue": "3",
+    "container-title": "Kybernetika",
+    "page": "459-499"
+  },
+  {
+    "id": "cover",
+    "type": "book",
+    "title": "Elements of Information Theory",
+    "author": [
+      {
+        "family": "Cover",
+        "given": "Thomas M."
+      },
+      {
+        "family": "Thomas",
+        "given": "Joy A."
+      }
+    ],
+    "URL": "https://doi.org/10.1002/047174882X",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.1002/047174882X",
+    "edition": "2nd",
+    "publisher": "Wiley-Interscience"
+  },
+  {
+    "id": "loom",
+    "type": "article-journal",
+    "title": "An inequality related to the isoperimetric inequality",
+    "author": [
+      {
+        "family": "Loomis",
+        "given": "L. H."
+      },
+      {
+        "family": "Whitney",
+        "given": "H."
+      }
+    ],
+    "URL": "https://doi.org/10.1090/s0002-9904-1949-09320-5",
+    "issued": {
+      "date-parts": [
+        [
+          1949
+        ]
+      ]
+    },
+    "DOI": "10.1090/s0002-9904-1949-09320-5",
+    "volume": "55",
+    "issue": "10",
+    "container-title": "Bulletin of the American Mathematical Society",
+    "page": "961-962"
+  },
+  {
+    "id": "chung",
+    "type": "article-journal",
+    "title": "Some intersection theorems for ordered sets and graphs",
+    "author": [
+      {
+        "family": "Chung",
+        "given": "F.R.K"
+      },
+      {
+        "family": "Graham",
+        "given": "R.L"
+      },
+      {
+        "family": "Frankl",
+        "given": "P"
+      },
+      {
+        "family": "Shearer",
+        "given": "J.B"
+      }
+    ],
+    "URL": "https://doi.org/10.1016/0097-3165(86)90019-1",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "DOI": "10.1016/0097-3165(86)90019-1",
+    "volume": "43",
+    "issue": "1",
+    "container-title": "Journal of Combinatorial Theory, Series A",
+    "page": "23-37"
+  },
+  {
+    "id": "mt",
+    "type": "article-journal",
+    "title": "Information Inequalities for Joint Distributions, With Interpretations and Applications",
+    "author": [
+      {
+        "family": "Madiman",
+        "given": "Mokshay"
+      },
+      {
+        "family": "Tetali",
+        "given": "Prasad"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/tit.2010.2046253",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1109/tit.2010.2046253",
+    "volume": "56",
+    "issue": "6",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "2699-2713"
+  },
+  {
+    "id": "ekfy",
+    "type": "article-journal",
+    "title": "Geometric stability via information theory",
+    "author": [
+      {
+        "family": "Ellis",
+        "given": "David"
+      },
+      {
+        "family": "Kindler",
+        "given": "Guy"
+      },
+      {
+        "family": "Friedgut",
+        "given": "Ehud"
+      },
+      {
+        "family": "Yehudayoff",
+        "given": "Amir"
+      }
+    ],
+    "URL": "https://doi.org/10.19086/da.784",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.19086/da.784",
+    "volume": "2016",
+    "issue": "10",
+    "container-title": "Discrete Analysis"
+  },
+  {
+    "id": "cgmart",
+    "type": "article-journal",
+    "title": "Modified log-Sobolev inequalities for strongly log-concave distributions",
+    "author": [
+      {
+        "family": "Cryan",
+        "given": "Mary"
+      },
+      {
+        "family": "Guo",
+        "given": "Heng"
+      },
+      {
+        "family": "Mousa",
+        "given": "Giorgos"
+      }
+    ],
+    "URL": "https://doi.org/10.1214/20-aop1453",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1214/20-aop1453",
+    "volume": "49",
+    "issue": "1",
+    "container-title": "The Annals of Probability",
+    "page": "506-525"
+  },
+  {
+    "id": "indep",
+    "type": "paper-conference",
+    "title": "Entropic independence: optimal mixing of down-up random walks",
+    "author": [
+      {
+        "family": "Anari",
+        "given": "Nima"
+      },
+      {
+        "family": "Jain",
+        "given": "Vishesh"
+      },
+      {
+        "family": "Koehler",
+        "given": "Frederic"
+      },
+      {
+        "family": "Pham",
+        "given": "Huy Tuan"
+      },
+      {
+        "family": "Vuong",
+        "given": "Thuy-Duong"
+      }
+    ],
+    "URL": "https://doi.org/10.1145/3519935.3520048",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1145/3519935.3520048",
+    "container-title": "Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing",
+    "page": "1418-1430"
+  },
+  {
+    "id": "logan",
+    "type": "paper-conference",
+    "title": "Log-Concave Polynomials, Entropy, and a Deterministic Approximation Algorithm for Counting Bases of Matroids",
+    "author": [
+      {
+        "family": "Anari",
+        "given": "Nima"
+      },
+      {
+        "family": "Oveis Gharan",
+        "given": "Shayan"
+      },
+      {
+        "family": "Vinzant",
+        "given": "Cynthia"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/focs.2018.00013",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1109/focs.2018.00013",
+    "container-title": "2018 IEEE 59th Annual Symposium on Foundations of Computer Science (FOCS)",
+    "page": "35-46"
+  },
+  {
+    "id": "alov",
+    "type": "article-journal",
+    "title": "Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid",
+    "author": [
+      {
+        "family": "Anari",
+        "given": "Nima"
+      },
+      {
+        "family": "Liu",
+        "given": "Kuikui"
+      },
+      {
+        "family": "Oveis Gharan",
+        "given": "Shayan"
+      },
+      {
+        "family": "Vinzant",
+        "given": "Cynthia"
+      }
+    ],
+    "URL": "https://doi.org/10.4007/annals.2024.199.1.4",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.4007/annals.2024.199.1.4",
+    "volume": "199",
+    "issue": "1",
+    "container-title": "Annals of Mathematics",
+    "page": "259-299"
+  },
+  {
+    "id": "bhu",
+    "type": "article-journal",
+    "title": "Lorentzian polynomials",
+    "author": [
+      {
+        "family": "Brändén",
+        "given": "Petter"
+      },
+      {
+        "family": "Huh",
+        "given": "June"
+      }
+    ],
+    "URL": "https://doi.org/10.4007/annals.2020.192.3.4",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.4007/annals.2020.192.3.4",
+    "volume": "192",
+    "issue": "3",
+    "container-title": "Annals of Mathematics",
+    "page": "821-891"
+  },
+  {
+    "id": "cutplan",
+    "type": "document",
+    "title": "TILTCUT. Predictions for balanced tilts and sections",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/a88fa8a2a4c5807f2c04ae5467f2532a1486028e/shared_board/chatgpt/circuit_v2/TILTCUT.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Study design, commit a88fa8a2a4c5807f2c04ae5467f2532a1486028e",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "a88fa8a2a4c5807f2c04ae5467f2532a1486028e",
+    "genre": "Research record"
+  },
+  {
+    "id": "cutpr",
+    "type": "document",
+    "title": "TILTCUT. A reverse exponential tail bound from a cut at half mass",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/ac6886be28076ebb9918c366254dd342f6c20a0b/shared_board/chatgpt/circuit_v2/TILTCUT_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Proof, commit ac6886be28076ebb9918c366254dd342f6c20a0b",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "ac6886be28076ebb9918c366254dd342f6c20a0b",
+    "genre": "Research record"
+  },
+  {
+    "id": "hlo",
+    "type": "article-journal",
+    "title": "Estimating the probability that a given vector is in the convex hull of a random sample",
+    "author": [
+      {
+        "family": "Hayakawa",
+        "given": "Satoshi"
+      },
+      {
+        "family": "Lyons",
+        "given": "Terry"
+      },
+      {
+        "family": "Oberhauser",
+        "given": "Harald"
+      }
+    ],
+    "URL": "https://doi.org/10.1007/s00440-022-01186-1",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1007/s00440-022-01186-1",
+    "volume": "185",
+    "issue": "3-4",
+    "container-title": "Probability Theory and Related Fields",
+    "page": "705-746"
+  },
+  {
+    "id": "hfinite",
+    "type": "article-journal",
+    "title": "On the Distribution of the Number of Successes in Independent Trials",
+    "author": [
+      {
+        "family": "Hoeffding",
+        "given": "Wassily"
+      }
+    ],
+    "URL": "https://doi.org/10.1214/aoms/1177728178",
+    "issued": {
+      "date-parts": [
+        [
+          1956
+        ]
+      ]
+    },
+    "DOI": "10.1214/aoms/1177728178",
+    "volume": "27",
+    "issue": "3",
+    "container-title": "The Annals of Mathematical Statistics",
+    "page": "713-721"
+  },
+  {
+    "id": "csis",
+    "type": "article-journal",
+    "title": "The Method of Types",
+    "author": [
+      {
+        "family": "Csiszár",
+        "given": "Imre"
+      }
+    ],
+    "URL": "https://doi.org/10.1109/18.720546",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "DOI": "10.1109/18.720546",
+    "volume": "44",
+    "issue": "6",
+    "container-title": "IEEE Transactions on Information Theory",
+    "page": "2505-2523"
+  },
+  {
+    "id": "sauer",
+    "type": "article-journal",
+    "title": "On the density of families of sets",
+    "author": [
+      {
+        "family": "Sauer",
+        "given": "N"
+      }
+    ],
+    "URL": "https://doi.org/10.1016/0097-3165(72)90019-2",
+    "issued": {
+      "date-parts": [
+        [
+          1972
+        ]
+      ]
+    },
+    "DOI": "10.1016/0097-3165(72)90019-2",
+    "volume": "13",
+    "issue": "1",
+    "container-title": "Journal of Combinatorial Theory, Series A",
+    "page": "145-147"
+  },
+  {
+    "id": "epsnet",
+    "type": "article-journal",
+    "title": "ε-Nets and Simplex Range Queries",
+    "author": [
+      {
+        "family": "Haussler",
+        "given": "David"
+      },
+      {
+        "family": "Welzl",
+        "given": "Emo"
+      }
+    ],
+    "URL": "https://doi.org/10.1007/bf02187876",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "DOI": "10.1007/bf02187876",
+    "volume": "2",
+    "issue": "2",
+    "container-title": "Discrete & Computational Geometry",
+    "page": "127-151"
+  },
+  {
+    "id": "shad",
+    "type": "document",
+    "title": "TILTSHADOW. Sharp constants from deleting one element",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd8c2ded0fca37ba2cf8729c1664b3256c158c31/shared_board/chatgpt/circuit_v2/TILTSHADOW.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Measurements, commit bd8c2ded0fca37ba2cf8729c1664b3256c158c31",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "bd8c2ded0fca37ba2cf8729c1664b3256c158c31",
+    "genre": "Research record"
+  },
+  {
+    "id": "cut",
+    "type": "document",
+    "title": "TILTCUT. Finite comparison and entropy checks",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/0165bd91944f9742dd827d60790badf0bff0761e/shared_board/chatgpt/circuit_v2/TILTCUT.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Measurements, commit 0165bd91944f9742dd827d60790badf0bff0761e",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "0165bd91944f9742dd827d60790badf0bff0761e",
+    "genre": "Research record"
+  },
+  {
+    "id": "shadplan",
+    "type": "document",
+    "title": "TILTSHADOW. Follow-up after the one-vertex examples",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7bf88f0dca7dc6062ee0c70ef171e694c85883bb/shared_board/chatgpt/circuit_v2/TILTSHADOW.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Study design, commit 7bf88f0dca7dc6062ee0c70ef171e694c85883bb",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "7bf88f0dca7dc6062ee0c70ef171e694c85883bb",
+    "genre": "Research record"
+  },
+  {
+    "id": "tmplan",
+    "type": "document",
+    "title": "TILTMASS. Sharp product factors at arbitrary symbol frequencies",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9842640db983763b8c5037ae17e9523a496a7d31/shared_board/chatgpt/circuit_v2/TILTMASS.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Study design, commit 9842640db983763b8c5037ae17e9523a496a7d31",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "9842640db983763b8c5037ae17e9523a496a7d31",
+    "genre": "Research record"
+  },
+  {
+    "id": "tmpr",
+    "type": "document",
+    "title": "TILTMASS. Nonuniform products and stability at the extreme",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/7cdf871df83a25691f1c07d253c566de44ad85a1/shared_board/chatgpt/circuit_v2/TILTMASS_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Proof, commit 7cdf871df83a25691f1c07d253c566de44ad85a1",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "7cdf871df83a25691f1c07d253c566de44ad85a1",
+    "genre": "Research record"
+  },
+  {
+    "id": "tmm",
+    "type": "document",
+    "title": "TILTMASS. Checks under eight different reference laws",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/1377fc62adcbb5a9ab3679da0331be89a9b106a8/shared_board/chatgpt/circuit_v2/TILTMASS.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Measurements, commit 1377fc62adcbb5a9ab3679da0331be89a9b106a8",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "1377fc62adcbb5a9ab3679da0331be89a9b106a8",
+    "genre": "Research record"
+  },
+  {
+    "id": "pairplan",
+    "type": "document",
+    "title": "TILTPAIR. Predictions after seeing the earlier grids",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/67f08de56192ef20db54f5888a47f9f11805d95a/shared_board/chatgpt/circuit_v2/TILTPAIR.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Study plan, commit 67f08de56192ef20db54f5888a47f9f11805d95a",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "67f08de56192ef20db54f5888a47f9f11805d95a",
+    "genre": "Research record"
+  },
+  {
+    "id": "pairpr",
+    "type": "document",
+    "title": "TILTPAIR. A sharp second constant on uniform products",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd4c8467a2cd9698e39786d2d36662e33dbec2cc/shared_board/chatgpt/circuit_v2/TILTPAIR_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Derivation, commit bd4c8467a2cd9698e39786d2d36662e33dbec2cc",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "bd4c8467a2cd9698e39786d2d36662e33dbec2cc",
+    "genre": "Research record"
+  },
+  {
+    "id": "pairans",
+    "type": "document",
+    "title": "TILTPAIR. Earlier and fresh product checks",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/fe5540384305dd9b130563606c3c6d3e3c412086/shared_board/chatgpt/circuit_v2/TILTPAIR.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Measurements, commit fe5540384305dd9b130563606c3c6d3e3c412086",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "fe5540384305dd9b130563606c3c6d3e3c412086",
+    "genre": "Research record"
+  },
+  {
+    "id": "splits",
+    "type": "document",
+    "title": "TILTSPLIT. Fixed-event predictions and recombination protocol",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/380d7476f17bdecbd9c8ff2760b6f27df74f6939/shared_board/chatgpt/circuit_v2/TILTSPLIT.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Study plan, commit 380d7476f17bdecbd9c8ff2760b6f27df74f6939",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "380d7476f17bdecbd9c8ff2760b6f27df74f6939",
+    "genre": "Research record"
+  },
+  {
+    "id": "splitpr",
+    "type": "document",
+    "title": "TILTSPLIT. A bound on projection sharpness from block exchange",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/2c8cb208cdacb82f7aee3cc133447b48fd5586d9/shared_board/chatgpt/circuit_v2/TILTSPLIT_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Derivation, commit 2c8cb208cdacb82f7aee3cc133447b48fd5586d9",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "2c8cb208cdacb82f7aee3cc133447b48fd5586d9",
+    "genre": "Research record"
+  },
+  {
+    "id": "splitans",
+    "type": "document",
+    "title": "TILTSPLIT. Checks of the recombination bound",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/4978937027395f2e1b2738e93dc4fbf956c6145d/shared_board/chatgpt/circuit_v2/TILTSPLIT.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Measurements, commit 4978937027395f2e1b2738e93dc4fbf956c6145d",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "4978937027395f2e1b2738e93dc4fbf956c6145d",
+    "genre": "Research record"
+  },
+  {
+    "id": "dfm",
+    "type": "article-journal",
+    "title": "Volumes Spanned by Random Points in the Hypercube",
+    "author": [
+      {
+        "family": "Dyer",
+        "given": "M. E."
+      },
+      {
+        "family": "Füredi",
+        "given": "Z."
+      },
+      {
+        "family": "McDiarmid",
+        "given": "C."
+      }
+    ],
+    "URL": "https://doi.org/10.1002/rsa.3240030107",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "DOI": "10.1002/rsa.3240030107",
+    "volume": "3",
+    "issue": "1",
+    "container-title": "Random Structures & Algorithms",
+    "page": "91-106"
+  },
+  {
+    "id": "kai",
+    "type": "document",
+    "title": "Low-Dimensional Faces of Random 0/1-Polytopes",
+    "author": [
+      {
+        "family": "Kaibel",
+        "given": "Volker"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/math/0311393v2",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "math/0311393v2",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "math/0311393v2"
+  },
+  {
+    "id": "ggm",
+    "type": "article-journal",
+    "title": "Lower Bound for the Maximal Number of Facets of a 0/1 Polytope",
+    "author": [
+      {
+        "family": "Gatzouras",
+        "given": "Dimitris"
+      },
+      {
+        "family": "Giannopoulos",
+        "given": "Apostolos"
+      },
+      {
+        "family": "Markoulakis",
+        "given": "Nikolaos"
+      }
+    ],
+    "URL": "https://doi.org/10.1007/s00454-005-1159-1",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "DOI": "10.1007/s00454-005-1159-1",
+    "volume": "34",
+    "issue": "2",
+    "container-title": "Discrete & Computational Geometry",
+    "page": "331-349"
+  },
+  {
+    "id": "om",
+    "type": "document",
+    "title": "A Log-Free Lower Bound for the Number of Facets of 0/1-Polytopes",
+    "author": [
+      {
+        "family": "Friedland",
+        "given": "Omer"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2608.17127v2",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2608.17127v2",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2608.17127v2"
+  },
+  {
+    "id": "atom",
+    "type": "document",
+    "title": "Discrete log-concavity and threshold phenomena for atomic measures",
+    "author": [
+      {
+        "family": "Brazitikos",
+        "given": "Silouanos"
+      },
+      {
+        "family": "Pafis",
+        "given": "Minas"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2601.15444v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2601.15444v1",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2601.15444v1"
+  },
+  {
+    "id": "conv",
+    "type": "document",
+    "title": "Cramér transform, half-space depth and threshold phenomena for convex bodies",
+    "author": [
+      {
+        "family": "Pafis",
+        "given": "Minas"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2608.29972v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2608.29972v1",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2608.29972v1"
+  },
+  {
+    "id": "disc",
+    "type": "document",
+    "title": "Discrete log-concavity: Integrability, half-space depth, and random polytopes",
+    "author": [
+      {
+        "family": "Pafis",
+        "given": "Minas"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2612.09896v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2612.09896v1",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2612.09896v1"
+  },
+  {
+    "id": "zz",
+    "type": "article-journal",
+    "title": "On the non-asymptotic and sharp lower tail bounds of random variables",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Anru R."
+      },
+      {
+        "family": "Zhou",
+        "given": "Yuchen"
+      }
+    ],
+    "URL": "https://doi.org/10.1002/sta4.314",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1002/sta4.314",
+    "volume": "9",
+    "issue": "1",
+    "container-title": "Stat",
+    "page": "e314"
+  },
+  {
+    "id": "kk",
+    "type": "article-journal",
+    "title": "Biased Halfspaces, Noise Sensitivity, and Local Chernoff Inequalities",
+    "author": [
+      {
+        "family": "Keller",
+        "given": "Nathan"
+      },
+      {
+        "family": "Klein",
+        "given": "Ohad"
+      }
+    ],
+    "URL": "https://doi.org/10.19086/da.10234",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.19086/da.10234",
+    "volume": "2019",
+    "issue": "13",
+    "container-title": "Discrete Analysis"
+  },
+  {
+    "id": "shift",
+    "type": "document",
+    "title": "SLICESHIFT. Rounded overlaps, proofs and checks",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/c5e2cf43307a12c39803d9ff3d91f4c8137af0af/shared_board/chatgpt/circuit_v2/SLICESHIFT_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Proof and data, commit c5e2cf43307a12c39803d9ff3d91f4c8137af0af",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "c5e2cf43307a12c39803d9ff3d91f4c8137af0af",
+    "genre": "Research record"
+  },
+  {
+    "id": "forkplan",
+    "type": "document",
+    "title": "TILTFORK. Protocol for two or more passing tuples under unequal laws",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/8f78f387febc52f1f6e6b2d8221572a3e20bc0b5/shared_board/chatgpt/circuit_v2/TILTFORK.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Study plan, commit 8f78f387febc52f1f6e6b2d8221572a3e20bc0b5",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "8f78f387febc52f1f6e6b2d8221572a3e20bc0b5",
+    "genre": "Research record"
+  },
+  {
+    "id": "forkpr",
+    "type": "document",
+    "title": "TILTFORK. Sharp factor under the count constraint for arbitrary product laws",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/53660d76f5e34bdaac088e59b7fa9407ee2cc070/shared_board/chatgpt/circuit_v2/TILTFORK_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Derivation, commit 53660d76f5e34bdaac088e59b7fa9407ee2cc070",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "53660d76f5e34bdaac088e59b7fa9407ee2cc070",
+    "genre": "Research record"
+  },
+  {
+    "id": "forkans",
+    "type": "document",
+    "title": "TILTFORK. Score, elimination and crossing comparisons",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/53660d76f5e34bdaac088e59b7fa9407ee2cc070/shared_board/chatgpt/circuit_v2/TILTFORK.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Measurements, commit 53660d76f5e34bdaac088e59b7fa9407ee2cc070",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "53660d76f5e34bdaac088e59b7fa9407ee2cc070",
+    "genre": "Research record"
+  },
+  {
+    "id": "edgeplan",
+    "type": "document",
+    "title": "TILTEDGE. Edge transition and two-element link predictions",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/53660d76f5e34bdaac088e59b7fa9407ee2cc070/shared_board/chatgpt/circuit_v2/TILTEDGE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Study plan, commit 53660d76f5e34bdaac088e59b7fa9407ee2cc070",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "53660d76f5e34bdaac088e59b7fa9407ee2cc070",
+    "genre": "Research record"
+  },
+  {
+    "id": "edgepr",
+    "type": "document",
+    "title": "TILTEDGE. Exact constants on pairs and a two-element calculation in higher rank",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/1bad7070a7db7357cd3ae0f604ebb263ca6e3a19/shared_board/chatgpt/circuit_v2/TILTEDGE_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Derivation, commit 1bad7070a7db7357cd3ae0f604ebb263ca6e3a19",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "1bad7070a7db7357cd3ae0f604ebb263ca6e3a19",
+    "genre": "Research record"
+  },
+  {
+    "id": "edgeans",
+    "type": "document",
+    "title": "TILTEDGE. Finite edge tests and link calculations",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/1bad7070a7db7357cd3ae0f604ebb263ca6e3a19/shared_board/chatgpt/circuit_v2/TILTEDGE.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Measurements, commit 1bad7070a7db7357cd3ae0f604ebb263ca6e3a19",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "1bad7070a7db7357cd3ae0f604ebb263ca6e3a19",
+    "genre": "Research record"
+  },
+  {
+    "id": "sliceplan",
+    "type": "document",
+    "title": "TILTSUM. One-vertex prediction and the deletion charges",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/9316a0673687790653f11532f67fbc3fc6cbd456/shared_board/chatgpt/circuit_v2/TILTSUM.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Study plan, commit 9316a0673687790653f11532f67fbc3fc6cbd456",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "9316a0673687790653f11532f67fbc3fc6cbd456",
+    "genre": "Research record"
+  },
+  {
+    "id": "sliceproof",
+    "type": "document",
+    "title": "TILTSUM. Sharp reverse comparison for uniform subsets of any size",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/dc6f4e31276a9b7417cf08ee71bcedbcf9dee547/shared_board/chatgpt/circuit_v2/TILTSUM_PROOF.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Derivation, commit dc6f4e31276a9b7417cf08ee71bcedbcf9dee547",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "dc6f4e31276a9b7417cf08ee71bcedbcf9dee547",
+    "genre": "Research record"
+  },
+  {
+    "id": "slicecheck",
+    "type": "document",
+    "title": "TILTSUM. Counts, local charges and algebraic certificate",
+    "author": [
+      {
+        "literal": "Hybrid Circuit AI Research Archive"
+      }
+    ],
+    "URL": "https://github.com/Bosonoo/hybrid-circuit-ai/blob/dc6f4e31276a9b7417cf08ee71bcedbcf9dee547/shared_board/chatgpt/circuit_v2/TILTSUM.md",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "medium": "Measurements, commit dc6f4e31276a9b7417cf08ee71bcedbcf9dee547",
+    "publisher": "Bosonoo/hybrid-circuit-ai",
+    "version": "dc6f4e31276a9b7417cf08ee71bcedbcf9dee547",
+    "genre": "Research record"
+  },
+  {
+    "id": "digraph",
+    "type": "article-journal",
+    "title": "Threshold Graph Limits and Random Threshold Graphs",
+    "author": [
+      {
+        "family": "Diaconis",
+        "given": "Persi"
+      },
+      {
+        "family": "Holmes",
+        "given": "Susan"
+      },
+      {
+        "family": "Janson",
+        "given": "Svante"
+      }
+    ],
+    "URL": "https://doi.org/10.1080/15427951.2008.10129166",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1080/15427951.2008.10129166",
+    "volume": "5",
+    "issue": "3",
+    "container-title": "Internet Mathematics",
+    "page": "267-320"
+  },
+  {
+    "id": "mmgs",
+    "type": "article-journal",
+    "title": "Nonnegative k-sums, fractional covers, and probability of small deviations",
+    "author": [
+      {
+        "family": "Alon",
+        "given": "Noga"
+      },
+      {
+        "family": "Huang",
+        "given": "Hao"
+      },
+      {
+        "family": "Sudakov",
+        "given": "Benny"
+      }
+    ],
+    "URL": "https://doi.org/10.1016/j.jctb.2011.12.002",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jctb.2011.12.002",
+    "volume": "102",
+    "issue": "3",
+    "container-title": "Journal of Combinatorial Theory, Series B",
+    "page": "784-796"
+  },
+  {
+    "id": "wenlev",
+    "type": "document",
+    "title": "Counting nonnegative k-sums: The Manickam–Miklós–Singhi conjecture and beyond",
+    "author": [
+      {
+        "family": "Wen",
+        "given": "Jie"
+      },
+      {
+        "family": "Lv",
+        "given": "Benjian"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2612.12625v2",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2612.12625v2",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "number": "2612.12625v2"
+  },
+  {
+    "id": "gwhy",
+    "type": "article-journal",
+    "title": "Exponential bounds for the hypergeometric distribution",
+    "author": [
+      {
+        "family": "Greene",
+        "given": "Evan"
+      },
+      {
+        "family": "Wellner",
+        "given": "Jon A."
+      }
+    ],
+    "URL": "https://doi.org/10.3150/15-bej800",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.3150/15-bej800",
+    "volume": "23",
+    "issue": "3",
+    "container-title": "Bernoulli",
+    "page": "1911-1950"
+  },
+  {
+    "id": "serf",
+    "type": "article-journal",
+    "title": "Concentration inequalities for sampling without replacement",
+    "author": [
+      {
+        "family": "Bardenet",
+        "given": "Rémi"
+      },
+      {
+        "family": "Maillard",
+        "given": "Odalric-Ambrym"
+      }
+    ],
+    "URL": "https://doi.org/10.3150/14-bej605",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.3150/14-bej605",
+    "volume": "21",
+    "issue": "3",
+    "container-title": "Bernoulli",
+    "page": "1361-1385"
+  },
+  {
+    "id": "hpois",
+    "type": "article-journal",
+    "title": "Bernstein-type exponential inequalities in survey sampling: Conditional Poisson sampling schemes",
+    "author": [
+      {
+        "family": "Bertail",
+        "given": "Patrice"
+      },
+      {
+        "family": "Clémençon",
+        "given": "Stephan"
+      }
+    ],
+    "URL": "https://doi.org/10.3150/18-bej1101",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.3150/18-bej1101",
+    "volume": "25",
+    "issue": "4B",
+    "container-title": "Bernoulli",
+    "page": "3527-3554"
+  },
+  {
+    "id": "iso",
+    "type": "article-journal",
+    "title": "An Approximate Vertex-Isoperimetric Inequality for r-sets",
+    "author": [
+      {
+        "family": "Christofides",
+        "given": "Demetres"
+      },
+      {
+        "family": "Ellis",
+        "given": "David"
+      },
+      {
+        "family": "Keevash",
+        "given": "Peter"
+      }
+    ],
+    "URL": "https://doi.org/10.37236/2458",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.37236/2458",
+    "volume": "20",
+    "issue": "4",
+    "container-title": "The Electronic Journal of Combinatorics",
+    "page": "P15"
+  },
+  {
+    "id": "shapo",
+    "type": "article-journal",
+    "title": "On a Problem by Shapozenko on Johnson Graphs",
+    "author": [
+      {
+        "family": "Diego",
+        "given": "Víctor"
+      },
+      {
+        "family": "Serra",
+        "given": "Oriol"
+      },
+      {
+        "family": "Vena",
+        "given": "Lluís"
+      }
+    ],
+    "URL": "https://doi.org/10.1007/s00373-018-1923-7",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1007/s00373-018-1923-7",
+    "volume": "34",
+    "issue": "5",
+    "container-title": "Graphs and Combinatorics",
+    "page": "947-964"
+  }
+]

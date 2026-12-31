@@ -1,0 +1,30 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 178" width="960" height="360">
+<title>Figure 2</title><desc>The intervention boundary. A diagnostic supplies one trace or changes a word in the question. Additional controls reset a field or the entire state. The comparison changes no reader weights.</desc>
+<text x="55" y="10" font-size="10" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">State after reply</text>
+<text x="223" y="10" font-size="10" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Question</text>
+<text x="368" y="10" font-size="10" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Prediction</text>
+<rect x="0" y="43" width="112" height="22" fill="#EEF1F3" stroke="none" stroke-width="1"/>
+<text x="56" y="57.1" font-size="9.6" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Other 28,069</text>
+<rect x="0" y="99" width="112" height="22" fill="#E0EFF5" stroke="none" stroke-width="1"/>
+<text x="56" y="113.1" font-size="9.6" text-anchor="middle" font-weight="bold" fill="#095D78" font-family="Calibri, Arial, sans-serif">Trace of 128</text>
+<line x1="115" y1="54" x2="164.1327" y2="69.1177" fill="none" stroke="#465D68" stroke-width="1.05"/>
+<path d="M167 70 L161.4565 71.0146 L162.9857 66.0445 Z" fill="#465D68" stroke="none" stroke-width="1"/>
+<line x1="115" y1="110" x2="164.165" y2="92.9813" fill="none" stroke="#095D78" stroke-width="1.05"/>
+<path d="M167 92 L163.1256 96.0925 L161.4246 91.1786 Z" fill="#095D78" stroke="none" stroke-width="1"/>
+<rect x="169" y="70" width="110" height="22" fill="#E0EFF5" stroke="none" stroke-width="1"/>
+<text x="224" y="84.1" font-size="9.6" text-anchor="middle" font-weight="bold" fill="#095D78" font-family="Calibri, Arial, sans-serif">Reader</text>
+<text x="192" y="42" font-size="9.35" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">there</text>
+<text x="250" y="42" font-size="9.35" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">or  D</text>
+<line x1="223" y1="49" x2="223" y2="64" fill="none" stroke="#465D68" stroke-width="1.05"/>
+<path d="M223 67 L220.4 62 L225.6 62 Z" fill="#465D68" stroke="none" stroke-width="1"/>
+<line x1="282" y1="81" x2="315" y2="81" fill="none" stroke="#465D68" stroke-width="1.05"/>
+<path d="M318 81 L313 83.6 L313 78.4 Z" fill="#465D68" stroke="none" stroke-width="1"/>
+<rect x="320" y="70" width="148.2756" height="22" fill="#EEF1F3" stroke="none" stroke-width="1"/>
+<text x="394.1378" y="84.1" font-size="9.6" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Letter + stop</text>
+<line x1="55" y1="147" x2="55" y2="127" fill="none" stroke="#095D78" stroke-width="1.05"/>
+<path d="M55 124 L57.6 129 L52.4 129 Z" fill="#095D78" stroke="none" stroke-width="1"/>
+<text x="55" y="163" font-size="9.35" text-anchor="middle" font-weight="bold" fill="#095D78" font-family="Calibri, Arial, sans-serif">One of 23 traces</text>
+<text x="168" y="127" font-size="10" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">During testing the reader stays fixed.</text>
+<text x="168" y="145" font-size="10" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Only the chosen channel varies.</text>
+<text x="168" y="163" font-size="10" text-anchor="start" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">The examiner sees every answer.</text>
+</svg>

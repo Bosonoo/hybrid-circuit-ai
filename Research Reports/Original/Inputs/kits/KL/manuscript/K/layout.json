@@ -1,0 +1,155 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 349,
+   "remaining": 49.6
+  },
+  {
+   "page": 2,
+   "section": "1   The question",
+   "words": 263,
+   "remaining": 96.7
+  },
+  {
+   "page": 3,
+   "section": "2   Experimental design",
+   "words": 334,
+   "remaining": 104.4
+  },
+  {
+   "page": 4,
+   "section": "2   Recurrent computation",
+   "words": 281,
+   "remaining": 98.6
+  },
+  {
+   "page": 5,
+   "section": "3   Scoring",
+   "words": 211,
+   "remaining": 87.3
+  },
+  {
+   "page": 6,
+   "section": "3   Decision criteria",
+   "words": 369,
+   "remaining": 52.0
+  },
+  {
+   "page": 7,
+   "section": "4   Main result",
+   "words": 238,
+   "remaining": 77.6
+  },
+  {
+   "page": 8,
+   "section": "4   Source controls",
+   "words": 276,
+   "remaining": 95.6
+  },
+  {
+   "page": 9,
+   "section": "5   Common sources",
+   "words": 267,
+   "remaining": 94.3
+  },
+  {
+   "page": 10,
+   "section": "5   Uniform and average behavior",
+   "words": 254,
+   "remaining": 76.6
+  },
+  {
+   "page": 11,
+   "section": "5   Testing the quantifier",
+   "words": 279,
+   "remaining": 98.0
+  },
+  {
+   "page": 12,
+   "section": "6   Learning the rule",
+   "words": 121,
+   "remaining": 90.9
+  },
+  {
+   "page": 13,
+   "section": "6   The reserved test",
+   "words": 297,
+   "remaining": 89.5
+  },
+  {
+   "page": 14,
+   "section": "7   Context",
+   "words": 469,
+   "remaining": 42.5
+  },
+  {
+   "page": 15,
+   "section": "8   Interpretation and reproduction",
+   "words": 393,
+   "remaining": 91.9
+  },
+  {
+   "page": 16,
+   "section": "References    1–13",
+   "words": 4,
+   "remaining": 36.1
+  },
+  {
+   "page": 17,
+   "section": "References    14–25",
+   "words": 5,
+   "remaining": 19.2
+  },
+  {
+   "page": 18,
+   "section": "References    26–37",
+   "words": 5,
+   "remaining": 32.4
+  }
+ ],
+ "references": {
+  "ker": 1,
+  "wiedemer": 2,
+  "power": 3,
+  "nanda": 4,
+  "grover": 5,
+  "seat": 6,
+  "grid": 7,
+  "ftplan": 8,
+  "adamw": 9,
+  "ftout": 10,
+  "ldproto": 11,
+  "bproto": 12,
+  "trproto": 13,
+  "fdproto": 14,
+  "prefixcost": 15,
+  "dechter": 16,
+  "werner": 17,
+  "liska": 18,
+  "baan": 19,
+  "fed": 20,
+  "geo": 21,
+  "theory": 22,
+  "ica": 23,
+  "yepatch": 24,
+  "illusion": 25,
+  "bucket": 26,
+  "zhang": 27,
+  "maennel": 28,
+  "benign": 29,
+  "doshi": 30,
+  "latent": 31,
+  "liuco": 32,
+  "varma": 33,
+  "song": 34,
+  "wanglr": 35,
+  "zhangcomp": 36,
+  "torch": 37
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

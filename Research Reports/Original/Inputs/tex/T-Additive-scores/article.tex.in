@@ -1,0 +1,1122 @@
+\begin{abstract}
+Observe only the winning label at each setting of three binary switches. We characterize the observations consistent with one affine score per label. Five minimal forbidden patterns suffice, including on incomplete data. Of the 4,140 partitions of the eight indexed settings, 2,674 are feasible. On any set of at most eight binary points in any dimension, feasibility is equivalent to repeatedly cutting off one entire class with a hyperplane. This equivalence fails on nine points. When many treatments share initial scores but have separate slopes, nine types of comparison between initial scores suffice, together with local feasibility and acyclicity. Twelve feasible partitions constrain the sizes of gaps as well as their order. A common exponential spacing meets every such constraint. We give two four-switch treatments that each permit the same strict order but cannot share initial scores. For $k\geq 3$ labels the sharp finite Helly bound is $k-1$ treatments. We supply independently checkable integer certificates. In a recurrent prediction experiment, only two of 360,180 observed sets of eight winners exclude additive scores. A second experiment with measured score differences shows why the converse inference about the actual scores would be misleading.
+\end{abstract}
+\begin{center}\small\itshape Exact verification files included.\end{center}
+
+{\small\noindent \textbf{Keywords}   Multiclass linear classification, discrete geometry, threshold functions, power diagrams, interventions, uniform approximation\par}
+
+\subsection*{An example}
+
+A model changes its answer after two quantities are replaced together. Either replacement alone leaves the answer unchanged. Scores 0 and $2x+2y-3$ already give this behavior. Which more elaborate patterns force us to abandon additive scores, even with the freedom to choose a separate scale of evidence for each answer? A complete answer for three switches requires obstructions involving up to four labels.
+
+\section{The observations}
+
+An intervention changes selected inputs to a decision. In many experiments it is inexpensive to store the identity of the answer, while the scores of all alternatives are unavailable or expensive to retain. Suppose we run every combination of three interventions and record one answer at each of the eight settings. We ask a feasibility question. Could the three changes have contributed independently to every score before taking a maximum?
+
+Let $X$ be a finite set in $\mathbb{R}^{d}$ and $C$ a nonempty finite set of labels. The observed label at $x$ is $y(x)$. Call the labeled sample \textbf{feasible} if real intercepts $b_{c}$ and slope vectors $a_{c}$ give
+
+\begin{equation}\label{eq:1}
+\begin{gathered}
+s_{c}(x)=b_{c}+a_{c}\cdot x,\qquad s_{y(x)}(x)>s_{c}(x)\quad \text{for all }\; c\ne y(x).
+\end{gathered}
+\end{equation}
+
+The scores may have arbitrary magnitude. One set of scores must explain all observations in a sample. Positive rescaling and the addition of one affine function to every score leave (1) unchanged. We make no distributional assumptions about the labels.
+
+\subsection*{What additivity means here}
+
+On binary inputs, any sum of functions of individual inputs and a constant is affine. Thus (1) already allows an arbitrary contribution from each switch to each candidate. Neither a choice of units for the original hidden state nor an algorithm for calculating a slope is necessary. A three-way interaction in the emitted label is entirely possible under (1).
+
+When all candidates have observed scores, additivity of the recorded numbers is a different target. A common nonlinear offset can change all scores while preserving their differences. A change of scale at one setting can change differences while preserving all the comparisons. Throughout this article the data available for a claim are stated explicitly.
+
+\subsection*{Strict choices}
+
+For a finite sample with any comparisons, strict feasibility gives a positive minimum winning margin. Rescaling makes it at least one. We do not infer strict comparisons from ties. The use of distinct arbitrary tie breakers at different settings would make the all-zero score vector compatible with any data. A single fixed priority rule for ties is harmless on a finite sample because it can be implemented by a sufficiently small, constant perturbation of the intercepts.
+
+\subsection{Main results}
+
+A switch setting is written as an integer mask. For three bits its value is $x_{1}+2x_{2}+4x_{3}$. A word lists winners on masks 0 through 7, so its second character belongs to the setting in which just the first switch is active. Names can be changed consistently across a word.
+
+\textbf{Theorem 1.} On any subset of the three-cube, infeasibility is equivalent to the occurrence of one of five restrictions in Table 1 up to cube symmetries and distinct renamings. The minimum number of answers to change equals the minimum size of a set meeting every occurrence. Two-label tests miss 126 infeasible partitions of the full cube.
+
+\textbf{Theorem 2.} On at most eight distinct binary points, with any number of coordinates and labels, (1) is equivalent to successive strict separation of entire classes. Nine points in four coordinates suffice for a counterexample. The sample size bound is independent of the dimension.
+
+\textbf{Theorem 3.} For a finite collection of three-switch treatments with independent slopes and a common vector of intercepts, feasibility is equivalent to agreement on the winner at zero, feasibility one treatment at a time, and absence of a directed cycle in an explicit comparison graph. The graph has one vertex per label. Table 4 gives the nine rules besides comparisons involving the initial winner. Table 5 characterizes the additional constraints when the numerical intercepts themselves are prescribed.
+
+\textbf{Theorem 4.} With four switches and three labels there are two treatments which, separately, admit the same complete strict ranking at zero but cannot be realized with the same intercepts. For any fixed number of switches at least two and any $k\geq 3$ labels, a jointly impossible finite family with a common initial winner has a jointly impossible subfamily of size at most $k-1$. This bound is attained. From four switches onward, it is attained even among families whose individual members admit the same strict ranking.
+
+\subsection*{Proof structure}
+
+Theorems 1–3 use finite certificates whose coverage and arithmetic can be checked without generating them. Theorem 4 has a direct proof. The empirical studies at the end illustrate the distinction between the existence of suitable scores and the behavior of a particular circuit. They play no role in proving the theorems.
+
+\section{What is already known}
+
+\subsection*{Linear scores and several notions of separation}
+
+The multiclass margin constraints underlying (1) are standard \cite{cram,benn,hp}. With a constant coordinate appended, positive margin in this sense corresponds to the weak linear separation of Beygelzimer et al. \cite{band} (Definition 1) after normalization on finite nonempty data. Here “weak” names a class of models. Each required victory is strict. Asking for a single test per label that separates it from all others at once is more restrictive. Allowing an unrelated test for each pair of labels is less restrictive.
+
+In particular a separable partition in the sense of Alon and Onn \cite{alon} has disjoint convex hulls for every two parts. Differences of class scores give such separators. The requirement that differences come from common scores matters. In a cycle, the pairwise differences must sum to zero as functions. The three-class example in Table 1 has disjoint pairwise hulls and admits no such common scores.
+
+The Euclidean interpretation uses weighted squared distances. Set $p_{c}=a_{c}/2$ and $w_{c}=b_{c}+\Vert p_{c}\Vert ^{2}$. For every $x$,
+
+\begin{equation}\label{eq:2}
+\begin{gathered}
+\Vert x-p_{c}\Vert ^{2}-w_{c}=\Vert x\Vert ^{2}-s_{c}(x).
+\end{gathered}
+\end{equation}
+
+The same labels therefore minimize power distance. In the other direction, expanding the square gives affine scores with the common quadratic term removed. Determining whether an entire polyhedral subdivision is a power diagram \cite{power} asks for geometry beyond these finitely many winning points.
+
+\subsection*{Counting versus certifying}
+
+The number of classes in a training problem is often fixed, and class renamings then count as different classifiers. Here most counts concern partitions of indexed inputs, invariant under renaming. We also report the conversion to a fixed alphabet. Dividing further by input symmetries would change both the denominators and the meaning of the counts. Symmetry is used to shorten proofs, with the sizes of all relevant orbits recorded.
+
+\subsection{From global optimization to a finite list}
+
+Form a matrix with one row per class. Given an assignment of observations to labels, each row contains the sum of the augmented vectors $(1,x)$ assigned to that class. The inner product with the array of coefficient vectors is the sum of the assigned scores. This viewpoint links the question to partition polytopes \cite{shape}. The set of assignments we consider has no restriction on class sizes and even permits empty classes.
+
+For clarity, the assignment is feasible exactly when it uniquely maximizes such an inner product over all assignments for some coefficient array. Indeed an improvement or a tie at a single point would defeat uniqueness. Conversely, strict pointwise wins beat every different assignment. In convex hull language the corresponding matrix must be an exposed vertex among assignment sums \textbf{and must have a unique assignment preimage}. Checking the second condition alone would leave fractional alternatives unchecked.
+
+For two labels, the obstructions below take the classical form of a failure of asummability. Distinct multisets of opposite verdicts have equal size and equal coordinate sums. The use of repeated points is essential. For background on threshold functions, weighted games and trades see Freixas, Freixas and Kurz \cite{frey} and their related preprint \cite{freyth}. We assign no priority to conserved sums or to linear programming tests of feasibility.
+
+\subsection*{Sequential discrimination}
+
+Ordering binary classifiers to distinguish classes is also established, including work on sequential discriminating trees \cite{liu}. Chen and Muñoz Ewald \cite{chen} (Definition 5) require each class to be separated from the remaining classes \textbf{and} representatives retained on earlier separating hyperplanes. Our deletion test drops removed classes altogether. Section 5 relates the definitions exactly after embedding into one more coordinate.
+
+\subsection*{Contribution relative to these results}
+
+We give a finite minimal list on the three-cube, a sharp sample-size bound for deletion, and an explicit test for simultaneous intercepts. Each goes beyond the statement that one can write down a linear program. Our searches across classification, threshold logic, discrete geometry and related formulations did not identify prior statements of these particular results. This is an assessment of the literature we could locate. It is not an exhaustive priority guarantee.
+
+\section{Five ways in which the winners can disagree}
+
+A pattern prescribes labels at some vertices and leaves the others free. A dot means no restriction, even on the reuse of the listed labels. We allow permutations and reflections of the three coordinates and injective renamings of the classes in a pattern. Mask indices stay in numerical order. A bit reflection replaces that bit by its complement at every vertex.
+
+\begin{table}[htbp]\centering
+\caption{The five minimal restrictions. Vertices can appear with multiplicity.}\label{tab:shape3}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}llllr@{}}\toprule
+\textbf{Pattern} & \textbf{Word} & \textbf{Before} & \textbf{After} & \textbf{Copies} \\\midrule
+Face & ABBA.... & 03 / 12 & 12 / 03 & 6 \\
+Central & AB....BA & 07 / 16 & 16 / 07 & 6 \\
+Triangle & ABB.B..A & 007 / 124 & 124 / 007 & 8 \\
+Three & ..ABBCCA & 27 / 34 / 56 & 36 / 25 / 47 & 24 \\
+Four & ABBCDACD & 05 / 12 / 36 / 47 & 14 / 03 / 27 / 56 & 6 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Each digit in the two middle lists denotes one vertex. The bars separate classes A, B, C and D in order. The last column counts different restrictions after cube symmetries and removal of duplicate class namings.\par
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/tproofs.pdf}
+\caption{Three forbidden labelings on masks 0 to 7. Open circles can take any label. The central pair of diagonals has the same midpoint. The last two panels need three and four labels, respectively.}\label{fig:tproofs}
+\end{figure}
+
+The first line is the XOR obstruction on one face. In the second line the face has been replaced by a rectangle through the cube center. Both are equality-of-midpoint arguments. The third line needs the weighted relation $2x(0)+x(7)=x(1)+x(2)+x(4)$, where $x(j)$ is the vector of bits of $j$. There are three vertices counted on either side. A square test alone misses it.
+
+The last two lines use more classes. For example, in line four the two original points of A are 2 and 7. Replacing them with 3 and 6 preserves A's sum. Replacements for B and C compensate simultaneously, using every displayed vertex once.
+
+\subsection{Why a forbidden pattern cannot occur}
+
+For a finite sample write $z_{i}=(1,x_{i})$ and $y_{i}=y(x_{i})$. A \textbf{trade} chooses nonnegative weights $\lambda _{ic}$ for assigning a point to a rival $c\ne y_{i}$, with at least one weight positive. To conserve the augmented sum of each class $r$ we require
+
+\begin{equation}\label{eq:3}
+\begin{gathered}
+\sum _{i:y_{i}=r} (\sum _{c\ne r} \lambda _{ic}) z_{i} = \sum _{i:y_{i}\ne r} \lambda _{ir} z_{i}.
+\end{gathered}
+\end{equation}
+
+Positive integers describe copies of a point. With rational data a real solution can also be represented by integers, by normalizing the sum of all weights to one, taking a rational vertex of the resulting polytope and clearing denominators.
+
+\textbf{Lemma 1.} A finite labeled sample satisfies (1) if and only if there is no trade. For necessity, multiply each victory by its weight. Equation (3) gives
+
+\begin{equation}\label{eq:4}
+\begin{gathered}
+\sum _{i,c\ne y_{i}} \lambda _{ic} [s_{y_{i}}(x_{i})-s_{c}(x_{i})]=0.
+\end{gathered}
+\end{equation}
+
+A positive sum of strictly positive margins cannot vanish. The two lists in each row of Table 1 satisfy (3), so this proves the negative half of Theorem 1.
+
+For sufficiency of the lemma, give the inequality at $(i,c)$ a row with $z_{i}$ in block $y_{i}$, $-z_{i}$ in block $c$ and zero elsewhere. If zero belongs to the convex hull of these rows, the coefficients of that convex combination form a trade. Otherwise a hyperplane strictly separates the finite hull from zero. Its normal, with sign chosen correctly, gives the required score coefficients. With no rows the claim is immediate. This is the usual theorem of alternatives for a finite linear system \cite{boyd}.
+
+\subsection*{A lattice formulation}
+
+Put net outflow from each class at each vertex in a matrix. Every row annihilates the augmented point configuration, every column sums to zero, and a positive entry in a column can occur only at its winner. For integer data the first two conditions give the relation lattice of a higher Lawrence configuration \cite{law}. The last condition connects that lattice to the labels.
+
+\subsection{Certifying that the list is complete}
+
+Label each vertex in order, naming the first label 0 and using the smallest unused integer whenever a new label appears. The next character is any of $0,\ldots ,1+M$, with $M$ the largest label already used. This generates exactly one word per partition. With $B_{0}=1$ the ordinary Bell recurrence gives
+
+\begin{equation}\label{eq:5}
+\begin{gathered}
+B_{n+1}=\sum _{j=0}^{n} C(n,j) B_{j},\qquad B_{8}=4,140.
+\end{gathered}
+\end{equation}
+
+Here $C(n,j)$ is the binomial coefficient. Choose the $j$ points outside the block containing the last point, then partition those $j$ points, to see (5). The verifier checks uniqueness, the growth restriction and the count, so an omission cannot hide behind a duplicate.
+
+\subsection*{Positive certificates}
+
+Use signed coordinates $t_{j}=2x_{j}-1$. For each word avoiding all five restrictions the file gives an order of its classes and one affine integer form $f_{j}$ per class. When the $j$th class is reached the form must be positive on it and negative on all classes later in the order. The checker directly verifies this and $1\leq |f_{j}(t)|\leq 8$ on all eight points. If $m$ classes are listed, give the $j$th class the score
+
+\begin{equation}\label{eq:6}
+\begin{gathered}
+S_{j}(t)=9^{m-j} f_{j}(t),\qquad j=1,\ldots ,m.
+\end{gathered}
+\end{equation}
+
+At one of its own points every earlier score is negative. Each later score is at most $8\cdot 9^{m-j-1}$ when there is a later label. Thus (6) wins strictly. The numerical bound eight applies to these particular witnesses. No search cut on coefficients is used to conclude infeasibility.
+
+\subsection*{Negative certificates}
+
+Starting with the five patterns apply all 48 cube symmetries. Forget class names but preserve which vertices must agree and which must differ. This yields the 50 distinct placements in Table 1. For every remaining word the checker verifies that at least one of the 50 occurs. It also checks all one-vertex deletions of every pattern for feasibility. A complete description of the finite verification appears in Appendix A and the certificate record \cite{cud,cua}.
+
+\subsection{Missing labels and minimum edits}
+
+\subsection*{Restrictions on only some vertices}
+
+Complete a partially labeled cube by giving each missing vertex a different new label. No forbidden pattern in Table 1 uses a label only once. Adding those singletons cannot create an occurrence. If the original partial labeling avoids the list, the completed word has a positive certificate. Remove the new scores. Any original label not observed can receive a sufficiently low constant score. Only the assigned vertices have to be correct.
+
+In the other direction a restriction of feasible data is feasible. More generally a missing binary point can always be assigned a fresh label while preserving earlier victories. The Hamming distance $d_{H}(x,v)$ from a fixed vertex is affine in $x$ on binary inputs. Give the new class the score
+
+\begin{equation}\label{eq:7}
+\begin{gathered}
+K-L d_{H}(x,v).
+\end{gathered}
+\end{equation}
+
+First make $K$ exceed all old scores at $v$. Choose $L$ so large that the new score loses at every other vertex. The argument also works simultaneously for several missing points. These facts complete the proof of the feasibility criterion for partial data. Minimality follows by deleting any one vertex of a listed pattern. Each of the 280 resulting restrictions, counting placements, has a feasible singleton completion.
+
+\subsection*{Repairing an inconsistent observation set}
+
+Make a hypergraph on the observed vertices. A hyperedge is the full set of vertices of an occurrence of a forbidden pattern. If an observer changes some answers to get feasible data, the changed set must meet every hyperedge. Let $H$ be a smallest set doing so.
+
+Remove the constraints on $H$. The remaining labels now have a feasible realization by the partial-data argument. Take scores for the original alphabet, including any labels no longer present. Make a common sufficiently small perturbation of their intercepts, choosing a different increment for each class if necessary, to give unique winners everywhere. This is possible since a finite union of proper hyperplanes cannot cover an open ball. With just one class there are no ties to remove. Assign the new winners on $H$. At most $|H|$ labels have changed, proving equality with the lower bound. This establishes the edit claim in Theorem 1.
+
+\subsection{How restrictive is the test?}
+
+\begin{table}[htbp]\centering
+\caption{Partitions by used labels and minimum number of edits.}\label{tab:count3}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}crrrrrr@{}}\toprule
+\textbf{Labels} & \textbf{All} & \textbf{0} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{Missed} \\\midrule
+1 & 1 & 1 & 0 & 0 & 0 & 0 \\
+2 & 127 & 51 & 72 & 4 & 0 & 0 \\
+3 & 966 & 438 & 486 & 42 & 0 & 24 \\
+4 & 1,701 & 1,043 & 630 & 27 & 1 & 78 \\
+5 & 1,050 & 858 & 188 & 4 & 0 & 24 \\
+6 & 266 & 254 & 12 & 0 & 0 & 0 \\
+7 & 28 & 28 & 0 & 0 & 0 & 0 \\
+8 & 1 & 1 & 0 & 0 & 0 & 0 \\
+Total & 4,140 & 2,674 & 1,388 & 77 & 1 & 126 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Missed counts inadmissible partitions that pass every two-class comparison. It is a subset of the positive edit columns.\par
+\end{table}
+
+The worst case is the single partition into four differently labeled pairs of opposite vertices, written 01233210. Any two untouched pairs still have the cube center in both convex hulls. At least three edits are necessary, and the certificates show that three suffice. Two binary restrictions, each on just four specified vertices, therefore coexist with much larger obstructions in the same classification.
+
+\subsection*{With an alphabet of fixed size}
+
+Let $N_{r}$ be the entry in column 0 of Table 2 for $r$ used labels. If the available alphabet has size $k$, the number of feasible complete assignments to the indexed vertices is
+
+\begin{equation}\label{eq:8}
+\begin{gathered}
+L(k)=\sum _{r=1}^{\min(k,8)} N_{r} k!/(k-r)!.
+\end{gathered}
+\end{equation}
+
+For two, three, four and five possible labels this gives 104, 2,937, 36,160 and 255,425. For 23 labels it gives 76,518,043,097 of 78,310,985,281. Uniform independent winners on 23 labels would therefore fail in about 2.29\% of cases. That calculation is a combinatorial reference only. Real experiments repeat the same initial answer through multiple masks and use very different frequencies of labels.
+
+A partial observation can refute (1) with only four vertices. No three distinct binary vertices are collinear, and any three labels at them can be interpolated. Thus the smallest failure size is four. Overlap matters. Many forbidden occurrences may all be broken by changing a single vertex, while disjoint occurrences each force a separate edit.
+
+\section{Successive whole-class separation}
+
+Say a labeled sample admits \textbf{successive separation} if one can order its nonempty classes so that each class except the last is strictly separable by an affine test from the union of the later ones. Empty samples are allowed. For any finite sample this is sufficient for (1). Scale each nonfinal test to have a positive minimum absolute value on the remaining points, then give it enough priority over the bounded scores of later tests. Equivalently, start with zero for the last class and work backwards. At each step multiply the new test by a positive factor large enough to win its class. It loses at all later points, whose maximum score is at least zero.
+
+The converse has a surprisingly small obstruction. We first show why an obstruction on few points must have low dimension.
+
+\subsection*{A rank bound}
+
+Consider a feasible sample on which \textbf{no} whole class is strictly separable from the rest. Let $n$ be the number of points, $k\geq 2$ the number of nonempty classes and $d$ the affine dimension of the points. Then
+
+\begin{equation}\label{eq:9}
+\begin{gathered}
+k\geq 3,\qquad n\geq d+1+k.
+\end{gathered}
+\end{equation}
+
+Two scores give a separating difference, so $k\geq 3$. For each class $c$ the convex hull of its points meets the convex hull of the rest. Otherwise strict separation of disjoint compact convex sets gives a first cut. Write an intersection point as a convex combination in each hull. Subtract the coefficients of the second combination from the first, using all $n$ coordinates. The result is a vector $u^{c}$ with
+
+\begin{equation}\label{eq:10}
+\begin{gathered}
+\sum _{i} u_{i}^{c} z_{i}=0,\qquad u_{i}^{c}\leq 0\quad \text{whenever }\; y_{i}\ne c.
+\end{gathered}
+\end{equation}
+
+Let $p_{i}=s_{y_{i}}(x_{i})$. The vector of scores of class $c$ annihilates $u^{c}$. Every outside point with negative coefficient has a strictly higher winning score. At least one such point exists. Therefore
+
+\begin{equation}\label{eq:11}
+\begin{gathered}
+\sum _{i} u_{i}^{c} p_{i}=\sum _{i} u_{i}^{c} [p_{i}-s_{c}(x_{i})]<0.
+\end{gathered}
+\end{equation}
+
+\subsection{A dimension reduction with no loss}
+
+\textbf{Proof of (9), continued.} Suppose the $u^{c}$ satisfy a nontrivial dependence. Move the terms of negative sign to the right. Both sides are then nonnegative linear combinations, on disjoint sets of classes. At any position at least one side omits the class of that position. By (10) the common vector is therefore nonpositive at every position. Its coordinates sum to zero by the constant coordinate of $z_{i}$. So both sides are zero. This contradicts (11) on any nonempty side.
+
+These $k$ independent vectors belong to a null space of dimension $n-d-1$, proving (9). No part of this bound used binary coordinates. It is the next step that makes the eight-point theorem specific to binary data.
+
+\subsection*{Reducing a putative failure}
+
+Assume that successive separation fails on a feasible binary sample of at most eight points. Remove any available separable classes until stuck. If this procedure reached a final class, its sequence of choices would prove successive separation. The nonempty remaining sample is still feasible. Equation (9) now gives $d\leq 4$.
+
+Select a basis of the row space of the augmented data matrix, starting with the constant row and choosing the other $d$ rows among the original coordinates. Every omitted coordinate is an affine function of the selected ones on the sample. The projection onto the selected coordinates is injective on the sample, takes binary values and preserves the available affine tests in both directions. Thus all class comparisons and possible first cuts are unchanged.
+
+If $d\leq 3$, pad with zeros to obtain a subset of the three-cube. Its labels still satisfy (1), so they avoid Table 1. Complete the word with distinct singleton labels and take the order of cuts provided by the positive certificate. Restrict the order to original labels. There must have been a first cut after all.
+
+\subsection*{What remains}
+
+At $d=4$ there must be exactly eight points and three classes. A binary singleton always has a strict separator by (7). The only possible class sizes are consequently $(2,2,4)$ and $(2,3,3)$. This leaves a second, finite certificate problem.
+
+\subsection{Excluding the last eight-point cases}
+
+There are 12,870 eight-point supports in the four-cube. Permute the four coordinates and complement any subset. The resulting group of 384 maps gives 74 orbits of supports. The certificate lists a representative of each. The checker forms all translates, verifies the listed orbit sizes, rejects overlap and checks the combined cardinality.
+
+On a fixed support there are 210 partitions of type $(2,2,4)$ and 280 of type $(2,3,3)$. For example the first count is obtained by choosing four vertices and partitioning the remaining four into two unordered pairs. For the second choose a pair, then split the remaining six into two unordered triples. Label names play no role.
+
+\subsection*{The 36,260 representative tests}
+
+For each representative and each partition the checker requires one of two witnesses. It can find a single strict affine separator that cuts off one of the three classes. If it does, the sample cannot be stuck. Alternatively there is an integer matrix $M$ with three rows, one per class, and eight columns, one per point. It fulfills
+
+\begin{equation}\label{eq:12}
+\begin{gathered}
+\sum _{i} M_{ci} z_{i}=0,\quad \sum _{c} M_{ci}=0,\quad M_{ci}\leq 0\quad \text{if }\; c\ne y_{i}.
+\end{gathered}
+\end{equation}
+
+A nonzero matrix of this form describes a trade. Transfer $-M_{ci}$ copies of point $i$ to each outside class with a negative entry. The column condition accounts for all copies given up by the observed class. Lemma 1 rules out feasibility.
+
+The supplied records use 3,013 trade matrices. The other 33,247 cases have a first cut. Expanding by orbit sizes gives 5,824,072 first cuts, 327,092 two-class trades and 155,136 three-class trades, a total of 6,306,300 cases. These are certificate types. An infeasible sample may also have a first cut. We need no claim that the finite bank of candidate cuts finds every available cut.
+
+Thus the last possible stuck configuration is excluded. The argument shows something slightly stronger algorithmically. For a feasible binary input of this size any sequence that keeps deleting available whole classes must finish. A poor order of successful cuts cannot cause a later impasse.
+
+\subsection{Nine points are enough}
+
+Take four bits $a,b,c,d$, in order from least to most significant. For the nine points below use the same three affine scores throughout.
+
+\begin{equation}\label{eq:13}
+\begin{gathered}
+s_{A}=0,\quad s_{B}=1+10a-2b-8c-2d,\quad s_{C}=-1+6a+2b-10d.
+\end{gathered}
+\end{equation}
+
+\begin{table}[htbp]\centering
+\caption{An affine classifier with no first separable class.}\label{tab:nine3}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}rccccrrrc@{}}\toprule
+\textbf{Index} & \textbf{$a$} & \textbf{$b$} & \textbf{$c$} & \textbf{$d$} & \textbf{$s_{A}$} & \textbf{$s_{B}$} & \textbf{$s_{C}$} & \textbf{Winner} \\\midrule
+0 & 0 & 0 & 0 & 0 & 0 & 1 & \ensuremath{-}1 & B \\
+2 & 0 & 1 & 0 & 0 & 0 & \ensuremath{-}1 & 1 & C \\
+3 & 1 & 1 & 0 & 0 & 0 & 9 & 7 & B \\
+4 & 0 & 0 & 1 & 0 & 0 & \ensuremath{-}7 & \ensuremath{-}1 & A \\
+5 & 1 & 0 & 1 & 0 & 0 & 3 & 5 & C \\
+6 & 0 & 1 & 1 & 0 & 0 & \ensuremath{-}9 & 1 & C \\
+8 & 0 & 0 & 0 & 1 & 0 & \ensuremath{-}1 & \ensuremath{-}11 & A \\
+13 & 1 & 0 & 1 & 1 & 0 & 1 & \ensuremath{-}5 & B \\
+15 & 1 & 1 & 1 & 1 & 0 & \ensuremath{-}1 & \ensuremath{-}3 & A \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\end{table}
+
+Every row has a unique maximum. For each class there is a midpoint of two of its points which is also the midpoint of two outside points. The following three equalities list the within-class pair first.
+
+\begin{equation}\label{eq:14}
+\begin{gathered}
+x(4)+x(15)=x(6)+x(13)\qquad [A]
+\end{gathered}
+\end{equation}
+
+\begin{equation}\label{eq:15}
+\begin{gathered}
+x(0)+x(13)=x(5)+x(8)\qquad [B]
+\end{gathered}
+\end{equation}
+
+\begin{equation}\label{eq:16}
+\begin{gathered}
+x(2)+x(5)=x(3)+x(4)\qquad [C]
+\end{gathered}
+\end{equation}
+
+An affine test strictly positive on the left and strictly negative on the right of any one equality is impossible. No class can be removed first. Together with the preceding exclusion this proves Theorem 2.
+
+The three convex-hull intersections here do \textbf{not} amount to a trade. For instance, the first intersection combines two distinct outside classes. The coincidence of a midpoint for one class need not preserve sums for those other classes. Indeed the strict scores in Table 3 preclude a simultaneous conservation certificate.
+
+\section{Keeping a representative of a removed class}
+
+There are two natural ways to formulate a sequence of separations. Our version discards each separated class. In the version of Chen and Muñoz Ewald \cite{chen} one point on the current separating hyperplane is retained. At every later step the retained points must be opposite to the class being separated. The following observation makes the ambient dimension in this distinction explicit.
+
+\textbf{Proposition 1.} A finite sample admits successive separation precisely when its embedding $x\mapsto (x,0)$ in one more real dimension admits separation with retained representatives, with a strict gap on both sides of each nontrivial test.
+
+\textbf{Proof.} Restricting the first through penultimate tests of the second procedure to the original affine flat gives the first procedure. For the converse take any successful deletion order. At a nonfinal step let $f(x)$ be the affine test, positive on the class and negative on all later classes. Its linear part is nonzero. Suppose all retained representatives have height one in the new coordinate $t$. Use
+
+\begin{equation}\label{eq:17}
+\begin{gathered}
+F(x,t)=f(x)-K t.
+\end{gathered}
+\end{equation}
+
+Choose $K$ larger than the maximum of $f$ on the finitely many earlier representatives' projections. Then $F$ is strictly negative on each of them. At height one its zero set is nonempty because $f$ has nonzero linear part. Keep any representative there. The induction starts without any earlier representatives. At the final step use the plane $t=1/2$ with the lower side positive. This proves both implications.
+
+\subsection*{Why the extra direction matters}
+
+In one dimension take three consecutive points with three distinct labels. Successive deletion can begin at either end. In the procedure with representatives the first separator leaves a representative strictly between the end and the middle. Only the other end can now be cut off. Its separator leaves a second representative on the other side of the middle point. The middle is trapped at the final step. This example concerns general finite real data.
+
+If the original affine span is already proper in the ambient space, use one spare direction within that space. By affine changes of coordinates the same argument applies. The statement is about geometric feasibility. It does not address how a trained classifier would find the tests.
+
+\section{A common intercept for many treatments}
+
+Fix a finite label alphabet and a finite family of treatments indexed by $t$. Each treatment gives a full word of winners on the three-cube. Now require scores of the form
+
+\begin{equation}\label{eq:18}
+\begin{gathered}
+s_{tc}(x)=b_{c}+a_{tc}\cdot x.
+\end{gathered}
+\end{equation}
+
+Each column of slopes can change with the treatment. The intercepts must stay the same. In a model experiment, a treatment might supply one alternative source of information. At mask zero no part of that source has been substituted. We observe one alternative at a time, applied to any subset of the three locations. Mixtures of different alternatives in the same scored trial are outside (18).
+
+All words must have the same winner $R$ at zero. Subtract $b_{R}$ from all intercepts and write
+
+\begin{equation}\label{eq:19}
+\begin{gathered}
+g_{R}=0,\quad g_{c}=b_{R}-b_{c}>0\quad \text{for }\; c\ne R.
+\end{gathered}
+\end{equation}
+
+The question is whether all words can use the same positive gaps. One cannot in general choose an arbitrary feasible system for the first word and keep its gaps.
+
+\subsection*{A failure with just two switches}
+
+Let the two singleton masks have winner P and the double mask have another winner Q. Denote the difference of their two scores by $D=s_{P}-s_{Q}$. Affinity gives
+
+\begin{equation}\label{eq:20}
+\begin{gathered}
+b_{P}-b_{Q}=D(1)+D(2)-D(3)>0.
+\end{gathered}
+\end{equation}
+
+Here and below evaluating a function at an integer mask means evaluating at its bit vector. Consider words RPPQ and RQQP on the same three labels. Each is feasible. For example take $b_{R}=0$, $b_{P}=-1$, $b_{Q}=-2$ and singleton scores $(0,1,3/4)$ for both singletons in the first word. At mask 3 the scores are $(0,3,7/2)$. Exchange P and Q for the other word. Equation (20) demands opposite comparisons. Neither separating the words locally nor checking the common winner at zero detects the contradiction.
+
+\subsection{Which rankings do the data force?}
+
+Each rule below contributes one directed edge from a higher intercept to a lower one. Apply it wherever its non-dot positions match, under a permutation of the three coordinates and an injective renaming of the letters it uses. Do \textbf{not} flip bit values. Zero is distinguished. The zero-mask winner may itself appear in the matched positions.
+
+\begin{table}[htbp]\centering
+\caption{Comparisons of scores at the common vertex.}\label{tab:orders3}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}clccl@{}}\toprule
+\textbf{Rule} & \textbf{Mask word} & \textbf{Order} & \textbf{$q$} & \textbf{Sum of victories} \\\midrule
+1 & .AAB.... & A \textgreater{} B & 1 & 101 201 310 \\
+2 & .A....AB & A \textgreater{} B & 1 & 101 601 710 \\
+3 & .A.B.BA. & A \textgreater{} B & 1 & 101 101 310 510 601 \\
+4 & .AAB.B.C & A \textgreater{} C & 1 & 101 202 310 512 721 \\
+5 & .ACB.C.A & C \textgreater{} B & 1 & 101 221 310 520 702 \\
+6 & ...A.AAB & A \textgreater{} B & 1 & 301 501 601 710 710 \\
+7 & .AABB.C. & A \textgreater{} C & 1 & 101 202 310 412 621 \\
+8 & .AABDBCD & A \textgreater{} C & 1 & 101 202 310 432 513 623 731 \\
+9 & .AA.A..B & A \textgreater{} B & 2 & 101 201 401 710 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright The three digits in each term denote mask, winner and rival. Here 0, 1, 2 and 3 in label positions mean A, B, C and D. The names are local to the rule. The sum equals $q$ times the positive intercept difference.\par
+\end{table}
+
+For example, rule 1 says A wins at masks 1 and 2 and B wins at 3. Add A's victories over B at 1 and 2 to B's victory over A at 3. Their slopes cancel and we get (20). For rule 9, A wins on all three singletons and B on the triple. The sum is $2(b_{A}-b_{B})$. The other seven sums cancel slopes as well, sometimes using additional labels.
+
+\subsection*{Using the graph}
+
+Add edges $R\to c$ for all $c\ne R$. Insert the rule edges from every treatment. A directed cycle is impossible since it would demand a positive sum of strictly decreasing differences around a closed loop. The more surprising point is that a cycle is the only remaining obstruction once each word is feasible and the zero-mask winners agree.
+
+The proof must address two questions. Which gap vectors work for one word? And why should the numerical restrictions for different words ever be compatible without explicitly solving for all the gaps at once?
+
+\subsection{Projection onto a given set of intercepts}
+
+Within one treatment ignore absent labels for now. Number the observed labels in order of first occurrence, with 0 the root. Use the lexicographically first such word attainable by permuting the three bits and numbering again. Call it the representative. The 2,674 feasible indexed words have 557 representatives. Only the six bit permutations fix zero. No other input symmetry is taken in this count.
+
+\textbf{Lemma 2.} For a feasible representative and specified starting scores, the strict comparisons from Table 4 and the strict victories of the root at zero are necessary and sufficient for a lift to (18), with the following four exceptions. In an exception add its one displayed inequality before testing sufficiency.
+
+\begin{table}[htbp]\centering
+\caption{All exceptions, up to permuting the three switches and label names.}\label{tab:extra3}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lllc@{}}\toprule
+\textbf{Word} & \textbf{Gap order on losers} & \textbf{Additional inequality} & \textbf{Excluded} \\\midrule
+00011231 & None & $g_{1}<g_{2}+g_{3}$ & 100 \\
+00011234 & 1\textless{}4 & $g_{1}<g_{2}+g_{3}$ & 1001 \\
+01122342 & 1\textless{}2, 1\textless{}3, 1\textless{}4 & $g_{1}+g_{2}<g_{3}+g_{4}$ & 0100 \\
+01122345 & 1\textless{}2, 1\textless{}3, 1\textless{}4, 1\textless{}5, 2\textless{}5 & $g_{1}+g_{2}<g_{3}+g_{4}$ & 01001 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Index order in column two abbreviates gap comparisons. The last column gives the unique binary indicator of a nonempty upper set violating the weak extra inequality. The root coordinate is omitted.\par
+\end{table}
+
+Each row has three distinct indexed words under the permutations. The extra inequalities have a common explanation. Suppose that at masks 1 through 6 the winners are A, A, B, B, C, D, respectively. Write $m(j,U,V)$ for the difference of the two scores at mask $j$, with $U$ the winner. Add the seven margins
+
+\begin{equation}\label{eq:21}
+\begin{gathered}
+m(1,A,C),\,m(2,A,D),\,m(3,B,A),\,m(4,B,C),\,m(4,B,D),\,m(5,C,B),\,m(6,D,B).
+\end{gathered}
+\end{equation}
+
+The slopes vanish and the remaining quantity is
+
+\begin{equation}\label{eq:22}
+\begin{gathered}
+b_{A}+b_{B}-b_{C}-b_{D}>0.
+\end{gathered}
+\end{equation}
+
+In the first two rows A is 0, the root, and B is 1. In the last two rows A is 1 and B is 2. Substitution gives exactly the extra inequalities. This proves necessity. The mask-7 label affects the order constraints but does not enter this sum.
+
+\subsection{A ranking can hide a forbidden gap}
+
+For word 00011231 no order between the three losers is required. Yet the numerical gaps must satisfy $g_{1}<g_{2}+g_{3}$. Scaling all three by a common positive factor does not affect the question. Normalize their sum to one.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/tthree.pdf}
+\caption{Gaps for 00011231 on the triangle where $g_{1}+g_{2}+g_{3}=1$. The omitted indicator is at the top. Circles show the four normalized weak rays. Both diamonds have $g_{1}>g_{3}>g_{2}$. Only the lower diamond lies in the allowed open region.}\label{fig:tthree}
+\end{figure}
+
+The four boundary directions are $(0,1,0)$, $(0,0,1)$, $(1,1,0)$ and $(1,0,1)$ before normalization. They will generate weak scores. A strict solution is still needed to get actual strict winners.
+
+\subsection*{An explicit lift}
+
+For the strict gaps $(3,5,5)$ put score 0 identically zero and use
+
+\begin{equation}\label{eq:23}
+\begin{gathered}
+s_{1}=-3+2a+2b+4c,\quad s_{2}=-5+4a+5c,\quad s_{3}=-5+4b+5c.
+\end{gathered}
+\end{equation}
+
+The bits $a,b,c$ have weights 1, 2 and 4. At 3 and 4 score 1 wins by one or more, at 5 score 2 wins and at 6 score 3 wins. At 7 score 1 wins again. The zero-setting and both first singleton settings 1 and 2 give the root. Direct substitution reproduces the representative.
+
+The weak scores at a boundary direction may tie. For example at $(1,0,1)$ take $s_{0}=0$, $s_{1}=-1+b+c$, $s_{2}=0$ and $s_{3}=-1+b+c$. To make mask 5 work one must check all four scores at that vertex. Ties involving a third or fourth label are precisely why we verify full tables even at boundary directions.
+
+\subsection{Proof of the projection lemma}
+
+For every representative the certificate gives a strict solution $S$ for one interior gap vector $h$. It also gives solutions with weak victories on generating directions of a closed cone. We explain why this finite information determines the exact open set of admissible gaps, even for irrational data and very small margins.
+
+\subsection*{Reducing to weak directions}
+
+Let $g$ satisfy all the strict inequalities claimed for the representative, including positivity on the losing coordinates. There are finitely many inequalities and they are homogeneous. Choose $\delta >0$ small enough that
+
+\begin{equation}\label{eq:24}
+\begin{gathered}
+g'=g-\delta h
+\end{gathered}
+\end{equation}
+
+satisfies all the corresponding weak inequalities. Explicitly, for each required linear form $L$ one can take $\delta \leq L(g)/L(h)$ and then minimize these finitely many positive bounds. For a constant word with no losers simply use its one score. In all other cases finding weak scores for $g'$ suffices. Add $\delta S$ to those scores. Every required comparison becomes strict and the desired intercept gaps are restored.
+
+\subsection*{When there is no additional inequality}
+
+Let the distinct positive entries of $g'$ be $t_{1}<\ldots <t_{l}$, with $t_{0}=0$. Then
+
+\begin{equation}\label{eq:25}
+\begin{gathered}
+g'=\sum _{j=1}^{l} (t_{j}-t_{j-1}) 1_{U_{j}},\qquad U_{j}=\{c : g'_{c}\geq t_{j}\}.
+\end{gathered}
+\end{equation}
+
+The sets in (25) are upper sets in the partial order of gaps. If a gap is in the set and another must be at least as large, the latter is also in the set. Every nonempty upper set has a weak lift in the certificate for this word. Sum these lifts with the coefficients in (25). The zero vector lifts to zero scores. Weak victories are preserved by addition and nonnegative scaling.
+
+A weak lift of an indicator is supplied as a positive integer denominator and a vector of integer slopes for every active label. Assign the negative indicator as intercepts. Multiplying all intercepts by the denominator allows each weak comparison with the integer slopes to be checked without rounding. No assumption is needed that these are extreme rays or a smallest possible generating set.
+
+\subsection{The four exceptional cones}
+
+For the exceptional words the common reduction below completes the proof of Lemma 2. Use the remainder gaps after (24), dropping primes for readability. Use the variables
+
+\begin{equation}\label{eq:26}
+\begin{gathered}
+(x,y,z)=(g_{1},g_{2},g_{3})\qquad \text{for rows 1 and 2 }\;,
+\end{gathered}
+\end{equation}
+
+\begin{equation}\label{eq:27}
+\begin{gathered}
+(x,y,z)=(g_{2}-g_{1},g_{3}-g_{1},g_{4}-g_{1})\quad \text{for rows 3 and 4 }\;.
+\end{gathered}
+\end{equation}
+
+The other independent variables are as follows. Row 1 has none. Row 2 has $g_{4}-g_{1}$. Row 3 has $g_{1}$. Row 4 has $g_{1}$ and $g_{5}-g_{2}$. In the last row $g_{5}\geq g_{1}$ follows by transitivity. All the new variables are nonnegative. After this invertible linear change the only remaining condition is $x\leq y+z$.
+
+Put $r=\min(x,y)$ and $s=x-r$. Then $0\leq r\leq y$ and $0\leq s\leq z$. Use
+
+\begin{equation}\label{eq:28}
+\begin{gathered}
+(x,y,z)=r(1,1,0)+s(1,0,1)+(y-r)(0,1,0)+(z-s)(0,0,1).
+\end{gathered}
+\end{equation}
+
+Apply the inverse change of variables to these four rays and to the positive coordinate directions of any additional variables. Each image is binary. All have weak lifts, which the checker verifies directly. Combining them lifts any weak vector in this cone. The addition of the small strict solution finishes the proof.
+
+\subsection*{Necessity of a metric inequality}
+
+In each row the last column of Table 5 obeys all the weak order constraints but violates the extra inequality by one unit. Add a sufficiently small positive multiple of an interior vector to make all required comparisons strict while still violating that inequality. Adding a further generic perturbation if needed removes incidental equalities. Such gaps have no lift, even though their strict order alone will turn out to be attainable.
+
+Every two-label comparison absent from the transitive closure is dispensable. For a proposed missing relation $g_{i}<g_{j}$ the certificate includes a weak vector with $g_{i}>g_{j}$. Add just enough of a strict solution to make all required victories strict. The reversed comparison survives. This verifies the completeness of the pairwise information as well.
+
+\subsection{From separate solutions to common scores}
+
+\begin{table}[htbp]\centering
+\caption{Number of indexed feasible words by forced strict comparisons between losing labels. Transitive comparisons count.}\label{tab:grid3}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\textbf{Forced comparisons} & \textbf{0} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{Total} \\\midrule
+Only order & 1,737 & 667 & 201 & 41 & 13 & 3 & 2,662 \\
+Extra inequality & 3 & 3 & 0 & 3 & 0 & 3 & 12 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\end{table}
+
+\textbf{Proof of Theorem 3.} Suppose all local words are feasible and the combined directed graph is acyclic. Give the root rank zero and give every loser an integer rank $r(c)$ strictly increasing along each edge, for instance the length of a longest path from the root. Define the common intercepts before translating by the root value by
+
+\begin{equation}\label{eq:29}
+\begin{gathered}
+b_{c}=2^{-r(c)}.
+\end{gathered}
+\end{equation}
+
+Each required comparison is strict. For either of the first two exceptional words the positive term $b_{0}$ in $b_{0}+b_{1}>b_{2}+b_{3}$ is at least twice each term on the right. The second positive term is strictly positive. For either of the other words $b_{1}$ is at least twice each of $b_{3}$ and $b_{4}$, so $b_{1}+b_{2}>b_{3}+b_{4}$ follows. Here labels are numbered locally within each representative. Every exceptional constraint holds simultaneously.
+
+Apply Lemma 2 on each treatment's active labels. For any absent label take its common intercept with zero slope. At zero the root beats it. To ensure the same at nonzero masks, add a large common multiple of $x_{1}+x_{2}+x_{3}$ to all the active scores of that treatment. This changes neither their gaps nor their relative order at any setting. Finiteness permits one large enough multiple. This proves sufficiency. Necessity was shown by the strict sums and the cycle argument.
+
+\subsection*{How many levels are needed?}
+
+In a feasible family the length in edges of a longest path from the root is the \textbf{minimum number of distinct losing intercepts}. The path forces that many. The construction (29) attains the bound. A prescribed strict order extending the graph also works, by using its consecutive ranks. No common numerical vector with prescribed spacings is implied. The recorded calculations and full score reconstructions are in \cite{onep,onea}.
+
+\section{Why four switches are different}
+
+Use labels R, P and Q numbered 0, 1 and 2. Set $u=b_{R}-b_{P}$ and $v=b_{R}-b_{Q}$. A fourth bit of weight eight gives masks 0 through 15. Consider the following two words in that order.
+
+\begin{equation}\label{eq:30}
+\begin{gathered}
+U=0210121212122222,\qquad D=0002221222122212.
+\end{gathered}
+\end{equation}
+
+\begin{table}[htbp]\centering
+\caption{Integer scores realizing both four-switch words with the same order.}\label{tab:four3}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lllrr@{}}\toprule
+\textbf{Scores} & \textbf{$R$} & \textbf{$Q$} & \textbf{$u$} & \textbf{$v$} \\\midrule
+U, strict & (4, 11, \ensuremath{-}5, \ensuremath{-}6, \ensuremath{-}7) & (\ensuremath{-}12, 28, \ensuremath{-}8, 11, 11) & 4 & 16 \\
+D, strict & (12, 4, \ensuremath{-}11, \ensuremath{-}14, \ensuremath{-}15) & (\ensuremath{-}4, 19, \ensuremath{-}8, 5, 5) & 12 & 16 \\
+Shared, weak & (1, 0, \ensuremath{-}1, \ensuremath{-}1, \ensuremath{-}1) & (\ensuremath{-}1, 2, \ensuremath{-}1, 1, 1) & 1 & 2 \\
+U, weak & (0, 0, 0, 0, 0) & (\ensuremath{-}1, 1, 0, 1, 0) & 0 & 1 \\
+D, weak & (1, 0, \ensuremath{-}1, 0, \ensuremath{-}1) & (0, 1, \ensuremath{-}1, 1, 0) & 1 & 1 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Score P is zero throughout. Coefficients give the intercept and weights on the four bits, with mask weights 1, 2, 4 and 8.\par
+\end{table}
+
+The first two rows exhibit strict scores with $b_{R}>b_{P}>b_{Q}$. For example, at mask 1 in U the three scores are 15, 0 and 16. In D they are 16, 0 and 15. These one-point differences are small but strict.
+
+\subsection*{A six-margin contradiction}
+
+In U add these six winning margins. The first argument gives the mask, the second the winner and the third the rival.
+
+\begin{equation}\label{eq:31}
+\begin{gathered}
+m(1,Q,R),\,m(2,P,R),\,m(3,R,Q),\,m(4,P,Q),\,m(8,P,Q),\,m(14,Q,P).
+\end{gathered}
+\end{equation}
+
+For R the slope coefficients are $-x(1)-x(2)+x(3)=0$. For P they are $x(2)+x(4)+x(8)-x(14)=0$. The Q coefficients then vanish as well. The intercept sum is $2b_{P}-b_{R}-b_{Q}=v-2u$, which must be positive. At the very same masks D gives all six reverse comparisons, so the same quantity must be negative. No common intercepts are possible, even if the common order is left unspecified.
+
+Only three labels were needed. With two labels every individually feasible treatment with the same root can be translated and scaled to use the same two intercepts. One treatment would give no compatibility problem. Thus (30) attains the smallest number of labels and treatments for this phenomenon.
+
+\subsection{The two exact gap intervals}
+
+In the sector $0<u<v$ the necessary inequalities just proved characterize each set of possible gaps exactly. This is useful when several of these treatments use overlapping sets of labels. The following calculation establishes sufficiency without a large table of lifts.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/tfour.pdf}
+\caption{Two feasible intervals with no common point. Set $v=1$ by scaling and restrict to the order $0<u<v$. The diamond on each line is a separate strict solution in Table 7. The midpoint is feasible only with ties.}\label{fig:tfour}
+\end{figure}
+
+Take the weak rows of Table 7. The common row with gaps $(1,2)$ satisfies the weak victories of both words. The rows with gaps $(0,1)$ and $(1,1)$ work for U and D respectively. Each fact is a direct check of 16 triples. For a desired pair of gaps subtract a sufficiently small positive multiple of the appropriate strict example, just as in (24). Call the remainder $(x,y)$.
+
+For U, $y\geq 2x$ and $x\geq 0$. For D, $2x\geq y\geq x\geq 0$. The two decompositions are
+
+\begin{equation}\label{eq:32}
+\begin{gathered}
+U\quad (x,y)=x(1,2)+(y-2x)(0,1),
+\end{gathered}
+\end{equation}
+
+\begin{equation}\label{eq:33}
+\begin{gathered}
+D\quad (x,y)=(y-x)(1,2)+(2x-y)(1,1).
+\end{gathered}
+\end{equation}
+
+The coefficients in the relevant line are nonnegative. Add the corresponding weak scores and restore the positive multiple of the strict example. All strict victories hold. Translating every score by minus the R function makes the root identically zero. All other unused labels can then have negative intercepts and zero slopes.
+
+The construction also works with more than four bits. Repeat the same winners in every slice of the new coordinates and give those coordinates zero slopes. Conversely any common scores in more dimensions would restrict to common scores on the first four bits. The obstruction does not disappear with additional switches.
+
+{\small\noindent The question and the proof were archived separately \cite{fourp,foura}. A random search using a more restricted sign test did not locate these witnesses. The argument above uses only the displayed scores and cancellations.\par}
+
+\subsection{How many treatments can be necessary?}
+
+Fix $d\geq 2$ switches and $k\geq 3$ labels. Consider only treatments with a common strict winner R at zero. We seek the least $h$ such that any finite family is feasible if every subfamily of at most $h$ is feasible.
+
+\subsection*{Upper bound}
+
+Translate the common root intercept to zero. The nonroot gaps are positive. Scale simultaneously so that
+
+\begin{equation}\label{eq:34}
+\begin{gathered}
+\sum _{c\ne R} g_{c}=1.
+\end{gathered}
+\end{equation}
+
+This normalization preserves all victories. For each treatment the inequalities in gaps and slopes are linear. Projection onto the normalized gaps gives a convex set in an affine space of dimension $k-2$. Strict inequalities are retained. By the finite Helly theorem \cite{helly}, if the intersection is empty, the intersection of some $k-1$ or fewer sets is already empty. One should not take closures. Table 7 shows how boundary ties could otherwise defeat the argument.
+
+\subsection*{A two-switch constraint}
+
+Use the word RPPQ on the first two bits and repeat on the remaining bits. Call this treatment H. In the notation of Section 7 it forces $v>u$ by (20). Conversely for any $0<u<v$ set $s_{R}=0$ and, with $a,b$ the first two bits, put
+
+\begin{equation}\label{eq:35}
+\begin{gathered}
+s_{P}=-u+(u+2\varepsilon )(a+b),\qquad s_{Q}=-v+(v+\varepsilon )(a+b),
+\end{gathered}
+\end{equation}
+
+where $0<3\varepsilon <v-u$. At singleton masks P beats Q by $\varepsilon $ and at the double mask Q beats P by $v-u-2\varepsilon $. All unused labels may stay constant below the root.
+
+\subsection*{Sharpness of the upper bound}
+
+Give the $n=k-1$ losing labels indices $0,\ldots ,n-1$ and take one H for each consecutive ordered pair, including the edge back to the start. The gaps would have to increase strictly around a cycle. Delete any edge and assign strictly increasing positive gaps along the remaining path. Equation (35) realizes every remaining treatment. Hence $h=k-1$ for all $d\geq 2$. This first family has an order contradiction which the graph itself detects.
+
+\subsection{A sharp family without an order contradiction}
+
+Let $d\geq 4$, $n=k-1$ and $m=\lfloor n/2\rfloor $. Along a directed cycle of the $n$ losing labels use $m$ treatments U, one H if $n$ is odd, then $m$ treatments D. Use P at position $i$ and Q at position $i+1$ in U and H. Reverse those positions for D. Indices are cyclic. All other nonroot labels are absent in that treatment.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/tring.pdf}
+\caption{Five losing labels. Each arrow gives a strict lower bound on the ratio of successive gaps. The product of the bounds is one. Individual solutions can all rank the gaps as 0, 1, 4, 2, 3 from smallest to largest. Indices here name losing labels, not the root.}\label{fig:tring}
+\end{figure}
+
+The inequalities require successive gap ratios $g_{i+1}/g_{i}$ strictly above 2, 1 and $1/2$ for U, H and D in turn. Their product would exceed one. Yet that product telescopes to one. After deleting any edge start the remaining path at gap one and choose successive factors 3, 2 and $3/4$ for U, H and D. These pairs of gaps belong to exactly the sectors in Sections 7.1 and 7.2, so all remaining treatments are feasible with those common gaps.
+
+To see why \textbf{each treatment separately} permits the same complete strict order, sort the labels by increasing $(\min(i,n-i),i)$. Let $r_{i}$ be the position starting from zero. On U edges the position increases, on D edges it decreases and on the optional H edge it increases. Give a U treatment gaps $3^{r_{i}}$ and any other treatment gaps $n+r_{i}$. The latter lie within a factor strictly below two of one another. Each individual requirement is met with the same ordering. The common solutions for proper subfamilies need not preserve this additional order.
+
+This proves Theorem 4. The proof works even for $n=2$, where U and the reversed D constraint give precisely the two incompatible words of (30).
+
+\section{What can an intervention establish?}
+
+Replacing part of a model's computation and observing its answer is common in mechanistic interpretability. Results can depend on the intervention and metric \cite{patch}. Causal abstraction asks for specified relations between low-level interventions and operations of a proposed high-level model \cite{theory}. A recent preprint on multiple mediators \cite{interact} shows how interactions enter a causal attribution even when the intervention targets one component. More generally, the size and even presence of an interaction can depend on the response scale \cite{wag}.
+
+We pose a narrower inverse problem. Given only strict winners, can \textbf{any} collection of scores without interaction terms explain these observations? Under three binary interventions Theorem 1 decides that problem exactly. It does not require a causal ordering among the sites. The interpretation of the switches in a trained system is a separate matter.
+
+\subsection*{Four levels of evidence}
+
+\textbf{A conjunction of successes.} Two interventions together restore two required answers but either alone fails. This can happen when the first switch alone restores the first answer and the second switch alone restores the second. It can also happen with one answer and additive scores, as in the opening example.
+
+\textbf{An impossible word.} A failure of the local criterion rules out every strictly affine score table on that sample. A shared-intercept contradiction rules out the stronger simultaneous account. Neither localizes responsible neurons or identifies which nonlinear operation matters.
+
+\textbf{Recorded scores.} The actual vector of outputs may be far from additive even if the winners have a simple explanation. With access to a measured pair of scores we can quantify how much their difference must change.
+
+\textbf{Unaided behavior.} Even a fully characterized response to substituting values says little by itself about whether the model can retrieve, select and use those values without help. All replacements below are examiner controls. They confer no ordinary success.
+
+The purpose of the experiments is to contrast these levels on the same examples. No individual observation in the empirical analysis is needed for Theorems 1–4.
+
+\subsection{A quantitative consequence of a trade}
+
+Suppose the observations include a positive lower bound $m_{ic}$ on the margin for every required victory. Let $Z$ range over arbitrary score tables consistent with those bounds and $S$ over the affine score tables on the same points. What is the smallest possible maximum entrywise discrepancy? This lower envelope over unknown actual scores is useful when only conservative margins have been retained.
+
+\textbf{Proposition 2.} If there are no trades the answer is zero. Otherwise it is
+
+\begin{equation}\label{eq:36}
+\begin{gathered}
+\min_{Z,S} \Vert Z-S\Vert _{\infty } = \max_{\lambda } (\sum _{i,c} \lambda _{ic}m_{ic}) / (2\sum _{i,c} \lambda _{ic}),
+\end{gathered}
+\end{equation}
+
+where $\lambda $ ranges over nonzero trades. These are exactly the constraints (3). This is a direct use of finite linear duality, included to specify the units of a certificate.
+
+\textbf{Proof.} If the maximum discrepancy is at most $\varepsilon $, every winning difference in $S$ is at least $m_{ic}-2\varepsilon $. Multiply by a trade. The left sides sum to zero, so $\varepsilon $ cannot be smaller than (36). Conversely, if an affine $S$ meets those reduced bounds, increase its winner entry at each point by $\varepsilon $ and decrease all rivals by $\varepsilon $ to get an admissible $Z$.
+
+For a given $\varepsilon $, the system of weak reduced bounds has a solution precisely if every nonnegative weighted sum of the left sides vanishing as a linear form has a nonpositive weighted sum of right sides. This is Farkas' alternative \cite{boyd}. The weights are just the trades or the zero vector. Normalize the nonzero weights to one in total. The feasible normalized set is compact, giving the maximum in (36). If it is empty, Lemma 1 supplies a strict affine solution which can be scaled to the original bounds.
+
+With a single common lower bound $m$, one impossible word certifies a discrepancy of at least $m/2$. Equality is attainable among score tables with just these bounds. It does not estimate the actual error of an unobserved model. In particular a test near numerical ties is a poor way of establishing a large effect.
+
+\section{Two applications to a trained predictor}
+
+We use two studies of a synthetic routing task, with their original learning outcomes and all control models retained. The first supplies an exhaustive set of alternative inputs \cite{twin}. The second changes both the underlying tables and the number of alternatives examined \cite{split}. The first test of affine winners was recorded after the overall results of the first study were known but before examination of the second cohort \cite{cud}. The shared-intercept analysis is a further diagnostic \cite{onep}. Neither is an independent replication of a predicted frequency of violations.
+
+\subsection*{Histories and targets}
+
+A table has 23 stations and 23 services. Random bijections relabel the station coordinates and the offsets of the services. A service adds its offset modulo 23 and the inverse station map returns a symbol. A first origin and service determine an intermediate station. A query about the second service either refers to the previous answer, repeats the intended station by name, or specifies the intermediate station of the opposite member of the pair. True destinations are used by the examiner.
+
+Within each pair, the intermediate stations differ, the second service agrees and hence the destinations differ. The larger panel pairs journeys sharing an initial station and second service. A further panel pairs leftover journeys sharing first and second services. Both use withheld cells of the same table. Histories share prompts and cells. We keep their actual multiplicities.
+
+\subsection*{Predictor}
+
+A two-layer recurrent model with 22,144 fixed coefficients produces the first answer. Each layer maintains 32 activity and 32 delay values. The model receives the origin, service and a request marker on its first three steps. A fourth step consumes its own emitted station. Another three steps present the next origin or reference, the second service and a request marker. At each question the choice is among 23 station scores with a fixed decision time. The test involves no natural-language decoding, external search or actuated device.
+
+The adapted predictors add 5,248 trainable coefficients including a 32-value write derived from the feedback symbol and the earlier marker. There are 27,392 coefficients in total. The last sending projection starts at zero. The Null control retains that zero contribution.
+
+\subsection{Three substitutions into a recurrent computation}
+
+Let $a$ be the actual first answer and $d$ a proposed donor letter. Let $e(a)$ denote the feedback embedding, $v(a)$ the resulting write, and $G(q)$ the learned map that modulates a held write at a token $q$. In these trials the earlier marker for a write is fixed. The contribution sent from that write is a linear projection $P$ after componentwise multiplication. Up to inputs that are unchanged by the treatment, the original feedback input is
+
+\begin{equation}\label{eq:37}
+\begin{gathered}
+e(a)+P[G(a)\odot v(a)].
+\end{gathered}
+\end{equation}
+
+Later, as the query tokens $q$ arrive, the additional term on each step is
+
+\begin{equation}\label{eq:38}
+\begin{gathered}
+P[G(q)\odot v(a)].
+\end{gathered}
+\end{equation}
+
+The sites are E for the direct embedding in (37), W for the \textbf{entire} second term of (37), and L for the held value used in (38). Their bit weights are 1, 2 and 4. When a bit is on replace $a$ by $d$ in just that contribution. Keep the real query tokens, the rest of the state at the intervention boundary and the transition rule fixed. Recompute all downstream states. E and W may disagree. L alone cannot undo what E and W have already caused.
+
+\subsection*{Training conditions}
+
+Named presents a stated second origin and Implied a reference. Agree mixes the two equally, with all stated origins confirming the first arrival. Vary changes eight of 32 rows per update by exchanging the second questions and their targets within four pairs of explicit requests. Each update preserves the multiset of second questions and their associated answers. During practice the feedback symbol is correct. At evaluation it is the model's own response, including an error.
+
+Each fitted course takes 4,096 Adam updates on a fixed set of 2,048 training pairs over 32 epochs. Training uses only the second answer loss. The first table uses five conditions including Null and three initializations. The next three tables use Null, Agree and Vary with three initializations each. The target of this article is the score geometry at those fixed endpoints. The treatment comparison requires the original controls and retention results as well.
+
+\subsection{How often can the choices refute additivity?}
+
+The first experiment has 348 histories per endpoint and 15 endpoints. For each history, three questions and 23 donors give 360,180 cubes. The second uses only the opposite partner's emitted answer. Its three tables have 294, 336 and 312 histories per endpoint respectively, each with nine endpoints, yielding 25,434 cubes. Each cube has eight recorded winners. A gap of $10^{-6}$ or less at the top would leave a setting unassigned. None occurred.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/tfinal.pdf}
+\caption{Winner cubes with exactly $j$ effective switches. The denominator in each row counts cubes with multiplicity, including the null comparison. The inset values are counts in order $j=0,1,2,3$.}\label{fig:tfinal}
+\end{figure}
+
+Only two cubes in the first experiment are impossible. Both are in start 3 of the larger panel. Both have the same pattern after renaming in order of appearance, 01110010. With station indices starting at zero the recorded winners are
+
+\begin{equation}\label{eq:39}
+\begin{gathered}
+(4,21,21,21,4,4,21,4),\qquad (6,0,0,0,6,6,0,6).
+\end{gathered}
+\end{equation}
+
+The first is Agree, history 21, redirected question, donor 7. The second is Vary, history 135, stated continuation, donor 20. Masks 0 and 7 share one label, 1 and 6 the other. This is the central obstruction. In each case one changed label suffices. Neither appears when the donor is restricted to the paired partner. In the second experiment no local obstruction occurs.
+
+\subsection*{Why report inactive switches?}
+
+A switch is effective if some edge in that direction has different winners at its ends. A cube with at most one effective switch is always feasible, regardless of the number of available labels. Of the first 360,180 cubes only 81,286 have at least two effective switches. Both failures have three. Conditioning on these counts is descriptive and was added after examining the data. No trial independence or binomial confidence interval is assumed.
+
+\subsection{One baseline for 23 replacements}
+
+For each first-study combination of model, history and question we now require a common score vector at mask zero and allow the three slopes of each label to vary with the donor. This groups 23 cubes together. The test has 15,660 groups. Within every group the unchanged decision at zero was identical for all donors. A donor equal to the originally emitted symbol preserved every winner in its own cube.
+
+\begin{table}[htbp]\centering
+\caption{How many baseline score levels were needed below the winner? All 23 donors for the same state and question are fitted at once.}\label{tab:echo3}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+\textbf{Course} & \textbf{Groups} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{Fail} \\\midrule
+Null & 3,132 & 3,132 & 0 & 0 & 0 \\
+Named & 3,132 & 2,675 & 455 & 2 & 0 \\
+Implied & 3,132 & 2,800 & 331 & 1 & 0 \\
+Agree & 3,132 & 2,753 & 377 & 1 & 1 \\
+Vary & 3,132 & 2,727 & 404 & 0 & 1 \\
+Total & 15,660 & 14,087 & 1,567 & 4 & 2 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\end{table}
+
+The two local failures remain. There are no further failures from intercept cycles. No treatment in this collection exhibits the exceptional inequalities in Table 5. Nonetheless, forcing the losing labels to share \textbf{one tied value} at baseline would falsely exclude 1,571 feasible groups. Four groups require three distinct levels below the winner. Direct reconstructions verify all competing scores, including scores of labels absent from an individual word.
+
+\subsection*{What was shared?}
+
+The common intercept is specific to a given model, recipient history and question. It need not agree across questions, even when they begin from the same recurrent state. The slopes of a label for one donor need not be related to its slopes for another donor. Equation (18) would permit effects of two different donors to be added algebraically at different sites. Such mixed observations were not part of these experiments. We make no prediction about them.
+
+One could constrain the slopes to be low rank across donors, or require the same relation in every case. These are strictly more demanding tests than the one performed here. Absence of a cycle is no evidence of a common trained mechanism across different recipients. The near absence of failures concerns this permissive model of choices.
+
+\subsection{When only the double intervention works}
+
+A pair is eligible when both original first choices and the three ordinary follow-up choices in each history are all correct. Intervene with the partner's emitted letter. A success requires that each reference answer change to the corresponding partner destination, while \textbf{both named questions in each history} still have the correct recipient answer. A failure at one of the six questions defeats the pair.
+
+\begin{table}[htbp]\centering
+\caption{Strict paired success on the larger panel. All starts included.}\label{tab:pair3}
+\small\sffamily\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}clrrrrrr@{}}\toprule
+\textbf{Tables} & \textbf{Course} & \textbf{Pairs} & \textbf{Eligible} & \textbf{E} & \textbf{L} & \textbf{EL} & \textbf{Only jointly} \\\midrule
+1 & Null & 405 & 159 & 145 & 0 & 145 & 0 \\
+1 & Named & 405 & 158 & 54 & 1 & 147 & 96 \\
+1 & Implied & 405 & 216 & 4 & 121 & 207 & 86 \\
+1 & Agree & 405 & 231 & 13 & 125 & 223 & 90 \\
+1 & Vary & 405 & 343 & 32 & 84 & 341 & 225 \\
+3 & Null & 1,044 & 278 & 221 & 0 & 221 & 0 \\
+3 & Agree & 1,044 & 472 & 46 & 155 & 454 & 261 \\
+3 & Vary & 1,044 & 776 & 136 & 173 & 754 & 448 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Only jointly counts EL successes that fail both E and L individually, with W unchanged. None of those pairs failed the local winner test on any of six associated cubes.\par
+\end{table}
+
+For example, Vary in the first experiment has 225 such double-only successes, split as 99, 90 and 36 across the three starts. The proposed single-intervention explanations fail at least one requirement each, possibly different requirements. Each double success is compatible with affine winners on every one of its six cubes. The same holds for the 448 double-only successes under Vary in the larger panel of the second study. Treating a conjunction across six decisions as if it were an individual model score would have obscured this distinction.
+
+The table concerns the larger panel of each experiment. For completeness the corresponding Vary counts on the smaller panels are 65 of 117 and 139 of 369. No answer in the table was furnished as a correct target to the predictor during its test. Interventions do furnish an alternative internal signal, so they must still be separated from ordinary test outcomes.
+
+\section{An observed score difference}
+
+In the second experiment we also know a particular margin on every mask of each reference question \cite{igg}. Call the correct destination for the partner's trip A, the correct destination for the recipient's trip B. These names come from the trips, even after a wrong first choice. Let $m_{v}$ be the observed score of A minus that of B at vertex $v$, expressed in millionths of a score unit. Measurements are rounded to the nearest integer after promoting binary32 scores to binary64 for subtraction.
+
+We compare three least possible uniform errors. Put $D=s_{A}-s_{B}$ and use the objective
+
+\begin{equation}\label{eq:40}
+\begin{gathered}
+\inf _{s} \max_{v} |m_{v}-D(v)|.
+\end{gathered}
+\end{equation}
+
+\textbf{Free.} Allow any affine $D$. Predictions at other labels are unused.
+
+\textbf{Sign.} Also require positive $D$ where A won and negative $D$ where B won. There is no sign restriction when someone else won.
+
+\textbf{Full.} Require a family of affine scores giving every actual winner while approximating the observed contrast. Include every other label that won at least once. Absent alternatives can have constant scores sufficiently far below the winners.
+
+\subsection*{Why an infimum?}
+
+For the last two problems replacing strict inequalities by weak ones gives the exact value of the infimum whenever at least one strict solution exists. Take a weak optimum and mix in an arbitrarily small positive fraction of that strict solution. All comparisons become strict while the achieved distance tends to the weak optimum. By Theorem 1 and the recorded tests, a strict system exists on every reference cube of the second study. We do not make this assumption about an arbitrary input.
+
+The full problem is still about a \textbf{single recorded difference}. It need not reconstruct any other difference of the actual score table. Requiring all 23 scores at all masks would be a different uniform approximation problem. The additional sign test and the simultaneous scores are specified in the follow-up analysis \cite{igu,iga}.
+
+\subsection{A format for independently checked optima}
+
+Use the matrix $X$ with one row $(1,x(v))$ for each of the eight vertices. A circuit of these rows is a minimally supported linear dependence \cite{matr}. Take its coefficients $h$ integral with greatest common divisor one, up to sign. There are 20 such dependencies. The twelve rectangles have total absolute coefficient four. The other eight are copies of the relation used in the triangle restriction in Table 1, of total absolute coefficient six.
+
+For Free the optimum is the classical dual formula
+
+\begin{equation}\label{eq:41}
+\begin{gathered}
+\max_{h} |\sum _{v} h_{v} m_{v}| / \sum _{v}|h_{v}|.
+\end{gathered}
+\end{equation}
+
+This belongs to the theory of best uniform approximation \cite{rivs}. In particular the use of finite weighted projection cycles, including a repeated coefficient of size two in dimension three, has a direct antecedent in Ismailov \cite{ism}. Recent work also treats best approximations by sums of one-variable functions on continuous domains under additional hypotheses \cite{aliev}. We do not claim the formula or the weighted dependency as discoveries.
+
+\subsection*{Interval proof and the Sign modification}
+
+For a proposed error $e$ take the product of the intervals $[m_{v}-e,m_{v}+e]$. For Sign intersect each relevant interval with its closed sign half-line. The measured signs are consistent. An affine vector lies in the box exactly when the minimum of $h\cdot z$ over the box is nonpositive for every oriented circuit. Indeed if the affine subspace misses the box, strict separation gives a separating normal orthogonal to the subspace. Such a vector decomposes into circuits conforming to its signs \cite{mull}. The box minimum adds under such decompositions. One circuit already separates.
+
+For Free the minimum is $h\cdot m-e\sum |h_{v}|$, giving (41). For Sign the contribution at a positive coefficient on an A victory, or a negative coefficient on a B victory, is clipped below at zero. Express the sum of maxima as the maximum over subsets of clipped terms to omit. Each remaining nonempty set gives a lower bound equal to its signed weighted sum divided by its total absolute weight. Maximize over those bounds, both orientations and zero. This gives exactly the Sign infimum.
+
+\subsection{When a third label changes the answer}
+
+It is tempting to discard alternatives other than the two defining the contrast. Consider the square with labels A, C, C, B, repeated unchanged on the second level of the last bit. Record differences 1, 9, \ensuremath{-}9, \ensuremath{-}1 between A and B. They already satisfy the affine identity on the square and the correct signs wherever A or B wins. Both Free and Sign have value zero.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/tdouble.pdf}
+\caption{A constructed contrast on a square, repeated at both values of the last switch. At the middle two masks another class wins. Enforcing those victories raises the best error from zero to four.}\label{fig:tdouble}
+\end{figure}
+
+Subtract the B score from all scores so B has score zero and A has score $D$. Write $F$ for the score of C. Weak winners require
+
+\begin{equation}\label{eq:42}
+\begin{gathered}
+F(0)\leq D(0),\quad F(3)\leq 0,\quad F(1)\geq D(1),\quad F(2)\geq 0.
+\end{gathered}
+\end{equation}
+
+Since $F(0)+F(3)=F(1)+F(2)$ these inequalities imply $D(0)\geq D(1)$. Hence the error is at least $(9-1)/2=4$. The weak scores in the figure attain that bound. To see that strict scores exist, take the vectors
+
+\begin{equation}\label{eq:43}
+\begin{gathered}
+D=(3,1,-1,-3),\qquad F=(2,1.5,0.25,-0.25).
+\end{gathered}
+\end{equation}
+
+Both satisfy the square identity. Their strict winners with B identically zero are exactly A, C, C, B. Mixing this system into the one in the figure proves that the strict infimum is four. Attaining four would require $D(0)=D(1)=5$, inconsistent with strict (42). In this example the infimum really is unattained.
+
+Thus a finite set of signed pair comparisons in the measured channel may substantially understate the error when all winning labels matter. The empirical question of whether this happened here has a separate answer.
+
+\subsection{Observed errors on the same cubes}
+
+\begin{table}[htbp]\centering
+\caption{Optimal uniform errors in the partner versus recipient margin.}\label{tab:survey3}
+\small\sffamily\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{lrbox}{\resultbox}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+\textbf{Course} & \textbf{Rows} & \textbf{Free \textgreater{} 0.5} & \textbf{Sign \textgreater{} Free} & \textbf{Full \textgreater{} Sign} \\\midrule
+Null & 2,826 & 0 & 0 & 0 \\
+Agree & 2,826 & 2,822 & 183 & 0 \\
+Vary & 2,826 & 2,822 & 123 & 0 \\
+\bottomrule\end{tabular}
+\end{lrbox}
+\fitresult\par
+\smallskip\normalfont\footnotesize\raggedright Errors are in millionths of one score unit. Only the first question of each three-question set has measured contrasts. Strict differences in the Sign column also exceeded one unit.\par
+\end{table}
+
+Every trained course allows an affine account of every observed set of winners in these rows. Yet more than 99\% of the recorded reference differences in each trained course require some departure from additivity beyond the final integer rounding. A rounding perturbation of at most 0.5 per entry changes the optimum distance to a fixed feasible set by at most 0.5. This also explains the one-unit check on the changes of two optima. It does not bound errors earlier in the floating-point computation.
+
+Requiring the observed signs is consequential on a minority of examples. Enforcing the full list of winners never raises the infimum further here. This remains true despite third labels winning at least once on 1,203 Agree and 1,412 Vary rows. The example on the preceding page shows why that equality should be measured.
+
+\subsection*{Scale of the discrepancy}
+
+On the 2,088 histories of the larger Vary panel, the sum of Full errors divided by the sum of within-history contrast ranges is 6.014\%, rounded to three decimals. This weights histories in proportion to their ranges. Constant, already feasible margins add nothing to either sum. Among the 708 histories belonging to successful paired EL interventions spoiled by extrapolating the full logits from E, L and the unchanged baseline, the analogous ratio is 8.348\%. This subset was selected for the reconstruction failure itself. The comparison is descriptive.
+
+The extrapolation is $z(1)+z(4)-z(0)$ for the vector of 23 actual logits. It tests one predicted vector for mask 5. The optimization in (40) instead fits a single scalar channel jointly on eight masks. One is an extrapolation error, the other a best approximation error. Neither can be inferred from the rate of impossible winner patterns.
+
+All 25,434 optimization results here were checked by feasible coefficient vectors and matching dual bounds on the rounded inputs. Appendix B describes the certificate convention.
+
+\section{What the observations support}
+
+\subsection*{A practical order of tests}
+
+For three binary interventions, a reader can check the 50 local placements first. Record which observations witness a contradiction and the smallest number of observations whose status would need to change. If the question involves a common baseline across treatments, keep the same label names at this step. Renaming independently and discarding the correspondence would lose the decisive information for a cycle. Apply the nine comparisons, include the root victories and check acyclicity.
+
+When baseline scores are actually known, use their observed spacings in Table 5 as well. When full numerical outputs are known at all settings, directly examine their mixed differences on square faces. For one real function $f$ the first change along one coordinate is constant in all other coordinates exactly when every such mixed difference vanishes. Summing the constant changes along paths from zero proves affinity. The same argument applies to a difference of class scores if that is the measured quantity.
+
+\subsection*{Limits}
+
+The weakest test permits an arbitrary affine function per candidate and separate slopes per alternative. In particular the bound in (8) becomes permissive as the alphabet grows. One new class per observed point always suffices on binary inputs. Repeated labels and overlapping interventions give the test its force. Sparse or designed observations require reporting precisely which comparisons could have failed.
+
+Strict victories and ordinary exact arithmetic underlie the mathematical statements. The two empirical contradictions rely on class identities and the archived threshold policy. The measured contrast results address an additional rounding step. None of these arguments recovers unobserved activations or infers causal necessity from a successful fit.
+
+\subsection*{Conclusion}
+
+The first three switches admit a small exact classification. Sharing the same starting scores introduces a directed ordering problem, but the freedom to choose numerical spacings is sufficient to resolve every remaining inequality once that ordering is consistent. One additional switch makes the sizes of score gaps decisive even for two treatments on just three labels. In the recurrent examples, a strong joint behavioral effect rarely coincides with a contradiction in the winners. When actual numerical margins are retained, the departure from additivity is clear in nearly every trained example. The distinction changes what evidence should be saved.
+
+\FloatBarrier\appendix
+\section{Reconstructing the certificates}
+
+\subsection{A short proof-checking procedure}
+
+To reconstruct the local theorem without trusting discovery code, enumerate all words in order of first occurrence. Assignments on indexed vertices do not require graph isomorphism software. For each word, follow the procedure below.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{1.}}Generate all mask permutations by choosing the image of zero and a permutation of the bit directions. Reflection is bitwise exclusive-or with the image of zero. Generate the restrictions by applying each permutation to the before column in Table 1, discarding repeated copies of a point within a label for matching. Preserve multiplicities for the check of (3).
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{2.}}At a placement require equality of the labels within each marked block and different labels across blocks. Allow any remaining labels. Collect the underlying sets of mask indices of every match. The supplied edit certificate is an eight-bit set. Check that it meets every match. For a nonempty set of size $r$ try all subsets of the cube of size $r-1$ and require that every such subset misses a match. A still smaller hitting set could be augmented to that size.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{3.}}Remove the claimed set. The file gives a list of classes in deletion order and a positive-side mask for each cut. The bank of cuts on three bits gives four signed integer coefficients each of absolute value at most two. Evaluate them at the signed coordinates on the whole cube. No zero is allowed. Check each required sign on the surviving labels. Verify (6) against every rival simultaneously.
+
+\par\noindent\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{\textbf{4.}}For each restriction in isolation give all free positions distinct singleton names. Check the word and every one-vertex deletion using the same catalog. The six placements of the face and six of the central restriction contribute 48 deletions, the triangles 40, the triples 144 and the four-class restrictions 48. This makes the minimality check explicit.
+
+A separator bank can be incomplete without affecting the proof. Every acceptance needs an actual witness, and every rejection an actual contradiction. Failing to find either would halt verification. We retain the generation programs so that other banks can be tested independently.
+
+\subsection{The higher-dimensional check}
+
+For the last case of Theorem 2 there are at most 16 different points. Encode a support by the set of its eight masks written in hexadecimal. The first two label rows of a trade matrix are stored as signed integers. Reconstruct the third as minus their sum. For all three rows verify the augmented sums in (12). Inspect each negative entry to ensure it is assigned to a losing class. Check that a positive entry appears only in a winning row and that the matrix is nonzero. Only the last two checks and the annihilation and column identities are needed for the contradiction.
+
+For a positive certificate a hyperplane on four signed coordinates has five coefficients, with absolute values bounded by four in this file. Evaluate them on all 16 vertices, retaining the positive-side bit set. Intersect that set with the support. Equality with any of the three blocks is a first cut. A text listing of all 6,306,300 expanded possibilities is unnecessary. Verification enumerates each representative's entire orbit and checks disjointness across representatives.
+
+\subsection{Checking the rooted projection}
+
+For each representative under the six bit permutations that preserve zero, write slopes first, three per label, then the nonroot gaps in numerical order. Check all comparisons of its strict witness with right side one. Each weak witness in (25) has its own positive integer denominator. Confirm its listed gaps and every weak comparison. No global numerical tolerance enters.
+
+The full certificate contains 557 strict witnesses, 5,958 nonzero weak lifts, 278 comparison certificates and four additional inequalities. For a claimed consequence form a linear combination of the original strict margins with nonnegative integer coefficients. Stored indices run by mask and then by rival in label order, omitting the winner and indexing from zero. All slopes cancel. The resulting intercept vector must be a positive multiple of the claimed functional. The explicit rules generate precisely the listed comparisons after transitive closure.
+
+The generator uses an integer implementation with index-based pivot choices, related to Bland's rule \cite{pivot}. One may add a common affine function to make slope variables nonnegative for its internal representation. The separate proof checker neither imports this optimizer nor assumes it succeeds on arbitrary inputs.
+
+\subsection{What changes with a different design?}
+
+\subsection*{Fewer switches}
+
+With one binary switch, any common vector with the proper winner at zero works. Assign scores at the second point freely and subtract the intercepts to obtain slopes. For two switches, call the two singleton score vectors $u,w$. At the double mask they determine the vector $u+w-b$.
+
+If the singleton winners coincide at P and the desired double winner Q differs, the order in (20) is necessary. For sufficiency, put P at zero on both singletons, Q at $-\varepsilon $ on both, and choose $2\varepsilon <b_{P}-b_{Q}$. All other labels can be put sufficiently low. If the three nonempty winners coincide, use that winner at zero score on both singletons and make all other scores very low.
+
+If the singleton winners differ, give each score zero at its own winning vertex. Give the desired double winner score $-1$ at each singleton it does not win. Every other label can be made arbitrarily negative at one or both singletons without sacrificing its required victories. This suffices with any prescribed starting scores giving the root its strict win. Thus any finite family on two switches also reduces to a graph, now with just the comparison (20).
+
+\subsection*{Partial treatment words}
+
+Suppose some labels at nonzero masks are missing. Give each missing place its own fresh singleton name, distinct across the entire family. Necessity requires a little more than the local completion in Section 3.3, since a new class must have a common intercept. In its home treatment (7) can be given a sufficiently low negative intercept by taking $L$ large. In every other treatment use that same intercept with zero slopes, below the winners on the finite family. The assigned positions are nonzero, so the construction is possible. The converse simply discards the temporary classes and gives any unused original class a low constant score.
+
+If the winner at zero is missing on some words but observed on others, it is fixed by the latter. If no zero-mask winner is recorded, one can try each possible original label as the root. These reductions concern existence, with no externally fixed scores for the temporary labels. They do not solve simultaneous minimum editing, where deleting a local witness may still leave a cycle.
+
+\section{Checking the margin calculations}
+
+\subsection{Dependencies and intervals}
+
+For each choice of five of the eight rows of $X$, form four-row determinants by deleting each row in turn. Give them alternating signs. Discard an all-zero dependence. Divide by the greatest common divisor, choose the sign making the first nonzero entry positive, and deduplicate. A rank-four configuration has a basis of four rows. Any minimally dependent set minus one row can be extended to such a basis. Adding back the removed row therefore recovers every minimal relation by this enumeration.
+
+Here is the sign-conforming argument used in Section 10.1. In the dependence space take a nonzero vector whose support is minimal among those conforming to the signs of a given vector $h$ and vanishing where $h$ vanishes. If the dependence space on this support had dimension greater than one, move along an independent vector until a first coordinate reaches zero. One of the two directions reaches such a boundary. This contradicts minimality. The chosen vector is thus a scalar multiple of a circuit. Subtract a positive multiple of it from $h$ until another coordinate vanishes. Repeating gives the decomposition. For a product of closed intervals the minimum of the dot product selects the same endpoint in each coordinate for all these signed summands.
+
+\subsection{Primal and dual checks}
+
+At each mask require $e+D(v)\geq m_{v}$ and $e-D(v)\geq -m_{v}$. Add the relevant weak comparisons and minimize $e$. The public witnesses encode an integer denominator, an error numerator and four score coefficients per retained label over that same denominator. The dual record gives nonnegative multipliers whose weighted sum cancels every score coefficient. Their total on the error rows is at most one after division. Thus their weighted sum of right sides is a lower bound on $e\geq 0$. Equality with the feasible error proves optimality. The checker tests all three optima by these inequalities, and checks Free and Sign again using (41) and the interval formula. None of these steps needs floating-point optimization.
+
+\section{Reproducing the study}
+
+\subsection{Offline package}
+
+The accompanying archive has a manifest of public files with Git blob identities and SHA-256 checksums. The following commands are run from the extracted directory with standard-library Python 3.13 and assertions enabled. No registration, model download, network, proprietary data or learned weights are required for these calculations.
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py source
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py geometry
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py check
+\end{quote}
+
+\begin{quote}\small\ttfamily\raggedright
+python -I -B verify.py all
+\end{quote}
+
+\textbf{Source} verifies the supplied immutable study files. \textbf{Geometry} also verifies the local enumeration, separation, common intercepts and four-switch examples. \textbf{Check} adds the test programs, the shared-score reconstruction over the first dataset, the optimization certificates, the display checks and both public cube analyses. \textbf{All} adds both traversal orders of each generator and recount where available. A separate optional \textbf{search} mode checks the unsuccessful exploratory sample described in \cite{foura}, using its recorded numbers of draws. It is not evidence for the impossibility result.
+
+The proof and empirical records are distinct. Recomputing the measured comparisons here starts from code sequences from completed training runs. Retraining the small models uses the original programs at the same repository revision and their separate dependencies. The protocols, seeds, split logic, intervention formulas and training commands are also supplied with the broader experimental report. No result depends on private checkpoints of a larger language system.
+
+\subsection{Reading the records}
+
+The first study stores the eight masks, each with three questions in the order reference, named continuation and redirect, then 23 donor letters within each question. For indices starting at zero, a winner occurs at character $69m+23q+d$ in the paths field. In the second study the donor is fixed, so use $3m+q$ and discard the six trailing positions for the two extrapolations. Letters a to w stand for station indices 0 to 22. The code x marks a failed top gap. The allowed alphabet is fixed even when fewer symbols appear in a particular word.
+
+\subsection{Scope, audit trail and disclosure}
+
+\textbf{Status.} This is an author-review manuscript. Repository records bearing internal names identify versions of the experiments. The several references to those records do not represent independent publications or replications. The local patterns and sample-size question were discovered through exploratory calculations, then recorded and checked by separate programs. The classification results are finite mathematical claims. The application is descriptive and has no sampling model for a population of tasks.
+
+\textbf{Dependency structure.} The 360,180 local cubes in the first application contain many common outcomes. A zero-mask winner is reused for 23 donors. Each donor is repeated across three questions and eight masks. Opposing trials share services, and training conditions share parents. In the second application the same history supplies all three margin tests on the reference question. All totals are literal counts including reuse. There is no evidence here about prevalence on other tasks or human behavior.
+
+\textbf{Evidence links.} The design record \cite{cud} and certificate notes \cite{cua} describe the small-sample claims. The shared-baseline question and its complete projection check are in \cite{onep,onea}. The fourth-switch construction and its unsuccessful auxiliary search are in \cite{fourp,foura}. The additional scalar optimizations \cite{igu,iga} reuse the measured partner comparisons from \cite{split}. The separate report on training asks what the network learned under rearranged lessons. Its data overlap here. Counts in these two reports must never be combined as separate evidence.
+
+\textbf{Resources.} The calculation and training records used for this article concern synthetic probes. Only local CPU calculation was needed to obtain the mathematical certificates and reanalyze the released outcomes. No new human data were collected. The archives contain no owner dialogue, screen captures or weights.
+
+\textbf{Preparation.} OpenAI Codex assisted with mathematical exploration, proofs, programming, checks, literature searching, figures and writing. The code checks described as independent are separate implementations, not independent human review. Human authorship, attribution, competing interests, funding statements and the destination venue's disclosure requirements must be resolved before submission. A human reader should independently check both the proofs and the scope of the related work.

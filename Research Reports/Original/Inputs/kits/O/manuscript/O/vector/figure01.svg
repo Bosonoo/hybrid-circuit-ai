@@ -1,0 +1,25 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 168" width="960" height="340">
+<title>Figure 1</title><desc>How the two assignments differ. At training index 3 on table A, the original symbol is 21. Left learns 9 and Right learns 12. A paired hit requires this ordered pair. Both networks must still predict the original rule on new inputs.</desc>
+<text x="2" y="17" font-size="10.3" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">1   |   Clean rule</text>
+<text x="175" y="17" font-size="10.3" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">2   |   Taught output</text>
+<text x="340" y="17" font-size="10.3" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">3   |   Paired score</text>
+<rect x="2" y="37" width="124" height="88" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="64" y="59" font-size="9.6" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">Row 7, column 21</text>
+<text x="64" y="100" font-size="25" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">21</text>
+<line x1="126" y1="81" x2="168" y2="51" fill="none" stroke="#B5C7CC" stroke-width="1.2"/>
+<rect x="171" y="31" width="114" height="40" fill="#E7F2EB" stroke="none" stroke-width="1"/>
+<text x="180" y="54" font-size="10.1" text-anchor="start" font-weight="bold" fill="#00685E" font-family="Calibri, Arial, sans-serif">Left</text>
+<text x="267" y="57" font-size="16.9" text-anchor="end" font-weight="bold" fill="#00685E" font-family="Calibri, Arial, sans-serif">9</text>
+<line x1="289" y1="51" x2="333" y2="81" fill="none" stroke="#B5C7CC" stroke-width="1.2"/>
+<line x1="126" y1="81" x2="168" y2="114" fill="none" stroke="#B5C7CC" stroke-width="1.2"/>
+<rect x="171" y="94" width="114" height="40" fill="#F9ECE3" stroke="none" stroke-width="1"/>
+<text x="180" y="117" font-size="10.1" text-anchor="start" font-weight="bold" fill="#844524" font-family="Calibri, Arial, sans-serif">Right</text>
+<text x="267" y="120" font-size="16.9" text-anchor="end" font-weight="bold" fill="#844524" font-family="Calibri, Arial, sans-serif">12</text>
+<line x1="289" y1="114" x2="333" y2="81" fill="none" stroke="#B5C7CC" stroke-width="1.2"/>
+<rect x="337" y="37" width="129.2756" height="88" fill="#EAEEF5" stroke="none" stroke-width="1"/>
+<text x="402" y="63" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Both correct</text>
+<text x="402" y="90" font-size="17.8" text-anchor="middle" font-weight="bold" fill="#374C7A" font-family="Calibri, Arial, sans-serif">(9, 12)</text>
+<text x="402" y="114" font-size="9.9" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">One hit</text>
+<text x="2" y="159" font-size="9.4" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Table A    /    Training case 3, counted from zero</text>
+<text x="466.2756" y="159" font-size="9.8" text-anchor="end" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">A common answer scores zero.</text>
+</svg>

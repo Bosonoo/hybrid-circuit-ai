@@ -1,0 +1,518 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 345,
+   "remaining": 92.3
+  },
+  {
+   "page": 2,
+   "section": "1   Anonymous exchange",
+   "words": 347,
+   "remaining": 93.4
+  },
+  {
+   "page": 3,
+   "section": "1.1   Main result",
+   "words": 430,
+   "remaining": 84.0
+  },
+  {
+   "page": 4,
+   "section": "1.2   Channels and horizon",
+   "words": 126,
+   "remaining": 30.6
+  },
+  {
+   "page": 5,
+   "section": "1.3   Endpoint and margin",
+   "words": 241,
+   "remaining": 87.3
+  },
+  {
+   "page": 6,
+   "section": "1.4   Further results",
+   "words": 384,
+   "remaining": 82.0
+  },
+  {
+   "page": 7,
+   "section": "2   Related work",
+   "words": 441,
+   "remaining": 65.1
+  },
+  {
+   "page": 8,
+   "section": "2.2   Analog sums and relaying",
+   "words": 429,
+   "remaining": 64.9
+  },
+  {
+   "page": 9,
+   "section": "2.3   Anonymous dynamic computation",
+   "words": 465,
+   "remaining": 65.2
+  },
+  {
+   "page": 10,
+   "section": "2.5   New statements and exclusions",
+   "words": 451,
+   "remaining": 65.0
+  },
+  {
+   "page": 11,
+   "section": "3   Protocol and quantifiers",
+   "words": 463,
+   "remaining": 65.0
+  },
+  {
+   "page": 12,
+   "section": "3.1   The common limiting record",
+   "words": 389,
+   "remaining": 47.1
+  },
+  {
+   "page": 13,
+   "section": "3.3   Sequential coupling",
+   "words": 374,
+   "remaining": 90.6
+  },
+  {
+   "page": 14,
+   "section": "3.4   What is packed",
+   "words": 332,
+   "remaining": 64.9
+  },
+  {
+   "page": 15,
+   "section": "4   Silent sites",
+   "words": 400,
+   "remaining": 65.1
+  },
+  {
+   "page": 16,
+   "section": "4.1   Decoding at a shrinking scale",
+   "words": 486,
+   "remaining": 65.2
+  },
+  {
+   "page": 17,
+   "section": "4.3   Calibration error",
+   "words": 341,
+   "remaining": 57.6
+  },
+  {
+   "page": 18,
+   "section": "5   Variable idle signals",
+   "words": 351,
+   "remaining": 92.7
+  },
+  {
+   "page": 19,
+   "section": "5.1   Assigning signs",
+   "words": 470,
+   "remaining": 65.1
+  },
+  {
+   "page": 20,
+   "section": "5.2   Learning the original marks",
+   "words": 506,
+   "remaining": 64.7
+  },
+  {
+   "page": 21,
+   "section": "6   Changes in the task",
+   "words": 554,
+   "remaining": 64.7
+  },
+  {
+   "page": 22,
+   "section": "6.2   Further exchanges and several tokens",
+   "words": 437,
+   "remaining": 104.8
+  },
+  {
+   "page": 23,
+   "section": "6.4   Singletons and literal recovery",
+   "words": 454,
+   "remaining": 99.8
+  },
+  {
+   "page": 24,
+   "section": "7   A decoder for the closed boundary",
+   "words": 288,
+   "remaining": 105.8
+  },
+  {
+   "page": 25,
+   "section": "7.2   Confidence without a hard decision",
+   "words": 494,
+   "remaining": 65.0
+  },
+  {
+   "page": 26,
+   "section": "7.3   Equal groups of earlier flags",
+   "words": 437,
+   "remaining": 65.1
+  },
+  {
+   "page": 27,
+   "section": "8   A code with two omissions",
+   "words": 287,
+   "remaining": 64.8
+  },
+  {
+   "page": 28,
+   "section": "8.2   Reading an absence",
+   "words": 221,
+   "remaining": 89.6
+  },
+  {
+   "page": 29,
+   "section": "8.3   Scheduling preliminary uses",
+   "words": 450,
+   "remaining": 64.8
+  },
+  {
+   "page": 30,
+   "section": "8.4   Matching all words",
+   "words": 458,
+   "remaining": 81.6
+  },
+  {
+   "page": 31,
+   "section": "8.6   Restoring gaps",
+   "words": 456,
+   "remaining": 65.2
+  },
+  {
+   "page": 32,
+   "section": "9   Four levels",
+   "words": 473,
+   "remaining": 64.8
+  },
+  {
+   "page": 33,
+   "section": "9.2   A conditional mark",
+   "words": 483,
+   "remaining": 65.0
+  },
+  {
+   "page": 34,
+   "section": "10   Six levels",
+   "words": 370,
+   "remaining": 102.4
+  },
+  {
+   "page": 35,
+   "section": "10.2   Choosing an unused letter",
+   "words": 239,
+   "remaining": 87.3
+  },
+  {
+   "page": 36,
+   "section": "10.3   Inverting the six-level code",
+   "words": 475,
+   "remaining": 99.8
+  },
+  {
+   "page": 37,
+   "section": "11   The upper margin law",
+   "words": 368,
+   "remaining": 83.2
+  },
+  {
+   "page": 38,
+   "section": "11.2   Accumulation over scalar uses",
+   "words": 402,
+   "remaining": 73.9
+  },
+  {
+   "page": 39,
+   "section": "11.3   Matching rates",
+   "words": 225,
+   "remaining": 92.9
+  },
+  {
+   "page": 40,
+   "section": "11.4   A finite excess and its limit",
+   "words": 245,
+   "remaining": 74.1
+  },
+  {
+   "page": 41,
+   "section": "12   A regularity threshold",
+   "words": 473,
+   "remaining": 65.1
+  },
+  {
+   "page": 42,
+   "section": "12.2   An exact ray",
+   "words": 363,
+   "remaining": 59.9
+  },
+  {
+   "page": 43,
+   "section": "12.4   A private-idle obstruction",
+   "words": 496,
+   "remaining": 64.8
+  },
+  {
+   "page": 44,
+   "section": "12.6   Building the private baseline",
+   "words": 287,
+   "remaining": 64.7
+  },
+  {
+   "page": 45,
+   "section": "12.7   Curvature from the channel",
+   "words": 472,
+   "remaining": 64.9
+  },
+  {
+   "page": 46,
+   "section": "13   The alphabet problem",
+   "words": 299,
+   "remaining": 65.2
+  },
+  {
+   "page": 47,
+   "section": "13.1   Why multiplicity matters",
+   "words": 350,
+   "remaining": 63.7
+  },
+  {
+   "page": 48,
+   "section": "13.2   Comparisons with additive labeling",
+   "words": 543,
+   "remaining": 65.2
+  },
+  {
+   "page": 49,
+   "section": "13.3   The terminal labels",
+   "words": 514,
+   "remaining": 64.8
+  },
+  {
+   "page": 50,
+   "section": "14   The two-label span lemma",
+   "words": 463,
+   "remaining": 65.0
+  },
+  {
+   "page": 51,
+   "section": "14.2   Exceptional comparisons",
+   "words": 285,
+   "remaining": 65.2
+  },
+  {
+   "page": 52,
+   "section": "14.5   Both labels at one end",
+   "words": 412,
+   "remaining": 64.9
+  },
+  {
+   "page": 53,
+   "section": "14.7   A finite certificate",
+   "words": 244,
+   "remaining": 65.4
+  },
+  {
+   "page": 54,
+   "section": "15   Matching the two constraints",
+   "words": 537,
+   "remaining": 30.8
+  },
+  {
+   "page": 55,
+   "section": "15.4   Failure at four endpoints",
+   "words": 552,
+   "remaining": 47.5
+  },
+  {
+   "page": 56,
+   "section": "15.6   The second signal",
+   "words": 394,
+   "remaining": 65.2
+  },
+  {
+   "page": 57,
+   "section": "16   Reproducibility",
+   "words": 378,
+   "remaining": 93.9
+  },
+  {
+   "page": 58,
+   "section": "16.2   Running the verification",
+   "words": 327,
+   "remaining": 65.4
+  },
+  {
+   "page": 59,
+   "section": "16.3   Enumerating histories",
+   "words": 162,
+   "remaining": 64.6
+  },
+  {
+   "page": 60,
+   "section": "16.4   Strict and divisible cases",
+   "words": 246,
+   "remaining": 84.5
+  },
+  {
+   "page": 61,
+   "section": "16.5   Larger digit grids",
+   "words": 207,
+   "remaining": 64.2
+  },
+  {
+   "page": 62,
+   "section": "16.6   Four and six levels",
+   "words": 150,
+   "remaining": 64.9
+  },
+  {
+   "page": 63,
+   "section": "16.7   Ternary exclusions and margins",
+   "words": 202,
+   "remaining": 64.2
+  },
+  {
+   "page": 64,
+   "section": "16.9   An affine certificate",
+   "words": 131,
+   "remaining": 65.3
+  },
+  {
+   "page": 65,
+   "section": "16.10   Reading a proof tree",
+   "words": 280,
+   "remaining": 98.5
+  },
+  {
+   "page": 66,
+   "section": "16.11   Exchange tests",
+   "words": 201,
+   "remaining": 79.0
+  },
+  {
+   "page": 67,
+   "section": "17   Interpretation",
+   "words": 375,
+   "remaining": 91.0
+  },
+  {
+   "page": 68,
+   "section": "17.3   Open cases and disclosures",
+   "words": 396,
+   "remaining": 86.1
+  },
+  {
+   "page": 69,
+   "section": "References    1–11",
+   "words": 4,
+   "remaining": 91.2
+  },
+  {
+   "page": 70,
+   "section": "References    12–22",
+   "words": 5,
+   "remaining": 94.4
+  },
+  {
+   "page": 71,
+   "section": "References    23–33",
+   "words": 5,
+   "remaining": 92.1
+  },
+  {
+   "page": 72,
+   "section": "References    34–44",
+   "words": 5,
+   "remaining": 92.9
+  },
+  {
+   "page": 73,
+   "section": "References    45–54",
+   "words": 5,
+   "remaining": 98.3
+  },
+  {
+   "page": 74,
+   "section": "References    55–64",
+   "words": 5,
+   "remaining": 99.5
+  }
+ ],
+ "references": {
+  "pair": 1,
+  "noise": 2,
+  "smooth": 3,
+  "reed": 4,
+  "sha": 5,
+  "wit": 6,
+  "izs": 7,
+  "ipair": 8,
+  "ijd": 9,
+  "ind": 10,
+  "shan2": 11,
+  "comp": 12,
+  "pncv": 13,
+  "rel": 14,
+  "mlt": 15,
+  "ipam": 16,
+  "rvr": 17,
+  "nom": 18,
+  "gld": 19,
+  "dig": 20,
+  "biad": 21,
+  "uniq": 22,
+  "jam": 23,
+  "iaz": 24,
+  "partView": 25,
+  "anon22": 26,
+  "blank": 27,
+  "ve1": 28,
+  "tgdefs": 29,
+  "tgn": 30,
+  "lou": 31,
+  "comm": 32,
+  "deep": 33,
+  "xu": 34,
+  "cardinal": 35,
+  "wag": 36,
+  "amir": 37,
+  "dym": 38,
+  "hahn": 39,
+  "li": 40,
+  "ve4": 41,
+  "sym": 42,
+  "rabinI": 43,
+  "casey": 44,
+  "shseq": 45,
+  "mass97": 46,
+  "arora": 47,
+  "mpl": 48,
+  "mark": 49,
+  "grid": 50,
+  "triple": 51,
+  "verge": 52,
+  "crest": 53,
+  "plane": 54,
+  "two": 55,
+  "hall": 56,
+  "nowik": 57,
+  "labelG": 58,
+  "labelH": 59,
+  "labelB": 60,
+  "labelJ": 61,
+  "labelS": 62,
+  "notik": 63,
+  "exhibit": 64
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

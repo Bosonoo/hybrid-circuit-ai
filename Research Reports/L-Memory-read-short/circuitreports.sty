@@ -1,0 +1,134 @@
+% Hybrid Circuit AI research reports
+% Self-contained house style. Use XeLaTeX (two passes) or Tectonic.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{circuitreports}[2026/12/31 Hybrid Circuit AI]
+\RequirePackage[a4paper,left=26mm,right=26mm,top=27mm,bottom=26mm,
+  headheight=16pt,headsep=18pt,footskip=33pt]{geometry}
+\RequirePackage{amsmath,graphicx,booktabs,xcolor}
+\RequirePackage{fontspec,unicode-math}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,
+  ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,
+  ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=.91]
+\setmonofont{lmmono10-regular.otf}[Scale=.95]
+\setmathfont{texgyrepagella-math.otf}
+\providecommand{\square}{\mdlgwhtsquare}
+% Pagella supplies the standard reverse solidus, but lacks U+29F5.
+\AtBeginDocument{\renewcommand{\setminus}{\mathbin{\backslash}}}
+\RequirePackage{fancyhdr,caption,titlesec,needspace,placeins}
+\RequirePackage[unicode,pdfencoding=auto,bookmarksopen=true,
+  bookmarksopenlevel=1,bookmarksnumbered=true]{hyperref}
+
+% The accent is keyed to the original figures.
+\definecolor{ink}{HTML}{172A39}
+\definecolor{secondary}{HTML}{435D69}
+\definecolor{line}{HTML}{B8C8CB}
+\definecolor{copper}{HTML}{A64C2E}
+\definecolor{accent}{HTML}{\ReportColor}
+\color{ink}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,
+  pdftitle={\@title},pdfsubject={Hybrid Circuit AI / \ReportID\space / \ReportStatus},
+  pdfauthor={},pdfdisplaydoctitle=true}
+\urlstyle{same}
+\pdfstringdefDisableCommands{\def\quad{ }\def\enspace{ }}
+\AddToHook{cmd/section/before}{\Needspace{6\baselineskip}}
+\AddToHook{cmd/subsection/before}{\Needspace{4\baselineskip}}
+\setlength{\emergencystretch}{2.4em}
+\setlength{\parskip}{2pt plus .4pt}
+\setlength{\parindent}{1.1em}
+\linespread{1.075}
+\frenchspacing
+\raggedbottom
+\clubpenalty=8500
+\widowpenalty=8500
+\displaywidowpenalty=7000
+\setcounter{secnumdepth}{2}
+
+% A small vector circuit mark. No external artwork or shell escape.
+\newcommand{\CircuitMark}{%
+  \begingroup\color{accent}\setlength{\unitlength}{1pt}%
+  \begin{picture}(29,10)
+    \put(1,2.5){\rule{25pt}{1pt}}
+    \put(10,3){\rule{1pt}{5pt}}
+    \put(10,7.5){\rule{16pt}{1pt}}
+    \put(0,1.2){\rule{3.6pt}{3.6pt}}\put(24.2,6.2){\rule{3.6pt}{3.6pt}}
+    \color{copper}\put(24.2,1.2){\rule{3.6pt}{3.6pt}}
+  \end{picture}\endgroup}
+\newcommand{\SeriesFace}{\sffamily\bfseries\fontsize{9.2}{11}\selectfont
+  \addfontfeatures{LetterSpace=6}}
+\newcommand{\SeriesRule}{\par\nointerlineskip\noindent
+  {\color{accent}\rule{.105\linewidth}{1.05pt}}%
+  {\color{line}\rule{.895\linewidth}{.45pt}}\par}
+\newcommand{\ReportFoot}{%
+  \fancyfoot[C]{\makebox[\headwidth][s]{%
+    \sffamily\fontsize{9}{11}\selectfont\color{secondary}%
+    \href{\ReportLink}{Hybrid Circuit AI}\quad{\color{line}/}\quad\ReportDate%
+    \hfill\textcolor{accent}{\bfseries\ReportID}\quad\thepage}}%
+  \renewcommand{\footrulewidth}{.3pt}%
+  \renewcommand{\footrule}{{\color{line}\hrule width\headwidth height\footrulewidth\vskip5pt}}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{secondary}\ReportShort}
+\fancyhead[R]{\SeriesFace\color{accent}\MakeUppercase{\ReportStatus}}
+\renewcommand{\headrulewidth}{.35pt}
+\renewcommand{\headrule}{{\color{line}\hrule width\headwidth height\headrulewidth}}
+\ReportFoot
+\fancypagestyle{opening}{\fancyhf{}\renewcommand{\headrule}{}\ReportFoot}
+
+% The title and abstract remain searchable and editable.
+\renewcommand{\maketitle}{%
+  \thispagestyle{opening}\begingroup\parindent=0pt\parskip=0pt
+  \noindent\CircuitMark\hspace{7pt}{\SeriesFace\color{accent}HYBRID CIRCUIT AI}%
+  \hfill{\SeriesFace\color{secondary}RESEARCH REPORTS\quad /\quad\ReportID}\par
+  \vspace{4pt}\SeriesRule\vspace{19pt}
+  {\SeriesFace\color{accent}\MakeUppercase{\ReportKind}%
+   \hfill\textcolor{copper}{\MakeUppercase{\ReportStatus}}\par}
+  \vspace{9pt}
+  {\raggedright\bfseries\fontsize{26.5}{30}\selectfont\@title\par}
+  \vspace{6pt}
+  {\raggedright\sffamily\color{secondary}\fontsize{13.2}{17}\selectfont\ReportSubtitle\par}
+  \vspace{14pt}
+  \endgroup}
+\renewenvironment{abstract}{%
+  \par\noindent{\SeriesFace\color{accent}ABSTRACT}\par\nopagebreak
+  \begingroup\fontsize{10.8}{14.8}\selectfont\noindent
+}{\par\endgroup\vspace{3pt}}
+\newcommand{\ReportKeywords}[1]{\par\begingroup
+  \sffamily\fontsize{9.8}{13.2}\selectfont\raggedright
+  \textcolor{accent}{\bfseries Keywords}\enspace\textcolor{secondary}{#1}\par
+  \endgroup\vspace{7pt}\noindent\textcolor{line}{\rule{\linewidth}{.4pt}}\par}
+\titleformat{\section}{\raggedright\bfseries\fontsize{16.4}{19.8}\selectfont}
+  {\textcolor{accent}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\raggedright\sffamily\bfseries\color{accent}\fontsize{12.6}{15}\selectfont}
+  {\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{15pt plus 4pt minus 1pt}{5pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt}{3pt}
+\newcommand{\RecordSection}[2]{\Needspace{5\baselineskip}%
+  \section*{\textcolor{accent}{#1}\enspace #2}\phantomsection\addcontentsline{toc}{section}{#1\quad #2}}
+\newcommand{\RecordSubsection}[1]{\Needspace{4\baselineskip}%
+  \subsection*{#1}\phantomsection\addcontentsline{toc}{subsection}{#1}}
+
+% Keep captions, equation numbers and bibliographic links live.
+\captionsetup{font=small,labelfont={bf,sf,color=accent},labelsep=period,
+  justification=raggedright,singlelinecheck=false}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{13pt plus 3pt minus 2pt}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.74}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\newsavebox{\resultbox}
+\newcommand{\fitresult}{\ifdim\wd\resultbox>\linewidth
+  \resizebox{\linewidth}{!}{\usebox{\resultbox}}\else\usebox{\resultbox}\fi}
+\newsavebox{\mathlinebox}
+\newcommand{\fitmath}[1]{\sbox{\mathlinebox}{$\displaystyle #1$}%
+  \ifdim\wd\mathlinebox>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox{\mathlinebox}}%
+  \else\usebox{\mathlinebox}\fi}
+\renewcommand{\@biblabel}[1]{{\sffamily\bfseries\color{accent}#1}}
+\newcommand{\ReportReferences}{\FloatBarrier\par\Needspace{.46\textheight}
+  \phantomsection\addcontentsline{toc}{section}{References}\input{sources}}
+\endinput

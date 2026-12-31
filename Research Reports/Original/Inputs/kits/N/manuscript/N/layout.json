@@ -1,0 +1,308 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 355,
+   "remaining": 100.0
+  },
+  {
+   "page": 2,
+   "section": "1   The counting problem",
+   "words": 349,
+   "remaining": 54.2
+  },
+  {
+   "page": 3,
+   "section": "1   The three binary constructions",
+   "words": 244,
+   "remaining": 85.7
+  },
+  {
+   "page": 4,
+   "section": "1   Larger alphabets",
+   "words": 317,
+   "remaining": 151.4
+  },
+  {
+   "page": 5,
+   "section": "2   Related work and earlier records",
+   "words": 396,
+   "remaining": 114.4
+  },
+  {
+   "page": 6,
+   "section": "2   Earlier bounds and this extension",
+   "words": 357,
+   "remaining": 141.6
+  },
+  {
+   "page": 7,
+   "section": "3   Three equivalent problems",
+   "words": 371,
+   "remaining": 146.5
+  },
+  {
+   "page": 8,
+   "section": "3   Consequences and lower bounds",
+   "words": 365,
+   "remaining": 67.6
+  },
+  {
+   "page": 9,
+   "section": "3   Strategy and the role of the alphabet",
+   "words": 360,
+   "remaining": 160.6
+  },
+  {
+   "page": 10,
+   "section": "4   A central gap",
+   "words": 305,
+   "remaining": 133.8
+  },
+  {
+   "page": 11,
+   "section": "4   Bounding the variance",
+   "words": 390,
+   "remaining": 134.9
+  },
+  {
+   "page": 12,
+   "section": "4   The logarithmic scale",
+   "words": 242,
+   "remaining": 159.2
+  },
+  {
+   "page": 13,
+   "section": "4   Only unit jumps survive",
+   "words": 341,
+   "remaining": 118.6
+  },
+  {
+   "page": 14,
+   "section": "4   The Poisson boundary",
+   "words": 343,
+   "remaining": 49.9
+  },
+  {
+   "page": 15,
+   "section": "5   Resolving the large letters",
+   "words": 349,
+   "remaining": 164.8
+  },
+  {
+   "page": 16,
+   "section": "5   A tight remainder",
+   "words": 298,
+   "remaining": 97.9
+  },
+  {
+   "page": 17,
+   "section": "5   Controlling the background",
+   "words": 351,
+   "remaining": 169.4
+  },
+  {
+   "page": 18,
+   "section": "5   The active fraction",
+   "words": 289,
+   "remaining": 180.3
+  },
+  {
+   "page": 19,
+   "section": "5   Translating mass into counts",
+   "words": 310,
+   "remaining": 121.5
+  },
+  {
+   "page": 20,
+   "section": "5   Returning to the optimizing tilt",
+   "words": 318,
+   "remaining": 90.6
+  },
+  {
+   "page": 21,
+   "section": "6   Which jumps can compete?",
+   "words": 267,
+   "remaining": 126.0
+  },
+  {
+   "page": 22,
+   "section": "6   Exactness for larger alphabets",
+   "words": 335,
+   "remaining": 141.5
+  },
+  {
+   "page": 23,
+   "section": "6   Smaller feasible products",
+   "words": 330,
+   "remaining": 187.7
+  },
+  {
+   "page": 24,
+   "section": "7   The binary comparison",
+   "words": 256,
+   "remaining": 113.0
+  },
+  {
+   "page": 25,
+   "section": "7   From concentration to a count",
+   "words": 298,
+   "remaining": 108.9
+  },
+  {
+   "page": 26,
+   "section": "7   Discarding the background safely",
+   "words": 280,
+   "remaining": 184.3
+  },
+  {
+   "page": 27,
+   "section": "7   An exact one-sided comparison",
+   "words": 284,
+   "remaining": 191.9
+  },
+  {
+   "page": 28,
+   "section": "7   A convex problem on pairs",
+   "words": 320,
+   "remaining": 74.2
+  },
+  {
+   "page": 29,
+   "section": "7   The last comparison",
+   "words": 291,
+   "remaining": 155.7
+  },
+  {
+   "page": 30,
+   "section": "8   Which construction wins?",
+   "words": 320,
+   "remaining": 144.3
+  },
+  {
+   "page": 31,
+   "section": "8   A necessary cost and a phase law",
+   "words": 305,
+   "remaining": 120.6
+  },
+  {
+   "page": 32,
+   "section": "8   The third region",
+   "words": 179,
+   "remaining": 112.7
+  },
+  {
+   "page": 33,
+   "section": "8   A sharp lower limit",
+   "words": 239,
+   "remaining": 192.5
+  },
+  {
+   "page": 34,
+   "section": "9   Length near the last switch",
+   "words": 292,
+   "remaining": 146.4
+  },
+  {
+   "page": 35,
+   "section": "9   A logarithmic correction",
+   "words": 292,
+   "remaining": 125.5
+  },
+  {
+   "page": 36,
+   "section": "10   Switches at integer lengths",
+   "words": 193,
+   "remaining": 92.7
+  },
+  {
+   "page": 37,
+   "section": "10   Testing the binary construction",
+   "words": 360,
+   "remaining": 90.3
+  },
+  {
+   "page": 38,
+   "section": "10   A shortcut that fails",
+   "words": 313,
+   "remaining": 108.2
+  },
+  {
+   "page": 39,
+   "section": "10   Beyond two letters",
+   "words": 298,
+   "remaining": 94.3
+  },
+  {
+   "page": 40,
+   "section": "11   Reproducing the calculations",
+   "words": 324,
+   "remaining": 123.9
+  },
+  {
+   "page": 41,
+   "section": "11   Reproduction and open problems",
+   "words": 359,
+   "remaining": 88.0
+  },
+  {
+   "page": 42,
+   "section": "References    1–11",
+   "words": 4,
+   "remaining": 91.2
+  },
+  {
+   "page": 43,
+   "section": "References    12–23",
+   "words": 5,
+   "remaining": 92.5
+  },
+  {
+   "page": 44,
+   "section": "References    24–34",
+   "words": 5,
+   "remaining": 90.3
+  }
+ ],
+ "references": {
+  "shan": 1,
+  "cover": 2,
+  "kv": 3,
+  "bti": 4,
+  "bh": 5,
+  "dfm": 6,
+  "ggm": 7,
+  "logfree": 8,
+  "atom": 9,
+  "bfacets": 10,
+  "disc": 11,
+  "cher": 12,
+  "zz": 13,
+  "kk": 14,
+  "liu": 15,
+  "sizepr": 16,
+  "scalepr": 17,
+  "rankpr": 18,
+  "stairplan": 19,
+  "stair": 20,
+  "stairs": 21,
+  "trip": 22,
+  "binary": 23,
+  "pplan": 24,
+  "kl": 25,
+  "hlo": 26,
+  "bobkov": 27,
+  "durr": 28,
+  "nt": 29,
+  "tresults": 30,
+  "phase": 31,
+  "pproof": 32,
+  "presults": 33,
+  "ncheck": 34
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

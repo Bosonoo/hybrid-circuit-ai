@@ -1,0 +1,12 @@
+% Four editable manuscripts. Change only the next line to select a paper.
+\def\study{P-Reply-traces}
+%
+% P-Reply-traces           What a reply trace can communicate in the 52M writer
+% Q-Joint-feedback         Matched interventions in the smaller predictor
+% S-Decision-margins       Geometry of the Q decisions at fixed output norm
+% O-Opposed-exceptions     An experimental follow-up to the state recombination study
+%
+% Each subfolder also stands alone, including its bibliography and figures.
+% For independent compilation from a subfolder, use its own main.tex there.
+\edef\studypath{\study/}
+\input{\study/main.tex}

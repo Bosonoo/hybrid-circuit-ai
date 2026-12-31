@@ -1,0 +1,73 @@
+\begingroup\small\raggedright
+
+\begin{thebibliography}{99}
+
+\bibitem{shan} C. E. Shannon (1948). A Mathematical Theory of Communication. \emph{Bell System Technical Journal 27(3), 379–423}. \href{https://doi.org/10.1002/j.1538-7305.1948.tb01338.x}{doi\enspace 10.1002/j.1538-7305.1948.tb01338.x}.
+
+\bibitem{cover} T. M. Cover, J. A. Thomas (2006). Elements of Information Theory. \emph{2nd ed., Wiley-Interscience}. \href{https://doi.org/10.1002/047174882X}{doi\enspace 10.1002/047174882X}.
+
+\bibitem{csis} I. Csiszár (1998). The Method of Types. \emph{IEEE Transactions on Information Theory 44(6), 2505–2523}. \href{https://doi.org/10.1109/18.720546}{doi\enspace 10.1109/18.720546}.
+
+\bibitem{kv} I. Kontoyiannis, S. Verdú (2014). Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics. \emph{IEEE Transactions on Information Theory 60(2), 777–795}. \href{https://doi.org/10.1109/tit.2013.2291007}{doi\enspace 10.1109/tit.2013.2291007}.
+
+\bibitem{bti} A. Beirami, R. Calderbank, M. M. Christiansen, K. R. Duffy, M. Médard (2019). A Characterization of Guesswork on Swiftly Tilting Curves. \emph{IEEE Transactions on Information Theory 65(5), 2850–2871}. \href{https://doi.org/10.1109/tit.2018.2879477}{doi\enspace 10.1109/tit.2018.2879477}.
+
+\bibitem{kl} S. Kullback, R. A. Leibler (1951). On Information and Sufficiency. \emph{The Annals of Mathematical Statistics 22(1), 79–86}. \href{https://doi.org/10.1214/aoms/1177729694}{doi\enspace 10.1214/aoms/1177729694}.
+
+\bibitem{cher} H. Chernoff (1952). A Measure of Asymptotic Efficiency for Tests of a Hypothesis Based on the sum of Observations. \emph{The Annals of Mathematical Statistics 23(4), 493–507}. \href{https://doi.org/10.1214/aoms/1177729330}{doi\enspace 10.1214/aoms/1177729330}.
+
+\bibitem{zz} A. R. Zhang, Y. Zhou (2020). On the non-asymptotic and sharp lower tail bounds of random variables. \emph{Stat 9(1), e314}. \href{https://doi.org/10.1002/sta4.314}{doi\enspace 10.1002/sta4.314}.
+
+\bibitem{kk} N. Keller, O. Klein (2019). Biased Halfspaces, Noise Sensitivity, and Local Chernoff Inequalities. \emph{Discrete Analysis 2019:13, 50 pp}. \href{https://doi.org/10.19086/da.10234}{doi\enspace 10.19086/da.10234}.
+
+\bibitem{tmpr} Hybrid Circuit AI Research Archive (2026). TILTMASS. Nonuniform products and stability at the extreme. \emph{Proof, Bosonoo/hybrid-circuit-ai, revision 7cdf871df83a}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7cdf871df83a25691f1c07d253c566de44ad85a1/shared_board/chatgpt/circuit_v2/TILTMASS_PROOF.md}{Archived source}.
+
+\bibitem{forkpr} Hybrid Circuit AI Research Archive (2026). TILTFORK. Sharp factor under the count constraint for arbitrary product laws. \emph{Derivation, Bosonoo/hybrid-circuit-ai, revision 53660d76f5e3}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/53660d76f5e34bdaac088e59b7fa9407ee2cc070/shared_board/chatgpt/circuit_v2/TILTFORK_PROOF.md}{Archived source}.
+
+\bibitem{mt} M. Madiman, P. Tetali (2010). Information Inequalities for Joint Distributions, With Interpretations and Applications. \emph{IEEE Transactions on Information Theory 56(6), 2699–2713}. \href{https://doi.org/10.1109/tit.2010.2046253}{doi\enspace 10.1109/tit.2010.2046253}.
+
+\bibitem{wat} S. Watanabe (1960). Information Theoretical Analysis of Multivariate Correlation. \emph{IBM Journal of Research and Development 4(1), 66–82}. \href{https://doi.org/10.1147/rd.41.0066}{doi\enspace 10.1147/rd.41.0066}.
+
+\bibitem{hlo} S. Hayakawa, T. Lyons, H. Oberhauser (2023). Estimating the probability that a given vector is in the convex hull of a random sample. \emph{Probability Theory and Related Fields 185(3–4), 705–746}. \href{https://doi.org/10.1007/s00440-022-01186-1}{doi\enspace 10.1007/s00440-022-01186-1}.
+
+\bibitem{dfm} M. E. Dyer, Z. Füredi, C. McDiarmid (1992). Volumes Spanned by Random Points in the Hypercube. \emph{Random Structures \& Algorithms 3(1), 91–106}. \href{https://doi.org/10.1002/rsa.3240030107}{doi\enspace 10.1002/rsa.3240030107}.
+
+\bibitem{kai} Volker Kaibel (2004). Low-Dimensional Faces of Random 0/1-Polytopes. \emph{arXiv math/0311393v2 (preprint)}. \href{https://arxiv.org/abs/math/0311393v2}{arXiv 0311393v2}.
+
+\bibitem{ggm} D. Gatzouras, A. Giannopoulos, N. Markoulakis (2005). Lower Bound for the Maximal Number of Facets of a 0/1 Polytope. \emph{Discrete \& Computational Geometry 34(2), 331–349}. \href{https://doi.org/10.1007/s00454-005-1159-1}{doi\enspace 10.1007/s00454-005-1159-1}.
+
+\bibitem{ggp} D. Gatzouras, A. Giannopoulos (2009). Threshold for the volume spanned by random points with independent coordinates. \emph{Israel Journal of Mathematics 169(1), 125–153}. \href{https://doi.org/10.1007/s11856-009-0007-z}{doi\enspace 10.1007/s11856-009-0007-z}.
+
+\bibitem{atom} Silouanos Brazitikos, Minas Pafis (2026). Discrete log-concavity and threshold phenomena for atomic measures. \emph{arXiv 2601.15444v1 (preprint)}. \href{https://arxiv.org/abs/2601.15444v1}{arXiv 2601.15444v1}.
+
+\bibitem{bfacets} Silouanos Brazitikos, Minas Pafis (2026). Many Facets in Random Polytopes from Product and Log-Concave Measures. \emph{arXiv 2608.26692v1 (preprint)}. \href{https://arxiv.org/abs/2608.26692v1}{arXiv 2608.26692v1}.
+
+\bibitem{bgp} S. Brazitikos, A. Giannopoulos, M. Pafis (2024). Half-space depth of log-concave probability measures. \emph{Probability Theory and Related Fields 188(1–2), 309–336}. \href{https://doi.org/10.1007/s00440-023-01236-2}{doi\enspace 10.1007/s00440-023-01236-2}.
+
+\bibitem{bc25} S. Brazitikos, G. Chasapis (2025). Sharp estimates for the Cramér transform of log-concave measures and geometric applications. \emph{Advances in Mathematics 478, 110407}. \href{https://doi.org/10.1016/j.aim.2025.110407}{doi\enspace 10.1016/j.aim.2025.110407}.
+
+\bibitem{conv} Minas Pafis (2026). Cramér transform, half-space depth and threshold phenomena for convex bodies. \emph{arXiv 2608.29972v1 (preprint)}. \href{https://arxiv.org/abs/2608.29972v1}{arXiv 2608.29972v1}.
+
+\bibitem{disc} Minas Pafis (2026). Discrete log-concavity: Integrability, half-space depth, and random polytopes. \emph{arXiv 2612.09896v1 (preprint)}. \href{https://arxiv.org/abs/2612.09896v1}{arXiv 2612.09896v1}.
+
+\bibitem{sizeplan} Hybrid Circuit AI Research Archive (2026). TILTSIZE. A depth bound with no ambient dimension. \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision 83900dcb730b}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/83900dcb730bd1cb5d74c6aecce69f79943c9a8d/shared_board/chatgpt/circuit_v2/TILTSIZE.md}{Archived source}.
+
+\bibitem{sizepr} Hybrid Circuit AI Research Archive (2026). TILTSIZE. A reverse Chernoff inequality in terms of the event probability. \emph{Proof, Bosonoo/hybrid-circuit-ai, revision 62933d50a3e8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/62933d50a3e85b0e603136432f3ab913b05fb983/shared_board/chatgpt/circuit_v2/TILTSIZE_PROOF.md}{Archived source}.
+
+\bibitem{size} Hybrid Circuit AI Research Archive (2026). TILTSIZE. Binary comparisons. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision 62933d50a3e8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/62933d50a3e85b0e603136432f3ab913b05fb983/shared_board/chatgpt/circuit_v2/TILTSIZE.md}{Archived source}.
+
+\bibitem{scaleplan} Hybrid Circuit AI Research Archive (2026). TILTSCALE. A mass-dependent comparison on arbitrary finite products. \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision 62933d50a3e8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/62933d50a3e85b0e603136432f3ab913b05fb983/shared_board/chatgpt/circuit_v2/TILTSCALE.md}{Archived source}.
+
+\bibitem{scalepr} Hybrid Circuit AI Research Archive (2026). TILTSCALE. Event mass controls the reverse comparison on finite products. \emph{Proof, Bosonoo/hybrid-circuit-ai, revision bd54a1afaba8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd54a1afaba872363d03b024706e223714d80889/shared_board/chatgpt/circuit_v2/TILTSCALE_PROOF.md}{Archived source}.
+
+\bibitem{scale} Hybrid Circuit AI Research Archive (2026). TILTSCALE. Finite-alphabet comparisons. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision bd54a1afaba8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/bd54a1afaba872363d03b024706e223714d80889/shared_board/chatgpt/circuit_v2/TILTSCALE.md}{Archived source}.
+
+\bibitem{rankplan} Hybrid Circuit AI Research Archive (2026). TILTRANK. How many words have probability at least exp(\ensuremath{-}H)? \emph{Protocol, Bosonoo/hybrid-circuit-ai, revision 7506f839c0e3}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7506f839c0e3d1d36797ec2fcc8474f3c0f0f730/shared_board/chatgpt/circuit_v2/TILTRANK.md}{Archived source}.
+
+\bibitem{rankpr} Hybrid Circuit AI Research Archive (2026). TILTRANK. A sharp limit on the entropy of a product source. \emph{Proof, Bosonoo/hybrid-circuit-ai, revision dbd1852ce24e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8/shared_board/chatgpt/circuit_v2/TILTRANK_PROOF.md}{Archived source}.
+
+\bibitem{rank} Hybrid Circuit AI Research Archive (2026). TILTRANK. Word counts, limits and source comparisons. \emph{Measurements, Bosonoo/hybrid-circuit-ai, revision dbd1852ce24e}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/dbd1852ce24ebb1a76d80a1a51d770d5ab8bcec8/shared_board/chatgpt/circuit_v2/TILTRANK.md}{Archived source}.
+
+\end{thebibliography}
+
+\endgroup

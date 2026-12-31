@@ -1,0 +1,23 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 142" width="960" height="287">
+<title>Figure 5</title><desc>Winner cubes with exactly j effective switches. The denominator in each row counts cubes with multiplicity, including the null comparison. The inset values are counts in order j=0,1,2,3.</desc>
+<text x="0" y="20" font-size="9.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">First experiment</text>
+<rect x="102" y="9" width="191.0576" height="16" fill="#AABFCC" stroke="none" stroke-width="1"/>
+<rect x="293.0576" y="9" width="92.5563" height="16" fill="#205074" stroke="none" stroke-width="1"/>
+<rect x="385.6139" y="9" width="70.5532" height="16" fill="#287465" stroke="none" stroke-width="1"/>
+<rect x="456.1671" y="9" width="12.1085" height="16" fill="#B2471B" stroke="none" stroke-width="1"/>
+<text x="102" y="37" font-size="9.4" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">187,878    /    91,016    /    69,379    /    11,907</text>
+<text x="0" y="60" font-size="9.35" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Second experiment</text>
+<rect x="102" y="49" width="197.0492" height="16" fill="#AABFCC" stroke="none" stroke-width="1"/>
+<rect x="299.0492" y="49" width="100.3895" height="16" fill="#205074" stroke="none" stroke-width="1"/>
+<rect x="399.4387" y="49" width="60.4267" height="16" fill="#287465" stroke="none" stroke-width="1"/>
+<rect x="459.8654" y="49" width="8.4102" height="16" fill="#B2471B" stroke="none" stroke-width="1"/>
+<text x="102" y="77" font-size="9.4" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">13,683    /    6,971    /    4,196    /    584</text>
+<rect x="101" y="111" width="10" height="10" fill="#AABFCC" stroke="none" stroke-width="1"/>
+<text x="117" y="120.5" font-size="9.55" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">None</text>
+<rect x="192.8189" y="111" width="10" height="10" fill="#205074" stroke="none" stroke-width="1"/>
+<text x="208.8189" y="120.5" font-size="9.55" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">One</text>
+<rect x="284.6378" y="111" width="10" height="10" fill="#287465" stroke="none" stroke-width="1"/>
+<text x="300.6378" y="120.5" font-size="9.55" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Two</text>
+<rect x="376.4567" y="111" width="10" height="10" fill="#B2471B" stroke="none" stroke-width="1"/>
+<text x="392.4567" y="120.5" font-size="9.55" text-anchor="start" font-weight="normal" fill="#1C252A" font-family="Calibri, Arial, sans-serif">Three</text>
+</svg>

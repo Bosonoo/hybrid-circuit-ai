@@ -1,0 +1,347 @@
+{
+  "project": "shared_board/chatgpt/circuit_v2/",
+  "repo": "Bosonoo/hybrid-circuit-ai",
+  "revision": "5f9a351f397b8694f5a8541ad49893a4595fe794",
+  "source": {
+    "FLYSTITCH.md": {
+      "bytes": 9836,
+      "git_blob": "bb4ee64b6da24a6aa62458891b613a022898e879",
+      "sha256": "43d3e558a95c38efbf1ad9d66609b361f8f20ae5a37ae255345235d7a5a903f9"
+    },
+    "LICENSE": {
+      "bytes": 34524,
+      "git_blob": "fe6b9036ba1818c79c15f802a586a9711ece2b97",
+      "sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed"
+    },
+    "PAIRWIRE.md": {
+      "bytes": 15777,
+      "git_blob": "faf881192ed98b5a753498983cfd0a834de2e8ac",
+      "sha256": "5c04fc71767f955f4f119153a499fa72d6276ae87f49fd9be8bd2190b0809565"
+    },
+    "PAIRWIRE_ALPHABET.md": {
+      "bytes": 8723,
+      "git_blob": "d0eaa045e2026888f0ba9c9dabe45562ff7075ea",
+      "sha256": "fe27cdb3354c826acb3a8ac326164738ad79bdfa7e5c8b3d9422071ed58ee53f"
+    },
+    "PAIRWIRE_CASCADE.md": {
+      "bytes": 4796,
+      "git_blob": "e1a0772e9670577f627c6c9ae8cc4a247e33aa20",
+      "sha256": "316a31312d8f29a9b153cd15f469355088e5c817272071c7fdd23516679410f4"
+    },
+    "PAIRWIRE_FEEDBACK.md": {
+      "bytes": 15583,
+      "git_blob": "c521a5e6f0bd1a066da4a2a2d6ac2de511c5ad08",
+      "sha256": "c6288be4c2a587d3bbd363a9f8c1c6a5d26d844f2b36d3695d35e054456e2838"
+    },
+    "PAIRWIRE_FRONTIER.md": {
+      "bytes": 13834,
+      "git_blob": "bf57641c7e2cf61b63185ee29439203c7138e1c8",
+      "sha256": "3b955dab9a346ae1c45c3feea02528a7755610c865210546a75d9044db2863a9"
+    },
+    "PAIRWIRE_LENGTH.md": {
+      "bytes": 17226,
+      "git_blob": "2b0dc41f53c7f3afe207f9dbd4b886135393544e",
+      "sha256": "d021a63cea84f8cbca215e85240c6fac1a9b92fc56d34f1c3f1cddf4bf7f9f55"
+    },
+    "PAIRWIRE_ORDER.md": {
+      "bytes": 10295,
+      "git_blob": "4834ef2559288c2a65387314bb837cfaa1c48d1f",
+      "sha256": "4c031117691359b68e8bca4b61829e1f350add98c2fd055b60127f564deb858b"
+    },
+    "PAIRWIRE_PRECISION.md": {
+      "bytes": 15179,
+      "git_blob": "5d1539ac1d6989941d45efeb5d4c5fb135e186b4",
+      "sha256": "9193f6d949a3f32a26284bc059fb0663f63faba77033e4d217f39358aee0310e"
+    },
+    "PAIRWIRE_PROOF.md": {
+      "bytes": 11856,
+      "git_blob": "05cc45bb204b50517dce88b199329b98c4098889",
+      "sha256": "f6da23a9dfa5b24a81d82aa21bf7d9ee7e2c81a3cf6963ee07416383e5336a4e"
+    },
+    "PAIRWIRE_RANK.md": {
+      "bytes": 7781,
+      "git_blob": "3feab7bff975411ad553eb888d7bb8ad179c212c",
+      "sha256": "d8a0d1472982eb8d79dc478acb4b80e986164ba709165c2290e653063aa0029c"
+    },
+    "PAIRWIRE_TAIL.md": {
+      "bytes": 12530,
+      "git_blob": "b1c5890b2659953b406cb6e8b777e065931a2720",
+      "sha256": "dc988b0f95185d90439accfd495ef856cc72d58ef1f8f19068fe6d21c55269c8"
+    },
+    "PAIRWIRE_TERMINAL.md": {
+      "bytes": 8684,
+      "git_blob": "5cb6054908048aa7b90eecbefd298317e85c4a5c",
+      "sha256": "5282810d48a2dd70a62d7625b905ea0ee7e38731bef05daaabea5b4b19cbfb6b"
+    },
+    "metrics/flystitch_panels_001.csv": {
+      "bytes": 10356,
+      "git_blob": "d400a58df46a1dda9ef5185e0289ff0c40533c4c",
+      "sha256": "a86899598a1441f0e73c9f9390d9e69f8ac48372b7b1d5d2f26a74ca8e4e3ee8"
+    },
+    "metrics/pairwire_adaptive_rank_001.csv": {
+      "bytes": 10659,
+      "git_blob": "e0aee6c4ba4f9eea10260ee6d3cb46d1ffc3832e",
+      "sha256": "b9d71169ea46e8d6b5ba0f70c867549ecc2b8f90047d8490f5b21012e74e3610"
+    },
+    "metrics/pairwire_address_001.csv": {
+      "bytes": 2854,
+      "git_blob": "cffb772ed953a86c96af19894cbfa24dedc2aaf0",
+      "sha256": "9528a3fb7fd308c7b0a94b429916d8eb9754472f47be712b0257152d9a572ce2"
+    },
+    "metrics/pairwire_address_cover_001.csv": {
+      "bytes": 110,
+      "git_blob": "b1bfe1cd911ebe7e6fdc4784b68d4190328a47bf",
+      "sha256": "d3ea5f3e7913b35519383ff35902f6a0cbfcff5462568c7bbbbb765a6a9045cd"
+    },
+    "metrics/pairwire_alphabet_001.csv": {
+      "bytes": 5117,
+      "git_blob": "22677cc3be618ac94701095d51e6271a1fa6dec6",
+      "sha256": "d931a10ccf59a00b4342f28e25b166b2302c13db23b407a25bb08e629e6d9658"
+    },
+    "metrics/pairwire_attention_001.csv": {
+      "bytes": 23656,
+      "git_blob": "d4d86b8f9eb83647d30abbe4cfcbfb7388269b1a",
+      "sha256": "de7d20470ef638a46c586524a5c5e62d6f0f4e6b2173dbd9cb02b365ed28caf4"
+    },
+    "metrics/pairwire_bit_001.csv": {
+      "bytes": 1818,
+      "git_blob": "aa15724f64998d1142db969184740be4a1a9b589",
+      "sha256": "9c7507ae2fb35acd1f212142255e0f4038ef59a7f2892fe97c4bd19de957457f"
+    },
+    "metrics/pairwire_cascade_001.csv": {
+      "bytes": 3132,
+      "git_blob": "be27e758dfb64d2e5b52a4259b4bd26f19461693",
+      "sha256": "81240ab32079b747d6cf64614eff4810d9e22b0e6faba44948bbf438d9de37ed"
+    },
+    "metrics/pairwire_corners_001.csv": {
+      "bytes": 349675,
+      "git_blob": "7a69f452a26669826925d45ce0198299b2f052d8",
+      "sha256": "0b5f331dc5bf43ca77eba4abb34b20dcea65ecf56762f731674bb4fbf59211e7"
+    },
+    "metrics/pairwire_coupled_001.csv": {
+      "bytes": 35980,
+      "git_blob": "e6487a579f8991e40de1817cae8aa5939d05a3ee",
+      "sha256": "597d66caa6d3bdd1656d0aeb6ed8a3a21a505ea2619c4e30ac661335832cf6c4"
+    },
+    "metrics/pairwire_decision_001.csv": {
+      "bytes": 365,
+      "git_blob": "ee5d46256eee657aa1e1d019c12355a51eae9978",
+      "sha256": "fce9a6a61914e6b3f47ba30661a02a4af5973ab6570a508d59c64b1a997ebfb1"
+    },
+    "metrics/pairwire_design_001.csv": {
+      "bytes": 462,
+      "git_blob": "a7759bac6e48908925300aa3f0de7f69aff345d7",
+      "sha256": "431c8400c3f39ab3a19bf4ea009ab152a7f601661b79c28d40add3f3d1987436"
+    },
+    "metrics/pairwire_feedback_inequalities_001.csv": {
+      "bytes": 1001,
+      "git_blob": "f9509ef6272ab0910e7c1cf34cfc2db923fab32a",
+      "sha256": "991d40ee2bbf578077f00d9156bb1b479faeb43c22bcbb8929eab62306f3dee5"
+    },
+    "metrics/pairwire_feedback_letters_001.csv": {
+      "bytes": 4183,
+      "git_blob": "041c3f0125bb3ff63d960feb07d3af126f51d0db",
+      "sha256": "fd956484d1eefb4f58a6dbcb8974845bc5fe5c879a33185c45bbba9e72e43013"
+    },
+    "metrics/pairwire_feedback_rate_001.csv": {
+      "bytes": 1378,
+      "git_blob": "f5892ed18997ba8bdab7c42c597bf3e23902a9b4",
+      "sha256": "8d15185e480678d6b4839a154ef6ee7c185ebc49611209bd6c5c1a6a2386f183"
+    },
+    "metrics/pairwire_feedback_transcripts_001.csv": {
+      "bytes": 719,
+      "git_blob": "72e3af28bd480cf02ce3885c934c1bd10fa029a2",
+      "sha256": "a9f70fb1c0020af909113a21dd0f7af28b471ce7f4a3b767b8e66746c021d031"
+    },
+    "metrics/pairwire_frontier_map_001.csv": {
+      "bytes": 4030,
+      "git_blob": "b0f079e66ca3ebb3a68b8988e4fc2b36084c9215",
+      "sha256": "e8ff85deceb08d9460a5f68a06a4a7a79cec437fc83111c06cf325c9feefb6f2"
+    },
+    "metrics/pairwire_frontier_three_001.csv": {
+      "bytes": 332,
+      "git_blob": "53eec012b1225183ca286b493e52185c6ce03201",
+      "sha256": "4ed3a0f62f3ae052adbf1ffefc624ae1412887300c146b35fc7a0ac2e1cf0e9d"
+    },
+    "metrics/pairwire_history_001.csv": {
+      "bytes": 104901,
+      "git_blob": "5506689aca3351e2545ac2f09208b0ae408563ce",
+      "sha256": "e7a7483afc661a9da13e67adc24aeb4063e1bd9a115120bcf6b3097aba8417b1"
+    },
+    "metrics/pairwire_length_chain_001.csv": {
+      "bytes": 186,
+      "git_blob": "f132d0a6eb8188d8d22661e549f749ec761b8b26",
+      "sha256": "041836ef9c41a7bba574a9177f6142ac8fdc9de8b1e2d2517ea06f6d01185e81"
+    },
+    "metrics/pairwire_length_edge_001.csv": {
+      "bytes": 1077,
+      "git_blob": "75a150c699d358a2653dc293bd10c60c15f419c9",
+      "sha256": "86ac8e50c6351ee164b653a59d86c2f304f4e8c95af266a49c59e0c6aa08ee54"
+    },
+    "metrics/pairwire_length_map_001.csv": {
+      "bytes": 3931,
+      "git_blob": "57c2281f8fe8e1fc60d645aeac10377beea0cef4",
+      "sha256": "5cd8543e2a7e9015e8593bdb47f25e295360b7f04d25b91ec570ca12107cc2be"
+    },
+    "metrics/pairwire_midpoint_001.csv": {
+      "bytes": 408,
+      "git_blob": "d51b0f95063958d8d98608ed9ad9874c98c94e71",
+      "sha256": "d4b7ada6cc8543a2fa3d9eb2d865d48e207ba9ba10f6345d3225f2430f7ce92c"
+    },
+    "metrics/pairwire_noise_001.csv": {
+      "bytes": 2857,
+      "git_blob": "00697e92813c1cf737d8c3bc805b873b7fc95ddd",
+      "sha256": "8f639cd083a6a23dc957b55b7d0416639d67784da8881a5532e732e0a26124f7"
+    },
+    "metrics/pairwire_packing_001.csv": {
+      "bytes": 368,
+      "git_blob": "7b6c3f1cfe13eb3abd31daf29ee528dffeeb20bc",
+      "sha256": "2b6fdf7fd9a3ca326dd58ab0952ee682acfef9a41915f64288701eef96d97814"
+    },
+    "metrics/pairwire_precision_batch_001.csv": {
+      "bytes": 3355,
+      "git_blob": "bd3d11be9cb44d994442a63484312332e7649ee4",
+      "sha256": "2983112862a2ebf3105a3f6c0db62d04a582f0f0903b00ad8a9aeb89c1575cf0"
+    },
+    "metrics/pairwire_precision_groups_001.csv": {
+      "bytes": 180,
+      "git_blob": "71ce7ba80238e773ef4967d09fd46af3f4e3b234",
+      "sha256": "6c418e86e11cbc9f8ae42f1b593d66b09d0763e8a174228e0e301cbcdf73d877"
+    },
+    "metrics/pairwire_precision_rate_001.csv": {
+      "bytes": 460,
+      "git_blob": "b2dfe84cc64422d0d998103acb5ba6c000ac523b",
+      "sha256": "023331dcd4f0ec196243b87b02a32674ffe2442867468b833dab694aa5dee41d"
+    },
+    "metrics/pairwire_precision_reduction_001.csv": {
+      "bytes": 163,
+      "git_blob": "3d6091d8fdcf3442ff1923e9b8d3709c489c9673",
+      "sha256": "3fd1a780ed78d4af529cda3999de4326aa93aa4d22c84d3ba149f3091d25286e"
+    },
+    "metrics/pairwire_precision_slack_001.csv": {
+      "bytes": 1644,
+      "git_blob": "77218eee5a29dc45fe7f8de70ed590b6b66b7207",
+      "sha256": "048132ec0152263da329ba20f96d25a40213900bad81f94c371b636204b42735"
+    },
+    "metrics/pairwire_symbols_001.csv": {
+      "bytes": 16663,
+      "git_blob": "dc719fd711f633ea3ce046c5663358cf063d7dab",
+      "sha256": "63072e2f97f84f86e874d6e71146dd2c3379d16808df4cdf330007b1af16c2be"
+    },
+    "metrics/pairwire_tail_ratios_001.csv": {
+      "bytes": 117,
+      "git_blob": "10f3c9d9f67dc1f266c48dadda12b4e896b2cbb0",
+      "sha256": "b613474dc304cae943390afa94215cd6c29d5a3ffd49b37264f747fd5b5a1c1e"
+    },
+    "metrics/pairwire_tail_sinks_001.csv": {
+      "bytes": 2102,
+      "git_blob": "55bf84740983dd082e8e00ee922ad3ae90e2b3d1",
+      "sha256": "7c85d5715f80b1e16235ef81ac82c9a698606bb947d9c8b66b9bfba919146402"
+    },
+    "metrics/pairwire_terminal_cover_001.csv": {
+      "bytes": 111,
+      "git_blob": "3fbb081904ace116492b496ad2d3def30d3e517c",
+      "sha256": "eeb1f0d27111e6971ce7f83cf4d239fa0fa58213f9da02ed7c47676b3a337e99"
+    },
+    "metrics/pairwire_terminal_histories_001.csv": {
+      "bytes": 332,
+      "git_blob": "c218d53b00e8109f309c4bb08f48b349f48673c9",
+      "sha256": "ce87578894a7e92082f08cb2a2843a2501542d01a4b5b8ccb1c7d15fba8cccfd"
+    },
+    "metrics/pairwire_terminal_scores_001.csv": {
+      "bytes": 341,
+      "git_blob": "1f1585f69f5cd4480b900ebd39edebf9e7d2f4ac",
+      "sha256": "9ef3f9f7db4a23a47a1d7ff5acdec842859315b494e34321d1262a77c22c01a9"
+    },
+    "metrics/pairwire_width_001.csv": {
+      "bytes": 3080,
+      "git_blob": "7aa76d34ca6c9c75be361485be076c2c084bae0d",
+      "sha256": "c22719dabda7d6a9c9b58475470d4f11e06eff24843c21f5c5983cdb65151337"
+    },
+    "pairwire.py": {
+      "bytes": 10355,
+      "git_blob": "0b166de8b0cd0c09b8fa76772bdfb7e1d6dbda3c",
+      "sha256": "fab6eb6b4db088f29c44d0c496195274807c3a278e5c63d2a4901329c317cea1"
+    },
+    "pairwire_alphabet.py": {
+      "bytes": 5642,
+      "git_blob": "3af4e344fa8c770aa84f7e4f1928ffd9d80cdef5",
+      "sha256": "a5ab356c544f8354ae16da897e7504e130db24bb4d8efa910e64b2c05c900845"
+    },
+    "pairwire_cascade.py": {
+      "bytes": 6671,
+      "git_blob": "f43a4a8c6488a6cb4dfef2421dfc186f952d607f",
+      "sha256": "d1cee45a5cad61f2d8a554cb31588d6ca9cd6104d402768c488442ff66143099"
+    },
+    "pairwire_columns.py": {
+      "bytes": 5932,
+      "git_blob": "c4ba85f5acc26e2d1b98c34421ffd492096e718a",
+      "sha256": "48d860d202fdfd6520dd5409bbe1a94df40992af5babc7445a9b522920c74520"
+    },
+    "pairwire_exhibits.py": {
+      "bytes": 9746,
+      "git_blob": "bc1150be7c1c5eb6959c8a3b6842ce87174202e7",
+      "sha256": "a61579000ff8e50dd07c7b4d229cd086e1bb87af98e76b7c548421a9aa471fdf"
+    },
+    "pairwire_feedback.py": {
+      "bytes": 9464,
+      "git_blob": "4b7e610f7b523b59895533f9d001667ca05a86cc",
+      "sha256": "c1bf7881aae9a7385941914826537efe5863455345feea39fbdd641c3b346b08"
+    },
+    "pairwire_frontier.py": {
+      "bytes": 6676,
+      "git_blob": "562e9be719931e4ba4547efd396cd97d4e10d2ed",
+      "sha256": "aa6fa436a11472470594849b62e5f0abf2d711621d9233d88ea116dc9e5443f1"
+    },
+    "pairwire_grade.py": {
+      "bytes": 8603,
+      "git_blob": "5320f491c8c6aac56f5a9c301c1fd362759d367a",
+      "sha256": "058cc35602a6cd72c2a7cfd61c4e8469fc59c45775fd5a4e4e241c24905d8e2e"
+    },
+    "pairwire_length.py": {
+      "bytes": 7749,
+      "git_blob": "86cf46e7f07bb46b7383e5d67432afa8482788f9",
+      "sha256": "d86f4331d30f4c47fc165c50026024f26a30c43d2bd2b991f4f16a127b1d4d21"
+    },
+    "pairwire_order.py": {
+      "bytes": 7862,
+      "git_blob": "f03df82d3a7605859b85333b7c70d9a488daa827",
+      "sha256": "91871d915acff82a606e60e92e7c7881d7b292815d6468b636996ed22a654ae8"
+    },
+    "pairwire_precision.py": {
+      "bytes": 7290,
+      "git_blob": "39a1a6ab0bcaafba1f85038838d1dc7fabc906e6",
+      "sha256": "420010d7fd95282438414530d5859035642509202143655b9d1825e437bdf831"
+    },
+    "pairwire_rank.py": {
+      "bytes": 4743,
+      "git_blob": "b78752ee9d7bb65562b447973251527b1d4ced05",
+      "sha256": "ef33474228f2f7cc9160156ba5ee885f21ef1fa1a13e049d5fbb13233d2b3f05"
+    },
+    "pairwire_tail.py": {
+      "bytes": 7731,
+      "git_blob": "08b48a9eca6b2edb580bbabd370b25308e08e945",
+      "sha256": "2eb81e84f1ba928acbfb7ac95ae34f8b8d93207a679a715f4e024aaf1d04bafe"
+    },
+    "pairwire_terminal.py": {
+      "bytes": 7000,
+      "git_blob": "06bda489639a6516958e5c164fed7ce34b484326",
+      "sha256": "bcf5ab9eb30ba59df691149c1e1f6fed93881d0f6c7f0883d351de8da7191f38"
+    },
+    "test_pairwire.py": {
+      "bytes": 3955,
+      "git_blob": "91d47bf820f99ef3e40150f7859044436d950f32",
+      "sha256": "d188d3ffb7b0f428452a1cdcff28a5b53c47489dc20e62f5efe9770d66f65ebc"
+    },
+    "test_pairwire_feedback.py": {
+      "bytes": 3714,
+      "git_blob": "f9cbe7234a3a4928dfb5f4fe770ad4cd779cf1ce",
+      "sha256": "9c4df6adcbd2a659870036f18878564972b73fe98b63f239aa76b0cf864bced4"
+    },
+    "test_pairwire_rank.py": {
+      "bytes": 2876,
+      "git_blob": "310f888b4fd22aafd588de8ba2340e20279452c3",
+      "sha256": "ce802c023ec7b9ffc5927a05f20dc6dee92d913a5a10675b139be68d09d615a6"
+    }
+  }
+}

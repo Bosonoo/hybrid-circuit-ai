@@ -1,0 +1,1401 @@
+<!-- page Abstract | 1.35 | 1.06 -->
+
+# How much noise can a shared average tolerate?
+
+::subtitle Sharp error limits for tracking exchanges among anonymous sites
+
+::author Author and affiliation pending   ·   Research article with proofs and verification software
+
+### Abstract
+
+::abstract A token starts at one of $n$ anonymous sites. On each of $T$ dates exactly two sites trade their contents. Sites learn their own participation and receive $m$ common noisy averages of bounded transmissions. With exact initial calibration, fixed continuous computations and no internal comparison oracle, we determine the supremum error per reading that allows correct local answers at every population size. It is $1/(2Pn)$ for silent idle sites and $1/(Pn)$ for private idle transmissions, where $P$ is the integer part of $2^{(T−1)/m}$. These expressions specify uniform coefficients of $1/n$. We establish attainment at the closed boundary in broad parameter ranges, including all scalar horizons after the first trade. For locally Lipschitz protocols in those ranges the best order of the worst decision margin drops from $1/n$ at fixed fractional slack to $1/n^{2}$ at the boundary. At the silent scalar limit, finite piecewise affine decisions fail, while one squared calibration value suffices. We also solve two silent scalar trades for an arbitrary alphabet with known multiplicities. Treating each unique symbol as one record can overestimate the tolerance by a factor approaching two. The proof combines a causal indistinguishability argument, an asymmetric bound on separated sums of real numbers and a finite certificate verified by exact integer arithmetic.
+
+::small **Keywords**   Zero-error communication, bounded noise, anonymity, temporal aggregation, piecewise affine circuits, restricted sums
+
+---
+
+### Reading guide
+
+The central packing argument and the two matching protocols are in Sections 3–5. Sections 7–12 distinguish a supremum from a feasible closed interval. The second main problem, concerning several unique symbols, starts in Section 13. The only computer-assisted lower bound uses a short, independently checkable certificate.
+
+### Status
+
+This is a theoretical study with exact computational checks. No learned controller is claimed to implement the constructions. The results concern one common error per observed scalar. Different errors at different receiving sites would change the problem.
+
+<!-- page 1   Anonymous exchange -->
+
+## 1   A bit carried by two participants
+
+Suppose Alice and Bob are told to exchange two private bits. They can recover each other’s bit from the sum by subtracting their own. In a large population the sum may be available only as part of an average. If the uninvolved participants send zero and all transmissions lie between zero and one, the elementary scheme asks the receiver to resolve a step of size $1/n$.
+
+Repeat the experiment tomorrow, allowing the participants to change. It is tempting to apply the same argument again. This amounts to assuming that the receiver can convert yesterday’s small decision signal into a fresh bit of unit amplitude for transmission today. A fixed continuous circuit, fed only the previous readings and its own participation flags, need not have this ability. The issue persists even if the final decisions are error free.
+
+::fig sceneexchange
+
+Consider the figure with the token initially at A. The first exchange moves it to B. The second involves two empty sites, so B still holds it. At the third, D must know whether it has just received the token. In a binary code with the first mark in the units position, B’s earlier record has value one and D’s has value two. Knowing the sum three, D can trace the other record back to the first contact. It never has to name B.
+
+This example motivates a different question. **How much of a site’s own participation history must its transmissions distinguish, even when the answer is only a bit?** The difficulty is that the other participant can be any site. It can also be a site that has remained entirely inactive until the final contact.
+
+The opening bit is exceptional. On its first contact the original holder becomes empty. Erasing that first mark from its record gives the same continuation as for an ordinary site that had always been empty up through that contact. This observation saves almost half the apparent address space. We show that no further saving is possible in the limiting geometry of the final signals.
+
+<!-- page 1.1   Main result | 1.24 | 1.04 -->
+
+### 1.1   The sharp coefficient
+
+There are $n≥2$ sites. Exactly one starts with a token. The integer $T≥1$ is fixed and each of the $T$ dates uses at most $m≥1$ scalar averages. Each site emits a number in $[0,1]$ on a use. An adversary can perturb each average separately by at most $δ/n$. The perturbed number is the same for all receivers. The sites start with the exact scalar $x=1/n$, available as the average of the opening bits. They have no other source of population information.
+
+Write $k=T−1$ for the number of earlier dates at the last trade. Define $P$ by the integer inequalities
+
+::eq 1 P^{m} ≤ 2^{k} < (P+1)^{m},      Q = 2^{k}+1.
+
+The distinction between the strict and weak signs here matters when $m$ divides $k$. For example two preceding trades and two channels give four ordinary histories and one exceptional history. Four boxes cannot separate all five records.
+
+**Theorem 1.** Assume the local maps satisfy the continuity and information conditions in Section 3. If all idle sites are silent, the supremum uniform noise coefficient is $1/(2P)$. If idle sites can send bounded values depending on their own histories, it is $1/P$. Equivalently, for $v=0$ and $v=1$ respectively,
+
+::eq 2 δ^{*} = ||1+v::2P||.
+
+Every smaller nonnegative coefficient works for every site, every population and every date. A larger coefficient fails even if only the last local answers are scored. Earlier scalar readings may affect later transmissions within the same date. The constructions attaining the strict inequalities need no such adaptation.
+
+The constant in (2) is uniform over arbitrarily large finite populations. One may improve on it at particular finite sizes. Indeed some of the protocols below tolerate a nonzero excess of order $1/n^{2}$ in the actual perturbation at each reading. This does not improve the limiting coefficient.
+
+The conclusions compare carefully specified classes. A fixed public idle baseline has the same upper bound as silence. Allowing each idle site to use its own record doubles the available range of the change in its transmission upon being marked. Exploiting the entire range requires the receivers to account for the idle contributions of the rest of the population.
+
+For example, with $T=5$ and $m=2$, the last exchange has $2^{4}+1=17$ competing records. A grid with four levels on each axis has only 16 positions. Five levels on each axis have spacing $1/4$ on the unit interval. Here $P=4$. At ten thousand sites the critical absolute perturbation is one part in 80,000 under silence and one part in 40,000 with private idle values. Both endpoints are feasible, by the divisibility condition below.
+
+<!-- page 1.2   Channels and horizon -->
+
+### 1.2   Why additional channels help
+
+With one measurement the tolerable coefficient under silence is $2^{−T}$. Doubling the number of sites halves the absolute allowance. One additional earlier date also halves it. With more measurements the same dependence on the number of sites remains, but the horizon enters through an integer root.
+
+::tab gridcost
+
+::fig costcurve
+
+The flat parts of the curves are exact. A new date can add many possible local histories without requiring an additional level on any channel. In the converse we allow sequential use of the channels. A claim that the sender must commit to a single code vector at the start would therefore be too strong. The vector in the proof is obtained by taking a population limit along coupled observations.
+
+<!-- page 1.3   Endpoint and margin | 1.21 | 1.04 -->
+
+### 1.3   When equality changes the computation
+
+At one date and one channel two relevant outcomes can force the ends of the allowed error bands to meet. Requiring correct answers for the closed error intervals rules out every deterministic decision at that input. There is a different possibility after an earlier exchange. The signal transmitted at the next date can depend slightly on what was observed before. A change of order $x$ in an individual transmission gives an order $x^{2}$ displacement of a center in the mean. At the boundary this small change can decide feasibility.
+
+**Theorem 2.** For $P=1$ the supremum in (2) is unattainable. For $P≥2$ it is attained in either idle model whenever at least one of the following holds.
+
+::enumerate 1 The number $m$ divides $k$.
+
+::enumerate 2 The integer $P$ equals three or five.
+
+::enumerate 3 The integer $P$ is at least seven.
+
+Our proofs leave open the nondivisible cases with $P$ equal to two, four or six. They establish the supremum there, without deciding feasibility at equality.
+
+::fig gridregion
+
+**Theorem 3.** In the positive cases of Theorem 2, among fixed locally Lipschitz circuits the sharp order of the worst signed margin is $x(s+x)$ for $0≤s≤1$, where $s=1−δ/δ^{*}$. The lower bound uses the same circuit across this interval. The upper constant can depend on the circuit. Section 11 states the more precise quantifiers, including negative slack. The rate concerns the scores before an external sign test.
+
+<!-- page 1.4   Further results | 1.75 | 1.109 -->
+
+### 1.4   Regularity and unique symbols
+
+A natural implementation uses affine maps and rectifiers. The corresponding finite piecewise affine scores already suffice for every strict radius. At equality the class itself becomes relevant.
+
+**Theorem 4.** With one channel and $T≥2$, silent idle sites and finite piecewise affine local decision functions cannot attain (2), even if the sends can be arbitrary continuous functions of the available data. In this statement the decision function takes the full real transcript and the calibration as arguments for fixed private flags. Adding one scalar input $x^{2}$, computed from $x$, suffices with otherwise piecewise affine local maps. With private idle sends and all local maps piecewise affine, equality is impossible at two dates but possible at three.
+
+The last case exploits the fact that the mean itself mixes population fractions and signal amplitudes. It makes a quadratic term available even when the local maps have no multiplication. The proof is a finite set of interval inequalities after a reduction to nine possible summaries.
+
+**Theorem 5.** Consider two silent scalar dates. Give the sites $q≥2$ possible opening symbols. Exactly $s_{0}<q$ occur once. The remaining symbols occur at least twice, and one can grow without bound as padding. The inventory is known as specified in Section 13. For $q≥6$ the supremum coefficient is
+
+::eq 3 ||1::2(2q−1)||    if    s_{0}=0,      ||1::2(2q−2)||    if    s_{0}≥1.
+
+Both bounds are attained. Section 13 gives the full classification for smaller alphabets, including four exceptions to attainment. To prove it we must simultaneously count final records and protect sums at the earlier date. A real-variable separation lemma supplies the missing constraint. Its finite part is certified independently of any optimizer.
+
+Earlier investigations in the same project studied a fixed, shorter exchange with discrete feedback and also studied score size with exact observations [@pair, @noise, @smooth, @reed]. Their techniques motivate separate controls in this work. A protocol using a comparison result as a new unit input is outside the continuity hypothesis here. A noiseless score bound does not price the error on a measurement used for subsequent communication. Section 2 explains these distinctions and the connections to external work.
+
+As a check on the normalization, take six symbols and compare zero, one and five singletons. The three coefficients are $1/22,1/20,1/20$. Adding four singleton designations after the first buys no additional tolerance.
+
+<!-- page 2   Related work | 1.23 | 1.034 -->
+
+## 2   Which previous problems are closest?
+
+### 2.1   Communications with no permissible error
+
+In Shannon’s zero-error formulation, two inputs confusable through a channel cannot represent distinct messages in the same code [@sha]. Witsenhausen’s side-information problem refines the conflict relation when a receiver already knows part of the source [@wit]. A direct source–channel formulation with decoder side information also appears in work by Nayak, Tuncel and Rose [@izs]. The common principle is that distinguishability is required only for source pairs which a legitimate receiver could confuse.
+
+Our receiver at a marked site knows its own private history. It need not decode the unordered pair, and the task would be easier if its partner’s identity were public. A further complication is that two candidate partners can arise in many different histories. They need only be competitors in **one** such history to impose a constraint on their limiting encodings. The proof in Section 3 constructs these histories simultaneously for each tested pair, then identifies the resulting code across different tests.
+
+The closer problem of zero-error function computation with structured side information is studied by Charpenay, Le Treust and Roumy [@ipair, @ijd]. Index coding also asks what one common broadcast can accomplish for receivers with different information [@ind]. There an encoder can have joint access to information which is distributed across our sites. No central encoder here sees the flags of the population.
+
+Two-way and interactive communication introduce a time order to the side information available to senders [@shan2, @comp]. The distinction matters for our upper bound. After a first scalar the two candidate senders are free to adapt to it. An argument that packs vectors prescribed before the first noise variable is realized would only treat a restricted class. The limiting transcript argument below puts the coupled adaptive sends into a single cube without removing their dependence at finite population size.
+
+Our rate parameter is a noise coefficient for a fixed finite number of uses across a growing population. We do not take a block-length limit or count the logarithm of the largest independent code in a fixed confusion graph. This precludes interpreting (2) as a conventional channel capacity in bits per use.
+
+### 2.2   Subtracting a known contribution
+
+Physical-layer network coding takes advantage of superposition instead of trying to prevent it [@pncv, @rel]. A requirement for bidirectional decoding is that the known contribution at either terminal must resolve the ambiguity of the remaining signal. Hierarchical exclusive codes and finite pulse-amplitude constellations develop this idea in physical relay models [@mlt, @ipam]. Ravi and Dey address function computation through a bidirectional relay [@rvr]. Our marked receiver’s subtraction is an instance of that established principle.
+
+<!-- page 2.2   Analog sums and relaying | 1.72 | 1.106 -->
+
+One important difference is the role of the other terminals. The two sites involved in a trade are not endpoints fixed for the duration of the protocol. An idle participant can be a future endpoint. It might need a record of a signal sent while it had nothing to do. Even at a single date the total of all idle signals can be much larger than the two informative deviations. Section 5 constructs a usable centered measurement without a device that counts private flags for the receiver.
+
+Analog computation over a multiple-access channel implements functions by transforming local inputs and combining their transmissions at a receiver. Nomographic representations and robust analog aggregation formalize such designs [@nom, @gld]. Discrete modulation introduces a further distinction between decoded sums and the underlying real function [@dig]. Our decoder uses exact inferences about small integer alphabets, but all signals carrying those inferences into later computations are constrained to vary continuously.
+
+Feedback in the binary adder channel and uniquely decodable signatures address related sum ambiguities [@biad, @uniq]. Zero-error models for adversarial multiple-access channels provide a separate comparison for the worst-case error quantifier [@jam]. In our model the adversary operates after a normalized arithmetic mean. The allowed error shrinks as the number of sites grows. There are no independent codebooks for the two senders. The same functions must work in both roles, on every allowable pair and in every order of events.
+
+Only two sites are marked. Ordinary sum recovery for a dilute input would suggest a scale proportional to $1/n$. The extra horizon-dependent factor in (2) is the cost of preserving enough private history through continuous exchanges. It is present even when all the terminal choices are binary.
+
+### 2.3   Identity, time and averages
+
+The distinction between identities and local observations has an established role in anonymous distributed computation. Angluin and coauthors analyze anonymous one-way interactions [@iaz]. History trees organize how agents are distinguished by receipt histories [@partView]. Di Luna and Viglietta characterize computations on anonymous dynamic networks under specific communication and knowledge assumptions [@anon22]. Blanc, Di Luna and Viglietta investigate the restriction to one-bit messages [@blank].
+
+The normal form below shares the idea of a finite observation history but has a different observational structure. Each agent receives exactly the same public values. The only variation at a fixed public transcript comes from its own opening symbol and participation flags. Interactions do not deliver distinguishable packets from the two marked sites. The opening calibration supplies a real scalar that tends to zero, and a uniform continuous algorithm cannot invert it into an unbounded population count.
+
+<!-- page 2.3   Anonymous dynamic computation | 1.58 | 1.085 -->
+
+Work on empirical distributions in anonymous networks treats the recovery of global frequencies as an objective [@ve1]. Here the calibrated frequency of the opening singleton provides a resource. We ask how that resource lets the sites use a sequence of other frequencies to maintain an individual state. Conflating estimation of population mass with the objective would miss this asymmetry.
+
+A trade history can be represented as a temporal graph with a single edge at each time [@tgdefs]. An edge is an instruction to exchange, rather than a communication channel to the other endpoint. Temporal graph networks preserve information at sites or along temporal walks, with expressivity depending on the updates and features [@tgn]. The depth–width perspective on distributed graph computation likewise relates model resources to the ability to distinguish separated graph inputs [@lou]. Our parameter $m$ limits shared scalar observations at each date. It imposes no limit on the size of a local table used between observations.
+
+The danger of treating the updates as ordinary message passing is apparent after one trade. A site that could receive its partner’s previous bit as a discrete message could follow the token at every date with a single private bit. Such a link is absent even when two sites take part in every trade. Every new fact concerning another site arrives through the noisy public mean.
+
+### 2.4   Expressivity and stability
+
+Neural communication using aggregated messages makes a common mean a natural architectural constraint [@comm]. Invariant pooling, injective multiset representations and the distinction between sums and averages have a substantial literature [@deep, @xu, @cardinal]. Finite-dimensional obstructions for continuous set representations depend on what is required of the embedding [@wag]. We fix one task on an extremely sparse distribution of local records. We do not require the network to embed arbitrary point sets or distinguish all input multisets.
+
+Amir and coauthors investigate neural injective functions on multisets and measures. Davidson and Dym analyze Hölder stability of multiset and graph representations [@amir, @dym]. A uniform inverse stability bound is stronger than what we need. Only conflicts relevant to an output impose separation. Conversely the adversary may perturb an internal communication that affects a later one. An analysis of the final embedding alone does not account for that feedback.
+
+Dilution of a local change is familiar from sensitivity bounds for soft attention [@hahn]. State tracking has been studied explicitly in language models [@li]. Mean aggregation is also treated from the standpoint of logical characterizations [@ve4]. A particularly relevant recent preprint of Bhattacharyya formulates symmetric computation with bounded support, Lipschitz gates and adversarially noisy sums [@sym]. Our sites are tied by symmetry, but uses are indexed by trade dates, the output is local, and exactly two participation flags change on a date. The channel constant depends on the combinatorics of these flags.
+
+<!-- page 2.5   New statements and exclusions | 1.51 | 1.074 -->
+
+There are older reasons to separate a fixed gap from a merely correct strict decision. Cutpoints of probabilistic automata, dynamics of recurrent implementations and the effects of analog noise offer different versions of this distinction [@rabinI, @casey, @shseq, @mass97]. The last work studies distributional noise. Our adversary need not have a density, and every boundary point is allowed. The horizon remains fixed as the population grows. The vanishing of a gap here is compatible with an exact strict decision at every finite population.
+
+### 2.5   What is being claimed
+
+The first claim is the exact coefficient (2) for a causal anonymous exchange in which sites are continuous at a common limiting transcript. Its ingredients have antecedents. These include conflict graphs, peak-limited constellations, self-subtraction, histories and a matching argument. The new issue is making the same conflict packing necessary across different histories and sufficient under shared causal constraints. In particular the private-idle construction must provide the idle total without consuming an additional use.
+
+The next claim concerns the boundary. With the same channel range, closed intervals may or may not be resolvable. In the positive cases we exhibit a vanishing perturbation selected by an earlier measurement. The perturbation also gives the achievable part of the margin law. The extra local squaring question has a precise scope. Finite rectified networks compute piecewise affine functions [@arora]. Recent work on activation functions and graph expressivity supplies a useful comparison [@mpl]. The obstruction in Section 12 comes from a decision along an adversarially chosen ray. It does not separate general graph network formalisms.
+
+Finally, the singleton problem requires some pair sums to be separated even from all the unprotected sums. Graph labeling and real rulers are close enough to merit a separate comparison in Section 13. The question differs from simply requiring all edges in a selected graph to receive different labels. It also differs from a ruler on which every distance is protected. An earlier real-ruler certificate is especially relevant to how we check the finite lower bound.
+
+### Provenance
+
+The project’s public notes disclose these results before this article [@mark, @grid, @triple, @verge, @crest, @plane, @two]. We give a consolidated argument and a reproduction procedure. We treat the notes as prior public disclosures of this project, not independent replications. The closest outside works we located did not state these task-specific results under the joint assumptions given here. We make no claim that a differently formulated result cannot imply one of them. The distinction is particularly important for the combinatorial sublemmas.
+
+No training run, successful response, or empirical advantage of a recurrent architecture enters these proofs. The finite evaluations are implementation and proof checks. The general theorems do not extrapolate from the largest tested population.
+
+<!-- page 3   Protocol and quantifiers | 0.94 | 0.991 -->
+
+## 3   A uniform protocol
+
+Let $a_{i}$ be the opening bit of site $i$, with $∑_{i}a_{i}=1$. On date $j$ a mark vector $b_{j}$ contains exactly two ones. Write $c_{i,j}$ for the true bit after the exchange. Set $c_{i,0}=a_{i}$. If $i$ is unmarked then $c_{i,j}=c_{i,j−1}$. If $i$ and $p$ are the two marked sites then $c_{i,j}=c_{p,j−1}$ and conversely. These bits are targets, not inputs to the protocol.
+
+The private inputs at the start of date $j$ are exactly
+
+::eq 4 w_{i,j}=(a_{i},b_{i,1},…,b_{i,j}).
+
+Every site also knows the date, the use within the date, $x=1/n$, and the previous public observations, including earlier uses on this date. For use $l$ of date $j$, denote the prior observations in order by $Y_{<j,l}$. A single local rule shared by all sites gives
+
+::eq 5 u_{i,j,l}=F_{j,l}(w_{i,j},x,Y_{<j,l}) ∈ [0,1], // Y_{j,l}= x ∑_{i} u_{i,j,l} + ε_{j,l},     |ε_{j,l}| ≤ δ_{j} x.
+
+The second line is the entire public channel. A score $R_{j}$ is a function of the same arguments with the current observations included. Require $(2c_{i,j}−1)R_{j}>0$ at every site. Neither the truth bit nor the sign of a score becomes a new discrete input. Under silence, $u_{i,j,l}=0$ whenever $b_{i,j}=0$. Under the private-idle rule the transmission is unrestricted within its range, even then.
+
+A finite recurrent circuit with continuous real updates unrolls into this model by composition. Conversely the finite private word and finite transcript can be stored in slots selected by the clock. This equivalence is for a fixed horizon. Local width and the number of states used to describe the possible operations may depend on the horizon. They may not depend on population size. Any random choices would need a separate correctness convention. Throughout we study deterministic protocols.
+
+### 3.1   A limit independent of the trade history
+
+For each private word, the maps in (5) are continuous functions of the real arguments on a neighborhood of their limiting inputs. The score has the same requirement unless an upper bound explicitly relaxes it. This includes the boundary $x=0$. A map merely continuous at every positive calibration, such as division by $x$, need not qualify.
+
+**Lemma 1.** For fixed numbers of dates and uses, all admissible public transcripts have the same limit as $n$ tends to infinity. The convergence is uniform over histories and errors with bounded coefficients. For a fixed private word the individual transmissions also converge uniformly to limits determined by that word alone.
+
+**Proof.** Before the first use, only the known scalar $x$ needs to converge. On every date at most $1+2T$ sites have a nonzero entry in their private histories. At a fixed public prefix, all remaining sites transmit the same number, say $u_{0}$. Replacing the exceptional transmissions by this number changes the mean by at most $(1+2T)x$. Consequently the next observation differs from $u_{0}$ by at most $(1+2T+δ_{j})x$.
+
+<!-- page 3.1   The common limiting record | 0.7 | 0.956 -->
+
+If all preceding observations tend uniformly to a single prefix, continuity at that prefix and zero calibration makes $u_{0}$ converge uniformly. This proves the next assertion by induction over scalar uses. Apply the same continuity to any fixed private word to obtain its limiting transmission. There are finitely many such words, so one population threshold suffices for a given tolerance. This also proves the claim if the populations use different admissible histories at each size. A finite composition of locally Lipschitz updates gives the stronger deviation bound $O(x)$ by the same induction.
+
+A useful consequence concerns a record $w$ just before date $j$. Consider its two completions, with and without a mark on the date. Form the vector of limiting increments
+
+::eq 6 D_{l}(w)=F_{j,l}((w,1),0,Y^{0}_{<j,l})−F_{j,l}((w,0),0,Y^{0}_{<j,l}).
+
+The public input here is the same limiting prefix $Y^{0}$ in both terms. It need not be zero under private idle transmissions. The increment lies in $[0,1]$ with silence and $[−1,1]$ with private idle transmissions.
+
+### 3.2   Pairwise conflicts
+
+Just before date $j$, consider the set $W$ of the $2^{j−1}$ records of an initially empty site, with all possible earlier marks, and the extra record S of the opening holder never yet marked. We will use the term ordinary for records of initially empty sites in this argument.
+
+**Lemma 2.** Any two different records in $W$ can be realized at two sites in the same past, with the token at exactly one of the two. This can be done on seven sites, leaving two initially empty sites untouched throughout. Additional empty sites may be included without changing the construction.
+
+**Proof.** If one record is S, leave it untouched. Execute the other site’s required marks with spare empty partners. On dates on which neither is marked, trade two spare sites. If both records are ordinary, retain the token at a separate site up to the last earlier date at which the two records differ. At that date exchange the opening holder with the unique specified site that participates. At all later dates the two specified sites trade together or both stay idle. The token therefore remains among the two. At other times a required single mark uses a spare site and a pair of zero flags uses two spare sites. The two specified sites, the opening holder, two spares and two reserved sites suffice.
+
+::fig stages
+
+<!-- page 3.3   Sequential coupling | 2 | 1.15 -->
+
+The prefix can depend on the two records. There is no claim that all records coexist in one population. Indeed very few of the exponentially many records can occur at once. The assertion that matters for the code is that a given record has the same **limiting** increment in all the tests involving it. At finite $n$, different prefixes can give different increments. The possibility of using that difference is essential to the endpoint constructions.
+
+### 3.3   Why feedback cannot beat the packing
+
+**Lemma 3.** If exact local decisions are required at date $j$, then for distinct $w,z$ in $W$ and $m_{j}$ uses at this date,
+
+::eq 7 max_{l≤m_{j}} |D_{l}(w)−D_{l}(z)| ≥ 2δ_{j}.
+
+**Proof.** Let U and V be the two sites in the preceding construction. Fix their common past and couple all previous errors, for example by taking them zero. At date $j$ let the test site J trade either with U or with V. Its private word is the same in both worlds. Its required output changes sign.
+
+Suppose all differences in (7) were strictly less than $2δ_{j}$. At a use for which all earlier readings have been coupled, all transmissions except those of U and V agree exactly across worlds. The difference of the clean means is $x$ times the difference of their finite-population increments, evaluated at that common prefix. By Lemma 1 its absolute value is strictly below $2δ_{j}x$ for large enough $n$. Give both worlds the midpoint of the two clean observations. Each required error is allowed. Repeating this choice couples the whole date, contradicting the output requirement at J. Finiteness and uniform convergence justify taking one sufficiently large size throughout.
+
+For $Q_{j}=2^{j−1}+1$ let $P_{j}$ be the least positive integer with $(P_{j}+1)^{m_{j}}≥Q_{j}$. Divide each interval of the increment cube into $P_{j}$ equal parts, assigning shared endpoints consistently. Its $P_{j}^{m_{j}}$ boxes cannot accommodate the records one per box. Two increments are within $(1+v)/P_{j}$ in every coordinate. This proves
+
+::eq 8 δ_{j} ≤ ||1+v::2P_{j}||.
+
+The same inequality for silence holds with a common public baseline instead of zero, since subtracting the common limiting idle value just translates each unit interval. For constant $m$ the largest $P_{j}$ occurs at the last trade, possibly with ties. Nothing in the proof needed earlier accurate decisions.
+
+<!-- page 3.4   What is packed | 1.34 | 1.049 -->
+
+### 3.4   Why the cube argument is sharp
+
+A record needs an increment vector, rather than a marked-send vector alone. If an additional site becomes marked, its idle transmission is lost at the same time. The distance between two possible effects is measured in the maximum norm because the adversary can move each observed coordinate separately.
+
+::fig ibox
+
+Consider $j=3$ and $m=2$. The preceding words 00, 10, 01 and 11 of an empty site, together with S, constitute five pairwise conflicts. Under silence one of the four boxes must contain two of their increment vectors. The maximum coordinate difference of this pair is at most one half. Hence a noise coefficient strictly above one quarter permits a coupling. Private idle values replace one half by one in the last comparison.
+
+There are two gaps between this proof and a construction. First, the particular five records are not the entire set of private histories. The opening holder might have traded earlier. A code that blindly separates all eight histories at this example size would happen to fit the same grid. With other horizons the extra records change the limiting coefficient. Second, a packing only permits distinguishing a change when all other contributions can be accounted for. In the private-idle case the receiver is not given the sum of the idle transmissions.
+
+The first gap is closed by an erasure that preserves every bit needed for backward inference. The second is closed by an assignment with a publicly computable total. We will use spare space at the scale of one grid step for the strict results. At the boundary we must instead create smaller, data-dependent displacements. These three steps use different arguments.
+
+**Limitation of (8).** Equality in the packing only forces the existence of two limiting increments at distance at most $2δ_{j}$. Forcing actual interval overlap at finite size would require a weak inequality on the actual distance. The difference between the two statements can be arbitrarily small and still prevent an exact coupling.
+
+<!-- page 4   Silent sites | 0.74 | 0.963 -->
+
+## 4   Achievability when idle sites are silent
+
+Let $j$ be the current date. A record before the trade has one opening bit and $j−1$ earlier flags. Give it one of the following labels, using little-endian order for flags throughout. If the opening bit is zero, encode the mark word as the integer whose digit at place $2^{h−1}$ is the mark at date $h$. If the opening bit is one and there has been no contact, assign the special value $2^{j−1}$. Otherwise use the ordinary integer after changing the first one in the mark word to zero. We call the resulting bits retained flags.
+
+**Lemma 4.** Any site’s current token bit can be recovered by descending through the dates, provided a retained contact with a known current record permits identification of the partner’s preceding label.
+
+::fig isteps
+
+Indeed, S always returns one. A final retained zero permits the last date to be skipped. On an ordinary idle date this is immediate. A suppressed opening contact also permits skipping, because it leaves the true bit equal to zero and the resulting ordinary prefix contains only zeros. At a retained one, strip that mark to obtain the same site’s preceding ordinary record. This record is valid for subtracting the site’s contribution at the corresponding exchange. Continue with the other participant’s preceding label. Every backward step reduces the date and preserves the answer. An ordinary empty word at date zero returns zero.
+
+Notice two details. The opener’s *earlier* label at the first exchange is S. It is available if a backward computation coming from the other end of that exchange needs it. By contrast the suppressed mark cannot be used to infer a contact that never happened. The recursive computation never requests a subtraction from the suppressed end with a fictitious all-zero label.
+
+Only the opening holder is eligible for suppression. Discarding the first mark of a site that began empty would discard precisely the event in which it might first acquire the token.
+
+### 4.1   Tents with vanishing height
+
+At date $j$ choose any injection of the $Q_{j}$ labels into the $m_{j}$-fold product of $0,…,P_{j}$. A marked site with digit $d$ transmits $d/P_{j}$. All other sites transmit zero. A scalar observation multiplied by $P_{j}$ differs from $ax$, the rescaled sum of the two marked digits, by at most $ρx$ with $ρ=P_{j}δ_{j}<1/2$. Choose this $ρ$ or a larger constant strictly below one half.
+
+<!-- page 4.1   Decoding at a shrinking scale | 0.87 | 0.981 -->
+
+The following continuous function of the real observation $z$ and calibration $x$ acts as an indicator for the proposed sum $a$. Its value on true inputs is zero or $x$.
+
+::eq 9 L_{a}(z,x) = max(0, min(x, ||x/2−|z−ax|::1/2−ρ|| )).
+
+On the band for $a$ the numerator is at least $(1/2−ρ)x$. On every other band the numerator is nonpositive. The denominator is a fixed design constant. All operations are piecewise affine in the input variables. At $x=0$ the correct limiting value of every indicator is zero.
+
+We use the same convention for other finite tests. Minimum implements conjunction of scaled indicators, maximum implements disjunction, and subtraction from $x$ implements negation. Literal flags can select an indicator of height $x$ directly. For a fixed finite table, form one conjunction per input row and take the maximum over rows with the specified output. Distinct rows can also contribute their values to a sum when their indicators are disjoint. This realizes every required finite lookup with no division by the received calibration.
+
+### A pair sum does not have to identify the pair
+
+All receivers can decode the sums and store them. A site performing the recursion knows the self label at a retained exchange, hence each of its self digits. Subtract each one from the corresponding digit sum. Since the words are injected into the grid, the vector identifies the partner’s preceding word. A receiver that has no reason to perform this subtraction on a given date can still store the observation. The lookup is evaluated again if a later backward path reaches that date. No public transcript of decisions is supplied.
+
+### 4.2   Decoding costs
+
+By Lemma 4 and the scaled logic of (9) each answer can be formed with value $x$ for a token and $−x$ for an empty site. Computing a separate backward descent at each prefix gives all the required answers, even when the number of uses and the error coefficient vary by date. This proves the silent lower bound matching (8).
+
+The general lookup can be large. For a single scalar at each date, the label itself fits in $[0,2^{j−1}]$. Subtract the known contribution before decoding. The remaining observation differs by at most $ρx$ from an integer multiple of $x$. A descending greedy computation suffices. Let $R$ be the current residual. At binary weight $p$, set
+
+::eq 10 B = max(0,min(x, ||R−(p−1+ρ)x::1−2ρ|| )),     R ← R−pB.
+
+Start with $p=2^{j−1}$, halve the weight at each step and finish with one. Before each step the integer residual is between zero and $2p−1$. If it is at most $p−1$ the numerator is nonpositive. If it is at least $p$, the quotient is at least $x$. The subtraction therefore removes exactly the scaled leading bit, leaving the same absolute error for the next step. This inductive argument uses neither an unbounded slope at zero nor roundoff assumptions. It also handles a residual just below zero on a zero digit.
+
+<!-- page 4.3   Calibration error | 0.7 | 0.956 -->
+
+In a backward descent the self prefix may already have been inferred from earlier signals. Store the individual flags at scale $x$, add their binary multiples, and use the result directly for subtraction. A retained mark permits the computation to continue with the newly decoded word. A zero retains the previous prefix with the last position dropped. A special label stops the search. All these transitions can be gated by scaled logic.
+
+With one stored receipt per date and space for a constant number of binary words, a terminal answer needs $O(T)$ real registers and $O(T^{2})$ piecewise affine operations. The operation count includes copying a word at each step. It does not price bit precision or coefficient size. In particular some binary multipliers grow exponentially. The existence statement in Theorem 1 does not impose either a uniform bit budget or a polynomial table-size bound.
+
+### 4.3   Perturbing the opening measurement
+
+The exact initial scale is a useful idealization. Consider a variant with $m$ uses per date and the same coefficient $δ$ also bounding the error on the initial mean. Write $X$ for the observed calibration. The true scale satisfies $|X−x|≤δx$. No correction for $X$ is assumed. Under silence, decode each digit sum $a≤2P_{j}$ around the new center $aX$. The distance from this center is at most
+
+::eq 11 |P_{j} Y−aX| ≤ P_{j}δ x + 2P_{j}δ x ≤ 3Pδ x.
+
+Since $X≥(1−δ)x$, the right side is strictly less than $X/2$ when $δ<1/(6P+1)$. A tent of height $X$ then gives the same logic as before. For a constant idle signal of one half, center the observation as $P_{j}(Y−1/2)+P_{j}X$. The coefficient on the scale error becomes $P_{j}−a$, of absolute value at most $P_{j}$. The total bound improves to $2Pδ x$. Thus $δ<1/(4P+1)$ suffices.
+
+::tab bounds
+
+Both statements concern fixed public idle values. A private idle scheme with imperfect calibration has to estimate its own baseline as well. We do not assume a free observation of that quantity. The converses for exact calibration remain upper bounds, since the adversary could make the opening observation exact.
+
+<!-- page 5   Variable idle signals | 1.75 | 1.109 -->
+
+## 5   Using the idle population
+
+A marked transmission and its idle alternative are individually constrained to $[0,1]$. Their difference may range from minus one to one. Merely mapping a record to a number in this doubled interval does not implement the channel. The receiver also has to reconstruct the sum that would have been sent with no marks at the current date.
+
+In one coordinate choose an idle bit $B$ and a digit $d$ in $0,…,P$, compatible in the following sense. For $B=1$ allow $d≤P/2$. For $B=0$ allow $d≥P/2$. At equality either choice is possible. The idle voltage is $B$. The marked voltage and the measured quantity after centering are
+
+::eq 12 U=B+||2d::P||−1,     Z=||P(Y−b+2x)::2||,     b=x∑_{i}B_{i}.
+
+The definition of $b$ uses the idle bit even for a site that is currently marked. The compatibility rule gives $0≤U≤1$. For marked digits $d,e$, the receipt obeys
+
+::eq 13 |Z−(d+e)x| ≤ ||Pδx::2||.
+
+Thus $δ<1/P$ is sufficient for exact scaled recovery of the pair sum if the total $b$ is known at the receiver. Two issues remain. Can we assign compatible labels to all the records? Can the required idle totals be extracted from information already public?
+
+A convenient strategy uses the literal private history, including the original opening bit, up to the penultimate date. It learns the mark of the original opening site publicly on each of those dates. At the last date all histories of that site can use a common special label, even if it no longer holds the token. The earlier data permit expansion of that label into the correct literal record.
+
+This special label therefore has a different meaning from S in the deletion construction. It denotes an original site. It must not automatically return the answer one. At earlier dates the public inference concerns the original holder’s participation, never the current token location. We next prove the assignment and then verify this accounting by induction.
+
+### 5.1   A matching lemma
+
+Call a binary vector of idle bits a sign vector. A grid point is compatible with a sign vector if it satisfies the corresponding digit inequality in every coordinate.
+
+<!-- page 5.1   Assigning signs | 1.27 | 1.039 -->
+
+**Lemma 5.** Let $V$ be a subset of the digit grid that is invariant under reflection of any subset of coordinates, each reflection sending $d$ to $P−d$. If $|V|≥h2^{m}$, each of the $2^{m}$ sign vectors can be assigned $h$ distinct compatible grid points, with no point reused across vectors.
+
+**Proof.** Form a bipartite graph. On the left put $h$ copies of every sign vector. On the right put the points of $V$. Join compatible pairs. First split one unit of mass at each point equally among all sign vectors compatible with it. Every point is compatible with at least one. Reflection interchanges the two signs of any coordinate without changing the incidence relation or the splitting rule. Thus each sign receives exactly $|V|/2^{m}$, at least $h$.
+
+For any collection of copies of left vertices, consider the underlying distinct sign vectors. Their neighbors have total unit capacity at least $h$ times the number of those sign vectors, which is at least the number of copies in the collection. Hall’s theorem now gives an integral matching saturating the left side [@hall]. This is an existence argument for a table fixed before any history is observed. The protocol never randomizes the transmission.
+
+### Parity classes
+
+When $P$ is even, reflection preserves the parity of the sum of all digits. Each parity class is itself reflection invariant. The difference between the sizes of the two classes is
+
+::eq 14 ∑_{d_{1},…,d_{m}} (−1)^{d_{1}+⋯+d_{m}} = ( ∑_{u=0}^{P} (−1)^{u} )^{m}.
+
+This is one for even $P$ and zero for odd $P$. For odd $P$, the compatible sets for different signs are disjoint boxes with $(P+1)/2$ integers per axis. Within each box the alternating sum factors in the same way and has magnitude at most one. The two parities within a box are therefore as evenly divided as its size allows.
+
+### 5.2   Preparing the final observation
+
+Work with the common final grid parameter $P$ and $δ<1/P$. At date $j<T$ the literal records have $j$ bits. For $j≤m$ use the opening and previous flags as the idle bits, padding by zeros. Use compatible corners of the grid, with digit $P(1−B)$. The totals of the opening and each earlier participation coordinate are one and two respectively. The receiver therefore knows every $b$ in (12). The first recovered digit sum directly determines whether the opening site participates.
+
+For $j>m$, use the first $m$ earlier flags as idle bits. Every idle total is now $2x$. For each sign vector there are
+
+::eq 15 h=2^{j−1−m}
+
+records of each opening bit. Assign them compatible grid points with the **sum of digits congruent to their opening bit modulo two**. When $P$ is even, each parity class contains at least $2^{k−1}$ points, since the grid has at least $2^{k}+1$ and the class imbalance is one. This is at least $h2^{m}$ because $j≤k$. Apply Lemma 5 twice.
+
+<!-- page 5.2   Learning the original marks | 1.29 | 1.042 -->
+
+When $P$ is odd, each compatible box has strictly more than $2^{k−m}$ points. This follows from $(P+1)^{m}≥2^{k}+1$. Since $k≥j>m$, the even integer $2^{k−m}$ suffices to supply $h$ of each parity, by the count following (14). Assign separately within each box.
+
+The sum over the coordinates of the decoded pair sums now gives the sum of their opening bits modulo two. Since at most one participating site could be the original holder, this determines its participation exactly. In particular such a recovery is possible without knowing either participant’s previous flags.
+
+All parity operations on observations mean finite table operations of height $x$. The full-amplitude transmission itself depends on the literal record alone. It need not select a full-amplitude action by listening to a low-amplitude result. Computing a parity on the outside of a discontinuous interface and feeding that bit back would give a different model.
+
+### 5.3   The final assignment
+
+For $k≥m$, the $2^{k}$ initially empty records require $h=2^{k−m}$ points for each sign vector of the first $m$ marks. With even $P$, reserve the all-center point for the original opening site. Its idle vector can be zero. The remaining points are reflection invariant and at least $2^{k}$ in number. Lemma 5 assigns the rest. With odd $P$, each sign has strictly more than $h$ compatible points. Use one of the spare points for the opening label, choosing the all-zero sign.
+
+On each of the first $m$ dates the total of the marks was two. Consequently twice the scale minus the scaled participation bit of the original opener is exactly the idle total contributed by ordinary sites to that coordinate. The opening site adds nothing. All required quantities are available before the last observation. No information about the last pair is needed for this centering.
+
+When $k<m$ the final record of an initially empty site can be represented by its $k$ marks, a zero opening indicator and trailing zeros. Use this as the idle vector. The original holder uses zero marks and a one opening indicator. The compatible corners separate the labels. The older mark totals are computed as above, the indicator has total $x$, and unused coordinates have zero idle total. This covers one date.
+
+Subtract the known self digit from the last recovered sum for every marked receiver. If the partner label denotes the original opening site, expand it to the earlier public history. All other partner labels decode literally. The backward descent now uses literal flags throughout, recovering the opening bit at the end. Unmarked receivers at the last date retain the preceding result. Each initial segment before the last date already has its literal decoder.
+
+This proves the private-idle achievability in Theorem 1. In particular every local map for strict radii can be chosen piecewise affine. On the real transcript, every apparently discrete decision in the proof has a bounded implementation using (9). The geometric gain of a factor of two is achieved for all fixed horizons and channel counts. Neither a separate return path for idle totals nor intermediate hard thresholding is required.
+
+<!-- page 6   Changes in the task | 0.96 | 0.994 -->
+
+## 6   Where the bounds change
+
+### 6.1   Different dates and different objectives
+
+Let the numbers of scalar uses and the coefficients now depend on the date. Under silence the necessity of (8) holds on every date even when only the final local scores matter. After creating the ambiguity at J on an earlier date, fill all remaining trades with two other sites. Never mark U, V or J again. The two sites whose prior records differ are silent. The other sites transmit identically along coupled observations. The opposite bits at J persist through the end. The same argument works for a common idle baseline but does not follow for arbitrary private idle values. An unmarked site might convey information about the earlier ambiguity.
+
+For a single common coefficient the sharp silent supremum in this version is therefore the minimum of the right sides of (8). Each strictly smaller vector of coefficients is feasible component by component using the construction in Section 4. Endpoint decisions need a separate argument.
+
+### A top score instead of signs
+
+Suppose only the largest score after $T$ matters and each site knows the last mark without a final reading. Use the strict sign procedure through $T−1$. Give an unmarked previous holder $3x$, give a marked previously empty site $x$, and give all others zero. If the token moved, exactly one participant was empty, and no unmarked site has the old token. If it did not move, the unmarked holder wins. Thus winning a comparison is easier than getting every sign right. This also covers the first trade.
+
+For $T≥2$ consider the competing records just before date $T−1$. Couple the histories ending with pairs $(U,J),(V,K)$ and $(V,J),(U,K)$, where J and K were reserved. The winner among J and K must reverse. Their private flags do not change between histories. Repeat the packing argument with the increment comparing flag suffixes 10 and 01 over the last two dates. The dimension is now $m_{T−1}+m_{T}$. In each coordinate one world is idle for the sender, so the side length is one under silence and at most two with private idle sends. This gives an upper bound with $2^{T−2}+1$ competing records in that dimension. We have no general matching ranking theorem here.
+
+### 6.2   An unseen trade and repeated opening bits
+
+There is an exact ranking variant. After all $T$ dates let one further unknown pair trade with no observation of the mean. Each site learns its own new mark. Require a unique largest score then. With silent idle sites the signs through $T$ suffice by the preceding rule. For necessity create the ambiguity at date $j$ and pad the remaining dates through $T$ as above. In each world exchange whichever of U,V did not meet J at date $j$ with the untouched K on the extra date. Exactly one of J and K now holds the token. Its identity differs across the two worlds. Neither their private records nor the common observations distinguish the worlds. This forces (8) at each earlier date.
+
+The extra unknown trade changes the necessary communication for a final ranking. This is an illustration of the need to specify what information is available after the last scalar. An external comparison can exploit an unmarked old holder’s information. The independent sign at an empty marked site cannot do that.
+
+<!-- page 6.2   Further exchanges and several tokens | 1.75 | 1.109 -->
+
+### More than one token
+
+Suppose instead that a fixed known number $b≥2$ of sites open with one. The other sites open with zero. Swapping equal symbols is allowed. The opening calibration can be obtained by dividing the opening mean by $b$. For the final local problem replace the number $Q$ in (1) by
+
+::eq 16 Q=2^{T},       P=min {p≥1  |  (p+1)^{m}≥Q}.
+
+All literal opening and flag histories now conflict. For equal flag patterns and distinct openings, trade the two sites together whenever they are marked. Their bits stay different. For differing flag patterns, take the last differing date. Realize arbitrary earlier flags using spares. Trade the participating site on that date with an outside site carrying the bit opposite to the nonparticipant’s current bit. If a one is required, at most one of the two sites can already have one. Another is available. If zero is required, choose the population sufficiently large. The two sites’ bits differ thereafter because their later flags agree. Reserve J separately as before. The argument yields the full literal packing.
+
+### 6.3   Which inventories allow a count alone?
+
+With repeated ones, silent achievability follows by the literal decoder without an erasure. With private idle sends use compatible corners for $j≤m$. For $j>m$ each sign vector needs $2^{j−m}$ compatible labels because the opening bit now stays in the record. The whole grid is reflection invariant and has at least $2^{T}$ points. Lemma 5 supplies the assignment. Each idle sum is either an opening count or a mark count. The common supremum is again (2), with (16).
+
+More generally suppose the opening alphabet has $q$ symbols, each occurring at least twice. Fix the counts of all but a background symbol as the population grows. Use $Q=q2^{k}$. If two tested records differ in their flags, the same last-difference proof works. For any symbol distinct from the nonparticipant’s current symbol there is at least one outside copy, even if one copy is currently at the participating site. With equal flags trade the two sites together. The exact initial scale is assumed. Nonbackground sites remain a bounded number in the population limit.
+
+A local answer can now be represented by one positive component for the correct symbol and negative entries for all others. The silent proof applies without a width condition. For the private-idle construction with $k≥m$, pad each prior mark word to $k$ positions with trailing zeros. Use the first $m$ positions as the sign vector. For each opening symbol a full padded table with $2^{k−m}$ rows per sign is sufficient. The idle totals are zero on padded flags and two marks on genuine earlier flags.
+
+<!-- page 6.4   Singletons and literal recovery | 1.75 | 1.109 -->
+
+### A single singleton
+
+If $B$ ordinary symbols have at least two copies and one other symbol occurs once, the corresponding count is $Q=B2^{k}+1$. Use all ordinary records and one untouched representative of the singleton in the converse. For two ordinary records the argument with two available copies still works if there are at least two ordinary symbols. If there is only one, use Lemma 2. For an untouched singleton versus an ordinary record, keep the singleton out of all trades. Literal recovery except at the last date again suffices, provided the original singleton’s previous marks can be recovered from the public observations.
+
+### 6.4   Paying for the special record once
+
+For the preceding alphabet with a single singleton, under silence the earlier literal records at date $j<T$ require $B2^{j−1}$ ordinary labels and $2^{j−1}$ singleton labels. Assign ordinary words to points of even total digit sum and the singleton words to points of odd total. Each parity has at least $⌊(P+1)^{m}/2⌋$ points by (14). This suffices since $j≤k$ and $(P+1)^{m}≥B2^{k}+1$. The parity of the recovered pair sums gives the original singleton’s mark bit. At the last trade the singleton occupies just one label. Expand it using those public marks. This works also when there are no earlier dates.
+
+With private idle signals assume $k≥m+1$. Pad earlier mark words to $k−1$ positions and use the first $m$ bits as the sign vector. Assign $B2^{k−1−m}$ ordinary words per sign to even points and $2^{k−1−m}$ singleton words per sign to odd points. With even $P$, Lemma 5 applies to each parity. With odd $P$ each sign box has strictly more than $B2^{k−m}$ points. This last integer is even, so either parity has at least $B2^{k−1−m}$ points. In each actual earlier observation the idle total is determined by the two marks per genuine date and zeros elsewhere.
+
+The last assignment uses $B2^{k−m}$ ordinary records per sign, and one reserved point for the original singleton. The central reservation for even $P$ and the spare point for odd $P$ give the same public baseline computation as in Section 5. This proves the exact supremum for this family under the stated width condition. We do not transfer the full boundary results for one token to these other inventories.
+
+When there is more than one singleton, it is tempting to save one label per unique opening symbol in exactly the same way. At the first date, however, parity alone can only distinguish two classes. In the two-date problem a savings at the last date creates requirements on **which pair sums are distinguishable** at the first. The price of this constraint can exceed the simple record count even for radii strictly below the predicted bound. We return to that question in Section 13.
+
+<!-- page 7   A decoder for the closed boundary | 1.75 | 1.109 -->
+
+## 7   A small displacement at equality
+
+The next four sections prove the positive part of Theorem 2 together with a stronger margin bound. In all cases with one token use
+
+::eq 17 s=1−δ/δ^{*},     t=||min(Kx,1/2)::P+1||,     b_{0}=||x(s+t)::2||.
+
+Here $K≥1$ is any fixed design constant and $−t/2≤s≤1$. A negative $s$ denotes a small increase in the permissible error. The circuit is not told $s$. The displacement $t$ is computed from calibration. The letter $t$ in this part is never a date. Our target is a signed score of magnitude at least $b_{0}$, always positive on this range. At $δ=δ^{*}$ the slack vanishes.
+
+### 7.1   Preliminary coordinates
+
+Some coordinates can use a smaller integer alphabet $0,…,D$ with $1≤D<P$. A participating site emits $d/D$ under silence and can use the same signal with its complement as the idle signal under private transmissions. Alternatively, use the sign construction (12) with $P$ replaced by $D$. Denote the received mean by $Y$. For the three conventions take, respectively,
+
+::eq 18 DY,     ||D(Y−1+2x)+x∑_{i} d_{i}::2||,    ||D(Y−b+2x)::2||.
+
+For the complement formula the mean of all hypothetical idle values equals $1−x∑_{i}d_{i}/D$. Inserting the two changes on contact gives the displayed expression. The third uses the idle bit population mean $b$. When these totals are used, we specify their recovery before the corresponding measurement is interpreted.
+
+Each centered value differs from the scaled marked digit sum by at most $xD(1+t/2)/(2P)$. The maximum relative error is strictly below a half step because
+
+::eq 19 ||D::P|| (1+t/2) ≤ (1−1/P)(1+1/(4(P+1))) < 1.
+
+Equation (9) with this fixed worst-case bound therefore gives exact indicators of height $x$. We can use a preliminary inference to choose a small subsequent displacement. We cannot use it to choose between two arbitrary unit values at a later transmission.
+
+<!-- page 7.2   Confidence without a hard decision | 1.54 | 1.079 -->
+
+### 7.2   Recovering records without amplification
+
+A full coordinate can use levels in $[0,P]$ adjusted to values $f(d)$, with the same centering formulas at denominator $P$. Subtraction of the self term leaves the true partner center plus an error of at most $x(1−s)/2$. Whenever the relevant alternatives are separated by at least $1+t$ in digit units, use the following response for a possible center $xf(d)$ at the resulting observation $z$.
+
+::eq 20 C_{d}(z) = max(0, x(1+t)/2−|z−xf(d)|).
+
+The true alternative has response at least $b_{0}$. Each other allowed alternative has response zero. Indeed its distance is at least $x(1+t)−x(1−s)/2$, which exceeds the support radius by $b_{0}$. The response magnitude is at most $x$. For two groups separated by a gap of at least $1+t$, use the two positive parts of the signed distance from the midpoint of the gap and clip at $x$.
+
+These values are no longer exact binary indicators at a common height. In particular subtraction from $x$ need not give a valid negation. Instead make a separate entry for every alternative, retaining both outcomes of any binary test. Put initial mass $x$ on the true private history. At each backward step take the minimum of the incoming mass and the confidence for a proposed continuation. A skipped step carries its mass forward. Combine incoming paths to the same record by maximum. A wrong branch has zero mass at its first error. The true path keeps at least $b_{0}$ because each preliminary indicator is $x$ and each true confidence is at least $b_{0}$. Subtract the terminating zero mass from the terminating one mass.
+
+All calculations under a candidate word use the ordinary constants and prescribed labels for that word, even if the incoming mass is small. They can be performed in parallel and then gated by the mass. This avoids converting a weak response to a full label for subsequent arithmetic. Only the true site’s own flags and preliminary observations of exact scaled height determine its transmissions. In particular no unknown score comparison is used as an input to a later site.
+
+### 7.3   When the channels divide the history evenly
+
+Let $k=am$ with $a≥1$, so $P=2^{a}$. Through date $k$, place the opening bit and preceding flags into a word with the opening first. Pad it with zeros to length $k$ and use successive blocks of $a$ bits as base-$P$ digits, earliest bit least significant. Use the preliminary denominator $P−1$. Every digit is a fixed linear combination of bits whose public totals are known. The first term is the opening bit, with count one. A genuine mark position has count two. Padding has count zero. Thus the complement baseline in (18) is available.
+
+Reassemble the two-site literal sum by weighting the coordinate sums with powers of $P$. The units bit reveals participation $h_{j}$ of the original opener, at every earlier date. Denote by $g_{j}$ the indicator that this is its first such participation. These are discrete names for public indicators at amplitude $x$.
+
+<!-- page 7.3   Equal groups of earlier flags | 0.76 | 0.966 -->
+
+The preceding pair sums can be converted to sums in the erasure convention. If $L_{j}$ is the unscaled literal sum, subtract $h_{j}$ and divide by two to remove the opening digits. If the opening site participates for the first time, insert the special label of value $2^{j−1}$. If it participates again, remove the one earlier suppressed bit. Thus the sum needed later is
+
+::eq 21 A_{j}= (L_{j}−h_{j})/2 + 2^{j−1}g_{j} − h_{j}∑_{u<j}2^{u−1}g_{u}.
+
+An actual implementation works at scale $x$. The product of two Boolean variables in (21) is a minimum of their two scaled versions. In particular the formula works for the first date, where $A_{1}$ simply counts whether the opening site is a participant. There is no assertion that the pair is uniquely recovered by its sum.
+
+The scaled total of retained flags at date $u$ is $(2−g_{u})x$. These totals stay fixed even if their sites change contents repeatedly. An untouched S contributes no retained flags. This is enough to compute the total of all ordinary final digits on every coordinate.
+
+### 7.4   Only one of two distinctions is needed
+
+At the last date ordinary records use $m$ digits of $a$ retained bits. Before adjustment they range from zero through $P−1$. An untouched opening site has digit $P$ in every coordinate. If such a site exists, take $f(d)=d(1−t)$ for the ordinary sites. Otherwise use $f(d)=d(1+t)$. The special digit stays at $P$ whenever present. Its existence is a preliminary inference from the preceding opener marks. At every finite population the ordinary adjusted digits stay in range, since $(P−1)t<1$.
+
+::tab edgeshift
+
+With the special record still present there has been no transfer of the token. After subtraction the only distinction is whether the partner is special. Even the largest ordinary digit is at most $P−1−(P−1)t$. Compare the first centered coordinate to $x(P−(1+t)/2)$. The signed distance clipped at $x$ gives the desired sign with magnitude at least $b_{0}$. A marked opener facing an ordinary partner correctly returns negative. When S has disappeared all ordinary gaps are at least $1+t$, so (20) identifies the entire partner record. Descend using the earlier corrected sums (21).
+
+For the complement idle convention, the adjusted population sum in each coordinate is the known ordinary total multiplied by $1±t$, plus $Px$ if S survives, in scaled units. At transmission a scaled indicator $c$ equal to zero or $x$ selects a displacement of zero or $t$ through $min(Kc,1/2)/(P+1)$. In particular the ordinary send tends to its nominal value regardless of earlier readings. Unmarked sites use the previously established bits. This proves the result for every divisible history, including the complete scalar case with at least two dates.
+
+<!-- page 8   A code with two omissions | 1.4 | 1.058 -->
+
+## 8   Unequal blocks with at least eight levels
+
+The previous proof uses $P^{m}=2^{k}$. For $k=7,m=2$ the value of $P$ is eleven. There are 128 ordinary records, while two coordinates with just eleven choices can encode only 121. Adding the special record makes the deficit larger. An endpoint proof cannot simply remove one level unconditionally in each coordinate.
+
+We will use the final grid in full when assigning the possible records, but exhibit two publicly detectable omissions per coordinate in any **particular** history. The omitted levels need not be the same across histories. Finding them is itself a communication problem with the same error coefficient.
+
+### 8.1   A constraint on three dates
+
+Let $a,b,c$ be three successive retained flags, in chronological order. S has all three zero until an opening trade occurs. Its first opening mark contributes no retained flag. Write $d=a+2b$. Use two classes of four triples, with three distinguished entries in each.
+
+::tab threebit
+
+Each of the first three lower triples requires a mark on the first of the three dates. There are at most two such sites, so at least one of those three triples is absent. Each of the first three upper triples requires a mark on the middle date. Again at least one is absent. The last two digits of this table show how those absences can produce space on both sides of a coordinate.
+
+Counting alone does not tell a receiver which level it can discard. To use the two openings in the grid we will need a choice of one absent distinguished triple in each class and a count of all sites in the upper class. We do not need to know how many unused levels remain after that choice.
+
+<!-- page 8.2   Reading an absence | 1.75 | 1.109 -->
+
+### 8.2   Which two triples are missing?
+
+Write $A,B,C$ for the population sums of $a,b,ab$. Thus the multiplicities of $d=1,2,3$ are $A−C,B−C,C$. At date $c$ use tags $r(0),…,r(3)$ equal to $0,1,4,2$ respectively. A still untouched opener may use tag 7 in the last triple. The other case uses a separate coordinate to signal its participation and treats its tag as zero. For this paragraph use 7.
+
+::tab ambiguities
+
+Sum 2 might mean a 00 with an 11 or two copies of 10. The first requires $C>0$ and the second $A−C≥2$, incompatible since $A≤2$. For sum 4 the conflict is 00 with 01 versus two copies of 11. The latter requires $C≥2$ and hence $B−C=0$, ruling out 01. For sum 8 the alternatives are two copies of 01 or S with 10. If both remain possible then $B−C≥2$ and $C=0$. Therefore both 110 and 111 are absent. These are the third distinguished triples on their respective sides. The upper-class total is $B−C$ under either interpretation. An S in the pair does not acquire a retained one.
+
+When the ordinary participants are known by tag, let $y_{d}$ count the ordinary sites of type $d$ marked on the third date. A separate S indicator, when used, is subtracted from the apparent number of 00 contacts. This gives the exact formulas on the next page.
+
+<!-- page 8.3   Scheduling preliminary uses | 1.25 | 1.037 -->
+
+### 8.3   Obtaining the public counts causally
+
+The three distinguished lower counts and three distinguished upper counts are
+
+::eq 22 (A−C−y_{1},   y_{1},   C−y_{3}), // (B−C−y_{2},   y_{2},   y_{3}).
+
+The entire upper count is $B−C+y_{0}+y_{3}$. A deterministic choice of the first zero in each triple of counts works, except that in the unresolved sum-8 case we explicitly select the third in each. All quantities on which later communication depends are thus separated preliminary values. In particular the count of sites of type 00 need not be formed as an unbounded integer.
+
+For $P≥8$, (1) implies $k≥3m$. Put the first $3m$ flags in consecutive triples. Until those triples are complete take preliminary denominator $D=7$. The earlier complete triples use one coordinate each, transmitting their retained flags as ordinary binary integers. Their scaled totals are linear combinations of the counts of the three bits. For the triple currently being formed do the following.
+
+::enumerate 1 At date $a$, signal whether the site is S. Its sum $h_{a}$ indicates whether the opener has its first contact now. Thus $A=2−h_{a}$.
+
+::enumerate 2 At date $b$, use $a+4·1_{S}$, where the indicator selects the special record. The sum $C+4h_{b}$ separates the intersection $C≤2$ and first opening contact $h_{b}$. Thus $B=2−h_{b}$.
+
+::enumerate 3 At date $c$, transmit the tag just analyzed. Except in the last triple use the spare coordinate for S. Then $h_{c}$ is known and the third retained count is $2−h_{c}$. In the last triple we can use tag 7. The possible residual ambiguity there no longer affects any future preliminary total.
+
+Before the last triple, the earlier triples, current triple and spare occupy at most $m$ coordinates. A receiver can subtract the known tag of a candidate record and identify the other tag even in the ambiguous case. The earlier digits and the S convention then give the entire prior record. Resolving the pair globally was never required.
+
+### 8.4   A codebook independent of observations
+
+For the complement baseline at a preliminary use, the number of S sites is either zero or one and is known until the last use of the last triple. The sum of the four ordinary tags is $A−C+4(B−C)+2C$, counting the sites that carry them. Add seven for a surviving S only when it uses that tag. These observations establish every required total through date $3m$.
+
+For later dates pad ordinary histories with trailing zero flags to $k$ positions. Consider the whole set of $N=2^{k}$ ordinary histories and an extra S. The following compatibility restrictions on coordinate $i$ use only triple $i$ of each history.
+
+::enumerate 1 A lower triple can use any $d≤P/2$, an upper triple any $d≥P/2$, subject to the restrictions below. A central integer digit can use either side.
+
+<!-- page 8.4   Matching all words | 1.75 | 1.109 -->
+
+::enumerate 2 Digits 1, 2, 3 require respectively the three distinguished lower triples in Table 4. Digits $P−1,P−2,P−3$ require respectively the three distinguished upper triples. These are necessary conditions on the digit, not compulsory assignments for the triple.
+
+Assign S the zero vector. We need an injection of ordinary words avoiding this reserved point. To see that one exists, put the uniform measure on all ordinary words just for the matching proof. The $m$ triples are independent and uniform. In each coordinate send mass $1/(P+1)$ from each distinguished triple to its restricted digit. Its available mass is $1/8≥1/(P+1)$. The remaining unrestricted capacity on either side is $1/2−3/(P+1)$, splitting the center equally when present. This exactly equals the remaining mass of the triples on that side.
+
+Take the product of these fractional assignments. Extra bits beyond the triples may use the same fractional assignment. Each ordinary word has total mass one after multiplying by $N$, and each digit vector receives $N/(P+1)^{m}<1$. Any nonempty subset of ordinary words must consequently have strictly more neighbors than its size. Removing the reserved point decreases this number by at most one. Hall’s theorem gives the desired injection. Neither the uniform measure nor the fractional choices are used at transmission.
+
+### 8.5   A separate schedule for P equal to seven
+
+Here $k<3m$. Let $r=⌊k/3⌋$. Use one coordinate for each of the $r$ complete triples and one more for the special indicator and at most two residual flags. This uses no more than $m$ coordinates. As soon as a triple is complete it uses the full digit assignment of Table 4. Earlier complete triples can therefore already be operating at the boundary while another coordinate is preparing an omission. They are required for backward recovery, but their unadjusted sums are never presumed publicly decodable.
+
+At the successive dates of the current triple the preliminary digit is zero, $a$, then $r(d)$ in the tag notation of Section 8.2, with an S counted as 00. Use $D=6$ and signal S on the additional coordinate. The first two ambiguities of Table 5 are excluded as before. The third cannot arise because S has a separate signal. The previous counts of first opening participations determine the current total of S and the previous bit counts. The population sums needed for (18) are thus known at each step.
+
+During the remaining dates, including the last exchange, let $v_{0}$ be the binary value of the preceding retained tail bits. Take $2v_{0}+1_{S}$ on the extra coordinate. An S has no retained tail ones. The digit lies between zero and six. The parity of its pair sum identifies a first opening contact, so the next retained count is publicly known. The ordinary total of the preceding bits gives the remainder of the baseline.
+
+<!-- page 8.6   Restoring gaps | 1.14 | 1.02 -->
+
+A complete triple in this construction has one digit, and inversion only requires the permutation of eight entries in Table 4. This avoids a codebook exponential in the total number of triples. No eight-level **preliminary** coordinate is being assumed. In particular the preliminary bound in (19) holds even when seven levels are used at once.
+
+For $P≥8$ there is a single global matching after all triples. For $P=7$ there is a direct product of the local assignments, with a separate possible S. Despite the different schedules the following adjustment and decoding proofs apply in either case.
+
+### 8.6   Separating the remaining levels
+
+Each completed triple gives a public count of upper sites and an excluded lower digit $l$ and upper digit $h$, where $l$ is in $1,2,3$ and $h$ in $P−3,P−2,P−1$. In the private-idle construction take the idle bit one on the lower side and zero on the upper side. The idle mean is one minus $x$ times the established upper count. At dates after the triple a surviving S always belongs on the lower side. It cannot later change the three bits of that triple.
+
+For any permitted digit define
+
+::eq 23 f(d)=d+td                   (d<l), // f(d)=d+t(d−P/2)       (l<d<h), // f(d)=d+t(d−P)           (d>h).
+
+The displacement at each end is zero. In the outside pieces the potentially displaced near-end digits lie at distance at most two from an end. They do not cross the center. In the middle interval digits move away from the center or stay there. This preserves compatibility with the assigned idle bit. Use $f(d)/P$ as the silent marked signal and $B+2f(d)/P−1$ as the marked signal for private idle operation.
+
+On any single piece successive surviving digits are spaced by at least $1+t$. Across one omission the gap is at least $2+t(2−P/2)$, again at least $1+t$ because $t≤1/(2(P+1))$. The two exclusions cannot be consecutive when $P≥8$. If $P=7$ and the exclusions are at 3 and 4, the gap from 2 to 5 is $3−4t≥1+t$. Other absences can only remove tests.
+
+Use (20) after centering and subtracting the candidate’s own contribution. Take the minimum over its coordinates and reject every publicly absent digit. The permitted vector recovers the other participant’s prior word. In the direct product construction also use the current and residual preliminary coordinates, as appropriate. The bit follows by backward descent. Every needed preliminary test has height $x$, and every required adjusted test has confidence at least $b_{0}$. This completes the construction for every $P≥7$.
+
+The displacements selected by earlier evidence are constants times $t$ on known cases. Formula (17) applied to a scaled indicator selects them continuously. A nominal digit is fixed by private flags. This last fact is needed even if a decoder could otherwise exploit a different matching in each possible population.
+
+<!-- page 9   Four levels | 0.88 | 0.983 -->
+
+## 9   Four levels using a unique intersection
+
+Set $P=3$. Then $m≤k<2m$, so there are at most $m$ dates after the first $m$. We will temporarily leave a bit unresolved on some coordinates, then recover all such bits collectively. The observation that makes this possible is that two distinct pairs of sites can intersect in at most one site.
+
+### 9.1   The first block
+
+Through date $m$ use the opening bit followed by preceding literal flags in separate coordinates. Pad by zeros, take $D=1$ and, for private idle operation, use the complement. Calibration and the fixed mark counts give the baseline. The first recovered bit sum gives the original opener’s participation. Every further sum is the number of sites shared by the current and a particular earlier pair.
+
+Write $g=(g_{1},…,g_{m})$ for the first $m$ retained marks of a site, including zeros for S. Define $G_{h}$ as the set of sites with $g_{h}=1$. No site has to know these sets as lists of names. It can derive the following numbers at height $x$.
+
+::eq 24 C_{h}=|G_{h}|,     C_{jh}=|G_{j}∩G_{h}|.
+
+The first is two except at the first opening contact, where it is one. For $j<h$ start with the recorded intersection for the original pairs. Subtract one precisely if $j$ was the first opening contact and the original opener participates again at $h$. If $h$ is its first contact there is no earlier occurrence at $j$ to remove. The diagonal follows from the counts. The same binary sums can be converted to the earlier pair labels by (21).
+
+Whenever $C_{jh}=2$, the two retained sets coincide and have size two. Group these identical sets and designate their earliest position as representative. Take every remaining position as its own representative. There can be only one retained singleton set, so this rule also accounts for coincident singleton sets. The representatives are functions of the first block alone.
+
+### 9.2   What the later pair reveals
+
+Number the tail dates by $i=1,…,T−m$. At the start of tail date $i$, write $b_{1},…,b_{i−1}$ for the preceding retained tail flags of an ordinary site. Append $b_{i}$ to make the parity of the $i$ bits odd. The appended bit does not describe a new observation. An S takes all these bits and all $g$ bits zero. Importantly the check bit is recalculated at each date. If a prior check bit is needed in a backward evaluation it is reconstructed from that earlier prefix.
+
+At coordinates $h>i$, send the following preliminary digit with $D=2$ and use the complement if idle contributions are available.
+
+::eq 25 u_{h}=g_{h}(1+g_{i}),      ∑ u_{h}=C_{h}+C_{ih}.
+
+The sum is over the population. A participant can subtract itself and use positivity to infer its partner’s $g_{h}$. In addition, every observer can infer how many of the current participants are in $G_{i}∩G_{h}$. There are three cases.
+
+::enumerate 1 If the intersection is empty, the number is zero.
+
+<!-- page 9.2   A conditional mark | 1.31 | 1.045 -->
+
+::enumerate 2 If it is all of $G_{h}$, every nonzero digit is two and half the marked sum gives the number.
+
+::enumerate 3 Otherwise $C_{h}=2$ and $C_{ih}=1$. In the whole population there is exactly one site with digit one and one with digit two. The sum on contact is zero or one without the latter site, and two or three with it.
+
+The third case allows retrospective inference of a specific earlier tail mark. If a later candidate partner belongs to both sets, it is that unique site. Its earlier mark at tail date $i$ was retained, because it had a retained one in the first block and hence could not be an untouched opener then. Equation (25) has therefore communicated a flag of a uniquely specified history without a persistent site identifier. This inference is made even if the site doing the retrospective calculation was unmarked at that earlier date.
+
+### 9.3   Recovering the missing bits
+
+For $h≤i$ use a full coordinate. For a particular record call position $h$ exposed if it is representative and $g_{h}=1$. Take the idle bit $B=1−g_{h}$ in private operation. Its public mean is $1−C_{h}x$. The adjusted digit is given by
+
+::eq 26 f(0,0)=0,     f(0,1)=1+t,     f(1,0)=3, // f(1,1)=2+2t    if exposed,      2−t    otherwise.
+
+The arguments are $g_{h},b_{h}$. Since $t≤1/8$, the voltages respect the assigned side. For representative positions the gap between the two $g$ classes is at least $1+t$. For a nonrepresentative position the earlier representative has the same $g$. Thus, after subtraction, recover all $g$ on $h≤i$ using the representative tests. The remaining positions were read through (25).
+
+When $g=0$, the two possible $b$ values have gap $1+t$. When $g=1$ at a nonrepresentative, they also have gap $1+t$. When the position is exposed, distinguishing 3 from $2+2t$ directly may be impossible. Retain this ambiguity.
+
+List the exposed positions up to $i$ of the candidate partner. If there are any, the partner is ordinary. Let $h$ be the last one. For each earlier exposed position $j$, the two representative sets containing the partner intersect in exactly one site. The preliminary observation on coordinate $h$ at tail date $j$ gave the retained tail mark of this very site by (25). Hence every missing bit except possibly the last is known. Odd parity determines the last. With no exposures, all bits are available directly. Even parity then identifies S. This recovers every earlier flag needed to invert the exchange, including the case in which an S has become an ordinary record after a suppressed first contact.
+
+Use the separate positive responses of Section 7.2 for the comparisons, and at most a minimum with their incoming masses when copying a representative or testing a parity row. Later steps never use a weak test to send an unscaled bit. The entire recovered partner word has a path with confidence at least $b_{0}$. Every spurious continuation has zero mass. This proves the four-level claim.
+
+<!-- page 10   Six levels | 1.75 | 1.109 -->
+
+## 10   Six levels using three letters
+
+Let $P=5$ and put $r=k−m$. Then $m≤r<2m$ and $2^{r}<3^{m}$. Use the first $r$ dates to build a new, temporary alphabet. After those dates keep literal marks, including any first opening mark that occurs in the tail.
+
+Through date $r$, encode the opening and previous literal flags using two bits per coordinate, with trailing zero padding and $D=3$. Under private idle transmissions the complement has a known baseline. Reassemble each marked sum in base four and use its low bit and (21) exactly as in Section 7.3. At the end of this block freeze each retained record as a color. An untouched S gives one additional color. Its first $m$ retained indicators are all zero. This color remains distinct in the tail even after its first exchange. Backward evaluation only treats it as S once **all** tail marks have been processed.
+
+### 10.1   A compatible ternary code
+
+Let $y_{h}$ denote retained flag $h$ in the first block for $h≤m$. Assign each color an injective ternary vector $a$ subject to
+
+::eq 27 a_{h} ∈ {1, 2y_{h}},       a(S)=(1,…,1).
+
+Reserve the central vector for S. Each vector of first $m$ retained bits has $2^{r−m}$ ordinary words in the table of all possible retained words. Reflection symmetry of the remaining ternary grid gives each sign capacity $(3^{m}−1)/2^{m}$, at least $2^{r−m}$. Apply Lemma 5 with the signs oriented as in (27). This uses a matching of potential words, not knowledge of actual word frequencies.
+
+For each successive tail date one coordinate will change from a preliminary representation of a letter to a full representation of that letter and one previous tail flag. The problem is to leave one of its six nominal levels demonstrably empty, with the same radius available on the channel that must first establish the omission.
+
+### An explicit assignment
+
+For $k=5,m=2$ the frozen block has three bits. In chronological order take $000,100,010,110$ to the four corners $00,20,02,22$ respectively. Take $001,101,011,111$ to $10,21,01,12$. Assign S to $11$. Each coordinate is the prescribed extreme or the middle letter. This uses all nine vectors, so there is no spare vector to discard for the entire remaining protocol. A missing letter will instead be inferred separately at each activation.
+
+<!-- page 10.2   Choosing an unused letter | 2 | 1.15 -->
+
+### 10.2   Turning a pair into a gap
+
+Index the remaining dates by $i=1,…,m+1$. For positions $h≥i$ use tags
+
+::eq 28 u(0)=0,      u(1)=2,      u(2)=3,      D=4.
+
+In the private model choose $B=1−y_{h}$. This bit total is known from the initial block. Tag 2 is compatible with either sign, tag 0 with the low side and tag 3 with the high. All six unordered pairs of letters, including repetitions, have different tag sums. At date $i≤m$, coordinate $i$ therefore establishes the multiset of letters among its two marked sites. Pick the least absent letter $a^{*}$. It is impossible for a site whose tail mark at $i$ is one to have that letter.
+
+::tab missing
+
+At later dates coordinates $h<i$ carry a full digit $d=a_{h}+3z_{h}$, where $z_{h}$ is the literal mark at date $h$ of the tail. The forbidden digit on this coordinate is $l=3+a^{*}$, with the absence determined on the corresponding earlier date. For all remaining digits set
+
+::eq 29 f(d)=d+td    for d<l,       f(d)=d+t(d−5)    for d>l.
+
+This preserves the endpoints when present. The spacing on either piece is $1+t$. Across the excluded point the minimum gap is $2−3t≥1+t$, since $t≤1/12$. Even the largest lower digit is at most $2+2t<5/2$. Upper digits that shift down remain strictly above $5/2$. Thus $B=1−z_{h}$ gives a valid idle bit with mean $1−2x$. The unused branch at $d=l$ may be clipped arbitrarily within the allowed voltage interval. A site actually following the protocol never uses it.
+
+<!-- page 10.3   Inverting the six-level code | 1.75 | 1.109 -->
+
+### 10.3   From a vector of gaps to a bit
+
+At any retained tail contact the candidate’s preceding record determines the frozen color and all its earlier tail marks. The actual transmitted signals can therefore be reconstructed as constants plus the appropriate publicly selected displacements. Remove the candidate’s contribution. For $h<i$ the surviving levels and (20) give the partner’s letter and literal mark. For $h≥i$, the unadjusted tag is available, with its entire preliminary margin. The inverse of (27) recovers the frozen color. Repeat this operation on the previous contact of the reconstructed record, skipping zeros. Once the tail ends, follow the corrected early sums.
+
+Suppose the two letters at an activation are zero and two. The tag sum is three. Letter one was absent, so digit four on that coordinate can never be needed. At the largest displacement, the high levels three and five become $13/4$ and five. The low digit two becomes $13/6$. The gap across the missing level is $7/4$, while the gap from the largest low level to the first high level is $13/12$. The idle bit is still determined by the mark. The receiver does not need a public assignment of one letter to one member of the pair.
+
+The useful information is permanent precisely because the letter was frozen. If a color were recomputed after each exchange, a site could later have the missing letter and still have participated at the earlier date. The proof would then wrongly discard a level that actually occurs. This is also why the opener’s suppression convention must end at the freezing date. The proof of a known count of two for $z_{h}$ relies on both marks being literal.
+
+### What the constructions cost
+
+The four-level proof uses intersection information to recover flags that a later scalar cannot reliably distinguish. The six-level proof identifies unused choices at earlier dates. Both spend all their communication within $m$ channels at each date. Neither is an efficient implementation theorem in $k$. For instance the frozen table may have $2^{r}+1$ entries. Their purpose is to prove that equality is achievable without using numerical discontinuity as a hidden feedback channel. Both procedures remain fixed as $n$ varies.
+
+For example use the assignment on [page 34](#p34) and leave the opener untouched. Take first-block words $000,100,010$ at A, B and C. These can occur by marking B with D, C with D, then D with E. Let A meet B on date four and C on date five. Each activation sees letters zero and two on its own coordinate. At date six A has both tail marks and letters $00$. Each full digit is therefore three. A fresh partner recovers both ones and the three earlier zeros after subtraction. The backward trace goes from A to C at date five and identifies empty content. The token has remained at the opener.
+
+<!-- page 11   The upper margin law | 1.75 | 1.109 -->
+
+## 11   How close can opposite decisions come?
+
+For a fixed protocol let $M(n,δ)$ be the infimum over valid histories, errors of coefficient at most $δ$, and sites of the final score multiplied by the desired sign. A negative score in this convention is an error. A simultaneous version also takes the infimum over all dates. The output sign is judged externally. There is no requirement that the magnitude be large enough to survive any specified electronic or floating-point implementation.
+
+**Theorem 3, precise upper bound.** Suppose the real local maps, including the final scores, are locally Lipschitz near the limiting inputs. For every fixed design there is a constant $C>0$ such that for all sufficiently large populations,
+
+::eq 30 M(n,δ) ≤ Cx(max(0,s)+x).
+
+If $δ>δ^{*}+Cx$, strict correctness is impossible. For $P=1$ the term $x$ inside the parentheses can be omitted and strict correctness fails at $δ≥δ^{*}$. All upper bounds allow sequential adaptation of the scalar uses.
+
+### 11.1   Coupling near the boundary
+
+Select two records whose limiting increment difference in each coordinate is at most $2δ^{*}$ by the box argument. Realize the pair and J as in Lemma 2 and couple the observations through the preceding dates. For now assume $δ≤δ^{*}+1$. Each observation and each local transmission at fixed private flags differs from its limiting value by $O(x)$, uniformly, by Lemma 1. This estimate costs only a constant per use. The fraction of exceptional records is at most $(1+2T)x$ and the mean of all other transmissions is controlled by a Lipschitz constant times the prefix deviation plus a constant times $x$.
+
+At a use on the last date, first evaluate both clean means with the **same** preceding transcript. The only senders contributing to the difference are U and V. Four evaluations of their marked and unmarked sends suffice. Combining their $O(x)$ deviations with the leading increment bound gives a difference at most
+
+::eq 31 2δ^{*} x + C_{1} x^{2}.
+
+Here one power of $x$ comes from dilution in the mean. The other power in the remainder comes from the displacement of an individual send from its limiting value. The latter estimate is why an upper bound on the margin requires a stronger regularity assumption than the packing argument alone.
+
+<!-- page 11.2   Accumulation over scalar uses | 1.75 | 1.109 -->
+
+In contrast to the argument with a strict excess in Section 3, the receipts can no longer be assumed identical. We must bound the additional discrepancy that can accumulate through the remaining scalar uses.
+
+### 11.2   An adversary choosing nearest receipts
+
+Let $d$ be the maximum difference of public readings so far at the last date, initially zero. Returning to the actual second transcript changes the clean mean by at most $C_{2}d$ by local Lipschitz continuity. There is no population multiplier, because the individual changes are averaged. All relevant evaluations, including those at the other world’s prefix, lie in the assumed neighborhoods for sufficiently large populations.
+
+Choose the nearest points of the two closed receipt intervals. If they overlap, give both worlds a common reading. The new difference is bounded by
+
+::eq 32 2δ^{*} x max(0,s) + C_{1} x^{2} + C_{2} d.
+
+Replace $d$ by the larger of the old and new differences. Iteration over $m$ uses bounds the final $d$ by a fixed multiple of $x(max(0,s)+x)$. The private word of J is identical. The two required signs are opposite, so at least one of the signed margins is at most half the absolute difference of the two scores. Their difference is bounded by a further Lipschitz constant times $d$. This proves (30).
+
+When $δ−δ^{*}≥C_{1}x/2$, equation (31) gives overlapping intervals starting from $d=0$. A joint receipt keeps $d=0$ throughout. Strict correctness then fails at J. For unbounded coefficients use the smaller error set capped at $δ^{*}+1$. Increasing the adversary’s options cannot increase an infimum over errors.
+
+For $P=1$ there is a direct finite-population bound of $(1+v)x$ on the clean difference evaluated at identical transcripts. This follows from the actual ranges of the two increments, so $C_{1}$ can be set to zero. Since $2δ^{*}=1+v$, coupling succeeds even at equality, independently of the Lipschitz argument. This proves the negative part of Theorem 2.
+
+The proof requires finitely many uses and fixed local constants. No inference about a sequence of protocols with increasing depth, or with a different rescaling of the logits at each population size, follows from this upper bound.
+
+For instance at a fixed subcritical coefficient, (32) starts with a term of order $x$. At equality its first nonzero upper term is of order $x^{2}$. Allowing the second sender to depend on this small discrepancy multiplies its size by at most a fixed constant, even if all idle sites participate in the amplification.
+
+<!-- page 11.3   Matching rates | 1.75 | 1.109 -->
+
+### 11.3   Matching the upper law
+
+For $P=1$ we have $T≤m$. Send the literal opening bit and previous flags on separate coordinates with zero padding. Under private idle transmissions use the complement and account for each literal population count. For $s>0$, after proper centering and subtraction, bit $d$ has candidate response $max(0,x/2−|z−xd|)$. The true bit has response at least $xs/2$ and every wrong bit has response zero. The same maximum and minimum recursion as before gives a signed margin of at least $xs/2$ throughout.
+
+For the positive cases of Theorem 2 use Sections 7–10. For any fixed $K≥1$ a single design gives
+
+::eq 33 M(n,δ) ≥ ||x(s+t)::2||,     −t/2 ≤ s ≤ 1.
+
+This holds after every date. Taking $K=1$, we have $t=x/(P+1)$ for every $n≥2$. Equations (30) and (33) establish the claimed order for all $0≤s≤1$. At $s=0$ multiplying $n$ by two divides the lower guarantee by four. The constant cannot be optimized without fixing a scale for the scores themselves.
+
+::fig rate
+
+The curve marked Linear takes $s=x$. It already has the same exponent as the limit. Thus approaching the limiting error at a rate proportional to $1/n$ in the coefficient is enough to cause the extra power of attenuation. A study at fixed fractional slack would not exhibit that transition. The four curves come from the bound in (33), not fitted performance curves.
+
+<!-- page 11.4   A finite excess and its limit | 1.75 | 1.109 -->
+
+### 11.4   Exceeding the limiting scale at finite sizes
+
+Fix $A>0$. Can one design tolerate actual errors as large as $δ^{*}/n+A/n^{2}$? With the hypotheses of (33) choose once and for all
+
+::eq 34 K ≥ max(1, ||2(P+1)A::δ^{*}|| ).
+
+For sufficiently large $n$, $Kx≤1/2$. The coefficient corresponding to the proposed error is $δ^{*}+Ax$. Its relative slack is $−Ax/δ^{*}≥−t/2$. This verifies the claim with the very same circuit for all those sizes.
+
+::tab crossover
+
+The outside factor $x$ in (30) concerns scores. The excess in (34) concerns errors **on the observations**. The two statements are linked by coupling but refer to different quantities. A protocol with large $K$ may have correspondingly large Lipschitz constants. The upper theorem depends on those constants. It does not imply a universal coefficient of the quadratic excess across designs.
+
+There is a useful concrete witness for the scale. In the scalar divisible construction with $P≥2$, consider the two ordinary preceding words with labels zero and one. Let the opener give the token to the second site at date one. Leave both specified sites idle thereafter until one trades with a previously empty J on the final date. Their last ordinary digit separation is $1+t$. With opposite endpoint errors toward one another, the two receipts after centering and subtraction are exactly $x(s+t)$ apart. Formula (20) then gives scores $−b_{0}$ and $b_{0}$. The sign change at this particular receiver is attained by admissible histories. This is checked for both idle models in Section 16.
+
+<!-- page 12   A regularity threshold | 0.97 | 0.996 -->
+
+## 12   Does the decision require a product?
+
+Take a single scalar per date. Then $P=2^{k}$. When $k>0$ the general continuous construction always attains the critical radius. We now restrict the allowed arithmetic. For fixed local flags a piecewise affine function here is continuous on a neighborhood of the limiting real inputs and has a finite polyhedral partition there, with an affine formula on each part. Minima, maxima, affine maps and finite rectifier circuits are examples. The external mean in (5) remains available.
+
+### 12.1   Necessary displacements of the centers
+
+At the critical radius the $P+1$ competing records of Lemma 2 must have limiting scalar increments separated by at least $(1+v)/P$. Hence they fill the entire interval from zero to one under silence, or from minus one to one for private idle sends, at exactly equal spacing. No rotation or change of origin remains.
+
+Fix any legal past on a finite set of sites. Enlarge it with unused ordinary sites. Keep the last pair unspecified. We select the earlier errors so that, on this past for all sufficiently large populations, the earlier observations are exactly affine functions of $x$. The functions can depend on the past and on the design. The same ones will serve in every final continuation of that past.
+
+Under silence choose at each earlier date $x$ times the sum of the limiting marked transmissions of that date. By continuity the discrepancy from the true mean is $o(x)$ and therefore permitted at the strictly positive critical coefficient. This construction works even when the earlier sends are not piecewise affine. The earlier nonzero transmissions are always those of two sites.
+
+For private idle signals assume the local transmissions are piecewise affine. Induct along the already chosen lines. Every local transmission is affine in $x$ on a sufficiently short positive segment because the partition is finite. All but finitely many sites have the same empty record. Their joint contribution is one affine function multiplied by $1−cx$ for a fixed integer $c$, and the remaining contributions are $x$ times a finite sum of affine functions. Drop the quadratic term from the mean. The discrepancy is $O(x^{2})$ and is again admissible. This proves the claimed exact lines through the preceding date.
+
+### 12.2   A boundary the score must avoid
+
+Fix a receiver J and two partners whose limiting increments are consecutive. Assume the two continuations require opposite answers at J. Along the chosen preceding lines write the clean last means as
+
+::eq 35 μ_{L}=a+bx+o(x),     μ_{H}=a+(b+2δ^{*})x+o(x).
+
+Under silence $a=0$ and the linear coefficient is the sum of the two limiting sends. With private idle transmissions the linear term includes the common all-idle mean and the two increments. In either case the difference of the linear coefficients is the limiting step. The two closest endpoints of the allowed intervals lie within $o(x)$ of
+
+::eq 36 r(x)=a+(b+δ^{*})x.
+
+<!-- page 12.2   An exact ray | 0.7 | 0.956 -->
+
+The score at J is locally Lipschitz as a finite continuous piecewise affine function of the calibration and transcript. The strict opposite scores at those endpoints imply that its value on the nominal line (36) is $o(x)$ along $x=1/n$. Restricted to the line in **all** its real inputs, this score is affine for sufficiently small positive $x$. An affine function with this decay on that sequence vanishes identically there.
+
+::fig iray
+
+Neither permitted interval may contain that zero. For sufficiently large $n$ this forces
+
+::eq 37 μ_{L}<a+bx,        μ_{H}>a+(b+2δ^{*})x.
+
+The direction follows because each clean center remains a first-order distance $δ^{*}x$ from the nominal boundary. The two signs force a second-order displacement to the correct side for each individual center. Merely increasing the distance between the means does not suffice. Each test below uses the same exact earlier lines for both comparisons, including when the receiver is changed.
+
+### 12.3   Why one square suffices under silence
+
+If S is interior to the limiting grid, choose a past containing S and its two neighbors. This is possible with S untouched. At each earlier date mark the two prescribed neighbors, a prescribed neighbor and a spare, or two spares as required. A fresh empty J can meet any of the three. The S continuation is the higher center for one comparison and the lower center for the next. Its one clean mean must move strictly in both directions by (37), a contradiction.
+
+Suppose instead S is the lower endpoint. Realize two copies of its neighboring word B together with untouched S. At each of B’s earlier ones choose both copies for the trade and otherwise use two spares. Use one B as the receiver. Its partner can be S or the second B. Denote the actual marked sends at the final use by $u_{S},u_{B}$. The two B sites have identical sends and limiting value $1/P$. Dividing (37) by $x$ gives
+
+::eq 38 u_{S}+u_{B}<1/P,       2u_{B}>2/P.
+
+This is impossible for $u_{S}≥0$. If S is the upper endpoint, the inequalities reverse and contradict $u_{S}≤1$. These cases exhaust the order of the limiting grid. Thus the final score alone cannot be piecewise affine under silence, even with continuous nonlinear sends.
+
+<!-- page 12.4   A private-idle obstruction | 1.42 | 1.062 -->
+
+For sufficiency with one added square, use the divisible construction with $K=1$. Then $t=x/(P+1)$. Earlier sums use fixed levels, and every public indicator has height $x$. Each adjusted final transmission is a constant plus a fixed multiple of an appropriate such indicator. The adjusted scaled center requires a linear term in $x$ and a conditional multiple of $x^{2}$. The conditional term is obtained by taking the minimum of the supplied square with the appropriate indicator, since $0<x^{2}≤x$. The thresholds in (20) and Section 7.4 likewise use only $x$ and $x^{2}$.
+
+No further variable product is needed. The preceding strict-radius protocols require no square. This is a minimality result for the stated change of arithmetic at the closed boundary. A smooth score unrestricted by a finite piecewise affine partition is outside the negative theorem.
+
+### 12.4   Private idle transmissions at two dates
+
+An interior S remains impossible under the assumptions of Section 12.1. For $T=2$ put S at the bottom extreme, B at the only interior level and C at the upper extreme. In a single prefix place two copies of B, at least one C and untouched S. It suffices to trade two initially empty sites with further empty sites available. Both ordinary words, marked and unmarked, have at least two copies.
+
+Use the test at B between an S partner and the other B. Its first inequality forces the mean for the pair SB strictly **below** its nominal affine center. Use the test at C between partners S and B. Its second inequality forces the mean for CB strictly **above** its nominal center. The difference between the two nominal centers is exactly $2x$. The common all-idle term cancels, and the limiting increments of S and C are minus one and one. But the actual difference is $x$ times the actual increment difference of C and S, at most $2x$. This is a contradiction. The upper endpoint S gives the other orientation.
+
+The argument uses that two copies of the interior word and the opposite extreme coexist with S in one past. For a longer history a common earlier mark of B and C may make three such sites impossible. The failure of this particular proof turns out to matter.
+
+### 12.5   Three dates
+
+Use $T=3$ and hence $P=4$, $δ^{*}=1/4$. Use the literal opening and earlier flags in the first two scalar transmissions, with denominators one and three respectively. An idle site sends the complement. Let $a,b$ indicate participation of the original opener in the first and second pairs, and let $c$ be their intersection size. The two integer sums are $a$ and $b+2c$. The preliminary centering errors are bounded by $x/8$ and $3x/8$. Both permit ordinary scaled inference. There are nine possible summaries. Earlier local scores already follow from the first two marked sums by literal subtraction.
+
+In this construction the terminal label of the current holder is recoverable publicly. Its proof uses the very short history. Longer-horizon constructions above did not assume this information.
+
+<!-- page 12.6   Building the private baseline | 0.84 | 0.977 -->
+
+### 12.6   Counting the exceptional sites
+
+The terminal levels 0 through 4 encode the following retained records, in chronological order.
+
+::eq 39 0 : S,      1 : 11,      2 : 10,      3 : 00,      4 : 01.
+
+Use $j=c−ab$. The multiplicity vector outside the default level 3 is
+
+::eq 40 C=((1−a)(1−b),   j,   2−a−j,   0,   2−(1−a)b−j).
+
+The third-date population has $n−M$ sites at level 3, where $M$ is the sum of these five displayed entries. To check (40), a first opening contact erases exactly one flag at its date. The number with two retained ones is the raw intersection less the opener if it was in both pairs. Count each single mark by subtracting this corrected intersection from its retained total. The only special site is an opener untouched at both dates.
+
+If S survives, its level zero is the unique token level $H$. If $a=1$, the recipient of the first trade holds the token going into date two. It is in the second pair exactly when $j>0$. Hence $H$ is 4 in that case and 2 otherwise. If $a=0,b=1$, the recipient at date two was marked at the first date precisely when $j>0$. Then $H=1$, otherwise $H=4$. In every case $C_{H}=1$ and $M>0$.
+
+For the final operation let $A=1/16$. Choose constants $R,D_{1},D_{2},D_{3}$ from Table 8 and take $D_{0}=D_{4}=0$, $β=−AR/M$. For a site at level $d$, the two possible transmissions are
+
+::eq 41 U_{idle}=1−d/4+xβ1_{d=3}, // U_{mark}=d/4+x(β1_{d=3}+A D_{d}).
+
+The coefficients are fixed for each summary, so they can be selected by affine combinations of the corresponding height-$x$ indicators. Levels zero and four do not move. At intermediate levels the absolute displacement is at most $5Ax/2$, leaving both voltages within bounds.
+
+### 12.7   Where the quadratic term arises
+
+::tab planesettings
+
+<!-- page 12.7   Curvature from the channel | 1.07 | 1.011 -->
+
+Suppose the two participants are at levels $d$ and $f$. The unperturbed idle voltage of a default site is $1/4$. Every other site adds $(3−j)/4$ relative to this baseline at level $j$. Independently of the last marks, the $n−M$ default sites also add $xβ$ each. The actual clean mean is therefore
+
+::eq 42 μ=1/4+x[Z+(d+f)/2−2]+A x^{2}(R+D_{d}+D_{f}), // Z=β+∑_{j=0}^{4}(3−j)C_{j}/4.
+
+In particular the contribution of the shared default adjustment is $βx−Mβx^{2}$. Its second term supplies $ARx^{2}$. This nonlinearity is supplied by averaging a population whose exceptional fraction is itself proportional to $x$. No local computation in (41) needs to evaluate the product of two variables.
+
+A marked holder returns negative because its partner is necessarily empty. An inactive site keeps the earlier answer. Only a marked nonholder needs to test whether its partner has level $H$. It knows its own level $d$. Subtract the affine quantity $1/4+x[Z+(d+H)/2−2]$ from the actual receipt and denote the residual by $y$. The remaining decision is an interval test with ends proportional to $x$. Table 8 is selected before processing this residual. In particular it cannot encode the result of the final comparison.
+
+### 12.8   Verifying the two sides of the test
+
+Use acceptance interval $[−Lx,Ux]$. On the lower side take $L=1/4$ if a partner of level $H−1$ remains possible, otherwise $L=1/2$. Use $H+1$ in the upper test for $U$. An out-of-range neighbor is absent. For nondefault levels deduct the receiver itself before testing for a remaining partner. Always allow a possible default partner. Output the smaller of $y+Lx$ and $Ux−y$, clipped to $[−x,x]$.
+
+Set $z=(f−H)/2$ and $w=A(R+D_{d}+D_{f})$. The center of the residual divided by $x$ is $z+xw$, with noise of magnitude at most $1/4$ in these units. To certify a margin of $x^{2}/32$, it suffices to establish
+
+::eq 43 L−1/4+xw ≥ x/32,    U−1/4−xw ≥ x/32     (f=H), // −z−1/4−L−xw ≥ x/32         (f<H), // z−1/4−U+xw ≥ x/32            (f>H).
+
+For each of the nine rows in Table 8 enumerate a receiver $d≠H$ and a partner $f$. Discard any nondefault level used more often than its count in (40). This leaves 68 ordered cases, including the deliberate overcount at the default level. All inequalities are affine in $x$, so it is enough to check zero and one half. The finite certificate in Section 16 evaluates the resulting rational inequalities. As a sample, for $a=b=0,c=1$ the receiver at level 3 with partner zero has $w=−1/32$. Here $H=0$ and the upper neighbor exists, so the second inequality for $f=H$ holds at equality throughout.
+
+Thus the three-date private construction has the claimed positive margin at all populations and uses only piecewise affine local operations. At two dates the corresponding class failed. We draw no inference about arbitrary longer horizons in the private case. In particular the obstruction under silence does not by itself prove a result for a common, nonzero idle signal with other arithmetic restrictions.
+
+<!-- page 13   The alphabet problem | 1.48 | 1.07 -->
+
+## 13   Two dates with unique opening symbols
+
+Replace the single token by a known inventory of $q≥2$ symbols. We now restrict to two dates with one scalar per date and silence at all unmarked sites. In this part $s$ denotes the number of singleton symbols, not relative slack. Require $0≤s<q$. One repeated symbol is the growing background. The remaining repeated symbols have fixed counts of at least two. Require correct local answers for every admissible background count of at least two. In particular all necessary conditions can be tested at arbitrarily large populations.
+
+The scale $x$ remains exact. The initial symbols are private. An exchange involving two copies of the same symbol is legal. The same sites can meet twice. The terminal symbol must be delivered at the site, without identifying which physical copy supplied it. An output with one positive coordinate for the desired symbol and all remaining coordinates negative is sufficient. The lower bounds also hold for any deterministic local readout required to specify one symbol.
+
+**Theorem 5, full statement.** Let $P$ be the integer shown in Table 9, extended to larger $q$ by its stated rule. The supremum coefficient of a common error bound on the two means is $1/(2P)$. At every smaller coefficient a fixed piecewise affine protocol suffices. Equality is attainable with locally Lipschitz maps in precisely the unstarred cases. These conclusions are unchanged if answers are required at both dates rather than just the second.
+
+::tab expense
+
+The table has two distinct anomalies. At five symbols two singletons cost as much as one, while a third lowers the cost. At three, four and five symbols, some savings come with a supremum that cannot be attained. Neither behavior can be inferred by counting only the number of possible symbols after the first exchange.
+
+<!-- page 13.1   Why multiplicity matters | 0.7 | 0.956 -->
+
+### 13.1   The price of a missing bit of history
+
+For a repeated symbol there are two different local states just before date two. In one state a site was untouched. In the other it participated in the first trade. Both can coexist and contain different current symbols. If a symbol appears only once, its two histories cannot coexist at different sites. One might therefore allot it just one terminal address and hope to reconstruct its first participation from the first sum.
+
+With $q−1$ singleton symbols this would leave $q+1$ records and a spacing cost $P=q$. The true cost for $q≥6$ is $2q−2$. Hence the ratio of the predicted coefficient to the actual coefficient approaches two.
+
+::fig twocharge
+
+The underlying tradeoff is between two uses of the channel, even though each use has the same amplitude and error bound. If the two histories of an original singleton have nearby terminal sends, the receiver must have distinguished their relevant consequences at the first date. A receiver who later meets that singleton might have been entirely uninvolved in the first trade. For that receiver an earlier sum must distinguish a first pair involving the singleton from **all** other first pairs. If the terminal channel pays for the two histories separately, the early sum need only permit subtraction by someone who knows one of the two inputs.
+
+The proof will not presume a protocol chooses in advance whether it uses one record or two. Instead the limiting terminal sends determine which symbols impose the additional first-date constraints. They can depend on real calibration and on the first noisy reading. We will use strict inequalities at finite populations and weak inequalities on the limiting labels. Their difference also governs nonattainment.
+
+### 13.2   Distinguishing only some sums
+
+Sidon sets require a form of uniqueness of two-term sums. A weak version restricts the requirement to distinct summands. These distinctions appear also in work on the ideals generated by such sets [@nowik]. A related distance formulation underlies Golomb rulers. Arrangements of hyperplanes encode equality of differences, as in the enumerative approach of Beck, Bogart and Pham [@labelG].
+
+<!-- page 13.2   Comparisons with additive labeling | 1.24 | 1.035 -->
+
+Graph labeling allows the set of relevant pairs to be chosen by a graph. Harmonious labels involve modular sums [@labelH]. Bollobás and Pikhurko study prescribed distinct pairwise differences [@labelB]. Bok and Jedličková treat edge-sum distinguishing labelings [@labelJ], and Axenovich, Caro and Yuster consider sum distinction in sparse hypergraphs [@labelS]. These problems motivate comparing sums attached to different edges. In our lower bound one might keep the edges incident to either of two selected vertices. But just comparing those edges with one another would omit their comparisons with edges between two other vertices. Treating every edge as protected would impose a different and generally more restrictive condition.
+
+Here is an elementary example. For the labels $0,1,2,3$ with protected label zero, the three sums involving zero and another label are all distinct. Nevertheless $0+3=1+2$ fails the condition required for the first mean. A receiver who later meets the unique symbol at zero cannot infer from that sum whether its current value is zero or the symbol at three.
+
+Real positions make integer enumeration hazardous. In a recent preprint, Notik treats Golomb rulers with real marks, requiring all positive differences to be at least one and pairwise separated by one [@notik]. That work certifies equality of the real and integer optima through ten marks, using ordered differences and exact certificates. It also documents nonintegral chamber vertices. We use a different, asymmetric family of comparisons and do not rely on equality with an integer optimum. Our finite necessary conditions floor individual distances, never the points. The analytic large-alphabet proof uses only spacing and counting on the real line.
+
+The separation lemma below is stated in full because an earlier result for all differences, even an exact one, would not by itself supply a lower bound after removing most of the constraints.
+
+### 13.3   A lower bound from the last trade
+
+Assume $δ>0$. Measure all transmissions in units of $2δ$, so each lies in $[0,L]$ with $L=1/(2δ)$. Under silence both means tend to zero. By continuity the limiting second marked send for a history $(c,h)$ exists and depends only on the original symbol $c$ and the first mark $h$. This is true even if different first pairs give different first means at every finite population.
+
+Except for the binary inventory with a singleton, two distinct such histories can occur together with different symbols after the first exchange unless both describe the same singleton. If neither was marked, leave them both out of the exchange. If both were marked, pair them together. In these cases distinct histories necessarily start with different symbols. If just one was marked, give that site a partner whose symbol differs from that of the unmarked site. With at least three symbols an outside symbol distinct from the two original ones is available. With two repeated symbols a spare copy suffices. Identical original symbols in this argument must have two copies.
+
+Reserve a further background site J. Exchange it at date two with either of the two sites in the same first history. Whenever their current symbols differ, their limiting sends must be at least a unit apart. Otherwise the normalized difference would be less than $2δx$ in the actual means for large enough $n$, permitting identical receipts at J. This would impose contradictory outputs.
+
+<!-- page 13.3   The terminal labels | 0.87 | 0.981 -->
+
+Call a singleton merged if its two limiting second sends are less than a unit apart, and let $t$ count merged symbols. Keep one history of each merged symbol and both histories of every other symbol. We have $2q−t$ separated entries, giving
+
+::eq 44 L ≥ 2q−1−t.
+
+A singleton whose two histories converge to positions exactly one unit apart is not merged for this purpose. The argument does not say the two positions of a merged symbol coincide. That stronger fact will be deduced only in particular saturated cases.
+
+With two symbols and one singleton the marked singleton necessarily becomes background. Use instead the three conflicts from Lemma 2. This gives $L≥2$, as required. The scalar construction in Section 7 already attains equality there.
+
+### 13.4   A cost incurred one trade earlier
+
+Let $u_{a}$ be the first marked transmission for symbol $a$, in the same units. Use $u_{a}(x)$ for its actual value and omit the argument for the limit. In every sufficiently large population the first labels of different symbols have to be more than one unit apart. Give a fixed background site one of two different partners at date one. Have it trade with the same fresh site at date two. If the first labels are within one unit, choose equal first receipts. The two different original partners are now silent. The marked pair at date two has the same local observations, so it delivers the same answer even though the required output at the fresh site differs.
+
+An admissible pair consists of two distinct symbols or two equal copies of a repeated symbol. Suppose two different admissible pairs have first sums within one unit and at least one of the pairs is incident to a merged symbol. If the pairs share that symbol, first-label spacing already excludes the collision. Otherwise couple the first receipts. On date two trade that particular singleton with an untouched background site J in both histories. In one it still contains its own symbol, in the other it contains the symbol of its earlier partner. The singleton’s two possible sends differ by less than one unit for sufficiently large populations because it is merged. All other possibly changed sites are silent. Coupling the second receipt is possible, contradicting correctness at J.
+
+Thus whenever at least one of two distinct admissible pairs involves a merged color,
+
+::eq 45 |u_{a}+u_{b}−u_{c}−u_{d}| ≥ 1.
+
+The finite-population version is strict for all sufficiently large sizes. Finiteness of the alphabet permits the same lower population cutoff for every comparison. This step uses silence essentially. A second-date idle transmitter could communicate some information about the first pair.
+
+There is a matching sufficiency principle below the limit. A first sum satisfying (45) identifies the complete pair whenever a merged symbol participated. Otherwise it supports subtraction by each known participant. Number the terminal records as in (44). Once the receiver knows the partner’s record, those two uses of the first sum suffice to recover the partner’s current symbol. The remaining issue is how small a span permits the first constraints for a given number of merged symbols.
+
+<!-- page 14   The two-label span lemma | 0.95 | 0.992 -->
+
+## 14   Two protected labels on a real line
+
+**Lemma 6.** Take $q$ real points pairwise separated by at least one. Designate two points $A<B$. Among unordered pairs of **distinct** points, every sum involving either designated point must be at distance at least one from the sum of any different pair. No other sum distinctions are required. Then the span is at least $2q−2$ for $q≥6$ and at least seven for $q=5$. With five points the bound increases to eight if all three self-pairs of undesignated points are also admitted.
+
+The rest of Section 14 proves the lemma. The large case is analytic. The finite part reduces all real configurations of span below the asserted integer to a collection of impossible integer constraint systems. The small part does not use rounding of individual positions or a numerical optimizer.
+
+### 14.1   Counting distances
+
+Write the undesignated points $x_{1}<⋯<x_{h}$, with $h=q−2$. Translate the leftmost of all points to zero. Write $D$ for the entire span. Suppose $D<2h+2$. Let $r$ count the $x_{i}$ below $A$, let $z$ count those above $B$, and let $w=h−r−z$. Reflect if needed to have $r>0$ whenever either outside group is nonempty.
+
+Consider four lists of positive distances, the last with a single element.
+
+::eq 46 x_{j}−x_{1}   (j≥2),      x_{i}−A   (x_{i}>A), // B−x_{i}   (x_{i}<B),      B−A.
+
+Their sizes are $h−1$, $h−r$, $h−z$ and one. Thus there are $2h+w$ entries before any deletions. All lie in $[1,D]$. Inside each list the entries have spacing at least one. The final distance differs by at least one from all entries of the second and third lists by point spacing. To compare with a member of the first list use the protected sums $A+x_{j}$ and $B+x_{1}$.
+
+A distance repeated between lists is a potential loss in this count. The restricted use of two equal summands is important here. Comparing only differences within the three lists would miss the exceptions identified next.
+
+### 14.2   A bounded number of exceptions
+
+Compare the first and second lists in (46). A discrepancy less than one would contradict the required spacing of $A+x_{j}$ and $x_{i}+x_{1}$ unless $i=1$. That exception is possible only when $r=0$. Deleting the single second-list entry for $i=1$ then covers every such comparison.
+
+For the first and third lists compare $B+x_{1}$ with $x_{i}+x_{j}$. A conflict can only escape the spacing requirement when $i=j$. There is at most one index with $|2x_{i}−B−x_{1}|<1$, since these doubles have spacing at least two. For the second and third lists compare $A+B$ to $x_{i}+x_{j}$. Again at most one index with $i=j$ can escape. Delete one entry for each potential conflict.
+
+The remaining entries lie at least one apart in $[1,D]$. Since $D<2h+2$, at most $2h+1$ survive. Removing at most two entries plus one more when $r=0$ yields
+
+::eq 47 w≤3    if r>0,       h=w≤4    if r=z=0.
+
+<!-- page 14.2   Exceptional comparisons | 1.21 | 1.031 -->
+
+### 14.3   A chain of unprotected sums
+
+Include all $2h+1$ protected sums. Also include, in the indicated order,
+
+::eq 48 x_{1}+x_{2},…,x_{1}+x_{h},  x_{2}+x_{h},…,x_{h−1}+x_{h}.
+
+Consecutive terms in this second list increase by at least one. Every protected sum has the required spacing from every term on the list and every other protected sum. Sorting the combined list gives $4h−2$ separated numbers in $[0,2D]$. The total length left after charging one unit to every gap, including as unused the two outside portions, is therefore
+
+::eq 49 2D−(4h−3) < 7.
+
+The unprotected sums can in general collide with one another. It is the particular increasing chain that permits (49). We now locate portions of the unused length near the two ends of the interval.
+
+### 14.4   Outside points consume slack
+
+::fig ichain
+
+Suppose $r>0$. Then $x_{1}=0$. In $[0,A]$ place the $r$ points strictly below $A$ and their $r$ reflections in the midpoint of $[0,A]$. Each list has unit spacing. A comparison of $x_{i}$ and $A−x_{j}$ with $i≠j$ is a comparison of $x_{i}+x_{j}$ with $A+x_{1}$, hence has the required separation. At most one index can satisfy $|2x_{i}−A|<1$. Deleting one copy for that possible conflict leaves at least $2r−1$ separated points. Consequently
+
+::eq 50 A ≥ 2r−2.
+
+First let $0<r<h$. Exactly $r−1$ sums on the combined list fall below $A+x_{1}=A$. They are $x_{1}+x_{i}$ for $2≤i≤r$. No sum on the second arm of (48) qualifies because $x_{h}>A$. No protected sum qualifies. The unused length from zero through $A$ is at least $A−(r−1)≥r−1$. If $z>0$, reflection of the chain yields at least $z−1$ unused at the other end, starting from $B+x_{h}$. The two portions are disjoint. When $z=0$ we may use the weaker bound $−1$ there.
+
+Thus $h−w−2=r+z−2<7$. Since $w≤3$, we get $h≤11$.
+
+<!-- page 14.5   Both labels at one end | 0.88 | 0.983 -->
+
+### 14.5   Both protected points on the same side
+
+There is a special configuration in which the preceding argument would miscount the lower tail. If $r=h$, then $x_{h}<A$. The second arm of (48) can contribute sums below $A$. Bound their number using the locations of the protected sums themselves.
+
+The $2h$ separated sums $A+x_{i}$ and $B+x_{i}$ lie in the interval $[A,B+x_{h}]$. It follows that
+
+::eq 51 A−x_{h} ≤ B−(2h−1) < 3.
+
+Every extra sum $x_{i}+x_{h}<A$ must lie at least one below $A+x_{1}$. This forces $x_{i}≤A−x_{h}−1<2$. Among indices $i≥2$, only $i=2$ is possible. There are therefore at most $h$ sums below $A$. The unused length at this end alone is at least $A−h≥h−2$, by (50). From (49) we deduce $h≤8$. Reflection covers $z=h$.
+
+With no outside points, the distance argument (47) gave $h≤4$. In every case the assumption $D<2h+2$ has forced $h≤11$. Since $q=h+2$, this proves the asserted bound for every $q≥14$.
+
+### Correction to the counting argument
+
+An earlier archive note counted $r−1$ terms even when $r=h$. Inequality (51) is what allows the additional term. The correction is part of the present proof and the revised source note. Neither the certificate for smaller sizes nor the codebooks depended on the extra term.
+
+We use the analytic argument to control infinitely many alphabet sizes. We next give the finite proof in a form that allows a reader to replace both search and checking code.
+
+### 14.6   A relaxation using floors of gaps
+
+For each $q$ from five through thirteen, let $H$ denote the bound in Table 10. Order the entire point set as $u_{0}<⋯<u_{q−1}$, recording the ranks of $A,B$. Suppose its span is strictly less than $H$. For $i<j$ introduce the integer $d(i,j)=⌊u_{j}−u_{i}⌋$. The gaps outside $[u_{i},u_{j}]$ consume at least $q−1−j+i$ units. Thus
+
+::eq 52 j−i ≤ d(i,j) ≤ H−1−(q−1−j+i).
+
+For $i<j<k$ the elementary inequalities for a floor of a sum give
+
+::eq 53 0 ≤ d(i,k)−d(i,j)−d(j,k) ≤ 1.
+
+It remains to compare legal pairs whose sums have to be separated. Pairs ordered coordinate by coordinate already satisfy the requirement. For crossing comparisons consider $(i,l)$ and $(j,k)$ with $i<j≤k<l$. At least one pair must be protected. Equality $j=k$ requires an admitted self-pair. The difference of the two sums has two representations,
+
+::eq 54 (u_{j}+u_{k})−(u_{i}+u_{l}) = (u_{j}−u_{i})−(u_{l}−u_{k}) // = (u_{k}−u_{i})−(u_{l}−u_{j}).
+
+If this difference is at least one then $d(i,j)>d(k,l)$ and $d(i,k)>d(j,l)$. If it is at most minus one, both inequalities reverse. Require one of these two joint orientations. Each is an integer linear system.
+
+<!-- page 14.7   A finite certificate | 1.53 | 1.078 -->
+
+These conditions need only be necessary. An infeasible relaxation excludes every real placement of span below $H$. A surviving integer assignment would not certify a placement. For example, flooring the endpoints $0,1.6,3.2$ first gives gaps 1 and 2, even though the original consecutive gaps are identical. Equation (54) uses floors taken **after** subtraction.
+
+### 14.7   Verifying the remaining sizes
+
+::tab finitetree
+
+Choose an unordered pair of protected ranks, identifying ranks related by reflection. Start with the intervals in (52). For each inequality $∑a_{i}d_{i}≥b$, a variable with coefficient $+1$ needs a lower bound equal to $b$ minus the largest permitted contribution from the remaining terms. A coefficient $−1$ gives an upper bound by the same reasoning. Apply this to (53) and to each forced orientation of (54). An orientation is impossible if even its most favorable bounds fail an inequality.
+
+When the implications stall, the certificate specifies a gap and an inclusive range containing all its remaining possibilities. Each value leads to a child with that gap fixed. A leaf must give a contradiction. The stored trees have 202 roots, 12,224 nodes and 8,639 leaves. Every root closes. The checks use exact integers.
+
+The verifier reconstructs the legal pairs independently of the search routine. It validates every variable index, checks that no range skips a feasible integer, rejects unjustified leaves and consumes every byte of each tree in order. Section 16 gives the invocation and file format. Together with Sections 14.1–14.5 this completes Lemma 6.
+
+<!-- page 15   Matching the two constraints | 0.7 | 0.956 -->
+
+## 15   Proof of the alphabet theorem
+
+### 15.1   Necessity
+
+With no singleton, (44) costs $2q−1$. With one singleton, the same argument costs at least $2q−2$, using Lemma 2 for the binary exception. For $q≥6$ and two or more singletons, either at most one symbol is merged, in which case (44) costs at least $2q−2$, or at least two are merged, in which case apply Lemma 6 to their first labels in (45). The cost is again at least $2q−2$.
+
+At $q=5$, merging at most one symbol costs at least eight by (44). Merging at least two costs at least seven by Lemma 6. If just two singletons are available, merging both leaves three repeated symbols. The stronger part of Lemma 6 then costs at least eight. For $q=3,4$ use $t≤s$ in (44). These are exactly the lower bounds in Table 9.
+
+### 15.2   First labels
+
+The following are choices of integer first labels in units of the desired spacing. List all repeated symbols first, placing the growing background first among them. Designating a singleton for merging means the construction will use a single second label for both of its records.
+
+With no singleton choose $0,1,…,q−1$. With $s≥1$ and $P=2q−2$ choose $0,1,…,q−2$ and $2q−3$ and merge only the final symbol. Its first pair must have sum at least $2q−3$. The largest sum avoiding it is at most $2q−4$. Subtracting the last label gives the partner’s label.
+
+There are five exceptional rows. For $(q,s)=(3,2)$ use $0,1,2$ and merge the last two. For $(4,2)$ use $0,4,1,2$ and merge $1,2$. For $(4,3)$ use $0,1,2,4$ and merge all three singletons. For $(5,3)$ use $0,1,2,4,7$ and merge $4,7$. For $(5,4)$ use those same labels and merge all four singletons.
+
+### 15.3   Separation for the exceptional rows
+
+For three symbols the only pair with equal inputs is the background pair. Its sum is zero, while the other sums are $1,2,3$. At four symbols, the distinct-input sums for $0,1,2,4$ are $1,2,3,4,5,6$. The self-pair at zero contributes zero, and if four is repeated its self-pair contributes eight. All required sums are separated.
+
+For the five-symbol rows the distinct-input sums, ordered by the smaller label, are
+
+::eq 55 1,2,4,7,     3,5,8,     6,9,     11.
+
+Allow the self-pair at zero, and in the three-singleton case the self-pair at one. The latter repeats the sum $0+2$. Neither pair uses four or seven. Thus this collision is harmless. Label two represents a singleton in this example but its two terminal records are distinct. The first sum need not reveal its presence.
+
+Write $D_{0}$ for the maximum first label. The designs have $D_{0}≤P$. For each merged symbol retain one terminal record, and for each other symbol retain both. In each row there are at most $P+1$ records. Send the first label divided by $D_{0}$ and the terminal record index divided by $P$, using indices starting at zero. All idle sends vanish.
+
+### Strict radii
+
+Suppose $δ<1/(2P)$. After multiplying the first observation by $D_{0}$ the error is less than $x/2$. There is one first sum in range. On date two, multiplying by $P$ and subtracting $x$ times the receiver’s own record index leaves error less than $x/2$ on the partner’s scaled index. Thus the local subtraction and lookup described in Section 13.4 suffice.
+
+<!-- page 15.4   Failure at four endpoints | 0.7 | 0.956 -->
+
+For each feasible sum or index form a score equal to the positive part of $x/2$ minus distance to its scaled center. Only the correct one is positive. Minima implement agreement, maxima combine alternatives, and twice a symbol’s value minus the maximum value gives signed decisions. This realizes all required maps with finitely many affine pieces. No public choice is needed in the second send below the boundary.
+
+### 15.4   Four unattainable endpoints
+
+For $q=5$, $s=3$ or $4$, the claimed cost is seven. At equality (44) requires two or more merged symbols. At each sufficiently large finite population all first distances and all required sum separations in the proof of (45) are **strictly** greater than one. Shrink this finite set of label values by a common factor just below one, retaining weak unit separation. The resulting span is strictly less than seven, contradicting Lemma 6.
+
+For $(q,s)=(3,2)$ or $(4,3)$ the cost is $q$. At equality every singleton must be merged. Keep the two background records and one record per singleton. The $q+1$ limiting positions are separated in $[0,q]$, so they are the integer grid. Either record of a given singleton may be kept. Holding the other representatives fixed leaves precisely one position for that singleton. Its two limiting positions therefore coincide.
+
+Reserve a spare background receiver J and enough additional background sites. First let two background sites trade. Then consider the $q−1$ alternative first trades in which a different singleton exchanges with a background copy. In each case, with a fixed common first receipt, all $q+1$ terminal positions occur among possible partners of J. The background partners include one marked and one untouched site.
+
+When two background copies traded, the only pair of positions delivering the same symbol consists of the two background records. When singleton $a$ traded, the equal pair consists of the untouched background record and the singleton $a$ position. All singleton positions are present because there is one physical site of each such original type.
+
+For sufficiently large finite $n$ the limiting grid order persists in these finitely many histories. If the unique equal pair is nonadjacent, each of the $q$ adjacent separations must be strictly greater than one to prevent an ambiguity at J. The span cannot exceed $q$. Thus the untouched background record has to be adjacent to **every** other position in this one limiting order. For $q≥3$ this is impossible.
+
+### 15.5   Finding one adjustable gap
+
+It remains to attain the closed boundary in every unstarred row. There $D_{0}<P$. First-sum decoding is strict. The sum can even be represented by an indicator of height exactly $x$, using clipped tents with plateau half-width $xD_{0}/(2P)$ and support half-width $x/2$.
+
+There are $P+1$ second records. Among the unmerged symbols, put the first-marked record of the lowest first label next to the untouched record of the highest. For the binary case with one singleton use, in order, marked background, untouched background and singleton.
+
+Given a first sum, annotate each terminal index with the symbol it delivers, or absence if it cannot occur. The annotation is unique because a merged participation determines the complete pair. For an unmerged participant subtract its first label. An untouched member always retains its first symbol. In making the annotation we may allow untouched copies of repeated symbols even if all their copies would have participated.
+
+<!-- page 15.6   The second signal | 0.73 | 0.961 -->
+
+We claim that there is an adjacent pair with an absent member or equal delivered symbols. If any first-marked unmerged record is absent, use either incident gap. Otherwise all such records are possible. If a merged symbol participated, the first pair is uniquely specified. It can then contain at most one unmerged symbol. The positive constructions with just one unmerged symbol reduce to the singleton binary case. The untouched background and the singleton both deliver background when that singleton traded.
+
+If no merged symbol participated, the extreme unmerged labels are each possible participants. Call these labels $a≤b$. Every partner then lies in $[a,b]$. A sum compatible with $a$ is at most $a+b$, and one compatible with $b$ is at least $a+b$. Thus the sum is $a+b$. The marked record at $a$ and the untouched record at $b$ give the same symbol, or one is absent. This includes the binary case of a trade between two background sites.
+
+### 15.6   Contract one gap and expand the others
+
+Let $c$ be the lower index of one such gap, taking the first available in case of a choice. With $e=x/(P+1)$ replace the index $d$ by
+
+::eq 56 f(d) = d+de    for d≤c,       f(d) = d+(d−P)e    for d>c.
+
+Send $f(d)/P$. The endpoints remain zero and $P$ before division. All gaps have length $1+e$ except one of length $1−(P−1)e>0$. That one never has to distinguish two feasible different answers by itself. A comparison spanning two or more gaps includes at least one expanded gap.
+
+::fig quads
+
+Multiply the received scalar by $P$ and subtract $x$ times the receiver’s adjusted index. The partner’s center $xf(d)$ is in error by at most $x/2$ at the critical radius. Take the positive part of $x(1+e)/2$ minus distance to each possible center. The right index scores at least $xe/2$ and no wrong symbol scores positively. Use a maximum per symbol and the signed conversion in Section 15.3. A site left out of this trade can retain its previous score.
+
+Selecting a gap changes a send by a constant times a first-sum indicator of height $x$. For reception the change is multiplied by $x$ again. These are locally Lipschitz operations, including as $x$ tends to zero. To rule out absent indices, take minima with the appropriate sum indicators, then maxima across feasible cases. Signed outputs remain strict at every finite population. This proves Theorem 5.
+
+<!-- page 16   Reproducibility | 1.75 | 1.109 -->
+
+## 16   How to check the results
+
+### 16.1   What a finite verification can establish
+
+There are three different uses of computation in this article.
+
+**Checking constructions on selected histories.** A chronological simulator updates the content at the two sites directly. The proposed decoder receives its own record and the perturbed common observations. The two answers must agree. These checks include rational values so small that a floating-point comparison could erase the distinction the theorem depends on. The finite tests do not exhaust real errors or unbounded population sizes.
+
+**Exhausting a finite reduction.** Table 8 and (43) reduce the three-date private-idle construction to a finite set of affine inequalities. Section 14 reduces part of a lower bound over real point sets to finite trees of integer implications. For these checks the mathematical reduction, combined with coverage of every leaf or endpoint, does prove a statement over a continuum. A table of successful random trials could not serve that purpose.
+
+**Rebuilding the exhibits.** A separate reducer reconstructs the 22 data tables and five numerical figure series from the parameters and the archived CSV files [@exhibit]. It checks the numerical data, not the prose or the interpretation of each diagram. Schematics such as the increasing chain in Figure 10 illustrate steps of the proof.
+
+All three checks are included in the accompanying reproduction package. It contains a pinned study directory, the reduction targets, a source manifest, and a driver that uses only the standard library. Use Python 3.13 with assertions enabled. The reference environment used CPython 3.13.14 on Windows. The checks require no account, training corpus, private checkpoint, graphics device or network call. No randomized fit, stochastic decoder or search for favorable seeds is involved.
+
+The counts below are numbers of deterministic checks. The same histories, prefixes, sites and inequalities can contribute many times. We give counts to expose omissions and to document coverage. They have no interpretation as independent sample sizes.
+
+A useful verification order is to check the ten sizes and pair policies in Table 10 first, then inspect the 68 individual inequalities in Section 12. The former is the only place where a combinatorial search produced part of the proof. The latter can be checked with exact fractions directly from Table 8 and the indicated compatibility rules.
+
+<!-- page 16.2   Running the verification | 1.48 | 1.07 -->
+
+### 16.2   Running the package
+
+Unpack the archive and start in the directory containing `verify.py`. The short path is
+
+::code python -I -B verify.py source / python -I -B verify.py brief / python -I -B verify.py check
+
+The first invocation verifies file membership, SHA-256 digests, and Git object identifiers in the study directory. The second adds the exhibit reduction and the two-direction finite proof verification. The third adds the unit tests. Running the third command is sufficient for this entire path. Isolated execution and disabled bytecode caches reduce dependence on ambient Python settings. Do not pass an optimization flag that removes assertions.
+
+For the slower checks use
+
+::code python -I -B verify.py binary / python -I -B verify.py alphabet / python -I -B verify.py all
+
+Binary runs the one-token and supporting alphabet experiments in both traversal orders. Alphabet checks the two-date arbitrary inventory specifically. All includes the short path and both full groups. Existing measurement files are compared with regenerated bytes. A mismatch or a failed assertion is a failure. The slow commands can be split by driver for inspection. The two traversal orders reverse enumeration, never the direction in which a history unfolds.
+
+To check the small-alphabet lower bound without any of the simulators, enter `study` and run
+
+::code python -I -B twowire_confirm.py
+
+This last command uses the certificate table and the verifier. It does not require the code that searched for the trees. A more demanding independent audit can instead recover the constraints from (52)–(54), enumerate rank pairs and verify each branch by the rules in Section 16.10.
+
+### Scope of the implementation
+
+Some routines exploit exact tests to find the one active piece of a continuous formula. This is an efficient evaluation of a proposed rule on its domain. A threshold or an index used inside the verifier is not an extra operation available to the mathematical circuit. The proofs describe how to form scores without a unit-amplitude decision fed back into the dynamics.
+
+<!-- page 16.3   Enumerating histories | 1.33 | 1.048 -->
+
+### 16.3   Exhaustive prefixes and competing pairs
+
+An anonymous history with one opening token can be compressed by counting private binary words along with the special holder’s word. In forming the next histogram, select two records with available multiplicity, append one to their strings and zero to every other record. Carry the contents through the trade. The ordinary sites that have never been used can be supplied as needed. With one representative unused site retained, extra empty padding does not produce a new contact pattern.
+
+::tab orbit
+
+The main symbolic check compares direct swapping to backward tracing for 209,337 histograms with 1,556,036 retained local scores. The six-date row is exhaustive under the indicated equivalence. The frequency of a histogram in a sampled population would be an entirely different statistic.
+
+::tab packing
+
+The conflict tests explicitly realize pairs in common contexts. The endpoint collision check here concerns the unmodified scalar labels. Its failure at equality is compatible with the later positive perturbation result.
+
+<!-- page 16.4   Strict and divisible cases | 2.01 | 1.16 -->
+
+### 16.4   Rational replays up to twelve dates
+
+::tab strict
+
+The first row uses a finite lookup with up to three coordinates through four dates and a greedy single-coordinate procedure through twelve. The cases include every prefix of the short histograms through three, four structured histories per later horizon, and a test with opening error. Separate checks place a digit test at $x=1/(10^{18}+3)$.
+
+The multiple-symbol extension uses a factor 0.999 of the date-specific bound. It checks both scalar idle policies plus selected silent two-coordinate cases. The scalar private-idle one-token row uses a factor 0.999999 of the common critical coefficient. Its cases exhaust error signs through three dates, then use four sign patterns.
+
+For the vector construction the same near-critical factor 0.999999 is used. The four patterns are constant positive, constant negative and the two alternating checkerboards. They can coincide in small dimensions. The decoder never receives a sign label. The matching checks include 5,124 literal labels and 11,730 coordinate verifications. The mixed-inventory comparisons in Table 12 include one singleton and two or three ordinary symbols.
+
+At the exact divisible threshold the tests cover 40 configurations through nine dates. A separate 682 observations of an inactive score include runs with $10^{18}+3$ inactive copies. A numerator divided using binary floating point once returned a zero with the wrong numerical type. The sign check alone did not reveal the error. A rational equality check caught it, and explicit fraction construction and a regression test now enforce the intended contract.
+
+<!-- page 16.5   Larger digit grids | 1.51 | 1.074 -->
+
+### 16.5   Finding the missing triple
+
+::tab ridgetest
+
+To check the public inference step separately, fix the opener and take all triples of edges on seven labeled sites. There are 21 choices per edge. Try both encodings of the special label. This gives $2·21^{3}=18,522$ comparisons. Seven sites permit an untouched opener and six distinct contacts. The simulator calculates the bits to remove directly in chronological order. It checks the upper counts and verifies the absence of both selected triples. There are 85 distinct rows after grouping.
+
+A spacing check tries all nine removals at 32 values of $P$ and four population sizes through $10^{32}$. It checks 36,144 neighboring spacings and 74,592 endpoint receipts. The assignment check verifies 16,354 explicitly stored vectors. The $P=7$ cases instead use the base permutation and the number of tail coordinates.
+
+Across the histories in Table 14 every prefix is scored, giving 142,080 signed comparisons. With $(k,m)=(3,1)$ the test uses all $3^{4}$ ordered schedules on three sites, every endpoint error string and both idle policies. Other rows include fan and chain schedules, repeated pairs, a late or absent opener, interior errors and large inactive populations. The nine unit checks include two explanations of sum eight and a 90-bit input with a spare coordinate.
+
+<!-- page 16.6   Four and six levels | 1.23 | 1.034 -->
+
+### 16.6   Four levels and a single occupancy
+
+::tab cresttest
+
+Here a tail check can be a test that the public intersection contains exactly one site. The 6,658 evaluations include 68,116 such checks and 73,376 earlier partner recoveries. Of 595,324 signed comparisons, 121,868 attain the certified lower bound. The parameter range reaches $k=23,m=12$. A unit test extends to $k=57,m=29$ with $10^{40}$ padding sites.
+
+On a four-date two-coordinate fixture there are 256 endpoint sign strings. Testing both idle rules there uses the lower $P=3$ tolerance, not the larger true critical coefficient for $P=2$. Treating that regression test as a resolution of a missing endpoint would give an incorrect conclusion.
+
+### 16.7   Six levels and a missing letter
+
+::tab ternary
+
+Here the assignment check includes 4,064 frozen prefixes. Hall’s argument establishes existence. The listed assignments test the additional properties that a concrete decoding routine uses. The columns counting letters need not balance.
+
+<!-- page 16.7   Ternary exclusions and margins | 1.31 | 1.045 -->
+
+### Exclusion counts for six levels
+
+::tab crowntest
+
+The 5,618 evaluations use 23,716 exclusions, including 9,368 with equal ternary letters. There are 58,668 earlier partner recoveries. Of the 487,804 signed comparisons, 76,868 reach the margin formula. The tests extend through $k=18,m=7$. The four- and six-level tests include populations with $10^{28}+7$ inactive sites, representing identical inactive scores only once.
+
+### 16.8   Exact size of the margin
+
+::tab vergetest
+
+For the divisible and triple procedures the margin check records both sign and magnitude on 204,732 scores. There are 46,664 equalities. The slightly enlarged error corresponds to $s=−t/2$ in (33), with $s$ again denoting relative slack. The amplitude adjustment is fixed for a given design, not chosen by learning the actual error. The adversary’s sign is available only to the test generator.
+
+A second test gives 384 equality examples by comparing records zero and one at a common receiver. It crosses the two idle policies, powers of two from 2 to 64, populations $7,29,257,10^{27}$, $K=1$ or 31 and four slack regimes. The opener transfers at the first date. Opposite endpoint errors bring the two terminal receipts together. The scores are exactly $±x(s+t)/2$. This verifies equality for the particular decoder. The converse allows a circuit-dependent constant.
+
+<!-- page 16.9   An affine certificate | 1.43 | 1.063 -->
+
+### 16.9   Three dates with private idle values
+
+::tab a3proof
+
+For each ordered, compatible pair of levels, form the voltage and sign inequalities anew and check their extreme values on $0≤x≤1/2$. The 68 configurations already include the overcount permitting another default site. A tight inequality here is a constraint, not a separate chronological history.
+
+::tab a3full
+
+The second table uses the 66 three-date contact patterns. With four padding choices and nine error vectors there are 2,376 runs. Two issues appeared in development. A marked holder cannot test for another copy of its own token. Also a unique neighboring level occupied by the receiver itself cannot be treated as a possible partner. Both corrected examples are retained as tests. Extending the prefix checks through $k=9$ supplies 174,251 distinct-word and 1,022 duplicate examples.
+
+<!-- page 16.10   Reading a proof tree | 1.75 | 1.109 -->
+
+### 16.10   Reading a certificate independently
+
+The file `pairwire_two_proofs_001.csv` in the metrics subdirectory contains one hexadecimal tree per rank pair up to reflection, bound and pair policy. For each row reconstruct the legal unordered pairs of points. Retain every comparison between two different pairs with at least one protected endpoint. Discard comparisons settled by coordinate order. Express each remaining comparison by its two signed versions of (54). Add (52) and (53).
+
+Read the byte string in preorder. A byte of zero requires an immediate contradiction under interval propagation. Otherwise the byte identifies a variable by $iq+j$ for $i<j$. Read the next two bytes as lower and upper endpoints $l,u$. Check that every integer still feasible for the variable is inside $[l,u]$. For each integer from $l$ through $u$, inclusively, intersect with that singleton and read one subtree. When reading is complete there must be no unused bytes. Table 10 gives independent totals for coverage. A missing root, missing branch or unsupported contradiction invalidates the proof.
+
+The checker propagates bounds on signed variables. For example, if $d(i,j)−d(k,l)≥1$ is required and the bounds on the first gap are 2 through 4 and on the second 3 through 5, the only remaining possibilities are 4 and 3. If the second gap instead has lower bound four, that orientation is impossible. In a two-orientation constraint, both comparisons in the other orientation then become mandatory. Bounds only tighten and there are finitely many integer values.
+
+::tab twoaudit
+
+For a separate construction check, the five rows group 170 designs through eighteen symbols. Their feasible panels contain 101,090 populated entries. There are 55,402 witnessed competing pairs. This tests the proposed mappings, not the impossibility of improved mappings.
+
+<!-- page 16.11   Exchange tests | 1.75 | 1.109 -->
+
+### 16.11   Checking the two-date rules
+
+::tab twotrial
+
+Use four background sites, two copies of every other repeated symbol, and one copy of each singleton. Up to $q=5$ check every ordered pair of trades modulo relabeling equal opening symbols. This includes meeting the same site again. In the large versions add $10^{22}$ inactive background sites and sample second contacts by their earlier roles. Represent identical padding sites by a single local check.
+
+Use all four pairs of endpoint error signs. For an attained limit use equality. For the four unattained limits use a relative slack of $10^{−25}$. The sums are 4,049 histories with overlapping conditions, 16,196 trials, 412,840 symbol comparisons and 2,836,936 output sign comparisons. Agreement of the signs tests the whole output vector, including strict negativity for every wrong symbol.
+
+All tables in this section were checked in both enumeration orders. The unit suites for the eight components contain 12, 11, 9, 8, 8, 6, 6 and 9 checks respectively. The tests also preserve an earlier argument-order error in a multi-coordinate four-symbol call as a regression. An early extension run stopped on a generator length check before producing tables. Materializing the same cases in either order removed that software error.
+
+<!-- page 17   Interpretation | 2.06 | 1.16 -->
+
+## 17   What the result requires
+
+### 17.1   Separate resources
+
+The calibrated address $x$ and the common observation serve different purposes. The former gives a scale without disclosing a site’s identity. The latter lets a receiver recover the effect of exchanges in which it might not have taken part. The lower bound tests a local decision at a site whose own input has been held fixed. Giving that site the other participant’s identity or the answer to an earlier comparison would invalidate the indistinguishability argument.
+
+The idle rule changes the range of a contrast. To exploit this gain the receiver must also remove a baseline that depends on every other site. The public accounting in the construction works because the earlier observations identify the required aggregate counts. Pairing words by parity without doing that accounting would not implement the gain.
+
+At a closed boundary the geometry of the records alone can be inconclusive. Two neighboring cells may need separation in all conceivable histories taken together and never need it in the same history. Our perturbations locate a gap that is expendable in the current history. On the scalar silent channel the means move by second order in population scale. A finite piecewise affine decision cannot always place the decision surface correctly using only its observed inputs. A square of the calibration changes that restriction without creating a new measurement.
+
+In the two-date alphabet problem a singleton cannot appear twice in the same population. That fact removes a terminal comparison but creates an earlier cost if its two possible histories are sent too closely. A bound on the first support that counts only distinguishable pairs incident to the singleton misses the cost of separating those pairs from all the others. The latter comparisons are responsible for the factor approaching two.
+
+### 17.2   Limits of the conclusions
+
+Every statement about amplitude or margin assumes the specified units. A constant rescaling of the decoder changes the magnitude of a score. The margin theorem concerns the exponent and the dependence on slack under fixed locally Lipschitz maps. It does not give an implementation-independent leading voltage. The converse and constructions are for a fixed horizon. Lookup size, precision requirements and local computation can grow rapidly with the number of dates.
+
+<!-- page 17.3   Open cases and disclosures | 1.75 | 1.109 -->
+
+### 17.3   Open cases and tests that would change the picture
+
+The most immediate gap is equality at the critical coefficient for nondivisible grids with $P=2,4,6$. Either a compatible encoding with a publicly inferable unused gap or an impossibility argument covering adaptive real transmissions would resolve a case left open in Theorem 2. Failure of a particular grid permutation would not settle one of these cases.
+
+We have not classified finite piecewise affine decisions with private idle transmissions beyond the small examples. Even if the final decision is affine on each of finitely many cells, the operation of averaging can produce curvature from the fraction of sites in a cell. A more general classification would have to track what these counts make available. A separate problem is the two-date inventory with private idle values. The first-pair comparison in Section 13 need not survive transmissions by idle witnesses.
+
+Numerical robustness deserves an independent test. A change in the last bits of a population average could exceed an endpoint margin in a sufficiently large population. The fraction arithmetic here describes the mathematical constructions. It gives no hardware guarantee. Similarly, existence of a causal code says nothing about the probability of learning it from examples. For that question one would need to train and test a model while checking the actual measurement and continuity assumptions.
+
+### 17.4   Availability and disclosure
+
+The programs and synthetic tables are public at the identified project revisions. The verification package includes exact versions. No personal recordings or private model parameters enter the calculations. Previous project work on the exchange task considers communication with internal decisions, optimal average success under a distribution of histories, and noiseless score margins. Those related reports share the task and parts of its implementation. They should be considered together in any publication decision. Their different observation and loss assumptions prevent transferring a numerical threshold without a new argument.
+
+An OpenAI coding assistant contributed to the research questions, proofs, checking programs, literature review, writing and typesetting. Human authorship, responsibility for independent verification, affiliation, funding, competing interests and the disclosure required by a selected venue remain to be confirmed before submission.
+
+The verification files are intended to support such independent work. A check performed in a new process with the same implementations rules out some state and enumeration errors but cannot detect a mathematical assumption shared by the construction and its checker.
+
+<!-- page References    1–11 | 1.64 | 1 -->
+
+## References
+
+::refs 1-11
+
+<!-- page References    12–22 -->
+
+## References, continued
+
+::refs 12-22
+
+<!-- page References    23–33 | 1.51 | 1 -->
+
+## References, continued
+
+::refs 23-33
+
+<!-- page References    34–44 | 1.38 | 1 -->
+
+## References, continued
+
+::refs 34-44
+
+<!-- page References    45–54 | 1.86 | 1 -->
+
+## References, continued
+
+::refs 45-54
+
+<!-- page References    55–64 | 2.25 | 1 -->
+
+## References, continued
+
+::refs 55-64

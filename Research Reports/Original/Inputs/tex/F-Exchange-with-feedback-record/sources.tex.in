@@ -1,0 +1,103 @@
+\begingroup\small\raggedright
+
+\begin{thebibliography}{99}
+
+\bibitem{basis} Hybrid Circuit AI Research Archive (2026). FLYSTITCH. Local state exchange experiments. \emph{Experimental context, Bosonoo/hybrid-circuit-ai, revision 492a6f1653cb}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2/FLYSTITCH.md}{Archived source}.
+
+\bibitem{sha} C. E. Shannon (1956). The zero error capacity of a noisy channel. \emph{IRE Transactions on Information Theory 2(3), 8–19}. \href{https://doi.org/10.1109/tit.1956.1056798}{doi\enspace 10.1109/tit.1956.1056798}.
+
+\bibitem{jam} Y. Zhang (2021). Zero-Error Communication over Adversarial MACs. \emph{2021 IEEE International Symposium on Information Theory (ISIT), 2072–2077}. \href{https://doi.org/10.1109/isit45174.2021.9518113}{doi\enspace 10.1109/isit45174.2021.9518113}.
+
+\bibitem{wit} H. S. Witsenhausen (1976). The zero-error side information problem and chromatic numbers (Corresp.). \emph{IEEE Transactions on Information Theory 22(5), 592–593}. \href{https://doi.org/10.1109/tit.1976.1055607}{doi\enspace 10.1109/tit.1976.1055607}.
+
+\bibitem{ind} Z. Bar-Yossef, Y. Birk, T. S. Jayram, T. Kol (2006). Index Coding with Side Information. \emph{2006 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS'06), 197–206}. \href{https://doi.org/10.1109/focs.2006.42}{doi\enspace 10.1109/focs.2006.42}.
+
+\bibitem{shan2} C. E. Shannon (1961). Two-Way Communication Channels. \emph{Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability 1, 611–644}. \href{https://digicoll.lib.berkeley.edu/record/112910/files/math_s4_v1_article-31.pdf}{Source}.
+
+\bibitem{hkm} Y. Gu, O. Shayevitz (2021). On the Non-Adaptive Zero-Error Capacity of the Discrete Memoryless Two-Way Channel. \emph{Entropy 23(11), 1518}. \href{https://doi.org/10.3390/e23111518}{doi\enspace 10.3390/e23111518}.
+
+\bibitem{comp} N. Ma, P. Ishwar (2011). Some Results on Distributed Source Coding for Interactive Function Computation. \emph{IEEE Transactions on Information Theory 57(9), 6180–6195}. \href{https://doi.org/10.1109/tit.2011.2161916}{doi\enspace 10.1109/tit.2011.2161916}.
+
+\bibitem{rvr} J. Ravi, B. K. Dey (2019). Function Computation Through a Bidirectional Relay. \emph{IEEE Transactions on Information Theory 65(2), 902–916}. \href{https://doi.org/10.1109/tit.2018.2884490}{doi\enspace 10.1109/tit.2018.2884490}.
+
+\bibitem{rel} M. P. Wilson, K. Narayanan, H. D. Pfister, A. Sprintson (2010). Joint Physical Layer Coding and Network Coding for Bidirectional Relaying. \emph{IEEE Transactions on Information Theory 56(11), 5641–5654}. \href{https://doi.org/10.1109/tit.2010.2068750}{doi\enspace 10.1109/tit.2010.2068750}.
+
+\bibitem{mlt} T. Uricar, J. Sykora (2010). Design Criteria for Hierarchical Exclusive Code with Parameter-Invariant Decision Regions for Wireless 2-Way Relay Channel. \emph{EURASIP Journal on Wireless Communications and Networking 2010(1), 921427}. \href{https://doi.org/10.1155/2010/921427}{doi\enspace 10.1155/2010/921427}.
+
+\bibitem{gld} M. Goldenbaum, S. Stańczak (2013). Robust Analog Function Computation via Wireless Multiple-Access Channels. \emph{IEEE Transactions on Communications 61(9), 3863–3877}. \href{https://doi.org/10.1109/tcomm.2013.072913.120815}{doi\enspace 10.1109/tcomm.2013.072913.120815}.
+
+\bibitem{nom} M. Goldenbaum, H. Boche, S. Stańczak (2015). Nomographic Functions: Efficient Computation in Clustered Gaussian Sensor Networks. \emph{IEEE Transactions on Wireless Communications 14(4), 2093–2105}. \href{https://doi.org/10.1109/twc.2014.2380317}{doi\enspace 10.1109/twc.2014.2380317}.
+
+\bibitem{dig} S. Razavikia, J. M. Barros da Silva, C. Fischione (2023). Computing Functions Over-the-Air Using Digital Modulations. \emph{ICC 2023 - IEEE International Conference on Communications, 5780–5786}. \href{https://doi.org/10.1109/icc45041.2023.10279784}{doi\enspace 10.1109/icc45041.2023.10279784}.
+
+\bibitem{sumcomp} S. Razavikia, J. M. B. da Silva, C. Fischione (2025). SumComp: Coding for Digital Over-the-Air Computation via the Ring of Integers. \emph{IEEE Transactions on Communications 73(2), 752–767}. \href{https://doi.org/10.1109/tcomm.2024.3450794}{doi\enspace 10.1109/tcomm.2024.3450794}.
+
+\bibitem{cons} Z. Dong, Y.-Y. Zhang, J.-K. Zhang, X.-C. Gao (2016). Quadrature Amplitude Modulation Division for Multiuser MISO Broadcast Channels. \emph{IEEE Journal of Selected Topics in Signal Processing 10(8), 1551–1566}. \href{https://doi.org/10.1109/jstsp.2016.2607684}{doi\enspace 10.1109/jstsp.2016.2607684}.
+
+\bibitem{maxmin} Z. Dong, H. Chen, J.-K. Zhang, L. Huang (2017). On Non-Orthogonal Multiple Access With Finite-Alphabet Inputs in Z-Channels. \emph{IEEE Journal on Selected Areas in Communications 35(12), 2829–2845}. \href{https://doi.org/10.1109/jsac.2017.2724619}{doi\enspace 10.1109/jsac.2017.2724619}.
+
+\bibitem{uniq} S. Allahkaram, F. A. Monteiro (2025). Uniquely Decodable Signature Sequences Over the Noisy Adder Channel. \emph{2025 International Symposium on Networks, Computers and Communications (ISNCC), 1–4}. \href{https://doi.org/10.1109/isncc66965.2025.11250456}{doi\enspace 10.1109/isncc66965.2025.11250456}.
+
+\bibitem{idmac} J. Rosenberger, A. Ibrahim, C. Deppe, R. Ferrara (2023). Deterministic Identification Over Multiple-Access Channels. \emph{2023 IEEE International Symposium on Information Theory (ISIT), 1699–1704}. \href{https://doi.org/10.1109/isit54713.2023.10206481}{doi\enspace 10.1109/isit54713.2023.10206481}.
+
+\bibitem{ident} M. Wiese, W. Labidi, C. Deppe, H. Boche (2023). Identification Over Additive Noise Channels in the Presence of Feedback. \emph{IEEE Transactions on Information Theory 69(11), 6811–6821}. \href{https://doi.org/10.1109/tit.2022.3152613}{doi\enspace 10.1109/tit.2022.3152613}.
+
+\bibitem{nem} T. M. Cover, C. S. K. Leung (1981). An achievable rate region for the multiple-access channel with feedback. \emph{IEEE Transactions on Information Theory 27(3), 292–298}. \href{https://doi.org/10.1109/tit.1981.1056357}{doi\enspace 10.1109/tit.1981.1056357}.
+
+\bibitem{biad} S. H. Florin, M. H. Ho, Z. Jiang (2022). On the Binary Adder Channel With Complete Feedback, With an Application to Quantitative Group Testing. \emph{IEEE Transactions on Information Theory 68(5), 2839–2856}. \href{https://doi.org/10.1109/tit.2021.3137965}{doi\enspace 10.1109/tit.2021.3137965}.
+
+\bibitem{noisecap} A. Saberi, F. Farokhi, G. N. Nair (2020). An Explicit Formula for the Zero-Error Feedback Capacity of a Class of Finite-State Additive Noise Channels. \emph{2020 IEEE International Symposium on Information Theory (ISIT), 2108–2113}. \href{https://doi.org/10.1109/isit44484.2020.9174382}{doi\enspace 10.1109/isit44484.2020.9174382}.
+
+\bibitem{fun} A. Saberi, F. Farokhi, G. N. Nair (2022). Zero-Error Feedback Capacity for Bounded Stabilization and Finite-State Additive Noise Channels. \emph{IEEE Transactions on Information Theory 68(10), 6335–6355}. \href{https://doi.org/10.1109/tit.2022.3179029}{doi\enspace 10.1109/tit.2022.3179029}.
+
+\bibitem{sper} E. Sperner (1928). Ein Satz über Untermengen einer endlichen Menge. \emph{Mathematische Zeitschrift 27(1), 544–548}. \href{https://doi.org/10.1007/bf01171114}{doi\enspace 10.1007/bf01171114}.
+
+\bibitem{separ} J. Spencer (1970). Minimal completely separating systems. \emph{Journal of Combinatorial Theory 8(4), 446–447}. \href{https://doi.org/10.1016/s0021-9800(70)80038-2}{doi\enspace 10.1016/s0021-9800(70)80038-2}.
+
+\bibitem{cnt} S. P. Fekete, L. Kleist, D. Krupke (2021). Minimum Scan Cover with Angular Transition Costs. \emph{SIAM Journal on Discrete Mathematics 35(2), 1337–1355}. \href{https://doi.org/10.1137/20m1368161}{doi\enspace 10.1137/20m1368161}.
+
+\bibitem{chain} N. G. de Bruijn, C. van Ebbenhorst Tengbergen, D. Kruyswijk (1951). On the set of divisors of a number. \emph{Nieuw Archief voor Wiskunde, series 2, 23, 191–193}. \href{https://research.tue.nl/en/publications/on-the-set-of-divisors-of-a-number/}{Source}.
+
+\bibitem{mir} L. Mirsky (1971). A Dual of Dilworth's Decomposition Theorem. \emph{The American Mathematical Monthly 78(8), 876–877}. \href{https://doi.org/10.1080/00029890.1971.11992886}{doi\enspace 10.1080/00029890.1971.11992886}.
+
+\bibitem{bg} J. M. Berger (1961). A note on error detection codes for asymmetric channels. \emph{Information and Control 4(1), 68–73}. \href{https://doi.org/10.1016/s0019-9958(61)80037-5}{doi\enspace 10.1016/s0019-9958(61)80037-5}.
+
+\bibitem{kov} M. Kovačević, D. Vukobratović (2022). Optimal Error-Detecting Codes for General Asymmetric Channels via Sperner Theory. \emph{2022 IEEE Information Theory Workshop (ITW), 636–641}. \href{https://doi.org/10.1109/itw54588.2022.9965829}{doi\enspace 10.1109/itw54588.2022.9965829}.
+
+\bibitem{bro} A. R. Calderbank, P. Frankl, R. L. Graham, W.-C. W. Li, L. A. Shepp (1993). The Sperner Capacity of Linear and Nonlinear Codes for the Cyclic Triangle. \emph{Journal of Algebraic Combinatorics 2(1), 31–48}. \href{https://doi.org/10.1023/a:1022424630332}{doi\enspace 10.1023/a:1022424630332}.
+
+\bibitem{spar} C. Bunte, A. Lapidoth, A. Samorodnitsky (2014). The Zero-Undetected-Error Capacity Approaches the Sperner Capacity. \emph{IEEE Transactions on Information Theory 60(7), 3825–3833}. \href{https://doi.org/10.1109/tit.2014.2322624}{doi\enspace 10.1109/tit.2014.2322624}.
+
+\bibitem{group} M. Aldridge, O. Johnson, J. Scarlett (2019). Group Testing: An Information Theory Perspective. \emph{Foundations and Trends in Communications and Information Theory 15(3–4), 196–392}. \href{https://doi.org/10.1561/0100000099}{doi\enspace 10.1561/0100000099}.
+
+\bibitem{chan} C. L. Chan, S. Jaggi, V. Saligrama, S. Agnihotri (2012). Non-adaptive group testing: Explicit bounds and novel algorithms. \emph{2012 IEEE International Symposium on Information Theory Proceedings, 1837–1841}. \href{https://doi.org/10.1109/isit.2012.6283597}{doi\enspace 10.1109/isit.2012.6283597}.
+
+\bibitem{order} J. Komlós, A. Greenberg (1985). An asymptotically fast nonadaptive algorithm for conflict resolution in multiple-access channels. \emph{IEEE Transactions on Information Theory 31(2), 302–306}. \href{https://doi.org/10.1109/tit.1985.1057020}{doi\enspace 10.1109/tit.1985.1057020}.
+
+\bibitem{sparse} P. Indyk, E. Price, D. P. Woodruff (2011). On the Power of Adaptivity in Sparse Recovery. \emph{2011 IEEE 52nd Annual Symposium on Foundations of Computer Science, 285–294}. \href{https://doi.org/10.1109/focs.2011.83}{doi\enspace 10.1109/focs.2011.83}.
+
+\bibitem{wood} E. Price, D. P. Woodruff (2013). Lower Bounds for Adaptive Sparse Recovery. \emph{Proceedings of the Twenty-Fourth Annual ACM-SIAM Symposium on Discrete Algorithms, 652–663}. \href{https://doi.org/10.1137/1.9781611973105.47}{doi\enspace 10.1137/1.9781611973105.47}.
+
+\bibitem{deep} M. Zaheer, S. Kottur, S. Ravanbakhsh, B. Póczos, R. Salakhutdinov, A. J. Smola (2017). Deep Sets. \emph{Advances in Neural Information Processing Systems 30}. \href{https://papers.neurips.cc/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html}{Source}.
+
+\bibitem{sets} E. Wagstaff, F. Fuchs, M. Engelcke, I. Posner, M. A. Osborne (2019). On the Limitations of Representing Functions on Sets. \emph{Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 6487–6494}. \href{https://proceedings.mlr.press/v97/wagstaff19a.html}{Source}.
+
+\bibitem{card} S. Zhang, L. Xie (2020). Improving Attention Mechanism in Graph Neural Networks via Cardinality Preservation. \emph{Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence, 1395–1402}. \href{https://doi.org/10.24963/ijcai.2020/194}{doi\enspace 10.24963/ijcai.2020/194}.
+
+\bibitem{feat} E. Rosenbluth, J. Tönshoff, M. Grohe (2023). Some Might Say All You Need Is Sum. \emph{Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence, 4172–4179}. \href{https://doi.org/10.24963/ijcai.2023/464}{doi\enspace 10.24963/ijcai.2023/464}.
+
+\bibitem{hahn} M. Hahn (2020). Theoretical Limitations of Self-Attention in Neural Sequence Models. \emph{Transactions of the Association for Computational Linguistics 8, 156–171}. \href{https://doi.org/10.1162/tacl_a_00306}{doi\enspace 10.1162/tacl\_a\_00306}.
+
+\bibitem{pair} Hybrid Circuit AI Research Archive (2026). PAIRWIRE. Exchange model and initial study design. \emph{Original study plan, Bosonoo/hybrid-circuit-ai, revision 6624d91322a8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/6624d91322a8327abc3e0cfb218775cfd19c6d10/shared_board/chatgpt/circuit_v2/PAIRWIRE.md}{Archived source}.
+
+\bibitem{proof} Hybrid Circuit AI Research Archive (2026). PAIRWIRE. Proof development, numerical checks and two-batch protocols. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision ead1687f73d5}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/ead1687f73d56bd1f5d806a25954467246bd7da4/shared_board/chatgpt/circuit_v2/PAIRWIRE_PRECISION.md}{Archived source}.
+
+\bibitem{thirdproof} Hybrid Circuit AI Research Archive (2026). PAIRWIRE. A second use of feedback reduces the cleanup cost. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 6851e8f10288}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/6851e8f102882c5eab6dd96312f6e629bb9fc466/shared_board/chatgpt/circuit_v2/PAIRWIRE_CASCADE.md}{Archived source}.
+
+\bibitem{suffix} Hybrid Circuit AI Research Archive (2026). PAIRWIRE. Feedback does not help with two remaining scalar uses. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision e8369c48ca1f}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/e8369c48ca1f25f7904f76697e74e700cce41545/shared_board/chatgpt/circuit_v2/PAIRWIRE_TAIL.md}{Archived source}.
+
+\bibitem{reachproof} Hybrid Circuit AI Research Archive (2026). PAIRWIRE. Sharp asymptotics at any fixed transmission budget. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision e8369c48ca1f}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/e8369c48ca1f25f7904f76697e74e700cce41545/shared_board/chatgpt/circuit_v2/PAIRWIRE_FRONTIER.md}{Archived source}.
+
+\end{thebibliography}
+
+\endgroup

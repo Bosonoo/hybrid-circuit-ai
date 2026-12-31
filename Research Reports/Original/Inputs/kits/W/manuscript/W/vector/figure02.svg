@@ -1,0 +1,43 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 209" width="960" height="423">
+<title>Figure 2</title><desc>The main intervention on one copy. The examiner replaces 64 coordinates from each of two prefixes just before the query. The source with the target row supplies both integrated states. The other supplies both delays. The same operation uses the other copy’s own vectors.</desc>
+<text x="3" y="44" font-size="10.45" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Row source   (r, j)</text>
+<text x="3" y="105" font-size="10.45" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Column source   (i, c)</text>
+<text x="3" y="166" font-size="10.45" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Before query   (r, c)</text>
+<text x="167.1594" y="13" font-size="10.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Layer 1   V</text>
+<rect x="126" y="23" width="82.3189" height="38" fill="#E2F3F2" stroke="none" stroke-width="1"/>
+<text x="167.1594" y="46" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#164F60" font-family="Calibri, Arial, sans-serif">Row</text>
+<rect x="126" y="84" width="82.3189" height="38" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="158.1594" y="107" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Unused</text>
+<rect x="126" y="145" width="82.3189" height="38" fill="#E2F3F2" stroke="none" stroke-width="1"/>
+<text x="167.1594" y="168" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#164F60" font-family="Calibri, Arial, sans-serif">Row</text>
+<line x1="191.1594" y1="63" x2="191.1594" y2="140" fill="none" stroke="#164F60" stroke-width="1.3"/>
+<path d="M191.1594 143 L188.5594 138 L193.7594 138 Z" fill="#164F60" stroke="none" stroke-width="1"/>
+<text x="251.4783" y="13" font-size="10.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Layer 1   D</text>
+<rect x="210.3189" y="23" width="82.3189" height="38" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="251.4783" y="46" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Unused</text>
+<rect x="210.3189" y="84" width="82.3189" height="38" fill="#FDEEE2" stroke="none" stroke-width="1"/>
+<text x="251.4783" y="107" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#943D20" font-family="Calibri, Arial, sans-serif">Column</text>
+<rect x="210.3189" y="145" width="82.3189" height="38" fill="#FDEEE2" stroke="none" stroke-width="1"/>
+<text x="251.4783" y="168" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#943D20" font-family="Calibri, Arial, sans-serif">Column</text>
+<line x1="251.4783" y1="124" x2="251.4783" y2="140" fill="none" stroke="#943D20" stroke-width="1.3"/>
+<path d="M251.4783 143 L248.8783 138 L254.0783 138 Z" fill="#943D20" stroke="none" stroke-width="1"/>
+<text x="335.7972" y="13" font-size="10.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Layer 2   V</text>
+<rect x="294.6378" y="23" width="82.3189" height="38" fill="#E2F3F2" stroke="none" stroke-width="1"/>
+<text x="335.7972" y="46" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#164F60" font-family="Calibri, Arial, sans-serif">Row</text>
+<rect x="294.6378" y="84" width="82.3189" height="38" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="326.7972" y="107" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Unused</text>
+<rect x="294.6378" y="145" width="82.3189" height="38" fill="#E2F3F2" stroke="none" stroke-width="1"/>
+<text x="335.7972" y="168" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#164F60" font-family="Calibri, Arial, sans-serif">Row</text>
+<line x1="359.7972" y1="63" x2="359.7972" y2="140" fill="none" stroke="#164F60" stroke-width="1.3"/>
+<path d="M359.7972 143 L357.1972 138 L362.3972 138 Z" fill="#164F60" stroke="none" stroke-width="1"/>
+<text x="420.1161" y="13" font-size="10.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Layer 2   D</text>
+<rect x="378.9567" y="23" width="82.3189" height="38" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="420.1161" y="46" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Unused</text>
+<rect x="378.9567" y="84" width="82.3189" height="38" fill="#FDEEE2" stroke="none" stroke-width="1"/>
+<text x="420.1161" y="107" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#943D20" font-family="Calibri, Arial, sans-serif">Column</text>
+<rect x="378.9567" y="145" width="82.3189" height="38" fill="#FDEEE2" stroke="none" stroke-width="1"/>
+<text x="420.1161" y="168" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#943D20" font-family="Calibri, Arial, sans-serif">Column</text>
+<line x1="420.1161" y1="124" x2="420.1161" y2="140" fill="none" stroke="#943D20" stroke-width="1.3"/>
+<path d="M420.1161 143 L417.5161 138 L422.7161 138 Z" fill="#943D20" stroke="none" stroke-width="1"/>
+<text x="126" y="202" font-size="9.9" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Four blocks of 32 values. Run one ordinary query step from this state.</text>
+</svg>

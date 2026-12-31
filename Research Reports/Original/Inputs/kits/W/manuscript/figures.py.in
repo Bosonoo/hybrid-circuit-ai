@@ -1,0 +1,3147 @@
+"""Analytic and measured figures. All geometry is drawn directly into the PDF."""
+from math import log10, floor, ceil, exp
+
+
+def draw(c,key,w,h,r,data):
+    functions = {"wlimit":wlimit, "vswitch":vswitch, "vsplice":vsplice, "vorders":vorders, "vallcells":vallcells, "vallquads":vallquads, 
+                 "recoveryband":recoveryband, "bands":bands, "growth":growth, "positive":positive, "oldrows":oldrows, "frontier":frontier, "two":two, "curves":curves, "threebanks":threebanks,
+                 "slicegrid":slicegrid, "sliceplot":sliceplot, "cubesection":cubesection, "capgrid":capgrid, "capbars":capbars,
+                 "cutjump":cutjump, "fibers":fibers, "shellratio":shellratio,
+                 "movesum":movesum,
+                 "crossholes":crossholes,
+                 "rectstates":rectstates,
+                 "bankmatch":bankmatch,
+                 "rulepanels":rulepanels,
+                 "matchbars":matchbars,
+                 "supportmap":supportmap,
+                 "forkcurves":forkcurves,
+                 "edgerange":edgerange,
+                 "rectangles":rectangles,
+                 "meanstep":meanstep, "factorsplit":factorsplit, "interpline":interpline, "ratios":ratios,
+                 "tokenpass":tokenpass, "prices":prices, "preference":preference, "terrace":terrace, "batchcut":batchcut, "digitfill":digitfill,
+                 "lastpair":lastpair,
+                 "starttrade":starttrade,
+                 "rayfan":rayfan,
+                 "routeparity":routeparity,
+                 "tradebits":tradebits,
+                 "rampdigits":rampdigits,
+                 "orders":orders, "wins":wins,
+                 "turncounts":turncounts,
+                 "twoopen":twoopen, "deletion":deletion, "singlejoin":singlejoin, "secondchoice":secondchoice, "pathloss":pathloss, "gainpeak":gainpeak, "lattice":lattice, "projection":projection,
+                 "switchpanel":switchpanel, "tiderates":tiderates,
+                 "dosage":dosage,
+                 "sceneexchange":sceneexchange, "costcurve":costcurve, "gridregion":gridregion, "stages":stages, "ibox":ibox, "isteps":isteps, "rate":rate, "iray":iray, "twocharge":twocharge, "quads":quads, "ichain":ichain,
+                 "tagnine":tagnine, "sevencap":sevencap, "sevenhole":sevenhole, "tietwo":tietwo, "plaw":plaw,
+                 "costtypes":costtypes, "phaseplot":phaseplot, "switchplot":switchplot,
+                 "tproofs":tproofs, "tthree":tthree, "tfour":tfour, "tring":tring, "tfinal":tfinal, "tdouble":tdouble,
+                 "qscene":qscene, "qpath":qpath, "qchange":qchange, "qpaths":qpaths, "qcontrasts":qcontrasts, "qceiling":qceiling, "qsection":qsection, "qangle":qangle,
+                 "pscene":pscene, "ppaths":ppaths, "pbranch":pbranch, "pshow":pshow, "pmat":pmat, "ptrend":ptrend,
+                 "sfour":sfour, "ssphere":ssphere, "ssector":ssector, "sdist":sdist,
+                 "upattern":upattern, "ucuts":ucuts, "uwalk":uwalk,
+                 "uintro":opuzzle, "umatching":omatch, "udemo":udemo,
+                 "opuzzle":opuzzle, "omatch":omatch, "ofloor":ofloor, "ochange":ochange, "omass":omass, "orelax":orelax}
+    functions[key](c,w,h,r,data)
+
+
+def vswitch(c,w,h,r,data):
+    name,rx,ry,cx,cy,a,b,*v=data["values"][0]
+    assert name=="G1" and [a,b]==[14,8] and v==[17,2,15,20]
+    wid=w/3
+    for j,(head,labels) in enumerate(zip(("Cyclic rule","Taught on Left","Taught on Right"),(v,[a,b,b,a],[b,a,a,b]))):
+        x=j*wid
+        mid=x+wid*.57
+        r.label(c,mid,h-12,head,11.65,"Sansb",r.DARK,"center")
+        r.line(c,x+5,h-19,x+wid-5,h-19)
+        for i,cl in enumerate((cx,cy)):
+            r.label(c,mid+(i-.5)*52,h-34,"Col "+str(cl),9.5,"Sans",r.MUTED,"center")
+        for i,lab in enumerate(labels):
+            p=mid-51+(i%2)*52
+            q=h-82-(i//2)*43
+            color=r.DARK if j==0 else r.ACC if lab==a else "#943D20"
+            bg=r.WASH if j==0 else r.PALE if lab==a else "#FDEEE2"
+            r.rect(c,p,q,50,41,bg)
+            r.label(c,p+25,q+14,str(lab),17,"Sansb",color,"center")
+            if not i%2:
+                r.label(c,p-7,q+18,str((rx,ry)[i//2]),10.5,"Sansb",r.MUTED,"right")
+    r.label(c,3,4,"Rows 1 and 7",9.75,"Sans",r.MUTED)
+    r.label(c,w-4,4,"Each training row and each training column gets a 14 and an 8 here.",9.75,"Sansb",r.DARK,"right")
+
+
+def vsplice(c,w,h,r,data):
+    # Index positions name the source roles, not hidden labels.
+    for i,text in enumerate(("Row source   (r, j)","Column source   (i, c)","Before query   (r, c)")):
+        r.label(c,3,h-44-61*i,text,10.45,"Sansb",r.DARK)
+    x0=126
+    bw=(w-x0-5)/4
+    start=h-61
+    warm="#943D20"
+    for j,label in enumerate(("Layer 1   V","Layer 1   D","Layer 2   V","Layer 2   D")):
+        x=x0+j*bw
+        mx=x+bw/2-1
+        r.label(c,mx,h-13,label,10.2,"Sansb",r.DARK,"center")
+        for i in range(3):
+            active=i==2 or (j%2)==i
+            y=start-i*61
+            col=r.ACC if j%2==0 else warm
+            fill=(r.PALE if j%2==0 else "#FDEEE2") if active else r.WASH
+            r.rect(c,x,y,bw-2,38,fill)
+            body="Row" if j%2==0 else "Column"
+            if not active:
+                body="Unused"
+            s=mx-9 if (j%2==0 and i==1) else mx
+            r.label(c,s,y+15,body,10.5,"Sansb" if active else "Sans",
+                    col if active else r.MUTED,"center")
+        u=mx+24 if j%2==0 else mx
+        qarrow(c,r,u,start-61*(j%2)-2,u,start-122+40,col,1.3)
+    r.label(c,x0,3,"Four blocks of 32 values. Run one ordinary query step from this state.",
+            9.9,"Sans",r.MUTED)
+
+
+def wlimit(c,w,h,r,data):
+    """A labelled cycle and an optimal cover at n=3, derived directly."""
+    import math
+    ink="#934122"
+    cx,cy,rad=100,111,87
+    pts=[(cx+rad*math.sin(i*math.pi/6),cy+rad*math.cos(i*math.pi/6)) for i in range(12)]
+    for i,(u,v) in enumerate(pts):
+        x,y=pts[(i+1)%12]
+        dx,dy=x-u,y-v
+        strength=math.hypot(dx,dy)
+        dx,dy=dx/strength,dy/strength
+        qarrow(c,r,u+14*dx,v+14*dy,x-14*dx,y-14*dy,ink if i%4==1 else r.ACC,1.5)
+    for i,(u,v) in enumerate(pts):
+        active=i%4==1
+        r.rect(c,u-11,v-10,22,20,"#FCE6D8" if active else r.PALE)
+        r.label(c,u,v-3.6,"ABCD"[i%4]+str(i//4),10,"Sansb",ink if active else r.ACC,"center")
+    r.label(c,cx,cy+2,"12 comparisons",10.9,"Sansb",r.DARK,"center")
+    r.label(c,cx,cy-14,"one cycle",10.4,"Sans",r.MUTED,"center")
+    x0=229
+    r.line(c,211,16,211,h-15,r.RULE,.7)
+    r.label(c,x0,191,"A smallest cover",12,"Sansb",r.DARK)
+    r.label(c,x0,173,"Each row is one legal assignment.",9.85,"Sans",r.MUTED)
+    for u,lab in enumerate("ABCD"):
+        r.label(c,x0+11+u*26,146,lab,10,"Sansb",r.DARK,"center")
+    r.label(c,x0+120,146,"Arcs supplied",10,"Sansb",r.DARK)
+    r.line(c,x0,139,w-4,139,r.RULE,.8)
+    coverage=set()
+    for i in range(3):
+        j=(i+1)%3
+        for k,t in enumerate(((j,j,i,i),(j,i,i,j))):
+            a,b,cc,d=t
+            assert a!=cc and b!=d
+            hits=[u for u,v in enumerate([a==b,b==cc,cc==d,a==(d+1)%3]) if v]
+            assert hits==([0,2,3] if k==0 else [1])
+            coverage.update((u,t[u])for u in hits)
+            y=122-(2*i+k)*18-(3*i)
+            for u,m in enumerate(t):
+                r.label(c,x0+11+26*u,y,str(m),10.25,"Sans",r.DARK,"center")
+            r.label(c,x0+120,y,"AB, CD, DA" if k==0 else "BC",10.2,"Sansb",ink if k else r.ACC)
+        r.line(c,x0,y-5,w-4,y-5,r.RULE,.55)
+    assert len(coverage)==12
+
+
+def vorders(c,w,h,r,data):
+    # The four hit arcs are available jointly only to the examiner.
+    warm="#943D20"
+    for j,title in enumerate(("Assignment 1","Assignment 2","One explanation")):
+        x=(j+.5)*w/3
+        r.label(c,x,h-15,title,11.2,"Sansb",r.DARK,"center")
+        r.line(c,x-w/6+5,h-24,x+w/6-5,h-24)
+        pts=[(x-43,h-52),(x+43,h-52),(x+43,60),(x-43,60)]
+        for idx,t in enumerate(("A","B","C","D")):
+            u,v=pts[idx]
+            on=(j==2 or idx in ((0,1,3),(1,2,3))[j])
+            r.rect(c,u-13,v-12,26,24,r.PALE if on else r.WASH)
+            r.label(c,u,v-4,t,12,"Sansb",r.ACC if on else r.MUTED,"center")
+        for i,(a,b) in enumerate(zip(pts,pts[1:]+pts[:1])):
+            if (j==0 and i in (1,2)) or (j==1 and i in (0,3)):
+                continue
+            x1,y1=a
+            x2,y2=b
+            dx=16*((x2>x1)-(x2<x1))
+            dy=15*((y2>y1)-(y2<y1))
+            qarrow(c,r,x1+dx,y1+dy,x2-dx,y2-dy,r.ACC if i in (0,3) else warm,1.65)
+        text=("D > A > B","B > C > D","A > B > C > D > A")[j]
+        r.label(c,x,24,text,10.7,"Sansb",r.DARK,"center")
+        r.label(c,x,7,"0 lost" if j<2 else "At least 1 lost",10.25,"Sansb",warm if j==2 else r.MUTED,"center")
+
+def vpanel(c,w,h,r,data):
+    x=26
+    dx=(w-x-.2)/22
+    hrow=17
+    identities=("Main","Cut 0","Cut 1","Cut 2","Cut 3","Cut 4","Cut 5","Cut 6","Cut 7","First","Cross")
+    labels=data["key"]
+    thresholds=data["thresholds"]
+    assert len(labels)==4 and len(thresholds)==3 and len(data["values"])==9
+    palette=(r.WASH,"#F8E7D1","#E8BD88","#7B3E17")
+    for side,tag in enumerate(("Weight decay 0.2","Zero weight decay")):
+        base=h-14-side*236
+        r.label(c,0,base,tag,11.5,"Sansb",r.DARK)
+        for i,s in enumerate(identities):
+            r.label(c,x+(2*i+1)*dx,base-18,s,9.2,"Sansb",r.MUTED,"center")
+            for j,name in enumerate(["f","r"]):
+                r.label(c,x+dx*(2*i+j+.5),base-31,name,9,"Sans",r.MUTED,"center")
+        for j,(key,*rates) in enumerate(data["values"]):
+            assert len(rates)==44
+            y=base-50-hrow*j-3*(j//3)
+            r.label(c,0,y+4.4,key,10,"Sansb",r.DARK)
+            for k,value in enumerate(rates[side*22:(side+1)*22]):
+                step=sum(value>=t for t in thresholds)
+                primary=side==k==0
+                x0=x+dx*k+(k%2==0)*.77
+                r.rect(c,x0,y,dx-1.54,16.2,r.ACC if primary else palette[step])
+                r.label(c,x0+(dx-1.54)*.5,y+4.7,str(value),9.35,"Sansb" if step>1 else "Sans","#FFFFFF" if primary or step==3 else r.DARK,"center")
+        r.line(c,x,base-33,w,base-33,r.MUTED,.48)
+        r.line(c,x+18*dx,base-197,x+18*dx,base-10,r.MUTED,.6)
+    for k,(lab,col)in enumerate(zip(["Primary",*labels],[r.ACC,*palette])):
+        xx=k*(w/5)
+        r.rect(c,xx,2,11,10,col)
+        r.label(c,xx+15,3,lab,9.5,"Sans",r.MUTED)
+
+
+def vallcells(c,w,h,r,data):
+    vpanel(c,w,h,r,data)
+
+
+def vallquads(c,w,h,r,data):
+    vpanel(c,w,h,r,data)
+
+
+def bands(c,w,h,r,data):
+    # Read weight x, first slot margin 7x/8 - 3/8. Second is 1/2 - 7x/8.
+    a,b=122,w-68
+    pix=lambda t:a+t*(b-a)
+    y=h-36
+    r.label(c,1,h-10,"Write into both rows",9.95,"Sansb",r.DARK)
+    r.label(c,(a+b)/2,h-10,"Weight on row one",9.95,"Sansb",r.DARK,"center")
+    r.label(c,w-1,h-10,"Open interval",9.95,"Sansb",r.DARK,"right")
+    for t in (0,.25,.5,.75,1):
+        p=pix(t)
+        r.line(c,p,23,p,y+13,r.RULE if t!=.5 else r.MUTED,.46,[1.6,2.2]if t==.5 else None)
+        r.label(c,p,8.5,("%g"%t),9.5,"Sans",r.MUTED,"center")
+    z=(1/8)/(1-1/8)
+    for j,(name,t,color) in enumerate((("Before replacement",0,r.MUTED),
+                                       ("BA at rate 1/8",z,r.ACC),("AB at rate 1/8",-z,r.ORANGE))):
+        cy=y-j*(h-70)/2
+        lo,hi=(3/8+t)/(7/8),(.5+t)/(7/8)
+        r.label(c,1,cy-3.2,name,10.2,"Sansb"if j else "Sans",color,max_w=112)
+        r.label(c,w-1,cy-2.95,f"{lo:.3f}–{hi:.3f}",9,"Sans",color,"right",max_w=62)
+        r.line(c,a,cy,b,cy,r.RULE,.62)
+        r.line(c,pix(lo),cy,pix(hi),cy,color,4.55)
+        c.setLineWidth(1.28)
+        c.setStrokeColor(r.col(color))
+        c.setFillColor(r.white)
+        for u in [lo,hi]:c.circle(pix(u),cy,3.53,stroke=1,fill=1)
+
+
+def growth(c,w,h,r,data):
+    left,low=37,30
+    half=(w-23)/2
+    a=.5
+    for idx in range(2):
+        x0=left+idx*(half+23)
+        wid=half-left-6
+        ht=h-60
+        col=r.ACC
+        xmax=128
+        ym=.4 if not idx else 48
+        xt=lambda z:x0+wid*z/7
+        yt=lambda z:low+ht*z/ym
+        r.label(c,x0-30,h-10,["A   Critical fraction","B   Ratio of thresholds"][idx],10.5,"Sansb",r.DARK)
+        for y in ([0,.1,.2,.3,.4] if not idx else [0,12,24,36,48]):
+            r.line(c,x0,yt(y),x0+wid,yt(y),r.RULE,.51)
+            r.label(c,x0-6,yt(y)-3,f"{y:g}",9,"Sans",r.MUTED,"right")
+        for d in (1,2,4,6,7):
+            r.label(c,xt(d),low-12,"1/"+str(2**d),8.4,"Sans",r.MUTED,"center")
+        r.label(c,x0+wid/2,2,"Old margin ε  (log scale, decreasing)",9.15,"Sans",r.MUTED,"center")
+        for who,color in ([("adjusted",col),("fixed",r.ORANGE)] if not idx else [("factor",r.BLUE)]):
+            points=[]
+            for i in range(100):
+                z=1+i*6/99
+                eps=2**(-z)
+                f=eps/(1+eps)
+                x=xt(z)
+                y=yt(a/(1+a) if who=="adjusted" else f if who=="fixed" else a/(1+a)/f)
+                points.append((x,y))
+            path=c.beginPath()
+            path.moveTo(*points[0])
+            for t in points[1:]:path.lineTo(*t)
+            c.setLineWidth(1.6)
+            c.setStrokeColor(r.col(color))
+            c.drawPath(path)
+        if idx==0:
+            r.label(c,x0+wid-2,yt(1/3)+5,"Adaptive",9.2,"Sansb",col,"right")
+            r.label(c,x0+wid-2,yt(.065),"Precommitted",9.15,"Sansb",r.ORANGE,"right")
+        else:
+            r.label(c,x0+wid-10,yt(43)-2,"43×",9.25,"Sansb",r.BLUE,"right")
+        r.line(c,x0,low,x0+wid,low,r.MUTED,.65)
+        r.line(c,x0,low,x0,low+ht,r.MUTED,.65)
+
+
+def positive(c,w,h,r,data):
+    a,b,base=97,w-39,34
+    x=lambda t:a+(b-a)*(t+7)/6
+    r.label(c,0,h-10,"Reader",9.9,"Sansb",r.DARK)
+    r.label(c,w,h-10,"Count",9.55,"Sansb",r.DARK,"right")
+    r.label(c,x(-2),h-10,".01 criterion",9.4,"Sansb",r.ORANGE,"center")
+    for j,t in enumerate(("0.0000001",".000001",".00001",".0001",".001",".01",".1")):
+        pos=x(j-7)
+        r.line(c,pos,base,pos,h-16,r.ORANGE if j==5 else r.RULE,1 if j==5 else .44)
+        r.label(c,pos,base-13,t,8.5,"Sans",r.ORANGE if j==5 else r.MUTED,"center")
+    r.line(c,a,base,b,base,r.MUTED,.54)
+    r.label(c,(a+b)/2,.8,"Absolute gain in critical fraction (logarithmic scale)",9.4,"Sansb",r.MUTED,"center")
+    step=(h-18-base)/6
+    for j in range(6):
+        akey,seed=("both" if j<3 else "local"),1+j%3
+        row=sorted(x(log10(t[-1])) for t in data["observations"] if t[0]==akey and t[1]==seed)
+        y=h-18-step*(j+.5)
+        title=("Simultaneous " if j<3 else "Sequential ")+str(seed)
+        col=r.ACC if j<3 else r.BLUE
+        r.label(c,0,y-3,title,9.6,"Sans",r.INK)
+        r.label(c,w,y-3,str(len(row)),9.6,"Sansb",col,"right")
+        if j==3:r.line(c,0,y+step/2,w,y+step/2,r.RULE,.52)
+        used=[]
+        for point in row:
+            off=next(off for off in (0,-5,5,-10,10) if all((old-point)**2+(ht-off)**2>=24 for old,ht in used))
+            assert abs(off)+2.2<step/2
+            used.append((point,off))
+            c.setFillColor(r.col(r.ORANGE if point>=x(-2) else col))
+            c.circle(point,y+off,2.18,fill=1,stroke=0)
+
+
+def oldrows(c,w,h,r,data):
+    for side in range(2):
+        start=side*w/2
+        a=start+w*.232
+        scale=min((h-42)/2,w/8)
+        ht=scale+10
+        pos=lambda x,y:(a+x*scale,ht+y*scale)
+        r.label(c,start+w*.25,h-10,
+                ("A    Only AA" if not side else "B    AA, BA and AB"),10.65,
+                "Sansb",r.DARK,"center")
+        p=c.beginPath()
+        p.moveTo(*pos(1,1))
+        if side:
+            p.lineTo(*pos(-1,1))
+            p.lineTo(*pos(1,-1))
+            p.close()
+            c.setFillColor(r.col(r.PALE))
+            c.setLineWidth(.9)
+            c.setStrokeColor(r.col(r.ACC))
+            c.drawPath(p,fill=1,stroke=1)
+        r.line(c,*pos(-1.17,0),*pos(1.17,0),r.MUTED,.65)
+        r.line(c,*pos(0,-1.10),*pos(0,1.15),r.MUTED,.65)
+        for s in [-1,1]:
+            r.line(c,*pos(s,.065),*pos(s,-.065),r.MUTED,.6)
+            r.line(c,*pos(-.065,s),*pos(.065,s),r.MUTED,.6)
+        r.label(c,a+scale+10,ht-3,"First",8.9,"Sans",r.MUTED)
+        r.label(c,a,ht+scale+7,"Second",8.9,"Sans",r.MUTED,"center")
+        if not side:
+            r.line(c,*pos(0,0),*pos(1,1),r.ACC,2.6)
+        points=[(0,0,"0"),(1,1,"AA")]+([(-1,1,"BA"),(1,-1,"AB")] if side else [])
+        for x,y,t in points:
+            u,v=pos(x,y)
+            c.setFillColor(r.col(r.ORANGE if not x else r.ACC))
+            c.circle(u,v,2.7,stroke=0,fill=1)
+            if t=="0":
+                r.label(c,u-5,v-11,t,9.4,"Sans",r.ORANGE,"right")
+            else:
+                r.label(c,u+x*6,v-3,t,9.2,"Sansb",r.ACC,"right" if x==-1 else "left")
+    r.line(c,w/2,4,w/2,h-6,r.RULE,.55)
+
+
+def frontier(c,w,h,r,data):
+    # One old ternary site, both wrong letters incoming, mu=1/4.
+    # b=(1-theta)/theta. For b<=2 the tight feasible fallback
+    # is (3-b)/(3+b), i.e. (4*theta-1)/(2*theta+1).
+    left,base=31,24
+    x=lambda u:left+(w-169)*(u-.2)/.3
+    y=lambda v:base+(h-36)*(v-.2)/.3
+    f=lambda u:max(.2,(4*u-1)/(2*u+1))
+    assert abs(f(1/3)-.2)<1.e-12 and abs(f(.5)-.5)<1.e-12
+    for v in (.2,.3,.4,.5):
+        r.line(c,x(.2),y(v),x(.5),y(v),r.RULE,.6)
+        r.label(c,left-7,y(v)-3.2,f"{v:.2f}",9.1,"Sans",r.MUTED,"right")
+        r.label(c,x(v),base-14,f"{v:.2f}",9.1,"Sans",r.MUTED,"center")
+    p=c.beginPath()
+    p.moveTo(x(.2),y(.2))
+    p.lineTo(x(1/3),y(.2))
+    for i in range(1,151):
+        u=1/3+i/900
+        p.lineTo(x(u),y(f(u)))
+    p.close()
+    c.setFillColor(r.col(r.PALE))
+    c.drawPath(p,stroke=0,fill=1)
+    c.setLineWidth(1.85)
+    c.setStrokeColor(r.col(r.ACC))
+    line=c.beginPath()
+    line.moveTo(x(.2),y(.2))
+    line.lineTo(x(1/3),y(.2))
+    for i in range(1,151):
+        u=1/3+i/900
+        line.lineTo(x(u),y(f(u)))
+    c.drawPath(line,stroke=1,fill=0)
+    r.line(c,x(.2),y(.2),x(.5),y(.5),r.MUTED,.93,[4,3])
+    r.line(c,x(1/3),y(.2),x(1/3),y(1/3),r.ORANGE,1.6)
+    c.setFillColor(r.col(r.ORANGE))
+    for t in (.2,1/3):c.circle(x(1/3),y(t),2.4,fill=1,stroke=0)
+    r.label(c,x(1/3)-5,y(.284),"2/15",10.2,"Sansb",r.ORANGE,"right")
+    for j,(title,col) in enumerate((("Required adaptive",r.MUTED),("Minimum static",r.ACC),("Largest separation",r.ORANGE))):
+        r.line(c,w-118,h-27-18*j,w-103,h-27-18*j,col,1.6,[3,2] if not j else None)
+        r.label(c,w-97,h-30-18*j,title,9.45,"Sansb",col,max_w=95)
+    r.label(c,w-119,base-14,"Adaptive requirement",9.3,"Sans",r.DARK)
+
+
+def two(c,w,h,r,data):
+    # Account 17. The two critical advantages trade off exactly on the segment.
+    x0,y0,L=31,19, min(93,h-34)
+    x=lambda p:x0+p*2*L
+    y=lambda p:y0+p*2*L
+    for a in (0,.25,.5):
+        r.line(c,x(0),y(a),x(.5),y(a),r.RULE,.5)
+        r.line(c,x(a),y(0),x(a),y(.5),r.RULE,.5)
+        r.label(c,x(a),y(0)-13,f"{a:.2f}",9,"Sans",r.MUTED,"center")
+        r.label(c,x(0)-7,y(a)-3,f"{a:.2f}",9,"Sans",r.MUTED,"right")
+    r.line(c,x(0),y(.5),x(.5),y(0),r.ACC,1.75)
+    for u,v,k in ((0,.5,"1"),(.5,0,"2"),(.25,.25,"M")):
+        col=r.ORANGE if k=="M" else r.ACC
+        c.setFillColor(r.col(col))
+        c.circle(x(u),y(v),3,stroke=0,fill=1)
+        r.label(c,x(u)+6,y(v)+1,k,9,"Sansb",col)
+    a=160
+    r.line(c,a-11,3,a-11,h-4,r.RULE,.6)
+    r.label(c,a+4,h-15,"Reading from the two rows",10.4,"Sansb",r.DARK)
+    for i,(k,t,v) in enumerate([("1","hdhhba mixed with target","Use after bcbcca"),("2","kakcfe mixed with target","Use after adcddb"),("M","Equal mixture of 1 and 2","Commit in advance")]):
+        yy=h-38-23*i
+        r.label(c,a+4,yy,k,10,"Sansb",r.ORANGE if i==2 else r.ACC)
+        r.label(c,a+23,yy,t,9.6,"Sans",r.DARK)
+        r.label(c,w-4,yy,v,9.6,"Sans",r.MUTED,"right")
+    r.label(c,a+4,5,"Horizontal   site 5, rival b          Vertical   site 4, rival c",9.1,"Sansb",r.MUTED)
+
+
+def curves(c,w,h,r,data):
+    def xy(panel,t,y):
+        x0=29+panel*(w/2+8)
+        width=w/2-49
+        return x0+width*(t if panel==0 else (t-.25)/.75), 32+(h-64)*y/(.5 if panel==0 else .08)
+    def plot(panel,points,color,weight=1.65,dashes=()):
+        c.saveState()
+        c.setStrokeColor(r.col(color))
+        c.setLineWidth(weight)
+        if dashes:c.setDash(list(dashes))
+        z=c.beginPath()
+        z.moveTo(*xy(panel,*points[0]))
+        for a,b in points[1:]:z.lineTo(*xy(panel,a,b))
+        c.drawPath(z)
+        c.restoreState()
+    def mark(p,t,y,color,tag,dx,dy):
+        x,y=xy(p,t,y)
+        c.setFillColor(r.col(color))
+        c.circle(x,y,2.75,stroke=0,fill=1)
+        r.label(c,x+dx,y+dy,tag,9.55,"Sansb",color)
+    def best(mu):
+        scores=[]
+        for s in (1,2,3):
+            t=max(1/s,(1+s*mu)/(1+s))
+            u=max(mu,t/s,t-(1-t)/s)
+            scores.append(t/(1+t)-u/(1+u))
+        return max(scores)
+    def two_pos(t):
+        u=max(.25,4*t*t/(1+3*t) if t<=.5 else (6*t-1)/5)
+        return t/(1+t)-u/(1+u)
+    def dec(t):
+        return ('%.2f'%t).lstrip('0') if 0<t<1 else str(int(t))
+    for b in [0,1]:
+        xa=.25*b
+        top=.5 if b==0 else .08
+        x0,y0=xy(b,xa,0)
+        x1,y1=xy(b,1,top)
+        r.label(c,x0-28,h-13,["A    Optimal absolute gain","B    Ternary example at μ = 1/4"][b],10.5,"Sansb",r.DARK)
+        for t in [0,.25,.5,.75,1][b:]:
+            x=xy(b,t,0)[0]
+            r.line(c,x,y0,x,y1,r.RULE,.45)
+            r.label(c,x,y0-12,dec(t),9,"Sans",r.MUTED,"center")
+        for y in ([0,.1,.2,.3,.4,.5] if not b else [0,.02,.04,.06,.08]):
+            py=xy(b,xa,y)[1]
+            r.line(c,x0,py,x1,py,r.RULE,.45)
+            r.label(c,x0-6,py-3,dec(y),9,"Sans",r.MUTED,"right")
+        r.label(c,(x0+x1)/2,3,["Initial margin floor μ","Reciprocal adaptive price t"][b],9.9,"Sans",r.DARK,"center")
+    ts=sorted({i/400 for i in range(401)}|{1/9,1/4})
+    plot(0,[(t,best(t)) for t in ts],r.ACC)
+    plot(0,[(t,.5-t/(1+t)) for t in ts],r.ORANGE,1.55,(4,1.75))
+    mark(0,1/9,.15,r.ACC,".15",3,3)
+    mark(0,.25,.30,r.ORANGE,".30",5,3)
+    z=(3+73**.5)/32
+    v=two_pos(z)
+    plot(1,[(z,0),(z,v)],r.MUTED,.85,(2,2))
+    plot(1,[(t,two_pos(t)) for t in sorted({.25+i/800 for i in range(601)}|{z})],r.ACC)
+    mark(1,z,v,r.ORANGE,".06511",6,2)
+
+
+def threebanks(c,w,h,r,data):
+    # D10 at t=2/5. Entries scaled by 25, weights by ten.
+    # Left margin is a convex mixture of rows. Right is a price witness.
+    gap=23
+    half=(w-gap)/2
+    for k in range(2):
+        origin=k*(half+gap)
+        r.label(c,origin,h-11,["A   Read the rows","B   Project onto the marks"][k],10.25,"Sansb",r.DARK)
+        cols=["Row","Share","1","2","3","Total"] if k else ["Mark","Share","1","2","3","Total"]
+        cols[1]=""
+        xs=(14,32,54,94,134,184)
+        for x,t in zip(xs,cols):
+            r.label(c,origin+x,h-31,t,9.1,"Sansb",r.MUTED,"center")
+        r.line(c,origin,h-36,origin+half,h-36,r.RULE,.72)
+        weights=((3,3,4),(4,4,2))[k]
+        array=((4,0,0),(0,4,0),(1,1,4))
+        for i in range(3):
+            y=h-52-20*i
+            r.label(c,origin+14,y,str(i+1),9.7,"Sans",r.DARK,"center")
+            for j in range(3):
+                num=(array[i][j] if k else array[j][i])*weights[j]
+                colour=r.ACC if not k else r.ORANGE
+                value="0" if not num else f"{num/100:.2f}".lstrip("0")
+                r.label(c,origin+xs[2+j],y,value,9.7,"Sansb" if num else "Sans",
+                        colour if num else r.MUTED,"center")
+            r.label(c,origin+xs[-1],y,".16",9.75,"Sansb",r.DARK,"center")
+        r.line(c,origin,h-99,origin+half,h-99,r.RULE,.72)
+        r.label(c,origin,h-114,"Weights     "+",   ".join(f"{t/10:.1f}" for t in weights),
+                9.65,"Sans",r.DARK)
+    r.line(c,w/2,4,w/2,h-6,r.RULE,.65)
+
+
+def slicegrid(c,w,h,r,data):
+    grid = [(1,5),(1,),(5,),(1,5),(1,5)]
+    left=112
+    width=(w-left)/8
+    names=("Incoming rival", "Row 2 vs. first", "Row 6 vs. first",
+           "Mixture vs. first","Mixture vs. second")
+    r.label(c,0,h-10,"Position",10,"Sansb",r.DARK)
+    for j in range(8):
+        r.label(c,left+width*(j+.5),h-10,j+1,9.4,"Sansb",r.MUTED,"center")
+    r.line(c,0,h-15,w,h-15,r.RULE,.72)
+    for a,g in enumerate(grid):
+        y=h-27-20*a-6*(a>0)-7*(a>2)
+        r.label(c,.3,y-3,names[a],9.9,"Sansb" if a==0 or a>=3 else "Sans",r.DARK)
+        for j in range(8):
+            marked=j in g
+            x=left+j*width
+            color = r.ACC if marked else r.WASH
+            if a==4:
+                color=r.WASH if marked else r.ORANGE
+            hot=(color!=r.WASH)
+            r.rect(c,x+1,y-8,width-2,16,color)
+            word=(("first","second"),("1","0"),("1","0"),("1/2","0"),("3/4","1/2"))[a][0 if marked else 1]
+            r.label(c,x+width/2,y-3.2,word,9.55,"Sansb" if hot else "Sans",
+                    "#ffffff" if hot else r.DARK,"center")
+    r.line(c,0,h-94,w,h-94,r.RULE,.5)
+
+
+def sliceplot(c,w,h,r,data):
+    # For rho=1/4. The same analytic pair of curves determines both panels.
+    def uval(t,p):
+        a=max(0,2*t-1)
+        return a+(t-a)*p
+    begin,end=29,w-13
+    wid=(end-begin-54)/2
+    for i in (0,1):
+        left=begin+(wid+54)*i
+        x=lambda t:left+t*wid
+        ymax=1 if i==0 else .25
+        y=lambda t:39+(h-66)*t/ymax
+        r.label(c,left,h-11,("A    Precommitted odds","B    Gain in critical fraction")[i],10.2,"Sansb",r.DARK)
+        for j in range(6):
+            v=ymax*j/5
+            r.line(c,x(0),y(v),x(1),y(v),r.RULE,.46)
+            r.label(c,left-6,y(v)-3,("%g"%v).lstrip("0") if j else "0",9,"Sans",r.MUTED,"right")
+        for t in (0,.25,.5,.75,1):
+            r.label(c,x(t),25,"%g"%t,9,"Sans",r.MUTED,"center")
+            if t==.5:
+                r.line(c,x(t),y(0),x(t),y(ymax),r.RULE,.55,[1.5,1.8])
+        r.line(c,x(0),y(0),x(1),y(0),r.MUTED,.7)
+        r.label(c,x(.5),10,"Adaptive odds",9.35,"Sansb",r.DARK,"center")
+        for rho,color in ((.5,r.ORANGE),(.25,r.ACC)):
+            c.saveState()
+            curve=c.beginPath()
+            for j in range(101):
+                t=j/100
+                u=uval(t,rho)
+                v=u if not i else t/(1+t)-u/(1+u)
+                (curve.lineTo if j else curve.moveTo)(x(t),y(v))
+            c.setStrokeColor(r.col(color))
+            c.setLineWidth(1.72)
+            if rho==.5:
+                c.setDash([4,2.25])
+            c.drawPath(curve)
+            c.restoreState()
+            v=rho/2 if not i else 1/3-rho/(2+rho)
+            c.setFillColor(r.col(color))
+            c.circle(x(.5),y(v),2.3,stroke=0,fill=1)
+            pos=.47 if not i else .5
+            label=(("1/4","1/8"),("2/15","2/9"))[i][int(rho==.25)]
+            yy=y(v)+(7 if (i and rho==.25) or (not i and rho==.5) else -13)
+            r.label(c,x(pos),yy,label,9.6,"Sansb",color,"center")
+
+
+def cubesection(c,w,h,r,data):
+    from math import atan2, sqrt
+    from itertools import permutations
+    center=(106,h/2)
+    def xy(p):
+        a,b,d = p
+        f=min(h-15,208)/1.75
+        return (center[0]+f*(d-b)*sqrt(3)/2,center[1]+f*(a-(d+b)/2))
+    def loop(row,stroke,fill,width):
+        points=tuple(sorted({xy(v) for v in permutations(row)},
+                     key=lambda u: atan2(u[1]-center[1],u[0]-center[0])))
+        c.saveState()
+        path=c.beginPath()
+        path.moveTo(*points[0])
+        for pt in points[1:]:path.lineTo(*pt)
+        path.close()
+        c.setFillColor(r.col(fill))
+        c.setStrokeColor(r.col(stroke))
+        c.setLineWidth(width)
+        c.drawPath(path,stroke=1,fill=1)
+        c.restoreState()
+        return points
+    loop((0,.25,1),r.RULE,r.WASH,.86)
+    outer=loop((0,.625,.625),r.ACC,r.PALE,1.4)
+    inner=loop((.25,.5,.5),r.ORANGE,"#fbebe4",1.5)
+    for points,col in ((outer,r.ACC),(inner,r.ORANGE)):
+        for pt in points:
+            c.setFillColor(r.col(col))
+            c.circle(*pt,3.2,fill=1,stroke=0)
+    for i,(t,s,col) in enumerate((
+        ("Allowed rows","Permutations of (0, 1/4, 1)",r.MUTED),
+        ("One feasible bank","Permutations of (0, 5/8, 5/8)",r.ACC),
+        ("Required points","Permutations of (1/4, 1/2, 1/2)",r.ORANGE))):
+        y=h-28-50*i
+        r.line(c,232,y+3,254,y+3,col,2.45)
+        r.label(c,264,y,t,10.5,"Sansb",col)
+        r.label(c,264,y-14,s,10.4,"Sans",r.DARK)
+    r.line(c,232,35,w-2,35,r.RULE,.7)
+    r.label(c,232,19,"All three coordinates sum to 5/4.",10,"Sansb",r.DARK)
+    r.label(c,232,6,"The view is perpendicular to that plane.",9.7,"Sans",r.MUTED)
+
+
+def capgrid(c,w,h,r,data):
+    off=65
+    step=(w-off-8)/16
+    for j in range(16):
+        r.label(c,off+step*(j+.5),h-28,j+1,8.7,"Sans",r.MUTED,"center")
+    r.label(c,off+step*2,h-11,"Four sites in A",9.5,"Sansb",r.ACC,"center")
+    r.label(c,off+step*10,h-11,"Twelve sites outside A",9.5,"Sansb",r.ORANGE,"center")
+    r.line(c,off+2,h-16,off+step*4-2,h-16,r.ACC,.7)
+    r.line(c,off+step*4+2,h-16,off+step*16-2,h-16,r.ORANGE,.7)
+    for i in range(4):
+        y=h-42-20*i
+        r.label(c,.5,y-3,f"Point {i+1}",9.5,"Sansb",r.DARK)
+        for j in range(16):
+            one=(i==j if j<4 else (j-4)//6==i%2)
+            color=r.ACC if j<4 else r.ORANGE
+            r.rect(c,off+step*j+1,y-8,step-2,16,color if one else r.WASH)
+            r.label(c,off+step*(j+.5),y-3.2,int(one),9.3,"Sansb" if one else "Sans",
+                    "#ffffff" if one else r.MUTED,"center")
+    r.line(c,0,23,w-5,23,r.RULE,.6)
+    r.label(c,.5,8,"Mean",9.85,"Sansb",r.DARK)
+    for j in range(16):
+        r.label(c,off+step*(j+.5),8,"1/4" if j<4 else "1/2",9.4,"Sansb",r.ACC if j<4 else r.ORANGE,"center")
+
+
+def capbars(c,w,h,r,data):
+    left,right=35,w-19
+    xp=lambda v:left+(right-left)*(v-8)/6
+    yp=lambda v:38+(h-76)*(v-.015)/.177
+    series=[[int(str(v).replace(",","")) for v in row] for row in data["source"]][-7:]
+    r.label(c,0,h-10,"Index bits per position",10.4,"Sansb",r.DARK)
+    for x,label,color in ((170,"First",r.MUTED),(230,"Tighter",r.ACC),(306,"Entropy limit",r.ORANGE)):
+        r.line(c,x,h-7,x+14,h-7,color,1.9)
+        r.label(c,x+21,h-10,label,9.45,"Sansb",color)
+    for v in [.02,.06,.10,.14,.18]:
+        r.line(c,left-11,yp(v),right+7,yp(v),r.RULE,.5)
+        r.label(c,left-16,yp(v)-3,f"{v:.2f}"[1:],9,"Sans",r.MUTED,"right")
+    r.line(c,left-11,yp(data["limit"]),right+7,yp(data["limit"]),r.ORANGE,1.15)
+    for i,(L,_,a,b,s,t) in enumerate(series):
+        x=xp(i+8)
+        r.label(c,x,22,f"{L:,}",9.05,"Sans",r.MUTED,"center")
+        for at,col,lo,hi in ((x-4,r.MUTED,a,b),(x+4,r.ACC,s,t)):
+            r.line(c,at,yp(lo/L),at,yp(hi/L),col,1.75)
+            for ab in (lo,hi):
+                r.line(c,at-2.9,yp(ab/L),at+2.9,yp(ab/L),col,1.25)
+    r.label(c,(left+right)/2,7,"Number of positions (doubling scale)",9.35,"Sansb",r.DARK,"center")
+
+
+def cutjump(c,w,h,r,data):
+    from math import sqrt
+    def val(t):
+        if t<=7/12:return 1
+        if t>=2:return 1/12
+        # z/(z+2)+z/(z+3)=t, z=exp(b).
+        z=(5*(t-1)+sqrt(25*(1-t)**2+24*t*(2-t)))/(2*(2-t))
+        return (z+2)*(z+3)/(12*z**t)
+    def trace(a,b,fn,x,y,col,L=1.7,dash=False):
+        c.saveState()
+        curve=c.beginPath()
+        for j in range(141):
+            t=a+(b-a)*j/140
+            (curve.lineTo if j else curve.moveTo)(x(t),y(fn(t)))
+        c.setStrokeColor(r.col(col))
+        c.setLineWidth(L)
+        if dash:c.setDash([4,2])
+        c.drawPath(curve)
+        c.restoreState()
+    def dot(x,y,col,solid):
+        c.saveState()
+        c.setFillColor(r.col(col if solid else "#FFFFFF"))
+        c.setStrokeColor(r.col(col))
+        c.setLineWidth(1.3)
+        c.circle(x,y,2.45,stroke=1,fill=1)
+        c.restoreState()
+    for i in range(2):
+        mid=25+i*w/2
+        x=lambda t:mid+(w/2-44)*t/2
+        y=lambda a:33+(h-64)*a/(10 if i else 1)
+        r.label(c,mid,h-10,("A    Tail and exponential bound","B    Ratio of bound to tail")[i],10.35,"Sansb",r.DARK)
+        for t in range(6):
+            v=t*(2 if i else .2)
+            r.line(c,x(0),y(v),x(2),y(v),r.RULE,.54)
+            r.label(c,x(0)-6,y(v)-3,"%g"%v,9,"Sans",r.MUTED,"right")
+        for t in (0,.5,1,1.5,2):
+            r.label(c,x(t),19,"%g"%t,9.2,"Sans",r.MUTED,"center")
+        r.line(c,x(1),y(0),x(1),h-31,r.RULE,.76,[1.5,1.7])
+        r.line(c,x(0),y(0),x(2),y(0),r.MUTED,.68)
+        r.label(c,x(1),4,"Threshold",9.45,"Sansb",r.DARK,"center")
+        if not i:
+            trace(0,2,val,x,y,r.ACC,1.85)
+            r.label(c,x(.53),y(.84),"Bound",9.5,"Sansb",r.ACC,"center")
+            r.label(c,x(.54),y(.36),"Probability",9.5,"Sansb",r.ORANGE,"center")
+        else:
+            r.label(c,x(.92),y(9.3),"9.899",9.6,"Sansb",r.ACC,"right")
+        col=r.ACC if i else r.ORANGE
+        for a,p in ((0,.5),(1,1/12)):
+            f=lambda t:val(t)/p if i else p
+            trace(a,a+1,f,x,y,col,1.87,not i)
+            dot(x(a),y(f(a)),col,False)
+            dot(x(a+1),y(f(a+1)),col,True)
+        dot(x(0),y(1),col,True)
+
+
+def fibers(c,w,h,r,data):
+    # sites of three and four letters, score >= 5.
+    for panel in (0,1):
+        x=25+panel*w/2
+        r.label(c,x-18,h-12,("A    Vary the column","B    Vary the row")[panel],10.48,"Sansb",r.DARK)
+        for idx in range(3):
+            r.label(c,x+23+49*idx,h-32,str(idx),9.8,"Sansb",r.MUTED,"center")
+        for j,u in enumerate((4,3,2,0)):
+            y=h-60-24*j
+            r.label(c,x-10,y+7,str(u),9.8,"Sansb",r.MUTED,"center")
+            for idx in range(3):
+                value=idx+u
+                occupied=u>=3 if not panel else idx>=1
+                fill=r.ACC if value>=5 else ("#F8DECC" if occupied else r.WASH)
+                ink="#FFFFFF" if value>=5 else (r.ORANGE if occupied else r.MUTED)
+                r.rect(c,x+49*idx,y,46.7,22.1,fill)
+                r.label(c,x+23+49*idx,y+7,str(value),9.9,"Sansb",ink,"center")
+            if not panel and u>=3:
+                r.line(c,x+151,y+2,x+151,y+20,r.ORANGE,2)
+        if panel:
+            r.line(c,x+49,h-138,x+94,h-138,r.ORANGE,2)
+            r.line(c,x+98,h-138,x+143,h-138,r.ORANGE,2)
+    for pos,col,label in [(2,r.ACC,"Qualifies"),(105,"#F8DECC","Outside, in occupied fiber"),(303,r.WASH,"No qualifying completion")]:
+        r.rect(c,pos,1,10,10,col)
+        r.label(c,pos+15,3,label,9.15,"Sans",r.DARK)
+
+
+def shellratio(c,w,h,r,data):
+    from math import e
+    rows=data["rows"]
+    # Logarithmic horizontal coordinates. Inputs are printed lower endpoints.
+    x=lambda j:38+(w-130)*j/4
+    y=lambda t:31+(h-56)*(t-1.25)/1.55
+    for d in (1.5,1.75,2,2.25,2.5,e):
+        col=r.RULE if d!=e else r.MUTED
+        r.line(c,x(0),y(d),x(4),y(d),col,.55,None if d!=e else [2,2])
+        r.label(c,x(0)-8,y(d)-2.9,"%g"%d if d!=e else "e",9.35,"Text",r.MUTED,"right")
+    r.label(c,x(0),h-10,"Limiting ratio per neighbor",10.25,"Sansb",r.DARK)
+    for i in (2,5):
+        co=r.ORANGE if i==5 else r.ACC
+        for j,row in enumerate(rows):
+            v=float(row[i])
+            if j:
+                r.line(c,x(j-1),y(float(rows[j-1][i])),x(j),y(v),co,1.72,[4,2] if i==5 else None)
+            c.setFillColor(r.col(co))
+            if i==5:r.rect(c,x(j)-2.4,y(v)-2.4,4.8,4.8,co)
+            else:c.circle(x(j),y(v),2.55,stroke=0,fill=1)
+            if i==2:
+                r.label(c,x(j),19,row[0],9.2,"Sans",r.MUTED,"center")
+        r.label(c,x(4)+11,y(v)-3,("Cube" if i==2 else "Middle slice"),9.5,"Sansb",co)
+    r.line(c,x(0),y(1.25),x(4),y(1.25),r.MUTED,.56)
+    r.label(c,x(2),4,"Dimension on a log scale",9.45,"Sansb",r.DARK,"center")
+
+
+def movesum(c,w,h,r,data):
+    rows=[([.60,.85,.10,.55,.20],[.60,.85,.30,.35,.20]),
+          ([.60,.65,.70,.25,.10],[.90,.75,.30,.25,.10])]
+    left=24
+    for j,(a,b) in enumerate(rows):
+        u=j*w/2
+        r.label(c,u+4,h-11,("A    Gain from a lower score","B    Give to a higher score")[j],10.34,"Sansb",r.DARK)
+        z0=38
+        y=lambda z:z0+(h-68)*z
+        x=lambda i:u+left+(w/2-left-19)*(i+.5)/5
+        for v in (0,.3,1):
+            r.line(c,u+left,y(v),u+w/2-16,y(v),r.MUTED if v==.3 else r.RULE,.55,[2,2] if v==.3 else None)
+            r.label(c,u+left-4,y(v)-3,("%g"%v).replace("0.","."),9.4,"Text",r.MUTED,"right")
+        r.rect(c,x(2)-14,z0,28,y(1)-z0,r.WASH)
+        for i,(v,q) in enumerate(zip(a,b)):
+            r.rect(c,x(i)-9.9,z0,8.7,y(v)-z0,r.ORANGE)
+            r.rect(c,x(i)+1,z0,8.7,y(q)-z0,r.ACC)
+            r.label(c,x(i),z0-12,str(5-i),9.7,"Sansb" if i==2 else "Sans",r.DARK,"center")
+    for x,col,name in ((8,r.ORANGE,"Initial value"),(117,r.ACC,"After transfer")):
+        r.rect(c,x,1,9,9,col)
+        r.label(c,x+14,2,name,9.45,"Sans",r.DARK)
+    r.label(c,w-2,2,"Horizontal labels are scores, highest first.",9.56,"Sans",r.MUTED,"right")
+
+
+def crossholes(c,w,h,r,data):
+    for side,j in enumerate((1,3)):
+        u=side*w/2
+        r.label(c,u+5,h-10,("A    One site","B    Three sites")[side],10.4,"Sansb",r.DARK)
+        box=14.5
+        x0=u+31
+        y0=h-47
+        for i in range(8):
+            lab=str(i) if i else "–"
+            r.label(c,x0+(i+.5)*box,y0+box+3,lab,9,"Sans",r.MUTED,"center")
+            r.label(c,x0-7,y0-i*box+4,lab,9,"Sans",r.MUTED,"center")
+            for l in range(8):
+                bad=0<i<=j<l
+                col=r.ORANGE if bad else r.WASH
+                x=x0+l*box
+                y=y0-i*box
+                r.rect(c,x,y,box-1,box-1,col)
+                if bad:
+                    r.line(c,x+4,y+4,x+box-5,y+box-5,"#ffffff",1)
+                    r.line(c,x+box-5,y+4,x+4,y+box-5,"#ffffff",1)
+        x=x0+8*box+12
+        m=j*(7-j)
+        r.label(c,x,y0-24,str(m)+" / 64",10,"Sansb",r.ORANGE)
+        r.label(c,x,y0-40,"rejected",9.25,"Sans",r.DARK)
+        r.label(c,x0,y0-7*box-14,"Row = first draw, column = second",9.1,"Sans",r.MUTED)
+
+
+def rectstates(c,w,h,r,data):
+    fg,bg=r.DARK,r.WASH
+    r.label(c,3,h-10,"Two prefixes in a table",10.8,"Sansb",fg)
+    r.label(c,214,h-10,"Which state supplies each block?",10.8,"Sansb",fg)
+    r.line(c,193,3,193,h-4,r.RULE,.65)
+    for j,x in enumerate((65,140)):
+        r.label(c,x,h-36,("b","j")[j],12,"Text",fg,"center")
+    for i,row in enumerate(("AU","VB")):
+        y=h-86-i*49
+        r.label(c,16,y+19,("i","a")[i],12,"Text",fg,"center")
+        for j,t in enumerate(row):
+            x=29+75*j
+            color={"A":r.ACC,"B":r.ORANGE}.get(t,bg)
+            ink="#FFFFFF" if t in "AB" else fg
+            r.rect(c,x,y,72,46,color)
+            r.label(c,x+36,y+26,t,13,"Sansb",ink,"center")
+            r.label(c,x+36,y+9,{"U":"Untaught","V":"Taught here"}.get(t,"Donor"),9.5,"Sans",ink,"center")
+    start=272
+    gap=(w-start-2)/4
+    for j,t in enumerate(("V1","D1","V2","D2")):
+        r.label(c,start+(j+.5)*gap,h-33,t,10,"Sansb",r.DARK,"center")
+    for i,(name,s) in enumerate((("A","AAAA"),("B","BBBB"),("For U","ABAB"),("For V","BABA"))):
+        y=h-59-i*23-5*(i>1)
+        r.label(c,start-12,y+7,name,10,"Sansb",fg,"right")
+        for j,v in enumerate(s):
+            x=start+gap*j
+            r.rect(c,x,y,gap-2,21,r.ACC if v=="A" else r.ORANGE)
+            r.label(c,x+(gap-2)/2,y+7,v,10,"Sansb","#FFFFFF","center")
+    r.label(c,3,3,"The other panel also allows two untaught corners.",9.25,"Sans",r.MUTED)
+    r.label(c,w-2,3,"32 entries in each block",9.25,"Sans",r.MUTED,"right")
+
+
+def bankmatch(c,w,h,r,data):
+    for ix,base in enumerate((0,w/2+7)):
+        r.label(c,base+2,h-11,("Matching 1","Matching 2")[ix],10.6,"Sansb",r.DARK)
+        r.label(c,base+211,h-11,("Use (1,1) and (3,3)","Use (1,2) and (2,3)")[ix],
+                9.8,"Sans",r.ACC,"right")
+        b=31
+        x0,k=base+27,h-30
+        for j in range(4):
+            r.label(c,x0+(j+.5)*b,k+3,str(j+1),9.2,"Sans",r.DARK,"center")
+        for i in range(4):
+            y=k-(i+1)*b
+            r.label(c,x0-10,y+10,str(i+1),9.2,"Sans",r.DARK,"center")
+            for j in range(4):
+                x=x0+j*b
+                d=(j-i)%4
+                selected=d==ix
+                target=(i,j)==(0,2)
+                color=r.ORANGE if target else r.ACC if selected else "#DEE3EB" if d<=1 else "#F5F6F9"
+                r.rect(c,x,y,b-1.3,b-1.3,color)
+                label="T" if target else ("A" if i==0 else "B" if j==2 else "S") if selected else "m" if d<=1 else ""
+                if label:
+                    r.label(c,x+15,y+10,label,10.5,"Sansb",
+                            "#FFFFFF" if (selected or target) else r.MUTED,"center")
+        for j,(name,plain) in enumerate([("A","row"),("B","column"),("S","other"),("m","unused"),("T","target")]):
+            y=k-16-23*j
+            r.label(c,base+166,y,name,9.6,"Sansb",r.ACC if j<3 else r.ORANGE if j==4 else r.MUTED)
+            r.label(c,base+180,y,plain,9.5,"Sans",r.DARK)
+    r.line(c,w/2-6,5,w/2-6,h-5,r.RULE,.7)
+
+
+def rulepanels(c,w,h,r,data):
+    r.label(c,0,h-10,"Ordinary accuracy    /    0 to 100% in each panel",10.5,"Sansb",r.DARK)
+    for j,(color,tag) in enumerate(((r.ORANGE,"Practice"),(r.ACC,"Monitor"))):
+        x=w-155+j*82
+        r.line(c,x,h-7,x+15,h-7,color,1.8)
+        r.label(c,x+19,h-10,tag,9.75,"Sansb",color)
+    graph=(w-31)/3
+    tall=(h-39)/3
+    for n,(name,p,q) in enumerate(data["traces"]):
+        i,j=divmod(n,3)
+        x0=27+j*graph
+        y0=h-13-(i+1)*tall
+        width=graph-13
+        ht=tall-32
+        r.label(c,x0,y0+ht+8,name,9.6,"Sansb",r.DARK)
+        x=lambda k:x0+width*k/1280
+        y=lambda f:y0+ht*f
+        for yv in (0,.5,1):
+            r.line(c,x0,y(yv),x(1280),y(yv),r.RULE,.6)
+            if j==0:r.label(c,x0-6,y(yv)-3,str(int(yv*100)),8.65,"Sans",r.MUTED,"right")
+        for u in (0,8,16,24,32):
+            col=r.MUTED if u==8 else r.RULE
+            r.line(c,x(u*40),y(0),x(u*40),y(1),col,.5)
+            if i==2:r.label(c,x(40*u),y0-12,str(u),8.5,"Sans",r.MUTED,"center")
+        for z,size,den,col,thick in [(p,3,300,r.ORANGE,.75),(q,2,115,r.ACC,.91)]:
+            path=c.beginPath()
+            ys=[int(z[a:a+size],16) for a in range(0,len(z),size)]
+            for t,v in enumerate(ys):
+                if t==0:path.moveTo(x(t),y(v/den))
+                elif t<1280 and ys[t-1]==v==ys[t+1]:continue
+                else:path.lineTo(x(t),y(v/den))
+            c.setLineWidth(thick)
+            c.setStrokeColor(r.col(col))
+            c.drawPath(path)
+    r.label(c,w/2,0,"Optimizer updates (thousands)",9.5,"Sans",r.DARK,"center")
+
+
+def matchbars(c,w,h,r,data):
+    r.label(c,2,h-11,"Correct answers (%) across common sets",10.2,"Sansb",r.DARK)
+    for j,(color,tag) in enumerate(((r.ACC,"Taught"),(r.ORANGE,"Reserved"))):
+        x=w-143+j*68
+        r.line(c,x,h-8,x+13,h-8,color,3.6)
+        r.label(c,x+17,h-11,tag,9.4,"Sansb",color)
+    for pane in range(4):
+        i,j=divmod(pane,2)
+        x0=41+(w-33)/2*j
+        width=(w-33)/2-19
+        y0=h-37-i*((h-22)/2)
+        pitch=(h-82)/18
+        r.label(c,x0,y0+2,("Cyclic","Permuted")[j]+"   /   "+("8,000","32,000")[i]+" updates",10.6,"Sansb",r.DARK)
+        for k in (0,20,40,60,80,90,100):
+            x=x0+k*width/100
+            low=y0-4-9*pitch
+            r.line(c,x,low,x,y0-3,"#91A1B2" if k==90 else r.RULE,.75 if k==90 else .5)
+            r.label(c,x,low-10,str(k),8.15,"Sans",r.MUTED,"center")
+        for pos,(tag,vals) in enumerate(data["ranges"]):
+            y=y0-4-(pos+.5)*pitch
+            if j==0:
+                r.label(c,x0-8,y-3,tag,8.95,"Sansb",r.DARK,"right")
+            if pos in (3,6):
+                r.line(c,x0-2,y+pitch/2,x0+width+2,y+pitch/2,r.RULE,.65)
+            for k,scale,ink,dy in ((0,300,r.ACC,3),(1,114,r.ORANGE,-3)):
+                v=vals[pane][k]
+                a,b,mid,t,d=[x0+width*num/scale for num in v]
+                z=y+dy
+                r.line(c,a,z,d,z,ink,.85)
+                r.line(c,a,z-1.1,a,z+1.1,ink,.8)
+                r.line(c,d,z-1.1,d,z+1.1,ink,.8)
+                r.rect(c,b,z-1.8,max(.6,t-b),3.6,ink)
+                r.line(c,mid,z-2.4,mid,z+2.4,r.DARK,1.15)
+
+
+def supportmap(c,w,h,r,data):
+    # Every symbol is a vector glyph, with a distinct monochrome shape.
+    codes=data["gridcode"]
+    colors = [r.MUTED,r.ACC,r.ACC,r.DARK,"#157368","#AA391B","#157368","#AA391B"]
+    pitch=(h-26)/23
+    def icon(m,x,y):
+        col=colors[ord(m)-65]
+        if m in "ABCD":
+            r.rect(c,x-4.65,y-4.65,9.3,9.3,"#E7E8EF" if m=="A" else "#E3D3EA")
+            if m in "BD":r.line(c,x-3.85,y,x+3.85,y,col,1.88)
+            if m in "CD":r.line(c,x,y-3.85,x,y+3.85,col,1.88)
+        elif m=="F":
+            r.line(c,x-2.4,y-2.4,x+2.4,y+2.4,col,1.23)
+            r.line(c,x-2.4,y+2.4,x+2.4,y-2.4,col,1.23)
+        else:
+            c.setLineWidth(.85)
+            c.setStrokeColor(r.col(col))
+            c.setFillColor(r.col(col))
+            if m in "GH":c.circle(x,y,3.18,stroke=1,fill=0)
+            if m in "EG":c.circle(x,y,2.45 if m=="E" else 1.49,stroke=0,fill=1)
+    for i,row in enumerate(codes):
+        y=h-19.7-i*pitch
+        r.label(c,7,y-3.05,chr(97+i),9.3,"Mono",r.DARK,"center")
+        for j,g in enumerate(row):
+            x=19.5+j*pitch
+            if i==0:r.label(c,x,h-8,chr(97+j),9.3,"Mono",r.DARK,"center")
+            icon(g,x,y)
+    x=34+23*pitch
+    for start,title,symbols,counts,names in [
+        (h-22,"Sources","ADBC",[80,11,12,12],["Unused","Both roles","Row only","Column only"]),
+        (h-145,"Taught","EF",[224,76],["Recovered","Missed"]),
+        (h-220,"Reserved","GH",[6,108],["Correct","Missed"])]:
+        r.label(c,x,start,title,10.5,"Sansb",r.DARK)
+        r.line(c,x,start-6,w-2,start-6,r.RULE,.57)
+        for j,(g,k,name) in enumerate(zip(symbols,counts,names)):
+            y=start-20-j*20
+            icon(g,x+5,y)
+            r.label(c,x+17,y-3.4,name,9.6,"Sans",r.DARK)
+            r.label(c,w-4,y-3.4,str(k),9.9,"Sansb",r.DARK,"right")
+
+
+def forkcurves(c,w,h,r,data):
+    from math import log,exp
+    left,bot,right=33,40,w-18
+    x=lambda u:left+(right-left)*log(40*u)/log(40)
+    y=lambda u:bot+(h-bot-23)*(u-98)/42
+    for t in (100,110,120,130,140):
+        r.line(c,left,y(t),right,y(t),r.RULE,.54)
+        r.label(c,left-7,y(t)-3,str(t),9.1,"Sans",r.MUTED,"right")
+    r.label(c,left,h-9,"Comparison factor",10,"Sansb",r.DARK)
+    r.line(c,left,bot,right,bot,r.MUTED,.65)
+    for t in (.025,.05,.1,.2,.4,.8,1):
+        r.line(c,x(t),bot,x(t),bot-3,r.MUTED,.7)
+        r.label(c,x(t),bot-15,"%g"%t,9.2,"Sans",r.MUTED,"center")
+    r.label(c,(left+right)/2,6,"Argument v   (log scale)",9.5,"Sansb",r.DARK,"center")
+    cross=41/441
+    a=x(cross)
+    r.line(c,a,bot,a,y(135),r.RULE,.7,[2,2])
+    def chart(fn,color,dash):
+        c.saveState()
+        path=c.beginPath()
+        for i in range(501):
+            t=exp(log(40)*(i/500-1))
+            v=fn(t)
+            if v>140:break
+            (path.lineTo if i else path.moveTo)(x(t),y(v))
+        c.setStrokeColor(r.col(color))
+        c.setLineWidth(1.7)
+        if dash:c.setDash([4,2])
+        c.drawPath(path)
+        c.restoreState()
+    chart(lambda t:58+441*t+1/t,r.ACC,False)
+    chart(lambda t:99+1/t,r.ORANGE,True)
+    for t,cost,col in [(1,100,r.ORANGE),(1/21,100,r.ACC),(cross,4500/41,r.DARK)]:
+        c.setFillColor(r.col(col))
+        c.setStrokeColor(r.col(col))
+        c.circle(x(t),y(cost),2.7,stroke=0,fill=1)
+    r.label(c,x(.123)+10,y(127),"Two letters at site 1",9.8,"Sansb",r.ACC)
+    r.label(c,x(.31),y(104.9),"Two letters at site 2",9.8,"Sansb",r.ORANGE)
+    r.line(c,a-38,y(121)-3,a-3,y(110)+3,r.DARK,.63)
+    r.label(c,a-40,y(121),"109.756",10.2,"Sansb",r.DARK,"center")
+    r.label(c,x(1/21),y(102.8),"100",9.5,"Sansb",r.ACC,"center")
+    r.label(c,x(1),y(102.8),"100",9.5,"Sansb",r.ORANGE,"center")
+
+
+def edgerange(c,w,h,r,data):
+    from math import sqrt
+    X=lambda n:39+(w-57)*(n-6)/22
+    Y=lambda x:39+(h-63)*(x+1.6)/2.6
+    r.label(c,39,h-10,"Difference of the sharp factors",10,"Sansb",r.DARK)
+    for y in (-1.5,-1,-.5,0,.5,1):
+        r.line(c,X(6)-3,Y(y),X(28)+3,Y(y),r.DARK if not y else r.RULE,1 if not y else .55)
+        r.label(c,X(6)-8,Y(y)-3,("%g"%y).replace("-","−"),9,"Sans",r.MUTED,"right")
+    for n in range(6,29):
+        d=n-3
+        v=sqrt(2*d*(d-1)/3)-sqrt(d*(d+1)/2)-1
+        hue=r.ORANGE if v>0 else r.ACC
+        if n%2==0:
+            r.label(c,X(n),24,str(n),9.5,"Sans",r.DARK,"center")
+        r.line(c,X(n),Y(0),X(n),Y(v),hue,.87)
+        c.setFillColor(r.col(hue))
+        c.circle(X(n),Y(v),2.45,stroke=0,fill=1)
+    r.label(c,(X(6)+X(28))/2,6,"Number of vertices",9.6,"Sansb",r.DARK,"center")
+    r.label(c,X(19)-18,Y(.56),"19 vertices   −0.0128",9.4,"Sansb",r.ACC,"right")
+    r.line(c,X(19)-15,Y(.56)-1,X(19)-1,Y(.09),r.ACC,.66)
+    r.label(c,X(20)+19,Y(-.74),"20 vertices   +0.0967",9.4,"Sansb",r.ORANGE,"left")
+    r.line(c,X(20)+15,Y(-.74)+3,X(20)+1,Y(.003),r.ORANGE,.66)
+
+
+def rectangles(c,w,h,r,data):
+    from fractions import Fraction as F
+    a=(2,4,8)
+    b=(F(2),F(1),F(3,4),F(1,2),F(1,4),F(1,8))
+    X=lambda j:62+j*51
+    Y=lambda i:h-64-i*38
+    r.label(c,62,h-11,"Inserted weight",10.2,"Sansb",r.DARK)
+    r.label(c,442,h-11,"Set A has weight 2",10.2,"Sansb",r.DARK,"right")
+    r.label(c,1,h-33,"Removed",9.2,"Sansb",r.MUTED)
+    for j,q in enumerate(b):
+        r.label(c,X(j),h-33,str(q),9.5,"Sansb",r.DARK,"center")
+    for i,v in enumerate(a):
+        r.label(c,10,Y(i)-3,str(v),9.7,"Sansb",r.DARK)
+        for j,q in enumerate(b):
+            z=2*q/v
+            shade=r.ACC if z>=1 else r.ORANGE if (i,j)==(2,3) else r.WASH
+            r.rect(c,X(j)-24,Y(i)-17,48,34,shade)
+    for i in (0,2):
+        r.line(c,X(0),Y(i),X(3),Y(i),r.MUTED,1.1,[3,2])
+    for j in (0,3):
+        r.line(c,X(j),Y(0),X(j),Y(2),r.MUTED,1.1,[3,2])
+    for i,v in enumerate(a):
+        for j,q in enumerate(b):
+            z=2*q/v
+            shade=r.ACC if z>=1 else r.ORANGE if (i,j)==(2,3) else r.WASH
+            r.rect(c,X(j)-16,Y(i)-8,32,16,shade)
+            r.label(c,X(j),Y(i)-3.7,"B = 2" if (i,j)==(0,0) else str(z),10,
+                    "Sansb" if i in (0,2) and j in (0,3) else "Sans",
+                    r.DARK if shade==r.WASH else "#FFFFFF","center")
+    r.label(c,380,Y(0)-3,"2 pass",10,"Sansb",r.ACC)
+    r.label(c,380,Y(1)-3,"1 passes",10,"Sansb",r.ACC)
+    r.label(c,380,Y(2)-3,"None pass",10,"Sansb",r.ORANGE)
+    r.label(c,15,21,"Passing threshold includes weight 1.",10.1,"Sans",r.MUTED)
+    r.label(c,w-12,21,"2 × (1/8)  =  (1/2) × (1/2)",10.2,"Sansb",r.DARK,"right")
+
+
+def meanstep(c,w,h,r,data):
+    X=lambda j:86+j*64
+    r.label(c,0,h-12,"Ones",9.8,"Sansb",r.DARK)
+    for j,a in enumerate((1,4,6,4,1)):
+        r.label(c,X(j),h-12,str(j),10.4,"Sansb",r.DARK,"center")
+        r.label(c,X(j),h-29,str(a),9.6,"Sans",r.MUTED,"center")
+    r.label(c,w-3,h-12,"Total",9.8,"Sansb",r.DARK,"right")
+    r.label(c,0,h-29,"Words",9.25,"Sans",r.MUTED)
+    for i,d in enumerate(data["rows"]):
+        y=h-55-i*37
+        r.label(c,0,y-3.5,"a = ."+str(d["k"]),9.8,"Sansb",r.DARK)
+        for j,v in enumerate(d["logs"]):
+            ok=d["passing"][j]
+            hue=(r.ORANGE if i==j==1 else r.ACC) if ok else r.WASH
+            r.rect(c,X(j)-30,y-15,60,30,hue)
+            r.label(c,X(j),y-3.3,v,9.42,"Sansb" if ok else "Sans",
+                    "#FFFFFF" if ok else r.DARK,"center")
+        r.label(c,w-14,y-4,str(d["size"]),11.8,"Sansb",r.DARK,"center")
+    r.line(c,X(1),h-108,X(1),27,r.ORANGE,1.05)
+    r.line(c,X(1),27,1,27,r.ORANGE,1.05)
+    r.label(c,0,11,"Four new words qualify at the tie.",10.3,"Sansb",r.DARK)
+    r.label(c,w-2,11,"Expected ones   0.996 to 1",9.65,"Sans",r.MUTED,"right")
+
+
+def factorsplit(c,w,h,r,data):
+    r.label(c,1,h-11,"Share in the lower branch",10.25,"Sansb",r.DARK)
+    r.label(c,w-1,h-11,"Denominator",9.65,"Sans",r.MUTED,"right")
+    for i,(f,t,v,den) in enumerate([
+        ("Original law","All outcomes","r","1"),
+        ("Original law","Passing outcomes","h","p"),
+        ("Tilted law","All outcomes","θ","Z"),
+        ("Tilted law","Passing outcomes","s","W")]):
+        y=h-42-i*30
+        if i%2==1:
+            r.rect(c,0,y-11,w,25,r.PALE)
+        r.rect(c,0,y-11,4,25,r.ACC if i>=2 else r.ORANGE)
+        r.label(c,15,y-2,f,10.1,"Sans",r.DARK)
+        r.label(c,139,y-2,t,10.1,"Sans",r.DARK)
+        r.label(c,313,y-3,v,12.0,"Texti",r.ACC,"center")
+        r.label(c,w-22,y-3,den,12.0,"Texti",r.DARK,"center")
+    r.line(c,0,h-20,w,h-20,r.DARK,.7)
+    r.line(c,0,h-147,w,h-147,r.RULE,.7)
+
+
+def interpline(c,w,h,r,data):
+    rows=[
+        ("01","Change L","From Δ up to log Q","Bound the derivative below."),
+        ("02","Change c","Back to the endpoint","Reduce to the smallest c."),
+        ("03","Change w","Two affine endpoints","Interpolate to w = s.")]
+    for i,(k,head,act,reason) in enumerate(rows):
+        y=h-23-53*i
+        r.rect(c,0,y-18,33,36,r.ACC if i<2 else r.ORANGE)
+        r.label(c,16.5,y-3.3,k,10.35,"Sansb","#FFFFFF","center")
+        if i<2:
+            r.line(c,16.5,y-18,16.5,y-35,r.MUTED,.9)
+        r.label(c,46,y-3.5,head,10.7,"Sansb",r.DARK)
+        r.label(c,142,y+4,act,10.4,"Sansb",r.DARK)
+        r.label(c,142,y-12,reason,10.3,"Sans",r.MUTED)
+        if i<2:
+            r.line(c,41,y-26,w-3,y-26,r.RULE,.65)
+    # Direction of each scalar comparison
+    for i in range(3):
+        y=h-23-53*i
+        a,b=w-86,w-10
+        r.line(c,a,y,b,y,r.DARK,1.1)
+        X=(a+b)/2
+        for x in ((a,b,X) if i==2 else (a,b)):
+            c.setFillColor(r.col(r.ORANGE if i==2 and x==X else r.ACC))
+            c.circle(x,y,3.3,fill=1,stroke=0)
+        if i<=1:
+            t=1 if i==0 else -1
+            for u in (-1,1):
+                r.line(c,X+4*t,y,X-4*t,y+4*u,r.DARK,1.25)
+        else:
+            for x,z in ((a,"m"),(X,"s"),(b,"r₀")):
+                r.label(c,x,y-16,z,9.6,"Sans",r.DARK,"center")
+
+
+def ratios(c,w,h,r,data):
+    x=lambda j:45+(w-72)*log10(j/2)/log10(500)
+    y=lambda z:30+(h-52)*log10(z)/3
+    for z in (1,10,100,1000):
+        r.line(c,44,y(z),w-24,y(z),r.RULE,.68)
+        r.label(c,35,y(z)-3,format(z,",")+"×",9.3,"Sans",r.MUTED,"right")
+    for j in (2,4,8,12,20,50,100,1000):
+        r.line(c,x(j),y(1),x(j),y(1)-3,r.MUTED,.7)
+        r.label(c,x(j),y(1)-15,format(j,","),9,"Sans",r.MUTED,"center")
+    dots=[(int(j.replace(",","")),float(ratio.replace(",",""))) for j,_,_,ratio,_ in data["rows"]]
+    for (j,z),(k,b) in zip(dots,dots[1:]):
+        r.line(c,x(j),y(z),x(k),y(b),r.ACC,1.16)
+    for j,z in dots:
+        c.setFillColor(r.col(r.ORANGE if j==12 else r.ACC))
+        c.circle(x(j),y(z),3.2 if j==12 else 2.75,fill=1,stroke=0)
+    r.label(c,x(12)+11,y(86.94)+3,"86.94×",9.9,"Sansb",r.ORANGE)
+    r.label(c,w-25,h-11,"Ambient bits  1,000",9.55,"Sansb",r.DARK,"right")
+    r.label(c,w/2,0,"Negative binary logarithm of event mass",9.2,"Sansb",r.DARK,"center")
+
+
+def tokenpass(c,w,h,r,data):
+    cols=[w*f for f in (.25,.5,.75)]
+    rows=[(h-52,("A","C","C"),"World I",r.ACC),(h-99,("B","B","F"),"World II",r.ORANGE)]
+    for p,q in zip(cols,("Opening","Trade A with C","Trade B with F")):
+        r.label(c,p,h-13,q,9.7,"Sansb",r.DARK,"center")
+    r.line(c,0,h-22,w,h-22,r.RULE,.65)
+    for y,values,name,tone in rows:
+        r.label(c,4,y-3,name,10.4,"Sansb",tone)
+        for a,b,u,v in zip(cols,cols[1:],values,values[1:]):
+            r.line(c,a+15,y,b-17,y,tone,1.15,None if u!=v else [2,3])
+            r.line(c,b-22,y+3,b-17,y,tone,1.15)
+            r.line(c,b-22,y-3,b-17,y,tone,1.15)
+            r.label(c,(a+b)/2,y+6,"moves" if u!=v else "stays",8.7,"Sans",tone,"center")
+        for px,k in zip(cols,values):
+            c.setFillColor(r.col(tone))
+            c.circle(px,y,12,fill=1,stroke=0)
+            r.label(c,px,y-3.5,k,10.5,"Sansb","#FFFFFF","center")
+        r.label(c,w-5,y-3,"C > F" if values[-1]=="C" else "F > C",10.35,"Sansb",tone,"right")
+    r.line(c,0,18,w,18,r.RULE,.65)
+    r.label(c,w/2,3,"The circles name the true holder. Only the private bit at opening is supplied.",9.25,
+            "Sans",r.MUTED,"center")
+
+
+def prices(c,w,h,r,data):
+    x=lambda z:43+(w-71)*log10(z/8)/log10(256)
+    y=lambda z:30+(h-67)*log10(z)/log10(3072)
+    for b in (2,8,32,128,512,2048):
+        r.line(c,42,y(b),w-26,y(b),r.RULE,.55)
+        r.label(c,35,y(b)-3,f"{b:,}",9,"Sans",r.MUTED,"right")
+    for z in (8,16,32,64,128,256,512,1024,2048):
+        r.label(c,x(z),14,f"{z:,}",9,"Sans",r.MUTED,"center")
+        r.line(c,x(z),y(1)-2,x(z),y(1)+2,r.MUTED,.65)
+    for t,tone,name,x0 in [(1,r.DARK,"Fixed schedule",44),
+                      (2,r.ACC,"Two batches",w*.402),(3,r.ORANGE,"Feedback lower bound",w*.674)]:
+        r.line(c,x0,h-11,x0+16,h-11,tone,1.7,[2,2] if t==3 else None)
+        r.label(c,x0+21,h-14.1,name,9.35,"Sansb",tone)
+        points=[(x(row[0]),y(row[t])) for row in data["rows"]]
+        for a,b in zip(points,points[1:]):
+            r.line(c,*a,*b,tone,1.5,[2,2] if t==3 else None)
+        for a,b in points:
+            if t==2:
+                r.rect(c,a-2.2,b-2.2,4.4,4.4,tone)
+            else:
+                c.setFillColor(r.col(tone))
+                c.circle(a,b,2.15,fill=1,stroke=0)
+    r.label(c,w/2,0,"Population exponent  (log₂ n)",9.1,"Sansb",r.DARK,"center")
+    r.label(c,7,h-27,"Uses",9,"Sansb",r.DARK)
+
+
+def preference(c,w,h,r,data):
+    for col in range(2):
+        a=w*col/2+32
+        b=w*(col+1)/2-16
+        x=lambda k:a+(b-a)*(k-4)/60
+        y=lambda k:30+(h-61)*((k-1)/3 if col==0 else (k-.55)/.45)
+        for k in ((1,2,3,4) if not col else (.6,.7,.8,.9,1.)):
+            r.line(c,a,y(k),b,y(k),r.RULE,.6)
+            r.label(c,a-7,y(k)-3,str(k),9,"Sans",r.MUTED,"right")
+        for n in (4,16,32,48,64):
+            r.line(c,x(n),27,x(n),30,r.MUTED,.55)
+            r.label(c,x(n),14,str(n),8.9,"Sans",r.MUTED,"center")
+        r.label(c,(a+b)/2,h-12,"Weight of marked empty" if not col else "Gap / addressed maximum",
+                9.7,"Sansb",r.DARK,"center")
+        r.label(c,(a+b)/2,0,"Sites",9.3,"Sansb",r.DARK,"center")
+        points=[(x(z[0]),y(float(z[col+1])))for z in data["rows"]]
+        for u,v in zip(points,points[1:]):
+            r.line(c,*u,*v,r.ACC,1.55)
+        for k,(u,v) in enumerate(points):
+            if k+4 in (4,8,10,12,14,16,24,32,48,64):
+                c.setFillColor(r.col(r.ACC))
+                c.circle(u,v,2.1,fill=1,stroke=0)
+        if col==0:
+            r.label(c,x(22),y(3.5),"Upper endpoint",9.15,"Sansb",r.ACC)
+            r.label(c,x(8)+5,y(1.13),"8",8.9,"Sans",r.ACC)
+        else:
+            y0=y(float(data["rows"][0][3]))
+            r.line(c,a,y0,b,y0,r.ORANGE,1.2,[3.4,2.5])
+            r.label(c,x(23),y0+6,"Fixed ratio",9.2,"Sansb",r.ORANGE)
+            r.label(c,x(24),y(.852),"Local choice",9.2,"Sansb",r.ACC)
+
+
+def terrace(c,w,h,r,data):
+    x=lambda z:37+(w-63)*z/16
+    y=lambda z:29+(h-61)*(z-1)/11
+    for t in (2,4,6,8,10,12):
+        r.line(c,34,y(t),w-24,y(t),r.RULE,.52)
+        r.label(c,26,y(t)-3,str(t),9,"Sans",r.MUTED,"right")
+    for z in range(0,17,2):
+        r.label(c,x(z),14,str(z),9,"Sans",r.MUTED,"center")
+    for i,j,d in data["rows"]:
+        r.line(c,x(i)-3,29,x(i)-3,y(j),r.ACC,1.7)
+        r.line(c,x(i)+3,29,x(i)+3,y(d),r.ORANGE,1.6)
+        c.setFillColor(r.col(r.ACC))
+        c.circle(x(i)-3,y(j),2.65,fill=1,stroke=0)
+        r.rect(c,x(i)+.6,y(d)-2.4,4.8,4.8,r.ORANGE)
+    r.label(c,w*.32,h-14,"Usable levels  b",9.7,"Sansb",r.ACC,"center")
+    r.label(c,w*.73,h-14,"Minimum transmissions  d",9.7,"Sansb",r.ORANGE,"center")
+    r.label(c,w/2,0,"Exponent p, giving an excess proportional to 10 to the power −p",
+            9.25,"Sansb",r.DARK,"center")
+
+
+def batchcut(c,w,h,r,data):
+    letters=["Site","Address digits","First strict","Transmission support"]
+    for a,word in zip((.07,.288,.529,.79),letters):
+        r.label(c,w*a,h-12,word,9.4,"Sansb",r.DARK,"center")
+    r.line(c,0,h-21,w,h-21,r.RULE,.6)
+    r.rect(c,0,h-46,w,24,r.WASH)
+    data=[("Limit","324","",None),("A","104","1","1100"),("B","314","2","1010"),
+          ("C","322","3","1001"),("D","324","Equal","0110"),("E","411","Outside","1111")]
+    for j,(letter,addr,pos,sends) in enumerate(data):
+        y=h-37-j*26.7
+        r.label(c,w*.07,y,letter,9.7,"Sansb",r.INK,"center")
+        for k,item in enumerate(addr):
+            u=w*.288+(k-1)*26
+            hot=(pos==str(k+1)) or (letter=="E" and k==0)
+            if hot:
+                r.rect(c,u-8.5,y-4.8,17,17,r.ACC if letter!="E" else r.ORANGE)
+            r.label(c,u,y,item,10.1,"Sansb" if hot or not j else "Sans","#FFFFFF" if hot else r.INK,"center")
+        r.label(c,w*.529,y,pos,9.7,"Sansb" if len(pos)<2 else "Sans",r.MUTED,"center")
+        if sends:
+            for k,v in enumerate(sends):
+                x=w*.79+(k-1.5)*24
+                r.rect(c,x-7.25,y-3.72,14.5,14.5,
+                       (r.ACC if letter!="E" else r.ORANGE) if v=="1" else r.WASH)
+                r.label(c,x,y,v,9.35,"Sansb","#FFFFFF" if v=="1" else r.MUTED,"center")
+        else:
+            r.label(c,w*.79,y,"Shared cutoffs",9.15,"Sans",r.MUTED,"center")
+
+
+def digitfill(c,w,h,r,data):
+    dx=(w-66)/11
+    x=lambda k:33+k*dx
+    for j,shade in enumerate((r.ACC,r.ORANGE,r.DARK)):
+        a=x(4*j)
+        b=x(4*j+3)
+        r.label(c,(a+b)/2,h-14,("Marked  0","Marked  1/2","Marked  1")[j],9.85,"Sansb",shade,"center")
+        r.line(c,a,h-24,b,h-24,shade,1)
+        for k in range(4):
+            u=x(4*j+k)
+            r.label(c,u,h-42,("1","2/3","1/3","0")[k],9.1,"Sans",shade,"center")
+            r.line(c,u,h-52,u,51,r.RULE,.75)
+            c.setFillColor(r.col(shade))
+            c.circle(u,51,3.25,fill=1,stroke=0)
+            r.label(c,u,30,str(j*4+k-3).replace("-","−"),9.4,"Sansb",shade,"center")
+    r.label(c,w/2,3,"Upper numbers give unmarked sends. Lower numbers give three times the digit.",
+            9.3,"Sans",r.MUTED,"center")
+
+
+def lastpair(c,w,h,r,data):
+    y=h-51
+    pts=[w*k for k in (.078,.273,.467,.660,.867)]
+    for left,right in zip(pts,pts[1:]):
+        r.line(c,left+15,y,right-18,y,r.ACC,1.3)
+        r.line(c,right-23,y+3,right-18,y,r.ACC,1.3)
+        r.line(c,right-23,y-3,right-18,y,r.ACC,1.3)
+    a,b=pts[0],pts[3]
+    r.label(c,(a+b)/2,h-12,"Sites with at least one outgoing comparison",9.6,"Sansb",r.ACC,"center")
+    r.line(c,a-23,h-20,b+23,h-20,r.ACC,.6)
+    r.label(c,pts[-1],h-12,"Sinks",9.6,"Sansb",r.ORANGE,"center")
+    r.line(c,pts[-1]-26,h-20,pts[-1]+26,h-20,r.ORANGE,.6)
+    for q,txt in zip(pts+pts[-1:],["1","2","…","N−2","i","p"]):
+        col=r.ACC if q<pts[-1] else r.ORANGE
+        v=y if txt!="p" else 16
+        c.setFillColor(r.col(col))
+        c.circle(q,v,13,fill=1,stroke=0)
+        r.label(c,q,v-3,txt,9.25,"Sansb","#FFFFFF","center")
+    r.line(c,pts[-1],y-17,pts[-1],33,r.ORANGE,1,[2,2])
+    r.label(c,pts[-1]+8,(y+16)/2-2,"> L",9.8,"Sansb",r.ORANGE)
+    r.label(c,5,54,"Any two sites with outgoing comparisons must be ordered.",10,
+            "Sansb",r.DARK)
+    r.label(c,5,31,"Site i extends the chain. Site p need only satisfy the",9.7,"Sans",r.INK)
+    r.label(c,5,15,"separation test against i. That final gap controls one more level.",9.7,"Sans",r.INK)
+
+
+def starttrade(c,w,h,r,data):
+    slots=(w*.42,w*.59,w*.76)
+    for x,tag in zip(slots,("Site A","Site B","Site C")):
+        r.label(c,x,h-15,tag,10.2,"Sansb",r.DARK,"center")
+    for y,head,bits,values,win in [(h-47,"Holder takes part",("1","0","0"),("−0.5","+0.5","−1"),1),
+                                  (h-93,"Holder sits out",("0","0","1"),("+0.5","+0.5","+1"),2)]:
+        r.label(c,7,y+1,head,11.0,"Sansb",r.ACC)
+        r.label(c,7,y-13,"Opening bit above score",9.0,"Sans",r.MUTED)
+        for j,x in enumerate(slots):
+            r.rect(c,x-34,y-21,68,39,r.ACC if win==j else (r.PALE if j<2 else r.WASH))
+            r.label(c,x,y+5,bits[j],9.6,"Sans","#FFFFFF" if win==j else r.MUTED,"center")
+            r.label(c,x,y-13,values[j],12.4,"Sansb","#FFFFFF" if win==j else r.DARK,"center")
+            if j==win:r.label(c,w-4,y-6,chr(65+j)+" wins",10.3,"Sansb",r.ACC,"right")
+    r.line(c,4,23,w-4,23)
+    r.label(c,slots[0]+(slots[1]-slots[0])/2,8,"Marked pair",9.6,"Sansb",r.ACC,"center")
+    r.label(c,slots[2],8,"Unmarked",9.6,"Sans",r.DARK,"center")
+
+
+def rayfan(c,w,h,r,data):
+    for m in (0,1):
+        left=(.105+.522*m)*w
+        bottom=29
+        width=min(w*.295,h-60)
+        gap=width/(1 if m else 8)
+        end=width+9
+        top=bottom+end
+        r.line(c,left,bottom,left,top,r.MUTED,.7)
+        r.line(c,left,bottom,left+end,bottom,r.MUTED,.7)
+        r.label(c,left+width/2,h-13,"Normalized counts" if m else "Raw counts",10.5,"Sansb",r.DARK,"center")
+        n=1 if m else 8
+        for p in (0,.5,1):
+            tag=format(p*n,"g")
+            r.label(c,left+width*p,bottom-14,tag,8.6,"Sans",r.MUTED,"center")
+            r.label(c,left-8,bottom+width*p-3,tag,8.6,"Sans",r.MUTED,"right")
+        for t in (1,) if m else (.75,):
+            r.line(c,left, bottom+width*t,left+width*t,bottom,r.MUTED,1.05,[3,3])
+        for j in range(5):
+            vx=left+width*j/4
+            vy=bottom+width*(1-j/4)
+            r.line(c,left,bottom,vx,vy,r.RULE,.55)
+            f=1 if m or j%2==0 else .5
+            x=left+width*j*f/4
+            y=bottom+width*(1-j/4)*f
+            if j%2:
+                r.rect(c,x-4,y-4,8,8,r.ORANGE)
+            else:
+                c.setFillColor(r.col(r.ACC))
+                c.circle(x,y,4.35,fill=1,stroke=0)
+    r.label(c,w/2-3,103,"Even",10.3,"Sansb",r.ACC,"center")
+    c.setFillColor(r.col(r.ACC))
+    c.circle(w/2-3,121,4.35,fill=1,stroke=0)
+    r.label(c,w/2-3,61,"Odd",10.3,"Sansb",r.ORANGE,"center")
+    r.rect(c,w/2-7,75,8,8,r.ORANGE)
+
+
+def routeparity(c,w,h,r,data):
+    y=[h-65,42]
+    xx=[77+(w-110)*j/3 for j in range(4)]
+    for lane in range(2):r.label(c,3,y[lane]-4,"Lane "+str(lane),10.4,"Sansb",r.DARK)
+    for j,px in enumerate(xx):
+        r.label(c,px,h-14,"Opening" if j==0 else "Level "+str(j),10.1,"Sansb",r.DARK,"center")
+        if j>0:
+            r.label(c,(px+xx[j-1])/2,h-32,("straight","crossed","crossed")[j-1],9.4,
+                    "Sansi",r.MUTED,"center")
+    who=(0,0,1,0)
+    for on in (False,True):
+        for j in range(1,4):
+            for a in range(2):
+                if (a==who[j])!=on:continue
+                b=a^int(j>=2)
+                x0,x1=xx[j-1],xx[j]
+                t=r.ACC if on else r.MUTED
+                if on and j>=2:r.line(c,x0,y[b],x1,y[a],"#FFFFFF",6)
+                r.line(c,x0,y[b],x1,y[a],t,2.4 if on else .9,None if on else [3,2])
+                ym=.22*y[b]+.78*y[a]
+                r.label(c,.22*x0+.78*x1,ym+(6 if a==0 else -12),str(j*2-1+a),
+                        9.7,"Sansb",t,"center")
+    for j,x in enumerate(xx):
+        for a in range(2):
+            c.setFillColor(r.col(r.ACC if a==who[j] else "#FFFFFF"))
+            c.setStrokeColor(r.col(r.ACC if a==who[j] else r.MUTED))
+            c.setLineWidth(1.1)
+            c.circle(x,y[a],9.1,fill=1,stroke=1)
+            r.label(c,x,y[a]-3.4,"1" if a==who[j] else "0",10,"Sansb",
+                    "#FFFFFF" if a==who[j] else r.MUTED,"center")
+    r.line(c,0,17,w,17,r.RULE,.65)
+    r.label(c,w/2,3,"Opening in lane 0     +     two crosses     =     even parity",9.2,"Sansb",r.ACC,"center")
+
+
+def tradebits(c,w,h,r,data):
+    X=lambda j: 40+(w-87)*(j-1)/7
+    Y=lambda b: 19+(h-50)*b/72
+    r.label(c,2,h-10,"log₂ of the reciprocal margin",9.4,"Sansb",r.DARK)
+    for i,t in enumerate(("Local sign","Rank lead")):
+        x=w-183+104*i
+        r.line(c,x,h-7,x+14,h-7,(r.ACC,r.ORANGE)[i],1.8,None if not i else [3,2])
+        r.label(c,x+19,h-10,t,9.2,"Sansb",(r.ACC,r.ORANGE)[i])
+    for b in (0,18,36,54,72):
+        r.label(c,23,Y(b)-3,str(b),9.3,"Sans",r.MUTED,"right")
+        r.line(c,29,Y(b),w-36,Y(b),r.RULE,.52)
+    for j in range(1,9):
+        r.label(c,X(j),4,str(j),9.25,"Sans",r.DARK,"center")
+    r.label(c,w,4,"trades",9.05,"Sansi",r.MUTED,"right")
+    for k,seq in enumerate(data["series"]):
+        t=(r.ACC,r.ORANGE)[k]
+        points=[(X(j+1)+(-2.7 if k else 2.7),Y(v)) for j,v in enumerate(seq)]
+        for (x,y),(xx,yy) in zip(points,points[1:]):
+            r.line(c,x,y,xx,yy,t,1.6,[3,2] if k else None)
+        for x,y in points:
+            if k:r.rect(c,x-2.4,y-2.4,4.8,4.8,t)
+            else:
+                c.setFillColor(r.col(t))
+                c.circle(x,y,2.7,fill=1,stroke=0)
+    r.label(c,X(7)-10,Y(60)+2,"60",9,"Sansb",r.ORANGE,"right")
+    r.label(c,X(7)+9,Y(45)-8,"45",9,"Sansb",r.ACC)
+
+
+def rampdigits(c,w,h,r,data):
+    X=lambda a:38+(w-57)*a/4.7
+    Y=lambda b:24+(h-52)*b/4.2
+    r.label(c,1,h-10,"Decoded value in units of the opening mean",9.3,"Sansb",r.DARK)
+    r.rect(c,w-162,h-10,11,7,r.PALE)
+    r.label(c,w-147,h-10,"allowed inputs",9,"Sans",r.ACC)
+    r.line(c,w-67,h-7,w-54,h-7,r.ORANGE,1.6)
+    r.label(c,w-50,h-10,"ramp",9,"Sansb",r.ORANGE)
+    for j in range(5):
+        r.rect(c,X(j),Y(0),X(j+4/7)-X(j),Y(4.2)-Y(0),r.PALE)
+    for j in range(5):
+        r.line(c,X(0),Y(j),X(4.65),Y(j),r.RULE,.47)
+        r.label(c,26,Y(j)-3,str(j),9.4,"Sans",r.MUTED,"right")
+        r.label(c,X(j),9,str(j),9.4,"Sans",r.DARK,"center")
+        last=2/3 if j<4 else .66
+        r.line(c,X(j),Y(j),X(j+last),Y(j),r.ACC,1.65)
+        if j<4:r.line(c,X(j+last),Y(j),X(j+1),Y(j+1),r.ORANGE,1.72)
+        c.setFillColor(r.col(r.ACC))
+        c.circle(X(j),Y(j),2.1,fill=1,stroke=0)
+    r.label(c,w-2,9,"R / x",9.2,"Sansi",r.MUTED,"right")
+
+
+def orders(c,w,h,r,data):
+    left,right=55,w-9
+    dh=(h-43)/8
+    X=lambda z:left+(right-left)*(float(z)+27)/30
+    Y=lambda g:h-24-dh*(g+.5)
+    r.label(c,1,h-10,"Power of ten in |C|",9.3,"Sansb",r.DARK)
+    x=w-233
+    r.rect(c,x,h-9,4.2,4.2,r.MUTED)
+    r.label(c,x+9,h-10,"Initial",9.3,"Sans",r.DARK)
+    for offset,ink,t in ((60,r.ACC,"Fitted (+)"),(146,r.ORANGE,"Fitted (−)")):
+        x0=x+offset
+        c.setFillColor(r.col(ink))
+        if ink==r.ACC:c.circle(x0,h-7,2.4,fill=1,stroke=0)
+        else:r.rect(c,x0-2.5,h-9.5,5,5,ink)
+        r.label(c,x0+7,h-10,t,9.3,"Sansb",ink)
+    for g in range(8):
+        if g%2==0:r.rect(c,0,Y(g)-dh/2,w,dh,r.PALE)
+        r.label(c,3,Y(g)-3,("Slots   " if g<4 else "Tied    ")+str(1+g%4),9.1,
+                "Sansb",r.DARK)
+    for z in range(-27,4,3):
+        x=X(z)
+        r.line(c,x,18,x,h-23,r.MUTED if not z else r.RULE, .85 if not z else .5)
+        r.label(c,x,4,str(z).replace("-","−"),9,"Sans",r.MUTED,"center")
+    for arm,seed,order,a,b,sgn,*rest in data["series"]:
+        g=4*int(arm=="tied")+order-1
+        y=Y(g)+(106.5-int(seed))*(dh-7)/11
+        r.line(c,X(a),y,X(b),y,"#C0BECF",.48)
+        r.rect(c,X(a)-1.13,y-1.13,2.26,2.26,r.MUTED)
+        if sgn==1:
+            c.setFillColor(r.col(r.ACC))
+            c.circle(X(b),y,1.4,fill=1,stroke=0)
+        else:r.rect(c,X(b)-1.52,y-1.52,3.04,3.04,r.ORANGE)
+
+
+def wins(c,w,h,r,data):
+    p=[6,12,24,48,96,192,384,768,1536]
+    names=["First","12","24","48","96","192","384","768","1,536"]
+    dx=(w-47)/9
+    x=lambda a:43+(a+.5)*dx
+    values={(a,s,n):(cnt,cols) for a,s,n,cnt,cols,*_ in data["series"]}
+    r.label(c,1,h-10,"All choices correct",9.5,"Sansb",r.DARK)
+    r.label(c,w,h-10,"Number of networks out of twelve",9.1,"Sansi",r.MUTED,"right")
+    dy=(h-48)/8
+    for k,n in enumerate(names):
+        r.label(c,x(k),h-30,n,9.2,"Sansb",r.DARK,"center")
+    shades=["#F6F6FB","#ECEAF6","#D5CFE8","#BDB4D9","#9080B8","#7561A1",r.ACC]
+    for u,(a,s) in enumerate((a,s) for a in ("slots","tied") for s in range(1,5)):
+        y=h-35-(u+.5)*dy-(7 if u>3 else 0)
+        r.label(c,0,y-3.2,("Slots  " if a=="slots" else "Tied   ")+str(s),9.2,"Sansb",r.DARK)
+        for k,n0 in enumerate(p):
+            n=max(2*s+2,n0)
+            cnt,nets=values[a,s,n]
+            g=(nets+1)//2
+            r.rect(c,x(k)-dx/2+1,y-dy/2+.85,dx-1.9,dy-1.7,shades[g])
+            ink="#FFFFFF" if nets>=7 else r.MUTED if not nets else r.DARK
+            r.label(c,x(k),y-3.3,str(nets),9.5,"Sansb" if nets else "Sans",ink,"center")
+
+
+def turncounts(c,w,h,r,data):
+    r.line(c,0,h-7,14,h-7,r.ACC,2.2)
+    r.label(c,21,h-10,"Restricted to two candidates",9.1,"Sansb",r.ACC)
+    r.line(c,w-195,h-7,w-181,h-7,r.ORANGE,2.2)
+    r.label(c,w-176,h-10,"Against all sites",9.1,"Sansb",r.DARK)
+    for panel,(name,a,b,ticks) in enumerate([("Slots 104",3000,4800,[3000,3570,4322,4800]),
+                      ("Tied 110",3160,3560,[3160,3240,3267,3444,3473,3560])]):
+        y=h-79-panel*78
+        left=89
+        x=lambda v:left+(w-left-20)*(v-a)/(b-a)
+        top=100 if panel==0 else 50
+        height=lambda v:y+46*v/top
+        r.label(c,1,y+27,name,9.6,"Sansb",r.DARK)
+        for v in [0,top//2,top]:
+            r.label(c,left-6,height(v)-2.6,str(v)+"%",8,"Sans",r.MUTED,"right")
+            r.line(c,left,height(v),x(b),height(v),"#DEDAE8",.5)
+        for k in ticks:
+            r.line(c,x(k),y-3,x(k),height(top)+3,"#DEDAE8",.55)
+            r.label(c,x(k),y-13,format(k,","),8.2,"Sans",r.MUTED,"center")
+        for kind,col in ((0,r.ACC),(1,r.ORANGE)):
+            prev=None
+            for group,l,fin,p,q,den in data["series"]:
+                if group!=panel:continue
+                low=max(l,a)
+                high=min(fin+1,b)if fin else b
+                if high<=low:continue
+                point=height((p if not kind else q)*100/den)
+                if prev is not None and prev!=point:
+                    r.line(c,x(low),prev,x(low),point,col,1.7)
+                r.line(c,x(low),point,x(high),point,col,2.0)
+                prev=point
+
+
+def gdot(c,x,y,r,fill=None,col=None,radius=8,tag=""):
+    c.setFillColor(r.col(fill or "#FFFFFF"))
+    c.setStrokeColor(r.col(col or r.ACC))
+    c.setLineWidth(1)
+    c.circle(x,y,radius,fill=1,stroke=1)
+    if tag:r.label(c,x,y-3.3,tag,9.4,"Sansb","#FFFFFF"if fill else r.DARK,"center")
+
+
+def twoopen(c,w,h,r,data):
+    lefts=(151,249,347)
+    for x,name in zip(lefts,("Opening","Trade AB","Trade CD")):
+        r.label(c,x,h-11,name,10.3,"Sansb",r.DARK,"center")
+    for i,(title,a) in enumerate((("A opens","ABB"),("C opens","CCD"))):
+        y=h-48-61*i
+        r.rect(c,0,y-26,90,51,r.WASH)
+        r.label(c,8,y+5,title,11,"Sansb",r.DARK)
+        r.label(c,8,y-11,a[-1]+" must win",9.5,"Sans",r.ACC)
+        for j,x in enumerate(lefts):
+            for k,key in enumerate("ABCD"):
+                sx=x+((k%2)*2-1)*18
+                sy=y+(1 if k<2 else -1)*12
+                color=r.ACC if key==a[j] else r.MUTED
+                gdot(c,sx,sy,r,color if key==a[j]else None,color,9,key)
+            if j:
+                start=y+(1 if j==1 else -1)*12
+                r.line(c,x-8,start,x+8,start,r.ORANGE,1.9)
+                r.label(c,x-49,y-3.5,"→",11,"Sans",r.MUTED,"center")
+        r.label(c,w-7,y-4,"B > D" if i==0 else "D > B",11,"Sansb",r.ACC,"right")
+    r.line(c,96,h-78,w,h-78,r.RULE,.65)
+
+
+def deletion(c,w,h,r,data):
+    a=58
+    span=183
+    r.label(c,4,h-12,"Nonopening rank",10.1,"Sansb",r.DARK)
+    r.label(c,4,h-26,"Highest first",9,"Sans",r.MUTED)
+    order=(a-34,a+12,a+58,a+104)
+    for i,x in enumerate(order):
+        gdot(c,x,h-54,r,r.ACC if i<2 else r.MUTED,r.ACC if i<2 else r.MUTED,12,"XYZU"[i])
+        if i<3:r.label(c,x+23,h-57,">",10,"Sansb",r.MUTED,"center")
+    r.label(c,4,56,"Forward permutation",10.1,"Sansb",r.DARK)
+    for t,s in enumerate(("X → Y → Z → X", "U → U")):
+        r.label(c,4,36-17*t,s,10.2,"Sans",r.ACC)
+    r.line(c,span+5,7,span+5,h-5)
+    centers=[221,286,359,435]
+    for x,tx in zip(centers,("Remove","Highest left","Token at","Can win?")):
+        r.label(c,x,h-21,tx,9.3,"Sansb",r.DARK,"center")
+    for j,row in enumerate((("X","Y","Y","Yes"),("Y","X","Z","No"),("Z","X","X","Yes"))):
+        y=h-43-34*j
+        r.rect(c,198,y-14,w-199,28,r.PALE if j!=1 else "#F9EFE8")
+        for i,(x,t)in enumerate(zip(centers,row)):
+            r.label(c,x,y-3.8,t,11,"Sansb"if i in (0,3)else "Sans",r.ORANGE if i==3 and j==1 else r.DARK,"center")
+
+
+def singlejoin(c,w,h,r,data):
+    r.label(c,5,h-12,"Two exchanges",10.4,"Sansb",r.DARK)
+    r.label(c,5,h-27,"i before s",9.5,"Sans",r.MUTED)
+    y=h-72
+    r.line(c,28,y,169,y,r.ACC,1.3)
+    for j,(x,key)in enumerate(((28,"X"),(99,"H"),(169,"Y"))):
+        gdot(c,x,y,r,r.ACC if j==1 else None,r.ACC,11,key)
+        r.label(c,x,y-33,("i","i, s","s")[j],10.3,"Sansb",r.DARK,"center")
+    for j,x in enumerate((64,134)):r.label(c,x,y+12,("First","Second")[j],9.4,"Sans",r.MUTED,"center")
+    r.line(c,200,7,200,h-7)
+    for x,t in zip((245,330,415),("Opener","After i","After s")):
+        r.label(c,x,h-18,t,9.8,"Sansb",r.DARK,"center")
+    for j,path in enumerate(("XHY","YYH","HXX")):
+        y=h-39-30*j
+        r.rect(c,215,y-11,w-218,23,r.PALE if j<2 else r.WASH)
+        for x,t in zip((245,330,415),path):r.label(c,x,y-4,t,10.7,"Sansb",r.DARK,"center")
+        for x in (286,372):r.label(c,x,y-3.4,"→",10.5,"Sans",r.MUTED,"center")
+
+
+def pathloss(c,w,h,r,data):
+    r.label(c,0,h-13,"Exchange order",10.5,"Sansb",r.DARK)
+    r.label(c,0,h-63,"Private marks",10.5,"Sansb",r.DARK)
+    r.label(c,0,h-99,"Final destination",10.5,"Sansb",r.DARK)
+    y=h-34
+    dx=(w-161)/3
+    x=lambda i:132+dx*i
+    for j,tx in enumerate(("2","1","3")):
+        a,b=x(j),x(j+1)
+        r.label(c,(a+b)/2,y+19,tx,10.4,"Sansb",r.ACC if j==1 else r.MUTED,"center")
+        r.line(c,a,y,b,y,r.ACC if j==1 else r.RULE,2.2)
+    for j,t in enumerate("ABCD"):
+        gdot(c,x(j),y,r,r.ACC if j in (1,2)else None,r.ACC,10.4,t)
+        r.label(c,x(j),h-63,("2","1, 2","1, 3","3")[j],10.5,"Sansb",r.DARK,"center")
+        r.rect(c,x(j)-22,h-107,44,23,r.PALE if j in (1,2)else r.WASH)
+        r.label(c,x(j),h-99,"BDAC"[j],11.4,"Sansb",r.DARK,"center")
+
+
+def projection(c,w,h,r,data):
+    r.label(c,0,h-11,"Reserved contacts",10.4,"Sansb",r.DARK)
+    r.label(c,298,h-11,"Unchanged exterior",10.4,"Sansb",r.DARK)
+    r.line(c,270,5,270,h-5,r.RULE,.6)
+    for j,y in enumerate((h-44,h-102)):
+        r.label(c,1,y-3,"Separate"if not j else "Joined",10.1,"Sansb",r.MUTED)
+        a,b,d,e=(78,148,148,220) if j else (78,128,170,220)
+        r.line(c,a,y,b,y,r.ACC,2)
+        r.line(c,d,y,e,y,r.ORANGE,2)
+        for i,x in enumerate(sorted(set((a,b,d,e)))):
+            gdot(c,x,y,r,r.ACC if x<=b else r.ORANGE,r.ACC if x<=b else r.ORANGE,5.2)
+        for x,tag,col in (((a+b)/2,"s",r.ACC),((d+e)/2,"i",r.ORANGE)):
+            r.label(c,x,y+11,tag,10.3,"Sansb",col,"center")
+        pts=[(306,y-6),(334,y+13),(353,y-12),(387,y+4),(448,y-9),(428,y+13)]
+        for l,m in [(0,1),(1,2),(1,3),(2,3),(4,5)]:r.line(c,*pts[l],*pts[m],r.MUTED,1.4)
+        for x,top in pts:gdot(c,x,top,r,None,r.MUTED,4.5)
+    r.line(c,0,h-73,w,h-73,r.RULE,.6)
+
+
+def secondchoice(c,w,h,r,data):
+    X=lambda x:36+x*(w-55)/55
+    Y=lambda y:29+(y+.9)*(h-47)/1.20
+    for a,b in ((2,14),(25,40)):
+        r.rect(c,X(a-.5),Y(-.9),X(b+.5)-X(a-.5),Y(.30)-Y(-.9),r.PALE)
+        r.label(c,(X(a)+X(b))/2,h-9,str(a)+"–"+str(b),9.8,"Sansb",r.ACC,"center")
+    for y in (-.9,-.6,-.3,0,.3):
+        r.label(c,29,Y(y)-3,f"{y:g}".replace("-","−"),8.8,"Sans",r.MUTED,"right")
+        r.line(c,X(0),Y(y),X(55),Y(y),r.DARK if y==0 else r.RULE,1 if y==0 else .45)
+    for j in range(0,56,5):
+        r.label(c,X(j),Y(-.9)-11,str(j),8.8,"Sans",r.MUTED,"center")
+    pts=data["series"]
+    for a,b in zip(pts,pts[1:]):
+        r.line(c,X(a[0]),Y(a[1]/1e9),X(b[0]),Y(b[1]/1e9),r.MUTED,.85)
+    for i,j in pts:
+        ink=r.ACC if j<0 else r.ORANGE if j>0 else r.DARK
+        gdot(c,X(i),Y(j/1e9),r,ink,ink,1.25)
+    r.label(c,X(27),2.7,"Calendar dates remaining",9.6,"Sansb",r.DARK,"center")
+
+
+def gainpeak(c,w,h,r,data):
+    X=lambda t:38+(w-51)*t/6
+    Y=lambda z:30+(h-46)*z/.14
+    for y in [0,.04,.08,.12]:
+        r.line(c,X(0),Y(y),X(6),Y(y),r.RULE,.6)
+        r.label(c,32,Y(y)-3,f"{y:.2f}",8.8,"Sans",r.MUTED,"right")
+    for i in range(7):
+        r.label(c,X(i),Y(0)-13,str(i),9.1,"Sans",r.MUTED,"center")
+    top=2.2442957494
+    r.line(c,X(top),Y(0),X(top),Y(.12838173655),r.ORANGE,1)
+    for (t,u),(t1,v) in zip(data["series"],data["series"][1:]):
+        r.line(c,X(t/20),Y(u/1e9),X(t1/20),Y(v/1e9),r.ACC,2.0)
+    gdot(c,X(top),Y(.12838173655),r,r.ORANGE,r.ORANGE,2.5)
+    r.label(c,X(top)+9,Y(.12838173655)+4,"0.12838 at 2.24430",9.5,"Sansb",r.ORANGE)
+    r.label(c,X(3),1,"Scaled horizon",9.7,"Sansb",r.DARK,"center")
+
+
+def lattice(c,w,h,r,data):
+    X=lambda t:38+(w-52)*t/3
+    Y=lambda z:h-24+(h-44)*z/.8
+    for y in (0,-.2,-.4,-.6,-.8):
+        r.line(c,X(0),Y(y),X(3),Y(y),r.RULE,.6)
+        r.label(c,31,Y(y)-3,f"{y:g}".replace("-","−"),8.5,"Sans",r.MUTED,"right")
+    for i in range(4):
+        r.line(c,X(i),Y(0),X(i),Y(-.8),r.RULE,.65)
+        r.label(c,X(i),Y(-.8)-13,format(512*(2**i),","),9,"Sans",r.DARK,"center")
+    for (x,tag,clr) in [(42,"Exact",r.ORANGE),(123,"Equation 14",r.ACC)]:
+        if x<80:gdot(c,x+8,h-8,r,clr,clr,2.0)
+        else:r.line(c,x,h-8,x+16,h-8,r.ACC,1.7)
+        r.label(c,x+21,h-11,tag,9.1,"Sansb",clr)
+    r.label(c,w-5,h-11,"Horizon on a logarithmic scale",9.2,"Sans",r.MUTED,"right")
+    pts=data["series"]
+    for a,b in zip(pts,pts[1:]):
+        r.line(c,X(a[1]/1e7),Y(a[2]/1e7),X(b[1]/1e7),Y(b[2]/1e7),r.ACC,1.5)
+    for _,t,u,v in pts:gdot(c,X(t/1e7),Y(v/1e7),r,r.ORANGE,r.ORANGE,1.45)
+
+
+def switchpanel(c,w,h,r,data):
+    left=69
+    s=(w-left-8)/12
+    for a,title in enumerate(("Opening","First trade","Second trade")):
+        x=left+s*4*a
+        r.label(c,x+2*s,h-12,title,10.4,"Sansb",r.DARK,"center")
+        r.line(c,x+2,h-17,x+4*s-2,h-17,r.RULE,.75)
+    for i,l in enumerate(("Tick","A","B","C","Score")):
+        r.label(c,left-12,h-31-18*i,l,10.2,"Sansb",r.DARK,"right")
+    for t in range(12):
+        x=left+s*(t+.5)
+        blank=t%4==3
+        if t==5:r.rect(c,x-s*.47,h-111,s*.94,91,r.PALE)
+        r.label(c,x,h-31,str(t),9.7,"Sansb" if t==5 else "Sans",r.ACC if t==5 else r.MUTED,"center")
+        for k,z in enumerate(("A","BC","AB")[t//4] if not blank else ""):
+            y=h-46-18*"ABC".index(z)
+            ink=r.ACC if t==5 else r.DARK if t<4 else r.MUTED
+            if t<4:gdot(c,x,y,r,ink,ink,4)
+            else:r.rect(c,x-4,y-4,8,8,ink)
+        if blank:
+            r.line(c,x,h-40,x,h-89,r.RULE,.85)
+            c.setFillColor(r.col(r.DARK))
+            p=c.beginPath()
+            p.moveTo(x,h-95)
+            for i,j in ((5,-100),(0,-105),(-5,-100)):p.lineTo(x+i,h+j)
+            p.close()
+            c.drawPath(p,stroke=0,fill=1)
+    r.line(c,left,h-114,w-6,h-114,r.RULE,.55)
+
+
+def tiderates(c,w,h,r,data):
+    import math
+    s=data["series"]
+    colours=(r.MUTED,r.ACC,r.ORANGE)
+    for j,mode in enumerate(("Slots","Tied")):
+        x0=32+j*w/2
+        base=44
+        X=lambda x:x0+(math.log2(x/6)/8)*(w/2-46)
+        Y=lambda y:base+(y-.5)*2*(h-base-23)
+        r.label(c,x0,h-12,mode,10.95,"Sansb",r.DARK)
+        for y in (.5,.6,.7,.8,.9,1.):
+            r.line(c,X(6),Y(y),X(1536),Y(y),r.RULE,.5)
+            r.label(c,x0-5,Y(y)-3,str(round(100*y)),9.15,"Sans",r.MUTED,"right")
+        for x in [6,12,24,48,96,192,384,768,1536]:
+            r.label(c,X(x),base-12,str(x),8.15,"Sans",r.MUTED,"center")
+        for k,ink in enumerate(colours):
+            xx=[(X(p[0]),Y(p[1+3*j+k]/10**8)) for p in s]
+            for a,b in zip(xx,xx[1:]):r.line(c,*a,*b,ink,.96 if not k else 1.45)
+            for a,b in xx:
+                if k==1:gdot(c,a,b,r,"#FFFFFF",ink,1.69)
+                else:r.rect(c,a-1.52,b-1.52,3.04,3.04,ink)
+    for x,ink,l in zip((64,182,302),colours,("Equal types","All labeled trials","Among movers")):
+        r.line(c,x,11,x+19,11,ink,1.58)
+        r.label(c,x+24,8,l,9.45,"Sansb",ink)
+
+
+def dosage(c,w,h,r,data):
+    ll=[(r.ACC,"First",0),(r.ORANGE,"Twelve",1),(r.DARK,"Fourteen",2)]
+    ys=lambda v: 31+(h-62)*v/36
+    for j,tag in enumerate(["Slots","Tied"]):
+        cx=w*(.25+.5*j)
+        axis=lambda v:cx-94+188*v/8
+        x0,x1=axis(0),axis(8)
+        for v in (0,6,12,18,24,30,36):
+            r.line(c,x0,ys(v),x1,ys(v),r.RULE,.65)
+            r.label(c,x0-6,ys(v)-2.7,str(v),8.3,"Sans",r.MUTED,"right")
+        r.label(c,x0, h-12,tag,10.3,"Sansb",r.DARK)
+        for k in range(9):
+            r.label(c,axis(k),18,str(k),8.2,"Sans",r.MUTED,"center")
+        r.label(c,cx,2.2,"Strength in eighths",9.25,"Sansb",r.DARK,"center")
+        data0=data["series"]
+        for col,name,k in ll[::-1]:
+            i=1+3*j+k
+            for a,b in zip(data0,data0[1:]):
+                r.line(c,axis(a[0]),ys(a[i]),axis(b[0]),ys(b[i]),col,1.3)
+            for t in data0:
+                gdot(c,axis(t[0]),ys(t[i]),r, col if k!=1 else "#FFFFFF",col,1.42+.65*k)
+        for color,s,k in ll:
+            x=x0+45+45*k
+            r.line(c,x,h-9,x+8,h-9,color,1.32)
+            gdot(c,x+4,h-9,r,color if k!=1 else "#FFFFFF",color,1.42+.65*k)
+            r.label(c,x+11,h-12,s,8.33,"Sans",color)
+
+
+def sceneexchange(c,w,h,r,data):
+    labs=["Opening","1   A × B","2   C × D","3   B × D"]
+    Y=lambda i:h-39-i*26
+    X=lambda j:51+j*(w-202)/3
+    for i,s in enumerate("ABCD"):
+        r.label(c,5,Y(i)-3,s,10.5,"Sansb",r.DARK)
+        r.line(c,23,Y(i),X(3)+20,Y(i),r.RULE,.7)
+    for j,s in enumerate(labs):
+        x=X(j)
+        r.label(c,x,h-13,s,10.1,"Sansb",r.ACC if j==3 else r.DARK,"center")
+        if j:
+            z,p=[(0,1),(2,3),(1,3)][j-1]
+            r.line(c,x,Y(z),x,Y(p),r.MUTED,1.75)
+            r.line(c,X(j-1),Y([0,1,1][j-1]),x,Y([1,1,3][j-1]),r.ACC,2.2)
+    for j,active in enumerate(["","AB","CD","BD"]):
+        for i,s in enumerate("ABCD"):
+            on=i==[0,1,1,3][j]
+            gdot(c,X(j),Y(i),r,r.ACC if on else None,
+                 r.ACC if on else r.DARK if s in active else r.RULE,8 if s in active or on else 4,
+                 "1" if on else "0" if s in active else "")
+    x=X(3)+52
+    r.rect(c,x,37,w-x-1,h-38,r.PALE)
+    r.label(c,x+10,h-16,"At site D",10.2,"Sansb",r.ACC)
+    for j,s in enumerate(("Prior word   01","Pair sum      3","Own value    2","Other value  1")):
+        r.label(c,x+10,h-40-j*19,s,9.6,"Sans",r.DARK)
+    gdot(c,38,13,r,r.ACC,r.ACC,5)
+    r.label(c,50,9.5,"Holder",9.45,"Sansb",r.DARK)
+    gdot(c,133,13,r,None,r.DARK,5)
+    r.label(c,145,9.5,"Marked and empty",9.45,"Sansb",r.DARK)
+    r.line(c,277,13,292,13,r.ACC,2.2)
+    r.label(c,298,9.5,"Token path",9.45,"Sansb",r.DARK)
+
+
+def icurves(c,w,h,r,data,mode):
+    from fractions import Fraction as Q
+    from math import log2
+    k=mode=="cost"
+    names=("m = 1","m = 2","m = 3","m = 6") if k else ("Half","Linear","Limit","Excess")
+    colours=(r.ACC,r.ORANGE,r.DARK,"#6F528A")
+    lines=data["series"] if k else list(zip(*data["series"]))
+    x=lambda i:45+i*(w-66)/12
+    y=lambda v:h-31-v*(h-61)/(14 if k else 36)
+    for v in range(0,15 if k else 37,2 if k else 6):
+        r.label(c,35,y(v)-3,"1" if not v else "2^−"+str(v),9.2,"Sans",r.MUTED,"right")
+        r.line(c,x(0),y(v),x(12),y(v),r.RULE,.59)
+    for i in range(13):
+        r.label(c,x(i),16,str(i) if k else str(i+3),9.2,"Sans",r.MUTED,"center")
+    r.label(c,(x(0)+x(12))/2,2, "Number of previous trades" if k else
+            "Population exponent    log₂ n",9.2,"Sansb",r.DARK,"center")
+    for j,col in enumerate(colours):
+        a=74+j*87
+        r.line(c,a,h-9,a+20,h-9,col,1.5)
+        r.label(c,a+25,h-12,names[j],9.5,"Sansb",col)
+        pts=[(x(i),y(-log2(float(Q(s)))))for i,s in enumerate(lines[j])]
+        for p,q in zip(pts,pts[1:]):r.line(c,*p,*q,col,1.38)
+        for cx,cy in [*pts,(a+10,h-9)]:
+            if j%2:gdot(c,cx,cy,r,"#FFFFFF" if j==1 else col,col,2)
+            else:r.rect(c,cx-1.85,cy-1.85,3.7,3.7,col)
+
+
+def costcurve(c,w,h,r,data):
+    icurves(c,w,h,r,data,"cost")
+
+
+def rate(c,w,h,r,data):
+    icurves(c,w,h,r,data,"rate")
+
+
+def gridregion(c,w,h,r,data):
+    s=data["series"]
+    codes={"No":r.WASH,"Open":"#F5E0C5","Yes":r.ACC}
+    dx=(w-65)/len(s)
+    dy=(h-54)/14
+    for k,v in enumerate(s):
+        x=54+k*dx
+        r.label(c,x+dx/2,h-34,str(k),8.1,"Sans",r.MUTED,"center")
+        for m,t in enumerate(v):
+            y=h-38-dy*(m+1)
+            r.rect(c,x+.55,y+.55,dx-1.1,dy-1.1,codes[t])
+            if t=="Open":gdot(c,x+dx/2,y+dy/2,r,r.ORANGE,r.ORANGE,1.15)
+            if not k:r.label(c,x-6,y+dy/2-3,str(m+1),8.7,"Sans",r.MUTED,"right")
+    r.label(c,4,h-34,"m / k",9.15,"Sansb",r.DARK)
+    for a,q in enumerate(["Yes","No","Open"]):
+        x=74+a*113
+        r.rect(c,x,h-14,15,10,codes[q])
+        if q=="Open":gdot(c,x+7.5,h-9,r,r.ORANGE,r.ORANGE,1.35)
+        r.label(c,x+20,h-12,("Attained","Impossible","Open")[a],9.55,"Sansb",r.DARK)
+    r.label(c,w/2,1,"Rows are channels m. Columns are preceding trades k.",9.1,"Sans",r.DARK,"center")
+
+
+def stages(c,w,h,r,data):
+    r.label(c,3,h-13,"Common prefix",10.4,"Sansb",r.DARK)
+    xs=(90,154,218)
+    for j,label in enumerate(("1","2","3")):r.label(c,xs[j],h-29,label,9.8,"Sansb",r.MUTED,"center")
+    y=lambda t:h-47-29*t
+    for i,(name,s) in enumerate(zip(["U","V","J"],["111","001","000"])):
+        r.label(c,5,y(i)-3,name,10.4,"Sansb",r.DARK)
+        for j,bit in enumerate(s):
+            active=j==1
+            colour=r.ORANGE if active else r.ACC
+            gdot(c,xs[j],y(i),r,colour if bit=="1" else None,colour,9,bit)
+    r.line(c,xs[2],y(0)-9,xs[2],y(1)+9,r.ACC,1.6)
+    r.label(c,4,15,"At date 2 the opener trades with U.",9.5,"Sansb",r.ORANGE)
+    r.line(c,249,7,249,h-5,r.RULE,.7)
+    r.label(c,268,h-13,"Last trade",10.4,"Sansb",r.DARK)
+    for j,s in enumerate(("U with J","V with J")):
+        r.rect(c,268,y(j)-13,w-274,26,r.WASH if not j else r.PALE)
+        r.label(c,278,y(j)-3.4,s,9.8,"Sansb",r.DARK)
+        r.label(c,w-17,y(j)-3.4,"J gets "+str(j),9.8,"Sansb",r.ACC,"right")
+    r.label(c,267,31,"Same local input at J.",9.5,"Sans",r.MUTED)
+    r.label(c,267,15,"Opposite required signs.",9.5,"Sansb",r.DARK)
+
+
+def ibox(c,w,h,r,data):
+    for j in range(2):
+        x=w*(.25+.5*j)-50
+        y=21
+        r.label(c,x+50,h-12,("Four boxes","Nine centers")[j],10.4,"Sansb",r.DARK,"center")
+        for a in [0,1]:
+            for b in [0,1]:
+                r.rect(c,x+a*50,y+b*50,50,50,r.WASH if a!=b else r.PALE)
+        for i in (0,50,100):
+            r.line(c,x+i,y,x+i,y+100,r.RULE,.75)
+            r.line(c,x,y+i,x+100,y+i,r.RULE,.75)
+            r.label(c,x+i,5,("0","½","1")[i//50],9.4,"Sans",r.MUTED,"center")
+            r.label(c,x-9,y+i-3,("0","½","1")[i//50],9.4,"Sans",r.MUTED,"right")
+        if j==0:
+            pts=[(8,72),(31,91),(14,8),(82,46),(57,71)]
+            r.line(c,x+8,y+72,x+31,y+91,r.ORANGE,1.38)
+        else:pts=[(a,b) for a in (0,50,100)for b in (0,50,100)]
+        for d,(a,b) in enumerate(pts):
+            ink=r.ORANGE if not j and d<2 else r.ACC
+            gdot(c,x+a,y+b,r,ink,ink,3.2)
+    r.line(c,w/2,8,w/2,h-8,r.RULE,.5)
+
+
+def isteps(c,w,h,r,data):
+    x=lambda j:169+(w-193)*j/5
+    for j,s in enumerate(("Open","1","2","3","4","5")):
+        r.label(c,x(j),h-13,s,9.8,"Sansb",r.DARK,"center")
+    r.line(c,0,h-19,w,h-19,r.RULE,.55)
+    for i,(name,word) in enumerate([("Opener flags","–01011"),("Retained record",""),
+                       ("Other site flags","–01000"),("Its record","")]):
+        y=h-33-i*28
+        if i==1:word=["S","S","00","000","0001","00011"]
+        if i==3:word=["–","0","01","010","0100","01000"]
+        r.label(c,2,y,name,10.2,"Sansb" if i%2 else "Sans",r.DARK)
+        if i==2:r.line(c,0,y+17,w,y+17,r.RULE,.55)
+        for j,s in enumerate(word):
+            if j==2:
+                r.rect(c,x(j)-20,y-5,40,18,r.PALE)
+            r.label(c,x(j),y,s,9.7,"Sansb" if j==2 else "Sans",
+                    r.ACC if j==2 else r.DARK,"center")
+
+
+def iray(c,w,h,r,data):
+    for j,s in enumerate(("Both shift to one side","Both clear the dividing line")):
+        cy=h-44-j*69
+        a=w/2
+        r.label(c,3,cy+24,s,10.3,"Sansb",r.DARK)
+        r.line(c,5,cy,w-5,cy,r.RULE,.74)
+        b=a+9 if not j else a-9
+        d=a+20 if not j else a+9
+        for x0,x1,col in [(b-141,b,r.ACC),(d,d+141,r.ORANGE)]:
+            r.line(c,x0,cy,x1,cy,col,4.4)
+            gdot(c,x0,cy,r,col,col,3.45)
+            gdot(c,x1,cy,r,col,col,3.45)
+        r.line(c,a,cy-7,a,cy+13,r.DARK,1.24)
+        r.label(c,a,cy-19,"r(x)",9.65,"Sansb",r.DARK,"center")
+        r.label(c,w-2,cy+24,("Fails","Permitted")[j],10.1,"Sansb",
+                r.ORANGE if not j else r.ACC,"right")
+
+
+def twocharge(c,w,h,r,data):
+    xs=lambda x:34+(x-2)*(w-55)/16
+    ys=lambda y:30+y*(h-61)/36
+    for b in range(0,37,6):
+        r.line(c,xs(2),ys(b),xs(18),ys(b),r.RULE,.56)
+        r.label(c,xs(2)-8,ys(b)-3,str(b),9.2,"Sans",r.MUTED,"right")
+    for v in range(2,19):
+        r.label(c,xs(v),16,str(v),9.15,"Sans",r.MUTED,"center")
+    r.label(c,w/2,2,"Alphabet size q",9.55,"Sansb",r.DARK,"center")
+    pts=data["series"]
+    for j,col in enumerate((r.MUTED,r.ACC)):
+        for left,right in zip(pts,pts[1:]):
+            r.line(c,xs(left[0]),ys(left[1+j]),xs(right[0]),ys(right[1+j]),col,1.55)
+    for q,a,b,flag in pts:
+        gdot(c,xs(q),ys(b),r,r.ACC if flag else "#FFFFFF",r.ACC,3.1)
+    for j,(a,s) in enumerate([(54,"Record count"),(179,"Attained"),(287,"Supremum only")]):
+        if j:gdot(c,a,h-11,r,r.ACC if j==1 else "#FFFFFF",r.ACC,3.1)
+        else:r.line(c,a-8,h-11,a+5,h-11,r.MUTED,1.52)
+        r.label(c,a+11,h-14,s,9.45,"Sansb",r.DARK)
+
+
+def quads(c,w,h,r,data):
+    from fractions import Fraction as Q
+    a,b=98,w-19
+    T=lambda v:a+(b-a)*float(Q(v))/4
+    for j,lab in enumerate(("Original","Adjusted")):
+        y=h-28-j*83
+        r.label(c,0,y-3,lab,10.4,"Sansb",r.DARK)
+        pts=data["series"]
+        for i,(u,v) in enumerate(pts):
+            x=T((u,v)[j])
+            if not j:r.line(c,x,y,T(v),y-83,r.RULE,.9)
+            if i<4:
+                target=T(pts[i+1][j])
+                col=r.ORANGE if i==1 and j else r.ACC if j else r.MUTED
+                r.line(c,x,y,target,y,col,1.95)
+                r.label(c,(x+target)/2,y+12 if j else y-19,
+                        ("0.85" if i==1 else "1.05") if j else "1",
+                        9.45,"Sansb",col,"center")
+            r.label(c,x,y-20 if j else y+12,(u,v)[j],9.6,"Sansb",r.DARK,"center")
+        for pair in pts:gdot(c,T(pair[j]),y,r,"#FFFFFF",r.DARK,3.4)
+
+
+def ichain(c,w,h,r,data):
+    X=lambda j:60+j*24
+    Y=lambda i:h-37-i*20
+    for i in range(5):
+        r.label(c,61,Y(i)-3,str(i+1),9.4,"Sansb",r.DARK,"right")
+        for j in range(i+1,6):
+            if not i:r.label(c,X(j),h-15,str(j+1),9.4,"Sansb",r.DARK,"center")
+            color=r.ACC if i==0 or j==5 else r.RULE
+            if i==0 and j>1:r.line(c,X(j-1),Y(i),X(j),Y(i),r.ACC,1.68)
+            if j==5 and i:r.line(c,X(j),Y(i-1),X(j),Y(i),r.ACC,1.68)
+            gdot(c,X(j),Y(i),r,color,color,4.5 if color==r.ACC else 2.7)
+    r.label(c,59,h-15,"i / j",9.5,"Sansb",r.DARK,"right")
+    r.line(c,225,12,225,h-12,r.RULE,.55)
+    r.label(c,253,h-20,"Six unprotected points",10.6,"Sansb",r.DARK)
+    for j,s in enumerate(("5 sums in the top row","4 more in the last column","9 selected sums","13 protected sums")):
+        r.label(c,253,h-48-j*22,s,10.35,"Sansb" if j>=2 else "Sans",
+                r.ACC if j>=2 else r.MUTED)
+
+
+def recoveryband(c,w,h,r,data):
+    """Range and median of displayed target-balanced percentages in the primary table."""
+    source=data["series"]
+    left,right=160,w-92
+    X=lambda a:left+a*(right-left)/100
+    for t in (0,25,50,75,100):
+        r.line(c,X(t),15,X(t),h-6,r.RULE,.48)
+        r.label(c,X(t),2,str(t),9,"Sans",r.MUTED,"center")
+    for j,(name,k,color) in enumerate((("Taught   /   weight decay",1,r.ACC),
+                                   ("Taught   /   zero decay",2,r.BLUE),
+                                   ("Taught   /   random split",4,r.MUTED),
+                                   ("Untaught   /   weight decay",6,r.ORANGE))):
+        y=h-14-j*((h-38)/3)
+        arr=sorted(float(row[k]) for row in source)
+        r.label(c,1,y-3,name,9.85,"Sansb" if j==0 else "Sans",color)
+        r.line(c,left,y,right,y,r.RULE,.35)
+        r.line(c,X(arr[0]),y,X(arr[-1]),y,color,2.25)
+        for v in (arr[0],arr[-1]):
+            r.line(c,X(v),y-3.4,X(v),y+3.4,color,1.2)
+        gdot(c,X(arr[4]),y,r,"#FFFFFF",color,2.65)
+        r.label(c,w-2,y-3,("%.2f–%.2f%%"%(arr[0],arr[-1])),
+                9.8,"Sansb",color,"right")
+
+
+def tagnine(c,w,h,r,data):
+    from fractions import Fraction as Q
+    for t,table in enumerate(data["series"]):
+        center=(t+.5)*w/3
+        unit=min((h-55)/2,w/6-24)
+        floor=19
+        r.label(c,center,h-12,"Mode  "+str(t),10.25,"Sansb",r.DARK,"center")
+        for i in (0,1,2):
+            x=center+(i-1)*unit
+            y=floor+i*unit
+            r.line(c,x,floor,x,floor+2*unit,r.RULE,.48)
+            r.line(c,center-unit,y,center+unit,y,r.RULE,.48)
+            r.label(c,x,floor-18,str(i),8.5,"Sans",r.MUTED,"center")
+            if not t:r.label(c,center-unit-13,y-3,str(i),8.5,"Sans",r.MUTED,"right")
+        for j,(left,up) in enumerate(table):
+            x=center+(float(Q(left))-1)*unit
+            y=floor+float(Q(up))*unit
+            color=r.ACC
+            gdot(c,x,y,r,r.ORANGE if j==8 else color,r.ORANGE if j==8 else color,8,"S" if j==8 else str(j))
+
+
+def sevenhole(c,w,h,r,data):
+    from fractions import Fraction as Q
+    X=lambda a:75+(w-92)*float(a)/6
+    for i in range(7):
+        r.label(c,X(i),h-12,str(i),9.25,"Sans",r.MUTED,"center")
+        r.line(c,X(i),h-19,X(i),8,r.RULE,.55)
+    for i,values in enumerate(data["series"]):
+        hole=i+4
+        y=h-36-i*(h-54)/2
+        r.label(c,1,y-3.4,"Omit  "+str(hole),10.05,"Sansb",r.DARK)
+        r.line(c,X(0),y,X(6),y,r.RULE,.56)
+        for a,b in values:
+            x1,x2=X(int(a)),X(Q(b))
+            co=r.BLUE if int(a)>hole else r.ACC
+            r.line(c,x1,y,x2,y,co,2.28)
+            gdot(c,x2,y,r,co,co,8,str(a))
+        for s in (-1,1):
+            x=X(hole)
+            r.line(c,x-3,y-3*s,x+3,y+3*s,r.ORANGE,1.5)
+
+
+def sevencap(c,w,h,r,data):
+    from math import log2
+    best={}
+    for m,k,b,n,covered in data["series"]:
+        best[int(m)]=(int(b),int(n),int(covered))
+    X=lambda m:56+(w-70)*(m-3)/37
+    Y=lambda t:26+(h-48)*(t+.4)/1.4
+    r.label(c,3,h-10,"Excess, bits",9.55,"Sansb",r.DARK)
+    for lab in ("−0.4","−0.2","0","0.2","0.4","0.6","0.8","1"):
+        t=float(lab.replace("−","-"))
+        r.label(c,43,Y(t)-3,lab,8.65,"Sans",r.MUTED,"right")
+        r.line(c,49,Y(t),w-7,Y(t),r.MUTED if t==0 else r.RULE,1 if t==0 else .4)
+    for m,(b,n,a) in sorted(best.items()):
+        x=X(m)
+        y=Y(log2(b/n))
+        co=r.ACC if a else r.ORANGE
+        if a:
+            r.line(c,x,Y(0),x,y,co,1.35)
+            gdot(c,x,y,r,co,co,2.25)
+        else:
+            r.line(c,x,Y(0),x,y,co,1.4)
+            r.rect(c,x-3,y-3,6,6,co)
+        if m in (3,5,10,15,20,25,31,36,40):
+            r.label(c,x,12,str(m),8.7,"Sansb" if not a else "Sans",co if not a else r.MUTED,"center")
+    r.label(c,w/2,0,"Number of channels",9.1,"Sans",r.DARK,"center")
+
+
+def tietwo(c,w,h,r,data):
+    base=20
+    top=h-21
+    for k, title in enumerate(("Words at or above the threshold","Effective size   exp H")):
+        x0=23+k*238
+        x1=x0+195
+        X=lambda a:x0+195*(a-.14)/.22
+        Y=lambda y:base+(top-base)*((y/6) if not k else (y-4)/10)
+        r.label(c,x0-4,h-10,title,10,"Sansb",r.DARK)
+        for z in ((1,3,5) if not k else (6,9,12)):
+            r.label(c,x0-5,Y(z)-3,str(z),8.7,"Sans",r.MUTED,"right")
+            r.line(c,x0,Y(z),x1,Y(z),r.RULE,.5)
+        r.line(c,x0,base,x1,base,r.MUTED,.7)
+        for x in (.15,.2,.25,.3,.35):
+            r.label(c,X(x),base-13,format(x,".2f"),8.9,"Sansb" if x==.25 else "Sans",r.ORANGE if x==.25 else r.MUTED,"center")
+        r.line(c,X(.25),base,X(.25),top,r.ORANGE,.75,[2,2])
+        if not k:
+            for a,b,v in ((.14,.25,1),(.25,.36,5)):
+                r.line(c,X(a),Y(v),X(b),Y(v),r.ACC,1.9)
+            gdot(c,X(.25),Y(1),r,None,r.ACC,2.9)
+            gdot(c,X(.25),Y(5),r,r.ACC,r.ACC,2.9)
+        else:
+            pts=[(X(float(a)),Y(float(b))) for a,b in data["series"]]
+            for (x,y),(s,t) in zip(pts,pts[1:]):
+                r.line(c,x,y,s,t,r.ACC,1.72)
+            gdot(c,X(.25),Y(256/27),r,r.ACC,r.ACC,2.7)
+
+
+def plaw(c,w,h,r,data):
+    for k, (lam,probs) in enumerate(data["series"],1):
+        lo=(k-1)*157+1
+        r.label(c,lo,h-11,f"k = {k}",10.35,"Sansb",r.DARK)
+        r.label(c,lo+142,h-11,"mean  "+str(lam)[:5],9.15,"Sans",r.MUTED,"right")
+        X=lambda j:lo+8+(j+3)*15.8
+        r.rect(c,X(-1)+1.5,19,12.8,h-42,r.WASH)
+        r.line(c,lo,19,lo+142,19,r.MUTED,.7)
+        for i,val in enumerate(probs):
+            j=i-k
+            if j>5:continue
+            x=X(j)
+            color=r.ACC if j<0 else r.ORANGE
+            top=19+(h-42)*float(val)*1.9
+            r.line(c,x,19,x,top,color,1.35)
+            gdot(c,x,top,r,color,color,2.35)
+        for j in (-3,-1,0,2,5):
+            r.label(c,X(j),6,str(j).replace("-","−"),8.8,"Sans",r.MUTED,"center")
+        if k<3:r.line(c,lo+149,6,lo+149,h-7,r.RULE,.6)
+
+
+def costtypes(c,w,h,r,data):
+    X=lambda t:97+(w-114)*t/3
+    for x in (1,1.5,2,3):
+        r.label(c,X(x),h-9,{1:"H",1.5:"K/2",2:"K − H",3:"K"}[x],9.55,"Sansb",r.DARK,"center")
+        r.line(c,X(x),5,X(x),h-16,r.RULE,.5)
+    for j,(s,p,passed) in enumerate(data["series"]):
+        y=h-26-j*(h-33)/3
+        r.label(c,1,y-3,("H + H","H + K/2","H + (K − H)","K/2 + K/2")[j],9.55,"Sans",r.DARK)
+        r.line(c,X(0),y,X(s),y,r.ACC,3.6)
+        r.line(c,X(s),y,X(s+p),y,(r.BLUE if passed else r.ORANGE),3.6)
+        gdot(c,X(s),y,r,"#FFFFFF",r.ACC,2.3)
+        if passed:r.label(c,X(s+p)+6,y-3,"passes",9.2,"Sansb",r.BLUE)
+        else:
+            gdot(c,X(s+p),y,r,"#FFFFFF",r.ORANGE,2.45)
+            r.label(c,X(3)-7,y+2.8,"tie",8.7,"Sansb",r.ORANGE,"right")
+
+
+def phaseplot(c,w,h,r,data):
+    t0=23
+    A,B,S,X,Y=map(float,data["series"])
+    for j in (0,1):
+        x1=31+239*j
+        x2=x1+181
+        u0=.32 if j else 0
+        u1=.68 if j else 1
+        v0=.84 if j else 0
+        v1=1.
+        ux=lambda t:x1+(x2-x1)*(t-v0)/(v1-v0)
+        uy=lambda u:t0+(h-t0-25)*(u-u0)/(u1-u0)
+        r.label(c,x1,h-10,("All logarithmic phases","Third-family region, enlarged")[j],10,"Sansb",r.DARK)
+        def field(pts,color):
+            path=c.beginPath()
+            for i,(t,u) in enumerate(pts):
+                (path.lineTo if i else path.moveTo)(ux(t),uy(u))
+            path.close()
+            c.setFillColor(r.col(color)); c.drawPath(path,stroke=0,fill=1)
+        r.rect(c,x1,t0,x2-x1,h-t0-25,r.PALE)
+        ycut=v0-A if j else 0
+        field([(A+ycut,u0),(1,u0),(1,1-A),(A+ycut,ycut)] if not j else
+              [(A+u0,u0),(1,u0),(1,1-A)],"#C7D9EB")
+        field([(A+ycut,u1),(1,u1),(1,A),(A+ycut,1-ycut)] if not j else
+              [(A+1-u1,u1),(1,u1),(1,A)],"#C7D9EB")
+        lower=lambda v:max(B-v/2,S/2+v/4)
+        upper=lambda v:min(v-B/2,(1+v-S)/3)
+        corners=[(B,B/2),(X,lower(X)),(1,lower(1)),(1,upper(1)),(Y,upper(Y))]
+        field(corners,"#E7A579")
+        for (t,u),(p,q) in zip(corners,corners[1:]+corners[:1]):
+            r.line(c,ux(t),uy(u),ux(p),uy(q),r.ORANGE,.83)
+        ticks=(.84,.88,.92,.96,1.) if j else (0,.25,.50,.75,1.)
+        for t in ticks:
+            r.line(c,ux(t),t0,ux(t),t0-2,r.MUTED,.6)
+            r.label(c,ux(t),t0-13,f"{t:.2f}",8.4,"Sans",r.MUTED,"center")
+        for u in ((.32,.41,.50,.59,.68) if j else (0,.25,.50,.75,1.)):
+            r.label(c,x1-6,uy(u)-3,f"{u:.2f}",8.5,"Sans",r.MUTED,"right")
+        r.line(c,x1,t0,x1,uy(u1),r.MUTED,.72)
+        r.line(c,x1,t0,x2,t0,r.MUTED,.72)
+        for name,t,u,color in [("One",.864 if j else .31,.5,r.ACC),
+                               ("Two",.97 if j else .85,.65 if j else .113,r.BLUE)]:
+            r.label(c,ux(t),uy(u)-3,name,10,"Sansb",color,"center")
+        if j:
+            r.label(c,ux(.963),uy(.477)-3,"Three",10.4,"Sansb","#612F1B","center")
+            gdot(c,ux(Y),uy(1+A-Y),r,"#FFFFFF","#3E2B1D",2.7)
+        r.label(c,x1-21,h-23,"u",9.85,"Sansi",r.DARK)
+        r.label(c,x2+10,t0-1,"t",9.85,"Sansi",r.DARK)
+
+
+def switchplot(c,w,h,r,data):
+    xmin=26
+    xmax=w-13
+    X=lambda j:xmin+(j-5)*(xmax-xmin)/15
+    Y=lambda a:20+(a+1)*(h-37)/17
+    for a in range(0,16,3):
+        yy=Y(a)
+        r.line(c,xmin,yy,xmax,yy,r.RULE,.6)
+        r.label(c,xmin-7,yy-3,str(a),9,"Sans",r.MUTED,"right")
+    r.label(c,0,h-10,"Length less (e/2) M",9.75,"Sansb",r.DARK)
+    r.line(c,xmin,20,xmax,20,r.MUTED,.7)
+    prev=None
+    for j,lo,hi,trend in data["series"]:
+        xx=X(j)
+        yb,yt,yy=map(lambda a:Y(float(a)),(lo,hi,trend))
+        if prev:
+            r.line(c,*prev,xx,yy,r.ORANGE,1.05)
+        prev=(xx,yy)
+        r.line(c,xx,yb,xx,yt,r.ACC,1.55)
+        for u in (yb,yt):
+            r.line(c,xx-2.75,u,xx+2.75,u,r.ACC,1.3)
+        r.label(c,xx,6,str(j),8.95,"Sans",r.MUTED,"center")
+    r.label(c,w-1,5,"j",10.3,"Sansi",r.DARK,"right")
+    r.label(c,X(6),Y(10)+1,"Asymptotic crossing",9.55,"Sansb",r.ORANGE)
+    r.line(c,X(6)-17,Y(10)+4,X(6)-4,Y(10)+4,r.ORANGE,1.55)
+    r.label(c,X(6),Y(10)-12,"Observed bracket",9.55,"Sansb",r.ACC)
+    r.line(c,X(6)-11,Y(10)-13,X(6)-11,Y(10)-4,r.ACC,1.55)
+    for u in (-13,-4):
+        r.line(c,X(6)-14,Y(10)+u,X(6)-8,Y(10)+u,r.ACC,1.3)
+
+
+def tnode(c,r,x,y,letter,index,rad=10):
+    colors={"A":r.ACC,"B":"#B2471B","C":"#287465","D":"#785395","•":"#FFFFFF"}
+    if letter == ".":
+        gdot(c,x,y,r,"#FFFFFF",r.MUTED,3.25)
+    else:
+        fill=colors[letter]
+        gdot(c,x,y,r,fill,fill,rad)
+        r.label(c,x,y-3.14,letter,9.1,"Sansb","#FFFFFF","center")
+    r.label(c,x+(rad+3 if letter!="." else 6),y-2.9,str(index),8.65,"Sans",r.DARK)
+
+
+def tdraw(c,r,w,h,groups):
+    for t,(name,letters) in enumerate(groups):
+        a=w*(t+.5)/len(groups)
+        cy=h/2-5
+        def xy(j):
+            return (a-7+29*(2*(j%2)-1)+13*(2*(j//4)-1),
+                    cy+25*(2*(j//2%2)-1)+14*(2*(j//4)-1))
+        r.label(c,a,h-12,name,10.5,"Sansb",r.DARK,"center")
+        for j in range(8):
+            for b in (1,2,4):
+                if not j&b:
+                    r.line(c,*xy(j),*xy(j|b),"#8899A6",.82)
+        for j,l in enumerate(letters):
+            tnode(c,r,*xy(j),l,j,8.4)
+
+
+def tproofs(c,w,h,r,data):
+    tdraw(c,r,w,h,data["samples"])
+
+
+def tpoly(c,r,pts,col):
+    p=c.beginPath()
+    p.moveTo(*pts[0])
+    for xy in pts[1:]:p.lineTo(*xy)
+    p.close()
+    c.setFillColor(r.col(col))
+    c.drawPath(p,fill=1,stroke=0)
+
+
+def tthree(c,w,h,r,data):
+    a=(124,h-21)
+    b=(33,21)
+    d=(215,21)
+    xy=lambda v:tuple(sum(x*y for x,y in zip(v,s))for s in zip(a,b,d))
+    f=xy((.5,.5,0))
+    g=xy((.5,0,.5))
+    tpoly(c,r,[a,f,g],"#FBE7D8")
+    tpoly(c,r,[b,d,g,f],r.PALE)
+    for X,Y in [(a,b),(a,d),(b,d)]:r.line(c,*X,*Y,r.DARK,.85)
+    r.line(c,*f,*g,"#B2471B",1.2,[3,2])
+    for xx,yy in (b,d,f,g):gdot(c,xx,yy,r,"#FFFFFF",r.ACC,3.1)
+    r.label(c,a[0],a[1]+6,"(1, 0, 0)",9,"Sansb",r.DARK,"center")
+    for spot,t in [(b,"(0, 1, 0)"),(d,"(0, 0, 1)")]:
+        r.label(c,spot[0],spot[1]-14,t,9,"Sansb",r.DARK,"center")
+    for i,x in enumerate([xy(v)for v in data["samples"]]):
+        X,Y=x
+        tpoly(c,r,[(X-4,Y),(X,Y-4),(X+4,Y),(X,Y+4)],["#B2471B",r.ACC][i])
+    for m,(lab,name,col)in enumerate([("Impossible","(0.60, 0.15, 0.25)","#B2471B"),("Feasible","(0.45, 0.21, 0.34)",r.ACC)]):
+        Y=102-48*m
+        tpoly(c,r,[(257,Y),(261,Y-4),(265,Y),(261,Y+4)],col)
+        r.label(c,274,Y-4,lab,10.8,"Sansb",col)
+        r.label(c,274,Y-19,name,10,"Sans",r.INK)
+
+
+def tfour(c,w,h,r,data):
+    a=111
+    b=w-27
+    X=lambda t:a+t*(b-a)
+    for j,lab in enumerate(["U","D"]):
+        y=h-20-36*j
+        p,q=((0,.5)if j==0 else (.5,1))
+        color=[r.ACC,"#B2471B"][j]
+        r.label(c,5,y-3,lab,11,"Sansb",color)
+        r.label(c,31,y-3,["v > 2u","v < 2u"][j],10,"Sans",r.INK)
+        r.line(c,a,y,b,y,"#CFD6DF",1)
+        r.line(c,X(p),y,X(q),y,color,2.4)
+        for t in (p,q):gdot(c,X(t),y,r,"#FFFFFF",color,3.4)
+        xc=X(data["sample"][j])
+        tpoly(c,r,[(xc-6,y),(xc,y-6),(xc+6,y),(xc,y+6)],color)
+    r.line(c,X(.5),h-25,X(.5),h-51,r.MUTED,.7,[3,3])
+    r.line(c,a,31,b,31,r.MUTED,.8)
+    r.label(c,6,17,"Ratio  u / v",9.55,"Sansb",r.DARK)
+    for i,v in enumerate(["0","1/4","1/2","3/4","1"]):
+        xx=X(i/4)
+        r.line(c,xx,27,xx,31,r.MUTED,.72)
+        r.label(c,xx,13,v,9.8,"Sans",r.INK,"center")
+
+
+def tring(c,w,h,r,data):
+    coord=[(.10,.54),(.34,.855),(.78,.855),(.90,.20),(.40,.20)]
+    path=[(x*w,y*h)for x,y in coord]
+    for i,((a,b),(d,e))in enumerate(zip(path,path[1:]+path[:1])):
+        dx,dy=d-a,e-b
+        D=(dx*dx+dy*dy)**.5
+        ux,uy=dx/D,dy/D
+        X,Y=d-14*ux,e-14*uy
+        t=["U","U","H","D","D"][i]
+        color={"U":r.ACC,"H":"#287465","D":"#B2471B"}[t]
+        r.line(c,a+13*ux,b+13*uy,X,Y,color,1.55)
+        tpoly(c,r,[(X,Y),(X-8*ux-3*uy,Y-8*uy+3*ux),(X-8*ux+3*uy,Y-8*uy-3*ux)],color)
+        dx,dy=[(-10,12),(0,12),(27,0),(0,-13),(-10,-14)][i]
+        r.label(c,(a+d)/2+dx,(b+e)/2+dy-3.2,t+"  "+data["sample"][i],10,"Sansb",color,"center")
+    for i,(x,y)in enumerate(path):gdot(c,x,y,r,r.DARK,r.DARK,10.5,str(i))
+    r.label(c,w*.55,h*.51,"2 × 2 × 1 × ½ × ½  =  1",11.4,"Sansb",r.DARK,"center")
+
+
+def tfinal(c,w,h,r,data):
+    clrs=["#AABFCC",r.ACC,"#287465","#B2471B"]
+    for n,(t,*cells)in enumerate(data["data_sets"]):
+        y=h-25-40*n
+        r.label(c,0,y+5,t,9.35,"Sansb",r.DARK)
+        left=102
+        for j,f in enumerate(cells):
+            v=(w-102)*f/sum(cells)
+            r.rect(c,left,y,v,16,clrs[j])
+            left+=v
+        r.label(c,102,y-12,"    /    ".join(f"{x:,}"for x in cells),9.4,"Sans",r.INK)
+    for i,k in enumerate(["None","One","Two","Three"]):
+        x=101+i*(w-101)/4
+        r.rect(c,x,17,10,10,clrs[i])
+        r.label(c,x+16,17.5,k,9.55,"Sans",r.INK)
+
+
+def tdouble(c,w,h,r,data):
+    ys=[h-29,h-52,h-75]
+    for y,label in zip(ys,["Recorded A minus B","Nearest weak contrast","Compatible C score"]):
+        r.label(c,0,y-3,label,9.6,"Sans",r.DARK)
+    for j in range(4):
+        x=170+(w-192)*j/3
+        r.label(c,x,h-10,"Mask "+str(j),9.2,"Sansb",r.MUTED,"center")
+        if j in (1,2):r.rect(c,x-26,ys[-1]-10,52,ys[0]-ys[-1]+20,r.PALE)
+        for y,vs in zip(ys,data["vectors"]):
+            v=vs[j]
+            r.label(c,x,y-3,str(v).replace("-","−"),10,"Sansb",r.DARK,"center")
+        tnode(c,r,x,26,"ACCB"[j],"",8.8)
+    r.line(c,0,43,w,43,r.RULE,.7)
+    r.label(c,0,23,"Observed winner",9.55,"Sansb",r.INK)
+
+
+def qarrow(c,r,x,y,u,v,col=None,thick=1.05):
+    q=col or r.MUTED
+    sz=((x-u)**2+(y-v)**2)**.5
+    a,b=(u-x)/sz,(v-y)/sz
+    r.line(c,x,y,u-3*a,v-3*b,q,thick)
+    tpoly(c,r,[(u,v),(u-5*a+2.6*b,v-5*b-2.6*a),(u-5*a-2.6*b,v-5*b+2.6*a)],q)
+
+
+def qscene(c,w,h,r,data):
+    spots=data["values"]
+    ink=[r.ACC,"#AD481F"]
+    y0=h-14
+    xx=[28,130,229,332,w-25]
+    for x,z in zip(xx,["Start","After trip 1","There","Same origin","Other"]):
+        r.label(c,x,y0,z,9.35,"Sansb",r.DARK,"center")
+    r.line(c,0,y0-9,w,y0-9)
+    for j,(x,s,t,b,e) in enumerate(spots):
+        y=y0-35-49*j
+        q=ink[j]
+        for i,item in enumerate([x,t,e,e,spots[1-j][4]]):
+            color=r.MUTED if i==0 else q if i<4 else ink[1-j]
+            gdot(c,xx[i],y,r,color,color,10,str(item))
+        qarrow(c,r,xx[0]+14,y,xx[1]-14,y,q)
+        r.label(c,(xx[0]+xx[1])/2,y+6,"Service "+str(s),9,"Sans",q,"center")
+        for i,before in enumerate([None,t,spots[1-j][2]]):
+            at=xx[i+2]
+            r.label(c,at,y-21,("There" if before is None else "At "+str(before))+"  /  "+str(b),9,"Sans",r.MUTED,"center")
+    r.line(c,177,11,177,h-28,r.RULE,.8)
+    r.label(c,xx[0]+40,13,"First request",9.3,"Sans",r.MUTED,"center")
+    r.label(c,(177+w)/2,5,"Second origin / service",9.3,"Sansb",r.DARK,"center")
+
+
+def qpath(c,w,h,r,data):
+    colors=[r.ACC,"#AD481F","#6E438B"]
+    for x,z in [(49,"Ticks 1–3"),(178,"Tick 4"),(313,"Ticks 5–7"),(w-21,"Read")]:
+        r.label(c,x,h-12,z,10,"Sansb",r.DARK,"center")
+    def stripe(x,y,ww,t,ink,fill):
+        r.rect(c,x,y-10,ww,21,fill)
+        r.label(c,x+ww/2,y-3,t,9.4,"Sansb",ink,"center")
+    bg="#ECF0F3"
+    stripe(0,111,98,"First request",r.DARK,bg)
+    stripe(0,69,98,"First answer",r.DARK,bg)
+    qarrow(c,r,49,97,49,83)
+    stripe(124,111,108,"E   Embedding",colors[0],r.PALE)
+    stripe(124,69,108,"W   Return",colors[1],"#F9EADF")
+    stripe(124,28,108,"Stored value",colors[2],"#F0E8F4")
+    qarrow(c,r,100,72,121,109,colors[0])
+    qarrow(c,r,100,66,121,29,colors[2])
+    qarrow(c,r,178,42,178,56,colors[1])
+    stripe(264,111,100,"Query tokens",r.DARK,bg)
+    stripe(264,28,100,"L   Later read",colors[2],"#F0E8F4")
+    qarrow(c,r,235,28,261,28,colors[2])
+    for x,y,q in [(235,111,colors[0]),(235,69,colors[1])]:
+        qarrow(c,r,x,y,255,90,q)
+    r.line(c,255,90,255,70,r.MUTED,.8)
+    qarrow(c,r,255,70,272,70)
+    stripe(275,69,89,"Two layers",r.DARK,bg)
+    qarrow(c,r,319,96,319,83)
+    qarrow(c,r,319,42,319,56,colors[2])
+    qarrow(c,r,366,69,w-42,69)
+    r.label(c,w-21,65,"Scores",10,"Sansb",r.DARK,"center")
+    r.label(c,0,1,"State persists through the feedback tick and all subsequent inputs.",9,"Sans",r.MUTED)
+
+
+def qchange(c,w,h,r,data):
+    a,b=65,w-24
+    px=lambda v:a+(b-a)*v/135
+    for k in [0,30,60,90,120,135]:
+        r.line(c,px(k),15,px(k),h-19,r.RULE,.65)
+        r.label(c,px(k),h-11,str(k),9.3,"Sans",r.MUTED,"center")
+    for j,(seed,v,t,win,cost) in enumerate(data["values"]):
+        y=h-33-34*j
+        r.label(c,0,y-3,"Start "+str(seed),9.8,"Sansb",r.DARK)
+        r.line(c,px(v),y,px(t),y,r.ACC,1.4)
+        gdot(c,px(v),y,r,"#FFFFFF",r.MUTED,4.4)
+        gdot(c,px(t),y,r,r.ACC,r.ACC,4.4)
+        r.label(c,px(v)-9,y-3,str(v),9.45,"Sans",r.MUTED,"right")
+        r.label(c,px(t)+9,y-3,str(t),9.45,"Sansb",r.ACC)
+    gdot(c,82,6,r,"#FFFFFF",r.MUTED,3.8)
+    r.label(c,91,3,"Agree",9.2,"Sans",r.DARK)
+    gdot(c,161,6,r,r.ACC,r.ACC,3.8)
+    r.label(c,170,3,"Vary",9.2,"Sans",r.DARK)
+    r.label(c,w,3,"Complete pairs out of 135",9.2,"Sans",r.MUTED,"right")
+
+
+def qpaths(c,w,h,r,data):
+    base=42
+    step=(w-base)/3
+    for i in range(3):
+        r.label(c,base+step*(i+.45),h-10,"Start "+str(i+1),9.6,"Sansb",r.DARK,"center")
+    for j,(label,*nums) in enumerate(data["values"]):
+        y=h-33-18*j
+        q=r.ACC if j in (5,7) else "#AD481F" if j==4 else "#688293"
+        r.label(c,0,y-3,label,9.4,"Sansb" if j in (4,5,7) else "Sans",q)
+        for b,v in enumerate(nums):
+            x=base+b*step
+            r.rect(c,x,y-3.6,step-38,7.2,"#ECF0F3")
+            if v:r.rect(c,x,y-3.6,(step-38)*v/135,7.2,q)
+            r.label(c,x+step-12,y-3,str(v),9.1,"Sansb" if j in (5,7) else "Sans",r.DARK,"right")
+
+
+def qcontrasts(c,w,h,r,data):
+    a,b=39,w-66
+    px=lambda z:a+(b-a)*z/.8
+    for k in [0,.2,.4,.6,.8]:
+        r.line(c,px(k),7,px(k),h-16,"#AD481F" if k==.2 else r.RULE,1.15 if k==.2 else .6)
+        r.label(c,px(k),h-10,f"{100*k:.0f}%",9.3,"Sans",r.MUTED,"center")
+    for j,(tag,n,o,l,el,dif) in enumerate(data["values"]):
+        y=h-29-j*18.1
+        q="#AD481F" if dif*5<n else r.ACC
+        r.label(c,0,y-3,tag,9.75,"Sansb",q)
+        r.line(c,a,y,px(dif/n),y,q,1.14)
+        gdot(c,px(dif/n),y,r,q,q,3.55)
+        r.label(c,w-4,y-3,f"{dif} / {n}",9.45,"Sansb",q,"right")
+        if j in (2,5):r.line(c,0,y-9,w,y-9,r.RULE,.5)
+
+
+def qceiling(c,w,h,r,data):
+    v=data["values"]
+    names=["Unit gains","One gain","Two gains","Three free weights","Per pair","Per question","Actual EL"]
+    x,l=112,w-158
+    for j,(label,val) in enumerate(zip(names,v[1:]+v[:1])):
+        y=h-15-23.3*j
+        q=[r.MUTED,"#647F90","#647F90",r.ACC,r.ACC,r.ACC,"#AD481F"][j]
+        if j in (4,6):r.line(c,0,y+11.6,w,y+11.6,r.RULE,.65)
+        r.label(c,0,y-3,label,9.35,"Sansb" if j in (3,6) else "Sans",r.DARK)
+        r.rect(c,x,y-4.6,l,9.2,"#ECF0F3")
+        r.rect(c,x,y-4.6,l*val/v[0],9.2,q)
+        r.label(c,w-4,y-3,str(val),9.75,"Sansb",q,"right")
+    r.label(c,x,1,"0",9.1,"Sans",r.MUTED,"center")
+    r.label(c,x+l,1,str(v[0]),9.1,"Sans",r.MUTED,"center")
+
+
+def qsection(c,w,h,r,data):
+    x,y=67,28
+    tpoly(c,r,[(x,y),(327,66),(147,151)],r.PALE)
+    r.line(c,4,y,w-2,y,r.MUTED,.98)
+    r.line(c,x,y,327,66,r.ACC,1.18)
+    r.line(c,x,y,147,151,r.ACC,1.18)
+    qarrow(c,r,x,y,167,134,"#AD481F",1.32)
+    r.line(c,167,y,167,134,"#AD481F",.92,[2.4,2.2])
+    r.line(c,309,y,309,63,r.ACC,.91,[2,2])
+    r.label(c,169,145,"Measured joint direction",9.95,"Sansb","#AD481F")
+    r.label(c,204,83,"Strict wins",9.7,"Sansb",r.DARK,"center")
+    r.label(c,249,111,"Limiting direction",9.4,"Sansb",r.ACC)
+    qarrow(c,r,309,102,309,67,r.ACC,.85)
+    r.label(c,x-5,13,"0",9.5,"Sans",r.MUTED)
+    r.label(c,w-2,13,"Span of the separate responses",9.4,"Sansb",r.MUTED,"right")
+    gdot(c,x,y,r,r.DARK,r.DARK,2.6)
+
+
+def qangle(c,w,h,r,data):
+    import math
+    from fractions import Fraction as F
+    points=sorted([(float(F(d)),float((F(lo)+F(hi))/2)) for key,j,d,lo,hi in data["values"]],key=lambda t:t[1])
+    a,b=24,w-20
+    px=lambda q:a+(b-a)*(math.log10(q)+9)/9
+    for k in (-9,-7,-5,-3,-1,0):
+        r.line(c,px(10.**k),20,px(10.**k),h-25,r.RULE,.63)
+        r.label(c,px(10.**k),6,"1" if k==0 else "1e"+str(k).replace("-","−"),9.25,"Sans",r.MUTED,"center")
+    for i,(d,t) in enumerate(points):
+        y=22+i*(h-50)/(len(points)-1)
+        r.line(c,px(t),y,px(d),y,"#B5C7CA",.52)
+        gdot(c,px(t),y,r,r.ACC,r.ACC,.74)
+        gdot(c,px(d),y,r,"#AD481F","#AD481F",.74)
+    for x,name,col in [(a,"Minimum, all competitors",r.ACC),(w*.55,"Observed joint response","#AD481F")]:
+        gdot(c,x,h-9,r,col,col,3.15)
+        r.label(c,x+9,h-12,name,9.7,"Sansb",col)
+
+
+def pscene(c,w,h,r,data):
+    def sta(i):
+        return chr(65+i)
+    legs=data['values']
+    bar=[43,185,334,w-24]
+    for i,(x,s,t,b,y,said,later) in enumerate(legs):
+        assert said == t
+        col=(r.ACC,"#AF4821")[i]
+        cy=h-54-56*i
+        gdot(c,bar[0],cy,r,r.MUTED,r.MUTED,11,sta(x))
+        for j,(frm,svc,last) in enumerate([(x,s,t),(t,b,y)]):
+            x1,x2=bar[j],bar[j+1]
+            qarrow(c,r,x1+15,cy,x2-15,cy,col)
+            r.label(c,(x1+x2)/2,cy+8,"on "+sta(svc).lower(),10,"Sansb",col,"center")
+            gdot(c,x2,cy,r,col,col,11,sta(last))
+        r.rect(c,w-45,cy-10,42,20,"#F0EDEB")
+        r.label(c,w-24,cy-3.3,sta(later),10,"Sansb","#854328","center")
+    for x,name in zip(bar,("Start","First answer","Target","Said")):
+        r.label(c,x,h-11,name,9.5,"Sansb",r.DARK,"center")
+    r.line(c,0,h-23,w,h-23)
+    assert all(row[-1] == 9 for row in legs)
+    r.label(c,109,6,"Two different services",9.8,"Sans",r.MUTED,"center")
+    r.label(c,326,6,"Same question",9.8,"Sans",r.MUTED,"center")
+
+
+def pbranch(c,w,h,r,data):
+    symbols="ABCDEFGHIJKLMNOPQRSTUVW"
+    x0=81
+    gap=(w-x0)/23
+    key={("trace",0):"Trace 1",("trace",1):"Trace 2",("text",0):"Text 1",
+         ("text",1):"Text 2",("clear",0):"Clear 1",("clear",1):"Clear 2"}
+    r.label(c,0,h-11,"Supplied",9,"Sansb",r.MUTED)
+    for j,z in enumerate(symbols):
+        r.label(c,x0+(j+.5)*gap,h-11,z,9,"Sansb",r.MUTED,"center")
+    r.line(c,0,h-19,w,h-19)
+    for i,(arm,d,*row)in enumerate(data["values"]):
+        yy=h-33-i*19-(i//2)*9
+        r.label(c,0,yy-3,key[arm,d],9.35,"Sansb",r.DARK)
+        for j,n in enumerate(row):
+            col=r.ACC if j==(1,18)[d] else "#F0F3F5"
+            r.rect(c,x0+j*gap+.2,yy-9,gap-.47,18,col)
+            r.label(c,x0+(j+.5)*gap,yy-3.3,symbols[n] if n>=0 else "·",9.75,
+                    "Sansb","#FFFFFF"if col==r.ACC else r.DARK,"center")
+    r.label(c,x0,4,"Shaded cell in each row gives the actual intermediate station.",
+            9.2,"Sans",r.MUTED)
+
+
+def ppaths(c,w,h,r,data):
+    def box(x,y,dx,t,change=False):
+        r.rect(c,x,y-11,dx,22,r.PALE if change else "#EEF1F3")
+        r.label(c,x+dx/2,y-3.1,t,9.6,"Sansb",r.ACC if change else r.DARK,"center")
+    for x,z in ((55,"State after reply"),(223,"Question"),(368,"Prediction")):
+        r.label(c,x,h-10,z,10,"Sansb",r.DARK,"center")
+    for y,t in [(120,"Other 28,069"),(64,"Trace of 128")]:
+        box(0,y,112,t,y==64)
+    qarrow(c,r,115,120,167,104)
+    qarrow(c,r,115,64,167,82,r.ACC)
+    box(169,93,110,"Reader",True)
+    for name,x in [("there",175),("or  D",233)]:
+        r.label(c,x+17,132,name,9.35,"Sansb",r.DARK,"center")
+    qarrow(c,r,223,125,223,107)
+    qarrow(c,r,282,93,318,93)
+    box(320,93,w-320,"Letter + stop")
+    qarrow(c,r,55,27,55,50,r.ACC)
+    r.label(c,55,11,"One of 23 traces",9.35,"Sansb",r.ACC,"center")
+    r.label(c,168,47,"During testing the reader stays fixed.",10,"Sans",r.DARK)
+    r.label(c,168,29,"Only the chosen channel varies.",10,"Sans",r.DARK)
+    r.label(c,168,11,"The examiner sees every answer.",10,"Sans",r.DARK)
+
+
+def pshow(c,w,h,r,data):
+    lo,hi=96,w-7
+    px=lambda v:lo+(hi-lo)*v/6210
+    for n in (0,20,40,60,80,100):
+        x=px(n*62.10)
+        r.line(c,x,23,x,h-27,r.RULE,.65)
+        r.label(c,x,6,str(n)+"%",9.45,"Sans",r.MUTED,"center")
+    for j,(name,k,x,y,u,v,a,b)in enumerate(data["values"]):
+        pos=[0,3,1,4,2,5][j]
+        sy=h-42-pos*29-10*(pos>=3)
+        r.label(c,0,sy-1,name+" "+str(k),10,"Sansb",r.DARK)
+        for m,n,dy,ink in ((x,y,6,"#AD481F"),(u,v,0,"#8A60A3"),(a,b,-6,r.ACC)):
+            r.line(c,px(m),sy+dy,px(n),sy+dy,ink,1.35)
+            gdot(c,px(n),sy+dy,r,"#FFFFFF",ink,2.45)
+            gdot(c,px(m),sy+dy,r,ink,ink,1.65)
+    for x,t,q in ((lo,"Trace","#AD481F"),(lo+94,"Text","#8A60A3"),(lo+188,"Clear",r.ACC)):
+        gdot(c,x,h-10,r,q,q,2.7)
+        r.label(c,x+9,h-13,t,9.95,"Sansb",q)
+
+
+def pmat(c,w,h,r,data):
+    gap=20
+    width=(w-2*gap-12)/3
+    stride=width/23
+    col=["#F0F3F4","#C7E1DE","#8CC8C4","#449996","#0B6E74","#0D4259"]
+    for k,(m,title)in enumerate(zip(data["values"],("Trace","Text","Clear"))):
+        left=12+k*(width+gap)
+        y=h-36
+        r.label(c,left+.5*width,h-11,title,10,"Sansb",r.DARK,"center")
+        for i in range(23):
+            for j in range(23):
+                value=m[i][j]
+                idx=sum(value>=n for n in (1,5,27,135,243))
+                r.rect(c,left+j*stride,y-(i+1)*stride,stride+.025,stride+.025,col[idx])
+            if i in (0,11,22):
+                r.label(c,left+(i+.5)*stride,y+5,chr(65+i),8.75,"Sans",r.MUTED,"center")
+                r.label(c,left-5.6,y-(i+.5)*stride-3,chr(65+i),8.5,"Sans",r.MUTED,"center")
+    for i,tag in enumerate(("0","1–4","5–26","27–134","135–242","243–270")):
+        x=4+w*i/6
+        r.rect(c,x,9,10,10,col[i])
+        r.label(c,x+14,10,tag,8.8,"Sans",r.MUTED)
+
+
+def ptrend(c,w,h,r,data):
+    for j,lesson in enumerate(("Named","Implied")):
+        a,b=25+j*(w/2+6),(w/2-11)+j*(w/2+6)
+        y=lambda n:28+(h-66)*n/23
+        x=lambda k:a+(b-a)*k/4
+        r.label(c,(a+b)*.5,h-12,lesson+"   /   Clear",10.1,"Sansb",r.DARK,"center")
+        for z in (0,5,10,15,20,23):
+            r.label(c,a-12,y(z)-3,str(z),9,"Sans",r.MUTED,"center")
+            r.line(c,a,y(z),b,y(z),r.RULE,.6)
+        for z,t in enumerate(("50","80","90","95","100")):
+            r.label(c,x(z),10,t+"%",9.1,"Sans",r.MUTED,"center")
+        for s,color in enumerate((r.ACC,"#AA4723","#78509F"),1):
+            row,=[q[3:]for q in data["values"]if q[:3]==["Clear",lesson,s]]
+            for k,n in enumerate(row):
+                if k:r.line(c,x(k-1),y(row[k-1]),x(k),y(n),color,1.3)
+                gdot(c,x(k),y(n),r,"#FFFFFF",color,4.45-s*.85)
+    for k,ink in enumerate((r.ACC,"#AA4723","#78509F"),1):
+        xx=(k-1)*92+77
+        gdot(c,xx,h-30,r,ink,ink,2.5)
+        r.label(c,xx+8,h-33,"Start "+str(k),9.25,"Sansb",ink)
+
+
+def sfour(c,w,h,r,data):
+    row=data["values"][0]
+    assert row[:3] == ["Vary","Main",94]
+    x,x2=145,w-60
+    wid=x2-x
+    ink=["#445876",r.ACC,"#944717","#753D73"]
+    for j in range(5):
+        at=x+wid*j/4
+        r.line(c,at,21,at,h-1,r.RULE,.62)
+        r.label(c,at,7,str(j*25)+"%",8.8,"Sans",r.MUTED,"center")
+    for j,t in enumerate(("Win by any amount","Keep the smallest lead","Keep each lead","Observed response")):
+        y=h-14-26.5*j
+        num=row[3+j]
+        r.label(c,0,y-3,t,9.6,"Sansb",r.DARK)
+        r.line(c,x,y,x+float(num)*wid/100,y,ink[j],9.3)
+        r.label(c,w-3,y-3,num+"%",9.6,"Sansb",ink[j],"right")
+
+
+def ssphere(c,w,h,r,data):
+    import math
+    x,y,rad=169,26,139
+    pos=lambda a:(x+rad*math.cos(a),y+rad*math.sin(a))
+    def arc(a,b,col,lw):
+        for i in range(90):
+            r.line(c,*pos(a+(b-a)*max(0,i-.045)/90),*pos(a+(b-a)*min(90,i+1.045)/90),col,lw)
+    o=math.atan(.5)
+    p=math.atan2(.8,.6)
+    arc(0,math.pi,"#B8C8CF",1.25)
+    arc(o,math.pi*.75,"#536581",2.15)
+    arc(p,math.pi*.5,r.ACC,5.1)
+    r.line(c,7,y,w-3,y,r.MUTED,.95)
+    r.line(c,x,y,x,y+rad,r.RULE,.8)
+    r.line(c,x,y,*pos(o),"#536581",.95,[3,2])
+    r.line(c,x,y,*pos(p),r.ACC,1.1)
+    r.line(c,x,y,*pos(.75*math.pi),"#536581",.95,[3,2])
+    for theta,col in ((o,"#536581"),(p,r.ACC)):
+        xx,yy=pos(theta)
+        r.line(c,xx,y,xx,yy,col,.8,[2.5,2.1])
+        gdot(c,xx,yy,r,"#FFFFFF" if theta==o else col,col,3.2)
+    gdot(c,*pos(.75*math.pi),r,"#FFFFFF","#536581",3.2)
+    gdot(c,x,y+rad,r,"#944717","#944717",3.7)
+    r.label(c,x,179,"Profile  (0, 1)",10,"Sansb","#944717","center")
+    for tag,a,xx,yy,col in [("Min  (0.6, 0.8)",p,311,142,r.ACC),("Win limit",o,335,91,"#536581")]:
+        u,v=pos(a)
+        r.line(c,u+6,v+1,xx-5,yy,col,.76)
+        r.label(c,xx,yy-3,tag,9.85,"Sansb",col)
+    r.label(c,x,y-14,"0",9.25,"Sans",r.MUTED,"center")
+    r.label(c,w-4,8,"Horizontal span",9.65,"Sansb",r.MUTED,"right")
+    r.label(c,72,8,"Negative side",9.15,"Sans",r.MUTED,"center")
+    r.label(c,281,8,"Positive side",9.15,"Sans",r.MUTED,"center")
+
+
+def ssector(c,w,h,r,data):
+    for x,tag in [(w*.24,"One sector"),(w*.76,"After one subdivision")]:
+        a,b,d=(x,146),(x-88,30),(x+88,30)
+        f,g,i=(x-44,88),(x+44,88),(x,30)
+        if x < w/2:
+            tpoly(c,r,[a,b,d],r.PALE)
+            z=(x+14,76)
+            for u in [a,b,d]:
+                r.line(c,*u,*z,r.ACC,.9,[3,2])
+            gdot(c,*z,r,"#944717","#944717",3.4)
+            r.label(c,x+25,74,"c",10,"Sansb","#944717")
+        else:
+            tpoly(c,r,[a,b,d],"#F2F5F6")
+            tpoly(c,r,[f,g,i],r.PALE)
+            for s,t in [(f,g),(i,g),(f,i)]:r.line(c,*s,*t,r.ACC,1.15)
+        for p,q in [(a,b),(b,d),(d,a)]:r.line(c,*p,*q,r.MUTED,.96)
+        for p in (a,b,d):gdot(c,*p,r,r.DARK,r.DARK,3.2)
+        if x>w/2:
+            for p in (f,g,i):gdot(c,*p,r,r.ACC,r.ACC,3.2)
+        else:
+            for p,t,dx,dy in ((a,"1",0,9),(b,"2",-8,8),(d,"3",8,8)):
+                r.label(c,p[0]+dx,p[1]+dy,t,9.5,"Sansb",r.DARK,"center")
+        r.label(c,x,7,tag,9.75,"Sansb",r.DARK,"center")
+    qarrow(c,r,w*.5-11,83,w*.5+11,83,r.MUTED,1.12)
+
+
+def sdist(c,w,h,r,data):
+    ink=["#445876",r.ACC,"#944717","#753D73"]
+    for j,name in enumerate(["Win","Min","Profile","Observed"]):
+        x=43+98*j
+        r.line(c,x-19,h-8,x-3,h-8,ink[j],1.6)
+        r.label(c,x+2,h-11,name,9.15,"Sansb",ink[j])
+    for j,(a,b) in enumerate((("Vary","Main"),("Agree","Main"),("Vary","Other"),("Agree","Other"))):
+        t=[row[4:] for row in data["values"] if row[2:4]==[a,b]]
+        n=len(t)
+        x0=32+(w*.5+7)*(j%2)
+        y0=138-119*(j//2)
+        xx=lambda q:x0+q*(w*.5-51)
+        yy=lambda q:y0+q*78
+        r.label(c,x0,yy(1)+8,a+"   /   "+b+"   ("+str(n)+")",9.3,"Sansb",r.DARK)
+        for u in (0,.5,1):
+            r.line(c,x0-1,yy(u),xx(1)+1,yy(u),r.RULE,.57)
+            r.label(c,x0-6,yy(u)-2.7,str(int(u*100)),8.25,"Sans",r.MUTED,"right")
+        for u in (0,.25,.5,.75,1):
+            r.line(c,xx(u),y0,xx(u),yy(1),r.RULE,.58)
+            r.label(c,xx(u),y0-11.8,str(int(u*100)),8.2,"Sans",r.MUTED,"center")
+        for s,col in enumerate(ink):
+            old=0
+            for i,q in enumerate(sorted(row[s] for row in t)):
+                r.line(c,xx(old),yy(i/n),xx(q),yy(i/n),col,1.02)
+                r.line(c,xx(q),yy(i/n),xx(q),yy((i+1)/n),col,1.02)
+                gdot(c,xx(q),yy((i+1)/n),r,col,col,.39)
+                old=q
+            r.line(c,xx(old),yy(1),xx(1),yy(1),col,1.02)
+
+
+def upattern(c,w,h,r,data):
+    dx=(w-94)/23
+    x=33
+    dy=22
+    r.label(c,0,272,"Fixed under every assignment",11.5,"Sansb",r.DARK)
+    for j in range(23):
+        r.label(c,x+dx*(j+.5),250,str(j+1),8.8,"Sansb",r.MUTED,"center")
+    for j,z in enumerate(["All","Strict"]):
+        r.label(c,w-36+31*j,250,z,9.0,"Sansb",r.MUTED,"right")
+    for k,(id,*line) in enumerate(data['values']):
+        y=224-dy*k-7*(k//3)
+        r.label(c,0,y+6,id,10.7,"Sansb",r.DARK)
+        for j,color in enumerate(line):
+            xx=x+dx*j
+            r.rect(c,xx+.8,y,dx-1.3,19.9,[r.WASH,"#BBDAD4","#085C58"][color])
+            tag=["", "1", "2"][color]
+            if tag:
+                r.label(c,xx+dx/2,y+6,tag,8.8,"Sansb",r.DARK if color==1 else "#FFFFFF","center")
+        r.label(c,w-36,y+6,str(sum(a>0 for a in line)),10.5,"Sansb",r.DARK,"right")
+        r.label(c,w-5,y+6,str(line.count(2)),10.5,"Sansb",r.ACC,"right")
+    for j,(xx,legend) in enumerate([(0,"Not fixed"),(112,"1   Fixed, possible copy"),(302,"2   Fixed, no possible copy")]):
+        r.rect(c,xx,2,12,12,[r.WASH,"#BBDAD4","#085C58"][j])
+        r.label(c,xx+18,3,legend,9.5,"Sans",r.DARK)
+
+
+def ucuts(c,w,h,r,data):
+    x=30
+    dx=(w-31)/18
+    dy=16.4
+    for side,tag in enumerate(("Weight decay 0.2","Zero weight decay")):
+        base=h-14-side*224
+        r.label(c,0,base,tag,11.5,"Sansb",r.DARK)
+        for i in range(9):
+            r.label(c,x+(2*i+1)*dx,base-18,("Native" if not i else "Cut "+str(i-1)),9.5,"Sansb",r.MUTED,"center")
+            for j,name in enumerate(["f","r"]):
+                r.label(c,x+dx*(2*i+j+.5),base-31,name,9,"Sans",r.MUTED,"center")
+        for j,(key,*rates) in enumerate(data["values"]):
+            y=base-49-dy*j-3*(j//3)
+            r.label(c,0,y+4.5,key,10,"Sansb",r.DARK)
+            row=rates[side*18:side*18+18]
+            for k,value in enumerate(row):
+                primary=side==k==0
+                bg=r.ACC if primary else (r.WASH if value<4 else "#FBE9D7" if value<8 else "#F0C294" if value<12 else "#84421D")
+                x0=x+dx*k+(k%2==0)*.7
+                r.rect(c,x0,y,dx-1.4,15.6,bg)
+                r.label(c,x0+(dx-1.4)*.5,y+4.4,str(value),9.2,"Sansb" if value>7 else "Sans","#FFFFFF" if primary or value>=12 else r.DARK,"center")
+        r.line(c,x,base-33,w,base-33,r.MUTED,.48)
+    r.label(c,0,1.8,"Main",9.5,"Sans",r.ACC)
+    r.rect(c,29,1.5,11,10,r.ACC)
+    for xx,caption,ink in [(87,"0 to 3",r.WASH),(174,"4 to 7","#FBE9D7"),(262,"8 to 11","#F0C294"),(357,"12 to 23","#84421D")]:
+        r.rect(c,xx,1.5,11,10,ink)
+        r.label(c,xx+17,1.8,caption,9.5,"Sans",r.MUTED)
+
+
+def uwalk(c,w,h,r,data):
+    full=data["values"]
+    aa=sorted({row[0] for row in full})
+    bb=sorted({row[1] for row in full})
+    assert (len(aa),len(bb))==(5,5)
+    assert len(full)==25 and sum(row[2] for row in full)==862773
+    x0=64
+    dy=39
+    dx=(w-x0)/5
+    r.label(c,x0,242,"Column donor   /   source index",10.4,"Sansb",r.DARK)
+    r.label(c,x0-10,219,"Row",10.2,"Sansb",r.DARK,"right")
+    for k,f in enumerate(bb):
+        r.label(c,x0+dx*(k+.5),219,str(f),10.3,"Sansb",r.DARK,"center")
+    for k,f in enumerate(aa):
+        r.label(c,x0-10,191-dy*k,str(f),10.3,"Sansb",r.DARK,"right")
+    for i,j,n,a,b,hit,copy in full:
+        x=x0+dx*bb.index(j)
+        y=174-dy*aa.index(i)
+        ink="#234143" if hit else "#833A14"
+        bg=r.WASH if not n else ("#FFEBD9" if not hit else "#DBF0E9")
+        r.rect(c,x+1,y,dx-2,dy-2,bg)
+        if n:
+            r.label(c,x+dx/2,y+22,format(n,","),10.4,"Sansb",ink,"center")
+            label=lambda v:str(v) if v!=23 else "tie"
+            r.label(c,x+dx/2,y+7,label(a)+"  /  "+label(b)+("  *" if copy else ""),9.25,"Sans",ink,"center")
+        else:
+            r.label(c,x+dx/2,y+15,"Infeasible",9.6,"Sans",r.MUTED,"center")
+    r.label(c,1,0,"Top   /   assignments",9.6,"Sans",r.DARK)
+    r.label(c,144,0,"Bottom   /   Left and Right answers",9.6,"Sans",r.DARK)
+    r.label(c,w,0,"*   Copy possible",9.6,"Sans",r.MUTED,"right")
+
+
+def udemo(c,w,h,r,data):
+    assert data["values"]==[[59,16,3,20,3],[179,16,1,7,7],[277,12,1,3,3],[33,12,3,7,7]]
+    for k,s in enumerate(["Column 3", "Column 1"]):
+        r.label(c,100+87*k,144,s,10,"Sansb",r.DARK,"center")
+    for i,row in enumerate([16,12]):
+        r.label(c,43,102-63*i,"Row "+str(row),10,"Sansb",r.MUTED,"right")
+        for j in range(2):
+            index,u,v,y,t=data["values"][[[0,1],[3,2]][i][j]]
+            x=58+87*j
+            h=78-63*i
+            on=i==j
+            r.rect(c,x,h,84,60,r.PALE if on else "#FEF1E3")
+            ink=r.ACC if on else "#924315"
+            r.label(c,x+42,h+29,str(t),19,"Sansb",ink,"center")
+            r.label(c,x+42,h+11,"case "+str(index),9.8,"Sans",r.MUTED,"center")
+    r.label(c,262,132,"Take the score for 3 minus that for 7.",10.6,"Sansb",r.DARK)
+    for k,(s,sign,ink) in enumerate([("Two diagonal cells","Sum above zero",r.ACC),("Two other cells","Sum below zero","#924315")]):
+        y=103-48*k
+        r.line(c,262,y-19,262,y+9,ink,2.3)
+        r.label(c,274,y,s,10.7,"Sans",r.INK)
+        r.label(c,274,y-17,sign,10.7,"Sansb",ink)
+    r.label(c,262,10,"Separate additive scores force equal sums.",10.5,"Sansb",r.DARK)
+
+
+def opuzzle(c,w,h,r,data):
+    ix,row,col,s,l,t=data["values"][0]
+    assert [ix,row,col,s,l,t]==[3,7,21,21,9,12]
+    r.label(c,2,147,"1   |   Clean rule",10.3,"Sansb",r.DARK)
+    r.label(c,175,147,"2   |   Taught output",10.3,"Sansb",r.DARK)
+    r.label(c,340,147,"3   |   Paired score",10.3,"Sansb",r.DARK)
+    r.rect(c,2,39,124,88,r.WASH)
+    r.label(c,64,105,"Row 7, column 21",9.6,"Sansb",r.MUTED,"center")
+    r.label(c,64,64,str(s),25,"Sansb",r.DARK,"center")
+    for i,(v,caption,colr) in enumerate(((l,"Left","#00685E"),(t,"Right","#844524"))):
+        ym=113-63*i
+        r.line(c,126,83,168,ym,r.RULE,1.2)
+        r.rect(c,171,ym-20,114,40,r.PALE if not i else "#F9ECE3")
+        r.label(c,180,ym-3,caption,10.1,"Sansb",colr)
+        r.label(c,267,ym-6,str(v),16.9,"Sansb",colr,"right")
+        r.line(c,289,ym,333,83,r.RULE,1.2)
+    r.rect(c,337,39,w-339,88,"#EAEEF5")
+    r.label(c,402,101,"Both correct",10.7,"Sansb",r.DARK,"center")
+    r.label(c,402,74,"(9, 12)",17.8,"Sansb","#374C7A","center")
+    r.label(c,402,50,"One hit",9.9,"Sans",r.DARK,"center")
+    r.label(c,2,5,"Table A    /    Training case 3, counted from zero",9.4,"Sans",r.MUTED)
+    r.label(c,w-2,5,"A common answer scores zero.",9.8,"Sansb",r.DARK,"right")
+
+
+def omatch(c,w,h,r,data):
+    x0,y0,q=34,15,29
+    col=lambda k:x0+q*(k+.5)
+    row=lambda k:y0+q*(4.5-k)
+    r.rect(c,x0,y0,5*q,5*q,r.WASH)
+    r.rect(c,x0,row(1)-q/2,5*q,q,"#E2F0EC")
+    r.rect(c,col(3)-q/2,y0,q,5*q,"#E2E9F4")
+    for j in range(6):
+        r.line(c,x0,y0+j*q,x0+5*q,y0+j*q,r.RULE,.62)
+        r.line(c,x0+j*q,y0,x0+j*q,y0+5*q,r.RULE,.62)
+        if j < 5:
+            r.label(c,col(j),168,"c"+str(j),9.1,"Sans",r.MUTED,"center")
+            r.label(c,x0-10,row(j)-3,"r"+str(j),9.1,"Sans",r.MUTED,"right")
+    r.line(c,col(0),row(1),col(3),row(1),r.ACC,1.5)
+    r.line(c,col(3),row(1),col(3),row(4),"#325695",1.5)
+    for i,j in enumerate([1,0,4,2,3]):
+        ink=r.ACC if i==1 else "#325695" if i==4 else "#576369"
+        r.rect(c,col(j)-6,row(i)-6,12,12,ink)
+    gdot(c,col(3),row(1),r,"#803722","#803722",8,"?")
+    for i,(title,txt,ink) in enumerate([
+      ("Row source   (r1, c0)","Take 64 integrated values.",r.ACC),
+      ("Column source   (r4, c3)","Take 64 delayed values.","#325695"),
+      ("Target   (r1, c3)","Advance once and score.","#803722")]):
+        y=146-50*i
+        r.line(c,212,y+10,212,y-20,ink,2.5)
+        r.label(c,225,y,title,10.7,"Sansb",ink)
+        r.label(c,225,y-17,txt,10.3,"Sans",r.INK)
+
+
+def ofloor(c,w,h,r,data):
+    arr=[q for q in data["values"] if q[1]==32]
+    xx=lambda i:30+(w-62)*i/23
+    r.rect(c,xx(8),20,xx(9)-xx(8),151,r.PALE)
+    for i in (0,4,8,12,16,20,23):
+        r.line(c,xx(i),20,xx(i),171,r.RULE,.53)
+        r.label(c,xx(i),6,str(i),8.5,"Sans",r.MUTED,"center")
+    for j,(key,k,x,a,b,u,v,z,e) in enumerate(arr):
+        y=162-j*16.65
+        r.label(c,0,y-3,key,9.3,"Sansb",r.DARK)
+        ctrl=max(u,v,z)
+        r.line(c,xx(ctrl),y,xx(a),y,"#B7C6CA",1.5)
+        r.line(c,xx(a),y,xx(x),y,r.ACC,1.1)
+        r.line(c,xx(x),y-5,xx(x),y+5,r.ACC,1.4)
+        gdot(c,xx(a),y,r,r.ACC,r.ACC,3.6)
+        r.rect(c,xx(ctrl)-3.4,y-3.4,6.8,6.8,"#884523")
+        r.rect(c,xx(ctrl)-2.1,y-2.1,4.2,4.2,"#FFFFFF")
+        r.label(c,w,y-3,f"{ctrl} / {a}",8.9,"Sansb",r.DARK,"right")
+    r.label(c,30,180,"Control maximum",9.2,"Sansb","#884523")
+    r.label(c,xx(9),180,"Fixed exceptions",9.2,"Sansb",r.ACC)
+    r.label(c,w,180,"Count out of 23",9.2,"Sans",r.MUTED,"right")
+
+
+def ochange(c,w,h,r,data):
+    old=data["values"][:9]
+    new=data["values"][9:]
+    xx=lambda x:30+(w-61)*x/114
+    for i in (0,20,40,60,80,103,114):
+        colr="#9D4527" if i==103 else r.MUTED
+        r.line(c,xx(i),20,xx(i),149,r.RULE if i!=103 else colr,.63)
+        r.label(c,xx(i),6,str(i),8.5,"Sans",colr,"center")
+    for j,(a,b) in enumerate(zip(old,new)):
+        assert a[0]==b[0] and a[-2]==0
+        y=141-j*14.4
+        r.label(c,1,y-3,a[0],9.05,"Sansb",r.DARK)
+        r.rect(c,xx(b[-3]),y-5,xx(b[-1])-xx(b[-3]),10,"#CCE4DE")
+        r.line(c,xx(0),y,xx(b[-2]),y,"#31786A",1.0)
+        gdot(c,xx(0),y,r,"#FFFFFF","#386076",2.15)
+        gdot(c,xx(b[-2]),y,r,r.ACC,r.ACC,3.0)
+        r.label(c,w,y-3,str(b[-2]),9.1,"Sansb",r.DARK,"right")
+    r.label(c,30,157,"8k",9.1,"Sansb","#386076")
+    r.label(c,xx(26),157,"Entire range at 32k",9.1,"Sansb",r.ACC)
+    r.label(c,xx(103),157,"Target",9.05,"Sansb","#9D4527","center")
+
+def omass(c,w,h,r,data):
+    mass={(x,y):t for j,x,y,t in data["values"] if j==32}
+    assert sum(mass.values())==242448
+    def tint(n):
+        v=min(1,log10(n)/4.12)
+        return "#%02X%02X%02X"%tuple(round((1-v)*a+v*b) for a,b in
+                                    zip((212,230,229),(2,66,63)))
+    start,bot,x,y=34,32,23,7.55
+    for j in range(16):
+        r.line(c,start,bot+j*y,start+11*x,bot+j*y,r.RULE,.42)
+        if not j%3:
+            r.label(c,start-9,bot+j*y+y/2-3,str(5+j),8.75,"Sans",r.MUTED,"right")
+    for i in range(11):
+        r.line(c,start+i*x,bot,start+i*x,bot+y*16,r.RULE,.42)
+        r.label(c,start+i*x+x/2,bot-12,str(12+i),8.6,"Sans",r.MUTED,"center")
+    r.line(c,start,bot+16*y,start+11*x,bot+16*y,r.RULE,.42)
+    r.line(c,start+11*x,bot,start+11*x,bot+y*16,r.RULE,.42)
+    for (a,b),t in mass.items():
+        r.rect(c,start+(a-12)*x+.55,bot+(b-5)*y+.5,x-1.1,y-1,tint(t))
+    r.line(c,start+6*x,bot-2,start+6*x,bot+16*y+3,"#A14217",1.35,[4,2])
+    r.label(c,start+5.5*x,2,"Exceptional hits out of 23",9.5,"Sansb",r.DARK,"center")
+    r.label(c,start,163,"Held hits out of 114",9.5,"Sansb",r.DARK)
+    r.label(c,333,148,"Matching count",9.6,"Sansb",r.DARK)
+    for i,n in enumerate((1,10,100,1000,10000)):
+        ym=119-18*i
+        r.rect(c,334,ym-1,29,11,tint(n))
+        r.label(c,374,ym,str(f"{n:,}"),9.1,"Sans",r.DARK)
+    r.label(c,333,20,"Peak   "+f"{max(mass.values()):,}",9.7,"Sansb",r.ACC)
+
+
+def orelax(c,w,h,r,data):
+    arr=[z for z in data["values"] if z[1]==32]
+    start=144
+    x=lambda i:start+(w-180)*i/114
+    for j in (0,25,50,75,103,114):
+        r.line(c,x(j),20,x(j),h-5,r.RULE if j!=103 else r.ORANGE,.8)
+        r.label(c,x(j),5,str(j),8.6,"Sans",r.ORANGE if j==103 else r.MUTED,"center")
+    tags=["One matching","One per held target","Any local pair","Different local pairs","Left only","Right only"]
+    for u,tag in enumerate(tags):
+        y=147-u*21.1-(12 if u>3 else 0)
+        v=max(z[2+u] for z in arr)
+        colr=r.ACC if u<4 else "#55697D"
+        r.label(c,2,y-3,tag,9.6,"Sansb",r.DARK)
+        r.line(c,x(0),y,x(v),y,colr,9.6)
+        r.label(c,w-1,y-3,str(v),9.8,"Sansb",colr,"right")
+    r.line(c,2,67,start-11,67,r.RULE,.65)
+

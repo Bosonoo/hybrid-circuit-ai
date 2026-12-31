@@ -1,0 +1,55 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 181" width="960" height="366">
+<title>Figure 4</title><desc>Two legal assignments lead to compatible comparisons separately. No matching contains both A and C. A single set of scores has to respect all four arrows, a directed cycle. Arrows point from higher to lower required rank. Only participating donors are shown in colour.</desc>
+<text x="78.0459" y="15" font-size="11.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Assignment 1</text>
+<line x1="5" y1="24" x2="151.0919" y2="24" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<rect x="22.0459" y="40" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="35.0459" y="56" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">A</text>
+<rect x="108.0459" y="40" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="121.0459" y="56" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">B</text>
+<rect x="108.0459" y="105" width="26" height="24" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="121.0459" y="121" font-size="12" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">C</text>
+<rect x="22.0459" y="105" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="35.0459" y="121" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">D</text>
+<line x1="51.0459" y1="52" x2="102.0459" y2="52" fill="none" stroke="#375680" stroke-width="1.65"/>
+<path d="M105.0459 52 L100.0459 54.6 L100.0459 49.4 Z" fill="#375680" stroke="none" stroke-width="1"/>
+<line x1="35.0459" y1="102" x2="35.0459" y2="70" fill="none" stroke="#375680" stroke-width="1.65"/>
+<path d="M35.0459 67 L37.6459 72 L32.4459 72 Z" fill="#375680" stroke="none" stroke-width="1"/>
+<text x="78.0459" y="153" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">D &gt; A &gt; B</text>
+<text x="78.0459" y="170" font-size="10.25" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0 lost</text>
+<text x="234.1378" y="15" font-size="11.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Assignment 2</text>
+<line x1="161.0919" y1="24" x2="307.1837" y2="24" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<rect x="178.1378" y="40" width="26" height="24" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="191.1378" y="56" font-size="12" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">A</text>
+<rect x="264.1378" y="40" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="277.1378" y="56" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">B</text>
+<rect x="264.1378" y="105" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="277.1378" y="121" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">C</text>
+<rect x="178.1378" y="105" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="191.1378" y="121" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">D</text>
+<line x1="277.1378" y1="67" x2="277.1378" y2="99" fill="none" stroke="#943D20" stroke-width="1.65"/>
+<path d="M277.1378 102 L274.5378 97 L279.7378 97 Z" fill="#943D20" stroke="none" stroke-width="1"/>
+<line x1="261.1378" y1="117" x2="210.1378" y2="117" fill="none" stroke="#943D20" stroke-width="1.65"/>
+<path d="M207.1378 117 L212.1378 114.4 L212.1378 119.6 Z" fill="#943D20" stroke="none" stroke-width="1"/>
+<text x="234.1378" y="153" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">B &gt; C &gt; D</text>
+<text x="234.1378" y="170" font-size="10.25" text-anchor="middle" font-weight="bold" fill="#465D68" font-family="Calibri, Arial, sans-serif">0 lost</text>
+<text x="390.2297" y="15" font-size="11.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">One explanation</text>
+<line x1="317.1837" y1="24" x2="463.2756" y2="24" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<rect x="334.2297" y="40" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="347.2297" y="56" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">A</text>
+<rect x="420.2297" y="40" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="433.2297" y="56" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">B</text>
+<rect x="420.2297" y="105" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="433.2297" y="121" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">C</text>
+<rect x="334.2297" y="105" width="26" height="24" fill="#EAF1FA" stroke="none" stroke-width="1"/>
+<text x="347.2297" y="121" font-size="12" text-anchor="middle" font-weight="bold" fill="#375680" font-family="Calibri, Arial, sans-serif">D</text>
+<line x1="363.2297" y1="52" x2="414.2297" y2="52" fill="none" stroke="#375680" stroke-width="1.65"/>
+<path d="M417.2297 52 L412.2297 54.6 L412.2297 49.4 Z" fill="#375680" stroke="none" stroke-width="1"/>
+<line x1="433.2297" y1="67" x2="433.2297" y2="99" fill="none" stroke="#943D20" stroke-width="1.65"/>
+<path d="M433.2297 102 L430.6297 97 L435.8297 97 Z" fill="#943D20" stroke="none" stroke-width="1"/>
+<line x1="417.2297" y1="117" x2="366.2297" y2="117" fill="none" stroke="#943D20" stroke-width="1.65"/>
+<path d="M363.2297 117 L368.2297 114.4 L368.2297 119.6 Z" fill="#943D20" stroke="none" stroke-width="1"/>
+<line x1="347.2297" y1="102" x2="347.2297" y2="70" fill="none" stroke="#375680" stroke-width="1.65"/>
+<path d="M347.2297 67 L349.8297 72 L344.6297 72 Z" fill="#375680" stroke="none" stroke-width="1"/>
+<text x="390.2297" y="153" font-size="10.7" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">A &gt; B &gt; C &gt; D &gt; A</text>
+<text x="390.2297" y="170" font-size="10.25" text-anchor="middle" font-weight="bold" fill="#943D20" font-family="Calibri, Arial, sans-serif">At least 1 lost</text>
+</svg>

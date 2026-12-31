@@ -1,0 +1,362 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "section": "Abstract",
+   "words": 206,
+   "remaining": 133.0
+  },
+  {
+   "page": 2,
+   "section": "1   Question and evidence",
+   "words": 342,
+   "remaining": 99.4
+  },
+  {
+   "page": 3,
+   "section": "1.2   Design history",
+   "words": 274,
+   "remaining": 84.9
+  },
+  {
+   "page": 4,
+   "section": "2   Earlier investigations",
+   "words": 304,
+   "remaining": 114.3
+  },
+  {
+   "page": 5,
+   "section": "2.2   State interventions",
+   "words": 379,
+   "remaining": 77.8
+  },
+  {
+   "page": 6,
+   "section": "3   Problem construction",
+   "words": 308,
+   "remaining": 117.2
+  },
+  {
+   "page": 7,
+   "section": "3.3   Counterbalanced answers",
+   "words": 292,
+   "remaining": 97.3
+  },
+  {
+   "page": 8,
+   "section": "3.4   Network and query",
+   "words": 207,
+   "remaining": 188.7
+  },
+  {
+   "page": 9,
+   "section": "3.5   Why this particular split",
+   "words": 308,
+   "remaining": 112.6
+  },
+  {
+   "page": 10,
+   "section": "3.6   Learning protocol",
+   "words": 330,
+   "remaining": 137.2
+  },
+  {
+   "page": 11,
+   "section": "4   The examiner's choices",
+   "words": 190,
+   "remaining": 142.8
+  },
+  {
+   "page": 12,
+   "section": "4.1   Three different guarantees",
+   "words": 227,
+   "remaining": 173.3
+  },
+  {
+   "page": 13,
+   "section": "4.2   Removing easy routes",
+   "words": 286,
+   "remaining": 150.7
+  },
+  {
+   "page": 14,
+   "section": "5   First experiment",
+   "words": 172,
+   "remaining": 99.0
+  },
+  {
+   "page": 15,
+   "section": "5.2   The role of supervision",
+   "words": 315,
+   "remaining": 156.4
+  },
+  {
+   "page": 16,
+   "section": "5.4   Failed joint test",
+   "words": 67,
+   "remaining": 147.8
+  },
+  {
+   "page": 17,
+   "section": "5.5   A new prediction",
+   "words": 309,
+   "remaining": 177.0
+  },
+  {
+   "page": 18,
+   "section": "6   Fresh design",
+   "words": 248,
+   "remaining": 132.6
+  },
+  {
+   "page": 19,
+   "section": "6.1   Results on the fresh cohort",
+   "words": 175,
+   "remaining": 100.5
+  },
+  {
+   "page": 20,
+   "section": "6.2   Which addresses remain available",
+   "words": 165,
+   "remaining": 107.3
+  },
+  {
+   "page": 21,
+   "section": "6.3   Competing assignments",
+   "words": 190,
+   "remaining": 111.3
+  },
+  {
+   "page": 22,
+   "section": "6.3   All 36 choices",
+   "words": 84,
+   "remaining": 88.3
+  },
+  {
+   "page": 23,
+   "section": "6.4   Copy exclusion",
+   "words": 169,
+   "remaining": 120.7
+  },
+  {
+   "page": 24,
+   "section": "6.5   Decisions on the clean rule",
+   "words": 155,
+   "remaining": 136.6
+  },
+  {
+   "page": 25,
+   "section": "7   A shortcut",
+   "words": 242,
+   "remaining": 78.6
+  },
+  {
+   "page": 26,
+   "section": "7.2   An exact condition for two labels",
+   "words": 310,
+   "remaining": 123.3
+  },
+  {
+   "page": 27,
+   "section": "7.3   Locating all candidates",
+   "words": 312,
+   "remaining": 136.2
+  },
+  {
+   "page": 28,
+   "section": "7.4   Opportunities before opening the predictions",
+   "words": 377,
+   "remaining": 169.5
+  },
+  {
+   "page": 29,
+   "section": "7.4   Witnesses by version",
+   "words": 184,
+   "remaining": 119.2
+  },
+  {
+   "page": 30,
+   "section": "7.5   Stable neighbours",
+   "words": 312,
+   "remaining": 177.0
+  },
+  {
+   "page": 31,
+   "section": "7.7   The two-source results",
+   "words": 153,
+   "remaining": 139.6
+  },
+  {
+   "page": 32,
+   "section": "7.8   Two kinds of copy opportunity",
+   "words": 223,
+   "remaining": 80.0
+  },
+  {
+   "page": 33,
+   "section": "8   Interpretation",
+   "words": 329,
+   "remaining": 106.8
+  },
+  {
+   "page": 34,
+   "section": "8.2   Competing explanations",
+   "words": 346,
+   "remaining": 125.2
+  },
+  {
+   "page": 35,
+   "section": "8.3   Testable limits",
+   "words": 303,
+   "remaining": 156.4
+  },
+  {
+   "page": 36,
+   "section": "Appendix A   Exact counts",
+   "words": 301,
+   "remaining": 142.0
+  },
+  {
+   "page": 37,
+   "section": "Appendix A   Two algorithms",
+   "words": 327,
+   "remaining": 126.2
+  },
+  {
+   "page": 38,
+   "section": "Appendix A   Checks on denominators",
+   "words": 295,
+   "remaining": 141.5
+  },
+  {
+   "page": 39,
+   "section": "Appendix A   A calculation by hand",
+   "words": 247,
+   "remaining": 26.6
+  },
+  {
+   "page": 40,
+   "section": "Appendix B   Reproduction",
+   "words": 302,
+   "remaining": 66.9
+  },
+  {
+   "page": 41,
+   "section": "Appendix B   Cold rebuild",
+   "words": 226,
+   "remaining": 71.9
+  },
+  {
+   "page": 42,
+   "section": "Appendix C   Evidence and originality",
+   "words": 312,
+   "remaining": 106.6
+  },
+  {
+   "page": 43,
+   "section": "References    1–10",
+   "words": 4,
+   "remaining": 128.8
+  },
+  {
+   "page": 44,
+   "section": "References    11–21",
+   "words": 5,
+   "remaining": 94.4
+  },
+  {
+   "page": 45,
+   "section": "References    22–32",
+   "words": 5,
+   "remaining": 61.4
+  },
+  {
+   "page": 46,
+   "section": "References    33–42",
+   "words": 5,
+   "remaining": 128.8
+  },
+  {
+   "page": 47,
+   "section": "References    43–53",
+   "words": 5,
+   "remaining": 87.7
+  },
+  {
+   "page": 48,
+   "section": "References    54–64",
+   "words": 5,
+   "remaining": 87.7
+  }
+ ],
+ "references": {
+  "grover": 1,
+  "seat": 2,
+  "grid": 3,
+  "rulex": 4,
+  "zhang": 5,
+  "maennel": 6,
+  "power": 7,
+  "nanda": 8,
+  "varma": 9,
+  "raf": 10,
+  "atomic": 11,
+  "doshi": 12,
+  "du": 13,
+  "except": 14,
+  "liuco": 15,
+  "latent": 16,
+  "liska": 17,
+  "hupkes": 18,
+  "geo": 19,
+  "theory": 20,
+  "ica": 21,
+  "illusion": 22,
+  "meds": 23,
+  "whose": 24,
+  "joshi": 25,
+  "mainiloc": 26,
+  "shan": 27,
+  "desai": 28,
+  "learn": 29,
+  "knuth": 30,
+  "bproto": 31,
+  "ldproto": 32,
+  "adamw": 33,
+  "torch": 34,
+  "ftplan": 35,
+  "ftout": 36,
+  "trproto": 37,
+  "rp": 38,
+  "rpcheck": 39,
+  "rps": 40,
+  "auditop": 41,
+  "clear": 42,
+  "newplan": 43,
+  "opcase": 44,
+  "newdraw": 45,
+  "results": 46,
+  "cycle": 47,
+  "zadd": 48,
+  "scott": 49,
+  "harrison": 50,
+  "strauss": 51,
+  "allsop": 52,
+  "cycleopp": 53,
+  "more": 54,
+  "cyout": 55,
+  "frame": 56,
+  "framecheck": 57,
+  "pivout": 58,
+  "lippl": 59,
+  "berge": 60,
+  "lawler": 61,
+  "newcount": 62,
+  "directex": 63,
+  "publickit": 64
+ },
+ "missing": [],
+ "unused": [],
+ "notyet": [],
+ "targets": []
+}

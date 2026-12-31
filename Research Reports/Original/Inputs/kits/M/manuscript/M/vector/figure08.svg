@@ -1,0 +1,25 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 152" width="960" height="308">
+<title>Figure 8</title><desc>At the limiting grid spacing the apparent contact point is linear in x. A finite piecewise affine decision vanishes along that ray. The admissible intervals on the two sides must both move away from it. Movements here are exaggerated.</desc>
+<text x="3" y="20" font-size="10.3" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Both shift to one side</text>
+<line x1="5" y1="44" x2="463.2756" y2="44" fill="none" stroke="#B5C7CC" stroke-width="0.74"/>
+<line x1="102.1378" y1="44" x2="243.1378" y2="44" fill="none" stroke="#175E75" stroke-width="4.4"/>
+<circle cx="102.1378" cy="44" r="3.45" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<circle cx="243.1378" cy="44" r="3.45" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<line x1="254.1378" y1="44" x2="395.1378" y2="44" fill="none" stroke="#A04622" stroke-width="4.4"/>
+<circle cx="254.1378" cy="44" r="3.45" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<circle cx="395.1378" cy="44" r="3.45" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="234.1378" y1="51" x2="234.1378" y2="31" fill="none" stroke="#112834" stroke-width="1.24"/>
+<text x="234.1378" y="63" font-size="9.65" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">r(x)</text>
+<text x="466.2756" y="20" font-size="10.1" text-anchor="end" font-weight="bold" fill="#A04622" font-family="Calibri, Arial, sans-serif">Fails</text>
+<text x="3" y="89" font-size="10.3" text-anchor="start" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Both clear the dividing line</text>
+<line x1="5" y1="113" x2="463.2756" y2="113" fill="none" stroke="#B5C7CC" stroke-width="0.74"/>
+<line x1="84.1378" y1="113" x2="225.1378" y2="113" fill="none" stroke="#175E75" stroke-width="4.4"/>
+<circle cx="84.1378" cy="113" r="3.45" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<circle cx="225.1378" cy="113" r="3.45" fill="#175E75" stroke="#175E75" stroke-width="1"/>
+<line x1="243.1378" y1="113" x2="384.1378" y2="113" fill="none" stroke="#A04622" stroke-width="4.4"/>
+<circle cx="243.1378" cy="113" r="3.45" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<circle cx="384.1378" cy="113" r="3.45" fill="#A04622" stroke="#A04622" stroke-width="1"/>
+<line x1="234.1378" y1="120" x2="234.1378" y2="100" fill="none" stroke="#112834" stroke-width="1.24"/>
+<text x="234.1378" y="132" font-size="9.65" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">r(x)</text>
+<text x="466.2756" y="89" font-size="10.1" text-anchor="end" font-weight="bold" fill="#175E75" font-family="Calibri, Arial, sans-serif">Permitted</text>
+</svg>

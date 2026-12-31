@@ -1,0 +1,101 @@
+# Research materials for independent review
+
+[Screening scope](PAPER_SCOPE.md) · [Sparse verification and stronger bounds](HEAVYROWS.md) · [Worst-content thresholds](POLYWRITE.md) · [New state-exchange design](FACTORTABLE.md)
+
+These are two analyses of [Archive 190](https://github.com/Bosonoo/hybrid-circuit-ai/tree/492a6f1653cbeab7e9f7a8db465e4c29f07122b9/shared_board/chatgpt/circuit_v2) and related experiments. The [initial secondary plans](https://github.com/Bosonoo/hybrid-circuit-ai/commit/ab54e71fc8c48dbe470302404a95c61ec6f6463a) were public before computing the new contrasts. The design correction, follow-ups and tests retain the original gates. Neither a submission nor peer review is implied. SHA-256 digests identify evidence. Public reconstruction of a table and training a fresh model are different operations.
+
+## What does the timing of a memory read buy?
+
+For the latest reader mathematics, begin with [COATTAIN](COATTAIN.md) for the sharp ratio at a fixed row count, the explicit construction, exact equality test and rational results. [POLYWRITE](POLYWRITE.md) derives the reduction to a common incoming word and the directed audit. [WORDCOVER](WORDCOVER.md) classifies finite dictionaries with unused rivals. The sharp ratio over arbitrary categorical banks can be infinite even for the studied words. The largest measured ratio on the six open readers was only 1.4092. The [exact table](metrics/coattain_summary_001.csv) confirms 1,638 equalities and 53 strict gains among 1,691 admitted decisions. Two gains reached .01, both on one generated spelling.
+
+[SPELLRANGE](SPELLRANGE.md) reverses the problem, maximizing the gain over all incoming spelling dictionaries with each trained bank fixed. A positive difference is impossible for 1,211 of 1,691 eligible targets. [COUNTERNAMES](COUNTERNAMES.md) tests held names crossed with other interruptions. Keep that follow-up separate from the original assignment.
+
+On four additional interruptions, [COUNTERNAMES](COUNTERNAMES.md#results-and-replay) found seven threshold gains of at least .01 among 6,764 eligible repeated branches. With independent reads at each site, 5,249 of 5,289 strict losses were still excluded. The two fresh traversals agreed. [SOURCEHULL](SOURCEHULL.md#results-and-replay) fixes both texts. Of 144 input pairs, 116 impose a finite ratio and 28 allow arbitrarily large ratios. The six actual readers attained at most 1.02564 on the latter inputs. See [all article tables and plot values](reader_exhibits.py).
+
+[BUDGETREAD](BUDGETREAD.md#results-and-replay) adds a floor on initial readability. With margin at least 1/4, 140 of 144 word-set pairs admit simultaneous thresholds 1/5 precommitted and 1/3 adaptive. [ROWBUDGET](ROWBUDGET.md) gives a solver-free verification of which pairs can attain this separation. Two rows suffice for 137 and three are necessary on three more. The target and both word sets are known when constructing these examples. They do not measure trained performance.
+
+Additional tests use the same environments. To replay from the public records only, in this directory run
+
+```text
+python -I -B test_polywrite.py
+python -I -B polywrite_grade.py
+python -I -B test_coattain.py
+python -I -B coattain_grade.py
+python -I -B test_wordcover.py
+python -I -B wordcover.py
+python -I -B test_heavyrows.py
+python -I -B heavyrows.py
+python -I -B heavyrows_sparse.py
+python -I -B spellrange_grade.py
+python -I -B counternames_grade.py
+python -I -B sourcehull_study.py
+python -I -B budgetread_study.py
+python -I -B rowbudget_proof.py
+python -I -B reader_exhibits.py
+```
+
+For a full check of the weights perform the reader rebuild below and follow the reproduction sections in the individual method reports, including [HEAVYROWS](HEAVYROWS.md). In all timing comparisons a recovered string here means mathematical feasibility under an unrestricted convex read. The learned network may still choose the wrong read or action. Independent cells, model inputs and intermediate checkpoint files are outside this distribution.
+
+### Can intermediate thresholds do better?
+
+[LOSSPACK](LOSSPACK.md) solves 139 of 144 continuous maxima at margin floor 1/4, and all 144 at floor 1/2. [GAPCURVE](GAPCURVE.md) resolves the five remaining cases with exact interval certificates. Only five at the lower floor improve beyond both old levels. The prediction of at least twelve failed. The sharp one-position advantage under a categorical read is 3/20. With two linked positions, a gain arbitrarily close to one half is possible.
+
+### Could the advantage survive without helpful letters?
+
+[ALLRIVAL](ALLRIVAL.md) removes every interfering word that preserves even one target symbol. Its [upper bound and construction](ALLRIVAL_PROOF.md) give exact maxima on all 138 nonempty restricted dictionaries when the old bank is allowed to vary. [SAMEFLOOR](SAMEFLOOR.md) compares the six open fits at their own initial margins. Even though 1,443 decisions had positive ceilings, the actual banks had a positive difference in 24, reaching a tenth of the limit in five. This is a comparison of optimal reads allowed by their banks. It gives no credit for an autonomous answer.
+
+The [exhibit checker](reader_exhibits.py) regenerates the numerical tables from public files. The first isolated package check after adding SAMEFLOOR stopped at a missing local module on the search path. The script now resolves siblings from its own directory under isolated Python. Both local interpreters matched every table cell and 53 observations in the plot. No score changed. The high-precision constructions, replay details and failures are in the separate protocols linked above.
+
+## How much did the memory have to change?
+
+[READCONE](READCONE.md) regrades [FOOTHOLD](FOOTHOLD.md) from its per-probe margin intervals, answer flags and cross-reads. The three large fits share 96 histories and 288 answer probes. 181, 274 and 285 went from strictly accessible after the account to strictly excluded after one distractor. Of the 245, 156 and 201 wrong answers after rephrasing, 229, 135 and 190 remained accessible. Delayed misses were accessible in 66/264, 13/285 and 2/288 cases. The small circuit's third start missed the rephrasing majority prediction. A query can recover only what this particular spelling reader permits. The original bank tensors and pretrained bodies remain private. Recounting public scores cannot recover those witnesses.
+
+[ROWLOAD](ROWLOAD.md) asks what even a different query could recover, and how many rows must have taken a substantial write. For the three large fits, [the bound](metrics/rowload_bounds_001.csv) forces at least two row replacements above 25% in 53, 92 and 96 histories out of 96. This is a conditional lower bound. The [six new reader fits](metrics/rowload_open_001.csv) need no private inputs. The [measured row counts](metrics/rowload_calibration_001.csv) show how conservative this bound can be. It certified two or more in 354 of 576 repeated histories, though all 576 met that condition directly. Allowing a separate read per required letter and stop restored only 6 of 1,139 strict losses. On simultaneous fits all mechanistic thresholds held, contrary to the prediction that one or more would fall short. No fit passed a single delayed six-answer group jointly with the action criterion. These are isolated synthetic readers. They receive alphabetic word boundaries and symbol indicators and lack the learned visual and language parents.
+
+## Can a memory exchange recover an arbitrary lookup?
+
+[CROSSGRID](CROSSGRID.md) regrades [CROSSSEAT](CROSSSEAT.md) and supplies the exact donor complement for the two-layer split. The older ABBA test held the first layer fixed. All 27 new frozen checks verified the original state and the old symbolic choices. On randomly permuted training labels with weight decay, exchanging states recovered 94.36%, 85.42% and 84.20% of the practised labels even though the held rule scored only 3.92%, 4.56% and 6.25%. Mean agreement on the ordinarily wrong held cells was 56.38%, 52.35% and 52.39%. All three missed the 60% criterion. The overall negative-control prediction therefore failed. Correct results on both held corners of an unordered rectangle were 7,931, 7,961 and 7,727 of 7,969 for the three regularised true-rule fits. Rectangles reuse the same 529 cells. These counts do not represent independent training draws. See [checks](metrics/crossgrid_checks_001.csv), [controls](metrics/crossgrid_chance_001.csv) and the [new four-arm design](FACTORTABLE.md).
+
+[BLOCKSWAP](BLOCKSWAP.md) compares each individual state block against the two-block exchange. [LABELDOOR](LABELDOOR.md) asks if even a hindsight lookup table can recover the same answers given the two natural decisions and one donor identity. [TRANSVERSAL](TRANSVERSAL.md) tests one shared set of 23 unsupervised donors for all 414 other targets, counting the full distribution over 10,039,823 feasible assignments across three tables. The new training cohort is still running at this cutoff.
+
+## Public recount
+
+Use an unmodified checkout with LF line endings, in this directory, with assertions enabled. Original public-only checks for the swap study require Python. The new checks also use NumPy. Tested on CPython 3.13.14, NumPy 2.5.5. The original FOOTHOLD test uses an import from the working directory.
+
+```text
+python -I -B readcone.py
+python -I -B rowload.py
+python -I -B rowload_grade.py
+python -I -B test_grover_public.py
+python -I -B test_crossseat_public.py
+python -I -B crossgrid.py
+python -B -m unittest test_foothold test_readcone test_rowload test_crossgrid
+```
+
+[Inputs and checks](readcone.py) verify the public source files, receipts, stage joins and all archived summary intervals. The [row count](rowload.py) uses rational arithmetic, the [independent verifier](rowload_proof.py) directed integer rounding. Blank cells are never treated as victories. In READCONE `p`, `u`, `n` mean positive, unresolved, negative. A pair such as `pn` means a transition from positive to negative. Fractions with suffix `ppm` are scaled by one million. A missing denominator is -1. In ROWLOAD the public trial endpoints are integer units of 1e-8 logits, after gain 12. In CROSSGRID `U` is always a held cell. `Vtrain` is its practised opposite, `Vheld` its held opposite. The exploratory and confirmatory training draws are separate.
+
+## End-to-end public reader training
+
+Use a trusted, empty scratch directory outside any Git checkout with at least 17 GiB free. Replace WORK by that same absolute path in each command. This separate process uses PyTorch on the CPU. The tested study used PyTorch 2.14.1+cu130 with CUDA disabled and tokenizers 0.23.3, the latter imported by a legacy dependency. No tokenizer model or corpus is loaded. Source, software and numerical differences across machines can change hashes. Compare the new per-start scores separately in that event. Training checksums include the source bytes. Use LF endings. The original environment without tokenizers stopped at import before any update.
+
+```text
+python -I -B readcone.py --deck
+python -I -B rowload_fit.py WORK
+python -I -B rowload_exam.py WORK
+python -I -B rowload_exam.py WORK --reverse
+python -I -B rowload_grade.py --from-run WORK
+```
+
+A fresh run uses 2,048 updates per fit with a 10-update restart from step 100. The trainer stores weights and optimizer state locally. The comparison excludes wall times. The reverse examination recomputes each per-probe certificate in reverse order. Public rows contain symbolic or numeric outcomes and hashes only.
+
+## Recreating the missing opposite state
+
+The original public [GROVER protocol](GROVER.md) generates every input and specifies the 15 old fits. Practice state and timing are private. To recreate the complement, the nine electrical arms suffice. Run from this directory with a separate trusted scratch directory WORK, Python 3.13.14 and PyTorch 2.14.1+cpu. Substitute 1, 2 and 3 for I and rc, raw and shuffled for ARM, crossing both. Use forward slashes for I/ARM. Training is substantial. For a public score-only reconstruction just run the recount above.
+
+```text
+python -I -B grover_run.py WORK fit I/ARM
+python -I -B grover_run.py WORK check I/ARM
+python -I -B crossgrid_replay.py WORK --refit
+```
+
+The reference replay checked the original serialized files as well as the model, optimizer, complete sampled trajectory and configuration digests. The `--refit` switch ignores serialization bytes that include timing, still requiring exact semantic hashes. It cannot establish bit-for-bit equivalence on unrelated platforms. A new fit differing from the original is a replication attempt and should be retained separately.

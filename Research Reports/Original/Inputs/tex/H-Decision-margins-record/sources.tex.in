@@ -1,0 +1,115 @@
+\begingroup\small\raggedright
+
+\begin{thebibliography}{99}
+
+\bibitem{li} B. Z. Li, Z. C. Guo, J. Andreas (2025). (How) Do Language Models Track State? \emph{Proceedings of the 42nd International Conference on Machine Learning, PMLR 267, 34429–34452}. \href{https://proceedings.mlr.press/v267/li25r.html}{Source}.
+
+\bibitem{comm} S. Sukhbaatar, A. Szlam, R. Fergus (2016). Learning Multiagent Communication with Backpropagation. \emph{Advances in Neural Information Processing Systems 29}. \href{https://proceedings.neurips.cc/paper_files/paper/2016/hash/55b1927fdafef39c48e5b73b5d61ea60-Abstract.html}{Source}.
+
+\bibitem{yeh} G. Yehudai, E. Fetaya, E. Meirom, G. Chechik, H. Maron (2021). From Local Structures to Size Generalization in Graph Neural Networks. \emph{Proceedings of the 38th International Conference on Machine Learning, PMLR 139, 11975–11986}. \href{https://proceedings.mlr.press/v139/yehudai21a.html}{Source}.
+
+\bibitem{scan} Julien Brandoit, Arthur Fyon, Thomas Braipson, Tom Clara, Florent De Geeter, Pierre Sacré, Damien Ernst, Guillaume Drion (2026). Length-Independent State Tracking Under a Parallel Scan. \emph{arXiv 2609.32447v1 (preprint)}. \href{https://arxiv.org/abs/2609.32447v1}{arXiv 2609.32447v1}.
+
+\bibitem{deep} M. Zaheer, S. Kottur, S. Ravanbakhsh, B. Póczos, R. Salakhutdinov, A. J. Smola (2017). Deep Sets. \emph{Advances in Neural Information Processing Systems 30}. \href{https://papers.neurips.cc/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html}{Source}.
+
+\bibitem{wag} E. Wagstaff, F. Fuchs, M. Engelcke, I. Posner, M. A. Osborne (2019). On the Limitations of Representing Functions on Sets. \emph{Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 6487–6494}. \href{https://proceedings.mlr.press/v97/wagstaff19a.html}{Source}.
+
+\bibitem{wags} E. Wagstaff, F. B. Fuchs, M. Engelcke, M. A. Osborne, I. Posner (2022). Universal Approximation of Functions on Sets. \emph{Journal of Machine Learning Research 23(151), 1–56}. \href{https://www.jmlr.org/papers/v23/21-0730.html}{Source}.
+
+\bibitem{xu} K. Xu, W. Hu, J. Leskovec, S. Jegelka (2019). How Powerful are Graph Neural Networks? \emph{International Conference on Learning Representations}. \href{https://openreview.net/pdf?id=ryGs6iA5Km}{Source}.
+
+\bibitem{cardinal} S. Zhang, L. Xie (2020). Improving Attention Mechanism in Graph Neural Networks via Cardinality Preservation. \emph{Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence, 1395–1402}. \href{https://doi.org/10.24963/ijcai.2020/194}{doi\enspace 10.24963/ijcai.2020/194}.
+
+\bibitem{amir} T. Amir, S. J. Gortler, I. Avni, R. Ravina, N. Dym (2023). Neural Injective Functions for Multisets, Measures and Graphs via a Finite Witness Theorem. \emph{Advances in Neural Information Processing Systems 36, 42516–42551}. \href{https://doi.org/10.52202/075280-1845}{doi\enspace 10.52202/075280-1845}.
+
+\bibitem{dym} Y. Davidson, N. Dym (2025). On the Hölder Stability of Multiset and Graph Neural Networks. \emph{International Conference on Learning Representations}. \href{https://proceedings.iclr.cc/paper_files/paper/2025/hash/89d0d5c2f720921df93bbb8fef514571-Abstract-Conference.html}{Source}.
+
+\bibitem{hahn} M. Hahn (2020). Theoretical Limitations of Self-Attention in Neural Sequence Models. \emph{Transactions of the Association for Computational Linguistics 8, 156–171}. \href{https://doi.org/10.1162/tacl_a_00306}{doi\enspace 10.1162/tacl\_a\_00306}.
+
+\bibitem{chia} D. Chiang, P. Cholak (2022). Overcoming a Theoretical Limitation of Self-Attention. \emph{Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 7654–7664}. \href{https://doi.org/10.18653/v1/2022.acl-long.527}{doi\enspace 10.18653/v1/2022.acl-long.527}.
+
+\bibitem{attention} V. Castin, P. Ablin, G. Peyré (2024). How Smooth Is Attention? \emph{Proceedings of the 41st International Conference on Machine Learning, PMLR 235, 5817–5840}. \href{https://proceedings.mlr.press/v235/castin24a.html}{Source}.
+
+\bibitem{hahn2} M. Hahn, M. Rofin (2024). Why are Sensitive Functions Hard for Transformers? \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 14973–15008}. \href{https://doi.org/10.18653/v1/2024.acl-long.800}{doi\enspace 10.18653/v1/2024.acl-long.800}.
+
+\bibitem{kover} Blanka Köver, Alexandra Butoi, Anej Svete, Michael Hahn, Ryan Cotterell (2026). Understanding the Parameter Space Geometry of Transformers Encoding Boolean Functions. \emph{arXiv 2606.08768v1 (preprint)}. \href{https://arxiv.org/abs/2606.08768v1}{arXiv 2606.08768v1}.
+
+\bibitem{book} R. O'Donnell (2014). Analysis of Boolean Functions. \emph{Cambridge University Press}. \href{https://doi.org/10.1017/cbo9781139814782}{doi\enspace 10.1017/cbo9781139814782}.
+
+\bibitem{bruck} J. Bruck (1990). Harmonic Analysis of Polynomial Threshold Functions. \emph{SIAM Journal on Discrete Mathematics 3(2), 168–177}. \href{https://doi.org/10.1137/0403015}{doi\enspace 10.1137/0403015}.
+
+\bibitem{hsu} Daniel Hsu (2026). Lower bounds for one-layer transformers that compute parity. \emph{arXiv 2605.12171v1 (preprint)}. \href{https://arxiv.org/abs/2605.12171v1}{arXiv 2605.12171v1}.
+
+\bibitem{raj} Rajmohan Rajaraman, Ravi Sundaram, Amanuel Tesfaye (2026). The Head Complexity of Boolean Functions in Single-Layer Attention. \emph{arXiv 2609.04046v1 (preprint)}. \href{https://arxiv.org/abs/2609.04046v1}{arXiv 2609.04046v1}.
+
+\bibitem{viz} Karthik Viswanathan, Plamen Dimitrov, Stefano Rocca, Sarayu Sirikonda (2026). Formally Verified Autoresearch for Analyzing the Expressivity of Multi-Head Attention. \emph{arXiv 2610.25341v1 (preprint)}. \href{https://arxiv.org/abs/2610.25341v1}{arXiv 2610.25341v1}.
+
+\bibitem{tay} M. Sundararajan, K. Dhamdhere, A. Agarwal (2020). The Shapley Taylor Interaction Index. \emph{Proceedings of the 37th International Conference on Machine Learning, PMLR 119, 9259–9268}. \href{https://proceedings.mlr.press/v119/sundararajan20a.html}{Source}.
+
+\bibitem{fly} Hybrid Circuit AI Research Archive (2026). FLYSTITCH. Training and interventions on shared local cells. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 57aeec13e6dd}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/57aeec13e6ddacb2cc23d639d92f2e395c5e4a0f/shared_board/chatgpt/circuit_v2/FLYSTITCH.md}{Archived source}.
+
+\bibitem{mass} Hybrid Circuit AI Research Archive (2026). MASSWIRE. Finite and unbounded-population certificates. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 8ed90093771c}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/8ed90093771c227a9444481361a17890b16a216d/shared_board/chatgpt/circuit_v2/MASSWIRE.md}{Archived source}.
+
+\bibitem{smooth} Hybrid Circuit AI Research Archive (2026). SMOOTHWIRE. Score exponents and exact enumeration. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 7533a1696051}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/7533a169605164fdac9a7b3f9020645523396952/shared_board/chatgpt/circuit_v2/SMOOTHWIRE.md}{Archived source}.
+
+\bibitem{pin} Hybrid Circuit AI Research Archive (2026). PINWIRE. Registered score and interaction tests. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision e7be5d8f313a}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/e7be5d8f313a53507a8dc89665ca1848e515e195/shared_board/chatgpt/circuit_v2/PINWIRE.md}{Archived source}.
+
+\bibitem{ink} Hybrid Circuit AI Research Archive (2026). INKWIRE. Analytic control and protocol on initial parameters. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision dc00cbb4660d}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/dc00cbb4660dff98e94d09ced5f5645d0695311f/shared_board/chatgpt/circuit_v2/INKWIRE.md}{Archived source}.
+
+\bibitem{noise} Hybrid Circuit AI Research Archive (2026). PAIRWIRE. Noisy mixture exchange, local decisions and global ranking. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 5f9a351f397b}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/5f9a351f397b8694f5a8541ad49893a4595fe794/shared_board/chatgpt/circuit_v2/PAIRWIRE_PROOF.md}{Archived source}.
+
+\bibitem{mid} Hybrid Circuit AI Research Archive (2026). MIDWIRE. Intervention protocol for the new starts. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 8ed90093771c}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/8ed90093771c227a9444481361a17890b16a216d/shared_board/chatgpt/circuit_v2/MIDWIRE.md}{Archived source}.
+
+\bibitem{ray} Hybrid Circuit AI Research Archive (2026). RAYWIRE. Sharp normalized order without a reference count. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 61ac68008318}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/61ac680083181e2482b946acdf0ac4cc5ea84ab4/shared_board/chatgpt/circuit_v2/RAYWIRE.md}{Archived source}.
+
+\bibitem{reed} Hybrid Circuit AI Research Archive (2026). REEDWIRE. Smooth interpolation and rectified exchange. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 41f14f6d73c2}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/41f14f6d73c244260e314548e771506f7f38e006/shared_board/chatgpt/circuit_v2/REEDWIRE.md}{Archived source}.
+
+\bibitem{minimum} Hybrid Circuit AI Research Archive (2026). SMOOTHWIRE. Exact coefficients and erratum. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision ba63d92b3f9c}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/ba63d92b3f9c2cf50d8bc664f880703ee6dfd3c2/shared_board/chatgpt/circuit_v2/SMOOTHWIRE.md}{Archived source}.
+
+\bibitem{hornD} K. Hornik, M. Stinchcombe, H. White (1990). Universal approximation of an unknown mapping and its derivatives using multilayer feedforward networks. \emph{Neural Networks 3(5), 551–560}. \href{https://doi.org/10.1016/0893-6080(90)90005-6}{doi\enspace 10.1016/0893-6080(90)90005-6}.
+
+\bibitem{hork} K. Hornik (1991). Approximation capabilities of multilayer feedforward networks. \emph{Neural Networks 4(2), 251–257}. \href{https://doi.org/10.1016/0893-6080(91)90009-t}{doi\enspace 10.1016/0893-6080(91)90009-t}.
+
+\bibitem{ridge} A. Pinkus (1999). Approximation theory of the MLP model in neural networks. \emph{Acta Numerica 8, 143–195}. \href{https://doi.org/10.1017/s0962492900002919}{doi\enspace 10.1017/s0962492900002919}.
+
+\bibitem{deut} F. Deutsch (1966). Simultaneous Interpolation and Approximation in Topological Linear Spaces. \emph{SIAM Journal on Applied Mathematics 14(5), 1180–1190}. \href{https://doi.org/10.1137/0114095}{doi\enspace 10.1137/0114095}.
+
+\bibitem{herm} B. Llanas, S. Lantarón (2007). Hermite interpolation by neural networks. \emph{Applied Mathematics and Computation 191(2), 429–439}. \href{https://doi.org/10.1016/j.amc.2007.02.107}{doi\enspace 10.1016/j.amc.2007.02.107}.
+
+\bibitem{cho} K. Cho, B. van Merrienboer, C. Gulcehre, D. Bahdanau, F. Bougares, H. Schwenk, Y. Bengio (2014). Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation. \emph{Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), 1724–1734}. \href{https://doi.org/10.3115/v1/d14-1179}{doi\enspace 10.3115/v1/d14-1179}.
+
+\bibitem{torch} A. Paszke, S. Gross, F. Massa, A. Lerer, J. Bradbury, G. Chanan, T. Killeen, Z. Lin, N. Gimelshein, L. Antiga, A. Desmaison, A. Kopf, E. Yang, Z. DeVito, M. Raison, A. Tejani, S. Chilamkurthy, B. Steiner, L. Fang, J. Bai, S. Chintala (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. \emph{Advances in Neural Information Processing Systems 32}. \href{https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html}{Source}.
+
+\bibitem{mit} B. S. Mityagin (2020). The Zero Set of a Real Analytic Function. \emph{Mathematical Notes 107(3–4), 529–530}. \href{https://doi.org/10.1134/s0001434620030189}{doi\enspace 10.1134/s0001434620030189}.
+
+\bibitem{first} Hybrid Circuit AI Research Archive (2026). PINWIRE. Paired measurements on six development starts. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 640d2d718169}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/640d2d718169d3a46e19eb81bf265e1887a8aa23/shared_board/chatgpt/circuit_v2/PINWIRE.md}{Archived source}.
+
+\bibitem{adam} D. P. Kingma, J. Ba (2015). Adam: A Method for Stochastic Optimization. \emph{International Conference on Learning Representations}. \href{https://arxiv.org/abs/1412.6980}{arXiv 1412.6980}.
+
+\bibitem{ad} A. Griewank, A. Walther (2008). Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation. \emph{Society for Industrial and Applied Mathematics (2nd edition)}. \href{https://doi.org/10.1137/1.9780898717761}{doi\enspace 10.1137/1.9780898717761}.
+
+\bibitem{tuck} W. Tucker (2011). Validated Numerics: A Short Introduction to Rigorous Computations. \emph{Princeton University Press}. \href{https://doi.org/10.1515/9781400838974}{doi\enspace 10.1515/9781400838974}.
+
+\bibitem{fade} Hybrid Circuit AI Research Archive (2026). FADEWIRE. Sufficient-size calculation and boundary assumptions. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision e3ac7ce23a46}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/e3ac7ce23a4628743cde042f622af35b10b53ee1/shared_board/chatgpt/circuit_v2/FADEWIRE.md}{Archived source}.
+
+\bibitem{turn} Hybrid Circuit AI Research Archive (2026). TURNWIRE. Can a constant 50 percent hide a reversal? \emph{Exploratory protocol, Bosonoo/hybrid-circuit-ai, revision 5b9777a65e66}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/5b9777a65e66609e9db191761ffc6ec47ea1fcf0/shared_board/chatgpt/circuit_v2/TURNWIRE.md}{Archived source}.
+
+\bibitem{mtm} K. Makino, M. Berz (2003). Taylor models and other validated functional inclusion methods. \emph{International Journal of Pure and Applied Mathematics 6(3), 239–312}. \href{https://www.ijpam.eu/contents/2003-6-3/1/1.pdf}{Source}.
+
+\bibitem{rump} S. M. Rump (2010). Verification methods: Rigorous results using floating-point arithmetic. \emph{Acta Numerica 19, 287–449}. \href{https://doi.org/10.1017/s096249291000005x}{doi\enspace 10.1017/s096249291000005x}.
+
+\bibitem{veri} R. Ivanov, T. Carpenter, J. Weimer, R. Alur, G. Pappas, I. Lee (2021). Verisig 2.0: Verification of Neural Network Controllers Using Taylor Model Preconditioning. \emph{Computer Aided Verification, 249–262}. \href{https://doi.org/10.1007/978-3-030-81685-8_11}{doi\enspace 10.1007/978-3-030-81685-8\_11}.
+
+\bibitem{mark} Hybrid Circuit AI Research Archive (2026). MARKWIRE. Noise on the measured mean and variable unmarked sends. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 160194a5eec8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/160194a5eec80f43b5ba7a2d9042c32c719b5071/shared_board/chatgpt/circuit_v2/MARKWIRE.md}{Archived source}.
+
+\bibitem{rare} Hybrid Circuit AI Research Archive (2026). TIDEWAY. Success conditional on actual movement. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 2dcba7d84840}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/2dcba7d8484071131698c0719c493cb746bfa5b5/shared_board/chatgpt/circuit_v2/TIDEWAY.md}{Archived source}.
+
+\bibitem{priorities} Hybrid Circuit AI Research Archive (2026). FIXWIRE. The cost of also getting the earlier decisions right. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 57aac86e17b8}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/57aac86e17b85205cc26be5cd074c9c1205ace2c/shared_board/chatgpt/circuit_v2/FIXWIRE.md}{Archived source}.
+
+\bibitem{repeated} Hybrid Circuit AI Research Archive (2026). PINWIRE. Paired measurements on 24 additional networks. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 8d55bbccc885}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/8d55bbccc8851a5efd2f0ed20a94566a0d6efdae/shared_board/chatgpt/circuit_v2/PINWIRE.md}{Archived source}.
+
+\bibitem{turnfinal} Hybrid Circuit AI Research Archive (2026). TURNWIRE. Original cutoff and supplementary interval results. \emph{Source and verification, Bosonoo/hybrid-circuit-ai, revision 40df351bb502}. \href{https://github.com/Bosonoo/hybrid-circuit-ai/blob/40df351bb5028690a9a7195993db97a65675616c/shared_board/chatgpt/circuit_v2/TURNWIRE.md}{Archived source}.
+
+\end{thebibliography}
+
+\endgroup

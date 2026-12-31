@@ -1,0 +1,35 @@
+CIRCUIT RESEARCH    AUTHOR REVIEW    EDITION 02
+
+Extract the entire folder to a short path. Open Start.html.
+Index/ contains the current inventory, reference audit, searches
+and checks. The older Reading-map.html, Read-first.html and Audit/
+describe earlier snapshots. The 21 texts include short versions,
+supplements, overlapping analyses and one superseded draft.
+They should never be counted as 21 independent discoveries.
+
+Review guide  Index/Publication-review.pdf
+Lead paper    Lead-paper/W-Recombining-states.pdf
+Worked cases  Lead-paper/W-Explore.html
+Reproduction  Lead-paper/W-Recombining-states.zip
+Editable      TeX/W-Recombining-states.zip
+Later check   Lead-paper/W-Source-choice.pdf
+Verification  Lead-paper/W-Source-choice.zip
+Numerics      Lead-paper/W-Numerical-check.pdf
+Cross-check   Lead-paper/W-Numerical-check.zip
+
+See Index/Article-locations.csv for all titles, fixed revisions,
+numerical materials and references in BibTeX and CSL JSON.
+Read the corresponding README before reproducing a study.
+Open only from a trusted source and use a disposable work directory.
+The articles are drafts. Author names and contributions, priority
+review and venue decisions are outstanding. No paper has been
+submitted by the assistant or represented as peer reviewed.
+
+Check the delivered archive against its independently provided SHA-256.
+To check the extracted files on a trusted copy, run from the top folder
+
+    python -I -B check_release.py
+
+Do not load untrusted checkpoints. Private model states and third-party
+training corpora are not included. Full numerical tests and rebuild times
+are specific to each study and require separate commands.

@@ -1,0 +1,307 @@
+{
+  "project": "shared_board/chatgpt/circuit_v2/",
+  "repo": "Bosonoo/hybrid-circuit-ai",
+  "revision": "dc6f4e31276a9b7417cf08ee71bcedbcf9dee547",
+  "source": {
+    "LICENSE": {
+      "bytes": 34524,
+      "git_blob": "fe6b9036ba1818c79c15f802a586a9711ece2b97",
+      "sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed"
+    },
+    "TILTCUT.md": {
+      "bytes": 10060,
+      "git_blob": "c1703f1020ef32c59d287539a9daf488c036d21e",
+      "sha256": "a903067fbc3134199ed4bc2ff5e973cf8a3a3ae1c03816c12887d6710c102c06"
+    },
+    "TILTCUT_PROOF.md": {
+      "bytes": 14312,
+      "git_blob": "6d136ebe7c6300d9b37205ed6cd97e5399d7b0aa",
+      "sha256": "484cd7c1e81ed8e8eaafcc2fe4829a433b241bce00fae127073acd8139f36526"
+    },
+    "TILTEDGE.md": {
+      "bytes": 5992,
+      "git_blob": "027d28b5479fc9681ae442e3b13ff8bccdcbbc0a",
+      "sha256": "0be659f9d13bf60f52a269cf5a62b71a6584da7dd38e6372e35590eb57597454"
+    },
+    "TILTEDGE_PROOF.md": {
+      "bytes": 10919,
+      "git_blob": "c4b368100eb56c844a24fba427057f23f3b37cff",
+      "sha256": "d18089d65d935cf7fc2d8d0242821929c0f001c0369dd551b06db3c965e796f5"
+    },
+    "TILTFORK.md": {
+      "bytes": 7736,
+      "git_blob": "96d578c0ff209512090fcc8351cb41638d330bdd",
+      "sha256": "57d66040821e5319d311143226cb320c0e4e48a4788a48bb96ad3156f90f2fe8"
+    },
+    "TILTFORK_PROOF.md": {
+      "bytes": 12752,
+      "git_blob": "54d970d3751803ad6a779a9d92c25764cb4f68f7",
+      "sha256": "414f1dc1c973a1c38824a5745f58b78563bbe8066ddd2af8166196f4aca7212b"
+    },
+    "TILTMASS.md": {
+      "bytes": 6630,
+      "git_blob": "33433dfcd165f354978fce0828e1b2594e41d7e8",
+      "sha256": "b5db3227e51226f89c9118eaf71a6136422aeab1aa855e325e672ba9eabb65ca"
+    },
+    "TILTMASS_PROOF.md": {
+      "bytes": 7584,
+      "git_blob": "0389a4d3744708d9b34925358e8c61e9df0e1183",
+      "sha256": "318e158c109650ccef69608b2636e5251d9206b94b8d035a86a1498c7d5e2f8a"
+    },
+    "TILTPAIR.md": {
+      "bytes": 6182,
+      "git_blob": "154206ed7140b67bf72a78c2b46ccbbb5dfd1557",
+      "sha256": "a9bcc4b7e9dba467a116cfa561b11cf03628e2e9b912908b20bd57d7fe03ab7d"
+    },
+    "TILTPAIR_PROOF.md": {
+      "bytes": 4800,
+      "git_blob": "d7e7a45b8fdbf42226f7142c5b8ed12f3c38ad47",
+      "sha256": "e1ecbec3f13f397e64175857ec0020447a96ef9871b40e205b6f39725796b7f7"
+    },
+    "TILTSHADOW.md": {
+      "bytes": 7115,
+      "git_blob": "7f3ec35f879a94d27043fd924c3bb65896cad202",
+      "sha256": "a5147bb96ce08015cfae5b4121433f1c20eb3fb968306b931aa87b430ebb11a2"
+    },
+    "TILTSHADOW_PROOF.md": {
+      "bytes": 7055,
+      "git_blob": "551a1b6289603cebf3dba201653036742103faf4",
+      "sha256": "5eba068861b38d788e25a34d88a404872892dddbfb587d6956e276bc572f47d2"
+    },
+    "TILTSPLIT.md": {
+      "bytes": 5439,
+      "git_blob": "9594f72638d8f1729dcac01298540fe5e03a5d83",
+      "sha256": "ab799918357c09ea9ceb72a064a8325dd1cbb97e91042d8faf8046f9a45675c5"
+    },
+    "TILTSPLIT_PROOF.md": {
+      "bytes": 4253,
+      "git_blob": "a9ba0cfd14be2bcb01c383a531c5996bf1d5c018",
+      "sha256": "464cad9562c3f34e46e3335123940c83c5b433bb0101dcd141ea5beeeb0ef206"
+    },
+    "TILTSUM.md": {
+      "bytes": 7952,
+      "git_blob": "a3b8c0bceed818973d46ac77f6d8d9ec10732f3c",
+      "sha256": "649a48517b95c3572b3ac341d1700d9e87bd4c20b18c798e30e095e660a68443"
+    },
+    "TILTSUM_PROOF.md": {
+      "bytes": 15044,
+      "git_blob": "fd0c413318788e5e1f6cbf6143c83436a2390de5",
+      "sha256": "d19e4452cffaa2bd41a8d2d9884ff7655d4ab3b2234a78bf7dff970ea7dd0657"
+    },
+    "metrics/tiltcut_charges_001.csv": {
+      "bytes": 663,
+      "git_blob": "7a0da827817947fbca9a04fb2e8cadc3de1f2171",
+      "sha256": "9941f4a687fb8a47c2f2e729fa324ac8e38b4baae33f6f322a5482dce8340f84"
+    },
+    "metrics/tiltcut_edges_001.csv": {
+      "bytes": 3351,
+      "git_blob": "c695e5cbe8b39c90c05c7ef648f9d52bcc2bf125",
+      "sha256": "0348b829794adab6d7c6e1a3305aae9009ff82618017468d5f87833b7b4f6d18"
+    },
+    "metrics/tiltcut_entropy_001.csv": {
+      "bytes": 812,
+      "git_blob": "f943197cb597a410dfd0967be0f8137e1d0e867b",
+      "sha256": "80972266aa5c3034b7afc0b91a0b763f29404cf59e37cd9caa67e5dbfa9c46c8"
+    },
+    "metrics/tiltcut_fork_001.csv": {
+      "bytes": 2518,
+      "git_blob": "6d2fb89dd66352363b0b9f3b217dbdfc944d2832",
+      "sha256": "acc505968ca99fec8a3e75143e5e5bdcc3fc16464570469cf3edc2b58a057de8"
+    },
+    "metrics/tiltcut_link_bounds_001.csv": {
+      "bytes": 1263,
+      "git_blob": "cffdca817aba6b3e50191264cc20d53db2ffa743",
+      "sha256": "6c800937dcd02ad61afc2723f0b5f9f06a1b0814e9f07e2a77b623f2661e0b2a"
+    },
+    "metrics/tiltcut_links_001.csv": {
+      "bytes": 2338,
+      "git_blob": "5837df9de53de26cdf6b0d67080131f4d52176cf",
+      "sha256": "eec29c49a7550505694c14d27c330ed259ebc699bdaf4a98f5549b5ba71d9a5d"
+    },
+    "metrics/tiltcut_mass_001.csv": {
+      "bytes": 1066,
+      "git_blob": "d519eca1e6f87c47fe6a4497f1348bc3c7f7efbf",
+      "sha256": "975c344b26b1e61b37304f54120cf2849631b55324f59bf6f718b636afd31dcb"
+    },
+    "metrics/tiltcut_pair_001.csv": {
+      "bytes": 1473,
+      "git_blob": "f1167b73039f5de575ee98431f39c67804c16f43",
+      "sha256": "4206a97ff2e6b324689df17843ce43cb2860800fce78750ee53b3c822a13c147"
+    },
+    "metrics/tiltcut_scalar_001.csv": {
+      "bytes": 2767,
+      "git_blob": "ffd47e144b424861b7e831f47d1073f08d9d68c7",
+      "sha256": "48e80d5594c12a604ad5204924600605ad3a7c14e697412583e554e12b3fe67b"
+    },
+    "metrics/tiltcut_shadow_deletion_001.csv": {
+      "bytes": 226,
+      "git_blob": "88aa033de2cc39a03215fcf89bf6ff3b42a6e382",
+      "sha256": "3b118f7d251c24e7942c03da85b1dfcb918945099224c2caa63d2e0194fe7d1d"
+    },
+    "metrics/tiltcut_shadow_old_001.csv": {
+      "bytes": 1216,
+      "git_blob": "8a944ed397504587c079348f6dbe0540460d4f39",
+      "sha256": "f9f57075e7016cc1f9c3efdd48e361e0c53def8f819482020e30f0b5c08a356f"
+    },
+    "metrics/tiltcut_shadow_product_001.csv": {
+      "bytes": 1663,
+      "git_blob": "0c66c61644d7847daedafcd4411b815e0ed864e6",
+      "sha256": "b889bb2df923af5d522c0ce2c3d7efa070b4c4af7fb9f4336addf16499351095"
+    },
+    "metrics/tiltcut_shadow_ternary_001.csv": {
+      "bytes": 111,
+      "git_blob": "555a865845629be6bc5dd3261284039b5cb4faa0",
+      "sha256": "e46de6b789c78cb7afdaa4855b4ca29a477de29725fbe759355300ba6c18487f"
+    },
+    "metrics/tiltcut_single_001.csv": {
+      "bytes": 879,
+      "git_blob": "b8843b8bd6632dddb2952fe0edaf92394b455030",
+      "sha256": "b0b41254d2a070e500618a076a9d31008c004525ad8c993b78189a092162197f"
+    },
+    "metrics/tiltcut_split_001.csv": {
+      "bytes": 931,
+      "git_blob": "00e7f15569927f58cbe25b31d681f2db5ce74f3d",
+      "sha256": "a9b2f3984671b312d9ba4a47a9e7180e71fc1c03d8e46bf5e26be16dc3b99745"
+    },
+    "metrics/tiltcut_steps_001.csv": {
+      "bytes": 2381,
+      "git_blob": "2ee10197b93ad0336ae339aed7748202bd457e37",
+      "sha256": "31dc8d59f71fed65a2948a7000916199e085b4472d0aeb70fb3f08cd585544b1"
+    },
+    "metrics/tiltcut_uniform_001.csv": {
+      "bytes": 2725,
+      "git_blob": "39f89f1c03e6b2677705b29a238be2c40ae9c798",
+      "sha256": "90798b993f99f1ca9b210e90221e9c8d1e73818354197f401bb2334b2dba7fbe"
+    },
+    "metrics/tiltcut_uniform_bounds_001.csv": {
+      "bytes": 1339,
+      "git_blob": "2adf56067a67d62a4f2dcbfc385589a057e01c92",
+      "sha256": "a197c89f7bab5eb84d91f35999d7d8597813a1f3dd0115a0fd9de2efb54534c8"
+    },
+    "metrics/tiltcut_weights_001.csv": {
+      "bytes": 2331,
+      "git_blob": "a277a89e239baa289f9c18a6f6390b25b3d647b3",
+      "sha256": "a05f4a1e6871a4b0b4f5f22bcdbdfa5faa870ce92964d641d0e8914240f62240"
+    },
+    "test_tiltcut.py": {
+      "bytes": 5441,
+      "git_blob": "311ef444c823546ba065f08f961c800d4a22ffcc",
+      "sha256": "d7248e754c0a5f7949c52798444b9264f2a9b164e8f3d77edd7463deb3ec94e0"
+    },
+    "test_tiltedge.py": {
+      "bytes": 4780,
+      "git_blob": "54189f8661642cefa04991c9debfd7de470ca00f",
+      "sha256": "36c5032b99e658b07efa7f0c2aa18f6f87dbf0b6c309ac54557a144e63f79d43"
+    },
+    "test_tiltfork.py": {
+      "bytes": 4052,
+      "git_blob": "b1a4d886ea2d42d398543871654f08d95c25690b",
+      "sha256": "a2755fe4aeab87f67a92f799ee78276c0fa6cca7b2447c13e2acc2c43de599b6"
+    },
+    "test_tiltmass.py": {
+      "bytes": 1657,
+      "git_blob": "a163396b3eece746189078fb27f893ec89a17690",
+      "sha256": "1d5be63a9ba1accb57e138095b90028774ca3342d02d900d968ffdd8c33e37d4"
+    },
+    "test_tiltpair.py": {
+      "bytes": 1646,
+      "git_blob": "52f4f6364543968c9eaad6ebcdfc8e3506730d27",
+      "sha256": "66c50d9e9cf887bf82f9659ca67eff1d349f18e0dfe82d97d5bf1498c2aea558"
+    },
+    "test_tiltshadow.py": {
+      "bytes": 1426,
+      "git_blob": "a7fa927a5e3fabe029b520e4c01052135308fe89",
+      "sha256": "0ea0a618a306cd9bda5fb103e76be55ee8bbd959f3859f63074372409fbb71a7"
+    },
+    "test_tiltsplit.py": {
+      "bytes": 2107,
+      "git_blob": "253143d6bce68e27bb7f7a22b96e00550b754fdf",
+      "sha256": "f93f15b8463bac51efda0b193f6c2f10ffe7c232eef973006ade7f27def216d5"
+    },
+    "test_tiltsum.py": {
+      "bytes": 5483,
+      "git_blob": "841aa6cc6f29700a90053d793a68a6a409ee92bc",
+      "sha256": "abe1e7f35d5e42daf3bd21dc2dc88539982c77136f005eee9b5ea8d549dcdb9b"
+    },
+    "tiltcut.py": {
+      "bytes": 6655,
+      "git_blob": "e6686a7ff86365c245a1e1e27fb41fc22045c501",
+      "sha256": "682c6a36c8297b405c9443f89f336e71b14316f43e24e1ed61635e24995a18ad"
+    },
+    "tiltcut_check.py": {
+      "bytes": 2566,
+      "git_blob": "e6ecc243a68811de0e0b8e10df7dd218988fa7ec",
+      "sha256": "b7381c9f2c9bbcbf7c7cb679be2c9b063eb1d96cdd936310f843de74ee6705d8"
+    },
+    "tiltcut_entropy.py": {
+      "bytes": 4628,
+      "git_blob": "e1076bfa6d5a5ca0e6eb02e054b320e4aea5d149",
+      "sha256": "60f89a28ae8d3fc7a600fcb44db0aeb6ab0250e95cc0e84202a37a3e35dfa352"
+    },
+    "tiltcut_exhibits.py": {
+      "bytes": 7166,
+      "git_blob": "241bdb490f1516ec26fca2974c3c8db9ce3a4fcc",
+      "sha256": "8f685274665f08f4d2a2254812c8290ac74e369487c8283b1ea0ca648b38226b"
+    },
+    "tiltedge.py": {
+      "bytes": 9666,
+      "git_blob": "a842d12fe00c26ef4b83b86e04cd83e0eca426ba",
+      "sha256": "4128debe28ad81d97135cbc51af210cc858f610238dcd12fbddd186fa4464d01"
+    },
+    "tiltedge_exhibits.py": {
+      "bytes": 3031,
+      "git_blob": "e88a4d4994fc6fa94e10f2a931a33132d10cc933",
+      "sha256": "23ec48e3366f44e8fb9b0cfa5fbb35c519befe85734278712b1fa20222976a3f"
+    },
+    "tiltfork.py": {
+      "bytes": 11667,
+      "git_blob": "e8dc4eb00b90600ac66e2fbad26f43ff15c567c4",
+      "sha256": "2a5136f7db3be378abd5d7216a017a6faeb4519a165f076633118fdef60a97c0"
+    },
+    "tiltfork_exhibits.py": {
+      "bytes": 3738,
+      "git_blob": "43accae44a965771846efdbf3ce4770998b8628b",
+      "sha256": "590eb29f0f93ed114b5c82c9d20860acc47637597ed81ad038d9b3e769d01f71"
+    },
+    "tiltmass.py": {
+      "bytes": 8212,
+      "git_blob": "d5140561a5549d74f0857d9441d3204ea84b09d3",
+      "sha256": "0d5a497850aaba7e4dae492d1b3e2160ca3c1dccb7747d4a2250af995c1ddf75"
+    },
+    "tiltpair.py": {
+      "bytes": 7569,
+      "git_blob": "cd75812e5cca3c3d2e651700fe998eb536051036",
+      "sha256": "b60148321866539a9ffe0aa01c115e22210ed402831ed91665b30f2017b40f4f"
+    },
+    "tiltpair_exhibits.py": {
+      "bytes": 3357,
+      "git_blob": "469300ed8c06691405ba0fc81f59573747a6cc76",
+      "sha256": "4a5aef7136d72e34ac4939cd0648369ea33846bb0b87b2ee23268d2ffb9cfd8c"
+    },
+    "tiltshadow.py": {
+      "bytes": 6846,
+      "git_blob": "9326c9aa6ef70049db17c0849b8d68b5d5f2fa40",
+      "sha256": "d33efe9f616603fdb2d28a4293fee1c923224d8a575a3467b9943addef28a35e"
+    },
+    "tiltsplit.py": {
+      "bytes": 7524,
+      "git_blob": "9d21c150b3f89ed55b7ff8e1677dd4d3402bdcd9",
+      "sha256": "e7f349a870b8c9d81b90ef0da8109eeca4f0f3c0328356c3a1a72566041eb9b7"
+    },
+    "tiltsplit_exhibits.py": {
+      "bytes": 1969,
+      "git_blob": "12dff6fdc243dd9a3db737b773d1cc98b5e26f4e",
+      "sha256": "c6a9c4b03a45b461910afc45311ea1e83903e5c4a8f017433311b238308e995e"
+    },
+    "tiltsum.py": {
+      "bytes": 14946,
+      "git_blob": "b92e83dd3365fc82f769e5ea22630e3a1721c73b",
+      "sha256": "da4c5a78433a113af6f268cb106ff601f9620f6a2508a73cd05786863bbfb0c1"
+    },
+    "tiltsum_exhibits.py": {
+      "bytes": 4787,
+      "git_blob": "635134dc50f0d6a5fbc4d10d35ba8aca16a1f8b8",
+      "sha256": "35add578a68e3885bc435a6184d414cf867c16f7e4983ed262037f7d2a297f9a"
+    }
+  }
+}

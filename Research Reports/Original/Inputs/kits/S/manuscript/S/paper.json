@@ -1,0 +1,18 @@
+{
+  "title": "How far outside the span must a winner go to keep its lead?",
+  "short": "When a win must keep its lead",
+  "subject": "A fixed-norm sensitivity analysis for joint recurrent feedback under multiclass margin constraints",
+  "keywords": "Prediction margins, recurrent memory, feedback, geometry, fixed norm, optimization, support functions, copositivity",
+  "series": "Mathematical supplement    /    Joint feedback",
+  "commit": "2516b93f60ba55a3b7e9e5e4033fd595cbf4b088",
+  "date": "31 December 2026",
+  "base": "https://github.com/Bosonoo/hybrid-circuit-ai/tree/",
+  "project": "/shared_board/chatgpt/circuit_v2/",
+  "accent": "#00685E",
+  "pale": "#E4F1EF",
+  "math_spacing": true,
+  "reader_type": [
+    12.6,
+    18.3
+  ]
+}

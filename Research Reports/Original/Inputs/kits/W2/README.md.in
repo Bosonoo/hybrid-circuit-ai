@@ -1,0 +1,39 @@
+# Verifying the exchanged answers with a second implementation
+
+This is a numerical supplement to *Recovering exceptions by recombining recurrent states*. It reuses the networks in W. It contributes no additional training cases or independent replication by another research team.
+
+* [Question and thresholds](PAPER_NUMERICS.md)
+* [Results, limits and column definitions](PAPER_NUMERICS_RESULTS.md)
+* [Public sources](https://github.com/Bosonoo/hybrid-circuit-ai/tree/24622b77900b89d0c3d515653df1d41ba368d587/shared_board/chatgpt/circuit_v2)
+* [Constituent files and SHA-256 values](CHECKSUMS.sha256)
+
+This archive contains the same 97 source files as Y in the lead kit, together with the two reports, four programs, the 72-endpoint comparison and the trace of changes. The new program reads the published winners and logits. It then implements the recurrence directly in NumPy. The original fitting and forward code is present to support shared input generation, file checks, inspection and comparison.
+
+## Quick check
+
+Use CPython 3.13.14 with NumPy 2.5.5, in a fresh directory with assertions on. From the directory containing this file run
+
+~~~text
+python -I -B test_paper_numerics.py
+python -I -B paper_numerics.py
+python -I -B paper_numeric_changes.py
+python -I -B -S paper_numeric_pairs.py
+~~~
+
+The first command runs unit tests. The next two read the saved comparison and the trace. The fourth command uses the standard library to check the 26 addresses against both networks’ published answers. None loads model parameters.
+
+## From locally fitted models
+
+This step additionally uses the CPython-compatible CPU build of PyTorch 2.14.1. Start with the two original rebuilds V and X, described in Appendix C of W. Each takes an unused absolute work directory outside the source tree. Use their pinned drivers, as supplied in the lead kit. If you have already recreated the two studies you can reuse their trusted output. The numerical test does not need to train new models or write into those folders. No checkpoint is shipped here.
+
+From this directory replace WORK_V and WORK_X with the two absolute paths. Only use checkpoints you built yourself. Do not accept a model file from an unknown source. Run each from a separate process. To account for an earlier traversal specify --elapsed followed by its duration in seconds.
+
+~~~text
+python -I -B paper_numerics.py WORK_V WORK_X
+python -I -B paper_numerics.py WORK_V WORK_X --reverse
+python -I -B paper_numeric_changes.py WORK_V WORK_X
+~~~
+
+The order of the input directories is fixed even for the reversed computation. In verification mode the script refuses a different decision digest and prints the largest change in the three reported numerical magnitudes. Report any discrepancy, the versions of the libraries and the hardware. Numerical equivalence across arbitrary implementations or hardware is outside the claim.
+
+The last command is a retrospective check of affected inputs. It also runs the original model with its fitted binary32 coefficients to measure the top-two margins on cases that changed. It is separate from the independent forward calculation.

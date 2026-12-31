@@ -1,0 +1,60 @@
+# Same reminders, different tests
+
+Supplement to *Recovering exceptions by recombining recurrent states*.
+This addendum examines the same two cohorts after the primary results were
+available. It is not an additional experiment with previously untouched data.
+
+Read article.pdf or article.html. The original public study design, results
+and limitations appear in MATCHWEIGHT.md and MATCHWEIGHT_RESULTS.md.
+The project portion of this package matches the public tree at
+[revision a1b4ec5ee6346a6786f2d4770d33e46d5ca70d5b](https://github.com/Bosonoo/hybrid-circuit-ai/tree/a1b4ec5ee6346a6786f2d4770d33e46d5ca70d5b/shared_board/chatgpt/circuit_v2).
+The PDFs and HTML are separate author materials.
+
+## Verification
+
+Extract in a fresh empty folder. The measurement checks use only the Python
+standard library. The tested version is CPython 3.13.14 with assertions enabled.
+Run from the directory containing this file.
+
+~~~text
+python -I -B -S test_matchweight.py
+python -I -B -S matchweight_example.py
+python -I -B -S matchweight_tables.py
+python -I -B -S matchweight.py
+python -I -B -S matchweight.py --reverse
+python -I -B -S check_matchweight.py
+~~~
+
+The first command checks permutations on small graphs, exact binary conversion
+and all primary masks against all two-control families. The second shows the
+J3 counterexample at three corners. The third checks the printed counts.
+The next two recover the new measurements
+using residual matching counts in both orientations and compare them against
+the published records. The last command visits each matching, rebuilds the
+aggregate results with ordinary Python sets, checks the local witnesses and
+checks a separate count with one vote per distinct local source choice.
+Expect several minutes on a CPU. No weights, downloads, writes to results
+or accelerator are needed. Never supply --write to verify these tables.
+
+The whole collection's check_release.py verifies the digest of each file in
+this ZIP against CHECKSUMS.sha256. To verify just the extracted kit, from this
+directory run the following with trusted Python.
+
+~~~python
+from pathlib import Path
+from hashlib import sha256
+for line in Path("CHECKSUMS.sha256").read_text("ascii").splitlines():
+    expected, name = line.split("  ", 1)
+    p = Path(name)
+    assert p.resolve().is_relative_to(Path.cwd().resolve())
+    assert p.is_file() and sha256(p.read_bytes()).hexdigest() == expected
+~~~
+
+The tests start with fixed published predictions and intact logits.
+Retraining belongs to V and X in the lead paper's kit. The Y verifier compares
+intact scores against rebuilt checkpoints. See the lead article, Appendix C, and
+the methods note in the Git repository for instructions.
+
+The later work uses only synthetic examples. It involved OpenAI-assisted
+analysis and writing. The human author must review the results and attribution
+before submission. No human author, affiliation or venue is assumed.

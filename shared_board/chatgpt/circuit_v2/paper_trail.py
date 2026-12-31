@@ -23,6 +23,8 @@ import publication as current
 BASE=scope.REFS["hand"]
 PREFIX=scope.PREFIX
 ROOT=current.OUT
+REPORTS="Research Reports/"
+MANIFEST="MANIFEST.csv"
 
 
 def git(*args,data=None):
@@ -50,12 +52,15 @@ def changes(old,new):
     for k in range(0,len(items)-1,2):
         m,n,p,q,status=items[k].decode().split()
         name=items[k+1].decode("utf8")
-        if not name.startswith(PREFIX):
+        if name.startswith(PREFIX):
+            group,local="study",name[len(PREFIX):]
+        elif name.startswith(REPORTS):
+            group,local="report",name[len(REPORTS):]
+        else:
             raise RuntimeError("unexpected path outside the research directory")
-        name=name[len(PREFIX):]
         assert m[1:] in ("100644","100755","000000") and n in ("100644","100755","000000")
         assert status in ("A","M","D")
-        yield name,p,q,status
+        yield group,local,p,q,status
 
 
 def batch(requests,body=False):
@@ -119,6 +124,30 @@ def listed(files,cache):
     return len(files)-1-good,len(seen)-good
 
 
+def report_list(payload):
+    """The root collection has its own manifest. Never accept an unlisted path."""
+    rows=csv.reader(StringIO(payload.decode("utf8"),newline=""))
+    if next(rows,None)!=["path","bytes","git_blob","sha256"]:
+        raise ValueError("invalid report inventory header")
+    result={}
+    for path,length,oid,digest in rows:
+        if (path in result or path==MANIFEST or not path or
+                not re.fullmatch("[0-9a-f]{40}",oid) or
+                not re.fullmatch("[0-9a-f]{64}",digest)):
+            raise ValueError("invalid report inventory entry")
+        result[path]=(int(length),oid)
+    return result
+
+
+def listed_reports(files):
+    if MANIFEST not in files:
+        raise ValueError("missing report inventory")
+    oid=files[MANIFEST][1]
+    expected=report_list(batch([oid],True)[oid])
+    if not expected or {**expected,MANIFEST:files[MANIFEST]}!=files:
+        raise ValueError("report tree and inventory disagree")
+
+
 def run(ref):
     if ref!="HEAD" and not re.fullmatch("[a-f0-9]{40}",ref):
         raise ValueError("choose HEAD or a full public commit")
@@ -133,13 +162,24 @@ def run(ref):
     changed=Counter()
     docids=set()
     first={}
+    reports={}
+    report_revisions=0
     for j,(prev,now) in enumerate(trail(tip),1):
         delta=list(changes(prev,now))
         assert delta
-        oids={oid for _,_,oid,action in delta if action!="D"}-distinct
+        oids={oid for _,_,_,oid,action in delta if action!="D"}-sizes.keys()
         sizes.update(batch(sorted(oids)))
         counts=Counter()
-        for name,old,oid,status in delta:
+        published=False
+        for group,name,old,oid,status in delta:
+            if group=="report":
+                published=True
+                assert reports.get(name,(0,"0"*40))[1]==old
+                if status=="D":
+                    del reports[name]
+                else:
+                    reports[name]=(sizes[oid],oid)
+                continue
             assert files.get(name,(0,"0"*40))[1]==old
             counts[status]+=1
             if status=="D":
@@ -162,11 +202,19 @@ def run(ref):
         records.append(dict(position=j,commit=now,paths=len(files),added=counts["A"],
                         modified=counts["M"],removed=counts["D"],inventory=label,
                         not_listed_or_changed=a,extra_or_changed=b))
+        if published:
+            listed_reports(reports)
+            report_revisions+=1
+            records[-1].update(report_paths=len(reports),report_inventory="exact")
     # Independent tree walk at the endpoint, including the root itself.
     final={name:(n,oid)for name,n,oid in current.names(tip)}
     final[ROOT]=next((sizes[k],k)for k,kind,p in scope.files(tip)
                      if p==PREFIX+ROOT and kind=="blob")
     assert final==files and len(records)>0 and records[-1]["inventory"]=="exact"
+    if report_revisions:
+        other={p[len(REPORTS):]:(sizes[k],k) for k,kind,p in scope.files(tip)
+               if p.startswith(REPORTS) and kind=="blob"}
+        assert reports==other
     ids={q for _,q in files.values()}
     assert ids<=distinct and docids<=distinct
     summary=dict(base=BASE,tip=tip,revisions=len(records),statuses=dict(counted),
@@ -174,6 +222,8 @@ def run(ref):
                  objects=len(distinct),tip_objects=len(ids),past_objects=len(distinct-ids),
                  document_objects=len(docids),past_document_objects=len(docids-ids),
                  transitions=dict(changed))
+    if report_revisions:
+        summary.update(report_revisions=report_revisions,report_paths=len(reports))
     return summary,records,first
 
 

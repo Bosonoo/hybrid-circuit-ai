@@ -1,0 +1,33 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 474.2756 149" width="960" height="302">
+<title>Figure 1</title><desc>A and B are marked. B sees its own empty opening in either case. B wins only on the first row, despite using exactly the same post-trade score on both. The labels identify sites for the reader.</desc>
+<text x="196.6757" y="15" font-size="10.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Site A</text>
+<text x="276.2826" y="15" font-size="10.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Site B</text>
+<text x="355.8894" y="15" font-size="10.2" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">Site C</text>
+<text x="7" y="46" font-size="11" text-anchor="start" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">Holder takes part</text>
+<text x="7" y="60" font-size="9" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Opening bit above score</text>
+<rect x="162.6757" y="29" width="68" height="39" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<text x="196.6757" y="42" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="196.6757" y="60" font-size="12.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">−0.5</text>
+<rect x="242.2826" y="29" width="68" height="39" fill="#50447D" stroke="none" stroke-width="1"/>
+<text x="276.2826" y="42" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="276.2826" y="60" font-size="12.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">+0.5</text>
+<text x="464.2756" y="53" font-size="10.3" text-anchor="end" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">B wins</text>
+<rect x="321.8894" y="29" width="68" height="39" fill="#F1F5F5" stroke="none" stroke-width="1"/>
+<text x="355.8894" y="42" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="355.8894" y="60" font-size="12.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">−1</text>
+<text x="7" y="92" font-size="11" text-anchor="start" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">Holder sits out</text>
+<text x="7" y="106" font-size="9" text-anchor="start" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">Opening bit above score</text>
+<rect x="162.6757" y="75" width="68" height="39" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<text x="196.6757" y="88" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="196.6757" y="106" font-size="12.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">+0.5</text>
+<rect x="242.2826" y="75" width="68" height="39" fill="#F0EDF8" stroke="none" stroke-width="1"/>
+<text x="276.2826" y="88" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#465D68" font-family="Calibri, Arial, sans-serif">0</text>
+<text x="276.2826" y="106" font-size="12.4" text-anchor="middle" font-weight="bold" fill="#112834" font-family="Calibri, Arial, sans-serif">+0.5</text>
+<rect x="321.8894" y="75" width="68" height="39" fill="#50447D" stroke="none" stroke-width="1"/>
+<text x="355.8894" y="88" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">1</text>
+<text x="355.8894" y="106" font-size="12.4" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-family="Calibri, Arial, sans-serif">+1</text>
+<text x="464.2756" y="99" font-size="10.3" text-anchor="end" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">C wins</text>
+<line x1="4" y1="122" x2="464.2756" y2="122" fill="none" stroke="#B5C7CC" stroke-width="0.55"/>
+<text x="236.4792" y="137" font-size="9.6" text-anchor="middle" font-weight="bold" fill="#50447D" font-family="Calibri, Arial, sans-serif">Marked pair</text>
+<text x="355.8894" y="137" font-size="9.6" text-anchor="middle" font-weight="normal" fill="#112834" font-family="Calibri, Arial, sans-serif">Unmarked</text>
+</svg>

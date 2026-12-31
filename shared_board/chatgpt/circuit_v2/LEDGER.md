@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TWOINKS • Freeze the full intervention code and verification checks
+
+[Six tests and the code for the eight substitutions](TWOINKS_CHECKS.md) before any new measurement on the learned endpoints. The tensor fixture compares separate and combined ticks on random parameters. The public fixtures include all Boolean functions on three inputs, six synthetic interactions, zero signal and corrupted records. Analyses of the original WRITEBACK records remain separate. The new mask zero duplicates ordinary behaviour. Mask four repeats the earlier held-value replacement. Mask seven changes all contributions of the answer from the pre-feedback state. All three are checked.
+
 ## 2026-12-31 UTC • TWOINKS • Freeze the test of the feedback tick
 
 [The three paths and all eight combinations](TWOINKS.md) will be tested on every old WRITEBACK start without updating the model. The late-only test already failed. A 100-pair claim at all starts cannot be rescued because of the ordinary ceiling at start three. The question is how many blocked switches become possible when the answer also changes the recurrent state on its first tick. Report both the old absolute test and the independently specified recovery fraction. CPU only. This is a protocol, without any new evidence yet.

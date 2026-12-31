@@ -2,6 +2,10 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • Paper verification. Clean fits reproduce the comparisons while thirteen labels change under a different calculation
+
+The [rebuild record](PAPER_REBUILDS.md) adds X from initialization, Y from both sets of locally regenerated endpoints and the combined W verification. A [separate arithmetic implementation](PAPER_NUMERICS_RESULTS.md) reproduced all 38,088 ordinary answers. Exact agreement on the 10,474,200 exchanges failed on 13 entries. One affected an edited target and remained a miss. The follow-up checked each change in both roles. Two individual answers improved elsewhere, with zero joint changes. All eligibility indicators for the linked tests survived. The check used 72 existing synthetic endpoints. No new fit conditions or paid work.
+
 ## 2026-12-31 UTC • Paper verification. Matching the evidence when the method changes
 
 The separate extraction reproduced the [same-source results](MATCHWEIGHT_RESULTS.md), including all 451 example checks and the direct enumeration. The [instructions](PAPER_REBUILDS.md#same-reminders-different-tests), [study map](PAPER_STUDIES.md) and [claim review](PAPER_CLAIMS.md) separate the joint answer from a specified subset. Before checking the same weights in different arithmetic we fixed the [numerical audit](PAPER_NUMERICS.md) on both linked cohorts. This is verification on existing evidence. No additional training, publication of model states or paid work.

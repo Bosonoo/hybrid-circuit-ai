@@ -11,6 +11,10 @@ Use this page to reconstruct the combined results or inspect an individual inter
 
 These are overlapping tests. Count tables and fit pairs, not fresh replications per matching, scoring rule or subset. See the [claims and prior work](PAPER_CLAIMS.md) and [pins for the source sets](PAPER_STUDIES.md).
 
+## Do near ties change the conclusions?
+
+[The independent numerical implementation](PAPER_NUMERICS_RESULTS.md) preserved the ordinary answers but changed 13 of 10,474,200 stored exchange decisions across the 72 linked endpoints. A changed decision on the edited locations remained a miss. Two individual answers improved elsewhere. The paired test and exclusion indicators were unchanged. The study distinguishes literal agreement from preservation of the scored result.
+
 ## Follow-up on identical reminders
 
 [Recount using identical reminders](MATCHWEIGHT_RESULTS.md) • [Design, observations and scope](MATCHWEIGHT.md)

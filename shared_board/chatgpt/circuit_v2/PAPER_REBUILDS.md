@@ -63,6 +63,26 @@ The full V driver then completed in **5,757.30 s** on a fresh work directory. It
 2. For new fits use `python -I -B -u verify.py all WORK_V` from V and `python -I -B -u verify.py all WORK_X` from X. Supply different **absolute** scratch paths.
 3. Use `python -I -B -u verify.py all WORK_V WORK_X` from Y to check actual logits against the results for both sets of trained networks. The input order matters. Use only checkpoints that you built yourself. Y and Z have no new training procedure. From Z use `python -I -B -u verify.py all` with no work path.
 
+The full X driver passed on a new work directory in **4,367.91 s** with CPython 3.13.14. Its 21 tests and 36 fits through update 8,000 produced the same 216 checkpoint records, 11,556 learning curve rows, 396 endpoint records and 15,048 stripes of packed answers. It reconstructed the measurements and enumerations in both orders. The [registered primary comparison](FOURCORNERSR_RESULTS.md) still passed in 9/9. A strict majority of assignments succeeded in 6/9. In 8/9 none of the 43 alternatives had a complete recovery after copy exclusion. Both stronger predictions required all nine. These statements refer to three fresh tables and three starts on each.
+
+The Y driver passed the full check against the newly fitted V and X directories in **284.52 s**, including six tests. From each cohort it reconstructed 4,140 intact score vectors of 23 coordinates directly from the 8,000-step files. The final comparison uses 72 fits, 8,280 vectors and 190,440 scores across the two cohorts. Each cohort was read twice. Forward and reverse enumeration each gave the original nine of nine for the [score condition](SCOREPOOL_RESULTS.md) on the fresh tables. The earlier tables are a secondary comparison, not nine additional independent confirmation trials.
+
+[An independent implementation of the readout](PAPER_NUMERICS_RESULTS.md) reuses those same 72 locally rebuilt endpoints. See the [decision criteria](PAPER_NUMERICS.md) for the difference between changes in any winning label and changes that affect the linked tests.
+
+## W. Combined evidence and viewer
+
+[The public assembly procedure](PAPER_RECOMBINATION.md) uses U, V, X, Y and Z. The combined verification package for author review passed a check of 579 files. With the same study drivers it then completed in **1,679.18 s**, including 88 test executions across the five packages. Some tests run more than once. This pass used recorded inputs, without new fits.
+
+| Set | Seconds in the combined check |
+| --- | ---: |
+| U | 146.88 |
+| V | 893.09 |
+| X | 146.05 |
+| Y | 275.88 |
+| Z | 177.22 |
+
+Times in the table exclude combined checks, including a separate check of the bound on the number of assignments. The short pass took 60.58 s. The separate viewer pass took 38.49 s. The combined results include 16 display blocks. The [publicly reconstructible offline viewer](PAPER_RECOMBINATION.md) was identical to the one in the review package. Its examples support manual inspection. The results use the full enumerations.
+
 ## Same reminders, different tests
 
 [Archive 420](https://github.com/Bosonoo/hybrid-circuit-ai/commit/a1b4ec5ee6346a6786f2d4770d33e46d5ca70d5b) supplies the [post hoc comparison](MATCHWEIGHT_RESULTS.md). Run the following directly in the project directory of that revision or an identical source tree. The four tests, small example, display recount, two traversals and direct audit require only the standard library. Assertions must be enabled.

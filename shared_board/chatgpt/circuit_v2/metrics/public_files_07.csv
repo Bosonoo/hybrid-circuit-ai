@@ -1,4 +1,6 @@
 path,bytes,git_blob
+metrics/tidemark_decisions.csv,371,61f779534a95d714b228ade73518ca56b7251e46
+metrics/tidemark_panels.csv,21495,b576b02c487c7095c1cf26cbee84508ac7defd67
 metrics/tidemark_settings.csv,13009,5e4d6a53783dbd0e23dc720d5f1a76f75dd53080
 metrics/tile_audits.csv,1621,01edfb181785092b88d8748b5f8a73f956ae5acb
 metrics/tile_rows.csv,59328,7668cde57b0449cb43d375b05639cb473773d593

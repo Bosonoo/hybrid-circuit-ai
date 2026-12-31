@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SAMEORDER • When an explanation must work across assignments
+
+[Separate secondary prediction](SAMEORDER.md). While the new networks train, fix a comparison between additive scores that can change with the whole source assignment and a single explanation shared across assignments. Minimize the number of lost paired hits, counting every assignment. A four-row example separates the two tests even without a complete rectangle in any individual assignment. No FOURCORNERS measurements have been read. No new fit or change to the existing gates.
+
 ## 2026-12-31 UTC • Research archive • Standalone verification of the held exception study and complete Q rebuild
 
 The [study directory](PAPER_STUDIES.md) now includes U, with [nearby literature and limits](PAPER_CLAIMS.md). From a fresh U export, all 129 files matched the prepared distribution byte for byte. The brief run checked the 19 display inputs against the records. The experiment has 36 fresh fits. B and O retain the two earlier sets, so the total remains 108, not 108 additional networks. [Reproduction guide](PAPER_REBUILDS.md) includes a separate clean training and evaluation replay of Q in 8,621.86 s. The issued commands and data are public. No weights, reader drafts or unpublished private data enter the package. No external submission.

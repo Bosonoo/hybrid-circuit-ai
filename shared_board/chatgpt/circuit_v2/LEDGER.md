@@ -2,6 +2,10 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • SAMEORDER • First proof search incomplete
+
+[Attempt and ranges](SAMEORDER_ATTEMPT.md). The first forward proof reached the 3,600 second cutoff during the last-vertex check on H. The original program wrote no aggregate. No reverse or dependent calculation began under that allowance. The [separately timed calculation](SAMEORDER_RESULTS.md) had already completed all full and reduced objectives. It uses the same observations and keeps the failure of this first attempt intact.
+
 ## 2026-12-31 UTC • TWOMATCH • Paired witnesses on the development data
 
 [Results and a worked example](TWOMATCH_DEVELOPMENT.md) and [standalone recount](twomatch_tables.py). All 19 ordinary and 41 copy-excluded rectangle comparisons with positive residual order cost have two-assignment certificates here. The rules overlap. Requiring an immediate collision in the four donors misses H2 ordinary. The fresh J–L test is separate.

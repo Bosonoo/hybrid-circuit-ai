@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SAMEORDER • Individually consistent choices conflict jointly
+
+[Separate verified computation](SAMEORDER_RESULTS.md). Sharing one order costs extra in all nine comparisons. Removing complete patterns leaves positive loss on 19/54 rectangles and at least one on each fit pair. All 4,752 full and 108 partial orders were checked twice. Same observations as FOURCORNERS. Its failed primary prediction stands. The original solver's attempt is separate and remained in progress at this cutoff.
+
 ## 2026-12-31 UTC • SAMEORDER • Insertion search and independent verification
 
 [Methods and checks](SAMEORDER_PROFILE_CHECKS.md) for the separate calculation. Six groups passed on small graphs before the research graphs. These cover exact costs, a reverse gain bound, suboptimal witnesses and all 729 small incidence patterns. No change to previously registered outcomes or weights.

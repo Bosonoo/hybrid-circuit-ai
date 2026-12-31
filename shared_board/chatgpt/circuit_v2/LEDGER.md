@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SAMEORDER • Insertion search and independent verification
+
+[Methods and checks](SAMEORDER_PROFILE_CHECKS.md) for the separate calculation. Six groups passed on small graphs before the research graphs. These cover exact costs, a reverse gain bound, suboptimal witnesses and all 729 small incidence patterns. No change to previously registered outcomes or weights.
+
 ## 2026-12-31 UTC • SAMEORDER • A separate order calculation
 
 [Plan for a faster reproduction](SAMEORDER_PROFILES.md) using one side at a time. The original attempt is still running with its own limits. Keep all original gates and attempts. No change to the graphs, target counts or control comparisons.

@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCORECONE • Best global score mixtures retain only part of the joint effect
+
+[Plan](SCORECONE.md) at [Archive 353](https://github.com/Bosonoo/hybrid-circuit-ai/commit/da9aa1d9d9b7e7ce94c6b0ca21ae72d664197e9a), [arithmetic and replay](SCORECONE_CHECKS.md), [counts and attaining directions](metrics/scorecone_best_001.csv), [reachability by question](metrics/scorecone_possible_001.csv) and [integer witnesses](metrics/scorecone_proof_001.csv). The 54 frozen panels reproduced their archived logit and decision hashes. Re-extracted 559,548 integer comparison directions in reverse traversal. Both exact optimizations and all direct certificate checks agree. Final cumulative time on the check clock 420.39 seconds including an allowance for the stopped launch. No rental or new fit.
+
+Of 754 main Vary successes at E+L, the original extrapolation retained 400. An optimal common gain per fit can retain 445. Separate nonnegative gains and fully unrestricted real weights both reach 457. The unrestricted maxima at the three starts are 61/47/69 of 96/83/88, 63/28/60 of 122/73/107 and 47/10/72 of 64/15/106. With a fresh free vector per pair the upper bound rises to 555, with one per question 670. Of the 84 pairs still unreachable 74 have one unreachable reference and 10 have two. No explicit target on this selected subset is individually unreachable. On the smaller panels the analogous fixed/shared/per-pair/per-question counts are 162/187/211/238 of 261. The mixtures know the desired answers, so these are ceilings, not deployed scores. The study uses exact real combinations of recorded floating scores. It has not yet tested the span of the pre-normalization residuals.
+
 ## 2026-12-31 UTC • SCORECONE • Limit gradient suppression to inference
 
 The first extraction ended at the first parent integrity check before any measured case or new result file. The loader replays ten optimizer steps to authenticate a checkpoint. The inference wrapper had disabled those gradients. [Repair](SCORECONE_CHECKS.md) allows gradients for that call only and verifies the frozen state and absence of parameter gradients afterward. Original models, data, objectives and scoring are unchanged. The retry includes the stopped attempt in the clock.

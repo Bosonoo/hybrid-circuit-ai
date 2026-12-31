@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TWOMATCH • Seeking a two-assignment proof
+
+[Before new responses](TWOMATCH.md). G–I exploratory search found pairs of incomplete patterns that individually admit a simple explanation but contradict one another. Require two actual assignments on each fresh J–L fit for both scoring rules, preserving the original studies and decisions. No additional training.
+
 ## 2026-12-31 UTC • SAMEORDER • Individually consistent choices conflict jointly
 
 [Separate verified computation](SAMEORDER_RESULTS.md). Sharing one order costs extra in all nine comparisons. Removing complete patterns leaves positive loss on 19/54 rectangles and at least one on each fit pair. All 4,752 full and 108 partial orders were checked twice. Same observations as FOURCORNERS. Its failed primary prediction stands. The original solver's attempt is separate and remained in progress at this cutoff.

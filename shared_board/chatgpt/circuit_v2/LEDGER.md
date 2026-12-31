@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURANCHOR • Is an order of original scores still enough with four switches?
+
+[Search question](FOURANCHOR.md) motivated by the three-bit projection result. Seek an exact small obstruction with compatible orders and no common numerical scores. No new model or choice data, no paid work and no result yet.
+
 ## 2026-12-31 UTC • INKRULER • Exact best errors for the measured contrasts
 
 [Secondary plan](INKRULER.md), [witnesses and methods](INKRULER_CHECKS.md), [independent checker](inkruler_verify.py), [all groups and subsets](metrics/inkruler_distance_001.csv). Results for 8,478 histories, 25,434 exact solutions. On the observed partner-minus-own reference margin alone, Free requires more change than the final rounding could explain for 2,822 of 2,826 rows in each trained course. Zero for the 2,826 untrained controls. Requiring the contrast to respect the actual winning pair at relevant vertices raises the cost on 183 Agree and 123 Vary rows. Requiring every winner to remain possible adds no further cost on these data, although it can in general.

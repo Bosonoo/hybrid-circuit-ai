@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURCORNERSR • Independent eligibility calculation
+
+[Recount program](fourcornersr_compare.py) and [six tests](test_fourcornersr_compare.py) before new endpoint evaluation. Checks all complete assignments by a separate count after removing ineligible donors, reversing both graph sides and traversal on replay. Use --original only to describe the earlier FOURCORNERS observations. No additional fits or changed thresholds. The fresh comparison is in progress.
+
 ## 2026-12-31 UTC • FOURCORNERSR • Fresh draws for the no-copy test
 
 [Inputs and programs](FOURCORNERSR_DRAWS.md) fixed before fitting. Draws zero and three failed a source matching requirement. Accepted one, two and four in order. Six tests passed, including the equivalence between no correct source at any corner and no intact winner from the two taught symbols throughout the rectangle. The original failures stand.

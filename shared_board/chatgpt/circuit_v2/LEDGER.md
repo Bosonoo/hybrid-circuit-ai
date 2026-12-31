@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREANGLE • Freeze the row deletion formula and independent arithmetic
+
+[Derivation and data dictionary](SCOREANGLE_PROOF.md), [solver](scoreangle.py), [transposed pencil check](scoreangle_verify.py) and [synthetic controls](test_scoreangle.py). Six tests passed. They include direct simplex examples with exact infima of 1/12 and 1/50, positive rescalings, a common kernel, exact threshold checks and deliberate record changes. The proof uses a simplex section of the cone of successful states. The four earlier rivals give a lower bound for the complete decision. No empirical angle optimum inspected before freezing.
+
 ## 2026-12-31 UTC • SCOREHULL • All 179 single-reference obstructions survive the last normalization check
 
 [Plan](SCOREHULL.md), [computation](SCOREHULL_CHECKS.md), [contractions](metrics/scorehull_matrix_001.csv), [certificate tests](metrics/scorehull_queries_001.csv) and [all groups](metrics/scorehull_summary_001.csv). Both fresh extraction and scoring passes reproduced all 3,822 rows, cumulative clock 194.46 seconds including allowance. No new training. Exact unnormalized products retained every double-intervention success and every per-reference feasibility result. All 179 sets of four previously identified rivals still certify impossibility. These same references were selected using the earlier score data.

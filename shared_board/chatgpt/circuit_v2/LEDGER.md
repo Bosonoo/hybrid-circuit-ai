@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREFIELD • Freeze the covering argument and vertex checks
+
+[Derivation and limits](SCOREFIELD_PROOF.md), [distance solver](scorefield_math.py), [separate lower and upper verification](scorefield_verify.py), [class geometry](scorefield_extract.py) and [tests](test_scorefield.py). The initial zero-budget toy test found an unnecessarily restrictive verification of a trivial zero lower bound. Made nonnegativity explicit. Eight tests passed, including a fifth rival that provably sharpens the relaxed result. The computational target is 999 units of 10⁻¹³, with at most 2,048 subdivisions per question. Retain the earlier absolute 0.000001 criterion. No measured all-class angles yet.
+
 ## 2026-12-31 UTC • SCOREFIELD • Test all 22 competitors using the existing cases
 
 [Plan](SCOREFIELD.md). Finish the comparison of observed and necessary displacements with all 22 competing outputs instead of the four sufficient for strict impossibility. The earlier four-row angles are known. Use the same 179 questions and Gram contractions with additional squared distances between anonymous output rows of the publicly rebuildable synthetic parents. Require certified intervals with explicit unresolved cases. No new fitting or operational intervention.

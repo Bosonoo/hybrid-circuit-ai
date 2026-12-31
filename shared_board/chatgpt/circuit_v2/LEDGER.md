@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TWOMATCH • Two-path criterion and checks
+
+[Proof and calculation](TWOMATCH_PROOF.md). Two incomplete patterns conflict precisely through opposite two-edge paths with common endpoints. The conflict graph has no triangle. Six test groups passed, including 65,536 small truth tables and direct cycle checks. The initial input-format check failed on punctuation across stripes. Per-stripe decoding restored the original diagonal.
+
 ## 2026-12-31 UTC • TWOMATCH • Seeking a two-assignment proof
 
 [Before new responses](TWOMATCH.md). G–I exploratory search found pairs of incomplete patterns that individually admit a simple explanation but contradict one another. Require two actual assignments on each fresh J–L fit for both scoring rules, preserving the original studies and decisions. No additional training.

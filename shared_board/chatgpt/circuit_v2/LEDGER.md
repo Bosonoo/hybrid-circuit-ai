@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • RULEPATCHR • Nine paired advantages, no strict separation and negligible transfer of the rule
+
+[Primary result](RULEPATCHR_RESULTS.md). All 36 fits reached 300/300 practice and replayed. The 8–13 paired exceptions fixed across every source matching exceeded the best of 35 controls within each of nine fits. Global separation failed by one. The direct-copy exclusion gave zero of nine fixed advantages. At most two of 114 rule answers survived jointly under even the best matching. [BICOLOR](BICOLOR_RESULTS.md) reached five of nine with a witness in each version. [PIVOTFRAME](PIVOTFRAME_RESULTS.md) covered 92 of 95 fixed occurrences, short of every one. Its distinct prediction of a common four-address response across starts held on all three tables. Counted all 2,117,970 common assignments, including adverse choices. No claim for the larger writer.
+
 ## 2026-12-31 UTC • FOURCORNERS • Check robustness of the output decisions independently
 
 [Arithmetic and replay](FOURCORNERS_ARITHMETIC.md). The two matching calculations recover three different radii on a controlled two-assignment case. Four tests passed on synthetic inputs, covering a third rival, near ties, exhaustive permutations on twelve graphs and the contrast identity. This precedes training. These controls concern a score array and make no claim about stability of parameters or state.

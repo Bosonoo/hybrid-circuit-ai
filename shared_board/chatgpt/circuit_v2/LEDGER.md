@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • BRIDGECODE • Recover a planted wrong correspondence
+
+[Register a positive control](BRIDGECODE.md) before new full-alphabet readings. In FOOTBRIDGE's first Rotated fit the original score on a specific reference was zero. An examiner who knows only the practice part of the task should be able to identify the exact inverse assignment if it really works. Preserve the older three-way tests. Do not credit the examiner's answer to the writer.
+
+## 2026-12-31 UTC • SPURTRACK • Teach a change of origin without changing the separate questions
+
+[Register the large matched lessons](SPURTRACK.md) before examining the new small model. Exchange explicit instructions in 341 of 1,024 updates and keep every quiet target identical. Require retaining old correct answers and following a newly stated origin in both directions. The two new comparisons are local, with prior evidence and limits recorded. Neither is an observed gain.
+
 ## 2026-12-31 UTC • WRITEBACK • Public generator and intervention checks
 
 [Rebuild instructions](WRITEBACK_CHECKS.md), [fixed inputs](writeback_cases.py), [electrical path](writeback_cell.py), [trainer](writeback_train.py), [exam](writeback_exam.py), [export](writeback_export.py) and [independent public score](writeback_public.py) are ready. Seven case and statistic tests, four numerical tests including serial gradients and the no-reset reference. All passed. The first low-priority setup check caught an invalid 64-bit process handle before any optimization. Corrected the argument types and verified all three original parents and the full MILEPOST pairing draws. No fitted result on the new task yet.

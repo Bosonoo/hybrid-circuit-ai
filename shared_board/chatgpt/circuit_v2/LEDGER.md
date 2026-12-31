@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TILTTHREE • A half-probability tilt forces a single jump scale
+
+[Research proof](TILTTHREE_PROOF.md) of an eventual exact maximum over three families for independent binary symbols. It treats caps growing arbitrarily quickly relative to the deficit d. The proof uses the gap immediately below the cutoff, a Poisson limit, and a finite comparison controlling tiny deviations and the integer floor. There is no explicit onset in d or claim of independent peer review. [Nine controls](test_tiltthree.py) passed. The [grid program](tiltthree_check.py) was started against the [fixed design](TILTTHREE.md). Its numerical results are separate from the mathematical argument.
+
+## 2026-12-31 UTC • TILTPRISM • Do extra letters eliminate the binary alternatives?
+
+[Prediction and finite challenges](TILTPRISM.md). For each fixed alphabet with at least three letters we expect a product of freely varying subsets of the letters, with one common cost for leaving it, to suffice for all caps once the deficit in length is large enough. Include every tie on actual source laws. Restrict the strict comparison to the auxiliary sum. Check multiplicities, point counts, rational intervals, compression at equal size, and smaller boxes against larger ones. Fixed before any TILTPRISM enumeration. This is a mathematical follow-up, with no new training, model capability claim or additional paid resources.
+
 ## 2026-12-31 UTC • TILTTHREE • word counts unrestricted relative to length
 
 [New mathematical question](TILTTHREE.md) after the linear-count proof. Does a third contribution from pairs of rare symbols suffice at arbitrary count caps when the gap between word length and log count grows? The comparison separates a leading-order expression, the exact proposal, actual product laws and the finite tests. No neural fitting.

@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREHULL • Check the readout before rounding
+
+[Secondary analysis plan](SCOREHULL.md) after the [SCORECONE](SCORECONE.md) counts. Test whether all four-rival certificates survive recomputation with exact products at the input to the final scalar normalization. Use every qualifying reference from every course. Keep both rank-deficient cases and failures. No new training.
+
+A separate [reconstruction log](PAPER_REBUILDS.md) records a further clean 36-fit rebuild of B and an isolated check of T. All 1,152,000 updates in the latest B rebuild matched at the recorded checkpoints. This tests computational repeatability on the same host.
+
 ## 2026-12-31 UTC • SCORECONE • Best global score mixtures retain only part of the joint effect
 
 [Plan](SCORECONE.md) at [Archive 353](https://github.com/Bosonoo/hybrid-circuit-ai/commit/da9aa1d9d9b7e7ce94c6b0ca21ae72d664197e9a), [arithmetic and replay](SCORECONE_CHECKS.md), [counts and attaining directions](metrics/scorecone_best_001.csv), [reachability by question](metrics/scorecone_possible_001.csv) and [integer witnesses](metrics/scorecone_proof_001.csv). The 54 frozen panels reproduced their archived logit and decision hashes. Re-extracted 559,548 integer comparison directions in reverse traversal. Both exact optimizations and all direct certificate checks agree. Final cumulative time on the check clock 420.39 seconds including an allowance for the stopped launch. No rental or new fit.

@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOOTBRIDGE • Both further starts failed before the first examination
+
+[Replication and commands](FOOTBRIDGE_REPLICATION.md), [scalar report](metrics/footbridge_status_001.csv), [public check](footbridge_record.py). All three modes at start 2 failed the original trigger construction at step 2,048. The recorded worst gap was negative even though it was positive earlier. In all three at start 3 a normalized bias of magnitude 11,731 exceeded the coefficient cap of 10,000. Independent retrospective reconstruction in fresh processes in opposite orders reproduced all scalar records, including all three first-writer weight hashes. No schedule, pivot, checkpoint, seed or limit changed.
+
+The planned [BRIDGECODE](BRIDGECODE.md) nine-fit comparison is closed without new observations under its own entry criterion. Six unbuilt fits, no test scores for them and no claim of cross-writer replication. The separate studies of the original writers continue.
+
 ## 2026-12-31 UTC • INKRELAY and REPLYSEAL • Distinct traces that cannot select most answers
 
 [Primary protocol](INKRELAY.md), [secondary protocol](REPLYSEAL.md), [writer decisions](metrics/inkrelay_decisions_001.csv), [all conditions](metrics/inkrelay_summary_001.csv), [timing](metrics/replyseal_summary_001.csv), [reliability](metrics/replyseal_width_001.csv). Six frozen 52M writers, 270 histories with 100 first prompts, seven interventions and 23 alternatives. All 260,820 cases had identical coded replays under reversed traversal in fresh processes. All 23 traces were distinct and the 270 live first-reply traces per fit matched the calibration of the emitted letter. This equality follows from the single-letter update in this task.

@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREFLOOR • Requiring the observed lead changes the answer
+
+[Fixed comparison](SCOREFLOOR.md), [derivation and checks](SCOREFLOOR_PROOF.md), [individual bounds](metrics/scorefloor_individual_001.csv), [by table, start and panel](metrics/scorefloor_summary_001.csv). We conditioned on the same 179 already observed winning-cone obstructions. All 358 positive-margin calculations met the requested precision in both directions. A separate copositivity verification certified all 358 intervals. It shares inputs and support proposals with the search. Search used 39,345 sector subdivisions, verification 39,332. Elapsed 938.588 seconds including allowance. Local CPU, no rental, training or change to prior scores.
+
+On 94 main Vary questions, simply winning requires a median squared fraction outside the span of at most 0.001650645 by the earlier calculation. At the observed joint response norm, requiring the same minimum lead over every rival gives a median in [0.32707276, 0.32707281]. Requiring each of the 22 particular observed leads or better gives [0.74818735, 0.74818740]. The minimum exceeds half the measured out-of-span fraction in 33 and 94 of 94 cases respectively. The latter count falls to 46/49 in main Agree. Additional Vary medians 0.21264 and 0.62824. These are numerical constraints on output differences of a fixed reader. Conditioning on the observed margin profile is much more restrictive than asking for the correct answer. Neither establishes calibrated confidence or what the recurrence has to compute in an independent deployment.
+
 ## 2026-12-31 UTC • SCOREFLOOR • Spherical support and a separate check on all directions
 
 [Proof, stopping and verification](SCOREFLOOR_PROOF.md). At a fixed norm test every target margin, either against a common floor or its own observed gap. A verified spherical support at three rays bounds the whole sector. Compare an exact seven-face computation with a copositivity cover. The 10 small synthetic tests and two additional controls passed before the recorded cases. The calculation is still outstanding.

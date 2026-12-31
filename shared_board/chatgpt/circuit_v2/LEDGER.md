@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SAMEORDER • Exact costs with one common success matrix
+
+[Proof and small checks](SAMEORDER_DENSITY.md). With two independent choices without replacement on each side, and the same paired success indicator at each corner, the gap between the shared and local explanations reduces to a weighted count of ones minus four times the number of complete rectangles. We give an exact answer for two rows, a fixed-row limit and a large-both-sides limit. Checks used every binary matrix through four by four in both traversal directions. This deliberately symmetric theoretical comparison uses no trained outputs. The sparse neural study has a different assignment graph.
+
 ## 2026-12-31 UTC • SAMEORDER • Exact upper limit on losses from sharing a two-source explanation
 
 [Proof and independent checks](SAMEORDER_PROOF.md). When four source groups form a rectangle, the additional number of disagreements from sharing the explanation is at most three sixteenths of the original paired opportunities. For two independent draws of two distinct values we characterize equality, including the case with some complete assignments. Two algorithms agreed on all 65,536 binary hit patterns, with exactly four absolute maximizers. Eight further tests passed. These are finite checks and a proof, separate from the active neural experiment. Predictions remain fixed.

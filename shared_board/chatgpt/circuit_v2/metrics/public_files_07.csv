@@ -1,4 +1,7 @@
 path,bytes,git_blob
+metrics/tramline_steps_002.csv,371975,0ab4384711df7f78aa0d1c75905c7e8dab61cd0b
+metrics/tramline_steps_003.csv,248610,0ac2f476b18889ceba09e400cd55fc3a932a8bfb
+metrics/tramline_trials_001.csv,732,45cc8023e304ef43fa2733c925423a3853cfecfb
 metrics/transpose_effects.csv,992,0583d548cc141e93ec96370099c5b5ec912b0876
 metrics/transpose_items.csv,551174,fa0b737bccc4513a043f1a99c5db64ce6bc962fe
 metrics/transpose_panels.csv,34063,ca172cbb938d8667ed40d4cdb3d6ca5bf0d63ab6

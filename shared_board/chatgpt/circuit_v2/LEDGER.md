@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • MILEPOST • The last matched start fails the follow-up test
+
+Both courses of start 3 completed with the original [design](MILEPOST.md), parent and code. One local GPU. The two 1,024-update fits restored ten steps each, and all evaluations repeated in reverse, including 6,407 and 6,311 two-leg clock calls per traversal. The [fitting records](metrics/milepost_runs_001.csv) include costs and hashes. No prior outcome was removed. An isolated reconstruction retained all 8,814 old rows among 13,179. The public grader subsequently verified all six endpoints in place.
+
+With 4,524,288 active coefficients in 52,464,160, Named and Implied gave 114 and 113 stopped answers on 114 held standalone journeys. In the 270 two-leg histories both got 270 first answers but just 0 and 5 second answers on “there” and 9 and 12 on the alternate reference. Neither succeeded on both sides of even one reference pair for either wording. No complete visits in the further 39-pair test. These histories reuse the same underlying journeys. Neither the cross-course effect nor [combined transfer](metrics/milepost_decisions_001.csv) passed. Start 3 completes MILEPOST. CABSHIFT, INKVEIL, the calibration and new studies are separate investigations.
+
 ## 2026-12-31 UTC • BRIDGECODE • Verify the practice optimum before examining the writer
 
 [Six tests and proof notes](BRIDGECODE_CHECKS.md). A [practice-only permutation](bridgecode_identify.py) must work on excluded trips too. Check it against every alternative using 23 constrained assignments. All tests passed, including a case with a perfect inverse and zero direct score, and a cut removing all answers for held cells. The [runner](bridgecode_run.py) requires the three calibrations with both prior exams on every start. No new alphabet result yet.

@@ -9,3 +9,8 @@ seed,arm,form,before,after,repairs,spoils,before_pairs,after_pairs,gain,pairs_re
 2,implied,seen,0,0,0,0,0,0,0,0,0
 2,implied,next,0,0,0,0,0,0,0,0,0
 2,implied,place,0,0,0,0,0,0,0,0,0
+3,implied,there,0,5,5,0,0,0,0,0,0
+3,implied,take,9,12,10,7,0,0,0,0,0
+3,implied,seen,0,0,0,0,0,0,0,0,0
+3,implied,next,0,0,0,0,0,0,0,0,0
+3,implied,place,0,0,0,0,0,0,0,0,0

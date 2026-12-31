@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • INKRULER • Exact best errors for the measured contrasts
+
+[Secondary plan](INKRULER.md), [witnesses and methods](INKRULER_CHECKS.md), [independent checker](inkruler_verify.py), [all groups and subsets](metrics/inkruler_distance_001.csv). Results for 8,478 histories, 25,434 exact solutions. On the observed partner-minus-own reference margin alone, Free requires more change than the final rounding could explain for 2,822 of 2,826 rows in each trained course. Zero for the 2,826 untrained controls. Requiring the contrast to respect the actual winning pair at relevant vertices raises the cost on 183 Agree and 123 Vary rows. Requiring every winner to remain possible adds no further cost on these data, although it can in general.
+
+The larger Vary panel has a sum of optimal full errors divided by the sum of margin ranges of 6.014% (2,088 trials). The selected 708 rows of successful mask-5 pairs spoiled by direct logit reconstruction have 8.348%. The difference is descriptive, without an independent sample or intervention on a fitted mechanism. Seven tests, two directions of calculation, separate integer checks of both bounds and additional verification by all 20 circuit dependencies for the two simpler distances. All under the computation cap. No retraining or paid work.
+
 ## 2026-12-31 UTC • INKRULER • Fixing a distance question after the winner and score controls
 
 [Secondary design](INKRULER.md). Fit the observed reference difference by an affine function on three switches, then impose the activated pair's observed signs and finally all observed winners. Require exact primal and dual witnesses. Use the public integer margins and keep the half-unit uncertainty for rounding. Original winners and control failures known. No projected distances yet, no model changes or paid cost.

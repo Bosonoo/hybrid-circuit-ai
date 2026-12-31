@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • Archive coverage • Complete V2 version check through Archive 397
+
+[Revision-by-revision audit](PAPER_TRAIL.md). Reconciled 471 commits against the initial hand tree. Seventy predated the file lists, 399 inventories matched, and two intermediate ones omitted nine distinct files present in history. Verified all thirteen appearances by exact object on GitHub. Four unchanged and five revised objects enter the next inventory. The note links to each original. Earlier revisions remain unchanged. The four-corner display check also recomputes the construction seeds and three theory tables from the source programs.
+
 ## 2026-12-31 UTC • SAMEORDER • Independent checks before trained outcomes
 
 [Verification](SAMEORDER_PARTIAL_CHECKS.md). Five tests passed, including exhaustive calculation on all 3,628,800 orders of the sharp example and direct counts on 36 irregular graphs. One malformed-input test initially got a different error type. A membership assertion now handles the missing arc explicitly. The common-indicator case always has zero additional cost from accommodating complete and incomplete cases together. The four-corner display code awaits measurements. No predictions have changed.

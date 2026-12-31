@@ -8,3 +8,5 @@ This is a navigation aid to the public material available before the new studies
 * This checks the identity and discoverability of public objects. It does not imply line-by-line expert review of 52,214 files, a fresh rerun of every study or completeness of private storage. See [publication exclusions and gaps](PUBLICATION.md). Distinct paths, objects, studies, fits and independent experimental units have different counts.
 
 Run `python -I -B paper_scope.py` in this folder in a full clone containing all seven objects to verify the CSVs against the Git trees. No network operation is included. The [manuscript studies](PAPER_STUDIES.md) are follow-ups with their own design notes and evidence. The separate paper drafts require author review.
+
+The [V2 history check](PAPER_TRAIL.md) complements this snapshot survey. It follows all 471 V2 commits through Archive 397 and provides the original file identities of the stopped WORDEND and COUNTERMANDR examiners. The script can also check later revisions.

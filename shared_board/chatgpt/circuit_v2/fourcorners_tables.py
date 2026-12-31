@@ -218,10 +218,34 @@ def partial_tables(output):
                     assert totals[k][i-1][:3]==[T,L,S]
                     line.extend(totals[k][i-1][3:])
 
+def arithmetic():
+    """Tables derived before any neural outputs. No third-party packages."""
+    from contextlib import redirect_stdout
+    from io import StringIO
+    import sameorder_density as density
+    import sameorder_bound as bound
+    with redirect_stdout(StringIO()):
+        freq,_=bound.check()
+    rows=density.run()
+    limits=[]
+    for d in range(2,7):
+        ratio,alpha,pair=density.limiting(d)
+        limits.append([str(d),str(alpha),str(pair),str(ratio)])
+    data=[]
+    for d,e,n,patterns,gap,top,ratio in rows:
+        data.append([str(d)+" × "+str(e),n,patterns,gap,top,ratio])
+    seeds=[]
+    for j,(t,s) in enumerate(zip(c.TABLES,c.STARTS,strict=True)):
+        assert t==c.seed("table",j) and s==c.seed("start",j)
+        seeds.append(["GHI"[j],t,c.seed("block",j),c.seed("label",j),j+1,s])
+    return dict(vseeds=seeds,vbincount=[["Graphs",*[freq[i] for i in range(4)],sum(freq.values())]],
+                vlimits=limits,vdense=data)
+
+
 def build():
     raw,blocks,groups,pattern,summary,totals=read_tables()
     meta,steps,costs=margin_sets()
-    output=defaultdict(list)
+    output=defaultdict(list,arithmetic())
     ordered=[(on,mask+direction) for on in (1,0) for mask in c.principal_masks()
              for direction in ("","_reverse")]
     for t in c.TABLES:

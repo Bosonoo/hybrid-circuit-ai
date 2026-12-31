@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SPLITINK • Verify all nine historical parents and freeze the two additive reconstructions
+
+[Checks and data dictionary](SPLITINK_CHECKS.md). The 12-stage file chains, step 100 plus ten fresh updates and final model identities all agreed with their original receipts. Six input and counting tests and two synthetic numerical tests passed. Scripts committed before secondary adaptation. No additional station pairs scored.
+
 ## 2026-12-31 UTC • SPLITINK • Reserve the interaction test on three other station tables
 
 [Protocol](SPLITINK.md) after TWOINKS, before new fits. All nine earlier decayed rule parents at their fixed endpoints, two matched courses and a null control. The new question is whether the joint substitution effect repeats and whether adding individual score changes predicts it. Two explicit additive controls separate failure in exact score reconstruction from effects of a winner and a conjunction. Earlier single-leg results and the discovery table are known. Only input trip counts computed. One local CPU thread, no cloud.

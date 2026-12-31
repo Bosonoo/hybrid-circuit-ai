@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREFLOOR • Spherical support and a separate check on all directions
+
+[Proof, stopping and verification](SCOREFLOOR_PROOF.md). At a fixed norm test every target margin, either against a common floor or its own observed gap. A verified spherical support at three rays bounds the whole sector. Compare an exact seven-face computation with a copositivity cover. The 10 small synthetic tests and two additional controls passed before the recorded cases. The calculation is still outstanding.
+
 ## 2026-12-31 UTC • SCOREFLOOR • Fix the reliability question before reanalysis
 
 [Secondary design](SCOREFLOOR.md). The strict all-class bound permits an arbitrarily small lead. Keep terminal norm fixed and ask whether the minimum stays small if the winner must retain its margin over the runner-up, then separately every individual rival. Reuse the same 179 archived cases. These are examiner bounds. No new training or replacement of a failed gate.

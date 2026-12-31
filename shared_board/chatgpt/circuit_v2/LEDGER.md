@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • Fixed margins • Exact source selection and second execution
+
+[Selection S](PAPER_STUDIES.md) includes the 195 earlier source files of Q and twelve new ones, all at Archive 371. There are now 2,425 memberships in fourteen selections, 1,906 distinct blobs, verified against their original commits. An isolated execution of the 207-file set with the standard library passed twelve tests and reproduced all 358 bounds in both orders, the independent lower-endpoint checks and eight display arrays in 544.27 seconds. The rerecording starts with the earlier numerical products, with no new training or extension of the 179 selected observations.
+
 ## 2026-12-31 UTC • RULEPATCH • Recombined exceptions coexist with limited transfer and fail the joint target
 
 [Design](RULEPATCH.md), [execution and controls](RULEPATCH_CHECKS.md), [paired scores](metrics/factortable_rulepatch_scores_001.csv), [joint histograms](metrics/factortable_rulepatch_hist_001.csv), [per-cell checks](metrics/factortable_rulepatch_cuts_001.csv), [errors](metrics/factortable_rulepatch_errors_001.csv), [same matching on all starts](metrics/factortable_rulepatch_shared_001.csv), [decisions](metrics/factortable_rulepatch_summary_001.csv). All 36 small 22,144-parameter fits ran to 32,000 updates. Training 21,163.7 seconds including guard accounting, within ten hours. Forward, reverse and public measurement finished in under 290 seconds. All 432 save tickets, replay checks, 46,116 curve rows, all 115 by 115 ordered pairs per tested condition and both traversals agree. Local CPU only, no rental. No weights uploaded.

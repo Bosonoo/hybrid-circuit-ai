@@ -84,9 +84,24 @@ python -I -B spurtrack_count.py
 python -I -B answer_tables.py
 ```
 
+### Set S • Holding the observed lead over competing classes
+
+Addendum to Q, at [revision 371](https://github.com/Bosonoo/hybrid-circuit-ai/commit/2516b93f60ba55a3b7e9e5e4033fd595cbf4b088). All 195 Q files reappear unchanged with twelve files for the [margin calculation](SCOREFLOOR.md). Use [the derivation](SCOREFLOOR_PROOF.md) for the objective, certificates and elapsed-time conventions. This is one conditional sensitivity analysis on the 179 already selected decisions. It adds no fits or test cases.
+
+In NEW/S/study use Python 3.13 with the standard library. Set E1 to the rounded-up elapsed seconds for the forward calculation and E2 to cumulative elapsed seconds after the reverse calculation. The new interval calculations take the earlier Q measurements as inputs. To reproduce the earlier geometry as well, run the Q checks. A strict win, preservation of the smallest lead and preservation of every individual lead are three different constraints. None of these is a test of calibrated confidence.
+
+```text
+python -I -B test_scorefloor.py
+python -I -B test_scorefloor_size.py
+python -I -B scorefloor.py
+python -I -B scorefloor.py --reverse --elapsed E1
+python -I -B scorefloor_verify.py --elapsed E2
+python -I -B margin_tables.py
+```
+
 ### Retrieve an exact public evidence subset
 
-[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. Set P adds 483 files, for 2,218 memberships and 1,894 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
+[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. Set P adds 483 files, for 2,218 memberships and 1,894 distinct blobs. Set S adds 207 files, for 2,425 memberships and 1,906 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
 
 In a full clone with the revisions listed in the manifest, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all sets. Use original Git bytes, including LF endings.
 

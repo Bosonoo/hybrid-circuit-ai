@@ -53,9 +53,24 @@ python -I -B inkruler_verify.py
 python -I -B cube_report.py
 ```
 
+[Set Q at Archive 365](https://github.com/Bosonoo/hybrid-circuit-ai/commit/f613b5bb98754614f545a1719a4a1f8d2b150b64) asks whether simultaneous feedback can realize a winning answer that the separate measured responses cannot make win in any linear combination. [WRITEBACK](WRITEBACK_CHECKS.md) changes which second questions follow the first answers, holding individual lesson marginals fixed. [TWOINKS](TWOINKS_CHECKS.md) crosses three paths. [SPLITINK](SPLITINK_CHECKS.md) tests the contrast again on three further tables. The practical first-table requirement fails in all starts. The new interaction size prediction fails in two of nine. On the 754 successful main Vary exchanges, [SCORECONE](SCORECONE_CHECKS.md) shows that 84 pairs are impossible even for a separate linear mixture per question. [SCOREHULL](SCOREHULL_CHECKS.md) reproduces all 94 individual obstructions before normalization. [SCOREANGLE](SCOREANGLE_PROOF.md) gives a bound using four rivals. [SCOREFIELD](SCOREFIELD_PROOF.md) certifies intervals against all 22. The median minimum fraction of squared length outside the span is 0.001650645 to displayed precision. The median observed fraction is 0.84562. Reaching a new direction can matter even when the minimum departure for a strict win is small. This is a geometric calculation on already selected references. A free choice of direction does not imply the model can reach it.
+
+The seven linked instructions cover rebuilding the models and intervention records. For a quick public audit from NEW/Q/study, with isolated CPython 3.13 and assertions enabled, use the following. The last command writes the table arrays to standard output. To establish maximality repeat the full score-cone computation. Use the separate arithmetic checks in the linked proof notes. Set Q shares single-leg training with B and observations with T. It requires no private checkpoints.
+
+```text
+python -I -B writeback_public.py
+python -I -B twoinks_count.py
+python -I -B splitink_count.py
+python -I -B scorecone_count.py --certificates
+python -I -B scorehull.py
+python -I -B scoreangle_verify.py
+python -I -B scorefield_verify.py
+python -I -B feedback_tables.py
+```
+
 ### Retrieve an exact public evidence subset
 
-[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
+[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
 
 In a full clone with the revisions listed in the manifest, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all sets. Use original Git bytes, including LF endings.
 

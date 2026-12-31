@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • Joint feedback • An immutable subset for reproducing the paired experiments and bounds
+
+[Evidence selection Q](PAPER_STUDIES.md) includes 195 files from Archive 365. All 1,735 memberships, 1,498 distinct blobs over the twelve source sets, verified at their exact commits with python -I -B paper_materials.py all. The new selection includes the public training code for all 12 small parents, 30 two-leg fits and their failed thresholds. It shares evidence with B and T. It includes no trained weights, individual owner material or private review drafts. A clean reconstruction from the final Q set is separate and in progress.
+
 ## 2026-12-31 UTC • SCOREFIELD • Requiring all 22 rivals still leaves a large gap between actual and necessary displacement
 
 [Design](SCOREFIELD.md), [proof and workbook](SCOREFIELD_PROOF.md), [anonymous squared distances](metrics/scorefield_edges_001.csv), [individual rays](metrics/scorefield_individual_001.csv), [brackets](metrics/scorefield_summary_001.csv) and [display audit](feedback_tables.py). Both extractions, two searches with reversed traversal and a separate simplex lower-bound verification agree. No singular, excluded or unresolved case. Final widths at most 9.97 × 10⁻¹¹. The searches used 31,003 subdivisions over the 179 references. Verification needed 9,512. Elapsed clock 296.802 seconds including allowance, local CPU only.

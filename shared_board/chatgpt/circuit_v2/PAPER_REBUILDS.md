@@ -37,6 +37,12 @@ A new export of all 20 sets included 3,023 source files with repetition. Adding 
 
 The 278-file A sources at [the pinned revision](https://github.com/Bosonoo/hybrid-circuit-ai/commit/b890419cf339771677f0e8a76f9efda459922555) passed the full local rebuild, including 94 tests and all six fits. The successful command from the A directory was `python -I -B -u verify.py all WORK`. Its elapsed time was 3,501.83 seconds. This used CPython 3.13.14, NumPy 2.5.5, PyTorch 2.14.1+cu130 with CUDA disabled, and tokenizers 0.23.3. An initial import of an older dependency in a different environment failed before fitting. No tokenizer model, user data or external text corpus is an input. [Reader details and limitations](PAPER_STUDIES.md).
 
+## O. Opposing assignments of exceptions
+
+We repeated [the original experiment](RULEPATCH_CHECKS.md) using the 66 files pinned at [Archive 375](https://github.com/Bosonoo/hybrid-circuit-ai/commit/81d0fcfa71ea43d54251b07d9476859d8d824055). The source manifest SHA-256 is `7e6caf8b3a71a36fcdfd2bea198665d1e56047d43caa673e8796071a4025a93f`. With the same CPU environment as U, `python -I -B -u verify.py all WORK` completed in **18,099.51 s**. This included 19 tests, 36 fits to 32,000 updates, reversal, export and both grading traversals. The measured exam and grading stages used 318 s of their 7,200 s allowance. That allowance excludes training.
+
+Figure numbers and two captions were corrected during the rebuild. The underlying numerical inputs did not change. We reran `python -I -B -u verify.py check` against the corrected display file in 173.60 s. This rechecked the 72 paired and 72 strict extrema, counts and displays. The original joint prediction still failed. The later U prediction was tested on separate draws.
+
 ## U. Repetition from the initializer
 
 The 126-file set from [Archive 391](https://github.com/Bosonoo/hybrid-circuit-ai/commit/71aa8310ab2c4c1e6b5637f001de645310ad3b49) passed the full local rebuild in 4,672.03 seconds, including 17 test cases and the 36 learning trajectories. The separate decision recount including the displayed inputs took 168.88 seconds. The successful commands were `python -I -B -u verify.py all WORK` and `python -I -B -u verify.py check`. Verification preserves [the failures and the narrow successful comparison](RULEPATCHR_RESULTS.md).
@@ -46,6 +52,8 @@ The 126-file set from [Archive 391](https://github.com/Bosonoo/hybrid-circuit-ai
 The 123-file [Archive 407](https://github.com/Bosonoo/hybrid-circuit-ai/commit/a41675cdb0bb3b4b2cf633807e39e25c37425195) manifest has SHA-256 `f381f54174668e96e064b2fa916043b0d9307d6d08666149bbc59b7c4def482c`. The uncompressed export comprises 126 files and 13,679,535 bytes. The complete export matched the working copy. Three exporter tests passed. The brief pass took 12.41 seconds under CPython 3.13.14 with site packages disabled.
 
 The interface is the same as U. The V driver includes the new proof checks. The decision recount uses [a separate exact computation of order costs](SAMEORDER_PROFILE_CHECKS.md). Earlier four-corner decisions and the original order attempt have their own records and limits. The full training command requires its own fresh WORK.
+
+The full V driver then completed in **5,757.30 s** on a fresh work directory. It ran 38 tests and rebuilt 36 fits through 8,000 updates. The export included 11,556 learning-curve rows, 15,048 letter records and 9,504 cases. We repeated the enumeration, margin calculations, full and partial order tests and retrospective copy exclusion in both directions. The original [all-assignment prediction](FOURCORNERS_RESULTS.md) still failed on three of the nine comparisons. The later [exclusion analysis](FOURCORNERSR_RESULTS.md) on these fits is developmental. Only X uses the fresh linked tables.
 
 ## X, Y, Z. Matched assignments, score pooling and two-assignment tests
 

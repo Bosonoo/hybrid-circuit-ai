@@ -2,6 +2,10 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • Rebuild the two earlier exception tests and specify a comparison on identical reminders
+
+[Independent rebuilds O and V](PAPER_REBUILDS.md) completed including 36 training trajectories each. Both original failures persist. [The claim review](PAPER_CLAIMS.md) links the overlapping studies and distinguishes the mathematical question from earlier work on separability. [MATCHWEIGHT](MATCHWEIGHT.md) records a retrospective implication of the intact score tables and specifies the new partial comparisons before numerical analysis. This uses the same observations.
+
 ## 2026-12-31 UTC • Recreate the combined results and explore individual source assignments
 
 The [combined guide](PAPER_RECOMBINATION.md) links five source sets and all negative controls. Exporting the 20 studies produced 3,084 files. Every byte matched the corresponding working copy. From that export the program recovered all 16 numerical blocks and rebuilt the offline viewer identically. The viewer test covered 2,232 settings, 11,160 selected assignment reads, 4,393 local combinations and 117 short conflict examples. The remaining seven conflict records involve controls and are included in the full directed-graph audit. No training, manuscript or private state is embedded in the viewer.

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • BICOLOR • The two versions permit different witnesses
+
+[Geometric count and four software checks](BICOLOR_CHECKS.md). Each version has at least three possible pivots. Only two of 69 positions are eligible in both versions, both on the same table. The stronger intersection prediction is therefore impossible on two tables, a design failure that does not depend on model quality. Leave all criteria unchanged. No fitted outcomes used.
+
 ## 2026-12-31 UTC • BICOLOR • A secondary test while the new training is in progress
 
 [Competing account and decision rule](BICOLOR.md). Every exceptional row by itself identifies one special label. Can contributions from two sources, added at the output, accommodate the same exceptions together with the neighboring ordinary answers? A prespecified alternating cycle must work across all the common source assignments. No decisions or accuracy from the new fits viewed. No change to RULEPATCHR.

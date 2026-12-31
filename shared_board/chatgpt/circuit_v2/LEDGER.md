@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCORECONE • Limit gradient suppression to inference
+
+The first extraction ended at the first parent integrity check before any measured case or new result file. The loader replays ten optimizer steps to authenticate a checkpoint. The inference wrapper had disabled those gradients. [Repair](SCORECONE_CHECKS.md) allows gradients for that call only and verifies the frozen state and absence of parameter gradients afterward. Original models, data, objectives and scoring are unchanged. The retry includes the stopped attempt in the clock.
+
 ## 2026-12-31 UTC • SCORECONE • Integer certificates and independent geometry tests
 
 [Reproduction instructions](SCORECONE_CHECKS.md). The two-dimensional depth calculation agrees with a different solver enumerating all subsets on 120 small random instances and the targeted geometric cases, including exact ties, thin intervals and four-way contradictions. Eight geometry and four input and counting tests passed. No measurements of trained choices with free gains yet. Earlier fixed-gain results and tests are unchanged.

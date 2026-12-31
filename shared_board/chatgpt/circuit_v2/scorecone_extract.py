@@ -54,7 +54,12 @@ def score(parents, work, reverse, watch):
     assert len(reports) == len(records) == 54
     groups = {}
     for k, i in c.order(c.jobs(), reverse):
-        core = train.parent(parents, k, i)
+        # The trusted loader reproduces ten *training* updates on a
+        # temporary copy before restoring the frozen 32,000 endpoint.
+        with torch.enable_grad():
+            core = train.parent(parents, k, i)
+        assert not torch.is_grad_enabled() and not core.training
+        assert all(x.grad is None and not x.requires_grad for x in core.parameters())
         for a in c.order(c.MODELS, reverse):
             if a == "null":
                 pen = cell.model(core, i).eval()

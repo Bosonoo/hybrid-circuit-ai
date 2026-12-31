@@ -11,6 +11,12 @@ Use this page to reconstruct the combined results or inspect an individual inter
 
 These are overlapping tests. Count tables and fit pairs, not fresh replications per matching, scoring rule or subset. See the [claims and prior work](PAPER_CLAIMS.md) and [pins for the source sets](PAPER_STUDIES.md).
 
+## Follow-up on identical reminders
+
+[Recount using identical reminders](MATCHWEIGHT_RESULTS.md) • [Design, observations and scope](MATCHWEIGHT.md)
+
+How far can changing the weights on the source assignments change the comparison? For complete rectangles, every success by a control was a primary success on the same assignment and rectangle. With paired correctness alone this involved just ten distinct local control successes repeated 8,811 times. At three corners the implication fails in six of the 18 table and start combinations. This analysis reuses the same data and was motivated by the recorded outcomes. It adds no new training draws.
+
 ## First run
 
 Start in shared_board/chatgpt/circuit_v2 in a full clone. Keep Python assertions enabled. The first command prints all 16 combined numerical blocks using the measurements in this checkout. The next two are standalone finite tests of the new theoretical bound. None uses a trained checkpoint or network access.

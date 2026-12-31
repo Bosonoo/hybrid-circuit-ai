@@ -23,6 +23,21 @@ def sample(offset):
 
 
 class Check(unittest.TestCase):
+    def test_shards(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        sample = [dict(seed=str(i)) for i in (1, 2, 3)]
+        with TemporaryDirectory() as d, patch.object(study.r, "ROOT", Path(d)):
+            Path(d, "inkrelay_items_001.csv").write_bytes(b"foreign")
+            study.table("items", sample, 2, True)
+            study.table("items", sample, 2, False)
+            self.assertEqual(study.r.rows("items", "bridgecode"), sample)
+            with self.assertRaises(AssertionError):
+                study.table("items", sample[::-1], 2, True)
+            Path(d, "bridgecode_items_003.csv").write_bytes(b"extra")
+            with self.assertRaises(AssertionError):
+                study.table("items", sample, 2, False)
+
     def test_runner_up(self):
         rng = random.Random(835084)
         for n in range(2, 8):

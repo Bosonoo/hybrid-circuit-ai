@@ -39,13 +39,13 @@ def table(key, data, size, write):
             author.writerow(x)
         buf = out.getvalue().encode("ascii")
         assert len(buf) < 900_000
-        p = directory / f"bridgecode_{key}_{index:03d}.csv"
+        p = directory / f"{FAMILY}_{key}_{index:03d}.csv"
         if write and not p.exists():
             with p.open("xb") as stream:
                 stream.write(buf)
         assert p.read_bytes().replace(b"\r\n", b"\n") == buf, p.name
         seen.append(p)
-    assert seen == sorted(directory.glob(f"inkrelay_{key}_???.csv"))
+    assert seen == sorted(directory.glob(f"{FAMILY}_{key}_???.csv"))
 
 
 def subset(data, i, a):

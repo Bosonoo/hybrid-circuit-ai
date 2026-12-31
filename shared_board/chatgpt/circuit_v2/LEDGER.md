@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SPURTRACK • Register executable comparison before the six new fits
+
+The [preregistered 52M comparison](SPURTRACK.md) now has [pinned data, scoring and a replay protocol](SPURTRACK_CHECKS.md). Each of the three input pairs passed the checks on all 1,024 batches. First preflight stopped on the assumption of equal first-prompt lengths. Aligned each member on its own turn delimiter instead. Verified unchanged masks, true within-batch marginals and exact teacher labels by separately reconstructing all 682 exchanged visits per course pair. This changes no selection or criterion. Ten tests passed, including synthetic score corruption, loss of an old visit and one-way suppression. No new learned result here. No rental.
+
+An independent pre-measurement review also found a filename mismatch in [BRIDGECODE's shard inventory](bridgecode_count.py). The scorer checked its own files against the older study's glob. The same family name now supplies both paths. A new shard round-trip and corruption test passes with the six existing tests. No evaluation, optimizer, label, assignment or threshold changed.
+
 ## 2026-12-31 UTC • WRITEBACK • Better redirections can coexist with less dependence on the written answer
 
 All three public 22,144-parameter parents verified before use. The new 5,248-coefficient path started from identical weights and zero influence in each matched quartet. All 12 local CPU fits ran 4,096 Adam updates. Exact ten-update restarts, then reverse-order fresh-process replay of 5,220 test histories including 1,044 frozen controls and 4,050 full substitution sweeps. The four practice courses within each start use the same 2,048 pairs. Vary and Agree differ only in pair assignments within batches. The parents and [runs](metrics/writeback_runs_001.csv) are fingerprinted. Combined training and restart accounting 837.5 seconds, both evaluation passes within 45 seconds on the script clocks. No cloud cost. [Design](WRITEBACK.md), [reproduction](WRITEBACK_CHECKS.md).

@@ -15,7 +15,7 @@ import subprocess
 
 HERE=Path(__file__).resolve().parent
 PREFIX="shared_board/chatgpt/circuit_v2/"
-LEDGERS=("LEDGER_17.md","LEDGER_18.md","LEDGER_19.md","LEDGER_20.md","LEDGER_21.md","LEDGER_22.md","LEDGER_23.md","LEDGER.md")
+LEDGERS=("LEDGER_17.md","LEDGER_18.md","LEDGER_19.md","LEDGER_20.md","LEDGER_21.md","LEDGER_22.md","LEDGER_23.md","LEDGER_24.md","LEDGER_26.md","LEDGER_27.md","LEDGER_28.md","LEDGER_29.md","LEDGER_30.md","LEDGER.md")
 OUT="PUBLIC_FILES.csv"
 ID=re.compile(r"\bV2[A-Z0-9]+\b")
 

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURCORNERS • Change which answer belongs to each pair while preserving all two-way counts
+
+[Design](FOURCORNERS.md). A separate small study of opposed answers. Each rectangle requires both sources even when the only scored addresses are exceptions. The complete rectangle, the minimum over shared assignments and the fixed exceptional cells test different claims. This is a plan only, frozen before drawing tables, while RULEPATCHR fits are unfinished and unexamined. No changes to that study or its two secondary questions.
+
 ## 2026-12-31 UTC • PIVOTFRAME • Check full rectangles in two directions
 
 [Code and test fixtures](PIVOTFRAME_CHECKS.md). Check decisions by their row and column first and independently from the other corners. Verify cross-start intersections before and after constructing the witnesses. Five synthetic tests passed with NumPy available, including every subset of a six-neighbour example and a changed witness under a common pivot. Disabling site packages hid NumPy in the first invocation. No primary verdict or use of new assigned answers from trained models here.

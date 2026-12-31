@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • CABSHIFT and INKVEIL • Third start completes both frozen comparisons
+
+The two [MILEPOST](MILEPOST.md) writers at start three both answered all 270 first turns correctly. These are the same 270 histories. Both full [CABSHIFT](CABSHIFT.md) and [INKVEIL](INKVEIL.md) tapes agreed with independent reverse-order replays. Scripts and thresholds unchanged. Both public reconstructions passed on all six endpoints. The outcome tables retain every one of the previous 2,880 rows. No rental or new optimisation.
+
+* [CABSHIFT](metrics/cabshift_decisions_001.csv). In Implied, explicit second answers got 269 separately, 37 after the first turn, 248 with the writing group reset, 87 with only that group kept. Reset repairs/spoils 212/1. Loss reproduced by the writing group alone 182. Named gave 270, 261, 256, 270 respectively. All three Implied starts met the interference test on this group.
+* [INKVEIL](metrics/inkveil_effects_001.csv). In Implied the trace alone reset gave 248, the other 130 values reset gave 37, the common trace gave 38, the halved trace 195, the centred and halved trace 248. The [stronger criterion](metrics/inkveil_decisions_001.csv) fails again. Exact same-trace reproduction follows from the update on these single-symbol replies and is consistent with different traces for all 23 symbols. It cannot show that the circuit uses them.
+* The ordinary “there” question gave 5/270 Implied and 0/270 Named here. No switches sufficient for access in any start. Recovering an explicit instruction by deleting an old influence is a different task from deciding when to consult it.
+
 ## 2026-12-31 UTC • TWOINKS • The time of an answer exchange changes what it measures
 
 [All fifteen WRITEBACK endpoints](TWOINKS.md) on both existing panels, 5,220 recurring histories including controls. The 23 replacements at eight subsets of three paths for three later questions give 2,881,440 diagnostic choices. Independent reverse traversal reproduced them. Null, self, historical and unsplit path checks passed. [Rebuild and definitions](TWOINKS_CHECKS.md). No new fit, paid time or action. Both enumerations took under four minutes together. Reconstruction included in the 75-minute limit.

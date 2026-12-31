@@ -2,6 +2,12 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • Bound how many assignments an order conflict can require
+
+After the exhaustive network audit, proved the worst minimum is exactly 2n for the two independent distinct-label choices with n labels per role. The result concerns one rectangle and deterministic corner responses. The upper bound handles deletion of each complete pattern. The lower example works even without the deletion. No claim about arbitrary sparse donor graphs.
+
+[Proof and tests](TWOMATCH_LIMIT.md) include every two-label raw table, 36 placements of an eight-cycle with three labels, a separate check of the three-position case and 1,283,216 legal tuples in the constructions. The forward and reverse checks agreed. No training or change to the empirical gates.
+
 ## 2026-12-31 UTC • Reproduce both source exclusions and the failed two-assignment test
 
 Added standalone source exports X, Y and Z, with explicit revision pins for 283 more memberships and 20 sets overall. Each export matched every local reference byte. X and Y passed the short checks. The first full run of Z found an omitted dependency in the test suite. Added the pinned dependency, reran all six tests and both full traversals successfully. V passed the recount from the saved decisions. These checks preserve the planned failures. A new training run is a separate check.

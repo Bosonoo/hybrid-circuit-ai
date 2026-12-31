@@ -2,6 +2,12 @@
 
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
+## Archives 310–384 · 30–31 December UTC
+
+The [research materials](PAPER_STUDIES.md) now include the extensions to the anonymous exchange and entropy studies, the larger writer's reply test, two-path feedback and decision margins, affine score feasibility and the comparison of opposite exceptions. The [claim review](PAPER_CLAIMS.md) separates proposed contributions from precedents. [Public reconstruction](PAPER_REBUILDS.md) covers 15 overlapping source sets with their original version checks, executable offline drivers and numerical display data. The original V2.5 weights and unpublished manuscripts remain outside the public tree.
+
+[The new confirmation plan](RULEPATCHR.md), [table and mask commitments](RULEPATCHR_DRAWS.md), [two scoring procedures](RULEPATCHR_CHECKS.md) and a [separate test of additive donor scores](BICOLOR.md) preceded inspection of the new models' predictions. [The strongest cycle criterion was already impossible on two tables](BICOLOR_CHECKS.md). A successful replay of a negative result remains a negative result.
+
 ## Archives 256–309 • 30 December UTC
 
 Use the [research map](PAPER_STUDIES.md) for nine questions, their overlaps and their exact source revisions. The [evidence table](metrics/paper_materials_001.csv) gives 1,221 paths counted within their source sets. These are 1,180 distinct Git blobs. [Verification and optional export](paper_materials.py) work from a full local clone without using working copies of the source files. This is a code and data release. The papers are drafts for human review.

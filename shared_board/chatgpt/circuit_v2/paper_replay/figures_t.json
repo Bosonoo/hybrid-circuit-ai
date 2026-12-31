@@ -1,0 +1,867 @@
+{
+  "tproofs": {
+    "number": 1,
+    "height": 143,
+    "caption": "Three forbidden labelings on masks 0 to 7. Open circles can take any label. The central pair of diagonals has the same midpoint. The last two panels need three and four labels, respectively.",
+    "samples": [
+      [
+        "Central",
+        "AB....BA"
+      ],
+      [
+        "Three classes",
+        "..ABBCCA"
+      ],
+      [
+        "Four classes",
+        "ABBCDACD"
+      ]
+    ]
+  },
+  "shape3": {
+    "number": 1,
+    "title": "The five minimal restrictions. Vertices can appear with multiplicity.",
+    "heads": [
+      "Pattern",
+      "Word",
+      "Before",
+      "After",
+      "Copies"
+    ],
+    "cols": [
+      1.2,
+      1.48,
+      2.39,
+      2.39,
+      0.74
+    ],
+    "align": "llllr",
+    "pad": 5,
+    "data": [
+      [
+        "Face",
+        "ABBA....",
+        "03 / 12",
+        "12 / 03",
+        "6"
+      ],
+      [
+        "Central",
+        "AB....BA",
+        "07 / 16",
+        "16 / 07",
+        "6"
+      ],
+      [
+        "Triangle",
+        "ABB.B..A",
+        "007 / 124",
+        "124 / 007",
+        "8"
+      ],
+      [
+        "Three",
+        "..ABBCCA",
+        "27 / 34 / 56",
+        "36 / 25 / 47",
+        "24"
+      ],
+      [
+        "Four",
+        "ABBCDACD",
+        "05 / 12 / 36 / 47",
+        "14 / 03 / 27 / 56",
+        "6"
+      ]
+    ],
+    "note": "Each digit in the two middle lists denotes one vertex. The bars separate classes A, B, C and D in order. The last column counts different restrictions after cube symmetries and removal of duplicate class namings."
+  },
+  "count3": {
+    "number": 2,
+    "title": "Partitions by used labels and minimum number of edits.",
+    "heads": [
+      "Labels",
+      "All",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Missed"
+    ],
+    "cols": [
+      0.74,
+      0.74,
+      0.71,
+      0.71,
+      0.64,
+      0.64,
+      0.82
+    ],
+    "align": "crrrrrr",
+    "pad": 4,
+    "data": [
+      [
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "2",
+        "127",
+        "51",
+        "72",
+        "4",
+        "0",
+        "0"
+      ],
+      [
+        "3",
+        "966",
+        "438",
+        "486",
+        "42",
+        "0",
+        "24"
+      ],
+      [
+        "4",
+        "1,701",
+        "1,043",
+        "630",
+        "27",
+        "1",
+        "78"
+      ],
+      [
+        "5",
+        "1,050",
+        "858",
+        "188",
+        "4",
+        "0",
+        "24"
+      ],
+      [
+        "6",
+        "266",
+        "254",
+        "12",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "7",
+        "28",
+        "28",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "8",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "Total",
+        "4,140",
+        "2,674",
+        "1,388",
+        "77",
+        "1",
+        "126"
+      ]
+    ],
+    "fill": [
+      9
+    ],
+    "note": "Missed counts inadmissible partitions that pass every two-class comparison. It is a subset of the positive edit columns."
+  },
+  "nine3": {
+    "number": 3,
+    "title": "An affine classifier with no first separable class.",
+    "heads": [
+      "Index",
+      "$a$",
+      "$b$",
+      "$c$",
+      "$d$",
+      "$s_{A}$",
+      "$s_{B}$",
+      "$s_{C}$",
+      "Winner"
+    ],
+    "cols": [
+      0.72,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.77,
+      0.77,
+      0.77,
+      0.84
+    ],
+    "align": "rccccrrrc",
+    "pad": 3,
+    "data": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "−1",
+        "B"
+      ],
+      [
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "−1",
+        "1",
+        "C"
+      ],
+      [
+        "3",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "9",
+        "7",
+        "B"
+      ],
+      [
+        "4",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "−7",
+        "−1",
+        "A"
+      ],
+      [
+        "5",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "3",
+        "5",
+        "C"
+      ],
+      [
+        "6",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "−9",
+        "1",
+        "C"
+      ],
+      [
+        "8",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "−1",
+        "−11",
+        "A"
+      ],
+      [
+        "13",
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "1",
+        "−5",
+        "B"
+      ],
+      [
+        "15",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "−1",
+        "−3",
+        "A"
+      ]
+    ]
+  },
+  "orders3": {
+    "number": 4,
+    "title": "Comparisons of scores at the common vertex.",
+    "heads": [
+      "Rule",
+      "Mask word",
+      "Order",
+      "$q$",
+      "Sum of victories"
+    ],
+    "cols": [
+      0.61,
+      1.45,
+      0.97,
+      0.53,
+      3.7
+    ],
+    "align": "clccl",
+    "data": [
+      [
+        "1",
+        ".AAB....",
+        "A > B",
+        "1",
+        "101 201 310"
+      ],
+      [
+        "2",
+        ".A....AB",
+        "A > B",
+        "1",
+        "101 601 710"
+      ],
+      [
+        "3",
+        ".A.B.BA.",
+        "A > B",
+        "1",
+        "101 101 310 510 601"
+      ],
+      [
+        "4",
+        ".AAB.B.C",
+        "A > C",
+        "1",
+        "101 202 310 512 721"
+      ],
+      [
+        "5",
+        ".ACB.C.A",
+        "C > B",
+        "1",
+        "101 221 310 520 702"
+      ],
+      [
+        "6",
+        "...A.AAB",
+        "A > B",
+        "1",
+        "301 501 601 710 710"
+      ],
+      [
+        "7",
+        ".AABB.C.",
+        "A > C",
+        "1",
+        "101 202 310 412 621"
+      ],
+      [
+        "8",
+        ".AABDBCD",
+        "A > C",
+        "1",
+        "101 202 310 432 513 623 731"
+      ],
+      [
+        "9",
+        ".AA.A..B",
+        "A > B",
+        "2",
+        "101 201 401 710"
+      ]
+    ],
+    "pad": 4,
+    "note": "The three digits in each term denote mask, winner and rival. Here 0, 1, 2 and 3 in label positions mean A, B, C and D. The names are local to the rule. The sum equals $q$ times the positive intercept difference."
+  },
+  "extra3": {
+    "number": 5,
+    "title": "All exceptions, up to permuting the three switches and label names.",
+    "heads": [
+      "Word",
+      "Gap order on losers",
+      "Additional inequality",
+      "Excluded"
+    ],
+    "cols": [
+      1.28,
+      2.4,
+      1.96,
+      1.04
+    ],
+    "align": "lllc",
+    "pad": 5,
+    "data": [
+      [
+        "00011231",
+        "None",
+        "$g_{1}<g_{2}+g_{3}$",
+        "100"
+      ],
+      [
+        "00011234",
+        "1<4",
+        "$g_{1}<g_{2}+g_{3}$",
+        "1001"
+      ],
+      [
+        "01122342",
+        "1<2, 1<3, 1<4",
+        "$g_{1}+g_{2}<g_{3}+g_{4}$",
+        "0100"
+      ],
+      [
+        "01122345",
+        "1<2, 1<3, 1<4, 1<5, 2<5",
+        "$g_{1}+g_{2}<g_{3}+g_{4}$",
+        "01001"
+      ]
+    ],
+    "note": "Index order in column two abbreviates gap comparisons. The last column gives the unique binary indicator of a nonempty upper set violating the weak extra inequality. The root coordinate is omitted."
+  },
+  "grid3": {
+    "number": 6,
+    "title": "Number of indexed feasible words by forced strict comparisons between losing labels. Transitive comparisons count.",
+    "heads": [
+      "Forced comparisons",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "Total"
+    ],
+    "cols": [
+      2.05,
+      0.72,
+      0.7,
+      0.7,
+      0.58,
+      0.52,
+      0.52,
+      0.88
+    ],
+    "align": "lrrrrrrr",
+    "data": [
+      [
+        "Only order",
+        "1,737",
+        "667",
+        "201",
+        "41",
+        "13",
+        "3",
+        "2,662"
+      ],
+      [
+        "Extra inequality",
+        "3",
+        "3",
+        "0",
+        "3",
+        "0",
+        "3",
+        "12"
+      ]
+    ]
+  },
+  "four3": {
+    "number": 7,
+    "title": "Integer scores realizing both four-switch words with the same order.",
+    "heads": [
+      "Scores",
+      "$R$",
+      "$Q$",
+      "$u$",
+      "$v$"
+    ],
+    "cols": [
+      1.56,
+      2.33,
+      2.49,
+      0.48,
+      0.48
+    ],
+    "align": "lllrr",
+    "pad": 5,
+    "data": [
+      [
+        "U, strict",
+        "(4, 11, −5, −6, −7)",
+        "(−12, 28, −8, 11, 11)",
+        "4",
+        "16"
+      ],
+      [
+        "D, strict",
+        "(12, 4, −11, −14, −15)",
+        "(−4, 19, −8, 5, 5)",
+        "12",
+        "16"
+      ],
+      [
+        "Shared, weak",
+        "(1, 0, −1, −1, −1)",
+        "(−1, 2, −1, 1, 1)",
+        "1",
+        "2"
+      ],
+      [
+        "U, weak",
+        "(0, 0, 0, 0, 0)",
+        "(−1, 1, 0, 1, 0)",
+        "0",
+        "1"
+      ],
+      [
+        "D, weak",
+        "(1, 0, −1, 0, −1)",
+        "(0, 1, −1, 1, 0)",
+        "1",
+        "1"
+      ]
+    ],
+    "note": "Score P is zero throughout. Coefficients give the intercept and weights on the four bits, with mask weights 1, 2, 4 and 8."
+  },
+  "echo3": {
+    "number": 8,
+    "title": "How many baseline score levels were needed below the winner? All 23 donors for the same state and question are fitted at once.",
+    "heads": [
+      "Course",
+      "Groups",
+      "1",
+      "2",
+      "3",
+      "Fail"
+    ],
+    "cols": [
+      1.38,
+      0.95,
+      0.98,
+      0.87,
+      0.71,
+      0.82
+    ],
+    "align": "lrrrrr",
+    "data": [
+      [
+        "Null",
+        "3,132",
+        "3,132",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "Named",
+        "3,132",
+        "2,675",
+        "455",
+        "2",
+        "0"
+      ],
+      [
+        "Implied",
+        "3,132",
+        "2,800",
+        "331",
+        "1",
+        "0"
+      ],
+      [
+        "Agree",
+        "3,132",
+        "2,753",
+        "377",
+        "1",
+        "1"
+      ],
+      [
+        "Vary",
+        "3,132",
+        "2,727",
+        "404",
+        "0",
+        "1"
+      ],
+      [
+        "Total",
+        "15,660",
+        "14,087",
+        "1,567",
+        "4",
+        "2"
+      ]
+    ],
+    "fill": [
+      6
+    ],
+    "pad": 4
+  },
+  "pair3": {
+    "number": 9,
+    "title": "Strict paired success on the larger panel. All starts included.",
+    "heads": [
+      "Tables",
+      "Course",
+      "Pairs",
+      "Eligible",
+      "E",
+      "L",
+      "EL",
+      "Only jointly"
+    ],
+    "cols": [
+      0.75,
+      1.04,
+      0.82,
+      0.93,
+      0.7,
+      0.7,
+      0.72,
+      1.23
+    ],
+    "align": "clrrrrrr",
+    "data": [
+      [
+        "1",
+        "Null",
+        "405",
+        "159",
+        "145",
+        "0",
+        "145",
+        "0"
+      ],
+      [
+        "1",
+        "Named",
+        "405",
+        "158",
+        "54",
+        "1",
+        "147",
+        "96"
+      ],
+      [
+        "1",
+        "Implied",
+        "405",
+        "216",
+        "4",
+        "121",
+        "207",
+        "86"
+      ],
+      [
+        "1",
+        "Agree",
+        "405",
+        "231",
+        "13",
+        "125",
+        "223",
+        "90"
+      ],
+      [
+        "1",
+        "Vary",
+        "405",
+        "343",
+        "32",
+        "84",
+        "341",
+        "225"
+      ],
+      [
+        "3",
+        "Null",
+        "1,044",
+        "278",
+        "221",
+        "0",
+        "221",
+        "0"
+      ],
+      [
+        "3",
+        "Agree",
+        "1,044",
+        "472",
+        "46",
+        "155",
+        "454",
+        "261"
+      ],
+      [
+        "3",
+        "Vary",
+        "1,044",
+        "776",
+        "136",
+        "173",
+        "754",
+        "448"
+      ]
+    ],
+    "pad": 4,
+    "note": "Only jointly counts EL successes that fail both E and L individually, with W unchanged. None of those pairs failed the local winner test on any of six associated cubes."
+  },
+  "survey3": {
+    "number": 10,
+    "title": "Optimal uniform errors in the partner versus recipient margin.",
+    "heads": [
+      "Course",
+      "Rows",
+      "Free > 0.5",
+      "Sign > Free",
+      "Full > Sign"
+    ],
+    "cols": [
+      1.37,
+      1,
+      1.51,
+      1.7,
+      1.64
+    ],
+    "align": "lrrrr",
+    "pad": 5,
+    "data": [
+      [
+        "Null",
+        "2,826",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "Agree",
+        "2,826",
+        "2,822",
+        "183",
+        "0"
+      ],
+      [
+        "Vary",
+        "2,826",
+        "2,822",
+        "123",
+        "0"
+      ]
+    ],
+    "note": "Errors are in millionths of one score unit. Only the first question of each three-question set has measured contrasts. Strict differences in the Sign column also exceeded one unit."
+  },
+  "tthree": {
+    "number": 2,
+    "height": 145,
+    "caption": "Gaps for 00011231 on the triangle where $g_{1}+g_{2}+g_{3}=1$. The omitted indicator is at the top. Circles show the four normalized weak rays. Both diamonds have $g_{1}>g_{3}>g_{2}$. Only the lower diamond lies in the allowed open region.",
+    "samples": [
+      [
+        0.6,
+        0.15,
+        0.25
+      ],
+      [
+        0.45,
+        0.21,
+        0.34
+      ]
+    ]
+  },
+  "tfour": {
+    "number": 3,
+    "height": 118,
+    "caption": "Two feasible intervals with no common point. Set $v=1$ by scaling and restrict to the order $0<u<v$. The diamond on each line is a separate strict solution in Table 7. The midpoint is feasible only with ties.",
+    "sample": [
+      0.25,
+      0.75
+    ]
+  },
+  "tring": {
+    "number": 4,
+    "height": 146,
+    "caption": "Five losing labels. Each arrow gives a strict lower bound on the ratio of successive gaps. The product of the bounds is one. Individual solutions can all rank the gaps as 0, 1, 4, 2, 3 from smallest to largest. Indices here name losing labels, not the root.",
+    "sample": [
+      "×2",
+      "×2",
+      "×1",
+      "×½",
+      "×½"
+    ]
+  },
+  "tfinal": {
+    "number": 5,
+    "height": 138,
+    "caption": "Winner cubes with exactly $j$ effective switches. The denominator in each row counts cubes with multiplicity, including the null comparison. The inset values are counts in order $j=0,1,2,3$.",
+    "data_sets": [
+      [
+        "First experiment",
+        187878,
+        91016,
+        69379,
+        11907
+      ],
+      [
+        "Second experiment",
+        13683,
+        6971,
+        4196,
+        584
+      ]
+    ]
+  },
+  "tdouble": {
+    "number": 6,
+    "height": 135,
+    "caption": "A constructed contrast on a square, repeated at both values of the last switch. At the middle two masks another class wins. Enforcing those victories raises the best error from zero to four.",
+    "vectors": [
+      [
+        1,
+        9,
+        -9,
+        -1
+      ],
+      [
+        5,
+        5,
+        -5,
+        -5
+      ],
+      [
+        5,
+        5,
+        0,
+        0
+      ]
+    ]
+  }
+}

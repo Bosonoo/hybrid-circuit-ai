@@ -1,0 +1,2007 @@
+{
+ "bands": {
+  "number": 1,
+  "height": 135,
+  "caption": "A change of content reverses the required read. Open endpoints exclude ties. For weight $q$ on row one, the two old margins are $7q/8 − 3/8$ and $1/2 − 7q/8$. A common BA write multiplies both by $7/8$, subtracts $1/8$ from the first and adds it to the second. For AB the signs reverse. The intervals shown are analytic, with labels rounded to three decimals."
+ },
+ "growth": {
+  "number": 2,
+  "height": 177,
+  "caption": "Two binary slots, two possible words and two rows. Holding $a = 1/2$ fixed makes the adaptive threshold constant. As the pre-write margin decreases, the precommitted threshold approaches zero and the ratio diverges. All points are computed from (11). The rightmost value compares $1/3$ with $1/129$. The example concerns possible banks, without fitting a model."
+ },
+ "construct": {
+  "number": 1,
+  "title": "A feasible bank exposing a desired rival mixture.",
+  "cols": [
+   1.8,
+   1,
+   1,
+   1,
+   1.2
+  ],
+  "heads": [
+   "Memory row",
+   "Rival 1",
+   "Rival 2",
+   "Rival 3",
+   "Score at p"
+  ],
+  "data": [
+   [
+    "First",
+    "5/576",
+    "−7/576",
+    "17/576",
+    "1/576"
+   ],
+   [
+    "Second",
+    "−3/576",
+    "9/576",
+    "21/576",
+    "1/576"
+   ]
+  ],
+  "note": "Entries give target-minus-rival differences. Use $p = (2/3,1/3,0)$, $c = 1/48$ and $ε = 1/576$ in (10). Both columns meet at the old margin. Giving the third rival positive mass increases the envelope.",
+  "grid": true
+ },
+ "subfactor": {
+  "number": 2,
+  "title": "Sharp factors from (12) when the word length is at least eight.",
+  "cols": [
+   2.1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "heads": [
+   "Substitutions",
+   "1 row",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "data": [
+   [
+    "1",
+    "1",
+    "∞",
+    "∞",
+    "∞",
+    "∞",
+    "∞",
+    "∞",
+    "∞"
+   ],
+   [
+    "2",
+    "1",
+    "1",
+    "3",
+    "∞",
+    "∞",
+    "∞",
+    "∞",
+    "∞"
+   ],
+   [
+    "3",
+    "1",
+    "1",
+    "1",
+    "2",
+    "5",
+    "∞",
+    "∞",
+    "∞"
+   ],
+   [
+    "4",
+    "1",
+    "1",
+    "1",
+    "1",
+    "5/3",
+    "3",
+    "7",
+    "∞"
+   ]
+  ],
+  "note": "Each entry is a supremum over possible old probability banks. Every individual admissible bank has a finite ratio. The four dictionaries differ in how many positions can disagree in a single word.",
+  "grid": true
+ },
+ "checkfit": {
+  "number": 3,
+  "title": "Matched initial conditions and final weights.",
+  "cols": [
+   0.6,
+   1.2,
+   1.2,
+   1.24,
+   1.24
+  ],
+  "heads": [
+   "Seed",
+   "Common start",
+   "Schedule",
+   "Simultaneous",
+   "Sequential"
+  ],
+  "data": [
+   [
+    "1",
+    "c4a64c8c9a",
+    "b94dc59096",
+    "ecf53a9e06",
+    "d0278c914b"
+   ],
+   [
+    "2",
+    "ca52e09a3c",
+    "c65b06ef53",
+    "b78308d848",
+    "b2da9e1569"
+   ],
+   [
+    "3",
+    "4a2e7374dd",
+    "5c63d91c54",
+    "9444f4dc7a",
+    "70a14cb1e9"
+   ]
+  ],
+  "note": "First ten SHA-256 digits. The archive supplies full digests and the identical input tensor hash."
+ },
+ "u": {
+  "number": 4,
+  "title": "Uniform critical fractions at the actual old banks and their assigned word sets.",
+  "cols": [
+   2.16,
+   0.92,
+   1.12,
+   1.12,
+   1.02,
+   1,
+   1.03
+  ],
+  "heads": [
+   "Reader and seed",
+   "Eligible",
+   "One rival",
+   "Common",
+   "Equal",
+   "Higher",
+   "By ≥.01"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    "288",
+    "278",
+    "279",
+    "279",
+    "9",
+    "0"
+   ],
+   [
+    "Simultaneous 2",
+    "251",
+    "226",
+    "240",
+    "242",
+    "9",
+    "2"
+   ],
+   [
+    "Simultaneous 3",
+    "288",
+    "279",
+    "280",
+    "281",
+    "7",
+    "0"
+   ],
+   [
+    "Sequential 1",
+    "288",
+    "280",
+    "280",
+    "280",
+    "8",
+    "0"
+   ],
+   [
+    "Sequential 2",
+    "288",
+    "270",
+    "273",
+    "274",
+    "14",
+    "0"
+   ],
+   [
+    "Sequential 3",
+    "288",
+    "280",
+    "282",
+    "282",
+    "6",
+    "0"
+   ],
+   [
+    "All fits",
+    "1,691",
+    "1,613",
+    "1,634",
+    "1,638",
+    "53",
+    "2"
+   ]
+  ],
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "note": "One rival and Common refer to a selected optimum for F. Common counts witnesses whose active coordinates admit a jointly maximizing word. Equal and Higher compare exact adaptive and precommitted fractions. The last column counts a subset of Higher."
+ },
+ "positive": {
+  "number": 3,
+  "height": 212,
+  "caption": "All 53 positive increases over precommitment. Points with very similar values are separated vertically. The other 1,638 observations are exactly zero and omitted from this logarithmic axis. Both observations to the right of the criterion concern the same spelling.",
+  "observations": [
+   [
+    "both",
+    1,
+    8,
+    0,
+    0,
+    0.000003198286884304267
+   ],
+   [
+    "both",
+    1,
+    10,
+    0,
+    0,
+    1.434883091837378e-7
+   ],
+   [
+    "both",
+    1,
+    10,
+    1,
+    0,
+    0.00038278404113760466
+   ],
+   [
+    "both",
+    1,
+    20,
+    1,
+    2,
+    0.0047666825788230584
+   ],
+   [
+    "both",
+    1,
+    31,
+    0,
+    1,
+    0.0018593761890763332
+   ],
+   [
+    "both",
+    1,
+    31,
+    1,
+    1,
+    0.0020578626202028645
+   ],
+   [
+    "both",
+    1,
+    41,
+    0,
+    1,
+    0.000012044475109250763
+   ],
+   [
+    "both",
+    1,
+    41,
+    1,
+    1,
+    0.0005301600197510738
+   ],
+   [
+    "both",
+    1,
+    43,
+    0,
+    0,
+    0.00009680659321718643
+   ],
+   [
+    "local",
+    1,
+    8,
+    0,
+    0,
+    0.00008516674649532346
+   ],
+   [
+    "local",
+    1,
+    8,
+    1,
+    1,
+    0.00003452037852997167
+   ],
+   [
+    "local",
+    1,
+    20,
+    0,
+    2,
+    0.0012541053339589128
+   ],
+   [
+    "local",
+    1,
+    31,
+    0,
+    0,
+    0.0014110302048523143
+   ],
+   [
+    "local",
+    1,
+    31,
+    1,
+    0,
+    0.001330784571747525
+   ],
+   [
+    "local",
+    1,
+    39,
+    1,
+    1,
+    0.0006314647970772543
+   ],
+   [
+    "local",
+    1,
+    41,
+    0,
+    0,
+    0.0002316799753311127
+   ],
+   [
+    "local",
+    1,
+    41,
+    1,
+    0,
+    0.00009004395844651957
+   ],
+   [
+    "both",
+    2,
+    4,
+    1,
+    0,
+    0.000011473307732626594
+   ],
+   [
+    "both",
+    2,
+    8,
+    0,
+    0,
+    0.0000053791442815853894
+   ],
+   [
+    "both",
+    2,
+    8,
+    1,
+    1,
+    0.000017017888347897068
+   ],
+   [
+    "both",
+    2,
+    30,
+    1,
+    0,
+    0.0000012067577524883739
+   ],
+   [
+    "both",
+    2,
+    41,
+    1,
+    0,
+    0.00012967637921146806
+   ],
+   [
+    "both",
+    2,
+    44,
+    1,
+    0,
+    0.0004488788575376584
+   ],
+   [
+    "both",
+    2,
+    44,
+    1,
+    1,
+    0.000007727933187417103
+   ],
+   [
+    "both",
+    2,
+    47,
+    0,
+    1,
+    0.0686532930225474
+   ],
+   [
+    "both",
+    2,
+    47,
+    1,
+    0,
+    0.0723876072264278
+   ],
+   [
+    "local",
+    2,
+    0,
+    0,
+    1,
+    0.004996407284141301
+   ],
+   [
+    "local",
+    2,
+    1,
+    1,
+    0,
+    0.00002193125626516328
+   ],
+   [
+    "local",
+    2,
+    8,
+    0,
+    0,
+    0.00006608672535400085
+   ],
+   [
+    "local",
+    2,
+    10,
+    0,
+    1,
+    0.00012386352713408675
+   ],
+   [
+    "local",
+    2,
+    10,
+    1,
+    1,
+    0.00008970033595174605
+   ],
+   [
+    "local",
+    2,
+    17,
+    1,
+    0,
+    0.0012765895061115716
+   ],
+   [
+    "local",
+    2,
+    20,
+    0,
+    2,
+    0.00206318539243244
+   ],
+   [
+    "local",
+    2,
+    31,
+    0,
+    1,
+    0.0005856307050224766
+   ],
+   [
+    "local",
+    2,
+    31,
+    1,
+    1,
+    0.0007365593105188693
+   ],
+   [
+    "local",
+    2,
+    41,
+    0,
+    0,
+    0.0038039443991433946
+   ],
+   [
+    "local",
+    2,
+    41,
+    1,
+    0,
+    0.000732707448409242
+   ],
+   [
+    "local",
+    2,
+    43,
+    0,
+    0,
+    0.002432702343423714
+   ],
+   [
+    "local",
+    2,
+    44,
+    1,
+    0,
+    0.007877029002167383
+   ],
+   [
+    "local",
+    2,
+    47,
+    0,
+    1,
+    0.0013314574304187092
+   ],
+   [
+    "both",
+    3,
+    8,
+    0,
+    0,
+    0.0000022338825313794354
+   ],
+   [
+    "both",
+    3,
+    8,
+    1,
+    1,
+    0.000005118851143946563
+   ],
+   [
+    "both",
+    3,
+    19,
+    0,
+    2,
+    0.0004582466107599044
+   ],
+   [
+    "both",
+    3,
+    19,
+    1,
+    2,
+    0.000453251769325462
+   ],
+   [
+    "both",
+    3,
+    31,
+    0,
+    0,
+    0.004885851972885622
+   ],
+   [
+    "both",
+    3,
+    31,
+    1,
+    0,
+    0.0033266996858019645
+   ],
+   [
+    "both",
+    3,
+    47,
+    0,
+    1,
+    0.00037533281607390163
+   ],
+   [
+    "local",
+    3,
+    8,
+    0,
+    0,
+    0.000025389199247146404
+   ],
+   [
+    "local",
+    3,
+    8,
+    1,
+    1,
+    0.000011387104570324704
+   ],
+   [
+    "local",
+    3,
+    20,
+    0,
+    2,
+    0.0021449199615550386
+   ],
+   [
+    "local",
+    3,
+    36,
+    0,
+    1,
+    0.00008621405374134553
+   ],
+   [
+    "local",
+    3,
+    36,
+    1,
+    1,
+    0.0008878884016443881
+   ],
+   [
+    "local",
+    3,
+    47,
+    0,
+    1,
+    0.00008927056694747739
+   ]
+  ]
+ },
+ "actual": {
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "size": 9.8,
+  "number": 5,
+  "title": "Certified feasibility at the measured replacement rates, before the last question.",
+  "cols": [
+   2.1,
+   1,
+   0.94,
+   0.91,
+   1.12,
+   0.88,
+   1.14,
+   0.79
+  ],
+  "heads": [
+   "Reader and seed",
+   "Eligible",
+   "F safe",
+   "A safe",
+   "Survived",
+   "Fragile",
+   "A fails",
+   "Flip"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    "288",
+    "48",
+    "48",
+    "84",
+    "36",
+    "240",
+    "0"
+   ],
+   [
+    "Simultaneous 2",
+    "251",
+    "0",
+    "0",
+    "2",
+    "2",
+    "251",
+    "0"
+   ],
+   [
+    "Simultaneous 3",
+    "288",
+    "0",
+    "0",
+    "46",
+    "46",
+    "288",
+    "0"
+   ],
+   [
+    "Sequential 1",
+    "288",
+    "144",
+    "144",
+    "176",
+    "32",
+    "144",
+    "0"
+   ],
+   [
+    "Sequential 2",
+    "288",
+    "92",
+    "92",
+    "127",
+    "35",
+    "196",
+    "0"
+   ],
+   [
+    "Sequential 3",
+    "288",
+    "96",
+    "96",
+    "117",
+    "21",
+    "192",
+    "0"
+   ],
+   [
+    "All fits",
+    "1,691",
+    "380",
+    "380",
+    "552",
+    "172",
+    "1,311",
+    "0"
+   ]
+  ],
+  "note": "F safe and A safe require a positive margin against every allowed update with the measured rates. Survived measures the bank actually produced. Fragile counts survivors that could fail under another content mixture. Flip counts F strictly excluded and A strictly accessible."
+ },
+ "behavior": {
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "size": 9.8,
+  "number": 6,
+  "title": "Frozen model responses after the question. Each row contains 288 trials.",
+  "cols": [
+   2.1,
+   0.94,
+   0.95,
+   1.13,
+   1,
+   1,
+   1,
+   0.9
+  ],
+  "heads": [
+   "Reader and seed",
+   "Plain",
+   "Delay",
+   "Reword",
+   "Early",
+   "Intent",
+   "Joint",
+   "Six"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    "288",
+    "48",
+    "62",
+    "0",
+    "216",
+    "0",
+    "0"
+   ],
+   [
+    "Simultaneous 2",
+    "222",
+    "0",
+    "45",
+    "216",
+    "72",
+    "0",
+    "0"
+   ],
+   [
+    "Simultaneous 3",
+    "287",
+    "0",
+    "63",
+    "72",
+    "72",
+    "0",
+    "0"
+   ],
+   [
+    "Sequential 1",
+    "287",
+    "168",
+    "108",
+    "72",
+    "216",
+    "96",
+    "0"
+   ],
+   [
+    "Sequential 2",
+    "285",
+    "92",
+    "52",
+    "144",
+    "144",
+    "24",
+    "0"
+   ],
+   [
+    "Sequential 3",
+    "288",
+    "94",
+    "76",
+    "72",
+    "144",
+    "48",
+    "0"
+   ],
+   [
+    "All fits",
+    "1,657",
+    "402",
+    "406",
+    "576",
+    "864",
+    "168",
+    "0"
+   ]
+  ],
+  "note": "First three columns score the spelling head alone. Remaining columns concern delayed trials. Intent requires every action to be correct and confident. Joint also requires the final spelling. Six counts groups with all three questions on both reversals passing Joint, out of 48 per fit."
+ },
+ "maxima": {
+  "number": 7,
+  "title": "Maxima at each trained bank. The rightmost measures are optimized independently.",
+  "cols": [
+   2.24,
+   0.94,
+   1.03,
+   1.01,
+   0.96,
+   0.95,
+   1.14,
+   1
+  ],
+  "heads": [
+   "Reader and seed",
+   "Eligible",
+   "Subset",
+   "Strict",
+   "≥.01",
+   "≥.10",
+   "Max gain",
+   "Ratio"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    288,
+    0,
+    56,
+    46,
+    0,
+    ".06342",
+    "1.15244"
+   ],
+   [
+    "Simultaneous 2",
+    251,
+    6,
+    78,
+    51,
+    21,
+    ".23455",
+    "2.89197"
+   ],
+   [
+    "Simultaneous 3",
+    288,
+    0,
+    76,
+    31,
+    0,
+    ".05960",
+    "1.13789"
+   ],
+   [
+    "Sequential 1",
+    288,
+    0,
+    81,
+    31,
+    2,
+    ".12914",
+    "1.87470"
+   ],
+   [
+    "Sequential 2",
+    288,
+    0,
+    102,
+    37,
+    0,
+    ".04810",
+    "1.12374"
+   ],
+   [
+    "Sequential 3",
+    288,
+    0,
+    87,
+    27,
+    0,
+    ".06134",
+    "1.14634"
+   ],
+   [
+    "Total or max",
+    "1,691",
+    6,
+    480,
+    223,
+    23,
+    ".23455",
+    "2.89197"
+   ]
+  ],
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "size": 9.63,
+  "note": "Subset counts probes with a gain ≥.01 attainable using only words from their own interruption. Strict and all columns to its right allow the entire short-string universe. Max gain is the largest fraction difference. Ratio is the largest ratio. Values rounded to five decimal places."
+ },
+ "crossnames": {
+  "number": 8,
+  "title": "Uniform thresholds and losses pooled over the four additional messages.",
+  "cols": [
+   2.1,
+   1,
+   0.95,
+   0.9,
+   1,
+   1.15,
+   1,
+   1.09,
+   0.92
+  ],
+  "heads": [
+   "Reader and seed",
+   "Eligible",
+   "Strict",
+   "≥.01",
+   "Lost",
+   "Rescued",
+   "Spells",
+   "Actions",
+   "Joint"
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    "1,152",
+    "23",
+    "1",
+    "995",
+    "9",
+    "0",
+    "864",
+    "0"
+   ],
+   [
+    "Simultaneous 2",
+    "1,012",
+    "31",
+    "3",
+    "1,009",
+    "2",
+    "0",
+    "576",
+    "0"
+   ],
+   [
+    "Simultaneous 3",
+    "1,152",
+    "40",
+    "1",
+    "1,033",
+    "16",
+    "0",
+    "864",
+    "0"
+   ],
+   [
+    "Sequential 1",
+    "1,148",
+    "28",
+    "0",
+    "812",
+    "4",
+    "264",
+    "864",
+    "169"
+   ],
+   [
+    "Sequential 2",
+    "1,152",
+    "56",
+    "0",
+    "765",
+    "2",
+    "300",
+    "864",
+    "300"
+   ],
+   [
+    "Sequential 3",
+    "1,148",
+    "29",
+    "2",
+    "675",
+    "7",
+    "384",
+    "1,152",
+    "384"
+   ],
+   [
+    "Total",
+    "6,764",
+    "207",
+    "7",
+    "5,289",
+    "40",
+    "948",
+    "5,184",
+    "853"
+   ]
+  ],
+  "rules": [
+   4,
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "bold": [
+   7
+  ],
+  "size": 9.4,
+  "note": "Each reader has 1,152 trials. Strict and ≥.01 count threshold increases among the eligible cases. Lost and rescued refer to the period before the question. The last three columns use all cases after the question, with the true action and query outputs."
+ },
+ "crossmsgs": {
+  "number": 9,
+  "title": "Breaking down the crossed conditions. All six readers and both directions.",
+  "cols": [
+   1.73,
+   0.71,
+   0.79,
+   0.9,
+   0.9,
+   0.96,
+   0.88,
+   0.86,
+   0.87,
+   0.68
+  ],
+  "heads": [
+   "Message",
+   "Strict",
+   "≥.01",
+   "Max",
+   "Lost",
+   "Errors",
+   "Blocked",
+   "Early",
+   "Joint",
+   "All 6"
+  ],
+  "data": [
+   [
+    "Dog",
+    "60",
+    "6",
+    ".08241",
+    "772",
+    "1,033",
+    "831",
+    "1,440",
+    "0",
+    "0"
+   ],
+   [
+    "Trees",
+    "84",
+    "0",
+    ".00808",
+    "1,374",
+    "1,442",
+    "1,411",
+    "0",
+    "286",
+    "0"
+   ],
+   [
+    "Light",
+    "53",
+    "1",
+    ".07453",
+    "945",
+    "1,323",
+    "1,071",
+    "576",
+    "287",
+    "0"
+   ],
+   [
+    "Basket",
+    "45",
+    "3",
+    ".08235",
+    "1,495",
+    "1,552",
+    "1,536",
+    "288",
+    "80",
+    "0"
+   ],
+   [
+    "Birds",
+    "42",
+    "2",
+    ".02104",
+    "1,294",
+    "1,463",
+    "1,375",
+    "0",
+    "265",
+    "0"
+   ],
+   [
+    "Flag",
+    "56",
+    "2",
+    ".02029",
+    "1,071",
+    "1,429",
+    "1,179",
+    "864",
+    "204",
+    "0"
+   ],
+   [
+    "Cat",
+    "62",
+    "1",
+    ".01341",
+    "1,592",
+    "1,632",
+    "1,629",
+    "288",
+    "96",
+    "0"
+   ],
+   [
+    "Bell",
+    "47",
+    "2",
+    ".08241",
+    "1,332",
+    "1,440",
+    "1,379",
+    "0",
+    "288",
+    "0"
+   ]
+  ],
+  "rules": [
+   5
+  ],
+  "size": 9.35,
+  "note": "Each line has 1,691 eligible cases, 1,728 final spellings and 288 groups of six decisions. Max is the largest threshold increase. Blocked counts strictly excluded errors at the final bank. Early counts histories with an untimely action. Joint requires a correct spelling and strict decisions, including silence."
+ },
+ "oldrows": {
+  "number": 4,
+  "height": 132,
+  "caption": "Possible old columns for AA on two binary sites. The axes are signed advantages between −1 and 1. A segment becomes a triangle when both alternative words are available. See Section 14.4."
+ },
+ "sourcecost": {
+  "number": 10,
+  "title": "The source restriction changes the bound, even for the same two texts.",
+  "cols": [
+   1.1,
+   1,
+   1.05,
+   0.96,
+   1.12,
+   1.48
+  ],
+  "heads": [
+   "Factor M",
+   "Pairs",
+   "Eligible",
+   "Gains",
+   "Names",
+   "Largest ratio"
+  ],
+  "grid": true,
+  "data": [
+   [
+    "1",
+    1,
+    12,
+    0,
+    0,
+    "1.00000"
+   ],
+   [
+    "2",
+    23,
+    272,
+    12,
+    4,
+    "1.01146"
+   ],
+   [
+    "5/2",
+    1,
+    12,
+    0,
+    0,
+    "1.00000"
+   ],
+   [
+    "3",
+    41,
+    483,
+    22,
+    6,
+    "1.40917"
+   ],
+   [
+    "7/2",
+    3,
+    36,
+    2,
+    1,
+    "1.00515"
+   ],
+   [
+    "11/3",
+    1,
+    12,
+    0,
+    0,
+    "1.00000"
+   ],
+   [
+    "4",
+    36,
+    417,
+    10,
+    7,
+    "1.06223"
+   ],
+   [
+    "14/3",
+    1,
+    12,
+    0,
+    0,
+    "1.00000"
+   ],
+   [
+    "5",
+    8,
+    92,
+    0,
+    0,
+    "1.00000"
+   ],
+   [
+    "7",
+    1,
+    12,
+    0,
+    0,
+    "1.00000"
+   ],
+   [
+    "∞",
+    28,
+    331,
+    7,
+    3,
+    "1.02564"
+   ]
+  ],
+  "note": "Pairs group the original 144 names by exact supremum. Eligible counts trained read comparisons. Gains count all strict increases. Names counts distinct target names with at least one such increase. The last column is the largest observed threshold ratio in each group, to five decimal places."
+ },
+ "frontier": {
+  "number": 5,
+  "height": 112,
+  "caption": "A ternary example with μ = 1/4. Both axes are replacement fractions. Maximum separation occurs at θ = 1/3. Requiring half the bank to survive adaptively removes all separation. Derivation below."
+ },
+ "floor": {
+  "number": 11,
+  "title": "Constrained separation on the original 144 pairs, at each of four settings.",
+  "cols": [
+   1.12,
+   1.22,
+   0.81,
+   0.94,
+   0.82,
+   1.05,
+   0.98
+  ],
+  "heads": [
+   "Floor",
+   "Required",
+   "Zero",
+   "Positive",
+   "≥ .10",
+   "At bound",
+   "Largest"
+  ],
+  "grid": true,
+  "data": [
+   [
+    "1/4",
+    "1/2",
+    144,
+    0,
+    0,
+    0,
+    "0"
+   ],
+   [
+    "1/4",
+    "1/3",
+    1,
+    143,
+    140,
+    140,
+    "2/15"
+   ],
+   [
+    "1/2",
+    "1/2",
+    144,
+    0,
+    0,
+    0,
+    "0"
+   ],
+   [
+    "1/2",
+    "1/3",
+    144,
+    0,
+    0,
+    144,
+    "0"
+   ]
+  ],
+  "note": "Floor is the lower bound on the old margin. Required is the lower bound on the adaptive critical fraction. At bound counts equality in the upper bound of (30), which is zero in the last row. Largest refers to the separation in (30)."
+ },
+ "lines": {
+  "number": 12,
+  "title": "Complete support enumeration for the three cases requiring a third row.",
+  "cols": [
+   1.57,
+   1.06,
+   1.08,
+   1.18,
+   1.59
+  ],
+  "heads": [
+   "Account / role",
+   "Supports",
+   "Strict",
+   "Midpoints",
+   "Highest limit"
+  ],
+  "grid": true,
+  "data": [
+   [
+    "0 / 0",
+    253,
+    250,
+    3,
+    "1/8"
+   ],
+   [
+    "1 / 0",
+    210,
+    209,
+    1,
+    "0"
+   ],
+   [
+    "4 / 2",
+    351,
+    349,
+    2,
+    "0"
+   ]
+  ],
+  "note": "Original roles 0 and 2 denote giver and the third person. Strict rules out a support at equal weights. Midpoints counts the remaining supports. Highest limit is the largest certified upper bound on an offending comparison at the midpoint. All limits are below 1/4."
+ },
+ "inv": {
+  "title": "Lower bounds and actual totals over 576 open bank changes.",
+  "cols": [
+   1.2,
+   1.2,
+   1.2,
+   1.2,
+   1.28,
+   1.28
+  ],
+  "heads": [
+   "Threshold",
+   "At least 2",
+   "At least 3",
+   "Improved",
+   "Certified",
+   "Measured"
+  ],
+  "data": [
+   [
+    "0",
+    357,
+    176,
+    48,
+    "1,069",
+    "18,432"
+   ],
+   [
+    ".25",
+    356,
+    176,
+    66,
+    "1,068",
+    "17,016"
+   ],
+   [
+    ".50",
+    280,
+    130,
+    119,
+    898,
+    "13,248"
+   ],
+   [
+    ".75",
+    0,
+    0,
+    0,
+    0,
+    "6,432"
+   ]
+  ],
+  "grid": true,
+  "note": "Improved counts histories where adding restricted separation tightens the mass bound. The last two columns sum the lower and actual row counts, with 32 rows per change.",
+  "number": 13
+ },
+ "sparse": {
+  "title": "Strict spelling losses after keeping selected rows of an interruption.",
+  "cols": [
+   1.95,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "heads": [
+   "Rows kept",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "data": [
+   [
+    "Pseudorandom",
+    0,
+    1,
+    1,
+    2,
+    3,
+    9,
+    20,
+    126
+   ],
+   [
+    "Ranked",
+    0,
+    22,
+    31,
+    31,
+    35,
+    43,
+    57,
+    126
+   ]
+  ],
+  "grid": true,
+  "note": "Each column uses 288 spelling tests, including repeats across starts. All rows share the same two endpoints for each condition. The ranking uses future question queries for diagnosis only.",
+  "number": 14
+ },
+ "two": {
+  "number": 6,
+  "height": 115,
+  "caption": "Advantages at two sites before the write. Each incoming word permits an endpoint read. To protect against either word in advance, balance the two coordinates at M. A 1/5 write can then produce a tie, compared with 1/3 for a reader who can choose after the write."
+ },
+ "packing": {
+  "number": 15,
+  "title": "Continuous optimization at two margin floors. Each row covers 144 settings.",
+  "cols": [
+   0.66,
+   0.83,
+   0.95,
+   1.07,
+   1.03,
+   1.03
+  ],
+  "heads": [
+   "Floor",
+   "Exact",
+   "Gains",
+   "Median L",
+   "Max L",
+   "Max U"
+  ],
+  "data": [
+   [
+    "1/4",
+    139,
+    1,
+    "2/15",
+    "24/155",
+    "3/10"
+   ],
+   [
+    "1/2",
+    144,
+    143,
+    "1/15",
+    "1/12",
+    "1/12"
+   ]
+  ],
+  "grid": true,
+  "note": "L and U are the lower and upper bounds after the primary packing analysis. The median describes L. Gains compare L with the larger earlier fixed-level separation. Only the first row had a quantitative prediction for this comparison."
+ },
+ "roots": {
+  "number": 16,
+  "title": "The five unresolved settings at a margin floor of 1/4.",
+  "cols": [
+   0.83,
+   0.55,
+   0.55,
+   0.55,
+   0.9,
+   0.83,
+   0.86,
+   1.53
+  ],
+  "heads": [
+   "Index",
+   "a",
+   "b",
+   "c",
+   "Start",
+   "Spans",
+   "Leaves",
+   "Maximum"
+  ],
+  "grid": true,
+  "data": [
+   [
+    "5",
+    3,
+    "−1",
+    1,
+    "1/2",
+    2,
+    14,
+    ".160750117"
+   ],
+   [
+    "34",
+    4,
+    0,
+    3,
+    "1/3",
+    3,
+    3,
+    ".065111215"
+   ],
+   [
+    "35",
+    0,
+    1,
+    0,
+    "1/4",
+    5,
+    5,
+    "0"
+   ],
+   [
+    "107",
+    2,
+    0,
+    1,
+    "1/3",
+    2,
+    43,
+    ".096535165"
+   ],
+   [
+    "141",
+    3,
+    0,
+    2,
+    "1/3",
+    2,
+    20,
+    ".077350098"
+   ]
+  ],
+  "note": "Index equals three times the zero-based account plus the zero-based role. Start is the first point certified by the polynomial. Maxima are absolute differences, rounded to nine decimal places. A span is one interval of the common subdivision."
+ },
+ "curves": {
+  "number": 7,
+  "height": 177,
+  "caption": "Panel A compares one position with three shared rivals and three rows (solid) to two linked binary positions with two rows (dashed). Values at zero are limits. Panel B shows (C1) on the optimal frontier of Theorem 7. The maximum occurs where the initial margin ceases to bind."
+ },
+ "maxmarks": {
+  "number": 17,
+  "title": "Exact maxima over free banks on 144 filtered dictionaries. The initial margin floor is 1/16.",
+  "cols": [
+   1.26,
+   1.03,
+   0.9,
+   0.86,
+   0.94,
+   1.33
+  ],
+  "heads": [
+   "Words",
+   "Marks",
+   "Sets",
+   "t",
+   "u",
+   "Max gain"
+  ],
+  "grid": true,
+  "data": [
+   [
+    "0",
+    "0",
+    6,
+    "–",
+    "–",
+    "–"
+   ],
+   [
+    "1",
+    "1",
+    15,
+    "1/2",
+    "1/2",
+    "0"
+   ],
+   [
+    "2",
+    "2",
+    39,
+    "1/2",
+    "1/4",
+    "2/15"
+   ],
+   [
+    "3",
+    "3",
+    32,
+    "1/2",
+    "1/6",
+    "4/21"
+   ],
+   [
+    "4",
+    "4",
+    30,
+    "1/2",
+    "1/8",
+    "2/9"
+   ],
+   [
+    "5",
+    "4",
+    11,
+    "1/2",
+    "1/8",
+    "2/9"
+   ],
+   [
+    "5",
+    "5",
+    6,
+    "1/2",
+    "1/10",
+    "8/33"
+   ],
+   [
+    "6",
+    "4",
+    5,
+    "1/2",
+    "1/8",
+    "2/9"
+   ]
+  ],
+  "note": "Each word changes every required symbol. Six dictionaries are empty after filtering. Letters at each position may use a different local numbering. The comparison fixes the dictionary and allows all 32 rows to vary."
+ },
+ "floorfits": {
+  "number": 18,
+  "title": "Adjusted gains at matched margins, and direction of change on the original scores.",
+  "cols": [
+   1.6,
+   0.86,
+   0.82,
+   0.87,
+   0.84,
+   0.82,
+   0.64,
+   0.68
+  ],
+  "heads": [
+   "Fit",
+   "Sets",
+   "Single",
+   "Room",
+   "Gain",
+   "Tenth",
+   "Up",
+   "Down"
+  ],
+  "grid": true,
+  "bold": [
+   7
+  ],
+  "fill": [
+   7
+  ],
+  "rules": [
+   7
+  ],
+  "data": [
+   [
+    "Simultaneous 1",
+    276,
+    30,
+    246,
+    4,
+    0,
+    1,
+    7
+   ],
+   [
+    "Simultaneous 2",
+    239,
+    26,
+    213,
+    5,
+    1,
+    1,
+    6
+   ],
+   [
+    "Simultaneous 3",
+    276,
+    30,
+    246,
+    1,
+    1,
+    1,
+    6
+   ],
+   [
+    "Sequential 1",
+    276,
+    30,
+    246,
+    4,
+    1,
+    2,
+    6
+   ],
+   [
+    "Sequential 2",
+    276,
+    30,
+    246,
+    8,
+    2,
+    3,
+    10
+   ],
+   [
+    "Sequential 3",
+    276,
+    30,
+    246,
+    2,
+    0,
+    0,
+    4
+   ],
+   [
+    "All fits",
+    1619,
+    176,
+    1443,
+    24,
+    5,
+    8,
+    39
+   ]
+  ],
+  "note": "Sets counts decisions with a nonempty dictionary. Single counts those with one word. Room counts strictly positive ceilings. Gain counts strictly positive gains. Tenth counts gains reaching at least 10% of the ceiling. Up and Down compare raw differences after and before filtering among all nonempty sets."
+ },
+ "largest": {
+  "number": 19,
+  "title": "All five decisions reaching at least one tenth of the ceiling. Values are fractions.",
+  "cols": [
+   1.65,
+   0.7,
+   0.57,
+   0.6,
+   1.08,
+   1.08,
+   1.09,
+   1.05
+  ],
+  "size": 9.7,
+  "heads": [
+   "Fit",
+   "Case",
+   "Side",
+   "Role",
+   "Floor",
+   "Gain",
+   "Limit",
+   "Share"
+  ],
+  "grid": true,
+  "data": [
+   [
+    "Sequential 1",
+    "31",
+    0,
+    0,
+    ".931599",
+    ".001413",
+    ".007231",
+    ".195364"
+   ],
+   [
+    "Simultaneous 2",
+    "43",
+    1,
+    1,
+    ".619611",
+    ".008721",
+    ".053024",
+    ".164469"
+   ],
+   [
+    "Sequential 2",
+    "43",
+    0,
+    0,
+    ".893517",
+    ".002041",
+    ".011618",
+    ".175668"
+   ],
+   [
+    "Sequential 2",
+    "44",
+    1,
+    0,
+    ".826428",
+    ".007877",
+    ".020051",
+    ".392853"
+   ],
+   [
+    "Simultaneous 3",
+    "31",
+    0,
+    0,
+    ".722455",
+    ".004893",
+    ".035154",
+    ".139186"
+   ]
+  ],
+  "note": "Case is the zero-based account. Use the printed side and question role to recover the row of the original table. Floor, gain and limit use the categorical adjustment. Shares use the exact unrounded entries."
+ },
+ "threebanks": {
+  "number": 8,
+  "height": 120,
+  "caption": "The two certificates at t = 2/5. Entries are contributions after weighting. Panel A adds across rows for each mark. Panel B adds across marks for each row. Reusing the projection as the read would give the last mark only .08."
+ }
+}

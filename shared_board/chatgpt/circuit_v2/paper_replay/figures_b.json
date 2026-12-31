@@ -1,0 +1,3956 @@
+{
+ "rectstates": {
+  "number": 1,
+  "height": 163,
+  "caption": "One ordered pair of donors, two complementary state exchanges. The query input is identical in both cases. In the primary comparison U is untaught and V is taught. Only the supervised donors’ numerical states supply the two transplants in this test."
+ },
+ "arms": {
+  "number": 1,
+  "title": "Prospective training conditions at each table and initialization.",
+  "heads": [
+   "Training labels",
+   "AdamW decay",
+   "Jobs",
+   "File label"
+  ],
+  "cols": [
+   2,
+   1.25,
+   0.75,
+   1.52
+  ],
+  "data": [
+   [
+    "Cyclic",
+    "0.2",
+    "9",
+    "rule"
+   ],
+   [
+    "Permuted",
+    "0.2",
+    "9",
+    "permute"
+   ],
+   [
+    "Cyclic",
+    "0",
+    "9",
+    "rule0"
+   ],
+   [
+    "Permuted",
+    "0",
+    "9",
+    "permute0"
+   ]
+  ],
+  "note": "Table seeds 193051, 507667 and 820993. PyTorch initializations 72011, 82013 and 92033. The shortened designations T1 to T3 and S1 to S3 follow these orders. Each training example is seen once per step.",
+  "grid": true,
+  "align": "lrrl"
+ },
+ "params": {
+  "number": 2,
+  "title": "Learned parameters in the two-layer network.",
+  "cols": [
+   2,
+   1.25,
+   0.8,
+   1
+  ],
+  "heads": [
+   "Source",
+   "Matrix size",
+   "Copies",
+   "Total"
+  ],
+  "data": [
+   [
+    "Input and tied readout",
+    "48 × 32",
+    "1",
+    "1,536"
+   ],
+   [
+    "Drive $W$",
+    "96 × 32",
+    "2",
+    "6,144"
+   ],
+   [
+    "Output $P$",
+    "32 × 32",
+    "2",
+    "2,048"
+   ],
+   [
+    "Mix $M$",
+    "128 × 32",
+    "2",
+    "8,192"
+   ],
+   [
+    "Return $Q$",
+    "32 × 64",
+    "2",
+    "4,096"
+   ],
+   [
+    "Gate vectors $l,g$",
+    "32",
+    "4",
+    "128"
+   ],
+   [
+    "All learned values",
+    "",
+    "",
+    "22,144"
+   ]
+  ],
+  "rules": [
+   6
+  ],
+  "grid": true,
+  "note": "Matrix dimensions are output by input for linear layers. The full embedding is counted, including unused ID zero. The separate live state has 128 numbers per prefix."
+ },
+ "legacy": {
+  "number": 3,
+  "title": "Earlier cohort and corrected complementary intervention at 32,000.",
+  "cols": [
+   1.44,
+   0.52,
+   0.86,
+   0.89,
+   0.94,
+   0.89,
+   1.02,
+   0.89
+  ],
+  "heads": [
+   "Labels",
+   "Init.",
+   "Ord.",
+   "V",
+   "V clean",
+   "U",
+   "Repeat",
+   "Dual"
+  ],
+  "data": [
+   [
+    "Cyclic +",
+    "1",
+    "114",
+    "100.00",
+    "100.00",
+    "99.67",
+    "—",
+    "7,931"
+   ],
+   [
+    "Cyclic +",
+    "2",
+    "114",
+    "100.00",
+    "100.00",
+    "99.95",
+    "—",
+    "7,961"
+   ],
+   [
+    "Cyclic +",
+    "3",
+    "110",
+    "99.97",
+    "99.97",
+    "98.45",
+    "10.87",
+    "7,727"
+   ],
+   [
+    "Cyclic 0",
+    "1",
+    "0",
+    "6.92",
+    "6.92",
+    "1.44",
+    "10.57",
+    "0"
+   ],
+   [
+    "Cyclic 0",
+    "2",
+    "3",
+    "7.15",
+    "7.15",
+    "1.41",
+    "10.11",
+    "2"
+   ],
+   [
+    "Cyclic 0",
+    "3",
+    "0",
+    "6.34",
+    "6.34",
+    "1.08",
+    "10.38",
+    "1"
+   ],
+   [
+    "Perm. +",
+    "1",
+    "5",
+    "94.36",
+    "94.29",
+    "3.92",
+    "56.38",
+    "12"
+   ],
+   [
+    "Perm. +",
+    "2",
+    "5",
+    "85.42",
+    "84.87",
+    "4.56",
+    "52.35",
+    "15"
+   ],
+   [
+    "Perm. +",
+    "3",
+    "5",
+    "84.20",
+    "83.56",
+    "6.25",
+    "52.39",
+    "33"
+   ]
+  ],
+  "rules": [
+   3,
+   6
+  ],
+  "align": "llrrrrrr",
+  "grid": true,
+  "note": "The suffix + indicates decay, 0 its absence. Ord. is the natural reserved count of 114. V and U give mean percent taught-label and cyclic-rule recovery, respectively. V clean excludes direct copying opportunities. Repeat is the percentage of natural U errors reproduced by the swap, with a dash for no natural errors. Dual counts rectangles with both untaught answers correct out of 7,969. Percentages use equal weights per target."
+ },
+ "geometry": {
+  "number": 4,
+  "title": "Geometry of the three prospective draws before any outcome filtering.",
+  "heads": [
+   "Draw",
+   "U panel",
+   "Ordered",
+   "V taught",
+   "Two",
+   "Cross",
+   "Targets",
+   "Fixed"
+  ],
+  "cols": [
+   0.84,
+   1.38,
+   1.12,
+   1.14,
+   0.91,
+   0.89,
+   0.93,
+   0.85
+  ],
+  "data": [
+   [
+    "T1",
+    "All",
+    "36,160",
+    "20,184",
+    "7,988",
+    "0",
+    "300",
+    "10"
+   ],
+   [
+    "T1",
+    "Monitor",
+    "18,080",
+    "10,073",
+    "1,972",
+    "4,063",
+    "300",
+    "10"
+   ],
+   [
+    "T1",
+    "Reserved",
+    "18,080",
+    "10,111",
+    "1,953",
+    "4,063",
+    "300",
+    "10"
+   ],
+   [
+    "T2",
+    "All",
+    "35,537",
+    "20,255",
+    "7,641",
+    "0",
+    "300",
+    "12"
+   ],
+   [
+    "T2",
+    "Monitor",
+    "17,794",
+    "10,105",
+    "1,907",
+    "3,875",
+    "300",
+    "12"
+   ],
+   [
+    "T2",
+    "Reserved",
+    "17,743",
+    "10,150",
+    "1,859",
+    "3,875",
+    "300",
+    "12"
+   ],
+   [
+    "T3",
+    "All",
+    "35,783",
+    "20,091",
+    "7,846",
+    "0",
+    "300",
+    "7"
+   ],
+   [
+    "T3",
+    "Monitor",
+    "18,250",
+    "10,303",
+    "2,043",
+    "3,861",
+    "300",
+    "7"
+   ],
+   [
+    "T3",
+    "Reserved",
+    "17,533",
+    "9,788",
+    "1,942",
+    "3,861",
+    "300",
+    "7"
+   ]
+  ],
+  "rules": [
+   3,
+   6
+  ],
+  "align": "llrrrrrr",
+  "grid": true,
+  "note": "Two counts distinct rectangles with both U and V in the indicated panel. Cross counts the other untaught V outside that panel. Targets counts distinct taught V reached. Fixed is the number of unchanged labels among all 300 after permutation. On the All lines each cross-panel rectangle is included once in Two."
+ },
+ "singles": {
+  "number": 5,
+  "title": "Sources of the four state blocks in single-block controls.",
+  "heads": [
+   "Assignment",
+   "Base for U",
+   "U",
+   "Base for V",
+   "V"
+  ],
+  "cols": [
+   1.66,
+   1.2,
+   0.9,
+   1.18,
+   0.94
+  ],
+  "data": [
+   [
+    "Integrated and delay",
+    "Two of each",
+    "ABAB",
+    "Two of each",
+    "BABA"
+   ],
+   [
+    "Replace $V_{1}$",
+    "B",
+    "ABBB",
+    "A",
+    "BAAA"
+   ],
+   [
+    "Replace $D_{1}$",
+    "A",
+    "ABAA",
+    "B",
+    "BABB"
+   ],
+   [
+    "Replace $V_{2}$",
+    "B",
+    "BBAB",
+    "A",
+    "AABA"
+   ],
+   [
+    "Replace $D_{2}$",
+    "A",
+    "AAAB",
+    "B",
+    "BBBA"
+   ]
+  ],
+  "rules": [
+   1
+  ],
+  "grid": true,
+  "align": "lllll",
+  "note": "A base is the donor supplying all unchanged blocks. Column order in each string is the integrated state followed by the delay, first for layer 1 and then for layer 2. V on the right denotes the recipient cell, distinct from a block subscripted by layer."
+ },
+ "bankmatch": {
+  "number": 2,
+  "height": 161,
+  "caption": "An example with four rows and four columns. The eight monitoring cells permit exactly two perfect matchings. Selected cells A and B supply the target T at (1,3). S indicates the other selected cells, m the unused monitoring cells. Pale cells and T are all targets for the same assignment."
+ },
+ "primary": {
+  "number": 6,
+  "title": "Permuted practice answers at the primary endpoint of 8,000 updates.",
+  "heads": [
+   "Fit",
+   "Decay",
+   "Zero",
+   "Gain",
+   "Random",
+   "Lead",
+   "Forward",
+   "Repeat"
+  ],
+  "cols": [
+   1,
+   1,
+   1,
+   1,
+   1.1,
+   1,
+   1.1,
+   1
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "88.74",
+    "8.76",
+    "79.98",
+    "10.87",
+    "77.86",
+    "4.05",
+    "49.65"
+   ],
+   [
+    "T1 S2",
+    "88.31",
+    "14.90",
+    "73.41",
+    "13.54",
+    "74.76",
+    "4.08",
+    "49.05"
+   ],
+   [
+    "T1 S3",
+    "85.92",
+    "13.00",
+    "72.92",
+    "13.41",
+    "72.52",
+    "3.15",
+    "45.03"
+   ],
+   [
+    "T2 S1",
+    "84.21",
+    "9.55",
+    "74.66",
+    "10.78",
+    "73.43",
+    "2.14",
+    "47.78"
+   ],
+   [
+    "T2 S2",
+    "86.68",
+    "11.97",
+    "74.72",
+    "13.54",
+    "73.15",
+    "3.15",
+    "49.51"
+   ],
+   [
+    "T2 S3",
+    "88.85",
+    "11.56",
+    "77.29",
+    "12.93",
+    "75.93",
+    "2.25",
+    "50.45"
+   ],
+   [
+    "T3 S1",
+    "88.17",
+    "10.99",
+    "77.17",
+    "10.51",
+    "77.66",
+    "4.29",
+    "52.48"
+   ],
+   [
+    "T3 S2",
+    "88.90",
+    "14.24",
+    "74.67",
+    "13.97",
+    "74.93",
+    "4.89",
+    "53.54"
+   ],
+   [
+    "T3 S3",
+    "94.54",
+    "13.50",
+    "81.03",
+    "14.11",
+    "80.43",
+    "4.08",
+    "47.66"
+   ]
+  ],
+  "rules": [
+   3,
+   6
+  ],
+  "grid": true,
+  "note": "Clean recovery of the assigned V label with and without decay and the paired gain. Random uses the fixed partition with decay. Lead compares the designated partition with random. Forward is cyclic accuracy at U with decay. Repeat gives (12) for that system. Percent except for paired differences in percentage points."
+ },
+ "sensitivity": {
+  "number": 7,
+  "title": "Permuted practice recovery by donor restriction at 8,000.",
+  "heads": [
+   "Draw",
+   "Cells",
+   "Pairs",
+   "Strict",
+   "All",
+   "Gain",
+   "Mon.",
+   "Gain",
+   "Res.",
+   "Gain"
+  ],
+  "cols": [
+   0.94,
+   0.81,
+   0.99,
+   0.94,
+   0.86,
+   0.85,
+   0.86,
+   0.85,
+   0.86,
+   0.85
+  ],
+  "data": [
+   [
+    "T1",
+    "290",
+    "18,008",
+    "88.61",
+    "88.31",
+    "73.41",
+    "88.55",
+    "73.84",
+    "88.13",
+    "73.02"
+   ],
+   [
+    "T2",
+    "288",
+    "17,936",
+    "86.69",
+    "86.68",
+    "74.72",
+    "86.51",
+    "75.15",
+    "86.76",
+    "74.79"
+   ],
+   [
+    "T3",
+    "293",
+    "17,761",
+    "88.91",
+    "88.90",
+    "77.17",
+    "88.71",
+    "76.99",
+    "89.06",
+    "77.43"
+   ]
+  ],
+  "grid": true,
+  "size": 9.75,
+  "note": "Cells and pairs refer only to the strict exclusion test in Section 5.4, with its median recovery percentage in Strict. Each remaining pair of columns shows the median clean recovery percentage and median paired improvement in points over zero decay under the indicated U restriction. The reserved effect is evaluated on combinations never used to monitor training."
+ },
+ "atend": {
+  "number": 8,
+  "title": "The same comparison at the second endpoint of 32,000 updates.",
+  "heads": [
+   "Fit",
+   "Decay",
+   "Zero",
+   "Gain",
+   "Random",
+   "Lead",
+   "Forward",
+   "Repeat"
+  ],
+  "cols": [
+   1,
+   1,
+   1,
+   1,
+   1.1,
+   1,
+   1.1,
+   1
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "88.95",
+    "12.02",
+    "76.93",
+    "16.85",
+    "72.10",
+    "4.08",
+    "52.42"
+   ],
+   [
+    "T1 S2",
+    "74.75",
+    "17.72",
+    "57.04",
+    "13.41",
+    "61.34",
+    "5.54",
+    "46.16"
+   ],
+   [
+    "T1 S3",
+    "91.72",
+    "13.61",
+    "78.11",
+    "17.69",
+    "74.04",
+    "2.93",
+    "55.53"
+   ],
+   [
+    "T2 S1",
+    "83.10",
+    "11.17",
+    "71.92",
+    "14.63",
+    "68.46",
+    "3.68",
+    "48.55"
+   ],
+   [
+    "T2 S2",
+    "88.14",
+    "10.11",
+    "78.04",
+    "16.68",
+    "71.46",
+    "3.70",
+    "49.41"
+   ],
+   [
+    "T2 S3",
+    "99.44",
+    "11.37",
+    "88.07",
+    "14.81",
+    "84.63",
+    "2.91",
+    "64.59"
+   ],
+   [
+    "T3 S1",
+    "89.60",
+    "9.80",
+    "79.79",
+    "14.26",
+    "75.34",
+    "4.60",
+    "54.25"
+   ],
+   [
+    "T3 S2",
+    "92.30",
+    "11.24",
+    "81.06",
+    "15.51",
+    "76.79",
+    "3.65",
+    "55.82"
+   ],
+   [
+    "T3 S3",
+    "79.69",
+    "15.13",
+    "64.56",
+    "16.03",
+    "63.66",
+    "3.35",
+    "46.92"
+   ]
+  ],
+  "rules": [
+   3,
+   6
+  ],
+  "grid": true,
+  "note": "Same units and definitions as Table 6. Shading identifies two different exceptions. T1 S2 misses the individual 75% recovery level. T2 S3 is the only fit to exceed 60% repeat. These cells are retained in all aggregates.",
+  "fill": [
+   2,
+   6
+  ]
+ },
+ "rawcourse": {
+  "number": 9,
+  "title": "Ordinary correct answers on 114 reserved cells in all 36 prospective fits.",
+  "heads": [
+   "Fit",
+   "C+",
+   "P+",
+   "C0",
+   "P0",
+   "C+",
+   "P+",
+   "C0",
+   "P0"
+  ],
+  "cols": [
+   1.2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "43",
+    "5",
+    "4",
+    "5",
+    "114",
+    "4",
+    "0",
+    "6"
+   ],
+   [
+    "T1 S2",
+    "21",
+    "3",
+    "2",
+    "4",
+    "114",
+    "6",
+    "1",
+    "5"
+   ],
+   [
+    "T1 S3",
+    "10",
+    "4",
+    "2",
+    "8",
+    "112",
+    "3",
+    "0",
+    "3"
+   ],
+   [
+    "T2 S1",
+    "6",
+    "3",
+    "4",
+    "2",
+    "114",
+    "5",
+    "1",
+    "7"
+   ],
+   [
+    "T2 S2",
+    "10",
+    "3",
+    "1",
+    "3",
+    "110",
+    "5",
+    "1",
+    "3"
+   ],
+   [
+    "T2 S3",
+    "3",
+    "2",
+    "2",
+    "4",
+    "114",
+    "2",
+    "0",
+    "4"
+   ],
+   [
+    "T3 S1",
+    "2",
+    "5",
+    "2",
+    "5",
+    "112",
+    "5",
+    "1",
+    "4"
+   ],
+   [
+    "T3 S2",
+    "4",
+    "6",
+    "1",
+    "4",
+    "88",
+    "5",
+    "1",
+    "3"
+   ],
+   [
+    "T3 S3",
+    "11",
+    "7",
+    "1",
+    "7",
+    "114",
+    "6",
+    "3",
+    "4"
+   ]
+  ],
+  "rules": [
+   3,
+   6
+  ],
+  "grid": true,
+  "note": "First four columns after Fit at 8,000 updates. Last four at 32,000. C and P stand for cyclic and permuted teaching. + and 0 indicate 0.2 and zero decay. Reserved answers are scored against the cyclic function throughout. All cases were scored after completion of the training cohort."
+ },
+ "dynamics": {
+  "number": 10,
+  "title": "Delayed generalization with cyclic supervision and decay.",
+  "heads": [
+   "Fit",
+   "Start",
+   "Arrival",
+   "Rise",
+   "Mon.",
+   "Res.",
+   "Dual",
+   "Dips",
+   "Min.",
+   "Pre"
+  ],
+  "cols": [
+   1.02,
+   0.81,
+   1.05,
+   0.97,
+   0.82,
+   0.8,
+   0.98,
+   0.8,
+   0.78,
+   0.78
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "75",
+    "9,050",
+    "225",
+    "115",
+    "114",
+    "99.89",
+    "9",
+    "118",
+    "26"
+   ],
+   [
+    "T1 S2",
+    "50",
+    "15,275",
+    "2,775",
+    "114",
+    "114",
+    "99.72",
+    "10",
+    "57",
+    "12"
+   ],
+   [
+    "T1 S3",
+    "75",
+    "12,225",
+    "2,800",
+    "114",
+    "112",
+    "96.43",
+    "11",
+    "11",
+    "11"
+   ],
+   [
+    "T2 S1",
+    "75",
+    "15,050",
+    "3,675",
+    "115",
+    "114",
+    "97.53",
+    "9",
+    "62",
+    "10"
+   ],
+   [
+    "T2 S2",
+    "50",
+    "14,125",
+    "625",
+    "110",
+    "110",
+    "93.64",
+    "6",
+    "66",
+    "10"
+   ],
+   [
+    "T2 S3",
+    "75",
+    "13,875",
+    "3,650",
+    "115",
+    "114",
+    "99.70",
+    "6",
+    "41",
+    "25"
+   ],
+   [
+    "T3 S1",
+    "75",
+    "15,875",
+    "2,200",
+    "112",
+    "112",
+    "96.53",
+    "10",
+    "24",
+    "17"
+   ],
+   [
+    "T3 S2",
+    "75",
+    "25,225",
+    "3,825",
+    "90",
+    "88",
+    "50.59",
+    "14",
+    "15",
+    "13"
+   ],
+   [
+    "T3 S3",
+    "75",
+    "12,550",
+    "3,250",
+    "115",
+    "114",
+    "99.82",
+    "9",
+    "148",
+    "18"
+   ]
+  ],
+  "rules": [
+   3,
+   6
+  ],
+  "grid": true,
+  "fill": [
+   8
+  ],
+  "note": "Start denotes mastery. Rise is the number of updates since the last low sample before arrival. Mon. and Res. are the final ordinary counts of 115 and 114. Dual is the percentage on double-untaught rectangles. Dips counts 25-step samples after mastery below 297 practice answers out of 300. Min. gives the minimum practice count on that grid and Pre the minimum on all intervening pre-update passes."
+ },
+ "separation": {
+  "number": 11,
+  "title": "Agreement between two ways to partition the state.",
+  "heads": [
+   "Labels",
+   "Step",
+   "Same",
+   "Min.",
+   "Max.",
+   "Low V",
+   "Med. V",
+   "High V",
+   "Med. U"
+  ],
+  "cols": [
+   1.38,
+   1.12,
+   0.82,
+   0.77,
+   0.8,
+   0.99,
+   1,
+   1,
+   1
+  ],
+  "data": [
+   [
+    "Cyclic +",
+    "100",
+    "0",
+    "8",
+    "14",
+    "8.68",
+    "11.99",
+    "12.83",
+    "2.02"
+   ],
+   [
+    "Perm. +",
+    "100",
+    "0",
+    "8",
+    "14",
+    "8.97",
+    "14.01",
+    "16.99",
+    "4.34"
+   ],
+   [
+    "Cyclic 0",
+    "100",
+    "0",
+    "8",
+    "14",
+    "8.44",
+    "11.61",
+    "12.79",
+    "2.09"
+   ],
+   [
+    "Perm. 0",
+    "100",
+    "0",
+    "8",
+    "14",
+    "8.85",
+    "13.85",
+    "17.29",
+    "4.26"
+   ],
+   [
+    "Cyclic +",
+    "8,000",
+    "9",
+    "0",
+    "0",
+    "86.68",
+    "94.12",
+    "98.22",
+    "9.44"
+   ],
+   [
+    "Perm. +",
+    "8,000",
+    "9",
+    "0",
+    "0",
+    "84.21",
+    "88.31",
+    "94.54",
+    "4.05"
+   ],
+   [
+    "Cyclic 0",
+    "8,000",
+    "0",
+    "8",
+    "14",
+    "7.90",
+    "10.60",
+    "11.35",
+    "2.22"
+   ],
+   [
+    "Perm. 0",
+    "8,000",
+    "0",
+    "10",
+    "16",
+    "8.76",
+    "11.97",
+    "14.90",
+    "4.19"
+   ],
+   [
+    "Cyclic +",
+    "32,000",
+    "9",
+    "0",
+    "0",
+    "97.93",
+    "99.97",
+    "100.00",
+    "98.72"
+   ],
+   [
+    "Perm. +",
+    "32,000",
+    "9",
+    "0",
+    "0",
+    "74.75",
+    "88.95",
+    "99.44",
+    "3.68"
+   ],
+   [
+    "Cyclic 0",
+    "32,000",
+    "0",
+    "6",
+    "14",
+    "5.41",
+    "8.55",
+    "15.21",
+    "1.46"
+   ],
+   [
+    "Perm. 0",
+    "32,000",
+    "0",
+    "6",
+    "12",
+    "9.80",
+    "11.37",
+    "17.72",
+    "4.08"
+   ]
+  ],
+  "rules": [
+   4,
+   8
+  ],
+  "grid": true,
+  "note": "Each row has nine fits. Same counts exact matches of the variance mask with the architectural split. Min. and Max. count disagreeing scalar assignments. Low, median and high V are percentages of clean recovery for the architectural partition. Med. U is median untaught accuracy under transplantation. The descriptive median of nine is not the registered within-table decision rule."
+ },
+ "specific": {
+  "number": 12,
+  "title": "Reproduction of particular wrong answers at 8,000 updates.",
+  "grid": true,
+  "heads": [
+   "Fit",
+   "Wrong",
+   "Self",
+   "Row",
+   "Col.",
+   "Rand.",
+   "Fix",
+   "Fixed",
+   "Lost"
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "220",
+    "49.65",
+    "6.80",
+    "10.85",
+    "11.74",
+    "2.22",
+    "755",
+    "727"
+   ],
+   [
+    "T1 S2",
+    "222",
+    "49.05",
+    "7.04",
+    "10.89",
+    "13.15",
+    "2.21",
+    "830",
+    "444"
+   ],
+   [
+    "T1 S3",
+    "224",
+    "45.03",
+    "5.40",
+    "7.42",
+    "12.46",
+    "1.78",
+    "558",
+    "355"
+   ],
+   [
+    "T2 S1",
+    "224",
+    "47.78",
+    "7.08",
+    "8.72",
+    "11.03",
+    "1.38",
+    "479",
+    "603"
+   ],
+   [
+    "T2 S2",
+    "220",
+    "49.51",
+    "6.96",
+    "8.78",
+    "14.41",
+    "1.36",
+    "474",
+    "741"
+   ],
+   [
+    "T2 S3",
+    "224",
+    "50.45",
+    "8.33",
+    "8.49",
+    "13.68",
+    "1.47",
+    "571",
+    "414"
+   ],
+   [
+    "T3 S1",
+    "222",
+    "52.48",
+    "8.06",
+    "9.99",
+    "13.02",
+    "2.38",
+    "855",
+    "333"
+   ],
+   [
+    "T3 S2",
+    "217",
+    "53.54",
+    "8.34",
+    "10.75",
+    "15.94",
+    "2.51",
+    "851",
+    "1,017"
+   ],
+   [
+    "T3 S3",
+    "217",
+    "47.66",
+    "6.50",
+    "8.46",
+    "13.25",
+    "1.85",
+    "588",
+    "1,022"
+   ]
+  ],
+  "rules": [
+   3,
+   6
+  ],
+  "cols": [
+   1,
+   1,
+   1,
+   0.94,
+   0.94,
+   1,
+   0.85,
+   1,
+   1
+  ],
+  "note": "Permuted fits with decay. Wrong counts cells out of 229. Self is agreement on wrong answers in percent. Row and Col. give matched references (13). Rand. is the random partition on these cells. Fix gives the percentage of errors repaired with equal weight per cell. Fixed and Lost give counts of individual ordered transplants, including all completions."
+ },
+ "rulepanels": {
+  "number": 3,
+  "height": 397,
+  "traces": [
+   [
+    "T1 S1",
+    "0090ce11512b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0e412a12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c10d12b12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c10012c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0c812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0a912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c07612c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12612c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0d312c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11e12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c",
+    "06000201010100000000000000010101010101010101010101010101010000010100000000000000000101010101010101010101010101010101010100000000000000000000000000000000000000000000000101020202010202020202020202010101010101010101010101010101010101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101000402030202020303030303030303030304040404040404040404040404040403030303030303040404040404040404040303030303030303030303030303030303030303030303030303030303030303030303030303030304061317191918171616161717161717171717181817181919191a1a1a1a1a1c1d1c1c1c1c1c1d1e1e1e1e1e1e1e1e1f2021212122222221222222232323232323232424242626252728292a2b2b2c2c2c2c2d2e2e2e2e2e2e2e2e2f303131175e63656464666767696a6b6b6b6c6c6c6c6c6c6c6d6d6d6d6d6d6d6d6d6d6d6d6d6d6e6e6e6e6e6e6e6e6e6e6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f707070707171717171717171717171717171723569686c6e6e6f6f70707071717171717172727272737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373733d717272727272727272727272727272727373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736d6d7071727272727272737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737321696c6e6e6f6f6f7070717272727272727272727272727272727272727272737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736c6c707070727272727272737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736c717171717171717171717171717272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736b686c6e6e6f6f707070707071717171717171727272727272727373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373676d70717071717171717171717171717272727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737348656d6e727272727272737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736d707173737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373656d696b6c6d6d6e6e707071717171717171717272727272737373737373737373737373737373737373737373736d6d6f72727272727272727272727272727272727273737373"
+   ],
+   [
+    "T1 S2",
+    "0160f712b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12512b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11f12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0f711f12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c03912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11712c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c09112c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12512c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0b512c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c10e12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c",
+    "050002010102020202020201020202020202020202020202030303020404040404040404040404040404040303030303030303030303030303030303030303030303030303010101010202020202020202020201010101010101010101010101010101010101010101010101010000000000010101010101010101010101010101010101010101010202020102020100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010101010101010101010101010101010808060807070707070707070707070808080808070707070707070707070707070707070707070707070706060505050506060707070707070707070706060606060606060606040c1217171616151617191a1a1a19171717161617161616161616161717181818181819191a1a1b1b1c1d1d1d1e1e1e1e1f1f1f1e1e1d1c1c1c1c1c1b1b1b1b1b1b1a1a1a1a19181818171617171719191a1a1a1b1b1a1a19191919181818181819181a19191918191919191918171818131823222322232323242424242424242425262526282827292929282829292a2929292a2a2a2a2a2a2a2a2b2b2c2c2c2d2d2d2d2e2d2c2c2c2e2e2e2d2d2d2d2d2d2d2d2d2d2d2d2d2d2e2f2f2f303030103338393d3d3c3c3e3e3f3f3f4041444444444444444443444444454646464748484848484849494a49494848494949494a494c4c4c4c4e4d4d4e4f4e4f4e4e4e4e4e4e4e4e5048535958585859595a5a5a5b5c5c5c5e5f5f5f5f5f5f606061626262626263656666666666666667686868686868686969696969696a6a6c6c6c6c6c6c6c6c6c6c6d6d6d6e6f6f6f6f707070707070717171717171717171717171717171714e686b6d6d6e707070717272727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736766696a6b6d6d6d6d6d6d6d6d6e6f707070707070707071717171717171717171717171717172727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727373737373735664656565676868686969696a6b6c6c6c6c6d6d6d6f6f6f6f6f6f7070707070707070707070707071717171717171717172727272727272727272727272727272727272727272727272727272727272727272727272727272727272195a6363676767696a6b6b6b6b6c6c6c6d6d6d6d6d6d6e6e6e6e6d6d6d6d6e6e6e6e6e6e6e6e6e6e6e6f7070707070717171717171717171717171717171717271727272727373737373737373737373737373675f636565696a6b6b6c6d6e6e6e6e6e6e6f6f6f6f6e6e6f70717171727272727272727272727272727373737373727272727272727272725e63696b6b6b6c6c6c6e6e6e6f6f6f6f6f7070707171717171717171727272727272727272727272727272727272727272727272727272727272727272727273737373737373737373737373737373737373676367686a6a6a6a6a6a6a6b6b6d6e6e6f6f6f7070707171717171717171717172727272727272727272727272727272727272727272727272727272726c6c6d6e70707172727272727272737373737372727272727272727272727272727272"
+   ],
+   [
+    "T1 S3",
+    "00d0bd12412c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12112a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11b12812b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c01112c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12612c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c03712c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c02612c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11412c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c00b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c02712c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c01512c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c",
+    "03010301000203030302020202020202020202020202020303030303010000000202010101010101010101010101010101010101010101010101010101010101010101020202020202020202020202020202020202010100000000000000000000000000000000010101010101010101010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101030605050505050505040404040404040404040404030303020202020202020202020201010101010101010101010202020202020202020202010101010101010101010102020202020202020202020202020202020202020202020202020303030306050a0a0a0a0a0a0a0a0909090a0a0a0909090a0a0a0a0a0a0a0b0b0b0909090a0a0a0a0a0a0b0b0b0c0e0e0e0f0f0f0f0e0e0e0c0b0b0b0b0b0b0b0b0b0c0c0c0d0d0c0d0d0c0c0c0c0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0c0c0c0a1a1c1e1e1f1f1f1f202121222222242424252525262626262629292828272828282928282828282828282828282727272625252728282929292a2929292928282829292928454d4f5051525354555555575757595a5a5a5a5b5b5a5a5b5b5b5c5c5c5c5c5c5e5e5e5e5d5f5f6263656564636465656567676767676767686869696a6a6a6a6b6b6b6b6b6c6d6d6d6d6c6c6d6d6d6d6d6c6c6d6f6f701261656868696a6a6a6a6a6b6b6c6e6e6e6e6e6e6e6f6f7071717171717171717171717171717171717171727272727272727373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737305575c5c5c5d5d5e5e5f60616465646566666666656565656565656566676767676867686968686868686868686969696969696a6a6a6a6a6a6b6b6a6b6c6c6c6b6c6c6c6c6c6e6f6f6f6f6f6f6f5e6a6c6e6e6e6e6f7070727272727272727272727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373705e62686b6d70707070706f6f6f6f6f707071717171717171717171717171717171717171717172727272727273737373737373737373737373737373737373737373737373616d6f707071717171727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737305706f7070707071717171717171717171717272727272727272727272727272727272727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373730b6e7071727272727272727373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737305686f7070717170706f6f6f6f6f7071717171717170707070707071717171717171717171717171717171717171717171717173737373727272727272727272727272727272727272727272727272"
+   ],
+   [
+    "T2 S1",
+    "0100cf12312c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0d912a12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11012b12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c06d12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c03e12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0f312c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0b112c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12312c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0f812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c",
+    "0904030105030404030303030303030303030302020303030403030303030303030200020101010101010101010101010101010101010101010101010101010101010101010102010101010101010101010101010101010102020202020202020202020202020202020001020101010101010202020202020202020202020202010101010101010101010102020202020202020202020202020202020202020202030303030303030303030303030303030303030303030303030303030103020303030303040404040404040404040404040303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303020203030303030303030303030303030303030303020202020202020202020204000505050505050505050404040404040406060606070606060606060707070707070707070707080808080909090909090909090909080807070707070707070707070707070707070707060506060505050505060606051213141515141413121212121211121212121212121212121213131314151313121213141414151718171617181819191a19191a1a1919191918181818181919191b2933393a3a3a3a3a3b3b3d3d3e403f4040404041424244434345454444444343444445454445454545464645464646474746464747484848484848484b4a494a49494a4f565b5d5d5d5e5f5e5d5d5e5f5f6060606161616161616161626363636363636364646464646363626262626363636363636363636363636363636363636363636364656464646465646466666661686868696969696969696969696b6b6c6c6d6d6d6d6d6c6d6d6d6d6d6d6d6d6e6e6e6e6e6e6e70707070710e4c4d4d4d4d4d4e4e4f50525354545557575858595a5b5a5b5c5c5d5e5e5e5e5e5e5f616162626261616261636363636465646464646465656565656565656565656566656565656464646464404b4c4e5050505051525151515152515150515253545454545454545456585858585859595959595b5a5c5e5e5e5f606060605f5f5f6060606060616161616161616161614f4b5051545656555555565657595959595b5c5b5c5f5f5f60606060606060606161636464646464646565656566666667676767676767676767686868686868696a6a6a6b6b6c6e6e6e6e6e6e6e6e6e6e4d635e606061616162636463636466666767666868686869686868686868676767676768686869696969696b6b6b6b6b6b6b6b6b6b6b6b6b6c6d6d6d6e6f6f6f6f6f6f6f6f6f6f6f6d6f6f6f6d6f70706f6f6e6d736f707070717273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736c67696b6e6e70707070707070707070707070707070717171717171717171716f70707070707070706f707070707070707070707070717171717149666d6e6e6e6e6e6e6e6e6e6f6f6f6f7070707070707171717171717172727171717171727272727272727272727272737372737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373735e6a6c6c6d6d6e6f6f6f6e6e70707070707171717171707070717272727272727272727272727272727272737373737373737373737373737373737373737373737373737373"
+   ],
+   [
+    "T2 S2",
+    "00c0e912b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c10e12a12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12112912b12a12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11812b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c04212c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11212c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c09912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c",
+    "03010100010103030303030302020202020202030303030303030303030001000200000000010101010101010101010101010101010101010101010101010000000000000000000000000000000000000000000000000000000000000000000101010000010101010101010102020201010101010101010101010101010101010101010101010101010101010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010101010101020202020202020202020202020202020202020202020202020202020202020202010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010104070c0a09090808080809090908080a0a0b0b0b0b0b0c0c0b0b0b0b0c0d0c0c0c0d0d0f0f0f0f0f0f0f0f0e0d0d0d0d0e0e0e0e0e0e0d0d0d0d0d0d0d0e0e0e0d0d0d0d0d0d0d0d0d0d0c0c0c0f0f0f04141b1b1c1c1c1c1b1a191919191918181817171717171717171719191918191a1a1a1a1919191a1a191919191a1a1a191919191a1c1e2020202021212121202020202022222539373e3f424342434343434343434444444343434546474748484949494948494b4b4b4c4b4c4c4d4e4e4f4f4f50505051515151515050525252525257545555575656575759575958585a5b5a5d5e5e5e5f606061616263646464640a4f53555556575959595a5c5c5f5f6262636364646465656768686869696969686a6a6a6b6b6c6c6c6c6c6c6d6d6d6e6e6e6e6e6f6f707070707071717171717171717171717171727272727272727272725f636766656667696a69696868696969696969696a6b6c6c6c6c6d6c6d6d6d6d6c6c6c6c6c6c6c6d6d6d6d6d6d6d6d6d6d6d6e6e6e6e6e6e6e6e6e6e6e6e6e6e6d6d6d6d6d6d6d6e6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f707070707171717171717171727272727272656a6a696969696969696a6b6c6c6c6d6d6d6e6f6f6e6f707070707071717172727272727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737365686a6b6b6c6d6d6e6e6f6f6f6f6f6f707070717070717272727272737373737373737373737373737373737373737373737373737373737373737373737373737373736a6a6c6e6e6e6e6e6e70717171717171717171717272727272727272727272737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736c707071717171717171717171717171717171717171717171717172727272727272727272727272727272727272727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373734462666868696a6b6d6d6d6e6e6f6f6f6f6f6f7070706f6f6f6e6e6e6e6e6f6f6f6f6f7070707070707070717171727272727272727272727272727272727272727272727272727272727272727272727272727272737373737373736166696b6b6b6d6f717172727272737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736365686a6a6a6a6c6d6e"
+   ],
+   [
+    "T2 S3",
+    "0100ea11e12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c10a12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0c312a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c02912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12612c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11e12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12612c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c",
+    "04010103010100000000000101020202030303030303030303030303000100020202020101010101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000103020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202030303030303030303030303030303030303030304040501050303030303030303030303030303030303030302020202020202010101010101010101010100000101010101010101010101010101010101010101010101010101010101010101010101010101020202020202010101010101010101010604030303030303030303030303030303030303030303030303030303020203030303030303030303030303030303030202020202020202020202020203030303030303030304050c0e0f0f0f0f1010100f0f10100f0f0f0f0f0f0f0f0f0f0f0f0f111111121212121112121110111011111011100f0f0f0e0e0e0e0f0e0e0e0d0d0d0d0d0c20292d2d2f2f30302f2f30313232333232323131313233323231323232323233323131313131313231323233333434333333323232313132323232323233333335353534373737353535353536313743474c4c4d4d4d4c4c4c4c4c4c4d4e4e4e4f4f505152525253535354555759595a5c5c5c5c5c5c5c5c5c5c5c5c5c5b5b5c5c5c5c5c5d5d5b5e5f5e5d5e5f60604c62666a6b6b6b6c6c6c6c6e6e6f6f6f6f6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6d6d6d6d6e6e6e6e6f7070707070707070707070707070707070707070717272727272727272727272727272727273737373656769696a6a6a6a6b6b6b6b6b6b6b6c6c6c6c6c6c6c6d6d6d6e6f707070707071717172727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736666696a6b6b6b6c6c6c6c6d6d6d6d6d6e6e6f6f7071717171717171717070707071717171717171717171717171727273737273737373736a6d6e6f6f6f7072727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373616a706f70707070707071717171727272737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373696c6f6e707070717172727272727272727272727272727272727273737373737373737373737373737373737373737373737373737373737373737373737373666f6e6f6f7171717273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737367686e70707070707072737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736c73727373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373676b70707070706f70717272727272727373737373737373"
+   ],
+   [
+    "T3 S1",
+    "00c0dc12412b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12712b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11b12a12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0df12512c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0b812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c01812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c02812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12412c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c03c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c",
+    "05020101000100000000000000000000000000000000000000000000000000000000000100000303030303030302020202020201010101010101010101010101010101010101010101010101010100000000000000000000000000000000010000010101010101010101010101010101010101010101010102020202020202020202020202020202020202020202020202020202020202020202020202020202020203030303030404040101010202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020101010101010101010101010101010101010101010101030606060505040404040405050505050505050505050505050505050505060606060606060606050505050505050505050505050505050505050606060707070707070809090909090904090d0e0d0d0d0c0c0b0c0d0d0d0d0d0d0e0e0f1010101010101010101011110f101010101010101010101010100f0f100f0f0e0e0e0e0e0e0f0f0f0f0f0f0f0f1010100e0e0e0f0f0f10111111111111111110100e0e0e0e101010101012131313131314131312131313131313072129262628282726262627282828282a2b2c2c2c2b2a2b2d2d2d2e2d2f2f302f2f2f30302f302f2f2f2f2f313131313130302e2e2f3030303030302f303030303030302e32313233333433333333313232323232323232323030303030302f2f2f2f302f30313207343a3d3d3d3f3e434445454545454547474747484849494948474647464646464646484849484b4b4c4b4b4b4c4d4f4e4f515050505151505253545453535340555b5d5d5e5e5f5f5f5f6060616163656565656565666768696a6a6a6b6b6b6d6d6e6e6e6f6f6f6f71717171717171717171717172727272727272727272727272737373737373737373737373737373737373737364696c6e6e6d6d6e707070707171717171717171717171727272727373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373735e5a585b5b5c5b5a5b5b5c5d5e5d5f606061616264666666666666666666666767676767676868686a6a6a6a6b6c6c6d6d6d6d6e6e6f6f6f6f6f6f6f6f7070707070707070707070707070707070707070707070707070707070707070707071716364646566666666676868696968696969696a6a6a6a6a6a6b6b6b6b6c6c6d6d6e6e6e6e6e6e6e6e6e6f70707070727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272724d595a5b5c5c5b5c5c5d5d5e5d5e5e5f5f5f60616161626261626262636364646464646464646363636363636464646464646465656666666666666666666666666565656565656464646465656565666666666666666666666666666666666666676767676767686868686969696a085b5b5d5f5f6061626263636465656565656666676868686869696969696a6a6a6b6b6b6b6c6b6b6c6c6c6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6c6b6b6b6b6b6b6a6a6a6a6a6a6a6a6a6a6b6b6b6b6b6a6a6a6969696a6969676666686a6a6a6a6a6a6a6b6c6c6c6c6c6c6c6c6d6e6e6e6e6e6e6e6e6f6f6f6f6f6f6f6f6f707070707070707070707070"
+   ],
+   [
+    "T3 S2",
+    "00d0e412312c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c10112912b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c10b12212812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11412a12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c01912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c09912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0b912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12012c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c00f12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11212c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c07d12a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12012c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c06612c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c",
+    "0300000202020201010000000000000000000000000000000000000200020203030202010101010101010101010101010101010101010101010101010000010101010101010101010101010101010101010101010101010101010000000101010101010101010101010101010101010101010101010101010000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010100020102020202020202010101010101010101010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000403020101010202020202030303030302020203030202020202020202020202020202020202020202020202020202020202020202020202020202020201010101010101010101010101010100000000000000000000000000000000010101010000000000000207070707070705050404050605050505050505040405050505050505050505060506060606060606060606060707070808080707070707070707070707080708080808080808080707070708070707070707070707070707070106080b0b0b0c0d0e0d0d0e0e0e0c0c0c0c0c0c0c0c0c0c0b0b0a0b0b0b0a0b0b0b0b0c0c0c0c0c0c0c0c0d0d0e0d0e0e0e0f0f0f0f0f0f0f0f0f0e0e0e131e242d2d2b2b2b2c2c2d2c2b2b2d2c2a2a2929292928282b2b292929292929292a2a2a2a2b2b2b2b2c2c2d2d2f303030313131312f3132313130303030302f31313130303030302f2f30312f2f254446474949494a494749464849494949494a4c4c4b4b4b4c4c4d4d4e4f4e4e4e4e4e4e4d4c4c4c4b4c4d4d4d4e4d4f504f5052525252525153545454545454545456555555565656565657565757575656565656585a5a5a5a5a5b5a5a59585859595858595958595959595959595a5a5959595a5a5b5a5b5b01060d0e0d0d0d0c0c0c0d0d0d0d0d0d0d0d0e0f1010101011111111121212121212131211101112121314131314141313121213131213131212071923242425272829292c2c2c2b2c2c2b2a2b2a2a292a2929292928272b2b2b2b2b2b2b2b2b2b2b2a2b2a2b2c2c2c2b2b2b2b2c2d2c2c2c2d2d2d2d2d2d2d2c2c2c2c2d2f2e2e2e2e2e2d2d2d0d35444b4c4e4d4c4e4e4f5050505051525251515252535354545453535353525252535352545454535353535252525352525353535354545453555554565555555555535354535454565454545454384e5859595a5b5d5d5d5e5e5e5e5e5d5e5e5d5d5e5e5e5e606061626163636364646464646464646464636363646464646364646465656566666666666666666767676767676767676768686868686868686969696969696969696969696a6a6a6a6969696969696969696a6a6b6b6b6b6c6c6c6d6e5a56565656565657575759595a5c5c5c5c5d5e5e5f5f5f5f5f5f5e5f60606161616262626262626261616262626161616162626464646464646464636363636363636362626262626262626262616262626262626161616161616162626262626262626263636363631458575859595a5c5c5e5e5e5e5e5e5f6061616161616160606163646565656565656564646564656666666665666565666666666666656464646465666767676666656465646464646363646464646464646564656666656667666666666666666666676869686967676767676767534f555757575859595a5a5a"
+   ],
+   [
+    "T3 S3",
+    "00c0ef12512c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912512c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12812b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12a12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12212a12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c09412c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12012c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c11512b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12b12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12812c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12912c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c0e112c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c12c",
+    "0601030305030202030202020202020202020202020201010102020201020202000001010101020202020202020202020202020202020202030303030303030303030202020303030303030303030300020101010101010101010101010101010101010101010101010101020202020202020202020202020202020202020202020202020202020202020302020202020202020202020202020202020203020404050505040404040403030303030303020202020101010101010202020202020202020202020202020202030303030303030303030303030303020101010101010101010101010101010101010101010202020202070a0b0a0909090908090909090a0a0a0b0b0b0b0b0c0c0c0c0b0b0b0b0b0c0c0c0c0c0d0d0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0b0b0b0b0b0b0b0b0b0b0a0b0a0a0a0a0a0a0a0a0a0a0b0b0b0b0b0b0a0a0a0a0a0a090909090909090909080808080808080606071f1b1a1d22222222232222222222222222232223222323232324232325242424252727282829292a2c2d2d2d2e2f2f2f2f30303030303030303039454a494a4949494a4b4c4c4c4b4b4a4b4b4d4f4e4f5151505151515151504e4e4e4e4e4f4f4f4f5151515252535454565757575a5a5a5a5b5b5b5b5b5b5b5b5b5b5c5c5d5d5d5d5e5f615b6560626264656565646464646464656768686969696a6b6b6c6d6d6d6d6d6e6e6e6e6e6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f70707070707070707070707070717171716f64696a6d6e6e6e6e6e707071717272727272727373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737370716a6c6e6e6e7070707172727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373546b6f6f70707070707070707071717272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727263656a6c6b6c6c6e6e6e6e6e6e6f6f6f6f6f6f6f7070707070707071717171727373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737367717272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736a6d7071727272727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736b717071717272727272727273737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373736b6c717373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373737373734f676d6f7171717171717171717171717172727272727272727272727373737373737373737373737373737373737373737373737373737373737373736a7172727272727272727272737373737373737373737373737373737373737373737373737373737373"
+   ]
+  ],
+  "caption": "All nine structured fits with decay. Each panel traces all 1,281 observations at 25-update intervals. Darker vertical grid lines indicate step 8,000, when all natural practice scores were perfect. Some brief disruptions are close to the width of a pixel at page size. The practice dips and the loss of monitor accuracy in T3 S2 are retained."
+ },
+ "blocksh": {
+  "number": 13,
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "heads": [
+   "Fit",
+   "Joint",
+   "V1",
+   "D1",
+   "V2",
+   "D2",
+   "Lead",
+   "Only J",
+   "Only S",
+   "Net"
+  ],
+  "cols": [
+   1,
+   0.94,
+   0.83,
+   0.83,
+   0.93,
+   0.93,
+   0.86,
+   0.93,
+   0.93,
+   0.82
+  ],
+  "size": 9.57,
+  "data": [
+   [
+    "T1 S1",
+    "88.95",
+    "39.26",
+    "33.59",
+    "18.17",
+    "14.49",
+    "49.69",
+    "22.30",
+    "3.18",
+    "19.12"
+   ],
+   [
+    "T1 S2",
+    "74.75",
+    "41.01",
+    "27.20",
+    "10.78",
+    "10.41",
+    "33.74",
+    "19.10",
+    "6.88",
+    "12.22"
+   ],
+   [
+    "T1 S3",
+    "91.72",
+    "47.99",
+    "33.53",
+    "16.28",
+    "15.86",
+    "43.74",
+    "19.66",
+    "2.80",
+    "16.86"
+   ],
+   [
+    "T2 S1",
+    "83.10",
+    "31.64",
+    "32.82",
+    "18.71",
+    "14.73",
+    "50.28",
+    "22.22",
+    "4.98",
+    "17.24"
+   ],
+   [
+    "T2 S2",
+    "88.14",
+    "32.91",
+    "31.12",
+    "21.48",
+    "17.17",
+    "55.24",
+    "23.05",
+    "3.52",
+    "19.53"
+   ],
+   [
+    "T2 S3",
+    "99.44",
+    "60.25",
+    "41.24",
+    "18.87",
+    "16.58",
+    "39.20",
+    "15.64",
+    "0.13",
+    "15.50"
+   ],
+   [
+    "T3 S1",
+    "89.60",
+    "43.52",
+    "31.20",
+    "18.67",
+    "14.87",
+    "46.08",
+    "20.84",
+    "3.30",
+    "17.54"
+   ],
+   [
+    "T3 S2",
+    "92.30",
+    "54.78",
+    "42.20",
+    "13.99",
+    "12.10",
+    "37.52",
+    "17.72",
+    "2.07",
+    "15.64"
+   ],
+   [
+    "T3 S3",
+    "79.69",
+    "32.97",
+    "32.23",
+    "18.99",
+    "12.16",
+    "46.72",
+    "20.15",
+    "5.90",
+    "14.25"
+   ]
+  ],
+  "title": "Single replacements with permuted labels and decay at 32,000.",
+  "note": "Clean percent of taught answers recovered. The lead in points compares the full intervention with the best single block for that fit. Only J is the percentage correct solely with the joint swap. Only S is the percentage correct with some single replacement and incorrect with the joint swap. Net subtracts the latter from the former before rounding to two decimals, using archived parts per million."
+ },
+ "blockcy": {
+  "number": 14,
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "heads": [
+   "Fit",
+   "Joint",
+   "V1",
+   "D1",
+   "V2",
+   "D2",
+   "Lead",
+   "Only J",
+   "Only S",
+   "Net"
+  ],
+  "cols": [
+   1,
+   0.94,
+   0.83,
+   0.83,
+   0.93,
+   0.93,
+   0.86,
+   0.93,
+   0.93,
+   0.82
+  ],
+  "size": 9.57,
+  "data": [
+   [
+    "T1 S1",
+    "100.00",
+    "0.00",
+    "0.00",
+    "100.00",
+    "99.99",
+    "0.00",
+    "0.00",
+    "0.00",
+    "0.00"
+   ],
+   [
+    "T1 S2",
+    "100.00",
+    "14.96",
+    "16.31",
+    "56.35",
+    "55.21",
+    "43.65",
+    "11.36",
+    "0.00",
+    "11.36"
+   ],
+   [
+    "T1 S3",
+    "99.91",
+    "83.78",
+    "82.66",
+    "1.18",
+    "1.61",
+    "16.13",
+    "4.01",
+    "0.05",
+    "3.96"
+   ],
+   [
+    "T2 S1",
+    "99.78",
+    "23.12",
+    "20.14",
+    "46.01",
+    "44.37",
+    "53.78",
+    "17.64",
+    "0.05",
+    "17.59"
+   ],
+   [
+    "T2 S2",
+    "99.99",
+    "5.20",
+    "5.10",
+    "82.10",
+    "84.03",
+    "15.96",
+    "4.40",
+    "0.00",
+    "4.39"
+   ],
+   [
+    "T2 S3",
+    "99.97",
+    "0.00",
+    "0.00",
+    "99.97",
+    "99.96",
+    "0.00",
+    "0.00",
+    "0.01",
+    "-0.01"
+   ],
+   [
+    "T3 S1",
+    "99.95",
+    "58.23",
+    "54.54",
+    "11.64",
+    "12.73",
+    "41.71",
+    "14.08",
+    "0.01",
+    "14.07"
+   ],
+   [
+    "T3 S2",
+    "97.93",
+    "80.35",
+    "76.14",
+    "1.73",
+    "1.80",
+    "17.57",
+    "6.27",
+    "1.22",
+    "5.05"
+   ],
+   [
+    "T3 S3",
+    "100.00",
+    "0.00",
+    "0.04",
+    "99.98",
+    "99.71",
+    "0.02",
+    "0.01",
+    "0.00",
+    "0.01"
+   ]
+  ],
+  "title": "Single replacements with cyclic labels and decay at 32,000.",
+  "note": "Same criteria as Table 13. The score concerns taught V, including T3 S2, which failed the delayed generalization criterion. A displayed zero may have been rounded. For example the lead in T2 S3 was 13 parts per million."
+ },
+ "blockgeom": {
+  "number": 15,
+  "title": "State geometry on all 529 natural prefixes at 32,000.",
+  "data": [
+   [
+    "Cyclic +",
+    "V1",
+    "0.4668",
+    "86.28",
+    "13.39",
+    "0.33",
+    "9.82",
+    "13.72",
+    "34.75"
+   ],
+   [
+    "Cyclic +",
+    "D1",
+    "29.8565",
+    "0.00",
+    "100.00",
+    "0.00",
+    "0.00",
+    "0.00",
+    "0.00"
+   ],
+   [
+    "Cyclic +",
+    "V2",
+    "0.3652",
+    "92.58",
+    "6.80",
+    "1.19",
+    "4.19",
+    "7.42",
+    "17.70"
+   ],
+   [
+    "Cyclic +",
+    "D2",
+    "28.2825",
+    "0.68",
+    "97.25",
+    "2.08",
+    "0.50",
+    "2.75",
+    "23.07"
+   ],
+   [
+    "Perm. +",
+    "V1",
+    "0.7305",
+    "83.00",
+    "16.05",
+    "0.64",
+    "12.70",
+    "17.00",
+    "20.18"
+   ],
+   [
+    "Perm. +",
+    "D1",
+    "31.2412",
+    "0.00",
+    "100.00",
+    "0.00",
+    "0.00",
+    "0.00",
+    "0.00"
+   ],
+   [
+    "Perm. +",
+    "V2",
+    "0.9651",
+    "82.49",
+    "15.41",
+    "2.28",
+    "15.03",
+    "17.51",
+    "20.81"
+   ],
+   [
+    "Perm. +",
+    "D2",
+    "30.9878",
+    "3.22",
+    "91.15",
+    "5.63",
+    "0.48",
+    "8.85",
+    "23.63"
+   ],
+   [
+    "Cyclic 0",
+    "V1",
+    "3.2233",
+    "43.84",
+    "50.51",
+    "5.62",
+    "48.90",
+    "56.16",
+    "57.40"
+   ],
+   [
+    "Cyclic 0",
+    "D1",
+    "30.6625",
+    "0.00",
+    "100.00",
+    "0.00",
+    "0.00",
+    "0.00",
+    "0.00"
+   ],
+   [
+    "Cyclic 0",
+    "V2",
+    "3.6089",
+    "39.29",
+    "20.97",
+    "37.98",
+    "57.13",
+    "60.71",
+    "66.70"
+   ],
+   [
+    "Cyclic 0",
+    "D2",
+    "30.6424",
+    "6.17",
+    "44.25",
+    "50.56",
+    "50.16",
+    "55.75",
+    "66.28"
+   ],
+   [
+    "Perm. 0",
+    "V1",
+    "3.0582",
+    "42.92",
+    "52.09",
+    "5.02",
+    "49.27",
+    "57.08",
+    "60.12"
+   ],
+   [
+    "Perm. 0",
+    "D1",
+    "30.7601",
+    "0.00",
+    "100.00",
+    "0.00",
+    "0.00",
+    "0.00",
+    "0.00"
+   ],
+   [
+    "Perm. 0",
+    "V2",
+    "3.4695",
+    "39.98",
+    "24.22",
+    "34.42",
+    "53.31",
+    "60.02",
+    "62.82"
+   ],
+   [
+    "Perm. 0",
+    "D2",
+    "30.5607",
+    "6.21",
+    "49.81",
+    "44.52",
+    "44.43",
+    "50.19",
+    "55.25"
+   ]
+  ],
+  "heads": [
+   "Labels",
+   "Block",
+   "Energy",
+   "Row",
+   "Col.",
+   "Inter.",
+   "Min.",
+   "Med.",
+   "Max."
+  ],
+  "cols": [
+   1.22,
+   0.83,
+   1.14,
+   0.97,
+   0.97,
+   0.86,
+   0.87,
+   0.87,
+   0.87
+  ],
+  "rules": [
+   4,
+   8,
+   12
+  ],
+  "grid": true,
+  "size": 9.6,
+  "pad": 2.77,
+  "note": "Energy is the median of the centered mean squared norms. Row, column and interaction give medians of separate percentages in (17). They need not sum to 100 after marginal aggregation. The final columns give the minimum, median and maximum percentage outside the assigned factor over the nine fits. + denotes decay and 0 its absence."
+ },
+ "ceilings": {
+  "number": 16,
+  "title": "What an examiner can achieve from donor answers and one identity.",
+  "heads": [
+   "Fit",
+   "Swap",
+   "Pair",
+   "A",
+   "B",
+   "Ask",
+   "Gain",
+   "Extra",
+   "Match"
+  ],
+  "cols": [
+   0.95,
+   0.95,
+   0.96,
+   0.91,
+   0.92,
+   0.92,
+   0.92,
+   0.94,
+   0.98
+  ],
+  "grid": true,
+  "data": [
+   [
+    "T1 S1",
+    "88.74",
+    "15.71",
+    "50.72",
+    "51.03",
+    "54.18",
+    "37.70",
+    "34.55",
+    "54.00"
+   ],
+   [
+    "T1 S2",
+    "88.31",
+    "15.71",
+    "50.72",
+    "51.03",
+    "54.18",
+    "37.28",
+    "34.13",
+    "54.05"
+   ],
+   [
+    "T1 S3",
+    "85.92",
+    "15.71",
+    "50.72",
+    "51.03",
+    "54.18",
+    "34.89",
+    "31.74",
+    "53.44"
+   ],
+   [
+    "T2 S1",
+    "84.21",
+    "15.86",
+    "51.36",
+    "51.92",
+    "55.16",
+    "32.29",
+    "29.05",
+    "54.76"
+   ],
+   [
+    "T2 S2",
+    "86.68",
+    "15.86",
+    "51.36",
+    "51.92",
+    "55.16",
+    "34.76",
+    "31.52",
+    "54.87"
+   ],
+   [
+    "T2 S3",
+    "88.85",
+    "15.86",
+    "51.36",
+    "51.92",
+    "55.16",
+    "36.93",
+    "33.69",
+    "54.86"
+   ],
+   [
+    "T3 S1",
+    "88.17",
+    "16.94",
+    "52.41",
+    "52.79",
+    "56.57",
+    "35.38",
+    "31.60",
+    "56.04"
+   ],
+   [
+    "T3 S2",
+    "88.90",
+    "16.94",
+    "52.41",
+    "52.79",
+    "56.57",
+    "36.11",
+    "32.33",
+    "55.87"
+   ],
+   [
+    "T3 S3",
+    "94.54",
+    "16.94",
+    "52.41",
+    "52.79",
+    "56.57",
+    "41.74",
+    "37.96",
+    "56.07"
+   ]
+  ],
+  "rules": [
+   3,
+   6
+  ],
+  "note": "Clean permuted recovery at 8,000 with decay. Pair, A, B and Ask are the ceilings for both decisions, one fixed identity, or one adaptively chosen identity. Gain and Extra give percentage points over the stronger fixed and adaptive ceilings, respectively. Match is the adaptive ceiling for reproducing the actual swap response. Other entries are percentages."
+ },
+ "twins": {
+  "number": 17,
+  "title": "Collision witnesses and a check without donor exclusions.",
+  "heads": [
+   "Fit",
+   "A pairs",
+   "A both",
+   "B pairs",
+   "B both",
+   "Full",
+   "Limit",
+   "Lead"
+  ],
+  "cols": [
+   0.91,
+   1.1,
+   1.1,
+   1.1,
+   1.1,
+   0.91,
+   0.91,
+   0.91
+  ],
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "22,779",
+    "17,779",
+    "22,405",
+    "17,430",
+    "89.09",
+    "48.03",
+    "41.05"
+   ],
+   [
+    "T1 S2",
+    "22,779",
+    "17,443",
+    "22,405",
+    "17,432",
+    "88.78",
+    "48.03",
+    "40.75"
+   ],
+   [
+    "T1 S3",
+    "22,779",
+    "17,054",
+    "22,405",
+    "16,816",
+    "86.35",
+    "48.03",
+    "38.32"
+   ],
+   [
+    "T2 S1",
+    "23,229",
+    "15,922",
+    "23,233",
+    "16,805",
+    "84.65",
+    "48.99",
+    "35.66"
+   ],
+   [
+    "T2 S2",
+    "23,229",
+    "17,173",
+    "23,233",
+    "16,970",
+    "86.99",
+    "48.99",
+    "38.01"
+   ],
+   [
+    "T2 S3",
+    "23,229",
+    "18,523",
+    "23,233",
+    "18,626",
+    "89.06",
+    "48.99",
+    "40.07"
+   ],
+   [
+    "T3 S1",
+    "21,421",
+    "16,552",
+    "21,930",
+    "17,172",
+    "88.66",
+    "49.24",
+    "39.43"
+   ],
+   [
+    "T3 S2",
+    "21,421",
+    "17,031",
+    "21,930",
+    "17,230",
+    "89.40",
+    "49.24",
+    "40.17"
+   ],
+   [
+    "T3 S3",
+    "21,421",
+    "19,069",
+    "21,930",
+    "19,437",
+    "94.74",
+    "49.24",
+    "45.51"
+   ]
+  ],
+  "note": "First four numeric columns count unordered pairs of clean observations requiring different labels at identical A-assisted or B-assisted information. Both gives those with two correct transplants. Last three columns remove the exclusion. Full is percent recovery and Limit the fixed-side ceiling. Lead is the paired difference in percentage points."
+ },
+ "trmain": {
+  "number": 18,
+  "title": "Every monitoring matching on the permuted arm at 8,000 updates.",
+  "heads": [
+   "Fit",
+   "P min",
+   "P med",
+   "P max",
+   "R min",
+   "R med",
+   "R max",
+   "T +",
+   "T 0",
+   "T rnd"
+  ],
+  "cols": [
+   1.04,
+   0.87,
+   0.88,
+   0.89,
+   0.86,
+   0.86,
+   0.86,
+   0.86,
+   0.86,
+   0.91
+  ],
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "262",
+    "274",
+    "286",
+    "1",
+    "6",
+    "11",
+    "91.44",
+    "12.98",
+    "19.04"
+   ],
+   [
+    "T1 S2",
+    "261",
+    "275",
+    "285",
+    "1",
+    "5",
+    "10",
+    "91.61",
+    "17.12",
+    "21.95"
+   ],
+   [
+    "T1 S3",
+    "250",
+    "268",
+    "280",
+    "1",
+    "5",
+    "7",
+    "89.23",
+    "12.92",
+    "19.65"
+   ],
+   [
+    "T2 S1",
+    "247",
+    "266",
+    "282",
+    "1",
+    "2",
+    "7",
+    "88.56",
+    "10.64",
+    "18.55"
+   ],
+   [
+    "T2 S2",
+    "255",
+    "271",
+    "285",
+    "0",
+    "3",
+    "8",
+    "90.39",
+    "13.81",
+    "18.05"
+   ],
+   [
+    "T2 S3",
+    "255",
+    "272",
+    "286",
+    "1",
+    "3",
+    "8",
+    "90.74",
+    "12.75",
+    "18.74"
+   ],
+   [
+    "T3 S1",
+    "249",
+    "269",
+    "289",
+    "1",
+    "6",
+    "13",
+    "89.65",
+    "12.34",
+    "16.61"
+   ],
+   [
+    "T3 S2",
+    "257",
+    "277",
+    "294",
+    "1",
+    "5",
+    "10",
+    "92.29",
+    "16.07",
+    "20.16"
+   ],
+   [
+    "T3 S3",
+    "273",
+    "286",
+    "297",
+    "1",
+    "7",
+    "13",
+    "95.40",
+    "15.65",
+    "18.04"
+   ]
+  ],
+  "note": "P and R are numbers of correct responses among 300 taught and 114 reserved inputs. The first six numeric columns use the physical split and decay. The last three columns give mean taught recovery in percent with decay, without decay, and using the random partition with decay."
+ },
+ "trcuts": {
+  "number": 19,
+  "title": "Success on individual targets and after excluding donor answers.",
+  "heads": [
+   "Fit",
+   "All",
+   "None",
+   "C n",
+   "C pairs",
+   "C %",
+   "E n",
+   "E pairs",
+   "E %"
+  ],
+  "cols": [
+   0.93,
+   0.66,
+   0.64,
+   0.59,
+   1.69,
+   0.84,
+   0.65,
+   1.69,
+   0.84
+  ],
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "215",
+    "4",
+    "294",
+    "60,363,174",
+    "90.32",
+    "284",
+    "58,316,103",
+    "90.29"
+   ],
+   [
+    "T1 S2",
+    "188",
+    "1",
+    "298",
+    "60,087,825",
+    "91.12",
+    "288",
+    "58,009,040",
+    "91.47"
+   ],
+   [
+    "T1 S3",
+    "181",
+    "5",
+    "296",
+    "61,416,636",
+    "88.66",
+    "286",
+    "59,469,477",
+    "88.67"
+   ],
+   [
+    "T2 S1",
+    "179",
+    "3",
+    "291",
+    "47,584,547",
+    "88.02",
+    "279",
+    "45,602,708",
+    "87.77"
+   ],
+   [
+    "T2 S2",
+    "203",
+    "3",
+    "291",
+    "46,970,367",
+    "89.98",
+    "280",
+    "45,098,748",
+    "90.31"
+   ],
+   [
+    "T2 S3",
+    "196",
+    "3",
+    "288",
+    "46,642,276",
+    "90.51",
+    "277",
+    "44,726,086",
+    "90.45"
+   ],
+   [
+    "T3 S1",
+    "167",
+    "0",
+    "300",
+    "2,368,095,557",
+    "89.30",
+    "293",
+    "2,308,769,892",
+    "89.10"
+   ],
+   [
+    "T3 S2",
+    "192",
+    "0",
+    "300",
+    "2,376,532,637",
+    "91.70",
+    "293",
+    "2,329,315,553",
+    "91.76"
+   ],
+   [
+    "T3 S3",
+    "230",
+    "2",
+    "298",
+    "2,410,768,301",
+    "95.36",
+    "291",
+    "2,353,350,238",
+    "95.40"
+   ]
+  ],
+  "note": "All and None count taught cells that all or no matchings recover, before exclusions. C removes donor-answer matches. E further excludes labels agreeing with the rule. The n columns count surviving cells. Pairs count cell–matching combinations. Percentages weight those combinations uniformly within a fit."
+ },
+ "trlater": {
+  "number": 20,
+  "title": "Two endpoints for the same shared sets at update 32,000.",
+  "heads": [
+   "Fit",
+   "P min",
+   "R max",
+   "D sets",
+   "D %",
+   "P min",
+   "R min",
+   "Joint",
+   "J %"
+  ],
+  "cols": [
+   1,
+   0.88,
+   0.89,
+   1.33,
+   1,
+   0.87,
+   0.88,
+   1.33,
+   0.96
+  ],
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "259",
+    "11",
+    "242,448",
+    "100.00",
+    "300",
+    "113",
+    "242,448",
+    "100.00"
+   ],
+   [
+    "T1 S2",
+    "211",
+    "13",
+    "233,829",
+    "96.45",
+    "300",
+    "113",
+    "242,448",
+    "100.00"
+   ],
+   [
+    "T1 S3",
+    "272",
+    "5",
+    "242,448",
+    "100.00",
+    "299",
+    "108",
+    "242,448",
+    "100.00"
+   ],
+   [
+    "T2 S1",
+    "241",
+    "10",
+    "187,235",
+    "100.00",
+    "300",
+    "110",
+    "187,235",
+    "100.00"
+   ],
+   [
+    "T2 S2",
+    "262",
+    "10",
+    "187,235",
+    "100.00",
+    "300",
+    "103",
+    "187,235",
+    "100.00"
+   ],
+   [
+    "T2 S3",
+    "297",
+    "4",
+    "187,235",
+    "100.00",
+    "300",
+    "113",
+    "187,235",
+    "100.00"
+   ],
+   [
+    "T3 S1",
+    "253",
+    "12",
+    "9,610,140",
+    "100.00",
+    "299",
+    "105",
+    "9,610,140",
+    "100.00"
+   ],
+   [
+    "T3 S2",
+    "263",
+    "14",
+    "9,610,140",
+    "100.00",
+    "282",
+    "64",
+    "0",
+    "0.00"
+   ],
+   [
+    "T3 S3",
+    "223",
+    "12",
+    "9,610,129",
+    ">99.99",
+    "300",
+    "114",
+    "9,610,140",
+    "100.00"
+   ]
+  ],
+  "note": "First block, permuted training. D counts matchings reaching the dissociation thresholds in (24). Second block, cyclic training. J counts matchings with ≥90% correct on both panels. Both use the physical partition and decay. The denominators for T1, T2 and T3 are 242,448, 187,235 and 9,610,140 per start."
+ },
+ "matchbars": {
+  "number": 4,
+  "height": 383,
+  "ranges": [
+   [
+    "T1 S1",
+    [
+     [
+      [
+       290,
+       296,
+       297,
+       298,
+       300
+      ],
+      [
+       24,
+       32,
+       34,
+       36,
+       47
+      ]
+     ],
+     [
+      [
+       262,
+       272,
+       274,
+       276,
+       286
+      ],
+      [
+       1,
+       5,
+       6,
+       7,
+       11
+      ]
+     ],
+     [
+      [
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      [
+       113,
+       114,
+       114,
+       114,
+       114
+      ]
+     ],
+     [
+      [
+       259,
+       272,
+       274,
+       276,
+       287
+      ],
+      [
+       2,
+       4,
+       5,
+       6,
+       11
+      ]
+     ]
+    ]
+   ],
+   [
+    "T1 S2",
+    [
+     [
+      [
+       283,
+       291,
+       293,
+       294,
+       300
+      ],
+      [
+       15,
+       22,
+       24,
+       25,
+       32
+      ]
+     ],
+     [
+      [
+       261,
+       273,
+       275,
+       277,
+       285
+      ],
+      [
+       1,
+       4,
+       5,
+       6,
+       10
+      ]
+     ],
+     [
+      [
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      [
+       113,
+       114,
+       114,
+       114,
+       114
+      ]
+     ],
+     [
+      [
+       211,
+       231,
+       235,
+       238,
+       254
+      ],
+      [
+       2,
+       6,
+       7,
+       8,
+       13
+      ]
+     ]
+    ]
+   ],
+   [
+    "T1 S3",
+    [
+     [
+      [
+       272,
+       282,
+       284,
+       286,
+       298
+      ],
+      [
+       3,
+       9,
+       11,
+       12,
+       20
+      ]
+     ],
+     [
+      [
+       250,
+       265,
+       268,
+       270,
+       280
+      ],
+      [
+       1,
+       4,
+       5,
+       5,
+       7
+      ]
+     ],
+     [
+      [
+       299,
+       300,
+       300,
+       300,
+       300
+      ],
+      [
+       108,
+       111,
+       112,
+       112,
+       114
+      ]
+     ],
+     [
+      [
+       272,
+       283,
+       285,
+       286,
+       295
+      ],
+      [
+       0,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    ]
+   ],
+   [
+    "T2 S1",
+    [
+     [
+      [
+       241,
+       260,
+       263,
+       266,
+       279
+      ],
+      [
+       4,
+       9,
+       10,
+       11,
+       16
+      ]
+     ],
+     [
+      [
+       247,
+       263,
+       266,
+       269,
+       282
+      ],
+      [
+       1,
+       2,
+       2,
+       3,
+       7
+      ]
+     ],
+     [
+      [
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      [
+       110,
+       112,
+       112,
+       113,
+       114
+      ]
+     ],
+     [
+      [
+       241,
+       257,
+       260,
+       263,
+       277
+      ],
+      [
+       0,
+       4,
+       5,
+       6,
+       10
+      ]
+     ]
+    ]
+   ],
+   [
+    "T2 S2",
+    [
+     [
+      [
+       282,
+       293,
+       294,
+       296,
+       300
+      ],
+      [
+       8,
+       13,
+       15,
+       16,
+       24
+      ]
+     ],
+     [
+      [
+       255,
+       269,
+       271,
+       274,
+       285
+      ],
+      [
+       0,
+       3,
+       3,
+       4,
+       8
+      ]
+     ],
+     [
+      [
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      [
+       103,
+       107,
+       108,
+       109,
+       113
+      ]
+     ],
+     [
+      [
+       262,
+       276,
+       279,
+       282,
+       294
+      ],
+      [
+       3,
+       4,
+       5,
+       6,
+       10
+      ]
+     ]
+    ]
+   ],
+   [
+    "T2 S3",
+    [
+     [
+      [
+       277,
+       286,
+       288,
+       290,
+       298
+      ],
+      [
+       1,
+       2,
+       2,
+       3,
+       7
+      ]
+     ],
+     [
+      [
+       255,
+       270,
+       272,
+       275,
+       286
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       8
+      ]
+     ],
+     [
+      [
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      [
+       113,
+       114,
+       114,
+       114,
+       114
+      ]
+     ],
+     [
+      [
+       297,
+       299,
+       299,
+       300,
+       300
+      ],
+      [
+       2,
+       3,
+       3,
+       3,
+       4
+      ]
+     ]
+    ]
+   ],
+   [
+    "T3 S1",
+    [
+     [
+      [
+       254,
+       274,
+       278,
+       281,
+       297
+      ],
+      [
+       0,
+       2,
+       3,
+       4,
+       10
+      ]
+     ],
+     [
+      [
+       249,
+       266,
+       269,
+       272,
+       289
+      ],
+      [
+       1,
+       5,
+       6,
+       7,
+       13
+      ]
+     ],
+     [
+      [
+       299,
+       300,
+       300,
+       300,
+       300
+      ],
+      [
+       105,
+       110,
+       111,
+       111,
+       113
+      ]
+     ],
+     [
+      [
+       253,
+       270,
+       273,
+       276,
+       287
+      ],
+      [
+       0,
+       5,
+       6,
+       7,
+       12
+      ]
+     ]
+    ]
+   ],
+   [
+    "T3 S2",
+    [
+     [
+      [
+       269,
+       283,
+       286,
+       288,
+       299
+      ],
+      [
+       0,
+       3,
+       4,
+       5,
+       11
+      ]
+     ],
+     [
+      [
+       257,
+       274,
+       277,
+       280,
+       294
+      ],
+      [
+       1,
+       4,
+       5,
+       6,
+       10
+      ]
+     ],
+     [
+      [
+       282,
+       294,
+       295,
+       296,
+       300
+      ],
+      [
+       64,
+       76,
+       79,
+       81,
+       92
+      ]
+     ],
+     [
+      [
+       263,
+       278,
+       281,
+       283,
+       296
+      ],
+      [
+       0,
+       4,
+       6,
+       7,
+       14
+      ]
+     ]
+    ]
+   ],
+   [
+    "T3 S3",
+    [
+     [
+      [
+       289,
+       295,
+       297,
+       298,
+       300
+      ],
+      [
+       3,
+       10,
+       11,
+       12,
+       19
+      ]
+     ],
+     [
+      [
+       273,
+       284,
+       286,
+       288,
+       297
+      ],
+      [
+       1,
+       5,
+       7,
+       8,
+       13
+      ]
+     ],
+     [
+      [
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      [
+       114,
+       114,
+       114,
+       114,
+       114
+      ]
+     ],
+     [
+      [
+       223,
+       246,
+       250,
+       254,
+       277
+      ],
+      [
+       1,
+       4,
+       5,
+       6,
+       12
+      ]
+     ]
+    ]
+   ]
+  ],
+  "caption": "Performance across all matchings. Thin lines show minima through maxima. Thick bars span the middle half and vertical ticks mark medians. Upper and lower marks within each row show taught and reserved answers respectively. The 90% reference line is a joint performance threshold only for the late cyclic comparison. Each row refers to a fixed trained model and checkpoint."
+ },
+ "freeranges": {
+  "number": 21,
+  "title": "Three nesting levels of donor choice with permuted targets at 8,000.",
+  "heads": [
+   "Fit",
+   "P cell",
+   "P ind",
+   "P mat",
+   "R mat",
+   "R ind",
+   "R cell",
+   "Calls P",
+   "Calls R"
+  ],
+  "cols": [
+   1.12,
+   0.92,
+   0.92,
+   0.91,
+   0.96,
+   0.92,
+   0.91,
+   1.05,
+   0.96
+  ],
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "202",
+    "237",
+    "262",
+    "11",
+    "16",
+    "19",
+    "11",
+    "1"
+   ],
+   [
+    "T1 S2",
+    "175",
+    "224",
+    "261",
+    "10",
+    "13",
+    "16",
+    "1",
+    "1"
+   ],
+   [
+    "T1 S3",
+    "170",
+    "223",
+    "250",
+    "7",
+    "8",
+    "8",
+    "14,732",
+    "1"
+   ],
+   [
+    "T2 S1",
+    "152",
+    "216",
+    "247",
+    "7",
+    "13",
+    "13",
+    "1",
+    "1"
+   ],
+   [
+    "T2 S2",
+    "172",
+    "222",
+    "255",
+    "8",
+    "9",
+    "10",
+    "1",
+    "1"
+   ],
+   [
+    "T2 S3",
+    "176",
+    "226",
+    "255",
+    "8",
+    "11",
+    "13",
+    "1",
+    "1"
+   ],
+   [
+    "T3 S1",
+    "166",
+    "221",
+    "249",
+    "13",
+    "13",
+    "16",
+    "1",
+    "1"
+   ],
+   [
+    "T3 S2",
+    "192",
+    "238",
+    "257",
+    "10",
+    "13",
+    "17",
+    "5,166",
+    "1"
+   ],
+   [
+    "T3 S3",
+    "230",
+    "257",
+    "273",
+    "13",
+    "16",
+    "17",
+    "1",
+    "1"
+   ]
+  ],
+  "note": "P gives worst taught counts out of 300. R gives best reserved counts out of 114. Cell allows separate donor pairs per recipient, Ind one fixed block per row and column, Mat one matched set. Last two columns count recursive calls in the independent check of Ind. Physical split and decay throughout."
+ },
+ "freecontrols": {
+  "number": 22,
+  "title": "Worst architectural recovery against the best alternative assignments.",
+  "heads": [
+   "Fit",
+   "P +",
+   "P 0",
+   "Gap 0",
+   "≥120",
+   "P rnd",
+   "Gap rnd",
+   "≥90"
+  ],
+  "cols": [
+   1.04,
+   0.87,
+   0.85,
+   0.94,
+   1.1,
+   0.91,
+   1,
+   1.05
+  ],
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "237",
+    "90",
+    "147",
+    "Pass",
+    "116",
+    "121",
+    "Pass"
+   ],
+   [
+    "T1 S2",
+    "224",
+    "108",
+    "116",
+    "Counter",
+    "128",
+    "96",
+    "Pass"
+   ],
+   [
+    "T1 S3",
+    "223",
+    "94",
+    "129",
+    "Pass",
+    "128",
+    "95",
+    "Pass"
+   ],
+   [
+    "T2 S1",
+    "216",
+    "79",
+    "137",
+    "Pass",
+    "110",
+    "106",
+    "Pass"
+   ],
+   [
+    "T2 S2",
+    "222",
+    "96",
+    "126",
+    "Pass",
+    "114",
+    "108",
+    "Pass"
+   ],
+   [
+    "T2 S3",
+    "226",
+    "97",
+    "129",
+    "Pass",
+    "120",
+    "106",
+    "Pass"
+   ],
+   [
+    "T3 S1",
+    "221",
+    "90",
+    "131",
+    "Pass",
+    "113",
+    "108",
+    "Pass"
+   ],
+   [
+    "T3 S2",
+    "238",
+    "103",
+    "135",
+    "Pass",
+    "132",
+    "106",
+    "Pass"
+   ],
+   [
+    "T3 S3",
+    "257",
+    "102",
+    "155",
+    "Pass",
+    "117",
+    "140",
+    "Pass"
+   ]
+  ],
+  "note": "Independent assignments at 8,000, permuted labels. P + is a minimum. P 0 and P rnd are maxima for no decay and the random split with decay. Entries are counts among 300. Pass indicates a proved inequality. Counter indicates an attained counterexample. Each condition gets its own assignment."
+ },
+ "freecheck": {
+  "number": 23,
+  "title": "Which guarantees survive independent assignment at the final endpoint?",
+  "heads": [
+   "Fit",
+   "P min",
+   "R max",
+   "D test",
+   "P min",
+   "R min",
+   "J test"
+  ],
+  "cols": [
+   1.04,
+   0.9,
+   0.92,
+   1.09,
+   0.92,
+   0.92,
+   1.09
+  ],
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "231",
+    "14",
+    "Pass",
+    "300",
+    "113",
+    "Pass"
+   ],
+   [
+    "T1 S2",
+    "173",
+    "20",
+    "Counter",
+    "300",
+    "113",
+    "Pass"
+   ],
+   [
+    "T1 S3",
+    "249",
+    "7",
+    "Pass",
+    "297",
+    "107",
+    "Pass"
+   ],
+   [
+    "T2 S1",
+    "200",
+    "15",
+    "Counter",
+    "298",
+    "107",
+    "Pass"
+   ],
+   [
+    "T2 S2",
+    "245",
+    "11",
+    "Pass",
+    "300",
+    "100",
+    "Counter"
+   ],
+   [
+    "T2 S3",
+    "296",
+    "4",
+    "Pass",
+    "300",
+    "113",
+    "Pass"
+   ],
+   [
+    "T3 S1",
+    "231",
+    "14",
+    "Pass",
+    "299",
+    "101",
+    "Counter"
+   ],
+   [
+    "T3 S2",
+    "250",
+    "15",
+    "Pass",
+    "273",
+    "53",
+    "Counter"
+   ],
+   [
+    "T3 S3",
+    "191",
+    "15",
+    "Counter",
+    "300",
+    "114",
+    "Pass"
+   ]
+  ],
+  "note": "Step 32,000, physical split, decay. D tests ≥225 taught and ≤17 reserved correct with permuted labels. J tests ≥270 taught and ≥103 reserved correct with cyclic labels. Each test must hold for every independent assignment. No claim about the proportion of assignments reaching a threshold follows from a failed universal test."
+ },
+ "freegaps": {
+  "number": 24,
+  "title": "Initial optimization audit over all 576 extremum problems.",
+  "heads": [
+   "Labels",
+   "Split",
+   "P min",
+   "P max",
+   "R min",
+   "R max"
+  ],
+  "cols": [
+   1.19,
+   1.13,
+   1,
+   1,
+   1,
+   1
+  ],
+  "grid": true,
+  "rules": [
+   2,
+   4,
+   6
+  ],
+  "data": [
+   [
+    "Perm. +",
+    "Physical",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0"
+   ],
+   [
+    "Perm. +",
+    "Random",
+    "18 / 0",
+    "16 / 12",
+    "18 / 0",
+    "18 / 0"
+   ],
+   [
+    "Perm. 0",
+    "Physical",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0"
+   ],
+   [
+    "Perm. 0",
+    "Random",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0"
+   ],
+   [
+    "Cyclic +",
+    "Physical",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0"
+   ],
+   [
+    "Cyclic +",
+    "Random",
+    "18 / 0",
+    "12 / 18",
+    "18 / 0",
+    "18 / 0"
+   ],
+   [
+    "Cyclic 0",
+    "Physical",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0"
+   ],
+   [
+    "Cyclic 0",
+    "Random",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0",
+    "18 / 0"
+   ]
+  ],
+  "note": "Each entry gives the number of certified exact solutions out of 18 followed by the largest unresolved interval width in answers. The entries combine two checkpoints, three table draws and three starts. Plus and zero refer to weight decay 0.2 and 0. The initial search limits and all incomplete intervals are retained."
+ },
+ "progress": {
+  "number": 25,
+  "title": "Final values for the eight incomplete comparisons in Table 24.",
+  "cols": [
+   1,
+   1.21,
+   1,
+   0.79,
+   0.82,
+   0.86,
+   0.65,
+   0.9
+  ],
+  "heads": [
+   "Fit",
+   "Labels",
+   "Step",
+   "Low",
+   "High",
+   "Exact",
+   "R",
+   "Nodes"
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "Permuted",
+    "32,000",
+    "128",
+    "140",
+    "128",
+    "10",
+    "886"
+   ],
+   [
+    "T1 S1",
+    "Cyclic",
+    "8,000",
+    "101",
+    "114",
+    "101",
+    "5",
+    "2,283"
+   ],
+   [
+    "T1 S2",
+    "Permuted",
+    "32,000",
+    "122",
+    "133",
+    "122",
+    "6",
+    "1,215"
+   ],
+   [
+    "T2 S1",
+    "Cyclic",
+    "8,000",
+    "105",
+    "114",
+    "105",
+    "5",
+    "603"
+   ],
+   [
+    "T2 S2",
+    "Cyclic",
+    "32,000",
+    "131",
+    "145",
+    "131",
+    "26",
+    "606"
+   ],
+   [
+    "T2 S3",
+    "Cyclic",
+    "32,000",
+    "113",
+    "131",
+    "114",
+    "22",
+    "6,714"
+   ],
+   [
+    "T3 S1",
+    "Cyclic",
+    "32,000",
+    "155",
+    "169",
+    "155",
+    "35",
+    "2,417"
+   ],
+   [
+    "T3 S3",
+    "Cyclic",
+    "32,000",
+    "113",
+    "129",
+    "113",
+    "15",
+    "1,525"
+   ]
+  ],
+  "grid": true,
+  "note": "Maximum taught recovery under the fixed random split with weight decay. Low and high are the initial limits. R is the reserved score on the new witness for the taught maximum, without a separate maximization of that score. Nodes count exact and relaxation calls in the extended traversal."
+ },
+ "prefixgraph": {
+  "number": 26,
+  "title": "Which local interventions appear in the complete matching experiment?",
+  "cols": [
+   0.82,
+   0.96,
+   1.02,
+   1.11,
+   1.06,
+   1.04,
+   1.05
+  ],
+  "heads": [
+   "Table",
+   "In",
+   "Out",
+   "All",
+   "Singles",
+   "Pairs",
+   "Conflict"
+  ],
+  "data": [
+   [
+    "T1",
+    "103",
+    "12",
+    "9,303",
+    "7,539",
+    "7,297",
+    "242"
+   ],
+   [
+    "T2",
+    "94",
+    "21",
+    "9,249",
+    "6,211",
+    "6,127",
+    "84"
+   ],
+   [
+    "T3",
+    "115",
+    "0",
+    "9,696",
+    "9,696",
+    "9,667",
+    "29"
+   ]
+  ],
+  "grid": true,
+  "note": "In and Out count the 115 edges that appear in at least one matching or in none. All counts the possible ordered pairs across the 414 scored recipients. Singles requires both edges individually available. Pairs requires joint availability. Conflict is Singles minus Pairs."
+ },
+ "prefixcosts": {
+  "number": 27,
+  "title": "Taught minima under four restrictions and the smallest failing source sets.",
+  "cols": [
+   1.03,
+   0.88,
+   0.92,
+   0.93,
+   0.97,
+   0.9,
+   0.68,
+   0.64,
+   0.82
+  ],
+  "heads": [
+   "Fit",
+   "Free",
+   "Edge",
+   "Pair",
+   "Match",
+   "Size",
+   "P",
+   "R",
+   "Nodes"
+  ],
+  "data": [
+   [
+    "T1 S1",
+    "237",
+    "242",
+    "245",
+    "262",
+    "–",
+    "–",
+    "–",
+    "–"
+   ],
+   [
+    "T1 S2",
+    "224",
+    "228",
+    "231",
+    "261",
+    "40",
+    "224",
+    "5",
+    "1"
+   ],
+   [
+    "T1 S3",
+    "223",
+    "225",
+    "230",
+    "250",
+    "37",
+    "224",
+    "6",
+    "31"
+   ],
+   [
+    "T2 S1",
+    "216",
+    "227",
+    "227",
+    "247",
+    "31",
+    "223",
+    "3",
+    "156"
+   ],
+   [
+    "T2 S2",
+    "222",
+    "237",
+    "239",
+    "255",
+    "34",
+    "224",
+    "3",
+    "2"
+   ],
+   [
+    "T2 S3",
+    "226",
+    "234",
+    "236",
+    "255",
+    "–",
+    "–",
+    "–",
+    "–"
+   ],
+   [
+    "T3 S1",
+    "221",
+    "221",
+    "221",
+    "249",
+    "35",
+    "224",
+    "6",
+    "22"
+   ],
+   [
+    "T3 S2",
+    "238",
+    "238",
+    "238",
+    "257",
+    "–",
+    "–",
+    "–",
+    "–"
+   ],
+   [
+    "T3 S3",
+    "257",
+    "257",
+    "257",
+    "273",
+    "–",
+    "–",
+    "–",
+    "–"
+   ]
+  ],
+  "grid": true,
+  "rules": [
+   3,
+   6
+  ],
+  "note": "Permuted labels, weight decay, architectural split at 8,000. The first four numbers minimize the taught score over progressively smaller sets of assignments. Size minimizes distinct prefixes subject to P ≤ 224 in the free condition. P and R are the scores of one such witness. Nodes count search calls for the size minimum. A dash means no such assignment exists."
+ },
+ "supportmap": {
+  "number": 5,
+  "height": 302,
+  "caption": "A failing allocation built entirely from locally permitted pairs, T3 S1. Axis letters identify input indices in the witness strings. The source symbols show the 35 selected monitoring cells and the 80 unused ones. Each row and each column has one applicable bar, including crosses. The 414 scored positions never supply states.",
+  "gridcode": [
+   "AAFAAEEHABECAEEEHAEHEAF",
+   "HECEEFAHEEAFHEHEDHAAEAE",
+   "EEHAFHEAHEEAEEFFHFAEEBH",
+   "EEEAAGBCEAEHEHFCEFEEEEE",
+   "EHHAHAAHHDAEEHEEEEHEGEE",
+   "EEAEHCHHEFBFEAEAFHFEAHE",
+   "EHEEFEEEFEEAEDAHEEHFAEH",
+   "FEEEAFEFEEAEHAFAEHEEEBH",
+   "GHEDEEAHHAFEEFHEEEEFHEE",
+   "AFHEBEFHFEEEEAEEEEEAEEA",
+   "EHEAEEFFAEHAFFDAEHEHEAH",
+   "HCHHEECGBEGFEAFFHAHCFAA",
+   "EEEEHHEFEHEEHHHEHEHEDHA",
+   "FEAEEEFEEEEHFFAHFHHEAHD",
+   "EEEEHEFHEEEEEEBEAEAEEEF",
+   "EAHFCEFGEEFHEHAHFEDFEEE",
+   "CFFHEAEHFFFAFBHAAEEHHHE",
+   "EEAHHEFHEADEAHEAAEFEEEE",
+   "EEEHEHFAEFEHDEFHFEFEFFF",
+   "HHHEEHEAFEFAEEEFEHBFECH",
+   "AEFBEHAEFFEHHEAEAHEAFEH",
+   "EFEHEEHECHEAHBHHEEHEHAF",
+   "AEHEEEEHHFEEEEEEEDHFAAE"
+  ]
+ }
+}

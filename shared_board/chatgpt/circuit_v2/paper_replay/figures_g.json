@@ -1,0 +1,5498 @@
+{
+ "twoopen": {
+  "number": 1,
+  "height": 143,
+  "caption": "Two disjoint trades. B and D have the same respective private records in both histories. Each has to outrank the other in one of them. A filled circle denotes the token."
+ },
+ "sampleC": {
+  "number": 1,
+  "title": "Coefficients after removing the no-movement baseline and $2p/n$.",
+  "heads": [
+   "Dates",
+   "Chance",
+   "Terminal",
+   "Advance",
+   "Penalty",
+   "Causal"
+  ],
+  "cols": [
+   0.76,
+   0.87,
+   1.15,
+   1.22,
+   1.04,
+   1.25
+  ],
+  "grid": true,
+  "note": "Each entry is rounded separately from the exact rational value. Subtract the penalty from Advance to obtain Causal. Section 3 gives the formulas.",
+  "data": [
+   [
+    "3",
+    "1/2",
+    "0.5000",
+    "−0.5000",
+    "0.5000",
+    "−1.0000"
+   ],
+   [
+    "3",
+    "1",
+    "4.0000",
+    "−4.0000",
+    "0.0000",
+    "−4.0000"
+   ],
+   [
+    "12",
+    "1/2",
+    "−26.0625",
+    "−135.9551",
+    "9.3359",
+    "−145.2910"
+   ],
+   [
+    "12",
+    "1",
+    "−176.0000",
+    "−760.0000",
+    "0.0000",
+    "−760.0000"
+   ],
+   [
+    "24",
+    "1/4",
+    "−29.1151",
+    "−147.8635",
+    "12.2324",
+    "−160.0959"
+   ],
+   [
+    "24",
+    "1/2",
+    "−188.0001",
+    "−808.0000",
+    "16.9497",
+    "−824.9497"
+   ]
+  ]
+ },
+ "deletion": {
+  "number": 2,
+  "height": 145,
+  "caption": "A three-cycle with a fixed fourth site. Assume all touched opening scores are low. Deleting the leader X leaves Y. Deleting Z leaves X. Opening at Y cannot let Z win."
+ },
+ "seven": {
+  "number": 2,
+  "title": "A finite rule for the first two terms.",
+  "heads": [
+   "Code",
+   "State",
+   "No mark",
+   "Mark",
+   "Score"
+  ],
+  "cols": [
+   0.6,
+   2,
+   0.78,
+   0.78,
+   0.7
+  ],
+  "grid": true,
+  "note": "The middle numeric columns are the new state on a real exchange. Hold on any inert date. Before the first exchange rank the opening above all others. Higher scores win.",
+  "data": [
+   [
+    "0",
+    "Initial empty",
+    "2",
+    "5",
+    "–"
+   ],
+   [
+    "1",
+    "Initial opening",
+    "3",
+    "4",
+    "–"
+   ],
+   [
+    "3",
+    "Untouched opener",
+    "3",
+    "4",
+    "5"
+   ],
+   [
+    "6",
+    "First, hit again",
+    "6",
+    "6",
+    "4"
+   ],
+   [
+    "5",
+    "First endpoint",
+    "5",
+    "6",
+    "3"
+   ],
+   [
+    "2",
+    "Ordinary site",
+    "2",
+    "2",
+    "2"
+   ],
+   [
+    "4",
+    "Touched opener",
+    "4",
+    "4",
+    "1"
+   ]
+  ],
+  "align": "clccc",
+  "rules": [
+   3
+  ]
+ },
+ "finite3": {
+  "number": 3,
+  "title": "Three dates. A decision can matter even when its average effect is small.",
+  "heads": [
+   "Sites",
+   "Chance",
+   "Switch",
+   "Choice",
+   "Final",
+   "Causal",
+   "Gap"
+  ],
+  "cols": [
+   0.52,
+   0.67,
+   1.02,
+   0.72,
+   1,
+   1,
+   1
+  ],
+  "grid": true,
+  "note": "Early favors the first pair at date two, Late the second, conditional on two executions. The last column is the final-only optimum less the causal one. Six decimal places.",
+  "data": [
+   [
+    "8",
+    "3/4",
+    "14/15",
+    "Early",
+    "0.785296",
+    "0.777628",
+    "0.007668"
+   ],
+   [
+    "8",
+    "1",
+    "14/15",
+    "Late",
+    "0.678571",
+    "0.661033",
+    "0.017538"
+   ],
+   [
+    "12",
+    "3/4",
+    "11/15",
+    "Late",
+    "0.834872",
+    "0.832403",
+    "0.002470"
+   ],
+   [
+    "12",
+    "1",
+    "11/15",
+    "Late",
+    "0.747475",
+    "0.742463",
+    "0.005012"
+   ],
+   [
+    "64",
+    "3/4",
+    "1008/1891",
+    "Late",
+    "0.962091",
+    "0.962075",
+    "0.000015"
+   ],
+   [
+    "64",
+    "1",
+    "1008/1891",
+    "Late",
+    "0.940414",
+    "0.940383",
+    "0.000031"
+   ]
+  ],
+  "size": 9.5,
+  "rules": [
+   3,
+   5
+  ]
+ },
+ "singlejoin": {
+  "number": 3,
+  "height": 128,
+  "caption": "For an earlier exchange joined to the principal one, opening at X requires the first step to succeed. A different earlier singleton above X’s date at that prefix would block this win."
+ },
+ "secondchoice": {
+  "number": 4,
+  "height": 130,
+  "caption": "Difference of the two optimal conditional costs, $J_{2}−J_{1}$, at $q=1/20$. Shaded ranges favor the second pivot. Dots are integer lengths. Lines guide the eye.",
+  "series": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    -30000000
+   ],
+   [
+    3,
+    -87000000
+   ],
+   [
+    4,
+    -168225000
+   ],
+   [
+    5,
+    -271110000
+   ],
+   [
+    6,
+    -393285937
+   ],
+   [
+    7,
+    -532566506
+   ],
+   [
+    8,
+    -686935803
+   ],
+   [
+    9,
+    -854536754
+   ],
+   [
+    10,
+    -789895513
+   ],
+   [
+    11,
+    -562588976
+   ],
+   [
+    12,
+    -368076245
+   ],
+   [
+    13,
+    -204544311
+   ],
+   [
+    14,
+    -70234578
+   ],
+   [
+    15,
+    36555804
+   ],
+   [
+    16,
+    117472984
+   ],
+   [
+    17,
+    174105794
+   ],
+   [
+    18,
+    207985441
+   ],
+   [
+    19,
+    220585468
+   ],
+   [
+    20,
+    213321959
+   ],
+   [
+    21,
+    187553945
+   ],
+   [
+    22,
+    144584005
+   ],
+   [
+    23,
+    85659023
+   ],
+   [
+    24,
+    35490578
+   ],
+   [
+    25,
+    -1051144
+   ],
+   [
+    26,
+    -26683562
+   ],
+   [
+    27,
+    -43835460
+   ],
+   [
+    28,
+    -54670458
+   ],
+   [
+    29,
+    -61108835
+   ],
+   [
+    30,
+    -64847827
+   ],
+   [
+    31,
+    -67097569
+   ],
+   [
+    32,
+    -67559914
+   ],
+   [
+    33,
+    -66074484
+   ],
+   [
+    34,
+    -62597162
+   ],
+   [
+    35,
+    -57180927
+   ],
+   [
+    36,
+    -49958831
+   ],
+   [
+    37,
+    -41084200
+   ],
+   [
+    38,
+    -30686336
+   ],
+   [
+    39,
+    -18878190
+   ],
+   [
+    40,
+    -5762619
+   ],
+   [
+    41,
+    8562589
+   ],
+   [
+    42,
+    24004642
+   ],
+   [
+    43,
+    40475999
+   ],
+   [
+    44,
+    57894305
+   ],
+   [
+    45,
+    76182079
+   ],
+   [
+    46,
+    95266421
+   ],
+   [
+    47,
+    115078760
+   ],
+   [
+    48,
+    135554618
+   ],
+   [
+    49,
+    156633385
+   ],
+   [
+    50,
+    178258111
+   ],
+   [
+    51,
+    200375300
+   ],
+   [
+    52,
+    222934722
+   ],
+   [
+    53,
+    245889233
+   ],
+   [
+    54,
+    269194602
+   ],
+   [
+    55,
+    292809351
+   ]
+  ]
+ },
+ "quickfits": {
+  "number": 4,
+  "title": "Two tests on the same twelve new starts for each cell.",
+  "heads": [
+   "Cell",
+   "Fits",
+   "Perfect at 6",
+   "First loss",
+   "Tick test",
+   "Limit test"
+  ],
+  "cols": [
+   0.81,
+   0.54,
+   1.11,
+   1.05,
+   0.94,
+   0.97
+  ],
+  "grid": true,
+  "note": "First loss is the range of first failing populations. The tick test concerns repairs. The limit test asks for simultaneous ordinary and conditional behavior. The entries are counts of fits except for the stated ranges.",
+  "data": [
+   [
+    "Slots",
+    "12",
+    "12",
+    "8–12",
+    "12",
+    "2"
+   ],
+   [
+    "Tied",
+    "12",
+    "12",
+    "7–14",
+    "7",
+    "2"
+   ]
+  ]
+ },
+ "ninecols": {
+  "number": 5,
+  "title": "The two-date types in prefix-mask order.",
+  "heads": [
+   "Index",
+   "Opening",
+   "Others",
+   "After 1",
+   "After 2",
+   "Weight"
+  ],
+  "cols": [
+   0.75,
+   0.98,
+   0.94,
+   0.8,
+   0.8,
+   0.8
+  ],
+  "grid": true,
+  "note": "Each digit under Others is a column. The destination is 0 for the opening site and otherwise the target site’s column through that date. Weight is four divided by the product of multiplicity factorials.",
+  "data": [
+   [
+    "0",
+    "0",
+    "1122",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "1",
+    "0",
+    "123",
+    "0",
+    "0",
+    "4"
+   ],
+   [
+    "2",
+    "0",
+    "33",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "3",
+    "1",
+    "122",
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "4",
+    "1",
+    "23",
+    "1",
+    "2",
+    "4"
+   ],
+   [
+    "5",
+    "2",
+    "112",
+    "0",
+    "2",
+    "2"
+   ],
+   [
+    "6",
+    "2",
+    "13",
+    "0",
+    "3",
+    "4"
+   ],
+   [
+    "7",
+    "3",
+    "12",
+    "1",
+    "1",
+    "4"
+   ],
+   [
+    "8",
+    "3",
+    "3",
+    "1",
+    "0",
+    "4"
+   ]
+  ],
+  "align": "cccccc",
+  "pad": 2.7
+ },
+ "fourfront": {
+  "number": 6,
+  "title": "The four undominated prefixes.",
+  "heads": [
+   "Order",
+   "Wins",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": [
+   0.85,
+   1.52,
+   0.53,
+   0.53,
+   0.53,
+   0.53,
+   0.53
+  ],
+  "grid": true,
+  "note": "One in position j of Wins means that type j succeeds, starting from index 0 at left. Columns 0–4 are the weights on the corresponding falling factorials, before dividing by four times the squared number of pairs.",
+  "data": [
+   [
+    "1323",
+    "111011101",
+    "0",
+    "4",
+    "10",
+    "6",
+    "1"
+   ],
+   [
+    "2131",
+    "111100110",
+    "0",
+    "0",
+    "10",
+    "6",
+    "1"
+   ],
+   [
+    "2133",
+    "111100101",
+    "0",
+    "4",
+    "6",
+    "6",
+    "1"
+   ],
+   [
+    "3212",
+    "111110011",
+    "0",
+    "4",
+    "10",
+    "6",
+    "1"
+   ]
+  ],
+  "align": "lcrrrrr"
+ },
+ "profile3": {
+  "number": 7,
+  "title": "Representative optimal solutions, with order from low to high.",
+  "heads": [
+   "Prefix",
+   "Order",
+   "Cutoffs",
+   "Coefficients",
+   "Count"
+  ],
+  "cols": [
+   0.7,
+   1.03,
+   1.12,
+   2.48,
+   0.68
+  ],
+  "grid": true,
+  "note": "End imposes no earlier decision. An opening cutoff of seven puts its code above all seven nonopening codes. The coefficient list starts at degree zero.",
+  "data": [
+   [
+    "1323",
+    "1674532",
+    "72377652",
+    "0, 8, 60, 100, 62, 14, 1",
+    "6"
+   ],
+   [
+    "2131",
+    "2546137",
+    "72526454",
+    "0, 0, 44, 104, 62, 14, 1",
+    "8"
+   ],
+   [
+    "2133",
+    "1237546",
+    "75473773",
+    "0, 8, 44, 84, 58, 14, 1",
+    "12"
+   ],
+   [
+    "3212",
+    "3647215",
+    "72752472",
+    "0, 8, 60, 100, 62, 14, 1",
+    "4"
+   ],
+   [
+    "End",
+    "3647215",
+    "72652472",
+    "0, 8, 76, 112, 62, 14, 1",
+    "4"
+   ]
+  ],
+  "size": 9.5,
+  "align": "lcccr",
+  "rules": [
+   5
+  ]
+ },
+ "shapes": {
+  "number": 8,
+  "title": "Two identifications. Counts are for fixed choices of the dates and roles.",
+  "heads": [
+   "Component",
+   "Specification",
+   "Orientations",
+   "Returns"
+  ],
+  "cols": [
+   1.45,
+   2.29,
+   1.18,
+   0.8
+  ],
+  "grid": true,
+  "note": "Returns counts touched origins restored to their starting sites.",
+  "data": [
+   [
+    "Repeated edge",
+    "Two edges",
+    "2",
+    "2"
+   ],
+   [
+    "Three-edge star",
+    "One leaf per date",
+    "8",
+    "0"
+   ],
+   [
+    "Path",
+    "Chosen central edge",
+    "8",
+    "0"
+   ],
+   [
+    "Two joins",
+    "Two chosen pairs of dates",
+    "16",
+    "0"
+   ]
+  ],
+  "align": "llrr"
+ },
+ "pathloss": {
+  "number": 5,
+  "height": 118,
+  "caption": "A path with the first exchange in the middle. When both doubles are high, neither sends its own opening token to the other double. Whichever ranks first, the required second win is lost."
+ },
+ "lowcost": {
+  "number": 9,
+  "title": "Costs at several endings with the first or second pivot.",
+  "heads": [
+   "Trades",
+   "1 none",
+   "1 at 2",
+   "1 at 3",
+   "1 last",
+   "2 none",
+   "2 at 3",
+   "2 last"
+  ],
+  "cols": [
+   0.82,
+   0.91,
+   0.86,
+   0.86,
+   0.86,
+   0.91,
+   0.86,
+   0.86
+  ],
+  "grid": true,
+  "note": "Headings give the pivot followed by the selected partner or absence of selection. A dash marks an ineligible opportunity.",
+  "data": [
+   [
+    "2",
+    "4",
+    "0",
+    "–",
+    "0",
+    "0",
+    "–",
+    "–"
+   ],
+   [
+    "3",
+    "20",
+    "4",
+    "0",
+    "0",
+    "8",
+    "4",
+    "4"
+   ],
+   [
+    "4",
+    "36",
+    "20",
+    "4",
+    "0",
+    "24",
+    "8",
+    "4"
+   ],
+   [
+    "5",
+    "52",
+    "36",
+    "20",
+    "0",
+    "40",
+    "24",
+    "4"
+   ],
+   [
+    "6",
+    "68",
+    "52",
+    "36",
+    "0",
+    "56",
+    "40",
+    "4"
+   ],
+   [
+    "7",
+    "84",
+    "68",
+    "52",
+    "0",
+    "72",
+    "56",
+    "4"
+   ]
+  ],
+  "size": 9.3
+ },
+ "rankorders": {
+  "number": 10,
+  "title": "Nonopening scores for a path with an identified pivot.",
+  "heads": [
+   "Rank",
+   "Pivot 1",
+   "Pivot 2"
+  ],
+  "cols": [
+   0.53,
+   2.59,
+   3.33
+  ],
+  "grid": true,
+  "note": "The symbol b denotes an existing low choice. In its absence a condition excluding b rules out nothing. Only real marks enter these columns.",
+  "data": [
+   [
+    "70",
+    "At least three marks including 1",
+    "At least three including 2 but excluding 1"
+   ],
+   [
+    "60",
+    "Double 1j with j different from b",
+    "Double 2j with j > 2 and different from b"
+   ],
+   [
+    "50",
+    "Singleton 1",
+    "Singleton 2"
+   ],
+   [
+    "47",
+    "–",
+    "Double 12"
+   ],
+   [
+    "40",
+    "Singleton b",
+    "Singleton b, or 3 if no selection"
+   ],
+   [
+    "35",
+    "Double ending in b without 1",
+    "Double ending in b without 2"
+   ],
+   [
+    "30",
+    "Other singletons",
+    "Other singletons"
+   ],
+   [
+    "10",
+    "Other nonempty columns",
+    "Other nonempty columns"
+   ],
+   [
+    "0",
+    "Empty",
+    "Empty"
+   ]
+  ],
+  "align": "rll",
+  "size": 9.5,
+  "pad": 3
+ },
+ "pathorig": {
+  "number": 11,
+  "title": "Surviving origins on a star and three paths, with later partners.",
+  "heads": [
+   "Partners",
+   "Score",
+   "Star",
+   "At s",
+   "At j",
+   "At l"
+  ],
+  "cols": [
+   2,
+   1.05,
+   0.76,
+   0.78,
+   0.78,
+   0.78
+  ],
+  "grid": true,
+  "note": "Whole requires every answer. End scores just the last. First low means j was selected. Adjacent means the real dates j and l are consecutive.",
+  "data": [
+   [
+    "Both high",
+    "Whole",
+    "2, 3",
+    "3",
+    "1, 2",
+    "1"
+   ],
+   [
+    "Both high",
+    "End",
+    "2, 3",
+    "3",
+    "1, 2",
+    "1, 3"
+   ],
+   [
+    "Last low",
+    "Whole",
+    "2, 3",
+    "0, 1",
+    "1, 2",
+    "0, 1"
+   ],
+   [
+    "Last low",
+    "End",
+    "2, 3",
+    "0, 1",
+    "1, 2",
+    "0, 1"
+   ],
+   [
+    "First low, adjacent",
+    "Whole",
+    "2, 3",
+    "2, 3",
+    "0, 1",
+    "1"
+   ],
+   [
+    "First low, gap",
+    "Whole",
+    "2, 3",
+    "2, 3",
+    "1",
+    "1"
+   ]
+  ],
+  "align": "llcccc",
+  "rules": [
+   3,
+   5
+  ]
+ },
+ "mixedorig": {
+  "number": 12,
+  "title": "Surviving origins when the second exchange is the pivot.",
+  "heads": [
+   "Later partner",
+   "Star",
+   "At 1",
+   "At 2",
+   "At l"
+  ],
+  "cols": [
+   1.95,
+   1,
+   1,
+   1,
+   1
+  ],
+  "grid": true,
+  "note": "Preferred means the singleton at l receives rank 40. The last three columns name the central edge of each path.",
+  "data": [
+   [
+    "High, preferred",
+    "0, 1",
+    "0, 2",
+    "2, 3",
+    "2"
+   ],
+   [
+    "High, other",
+    "0",
+    "0, 2",
+    "2, 3",
+    "2"
+   ],
+   [
+    "Low",
+    "0, 1",
+    "0, 2",
+    "2",
+    "2, 3"
+   ]
+  ],
+  "align": "lcccc"
+ },
+ "branchsums": {
+  "number": 13,
+  "title": "Conditional costs with execution probability 1/20.",
+  "heads": [
+   "Dates left",
+   "First",
+   "Second",
+   "Second less first",
+   "Pivot"
+  ],
+  "cols": [
+   0.95,
+   1,
+   1,
+   1.43,
+   0.63
+  ],
+  "grid": true,
+  "note": "Values are rounded to five places. Use exact costs for the choice.",
+  "data": [
+   [
+    "2",
+    "0.43000",
+    "0.40000",
+    "−0.03000",
+    "2"
+   ],
+   [
+    "12",
+    "2.98688",
+    "2.61881",
+    "−0.36808",
+    "2"
+   ],
+   [
+    "14",
+    "3.11767",
+    "3.04744",
+    "−0.07023",
+    "2"
+   ],
+   [
+    "15",
+    "3.21439",
+    "3.25095",
+    "0.03656",
+    "1"
+   ],
+   [
+    "24",
+    "4.94607",
+    "4.98156",
+    "0.03549",
+    "1"
+   ],
+   [
+    "25",
+    "5.18084",
+    "5.17978",
+    "−0.00105",
+    "2"
+   ],
+   [
+    "40",
+    "8.22121",
+    "8.21545",
+    "−0.00576",
+    "2"
+   ],
+   [
+    "41",
+    "8.40718",
+    "8.41574",
+    "0.00856",
+    "1"
+   ]
+  ],
+  "size": 9.5,
+  "pad": 2.7
+ },
+ "signboxes": {
+  "number": 14,
+  "title": "Partition of the remaining odds at or below one.",
+  "heads": [
+   "Low",
+   "High",
+   "Cells",
+   "Test"
+  ],
+  "cols": [
+   0.78,
+   0.81,
+   0.79,
+   1.7
+  ],
+  "grid": true,
+  "note": "",
+  "data": [
+   [
+    "0.010",
+    "0.088",
+    "466",
+    "Two witnesses"
+   ],
+   [
+    "0.088",
+    "0.089",
+    "151",
+    "Except m = 20"
+   ],
+   [
+    "0.089",
+    "1.000",
+    "409",
+    "No new block"
+   ]
+  ],
+  "align": "rrrl"
+ },
+ "poly20": {
+  "number": 15,
+  "title": "Polynomial $E_{20}$ near the threshold.",
+  "heads": [
+   "Powers",
+   "First",
+   "Second",
+   "Third"
+  ],
+  "cols": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "grid": true,
+  "note": "Each row gives three consecutive coefficients. Powers 0 through 20 are all included.",
+  "data": [
+   [
+    "0–2",
+    "−1",
+    "4",
+    "180"
+   ],
+   [
+    "3–5",
+    "−448",
+    "−5127",
+    "−19200"
+   ],
+   [
+    "6–8",
+    "−55988",
+    "−126216",
+    "−221286"
+   ],
+   [
+    "9–11",
+    "−304512",
+    "−331188",
+    "−285376"
+   ],
+   [
+    "12–14",
+    "−194142",
+    "−103080",
+    "−41688"
+   ],
+   [
+    "15–17",
+    "−12216",
+    "−2295",
+    "−156"
+   ],
+   [
+    "18–20",
+    "42",
+    "12",
+    "1"
+   ]
+  ],
+  "size": 9.7,
+  "pad": 2.7
+ },
+ "crossings": {
+  "number": 16,
+  "title": "Scaled endpoints. Strict rational enclosures of the roots.",
+  "heads": [
+   "Root",
+   "Lower",
+   "Upper",
+   "Sign crossing"
+  ],
+  "cols": [
+   0.62,
+   1.55,
+   1.55,
+   1.22
+  ],
+  "grid": true,
+  "note": "Rises denotes passage from negative to positive as the scaled horizon increases.",
+  "data": [
+   [
+    "1",
+    "0.79726898781350",
+    "0.79726898781351",
+    "Rises"
+   ],
+   [
+    "2",
+    "1.12660678767592",
+    "1.12660678767593",
+    "Falls"
+   ],
+   [
+    "3",
+    "2.32234559736402",
+    "2.32234559736403",
+    "Rises"
+   ]
+  ]
+ },
+ "gainpeak": {
+  "number": 6,
+  "height": 141,
+  "caption": "Limiting gain in coefficient units from keeping both choices. The vertical marker locates the unique maximum. The plotting grid is separate from the proof of the maximum.",
+  "series": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    3003
+   ],
+   [
+    2,
+    46162
+   ],
+   [
+    3,
+    224570
+   ],
+   [
+    4,
+    682083
+   ],
+   [
+    5,
+    1600436
+   ],
+   [
+    6,
+    3189734
+   ],
+   [
+    7,
+    5680197
+   ],
+   [
+    8,
+    9315017
+   ],
+   [
+    9,
+    14344227
+   ],
+   [
+    10,
+    20991916
+   ],
+   [
+    11,
+    28977655
+   ],
+   [
+    12,
+    37659428
+   ],
+   [
+    13,
+    46512649
+   ],
+   [
+    14,
+    55131960
+   ],
+   [
+    15,
+    63216903
+   ],
+   [
+    16,
+    70558851
+   ],
+   [
+    17,
+    77057640
+   ],
+   [
+    18,
+    82754702
+   ],
+   [
+    19,
+    87712778
+   ],
+   [
+    20,
+    91990400
+   ],
+   [
+    21,
+    95642147
+   ],
+   [
+    22,
+    98718893
+   ],
+   [
+    23,
+    101270436
+   ],
+   [
+    24,
+    103401684
+   ],
+   [
+    25,
+    105251847
+   ],
+   [
+    26,
+    106922516
+   ],
+   [
+    27,
+    108483170
+   ],
+   [
+    28,
+    109979217
+   ],
+   [
+    29,
+    111438768
+   ],
+   [
+    30,
+    112878299
+   ],
+   [
+    31,
+    114307030
+   ],
+   [
+    32,
+    115728818
+   ],
+   [
+    33,
+    117142454
+   ],
+   [
+    34,
+    118542009
+   ],
+   [
+    35,
+    119917380
+   ],
+   [
+    36,
+    121254965
+   ],
+   [
+    37,
+    122538358
+   ],
+   [
+    38,
+    123748967
+   ],
+   [
+    39,
+    124866540
+   ],
+   [
+    40,
+    125869629
+   ],
+   [
+    41,
+    126735989
+   ],
+   [
+    42,
+    127442938
+   ],
+   [
+    43,
+    127967664
+   ],
+   [
+    44,
+    128287494
+   ],
+   [
+    45,
+    128380127
+   ],
+   [
+    46,
+    128223828
+   ],
+   [
+    47,
+    127798974
+   ],
+   [
+    48,
+    127111237
+   ],
+   [
+    49,
+    126186604
+   ],
+   [
+    50,
+    125049818
+   ],
+   [
+    51,
+    123723772
+   ],
+   [
+    52,
+    122229630
+   ],
+   [
+    53,
+    120586944
+   ],
+   [
+    54,
+    118813755
+   ],
+   [
+    55,
+    116926700
+   ],
+   [
+    56,
+    114941104
+   ],
+   [
+    57,
+    112871068
+   ],
+   [
+    58,
+    110729550
+   ],
+   [
+    59,
+    108528446
+   ],
+   [
+    60,
+    106278662
+   ],
+   [
+    61,
+    103990183
+   ],
+   [
+    62,
+    101672134
+   ],
+   [
+    63,
+    99332841
+   ],
+   [
+    64,
+    96979892
+   ],
+   [
+    65,
+    94620183
+   ],
+   [
+    66,
+    92259968
+   ],
+   [
+    67,
+    89904911
+   ],
+   [
+    68,
+    87560123
+   ],
+   [
+    69,
+    85230202
+   ],
+   [
+    70,
+    82919277
+   ],
+   [
+    71,
+    80631037
+   ],
+   [
+    72,
+    78368764
+   ],
+   [
+    73,
+    76135370
+   ],
+   [
+    74,
+    73933418
+   ],
+   [
+    75,
+    71765154
+   ],
+   [
+    76,
+    69632530
+   ],
+   [
+    77,
+    67537225
+   ],
+   [
+    78,
+    65480673
+   ],
+   [
+    79,
+    63464078
+   ],
+   [
+    80,
+    61488433
+   ],
+   [
+    81,
+    59554541
+   ],
+   [
+    82,
+    57663029
+   ],
+   [
+    83,
+    55814363
+   ],
+   [
+    84,
+    54008862
+   ],
+   [
+    85,
+    52246713
+   ],
+   [
+    86,
+    50527983
+   ],
+   [
+    87,
+    48852627
+   ],
+   [
+    88,
+    47220503
+   ],
+   [
+    89,
+    45631379
+   ],
+   [
+    90,
+    44084942
+   ],
+   [
+    91,
+    42580810
+   ],
+   [
+    92,
+    41118533
+   ],
+   [
+    93,
+    39697607
+   ],
+   [
+    94,
+    38317476
+   ],
+   [
+    95,
+    36977542
+   ],
+   [
+    96,
+    35677165
+   ],
+   [
+    97,
+    34415675
+   ],
+   [
+    98,
+    33192372
+   ],
+   [
+    99,
+    32006531
+   ],
+   [
+    100,
+    30857408
+   ],
+   [
+    101,
+    29744242
+   ],
+   [
+    102,
+    28666259
+   ],
+   [
+    103,
+    27622675
+   ],
+   [
+    104,
+    26612698
+   ],
+   [
+    105,
+    25635534
+   ],
+   [
+    106,
+    24690383
+   ],
+   [
+    107,
+    23776447
+   ],
+   [
+    108,
+    22892930
+   ],
+   [
+    109,
+    22039039
+   ],
+   [
+    110,
+    21213984
+   ],
+   [
+    111,
+    20416985
+   ],
+   [
+    112,
+    19647267
+   ],
+   [
+    113,
+    18904065
+   ],
+   [
+    114,
+    18186623
+   ],
+   [
+    115,
+    17494197
+   ],
+   [
+    116,
+    16826053
+   ],
+   [
+    117,
+    16181469
+   ],
+   [
+    118,
+    15559737
+   ],
+   [
+    119,
+    14960160
+   ],
+   [
+    120,
+    14382057
+   ]
+  ]
+ },
+ "gfinite": {
+  "number": 17,
+  "title": "Selected exact peak horizons for execution probability $1/b$.",
+  "heads": [
+   "b",
+   "First ends",
+   "Second window",
+   "Peak horizon",
+   "Peak gain"
+  ],
+  "cols": [
+   0.7,
+   0.98,
+   1.58,
+   1.28,
+   1
+  ],
+  "grid": true,
+  "note": "Windows are measured in m, the dates after the second execution. The peak horizon counts all dates. Gains are rounded to six places.",
+  "data": [
+   [
+    "4",
+    "2",
+    "–",
+    "6 and 7",
+    "0.052734"
+   ],
+   [
+    "13",
+    "9",
+    "19–22",
+    "19",
+    "0.087393"
+   ],
+   [
+    "20",
+    "14",
+    "25–40",
+    "33",
+    "0.094791"
+   ],
+   [
+    "50",
+    "38",
+    "59–110",
+    "105",
+    "0.112237"
+   ],
+   [
+    "100",
+    "78",
+    "115–226",
+    "218",
+    "0.119974"
+   ],
+   [
+    "400",
+    "317",
+    "453–923",
+    "892",
+    "0.126227"
+   ],
+   [
+    "1,000",
+    "795",
+    "1,129–2,317",
+    "2,239",
+    "0.127516"
+   ],
+   [
+    "4,096",
+    "3,263",
+    "4,617–9,507",
+    "9,187",
+    "0.128170"
+   ]
+  ],
+  "size": 9.5,
+  "pad": 2.5
+ },
+ "lattice": {
+  "number": 7,
+  "height": 123,
+  "caption": "Fixed $q=1/2$. After subtracting $8 log_{2}(T/2)−12$, the exact penalty follows the bounded oscillation predicted by (14). The calculation uses both pivots, which here give no gain over the first alone.",
+  "series": [
+   [
+    512,
+    0,
+    0,
+    -438784
+   ],
+   [
+    544,
+    874628,
+    -1997027,
+    -1391630
+   ],
+   [
+    576,
+    1699250,
+    -3594000,
+    -2893367
+   ],
+   [
+    608,
+    2479275,
+    -4834201,
+    -4131096
+   ],
+   [
+    640,
+    3219281,
+    -5754248,
+    -5051123
+   ],
+   [
+    672,
+    3923174,
+    -6385394,
+    -5682269
+   ],
+   [
+    704,
+    4594316,
+    -6754529,
+    -6051404
+   ],
+   [
+    736,
+    5235620,
+    -6884956,
+    -6181831
+   ],
+   [
+    768,
+    5849625,
+    -6797000,
+    -6093875
+   ],
+   [
+    800,
+    6438562,
+    -6508495,
+    -5805370
+   ],
+   [
+    832,
+    7004397,
+    -6035177,
+    -5332052
+   ],
+   [
+    864,
+    7548875,
+    -5391000,
+    -4687875
+   ],
+   [
+    896,
+    8073549,
+    -4588394,
+    -3885276
+   ],
+   [
+    928,
+    8579810,
+    -3638480,
+    -2936139
+   ],
+   [
+    960,
+    9068906,
+    -2551248,
+    -1871596
+   ],
+   [
+    992,
+    9541963,
+    -1335705,
+    -881179
+   ],
+   [
+    1024,
+    10000000,
+    0,
+    -453175
+   ],
+   [
+    1088,
+    10874628,
+    -1997027,
+    -1624299
+   ],
+   [
+    1152,
+    11699250,
+    -3594000,
+    -3203403
+   ],
+   [
+    1216,
+    12479275,
+    -4834201,
+    -4443576
+   ],
+   [
+    1280,
+    13219281,
+    -5754248,
+    -5363623
+   ],
+   [
+    1344,
+    13923174,
+    -6385394,
+    -5994769
+   ],
+   [
+    1408,
+    14594316,
+    -6754529,
+    -6363904
+   ],
+   [
+    1472,
+    15235620,
+    -6884956,
+    -6494331
+   ],
+   [
+    1536,
+    15849625,
+    -6797000,
+    -6406375
+   ],
+   [
+    1600,
+    16438562,
+    -6508495,
+    -6117870
+   ],
+   [
+    1664,
+    17004397,
+    -6035177,
+    -5644552
+   ],
+   [
+    1728,
+    17548875,
+    -5391000,
+    -5000375
+   ],
+   [
+    1792,
+    18073549,
+    -4588394,
+    -4197769
+   ],
+   [
+    1856,
+    18579810,
+    -3638480,
+    -3247857
+   ],
+   [
+    1920,
+    19068906,
+    -2551248,
+    -2161807
+   ],
+   [
+    1984,
+    19541963,
+    -1335705,
+    -1017660
+   ],
+   [
+    2048,
+    20000000,
+    0,
+    -404142
+   ],
+   [
+    2176,
+    20874628,
+    -1997027,
+    -1783358
+   ],
+   [
+    2304,
+    21699250,
+    -3594000,
+    -3379156
+   ],
+   [
+    2432,
+    22479275,
+    -4834201,
+    -4619357
+   ],
+   [
+    2560,
+    23219281,
+    -5754248,
+    -5539404
+   ],
+   [
+    2688,
+    23923174,
+    -6385394,
+    -6170550
+   ],
+   [
+    2816,
+    24594316,
+    -6754529,
+    -6539686
+   ],
+   [
+    2944,
+    25235620,
+    -6884956,
+    -6670113
+   ],
+   [
+    3072,
+    25849625,
+    -6797000,
+    -6582156
+   ],
+   [
+    3200,
+    26438562,
+    -6508495,
+    -6293651
+   ],
+   [
+    3328,
+    27004397,
+    -6035177,
+    -5820334
+   ],
+   [
+    3456,
+    27548875,
+    -5391000,
+    -5176156
+   ],
+   [
+    3584,
+    28073549,
+    -4588394,
+    -4373550
+   ],
+   [
+    3712,
+    28579810,
+    -3638480,
+    -3423636
+   ],
+   [
+    3840,
+    29068906,
+    -2551248,
+    -2336411
+   ],
+   [
+    3968,
+    29541963,
+    -1335705,
+    -1132599
+   ],
+   [
+    4096,
+    30000000,
+    0,
+    -333485
+   ]
+  ]
+ },
+ "projection": {
+  "number": 8,
+  "height": 133,
+  "caption": "Two projections of reserved dates onto fresh sites. The same unrelated pairs are present on the right. Comparisons involving an unchanged record apply in either projection, with no assumption about the exterior overlaps."
+ },
+ "drift": {
+  "number": 18,
+  "title": "Outward bounds on the scaled optimum in (71) and its terminal analogue.",
+  "heads": [
+   "g",
+   "Case",
+   "Leader",
+   "Lower",
+   "Upper",
+   "Limit"
+  ],
+  "cols": [
+   0.44,
+   0.85,
+   1.48,
+   1.16,
+   1.16,
+   0.62
+  ],
+  "grid": true,
+  "note": "Drift, Unit and Triple take the three displacements stated above. Leader 1 uses complete scoring. The last column is the analytic limit.",
+  "data": [
+   [
+    "16",
+    "Leader 1",
+    "1",
+    "−8.003987",
+    "−7.937499",
+    "−8"
+   ],
+   [
+    "16",
+    "Drift",
+    "258",
+    "−8.016685",
+    "−7.953065",
+    "−8"
+   ],
+   [
+    "16",
+    "Unit",
+    "65,538",
+    "−12.001424",
+    "−11.922241",
+    "−12"
+   ],
+   [
+    "16",
+    "Terminal",
+    "1",
+    "−2.005208",
+    "−1.937499",
+    "−2"
+   ],
+   [
+    "16",
+    "Triple",
+    "196,610",
+    "−20.002157",
+    "−19.891723",
+    "−20"
+   ],
+   [
+    "32",
+    "Leader 1",
+    "1",
+    "−8.000001",
+    "−7.999999",
+    "−8"
+   ],
+   [
+    "32",
+    "Drift",
+    "65,538",
+    "−8.000062",
+    "−8.000060",
+    "−8"
+   ],
+   [
+    "32",
+    "Unit",
+    "4,294,967,298",
+    "−12.000001",
+    "−11.999998",
+    "−12"
+   ],
+   [
+    "32",
+    "Terminal",
+    "1",
+    "−2.000001",
+    "−1.999999",
+    "−2"
+   ],
+   [
+    "32",
+    "Triple",
+    "12,884,901,890",
+    "−20.000001",
+    "−19.999998",
+    "−20"
+   ]
+  ],
+  "size": 9.45,
+  "pad": 2.5,
+  "align": "rlrrrr",
+  "rules": [
+   6
+  ]
+ },
+ "fadecontrol": {
+  "number": 19,
+  "title": "The three-date scalar control with contraction by one half.",
+  "heads": [
+   "Group",
+   "Histories",
+   "Final wins",
+   "All dates"
+  ],
+  "cols": [
+   1.8,
+   1.05,
+   1,
+   1
+  ],
+  "grid": true,
+  "note": "",
+  "data": [
+   [
+    "Opening unmarked",
+    "592,704",
+    "0",
+    "0"
+   ],
+   [
+    "Opening marked",
+    "812,224",
+    "18,816",
+    "0"
+   ],
+   [
+    "Total",
+    "1,404,928",
+    "18,816",
+    "0"
+   ]
+  ],
+  "rules": [
+   3
+  ]
+ },
+ "switchpanel": {
+  "number": 9,
+  "height": 125,
+  "caption": "Time within one test. The colored square is the second update with marks B and C present. Each black diamond is a score after one unlit update. A different pair of contacts can be used without moving the score times."
+ },
+ "endpoints": {
+  "number": 20,
+  "title": "The six-site histories with 96 dates, on the same weights used below.",
+  "heads": [
+   "Start",
+   "S end",
+   "S group",
+   "S all",
+   "T end",
+   "T group",
+   "T all"
+  ],
+  "cols": [
+   0.7,
+   0.82,
+   0.92,
+   0.78,
+   0.82,
+   0.92,
+   0.78
+  ],
+  "grid": true,
+  "note": "S and T denote Slots and Tied. End counts correct final comparisons out of 1,536. Group requires twelve correct endpoints out of twelve. All counts unbroken histories, including the opening.",
+  "data": [
+   [
+    "1",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "2",
+    "1536",
+    "128",
+    "1536",
+    "250",
+    "0",
+    "0"
+   ],
+   [
+    "3",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "101",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "102",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "103",
+    "1535",
+    "127",
+    "1535",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "104",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "105",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "106",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "107",
+    "1536",
+    "128",
+    "1536",
+    "1530",
+    "123",
+    "1524"
+   ],
+   [
+    "108",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "109",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "110",
+    "1536",
+    "128",
+    "1536",
+    "1534",
+    "127",
+    "1534"
+   ],
+   [
+    "111",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ],
+   [
+    "112",
+    "1536",
+    "128",
+    "1536",
+    "1536",
+    "128",
+    "1536"
+   ]
+  ],
+  "size": 9.75,
+  "pad": 2.8,
+  "rules": [
+   4
+  ],
+  "fill": [
+   2,
+   6,
+   10,
+   13
+  ]
+ },
+ "trades": {
+  "number": 21,
+  "title": "Catalogue of the 36 short histories at a fixed opener A.",
+  "heads": [
+   "First ID",
+   "Pair 1",
+   "Pair 2",
+   "Others",
+   "Sym.",
+   "00",
+   "01",
+   "10",
+   "11"
+  ],
+  "cols": [
+   0.94,
+   0.82,
+   0.82,
+   0.78,
+   0.7,
+   0.7,
+   0.7,
+   0.7,
+   0.7
+  ],
+  "grid": true,
+  "note": "Each row contains four types. The last four columns give all three target sites in order for the indicated execution bits. Sym. is the divisor in (18).",
+  "data": [
+   [
+    "0",
+    "AB",
+    "AB",
+    "1",
+    "1",
+    "AAA",
+    "AAB",
+    "ABB",
+    "ABA"
+   ],
+   [
+    "4",
+    "AB",
+    "AC",
+    "2",
+    "1",
+    "AAA",
+    "AAC",
+    "ABB",
+    "ABB"
+   ],
+   [
+    "8",
+    "AB",
+    "BC",
+    "2",
+    "1",
+    "AAA",
+    "AAA",
+    "ABB",
+    "ABC"
+   ],
+   [
+    "12",
+    "AB",
+    "CD",
+    "3",
+    "2",
+    "AAA",
+    "AAA",
+    "ABB",
+    "ABB"
+   ],
+   [
+    "16",
+    "BC",
+    "AB",
+    "2",
+    "1",
+    "AAA",
+    "AAB",
+    "AAA",
+    "AAB"
+   ],
+   [
+    "20",
+    "BC",
+    "AD",
+    "3",
+    "2",
+    "AAA",
+    "AAD",
+    "AAA",
+    "AAD"
+   ],
+   [
+    "24",
+    "BC",
+    "BC",
+    "2",
+    "2",
+    "AAA",
+    "AAA",
+    "AAA",
+    "AAA"
+   ],
+   [
+    "28",
+    "BC",
+    "BD",
+    "3",
+    "1",
+    "AAA",
+    "AAA",
+    "AAA",
+    "AAA"
+   ],
+   [
+    "32",
+    "BC",
+    "DE",
+    "4",
+    "4",
+    "AAA",
+    "AAA",
+    "AAA",
+    "AAA"
+   ]
+  ],
+  "size": 9.65,
+  "pad": 2.85,
+  "align": "rccrrcccc",
+  "fill": [
+   5
+  ]
+ },
+ "firstcase": {
+  "number": 26,
+  "title": "Screening for the observation that led to the timing study.",
+  "heads": [
+   "Start",
+   "Cell",
+   "At 6",
+   "Width",
+   "Base",
+   "At 5",
+   "Masks",
+   "12 base",
+   "12 at 5"
+  ],
+  "cols": [
+   0.61,
+   0.64,
+   0.64,
+   0.68,
+   0.58,
+   0.6,
+   0.71,
+   0.79,
+   0.73
+  ],
+  "grid": true,
+  "note": "Base is the unmodified score out of 36 at the first failure of type 19. At 5 changes only tick 5. Masks counts all perfect coefficient schedules out of 4,096 at that width. The last columns use twelve sites.",
+  "data": [
+   [
+    "1",
+    "Slots",
+    "36",
+    "9",
+    "35",
+    "36",
+    "2048",
+    "35",
+    "36"
+   ],
+   [
+    "1",
+    "Tied",
+    "36",
+    "8",
+    "35",
+    "36",
+    "2568",
+    "21",
+    "28"
+   ],
+   [
+    "2",
+    "Slots",
+    "36",
+    "8",
+    "35",
+    "36",
+    "2336",
+    "34",
+    "36"
+   ],
+   [
+    "2",
+    "Tied",
+    "33",
+    "9",
+    "23",
+    "22",
+    "0",
+    "22",
+    "22"
+   ],
+   [
+    "3",
+    "Slots",
+    "36",
+    "11",
+    "35",
+    "36",
+    "2304",
+    "35",
+    "36"
+   ],
+   [
+    "3",
+    "Tied",
+    "36",
+    "10",
+    "35",
+    "36",
+    "2168",
+    "35",
+    "36"
+   ]
+  ],
+  "pad": 2.9,
+  "size": 9.6,
+  "align": "rlrrrrrrr"
+ },
+ "devcover": {
+  "number": 22,
+  "title": "All integer sizes for the development fits, including the separate follow-up.",
+  "heads": [
+   "Start",
+   "Cell",
+   "Last",
+   "Stable",
+   "Total",
+   "Move",
+   "Real",
+   "Order 1"
+  ],
+  "cols": [
+   0.65,
+   0.74,
+   0.65,
+   0.69,
+   0.73,
+   0.65,
+   0.66,
+   0.9
+  ],
+  "grid": true,
+  "note": "Last is the end of the initial perfect run, if any. Stable is the first size with the final 108-bit pattern forever. The next three columns give limits. Order 1 is the first error coefficient only when Total tends to one.",
+  "data": [
+   [
+    "1",
+    "Slots",
+    "8",
+    "34",
+    "1",
+    "3/4",
+    "1/2",
+    "1/2"
+   ],
+   [
+    "1",
+    "Tied",
+    "7",
+    "41",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "2",
+    "Slots",
+    "7",
+    "34",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "2",
+    "Tied",
+    "–",
+    "13",
+    "1",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "3",
+    "Slots",
+    "10",
+    "108",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "3",
+    "Tied",
+    "9",
+    "46",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ]
+  ],
+  "align": "rlrrrrrr",
+  "fill": [
+   4
+  ]
+ },
+ "limitsslots": {
+  "number": 23,
+  "title": "Slots on every integer population of six or more.",
+  "heads": [
+   "Start",
+   "Loss",
+   "Cells",
+   "Back",
+   "Stable",
+   "Total",
+   "Move",
+   "Real",
+   "Order 1"
+  ],
+  "cols": [
+   0.67,
+   0.55,
+   0.61,
+   0.61,
+   0.72,
+   0.7,
+   0.68,
+   0.6,
+   0.83
+  ],
+  "grid": true,
+  "note": "Loss is the first imperfect population. Cells counts consecutive constant ranges of all 108 decisions. Back counts individual histories returning from failure to success. The other columns use the definitions in Table 23.",
+  "data": [
+   [
+    "101",
+    "8",
+    "6",
+    "0",
+    "49",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "102",
+    "8",
+    "11",
+    "0",
+    "103",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "103",
+    "9",
+    "5",
+    "0",
+    "29",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "104",
+    "8",
+    "12",
+    "2",
+    "43",
+    "1",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "105",
+    "8",
+    "8",
+    "0",
+    "47",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "106",
+    "9",
+    "5",
+    "0",
+    "74",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "107",
+    "10",
+    "5",
+    "0",
+    "115",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "108",
+    "10",
+    "6",
+    "0",
+    "171",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "109",
+    "12",
+    "5",
+    "0",
+    "81",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "110",
+    "8",
+    "4",
+    "0",
+    "21",
+    "1",
+    "3/4",
+    "1/2",
+    "1/2"
+   ],
+   [
+    "111",
+    "9",
+    "10",
+    "0",
+    "38",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "112",
+    "8",
+    "13",
+    "4",
+    "107",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ]
+  ],
+  "pad": 2.7,
+  "size": 9.64,
+  "fill": [
+   4,
+   10
+  ]
+ },
+ "limitstied": {
+  "number": 24,
+  "title": "Tied on every integer population of six or more.",
+  "heads": [
+   "Start",
+   "Loss",
+   "Cells",
+   "Back",
+   "Stable",
+   "Total",
+   "Move",
+   "Real",
+   "Order 1"
+  ],
+  "cols": [
+   0.67,
+   0.55,
+   0.61,
+   0.61,
+   0.72,
+   0.7,
+   0.68,
+   0.6,
+   0.83
+  ],
+  "grid": true,
+  "note": "Loss is the first imperfect population. Cells counts consecutive constant ranges of all 108 decisions. Back counts individual histories returning from failure to success. The other columns use the definitions in Table 23.",
+  "data": [
+   [
+    "101",
+    "11",
+    "10",
+    "0",
+    "211",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "102",
+    "14",
+    "9",
+    "0",
+    "259",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "103",
+    "14",
+    "6",
+    "0",
+    "230",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "104",
+    "9",
+    "4",
+    "0",
+    "36",
+    "1",
+    "3/4",
+    "1/2",
+    "1/2"
+   ],
+   [
+    "105",
+    "9",
+    "7",
+    "0",
+    "35",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "106",
+    "9",
+    "8",
+    "0",
+    "30",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "107",
+    "14",
+    "6",
+    "0",
+    "243",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "108",
+    "8",
+    "8",
+    "0",
+    "22",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ],
+   [
+    "109",
+    "14",
+    "6",
+    "0",
+    "172",
+    "3/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "110",
+    "7",
+    "7",
+    "1",
+    "17",
+    "1/4",
+    "3/4",
+    "1/2",
+    "–"
+   ],
+   [
+    "111",
+    "8",
+    "7",
+    "2",
+    "80",
+    "1",
+    "3/4",
+    "1/2",
+    "1/2"
+   ],
+   [
+    "112",
+    "8",
+    "8",
+    "0",
+    "107",
+    "1/4",
+    "1/2",
+    "0",
+    "–"
+   ]
+  ],
+  "pad": 2.7,
+  "size": 9.64,
+  "fill": [
+   4,
+   11
+  ]
+ },
+ "signatures": {
+  "number": 25,
+  "title": "Which large-population cases are eventually correct?",
+  "heads": [
+   "Stationary",
+   "Moved",
+   "Total",
+   "Move",
+   "Slots",
+   "Tied"
+  ],
+  "cols": [
+   1.25,
+   1,
+   0.93,
+   0.93,
+   0.82,
+   0.82
+  ],
+  "grid": true,
+  "note": "A one indicates success at all three decisions. The bit positions within each of the first two columns are defined above. The last two columns count the independent fits of each cell on the same family of short histories.",
+  "data": [
+   [
+    "1000",
+    "1100",
+    "1/4",
+    "1/2",
+    "3",
+    "5"
+   ],
+   [
+    "1000",
+    "1110",
+    "1/4",
+    "3/4",
+    "0",
+    "1"
+   ],
+   [
+    "1110",
+    "1101",
+    "3/4",
+    "3/4",
+    "7",
+    "4"
+   ],
+   [
+    "1111",
+    "0000",
+    "1",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "1111",
+    "1101",
+    "1",
+    "3/4",
+    "1",
+    "2"
+   ]
+  ],
+  "align": "ccrrrr"
+ },
+ "tiderates": {
+  "number": 10,
+  "height": 191,
+  "caption": "Full-history accuracy in percent. The average gives each of the twelve starts the same weight within each panel. Positions on the horizontal axis use the logarithm of site count. The curves join measured sizes. They do not interpolate unmeasured integer results.",
+  "series": [
+   [
+    6,
+    100000000,
+    100000000,
+    100000000,
+    100000000,
+    100000000,
+    100000000
+   ],
+   [
+    7,
+    100000000,
+    100000000,
+    100000000,
+    99768519,
+    99971655,
+    99893162
+   ],
+   [
+    8,
+    98611111,
+    99330357,
+    97142857,
+    98842593,
+    99367560,
+    97301587
+   ],
+   [
+    9,
+    97916667,
+    99189815,
+    96139706,
+    97916667,
+    99086934,
+    95649510
+   ],
+   [
+    10,
+    97222222,
+    98925926,
+    94346979,
+    97916667,
+    99027778,
+    94883041
+   ],
+   [
+    11,
+    96990741,
+    98822314,
+    93214286,
+    91203704,
+    89146006,
+    92817460
+   ],
+   [
+    12,
+    96527778,
+    98658460,
+    91600791,
+    90972222,
+    88788931,
+    91403162
+   ],
+   [
+    16,
+    92824074,
+    93543837,
+    90215054,
+    80787037,
+    72441406,
+    88817204
+   ],
+   [
+    24,
+    87268519,
+    87890625,
+    84813444,
+    79398148,
+    70357161,
+    85152636
+   ],
+   [
+    48,
+    76620370,
+    74211285,
+    64751773,
+    74768519,
+    65209365,
+    71065696
+   ],
+   [
+    96,
+    75925926,
+    66931176,
+    64663360,
+    73379630,
+    64599590,
+    66930743
+   ],
+   [
+    192,
+    75231481,
+    66797445,
+    62555306,
+    71759259,
+    60528000,
+    66776140
+   ],
+   [
+    384,
+    75231481,
+    66731913,
+    62527389,
+    69675926,
+    54308009,
+    64656813
+   ],
+   [
+    768,
+    75231481,
+    66699254,
+    62513629,
+    69675926,
+    54237267,
+    64620014
+   ],
+   [
+    1536,
+    75231481,
+    66682952,
+    62506798,
+    69675926,
+    54201949,
+    64601659
+   ]
+  ]
+ },
+ "timing": {
+  "number": 27,
+  "title": "Timing controls on twelve starts per cell.",
+  "heads": [
+   "Tick",
+   "S fix",
+   "S both",
+   "S 12",
+   "S safe",
+   "T fix",
+   "T both",
+   "T 12",
+   "T safe"
+  ],
+  "cols": [
+   0.6,
+   0.6,
+   0.76,
+   0.58,
+   0.7,
+   0.6,
+   0.76,
+   0.58,
+   0.7
+  ],
+  "grid": true,
+  "note": "Fix includes eligibility, the specified failure and complete forward repair. Both adds the complementary intervention. The weaker twelve-site check (12) and its no-new-errors variant (safe) are independent of eligibility at the first loss.",
+  "data": [
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "3",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "4",
+    "1",
+    "0",
+    "0",
+    "0",
+    "2",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "5",
+    "12",
+    "12",
+    "11",
+    "11",
+    "7",
+    "7",
+    "8",
+    "6"
+   ],
+   [
+    "6",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "7",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "8",
+    "5",
+    "0",
+    "2",
+    "2",
+    "6",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "9",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "10",
+    "0",
+    "0",
+    "0",
+    "0",
+    "3",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "11",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  "fill": [
+   6
+  ],
+  "rules": [
+   5,
+   9
+  ],
+  "size": 9.6,
+  "pad": 2.5
+ },
+ "timedslots": {
+  "number": 28,
+  "title": "Slots at tick 5. Individual outcomes.",
+  "heads": [
+   "Start",
+   "Loss",
+   "Seen",
+   "R",
+   "S",
+   "Back",
+   "Pass",
+   "B12",
+   "R12",
+   "S12"
+  ],
+  "cols": [
+   0.63,
+   0.57,
+   0.68,
+   0.37,
+   0.37,
+   0.66,
+   0.55,
+   0.54,
+   0.5,
+   0.51
+  ],
+  "grid": true,
+  "note": "Seen and Back are the three decisions on type 19 at first loss, ordinary and complementary. R and S count full histories repaired and spoiled among all 36. B12 counts baseline errors at twelve. R12 and S12 use the same tick at twelve.",
+  "data": [
+   [
+    "101",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "102",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "103",
+    "9",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "104",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "105",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAC",
+    "1",
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "106",
+    "9",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "107",
+    "10",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "108",
+    "10",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "109",
+    "12",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "110",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "111",
+    "9",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "112",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAC",
+    "1",
+    "2",
+    "2",
+    "0"
+   ]
+  ],
+  "pad": 2.75,
+  "size": 9.62,
+  "align": "rrcrrcrrrr",
+  "fill": []
+ },
+ "timedtied": {
+  "number": 29,
+  "title": "Tied at tick 5. Individual outcomes.",
+  "heads": [
+   "Start",
+   "Loss",
+   "Seen",
+   "R",
+   "S",
+   "Back",
+   "Pass",
+   "B12",
+   "R12",
+   "S12"
+  ],
+  "cols": [
+   0.63,
+   0.57,
+   0.68,
+   0.37,
+   0.37,
+   0.66,
+   0.55,
+   0.54,
+   0.5,
+   0.51
+  ],
+  "grid": true,
+  "note": "Seen and Back are the three decisions on type 19 at first loss, ordinary and complementary. R and S count full histories repaired and spoiled among all 36. B12 counts baseline errors at twelve. R12 and S12 use the same tick at twelve.",
+  "data": [
+   [
+    "101",
+    "11",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "102",
+    "14",
+    "AAC",
+    "1",
+    "2",
+    "AAA",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "103",
+    "14",
+    "AAC",
+    "1",
+    "2",
+    "AAC",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "104",
+    "9",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "105",
+    "9",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "106",
+    "9",
+    "AAC",
+    "1",
+    "0",
+    "AAA",
+    "1",
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "107",
+    "14",
+    "AAC",
+    "1",
+    "2",
+    "AAA",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "108",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAC",
+    "1",
+    "15",
+    "7",
+    "0"
+   ],
+   [
+    "109",
+    "14",
+    "AAC",
+    "1",
+    "2",
+    "AAC",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "110",
+    "7",
+    "AAB",
+    "1",
+    "0",
+    "AAB",
+    "0",
+    "16",
+    "9",
+    "1"
+   ],
+   [
+    "111",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAC",
+    "1",
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "112",
+    "8",
+    "AAC",
+    "1",
+    "0",
+    "AAC",
+    "1",
+    "1",
+    "1",
+    "0"
+   ]
+  ],
+  "pad": 2.75,
+  "size": 9.62,
+  "align": "rrcrrcrrrr",
+  "fill": [
+   2,
+   3,
+   7,
+   9,
+   10
+  ]
+ },
+ "reversals": {
+  "number": 30,
+  "title": "Changes in complete accuracy after intervening at tick 5.",
+  "heads": [
+   "Cell",
+   "Size",
+   "Block",
+   "G",
+   "L",
+   "Types",
+   "All",
+   "Movers",
+   "Both"
+  ],
+  "cols": [
+   0.68,
+   0.6,
+   0.58,
+   0.4,
+   0.4,
+   0.72,
+   0.73,
+   0.89,
+   0.88
+  ],
+  "grid": true,
+  "note": "Percentage points, from exact ratios. At first failure the size varies by start. Numbered blocks are 201–212, 213–224 and 225–236. G and L count fits gaining or losing types on balance. Both gives the conditional change for movers with both trades executed.",
+  "data": [
+   [
+    "Slots",
+    "First",
+    "All",
+    "33",
+    "2",
+    "2.392",
+    "0.888",
+    "3.885",
+    "8.307"
+   ],
+   [
+    "Slots",
+    "First",
+    "1",
+    "12",
+    "0",
+    "2.778",
+    "1.041",
+    "5.015",
+    "10.651"
+   ],
+   [
+    "Slots",
+    "First",
+    "2",
+    "12",
+    "0",
+    "2.778",
+    "1.194",
+    "5.392",
+    "11.503"
+   ],
+   [
+    "Slots",
+    "First",
+    "3",
+    "9",
+    "2",
+    "1.620",
+    "0.428",
+    "1.248",
+    "2.768"
+   ],
+   [
+    "Slots",
+    "12",
+    "All",
+    "25",
+    "9",
+    "1.466",
+    "0.026",
+    "0.165",
+    "0.344"
+   ],
+   [
+    "Slots",
+    "14",
+    "All",
+    "9",
+    "24",
+    "−0.540",
+    "0.161",
+    "−10.082",
+    "−19.444"
+   ],
+   [
+    "Tied",
+    "First",
+    "All",
+    "22",
+    "2",
+    "1.929",
+    "1.172",
+    "3.074",
+    "6.537"
+   ],
+   [
+    "Tied",
+    "First",
+    "1",
+    "7",
+    "1",
+    "1.389",
+    "0.415",
+    "1.491",
+    "3.238"
+   ],
+   [
+    "Tied",
+    "First",
+    "2",
+    "10",
+    "0",
+    "2.546",
+    "1.100",
+    "5.258",
+    "11.173"
+   ],
+   [
+    "Tied",
+    "First",
+    "3",
+    "5",
+    "1",
+    "1.852",
+    "2.002",
+    "2.472",
+    "5.200"
+   ],
+   [
+    "Tied",
+    "12",
+    "All",
+    "23",
+    "2",
+    "3.164",
+    "3.104",
+    "4.556",
+    "9.527"
+   ],
+   [
+    "Tied",
+    "14",
+    "All",
+    "14",
+    "8",
+    "2.701",
+    "2.696",
+    "−1.037",
+    "−2.153"
+   ]
+  ],
+  "fill": [
+   7
+  ],
+  "rules": [
+   5,
+   7,
+   11
+  ],
+  "align": "lccrrrrrr",
+  "pad": 2.7,
+  "size": 9.6
+ },
+ "cohort1": {
+  "number": 31,
+  "title": "All paired starts, 201 to 218.",
+  "heads": [
+   "ID",
+   "n S",
+   "6 S",
+   "Errors S",
+   "Δ S",
+   "G S",
+   "n T",
+   "6 T",
+   "Errors T",
+   "Δ T",
+   "G T"
+  ],
+  "cols": [
+   0.49,
+   0.43,
+   0.38,
+   0.94,
+   0.8,
+   0.53,
+   0.43,
+   0.38,
+   0.94,
+   0.8,
+   0.53
+  ],
+  "grid": true,
+  "note": "S = Slots, T = Tied. n is first loss at seven sites or above. 6 counts initial errors at six sites. Errors are numbers of failed types before / after changing tick 5 at n. Δ is the movers change in percentage points. G counts correct long groups out of 128 before intervention.",
+  "data": [
+   [
+    "201",
+    "12",
+    "0",
+    "1 / 0",
+    "3.95",
+    "128",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128"
+   ],
+   [
+    "202",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128"
+   ],
+   [
+    "203",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "7",
+    "14",
+    "14 / 14",
+    "0.00",
+    "0"
+   ],
+   [
+    "204",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "7",
+    "14",
+    "14 / 14",
+    "0.00",
+    "0"
+   ],
+   [
+    "205",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128",
+    "7",
+    "20",
+    "20 / 20",
+    "0.00",
+    "0"
+   ],
+   [
+    "206",
+    "11",
+    "0",
+    "1 / 0",
+    "4.29",
+    "128",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128"
+   ],
+   [
+    "207",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128"
+   ],
+   [
+    "208",
+    "11",
+    "0",
+    "1 / 0",
+    "4.29",
+    "128",
+    "7",
+    "19",
+    "18 / 18",
+    "0.00",
+    "0"
+   ],
+   [
+    "209",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128"
+   ],
+   [
+    "210",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128"
+   ],
+   [
+    "211",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "13",
+    "0",
+    "1 / 2",
+    "−18.33",
+    "128"
+   ],
+   [
+    "212",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128"
+   ],
+   [
+    "213",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128"
+   ],
+   [
+    "214",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "125",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "127"
+   ],
+   [
+    "215",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "7",
+    "36",
+    "36 / 36",
+    "0.00",
+    "0"
+   ],
+   [
+    "216",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128"
+   ],
+   [
+    "217",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "7",
+    "14",
+    "14 / 14",
+    "0.00",
+    "0"
+   ],
+   [
+    "218",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128"
+   ]
+  ],
+  "rules": [
+   7,
+   13
+  ],
+  "pad": 2.55,
+  "size": 9.36,
+  "align": "rrrcrrrrcrr"
+ },
+ "cohort2": {
+  "number": 32,
+  "title": "All paired starts, 219 to 236.",
+  "heads": [
+   "ID",
+   "n S",
+   "6 S",
+   "Errors S",
+   "Δ S",
+   "G S",
+   "n T",
+   "6 T",
+   "Errors T",
+   "Δ T",
+   "G T"
+  ],
+  "cols": [
+   0.49,
+   0.43,
+   0.38,
+   0.94,
+   0.8,
+   0.53,
+   0.43,
+   0.38,
+   0.94,
+   0.8,
+   0.53
+  ],
+  "grid": true,
+  "note": "S = Slots, T = Tied. n is first loss at seven sites or above. 6 counts initial errors at six sites. Errors are numbers of failed types before / after changing tick 5 at n. Δ is the movers change in percentage points. G counts correct long groups out of 128 before intervention.",
+  "data": [
+   [
+    "219",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "12",
+    "0",
+    "1 / 0",
+    "3.95",
+    "128"
+   ],
+   [
+    "220",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "12",
+    "0",
+    "1 / 0",
+    "3.95",
+    "128"
+   ],
+   [
+    "221",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128"
+   ],
+   [
+    "222",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128"
+   ],
+   [
+    "223",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "8",
+    "0",
+    "2 / 0",
+    "20.00",
+    "106"
+   ],
+   [
+    "224",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128"
+   ],
+   [
+    "225",
+    "15",
+    "0",
+    "2 / 2",
+    "0.00",
+    "128",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128"
+   ],
+   [
+    "226",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "7",
+    "14",
+    "14 / 14",
+    "0.00",
+    "0"
+   ],
+   [
+    "227",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "11",
+    "0",
+    "1 / 0",
+    "4.29",
+    "128"
+   ],
+   [
+    "228",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "7",
+    "1",
+    "3 / 4",
+    "−12.82",
+    "0"
+   ],
+   [
+    "229",
+    "10",
+    "0",
+    "1 / 0",
+    "4.68",
+    "128",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128"
+   ],
+   [
+    "230",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "7",
+    "27",
+    "27 / 27",
+    "0.00",
+    "0"
+   ],
+   [
+    "231",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "7",
+    "15",
+    "16 / 16",
+    "0.00",
+    "0"
+   ],
+   [
+    "232",
+    "9",
+    "0",
+    "1 / 0",
+    "5.15",
+    "128",
+    "8",
+    "0",
+    "2 / 2",
+    "0.00",
+    "128"
+   ],
+   [
+    "233",
+    "11",
+    "0",
+    "1 / 2",
+    "−17.14",
+    "124",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128"
+   ],
+   [
+    "234",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "7",
+    "18",
+    "18 / 18",
+    "0.00",
+    "0"
+   ],
+   [
+    "235",
+    "8",
+    "0",
+    "1 / 0",
+    "5.71",
+    "128",
+    "10",
+    "0",
+    "5 / 0",
+    "21.05",
+    "91"
+   ],
+   [
+    "236",
+    "11",
+    "0",
+    "1 / 2",
+    "−17.14",
+    "128",
+    "7",
+    "5",
+    "5 / 5",
+    "0.00",
+    "0"
+   ]
+  ],
+  "rules": [
+   7,
+   13
+  ],
+  "pad": 2.55,
+  "size": 9.36,
+  "align": "rrrcrrrrcrr"
+ },
+ "newticks": {
+  "number": 33,
+  "title": "Complete recovery and the net number of histories gained.",
+  "heads": [
+   "Tick",
+   "S *",
+   "Δ",
+   "S12",
+   "Δ",
+   "S14",
+   "Δ",
+   "T *",
+   "Δ",
+   "T12",
+   "Δ",
+   "T14",
+   "Δ"
+  ],
+  "cols": [
+   0.56,
+   0.49,
+   0.46,
+   0.49,
+   0.46,
+   0.49,
+   0.46,
+   0.49,
+   0.46,
+   0.49,
+   0.46,
+   0.49,
+   0.46
+  ],
+  "grid": true,
+  "note": "For each family (S or T) and size (first loss, twelve, fourteen), the first column counts the strict timing event out of 36 starts, including the reverse test. Δ gives repairs minus spoils across 1,296 histories, including all failures of the strict test.",
+  "data": [
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-1",
+    "0",
+    "-21",
+    "0",
+    "-12"
+   ],
+   [
+    "2",
+    "0",
+    "2",
+    "0",
+    "2",
+    "0",
+    "1",
+    "0",
+    "-1",
+    "0",
+    "-11",
+    "0",
+    "-1"
+   ],
+   [
+    "3",
+    "0",
+    "-6",
+    "0",
+    "-81",
+    "0",
+    "-107",
+    "0",
+    "-6",
+    "0",
+    "-27",
+    "0",
+    "-15"
+   ],
+   [
+    "4",
+    "0",
+    "4",
+    "0",
+    "-3",
+    "0",
+    "-11",
+    "0",
+    "-2",
+    "0",
+    "-3",
+    "0",
+    "-15"
+   ],
+   [
+    "5",
+    "33",
+    "31",
+    "20",
+    "19",
+    "2",
+    "-7",
+    "20",
+    "25",
+    "15",
+    "41",
+    "5",
+    "35"
+   ],
+   [
+    "6",
+    "0",
+    "4",
+    "0",
+    "-1",
+    "0",
+    "14",
+    "0",
+    "9",
+    "0",
+    "20",
+    "0",
+    "18"
+   ],
+   [
+    "7",
+    "0",
+    "-3",
+    "0",
+    "-95",
+    "0",
+    "-98",
+    "0",
+    "8",
+    "0",
+    "-15",
+    "0",
+    "-14"
+   ],
+   [
+    "8",
+    "0",
+    "15",
+    "0",
+    "-17",
+    "0",
+    "-44",
+    "0",
+    "18",
+    "0",
+    "1",
+    "0",
+    "-12"
+   ],
+   [
+    "9",
+    "0",
+    "-20",
+    "0",
+    "-23",
+    "0",
+    "-12",
+    "0",
+    "-18",
+    "0",
+    "3",
+    "0",
+    "16"
+   ],
+   [
+    "10",
+    "0",
+    "0",
+    "0",
+    "-8",
+    "0",
+    "4",
+    "0",
+    "2",
+    "0",
+    "3",
+    "0",
+    "-1"
+   ],
+   [
+    "11",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "-2",
+    "0",
+    "-3"
+   ]
+  ],
+  "fill": [
+   6
+  ],
+  "rules": [
+   5,
+   9
+  ],
+  "pad": 2.9,
+  "size": 9
+ },
+ "rescues": {
+  "number": 34,
+  "title": "Common strengths and the opportunity for recovery at an interior level.",
+  "heads": [
+   "Cell",
+   "Size",
+   "B",
+   "8",
+   "I",
+   "R",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "cols": [
+   0.87,
+   0.72,
+   0.45,
+   0.4,
+   0.4,
+   0.4,
+   0.42,
+   0.42,
+   0.42,
+   0.42,
+   0.42,
+   0.42,
+   0.42
+  ],
+  "grid": true,
+  "note": "B counts imperfect baselines. Columns 8 and I count these made perfect at full strength or at some interior strength. R counts interior gains among those still imperfect at level 8. The last seven columns split R by successful level. A start can contribute more than once.",
+  "data": [
+   [
+    "Slots",
+    "First",
+    "36",
+    "33",
+    "34",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "Slots",
+    "12",
+    "35",
+    "24",
+    "33",
+    "9",
+    "1",
+    "5",
+    "7",
+    "7",
+    "5",
+    "5",
+    "4"
+   ],
+   [
+    "Slots",
+    "14",
+    "35",
+    "3",
+    "28",
+    "25",
+    "2",
+    "7",
+    "15",
+    "21",
+    "16",
+    "12",
+    "6"
+   ],
+   [
+    "Tied",
+    "First",
+    "36",
+    "22",
+    "22",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "Tied",
+    "12",
+    "35",
+    "17",
+    "18",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "Tied",
+    "14",
+    "36",
+    "7",
+    "17",
+    "10",
+    "4",
+    "8",
+    "8",
+    "8",
+    "7",
+    "6",
+    "4"
+   ]
+  ],
+  "pad": 3,
+  "size": 9.34,
+  "rules": [
+   4
+  ]
+ },
+ "pieceeffects": {
+  "number": 35,
+  "title": "Which parts of the average suffice for a clean repair?",
+  "heads": [
+   "Cell",
+   "Size",
+   "B",
+   "000",
+   "001",
+   "010",
+   "011",
+   "100",
+   "101",
+   "110",
+   "111"
+  ],
+  "cols": [
+   0.72,
+   0.62,
+   0.4,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "grid": true,
+  "note": "Each column gives the count satisfying the three success bits in order. The first changes both parts at once, the second only the opening site, the third only the remaining deviations. Counts partition the B starts with imperfect baseline in each row.",
+  "data": [
+   [
+    "Slots",
+    "First",
+    "36",
+    "2",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0",
+    "32"
+   ],
+   [
+    "Slots",
+    "12",
+    "35",
+    "2",
+    "1",
+    "4",
+    "4",
+    "2",
+    "13",
+    "0",
+    "9"
+   ],
+   [
+    "Slots",
+    "14",
+    "35",
+    "17",
+    "5",
+    "8",
+    "2",
+    "0",
+    "3",
+    "0",
+    "0"
+   ],
+   [
+    "Tied",
+    "First",
+    "36",
+    "13",
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "0",
+    "20"
+   ],
+   [
+    "Tied",
+    "12",
+    "35",
+    "17",
+    "0",
+    "1",
+    "0",
+    "1",
+    "5",
+    "0",
+    "11"
+   ],
+   [
+    "Tied",
+    "14",
+    "36",
+    "20",
+    "1",
+    "4",
+    "4",
+    "1",
+    "4",
+    "0",
+    "2"
+   ]
+  ],
+  "rules": [
+   4
+  ],
+  "pad": 3.1,
+  "size": 9.32
+ },
+ "dosage": {
+  "number": 11,
+  "height": 174,
+  "caption": "Number of initially imperfect fits reaching complete success. A single multiplier applies to all 36 histories. Each population definition uses the same 36 fits within a cell. Segments connect the nine tested strengths. The vertical scale counts fits, not changes in the number of histories correct.",
+  "series": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    22,
+    4,
+    2,
+    16,
+    3,
+    4
+   ],
+   [
+    2,
+    31,
+    11,
+    7,
+    21,
+    9,
+    8
+   ],
+   [
+    3,
+    34,
+    19,
+    15,
+    21,
+    13,
+    13
+   ],
+   [
+    4,
+    34,
+    27,
+    22,
+    21,
+    16,
+    13
+   ],
+   [
+    5,
+    34,
+    28,
+    18,
+    22,
+    17,
+    13
+   ],
+   [
+    6,
+    34,
+    27,
+    15,
+    21,
+    18,
+    13
+   ],
+   [
+    7,
+    34,
+    27,
+    9,
+    21,
+    18,
+    10
+   ],
+   [
+    8,
+    33,
+    24,
+    3,
+    22,
+    17,
+    7
+   ]
+  ]
+ },
+ "oddssign": {
+  "number": 36,
+  "title": "Signs of the contrasts on the entire interval of positive execution rates.",
+  "heads": [
+   "Cell",
+   "Size",
+   "Block",
+   "Config.",
+   "Labels",
+   "Move",
+   "D",
+   "Z",
+   "Both"
+  ],
+  "cols": [
+   0.7,
+   0.62,
+   0.59,
+   0.8,
+   0.72,
+   0.72,
+   0.41,
+   0.4,
+   0.86
+  ],
+  "grid": true,
+  "note": "D is the degree of the moving numerator after clearing distinct denominators. Z is its zero order at the origin. Both reports the moving change at unit execution probability in percentage points. 0 denotes an identically zero polynomial, with D = −1 and Z = 0 by convention.",
+  "data": [
+   [
+    "Slots",
+    "First",
+    "All",
+    "+",
+    "+",
+    "+",
+    "6",
+    "1",
+    "8.307"
+   ],
+   [
+    "Slots",
+    "First",
+    "1",
+    "+",
+    "+",
+    "+",
+    "5",
+    "1",
+    "10.651"
+   ],
+   [
+    "Slots",
+    "First",
+    "2",
+    "+",
+    "+",
+    "+",
+    "3",
+    "1",
+    "11.503"
+   ],
+   [
+    "Slots",
+    "First",
+    "3",
+    "+",
+    "+",
+    "+",
+    "5",
+    "1",
+    "2.768"
+   ],
+   [
+    "Slots",
+    "12",
+    "All",
+    "+",
+    "+",
+    "+",
+    "1",
+    "1",
+    "0.344"
+   ],
+   [
+    "Slots",
+    "14",
+    "All",
+    "Root",
+    "Root",
+    "−",
+    "1",
+    "0",
+    "−19.444"
+   ],
+   [
+    "Tied",
+    "First",
+    "All",
+    "+",
+    "+",
+    "+",
+    "7",
+    "1",
+    "6.537"
+   ],
+   [
+    "Tied",
+    "First",
+    "1",
+    "+",
+    "+",
+    "+",
+    "5",
+    "1",
+    "3.238"
+   ],
+   [
+    "Tied",
+    "First",
+    "2",
+    "+",
+    "+",
+    "+",
+    "5",
+    "1",
+    "11.173"
+   ],
+   [
+    "Tied",
+    "First",
+    "3",
+    "+",
+    "+",
+    "+",
+    "4",
+    "1",
+    "5.200"
+   ],
+   [
+    "Tied",
+    "12",
+    "All",
+    "Root",
+    "Root",
+    "+",
+    "1",
+    "1",
+    "9.527"
+   ],
+   [
+    "Tied",
+    "14",
+    "All",
+    "+",
+    "Root",
+    "−",
+    "1",
+    "1",
+    "−2.153"
+   ]
+  ],
+  "pad": 2.45,
+  "size": 9.52,
+  "fill": [
+   7
+  ],
+  "rules": [
+   5,
+   7,
+   11
+  ],
+  "align": "lcccccrrr"
+ },
+ "proofcheck": {
+  "number": 37,
+  "title": "Certified decision checks at all requested short histories.",
+  "heads": [
+   "Group",
+   "Cell",
+   "Test",
+   "Runs",
+   "Decisions",
+   "Ties",
+   "Slack",
+   "Width"
+  ],
+  "cols": [
+   0.72,
+   0.57,
+   0.77,
+   0.6,
+   0.95,
+   0.65,
+   1.08,
+   0.65
+  ],
+  "grid": true,
+  "note": "A run covers 36 types. First uses starts 101–112, Second uses 201–236. Slack gives a lower bound on minimum distance from the threshold in units of 10 to the power −15. Width bounds site interval widths at comparisons in units of 10 to the power −21.",
+  "data": [
+   [
+    "First",
+    "Slots",
+    "Size",
+    "228",
+    "24,624",
+    "253",
+    "999,999,999",
+    "1"
+   ],
+   [
+    "First",
+    "Slots",
+    "Tick",
+    "552",
+    "59,616",
+    "166",
+    "999,999,999",
+    "1"
+   ],
+   [
+    "First",
+    "Tied",
+    "Size",
+    "228",
+    "24,624",
+    "1,071",
+    "204,824,372",
+    "1"
+   ],
+   [
+    "First",
+    "Tied",
+    "Tick",
+    "576",
+    "62,208",
+    "552",
+    "999,999,999",
+    "1"
+   ],
+   [
+    "Second",
+    "Slots",
+    "Size",
+    "684",
+    "73,872",
+    "925",
+    "999,999,999",
+    "1"
+   ],
+   [
+    "Second",
+    "Slots",
+    "Tick",
+    "2,568",
+    "277,344",
+    "1,623",
+    "237,327,051",
+    "1"
+   ],
+   [
+    "Second",
+    "Slots",
+    "Strength",
+    "1,177",
+    "127,116",
+    "342",
+    "999,999,999",
+    "1"
+   ],
+   [
+    "Second",
+    "Tied",
+    "Size",
+    "684",
+    "73,872",
+    "4,398",
+    "27,462,744",
+    "1"
+   ],
+   [
+    "Second",
+    "Tied",
+    "Tick",
+    "2,544",
+    "274,752",
+    "13,474",
+    "2,144,294",
+    "1"
+   ],
+   [
+    "Second",
+    "Tied",
+    "Strength",
+    "1,166",
+    "125,928",
+    "5,860",
+    "27,462,744",
+    "1"
+   ]
+  ],
+  "pad": 3.2,
+  "size": 9.29,
+  "rules": [
+   3,
+   5,
+   8
+  ],
+  "align": "lllrrrrr"
+ }
+}

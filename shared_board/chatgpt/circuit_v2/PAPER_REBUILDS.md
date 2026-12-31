@@ -4,6 +4,55 @@
 
 Separate records for new clean checks. Times are elapsed seconds measured locally with other work on the same host. An exact same-stack reproduction checks the steps that led to the tables. It adds no new training condition, data source, random seed or outside reviewer. The revision pin matters. The publicly available branch head can contain later studies and scripts. Keep LF file endings. To perform an independent reconstruction, use a fresh directory. Never load a checkpoint from another party.
 
+## Export a self-contained verification package
+
+Use [paper_rebuild.py](paper_rebuild.py) from shared_board/chatgpt/circuit_v2 in a **full clone** of the research branch. Select one evidence set or all. This tool adds the exact verification scripts and the reference display values to the earlier source-only export. It obtains the measurements from pinned Git blobs. [Source identities](metrics/paper_materials_001.csv) and [driver and display checksums](metrics/paper_replay_001.csv) have separate inventories. No journal files, personal inputs, weights, compiler or packages are downloaded. Exporting runs no training or verifier.
+
+Use an absolute path NEW outside Git that does not yet exist. The first two commands just test the exporter and check the available evidence. The example exports the original exception study O. After export, run the remaining commands **from NEW/O**. Source checks require only Python, including after disconnecting from the network.
+
+~~~text
+python -I -B test_paper_rebuild.py
+python -I -B paper_rebuild.py all
+python -I -B paper_rebuild.py O --export NEW
+
+python -I -B verify.py source
+python -I -B verify.py brief
+python -I -B verify.py check
+~~~
+
+* Select A, B, C, D, E, F, GH, I, M, N, O, P, Q, S or T instead of O. The two letter code GH denotes a shared experiment. M supersedes I. N extends E. K and L reuse B and A. Use all to prepare every folder at once. An interrupted export is incomplete. A fresh export needs a new name.
+* Each package contains source_manifest.json, study, verify.py and the reference data under manuscript. The last directory holds the comparison targets for tables and plots. Numerical agreement can be checked without the paper PDF. See the individual scripts in [paper_replay](paper_replay) and the pinned reports in study. Use the exported verifier, not the unassembled copy from this tree.
+* Every verifier accepts source and check. T uses geometry in place of brief. The modes are study-specific. Use the verifier's --help and inspect its commands before a long job. A successful source check establishes byte identity only. Some brief modes run extensive calculations.
+* CPython 3.13.14 with assertions enabled was used on Windows x64. NumPy 2.5.5 and PyTorch 2.14.1 on CPU are needed for some paths. The reader and some optional checks use an environment containing tokenizers 0.23.3. Keep the original precision. The single-thread settings and model-specific clocks matter for the training runs. On systems with different numerical kernels, retain divergent outcomes separately.
+* A, B, GH, O and Q have an all mode requiring WORK, a separate private scratch path outside Git. Give each its **own fresh directory**. Use more than 17 GiB free in addition to the working space. Verify only trusted checkpoints generated locally. P has recounts and component checks but no 52M parent retraining. The other proof sets use all without WORK. Training runs take hours.
+* A first export of these 15 packages yielded **2,537 files and 243,347,186 bytes**, with 2,491 source memberships, 15 manifests, 15 drivers and 16 display inputs. Every file matched the study distribution byte for byte. The source checks passed for all 15. Three exporter tests include refusal to overwrite and rejection of altered inputs. These are integrity checks, separate from the following results.
+
+## Other completed checks on the pinned sources
+
+| Set | Operation | Tests | Seconds | Scope |
+|---|---|---:|---:|---|
+| C | all | 15 | 160.81 | Slice containment, finite cases and displays |
+| D | all | 59 | 788.83 | Product and slice bounds |
+| E | all | 31 | 751.43 | Threshold and mass comparisons |
+| F | all | 33 | 609.34 | Noisy communication calculations |
+| GH | all WORK | 158 | 33,180.41 | Training, finite searches, score recount and certificates |
+| I | all | 69 | 1,379.88 | Original anonymous exchange tests |
+| M | all | 85 | 1,964.95 | Revised anonymous exchange, including reused tests |
+| N | all | 25 | 2,254.24 | Entropy between powers |
+| P | check | 19 | 66.48 | Standard-library recount |
+| P | all | 43 | 93.90 | Recount plus component checks and display data |
+| S | all | 12 | 544.27 | Recomputed certificates and verifier |
+
+These times come from the individual successful verification commands, with shared inputs and some reused tests. They should not be added to estimate total experiment cost or independent evidence. The proof checks verify finite computations. They do not check every implication of a paper. P's first extended attempt stopped at a missing tokenizers import. The all result uses the environment with that dependency. The standard-library check is independent of it.
+
+For GH, use the GH directory and run the following once with a new local WORK.
+
+~~~text
+python -I -B -u verify.py all WORK
+~~~
+
+The replay includes the earlier and additional fits, finite checks and the later TURNWIRE comparisons. It reproduced the negative conclusion of the final test of correct decisions at every site over the full measured domain. Completing the rebuild leaves that failure intact. The stopped and partial searches remain documented in the study.
+
 ## B. State recombination
 
 The 30–31 December 2026 UTC repeat began from set B at [Archive 244](https://github.com/Bosonoo/hybrid-circuit-ai/commit/81813b65bca16b6866edeaa35fd45d8be09e0617) exported using [Archive 309](https://github.com/Bosonoo/hybrid-circuit-ai/commit/b4a51674da1bd0b545afcd2f7376f7f6292b1127). The set has 353 source files with manifest SHA-256 `3e968477cf44f20480f44d38657dd9631d439d1add393900c576fed775fdef58`. This is a further repeat after the pre-release rebuild. The expectation of exact fits and matching evaluation data, excluding times, was recorded locally before starting. The new check did not change any threshold in [FACTORTABLE](FACTORTABLE.md).

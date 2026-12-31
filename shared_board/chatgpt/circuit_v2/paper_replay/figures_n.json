@@ -1,0 +1,560 @@
+{
+  "families": {
+    "number": 1,
+    "title": "Binary constructions. All have $b$ further free sites.",
+    "heads": [
+      "Row",
+      "Costs on the remaining sites",
+      "Selection rule",
+      "Passes per free assignment"
+    ],
+    "cols": [
+      0.52,
+      2.2,
+      2.52,
+      1.46
+    ],
+    "align": "cllr",
+    "data": [
+      [
+        "1",
+        "All costs one",
+        "Use $b=r$",
+        "1"
+      ],
+      [
+        "2",
+        "$a$ of 1/2, rest one",
+        "$a=min(h,Q−1)$",
+        "$1+a$"
+      ],
+      [
+        "3",
+        "$a$ of 1/3, $z$ of 2/3, rest one",
+        "Largest $a≤h$ with $L_{2}(a)≤Q$. Set $z=min(h−a,Q−L_{2}(a))$.",
+        "$L_{2}(a)+z$"
+      ]
+    ],
+    "fill": [
+      3
+    ],
+    "pad": 4
+  },
+  "tietwo": {
+    "number": 1,
+    "height": 107,
+    "caption": "Four independent bits at common probability $p$ of one. Horizontal axes show $p$. The filled point at $p=1/4$ counts all ties. The value on the right there is $256/27$.",
+    "series": [
+      [
+        "0.14",
+        "5.0523523174"
+      ],
+      [
+        "0.15",
+        "5.4240151904"
+      ],
+      [
+        "0.16",
+        "5.8047672384"
+      ],
+      [
+        "0.17",
+        "6.1937755989"
+      ],
+      [
+        "0.18",
+        "6.5901357470"
+      ],
+      [
+        "0.19",
+        "6.9928755951"
+      ],
+      [
+        "0.20",
+        "7.4009597974"
+      ],
+      [
+        "0.21",
+        "7.8132943170"
+      ],
+      [
+        "0.22",
+        "8.2287312872"
+      ],
+      [
+        "0.23",
+        "8.6460741808"
+      ],
+      [
+        "0.24",
+        "9.0640832861"
+      ],
+      [
+        "0.25",
+        "9.4814814815"
+      ],
+      [
+        "0.26",
+        "9.8969602895"
+      ],
+      [
+        "0.27",
+        "10.3091861863"
+      ],
+      [
+        "0.28",
+        "10.7168071392"
+      ],
+      [
+        "0.29",
+        "11.1184593368"
+      ],
+      [
+        "0.30",
+        "11.5127740772"
+      ],
+      [
+        "0.31",
+        "11.8983847749"
+      ],
+      [
+        "0.32",
+        "12.2739340437"
+      ],
+      [
+        "0.33",
+        "12.6380808139"
+      ],
+      [
+        "0.34",
+        "12.9895074395"
+      ],
+      [
+        "0.35",
+        "13.3269267489"
+      ],
+      [
+        "0.36",
+        "13.6490889959"
+      ]
+    ]
+  },
+  "plaw": {
+    "number": 2,
+    "height": 108,
+    "caption": "Limiting mass at each integer displacement $N−k$ for three values of $k$. Each panel has half its mass to the left of zero. Only the central range is shown.",
+    "series": [
+      [
+        "0.6931471806",
+        [
+          "0.5000000000",
+          "0.3465735903",
+          "0.1201132535",
+          "0.0277520543",
+          "0.0048090646",
+          "0.0006666779",
+          "0.0000770177",
+          "0.0000076264",
+          "0.0000006608"
+        ]
+      ],
+      [
+        "1.6783469900",
+        [
+          "0.1866823089",
+          "0.3133176911",
+          "0.2629279019",
+          "0.1470947509",
+          "0.0617190081",
+          "0.0207171823",
+          "0.0057951034",
+          "0.0013894563",
+          "0.0002914987"
+        ]
+      ],
+      [
+        "2.6740603137",
+        [
+          "0.0689716096",
+          "0.1844342441",
+          "0.2465941463",
+          "0.2198025401",
+          "0.1469413123",
+          "0.0785859863",
+          "0.0350239445",
+          "0.0133794486",
+          "0.0044721816"
+        ]
+      ]
+    ]
+  },
+  "costtypes": {
+    "number": 3,
+    "height": 115,
+    "caption": "Tight edges do not pass. Here $H$ stands for $H_{0}$ and the diagram shows the limiting proportion $K/H=3$. The pair types have the same status for $2H<K<3H$.",
+    "series": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1.5,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1.5,
+        1.5,
+        0
+      ]
+    ]
+  },
+  "phaseplot": {
+    "number": 4,
+    "height": 200,
+    "caption": "Leading winners under $M≥d^{2}$ in the $(t,u)$ square. Green denotes the face, blue the second family, orange the third. The open circle marks the worst leading coefficient. The right edge gives the limit from below before the next power.",
+    "series": [
+      "0.5573049591",
+      "0.8694974204",
+      "0.3121924613",
+      "0.9512015863",
+      "0.9960268347"
+    ]
+  },
+  "switchplot": {
+    "number": 5,
+    "height": 161,
+    "caption": "Crossing for $M=2^{j}−1$, with $(e/2)M$ subtracted. Each vertical bar joins the two consecutive integer lengths bracketing the crossing, after subtraction. The line is $j−1+C$ from (86).",
+    "series": [
+      [
+        5,
+        "-0.133368",
+        "0.866632",
+        "-0.343212"
+      ],
+      [
+        6,
+        "0.374122",
+        "1.374122",
+        "0.656788"
+      ],
+      [
+        7,
+        "1.389104",
+        "2.389104",
+        "1.656788"
+      ],
+      [
+        8,
+        "2.419067",
+        "3.419067",
+        "2.656788"
+      ],
+      [
+        9,
+        "3.478993",
+        "4.478993",
+        "3.656788"
+      ],
+      [
+        10,
+        "4.598845",
+        "5.598845",
+        "4.656788"
+      ],
+      [
+        11,
+        "4.838549",
+        "5.838549",
+        "5.656788"
+      ],
+      [
+        12,
+        "6.317956",
+        "7.317956",
+        "6.656788"
+      ],
+      [
+        13,
+        "7.276772",
+        "8.276772",
+        "7.656788"
+      ],
+      [
+        14,
+        "8.194402",
+        "9.194402",
+        "8.656788"
+      ],
+      [
+        15,
+        "9.029663",
+        "10.029663",
+        "9.656788"
+      ],
+      [
+        16,
+        "9.700186",
+        "10.700186",
+        "10.656788"
+      ],
+      [
+        17,
+        "11.041231",
+        "12.041231",
+        "11.656788"
+      ],
+      [
+        18,
+        "11.723321",
+        "12.723321",
+        "12.656788"
+      ],
+      [
+        19,
+        "13.087501",
+        "14.087501",
+        "13.656788"
+      ],
+      [
+        20,
+        "13.815862",
+        "14.815862",
+        "14.656788"
+      ]
+    ]
+  },
+  "switchcase": {
+    "number": 2,
+    "title": "Two choices at $M=255$. Rounded values of $exp H$ at the limit.",
+    "heads": [
+      "Length",
+      "Face, $b=7$",
+      "Halves, $b=0$",
+      "Larger"
+    ],
+    "cols": [
+      0.9,
+      1.6,
+      1.6,
+      1.1
+    ],
+    "align": "rrrl",
+    "data": [
+      [
+        "255",
+        "86,115.11",
+        "118,248.35",
+        "Halves"
+      ],
+      [
+        "349",
+        "118,821.49",
+        "118,946.30",
+        "Halves"
+      ],
+      [
+        "350",
+        "119,169.43",
+        "118,953.70",
+        "Face"
+      ],
+      [
+        "351",
+        "119,517.37",
+        "118,961.10",
+        "Face"
+      ]
+    ],
+    "pad": 4
+  },
+  "grids": {
+    "number": 3,
+    "title": "Binary costs in sixths with and without extra free coordinates.",
+    "heads": [
+      "Added",
+      "Cases",
+      "Below",
+      "Identical",
+      "Above",
+      "Unresolved"
+    ],
+    "cols": [
+      0.76,
+      1.04,
+      1.04,
+      1.04,
+      0.89,
+      1.1
+    ],
+    "align": "rrrrrr",
+    "data": [
+      [
+        "0",
+        "211,566",
+        "211,428",
+        "138",
+        "0",
+        "0"
+      ],
+      [
+        "100",
+        "211,566",
+        "211,430",
+        "136",
+        "0",
+        "0"
+      ]
+    ],
+    "pad": 4
+  },
+  "vertices": {
+    "number": 4,
+    "title": "Alternative histograms on the four values suggested by (69).",
+    "heads": [
+      "Comparison",
+      "Above",
+      "Below",
+      "Identical",
+      "Other ties",
+      "Any above"
+    ],
+    "cols": [
+      1.62,
+      0.83,
+      1,
+      0.94,
+      0.96,
+      1.11
+    ],
+    "align": "lrrrrr",
+    "data": [
+      [
+        "Separate minima",
+        "6,691",
+        "622,602",
+        "1,158",
+        "101",
+        "405"
+      ],
+      [
+        "Common tilt",
+        "7,936",
+        "620,836",
+        "1,158",
+        "622",
+        "411"
+      ]
+    ],
+    "pad": 4,
+    "note": "The first four counts are histograms. The final count is of $(h,Q)$ instances with at least one strict excess. Each row covers 630,552 comparisons at 1,158 instances."
+  },
+  "sizes": {
+    "number": 5,
+    "title": "Boxes with fixed or capped volume.",
+    "heads": [
+      "$q$",
+      "Histograms",
+      "Caps",
+      "Smaller wins",
+      "Exact wins",
+      "Replacements"
+    ],
+    "cols": [
+      0.4,
+      1.19,
+      0.87,
+      1.26,
+      1.03,
+      1.28
+    ],
+    "align": "crrrrr",
+    "data": [
+      [
+        "3",
+        "7,443",
+        "7,443",
+        "3,557",
+        "3,886",
+        "0"
+      ],
+      [
+        "4",
+        "72,666",
+        "14,072",
+        "6,580",
+        "7,492",
+        "58,594"
+      ],
+      [
+        "5",
+        "572,039",
+        "136,628",
+        "118,978",
+        "17,650",
+        "435,411"
+      ]
+    ],
+    "pad": 4,
+    "note": "The last column counts strict improvements for $(2,2)$ to $(1,4)$, holding the rest of the factors fixed. Every tested replacement improved the value."
+  },
+  "prism": {
+    "number": 6,
+    "title": "Comparing all eligible arrays on a cost mesh with the best permitted box.",
+    "heads": [
+      "$q$",
+      "$D$",
+      "Lengths",
+      "Generated",
+      "Eligible",
+      "Identical",
+      "Below"
+    ],
+    "cols": [
+      0.4,
+      0.4,
+      0.9,
+      1.12,
+      1,
+      1,
+      1.02
+    ],
+    "align": "cccrrrr",
+    "data": [
+      [
+        "3",
+        "3",
+        "4–10",
+        "184,470",
+        "170,766",
+        "159",
+        "170,607"
+      ],
+      [
+        "4",
+        "2",
+        "4–9",
+        "92,092",
+        "80,409",
+        "177",
+        "80,232"
+      ],
+      [
+        "5",
+        "2",
+        "4–6",
+        "53,448",
+        "29,461",
+        "84",
+        "29,377"
+      ]
+    ],
+    "pad": 4
+  }
+}

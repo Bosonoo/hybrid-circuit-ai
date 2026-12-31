@@ -4,6 +4,8 @@ A learned hand runs on the released 5M CFB. This is a simulator research project
 
 ## Start here
 
+* **31 December.** [What could be original?](PAPER_CLAIMS.md) Compare each proposed result with close precedents. [Rebuild the studies](PAPER_REBUILDS.md) from exact public source revisions, measurements and display inputs. [A new test](RULEPATCHR.md) asks which exceptional answers survive every choice of source states. [The one-input shortcut](BICOLOR.md) limits what such recovery can establish.
+
 * **30 December.** [Research materials for independent review](PAPER_STUDIES.md) link the [archive scope](PAPER_SCOPE.md), the [new reader results](SOURCEHULL.md#results-and-replay) and the [state exchange study](FACTORTABLE.md). Includes synthetic inputs, offline checks, controls and failed predictions.
 
 * **29 December.** [Which instruction should the companion follow?](REASONING_29.md) Compare quoted requests, actual speech after another turn, story learning and delivery. Includes an offline viewer for the four-way decisions.

@@ -1,0 +1,982 @@
+{
+ "limits": {
+  "number": 1,
+  "title": "What a limit on the qualifying count implies for twelve independent bits.",
+  "heads": [
+   "j",
+   "Count cap",
+   "Factor",
+   "Sup. exp H",
+   "Entropy, bits",
+   "Deficit, bits"
+  ],
+  "cols": [
+   0.44,
+   1,
+   1.08,
+   1.2,
+   1.25,
+   1.2
+  ],
+  "data": [
+   [
+    "0",
+    "4,096",
+    "1.0000",
+    "4,096.000",
+    "12.0000",
+    "0.0000"
+   ],
+   [
+    "1",
+    "2,048",
+    "2.0000",
+    "4,096.000",
+    "12.0000",
+    "0.0000"
+   ],
+   [
+    "2",
+    "1,024",
+    "4.0000",
+    "4,096.000",
+    "12.0000",
+    "0.0000"
+   ],
+   [
+    "3",
+    "512",
+    "6.7500",
+    "3,456.000",
+    "11.7549",
+    "0.2451"
+   ],
+   [
+    "4",
+    "256",
+    "9.4815",
+    "2,427.259",
+    "11.2451",
+    "0.7549"
+   ],
+   [
+    "6",
+    "64",
+    "14.9299",
+    "955.515",
+    "9.9001",
+    "2.0999"
+   ],
+   [
+    "8",
+    "16",
+    "20.3720",
+    "325.952",
+    "8.3485",
+    "3.6515"
+   ],
+   [
+    "12",
+    "1",
+    "31.2504",
+    "31.250",
+    "4.9658",
+    "7.0342"
+   ]
+  ],
+  "note": "Entropy is displayed in bits on this page. The deficit is the distance from twelve bits at the supremum. Factors use unrounded values. Only the unrestricted maximum is attained.",
+  "grid": true,
+  "fill": [
+   4,
+   8
+  ]
+ },
+ "cost": {
+  "number": 2,
+  "title": "Loss factors and relative entropy at the sharp binary limits.",
+  "heads": [
+   "j",
+   "Factor",
+   "Cost",
+   "Ratio at 1,000",
+   "Factor per nat"
+  ],
+  "cols": [
+   0.72,
+   1,
+   1,
+   1.46,
+   1.35
+  ],
+  "data": [
+   [
+    "2",
+    "4.000",
+    "0.0000",
+    "679.23",
+    "—"
+   ],
+   [
+    "3",
+    "6.750",
+    "0.1699",
+    "402.51",
+    "39.7295"
+   ],
+   [
+    "4",
+    "9.481",
+    "0.5232",
+    "286.55",
+    "18.1204"
+   ],
+   [
+    "6",
+    "14.930",
+    "1.4555",
+    "181.98",
+    "10.2575"
+   ],
+   [
+    "8",
+    "20.372",
+    "2.5310",
+    "133.37",
+    "8.0489"
+   ],
+   [
+    "12",
+    "31.250",
+    "4.8757",
+    "86.94",
+    "6.4094"
+   ],
+   [
+    "20",
+    "53.001",
+    "9.8926",
+    "51.26",
+    "5.3576"
+   ],
+   [
+    "50",
+    "134.553",
+    "29.7554",
+    "20.19",
+    "4.5220"
+   ],
+   [
+    "100",
+    "270.468",
+    "63.7146",
+    "10.05",
+    "4.2450"
+   ],
+   [
+    "1,000",
+    "2,716.923",
+    "685.2399",
+    "1.00",
+    "3.9649"
+   ]
+  ],
+  "note": "Cost is the infimum in nats. The fourth column divides the unrestricted factor for 1,000 bits by the second column. A dash marks division by zero.",
+  "grid": true,
+  "fill": [
+   6,
+   10
+  ]
+ },
+ "grids": {
+  "number": 3,
+  "title": "Excluding each supported level in turn, from the lowest through the penultimate.",
+  "heads": [
+   "Panel",
+   "Lists",
+   "Cuts",
+   "Other d",
+   "At zero",
+   "Interior",
+   "Strict"
+  ],
+  "cols": [
+   1.18,
+   0.83,
+   1,
+   1,
+   1,
+   1,
+   1.1
+  ],
+  "data": [
+   [
+    "Bit, fair",
+    "6,171",
+    "112,410",
+    "97,425",
+    "60,658",
+    "220",
+    "51,532"
+   ],
+   [
+    "Bit, mixed",
+    "4,995",
+    "50,302",
+    "49,817",
+    "35,812",
+    "12",
+    "14,478"
+   ],
+   [
+    "Uniform",
+    "7,639",
+    "46,276",
+    "44,288",
+    "25,399",
+    "132",
+    "20,745"
+   ],
+   [
+    "Unequal",
+    "2,730",
+    "15,792",
+    "15,632",
+    "7,437",
+    "21",
+    "8,334"
+   ],
+   [
+    "All",
+    "21,535",
+    "224,780",
+    "207,162",
+    "129,306",
+    "385",
+    "95,089"
+   ]
+  ],
+  "note": "Other d counts nonintegers. The last three columns partition the cuts into equality with the zero-tilt bound, equality above the transition, and strict inequality. Repeated supports are included.",
+  "grid": true,
+  "size": 9.52,
+  "bold": [
+   5
+  ],
+  "fill": [
+   5
+  ],
+  "rules": [
+   5
+  ]
+ },
+ "fixtable": {
+  "number": 4,
+  "title": "Checks before optimizing over the tilt.",
+  "heads": [
+   "Panel",
+   "Checks",
+   "Full",
+   "Other ties",
+   "Strict"
+  ],
+  "cols": [
+   1.35,
+   1,
+   1,
+   1,
+   1
+  ],
+  "data": [
+   [
+    "Bit, fair",
+    "449,640",
+    "12,342",
+    "616",
+    "436,682"
+   ],
+   [
+    "Bit, mixed",
+    "201,208",
+    "9,990",
+    "30",
+    "191,188"
+   ],
+   [
+    "Uniform",
+    "185,104",
+    "15,278",
+    "360",
+    "169,466"
+   ],
+   [
+    "Unequal",
+    "63,168",
+    "5,460",
+    "48",
+    "57,660"
+   ],
+   [
+    "All",
+    "899,120",
+    "43,070",
+    "1,054",
+    "854,996"
+   ]
+  ],
+  "note": "Every optimized cut in Table 3 contributes four fixed-tilt comparisons. Full means every word passes. The inclusive test at the lowest level is always full.",
+  "grid": true,
+  "bold": [
+   5
+  ],
+  "fill": [
+   5
+  ],
+  "rules": [
+   5
+  ]
+ },
+ "slack": {
+  "number": 5,
+  "title": "Split tests. Each line contains 8,100 formal tuples.",
+  "heads": [
+   "Q",
+   "Fail R",
+   "Fail H",
+   "Deriv.",
+   "Min R, low",
+   "Min R, high"
+  ],
+  "cols": [
+   0.98,
+   0.83,
+   0.8,
+   0.87,
+   1.46,
+   1.46
+  ],
+  "data": [
+   [
+    "3/2",
+    "0",
+    "0",
+    "375",
+    "3,670",
+    "3,671"
+   ],
+   [
+    "2",
+    "0",
+    "0",
+    "735",
+    "8,684",
+    "8,685"
+   ],
+   [
+    "3",
+    "0",
+    "0",
+    "1,170",
+    "16,178",
+    "16,179"
+   ],
+   [
+    "4",
+    "0",
+    "0",
+    "1,545",
+    "20,885",
+    "20,886"
+   ],
+   [
+    "8",
+    "0",
+    "0",
+    "2,145",
+    "28,878",
+    "28,879"
+   ],
+   [
+    "16",
+    "0",
+    "0",
+    "2,655",
+    "32,703",
+    "32,704"
+   ],
+   [
+    "33",
+    "0",
+    "0",
+    "3,000",
+    "14,693",
+    "14,694"
+   ],
+   [
+    "34",
+    "0",
+    "0",
+    "3,000",
+    "8,330",
+    "8,331"
+   ],
+   [
+    "64",
+    "129",
+    "0",
+    "3,120",
+    "-4,976,299",
+    "-4,976,298"
+   ],
+   [
+    "100",
+    "245",
+    "0",
+    "3,120",
+    "-25,075,823",
+    "-25,075,822"
+   ],
+   [
+    "1000",
+    "729",
+    "0",
+    "3,120",
+    "-684,593,513",
+    "-684,593,512"
+   ],
+   [
+    "1000000",
+    "1,124",
+    "0",
+    "3,120",
+    "-9,470,627,852",
+    "-9,470,627,851"
+   ]
+  ],
+  "note": "R is the reduced expression without the concavity term and H retains part of the Jensen gap. Deriv. counts applications of the derivative test. The minimum of R is bracketed in billionths.",
+  "grid": true,
+  "size": 9.5,
+  "fill": [
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "ranked": {
+  "number": 6,
+  "title": "Products with local probabilities in eighths.",
+  "heads": [
+   "Alphabet",
+   "Lists",
+   "Zeroes",
+   "Tied",
+   "Other d",
+   "Equal",
+   "Strict"
+  ],
+  "cols": [
+   1.17,
+   1,
+   1,
+   0.8,
+   1.04,
+   0.8,
+   0.88
+  ],
+  "data": [
+   [
+    "q = 2",
+    "3,002",
+    "2,002",
+    "111",
+    "1,490",
+    "10",
+    "2,992"
+   ],
+   [
+    "q = 3",
+    "8,007",
+    "7,546",
+    "100",
+    "7,288",
+    "0",
+    "8,007"
+   ],
+   [
+    "q = 4",
+    "3,875",
+    "3,750",
+    "60",
+    "2,963",
+    "4",
+    "3,871"
+   ],
+   [
+    "Ref. 1",
+    "1,000",
+    "875",
+    "16",
+    "878",
+    "0",
+    "1,000"
+   ],
+   [
+    "Ref. 5",
+    "1,000",
+    "875",
+    "23",
+    "923",
+    "4",
+    "996"
+   ]
+  ],
+  "note": "Zeroes and Tied count lists with at least one null symbol and with at least one word exactly on the boundary. Equal and Strict partition the comparisons at the upper bound. Ref. 1 and Ref. 5 use the indicated first weight of the three-letter reference in eighths.",
+  "grid": true,
+  "rules": [
+   4
+  ]
+ },
+ "caps": {
+  "number": 7,
+  "title": "Highest entropy among the tested probability lists under selected count caps.",
+  "heads": [
+   "q",
+   "n",
+   "j",
+   "Cap",
+   "M",
+   "Best H",
+   "Limit",
+   "Sites"
+  ],
+  "cols": [
+   0.39,
+   0.45,
+   0.45,
+   0.68,
+   0.61,
+   1.04,
+   1.04,
+   1.6
+  ],
+  "data": [
+   [
+    "2",
+    "10",
+    "1",
+    "512",
+    "512",
+    "6.89989",
+    "6.93147",
+    "s0000000001"
+   ],
+   [
+    "2",
+    "10",
+    "2",
+    "256",
+    "256",
+    "6.86830",
+    "6.93147",
+    "s0000000011"
+   ],
+   [
+    "2",
+    "10",
+    "3",
+    "128",
+    "128",
+    "6.53904",
+    "6.76157",
+    "s0000000222"
+   ],
+   [
+    "2",
+    "10",
+    "10",
+    "1",
+    "1",
+    "2.63739",
+    "3.25083",
+    "s3333333444"
+   ],
+   [
+    "3",
+    "6",
+    "1",
+    "243",
+    "224",
+    "6.38529",
+    "6.59167",
+    "s000002"
+   ],
+   [
+    "3",
+    "6",
+    "2",
+    "81",
+    "78",
+    "5.80341",
+    "6.47389",
+    "s011117"
+   ],
+   [
+    "3",
+    "6",
+    "3",
+    "27",
+    "27",
+    "5.45345",
+    "5.89853",
+    "s000666"
+   ],
+   [
+    "3",
+    "6",
+    "6",
+    "1",
+    "1",
+    "2.61947",
+    "3.39651",
+    "s688888"
+   ],
+   [
+    "4",
+    "4",
+    "1",
+    "64",
+    "64",
+    "5.47977",
+    "5.54518",
+    "s0001"
+   ],
+   [
+    "4",
+    "4",
+    "2",
+    "16",
+    "16",
+    "4.91967",
+    "5.25750",
+    "s0088"
+   ],
+   [
+    "4",
+    "4",
+    "3",
+    "4",
+    "4",
+    "3.93108",
+    "4.39445",
+    "s08bb"
+   ],
+   [
+    "4",
+    "4",
+    "4",
+    "1",
+    "1",
+    "2.58364",
+    "3.34795",
+    "sbbbd"
+   ]
+  ],
+  "note": "Entropies are in nats. Limit is the analytic supremum with arbitrary letter probabilities. The final column identifies one maximizer on the finite grid, with its sites in sorted order.",
+  "grid": true,
+  "rules": [
+   5,
+   9
+  ],
+  "size": 9.8
+ },
+ "approach": {
+  "number": 8,
+  "title": "Convergence of the divergence in the sharpness construction.",
+  "heads": [
+   "Q",
+   "j",
+   "Infimum",
+   "δ = 0.01",
+   "δ = 0.0001",
+   "δ = 0.000001"
+  ],
+  "cols": [
+   0.75,
+   0.81,
+   1.2,
+   1,
+   1.23,
+   1.43
+  ],
+  "data": [
+   [
+    "3/2",
+    "3",
+    "0.0000",
+    "7.51e−5",
+    "7.50e−9",
+    "7.50e−13"
+   ],
+   [
+    "3/2",
+    "4",
+    "0.0657",
+    "4.12e−3",
+    "4.06e−5",
+    "4.05e−7"
+   ],
+   [
+    "2",
+    "2",
+    "0.0000",
+    "1.00e−4",
+    "1.00e−8",
+    "1.00e−12"
+   ],
+   [
+    "2",
+    "3",
+    "0.1699",
+    "7.01e−3",
+    "6.93e−5",
+    "6.93e−7"
+   ],
+   [
+    "5/2",
+    "4",
+    "1.0104",
+    "1.51e−2",
+    "1.50e−4",
+    "1.50e−6"
+   ],
+   [
+    "3",
+    "12",
+    "9.0482",
+    "3.10e−2",
+    "3.09e−4",
+    "3.09e−6"
+   ],
+   [
+    "4",
+    "100",
+    "131.9307",
+    "5.70e−2",
+    "5.69e−4",
+    "5.69e−6"
+   ],
+   [
+    "16",
+    "12",
+    "27.1210",
+    "5.11e−2",
+    "5.11e−4",
+    "5.11e−6"
+   ],
+   [
+    "256",
+    "1,000",
+    "5,531.7289",
+    "1.25e−1",
+    "1.24e−3",
+    "1.24e−5"
+   ]
+  ],
+  "note": "The last three columns show the excess relative entropy in nats above the infimum. A display of the form 7.51e−5 means 7.51 times ten to the power minus five. All signs were checked before rounding.",
+  "grid": true,
+  "size": 9.45
+ },
+ "disprove": {
+  "number": 9,
+  "title": "Doubling one word in a uniform binary law.",
+  "heads": [
+   "Bits",
+   "Entropy",
+   "Product limit",
+   "Violation",
+   "To uniform"
+  ],
+  "cols": [
+   0.61,
+   1,
+   1.33,
+   1,
+   1.3
+  ],
+  "data": [
+   [
+    "3",
+    "2.04319",
+    "1.90954",
+    "0.13365",
+    "0.0362497"
+   ],
+   [
+    "4",
+    "2.75167",
+    "2.24934",
+    "0.50233",
+    "0.0209221"
+   ],
+   [
+    "5",
+    "3.45450",
+    "2.50201",
+    "0.95249",
+    "0.0112373"
+   ],
+   [
+    "6",
+    "4.15306",
+    "2.70337",
+    "1.44969",
+    "0.0058234"
+   ],
+   [
+    "8",
+    "5.54368",
+    "3.01416",
+    "2.52952",
+    "0.0014955"
+   ],
+   [
+    "12",
+    "8.31767",
+    "3.44203",
+    "4.87564",
+    "0.0000943"
+   ]
+  ],
+  "note": "In every row exactly one word qualifies. Violation is entropy minus the product ceiling in nats. To uniform is relative entropy from this source to the uniform law.",
+  "grid": true
+ },
+ "meanstep": {
+  "number": 1,
+  "height": 155,
+  "caption": "Four bits with a common chance of a one. The entries give the log probability of one word minus the mean log probability, in nats. All words in an included column qualify. At 0.250 the first layer of four neighbors crosses to equality.",
+  "rows": [
+   {
+    "k": 249,
+    "logs": [
+     "1.099537",
+     "−0.004416",
+     "−1.108369",
+     "−2.212321",
+     "−3.316274"
+    ],
+    "passing": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "size": 1
+   },
+   {
+    "k": 250,
+    "logs": [
+     "1.098612",
+     "0.000000",
+     "−1.098612",
+     "−2.197225",
+     "−3.295837"
+    ],
+    "passing": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "size": 5
+   }
+  ]
+ },
+ "factorsplit": {
+  "number": 2,
+  "height": 164,
+  "caption": "Splitting a site into its best letter and the rest. The branch share changes twice, first on restricting to the event and then on reweighting. A third comparison uses the tilted law without restriction."
+ },
+ "interpline": {
+  "number": 3,
+  "height": 166,
+  "caption": "Two reductions in the hard case. At fixed split data increase the alphabet parameter. For its derivative, decrease a different parameter to the smallest feasible value. The last step checks two formal points of an affine function. The diagram shows the order of argument."
+ },
+ "ratios": {
+  "number": 4,
+  "height": 168,
+  "caption": "The reduction relative to a bound using all 1,000 bits, with factors calculated at the same probability cap. Each point is the fourth column of Table 2. Both scales are logarithmic.",
+  "rows": [
+   [
+    "2",
+    "4.000",
+    "0.0000",
+    "679.23",
+    "—"
+   ],
+   [
+    "3",
+    "6.750",
+    "0.1699",
+    "402.51",
+    "39.7295"
+   ],
+   [
+    "4",
+    "9.481",
+    "0.5232",
+    "286.55",
+    "18.1204"
+   ],
+   [
+    "6",
+    "14.930",
+    "1.4555",
+    "181.98",
+    "10.2575"
+   ],
+   [
+    "8",
+    "20.372",
+    "2.5310",
+    "133.37",
+    "8.0489"
+   ],
+   [
+    "12",
+    "31.250",
+    "4.8757",
+    "86.94",
+    "6.4094"
+   ],
+   [
+    "20",
+    "53.001",
+    "9.8926",
+    "51.26",
+    "5.3576"
+   ],
+   [
+    "50",
+    "134.553",
+    "29.7554",
+    "20.19",
+    "4.5220"
+   ],
+   [
+    "100",
+    "270.468",
+    "63.7146",
+    "10.05",
+    "4.2450"
+   ],
+   [
+    "1,000",
+    "2,716.923",
+    "685.2399",
+    "1.00",
+    "3.9649"
+   ]
+  ]
+ }
+}

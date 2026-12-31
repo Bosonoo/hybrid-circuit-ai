@@ -1,4 +1,5 @@
 path,bytes,git_blob
+metrics/sayso_pairs_041.csv,19480,c4adad650d55b86266e954f27a02c7960c38823e
 metrics/sayso_pairs_042.csv,21113,2534e8ceb3bd4343646266760d17952013152a95
 metrics/sayso_pairs_043.csv,22415,ba2ca3dfdc53fabbc7e070bf6ff548496dbf87fd
 metrics/sayso_pairs_044.csv,20419,d60cef207f179b8499c9b8665430543167a67c97
@@ -4998,4 +4999,3 @@ metrics/titlepage_runs_01.csv,6878,84ed6a4e5f02372beb6e07bf46ed8bae88df339b
 metrics/titlepage_sheets_01.csv,55088,97c892d107ca2ec60b1d07c8ef4f8d9cf7d33bc0
 metrics/titlepage_test_01.csv,6257,76df1c5b2165a2a67682a6f9c9e4ed9e2cc802dc
 metrics/titlepage_totals_01.csv,63238,357ebacfc3a763fc591a394d5e77257bec4f9947
-metrics/titlepage_totals_02.csv,46392,2a337d7d53c3a9ecc6e34e9a9ebefd73cdb10a4f

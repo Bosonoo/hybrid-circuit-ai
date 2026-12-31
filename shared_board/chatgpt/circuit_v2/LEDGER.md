@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCORECONE • Integer certificates and independent geometry tests
+
+[Reproduction instructions](SCORECONE_CHECKS.md). The two-dimensional depth calculation agrees with a different solver enumerating all subsets on 120 small random instances and the targeted geometric cases, including exact ties, thin intervals and four-way contradictions. Eight geometry and four input and counting tests passed. No measurements of trained choices with free gains yet. Earlier fixed-gain results and tests are unchanged.
+
 ## 2026-12-31 UTC • SCORECONE • Fix the gain comparison before optimizing it
 
 [Secondary question and counting rules](SCORECONE.md). The fixed unit-gain extrapolation missed 354 of 754 successful double interventions in the larger Vary comparison. This next diagnostic gives the alternative much more freedom. How many of those successes can any three real weights on the original and two single interventions preserve, sharing them across the six answers and across a panel? Include a separate-weight upper bound per pair and per question, score differences beyond the two named rivals, all earlier fits and the unsuccessful controls. This uses observed outcomes, so it is no new held test. One local CPU thread. Four hours and 400 MiB maximum within the usual storage safeguard. No training, deployment or paid cost. No gain results at this entry.

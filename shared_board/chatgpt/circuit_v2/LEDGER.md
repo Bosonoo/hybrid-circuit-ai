@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • RULEPATCH • A guarantee about specific exceptions and a limit on held cells
+
+[Proof, commands, caveats and digests](RULEPATCH_AUDIT.md), [second optimizer](exception_sources.py), [four tests](test_exception_sources.py), [display checks](exception_tables.py). A separate branch search with augmenting paths reproduced all 72 paired and 72 stricter extrema for the specified contrasts under two traversals. In every comparison 9–19 exceptions survived every matching with the integrated/delayed split and decay, while no control exceeded 8 even with its best matching. These are fit-specific subsets. The ordering of worst score versus best matched control survived 15/18 times when possible copies were charged as failures, with two reversals and one tie. Allowing even nonextendable local sources separately per network and held cell still gave at most 89/114 common held successes. These are retrospective checks of the small models. No fresh fits, new pass or change to the failed primary prediction.
+
 ## 2026-12-31 UTC • Fixed margins • Exact source selection and second execution
 
 [Selection S](PAPER_STUDIES.md) includes the 195 earlier source files of Q and twelve new ones, all at Archive 371. There are now 2,425 memberships in fourteen selections, 1,906 distinct blobs, verified against their original commits. An isolated execution of the 207-file set with the standard library passed twelve tests and reproduced all 358 bounds in both orders, the independent lower-endpoint checks and eight display arrays in 544.27 seconds. The rerecording starts with the earlier numerical products, with no new training or extension of the 179 selected observations.

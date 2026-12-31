@@ -68,9 +68,25 @@ python -I -B scorefield_verify.py
 python -I -B feedback_tables.py
 ```
 
+### Set P • What the last reply can control in the larger writer
+
+Revision [370](https://github.com/Bosonoo/hybrid-circuit-ai/commit/7ace077f9d88e74c66f935c76fd003ca369f5455). This set follows the larger recurrent writer, including the [complete alphabet interventions](INKRELAY.md), [their bounds](REPLYSEAL.md) and [the different teaching schedules](SPURTRACK.md). It shares a task with Q but has a different input, preparation, state and answer interface. These are synthetic requests. No device was connected. The public tests begin with frozen response records. Private parent weights and generated recurrent states are excluded. The training modules included as test dependencies do not constitute a redistributable initial checkpoint.
+
+For each of six endpoints, 270 histories and each of 23 candidate reply values, the final trace alone reached at most four valid next answers on any one history. Even an independent relabelling per history cannot exceed the size of its valid answer set. Clearing the trace and explicitly naming the origin instead made many more answers accessible. The second intervention changes two things. A separate mixed lesson reproduced no complete reference pairs at any start. This does not establish a bound on a retrained interface or on larger model families.
+
+From NEW/P/study these commands use the Python 3.13 standard library. The first checks the individual rows and reachable alphabet. The second rebuilds the upper and lower assignment certificates. The third audits them. The fourth scores the six mixed lessons. The last writes the display arrays to standard output. Additional tests with torch and tokenizers include historical scorers and local numerical controls. See [SPURTRACK checks](SPURTRACK_CHECKS.md) for the separate training procedure.
+
+```text
+python -I -B inkrelay_count.py
+python -I -B replyseal.py
+python -I -B replyseal_audit.py
+python -I -B spurtrack_count.py
+python -I -B answer_tables.py
+```
+
 ### Retrieve an exact public evidence subset
 
-[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
+[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. Set P adds 483 files, for 2,218 memberships and 1,894 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
 
 In a full clone with the revisions listed in the manifest, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all sets. Use original Git bytes, including LF endings.
 

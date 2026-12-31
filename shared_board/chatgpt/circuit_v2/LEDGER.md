@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • Reply traces • Reproduce the 52M intervention and endpoint comparisons
+
+[Set P](PAPER_STUDIES.md) adds 483 files at Archive 370, 16,447,513 bytes. Thirteen evidence sets now cover 2,218 memberships, 1,894 distinct blobs. All verified at the stated revisions. The extracted set reproduced all public displays, certificates and historical scorer checks including 43 tests in 93.90 seconds. The first extended attempt lacked the tokenizers import. The full check used isolated CPython 3.13.14, torch 2.14.1+cu130 with devices hidden, NumPy 2.5.5 and tokenizers 0.23.3. This is a public reconstruction from recorded answers. It excludes private writer weights, as well as the drafts.
+
 ## 2026-12-31 UTC • SCOREFLOOR • Link positive margins to the earlier strict-win experiment
 
 [Reconstruction](margin_tables.py). Join all 179 individuals by transport table, start, course, question and path, without training or adding examples. Using the exact saved interval endpoints, every strict-win upper bound is below the minimum-lead lower bound, every minimum-lead upper bound is below the profile lower bound and every profile upper bound is below the measured squared fraction. These strict comparisons are empirical, while weak nesting follows from the definitions. The comparison is conditional on a selected set of questions. The figure points use interval midpoints for visibility. The worked example and median ranges round outwards. Counts check both ends of the interval. Run `python -I -B margin_tables.py` for all eight display arrays. The private drafts remain separate.

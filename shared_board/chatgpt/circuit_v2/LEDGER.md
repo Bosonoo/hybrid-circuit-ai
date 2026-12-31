@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TILTTHREE • word counts unrestricted relative to length
+
+[New mathematical question](TILTTHREE.md) after the linear-count proof. Does a third contribution from pairs of rare symbols suffice at arbitrary count caps when the gap between word length and log count grows? The comparison separates a leading-order expression, the exact proposal, actual product laws and the finite tests. No neural fitting.
+
 ## 2026-12-31 UTC • TILTSTAIR • binary entropy limits between powers of two
 
 The [proof](TILTSTAIR_PROOF.md) gives a finite flat range, then an exact eventual answer for word counts at most a fixed multiple of length. Fair coordinates and one rare deviation can beat the rounded face. The two end choices do not suffice on every larger cap. [Eight controls and both traversals](TILTSTAIR_RESULTS.md) checked 12,017 eligible score shapes, 40,498 candidate values and 32 switches. Leading asymptotics selected a different candidate in 135 of 4,991 comparisons. The eventual theorem has no claimed common numerical cutoff.

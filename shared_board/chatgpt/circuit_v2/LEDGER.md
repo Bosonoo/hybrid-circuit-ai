@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURCORNERS • Opposite answers at every corner
+
+[Measurements](FOURCORNERS_RESULTS.md) for all 36 endpoint fits and both traversals over 6,685,299 assignments. All practice questions correct but the original prediction failed. Six of nine panels met the joint requirement. Some assignments erased all complete rectangles on three panels. Fixed cell recovery tied the best original alternative on one. No fixed strict rectangles. Preserve the earlier [repair](FOURCORNERS_REPAIR.md). The shared-order calculations are separate and still running.
+
+## 2026-12-31 UTC • SCOREPOOL • Limits of averaging the original answers
+
+[Development comparison](SCOREPOOL_DEVELOPMENT.md) using those same observations. Each main panel has some complete rectangles with every one of eight targets dominated on both intact inputs. The frequency ranges from 3.65 to 58.26 percent of assignments. Reverse and independent counts agree. The [fresh prediction](SCOREPOOL.md) is pending. No extra fits or paid compute.
+
 ## 2026-12-31 UTC • SCOREPOOL • Two calculations of an exclusion
 
 [Programs and checks](SCOREPOOL_CHECKS.md) for the earlier prediction. Six tests passed after correcting how the toy reference treats ties. Count each assignment with two independent traversals at the principal setting. No additional model fitting. The trained scores remain to be tested.

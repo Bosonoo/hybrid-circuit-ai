@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • BRIDGECODE • Verify the practice optimum before examining the writer
+
+[Six tests and proof notes](BRIDGECODE_CHECKS.md). A [practice-only permutation](bridgecode_identify.py) must work on excluded trips too. Check it against every alternative using 23 constrained assignments. All tests passed, including a case with a perfect inverse and zero direct score, and a cut removing all answers for held cells. The [runner](bridgecode_run.py) requires the three calibrations with both prior exams on every start. No new alphabet result yet.
+
 ## 2026-12-31 UTC • BRIDGECODE • Recover a planted wrong correspondence
 
 [Register a positive control](BRIDGECODE.md) before new full-alphabet readings. In FOOTBRIDGE's first Rotated fit the original score on a specific reference was zero. An examiner who knows only the practice part of the task should be able to identify the exact inverse assignment if it really works. Preserve the older three-way tests. Do not credit the examiner's answer to the writer.

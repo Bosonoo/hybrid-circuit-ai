@@ -99,9 +99,25 @@ python -I -B scorefloor_verify.py --elapsed E2
 python -I -B margin_tables.py
 ```
 
+### O. Two opposing assignments of exceptions
+
+Supplement to B using new fits on the same three designs. [RULEPATCH](RULEPATCH.md) fixes the choice of balanced changes, thresholds, optimizer and protocol. [CLEARGRID](CLEARGRID.md) is a separate completion diagnostic with explicit assumptions. [Registered measurement](RULEPATCH_CHECKS.md) and [a second computation of extrema](RULEPATCH_AUDIT.md) distinguish exact exception access from the failed joint test. The 66-file subset is fixed at 81d0fcfa71ea43d54251b07d9476859d8d824055. Historical scores of the intact and permuted fits enter as published references. Rebuild them with B.
+
+From NEW/O/study the following checks require only Python 3.13 with the standard library. NumPy 2.5.5 adds the exhaustive histogram calculations in both orders. PyTorch 2.14.1 CPU adds the training and score replication. For that run, execute the commands in [the design](RULEPATCH.md) and [the scoring supplement](RULEPATCH_CHECKS.md) with a fresh trusted scratch parent outside Git and cumulative elapsed seconds as described there. Keep every fit. The partial matching search is a separate audit on the same decisions.
+
+```text
+python -I -B test_exception_sources.py
+python -I -B test_cleargrid.py
+python -I -B cleargrid_run.py
+python -I -B cleargrid_run.py --reverse
+python -I -B exception_sources.py
+python -I -B exception_sources.py --reverse
+python -I -B exception_tables.py
+```
+
 ### Retrieve an exact public evidence subset
 
-[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. Set P adds 483 files, for 2,218 memberships and 1,894 distinct blobs. Set S adds 207 files, for 2,425 memberships and 1,906 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
+[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. Set P adds 483 files, for 2,218 memberships and 1,894 distinct blobs. Set S adds 207 files, for 2,425 memberships and 1,906 distinct blobs. Set O adds 66 files, for 2,491 memberships and 1,955 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
 
 In a full clone with the revisions listed in the manifest, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all sets. Use original Git bytes, including LF endings.
 

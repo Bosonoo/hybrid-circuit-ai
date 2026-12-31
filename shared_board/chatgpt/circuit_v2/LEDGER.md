@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • PIVOTFRAME • Check full rectangles in two directions
+
+[Code and test fixtures](PIVOTFRAME_CHECKS.md). Check decisions by their row and column first and independently from the other corners. Verify cross-start intersections before and after constructing the witnesses. Five synthetic tests passed with NumPy available, including every subset of a six-neighbour example and a changed witness under a common pivot. Disabling site packages hid NumPy in the first invocation. No primary verdict or use of new assigned answers from trained models here.
+
 ## 2026-12-31 UTC • PIVOTFRAME • A secondary check of both source identities
 
 [Hypotheses and decision rules](PIVOTFRAME.md). A row alone can identify a trained exception. Test the same exception with three stable unchanged neighbours in both fitted versions under every source assignment. Separately ask which of these four-address comparisons survive every initialization. Specified after recording the limited geometry of BICOLOR and before inspection of the new model outputs. No changes to other gates and no new training.

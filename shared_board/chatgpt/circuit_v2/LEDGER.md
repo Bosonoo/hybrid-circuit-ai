@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREANGLE • Distinguish a large observed change from a necessary one
+
+[Method and count plan](SCOREANGLE.md). For each nondegenerate certificate from [SCOREHULL](SCOREHULL.md), keep those four rivals and estimate the smallest fraction of energy outside the original span needed to beat them. Include exact threshold checks and a second verifier. No new observations or fits. This is a supplementary calculation using known decision data.
+
 ## 2026-12-31 UTC • SCOREHULL • Freeze the exact contraction and certificate checks
 
 [Reproduction guide](SCOREHULL_CHECKS.md), [extractor](scorehull_extract.py) and [public solver](scorehull.py). All seven pure arithmetic tests and three synthetic input checks passed. The archived decision and proof lists give 3,822 individual references across both panels, including 179 recorded failures of unrestricted mixtures. No new geometric results yet.

@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURANCHOR • An obstruction to a common numerical baseline
+
+[Earlier question](FOURANCHOR.md), [proof](FOURANCHOR_PROOF.md) and [integer verification](fouranchor.py). The three-switch result is sharp. Two binary four-switch tables with three labels permit the very same strict order at zero, separately. Six winning margins in one enforce 2bP > bR + bQ. In the other the exact opposite comparisons enforce 2bP < bR + bQ. The finite family test with k labels has Helly number k−1 for two or more switches, with fixed winner but free intercepts. From four switches the sharp examples can even have one identical strict ordering feasible in each treatment individually. The construction allows different treatment slopes.
+
+Score witnesses, cancellations, examples and families for k = 3 through 30 verified without a solver. The [optional exploratory search](fouranchor_search.py) had found nothing by a different sign screen. The four fixed sample lengths reproduce every reported negative under that screen. Neither it nor empirical training is needed for the proof. One local thread under the 30-minute allowance.
+
 ## 2026-12-31 UTC • FOURANCHOR • Is an order of original scores still enough with four switches?
 
 [Search question](FOURANCHOR.md) motivated by the three-bit projection result. Seek an exact small obstruction with compatible orders and no common numerical scores. No new model or choice data, no paid work and no result yet.

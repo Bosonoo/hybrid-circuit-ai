@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREFLOOR • Link positive margins to the earlier strict-win experiment
+
+[Reconstruction](margin_tables.py). Join all 179 individuals by transport table, start, course, question and path, without training or adding examples. Using the exact saved interval endpoints, every strict-win upper bound is below the minimum-lead lower bound, every minimum-lead upper bound is below the profile lower bound and every profile upper bound is below the measured squared fraction. These strict comparisons are empirical, while weak nesting follows from the definitions. The comparison is conditional on a selected set of questions. The figure points use interval midpoints for visibility. The worked example and median ranges round outwards. Counts check both ends of the interval. Run `python -I -B margin_tables.py` for all eight display arrays. The private drafts remain separate.
+
 ## 2026-12-31 UTC • SPURTRACK • Explicit redirections still leave no complete reference pairs in the 52M writer
 
 [Design](SPURTRACK.md), [run and scoring contract](SPURTRACK_CHECKS.md), [decisions](metrics/spurtrack_decisions_001.csv), [paired outcomes](metrics/spurtrack_paired_001.csv), [earlier checks](metrics/spurtrack_retention_001.csv) and [display audit](answer_tables.py). Six fits from matched Combined parents. Each had 1,024 updates, ten replayed updates and both evaluation orders. At every update the two courses have the same prefix and follow-up multisets. Vary reassigns 682 of 2,048 explicit questions with their answers to the opposite path. All 2,048 references stay intact. Local GPU, 5,995.04 seconds including 166 seconds allowance, six runs, 458,616,062 bytes, no rental. Forward and reverse public scoring and a fresh export check agree on all 1,620 histories.

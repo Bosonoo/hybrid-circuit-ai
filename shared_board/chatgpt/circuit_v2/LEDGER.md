@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREHULL • All 179 single-reference obstructions survive the last normalization check
+
+[Plan](SCOREHULL.md), [computation](SCOREHULL_CHECKS.md), [contractions](metrics/scorehull_matrix_001.csv), [certificate tests](metrics/scorehull_queries_001.csv) and [all groups](metrics/scorehull_summary_001.csv). Both fresh extraction and scoring passes reproduced all 3,822 rows, cumulative clock 194.46 seconds including allowance. No new training. Exact unnormalized products retained every double-intervention success and every per-reference feasibility result. All 179 sets of four previously identified rivals still certify impossibility. These same references were selected using the earlier score data.
+
+In main Vary, the 94 impossible references across 84 pairs have median D = 0.84562 of squared length outside the span of the three separate trajectories. Median projection along the certificate direction L = 0.51079 and median L/D = 0.65140. The other 1,414 eligible references have median D = 0.14553, with one as high as 0.99068. A large D alone does not prove necessity. Counts of certified references in main Agree, smaller Agree and smaller Vary are 49, 9 and 27. No Null case is impossible. D is undefined on its 596 references because two columns coincide. No arithmetic here rules out changes due to earlier rounding or a different readout.
+
 ## 2026-12-31 UTC • SCOREANGLE • Distinguish a large observed change from a necessary one
 
 [Method and count plan](SCOREANGLE.md). For each nondegenerate certificate from [SCOREHULL](SCOREHULL.md), keep those four rivals and estimate the smallest fraction of energy outside the original span needed to beat them. Include exact threshold checks and a second verifier. No new observations or fits. This is a supplementary calculation using known decision data.

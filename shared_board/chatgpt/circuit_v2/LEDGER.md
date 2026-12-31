@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREFLOOR • Fix the reliability question before reanalysis
+
+[Secondary design](SCOREFLOOR.md). The strict all-class bound permits an arbitrarily small lead. Keep terminal norm fixed and ask whether the minimum stays small if the winner must retain its margin over the runner-up, then separately every individual rival. Reuse the same 179 archived cases. These are examiner bounds. No new training or replacement of a failed gate.
+
 ## 2026-12-31 UTC • Joint feedback • An immutable subset for reproducing the paired experiments and bounds
 
 [Evidence selection Q](PAPER_STUDIES.md) includes 195 files from Archive 365. All 1,735 memberships, 1,498 distinct blobs over the twelve source sets, verified at their exact commits with python -I -B paper_materials.py all. The new selection includes the public training code for all 12 small parents, 30 two-leg fits and their failed thresholds. It shares evidence with B and T. It includes no trained weights, individual owner material or private review drafts. A clean reconstruction from the final Q set is separate and in progress.

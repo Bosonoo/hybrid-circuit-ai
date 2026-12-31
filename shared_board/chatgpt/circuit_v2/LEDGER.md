@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • REPLYSEAL • Independent checks of both kinds of upper bound
+
+[Twelve tests and eight corruption controls](REPLYSEAL_CHECKS.md) passed on synthetic tables before the full-alphabet evaluation. The [independent verifier](replyseal_audit.py) imports no project code and solves no matching problems. It checks feasibility and equality of the witnesses against the original coded rows. This verifies calculations on synthetic examples only. Performance of the frozen 52M models is still pending. No paid work.
+
 ## 2026-12-31 UTC • REPLYSEAL • How early could a substitution be made?
 
 The [secondary analysis](REPLYSEAL.md) uses the existing INKRELAY plan, no additional evaluations of the network. A first prompt can have seven different continuations. Calculate exactly what one recoding could achieve before knowing which follow-up is coming. A separate matching calculation asks how many origins could have a reliable code across contexts. The 100 first prompts include 74 with multiple follow-ups. The primary gates remain fixed. No letter sweep observed yet.

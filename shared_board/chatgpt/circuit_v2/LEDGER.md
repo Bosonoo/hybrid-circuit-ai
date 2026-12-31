@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • WRITEBACK • Can a circuit learn when to ignore its own reply?
+
+[Freeze the public two-leg control](WRITEBACK.md) before implementing or fitting. Compare two lessons in which every separate question, answer and batch total is identical. Only which previous reply accompanies an explicit direction differs. Require correct named redirects and references under both ordinary operation and an intervention. A separate small model can be reconstructed under the original [GROVER protocol](GROVER.md). This is a new experiment with a supplied symbol clock. The outcomes of the first two large starts are known. No result on this model yet.
+
 ## 2026-12-31 UTC • INKVEIL • The loss repeats, the stronger criterion fails
 
 Replayed both lessons of start two. The earlier four [MILEPOST endpoints](MILEPOST.md) and the new [CABSHIFT](CABSHIFT.md) and [INKVEIL](INKVEIL.md) records passed public reconstruction. All 1,440 older rows in the latter two studies were retained. Reversing the exams reproduced both proof pairs exactly. From one local GPU, 34,493 clock calls per CABSHIFT traversal and 10,151 per INKVEIL traversal. No rental. A partial scratch recount initially omitted the MILEPOST reference tables and stopped. Repeating in a full evidence directory and rechecking in the archive both worked. An earlier environment setup attempt stopped before any exam.

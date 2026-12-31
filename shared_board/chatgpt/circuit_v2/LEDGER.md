@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SPLITINK • Joint success survives seven of nine primary comparisons, both reconstructions fail
+
+[Protocol](SPLITINK.md) at [e03e00d3](https://github.com/Bosonoo/hybrid-circuit-ai/commit/e03e00d3b8723a16a48d4089a934b5d9c4d17811), [instructions](SPLITINK_CHECKS.md), [gates](metrics/splitink_gates_001.csv), [reconstructions](metrics/splitink_add_001.csv), [margin changes](metrics/splitink_margins_001.csv) and [winner check](metrics/cubelabel_splitink_cases_001.csv). Nine fixed parents, 18 new fits at 4,096 updates, ten updates replayed exactly from 100, all checks complete before exams. Forward and reversed traversals agree on 8,478 histories. The stopped launch remains recorded. Fit and checks 1,299.41 seconds, examination through second pass 100.18 seconds on the local timers. Zero paid compute.
+
+Reject the primary prediction. For Vary the large-panel joint contrasts by start are 49/60/30 of 105, 92/56/82 of 128 and 19/5/52 of 115. All nine pass half recovery, two on the last table miss magnitude. On the smaller panel both requirements pass eight, with the second start on the last table missing both. In the larger panel there are 776 ordinary pairs across 1,044 repeated trials. J1/4/5/7 total 136/173/754/752. Reconstructing 5 from 1, 4 and 0 at the logits keeps 400 successes with 354 lost and none repaired. At the last residual before readout it keeps 427 with 327 lost and none repaired. Neither control passes in any of the nine fits.
+
+All 25,434 partner winner cubes including controls admit some additive scoring rule individually under [CUBELABEL](CUBELABEL.md). That existential observation coexists with failed predictions using the actual scores. No claim for unseen tables, conversation or the 52M model.
+
 ## 2026-12-31 UTC • ONEANCHOR • Nine ranking tests and a common starting score
 
 [Question](ONEANCHOR.md), [finite proof and instructions](ONEANCHOR_PROOF.md), [independent checker](oneanchor_verify.py), [full score reconstruction](oneanchor_replay.py) and [counts](metrics/oneanchor_summary_001.csv). With separate slopes for each donor, all local winner cubes share an intercept if and only if they pass locally, agree at zero and the implied rankings form no cycle. Nine templates give all pair comparisons. A fixed numerical intercept is more restrictive. Twelve of 2,674 compatible words require an extra four-term condition, verified across the 557 rooted representatives with 5,958 nonzero weak lifts. Exponentially spaced intercepts along an acyclic ranking satisfy those conditions.

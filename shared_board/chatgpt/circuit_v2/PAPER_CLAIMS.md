@@ -1,0 +1,150 @@
+# What could be original here?
+
+31 December 2026 UTC · [Archive scope](PAPER_SCOPE.md) · [Evidence and reproduction](PAPER_STUDIES.md) · [Independent build record](PAPER_REBUILDS.md)
+
+## What this comparison can establish
+
+This is a claim-by-claim review of selected work, including preprints. It is a targeted search, not an exhaustive review or a priority certificate. The comparison concerns the linked findings in their stated settings. A narrower choice of data or architecture alone would be a poor novelty argument. The central questions are whether the decision test is stricter, the analysis changes the conclusion, or an extremal result has matching upper and lower bounds. Each proposed distinction should be challenged against the closest alternatives before submission.
+
+The strongest experimental candidate to check first is **B with its exception follow-up**. Positive evidence for an exchange can survive an adversarial choice of the sources, while a test of a different behavior fails. This makes it possible to ask what an exchange actually demonstrates. The cleanest short mathematical question to check independently is **T**, since all three-switch winner observations admit a finite comparison.
+
+## How to count the contributions
+
+These labels identify sets of evidence, not independent papers or replications. K and L are shorter treatments of B and A. O continues B. M revises I. N extends E. Q, S and the application in T share experiments. G and H interpret some of the same learned systems. Distinguish the large writer P from the controlled smaller systems. The proofs are candidate results for specialist review. A verified calculation only establishes the part that was verified.
+
+## B. State exchange and memorized exceptions
+
+**Prior work.** Interchanging representations is a standard method for testing a proposed causal abstraction. Compositional tests of recurrent networks and transfer across finite symbolic domains have precedents. Networks can learn rules in the presence of corrupted labels. Changing reasoning-related activity can change recall of the corruptions. Recovery of a label by intervention cannot on its own identify a lookup procedure. See [Geiger et al. (2021)](https://proceedings.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html "Causal Abstractions of Neural Networks") · [Doshi et al. (2024)](https://proceedings.iclr.cc/paper_files/paper/2024/hash/105fdc31cc9eb927cc5a0110f4031287-Abstract-Conference.html "To Grok or not to Grok: Disentangling Generalization and Memorization on Corrupted Algorithmic Datasets") · [Liu and Lu (2026, arXiv)](https://arxiv.org/abs/2605.18022v1 "Unveiling Memorization-Generalization Coexistence: A Case Study on Arithmetic Tasks with Label Noise") · [Cheng and Lippl (2026, arXiv)](https://arxiv.org/abs/2605.22972v2 "A mathematical theory of balancing relational generalization and memorization") · [Shan (2026, arXiv)](https://arxiv.org/abs/2608.15809v1 "A Pre-Specified Construction-Confirmation Test of Operation-Level Causal Transfer Across Finite Isomorphic Symbolic Domains") · [Liška et al. (2018, arXiv)](https://arxiv.org/abs/1802.06467v2 "Memorize or generalize? Searching for a compositional RNN in a haystack") · [Du et al. (2025)](https://aclanthology.org/2025.emnlp-main.437/ "Reason to Rote: Rethinking Memorization in Reasoning") · [Desai and Pendharkar (2026, arXiv)](https://arxiv.org/abs/2611.35906v1 "Artificial Unintelligence? Operation Mismatch Limits Circuits' Use of Shared Representational Structure").
+
+**Question for review.** The two corners made from the same pair of states are graded separately. One may have an arbitrary taught label, the other the correct answer to an untaught question. In the exception study a single assignment of 23 sources outside practice must serve every target and both opposed training versions. For each fit one can count exactly which exceptions survive **every** legal assignment and compare that count to a competing condition with its **best** assignment.
+
+**Evidence.** [Training comparison](FACTORTABLE_RESULTS.md), [shared sources](TRANSVERSAL.md), [exception test](RULEPATCH.md), [two orders of quantification](RULEPATCH_AUDIT.md), [held confirmation design](RULEPATCHR.md).
+
+**Limits.** Finding the same addresses in two contexts does not prove a particular algorithm, a memorized table, or any unique encoding. The original simultaneous exception and rule criterion failed. Robust exception access was retrospective in that cohort. A construction recovering the clean rule in [CLEARGRID](CLEARGRID.md) assumes more than the network is told.
+
+## P. The larger writer and its reply trace
+
+**Prior work.** Recurrent systems already track entities. An earlier answer can affect the next one. Information that can be recovered from an intermediate representation need not be used reliably downstream. The distinction between a possible output and an output reachable by a particular control is well established. See [Liu et al. (2019)](https://doi.org/10.18653/v1/P19-1593 "The Referential Reader: A Recurrent Entity Network for Anaphora Resolution") · [Armstrong (2026, arXiv)](https://arxiv.org/abs/2611.03198v1 "Written Once, Read Differently: How Language Models’ Own Answers Steer Their Next Ones") · [Liu et al. (2026, arXiv)](https://arxiv.org/abs/2611.27715v1 "Recoverable Symbols, Unstable Execution: Auditing Internal Pathways and Decision Identity in Visual State Tracking") · [Vafa et al. (2025)](https://doi.org/10.52202/085713-1886 "What's Producible May Not Be Reachable: Measuring the Steerability of Generative Models").
+
+**Question for review.** Try every one of 23 recorded alternatives in the same field of a fixed writer for the same question. Each of the six endpoints sees 270 histories. The finite images of this map, with stopping required, give per-history and shared-code bounds. A second test asks whether the same field can spoil a correct explicit answer.
+
+**Evidence.** [Finite sweep](INKRELAY.md), [assignment bounds](REPLYSEAL.md), [lesson outcomes](SPURTRACK.md).
+
+**Limits.** At most four valid destinations on one history is a statement about this field and this decoder. It does not bound the information in all the other coordinates. The six endpoints share training histories. Public records permit a recount, while the frozen 52M parents remain private.
+
+## Q. When two feedback paths work together
+
+**Prior work.** Interactions between intervened components and classes excluded by a low-rank readout both have prior literature. A sum of two changes failing to reproduce the joint change is weak evidence about mechanism. See [Grivas et al. (2022)](https://doi.org/10.18653/v1/2022.acl-long.465 "Low-Rank Softmax Can Have Unargmaxable Classes in Theory but Rarely in Practice") · [Vaidyanathan et al. (2026, arXiv)](https://arxiv.org/abs/2606.27510v2 "The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching") · [Seeger and Sossa (2016)](https://doi.org/10.1007/s11750-015-0375-y "Critical angles between two convex cones I. General theory").
+
+**Question for review.** Even arbitrary coefficients, chosen separately for each question and with the answer known to the examiner, cannot reproduce 84 of 754 successful paired exchanges from the three measured vectors. Certificates cover 94 individual decisions. The unrestricted readout itself can emit the winner. The obstruction applies to this question-specific subspace.
+
+**Evidence.** [Two paths](TWOINKS_CHECKS.md), [matched transfer](SPLITINK_CHECKS.md), [restrictions on mixtures](SCORECONE_CHECKS.md), [before normalization](SCOREHULL_CHECKS.md), [full rival set](SCOREFIELD_PROOF.md).
+
+**Limits.** Those 754 pairs were selected for successful behavior. Keep the whole sample of 1,044 pairs, the 776 ordinary successes and the two fits that missed the interaction criterion. The predictor differs from the 52M writer in P.
+
+## S. A margin is a stronger requirement than a winning class
+
+**Prior work.** Critical angles, conic projection and quadratic positivity tests are established tools. A decision with a very small winning margin can be close to the boundary of its winning region. See [Seeger and Sossa (2016)](https://doi.org/10.1007/s11750-015-0375-y "Critical angles between two convex cones I. General theory") · [Bundfuss and Dür (2008)](https://doi.org/10.1016/j.laa.2007.09.035 "Algorithmic copositivity detection by simplicial partition").
+
+**Question for review.** Hold terminal norm fixed. Minimize the squared fraction outside the original span for three demands on the same decisions. On 94 primary cases, the median infimum for a strict win is 0.165%. Preserving the minimum lead raises the median to 32.707%. Preserving each observed lead gives 74.819%. The 358 additional bounds cover two new demands on 179 decisions, including the 94.
+
+**Evidence.** [Original comparison](SCOREFIELD_PROOF.md), [follow-up plan](SCOREFLOOR.md), [proof](SCOREFLOOR_PROOF.md), [separate verifier](scorefloor_verify.py).
+
+**Limits.** This is a sensitivity analysis of Q. The optimum of a geometric problem need not be attainable through the network's parameterization. A large change in a ratio of medians would not establish a cost per sample.
+
+## T. Detecting affine scores from winning labels
+
+**Prior work.** Multiclass affine separation, convex tests, weighted games, linear trades and conserved sums have extensive histories. A feasibility program alone does not warrant a new result. See [Bennett and Mangasarian (1994)](https://doi.org/10.1080/10556789408805554 "Multicategory discrimination via linear programming") · [Hwang et al. (1998)](https://doi.org/10.1016/s0024-3795%2897%2910092-1 "Representations and characterizations of vertices of bounded-shape partition polytopes") · [Freixas et al. (2017)](https://doi.org/10.1007/s11238-017-9606-z "On the characterization of weighted simple games") · [Rivlin and Shapiro (1961)](https://doi.org/10.1137/0109056 "A Unified Approach to Certain Problems of Approximation and Minimization").
+
+**Question for review.** Five minimal obstructions suffice on three binary switches, with missing settings allowed. The equivalence with successively separating one class from all remaining classes extends to any set of at most eight binary points and fails for nine. The shared-intercept case imposes order and gap constraints. A four-switch construction separates these requirements.
+
+**Evidence.** [Finite characterization](CUBELABEL_PROOF.md), [common intercepts](ONEANCHOR_PROOF.md), [counterexample](FOURANCHOR_PROOF.md), [observed margins](INKRULER_CHECKS.md).
+
+**Limits.** The existence of some additive scores with these winners says nothing about whether the measured scores were additive. The application uses experiments shared with Q. Independent mathematical review should check both the finite reduction and its certificates.
+
+## A. When can delaying a read help?
+
+**Prior work.** Joint attainability can be written as a system of inequalities. The principle behind the condition for zero benefit of adjustment is already available in robust optimization. Changing attention scores with fixed instance evidence is also a studied threat model. See [Wei and Zhang (2024)](https://doi.org/10.1007/s10107-023-02049-w "Adjustability in robust linear optimization") · [Grivas et al. (2024)](https://doi.org/10.1609/aaai.v38i11.29110 "Taming the Sigmoid Bottleneck: Provably Argmaxable Sparse Multi-Label Classification") · [Hong (2026, arXiv)](https://arxiv.org/abs/2612.40613v2 "Certifying Multiple Instance Learning under Sparse Attention Score Perturbations").
+
+**Question for review.** A single convex mixture has to recover an entire spelling after dictionary-constrained replacement. With a shared allowable dictionary, the adversarial reduction and sharp separation between the two read times exploit the symbol and word structure. At one position the largest increase in tolerable uniform replacement before a tie is 15 percentage points. Two positions allow a larger gain.
+
+**Evidence.** [Replacement analysis](POLYWRITE.md), [full alphabet](ALLRIVAL_PROOF.md), [matched margins](SAMEFLOOR.md).
+
+**Limits.** The mathematical example does not describe the typical effect. The trained readers rarely showed a material gap. Successful existence of a mixture does not demonstrate that a learned reader will select it.
+
+## C. How many memory rows attain the boundary?
+
+**Prior work.** Entropy thresholds and sampling methods for high-dimensional convex hulls are established. The full cube and a fixed-weight slice are different sampling spaces. See [Dyer et al. (1992)](https://doi.org/10.1002/rsa.3240030107 "Volumes Spanned by Random Points in the Hypercube") · [Kaibel (2004, arXiv)](https://arxiv.org/abs/math/0311393v2 "Low-Dimensional Faces of Random 0/1-Polytopes").
+
+**Question for review.** For a fixed count of one of two rival letters, the exact read-timing boundary of A induces a containment problem. With an asymptotic letter fraction strictly between zero and one half, at fixed interior levels the minimum bank size has an explicit exponential rate given by a binary mutual information. The construction covers all inputs at once, including nonintegral expected block counts.
+
+**Evidence.** [Containment argument](ROWSLICE_PROOF.md), [finite calculations](SLICECAP.md), [rounding analysis](SLICESHIFT_PROOF.md).
+
+**Limits.** This is an extremal row count for a family of interference dictionaries. It supplies no general lower bound on text memory in a trained agent.
+
+## D. Sharp worst ratios for optimized tail bounds
+
+**Prior work.** Tail comparisons for weighted halfspaces, halfspace depth and entropy in random polytopes predate the present calculations. Finite laws require care about atoms on the boundary. See [Brazitikos and Pafis (2026, arXiv)](https://arxiv.org/abs/2601.15444v1 "Discrete log-concavity and threshold phenomena for atomic measures") · [Hayakawa et al. (2023)](https://doi.org/10.1007/s00440-022-01186-1 "Estimating the probability that a given vector is in the convex hull of a random sample") · [Keller and Klein (2019)](https://doi.org/10.19086/da.10234 "Biased Halfspaces, Noise Sensitivity, and Local Chernoff Inequalities").
+
+**Question for review.** Optimize the multiplicative ratio itself over additive scores and thresholds for the prescribed product marginals, and separately for sampling without replacement. The proposed constants use the local minimum masses or the exchange counts on a slice. Requiring at least two qualifying outcomes creates a second extremal question.
+
+**Evidence.** [Nonidentical products](TILTMASS_PROOF.md), [second constant](TILTFORK_PROOF.md), [slices](TILTSUM_PROOF.md).
+
+**Limits.** Keep the hypotheses and exact tie convention with the formula. The more general matroid comparison is weaker. A finite numerical sweep cannot certify a universal bound.
+
+## E. Counting strings at their own mean information threshold
+
+**Prior work.** Products, entropy inequalities and the geometry of halfspace probabilities have a long prior history. The probability that a weighted sum reaches its mean is different from counting strings without probability weights. See [Gatzouras and Giannopoulos (2009)](https://doi.org/10.1007/s11856-009-0007-z "Threshold for the volume spanned by random points with independent coordinates") · [Madiman and Tetali (2010)](https://doi.org/10.1109/tit.2010.2046253 "Information Inequalities for Joint Distributions, With Interpretations and Applications") · [Liu (2026, arXiv)](https://arxiv.org/abs/2612.17934v1 "A sharp bound for weighted Bernoulli sums at their means").
+
+**Question for review.** Cap the number of words whose probability reaches the geometric mean under the source itself. E gives the exact entropy supremum for caps that are powers of the alphabet. N supplies finite candidate lists between powers for fixed alphabet and sufficiently large deficit. The binary alphabet requires separate cases.
+
+**Evidence.** [Threshold](TILTRANK_PROOF.md), [mass dependence](TILTSCALE_PROOF.md), [binary families](TILTTHREE_PROOF.md), [larger alphabets](TILTPRISM_PROOF.md), [recount](TILTCHECK.md).
+
+**Limits.** Independent sites are essential. The extension does not give a uniform explicit cutoff in all parameters. These product sources do not model unrestricted text from the companion.
+
+## F. How many transmissions through one noisy weighted mean?
+
+**Prior work.** Interactive function computation, chain decompositions and feedback gains on adder channels all have prior results. The availability of a common signal alone does not identify a new problem. See [Ma and Ishwar (2011)](https://doi.org/10.1109/tit.2011.2161916 "Some Results on Distributed Source Coding for Interactive Function Computation") · [de Bruijn et al. (1951)](https://research.tue.nl/en/publications/on-the-set-of-divisors-of-a-number/ "On the set of divisors of a number") · [Florin et al. (2022)](https://doi.org/10.1109/tit.2021.3137965 "On the Binary Adder Channel With Complete Feedback, With an Application to Quantitative Group Testing").
+
+**Question for review.** In the addressed two-mark exchange problem, with bounded weights and a hidden denominator, one opportunity to adapt attains the leading adaptive length in a specified shrinking interval of error levels. The leading orders are log₂ n for noninteractive transmission and log n / log log n with feedback.
+
+**Evidence.** [Channel](PAIRWIRE_PROOF.md), [length](PAIRWIRE_LENGTH.md), [feedback](PAIRWIRE_FEEDBACK.md), [fixed budgets](PAIRWIRE_TAIL.md).
+
+**Limits.** The endpoints, fixed weight ratio greater than one, signal restrictions and noise scaling matter. No blanket feedback advantage follows, even in this model.
+
+## G. Ranking a moving token from local histories
+
+**Prior work.** Random transpositions, guessing after a shuffle and stopping at a last success are studied problems. They differ in the information available to the decision maker. See [Diaconis and Shahshahani (1981)](https://doi.org/10.1007/bf00535487 "Generating a random permutation with random transpositions") · [Bruss (2000)](https://doi.org/10.1214/aop/1019160340 "Sum the odds to one and stop") · [Pehlivan (2010, arXiv)](https://arxiv.org/abs/1006.1321 "No Feedback Card Guessing for Top to Random Shuffles").
+
+**Question for review.** Each site knows only its own participation, initial occupancy and public execution flags. Comparing success at the last date with success throughout exposes a term of order n⁻³ at fixed horizon. Being able to use a second displaced origin changes the stopping problem. Conditioning on movement also reveals failures concealed by near-perfect total accuracy.
+
+**Evidence.** [Second pivot](SECONDWIRE.md), [stopping problem](ODDSWIRE.md), [gain](PIVOTGAIN.md), [checks on learned decisions](GAPWIRE.md).
+
+**Limits.** Use the corrected stopping choices. Some earlier learned comparisons did not replicate. An optimal decision rule gives no reason to assume a small trained circuit will implement it.
+
+## H. Vanishing margins in a smooth recurrent computation
+
+**Prior work.** Influence decay for bounded attention and degree lower bounds for polynomial threshold representations are established. Neither alone characterizes both ranking and local signs in this exchange problem. See [Hahn (2020)](https://doi.org/10.1162/tacl_a_00306 "Theoretical Limitations of Self-Attention in Neural Sequence Models") · [Bruck (1990)](https://doi.org/10.1137/0403015 "Harmonic Analysis of Polynomial Threshold Functions").
+
+**Question for review.** At fixed horizon and the stated regularity, the exponents for the worst gap are the floor and the ceiling of half the horizon, depending on which decision must be correct. A common opening mean followed by a scalar mean per exchange suffices for matching constructions.
+
+**Evidence.** [Smooth upper and lower bounds](SMOOTHWIRE.md), [other regularity](REEDWIRE.md), [trained signs](PINWIRE.md), [comparison before training](INKWIRE.md).
+
+**Limits.** G and H share learned cells. A nonzero coefficient at the predicted order is compatible with a wrong decision. The bound changes when the scoring rule or regularity changes.
+
+## M. Noise limits with anonymous sites
+
+**Prior work.** Zero-error communication with side information, anonymous computation and stability of multiset representations are established subjects. Different send and receive restrictions lead to different tasks. See [Charpenay et al. (2023)](https://doi.org/10.1109/itw55543.2023.10161637 "Optimal Zero-Error Coding for Computing under Pairwise Shared Side Information") · [Blanc et al. (2026, arXiv)](https://arxiv.org/abs/2607.08358 "Computing in Anonymous Dynamic Networks with One-Bit Communications") · [Davidson and Dym (2025)](https://proceedings.iclr.cc/paper_files/paper/2025/hash/89d0d5c2f720921df93bbb8fef514571-Abstract-Conference.html "On the Hölder Stability of Multiset and Graph Neural Networks").
+
+**Question for review.** At fixed horizon and number of readings, the supremum uniform noise coefficient for anonymous exchange depends on whether idle sites transmit private information. Boundary attainment and the loss of a power of the decision margin are additional problems. The revised evidence extends the earlier finite constructions.
+
+**Evidence.** [Outer bound](MARKWIRE.md), [private transmissions](GRIDWIRE.md), [boundary](VERGEWIRE.md), [finite extension](SEVENWIRE.md), [multiple symbols](TWOWIRE.md).
+
+**Limits.** The exact initial calibration, continuity and absence of an internal comparison oracle are material. Some nondivisible boundary cases remain unresolved. The revision supersedes the earlier I record.
+
+## What would change this assessment?
+
+* An earlier result with the same assumptions and conclusion removes that claim of originality even if the notation or application differs.
+* A previously published more general theorem can subsume a proposed special case. Check the reduction and the sharp constants before attributing anything to the specialization.
+* A failed diagnostic stays failed. A later comparison motivated by a first result is exploratory on those same data. Repeating the calculation verifies the analysis. Only fresh draws with a fixed decision rule can address the corresponding replication question.
+* None of these experiments establishes a general advantage of electrical recurrence, human-like reasoning, or reliable behavior by a deployed companion.

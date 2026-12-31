@@ -6,7 +6,9 @@ The work began with two analyses of [Archive 190](https://github.com/Bosonoo/hyb
 
 ## Which evidence goes with which question?
 
-The initial pair of studies has grown into nine related questions. The following links pin the evidence used for each. The archive contains source, proofs, public measurements and the record of unsuccessful tests. The manuscripts are drafts for author review. These are specific claims open to challenge. There is no assertion of universal priority.
+For a comparison with the literature, begin with the [claim review](PAPER_CLAIMS.md). For code, see the [build record](PAPER_REBUILDS.md) and the [evidence sets](paper_materials.py).
+
+The table gives the first nine questions and their original snapshots. Follow-ups include [opposing exceptions](RULEPATCH_AUDIT.md) and a [fresh replication design](RULEPATCHR.md) for B, [the larger writer](INKRELAY.md) in P, [joint responses](SCOREFIELD_PROOF.md) in Q, [preserving margins](SCOREFLOOR_PROOF.md) in S and [additive winner patterns](CUBELABEL_PROOF.md) in T. The archive contains source, proofs, public measurements and the record of unsuccessful tests. The manuscripts are drafts for author review. These are specific claims open to challenge. There is no assertion of universal priority.
 
 | Question | Where to begin | Evidence snapshot |
 |---|---|---|

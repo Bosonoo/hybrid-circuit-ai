@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURCORNERS • Check robustness of the output decisions independently
+
+[Arithmetic and replay](FOURCORNERS_ARITHMETIC.md). The two matching calculations recover three different radii on a controlled two-assignment case. Four tests passed on synthetic inputs, covering a third rival, near ties, exhaustive permutations on twelve graphs and the contrast identity. This precedes training. These controls concern a score array and make no claim about stability of parameters or state.
+
 ## 2026-12-31 UTC • FOURCORNERS • Verify the two quantifier orders and specify a secondary margin analysis
 
 [Checker tests](FOURCORNERS_CHECKS.md) and [margin predictions](FOURCORNERS_MARGINS.md). The worst assignment and the number of fixed successful rectangles need not agree. Two independent scoring paths and direct enumeration passed on the synthetic fixtures. The secondary radii concern perturbations of logits only. Registration after draws and before the first fit of this study. Original decision gates unchanged.

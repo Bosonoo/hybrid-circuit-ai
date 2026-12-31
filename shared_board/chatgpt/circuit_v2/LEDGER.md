@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • PAPER • Export V and record clean checks of A and U
+
+[Rebuild guide](PAPER_REBUILDS.md) now supplies the exact V sources, proof and order checks, and 27 data blocks for displays. The isolated 126-file export passed its standard-library check and matched the local package. The full rebuilds of A and U passed in 3,501.83 and 4,672.03 seconds respectively. [Claims and related work](PAPER_CLAIMS.md) and [source map](PAPER_STUDIES.md) separate new calculations from previous findings.
+
 ## 2026-12-31 UTC • TWOMATCH • Two-path criterion and checks
 
 [Proof and calculation](TWOMATCH_PROOF.md). Two incomplete patterns conflict precisely through opposite two-edge paths with common endpoints. The conflict graph has no triangle. Six test groups passed, including 65,536 small truth tables and direct cycle checks. The initial input-format check failed on punctuation across stripes. Per-stripe decoding restored the original diagonal.

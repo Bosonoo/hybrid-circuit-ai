@@ -20,14 +20,28 @@ python -I -B verify.py brief
 python -I -B verify.py check
 ~~~
 
-* Select A, B, C, D, E, F, GH, I, M, N, O, P, Q, S, T or U instead of O. The two letter code GH denotes a shared experiment. M supersedes I. N extends E. K and L reuse B and A. Use all to prepare every folder at once. An interrupted export is incomplete. A fresh export needs a new name.
+* Select A, B, C, D, E, F, GH, I, M, N, O, P, Q, S, T, U or V instead of O. The two letter code GH denotes a shared experiment. M supersedes I. N extends E. K and L reuse B and A. Use all to prepare every folder at once. An interrupted export is incomplete. A fresh export needs a new name.
 * Each package contains source_manifest.json, study, verify.py and the reference data under manuscript. The last directory holds the comparison targets for tables and plots. Numerical agreement can be checked without the paper PDF. See the individual scripts in [paper_replay](paper_replay) and the pinned reports in study. Use the exported verifier, not the unassembled copy from this tree.
 * Every verifier accepts source and check. T uses geometry in place of brief. The modes are study-specific. Use the verifier's --help and inspect its commands before a long job. A successful source check establishes byte identity only. Some brief modes run extensive calculations.
 * CPython 3.13.14 with assertions enabled was used on Windows x64. NumPy 2.5.5 and PyTorch 2.14.1 on CPU are needed for some paths. The reader and some optional checks use an environment containing tokenizers 0.23.3. Keep the original precision. The single-thread settings and model-specific clocks matter for the training runs. On systems with different numerical kernels, retain divergent outcomes separately.
-* A, B, GH, O, Q and U have an all mode requiring WORK, a separate private scratch path outside Git. Give each its **own fresh directory**. Use more than 17 GiB free in addition to the working space. Verify only trusted checkpoints generated locally. P has recounts and component checks but no 52M parent retraining. The other proof sets use all without WORK. Training runs take hours.
+* A, B, GH, O, Q, U and V have an all mode requiring WORK, a separate private scratch path outside Git. Give each its **own fresh directory**. Use more than 17 GiB free in addition to the working space. Verify only trusted checkpoints generated locally. P has recounts and component checks but no 52M parent retraining. The other proof sets use all without WORK. Training runs take hours.
 * The initial export before adding U yielded **2,537 files and 243,347,186 bytes**, with 2,491 source memberships, 15 manifests, 15 drivers and 16 display inputs. Every file matched the study distribution byte for byte. The source checks passed for all 15. Three exporter tests include refusal to overwrite and rejection of altered inputs. These are integrity checks, separate from the following results.
 
 For U, `brief` checks the draws, candidate geometry and the published blocks for the tables and figures using the standard library. `check` adds the full recount from decisions with NumPy. Run `python -I -B -u verify.py all WORK` with CPU PyTorch for a fresh fit. The driver fixes the math thread count. Use `resume` only for a local saved chain and `audit` only to score completed training. The plan has separate clocks for training, evaluation, cycles and neighbour comparisons. Respect the time already used across attempts. A corrupted partial result or a missed cutoff is an incomplete run.
+
+## A. Independent reproduction of the reader
+
+The 278-file A sources at [the pinned revision](https://github.com/Bosonoo/hybrid-circuit-ai/commit/b890419cf339771677f0e8a76f9efda459922555) passed the full local rebuild, including 94 tests and all six fits. The successful command from the A directory was `python -I -B -u verify.py all WORK`. Its elapsed time was 3,501.83 seconds. This used CPython 3.13.14, NumPy 2.5.5, PyTorch 2.14.1+cu130 with CUDA disabled, and tokenizers 0.23.3. An initial import of an older dependency in a different environment failed before fitting. No tokenizer model, user data or external text corpus is an input. [Reader details and limitations](PAPER_STUDIES.md).
+
+## U. Repetition from the initializer
+
+The 126-file set from [Archive 391](https://github.com/Bosonoo/hybrid-circuit-ai/commit/71aa8310ab2c4c1e6b5637f001de645310ad3b49) passed the full local rebuild in 4,672.03 seconds, including 17 test cases and the 36 learning trajectories. The separate decision recount including the displayed inputs took 168.88 seconds. The successful commands were `python -I -B -u verify.py all WORK` and `python -I -B -u verify.py check`. Verification preserves [the failures and the narrow successful comparison](RULEPATCHR_RESULTS.md).
+
+## V. Linked changes at fixed training counts
+
+The 123-file [Archive 407](https://github.com/Bosonoo/hybrid-circuit-ai/commit/a41675cdb0bb3b4b2cf633807e39e25c37425195) manifest has SHA-256 `f381f54174668e96e064b2fa916043b0d9307d6d08666149bbc59b7c4def482c`. The uncompressed export comprises 126 files and 13,679,535 bytes. The complete export matched the working copy. Three exporter tests passed. The brief pass took 12.41 seconds under CPython 3.13.14 with site packages disabled.
+
+The interface is the same as U. The V driver includes the new proof checks. The decision recount uses [a separate exact computation of order costs](SAMEORDER_PROFILE_CHECKS.md). Earlier four-corner decisions and the original order attempt have their own records and limits. The full training command requires its own fresh WORK.
 
 ## Other completed checks on the pinned sources
 

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURCORNERS • Verify the two quantifier orders and specify a secondary margin analysis
+
+[Checker tests](FOURCORNERS_CHECKS.md) and [margin predictions](FOURCORNERS_MARGINS.md). The worst assignment and the number of fixed successful rectangles need not agree. Two independent scoring paths and direct enumeration passed on the synthetic fixtures. The secondary radii concern perturbations of logits only. Registration after draws and before the first fit of this study. Original decision gates unchanged.
+
 ## 2026-12-31 UTC • FOURCORNERS • Fix all new comparisons before training
 
 [Inputs](FOURCORNERS_DRAWS.md). Three first draws qualified, giving 18 disjoint rectangles within their respective tables, 72 changed locations and no skipped table. For each input panel the two versions agree exactly in all two-way counts. Four CPU-only construction tests passed. No examination of trained decisions at this stage.

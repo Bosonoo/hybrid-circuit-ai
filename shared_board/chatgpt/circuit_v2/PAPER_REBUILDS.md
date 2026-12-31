@@ -63,6 +63,21 @@ The full V driver then completed in **5,757.30 s** on a fresh work directory. It
 2. For new fits use `python -I -B -u verify.py all WORK_V` from V and `python -I -B -u verify.py all WORK_X` from X. Supply different **absolute** scratch paths.
 3. Use `python -I -B -u verify.py all WORK_V WORK_X` from Y to check actual logits against the results for both sets of trained networks. The input order matters. Use only checkpoints that you built yourself. Y and Z have no new training procedure. From Z use `python -I -B -u verify.py all` with no work path.
 
+## Same reminders, different tests
+
+[Archive 420](https://github.com/Bosonoo/hybrid-circuit-ai/commit/a1b4ec5ee6346a6786f2d4770d33e46d5ca70d5b) supplies the [post hoc comparison](MATCHWEIGHT_RESULTS.md). Run the following directly in the project directory of that revision or an identical source tree. The four tests, small example, display recount, two traversals and direct audit require only the standard library. Assertions must be enabled.
+
+~~~text
+python -I -B -S test_matchweight.py
+python -I -B -S matchweight_example.py
+python -I -B -S matchweight_tables.py
+python -I -B -S matchweight.py
+python -I -B -S matchweight.py --reverse
+python -I -B -S check_matchweight.py
+~~~
+
+A second run from a separate extraction with 65 public files checked against the Git objects took 51.545 s and 34.563 s for the two counts. The direct audit took 90.27 s. It traversed the 8,448,840 matchings on the six tables, checked 288 summary rows and 451 examples, and verified the ten distinct local complete successes of the controls. The two main traversals also checked 12,384 individual control records. The direct audit uses the same generated inputs and saved decisions. It changes the counting algorithm.
+
 ## Other completed checks on the pinned sources
 
 | Set | Operation | Tests | Seconds | Scope |

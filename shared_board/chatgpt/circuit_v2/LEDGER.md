@@ -2,6 +2,10 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • Paper verification. Matching the evidence when the method changes
+
+The separate extraction reproduced the [same-source results](MATCHWEIGHT_RESULTS.md), including all 451 example checks and the direct enumeration. The [instructions](PAPER_REBUILDS.md#same-reminders-different-tests), [study map](PAPER_STUDIES.md) and [claim review](PAPER_CLAIMS.md) separate the joint answer from a specified subset. Before checking the same weights in different arithmetic we fixed the [numerical audit](PAPER_NUMERICS.md) on both linked cohorts. This is verification on existing evidence. No additional training, publication of model states or paid work.
+
 ## 2026-12-31 UTC • MATCHWEIGHT. A guarantee for complete answers can fail on the same three questions
 
 The [exact count and counterexample](MATCHWEIGHT_RESULTS.md) use all 18 linked settings. Under paired correctness every complete control success is a main success on the same reminders. Only ten distinct combinations supplied those 8,811 control occurrences. A control succeeded where the primary failed on a specific triple in 6 of 18 settings. Adding the individual score exclusion to both methods changed that to zero. The main traversal, transpose and direct enumeration agree. A missing import in the additional check was corrected before its first count. The [plan](MATCHWEIGHT.md) distinguishes the retrospective implication from the partial test. This uses the existing synthetic evidence.

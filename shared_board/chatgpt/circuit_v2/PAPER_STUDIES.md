@@ -163,6 +163,19 @@ The full and partial optimizations use the [insertion computation](SAMEORDER_PRO
 
 The [rebuild record](PAPER_REBUILDS.md) distinguishes exact reproduction of the tables from fresh optimization. Every source set retains the results under competing decisions, including failed predictions.
 
+### W. Reading the evidence as one study
+
+The [combined experiment and visual guide](PAPER_RECOMBINATION.md) starts at the question of whether a network can recover an exception it has learned. The same experiment tests generalization on questions governed by the unmodified rule. A high score on recovery can coexist with a near-zero score on new questions. Reproduce W by combining U, V, X, Y and Z. The graph argument and its small exhaustive checks are available [separately](TWOMATCH_LIMIT.md). The viewer requires no model or credentials.
+
+| Purpose | Start here | What the comparison holds fixed |
+| --- | --- | --- |
+| Check a failed prediction | [V](FOURCORNERS_RESULTS.md) | Marginal counts in training |
+| Examine recovery without intact answers | [X](FOURCORNERSR_RESULTS.md) and [Y](SCOREPOOL_RESULTS.md) | Both source states and each model's intact predictions |
+| Test one explanation across several assignments | [Z](TWOMATCH_CYCLES.md) | The ranking, with each complete occurrence removed |
+| Compare the same examples with two methods | [Supplement](MATCHWEIGHT_RESULTS.md) | The rectangle, assignment, paired fits and required subset of questions |
+
+The last comparison is a retrospective analysis of G–L. See the [pre-count observations](MATCHWEIGHT.md) for the distinction between the anticipated complete-task implication and the later subset counts. Its [separate verification instructions](PAPER_REBUILDS.md#same-reminders-different-tests) use the repository directly. The supplemental files are outside the original 20 source sets. Do not combine the rows into an estimate of success on a fresh draw of training data.
+
 ### Retrieve an exact public evidence subset
 
 [The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. Set P adds 483 files, for 2,218 memberships and 1,894 distinct blobs. Set S adds 207 files, for 2,425 memberships and 1,906 distinct blobs. Set O adds 66 files, for 2,491 memberships and 1,955 distinct blobs. With set U, the 126 additional memberships give 2,617 entries and 2,012 distinct blobs. With set V there are 2,740 memberships and 2,111 distinct blobs. Sets X, Y and Z bring the total to 3,023 memberships and 2,196 distinct blobs across 20 sets. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.

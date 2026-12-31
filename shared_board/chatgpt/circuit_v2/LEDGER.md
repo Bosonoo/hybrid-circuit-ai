@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • INKRELAY • Freeze the 23-letter intervention and finish the missing matches
+
+The [existing writing-trace experiment](INKVEIL.md) distinguishes a shared signal from the identity of different replies on a single matched start. Here is the [new test](INKRELAY.md). For each of 270 actual histories vary each of 23 earlier station codes, holding the remaining input fixed. How well could a single optimal permutation work? What if the permutation could be chosen afresh on every history? Compare a visible station at the same turn, preserve all earlier MILEPOST, CABSHIFT and INKVEIL thresholds and report ordinary answers separately. The original regraders and training input checks passed. This is a prospective test on known tasks, with no new model results yet. No rental, live devices or private uploads.
+
 ## 2026-12-31 UTC • TILTCHECK • A portable evidence set for the entropy calculation
 
 [Set N](PAPER_STUDIES.md) pins 142 files, 25,137,467 bytes at Archive 319. Across the ten sets the [material checker](paper_materials.py) matched all 1,452 memberships representing 1,254 distinct blobs. In a separate extraction of N the source hashes, ten numerical displays, rational phase check and 25 unit tests matched. The mathematical proofs and limitations remain for independent review.

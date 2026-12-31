@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • CUBELABEL • Test what a choice pattern alone can exclude
+
+[Definition and chronology](CUBELABEL.md). Exploratory finite calculation produced five candidate obstructions for three switches, a candidate partition count and an eight-point boundary for successive one-class separation. Record what was known before checking the winner patterns in the two intervention studies. No new model, changes to decisions or performance claims. A separate certificate and verification will accompany the counting argument.
+
 ## 2026-12-31 UTC • SPLITINK • Stop at the first gradient check and clear the replay buffers
 
 Restoring the 32,000-step weight dictionary after the 100→110 parent replay left gradients from that replay on the frozen parameters. The inherited guard stopped the initial call before update one. No fitted child, endpoint or evaluation resulted. [The loader](splitink_train.py) now explicitly clears those temporary buffers and requires identical weight digests and no gradients. A synthetic regression test and all nine historical parent checks passed. Charge 15 seconds for the stopped ten-second process, use a fresh root and keep [every decision](SPLITINK.md) unchanged.

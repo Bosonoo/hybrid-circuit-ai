@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SAMEORDER • Exact upper limit on losses from sharing a two-source explanation
+
+[Proof and independent checks](SAMEORDER_PROOF.md). When four source groups form a rectangle, the additional number of disagreements from sharing the explanation is at most three sixteenths of the original paired opportunities. For two independent draws of two distinct values we characterize equality, including the case with some complete assignments. Two algorithms agreed on all 65,536 binary hit patterns, with exactly four absolute maximizers. Eight further tests passed. These are finite checks and a proof, separate from the active neural experiment. Predictions remain fixed.
+
 ## 2026-12-31 UTC • SAMEORDER • When an explanation must work across assignments
 
 [Separate secondary prediction](SAMEORDER.md). While the new networks train, fix a comparison between additive scores that can change with the whole source assignment and a single explanation shared across assignments. Minimize the number of lost paired hits, counting every assignment. A four-row example separates the two tests even without a complete rectangle in any individual assignment. No FOURCORNERS measurements have been read. No new fit or change to the existing gates.

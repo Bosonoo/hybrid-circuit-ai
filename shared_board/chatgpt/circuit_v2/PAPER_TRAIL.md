@@ -8,6 +8,18 @@ For a result cited in a study use the stated commit. The [ledger directory](EXPE
 
 The historical check here is pinned to [Archive 397](https://github.com/Bosonoo/hybrid-circuit-ai/tree/a4426d8faa453c381faa2e63b6e96d93ec17ad43/shared_board/chatgpt/circuit_v2/) on the V2 branch, starting immediately after the [hand branch](https://github.com/Bosonoo/hybrid-circuit-ai/tree/874ce12ea421e9ce18e30a4e34d29fb76ba64bd0). The command accepts HEAD or a full commit and can be rerun at later V2 milestones. The paper drafts and private files are outside the public archive.
 
+## Extension through the review collection
+
+Run the following in the V2 project directory of a full clone. The pin is [Archive 422](https://github.com/Bosonoo/hybrid-circuit-ai/commit/24622b77900b89d0c3d515653df1d41ba368d587), the evidence revision for the combined review index. It includes later analyses of the linked tables, the independent arithmetic check and the record of unsuccessful predictions. The original Archive 397 audit below remains separately reproducible.
+
+~~~text
+python -I -B paper_trail.py --ref 24622b77900b89d0c3d515653df1d41ba368d587
+~~~
+
+Through this point the history comprises 496 V2 commits. The original 70 predate inventories, 424 inventories match exactly and two intermediate inventories omit files already present in Git, as detailed below. Every inventory in the 25-commit extension matched. The tree contains 42,531 paths including eight inventory files. Over all revisions there were 42,531 additions, 20,175 modifications and zero deletions. The 61,520 distinct contents include 20,095 earlier versions no longer represented at the tip. There are 3,545 distinct document objects across revisions, including 2,307 earlier ones. The series SHA-256 is `9989c7d5240202ea84c185a941ce95188dcbebd084542610ef73b826346dc375`.
+
+The evidence revision identifies 3,119 ledger entries and 866 distinct identifiers. These numbers include mentions, controls, revisions and plans. The [publication guide](PUBLICATION.md) links to the individual tests and their outcomes. Identity checks do not establish scientific independence.
+
 ## Reconciliation of all 471 successive V2 commits through the pinned cutoff
 
 We started with an empty research directory at the base, inspected the complete changes between every pair of consecutive commits and checked parent identities. We allowed no history to be silently skipped or merged and no changes outside this directory. For every addition or replacement we read the object type and length from Git. We tracked each path, prior object and successor, and for every snapshot with a published inventory read that revision's actual root CSV and any lists named by it. We compared the sets of paths, byte lengths and Git blob identifiers. We then checked the final map against a separate walk of the Git tree. This is an identity and coverage check. It does not grade the scientific merit of each file, validate claims from filenames, ensure a particular license or inventory private storage.

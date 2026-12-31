@@ -2,6 +2,25 @@
 
 This branch follows the owner's December 19 request for the unpublished research, including unsuccessful and incomplete work. It is a research archive. No release or promotion follows from publication. Dates and costs inside earlier reports, including the archived handoff, apply at the time of those reports. The dated ledgers run newest first within each day. Use [the experiment index](EXPERIMENTS.md), [all ledger entries](metrics/research_entries.csv) and [the current cost record](COSTS.md).
 
+## Archives 385–422 · 31 December 2026 UTC
+
+[Archive 422](https://github.com/Bosonoo/hybrid-circuit-ai/tree/24622b77900b89d0c3d515653df1d41ba368d587/shared_board/chatgpt/circuit_v2/) is the reference point for the current review collection. It includes 42,523 public research files and eight inventory files. [The history check](PAPER_TRAIL.md) covers 496 V2 commits through this point. The [literature and claim review](PAPER_CLAIMS.md) discusses prior work and limitations. The author review files are separate. These materials do not establish priority or peer review.
+
+### Recovering exceptions by recombining recurrent states
+
+Two networks were taught different wrong answers on identical inputs. Can each recover its own exception using parts of two other states? Can the pair apply the correct rule to new questions? The controlled experiments used networks with 22,144 parameters. Keep them separate from the [large writer](PAPER_STUDIES.md#the-companion-results-remain-separate).
+
+| Evidence | Finding | Main qualification |
+| --- | --- | --- |
+| [Isolated exceptions](RULEPATCHR_RESULTS.md) | Each of nine paired comparisons recovered a fixed 8–13 of 23 exceptions for every permitted choice of sources. | Even the best common assignment recovered at most two of 114 untaught answers. Excluding intact winners removed the fixed-set advantage. |
+| [Linked exceptions](FOURCORNERS_RESULTS.md) | Changing four answers together preserved all pairwise counts. | The stronger prediction failed in three comparisons. |
+| [New linked tables](FOURCORNERSR_RESULTS.md) and [score exclusions](SCOREPOOL_RESULTS.md) | On three more tables and three starts per table, the main split beat the 43 alternatives in the fraction of assignments recovering a full rectangle, even with a separate common rival on both sources at every decision. | The fraction with that stronger exclusion ranged from 2.84% to 51.88%. The study used examiner interventions throughout. |
+| [Short contradictions](TWOMATCH_CYCLES.md) | All 124 observed conflicts had witnesses involving just two assignments. | The [sharp 2n bound](TWOMATCH_LIMIT.md) concerns a separate class of source graphs. |
+| [Same reminders](MATCHWEIGHT_RESULTS.md) | Every complete success by a control was also a main success on the same reminders. | Only ten distinct local control successes remained after collapsing repeats. The implication failed for smaller sets of questions. |
+| [Different numerical implementation](PAPER_NUMERICS_RESULTS.md) | All 38,088 ordinary decisions agreed. | 13 of 10,474,200 exchange decisions changed. Two single answers improved and no joint score changed. |
+
+Begin with the [combined results and interactive viewer instructions](PAPER_RECOMBINATION.md). The [rebuild guide](PAPER_REBUILDS.md) distinguishes display checks, full recounts, new parameter fits from the original initialisation and numerical checks using a second implementation. The [study map](PAPER_STUDIES.md) records the 20 exportable source sets and the follow-ups that share measurements. Use the actual revision of each study when reproducing a claim.
+
 ## Archives 310–384 · 30–31 December UTC
 
 The [research materials](PAPER_STUDIES.md) now include the extensions to the anonymous exchange and entropy studies, the larger writer's reply test, two-path feedback and decision margins, affine score feasibility and the comparison of opposite exceptions. The [claim review](PAPER_CLAIMS.md) separates proposed contributions from precedents. [Public reconstruction](PAPER_REBUILDS.md) covers 15 overlapping source sets with their original version checks, executable offline drivers and numerical display data. The original V2.5 weights and unpublished manuscripts remain outside the public tree.

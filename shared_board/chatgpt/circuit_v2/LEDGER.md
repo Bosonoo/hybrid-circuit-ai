@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • ONEANCHOR • Nine ranking tests and a common starting score
+
+[Question](ONEANCHOR.md), [finite proof and instructions](ONEANCHOR_PROOF.md), [independent checker](oneanchor_verify.py), [full score reconstruction](oneanchor_replay.py) and [counts](metrics/oneanchor_summary_001.csv). With separate slopes for each donor, all local winner cubes share an intercept if and only if they pass locally, agree at zero and the implied rankings form no cycle. Nine templates give all pair comparisons. A fixed numerical intercept is more restrictive. Twelve of 2,674 compatible words require an extra four-term condition, verified across the 557 rooted representatives with 5,958 nonzero weak lifts. Exponentially spaced intercepts along an acyclic ranking satisfy those conditions.
+
+On all 15,660 TWOINKS groups (each with 23 donors), 14,087 admit all losing intercepts tied and 1,571 require ranks. Two fail locally as before. No additional cycle, no exceptional word. No evidence that the learned logits themselves are additive. Exact integer verification, reverse generation, nine tests including malformed certificates, and independent checks of the constructed scores against all 23 labels. The first unit run rejected both deliberate corruptions with a key error. Explicit assertions now reject them before lookup. No change to the certificates. One CPU thread, within ten minutes for calculations and checks, no new training, rental or paid cost.
+
 ## 2026-12-31 UTC • ONEANCHOR • Make the unchanged scores agree across replacements
 
 [Registration](ONEANCHOR.md) after the conditional winner count on TWOINKS. An exploratory bounded fit with equal losing-class intercepts was inconclusive. Try exact certificates for 15,660 groups rather than inferring a contradiction from a failed numerical fit. An integer pivot routine has been tried on illustrative words. No across-donor group has been tested with it. No new fits or changed gates.

@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • CUBELABEL • Additional reproducibility checks on the finite results
+
+[Public aggregation script](cube_report.py). Recounted all retained sign tests and all 280 one-vertex deletions of the minimal restrictions. Fixed alphabet counts obtained by restoring class names, including 104 complete labelings at two labels and 76,518,043,097 at 23. The independent certificates and original orders are unchanged. On TWOINKS 187,878 of the 360,180 cubes are constant, 91,016 change along just one switch, 69,379 along two and 11,907 along all three. On SPLITINK the corresponding counts are 13,683, 6,971, 4,196 and 584. These additional descriptive measurements concern the same rows and include repeated cases. A switch counts if at least one edge in its direction changes winner. No search, training, new adoption threshold or additional data.
+
+Run python -I -B cube_report.py for the public count tables. The optional --check argument takes the display JSON from the matching article edition for consistency checks. Use the separate theorem verifiers as well. The displays and this script are supplementary to the original proofs.
+
 ## 2026-12-31 UTC • FOOTBRIDGE • Both further starts failed before the first examination
 
 [Replication and commands](FOOTBRIDGE_REPLICATION.md), [scalar report](metrics/footbridge_status_001.csv), [public check](footbridge_record.py). All three modes at start 2 failed the original trigger construction at step 2,048. The recorded worst gap was negative even though it was positive earlier. In all three at start 3 a normalized bias of magnitude 11,731 exceeded the coefficient cap of 10,000. Independent retrospective reconstruction in fresh processes in opposite orders reproduced all scalar records, including all three first-writer weight hashes. No schedule, pivot, checkpoint, seed or limit changed.

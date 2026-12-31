@@ -2,6 +2,10 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • SCOREPOOL • TWOMATCH • Opposite results on the same fresh assignments
+
+[Score pooling](SCOREPOOL_RESULTS.md) passed in all nine J–L settings. Complete retrieval despite a superior rival on both original sources at each of eight decisions occurred on 2.84–51.88% of assignments. One J2 alternative exhibited this on 332. The two [short-conflict predictions](TWOMATCH_RESULTS.md) failed on K1. No ordinary conflict occurred there. The copy-excluded conflict can come from two previously complete patterns. Both new results reuse FOURCORNERSR, cost no additional training and have separate verification passes.
+
 ## 2026-12-31 UTC • FOURCORNERSR • Recovery when neither source gives either answer
 
 [All nine J–L fit pairs](FOURCORNERSR_RESULTS.md) exceeded all 43 alternatives both in the best joint count and in the fraction of source assignments with at least one complete copy-excluded rectangle. All 36 networks mastered practice. The fraction ranged from 27.60% to 77.21%. Only six exceeded one half and a control succeeded on 332 assignments of J2. The previous, different test failed again at L1. Best paired rule use reached at most one of 114. All 288,000 updates ran locally with zero paid compute. The 1,763,541 assignments across the three tables reuse states and seeds.

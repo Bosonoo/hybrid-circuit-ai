@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SAMEORDER • Independent checks before trained outcomes
+
+[Verification](SAMEORDER_PARTIAL_CHECKS.md). Five tests passed, including exhaustive calculation on all 3,628,800 orders of the sharp example and direct counts on 36 irregular graphs. One malformed-input test initially got a different error type. A membership assertion now handles the missing arc explicitly. The common-indicator case always has zero additional cost from accommodating complete and incomplete cases together. The four-corner display code awaits measurements. No predictions have changed.
+
 ## 2026-12-31 UTC • SAMEORDER • Prediction for incomplete contexts
 
 [Additional diagnostic](SAMEORDER_PARTIAL.md). Can one additive explanation still fail after removing every group of four simultaneous paired successes, separately for each rectangle? We separate the cost among the remaining hits from the cost of accommodating both groups with one order. Recorded during the new fits before reading neural outcomes, with the input geometry and preceding studies known. No change to the earlier tests.

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCORECONE • Fix the gain comparison before optimizing it
+
+[Secondary question and counting rules](SCORECONE.md). The fixed unit-gain extrapolation missed 354 of 754 successful double interventions in the larger Vary comparison. This next diagnostic gives the alternative much more freedom. How many of those successes can any three real weights on the original and two single interventions preserve, sharing them across the six answers and across a panel? Include a separate-weight upper bound per pair and per question, score differences beyond the two named rivals, all earlier fits and the unsuccessful controls. This uses observed outcomes, so it is no new held test. One local CPU thread. Four hours and 400 MiB maximum within the usual storage safeguard. No training, deployment or paid cost. No gain results at this entry.
+
 ## 2026-12-31 UTC • CUBELABEL • Reproducible evidence selection
 
 [Set T](PAPER_STUDIES.md) pins 88 Git files at Archive 351 for the local and common-intercept theorems, the four-switch obstruction and empirical checks. Checked all 1,540 set memberships (1,339 distinct blobs) against their exact revisions using python -I -B paper_materials.py all. In an independent directory starting from the T subset, the mathematical checks, 23 tests, display counts, reverse and forward reconstructions, empirical applications and certificate checks completed in 249.8 seconds with standard-library Python 3.13.14. This is a same-data reproducibility test. It reuses recorded choices, without retraining. Local author-review drafts and typesetting files remain separate.

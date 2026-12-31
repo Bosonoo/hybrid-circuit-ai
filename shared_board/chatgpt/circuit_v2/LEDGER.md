@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREANGLE • The four competitors alone usually force only a small change of direction
+
+[Plan](SCOREANGLE.md), [derivation](SCOREANGLE_PROOF.md), [all faces](metrics/scoreangle_faces_001.csv) and [summaries](metrics/scoreangle_summary_001.csv). All 179 certificates remained eligible. Forward and reverse passes and the second rational verifier agreed on all 716 faces with no ambiguous minimizing index. The check clock reached 121.1 seconds including allowance, with no rental.
+
+The median infimum of the fraction of squared length outside the span in the 94 main Vary questions was 0.000060945. This fraction exceeds 0.0001 in 35 questions and 0.001 in three. None exceeds 0.01. The median ratio of lower bound to measured displacement was 0.000068167. The four-row witness certifies a real obstruction but by itself usually does not require a large effect. Beating all 22 rivals may require a larger deviation. No alternative decoder was evaluated.
+
 ## 2026-12-31 UTC • SCOREANGLE • Freeze the row deletion formula and independent arithmetic
 
 [Derivation and data dictionary](SCOREANGLE_PROOF.md), [solver](scoreangle.py), [transposed pencil check](scoreangle_verify.py) and [synthetic controls](test_scoreangle.py). Six tests passed. They include direct simplex examples with exact infima of 1/12 and 1/50, positive rescalings, a common kernel, exact threshold checks and deliberate record changes. The proof uses a simplex section of the cone of successful states. The four earlier rivals give a lower bound for the complete decision. No empirical angle optimum inspected before freezing.

@@ -8,7 +8,7 @@ The work began with two analyses of [Archive 190](https://github.com/Bosonoo/hyb
 
 For a comparison with the literature, begin with the [claim review](PAPER_CLAIMS.md). For code, see the [build record](PAPER_REBUILDS.md) and the [evidence sets](paper_materials.py).
 
-The table gives the first nine questions and their original snapshots. Follow-ups include [opposing exceptions](RULEPATCH_AUDIT.md) and a [fresh replication design](RULEPATCHR.md) for B, [the larger writer](INKRELAY.md) in P, [joint responses](SCOREFIELD_PROOF.md) in Q, [preserving margins](SCOREFLOOR_PROOF.md) in S and [additive winner patterns](CUBELABEL_PROOF.md) in T. The archive contains source, proofs, public measurements and the record of unsuccessful tests. The manuscripts are drafts for author review. These are specific claims open to challenge. There is no assertion of universal priority.
+The table gives the first nine questions and their original snapshots. Follow-ups include [opposing exceptions](RULEPATCH_AUDIT.md) and a [fresh replication](RULEPATCHR_RESULTS.md) for B, [the larger writer](INKRELAY.md) in P, [joint responses](SCOREFIELD_PROOF.md) in Q, [preserving margins](SCOREFLOOR_PROOF.md) in S and [additive winner patterns](CUBELABEL_PROOF.md) in T. The archive contains source, proofs, public measurements and the record of unsuccessful tests. The manuscripts are drafts for author review. These are specific claims open to challenge. There is no assertion of universal priority.
 
 | Question | Where to begin | Evidence snapshot |
 |---|---|---|
@@ -117,9 +117,25 @@ python -I -B exception_sources.py --reverse
 python -I -B exception_tables.py
 ```
 
+### U. A new test of fixed exception recovery
+
+The [prediction](RULEPATCHR.md) came before the [draws](RULEPATCHR_DRAWS.md). We tested a property found retrospectively in O. On three new tables crossed with three new initializations, each main fixed count exceeded the largest total for any of 35 alternatives. The main condition had to keep the same addresses under every legal source choice. Each alternative could pick its most favorable assignment of questions. Neither the earlier joint criterion nor the stronger comparison excluding all copying opportunities passed. See the [paired counts, controls and limitations](RULEPATCHR_RESULTS.md).
+
+* The set contains 126 files from [Archive 391](https://github.com/Bosonoo/hybrid-circuit-ai/commit/71aa8310ab2c4c1e6b5637f001de645310ad3b49). It includes the comparison tables for the two prior cohorts. Use sets B and O to repeat the two earlier training runs.
+* In a fresh export from [paper_rebuild.py](paper_rebuild.py) run these commands **from NEW/U**. The package validates all 19 displays. The worked example uses one specific changed answer on the first table to show why some pairs cannot occur and why the possible pairs have unequal weights.
+
+~~~text
+python -I -B -S verify.py brief
+python -I -B -S study/rulepatchr_walk.py
+python -I -B verify.py check
+python -I -B -u verify.py all WORK
+~~~
+
+The short checks use CPython 3.13.14. The third command adds NumPy 2.5.5 and calculates the distributions and both sets of secondary tests from the preserved decisions. The last command also fits the networks from initialization with CPU PyTorch 2.14.1, measures the interventions in both orders and recalculates the comparisons. Use a new trusted absolute path WORK outside Git with at least 17 GiB remaining. See [the rebuild record](PAPER_REBUILDS.md) for environment and interruption details. The [two-label check](BICOLOR_RESULTS.md) and the [neighbour checks](PIVOTFRAME_RESULTS.md) are separate predictions with separate failures.
+
 ### Retrieve an exact public evidence subset
 
-[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. Set P adds 483 files, for 2,218 memberships and 1,894 distinct blobs. Set S adds 207 files, for 2,425 memberships and 1,906 distinct blobs. Set O adds 66 files, for 2,491 memberships and 1,955 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
+[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. With the 88 files in T there are 1,540 memberships and 1,339 distinct blobs. Set Q adds 195 files, for 1,735 memberships and 1,498 distinct blobs. Set P adds 483 files, for 2,218 memberships and 1,894 distinct blobs. Set S adds 207 files, for 2,425 memberships and 1,906 distinct blobs. Set O adds 66 files, for 2,491 memberships and 1,955 distinct blobs. With set U, the 126 additional memberships give 2,617 entries and 2,012 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
 
 In a full clone with the revisions listed in the manifest, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all sets. Use original Git bytes, including LF endings.
 

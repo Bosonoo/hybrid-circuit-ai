@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREHULL • Freeze the exact contraction and certificate checks
+
+[Reproduction guide](SCOREHULL_CHECKS.md), [extractor](scorehull_extract.py) and [public solver](scorehull.py). All seven pure arithmetic tests and three synthetic input checks passed. The archived decision and proof lists give 3,822 individual references across both panels, including 179 recorded failures of unrestricted mixtures. No new geometric results yet.
+
 ## 2026-12-31 UTC • SCOREHULL • Check the readout before rounding
 
 [Secondary analysis plan](SCOREHULL.md) after the [SCORECONE](SCORECONE.md) counts. Test whether all four-rival certificates survive recomputation with exact products at the input to the final scalar normalization. Use every qualifying reference from every course. Keep both rank-deficient cases and failures. No new training.

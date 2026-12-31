@@ -2,6 +2,13 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • CUBELABEL • Verify five obstructions and the eight-point limit
+
+[Proof and commands](CUBELABEL_PROOF.md). All 4,140 partitions checked with integer witnesses. The five minimal forbidden types characterize realizability. Distance counts 2,674 / 1,388 / 77 / 1 at 0 / 1 / 2 / 3 changes. Pairwise tests alone miss 126 infeasible partitions. Successive deletion of affinely separable classes is exact on up to eight arbitrary binary points. A nine-point example fails. The [independent checker](cubelabel_verify.py) covers all 12,870 eight-point supports on four bits, all 490 relevant three-colour partitions per support, with 3,013 integer certificates for the surviving cases at orbit representatives. Seven tests passed. No optimizer, rentals, external data or device input.
+
+* [TWOINKS](metrics/cubelabel_twoinks_cases_001.csv) has just 2 of 360,180 winner cubes incompatible with any additive logit classifier, both central rectangle obstructions. No low-gap omissions. For Vary the full [paired interaction pattern](metrics/cubelabel_twoinks_focus_001.csv) of E and L working together but failing singly occurred 99/90/36 times on the main panel. None of those pairs had an incompatible winner cube on any of the six partner questions. This is a permissive test with separate offsets and coefficients for every donor, history and question. It does not affirm linearity in the circuit. The common-offset and actual-score questions are different.
+* Both enumeration directions and the separate integer check agreed. SPLITINK in progress. No new fitted answer used here.
+
 ## 2026-12-31 UTC • CUBELABEL • Test what a choice pattern alone can exclude
 
 [Definition and chronology](CUBELABEL.md). Exploratory finite calculation produced five candidate obstructions for three switches, a candidate partition count and an eight-point boundary for successive one-class separation. Record what was known before checking the winner patterns in the two intervention studies. No new model, changes to decisions or performance claims. A separate certificate and verification will accompany the counting argument.

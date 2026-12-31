@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREFIELD • Test all 22 competitors using the existing cases
+
+[Plan](SCOREFIELD.md). Finish the comparison of observed and necessary displacements with all 22 competing outputs instead of the four sufficient for strict impossibility. The earlier four-row angles are known. Use the same 179 questions and Gram contractions with additional squared distances between anonymous output rows of the publicly rebuildable synthetic parents. Require certified intervals with explicit unresolved cases. No new fitting or operational intervention.
+
 ## 2026-12-31 UTC • SCOREANGLE • The four competitors alone usually force only a small change of direction
 
 [Plan](SCOREANGLE.md), [derivation](SCOREANGLE_PROOF.md), [all faces](metrics/scoreangle_faces_001.csv) and [summaries](metrics/scoreangle_summary_001.csv). All 179 certificates remained eligible. Forward and reverse passes and the second rational verifier agreed on all 716 faces with no ambiguous minimizing index. The check clock reached 121.1 seconds including allowance, with no rental.

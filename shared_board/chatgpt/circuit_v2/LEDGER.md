@@ -2,6 +2,10 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • FOURCORNERSR • Recovery when neither source gives either answer
+
+[All nine J–L fit pairs](FOURCORNERSR_RESULTS.md) exceeded all 43 alternatives both in the best joint count and in the fraction of source assignments with at least one complete copy-excluded rectangle. All 36 networks mastered practice. The fraction ranged from 27.60% to 77.21%. Only six exceeded one half and a control succeeded on 332 assignments of J2. The previous, different test failed again at L1. Best paired rule use reached at most one of 114. All 288,000 updates ran locally with zero paid compute. The 1,763,541 assignments across the three tables reuse states and seeds.
+
 ## 2026-12-31 UTC • SAMEORDER • First proof search incomplete
 
 [Attempt and ranges](SAMEORDER_ATTEMPT.md). The first forward proof reached the 3,600 second cutoff during the last-vertex check on H. The original program wrote no aggregate. No reverse or dependent calculation began under that allowance. The [separately timed calculation](SAMEORDER_RESULTS.md) had already completed all full and reduced objectives. It uses the same observations and keeps the failure of this first attempt intact.

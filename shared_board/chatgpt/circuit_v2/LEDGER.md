@@ -2,6 +2,14 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TILTPRISM • A smaller product can win by a fixed proportion
+
+[Proof](TILTPRISM_PROOF.md) of an eventual finite list for each fixed alphabet with at least three letters, including a loss from requiring the largest feasible box. The argument uses the shared probability reduction in [TILTTHREE](TILTTHREE_PROOF.md). [Finite checks](TILTPRISM_RESULTS.md) across 652,148 histograms of boxes at 158,143 caps, with smaller volumes winning at 129,115. No one of 280,636 eligible cost arrays on the specified grids beat the best box. There were 420 winning identities. [Eight tests](test_tiltprism.py), forward and reverse checks passed with all 25 files matching. This does not give a finite cutoff in dimension. No new paid work.
+
+## 2026-12-31 UTC • TILTTHREE • The third binary family and where it wins
+
+[Results](TILTTHREE_RESULTS.md). Thirds beat both other constructions at 158 of 3,175 caps. Removing the 2/3 cost hurt at 90. All 423,132 grid comparisons, including matched enlargements, stayed at or below the proposed values with 274 identities. A stronger finite shortcut about individual vertex types failed in 405 of 1,158 comparisons of budgets and dimensions. All four files repeated exactly. [Subsequent analysis](TILTTHREE_PHASE.md) gives a phase region of area 0.01187495 to eight decimal places, a sharp lower limiting coefficient e/864^(1/4) for M≥d² and a sequence where the subordinate costs affect the log optimum at order 1/d. [Rational check](tiltphase.py) passed. Analytic phases are distinct from finite trial frequencies.
+
 ## 2026-12-31 UTC • TILTTHREE • A half-probability tilt forces a single jump scale
 
 [Research proof](TILTTHREE_PROOF.md) of an eventual exact maximum over three families for independent binary symbols. It treats caps growing arbitrarily quickly relative to the deficit d. The proof uses the gap immediately below the cutoff, a Poisson limit, and a finite comparison controlling tiny deviations and the integer floor. There is no explicit onset in d or claim of independent peer review. [Nine controls](test_tiltthree.py) passed. The [grid program](tiltthree_check.py) was started against the [fixed design](TILTTHREE.md). Its numerical results are separate from the mathematical argument.

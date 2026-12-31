@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TWOINKS • Freeze the test of the feedback tick
+
+[The three paths and all eight combinations](TWOINKS.md) will be tested on every old WRITEBACK start without updating the model. The late-only test already failed. A 100-pair claim at all starts cannot be rescued because of the ordinary ceiling at start three. The question is how many blocked switches become possible when the answer also changes the recurrent state on its first tick. Report both the old absolute test and the independently specified recovery fraction. CPU only. This is a protocol, without any new evidence yet.
+
 ## 2026-12-31 UTC • SPURTRACK • Register executable comparison before the six new fits
 
 The [preregistered 52M comparison](SPURTRACK.md) now has [pinned data, scoring and a replay protocol](SPURTRACK_CHECKS.md). Each of the three input pairs passed the checks on all 1,024 batches. First preflight stopped on the assumption of equal first-prompt lengths. Aligned each member on its own turn delimiter instead. Verified unchanged masks, true within-batch marginals and exact teacher labels by separately reconstructing all 682 exchanged visits per course pair. This changes no selection or criterion. Ten tests passed, including synthetic score corruption, loss of an old visit and one-way suppression. No new learned result here. No rental.

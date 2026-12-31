@@ -29,6 +29,10 @@ python -I -B verify.py check
 
 For U, `brief` checks the draws, candidate geometry and the published blocks for the tables and figures using the standard library. `check` adds the full recount from decisions with NumPy. Run `python -I -B -u verify.py all WORK` with CPU PyTorch for a fresh fit. The driver fixes the math thread count. Use `resume` only for a local saved chain and `audit` only to score completed training. The plan has separate clocks for training, evaluation, cycles and neighbour comparisons. Respect the time already used across attempts. A corrupted partial result or a missed cutoff is an incomplete run.
 
+### Check of the complete source distribution
+
+A new export of all 20 sets included 3,023 source files with repetition. Adding the 20 manifests, 20 drivers and 21 display files yielded 3,084 files and 320,390,978 bytes. All 20 source checks passed and each file agreed byte for byte with the working distribution. The [combined reduction and the offline viewer](PAPER_RECOMBINATION.md) gave the same values via the public export. These are integrity checks. See the individual studies below for the runs actually trained from scratch.
+
 ## A. Independent reproduction of the reader
 
 The 278-file A sources at [the pinned revision](https://github.com/Bosonoo/hybrid-circuit-ai/commit/b890419cf339771677f0e8a76f9efda459922555) passed the full local rebuild, including 94 tests and all six fits. The successful command from the A directory was `python -I -B -u verify.py all WORK`. Its elapsed time was 3,501.83 seconds. This used CPython 3.13.14, NumPy 2.5.5, PyTorch 2.14.1+cu130 with CUDA disabled, and tokenizers 0.23.3. An initial import of an older dependency in a different environment failed before fitting. No tokenizer model, user data or external text corpus is an input. [Reader details and limitations](PAPER_STUDIES.md).

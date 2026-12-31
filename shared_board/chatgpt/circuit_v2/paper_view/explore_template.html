@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>Recombining recurrent states · Evidence explorer</title>
+<style>
+:root{--ink:#172d37;--txt:#264654;--line:#c6d3d7;--muted:#4a636f;--sea:#07595d;--fog:#eff4f4;--hit:#d0e8e2;--orange:#9d391a;--warm:#fcdfca;--paper:#fffdf8;color:var(--ink);background:#f2f4f3;line-height:1.5;font-family:Calibri,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0}
+main{width:min(calc(100% - 52px),1200px);margin:24px auto 54px}
+h1,h2,h3{font-family:Cambria,Georgia,serif;font-weight:600;line-height:1.14;margin:0}
+h1{font-size:clamp(30px,3.3vw,44px);letter-spacing:-.035em}
+h2{font-size:24px;margin:0 0 7px}
+h3{font-size:20px}
+p{margin:5px 0 10px}
+.mini,label,.kicker{font-size:13px;font-weight:600;color:var(--muted)}
+.kicker{color:var(--sea);text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px}
+.top,.even{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top{padding:0 0 18px}
+.intro{font-size:17px;color:var(--muted);margin-bottom:0;max-width:805px}
+.tag{border-radius:4px;font-family:Consolas,monospace;padding:7px 9px;border:1px solid var(--line);background:white;white-space:nowrap;font-size:13px}
+.filters{display:grid;grid-template-columns:1.45fr 1.2fr 1fr .91fr 1.34fr;gap:15px;padding:16px 0;border-block:1px solid var(--line)}
+select,button,input{font:inherit;color:var(--ink);background:white;border:1px solid #8aa0aa;padding:7px 9px;border-radius:5px;font-size:15px;font-weight:500;min-width:0}
+input[type=range]{accent-color:var(--sea);padding:0;width:100%;height:22px;cursor:pointer}
+button:hover,select:hover{background:#eaf2f1}
+button,select{cursor:pointer}
+select{display:block;margin-top:5px;width:100%}
+button:disabled{opacity:.65;cursor:auto}
+:focus-visible{outline:3px solid #1c6dd5;outline-offset:3px}
+button.next{background:var(--sea);color:white;border-color:var(--sea);font-weight:600}
+button.next:hover{background:#083f45}
+button.next:disabled{background:var(--fog);color:var(--txt);border-color:#a1b6bc;opacity:1}
+.score{display:grid;grid-template-columns:repeat(4,1fr);margin:20px 0 14px;border-radius:6px;background:var(--ink);color:white}
+.score>div{padding:15px 22px;border-right:1px solid #52636a}
+.score>div:last-child{border:none}
+.score small{font-size:14px;color:#c6dce1;display:block}
+.score b{font-size:31px;line-height:1.12;display:block;margin:4px auto;font-weight:600;font-variant-numeric:tabular-nums}
+.score em{font-size:18px;font-style:normal;color:#bcdad8}
+.score span{font-size:13px;color:#d5e4e6}
+.content{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px}
+.pane,details{background:white;padding:20px 24px;border:1px solid #d4dfdf;border-radius:7px}
+small,.desc{font-size:14px;color:var(--muted)}
+.desc{margin:.35em 0 1em}
+.steps{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.steps label{font-size:15px}
+#num{width:113px;appearance:textfield;font-variant-numeric:tabular-nums}
+.arrow{padding-inline:14px;font-weight:700}
+#slider{margin:12px 0}
+.pick{padding-top:16px;border-top:1px solid var(--line)}
+#cases{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:12px 0}
+.cell{min-height:60px;padding:4px 0;color:var(--muted);border:1px solid #c1ced1;border-radius:4px;background:#f6f8f8;position:relative}
+.cell:hover{border-color:var(--ink)}
+.cell b,.cell span{display:block;font-variant-numeric:tabular-nums;line-height:1.2}
+.cell span{font-size:12px;margin-top:3px;color:inherit}
+.cell b{font-size:17px}.cell.fixed b::before{content:"✓";font-size:10px;margin-right:2px}.cell.hit b::before{content:"+";font-size:11px;margin-right:2px}.cell.blocked b::before{content:"×";font-size:11px;margin-right:2px}
+.cell.hit,.box.hit{background:var(--hit);border-color:#8cbbb3;color:#113b3c}
+.cell.fixed{color:white;background:var(--sea);border-color:var(--sea)}
+.cell.blocked{background:var(--warm);border-color:#dab293;color:#743118}
+.cell[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px;box-shadow:0 0 0 1px white inset}
+.key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
+.key span{display:inline-flex;align-items:center;gap:5px}
+.key i{width:12px;height:12px;display:inline-block;border-radius:3px;border:1px solid #9cb1b7}
+#sources{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 12px}
+.src{background:var(--fog);padding:11px 12px;border-radius:5px}
+.src b{display:block;font-size:23px;line-height:1.1;font-weight:600;margin:5px 0}
+.src .em{color:var(--sea);text-decoration:underline;text-underline-offset:3px}
+.src small{font-size:13px}
+.data{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.data td,.data th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right}
+.data td:first-child,.data th:first-child{text-align:left;padding-left:0}
+.data th{color:var(--muted);font-size:13px;font-weight:600}
+.data td.yes{background:#e2f1ec;color:#0e5451;font-weight:600}
+.data td.no{background:#fbede4;color:#8d3315;font-weight:600}
+.stat{font-weight:600;margin:14px auto 5px;color:var(--sea)}
+.stat.no{color:#8d3315}
+#note{background:#f9f6ea;border-left:3px solid #ba712d;padding:9px 12px;color:#443722;margin:10px 0;font-size:14px}
+details{margin-top:13px;font-size:15px}
+summary{color:var(--sea);cursor:pointer;font-size:16px;font-weight:600}
+details p{max-width:920px}
+#chain{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+#chain span{font:14px Consolas,monospace;padding:5px 9px;background:var(--fog);border-radius:4px}
+#chain span.live{background:var(--hit);color:var(--sea)}
+.barrow{display:flex;align-items:center;gap:10px;height:25px;font-size:14px}
+.barrow b:first-child{width:30px}
+.barrow b:nth-of-type(2){width:90px;text-align:right;font-variant-numeric:tabular-nums}
+.barrow div{width:min(70%,600px);background:var(--fog);height:10px}
+.barrow i{display:block;height:100%;background:var(--sea)}
+.barrow.on i{background:#be5f2a}
+footer{margin-top:17px;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+#warning{background:var(--warm);padding:22px;border:1px solid #bf7049}
+@media(max-width:960px){.content{grid-template-columns:1fr}.tag{display:none}.filters{grid-template-columns:1fr 1fr 1fr}.score>div{padding:13px}.score b{font-size:25px}}
+@media(max-width:650px){.top{display:block}.top button{margin-top:12px}.filters label:last-child{grid-column:span 2}.filters select{font-size:14px}.filters .kicker{font-size:12px}#cases.quads{grid-template-columns:repeat(6,1fr)}#cases.quads b{font-size:12px}#cases.quads .cell span{font-size:10px}#cases.quads{gap:4px}main{width:calc(100% - 24px);margin-top:14px}.filters,.score{grid-template-columns:1fr 1fr;gap:10px}.score{gap:0}.score>div{border-bottom:1px solid #415763}.pane,details{padding:16px}.steps{gap:6px}.steps label{width:100%}.arrow{padding-inline:11px}.intro{font-size:15px}.cell span{font-size:11px}.cell{min-height:54px}.even{display:block}.src{padding:8px}.src b{font-size:20px}#cases{grid-template-columns:repeat(4,1fr);gap:7px}}
+@media print{main{width:100%;margin:3px}.filters,.arrow,#other,#slider,#reset{display:none}.score{print-color-adjust:exact}.content{display:block}.pane,.score,details{break-inside:avoid}body{background:white}}
+.insight{margin-top:18px}
+.insight[hidden],#intro-walk[hidden]{display:none!important}
+.insight h2{margin:8px 0}
+.joint{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;margin-top:12px}
+.joint>div{min-width:0}
+.joint p{line-height:1.45;margin:6px 0 10px}
+.joint h3{font-size:15px;margin:5px 0}
+#certificates{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cert{padding:14px;border-radius:9px;border:1px solid var(--line)}
+.cert.true{background:#e8f5ef}
+.cert small{font-size:12px;font-weight:700;letter-spacing:.04em}
+.cert table{width:100%;font-size:13px;text-align:right;font-variant-numeric:tabular-nums;margin-top:9px}
+.cert table th:first-child,.cert table td:first-child{text-align:left}
+.cert table td,.cert table th{font-size:12px;padding:7px 2px;border:none}
+#block-choices{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#block-choices button{padding:9px 3px;font-size:13px}
+#block-choices button[aria-pressed="true"]{background:var(--ink);color:white}
+#intro-walk{padding:11px 16px;margin-bottom:14px}
+#exhibit{white-space:normal;padding:12px 14px}
+#source-wins{font-size:13px;margin:10px 0;color:var(--txt)}
+@media(max-width:900px){.joint{grid-template-columns:1fr}}
+@media(max-width:570px){#certificates{grid-template-columns:1fr}.cert table{max-width:300px}#intro-walk{white-space:normal}}
+.duel{border:1px solid #b0c7c5;border-radius:8px;background:white;margin:0 0 18px}
+.duel summary{cursor:pointer;color:var(--sea);font-weight:650;padding:14px 18px}
+.duel[open] summary{background:var(--fog)}
+.duel-body{padding:18px}
+.duel h2{margin:6px 0}
+.duel select{max-width:520px;margin-bottom:7px;white-space:normal}
+#pairboth{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0 6px}
+.pairfit{background:var(--paper);border:1px solid #c9d7d5;border-radius:8px;padding:16px;min-width:0}
+.pairfit table{width:100%;text-align:center;font-size:15px;border-collapse:separate;border-spacing:3px;table-layout:fixed}
+.pairfit th{font-weight:500;color:var(--muted);font-size:14px;line-height:1.35;padding:4px}
+.pairfit td{border-radius:4px;background:#e9eeef;padding:8px 2px;font-weight:600;line-height:1.4}
+.pairfit td.ok{background:var(--hit)}
+.pairfit td.test{background:var(--sea);color:#fff}
+.pairfit td.test small{color:#f2fffe;font-weight:600}
+.pairfit td small,.pairfit th small{display:block;font-size:13px;font-weight:400}
+.pairfit .rank{color:var(--sea);font-size:17px;font-weight:650;margin:13px 0}
+.pairfit button{width:100%}
+#logic{background:var(--fog);padding:10px 18px;color:var(--txt);border-radius:5px}
+@media(max-width:650px){#pairboth{grid-template-columns:1fr;gap:12px}.pairfit{padding:11px}.duel-body{padding:13px}.pairfit th{font-size:13px}.pairfit td{font-size:14px}.pairfit h3{font-size:17px}#pairchoice{font-size:14px}.pairfit td small{font-size:12px}}
+</style></head>
+<body>
+<main>
+<header class="top">
+<div><div class="kicker">Evidence explorer &nbsp; · &nbsp; Recombining recurrent states</div>
+<h1>Can the same sources recover two different answers?</h1>
+<p class="intro">Two networks studied conflicting answers. Choose a set of 23 reminders, then inspect what each network recalls when parts of two reminders are combined.</p></div>
+<button id="reset">Reset example</button>
+</header>
+<div id="warning" role="alert">Loading the decision records. This file requires JavaScript and works offline.</div>
+<section id="show" hidden>
+<div class="filters">
+<label>Table and start<select id="fit"></select></label>
+<label>State partition<select id="cut"></select></label>
+<label>Orientation<select id="orient"><option value="0">Forward</option><option value="1">Reversed</option></select></label>
+<label>Weight decay<select id="decay"><option value="1">0.2</option><option value="0">Zero</option></select></label>
+<label>Counting rule<select id="strict"><option value="0">Both correct</option><option value="1">Exclude copy opportunities</option></select></label>
+</div>
+<button class="next" type="button" id="intro-walk" hidden>Explore a rectangle with eight decisive answers</button>
+<details class="duel" id="duel" hidden>
+<summary>Compare two incomplete sets of answers</summary>
+<div class="duel-body">
+<div class="kicker">A test for addition of separate scores</div>
+<h2>Two assignments demand opposite rankings</h2>
+<p>Each card below contains only part of a successful rectangle. Read them together. Can separate scores for the two sources explain every highlighted win?</p>
+<label>Verified comparison<select id="pairchoice"></select></label>
+<p class="mini" id="pairlabel"></p>
+<div id="pairboth" aria-live="polite"></div>
+<p class="mini">Each cell shows the required symbols in the two networks. A tick means both responses counted. The dark cells make up the comparison. All coordinates and symbols start at zero.</p>
+<div id="logic"></div>
+<p class="mini">The list contains one example for each qualifying fit, scoring rule and rectangle. Opening an assignment sets the main controls to the conditions shown here. Changing the controls leaves this example fixed.</p>
+</div>
+</details>
+<div class="score" id="scores" aria-live="polite"></div>
+<div class="content">
+<section class="pane">
+<div class="kicker">01 &nbsp; / &nbsp; Change the sources</div>
+<h2>One assignment for every question</h2>
+<p class="desc">Each row and column must appear exactly once. The slider visits every legal assignment in a fixed order. Both networks get the same source locations.</p>
+<div class="steps"><label for="num">Assignment</label><input type="number" id="num" step="1" min="1"><span id="den"></span><button class="arrow" id="prev" aria-label="Previous assignment">←</button><button class="arrow" id="next" aria-label="Next assignment">→</button></div>
+<input type="range" min="1" step="1" id="slider" aria-label="Assignment index">
+<div class="pick"><div class="even"><h3 id="panel">Exceptions</h3><span class="mini" id="guide">Select a cell to inspect</span></div>
+<div id="cases"></div>
+<div class="key"><span><i style="background:#07595d"></i>Always counted</span><span><i style="background:#d0e8e2"></i>Counted here</span><span><i style="background:#f6f8f8"></i>Miss</span><span><i style="background:#fcdfca"></i>Excluded hit</span></div>
+</div>
+</section>
+<section class="pane">
+<div class="kicker">02 &nbsp; / &nbsp; Follow one question</div>
+<div class="even"><h2 id="address"></h2><span id="rule" class="tag"></span></div>
+<div id="sources"></div>
+<table class="data"><thead><tr><th>Decision</th><th>Left</th><th>Right</th></tr></thead><tbody id="tape"></tbody></table>
+<div id="explain" aria-live="polite"></div>
+<button id="other" class="next"></button>
+<div id="note" hidden></div>
+</section>
+</div>
+<section id="score-test" class="pane insight" hidden>
+<div class="kicker">03 &nbsp; / &nbsp; What the two scores allow</div>
+<h2 id="monotone-title">Could the sources be combined by ranking alone?</h2>
+<p id="both-summary" class="desc"></p>
+<div class="joint">
+<div><p id="block-count"></p><div id="block-choices"></div>
+<div id="source-wins"></div>
+<button id="exhibit" class="next" type="button">Show eight wins that pooling cannot explain</button></div>
+<div id="certificates"></div></div>
+<p class="desc" id="certificate-limit">Each rival is chosen to maximize its smaller advantage over the required answer. If the rival scored at least as high on both sources, giving the required answer a unique win needs more than a rule that preserves both rankings. A different rival is allowed for each decision. Scores are shown rounded and compared at full precision.</p>
+</section>
+<details><summary>View all 23 reminders in this assignment</summary>
+<p>Each pair names a row and a column. The highlighted reminders are the ones used by the selected question. The source locations are shared, while the two sets of network states are separate.</p><div id="chain"></div></details>
+<details><summary>How often does each total occur?</summary>
+<p>Each bar counts complete assignments yielding the indicated number of paired hits. The orange bar contains the selected assignment. These choices share sources and are dependent observations.</p><div id="bars"></div></details>
+<details><summary>Test definitions, controls and limits</summary>
+<p><strong>Inputs.</strong> Each table contains 529 questions. A network is trained on 300. Another 115 supply possible reminders. The remaining 114 assess whether both networks can independently give the same clean rule answer. Row and column indices and the 23 answers are numbered from 0. A dash indicates no unique winner with the required lead.</p>
+<p><strong>Edited answers.</strong> On D, E and F we changed one answer per row and column, keeping total answer frequencies the same. On tables G through L, six rectangles each contain four changes. The two training versions have identical symbol counts within each row and within each column. Completing a rectangle requires both networks to recover all four taught answers.</p>
+<p><strong>Coordinates.</strong> With the original partition, the row reminder supplies both integrated vectors and the column reminder both delayed inputs. The First partition uses both states from layer one for the row, the Cross partition its integrated state plus the second delay. Cut 0 to Cut 7 are the eight recorded random masks. Reversing any partition exchanges the two roles. Each mask takes 64 coordinates from each of two states. Only tables G through L use First and Cross.</p>
+<p><strong>Scoring.</strong> A success requires the correct winner in each version with a lead greater than one millionth. For the stricter test, a hit is excluded if either intact reminder would already yield its version’s target. That exclusion also applies to the separate rule questions in this viewer. An opportunity to copy is not evidence of copying. The paper reports the primary rule results without this exclusion.</p>
+<p><strong>Counting.</strong> To number the assignments, process rows by increasing number of source choices, breaking ties by row number, then try columns in increasing order. Count the remaining perfect matchings at each branch. The viewer reconstructs source choices from that count, retrieves decisions from the archived model responses, tests if each local source pair extends to a matching and checks results against the published totals. The ordering belongs to this viewer.</p>
+<p><strong>Limits.</strong> The viewer never contacts a server. All values are synthetic. A human examiner specifies the target coordinates and the intervention. The networks did not choose to search for these answers. See the article and technical supplements for the failed criteria, secondary analyses and proofs.</p></details>
+<footer id="source"></footer>
+</section>
+</main>
+<script id="archive" type="application/json">%%INSERT%%</script>
+<script>
+"use strict";
+function demand(ok,why){ if(!ok)throw Error(why); }
+function buildGraph(g) {
+  const edges=g.edges,N=23,ALL=(1<<N)-1;
+  const idx=Array.from({length:N},()=>Array(N).fill(-1)), available=Array(N).fill(0);
+  edges.forEach(([r,c],e)=>{idx[r][c]=e; available[r]|=1<<c;});
+  const pop=x=>{let a=0;while(x){x&=x-1;a++}return a;};
+  const rows=Array.from({length:N},(_,i)=>i).sort((i,j)=>pop(available[i])-pop(available[j])||i-j);
+  const memo=new Uint32Array(1<<N);
+  function size(i,mask) {
+    if(i==N)return 1;
+    if(memo[mask])return memo[mask]-1;
+    let w=0;
+    for(let y=available[rows[i]]&mask; y; y&=y-1){
+      const b=y&-y;
+      w+=size(i+1,mask^b);
+    }
+    demand(w<4294967294,"count overflow");
+    memo[mask]=w+1;
+    return w;
+  }
+  demand(size(0,ALL)===g.count,"assignment count");
+  function walk(index,forced) {
+    let mask=ALL, rsrc=[], csrc=[], rank=0;
+    if(!forced)demand(0<=index&&index<g.count&&Number.isInteger(index),"assignment range");
+    for(let i=0;i<N;i++){
+      const r=rows[i];
+      for(let y=available[r]&mask; y; y&=y-1) {
+        const b=y&-y,c=31-Math.clz32(b), total=size(i+1,mask^b);
+        if(forced ? forced[r]===c : index<total){
+          demand(total>0,"impossible assignment");
+          mask^=b; rsrc[r]=csrc[c]=idx[r][c]; break;
+        }
+        rank+=total; if(!forced)index-=total;
+      }
+      demand(rsrc[r]>=0,"missing row");
+    }
+    demand(mask===0&&new Set(rsrc).size===23,"assignment");
+    return {rsrc,csrc,rank};
+  }
+  function extend(...pins){
+    const cols=Array(N).fill(-1), rs=new Set(); let taken=0;
+    for(const i of pins){
+      const [u,v]=edges[i]; if(rs.has(u)||cols[v]!==-1)return null;
+      rs.add(u); cols[v]=u; taken|=1<<v;
+    }
+    let seen=0;
+    function grow(r){
+      for(let y=available[r]; y; y&=y-1) {
+        const bit=y&-y;
+        if(seen&bit)continue;
+        seen|=bit;
+        const c=31-Math.clz32(bit);
+        if(cols[c]===-1||grow(cols[c])){cols[c]=r;return true;}
+      }
+      return false;
+    }
+    for(const r of rows)if(!rs.has(r)){seen=taken;if(!grow(r))return null;}
+    const complete=[];
+    cols.forEach((r,c)=>complete[r]=c);
+    return walk(0,complete);
+  }
+  const cache=[];
+  function local(goal){
+    if(cache[goal])return cache[goal];
+    const [i,j]=g.goals[goal],list=[];
+    for(let a=0;a<23;a++)if(idx[i][a]>=0)for(let b=0;b<23;b++)if(idx[b][j]>=0){
+      const e=idx[i][a],f=idx[b][j],x=extend(e,f);
+      if(x!==null)list.push([e,f,x.rank]);
+    }
+    demand(list.length>0,"support");
+    return cache[goal]=list;
+  }
+  return {g,walk,local,extend};
+}
+function link(graph,fit,decay,cut,reverse,strict) {
+  const {g}=graph, ix=g.masks.indexOf(cut), suffix=decay?"":"0";
+  const [left,right]=["left","right"].map(a=>fit.arms[a+suffix]);
+  const rows=[left.letters[ix],right.letters[ix]];
+  const key=(decay?"1":"0")+"/"+cut+(reverse?"_reverse":"")+"/"+(strict?"strict":"paired");
+  const [fix,lo,hi,hist]=fit.expect[key];
+  const set=new Set(hist.map(([x,y])=>x+":"+y));
+  const val=(s,j)=>s.charCodeAt(j)-97;
+  function rival(src,e,f,target) {
+    const a=src.scores[e],b=src.scores[f];
+    let id=-1,gap=-Infinity;
+    for(let j=0;j<23;j++)if(j!==target){
+      const m=Math.min(a[j]-a[target],b[j]-b[target]);
+      if(m>gap){gap=m;id=j}
+    }
+    return {id,gap,values:[[a[target],a[id]],[b[target],b[id]]]};
+  }
+  function judge(t,e,f){
+    const x=t.length===5?t[3]:t[2],y=t.length===5?t[4]:t[2];
+    const pos=reverse?115*f+e:115*e+f;
+    const a=val(rows[0],pos),b=val(rows[1],pos);
+    const le=val(left.direct,300+e),lf=val(left.direct,300+f);
+    const re=val(right.direct,300+e),rf=val(right.direct,300+f);
+    const copy=le===x||lf===x||re===y||rf===y,raw=(a===x&&b===y);
+    const evidence=left.scores?[rival(left,e,f,x),rival(right,e,f,y)]:null;
+    const impossible=evidence!==null&&evidence.every(v=>v.gap>=0);
+    return {t,e,f,x,y,a,b,le,lf,re,rf,raw,copy,hit:raw&&(!strict||!copy),evidence,impossible};
+  }
+  const always=Array.from(fix,ch=>ch==="1"), options=[];
+  g.goals.forEach((t,i)=>{
+    const s=graph.local(i).map(([e,f,rank])=>({...judge(t,e,f),rank}));
+    demand(s.every(u=>u.hit)===always[i],"inconsistent fixed test");
+    options.push(s);
+  });
+  function read(index){
+    const m=graph.walk(index);
+    demand(m.rank===index,"unrank");
+    const act=t=>judge(t,m.rsrc[t[0]],m.csrc[t[1]]);
+    const cells=g.goals.map(act),test=g.reserved.map(act);
+    const total=cells.filter(u=>u.hit).length, transfer=test.filter(u=>u.hit).length;
+    const done=g.blocks.map(p=>p.every(j=>cells[j].hit));
+    demand(set.has(total+":"+transfer)&&total>=lo&&total<=hi,"unrecorded score");
+    return {m,cells,test,total,transfer,done};
+  }
+  function exhibit(){
+    if(!left.scores)return null;
+    for(const [block,ids] of g.blocks.entries()){
+      const x=ids[0],y=ids.find(k=>g.goals[k][0]!==g.goals[x][0]&&g.goals[k][1]!==g.goals[x][1]);
+      demand(y!==undefined,"incomplete rectangle");
+      for(const a of options[x]) if(a.raw&&a.impossible) for(const b of options[y]) if(b.raw&&b.impossible){
+        const m=graph.extend(a.e,a.f,b.e,b.f); if(!m)continue;
+        const v=read(m.rank);
+        if(ids.every(j=>v.cells[j].raw&&v.cells[j].impossible))return {rank:m.rank,choice:x,block};
+      }
+    }
+    return null;
+  }
+  return {always,options,lo,hi,hist,read,exhibit};
+}
+function conflict(data,record){
+  const [code,mode,num,r1,r2,b1,b2,e,f,h,i,j,k,l,m,axis]=record;
+  const fit=data.fits[code],g=data.graphs[code[0]],ids=g.blocks[num-1];
+  demand((mode==="paired"||mode==="strict")&&(axis==="r"||axis==="c"),"header");
+  const view=link(buildGraph(g),fit,1,"physical",false,mode==="strict");
+  const pick=(rank,flags,y0,y1,x0,x1)=>{
+    const q=view.read(rank-1);
+    const cells=ids.map(t=>q.cells[t]);
+    demand(!q.done[num-1]&&cells.map(c=>+c.hit).join("")===flags,"incomplete");
+    demand(cells.every((c,p)=>c.e===[y0,y1][p>>1]&&c.f===[x0,x1][p%2]),"local donors");
+    demand(cells[0].x===cells[3].x&&cells[1].x===cells[2].x&&cells[0].x!==cells[1].x,"pattern");
+    demand(cells.every(c=>c.x===cells[0].y||c.x===cells[0].x)&&cells.every(c=>c.y!==c.x),"reversal");
+    return {rank,cells};
+  };
+  const a=pick(r1,b1,e,f,h,i),b=pick(r2,b2,j,k,l,m);
+  const row=axis==="r",paths=row?[[0,1],[2,3]]:[[0,2],[1,3]];
+  demand(r1!==r2,"distinct assignments");
+  demand(row?(h===l&&i===m&&e!==j&&f!==k):(e===j&&f===k&&h!==l&&i!==m),"endpoints");
+  const parts=[a,b].map(p=>{
+    const index=paths.findIndex(t=>t.every(s=>p.cells[s].hit));
+    demand(index>=0,"path");
+    return {...p,index,path:paths[index]};
+  });
+  demand(parts[0].index!==parts[1].index,"opposed");
+  return {parts,g,ids,code,mode,num,row,axes:row?["row","column"]:["column","row"],
+          donors:row?[h,i]:[e,f],marks:[a.cells[0].x,a.cells[0].y]};
+}
+const $=id=>document.getElementById(id),str=n=>n.toLocaleString("en-US");
+const data=JSON.parse($("archive").textContent);
+const label=v=>v<23?String(v):"—";
+const nameOf=x=>({physical:"Integrated / delay",random:"Cut 0",lower:"First",outer:"Cross"})[x]||("Cut "+x.slice(3));
+let graph,now,current,index=0,chosen=0,other=null,results;
+function items(list){return list.map(([k,t])=>'<option value="'+k+'">'+t+'</option>').join("")}
+function change(){
+ const code=$("fit").value,g=data.graphs[code[0]],fit=data.fits[code];
+ if(!graph||graph.g!==g){
+   let old=$("cut").value;
+   graph=buildGraph(g);
+   $("cut").innerHTML=items(g.masks.map(t=>[t,nameOf(t)]));
+   $("cut").value=g.masks.includes(old)?old:g.masks[0];
+   $("slider").max=$("num").max=g.count;
+   $("den").textContent="of "+str(g.count);
+   index=0;chosen=0;
+ }
+ now=link(graph,fit,+$("decay").value,$("cut").value,+$("orient").value,+$("strict").value);
+ $("source").textContent="Hybrid Circuit AI  ·  "+code+"   /   Table "+g.id+"   /   Start "+fit.seed+"   /   Source "+g.revision;
+ move(index);
+}
+function move(n){
+ const g=graph.g, m=g.goals.length;
+ index=Math.min(Math.max(Math.round(n)||0,0),g.count-1);
+ results=now.read(index);
+ $("prev").disabled=index===0;$("next").disabled=index===g.count-1;
+ $("slider").value=$("num").value=index+1;
+ const tile=(tag,num,suffix,s)=>'<div><small>'+tag+'</small><b>'+num+' <em>'+suffix+'</em></b><span>'+s+'</span></div>';
+ const f=now.always.filter(Boolean).length;
+ const range=now.lo===now.hi?String(now.lo):now.lo+"–"+now.hi;
+ const joint=results.done.filter(Boolean).length;
+ $("scores").innerHTML=tile("Paired hits here",results.total,"/ "+m,"Selected assignment")+
+ tile("Fixed hits",f,"/ "+m,"Same cells in every assignment")+
+ tile("Worst to best total",range,"/ "+m,str(g.count)+" assignments")+
+ tile("New rule questions",results.transfer,"/ 114","Paired hits here");
+ $("panel").textContent=g.blocks.length?"Complete rectangles · "+joint+" of 6":"23 edited answers";
+ $("guide").textContent=g.blocks.length?"One rectangle per column. The four corners run from a to d in row order.":"Select a cell to inspect";
+ const order=g.blocks.length?[0,1,2,3].flatMap(i=>g.blocks.map(b=>b[i])):Array.from({length:m},(_,i)=>i);
+ $("cases").classList.toggle("quads",!!g.blocks.length);
+ $("cases").innerHTML=order.map((j,k)=>{
+   const z=results.cells[j];
+   const name=g.blocks.length?("R"+(1+k%6)+" · "+("abcd"[Math.floor(k/6)])):String(j+1).padStart(2,'0');
+   const css=now.always[j]?"fixed":z.hit?"hit":z.raw?"blocked":"";
+   const spoken=now.always[j]?"fixed":z.hit?"correct":z.raw?"excluded":"miss";
+   const s="Row "+z.t[0]+", column "+z.t[1]+", "+spoken;
+   return '<button class="cell '+css+'" type="button" data-id="'+j+'" aria-pressed="'+(j===chosen)+'" aria-label="'+s+'" title="'+s+'"><b>'+name+'</b><span>'+z.t[0]+', '+z.t[1]+'</span></button>';
+ }).join("");
+ const t=new Map();
+ for(const [x,y,n]of now.hist)t.set(x,(t.get(x)||0)+n);
+ $("bars").innerHTML=Array.from(t).map(([n,h])=>'<div class="barrow '+(n===results.total?"on":"")+'"><b>'+n+'</b><div><i style="width:'+100*h/g.count+'%"></i></div><b>'+str(h)+'</b> <span>'+(100*h/g.count).toFixed(2)+'%</span></div>').join("");
+ inspect();
+}
+function inspect(){
+ const g=graph.g,z=results.cells[chosen],{t,e,f,x,y,a,b,le,lf,re,rf,raw,hit,copy}=z;
+ const first=g.edges[e],second=g.edges[f];
+ document.querySelectorAll("[data-id]").forEach(btn=>btn.setAttribute("aria-pressed",+btn.dataset.id===chosen?"true":"false"));
+ $("address").textContent="Row "+t[0]+" and column "+t[1];
+ $("rule").textContent="Rule → "+t[2];
+ function src(pair,k){
+  const tag=k===0?"Row source":"Column source";
+  return '<div class="src"><small>'+tag+'</small><b>'+pair.map((x,j)=>j===k?'<span class="em">'+x+'</span>':x).join(' , ')+'</b><small>Row, column</small></div>';
+ }
+ $("sources").innerHTML=src(first,0)+src(second,1);
+ const row=(k,i,j,out=false)=>'<tr><td>'+k+'</td><td class="'+(out?(i===x?"yes":"no"):"")+'">'+label(i)+'</td><td class="'+(out?(j===y?"yes":"no"):"")+'">'+label(j)+'</td></tr>';
+ $("tape").innerHTML=row("Taught answer",x,y)+row("Row source alone",le,re)+row("Column source alone",lf,rf)+row("Combined state",a,b,true);
+ const support=now.options[chosen], all=support.length, good=support.filter(o=>o.hit).length;
+ const alt=support.find(o=>o.hit!==hit);
+ const free=support.find(o=>o.copy!==copy&&o.raw===raw);
+ const choice=alt||free;
+ other=choice?choice.rank:null;
+ $("other").disabled=!choice;
+ $("other").textContent=alt?(hit?"Show a failing assignment":"Show a successful assignment"):free?(copy?"Remove the copy opportunity":"Show a copy opportunity"):"Same status for every assignment";
+ const note=hit?(now.always[chosen]?"Counted in every assignment":"Both answers correct here"):raw?"Correct, excluded by the copy test":"The two answers do not both match";
+ $("explain").innerHTML='<div class="stat '+(hit?"":"no")+'">'+note+'</div><p class="desc">'+good+' of '+all+' legal source pairs count as hits at this address. A local pair can recur in many assignments.</p>';
+ $("note").hidden=false;
+ $("note").textContent=(copy?"An intact source already predicts its own network’s target. It is possible to copy at least one answer.":"Neither version gets its target from an intact source. Choosing only between intact winners cannot supply the two answers.")+" The clean rule gives "+t[2]+".";
+ certify(z);
+ $("chain").innerHTML=results.m.rsrc.map(k=>'<span class="'+((k===e||k===f)?"live":"")+'">'+g.edges[k].join(", ")+'</span>').join("");
+}
+function certify(z) {
+ const p=$("score-test"); p.hidden=!z.evidence;
+ if(p.hidden)return;
+ const g=graph.g;
+ const b=g.blocks.findIndex(row=>row.includes(chosen));
+ const ids=g.blocks[b];
+ const n=ids.filter(i=>results.cells[i].raw).length;
+ const f=ids.flatMap(i=>results.cells[i].evidence).filter(d=>d.gap>=0).length;
+ $("block-count").innerHTML="<strong>Rectangle "+(b+1)+"</strong> &nbsp; "+n+" of 4 paired hits. "+f+" of 8 target decisions ruled out for pooling.";
+ $("block-choices").innerHTML=ids.map(k=>'<button data-pick="'+k+'" aria-pressed="'+(chosen===k)+'">Row '+g.goals[k][0]+' · Col '+g.goals[k][1]+'</button>').join("");
+ const tag=$("decay").value+"/"+$("cut").value+(+$("orient").value?"_reverse":"");
+ const [a,N,h,u]=data.fits[$("fit").value].extreme[tag];
+ $("both-summary").textContent=str(a)+" of "+str(N)+" assignments for this setting recover a complete rectangle with all eight correct answers ruled out by the score test. One assignment may work on several rectangles.";
+ $("source-wins").textContent=str(h)+" successes in "+str(u)+" eligible rectangle occurrences.";
+ const fmt=v=>v.toFixed(3).replace("-","−");
+ $("certificates").innerHTML=z.evidence.map(({id,gap,values},j)=>{
+   const goal=j?z.y:z.x, win=j?z.b:z.a;
+   return '<div class="cert '+(gap>=0)+'"><small>'+(j?"RIGHT":"LEFT")+'   /   '+(win===goal?"HIT":"MISS")+'</small><h3>'+(gap>=0?"Pooling ruled out":"Pooling possible")+'</h3><table><thead><tr><th>Source</th><th>Goal '+goal+'</th><th>Rival '+id+'</th></tr></thead><tbody>'+values.map(([a,b],i)=>'<tr><td>'+(i?"Column":"Row")+'</td><td>'+fmt(a)+'</td><td>'+fmt(b)+'</td></tr>').join("")+'</tbody></table><p class="desc">Combined state chose '+label(win)+'.</p></div>';
+ }).join("");
+ $("exhibit").disabled=!a;
+ $("exhibit").textContent=a?"Show eight wins that pooling cannot explain":"No such rectangle in this setting";
+}
+function demonstration(){
+ const found=now.exhibit();demand(found!==null,"No supporting assignment");
+ chosen=found.choice;move(found.rank);
+ $("score-test").scrollIntoView({block:"center"});
+}
+function illustrate(){
+ const record=data.duels[$("pairchoice").value];
+ const {code,mode,num,ids,parts,axes,row,g,marks,donors}=conflict(data,record);
+ const [held,varying]=axes;
+ const coord=id=>"("+g.edges[id].join(", ")+")";
+ const label=mode==="strict"?"excluding copy opportunities":"counting both correct";
+ const [x,y]=marks;
+ const term=i=>varying+" "+g.edges[donors[i]][Number(row)];
+ $("pairlabel").textContent=code+" · Rectangle "+num+" · Forward physical partition · Decay 0.2 · "+label+".";
+ const pair=parts.map(({rank,cells,index,path},p)=>{
+   const title="Assignment "+(p?"B":"A")+" · "+str(rank);
+   const th=(axis,u,id)=>"<th scope=\""+(axis?"col":"row")+"\">"+(axis?"Column ":"Row ")+u.t[axis]+"<small>"+coord(id)+"</small></th>";
+   const top='<tr><th>Sources</th>'+th(1,cells[0],cells[0].f)+th(1,cells[1],cells[1].f)+'</tr>';
+   const body=[0,2].map(off=>"<tr>"+th(0,cells[off],cells[off].e)+[off,off+1].map(i=>{
+     const c=cells[i],kind=path.includes(i)?"test":c.hit?"ok":"";
+     return '<td class="'+kind+'">'+c.x+' / '+c.y+'<small>'+(c.hit?"✓ hit":c.raw?"excluded":"miss")+'</small></td>';
+   }).join("")+"</tr>").join("");
+   const constIndex=cells[path[0]].t[Number(!row)];
+   return '<article class="pairfit"><h3>'+title+'</h3><table aria-label="'+title+'">'+top+body+"</table>"+
+    '<p class="rank">At '+held+" "+constIndex+", "+term(index)+" must outrank "+term(1-index)+'.</p>'+
+    '<button data-set="'+p+'" type="button">Open assignment '+(p?"B":"A")+'</button></article>';
+ });
+ $("pairboth").innerHTML=pair.join("");
+ $("logic").innerHTML="<p><strong>Why this matters.</strong> Consider the first network’s score for "+x+" minus its score for "+y+". In each dark pair the "+held+" source stays fixed. If we add the two sources’ scores, this shared contribution cancels when we compare the cells. The source that wins for "+x+" must have the higher contribution to this difference.</p><p>The same two "+varying+" sources, "+coord(donors[0])+" and "+coord(donors[1])+", appear on both cards. The two rankings contradict one another. No single set of separate additive scores explains all four wins. Other ways of combining the sources are possible.</p>";
+ $("pairboth").onclick=e=>{
+   const b=e.target.closest("button[data-set]");if(!b)return;
+   const part=parts[+b.dataset.set];
+   $("fit").value=code; $("decay").value="1"; $("orient").value="0"; $("strict").value=String(+(mode==="strict"));
+   change(); $("cut").value="physical"; change(); chosen=ids[part.path[0]]; move(part.rank-1);
+   $("num").focus({preventScroll:true}); $("scores").scrollIntoView({block:"start"});
+ };
+}
+function pairs(){
+ if(!data.duels?.length)return;
+ const options=data.duels.map(([code,mode,num],i)=>[i,code+" · R"+num+" · "+(mode==="paired"?"Ordinary":"Exclude copies")]);
+ $("duel").hidden=false; $("pairchoice").innerHTML=items(options);
+ $("pairchoice").onchange=illustrate; illustrate();
+}
+function reset(){
+ const starter=data.fits.D2?"D2":Object.keys(data.fits)[0];
+ $("fit").value=starter;
+ $("decay").value="1";$("strict").value=$("orient").value="0";
+ $("cut").value="physical";
+ index=0;chosen=0;change();
+ chosen=Math.max(0,now.options.findIndex((a,j)=>now.always[j]&&a.some(o=>o.copy)&&a.some(o=>!o.copy)));
+ inspect();
+}
+function failed(e){$("show").hidden=true;$("warning").hidden=false;$("warning").textContent="This calculation could not be verified. "+(e.message||e);}
+window.addEventListener('error',failed);
+try{
+ $("fit").innerHTML=items(Object.keys(data.fits).map(x=>[x,x+(data.graphs[x[0]].blocks.length?" · Linked":" · Isolated")]));
+ for(const k of ["fit","cut","orient","decay","strict"])$(k).onchange=change;
+ $("cases").onclick=ev=>{const btn=ev.target.closest("button");if(!btn)return;chosen=+btn.dataset.id;inspect()};
+ $("slider").oninput=()=>move(+$("slider").value-1);
+ $("num").onchange=()=>move(+$("num").value-1);
+ $("prev").onclick=()=>move(index-1);$("next").onclick=()=>move(index+1);
+ $("other").onclick=()=>{if(other!==null)move(other)};
+ $("reset").onclick=reset;
+ $("block-choices").onclick=e=>{let el=e.target.closest("[data-pick]");if(el){chosen=+el.dataset.pick;inspect();$("block-choices").querySelector('[aria-pressed="true"]').focus({preventScroll:true})}};
+ $("exhibit").onclick=demonstration;
+ const ex=Object.keys(data.fits).find(i=>data.fits[i].extreme?.["1/physical"]?.[0]>0);
+ $("intro-walk").hidden=!ex;
+ $("intro-walk").onclick=()=>{
+    $("fit").value=ex; $("cut").value="physical"; $("decay").value="1"; $("orient").value="0"; $("strict").value="1";
+    change();demonstration();
+ };
+ pairs();reset();$("warning").hidden=true;$("show").hidden=false;
+}catch(e){failed(e)}
+</script></body></html>

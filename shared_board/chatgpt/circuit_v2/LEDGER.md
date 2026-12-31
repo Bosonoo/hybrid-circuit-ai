@@ -2,6 +2,10 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • Recreate the combined results and explore individual source assignments
+
+The [combined guide](PAPER_RECOMBINATION.md) links five source sets and all negative controls. Exporting the 20 studies produced 3,084 files. Every byte matched the corresponding working copy. From that export the program recovered all 16 numerical blocks and rebuilt the offline viewer identically. The viewer test covered 2,232 settings, 11,160 selected assignment reads, 4,393 local combinations and 117 short conflict examples. The remaining seven conflict records involve controls and are included in the full directed-graph audit. No training, manuscript or private state is embedded in the viewer.
+
 ## 2026-12-31 UTC • Bound how many assignments an order conflict can require
 
 After the exhaustive network audit, proved the worst minimum is exactly 2n for the two independent distinct-label choices with n labels per role. The result concerns one rectangle and deterministic corner responses. The upper bound handles deletion of each complete pattern. The lower example works even without the deletion. No claim about arbitrary sparse donor graphs.

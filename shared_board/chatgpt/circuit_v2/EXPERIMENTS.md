@@ -1,6 +1,6 @@
 # Experiment index
 
-3111 ledger entries mention 866 distinct identifiers. Identifiers include revisions, aliases, historical controls and referenced runs. A mention or a registration establishes no pass. The linked entries give the date, method, pass line, assumptions, controls, predictions or reported outcome. A result can appear in a later entry under a different heading.
+3112 ledger entries mention 866 distinct identifiers. Identifiers include revisions, aliases, historical controls and referenced runs. A mention or a registration establishes no pass. The linked entries give the date, method, pass line, assumptions, controls, predictions or reported outcome. A result can appear in a later entry under a different heading.
 
 [All entries in order within each ledger](metrics/research_entries.csv) includes entries without a V2 identifier. [Publication scope](PUBLICATION.md) explains the evidence and the private exclusions. [File inventory](PUBLIC_FILES.csv) lists all programs, tests, settings, reports and the numbered score file lists by their Git object ID. Open the numbered lists under metrics for the individual score tables.
 
@@ -915,7 +915,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [BEAT](BEAT.md) | [18·289](LEDGER_18.md?plain=1#L289) [18·355](LEDGER_18.md?plain=1#L355) |
 | [BELL](BELL.md) | [19·1212](LEDGER_19.md?plain=1#L1212) [19·1246](LEDGER_19.md?plain=1#L1246) |
 | [BELLWIRE](BELLWIRE.md) | [28·749](LEDGER_28.md?plain=1#L749) |
-| [BICOLOR](BICOLOR.md) | [now·133](LEDGER.md?plain=1#L133) [now·137](LEDGER.md?plain=1#L137) |
+| [BICOLOR](BICOLOR.md) | [now·137](LEDGER.md?plain=1#L137) [now·141](LEDGER.md?plain=1#L141) |
 | [BILLFOLD](BILLFOLD.md) | [28·773](LEDGER_28.md?plain=1#L773) |
 | [BILLFOLDR](BILLFOLDR.md) | [28·769](LEDGER_28.md?plain=1#L769) |
 | [BLOCKSWAP](BLOCKSWAP.md) | [30·540](LEDGER_30.md?plain=1#L540) |
@@ -941,7 +941,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [BRASSKEYLIVE](BRASSKEYLIVE.md) | [28·617](LEDGER_28.md?plain=1#L617) |
 | [BREAKWATER](BREAKWATER.md) | [26·405](LEDGER_26.md?plain=1#L405) [26·409](LEDGER_26.md?plain=1#L409) [26·427](LEDGER_26.md?plain=1#L427) [26·451](LEDGER_26.md?plain=1#L451) [26·485](LEDGER_26.md?plain=1#L485) [26·521](LEDGER_26.md?plain=1#L521) [26·693](LEDGER_26.md?plain=1#L693) [27·679](LEDGER_27.md?plain=1#L679) [27·833](LEDGER_27.md?plain=1#L833) [27·911](LEDGER_27.md?plain=1#L911) [27·943](LEDGER_27.md?plain=1#L943) |
 | [BRIAR](BRIAR.md) | [26·443](LEDGER_26.md?plain=1#L443) [26·733](LEDGER_26.md?plain=1#L733) [26·779](LEDGER_26.md?plain=1#L779) |
-| [BRIDGECODE](BRIDGECODE.md) | [now·403](LEDGER.md?plain=1#L403) [now·407](LEDGER.md?plain=1#L407) |
+| [BRIDGECODE](BRIDGECODE.md) | [now·407](LEDGER.md?plain=1#L407) [now·411](LEDGER.md?plain=1#L411) |
 | [BRIDLE](BRIDLE.md) | [28·887](LEDGER_28.md?plain=1#L887) |
 | [BROADLOOM](BROADLOOM.md) | [27·925](LEDGER_27.md?plain=1#L925) [27·951](LEDGER_27.md?plain=1#L951) [27·963](LEDGER_27.md?plain=1#L963) |
 | [BROCADE](BROCADE.md) | [27·797](LEDGER_27.md?plain=1#L797) [27·813](LEDGER_27.md?plain=1#L813) [27·821](LEDGER_27.md?plain=1#L821) [27·829](LEDGER_27.md?plain=1#L829) [27·837](LEDGER_27.md?plain=1#L837) [27·841](LEDGER_27.md?plain=1#L841) [27·845](LEDGER_27.md?plain=1#L845) [27·849](LEDGER_27.md?plain=1#L849) [27·853](LEDGER_27.md?plain=1#L853) [27·861](LEDGER_27.md?plain=1#L861) |
@@ -951,7 +951,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [BYNAME](BYNAME.md) | [27·229](LEDGER_27.md?plain=1#L229) [27·233](LEDGER_27.md?plain=1#L233) [27·237](LEDGER_27.md?plain=1#L237) |
 | [BYNAMER](BYNAMER.md) | [27·209](LEDGER_27.md?plain=1#L209) [27·221](LEDGER_27.md?plain=1#L221) |
 | [BYSTANDER](BYSTANDER.md) | [26·29](LEDGER_26.md?plain=1#L29) [26·111](LEDGER_26.md?plain=1#L111) [26·119](LEDGER_26.md?plain=1#L119) |
-| [CABSHIFT](CABSHIFT.md) | [26·187](LEDGER_26.md?plain=1#L187) [26·195](LEDGER_26.md?plain=1#L195) [26·203](LEDGER_26.md?plain=1#L203) [now·360](LEDGER.md?plain=1#L360) |
+| [CABSHIFT](CABSHIFT.md) | [26·187](LEDGER_26.md?plain=1#L187) [26·195](LEDGER_26.md?plain=1#L195) [26·203](LEDGER_26.md?plain=1#L203) [now·364](LEDGER.md?plain=1#L364) |
 | [CALICO](CALICO.md) | [24·13](LEDGER_24.md?plain=1#L13) [24·17](LEDGER_24.md?plain=1#L17) [26·649](LEDGER_26.md?plain=1#L649) [26·689](LEDGER_26.md?plain=1#L689) [26·799](LEDGER_26.md?plain=1#L799) [26·859](LEDGER_26.md?plain=1#L859) |
 | [CALICOR](CALICOR.md) | [26·241](LEDGER_26.md?plain=1#L241) [26·783](LEDGER_26.md?plain=1#L783) [26·795](LEDGER_26.md?plain=1#L795) |
 | [CALLBOARD](CALLBOARD.md) | [29·538](LEDGER_29.md?plain=1#L538) [29·628](LEDGER_29.md?plain=1#L628) |
@@ -1020,7 +1020,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [CROSSWEAVE](CROSSWEAVE.md) | [27·755](LEDGER_27.md?plain=1#L755) [27·845](LEDGER_27.md?plain=1#L845) |
 | [CROSSWEAVER](CROSSWEAVER.md) | [27·751](LEDGER_27.md?plain=1#L751) |
 | [CROSSWIRE](CROSSWIRE.md) | [20·557](LEDGER_20.md?plain=1#L557) |
-| [CUBELABEL](CUBELABEL.md) | [now·275](LEDGER.md?plain=1#L275) [now·279](LEDGER.md?plain=1#L279) [now·337](LEDGER.md?plain=1#L337) [now·344](LEDGER.md?plain=1#L344) |
+| [CUBELABEL](CUBELABEL.md) | [now·279](LEDGER.md?plain=1#L279) [now·283](LEDGER.md?plain=1#L283) [now·341](LEDGER.md?plain=1#L341) [now·348](LEDGER.md?plain=1#L348) |
 | [CUEBOOKR](CUEBOOKR.md) | [23·1467](LEDGER_23.md?plain=1#L1467) |
 | [CUEFRAME](CUEFRAME.md) | [28·99](LEDGER_28.md?plain=1#L99) [28·141](LEDGER_28.md?plain=1#L141) [28·147](LEDGER_28.md?plain=1#L147) |
 | [CUEPOST](CUEPOST.md) | [28·805](LEDGER_28.md?plain=1#L805) [28·809](LEDGER_28.md?plain=1#L809) |
@@ -1106,7 +1106,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [FLYWORD](FLYWORD.md) | [24·341](LEDGER_24.md?plain=1#L341) |
 | [FOLIO](FOLIO.md) | [19·856](LEDGER_19.md?plain=1#L856) |
 | [FOLLOWSPOT](FOLLOWSPOT.md) | [29·382](LEDGER_29.md?plain=1#L382) |
-| [FOOTBRIDGE](FOOTBRIDGE.md) | [26·57](LEDGER_26.md?plain=1#L57) [26·115](LEDGER_26.md?plain=1#L115) [26·151](LEDGER_26.md?plain=1#L151) [26·155](LEDGER_26.md?plain=1#L155) [now·285](LEDGER.md?plain=1#L285) |
+| [FOOTBRIDGE](FOOTBRIDGE.md) | [26·57](LEDGER_26.md?plain=1#L57) [26·115](LEDGER_26.md?plain=1#L115) [26·151](LEDGER_26.md?plain=1#L151) [26·155](LEDGER_26.md?plain=1#L155) [now·289](LEDGER.md?plain=1#L289) |
 | [FOOTLIGHTS](FOOTLIGHTS.md) | [27·105](LEDGER_27.md?plain=1#L105) [27·109](LEDGER_27.md?plain=1#L109) |
 | [FOOTLIGHTSR](FOOTLIGHTSR.md) | [27·77](LEDGER_27.md?plain=1#L77) [27·101](LEDGER_27.md?plain=1#L101) |
 | [FOREDECK](FOREDECK.md) | [28·393](LEDGER_28.md?plain=1#L393) [28·483](LEDGER_28.md?plain=1#L483) |
@@ -1114,9 +1114,9 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [FORESTAGE](FORESTAGE.md) | [29·710](LEDGER_29.md?plain=1#L710) [29·730](LEDGER_29.md?plain=1#L730) |
 | [FORKLINE](FORKLINE.md) | [24·21](LEDGER_24.md?plain=1#L21) [24·99](LEDGER_24.md?plain=1#L99) [26·825](LEDGER_26.md?plain=1#L825) [26·859](LEDGER_26.md?plain=1#L859) |
 | [FOUNDRY](FOUNDRY.md) | [28·627](LEDGER_28.md?plain=1#L627) [28·821](LEDGER_28.md?plain=1#L821) [29·362](LEDGER_29.md?plain=1#L362) |
-| [FOURANCHOR](FOURANCHOR.md) | [now·299](LEDGER.md?plain=1#L299) [now·305](LEDGER.md?plain=1#L305) |
-| [FOURCORNERS](FOURCORNERS.md) | [now·45](LEDGER.md?plain=1#L45) [now·105](LEDGER.md?plain=1#L105) [now·109](LEDGER.md?plain=1#L109) [now·113](LEDGER.md?plain=1#L113) [now·117](LEDGER.md?plain=1#L117) |
-| [FOURCORNERSR](FOURCORNERSR.md) | [now·9](LEDGER.md?plain=1#L9) [now·61](LEDGER.md?plain=1#L61) [now·65](LEDGER.md?plain=1#L65) [now·69](LEDGER.md?plain=1#L69) |
+| [FOURANCHOR](FOURANCHOR.md) | [now·303](LEDGER.md?plain=1#L303) [now·309](LEDGER.md?plain=1#L309) |
+| [FOURCORNERS](FOURCORNERS.md) | [now·49](LEDGER.md?plain=1#L49) [now·109](LEDGER.md?plain=1#L109) [now·113](LEDGER.md?plain=1#L113) [now·117](LEDGER.md?plain=1#L117) [now·121](LEDGER.md?plain=1#L121) |
+| [FOURCORNERSR](FOURCORNERSR.md) | [now·13](LEDGER.md?plain=1#L13) [now·65](LEDGER.md?plain=1#L65) [now·69](LEDGER.md?plain=1#L69) [now·73](LEDGER.md?plain=1#L73) |
 | [FOURFOLD](FOURFOLD.md) | [29·176](LEDGER_29.md?plain=1#L176) [29·600](LEDGER_29.md?plain=1#L600) [29·650](LEDGER_29.md?plain=1#L650) |
 | [FOYER](FOYER.md) | [27·137](LEDGER_27.md?plain=1#L137) [27·193](LEDGER_27.md?plain=1#L193) [29·414](LEDGER_29.md?plain=1#L414) |
 | [FREEDONOR](FREEDONOR.md) | [30·346](LEDGER_30.md?plain=1#L346) [30·350](LEDGER_30.md?plain=1#L350) |
@@ -1168,9 +1168,9 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [HOURGLASS](HOURGLASS.md) | [29·146](LEDGER_29.md?plain=1#L146) [29·192](LEDGER_29.md?plain=1#L192) |
 | [HOURHAND](HOURHAND.md) | [29·214](LEDGER_29.md?plain=1#L214) |
 | [INKPAIR](INKPAIR.md) | [26·67](LEDGER_26.md?plain=1#L67) [27·979](LEDGER_27.md?plain=1#L979) |
-| [INKRELAY](INKRELAY.md) | [now·291](LEDGER.md?plain=1#L291) [now·439](LEDGER.md?plain=1#L439) [now·443](LEDGER.md?plain=1#L443) |
-| [INKRULER](INKRULER.md) | [now·309](LEDGER.md?plain=1#L309) [now·315](LEDGER.md?plain=1#L315) |
-| [INKVEIL](INKVEIL.md) | [26·163](LEDGER_26.md?plain=1#L163) [26·179](LEDGER_26.md?plain=1#L179) [now·360](LEDGER.md?plain=1#L360) [now·423](LEDGER.md?plain=1#L423) |
+| [INKRELAY](INKRELAY.md) | [now·295](LEDGER.md?plain=1#L295) [now·443](LEDGER.md?plain=1#L443) [now·447](LEDGER.md?plain=1#L447) |
+| [INKRULER](INKRULER.md) | [now·313](LEDGER.md?plain=1#L313) [now·319](LEDGER.md?plain=1#L319) |
+| [INKVEIL](INKVEIL.md) | [26·163](LEDGER_26.md?plain=1#L163) [26·179](LEDGER_26.md?plain=1#L179) [now·364](LEDGER.md?plain=1#L364) [now·427](LEDGER.md?plain=1#L427) |
 | [INKWIRE](INKWIRE.md) | [30·142](LEDGER_30.md?plain=1#L142) [30·196](LEDGER_30.md?plain=1#L196) [30·204](LEDGER_30.md?plain=1#L204) |
 | [INQUIRY](INQUIRY.md) | [22·1041](LEDGER_22.md?plain=1#L1041) |
 | [INRUSH](INRUSH.md) | [24·816](LEDGER_24.md?plain=1#L816) |
@@ -1239,7 +1239,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [MIDSHIP](MIDSHIP.md) | [29·366](LEDGER_29.md?plain=1#L366) [29·408](LEDGER_29.md?plain=1#L408) |
 | [MIDWIRE](MIDWIRE.md) | [30·184](LEDGER_30.md?plain=1#L184) [30·262](LEDGER_30.md?plain=1#L262) [30·270](LEDGER_30.md?plain=1#L270) |
 | [MIDWORD](MIDWORD.md) | [27·13](LEDGER_27.md?plain=1#L13) [27·89](LEDGER_27.md?plain=1#L89) |
-| [MILEPOST](MILEPOST.md) | [26·199](LEDGER_26.md?plain=1#L199) [26·203](LEDGER_26.md?plain=1#L203) [26·211](LEDGER_26.md?plain=1#L211) [26·275](LEDGER_26.md?plain=1#L275) [26·279](LEDGER_26.md?plain=1#L279) [27·995](LEDGER_27.md?plain=1#L995) [now·397](LEDGER.md?plain=1#L397) |
+| [MILEPOST](MILEPOST.md) | [26·199](LEDGER_26.md?plain=1#L199) [26·203](LEDGER_26.md?plain=1#L203) [26·211](LEDGER_26.md?plain=1#L211) [26·275](LEDGER_26.md?plain=1#L275) [26·279](LEDGER_26.md?plain=1#L279) [27·995](LEDGER_27.md?plain=1#L995) [now·401](LEDGER.md?plain=1#L401) |
 | [MISSORT](MISSORT.md) | [29·332](LEDGER_29.md?plain=1#L332) |
 | [MOTIVE](MOTIVE.md) | [20·885](LEDGER_20.md?plain=1#L885) |
 | [MULLING](MULLING.md) | [27·381](LEDGER_27.md?plain=1#L381) |
@@ -1251,7 +1251,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [OBJECTION](OBJECTION.md) | [29·246](LEDGER_29.md?plain=1#L246) |
 | [ODDSWIRE](ODDSWIRE.md) | [30·79](LEDGER_30.md?plain=1#L79) [30·83](LEDGER_30.md?plain=1#L83) |
 | [OFFPRINT](OFFPRINT.md) | [27·13](LEDGER_27.md?plain=1#L13) [27·37](LEDGER_27.md?plain=1#L37) [27·41](LEDGER_27.md?plain=1#L41) |
-| [ONEANCHOR](ONEANCHOR.md) | [now·327](LEDGER.md?plain=1#L327) [now·333](LEDGER.md?plain=1#L333) |
+| [ONEANCHOR](ONEANCHOR.md) | [now·331](LEDGER.md?plain=1#L331) [now·337](LEDGER.md?plain=1#L337) |
 | [ONWARD](ONWARD.md) | [26·123](LEDGER_26.md?plain=1#L123) [26·167](LEDGER_26.md?plain=1#L167) [26·291](LEDGER_26.md?plain=1#L291) [26·303](LEDGER_26.md?plain=1#L303) [26·323](LEDGER_26.md?plain=1#L323) [26·327](LEDGER_26.md?plain=1#L327) |
 | [OPEN](OPEN.md) | [18·515](LEDGER_18.md?plain=1#L515) [18·521](LEDGER_18.md?plain=1#L521) [18·585](LEDGER_18.md?plain=1#L585) [18·617](LEDGER_18.md?plain=1#L617) [18·633](LEDGER_18.md?plain=1#L633) [18·653](LEDGER_18.md?plain=1#L653) [26·383](LEDGER_26.md?plain=1#L383) [26·833](LEDGER_26.md?plain=1#L833) |
 | [OPENHOUSE](OPENHOUSE.md) | [29·136](LEDGER_29.md?plain=1#L136) [29·142](LEDGER_29.md?plain=1#L142) [29·150](LEDGER_29.md?plain=1#L150) [29·164](LEDGER_29.md?plain=1#L164) |
@@ -1287,7 +1287,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [PINWIRE](PINWIRE.md) | [30·142](LEDGER_30.md?plain=1#L142) [30·196](LEDGER_30.md?plain=1#L196) [30·212](LEDGER_30.md?plain=1#L212) |
 | [PITCHPIPE](PITCHPIPE.md) | [28·551](LEDGER_28.md?plain=1#L551) [28·781](LEDGER_28.md?plain=1#L781) [28·813](LEDGER_28.md?plain=1#L813) |
 | [PITLIGHT](PITLIGHT.md) | [29·486](LEDGER_29.md?plain=1#L486) [29·522](LEDGER_29.md?plain=1#L522) |
-| [PIVOTFRAME](PIVOTFRAME.md) | [now·121](LEDGER.md?plain=1#L121) [now·125](LEDGER.md?plain=1#L125) |
+| [PIVOTFRAME](PIVOTFRAME.md) | [now·125](LEDGER.md?plain=1#L125) [now·129](LEDGER.md?plain=1#L129) |
 | [PIVOTGAIN](PIVOTGAIN.md) | [30·79](LEDGER_30.md?plain=1#L79) |
 | [PLACARD](PLACARD.md) | [28·611](LEDGER_28.md?plain=1#L611) |
 | [PLACARDR](PLACARDR.md) | [28·599](LEDGER_28.md?plain=1#L599) |
@@ -1350,7 +1350,7 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [REPERTORY](REPERTORY.md) | [28·81](LEDGER_28.md?plain=1#L81) [28·133](LEDGER_28.md?plain=1#L133) [28·303](LEDGER_28.md?plain=1#L303) [29·126](LEDGER_29.md?plain=1#L126) [29·156](LEDGER_29.md?plain=1#L156) |
 | [REPLYFORM](REPLYFORM.md) | [24·936](LEDGER_24.md?plain=1#L936) [24·948](LEDGER_24.md?plain=1#L948) [24·960](LEDGER_24.md?plain=1#L960) |
 | [REPLYFORMR](REPLYFORMR.md) | [24·936](LEDGER_24.md?plain=1#L936) [24·944](LEDGER_24.md?plain=1#L944) |
-| [REPLYSEAL](REPLYSEAL.md) | [now·291](LEDGER.md?plain=1#L291) [now·431](LEDGER.md?plain=1#L431) [now·435](LEDGER.md?plain=1#L435) |
+| [REPLYSEAL](REPLYSEAL.md) | [now·295](LEDGER.md?plain=1#L295) [now·435](LEDGER.md?plain=1#L435) [now·439](LEDGER.md?plain=1#L439) |
 | [REPRISE](REPRISE.md) | [19·1456](LEDGER_19.md?plain=1#L1456) [19·1460](LEDGER_19.md?plain=1#L1460) |
 | [RETIME](RETIME.md) | [30·176](LEDGER_30.md?plain=1#L176) |
 | [RETURNTRIP](RETURNTRIP.md) | [24·119](LEDGER_24.md?plain=1#L119) [24·129](LEDGER_24.md?plain=1#L129) [24·133](LEDGER_24.md?plain=1#L133) |
@@ -1370,25 +1370,25 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [ROWBUDGET](ROWBUDGET.md) | [30·496](LEDGER_30.md?plain=1#L496) |
 | [ROWLOAD](ROWLOAD.md) | [30·556](LEDGER_30.md?plain=1#L556) [30·564](LEDGER_30.md?plain=1#L564) |
 | [ROWSLICE](ROWSLICE.md) | [30·438](LEDGER_30.md?plain=1#L438) [30·442](LEDGER_30.md?plain=1#L442) [30·446](LEDGER_30.md?plain=1#L446) |
-| [RULEPATCH](RULEPATCH.md) | [30·25](LEDGER_30.md?plain=1#L25) [30·29](LEDGER_30.md?plain=1#L29) [now·157](LEDGER.md?plain=1#L157) [now·165](LEDGER.md?plain=1#L165) [now·173](LEDGER.md?plain=1#L173) |
-| [RULEPATCHR](RULEPATCHR.md) | [now·101](LEDGER.md?plain=1#L101) [now·145](LEDGER.md?plain=1#L145) [now·149](LEDGER.md?plain=1#L149) [now·153](LEDGER.md?plain=1#L153) |
+| [RULEPATCH](RULEPATCH.md) | [30·25](LEDGER_30.md?plain=1#L25) [30·29](LEDGER_30.md?plain=1#L29) [now·161](LEDGER.md?plain=1#L161) [now·169](LEDGER.md?plain=1#L169) [now·177](LEDGER.md?plain=1#L177) |
+| [RULEPATCHR](RULEPATCHR.md) | [now·105](LEDGER.md?plain=1#L105) [now·149](LEDGER.md?plain=1#L149) [now·153](LEDGER.md?plain=1#L153) [now·157](LEDGER.md?plain=1#L157) |
 | [RUSHES](RUSHES.md) | [23·45](LEDGER_23.md?plain=1#L45) |
 | [SABLE](SABLE.md) | [23·696](LEDGER_23.md?plain=1#L696) [23·700](LEDGER_23.md?plain=1#L700) |
 | [SAILLOFT](SAILLOFT.md) | [28·415](LEDGER_28.md?plain=1#L415) |
 | [SALUTE](SALUTE.md) | [19·1486](LEDGER_19.md?plain=1#L1486) [19·1512](LEDGER_19.md?plain=1#L1512) |
 | [SAMEFLOOR](SAMEFLOOR.md) | [30·466](LEDGER_30.md?plain=1#L466) [30·470](LEDGER_30.md?plain=1#L470) |
-| [SAMEORDER](SAMEORDER.md) | [now·13](LEDGER.md?plain=1#L13) [now·33](LEDGER.md?plain=1#L33) [now·37](LEDGER.md?plain=1#L37) [now·41](LEDGER.md?plain=1#L41) [now·77](LEDGER.md?plain=1#L77) [now·81](LEDGER.md?plain=1#L81) [now·85](LEDGER.md?plain=1#L85) [now·89](LEDGER.md?plain=1#L89) [now·93](LEDGER.md?plain=1#L93) |
+| [SAMEORDER](SAMEORDER.md) | [now·17](LEDGER.md?plain=1#L17) [now·37](LEDGER.md?plain=1#L37) [now·41](LEDGER.md?plain=1#L41) [now·45](LEDGER.md?plain=1#L45) [now·81](LEDGER.md?plain=1#L81) [now·85](LEDGER.md?plain=1#L85) [now·89](LEDGER.md?plain=1#L89) [now·93](LEDGER.md?plain=1#L93) [now·97](LEDGER.md?plain=1#L97) |
 | [SAMEPLOT](SAMEPLOT.md) | [24·55](LEDGER_24.md?plain=1#L55) [24·315](LEDGER_24.md?plain=1#L315) |
 | [SATCHEL](SATCHEL.md) | [20·1443](LEDGER_20.md?plain=1#L1443) |
 | [SAUCER](SAUCER.md) | [29·168](LEDGER_29.md?plain=1#L168) [29·184](LEDGER_29.md?plain=1#L184) |
 | [SAYSO](SAYSO.md) | [28·451](LEDGER_28.md?plain=1#L451) |
 | [SCENECHECK](SCENECHECK.md) | [26·481](LEDGER_26.md?plain=1#L481) [26·673](LEDGER_26.md?plain=1#L673) [26·729](LEDGER_26.md?plain=1#L729) |
-| [SCOREANGLE](SCOREANGLE.md) | [now·227](LEDGER.md?plain=1#L227) [now·233](LEDGER.md?plain=1#L233) [now·243](LEDGER.md?plain=1#L243) |
-| [SCORECONE](SCORECONE.md) | [now·257](LEDGER.md?plain=1#L257) [now·263](LEDGER.md?plain=1#L263) [now·267](LEDGER.md?plain=1#L267) [now·271](LEDGER.md?plain=1#L271) |
-| [SCOREFIELD](SCOREFIELD.md) | [now·213](LEDGER.md?plain=1#L213) [now·219](LEDGER.md?plain=1#L219) [now·223](LEDGER.md?plain=1#L223) |
-| [SCOREFLOOR](SCOREFLOOR.md) | [now·184](LEDGER.md?plain=1#L184) [now·195](LEDGER.md?plain=1#L195) [now·201](LEDGER.md?plain=1#L201) [now·205](LEDGER.md?plain=1#L205) |
-| [SCOREHULL](SCOREHULL.md) | [now·237](LEDGER.md?plain=1#L237) [now·247](LEDGER.md?plain=1#L247) [now·251](LEDGER.md?plain=1#L251) |
-| [SCOREPOOL](SCOREPOOL.md) | [now·5](LEDGER.md?plain=1#L5) [now·49](LEDGER.md?plain=1#L49) [now·53](LEDGER.md?plain=1#L53) [now·57](LEDGER.md?plain=1#L57) |
+| [SCOREANGLE](SCOREANGLE.md) | [now·231](LEDGER.md?plain=1#L231) [now·237](LEDGER.md?plain=1#L237) [now·247](LEDGER.md?plain=1#L247) |
+| [SCORECONE](SCORECONE.md) | [now·261](LEDGER.md?plain=1#L261) [now·267](LEDGER.md?plain=1#L267) [now·271](LEDGER.md?plain=1#L271) [now·275](LEDGER.md?plain=1#L275) |
+| [SCOREFIELD](SCOREFIELD.md) | [now·217](LEDGER.md?plain=1#L217) [now·223](LEDGER.md?plain=1#L223) [now·227](LEDGER.md?plain=1#L227) |
+| [SCOREFLOOR](SCOREFLOOR.md) | [now·188](LEDGER.md?plain=1#L188) [now·199](LEDGER.md?plain=1#L199) [now·205](LEDGER.md?plain=1#L205) [now·209](LEDGER.md?plain=1#L209) |
+| [SCOREHULL](SCOREHULL.md) | [now·241](LEDGER.md?plain=1#L241) [now·251](LEDGER.md?plain=1#L251) [now·255](LEDGER.md?plain=1#L255) |
+| [SCOREPOOL](SCOREPOOL.md) | [now·9](LEDGER.md?plain=1#L9) [now·53](LEDGER.md?plain=1#L53) [now·57](LEDGER.md?plain=1#L57) [now·61](LEDGER.md?plain=1#L61) |
 | [SCRIPTORIUM](SCRIPTORIUM.md) | [21·45](LEDGER_21.md?plain=1#L45) [21·67](LEDGER_21.md?plain=1#L67) [21·91](LEDGER_21.md?plain=1#L91) [21·261](LEDGER_21.md?plain=1#L261) |
 | [SCROLLBACK](SCROLLBACK.md) | [24·804](LEDGER_24.md?plain=1#L804) [24·832](LEDGER_24.md?plain=1#L832) [24·836](LEDGER_24.md?plain=1#L836) |
 | [SCROLLBACKR](SCROLLBACKR.md) | [24·828](LEDGER_24.md?plain=1#L828) [24·832](LEDGER_24.md?plain=1#L832) |
@@ -1440,11 +1440,11 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [SPELLRANGE](SPELLRANGE.md) | [30·520](LEDGER_30.md?plain=1#L520) [30·524](LEDGER_30.md?plain=1#L524) |
 | [SPINDLE](SPINDLE.md) | [20·343](LEDGER_20.md?plain=1#L343) |
 | [SPLICE](SPLICE.md) | [27·415](LEDGER_27.md?plain=1#L415) [27·431](LEDGER_27.md?plain=1#L431) [27·435](LEDGER_27.md?plain=1#L435) |
-| [SPLITINK](SPLITINK.md) | [now·319](LEDGER.md?plain=1#L319) [now·348](LEDGER.md?plain=1#L348) [now·352](LEDGER.md?plain=1#L352) [now·356](LEDGER.md?plain=1#L356) |
+| [SPLITINK](SPLITINK.md) | [now·323](LEDGER.md?plain=1#L323) [now·352](LEDGER.md?plain=1#L352) [now·356](LEDGER.md?plain=1#L356) [now·360](LEDGER.md?plain=1#L360) |
 | [SPLITREAD](SPLITREAD.md) | [28·499](LEDGER_28.md?plain=1#L499) [28·711](LEDGER_28.md?plain=1#L711) |
 | [SPOKES](SPOKES.md) | [24·47](LEDGER_24.md?plain=1#L47) |
 | [SPOTLIGHT](SPOTLIGHT.md) | [27·5](LEDGER_27.md?plain=1#L5) [27·21](LEDGER_27.md?plain=1#L21) |
-| [SPURTRACK](SPURTRACK.md) | [now·188](LEDGER.md?plain=1#L188) [now·383](LEDGER.md?plain=1#L383) [now·411](LEDGER.md?plain=1#L411) |
+| [SPURTRACK](SPURTRACK.md) | [now·192](LEDGER.md?plain=1#L192) [now·387](LEDGER.md?plain=1#L387) [now·415](LEDGER.md?plain=1#L415) |
 | [SPURWIRE](SPURWIRE.md) | [30·21](LEDGER_30.md?plain=1#L21) |
 | [STAGEBOX](STAGEBOX.md) | [29·636](LEDGER_29.md?plain=1#L636) |
 | [STAGECALL](STAGECALL.md) | [27·289](LEDGER_27.md?plain=1#L289) |
@@ -1489,21 +1489,21 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [THREADER2](THREADER2.md) | [27·515](LEDGER_27.md?plain=1#L515) [27·543](LEDGER_27.md?plain=1#L543) [27·555](LEDGER_27.md?plain=1#L555) |
 | [TIDALPOST](TIDALPOST.md) | [24·764](LEDGER_24.md?plain=1#L764) [24·784](LEDGER_24.md?plain=1#L784) |
 | [TIDEWAY](TIDEWAY.md) | [30·150](LEDGER_30.md?plain=1#L150) [30·160](LEDGER_30.md?plain=1#L160) [30·180](LEDGER_30.md?plain=1#L180) [30·200](LEDGER_30.md?plain=1#L200) |
-| [TILTCHECK](TILTCHECK.md) | [now·447](LEDGER.md?plain=1#L447) [now·451](LEDGER.md?plain=1#L451) |
+| [TILTCHECK](TILTCHECK.md) | [now·451](LEDGER.md?plain=1#L451) [now·455](LEDGER.md?plain=1#L455) |
 | [TILTCUT](TILTCUT.md) | [30·418](LEDGER_30.md?plain=1#L418) [30·422](LEDGER_30.md?plain=1#L422) [30·426](LEDGER_30.md?plain=1#L426) |
 | [TILTEDGE](TILTEDGE.md) | [30·322](LEDGER_30.md?plain=1#L322) [30·326](LEDGER_30.md?plain=1#L326) |
 | [TILTFORK](TILTFORK.md) | [30·330](LEDGER_30.md?plain=1#L330) [30·334](LEDGER_30.md?plain=1#L334) |
 | [TILTMASS](TILTMASS.md) | [30·382](LEDGER_30.md?plain=1#L382) [30·386](LEDGER_30.md?plain=1#L386) [30·390](LEDGER_30.md?plain=1#L390) |
 | [TILTPAIR](TILTPAIR.md) | [30·370](LEDGER_30.md?plain=1#L370) [30·374](LEDGER_30.md?plain=1#L374) [30·378](LEDGER_30.md?plain=1#L378) |
-| [TILTPRISM](TILTPRISM.md) | [now·455](LEDGER.md?plain=1#L455) [now·467](LEDGER.md?plain=1#L467) |
+| [TILTPRISM](TILTPRISM.md) | [now·459](LEDGER.md?plain=1#L459) [now·471](LEDGER.md?plain=1#L471) |
 | [TILTRANK](TILTRANK.md) | [30·294](LEDGER_30.md?plain=1#L294) [30·298](LEDGER_30.md?plain=1#L298) |
 | [TILTSCALE](TILTSCALE.md) | [30·302](LEDGER_30.md?plain=1#L302) [30·306](LEDGER_30.md?plain=1#L306) |
 | [TILTSHADOW](TILTSHADOW.md) | [30·406](LEDGER_30.md?plain=1#L406) [30·410](LEDGER_30.md?plain=1#L410) [30·414](LEDGER_30.md?plain=1#L414) |
 | [TILTSIZE](TILTSIZE.md) | [30·306](LEDGER_30.md?plain=1#L306) [30·310](LEDGER_30.md?plain=1#L310) |
 | [TILTSPLIT](TILTSPLIT.md) | [30·358](LEDGER_30.md?plain=1#L358) [30·362](LEDGER_30.md?plain=1#L362) [30·366](LEDGER_30.md?plain=1#L366) |
-| [TILTSTAIR](TILTSTAIR.md) | [30·5](LEDGER_30.md?plain=1#L5) [now·475](LEDGER.md?plain=1#L475) |
+| [TILTSTAIR](TILTSTAIR.md) | [30·5](LEDGER_30.md?plain=1#L5) [now·479](LEDGER.md?plain=1#L479) |
 | [TILTSUM](TILTSUM.md) | [30·314](LEDGER_30.md?plain=1#L314) [30·318](LEDGER_30.md?plain=1#L318) |
-| [TILTTHREE](TILTTHREE.md) | [now·459](LEDGER.md?plain=1#L459) [now·463](LEDGER.md?plain=1#L463) [now·471](LEDGER.md?plain=1#L471) |
+| [TILTTHREE](TILTTHREE.md) | [now·463](LEDGER.md?plain=1#L463) [now·467](LEDGER.md?plain=1#L467) [now·475](LEDGER.md?plain=1#L475) |
 | [TILTWIRE](TILTWIRE.md) | [30·67](LEDGER_30.md?plain=1#L67) [30·71](LEDGER_30.md?plain=1#L71) |
 | [TINBOX](TINBOX.md) | [24·211](LEDGER_24.md?plain=1#L211) |
 | [TINKER](TINKER.md) | [26·37](LEDGER_26.md?plain=1#L37) [26·361](LEDGER_26.md?plain=1#L361) [26·377](LEDGER_26.md?plain=1#L377) [26·401](LEDGER_26.md?plain=1#L401) [26·409](LEDGER_26.md?plain=1#L409) [26·481](LEDGER_26.md?plain=1#L481) [26·669](LEDGER_26.md?plain=1#L669) [26·677](LEDGER_26.md?plain=1#L677) |
@@ -1535,8 +1535,8 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [TWINLAMPR](TWINLAMPR.md) | [28·913](LEDGER_28.md?plain=1#L913) |
 | [TWINLOCK](TWINLOCK.md) | [27·357](LEDGER_27.md?plain=1#L357) [27·385](LEDGER_27.md?plain=1#L385) |
 | [TWOENDS](TWOENDS.md) | [23·550](LEDGER_23.md?plain=1#L550) |
-| [TWOINKS](TWOINKS.md) | [now·368](LEDGER.md?plain=1#L368) [now·375](LEDGER.md?plain=1#L375) [now·379](LEDGER.md?plain=1#L379) |
-| [TWOMATCH](TWOMATCH.md) | [now·5](LEDGER.md?plain=1#L5) [now·17](LEDGER.md?plain=1#L17) [now·25](LEDGER.md?plain=1#L25) [now·29](LEDGER.md?plain=1#L29) |
+| [TWOINKS](TWOINKS.md) | [now·372](LEDGER.md?plain=1#L372) [now·379](LEDGER.md?plain=1#L379) [now·383](LEDGER.md?plain=1#L383) |
+| [TWOMATCH](TWOMATCH.md) | [now·5](LEDGER.md?plain=1#L5) [now·9](LEDGER.md?plain=1#L9) [now·21](LEDGER.md?plain=1#L21) [now·29](LEDGER.md?plain=1#L29) [now·33](LEDGER.md?plain=1#L33) |
 | [TWOWIRE](TWOWIRE.md) | [30·51](LEDGER_30.md?plain=1#L51) |
 | [TYPESET](TYPESET.md) | [19·1044](LEDGER_19.md?plain=1#L1044) [19·1052](LEDGER_19.md?plain=1#L1052) [19·1060](LEDGER_19.md?plain=1#L1060) |
 | [TYPEWEIGHT](TYPEWEIGHT.md) | [24·629](LEDGER_24.md?plain=1#L629) [24·772](LEDGER_24.md?plain=1#L772) |
@@ -1589,14 +1589,14 @@ These are headings containing the exact capitalised name of a report. A heading 
 | [WORKVOICE](WORKVOICE.md) | [24·327](LEDGER_24.md?plain=1#L327) [24·405](LEDGER_24.md?plain=1#L405) |
 | [WORKVOTE](WORKVOTE.md) | [24·385](LEDGER_24.md?plain=1#L385) |
 | [WORLDSCHOOL](WORLDSCHOOL.md) | [24·119](LEDGER_24.md?plain=1#L119) [24·149](LEDGER_24.md?plain=1#L149) [24·259](LEDGER_24.md?plain=1#L259) [24·283](LEDGER_24.md?plain=1#L283) [24·287](LEDGER_24.md?plain=1#L287) |
-| [WRITEBACK](WRITEBACK.md) | [now·389](LEDGER.md?plain=1#L389) [now·415](LEDGER.md?plain=1#L415) [now·419](LEDGER.md?plain=1#L419) |
+| [WRITEBACK](WRITEBACK.md) | [now·393](LEDGER.md?plain=1#L393) [now·419](LEDGER.md?plain=1#L419) [now·423](LEDGER.md?plain=1#L423) |
 | [WRITELINK](WRITELINK.md) | [23·5](LEDGER_23.md?plain=1#L5) [23·9](LEDGER_23.md?plain=1#L9) [24·349](LEDGER_24.md?plain=1#L349) [24·964](LEDGER_24.md?plain=1#L964) |
 | [WRITELINKR](WRITELINKR.md) | [24·349](LEDGER_24.md?plain=1#L349) [24·912](LEDGER_24.md?plain=1#L912) |
 | [YARDARM](YARDARM.md) | [28·153](LEDGER_28.md?plain=1#L153) [28·197](LEDGER_28.md?plain=1#L197) [29·554](LEDGER_29.md?plain=1#L554) |
 
 ## Other reports and guides
 
-These 143 files are listed by filename and document title. Several files may cover the same study, including plans and unfinished work.
+These 144 files are listed by filename and document title. Several files may cover the same study, including plans and unfinished work.
 
 | File | Document title |
 |---|---|
@@ -1731,6 +1731,7 @@ These 143 files are listed by filename and document title. Several files may cov
 | [TILTTHREE_RESULTS.md](TILTTHREE_RESULTS.md) | TILTTHREE &#124; A third shape can be necessary |
 | [TWINLAMP.md](TWINLAMP.md) | TWINLAMP • choosing between two ideas after hearing both |
 | [TWOINKS_CHECKS.md](TWOINKS_CHECKS.md) | TWOINKS &#124; Recount, reproduce and audit |
+| [TWOMATCH_CYCLES.md](TWOMATCH_CYCLES.md) | TWOMATCH &#124; Are the other conflicts longer? |
 | [TWOMATCH_DEVELOPMENT.md](TWOMATCH_DEVELOPMENT.md) | TWOMATCH &#124; Two incomplete assignments on each development fit |
 | [TWOMATCH_PROOF.md](TWOMATCH_PROOF.md) | TWOMATCH &#124; Why two matchings suffice for a short certificate |
 | [TWOMATCH_RESULTS.md](TWOMATCH_RESULTS.md) | TWOMATCH &#124; A fresh test of conflicts involving just two assignments |
@@ -3075,107 +3076,108 @@ Each of these entries is also included in the CSV, with first and last line, IDs
 | [30·564](LEDGER_30.md?plain=1#L564) | 2026-12-30 04:34:29 UTC • ROWLOAD • how many rows could one interruption have affected? |
 | [30·568](LEDGER_30.md?plain=1#L568) | 2026-12-30 04:29:51 UTC • READCONE • a necessary write size for a lost spelling |
 | [30·572](LEDGER_30.md?plain=1#L572) | 2026-12-30 04:29:34 UTC • CROSSGRID • does a state exchange preserve the wrong answer? |
-| [now·5](LEDGER.md?plain=1#L5) | 2026-12-31 UTC • SCOREPOOL • TWOMATCH • Opposite results on the same fresh assignments |
-| [now·9](LEDGER.md?plain=1#L9) | 2026-12-31 UTC • FOURCORNERSR • Recovery when neither source gives either answer |
-| [now·13](LEDGER.md?plain=1#L13) | 2026-12-31 UTC • SAMEORDER • First proof search incomplete |
-| [now·17](LEDGER.md?plain=1#L17) | 2026-12-31 UTC • TWOMATCH • Paired witnesses on the development data |
-| [now·21](LEDGER.md?plain=1#L21) | 2026-12-31 UTC • PAPER • Export V and record clean checks of A and U |
-| [now·25](LEDGER.md?plain=1#L25) | 2026-12-31 UTC • TWOMATCH • Two-path criterion and checks |
-| [now·29](LEDGER.md?plain=1#L29) | 2026-12-31 UTC • TWOMATCH • Seeking a two-assignment proof |
-| [now·33](LEDGER.md?plain=1#L33) | 2026-12-31 UTC • SAMEORDER • Individually consistent choices conflict jointly |
-| [now·37](LEDGER.md?plain=1#L37) | 2026-12-31 UTC • SAMEORDER • Insertion search and independent verification |
-| [now·41](LEDGER.md?plain=1#L41) | 2026-12-31 UTC • SAMEORDER • A separate order calculation |
-| [now·45](LEDGER.md?plain=1#L45) | 2026-12-31 UTC • FOURCORNERS • Opposite answers at every corner |
-| [now·49](LEDGER.md?plain=1#L49) | 2026-12-31 UTC • SCOREPOOL • Limits of averaging the original answers |
-| [now·53](LEDGER.md?plain=1#L53) | 2026-12-31 UTC • SCOREPOOL • Two calculations of an exclusion |
-| [now·57](LEDGER.md?plain=1#L57) | 2026-12-31 UTC • SCOREPOOL • Can the intact answers be combined to explain the decisions? |
-| [now·61](LEDGER.md?plain=1#L61) | 2026-12-31 UTC • FOURCORNERSR • Independent eligibility calculation |
-| [now·65](LEDGER.md?plain=1#L65) | 2026-12-31 UTC • FOURCORNERSR • Fresh draws for the no-copy test |
-| [now·69](LEDGER.md?plain=1#L69) | 2026-12-31 UTC • FOURCORNERSR • New confirmation specified before draws |
-| [now·73](LEDGER.md?plain=1#L73) | 2026-12-31 UTC • Archive coverage • Complete V2 version check through Archive 397 |
-| [now·77](LEDGER.md?plain=1#L77) | 2026-12-31 UTC • SAMEORDER • Independent checks before trained outcomes |
-| [now·81](LEDGER.md?plain=1#L81) | 2026-12-31 UTC • SAMEORDER • Prediction for incomplete contexts |
-| [now·85](LEDGER.md?plain=1#L85) | 2026-12-31 UTC • SAMEORDER • Exact costs with one common success matrix |
-| [now·89](LEDGER.md?plain=1#L89) | 2026-12-31 UTC • SAMEORDER • Exact upper limit on losses from sharing a two-source explanation |
-| [now·93](LEDGER.md?plain=1#L93) | 2026-12-31 UTC • SAMEORDER • When an explanation must work across assignments |
-| [now·97](LEDGER.md?plain=1#L97) | 2026-12-31 UTC • Research archive • Standalone verification of the held exception study and complete Q rebuild |
-| [now·101](LEDGER.md?plain=1#L101) | 2026-12-31 UTC • RULEPATCHR • Nine paired advantages, no strict separation and negligible transfer of the rule |
-| [now·105](LEDGER.md?plain=1#L105) | 2026-12-31 UTC • FOURCORNERS • Check robustness of the output decisions independently |
-| [now·109](LEDGER.md?plain=1#L109) | 2026-12-31 UTC • FOURCORNERS • Verify the two quantifier orders and specify a secondary margin analysis |
-| [now·113](LEDGER.md?plain=1#L113) | 2026-12-31 UTC • FOURCORNERS • Fix all new comparisons before training |
-| [now·117](LEDGER.md?plain=1#L117) | 2026-12-31 UTC • FOURCORNERS • Change which answer belongs to each pair while preserving all two-way counts |
-| [now·121](LEDGER.md?plain=1#L121) | 2026-12-31 UTC • PIVOTFRAME • Check full rectangles in two directions |
-| [now·125](LEDGER.md?plain=1#L125) | 2026-12-31 UTC • PIVOTFRAME • A secondary check of both source identities |
-| [now·129](LEDGER.md?plain=1#L129) | 2026-12-31 UTC • Portable verification • Exact public sources and display checks |
-| [now·133](LEDGER.md?plain=1#L133) | 2026-12-31 UTC • BICOLOR • The two versions permit different witnesses |
-| [now·137](LEDGER.md?plain=1#L137) | 2026-12-31 UTC • BICOLOR • A secondary test while the new training is in progress |
-| [now·141](LEDGER.md?plain=1#L141) | 2026-12-31 UTC • Research review • What is new relative to prior work? |
-| [now·145](LEDGER.md?plain=1#L145) | 2026-12-31 UTC • RULEPATCHR • Two independent calculations of the same comparison |
-| [now·149](LEDGER.md?plain=1#L149) | 2026-12-31 UTC • RULEPATCHR • Commit to data and masks |
-| [now·153](LEDGER.md?plain=1#L153) | 2026-12-31 UTC • RULEPATCHR • Register a held replication of exception access |
-| [now·157](LEDGER.md?plain=1#L157) | 2026-12-31 UTC • RULEPATCH • Two worked examples of weighting |
-| [now·161](LEDGER.md?plain=1#L161) | 2026-12-31 UTC • Two assignments • Retrieve the new fits and the control |
-| [now·165](LEDGER.md?plain=1#L165) | 2026-12-31 UTC • RULEPATCH • A guarantee about specific exceptions and a limit on held cells |
-| [now·169](LEDGER.md?plain=1#L169) | 2026-12-31 UTC • Fixed margins • Exact source selection and second execution |
-| [now·173](LEDGER.md?plain=1#L173) | 2026-12-31 UTC • RULEPATCH • Recombined exceptions coexist with limited transfer and fail the joint target |
-| [now·180](LEDGER.md?plain=1#L180) | 2026-12-31 UTC • Reply traces • Reproduce the 52M intervention and endpoint comparisons |
-| [now·184](LEDGER.md?plain=1#L184) | 2026-12-31 UTC • SCOREFLOOR • Link positive margins to the earlier strict-win experiment |
-| [now·188](LEDGER.md?plain=1#L188) | 2026-12-31 UTC • SPURTRACK • Explicit redirections still leave no complete reference pairs in the 52M writer |
-| [now·195](LEDGER.md?plain=1#L195) | 2026-12-31 UTC • SCOREFLOOR • Requiring the observed lead changes the answer |
-| [now·201](LEDGER.md?plain=1#L201) | 2026-12-31 UTC • SCOREFLOOR • Spherical support and a separate check on all directions |
-| [now·205](LEDGER.md?plain=1#L205) | 2026-12-31 UTC • SCOREFLOOR • Fix the reliability question before reanalysis |
-| [now·209](LEDGER.md?plain=1#L209) | 2026-12-31 UTC • Joint feedback • An immutable subset for reproducing the paired experiments and bounds |
-| [now·213](LEDGER.md?plain=1#L213) | 2026-12-31 UTC • SCOREFIELD • Requiring all 22 rivals still leaves a large gap between actual and necessary displacement |
-| [now·219](LEDGER.md?plain=1#L219) | 2026-12-31 UTC • SCOREFIELD • Freeze the covering argument and vertex checks |
-| [now·223](LEDGER.md?plain=1#L223) | 2026-12-31 UTC • SCOREFIELD • Test all 22 competitors using the existing cases |
-| [now·227](LEDGER.md?plain=1#L227) | 2026-12-31 UTC • SCOREANGLE • The four competitors alone usually force only a small change of direction |
-| [now·233](LEDGER.md?plain=1#L233) | 2026-12-31 UTC • SCOREANGLE • Freeze the row deletion formula and independent arithmetic |
-| [now·237](LEDGER.md?plain=1#L237) | 2026-12-31 UTC • SCOREHULL • All 179 single-reference obstructions survive the last normalization check |
-| [now·243](LEDGER.md?plain=1#L243) | 2026-12-31 UTC • SCOREANGLE • Distinguish a large observed change from a necessary one |
-| [now·247](LEDGER.md?plain=1#L247) | 2026-12-31 UTC • SCOREHULL • Freeze the exact contraction and certificate checks |
-| [now·251](LEDGER.md?plain=1#L251) | 2026-12-31 UTC • SCOREHULL • Check the readout before rounding |
-| [now·257](LEDGER.md?plain=1#L257) | 2026-12-31 UTC • SCORECONE • Best global score mixtures retain only part of the joint effect |
-| [now·263](LEDGER.md?plain=1#L263) | 2026-12-31 UTC • SCORECONE • Limit gradient suppression to inference |
-| [now·267](LEDGER.md?plain=1#L267) | 2026-12-31 UTC • SCORECONE • Integer certificates and independent geometry tests |
-| [now·271](LEDGER.md?plain=1#L271) | 2026-12-31 UTC • SCORECONE • Fix the gain comparison before optimizing it |
-| [now·275](LEDGER.md?plain=1#L275) | 2026-12-31 UTC • CUBELABEL • Reproducible evidence selection |
-| [now·279](LEDGER.md?plain=1#L279) | 2026-12-31 UTC • CUBELABEL • Additional reproducibility checks on the finite results |
-| [now·285](LEDGER.md?plain=1#L285) | 2026-12-31 UTC • FOOTBRIDGE • Both further starts failed before the first examination |
-| [now·291](LEDGER.md?plain=1#L291) | 2026-12-31 UTC • INKRELAY and REPLYSEAL • Distinct traces that cannot select most answers |
-| [now·299](LEDGER.md?plain=1#L299) | 2026-12-31 UTC • FOURANCHOR • An obstruction to a common numerical baseline |
-| [now·305](LEDGER.md?plain=1#L305) | 2026-12-31 UTC • FOURANCHOR • Is an order of original scores still enough with four switches? |
-| [now·309](LEDGER.md?plain=1#L309) | 2026-12-31 UTC • INKRULER • Exact best errors for the measured contrasts |
-| [now·315](LEDGER.md?plain=1#L315) | 2026-12-31 UTC • INKRULER • Fixing a distance question after the winner and score controls |
-| [now·319](LEDGER.md?plain=1#L319) | 2026-12-31 UTC • SPLITINK • Joint success survives seven of nine primary comparisons, both reconstructions fail |
-| [now·327](LEDGER.md?plain=1#L327) | 2026-12-31 UTC • ONEANCHOR • Nine ranking tests and a common starting score |
-| [now·333](LEDGER.md?plain=1#L333) | 2026-12-31 UTC • ONEANCHOR • Make the unchanged scores agree across replacements |
-| [now·337](LEDGER.md?plain=1#L337) | 2026-12-31 UTC • CUBELABEL • Verify five obstructions and the eight-point limit |
-| [now·344](LEDGER.md?plain=1#L344) | 2026-12-31 UTC • CUBELABEL • Test what a choice pattern alone can exclude |
-| [now·348](LEDGER.md?plain=1#L348) | 2026-12-31 UTC • SPLITINK • Stop at the first gradient check and clear the replay buffers |
-| [now·352](LEDGER.md?plain=1#L352) | 2026-12-31 UTC • SPLITINK • Verify all nine historical parents and freeze the two additive reconstructions |
-| [now·356](LEDGER.md?plain=1#L356) | 2026-12-31 UTC • SPLITINK • Reserve the interaction test on three other station tables |
-| [now·360](LEDGER.md?plain=1#L360) | 2026-12-31 UTC • CABSHIFT and INKVEIL • Third start completes both frozen comparisons |
-| [now·368](LEDGER.md?plain=1#L368) | 2026-12-31 UTC • TWOINKS • The time of an answer exchange changes what it measures |
-| [now·375](LEDGER.md?plain=1#L375) | 2026-12-31 UTC • TWOINKS • Freeze the full intervention code and verification checks |
-| [now·379](LEDGER.md?plain=1#L379) | 2026-12-31 UTC • TWOINKS • Freeze the test of the feedback tick |
-| [now·383](LEDGER.md?plain=1#L383) | 2026-12-31 UTC • SPURTRACK • Register executable comparison before the six new fits |
-| [now·389](LEDGER.md?plain=1#L389) | 2026-12-31 UTC • WRITEBACK • Better redirections can coexist with less dependence on the written answer |
-| [now·397](LEDGER.md?plain=1#L397) | 2026-12-31 UTC • MILEPOST • The last matched start fails the follow-up test |
-| [now·403](LEDGER.md?plain=1#L403) | 2026-12-31 UTC • BRIDGECODE • Verify the practice optimum before examining the writer |
-| [now·407](LEDGER.md?plain=1#L407) | 2026-12-31 UTC • BRIDGECODE • Recover a planted wrong correspondence |
-| [now·411](LEDGER.md?plain=1#L411) | 2026-12-31 UTC • SPURTRACK • Teach a change of origin without changing the separate questions |
-| [now·415](LEDGER.md?plain=1#L415) | 2026-12-31 UTC • WRITEBACK • Public generator and intervention checks |
-| [now·419](LEDGER.md?plain=1#L419) | 2026-12-31 UTC • WRITEBACK • Can a circuit learn when to ignore its own reply? |
-| [now·423](LEDGER.md?plain=1#L423) | 2026-12-31 UTC • INKVEIL • The loss repeats, the stronger criterion fails |
-| [now·431](LEDGER.md?plain=1#L431) | 2026-12-31 UTC • REPLYSEAL • Independent checks of both kinds of upper bound |
-| [now·435](LEDGER.md?plain=1#L435) | 2026-12-31 UTC • REPLYSEAL • How early could a substitution be made? |
-| [now·439](LEDGER.md?plain=1#L439) | 2026-12-31 UTC • INKRELAY • Scorer, intervention controls and assignment certificates |
-| [now·443](LEDGER.md?plain=1#L443) | 2026-12-31 UTC • INKRELAY • Freeze the 23-letter intervention and finish the missing matches |
-| [now·447](LEDGER.md?plain=1#L447) | 2026-12-31 UTC • TILTCHECK • A portable evidence set for the entropy calculation |
-| [now·451](LEDGER.md?plain=1#L451) | 2026-12-31 UTC • TILTCHECK • Recounting the numerical displays |
-| [now·455](LEDGER.md?plain=1#L455) | 2026-12-31 UTC • TILTPRISM • A smaller product can win by a fixed proportion |
-| [now·459](LEDGER.md?plain=1#L459) | 2026-12-31 UTC • TILTTHREE • The third binary family and where it wins |
-| [now·463](LEDGER.md?plain=1#L463) | 2026-12-31 UTC • TILTTHREE • A half-probability tilt forces a single jump scale |
-| [now·467](LEDGER.md?plain=1#L467) | 2026-12-31 UTC • TILTPRISM • Do extra letters eliminate the binary alternatives? |
-| [now·471](LEDGER.md?plain=1#L471) | 2026-12-31 UTC • TILTTHREE • word counts unrestricted relative to length |
-| [now·475](LEDGER.md?plain=1#L475) | 2026-12-31 UTC • TILTSTAIR • binary entropy limits between powers of two |
+| [now·5](LEDGER.md?plain=1#L5) | 2026-12-31 UTC • TWOMATCH • The K1 miss persists for any number of assignments |
+| [now·9](LEDGER.md?plain=1#L9) | 2026-12-31 UTC • SCOREPOOL • TWOMATCH • Opposite results on the same fresh assignments |
+| [now·13](LEDGER.md?plain=1#L13) | 2026-12-31 UTC • FOURCORNERSR • Recovery when neither source gives either answer |
+| [now·17](LEDGER.md?plain=1#L17) | 2026-12-31 UTC • SAMEORDER • First proof search incomplete |
+| [now·21](LEDGER.md?plain=1#L21) | 2026-12-31 UTC • TWOMATCH • Paired witnesses on the development data |
+| [now·25](LEDGER.md?plain=1#L25) | 2026-12-31 UTC • PAPER • Export V and record clean checks of A and U |
+| [now·29](LEDGER.md?plain=1#L29) | 2026-12-31 UTC • TWOMATCH • Two-path criterion and checks |
+| [now·33](LEDGER.md?plain=1#L33) | 2026-12-31 UTC • TWOMATCH • Seeking a two-assignment proof |
+| [now·37](LEDGER.md?plain=1#L37) | 2026-12-31 UTC • SAMEORDER • Individually consistent choices conflict jointly |
+| [now·41](LEDGER.md?plain=1#L41) | 2026-12-31 UTC • SAMEORDER • Insertion search and independent verification |
+| [now·45](LEDGER.md?plain=1#L45) | 2026-12-31 UTC • SAMEORDER • A separate order calculation |
+| [now·49](LEDGER.md?plain=1#L49) | 2026-12-31 UTC • FOURCORNERS • Opposite answers at every corner |
+| [now·53](LEDGER.md?plain=1#L53) | 2026-12-31 UTC • SCOREPOOL • Limits of averaging the original answers |
+| [now·57](LEDGER.md?plain=1#L57) | 2026-12-31 UTC • SCOREPOOL • Two calculations of an exclusion |
+| [now·61](LEDGER.md?plain=1#L61) | 2026-12-31 UTC • SCOREPOOL • Can the intact answers be combined to explain the decisions? |
+| [now·65](LEDGER.md?plain=1#L65) | 2026-12-31 UTC • FOURCORNERSR • Independent eligibility calculation |
+| [now·69](LEDGER.md?plain=1#L69) | 2026-12-31 UTC • FOURCORNERSR • Fresh draws for the no-copy test |
+| [now·73](LEDGER.md?plain=1#L73) | 2026-12-31 UTC • FOURCORNERSR • New confirmation specified before draws |
+| [now·77](LEDGER.md?plain=1#L77) | 2026-12-31 UTC • Archive coverage • Complete V2 version check through Archive 397 |
+| [now·81](LEDGER.md?plain=1#L81) | 2026-12-31 UTC • SAMEORDER • Independent checks before trained outcomes |
+| [now·85](LEDGER.md?plain=1#L85) | 2026-12-31 UTC • SAMEORDER • Prediction for incomplete contexts |
+| [now·89](LEDGER.md?plain=1#L89) | 2026-12-31 UTC • SAMEORDER • Exact costs with one common success matrix |
+| [now·93](LEDGER.md?plain=1#L93) | 2026-12-31 UTC • SAMEORDER • Exact upper limit on losses from sharing a two-source explanation |
+| [now·97](LEDGER.md?plain=1#L97) | 2026-12-31 UTC • SAMEORDER • When an explanation must work across assignments |
+| [now·101](LEDGER.md?plain=1#L101) | 2026-12-31 UTC • Research archive • Standalone verification of the held exception study and complete Q rebuild |
+| [now·105](LEDGER.md?plain=1#L105) | 2026-12-31 UTC • RULEPATCHR • Nine paired advantages, no strict separation and negligible transfer of the rule |
+| [now·109](LEDGER.md?plain=1#L109) | 2026-12-31 UTC • FOURCORNERS • Check robustness of the output decisions independently |
+| [now·113](LEDGER.md?plain=1#L113) | 2026-12-31 UTC • FOURCORNERS • Verify the two quantifier orders and specify a secondary margin analysis |
+| [now·117](LEDGER.md?plain=1#L117) | 2026-12-31 UTC • FOURCORNERS • Fix all new comparisons before training |
+| [now·121](LEDGER.md?plain=1#L121) | 2026-12-31 UTC • FOURCORNERS • Change which answer belongs to each pair while preserving all two-way counts |
+| [now·125](LEDGER.md?plain=1#L125) | 2026-12-31 UTC • PIVOTFRAME • Check full rectangles in two directions |
+| [now·129](LEDGER.md?plain=1#L129) | 2026-12-31 UTC • PIVOTFRAME • A secondary check of both source identities |
+| [now·133](LEDGER.md?plain=1#L133) | 2026-12-31 UTC • Portable verification • Exact public sources and display checks |
+| [now·137](LEDGER.md?plain=1#L137) | 2026-12-31 UTC • BICOLOR • The two versions permit different witnesses |
+| [now·141](LEDGER.md?plain=1#L141) | 2026-12-31 UTC • BICOLOR • A secondary test while the new training is in progress |
+| [now·145](LEDGER.md?plain=1#L145) | 2026-12-31 UTC • Research review • What is new relative to prior work? |
+| [now·149](LEDGER.md?plain=1#L149) | 2026-12-31 UTC • RULEPATCHR • Two independent calculations of the same comparison |
+| [now·153](LEDGER.md?plain=1#L153) | 2026-12-31 UTC • RULEPATCHR • Commit to data and masks |
+| [now·157](LEDGER.md?plain=1#L157) | 2026-12-31 UTC • RULEPATCHR • Register a held replication of exception access |
+| [now·161](LEDGER.md?plain=1#L161) | 2026-12-31 UTC • RULEPATCH • Two worked examples of weighting |
+| [now·165](LEDGER.md?plain=1#L165) | 2026-12-31 UTC • Two assignments • Retrieve the new fits and the control |
+| [now·169](LEDGER.md?plain=1#L169) | 2026-12-31 UTC • RULEPATCH • A guarantee about specific exceptions and a limit on held cells |
+| [now·173](LEDGER.md?plain=1#L173) | 2026-12-31 UTC • Fixed margins • Exact source selection and second execution |
+| [now·177](LEDGER.md?plain=1#L177) | 2026-12-31 UTC • RULEPATCH • Recombined exceptions coexist with limited transfer and fail the joint target |
+| [now·184](LEDGER.md?plain=1#L184) | 2026-12-31 UTC • Reply traces • Reproduce the 52M intervention and endpoint comparisons |
+| [now·188](LEDGER.md?plain=1#L188) | 2026-12-31 UTC • SCOREFLOOR • Link positive margins to the earlier strict-win experiment |
+| [now·192](LEDGER.md?plain=1#L192) | 2026-12-31 UTC • SPURTRACK • Explicit redirections still leave no complete reference pairs in the 52M writer |
+| [now·199](LEDGER.md?plain=1#L199) | 2026-12-31 UTC • SCOREFLOOR • Requiring the observed lead changes the answer |
+| [now·205](LEDGER.md?plain=1#L205) | 2026-12-31 UTC • SCOREFLOOR • Spherical support and a separate check on all directions |
+| [now·209](LEDGER.md?plain=1#L209) | 2026-12-31 UTC • SCOREFLOOR • Fix the reliability question before reanalysis |
+| [now·213](LEDGER.md?plain=1#L213) | 2026-12-31 UTC • Joint feedback • An immutable subset for reproducing the paired experiments and bounds |
+| [now·217](LEDGER.md?plain=1#L217) | 2026-12-31 UTC • SCOREFIELD • Requiring all 22 rivals still leaves a large gap between actual and necessary displacement |
+| [now·223](LEDGER.md?plain=1#L223) | 2026-12-31 UTC • SCOREFIELD • Freeze the covering argument and vertex checks |
+| [now·227](LEDGER.md?plain=1#L227) | 2026-12-31 UTC • SCOREFIELD • Test all 22 competitors using the existing cases |
+| [now·231](LEDGER.md?plain=1#L231) | 2026-12-31 UTC • SCOREANGLE • The four competitors alone usually force only a small change of direction |
+| [now·237](LEDGER.md?plain=1#L237) | 2026-12-31 UTC • SCOREANGLE • Freeze the row deletion formula and independent arithmetic |
+| [now·241](LEDGER.md?plain=1#L241) | 2026-12-31 UTC • SCOREHULL • All 179 single-reference obstructions survive the last normalization check |
+| [now·247](LEDGER.md?plain=1#L247) | 2026-12-31 UTC • SCOREANGLE • Distinguish a large observed change from a necessary one |
+| [now·251](LEDGER.md?plain=1#L251) | 2026-12-31 UTC • SCOREHULL • Freeze the exact contraction and certificate checks |
+| [now·255](LEDGER.md?plain=1#L255) | 2026-12-31 UTC • SCOREHULL • Check the readout before rounding |
+| [now·261](LEDGER.md?plain=1#L261) | 2026-12-31 UTC • SCORECONE • Best global score mixtures retain only part of the joint effect |
+| [now·267](LEDGER.md?plain=1#L267) | 2026-12-31 UTC • SCORECONE • Limit gradient suppression to inference |
+| [now·271](LEDGER.md?plain=1#L271) | 2026-12-31 UTC • SCORECONE • Integer certificates and independent geometry tests |
+| [now·275](LEDGER.md?plain=1#L275) | 2026-12-31 UTC • SCORECONE • Fix the gain comparison before optimizing it |
+| [now·279](LEDGER.md?plain=1#L279) | 2026-12-31 UTC • CUBELABEL • Reproducible evidence selection |
+| [now·283](LEDGER.md?plain=1#L283) | 2026-12-31 UTC • CUBELABEL • Additional reproducibility checks on the finite results |
+| [now·289](LEDGER.md?plain=1#L289) | 2026-12-31 UTC • FOOTBRIDGE • Both further starts failed before the first examination |
+| [now·295](LEDGER.md?plain=1#L295) | 2026-12-31 UTC • INKRELAY and REPLYSEAL • Distinct traces that cannot select most answers |
+| [now·303](LEDGER.md?plain=1#L303) | 2026-12-31 UTC • FOURANCHOR • An obstruction to a common numerical baseline |
+| [now·309](LEDGER.md?plain=1#L309) | 2026-12-31 UTC • FOURANCHOR • Is an order of original scores still enough with four switches? |
+| [now·313](LEDGER.md?plain=1#L313) | 2026-12-31 UTC • INKRULER • Exact best errors for the measured contrasts |
+| [now·319](LEDGER.md?plain=1#L319) | 2026-12-31 UTC • INKRULER • Fixing a distance question after the winner and score controls |
+| [now·323](LEDGER.md?plain=1#L323) | 2026-12-31 UTC • SPLITINK • Joint success survives seven of nine primary comparisons, both reconstructions fail |
+| [now·331](LEDGER.md?plain=1#L331) | 2026-12-31 UTC • ONEANCHOR • Nine ranking tests and a common starting score |
+| [now·337](LEDGER.md?plain=1#L337) | 2026-12-31 UTC • ONEANCHOR • Make the unchanged scores agree across replacements |
+| [now·341](LEDGER.md?plain=1#L341) | 2026-12-31 UTC • CUBELABEL • Verify five obstructions and the eight-point limit |
+| [now·348](LEDGER.md?plain=1#L348) | 2026-12-31 UTC • CUBELABEL • Test what a choice pattern alone can exclude |
+| [now·352](LEDGER.md?plain=1#L352) | 2026-12-31 UTC • SPLITINK • Stop at the first gradient check and clear the replay buffers |
+| [now·356](LEDGER.md?plain=1#L356) | 2026-12-31 UTC • SPLITINK • Verify all nine historical parents and freeze the two additive reconstructions |
+| [now·360](LEDGER.md?plain=1#L360) | 2026-12-31 UTC • SPLITINK • Reserve the interaction test on three other station tables |
+| [now·364](LEDGER.md?plain=1#L364) | 2026-12-31 UTC • CABSHIFT and INKVEIL • Third start completes both frozen comparisons |
+| [now·372](LEDGER.md?plain=1#L372) | 2026-12-31 UTC • TWOINKS • The time of an answer exchange changes what it measures |
+| [now·379](LEDGER.md?plain=1#L379) | 2026-12-31 UTC • TWOINKS • Freeze the full intervention code and verification checks |
+| [now·383](LEDGER.md?plain=1#L383) | 2026-12-31 UTC • TWOINKS • Freeze the test of the feedback tick |
+| [now·387](LEDGER.md?plain=1#L387) | 2026-12-31 UTC • SPURTRACK • Register executable comparison before the six new fits |
+| [now·393](LEDGER.md?plain=1#L393) | 2026-12-31 UTC • WRITEBACK • Better redirections can coexist with less dependence on the written answer |
+| [now·401](LEDGER.md?plain=1#L401) | 2026-12-31 UTC • MILEPOST • The last matched start fails the follow-up test |
+| [now·407](LEDGER.md?plain=1#L407) | 2026-12-31 UTC • BRIDGECODE • Verify the practice optimum before examining the writer |
+| [now·411](LEDGER.md?plain=1#L411) | 2026-12-31 UTC • BRIDGECODE • Recover a planted wrong correspondence |
+| [now·415](LEDGER.md?plain=1#L415) | 2026-12-31 UTC • SPURTRACK • Teach a change of origin without changing the separate questions |
+| [now·419](LEDGER.md?plain=1#L419) | 2026-12-31 UTC • WRITEBACK • Public generator and intervention checks |
+| [now·423](LEDGER.md?plain=1#L423) | 2026-12-31 UTC • WRITEBACK • Can a circuit learn when to ignore its own reply? |
+| [now·427](LEDGER.md?plain=1#L427) | 2026-12-31 UTC • INKVEIL • The loss repeats, the stronger criterion fails |
+| [now·435](LEDGER.md?plain=1#L435) | 2026-12-31 UTC • REPLYSEAL • Independent checks of both kinds of upper bound |
+| [now·439](LEDGER.md?plain=1#L439) | 2026-12-31 UTC • REPLYSEAL • How early could a substitution be made? |
+| [now·443](LEDGER.md?plain=1#L443) | 2026-12-31 UTC • INKRELAY • Scorer, intervention controls and assignment certificates |
+| [now·447](LEDGER.md?plain=1#L447) | 2026-12-31 UTC • INKRELAY • Freeze the 23-letter intervention and finish the missing matches |
+| [now·451](LEDGER.md?plain=1#L451) | 2026-12-31 UTC • TILTCHECK • A portable evidence set for the entropy calculation |
+| [now·455](LEDGER.md?plain=1#L455) | 2026-12-31 UTC • TILTCHECK • Recounting the numerical displays |
+| [now·459](LEDGER.md?plain=1#L459) | 2026-12-31 UTC • TILTPRISM • A smaller product can win by a fixed proportion |
+| [now·463](LEDGER.md?plain=1#L463) | 2026-12-31 UTC • TILTTHREE • The third binary family and where it wins |
+| [now·467](LEDGER.md?plain=1#L467) | 2026-12-31 UTC • TILTTHREE • A half-probability tilt forces a single jump scale |
+| [now·471](LEDGER.md?plain=1#L471) | 2026-12-31 UTC • TILTPRISM • Do extra letters eliminate the binary alternatives? |
+| [now·475](LEDGER.md?plain=1#L475) | 2026-12-31 UTC • TILTTHREE • word counts unrestricted relative to length |
+| [now·479](LEDGER.md?plain=1#L479) | 2026-12-31 UTC • TILTSTAIR • binary entropy limits between powers of two |

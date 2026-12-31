@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • INKRULER • Fixing a distance question after the winner and score controls
+
+[Secondary design](INKRULER.md). Fit the observed reference difference by an affine function on three switches, then impose the activated pair's observed signs and finally all observed winners. Require exact primal and dual witnesses. Use the public integer margins and keep the half-unit uncertainty for rounding. Original winners and control failures known. No projected distances yet, no model changes or paid cost.
+
 ## 2026-12-31 UTC • SPLITINK • Joint success survives seven of nine primary comparisons, both reconstructions fail
 
 [Protocol](SPLITINK.md) at [e03e00d3](https://github.com/Bosonoo/hybrid-circuit-ai/commit/e03e00d3b8723a16a48d4089a934b5d9c4d17811), [instructions](SPLITINK_CHECKS.md), [gates](metrics/splitink_gates_001.csv), [reconstructions](metrics/splitink_add_001.csv), [margin changes](metrics/splitink_margins_001.csv) and [winner check](metrics/cubelabel_splitink_cases_001.csv). Nine fixed parents, 18 new fits at 4,096 updates, ten updates replayed exactly from 100, all checks complete before exams. Forward and reversed traversals agree on 8,478 histories. The stopped launch remains recorded. Fit and checks 1,299.41 seconds, examination through second pass 100.18 seconds on the local timers. Zero paid compute.

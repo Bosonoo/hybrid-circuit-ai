@@ -26,6 +26,8 @@ A and C analyze the same idealized decision rule. C takes the extremal boundary 
 
 The [extension at Archive 312](https://github.com/Bosonoo/hybrid-circuit-ai/commit/03fb1434c23b16e9bfc4bbcc2b8cef6b6132c4f6) revises question I. Select set M for this revision. Set I remains the original. [SPURWIRE](SPURWIRE.md) settles the first unequal case k=m+1, m≥2 at two gaps. [SEVENWIRE](SEVENWIRE.md) certifies a family at six gaps including every such case with m≤30. The inequality 5k≤14m describes the reach of that block construction, not a converse for arbitrary codes. The first six-gap case left out is m=31, k=87.
 
+The [extension at Archive 319](https://github.com/Bosonoo/hybrid-circuit-ai/commit/43687b351a688697b05ef247e360a4ba9969b616) concerns question E between powers of the alphabet. Select set N for this study. [A finite sufficient length](TILTSTAIR_PROOF.md), [three choices on bits](TILTTHREE_PROOF.md), [which choice wins](TILTTHREE_PHASE.md), [products with three or more letters](TILTPRISM_PROOF.md) and the [recount](TILTCHECK.md) address different parts. The two general lists apply for sufficiently large deficits without an explicit uniform cutoff. The finite tests also report failures of stronger shortcuts. This is a study of independent laws, separate from the behavior of trained writers.
+
 Question B has a [registered follow-up](RULEPATCH.md) on sparse competing labels. [CLEARGRID](CLEARGRID.md) checks the information in those practice tables without examining a fitted network. It uses additional structural assumptions. Keep this distinct from finding the rule by training.
 
 ### Four related exchange problems
@@ -41,9 +43,9 @@ The common task, code reuse, differing assumptions and earlier public disclosure
 
 ### Retrieve an exact public evidence subset
 
-[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
+[The material list](metrics/paper_materials_001.csv) maps sets A through I to 1,221 file memberships including the repository license, with 1,180 distinct blobs. Including the 89 memberships for revision M gives 1,310 memberships and 1,200 distinct blobs. The 142 source files in set N bring the totals to 1,452 memberships and 1,254 distinct blobs. G and H use a single source set GH. Each set has a fixed revision, expected file count and canonical manifest digest in [paper_materials.py](paper_materials.py). All paths are relative to the V2 directory except LICENSE, which comes from the repository root at that revision. Analysis code, tests and measured inputs are included. This index excludes drafts, typesetting files, weights, private raw observations and transient fit outputs.
 
-In a full clone with the nine revisions above, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all nine sets. Use original Git bytes, including LF endings.
+In a full clone with the ten revisions above, from this directory, use Python 3.13 with Git on the path. The first command checks every source object without exporting files. The second shows how to recreate set I. Replace NEW with an unused folder outside the repository, under an existing trusted parent. Choose all instead of I for all ten sets. Use original Git bytes, including LF endings.
 
 ```text
 python -I -B paper_materials.py all

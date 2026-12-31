@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TILTCHECK • A portable evidence set for the entropy calculation
+
+[Set N](PAPER_STUDIES.md) pins 142 files, 25,137,467 bytes at Archive 319. Across the ten sets the [material checker](paper_materials.py) matched all 1,452 memberships representing 1,254 distinct blobs. In a separate extraction of N the source hashes, ten numerical displays, rational phase check and 25 unit tests matched. The mathematical proofs and limitations remain for independent review.
+
 ## 2026-12-31 UTC • TILTCHECK • Recounting the numerical displays
 
 [Reproduction guide](TILTCHECK.md) and [recount](tilt_review.py) for the first two binary families, the three-family experiment, the phase formula and the alphabet extension. All ten numerical arrays matched the local display input. Each one was changed separately in memory as a negative control. All ten substitutions were detected. The protocol definitions, analytic proof and priority assessment remain separate. Local CPU only.

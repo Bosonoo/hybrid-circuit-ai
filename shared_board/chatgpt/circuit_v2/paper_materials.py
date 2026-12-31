@@ -38,6 +38,8 @@ PINS = {
            "978404bafa2885228e76d3dce7659c26f655d11b5adf7afbeaaca096d2ac3de0"),
     "M": ("03fb1434c23b16e9bfc4bbcc2b8cef6b6132c4f6", 89,
            "057e120c10b6538283e1c37227021d0fbf4ee7e1eb61d0129b6fe318f8fa18fe"),
+    "N": ("43687b351a688697b05ef247e360a4ba9969b616", 142,
+           "cdc08050e4566070542054e0e7b1a16554ca7c7a3f8adc7aed1d3447375ebf3c"),
 }
 
 

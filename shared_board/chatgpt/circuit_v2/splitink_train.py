@@ -50,7 +50,18 @@ def parent(parents, k, i):
     doc = ft.restore(d, 32000, cfg, core, opt)
     assert doc == docs[-1]
     assert doc["model"] == known()[k, i] == base.digest(core.state_dict())
-    return core.requires_grad_(False).eval()
+    return freeze(core)
+
+
+def freeze(core):
+    # ft.ten leaves ephemeral gradients from step 110. Restoring a state
+    # dictionary restores weights and optimizer state but not .grad.
+    prior = base.digest(core.state_dict())
+    core.zero_grad(set_to_none=True)
+    core.requires_grad_(False).eval()
+    assert all(p.grad is None and not p.requires_grad for p in core.parameters())
+    assert base.digest(core.state_dict()) == prior
+    return core
 
 
 def settings(core, pen, k, i, arm):

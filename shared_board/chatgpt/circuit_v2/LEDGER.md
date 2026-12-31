@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SPLITINK • Stop at the first gradient check and clear the replay buffers
+
+Restoring the 32,000-step weight dictionary after the 100→110 parent replay left gradients from that replay on the frozen parameters. The inherited guard stopped the initial call before update one. No fitted child, endpoint or evaluation resulted. [The loader](splitink_train.py) now explicitly clears those temporary buffers and requires identical weight digests and no gradients. A synthetic regression test and all nine historical parent checks passed. Charge 15 seconds for the stopped ten-second process, use a fresh root and keep [every decision](SPLITINK.md) unchanged.
+
 ## 2026-12-31 UTC • SPLITINK • Verify all nine historical parents and freeze the two additive reconstructions
 
 [Checks and data dictionary](SPLITINK_CHECKS.md). The 12-stage file chains, step 100 plus ten fresh updates and final model identities all agreed with their original receipts. Six input and counting tests and two synthetic numerical tests passed. Scripts committed before secondary adaptation. No additional station pairs scored.

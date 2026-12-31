@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SPLITINK • Reserve the interaction test on three other station tables
+
+[Protocol](SPLITINK.md) after TWOINKS, before new fits. All nine earlier decayed rule parents at their fixed endpoints, two matched courses and a null control. The new question is whether the joint substitution effect repeats and whether adding individual score changes predicts it. Two explicit additive controls separate failure in exact score reconstruction from effects of a winner and a conjunction. Earlier single-leg results and the discovery table are known. Only input trip counts computed. One local CPU thread, no cloud.
+
 ## 2026-12-31 UTC • CABSHIFT and INKVEIL • Third start completes both frozen comparisons
 
 The two [MILEPOST](MILEPOST.md) writers at start three both answered all 270 first turns correctly. These are the same 270 histories. Both full [CABSHIFT](CABSHIFT.md) and [INKVEIL](INKVEIL.md) tapes agreed with independent reverse-order replays. Scripts and thresholds unchanged. Both public reconstructions passed on all six endpoints. The outcome tables retain every one of the previous 2,880 rows. No rental or new optimisation.

@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SAMEORDER • Prediction for incomplete contexts
+
+[Additional diagnostic](SAMEORDER_PARTIAL.md). Can one additive explanation still fail after removing every group of four simultaneous paired successes, separately for each rectangle? We separate the cost among the remaining hits from the cost of accommodating both groups with one order. Recorded during the new fits before reading neural outcomes, with the input geometry and preceding studies known. No change to the earlier tests.
+
 ## 2026-12-31 UTC • SAMEORDER • Exact costs with one common success matrix
 
 [Proof and small checks](SAMEORDER_DENSITY.md). With two independent choices without replacement on each side, and the same paired success indicator at each corner, the gap between the shared and local explanations reduces to a weighted count of ones minus four times the number of complete rectangles. We give an exact answer for two rows, a fixed-row limit and a large-both-sides limit. Checks used every binary matrix through four by four in both traversal directions. This deliberately symmetric theoretical comparison uses no trained outputs. The sparse neural study has a different assignment graph.

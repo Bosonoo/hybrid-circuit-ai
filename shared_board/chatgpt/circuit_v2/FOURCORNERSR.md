@@ -1,0 +1,40 @@
+# FOURCORNERSR | Can combined states produce an answer absent from all four source predictions?
+
+31 December 2026 UTC. A fresh confirmation design. No input or parameter seed for this new study has been calculated. Deposit before generating any. Use only small synthetic networks, one CPU training process, no rental, no download or device input. Earlier tests and their negative outcomes stand.
+
+## Why a follow-up
+
+In the first [four-corner study](FOURCORNERS.md), the original and reverse forced-edge checks agree after correcting a compatibility lookup. Six of nine main comparisons have a complete rectangle under every assignment. The all-nine primary claim failed. Under the more demanding intact-source exclusion, every main comparison has a worst total of zero and a best total of three to five complete rectangles. The largest best strict total across 43 controls is zero in every comparison. That last observation was selected after inspection. It is distinct from a fixed-set claim. It motivates the present experiment.
+
+Consider a complete rectangle and one network. Each of the two row donors participates at two cells with different assigned answers a and b. So does each column donor. Ruling out every opportunity for a correct intact-source winner at every cell is equivalent to none of the four intact source winners being either a or b. Repeat in the other network. Thus under this exclusion, none of eight intact predictions supplies either of the two answers. All eight exchanged predictions must give the right answer for the particular corner and version. Require the eight intact answers themselves to have a unique winner by the usual threshold. If any of the 115 intact monitoring answers in any of the 36 models fails that condition, report the original metrics and reject the new primary claim. This conservative criterion avoids treating ties as evidence of absence.
+
+This claim concerns top decisions only. Partial scores or hidden information about the taught labels may remain in the fragments. A nonlinear lookup is a sufficient mechanism. No conclusion about a learned algebraic operation is required. An examiner specifies all source and target identities. The questions being recovered appeared in training, while their source prefixes did not.
+
+## Prediction and counterexamples
+
+Use the three new tables J, K, L crossed with the three new initializations. Use separate Left and Right versions at both decay values. For each choice of weights and mask let h(M) count strict complete rectangles for assignment M. Use the same perfect matching M for all cells and both copies. From all N assignments obtain
+
+- B = max h(M), the best simultaneous total, ranging from zero to six.
+- A = the number of assignments with h(M) positive. The fraction A/N gives a rate under the finite uniform measure on matchings. It is not an estimate of how an owner chooses states.
+- H = the sum of h(M). There are 6N opportunities. Count repeated configurations with their matching multiplicities.
+- U = the sum of eligible rectangles before requiring any correct exchanged answers. Report H/U if defined. Eligibility must be identical across all masks with the same weights.
+
+Use the original integrated-row, delayed-column assignment with decay 0.2 as main. For each fit pair, take maxima over all 43 other conditions separately for each comparison. This includes all the whole-block partitions, all eight recorded random cuts, both directions and both choices of decay, excluding only the single main condition. There is no choice of an output, mask or end time from the new results.
+
+**Primary.** Require each of the 36 fits correct on all 300 practice questions and no ambiguous intact source decision. Require B greater than the greatest alternative B **and** A greater than the greatest alternative A on every one of the nine comparisons. A tie, a reversed advantage or a missing result fails. This tests both opportunities to exhibit the effect and its prevalence. It does not require that most matchings exhibit it.
+
+**Stronger secondary tests.** Separately check whether 2A exceeds N for every main comparison and whether H exceeds six times the greatest alternative A on each. The latter compares the mean number of successes with the upper bound obtained by assuming all six succeed at once whenever an alternative succeeds. Also report whether B is zero for all 43 alternatives in all nine comparisons. Failure on any secondary statement remains visible. Measures of rule use, ordinary complete and fixed successes, copy opportunities and assigned-answer accuracy retain the original definitions. Report the earlier primary gate too, with all original failures visible and no attempt to convert any prior failure into a pass.
+
+**Additional check of availability.** For each table, start and decay verify that the number of eligible rectangles does not depend on the partition. For each block use the independently reconstructed ordinary winners to remove donor edges disallowed for that block, and count perfect matchings of the remaining graph by a row and remaining-column recursion. A state with both an inadmissible and an admissible role is removed if either participating role is inadmissible. Sum those counts for U. Compare with the full distribution of eligibility patterns. Check the shared totals by summing the six individual success frequencies and by summing over all 64 successful subsets. If eligibility differs across decays report it, without changing the primary score.
+
+## Draw and fit
+
+Use the [same case construction](fourcorners_cases.py) with the literal new key 023e06c398c6696e3aa3ea0110f82ccce1c526cb. This is the last archive tip before this plan. Hash the ASCII string made of this key, slash, kind, slash, decimal index starting at zero, with no leading zero. Take the first eight hex digits of SHA-256 as an integer. Kinds table, block and label use the table draw index, and start uses indices 0, 1, 2. Apply the original geometry-only acceptance rule to draw indices 0 through 99 in order. Take the first three with a complete donor matching and six accepted disjoint practice rectangles. Do not screen the number of matchings. Report skipped draws. Stop on a collision among the new identifiers or with the original and two later cohorts. Keep coordinate partitions exactly unchanged. Record the new seeds, input hashes and mask commitments before training.
+
+Full-batch training, saving, deterministic replay, exact controls, copy scoring, matched pairs and target counts use the original [specification](FOURCORNERS.md). Use all 8,000 updates, all three starts and four networks per table and start, 22,144 parameters, same optimizer and same input alphabet. Only the data and weight seeds are new. Evaluate the endpoint once in each traversal direction. Recount with both the corrected forced-edge algorithm and the complete assignment distribution, including reverse checks. Preserve every attempt and all negative findings.
+
+## Budget and scope
+
+Keep the 17 GiB free-space safeguard, 220 MiB fitting allowance and 250 MiB evaluation allowance. Stop fitting at 10,800 seconds. Use 7,200 seconds for the two decision passes, exports, both forced-edge and both full enumerations together. Allow a separate 3,600 seconds for both additional availability and comparison checks combined. Charge unsuccessful attempts. A failed resource gate is incomplete, with no replacement draws. Verification reruns are checks on the same observations. The new training and evaluation use existing hardware and zero paid budget. All checkpoint material stays private. The saved alphabet decisions and hashes are synthetic.
+
+The estimands address this generator, these starts and these exact interventions. Tables and starts recur, matchings share states and the controls reuse the same weights. Do not use the number of matchings as independent evidence, treat these as results on a large language model or imply that the networks chose to look back by themselves.

@@ -47,6 +47,9 @@ class Rectangles(unittest.TestCase):
                 _,a,b,x,_ = sweep.packet(row)
                 flags = "f"+"".join(str((x>>j)&1) for j in range(len(rects)))
                 self.assertEqual(score,dict(F4=x.bit_count(), W4=a, B4=b, fixed=flags))
+                sparse = {p:bool(table.flat[p]) for rect in supports
+                          for items in rect for p,_ in items}
+                self.assertEqual(grade.extrema(graph,supports,sparse),score)
         return wanted
 
     def test_repeated(self):
@@ -75,6 +78,28 @@ class Rectangles(unittest.TestCase):
                 m[edges.index((i,perm[i])), edges.index((perm.index(j),j))] = True
         counts = self.compare(n,edges,groups,[m])[0]
         self.assertEqual(counts,[0,1,1,0])
+
+    def test_sparse_diagonals(self):
+        # A single alternating cycle. The two matchings both hit all
+        # corners. Combining the first diagonal of one with the last
+        # of the other forces an off-diagonal pair outside support.
+        n = 6
+        p, q = (2,3,4,5,0,1), (4,2,5,0,1,3)
+        edges = sorted(set(enumerate(p)) | set(enumerate(q)))
+        corners = c.sites((0,1,0,1))
+        for backwards in (False, True):
+            g = Audit(n, edges, backwards)
+            groups = [[(i,z) for i,z,ok in g.support(ij) if ok] for ij in corners]
+            hits = {i:True for choices in groups for i,_ in choices}
+            self.assertEqual(len(hits),8)
+            good, bad = grade.rect_events(g, groups, hits)
+            expect = {frozenset(edges.index((i,m[i])) for i in range(n)
+                                if i in (0,1) or m[i] in (0,1)) for m in (p,q)}
+            self.assertEqual((good, bad),(expect,set()))
+            # Missing a feasible observation remains an error.
+            del hits[groups[1][0][0]]
+            with self.assertRaises(KeyError):
+                grade.rect_events(g,groups,hits)
 
     def test_direct_and_ties(self):
         edges = [(0,2),(1,3),(2,0),(3,1)]

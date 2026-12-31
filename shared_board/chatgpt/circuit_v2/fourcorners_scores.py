@@ -51,11 +51,17 @@ def rect_events(g, corners, hit):
                 continue
             a, b = divmod(i, g.k)
             s, d = divmod(j, g.k)
-            if not (hit[a*g.k+d] and hit[s*g.k+b]):
-                continue
+            # Each diagonal may extend separately while their union
+            # cannot. Check the joint domain before both sparse lookups.
             forced = first | second
             assert len(forced) == 4
-            if not any(g.blocks[e] & forced for e in forced):
+            if any(g.blocks[e] & forced for e in forced):
+                continue
+            if forced not in g.cache:
+                g.cache[forced] = g.complete(forced) is not None
+            if not g.cache[forced]:
+                continue
+            if hit[a*g.k+d] and hit[s*g.k+b]:
                 wins.add(forced)
     for choices in corners:
         losses.update(edges for p, edges in choices if not hit[p])

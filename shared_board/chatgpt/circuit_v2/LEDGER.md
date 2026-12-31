@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURCORNERSR • New confirmation specified before draws
+
+[Scorer correction](FOURCORNERS_REPAIR.md). A missing sparse off-diagonal pair stopped scoring after both prediction passes. Corrected the domain, retained all predictions and thresholds. The original all-nine FOURCORNERS requirement already failed on the corrected and enumerated scores. A secondary comparison of best complete rectangles with no intact source offering either answer motivates this [new test](FOURCORNERSR.md) on fresh tables and starts. No new draws yet.
+
 ## 2026-12-31 UTC • Archive coverage • Complete V2 version check through Archive 397
 
 [Revision-by-revision audit](PAPER_TRAIL.md). Reconciled 471 commits against the initial hand tree. Seventy predated the file lists, 399 inventories matched, and two intermediate ones omitted nine distinct files present in history. Verified all thirteen appearances by exact object on GitHub. Four unchanged and five revised objects enter the next inventory. The note links to each original. Earlier revisions remain unchanged. The four-corner display check also recomputes the construction seeds and three theory tables from the source programs.

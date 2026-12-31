@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • RULEPATCHR • Register a held replication of exception access
+
+[Plan and exact draw rule](RULEPATCHR.md) before drawing new problems. Challenge the retrospective result in [RULEPATCH](RULEPATCH_AUDIT.md) with fresh tables and starts. Each of 35 controls has its best shared matching. Require a fixed subset of exceptions exceeding this best total within every table/start. Excluding possible copies is separately scored. One local CPU worker. No earlier criterion changed. No result yet.
+
 ## 2026-12-31 UTC • RULEPATCH • Two worked examples of weighting
 
 [Independent counts for two exceptions](rulepatch_example.py). Run `python -I -B rulepatch_example.py` at this revision. No weights or numerical libraries. Use table A, start 1, decay and the fixed integrated/delayed split. Case 3 has 16 locally distinct source pairs that extend. All succeed at 8,000. At 32,000 only 12 of them succeed, covering 119,344 of 242,448 complete matchings. The four losing pairs account for the other 123,104. Case 49 keeps all 12 of its pairs at both times. No late source in either example predicted its own assignment's target symbol on the intact input. Examples selected after results. The script also runs next to the study directory of exported set O and leaves its 66-file manifest untouched.

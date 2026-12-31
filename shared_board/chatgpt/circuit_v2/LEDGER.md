@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • FOURCORNERS • Fix all new comparisons before training
+
+[Inputs](FOURCORNERS_DRAWS.md). Three first draws qualified, giving 18 disjoint rectangles within their respective tables, 72 changed locations and no skipped table. For each input panel the two versions agree exactly in all two-way counts. Four CPU-only construction tests passed. No examination of trained decisions at this stage.
+
 ## 2026-12-31 UTC • FOURCORNERS • Change which answer belongs to each pair while preserving all two-way counts
 
 [Design](FOURCORNERS.md). A separate small study of opposed answers. Each rectangle requires both sources even when the only scored addresses are exceptions. The complete rectangle, the minimum over shared assignments and the fixed exceptional cells test different claims. This is a plan only, frozen before drawing tables, while RULEPATCHR fits are unfinished and unexamined. No changes to that study or its two secondary questions.

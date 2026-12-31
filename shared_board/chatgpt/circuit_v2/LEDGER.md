@@ -2,6 +2,13 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TWOINKS • The time of an answer exchange changes what it measures
+
+[All fifteen WRITEBACK endpoints](TWOINKS.md) on both existing panels, 5,220 recurring histories including controls. The 23 replacements at eight subsets of three paths for three later questions give 2,881,440 diagnostic choices. Independent reverse traversal reproduced them. Null, self, historical and unsplit path checks passed. [Rebuild and definitions](TWOINKS_CHECKS.md). No new fit, paid time or action. Both enumerations took under four minutes together. Reconstruction included in the 75-minute limit.
+
+* [Vary, paired](metrics/twoinks_summary_001.csv). Keeping the recurrent effect of the first answer and replacing only its later held value (L) gave 12, 14 and 58 out of 135. Changing its direct embedding E and extra write W too gave 114, 133 and 92. Repairs/spoils 102/0, 119/0, 36/2. All recovered at least half the previously lost attainable pairs, also on the further 39. The absolute criterion fails on start 3 with an ordinary ceiling of 95. The stricter prior WRITEBACK result stands.
+* Adding W alone to L gave 16, 14 and 59. The write recovery test fails. [E with L](metrics/twoinks_pairs_001.csv) gave 114, 133 and 94. Their joint success has a large descriptive interaction on this all-or-nothing outcome. A threshold or conjunction can itself create such effects. An intervention can oppose the emitted symbol. Only the original unperturbed choices are unaided behaviour. No claim that this is a unique causal decomposition or that the same thing happens in the large writer.
+
 ## 2026-12-31 UTC • TWOINKS • Freeze the full intervention code and verification checks
 
 [Six tests and the code for the eight substitutions](TWOINKS_CHECKS.md) before any new measurement on the learned endpoints. The tensor fixture compares separate and combined ticks on random parameters. The public fixtures include all Boolean functions on three inputs, six synthetic interactions, zero signal and corrupted records. Analyses of the original WRITEBACK records remain separate. The new mask zero duplicates ordinary behaviour. Mask four repeats the earlier held-value replacement. Mask seven changes all contributions of the answer from the pre-feedback state. All three are checked.

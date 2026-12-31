@@ -2,6 +2,12 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • SCOREFIELD • Requiring all 22 rivals still leaves a large gap between actual and necessary displacement
+
+[Design](SCOREFIELD.md), [proof and workbook](SCOREFIELD_PROOF.md), [anonymous squared distances](metrics/scorefield_edges_001.csv), [individual rays](metrics/scorefield_individual_001.csv), [brackets](metrics/scorefield_summary_001.csv) and [display audit](feedback_tables.py). Both extractions, two searches with reversed traversal and a separate simplex lower-bound verification agree. No singular, excluded or unresolved case. Final widths at most 9.97 × 10⁻¹¹. The searches used 31,003 subdivisions over the 179 references. Verification needed 9,512. Elapsed clock 296.802 seconds including allowance, local CPU only.
+
+For the 94 impossible reference answers on the main Vary panel the median required fraction of squared length outside the span of the base and two separate responses is in [0.001650644, 0.001650645]. The median measured value was 0.84562. The largest required value is below 0.024329. Eleven of 94 exceed 0.01. The median of the individual ratios of required to measured is 0.002354. This infimum is over every possible direction with a strict win at the fixed linear readout, with no required margin. It is neither a dynamical reachability result nor a mechanism for choosing the direction. The positive obstruction from four rivals remains, but its typical scale alone was too small to characterize the full decision.
+
 ## 2026-12-31 UTC • SCOREFIELD • Freeze the covering argument and vertex checks
 
 [Derivation and limits](SCOREFIELD_PROOF.md), [distance solver](scorefield_math.py), [separate lower and upper verification](scorefield_verify.py), [class geometry](scorefield_extract.py) and [tests](test_scorefield.py). The initial zero-budget toy test found an unnecessarily restrictive verification of a trivial zero lower bound. Made nonnegativity explicit. Eight tests passed, including a fifth rival that provably sharpens the relaxed result. The computational target is 999 units of 10⁻¹³, with at most 2,048 subdivisions per question. Retain the earlier absolute 0.000001 criterion. No measured all-class angles yet.

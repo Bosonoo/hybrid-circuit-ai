@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • BICOLOR • A secondary test while the new training is in progress
+
+[Competing account and decision rule](BICOLOR.md). Every exceptional row by itself identifies one special label. Can contributions from two sources, added at the output, accommodate the same exceptions together with the neighboring ordinary answers? A prespecified alternating cycle must work across all the common source assignments. No decisions or accuracy from the new fits viewed. No change to RULEPATCHR.
+
 ## 2026-12-31 UTC • Research review • What is new relative to prior work?
 
 [Candidate claims and nearest precedents](PAPER_CLAIMS.md) for 13 related lines of inquiry, including overlaps, corrected boundaries, preprints and limits on interpretation. [Study index](PAPER_STUDIES.md). A targeted comparison cannot certify priority. In particular, changing recall of corrupted labels by intervention has a precedent. The new confirmation concerns paired recovery of specific exceptions across all permitted source assignments. No change to the replication gate.

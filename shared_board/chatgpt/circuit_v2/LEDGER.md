@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • RULEPATCHR • Commit to data and masks
+
+[Draw record and exact commands](RULEPATCHR_DRAWS.md). The first three candidates from [the plan](RULEPATCHR.md) qualify. Zero exclusions. The three paired permutations accepted on attempts 68, 20 and 21. Nine principal cuts and all their reversals are distinct. Four design checks pass. No model outcomes.
+
 ## 2026-12-31 UTC • RULEPATCHR • Register a held replication of exception access
 
 [Plan and exact draw rule](RULEPATCHR.md) before drawing new problems. Challenge the retrospective result in [RULEPATCH](RULEPATCH_AUDIT.md) with fresh tables and starts. Each of 35 controls has its best shared matching. Require a fixed subset of exceptions exceeding this best total within every table/start. Excluding possible copies is separately scored. One local CPU worker. No earlier criterion changed. No result yet.

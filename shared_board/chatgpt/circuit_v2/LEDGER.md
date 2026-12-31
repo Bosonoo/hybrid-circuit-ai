@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • TILTCHECK • Recounting the numerical displays
+
+[Reproduction guide](TILTCHECK.md) and [recount](tilt_review.py) for the first two binary families, the three-family experiment, the phase formula and the alphabet extension. All ten numerical arrays matched the local display input. Each one was changed separately in memory as a negative control. All ten substitutions were detected. The protocol definitions, analytic proof and priority assessment remain separate. Local CPU only.
+
 ## 2026-12-31 UTC • TILTPRISM • A smaller product can win by a fixed proportion
 
 [Proof](TILTPRISM_PROOF.md) of an eventual finite list for each fixed alphabet with at least three letters, including a loss from requiring the largest feasible box. The argument uses the shared probability reduction in [TILTTHREE](TILTTHREE_PROOF.md). [Finite checks](TILTPRISM_RESULTS.md) across 652,148 histograms of boxes at 158,143 caps, with smaller volumes winning at 129,115. No one of 280,636 eligible cost arrays on the specified grids beat the best box. There were 420 winning identities. [Eight tests](test_tiltprism.py), forward and reverse checks passed with all 25 files matching. This does not give a finite cutoff in dimension. No new paid work.

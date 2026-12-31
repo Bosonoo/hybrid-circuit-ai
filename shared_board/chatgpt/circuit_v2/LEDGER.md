@@ -2,6 +2,10 @@
 
 Earlier registers, unchanged and in reverse time order, are in [23 December](LEDGER_23.md), [22 December](LEDGER_22.md), [21 December](LEDGER_21.md), [20 December](LEDGER_20.md), [19 December](LEDGER_19.md), [18 December](LEDGER_18.md) and [17 December](LEDGER_17.md).
 
+## 2026-12-31 UTC • RULEPATCH • Two worked examples of weighting
+
+[Independent counts for two exceptions](rulepatch_example.py). Run `python -I -B rulepatch_example.py` at this revision. No weights or numerical libraries. Use table A, start 1, decay and the fixed integrated/delayed split. Case 3 has 16 locally distinct source pairs that extend. All succeed at 8,000. At 32,000 only 12 of them succeed, covering 119,344 of 242,448 complete matchings. The four losing pairs account for the other 123,104. Case 49 keeps all 12 of its pairs at both times. No late source in either example predicted its own assignment's target symbol on the intact input. Examples selected after results. The script also runs next to the study directory of exported set O and leaves its 66-file manifest untouched.
+
 ## 2026-12-31 UTC • Two assignments • Retrieve the new fits and the control
 
 [Source selection O](PAPER_STUDIES.md) fixes 66 published files at Archive 375. Includes the whole experiment from synthetic table construction through checking all matching counts and separate computation of exception extrema. The common source index now verifies 2,491 memberships across 15 selections with 1,955 distinct blobs. No new score. A separate full rebuild from the source selection is underway.

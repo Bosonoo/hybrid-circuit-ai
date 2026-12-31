@@ -2,6 +2,12 @@
 
 [30 December](LEDGER_30.md) · [29 December](LEDGER_29.md) · [28 December](LEDGER_28.md) · [27 December](LEDGER_27.md) · [26 December](LEDGER_26.md) · [24 December](LEDGER_24.md) · [23 December](LEDGER_23.md) · [22 December](LEDGER_22.md) · [21 December](LEDGER_21.md) · [20 December](LEDGER_20.md) · [19 December](LEDGER_19.md) · [18 December](LEDGER_18.md) · [17 December](LEDGER_17.md)
 
+## 2026-12-31 UTC • Reproduce both source exclusions and the failed two-assignment test
+
+Added standalone source exports X, Y and Z, with explicit revision pins for 283 more memberships and 20 sets overall. Each export matched every local reference byte. X and Y passed the short checks. The first full run of Z found an omitted dependency in the test suite. Added the pinned dependency, reran all six tests and both full traversals successfully. V passed the recount from the saved decisions. These checks preserve the planned failures. A new training run is a separate check.
+
+See [the reproduction guide](PAPER_REBUILDS.md), [study map](PAPER_STUDIES.md) and [scope of the findings](PAPER_CLAIMS.md).
+
 ## 2026-12-31 UTC • TWOMATCH • The K1 miss persists for any number of assignments
 
 [Exploratory cycle audit](TWOMATCH_CYCLES.md) on the archived decisions. In the K1 ordinary comparison four rectangles were always complete. After discarding complete occurrences, the last two retained 804,499 and 615,744 weighted hits admitting a common order. Across both groups, both rules and all 44 conditions, the 124 cyclic positions among 9,504 had short witnesses and the others had none. This checks conflicts on incomplete patterns only and adds no independent samples.

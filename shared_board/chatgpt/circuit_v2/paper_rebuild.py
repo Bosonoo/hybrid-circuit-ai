@@ -19,7 +19,7 @@ from paper_materials import require
 
 INDEX = ROOT / "metrics" / "paper_replay_001.csv"
 FILES = ROOT / "paper_replay"
-INDEX_SHA256 = "dfcd6ededbda575ac3521da21afe0be80afdb6d4cb6ad579081c66410a3b6020"
+INDEX_SHA256 = "ca5eca133290eee40b5a7b1ab0440ac1c05879c7291b2367ccbcb22f20abd495"
 
 
 def read(path):
